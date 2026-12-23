@@ -4,7 +4,7 @@
 //
 //   PQ_BASE_URL=https://www.promptquorum.com npx playwright test -c playwright.directory-funnel.config.ts directory-deeplink
 
-import { expect, test } from '@playwright/test'
+import { expect, test } from './fixtures'
 
 // The cookie banner also has role=dialog; the tool drawer is the Radix one carrying data-state.
 const dialog = (page: import('@playwright/test').Page) => page.locator('[role="dialog"][data-state="open"]')

@@ -1,0 +1,1338 @@
+
+## 2026-12-23 (vs origin/main)
+- Yuma GmbH Cologne: Balcony Solar Company Profile
+- Yuma GmbH profile: founded in 2020 in Cologne, managing directors, store, shipping to Germany, Austria and France, and shop brands, per Yuma’s own pages.
+- Yuma GmbH is a Cologne-based online seller of plug-in solar sets. According to Yuma’s press page, read on 23 December 2026, three founders started it in 2020 without investor funding, and it lists about 45 employees and more than 150,000 installed balcony power plants. Yuma’s shop lists inverters an
+- **According to its own press page, read on 23 December 2026, Yuma GmbH is a Cologne-based online seller of plug-in solar sets, founded in 2020 by three founders without investor funding. PromptQuorum did not test its products; the figures are Yuma’s own.**
+- According to Yuma’s [press page](https://yuma.de/pages/presse) (read on 23 December 2026), David Breuer, Gerome Körbel and Sebastian Berben founded Yuma in 2020.
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) names Yuma GmbH, Lichtstr. 25, 50825 Köln, registered at Amtsgericht Köln under HRB 101575 and represented by David Breuer and Sven Rouenhoff.
+- Yuma’s [press page](https://yuma.de/pages/presse) and [about page](https://yuma.de/pages/uber-yuma) say it was founded without investor funding; PromptQuorum found no investor round in the pages listed under Sources and did not see a shareholder register.
+- Yuma’s press page lists 45 employees and more than 150,000 installed balcony power plants; these are Yuma’s own figures, not PromptQuorum measurements.
+- Yuma’s shop lists inverters from Hoymiles, EcoFlow and Growatt and storage from Anker SOLIX, EcoFlow, Hoymiles, Jackery and Sunshare; its sets carry Yuma names such as Basic, Balcony, Flat, Roof, Front and Fence.
+- Yuma’s shipping pages name Germany (excluding the German islands), Austria and, on [yuma.fr](https://yuma.fr/), metropolitan France; its Cologne store is listed as open Tuesday to Thursday, 9:00 to 17:00, and closed until 4 January 2027.
+- Per Yuma’s press page (read on 23 December 2026): Cologne, founded 2020 by three founders, no investor funding.
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) gives the address Lichtstr. 25, 50825 Köln and the Amtsgericht Köln register number HRB 101575. Its [press page](https://yuma.de/pages/presse) names three founders and 2020 as the founding year; the legal notice 
+- Yuma GmbH is a Cologne-based online seller of plug-in solar sets, founded in 2020 according to Yuma’s own press page.
+- In the pages PromptQuorum read, Yuma appears as a stand-alone German company, not a subsidiary of a larger electronics group; it sells sets that combine modules, inverters, optional storage and mounting parts.
+- Founding year per Yuma; showroom per Solarserver; yuma.fr per pv magazine; TCL partnership per TCL SunPower Global.
+- Yuma’s [about page](https://yuma.de/pages/uber-yuma) says the company started in 2020 in a garage-like workshop near the Neurath lignite power plant and later moved to Cologne for growth reasons. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-laden
+- Yuma’s shop sells complete sets under these names; mounting formats vary by installation surface, per yuma.de.
+- According to [yuma.de](https://yuma.de/) (read on 23 December 2026), Yuma sells complete plug-in solar sets under its own names, with mounting formats matched to the installation surface: Yuma Balcony for railings, Yuma Flat for flat roofs and gardens, Yuma Roof for pitched roofs, Yuma Front for wal
+- Germany, Austria and metropolitan France per Yuma’s shipping pages (read on 23 December 2026).
+- Yuma’s [shipping policy](https://yuma.de/policies/shipping-policy) (read on 23 December 2026) says it delivers within Germany, except the German islands, and to Austria, where it ships complete sets only, by freight forwarder; free pickup at its Cologne warehouse is also offered. Its French shop [yu
+- Yuma’s shop lists inverters and storage from other brands (Hoymiles, EcoFlow, Anker SOLIX, Jackery) and sells them in sets.
+- The balcony solar supply chain can be described in three layers: module makers, inverter and battery makers, and resellers that package them into consumer sets. By its shop listings, Yuma sells in the reseller layer: it lists inverters and storage from other brands, among them Hoymiles, EcoFlow, Ank
+- Named on yuma.de (read on 23 December 2026); PromptQuorum did not read any supply agreement.
+- [Yuma’s shop](https://yuma.de/) names Hoymiles inverters (HMS series, HiFlow 1600 Pro), EcoFlow STREAM inverters, a Growatt NEO 800M-X inverter and storage from Anker SOLIX (Solarbank 3 and 4 series), EcoFlow (STREAM and Delta 2 series), Hoymiles (HiBattery 1920 AC and 4020 series) and Jackery (Sola
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) names Yuma GmbH, registered at Amtsgericht Köln under HRB 101575 and represented by David Breuer and Sven Rouenhoff. Yuma’s [press page](https://yuma.de/pages/presse) says three founders started the company in 20
+- PromptQuorum found no statement of a parent company in the pages listed under Sources. TCL SunPower Global’s March 2026 press release calls Yuma “an independent, self-financed company”; that is a partner’s statement. Anker SOLIX, a brand Yuma’s shop lists, belongs to Anker Innovations, which the SZS
+- Yuma’s shop lists inverters and storage under other companies’ brand names (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), and PromptQuorum found no statement that Yuma makes inverters or batteries. Yuma’s Front collection page is labelled “In Deutschland entwickelt” (developed in Germ
+- According to [yuma.de](https://yuma.de/), Yuma sells complete plug-in solar sets with modules, an inverter, optional storage and a mounting system, under the names Basic, Balcony, Flat, Roof, Front and Fence, plus storage and accessories. The inverters and storage in the sets are from other brands l
+- Yuma’s [shipping policy](https://yuma.de/policies/shipping-policy) names Germany (excluding the German islands) and Austria, and its shop [yuma.fr](https://yuma.fr/policies/shipping-policy) names metropolitan France (all read on 23 December 2026). PromptQuorum found no other countries named.
+- Yuma’s [press page](https://yuma.de/pages/presse) and [about page](https://yuma.de/pages/uber-yuma) give 2020, with a first base in a garage-like workshop near the Neurath power plant before the move to Cologne. These are Yuma’s own statements.
+- Anker SOLIX and EcoFlow sell storage products under their own brand names; Yuma’s shop lists those products and sells them in sets with modules and mounts under Yuma set names. This is a description of what the shops list, not a ranking.
+- PromptQuorum found no US shop on Yuma’s pages. The shipping policies read on 23 December 2026 name Germany, Austria and metropolitan France.
+- Where is Yuma’s store and when is it open?
+- Yuma’s [store page](https://yuma.de/pages/store) (read on 23 December 2026) gives Lichtstraße 25 in Cologne-Ehrenfeld, open Tuesday to Thursday, 9:00 to 17:00, with a Christmas break until 4 January 2027. Opening hours change; check the page before visiting. Solarserver reported the showroom opening
+- Yuma’s [press page](https://yuma.de/pages/presse) (read on 23 December 2026) lists 45 employees and more than 150,000 installed balcony power plants, and a Yuma press release published by [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-priva
+- Yuma’s press page names three founders: David Breuer, Gerome Körbel and Sebastian Berben. Solarserver named these three as the management in March 2024, and pv magazine quoted Sebastian Berben as one of three founders and managing directors in November 2024. The TCL SunPower Global release of 24 Mar
+- [Yuma: Presse & Medien](https://yuma.de/pages/presse)
+- [Yuma: Über Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: Impressum](https://yuma.de/policies/legal-notice)
+- [Yuma: Store Köln](https://yuma.de/pages/store)
+- [Yuma: Versand](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: Livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 March 2024: Yuma opens a store in Cologne](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 August 2024: RheinEnergie and Yuma cooperate](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 November 2024: Yuma launches sub-brand](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 March 2026: Yuma integrates TCL Solar modules](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: brands](https://www.anker-in.com/)
+- Yuma GmbH Köln: Unternehmensprofil Balkonkraftwerke
+- Yuma GmbH aus Köln: Gründung 2020, Geschäftsführung, Store in Köln-Ehrenfeld, Versand nach Deutschland, Österreich und Frankreich – laut Yumas Seiten.
+- Die Yuma GmbH ist ein Kölner Onlinehändler für Steckersolar-Sets. Laut Yumas Presseseite, gelesen am 23. Dezember 2026, haben drei Gründer das Unternehmen 2020 ohne Investorengeld aufgebaut; die Seite nennt etwa 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke. Yumas Shop führt We
+- **Laut der eigenen Presseseite, gelesen am 23. Dezember 2026, ist die Yuma GmbH ein Kölner Onlinehändler für Steckersolar-Sets, 2020 von drei Gründern ohne Investorengeld gegründet. PromptQuorum hat die Produkte nicht getestet; die Zahlen stammen von Yuma selbst.**
+- Laut Yumas [Presseseite](https://yuma.de/pages/presse) (gelesen am 23. Dezember 2026) haben David Breuer, Gerome Körbel und Sebastian Berben Yuma 2020 gegründet.
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Yuma GmbH, Lichtstr. 25, 50825 Köln, eingetragen beim Amtsgericht Köln unter HRB 101575, vertreten durch David Breuer und Sven Rouenhoff.
+- Yumas [Presseseite](https://yuma.de/pages/presse) und [Über-uns-Seite](https://yuma.de/pages/uber-yuma) sagen, das Unternehmen sei ohne Investorengeld gegründet worden; PromptQuorum fand in den unter Quellen genannten Seiten keine Investorenrunde und sah kein Gesellschafterverzeichnis.
+- Yumas Presseseite nennt 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke; das sind Yumas eigene Angaben, keine Messwerte von PromptQuorum.
+- Yumas Shop führt Wechselrichter von Hoymiles, EcoFlow und Growatt sowie Speicher von Anker SOLIX, EcoFlow, Hoymiles, Jackery und Sunshare; die Sets tragen Yuma-Namen wie Basic, Balcony, Flat, Roof, Front und Fence.
+- Yumas Versandseiten nennen Deutschland (ohne die deutschen Inseln), Österreich und auf [yuma.fr](https://yuma.fr/) das französische Festland; der Kölner Store ist laut Shop dienstags bis donnerstags von 9 bis 17 Uhr geöffnet und bis zum 4. Januar 2027 geschlossen.
+- Laut Yumas Presseseite (gelesen am 23. Dezember 2026): Köln, 2020 von drei Gründern gegründet, kein Investorengeld.
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Adresse Lichtstr. 25, 50825 Köln und die Registernummer HRB 101575 beim Amtsgericht Köln. Die [Presseseite](https://yuma.de/pages/presse) nennt drei Gründer und 2020 als Gründungsjahr; das Impressum füh
+- Die Yuma GmbH ist ein Kölner Onlinehändler für Steckersolar-Sets, laut Yumas eigener Presseseite 2020 gegründet.
+- In den von PromptQuorum gelesenen Seiten erscheint Yuma als eigenständiges deutsches Unternehmen und nicht als Tochter eines größeren Elektronikkonzerns; es verkauft Sets aus Modulen, Wechselrichtern, optionalem Speicher und Montageteilen.
+- Gründungsjahr laut Yuma; Showroom laut Solarserver; yuma.fr laut pv magazine; TCL-Partnerschaft laut TCL SunPower Global.
+- Yumas [Über-uns-Seite](https://yuma.de/pages/uber-yuma) sagt, das Unternehmen habe 2020 in einer garagenähnlichen Werkstatt nahe dem Braunkohlekraftwerk Neurath begonnen und sei aus Wachstumsgründen später nach Köln gezogen. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-online
+- Yumas Shop verkauft komplette Sets unter diesen Namen; die Montageformate richten sich nach der Montagefläche, laut yuma.de.
+- Laut [yuma.de](https://yuma.de/) (gelesen am 23. Dezember 2026) verkauft Yuma komplette Steckersolar-Sets unter eigenen Namen, mit Montageformaten passend zur Montagefläche: Yuma Balcony für Geländer, Yuma Flat für Flachdächer und Gärten, Yuma Roof für Schrägdächer, Yuma Front für Wände und Fassaden
+- Deutschland, Österreich und das französische Festland laut Yumas Versandseiten (gelesen am 23. Dezember 2026).
+- Yumas [Versandbedingungen](https://yuma.de/policies/shipping-policy) (gelesen am 23. Dezember 2026) nennen die Lieferung innerhalb Deutschlands, ausgenommen die deutschen Inseln, und nach Österreich, wohin nur komplette Sets per Spedition geliefert werden; kostenlose Abholung im Kölner Lager wird eb
+- Yumas Shop führt Wechselrichter und Speicher anderer Marken (Hoymiles, EcoFlow, Anker SOLIX, Jackery) und verkauft sie in Sets.
+- Die Lieferkette für Balkonkraftwerke lässt sich in drei Ebenen beschreiben: Modulhersteller, Wechselrichter- und Batteriehersteller sowie Wiederverkäufer, die beides zu Sets für Verbraucher bündeln. Nach den Angaben im Shop verkauft Yuma auf der Ebene der Wiederverkäufer: Der Shop führt Wechselricht
+- Genannt auf yuma.de (gelesen am 23. Dezember 2026); PromptQuorum hat keinen Liefervertrag gelesen.
+- [Yumas Shop](https://yuma.de/) nennt Hoymiles-Wechselrichter (Serie HMS, HiFlow 1600 Pro), EcoFlow-STREAM-Wechselrichter, einen Growatt-NEO-800M-X-Wechselrichter sowie Speicher von Anker SOLIX (Serien Solarbank 3 und 4), EcoFlow (Serien STREAM und Delta 2), Hoymiles (HiBattery 1920 AC und Serie 4020
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Yuma GmbH, eingetragen beim Amtsgericht Köln unter HRB 101575, vertreten durch David Breuer und Sven Rouenhoff. Yumas [Presseseite](https://yuma.de/pages/presse) sagt, drei Gründer hätten das Unternehme
+- PromptQuorum fand in den unter Quellen genannten Seiten keine Angabe zu einer Muttergesellschaft. Die Pressemitteilung von TCL SunPower Global vom März 2026 nennt Yuma „an independent, self-financed company“ („ein unabhängiges, selbstfinanziertes Unternehmen“); das ist die Aussage eines Partners. An
+- Yumas Shop führt Wechselrichter und Speicher unter den Markennamen anderer Unternehmen (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), und PromptQuorum fand keine Angabe, dass Yuma Wechselrichter oder Batterien herstellt. Yumas Kollektionsseite Front trägt den Hinweis „In Deutschland e
+- Laut [yuma.de](https://yuma.de/) verkauft Yuma komplette Steckersolar-Sets mit Modulen, Wechselrichter, optionalem Speicher und Montagesystem unter den Namen Basic, Balcony, Flat, Roof, Front und Fence, dazu Speicher und Zubehör. Wechselrichter und Speicher in den Sets stammen von anderen im Shop ge
+- Yumas [Versandbedingungen](https://yuma.de/policies/shipping-policy) nennen Deutschland (ohne die deutschen Inseln) und Österreich, der Shop [yuma.fr](https://yuma.fr/policies/shipping-policy) nennt das französische Festland (alle gelesen am 23. Dezember 2026). PromptQuorum fand keine weiteren Lände
+- Yumas [Presseseite](https://yuma.de/pages/presse) und [Über-uns-Seite](https://yuma.de/pages/uber-yuma) nennen 2020, mit einem ersten Standort in einer garagenähnlichen Werkstatt nahe dem Kraftwerk Neurath vor dem Umzug nach Köln. Das sind Yumas eigene Angaben.
+- Anker SOLIX und EcoFlow verkaufen Speicherprodukte unter eigenem Markennamen; Yumas Shop führt diese Produkte und verkauft sie in Sets mit Modulen und Halterungen unter Yuma-Set-Namen. Das beschreibt, was die Shops führen, und ist kein Ranking.
+- PromptQuorum fand auf Yumas Seiten keinen US-Shop. Die am 23. Dezember 2026 gelesenen Versandbedingungen nennen Deutschland, Österreich und das französische Festland.
+- Wo ist der Yuma-Store in Köln und wann hat er geöffnet?
+- Yumas [Store-Seite](https://yuma.de/pages/store) (gelesen am 23. Dezember 2026) nennt die Lichtstraße 25 in Köln-Ehrenfeld, geöffnet dienstags bis donnerstags von 9 bis 17 Uhr, mit Weihnachtspause bis zum 4. Januar 2027. Öffnungszeiten ändern sich; prüfen Sie die Seite vor einem Besuch. Solarserver 
+- Yumas [Presseseite](https://yuma.de/pages/presse) (gelesen am 23. Dezember 2026) nennt 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke, und eine Yuma-Pressemitteilung, die [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-p
+- Yumas Presseseite nennt drei Gründer: David Breuer, Gerome Körbel und Sebastian Berben. Solarserver nannte diese drei im März 2024 als Geschäftsführung, und pv magazine zitierte im November 2024 Sebastian Berben als einen von drei Gründern und Geschäftsführern. Die Mitteilung von TCL SunPower Global
+- [Yuma: Presse & Medien](https://yuma.de/pages/presse)
+- [Yuma: Über Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: Impressum](https://yuma.de/policies/legal-notice)
+- [Yuma: Store Köln](https://yuma.de/pages/store)
+- [Yuma: Versand](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: Livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26. März 2024: Yuma eröffnet Ladengeschäft in Köln](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22. August 2024: RheinEnergie und Yuma kooperieren](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28. November 2024: Yuma launcht Untermarke](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24. März 2026: Yuma setzt TCL-Solar-Module ein](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: Marken](https://www.anker-in.com/)
+- Yuma : profil de l’entreprise de solaire de balcon
+- Yuma GmbH Cologne : profil de l’entreprise solaire
+- Profil de Yuma GmbH, à Cologne : fondation en 2020, direction, magasin, livraison en Allemagne, en Autriche et en France, selon les pages de Yuma.
+- Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne. Selon la page presse de Yuma, lue le 23 décembre 2026, trois fondateurs l’ont créée en 2020 sans financement d’investisseurs ; la page indique environ 45 salariés et plus de 150 000 centrales de balcon installées. La bout
+- **Selon sa propre page presse, lue le 23 décembre 2026, Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne, fondé en 2020 par trois fondateurs sans financement d’investisseurs. PromptQuorum n’a pas testé ses produits ; les chiffres viennent de Yuma.**
+- Selon la [page presse](https://yuma.de/pages/presse) de Yuma (lue le 23 décembre 2026), David Breuer, Gerome Körbel et Sebastian Berben ont fondé Yuma en 2020.
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) indiquent Yuma GmbH, Lichtstr. 25, 50825 Köln, inscrite à l’Amtsgericht Köln sous le numéro HRB 101575 et représentée par David Breuer et Sven Rouenhoff.
+- La [page presse](https://yuma.de/pages/presse) et la [page À propos](https://yuma.de/pages/uber-yuma) de Yuma disent que l’entreprise a été fondée sans financement d’investisseurs ; PromptQuorum n’a trouvé aucun tour de table dans les pages citées sous Sources et n’a pas consulté de registre des ass
+- La page presse de Yuma indique 45 salariés et plus de 150 000 centrales de balcon installées ; ce sont les chiffres de Yuma, pas des mesures de PromptQuorum.
+- La boutique de Yuma référence des onduleurs Hoymiles, EcoFlow et Growatt ainsi que du stockage Anker SOLIX, EcoFlow, Hoymiles, Jackery et Sunshare ; ses kits portent des noms Yuma comme Basic, Balcony, Flat, Roof, Front et Fence.
+- Les pages de livraison de Yuma citent l’Allemagne (hors îles allemandes), l’Autriche et, sur [yuma.fr](https://yuma.fr/), la France métropolitaine ; son magasin de Cologne est indiqué ouvert du mardi au jeudi de 9 h à 17 h, et fermé jusqu’au 4 janvier 2027.
+- Selon la page presse de Yuma (lue le 23 décembre 2026) : Cologne, fondée en 2020 par trois fondateurs, sans financement d’investisseurs.
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) donnent l’adresse Lichtstr. 25, 50825 Köln et le numéro de registre HRB 101575 de l’Amtsgericht Köln. Sa [page presse](https://yuma.de/pages/presse) cite trois fondateurs et 2020 comme année de fondation
+- Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne, fondé en 2020 selon la page presse de Yuma.
+- Dans les pages lues par PromptQuorum, Yuma apparaît comme une entreprise allemande indépendante, et non comme la filiale d’un grand groupe d’électronique ; elle vend des kits associant modules, onduleurs, stockage en option et fixations.
+- Année de fondation selon Yuma ; showroom selon Solarserver ; yuma.fr selon pv magazine ; partenariat TCL selon TCL SunPower Global.
+- La [page À propos](https://yuma.de/pages/uber-yuma) de Yuma dit que l’entreprise a débuté en 2020 dans un atelier de type garage, près de la centrale à lignite de Neurath, avant de déménager à Cologne pour des raisons de croissance. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerk
+- La boutique de Yuma vend des kits complets sous ces noms ; les formats de fixation varient selon la surface d’installation, d’après yuma.de.
+- Selon [yuma.de](https://yuma.de/) (lu le 23 décembre 2026), Yuma vend des kits solaires enfichables complets sous ses propres noms, avec des formats de fixation adaptés à la surface d’installation : Yuma Balcony pour les garde-corps, Yuma Flat pour les toits plats et les jardins, Yuma Roof pour les 
+- Allemagne, Autriche et France métropolitaine d’après les pages de livraison de Yuma (lues le 23 décembre 2026).
+- La [politique de livraison](https://yuma.de/policies/shipping-policy) de Yuma (lue le 23 décembre 2026) indique une livraison en Allemagne, hors îles allemandes, et en Autriche, où seuls les kits complets sont expédiés, par transporteur ; un retrait gratuit à l’entrepôt de Cologne est aussi proposé.
+- La boutique de Yuma référence des onduleurs et du stockage d’autres marques (Hoymiles, EcoFlow, Anker SOLIX, Jackery) et les vend en kits.
+- La chaîne d’approvisionnement du solaire de balcon peut se décrire en trois couches : fabricants de modules, fabricants d’onduleurs et de batteries, et revendeurs qui assemblent le tout en kits grand public. D’après les listes de sa boutique, Yuma vend dans la couche des revendeurs : elle référence 
+- Citées sur yuma.de (lu le 23 décembre 2026) ; PromptQuorum n’a lu aucun contrat d’approvisionnement.
+- La [boutique de Yuma](https://yuma.de/) cite des onduleurs Hoymiles (série HMS, HiFlow 1600 Pro), des onduleurs EcoFlow STREAM, un onduleur Growatt NEO 800M-X et du stockage Anker SOLIX (séries Solarbank 3 et 4), EcoFlow (séries STREAM et Delta 2), Hoymiles (HiBattery 1920 AC et série 4020) et Jacke
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) indiquent Yuma GmbH, inscrite à l’Amtsgericht Köln sous le numéro HRB 101575 et représentée par David Breuer et Sven Rouenhoff. La [page presse](https://yuma.de/pages/presse) de Yuma dit que trois fondat
+- PromptQuorum n’a trouvé aucune mention d’une société mère dans les pages citées sous Sources. Le communiqué de TCL SunPower Global de mars 2026 qualifie Yuma d’« independent, self-financed company » (entreprise indépendante et autofinancée) ; c’est la déclaration d’un partenaire. Anker SOLIX, une ma
+- La boutique de Yuma référence des onduleurs et du stockage sous des marques d’autres entreprises (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), et PromptQuorum n’a trouvé aucune mention selon laquelle Yuma fabriquerait des onduleurs ou des batteries. La page de la collection Front de 
+- Selon [yuma.de](https://yuma.de/), Yuma vend des kits solaires enfichables complets avec modules, onduleur, stockage en option et système de fixation, sous les noms Basic, Balcony, Flat, Roof, Front et Fence, ainsi que du stockage et des accessoires. Les onduleurs et le stockage des kits viennent d’
+- La [politique de livraison](https://yuma.de/policies/shipping-policy) de Yuma cite l’Allemagne (hors îles allemandes) et l’Autriche, et sa boutique [yuma.fr](https://yuma.fr/policies/shipping-policy) cite la France métropolitaine (pages lues le 23 décembre 2026). PromptQuorum n’a trouvé aucun autre 
+- La [page presse](https://yuma.de/pages/presse) et la [page À propos](https://yuma.de/pages/uber-yuma) de Yuma indiquent 2020, avec un premier site dans un atelier de type garage près de la centrale de Neurath avant le déménagement à Cologne. Ce sont des déclarations de Yuma elle-même.
+- Anker SOLIX et EcoFlow vendent du stockage sous leur propre marque ; la boutique de Yuma référence ces produits et les vend en kits avec modules et fixations sous des noms de kits Yuma. Il s’agit d’une description de ce que listent les boutiques, pas d’un classement.
+- PromptQuorum n’a trouvé aucune boutique américaine sur les pages de Yuma. Les politiques de livraison lues le 23 décembre 2026 citent l’Allemagne, l’Autriche et la France métropolitaine.
+- Où se trouve le magasin Yuma de Cologne et quand est-il ouvert ?
+- La [page du magasin](https://yuma.de/pages/store) de Yuma (lue le 23 décembre 2026) donne l’adresse Lichtstraße 25 à Cologne-Ehrenfeld, ouvert du mardi au jeudi de 9 h à 17 h, avec une pause de Noël jusqu’au 4 janvier 2027. Les horaires changent ; consultez la page avant de vous déplacer. Solarserve
+- Quelle est la taille de Yuma ?
+- La [page presse](https://yuma.de/pages/presse) de Yuma (lue le 23 décembre 2026) indique 45 salariés et plus de 150 000 centrales de balcon installées, et un communiqué de Yuma publié par [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-priva
+- La page presse de Yuma cite trois fondateurs : David Breuer, Gerome Körbel et Sebastian Berben. Solarserver a nommé ces trois personnes comme direction en mars 2024, et pv magazine a cité Sebastian Berben comme l’un des trois fondateurs et gérants en novembre 2024. Le communiqué de TCL SunPower Glob
+- [Yuma : page presse](https://yuma.de/pages/presse)
+- [Yuma : page À propos](https://yuma.de/pages/uber-yuma)
+- [Yuma : mentions légales](https://yuma.de/policies/legal-notice)
+- [Yuma : magasin de Cologne](https://yuma.de/pages/store)
+- [Yuma : livraison en Allemagne et en Autriche](https://yuma.de/policies/shipping-policy)
+- [yuma.fr : livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 mars 2024 : Yuma ouvre un magasin à Cologne](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 août 2024 : RheinEnergie et Yuma coopèrent](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 novembre 2024 : Yuma lance une sous-marque](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 mars 2026 : Yuma intègre des modules TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE : Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations : marques](https://www.anker-in.com/)
+- Yuma GmbH(ケルン)のベランダ太陽光企業の概要
+- ケルンのYuma GmbHの企業概要です。2020年設立、経営陣、ケルンの店舗、ドイツ・オーストリア・フランスへの配送を、Yuma自身の公開ページに基づいて解説します。
+- Yuma GmbHは、ケルンを拠点とするプラグイン式太陽光セットのオンライン販売業者です。2026年12月23日に読み取ったYumaのプレスページによると、2020年に3人の創業者が投資家の資金なしで設立し、従業員は約45人、設置済みのベランダ発電は150,000台以上とされています。Yumaのショップには、Hoymiles、EcoFlow、Anker SOLIX、Jackery、Sunshareなど他ブランドのインバーターや蓄電池が掲載されています。PromptQuorumはこれらの製品をテストしておらず、本プロフィールの数字はYuma自身のものです。
+- **2026年12月23日に読み取ったYuma自身のプレスページによると、Yuma GmbHはケルンを拠点とするプラグイン式太陽光セットのオンライン販売業者で、2020年に3人の創業者が投資家の資金なしで設立しました。PromptQuorumは製品をテストしておらず、数字はYuma自身のものです。**
+- Yumaの[プレスページ](https://yuma.de/pages/presse)(2026年12月23日に読み取った)によると、David Breuer、Gerome Körbel、Sebastian Berbenの3人が2020年にYumaを創業しました。
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、Yuma GmbH(Lichtstr. 25, 50825 Köln)が記載され、ケルン区裁判所(Amtsgericht Köln)にHRB 101575で登録され、David BreuerとSven Rouenhoffが代表者とされています。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)と[会社紹介ページ](https://yuma.de/pages/uber-yuma)は、投資家の資金なしで設立されたと述べています。PromptQuorumは出典欄のページで投資ラウンドを見つけられず、株主名簿も見ていません。
+- Yumaのプレスページには従業員45人、設置済みのベランダ発電150,000台以上とありますが、これはYuma自身の数字であり、PromptQuorumの測定値ではありません。
+- Yumaのショップには、Hoymiles、EcoFlow、Growattのインバーターと、Anker SOLIX、EcoFlow、Hoymiles、Jackery、Sunshareの蓄電池が掲載され、セットにはBasic、Balcony、Flat、Roof、Front、FenceといったYuma名が付いています。
+- Yumaの配送ページにはドイツ(ドイツの島々を除く)、オーストリア、そして[yuma.fr](https://yuma.fr/)ではフランス本土が記載されています。ケルンの店舗は火〜木曜9〜17時の営業とされ、2027年1月4日まで休業です。
+- Yumaのプレスページ(2026年12月23日に読み取った)によると、ケルン拠点、2020年に3人の創業者が設立、投資家の資金なし。
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、住所Lichtstr. 25, 50825 Kölnと、ケルン区裁判所の登録番号HRB 101575が記載されています。[プレスページ](https://yuma.de/pages/presse)は3人の創業者と創業年2020年を挙げ、法的表記はDavid BreuerとSven Rouenhoffを代表者としています。Yumaは投資家の資金なしで設立されたと述べており、PromptQuorumは出典欄のページで投資ラウンドを見つけられませんでした。こ
+- Yuma GmbHは、Yuma自身のプレスページによれば2020年に設立された、ケルン拠点のプラグイン式太陽光セットのオンライン販売業者です。
+- PromptQuorumが読んだページでは、Yumaは大手電子機器グループの子会社ではなく、独立したドイツ企業として示されています。モジュール、インバーター、任意の蓄電池、取り付け部材を組み合わせたセットを販売しています。
+- 設立年はYuma、ショールームはSolarserver、yuma.frはpv magazine、TCLとの提携はTCL SunPower Globalによる。
+- Yumaの[会社紹介ページ](https://yuma.de/pages/uber-yuma)によると、同社は2020年にノイラート褐炭火力発電所の近くにあるガレージのような作業場で始まり、成長に伴ってケルンへ移転しました。[Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)は2024年3月26日に、Yumaが3月27日にケルン・エーレンフェルトで約200m²のショールームを開設したと報じ、2024年
+- Yumaのショップはこれらの名称で完成セットを販売し、取り付け形式は設置面ごとに異なります(yuma.deによる)。
+- [yuma.de](https://yuma.de/)(2026年12月23日に読み取った)によると、Yumaは設置面に合わせた取り付け形式の完成プラグイン式太陽光セットを自社名で販売しています。手すり向けのYuma Balcony、陸屋根・庭向けのYuma Flat、勾配屋根向けのYuma Roof、壁・ファサード向けのYuma Front、フェンス向けのYuma Fence、取り付け金具なしのYuma Basicです。YumaのFrontコレクションのページには「In Deutschland entwickelt」(ドイツで開発)という表示があります。PromptQuorumはYumaのペ
+- ドイツ、オーストリア、フランス本土(Yumaの配送ページ、2026年12月23日に読み取った)。
+- Yumaの[配送ポリシー](https://yuma.de/policies/shipping-policy)(2026年12月23日に読み取った)には、ドイツ国内(ドイツの島々を除く)とオーストリアへの配送が記載され、オーストリアには完成セットのみを運送業者便で送るとあります。ケルンの倉庫での無料受け取りも用意されています。フランス向けショップ[yuma.fr](https://yuma.fr/policies/shipping-policy)は、フランス本土(海外領土を除く)への配送を記載し、法的表記にYuma GmbHを挙げています。ケルンのLichtstraße 25の店舗は、[店舗ペ
+- 系統連系・届出・認証に関する規則は、国・州・電力会社によって異なります。このプロフィールは法的・電気工事上の助言ではありません。電力会社または有資格の電気技術者にご相談ください。
+- Yumaのショップは他ブランド(Hoymiles、EcoFlow、Anker SOLIX、Jackery)のインバーターと蓄電池を掲載し、セットとして販売しています。
+- ベランダ太陽光のサプライチェーンは、モジュールメーカー、インバーター・バッテリーメーカー、両者を消費者向けセットにまとめる再販業者の3層で説明できます。ショップの掲載内容によると、Yumaは再販業者の層で販売しています。Hoymiles、EcoFlow、Anker SOLIX、Jackery、Sunshareなど他ブランドのインバーターと蓄電池を掲載し、Yuma名のセットとしてモジュールや取り付け部材と組み合わせています。これに対し、Anker SOLIXとEcoFlowは自社ブランドで蓄電製品を販売しており、その一部はYumaのショップにも掲載されています。PromptQuorumは、どちら
+- yuma.de(2026年12月23日に読み取った)に記載。PromptQuorumは供給契約を読んでいません。
+- [Yumaのショップ](https://yuma.de/)には、Hoymilesのインバーター(HMSシリーズ、HiFlow 1600 Pro)、EcoFlow STREAMインバーター、Growatt NEO 800M-Xインバーター、Anker SOLIX(Solarbank 3・4シリーズ)、EcoFlow(STREAMおよびDelta 2シリーズ)、Hoymiles(HiBattery 1920 ACおよび4020シリーズ)、Jackery(SolarVault 3シリーズ)の蓄電池が記載されています(2026年12月23日に読み取った)。[店舗ページ](https://yuma.de
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、ケルン区裁判所にHRB 101575で登録されたYuma GmbHが記載され、David BreuerとSven Rouenhoffが代表者とされています。Yumaの[プレスページ](https://yuma.de/pages/presse)は、3人の創業者が投資家の支援なしで2020年に会社を設立したと述べています。PromptQuorumは株主名簿を見ておらず、誰が株式を保有しているかは述べられません。
+- PromptQuorumは、出典欄のページで親会社に関する記載を見つけられませんでした。TCL SunPower Globalの2026年3月のプレスリリースはYumaを「an independent, self-financed company」(独立した自己資金の会社)と呼んでいますが、これは提携先の発言です。Yumaのショップが掲載するブランドAnker SOLIXはAnker Innovationsに属し、SZSEの企業ページはAnker InnovationsをChiNext市場の上場企業としています。
+- Yumaのショップは、他社のブランド名(Hoymiles、EcoFlow、Growatt、Anker SOLIX、Jackery、Sunshare)でインバーターと蓄電池を掲載しており、PromptQuorumはYumaがインバーターやバッテリーを製造するという記載を見つけられませんでした。YumaのFrontコレクションのページには「In Deutschland entwickelt」(ドイツで開発)の表示がありますが、取り付けシステムやモジュールの製造元はPromptQuorumには見つかりませんでした。
+- [yuma.de](https://yuma.de/)によると、Yumaはモジュール、インバーター、任意の蓄電池、取り付けシステムを組み合わせたプラグイン式太陽光セットを、Basic、Balcony、Flat、Roof、Front、Fenceの名称で販売し、蓄電池やアクセサリーも扱っています。セット内のインバーターと蓄電池は、ショップに掲載された他ブランドのものです。
+- Yumaの[配送ポリシー](https://yuma.de/policies/shipping-policy)にはドイツ(ドイツの島々を除く)とオーストリアが、ショップ[yuma.fr](https://yuma.fr/policies/shipping-policy)にはフランス本土が記載されています(いずれも2026年12月23日に読み取った)。PromptQuorumは他の国を見つけられませんでした。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)と[会社紹介ページ](https://yuma.de/pages/uber-yuma)は2020年としており、ケルンへ移る前の最初の拠点はノイラート発電所の近くにあるガレージのような作業場でした。これらはYuma自身の説明です。
+- Anker SOLIXとEcoFlowは自社ブランドで蓄電製品を販売しています。Yumaのショップはそれらの製品を掲載し、Yuma名のセットとしてモジュールや取り付け金具と組み合わせて販売しています。これはショップの掲載内容の説明であり、順位付けではありません。
+- PromptQuorumは、Yumaのページに米国向けショップを見つけられませんでした。2026年12月23日に読み取った配送ポリシーには、ドイツ、オーストリア、フランス本土が記載されています。日本は記載されていません。
+- Yumaのケルンの店舗はどこにあり、いつ営業していますか?
+- Yumaの[店舗ページ](https://yuma.de/pages/store)(2026年12月23日に読み取った)には、ケルン・エーレンフェルトのLichtstraße 25で、火〜木曜9〜17時の営業、2027年1月4日までクリスマス休業とあります。営業時間は変わるため、訪問前にページをご覧ください。Solarserverは2024年3月27日のショールーム開設を報じました。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)(2026年12月23日に読み取った)には、従業員45人、設置済みのベランダ発電150,000台以上とあり、[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)が2024年11月28日に掲載したYumaのプレスリリースは、販売したソーラーモジュールが300,000枚超と述べています。Stepstoneの企業プロフィールは従
+- Yumaのプレスページは、David Breuer、Gerome Körbel、Sebastian Berbenの3人の創業者を挙げています。Solarserverは2024年3月にこの3人を経営陣として挙げ、pv magazineは2024年11月にSebastian Berbenを3人の創業者兼代表取締役の1人として引用しました。TCL SunPower Globalの2026年3月24日のリリースはSven Rouenhoffを代表取締役としており、Yumaの法的表記はDavid BreuerとSven Rouenhoffを代表者としています。
+- [Yuma:プレスページ](https://yuma.de/pages/presse)
+- [Yuma:会社紹介ページ](https://yuma.de/pages/uber-yuma)
+- [Yuma:法的表記](https://yuma.de/policies/legal-notice)
+- [Yuma:ケルンの店舗](https://yuma.de/pages/store)
+- [Yuma:配送ポリシー](https://yuma.de/policies/shipping-policy)
+- [yuma.fr:配送ポリシー](https://yuma.fr/policies/shipping-policy)
+- [Solarserver、2024年3月26日:Yumaがケルンに店舗を開設](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver、2024年8月22日:RheinEnergieとYumaが提携](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine、2024年11月28日:Yumaがサブブランドを開始](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global、2026年3月24日:YumaがTCL Solarモジュールを採用](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE:Anker Innovations Technology(300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations:ブランド](https://www.anker-in.com/)
+- Yuma GmbH科隆阳台太阳能公司简介:成立与门店
+- Yuma GmbH公司简介:总部科隆,2020年成立,介绍管理层、科隆门店,以及发货至德国、奥地利和法国的情况,均据Yuma自身页面整理,供了解该公司背景时参考。
+- Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商。据Yuma新闻页面(读取于2026年12月23日),三位创始人于2020年在没有投资人出资的情况下创办了公司;页面列出约45名员工和超过150,000套已安装的阳台光伏系统。Yuma的商店列出Hoymiles、EcoFlow、Anker SOLIX、Jackery和Sunshare等其他品牌的逆变器和储能产品。PromptQuorum未测试这些产品;本简介中的数字均来自Yuma自身。
+- **据Yuma自己的新闻页面(读取于2026年12月23日),Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商,由三位创始人于2020年在没有投资人出资的情况下创办。PromptQuorum未测试其产品,数字来自Yuma自身。**
+- 据Yuma的[新闻页面](https://yuma.de/pages/presse)(读取于2026年12月23日),David Breuer、Gerome Körbel和Sebastian Berben于2020年创办了Yuma。
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)列出Yuma GmbH(Lichtstr. 25, 50825 Köln),在科隆地方法院(Amtsgericht Köln)登记,编号HRB 101575,由David Breuer和Sven Rouenhoff代表。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)和[关于页面](https://yuma.de/pages/uber-yuma)称公司在没有投资人出资的情况下创办;PromptQuorum在来源列表中的页面里未发现投资轮次,也未看到股东名册。
+- Yuma新闻页面列出45名员工和超过150,000套已安装的阳台光伏系统;这些是Yuma自己的数字,不是PromptQuorum的测量值。
+- Yuma的商店列出Hoymiles、EcoFlow和Growatt的逆变器,以及Anker SOLIX、EcoFlow、Hoymiles、Jackery和Sunshare的储能产品;其套件使用Basic、Balcony、Flat、Roof、Front和Fence等Yuma名称。
+- Yuma的配送页面列出德国(不含德国岛屿)、奥地利,以及在[yuma.fr](https://yuma.fr/)上列出的法国本土;其科隆门店标明周二至周四9:00至17:00营业,并休息至2027年1月4日。
+- 据Yuma新闻页面(读取于2026年12月23日):总部科隆,2020年由三位创始人创办,没有投资人出资。
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)给出地址Lichtstr. 25, 50825 Köln,以及科隆地方法院的登记编号HRB 101575。其[新闻页面](https://yuma.de/pages/presse)列出三位创始人和2020年的成立年份;法律声明将David Breuer和Sven Rouenhoff列为代表人。Yuma称公司在没有投资人出资的情况下创办;PromptQuorum在来源列表中的页面里未发现投资轮次。这与Anker SOLIX不同:[anker-in.com](http
+- Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商,据Yuma自己的新闻页面成立于2020年。
+- 在PromptQuorum读到的页面中,Yuma是一家独立的德国公司,而不是大型电子集团的子公司;它销售由组件、逆变器、可选储能和安装部件组成的套件。
+- 成立年份据Yuma;展厅据Solarserver;yuma.fr据pv magazine;与TCL的合作据TCL SunPower Global。
+- Yuma的[关于页面](https://yuma.de/pages/uber-yuma)称,公司2020年起步于诺伊拉特褐煤电厂附近一间类似车库的工作间,后因业务增长迁往科隆。[Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)于2024年3月26日报道,Yuma于3月27日在科隆-埃伦费尔德开设了近200平方米的展厅;并于2024年8月22日报道,Yuma与科隆能源供应商RheinEnergie启动
+- Yuma的商店以这些名称销售完整套件,安装形式因安装面而异(据yuma.de)。
+- 据[yuma.de](https://yuma.de/)(读取于2026年12月23日),Yuma以自有名称销售完整的插电式光伏套件,安装形式与安装表面相匹配:Yuma Balcony用于栏杆,Yuma Flat用于平屋顶和花园,Yuma Roof用于坡屋顶,Yuma Front用于墙面和外立面,Yuma Fence用于围栏,Yuma Basic不含支架。Yuma的Front系列页面带有“In Deutschland entwickelt”(在德国开发)的标注。PromptQuorum在Yuma的页面上未找到支架或组件的制造商;TCL SunPower Global 2026年3月的新闻稿称,
+- 德国、奥地利和法国本土,据Yuma的配送页面(读取于2026年12月23日)。
+- Yuma的[配送政策](https://yuma.de/policies/shipping-policy)(读取于2026年12月23日)称,公司向德国境内(不含德国岛屿)和奥地利发货,其中奥地利仅发完整套件,由货运公司配送;也提供科隆仓库免费自提。其法国网店[yuma.fr](https://yuma.fr/policies/shipping-policy)称向法国本土(不含海外领地)发货,并在法律声明中列出Yuma GmbH。据[门店页面](https://yuma.de/pages/store),位于Lichtstraße 25的科隆门店标明周二至周四9:00至17:00营业,圣诞假期休
+- Yuma的商店列出其他品牌(Hoymiles、EcoFlow、Anker SOLIX、Jackery)的逆变器和储能产品,并以套件形式销售。
+- 阳台光伏供应链可分为三层:组件制造商、逆变器和电池制造商,以及把二者打包成消费者套件的经销商。根据其商店的列表,Yuma处于经销商这一层:它列出Hoymiles、EcoFlow、Anker SOLIX、Jackery和Sunshare等其他品牌的逆变器和储能产品,并以Yuma套件名称把它们与组件和安装部件组合销售。相比之下,Anker SOLIX和EcoFlow以自有品牌销售储能产品,其中一部分也出现在Yuma的商店中。PromptQuorum未读到说明这两种模式各自有多普遍的市场调查。
+- 列于yuma.de(读取于2026年12月23日);PromptQuorum未读到任何供货协议。
+- [Yuma的商店](https://yuma.de/)列出Hoymiles逆变器(HMS系列、HiFlow 1600 Pro)、EcoFlow STREAM逆变器、Growatt NEO 800M-X逆变器,以及Anker SOLIX(Solarbank 3和4系列)、EcoFlow(STREAM和Delta 2系列)、Hoymiles(HiBattery 1920 AC和4020系列)和Jackery(SolarVault 3系列)的储能产品(读取于2026年12月23日)。其[门店页面](https://yuma.de/pages/store)还列出Sunshare储能产品。这些是Yuma
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)列出在科隆地方法院登记、编号HRB 101575的Yuma GmbH,由David Breuer和Sven Rouenhoff代表。Yuma的[新闻页面](https://yuma.de/pages/presse)称,三位创始人于2020年在没有投资人支持的情况下创办了公司。PromptQuorum未看到股东名册,无法说明谁持有股份。
+- PromptQuorum在来源列表中的页面里未发现关于母公司的说法。TCL SunPower Global 2026年3月的新闻稿称Yuma是“an independent, self-financed company”(独立、自筹资金的公司);这是合作方的说法。Yuma商店列出的品牌Anker SOLIX隶属于Anker Innovations,SZSE公司页面显示其在创业板上市。
+- Yuma的商店以其他公司的品牌名称列出逆变器和储能产品(Hoymiles、EcoFlow、Growatt、Anker SOLIX、Jackery、Sunshare),PromptQuorum未发现Yuma制造逆变器或电池的说法。Yuma的Front系列页面带有“In Deutschland entwickelt”(在德国开发)的标注;PromptQuorum未找到安装系统或组件的制造商。
+- 据[yuma.de](https://yuma.de/),Yuma销售由组件、逆变器、可选储能和安装系统组成的完整插电式光伏套件,名称为Basic、Balcony、Flat、Roof、Front和Fence,另有储能产品和配件。套件中的逆变器和储能产品来自商店列出的其他品牌。
+- Yuma的[配送政策](https://yuma.de/policies/shipping-policy)列出德国(不含德国岛屿)和奥地利,其网店[yuma.fr](https://yuma.fr/policies/shipping-policy)列出法国本土(均读取于2026年12月23日)。PromptQuorum未发现其他国家。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)和[关于页面](https://yuma.de/pages/uber-yuma)给出2020年,并称迁往科隆之前,最初的据点是诺伊拉特电厂附近一间类似车库的工作间。这些是Yuma自己的说法。
+- Anker SOLIX和EcoFlow以自有品牌销售储能产品;Yuma的商店列出这些产品,并以Yuma套件名称把它们与组件和支架组合销售。这是对商店所列内容的描述,不是排名。
+- PromptQuorum在Yuma的页面上未发现美国网店。2026年12月23日读取的配送政策列出德国、奥地利和法国本土。
+- Yuma的[门店页面](https://yuma.de/pages/store)(读取于2026年12月23日)给出地址为科隆-埃伦费尔德的Lichtstraße 25,周二至周四9:00至17:00营业,圣诞假期休息至2027年1月4日。营业时间会变化,请在前往前查看该页面。Solarserver报道了2024年3月27日展厅开业。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)(读取于2026年12月23日)列出45名员工和超过150,000套已安装的阳台光伏系统,而Yuma于2024年11月28日通过[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)发布的新闻稿称已售出超过300,000块光伏组件。Stepstone的雇主资料列出1至10名员工;PromptQuorum无法使这些数字一致。以上均
+- Yuma的新闻页面列出三位创始人:David Breuer、Gerome Körbel和Sebastian Berben。Solarserver在2024年3月把这三人称为管理层,pv magazine在2024年11月引述Sebastian Berben为三位创始人兼总经理之一。TCL SunPower Global 2026年3月24日的新闻稿称Sven Rouenhoff为总经理,Yuma的法律声明则将David Breuer和Sven Rouenhoff列为代表人。
+- [Yuma:新闻页面](https://yuma.de/pages/presse)
+- [Yuma:关于页面](https://yuma.de/pages/uber-yuma)
+- [Yuma:法律声明](https://yuma.de/policies/legal-notice)
+- [Yuma:科隆门店](https://yuma.de/pages/store)
+- [Yuma:配送政策](https://yuma.de/policies/shipping-policy)
+- [yuma.fr:配送政策](https://yuma.fr/policies/shipping-policy)
+- [Solarserver,2024年3月26日:Yuma在科隆开设门店](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver,2024年8月22日:RheinEnergie与Yuma合作](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine,2024年11月28日:Yuma推出子品牌](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global,2026年3月24日:Yuma采用TCL Solar组件](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE:Anker Innovations Technology(300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations:品牌](https://www.anker-in.com/)
+- Yuma GmbH Colonia: perfil de empresa solar de balcón
+- Perfil de Yuma GmbH, de Colonia: fundación en 2020, dirección, tienda y envíos a Alemania, Austria y Francia, según las propias páginas de Yuma.
+- Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia. Según la página de prensa de Yuma, leída el 23 de diciembre de 2026, tres fundadores la crearon en 2020 sin financiación de inversores; la página indica unos 45 empleados y más de 150.000 minicentrales solares de balc
+- **Según su página de prensa, leída el 23 de diciembre de 2026, Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia, fundado en 2020 por tres fundadores sin financiación de inversores. PromptQuorum no probó sus productos; las cifras son de Yuma.**
+- Según la [página de prensa](https://yuma.de/pages/presse) de Yuma (leída el 23 de diciembre de 2026), David Breuer, Gerome Körbel y Sebastian Berben fundaron Yuma en 2020.
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) menciona a Yuma GmbH, Lichtstr. 25, 50825 Köln, inscrita en el Amtsgericht Köln con el número HRB 101575 y representada por David Breuer y Sven Rouenhoff.
+- La [página de prensa](https://yuma.de/pages/presse) y la [página Sobre Yuma](https://yuma.de/pages/uber-yuma) dicen que la empresa se fundó sin financiación de inversores; PromptQuorum no encontró ninguna ronda de inversión en las páginas citadas en Fuentes y no vio un registro de socios.
+- La página de prensa de Yuma indica 45 empleados y más de 150.000 minicentrales solares de balcón instaladas; son cifras de Yuma, no mediciones de PromptQuorum.
+- La tienda de Yuma lista inversores de Hoymiles, EcoFlow y Growatt y almacenamiento de Anker SOLIX, EcoFlow, Hoymiles, Jackery y Sunshare; sus kits llevan nombres de Yuma como Basic, Balcony, Flat, Roof, Front y Fence.
+- Las páginas de envío de Yuma citan Alemania (sin las islas alemanas), Austria y, en [yuma.fr](https://yuma.fr/), la Francia metropolitana; su tienda de Colonia figura abierta de martes a jueves de 9:00 a 17:00 y cerrada hasta el 4 de enero de 2027.
+- Según la página de prensa de Yuma (leída el 23 de diciembre de 2026): Colonia, fundada en 2020 por tres fundadores, sin financiación de inversores.
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) da la dirección Lichtstr. 25, 50825 Köln y el número de registro HRB 101575 del Amtsgericht Köln. Su [página de prensa](https://yuma.de/pages/presse) nombra a tres fundadores y 2020 como año de fundaci
+- Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia, fundado en 2020 según la propia página de prensa de Yuma.
+- En las páginas que leyó PromptQuorum, Yuma aparece como una empresa alemana independiente y no como filial de un gran grupo de electrónica; vende kits que combinan módulos, inversores, almacenamiento opcional y piezas de montaje.
+- Año de fundación según Yuma; showroom según Solarserver; yuma.fr según pv magazine; alianza con TCL según TCL SunPower Global.
+- La [página Sobre Yuma](https://yuma.de/pages/uber-yuma) dice que la empresa empezó en 2020 en un taller similar a un garaje cerca de la central de lignito de Neurath y que más tarde se trasladó a Colonia por razones de crecimiento. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke
+- La tienda de Yuma vende kits completos con estos nombres; los formatos de montaje varían según la superficie de instalación, según yuma.de.
+- Según [yuma.de](https://yuma.de/) (leído el 23 de diciembre de 2026), Yuma vende kits solares enchufables completos con nombres propios, con formatos de montaje adaptados a la superficie de instalación: Yuma Balcony para barandillas, Yuma Flat para tejados planos y jardines, Yuma Roof para tejados i
+- Alemania, Austria y Francia metropolitana según las páginas de envío de Yuma (leídas el 23 de diciembre de 2026).
+- La [política de envío](https://yuma.de/policies/shipping-policy) de Yuma (leída el 23 de diciembre de 2026) indica entregas dentro de Alemania, excepto las islas alemanas, y a Austria, donde solo envía kits completos mediante transportista; también ofrece recogida gratuita en su almacén de Colonia. 
+- La tienda de Yuma lista inversores y almacenamiento de otras marcas (Hoymiles, EcoFlow, Anker SOLIX, Jackery) y los vende en kits.
+- La cadena de suministro del solar de balcón puede describirse en tres capas: fabricantes de módulos, fabricantes de inversores y baterías, y revendedores que los combinan en kits para el consumidor. Según los listados de su tienda, Yuma vende en la capa de revendedores: lista inversores y almacenami
+- Citadas en yuma.de (leído el 23 de diciembre de 2026); PromptQuorum no leyó ningún acuerdo de suministro.
+- La [tienda de Yuma](https://yuma.de/) cita inversores Hoymiles (serie HMS, HiFlow 1600 Pro), inversores EcoFlow STREAM, un inversor Growatt NEO 800M-X y almacenamiento de Anker SOLIX (series Solarbank 3 y 4), EcoFlow (series STREAM y Delta 2), Hoymiles (HiBattery 1920 AC y serie 4020) y Jackery (ser
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) menciona a Yuma GmbH, inscrita en el Amtsgericht Köln con el número HRB 101575 y representada por David Breuer y Sven Rouenhoff. La [página de prensa](https://yuma.de/pages/presse) de Yuma dice que tre
+- PromptQuorum no encontró ninguna mención a una matriz en las páginas citadas en Fuentes. El comunicado de TCL SunPower Global de marzo de 2026 llama a Yuma «an independent, self-financed company» (una empresa independiente y autofinanciada); es la declaración de un socio. Anker SOLIX, una marca que 
+- La tienda de Yuma lista inversores y almacenamiento con marcas de otras empresas (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), y PromptQuorum no encontró ninguna mención de que Yuma fabrique inversores o baterías. La página de la colección Front de Yuma lleva la etiqueta «In Deutschl
+- Según [yuma.de](https://yuma.de/), Yuma vende kits solares enchufables completos con módulos, inversor, almacenamiento opcional y sistema de montaje, con los nombres Basic, Balcony, Flat, Roof, Front y Fence, además de almacenamiento y accesorios. Los inversores y el almacenamiento de los kits proce
+- La [política de envío](https://yuma.de/policies/shipping-policy) de Yuma cita Alemania (sin las islas alemanas) y Austria, y su tienda [yuma.fr](https://yuma.fr/policies/shipping-policy) cita la Francia metropolitana (páginas leídas el 23 de diciembre de 2026). PromptQuorum no encontró otros países 
+- La [página de prensa](https://yuma.de/pages/presse) y la [página Sobre Yuma](https://yuma.de/pages/uber-yuma) de Yuma indican 2020, con una primera sede en un taller similar a un garaje cerca de la central de Neurath antes del traslado a Colonia. Son declaraciones de la propia Yuma.
+- Anker SOLIX y EcoFlow venden productos de almacenamiento con su propia marca; la tienda de Yuma lista esos productos y los vende en kits con módulos y soportes bajo nombres de kit de Yuma. Es una descripción de lo que listan las tiendas, no una clasificación.
+- PromptQuorum no encontró ninguna tienda estadounidense en las páginas de Yuma. Las políticas de envío leídas el 23 de diciembre de 2026 citan Alemania, Austria y la Francia metropolitana.
+- ¿Dónde está la tienda de Yuma en Colonia y cuándo abre?
+- La [página de la tienda](https://yuma.de/pages/store) de Yuma (leída el 23 de diciembre de 2026) da la dirección Lichtstraße 25, en Colonia-Ehrenfeld, abierta de martes a jueves de 9:00 a 17:00, con una pausa navideña hasta el 4 de enero de 2027. Los horarios cambian; consulta la página antes de ir.
+- La [página de prensa](https://yuma.de/pages/presse) de Yuma (leída el 23 de diciembre de 2026) indica 45 empleados y más de 150.000 minicentrales solares de balcón instaladas, y un comunicado de Yuma publicado por [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke
+- La página de prensa de Yuma nombra a tres fundadores: David Breuer, Gerome Körbel y Sebastian Berben. Solarserver nombró a estos tres como la dirección en marzo de 2024, y pv magazine citó a Sebastian Berben como uno de los tres fundadores y gerentes en noviembre de 2024. El comunicado de TCL SunPow
+- [Yuma: página de prensa](https://yuma.de/pages/presse)
+- [Yuma: página Sobre Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: aviso legal](https://yuma.de/policies/legal-notice)
+- [Yuma: tienda de Colonia](https://yuma.de/pages/store)
+- [Yuma: política de envío](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: política de envío](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 de marzo de 2024: Yuma abre una tienda en Colonia](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 de agosto de 2024: RheinEnergie y Yuma cooperan](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 de noviembre de 2024: Yuma lanza una submarca](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 de marzo de 2026: Yuma integra módulos TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: marcas](https://www.anker-in.com/)
+- Yuma GmbH Colônia: perfil da empresa solar de varanda
+- Perfil da Yuma GmbH, de Colônia: fundação em 2020, direção, loja e envio para Alemanha, Áustria e França, segundo as páginas da própria Yuma.
+- A Yuma GmbH é uma varejista on-line de kits solares plug-in com sede em Colônia. Segundo a página de imprensa da Yuma, lida em 23 de dezembro de 2026, três fundadores a criaram em 2020 sem financiamento de investidores; a página informa cerca de 45 funcionários e mais de 150.000 minicentrais solares
+- **Segundo sua página de imprensa, lida em 23 de dezembro de 2026, a Yuma GmbH é uma varejista on-line de kits solares plug-in de Colônia, fundada em 2020 por três fundadores sem financiamento de investidores. A PromptQuorum não testou os produtos; os números são da Yuma.**
+- Segundo a [página de imprensa](https://yuma.de/pages/presse) da Yuma (lida em 23 de dezembro de 2026), David Breuer, Gerome Körbel e Sebastian Berben fundaram a Yuma em 2020.
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) cita a Yuma GmbH, Lichtstr. 25, 50825 Köln, registrada no Amtsgericht Köln sob o número HRB 101575 e representada por David Breuer e Sven Rouenhoff.
+- A [página de imprensa](https://yuma.de/pages/presse) e a [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) dizem que a empresa foi fundada sem financiamento de investidores; a PromptQuorum não encontrou rodada de investimento nas páginas citadas em Fontes e não viu um registro de sócios.
+- A página de imprensa da Yuma informa 45 funcionários e mais de 150.000 minicentrais solares de varanda instaladas; são números da Yuma, não medições da PromptQuorum.
+- A loja da Yuma lista inversores da Hoymiles, EcoFlow e Growatt e armazenamento da Anker SOLIX, EcoFlow, Hoymiles, Jackery e Sunshare; seus kits têm nomes Yuma como Basic, Balcony, Flat, Roof, Front e Fence.
+- As páginas de envio da Yuma citam a Alemanha (sem as ilhas alemãs), a Áustria e, em [yuma.fr](https://yuma.fr/), a França metropolitana; sua loja em Colônia aparece aberta de terça a quinta, das 9h às 17h, e fechada até 4 de janeiro de 2027.
+- Segundo a página de imprensa da Yuma (lida em 23 de dezembro de 2026): Colônia, fundada em 2020 por três fundadores, sem financiamento de investidores.
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) informa o endereço Lichtstr. 25, 50825 Köln e o número de registro HRB 101575 no Amtsgericht Köln. Sua [página de imprensa](https://yuma.de/pages/presse) cita três fundadores e 2020 como ano de fundação; 
+- A Yuma GmbH é uma varejista on-line de kits solares plug-in com sede em Colônia, fundada em 2020 segundo a própria página de imprensa da Yuma.
+- Nas páginas que a PromptQuorum leu, a Yuma aparece como uma empresa alemã independente, e não como subsidiária de um grande grupo de eletrônicos; ela vende kits que combinam módulos, inversores, armazenamento opcional e peças de fixação.
+- Ano de fundação segundo a Yuma; showroom segundo a Solarserver; yuma.fr segundo a pv magazine; parceria com a TCL segundo a TCL SunPower Global.
+- A [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) diz que a empresa começou em 2020 numa oficina semelhante a uma garagem perto da usina de linhito de Neurath e depois se mudou para Colônia por motivos de crescimento. A [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onli
+- A loja da Yuma vende kits completos com esses nomes; os formatos de fixação variam conforme a superfície de instalação, segundo yuma.de.
+- Segundo [yuma.de](https://yuma.de/) (lido em 23 de dezembro de 2026), a Yuma vende kits solares plug-in completos com nomes próprios, com formatos de fixação adequados à superfície de instalação: Yuma Balcony para guarda-corpos, Yuma Flat para lajes planas e jardins, Yuma Roof para telhados inclinad
+- Mercados citados pela Yuma
+- Alemanha, Áustria e França metropolitana segundo as páginas de envio da Yuma (lidas em 23 de dezembro de 2026).
+- A [política de envio](https://yuma.de/policies/shipping-policy) da Yuma (lida em 23 de dezembro de 2026) informa entregas dentro da Alemanha, exceto as ilhas alemãs, e para a Áustria, onde envia apenas kits completos por transportadora; também oferece retirada gratuita em seu depósito de Colônia. Su
+- A loja da Yuma lista inversores e armazenamento de outras marcas (Hoymiles, EcoFlow, Anker SOLIX, Jackery) e os vende em kits.
+- A cadeia de suprimentos da energia solar de varanda pode ser descrita em três camadas: fabricantes de módulos, fabricantes de inversores e baterias e revendedores que juntam tudo em kits para o consumidor. Pelas listagens de sua loja, a Yuma vende na camada de revendedores: lista inversores e armaze
+- Citadas em yuma.de (lido em 23 de dezembro de 2026); a PromptQuorum não leu nenhum acordo de fornecimento.
+- A [loja da Yuma](https://yuma.de/) cita inversores Hoymiles (série HMS, HiFlow 1600 Pro), inversores EcoFlow STREAM, um inversor Growatt NEO 800M-X e armazenamento da Anker SOLIX (séries Solarbank 3 e 4), EcoFlow (séries STREAM e Delta 2), Hoymiles (HiBattery 1920 AC e série 4020) e Jackery (série S
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) cita a Yuma GmbH, registrada no Amtsgericht Köln sob o número HRB 101575 e representada por David Breuer e Sven Rouenhoff. A [página de imprensa](https://yuma.de/pages/presse) da Yuma diz que três fundado
+- A PromptQuorum não encontrou menção a uma controladora nas páginas citadas em Fontes. O comunicado da TCL SunPower Global de março de 2026 chama a Yuma de «an independent, self-financed company» (empresa independente e autofinanciada); é a declaração de um parceiro. A Anker SOLIX, marca listada na l
+- A loja da Yuma lista inversores e armazenamento com marcas de outras empresas (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), e a PromptQuorum não encontrou declaração de que a Yuma fabrique inversores ou baterias. A página da coleção Front da Yuma traz o rótulo «In Deutschland entwick
+- Segundo [yuma.de](https://yuma.de/), a Yuma vende kits solares plug-in completos com módulos, inversor, armazenamento opcional e sistema de fixação, com os nomes Basic, Balcony, Flat, Roof, Front e Fence, além de armazenamento e acessórios. Os inversores e o armazenamento dos kits vêm de outras marc
+- A [política de envio](https://yuma.de/policies/shipping-policy) da Yuma cita a Alemanha (sem as ilhas alemãs) e a Áustria, e sua loja [yuma.fr](https://yuma.fr/policies/shipping-policy) cita a França metropolitana (páginas lidas em 23 de dezembro de 2026). A PromptQuorum não encontrou outros países 
+- A [página de imprensa](https://yuma.de/pages/presse) e a [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) indicam 2020, com uma primeira base numa oficina semelhante a uma garagem perto da usina de Neurath antes da mudança para Colônia. São declarações da própria Yuma.
+- A Anker SOLIX e a EcoFlow vendem produtos de armazenamento com marca própria; a loja da Yuma lista esses produtos e os vende em kits com módulos e suportes sob nomes de kit da Yuma. É uma descrição do que as lojas listam, não um ranking.
+- A PromptQuorum não encontrou nenhuma loja americana nas páginas da Yuma. As políticas de envio lidas em 23 de dezembro de 2026 citam Alemanha, Áustria e França metropolitana.
+- Onde fica a loja da Yuma em Colônia e quando ela abre?
+- A [página da loja](https://yuma.de/pages/store) da Yuma (lida em 23 de dezembro de 2026) informa o endereço Lichtstraße 25, em Colônia-Ehrenfeld, aberta de terça a quinta, das 9h às 17h, com pausa de fim de ano até 4 de janeiro de 2027. Os horários mudam; consulte a página antes de ir. A Solarserver
+- Qual é o tamanho da Yuma?
+- A [página de imprensa](https://yuma.de/pages/presse) da Yuma (lida em 23 de dezembro de 2026) informa 45 funcionários e mais de 150.000 minicentrais solares de varanda instaladas, e um comunicado da Yuma publicado pela [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-unter
+- A página de imprensa da Yuma cita três fundadores: David Breuer, Gerome Körbel e Sebastian Berben. A Solarserver citou esses três como direção em março de 2024, e a pv magazine citou Sebastian Berben como um dos três fundadores e diretores em novembro de 2024. O comunicado da TCL SunPower Global de 
+- [Yuma: página de imprensa](https://yuma.de/pages/presse)
+- [Yuma: página Sobre a Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: aviso legal](https://yuma.de/policies/legal-notice)
+- [Yuma: loja de Colônia](https://yuma.de/pages/store)
+- [Yuma: política de envio](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: política de envio](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 de março de 2024: Yuma abre loja em Colônia](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 de agosto de 2024: RheinEnergie e Yuma cooperam](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 de novembro de 2024: Yuma lança submarca](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 de março de 2026: Yuma integra módulos TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: marcas](https://www.anker-in.com/)
+- Yuma: ملف تعريفي لشركة الطاقة الشمسية للشرفات
+- Yuma GmbH كولونيا: ملف تعريفي لشركة الطاقة الشمسية
+- ملف تعريفي لشركة Yuma GmbH في كولونيا: تأسست عام 2020، الإدارة، المتجر، الشحن إلى ألمانيا والنمسا وفرنسا، والعلامات في متجرها، بحسب صفحات Yuma نفسها.
+- قرّاء يبحثون عن معلومات حول شركة Yuma
+- Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، ومقره كولونيا. بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026)، أسسها ثلاثة مؤسسين عام 2020 دون تمويل من مستثمرين، وتذكر نحو 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة. يعرض متجر Yuma محوّلات وتخزيناً من علامات أخرى، منها H
+- **بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026)، فإن Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، مقره كولونيا، وأسسه ثلاثة مؤسسين عام 2020 دون تمويل من مستثمرين. لم تختبر PromptQuorum منتجاتها؛ الأرقام من Yuma نفسها.**
+- بحسب [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma (قُرئ في 23 ديسمبر 2026)، أسس David Breuer وGerome Körbel وSebastian Berben شركة Yuma عام 2020.
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) شركة Yuma GmbH وعنوانها Lichtstr. 25, 50825 Köln، المسجلة لدى Amtsgericht Köln برقم HRB 101575، ويمثلها David Breuer وSven Rouenhoff.
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) و[صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) أنها تأسست دون تمويل من مستثمرين؛ ولم تجد PromptQuorum جولة استثمار في الصفحات المدرجة تحت المصادر، ولم تطّلع على سجل للمساهمين.
+- تذكر صفحة الصحافة لدى Yuma 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة؛ وهذه أرقام Yuma نفسها وليست قياسات من PromptQuorum.
+- يعرض متجر Yuma محوّلات من Hoymiles وEcoFlow وGrowatt، وتخزيناً من Anker SOLIX وEcoFlow وHoymiles وJackery وSunshare؛ وتحمل مجموعاتها أسماء Yuma مثل Basic وBalcony وFlat وRoof وFront وFence.
+- تذكر صفحات الشحن لدى Yuma ألمانيا (باستثناء الجزر الألمانية) والنمسا، وعلى [yuma.fr](https://yuma.fr/) فرنسا القارية؛ ويُذكر أن متجرها في كولونيا يفتح من الثلاثاء إلى الخميس من 9:00 إلى 17:00 ومغلق حتى 4 يناير 2027.
+- بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026): كولونيا، تأسست عام 2020 على يد ثلاثة مؤسسين، دون تمويل من مستثمرين.
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) العنوان Lichtstr. 25, 50825 Köln ورقم السجل HRB 101575 لدى Amtsgericht Köln. وتذكر [صفحة الصحافة](https://yuma.de/pages/presse) ثلاثة مؤسسين وعام 2020 سنةً للتأسيس، بينما يذكر الإشعار القانوني David Breu
+- Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، مقره كولونيا، وتأسس عام 2020 بحسب صفحة الصحافة لدى Yuma نفسها.
+- في الصفحات التي قرأتها PromptQuorum تظهر Yuma شركة ألمانية مستقلة وليست فرعاً لمجموعة إلكترونيات أكبر؛ وهي تبيع مجموعات تجمع الألواح والمحوّلات والتخزين الاختياري وقطع التثبيت.
+- سنة التأسيس بحسب Yuma؛ صالة العرض بحسب Solarserver؛ yuma.fr بحسب pv magazine؛ الشراكة مع TCL بحسب TCL SunPower Global.
+- تقول [صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) لدى Yuma إن الشركة بدأت عام 2020 في ورشة تشبه المرآب قرب محطة نويراث لحرق الليغنيت، ثم انتقلت إلى كولونيا لأسباب تتعلق بالنمو. وذكر [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladenges
+- خط المنتجات (صيغ التثبيت)
+- يبيع متجر Yuma مجموعات كاملة بهذه الأسماء؛ وتختلف صيغ التثبيت بحسب سطح التركيب، بحسب yuma.de.
+- بحسب [yuma.de](https://yuma.de/) (قُرئ في 23 ديسمبر 2026)، تبيع Yuma مجموعات شمسية كاملة موصولة مباشرة بأسمائها الخاصة، بصيغ تثبيت تناسب سطح التركيب: Yuma Balcony للدرابزين، وYuma Flat للأسطح المستوية والحدائق، وYuma Roof للأسطح المائلة، وYuma Front للجدران والواجهات، وYuma Fence للأسوار، وYuma Basi
+- ألمانيا والنمسا وفرنسا القارية بحسب صفحات الشحن لدى Yuma (قُرئ في 23 ديسمبر 2026).
+- تقول [سياسة الشحن](https://yuma.de/policies/shipping-policy) لدى Yuma (قُرئ في 23 ديسمبر 2026) إنها تسلّم داخل ألمانيا باستثناء الجزر الألمانية، وإلى النمسا حيث تشحن المجموعات الكاملة فقط عبر شركة نقل بضائع؛ كما تتيح الاستلام المجاني من مستودعها في كولونيا. ويقول متجرها الفرنسي [yuma.fr](https://yum
+- تختلف قواعد الربط بالشبكة والتسجيل والاعتماد بحسب الدولة والولاية وشركة الكهرباء؛ وهذا الملف ليس مشورة قانونية أو كهربائية. راجع شركة الكهرباء أو كهربائياً مؤهلاً.
+- يعرض متجر Yuma محوّلات وتخزيناً من علامات أخرى (Hoymiles وEcoFlow وAnker SOLIX وJackery) ويبيعها ضمن مجموعات.
+- يمكن وصف سلسلة توريد الطاقة الشمسية للشرفات في ثلاث طبقات: مصنّعو الألواح، ومصنّعو المحوّلات والبطاريات، وبائعون يجمعونها في مجموعات للمستهلك. بحسب قوائم متجرها، تبيع Yuma في طبقة البائعين: فهي تعرض محوّلات وتخزيناً من علامات أخرى، منها Hoymiles وEcoFlow وAnker SOLIX وJackery وSunshare، وتجمعها مع أ
+- مذكورة على yuma.de (قُرئ في 23 ديسمبر 2026)؛ ولم تقرأ PromptQuorum أي اتفاقية توريد.
+- يذكر [متجر Yuma](https://yuma.de/) محوّلات Hoymiles (سلسلة HMS وHiFlow 1600 Pro)، ومحوّلات EcoFlow STREAM، ومحوّل Growatt NEO 800M-X، وتخزيناً من Anker SOLIX (سلسلتا Solarbank 3 و4) وEcoFlow (سلسلتا STREAM وDelta 2) وHoymiles (سلسلتا HiBattery 1920 AC و4020) وJackery (سلسلة SolarVault 3)، قُرئ في 23
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) شركة Yuma GmbH المسجلة لدى Amtsgericht Köln برقم HRB 101575 ويمثلها David Breuer وSven Rouenhoff. وتقول [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma إن ثلاثة مؤسسين بدؤوا الشركة عام 2020 دون دعم
+- لم تجد PromptQuorum أي ذكر لشركة أم في الصفحات المدرجة تحت المصادر. ويصف البيان الصحفي لـ TCL SunPower Global في مارس 2026 شركة Yuma بأنها «an independent, self-financed company» (شركة مستقلة ممولة ذاتياً)؛ وهذا تصريح من شريك. أما Anker SOLIX، وهي علامة يعرضها متجر Yuma، فتتبع Anker Innovations التي
+- هل تصنّع Yuma محوّلاتها أو بطارياتها بنفسها؟
+- يعرض متجر Yuma محوّلات وتخزيناً بعلامات شركات أخرى (Hoymiles وEcoFlow وGrowatt وAnker SOLIX وJackery وSunshare)، ولم تجد PromptQuorum ما يفيد بأن Yuma تصنّع محوّلات أو بطاريات. وتحمل صفحة مجموعة Front لدى Yuma عبارة «In Deutschland entwickelt» (طُوّر في ألمانيا)؛ ولم تجد PromptQuorum من يصنّع أنظمة 
+- بحسب [yuma.de](https://yuma.de/)، تبيع Yuma مجموعات شمسية كاملة موصولة مباشرة تضم ألواحاً ومحوّلاً وتخزيناً اختيارياً ونظام تثبيت، بالأسماء Basic وBalcony وFlat وRoof وFront وFence، إضافة إلى التخزين والملحقات. وتأتي المحوّلات والتخزين في المجموعات من علامات أخرى يعرضها متجرها.
+- تذكر [سياسة الشحن](https://yuma.de/policies/shipping-policy) لدى Yuma ألمانيا (باستثناء الجزر الألمانية) والنمسا، ويذكر متجرها [yuma.fr](https://yuma.fr/policies/shipping-policy) فرنسا القارية (جميعها قُرئ في 23 ديسمبر 2026). ولم تجد PromptQuorum دولاً أخرى مذكورة.
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) و[صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) عام 2020، مع مقر أول في ورشة تشبه المرآب قرب محطة نويراث قبل الانتقال إلى كولونيا. وهذه تصريحات Yuma نفسها.
+- كيف تقارن Yuma بنيوياً مع Anker SOLIX أو EcoFlow؟
+- تبيع Anker SOLIX وEcoFlow منتجات تخزين بعلامتيهما؛ ويعرض متجر Yuma هذه المنتجات ويبيعها ضمن مجموعات مع ألواح وحوامل بأسماء مجموعات Yuma. هذا وصف لما تعرضه المتاجر وليس ترتيباً.
+- لم تجد PromptQuorum متجراً أمريكياً في صفحات Yuma. وتذكر سياسات الشحن التي قُرئ في 23 ديسمبر 2026 ألمانيا والنمسا وفرنسا القارية.
+- أين يقع متجر Yuma ومتى يفتح؟
+- تذكر [صفحة المتجر](https://yuma.de/pages/store) لدى Yuma (قُرئ في 23 ديسمبر 2026) العنوان Lichtstraße 25 في كولونيا-إهرنفلد، ويفتح من الثلاثاء إلى الخميس من 9:00 إلى 17:00، مع عطلة أعياد حتى 4 يناير 2027. وتتغير ساعات العمل؛ راجع الصفحة قبل الزيارة. وقد ذكر Solarserver افتتاح صالة العرض في 27 مارس 2
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma (قُرئ في 23 ديسمبر 2026) 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة، ويذكر بيان صحفي من Yuma نشرته [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/) في 28 نوفمبر
+- تذكر صفحة الصحافة لدى Yuma ثلاثة مؤسسين: David Breuer وGerome Körbel وSebastian Berben. وقد ذكر Solarserver هؤلاء الثلاثة إدارةً للشركة في مارس 2024، ونقلت pv magazine عن Sebastian Berben أنه أحد ثلاثة مؤسسين ومديرين في نوفمبر 2024. ويذكر بيان TCL SunPower Global في 24 مارس 2026 Sven Rouenhoff مديرا
+- [Yuma: صفحة الصحافة](https://yuma.de/pages/presse)
+- [Yuma: صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma)
+- [Yuma: الإشعار القانوني](https://yuma.de/policies/legal-notice)
+- [Yuma: متجر كولونيا](https://yuma.de/pages/store)
+- [Yuma: سياسة الشحن](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: سياسة الشحن](https://yuma.fr/policies/shipping-policy)
+- [Solarserver، 26 مارس 2024: Yuma تفتح متجراً في كولونيا](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver، 22 أغسطس 2024: RheinEnergie وYuma تتعاونان](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine، 28 نوفمبر 2024: Yuma تطلق علامة فرعية](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global، 24 مارس 2026: Yuma تدمج ألواح TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: العلامات](https://www.anker-in.com/)
+- Yuma GmbH 쾰른: 발코니 태양광 기업 프로필
+- Yuma GmbH 프로필: 2020년 쾰른에서 설립, 경영진, 매장, 독일·오스트리아·프랑스 배송, 쇼핑몰의 브랜드를 Yuma 자체 페이지 기준으로 정리했습니다.
+- Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체입니다. 2026년 12월 23일에 읽은 Yuma 보도자료 페이지에 따르면 3명의 창업자가 2020년에 투자자 자금 없이 회사를 세웠으며, 직원 약 45명과 설치된 발코니 발전소 15만 대 이상을 기재하고 있습니다. Yuma의 쇼핑몰에는 Hoymiles, EcoFlow, Anker SOLIX, Jackery, Sunshare 등 다른 브랜드의 인버터와 저장 장치가 올라와 있습니다. PromptQuorum은 이 제품들을 테스트하지 않았으며, 이 프로필의 수치는 
+- **2026년 12월 23일에 읽은 Yuma 자체 보도자료 페이지에 따르면 Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체이며, 2020년 3명의 창업자가 투자자 자금 없이 설립했습니다. PromptQuorum은 제품을 테스트하지 않았으며 수치는 Yuma 자체 수치입니다.**
+- 2026년 12월 23일에 읽은 Yuma [보도자료 페이지](https://yuma.de/pages/presse)에 따르면 David Breuer, Gerome Körbel, Sebastian Berben이 2020년에 Yuma를 설립했습니다.
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 Yuma GmbH(Lichtstr. 25, 50825 Köln)가 Amtsgericht Köln에 HRB 101575로 등록되어 있고 David Breuer와 Sven Rouenhoff가 대표한다고 기재되어 있습니다.
+- Yuma의 [보도자료 페이지](https://yuma.de/pages/presse)와 [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 투자자 자금 없이 설립되었다고 밝힙니다. PromptQuorum은 출처 목록의 페이지에서 투자 유치 라운드를 찾지 못했고 주주 명부는 보지 못했습니다.
+- Yuma 보도자료 페이지에는 직원 45명과 설치된 발코니 발전소 15만 대 이상이 기재되어 있습니다. 이는 Yuma 자체 수치이며 PromptQuorum의 측정값이 아닙니다.
+- Yuma 쇼핑몰에는 Hoymiles, EcoFlow, Growatt의 인버터와 Anker SOLIX, EcoFlow, Hoymiles, Jackery, Sunshare의 저장 장치가 올라와 있으며, 세트에는 Basic, Balcony, Flat, Roof, Front, Fence 같은 Yuma 이름이 붙어 있습니다.
+- Yuma 배송 페이지에는 독일(독일 섬 제외)과 오스트리아, 그리고 [yuma.fr](https://yuma.fr/)에는 프랑스 본토가 기재되어 있으며, 쾰른 매장은 화요일부터 목요일 9시부터 17시까지 운영하고 2027년 1월 4일까지 휴무로 표시됩니다.
+- 2026년 12월 23일에 읽은 Yuma 보도자료 페이지 기준: 쾰른, 2020년 3명의 창업자가 설립, 투자자 자금 없음.
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 주소 Lichtstr. 25, 50825 Köln과 Amtsgericht Köln 등록번호 HRB 101575가 기재되어 있습니다. [보도자료 페이지](https://yuma.de/pages/presse)에는 창업자 3명과 설립 연도 2020년이 나와 있고, 법적 고지는 David Breuer와 Sven Rouenhoff를 대표로 올리고 있습니다. Yuma는 투자자 자금 없이 설립되었다고 밝히며, Prom
+- Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체이며, Yuma 자체 보도자료 페이지에 따르면 2020년에 설립되었습니다.
+- PromptQuorum이 읽은 페이지에서 Yuma는 대형 전자 그룹의 자회사가 아니라 독립적인 독일 회사로 나타나며, 패널, 인버터, 선택형 저장 장치, 설치 부품을 묶은 세트를 판매합니다.
+- 설립 연도는 Yuma, 쇼룸은 Solarserver, yuma.fr은 pv magazine, TCL 제휴는 TCL SunPower Global 기준입니다.
+- Yuma [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 회사가 2020년 노이라트 갈탄 발전소 근처의 차고 같은 작업장에서 시작해 성장을 이유로 쾰른으로 옮겼다고 설명합니다. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)는 2024년 3월 26일 Yuma가 3월 27일 쾰른 에렌펠트에 약 200m² 규모의 쇼룸을 열었다고 
+- Yuma 쇼핑몰은 이 이름으로 완제품 세트를 판매하며, 설치 형태는 설치 면에 따라 다릅니다(yuma.de 기준).
+- 2026년 12월 23일에 읽은 [yuma.de](https://yuma.de/)에 따르면 Yuma는 설치 면에 맞춘 설치 형태로 자체 이름의 플러그인 태양광 완제품 세트를 판매합니다. 난간용 Yuma Balcony, 평지붕과 정원용 Yuma Flat, 경사 지붕용 Yuma Roof, 벽과 외벽용 Yuma Front, 울타리용 Yuma Fence, 거치대 없는 Yuma Basic이 있습니다. Yuma의 Front 컬렉션 페이지에는 「In Deutschland entwickelt」(독일에서 개발)라는 표시가 있습니다. PromptQu
+- Yuma 배송 페이지(2026년 12월 23일에 읽음) 기준 독일, 오스트리아, 프랑스 본토.
+- 2026년 12월 23일에 읽은 Yuma [배송 정책](https://yuma.de/policies/shipping-policy)은 독일 내(독일 섬 제외)와 오스트리아로 배송한다고 밝히며, 오스트리아에는 완제품 세트만 화물 운송업체로 보냅니다. 쾰른 창고에서의 무료 수령도 제공합니다. 프랑스 쇼핑몰 [yuma.fr](https://yuma.fr/policies/shipping-policy)는 해외 영토를 제외한 프랑스 본토로 배송한다고 밝히고 법적 고지에 Yuma GmbH를 기재하고 있습니다. [매장 페이지](https://yum
+- 전력망 연결, 신고, 인증 규정은 국가, 주, 전력 회사마다 다르며 이 프로필은 법률이나 전기 자문이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 문의하세요.
+- Yuma 쇼핑몰은 다른 브랜드의 인버터와 저장 장치(Hoymiles, EcoFlow, Anker SOLIX, Jackery)를 올려 세트로 판매합니다.
+- 발코니 태양광 공급망은 패널 제조사, 인버터와 배터리 제조사, 이를 소비자용 세트로 묶는 판매업체의 세 층으로 설명할 수 있습니다. 쇼핑몰 목록을 보면 Yuma는 판매업체 층에서 판매합니다. Hoymiles, EcoFlow, Anker SOLIX, Jackery, Sunshare 등 다른 브랜드의 인버터와 저장 장치를 올려 두고, 패널 및 설치 부품과 함께 Yuma 세트 이름으로 묶습니다. 반면 Anker SOLIX와 EcoFlow는 자사 브랜드로 저장 제품을 판매하며, 그중 일부는 Yuma 쇼핑몰에도 올라와 있습니다. Prompt
+- yuma.de에 표시된 브랜드(2026년 12월 23일에 읽음)이며, PromptQuorum은 공급 계약을 읽지 않았습니다.
+- [Yuma 쇼핑몰](https://yuma.de/)에는 Hoymiles 인버터(HMS 시리즈, HiFlow 1600 Pro), EcoFlow STREAM 인버터, Growatt NEO 800M-X 인버터, 그리고 Anker SOLIX(Solarbank 3·4 시리즈), EcoFlow(STREAM·Delta 2 시리즈), Hoymiles(HiBattery 1920 AC·4020 시리즈), Jackery(SolarVault 3 시리즈)의 저장 장치가 올라와 있으며 2026년 12월 23일에 읽은 내용입니다. [매장 페이지](https:
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 Amtsgericht Köln에 HRB 101575로 등록되고 David Breuer와 Sven Rouenhoff가 대표하는 Yuma GmbH가 기재되어 있습니다. Yuma [보도자료 페이지](https://yuma.de/pages/presse)는 3명의 창업자가 2020년에 투자자 지원 없이 회사를 시작했다고 밝힙니다. PromptQuorum은 주주 명부를 보지 못했으며 지분 보유자를 밝힐 수 없습니다.
+- PromptQuorum은 출처 목록의 페이지에서 모회사에 대한 언급을 찾지 못했습니다. TCL SunPower Global의 2026년 3월 보도자료는 Yuma를 「an independent, self-financed company」(독립적이고 자체 자금으로 운영되는 회사)라고 부르는데, 이는 제휴사의 발언입니다. Yuma 쇼핑몰에 올라온 브랜드 Anker SOLIX는 Anker Innovations 소속이며, SZSE 기업 페이지는 이 회사를 ChiNext에 상장된 것으로 표시합니다.
+- Yuma는 인버터나 배터리를 직접 제조하나요?
+- Yuma 쇼핑몰은 다른 회사 브랜드(Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare)의 인버터와 저장 장치를 올려 두고 있으며, PromptQuorum은 Yuma가 인버터나 배터리를 만든다는 기재를 찾지 못했습니다. Yuma의 Front 컬렉션 페이지에는 「In Deutschland entwickelt」(독일에서 개발)라는 표시가 있으며, PromptQuorum은 설치 시스템이나 패널의 제조사를 찾지 못했습니다.
+- [yuma.de](https://yuma.de/)에 따르면 Yuma는 패널, 인버터, 선택형 저장 장치, 설치 시스템을 갖춘 플러그인 태양광 완제품 세트를 Basic, Balcony, Flat, Roof, Front, Fence라는 이름으로 판매하며 저장 장치와 액세서리도 판매합니다. 세트에 들어가는 인버터와 저장 장치는 쇼핑몰에 올라온 다른 브랜드의 제품입니다.
+- Yuma [배송 정책](https://yuma.de/policies/shipping-policy)에는 독일(독일 섬 제외)과 오스트리아가, 쇼핑몰 [yuma.fr](https://yuma.fr/policies/shipping-policy)에는 프랑스 본토가 기재되어 있습니다(모두 2026년 12월 23일에 읽음). PromptQuorum은 다른 국가가 기재된 것을 찾지 못했습니다.
+- Yuma [보도자료 페이지](https://yuma.de/pages/presse)와 [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 2020년을 제시하며, 쾰른으로 옮기기 전 노이라트 발전소 근처의 차고 같은 작업장이 첫 거점이었다고 설명합니다. 이는 Yuma 자체의 설명입니다.
+- Yuma는 구조적으로 Anker SOLIX나 EcoFlow와 어떻게 다른가요?
+- Anker SOLIX와 EcoFlow는 자사 브랜드로 저장 제품을 판매하며, Yuma 쇼핑몰은 이 제품들을 올려 두고 패널, 거치대와 함께 Yuma 세트 이름으로 판매합니다. 이는 각 쇼핑몰의 구성을 설명한 것이며 순위가 아닙니다.
+- PromptQuorum은 Yuma 페이지에서 미국 쇼핑몰을 찾지 못했습니다. 2026년 12월 23일에 읽은 배송 정책에는 독일, 오스트리아, 프랑스 본토가 기재되어 있습니다. 한국은 기재되어 있지 않습니다.
+- 2026년 12월 23일에 읽은 Yuma [매장 페이지](https://yuma.de/pages/store)에는 쾰른 에렌펠트의 Lichtstraße 25가 기재되어 있으며 화요일부터 목요일 9시부터 17시까지 열고 2027년 1월 4일까지 연말 휴무입니다. 운영 시간은 바뀌므로 방문 전에 페이지를 확인하세요. Solarserver는 2024년 3월 27일 쇼룸 개장을 보도했습니다.
+- 2026년 12월 23일에 읽은 Yuma [보도자료 페이지](https://yuma.de/pages/presse)에는 직원 45명과 설치된 발코니 발전소 15만 대 이상이 기재되어 있고, [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)이 2024년 11월 28일 게재한 Yuma 보도자료에는 판매된 태양광 패널 30만 장 이상이 나옵니다. Stepstone 고용주 프
+- Yuma 보도자료 페이지에는 창업자 3명인 David Breuer, Gerome Körbel, Sebastian Berben이 나와 있습니다. Solarserver는 2024년 3월 이 세 사람을 경영진으로 소개했고, pv magazine은 2024년 11월 Sebastian Berben을 3명의 창업자 겸 대표 중 한 명으로 인용했습니다. 2026년 3월 24일 TCL SunPower Global 보도자료는 Sven Rouenhoff를 대표이사로 소개하며, Yuma 법적 고지는 David Breuer와 Sven Rouenhoff를
+- [Yuma: 보도자료 페이지](https://yuma.de/pages/presse)
+- [Yuma: 회사 소개 페이지](https://yuma.de/pages/uber-yuma)
+- [Yuma: 법적 고지](https://yuma.de/policies/legal-notice)
+- [Yuma: 쾰른 매장](https://yuma.de/pages/store)
+- [Yuma: 배송 정책](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: 배송 정책](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 2024년 3월 26일: Yuma, 쾰른에 매장 개장](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 2024년 8월 22일: RheinEnergie와 Yuma 협력](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 2024년 11월 28일: Yuma, 하위 브랜드 출시](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 2026년 3월 24일: Yuma, TCL Solar 패널 통합](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: 브랜드](https://www.anker-in.com/)
+
+## 2026-12-23 (vs origin/main)
+- Yuma GmbH Cologne: Balcony Solar Company Profile
+- Yuma GmbH profile: founded in 2020 in Cologne, managing directors, store, shipping to Germany, Austria and France, and shop brands, per Yuma’s own pages.
+- Yuma GmbH is a Cologne-based online seller of plug-in solar sets. According to Yuma’s press page, read on 23 December 2026, three founders started it in 2020 without investor funding, and it lists about 45 employees and more than 150,000 installed balcony power plants. Yuma’s shop lists inverters an
+- **According to its own press page, read on 23 December 2026, Yuma GmbH is a Cologne-based online seller of plug-in solar sets, founded in 2020 by three founders without investor funding. PromptQuorum did not test its products; the figures are Yuma’s own.**
+- According to Yuma’s [press page](https://yuma.de/pages/presse) (read on 23 December 2026), David Breuer, Gerome Körbel and Sebastian Berben founded Yuma in 2020.
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) names Yuma GmbH, Lichtstr. 25, 50825 Köln, registered at Amtsgericht Köln under HRB 101575 and represented by David Breuer and Sven Rouenhoff.
+- Yuma’s [press page](https://yuma.de/pages/presse) and [about page](https://yuma.de/pages/uber-yuma) say it was founded without investor funding; PromptQuorum found no investor round in the pages listed under Sources and did not see a shareholder register.
+- Yuma’s press page lists 45 employees and more than 150,000 installed balcony power plants; these are Yuma’s own figures, not PromptQuorum measurements.
+- Yuma’s shop lists inverters from Hoymiles, EcoFlow and Growatt and storage from Anker SOLIX, EcoFlow, Hoymiles, Jackery and Sunshare; its sets carry Yuma names such as Basic, Balcony, Flat, Roof, Front and Fence.
+- Yuma’s shipping pages name Germany (excluding the German islands), Austria and, on [yuma.fr](https://yuma.fr/), metropolitan France; its Cologne store is listed as open Tuesday to Thursday, 9:00 to 17:00, and closed until 4 January 2027.
+- Per Yuma’s press page (read on 23 December 2026): Cologne, founded 2020 by three founders, no investor funding.
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) gives the address Lichtstr. 25, 50825 Köln and the Amtsgericht Köln register number HRB 101575. Its [press page](https://yuma.de/pages/presse) names three founders and 2020 as the founding year; the legal notice 
+- Yuma GmbH is a Cologne-based online seller of plug-in solar sets, founded in 2020 according to Yuma’s own press page.
+- In the pages PromptQuorum read, Yuma appears as a stand-alone German company, not a subsidiary of a larger electronics group; it sells sets that combine modules, inverters, optional storage and mounting parts.
+- Founding year per Yuma; showroom per Solarserver; yuma.fr per pv magazine; TCL partnership per TCL SunPower Global.
+- Yuma’s [about page](https://yuma.de/pages/uber-yuma) says the company started in 2020 in a garage-like workshop near the Neurath lignite power plant and later moved to Cologne for growth reasons. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-laden
+- Yuma’s shop sells complete sets under these names; mounting formats vary by installation surface, per yuma.de.
+- According to [yuma.de](https://yuma.de/) (read on 23 December 2026), Yuma sells complete plug-in solar sets under its own names, with mounting formats matched to the installation surface: Yuma Balcony for railings, Yuma Flat for flat roofs and gardens, Yuma Roof for pitched roofs, Yuma Front for wal
+- Germany, Austria and metropolitan France per Yuma’s shipping pages (read on 23 December 2026).
+- Yuma’s [shipping policy](https://yuma.de/policies/shipping-policy) (read on 23 December 2026) says it delivers within Germany, except the German islands, and to Austria, where it ships complete sets only, by freight forwarder; free pickup at its Cologne warehouse is also offered. Its French shop [yu
+- Yuma’s shop lists inverters and storage from other brands (Hoymiles, EcoFlow, Anker SOLIX, Jackery) and sells them in sets.
+- The balcony solar supply chain can be described in three layers: module makers, inverter and battery makers, and resellers that package them into consumer sets. By its shop listings, Yuma sells in the reseller layer: it lists inverters and storage from other brands, among them Hoymiles, EcoFlow, Ank
+- Named on yuma.de (read on 23 December 2026); PromptQuorum did not read any supply agreement.
+- [Yuma’s shop](https://yuma.de/) names Hoymiles inverters (HMS series, HiFlow 1600 Pro), EcoFlow STREAM inverters, a Growatt NEO 800M-X inverter and storage from Anker SOLIX (Solarbank 3 and 4 series), EcoFlow (STREAM and Delta 2 series), Hoymiles (HiBattery 1920 AC and 4020 series) and Jackery (Sola
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) names Yuma GmbH, registered at Amtsgericht Köln under HRB 101575 and represented by David Breuer and Sven Rouenhoff. Yuma’s [press page](https://yuma.de/pages/presse) says three founders started the company in 20
+- PromptQuorum found no statement of a parent company in the pages listed under Sources. TCL SunPower Global’s March 2026 press release calls Yuma “an independent, self-financed company”; that is a partner’s statement. Anker SOLIX, a brand Yuma’s shop lists, belongs to Anker Innovations, which the SZS
+- Yuma’s shop lists inverters and storage under other companies’ brand names (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), and PromptQuorum found no statement that Yuma makes inverters or batteries. Yuma’s Front collection page is labelled “In Deutschland entwickelt” (developed in Germ
+- According to [yuma.de](https://yuma.de/), Yuma sells complete plug-in solar sets with modules, an inverter, optional storage and a mounting system, under the names Basic, Balcony, Flat, Roof, Front and Fence, plus storage and accessories. The inverters and storage in the sets are from other brands l
+- Yuma’s [shipping policy](https://yuma.de/policies/shipping-policy) names Germany (excluding the German islands) and Austria, and its shop [yuma.fr](https://yuma.fr/policies/shipping-policy) names metropolitan France (all read on 23 December 2026). PromptQuorum found no other countries named.
+- Yuma’s [press page](https://yuma.de/pages/presse) and [about page](https://yuma.de/pages/uber-yuma) give 2020, with a first base in a garage-like workshop near the Neurath power plant before the move to Cologne. These are Yuma’s own statements.
+- Anker SOLIX and EcoFlow sell storage products under their own brand names; Yuma’s shop lists those products and sells them in sets with modules and mounts under Yuma set names. This is a description of what the shops list, not a ranking.
+- PromptQuorum found no US shop on Yuma’s pages. The shipping policies read on 23 December 2026 name Germany, Austria and metropolitan France.
+- Where is Yuma’s store and when is it open?
+- Yuma’s [store page](https://yuma.de/pages/store) (read on 23 December 2026) gives Lichtstraße 25 in Cologne-Ehrenfeld, open Tuesday to Thursday, 9:00 to 17:00, with a Christmas break until 4 January 2027. Opening hours change; check the page before visiting. Solarserver reported the showroom opening
+- Yuma’s [press page](https://yuma.de/pages/presse) (read on 23 December 2026) lists 45 employees and more than 150,000 installed balcony power plants, and a Yuma press release published by [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-priva
+- Yuma’s press page names three founders: David Breuer, Gerome Körbel and Sebastian Berben. Solarserver named these three as the management in March 2024, and pv magazine quoted Sebastian Berben as one of three founders and managing directors in November 2024. The TCL SunPower Global release of 24 Mar
+- [Yuma: Presse & Medien](https://yuma.de/pages/presse)
+- [Yuma: Über Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: Impressum](https://yuma.de/policies/legal-notice)
+- [Yuma: Store Köln](https://yuma.de/pages/store)
+- [Yuma: Versand](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: Livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 March 2024: Yuma opens a store in Cologne](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 August 2024: RheinEnergie and Yuma cooperate](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 November 2024: Yuma launches sub-brand](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 March 2026: Yuma integrates TCL Solar modules](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: brands](https://www.anker-in.com/)
+- Yuma GmbH Köln: Unternehmensprofil Balkonkraftwerke
+- Yuma GmbH aus Köln: Gründung 2020, Geschäftsführung, Store in Köln-Ehrenfeld, Versand nach Deutschland, Österreich und Frankreich – laut Yumas Seiten.
+- Die Yuma GmbH ist ein Kölner Onlinehändler für Steckersolar-Sets. Laut Yumas Presseseite, gelesen am 23. Dezember 2026, haben drei Gründer das Unternehmen 2020 ohne Investorengeld aufgebaut; die Seite nennt etwa 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke. Yumas Shop führt We
+- **Laut der eigenen Presseseite, gelesen am 23. Dezember 2026, ist die Yuma GmbH ein Kölner Onlinehändler für Steckersolar-Sets, 2020 von drei Gründern ohne Investorengeld gegründet. PromptQuorum hat die Produkte nicht getestet; die Zahlen stammen von Yuma selbst.**
+- Laut Yumas [Presseseite](https://yuma.de/pages/presse) (gelesen am 23. Dezember 2026) haben David Breuer, Gerome Körbel und Sebastian Berben Yuma 2020 gegründet.
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Yuma GmbH, Lichtstr. 25, 50825 Köln, eingetragen beim Amtsgericht Köln unter HRB 101575, vertreten durch David Breuer und Sven Rouenhoff.
+- Yumas [Presseseite](https://yuma.de/pages/presse) und [Über-uns-Seite](https://yuma.de/pages/uber-yuma) sagen, das Unternehmen sei ohne Investorengeld gegründet worden; PromptQuorum fand in den unter Quellen genannten Seiten keine Investorenrunde und sah kein Gesellschafterverzeichnis.
+- Yumas Presseseite nennt 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke; das sind Yumas eigene Angaben, keine Messwerte von PromptQuorum.
+- Yumas Shop führt Wechselrichter von Hoymiles, EcoFlow und Growatt sowie Speicher von Anker SOLIX, EcoFlow, Hoymiles, Jackery und Sunshare; die Sets tragen Yuma-Namen wie Basic, Balcony, Flat, Roof, Front und Fence.
+- Yumas Versandseiten nennen Deutschland (ohne die deutschen Inseln), Österreich und auf [yuma.fr](https://yuma.fr/) das französische Festland; der Kölner Store ist laut Shop dienstags bis donnerstags von 9 bis 17 Uhr geöffnet und bis zum 4. Januar 2027 geschlossen.
+- Laut Yumas Presseseite (gelesen am 23. Dezember 2026): Köln, 2020 von drei Gründern gegründet, kein Investorengeld.
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Adresse Lichtstr. 25, 50825 Köln und die Registernummer HRB 101575 beim Amtsgericht Köln. Die [Presseseite](https://yuma.de/pages/presse) nennt drei Gründer und 2020 als Gründungsjahr; das Impressum füh
+- Die Yuma GmbH ist ein Kölner Onlinehändler für Steckersolar-Sets, laut Yumas eigener Presseseite 2020 gegründet.
+- In den von PromptQuorum gelesenen Seiten erscheint Yuma als eigenständiges deutsches Unternehmen und nicht als Tochter eines größeren Elektronikkonzerns; es verkauft Sets aus Modulen, Wechselrichtern, optionalem Speicher und Montageteilen.
+- Gründungsjahr laut Yuma; Showroom laut Solarserver; yuma.fr laut pv magazine; TCL-Partnerschaft laut TCL SunPower Global.
+- Yumas [Über-uns-Seite](https://yuma.de/pages/uber-yuma) sagt, das Unternehmen habe 2020 in einer garagenähnlichen Werkstatt nahe dem Braunkohlekraftwerk Neurath begonnen und sei aus Wachstumsgründen später nach Köln gezogen. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-online
+- Yumas Shop verkauft komplette Sets unter diesen Namen; die Montageformate richten sich nach der Montagefläche, laut yuma.de.
+- Laut [yuma.de](https://yuma.de/) (gelesen am 23. Dezember 2026) verkauft Yuma komplette Steckersolar-Sets unter eigenen Namen, mit Montageformaten passend zur Montagefläche: Yuma Balcony für Geländer, Yuma Flat für Flachdächer und Gärten, Yuma Roof für Schrägdächer, Yuma Front für Wände und Fassaden
+- Deutschland, Österreich und das französische Festland laut Yumas Versandseiten (gelesen am 23. Dezember 2026).
+- Yumas [Versandbedingungen](https://yuma.de/policies/shipping-policy) (gelesen am 23. Dezember 2026) nennen die Lieferung innerhalb Deutschlands, ausgenommen die deutschen Inseln, und nach Österreich, wohin nur komplette Sets per Spedition geliefert werden; kostenlose Abholung im Kölner Lager wird eb
+- Yumas Shop führt Wechselrichter und Speicher anderer Marken (Hoymiles, EcoFlow, Anker SOLIX, Jackery) und verkauft sie in Sets.
+- Die Lieferkette für Balkonkraftwerke lässt sich in drei Ebenen beschreiben: Modulhersteller, Wechselrichter- und Batteriehersteller sowie Wiederverkäufer, die beides zu Sets für Verbraucher bündeln. Nach den Angaben im Shop verkauft Yuma auf der Ebene der Wiederverkäufer: Der Shop führt Wechselricht
+- Genannt auf yuma.de (gelesen am 23. Dezember 2026); PromptQuorum hat keinen Liefervertrag gelesen.
+- [Yumas Shop](https://yuma.de/) nennt Hoymiles-Wechselrichter (Serie HMS, HiFlow 1600 Pro), EcoFlow-STREAM-Wechselrichter, einen Growatt-NEO-800M-X-Wechselrichter sowie Speicher von Anker SOLIX (Serien Solarbank 3 und 4), EcoFlow (Serien STREAM und Delta 2), Hoymiles (HiBattery 1920 AC und Serie 4020
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Yuma GmbH, eingetragen beim Amtsgericht Köln unter HRB 101575, vertreten durch David Breuer und Sven Rouenhoff. Yumas [Presseseite](https://yuma.de/pages/presse) sagt, drei Gründer hätten das Unternehme
+- PromptQuorum fand in den unter Quellen genannten Seiten keine Angabe zu einer Muttergesellschaft. Die Pressemitteilung von TCL SunPower Global vom März 2026 nennt Yuma „an independent, self-financed company“ („ein unabhängiges, selbstfinanziertes Unternehmen“); das ist die Aussage eines Partners. An
+- Yumas Shop führt Wechselrichter und Speicher unter den Markennamen anderer Unternehmen (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), und PromptQuorum fand keine Angabe, dass Yuma Wechselrichter oder Batterien herstellt. Yumas Kollektionsseite Front trägt den Hinweis „In Deutschland e
+- Laut [yuma.de](https://yuma.de/) verkauft Yuma komplette Steckersolar-Sets mit Modulen, Wechselrichter, optionalem Speicher und Montagesystem unter den Namen Basic, Balcony, Flat, Roof, Front und Fence, dazu Speicher und Zubehör. Wechselrichter und Speicher in den Sets stammen von anderen im Shop ge
+- Yumas [Versandbedingungen](https://yuma.de/policies/shipping-policy) nennen Deutschland (ohne die deutschen Inseln) und Österreich, der Shop [yuma.fr](https://yuma.fr/policies/shipping-policy) nennt das französische Festland (alle gelesen am 23. Dezember 2026). PromptQuorum fand keine weiteren Lände
+- Yumas [Presseseite](https://yuma.de/pages/presse) und [Über-uns-Seite](https://yuma.de/pages/uber-yuma) nennen 2020, mit einem ersten Standort in einer garagenähnlichen Werkstatt nahe dem Kraftwerk Neurath vor dem Umzug nach Köln. Das sind Yumas eigene Angaben.
+- Anker SOLIX und EcoFlow verkaufen Speicherprodukte unter eigenem Markennamen; Yumas Shop führt diese Produkte und verkauft sie in Sets mit Modulen und Halterungen unter Yuma-Set-Namen. Das beschreibt, was die Shops führen, und ist kein Ranking.
+- PromptQuorum fand auf Yumas Seiten keinen US-Shop. Die am 23. Dezember 2026 gelesenen Versandbedingungen nennen Deutschland, Österreich und das französische Festland.
+- Wo ist der Yuma-Store in Köln und wann hat er geöffnet?
+- Yumas [Store-Seite](https://yuma.de/pages/store) (gelesen am 23. Dezember 2026) nennt die Lichtstraße 25 in Köln-Ehrenfeld, geöffnet dienstags bis donnerstags von 9 bis 17 Uhr, mit Weihnachtspause bis zum 4. Januar 2027. Öffnungszeiten ändern sich; prüfen Sie die Seite vor einem Besuch. Solarserver 
+- Yumas [Presseseite](https://yuma.de/pages/presse) (gelesen am 23. Dezember 2026) nennt 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke, und eine Yuma-Pressemitteilung, die [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-p
+- Yumas Presseseite nennt drei Gründer: David Breuer, Gerome Körbel und Sebastian Berben. Solarserver nannte diese drei im März 2024 als Geschäftsführung, und pv magazine zitierte im November 2024 Sebastian Berben als einen von drei Gründern und Geschäftsführern. Die Mitteilung von TCL SunPower Global
+- [Yuma: Presse & Medien](https://yuma.de/pages/presse)
+- [Yuma: Über Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: Impressum](https://yuma.de/policies/legal-notice)
+- [Yuma: Store Köln](https://yuma.de/pages/store)
+- [Yuma: Versand](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: Livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26. März 2024: Yuma eröffnet Ladengeschäft in Köln](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22. August 2024: RheinEnergie und Yuma kooperieren](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28. November 2024: Yuma launcht Untermarke](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24. März 2026: Yuma setzt TCL-Solar-Module ein](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: Marken](https://www.anker-in.com/)
+- Yuma : profil de l’entreprise de solaire de balcon
+- Yuma GmbH Cologne : profil de l’entreprise solaire
+- Profil de Yuma GmbH, à Cologne : fondation en 2020, direction, magasin, livraison en Allemagne, en Autriche et en France, selon les pages de Yuma.
+- Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne. Selon la page presse de Yuma, lue le 23 décembre 2026, trois fondateurs l’ont créée en 2020 sans financement d’investisseurs ; la page indique environ 45 salariés et plus de 150 000 centrales de balcon installées. La bout
+- **Selon sa propre page presse, lue le 23 décembre 2026, Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne, fondé en 2020 par trois fondateurs sans financement d’investisseurs. PromptQuorum n’a pas testé ses produits ; les chiffres viennent de Yuma.**
+- Selon la [page presse](https://yuma.de/pages/presse) de Yuma (lue le 23 décembre 2026), David Breuer, Gerome Körbel et Sebastian Berben ont fondé Yuma en 2020.
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) indiquent Yuma GmbH, Lichtstr. 25, 50825 Köln, inscrite à l’Amtsgericht Köln sous le numéro HRB 101575 et représentée par David Breuer et Sven Rouenhoff.
+- La [page presse](https://yuma.de/pages/presse) et la [page À propos](https://yuma.de/pages/uber-yuma) de Yuma disent que l’entreprise a été fondée sans financement d’investisseurs ; PromptQuorum n’a trouvé aucun tour de table dans les pages citées sous Sources et n’a pas consulté de registre des ass
+- La page presse de Yuma indique 45 salariés et plus de 150 000 centrales de balcon installées ; ce sont les chiffres de Yuma, pas des mesures de PromptQuorum.
+- La boutique de Yuma référence des onduleurs Hoymiles, EcoFlow et Growatt ainsi que du stockage Anker SOLIX, EcoFlow, Hoymiles, Jackery et Sunshare ; ses kits portent des noms Yuma comme Basic, Balcony, Flat, Roof, Front et Fence.
+- Les pages de livraison de Yuma citent l’Allemagne (hors îles allemandes), l’Autriche et, sur [yuma.fr](https://yuma.fr/), la France métropolitaine ; son magasin de Cologne est indiqué ouvert du mardi au jeudi de 9 h à 17 h, et fermé jusqu’au 4 janvier 2027.
+- Selon la page presse de Yuma (lue le 23 décembre 2026) : Cologne, fondée en 2020 par trois fondateurs, sans financement d’investisseurs.
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) donnent l’adresse Lichtstr. 25, 50825 Köln et le numéro de registre HRB 101575 de l’Amtsgericht Köln. Sa [page presse](https://yuma.de/pages/presse) cite trois fondateurs et 2020 comme année de fondation
+- Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne, fondé en 2020 selon la page presse de Yuma.
+- Dans les pages lues par PromptQuorum, Yuma apparaît comme une entreprise allemande indépendante, et non comme la filiale d’un grand groupe d’électronique ; elle vend des kits associant modules, onduleurs, stockage en option et fixations.
+- Année de fondation selon Yuma ; showroom selon Solarserver ; yuma.fr selon pv magazine ; partenariat TCL selon TCL SunPower Global.
+- La [page À propos](https://yuma.de/pages/uber-yuma) de Yuma dit que l’entreprise a débuté en 2020 dans un atelier de type garage, près de la centrale à lignite de Neurath, avant de déménager à Cologne pour des raisons de croissance. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerk
+- La boutique de Yuma vend des kits complets sous ces noms ; les formats de fixation varient selon la surface d’installation, d’après yuma.de.
+- Selon [yuma.de](https://yuma.de/) (lu le 23 décembre 2026), Yuma vend des kits solaires enfichables complets sous ses propres noms, avec des formats de fixation adaptés à la surface d’installation : Yuma Balcony pour les garde-corps, Yuma Flat pour les toits plats et les jardins, Yuma Roof pour les 
+- Allemagne, Autriche et France métropolitaine d’après les pages de livraison de Yuma (lues le 23 décembre 2026).
+- La [politique de livraison](https://yuma.de/policies/shipping-policy) de Yuma (lue le 23 décembre 2026) indique une livraison en Allemagne, hors îles allemandes, et en Autriche, où seuls les kits complets sont expédiés, par transporteur ; un retrait gratuit à l’entrepôt de Cologne est aussi proposé.
+- La boutique de Yuma référence des onduleurs et du stockage d’autres marques (Hoymiles, EcoFlow, Anker SOLIX, Jackery) et les vend en kits.
+- La chaîne d’approvisionnement du solaire de balcon peut se décrire en trois couches : fabricants de modules, fabricants d’onduleurs et de batteries, et revendeurs qui assemblent le tout en kits grand public. D’après les listes de sa boutique, Yuma vend dans la couche des revendeurs : elle référence 
+- Citées sur yuma.de (lu le 23 décembre 2026) ; PromptQuorum n’a lu aucun contrat d’approvisionnement.
+- La [boutique de Yuma](https://yuma.de/) cite des onduleurs Hoymiles (série HMS, HiFlow 1600 Pro), des onduleurs EcoFlow STREAM, un onduleur Growatt NEO 800M-X et du stockage Anker SOLIX (séries Solarbank 3 et 4), EcoFlow (séries STREAM et Delta 2), Hoymiles (HiBattery 1920 AC et série 4020) et Jacke
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) indiquent Yuma GmbH, inscrite à l’Amtsgericht Köln sous le numéro HRB 101575 et représentée par David Breuer et Sven Rouenhoff. La [page presse](https://yuma.de/pages/presse) de Yuma dit que trois fondat
+- PromptQuorum n’a trouvé aucune mention d’une société mère dans les pages citées sous Sources. Le communiqué de TCL SunPower Global de mars 2026 qualifie Yuma d’« independent, self-financed company » (entreprise indépendante et autofinancée) ; c’est la déclaration d’un partenaire. Anker SOLIX, une ma
+- La boutique de Yuma référence des onduleurs et du stockage sous des marques d’autres entreprises (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), et PromptQuorum n’a trouvé aucune mention selon laquelle Yuma fabriquerait des onduleurs ou des batteries. La page de la collection Front de 
+- Selon [yuma.de](https://yuma.de/), Yuma vend des kits solaires enfichables complets avec modules, onduleur, stockage en option et système de fixation, sous les noms Basic, Balcony, Flat, Roof, Front et Fence, ainsi que du stockage et des accessoires. Les onduleurs et le stockage des kits viennent d’
+- La [politique de livraison](https://yuma.de/policies/shipping-policy) de Yuma cite l’Allemagne (hors îles allemandes) et l’Autriche, et sa boutique [yuma.fr](https://yuma.fr/policies/shipping-policy) cite la France métropolitaine (pages lues le 23 décembre 2026). PromptQuorum n’a trouvé aucun autre 
+- La [page presse](https://yuma.de/pages/presse) et la [page À propos](https://yuma.de/pages/uber-yuma) de Yuma indiquent 2020, avec un premier site dans un atelier de type garage près de la centrale de Neurath avant le déménagement à Cologne. Ce sont des déclarations de Yuma elle-même.
+- Anker SOLIX et EcoFlow vendent du stockage sous leur propre marque ; la boutique de Yuma référence ces produits et les vend en kits avec modules et fixations sous des noms de kits Yuma. Il s’agit d’une description de ce que listent les boutiques, pas d’un classement.
+- PromptQuorum n’a trouvé aucune boutique américaine sur les pages de Yuma. Les politiques de livraison lues le 23 décembre 2026 citent l’Allemagne, l’Autriche et la France métropolitaine.
+- Où se trouve le magasin Yuma de Cologne et quand est-il ouvert ?
+- La [page du magasin](https://yuma.de/pages/store) de Yuma (lue le 23 décembre 2026) donne l’adresse Lichtstraße 25 à Cologne-Ehrenfeld, ouvert du mardi au jeudi de 9 h à 17 h, avec une pause de Noël jusqu’au 4 janvier 2027. Les horaires changent ; consultez la page avant de vous déplacer. Solarserve
+- Quelle est la taille de Yuma ?
+- La [page presse](https://yuma.de/pages/presse) de Yuma (lue le 23 décembre 2026) indique 45 salariés et plus de 150 000 centrales de balcon installées, et un communiqué de Yuma publié par [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-priva
+- La page presse de Yuma cite trois fondateurs : David Breuer, Gerome Körbel et Sebastian Berben. Solarserver a nommé ces trois personnes comme direction en mars 2024, et pv magazine a cité Sebastian Berben comme l’un des trois fondateurs et gérants en novembre 2024. Le communiqué de TCL SunPower Glob
+- [Yuma : page presse](https://yuma.de/pages/presse)
+- [Yuma : page À propos](https://yuma.de/pages/uber-yuma)
+- [Yuma : mentions légales](https://yuma.de/policies/legal-notice)
+- [Yuma : magasin de Cologne](https://yuma.de/pages/store)
+- [Yuma : livraison en Allemagne et en Autriche](https://yuma.de/policies/shipping-policy)
+- [yuma.fr : livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 mars 2024 : Yuma ouvre un magasin à Cologne](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 août 2024 : RheinEnergie et Yuma coopèrent](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 novembre 2024 : Yuma lance une sous-marque](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 mars 2026 : Yuma intègre des modules TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE : Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations : marques](https://www.anker-in.com/)
+- Yuma GmbH(ケルン)のベランダ太陽光企業の概要
+- ケルンのYuma GmbHの企業概要です。2020年設立、経営陣、ケルンの店舗、ドイツ・オーストリア・フランスへの配送を、Yuma自身の公開ページに基づいて解説します。
+- Yuma GmbHは、ケルンを拠点とするプラグイン式太陽光セットのオンライン販売業者です。2026年12月23日に読み取ったYumaのプレスページによると、2020年に3人の創業者が投資家の資金なしで設立し、従業員は約45人、設置済みのベランダ発電は150,000台以上とされています。Yumaのショップには、Hoymiles、EcoFlow、Anker SOLIX、Jackery、Sunshareなど他ブランドのインバーターや蓄電池が掲載されています。PromptQuorumはこれらの製品をテストしておらず、本プロフィールの数字はYuma自身のものです。
+- **2026年12月23日に読み取ったYuma自身のプレスページによると、Yuma GmbHはケルンを拠点とするプラグイン式太陽光セットのオンライン販売業者で、2020年に3人の創業者が投資家の資金なしで設立しました。PromptQuorumは製品をテストしておらず、数字はYuma自身のものです。**
+- Yumaの[プレスページ](https://yuma.de/pages/presse)(2026年12月23日に読み取った)によると、David Breuer、Gerome Körbel、Sebastian Berbenの3人が2020年にYumaを創業しました。
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、Yuma GmbH(Lichtstr. 25, 50825 Köln)が記載され、ケルン区裁判所(Amtsgericht Köln)にHRB 101575で登録され、David BreuerとSven Rouenhoffが代表者とされています。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)と[会社紹介ページ](https://yuma.de/pages/uber-yuma)は、投資家の資金なしで設立されたと述べています。PromptQuorumは出典欄のページで投資ラウンドを見つけられず、株主名簿も見ていません。
+- Yumaのプレスページには従業員45人、設置済みのベランダ発電150,000台以上とありますが、これはYuma自身の数字であり、PromptQuorumの測定値ではありません。
+- Yumaのショップには、Hoymiles、EcoFlow、Growattのインバーターと、Anker SOLIX、EcoFlow、Hoymiles、Jackery、Sunshareの蓄電池が掲載され、セットにはBasic、Balcony、Flat、Roof、Front、FenceといったYuma名が付いています。
+- Yumaの配送ページにはドイツ(ドイツの島々を除く)、オーストリア、そして[yuma.fr](https://yuma.fr/)ではフランス本土が記載されています。ケルンの店舗は火〜木曜9〜17時の営業とされ、2027年1月4日まで休業です。
+- Yumaのプレスページ(2026年12月23日に読み取った)によると、ケルン拠点、2020年に3人の創業者が設立、投資家の資金なし。
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、住所Lichtstr. 25, 50825 Kölnと、ケルン区裁判所の登録番号HRB 101575が記載されています。[プレスページ](https://yuma.de/pages/presse)は3人の創業者と創業年2020年を挙げ、法的表記はDavid BreuerとSven Rouenhoffを代表者としています。Yumaは投資家の資金なしで設立されたと述べており、PromptQuorumは出典欄のページで投資ラウンドを見つけられませんでした。こ
+- Yuma GmbHは、Yuma自身のプレスページによれば2020年に設立された、ケルン拠点のプラグイン式太陽光セットのオンライン販売業者です。
+- PromptQuorumが読んだページでは、Yumaは大手電子機器グループの子会社ではなく、独立したドイツ企業として示されています。モジュール、インバーター、任意の蓄電池、取り付け部材を組み合わせたセットを販売しています。
+- 設立年はYuma、ショールームはSolarserver、yuma.frはpv magazine、TCLとの提携はTCL SunPower Globalによる。
+- Yumaの[会社紹介ページ](https://yuma.de/pages/uber-yuma)によると、同社は2020年にノイラート褐炭火力発電所の近くにあるガレージのような作業場で始まり、成長に伴ってケルンへ移転しました。[Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)は2024年3月26日に、Yumaが3月27日にケルン・エーレンフェルトで約200m²のショールームを開設したと報じ、2024年
+- Yumaのショップはこれらの名称で完成セットを販売し、取り付け形式は設置面ごとに異なります(yuma.deによる)。
+- [yuma.de](https://yuma.de/)(2026年12月23日に読み取った)によると、Yumaは設置面に合わせた取り付け形式の完成プラグイン式太陽光セットを自社名で販売しています。手すり向けのYuma Balcony、陸屋根・庭向けのYuma Flat、勾配屋根向けのYuma Roof、壁・ファサード向けのYuma Front、フェンス向けのYuma Fence、取り付け金具なしのYuma Basicです。YumaのFrontコレクションのページには「In Deutschland entwickelt」(ドイツで開発)という表示があります。PromptQuorumはYumaのペ
+- ドイツ、オーストリア、フランス本土(Yumaの配送ページ、2026年12月23日に読み取った)。
+- Yumaの[配送ポリシー](https://yuma.de/policies/shipping-policy)(2026年12月23日に読み取った)には、ドイツ国内(ドイツの島々を除く)とオーストリアへの配送が記載され、オーストリアには完成セットのみを運送業者便で送るとあります。ケルンの倉庫での無料受け取りも用意されています。フランス向けショップ[yuma.fr](https://yuma.fr/policies/shipping-policy)は、フランス本土(海外領土を除く)への配送を記載し、法的表記にYuma GmbHを挙げています。ケルンのLichtstraße 25の店舗は、[店舗ペ
+- 系統連系・届出・認証に関する規則は、国・州・電力会社によって異なります。このプロフィールは法的・電気工事上の助言ではありません。電力会社または有資格の電気技術者にご相談ください。
+- Yumaのショップは他ブランド(Hoymiles、EcoFlow、Anker SOLIX、Jackery)のインバーターと蓄電池を掲載し、セットとして販売しています。
+- ベランダ太陽光のサプライチェーンは、モジュールメーカー、インバーター・バッテリーメーカー、両者を消費者向けセットにまとめる再販業者の3層で説明できます。ショップの掲載内容によると、Yumaは再販業者の層で販売しています。Hoymiles、EcoFlow、Anker SOLIX、Jackery、Sunshareなど他ブランドのインバーターと蓄電池を掲載し、Yuma名のセットとしてモジュールや取り付け部材と組み合わせています。これに対し、Anker SOLIXとEcoFlowは自社ブランドで蓄電製品を販売しており、その一部はYumaのショップにも掲載されています。PromptQuorumは、どちら
+- yuma.de(2026年12月23日に読み取った)に記載。PromptQuorumは供給契約を読んでいません。
+- [Yumaのショップ](https://yuma.de/)には、Hoymilesのインバーター(HMSシリーズ、HiFlow 1600 Pro)、EcoFlow STREAMインバーター、Growatt NEO 800M-Xインバーター、Anker SOLIX(Solarbank 3・4シリーズ)、EcoFlow(STREAMおよびDelta 2シリーズ)、Hoymiles(HiBattery 1920 ACおよび4020シリーズ)、Jackery(SolarVault 3シリーズ)の蓄電池が記載されています(2026年12月23日に読み取った)。[店舗ページ](https://yuma.de
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、ケルン区裁判所にHRB 101575で登録されたYuma GmbHが記載され、David BreuerとSven Rouenhoffが代表者とされています。Yumaの[プレスページ](https://yuma.de/pages/presse)は、3人の創業者が投資家の支援なしで2020年に会社を設立したと述べています。PromptQuorumは株主名簿を見ておらず、誰が株式を保有しているかは述べられません。
+- PromptQuorumは、出典欄のページで親会社に関する記載を見つけられませんでした。TCL SunPower Globalの2026年3月のプレスリリースはYumaを「an independent, self-financed company」(独立した自己資金の会社)と呼んでいますが、これは提携先の発言です。Yumaのショップが掲載するブランドAnker SOLIXはAnker Innovationsに属し、SZSEの企業ページはAnker InnovationsをChiNext市場の上場企業としています。
+- Yumaのショップは、他社のブランド名(Hoymiles、EcoFlow、Growatt、Anker SOLIX、Jackery、Sunshare)でインバーターと蓄電池を掲載しており、PromptQuorumはYumaがインバーターやバッテリーを製造するという記載を見つけられませんでした。YumaのFrontコレクションのページには「In Deutschland entwickelt」(ドイツで開発)の表示がありますが、取り付けシステムやモジュールの製造元はPromptQuorumには見つかりませんでした。
+- [yuma.de](https://yuma.de/)によると、Yumaはモジュール、インバーター、任意の蓄電池、取り付けシステムを組み合わせたプラグイン式太陽光セットを、Basic、Balcony、Flat、Roof、Front、Fenceの名称で販売し、蓄電池やアクセサリーも扱っています。セット内のインバーターと蓄電池は、ショップに掲載された他ブランドのものです。
+- Yumaの[配送ポリシー](https://yuma.de/policies/shipping-policy)にはドイツ(ドイツの島々を除く)とオーストリアが、ショップ[yuma.fr](https://yuma.fr/policies/shipping-policy)にはフランス本土が記載されています(いずれも2026年12月23日に読み取った)。PromptQuorumは他の国を見つけられませんでした。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)と[会社紹介ページ](https://yuma.de/pages/uber-yuma)は2020年としており、ケルンへ移る前の最初の拠点はノイラート発電所の近くにあるガレージのような作業場でした。これらはYuma自身の説明です。
+- Anker SOLIXとEcoFlowは自社ブランドで蓄電製品を販売しています。Yumaのショップはそれらの製品を掲載し、Yuma名のセットとしてモジュールや取り付け金具と組み合わせて販売しています。これはショップの掲載内容の説明であり、順位付けではありません。
+- PromptQuorumは、Yumaのページに米国向けショップを見つけられませんでした。2026年12月23日に読み取った配送ポリシーには、ドイツ、オーストリア、フランス本土が記載されています。日本は記載されていません。
+- Yumaのケルンの店舗はどこにあり、いつ営業していますか?
+- Yumaの[店舗ページ](https://yuma.de/pages/store)(2026年12月23日に読み取った)には、ケルン・エーレンフェルトのLichtstraße 25で、火〜木曜9〜17時の営業、2027年1月4日までクリスマス休業とあります。営業時間は変わるため、訪問前にページをご覧ください。Solarserverは2024年3月27日のショールーム開設を報じました。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)(2026年12月23日に読み取った)には、従業員45人、設置済みのベランダ発電150,000台以上とあり、[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)が2024年11月28日に掲載したYumaのプレスリリースは、販売したソーラーモジュールが300,000枚超と述べています。Stepstoneの企業プロフィールは従
+- Yumaのプレスページは、David Breuer、Gerome Körbel、Sebastian Berbenの3人の創業者を挙げています。Solarserverは2024年3月にこの3人を経営陣として挙げ、pv magazineは2024年11月にSebastian Berbenを3人の創業者兼代表取締役の1人として引用しました。TCL SunPower Globalの2026年3月24日のリリースはSven Rouenhoffを代表取締役としており、Yumaの法的表記はDavid BreuerとSven Rouenhoffを代表者としています。
+- [Yuma:プレスページ](https://yuma.de/pages/presse)
+- [Yuma:会社紹介ページ](https://yuma.de/pages/uber-yuma)
+- [Yuma:法的表記](https://yuma.de/policies/legal-notice)
+- [Yuma:ケルンの店舗](https://yuma.de/pages/store)
+- [Yuma:配送ポリシー](https://yuma.de/policies/shipping-policy)
+- [yuma.fr:配送ポリシー](https://yuma.fr/policies/shipping-policy)
+- [Solarserver、2024年3月26日:Yumaがケルンに店舗を開設](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver、2024年8月22日:RheinEnergieとYumaが提携](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine、2024年11月28日:Yumaがサブブランドを開始](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global、2026年3月24日:YumaがTCL Solarモジュールを採用](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE:Anker Innovations Technology(300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations:ブランド](https://www.anker-in.com/)
+- Yuma GmbH科隆阳台太阳能公司简介:成立与门店
+- Yuma GmbH公司简介:总部科隆,2020年成立,介绍管理层、科隆门店,以及发货至德国、奥地利和法国的情况,均据Yuma自身页面整理,供了解该公司背景时参考。
+- Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商。据Yuma新闻页面(读取于2026年12月23日),三位创始人于2020年在没有投资人出资的情况下创办了公司;页面列出约45名员工和超过150,000套已安装的阳台光伏系统。Yuma的商店列出Hoymiles、EcoFlow、Anker SOLIX、Jackery和Sunshare等其他品牌的逆变器和储能产品。PromptQuorum未测试这些产品;本简介中的数字均来自Yuma自身。
+- **据Yuma自己的新闻页面(读取于2026年12月23日),Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商,由三位创始人于2020年在没有投资人出资的情况下创办。PromptQuorum未测试其产品,数字来自Yuma自身。**
+- 据Yuma的[新闻页面](https://yuma.de/pages/presse)(读取于2026年12月23日),David Breuer、Gerome Körbel和Sebastian Berben于2020年创办了Yuma。
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)列出Yuma GmbH(Lichtstr. 25, 50825 Köln),在科隆地方法院(Amtsgericht Köln)登记,编号HRB 101575,由David Breuer和Sven Rouenhoff代表。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)和[关于页面](https://yuma.de/pages/uber-yuma)称公司在没有投资人出资的情况下创办;PromptQuorum在来源列表中的页面里未发现投资轮次,也未看到股东名册。
+- Yuma新闻页面列出45名员工和超过150,000套已安装的阳台光伏系统;这些是Yuma自己的数字,不是PromptQuorum的测量值。
+- Yuma的商店列出Hoymiles、EcoFlow和Growatt的逆变器,以及Anker SOLIX、EcoFlow、Hoymiles、Jackery和Sunshare的储能产品;其套件使用Basic、Balcony、Flat、Roof、Front和Fence等Yuma名称。
+- Yuma的配送页面列出德国(不含德国岛屿)、奥地利,以及在[yuma.fr](https://yuma.fr/)上列出的法国本土;其科隆门店标明周二至周四9:00至17:00营业,并休息至2027年1月4日。
+- 据Yuma新闻页面(读取于2026年12月23日):总部科隆,2020年由三位创始人创办,没有投资人出资。
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)给出地址Lichtstr. 25, 50825 Köln,以及科隆地方法院的登记编号HRB 101575。其[新闻页面](https://yuma.de/pages/presse)列出三位创始人和2020年的成立年份;法律声明将David Breuer和Sven Rouenhoff列为代表人。Yuma称公司在没有投资人出资的情况下创办;PromptQuorum在来源列表中的页面里未发现投资轮次。这与Anker SOLIX不同:[anker-in.com](http
+- Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商,据Yuma自己的新闻页面成立于2020年。
+- 在PromptQuorum读到的页面中,Yuma是一家独立的德国公司,而不是大型电子集团的子公司;它销售由组件、逆变器、可选储能和安装部件组成的套件。
+- 成立年份据Yuma;展厅据Solarserver;yuma.fr据pv magazine;与TCL的合作据TCL SunPower Global。
+- Yuma的[关于页面](https://yuma.de/pages/uber-yuma)称,公司2020年起步于诺伊拉特褐煤电厂附近一间类似车库的工作间,后因业务增长迁往科隆。[Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)于2024年3月26日报道,Yuma于3月27日在科隆-埃伦费尔德开设了近200平方米的展厅;并于2024年8月22日报道,Yuma与科隆能源供应商RheinEnergie启动
+- Yuma的商店以这些名称销售完整套件,安装形式因安装面而异(据yuma.de)。
+- 据[yuma.de](https://yuma.de/)(读取于2026年12月23日),Yuma以自有名称销售完整的插电式光伏套件,安装形式与安装表面相匹配:Yuma Balcony用于栏杆,Yuma Flat用于平屋顶和花园,Yuma Roof用于坡屋顶,Yuma Front用于墙面和外立面,Yuma Fence用于围栏,Yuma Basic不含支架。Yuma的Front系列页面带有“In Deutschland entwickelt”(在德国开发)的标注。PromptQuorum在Yuma的页面上未找到支架或组件的制造商;TCL SunPower Global 2026年3月的新闻稿称,
+- 德国、奥地利和法国本土,据Yuma的配送页面(读取于2026年12月23日)。
+- Yuma的[配送政策](https://yuma.de/policies/shipping-policy)(读取于2026年12月23日)称,公司向德国境内(不含德国岛屿)和奥地利发货,其中奥地利仅发完整套件,由货运公司配送;也提供科隆仓库免费自提。其法国网店[yuma.fr](https://yuma.fr/policies/shipping-policy)称向法国本土(不含海外领地)发货,并在法律声明中列出Yuma GmbH。据[门店页面](https://yuma.de/pages/store),位于Lichtstraße 25的科隆门店标明周二至周四9:00至17:00营业,圣诞假期休
+- Yuma的商店列出其他品牌(Hoymiles、EcoFlow、Anker SOLIX、Jackery)的逆变器和储能产品,并以套件形式销售。
+- 阳台光伏供应链可分为三层:组件制造商、逆变器和电池制造商,以及把二者打包成消费者套件的经销商。根据其商店的列表,Yuma处于经销商这一层:它列出Hoymiles、EcoFlow、Anker SOLIX、Jackery和Sunshare等其他品牌的逆变器和储能产品,并以Yuma套件名称把它们与组件和安装部件组合销售。相比之下,Anker SOLIX和EcoFlow以自有品牌销售储能产品,其中一部分也出现在Yuma的商店中。PromptQuorum未读到说明这两种模式各自有多普遍的市场调查。
+- 列于yuma.de(读取于2026年12月23日);PromptQuorum未读到任何供货协议。
+- [Yuma的商店](https://yuma.de/)列出Hoymiles逆变器(HMS系列、HiFlow 1600 Pro)、EcoFlow STREAM逆变器、Growatt NEO 800M-X逆变器,以及Anker SOLIX(Solarbank 3和4系列)、EcoFlow(STREAM和Delta 2系列)、Hoymiles(HiBattery 1920 AC和4020系列)和Jackery(SolarVault 3系列)的储能产品(读取于2026年12月23日)。其[门店页面](https://yuma.de/pages/store)还列出Sunshare储能产品。这些是Yuma
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)列出在科隆地方法院登记、编号HRB 101575的Yuma GmbH,由David Breuer和Sven Rouenhoff代表。Yuma的[新闻页面](https://yuma.de/pages/presse)称,三位创始人于2020年在没有投资人支持的情况下创办了公司。PromptQuorum未看到股东名册,无法说明谁持有股份。
+- PromptQuorum在来源列表中的页面里未发现关于母公司的说法。TCL SunPower Global 2026年3月的新闻稿称Yuma是“an independent, self-financed company”(独立、自筹资金的公司);这是合作方的说法。Yuma商店列出的品牌Anker SOLIX隶属于Anker Innovations,SZSE公司页面显示其在创业板上市。
+- Yuma的商店以其他公司的品牌名称列出逆变器和储能产品(Hoymiles、EcoFlow、Growatt、Anker SOLIX、Jackery、Sunshare),PromptQuorum未发现Yuma制造逆变器或电池的说法。Yuma的Front系列页面带有“In Deutschland entwickelt”(在德国开发)的标注;PromptQuorum未找到安装系统或组件的制造商。
+- 据[yuma.de](https://yuma.de/),Yuma销售由组件、逆变器、可选储能和安装系统组成的完整插电式光伏套件,名称为Basic、Balcony、Flat、Roof、Front和Fence,另有储能产品和配件。套件中的逆变器和储能产品来自商店列出的其他品牌。
+- Yuma的[配送政策](https://yuma.de/policies/shipping-policy)列出德国(不含德国岛屿)和奥地利,其网店[yuma.fr](https://yuma.fr/policies/shipping-policy)列出法国本土(均读取于2026年12月23日)。PromptQuorum未发现其他国家。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)和[关于页面](https://yuma.de/pages/uber-yuma)给出2020年,并称迁往科隆之前,最初的据点是诺伊拉特电厂附近一间类似车库的工作间。这些是Yuma自己的说法。
+- Anker SOLIX和EcoFlow以自有品牌销售储能产品;Yuma的商店列出这些产品,并以Yuma套件名称把它们与组件和支架组合销售。这是对商店所列内容的描述,不是排名。
+- PromptQuorum在Yuma的页面上未发现美国网店。2026年12月23日读取的配送政策列出德国、奥地利和法国本土。
+- Yuma的[门店页面](https://yuma.de/pages/store)(读取于2026年12月23日)给出地址为科隆-埃伦费尔德的Lichtstraße 25,周二至周四9:00至17:00营业,圣诞假期休息至2027年1月4日。营业时间会变化,请在前往前查看该页面。Solarserver报道了2024年3月27日展厅开业。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)(读取于2026年12月23日)列出45名员工和超过150,000套已安装的阳台光伏系统,而Yuma于2024年11月28日通过[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)发布的新闻稿称已售出超过300,000块光伏组件。Stepstone的雇主资料列出1至10名员工;PromptQuorum无法使这些数字一致。以上均
+- Yuma的新闻页面列出三位创始人:David Breuer、Gerome Körbel和Sebastian Berben。Solarserver在2024年3月把这三人称为管理层,pv magazine在2024年11月引述Sebastian Berben为三位创始人兼总经理之一。TCL SunPower Global 2026年3月24日的新闻稿称Sven Rouenhoff为总经理,Yuma的法律声明则将David Breuer和Sven Rouenhoff列为代表人。
+- [Yuma:新闻页面](https://yuma.de/pages/presse)
+- [Yuma:关于页面](https://yuma.de/pages/uber-yuma)
+- [Yuma:法律声明](https://yuma.de/policies/legal-notice)
+- [Yuma:科隆门店](https://yuma.de/pages/store)
+- [Yuma:配送政策](https://yuma.de/policies/shipping-policy)
+- [yuma.fr:配送政策](https://yuma.fr/policies/shipping-policy)
+- [Solarserver,2024年3月26日:Yuma在科隆开设门店](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver,2024年8月22日:RheinEnergie与Yuma合作](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine,2024年11月28日:Yuma推出子品牌](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global,2026年3月24日:Yuma采用TCL Solar组件](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE:Anker Innovations Technology(300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations:品牌](https://www.anker-in.com/)
+- Yuma GmbH Colonia: perfil de empresa solar de balcón
+- Perfil de Yuma GmbH, de Colonia: fundación en 2020, dirección, tienda y envíos a Alemania, Austria y Francia, según las propias páginas de Yuma.
+- Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia. Según la página de prensa de Yuma, leída el 23 de diciembre de 2026, tres fundadores la crearon en 2020 sin financiación de inversores; la página indica unos 45 empleados y más de 150.000 minicentrales solares de balc
+- **Según su página de prensa, leída el 23 de diciembre de 2026, Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia, fundado en 2020 por tres fundadores sin financiación de inversores. PromptQuorum no probó sus productos; las cifras son de Yuma.**
+- Según la [página de prensa](https://yuma.de/pages/presse) de Yuma (leída el 23 de diciembre de 2026), David Breuer, Gerome Körbel y Sebastian Berben fundaron Yuma en 2020.
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) menciona a Yuma GmbH, Lichtstr. 25, 50825 Köln, inscrita en el Amtsgericht Köln con el número HRB 101575 y representada por David Breuer y Sven Rouenhoff.
+- La [página de prensa](https://yuma.de/pages/presse) y la [página Sobre Yuma](https://yuma.de/pages/uber-yuma) dicen que la empresa se fundó sin financiación de inversores; PromptQuorum no encontró ninguna ronda de inversión en las páginas citadas en Fuentes y no vio un registro de socios.
+- La página de prensa de Yuma indica 45 empleados y más de 150.000 minicentrales solares de balcón instaladas; son cifras de Yuma, no mediciones de PromptQuorum.
+- La tienda de Yuma lista inversores de Hoymiles, EcoFlow y Growatt y almacenamiento de Anker SOLIX, EcoFlow, Hoymiles, Jackery y Sunshare; sus kits llevan nombres de Yuma como Basic, Balcony, Flat, Roof, Front y Fence.
+- Las páginas de envío de Yuma citan Alemania (sin las islas alemanas), Austria y, en [yuma.fr](https://yuma.fr/), la Francia metropolitana; su tienda de Colonia figura abierta de martes a jueves de 9:00 a 17:00 y cerrada hasta el 4 de enero de 2027.
+- Según la página de prensa de Yuma (leída el 23 de diciembre de 2026): Colonia, fundada en 2020 por tres fundadores, sin financiación de inversores.
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) da la dirección Lichtstr. 25, 50825 Köln y el número de registro HRB 101575 del Amtsgericht Köln. Su [página de prensa](https://yuma.de/pages/presse) nombra a tres fundadores y 2020 como año de fundaci
+- Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia, fundado en 2020 según la propia página de prensa de Yuma.
+- En las páginas que leyó PromptQuorum, Yuma aparece como una empresa alemana independiente y no como filial de un gran grupo de electrónica; vende kits que combinan módulos, inversores, almacenamiento opcional y piezas de montaje.
+- Año de fundación según Yuma; showroom según Solarserver; yuma.fr según pv magazine; alianza con TCL según TCL SunPower Global.
+- La [página Sobre Yuma](https://yuma.de/pages/uber-yuma) dice que la empresa empezó en 2020 en un taller similar a un garaje cerca de la central de lignito de Neurath y que más tarde se trasladó a Colonia por razones de crecimiento. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke
+- La tienda de Yuma vende kits completos con estos nombres; los formatos de montaje varían según la superficie de instalación, según yuma.de.
+- Según [yuma.de](https://yuma.de/) (leído el 23 de diciembre de 2026), Yuma vende kits solares enchufables completos con nombres propios, con formatos de montaje adaptados a la superficie de instalación: Yuma Balcony para barandillas, Yuma Flat para tejados planos y jardines, Yuma Roof para tejados i
+- Alemania, Austria y Francia metropolitana según las páginas de envío de Yuma (leídas el 23 de diciembre de 2026).
+- La [política de envío](https://yuma.de/policies/shipping-policy) de Yuma (leída el 23 de diciembre de 2026) indica entregas dentro de Alemania, excepto las islas alemanas, y a Austria, donde solo envía kits completos mediante transportista; también ofrece recogida gratuita en su almacén de Colonia. 
+- La tienda de Yuma lista inversores y almacenamiento de otras marcas (Hoymiles, EcoFlow, Anker SOLIX, Jackery) y los vende en kits.
+- La cadena de suministro del solar de balcón puede describirse en tres capas: fabricantes de módulos, fabricantes de inversores y baterías, y revendedores que los combinan en kits para el consumidor. Según los listados de su tienda, Yuma vende en la capa de revendedores: lista inversores y almacenami
+- Citadas en yuma.de (leído el 23 de diciembre de 2026); PromptQuorum no leyó ningún acuerdo de suministro.
+- La [tienda de Yuma](https://yuma.de/) cita inversores Hoymiles (serie HMS, HiFlow 1600 Pro), inversores EcoFlow STREAM, un inversor Growatt NEO 800M-X y almacenamiento de Anker SOLIX (series Solarbank 3 y 4), EcoFlow (series STREAM y Delta 2), Hoymiles (HiBattery 1920 AC y serie 4020) y Jackery (ser
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) menciona a Yuma GmbH, inscrita en el Amtsgericht Köln con el número HRB 101575 y representada por David Breuer y Sven Rouenhoff. La [página de prensa](https://yuma.de/pages/presse) de Yuma dice que tre
+- PromptQuorum no encontró ninguna mención a una matriz en las páginas citadas en Fuentes. El comunicado de TCL SunPower Global de marzo de 2026 llama a Yuma «an independent, self-financed company» (una empresa independiente y autofinanciada); es la declaración de un socio. Anker SOLIX, una marca que 
+- La tienda de Yuma lista inversores y almacenamiento con marcas de otras empresas (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), y PromptQuorum no encontró ninguna mención de que Yuma fabrique inversores o baterías. La página de la colección Front de Yuma lleva la etiqueta «In Deutschl
+- Según [yuma.de](https://yuma.de/), Yuma vende kits solares enchufables completos con módulos, inversor, almacenamiento opcional y sistema de montaje, con los nombres Basic, Balcony, Flat, Roof, Front y Fence, además de almacenamiento y accesorios. Los inversores y el almacenamiento de los kits proce
+- La [política de envío](https://yuma.de/policies/shipping-policy) de Yuma cita Alemania (sin las islas alemanas) y Austria, y su tienda [yuma.fr](https://yuma.fr/policies/shipping-policy) cita la Francia metropolitana (páginas leídas el 23 de diciembre de 2026). PromptQuorum no encontró otros países 
+- La [página de prensa](https://yuma.de/pages/presse) y la [página Sobre Yuma](https://yuma.de/pages/uber-yuma) de Yuma indican 2020, con una primera sede en un taller similar a un garaje cerca de la central de Neurath antes del traslado a Colonia. Son declaraciones de la propia Yuma.
+- Anker SOLIX y EcoFlow venden productos de almacenamiento con su propia marca; la tienda de Yuma lista esos productos y los vende en kits con módulos y soportes bajo nombres de kit de Yuma. Es una descripción de lo que listan las tiendas, no una clasificación.
+- PromptQuorum no encontró ninguna tienda estadounidense en las páginas de Yuma. Las políticas de envío leídas el 23 de diciembre de 2026 citan Alemania, Austria y la Francia metropolitana.
+- ¿Dónde está la tienda de Yuma en Colonia y cuándo abre?
+- La [página de la tienda](https://yuma.de/pages/store) de Yuma (leída el 23 de diciembre de 2026) da la dirección Lichtstraße 25, en Colonia-Ehrenfeld, abierta de martes a jueves de 9:00 a 17:00, con una pausa navideña hasta el 4 de enero de 2027. Los horarios cambian; consulta la página antes de ir.
+- La [página de prensa](https://yuma.de/pages/presse) de Yuma (leída el 23 de diciembre de 2026) indica 45 empleados y más de 150.000 minicentrales solares de balcón instaladas, y un comunicado de Yuma publicado por [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke
+- La página de prensa de Yuma nombra a tres fundadores: David Breuer, Gerome Körbel y Sebastian Berben. Solarserver nombró a estos tres como la dirección en marzo de 2024, y pv magazine citó a Sebastian Berben como uno de los tres fundadores y gerentes en noviembre de 2024. El comunicado de TCL SunPow
+- [Yuma: página de prensa](https://yuma.de/pages/presse)
+- [Yuma: página Sobre Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: aviso legal](https://yuma.de/policies/legal-notice)
+- [Yuma: tienda de Colonia](https://yuma.de/pages/store)
+- [Yuma: política de envío](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: política de envío](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 de marzo de 2024: Yuma abre una tienda en Colonia](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 de agosto de 2024: RheinEnergie y Yuma cooperan](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 de noviembre de 2024: Yuma lanza una submarca](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 de marzo de 2026: Yuma integra módulos TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: marcas](https://www.anker-in.com/)
+- Yuma GmbH Colônia: perfil da empresa solar de varanda
+- Perfil da Yuma GmbH, de Colônia: fundação em 2020, direção, loja e envio para Alemanha, Áustria e França, segundo as páginas da própria Yuma.
+- A Yuma GmbH é uma varejista on-line de kits solares plug-in com sede em Colônia. Segundo a página de imprensa da Yuma, lida em 23 de dezembro de 2026, três fundadores a criaram em 2020 sem financiamento de investidores; a página informa cerca de 45 funcionários e mais de 150.000 minicentrais solares
+- **Segundo sua página de imprensa, lida em 23 de dezembro de 2026, a Yuma GmbH é uma varejista on-line de kits solares plug-in de Colônia, fundada em 2020 por três fundadores sem financiamento de investidores. A PromptQuorum não testou os produtos; os números são da Yuma.**
+- Segundo a [página de imprensa](https://yuma.de/pages/presse) da Yuma (lida em 23 de dezembro de 2026), David Breuer, Gerome Körbel e Sebastian Berben fundaram a Yuma em 2020.
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) cita a Yuma GmbH, Lichtstr. 25, 50825 Köln, registrada no Amtsgericht Köln sob o número HRB 101575 e representada por David Breuer e Sven Rouenhoff.
+- A [página de imprensa](https://yuma.de/pages/presse) e a [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) dizem que a empresa foi fundada sem financiamento de investidores; a PromptQuorum não encontrou rodada de investimento nas páginas citadas em Fontes e não viu um registro de sócios.
+- A página de imprensa da Yuma informa 45 funcionários e mais de 150.000 minicentrais solares de varanda instaladas; são números da Yuma, não medições da PromptQuorum.
+- A loja da Yuma lista inversores da Hoymiles, EcoFlow e Growatt e armazenamento da Anker SOLIX, EcoFlow, Hoymiles, Jackery e Sunshare; seus kits têm nomes Yuma como Basic, Balcony, Flat, Roof, Front e Fence.
+- As páginas de envio da Yuma citam a Alemanha (sem as ilhas alemãs), a Áustria e, em [yuma.fr](https://yuma.fr/), a França metropolitana; sua loja em Colônia aparece aberta de terça a quinta, das 9h às 17h, e fechada até 4 de janeiro de 2027.
+- Segundo a página de imprensa da Yuma (lida em 23 de dezembro de 2026): Colônia, fundada em 2020 por três fundadores, sem financiamento de investidores.
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) informa o endereço Lichtstr. 25, 50825 Köln e o número de registro HRB 101575 no Amtsgericht Köln. Sua [página de imprensa](https://yuma.de/pages/presse) cita três fundadores e 2020 como ano de fundação; 
+- A Yuma GmbH é uma varejista on-line de kits solares plug-in com sede em Colônia, fundada em 2020 segundo a própria página de imprensa da Yuma.
+- Nas páginas que a PromptQuorum leu, a Yuma aparece como uma empresa alemã independente, e não como subsidiária de um grande grupo de eletrônicos; ela vende kits que combinam módulos, inversores, armazenamento opcional e peças de fixação.
+- Ano de fundação segundo a Yuma; showroom segundo a Solarserver; yuma.fr segundo a pv magazine; parceria com a TCL segundo a TCL SunPower Global.
+- A [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) diz que a empresa começou em 2020 numa oficina semelhante a uma garagem perto da usina de linhito de Neurath e depois se mudou para Colônia por motivos de crescimento. A [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onli
+- A loja da Yuma vende kits completos com esses nomes; os formatos de fixação variam conforme a superfície de instalação, segundo yuma.de.
+- Segundo [yuma.de](https://yuma.de/) (lido em 23 de dezembro de 2026), a Yuma vende kits solares plug-in completos com nomes próprios, com formatos de fixação adequados à superfície de instalação: Yuma Balcony para guarda-corpos, Yuma Flat para lajes planas e jardins, Yuma Roof para telhados inclinad
+- Mercados citados pela Yuma
+- Alemanha, Áustria e França metropolitana segundo as páginas de envio da Yuma (lidas em 23 de dezembro de 2026).
+- A [política de envio](https://yuma.de/policies/shipping-policy) da Yuma (lida em 23 de dezembro de 2026) informa entregas dentro da Alemanha, exceto as ilhas alemãs, e para a Áustria, onde envia apenas kits completos por transportadora; também oferece retirada gratuita em seu depósito de Colônia. Su
+- A loja da Yuma lista inversores e armazenamento de outras marcas (Hoymiles, EcoFlow, Anker SOLIX, Jackery) e os vende em kits.
+- A cadeia de suprimentos da energia solar de varanda pode ser descrita em três camadas: fabricantes de módulos, fabricantes de inversores e baterias e revendedores que juntam tudo em kits para o consumidor. Pelas listagens de sua loja, a Yuma vende na camada de revendedores: lista inversores e armaze
+- Citadas em yuma.de (lido em 23 de dezembro de 2026); a PromptQuorum não leu nenhum acordo de fornecimento.
+- A [loja da Yuma](https://yuma.de/) cita inversores Hoymiles (série HMS, HiFlow 1600 Pro), inversores EcoFlow STREAM, um inversor Growatt NEO 800M-X e armazenamento da Anker SOLIX (séries Solarbank 3 e 4), EcoFlow (séries STREAM e Delta 2), Hoymiles (HiBattery 1920 AC e série 4020) e Jackery (série S
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) cita a Yuma GmbH, registrada no Amtsgericht Köln sob o número HRB 101575 e representada por David Breuer e Sven Rouenhoff. A [página de imprensa](https://yuma.de/pages/presse) da Yuma diz que três fundado
+- A PromptQuorum não encontrou menção a uma controladora nas páginas citadas em Fontes. O comunicado da TCL SunPower Global de março de 2026 chama a Yuma de «an independent, self-financed company» (empresa independente e autofinanciada); é a declaração de um parceiro. A Anker SOLIX, marca listada na l
+- A loja da Yuma lista inversores e armazenamento com marcas de outras empresas (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), e a PromptQuorum não encontrou declaração de que a Yuma fabrique inversores ou baterias. A página da coleção Front da Yuma traz o rótulo «In Deutschland entwick
+- Segundo [yuma.de](https://yuma.de/), a Yuma vende kits solares plug-in completos com módulos, inversor, armazenamento opcional e sistema de fixação, com os nomes Basic, Balcony, Flat, Roof, Front e Fence, além de armazenamento e acessórios. Os inversores e o armazenamento dos kits vêm de outras marc
+- A [política de envio](https://yuma.de/policies/shipping-policy) da Yuma cita a Alemanha (sem as ilhas alemãs) e a Áustria, e sua loja [yuma.fr](https://yuma.fr/policies/shipping-policy) cita a França metropolitana (páginas lidas em 23 de dezembro de 2026). A PromptQuorum não encontrou outros países 
+- A [página de imprensa](https://yuma.de/pages/presse) e a [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) indicam 2020, com uma primeira base numa oficina semelhante a uma garagem perto da usina de Neurath antes da mudança para Colônia. São declarações da própria Yuma.
+- A Anker SOLIX e a EcoFlow vendem produtos de armazenamento com marca própria; a loja da Yuma lista esses produtos e os vende em kits com módulos e suportes sob nomes de kit da Yuma. É uma descrição do que as lojas listam, não um ranking.
+- A PromptQuorum não encontrou nenhuma loja americana nas páginas da Yuma. As políticas de envio lidas em 23 de dezembro de 2026 citam Alemanha, Áustria e França metropolitana.
+- Onde fica a loja da Yuma em Colônia e quando ela abre?
+- A [página da loja](https://yuma.de/pages/store) da Yuma (lida em 23 de dezembro de 2026) informa o endereço Lichtstraße 25, em Colônia-Ehrenfeld, aberta de terça a quinta, das 9h às 17h, com pausa de fim de ano até 4 de janeiro de 2027. Os horários mudam; consulte a página antes de ir. A Solarserver
+- Qual é o tamanho da Yuma?
+- A [página de imprensa](https://yuma.de/pages/presse) da Yuma (lida em 23 de dezembro de 2026) informa 45 funcionários e mais de 150.000 minicentrais solares de varanda instaladas, e um comunicado da Yuma publicado pela [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-unter
+- A página de imprensa da Yuma cita três fundadores: David Breuer, Gerome Körbel e Sebastian Berben. A Solarserver citou esses três como direção em março de 2024, e a pv magazine citou Sebastian Berben como um dos três fundadores e diretores em novembro de 2024. O comunicado da TCL SunPower Global de 
+- [Yuma: página de imprensa](https://yuma.de/pages/presse)
+- [Yuma: página Sobre a Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: aviso legal](https://yuma.de/policies/legal-notice)
+- [Yuma: loja de Colônia](https://yuma.de/pages/store)
+- [Yuma: política de envio](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: política de envio](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 de março de 2024: Yuma abre loja em Colônia](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 de agosto de 2024: RheinEnergie e Yuma cooperam](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 de novembro de 2024: Yuma lança submarca](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 de março de 2026: Yuma integra módulos TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: marcas](https://www.anker-in.com/)
+- Yuma: ملف تعريفي لشركة الطاقة الشمسية للشرفات
+- Yuma GmbH كولونيا: ملف تعريفي لشركة الطاقة الشمسية
+- ملف تعريفي لشركة Yuma GmbH في كولونيا: تأسست عام 2020، الإدارة، المتجر، الشحن إلى ألمانيا والنمسا وفرنسا، والعلامات في متجرها، بحسب صفحات Yuma نفسها.
+- قرّاء يبحثون عن معلومات حول شركة Yuma
+- Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، ومقره كولونيا. بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026)، أسسها ثلاثة مؤسسين عام 2020 دون تمويل من مستثمرين، وتذكر نحو 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة. يعرض متجر Yuma محوّلات وتخزيناً من علامات أخرى، منها H
+- **بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026)، فإن Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، مقره كولونيا، وأسسه ثلاثة مؤسسين عام 2020 دون تمويل من مستثمرين. لم تختبر PromptQuorum منتجاتها؛ الأرقام من Yuma نفسها.**
+- بحسب [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma (قُرئ في 23 ديسمبر 2026)، أسس David Breuer وGerome Körbel وSebastian Berben شركة Yuma عام 2020.
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) شركة Yuma GmbH وعنوانها Lichtstr. 25, 50825 Köln، المسجلة لدى Amtsgericht Köln برقم HRB 101575، ويمثلها David Breuer وSven Rouenhoff.
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) و[صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) أنها تأسست دون تمويل من مستثمرين؛ ولم تجد PromptQuorum جولة استثمار في الصفحات المدرجة تحت المصادر، ولم تطّلع على سجل للمساهمين.
+- تذكر صفحة الصحافة لدى Yuma 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة؛ وهذه أرقام Yuma نفسها وليست قياسات من PromptQuorum.
+- يعرض متجر Yuma محوّلات من Hoymiles وEcoFlow وGrowatt، وتخزيناً من Anker SOLIX وEcoFlow وHoymiles وJackery وSunshare؛ وتحمل مجموعاتها أسماء Yuma مثل Basic وBalcony وFlat وRoof وFront وFence.
+- تذكر صفحات الشحن لدى Yuma ألمانيا (باستثناء الجزر الألمانية) والنمسا، وعلى [yuma.fr](https://yuma.fr/) فرنسا القارية؛ ويُذكر أن متجرها في كولونيا يفتح من الثلاثاء إلى الخميس من 9:00 إلى 17:00 ومغلق حتى 4 يناير 2027.
+- بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026): كولونيا، تأسست عام 2020 على يد ثلاثة مؤسسين، دون تمويل من مستثمرين.
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) العنوان Lichtstr. 25, 50825 Köln ورقم السجل HRB 101575 لدى Amtsgericht Köln. وتذكر [صفحة الصحافة](https://yuma.de/pages/presse) ثلاثة مؤسسين وعام 2020 سنةً للتأسيس، بينما يذكر الإشعار القانوني David Breu
+- Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، مقره كولونيا، وتأسس عام 2020 بحسب صفحة الصحافة لدى Yuma نفسها.
+- في الصفحات التي قرأتها PromptQuorum تظهر Yuma شركة ألمانية مستقلة وليست فرعاً لمجموعة إلكترونيات أكبر؛ وهي تبيع مجموعات تجمع الألواح والمحوّلات والتخزين الاختياري وقطع التثبيت.
+- سنة التأسيس بحسب Yuma؛ صالة العرض بحسب Solarserver؛ yuma.fr بحسب pv magazine؛ الشراكة مع TCL بحسب TCL SunPower Global.
+- تقول [صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) لدى Yuma إن الشركة بدأت عام 2020 في ورشة تشبه المرآب قرب محطة نويراث لحرق الليغنيت، ثم انتقلت إلى كولونيا لأسباب تتعلق بالنمو. وذكر [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladenges
+- خط المنتجات (صيغ التثبيت)
+- يبيع متجر Yuma مجموعات كاملة بهذه الأسماء؛ وتختلف صيغ التثبيت بحسب سطح التركيب، بحسب yuma.de.
+- بحسب [yuma.de](https://yuma.de/) (قُرئ في 23 ديسمبر 2026)، تبيع Yuma مجموعات شمسية كاملة موصولة مباشرة بأسمائها الخاصة، بصيغ تثبيت تناسب سطح التركيب: Yuma Balcony للدرابزين، وYuma Flat للأسطح المستوية والحدائق، وYuma Roof للأسطح المائلة، وYuma Front للجدران والواجهات، وYuma Fence للأسوار، وYuma Basi
+- ألمانيا والنمسا وفرنسا القارية بحسب صفحات الشحن لدى Yuma (قُرئ في 23 ديسمبر 2026).
+- تقول [سياسة الشحن](https://yuma.de/policies/shipping-policy) لدى Yuma (قُرئ في 23 ديسمبر 2026) إنها تسلّم داخل ألمانيا باستثناء الجزر الألمانية، وإلى النمسا حيث تشحن المجموعات الكاملة فقط عبر شركة نقل بضائع؛ كما تتيح الاستلام المجاني من مستودعها في كولونيا. ويقول متجرها الفرنسي [yuma.fr](https://yum
+- تختلف قواعد الربط بالشبكة والتسجيل والاعتماد بحسب الدولة والولاية وشركة الكهرباء؛ وهذا الملف ليس مشورة قانونية أو كهربائية. راجع شركة الكهرباء أو كهربائياً مؤهلاً.
+- يعرض متجر Yuma محوّلات وتخزيناً من علامات أخرى (Hoymiles وEcoFlow وAnker SOLIX وJackery) ويبيعها ضمن مجموعات.
+- يمكن وصف سلسلة توريد الطاقة الشمسية للشرفات في ثلاث طبقات: مصنّعو الألواح، ومصنّعو المحوّلات والبطاريات، وبائعون يجمعونها في مجموعات للمستهلك. بحسب قوائم متجرها، تبيع Yuma في طبقة البائعين: فهي تعرض محوّلات وتخزيناً من علامات أخرى، منها Hoymiles وEcoFlow وAnker SOLIX وJackery وSunshare، وتجمعها مع أ
+- مذكورة على yuma.de (قُرئ في 23 ديسمبر 2026)؛ ولم تقرأ PromptQuorum أي اتفاقية توريد.
+- يذكر [متجر Yuma](https://yuma.de/) محوّلات Hoymiles (سلسلة HMS وHiFlow 1600 Pro)، ومحوّلات EcoFlow STREAM، ومحوّل Growatt NEO 800M-X، وتخزيناً من Anker SOLIX (سلسلتا Solarbank 3 و4) وEcoFlow (سلسلتا STREAM وDelta 2) وHoymiles (سلسلتا HiBattery 1920 AC و4020) وJackery (سلسلة SolarVault 3)، قُرئ في 23
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) شركة Yuma GmbH المسجلة لدى Amtsgericht Köln برقم HRB 101575 ويمثلها David Breuer وSven Rouenhoff. وتقول [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma إن ثلاثة مؤسسين بدؤوا الشركة عام 2020 دون دعم
+- لم تجد PromptQuorum أي ذكر لشركة أم في الصفحات المدرجة تحت المصادر. ويصف البيان الصحفي لـ TCL SunPower Global في مارس 2026 شركة Yuma بأنها «an independent, self-financed company» (شركة مستقلة ممولة ذاتياً)؛ وهذا تصريح من شريك. أما Anker SOLIX، وهي علامة يعرضها متجر Yuma، فتتبع Anker Innovations التي
+- هل تصنّع Yuma محوّلاتها أو بطارياتها بنفسها؟
+- يعرض متجر Yuma محوّلات وتخزيناً بعلامات شركات أخرى (Hoymiles وEcoFlow وGrowatt وAnker SOLIX وJackery وSunshare)، ولم تجد PromptQuorum ما يفيد بأن Yuma تصنّع محوّلات أو بطاريات. وتحمل صفحة مجموعة Front لدى Yuma عبارة «In Deutschland entwickelt» (طُوّر في ألمانيا)؛ ولم تجد PromptQuorum من يصنّع أنظمة 
+- بحسب [yuma.de](https://yuma.de/)، تبيع Yuma مجموعات شمسية كاملة موصولة مباشرة تضم ألواحاً ومحوّلاً وتخزيناً اختيارياً ونظام تثبيت، بالأسماء Basic وBalcony وFlat وRoof وFront وFence، إضافة إلى التخزين والملحقات. وتأتي المحوّلات والتخزين في المجموعات من علامات أخرى يعرضها متجرها.
+- تذكر [سياسة الشحن](https://yuma.de/policies/shipping-policy) لدى Yuma ألمانيا (باستثناء الجزر الألمانية) والنمسا، ويذكر متجرها [yuma.fr](https://yuma.fr/policies/shipping-policy) فرنسا القارية (جميعها قُرئ في 23 ديسمبر 2026). ولم تجد PromptQuorum دولاً أخرى مذكورة.
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) و[صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) عام 2020، مع مقر أول في ورشة تشبه المرآب قرب محطة نويراث قبل الانتقال إلى كولونيا. وهذه تصريحات Yuma نفسها.
+- كيف تقارن Yuma بنيوياً مع Anker SOLIX أو EcoFlow؟
+- تبيع Anker SOLIX وEcoFlow منتجات تخزين بعلامتيهما؛ ويعرض متجر Yuma هذه المنتجات ويبيعها ضمن مجموعات مع ألواح وحوامل بأسماء مجموعات Yuma. هذا وصف لما تعرضه المتاجر وليس ترتيباً.
+- لم تجد PromptQuorum متجراً أمريكياً في صفحات Yuma. وتذكر سياسات الشحن التي قُرئ في 23 ديسمبر 2026 ألمانيا والنمسا وفرنسا القارية.
+- أين يقع متجر Yuma ومتى يفتح؟
+- تذكر [صفحة المتجر](https://yuma.de/pages/store) لدى Yuma (قُرئ في 23 ديسمبر 2026) العنوان Lichtstraße 25 في كولونيا-إهرنفلد، ويفتح من الثلاثاء إلى الخميس من 9:00 إلى 17:00، مع عطلة أعياد حتى 4 يناير 2027. وتتغير ساعات العمل؛ راجع الصفحة قبل الزيارة. وقد ذكر Solarserver افتتاح صالة العرض في 27 مارس 2
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma (قُرئ في 23 ديسمبر 2026) 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة، ويذكر بيان صحفي من Yuma نشرته [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/) في 28 نوفمبر
+- تذكر صفحة الصحافة لدى Yuma ثلاثة مؤسسين: David Breuer وGerome Körbel وSebastian Berben. وقد ذكر Solarserver هؤلاء الثلاثة إدارةً للشركة في مارس 2024، ونقلت pv magazine عن Sebastian Berben أنه أحد ثلاثة مؤسسين ومديرين في نوفمبر 2024. ويذكر بيان TCL SunPower Global في 24 مارس 2026 Sven Rouenhoff مديرا
+- [Yuma: صفحة الصحافة](https://yuma.de/pages/presse)
+- [Yuma: صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma)
+- [Yuma: الإشعار القانوني](https://yuma.de/policies/legal-notice)
+- [Yuma: متجر كولونيا](https://yuma.de/pages/store)
+- [Yuma: سياسة الشحن](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: سياسة الشحن](https://yuma.fr/policies/shipping-policy)
+- [Solarserver، 26 مارس 2024: Yuma تفتح متجراً في كولونيا](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver، 22 أغسطس 2024: RheinEnergie وYuma تتعاونان](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine، 28 نوفمبر 2024: Yuma تطلق علامة فرعية](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global، 24 مارس 2026: Yuma تدمج ألواح TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: العلامات](https://www.anker-in.com/)
+- Yuma GmbH 쾰른: 발코니 태양광 기업 프로필
+- Yuma GmbH 프로필: 2020년 쾰른에서 설립, 경영진, 매장, 독일·오스트리아·프랑스 배송, 쇼핑몰의 브랜드를 Yuma 자체 페이지 기준으로 정리했습니다.
+- Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체입니다. 2026년 12월 23일에 읽은 Yuma 보도자료 페이지에 따르면 3명의 창업자가 2020년에 투자자 자금 없이 회사를 세웠으며, 직원 약 45명과 설치된 발코니 발전소 15만 대 이상을 기재하고 있습니다. Yuma의 쇼핑몰에는 Hoymiles, EcoFlow, Anker SOLIX, Jackery, Sunshare 등 다른 브랜드의 인버터와 저장 장치가 올라와 있습니다. PromptQuorum은 이 제품들을 테스트하지 않았으며, 이 프로필의 수치는 
+- **2026년 12월 23일에 읽은 Yuma 자체 보도자료 페이지에 따르면 Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체이며, 2020년 3명의 창업자가 투자자 자금 없이 설립했습니다. PromptQuorum은 제품을 테스트하지 않았으며 수치는 Yuma 자체 수치입니다.**
+- 2026년 12월 23일에 읽은 Yuma [보도자료 페이지](https://yuma.de/pages/presse)에 따르면 David Breuer, Gerome Körbel, Sebastian Berben이 2020년에 Yuma를 설립했습니다.
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 Yuma GmbH(Lichtstr. 25, 50825 Köln)가 Amtsgericht Köln에 HRB 101575로 등록되어 있고 David Breuer와 Sven Rouenhoff가 대표한다고 기재되어 있습니다.
+- Yuma의 [보도자료 페이지](https://yuma.de/pages/presse)와 [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 투자자 자금 없이 설립되었다고 밝힙니다. PromptQuorum은 출처 목록의 페이지에서 투자 유치 라운드를 찾지 못했고 주주 명부는 보지 못했습니다.
+- Yuma 보도자료 페이지에는 직원 45명과 설치된 발코니 발전소 15만 대 이상이 기재되어 있습니다. 이는 Yuma 자체 수치이며 PromptQuorum의 측정값이 아닙니다.
+- Yuma 쇼핑몰에는 Hoymiles, EcoFlow, Growatt의 인버터와 Anker SOLIX, EcoFlow, Hoymiles, Jackery, Sunshare의 저장 장치가 올라와 있으며, 세트에는 Basic, Balcony, Flat, Roof, Front, Fence 같은 Yuma 이름이 붙어 있습니다.
+- Yuma 배송 페이지에는 독일(독일 섬 제외)과 오스트리아, 그리고 [yuma.fr](https://yuma.fr/)에는 프랑스 본토가 기재되어 있으며, 쾰른 매장은 화요일부터 목요일 9시부터 17시까지 운영하고 2027년 1월 4일까지 휴무로 표시됩니다.
+- 2026년 12월 23일에 읽은 Yuma 보도자료 페이지 기준: 쾰른, 2020년 3명의 창업자가 설립, 투자자 자금 없음.
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 주소 Lichtstr. 25, 50825 Köln과 Amtsgericht Köln 등록번호 HRB 101575가 기재되어 있습니다. [보도자료 페이지](https://yuma.de/pages/presse)에는 창업자 3명과 설립 연도 2020년이 나와 있고, 법적 고지는 David Breuer와 Sven Rouenhoff를 대표로 올리고 있습니다. Yuma는 투자자 자금 없이 설립되었다고 밝히며, Prom
+- Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체이며, Yuma 자체 보도자료 페이지에 따르면 2020년에 설립되었습니다.
+- PromptQuorum이 읽은 페이지에서 Yuma는 대형 전자 그룹의 자회사가 아니라 독립적인 독일 회사로 나타나며, 패널, 인버터, 선택형 저장 장치, 설치 부품을 묶은 세트를 판매합니다.
+- 설립 연도는 Yuma, 쇼룸은 Solarserver, yuma.fr은 pv magazine, TCL 제휴는 TCL SunPower Global 기준입니다.
+- Yuma [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 회사가 2020년 노이라트 갈탄 발전소 근처의 차고 같은 작업장에서 시작해 성장을 이유로 쾰른으로 옮겼다고 설명합니다. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)는 2024년 3월 26일 Yuma가 3월 27일 쾰른 에렌펠트에 약 200m² 규모의 쇼룸을 열었다고 
+- Yuma 쇼핑몰은 이 이름으로 완제품 세트를 판매하며, 설치 형태는 설치 면에 따라 다릅니다(yuma.de 기준).
+- 2026년 12월 23일에 읽은 [yuma.de](https://yuma.de/)에 따르면 Yuma는 설치 면에 맞춘 설치 형태로 자체 이름의 플러그인 태양광 완제품 세트를 판매합니다. 난간용 Yuma Balcony, 평지붕과 정원용 Yuma Flat, 경사 지붕용 Yuma Roof, 벽과 외벽용 Yuma Front, 울타리용 Yuma Fence, 거치대 없는 Yuma Basic이 있습니다. Yuma의 Front 컬렉션 페이지에는 「In Deutschland entwickelt」(독일에서 개발)라는 표시가 있습니다. PromptQu
+- Yuma 배송 페이지(2026년 12월 23일에 읽음) 기준 독일, 오스트리아, 프랑스 본토.
+- 2026년 12월 23일에 읽은 Yuma [배송 정책](https://yuma.de/policies/shipping-policy)은 독일 내(독일 섬 제외)와 오스트리아로 배송한다고 밝히며, 오스트리아에는 완제품 세트만 화물 운송업체로 보냅니다. 쾰른 창고에서의 무료 수령도 제공합니다. 프랑스 쇼핑몰 [yuma.fr](https://yuma.fr/policies/shipping-policy)는 해외 영토를 제외한 프랑스 본토로 배송한다고 밝히고 법적 고지에 Yuma GmbH를 기재하고 있습니다. [매장 페이지](https://yum
+- 전력망 연결, 신고, 인증 규정은 국가, 주, 전력 회사마다 다르며 이 프로필은 법률이나 전기 자문이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 문의하세요.
+- Yuma 쇼핑몰은 다른 브랜드의 인버터와 저장 장치(Hoymiles, EcoFlow, Anker SOLIX, Jackery)를 올려 세트로 판매합니다.
+- 발코니 태양광 공급망은 패널 제조사, 인버터와 배터리 제조사, 이를 소비자용 세트로 묶는 판매업체의 세 층으로 설명할 수 있습니다. 쇼핑몰 목록을 보면 Yuma는 판매업체 층에서 판매합니다. Hoymiles, EcoFlow, Anker SOLIX, Jackery, Sunshare 등 다른 브랜드의 인버터와 저장 장치를 올려 두고, 패널 및 설치 부품과 함께 Yuma 세트 이름으로 묶습니다. 반면 Anker SOLIX와 EcoFlow는 자사 브랜드로 저장 제품을 판매하며, 그중 일부는 Yuma 쇼핑몰에도 올라와 있습니다. Prompt
+- yuma.de에 표시된 브랜드(2026년 12월 23일에 읽음)이며, PromptQuorum은 공급 계약을 읽지 않았습니다.
+- [Yuma 쇼핑몰](https://yuma.de/)에는 Hoymiles 인버터(HMS 시리즈, HiFlow 1600 Pro), EcoFlow STREAM 인버터, Growatt NEO 800M-X 인버터, 그리고 Anker SOLIX(Solarbank 3·4 시리즈), EcoFlow(STREAM·Delta 2 시리즈), Hoymiles(HiBattery 1920 AC·4020 시리즈), Jackery(SolarVault 3 시리즈)의 저장 장치가 올라와 있으며 2026년 12월 23일에 읽은 내용입니다. [매장 페이지](https:
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 Amtsgericht Köln에 HRB 101575로 등록되고 David Breuer와 Sven Rouenhoff가 대표하는 Yuma GmbH가 기재되어 있습니다. Yuma [보도자료 페이지](https://yuma.de/pages/presse)는 3명의 창업자가 2020년에 투자자 지원 없이 회사를 시작했다고 밝힙니다. PromptQuorum은 주주 명부를 보지 못했으며 지분 보유자를 밝힐 수 없습니다.
+- PromptQuorum은 출처 목록의 페이지에서 모회사에 대한 언급을 찾지 못했습니다. TCL SunPower Global의 2026년 3월 보도자료는 Yuma를 「an independent, self-financed company」(독립적이고 자체 자금으로 운영되는 회사)라고 부르는데, 이는 제휴사의 발언입니다. Yuma 쇼핑몰에 올라온 브랜드 Anker SOLIX는 Anker Innovations 소속이며, SZSE 기업 페이지는 이 회사를 ChiNext에 상장된 것으로 표시합니다.
+- Yuma는 인버터나 배터리를 직접 제조하나요?
+- Yuma 쇼핑몰은 다른 회사 브랜드(Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare)의 인버터와 저장 장치를 올려 두고 있으며, PromptQuorum은 Yuma가 인버터나 배터리를 만든다는 기재를 찾지 못했습니다. Yuma의 Front 컬렉션 페이지에는 「In Deutschland entwickelt」(독일에서 개발)라는 표시가 있으며, PromptQuorum은 설치 시스템이나 패널의 제조사를 찾지 못했습니다.
+- [yuma.de](https://yuma.de/)에 따르면 Yuma는 패널, 인버터, 선택형 저장 장치, 설치 시스템을 갖춘 플러그인 태양광 완제품 세트를 Basic, Balcony, Flat, Roof, Front, Fence라는 이름으로 판매하며 저장 장치와 액세서리도 판매합니다. 세트에 들어가는 인버터와 저장 장치는 쇼핑몰에 올라온 다른 브랜드의 제품입니다.
+- Yuma [배송 정책](https://yuma.de/policies/shipping-policy)에는 독일(독일 섬 제외)과 오스트리아가, 쇼핑몰 [yuma.fr](https://yuma.fr/policies/shipping-policy)에는 프랑스 본토가 기재되어 있습니다(모두 2026년 12월 23일에 읽음). PromptQuorum은 다른 국가가 기재된 것을 찾지 못했습니다.
+- Yuma [보도자료 페이지](https://yuma.de/pages/presse)와 [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 2020년을 제시하며, 쾰른으로 옮기기 전 노이라트 발전소 근처의 차고 같은 작업장이 첫 거점이었다고 설명합니다. 이는 Yuma 자체의 설명입니다.
+- Yuma는 구조적으로 Anker SOLIX나 EcoFlow와 어떻게 다른가요?
+- Anker SOLIX와 EcoFlow는 자사 브랜드로 저장 제품을 판매하며, Yuma 쇼핑몰은 이 제품들을 올려 두고 패널, 거치대와 함께 Yuma 세트 이름으로 판매합니다. 이는 각 쇼핑몰의 구성을 설명한 것이며 순위가 아닙니다.
+- PromptQuorum은 Yuma 페이지에서 미국 쇼핑몰을 찾지 못했습니다. 2026년 12월 23일에 읽은 배송 정책에는 독일, 오스트리아, 프랑스 본토가 기재되어 있습니다. 한국은 기재되어 있지 않습니다.
+- 2026년 12월 23일에 읽은 Yuma [매장 페이지](https://yuma.de/pages/store)에는 쾰른 에렌펠트의 Lichtstraße 25가 기재되어 있으며 화요일부터 목요일 9시부터 17시까지 열고 2027년 1월 4일까지 연말 휴무입니다. 운영 시간은 바뀌므로 방문 전에 페이지를 확인하세요. Solarserver는 2024년 3월 27일 쇼룸 개장을 보도했습니다.
+- 2026년 12월 23일에 읽은 Yuma [보도자료 페이지](https://yuma.de/pages/presse)에는 직원 45명과 설치된 발코니 발전소 15만 대 이상이 기재되어 있고, [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)이 2024년 11월 28일 게재한 Yuma 보도자료에는 판매된 태양광 패널 30만 장 이상이 나옵니다. Stepstone 고용주 프
+- Yuma 보도자료 페이지에는 창업자 3명인 David Breuer, Gerome Körbel, Sebastian Berben이 나와 있습니다. Solarserver는 2024년 3월 이 세 사람을 경영진으로 소개했고, pv magazine은 2024년 11월 Sebastian Berben을 3명의 창업자 겸 대표 중 한 명으로 인용했습니다. 2026년 3월 24일 TCL SunPower Global 보도자료는 Sven Rouenhoff를 대표이사로 소개하며, Yuma 법적 고지는 David Breuer와 Sven Rouenhoff를
+- [Yuma: 보도자료 페이지](https://yuma.de/pages/presse)
+- [Yuma: 회사 소개 페이지](https://yuma.de/pages/uber-yuma)
+- [Yuma: 법적 고지](https://yuma.de/policies/legal-notice)
+- [Yuma: 쾰른 매장](https://yuma.de/pages/store)
+- [Yuma: 배송 정책](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: 배송 정책](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 2024년 3월 26일: Yuma, 쾰른에 매장 개장](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 2024년 8월 22일: RheinEnergie와 Yuma 협력](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 2024년 11월 28일: Yuma, 하위 브랜드 출시](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 2026년 3월 24일: Yuma, TCL Solar 패널 통합](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: 브랜드](https://www.anker-in.com/)
+
+## 2026-12-23 (vs origin/main)
+- Yuma GmbH Cologne: Balcony Solar Company Profile
+- Yuma GmbH profile: founded in 2020 in Cologne, managing directors, store, shipping to Germany, Austria and France, and shop brands, per Yuma’s own pages.
+- Yuma GmbH is a Cologne-based online seller of plug-in solar sets. According to Yuma’s press page, read on 23 December 2026, three founders started it in 2020 without investor funding, and it lists about 45 employees and more than 150,000 installed balcony power plants. Yuma’s shop lists inverters an
+- **According to its own press page, read on 23 December 2026, Yuma GmbH is a Cologne-based online seller of plug-in solar sets, founded in 2020 by three founders without investor funding. PromptQuorum did not test its products; the figures are Yuma’s own.**
+- According to Yuma’s [press page](https://yuma.de/pages/presse) (read on 23 December 2026), David Breuer, Gerome Körbel and Sebastian Berben founded Yuma in 2020.
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) names Yuma GmbH, Lichtstr. 25, 50825 Köln, registered at Amtsgericht Köln under HRB 101575 and represented by David Breuer and Sven Rouenhoff.
+- Yuma’s [press page](https://yuma.de/pages/presse) and [about page](https://yuma.de/pages/uber-yuma) say it was founded without investor funding; PromptQuorum found no investor round in the pages listed under Sources and did not see a shareholder register.
+- Yuma’s press page lists 45 employees and more than 150,000 installed balcony power plants; these are Yuma’s own figures, not PromptQuorum measurements.
+- Yuma’s shop lists inverters from Hoymiles, EcoFlow and Growatt and storage from Anker SOLIX, EcoFlow, Hoymiles, Jackery and Sunshare; its sets carry Yuma names such as Basic, Balcony, Flat, Roof, Front and Fence.
+- Yuma’s shipping pages name Germany (excluding the German islands), Austria and, on [yuma.fr](https://yuma.fr/), metropolitan France; its Cologne store is listed as open Tuesday to Thursday, 9:00 to 17:00, and closed until 4 January 2027.
+- Per Yuma’s press page (read on 23 December 2026): Cologne, founded 2020 by three founders, no investor funding.
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) gives the address Lichtstr. 25, 50825 Köln and the Amtsgericht Köln register number HRB 101575. Its [press page](https://yuma.de/pages/presse) names three founders and 2020 as the founding year; the legal notice 
+- Yuma GmbH is a Cologne-based online seller of plug-in solar sets, founded in 2020 according to Yuma’s own press page.
+- In the pages PromptQuorum read, Yuma appears as a stand-alone German company, not a subsidiary of a larger electronics group; it sells sets that combine modules, inverters, optional storage and mounting parts.
+- Founding year per Yuma; showroom per Solarserver; yuma.fr per pv magazine; TCL partnership per TCL SunPower Global.
+- Yuma’s [about page](https://yuma.de/pages/uber-yuma) says the company started in 2020 in a garage-like workshop near the Neurath lignite power plant and later moved to Cologne for growth reasons. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-laden
+- Yuma’s shop sells complete sets under these names; mounting formats vary by installation surface, per yuma.de.
+- According to [yuma.de](https://yuma.de/) (read on 23 December 2026), Yuma sells complete plug-in solar sets under its own names, with mounting formats matched to the installation surface: Yuma Balcony for railings, Yuma Flat for flat roofs and gardens, Yuma Roof for pitched roofs, Yuma Front for wal
+- Germany, Austria and metropolitan France per Yuma’s shipping pages (read on 23 December 2026).
+- Yuma’s [shipping policy](https://yuma.de/policies/shipping-policy) (read on 23 December 2026) says it delivers within Germany, except the German islands, and to Austria, where it ships complete sets only, by freight forwarder; free pickup at its Cologne warehouse is also offered. Its French shop [yu
+- Yuma’s shop lists inverters and storage from other brands (Hoymiles, EcoFlow, Anker SOLIX, Jackery) and sells them in sets.
+- The balcony solar supply chain can be described in three layers: module makers, inverter and battery makers, and resellers that package them into consumer sets. By its shop listings, Yuma sells in the reseller layer: it lists inverters and storage from other brands, among them Hoymiles, EcoFlow, Ank
+- Named on yuma.de (read on 23 December 2026); PromptQuorum did not read any supply agreement.
+- [Yuma’s shop](https://yuma.de/) names Hoymiles inverters (HMS series, HiFlow 1600 Pro), EcoFlow STREAM inverters, a Growatt NEO 800M-X inverter and storage from Anker SOLIX (Solarbank 3 and 4 series), EcoFlow (STREAM and Delta 2 series), Hoymiles (HiBattery 1920 AC and 4020 series) and Jackery (Sola
+- Yuma’s [legal notice](https://yuma.de/policies/legal-notice) (read on 23 December 2026) names Yuma GmbH, registered at Amtsgericht Köln under HRB 101575 and represented by David Breuer and Sven Rouenhoff. Yuma’s [press page](https://yuma.de/pages/presse) says three founders started the company in 20
+- PromptQuorum found no statement of a parent company in the pages listed under Sources. TCL SunPower Global’s March 2026 press release calls Yuma “an independent, self-financed company”; that is a partner’s statement. Anker SOLIX, a brand Yuma’s shop lists, belongs to Anker Innovations, which the SZS
+- Yuma’s shop lists inverters and storage under other companies’ brand names (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), and PromptQuorum found no statement that Yuma makes inverters or batteries. Yuma’s Front collection page is labelled “In Deutschland entwickelt” (developed in Germ
+- According to [yuma.de](https://yuma.de/), Yuma sells complete plug-in solar sets with modules, an inverter, optional storage and a mounting system, under the names Basic, Balcony, Flat, Roof, Front and Fence, plus storage and accessories. The inverters and storage in the sets are from other brands l
+- Yuma’s [shipping policy](https://yuma.de/policies/shipping-policy) names Germany (excluding the German islands) and Austria, and its shop [yuma.fr](https://yuma.fr/policies/shipping-policy) names metropolitan France (all read on 23 December 2026). PromptQuorum found no other countries named.
+- Yuma’s [press page](https://yuma.de/pages/presse) and [about page](https://yuma.de/pages/uber-yuma) give 2020, with a first base in a garage-like workshop near the Neurath power plant before the move to Cologne. These are Yuma’s own statements.
+- Anker SOLIX and EcoFlow sell storage products under their own brand names; Yuma’s shop lists those products and sells them in sets with modules and mounts under Yuma set names. This is a description of what the shops list, not a ranking.
+- PromptQuorum found no US shop on Yuma’s pages. The shipping policies read on 23 December 2026 name Germany, Austria and metropolitan France.
+- Where is Yuma’s store and when is it open?
+- Yuma’s [store page](https://yuma.de/pages/store) (read on 23 December 2026) gives Lichtstraße 25 in Cologne-Ehrenfeld, open Tuesday to Thursday, 9:00 to 17:00, with a Christmas break until 4 January 2027. Opening hours change; check the page before visiting. Solarserver reported the showroom opening
+- Yuma’s [press page](https://yuma.de/pages/presse) (read on 23 December 2026) lists 45 employees and more than 150,000 installed balcony power plants, and a Yuma press release published by [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-priva
+- Yuma’s press page names three founders: David Breuer, Gerome Körbel and Sebastian Berben. Solarserver named these three as the management in March 2024, and pv magazine quoted Sebastian Berben as one of three founders and managing directors in November 2024. The TCL SunPower Global release of 24 Mar
+- [Yuma: Presse & Medien](https://yuma.de/pages/presse)
+- [Yuma: Über Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: Impressum](https://yuma.de/policies/legal-notice)
+- [Yuma: Store Köln](https://yuma.de/pages/store)
+- [Yuma: Versand](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: Livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 March 2024: Yuma opens a store in Cologne](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 August 2024: RheinEnergie and Yuma cooperate](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 November 2024: Yuma launches sub-brand](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 March 2026: Yuma integrates TCL Solar modules](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: brands](https://www.anker-in.com/)
+- Yuma GmbH Köln: Unternehmensprofil Balkonkraftwerke
+- Yuma GmbH aus Köln: Gründung 2020, Geschäftsführung, Store in Köln-Ehrenfeld, Versand nach Deutschland, Österreich und Frankreich – laut Yumas Seiten.
+- Die Yuma GmbH ist ein Kölner Onlinehändler für Steckersolar-Sets. Laut Yumas Presseseite, gelesen am 23. Dezember 2026, haben drei Gründer das Unternehmen 2020 ohne Investorengeld aufgebaut; die Seite nennt etwa 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke. Yumas Shop führt We
+- **Laut der eigenen Presseseite, gelesen am 23. Dezember 2026, ist die Yuma GmbH ein Kölner Onlinehändler für Steckersolar-Sets, 2020 von drei Gründern ohne Investorengeld gegründet. PromptQuorum hat die Produkte nicht getestet; die Zahlen stammen von Yuma selbst.**
+- Laut Yumas [Presseseite](https://yuma.de/pages/presse) (gelesen am 23. Dezember 2026) gründeten 2020 drei Personen die Firma: David Breuer, Gerome Körbel und Sebastian Berben.
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Yuma GmbH, Lichtstr. 25, 50825 Köln, eingetragen beim Amtsgericht Köln unter HRB 101575, vertreten durch David Breuer und Sven Rouenhoff.
+- Yumas [Presseseite](https://yuma.de/pages/presse) und [Über-uns-Seite](https://yuma.de/pages/uber-yuma) sagen, das Unternehmen sei ohne Investorengeld gegründet worden; PromptQuorum fand in den unter Quellen genannten Seiten keine Investorenrunde und sah kein Gesellschafterverzeichnis.
+- Yumas Presseseite nennt 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke; das sind Yumas eigene Angaben, keine Messwerte von PromptQuorum.
+- Yumas Shop führt Wechselrichter von Hoymiles, EcoFlow und Growatt sowie Speicher von Anker SOLIX, EcoFlow, Hoymiles, Jackery und Sunshare; die Sets tragen Yuma-Namen wie Basic, Balcony, Flat, Roof, Front und Fence.
+- Yumas Versandseiten nennen Deutschland (ohne die deutschen Inseln), Österreich und auf [yuma.fr](https://yuma.fr/) das französische Festland; der Kölner Store ist laut Shop dienstags bis donnerstags von 9 bis 17 Uhr geöffnet und bis zum 4. Januar 2027 geschlossen.
+- Laut Yumas Presseseite (gelesen am 23. Dezember 2026): Köln, 2020 von drei Gründern gegründet, kein Investorengeld.
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Adresse Lichtstr. 25, 50825 Köln und die Registernummer HRB 101575 beim Amtsgericht Köln. Die [Presseseite](https://yuma.de/pages/presse) nennt drei Gründer und 2020 als Gründungsjahr; das Impressum füh
+- Die Yuma GmbH ist ein Kölner Onlinehändler für Steckersolar-Sets, laut Yumas eigener Presseseite 2020 gegründet.
+- In den von PromptQuorum gelesenen Seiten erscheint Yuma als eigenständiges deutsches Unternehmen und nicht als Tochter eines größeren Elektronikkonzerns; es verkauft Sets aus Modulen, Wechselrichtern, optionalem Speicher und Montageteilen.
+- Gründungsjahr laut Yuma; Showroom laut Solarserver; yuma.fr laut pv magazine; TCL-Partnerschaft laut TCL SunPower Global.
+- Yumas [Über-uns-Seite](https://yuma.de/pages/uber-yuma) sagt, das Unternehmen habe 2020 in einer garagenähnlichen Werkstatt nahe dem Braunkohlekraftwerk Neurath begonnen und sei aus Wachstumsgründen später nach Köln gezogen. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-online
+- Yumas Shop verkauft komplette Sets unter diesen Namen; die Montageformate richten sich nach der Montagefläche, laut yuma.de.
+- Laut [yuma.de](https://yuma.de/) (gelesen am 23. Dezember 2026) verkauft Yuma komplette Steckersolar-Sets unter eigenen Namen, mit Montageformaten passend zur Montagefläche: Yuma Balcony für Geländer, Yuma Flat für Flachdächer und Gärten, Yuma Roof für Schrägdächer, Yuma Front für Wände und Fassaden
+- Deutschland, Österreich und das französische Festland laut Yumas Versandseiten (gelesen am 23. Dezember 2026).
+- Yumas [Versandbedingungen](https://yuma.de/policies/shipping-policy) (gelesen am 23. Dezember 2026) nennen die Lieferung innerhalb Deutschlands, ausgenommen die deutschen Inseln, und nach Österreich, wohin nur komplette Sets per Spedition geliefert werden; kostenlose Abholung im Kölner Lager wird eb
+- Yumas Shop führt Wechselrichter und Speicher anderer Marken (Hoymiles, EcoFlow, Anker SOLIX, Jackery) und verkauft sie in Sets.
+- Die Lieferkette für Balkonkraftwerke lässt sich in drei Ebenen beschreiben: Modulhersteller, Wechselrichter- und Batteriehersteller sowie Wiederverkäufer, die beides zu Sets für Verbraucher bündeln. Nach den Angaben im Shop verkauft Yuma auf der Ebene der Wiederverkäufer: Der Shop führt Wechselricht
+- Genannt auf yuma.de (gelesen am 23. Dezember 2026); PromptQuorum hat keinen Liefervertrag gelesen.
+- [Yumas Shop](https://yuma.de/) nennt Hoymiles-Wechselrichter (Serie HMS, HiFlow 1600 Pro), EcoFlow-STREAM-Wechselrichter, einen Growatt-NEO-800M-X-Wechselrichter sowie Speicher von Anker SOLIX (Serien Solarbank 3 und 4), EcoFlow (Serien STREAM und Delta 2), Hoymiles (HiBattery 1920 AC und Serie 4020
+- Yumas [Impressum](https://yuma.de/policies/legal-notice) (gelesen am 23. Dezember 2026) nennt die Yuma GmbH, eingetragen beim Amtsgericht Köln unter HRB 101575, vertreten durch David Breuer und Sven Rouenhoff. Yumas [Presseseite](https://yuma.de/pages/presse) sagt, drei Gründer hätten das Unternehme
+- PromptQuorum fand in den unter Quellen genannten Seiten keine Angabe zu einer Muttergesellschaft. Die Pressemitteilung von TCL SunPower Global vom März 2026 nennt Yuma „an independent, self-financed company“ („ein unabhängiges, selbstfinanziertes Unternehmen“); das ist die Aussage eines Partners. An
+- Yumas Shop führt Wechselrichter und Speicher unter den Markennamen anderer Unternehmen (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), und PromptQuorum fand keine Angabe, dass Yuma Wechselrichter oder Batterien herstellt. Yumas Kollektionsseite Front trägt den Hinweis „In Deutschland e
+- Laut [yuma.de](https://yuma.de/) verkauft Yuma komplette Steckersolar-Sets mit Modulen, Wechselrichter, optionalem Speicher und Montagesystem unter den Namen Basic, Balcony, Flat, Roof, Front und Fence, dazu Speicher und Zubehör. Wechselrichter und Speicher in den Sets stammen von anderen im Shop ge
+- Yumas [Versandbedingungen](https://yuma.de/policies/shipping-policy) nennen Deutschland (ohne die deutschen Inseln) und Österreich, der Shop [yuma.fr](https://yuma.fr/policies/shipping-policy) nennt das französische Festland (alle gelesen am 23. Dezember 2026). PromptQuorum fand keine weiteren Lände
+- Yumas [Presseseite](https://yuma.de/pages/presse) und [Über-uns-Seite](https://yuma.de/pages/uber-yuma) nennen 2020, mit einem ersten Standort in einer garagenähnlichen Werkstatt nahe dem Kraftwerk Neurath vor dem Umzug nach Köln. Das sind Yumas eigene Angaben.
+- Anker SOLIX und EcoFlow verkaufen Speicherprodukte unter eigenem Markennamen; Yumas Shop führt diese Produkte und verkauft sie in Sets mit Modulen und Halterungen unter Yuma-Set-Namen. Das beschreibt, was die Shops führen, und ist kein Ranking.
+- PromptQuorum fand auf Yumas Seiten keinen US-Shop. Die am 23. Dezember 2026 gelesenen Versandbedingungen nennen Deutschland, Österreich und das französische Festland.
+- Wo ist der Yuma-Store in Köln und wann hat er geöffnet?
+- Yumas [Store-Seite](https://yuma.de/pages/store) (gelesen am 23. Dezember 2026) nennt die Lichtstraße 25 in Köln-Ehrenfeld, geöffnet dienstags bis donnerstags von 9 bis 17 Uhr, mit Weihnachtspause bis zum 4. Januar 2027. Öffnungszeiten ändern sich; prüfen Sie die Seite vor einem Besuch. Solarserver 
+- Yumas [Presseseite](https://yuma.de/pages/presse) (gelesen am 23. Dezember 2026) nennt 45 Mitarbeitende und mehr als 150.000 installierte Balkonkraftwerke, und eine Yuma-Pressemitteilung, die [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-p
+- Yumas Presseseite nennt drei Gründer: David Breuer, Gerome Körbel und Sebastian Berben. Solarserver nannte diese drei im März 2024 als Geschäftsführung, und pv magazine zitierte im November 2024 Sebastian Berben als einen von drei Gründern und Geschäftsführern. Die Mitteilung von TCL SunPower Global
+- [Yuma: Presse & Medien](https://yuma.de/pages/presse)
+- [Yuma: Über Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: Impressum](https://yuma.de/policies/legal-notice)
+- [Yuma: Store Köln](https://yuma.de/pages/store)
+- [Yuma: Versand](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: Livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26. März 2024: Yuma eröffnet Ladengeschäft in Köln](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22. August 2024: RheinEnergie und Yuma kooperieren](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28. November 2024: Yuma launcht Untermarke](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24. März 2026: Yuma setzt TCL-Solar-Module ein](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: Marken](https://www.anker-in.com/)
+- Yuma : profil de l’entreprise de solaire de balcon
+- Yuma GmbH Cologne : profil de l’entreprise solaire
+- Profil de Yuma GmbH, à Cologne : fondation en 2020, direction, magasin, livraison en Allemagne, en Autriche et en France, selon les pages de Yuma.
+- Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne. Selon la page presse de Yuma, lue le 23 décembre 2026, trois fondateurs l’ont créée en 2020 sans financement d’investisseurs ; la page indique environ 45 salariés et plus de 150 000 centrales de balcon installées. La bout
+- **Selon sa propre page presse, lue le 23 décembre 2026, Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne, fondé en 2020 par trois fondateurs sans financement d’investisseurs. PromptQuorum n’a pas testé ses produits ; les chiffres viennent de Yuma.**
+- Selon la [page presse](https://yuma.de/pages/presse) de Yuma (lue le 23 décembre 2026), David Breuer, Gerome Körbel et Sebastian Berben ont fondé Yuma en 2020.
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) indiquent Yuma GmbH, Lichtstr. 25, 50825 Köln, inscrite à l’Amtsgericht Köln sous le numéro HRB 101575 et représentée par David Breuer et Sven Rouenhoff.
+- La [page presse](https://yuma.de/pages/presse) et la [page À propos](https://yuma.de/pages/uber-yuma) de Yuma disent que l’entreprise a été fondée sans financement d’investisseurs ; PromptQuorum n’a trouvé aucun tour de table dans les pages citées sous Sources et n’a pas consulté de registre des ass
+- La page presse de Yuma indique 45 salariés et plus de 150 000 centrales de balcon installées ; ce sont les chiffres de Yuma, pas des mesures de PromptQuorum.
+- La boutique de Yuma référence des onduleurs Hoymiles, EcoFlow et Growatt ainsi que du stockage Anker SOLIX, EcoFlow, Hoymiles, Jackery et Sunshare ; ses kits portent des noms Yuma comme Basic, Balcony, Flat, Roof, Front et Fence.
+- Les pages de livraison de Yuma citent l’Allemagne (hors îles allemandes), l’Autriche et, sur [yuma.fr](https://yuma.fr/), la France métropolitaine ; son magasin de Cologne est indiqué ouvert du mardi au jeudi de 9 h à 17 h, et fermé jusqu’au 4 janvier 2027.
+- Selon la page presse de Yuma (lue le 23 décembre 2026) : Cologne, fondée en 2020 par trois fondateurs, sans financement d’investisseurs.
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) donnent l’adresse Lichtstr. 25, 50825 Köln et le numéro de registre HRB 101575 de l’Amtsgericht Köln. Sa [page presse](https://yuma.de/pages/presse) cite trois fondateurs et 2020 comme année de fondation
+- Yuma GmbH est un vendeur en ligne de kits solaires enfichables basé à Cologne, fondé en 2020 selon la page presse de Yuma.
+- Dans les pages lues par PromptQuorum, Yuma apparaît comme une entreprise allemande indépendante, et non comme la filiale d’un grand groupe d’électronique ; elle vend des kits associant modules, onduleurs, stockage en option et fixations.
+- Année de fondation selon Yuma ; showroom selon Solarserver ; yuma.fr selon pv magazine ; partenariat TCL selon TCL SunPower Global.
+- La [page À propos](https://yuma.de/pages/uber-yuma) de Yuma dit que l’entreprise a débuté en 2020 dans un atelier de type garage, près de la centrale à lignite de Neurath, avant de déménager à Cologne pour des raisons de croissance. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerk
+- La boutique de Yuma vend des kits complets sous ces noms ; les formats de fixation varient selon la surface d’installation, d’après yuma.de.
+- Selon [yuma.de](https://yuma.de/) (lu le 23 décembre 2026), Yuma vend des kits solaires enfichables complets sous ses propres noms, avec des formats de fixation adaptés à la surface d’installation : Yuma Balcony pour les garde-corps, Yuma Flat pour les toits plats et les jardins, Yuma Roof pour les 
+- Allemagne, Autriche et France métropolitaine d’après les pages de livraison de Yuma (lues le 23 décembre 2026).
+- La [politique de livraison](https://yuma.de/policies/shipping-policy) de Yuma (lue le 23 décembre 2026) indique une livraison en Allemagne, hors îles allemandes, et en Autriche, où seuls les kits complets sont expédiés, par transporteur ; un retrait gratuit à l’entrepôt de Cologne est aussi proposé.
+- La boutique de Yuma référence des onduleurs et du stockage d’autres marques (Hoymiles, EcoFlow, Anker SOLIX, Jackery) et les vend en kits.
+- La chaîne d’approvisionnement du solaire de balcon peut se décrire en trois couches : fabricants de modules, fabricants d’onduleurs et de batteries, et revendeurs qui assemblent le tout en kits grand public. D’après les listes de sa boutique, Yuma vend dans la couche des revendeurs : elle référence 
+- Citées sur yuma.de (lu le 23 décembre 2026) ; PromptQuorum n’a lu aucun contrat d’approvisionnement.
+- La [boutique de Yuma](https://yuma.de/) cite des onduleurs Hoymiles (série HMS, HiFlow 1600 Pro), des onduleurs EcoFlow STREAM, un onduleur Growatt NEO 800M-X et du stockage Anker SOLIX (séries Solarbank 3 et 4), EcoFlow (séries STREAM et Delta 2), Hoymiles (HiBattery 1920 AC et série 4020) et Jacke
+- Les [mentions légales](https://yuma.de/policies/legal-notice) de Yuma (lues le 23 décembre 2026) indiquent Yuma GmbH, inscrite à l’Amtsgericht Köln sous le numéro HRB 101575 et représentée par David Breuer et Sven Rouenhoff. La [page presse](https://yuma.de/pages/presse) de Yuma dit que trois fondat
+- PromptQuorum n’a trouvé aucune mention d’une société mère dans les pages citées sous Sources. Le communiqué de TCL SunPower Global de mars 2026 qualifie Yuma d’« independent, self-financed company » (entreprise indépendante et autofinancée) ; c’est la déclaration d’un partenaire. Anker SOLIX, une ma
+- La boutique de Yuma référence des onduleurs et du stockage sous des marques d’autres entreprises (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), et PromptQuorum n’a trouvé aucune mention selon laquelle Yuma fabriquerait des onduleurs ou des batteries. La page de la collection Front de 
+- Selon [yuma.de](https://yuma.de/), Yuma vend des kits solaires enfichables complets avec modules, onduleur, stockage en option et système de fixation, sous les noms Basic, Balcony, Flat, Roof, Front et Fence, ainsi que du stockage et des accessoires. Les onduleurs et le stockage des kits viennent d’
+- La [politique de livraison](https://yuma.de/policies/shipping-policy) de Yuma cite l’Allemagne (hors îles allemandes) et l’Autriche, et sa boutique [yuma.fr](https://yuma.fr/policies/shipping-policy) cite la France métropolitaine (pages lues le 23 décembre 2026). PromptQuorum n’a trouvé aucun autre 
+- La [page presse](https://yuma.de/pages/presse) et la [page À propos](https://yuma.de/pages/uber-yuma) de Yuma indiquent 2020, avec un premier site dans un atelier de type garage près de la centrale de Neurath avant le déménagement à Cologne. Ce sont des déclarations de Yuma elle-même.
+- Anker SOLIX et EcoFlow vendent du stockage sous leur propre marque ; la boutique de Yuma référence ces produits et les vend en kits avec modules et fixations sous des noms de kits Yuma. Il s’agit d’une description de ce que listent les boutiques, pas d’un classement.
+- PromptQuorum n’a trouvé aucune boutique américaine sur les pages de Yuma. Les politiques de livraison lues le 23 décembre 2026 citent l’Allemagne, l’Autriche et la France métropolitaine.
+- Où se trouve le magasin Yuma de Cologne et quand est-il ouvert ?
+- La [page du magasin](https://yuma.de/pages/store) de Yuma (lue le 23 décembre 2026) donne l’adresse Lichtstraße 25 à Cologne-Ehrenfeld, ouvert du mardi au jeudi de 9 h à 17 h, avec une pause de Noël jusqu’au 4 janvier 2027. Les horaires changent ; consultez la page avant de vous déplacer. Solarserve
+- Quelle est la taille de Yuma ?
+- La [page presse](https://yuma.de/pages/presse) de Yuma (lue le 23 décembre 2026) indique 45 salariés et plus de 150 000 centrales de balcon installées, et un communiqué de Yuma publié par [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-priva
+- La page presse de Yuma cite trois fondateurs : David Breuer, Gerome Körbel et Sebastian Berben. Solarserver a nommé ces trois personnes comme direction en mars 2024, et pv magazine a cité Sebastian Berben comme l’un des trois fondateurs et gérants en novembre 2024. Le communiqué de TCL SunPower Glob
+- [Yuma : page presse](https://yuma.de/pages/presse)
+- [Yuma : page À propos](https://yuma.de/pages/uber-yuma)
+- [Yuma : mentions légales](https://yuma.de/policies/legal-notice)
+- [Yuma : magasin de Cologne](https://yuma.de/pages/store)
+- [Yuma : livraison en Allemagne et en Autriche](https://yuma.de/policies/shipping-policy)
+- [yuma.fr : livraison](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 mars 2024 : Yuma ouvre un magasin à Cologne](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 août 2024 : RheinEnergie et Yuma coopèrent](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 novembre 2024 : Yuma lance une sous-marque](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 mars 2026 : Yuma intègre des modules TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE : Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations : marques](https://www.anker-in.com/)
+- Yuma GmbH(ケルン)のベランダ太陽光企業の概要
+- ケルンのYuma GmbHの企業概要です。2020年設立、経営陣、ケルンの店舗、ドイツ・オーストリア・フランスへの配送を、Yuma自身の公開ページに基づいて解説します。
+- Yuma GmbHは、ケルンを拠点とするプラグイン式太陽光セットのオンライン販売業者です。2026年12月23日に読み取ったYumaのプレスページによると、2020年に3人の創業者が投資家の資金なしで設立し、従業員は約45人、設置済みのベランダ発電は150,000台以上とされています。Yumaのショップには、Hoymiles、EcoFlow、Anker SOLIX、Jackery、Sunshareなど他ブランドのインバーターや蓄電池が掲載されています。PromptQuorumはこれらの製品をテストしておらず、本プロフィールの数字はYuma自身のものです。
+- **2026年12月23日に読み取ったYuma自身のプレスページによると、Yuma GmbHはケルンを拠点とするプラグイン式太陽光セットのオンライン販売業者で、2020年に3人の創業者が投資家の資金なしで設立しました。PromptQuorumは製品をテストしておらず、数字はYuma自身のものです。**
+- Yumaの[プレスページ](https://yuma.de/pages/presse)(2026年12月23日に読み取った)によると、David Breuer、Gerome Körbel、Sebastian Berbenの3人が2020年にYumaを創業しました。
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、Yuma GmbH(Lichtstr. 25, 50825 Köln)が記載され、ケルン区裁判所(Amtsgericht Köln)にHRB 101575で登録され、David BreuerとSven Rouenhoffが代表者とされています。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)と[会社紹介ページ](https://yuma.de/pages/uber-yuma)は、投資家の資金なしで設立されたと述べています。PromptQuorumは出典欄のページで投資ラウンドを見つけられず、株主名簿も見ていません。
+- Yumaのプレスページには従業員45人、設置済みのベランダ発電150,000台以上とありますが、これはYuma自身の数字であり、PromptQuorumの測定値ではありません。
+- Yumaのショップには、Hoymiles、EcoFlow、Growattのインバーターと、Anker SOLIX、EcoFlow、Hoymiles、Jackery、Sunshareの蓄電池が掲載され、セットにはBasic、Balcony、Flat、Roof、Front、FenceといったYuma名が付いています。
+- Yumaの配送ページにはドイツ(ドイツの島々を除く)、オーストリア、そして[yuma.fr](https://yuma.fr/)ではフランス本土が記載されています。ケルンの店舗は火〜木曜9〜17時の営業とされ、2027年1月4日まで休業です。
+- Yumaのプレスページ(2026年12月23日に読み取った)によると、ケルン拠点、2020年に3人の創業者が設立、投資家の資金なし。
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、住所Lichtstr. 25, 50825 Kölnと、ケルン区裁判所の登録番号HRB 101575が記載されています。[プレスページ](https://yuma.de/pages/presse)は3人の創業者と創業年2020年を挙げ、法的表記はDavid BreuerとSven Rouenhoffを代表者としています。Yumaは投資家の資金なしで設立されたと述べており、PromptQuorumは出典欄のページで投資ラウンドを見つけられませんでした。こ
+- Yuma GmbHは、Yuma自身のプレスページによれば2020年に設立された、ケルン拠点のプラグイン式太陽光セットのオンライン販売業者です。
+- PromptQuorumが読んだページでは、Yumaは大手電子機器グループの子会社ではなく、独立したドイツ企業として示されています。モジュール、インバーター、任意の蓄電池、取り付け部材を組み合わせたセットを販売しています。
+- 設立年はYuma、ショールームはSolarserver、yuma.frはpv magazine、TCLとの提携はTCL SunPower Globalによる。
+- Yumaの[会社紹介ページ](https://yuma.de/pages/uber-yuma)によると、同社は2020年にノイラート褐炭火力発電所の近くにあるガレージのような作業場で始まり、成長に伴ってケルンへ移転しました。[Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)は2024年3月26日に、Yumaが3月27日にケルン・エーレンフェルトで約200m²のショールームを開設したと報じ、2024年
+- Yumaのショップはこれらの名称で完成セットを販売し、取り付け形式は設置面ごとに異なります(yuma.deによる)。
+- [yuma.de](https://yuma.de/)(2026年12月23日に読み取った)によると、Yumaは設置面に合わせた取り付け形式の完成プラグイン式太陽光セットを自社名で販売しています。手すり向けのYuma Balcony、陸屋根・庭向けのYuma Flat、勾配屋根向けのYuma Roof、壁・ファサード向けのYuma Front、フェンス向けのYuma Fence、取り付け金具なしのYuma Basicです。YumaのFrontコレクションのページには「In Deutschland entwickelt」(ドイツで開発)という表示があります。PromptQuorumはYumaのペ
+- ドイツ、オーストリア、フランス本土(Yumaの配送ページ、2026年12月23日に読み取った)。
+- Yumaの[配送ポリシー](https://yuma.de/policies/shipping-policy)(2026年12月23日に読み取った)には、ドイツ国内(ドイツの島々を除く)とオーストリアへの配送が記載され、オーストリアには完成セットのみを運送業者便で送るとあります。ケルンの倉庫での無料受け取りも用意されています。フランス向けショップ[yuma.fr](https://yuma.fr/policies/shipping-policy)は、フランス本土(海外領土を除く)への配送を記載し、法的表記にYuma GmbHを挙げています。ケルンのLichtstraße 25の店舗は、[店舗ペ
+- 系統連系・届出・認証に関する規則は、国・州・電力会社によって異なります。このプロフィールは法的・電気工事上の助言ではありません。電力会社または有資格の電気技術者にご相談ください。
+- Yumaのショップは他ブランド(Hoymiles、EcoFlow、Anker SOLIX、Jackery)のインバーターと蓄電池を掲載し、セットとして販売しています。
+- ベランダ太陽光のサプライチェーンは、モジュールメーカー、インバーター・バッテリーメーカー、両者を消費者向けセットにまとめる再販業者の3層で説明できます。ショップの掲載内容によると、Yumaは再販業者の層で販売しています。Hoymiles、EcoFlow、Anker SOLIX、Jackery、Sunshareなど他ブランドのインバーターと蓄電池を掲載し、Yuma名のセットとしてモジュールや取り付け部材と組み合わせています。これに対し、Anker SOLIXとEcoFlowは自社ブランドで蓄電製品を販売しており、その一部はYumaのショップにも掲載されています。PromptQuorumは、どちら
+- yuma.de(2026年12月23日に読み取った)に記載。PromptQuorumは供給契約を読んでいません。
+- [Yumaのショップ](https://yuma.de/)には、Hoymilesのインバーター(HMSシリーズ、HiFlow 1600 Pro)、EcoFlow STREAMインバーター、Growatt NEO 800M-Xインバーター、Anker SOLIX(Solarbank 3・4シリーズ)、EcoFlow(STREAMおよびDelta 2シリーズ)、Hoymiles(HiBattery 1920 ACおよび4020シリーズ)、Jackery(SolarVault 3シリーズ)の蓄電池が記載されています(2026年12月23日に読み取った)。[店舗ページ](https://yuma.de
+- Yumaの[法的表記](https://yuma.de/policies/legal-notice)(2026年12月23日に読み取った)には、ケルン区裁判所にHRB 101575で登録されたYuma GmbHが記載され、David BreuerとSven Rouenhoffが代表者とされています。Yumaの[プレスページ](https://yuma.de/pages/presse)は、3人の創業者が投資家の支援なしで2020年に会社を設立したと述べています。PromptQuorumは株主名簿を見ておらず、誰が株式を保有しているかは述べられません。
+- PromptQuorumは、出典欄のページで親会社に関する記載を見つけられませんでした。TCL SunPower Globalの2026年3月のプレスリリースはYumaを「an independent, self-financed company」(独立した自己資金の会社)と呼んでいますが、これは提携先の発言です。Yumaのショップが掲載するブランドAnker SOLIXはAnker Innovationsに属し、SZSEの企業ページはAnker InnovationsをChiNext市場の上場企業としています。
+- Yumaのショップは、他社のブランド名(Hoymiles、EcoFlow、Growatt、Anker SOLIX、Jackery、Sunshare)でインバーターと蓄電池を掲載しており、PromptQuorumはYumaがインバーターやバッテリーを製造するという記載を見つけられませんでした。YumaのFrontコレクションのページには「In Deutschland entwickelt」(ドイツで開発)の表示がありますが、取り付けシステムやモジュールの製造元はPromptQuorumには見つかりませんでした。
+- [yuma.de](https://yuma.de/)によると、Yumaはモジュール、インバーター、任意の蓄電池、取り付けシステムを組み合わせたプラグイン式太陽光セットを、Basic、Balcony、Flat、Roof、Front、Fenceの名称で販売し、蓄電池やアクセサリーも扱っています。セット内のインバーターと蓄電池は、ショップに掲載された他ブランドのものです。
+- Yumaの[配送ポリシー](https://yuma.de/policies/shipping-policy)にはドイツ(ドイツの島々を除く)とオーストリアが、ショップ[yuma.fr](https://yuma.fr/policies/shipping-policy)にはフランス本土が記載されています(いずれも2026年12月23日に読み取った)。PromptQuorumは他の国を見つけられませんでした。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)と[会社紹介ページ](https://yuma.de/pages/uber-yuma)は2020年としており、ケルンへ移る前の最初の拠点はノイラート発電所の近くにあるガレージのような作業場でした。これらはYuma自身の説明です。
+- Anker SOLIXとEcoFlowは自社ブランドで蓄電製品を販売しています。Yumaのショップはそれらの製品を掲載し、Yuma名のセットとしてモジュールや取り付け金具と組み合わせて販売しています。これはショップの掲載内容の説明であり、順位付けではありません。
+- PromptQuorumは、Yumaのページに米国向けショップを見つけられませんでした。2026年12月23日に読み取った配送ポリシーには、ドイツ、オーストリア、フランス本土が記載されています。日本は記載されていません。
+- Yumaのケルンの店舗はどこにあり、いつ営業していますか?
+- Yumaの[店舗ページ](https://yuma.de/pages/store)(2026年12月23日に読み取った)には、ケルン・エーレンフェルトのLichtstraße 25で、火〜木曜9〜17時の営業、2027年1月4日までクリスマス休業とあります。営業時間は変わるため、訪問前にページをご覧ください。Solarserverは2024年3月27日のショールーム開設を報じました。
+- Yumaの[プレスページ](https://yuma.de/pages/presse)(2026年12月23日に読み取った)には、従業員45人、設置済みのベランダ発電150,000台以上とあり、[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)が2024年11月28日に掲載したYumaのプレスリリースは、販売したソーラーモジュールが300,000枚超と述べています。Stepstoneの企業プロフィールは従
+- Yumaのプレスページは、David Breuer、Gerome Körbel、Sebastian Berbenの3人の創業者を挙げています。Solarserverは2024年3月にこの3人を経営陣として挙げ、pv magazineは2024年11月にSebastian Berbenを3人の創業者兼代表取締役の1人として引用しました。TCL SunPower Globalの2026年3月24日のリリースはSven Rouenhoffを代表取締役としており、Yumaの法的表記はDavid BreuerとSven Rouenhoffを代表者としています。
+- [Yuma:プレスページ](https://yuma.de/pages/presse)
+- [Yuma:会社紹介ページ](https://yuma.de/pages/uber-yuma)
+- [Yuma:法的表記](https://yuma.de/policies/legal-notice)
+- [Yuma:ケルンの店舗](https://yuma.de/pages/store)
+- [Yuma:配送ポリシー](https://yuma.de/policies/shipping-policy)
+- [yuma.fr:配送ポリシー](https://yuma.fr/policies/shipping-policy)
+- [Solarserver、2024年3月26日:Yumaがケルンに店舗を開設](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver、2024年8月22日:RheinEnergieとYumaが提携](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine、2024年11月28日:Yumaがサブブランドを開始](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global、2026年3月24日:YumaがTCL Solarモジュールを採用](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE:Anker Innovations Technology(300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations:ブランド](https://www.anker-in.com/)
+- Yuma GmbH科隆阳台太阳能公司简介:成立与门店
+- Yuma GmbH公司简介:总部科隆,2020年成立,介绍管理层、科隆门店,以及发货至德国、奥地利和法国的情况,均据Yuma自身页面整理,供了解该公司背景时参考。
+- Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商。据Yuma新闻页面(读取于2026年12月23日),三位创始人于2020年在没有投资人出资的情况下创办了公司;页面列出约45名员工和超过150,000套已安装的阳台光伏系统。Yuma的商店列出Hoymiles、EcoFlow、Anker SOLIX、Jackery和Sunshare等其他品牌的逆变器和储能产品。PromptQuorum未测试这些产品;本简介中的数字均来自Yuma自身。
+- **据Yuma自己的新闻页面(读取于2026年12月23日),Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商,由三位创始人于2020年在没有投资人出资的情况下创办。PromptQuorum未测试其产品,数字来自Yuma自身。**
+- 据Yuma的[新闻页面](https://yuma.de/pages/presse)(读取于2026年12月23日),David Breuer、Gerome Körbel和Sebastian Berben于2020年创办了Yuma。
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)列出Yuma GmbH(Lichtstr. 25, 50825 Köln),在科隆地方法院(Amtsgericht Köln)登记,编号HRB 101575,由David Breuer和Sven Rouenhoff代表。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)和[关于页面](https://yuma.de/pages/uber-yuma)称公司在没有投资人出资的情况下创办;PromptQuorum在来源列表中的页面里未发现投资轮次,也未看到股东名册。
+- Yuma新闻页面列出45名员工和超过150,000套已安装的阳台光伏系统;这些是Yuma自己的数字,不是PromptQuorum的测量值。
+- Yuma的商店列出Hoymiles、EcoFlow和Growatt的逆变器,以及Anker SOLIX、EcoFlow、Hoymiles、Jackery和Sunshare的储能产品;其套件使用Basic、Balcony、Flat、Roof、Front和Fence等Yuma名称。
+- Yuma的配送页面列出德国(不含德国岛屿)、奥地利,以及在[yuma.fr](https://yuma.fr/)上列出的法国本土;其科隆门店标明周二至周四9:00至17:00营业,并休息至2027年1月4日。
+- 据Yuma新闻页面(读取于2026年12月23日):总部科隆,2020年由三位创始人创办,没有投资人出资。
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)给出地址Lichtstr. 25, 50825 Köln,以及科隆地方法院的登记编号HRB 101575。其[新闻页面](https://yuma.de/pages/presse)列出三位创始人和2020年的成立年份;法律声明将David Breuer和Sven Rouenhoff列为代表人。Yuma称公司在没有投资人出资的情况下创办;PromptQuorum在来源列表中的页面里未发现投资轮次。这与Anker SOLIX不同:[anker-in.com](http
+- Yuma GmbH是一家总部位于科隆的插电式光伏套件在线销售商,据Yuma自己的新闻页面成立于2020年。
+- 在PromptQuorum读到的页面中,Yuma是一家独立的德国公司,而不是大型电子集团的子公司;它销售由组件、逆变器、可选储能和安装部件组成的套件。
+- 成立年份据Yuma;展厅据Solarserver;yuma.fr据pv magazine;与TCL的合作据TCL SunPower Global。
+- Yuma的[关于页面](https://yuma.de/pages/uber-yuma)称,公司2020年起步于诺伊拉特褐煤电厂附近一间类似车库的工作间,后因业务增长迁往科隆。[Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)于2024年3月26日报道,Yuma于3月27日在科隆-埃伦费尔德开设了近200平方米的展厅;并于2024年8月22日报道,Yuma与科隆能源供应商RheinEnergie启动
+- Yuma的商店以这些名称销售完整套件,安装形式因安装面而异(据yuma.de)。
+- 据[yuma.de](https://yuma.de/)(读取于2026年12月23日),Yuma以自有名称销售完整的插电式光伏套件,安装形式与安装表面相匹配:Yuma Balcony用于栏杆,Yuma Flat用于平屋顶和花园,Yuma Roof用于坡屋顶,Yuma Front用于墙面和外立面,Yuma Fence用于围栏,Yuma Basic不含支架。Yuma的Front系列页面带有“In Deutschland entwickelt”(在德国开发)的标注。PromptQuorum在Yuma的页面上未找到支架或组件的制造商;TCL SunPower Global 2026年3月的新闻稿称,
+- 德国、奥地利和法国本土,据Yuma的配送页面(读取于2026年12月23日)。
+- Yuma的[配送政策](https://yuma.de/policies/shipping-policy)(读取于2026年12月23日)称,公司向德国境内(不含德国岛屿)和奥地利发货,其中奥地利仅发完整套件,由货运公司配送;也提供科隆仓库免费自提。其法国网店[yuma.fr](https://yuma.fr/policies/shipping-policy)称向法国本土(不含海外领地)发货,并在法律声明中列出Yuma GmbH。据[门店页面](https://yuma.de/pages/store),位于Lichtstraße 25的科隆门店标明周二至周四9:00至17:00营业,圣诞假期休
+- Yuma的商店列出其他品牌(Hoymiles、EcoFlow、Anker SOLIX、Jackery)的逆变器和储能产品,并以套件形式销售。
+- 阳台光伏供应链可分为三层:组件制造商、逆变器和电池制造商,以及把二者打包成消费者套件的经销商。根据其商店的列表,Yuma处于经销商这一层:它列出Hoymiles、EcoFlow、Anker SOLIX、Jackery和Sunshare等其他品牌的逆变器和储能产品,并以Yuma套件名称把它们与组件和安装部件组合销售。相比之下,Anker SOLIX和EcoFlow以自有品牌销售储能产品,其中一部分也出现在Yuma的商店中。PromptQuorum未读到说明这两种模式各自有多普遍的市场调查。
+- 列于yuma.de(读取于2026年12月23日);PromptQuorum未读到任何供货协议。
+- [Yuma的商店](https://yuma.de/)列出Hoymiles逆变器(HMS系列、HiFlow 1600 Pro)、EcoFlow STREAM逆变器、Growatt NEO 800M-X逆变器,以及Anker SOLIX(Solarbank 3和4系列)、EcoFlow(STREAM和Delta 2系列)、Hoymiles(HiBattery 1920 AC和4020系列)和Jackery(SolarVault 3系列)的储能产品(读取于2026年12月23日)。其[门店页面](https://yuma.de/pages/store)还列出Sunshare储能产品。这些是Yuma
+- Yuma的[法律声明](https://yuma.de/policies/legal-notice)(读取于2026年12月23日)列出在科隆地方法院登记、编号HRB 101575的Yuma GmbH,由David Breuer和Sven Rouenhoff代表。Yuma的[新闻页面](https://yuma.de/pages/presse)称,三位创始人于2020年在没有投资人支持的情况下创办了公司。PromptQuorum未看到股东名册,无法说明谁持有股份。
+- PromptQuorum在来源列表中的页面里未发现关于母公司的说法。TCL SunPower Global 2026年3月的新闻稿称Yuma是“an independent, self-financed company”(独立、自筹资金的公司);这是合作方的说法。Yuma商店列出的品牌Anker SOLIX隶属于Anker Innovations,SZSE公司页面显示其在创业板上市。
+- Yuma的商店以其他公司的品牌名称列出逆变器和储能产品(Hoymiles、EcoFlow、Growatt、Anker SOLIX、Jackery、Sunshare),PromptQuorum未发现Yuma制造逆变器或电池的说法。Yuma的Front系列页面带有“In Deutschland entwickelt”(在德国开发)的标注;PromptQuorum未找到安装系统或组件的制造商。
+- 据[yuma.de](https://yuma.de/),Yuma销售由组件、逆变器、可选储能和安装系统组成的完整插电式光伏套件,名称为Basic、Balcony、Flat、Roof、Front和Fence,另有储能产品和配件。套件中的逆变器和储能产品来自商店列出的其他品牌。
+- Yuma的[配送政策](https://yuma.de/policies/shipping-policy)列出德国(不含德国岛屿)和奥地利,其网店[yuma.fr](https://yuma.fr/policies/shipping-policy)列出法国本土(均读取于2026年12月23日)。PromptQuorum未发现其他国家。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)和[关于页面](https://yuma.de/pages/uber-yuma)给出2020年,并称迁往科隆之前,最初的据点是诺伊拉特电厂附近一间类似车库的工作间。这些是Yuma自己的说法。
+- Anker SOLIX和EcoFlow以自有品牌销售储能产品;Yuma的商店列出这些产品,并以Yuma套件名称把它们与组件和支架组合销售。这是对商店所列内容的描述,不是排名。
+- PromptQuorum在Yuma的页面上未发现美国网店。2026年12月23日读取的配送政策列出德国、奥地利和法国本土。
+- Yuma的[门店页面](https://yuma.de/pages/store)(读取于2026年12月23日)给出地址为科隆-埃伦费尔德的Lichtstraße 25,周二至周四9:00至17:00营业,圣诞假期休息至2027年1月4日。营业时间会变化,请在前往前查看该页面。Solarserver报道了2024年3月27日展厅开业。
+- Yuma的[新闻页面](https://yuma.de/pages/presse)(读取于2026年12月23日)列出45名员工和超过150,000套已安装的阳台光伏系统,而Yuma于2024年11月28日通过[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)发布的新闻稿称已售出超过300,000块光伏组件。Stepstone的雇主资料列出1至10名员工;PromptQuorum无法使这些数字一致。以上均
+- Yuma的新闻页面列出三位创始人:David Breuer、Gerome Körbel和Sebastian Berben。Solarserver在2024年3月把这三人称为管理层,pv magazine在2024年11月引述Sebastian Berben为三位创始人兼总经理之一。TCL SunPower Global 2026年3月24日的新闻稿称Sven Rouenhoff为总经理,Yuma的法律声明则将David Breuer和Sven Rouenhoff列为代表人。
+- [Yuma:新闻页面](https://yuma.de/pages/presse)
+- [Yuma:关于页面](https://yuma.de/pages/uber-yuma)
+- [Yuma:法律声明](https://yuma.de/policies/legal-notice)
+- [Yuma:科隆门店](https://yuma.de/pages/store)
+- [Yuma:配送政策](https://yuma.de/policies/shipping-policy)
+- [yuma.fr:配送政策](https://yuma.fr/policies/shipping-policy)
+- [Solarserver,2024年3月26日:Yuma在科隆开设门店](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver,2024年8月22日:RheinEnergie与Yuma合作](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine,2024年11月28日:Yuma推出子品牌](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global,2026年3月24日:Yuma采用TCL Solar组件](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE:Anker Innovations Technology(300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations:品牌](https://www.anker-in.com/)
+- Yuma GmbH Colonia: perfil de empresa solar de balcón
+- Perfil de Yuma GmbH, de Colonia: fundación en 2020, dirección, tienda y envíos a Alemania, Austria y Francia, según las propias páginas de Yuma.
+- Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia. Según la página de prensa de Yuma, leída el 23 de diciembre de 2026, tres fundadores la crearon en 2020 sin financiación de inversores; la página indica unos 45 empleados y más de 150.000 minicentrales solares de balc
+- **Según su página de prensa, leída el 23 de diciembre de 2026, Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia, fundado en 2020 por tres fundadores sin financiación de inversores. PromptQuorum no probó sus productos; las cifras son de Yuma.**
+- Según la [página de prensa](https://yuma.de/pages/presse) de Yuma (leída el 23 de diciembre de 2026), David Breuer, Gerome Körbel y Sebastian Berben fundaron Yuma en 2020.
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) menciona a Yuma GmbH, Lichtstr. 25, 50825 Köln, inscrita en el Amtsgericht Köln con el número HRB 101575 y representada por David Breuer y Sven Rouenhoff.
+- La [página de prensa](https://yuma.de/pages/presse) y la [página Sobre Yuma](https://yuma.de/pages/uber-yuma) dicen que la empresa se fundó sin financiación de inversores; PromptQuorum no encontró ninguna ronda de inversión en las páginas citadas en Fuentes y no vio un registro de socios.
+- La página de prensa de Yuma indica 45 empleados y más de 150.000 minicentrales solares de balcón instaladas; son cifras de Yuma, no mediciones de PromptQuorum.
+- La tienda de Yuma lista inversores de Hoymiles, EcoFlow y Growatt y almacenamiento de Anker SOLIX, EcoFlow, Hoymiles, Jackery y Sunshare; sus kits llevan nombres de Yuma como Basic, Balcony, Flat, Roof, Front y Fence.
+- Las páginas de envío de Yuma citan Alemania (sin las islas alemanas), Austria y, en [yuma.fr](https://yuma.fr/), la Francia metropolitana; su tienda de Colonia figura abierta de martes a jueves de 9:00 a 17:00 y cerrada hasta el 4 de enero de 2027.
+- Según la página de prensa de Yuma (leída el 23 de diciembre de 2026): Colonia, fundada en 2020 por tres fundadores, sin financiación de inversores.
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) da la dirección Lichtstr. 25, 50825 Köln y el número de registro HRB 101575 del Amtsgericht Köln. Su [página de prensa](https://yuma.de/pages/presse) nombra a tres fundadores y 2020 como año de fundaci
+- Yuma GmbH es un vendedor en línea de kits solares enchufables con sede en Colonia, fundado en 2020 según la propia página de prensa de Yuma.
+- En las páginas que leyó PromptQuorum, Yuma aparece como una empresa alemana independiente y no como filial de un gran grupo de electrónica; vende kits que combinan módulos, inversores, almacenamiento opcional y piezas de montaje.
+- Año de fundación según Yuma; showroom según Solarserver; yuma.fr según pv magazine; alianza con TCL según TCL SunPower Global.
+- La [página Sobre Yuma](https://yuma.de/pages/uber-yuma) dice que la empresa empezó en 2020 en un taller similar a un garaje cerca de la central de lignito de Neurath y que más tarde se trasladó a Colonia por razones de crecimiento. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke
+- La tienda de Yuma vende kits completos con estos nombres; los formatos de montaje varían según la superficie de instalación, según yuma.de.
+- Según [yuma.de](https://yuma.de/) (leído el 23 de diciembre de 2026), Yuma vende kits solares enchufables completos con nombres propios, con formatos de montaje adaptados a la superficie de instalación: Yuma Balcony para barandillas, Yuma Flat para tejados planos y jardines, Yuma Roof para tejados i
+- Alemania, Austria y Francia metropolitana según las páginas de envío de Yuma (leídas el 23 de diciembre de 2026).
+- La [política de envío](https://yuma.de/policies/shipping-policy) de Yuma (leída el 23 de diciembre de 2026) indica entregas dentro de Alemania, excepto las islas alemanas, y a Austria, donde solo envía kits completos mediante transportista; también ofrece recogida gratuita en su almacén de Colonia. 
+- La tienda de Yuma lista inversores y almacenamiento de otras marcas (Hoymiles, EcoFlow, Anker SOLIX, Jackery) y los vende en kits.
+- La cadena de suministro del solar de balcón puede describirse en tres capas: fabricantes de módulos, fabricantes de inversores y baterías, y revendedores que los combinan en kits para el consumidor. Según los listados de su tienda, Yuma vende en la capa de revendedores: lista inversores y almacenami
+- Citadas en yuma.de (leído el 23 de diciembre de 2026); PromptQuorum no leyó ningún acuerdo de suministro.
+- La [tienda de Yuma](https://yuma.de/) cita inversores Hoymiles (serie HMS, HiFlow 1600 Pro), inversores EcoFlow STREAM, un inversor Growatt NEO 800M-X y almacenamiento de Anker SOLIX (series Solarbank 3 y 4), EcoFlow (series STREAM y Delta 2), Hoymiles (HiBattery 1920 AC y serie 4020) y Jackery (ser
+- El [aviso legal](https://yuma.de/policies/legal-notice) de Yuma (leído el 23 de diciembre de 2026) menciona a Yuma GmbH, inscrita en el Amtsgericht Köln con el número HRB 101575 y representada por David Breuer y Sven Rouenhoff. La [página de prensa](https://yuma.de/pages/presse) de Yuma dice que tre
+- PromptQuorum no encontró ninguna mención a una matriz en las páginas citadas en Fuentes. El comunicado de TCL SunPower Global de marzo de 2026 llama a Yuma «an independent, self-financed company» (una empresa independiente y autofinanciada); es la declaración de un socio. Anker SOLIX, una marca que 
+- La tienda de Yuma lista inversores y almacenamiento con marcas de otras empresas (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), y PromptQuorum no encontró ninguna mención de que Yuma fabrique inversores o baterías. La página de la colección Front de Yuma lleva la etiqueta «In Deutschl
+- Según [yuma.de](https://yuma.de/), Yuma vende kits solares enchufables completos con módulos, inversor, almacenamiento opcional y sistema de montaje, con los nombres Basic, Balcony, Flat, Roof, Front y Fence, además de almacenamiento y accesorios. Los inversores y el almacenamiento de los kits proce
+- La [política de envío](https://yuma.de/policies/shipping-policy) de Yuma cita Alemania (sin las islas alemanas) y Austria, y su tienda [yuma.fr](https://yuma.fr/policies/shipping-policy) cita la Francia metropolitana (páginas leídas el 23 de diciembre de 2026). PromptQuorum no encontró otros países 
+- La [página de prensa](https://yuma.de/pages/presse) y la [página Sobre Yuma](https://yuma.de/pages/uber-yuma) de Yuma indican 2020, con una primera sede en un taller similar a un garaje cerca de la central de Neurath antes del traslado a Colonia. Son declaraciones de la propia Yuma.
+- Anker SOLIX y EcoFlow venden productos de almacenamiento con su propia marca; la tienda de Yuma lista esos productos y los vende en kits con módulos y soportes bajo nombres de kit de Yuma. Es una descripción de lo que listan las tiendas, no una clasificación.
+- PromptQuorum no encontró ninguna tienda estadounidense en las páginas de Yuma. Las políticas de envío leídas el 23 de diciembre de 2026 citan Alemania, Austria y la Francia metropolitana.
+- ¿Dónde está la tienda de Yuma en Colonia y cuándo abre?
+- La [página de la tienda](https://yuma.de/pages/store) de Yuma (leída el 23 de diciembre de 2026) da la dirección Lichtstraße 25, en Colonia-Ehrenfeld, abierta de martes a jueves de 9:00 a 17:00, con una pausa navideña hasta el 4 de enero de 2027. Los horarios cambian; consulta la página antes de ir.
+- La [página de prensa](https://yuma.de/pages/presse) de Yuma (leída el 23 de diciembre de 2026) indica 45 empleados y más de 150.000 minicentrales solares de balcón instaladas, y un comunicado de Yuma publicado por [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke
+- La página de prensa de Yuma nombra a tres fundadores: David Breuer, Gerome Körbel y Sebastian Berben. Solarserver nombró a estos tres como la dirección en marzo de 2024, y pv magazine citó a Sebastian Berben como uno de los tres fundadores y gerentes en noviembre de 2024. El comunicado de TCL SunPow
+- [Yuma: página de prensa](https://yuma.de/pages/presse)
+- [Yuma: página Sobre Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: aviso legal](https://yuma.de/policies/legal-notice)
+- [Yuma: tienda de Colonia](https://yuma.de/pages/store)
+- [Yuma: política de envío](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: política de envío](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 de marzo de 2024: Yuma abre una tienda en Colonia](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 de agosto de 2024: RheinEnergie y Yuma cooperan](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 de noviembre de 2024: Yuma lanza una submarca](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 de marzo de 2026: Yuma integra módulos TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: marcas](https://www.anker-in.com/)
+- Yuma GmbH Colônia: perfil da empresa solar de varanda
+- Perfil da Yuma GmbH, de Colônia: fundação em 2020, direção, loja e envio para Alemanha, Áustria e França, segundo as páginas da própria Yuma.
+- A Yuma GmbH é uma varejista on-line de kits solares plug-in com sede em Colônia. Segundo a página de imprensa da Yuma, lida em 23 de dezembro de 2026, três fundadores a criaram em 2020 sem financiamento de investidores; a página informa cerca de 45 funcionários e mais de 150.000 minicentrais solares
+- **Segundo sua página de imprensa, lida em 23 de dezembro de 2026, a Yuma GmbH é uma varejista on-line de kits solares plug-in de Colônia, fundada em 2020 por três fundadores sem financiamento de investidores. A PromptQuorum não testou os produtos; os números são da Yuma.**
+- Segundo a [página de imprensa](https://yuma.de/pages/presse) da Yuma (lida em 23 de dezembro de 2026), David Breuer, Gerome Körbel e Sebastian Berben fundaram a Yuma em 2020.
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) cita a Yuma GmbH, Lichtstr. 25, 50825 Köln, registrada no Amtsgericht Köln sob o número HRB 101575 e representada por David Breuer e Sven Rouenhoff.
+- A [página de imprensa](https://yuma.de/pages/presse) e a [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) dizem que a empresa foi fundada sem financiamento de investidores; a PromptQuorum não encontrou rodada de investimento nas páginas citadas em Fontes e não viu um registro de sócios.
+- A página de imprensa da Yuma informa 45 funcionários e mais de 150.000 minicentrais solares de varanda instaladas; são números da Yuma, não medições da PromptQuorum.
+- A loja da Yuma lista inversores da Hoymiles, EcoFlow e Growatt e armazenamento da Anker SOLIX, EcoFlow, Hoymiles, Jackery e Sunshare; seus kits têm nomes Yuma como Basic, Balcony, Flat, Roof, Front e Fence.
+- As páginas de envio da Yuma citam a Alemanha (sem as ilhas alemãs), a Áustria e, em [yuma.fr](https://yuma.fr/), a França metropolitana; sua loja em Colônia aparece aberta de terça a quinta, das 9h às 17h, e fechada até 4 de janeiro de 2027.
+- Segundo a página de imprensa da Yuma (lida em 23 de dezembro de 2026): Colônia, fundada em 2020 por três fundadores, sem financiamento de investidores.
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) informa o endereço Lichtstr. 25, 50825 Köln e o número de registro HRB 101575 no Amtsgericht Köln. Sua [página de imprensa](https://yuma.de/pages/presse) cita três fundadores e 2020 como ano de fundação; 
+- A Yuma GmbH é uma varejista on-line de kits solares plug-in com sede em Colônia, fundada em 2020 segundo a própria página de imprensa da Yuma.
+- Nas páginas que a PromptQuorum leu, a Yuma aparece como uma empresa alemã independente, e não como subsidiária de um grande grupo de eletrônicos; ela vende kits que combinam módulos, inversores, armazenamento opcional e peças de fixação.
+- Ano de fundação segundo a Yuma; showroom segundo a Solarserver; yuma.fr segundo a pv magazine; parceria com a TCL segundo a TCL SunPower Global.
+- A [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) diz que a empresa começou em 2020 numa oficina semelhante a uma garagem perto da usina de linhito de Neurath e depois se mudou para Colônia por motivos de crescimento. A [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onli
+- A loja da Yuma vende kits completos com esses nomes; os formatos de fixação variam conforme a superfície de instalação, segundo yuma.de.
+- Segundo [yuma.de](https://yuma.de/) (lido em 23 de dezembro de 2026), a Yuma vende kits solares plug-in completos com nomes próprios, com formatos de fixação adequados à superfície de instalação: Yuma Balcony para guarda-corpos, Yuma Flat para lajes planas e jardins, Yuma Roof para telhados inclinad
+- Mercados citados pela Yuma
+- Alemanha, Áustria e França metropolitana segundo as páginas de envio da Yuma (lidas em 23 de dezembro de 2026).
+- A [política de envio](https://yuma.de/policies/shipping-policy) da Yuma (lida em 23 de dezembro de 2026) informa entregas dentro da Alemanha, exceto as ilhas alemãs, e para a Áustria, onde envia apenas kits completos por transportadora; também oferece retirada gratuita em seu depósito de Colônia. Su
+- A loja da Yuma lista inversores e armazenamento de outras marcas (Hoymiles, EcoFlow, Anker SOLIX, Jackery) e os vende em kits.
+- A cadeia de suprimentos da energia solar de varanda pode ser descrita em três camadas: fabricantes de módulos, fabricantes de inversores e baterias e revendedores que juntam tudo em kits para o consumidor. Pelas listagens de sua loja, a Yuma vende na camada de revendedores: lista inversores e armaze
+- Citadas em yuma.de (lido em 23 de dezembro de 2026); a PromptQuorum não leu nenhum acordo de fornecimento.
+- A [loja da Yuma](https://yuma.de/) cita inversores Hoymiles (série HMS, HiFlow 1600 Pro), inversores EcoFlow STREAM, um inversor Growatt NEO 800M-X e armazenamento da Anker SOLIX (séries Solarbank 3 e 4), EcoFlow (séries STREAM e Delta 2), Hoymiles (HiBattery 1920 AC e série 4020) e Jackery (série S
+- O [aviso legal](https://yuma.de/policies/legal-notice) da Yuma (lido em 23 de dezembro de 2026) cita a Yuma GmbH, registrada no Amtsgericht Köln sob o número HRB 101575 e representada por David Breuer e Sven Rouenhoff. A [página de imprensa](https://yuma.de/pages/presse) da Yuma diz que três fundado
+- A PromptQuorum não encontrou menção a uma controladora nas páginas citadas em Fontes. O comunicado da TCL SunPower Global de março de 2026 chama a Yuma de «an independent, self-financed company» (empresa independente e autofinanciada); é a declaração de um parceiro. A Anker SOLIX, marca listada na l
+- A loja da Yuma lista inversores e armazenamento com marcas de outras empresas (Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare), e a PromptQuorum não encontrou declaração de que a Yuma fabrique inversores ou baterias. A página da coleção Front da Yuma traz o rótulo «In Deutschland entwick
+- Segundo [yuma.de](https://yuma.de/), a Yuma vende kits solares plug-in completos com módulos, inversor, armazenamento opcional e sistema de fixação, com os nomes Basic, Balcony, Flat, Roof, Front e Fence, além de armazenamento e acessórios. Os inversores e o armazenamento dos kits vêm de outras marc
+- A [política de envio](https://yuma.de/policies/shipping-policy) da Yuma cita a Alemanha (sem as ilhas alemãs) e a Áustria, e sua loja [yuma.fr](https://yuma.fr/policies/shipping-policy) cita a França metropolitana (páginas lidas em 23 de dezembro de 2026). A PromptQuorum não encontrou outros países 
+- A [página de imprensa](https://yuma.de/pages/presse) e a [página Sobre a Yuma](https://yuma.de/pages/uber-yuma) indicam 2020, com uma primeira base numa oficina semelhante a uma garagem perto da usina de Neurath antes da mudança para Colônia. São declarações da própria Yuma.
+- A Anker SOLIX e a EcoFlow vendem produtos de armazenamento com marca própria; a loja da Yuma lista esses produtos e os vende em kits com módulos e suportes sob nomes de kit da Yuma. É uma descrição do que as lojas listam, não um ranking.
+- A PromptQuorum não encontrou nenhuma loja americana nas páginas da Yuma. As políticas de envio lidas em 23 de dezembro de 2026 citam Alemanha, Áustria e França metropolitana.
+- Onde fica a loja da Yuma em Colônia e quando ela abre?
+- A [página da loja](https://yuma.de/pages/store) da Yuma (lida em 23 de dezembro de 2026) informa o endereço Lichtstraße 25, em Colônia-Ehrenfeld, aberta de terça a quinta, das 9h às 17h, com pausa de fim de ano até 4 de janeiro de 2027. Os horários mudam; consulte a página antes de ir. A Solarserver
+- Qual é o tamanho da Yuma?
+- A [página de imprensa](https://yuma.de/pages/presse) da Yuma (lida em 23 de dezembro de 2026) informa 45 funcionários e mais de 150.000 minicentrais solares de varanda instaladas, e um comunicado da Yuma publicado pela [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-unter
+- A página de imprensa da Yuma cita três fundadores: David Breuer, Gerome Körbel e Sebastian Berben. A Solarserver citou esses três como direção em março de 2024, e a pv magazine citou Sebastian Berben como um dos três fundadores e diretores em novembro de 2024. O comunicado da TCL SunPower Global de 
+- [Yuma: página de imprensa](https://yuma.de/pages/presse)
+- [Yuma: página Sobre a Yuma](https://yuma.de/pages/uber-yuma)
+- [Yuma: aviso legal](https://yuma.de/policies/legal-notice)
+- [Yuma: loja de Colônia](https://yuma.de/pages/store)
+- [Yuma: política de envio](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: política de envio](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 26 de março de 2024: Yuma abre loja em Colônia](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 22 de agosto de 2024: RheinEnergie e Yuma cooperam](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 28 de novembro de 2024: Yuma lança submarca](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 24 de março de 2026: Yuma integra módulos TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: marcas](https://www.anker-in.com/)
+- Yuma: ملف تعريفي لشركة الطاقة الشمسية للشرفات
+- Yuma GmbH كولونيا: ملف تعريفي لشركة الطاقة الشمسية
+- ملف تعريفي لشركة Yuma GmbH في كولونيا: تأسست عام 2020، الإدارة، المتجر، الشحن إلى ألمانيا والنمسا وفرنسا، والعلامات في متجرها، بحسب صفحات Yuma نفسها.
+- قرّاء يبحثون عن معلومات حول شركة Yuma
+- Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، ومقره كولونيا. بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026)، أسسها ثلاثة مؤسسين عام 2020 دون تمويل من مستثمرين، وتذكر نحو 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة. يعرض متجر Yuma محوّلات وتخزيناً من علامات أخرى، منها H
+- **بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026)، فإن Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، مقره كولونيا، وأسسه ثلاثة مؤسسين عام 2020 دون تمويل من مستثمرين. لم تختبر PromptQuorum منتجاتها؛ الأرقام من Yuma نفسها.**
+- بحسب [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma (قُرئ في 23 ديسمبر 2026)، أسس David Breuer وGerome Körbel وSebastian Berben شركة Yuma عام 2020.
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) شركة Yuma GmbH وعنوانها Lichtstr. 25, 50825 Köln، المسجلة لدى Amtsgericht Köln برقم HRB 101575، ويمثلها David Breuer وSven Rouenhoff.
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) و[صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) أنها تأسست دون تمويل من مستثمرين؛ ولم تجد PromptQuorum جولة استثمار في الصفحات المدرجة تحت المصادر، ولم تطّلع على سجل للمساهمين.
+- تذكر صفحة الصحافة لدى Yuma 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة؛ وهذه أرقام Yuma نفسها وليست قياسات من PromptQuorum.
+- يعرض متجر Yuma محوّلات من Hoymiles وEcoFlow وGrowatt، وتخزيناً من Anker SOLIX وEcoFlow وHoymiles وJackery وSunshare؛ وتحمل مجموعاتها أسماء Yuma مثل Basic وBalcony وFlat وRoof وFront وFence.
+- تذكر صفحات الشحن لدى Yuma ألمانيا (باستثناء الجزر الألمانية) والنمسا، وعلى [yuma.fr](https://yuma.fr/) فرنسا القارية؛ ويُذكر أن متجرها في كولونيا يفتح من الثلاثاء إلى الخميس من 9:00 إلى 17:00 ومغلق حتى 4 يناير 2027.
+- بحسب صفحة الصحافة لدى Yuma (قُرئ في 23 ديسمبر 2026): كولونيا، تأسست عام 2020 على يد ثلاثة مؤسسين، دون تمويل من مستثمرين.
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) العنوان Lichtstr. 25, 50825 Köln ورقم السجل HRB 101575 لدى Amtsgericht Köln. وتذكر [صفحة الصحافة](https://yuma.de/pages/presse) ثلاثة مؤسسين وعام 2020 سنةً للتأسيس، بينما يذكر الإشعار القانوني David Breu
+- Yuma GmbH بائع إلكتروني لمجموعات الطاقة الشمسية الموصولة مباشرة، مقره كولونيا، وتأسس عام 2020 بحسب صفحة الصحافة لدى Yuma نفسها.
+- في الصفحات التي قرأتها PromptQuorum تظهر Yuma شركة ألمانية مستقلة وليست فرعاً لمجموعة إلكترونيات أكبر؛ وهي تبيع مجموعات تجمع الألواح والمحوّلات والتخزين الاختياري وقطع التثبيت.
+- سنة التأسيس بحسب Yuma؛ صالة العرض بحسب Solarserver؛ yuma.fr بحسب pv magazine؛ الشراكة مع TCL بحسب TCL SunPower Global.
+- تقول [صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) لدى Yuma إن الشركة بدأت عام 2020 في ورشة تشبه المرآب قرب محطة نويراث لحرق الليغنيت، ثم انتقلت إلى كولونيا لأسباب تتعلق بالنمو. وذكر [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladenges
+- خط المنتجات (صيغ التثبيت)
+- يبيع متجر Yuma مجموعات كاملة بهذه الأسماء؛ وتختلف صيغ التثبيت بحسب سطح التركيب، بحسب yuma.de.
+- بحسب [yuma.de](https://yuma.de/) (قُرئ في 23 ديسمبر 2026)، تبيع Yuma مجموعات شمسية كاملة موصولة مباشرة بأسمائها الخاصة، بصيغ تثبيت تناسب سطح التركيب: Yuma Balcony للدرابزين، وYuma Flat للأسطح المستوية والحدائق، وYuma Roof للأسطح المائلة، وYuma Front للجدران والواجهات، وYuma Fence للأسوار، وYuma Basi
+- ألمانيا والنمسا وفرنسا القارية بحسب صفحات الشحن لدى Yuma (قُرئ في 23 ديسمبر 2026).
+- تقول [سياسة الشحن](https://yuma.de/policies/shipping-policy) لدى Yuma (قُرئ في 23 ديسمبر 2026) إنها تسلّم داخل ألمانيا باستثناء الجزر الألمانية، وإلى النمسا حيث تشحن المجموعات الكاملة فقط عبر شركة نقل بضائع؛ كما تتيح الاستلام المجاني من مستودعها في كولونيا. ويقول متجرها الفرنسي [yuma.fr](https://yum
+- تختلف قواعد الربط بالشبكة والتسجيل والاعتماد بحسب الدولة والولاية وشركة الكهرباء؛ وهذا الملف ليس مشورة قانونية أو كهربائية. راجع شركة الكهرباء أو كهربائياً مؤهلاً.
+- يعرض متجر Yuma محوّلات وتخزيناً من علامات أخرى (Hoymiles وEcoFlow وAnker SOLIX وJackery) ويبيعها ضمن مجموعات.
+- يمكن وصف سلسلة توريد الطاقة الشمسية للشرفات في ثلاث طبقات: مصنّعو الألواح، ومصنّعو المحوّلات والبطاريات، وبائعون يجمعونها في مجموعات للمستهلك. بحسب قوائم متجرها، تبيع Yuma في طبقة البائعين: فهي تعرض محوّلات وتخزيناً من علامات أخرى، منها Hoymiles وEcoFlow وAnker SOLIX وJackery وSunshare، وتجمعها مع أ
+- مذكورة على yuma.de (قُرئ في 23 ديسمبر 2026)؛ ولم تقرأ PromptQuorum أي اتفاقية توريد.
+- يذكر [متجر Yuma](https://yuma.de/) محوّلات Hoymiles (سلسلة HMS وHiFlow 1600 Pro)، ومحوّلات EcoFlow STREAM، ومحوّل Growatt NEO 800M-X، وتخزيناً من Anker SOLIX (سلسلتا Solarbank 3 و4) وEcoFlow (سلسلتا STREAM وDelta 2) وHoymiles (سلسلتا HiBattery 1920 AC و4020) وJackery (سلسلة SolarVault 3)، قُرئ في 23
+- يذكر [الإشعار القانوني](https://yuma.de/policies/legal-notice) لدى Yuma (قُرئ في 23 ديسمبر 2026) شركة Yuma GmbH المسجلة لدى Amtsgericht Köln برقم HRB 101575 ويمثلها David Breuer وSven Rouenhoff. وتقول [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma إن ثلاثة مؤسسين بدؤوا الشركة عام 2020 دون دعم
+- لم تجد PromptQuorum أي ذكر لشركة أم في الصفحات المدرجة تحت المصادر. ويصف البيان الصحفي لـ TCL SunPower Global في مارس 2026 شركة Yuma بأنها «an independent, self-financed company» (شركة مستقلة ممولة ذاتياً)؛ وهذا تصريح من شريك. أما Anker SOLIX، وهي علامة يعرضها متجر Yuma، فتتبع Anker Innovations التي
+- هل تصنّع Yuma محوّلاتها أو بطارياتها بنفسها؟
+- يعرض متجر Yuma محوّلات وتخزيناً بعلامات شركات أخرى (Hoymiles وEcoFlow وGrowatt وAnker SOLIX وJackery وSunshare)، ولم تجد PromptQuorum ما يفيد بأن Yuma تصنّع محوّلات أو بطاريات. وتحمل صفحة مجموعة Front لدى Yuma عبارة «In Deutschland entwickelt» (طُوّر في ألمانيا)؛ ولم تجد PromptQuorum من يصنّع أنظمة 
+- بحسب [yuma.de](https://yuma.de/)، تبيع Yuma مجموعات شمسية كاملة موصولة مباشرة تضم ألواحاً ومحوّلاً وتخزيناً اختيارياً ونظام تثبيت، بالأسماء Basic وBalcony وFlat وRoof وFront وFence، إضافة إلى التخزين والملحقات. وتأتي المحوّلات والتخزين في المجموعات من علامات أخرى يعرضها متجرها.
+- تذكر [سياسة الشحن](https://yuma.de/policies/shipping-policy) لدى Yuma ألمانيا (باستثناء الجزر الألمانية) والنمسا، ويذكر متجرها [yuma.fr](https://yuma.fr/policies/shipping-policy) فرنسا القارية (جميعها قُرئ في 23 ديسمبر 2026). ولم تجد PromptQuorum دولاً أخرى مذكورة.
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) و[صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma) عام 2020، مع مقر أول في ورشة تشبه المرآب قرب محطة نويراث قبل الانتقال إلى كولونيا. وهذه تصريحات Yuma نفسها.
+- كيف تقارن Yuma بنيوياً مع Anker SOLIX أو EcoFlow؟
+- تبيع Anker SOLIX وEcoFlow منتجات تخزين بعلامتيهما؛ ويعرض متجر Yuma هذه المنتجات ويبيعها ضمن مجموعات مع ألواح وحوامل بأسماء مجموعات Yuma. هذا وصف لما تعرضه المتاجر وليس ترتيباً.
+- لم تجد PromptQuorum متجراً أمريكياً في صفحات Yuma. وتذكر سياسات الشحن التي قُرئ في 23 ديسمبر 2026 ألمانيا والنمسا وفرنسا القارية.
+- أين يقع متجر Yuma ومتى يفتح؟
+- تذكر [صفحة المتجر](https://yuma.de/pages/store) لدى Yuma (قُرئ في 23 ديسمبر 2026) العنوان Lichtstraße 25 في كولونيا-إهرنفلد، ويفتح من الثلاثاء إلى الخميس من 9:00 إلى 17:00، مع عطلة أعياد حتى 4 يناير 2027. وتتغير ساعات العمل؛ راجع الصفحة قبل الزيارة. وقد ذكر Solarserver افتتاح صالة العرض في 27 مارس 2
+- تذكر [صفحة الصحافة](https://yuma.de/pages/presse) لدى Yuma (قُرئ في 23 ديسمبر 2026) 45 موظفاً وأكثر من 150,000 محطة شمسية شرفات مركّبة، ويذكر بيان صحفي من Yuma نشرته [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/) في 28 نوفمبر
+- تذكر صفحة الصحافة لدى Yuma ثلاثة مؤسسين: David Breuer وGerome Körbel وSebastian Berben. وقد ذكر Solarserver هؤلاء الثلاثة إدارةً للشركة في مارس 2024، ونقلت pv magazine عن Sebastian Berben أنه أحد ثلاثة مؤسسين ومديرين في نوفمبر 2024. ويذكر بيان TCL SunPower Global في 24 مارس 2026 Sven Rouenhoff مديرا
+- [Yuma: صفحة الصحافة](https://yuma.de/pages/presse)
+- [Yuma: صفحة التعريف بالشركة](https://yuma.de/pages/uber-yuma)
+- [Yuma: الإشعار القانوني](https://yuma.de/policies/legal-notice)
+- [Yuma: متجر كولونيا](https://yuma.de/pages/store)
+- [Yuma: سياسة الشحن](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: سياسة الشحن](https://yuma.fr/policies/shipping-policy)
+- [Solarserver، 26 مارس 2024: Yuma تفتح متجراً في كولونيا](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver، 22 أغسطس 2024: RheinEnergie وYuma تتعاونان](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine، 28 نوفمبر 2024: Yuma تطلق علامة فرعية](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global، 24 مارس 2026: Yuma تدمج ألواح TCL Solar](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: العلامات](https://www.anker-in.com/)
+- Yuma GmbH 쾰른: 발코니 태양광 기업 프로필
+- Yuma GmbH 프로필: 2020년 쾰른에서 설립, 경영진, 매장, 독일·오스트리아·프랑스 배송, 쇼핑몰의 브랜드를 Yuma 자체 페이지 기준으로 정리했습니다.
+- Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체입니다. 2026년 12월 23일에 읽은 Yuma 보도자료 페이지에 따르면 3명의 창업자가 2020년에 투자자 자금 없이 회사를 세웠으며, 직원 약 45명과 설치된 발코니 발전소 15만 대 이상을 기재하고 있습니다. Yuma의 쇼핑몰에는 Hoymiles, EcoFlow, Anker SOLIX, Jackery, Sunshare 등 다른 브랜드의 인버터와 저장 장치가 올라와 있습니다. PromptQuorum은 이 제품들을 테스트하지 않았으며, 이 프로필의 수치는 
+- **2026년 12월 23일에 읽은 Yuma 자체 보도자료 페이지에 따르면 Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체이며, 2020년 3명의 창업자가 투자자 자금 없이 설립했습니다. PromptQuorum은 제품을 테스트하지 않았으며 수치는 Yuma 자체 수치입니다.**
+- 2026년 12월 23일에 읽은 Yuma [보도자료 페이지](https://yuma.de/pages/presse)에 따르면 David Breuer, Gerome Körbel, Sebastian Berben이 2020년에 Yuma를 설립했습니다.
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 Yuma GmbH(Lichtstr. 25, 50825 Köln)가 Amtsgericht Köln에 HRB 101575로 등록되어 있고 David Breuer와 Sven Rouenhoff가 대표한다고 기재되어 있습니다.
+- Yuma의 [보도자료 페이지](https://yuma.de/pages/presse)와 [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 투자자 자금 없이 설립되었다고 밝힙니다. PromptQuorum은 출처 목록의 페이지에서 투자 유치 라운드를 찾지 못했고 주주 명부는 보지 못했습니다.
+- Yuma 보도자료 페이지에는 직원 45명과 설치된 발코니 발전소 15만 대 이상이 기재되어 있습니다. 이는 Yuma 자체 수치이며 PromptQuorum의 측정값이 아닙니다.
+- Yuma 쇼핑몰에는 Hoymiles, EcoFlow, Growatt의 인버터와 Anker SOLIX, EcoFlow, Hoymiles, Jackery, Sunshare의 저장 장치가 올라와 있으며, 세트에는 Basic, Balcony, Flat, Roof, Front, Fence 같은 Yuma 이름이 붙어 있습니다.
+- Yuma 배송 페이지에는 독일(독일 섬 제외)과 오스트리아, 그리고 [yuma.fr](https://yuma.fr/)에는 프랑스 본토가 기재되어 있으며, 쾰른 매장은 화요일부터 목요일 9시부터 17시까지 운영하고 2027년 1월 4일까지 휴무로 표시됩니다.
+- 2026년 12월 23일에 읽은 Yuma 보도자료 페이지 기준: 쾰른, 2020년 3명의 창업자가 설립, 투자자 자금 없음.
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 주소 Lichtstr. 25, 50825 Köln과 Amtsgericht Köln 등록번호 HRB 101575가 기재되어 있습니다. [보도자료 페이지](https://yuma.de/pages/presse)에는 창업자 3명과 설립 연도 2020년이 나와 있고, 법적 고지는 David Breuer와 Sven Rouenhoff를 대표로 올리고 있습니다. Yuma는 투자자 자금 없이 설립되었다고 밝히며, Prom
+- Yuma GmbH는 쾰른에 본사를 둔 플러그인 태양광 세트 온라인 판매업체이며, Yuma 자체 보도자료 페이지에 따르면 2020년에 설립되었습니다.
+- PromptQuorum이 읽은 페이지에서 Yuma는 대형 전자 그룹의 자회사가 아니라 독립적인 독일 회사로 나타나며, 패널, 인버터, 선택형 저장 장치, 설치 부품을 묶은 세트를 판매합니다.
+- 설립 연도는 Yuma, 쇼룸은 Solarserver, yuma.fr은 pv magazine, TCL 제휴는 TCL SunPower Global 기준입니다.
+- Yuma [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 회사가 2020년 노이라트 갈탄 발전소 근처의 차고 같은 작업장에서 시작해 성장을 이유로 쾰른으로 옮겼다고 설명합니다. [Solarserver](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)는 2024년 3월 26일 Yuma가 3월 27일 쾰른 에렌펠트에 약 200m² 규모의 쇼룸을 열었다고 
+- Yuma 쇼핑몰은 이 이름으로 완제품 세트를 판매하며, 설치 형태는 설치 면에 따라 다릅니다(yuma.de 기준).
+- 2026년 12월 23일에 읽은 [yuma.de](https://yuma.de/)에 따르면 Yuma는 설치 면에 맞춘 설치 형태로 자체 이름의 플러그인 태양광 완제품 세트를 판매합니다. 난간용 Yuma Balcony, 평지붕과 정원용 Yuma Flat, 경사 지붕용 Yuma Roof, 벽과 외벽용 Yuma Front, 울타리용 Yuma Fence, 거치대 없는 Yuma Basic이 있습니다. Yuma의 Front 컬렉션 페이지에는 「In Deutschland entwickelt」(독일에서 개발)라는 표시가 있습니다. PromptQu
+- Yuma 배송 페이지(2026년 12월 23일에 읽음) 기준 독일, 오스트리아, 프랑스 본토.
+- 2026년 12월 23일에 읽은 Yuma [배송 정책](https://yuma.de/policies/shipping-policy)은 독일 내(독일 섬 제외)와 오스트리아로 배송한다고 밝히며, 오스트리아에는 완제품 세트만 화물 운송업체로 보냅니다. 쾰른 창고에서의 무료 수령도 제공합니다. 프랑스 쇼핑몰 [yuma.fr](https://yuma.fr/policies/shipping-policy)는 해외 영토를 제외한 프랑스 본토로 배송한다고 밝히고 법적 고지에 Yuma GmbH를 기재하고 있습니다. [매장 페이지](https://yum
+- 전력망 연결, 신고, 인증 규정은 국가, 주, 전력 회사마다 다르며 이 프로필은 법률이나 전기 자문이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 문의하세요.
+- Yuma 쇼핑몰은 다른 브랜드의 인버터와 저장 장치(Hoymiles, EcoFlow, Anker SOLIX, Jackery)를 올려 세트로 판매합니다.
+- 발코니 태양광 공급망은 패널 제조사, 인버터와 배터리 제조사, 이를 소비자용 세트로 묶는 판매업체의 세 층으로 설명할 수 있습니다. 쇼핑몰 목록을 보면 Yuma는 판매업체 층에서 판매합니다. Hoymiles, EcoFlow, Anker SOLIX, Jackery, Sunshare 등 다른 브랜드의 인버터와 저장 장치를 올려 두고, 패널 및 설치 부품과 함께 Yuma 세트 이름으로 묶습니다. 반면 Anker SOLIX와 EcoFlow는 자사 브랜드로 저장 제품을 판매하며, 그중 일부는 Yuma 쇼핑몰에도 올라와 있습니다. Prompt
+- yuma.de에 표시된 브랜드(2026년 12월 23일에 읽음)이며, PromptQuorum은 공급 계약을 읽지 않았습니다.
+- [Yuma 쇼핑몰](https://yuma.de/)에는 Hoymiles 인버터(HMS 시리즈, HiFlow 1600 Pro), EcoFlow STREAM 인버터, Growatt NEO 800M-X 인버터, 그리고 Anker SOLIX(Solarbank 3·4 시리즈), EcoFlow(STREAM·Delta 2 시리즈), Hoymiles(HiBattery 1920 AC·4020 시리즈), Jackery(SolarVault 3 시리즈)의 저장 장치가 올라와 있으며 2026년 12월 23일에 읽은 내용입니다. [매장 페이지](https:
+- 2026년 12월 23일에 읽은 Yuma [법적 고지](https://yuma.de/policies/legal-notice)에는 Amtsgericht Köln에 HRB 101575로 등록되고 David Breuer와 Sven Rouenhoff가 대표하는 Yuma GmbH가 기재되어 있습니다. Yuma [보도자료 페이지](https://yuma.de/pages/presse)는 3명의 창업자가 2020년에 투자자 지원 없이 회사를 시작했다고 밝힙니다. PromptQuorum은 주주 명부를 보지 못했으며 지분 보유자를 밝힐 수 없습니다.
+- PromptQuorum은 출처 목록의 페이지에서 모회사에 대한 언급을 찾지 못했습니다. TCL SunPower Global의 2026년 3월 보도자료는 Yuma를 「an independent, self-financed company」(독립적이고 자체 자금으로 운영되는 회사)라고 부르는데, 이는 제휴사의 발언입니다. Yuma 쇼핑몰에 올라온 브랜드 Anker SOLIX는 Anker Innovations 소속이며, SZSE 기업 페이지는 이 회사를 ChiNext에 상장된 것으로 표시합니다.
+- Yuma는 인버터나 배터리를 직접 제조하나요?
+- Yuma 쇼핑몰은 다른 회사 브랜드(Hoymiles, EcoFlow, Growatt, Anker SOLIX, Jackery, Sunshare)의 인버터와 저장 장치를 올려 두고 있으며, PromptQuorum은 Yuma가 인버터나 배터리를 만든다는 기재를 찾지 못했습니다. Yuma의 Front 컬렉션 페이지에는 「In Deutschland entwickelt」(독일에서 개발)라는 표시가 있으며, PromptQuorum은 설치 시스템이나 패널의 제조사를 찾지 못했습니다.
+- [yuma.de](https://yuma.de/)에 따르면 Yuma는 패널, 인버터, 선택형 저장 장치, 설치 시스템을 갖춘 플러그인 태양광 완제품 세트를 Basic, Balcony, Flat, Roof, Front, Fence라는 이름으로 판매하며 저장 장치와 액세서리도 판매합니다. 세트에 들어가는 인버터와 저장 장치는 쇼핑몰에 올라온 다른 브랜드의 제품입니다.
+- Yuma [배송 정책](https://yuma.de/policies/shipping-policy)에는 독일(독일 섬 제외)과 오스트리아가, 쇼핑몰 [yuma.fr](https://yuma.fr/policies/shipping-policy)에는 프랑스 본토가 기재되어 있습니다(모두 2026년 12월 23일에 읽음). PromptQuorum은 다른 국가가 기재된 것을 찾지 못했습니다.
+- Yuma [보도자료 페이지](https://yuma.de/pages/presse)와 [회사 소개 페이지](https://yuma.de/pages/uber-yuma)는 2020년을 제시하며, 쾰른으로 옮기기 전 노이라트 발전소 근처의 차고 같은 작업장이 첫 거점이었다고 설명합니다. 이는 Yuma 자체의 설명입니다.
+- Yuma는 구조적으로 Anker SOLIX나 EcoFlow와 어떻게 다른가요?
+- Anker SOLIX와 EcoFlow는 자사 브랜드로 저장 제품을 판매하며, Yuma 쇼핑몰은 이 제품들을 올려 두고 패널, 거치대와 함께 Yuma 세트 이름으로 판매합니다. 이는 각 쇼핑몰의 구성을 설명한 것이며 순위가 아닙니다.
+- PromptQuorum은 Yuma 페이지에서 미국 쇼핑몰을 찾지 못했습니다. 2026년 12월 23일에 읽은 배송 정책에는 독일, 오스트리아, 프랑스 본토가 기재되어 있습니다. 한국은 기재되어 있지 않습니다.
+- 2026년 12월 23일에 읽은 Yuma [매장 페이지](https://yuma.de/pages/store)에는 쾰른 에렌펠트의 Lichtstraße 25가 기재되어 있으며 화요일부터 목요일 9시부터 17시까지 열고 2027년 1월 4일까지 연말 휴무입니다. 운영 시간은 바뀌므로 방문 전에 페이지를 확인하세요. Solarserver는 2024년 3월 27일 쇼룸 개장을 보도했습니다.
+- 2026년 12월 23일에 읽은 Yuma [보도자료 페이지](https://yuma.de/pages/presse)에는 직원 45명과 설치된 발코니 발전소 15만 대 이상이 기재되어 있고, [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)이 2024년 11월 28일 게재한 Yuma 보도자료에는 판매된 태양광 패널 30만 장 이상이 나옵니다. Stepstone 고용주 프
+- Yuma 보도자료 페이지에는 창업자 3명인 David Breuer, Gerome Körbel, Sebastian Berben이 나와 있습니다. Solarserver는 2024년 3월 이 세 사람을 경영진으로 소개했고, pv magazine은 2024년 11월 Sebastian Berben을 3명의 창업자 겸 대표 중 한 명으로 인용했습니다. 2026년 3월 24일 TCL SunPower Global 보도자료는 Sven Rouenhoff를 대표이사로 소개하며, Yuma 법적 고지는 David Breuer와 Sven Rouenhoff를
+- [Yuma: 보도자료 페이지](https://yuma.de/pages/presse)
+- [Yuma: 회사 소개 페이지](https://yuma.de/pages/uber-yuma)
+- [Yuma: 법적 고지](https://yuma.de/policies/legal-notice)
+- [Yuma: 쾰른 매장](https://yuma.de/pages/store)
+- [Yuma: 배송 정책](https://yuma.de/policies/shipping-policy)
+- [yuma.fr: 배송 정책](https://yuma.fr/policies/shipping-policy)
+- [Solarserver, 2024년 3월 26일: Yuma, 쾰른에 매장 개장](https://www.solarserver.de/2024/03/26/balkonkraftwerke-onlinehaendler-yuma-eroeffnet-ladengeschaeft-in-koeln/)
+- [Solarserver, 2024년 8월 22일: RheinEnergie와 Yuma 협력](https://www.solarserver.de/2024/08/22/balkon-kraftwerke-rheinenergie-und-yuma-kooperieren/)
+- [pv magazine, 2024년 11월 28일: Yuma, 하위 브랜드 출시](https://www.pv-magazine.de/unternehmensmeldungen/yuma-launcht-untermarke-fuer-geschaefts-und-privatkunden/)
+- [TCL SunPower Global, 2026년 3월 24일: Yuma, TCL Solar 패널 통합](https://www.sunpowerglobal.com/uk/press-release/yuma-integrates-tcl-solar-modules-balcony-systems)
+- [SZSE: Anker Innovations Technology (300866)](https://szse.io/companies/300866-anker-innovations-technology-co-ltd)
+- [Anker Innovations: 브랜드](https://www.anker-in.com/)
