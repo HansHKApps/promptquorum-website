@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       whoShouldUse: {
         id: 'who-should-use-alpaca',
         title: 'Alpacaが向いている人',
-        content: 'Alpacaが合うかどうかは、Linuxを使っているか、ネイティブアプリの裏でOllamaやクラウドのモデルを使いたいか、そして会社名もプライバシーポリシーも示されていないほぼ1人で開発されているプロジェクトで構わないかによります。',
+        content: 'Alpacaが合うかどうかは、Linuxを使っているか、ネイティブアプリの裏でOllamaやクラウドのモデルを使いたいか、そして会社名もプライバシーポリシーも示されていない主に1人の開発者が率いているプロジェクトで構わないかによります。',
         subsections: [
           {
             title: 'Alpacaを使うとよい場合',
