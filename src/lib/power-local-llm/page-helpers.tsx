@@ -999,6 +999,7 @@ const HUB_THEMES: Array<{
       'wren-ai-review',
       'bambooai-review',
       'aipoch-open-science-review',
+      'munder-difflin-review',
       'morphic-review',
     ],
   },

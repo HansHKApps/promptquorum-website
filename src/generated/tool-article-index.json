@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 502,
+    "totalCount": 503,
     "capped": true
   },
   "llama.cpp": {
@@ -207,6 +207,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "clore-ai-review",
+        "title": "Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work",
+        "url": "/power-local-llm/clore-ai-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agents-business-workflows-eu-compliance",
         "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
         "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
@@ -244,17 +252,9 @@
         "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "continue-dev-vs-cline-vs-aider-local",
-        "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
-        "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 139,
+    "totalCount": 140,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 239,
+    "totalCount": 240,
     "capped": true
   },
   "Atomic Chat": {
@@ -9116,7 +9116,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 40,
     "capped": true
   },
   "MaxKB": {
@@ -15592,7 +15592,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 339,
+    "totalCount": 340,
     "capped": true
   },
   "Qdrant": {
@@ -18822,6 +18822,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "clore-ai-review",
+        "title": "Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work",
+        "url": "/power-local-llm/clore-ai-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-fine-tuning-framework-2026",
         "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
@@ -18875,14 +18883,6 @@
         "title": "Whisper.cpp Review: Local Speech-to-Text in Pure C/C++",
         "url": "/power-local-llm/whisper-cpp-review",
         "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "clore-ai-review",
-        "title": "Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work",
-        "url": "/power-local-llm/clore-ai-review",
-        "dateModified": "2026-11-22",
         "tier": "mentioned"
       },
       {
@@ -21371,6 +21371,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "Munder Difflin": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "munder-difflin-review",
+        "title": "Munder Difflin Review: Desktop Office for AI Coding Agents",
+        "url": "/power-local-llm/munder-difflin-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Photonix": {
     "articles": [
       {
@@ -21480,9 +21502,17 @@
         "url": "/power-local-llm/nocobase-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Budibase": {
@@ -21494,9 +21524,17 @@
         "url": "/power-local-llm/budibase-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "ToolJet": {
@@ -21508,9 +21546,17 @@
         "url": "/power-local-llm/tooljet-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Kady": {

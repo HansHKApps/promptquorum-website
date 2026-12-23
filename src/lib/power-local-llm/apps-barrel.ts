@@ -548,6 +548,7 @@ import { app as app_snapotter } from './apps/snapotter'
 import { app as app_wren_ai } from './apps/wren-ai'
 import { app as app_bambooai } from './apps/bambooai'
 import { app as app_aipoch_open_science } from './apps/aipoch-open-science'
+import { app as app_munder_difflin } from './apps/munder-difflin'
 import { app as app_photonix } from './apps/photonix'
 import { app as app_subwave } from './apps/subwave'
 import { app as app_penecho } from './apps/penecho'
@@ -1118,6 +1119,7 @@ export const localAiApps: ToolRecord[] = [
   app_wren_ai,
   app_bambooai,
   app_aipoch_open_science,
+  app_munder_difflin,
   app_photonix,
   app_subwave,
   app_penecho,
