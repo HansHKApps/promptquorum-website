@@ -128748,5 +128748,61 @@
       "period": "28d 2026-11-26 to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "e5d608ae-e984-43f3-9e92-27c0bd88b8f4",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.549Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Nativ is a free MIT Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents. Install, limits.",
+        "new": "Per the maker, Nativ is a free Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents."
+      }
+    ],
+    "reason": "Refresh 2026-12-23: meta + new FAQs (safe, Nativ Pro/Nativpro, memory, Nativ Connect) for query gaps",
+    "queries": [
+      "nativpro",
+      "nativ",
+      "nativ ai",
+      "nativ app",
+      "nativ mlx",
+      "what is nativ",
+      "is it safe"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 743,
+      "clicks": 7,
+      "ctr": 0.009421265141318977,
+      "period": "28d 2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bdb7259f-5f40-4acc-8fb8-5c79ae65b68e",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.701Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs",
+        "new": "16 FAQs incl. Nativ Pro (Nativpro), safe to install, memory, Nativ Connect"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: FAQs 'Is there a Nativ Pro (Nativpro)?' and 'Is Nativ safe to install?' for nativpro / is it safe gaps",
+    "queries": [
+      "nativpro",
+      "is it safe",
+      "what is nativ"
+    ],
+    "baseline": {
+      "position": 5.28,
+      "impressions": 46,
+      "clicks": 2,
+      "ctr": 0.043478260869565216,
+      "period": "28d 2026-11-26..2026-12-23 (nativpro)"
+    },
+    "deployedAt": null
   }
 ]
