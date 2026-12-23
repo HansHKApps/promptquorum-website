@@ -551,6 +551,7 @@ import { app as app_weknora } from './apps/weknora'
 import { app as app_pandawiki } from './apps/pandawiki'
 import { app as app_notediscovery } from './apps/notediscovery'
 import { app as app_docspell } from './apps/docspell'
+import { app as app_taxhacker } from './apps/taxhacker'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1092,6 +1093,7 @@ export const localAiApps: ToolRecord[] = [
   app_pandawiki,
   app_notediscovery,
   app_docspell,
+  app_taxhacker,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

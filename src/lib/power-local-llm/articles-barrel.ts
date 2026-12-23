@@ -659,6 +659,7 @@ import { article as a_brave_leo_review } from './articles/brave-leo-review'
 import { article as a_qwenpaw_review } from './articles/qwenpaw-review'
 import { article as a_lobsterai_review } from './articles/lobsterai-review'
 import { article as a_docspell_review } from './articles/docspell-review'
+import { article as a_taxhacker_review } from './articles/taxhacker-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -1357,6 +1358,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'qwenpaw-review': a_qwenpaw_review,
   'lobsterai-review': a_lobsterai_review,
   'docspell-review': a_docspell_review,
+  'taxhacker-review': a_taxhacker_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

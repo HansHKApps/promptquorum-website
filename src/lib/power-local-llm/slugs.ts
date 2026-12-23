@@ -826,4 +826,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'qwenpaw-review': 'qwenpaw-review',
   'lobsterai-review': 'lobsterai-review',
   'docspell-review': 'docspell-review',
+  'taxhacker-review': 'taxhacker-review',
 }

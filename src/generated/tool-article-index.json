@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 478,
+    "totalCount": 479,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 129,
+    "totalCount": 130,
     "capped": true
   },
   "LocalAI": {
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 27,
+    "totalCount": 28,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 229,
+    "totalCount": 230,
     "capped": true
   },
   "Atomic Chat": {
@@ -15552,7 +15552,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 330,
+    "totalCount": 331,
     "capped": true
   },
   "Qdrant": {
@@ -21366,6 +21366,28 @@
         "slug": "docspell-review",
         "title": "Docspell Review: Self-Hosted Document Management with OCR and Local Auto-Tagging",
         "url": "/power-local-llm/docspell-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "TaxHacker": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "taxhacker-review",
+        "title": "TaxHacker Review: Self-Hosted Receipt and Invoice Extraction with a Local-Model Option",
+        "url": "/power-local-llm/taxhacker-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }

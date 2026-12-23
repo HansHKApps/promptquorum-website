@@ -2678,5 +2678,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "docspell-review",
     "url": "/power-local-llm/docspell-review"
+  },
+  "taxhacker": {
+    "cluster": "power-local-llm",
+    "urlSlug": "taxhacker-review",
+    "url": "/power-local-llm/taxhacker-review"
   }
 }
