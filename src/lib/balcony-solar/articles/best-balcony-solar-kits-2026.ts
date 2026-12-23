@@ -120,7 +120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { kit: 'APsystems EZ1-LV-NA 1080W', price: '$869', storage: 'None', control: 'Native local API', availability: 'Ships nationally' },
           { kit: 'APsystems EZ1 (standalone)', price: '$325', storage: 'None', control: 'Native local API', availability: 'Ships nationally' },
-          { kit: 'EcoFlow STREAM Ultra', price: '$1,399 (listed 2026-11-20; $1,499 on 2026-12-23)', storage: '1.92–11.52 kWh', control: 'Cloud app (no verified local API)', availability: 'Out of stock (no restock date read 2026-12-23)' },
+          { kit: 'EcoFlow STREAM Ultra', price: '$1,399 (listed 2026-11-20; $1,499 on 2026-12-23)', storage: '1.92–11.52 kWh', control: 'Cloud app (no documented local API read 2026-12-23)', availability: 'Out of stock (no restock date read 2026-12-23)' },
           { kit: 'BigBlue POWAFREE H1', price: 'Unverified', storage: '2,560 Wh', control: 'Unverified', availability: 'Unverified' },
         ],
         columns: ['kit', 'price', 'storage', 'control', 'availability'],
@@ -526,7 +526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: 'Nota Sobre Hardware e Preços da China',
         content: [
-          '**Praticamente todo o hardware solar de varanda — painéis e microinversores — é fabricado na China. A China eliminou o reembolso do imposto de exportação de componentes fotovoltaicos em 1º de abril de 2026 e os preços dos módulos subiram antes, mas os preços no atacado recuaram desde então: o índice OPIS de módulos TOPCon chineses caiu de cerca de $0.119/W em 7 de abril para $0.108/W em 22 de setembro.** São apenas preços de módulos no atacado — os preços de varejo dos kits não foram verificados mercado a mercado, por isso a PromptQuorum não projeta mais uma alta de preços no varejo para o segundo semestre de 2026.',
+          '**Praticamente todo o hardware solar de varanda — painéis e microinversores — é fabricado na China. A China eliminou o reembolso do imposto de exportação de componentes fotovoltaicos em 1º de abril de 2026 e os preços dos módulos subiram antes, mas os preços no atacado recuaram desde então: o índice OPIS de módulos TOPCon chineses caiu de cerca de $0.119/W em 7 de abril para $0.108/W em 22 de setembro.** São apenas preços de módulos no atacado — os preços de varejo dos kits não foram verificados mercado a mercado, por isso a PromptQuorum não projeta mais uma alta de preços no varejo para o segundo semestre de 2026. Os preços no Brasil podem variar bastante devido a impostos de importação.',
         ],
       },
       faqSection: {
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: '中国製ハードウェアと価格に関する注記',
         content: [
-          '**バルコニーソーラー用ハードウェアのほぼすべて——パネルもマイクロインバーターも——が中国で製造されています。中国は2026年4月1日に太陽光発電部品の輸出VAT還付を撤廃し、その前にモジュール価格が急騰しましたが、その後卸売価格は下落しました。中国製TOPConモジュールのOPISベンチマークは、4月7日の約$0.119/Wから9月22日には$0.108/Wに低下しています。**これはモジュールの卸売価格のみで、キットの小売価格は市場ごとには確認していないため、PromptQuorumは2026年後半の小売価格上昇を予測しないことにしました。',
+          '**バルコニーソーラー用ハードウェアのほぼすべて——パネルもマイクロインバーターも——が中国で製造されています。中国は2026年4月1日に太陽光発電部品の輸出VAT還付を撤廃し、その前にモジュール価格が急騰しましたが、その後卸売価格は下落しました。中国製TOPConモジュールのOPISベンチマークは、4月7日の約$0.119/Wから9月22日には$0.108/Wに低下しています。**これはモジュールの卸売価格のみで、キットの小売価格は市場ごとには確認していないため、PromptQuorumは2026年後半の小売価格上昇を予測しないことにしました。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
         ],
       },
       faqSection: {
@@ -1493,7 +1493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'china-price-note',
         title: '중국산 하드웨어 및 가격 참고사항',
         content: [
-          '**발코니 태양광 하드웨어는 패널과 마이크로인버터를 포함해 거의 전부 중국에서 제조됩니다. 중국은 2026년 4월 1일 태양광 부품 수출 부가세 환급을 폐지했고 그 전에 모듈 가격이 급등했지만, 이후 도매 가격은 내려갔습니다. 중국산 TOPCon 모듈의 OPIS 벤치마크는 4월 7일 약 $0.119/W에서 9월 22일 $0.108/W로 하락했습니다.** 이는 모듈 도매 가격일 뿐이며 키트 소매 가격은 시장별로 확인하지 않았으므로, PromptQuorum은 2026년 하반기 소매 가격 상승 전망을 더 이상 제시하지 않습니다.',
+          '**발코니 태양광 하드웨어는 패널과 마이크로인버터를 포함해 거의 전부 중국에서 제조됩니다. 중국은 2026년 4월 1일 태양광 부품 수출 부가세 환급을 폐지했고 그 전에 모듈 가격이 급등했지만, 이후 도매 가격은 내려갔습니다. 중국산 TOPCon 모듈의 OPIS 벤치마크는 4월 7일 약 $0.119/W에서 9월 22일 $0.108/W로 하락했습니다.** 이는 모듈 도매 가격일 뿐이며 키트 소매 가격은 시장별로 확인하지 않았으므로, PromptQuorum은 2026년 하반기 소매 가격 상승 전망을 더 이상 제시하지 않습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
         ],
       },
       faqSection: {
