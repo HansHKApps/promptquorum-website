@@ -48,6 +48,10 @@
     "src/lib/local-llms/articles/chatbox-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices of Chatbox AI (Lite, Pro, Pro+, annual-billing equivalents) listed in USD on its pricing page and on every localized pricing page (de, ja, es, fr, pt-PT read 2026-12-23); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/elevenlabs-vs-local-tts-piper-xtts.ts": {
+      "reason": "All dollar amounts are ElevenLabs plan prices (Free, Starter, Creator, Pro, Scale, Business) billed by the vendor in USD and shown in USD on its pricing page and on the localized de and ja pricing pages (read 2026-12-23), plus the $0 price of open model weights; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
