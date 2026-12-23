@@ -40,6 +40,10 @@
     "src/lib/power-local-llm/articles/voicestudio-review.ts": {
       "reason": "All dollar amounts are VoiceStudio Pro prices (yearly and Lifetime, launch and list) billed by the vendor in USD only and shown in USD on its Pro page; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/kokoro-vs-elevenlabs.ts": {
+      "reason": "All dollar amounts are ElevenLabs plan prices billed in USD for every customer; its localized pricing pages show USD only (INR only for UPI payments in India), so no local-currency price exists.",
+      "date": "2026-12-23"
     }
   }
 }
