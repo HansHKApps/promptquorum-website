@@ -239,66 +239,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/affiliate-commission-comparison-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/affiliate-commission-comparison-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/affiliate-commission-comparison-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/affiliate-commission-comparison-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/affiliate-commission-comparison-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/affiliate-commission-comparison-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 400
-  },
-  "/images/affiliate-earnings-calculator-de.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/affiliate-earnings-calculator-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/affiliate-earnings-calculator-es.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/affiliate-earnings-calculator-fr.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/affiliate-earnings-calculator-ja.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
-  "/images/affiliate-earnings-calculator-zh.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 350
-  },
   "/images/affine-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -7370,6 +7310,51 @@
     "height": 675
   },
   "/images/best-frontend-for-ollama-overview-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
