@@ -132565,5 +132565,83 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4f68e293-19be-4a28-94b5-b03b24742bc2",
+    "slug": "/prompt-bites/cloud-gpu-cost-per-hour",
+    "date": "2026-12-23T12:28:28.207Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Cloud GPU cost per hour: RTX 4090 from $0.34, A100 80 GB $1.19-3.19, H100 $1.99-4.89. The cheapest cloud GPUs by the hour, with Runpod and Lambda rates.",
+        "new": "Cloud GPU cost per hour: Runpod lists RTX 4090 at $0.89, A100 80GB $2.09-2.19, H100 $2.89-4.39; Lambda H100 $3.79-4.89. Rates read 2026-12-23."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Cloud-GPU-Kosten pro Stunde: RTX 4090 ab 0,34 $, A100 80 GB 1,19-3,19 $, H100 1,99-4,89 $. Günstigste Cloud-GPUs pro Stunde bei Runpod und Lambda.",
+        "new": "Cloud-GPU-Kosten pro Stunde: Runpod nennt RTX 4090 mit 0,89 $, A100 80 GB 2,09-2,19 $, H100 2,89-4,39 $; Lambda H100 3,79-4,89 $. Gelesen 2026-12-23."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Coût horaire d\\'un GPU cloud : RTX 4090 dès 0,34 $, A100 80 GB 1,19-3,19 $, H100 1,99-4,89 $. Les GPU cloud les moins chers, tarifs Runpod et Lambda.",
+        "new": "Coût horaire d\\'un GPU cloud : Runpod indique la RTX 4090 à 0,89 $, l\\'A100 80 GB à 2,09-2,19 $, la H100 à 2,89-4,39 $. Tarifs lus le 2026-12-23."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "クラウドGPUの時間料金:RTX 4090は$0.34から、A100 80 GBは$1.19-3.19、H100は$1.99-4.89。RunpodとLambdaの料金で見る時間あたり最安のクラウドGPU。",
+        "new": "クラウドGPUの時間料金：RunpodはRTX 4090を$0.89、A100 80 GBを$2.09-2.19、H100を$2.89-4.39と掲載。Lambdaも比較。2026-12-23に読み取りました。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "云GPU每小时价格:RTX 4090 起价$0.34,A100 80 GB $1.19-3.19,H100 $1.99-4.89。附Runpod和Lambda报价的最便宜按小时计费云GPU。",
+        "new": "云GPU每小时价格：Runpod标价RTX 4090 $0.89、A100 80 GB $2.09-2.19、H100 $2.89-4.39；Lambda H100 $3.79-4.89。读取于2026-12-23。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Custo de GPU na nuvem por hora: RTX 4090 a partir de $0,34, A100 80 GB $1,19–3,19, H100 $1,99–4,89. As mais baratas, com preços da Runpod e Lambda.",
+        "new": "Custo de GPU na nuvem por hora: Runpod lista RTX 4090 a US$ 0,89, A100 80 GB a US$ 2,09-2,19, H100 a US$ 2,89-4,39. Preços lidos em 2026-12-23."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Costo de GPU en la nube por hora: RTX 4090 desde $0,34, A100 80 GB $1,19–3,19, H100 $1,99–4,89. Las más baratas, con tarifas de Runpod y Lambda.",
+        "new": "Costo de GPU en la nube por hora: Runpod indica RTX 4090 a 0,89 $, A100 80 GB a 2,09-2,19 $, H100 a 2,89-4,39 $. Precios leídos el 2026-12-23."
+      },
+      {
+        "field": "ar.title",
+        "old": "كم تكلّف وحدة ⁨GPU⁩ السحابية في الساعة عام ⁨2026⁩؟",
+        "new": "كم تكلّف وحدة ⁨GPU⁩ السحابية في الساعة عام 2026؟"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "تكلفة ⁨GPU⁩ السحابية في الساعة ⁨2026⁩ | ⁨Prompt Bites⁩",
+        "new": "تكلفة ⁨GPU⁩ السحابية في الساعة 2026 | ⁨Prompt Bites⁩"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "تكلفة ⁨GPU⁩ السحابية في الساعة: ⁨RTX 4090⁩ من ⁨$0.34⁩، و⁨A100 80 GB⁩ من ⁨$1.19⁩ إلى ⁨$3.19⁩، و⁨H100⁩ من ⁨$1.99⁩ إلى ⁨$4.89⁩ لدى ⁨Runpod⁩ و⁨Lambda⁩.",
+        "new": "تكلفة ⁨GPU⁩ السحابية في الساعة: تعرض ⁨Runpod⁩ بطاقة ⁨RTX 4090⁩ بـ⁨$0.89⁩ وبطاقة ⁨H100⁩ بـ⁨$2.89-4.39⁩ وتعرض ⁨Lambda⁩ بطاقة ⁨H100⁩ بـ⁨$3.79-4.89⁩."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "클라우드 GPU 시간당 비용: RTX 4090 $0.34부터, A100 80 GB $1.19–3.19, H100 $1.99–4.89. Runpod·Lambda 요금 기준.",
+        "new": "Runpod는 RTX 4090을 $0.89, A100 80 GB를 $2.09-2.19, H100을 $2.89-4.39로 게시합니다. 2026-12-23에 읽었습니다."
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new provider rates read on pages, meta rewritten from GSC queries, stale Community prices removed",
+    "queries": [
+      "cloud gpu pricing",
+      "h100 price per hour",
+      "cloud gpu cost",
+      "a100 hourly cost",
+      "cheapest cloud gpu"
+    ],
+    "baseline": {
+      "position": 9.96,
+      "impressions": 3324,
+      "clicks": 3,
+      "ctr": 0.0009025270758122744,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
