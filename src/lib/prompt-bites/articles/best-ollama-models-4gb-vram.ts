@@ -15,71 +15,71 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     next_refresh_due: '2027-06-23',
     last_full_refresh: '2026-12-23',
     current_models_mentioned: ['Phi-4 Mini', 'Qwen3 4B', 'Llama 3.2 3B', 'Qwen3.5 2B', 'Qwen2.5-Coder 3B', 'Qwen3 1.7B', 'Gemma 3 1B', 'Gemma 4 E2B', 'Qwen4'],
-    current_hardware_mentioned: ['RTX 3050 Ti Laptop 4 GB', 'RTX 3050 Laptop 4 GB', 'GTX 1650 4 GB', 'GTX 1650 Super 4 GB', 'RX 6500 XT 4 GB'],
+    current_hardware_mentioned: ['RTX 3050 Ti Laptop 4 GB', 'RTX 3050 Laptop 4 GB', 'GTX 1650 4 GB', 'GTX 1650 Super 4 GB', 'RX 6500 XT'],
     educationalLevel: 'Intermediate',
     audience: 'Developers with 4 GB VRAM GPUs running local LLMs',
     parentArticle: '/local-llms/fastest-local-llms-low-end-pcs',
     siblingBites: ['best-local-llm-6gb-vram', 'best-ollama-models-rtx-3060-12gb'],
     is_living_page: false,
     leadAnswerBlock:
-      'On a 4 GB GPU, models up to about 4 billion parameters can fit at 4-bit. In the Ollama library (read on 23 December 2026), Phi-4 Mini and Qwen3 4B download at 2.5 GB each and Gemma 3 1B at 0.8 GB; Llama 3.1 8B (4.9 GB) does not fit.',
+      'On a 4 GB GPU, models up to about 4 billion parameters can fit at 4-bit. In the Ollama library (read 23 December 2026), Phi-4 Mini and Qwen3 4B are 2.5 GB each, Gemma 3 1B 0.8 GB; Llama 3.1 8B (4.9 GB) does not fit.',
     quickAnswerTop: {
       en: {
         question: 'Best Ollama models for 4 GB VRAM?',
-        answer: '4 GB VRAM fits models up to about 4 billion parameters at 4-bit quantization: Phi-4 Mini and Qwen3 4B (~2.5 GB each), Llama 3.2 3B (~2.0 GB), Qwen3.5 2B (~1.9 GB) and Gemma 3 1B (~0.8 GB). Llama 3.1 8B (~4.9 GB) does not fit.',
+        answer: '4 GB VRAM can fit models up to about 4 billion parameters at 4-bit, with the 3-4B files at the tight end: Phi-4 Mini and Qwen3 4B (~2.5 GB each), Llama 3.2 3B (~2.0 GB), Qwen3.5 2B (~1.9 GB) and Gemma 3 1B (~0.8 GB). Llama 3.1 8B (~4.9 GB) does not fit.',
         bullets: [
           'Phi-4 Mini and Qwen3 4B: largest models with headroom (2.5 GB each)',
-          'Qwen3.5 2B: newest family, text and image input (1.9 GB at q4_K_M)',
+          'Qwen3.5 2B: newest Qwen family under 4 GB, text and image input (1.9 GB at q4_K_M)',
           'Gemma 3 1B: smallest option (0.8 GB)',
         ],
         updatedDate: '2026-12',
       },
       de: {
         question: 'Beste Ollama-Modelle für 4 GB VRAM?',
-        answer: 'In 4 GB VRAM passen Modelle bis etwa 4 Milliarden Parameter bei 4-Bit-Quantisierung: Phi-4 Mini und Qwen3 4B (je ~2,5 GB), Llama 3.2 3B (~2,0 GB), Qwen3.5 2B (~1,9 GB) und Gemma 3 1B (~0,8 GB). Llama 3.1 8B (~4,9 GB) passt nicht.',
+        answer: 'In 4 GB VRAM können Modelle bis etwa 4 Milliarden Parameter bei 4-Bit-Quantisierung passen, wobei die 3-4B-Dateien knapp sind: Phi-4 Mini und Qwen3 4B (je ~2,5 GB), Llama 3.2 3B (~2,0 GB), Qwen3.5 2B (~1,9 GB) und Gemma 3 1B (~0,8 GB). Llama 3.1 8B (~4,9 GB) passt nicht.',
         bullets: [
           'Phi-4 Mini und Qwen3 4B: größte Modelle mit Reserve (je 2,5 GB)',
-          'Qwen3.5 2B: neueste Familie, Text- und Bildeingabe (1,9 GB bei q4_K_M)',
+          'Qwen3.5 2B: neueste Qwen-Familie unter 4 GB, Text- und Bildeingabe (1,9 GB bei q4_K_M)',
           'Gemma 3 1B: kleinste Option (0,8 GB)',
         ],
         updatedDate: '2026-12',
       },
       fr: {
         question: 'Meilleurs modèles Ollama pour 4 Go de VRAM ?',
-        answer: '4 Go de VRAM accueillent des modèles jusqu\'à environ 4 milliards de paramètres en quantification 4 bits : Phi-4 Mini et Qwen3 4B (~2,5 Go chacun), Llama 3.2 3B (~2,0 Go), Qwen3.5 2B (~1,9 Go) et Gemma 3 1B (~0,8 Go). Llama 3.1 8B (~4,9 Go) ne rentre pas.',
+        answer: '4 Go de VRAM peuvent accueillir des modèles jusqu\'à environ 4 milliards de paramètres en quantification 4 bits, les fichiers de 3 à 4B étant à la limite : Phi-4 Mini et Qwen3 4B (~2,5 Go chacun), Llama 3.2 3B (~2,0 Go), Qwen3.5 2B (~1,9 Go) et Gemma 3 1B (~0,8 Go). Llama 3.1 8B (~4,9 Go) ne rentre pas.',
         bullets: [
           'Phi-4 Mini et Qwen3 4B : les plus grands modèles avec de la marge (2,5 Go chacun)',
-          'Qwen3.5 2B : famille la plus récente, texte et image (1,9 Go en q4_K_M)',
+          'Qwen3.5 2B : famille Qwen la plus récente sous 4 Go, texte et image (1,9 Go en q4_K_M)',
           'Gemma 3 1B : l\'option la plus petite (0,8 Go)',
         ],
         updatedDate: '2026-12',
       },
       ja: {
         question: '4 GB VRAM向け最良Ollamaモデルは？',
-        answer: '4 GB VRAMには、4ビット量子化で約40億パラメータまでのモデルが収まります。Phi-4 MiniとQwen3 4B（各約2.5 GB）、Llama 3.2 3B（約2.0 GB）、Qwen3.5 2B（約1.9 GB）、Gemma 3 1B（約0.8 GB）です。Llama 3.1 8B（約4.9 GB）は収まりません。',
+        answer: '4 GB VRAMには、4ビット量子化で約40億パラメータまでのモデルが収まる可能性があり、3～4Bのファイルはぎりぎりです。Phi-4 MiniとQwen3 4B（各約2.5 GB）、Llama 3.2 3B（約2.0 GB）、Qwen3.5 2B（約1.9 GB）、Gemma 3 1B（約0.8 GB）です。Llama 3.1 8B（約4.9 GB）は収まりません。',
         bullets: [
           'Phi-4 MiniとQwen3 4B: 余裕を残せる最大クラス（各2.5 GB）',
-          'Qwen3.5 2B: 最新ファミリー、テキストと画像入力（q4_K_Mで1.9 GB）',
+          'Qwen3.5 2B: 4 GB未満で使える最新のQwenファミリー、テキストと画像入力（q4_K_Mで1.9 GB）',
           'Gemma 3 1B: 最小の選択肢（0.8 GB）',
         ],
         updatedDate: '2026-12',
       },
       zh: {
         question: '4 GB显存最佳Ollama模型？',
-        answer: '4 GB显存可容纳4位量化下约40亿参数以内的模型：Phi-4 Mini和Qwen3 4B（各约2.5 GB）、Llama 3.2 3B（约2.0 GB）、Qwen3.5 2B（约1.9 GB）和Gemma 3 1B（约0.8 GB）。Llama 3.1 8B（约4.9 GB）放不下。',
+        answer: '4 GB显存有可能放下4位量化下约40亿参数以内的模型，3-4B文件已处于边缘：Phi-4 Mini和Qwen3 4B（各约2.5 GB）、Llama 3.2 3B（约2.0 GB）、Qwen3.5 2B（约1.9 GB）和Gemma 3 1B（约0.8 GB）。Llama 3.1 8B（约4.9 GB）放不下。',
         bullets: [
           'Phi-4 Mini和Qwen3 4B：仍留有余量的最大模型（各2.5 GB）',
-          'Qwen3.5 2B：最新系列，支持文本和图像输入（q4_K_M为1.9 GB）',
+          'Qwen3.5 2B：4 GB以内可用的最新Qwen系列，支持文本和图像输入（q4_K_M为1.9 GB）',
           'Gemma 3 1B：最小的选择（0.8 GB）',
         ],
         updatedDate: '2026-12',
       },
       es: {
         question: '¿Mejores modelos Ollama para 4 GB de VRAM?',
-        answer: 'Con 4 GB de VRAM caben modelos de hasta unos 4000 millones de parámetros con cuantización de 4 bits: Phi-4 Mini y Qwen3 4B (~2,5 GB cada uno), Llama 3.2 3B (~2,0 GB), Qwen3.5 2B (~1,9 GB) y Gemma 3 1B (~0,8 GB). Llama 3.1 8B (~4,9 GB) no cabe.',
+        answer: 'Con 4 GB de VRAM pueden caber modelos de hasta unos 4000 millones de parámetros con cuantización de 4 bits, con los archivos de 3-4B muy justos: Phi-4 Mini y Qwen3 4B (~2,5 GB cada uno), Llama 3.2 3B (~2,0 GB), Qwen3.5 2B (~1,9 GB) y Gemma 3 1B (~0,8 GB). Llama 3.1 8B (~4,9 GB) no cabe.',
         bullets: [
           'Phi-4 Mini y Qwen3 4B: los mayores con margen (2,5 GB cada uno)',
-          'Qwen3.5 2B: familia más reciente, entrada de texto e imagen (1,9 GB en q4_K_M)',
+          'Qwen3.5 2B: familia Qwen más reciente por debajo de 4 GB, entrada de texto e imagen (1,9 GB en q4_K_M)',
           'Gemma 3 1B: la opción más pequeña (0,8 GB)',
         ],
         updatedDate: '2026-12',
@@ -100,8 +100,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'What Fits in 4 GB VRAM',
         content: [
-          '<strong>On a 4 GB GPU, models up to about 4 billion parameters fit at 4-bit quantization, and the Ollama download size is the number to check.</strong> A model needs its file size plus room for the context cache (the KV cache), which grows as the conversation gets longer. As a rule of thumb, keep the file at or below about 3 GB so the whole model stays on the GPU.',
-          'Phi-4 Mini and Qwen3 4B are the largest models in the table that leave that headroom, at 2.5 GB each. Qwen3.5 2B is the newest family and accepts images as well as text. Gemma 3 1B and Qwen3 1.7B suit a small file with a long context. File sizes come from the <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama model library</a> (read on 23 December 2026); speed depends on your GPU, so no tokens-per-second figures are quoted here. Newer generations do not replace them at this size: Qwen3.6 and Qwen3.8 both start at 27B (17-19 GB), Qwen4 (qwen4:35b-a3b) is a 37 GB download, and no Gemma 4 download is smaller than 4.3 GB.',
+          '<strong>On a 4 GB GPU, models up to about 4 billion parameters can fit at 4-bit quantization, with the 3-4B files at the tight end, and the Ollama download size is the number to check.</strong> A model needs its file size plus room for the context cache (the KV cache), which grows as the conversation gets longer. As a rule of thumb, keep the file at or below about 3 GB so the whole model stays on the GPU.',
+          'Phi-4 Mini and Qwen3 4B are the largest models in the table that leave that headroom, at 2.5 GB each. Qwen3.5 2B is the newest Qwen family with a download under 4 GB and accepts images as well as text. Gemma 3 1B and Qwen3 1.7B suit a small file; their context is 32K and 40K. File sizes come from the <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama model library</a> (read on 23 December 2026); speed depends on your GPU, so no tokens-per-second figures are quoted here. Newer generations do not replace them at this size: Qwen3.6 and Qwen3.8 both start at 27B (17-19 GB), Qwen4 (qwen4:35b-a3b) is a 37 GB download, and no Gemma 4 download is smaller than 4.3 GB.',
         ],
         columns: ['Model', 'Ollama tag', 'File size', 'Notes'],
         rows: [
@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Model': 'Gemma 3 1B', 'Ollama tag': 'gemma3:1b', 'File size': '0.8 GB', 'Notes': 'Smallest option in this table' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'On 4 GB of VRAM, Phi-4 Mini (2.5 GB), Qwen3 4B (2.5 GB), Llama 3.2 3B (2.0 GB), Qwen3.5 2B (1.9 GB) and Gemma 3 1B (0.8 GB) fit at 4-bit; Llama 3.1 8B (4.9 GB) does not.' },
+          { type: 'one-sentence', text: 'On 4 GB of VRAM, Phi-4 Mini (2.5 GB), Qwen3 4B (2.5 GB), Llama 3.2 3B (2.0 GB), Qwen3.5 2B (1.9 GB) and Gemma 3 1B (0.8 GB) can fit at 4-bit; Llama 3.1 8B (4.9 GB) does not.' },
           { type: 'plain-terms', text: 'If your GPU has 4 GB, pick a model whose download is about 3 GB or less and start with phi4-mini or qwen3:4b. 8B models need a 6 GB card or more.' },
         ],
       },
@@ -154,7 +154,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSOR "100% GPU" means the model is fully in VRAM',
           'num_ctx — raise the context window only as far as VRAM allows',
-          'OLLAMA_FLASH_ATTENTION=1 — turns on Flash Attention, which the Ollama FAQ says can significantly reduce memory use as the context grows',
+          'OLLAMA_FLASH_ATTENTION=1 — forces Flash Attention on; per the Ollama FAQ it is already used automatically when the backend and device support it, and it can significantly reduce memory use as the context grows',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — per the Ollama FAQ, about half the cache memory of the default f16 with a very small loss in precision; needs Flash Attention',
         ],
       },
@@ -176,7 +176,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What GPU has 4 GB VRAM (RTX 3050 Laptop, GTX 1650)?',
-            a: 'NVIDIA lists the RTX 3050 Ti Laptop GPU with 4 GB, the RTX 3050 Laptop GPU with 4 GB or 6 GB, and the GTX 1650 and GTX 1650 Super with 4 GB (NVIDIA product pages, read on 23 December 2026); the AMD RX 6500 XT is also sold with 4 GB. Ollama requires NVIDIA compute capability 5.0 or higher and documents Vulkan as a route to additional GPUs on Windows and Linux. The RX 6500 XT is not on the ROCm list, so check the <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama GPU documentation</a> (read on 23 December 2026) before buying.',
+            a: 'NVIDIA lists the RTX 3050 Ti Laptop GPU with 4 GB, the RTX 3050 Laptop GPU with 4 GB or 6 GB, and the GTX 1650 and GTX 1650 Super with 4 GB (the NVIDIA <a href="https://www.nvidia.com/en-us/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">RTX 30 Series laptop page</a> and <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">16 Series comparison page</a>, read on 23 December 2026). Ollama requires NVIDIA compute capability 5.0 or higher and documents Vulkan as a route to additional GPUs on Windows and Linux. The AMD RX 6500 XT is not on the ROCm list, so check the <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama GPU documentation</a> (read on 23 December 2026) before buying.',
           },
           {
             q: 'Can CPU-only mode bypass the 4 GB VRAM limit?',
@@ -192,11 +192,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Do Gemma 4 and Qwen3.5 fit in 4 GB?',
-            a: 'Qwen3.5 0.8B and 2B fit comfortably, and the 4B (q4_K_M, 3.3 GB) is marginal. Gemma 4 E2B does not fit: its q4_K_M file is 4.6 GB.',
+            a: 'Qwen3.5 0.8B (about 1.2-1.3 GB) and 2B as q4_K_M (1.9 GB) fit with room to spare; the default 2B tag is 2.7-3.1 GB, and the 4B (q4_K_M, 3.3 GB) is marginal. Gemma 4 E2B does not fit: its q4_K_M file is 4.6 GB.',
           },
           {
             q: 'How big is the Ollama download?',
-            a: 'It depends on the platform. The latest Ollama release on GitHub, v0.40.25 (published 19 December 2026), lists a 239 MB macOS Ollama.dmg, a 1.8 GB Linux amd64 archive and a 2.1 GB Windows OllamaSetup.exe (GitHub release page, read on 23 December 2026). The Ollama Windows documentation (read on 23 December 2026) asks for at least 4 GB of free space for the binary install, and every model is a separate download, from 0.3 GB (Gemma 3 270M) to 243 GB (Llama 3.1 405B). For 4 GB of VRAM, pick a model of about 3 GB or less.',
+            a: 'It depends on the platform. The latest Ollama release on GitHub, v0.40.25 (published 19 December 2026), lists a 239 MB macOS Ollama.dmg, a 1.8 GB Linux amd64 archive and a 2.1 GB Windows OllamaSetup.exe (<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">GitHub release page</a>, decimal units, read on 23 December 2026). The <a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">Ollama Windows documentation</a> (read on 23 December 2026) asks for at least 4 GB of free space for the binary install, and every model is a separate download, from 0.3 GB (Gemma 3 270M) to 243 GB (Llama 3.1 405B). For 4 GB of VRAM, pick a model of about 3 GB or less.',
           },
           {
             q: 'Which Ollama coding model fits 4 GB VRAM?',
@@ -247,8 +247,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Was in 4 GB VRAM passt',
         content: [
-          '<strong>Auf einer 4-GB-GPU passen Modelle bis etwa 4 Milliarden Parameter bei 4-Bit-Quantisierung; maßgeblich ist die Ollama-Downloadgröße.</strong> Ein Modell braucht seine Dateigröße plus Platz für den Kontext-Cache (KV-Cache), der mit dem Gesprächsverlauf wächst. Als Faustregel sollte die Datei höchstens etwa 3 GB groß sein, damit das ganze Modell auf der GPU bleibt.',
-          'Phi-4 Mini und Qwen3 4B sind mit je 2,5 GB die größten Modelle der Tabelle, die diese Reserve lassen. Qwen3.5 2B ist die neueste Familie und verarbeitet neben Text auch Bilder. Gemma 3 1B und Qwen3 1.7B eignen sich für kleine Dateien mit langem Kontext. Die Dateigrößen stammen aus der <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama-Modellbibliothek</a> (gelesen am 23. Dezember 2026); die Geschwindigkeit hängt von Ihrer GPU ab, daher werden keine Tokens-pro-Sekunde-Werte genannt. Neuere Generationen ersetzen sie in dieser Größe nicht: Qwen3.6 und Qwen3.8 beginnen beide bei 27B (17-19 GB), Qwen4 (qwen4:35b-a3b) ist ein Download von 37 GB, und kein Gemma-4-Download ist kleiner als 4,3 GB.',
+          '<strong>Auf einer 4-GB-GPU können Modelle bis etwa 4 Milliarden Parameter bei 4-Bit-Quantisierung passen, wobei die 3-4B-Dateien knapp sind; maßgeblich ist die Ollama-Downloadgröße.</strong> Ein Modell braucht seine Dateigröße plus Platz für den Kontext-Cache (KV-Cache), der mit dem Gesprächsverlauf wächst. Als Faustregel sollte die Datei höchstens etwa 3 GB groß sein, damit das ganze Modell auf der GPU bleibt.',
+          'Phi-4 Mini und Qwen3 4B sind mit je 2,5 GB die größten Modelle der Tabelle, die diese Reserve lassen. Qwen3.5 2B ist die neueste Qwen-Familie unter 4 GB und verarbeitet neben Text auch Bilder. Gemma 3 1B und Qwen3 1.7B eignen sich für kleine Dateien; ihr Kontext beträgt 32K und 40K. Die Dateigrößen stammen aus der <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama-Modellbibliothek</a> (gelesen am 23. Dezember 2026); die Geschwindigkeit hängt von Ihrer GPU ab, daher werden keine Tokens-pro-Sekunde-Werte genannt. Neuere Generationen ersetzen sie in dieser Größe nicht: Qwen3.6 und Qwen3.8 beginnen beide bei 27B (17-19 GB), Qwen4 (qwen4:35b-a3b) ist ein Download von 37 GB, und kein Gemma-4-Download ist kleiner als 4,3 GB.',
         ],
         columns: ['Modell', 'Ollama-Tag', 'Dateigröße', 'Hinweise'],
         rows: [
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modell': 'Gemma 3 1B', 'Ollama-Tag': 'gemma3:1b', 'Dateigröße': '0,8 GB', 'Hinweise': 'Kleinste Option in dieser Tabelle' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Mit 4 GB VRAM passen Phi-4 Mini (2,5 GB), Qwen3 4B (2,5 GB), Llama 3.2 3B (2,0 GB), Qwen3.5 2B (1,9 GB) und Gemma 3 1B (0,8 GB) in 4-Bit; Llama 3.1 8B (4,9 GB) passt nicht.' },
+          { type: 'one-sentence', text: 'Mit 4 GB VRAM können Phi-4 Mini (2,5 GB), Qwen3 4B (2,5 GB), Llama 3.2 3B (2,0 GB), Qwen3.5 2B (1,9 GB) und Gemma 3 1B (0,8 GB) in 4-Bit passen; Llama 3.1 8B (4,9 GB) passt nicht.' },
           { type: 'plain-terms', text: 'Hat Ihre GPU 4 GB, wählen Sie ein Modell mit etwa 3 GB Download oder weniger und beginnen Sie mit phi4-mini oder qwen3:4b. 8B-Modelle brauchen eine Karte mit 6 GB oder mehr.' },
         ],
       },
@@ -301,7 +301,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSOR „100% GPU“ bedeutet: Das Modell liegt vollständig im VRAM',
           'num_ctx — das Kontextfenster nur so weit erhöhen, wie der VRAM es zulässt',
-          'OLLAMA_FLASH_ATTENTION=1 — schaltet Flash Attention ein, das laut Ollama-FAQ den Speicherbedarf bei wachsendem Kontext deutlich senken kann',
+          'OLLAMA_FLASH_ATTENTION=1 — erzwingt Flash Attention; laut Ollama-FAQ wird es bei Unterstützung ohnehin automatisch genutzt und kann den Speicherbedarf bei wachsendem Kontext deutlich senken',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — laut Ollama-FAQ etwa die Hälfte des Cache-Speichers von f16 (Standard) bei sehr geringem Genauigkeitsverlust; setzt Flash Attention voraus',
         ],
       },
@@ -323,7 +323,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welche GPU hat 4 GB VRAM (RTX 3050 Laptop, GTX 1650)?',
-            a: 'NVIDIA nennt für die RTX 3050 Ti Laptop GPU 4 GB, für die RTX 3050 Laptop GPU 4 oder 6 GB und für GTX 1650 und GTX 1650 Super 4 GB (NVIDIA-Produktseiten, gelesen am 23. Dezember 2026); die AMD RX 6500 XT gibt es ebenfalls mit 4 GB. Ollama verlangt bei NVIDIA Compute Capability 5.0 oder höher und beschreibt Vulkan als Weg zu weiteren GPUs unter Windows und Linux. Die RX 6500 XT steht nicht auf der ROCm-Liste; prüfen Sie vor dem Kauf die <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama-GPU-Dokumentation</a> (gelesen am 23. Dezember 2026).',
+            a: 'NVIDIA nennt für die RTX 3050 Ti Laptop GPU 4 GB, für die RTX 3050 Laptop GPU 4 oder 6 GB und für GTX 1650 und GTX 1650 Super 4 GB (NVIDIA-Seiten zu den <a href="https://www.nvidia.com/de-de/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">RTX-30-Laptop-GPUs</a> und zum <a href="https://www.nvidia.com/de-de/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">16er-Vergleich</a>, gelesen am 23. Dezember 2026). Ollama verlangt bei NVIDIA Compute Capability 5.0 oder höher und beschreibt Vulkan als Weg zu weiteren GPUs unter Windows und Linux. Die AMD RX 6500 XT steht nicht auf der ROCm-Liste; prüfen Sie vor dem Kauf die <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama-GPU-Dokumentation</a> (gelesen am 23. Dezember 2026).',
           },
           {
             q: 'Kann der CPU-Modus das 4-GB-VRAM-Limit umgehen?',
@@ -339,11 +339,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Passen Gemma 4 und Qwen3.5 in 4 GB?',
-            a: 'Qwen3.5 0.8B und 2B passen bequem, die 4B-Version (q4_K_M, 3,3 GB) ist grenzwertig. Gemma 4 E2B passt nicht: Die q4_K_M-Datei hat 4,6 GB.',
+            a: 'Qwen3.5 0.8B (etwa 1,2-1,3 GB) und 2B als q4_K_M (1,9 GB) passen mit Reserve; der Standard-Tag 2B hat 2,7-3,1 GB, die 4B-Version (q4_K_M, 3,3 GB) ist grenzwertig. Gemma 4 E2B passt nicht: Die q4_K_M-Datei hat 4,6 GB.',
           },
           {
             q: 'Wie groß ist der Ollama-Download?',
-            a: 'Das hängt von der Plattform ab. Die neueste Ollama-Version auf GitHub, v0.40.25 (veröffentlicht am 19. Dezember 2026), führt für macOS eine Ollama.dmg mit 239 MB, für Linux (amd64) ein Archiv mit 1,8 GB und für Windows eine OllamaSetup.exe mit 2,1 GB auf (GitHub-Release-Seite, gelesen am 23. Dezember 2026). Die Ollama-Dokumentation für Windows (gelesen am 23. Dezember 2026) verlangt mindestens 4 GB freien Speicher für die Installation der Programmdateien, und jedes Modell ist ein eigener Download: von 0,3 GB (Gemma 3 270M) bis 243 GB (Llama 3.1 405B). Für 4 GB VRAM eignen sich Modelle mit etwa 3 GB oder weniger.',
+            a: 'Das hängt von der Plattform ab. Die neueste Ollama-Version auf GitHub, v0.40.25 (veröffentlicht am 19. Dezember 2026), führt für macOS eine Ollama.dmg mit 239 MB, für Linux (amd64) ein Archiv mit 1,8 GB und für Windows eine OllamaSetup.exe mit 2,1 GB auf (<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">GitHub-Release-Seite</a>, Dezimaleinheiten, gelesen am 23. Dezember 2026). Die <a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">Ollama-Dokumentation für Windows</a> (gelesen am 23. Dezember 2026) verlangt mindestens 4 GB freien Speicher für die Installation der Programmdateien, und jedes Modell ist ein eigener Download: von 0,3 GB (Gemma 3 270M) bis 243 GB (Llama 3.1 405B). Für 4 GB VRAM eignen sich Modelle mit etwa 3 GB oder weniger.',
           },
           {
             q: 'Welches Ollama-Coding-Modell passt in 4 GB VRAM?',
@@ -394,8 +394,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Ce qui tient dans 4 Go de VRAM',
         content: [
-          '<strong>Sur un GPU de 4 Go, les modèles jusqu\'à environ 4 milliards de paramètres tiennent en quantification 4 bits, et la taille du téléchargement Ollama est le chiffre à vérifier.</strong> Un modèle exige sa taille de fichier plus de la place pour le cache de contexte (cache KV), qui grandit avec la conversation. En règle générale, gardez le fichier à environ 3 Go au plus pour que tout le modèle reste sur le GPU.',
-          'Phi-4 Mini et Qwen3 4B sont les plus grands modèles du tableau à laisser cette marge, avec 2,5 Go chacun. Qwen3.5 2B est la famille la plus récente et accepte les images en plus du texte. Gemma 3 1B et Qwen3 1.7B conviennent pour un petit fichier et un long contexte. Les tailles proviennent de la <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">bibliothèque de modèles Ollama</a> (lue le 23 décembre 2026) ; la vitesse dépend de votre GPU, aucun chiffre de tokens par seconde n\'est donc cité. Les générations plus récentes ne les remplacent pas à cette taille : Qwen3.6 et Qwen3.8 commencent tous deux à 27B (17-19 Go), Qwen4 (qwen4:35b-a3b) pèse 37 Go et aucun téléchargement Gemma 4 ne fait moins de 4,3 Go.',
+          '<strong>Sur un GPU de 4 Go, des modèles jusqu\'à environ 4 milliards de paramètres peuvent tenir en quantification 4 bits, les fichiers de 3 à 4B étant à la limite, et la taille du téléchargement Ollama est le chiffre à vérifier.</strong> Un modèle exige sa taille de fichier plus de la place pour le cache de contexte (cache KV), qui grandit avec la conversation. En règle générale, gardez le fichier à environ 3 Go au plus pour que tout le modèle reste sur le GPU.',
+          'Phi-4 Mini et Qwen3 4B sont les plus grands modèles du tableau à laisser cette marge, avec 2,5 Go chacun. Qwen3.5 2B est la famille Qwen la plus récente sous 4 Go et accepte les images en plus du texte. Gemma 3 1B et Qwen3 1.7B conviennent pour un petit fichier ; leur contexte est de 32K et 40K. Les tailles proviennent de la <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">bibliothèque de modèles Ollama</a> (lue le 23 décembre 2026) ; la vitesse dépend de votre GPU, aucun chiffre de tokens par seconde n\'est donc cité. Les générations plus récentes ne les remplacent pas à cette taille : Qwen3.6 et Qwen3.8 commencent tous deux à 27B (17-19 Go), Qwen4 (qwen4:35b-a3b) pèse 37 Go et aucun téléchargement Gemma 4 ne fait moins de 4,3 Go.',
         ],
         columns: ['Modèle', 'Tag Ollama', 'Taille', 'Remarques'],
         rows: [
@@ -408,7 +408,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modèle': 'Gemma 3 1B', 'Tag Ollama': 'gemma3:1b', 'Taille': '0,8 Go', 'Remarques': 'Option la plus petite du tableau' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Avec 4 Go de VRAM, Phi-4 Mini (2,5 Go), Qwen3 4B (2,5 Go), Llama 3.2 3B (2,0 Go), Qwen3.5 2B (1,9 Go) et Gemma 3 1B (0,8 Go) tiennent en 4 bits ; Llama 3.1 8B (4,9 Go) non.' },
+          { type: 'one-sentence', text: 'Avec 4 Go de VRAM, Phi-4 Mini (2,5 Go), Qwen3 4B (2,5 Go), Llama 3.2 3B (2,0 Go), Qwen3.5 2B (1,9 Go) et Gemma 3 1B (0,8 Go) peuvent tenir en 4 bits ; Llama 3.1 8B (4,9 Go) non.' },
           { type: 'plain-terms', text: 'Si votre GPU a 4 Go, choisissez un modèle dont le téléchargement fait environ 3 Go ou moins et commencez par phi4-mini ou qwen3:4b. Les modèles 8B demandent une carte de 6 Go ou plus.' },
         ],
       },
@@ -448,7 +448,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSOR « 100% GPU » : le modèle est entièrement en VRAM',
           'num_ctx — n\'augmentez la fenêtre de contexte que dans la limite de la VRAM',
-          'OLLAMA_FLASH_ATTENTION=1 — active Flash Attention, qui peut, selon la FAQ d\'Ollama, réduire nettement la mémoire utilisée quand le contexte grandit',
+          'OLLAMA_FLASH_ATTENTION=1 — force l\'activation de Flash Attention ; selon la FAQ d\'Ollama, il est déjà utilisé automatiquement quand le backend et l\'appareil le prennent en charge, et il peut réduire nettement la mémoire utilisée quand le contexte grandit',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — selon la FAQ d\'Ollama, environ la moitié de la mémoire de cache de f16 (défaut) pour une très faible perte de précision ; nécessite Flash Attention',
         ],
       },
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quels GPU ont 4 Go de VRAM (RTX 3050 portable, GTX 1650) ?',
-            a: 'NVIDIA indique 4 Go pour la RTX 3050 Ti Laptop GPU, 4 ou 6 Go pour la RTX 3050 Laptop GPU et 4 Go pour les GTX 1650 et GTX 1650 Super (pages produit NVIDIA, lues le 23 décembre 2026) ; l\'AMD RX 6500 XT existe aussi en 4 Go. Ollama exige une compute capability NVIDIA de 5.0 ou plus et décrit Vulkan comme voie vers d\'autres GPU sous Windows et Linux. La RX 6500 XT ne figure pas sur la liste ROCm ; consultez la <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">documentation GPU d\'Ollama</a> (lue le 23 décembre 2026) avant d\'acheter.',
+            a: 'NVIDIA indique 4 Go pour la RTX 3050 Ti Laptop GPU, 4 ou 6 Go pour la RTX 3050 Laptop GPU et 4 Go pour les GTX 1650 et GTX 1650 Super (pages NVIDIA des <a href="https://www.nvidia.com/fr-fr/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">GPU portables RTX série 30</a> et <a href="https://www.nvidia.com/fr-fr/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">comparatif série 16</a>, lues le 23 décembre 2026). Ollama exige une compute capability NVIDIA de 5.0 ou plus et décrit Vulkan comme voie vers d\'autres GPU sous Windows et Linux. La RX 6500 XT d\'AMD ne figure pas sur la liste ROCm ; consultez la <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">documentation GPU d\'Ollama</a> (lue le 23 décembre 2026) avant d\'acheter.',
           },
           {
             q: 'Le mode CPU seul contourne-t-il la limite de 4 Go de VRAM ?',
@@ -486,11 +486,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Gemma 4 et Qwen3.5 tiennent-ils dans 4 Go ?',
-            a: 'Qwen3.5 0.8B et 2B tiennent confortablement, la version 4B (q4_K_M, 3,3 Go) est limite. Gemma 4 E2B ne tient pas : son fichier q4_K_M fait 4,6 Go.',
+            a: 'Qwen3.5 0.8B (environ 1,2-1,3 Go) et 2B en q4_K_M (1,9 Go) tiennent avec de la marge ; le tag 2B par défaut pèse 2,7-3,1 Go et la version 4B (q4_K_M, 3,3 Go) est limite. Gemma 4 E2B ne tient pas : son fichier q4_K_M fait 4,6 Go.',
           },
           {
             q: 'Combien pèse le téléchargement d\'Ollama ?',
-            a: 'Cela dépend de la plateforme. La dernière version d\'Ollama sur GitHub, v0.40.25 (publiée le 19 décembre 2026), propose un Ollama.dmg de 239 Mo pour macOS, une archive Linux amd64 de 1,8 Go et un OllamaSetup.exe de 2,1 Go pour Windows (page de version GitHub, lue le 23 décembre 2026). La documentation Windows d\'Ollama (lue le 23 décembre 2026) demande au moins 4 Go d\'espace libre pour l\'installation des binaires, et chaque modèle est un téléchargement distinct : de 0,3 Go (Gemma 3 270M) à 243 Go (Llama 3.1 405B). Pour 4 Go de VRAM, visez un modèle d\'environ 3 Go ou moins.',
+            a: 'Cela dépend de la plateforme. La dernière version d\'Ollama sur GitHub, v0.40.25 (publiée le 19 décembre 2026), propose un Ollama.dmg de 239 Mo pour macOS, une archive Linux amd64 de 1,8 Go et un OllamaSetup.exe de 2,1 Go pour Windows (<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">page de version GitHub</a>, unités décimales, lue le 23 décembre 2026). <a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">La documentation Windows d\'Ollama</a> (lue le 23 décembre 2026) demande au moins 4 Go d\'espace libre pour l\'installation des binaires, et chaque modèle est un téléchargement distinct : de 0,3 Go (Gemma 3 270M) à 243 Go (Llama 3.1 405B). Pour 4 Go de VRAM, visez un modèle d\'environ 3 Go ou moins.',
           },
           {
             q: 'Quel modèle Ollama de code tient dans 4 Go de VRAM ?',
@@ -541,8 +541,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '4 GB VRAMに収まるモデル',
         content: [
-          '<strong>4 GB GPUでは、4ビット量子化で約40億パラメータまでのモデルが収まり、確認すべき数値はOllamaのダウンロードサイズです。</strong>モデルにはファイルサイズに加え、会話が長くなるほど増えるコンテキストキャッシュ（KVキャッシュ）の余裕が必要です。目安として、モデル全体をGPUに載せるにはファイルを約3 GB以下に抑えます。',
-          'Phi-4 MiniとQwen3 4Bは、表の中でこの余裕を残せる最大のモデルで、各2.5 GBです。Qwen3.5 2Bは最新ファミリーで、テキストに加えて画像も扱えます。Gemma 3 1BとQwen3 1.7Bは、小さなファイルで長いコンテキストを使いたい場合に向きます。ファイルサイズは<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollamaモデルライブラリ</a>（2026年12月23日に読み取り）によるものです。速度はGPUに依存するため、トークン毎秒の数値は掲載していません。この容量帯では新世代が代わりにならない点にも注意が必要です。Qwen3.6とQwen3.8はいずれも27B（17～19 GB）からで、Qwen4（qwen4:35b-a3b）は37 GBのダウンロードです。Gemma 4には4.3 GB未満のダウンロードがありません。',
+          '<strong>4 GB GPUでは、4ビット量子化で約40億パラメータまでのモデルが収まる可能性があり、3～4Bのファイルはぎりぎりです。確認すべき数値はOllamaのダウンロードサイズです。</strong>モデルにはファイルサイズに加え、会話が長くなるほど増えるコンテキストキャッシュ（KVキャッシュ）の余裕が必要です。目安として、モデル全体をGPUに載せるにはファイルを約3 GB以下に抑えます。',
+          'Phi-4 MiniとQwen3 4Bは、表の中でこの余裕を残せる最大のモデルで、各2.5 GBです。Qwen3.5 2Bは4 GB未満で使える最新のQwenファミリーで、テキストに加えて画像も扱えます。Gemma 3 1BとQwen3 1.7Bは小さなファイル向きで、コンテキストは32Kと40Kです。ファイルサイズは<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollamaモデルライブラリ</a>（2026年12月23日に読み取り）によるものです。速度はGPUに依存するため、トークン毎秒の数値は掲載していません。この容量帯では新世代が代わりにならない点にも注意が必要です。Qwen3.6とQwen3.8はいずれも27B（17～19 GB）からで、Qwen4（qwen4:35b-a3b）は37 GBのダウンロードです。Gemma 4には4.3 GB未満のダウンロードがありません。',
         ],
         columns: ['モデル', 'Ollamaタグ', 'サイズ', '備考'],
         rows: [
@@ -555,7 +555,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'モデル': 'Gemma 3 1B', 'Ollamaタグ': 'gemma3:1b', 'サイズ': '0.8 GB', '備考': 'この表で最小の選択肢' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: '4 GB VRAMには、Phi-4 Mini（2.5 GB）、Qwen3 4B（2.5 GB）、Llama 3.2 3B（2.0 GB）、Qwen3.5 2B（1.9 GB）、Gemma 3 1B（0.8 GB）が4ビットで収まりますが、Llama 3.1 8B（4.9 GB）は収まりません。' },
+          { type: 'one-sentence', text: '4 GB VRAMには、Phi-4 Mini（2.5 GB）、Qwen3 4B（2.5 GB）、Llama 3.2 3B（2.0 GB）、Qwen3.5 2B（1.9 GB）、Gemma 3 1B（0.8 GB）が4ビットで収まる可能性がありますが、Llama 3.1 8B（4.9 GB）は収まりません。' },
           { type: 'plain-terms', text: 'GPUが4 GBなら、ダウンロードが約3 GB以下のモデルを選び、まずphi4-miniかqwen3:4bから始めてください。8Bモデルには6 GB以上のカードが必要です。' },
         ],
       },
@@ -595,7 +595,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSORが「100% GPU」ならモデルは完全にVRAM内にあります',
           'num_ctx — コンテキストウィンドウはVRAMが許す範囲でのみ広げます',
-          'OLLAMA_FLASH_ATTENTION=1 — Flash Attentionを有効にします。OllamaのFAQによると、コンテキストが伸びたときのメモリ使用量を大きく減らせます',
+          'OLLAMA_FLASH_ATTENTION=1 — Flash Attentionを強制的に有効にします。OllamaのFAQによると、バックエンドとデバイスが対応していれば自動的に使われ、コンテキストが伸びたときのメモリ使用量を大きく減らせる場合があります',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — OllamaのFAQによると、既定のf16の約半分のキャッシュメモリで、精度の低下はごくわずかです。Flash Attentionが必要です',
         ],
       },
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '4 GB VRAMのGPUはどれですか（RTX 3050 Laptop、GTX 1650など）？',
-            a: 'NVIDIAの製品ページ（2026年12月23日に読み取り）では、RTX 3050 Ti Laptop GPUが4 GB、RTX 3050 Laptop GPUが4 GBまたは6 GB、GTX 1650とGTX 1650 Superが4 GBです。AMD RX 6500 XTにも4 GB版があります。OllamaはNVIDIAのcompute capability 5.0以上を必要とし、WindowsとLinuxでは追加のGPUを使う手段としてVulkanを記載しています。RX 6500 XTはROCm対応リストにないため、購入前に<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">OllamaのGPUドキュメント</a>（2026年12月23日に読み取り）を確認してください。',
+            a: 'NVIDIAの<a href="https://www.nvidia.com/ja-jp/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">RTX 30シリーズノートPC向けページ</a>と<a href="https://www.nvidia.com/ja-jp/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">16シリーズ比較ページ</a>（2026年12月23日に読み取り）では、RTX 3050 Ti Laptop GPUが4 GB、RTX 3050 Laptop GPUが4 GBまたは6 GB、GTX 1650とGTX 1650 Superが4 GBです。OllamaはNVIDIAのcompute capability 5.0以上を必要とし、WindowsとLinuxでは追加のGPUを使う手段としてVulkanを記載しています。AMDのRX 6500 XTはROCm対応リストにないため、購入前に<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">OllamaのGPUドキュメント</a>（2026年12月23日に読み取り）を確認してください。',
           },
           {
             q: 'CPUのみのモードで4 GB VRAMの制限を回避できますか？',
@@ -633,11 +633,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Gemma 4とQwen3.5は4 GBに収まりますか？',
-            a: 'Qwen3.5 0.8Bと2Bは余裕で収まり、4B（q4_K_M、3.3 GB）はぎりぎりです。Gemma 4 E2Bはq4_K_Mのファイルが4.6 GBで、収まりません。',
+            a: 'Qwen3.5 0.8B（約1.2～1.3 GB）と、q4_K_Mの2B（1.9 GB）は余裕で収まります。既定タグの2Bは2.7～3.1 GBで、4B（q4_K_M、3.3 GB）はぎりぎりです。Gemma 4 E2Bはq4_K_Mのファイルが4.6 GBで、収まりません。',
           },
           {
             q: 'Ollama本体のダウンロードサイズは？',
-            a: 'プラットフォームによって異なります。GitHubの最新リリースv0.40.25（2026年12月19日公開）には、macOS用Ollama.dmgが239 MB、Linux amd64用アーカイブが1.8 GB、Windows用OllamaSetup.exeが2.1 GBと記載されています（GitHubリリースページ、2026年12月23日に読み取り）。OllamaのWindowsドキュメント（2026年12月23日に読み取り）はバイナリのインストールに4 GB以上の空き容量を求めており、モデルはそれぞれ別のダウンロードで、0.3 GB（Gemma 3 270M）から243 GB（Llama 3.1 405B）まであります。4 GB VRAMなら、約3 GB以下のモデルを選びます。',
+            a: 'プラットフォームによって異なります。GitHubの最新リリースv0.40.25（2026年12月19日公開）には、macOS用Ollama.dmgが239 MB、Linux amd64用アーカイブが1.8 GB、Windows用OllamaSetup.exeが2.1 GBと記載されています（<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">GitHubリリースページ</a>、10進単位、2026年12月23日に読み取り）。<a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">OllamaのWindowsドキュメント</a>（2026年12月23日に読み取り）はバイナリのインストールに4 GB以上の空き容量を求めており、モデルはそれぞれ別のダウンロードで、0.3 GB（Gemma 3 270M）から243 GB（Llama 3.1 405B）まであります。4 GB VRAMなら、約3 GB以下のモデルを選びます。',
           },
           {
             q: '4 GB VRAMに収まるOllamaのコード向けモデルは？',
@@ -688,8 +688,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '4 GB显存能容纳的模型',
         content: [
-          '<strong>在4 GB显卡上，4位量化下约40亿参数以内的模型可以放下，需要核对的数字是Ollama的下载大小。</strong>模型除文件大小外，还需要为上下文缓存（KV缓存）留出空间，缓存会随对话变长而增长。经验法则是文件不超过约3 GB，这样整个模型才能留在GPU上。',
-          'Phi-4 Mini和Qwen3 4B是表中仍能留出这一余量的最大模型，各2.5 GB。Qwen3.5 2B是最新系列，除文本外还支持图像。Gemma 3 1B和Qwen3 1.7B适合文件小、上下文长的需求。文件大小来自<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama模型库</a>（读取于2026年12月23日）；速度取决于你的GPU，因此这里不列出每秒token数。新一代模型在这个体量上也无法替代它们：Qwen3.6和Qwen3.8都从27B（17-19 GB）起步，Qwen4（qwen4:35b-a3b）下载为37 GB，Gemma 4的下载都不小于4.3 GB。',
+          '<strong>在4 GB显卡上，4位量化下约40亿参数以内的模型有可能放下，3-4B文件已处于边缘；需要核对的数字是Ollama的下载大小。</strong>模型除文件大小外，还需要为上下文缓存（KV缓存）留出空间，缓存会随对话变长而增长。经验法则是文件不超过约3 GB，这样整个模型才能留在GPU上。',
+          'Phi-4 Mini和Qwen3 4B是表中仍能留出这一余量的最大模型，各2.5 GB。Qwen3.5 2B是4 GB以内可用的最新Qwen系列，除文本外还支持图像。Gemma 3 1B和Qwen3 1.7B适合文件小的需求，上下文分别为32K和40K。文件大小来自<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama模型库</a>（读取于2026年12月23日）；速度取决于你的GPU，因此这里不列出每秒token数。新一代模型在这个体量上也无法替代它们：Qwen3.6和Qwen3.8都从27B（17-19 GB）起步，Qwen4（qwen4:35b-a3b）下载为37 GB，Gemma 4的下载都不小于4.3 GB。',
         ],
         columns: ['模型', 'Ollama标签', '文件大小', '说明'],
         rows: [
@@ -702,7 +702,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '模型': 'Gemma 3 1B', 'Ollama标签': 'gemma3:1b', '文件大小': '0.8 GB', '说明': '本表中最小的选择' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: '4 GB显存可以运行4位的Phi-4 Mini（2.5 GB）、Qwen3 4B（2.5 GB）、Llama 3.2 3B（2.0 GB）、Qwen3.5 2B（1.9 GB）和Gemma 3 1B（0.8 GB）；Llama 3.1 8B（4.9 GB）放不下。' },
+          { type: 'one-sentence', text: '4 GB显存有可能放下4位量化的Phi-4 Mini（2.5 GB）、Qwen3 4B（2.5 GB）、Llama 3.2 3B（2.0 GB）、Qwen3.5 2B（1.9 GB）和Gemma 3 1B（0.8 GB）；Llama 3.1 8B（4.9 GB）放不下。' },
           { type: 'plain-terms', text: '如果你的GPU是4 GB，请选择下载约3 GB或更小的模型，先试phi4-mini或qwen3:4b。8B模型需要6 GB或更大的显卡。' },
         ],
       },
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSOR为“100% GPU”表示模型完全在显存中',
           'num_ctx — 仅在显存允许的范围内调大上下文窗口',
-          'OLLAMA_FLASH_ATTENTION=1 — 开启Flash Attention；Ollama FAQ称它可在上下文变长时显著减少内存占用',
+          'OLLAMA_FLASH_ATTENTION=1 — 强制开启Flash Attention；根据Ollama FAQ，后端和设备支持时会自动使用，并可在上下文变长时显著减少内存占用',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — 据Ollama FAQ，缓存内存约为默认f16的一半，精度损失很小；需要开启Flash Attention',
         ],
       },
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '哪些GPU有4 GB显存（RTX 3050 Laptop、GTX 1650等）？',
-            a: 'NVIDIA产品页面（读取于2026年12月23日）列出：RTX 3050 Ti Laptop GPU为4 GB，RTX 3050 Laptop GPU为4 GB或6 GB，GTX 1650和GTX 1650 Super为4 GB；AMD RX 6500 XT也有4 GB版本。Ollama要求NVIDIA显卡的compute capability为5.0或更高，并说明在Windows和Linux上可通过Vulkan支持更多GPU。RX 6500 XT不在ROCm列表中，购买前请查看<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama GPU文档</a>（读取于2026年12月23日）。',
+            a: 'NVIDIA的<a href="https://www.nvidia.com/zh-cn/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">RTX 30系列笔记本页面</a>和<a href="https://www.nvidia.com/zh-cn/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">16系列对比页面</a>（读取于2026年12月23日）列出：RTX 3050 Ti Laptop GPU为4 GB，RTX 3050 Laptop GPU为4 GB或6 GB，GTX 1650和GTX 1650 Super为4 GB。Ollama要求NVIDIA显卡的compute capability为5.0或更高，并说明在Windows和Linux上可通过Vulkan支持更多GPU。AMD的RX 6500 XT不在ROCm列表中，购买前请查看<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama GPU文档</a>（读取于2026年12月23日）。',
           },
           {
             q: '纯CPU模式能绕过4 GB显存限制吗？',
@@ -780,11 +780,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Gemma 4和Qwen3.5能放进4 GB吗？',
-            a: 'Qwen3.5 0.8B和2B可以轻松放下，4B版本（q4_K_M，3.3 GB）处于边缘。Gemma 4 E2B放不下：其q4_K_M文件为4.6 GB。',
+            a: 'Qwen3.5 0.8B（约1.2-1.3 GB）和q4_K_M的2B（1.9 GB）可以留有余量地放下；默认的2B标签为2.7-3.1 GB，4B版本（q4_K_M，3.3 GB）处于边缘。Gemma 4 E2B放不下：其q4_K_M文件为4.6 GB。',
           },
           {
             q: 'Ollama本体有多大？',
-            a: '因平台而异。GitHub上Ollama的最新版本v0.40.25（2026年12月19日发布）列出：macOS版Ollama.dmg为239 MB，Linux amd64压缩包为1.8 GB，Windows版OllamaSetup.exe为2.1 GB（GitHub发布页，读取于2026年12月23日）。Ollama的Windows文档（读取于2026年12月23日）要求至少4 GB可用空间用于安装程序文件，而每个模型都是单独下载：从0.3 GB（Gemma 3 270M）到243 GB（Llama 3.1 405B）。4 GB显存请选约3 GB或更小的模型。',
+            a: '因平台而异。GitHub上Ollama的最新版本v0.40.25（2026年12月19日发布）列出：macOS版Ollama.dmg为239 MB，Linux amd64压缩包为1.8 GB，Windows版OllamaSetup.exe为2.1 GB（<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">GitHub发布页</a>，十进制单位，读取于2026年12月23日）。<a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">Ollama的Windows文档</a>（读取于2026年12月23日）要求至少4 GB可用空间用于安装程序文件，而每个模型都是单独下载：从0.3 GB（Gemma 3 270M）到243 GB（Llama 3.1 405B）。4 GB显存请选约3 GB或更小的模型。',
           },
           {
             q: '哪个Ollama代码模型适合4 GB显存？',
@@ -835,8 +835,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'Qué cabe en 4 GB de VRAM',
         content: [
-          '<strong>En una GPU de 4 GB caben modelos de hasta unos 4000 millones de parámetros con cuantización de 4 bits, y el dato a comprobar es el tamaño de descarga de Ollama.</strong> Un modelo necesita su tamaño de archivo más espacio para la caché de contexto (caché KV), que crece a medida que la conversación se alarga. Como regla general, mantenga el archivo en unos 3 GB o menos para que todo el modelo quede en la GPU.',
-          'Phi-4 Mini y Qwen3 4B son los mayores modelos de la tabla que dejan ese margen, con 2,5 GB cada uno. Qwen3.5 2B es la familia más reciente y admite imágenes además de texto. Gemma 3 1B y Qwen3 1.7B sirven para un archivo pequeño con contexto largo. Los tamaños proceden de la <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">biblioteca de modelos de Ollama</a> (leída el 23 de diciembre de 2026); la velocidad depende de su GPU, así que no se citan tokens por segundo. Las generaciones más nuevas no los sustituyen a este tamaño: Qwen3.6 y Qwen3.8 empiezan ambos en 27B (17-19 GB), Qwen4 (qwen4:35b-a3b) es una descarga de 37 GB y ninguna descarga de Gemma 4 es menor de 4,3 GB.',
+          '<strong>En una GPU de 4 GB pueden caber modelos de hasta unos 4000 millones de parámetros con cuantización de 4 bits, con los archivos de 3-4B muy justos, y el dato a comprobar es el tamaño de descarga de Ollama.</strong> Un modelo necesita su tamaño de archivo más espacio para la caché de contexto (caché KV), que crece a medida que la conversación se alarga. Como regla general, mantenga el archivo en unos 3 GB o menos para que todo el modelo quede en la GPU.',
+          'Phi-4 Mini y Qwen3 4B son los mayores modelos de la tabla que dejan ese margen, con 2,5 GB cada uno. Qwen3.5 2B es la familia Qwen más reciente por debajo de 4 GB y admite imágenes además de texto. Gemma 3 1B y Qwen3 1.7B sirven para un archivo pequeño; su contexto es de 32K y 40K. Los tamaños proceden de la <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">biblioteca de modelos de Ollama</a> (leída el 23 de diciembre de 2026); la velocidad depende de su GPU, así que no se citan tokens por segundo. Las generaciones más nuevas no los sustituyen a este tamaño: Qwen3.6 y Qwen3.8 empiezan ambos en 27B (17-19 GB), Qwen4 (qwen4:35b-a3b) es una descarga de 37 GB y ninguna descarga de Gemma 4 es menor de 4,3 GB.',
         ],
         columns: ['Modelo', 'Etiqueta Ollama', 'Tamaño', 'Notas'],
         rows: [
@@ -849,7 +849,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'Gemma 3 1B', 'Etiqueta Ollama': 'gemma3:1b', 'Tamaño': '0,8 GB', 'Notas': 'La opción más pequeña de la tabla' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Con 4 GB de VRAM caben en 4 bits Phi-4 Mini (2,5 GB), Qwen3 4B (2,5 GB), Llama 3.2 3B (2,0 GB), Qwen3.5 2B (1,9 GB) y Gemma 3 1B (0,8 GB); Llama 3.1 8B (4,9 GB) no.' },
+          { type: 'one-sentence', text: 'Con 4 GB de VRAM pueden caber en 4 bits Phi-4 Mini (2,5 GB), Qwen3 4B (2,5 GB), Llama 3.2 3B (2,0 GB), Qwen3.5 2B (1,9 GB) y Gemma 3 1B (0,8 GB); Llama 3.1 8B (4,9 GB) no.' },
           { type: 'plain-terms', text: 'Si su GPU tiene 4 GB, elija un modelo cuya descarga ronde los 3 GB o menos y empiece por phi4-mini o qwen3:4b. Los modelos de 8B necesitan una tarjeta de 6 GB o más.' },
         ],
       },
@@ -889,7 +889,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSOR «100% GPU» significa que el modelo está entero en VRAM',
           'num_ctx — amplíe la ventana de contexto solo hasta donde permita la VRAM',
-          'OLLAMA_FLASH_ATTENTION=1 — activa Flash Attention, que según las preguntas frecuentes de Ollama puede reducir bastante el uso de memoria al crecer el contexto',
+          'OLLAMA_FLASH_ATTENTION=1 — fuerza Flash Attention; según las preguntas frecuentes de Ollama, ya se usa automáticamente cuando el backend y el dispositivo lo admiten, y puede reducir bastante el uso de memoria al crecer el contexto',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — según las preguntas frecuentes de Ollama, usa aproximadamente la mitad de memoria de caché que f16 (predeterminado) con una pérdida de precisión muy pequeña; requiere Flash Attention',
         ],
       },
@@ -911,7 +911,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué GPU tiene 4 GB de VRAM (RTX 3050 portátil, GTX 1650)?',
-            a: 'NVIDIA indica 4 GB para la RTX 3050 Ti Laptop GPU, 4 o 6 GB para la RTX 3050 Laptop GPU y 4 GB para la GTX 1650 y la GTX 1650 Super (páginas de producto de NVIDIA, leídas el 23 de diciembre de 2026); la AMD RX 6500 XT también se vende con 4 GB. Ollama exige compute capability 5.0 o superior en NVIDIA y documenta Vulkan como vía para GPU adicionales en Windows y Linux. La RX 6500 XT no figura en la lista ROCm; revise la <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">documentación de GPU de Ollama</a> (leída el 23 de diciembre de 2026) antes de comprar.',
+            a: 'NVIDIA indica 4 GB para la RTX 3050 Ti Laptop GPU, 4 o 6 GB para la RTX 3050 Laptop GPU y 4 GB para la GTX 1650 y la GTX 1650 Super (páginas de NVIDIA sobre las <a href="https://www.nvidia.com/es-es/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">GPU portátiles RTX serie 30</a> y la <a href="https://www.nvidia.com/es-es/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">comparativa de la serie 16</a>, leídas el 23 de diciembre de 2026). Ollama exige compute capability 5.0 o superior en NVIDIA y documenta Vulkan como vía para GPU adicionales en Windows y Linux. La AMD RX 6500 XT no figura en la lista ROCm; revise la <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">documentación de GPU de Ollama</a> (leída el 23 de diciembre de 2026) antes de comprar.',
           },
           {
             q: '¿Puede el modo solo CPU saltarse el límite de 4 GB de VRAM?',
@@ -927,11 +927,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Caben Gemma 4 y Qwen3.5 en 4 GB?',
-            a: 'Qwen3.5 0.8B y 2B caben con holgura y la versión 4B (q4_K_M, 3,3 GB) va justa. Gemma 4 E2B no cabe: su archivo q4_K_M pesa 4,6 GB.',
+            a: 'Qwen3.5 0.8B (unos 1,2-1,3 GB) y 2B en q4_K_M (1,9 GB) caben con holgura; la etiqueta 2B predeterminada pesa 2,7-3,1 GB y la versión 4B (q4_K_M, 3,3 GB) va justa. Gemma 4 E2B no cabe: su archivo q4_K_M pesa 4,6 GB.',
           },
           {
             q: '¿Cuánto pesa Ollama?',
-            a: 'Depende de la plataforma. La versión más reciente de Ollama en GitHub, v0.40.25 (publicada el 19 de diciembre de 2026), incluye un Ollama.dmg de 239 MB para macOS, un archivo Linux amd64 de 1,8 GB y un OllamaSetup.exe de 2,1 GB para Windows (página de la versión en GitHub, leída el 23 de diciembre de 2026). La documentación de Ollama para Windows (leída el 23 de diciembre de 2026) pide al menos 4 GB de espacio libre para instalar los binarios, y cada modelo es una descarga aparte: desde 0,3 GB (Gemma 3 270M) hasta 243 GB (Llama 3.1 405B). Con 4 GB de VRAM, elija modelos de unos 3 GB o menos, como phi4-mini o qwen3:4b (2,5 GB cada uno).',
+            a: 'Depende de la plataforma. La versión más reciente de Ollama en GitHub, v0.40.25 (publicada el 19 de diciembre de 2026), incluye un Ollama.dmg de 239 MB para macOS, un archivo Linux amd64 de 1,8 GB y un OllamaSetup.exe de 2,1 GB para Windows (<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">página de la versión en GitHub</a>, unidades decimales, leída el 23 de diciembre de 2026). <a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">La documentación de Ollama para Windows</a> (leída el 23 de diciembre de 2026) pide al menos 4 GB de espacio libre para instalar los binarios, y cada modelo es una descarga aparte: desde 0,3 GB (Gemma 3 270M) hasta 243 GB (Llama 3.1 405B). Con 4 GB de VRAM, elija modelos de unos 3 GB o menos, como phi4-mini o qwen3:4b (2,5 GB cada uno).',
           },
           {
             q: '¿Qué modelo de código de Ollama cabe en 4 GB de VRAM?',
@@ -970,10 +970,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Melhores modelos Ollama para 4 GB de VRAM?',
-        answer: 'Com 4 GB de VRAM cabem modelos de até cerca de 4 bilhões de parâmetros em quantização de 4 bits: Phi-4 Mini e Qwen3 4B (~2,5 GB cada), Llama 3.2 3B (~2,0 GB), Qwen3.5 2B (~1,9 GB) e Gemma 3 1B (~0,8 GB). Llama 3.1 8B (~4,9 GB) não cabe.',
+        answer: 'Com 4 GB de VRAM podem caber modelos de até cerca de 4 bilhões de parâmetros em quantização de 4 bits, com os arquivos de 3-4B no limite: Phi-4 Mini e Qwen3 4B (~2,5 GB cada), Llama 3.2 3B (~2,0 GB), Qwen3.5 2B (~1,9 GB) e Gemma 3 1B (~0,8 GB). Llama 3.1 8B (~4,9 GB) não cabe.',
         bullets: [
           'Phi-4 Mini e Qwen3 4B: os maiores com folga (2,5 GB cada)',
-          'Qwen3.5 2B: família mais recente, entrada de texto e imagem (1,9 GB em q4_K_M)',
+          'Qwen3.5 2B: família Qwen mais recente abaixo de 4 GB, entrada de texto e imagem (1,9 GB em q4_K_M)',
           'Gemma 3 1B: a menor opção (0,8 GB)',
         ],
         updatedDate: '2026-12',
@@ -994,8 +994,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'O que cabe em 4 GB de VRAM',
         content: [
-          '<strong>Em uma GPU de 4 GB cabem modelos de até cerca de 4 bilhões de parâmetros em quantização de 4 bits, e o número a conferir é o tamanho do download no Ollama.</strong> Um modelo precisa do tamanho do arquivo mais espaço para o cache de contexto (cache KV), que cresce conforme a conversa se alonga. Como regra prática, mantenha o arquivo em cerca de 3 GB ou menos para que o modelo inteiro fique na GPU.',
-          'Phi-4 Mini e Qwen3 4B são os maiores modelos da tabela que deixam essa folga, com 2,5 GB cada. Qwen3.5 2B é a família mais recente e aceita imagens além de texto. Gemma 3 1B e Qwen3 1.7B servem para um arquivo pequeno com contexto longo. Os tamanhos vêm da <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">biblioteca de modelos do Ollama</a> (lida em 23 de dezembro de 2026); a velocidade depende da sua GPU, então não são citados valores de tokens por segundo. As gerações mais novas não os substituem nesse tamanho: o Qwen3.6 e o Qwen3.8 começam ambos em 27B (17-19 GB), o Qwen4 (qwen4:35b-a3b) é um download de 37 GB e nenhum download do Gemma 4 é menor que 4,3 GB.',
+          '<strong>Em uma GPU de 4 GB podem caber modelos de até cerca de 4 bilhões de parâmetros em quantização de 4 bits, com os arquivos de 3-4B no limite, e o número a conferir é o tamanho do download no Ollama.</strong> Um modelo precisa do tamanho do arquivo mais espaço para o cache de contexto (cache KV), que cresce conforme a conversa se alonga. Como regra prática, mantenha o arquivo em cerca de 3 GB ou menos para que o modelo inteiro fique na GPU.',
+          'Phi-4 Mini e Qwen3 4B são os maiores modelos da tabela que deixam essa folga, com 2,5 GB cada. Qwen3.5 2B é a família Qwen mais recente abaixo de 4 GB e aceita imagens além de texto. Gemma 3 1B e Qwen3 1.7B servem para um arquivo pequeno; o contexto deles é de 32K e 40K. Os tamanhos vêm da <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">biblioteca de modelos do Ollama</a> (lida em 23 de dezembro de 2026); a velocidade depende da sua GPU, então não são citados valores de tokens por segundo. As gerações mais novas não os substituem nesse tamanho: o Qwen3.6 e o Qwen3.8 começam ambos em 27B (17-19 GB), o Qwen4 (qwen4:35b-a3b) é um download de 37 GB e nenhum download do Gemma 4 é menor que 4,3 GB.',
         ],
         columns: ['Modelo', 'Tag do Ollama', 'Tamanho', 'Observações'],
         rows: [
@@ -1008,7 +1008,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'Gemma 3 1B', 'Tag do Ollama': 'gemma3:1b', 'Tamanho': '0,8 GB', 'Observações': 'Menor opção desta tabela' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Com 4 GB de VRAM cabem em 4 bits Phi-4 Mini (2,5 GB), Qwen3 4B (2,5 GB), Llama 3.2 3B (2,0 GB), Qwen3.5 2B (1,9 GB) e Gemma 3 1B (0,8 GB); Llama 3.1 8B (4,9 GB) não.' },
+          { type: 'one-sentence', text: 'Com 4 GB de VRAM podem caber em 4 bits Phi-4 Mini (2,5 GB), Qwen3 4B (2,5 GB), Llama 3.2 3B (2,0 GB), Qwen3.5 2B (1,9 GB) e Gemma 3 1B (0,8 GB); Llama 3.1 8B (4,9 GB) não.' },
           { type: 'plain-terms', text: 'Se a sua GPU tem 4 GB, escolha um modelo com download de cerca de 3 GB ou menos e comece por phi4-mini ou qwen3:4b. Modelos de 8B exigem uma placa de 6 GB ou mais.' },
         ],
       },
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSOR «100% GPU» significa que o modelo está inteiro na VRAM',
           'num_ctx — aumente a janela de contexto só até onde a VRAM permitir',
-          'OLLAMA_FLASH_ATTENTION=1 — ativa o Flash Attention, que, segundo o FAQ do Ollama, pode reduzir bastante o uso de memória conforme o contexto cresce',
+          'OLLAMA_FLASH_ATTENTION=1 — força o Flash Attention; segundo o FAQ do Ollama, ele já é usado automaticamente quando o backend e o dispositivo o suportam, e pode reduzir bastante o uso de memória conforme o contexto cresce',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — segundo o FAQ do Ollama, cerca de metade da memória de cache do f16 (padrão), com perda de precisão muito pequena; exige Flash Attention',
         ],
       },
@@ -1070,7 +1070,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual GPU tem 4 GB de VRAM (RTX 3050 notebook, GTX 1650)?',
-            a: 'A NVIDIA lista 4 GB para a RTX 3050 Ti Laptop GPU, 4 ou 6 GB para a RTX 3050 Laptop GPU e 4 GB para a GTX 1650 e a GTX 1650 Super (páginas de produto da NVIDIA, lidas em 23 de dezembro de 2026); a AMD RX 6500 XT também é vendida com 4 GB. O Ollama exige compute capability 5.0 ou superior na NVIDIA e documenta o Vulkan como caminho para GPUs adicionais no Windows e no Linux. A RX 6500 XT não está na lista ROCm; consulte a <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">documentação de GPU do Ollama</a> (lida em 23 de dezembro de 2026) antes de comprar.',
+            a: 'A NVIDIA lista 4 GB para a RTX 3050 Ti Laptop GPU, 4 ou 6 GB para a RTX 3050 Laptop GPU e 4 GB para a GTX 1650 e a GTX 1650 Super (páginas da NVIDIA sobre as <a href="https://www.nvidia.com/pt-br/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">GPUs para notebook RTX série 30</a> e a <a href="https://www.nvidia.com/pt-br/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">comparação da série 16</a>, lidas em 23 de dezembro de 2026). O Ollama exige compute capability 5.0 ou superior na NVIDIA e documenta o Vulkan como caminho para GPUs adicionais no Windows e no Linux. A AMD RX 6500 XT não está na lista ROCm; consulte a <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">documentação de GPU do Ollama</a> (lida em 23 de dezembro de 2026) antes de comprar.',
           },
           {
             q: 'O modo somente CPU contorna o limite de 4 GB de VRAM?',
@@ -1086,11 +1086,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Gemma 4 e Qwen3.5 cabem em 4 GB?',
-            a: 'Qwen3.5 0.8B e 2B cabem com folga e a versão 4B (q4_K_M, 3,3 GB) fica no limite. O Gemma 4 E2B não cabe: o arquivo q4_K_M tem 4,6 GB.',
+            a: 'Qwen3.5 0.8B (cerca de 1,2-1,3 GB) e 2B em q4_K_M (1,9 GB) cabem com folga; a tag 2B padrão tem 2,7-3,1 GB e a versão 4B (q4_K_M, 3,3 GB) fica no limite. O Gemma 4 E2B não cabe: o arquivo q4_K_M tem 4,6 GB.',
           },
           {
             q: 'Quanto pesa o Ollama?',
-            a: 'Depende da plataforma. A versão mais recente do Ollama no GitHub, v0.40.25 (publicada em 19 de dezembro de 2026), lista um Ollama.dmg de 239 MB para macOS, um arquivo Linux amd64 de 1,8 GB e um OllamaSetup.exe de 2,1 GB para Windows (página da versão no GitHub, lida em 23 de dezembro de 2026). A documentação do Ollama para Windows (lida em 23 de dezembro de 2026) pede pelo menos 4 GB de espaço livre para instalar os binários, e cada modelo é um download separado: de 0,3 GB (Gemma 3 270M) a 243 GB (Llama 3.1 405B). Com 4 GB de VRAM, escolha modelos de cerca de 3 GB ou menos.',
+            a: 'Depende da plataforma. A versão mais recente do Ollama no GitHub, v0.40.25 (publicada em 19 de dezembro de 2026), lista um Ollama.dmg de 239 MB para macOS, um arquivo Linux amd64 de 1,8 GB e um OllamaSetup.exe de 2,1 GB para Windows (<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">página da versão no GitHub</a>, unidades decimais, lida em 23 de dezembro de 2026). <a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">A documentação do Ollama para Windows</a> (lida em 23 de dezembro de 2026) pede pelo menos 4 GB de espaço livre para instalar os binários, e cada modelo é um download separado: de 0,3 GB (Gemma 3 270M) a 243 GB (Llama 3.1 405B). Com 4 GB de VRAM, escolha modelos de cerca de 3 GB ou menos.',
           },
           {
             q: 'Qual modelo de código do Ollama cabe em 4 GB de VRAM?',
@@ -1129,10 +1129,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'أفضل نماذج Ollama لـ4 GB VRAM؟',
-        answer: 'تتسع 4 GB VRAM لنماذج حتى نحو 4 مليارات معامل بتكميم 4 بت: Phi-4 Mini وQwen3 4B (~2.5 GB لكل منهما) وLlama 3.2 3B (~2.0 GB) وQwen3.5 2B (~1.9 GB) وGemma 3 1B (~0.8 GB). أما Llama 3.1 8B (~4.9 GB) فلا يتسع.',
+        answer: 'قد تتسع 4 GB VRAM لنماذج حتى نحو 4 مليارات معامل بتكميم 4 بت، وتكون ملفات 3-4B على الحد: Phi-4 Mini وQwen3 4B (~2.5 GB لكل منهما) وLlama 3.2 3B (~2.0 GB) وQwen3.5 2B (~1.9 GB) وGemma 3 1B (~0.8 GB). أما Llama 3.1 8B (~4.9 GB) فلا يتسع.',
         bullets: [
           'Phi-4 Mini وQwen3 4B: أكبر النماذج مع هامش (‏2.5 GB لكل منهما)',
-          'Qwen3.5 2B: أحدث عائلة، إدخال نص وصورة (‏1.9 GB بصيغة q4_K_M)',
+          'Qwen3.5 2B: أحدث عائلة Qwen بحجم أقل من 4 GB، إدخال نص وصورة (‏1.9 GB بصيغة q4_K_M)',
           'Gemma 3 1B: أصغر خيار (‏0.8 GB)',
         ],
         updatedDate: '2026-12',
@@ -1153,8 +1153,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: 'ما يتسع في 4 GB VRAM',
         content: [
-          '<strong>على بطاقة 4 GB تتسع النماذج حتى نحو 4 مليارات معامل بتكميم 4 بت، والرقم الذي يجب فحصه هو حجم تنزيل Ollama.</strong> يحتاج النموذج إلى حجم ملفه إضافة إلى مساحة لذاكرة السياق (ذاكرة KV) التي تكبر مع طول المحادثة. كقاعدة عامة، أبقِ الملف عند نحو 3 GB أو أقل ليبقى النموذج كله على البطاقة.',
-          'Phi-4 Mini وQwen3 4B هما أكبر نموذجين في الجدول يتركان هذا الهامش، بواقع 2.5 GB لكل منهما. Qwen3.5 2B هو أحدث عائلة ويقبل الصور إضافة إلى النص. يناسب Gemma 3 1B وQwen3 1.7B ملفاً صغيراً بسياق طويل. الأحجام من <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">مكتبة نماذج Ollama</a> (قُرئت في 23 ديسمبر 2026)؛ والسرعة تعتمد على بطاقتك، لذلك لا تُذكر أرقام الرموز في الثانية. ولا تحلّ الأجيال الأحدث محلها بهذا الحجم: يبدأ كلٌّ من Qwen3.6 وQwen3.8 من 27B (‏17-19 GB)، وQwen4 (qwen4:35b-a3b) تنزيل بحجم 37 GB، ولا يوجد تنزيل لـGemma 4 أصغر من 4.3 GB.',
+          '<strong>على بطاقة 4 GB قد تتسع نماذج حتى نحو 4 مليارات معامل بتكميم 4 بت، وتكون ملفات 3-4B على الحد، والرقم الذي يجب فحصه هو حجم تنزيل Ollama.</strong> يحتاج النموذج إلى حجم ملفه إضافة إلى مساحة لذاكرة السياق (ذاكرة KV) التي تكبر مع طول المحادثة. كقاعدة عامة، أبقِ الملف عند نحو 3 GB أو أقل ليبقى النموذج كله على البطاقة.',
+          'Phi-4 Mini وQwen3 4B هما أكبر نموذجين في الجدول يتركان هذا الهامش، بواقع 2.5 GB لكل منهما. Qwen3.5 2B هي أحدث عائلة Qwen بحجم أقل من 4 GB، وتقبل الصور إضافة إلى النص. يناسب Gemma 3 1B وQwen3 1.7B ملفاً صغيراً، وسياقهما 32K و40K. الأحجام من <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">مكتبة نماذج Ollama</a> (قُرئت في 23 ديسمبر 2026)؛ والسرعة تعتمد على بطاقتك، لذلك لا تُذكر أرقام الرموز في الثانية. ولا تحلّ الأجيال الأحدث محلها بهذا الحجم: يبدأ كلٌّ من Qwen3.6 وQwen3.8 من 27B (‏17-19 GB)، وQwen4 (qwen4:35b-a3b) تنزيل بحجم 37 GB، ولا يوجد تنزيل لـGemma 4 أصغر من 4.3 GB.',
         ],
         columns: ['النموذج', 'وسم Ollama', 'حجم الملف', 'ملاحظات'],
         rows: [
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'النموذج': 'Gemma 3 1B', 'وسم Ollama': 'gemma3:1b', 'حجم الملف': '0.8 GB', 'ملاحظات': 'أصغر خيار في هذا الجدول' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'مع 4 GB VRAM تتسع بتكميم 4 بت النماذج Phi-4 Mini (‏2.5 GB) وQwen3 4B (‏2.5 GB) وLlama 3.2 3B (‏2.0 GB) وQwen3.5 2B (‏1.9 GB) وGemma 3 1B (‏0.8 GB)؛ أما Llama 3.1 8B (‏4.9 GB) فلا يتسع.' },
+          { type: 'one-sentence', text: 'مع 4 GB VRAM قد تتسع بتكميم 4 بت النماذج Phi-4 Mini (‏2.5 GB) وQwen3 4B (‏2.5 GB) وLlama 3.2 3B (‏2.0 GB) وQwen3.5 2B (‏1.9 GB) وGemma 3 1B (‏0.8 GB)؛ أما Llama 3.1 8B (‏4.9 GB) فلا يتسع.' },
           { type: 'plain-terms', text: 'إذا كانت بطاقتك 4 GB فاختر نموذجاً بحجم تنزيل نحو 3 GB أو أقل وابدأ بـphi4-mini أو qwen3:4b. نماذج 8B تحتاج بطاقة 6 GB أو أكثر.' },
         ],
       },
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — القيمة "100% GPU" في PROCESSOR تعني أن النموذج كله في VRAM',
           'num_ctx — ارفع نافذة السياق بالقدر الذي يسمح به VRAM فقط',
-          'OLLAMA_FLASH_ATTENTION=1 — يفعّل Flash Attention، وتذكر الأسئلة الشائعة لـ Ollama أنه قد يقلل استهلاك الذاكرة كثيراً مع نمو السياق',
+          'OLLAMA_FLASH_ATTENTION=1 — يفرض تفعيل Flash Attention؛ وتذكر الأسئلة الشائعة لـ Ollama أنه يُستخدم تلقائياً أصلاً عندما يدعمه الجهاز والواجهة الخلفية المحددة، وأنه قد يقلل استهلاك الذاكرة كثيراً مع نمو السياق',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — بحسب الأسئلة الشائعة لـ Ollama، نحو نصف ذاكرة التخزين المؤقت لـ f16 (الافتراضي) مع فقدان دقة صغير جداً؛ ويتطلب Flash Attention',
         ],
       },
@@ -1229,7 +1229,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما بطاقات GPU التي تحتوي 4 GB VRAM (مثل RTX 3050 Laptop وGTX 1650)؟',
-            a: 'تذكر صفحات منتجات NVIDIA (قُرئت في 23 ديسمبر 2026) سعة 4 GB لبطاقة RTX 3050 Ti Laptop GPU، و4 أو 6 GB لبطاقة RTX 3050 Laptop GPU، و4 GB لبطاقتي GTX 1650 وGTX 1650 Super؛ كما تُباع AMD RX 6500 XT بسعة 4 GB. يشترط Ollama مع بطاقات NVIDIA compute capability بقيمة 5.0 أو أعلى، ويذكر Vulkan طريقاً إلى بطاقات إضافية على Windows وLinux. بطاقة RX 6500 XT غير مدرجة في قائمة ROCm، فراجع <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">وثائق GPU في Ollama</a> (قُرئت في 23 ديسمبر 2026) قبل الشراء.',
+            a: 'تذكر صفحتا NVIDIA <a href="https://www.nvidia.com/en-us/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">RTX 30 للحواسيب المحمولة</a> و<a href="https://www.nvidia.com/en-us/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">مقارنة السلسلة 16</a> (قُرئتا في 23 ديسمبر 2026) سعة 4 GB لبطاقة RTX 3050 Ti Laptop GPU، و4 أو 6 GB لبطاقة RTX 3050 Laptop GPU، و4 GB لبطاقتي GTX 1650 وGTX 1650 Super. يشترط Ollama مع بطاقات NVIDIA compute capability بقيمة 5.0 أو أعلى، ويذكر Vulkan طريقاً إلى بطاقات إضافية على Windows وLinux. بطاقة AMD RX 6500 XT غير مدرجة في قائمة ROCm، فراجع <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">وثائق GPU في Ollama</a> (قُرئت في 23 ديسمبر 2026) قبل الشراء.',
           },
           {
             q: 'هل يمكن لوضع CPU فقط تجاوز حد 4 GB VRAM؟',
@@ -1245,11 +1245,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يتسع Gemma 4 وQwen3.5 في 4 GB؟',
-            a: 'يتسع Qwen3.5 بنسختي 0.8B و2B براحة، ونسخة 4B (‏q4_K_M، ‏3.3 GB) على الحد. أما Gemma 4 E2B فلا يتسع: ملفه بصيغة q4_K_M حجمه 4.6 GB.',
+            a: 'يتسع Qwen3.5 بنسخة 0.8B (نحو 1.2-1.3 GB) ونسخة 2B بصيغة q4_K_M (‏1.9 GB) براحة؛ أما الوسم الافتراضي 2B فحجمه 2.7-3.1 GB، ونسخة 4B (‏q4_K_M، ‏3.3 GB) على الحد. أما Gemma 4 E2B فلا يتسع: ملفه بصيغة q4_K_M حجمه 4.6 GB.',
           },
           {
             q: 'ما حجم تنزيل Ollama نفسه؟',
-            a: 'يعتمد ذلك على المنصة. تذكر آخر نسخة من Ollama على GitHub، وهي v0.40.25 (نُشرت في 19 ديسمبر 2026)، ملف Ollama.dmg لنظام macOS بحجم 239 MB، وأرشيف Linux amd64 بحجم 1.8 GB، وملف OllamaSetup.exe لنظام Windows بحجم 2.1 GB (صفحة الإصدار على GitHub، قُرئت في 23 ديسمبر 2026). وتطلب وثائق Ollama لنظام Windows (قُرئت في 23 ديسمبر 2026) مساحة حرة لا تقل عن 4 GB لتثبيت الملفات التنفيذية، وكل نموذج تنزيل منفصل: من 0.3 GB (Gemma 3 270M) إلى 243 GB (Llama 3.1 405B). مع 4 GB VRAM اختر نماذج بحجم نحو 3 GB أو أقل.',
+            a: 'يعتمد ذلك على المنصة. تذكر آخر نسخة من Ollama على GitHub، وهي v0.40.25 (نُشرت في 19 ديسمبر 2026)، ملف Ollama.dmg لنظام macOS بحجم 239 MB، وأرشيف Linux amd64 بحجم 1.8 GB، وملف OllamaSetup.exe لنظام Windows بحجم 2.1 GB (<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">صفحة الإصدار على GitHub</a>، بالوحدات العشرية، قُرئت في 23 ديسمبر 2026). وتطلب <a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">وثائق Ollama لنظام Windows</a> (قُرئت في 23 ديسمبر 2026) مساحة حرة لا تقل عن 4 GB لتثبيت الملفات التنفيذية، وكل نموذج تنزيل منفصل: من 0.3 GB (Gemma 3 270M) إلى 243 GB (Llama 3.1 405B). مع 4 GB VRAM اختر نماذج بحجم نحو 3 GB أو أقل.',
           },
           {
             q: 'أي نموذج برمجة في Ollama يتسع في 4 GB VRAM؟',
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
   ko: {
     designSkin: 'hub',
     theme: 'Quantization & VRAM',
-    title: '4GB VRAM에 최적화된 Ollama 모델은?',
+    title: '4GB VRAM에서 쓸 수 있는 Ollama 모델은?',
     heroImage: '/images/best-ollama-models-4gb-vram-overview-hero-ko.webp',
     seoTitle: 'Ollama 4GB VRAM 모델 추천 (2026)',
     metaDescription: '4GB VRAM에는 Phi-4 Mini·Qwen3 4B(각 2.5GB), Qwen3.5 2B(1.9GB), Gemma 3 1B(0.8GB)가 들어갈 수 있습니다. Llama 3.1 8B는 불가.',
@@ -1287,11 +1287,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       '4GB GPU에는 4비트 양자화 기준 약 40억 파라미터까지의 모델이 들어갈 수 있습니다. Ollama 라이브러리(2026년 12월 23일에 읽음)에서 Phi-4 Mini와 Qwen3 4B는 각 2.5GB, Gemma 3 1B는 0.8GB이며, Llama 3.1 8B(4.9GB)는 들어가지 않습니다.',
     quickAnswerTop: {
       ko: {
-        question: '4GB VRAM에 최적화된 Ollama 모델은 무엇입니까?',
-        answer: '4GB VRAM에는 4비트 양자화 기준 약 40억 파라미터까지의 모델이 들어갑니다: Phi-4 Mini와 Qwen3 4B(각 ~2.5GB), Llama 3.2 3B(~2.0GB), Qwen3.5 2B(~1.9GB), Gemma 3 1B(~0.8GB). Llama 3.1 8B(~4.9GB)는 들어가지 않습니다.',
+        question: '4GB VRAM에서 쓸 수 있는 Ollama 모델은 무엇입니까?',
+        answer: '4GB VRAM에는 4비트 양자화 기준 약 40억 파라미터까지의 모델이 들어갈 수 있으며, 3-4B 파일은 한계선입니다: Phi-4 Mini와 Qwen3 4B(각 ~2.5GB), Llama 3.2 3B(~2.0GB), Qwen3.5 2B(~1.9GB), Gemma 3 1B(~0.8GB). Llama 3.1 8B(~4.9GB)는 들어가지 않습니다.',
         bullets: [
           'Phi-4 Mini와 Qwen3 4B: 여유를 남기는 최대 모델 (각 2.5GB)',
-          'Qwen3.5 2B: 최신 계열, 텍스트와 이미지 입력 (q4_K_M 기준 1.9GB)',
+          'Qwen3.5 2B: 4GB 미만으로 쓸 수 있는 최신 Qwen 계열, 텍스트와 이미지 입력 (q4_K_M 기준 1.9GB)',
           'Gemma 3 1B: 가장 작은 선택지 (0.8GB)',
         ],
         updatedDate: '2026-12',
@@ -1312,8 +1312,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       body1: {
         title: '4GB VRAM에 들어가는 모델',
         content: [
-          '<strong>4GB GPU에는 4비트 양자화 기준 약 40억 파라미터까지의 모델이 들어가며, 확인해야 할 숫자는 Ollama 다운로드 크기입니다.</strong> 모델에는 파일 크기에 더해 대화가 길어질수록 커지는 컨텍스트 캐시(KV 캐시) 공간이 필요합니다. 경험상 모델 전체를 GPU에 두려면 파일을 약 3GB 이하로 유지하십시오.',
-          'Phi-4 Mini와 Qwen3 4B는 표에서 이 여유를 남기는 가장 큰 모델이며 각 2.5GB입니다. Qwen3.5 2B는 최신 계열로 텍스트와 함께 이미지도 처리합니다. Gemma 3 1B와 Qwen3 1.7B는 작은 파일에 긴 컨텍스트가 필요할 때 적합합니다. 파일 크기는 <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama 모델 라이브러리</a>(2026년 12월 23일에 읽음) 기준이며, 속도는 GPU에 따라 달라 초당 토큰 수치는 싣지 않았습니다. 이 크기에서는 최신 세대가 대체하지 못합니다. Qwen3.6과 Qwen3.8 모두 27B(17-19GB)부터 시작하고, Qwen4(qwen4:35b-a3b)는 다운로드가 37GB이며, Gemma 4에는 4.3GB보다 작은 다운로드가 없습니다.',
+          '<strong>4GB GPU에는 4비트 양자화 기준 약 40억 파라미터까지의 모델이 들어갈 수 있고 3-4B 파일은 한계선이며, 확인해야 할 숫자는 Ollama 다운로드 크기입니다.</strong> 모델에는 파일 크기에 더해 대화가 길어질수록 커지는 컨텍스트 캐시(KV 캐시) 공간이 필요합니다. 경험상 모델 전체를 GPU에 두려면 파일을 약 3GB 이하로 유지하십시오.',
+          'Phi-4 Mini와 Qwen3 4B는 표에서 이 여유를 남기는 가장 큰 모델이며 각 2.5GB입니다. Qwen3.5 2B는 4GB 미만으로 쓸 수 있는 최신 Qwen 계열로 텍스트와 함께 이미지도 처리합니다. Gemma 3 1B와 Qwen3 1.7B는 작은 파일이 필요할 때 적합하며 컨텍스트는 각각 32K와 40K입니다. 파일 크기는 <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama 모델 라이브러리</a>(2026년 12월 23일에 읽음) 기준이며, 속도는 GPU에 따라 달라 초당 토큰 수치는 싣지 않았습니다. 이 크기에서는 최신 세대가 대체하지 못합니다. Qwen3.6과 Qwen3.8 모두 27B(17-19GB)부터 시작하고, Qwen4(qwen4:35b-a3b)는 다운로드가 37GB이며, Gemma 4에는 4.3GB보다 작은 다운로드가 없습니다.',
         ],
         columns: ['모델', 'Ollama 태그', '파일 크기', '비고'],
         rows: [
@@ -1326,7 +1326,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '모델': 'Gemma 3 1B', 'Ollama 태그': 'gemma3:1b', '파일 크기': '0.8GB', '비고': '이 표에서 가장 작은 선택지' },
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: '4GB VRAM에는 Phi-4 Mini(2.5GB), Qwen3 4B(2.5GB), Llama 3.2 3B(2.0GB), Qwen3.5 2B(1.9GB), Gemma 3 1B(0.8GB)가 4비트로 들어가며, Llama 3.1 8B(4.9GB)는 들어가지 않습니다.' },
+          { type: 'one-sentence', text: '4GB VRAM에는 Phi-4 Mini(2.5GB), Qwen3 4B(2.5GB), Llama 3.2 3B(2.0GB), Qwen3.5 2B(1.9GB), Gemma 3 1B(0.8GB)가 4비트로 들어갈 수 있으며, Llama 3.1 8B(4.9GB)는 들어가지 않습니다.' },
           { type: 'plain-terms', text: 'GPU가 4GB라면 다운로드가 약 3GB 이하인 모델을 고르고 phi4-mini나 qwen3:4b부터 시작하십시오. 8B 모델에는 6GB 이상의 카드가 필요합니다.' },
         ],
       },
@@ -1366,7 +1366,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'ollama ps — PROCESSOR가 "100% GPU"이면 모델이 전부 VRAM에 있습니다',
           'num_ctx — 컨텍스트 윈도우는 VRAM이 허용하는 만큼만 늘리십시오',
-          'OLLAMA_FLASH_ATTENTION=1 — Flash Attention을 켭니다. Ollama FAQ에 따르면 컨텍스트가 길어질 때 메모리 사용을 크게 줄일 수 있습니다',
+          'OLLAMA_FLASH_ATTENTION=1 — Flash Attention을 강제로 켭니다. Ollama FAQ에 따르면 백엔드와 장치가 지원하면 이미 자동으로 사용되며, 컨텍스트가 길어질 때 메모리 사용을 크게 줄일 수 있습니다',
           'OLLAMA_KV_CACHE_TYPE=q8_0 — Ollama FAQ에 따르면 기본값 f16의 약 절반 캐시 메모리를 쓰며 정밀도 손실은 매우 작습니다. Flash Attention이 필요합니다',
         ],
       },
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '4GB VRAM을 갖춘 GPU는 어떤 것이 있습니까(RTX 3050 Laptop, GTX 1650 등)?',
-            a: 'NVIDIA 제품 페이지(2026년 12월 23일에 읽음)에는 RTX 3050 Ti Laptop GPU가 4GB, RTX 3050 Laptop GPU가 4GB 또는 6GB, GTX 1650과 GTX 1650 Super가 4GB로 나와 있으며, AMD RX 6500 XT도 4GB 제품이 판매됩니다. Ollama는 NVIDIA의 compute capability 5.0 이상을 요구하고, Windows와 Linux에서 추가 GPU를 쓰는 방법으로 Vulkan을 안내합니다. RX 6500 XT는 ROCm 지원 목록에 없으므로 구매 전에 <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama GPU 문서</a>(2026년 12월 23일에 읽음)를 확인하십시오.',
+            a: 'NVIDIA의 <a href="https://www.nvidia.com/ko-kr/geforce/laptops/30-series/" class="text-primary hover:underline" rel="noopener">RTX 30 시리즈 노트북 페이지</a>와 <a href="https://www.nvidia.com/ko-kr/geforce/graphics-cards/compare/?section=compare-16" class="text-primary hover:underline" rel="noopener">16 시리즈 비교 페이지</a>(2026년 12월 23일에 읽음)에는 RTX 3050 Ti Laptop GPU가 4GB, RTX 3050 Laptop GPU가 4GB 또는 6GB, GTX 1650과 GTX 1650 Super가 4GB로 나와 있습니다. Ollama는 NVIDIA의 compute capability 5.0 이상을 요구하고, Windows와 Linux에서 추가 GPU를 쓰는 방법으로 Vulkan을 안내합니다. AMD RX 6500 XT는 ROCm 지원 목록에 없으므로 구매 전에 <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener">Ollama GPU 문서</a>(2026년 12월 23일에 읽음)를 확인하십시오.',
           },
           {
             q: 'CPU 전용 모드로 4GB VRAM 제한을 우회할 수 있습니까?',
@@ -1404,11 +1404,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Gemma 4와 Qwen3.5는 4GB에 들어갑니까?',
-            a: 'Qwen3.5 0.8B와 2B는 여유 있게 들어가고, 4B(q4_K_M, 3.3GB)는 한계선입니다. Gemma 4 E2B는 q4_K_M 파일이 4.6GB라서 들어가지 않습니다.',
+            a: 'Qwen3.5 0.8B(약 1.2-1.3GB)와 q4_K_M 형식의 2B(1.9GB)는 여유 있게 들어갑니다. 기본 2B 태그는 2.7-3.1GB이고, 4B(q4_K_M, 3.3GB)는 한계선입니다. Gemma 4 E2B는 q4_K_M 파일이 4.6GB라서 들어가지 않습니다.',
           },
           {
             q: 'Ollama 자체의 다운로드 크기는 얼마입니까?',
-            a: '플랫폼에 따라 다릅니다. GitHub의 최신 Ollama 릴리스 v0.40.25(2026년 12월 19일 게시)에는 macOS용 Ollama.dmg 239MB, Linux amd64 아카이브 1.8GB, Windows용 OllamaSetup.exe 2.1GB가 올라와 있습니다(GitHub 릴리스 페이지, 2026년 12월 23일에 읽음). Ollama의 Windows 문서(2026년 12월 23일에 읽음)는 바이너리 설치에 4GB 이상의 여유 공간을 요구하며, 모델은 각각 별도 다운로드로 0.3GB(Gemma 3 270M)부터 243GB(Llama 3.1 405B)까지 있습니다. 4GB VRAM이라면 약 3GB 이하의 모델을 고르십시오.',
+            a: '플랫폼에 따라 다릅니다. GitHub의 최신 Ollama 릴리스 v0.40.25(2026년 12월 19일 게시)에는 macOS용 Ollama.dmg 239MB, Linux amd64 아카이브 1.8GB, Windows용 OllamaSetup.exe 2.1GB가 올라와 있습니다(<a href="https://github.com/ollama/ollama/releases/tag/v0.40.25" class="text-primary hover:underline" rel="noopener">GitHub 릴리스 페이지</a>, 십진 단위, 2026년 12월 23일에 읽음). <a href="https://docs.ollama.com/windows" class="text-primary hover:underline" rel="noopener">Ollama의 Windows 문서</a>(2026년 12월 23일에 읽음)는 바이너리 설치에 4GB 이상의 여유 공간을 요구하며, 모델은 각각 별도 다운로드로 0.3GB(Gemma 3 270M)부터 243GB(Llama 3.1 405B)까지 있습니다. 4GB VRAM이라면 약 3GB 이하의 모델을 고르십시오.',
           },
           {
             q: '4GB VRAM에 들어가는 Ollama 코딩 모델은 무엇입니까?',
