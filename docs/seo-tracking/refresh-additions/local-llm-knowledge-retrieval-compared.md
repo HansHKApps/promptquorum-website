@@ -1,0 +1,1243 @@
+
+## 2026-12-23 (vs origin/main)
+-  : r.name} — ${formatDisplayDate(r.date, lang)}${r.archived ? 
+- Tools that let a local model work with your own documents fall into five different kinds — RAG frameworks and pipelines, document and PDF chat apps, vector databases, notes-app integrations, and local search and research tools — and no single feature list compares them fairly. This guide compares ${
+- Compare ${KR_TOTAL} local RAG frameworks, document chat apps, vector databases, notes plugins and search tools by kind: licenses, Docker, API, local LLMs.
+- **PromptQuorum's directory lists ${KR_TOTAL} local knowledge and retrieval tools in five kinds that need separate comparison: RAG frameworks, document chat apps, vector databases, notes integrations and local search.** Pick a kind first, then compare the tools in that kind in the table below.
+- GitHub Projects With No Update in 90 Days
+- How PromptQuorum Compared
+- What the Table Does Not Cover: Retrieval Basics
+- Licenses: Read the File Before You Assume "Free"
+- The table is generated from each tool's record, which is based on its official README or website; a dash means "not stated in the documentation", not "no".
+- According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only). ${QUIET_COUNT} GitHub-hosted tools in the table show no update in the 90 days before that date and are listed in the next section.
+- Among the vector databases, ${VEC.hybridSearch} of ${KR_VECTOR_DATABASES} document hybrid search and ${VEC.metadataFilter} of ${KR_VECTOR_DATABASES} document metadata filtering; among the RAG frameworks, ${RAGF.visualBuilder} document a visual builder and ${RAGF.localLlm} document local-LLM support.
+- GitHub Projects With No Update in 90 Days
+- PromptQuorum read the GitHub pages of these projects on 23 December 2026. Each date is the latest release or code push recorded in the PromptQuorum directory. A project with no update since then may be unmaintained, so check its repository before you rely on it. ${QUIET_COUNT} GitHub-hosted tools in
+- How PromptQuorum Compared
+- Each tool's facts — price, license, platforms, hardware needs and category-specific attributes — are stored once, in that tool's directory record. The comparison table below is generated from those records, and the tool's own review draws on the same record, so both rest on one data source.
+- Category-specific attributes (for example local-LLM support or hybrid search) were read from each project's official README or website and follow the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, an ente
+- **License.** According to their license files, read on 23 December 2026, Chroma, Milvus and Qdrant are Apache-2.0; for Weaviate, source code outside the "wl" directory is BSD-3-Clause and code inside it is available only under a separate enterprise license.
+- What the Table Does Not Cover: Retrieval Basics
+- **Hybrid search and fusion.** According to their documentation, read on 23 December 2026, [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combines a vector search with a keyword (BM25F) search, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) describes fusing dense an
+- **Embedding model and language.** The embedding model is a separate choice from the tool. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, the model can support more than 100 working languages and lists the MIT license. PromptQuorum did not tes
+- **Chunking and document parsing.** How a tool parses files and splits them into chunks can change what is retrieved. According to the [RAGFlow README](https://github.com/infiniflow/ragflow), read on 23 December 2026, RAGFlow offers template-based chunking and a visualization of text chunking that al
+- **Quality on your own documents.** The [Ragas README](https://github.com/explodinggradients/ragas), read on 23 December 2026, describes objective metrics and test-data generation for evaluating LLM applications. PromptQuorum has not run Ragas or any other evaluation on the listed tools. A small ques
+- **Network traffic.** "Local" describes where the model and the index run, not which connections a tool makes. Read each tool's documentation for model downloads, telemetry, hosted APIs and the network address its server listens on. PromptQuorum did not measure the network traffic of the listed tools
+- Licenses: Read the File Before You Assume "Free"
+- PromptQuorum read the LICENSE files of the four projects below on 23 December 2026. This is not legal advice; read the full file before you use a tool commercially.
+- **Dify.** According to its [LICENSE file](https://github.com/langgenius/dify/blob/main/LICENSE), Dify is licensed under "a modified version of the Apache License 2.0" with additional conditions. The file says a commercial license must be obtained if you operate a multi-tenant environment from the so
+- **FastGPT.** According to its [LICENSE file](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT is licensed under the Apache License 2.0 with additional conditions: a commercial license from the producer is required if you operate a multi-tenant SaaS service similar to FastGPT from the s
+- **Onyx.** According to its [LICENSE file](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), content under the "ee" directories is licensed under the Onyx Enterprise License, and content outside those directories is available under the "MIT Expat" license.
+- **Weaviate.** According to its [LICENSE file](https://github.com/weaviate/weaviate/blob/main/LICENSE), source code outside the "wl" directory is licensed under the BSD-3-Clause License, and code inside "wl" is available only under a separate enterprise license.
+- Dashes are gaps in the documentation PromptQuorum read, not negative findings. Some tools may support a feature their README does not mention.
+- According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only), so they no longer accept changes. Check each tool's review before choosing it for a new project.
+- Tools change quickly. Each tool's review states the version it covers, and this guide is refreshed when a review is.
+- Should I build my own RAG pipeline or use a packaged tool?
+- It depends on what you need to deliver. A document chat app is a ready-made application for asking questions about your files; a framework plus a vector database is one route when retrieval has to be built into your own product, and then you also take on parsing, evaluation and upkeep. PromptQuorum 
+- Which of these tools document knowledge-graph or GraphRAG features?
+- According to their READMEs, read on 23 December 2026, [cognee](https://github.com/topoteretes/cognee) describes turning documents, code and conversations into a self-hosted knowledge graph, and [RAGFlow](https://github.com/infiniflow/ragflow) lists a "Knowledge Compilation" feature that generates st
+- Do these tools work with German, Japanese or Korean documents?
+- The table does not say, because it has no language attribute. Support depends mainly on the embedding model and the LLM you connect, not on the tool alone. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, that model can support more than 100 wo
+- GitHub repository pages of the listed GitHub-hosted projects, read on 23 December 2026.
+- LICENSE files of [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) and [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), read on 23 December 2
+- Documentation on hybrid search from [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) and [Milvus](https://milvus.io/docs/multi-vector-search.md), read on 23 December 2026.
+- Model card of [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) and READMEs of [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) and [Ragas](https://github.com/explodinggradients/ragas), read on 23 December 2026.
+- [Best Local RAG Tools](/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain and vector databases in one guide.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — a head-to-head comparison of three document chat tools.
+- Tools, mit denen ein lokales Modell mit den eigenen Dokumenten arbeitet, lassen sich in fünf verschiedene Arten einteilen — RAG-Frameworks und -Pipelines, Dokumenten- und PDF-Chat-Apps, Vektordatenbanken, Notiz-App-Integrationen sowie lokale Such- und Recherche-Tools — und keine einzelne Funktionsli
+- ${KR_TOTAL} lokale RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Plugins und Suchtools nach Art verglichen: Lizenzen, Docker, API, lokale LLMs.
+- **Im PromptQuorum-Verzeichnis gibt es ${KR_TOTAL} lokale Wissens- und Retrieval-Tools in fünf Arten, die getrennt verglichen werden müssen: RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche.** Wählen Sie zuerst eine Art und vergleichen Sie dann die Tools d
+- GitHub-Projekte ohne Update seit 90 Tagen
+- So hat PromptQuorum verglichen
+- Was die Tabelle nicht abdeckt: Retrieval-Grundlagen
+- Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen
+- Die Tabelle wird aus dem Datensatz jedes Tools erzeugt, der auf dessen offizieller README oder Website beruht; ein Strich bedeutet „in der Dokumentation nicht genannt“, nicht „nein“.
+- Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar). ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle zeigen in den 90 Tagen vor diesem Datum kein Update und stehen im nächsten Abschnitt.
+- Jeder Toolname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.
+- Unter den Vektordatenbanken dokumentieren ${VEC.hybridSearch} von ${KR_VECTOR_DATABASES} die Hybridsuche und ${VEC.metadataFilter} von ${KR_VECTOR_DATABASES} die Metadatenfilterung; unter den RAG-Frameworks dokumentieren ${RAGF.visualBuilder} einen visuellen Builder und ${RAGF.localLlm} die Unterstü
+- GitHub-Projekte ohne Update seit 90 Tagen
+- PromptQuorum hat die GitHub-Seiten dieser Projekte am 23. Dezember 2026 gelesen. Das Datum ist jeweils die jüngste Veröffentlichung oder der jüngste Code-Push, wie im PromptQuorum-Verzeichnis erfasst. Ein Projekt ohne Update seitdem wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository,
+- So hat PromptQuorum verglichen
+- Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und kategoriespezifische Merkmale — sind einmal im Verzeichnis-Datensatz des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und die Rezension des Tools stützt sich auf denselben Datensatz;
+- Kategoriespezifische Merkmale (zum Beispiel Unterstützung lokaler LLMs oder Hybridsuche) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und folgen dem dortigen Wortlaut. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Aussage einges
+- In der Tabelle stehen nur Tools mit eigener PromptQuorum-Rezension. Der Vergleich listet Tools, die auf der eigenen Hardware laufen oder selbst gehostet werden können; er bildet keine Rangfolge, weil das passende Tool von Ihrer Anforderung abhängt.
+- Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um den vollständigen PromptQuorum-Rezension zu öffnen.
+- **Lizenz.** Laut den Lizenzdateien (gelesen am 23. Dezember 2026) stehen Chroma, Milvus und Qdrant unter Apache-2.0; bei Weaviate steht Quellcode außerhalb des Verzeichnisses „wl“ unter BSD-3-Clause, Code innerhalb davon nur unter einer gesonderten Enterprise-Lizenz.
+- Was die Tabelle nicht abdeckt: Retrieval-Grundlagen
+- **Hybridsuche und Fusion.** Laut ihrer Dokumentation (gelesen am 23. Dezember 2026) kombiniert [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) eine Vektorsuche mit einer Schlüsselwortsuche (BM25F), beschreibt [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) das Zusamm
+- **Embedding-Modell und Sprache.** Das Embedding-Modell ist eine eigene Entscheidung neben dem Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell mehr als 100 Arbeitssprachen unterstützen und nennt die MIT-Lizenz. PromptQuor
+- **Chunking und Dokumentenanalyse.** Wie ein Tool Dateien analysiert und in Chunks teilt, kann verändern, was abgerufen wird. Laut der [RAGFlow-README](https://github.com/infiniflow/ragflow) (gelesen am 23. Dezember 2026) bietet RAGFlow vorlagenbasiertes Chunking und eine Visualisierung des Text-Chun
+- **Qualität an den eigenen Dokumenten.** Die [Ragas-README](https://github.com/explodinggradients/ragas) (gelesen am 23. Dezember 2026) beschreibt objektive Metriken und die Erzeugung von Testdaten zur Bewertung von LLM-Anwendungen. PromptQuorum hat Ragas oder eine andere Bewertung für die aufgeführt
+- **Netzwerkverkehr.** „Lokal“ beschreibt, wo Modell und Index laufen, nicht, welche Verbindungen ein Tool aufbaut. Lesen Sie in der Dokumentation jedes Tools nach Modell-Downloads, Telemetrie, gehosteten APIs und der Netzwerkadresse, auf der sein Server lauscht. PromptQuorum hat den Netzwerkverkehr d
+- Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen
+- PromptQuorum hat die LICENSE-Dateien der vier folgenden Projekte am 23. Dezember 2026 gelesen. Das ist keine Rechtsberatung; lesen Sie die vollständige Datei, bevor Sie ein Tool geschäftlich einsetzen.
+- **Dify.** Laut der [LICENSE-Datei](https://github.com/langgenius/dify/blob/main/LICENSE) steht Dify unter „a modified version of the Apache License 2.0“ mit zusätzlichen Bedingungen. Danach ist eine kommerzielle Lizenz nötig, wenn Sie ohne schriftliche Genehmigung von Dify aus dem Quellcode eine Mul
+- **FastGPT.** Laut der [LICENSE-Datei](https://github.com/labring/FastGPT/blob/main/LICENSE) steht FastGPT unter der Apache License 2.0 mit zusätzlichen Bedingungen: Eine kommerzielle Lizenz des Herstellers ist nötig, wenn Sie ohne schriftliche Genehmigung aus dem Quellcode einen Multi-Tenant-SaaS-Di
+- **Onyx.** Laut der [LICENSE-Datei](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) steht der Inhalt der „ee“-Verzeichnisse unter der Onyx Enterprise License; der Inhalt außerhalb dieser Verzeichnisse ist unter der „MIT Expat“-Lizenz verfügbar.
+- **Weaviate.** Laut der [LICENSE-Datei](https://github.com/weaviate/weaviate/blob/main/LICENSE) steht Quellcode außerhalb des Verzeichnisses „wl“ unter der BSD-3-Clause-Lizenz; Code innerhalb von „wl“ ist nur unter einer gesonderten Enterprise-Lizenz erhältlich.
+- Striche sind Lücken in der Dokumentation, die PromptQuorum gelesen hat, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt.
+- Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar) und nehmen daher keine Änderungen mehr an. Prüfen Sie die Rezension des jeweiligen Tools, bevor Sie es für ein neues Projekt wählen.
+- Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, auf die sie sich bezieht, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts diese Angabe nicht nennt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder dessen Repository.
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Sollte ich eine eigene RAG-Pipeline bauen oder ein fertiges Tool nutzen?
+- Das hängt davon ab, was Sie liefern müssen. Eine Dokumenten-Chat-App ist eine fertige Anwendung, mit der Sie Fragen zu Ihren Dateien stellen; ein Framework plus Vektordatenbank ist ein Weg, wenn Retrieval in Ihr eigenes Produkt eingebaut werden muss — dann übernehmen Sie auch Parsing, Bewertung und 
+- Welche dieser Tools dokumentieren Wissensgraphen oder GraphRAG?
+- Laut ihren READMEs (gelesen am 23. Dezember 2026) beschreibt [cognee](https://github.com/topoteretes/cognee), wie aus Dokumenten, Code und Gesprächen ein selbst gehosteter Wissensgraph entsteht, und [RAGFlow](https://github.com/infiniflow/ragflow) nennt eine Funktion „Knowledge Compilation“, die unt
+- Funktionieren diese Tools mit deutschen Dokumenten?
+- Die Tabelle gibt das nicht an, weil sie kein Sprachmerkmal enthält. Die Unterstützung hängt vor allem vom Embedding-Modell und vom angebundenen LLM ab, nicht allein vom Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell meh
+- Die offizielle README oder Website jedes Tools, aufgeführt in der PromptQuorum-Rezension des jeweiligen Tools (verlinkt aus der Vergleichstabelle).
+- GitHub-Repository-Seiten der aufgeführten, auf GitHub gehosteten Projekte, gelesen am 23. Dezember 2026.
+- LICENSE-Dateien von [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) und [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), gelesen am 23. Dez
+- Dokumentation zur Hybridsuche von [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) und [Milvus](https://milvus.io/docs/multi-vector-search.md), gelesen am 23. Dezember 2026.
+- Modellkarte von [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) sowie READMEs von [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) und [Ragas](https://github.com/explodinggradients/ragas), gelesen am 23. Dezember 2026.
+- [Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain und Vektordatenbanken in einem Leitfaden.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — ein direkter Vergleich von drei Dokumenten-Chat-Tools.
+- Les outils qui permettent à un modèle local de travailler avec vos propres documents se répartissent en cinq types différents — frameworks et pipelines RAG, applications de chat avec documents et PDF, bases de données vectorielles, intégrations aux applications de notes, et outils de recherche local
+- Comparez ${KR_TOTAL} frameworks RAG, chats avec documents, bases vectorielles, plugins de notes et outils de recherche locaux : licences, Docker, API, LLM locaux.
+- **L'annuaire PromptQuorum recense ${KR_TOTAL} outils locaux de connaissance et de recherche en cinq types à comparer séparément : frameworks RAG, chat avec documents, bases vectorielles, intégrations de notes et recherche locale.** Choisissez un type, puis comparez ses outils dans le tableau ci-dess
+- Projets GitHub sans mise à jour depuis 90 jours
+- Méthode de comparaison de PromptQuorum
+- Ce que le tableau ne couvre pas : bases de la recherche
+- Licences : lisez le fichier avant de supposer « gratuit »
+- Le tableau est généré à partir de la fiche de chaque outil, établie d'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », et non « non ».
+- Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule). ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'affichent aucune mise à jour dans les 90 jours précédant cette date ; ils sont listés dans la section suivante.
+- Parmi les bases vectorielles, ${VEC.hybridSearch} sur ${KR_VECTOR_DATABASES} documentent la recherche hybride et ${VEC.metadataFilter} sur ${KR_VECTOR_DATABASES} le filtrage par métadonnées ; parmi les frameworks RAG, ${RAGF.visualBuilder} documentent un constructeur visuel et ${RAGF.localLlm} la pr
+- Projets GitHub sans mise à jour depuis 90 jours
+- PromptQuorum a lu les pages GitHub de ces projets le 23 décembre 2026. Chaque date correspond à la dernière version publiée ou au dernier push de code enregistré dans l'annuaire PromptQuorum. Un projet sans mise à jour depuis cette date peut ne plus être maintenu : consultez son dépôt avant de vous 
+- Méthode de comparaison de PromptQuorum
+- Les informations de chaque outil — prix, licence, plateformes, besoins matériels et attributs propres à sa catégorie — sont stockées une seule fois, dans la fiche de l'outil dans l'annuaire. Le tableau comparatif ci-dessous est généré à partir de ces fiches, et l'avis de l'outil s'appuie sur la même
+- Les attributs propres à chaque catégorie (par exemple la prise en charge des LLM locaux ou la recherche hybride) ont été repris du README ou du site officiel de chaque projet, en suivant la formulation exacte qui s'y trouve. Lorsque la documentation est muette, le tableau affiche un tiret plutôt que
+- **Licence.** Selon leurs fichiers de licence (lus le 23 décembre 2026), Chroma, Milvus et Qdrant sont sous Apache-2.0 ; pour Weaviate, le code source situé en dehors du répertoire « wl » est sous BSD-3-Clause et le code à l'intérieur n'est disponible que sous une licence entreprise distincte.
+- Ce que le tableau ne couvre pas : bases de la recherche
+- **Recherche hybride et fusion.** Selon leur documentation (lue le 23 décembre 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combine une recherche vectorielle et une recherche par mots-clés (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) décrit la fu
+- **Modèle d'embedding et langue.** Le modèle d'embedding est un choix distinct de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prendre en charge plus de 100 langues de travail et indique la licence MIT. PromptQuorum n'a 
+- **Découpage et analyse des documents.** La façon dont un outil analyse les fichiers et les découpe en segments peut modifier ce qui est retrouvé. Selon le [README de RAGFlow](https://github.com/infiniflow/ragflow) (lu le 23 décembre 2026), RAGFlow propose un découpage par modèles et une visualisatio
+- **Qualité sur vos propres documents.** Le [README de Ragas](https://github.com/explodinggradients/ragas) (lu le 23 décembre 2026) décrit des métriques objectives et la génération de données de test pour évaluer des applications LLM. PromptQuorum n'a exécuté ni Ragas ni aucune autre évaluation sur le
+- **Trafic réseau.** « Local » décrit l'endroit où tournent le modèle et l'index, pas les connexions qu'un outil établit. Consultez la documentation de chaque outil pour les téléchargements de modèles, la télémétrie, les API hébergées et l'adresse réseau sur laquelle son serveur écoute. PromptQuorum n
+- Licences : lisez le fichier avant de supposer « gratuit »
+- PromptQuorum a lu les fichiers LICENSE des quatre projets ci-dessous le 23 décembre 2026. Il ne s'agit pas d'un conseil juridique ; lisez le fichier complet avant d'utiliser un outil à titre commercial.
+- **Dify.** Selon son [fichier LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify est placé sous « a modified version of the Apache License 2.0 » avec des conditions supplémentaires. Le fichier indique qu'une licence commerciale est nécessaire si vous exploitez un environnement multi
+- **FastGPT.** Selon son [fichier LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT est placé sous Apache License 2.0 avec des conditions supplémentaires : une licence commerciale du producteur est requise si vous exploitez, à partir du code source et sans autorisation écrite, un
+- **Onyx.** Selon son [fichier LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), le contenu des répertoires « ee » relève de l'Onyx Enterprise License, et le contenu situé en dehors de ces répertoires est disponible sous la licence « MIT Expat ».
+- **Weaviate.** Selon son [fichier LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), le code source situé en dehors du répertoire « wl » est sous licence BSD-3-Clause, et le code à l'intérieur de « wl » n'est disponible que sous une licence entreprise distincte.
+- Les tirets correspondent à des lacunes dans la documentation lue par PromptQuorum, pas à des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ne mentionne pas.
+- Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule) et n'acceptent donc plus de modifications. Consultez l'avis de chaque outil avant de le choisir pour un nouveau projet.
+- Les outils évoluent vite. L'avis de chaque outil indique la version qu'il couvre, et ce guide est actualisé lorsqu'un avis l'est.
+- Dois-je construire mon propre pipeline RAG ou utiliser un outil prêt à l'emploi ?
+- Cela dépend de ce que vous devez livrer. Une application de chat avec documents est une application prête à l'emploi pour poser des questions sur vos fichiers ; un framework associé à une base vectorielle est une voie possible lorsque la recherche doit être intégrée à votre propre produit, et vous p
+- Lesquels de ces outils documentent des graphes de connaissances ou GraphRAG ?
+- Selon leurs README (lus le 23 décembre 2026), [cognee](https://github.com/topoteretes/cognee) décrit la transformation de documents, de code et de conversations en un graphe de connaissances auto-hébergé, et [RAGFlow](https://github.com/infiniflow/ragflow) présente une fonction « Knowledge Compilati
+- Ces outils fonctionnent-ils avec des documents en français ?
+- Le tableau ne l'indique pas, car il n'a pas d'attribut de langue. La prise en charge dépend surtout du modèle d'embedding et du LLM que vous connectez, pas seulement de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prend
+- Pages GitHub des projets listés hébergés sur GitHub, lues le 23 décembre 2026.
+- Fichiers LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) et [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lus le 23 décembre 
+- Documentation sur la recherche hybride de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) et [Milvus](https://milvus.io/docs/multi-vector-search.md), lue le 23 décembre 2026.
+- Fiche du modèle [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) et README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) et [Ragas](https://github.com/explodinggradients/ragas), lus le 23 décembre 2026.
+- [Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain et bases vectorielles dans un seul guide.
+- [AnythingLLM, PrivateGPT et Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — une comparaison directe de trois outils de chat avec documents.
+- Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks y pipelines RAG, apps de chat con documentos y PDF, bases de datos vectoriales, integraciones con apps de notas y herramientas locales de búsqueda e investigación — y ninguna
+- Compara ${KR_TOTAL} frameworks RAG, chats con documentos, bases vectoriales, plugins de notas y búsqueda locales por tipo: licencias, Docker, API y LLM locales.
+- **El directorio de PromptQuorum recoge ${KR_TOTAL} herramientas locales de conocimiento y recuperación en cinco tipos que se comparan por separado: frameworks RAG, chat con documentos, bases vectoriales, integraciones con notas y búsqueda local.** Elige un tipo y compara sus herramientas en la tabla
+- Proyectos de GitHub sin actualización en 90 días
+- Cómo comparó PromptQuorum
+- Lo que la tabla no cubre: fundamentos de la recuperación
+- Licencias: lee el archivo antes de suponer «gratis»
+- Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks RAG, apps de chat con documentos, bases de datos vectoriales, integraciones con notas y búsqueda local — por eso las ${KR_TOTAL} herramientas del directorio de PromptQuorum s
+- La tabla se genera a partir del registro de cada herramienta, basado en su README o sitio oficial; un guion significa «no indicado en la documentación», no «no».
+- Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura). ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no muestran ninguna actualización en los 90 días anteriores a esa fecha y se listan en la sección siguiente.
+- Cada nombre de herramienta de la tabla enlaza con su propia reseña en PromptQuorum, donde se explican la instalación y los límites.
+- Entre las bases de datos vectoriales, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentan búsqueda híbrida y ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtrado por metadatos; entre los frameworks RAG, ${RAGF.visualBuilder} documentan un constructor visual y ${RAGF.localLlm} compatibilidad
+- Proyectos de GitHub sin actualización en 90 días
+- PromptQuorum leyó las páginas de GitHub de estos proyectos el 23 de diciembre de 2026. Cada fecha es la última versión publicada o el último push de código registrado en el directorio de PromptQuorum. Un proyecto sin actualizaciones desde entonces puede estar abandonado: revisa su repositorio antes 
+- Cómo comparó PromptQuorum
+- Los datos de cada herramienta — precio, licencia, plataformas, requisitos de hardware y atributos específicos de su categoría — se guardan una sola vez, en el registro de esa herramienta en el directorio. La tabla comparativa de abajo se genera a partir de esos registros, y la reseña de la herramien
+- Los atributos específicos de cada categoría (por ejemplo, la compatibilidad con LLM locales o la búsqueda híbrida) se leyeron en el README o en el sitio web oficial de cada proyecto y siguen la redacción exacta de allí. Cuando la documentación no dice nada, la tabla muestra un guion en lugar de adiv
+- En la tabla solo figuran herramientas con reseña propia en PromptQuorum. La comparativa incluye herramientas que se ejecutan en tu propio hardware o que puedes autoalojar; no las clasifica en un ranking, porque la adecuada depende de tu restricción.
+- Elige abajo un tipo de herramienta y lee la fila de izquierda a derecha. Haz clic en el nombre de una herramienta para abrir su reseña completa en PromptQuorum.
+- **Licencia.** Según sus archivos de licencia (leídos el 23 de diciembre de 2026), Chroma, Milvus y Qdrant son Apache-2.0; en Weaviate, el código fuente fuera del directorio «wl» es BSD-3-Clause y el código dentro solo está disponible con una licencia empresarial aparte.
+- Lo que la tabla no cubre: fundamentos de la recuperación
+- **Búsqueda híbrida y fusión.** Según su documentación (leída el 23 de diciembre de 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina una búsqueda vectorial con una búsqueda por palabras clave (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) descr
+- **Modelo de embeddings e idioma.** El modelo de embeddings es una decisión distinta de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), el modelo puede admitir más de 100 idiomas de trabajo e indica la licencia MIT. Promp
+- **Fragmentación y análisis de documentos.** La forma en que una herramienta analiza los archivos y los divide en fragmentos puede cambiar lo que se recupera. Según el [README de RAGFlow](https://github.com/infiniflow/ragflow) (leído el 23 de diciembre de 2026), RAGFlow ofrece fragmentación basada en
+- **Calidad con tus propios documentos.** El [README de Ragas](https://github.com/explodinggradients/ragas) (leído el 23 de diciembre de 2026) describe métricas objetivas y la generación de datos de prueba para evaluar aplicaciones LLM. PromptQuorum no ha ejecutado Ragas ni ninguna otra evaluación en 
+- **Tráfico de red.** «Local» describe dónde se ejecutan el modelo y el índice, no las conexiones que establece una herramienta. Consulta la documentación de cada herramienta sobre descargas de modelos, telemetría, API alojadas y la dirección de red en la que escucha su servidor. PromptQuorum no midió
+- Licencias: lee el archivo antes de suponer «gratis»
+- PromptQuorum leyó los archivos LICENSE de los cuatro proyectos siguientes el 23 de diciembre de 2026. Esto no es asesoramiento jurídico; lee el archivo completo antes de usar una herramienta con fines comerciales.
+- **Dify.** Según su [archivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify tiene licencia «a modified version of the Apache License 2.0» con condiciones adicionales. El archivo indica que se necesita una licencia comercial si operas un entorno multiinquilino a partir del código
+- **FastGPT.** Según su [archivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT tiene licencia Apache License 2.0 con condiciones adicionales: se requiere una licencia comercial del productor si operas, a partir del código fuente y sin autorización escrita, un servicio SaaS mu
+- **Onyx.** Según su [archivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), el contenido de los directorios «ee» tiene licencia Onyx Enterprise License, y el contenido fuera de esos directorios está disponible con la licencia «MIT Expat».
+- **Weaviate.** Según su [archivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), el código fuente fuera del directorio «wl» tiene licencia BSD-3-Clause, y el código dentro de «wl» solo está disponible con una licencia empresarial aparte.
+- Los guiones son lagunas en la documentación que leyó PromptQuorum, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README no menciona.
+- Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura), por lo que ya no aceptan cambios. Consulta la reseña de cada herramienta antes de elegirla para un proyecto nuevo.
+- Las herramientas cambian rápido. La reseña de cada herramienta indica la versión que cubre, y esta guía se actualiza cuando se actualiza una reseña.
+- Significa que la documentación del propio proyecto no indica ese atributo. No significa que la función no exista; consulta la reseña de la herramienta o su repositorio.
+- Se actualiza dos veces al año y cada vez que se actualiza la reseña de alguna de las herramientas listadas, porque la tabla se genera a partir de los mismos datos que esas reseñas.
+- ¿Debería construir mi propio pipeline RAG o usar una herramienta ya hecha?
+- Depende de lo que necesites entregar. Una app de chat con documentos es una aplicación ya hecha para hacer preguntas sobre tus archivos; un framework junto con una base de datos vectorial es una vía cuando la recuperación debe integrarse en tu propio producto, y entonces también asumes el análisis d
+- ¿Cuáles de estas herramientas documentan grafos de conocimiento o GraphRAG?
+- Según sus README (leídos el 23 de diciembre de 2026), [cognee](https://github.com/topoteretes/cognee) describe cómo convertir documentos, código y conversaciones en un grafo de conocimiento autoalojado, y [RAGFlow](https://github.com/infiniflow/ragflow) incluye una función «Knowledge Compilation» qu
+- ¿Funcionan estas herramientas con documentos en español?
+- La tabla no lo indica, porque no tiene un atributo de idioma. La compatibilidad depende sobre todo del modelo de embeddings y del LLM que conectes, no solo de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), ese modelo pu
+- El README o sitio web oficial de cada herramienta, indicado en la reseña de esa herramienta en PromptQuorum (enlazado desde la tabla comparativa).
+- Páginas de GitHub de los proyectos listados alojados en GitHub, leídas el 23 de diciembre de 2026.
+- Archivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) y [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), leídos el 23 de dici
+- Documentación sobre búsqueda híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) y [Milvus](https://milvus.io/docs/multi-vector-search.md), leída el 23 de diciembre de 2026.
+- Ficha del modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) y README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) y [Ragas](https://github.com/explodinggradients/ragas), leídos el 23 de diciembre de 2026.
+- [Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain y bases de datos vectoriales en una sola guía.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — una comparación directa de tres herramientas de chat con documentos.
+- ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク・パイプライン、ドキュメント/PDFチャットアプリ、ベクトルデータベース、ノートアプリ連携、ローカル検索・リサーチツールという5つの異なる種類に分かれ、単一の機能一覧ではどれも公平に比較できません。このガイドでは、無料・フリーミアム・有料の${KR_TOTAL}ツールを種類ごとに比較します。比較表は各ツールのPromptQuorumレビューと同じデータから生成されるため、表とレビューは1つのデータソースに基づいています。
+- ローカルのRAGフレームワーク、ドキュメントチャット、ベクトルDB、ノート連携、検索ツール${KR_TOTAL}件を種類別に比較。ライセンス、Docker、API、ローカルLLM対応を整理しました。
+- **PromptQuorumのディレクトリには、別々に比較すべき5つの種類のローカル知識・検索ツールが${KR_TOTAL}件あります。RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索です。** まず種類を選び、下の表でその種類のツールを比較してください。
+- ライセンス:「無料」と決めつける前にファイルを読む
+- ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索という5つの異なる種類があるため、PromptQuorumディレクトリの${KR_TOTAL}ツールは、各ツール自身のレビューと同じツールデータから生成した表を使って、種類ごとに比較します。
+- 表は各ツールのレコードから生成され、レコードは公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」の意味であり、「非対応」ではありません。
+- GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)です。表のうちGitHubで公開されている${QUIET_COUNT}ツールは、この日付までの90日間に更新が見られず、次のセクションに一覧しています。
+- 表のツール名はそれぞれPromptQuorum内の個別レビューにリンクしており、インストール手順や制限事項はそちらで扱っています。
+- ベクトルデータベースでは${KR_VECTOR_DATABASES}件中${VEC.hybridSearch}件がハイブリッド検索を、${VEC.metadataFilter}件がメタデータフィルタリングを記載しています。RAGフレームワークでは${RAGF.visualBuilder}件がビジュアルビルダーを、${RAGF.localLlm}件がローカルLLM対応を記載しています。
+- PromptQuorumは2026年12月23日に、これらのプロジェクトのGitHubページを読み取りました。各日付は、PromptQuorumのディレクトリに記録された最新のリリースまたはコードのプッシュです。それ以降に更新がないプロジェクトは保守されていない可能性があるため、頼る前にリポジトリをご自身で調べてください。表のうちGitHubで公開されている${QUIET_COUNT}ツールには、2026年12月23日までの90日間に記録された更新がありません。GitHub以外で公開されているツールの変更履歴やストアページは、このガイドでは読み取っていません。
+- 各ツールの事実(価格、ライセンス、対応プラットフォーム、ハードウェア要件、種類ごとの属性)は、そのツールのディレクトリレコードに一度だけ保存されます。下の比較表はこのレコードから生成され、ツール自身のレビューも同じレコードを参照するため、両者は1つのデータソースに基づいています。
+- 種類ごとの属性(たとえばローカルLLM対応やハイブリッド検索)は、各プロジェクトの公式READMEまたはサイトから読み取り、そこにある表現どおりに記載しています。ドキュメントに記載がない場合、表は推測せずダッシュを表示します。条件付きの記述(ロードマップのみ、エンタープライズ版、関連プロジェクト、有料プラン)は表から外し、ツールのレビューで扱います。
+- 表に載るのは、PromptQuorumに個別レビューがあるツールだけです。この比較は、自分のハードウェアで動かせるツールやセルフホストできるツールを並べるもので、順位は付けません。適したツールは制約によって変わるためです。
+- **ライセンス。** 各ライセンスファイル(2026年12月23日に読み取った内容)によると、Chroma、Milvus、QdrantはApache-2.0です。Weaviateは「wl」ディレクトリ以外のソースコードがBSD-3-Clause、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。
+- **ハイブリッド検索と結果の統合。** 各ドキュメント(2026年12月23日に読み取った内容)によると、[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)はベクトル検索とキーワード(BM25F)検索を組み合わせ、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)は密ベクトルと疎ベクトルの結果をRRFまたはDBSFで統合する方法を説明し、[Milvus](https://milvus.io/docs/multi-vector-search.m
+- **埋め込みモデルと言語。** 埋め込みモデルはツールとは別に選ぶものです。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応でき、ライセンスはMITと記載されています。PromptQuorumは日本語を含むどの言語でも検索品質を試していません。各ツールがどの埋め込みモデルを使えるかを調べてください。
+- **チャンク分割とドキュメント解析。** ツールがファイルをどう解析してチャンクに分けるかで、取得される内容が変わることがあります。[RAGFlowのREADME](https://github.com/infiniflow/ragflow)(2026年12月23日に読み取った内容)によると、RAGFlowはテンプレートベースのチャンク分割と、人が介入できるチャンク分割の可視化を備えています。表の「ドキュメント形式」はプロジェクトが記載する形式だけを示しており、スキャン文書や表の解析品質はPromptQuorumでは試していません。
+- **自分のドキュメントでの品質。** [RagasのREADME](https://github.com/explodinggradients/ragas)(2026年12月23日に読み取った内容)には、LLMアプリケーションを評価するための客観的な指標とテストデータの生成が説明されています。PromptQuorumは、掲載ツールに対してRagasなどの評価を実施していません。自分のドキュメントから作った少数の質問セットは、2つの候補を決める前に比べる一つの方法です。
+- **ネットワーク通信。** 「ローカル」はモデルとインデックスが動く場所を指し、ツールがどんな接続を行うかを示すものではありません。モデルのダウンロード、テレメトリ、ホスト型API、サーバーが待ち受けるネットワークアドレスについては、各ツールのドキュメントを読んでください。PromptQuorumは掲載ツールのネットワーク通信を測定していません。
+- ライセンス:「無料」と決めつける前にファイルを読む
+- PromptQuorumは2026年12月23日に、以下の4プロジェクトのLICENSEファイルを読み取りました。これは法的助言ではありません。業務で使う前に、ファイル全文を読んでください。
+- **Dify。** [LICENSEファイル](https://github.com/langgenius/dify/blob/main/LICENSE)によると、Difyは追加条件付きの「a modified version of the Apache License 2.0」でライセンスされています。ファイルには、Difyの書面による許可なくソースコードからマルチテナント環境を運用する場合、またはフロントエンドのロゴや著作権表示を削除・変更する場合は商用ライセンスが必要と書かれています(フロントエンドを伴わない利用は対象外)。
+- **FastGPT。** [LICENSEファイル](https://github.com/labring/FastGPT/blob/main/LICENSE)によると、FastGPTは追加条件付きのApache License 2.0でライセンスされています。書面による許可なくソースコードからFastGPTに類似したマルチテナントSaaSを運用する場合、またはFastGPTのコンソールのロゴや著作権表示を削除・変更する場合は、提供元の商用ライセンスが必要です。
+- **Onyx。** [LICENSEファイル](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)によると、「ee」ディレクトリ内のコンテンツはOnyx Enterprise Licenseの下にあり、それ以外のコンテンツは「MIT Expat」ライセンスで提供されています。
+- **Weaviate。** [LICENSEファイル](https://github.com/weaviate/weaviate/blob/main/LICENSE)によると、「wl」ディレクトリ以外のソースコードはBSD-3-Clauseライセンス、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。
+- ダッシュは、PromptQuorumが読み取ったドキュメントにある記載の空白であり、否定的な結果ではありません。READMEに書かれていなくても、その機能に対応しているツールがあるかもしれません。
+- GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)で、変更を受け付けていません。新しいプロジェクトで選ぶ前に、各ツールのレビューをご覧ください。
+- ツールの変化は速いです。各ツールのレビューには対象バージョンが書かれており、このガイドはレビューが更新されるたびに更新します。
+- プロジェクト自身のドキュメントにその属性の記載がないという意味です。機能がないという意味ではありません。ツールのレビューやリポジトリを調べてください。
+- 自分でRAGパイプラインを組むべきですか、それとも完成したツールを使うべきですか。
+- 何を届けたいかによります。ドキュメントチャットアプリは、ファイルについて質問できる完成したアプリです。フレームワークとベクトルデータベースの組み合わせは、検索を自社の製品に組み込む必要がある場合の選択肢で、その場合は解析、評価、保守も自分で担います。PromptQuorumは、自作パイプラインと完成したツールのコストや品質を比較していません。決める前に、自分のドキュメントで2つの候補を試してください。
+- これらのツールのうち、ナレッジグラフやGraphRAGを記載しているのはどれですか。
+- 各READMEによると(2026年12月23日に読み取った内容)、[cognee](https://github.com/topoteretes/cognee)はドキュメント、コード、会話をセルフホストのナレッジグラフにする機能を説明し、[RAGFlow](https://github.com/infiniflow/ragflow)はグラフなどの構造を生成する「Knowledge Compilation」機能を挙げています。RAGFlowのREADMEにGraphRAGという語は使われていません。PromptQuorumは、この日付の時点でレビュー済みツールの中にGraphRAG専用のプロジェ
+- これらのツールは日本語のドキュメントでも使えますか。
+- 表には言語の属性がないため、記載はありません。対応状況は、ツール単体よりも、接続する埋め込みモデルとLLMに左右されます。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応できます。PromptQuorumは、日本語を含むどの言語でも検索品質を試していません。どの埋め込みモデルを使えるかは、各ツールのドキュメントで調べてください。
+- 掲載したGitHub公開プロジェクトのGitHubページ(2026年12月23日に読み取った内容)。
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)、[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)のLICENSEファイル(2026年12月23日に読み取った内容)。
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)、[Milvus](https://milvus.io/docs/multi-vector-search.md)のハイブリッド検索に関するドキュメント(2026年12月23日に読み取った内容)。
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)のモデルカード、[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)、[Ragas](https://github.com/explodinggradients/ragas)のREADME(2026年12月23日に読み取った内容)。
+- [ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools) — Open WebUI、AnythingLLM、LlamaIndex、LangChain、ベクトルデータベースを1本のガイドで。
+- [AnythingLLM・PrivateGPT・Open WebUI比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 3つのドキュメントチャットツールの直接比較。
+- 让本地模型处理你自己文档的工具分为五种不同类型——RAG框架与流水线、文档与PDF对话应用、向量数据库、笔记应用集成,以及本地搜索与研究工具——没有任何单一的功能清单能公平地比较它们。本指南逐类对比${KR_TOTAL}款免费、免费增值及付费工具,所用对比表与每款工具各自的PromptQuorum点评生成自同一份数据,因此表格与点评依据同一个数据来源。
+- 按类型对比${KR_TOTAL}款本地RAG框架、文档对话应用、向量数据库、笔记插件与搜索工具,涵盖许可证、Docker、API、本地LLM支持,数据取自各工具官方文档。
+- **PromptQuorum目录收录了${KR_TOTAL}款本地知识与检索工具,分为五种需要分别对比的类型:RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索。** 请先选定类型,再在下方表格中对比该类型的工具。
+- 让本地模型处理你自己文档的工具有五种不同类型——RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索——因此PromptQuorum目录中的${KR_TOTAL}款工具按类型分别比较,所用表格与每款工具各自的点评生成自同一份工具数据。
+- 表格由每款工具的记录生成,记录依据其官方README或网站;短横线表示“文档中未说明”,而不是“不支持”。
+- 据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读)。表格中托管在GitHub上的${QUIET_COUNT}款工具在该日期之前的90天内没有更新,列在下一节。
+- 表格中的每个工具名都链接到PromptQuorum上该工具自己的点评,安装步骤和限制都在点评中说明。
+- 向量数据库中,${KR_VECTOR_DATABASES}款里有${VEC.hybridSearch}款记载了混合搜索,${VEC.metadataFilter}款记载了元数据过滤;RAG框架中,${RAGF.visualBuilder}款记载了可视化构建器,${RAGF.localLlm}款记载了对本地LLM的支持。
+- PromptQuorum于2026年12月23日读取了这些项目的GitHub页面。每个日期是PromptQuorum目录中记录的最近一次发布或代码推送。自那以后没有更新的项目可能已不再维护,依赖它之前请自行查看其仓库。表格中托管在GitHub上的${QUIET_COUNT}款工具,在2026年12月23日之前的90天内没有记录到更新。本指南没有读取托管在其他平台的工具的更新日志或商店页面。
+- 每款工具的事实——价格、许可证、平台、硬件需求以及所属类别的专属属性——只在该工具的目录记录中保存一次。下方的对比表由这些记录生成,工具自己的点评也依据同一条记录,因此两者依据同一个数据来源。
+- 各类别的专属属性(例如本地LLM支持或混合搜索)读取自各项目的官方README或网站,并沿用其中的原话。文档没有说明时,表格显示短横线而不是猜测;当某项说法附有限定条件(仅在路线图中、企业版、配套项目或付费档),该属性不放入表格,而在该工具的点评中说明。
+- 表格中只有在PromptQuorum上有自己点评的工具。这份对比列出的是可在你自己的硬件上运行或可自托管的工具,不做排名,因为合适的工具取决于你的限制条件。
+- 请先在下方选择一种工具类型,然后横向阅读一行。点击工具名称即可打开其完整的PromptQuorum点评。
+- **许可证。** 据各自的许可证文件(2026年12月23日读取),Chroma、Milvus和Qdrant为Apache-2.0;Weaviate在“wl”目录之外的源代码为BSD-3-Clause,目录内的代码仅以单独的企业许可提供。
+- **混合搜索与结果融合。** 据各自文档(2026年12月23日读取),[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)把向量搜索与关键词(BM25F)搜索结合起来,[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)说明了用RRF或DBSF融合稠密与稀疏结果,[Milvus](https://milvus.io/docs/multi-vector-search.md)说明了使用RRF或加权排序器的多向量混合搜索。PromptQuorum没有
+- **嵌入模型与语言。** 嵌入模型是独立于工具之外的选择。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言,许可证为MIT。PromptQuorum没有测试中文或其他任何语言的检索质量;请查看各工具允许使用哪些嵌入模型。
+- **分块与文档解析。** 工具如何解析文件并切分成块,会影响检索到的内容。据[RAGFlow的README](https://github.com/infiniflow/ragflow)(2026年12月23日读取),RAGFlow提供基于模板的分块,以及允许人工干预的文本分块可视化。表格中的“文档格式”属性只列出项目文档中写明的格式;PromptQuorum没有测试扫描件或表格的解析质量。
+- **在你自己文档上的质量。** [Ragas的README](https://github.com/explodinggradients/ragas)(2026年12月23日读取)说明了用于评估LLM应用的客观指标和测试数据生成。PromptQuorum没有对所列工具运行Ragas或其他评估。用你自己的文档整理一小组问题,是在定下之前比较两个候选工具的一种办法。
+- **网络流量。** “本地”指模型和索引运行的位置,而不是工具会建立哪些连接。关于模型下载、遥测、托管API以及服务器监听的网络地址,请阅读各工具的文档。PromptQuorum没有测量所列工具的网络流量。
+- PromptQuorum于2026年12月23日读取了下列四个项目的LICENSE文件。这不是法律意见;在商业使用某款工具之前,请阅读完整文件。
+- **Dify。** 据其[LICENSE文件](https://github.com/langgenius/dify/blob/main/LICENSE),Dify采用附加条件的“a modified version of the Apache License 2.0”许可。文件写明:未经Dify书面授权,基于源代码运营多租户环境,或删除、修改前端中的徽标或版权信息,需要获得商业许可(不涉及前端的使用不在此限)。
+- **FastGPT。** 据其[LICENSE文件](https://github.com/labring/FastGPT/blob/main/LICENSE),FastGPT采用附加条件的Apache License 2.0许可:未经书面授权,基于源代码运营类似FastGPT的多租户SaaS服务,或删除、修改FastGPT控制台中的徽标或版权信息,需要获得出品方的商业许可。
+- **Onyx。** 据其[LICENSE文件](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE),“ee”目录下的内容采用Onyx Enterprise License,这些目录之外的内容采用“MIT Expat”许可。
+- **Weaviate。** 据其[LICENSE文件](https://github.com/weaviate/weaviate/blob/main/LICENSE),“wl”目录之外的源代码采用BSD-3-Clause许可,“wl”目录内的代码仅以单独的企业许可提供。
+- 短横线表示PromptQuorum所读文档中的空白,而不是否定性的结论。有些工具可能支持其README没有提到的功能。
+- 据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读),不再接受更改。为新项目选用之前,请先查看各工具的点评。
+- 工具变化很快。每款工具的点评都写明其所涵盖的版本,点评更新时本指南也会随之更新。
+- 它表示项目自己的文档没有说明该属性。这并不表示缺少该功能;请查看该工具的点评或其代码仓库。
+- 每年更新两次,并且每当所列工具之一的点评更新时也会更新,因为表格与这些点评生成自同一份数据。
+- 这取决于你要交付什么。文档对话应用是可直接就文件提问的现成应用;框架加向量数据库则适用于需要把检索嵌入你自己产品的情形,这时解析、评估和维护也要由你承担。PromptQuorum没有对比自建流水线与现成工具的成本或质量,因此在定下之前,请用你自己的文档试用两个候选工具。
+- 这些工具中哪些记载了知识图谱或GraphRAG功能?
+- 据各自README(2026年12月23日读取),[cognee](https://github.com/topoteretes/cognee)说明可把文档、代码和对话转为自托管的知识图谱,[RAGFlow](https://github.com/infiniflow/ragflow)列出了可生成图谱等结构的“Knowledge Compilation”功能。RAGFlow的README没有使用GraphRAG一词。截至该日期,PromptQuorum在已点评的工具中没有找到专门的GraphRAG项目,表格也没有对比图谱功能。
+- 表格没有语言属性,因此没有说明。支持情况主要取决于你连接的嵌入模型和LLM,而不只是工具本身。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言;PromptQuorum没有测试中文或其他任何语言的检索质量。请查阅工具文档,了解它允许使用哪些嵌入模型。
+- 每款工具的官方README或网站,列于该工具的PromptQuorum点评中(可从对比表链接进入)。
+- 所列托管在GitHub上的项目的GitHub页面,2026年12月23日读取。
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)和[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)的LICENSE文件,2026年12月23日读取。
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)和[Milvus](https://milvus.io/docs/multi-vector-search.md)关于混合搜索的文档,2026年12月23日读取。
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)的模型卡,以及[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)和[Ragas](https://github.com/explodinggradients/ragas)的README,2026年12月23日读取。
+- [最佳本地RAG工具](/zh/local-llms/best-local-rag-tools)——Open WebUI、AnythingLLM、LlamaIndex、LangChain和向量数据库合在一份指南里。
+- [AnythingLLM、PrivateGPT与Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)——三款文档对话工具的直接对比。
+- As ferramentas que permitem a um modelo local trabalhar com os seus próprios documentos são de cinco tipos diferentes — frameworks e pipelines RAG, apps de chat com documentos e PDF, bancos de dados vetoriais, integrações com apps de notas e ferramentas locais de busca e pesquisa — e nenhuma lista d
+- Compare ${KR_TOTAL} frameworks RAG, apps de chat com documentos, bancos vetoriais, plugins de notas e busca locais por tipo: licenças, Docker, API e LLMs locais.
+- **O diretório da PromptQuorum reúne ${KR_TOTAL} ferramentas locais de conhecimento e recuperação em cinco tipos comparados separadamente: frameworks RAG, chat com documentos, bancos vetoriais, integrações com notas e busca local.** Escolha um tipo e compare suas ferramentas na tabela abaixo.
+- Projetos do GitHub sem atualização em 90 dias
+- Como a PromptQuorum comparou
+- O que a tabela não cobre: fundamentos da recuperação
+- Licenças: leia o arquivo antes de supor «grátis»
+- A tabela é gerada a partir do registro de cada ferramenta, baseado no README ou no site oficial dela; um traço significa «não informado na documentação», e não «não».
+- Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura). ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não mostram nenhuma atualização nos 90 dias anteriores a essa data e estão listadas na seção seguinte.
+- Cada nome de ferramenta na tabela leva à sua própria análise na PromptQuorum, onde são tratados os passos de instalação e os limites.
+- Entre os bancos de dados vetoriais, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentam busca híbrida e ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtragem por metadados; entre os frameworks RAG, ${RAGF.visualBuilder} documentam um construtor visual e ${RAGF.localLlm} suporte a LLMs locai
+- Projetos do GitHub sem atualização em 90 dias
+- A PromptQuorum leu as páginas do GitHub destes projetos em 23 de dezembro de 2026. Cada data é a última versão publicada ou o último push de código registrado no diretório da PromptQuorum. Um projeto sem atualização desde então pode estar abandonado: confira o repositório antes de depender dele. ${Q
+- Como a PromptQuorum comparou
+- Os dados de cada ferramenta — preço, licença, plataformas, requisitos de hardware e atributos específicos da categoria — são guardados uma única vez, no registro dessa ferramenta no diretório. A tabela comparativa abaixo é gerada a partir desses registros, e a análise da ferramenta se baseia no mesm
+- Os atributos específicos de cada categoria (por exemplo, suporte a LLMs locais ou busca híbrida) foram lidos no README ou no site oficial de cada projeto e seguem a redação exata de lá. Quando a documentação é omissa, a tabela mostra um traço em vez de adivinhar; quando uma afirmação tem ressalvas (
+- Somente ferramentas com análise própria na PromptQuorum constam na tabela. A comparação lista ferramentas que rodam no seu próprio hardware ou que você pode hospedar por conta própria; ela não as classifica em um ranking, porque a adequada depende da sua restrição.
+- **Licença.** Segundo os arquivos de licença (lidos em 23 de dezembro de 2026), Chroma, Milvus e Qdrant são Apache-2.0; no Weaviate, o código-fonte fora do diretório «wl» é BSD-3-Clause e o código dentro dele está disponível apenas sob uma licença empresarial separada.
+- O que a tabela não cobre: fundamentos da recuperação
+- **Busca híbrida e fusão.** Segundo a documentação deles (lida em 23 de dezembro de 2026), o [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina uma busca vetorial com uma busca por palavras-chave (BM25F), o [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) descreve
+- **Modelo de embeddings e idioma.** O modelo de embeddings é uma escolha separada da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), o modelo pode oferecer suporte a mais de 100 idiomas de trabalho e indica a licença MIT. A Pr
+- **Divisão em trechos e análise de documentos.** A forma como uma ferramenta analisa os arquivos e os divide em trechos pode alterar o que é recuperado. Segundo o [README do RAGFlow](https://github.com/infiniflow/ragflow) (lido em 23 de dezembro de 2026), o RAGFlow oferece divisão em trechos baseada 
+- **Qualidade nos seus próprios documentos.** O [README do Ragas](https://github.com/explodinggradients/ragas) (lido em 23 de dezembro de 2026) descreve métricas objetivas e a geração de dados de teste para avaliar aplicações com LLM. A PromptQuorum não executou o Ragas nem qualquer outra avaliação na
+- **Tráfego de rede.** «Local» descreve onde o modelo e o índice rodam, não quais conexões uma ferramenta faz. Consulte a documentação de cada ferramenta sobre downloads de modelos, telemetria, APIs hospedadas e o endereço de rede em que o servidor escuta. A PromptQuorum não mediu o tráfego de rede da
+- Licenças: leia o arquivo antes de supor «grátis»
+- A PromptQuorum leu os arquivos LICENSE dos quatro projetos abaixo em 23 de dezembro de 2026. Isto não é aconselhamento jurídico; leia o arquivo completo antes de usar uma ferramenta comercialmente.
+- **Dify.** Segundo o [arquivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), o Dify é licenciado sob «a modified version of the Apache License 2.0» com condições adicionais. O arquivo diz que é necessária uma licença comercial se você operar um ambiente multilocatário a partir do cód
+- **FastGPT.** Segundo o [arquivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), o FastGPT é licenciado sob a Apache License 2.0 com condições adicionais: é necessária uma licença comercial do produtor se você operar, a partir do código-fonte e sem autorização por escrito, um serviço 
+- **Onyx.** Segundo o [arquivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), o conteúdo dos diretórios «ee» é licenciado sob a Onyx Enterprise License, e o conteúdo fora desses diretórios está disponível sob a licença «MIT Expat».
+- **Weaviate.** Segundo o [arquivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), o código-fonte fora do diretório «wl» é licenciado sob a BSD-3-Clause, e o código dentro de «wl» está disponível apenas sob uma licença empresarial separada.
+- Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que o README delas não menciona.
+- Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura) e, por isso, não aceitam mais alterações. Consulte a análise de cada ferramenta antes de escolhê-la para um projeto novo.
+- As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que cobre, e este guia é atualizado quando uma análise é atualizada.
+- Devo montar meu próprio pipeline RAG ou usar uma ferramenta pronta?
+- Depende do que você precisa entregar. Um app de chat com documentos é uma aplicação pronta para fazer perguntas sobre os seus arquivos; um framework com um banco de dados vetorial é um caminho quando a recuperação precisa ser integrada ao seu próprio produto, e então você também assume a análise de 
+- Quais destas ferramentas documentam grafos de conhecimento ou GraphRAG?
+- Segundo os README (lidos em 23 de dezembro de 2026), o [cognee](https://github.com/topoteretes/cognee) descreve a transformação de documentos, código e conversas em um grafo de conhecimento hospedado por conta própria, e o [RAGFlow](https://github.com/infiniflow/ragflow) traz um recurso «Knowledge C
+- Estas ferramentas funcionam com documentos em português?
+- A tabela não informa, porque não tem um atributo de idioma. O suporte depende principalmente do modelo de embeddings e do LLM que você conecta, e não só da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), esse modelo pode ofer
+- Páginas do GitHub dos projetos listados hospedados no GitHub, lidas em 23 de dezembro de 2026.
+- Arquivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) e [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lidos em 23 de dezem
+- Documentação sobre busca híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) e [Milvus](https://milvus.io/docs/multi-vector-search.md), lida em 23 de dezembro de 2026.
+- Cartão do modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) e README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) e [Ragas](https://github.com/explodinggradients/ragas), lidos em 23 de dezembro de 2026.
+- [Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain e bancos de dados vetoriais em um só guia.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — uma comparação direta de três ferramentas de chat com documentos.
+- تنقسم الأدوات التي تتيح لنموذج محلي العمل مع مستنداتك الخاصة إلى خمسة أنواع مختلفة — أطر RAG وخطوط المعالجة، وتطبيقات محادثة المستندات وملفات PDF، وقواعد البيانات المتجهية، وتكاملات تطبيقات الملاحظات، وأدوات البحث المحلي والاستقصاء — ولا توجد قائمة ميزات واحدة تقارن بينها بإنصاف. يقارن هذا الدليل ${
+- قارن ${KR_TOTAL} أداة محلية من أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية وإضافات الملاحظات والبحث حسب النوع: التراخيص وDocker وAPI والنماذج المحلية.
+- **يضم دليل PromptQuorum ${KR_TOTAL} أداة محلية للمعرفة والاسترجاع في خمسة أنواع تحتاج كلٌّ منها إلى مقارنة منفصلة: أطر RAG، وتطبيقات محادثة المستندات، وقواعد البيانات المتجهية، وتكاملات الملاحظات، والبحث المحلي.** اختر النوع أولًا، ثم قارن أدوات هذا النوع في الجدول أدناه.
+- مشاريع GitHub بلا تحديث منذ 90 يومًا
+- طريقة مقارنة PromptQuorum
+- ما لا يغطيه الجدول: أساسيات الاسترجاع
+- التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»
+- يُولَّد الجدول من سجل كل أداة المبني على ملف README الرسمي أو موقعها؛ والشرطة تعني «غير مذكور في الوثائق» وليس «غير مدعوم».
+- بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط). ولا تُظهر ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث خلال 90 يومًا قبل هذا التاريخ، وهي مدرجة في القسم التالي.
+- كل اسم أداة في الجدول يرتبط بمراجعتها الخاصة في PromptQuorum، حيث تُشرح خطوات التثبيت والحدود.
+- من بين قواعد البيانات المتجهية، توثّق ${VEC.hybridSearch} من ${KR_VECTOR_DATABASES} البحث الهجين، وتوثّق ${VEC.metadataFilter} من ${KR_VECTOR_DATABASES} التصفية بالبيانات الوصفية؛ ومن بين أطر RAG، توثّق ${RAGF.visualBuilder} أداة بناء مرئية وتوثّق ${RAGF.localLlm} دعم النماذج المحلية.
+- مشاريع GitHub بلا تحديث منذ 90 يومًا
+- قرأت PromptQuorum صفحات GitHub لهذه المشاريع في 23 ديسمبر 2026. كل تاريخ هو آخر إصدار أو آخر دفع للشيفرة مسجَّل في دليل PromptQuorum. المشروع الذي لم يُحدَّث منذ ذلك التاريخ قد لا يكون مُصانًا، فتحقق من مستودعه بنفسك قبل الاعتماد عليه. لا تملك ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub
+- طريقة مقارنة PromptQuorum
+- تُحفَظ حقائق كل أداة — السعر والترخيص والمنصات ومتطلبات العتاد والسمات الخاصة بفئتها — مرة واحدة في سجل الأداة بالدليل. يُولَّد جدول المقارنة أدناه من هذه السجلات، وتعتمد مراجعة الأداة على السجل نفسه، فيستند الاثنان إلى مصدر بيانات واحد.
+- قُرئت السمات الخاصة بكل فئة (مثل دعم النماذج المحلية أو البحث الهجين) من ملف README الرسمي لكل مشروع أو من موقعه، وتتبع صياغته الحرفية. وحين تسكت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحين تكون العبارة مقيّدة (خارطة طريق فقط، أو إصدار للمؤسسات، أو مشروع مرافق، أو باقة مدفوعة) تُترك السمة خارج الجدول
+- لا يضم الجدول إلا الأدوات التي لها مراجعتها الخاصة في PromptQuorum. تسرد المقارنة أدوات تعمل على عتادك أو يمكنك استضافتها بنفسك، ولا ترتّبها، لأن الأداة المناسبة تعتمد على قيدك.
+- **الترخيص.** بحسب ملفات الترخيص (قُرئت في 23 ديسمبر 2026)، تستخدم Chroma وMilvus وQdrant ترخيص Apache-2.0؛ أما في Weaviate فالشيفرة المصدرية خارج مجلد «wl» بترخيص BSD-3-Clause، والشيفرة داخله متاحة فقط بترخيص مؤسسي منفصل.
+- ما لا يغطيه الجدول: أساسيات الاسترجاع
+- **البحث الهجين ودمج النتائج.** بحسب وثائقها (قُرئت في 23 ديسمبر 2026)، تجمع [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) بين البحث المتجهي والبحث بالكلمات المفتاحية (BM25F)، وتصف [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) دمج النتائج الكثيفة والمتناثرة باستخد
+- **نموذج التضمين واللغة.** نموذج التضمين اختيار منفصل عن الأداة. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن للنموذج دعم أكثر من 100 لغة عمل، ويُذكر ترخيصه MIT. لم تختبر PromptQuorum جودة الاسترجاع بالعربية ولا بأي لغة أخرى؛ تحقق من نماذج التضمين
+- **التقطيع وتحليل المستندات.** قد تتغير النتائج المسترجعة بحسب طريقة تحليل الأداة للملفات وتقطيعها إلى أجزاء. بحسب [ملف README الخاص بـ RAGFlow](https://github.com/infiniflow/ragflow) (قُرئ في 23 ديسمبر 2026)، توفر RAGFlow تقطيعًا قائمًا على القوالب وعرضًا مرئيًا لتقطيع النص يتيح التدخل البشري. تسرد 
+- **الجودة على مستنداتك الخاصة.** يصف [ملف README الخاص بـ Ragas](https://github.com/explodinggradients/ragas) (قُرئ في 23 ديسمبر 2026) مقاييس موضوعية وتوليد بيانات اختبار لتقييم تطبيقات النماذج اللغوية. لم تشغّل PromptQuorum أداة Ragas ولا أي تقييم آخر على الأدوات المدرجة. ومجموعة صغيرة من الأسئلة من
+- **حركة الشبكة.** «محلي» يصف مكان تشغيل النموذج والفهرس، لا الاتصالات التي تجريها الأداة. اقرأ وثائق كل أداة بشأن تنزيل النماذج والقياس عن بُعد وواجهات API المستضافة وعنوان الشبكة الذي يستمع إليه خادمها. لم تقِس PromptQuorum حركة الشبكة للأدوات المدرجة.
+- التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»
+- قرأت PromptQuorum ملفات LICENSE للمشاريع الأربعة أدناه في 23 ديسمبر 2026. هذه ليست استشارة قانونية؛ اقرأ الملف كاملًا قبل استخدام أي أداة تجاريًا.
+- **Dify.** بحسب [ملف LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)، تُرخَّص Dify بموجب «a modified version of the Apache License 2.0» مع شروط إضافية. ينص الملف على ضرورة الحصول على ترخيص تجاري إذا شغّلت بيئة متعددة المستأجرين من الشيفرة المصدرية دون إذن كتابي من Dify، أو إذا أزلت الش
+- **FastGPT.** بحسب [ملف LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE)، تُرخَّص FastGPT بموجب Apache License 2.0 مع شروط إضافية: يلزم ترخيص تجاري من الجهة المنتجة إذا شغّلت من الشيفرة المصدرية ودون إذن كتابي خدمة SaaS متعددة المستأجرين مشابهة لـ FastGPT، أو إذا أزلت الشعار أو معلومات 
+- **Onyx.** بحسب [ملف LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)، يخضع المحتوى الموجود تحت مجلدات «ee» لترخيص Onyx Enterprise License، ويتاح المحتوى خارج تلك المجلدات بترخيص «MIT Expat».
+- **Weaviate.** بحسب [ملف LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)، تخضع الشيفرة المصدرية خارج مجلد «wl» لترخيص BSD-3-Clause، أما الشيفرة داخل «wl» فمتاحة فقط بترخيص مؤسسي منفصل.
+- الشرطات فجوات في الوثائق التي قرأتها PromptQuorum وليست نتائج سلبية. وقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها.
+- بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط)، فلا يقبلان تغييرات بعد الآن. راجع مراجعة كل أداة قبل اختيارها لمشروع جديد.
+- الأدوات تتغير بسرعة. تذكر مراجعة كل أداة الإصدار الذي تغطيه، ويُحدَّث هذا الدليل عند تحديث أي مراجعة.
+- هل أبني خط RAG خاصًا بي أم أستخدم أداة جاهزة؟
+- يعتمد ذلك على ما تحتاج إلى تسليمه. تطبيق محادثة المستندات تطبيق جاهز لطرح الأسئلة عن ملفاتك؛ أما الإطار مع قاعدة بيانات متجهية فهو طريق مناسب حين يجب دمج الاسترجاع في منتجك الخاص، وعندها تتولى أيضًا تحليل المستندات والتقييم والصيانة. لم تقارن PromptQuorum تكلفة الخطوط المخصصة أو جودتها بالأدوات الجا
+- أي هذه الأدوات توثّق الرسوم المعرفية أو ميزات GraphRAG؟
+- بحسب ملفات README الخاصة بها (قُرئت في 23 ديسمبر 2026)، تصف [cognee](https://github.com/topoteretes/cognee) تحويل المستندات والشيفرة والمحادثات إلى رسم معرفي مستضاف ذاتيًا، وتذكر [RAGFlow](https://github.com/infiniflow/ragflow) ميزة «Knowledge Compilation» التي تولّد بنى منها الرسوم. لا يستخدم ملف R
+- هل تعمل هذه الأدوات مع المستندات العربية؟
+- لا يذكر الجدول ذلك لأنه لا يتضمن سمة للّغة. يعتمد الدعم أساسًا على نموذج التضمين والنموذج اللغوي اللذين تربطهما، لا على الأداة وحدها. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن لهذا النموذج دعم أكثر من 100 لغة عمل؛ ولم تختبر PromptQuorum جودة ا
+- صفحات GitHub للمشاريع المدرجة المستضافة على GitHub، قُرئت في 23 ديسمبر 2026.
+- ملفات LICENSE لكل من [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) و[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) و[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) و[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)، قُرئت في 23 ديسمبر 2
+- وثائق البحث الهجين لدى [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) و[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) و[Milvus](https://milvus.io/docs/multi-vector-search.md)، قُرئت في 23 ديسمبر 2026.
+- بطاقة نموذج [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) وملفات README الخاصة بـ [RAGFlow](https://github.com/infiniflow/ragflow) و[cognee](https://github.com/topoteretes/cognee) و[Ragas](https://github.com/explodinggradients/ragas)، قُرئت في 23 ديسمبر 2026.
+- [أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) — Open WebUI وAnythingLLM وLlamaIndex وLangChain وقواعد البيانات المتجهية في دليل واحد.
+- [AnythingLLM مقابل PrivateGPT مقابل Open WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة مباشرة بين ثلاث أدوات لمحادثة المستندات.
+- 로컬 RAG·문서 채팅·벡터 DB 도구 비교 2026
+- 로컬 모델이 내 문서를 다루게 해 주는 도구는 RAG 프레임워크와 파이프라인, 문서·PDF 채팅 앱, 벡터 데이터베이스, 노트 앱 통합, 로컬 검색·리서치 도구의 다섯 가지 종류로 나뉘며, 하나의 기능 목록으로는 이들을 공정하게 비교할 수 없습니다. 이 가이드는 무료, 프리미엄 및 유료 도구 ${KR_TOTAL}개를 종류별로 하나씩 비교하며, 비교표는 각 도구의 PromptQuorum 리뷰와 같은 데이터로 생성되므로 표와 리뷰는 하나의 데이터 출처에 기반합니다.
+- 로컬 RAG 프레임워크, 문서 채팅 앱, 벡터 DB, 노트 플러그인, 검색 도구 ${KR_TOTAL}개를 종류별로 비교합니다. 라이선스, Docker, API, 로컬 LLM 지원을 정리했습니다.
+- **PromptQuorum 디렉터리에는 따로 비교해야 하는 다섯 종류의 로컬 지식·검색 도구가 ${KR_TOTAL}개 있습니다. RAG 프레임워크, 문서 채팅 앱, 벡터 데이터베이스, 노트 연동, 로컬 검색입니다.** 먼저 종류를 고른 뒤, 아래 표에서 그 종류의 도구를 비교하세요.
+- 90일간 업데이트가 없는 GitHub 프로젝트
+- 라이선스: "무료"라고 단정하기 전에 파일을 읽으세요
+- 표는 각 도구의 레코드로 생성되며, 레코드는 공식 README 또는 사이트를 바탕으로 합니다. 대시는 '문서에 명시되지 않음'을 뜻하며 '지원 안 함'이 아닙니다.
+- GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어 있습니다(읽기 전용). 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 이 날짜 이전 90일 동안 업데이트가 없으며, 다음 섹션에 나열했습니다.
+- 표의 모든 도구 이름은 PromptQuorum의 해당 도구 리뷰로 연결되며, 설치 방법과 한계는 리뷰에서 다룹니다.
+- 벡터 데이터베이스는 ${KR_VECTOR_DATABASES}개 중 ${VEC.hybridSearch}개가 하이브리드 검색을, ${VEC.metadataFilter}개가 메타데이터 필터링을 문서에 명시합니다. RAG 프레임워크는 ${RAGF.visualBuilder}개가 비주얼 빌더를, ${RAGF.localLlm}개가 로컬 LLM 지원을 명시합니다.
+- 90일간 업데이트가 없는 GitHub 프로젝트
+- PromptQuorum은 2026년 12월 23일에 이 프로젝트들의 GitHub 페이지를 읽었습니다. 각 날짜는 PromptQuorum 디렉터리에 기록된 가장 최근 릴리스 또는 코드 푸시입니다. 그 이후 업데이트가 없는 프로젝트는 유지보수가 중단되었을 수 있으므로, 의존하기 전에 저장소를 직접 살펴보세요. 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 2026년 12월 23일 이전 90일 동안 기록된 업데이트가 없습니다. GitHub 이외에서 호스팅되는 도구의 변경 이력이나 스토어 페이지는 이 가이드를 위해 읽지
+- 각 도구의 사실 정보(가격, 라이선스, 플랫폼, 하드웨어 요구 사항, 종류별 속성)는 해당 도구의 디렉터리 레코드에 한 번만 저장됩니다. 아래 비교표는 이 레코드로 생성되고 도구 자체의 리뷰도 같은 레코드를 참조하므로, 둘은 하나의 데이터 출처에 기반합니다.
+- 종류별 속성(예: 로컬 LLM 지원, 하이브리드 검색)은 각 프로젝트의 공식 README 또는 사이트에서 읽은 문구를 그대로 따릅니다. 문서에 언급이 없으면 표는 추측하지 않고 대시를 표시하며, 조건이 붙은 주장(로드맵에만 있음, 엔터프라이즈 에디션, 별도 프로젝트, 유료 플랜)은 표에서 빼고 해당 도구의 리뷰에서 다룹니다.
+- 표에는 PromptQuorum에 자체 리뷰가 있는 도구만 포함됩니다. 이 비교는 내 하드웨어에서 실행하거나 직접 호스팅할 수 있는 도구를 나열할 뿐 순위를 매기지 않습니다. 알맞은 도구는 제약 조건에 따라 달라지기 때문입니다.
+- **라이선스.** 각 라이선스 파일(2026년 12월 23일에 읽은 내용)에 따르면 Chroma, Milvus, Qdrant는 Apache-2.0입니다. Weaviate는 'wl' 디렉터리 밖의 소스 코드가 BSD-3-Clause이고, 그 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.
+- **하이브리드 검색과 결과 융합.** 각 문서(2026년 12월 23일에 읽은 내용)에 따르면 [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)는 벡터 검색과 키워드(BM25F) 검색을 결합하고, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)는 밀집 결과와 희소 결과를 RRF 또는 DBSF로 융합하는 방법을 설명하며, [Milvus](https://milvus.io/docs/multi-vector-s
+- **임베딩 모델과 언어.** 임베딩 모델은 도구와 별개로 고르는 것입니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있고 라이선스는 MIT입니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 각 도구가 어떤 임베딩 모델을 쓸 수 있는지 살펴보세요.
+- **청킹과 문서 파싱.** 도구가 파일을 어떻게 파싱해 청크로 나누는지에 따라 검색되는 내용이 달라질 수 있습니다. [RAGFlow README](https://github.com/infiniflow/ragflow)(2026년 12월 23일에 읽은 내용)에 따르면 RAGFlow는 템플릿 기반 청킹과 사람이 개입할 수 있는 텍스트 청킹 시각화를 제공합니다. 표의 '문서 형식' 속성은 프로젝트가 명시한 형식만 보여 주며, 스캔 문서나 표의 파싱 품질은 PromptQuorum이 테스트하지 않았습니다.
+- **내 문서에서의 품질.** [Ragas README](https://github.com/explodinggradients/ragas)(2026년 12월 23일에 읽은 내용)는 LLM 애플리케이션을 평가하기 위한 객관적 지표와 테스트 데이터 생성을 설명합니다. PromptQuorum은 나열된 도구에 대해 Ragas나 다른 평가를 실행하지 않았습니다. 내 문서로 만든 작은 질문 세트는 두 후보를 정하기 전에 비교하는 한 가지 방법입니다.
+- **네트워크 트래픽.** '로컬'은 모델과 인덱스가 실행되는 위치를 뜻하며, 도구가 어떤 연결을 만드는지를 뜻하지 않습니다. 모델 다운로드, 텔레메트리, 호스팅 API, 서버가 대기하는 네트워크 주소는 각 도구의 문서를 읽어 보세요. PromptQuorum은 나열된 도구의 네트워크 트래픽을 측정하지 않았습니다.
+- 라이선스: "무료"라고 단정하기 전에 파일을 읽으세요
+- PromptQuorum은 2026년 12월 23일에 아래 네 프로젝트의 LICENSE 파일을 읽었습니다. 법률 자문이 아닙니다. 상업적으로 사용하기 전에 파일 전체를 읽으세요.
+- **Dify.** [LICENSE 파일](https://github.com/langgenius/dify/blob/main/LICENSE)에 따르면 Dify는 추가 조건이 붙은 'a modified version of the Apache License 2.0'로 제공됩니다. 파일에는 Dify의 서면 허가 없이 소스 코드로 멀티 테넌트 환경을 운영하거나 프런트엔드의 로고 또는 저작권 표시를 제거·수정하려면 상업용 라이선스가 필요하다고 적혀 있습니다(프런트엔드를 쓰지 않는 사용은 제외).
+- **FastGPT.** [LICENSE 파일](https://github.com/labring/FastGPT/blob/main/LICENSE)에 따르면 FastGPT는 추가 조건이 붙은 Apache License 2.0로 제공됩니다. 서면 허가 없이 소스 코드로 FastGPT와 유사한 멀티 테넌트 SaaS를 운영하거나 FastGPT 콘솔의 로고 또는 저작권 표시를 제거·수정하려면 제작사의 상업용 라이선스가 필요합니다.
+- **Onyx.** [LICENSE 파일](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)에 따르면 'ee' 디렉터리의 콘텐츠는 Onyx Enterprise License를 따르고, 그 밖의 콘텐츠는 'MIT Expat' 라이선스로 제공됩니다.
+- **Weaviate.** [LICENSE 파일](https://github.com/weaviate/weaviate/blob/main/LICENSE)에 따르면 'wl' 디렉터리 밖의 소스 코드는 BSD-3-Clause 라이선스이고, 'wl' 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.
+- 대시는 PromptQuorum이 읽은 문서에 기록이 없다는 뜻이며, 부정적인 결과가 아닙니다. README에 언급이 없어도 해당 기능을 지원하는 도구가 있을 수 있습니다.
+- GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어(읽기 전용) 더 이상 변경을 받지 않습니다. 새 프로젝트에 고르기 전에 각 도구의 리뷰를 살펴보세요.
+- 도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 다루는 버전이 적혀 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.
+- 프로젝트 자체 문서에 해당 속성이 명시되어 있지 않다는 뜻입니다. 기능이 없다는 뜻이 아니므로, 도구의 리뷰나 저장소를 살펴보세요.
+- RAG 파이프라인을 직접 만들어야 하나요, 아니면 완성된 도구를 써야 하나요?
+- 무엇을 만들어야 하는지에 따라 다릅니다. 문서 채팅 앱은 파일에 대해 질문할 수 있는 완성된 앱이고, 프레임워크와 벡터 데이터베이스 조합은 검색을 내 제품에 넣어야 할 때 쓰는 방법이며 이 경우 파싱, 평가, 유지보수도 직접 맡게 됩니다. PromptQuorum은 직접 만든 파이프라인과 완성된 도구의 비용이나 품질을 비교하지 않았습니다. 정하기 전에 내 문서로 후보 두 개를 시험해 보세요.
+- 이 도구 중 지식 그래프나 GraphRAG 기능을 문서에 명시한 것은 무엇인가요?
+- 각 README(2026년 12월 23일에 읽은 내용)에 따르면 [cognee](https://github.com/topoteretes/cognee)는 문서, 코드, 대화를 직접 호스팅하는 지식 그래프로 바꾸는 기능을 설명하고, [RAGFlow](https://github.com/infiniflow/ragflow)는 그래프 같은 구조를 생성하는 'Knowledge Compilation' 기능을 나열합니다. RAGFlow README는 GraphRAG라는 단어를 쓰지 않습니다. PromptQuorum은 그 날짜 기준으로 리뷰한 도구 
+- 표에는 언어 속성이 없어서 명시되어 있지 않습니다. 지원 여부는 도구 자체보다 연결하는 임베딩 모델과 LLM에 크게 좌우됩니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있습니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 어떤 임베딩 모델을 쓸 수 있는지는 도구의 문서에서 살펴보세요.
+- 나열된 GitHub 호스팅 프로젝트의 GitHub 페이지(2026년 12월 23일에 읽은 내용).
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)의 LICENSE 파일(2026년 12월 23일에 읽은 내용).
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/), [Milvus](https://milvus.io/docs/multi-vector-search.md)의 하이브리드 검색 문서(2026년 12월 23일에 읽은 내용).
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) 모델 카드와 [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee), [Ragas](https://github.com/explodinggradients/ragas)의 README(2026년 12월 23일에 읽은 내용).
+- [로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 데이터베이스를 한 가이드에 담았습니다.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 세 가지 문서 채팅 도구의 직접 비교입니다.
+
+## 2026-12-23 (vs origin/main)
+-  : r.name} — ${formatDisplayDate(r.date, lang)}${r.archived ? 
+- Tools that let a local model work with your own documents fall into five different kinds — RAG frameworks and pipelines, document and PDF chat apps, vector databases, notes-app integrations, and local search and research tools — and no single feature list compares them fairly. This guide compares ${
+- Compare ${KR_TOTAL} local RAG frameworks, document chat apps, vector databases, notes plugins and search tools by kind: licenses, Docker, API, local LLMs.
+- **PromptQuorum's directory lists ${KR_TOTAL} local knowledge and retrieval tools in five kinds that need separate comparison: RAG frameworks, document chat apps, vector databases, notes integrations and local search.**
+- GitHub Projects With No Update in 90 Days
+- How PromptQuorum Compared
+- What the Table Does Not Cover: Retrieval Basics
+- Licenses: Read the File Before You Assume "Free"
+- ${KR_TOTAL} tools, five kinds: RAG frameworks and pipelines (${KR_RAG_FRAMEWORKS}), document and PDF chat apps (${KR_DOCUMENT_PDF_CHAT}), notes-app integrations (${KR_NOTES_INTEGRATIONS}), local search and research tools (${KR_LOCAL_SEARCH}) and vector databases (${KR_VECTOR_DATABASES}).
+- The table is generated from each tool's record, which is based on its official README or website; a dash means "not stated in the documentation", not "no".
+- According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only). ${QUIET_COUNT} GitHub-hosted tools in the table show no update in the 90 days before that date and are listed in the next section.
+- Among the vector databases, ${VEC.hybridSearch} of ${KR_VECTOR_DATABASES} document hybrid search and ${VEC.metadataFilter} of ${KR_VECTOR_DATABASES} document metadata filtering; among the RAG frameworks, ${RAGF.visualBuilder} document a visual builder and ${RAGF.localLlm} document local-LLM support.
+- Several tools, such as Onyx, Karakeep and Surf, belong to more than one kind and appear in each.
+- GitHub Projects With No Update in 90 Days
+- PromptQuorum read the GitHub pages of these projects on 23 December 2026. Each date is the latest release or code push recorded in the PromptQuorum directory. A project with no update since then may be unmaintained, so check its repository before you rely on it. ${QUIET_COUNT} GitHub-hosted tools in
+- How PromptQuorum Compared
+- Each tool's facts — price, license, platforms, hardware needs and category-specific attributes — are stored once, in that tool's directory record. The comparison table below is generated from those records, and the tool's own review draws on the same record, so both rest on one data source.
+- Category-specific attributes (for example local-LLM support or hybrid search) were read from each project's official README or website and follow the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, an ente
+- **License.** According to their license files, read on 23 December 2026, Chroma, Milvus and Qdrant are Apache-2.0; for Weaviate, source code outside the "wl" directory is BSD-3-Clause and code inside it is available only under a separate enterprise license.
+- What the Table Does Not Cover: Retrieval Basics
+- **Hybrid search and fusion.** According to their documentation, read on 23 December 2026, [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combines a vector search with a keyword (BM25F) search, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) describes fusing dense an
+- **Embedding model and language.** The embedding model is a separate choice from the tool. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, the model can support more than 100 working languages and lists the MIT license. PromptQuorum did not tes
+- **Chunking and document parsing.** How a tool parses files and splits them into chunks can change what is retrieved. According to the [RAGFlow README](https://github.com/infiniflow/ragflow), read on 23 December 2026, RAGFlow offers template-based chunking and a visualization of text chunking that al
+- **Quality on your own documents.** The [Ragas README](https://github.com/explodinggradients/ragas), read on 23 December 2026, describes objective metrics and test-data generation for evaluating LLM applications. PromptQuorum has not run Ragas or any other evaluation on the listed tools. A small ques
+- **Network traffic.** "Local" describes where the model and the index run, not which connections a tool makes. Read each tool's documentation for model downloads, telemetry, hosted APIs and the network address its server listens on. PromptQuorum did not measure the network traffic of the listed tools
+- Licenses: Read the File Before You Assume "Free"
+- PromptQuorum read the LICENSE files of the four projects below on 23 December 2026. This is not legal advice; read the full file before you use a tool commercially.
+- **Dify.** According to its [LICENSE file](https://github.com/langgenius/dify/blob/main/LICENSE), Dify is licensed under "a modified version of the Apache License 2.0" with additional conditions. The file says a commercial license must be obtained if you operate a multi-tenant environment from the so
+- **FastGPT.** According to its [LICENSE file](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT is licensed under the Apache License 2.0 with additional conditions: a commercial license from the producer is required if you operate a multi-tenant SaaS service similar to FastGPT from the s
+- **Onyx.** According to its [LICENSE file](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), content under the "ee" directories is licensed under the Onyx Enterprise License, and content outside those directories is available under the "MIT Expat" license.
+- **Weaviate.** According to its [LICENSE file](https://github.com/weaviate/weaviate/blob/main/LICENSE), source code outside the "wl" directory is licensed under the BSD-3-Clause License, and code inside "wl" is available only under a separate enterprise license.
+- Dashes are gaps in the documentation PromptQuorum read, not negative findings. Some tools may support a feature their README does not mention.
+- According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only), so they no longer accept changes. Check each tool's review before choosing it for a new project.
+- Tools change quickly. Each tool's review states the version it covers, and this guide is refreshed when a review is.
+- Should I build my own RAG pipeline or use a packaged tool?
+- It depends on what you need to deliver. A document chat app is a ready-made application for asking questions about your files; a framework plus a vector database is one route when retrieval has to be built into your own product, and then you also take on parsing, evaluation and upkeep. PromptQuorum 
+- Which of these tools document knowledge-graph or GraphRAG features?
+- According to their READMEs, read on 23 December 2026, [cognee](https://github.com/topoteretes/cognee) describes turning documents, code and conversations into a self-hosted knowledge graph, and [RAGFlow](https://github.com/infiniflow/ragflow) lists a "Knowledge Compilation" feature that generates st
+- Do these tools work with German, Japanese or Korean documents?
+- The table does not say, because it has no language attribute. Support depends mainly on the embedding model and the LLM you connect, not on the tool alone. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, that model can support more than 100 wo
+- GitHub repository pages of the listed GitHub-hosted projects, read on 23 December 2026.
+- LICENSE files of [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) and [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), read on 23 December 2
+- Documentation on hybrid search from [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) and [Milvus](https://milvus.io/docs/multi-vector-search.md), read on 23 December 2026.
+- Model card of [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) and READMEs of [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) and [Ragas](https://github.com/explodinggradients/ragas), read on 23 December 2026.
+- [Best Local RAG Tools](/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain and vector databases in one guide.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — a head-to-head comparison of three document chat tools.
+- Tools, mit denen ein lokales Modell mit den eigenen Dokumenten arbeitet, lassen sich in fünf verschiedene Arten einteilen — RAG-Frameworks und -Pipelines, Dokumenten- und PDF-Chat-Apps, Vektordatenbanken, Notiz-App-Integrationen sowie lokale Such- und Recherche-Tools — und keine einzelne Funktionsli
+- ${KR_TOTAL} lokale RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Plugins und Suchtools nach Art verglichen: Lizenzen, Docker, API, lokale LLMs.
+- **Im PromptQuorum-Verzeichnis gibt es ${KR_TOTAL} lokale Wissens- und Retrieval-Tools in fünf Arten, die getrennt verglichen werden müssen: RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche. Die Tabelle unten vergleicht die Tools je Art.**
+- GitHub-Projekte ohne Update seit 90 Tagen
+- So hat PromptQuorum verglichen
+- Was die Tabelle nicht abdeckt: Retrieval-Grundlagen
+- Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen
+- ${KR_TOTAL} Tools, fünf Arten: RAG-Frameworks und -Pipelines (${KR_RAG_FRAMEWORKS}), Dokumenten- und PDF-Chat-Apps (${KR_DOCUMENT_PDF_CHAT}), Notiz-App-Integrationen (${KR_NOTES_INTEGRATIONS}), lokale Such- und Recherche-Tools (${KR_LOCAL_SEARCH}) und Vektordatenbanken (${KR_VECTOR_DATABASES}).
+- Die Tabelle wird aus dem Datensatz jedes Tools erzeugt, der auf dessen offizieller README oder Website beruht; ein Strich bedeutet „in der Dokumentation nicht genannt“, nicht „nein“.
+- Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar). ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle zeigen in den 90 Tagen vor diesem Datum kein Update und stehen im nächsten Abschnitt.
+- Jeder Toolname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.
+- Unter den Vektordatenbanken dokumentieren ${VEC.hybridSearch} von ${KR_VECTOR_DATABASES} die Hybridsuche und ${VEC.metadataFilter} von ${KR_VECTOR_DATABASES} die Metadatenfilterung; unter den RAG-Frameworks dokumentieren ${RAGF.visualBuilder} einen visuellen Builder und ${RAGF.localLlm} die Unterstü
+- Mehrere Tools, etwa Onyx, Karakeep und Surf, gehören zu mehr als einer Art und erscheinen in jeder davon.
+- GitHub-Projekte ohne Update seit 90 Tagen
+- PromptQuorum hat die GitHub-Seiten dieser Projekte am 23. Dezember 2026 gelesen. Das Datum ist jeweils die jüngste Veröffentlichung oder der jüngste Code-Push, wie im PromptQuorum-Verzeichnis erfasst. Ein Projekt ohne Update seitdem wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository,
+- So hat PromptQuorum verglichen
+- Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und kategoriespezifische Merkmale — sind einmal im Verzeichnis-Datensatz des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und die Rezension des Tools stützt sich auf denselben Datensatz;
+- Kategoriespezifische Merkmale (zum Beispiel Unterstützung lokaler LLMs oder Hybridsuche) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und folgen dem dortigen Wortlaut. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Aussage einges
+- In der Tabelle stehen nur Tools mit eigener PromptQuorum-Rezension. Der Vergleich listet Tools, die auf der eigenen Hardware laufen oder selbst gehostet werden können; er bildet keine Rangfolge, weil das passende Tool von Ihrer Anforderung abhängt.
+- Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um den vollständigen PromptQuorum-Rezension zu öffnen.
+- **Lizenz.** Laut den Lizenzdateien (gelesen am 23. Dezember 2026) stehen Chroma, Milvus und Qdrant unter Apache-2.0; bei Weaviate steht Quellcode außerhalb des Verzeichnisses „wl“ unter BSD-3-Clause, Code innerhalb davon nur unter einer gesonderten Enterprise-Lizenz.
+- Was die Tabelle nicht abdeckt: Retrieval-Grundlagen
+- **Hybridsuche und Fusion.** Laut ihrer Dokumentation (gelesen am 23. Dezember 2026) kombiniert [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) eine Vektorsuche mit einer Schlüsselwortsuche (BM25F), beschreibt [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) das Zusamm
+- **Embedding-Modell und Sprache.** Das Embedding-Modell ist eine eigene Entscheidung neben dem Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell mehr als 100 Arbeitssprachen unterstützen und nennt die MIT-Lizenz. PromptQuor
+- **Chunking und Dokumentenanalyse.** Wie ein Tool Dateien analysiert und in Chunks teilt, kann verändern, was abgerufen wird. Laut der [RAGFlow-README](https://github.com/infiniflow/ragflow) (gelesen am 23. Dezember 2026) bietet RAGFlow vorlagenbasiertes Chunking und eine Visualisierung des Text-Chun
+- **Qualität an den eigenen Dokumenten.** Die [Ragas-README](https://github.com/explodinggradients/ragas) (gelesen am 23. Dezember 2026) beschreibt objektive Metriken und die Erzeugung von Testdaten zur Bewertung von LLM-Anwendungen. PromptQuorum hat Ragas oder eine andere Bewertung für die aufgeführt
+- **Netzwerkverkehr.** „Lokal“ beschreibt, wo Modell und Index laufen, nicht, welche Verbindungen ein Tool aufbaut. Lesen Sie in der Dokumentation jedes Tools nach Modell-Downloads, Telemetrie, gehosteten APIs und der Netzwerkadresse, auf der sein Server lauscht. PromptQuorum hat den Netzwerkverkehr d
+- Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen
+- PromptQuorum hat die LICENSE-Dateien der vier folgenden Projekte am 23. Dezember 2026 gelesen. Das ist keine Rechtsberatung; lesen Sie die vollständige Datei, bevor Sie ein Tool geschäftlich einsetzen.
+- **Dify.** Laut der [LICENSE-Datei](https://github.com/langgenius/dify/blob/main/LICENSE) steht Dify unter „a modified version of the Apache License 2.0“ mit zusätzlichen Bedingungen. Danach ist eine kommerzielle Lizenz nötig, wenn Sie ohne schriftliche Genehmigung von Dify aus dem Quellcode eine Mul
+- **FastGPT.** Laut der [LICENSE-Datei](https://github.com/labring/FastGPT/blob/main/LICENSE) steht FastGPT unter der Apache License 2.0 mit zusätzlichen Bedingungen: Eine kommerzielle Lizenz des Herstellers ist nötig, wenn Sie ohne schriftliche Genehmigung aus dem Quellcode einen Multi-Tenant-SaaS-Di
+- **Onyx.** Laut der [LICENSE-Datei](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) steht der Inhalt der „ee“-Verzeichnisse unter der Onyx Enterprise License; der Inhalt außerhalb dieser Verzeichnisse ist unter der „MIT Expat“-Lizenz verfügbar.
+- **Weaviate.** Laut der [LICENSE-Datei](https://github.com/weaviate/weaviate/blob/main/LICENSE) steht Quellcode außerhalb des Verzeichnisses „wl“ unter der BSD-3-Clause-Lizenz; Code innerhalb von „wl“ ist nur unter einer gesonderten Enterprise-Lizenz erhältlich.
+- Striche sind Lücken in der Dokumentation, die PromptQuorum gelesen hat, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt.
+- Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar) und nehmen daher keine Änderungen mehr an. Prüfen Sie die Rezension des jeweiligen Tools, bevor Sie es für ein neues Projekt wählen.
+- Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, auf die sie sich bezieht, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts diese Angabe nicht nennt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder dessen Repository.
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Sollte ich eine eigene RAG-Pipeline bauen oder ein fertiges Tool nutzen?
+- Das hängt davon ab, was Sie liefern müssen. Eine Dokumenten-Chat-App ist eine fertige Anwendung, mit der Sie Fragen zu Ihren Dateien stellen; ein Framework plus Vektordatenbank ist ein Weg, wenn Retrieval in Ihr eigenes Produkt eingebaut werden muss — dann übernehmen Sie auch Parsing, Bewertung und 
+- Welche dieser Tools dokumentieren Wissensgraphen oder GraphRAG?
+- Laut ihren READMEs (gelesen am 23. Dezember 2026) beschreibt [cognee](https://github.com/topoteretes/cognee), wie aus Dokumenten, Code und Gesprächen ein selbst gehosteter Wissensgraph entsteht, und [RAGFlow](https://github.com/infiniflow/ragflow) nennt eine Funktion „Knowledge Compilation“, die unt
+- Funktionieren diese Tools mit deutschen Dokumenten?
+- Die Tabelle gibt das nicht an, weil sie kein Sprachmerkmal enthält. Die Unterstützung hängt vor allem vom Embedding-Modell und vom angebundenen LLM ab, nicht allein vom Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell meh
+- Die offizielle README oder Website jedes Tools, aufgeführt in der PromptQuorum-Rezension des jeweiligen Tools (verlinkt aus der Vergleichstabelle).
+- GitHub-Repository-Seiten der aufgeführten, auf GitHub gehosteten Projekte, gelesen am 23. Dezember 2026.
+- LICENSE-Dateien von [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) und [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), gelesen am 23. Dez
+- Dokumentation zur Hybridsuche von [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) und [Milvus](https://milvus.io/docs/multi-vector-search.md), gelesen am 23. Dezember 2026.
+- Modellkarte von [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) sowie READMEs von [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) und [Ragas](https://github.com/explodinggradients/ragas), gelesen am 23. Dezember 2026.
+- [Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain und Vektordatenbanken in einem Leitfaden.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — ein direkter Vergleich von drei Dokumenten-Chat-Tools.
+- Les outils qui permettent à un modèle local de travailler avec vos propres documents se répartissent en cinq types différents — frameworks et pipelines RAG, applications de chat avec documents et PDF, bases de données vectorielles, intégrations aux applications de notes, et outils de recherche local
+- Comparez ${KR_TOTAL} frameworks RAG, chats avec documents, bases vectorielles, plugins de notes et outils de recherche locaux : licences, Docker, API, LLM locaux.
+- **L'annuaire PromptQuorum recense ${KR_TOTAL} outils locaux de connaissance et de recherche en cinq types à comparer séparément : frameworks RAG, chat avec documents, bases vectorielles, intégrations de notes et recherche locale.**
+- Projets GitHub sans mise à jour depuis 90 jours
+- Méthode de comparaison de PromptQuorum
+- Ce que le tableau ne couvre pas : bases de la recherche
+- Licences : lisez le fichier avant de supposer « gratuit »
+- ${KR_TOTAL} outils, cinq types : frameworks et pipelines RAG (${KR_RAG_FRAMEWORKS}), applications de chat avec documents et PDF (${KR_DOCUMENT_PDF_CHAT}), intégrations aux applications de notes (${KR_NOTES_INTEGRATIONS}), outils de recherche locale (${KR_LOCAL_SEARCH}) et bases de données vectoriell
+- Le tableau est généré à partir de la fiche de chaque outil, établie d'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », et non « non ».
+- Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule). ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'affichent aucune mise à jour dans les 90 jours précédant cette date ; ils sont listés dans la section suivante.
+- Parmi les bases vectorielles, ${VEC.hybridSearch} sur ${KR_VECTOR_DATABASES} documentent la recherche hybride et ${VEC.metadataFilter} sur ${KR_VECTOR_DATABASES} le filtrage par métadonnées ; parmi les frameworks RAG, ${RAGF.visualBuilder} documentent un constructeur visuel et ${RAGF.localLlm} la pr
+- Plusieurs outils, comme Onyx, Karakeep et Surf, relèvent de plusieurs types et apparaissent dans chacun.
+- Projets GitHub sans mise à jour depuis 90 jours
+- PromptQuorum a lu les pages GitHub de ces projets le 23 décembre 2026. Chaque date correspond à la dernière version publiée ou au dernier push de code enregistré dans l'annuaire PromptQuorum. Un projet sans mise à jour depuis cette date peut ne plus être maintenu : consultez son dépôt avant de vous 
+- Méthode de comparaison de PromptQuorum
+- Les informations de chaque outil — prix, licence, plateformes, besoins matériels et attributs propres à sa catégorie — sont stockées une seule fois, dans la fiche de l'outil dans l'annuaire. Le tableau comparatif ci-dessous est généré à partir de ces fiches, et l'avis de l'outil s'appuie sur la même
+- Les attributs propres à chaque catégorie (par exemple la prise en charge des LLM locaux ou la recherche hybride) ont été repris du README ou du site officiel de chaque projet, en suivant la formulation exacte qui s'y trouve. Lorsque la documentation est muette, le tableau affiche un tiret plutôt que
+- **Licence.** Selon leurs fichiers de licence (lus le 23 décembre 2026), Chroma, Milvus et Qdrant sont sous Apache-2.0 ; pour Weaviate, le code source situé en dehors du répertoire « wl » est sous BSD-3-Clause et le code à l'intérieur n'est disponible que sous une licence entreprise distincte.
+- Ce que le tableau ne couvre pas : bases de la recherche
+- **Recherche hybride et fusion.** Selon leur documentation (lue le 23 décembre 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combine une recherche vectorielle et une recherche par mots-clés (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) décrit la fu
+- **Modèle d'embedding et langue.** Le modèle d'embedding est un choix distinct de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prendre en charge plus de 100 langues de travail et indique la licence MIT. PromptQuorum n'a 
+- **Découpage et analyse des documents.** La façon dont un outil analyse les fichiers et les découpe en segments peut modifier ce qui est retrouvé. Selon le [README de RAGFlow](https://github.com/infiniflow/ragflow) (lu le 23 décembre 2026), RAGFlow propose un découpage par modèles et une visualisatio
+- **Qualité sur vos propres documents.** Le [README de Ragas](https://github.com/explodinggradients/ragas) (lu le 23 décembre 2026) décrit des métriques objectives et la génération de données de test pour évaluer des applications LLM. PromptQuorum n'a exécuté ni Ragas ni aucune autre évaluation sur le
+- **Trafic réseau.** « Local » décrit l'endroit où tournent le modèle et l'index, pas les connexions qu'un outil établit. Consultez la documentation de chaque outil pour les téléchargements de modèles, la télémétrie, les API hébergées et l'adresse réseau sur laquelle son serveur écoute. PromptQuorum n
+- Licences : lisez le fichier avant de supposer « gratuit »
+- PromptQuorum a lu les fichiers LICENSE des quatre projets ci-dessous le 23 décembre 2026. Il ne s'agit pas d'un conseil juridique ; lisez le fichier complet avant d'utiliser un outil à titre commercial.
+- **Dify.** Selon son [fichier LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify est placé sous « a modified version of the Apache License 2.0 » avec des conditions supplémentaires. Le fichier indique qu'une licence commerciale est nécessaire si vous exploitez un environnement multi
+- **FastGPT.** Selon son [fichier LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT est placé sous Apache License 2.0 avec des conditions supplémentaires : une licence commerciale du producteur est requise si vous exploitez, à partir du code source et sans autorisation écrite, un
+- **Onyx.** Selon son [fichier LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), le contenu des répertoires « ee » relève de l'Onyx Enterprise License, et le contenu situé en dehors de ces répertoires est disponible sous la licence « MIT Expat ».
+- **Weaviate.** Selon son [fichier LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), le code source situé en dehors du répertoire « wl » est sous licence BSD-3-Clause, et le code à l'intérieur de « wl » n'est disponible que sous une licence entreprise distincte.
+- Les tirets correspondent à des lacunes dans la documentation lue par PromptQuorum, pas à des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ne mentionne pas.
+- Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule) et n'acceptent donc plus de modifications. Consultez l'avis de chaque outil avant de le choisir pour un nouveau projet.
+- Les outils évoluent vite. L'avis de chaque outil indique la version qu'il couvre, et ce guide est actualisé lorsqu'un avis l'est.
+- Dois-je construire mon propre pipeline RAG ou utiliser un outil prêt à l'emploi ?
+- Cela dépend de ce que vous devez livrer. Une application de chat avec documents est une application prête à l'emploi pour poser des questions sur vos fichiers ; un framework associé à une base vectorielle est une voie possible lorsque la recherche doit être intégrée à votre propre produit, et vous p
+- Lesquels de ces outils documentent des graphes de connaissances ou GraphRAG ?
+- Selon leurs README (lus le 23 décembre 2026), [cognee](https://github.com/topoteretes/cognee) décrit la transformation de documents, de code et de conversations en un graphe de connaissances auto-hébergé, et [RAGFlow](https://github.com/infiniflow/ragflow) présente une fonction « Knowledge Compilati
+- Ces outils fonctionnent-ils avec des documents en français ?
+- Le tableau ne l'indique pas, car il n'a pas d'attribut de langue. La prise en charge dépend surtout du modèle d'embedding et du LLM que vous connectez, pas seulement de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prend
+- Pages GitHub des projets listés hébergés sur GitHub, lues le 23 décembre 2026.
+- Fichiers LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) et [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lus le 23 décembre 
+- Documentation sur la recherche hybride de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) et [Milvus](https://milvus.io/docs/multi-vector-search.md), lue le 23 décembre 2026.
+- Fiche du modèle [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) et README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) et [Ragas](https://github.com/explodinggradients/ragas), lus le 23 décembre 2026.
+- [Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain et bases vectorielles dans un seul guide.
+- [AnythingLLM, PrivateGPT et Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — une comparaison directe de trois outils de chat avec documents.
+- Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks y pipelines RAG, apps de chat con documentos y PDF, bases de datos vectoriales, integraciones con apps de notas y herramientas locales de búsqueda e investigación — y ninguna
+- Compara ${KR_TOTAL} frameworks RAG, chats con documentos, bases vectoriales, plugins de notas y búsqueda locales por tipo: licencias, Docker, API y LLM locales.
+- **El directorio de PromptQuorum recoge ${KR_TOTAL} herramientas locales de conocimiento y recuperación en cinco tipos que se comparan por separado: frameworks RAG, chat con documentos, bases vectoriales, integraciones con notas y búsqueda local.**
+- Proyectos de GitHub sin actualización en 90 días
+- Cómo comparó PromptQuorum
+- Lo que la tabla no cubre: fundamentos de la recuperación
+- Licencias: lee el archivo antes de suponer «gratis»
+- Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks RAG, apps de chat con documentos, bases de datos vectoriales, integraciones con notas y búsqueda local — por eso las ${KR_TOTAL} herramientas del directorio de PromptQuorum s
+- ${KR_TOTAL} herramientas, cinco tipos: frameworks y pipelines RAG (${KR_RAG_FRAMEWORKS}), apps de chat con documentos y PDF (${KR_DOCUMENT_PDF_CHAT}), integraciones con apps de notas (${KR_NOTES_INTEGRATIONS}), herramientas locales de búsqueda e investigación (${KR_LOCAL_SEARCH}) y bases de datos ve
+- La tabla se genera a partir del registro de cada herramienta, basado en su README o sitio oficial; un guion significa «no indicado en la documentación», no «no».
+- Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura). ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no muestran ninguna actualización en los 90 días anteriores a esa fecha y se listan en la sección siguiente.
+- Cada nombre de herramienta de la tabla enlaza con su propia reseña en PromptQuorum, donde se explican la instalación y los límites.
+- Entre las bases de datos vectoriales, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentan búsqueda híbrida y ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtrado por metadatos; entre los frameworks RAG, ${RAGF.visualBuilder} documentan un constructor visual y ${RAGF.localLlm} compatibilidad
+- Varias herramientas, como Onyx, Karakeep y Surf, pertenecen a más de un tipo y aparecen en cada uno.
+- Proyectos de GitHub sin actualización en 90 días
+- PromptQuorum leyó las páginas de GitHub de estos proyectos el 23 de diciembre de 2026. Cada fecha es la última versión publicada o el último push de código registrado en el directorio de PromptQuorum. Un proyecto sin actualizaciones desde entonces puede estar abandonado: revisa su repositorio antes 
+- Cómo comparó PromptQuorum
+- Los datos de cada herramienta — precio, licencia, plataformas, requisitos de hardware y atributos específicos de su categoría — se guardan una sola vez, en el registro de esa herramienta en el directorio. La tabla comparativa de abajo se genera a partir de esos registros, y la reseña de la herramien
+- Los atributos específicos de cada categoría (por ejemplo, la compatibilidad con LLM locales o la búsqueda híbrida) se leyeron en el README o en el sitio web oficial de cada proyecto y siguen la redacción exacta de allí. Cuando la documentación no dice nada, la tabla muestra un guion en lugar de adiv
+- En la tabla solo figuran herramientas con reseña propia en PromptQuorum. La comparativa incluye herramientas que se ejecutan en tu propio hardware o que puedes autoalojar; no las clasifica en un ranking, porque la adecuada depende de tu restricción.
+- Elige abajo un tipo de herramienta y lee la fila de izquierda a derecha. Haz clic en el nombre de una herramienta para abrir su reseña completa en PromptQuorum.
+- **Licencia.** Según sus archivos de licencia (leídos el 23 de diciembre de 2026), Chroma, Milvus y Qdrant son Apache-2.0; en Weaviate, el código fuente fuera del directorio «wl» es BSD-3-Clause y el código dentro solo está disponible con una licencia empresarial aparte.
+- Lo que la tabla no cubre: fundamentos de la recuperación
+- **Búsqueda híbrida y fusión.** Según su documentación (leída el 23 de diciembre de 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina una búsqueda vectorial con una búsqueda por palabras clave (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) descr
+- **Modelo de embeddings e idioma.** El modelo de embeddings es una decisión distinta de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), el modelo puede admitir más de 100 idiomas de trabajo e indica la licencia MIT. Promp
+- **Fragmentación y análisis de documentos.** La forma en que una herramienta analiza los archivos y los divide en fragmentos puede cambiar lo que se recupera. Según el [README de RAGFlow](https://github.com/infiniflow/ragflow) (leído el 23 de diciembre de 2026), RAGFlow ofrece fragmentación basada en
+- **Calidad con tus propios documentos.** El [README de Ragas](https://github.com/explodinggradients/ragas) (leído el 23 de diciembre de 2026) describe métricas objetivas y la generación de datos de prueba para evaluar aplicaciones LLM. PromptQuorum no ha ejecutado Ragas ni ninguna otra evaluación en 
+- **Tráfico de red.** «Local» describe dónde se ejecutan el modelo y el índice, no las conexiones que establece una herramienta. Consulta la documentación de cada herramienta sobre descargas de modelos, telemetría, API alojadas y la dirección de red en la que escucha su servidor. PromptQuorum no midió
+- Licencias: lee el archivo antes de suponer «gratis»
+- PromptQuorum leyó los archivos LICENSE de los cuatro proyectos siguientes el 23 de diciembre de 2026. Esto no es asesoramiento jurídico; lee el archivo completo antes de usar una herramienta con fines comerciales.
+- **Dify.** Según su [archivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify tiene licencia «a modified version of the Apache License 2.0» con condiciones adicionales. El archivo indica que se necesita una licencia comercial si operas un entorno multiinquilino a partir del código
+- **FastGPT.** Según su [archivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT tiene licencia Apache License 2.0 con condiciones adicionales: se requiere una licencia comercial del productor si operas, a partir del código fuente y sin autorización escrita, un servicio SaaS mu
+- **Onyx.** Según su [archivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), el contenido de los directorios «ee» tiene licencia Onyx Enterprise License, y el contenido fuera de esos directorios está disponible con la licencia «MIT Expat».
+- **Weaviate.** Según su [archivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), el código fuente fuera del directorio «wl» tiene licencia BSD-3-Clause, y el código dentro de «wl» solo está disponible con una licencia empresarial aparte.
+- Los guiones son lagunas en la documentación que leyó PromptQuorum, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README no menciona.
+- Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura), por lo que ya no aceptan cambios. Consulta la reseña de cada herramienta antes de elegirla para un proyecto nuevo.
+- Las herramientas cambian rápido. La reseña de cada herramienta indica la versión que cubre, y esta guía se actualiza cuando se actualiza una reseña.
+- Significa que la documentación del propio proyecto no indica ese atributo. No significa que la función no exista; consulta la reseña de la herramienta o su repositorio.
+- Se actualiza dos veces al año y cada vez que se actualiza la reseña de alguna de las herramientas listadas, porque la tabla se genera a partir de los mismos datos que esas reseñas.
+- ¿Debería construir mi propio pipeline RAG o usar una herramienta ya hecha?
+- Depende de lo que necesites entregar. Una app de chat con documentos es una aplicación ya hecha para hacer preguntas sobre tus archivos; un framework junto con una base de datos vectorial es una vía cuando la recuperación debe integrarse en tu propio producto, y entonces también asumes el análisis d
+- ¿Cuáles de estas herramientas documentan grafos de conocimiento o GraphRAG?
+- Según sus README (leídos el 23 de diciembre de 2026), [cognee](https://github.com/topoteretes/cognee) describe cómo convertir documentos, código y conversaciones en un grafo de conocimiento autoalojado, y [RAGFlow](https://github.com/infiniflow/ragflow) incluye una función «Knowledge Compilation» qu
+- ¿Funcionan estas herramientas con documentos en español?
+- La tabla no lo indica, porque no tiene un atributo de idioma. La compatibilidad depende sobre todo del modelo de embeddings y del LLM que conectes, no solo de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), ese modelo pu
+- El README o sitio web oficial de cada herramienta, indicado en la reseña de esa herramienta en PromptQuorum (enlazado desde la tabla comparativa).
+- Páginas de GitHub de los proyectos listados alojados en GitHub, leídas el 23 de diciembre de 2026.
+- Archivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) y [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), leídos el 23 de dici
+- Documentación sobre búsqueda híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) y [Milvus](https://milvus.io/docs/multi-vector-search.md), leída el 23 de diciembre de 2026.
+- Ficha del modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) y README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) y [Ragas](https://github.com/explodinggradients/ragas), leídos el 23 de diciembre de 2026.
+- [Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain y bases de datos vectoriales en una sola guía.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — una comparación directa de tres herramientas de chat con documentos.
+- ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク・パイプライン、ドキュメント/PDFチャットアプリ、ベクトルデータベース、ノートアプリ連携、ローカル検索・リサーチツールという5つの異なる種類に分かれ、単一の機能一覧ではどれも公平に比較できません。このガイドでは、無料・フリーミアム・有料の${KR_TOTAL}ツールを種類ごとに比較します。比較表は各ツールのPromptQuorumレビューと同じデータから生成されるため、表とレビューは1つのデータソースに基づいています。
+- ローカルのRAGフレームワーク、ドキュメントチャット、ベクトルDB、ノート連携、検索ツール${KR_TOTAL}件を種類別に比較。ライセンス、Docker、API、ローカルLLM対応を整理しました。
+- **PromptQuorumのディレクトリには、別々に比較すべき5つの種類のローカル知識・検索ツールが${KR_TOTAL}件あります。RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索です。** まず種類を選び、下の表でその種類のツールを比較してください。
+- ライセンス:「無料」と決めつける前にファイルを読む
+- ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索という5つの異なる種類があるため、PromptQuorumディレクトリの${KR_TOTAL}ツールは、各ツール自身のレビューと同じツールデータから生成した表を使って、種類ごとに比較します。
+- ${KR_TOTAL}ツール、5つの種類:RAGフレームワーク・パイプライン(${KR_RAG_FRAMEWORKS})、ドキュメント/PDFチャットアプリ(${KR_DOCUMENT_PDF_CHAT})、ノートアプリ連携(${KR_NOTES_INTEGRATIONS})、ローカル検索・リサーチツール(${KR_LOCAL_SEARCH})、ベクトルデータベース(${KR_VECTOR_DATABASES})。
+- 表は各ツールのレコードから生成され、レコードは公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」の意味であり、「非対応」ではありません。
+- GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)です。表のうちGitHubで公開されている${QUIET_COUNT}ツールは、この日付までの90日間に更新が見られず、次のセクションに一覧しています。
+- 表のツール名はそれぞれPromptQuorum内の個別レビューにリンクしており、インストール手順や制限事項はそちらで扱っています。
+- ベクトルデータベースでは${KR_VECTOR_DATABASES}件中${VEC.hybridSearch}件がハイブリッド検索を、${VEC.metadataFilter}件がメタデータフィルタリングを記載しています。RAGフレームワークでは${RAGF.visualBuilder}件がビジュアルビルダーを、${RAGF.localLlm}件がローカルLLM対応を記載しています。
+- Onyx、Karakeep、Surfのように複数の種類にまたがるツールもあり、該当する種類のそれぞれに掲載されています。
+- PromptQuorumは2026年12月23日に、これらのプロジェクトのGitHubページを読み取りました。各日付は、PromptQuorumのディレクトリに記録された最新のリリースまたはコードのプッシュです。それ以降に更新がないプロジェクトは保守されていない可能性があるため、頼る前にリポジトリをご自身で調べてください。表のうちGitHubで公開されている${QUIET_COUNT}ツールには、2026年12月23日までの90日間に記録された更新がありません。GitHub以外で公開されているツールの変更履歴やストアページは、このガイドでは読み取っていません。
+- 各ツールの事実(価格、ライセンス、対応プラットフォーム、ハードウェア要件、種類ごとの属性)は、そのツールのディレクトリレコードに一度だけ保存されます。下の比較表はこのレコードから生成され、ツール自身のレビューも同じレコードを参照するため、両者は1つのデータソースに基づいています。
+- 種類ごとの属性(たとえばローカルLLM対応やハイブリッド検索)は、各プロジェクトの公式READMEまたはサイトから読み取り、そこにある表現どおりに記載しています。ドキュメントに記載がない場合、表は推測せずダッシュを表示します。条件付きの記述(ロードマップのみ、エンタープライズ版、関連プロジェクト、有料プラン)は表から外し、ツールのレビューで扱います。
+- 表に載るのは、PromptQuorumに個別レビューがあるツールだけです。この比較は、自分のハードウェアで動かせるツールやセルフホストできるツールを並べるもので、順位は付けません。適したツールは制約によって変わるためです。
+- **ライセンス。** 各ライセンスファイル(2026年12月23日に読み取った内容)によると、Chroma、Milvus、QdrantはApache-2.0です。Weaviateは「wl」ディレクトリ以外のソースコードがBSD-3-Clause、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。
+- **ハイブリッド検索と結果の統合。** 各ドキュメント(2026年12月23日に読み取った内容)によると、[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)はベクトル検索とキーワード(BM25F)検索を組み合わせ、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)は密ベクトルと疎ベクトルの結果をRRFまたはDBSFで統合する方法を説明し、[Milvus](https://milvus.io/docs/multi-vector-search.m
+- **埋め込みモデルと言語。** 埋め込みモデルはツールとは別に選ぶものです。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応でき、ライセンスはMITと記載されています。PromptQuorumは日本語を含むどの言語でも検索品質を試していません。各ツールがどの埋め込みモデルを使えるかを調べてください。
+- **チャンク分割とドキュメント解析。** ツールがファイルをどう解析してチャンクに分けるかで、取得される内容が変わることがあります。[RAGFlowのREADME](https://github.com/infiniflow/ragflow)(2026年12月23日に読み取った内容)によると、RAGFlowはテンプレートベースのチャンク分割と、人が介入できるチャンク分割の可視化を備えています。表の「ドキュメント形式」はプロジェクトが記載する形式だけを示しており、スキャン文書や表の解析品質はPromptQuorumでは試していません。
+- **自分のドキュメントでの品質。** [RagasのREADME](https://github.com/explodinggradients/ragas)(2026年12月23日に読み取った内容)には、LLMアプリケーションを評価するための客観的な指標とテストデータの生成が説明されています。PromptQuorumは、掲載ツールに対してRagasなどの評価を実施していません。自分のドキュメントから作った少数の質問セットは、2つの候補を決める前に比べる一つの方法です。
+- **ネットワーク通信。** 「ローカル」はモデルとインデックスが動く場所を指し、ツールがどんな接続を行うかを示すものではありません。モデルのダウンロード、テレメトリ、ホスト型API、サーバーが待ち受けるネットワークアドレスについては、各ツールのドキュメントを読んでください。PromptQuorumは掲載ツールのネットワーク通信を測定していません。
+- ライセンス:「無料」と決めつける前にファイルを読む
+- PromptQuorumは2026年12月23日に、以下の4プロジェクトのLICENSEファイルを読み取りました。これは法的助言ではありません。業務で使う前に、ファイル全文を読んでください。
+- **Dify。** [LICENSEファイル](https://github.com/langgenius/dify/blob/main/LICENSE)によると、Difyは追加条件付きの「a modified version of the Apache License 2.0」でライセンスされています。ファイルには、Difyの書面による許可なくソースコードからマルチテナント環境を運用する場合、またはフロントエンドのロゴや著作権表示を削除・変更する場合は商用ライセンスが必要と書かれています(フロントエンドを伴わない利用は対象外)。
+- **FastGPT。** [LICENSEファイル](https://github.com/labring/FastGPT/blob/main/LICENSE)によると、FastGPTは追加条件付きのApache License 2.0でライセンスされています。書面による許可なくソースコードからFastGPTに類似したマルチテナントSaaSを運用する場合、またはFastGPTのコンソールのロゴや著作権表示を削除・変更する場合は、提供元の商用ライセンスが必要です。
+- **Onyx。** [LICENSEファイル](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)によると、「ee」ディレクトリ内のコンテンツはOnyx Enterprise Licenseの下にあり、それ以外のコンテンツは「MIT Expat」ライセンスで提供されています。
+- **Weaviate。** [LICENSEファイル](https://github.com/weaviate/weaviate/blob/main/LICENSE)によると、「wl」ディレクトリ以外のソースコードはBSD-3-Clauseライセンス、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。
+- ダッシュは、PromptQuorumが読み取ったドキュメントにある記載の空白であり、否定的な結果ではありません。READMEに書かれていなくても、その機能に対応しているツールがあるかもしれません。
+- GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)で、変更を受け付けていません。新しいプロジェクトで選ぶ前に、各ツールのレビューをご覧ください。
+- ツールの変化は速いです。各ツールのレビューには対象バージョンが書かれており、このガイドはレビューが更新されるたびに更新します。
+- プロジェクト自身のドキュメントにその属性の記載がないという意味です。機能がないという意味ではありません。ツールのレビューやリポジトリを調べてください。
+- 自分でRAGパイプラインを組むべきですか、それとも完成したツールを使うべきですか。
+- 何を届けたいかによります。ドキュメントチャットアプリは、ファイルについて質問できる完成したアプリです。フレームワークとベクトルデータベースの組み合わせは、検索を自社の製品に組み込む必要がある場合の選択肢で、その場合は解析、評価、保守も自分で担います。PromptQuorumは、自作パイプラインと完成したツールのコストや品質を比較していません。決める前に、自分のドキュメントで2つの候補を試してください。
+- これらのツールのうち、ナレッジグラフやGraphRAGを記載しているのはどれですか。
+- 各READMEによると(2026年12月23日に読み取った内容)、[cognee](https://github.com/topoteretes/cognee)はドキュメント、コード、会話をセルフホストのナレッジグラフにする機能を説明し、[RAGFlow](https://github.com/infiniflow/ragflow)はグラフなどの構造を生成する「Knowledge Compilation」機能を挙げています。RAGFlowのREADMEにGraphRAGという語は使われていません。PromptQuorumは、この日付の時点でレビュー済みツールの中にGraphRAG専用のプロジェ
+- これらのツールは日本語のドキュメントでも使えますか。
+- 表には言語の属性がないため、記載はありません。対応状況は、ツール単体よりも、接続する埋め込みモデルとLLMに左右されます。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応できます。PromptQuorumは、日本語を含むどの言語でも検索品質を試していません。どの埋め込みモデルを使えるかは、各ツールのドキュメントで調べてください。
+- 掲載したGitHub公開プロジェクトのGitHubページ(2026年12月23日に読み取った内容)。
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)、[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)のLICENSEファイル(2026年12月23日に読み取った内容)。
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)、[Milvus](https://milvus.io/docs/multi-vector-search.md)のハイブリッド検索に関するドキュメント(2026年12月23日に読み取った内容)。
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)のモデルカード、[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)、[Ragas](https://github.com/explodinggradients/ragas)のREADME(2026年12月23日に読み取った内容)。
+- [ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools) — Open WebUI、AnythingLLM、LlamaIndex、LangChain、ベクトルデータベースを1本のガイドで。
+- [AnythingLLM・PrivateGPT・Open WebUI比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 3つのドキュメントチャットツールの直接比較。
+- 让本地模型处理你自己文档的工具分为五种不同类型——RAG框架与流水线、文档与PDF对话应用、向量数据库、笔记应用集成,以及本地搜索与研究工具——没有任何单一的功能清单能公平地比较它们。本指南逐类对比${KR_TOTAL}款免费、免费增值及付费工具,所用对比表与每款工具各自的PromptQuorum点评生成自同一份数据,因此表格与点评依据同一个数据来源。
+- 按类型对比${KR_TOTAL}款本地RAG框架、文档对话应用、向量数据库、笔记插件与搜索工具,涵盖许可证、Docker、API、本地LLM支持,数据取自各工具官方文档。
+- **PromptQuorum目录收录了${KR_TOTAL}款本地知识与检索工具,分为五种需要分别对比的类型:RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索。** 请先选定类型,再在下方表格中对比该类型的工具。
+- 让本地模型处理你自己文档的工具有五种不同类型——RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索——因此PromptQuorum目录中的${KR_TOTAL}款工具按类型分别比较,所用表格与每款工具各自的点评生成自同一份工具数据。
+- ${KR_TOTAL}款工具,五种类型:RAG框架与流水线(${KR_RAG_FRAMEWORKS}款)、文档与PDF对话应用(${KR_DOCUMENT_PDF_CHAT}款)、笔记应用集成(${KR_NOTES_INTEGRATIONS}款)、本地搜索与研究工具(${KR_LOCAL_SEARCH}款)以及向量数据库(${KR_VECTOR_DATABASES}款)。
+- 表格由每款工具的记录生成,记录依据其官方README或网站;短横线表示“文档中未说明”,而不是“不支持”。
+- 据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读)。表格中托管在GitHub上的${QUIET_COUNT}款工具在该日期之前的90天内没有更新,列在下一节。
+- 表格中的每个工具名都链接到PromptQuorum上该工具自己的点评,安装步骤和限制都在点评中说明。
+- 向量数据库中,${KR_VECTOR_DATABASES}款里有${VEC.hybridSearch}款记载了混合搜索,${VEC.metadataFilter}款记载了元数据过滤;RAG框架中,${RAGF.visualBuilder}款记载了可视化构建器,${RAGF.localLlm}款记载了对本地LLM的支持。
+- Onyx、Karakeep和Surf等若干工具属于不止一种类型,并在每种类型中都会出现。
+- PromptQuorum于2026年12月23日读取了这些项目的GitHub页面。每个日期是PromptQuorum目录中记录的最近一次发布或代码推送。自那以后没有更新的项目可能已不再维护,依赖它之前请自行查看其仓库。表格中托管在GitHub上的${QUIET_COUNT}款工具,在2026年12月23日之前的90天内没有记录到更新。本指南没有读取托管在其他平台的工具的更新日志或商店页面。
+- 每款工具的事实——价格、许可证、平台、硬件需求以及所属类别的专属属性——只在该工具的目录记录中保存一次。下方的对比表由这些记录生成,工具自己的点评也依据同一条记录,因此两者依据同一个数据来源。
+- 各类别的专属属性(例如本地LLM支持或混合搜索)读取自各项目的官方README或网站,并沿用其中的原话。文档没有说明时,表格显示短横线而不是猜测;当某项说法附有限定条件(仅在路线图中、企业版、配套项目或付费档),该属性不放入表格,而在该工具的点评中说明。
+- 表格中只有在PromptQuorum上有自己点评的工具。这份对比列出的是可在你自己的硬件上运行或可自托管的工具,不做排名,因为合适的工具取决于你的限制条件。
+- 请先在下方选择一种工具类型,然后横向阅读一行。点击工具名称即可打开其完整的PromptQuorum点评。
+- **许可证。** 据各自的许可证文件(2026年12月23日读取),Chroma、Milvus和Qdrant为Apache-2.0;Weaviate在“wl”目录之外的源代码为BSD-3-Clause,目录内的代码仅以单独的企业许可提供。
+- **混合搜索与结果融合。** 据各自文档(2026年12月23日读取),[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)把向量搜索与关键词(BM25F)搜索结合起来,[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)说明了用RRF或DBSF融合稠密与稀疏结果,[Milvus](https://milvus.io/docs/multi-vector-search.md)说明了使用RRF或加权排序器的多向量混合搜索。PromptQuorum没有
+- **嵌入模型与语言。** 嵌入模型是独立于工具之外的选择。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言,许可证为MIT。PromptQuorum没有测试中文或其他任何语言的检索质量;请查看各工具允许使用哪些嵌入模型。
+- **分块与文档解析。** 工具如何解析文件并切分成块,会影响检索到的内容。据[RAGFlow的README](https://github.com/infiniflow/ragflow)(2026年12月23日读取),RAGFlow提供基于模板的分块,以及允许人工干预的文本分块可视化。表格中的“文档格式”属性只列出项目文档中写明的格式;PromptQuorum没有测试扫描件或表格的解析质量。
+- **在你自己文档上的质量。** [Ragas的README](https://github.com/explodinggradients/ragas)(2026年12月23日读取)说明了用于评估LLM应用的客观指标和测试数据生成。PromptQuorum没有对所列工具运行Ragas或其他评估。用你自己的文档整理一小组问题,是在定下之前比较两个候选工具的一种办法。
+- **网络流量。** “本地”指模型和索引运行的位置,而不是工具会建立哪些连接。关于模型下载、遥测、托管API以及服务器监听的网络地址,请阅读各工具的文档。PromptQuorum没有测量所列工具的网络流量。
+- PromptQuorum于2026年12月23日读取了下列四个项目的LICENSE文件。这不是法律意见;在商业使用某款工具之前,请阅读完整文件。
+- **Dify。** 据其[LICENSE文件](https://github.com/langgenius/dify/blob/main/LICENSE),Dify采用附加条件的“a modified version of the Apache License 2.0”许可。文件写明:未经Dify书面授权,基于源代码运营多租户环境,或删除、修改前端中的徽标或版权信息,需要获得商业许可(不涉及前端的使用不在此限)。
+- **FastGPT。** 据其[LICENSE文件](https://github.com/labring/FastGPT/blob/main/LICENSE),FastGPT采用附加条件的Apache License 2.0许可:未经书面授权,基于源代码运营类似FastGPT的多租户SaaS服务,或删除、修改FastGPT控制台中的徽标或版权信息,需要获得出品方的商业许可。
+- **Onyx。** 据其[LICENSE文件](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE),“ee”目录下的内容采用Onyx Enterprise License,这些目录之外的内容采用“MIT Expat”许可。
+- **Weaviate。** 据其[LICENSE文件](https://github.com/weaviate/weaviate/blob/main/LICENSE),“wl”目录之外的源代码采用BSD-3-Clause许可,“wl”目录内的代码仅以单独的企业许可提供。
+- 短横线表示PromptQuorum所读文档中的空白,而不是否定性的结论。有些工具可能支持其README没有提到的功能。
+- 据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读),不再接受更改。为新项目选用之前,请先查看各工具的点评。
+- 工具变化很快。每款工具的点评都写明其所涵盖的版本,点评更新时本指南也会随之更新。
+- 它表示项目自己的文档没有说明该属性。这并不表示缺少该功能;请查看该工具的点评或其代码仓库。
+- 每年更新两次,并且每当所列工具之一的点评更新时也会更新,因为表格与这些点评生成自同一份数据。
+- 这取决于你要交付什么。文档对话应用是可直接就文件提问的现成应用;框架加向量数据库则适用于需要把检索嵌入你自己产品的情形,这时解析、评估和维护也要由你承担。PromptQuorum没有对比自建流水线与现成工具的成本或质量,因此在定下之前,请用你自己的文档试用两个候选工具。
+- 这些工具中哪些记载了知识图谱或GraphRAG功能?
+- 据各自README(2026年12月23日读取),[cognee](https://github.com/topoteretes/cognee)说明可把文档、代码和对话转为自托管的知识图谱,[RAGFlow](https://github.com/infiniflow/ragflow)列出了可生成图谱等结构的“Knowledge Compilation”功能。RAGFlow的README没有使用GraphRAG一词。截至该日期,PromptQuorum在已点评的工具中没有找到专门的GraphRAG项目,表格也没有对比图谱功能。
+- 表格没有语言属性,因此没有说明。支持情况主要取决于你连接的嵌入模型和LLM,而不只是工具本身。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言;PromptQuorum没有测试中文或其他任何语言的检索质量。请查阅工具文档,了解它允许使用哪些嵌入模型。
+- 每款工具的官方README或网站,列于该工具的PromptQuorum点评中(可从对比表链接进入)。
+- 所列托管在GitHub上的项目的GitHub页面,2026年12月23日读取。
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)和[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)的LICENSE文件,2026年12月23日读取。
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)和[Milvus](https://milvus.io/docs/multi-vector-search.md)关于混合搜索的文档,2026年12月23日读取。
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)的模型卡,以及[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)和[Ragas](https://github.com/explodinggradients/ragas)的README,2026年12月23日读取。
+- [最佳本地RAG工具](/zh/local-llms/best-local-rag-tools)——Open WebUI、AnythingLLM、LlamaIndex、LangChain和向量数据库合在一份指南里。
+- [AnythingLLM、PrivateGPT与Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)——三款文档对话工具的直接对比。
+- As ferramentas que permitem a um modelo local trabalhar com os seus próprios documentos são de cinco tipos diferentes — frameworks e pipelines RAG, apps de chat com documentos e PDF, bancos de dados vetoriais, integrações com apps de notas e ferramentas locais de busca e pesquisa — e nenhuma lista d
+- Compare ${KR_TOTAL} frameworks RAG, apps de chat com documentos, bancos vetoriais, plugins de notas e busca locais por tipo: licenças, Docker, API e LLMs locais.
+- **O diretório da PromptQuorum reúne ${KR_TOTAL} ferramentas locais de conhecimento e recuperação em cinco tipos comparados separadamente: frameworks RAG, chat com documentos, bancos vetoriais, integrações com notas e busca local.**
+- Projetos do GitHub sem atualização em 90 dias
+- Como a PromptQuorum comparou
+- O que a tabela não cobre: fundamentos da recuperação
+- Licenças: leia o arquivo antes de supor «grátis»
+- ${KR_TOTAL} ferramentas, cinco tipos: frameworks e pipelines de RAG (${KR_RAG_FRAMEWORKS}), apps de chat com documentos e PDFs (${KR_DOCUMENT_PDF_CHAT}), integrações com apps de notas (${KR_NOTES_INTEGRATIONS}), ferramentas locais de busca e pesquisa (${KR_LOCAL_SEARCH}) e bancos de dados vetoriais 
+- A tabela é gerada a partir do registro de cada ferramenta, baseado no README ou no site oficial dela; um traço significa «não informado na documentação», e não «não».
+- Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura). ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não mostram nenhuma atualização nos 90 dias anteriores a essa data e estão listadas na seção seguinte.
+- Cada nome de ferramenta na tabela leva à sua própria análise na PromptQuorum, onde são tratados os passos de instalação e os limites.
+- Entre os bancos de dados vetoriais, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentam busca híbrida e ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtragem por metadados; entre os frameworks RAG, ${RAGF.visualBuilder} documentam um construtor visual e ${RAGF.localLlm} suporte a LLMs locai
+- Várias ferramentas, como Onyx, Karakeep e Surf, pertencem a mais de um tipo e aparecem em cada um deles.
+- Projetos do GitHub sem atualização em 90 dias
+- A PromptQuorum leu as páginas do GitHub destes projetos em 23 de dezembro de 2026. Cada data é a última versão publicada ou o último push de código registrado no diretório da PromptQuorum. Um projeto sem atualização desde então pode estar abandonado: confira o repositório antes de depender dele. ${Q
+- Como a PromptQuorum comparou
+- Os dados de cada ferramenta — preço, licença, plataformas, requisitos de hardware e atributos específicos da categoria — são guardados uma única vez, no registro dessa ferramenta no diretório. A tabela comparativa abaixo é gerada a partir desses registros, e a análise da ferramenta se baseia no mesm
+- Os atributos específicos de cada categoria (por exemplo, suporte a LLMs locais ou busca híbrida) foram lidos no README ou no site oficial de cada projeto e seguem a redação exata de lá. Quando a documentação é omissa, a tabela mostra um traço em vez de adivinhar; quando uma afirmação tem ressalvas (
+- Somente ferramentas com análise própria na PromptQuorum constam na tabela. A comparação lista ferramentas que rodam no seu próprio hardware ou que você pode hospedar por conta própria; ela não as classifica em um ranking, porque a adequada depende da sua restrição.
+- **Licença.** Segundo os arquivos de licença (lidos em 23 de dezembro de 2026), Chroma, Milvus e Qdrant são Apache-2.0; no Weaviate, o código-fonte fora do diretório «wl» é BSD-3-Clause e o código dentro dele está disponível apenas sob uma licença empresarial separada.
+- O que a tabela não cobre: fundamentos da recuperação
+- **Busca híbrida e fusão.** Segundo a documentação deles (lida em 23 de dezembro de 2026), o [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina uma busca vetorial com uma busca por palavras-chave (BM25F), o [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) descreve
+- **Modelo de embeddings e idioma.** O modelo de embeddings é uma escolha separada da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), o modelo pode oferecer suporte a mais de 100 idiomas de trabalho e indica a licença MIT. A Pr
+- **Divisão em trechos e análise de documentos.** A forma como uma ferramenta analisa os arquivos e os divide em trechos pode alterar o que é recuperado. Segundo o [README do RAGFlow](https://github.com/infiniflow/ragflow) (lido em 23 de dezembro de 2026), o RAGFlow oferece divisão em trechos baseada 
+- **Qualidade nos seus próprios documentos.** O [README do Ragas](https://github.com/explodinggradients/ragas) (lido em 23 de dezembro de 2026) descreve métricas objetivas e a geração de dados de teste para avaliar aplicações com LLM. A PromptQuorum não executou o Ragas nem qualquer outra avaliação na
+- **Tráfego de rede.** «Local» descreve onde o modelo e o índice rodam, não quais conexões uma ferramenta faz. Consulte a documentação de cada ferramenta sobre downloads de modelos, telemetria, APIs hospedadas e o endereço de rede em que o servidor escuta. A PromptQuorum não mediu o tráfego de rede da
+- Licenças: leia o arquivo antes de supor «grátis»
+- A PromptQuorum leu os arquivos LICENSE dos quatro projetos abaixo em 23 de dezembro de 2026. Isto não é aconselhamento jurídico; leia o arquivo completo antes de usar uma ferramenta comercialmente.
+- **Dify.** Segundo o [arquivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), o Dify é licenciado sob «a modified version of the Apache License 2.0» com condições adicionais. O arquivo diz que é necessária uma licença comercial se você operar um ambiente multilocatário a partir do cód
+- **FastGPT.** Segundo o [arquivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), o FastGPT é licenciado sob a Apache License 2.0 com condições adicionais: é necessária uma licença comercial do produtor se você operar, a partir do código-fonte e sem autorização por escrito, um serviço 
+- **Onyx.** Segundo o [arquivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), o conteúdo dos diretórios «ee» é licenciado sob a Onyx Enterprise License, e o conteúdo fora desses diretórios está disponível sob a licença «MIT Expat».
+- **Weaviate.** Segundo o [arquivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), o código-fonte fora do diretório «wl» é licenciado sob a BSD-3-Clause, e o código dentro de «wl» está disponível apenas sob uma licença empresarial separada.
+- Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que o README delas não menciona.
+- Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura) e, por isso, não aceitam mais alterações. Consulte a análise de cada ferramenta antes de escolhê-la para um projeto novo.
+- As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que cobre, e este guia é atualizado quando uma análise é atualizada.
+- Devo montar meu próprio pipeline RAG ou usar uma ferramenta pronta?
+- Depende do que você precisa entregar. Um app de chat com documentos é uma aplicação pronta para fazer perguntas sobre os seus arquivos; um framework com um banco de dados vetorial é um caminho quando a recuperação precisa ser integrada ao seu próprio produto, e então você também assume a análise de 
+- Quais destas ferramentas documentam grafos de conhecimento ou GraphRAG?
+- Segundo os README (lidos em 23 de dezembro de 2026), o [cognee](https://github.com/topoteretes/cognee) descreve a transformação de documentos, código e conversas em um grafo de conhecimento hospedado por conta própria, e o [RAGFlow](https://github.com/infiniflow/ragflow) traz um recurso «Knowledge C
+- Estas ferramentas funcionam com documentos em português?
+- A tabela não informa, porque não tem um atributo de idioma. O suporte depende principalmente do modelo de embeddings e do LLM que você conecta, e não só da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), esse modelo pode ofer
+- Páginas do GitHub dos projetos listados hospedados no GitHub, lidas em 23 de dezembro de 2026.
+- Arquivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) e [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lidos em 23 de dezem
+- Documentação sobre busca híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) e [Milvus](https://milvus.io/docs/multi-vector-search.md), lida em 23 de dezembro de 2026.
+- Cartão do modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) e README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) e [Ragas](https://github.com/explodinggradients/ragas), lidos em 23 de dezembro de 2026.
+- [Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain e bancos de dados vetoriais em um só guia.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — uma comparação direta de três ferramentas de chat com documentos.
+- تنقسم الأدوات التي تتيح لنموذج محلي العمل مع مستنداتك الخاصة إلى خمسة أنواع مختلفة — أطر RAG وخطوط المعالجة، وتطبيقات محادثة المستندات وملفات PDF، وقواعد البيانات المتجهية، وتكاملات تطبيقات الملاحظات، وأدوات البحث المحلي والاستقصاء — ولا توجد قائمة ميزات واحدة تقارن بينها بإنصاف. يقارن هذا الدليل ${
+- قارن ${KR_TOTAL} أداة محلية من أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية وإضافات الملاحظات والبحث حسب النوع: التراخيص وDocker وAPI والنماذج المحلية.
+- **يضم دليل PromptQuorum ${KR_TOTAL} أداة محلية للمعرفة والاسترجاع في خمسة أنواع تحتاج كلٌّ منها إلى مقارنة منفصلة: أطر RAG، وتطبيقات محادثة المستندات، وقواعد البيانات المتجهية، وتكاملات الملاحظات، والبحث المحلي.** اختر النوع أولًا، ثم قارن أدوات هذا النوع في الجدول أدناه.
+- مشاريع GitHub بلا تحديث منذ 90 يومًا
+- طريقة مقارنة PromptQuorum
+- ما لا يغطيه الجدول: أساسيات الاسترجاع
+- التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»
+- ${KR_TOTAL} أداة في خمسة أنواع: أطر RAG وخطوط المعالجة (${KR_RAG_FRAMEWORKS})، وتطبيقات محادثة المستندات وملفات PDF (${KR_DOCUMENT_PDF_CHAT})، وتكاملات تطبيقات الملاحظات (${KR_NOTES_INTEGRATIONS})، وأدوات البحث المحلي والاستقصاء (${KR_LOCAL_SEARCH})، وقواعد البيانات المتجهية (${KR_VECTOR_DATABASES})
+- يُولَّد الجدول من سجل كل أداة المبني على ملف README الرسمي أو موقعها؛ والشرطة تعني «غير مذكور في الوثائق» وليس «غير مدعوم».
+- بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط). ولا تُظهر ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث خلال 90 يومًا قبل هذا التاريخ، وهي مدرجة في القسم التالي.
+- كل اسم أداة في الجدول يرتبط بمراجعتها الخاصة في PromptQuorum، حيث تُشرح خطوات التثبيت والحدود.
+- من بين قواعد البيانات المتجهية، توثّق ${VEC.hybridSearch} من ${KR_VECTOR_DATABASES} البحث الهجين، وتوثّق ${VEC.metadataFilter} من ${KR_VECTOR_DATABASES} التصفية بالبيانات الوصفية؛ ومن بين أطر RAG، توثّق ${RAGF.visualBuilder} أداة بناء مرئية وتوثّق ${RAGF.localLlm} دعم النماذج المحلية.
+- وتنتمي أدوات عدة، مثل Onyx وKarakeep وSurf، إلى أكثر من نوع وتظهر في كل نوع منها.
+- مشاريع GitHub بلا تحديث منذ 90 يومًا
+- قرأت PromptQuorum صفحات GitHub لهذه المشاريع في 23 ديسمبر 2026. كل تاريخ هو آخر إصدار أو آخر دفع للشيفرة مسجَّل في دليل PromptQuorum. المشروع الذي لم يُحدَّث منذ ذلك التاريخ قد لا يكون مُصانًا، فتحقق من مستودعه بنفسك قبل الاعتماد عليه. لا تملك ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub
+- طريقة مقارنة PromptQuorum
+- تُحفَظ حقائق كل أداة — السعر والترخيص والمنصات ومتطلبات العتاد والسمات الخاصة بفئتها — مرة واحدة في سجل الأداة بالدليل. يُولَّد جدول المقارنة أدناه من هذه السجلات، وتعتمد مراجعة الأداة على السجل نفسه، فيستند الاثنان إلى مصدر بيانات واحد.
+- قُرئت السمات الخاصة بكل فئة (مثل دعم النماذج المحلية أو البحث الهجين) من ملف README الرسمي لكل مشروع أو من موقعه، وتتبع صياغته الحرفية. وحين تسكت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحين تكون العبارة مقيّدة (خارطة طريق فقط، أو إصدار للمؤسسات، أو مشروع مرافق، أو باقة مدفوعة) تُترك السمة خارج الجدول
+- لا يضم الجدول إلا الأدوات التي لها مراجعتها الخاصة في PromptQuorum. تسرد المقارنة أدوات تعمل على عتادك أو يمكنك استضافتها بنفسك، ولا ترتّبها، لأن الأداة المناسبة تعتمد على قيدك.
+- **الترخيص.** بحسب ملفات الترخيص (قُرئت في 23 ديسمبر 2026)، تستخدم Chroma وMilvus وQdrant ترخيص Apache-2.0؛ أما في Weaviate فالشيفرة المصدرية خارج مجلد «wl» بترخيص BSD-3-Clause، والشيفرة داخله متاحة فقط بترخيص مؤسسي منفصل.
+- ما لا يغطيه الجدول: أساسيات الاسترجاع
+- **البحث الهجين ودمج النتائج.** بحسب وثائقها (قُرئت في 23 ديسمبر 2026)، تجمع [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) بين البحث المتجهي والبحث بالكلمات المفتاحية (BM25F)، وتصف [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) دمج النتائج الكثيفة والمتناثرة باستخد
+- **نموذج التضمين واللغة.** نموذج التضمين اختيار منفصل عن الأداة. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن للنموذج دعم أكثر من 100 لغة عمل، ويُذكر ترخيصه MIT. لم تختبر PromptQuorum جودة الاسترجاع بالعربية ولا بأي لغة أخرى؛ تحقق من نماذج التضمين
+- **التقطيع وتحليل المستندات.** قد تتغير النتائج المسترجعة بحسب طريقة تحليل الأداة للملفات وتقطيعها إلى أجزاء. بحسب [ملف README الخاص بـ RAGFlow](https://github.com/infiniflow/ragflow) (قُرئ في 23 ديسمبر 2026)، توفر RAGFlow تقطيعًا قائمًا على القوالب وعرضًا مرئيًا لتقطيع النص يتيح التدخل البشري. تسرد 
+- **الجودة على مستنداتك الخاصة.** يصف [ملف README الخاص بـ Ragas](https://github.com/explodinggradients/ragas) (قُرئ في 23 ديسمبر 2026) مقاييس موضوعية وتوليد بيانات اختبار لتقييم تطبيقات النماذج اللغوية. لم تشغّل PromptQuorum أداة Ragas ولا أي تقييم آخر على الأدوات المدرجة. ومجموعة صغيرة من الأسئلة من
+- **حركة الشبكة.** «محلي» يصف مكان تشغيل النموذج والفهرس، لا الاتصالات التي تجريها الأداة. اقرأ وثائق كل أداة بشأن تنزيل النماذج والقياس عن بُعد وواجهات API المستضافة وعنوان الشبكة الذي يستمع إليه خادمها. لم تقِس PromptQuorum حركة الشبكة للأدوات المدرجة.
+- التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»
+- قرأت PromptQuorum ملفات LICENSE للمشاريع الأربعة أدناه في 23 ديسمبر 2026. هذه ليست استشارة قانونية؛ اقرأ الملف كاملًا قبل استخدام أي أداة تجاريًا.
+- **Dify.** بحسب [ملف LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)، تُرخَّص Dify بموجب «a modified version of the Apache License 2.0» مع شروط إضافية. ينص الملف على ضرورة الحصول على ترخيص تجاري إذا شغّلت بيئة متعددة المستأجرين من الشيفرة المصدرية دون إذن كتابي من Dify، أو إذا أزلت الش
+- **FastGPT.** بحسب [ملف LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE)، تُرخَّص FastGPT بموجب Apache License 2.0 مع شروط إضافية: يلزم ترخيص تجاري من الجهة المنتجة إذا شغّلت من الشيفرة المصدرية ودون إذن كتابي خدمة SaaS متعددة المستأجرين مشابهة لـ FastGPT، أو إذا أزلت الشعار أو معلومات 
+- **Onyx.** بحسب [ملف LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)، يخضع المحتوى الموجود تحت مجلدات «ee» لترخيص Onyx Enterprise License، ويتاح المحتوى خارج تلك المجلدات بترخيص «MIT Expat».
+- **Weaviate.** بحسب [ملف LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)، تخضع الشيفرة المصدرية خارج مجلد «wl» لترخيص BSD-3-Clause، أما الشيفرة داخل «wl» فمتاحة فقط بترخيص مؤسسي منفصل.
+- الشرطات فجوات في الوثائق التي قرأتها PromptQuorum وليست نتائج سلبية. وقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها.
+- بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط)، فلا يقبلان تغييرات بعد الآن. راجع مراجعة كل أداة قبل اختيارها لمشروع جديد.
+- الأدوات تتغير بسرعة. تذكر مراجعة كل أداة الإصدار الذي تغطيه، ويُحدَّث هذا الدليل عند تحديث أي مراجعة.
+- هل أبني خط RAG خاصًا بي أم أستخدم أداة جاهزة؟
+- يعتمد ذلك على ما تحتاج إلى تسليمه. تطبيق محادثة المستندات تطبيق جاهز لطرح الأسئلة عن ملفاتك؛ أما الإطار مع قاعدة بيانات متجهية فهو طريق مناسب حين يجب دمج الاسترجاع في منتجك الخاص، وعندها تتولى أيضًا تحليل المستندات والتقييم والصيانة. لم تقارن PromptQuorum تكلفة الخطوط المخصصة أو جودتها بالأدوات الجا
+- أي هذه الأدوات توثّق الرسوم المعرفية أو ميزات GraphRAG؟
+- بحسب ملفات README الخاصة بها (قُرئت في 23 ديسمبر 2026)، تصف [cognee](https://github.com/topoteretes/cognee) تحويل المستندات والشيفرة والمحادثات إلى رسم معرفي مستضاف ذاتيًا، وتذكر [RAGFlow](https://github.com/infiniflow/ragflow) ميزة «Knowledge Compilation» التي تولّد بنى منها الرسوم. لا يستخدم ملف R
+- هل تعمل هذه الأدوات مع المستندات العربية؟
+- لا يذكر الجدول ذلك لأنه لا يتضمن سمة للّغة. يعتمد الدعم أساسًا على نموذج التضمين والنموذج اللغوي اللذين تربطهما، لا على الأداة وحدها. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن لهذا النموذج دعم أكثر من 100 لغة عمل؛ ولم تختبر PromptQuorum جودة ا
+- صفحات GitHub للمشاريع المدرجة المستضافة على GitHub، قُرئت في 23 ديسمبر 2026.
+- ملفات LICENSE لكل من [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) و[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) و[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) و[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)، قُرئت في 23 ديسمبر 2
+- وثائق البحث الهجين لدى [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) و[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) و[Milvus](https://milvus.io/docs/multi-vector-search.md)، قُرئت في 23 ديسمبر 2026.
+- بطاقة نموذج [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) وملفات README الخاصة بـ [RAGFlow](https://github.com/infiniflow/ragflow) و[cognee](https://github.com/topoteretes/cognee) و[Ragas](https://github.com/explodinggradients/ragas)، قُرئت في 23 ديسمبر 2026.
+- [أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) — Open WebUI وAnythingLLM وLlamaIndex وLangChain وقواعد البيانات المتجهية في دليل واحد.
+- [AnythingLLM مقابل PrivateGPT مقابل Open WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة مباشرة بين ثلاث أدوات لمحادثة المستندات.
+- 로컬 RAG·문서 채팅·벡터 DB 도구 비교 2026
+- 로컬 모델이 내 문서를 다루게 해 주는 도구는 RAG 프레임워크와 파이프라인, 문서·PDF 채팅 앱, 벡터 데이터베이스, 노트 앱 통합, 로컬 검색·리서치 도구의 다섯 가지 종류로 나뉘며, 하나의 기능 목록으로는 이들을 공정하게 비교할 수 없습니다. 이 가이드는 무료, 프리미엄 및 유료 도구 ${KR_TOTAL}개를 종류별로 하나씩 비교하며, 비교표는 각 도구의 PromptQuorum 리뷰와 같은 데이터로 생성되므로 표와 리뷰는 하나의 데이터 출처에 기반합니다.
+- 로컬 RAG 프레임워크, 문서 채팅 앱, 벡터 DB, 노트 플러그인, 검색 도구 ${KR_TOTAL}개를 종류별로 비교합니다. 라이선스, Docker, API, 로컬 LLM 지원을 정리했습니다.
+- **PromptQuorum 디렉터리에는 따로 비교해야 하는 다섯 종류의 로컬 지식·검색 도구가 ${KR_TOTAL}개 있습니다. RAG 프레임워크, 문서 채팅 앱, 벡터 데이터베이스, 노트 연동, 로컬 검색입니다.** 먼저 종류를 고른 뒤, 아래 표에서 그 종류의 도구를 비교하세요.
+- 90일간 업데이트가 없는 GitHub 프로젝트
+- 라이선스: "무료"라고 단정하기 전에 파일을 읽으세요
+- 도구 ${KR_TOTAL}개, 다섯 종류: RAG 프레임워크와 파이프라인(${KR_RAG_FRAMEWORKS}개), 문서·PDF 채팅 앱(${KR_DOCUMENT_PDF_CHAT}개), 노트 앱 통합(${KR_NOTES_INTEGRATIONS}개), 로컬 검색·리서치 도구(${KR_LOCAL_SEARCH}개), 벡터 데이터베이스(${KR_VECTOR_DATABASES}개).
+- 표는 각 도구의 레코드로 생성되며, 레코드는 공식 README 또는 사이트를 바탕으로 합니다. 대시는 '문서에 명시되지 않음'을 뜻하며 '지원 안 함'이 아닙니다.
+- GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어 있습니다(읽기 전용). 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 이 날짜 이전 90일 동안 업데이트가 없으며, 다음 섹션에 나열했습니다.
+- 표의 모든 도구 이름은 PromptQuorum의 해당 도구 리뷰로 연결되며, 설치 방법과 한계는 리뷰에서 다룹니다.
+- 벡터 데이터베이스는 ${KR_VECTOR_DATABASES}개 중 ${VEC.hybridSearch}개가 하이브리드 검색을, ${VEC.metadataFilter}개가 메타데이터 필터링을 문서에 명시합니다. RAG 프레임워크는 ${RAGF.visualBuilder}개가 비주얼 빌더를, ${RAGF.localLlm}개가 로컬 LLM 지원을 명시합니다.
+- Onyx, Karakeep, Surf처럼 여러 종류에 속하는 도구는 각 종류에 모두 나타납니다.
+- 90일간 업데이트가 없는 GitHub 프로젝트
+- PromptQuorum은 2026년 12월 23일에 이 프로젝트들의 GitHub 페이지를 읽었습니다. 각 날짜는 PromptQuorum 디렉터리에 기록된 가장 최근 릴리스 또는 코드 푸시입니다. 그 이후 업데이트가 없는 프로젝트는 유지보수가 중단되었을 수 있으므로, 의존하기 전에 저장소를 직접 살펴보세요. 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 2026년 12월 23일 이전 90일 동안 기록된 업데이트가 없습니다. GitHub 이외에서 호스팅되는 도구의 변경 이력이나 스토어 페이지는 이 가이드를 위해 읽지
+- 각 도구의 사실 정보(가격, 라이선스, 플랫폼, 하드웨어 요구 사항, 종류별 속성)는 해당 도구의 디렉터리 레코드에 한 번만 저장됩니다. 아래 비교표는 이 레코드로 생성되고 도구 자체의 리뷰도 같은 레코드를 참조하므로, 둘은 하나의 데이터 출처에 기반합니다.
+- 종류별 속성(예: 로컬 LLM 지원, 하이브리드 검색)은 각 프로젝트의 공식 README 또는 사이트에서 읽은 문구를 그대로 따릅니다. 문서에 언급이 없으면 표는 추측하지 않고 대시를 표시하며, 조건이 붙은 주장(로드맵에만 있음, 엔터프라이즈 에디션, 별도 프로젝트, 유료 플랜)은 표에서 빼고 해당 도구의 리뷰에서 다룹니다.
+- 표에는 PromptQuorum에 자체 리뷰가 있는 도구만 포함됩니다. 이 비교는 내 하드웨어에서 실행하거나 직접 호스팅할 수 있는 도구를 나열할 뿐 순위를 매기지 않습니다. 알맞은 도구는 제약 조건에 따라 달라지기 때문입니다.
+- **라이선스.** 각 라이선스 파일(2026년 12월 23일에 읽은 내용)에 따르면 Chroma, Milvus, Qdrant는 Apache-2.0입니다. Weaviate는 'wl' 디렉터리 밖의 소스 코드가 BSD-3-Clause이고, 그 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.
+- **하이브리드 검색과 결과 융합.** 각 문서(2026년 12월 23일에 읽은 내용)에 따르면 [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)는 벡터 검색과 키워드(BM25F) 검색을 결합하고, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)는 밀집 결과와 희소 결과를 RRF 또는 DBSF로 융합하는 방법을 설명하며, [Milvus](https://milvus.io/docs/multi-vector-s
+- **임베딩 모델과 언어.** 임베딩 모델은 도구와 별개로 고르는 것입니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있고 라이선스는 MIT입니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 각 도구가 어떤 임베딩 모델을 쓸 수 있는지 살펴보세요.
+- **청킹과 문서 파싱.** 도구가 파일을 어떻게 파싱해 청크로 나누는지에 따라 검색되는 내용이 달라질 수 있습니다. [RAGFlow README](https://github.com/infiniflow/ragflow)(2026년 12월 23일에 읽은 내용)에 따르면 RAGFlow는 템플릿 기반 청킹과 사람이 개입할 수 있는 텍스트 청킹 시각화를 제공합니다. 표의 '문서 형식' 속성은 프로젝트가 명시한 형식만 보여 주며, 스캔 문서나 표의 파싱 품질은 PromptQuorum이 테스트하지 않았습니다.
+- **내 문서에서의 품질.** [Ragas README](https://github.com/explodinggradients/ragas)(2026년 12월 23일에 읽은 내용)는 LLM 애플리케이션을 평가하기 위한 객관적 지표와 테스트 데이터 생성을 설명합니다. PromptQuorum은 나열된 도구에 대해 Ragas나 다른 평가를 실행하지 않았습니다. 내 문서로 만든 작은 질문 세트는 두 후보를 정하기 전에 비교하는 한 가지 방법입니다.
+- **네트워크 트래픽.** '로컬'은 모델과 인덱스가 실행되는 위치를 뜻하며, 도구가 어떤 연결을 만드는지를 뜻하지 않습니다. 모델 다운로드, 텔레메트리, 호스팅 API, 서버가 대기하는 네트워크 주소는 각 도구의 문서를 읽어 보세요. PromptQuorum은 나열된 도구의 네트워크 트래픽을 측정하지 않았습니다.
+- 라이선스: "무료"라고 단정하기 전에 파일을 읽으세요
+- PromptQuorum은 2026년 12월 23일에 아래 네 프로젝트의 LICENSE 파일을 읽었습니다. 법률 자문이 아닙니다. 상업적으로 사용하기 전에 파일 전체를 읽으세요.
+- **Dify.** [LICENSE 파일](https://github.com/langgenius/dify/blob/main/LICENSE)에 따르면 Dify는 추가 조건이 붙은 'a modified version of the Apache License 2.0'로 제공됩니다. 파일에는 Dify의 서면 허가 없이 소스 코드로 멀티 테넌트 환경을 운영하거나 프런트엔드의 로고 또는 저작권 표시를 제거·수정하려면 상업용 라이선스가 필요하다고 적혀 있습니다(프런트엔드를 쓰지 않는 사용은 제외).
+- **FastGPT.** [LICENSE 파일](https://github.com/labring/FastGPT/blob/main/LICENSE)에 따르면 FastGPT는 추가 조건이 붙은 Apache License 2.0로 제공됩니다. 서면 허가 없이 소스 코드로 FastGPT와 유사한 멀티 테넌트 SaaS를 운영하거나 FastGPT 콘솔의 로고 또는 저작권 표시를 제거·수정하려면 제작사의 상업용 라이선스가 필요합니다.
+- **Onyx.** [LICENSE 파일](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)에 따르면 'ee' 디렉터리의 콘텐츠는 Onyx Enterprise License를 따르고, 그 밖의 콘텐츠는 'MIT Expat' 라이선스로 제공됩니다.
+- **Weaviate.** [LICENSE 파일](https://github.com/weaviate/weaviate/blob/main/LICENSE)에 따르면 'wl' 디렉터리 밖의 소스 코드는 BSD-3-Clause 라이선스이고, 'wl' 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.
+- 대시는 PromptQuorum이 읽은 문서에 기록이 없다는 뜻이며, 부정적인 결과가 아닙니다. README에 언급이 없어도 해당 기능을 지원하는 도구가 있을 수 있습니다.
+- GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어(읽기 전용) 더 이상 변경을 받지 않습니다. 새 프로젝트에 고르기 전에 각 도구의 리뷰를 살펴보세요.
+- 도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 다루는 버전이 적혀 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.
+- 프로젝트 자체 문서에 해당 속성이 명시되어 있지 않다는 뜻입니다. 기능이 없다는 뜻이 아니므로, 도구의 리뷰나 저장소를 살펴보세요.
+- RAG 파이프라인을 직접 만들어야 하나요, 아니면 완성된 도구를 써야 하나요?
+- 무엇을 만들어야 하는지에 따라 다릅니다. 문서 채팅 앱은 파일에 대해 질문할 수 있는 완성된 앱이고, 프레임워크와 벡터 데이터베이스 조합은 검색을 내 제품에 넣어야 할 때 쓰는 방법이며 이 경우 파싱, 평가, 유지보수도 직접 맡게 됩니다. PromptQuorum은 직접 만든 파이프라인과 완성된 도구의 비용이나 품질을 비교하지 않았습니다. 정하기 전에 내 문서로 후보 두 개를 시험해 보세요.
+- 이 도구 중 지식 그래프나 GraphRAG 기능을 문서에 명시한 것은 무엇인가요?
+- 각 README(2026년 12월 23일에 읽은 내용)에 따르면 [cognee](https://github.com/topoteretes/cognee)는 문서, 코드, 대화를 직접 호스팅하는 지식 그래프로 바꾸는 기능을 설명하고, [RAGFlow](https://github.com/infiniflow/ragflow)는 그래프 같은 구조를 생성하는 'Knowledge Compilation' 기능을 나열합니다. RAGFlow README는 GraphRAG라는 단어를 쓰지 않습니다. PromptQuorum은 그 날짜 기준으로 리뷰한 도구 
+- 표에는 언어 속성이 없어서 명시되어 있지 않습니다. 지원 여부는 도구 자체보다 연결하는 임베딩 모델과 LLM에 크게 좌우됩니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있습니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 어떤 임베딩 모델을 쓸 수 있는지는 도구의 문서에서 살펴보세요.
+- 나열된 GitHub 호스팅 프로젝트의 GitHub 페이지(2026년 12월 23일에 읽은 내용).
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)의 LICENSE 파일(2026년 12월 23일에 읽은 내용).
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/), [Milvus](https://milvus.io/docs/multi-vector-search.md)의 하이브리드 검색 문서(2026년 12월 23일에 읽은 내용).
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) 모델 카드와 [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee), [Ragas](https://github.com/explodinggradients/ragas)의 README(2026년 12월 23일에 읽은 내용).
+- [로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 데이터베이스를 한 가이드에 담았습니다.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 세 가지 문서 채팅 도구의 직접 비교입니다.
+
+## 2026-12-23 (vs origin/main)
+-  : r.name} — ${formatDisplayDate(r.date, lang)}${r.archived ? 
+- Tools that let a local model work with your own documents fall into five different kinds — RAG frameworks and pipelines, document and PDF chat apps, vector databases, notes-app integrations, and local search and research tools — and no single feature list compares them fairly. This guide compares ${
+- Compare ${KR_TOTAL} local RAG frameworks, document chat apps, vector databases, notes plugins and search tools by kind: licenses, Docker, API, local LLMs.
+- **PromptQuorum's directory lists ${KR_TOTAL} local knowledge and retrieval tools in five kinds that need separate comparison: RAG frameworks, document chat apps, vector databases, notes integrations and local search.**
+- GitHub Projects With No Update in 90 Days
+- How PromptQuorum Compared
+- What the Table Does Not Cover: Retrieval Basics
+- Licenses: Read the File Before You Assume "Free"
+- ${KR_TOTAL} tools, five kinds: RAG frameworks and pipelines (${KR_RAG_FRAMEWORKS}), document and PDF chat apps (${KR_DOCUMENT_PDF_CHAT}), notes-app integrations (${KR_NOTES_INTEGRATIONS}), local search and research tools (${KR_LOCAL_SEARCH}) and vector databases (${KR_VECTOR_DATABASES}).
+- The table is generated from each tool's record, which is based on its official README or website; a dash means "not stated in the documentation", not "no".
+- According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only). ${QUIET_COUNT} GitHub-hosted tools in the table show no update in the 90 days before that date and are listed in the next section.
+- Among the vector databases, ${VEC.hybridSearch} of ${KR_VECTOR_DATABASES} document hybrid search and ${VEC.metadataFilter} of ${KR_VECTOR_DATABASES} document metadata filtering; among the RAG frameworks, ${RAGF.visualBuilder} document a visual builder and ${RAGF.localLlm} document local-LLM support.
+- Several tools, such as Onyx, Karakeep and Surf, belong to more than one kind and appear in each.
+- GitHub Projects With No Update in 90 Days
+- PromptQuorum read the GitHub pages of these projects on 23 December 2026. Each date is the latest release or code push recorded in the PromptQuorum directory. A project with no update since then may be unmaintained, so check its repository before you rely on it. ${QUIET_COUNT} GitHub-hosted tools in
+- How PromptQuorum Compared
+- Each tool's facts — price, license, platforms, hardware needs and category-specific attributes — are stored once, in that tool's directory record. The comparison table below is generated from those records, and the tool's own review draws on the same record, so both rest on one data source.
+- Category-specific attributes (for example local-LLM support or hybrid search) were read from each project's official README or website and follow the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, an ente
+- **License.** According to their license files, read on 23 December 2026, Chroma, Milvus and Qdrant are Apache-2.0; for Weaviate, source code outside the "wl" directory is BSD-3-Clause and code inside it is available only under a separate enterprise license.
+- What the Table Does Not Cover: Retrieval Basics
+- **Hybrid search and fusion.** According to their documentation, read on 23 December 2026, [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combines a vector search with a keyword (BM25F) search, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) describes fusing dense an
+- **Embedding model and language.** The embedding model is a separate choice from the tool. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, the model can support more than 100 working languages and lists the MIT license. PromptQuorum did not tes
+- **Chunking and document parsing.** How a tool parses files and splits them into chunks can change what is retrieved. According to the [RAGFlow README](https://github.com/infiniflow/ragflow), read on 23 December 2026, RAGFlow offers template-based chunking and a visualization of text chunking that al
+- **Quality on your own documents.** The [Ragas README](https://github.com/explodinggradients/ragas), read on 23 December 2026, describes objective metrics and test-data generation for evaluating LLM applications. PromptQuorum has not run Ragas or any other evaluation on the listed tools. A small ques
+- **Network traffic.** "Local" describes where the model and the index run, not which connections a tool makes. Read each tool's documentation for model downloads, telemetry, hosted APIs and the network address its server listens on. PromptQuorum did not measure the network traffic of the listed tools
+- Licenses: Read the File Before You Assume "Free"
+- PromptQuorum read the LICENSE files of the four projects below on 23 December 2026. This is not legal advice; read the full file before you use a tool commercially.
+- **Dify.** According to its [LICENSE file](https://github.com/langgenius/dify/blob/main/LICENSE), Dify is licensed under "a modified version of the Apache License 2.0" with additional conditions. The file says a commercial license must be obtained if you operate a multi-tenant environment from the so
+- **FastGPT.** According to its [LICENSE file](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT is licensed under the Apache License 2.0 with additional conditions: a commercial license from the producer is required if you operate a multi-tenant SaaS service similar to FastGPT from the s
+- **Onyx.** According to its [LICENSE file](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), content under the "ee" directories is licensed under the Onyx Enterprise License, and content outside those directories is available under the "MIT Expat" license.
+- **Weaviate.** According to its [LICENSE file](https://github.com/weaviate/weaviate/blob/main/LICENSE), source code outside the "wl" directory is licensed under the BSD-3-Clause License, and code inside "wl" is available only under a separate enterprise license.
+- Dashes are gaps in the documentation PromptQuorum read, not negative findings. Some tools may support a feature their README does not mention.
+- According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only), so they no longer accept changes. Check each tool's review before choosing it for a new project.
+- Tools change quickly. Each tool's review states the version it covers, and this guide is refreshed when a review is.
+- Should I build my own RAG pipeline or use a packaged tool?
+- It depends on what you need to deliver. A document chat app is a ready-made application for asking questions about your files; a framework plus a vector database is one route when retrieval has to be built into your own product, and then you also take on parsing, evaluation and upkeep. PromptQuorum 
+- Which of these tools document knowledge-graph or GraphRAG features?
+- According to their READMEs, read on 23 December 2026, [cognee](https://github.com/topoteretes/cognee) describes turning documents, code and conversations into a self-hosted knowledge graph, and [RAGFlow](https://github.com/infiniflow/ragflow) lists a "Knowledge Compilation" feature that generates st
+- Do these tools work with German, Japanese or Korean documents?
+- The table does not say, because it has no language attribute. Support depends mainly on the embedding model and the LLM you connect, not on the tool alone. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, that model can support more than 100 wo
+- GitHub repository pages of the listed GitHub-hosted projects, read on 23 December 2026.
+- LICENSE files of [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) and [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), read on 23 December 2
+- Documentation on hybrid search from [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) and [Milvus](https://milvus.io/docs/multi-vector-search.md), read on 23 December 2026.
+- Model card of [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) and READMEs of [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) and [Ragas](https://github.com/explodinggradients/ragas), read on 23 December 2026.
+- [Best Local RAG Tools](/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain and vector databases in one guide.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — a head-to-head comparison of three document chat tools.
+- Tools, mit denen ein lokales Modell mit den eigenen Dokumenten arbeitet, lassen sich in fünf verschiedene Arten einteilen — RAG-Frameworks und -Pipelines, Dokumenten- und PDF-Chat-Apps, Vektordatenbanken, Notiz-App-Integrationen sowie lokale Such- und Recherche-Tools — und keine einzelne Funktionsli
+- ${KR_TOTAL} lokale RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Plugins und Suchtools nach Art verglichen: Lizenzen, Docker, API, lokale LLMs.
+- **Im PromptQuorum-Verzeichnis gibt es ${KR_TOTAL} lokale Wissens- und Retrieval-Tools in fünf Arten, die getrennt verglichen werden müssen: RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche. Die Tabelle unten vergleicht die Tools je Art.**
+- GitHub-Projekte ohne Update seit 90 Tagen
+- So hat PromptQuorum verglichen
+- Was die Tabelle nicht abdeckt: Retrieval-Grundlagen
+- Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen
+- ${KR_TOTAL} Tools, fünf Arten: RAG-Frameworks und -Pipelines (${KR_RAG_FRAMEWORKS}), Dokumenten- und PDF-Chat-Apps (${KR_DOCUMENT_PDF_CHAT}), Notiz-App-Integrationen (${KR_NOTES_INTEGRATIONS}), lokale Such- und Recherche-Tools (${KR_LOCAL_SEARCH}) und Vektordatenbanken (${KR_VECTOR_DATABASES}).
+- Die Tabelle wird aus dem Datensatz jedes Tools erzeugt, der auf dessen offizieller README oder Website beruht; ein Strich bedeutet „in der Dokumentation nicht genannt“, nicht „nein“.
+- Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar). ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle zeigen in den 90 Tagen vor diesem Datum kein Update und stehen im nächsten Abschnitt.
+- Jeder Toolname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.
+- Unter den Vektordatenbanken dokumentieren ${VEC.hybridSearch} von ${KR_VECTOR_DATABASES} die Hybridsuche und ${VEC.metadataFilter} von ${KR_VECTOR_DATABASES} die Metadatenfilterung; unter den RAG-Frameworks dokumentieren ${RAGF.visualBuilder} einen visuellen Builder und ${RAGF.localLlm} die Unterstü
+- Mehrere Tools, etwa Onyx, Karakeep und Surf, gehören zu mehr als einer Art und erscheinen in jeder davon.
+- GitHub-Projekte ohne Update seit 90 Tagen
+- PromptQuorum hat die GitHub-Seiten dieser Projekte am 23. Dezember 2026 gelesen. Das Datum ist jeweils die jüngste Veröffentlichung oder der jüngste Code-Push, wie im PromptQuorum-Verzeichnis erfasst. Ein Projekt ohne Update seitdem wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository,
+- So hat PromptQuorum verglichen
+- Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und kategoriespezifische Merkmale — sind einmal im Verzeichnis-Datensatz des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und die Rezension des Tools stützt sich auf denselben Datensatz;
+- Kategoriespezifische Merkmale (zum Beispiel Unterstützung lokaler LLMs oder Hybridsuche) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und folgen dem dortigen Wortlaut. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Aussage einges
+- In der Tabelle stehen nur Tools mit eigener PromptQuorum-Rezension. Der Vergleich listet Tools, die auf der eigenen Hardware laufen oder selbst gehostet werden können; er bildet keine Rangfolge, weil das passende Tool von Ihrer Anforderung abhängt.
+- Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um den vollständigen PromptQuorum-Rezension zu öffnen.
+- **Lizenz.** Laut den Lizenzdateien (gelesen am 23. Dezember 2026) stehen Chroma, Milvus und Qdrant unter Apache-2.0; bei Weaviate steht Quellcode außerhalb des Verzeichnisses „wl“ unter BSD-3-Clause, Code innerhalb davon nur unter einer gesonderten Enterprise-Lizenz.
+- Was die Tabelle nicht abdeckt: Retrieval-Grundlagen
+- **Hybridsuche und Fusion.** Laut ihrer Dokumentation (gelesen am 23. Dezember 2026) kombiniert [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) eine Vektorsuche mit einer Schlüsselwortsuche (BM25F), beschreibt [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) das Zusamm
+- **Embedding-Modell und Sprache.** Das Embedding-Modell ist eine eigene Entscheidung neben dem Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell mehr als 100 Arbeitssprachen unterstützen und nennt die MIT-Lizenz. PromptQuor
+- **Chunking und Dokumentenanalyse.** Wie ein Tool Dateien analysiert und in Chunks teilt, kann verändern, was abgerufen wird. Laut der [RAGFlow-README](https://github.com/infiniflow/ragflow) (gelesen am 23. Dezember 2026) bietet RAGFlow vorlagenbasiertes Chunking und eine Visualisierung des Text-Chun
+- **Qualität an den eigenen Dokumenten.** Die [Ragas-README](https://github.com/explodinggradients/ragas) (gelesen am 23. Dezember 2026) beschreibt objektive Metriken und die Erzeugung von Testdaten zur Bewertung von LLM-Anwendungen. PromptQuorum hat Ragas oder eine andere Bewertung für die aufgeführt
+- **Netzwerkverkehr.** „Lokal“ beschreibt, wo Modell und Index laufen, nicht, welche Verbindungen ein Tool aufbaut. Lesen Sie in der Dokumentation jedes Tools nach Modell-Downloads, Telemetrie, gehosteten APIs und der Netzwerkadresse, auf der sein Server lauscht. PromptQuorum hat den Netzwerkverkehr d
+- Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen
+- PromptQuorum hat die LICENSE-Dateien der vier folgenden Projekte am 23. Dezember 2026 gelesen. Das ist keine Rechtsberatung; lesen Sie die vollständige Datei, bevor Sie ein Tool geschäftlich einsetzen.
+- **Dify.** Laut der [LICENSE-Datei](https://github.com/langgenius/dify/blob/main/LICENSE) steht Dify unter „a modified version of the Apache License 2.0“ mit zusätzlichen Bedingungen. Danach ist eine kommerzielle Lizenz nötig, wenn Sie ohne schriftliche Genehmigung von Dify aus dem Quellcode eine Mul
+- **FastGPT.** Laut der [LICENSE-Datei](https://github.com/labring/FastGPT/blob/main/LICENSE) steht FastGPT unter der Apache License 2.0 mit zusätzlichen Bedingungen: Eine kommerzielle Lizenz des Herstellers ist nötig, wenn Sie ohne schriftliche Genehmigung aus dem Quellcode einen Multi-Tenant-SaaS-Di
+- **Onyx.** Laut der [LICENSE-Datei](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) steht der Inhalt der „ee“-Verzeichnisse unter der Onyx Enterprise License; der Inhalt außerhalb dieser Verzeichnisse ist unter der „MIT Expat“-Lizenz verfügbar.
+- **Weaviate.** Laut der [LICENSE-Datei](https://github.com/weaviate/weaviate/blob/main/LICENSE) steht Quellcode außerhalb des Verzeichnisses „wl“ unter der BSD-3-Clause-Lizenz; Code innerhalb von „wl“ ist nur unter einer gesonderten Enterprise-Lizenz erhältlich.
+- Striche sind Lücken in der Dokumentation, die PromptQuorum gelesen hat, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt.
+- Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar) und nehmen daher keine Änderungen mehr an. Prüfen Sie die Rezension des jeweiligen Tools, bevor Sie es für ein neues Projekt wählen.
+- Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, auf die sie sich bezieht, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts diese Angabe nicht nennt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder dessen Repository.
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Sollte ich eine eigene RAG-Pipeline bauen oder ein fertiges Tool nutzen?
+- Das hängt davon ab, was Sie liefern müssen. Eine Dokumenten-Chat-App ist eine fertige Anwendung, mit der Sie Fragen zu Ihren Dateien stellen; ein Framework plus Vektordatenbank ist ein Weg, wenn Retrieval in Ihr eigenes Produkt eingebaut werden muss — dann übernehmen Sie auch Parsing, Bewertung und 
+- Welche dieser Tools dokumentieren Wissensgraphen oder GraphRAG?
+- Laut ihren READMEs (gelesen am 23. Dezember 2026) beschreibt [cognee](https://github.com/topoteretes/cognee), wie aus Dokumenten, Code und Gesprächen ein selbst gehosteter Wissensgraph entsteht, und [RAGFlow](https://github.com/infiniflow/ragflow) nennt eine Funktion „Knowledge Compilation“, die unt
+- Funktionieren diese Tools mit deutschen Dokumenten?
+- Die Tabelle gibt das nicht an, weil sie kein Sprachmerkmal enthält. Die Unterstützung hängt vor allem vom Embedding-Modell und vom angebundenen LLM ab, nicht allein vom Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell meh
+- Die offizielle README oder Website jedes Tools, aufgeführt in der PromptQuorum-Rezension des jeweiligen Tools (verlinkt aus der Vergleichstabelle).
+- GitHub-Repository-Seiten der aufgeführten, auf GitHub gehosteten Projekte, gelesen am 23. Dezember 2026.
+- LICENSE-Dateien von [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) und [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), gelesen am 23. Dez
+- Dokumentation zur Hybridsuche von [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) und [Milvus](https://milvus.io/docs/multi-vector-search.md), gelesen am 23. Dezember 2026.
+- Modellkarte von [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) sowie READMEs von [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) und [Ragas](https://github.com/explodinggradients/ragas), gelesen am 23. Dezember 2026.
+- [Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain und Vektordatenbanken in einem Leitfaden.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — ein direkter Vergleich von drei Dokumenten-Chat-Tools.
+- Les outils qui permettent à un modèle local de travailler avec vos propres documents se répartissent en cinq types différents — frameworks et pipelines RAG, applications de chat avec documents et PDF, bases de données vectorielles, intégrations aux applications de notes, et outils de recherche local
+- Comparez ${KR_TOTAL} frameworks RAG, chats avec documents, bases vectorielles, plugins de notes et outils de recherche locaux : licences, Docker, API, LLM locaux.
+- **L'annuaire PromptQuorum recense ${KR_TOTAL} outils locaux de connaissance et de recherche en cinq types à comparer séparément : frameworks RAG, chat avec documents, bases vectorielles, intégrations de notes et recherche locale.**
+- Projets GitHub sans mise à jour depuis 90 jours
+- Méthode de comparaison de PromptQuorum
+- Ce que le tableau ne couvre pas : bases de la recherche
+- Licences : lisez le fichier avant de supposer « gratuit »
+- ${KR_TOTAL} outils, cinq types : frameworks et pipelines RAG (${KR_RAG_FRAMEWORKS}), applications de chat avec documents et PDF (${KR_DOCUMENT_PDF_CHAT}), intégrations aux applications de notes (${KR_NOTES_INTEGRATIONS}), outils de recherche locale (${KR_LOCAL_SEARCH}) et bases de données vectoriell
+- Le tableau est généré à partir de la fiche de chaque outil, établie d'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », et non « non ».
+- Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule). ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'affichent aucune mise à jour dans les 90 jours précédant cette date ; ils sont listés dans la section suivante.
+- Parmi les bases vectorielles, ${VEC.hybridSearch} sur ${KR_VECTOR_DATABASES} documentent la recherche hybride et ${VEC.metadataFilter} sur ${KR_VECTOR_DATABASES} le filtrage par métadonnées ; parmi les frameworks RAG, ${RAGF.visualBuilder} documentent un constructeur visuel et ${RAGF.localLlm} la pr
+- Plusieurs outils, comme Onyx, Karakeep et Surf, relèvent de plusieurs types et apparaissent dans chacun.
+- Projets GitHub sans mise à jour depuis 90 jours
+- PromptQuorum a lu les pages GitHub de ces projets le 23 décembre 2026. Chaque date correspond à la dernière version publiée ou au dernier push de code enregistré dans l'annuaire PromptQuorum. Un projet sans mise à jour depuis cette date peut ne plus être maintenu : consultez son dépôt avant de vous 
+- Méthode de comparaison de PromptQuorum
+- Les informations de chaque outil — prix, licence, plateformes, besoins matériels et attributs propres à sa catégorie — sont stockées une seule fois, dans la fiche de l'outil dans l'annuaire. Le tableau comparatif ci-dessous est généré à partir de ces fiches, et l'avis de l'outil s'appuie sur la même
+- Les attributs propres à chaque catégorie (par exemple la prise en charge des LLM locaux ou la recherche hybride) ont été repris du README ou du site officiel de chaque projet, en suivant la formulation exacte qui s'y trouve. Lorsque la documentation est muette, le tableau affiche un tiret plutôt que
+- **Licence.** Selon leurs fichiers de licence (lus le 23 décembre 2026), Chroma, Milvus et Qdrant sont sous Apache-2.0 ; pour Weaviate, le code source situé en dehors du répertoire « wl » est sous BSD-3-Clause et le code à l'intérieur n'est disponible que sous une licence entreprise distincte.
+- Ce que le tableau ne couvre pas : bases de la recherche
+- **Recherche hybride et fusion.** Selon leur documentation (lue le 23 décembre 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combine une recherche vectorielle et une recherche par mots-clés (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) décrit la fu
+- **Modèle d'embedding et langue.** Le modèle d'embedding est un choix distinct de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prendre en charge plus de 100 langues de travail et indique la licence MIT. PromptQuorum n'a 
+- **Découpage et analyse des documents.** La façon dont un outil analyse les fichiers et les découpe en segments peut modifier ce qui est retrouvé. Selon le [README de RAGFlow](https://github.com/infiniflow/ragflow) (lu le 23 décembre 2026), RAGFlow propose un découpage par modèles et une visualisatio
+- **Qualité sur vos propres documents.** Le [README de Ragas](https://github.com/explodinggradients/ragas) (lu le 23 décembre 2026) décrit des métriques objectives et la génération de données de test pour évaluer des applications LLM. PromptQuorum n'a exécuté ni Ragas ni aucune autre évaluation sur le
+- **Trafic réseau.** « Local » décrit l'endroit où tournent le modèle et l'index, pas les connexions qu'un outil établit. Consultez la documentation de chaque outil pour les téléchargements de modèles, la télémétrie, les API hébergées et l'adresse réseau sur laquelle son serveur écoute. PromptQuorum n
+- Licences : lisez le fichier avant de supposer « gratuit »
+- PromptQuorum a lu les fichiers LICENSE des quatre projets ci-dessous le 23 décembre 2026. Il ne s'agit pas d'un conseil juridique ; lisez le fichier complet avant d'utiliser un outil à titre commercial.
+- **Dify.** Selon son [fichier LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify est placé sous « a modified version of the Apache License 2.0 » avec des conditions supplémentaires. Le fichier indique qu'une licence commerciale est nécessaire si vous exploitez un environnement multi
+- **FastGPT.** Selon son [fichier LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT est placé sous Apache License 2.0 avec des conditions supplémentaires : une licence commerciale du producteur est requise si vous exploitez, à partir du code source et sans autorisation écrite, un
+- **Onyx.** Selon son [fichier LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), le contenu des répertoires « ee » relève de l'Onyx Enterprise License, et le contenu situé en dehors de ces répertoires est disponible sous la licence « MIT Expat ».
+- **Weaviate.** Selon son [fichier LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), le code source situé en dehors du répertoire « wl » est sous licence BSD-3-Clause, et le code à l'intérieur de « wl » n'est disponible que sous une licence entreprise distincte.
+- Les tirets correspondent à des lacunes dans la documentation lue par PromptQuorum, pas à des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ne mentionne pas.
+- Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule) et n'acceptent donc plus de modifications. Consultez l'avis de chaque outil avant de le choisir pour un nouveau projet.
+- Les outils évoluent vite. L'avis de chaque outil indique la version qu'il couvre, et ce guide est actualisé lorsqu'un avis l'est.
+- Dois-je construire mon propre pipeline RAG ou utiliser un outil prêt à l'emploi ?
+- Cela dépend de ce que vous devez livrer. Une application de chat avec documents est une application prête à l'emploi pour poser des questions sur vos fichiers ; un framework associé à une base vectorielle est une voie possible lorsque la recherche doit être intégrée à votre propre produit, et vous p
+- Lesquels de ces outils documentent des graphes de connaissances ou GraphRAG ?
+- Selon leurs README (lus le 23 décembre 2026), [cognee](https://github.com/topoteretes/cognee) décrit la transformation de documents, de code et de conversations en un graphe de connaissances auto-hébergé, et [RAGFlow](https://github.com/infiniflow/ragflow) présente une fonction « Knowledge Compilati
+- Ces outils fonctionnent-ils avec des documents en français ?
+- Le tableau ne l'indique pas, car il n'a pas d'attribut de langue. La prise en charge dépend surtout du modèle d'embedding et du LLM que vous connectez, pas seulement de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prend
+- Pages GitHub des projets listés hébergés sur GitHub, lues le 23 décembre 2026.
+- Fichiers LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) et [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lus le 23 décembre 
+- Documentation sur la recherche hybride de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) et [Milvus](https://milvus.io/docs/multi-vector-search.md), lue le 23 décembre 2026.
+- Fiche du modèle [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) et README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) et [Ragas](https://github.com/explodinggradients/ragas), lus le 23 décembre 2026.
+- [Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain et bases vectorielles dans un seul guide.
+- [AnythingLLM, PrivateGPT et Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — une comparaison directe de trois outils de chat avec documents.
+- Herramientas locales de recuperación comparadas (2026): RAG, documentos, bases vectoriales, notas y búsqueda
+- Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks y pipelines RAG, apps de chat con documentos y PDF, bases de datos vectoriales, integraciones con apps de notas y herramientas locales de búsqueda e investigación — y ninguna
+- Compara ${KR_TOTAL} frameworks RAG, chats con documentos, bases vectoriales, plugins de notas y búsqueda locales por tipo: licencias, Docker, API y LLM locales.
+- **El directorio de PromptQuorum recoge ${KR_TOTAL} herramientas locales de conocimiento y recuperación en cinco tipos que se comparan por separado: frameworks RAG, chat con documentos, bases vectoriales, notas y búsqueda local.**
+- Proyectos de GitHub sin actualización en 90 días
+- Cómo comparó PromptQuorum
+- Lo que la tabla no cubre: fundamentos de la recuperación
+- Licencias: lee el archivo antes de suponer «gratis»
+- Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks RAG, apps de chat con documentos, bases de datos vectoriales, integraciones con notas y búsqueda local — por eso las ${KR_TOTAL} herramientas del directorio de PromptQuorum s
+- ${KR_TOTAL} herramientas, cinco tipos: frameworks y pipelines RAG (${KR_RAG_FRAMEWORKS}), apps de chat con documentos y PDF (${KR_DOCUMENT_PDF_CHAT}), integraciones con apps de notas (${KR_NOTES_INTEGRATIONS}), herramientas locales de búsqueda e investigación (${KR_LOCAL_SEARCH}) y bases de datos ve
+- La tabla se genera a partir del registro de cada herramienta, basado en su README o sitio oficial; un guion significa «no indicado en la documentación», no «no».
+- Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura). ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no muestran ninguna actualización en los 90 días anteriores a esa fecha y se listan en la sección siguiente.
+- Cada nombre de herramienta de la tabla enlaza con su propia reseña en PromptQuorum, donde se explican la instalación y los límites.
+- Entre las bases de datos vectoriales, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentan búsqueda híbrida y ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtrado por metadatos; entre los frameworks RAG, ${RAGF.visualBuilder} documentan un constructor visual y ${RAGF.localLlm} compatibilidad
+- Varias herramientas, como Onyx, Karakeep y Surf, pertenecen a más de un tipo y aparecen en cada uno.
+- Proyectos de GitHub sin actualización en 90 días
+- PromptQuorum leyó las páginas de GitHub de estos proyectos el 23 de diciembre de 2026. Cada fecha es la última versión publicada o el último push de código registrado en el directorio de PromptQuorum. Un proyecto sin actualizaciones desde entonces puede estar abandonado: revisa su repositorio antes 
+- Cómo comparó PromptQuorum
+- Los datos de cada herramienta — precio, licencia, plataformas, requisitos de hardware y atributos específicos de su categoría — se guardan una sola vez, en el registro de esa herramienta en el directorio. La tabla comparativa de abajo se genera a partir de esos registros, y la reseña de la herramien
+- Los atributos específicos de cada categoría (por ejemplo, la compatibilidad con LLM locales o la búsqueda híbrida) se leyeron en el README o en el sitio web oficial de cada proyecto y siguen la redacción exacta de allí. Cuando la documentación no dice nada, la tabla muestra un guion en lugar de adiv
+- En la tabla solo figuran herramientas con reseña propia en PromptQuorum. La comparativa incluye herramientas que se ejecutan en tu propio hardware o que puedes autoalojar; no las clasifica en un ranking, porque la adecuada depende de tu restricción.
+- Elige abajo un tipo de herramienta y lee la fila de izquierda a derecha. Haz clic en el nombre de una herramienta para abrir su reseña completa en PromptQuorum.
+- **Licencia.** Según sus archivos de licencia (leídos el 23 de diciembre de 2026), Chroma, Milvus y Qdrant son Apache-2.0; en Weaviate, el código fuente fuera del directorio «wl» es BSD-3-Clause y el código dentro solo está disponible con una licencia empresarial aparte.
+- Lo que la tabla no cubre: fundamentos de la recuperación
+- **Búsqueda híbrida y fusión.** Según su documentación (leída el 23 de diciembre de 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina una búsqueda vectorial con una búsqueda por palabras clave (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) descr
+- **Modelo de embeddings e idioma.** El modelo de embeddings es una decisión distinta de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), el modelo puede admitir más de 100 idiomas de trabajo e indica la licencia MIT. Promp
+- **Fragmentación y análisis de documentos.** La forma en que una herramienta analiza los archivos y los divide en fragmentos puede cambiar lo que se recupera. Según el [README de RAGFlow](https://github.com/infiniflow/ragflow) (leído el 23 de diciembre de 2026), RAGFlow ofrece fragmentación basada en
+- **Calidad con tus propios documentos.** El [README de Ragas](https://github.com/explodinggradients/ragas) (leído el 23 de diciembre de 2026) describe métricas objetivas y la generación de datos de prueba para evaluar aplicaciones LLM. PromptQuorum no ha ejecutado Ragas ni ninguna otra evaluación en 
+- **Tráfico de red.** «Local» describe dónde se ejecutan el modelo y el índice, no las conexiones que establece una herramienta. Consulta la documentación de cada herramienta sobre descargas de modelos, telemetría, API alojadas y la dirección de red en la que escucha su servidor. PromptQuorum no midió
+- Licencias: lee el archivo antes de suponer «gratis»
+- PromptQuorum leyó los archivos LICENSE de los cuatro proyectos siguientes el 23 de diciembre de 2026. Esto no es asesoramiento jurídico; lee el archivo completo antes de usar una herramienta con fines comerciales.
+- **Dify.** Según su [archivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify tiene licencia «a modified version of the Apache License 2.0» con condiciones adicionales. El archivo indica que se necesita una licencia comercial si operas un entorno multiinquilino a partir del código
+- **FastGPT.** Según su [archivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT tiene licencia Apache License 2.0 con condiciones adicionales: se requiere una licencia comercial del productor si operas, a partir del código fuente y sin autorización escrita, un servicio SaaS mu
+- **Onyx.** Según su [archivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), el contenido de los directorios «ee» tiene licencia Onyx Enterprise License, y el contenido fuera de esos directorios está disponible con la licencia «MIT Expat».
+- **Weaviate.** Según su [archivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), el código fuente fuera del directorio «wl» tiene licencia BSD-3-Clause, y el código dentro de «wl» solo está disponible con una licencia empresarial aparte.
+- Los guiones son lagunas en la documentación que leyó PromptQuorum, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README no menciona.
+- Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura), por lo que ya no aceptan cambios. Consulta la reseña de cada herramienta antes de elegirla para un proyecto nuevo.
+- Las herramientas cambian rápido. La reseña de cada herramienta indica la versión que cubre, y esta guía se actualiza cuando se actualiza una reseña.
+- Significa que la documentación del propio proyecto no indica ese atributo. No significa que la función no exista; consulta la reseña de la herramienta o su repositorio.
+- Se actualiza dos veces al año y cada vez que se actualiza la reseña de alguna de las herramientas listadas, porque la tabla se genera a partir de los mismos datos que esas reseñas.
+- ¿Debería construir mi propio pipeline RAG o usar una herramienta ya hecha?
+- Depende de lo que necesites entregar. Una app de chat con documentos es una aplicación ya hecha para hacer preguntas sobre tus archivos; un framework junto con una base de datos vectorial es una vía cuando la recuperación debe integrarse en tu propio producto, y entonces también asumes el análisis d
+- ¿Cuáles de estas herramientas documentan grafos de conocimiento o GraphRAG?
+- Según sus README (leídos el 23 de diciembre de 2026), [cognee](https://github.com/topoteretes/cognee) describe cómo convertir documentos, código y conversaciones en un grafo de conocimiento autoalojado, y [RAGFlow](https://github.com/infiniflow/ragflow) incluye una función «Knowledge Compilation» qu
+- ¿Funcionan estas herramientas con documentos en español?
+- La tabla no lo indica, porque no tiene un atributo de idioma. La compatibilidad depende sobre todo del modelo de embeddings y del LLM que conectes, no solo de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), ese modelo pu
+- El README o sitio web oficial de cada herramienta, indicado en la reseña de esa herramienta en PromptQuorum (enlazado desde la tabla comparativa).
+- Páginas de GitHub de los proyectos listados alojados en GitHub, leídas el 23 de diciembre de 2026.
+- Archivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) y [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), leídos el 23 de dici
+- Documentación sobre búsqueda híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) y [Milvus](https://milvus.io/docs/multi-vector-search.md), leída el 23 de diciembre de 2026.
+- Ficha del modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) y README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) y [Ragas](https://github.com/explodinggradients/ragas), leídos el 23 de diciembre de 2026.
+- [Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain y bases de datos vectoriales en una sola guía.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — una comparación directa de tres herramientas de chat con documentos.
+- Herramientas locales de recuperación comparadas (2026): RAG, documentos, bases vectoriales, notas y búsqueda
+- ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク・パイプライン、ドキュメント/PDFチャットアプリ、ベクトルデータベース、ノートアプリ連携、ローカル検索・リサーチツールという5つの異なる種類に分かれ、単一の機能一覧ではどれも公平に比較できません。このガイドでは、無料・フリーミアム・有料の${KR_TOTAL}ツールを種類ごとに比較します。比較表は各ツールのPromptQuorumレビューと同じデータから生成されるため、表とレビューは1つのデータソースに基づいています。
+- ローカルのRAGフレームワーク、ドキュメントチャット、ベクトルDB、ノート連携、検索ツール${KR_TOTAL}件を種類別に比較。ライセンス、Docker、API、ローカルLLM対応を整理しました。
+- **PromptQuorumのディレクトリには、別々に比較すべき5つの種類のローカル知識・検索ツールが${KR_TOTAL}件あります。RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索です。** まず種類を選び、下の表でその種類のツールを比較してください。
+- ライセンス:「無料」と決めつける前にファイルを読む
+- ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索という5つの異なる種類があるため、PromptQuorumディレクトリの${KR_TOTAL}ツールは、各ツール自身のレビューと同じツールデータから生成した表を使って、種類ごとに比較します。
+- ${KR_TOTAL}ツール、5つの種類:RAGフレームワーク・パイプライン(${KR_RAG_FRAMEWORKS})、ドキュメント/PDFチャットアプリ(${KR_DOCUMENT_PDF_CHAT})、ノートアプリ連携(${KR_NOTES_INTEGRATIONS})、ローカル検索・リサーチツール(${KR_LOCAL_SEARCH})、ベクトルデータベース(${KR_VECTOR_DATABASES})。
+- 表は各ツールのレコードから生成され、レコードは公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」の意味であり、「非対応」ではありません。
+- GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)です。表のうちGitHubで公開されている${QUIET_COUNT}ツールは、この日付までの90日間に更新が見られず、次のセクションに一覧しています。
+- 表のツール名はそれぞれPromptQuorum内の個別レビューにリンクしており、インストール手順や制限事項はそちらで扱っています。
+- ベクトルデータベースでは${KR_VECTOR_DATABASES}件中${VEC.hybridSearch}件がハイブリッド検索を、${VEC.metadataFilter}件がメタデータフィルタリングを記載しています。RAGフレームワークでは${RAGF.visualBuilder}件がビジュアルビルダーを、${RAGF.localLlm}件がローカルLLM対応を記載しています。
+- Onyx、Karakeep、Surfのように複数の種類にまたがるツールもあり、該当する種類のそれぞれに掲載されています。
+- PromptQuorumは2026年12月23日に、これらのプロジェクトのGitHubページを読み取りました。各日付は、PromptQuorumのディレクトリに記録された最新のリリースまたはコードのプッシュです。それ以降に更新がないプロジェクトは保守されていない可能性があるため、頼る前にリポジトリをご自身で調べてください。表のうちGitHubで公開されている${QUIET_COUNT}ツールには、2026年12月23日までの90日間に記録された更新がありません。GitHub以外で公開されているツールの変更履歴やストアページは、このガイドでは読み取っていません。
+- 各ツールの事実(価格、ライセンス、対応プラットフォーム、ハードウェア要件、種類ごとの属性)は、そのツールのディレクトリレコードに一度だけ保存されます。下の比較表はこのレコードから生成され、ツール自身のレビューも同じレコードを参照するため、両者は1つのデータソースに基づいています。
+- 種類ごとの属性(たとえばローカルLLM対応やハイブリッド検索)は、各プロジェクトの公式READMEまたはサイトから読み取り、そこにある表現どおりに記載しています。ドキュメントに記載がない場合、表は推測せずダッシュを表示します。条件付きの記述(ロードマップのみ、エンタープライズ版、関連プロジェクト、有料プラン)は表から外し、ツールのレビューで扱います。
+- 表に載るのは、PromptQuorumに個別レビューがあるツールだけです。この比較は、自分のハードウェアで動かせるツールやセルフホストできるツールを並べるもので、順位は付けません。適したツールは制約によって変わるためです。
+- **ライセンス。** 各ライセンスファイル(2026年12月23日に読み取った内容)によると、Chroma、Milvus、QdrantはApache-2.0です。Weaviateは「wl」ディレクトリ以外のソースコードがBSD-3-Clause、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。
+- **ハイブリッド検索と結果の統合。** 各ドキュメント(2026年12月23日に読み取った内容)によると、[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)はベクトル検索とキーワード(BM25F)検索を組み合わせ、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)は密ベクトルと疎ベクトルの結果をRRFまたはDBSFで統合する方法を説明し、[Milvus](https://milvus.io/docs/multi-vector-search.m
+- **埋め込みモデルと言語。** 埋め込みモデルはツールとは別に選ぶものです。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応でき、ライセンスはMITと記載されています。PromptQuorumは日本語を含むどの言語でも検索品質を試していません。各ツールがどの埋め込みモデルを使えるかを調べてください。
+- **チャンク分割とドキュメント解析。** ツールがファイルをどう解析してチャンクに分けるかで、取得される内容が変わることがあります。[RAGFlowのREADME](https://github.com/infiniflow/ragflow)(2026年12月23日に読み取った内容)によると、RAGFlowはテンプレートベースのチャンク分割と、人が介入できるチャンク分割の可視化を備えています。表の「ドキュメント形式」はプロジェクトが記載する形式だけを示しており、スキャン文書や表の解析品質はPromptQuorumでは試していません。
+- **自分のドキュメントでの品質。** [RagasのREADME](https://github.com/explodinggradients/ragas)(2026年12月23日に読み取った内容)には、LLMアプリケーションを評価するための客観的な指標とテストデータの生成が説明されています。PromptQuorumは、掲載ツールに対してRagasなどの評価を実施していません。自分のドキュメントから作った少数の質問セットは、2つの候補を決める前に比べる一つの方法です。
+- **ネットワーク通信。** 「ローカル」はモデルとインデックスが動く場所を指し、ツールがどんな接続を行うかを示すものではありません。モデルのダウンロード、テレメトリ、ホスト型API、サーバーが待ち受けるネットワークアドレスについては、各ツールのドキュメントを読んでください。PromptQuorumは掲載ツールのネットワーク通信を測定していません。
+- ライセンス:「無料」と決めつける前にファイルを読む
+- PromptQuorumは2026年12月23日に、以下の4プロジェクトのLICENSEファイルを読み取りました。これは法的助言ではありません。業務で使う前に、ファイル全文を読んでください。
+- **Dify。** [LICENSEファイル](https://github.com/langgenius/dify/blob/main/LICENSE)によると、Difyは追加条件付きの「a modified version of the Apache License 2.0」でライセンスされています。ファイルには、Difyの書面による許可なくソースコードからマルチテナント環境を運用する場合、またはフロントエンドのロゴや著作権表示を削除・変更する場合は商用ライセンスが必要と書かれています(フロントエンドを伴わない利用は対象外)。
+- **FastGPT。** [LICENSEファイル](https://github.com/labring/FastGPT/blob/main/LICENSE)によると、FastGPTは追加条件付きのApache License 2.0でライセンスされています。書面による許可なくソースコードからFastGPTに類似したマルチテナントSaaSを運用する場合、またはFastGPTのコンソールのロゴや著作権表示を削除・変更する場合は、提供元の商用ライセンスが必要です。
+- **Onyx。** [LICENSEファイル](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)によると、「ee」ディレクトリ内のコンテンツはOnyx Enterprise Licenseの下にあり、それ以外のコンテンツは「MIT Expat」ライセンスで提供されています。
+- **Weaviate。** [LICENSEファイル](https://github.com/weaviate/weaviate/blob/main/LICENSE)によると、「wl」ディレクトリ以外のソースコードはBSD-3-Clauseライセンス、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。
+- ダッシュは、PromptQuorumが読み取ったドキュメントにある記載の空白であり、否定的な結果ではありません。READMEに書かれていなくても、その機能に対応しているツールがあるかもしれません。
+- GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)で、変更を受け付けていません。新しいプロジェクトで選ぶ前に、各ツールのレビューをご覧ください。
+- ツールの変化は速いです。各ツールのレビューには対象バージョンが書かれており、このガイドはレビューが更新されるたびに更新します。
+- プロジェクト自身のドキュメントにその属性の記載がないという意味です。機能がないという意味ではありません。ツールのレビューやリポジトリを調べてください。
+- 自分でRAGパイプラインを組むべきですか、それとも完成したツールを使うべきですか。
+- 何を届けたいかによります。ドキュメントチャットアプリは、ファイルについて質問できる完成したアプリです。フレームワークとベクトルデータベースの組み合わせは、検索を自社の製品に組み込む必要がある場合の選択肢で、その場合は解析、評価、保守も自分で担います。PromptQuorumは、自作パイプラインと完成したツールのコストや品質を比較していません。決める前に、自分のドキュメントで2つの候補を試してください。
+- これらのツールのうち、ナレッジグラフやGraphRAGを記載しているのはどれですか。
+- 各READMEによると(2026年12月23日に読み取った内容)、[cognee](https://github.com/topoteretes/cognee)はドキュメント、コード、会話をセルフホストのナレッジグラフにする機能を説明し、[RAGFlow](https://github.com/infiniflow/ragflow)はグラフなどの構造を生成する「Knowledge Compilation」機能を挙げています。RAGFlowのREADMEにGraphRAGという語は使われていません。PromptQuorumは、この日付の時点でレビュー済みツールの中にGraphRAG専用のプロジェ
+- これらのツールは日本語のドキュメントでも使えますか。
+- 表には言語の属性がないため、記載はありません。対応状況は、ツール単体よりも、接続する埋め込みモデルとLLMに左右されます。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応できます。PromptQuorumは、日本語を含むどの言語でも検索品質を試していません。どの埋め込みモデルを使えるかは、各ツールのドキュメントで調べてください。
+- 掲載したGitHub公開プロジェクトのGitHubページ(2026年12月23日に読み取った内容)。
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)、[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)のLICENSEファイル(2026年12月23日に読み取った内容)。
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)、[Milvus](https://milvus.io/docs/multi-vector-search.md)のハイブリッド検索に関するドキュメント(2026年12月23日に読み取った内容)。
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)のモデルカード、[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)、[Ragas](https://github.com/explodinggradients/ragas)のREADME(2026年12月23日に読み取った内容)。
+- [ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools) — Open WebUI、AnythingLLM、LlamaIndex、LangChain、ベクトルデータベースを1本のガイドで。
+- [AnythingLLM・PrivateGPT・Open WebUI比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 3つのドキュメントチャットツールの直接比較。
+- 让本地模型处理你自己文档的工具分为五种不同类型——RAG框架与流水线、文档与PDF对话应用、向量数据库、笔记应用集成,以及本地搜索与研究工具——没有任何单一的功能清单能公平地比较它们。本指南逐类对比${KR_TOTAL}款免费、免费增值及付费工具,所用对比表与每款工具各自的PromptQuorum点评生成自同一份数据,因此表格与点评依据同一个数据来源。
+- 按类型对比${KR_TOTAL}款本地RAG框架、文档对话应用、向量数据库、笔记插件与搜索工具,涵盖许可证、Docker、API、本地LLM支持,数据取自各工具官方文档。
+- **PromptQuorum目录收录了${KR_TOTAL}款本地知识与检索工具,分为五种需要分别对比的类型:RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索。** 请先选定类型,再在下方表格中对比该类型的工具。
+- 让本地模型处理你自己文档的工具有五种不同类型——RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索——因此PromptQuorum目录中的${KR_TOTAL}款工具按类型分别比较,所用表格与每款工具各自的点评生成自同一份工具数据。
+- ${KR_TOTAL}款工具,五种类型:RAG框架与流水线(${KR_RAG_FRAMEWORKS}款)、文档与PDF对话应用(${KR_DOCUMENT_PDF_CHAT}款)、笔记应用集成(${KR_NOTES_INTEGRATIONS}款)、本地搜索与研究工具(${KR_LOCAL_SEARCH}款)以及向量数据库(${KR_VECTOR_DATABASES}款)。
+- 表格由每款工具的记录生成,记录依据其官方README或网站;短横线表示“文档中未说明”,而不是“不支持”。
+- 据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读)。表格中托管在GitHub上的${QUIET_COUNT}款工具在该日期之前的90天内没有更新,列在下一节。
+- 表格中的每个工具名都链接到PromptQuorum上该工具自己的点评,安装步骤和限制都在点评中说明。
+- 向量数据库中,${KR_VECTOR_DATABASES}款里有${VEC.hybridSearch}款记载了混合搜索,${VEC.metadataFilter}款记载了元数据过滤;RAG框架中,${RAGF.visualBuilder}款记载了可视化构建器,${RAGF.localLlm}款记载了对本地LLM的支持。
+- Onyx、Karakeep和Surf等若干工具属于不止一种类型,并在每种类型中都会出现。
+- PromptQuorum于2026年12月23日读取了这些项目的GitHub页面。每个日期是PromptQuorum目录中记录的最近一次发布或代码推送。自那以后没有更新的项目可能已不再维护,依赖它之前请自行查看其仓库。表格中托管在GitHub上的${QUIET_COUNT}款工具,在2026年12月23日之前的90天内没有记录到更新。本指南没有读取托管在其他平台的工具的更新日志或商店页面。
+- 每款工具的事实——价格、许可证、平台、硬件需求以及所属类别的专属属性——只在该工具的目录记录中保存一次。下方的对比表由这些记录生成,工具自己的点评也依据同一条记录,因此两者依据同一个数据来源。
+- 各类别的专属属性(例如本地LLM支持或混合搜索)读取自各项目的官方README或网站,并沿用其中的原话。文档没有说明时,表格显示短横线而不是猜测;当某项说法附有限定条件(仅在路线图中、企业版、配套项目或付费档),该属性不放入表格,而在该工具的点评中说明。
+- 表格中只有在PromptQuorum上有自己点评的工具。这份对比列出的是可在你自己的硬件上运行或可自托管的工具,不做排名,因为合适的工具取决于你的限制条件。
+- 请先在下方选择一种工具类型,然后横向阅读一行。点击工具名称即可打开其完整的PromptQuorum点评。
+- **许可证。** 据各自的许可证文件(2026年12月23日读取),Chroma、Milvus和Qdrant为Apache-2.0;Weaviate在“wl”目录之外的源代码为BSD-3-Clause,目录内的代码仅以单独的企业许可提供。
+- **混合搜索与结果融合。** 据各自文档(2026年12月23日读取),[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)把向量搜索与关键词(BM25F)搜索结合起来,[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)说明了用RRF或DBSF融合稠密与稀疏结果,[Milvus](https://milvus.io/docs/multi-vector-search.md)说明了使用RRF或加权排序器的多向量混合搜索。PromptQuorum没有
+- **嵌入模型与语言。** 嵌入模型是独立于工具之外的选择。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言,许可证为MIT。PromptQuorum没有测试中文或其他任何语言的检索质量;请查看各工具允许使用哪些嵌入模型。
+- **分块与文档解析。** 工具如何解析文件并切分成块,会影响检索到的内容。据[RAGFlow的README](https://github.com/infiniflow/ragflow)(2026年12月23日读取),RAGFlow提供基于模板的分块,以及允许人工干预的文本分块可视化。表格中的“文档格式”属性只列出项目文档中写明的格式;PromptQuorum没有测试扫描件或表格的解析质量。
+- **在你自己文档上的质量。** [Ragas的README](https://github.com/explodinggradients/ragas)(2026年12月23日读取)说明了用于评估LLM应用的客观指标和测试数据生成。PromptQuorum没有对所列工具运行Ragas或其他评估。用你自己的文档整理一小组问题,是在定下之前比较两个候选工具的一种办法。
+- **网络流量。** “本地”指模型和索引运行的位置,而不是工具会建立哪些连接。关于模型下载、遥测、托管API以及服务器监听的网络地址,请阅读各工具的文档。PromptQuorum没有测量所列工具的网络流量。
+- PromptQuorum于2026年12月23日读取了下列四个项目的LICENSE文件。这不是法律意见;在商业使用某款工具之前,请阅读完整文件。
+- **Dify。** 据其[LICENSE文件](https://github.com/langgenius/dify/blob/main/LICENSE),Dify采用附加条件的“a modified version of the Apache License 2.0”许可。文件写明:未经Dify书面授权,基于源代码运营多租户环境,或删除、修改前端中的徽标或版权信息,需要获得商业许可(不涉及前端的使用不在此限)。
+- **FastGPT。** 据其[LICENSE文件](https://github.com/labring/FastGPT/blob/main/LICENSE),FastGPT采用附加条件的Apache License 2.0许可:未经书面授权,基于源代码运营类似FastGPT的多租户SaaS服务,或删除、修改FastGPT控制台中的徽标或版权信息,需要获得出品方的商业许可。
+- **Onyx。** 据其[LICENSE文件](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE),“ee”目录下的内容采用Onyx Enterprise License,这些目录之外的内容采用“MIT Expat”许可。
+- **Weaviate。** 据其[LICENSE文件](https://github.com/weaviate/weaviate/blob/main/LICENSE),“wl”目录之外的源代码采用BSD-3-Clause许可,“wl”目录内的代码仅以单独的企业许可提供。
+- 短横线表示PromptQuorum所读文档中的空白,而不是否定性的结论。有些工具可能支持其README没有提到的功能。
+- 据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读),不再接受更改。为新项目选用之前,请先查看各工具的点评。
+- 工具变化很快。每款工具的点评都写明其所涵盖的版本,点评更新时本指南也会随之更新。
+- 它表示项目自己的文档没有说明该属性。这并不表示缺少该功能;请查看该工具的点评或其代码仓库。
+- 每年更新两次,并且每当所列工具之一的点评更新时也会更新,因为表格与这些点评生成自同一份数据。
+- 这取决于你要交付什么。文档对话应用是可直接就文件提问的现成应用;框架加向量数据库则适用于需要把检索嵌入你自己产品的情形,这时解析、评估和维护也要由你承担。PromptQuorum没有对比自建流水线与现成工具的成本或质量,因此在定下之前,请用你自己的文档试用两个候选工具。
+- 这些工具中哪些记载了知识图谱或GraphRAG功能?
+- 据各自README(2026年12月23日读取),[cognee](https://github.com/topoteretes/cognee)说明可把文档、代码和对话转为自托管的知识图谱,[RAGFlow](https://github.com/infiniflow/ragflow)列出了可生成图谱等结构的“Knowledge Compilation”功能。RAGFlow的README没有使用GraphRAG一词。截至该日期,PromptQuorum在已点评的工具中没有找到专门的GraphRAG项目,表格也没有对比图谱功能。
+- 表格没有语言属性,因此没有说明。支持情况主要取决于你连接的嵌入模型和LLM,而不只是工具本身。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言;PromptQuorum没有测试中文或其他任何语言的检索质量。请查阅工具文档,了解它允许使用哪些嵌入模型。
+- 每款工具的官方README或网站,列于该工具的PromptQuorum点评中(可从对比表链接进入)。
+- 所列托管在GitHub上的项目的GitHub页面,2026年12月23日读取。
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)和[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)的LICENSE文件,2026年12月23日读取。
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)和[Milvus](https://milvus.io/docs/multi-vector-search.md)关于混合搜索的文档,2026年12月23日读取。
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)的模型卡,以及[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)和[Ragas](https://github.com/explodinggradients/ragas)的README,2026年12月23日读取。
+- [最佳本地RAG工具](/zh/local-llms/best-local-rag-tools)——Open WebUI、AnythingLLM、LlamaIndex、LangChain和向量数据库合在一份指南里。
+- [AnythingLLM、PrivateGPT与Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)——三款文档对话工具的直接对比。
+- Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, documentos, bancos vetoriais, notas e busca
+- As ferramentas que permitem a um modelo local trabalhar com os seus próprios documentos são de cinco tipos diferentes — frameworks e pipelines RAG, apps de chat com documentos e PDF, bancos de dados vetoriais, integrações com apps de notas e ferramentas locais de busca e pesquisa — e nenhuma lista d
+- Compare ${KR_TOTAL} frameworks RAG, apps de chat com documentos, bancos vetoriais, plugins de notas e busca locais por tipo: licenças, Docker, API e LLMs locais.
+- **O diretório da PromptQuorum reúne ${KR_TOTAL} ferramentas locais de conhecimento e recuperação em cinco tipos comparados separadamente: frameworks RAG, chat com documentos, bancos vetoriais, integrações com notas e busca local.**
+- Projetos do GitHub sem atualização em 90 dias
+- Como a PromptQuorum comparou
+- O que a tabela não cobre: fundamentos da recuperação
+- Licenças: leia o arquivo antes de supor «grátis»
+- ${KR_TOTAL} ferramentas, cinco tipos: frameworks e pipelines de RAG (${KR_RAG_FRAMEWORKS}), apps de chat com documentos e PDFs (${KR_DOCUMENT_PDF_CHAT}), integrações com apps de notas (${KR_NOTES_INTEGRATIONS}), ferramentas locais de busca e pesquisa (${KR_LOCAL_SEARCH}) e bancos de dados vetoriais 
+- A tabela é gerada a partir do registro de cada ferramenta, baseado no README ou no site oficial dela; um traço significa «não informado na documentação», e não «não».
+- Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura). ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não mostram nenhuma atualização nos 90 dias anteriores a essa data e estão listadas na seção seguinte.
+- Cada nome de ferramenta na tabela leva à sua própria análise na PromptQuorum, onde são tratados os passos de instalação e os limites.
+- Entre os bancos de dados vetoriais, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentam busca híbrida e ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtragem por metadados; entre os frameworks RAG, ${RAGF.visualBuilder} documentam um construtor visual e ${RAGF.localLlm} suporte a LLMs locai
+- Várias ferramentas, como Onyx, Karakeep e Surf, pertencem a mais de um tipo e aparecem em cada um deles.
+- Projetos do GitHub sem atualização em 90 dias
+- A PromptQuorum leu as páginas do GitHub destes projetos em 23 de dezembro de 2026. Cada data é a última versão publicada ou o último push de código registrado no diretório da PromptQuorum. Um projeto sem atualização desde então pode estar abandonado: confira o repositório antes de depender dele. ${Q
+- Como a PromptQuorum comparou
+- Os dados de cada ferramenta — preço, licença, plataformas, requisitos de hardware e atributos específicos da categoria — são guardados uma única vez, no registro dessa ferramenta no diretório. A tabela comparativa abaixo é gerada a partir desses registros, e a análise da ferramenta se baseia no mesm
+- Os atributos específicos de cada categoria (por exemplo, suporte a LLMs locais ou busca híbrida) foram lidos no README ou no site oficial de cada projeto e seguem a redação exata de lá. Quando a documentação é omissa, a tabela mostra um traço em vez de adivinhar; quando uma afirmação tem ressalvas (
+- Somente ferramentas com análise própria na PromptQuorum constam na tabela. A comparação lista ferramentas que rodam no seu próprio hardware ou que você pode hospedar por conta própria; ela não as classifica em um ranking, porque a adequada depende da sua restrição.
+- **Licença.** Segundo os arquivos de licença (lidos em 23 de dezembro de 2026), Chroma, Milvus e Qdrant são Apache-2.0; no Weaviate, o código-fonte fora do diretório «wl» é BSD-3-Clause e o código dentro dele está disponível apenas sob uma licença empresarial separada.
+- O que a tabela não cobre: fundamentos da recuperação
+- **Busca híbrida e fusão.** Segundo a documentação deles (lida em 23 de dezembro de 2026), o [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina uma busca vetorial com uma busca por palavras-chave (BM25F), o [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) descreve
+- **Modelo de embeddings e idioma.** O modelo de embeddings é uma escolha separada da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), o modelo pode oferecer suporte a mais de 100 idiomas de trabalho e indica a licença MIT. A Pr
+- **Divisão em trechos e análise de documentos.** A forma como uma ferramenta analisa os arquivos e os divide em trechos pode alterar o que é recuperado. Segundo o [README do RAGFlow](https://github.com/infiniflow/ragflow) (lido em 23 de dezembro de 2026), o RAGFlow oferece divisão em trechos baseada 
+- **Qualidade nos seus próprios documentos.** O [README do Ragas](https://github.com/explodinggradients/ragas) (lido em 23 de dezembro de 2026) descreve métricas objetivas e a geração de dados de teste para avaliar aplicações com LLM. A PromptQuorum não executou o Ragas nem qualquer outra avaliação na
+- **Tráfego de rede.** «Local» descreve onde o modelo e o índice rodam, não quais conexões uma ferramenta faz. Consulte a documentação de cada ferramenta sobre downloads de modelos, telemetria, APIs hospedadas e o endereço de rede em que o servidor escuta. A PromptQuorum não mediu o tráfego de rede da
+- Licenças: leia o arquivo antes de supor «grátis»
+- A PromptQuorum leu os arquivos LICENSE dos quatro projetos abaixo em 23 de dezembro de 2026. Isto não é aconselhamento jurídico; leia o arquivo completo antes de usar uma ferramenta comercialmente.
+- **Dify.** Segundo o [arquivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), o Dify é licenciado sob «a modified version of the Apache License 2.0» com condições adicionais. O arquivo diz que é necessária uma licença comercial se você operar um ambiente multilocatário a partir do cód
+- **FastGPT.** Segundo o [arquivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), o FastGPT é licenciado sob a Apache License 2.0 com condições adicionais: é necessária uma licença comercial do produtor se você operar, a partir do código-fonte e sem autorização por escrito, um serviço 
+- **Onyx.** Segundo o [arquivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), o conteúdo dos diretórios «ee» é licenciado sob a Onyx Enterprise License, e o conteúdo fora desses diretórios está disponível sob a licença «MIT Expat».
+- **Weaviate.** Segundo o [arquivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), o código-fonte fora do diretório «wl» é licenciado sob a BSD-3-Clause, e o código dentro de «wl» está disponível apenas sob uma licença empresarial separada.
+- Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que o README delas não menciona.
+- Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura) e, por isso, não aceitam mais alterações. Consulte a análise de cada ferramenta antes de escolhê-la para um projeto novo.
+- As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que cobre, e este guia é atualizado quando uma análise é atualizada.
+- Devo montar meu próprio pipeline RAG ou usar uma ferramenta pronta?
+- Depende do que você precisa entregar. Um app de chat com documentos é uma aplicação pronta para fazer perguntas sobre os seus arquivos; um framework com um banco de dados vetorial é um caminho quando a recuperação precisa ser integrada ao seu próprio produto, e então você também assume a análise de 
+- Quais destas ferramentas documentam grafos de conhecimento ou GraphRAG?
+- Segundo os README (lidos em 23 de dezembro de 2026), o [cognee](https://github.com/topoteretes/cognee) descreve a transformação de documentos, código e conversas em um grafo de conhecimento hospedado por conta própria, e o [RAGFlow](https://github.com/infiniflow/ragflow) traz um recurso «Knowledge C
+- Estas ferramentas funcionam com documentos em português?
+- A tabela não informa, porque não tem um atributo de idioma. O suporte depende principalmente do modelo de embeddings e do LLM que você conecta, e não só da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), esse modelo pode ofer
+- Páginas do GitHub dos projetos listados hospedados no GitHub, lidas em 23 de dezembro de 2026.
+- Arquivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) e [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lidos em 23 de dezem
+- Documentação sobre busca híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) e [Milvus](https://milvus.io/docs/multi-vector-search.md), lida em 23 de dezembro de 2026.
+- Cartão do modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) e README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) e [Ragas](https://github.com/explodinggradients/ragas), lidos em 23 de dezembro de 2026.
+- [Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain e bancos de dados vetoriais em um só guia.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — uma comparação direta de três ferramentas de chat com documentos.
+- Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, documentos, bancos vetoriais, notas e busca
+- تنقسم الأدوات التي تتيح لنموذج محلي العمل مع مستنداتك الخاصة إلى خمسة أنواع مختلفة — أطر RAG وخطوط المعالجة، وتطبيقات محادثة المستندات وملفات PDF، وقواعد البيانات المتجهية، وتكاملات تطبيقات الملاحظات، وأدوات البحث المحلي والاستقصاء — ولا توجد قائمة ميزات واحدة تقارن بينها بإنصاف. يقارن هذا الدليل ${
+- قارن ${KR_TOTAL} أداة محلية من أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية وإضافات الملاحظات والبحث حسب النوع: التراخيص وDocker وAPI والنماذج المحلية.
+- **يضم دليل PromptQuorum ${KR_TOTAL} أداة محلية للمعرفة والاسترجاع في خمسة أنواع تحتاج كلٌّ منها إلى مقارنة منفصلة: أطر RAG، وتطبيقات محادثة المستندات، وقواعد البيانات المتجهية، وتكاملات الملاحظات، والبحث المحلي.** اختر النوع أولًا، ثم قارن أدوات هذا النوع في الجدول أدناه.
+- مشاريع GitHub بلا تحديث منذ 90 يومًا
+- طريقة مقارنة PromptQuorum
+- ما لا يغطيه الجدول: أساسيات الاسترجاع
+- التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»
+- ${KR_TOTAL} أداة في خمسة أنواع: أطر RAG وخطوط المعالجة (${KR_RAG_FRAMEWORKS})، وتطبيقات محادثة المستندات وملفات PDF (${KR_DOCUMENT_PDF_CHAT})، وتكاملات تطبيقات الملاحظات (${KR_NOTES_INTEGRATIONS})، وأدوات البحث المحلي والاستقصاء (${KR_LOCAL_SEARCH})، وقواعد البيانات المتجهية (${KR_VECTOR_DATABASES})
+- يُولَّد الجدول من سجل كل أداة المبني على ملف README الرسمي أو موقعها؛ والشرطة تعني «غير مذكور في الوثائق» وليس «غير مدعوم».
+- بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط). ولا تُظهر ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث خلال 90 يومًا قبل هذا التاريخ، وهي مدرجة في القسم التالي.
+- كل اسم أداة في الجدول يرتبط بمراجعتها الخاصة في PromptQuorum، حيث تُشرح خطوات التثبيت والحدود.
+- من بين قواعد البيانات المتجهية، توثّق ${VEC.hybridSearch} من ${KR_VECTOR_DATABASES} البحث الهجين، وتوثّق ${VEC.metadataFilter} من ${KR_VECTOR_DATABASES} التصفية بالبيانات الوصفية؛ ومن بين أطر RAG، توثّق ${RAGF.visualBuilder} أداة بناء مرئية وتوثّق ${RAGF.localLlm} دعم النماذج المحلية.
+- وتنتمي أدوات عدة، مثل Onyx وKarakeep وSurf، إلى أكثر من نوع وتظهر في كل نوع منها.
+- مشاريع GitHub بلا تحديث منذ 90 يومًا
+- قرأت PromptQuorum صفحات GitHub لهذه المشاريع في 23 ديسمبر 2026. كل تاريخ هو آخر إصدار أو آخر دفع للشيفرة مسجَّل في دليل PromptQuorum. المشروع الذي لم يُحدَّث منذ ذلك التاريخ قد لا يكون مُصانًا، فتحقق من مستودعه بنفسك قبل الاعتماد عليه. لا تملك ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub
+- طريقة مقارنة PromptQuorum
+- تُحفَظ حقائق كل أداة — السعر والترخيص والمنصات ومتطلبات العتاد والسمات الخاصة بفئتها — مرة واحدة في سجل الأداة بالدليل. يُولَّد جدول المقارنة أدناه من هذه السجلات، وتعتمد مراجعة الأداة على السجل نفسه، فيستند الاثنان إلى مصدر بيانات واحد.
+- قُرئت السمات الخاصة بكل فئة (مثل دعم النماذج المحلية أو البحث الهجين) من ملف README الرسمي لكل مشروع أو من موقعه، وتتبع صياغته الحرفية. وحين تسكت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحين تكون العبارة مقيّدة (خارطة طريق فقط، أو إصدار للمؤسسات، أو مشروع مرافق، أو باقة مدفوعة) تُترك السمة خارج الجدول
+- لا يضم الجدول إلا الأدوات التي لها مراجعتها الخاصة في PromptQuorum. تسرد المقارنة أدوات تعمل على عتادك أو يمكنك استضافتها بنفسك، ولا ترتّبها، لأن الأداة المناسبة تعتمد على قيدك.
+- **الترخيص.** بحسب ملفات الترخيص (قُرئت في 23 ديسمبر 2026)، تستخدم Chroma وMilvus وQdrant ترخيص Apache-2.0؛ أما في Weaviate فالشيفرة المصدرية خارج مجلد «wl» بترخيص BSD-3-Clause، والشيفرة داخله متاحة فقط بترخيص مؤسسي منفصل.
+- ما لا يغطيه الجدول: أساسيات الاسترجاع
+- **البحث الهجين ودمج النتائج.** بحسب وثائقها (قُرئت في 23 ديسمبر 2026)، تجمع [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) بين البحث المتجهي والبحث بالكلمات المفتاحية (BM25F)، وتصف [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) دمج النتائج الكثيفة والمتناثرة باستخد
+- **نموذج التضمين واللغة.** نموذج التضمين اختيار منفصل عن الأداة. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن للنموذج دعم أكثر من 100 لغة عمل، ويُذكر ترخيصه MIT. لم تختبر PromptQuorum جودة الاسترجاع بالعربية ولا بأي لغة أخرى؛ تحقق من نماذج التضمين
+- **التقطيع وتحليل المستندات.** قد تتغير النتائج المسترجعة بحسب طريقة تحليل الأداة للملفات وتقطيعها إلى أجزاء. بحسب [ملف README الخاص بـ RAGFlow](https://github.com/infiniflow/ragflow) (قُرئ في 23 ديسمبر 2026)، توفر RAGFlow تقطيعًا قائمًا على القوالب وعرضًا مرئيًا لتقطيع النص يتيح التدخل البشري. تسرد 
+- **الجودة على مستنداتك الخاصة.** يصف [ملف README الخاص بـ Ragas](https://github.com/explodinggradients/ragas) (قُرئ في 23 ديسمبر 2026) مقاييس موضوعية وتوليد بيانات اختبار لتقييم تطبيقات النماذج اللغوية. لم تشغّل PromptQuorum أداة Ragas ولا أي تقييم آخر على الأدوات المدرجة. ومجموعة صغيرة من الأسئلة من
+- **حركة الشبكة.** «محلي» يصف مكان تشغيل النموذج والفهرس، لا الاتصالات التي تجريها الأداة. اقرأ وثائق كل أداة بشأن تنزيل النماذج والقياس عن بُعد وواجهات API المستضافة وعنوان الشبكة الذي يستمع إليه خادمها. لم تقِس PromptQuorum حركة الشبكة للأدوات المدرجة.
+- التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»
+- قرأت PromptQuorum ملفات LICENSE للمشاريع الأربعة أدناه في 23 ديسمبر 2026. هذه ليست استشارة قانونية؛ اقرأ الملف كاملًا قبل استخدام أي أداة تجاريًا.
+- **Dify.** بحسب [ملف LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)، تُرخَّص Dify بموجب «a modified version of the Apache License 2.0» مع شروط إضافية. ينص الملف على ضرورة الحصول على ترخيص تجاري إذا شغّلت بيئة متعددة المستأجرين من الشيفرة المصدرية دون إذن كتابي من Dify، أو إذا أزلت الش
+- **FastGPT.** بحسب [ملف LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE)، تُرخَّص FastGPT بموجب Apache License 2.0 مع شروط إضافية: يلزم ترخيص تجاري من الجهة المنتجة إذا شغّلت من الشيفرة المصدرية ودون إذن كتابي خدمة SaaS متعددة المستأجرين مشابهة لـ FastGPT، أو إذا أزلت الشعار أو معلومات 
+- **Onyx.** بحسب [ملف LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)، يخضع المحتوى الموجود تحت مجلدات «ee» لترخيص Onyx Enterprise License، ويتاح المحتوى خارج تلك المجلدات بترخيص «MIT Expat».
+- **Weaviate.** بحسب [ملف LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)، تخضع الشيفرة المصدرية خارج مجلد «wl» لترخيص BSD-3-Clause، أما الشيفرة داخل «wl» فمتاحة فقط بترخيص مؤسسي منفصل.
+- الشرطات فجوات في الوثائق التي قرأتها PromptQuorum وليست نتائج سلبية. وقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها.
+- بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط)، فلا يقبلان تغييرات بعد الآن. راجع مراجعة كل أداة قبل اختيارها لمشروع جديد.
+- الأدوات تتغير بسرعة. تذكر مراجعة كل أداة الإصدار الذي تغطيه، ويُحدَّث هذا الدليل عند تحديث أي مراجعة.
+- هل أبني خط RAG خاصًا بي أم أستخدم أداة جاهزة؟
+- يعتمد ذلك على ما تحتاج إلى تسليمه. تطبيق محادثة المستندات تطبيق جاهز لطرح الأسئلة عن ملفاتك؛ أما الإطار مع قاعدة بيانات متجهية فهو طريق مناسب حين يجب دمج الاسترجاع في منتجك الخاص، وعندها تتولى أيضًا تحليل المستندات والتقييم والصيانة. لم تقارن PromptQuorum تكلفة الخطوط المخصصة أو جودتها بالأدوات الجا
+- أي هذه الأدوات توثّق الرسوم المعرفية أو ميزات GraphRAG؟
+- بحسب ملفات README الخاصة بها (قُرئت في 23 ديسمبر 2026)، تصف [cognee](https://github.com/topoteretes/cognee) تحويل المستندات والشيفرة والمحادثات إلى رسم معرفي مستضاف ذاتيًا، وتذكر [RAGFlow](https://github.com/infiniflow/ragflow) ميزة «Knowledge Compilation» التي تولّد بنى منها الرسوم. لا يستخدم ملف R
+- هل تعمل هذه الأدوات مع المستندات العربية؟
+- لا يذكر الجدول ذلك لأنه لا يتضمن سمة للّغة. يعتمد الدعم أساسًا على نموذج التضمين والنموذج اللغوي اللذين تربطهما، لا على الأداة وحدها. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن لهذا النموذج دعم أكثر من 100 لغة عمل؛ ولم تختبر PromptQuorum جودة ا
+- صفحات GitHub للمشاريع المدرجة المستضافة على GitHub، قُرئت في 23 ديسمبر 2026.
+- ملفات LICENSE لكل من [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) و[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) و[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) و[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)، قُرئت في 23 ديسمبر 2
+- وثائق البحث الهجين لدى [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) و[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) و[Milvus](https://milvus.io/docs/multi-vector-search.md)، قُرئت في 23 ديسمبر 2026.
+- بطاقة نموذج [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) وملفات README الخاصة بـ [RAGFlow](https://github.com/infiniflow/ragflow) و[cognee](https://github.com/topoteretes/cognee) و[Ragas](https://github.com/explodinggradients/ragas)، قُرئت في 23 ديسمبر 2026.
+- [أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) — Open WebUI وAnythingLLM وLlamaIndex وLangChain وقواعد البيانات المتجهية في دليل واحد.
+- [AnythingLLM مقابل PrivateGPT مقابل Open WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة مباشرة بين ثلاث أدوات لمحادثة المستندات.
+- 로컬 RAG·문서 채팅·벡터 DB 도구 비교 2026
+- 로컬 모델이 내 문서를 다루게 해 주는 도구는 RAG 프레임워크와 파이프라인, 문서·PDF 채팅 앱, 벡터 데이터베이스, 노트 앱 통합, 로컬 검색·리서치 도구의 다섯 가지 종류로 나뉘며, 하나의 기능 목록으로는 이들을 공정하게 비교할 수 없습니다. 이 가이드는 무료, 프리미엄 및 유료 도구 ${KR_TOTAL}개를 종류별로 하나씩 비교하며, 비교표는 각 도구의 PromptQuorum 리뷰와 같은 데이터로 생성되므로 표와 리뷰는 하나의 데이터 출처에 기반합니다.
+- 로컬 RAG 프레임워크, 문서 채팅 앱, 벡터 DB, 노트 플러그인, 검색 도구 ${KR_TOTAL}개를 종류별로 비교합니다. 라이선스, Docker, API, 로컬 LLM 지원을 정리했습니다.
+- **PromptQuorum 디렉터리에는 따로 비교해야 하는 다섯 종류의 로컬 지식·검색 도구가 ${KR_TOTAL}개 있습니다. RAG 프레임워크, 문서 채팅 앱, 벡터 데이터베이스, 노트 연동, 로컬 검색입니다.** 먼저 종류를 고른 뒤, 아래 표에서 그 종류의 도구를 비교하세요.
+- 90일간 업데이트가 없는 GitHub 프로젝트
+- 라이선스: "무료"라고 단정하기 전에 파일을 읽으세요
+- 도구 ${KR_TOTAL}개, 다섯 종류: RAG 프레임워크와 파이프라인(${KR_RAG_FRAMEWORKS}개), 문서·PDF 채팅 앱(${KR_DOCUMENT_PDF_CHAT}개), 노트 앱 통합(${KR_NOTES_INTEGRATIONS}개), 로컬 검색·리서치 도구(${KR_LOCAL_SEARCH}개), 벡터 데이터베이스(${KR_VECTOR_DATABASES}개).
+- 표는 각 도구의 레코드로 생성되며, 레코드는 공식 README 또는 사이트를 바탕으로 합니다. 대시는 '문서에 명시되지 않음'을 뜻하며 '지원 안 함'이 아닙니다.
+- GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어 있습니다(읽기 전용). 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 이 날짜 이전 90일 동안 업데이트가 없으며, 다음 섹션에 나열했습니다.
+- 표의 모든 도구 이름은 PromptQuorum의 해당 도구 리뷰로 연결되며, 설치 방법과 한계는 리뷰에서 다룹니다.
+- 벡터 데이터베이스는 ${KR_VECTOR_DATABASES}개 중 ${VEC.hybridSearch}개가 하이브리드 검색을, ${VEC.metadataFilter}개가 메타데이터 필터링을 문서에 명시합니다. RAG 프레임워크는 ${RAGF.visualBuilder}개가 비주얼 빌더를, ${RAGF.localLlm}개가 로컬 LLM 지원을 명시합니다.
+- Onyx, Karakeep, Surf처럼 여러 종류에 속하는 도구는 각 종류에 모두 나타납니다.
+- 90일간 업데이트가 없는 GitHub 프로젝트
+- PromptQuorum은 2026년 12월 23일에 이 프로젝트들의 GitHub 페이지를 읽었습니다. 각 날짜는 PromptQuorum 디렉터리에 기록된 가장 최근 릴리스 또는 코드 푸시입니다. 그 이후 업데이트가 없는 프로젝트는 유지보수가 중단되었을 수 있으므로, 의존하기 전에 저장소를 직접 살펴보세요. 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 2026년 12월 23일 이전 90일 동안 기록된 업데이트가 없습니다. GitHub 이외에서 호스팅되는 도구의 변경 이력이나 스토어 페이지는 이 가이드를 위해 읽지
+- 각 도구의 사실 정보(가격, 라이선스, 플랫폼, 하드웨어 요구 사항, 종류별 속성)는 해당 도구의 디렉터리 레코드에 한 번만 저장됩니다. 아래 비교표는 이 레코드로 생성되고 도구 자체의 리뷰도 같은 레코드를 참조하므로, 둘은 하나의 데이터 출처에 기반합니다.
+- 종류별 속성(예: 로컬 LLM 지원, 하이브리드 검색)은 각 프로젝트의 공식 README 또는 사이트에서 읽은 문구를 그대로 따릅니다. 문서에 언급이 없으면 표는 추측하지 않고 대시를 표시하며, 조건이 붙은 주장(로드맵에만 있음, 엔터프라이즈 에디션, 별도 프로젝트, 유료 플랜)은 표에서 빼고 해당 도구의 리뷰에서 다룹니다.
+- 표에는 PromptQuorum에 자체 리뷰가 있는 도구만 포함됩니다. 이 비교는 내 하드웨어에서 실행하거나 직접 호스팅할 수 있는 도구를 나열할 뿐 순위를 매기지 않습니다. 알맞은 도구는 제약 조건에 따라 달라지기 때문입니다.
+- **라이선스.** 각 라이선스 파일(2026년 12월 23일에 읽은 내용)에 따르면 Chroma, Milvus, Qdrant는 Apache-2.0입니다. Weaviate는 'wl' 디렉터리 밖의 소스 코드가 BSD-3-Clause이고, 그 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.
+- **하이브리드 검색과 결과 융합.** 각 문서(2026년 12월 23일에 읽은 내용)에 따르면 [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)는 벡터 검색과 키워드(BM25F) 검색을 결합하고, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)는 밀집 결과와 희소 결과를 RRF 또는 DBSF로 융합하는 방법을 설명하며, [Milvus](https://milvus.io/docs/multi-vector-s
+- **임베딩 모델과 언어.** 임베딩 모델은 도구와 별개로 고르는 것입니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있고 라이선스는 MIT입니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 각 도구가 어떤 임베딩 모델을 쓸 수 있는지 살펴보세요.
+- **청킹과 문서 파싱.** 도구가 파일을 어떻게 파싱해 청크로 나누는지에 따라 검색되는 내용이 달라질 수 있습니다. [RAGFlow README](https://github.com/infiniflow/ragflow)(2026년 12월 23일에 읽은 내용)에 따르면 RAGFlow는 템플릿 기반 청킹과 사람이 개입할 수 있는 텍스트 청킹 시각화를 제공합니다. 표의 '문서 형식' 속성은 프로젝트가 명시한 형식만 보여 주며, 스캔 문서나 표의 파싱 품질은 PromptQuorum이 테스트하지 않았습니다.
+- **내 문서에서의 품질.** [Ragas README](https://github.com/explodinggradients/ragas)(2026년 12월 23일에 읽은 내용)는 LLM 애플리케이션을 평가하기 위한 객관적 지표와 테스트 데이터 생성을 설명합니다. PromptQuorum은 나열된 도구에 대해 Ragas나 다른 평가를 실행하지 않았습니다. 내 문서로 만든 작은 질문 세트는 두 후보를 정하기 전에 비교하는 한 가지 방법입니다.
+- **네트워크 트래픽.** '로컬'은 모델과 인덱스가 실행되는 위치를 뜻하며, 도구가 어떤 연결을 만드는지를 뜻하지 않습니다. 모델 다운로드, 텔레메트리, 호스팅 API, 서버가 대기하는 네트워크 주소는 각 도구의 문서를 읽어 보세요. PromptQuorum은 나열된 도구의 네트워크 트래픽을 측정하지 않았습니다.
+- 라이선스: "무료"라고 단정하기 전에 파일을 읽으세요
+- PromptQuorum은 2026년 12월 23일에 아래 네 프로젝트의 LICENSE 파일을 읽었습니다. 법률 자문이 아닙니다. 상업적으로 사용하기 전에 파일 전체를 읽으세요.
+- **Dify.** [LICENSE 파일](https://github.com/langgenius/dify/blob/main/LICENSE)에 따르면 Dify는 추가 조건이 붙은 'a modified version of the Apache License 2.0'로 제공됩니다. 파일에는 Dify의 서면 허가 없이 소스 코드로 멀티 테넌트 환경을 운영하거나 프런트엔드의 로고 또는 저작권 표시를 제거·수정하려면 상업용 라이선스가 필요하다고 적혀 있습니다(프런트엔드를 쓰지 않는 사용은 제외).
+- **FastGPT.** [LICENSE 파일](https://github.com/labring/FastGPT/blob/main/LICENSE)에 따르면 FastGPT는 추가 조건이 붙은 Apache License 2.0로 제공됩니다. 서면 허가 없이 소스 코드로 FastGPT와 유사한 멀티 테넌트 SaaS를 운영하거나 FastGPT 콘솔의 로고 또는 저작권 표시를 제거·수정하려면 제작사의 상업용 라이선스가 필요합니다.
+- **Onyx.** [LICENSE 파일](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)에 따르면 'ee' 디렉터리의 콘텐츠는 Onyx Enterprise License를 따르고, 그 밖의 콘텐츠는 'MIT Expat' 라이선스로 제공됩니다.
+- **Weaviate.** [LICENSE 파일](https://github.com/weaviate/weaviate/blob/main/LICENSE)에 따르면 'wl' 디렉터리 밖의 소스 코드는 BSD-3-Clause 라이선스이고, 'wl' 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.
+- 대시는 PromptQuorum이 읽은 문서에 기록이 없다는 뜻이며, 부정적인 결과가 아닙니다. README에 언급이 없어도 해당 기능을 지원하는 도구가 있을 수 있습니다.
+- GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어(읽기 전용) 더 이상 변경을 받지 않습니다. 새 프로젝트에 고르기 전에 각 도구의 리뷰를 살펴보세요.
+- 도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 다루는 버전이 적혀 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.
+- 프로젝트 자체 문서에 해당 속성이 명시되어 있지 않다는 뜻입니다. 기능이 없다는 뜻이 아니므로, 도구의 리뷰나 저장소를 살펴보세요.
+- RAG 파이프라인을 직접 만들어야 하나요, 아니면 완성된 도구를 써야 하나요?
+- 무엇을 만들어야 하는지에 따라 다릅니다. 문서 채팅 앱은 파일에 대해 질문할 수 있는 완성된 앱이고, 프레임워크와 벡터 데이터베이스 조합은 검색을 내 제품에 넣어야 할 때 쓰는 방법이며 이 경우 파싱, 평가, 유지보수도 직접 맡게 됩니다. PromptQuorum은 직접 만든 파이프라인과 완성된 도구의 비용이나 품질을 비교하지 않았습니다. 정하기 전에 내 문서로 후보 두 개를 시험해 보세요.
+- 이 도구 중 지식 그래프나 GraphRAG 기능을 문서에 명시한 것은 무엇인가요?
+- 각 README(2026년 12월 23일에 읽은 내용)에 따르면 [cognee](https://github.com/topoteretes/cognee)는 문서, 코드, 대화를 직접 호스팅하는 지식 그래프로 바꾸는 기능을 설명하고, [RAGFlow](https://github.com/infiniflow/ragflow)는 그래프 같은 구조를 생성하는 'Knowledge Compilation' 기능을 나열합니다. RAGFlow README는 GraphRAG라는 단어를 쓰지 않습니다. PromptQuorum은 그 날짜 기준으로 리뷰한 도구 
+- 표에는 언어 속성이 없어서 명시되어 있지 않습니다. 지원 여부는 도구 자체보다 연결하는 임베딩 모델과 LLM에 크게 좌우됩니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있습니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 어떤 임베딩 모델을 쓸 수 있는지는 도구의 문서에서 살펴보세요.
+- 나열된 GitHub 호스팅 프로젝트의 GitHub 페이지(2026년 12월 23일에 읽은 내용).
+- [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)의 LICENSE 파일(2026년 12월 23일에 읽은 내용).
+- [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/), [Milvus](https://milvus.io/docs/multi-vector-search.md)의 하이브리드 검색 문서(2026년 12월 23일에 읽은 내용).
+- [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) 모델 카드와 [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee), [Ragas](https://github.com/explodinggradients/ragas)의 README(2026년 12월 23일에 읽은 내용).
+- [로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 데이터베이스를 한 가이드에 담았습니다.
+- [AnythingLLM vs PrivateGPT vs Open WebUI](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 세 가지 문서 채팅 도구의 직접 비교입니다.

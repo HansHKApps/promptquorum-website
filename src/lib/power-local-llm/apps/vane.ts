@@ -38,6 +38,6 @@ export const app: ToolRecord = {
   // agents true — the architecture docs describe a built-in "Agents and Orchestration" layer (query classification, parallel research/widgets, cited final answer) plus an iterative Deep Research pipeline: github.com/ItzCrazyKns/Vane/blob/master/docs/architecture/README.md
   compare: { visualBuilder: false, localLlm: true, agents: true, dockerDeploy: true, apiServer: true, citations: true, webSearch: true },
   lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-09-01', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-01', // GitHub API, read 2026-12-23: pushed_at 2026-12-01 (README-only merge to master, PR add-railway-deploy-button); latest release v1.12.2 (2026-04-10). Method: later of latest release and latest push to any branch.
   lastUpstreamUpdateSource: 'https://github.com/ItzCrazyKns/Vane',
 }
