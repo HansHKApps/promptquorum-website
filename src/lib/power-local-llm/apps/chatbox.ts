@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'GPL 3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // official site (chatboxai.app) states no minimum RAM/hardware across its Windows/macOS/Linux/iOS/Android/web builds; floor depends on the model backend configured, verified 2026-09-13
-  stars: 42837, // GitHub API 2026-12-22
+  stars: 42839, // GitHub API 2026-12-22
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],
