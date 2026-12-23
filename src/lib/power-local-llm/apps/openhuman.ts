@@ -30,7 +30,7 @@ export const app: ToolRecord = {
   worksWith: ['Ollama', 'LM Studio', 'MLX'],
   engine: 'external', // local runtimes or BYOK/managed cloud models; the app installs no runtime or weights
   license: 'GPL-3.0',
-  price: 'free', // app is GPL-3.0; pricing of the managed TinyHumans services for OpenHuman not found
+  price: 'free', // app is GPL-3.0 and the maker calls it free; managed-route price unverified (pricing page and docs billing page differ)
   hardware: { ramGb: 4, vramGb: null, cpuOnly: null, variesByModel: true }, // docs recommend 4 GB RAM, 16 GB+ for large ingests or a local model; no GPU requirement stated
   stars: 43297,
   addedDate: '2026-11-18',

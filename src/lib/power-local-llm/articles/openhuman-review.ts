@@ -93,7 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'The maker\'s README labels the project early beta, so expect rough edges.',
           'A normal download exists for each desktop OS; per the maker\'s INSTALL.md, the curl and PowerShell install scripts check the download but are not signed themselves.',
-          'Local models run through a runtime you install yourself; the app downloads no model weights.',
+          'Per the maker\'s docs, local models run through a runtime you install yourself; OpenHuman does not install a runtime or download model weights.',
           'Privacy Mode can restrict inference and network tools to local, but speech-to-text is outside it.',
           'The maker\'s site and its docs describe memory storage differently: the site FAQ says on your machine, the privacy docs say CortexDB, not a database on your machine.',
           'PromptQuorum has not tested the app, and the maker\'s speed and cost claims were not rerun.',
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Die README des Herstellers bezeichnet das Projekt als frühe Beta; rechnen Sie mit Ecken und Kanten.',
           'Für jedes Desktop-Betriebssystem gibt es einen normalen Download; laut INSTALL.md des Herstellers prüfen die curl- und PowerShell-Installationsskripte den Download, sind selbst aber nicht signiert.',
-          'Lokale Modelle laufen über eine Laufzeitumgebung, die Sie selbst installieren; die App lädt keine Modellgewichte herunter.',
+          'Laut Dokumentation der Entwickler laufen lokale Modelle über eine Laufzeitumgebung, die Sie selbst installieren; OpenHuman installiert keine Laufzeitumgebung und lädt keine Modellgewichte herunter.',
           'Der Datenschutzmodus kann Inferenz und Netzwerkwerkzeuge auf lokal beschränken, die Spracherkennung liegt jedoch außerhalb davon.',
           'Website und Dokumentation des Herstellers beschreiben den Speicherort des Gedächtnisses unterschiedlich: Die Website-FAQ sagt, auf Ihrem Rechner; die Datenschutz-Dokumentation sagt, in CortexDB und nicht in einer Datenbank auf Ihrem Rechner.',
           'PromptQuorum hat die App nicht getestet, und die Geschwindigkeits- und Kostenangaben des Herstellers wurden nicht nachgemessen.',
@@ -697,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'El README del fabricante califica el proyecto de beta temprana, así que espera asperezas.',
           'Hay una descarga normal para cada sistema operativo de escritorio; según el INSTALL.md del fabricante, los scripts de instalación de curl y PowerShell comprueban la descarga, pero ellos mismos no están firmados.',
-          'Los modelos locales se ejecutan con un entorno que instalas tú; la app no descarga pesos de modelos.',
+          'Según la documentación de la desarrolladora, los modelos locales se ejecutan con un entorno que instalas tú; OpenHuman no instala un entorno de ejecución ni descarga pesos de modelos.',
           'El modo de privacidad puede limitar la inferencia y las herramientas de red a lo local, pero la voz a texto queda fuera.',
           'El sitio y la documentación del fabricante describen de forma distinta dónde vive la memoria: las preguntas frecuentes del sitio dicen que en tu equipo; la documentación de privacidad dice que en CortexDB y no en una base de datos de tu equipo.',
           'PromptQuorum no ha probado la app, y las afirmaciones del fabricante sobre velocidad y coste no se han repetido.',
@@ -999,7 +999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Le README de l'éditeur qualifie le projet de bêta précoce : attendez-vous à des aspérités.",
           'Un téléchargement classique existe pour chaque système de bureau ; selon l\'INSTALL.md de l\'éditeur, les scripts d\'installation curl et PowerShell vérifient le fichier téléchargé, mais ne sont pas signés eux-mêmes.',
-          "Les modèles locaux passent par un environnement d'exécution que vous installez vous-même ; l'application ne télécharge aucun poids de modèle.",
+          "Selon la documentation de l'éditeur, les modèles locaux passent par un environnement d'exécution que vous installez vous-même ; OpenHuman n'installe pas d'environnement d'exécution et ne télécharge pas de poids de modèle.",
           "Le mode confidentialité peut limiter l'inférence et les outils réseau au local, mais la reconnaissance vocale en est exclue.",
           'Le site de l\'éditeur et sa documentation décrivent différemment l\'emplacement de la mémoire : la FAQ du site dit sur votre machine ; la documentation de confidentialité dit dans CortexDB, pas dans une base de données sur votre machine.',
           "PromptQuorum n'a pas testé l'application, et les affirmations de l'éditeur sur la vitesse et le coût n'ont pas été reproduites.",
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '提供元のREADMEはこのプロジェクトを初期ベータとしているため、粗い部分があることを想定してください。',
           '各デスクトップOS向けに通常のダウンロードがあります。提供元のINSTALL.mdによると、curlとPowerShellのインストールスクリプトはダウンロードを検証しますが、スクリプト自体は署名されていません。',
-          'ローカルモデルはご自身でインストールしたランタイム経由で動きます。アプリはモデルの重みをダウンロードしません。',
+          '開発元のドキュメントによると、ローカルモデルはご自身でインストールしたランタイム経由で動きます。OpenHumanはランタイムをインストールせず、モデルの重みもダウンロードしません。',
           'プライバシーモードで推論とネットワークツールをローカルに限定できますが、音声認識はその対象外です。',
           '提供元のサイトとドキュメントは、メモリの保存場所の説明が異なります。サイトのFAQはご自身のマシン上と述べ、プライバシーのドキュメントはマシン上のデータベースではなくCortexDBと述べています。',
           'PromptQuorumはこのアプリを試しておらず、提供元の速度とコストに関する主張も再現していません。',
@@ -1603,7 +1603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'O README do fabricante classifica o projeto como beta inicial; espere arestas.',
           'Há um download comum para cada sistema de desktop; segundo o INSTALL.md do fabricante, os scripts de instalação com curl e PowerShell verificam o download, mas não são assinados.',
-          'Os modelos locais rodam por um ambiente que você mesmo instala; o app não baixa pesos de modelos.',
+          'Segundo a documentação da desenvolvedora, os modelos locais rodam por um ambiente que você mesmo instala; o OpenHuman não instala um ambiente de execução nem baixa pesos de modelos.',
           'O modo de privacidade pode limitar a inferência e as ferramentas de rede ao local, mas a conversão de voz em texto fica de fora.',
           'O site e a documentação do fabricante descrevem de modo diferente onde fica a memória: o FAQ do site diz no seu computador; a documentação de privacidade diz no CortexDB, e não em um banco de dados no seu computador.',
           'A PromptQuorum não testou o app, e as afirmações do fabricante sobre velocidade e custo não foram repetidas.',
@@ -1905,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '厂商的 README 将该项目标注为早期测试版，请预期会有粗糙之处。',
           '每个桌面系统都有常规安装包；据厂商的 INSTALL.md，curl 和 PowerShell 安装脚本会校验下载的文件，但脚本本身没有签名。',
-          '本地模型通过您自己安装的运行环境运行；应用不会下载模型权重。',
+          '据开发方文档，本地模型通过您自己安装的运行环境运行；OpenHuman 不会安装运行环境，也不会下载模型权重。',
           '隐私模式可以把推理和网络工具限制在本地，但语音转文字不在其范围内。',
           '厂商网站与文档对记忆的存放位置说法不一：网站 FAQ 称在您自己的电脑上；隐私文档称在 CortexDB 中，而不是在您电脑上的数据库里。',
           'PromptQuorum 没有测试过该应用，也没有复现厂商关于速度和成本的说法。',
@@ -2086,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '结论',
         content: [
           '**如果您想要一个带记忆和大量集成的开源桌面智能体，并能接受早期测试版软件，OpenHuman 值得一看。**',
-          '从纸面上看，它覆盖面很广：三大桌面系统的安装包、本地和云端模型、MCP、审批关卡和隐私模式。开发十分活跃，2026 年 10 月 9 日有发布，2026 年 12 月 15 日有提交。',
+          '从纸面上看，它覆盖面很广：三大桌面系统的安装包、本地和云端模型、MCP、审批关卡和隐私模式。开发仍在进行，2026 年 10 月 9 日有发布，2026 年 12 月 15 日有提交。',
           '取舍是实实在在的。默认路线使用托管服务，厂商网站与文档对记忆存放位置说法不一，语音转文字不在隐私模式范围内，托管路线适用的价格不明确，速度和成本数字来自厂商自己。PromptQuorum 没有测试过该应用。请先用不含敏感数据的账号试用，并在连接真实数据之前配置好本地模型和审批。',
         ],
       },
@@ -2207,7 +2207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'يصف ملف README لدى الجهة المطوِّرة المشروع بأنه نسخة تجريبية مبكرة، فتوقّع بعض الخشونة.',
           'يتوفر تنزيل عادي لكل نظام تشغيل لسطح المكتب؛ وبحسب ملف INSTALL.md لدى الجهة المطوِّرة، يتحقق سكربتا التثبيت بـ curl وPowerShell من الملف المنزَّل، لكنهما غير موقَّعين.',
-          'تعمل النماذج المحلية عبر بيئة تشغيل تثبّتها بنفسك؛ ولا ينزّل التطبيق أوزان النماذج.',
+          'بحسب وثائق الجهة المطوِّرة، تعمل النماذج المحلية عبر بيئة تشغيل تثبّتها بنفسك؛ ولا يثبّت OpenHuman بيئة تشغيل ولا ينزّل أوزان النماذج.',
           'يمكن لوضع الخصوصية حصر الاستدلال وأدوات الشبكة في الجهاز، لكن تحويل الكلام إلى نص خارج نطاقه.',
           'يصف موقع الجهة المطوِّرة ووثائقها مكان الذاكرة بشكل مختلف: تقول الأسئلة الشائعة في الموقع إنها على جهازك؛ وتقول وثائق الخصوصية إنها في CortexDB وليست في قاعدة بيانات على جهازك.',
           'لم تختبر PromptQuorum التطبيق، ولم تُعد التحقق من ادعاءات الجهة المطوِّرة عن السرعة والتكلفة.',
@@ -2509,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '제작사의 README는 이 프로젝트를 초기 베타로 표시하므로 거친 부분이 있을 수 있습니다.',
           '데스크톱 OS마다 일반 설치 파일이 있습니다. 제작사의 INSTALL.md에 따르면 curl과 PowerShell 설치 스크립트는 내려받은 파일을 검증하지만, 스크립트 자체는 서명되어 있지 않습니다.',
-          '로컬 모델은 사용자가 직접 설치한 런타임을 통해 실행됩니다. 앱은 모델 가중치를 내려받지 않습니다.',
+          '개발사 문서에 따르면 로컬 모델은 사용자가 직접 설치한 런타임을 통해 실행됩니다. OpenHuman은 런타임을 설치하지 않으며 모델 가중치도 내려받지 않습니다.',
           '개인정보 보호 모드는 추론과 네트워크 도구를 로컬로 제한할 수 있지만, 음성 인식은 그 대상이 아닙니다.',
           '제작사의 사이트와 문서는 메모리 저장 위치를 다르게 설명합니다. 사이트 FAQ는 사용자의 컴퓨터라고 하고, 개인정보 문서는 사용자 컴퓨터의 데이터베이스가 아니라 CortexDB라고 합니다.',
           'PromptQuorum은 이 앱을 테스트하지 않았으며, 제작사의 속도와 비용 주장도 재현하지 않았습니다.',
