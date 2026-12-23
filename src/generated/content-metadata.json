@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 568 listed projects."
+          "title": "The 14 categories of the directory, covering 576 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -7547,7 +7547,7 @@
       "images": []
     },
     "clore-ai-review": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-22",
       "hasSections": true,
@@ -12213,6 +12213,24 @@
       ],
       "images": []
     },
+    "synfu-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "voicely-review": {
       "dateModified": "2026-12-21",
       "lastFactChecked": null,
@@ -16282,7 +16300,7 @@
       "images": []
     },
     "xberg-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -17343,6 +17361,60 @@
       ],
       "images": []
     },
+    "wake-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "holaos-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "terax-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "wren-ai-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
@@ -17380,6 +17452,24 @@
       "images": []
     },
     "aipoch-open-science-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "munder-difflin-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
@@ -17491,6 +17581,60 @@
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "nocobase-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "budibase-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "tooljet-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
       "hasSections": true,
       "langs": [
         "en",
@@ -19381,7 +19525,7 @@
       "images": []
     },
     "bestRtx4090Setup70bModels": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,

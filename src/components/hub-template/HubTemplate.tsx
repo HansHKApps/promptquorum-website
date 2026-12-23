@@ -4,6 +4,8 @@ import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { renderEmphasis } from './emphasis'
 import { HubExplore } from './HubExplore'
 import { HubIcon } from './HubIcon'
+import { HUB_TAKEAWAYS_LABEL } from './labels'
+import type { Lang } from '@/lib/i18n/constants'
 import { HUB_TONES, cycleTone } from './palette'
 import type { HubTone } from './palette'
 import type {
@@ -94,13 +96,15 @@ function renderTitle(title: string, highlight: string | undefined) {
 
 export function HubTemplate(props: HubTemplateProps) {
   const a = HUB_TONES[props.accent]
+  const takeawaysLabel = HUB_TAKEAWAYS_LABEL[props.explore.sortLocale.slice(0, 2).toLowerCase() as Lang] ?? HUB_TAKEAWAYS_LABEL.en
   return (
     <div className="min-h-screen bg-white text-text-primary">
       {/* Hero */}
       <section className={`border-b ${a.tint} ${a.edge}`}>
-        <div className={`${MAX_WIDTH} flex flex-wrap items-stretch gap-8 pb-12 pt-24`}>
+        <div className={`${MAX_WIDTH} flex flex-wrap items-stretch gap-8 pb-12 pt-20`}>
           <div className="min-w-0 flex-[1_1_520px]">
-            <nav aria-label="Breadcrumb" className="mb-3.5 text-[13px] text-text-secondary">
+            <div className="mb-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+            <nav aria-label="Breadcrumb" className="text-[13px] text-text-secondary">
               <Link href={props.breadcrumb.homeHref} className="hover:underline">{props.breadcrumb.homeLabel}</Link>
               <span aria-hidden="true"> &nbsp;/&nbsp; </span>
               <span aria-current="page">{props.breadcrumb.current}</span>
@@ -108,10 +112,27 @@ export function HubTemplate(props: HubTemplateProps) {
             <span className={`inline-block rounded-full border bg-white px-3 py-0.5 text-[13px] font-semibold ${a.solidBorder} ${a.ink}`}>
               {props.pill}
             </span>
-            <h1 className="mb-3 mt-3.5 text-4xl font-bold leading-[1.15] tracking-tight sm:text-5xl">
+            </div>
+            <h1 className="mb-3 text-3xl font-bold leading-[1.15] tracking-tight sm:text-4xl xl:text-5xl">
               {renderTitle(props.title, props.titleHighlight)}
             </h1>
-            <p className="mb-5 max-w-[600px] text-lg leading-relaxed text-text-secondary">{renderEmphasis(props.intro)}</p>
+            {/* Lead answer (GEO Rule 31): bold, directly under the H1, so it is in the first screen. */}
+            <p className="mb-4 max-w-[640px] text-base font-semibold leading-relaxed text-text-primary xl:text-lg">{renderEmphasis(props.intro)}</p>
+            {/* Key Takeaways (GEO Rule 36): the summary cards, right after the lead answer. */}
+            <section className="key-takeaways mb-5" aria-label={takeawaysLabel}>
+              <p className="mb-2 text-xs font-bold uppercase tracking-wide text-text-secondary">{takeawaysLabel}</p>
+              <ul className="flex flex-wrap gap-2.5">
+                {props.summaryCards.map((card) => {
+                  const t = HUB_TONES[card.tone]
+                  return (
+                    <li key={card.label} className={`min-w-[220px] flex-[1_1_220px] rounded-xl border px-3.5 py-2.5 ${t.tint} ${t.edge}`}>
+                      <div className={`mb-0.5 text-xs font-bold ${t.ink}`}>{card.label}</div>
+                      <div className="text-sm leading-snug text-text-primary">{renderEmphasis(card.text)}</div>
+                    </li>
+                  )
+                })}
+              </ul>
+            </section>
             <div className="mb-6 flex flex-wrap items-center gap-4">
               <Link
                 href={props.primaryCta.href}
@@ -123,17 +144,6 @@ export function HubTemplate(props: HubTemplateProps) {
               <Link href={props.secondaryCta.href} className={`rounded-[10px] border bg-white px-4 py-2.5 text-[14px] font-semibold ${a.edge} ${a.ink}`}>
                 {props.secondaryCta.label}
               </Link>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              {props.summaryCards.map((card) => {
-                const t = HUB_TONES[card.tone]
-                return (
-                  <div key={card.label} className={`min-w-[220px] flex-[1_1_220px] rounded-xl border px-4 py-3.5 ${t.tint} ${t.edge}`}>
-                    <div className={`mb-1 text-xs font-bold ${t.ink}`}>{card.label}</div>
-                    <div className="text-sm leading-relaxed text-text-primary">{renderEmphasis(card.text)}</div>
-                  </div>
-                )
-              })}
             </div>
             {props.reviewed && (
               <time

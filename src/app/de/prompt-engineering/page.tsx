@@ -3,6 +3,7 @@ import { translations } from '@/translations'
 import { PromptEngineeringHub } from '@/components/PromptEngineeringHub'
 import { PeHubTemplate, usesPeHubTemplate } from '@/lib/prompt-engineering/hub-template'
 import { buildPEHubData } from '@/lib/prompt-engineering/hub-data'
+import { buildPeHubJsonLd } from '@/lib/prompt-engineering/hub-jsonld'
 import { generateAlternates } from '@/lib/hreflang'
 import { PATH_PREFIX_LANGS, ogLocale } from '@/lib/i18n/constants'
 
@@ -33,7 +34,15 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function DePromptEngineeringPage() {
   const hubData = buildPEHubData('de')
 
-  if (usesPeHubTemplate('de')) return <PeHubTemplate lang="de" {...hubData} />
+  const jsonLd = buildPeHubJsonLd('de', hubData.titlesMap)
+
+  if (usesPeHubTemplate('de'))
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <PeHubTemplate lang="de" {...hubData} />
+      </>
+    )
 
   return <PromptEngineeringHub initialLang="de" {...hubData} />
 }
