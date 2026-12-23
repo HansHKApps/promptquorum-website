@@ -128688,5 +128688,440 @@
       "period": "2026-11-26 to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "34bc2d4a-ec79-48ba-b015-0df54b2996a4",
+    "slug": "/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:26.799Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks and Prices"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: attributed picks title/seoTitle (PromptQuorum's Picks, no unattributed superlative), meta description with read-date, prices re-read, new local-market section and cost FAQs (EN)",
+    "queries": [
+      "best cloud gpu services",
+      "best cloud gpu",
+      "best cloud gpu provider",
+      "best cloud gpu for llm",
+      "cloud gpu providers",
+      "cloud gpu server pricing"
+    ],
+    "baseline": {
+      "position": 13.25,
+      "impressions": 7708,
+      "clicks": 24,
+      "ctr": 0.0031136481577581734,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3f44a82c-3762-4ace-be79-2e9a610c12ab",
+    "slug": "/ko/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:31.003Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "클라우드 GPU 제공업체 비교 2026: Runpod·Vast.ai",
+        "new": "GPU 클라우드 비교 2026: Runpod·Vast.ai 가격"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: KO seoTitle and meta aligned to query 'GPU 클라우드 가격 비교'",
+    "queries": [
+      "gpu 클라우드 추천",
+      "gpu 클라우드 가격 비교",
+      "gpu server cloud"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 491,
+      "clicks": 8,
+      "ctr": 0.016293279022403257,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e5d608ae-e984-43f3-9e92-27c0bd88b8f4",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.549Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Nativ is a free MIT Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents. Install, limits.",
+        "new": "Per the maker, Nativ is a free Mac app that runs open AI models on Apple Silicon with MLX: chat, images, dictation and a local API for coding agents."
+      }
+    ],
+    "reason": "Refresh 2026-12-23: meta + new FAQs (safe, Nativ Pro/Nativpro, memory, Nativ Connect) for query gaps",
+    "queries": [
+      "nativpro",
+      "nativ",
+      "nativ ai",
+      "nativ app",
+      "nativ mlx",
+      "what is nativ",
+      "is it safe"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 743,
+      "clicks": 7,
+      "ctr": 0.009421265141318977,
+      "period": "28d 2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bdb7259f-5f40-4acc-8fb8-5c79ae65b68e",
+    "slug": "/power-local-llm/nativ-review",
+    "date": "2026-12-23T08:03:16.701Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "12 FAQs",
+        "new": "16 FAQs incl. Nativ Pro (Nativpro), safe to install, memory, Nativ Connect"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: FAQs 'Is there a Nativ Pro (Nativpro)?' and 'Is Nativ safe to install?' for nativpro / is it safe gaps",
+    "queries": [
+      "nativpro",
+      "is it safe",
+      "what is nativ"
+    ],
+    "baseline": {
+      "position": 5.28,
+      "impressions": 46,
+      "clicks": 2,
+      "ctr": 0.043478260869565216,
+      "period": "28d 2026-11-26..2026-12-23 (nativpro)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "82d07f13-433e-47d9-93cb-878bc1a24ac6",
+    "slug": "/power-local-llm/stratosort-review",
+    "date": "2026-12-23T08:23:04.542Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen. Praxistest verlinkt.",
+        "new": "StratoSort Rezension: KI-Dateiorganizer für Mac, Windows, Linux mit lokalen llama.cpp-Modellen, offline nach Installation. Lizenz, Grenzen, Praxistest."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique lié.",
+        "new": "Test de StratoSort : organiseur de fichiers IA pour Mac, Windows, Linux, modèles llama.cpp locaux, hors ligne après installation. Limites. Test pratique."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux con modelos llama.cpp locales, sin conexión tras instalar. Prueba práctica enlazada.",
+        "new": "Reseña de StratoSort: organizador de archivos con IA para Mac, Windows y Linux, modelos llama.cpp locales, offline tras instalar. Prueba práctica enlazada."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais que funcionam offline. Teste prático vinculado.",
+        "new": "Análise do StratoSort: organizador de arquivos com IA para Mac, Windows e Linux, com modelos llama.cpp locais, offline. Teste prático vinculado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية. مع رابط الاختبار العملي.",
+        "new": "مراجعة StratoSort: منظّم ملفات بالذكاء الاصطناعي لـ Mac وWindows وLinux بنماذج llama.cpp محلية دون اتصال بعد التثبيت. الرخصة والخصوصية واختبار عملي."
+      }
+    ],
+    "reason": "Licence update 5.5/5.6 (small-business permission), leads attributed to maker, meta length trims DE/FR/ES/PT/AR",
+    "queries": [
+      "ai file organizer",
+      "local ai file organizer",
+      "file organization software",
+      "stratosort",
+      "straight sort review"
+    ],
+    "baseline": {
+      "position": 11.35,
+      "impressions": 265,
+      "clicks": 7,
+      "ctr": 0.026415094339622643,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3c404b1c-21e6-4dfe-830d-235a58db0418",
+    "slug": "/fr/local-llms",
+    "date": "2026-12-23T08:17:35.568Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Meilleure IA locale et LLM par VRAM 2026: 12, 24, 48 Go",
+        "new": "LLM local et IA locale 2026 : meilleurs modèles par VRAM"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to FR queries (llm local 359 impr pos 8.2 CTR 0.28%)",
+    "queries": [
+      "llm local",
+      "meilleur llm local",
+      "llm en local"
+    ],
+    "baseline": {
+      "position": 5.25,
+      "impressions": 4821,
+      "clicks": 114,
+      "ctr": 0.023646546359676415,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a1289608-290d-44d7-a2ea-195a533cbf2e",
+    "slug": "/ja/local-llms",
+    "date": "2026-12-23T08:17:35.622Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026年VRAM別 最高ローカルAI・LLM：12GB、24GB、48GB完全ガイド",
+        "new": "ローカルLLM性能ランキング2026：VRAM別最強モデル"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to JA ranking queries",
+    "queries": [
+      "ローカルllm 性能ランキング",
+      "ローカルllm 最強",
+      "ローカルllm ランキング"
+    ],
+    "baseline": {
+      "position": 7.8,
+      "impressions": 5849,
+      "clicks": 210,
+      "ctr": 0.035903573260386394,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b058df25-99ca-4059-b6f1-115663e3e837",
+    "slug": "/zh/local-llms",
+    "date": "2026-12-23T08:17:35.673Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "2026VRAM等级最佳本地AI与LLM：12GB、24GB、48GB完整指南",
+        "new": "本地大模型推荐2026：按VRAM选择本地部署模型"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to ZH queries",
+    "queries": [
+      "本地模型",
+      "本地部署大模型推荐",
+      "本地大模型"
+    ],
+    "baseline": {
+      "position": 5.79,
+      "impressions": 3263,
+      "clicks": 55,
+      "ctr": 0.01685565430585351,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "823100e3-04c9-4d5c-810c-dadfe66d5b7d",
+    "slug": "/es/local-llms",
+    "date": "2026-12-23T08:17:35.725Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Mejores IA local y LLMs por VRAM 2026: 12GB, 24GB, 48GB",
+        "new": "Mejores modelos de IA local y LLMs 2026 por VRAM"
+      }
+    ],
+    "reason": "Hub refresh 12-23: title/meta aligned to ES queries",
+    "queries": [
+      "mejores modelos de ia local",
+      "mejores ia locales",
+      "modelos locales de ia"
+    ],
+    "baseline": {
+      "position": 5.96,
+      "impressions": 5675,
+      "clicks": 114,
+      "ctr": 0.02008810572687225,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "92d97216-d128-4e5e-976c-1f420d341cf4",
+    "slug": "/pt/local-llms",
+    "date": "2026-12-23T08:17:35.778Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Melhores IA local e LLMs por VRAM 2026: 12GB, 24GB, 48GB",
+        "new": "Melhor IA local 2026: os melhores LLMs por nível de VRAM"
+      }
+    ],
+    "reason": "Hub refresh 12-23: PT title grammar fix + query melhor ia local",
+    "queries": [
+      "melhor ia local",
+      "ia local"
+    ],
+    "baseline": {
+      "position": 6.77,
+      "impressions": 3680,
+      "clicks": 41,
+      "ctr": 0.011141304347826087,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "cb8a070f-b864-4eb2-80cd-ca8cf70f3800",
+    "slug": "/power-local-llm/animatediff-video-generation-guide",
+    "date": "2026-12-23T08:07:01.440Z",
+    "fields": [
+      {
+        "field": "metaDescription (en)",
+        "old": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free, no retraining. ComfyUI/A1111 setup, motion modules, VRAM needs, vs. Stable Video Diffusion.",
+        "new": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free. ComfyUI setup, SDXL beta module, VRAM needs, licenses and when each repo was last updated."
+      },
+      {
+        "field": "faq (en)",
+        "old": "10 questions",
+        "new": "15 questions incl. Can AnimateDiff make animations with SDXL (mm_sdxl_v10_beta.ckpt)?, Is AnimateDiff still maintained?, official website"
+      },
+      {
+        "field": "setup title (ko)",
+        "old": "AnimateDiff는 어떻게 설정하나요?",
+        "new": "AnimateDiff 사용법: 어떻게 설치하고 설정하나요?"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: maintenance dates, A1111 non-commercial license, output-control section, 4 new FAQs, meta budgets, stale warning in lead",
+    "queries": [
+      "mm_sdxl_v10_beta.ckpt",
+      "how to make animations with sdxl",
+      "animatediff video generation official website",
+      "animatediff sd 1.5",
+      "animatediff 사용법",
+      "animatediff 動画生成",
+      "stable diffusion 動画生成 ローカル"
+    ],
+    "baseline": {
+      "position": 8.94,
+      "impressions": 4028,
+      "clicks": 36,
+      "ctr": 0.00893743793445879,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f521320d-539c-4e7e-8b9b-b20b27aa9a6a",
+    "slug": "/prompt-bites/best-rtx-4090-setup-70b-models",
+    "date": "2026-12-23T08:01:34.093Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "A single RTX 4090 (24 GB) cannot fit a 70B model at Q4 (~40 GB). Best single-4090 models: Qwen3.8-27B or Gemma 4 26B-A4B. For 70B, use two 4090s.",
+        "new": "A single RTX 4090 (24 GB) cannot fit a 70B model at Q4 (~43 GB). Strong single-4090 models: Qwen3.8-27B or Gemma 4 26B-A4B. For 70B, use two 4090s."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "RTX 4090: أفضل نموذج وإعداد 70B لعام 2026 | Prompt Bites",
+        "new": "RTX 4090: أفضل نموذج وإعداد 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4 (~40 GB). أفضل نماذج بطاقة 4090 واحدة: Qwen3.8-27B أو Gemma 4 26B-A4B. وللنموذج 70B استخدم بطاقتين 4090.",
+        "new": "بطاقة RTX 4090 واحدة (24 GB) لا تستوعب نموذج 70B بدقة Q4 (~43 GB). نموذجان قويان لبطاقة واحدة: Qwen3.8-27B أو Gemma 4 26B-A4B. وللنموذج 70B بطاقتان."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine einzelne RTX 4090 (24 GB) fasst ein 70B-Modell in Q4 (~40 GB) nicht. Beste Modelle für eine 4090: Qwen3.8-27B oder Gemma 4 26B-A4B. Für 70B: zwei 4090.",
+        "new": "Eine RTX 4090 (24 GB) fasst ein 70B-Modell in Q4 (~43 GB) nicht. Starke Modelle für eine 4090: Qwen3.8-27B oder Gemma 4 26B-A4B. Für 70B: zwei 4090."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "RTX 4090: mejor modelo y configuración 70B 2026 | Prompt Bites",
+        "new": "RTX 4090: mejor modelo y setup 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una sola RTX 4090 (24 GB) no aloja un modelo de 70B en Q4 (~40 GB). Mejores modelos para una 4090: Qwen3.8-27B o Gemma 4 26B-A4B. Para 70B, dos 4090.",
+        "new": "Una sola RTX 4090 (24 GB) no aloja un modelo de 70B en Q4 (~43 GB). Modelos sólidos para una 4090: Qwen3.8-27B o Gemma 4 26B-A4B. Para 70B, dos 4090."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "RTX 4090 : meilleur modèle et setup 70B 2026 | Prompt Bites",
+        "new": "RTX 4090 : meilleur modèle, setup 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une seule RTX 4090 (24 Go) ne peut pas contenir un modèle 70B en Q4 (~40 Go). Meilleurs modèles pour une 4090 : Qwen3.8-27B ou Gemma 4 26B-A4B. Pour du 70B : deux 4090.",
+        "new": "Une seule RTX 4090 (24 Go) ne contient pas un 70B en Q4 (~43 Go). Modèles solides pour une 4090 : Qwen3.8-27B ou Gemma 4 26B-A4B. Pour 70B : deux 4090."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "RTX 4090：最適モデルと70B構成ガイド2026 | Prompt Bites",
+        "new": "RTX 4090：最適モデルと70B構成ガイド2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RTX 4090 1枚（24GB）ではQ4の70Bモデル（約40GB）は収まりません。4090 1枚の最適モデルはQwen3.8-27BかGemma 4 26B-A4B。70Bなら4090を2枚使います。",
+        "new": "RTX 4090 1枚（24GB）ではQ4の70Bモデル（約43GB）は収まりません。4090 1枚向けの有力モデルはQwen3.8-27BかGemma 4 26B-A4B。70Bなら4090を2枚使います。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "RTX 4090: 최적 모델과 70B 구성 가이드 2026 | Prompt Bites",
+        "new": "RTX 4090: 최적 모델과 70B 구성 가이드 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "RTX 4090 한 장(24GB)에는 Q4 70B 모델(약 40GB)이 들어가지 않습니다. 4090 한 장의 최적 모델은 Qwen3.8-27B 또는 Gemma 4 26B-A4B이며, 70B는 4090 두 장이 필요합니다.",
+        "new": "RTX 4090 한 장(24GB)에는 Q4 70B(약 43GB)가 들어가지 않습니다. 유력한 모델은 Qwen3.8-27B 또는 Gemma 4 26B-A4B, 70B는 4090 두 장이 필요합니다."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "RTX 4090: melhor modelo e setup para 70B 2026 | Prompt Bites",
+        "new": "RTX 4090: melhor modelo e setup 70B 2026 | Prompt Bites"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma única RTX 4090 (24 GB) não comporta um modelo 70B em Q4 (~40 GB). Melhores modelos para uma 4090: Qwen3.8-27B ou Gemma 4 26B-A4B. Para 70B, duas 4090.",
+        "new": "Uma única RTX 4090 (24 GB) não comporta um modelo 70B em Q4 (~43 GB). Modelos sólidos para uma 4090: Qwen3.8-27B ou Gemma 4 26B-A4B. Para 70B, duas 4090."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "RTX 4090：最佳模型与 70B 配置指南 2026 | Prompt Bites",
+        "new": "RTX 4090：最佳模型与70B配置指南2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "单张 RTX 4090（24GB）装不下 Q4 的 70B 模型（约 40GB）。单卡 4090 的最佳模型是 Qwen3.8-27B 或 Gemma 4 26B-A4B；要跑 70B 需两张 4090。",
+        "new": "单张 RTX 4090（24GB）装不下 Q4 的 70B 模型（约 43GB）。单卡 4090 的有力模型是 Qwen3.8-27B 或 Gemma 4 26B-A4B；要跑 70B 需两张 4090。"
+      }
+    ],
+    "reason": "Meta/title refresh: 70B Q4 size corrected to ~43 GB, seoTitle trimmed to locale budget (fr/es/pt/ar/ja/zh/ko), descriptions trimmed (fr/ko/ar/de)",
+    "queries": [
+      "best model for 4090",
+      "best coding model for 4090",
+      "best rtx4090",
+      "rtx 4090 70b"
+    ],
+    "baseline": {
+      "position": 9.62,
+      "impressions": 983,
+      "clicks": 7,
+      "ctr": 0.007121057985757884,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

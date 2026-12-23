@@ -545,6 +545,9 @@ import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 import { app as app_snapotter } from './apps/snapotter'
+import { app as app_wren_ai } from './apps/wren-ai'
+import { app as app_bambooai } from './apps/bambooai'
+import { app as app_aipoch_open_science } from './apps/aipoch-open-science'
 import { app as app_photonix } from './apps/photonix'
 import { app as app_subwave } from './apps/subwave'
 import { app as app_penecho } from './apps/penecho'
@@ -554,6 +557,9 @@ import { app as app_weknora } from './apps/weknora'
 import { app as app_nocobase } from './apps/nocobase'
 import { app as app_budibase } from './apps/budibase'
 import { app as app_tooljet } from './apps/tooljet'
+import { app as app_kady } from './apps/kady'
+import { app as app_unstract } from './apps/unstract'
+import { app as app_pipeshub } from './apps/pipeshub'
 import { app as app_pandawiki } from './apps/pandawiki'
 import { app as app_notediscovery } from './apps/notediscovery'
 import { app as app_docspell } from './apps/docspell'
@@ -571,6 +577,9 @@ import { app as app_onlyoffice_docs } from './apps/onlyoffice-docs'
 import { app as app_agenvoy } from './apps/agenvoy'
 import { app as app_laya } from './apps/laya'
 import { app as app_super_agent_party } from './apps/super-agent-party'
+import { app as app_trailsnap } from './apps/trailsnap'
+import { app as app_nocodb } from './apps/nocodb'
+import { app as app_typebot } from './apps/typebot'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1106,6 +1115,9 @@ export const localAiApps: ToolRecord[] = [
   app_fabric,
   app_bolt_diy,
   app_snapotter,
+  app_wren_ai,
+  app_bambooai,
+  app_aipoch_open_science,
   app_photonix,
   app_subwave,
   app_penecho,
@@ -1115,6 +1127,9 @@ export const localAiApps: ToolRecord[] = [
   app_nocobase,
   app_budibase,
   app_tooljet,
+  app_kady,
+  app_unstract,
+  app_pipeshub,
   app_pandawiki,
   app_notediscovery,
   app_docspell,
@@ -1132,6 +1147,9 @@ export const localAiApps: ToolRecord[] = [
   app_agenvoy,
   app_laya,
   app_super_agent_party,
+  app_trailsnap,
+  app_nocodb,
+  app_typebot,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

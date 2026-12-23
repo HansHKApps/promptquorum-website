@@ -17,6 +17,7 @@ import { article as a_context_windows_explained } from "./articles/context-windo
 import { article as a_prompt_with_images } from "./articles/prompt-with-images";
 import { article as a_tokens_costs_limits } from "./articles/tokens-costs-limits";
 import { article as a_system_prompt_vs_user_prompt } from "./articles/system-prompt-vs-user-prompt";
+import { article as a_how_to_write_a_system_prompt } from "./articles/how-to-write-a-system-prompt";
 import { article as a_gpt_claude_gemini_which_model } from "./articles/gpt-claude-gemini-which-model";
 import { article as a_write_better_code_with_ai } from "./articles/write-better-code-with-ai";
 import { article as a_ai_powered_research } from "./articles/ai-powered-research";
@@ -102,6 +103,7 @@ export const peContent: Record<string, Partial<Record<Language, PEArticle>>> = {
   "prompt-with-images": a_prompt_with_images,
   "tokens-costs-limits": a_tokens_costs_limits,
   "system-prompt-vs-user-prompt": a_system_prompt_vs_user_prompt,
+  "how-to-write-a-system-prompt": a_how_to_write_a_system_prompt,
   "gpt-claude-gemini-which-model": a_gpt_claude_gemini_which_model,
   "write-better-code-with-ai": a_write_better_code_with_ai,
   "ai-powered-research": a_ai_powered_research,

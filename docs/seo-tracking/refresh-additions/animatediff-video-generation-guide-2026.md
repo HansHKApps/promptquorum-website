@@ -1,0 +1,430 @@
+
+## 2026-12-23 (vs origin/main)
+- AnimateDiff ([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)) is an open-source motion module that adds animation capability to existing Stable Diffusion checkpoints without retraining the base model. Instead of a standalone video model, it is a plug-in component: pair it with
+- AnimateDiff turns SD 1.5/SDXL checkpoints into video, free. ComfyUI setup, SDXL beta module, VRAM needs, licenses and when each repo was last updated.
+- **Warning: the official AnimateDiff repository has had no push since 31 July 2024 and may be unmaintained — check before relying on it.** **AnimateDiff is a free motion module that animates Stable Diffusion checkpoints without retraining.**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- Output, Looping and Motion Control
+- It is used almost entirely through two community integrations: ComfyUI-AnimateDiff-Evolved (maintained by Kosinkadink; last commit 28 July 2026) and the AUTOMATIC1111 sd-webui-animatediff extension (maintained by continue-revolution; last commit 22 September 2024), per GitHub, read on 23 December 20
+- The AnimateDiff code is Apache 2.0, but the official README states the release is for academic use, the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0), and the SD1.5 checkpoint you pair it with usually carries its own license (commonly CreativeML OpenRAIL-M), so "fully f
+- Several motion module releases exist. For SD1.5 there are `mm_sd_v15_v2.ckpt` (about 1.7 GB) and the newer `v3_sd15_mm.ckpt` (about 1.56 GB). Per the official README, v3 adds a domain adapter LoRA and two SparseCtrl encoders (RGB image and scribble) for controlling the animation, and the README list
+- **Most AnimateDiff use in 2026 goes through one of two community integrations, since the base repository is a research codebase rather than a polished app.** ComfyUI-AnimateDiff-Evolved had its last commit on 28 July 2026; the AUTOMATIC1111 extension had its last commit on 22 September 2024 and suit
+- Download a motion module checkpoint (`v3_sd15_mm.ckpt` for SD1.5, or `mm_sdxl_v10_beta.ckpt` for SDXL) into the `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` folder or into `ComfyUI/models/animatediff_models` (both are read, per the node\'s README).
+- Set the frame count (16 is the module\'s native window) and the frame rate; clip length is frames divided by frame rate, so 16 frames at 8 fps is 2 seconds. Write your prompt as you would for a still image and queue the generation — generation time depends on resolution, frame count and GPU.
+- Exact folder paths and menu labels change between ComfyUI and extension versions — check the linked repository\'s README for the current install path before troubleshooting a missing-node error. Repository documentation read on 23 December 2026.
+- How Do You Control Clip Length, Looping and Motion in AnimateDiff?
+- **Clip length is the frame count divided by the frame rate, so 16 frames at 8 fps is 2 seconds.** The other output controls sit in ComfyUI-AnimateDiff-Evolved and the Video Combine node of ComfyUI-VideoHelperSuite; the settings are from their GitHub documentation, read on 23 December 2026.
+- **Saving the clip.** Video Combine has `frame_rate`, `loop_count` and `format` options (video formats go through ffmpeg) and a `pingpong` switch that plays the frames forward and then in reverse to make a cleaner loop.
+- **Looping.** The Looped Context Options in ComfyUI-AnimateDiff-Evolved have a `closed_loop` setting that adds windows to improve looping.
+- **Prompt travel.** Per the README, the prompt can change over the frames with the built-in Prompt Scheduling nodes or BatchPromptSchedule from ComfyUI_FizzNodes.
+- **Amount of motion.** `scale_multival` defaults to 1.0 and directly influences the amount of motion; `effect_multival` at 0.0 gives normal Stable Diffusion output.
+- **Guidance inputs.** The README lists ControlNet, SparseCtrl and IPAdapter support for steering the animation.
+- **Known issue.** The README says some outputs show visible watermarks, especially with mm_sd_v15, which it attributes to Shutterstock watermarks in the authors\' training data.
+- **Prompts in English.** According to the Stable Diffusion v1-5 model card, its training captions were mostly English, so prompts in other languages work less well; write prompts in English even on non-English pages.
+- Memory can also be saved without a bigger card. In ComfyUI-AnimateDiff-Evolved, Context Options process the clip in overlapping windows, so memory use follows the window length (context_length) instead of the full frame count; its README says fp8 support lowers VRAM use but changes the outputs and n
+- **Short native clip length.** The motion module\'s trained window is 16 frames (about 2 seconds at 8 fps), and the ComfyUI-AnimateDiff-Evolved docs call 16 frames the sweet spot. Context Options extend total length with overlapping windows, but a [FluxNote](https://fluxnote.io/blog/animate-diff-vs-s
+- **Flickering, especially on faces and fine detail.** The official README lists small flickering as noticeable in v3; temporal consistency breaks down most often on fast movement, detailed faces at lower resolution, and busy backgrounds with multiple subjects — a frequently discussed limitation rathe
+- The official repo states the release is for academic use and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — check the license section before assuming unrestricted commercial rights.
+- ComfyUI-AnimateDiff-Evolved had its last commit on 28 July 2026 and the AUTOMATIC1111 extension on 22 September 2024; both are documented on GitHub.
+- A third layer applies to the integrations: the sd-webui-animatediff README states a non-commercial license (CC BY-NC-SA 4.0) and asks commercial users to contact the author, and GitHub shows no recognized license for that repository. ComfyUI-AnimateDiff-Evolved ships an Apache 2.0 LICENSE file. The 
+- Not automatically. The code is Apache 2.0 licensed, but the project\'s own README states the release is for academic use; the sd-webui-animatediff extension\'s README states a non-commercial license (CC BY-NC-SA 4.0); and the Stable Diffusion checkpoint you animate typically carries its own separate
+- The motion module\'s native, trained window is 16 frames — about 2 seconds at 8 fps; clip length is frames divided by frame rate. Sliding context windows in ComfyUI-AnimateDiff-Evolved extend total length with overlapping windows, but a [FluxNote](https://fluxnote.io/blog/animate-diff-vs-stable-vide
+- Is AnimateDiff still maintained?
+- It depends on the repository. The official guoyww/AnimateDiff repository last had a push on 31 July 2024 and has no releases. ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 (version 1.6.0 in its pyproject file), and sd-webui-animatediff on 22 September 2024. The dates are from GitHub,
+- Can AnimateDiff make animations with SDXL (mm_sdxl_v10_beta.ckpt)?
+- Yes, with the SDXL motion module mm_sdxl_v10_beta.ckpt, which the official README describes as a beta release for 1024x1024 output with 16 frames and says usually needs about 13 GB VRAM. The ComfyUI-AnimateDiff-Evolved README says SDXL support is still in beta after several months and needs the auto
+- What is the official AnimateDiff website?
+- The official README names only the [GitHub repository](https://github.com/guoyww/AnimateDiff) and [animatediff.github.io](https://animatediff.github.io) as official, and states that other websites are not associated with the project.
+- Can I run AnimateDiff without ComfyUI or AUTOMATIC1111?
+- Yes. The official repository includes command-line scripts and a Gradio app, and the Hugging Face Diffusers library offers an AnimateDiffPipeline with a MotionAdapter for Python code.
+- AnimateDiff earns its place as the most direct way to animate a Stable Diffusion checkpoint you already like, without retraining anything or leaving your own hardware. The trade-off is real and specific: clips are short by default (16 frames, about 2 seconds, extendable but with quality loss at long
+- [Hugging Face Diffusers: AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline, MotionAdapter and memory-saving options.
+- [ComfyUI-AnimateDiff-Evolved documentation](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options, scale and effect settings.
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — Video Combine node (output format, loop, pingpong).
+- [AnimateDiff-Lightning model card](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — license.
+- [Stable Diffusion v1-5 model card](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — license and training language.
+- [Clore.ai: AnimateDiff guide](https://docs.clore.ai/guides/video-generation/animatediff) — vendor-reported VRAM figure.
+- [FluxNote: AnimateDiff vs. Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — comparison dated 2 May 2026.
+- AnimateDiff ([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)) ist ein Open-Source-Motion-Modul, das vorhandene Stable-Diffusion-Checkpoints animationsfähig macht, ohne das Basismodell neu zu trainieren. Statt eines eigenständigen Video-Modells handelt es sich um eine Plug-in-K
+- AnimateDiff animiert SD-1.5-/SDXL-Checkpoints zu Video, kostenlos. ComfyUI-Setup, SDXL-Beta-Modul, VRAM-Bedarf, Lizenzen und der letzte Stand der Repos.
+- **Warnung: Das offizielle AnimateDiff-Repository hatte seit dem 31. Juli 2024 keinen Push und ist womöglich ungepflegt — bitte vorab prüfen.** **AnimateDiff animiert Stable-Diffusion-Checkpoints ohne Neu-Training, kostenlos.**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- Das offizielle AnimateDiff-Repository hatte seinen letzten Push am 31. Juli 2024; ComfyUI-AnimateDiff-Evolved zuletzt einen Commit am 28. Juli 2026 und sd-webui-animatediff am 22. September 2024 (GitHub, gelesen am 23. Dezember 2026).
+- Code ist Apache 2.0, das offizielle README nennt akademischen Gebrauch und das README von sd-webui-animatediff ergänzt eine nicht-kommerzielle Lizenz (CC BY-NC-SA 4.0) — kommerzielle Bedingungen vor Monetarisierung prüfen.
+- Ausgabe, Loops und Bewegung steuern
+- Genutzt wird es fast ausschließlich über zwei Community-Integrationen: ComfyUI-AnimateDiff-Evolved (gepflegt von Kosinkadink; letzter Commit am 28. Juli 2026) und die AUTOMATIC1111-Erweiterung sd-webui-animatediff (gepflegt von continue-revolution; letzter Commit am 22. September 2024) laut GitHub, 
+- Der AnimateDiff-Code ist Apache 2.0, aber das offizielle README gibt an, dass der Release für akademischen Gebrauch bestimmt ist, das README von sd-webui-animatediff ergänzt eine nicht-kommerzielle Lizenz (CC BY-NC-SA 4.0), und der animierte SD1.5-Checkpoint trägt meist seine eigene Lizenz (häufig C
+- Es gibt mehrere Motion-Modul-Versionen. Für SD1.5 existieren `mm_sd_v15_v2.ckpt` (ca. 1,7 GB) und das neuere `v3_sd15_mm.ckpt` (ca. 1,56 GB). Laut offiziellem README bringt v3 ein Domain-Adapter-LoRA und zwei SparseCtrl-Encoder (RGB-Bild und Skizze) zur Steuerung der Animation; als verbleibende Eins
+- **Die meiste AnimateDiff-Nutzung 2026 läuft über eine von zwei Community-Integrationen, da das Basis-Repository eher eine Forschungs-Codebasis als eine fertige App ist.** ComfyUI-AnimateDiff-Evolved hatte seinen letzten Commit am 28. Juli 2026; die AUTOMATIC1111-Erweiterung am 22. September 2024, si
+- Laden Sie einen Motion-Modul-Checkpoint herunter (`v3_sd15_mm.ckpt` für SD1.5 oder `mm_sdxl_v10_beta.ckpt` für SDXL) in den Ordner `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` oder in `ComfyUI/models/animatediff_models` (beide werden laut README des Nodes gelesen).
+- Stellen Sie die Frame-Anzahl (16 ist das native Fenster des Moduls) und die Framerate ein; die Clip-Länge ist Frames geteilt durch Framerate, also sind 16 Frames bei 8 fps 2 Sekunden. Schreiben Sie Ihren Prompt wie für ein Einzelbild und starten Sie die Generierung — die Dauer hängt von Auflösung, F
+- Genaue Ordnerpfade und Menübezeichnungen ändern sich zwischen ComfyUI- und Erweiterungsversionen — prüfen Sie vor der Fehlersuche bei fehlenden Nodes das README des verlinkten Repositorys auf den aktuellen Installationspfad. Repository-Dokumentation gelesen am 23. Dezember 2026.
+- Wie steuern Sie Clip-Länge, Loops und Bewegung in AnimateDiff?
+- **Die Clip-Länge ist die Frame-Anzahl geteilt durch die Framerate, 16 Frames bei 8 fps sind also 2 Sekunden.** Die übrigen Ausgabeoptionen bieten ComfyUI-AnimateDiff-Evolved und der Video-Combine-Node von ComfyUI-VideoHelperSuite; die Einstellungen stammen aus deren GitHub-Dokumentation, gelesen am 
+- **Clip speichern.** Video Combine bietet die Optionen `frame_rate`, `loop_count` und `format` (Videoformate laufen über ffmpeg) sowie einen `pingpong`-Schalter, der die Frames vor- und rückwärts abspielt und so einen saubereren Loop erzeugt.
+- **Loops.** Die Looped Context Options in ComfyUI-AnimateDiff-Evolved haben die Einstellung `closed_loop`, die Fenster hinzufügt, um den Loop zu verbessern.
+- **Prompt Travel.** Laut README lässt sich der Prompt über die Frames hinweg ändern, mit den eingebauten Prompt-Scheduling-Nodes oder BatchPromptSchedule aus ComfyUI_FizzNodes.
+- **Bewegungsmenge.** `scale_multival` ist standardmäßig 1,0 und beeinflusst direkt, wie viel Bewegung entsteht; `effect_multival` mit 0,0 ergibt normale Stable-Diffusion-Ausgabe.
+- **Steuerungseingaben.** Das README nennt Unterstützung für ControlNet, SparseCtrl und IPAdapter, um die Animation zu steuern.
+- **Bekanntes Problem.** Laut README zeigen manche Ausgaben sichtbare Wasserzeichen, besonders mit mm_sd_v15; es führt sie auf Shutterstock-Wasserzeichen in den Trainingsdaten der Autoren zurück.
+- **Prompts auf Englisch.** Laut Modellkarte von Stable Diffusion v1-5 wurde das Modell überwiegend mit englischen Bildunterschriften trainiert und funktioniert in anderen Sprachen schlechter; schreiben Sie Prompts daher auf Englisch, auch auf deutschen Seiten.
+- Speicher lässt sich auch ohne größere Karte sparen. In ComfyUI-AnimateDiff-Evolved verarbeiten die Context Options den Clip in überlappenden Fenstern, sodass der Speicherbedarf der Fensterlänge (context_length) statt der gesamten Frame-Anzahl folgt; laut README senkt fp8-Unterstützung den VRAM-Bedar
+- **Kurze native Clip-Länge.** Das trainierte Fenster des Motion-Moduls umfasst 16 Frames (rund 2 Sekunden bei 8 fps); die Dokumentation von ComfyUI-AnimateDiff-Evolved nennt 16 Frames den Sweet Spot. Context Options verlängern die Gesamtdauer über überlappende Fenster, doch ein [FluxNote](https://flu
+- **Flackern, besonders bei Gesichtern und feinen Details.** Das offizielle README nennt leichtes Flackern bei v3 als spürbar; die zeitliche Konsistenz bricht am häufigsten bei schneller Bewegung, detaillierten Gesichtern in niedrigerer Auflösung und belebten Hintergründen mit mehreren Motiven zusamme
+- Das offizielle Repo nennt den Release für akademischen Gebrauch und das README von sd-webui-animatediff ergänzt eine nicht-kommerzielle Lizenz (CC BY-NC-SA 4.0) — vor uneingeschränkter kommerzieller Nutzung den Lizenzabschnitt prüfen.
+- ComfyUI-AnimateDiff-Evolved hatte den letzten Commit am 28. Juli 2026, die AUTOMATIC1111-Erweiterung am 22. September 2024; beide sind auf GitHub dokumentiert.
+- Eine dritte Ebene betrifft die Integrationen: Das README von sd-webui-animatediff nennt eine nicht-kommerzielle Lizenz (CC BY-NC-SA 4.0) und bittet kommerzielle Nutzer, den Autor zu kontaktieren; GitHub zeigt für dieses Repository keine erkannte Lizenz. ComfyUI-AnimateDiff-Evolved enthält eine LICEN
+- Nicht automatisch. Der Code steht unter Apache-2.0-Lizenz, aber das projekteigene README nennt den Release für akademischen Gebrauch; das README der Erweiterung sd-webui-animatediff nennt eine nicht-kommerzielle Lizenz (CC BY-NC-SA 4.0); und der animierte Stable-Diffusion-Checkpoint trägt üblicherwe
+- Das native, trainierte Fenster des Motion-Moduls umfasst 16 Frames — rund 2 Sekunden bei 8 fps; die Clip-Länge ist Frames geteilt durch Framerate. Sliding Context Windows in ComfyUI-AnimateDiff-Evolved verlängern die Gesamtdauer über überlappende Fenster, doch ein [FluxNote](https://fluxnote.io/blog
+- Wird AnimateDiff noch gepflegt?
+- Das hängt vom Repository ab. Das offizielle Repository guoyww/AnimateDiff hatte seinen letzten Push am 31. Juli 2024 und hat keine Releases. ComfyUI-AnimateDiff-Evolved hatte den letzten Commit am 28. Juli 2026 (Version 1.6.0 in der pyproject-Datei) und sd-webui-animatediff am 22. September 2024. Di
+- Kann AnimateDiff Animationen mit SDXL erzeugen?
+- Ja, mit dem SDXL-Motion-Modul mm_sdxl_v10_beta.ckpt, das das offizielle README als Beta-Release für 1024x1024 mit 16 Frames beschreibt und für das es üblicherweise rund 13 GB VRAM nennt. Das README von ComfyUI-AnimateDiff-Evolved nennt die SDXL-Unterstützung nach mehreren Monaten noch Beta und verla
+- Was ist die offizielle AnimateDiff-Website?
+- Das offizielle README nennt nur das [GitHub-Repository](https://github.com/guoyww/AnimateDiff) und [animatediff.github.io](https://animatediff.github.io) als offiziell und erklärt, dass andere Websites nicht zum Projekt gehören.
+- Kann ich AnimateDiff ohne ComfyUI oder AUTOMATIC1111 nutzen?
+- Ja. Das offizielle Repository enthält Kommandozeilen-Skripte und eine Gradio-App, und die Hugging-Face-Bibliothek Diffusers bietet für Python-Code eine AnimateDiffPipeline mit einem MotionAdapter.
+- AnimateDiff verdient seinen Platz als direktester Weg, einen bereits geschätzten Stable-Diffusion-Checkpoint zu animieren, ohne irgendetwas neu zu trainieren oder die eigene Hardware zu verlassen. Der Kompromiss ist real und konkret: Clips sind standardmäßig kurz (16 Frames, rund 2 Sekunden, erweite
+- [Hugging Face Diffusers: AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline, MotionAdapter und Speicheroptionen.
+- [ComfyUI-AnimateDiff-Evolved-Dokumentation](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options, Scale- und Effect-Einstellungen.
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — Video-Combine-Node (Ausgabeformat, Loop, Pingpong).
+- [AnimateDiff-Lightning, Modellkarte](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — Lizenz.
+- [Stable Diffusion v1-5, Modellkarte](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — Lizenz und Trainingssprache.
+- [Clore.ai: AnimateDiff-Anleitung](https://docs.clore.ai/guides/video-generation/animatediff) — VRAM-Angabe des Anbieters.
+- [FluxNote: AnimateDiff vs. Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — Vergleich vom 2. Mai 2026.
+- AnimateDiff ([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)) est un module de mouvement open source qui ajoute une capacité d\'animation à un checkpoint Stable Diffusion existant, sans réentraîner le modèle de base. Plutôt qu\'un modèle vidéo autonome, il s\'agit d\'un compos
+- AnimateDiff anime les checkpoints SD 1.5/SDXL en vidéo, gratuit. Installation ComfyUI, module SDXL bêta, VRAM, licences et dernière mise à jour des dépôts.
+- **Avertissement : dépôt officiel d\'AnimateDiff sans push depuis le 31 juillet 2024, peut-être non maintenu : vérifiez.** **AnimateDiff anime gratuitement des checkpoints Stable Diffusion existants, sans aucun réentraînement.**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- Le dépôt officiel d\'AnimateDiff a reçu son dernier push le 31 juillet 2024 ; ComfyUI-AnimateDiff-Evolved son dernier commit le 28 juillet 2026 et sd-webui-animatediff le 22 septembre 2024 (GitHub, lu le 23 décembre 2026).
+- Le code est sous Apache 2.0, le README officiel indique un usage académique et celui de sd-webui-animatediff ajoute une licence non commerciale (CC BY-NC-SA 4.0) — vérifiez les conditions commerciales avant de monétiser les sorties.
+- Contrôler sortie, boucles et mouvement
+- AnimateDiff ([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)) est un module de mouvement plug-and-play pour les checkpoints Stable Diffusion 1.5 et SDXL — sans fine-tuning du modèle de base.
+- Il s\'utilise presque toujours via deux intégrations communautaires : ComfyUI-AnimateDiff-Evolved (maintenu par Kosinkadink ; dernier commit le 28 juillet 2026) et l\'extension AUTOMATIC1111 sd-webui-animatediff (maintenue par continue-revolution ; dernier commit le 22 septembre 2024), selon GitHub,
+- Le code d\'AnimateDiff est sous Apache 2.0, mais le README officiel indique que la publication est destinée à un usage académique, le README de sd-webui-animatediff ajoute une licence non commerciale (CC BY-NC-SA 4.0), et le checkpoint SD1.5 associé porte généralement sa propre licence (souvent Crea
+- Plusieurs versions du module de mouvement existent. Pour SD1.5, il y a `mm_sd_v15_v2.ckpt` (environ 1,7 Go) et le plus récent `v3_sd15_mm.ckpt` (environ 1,56 Go). Selon le README officiel, v3 apporte un LoRA d\'adaptation de domaine et deux encodeurs SparseCtrl (image RVB et croquis) pour piloter l\
+- **La plupart des usages d\'AnimateDiff en 2026 passent par l\'une de deux intégrations communautaires, car le dépôt de base est un code de recherche plutôt qu\'une application aboutie.** ComfyUI-AnimateDiff-Evolved a reçu son dernier commit le 28 juillet 2026 ; l\'extension AUTOMATIC1111, le 22 sept
+- Téléchargez un checkpoint de module de mouvement (`v3_sd15_mm.ckpt` pour SD1.5 ou `mm_sdxl_v10_beta.ckpt` pour SDXL) dans le dossier `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` ou dans `ComfyUI/models/animatediff_models` (les deux sont lus, selon le README du nœud).
+- Réglez le nombre d\'images (16 est la fenêtre native du module) et la fréquence d\'images ; la durée du clip est le nombre d\'images divisé par la fréquence, donc 16 images à 8 fps font 2 secondes. Rédigez votre prompt comme pour une image fixe et lancez la génération — la durée dépend de la résolut
+- Les chemins de dossiers et libellés de menus exacts changent entre les versions de ComfyUI et de l\'extension — vérifiez le README du dépôt lié pour le chemin d\'installation actuel avant de diagnostiquer une erreur de nœud manquant. Documentation des dépôts lue le 23 décembre 2026.
+- Comment contrôler la durée, les boucles et le mouvement dans AnimateDiff ?
+- **La durée d\'un clip est le nombre d\'images divisé par la fréquence d\'images : 16 images à 8 fps font 2 secondes.** Les autres commandes de sortie se trouvent dans ComfyUI-AnimateDiff-Evolved et dans le nœud Video Combine de ComfyUI-VideoHelperSuite ; les réglages proviennent de leur documentatio
+- **Enregistrer le clip.** Video Combine propose les options `frame_rate`, `loop_count` et `format` (les formats vidéo passent par ffmpeg) ainsi qu\'un interrupteur `pingpong` qui lit les images en avant puis en arrière pour obtenir une boucle plus propre.
+- **Boucles.** Les Looped Context Options de ComfyUI-AnimateDiff-Evolved ont un réglage `closed_loop` qui ajoute des fenêtres pour améliorer le bouclage.
+- **Prompt travel.** Selon le README, on peut faire évoluer le prompt au fil des images avec les nœuds Prompt Scheduling intégrés ou BatchPromptSchedule de ComfyUI_FizzNodes.
+- **Quantité de mouvement.** `scale_multival` vaut 1,0 par défaut et influence directement la quantité de mouvement ; `effect_multival` à 0,0 donne la sortie Stable Diffusion normale.
+- **Entrées de guidage.** Le README mentionne la prise en charge de ControlNet, SparseCtrl et IPAdapter pour piloter l\'animation.
+- **Problème connu.** Selon le README, certaines sorties montrent des filigranes visibles, surtout avec mm_sd_v15 ; il les attribue à des filigranes Shutterstock présents dans les données d\'entraînement des auteurs.
+- **Prompts en anglais.** Selon la fiche du modèle Stable Diffusion v1-5, il a été entraîné surtout avec des légendes anglaises et fonctionne moins bien dans les autres langues ; rédigez donc vos prompts en anglais, même sur les pages françaises.
+- On peut aussi économiser de la mémoire sans changer de carte. Dans ComfyUI-AnimateDiff-Evolved, les Context Options traitent le clip par fenêtres qui se chevauchent : la mémoire suit alors la longueur de fenêtre (context_length) et non le nombre total d\'images ; selon le README, la prise en charge 
+- **Durée native courte.** La fenêtre entraînée du module de mouvement est de 16 images (environ 2 secondes à 8 fps) ; la documentation de ComfyUI-AnimateDiff-Evolved parle de 16 images comme du point idéal. Les Context Options allongent la durée totale par fenêtres qui se chevauchent, mais une compar
+- **Scintillement, surtout sur les visages et les détails fins.** Le README officiel signale un léger scintillement perceptible avec v3 ; la cohérence temporelle se dégrade le plus souvent lors de mouvements rapides, de visages détaillés en basse résolution et d\'arrière-plans chargés avec plusieurs s
+- Le dépôt officiel indique un usage académique et le README de sd-webui-animatediff ajoute une licence non commerciale (CC BY-NC-SA 4.0) — consultez la section licence avant de supposer des droits commerciaux illimités.
+- ComfyUI-AnimateDiff-Evolved a reçu son dernier commit le 28 juillet 2026, l\'extension AUTOMATIC1111 le 22 septembre 2024 ; les deux sont documentés sur GitHub.
+- Une troisième couche concerne les intégrations : le README de sd-webui-animatediff indique une licence non commerciale (CC BY-NC-SA 4.0) et demande aux utilisateurs commerciaux de contacter l\'auteur ; GitHub n\'affiche aucune licence reconnue pour ce dépôt. ComfyUI-AnimateDiff-Evolved contient un f
+- Pas automatiquement. Le code est sous licence Apache 2.0, mais le README du projet indique un usage académique ; le README de l\'extension sd-webui-animatediff indique une licence non commerciale (CC BY-NC-SA 4.0) ; et le checkpoint Stable Diffusion que vous animez porte généralement sa propre licen
+- La fenêtre native entraînée du module de mouvement est de 16 images — environ 2 secondes à 8 fps ; la durée du clip est le nombre d\'images divisé par la fréquence. Les fenêtres de contexte glissantes de ComfyUI-AnimateDiff-Evolved allongent la durée totale par fenêtres qui se chevauchent, mais une 
+- AnimateDiff est-il encore maintenu ?
+- Cela dépend du dépôt. Le dépôt officiel guoyww/AnimateDiff a reçu son dernier push le 31 juillet 2024 et n\'a aucune release. ComfyUI-AnimateDiff-Evolved a reçu son dernier commit le 28 juillet 2026 (version 1.6.0 dans le fichier pyproject) et sd-webui-animatediff le 22 septembre 2024. Les dates vie
+- AnimateDiff peut-il créer des animations avec SDXL ?
+- Oui, avec le module de mouvement SDXL mm_sdxl_v10_beta.ckpt, que le README officiel décrit comme une version bêta pour du 1024x1024 sur 16 images et pour laquelle il indique généralement environ 13 Go de VRAM. Le README de ComfyUI-AnimateDiff-Evolved dit que la prise en charge SDXL est toujours en b
+- Quel est le site officiel d\'AnimateDiff ?
+- Le README officiel ne désigne comme officiels que le [dépôt GitHub](https://github.com/guoyww/AnimateDiff) et [animatediff.github.io](https://animatediff.github.io), et précise que les autres sites ne sont pas associés au projet.
+- Peut-on utiliser AnimateDiff sans ComfyUI ni AUTOMATIC1111 ?
+- Oui. Le dépôt officiel fournit des scripts en ligne de commande et une application Gradio, et la bibliothèque Hugging Face Diffusers propose une AnimateDiffPipeline avec un MotionAdapter pour le code Python.
+- AnimateDiff mérite sa place comme la façon la plus directe d\'animer un checkpoint Stable Diffusion déjà apprécié, sans rien réentraîner ni quitter son propre matériel. Le compromis est réel et concret : les clips sont courts par défaut (16 images, environ 2 secondes, extensibles mais avec perte de 
+- [Hugging Face Diffusers : AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline, MotionAdapter et options d\'économie de mémoire.
+- [Documentation de ComfyUI-AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options, réglages d\'échelle et d\'effet.
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — nœud Video Combine (format de sortie, boucle, pingpong).
+- [AnimateDiff-Lightning, fiche du modèle](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — licence.
+- [Stable Diffusion v1-5, fiche du modèle](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — licence et langue d\'entraînement.
+- [Clore.ai : guide AnimateDiff](https://docs.clore.ai/guides/video-generation/animatediff) — valeur de VRAM annoncée par le fournisseur.
+- [FluxNote : AnimateDiff vs Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — comparaison du 2 mai 2026.
+- AnimateDiff（github.com/guoyww/AnimateDiff）は、既存のStable Diffusionチェックポイントにアニメーション機能を追加するオープンソースのモーションモジュールで、ベースモデル自体の再学習は不要です。単体の動画モデルではなく、プラグイン型のコンポーネントとして機能します。すでに使用しているStable Diffusion 1.5またはSDXLのチェックポイントと組み合わせることで、モーションモジュールがフレーム間の時間的一貫性を付加し、そのモデルが静止画で生成するのと同じスタイル・キャラクター・アートディレクションを、そのまま短いアニメーションク
+- AnimateDiffでSD 1.5/SDXLモデルをローカルで動画化する方法。ComfyUIの設定、SDXLモジュール、VRAM、ライセンス、各リポジトリの最終更新日を解説します。
+- **警告：AnimateDiffの公式リポジトリは2024年7月31日以降pushがなく、保守されていない可能性があります。利用前に確認してください。** **AnimateDiffは、Stable Diffusionのチェックポイントを再学習なしで動画化する無料のモーションモジュールです。**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- 公式リポジトリの最後のpushは2024年7月31日、ComfyUI-AnimateDiff-Evolvedの最後のコミットは2026年7月28日、sd-webui-animatediffは2024年9月22日です（GitHub、2026年12月23日に読み取った）。
+- コードはApache 2.0ですが、公式READMEは学術利用向けの公開と記し、sd-webui-animatediffのREADMEは非商用ライセンス（CC BY-NC-SA 4.0）を追加しています。出力を収益化する前に商用条件を確認してください。
+- 利用はほぼ2つのコミュニティ連携経由です。ComfyUI-AnimateDiff-Evolved（Kosinkadink保守、最後のコミットは2026年7月28日）と、AUTOMATIC1111拡張機能sd-webui-animatediff（continue-revolution保守、最後のコミットは2024年9月22日）です（GitHub、2026年12月23日に読み取った）。
+- AnimateDiffのコードはApache 2.0ですが、公式READMEは学術利用向けの公開と記し、sd-webui-animatediffのREADMEは非商用ライセンス（CC BY-NC-SA 4.0）を追加し、組み合わせるSD1.5チェックポイントも通常は独自のライセンス（多くはCreativeML OpenRAIL-M）を持ちます。したがって、すべてを確認せずに「商用利用が完全に無料」と言うのは正確ではありません。
+- モーションモジュールには複数のバージョンがあります。SD1.5向けには`mm_sd_v15_v2.ckpt`（約1.7 GB）と、新しい`v3_sd15_mm.ckpt`（約1.56 GB）があります。公式READMEによると、v3はドメインアダプターLoRAと、アニメーションを制御する2つのSparseCtrlエンコーダー（RGB画像とスクリブル）を追加し、わずかなちらつきが残る制限として挙げられています。別のSDXL用モジュール`mm_sdxl_v10_beta.ckpt`（約950 MB）は、ベータブランチ経由でSDXLチェックポイント群を対象とします。ComfyUI-AnimateDi
+- **2026年のAnimateDiffの利用は、2つのコミュニティ連携のどちらかを使うのが大半です。ベースのリポジトリは完成したアプリではなく研究用コードベースだからです。** ComfyUI-AnimateDiff-Evolvedの最後のコミットは2026年7月28日、AUTOMATIC1111拡張機能は2024年9月22日で、すでにそのWebUIを使っている読者向けです。開発者は、Hugging Face Diffusersの`AnimateDiffPipeline`と`MotionAdapter`クラス、または公式リポジトリのスクリプトでPythonから実行することもできます（GitHu
+- モーションモジュールのチェックポイント（SD1.5なら`v3_sd15_mm.ckpt`、SDXLなら`mm_sdxl_v10_beta.ckpt`）を、`ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/`フォルダ、または`ComfyUI/models/animatediff_models`にダウンロードします（ノードのREADMEによると、どちらも読み込まれます）。
+- フレーム数（16がモジュールのネイティブウィンドウ）とフレームレートを設定します。クリップの長さはフレーム数÷フレームレートなので、8 fpsで16フレームなら2秒です。静止画と同じようにプロンプトを書いて生成を実行します。所要時間は解像度、フレーム数、GPUによって変わります。
+- フォルダパスやメニュー名はComfyUIや拡張機能のバージョンによって変わります——ノードが見つからないエラーのトラブルシューティングの前に、リンク先リポジトリのREADMEで最新のインストールパスを確認してください。各リポジトリのドキュメントは2026年12月23日に読み取った。
+- AnimateDiffでクリップの長さ、ループ、動きをどう制御しますか？
+- **クリップの長さはフレーム数÷フレームレートで、8 fpsで16フレームなら2秒です。** その他の出力設定は、ComfyUI-AnimateDiff-EvolvedとComfyUI-VideoHelperSuiteのVideo Combineノードにあります。設定はそれらのGitHubドキュメントに基づきます（2026年12月23日に読み取った）。
+- **クリップの保存。** Video Combineには`frame_rate`、`loop_count`、`format`（動画形式はffmpeg経由）のオプションと、フレームを順再生してから逆再生してよりきれいなループにする`pingpong`スイッチがあります。
+- **ループ。** ComfyUI-AnimateDiff-EvolvedのLooped Context Optionsには、ループを改善するためにウィンドウを追加する`closed_loop`設定があります。
+- **プロンプトトラベル。** READMEによると、内蔵のPrompt Schedulingノード、またはComfyUI_FizzNodesのBatchPromptScheduleで、フレームごとにプロンプトを変えられます。
+- **動きの量。** `scale_multival`の初期値は1.0で、動きの量に直接影響します。`effect_multival`を0.0にすると通常のStable Diffusionの出力になります。
+- **ガイド入力。** READMEは、アニメーションを誘導するためのControlNet、SparseCtrl、IPAdapterへの対応を挙げています。
+- **既知の問題。** READMEによると、特にmm_sd_v15で出力に透かしが見えることがあり、著者の学習データに含まれるShutterstockの透かしが原因としています。
+- **プロンプトは英語で。** Stable Diffusion v1-5のモデルカードによると、このモデルは主に英語のキャプションで学習されており、他の言語では性能が落ちます。日本語のページでも、プロンプトは英語で書いてください。
+- より大きなカードに替えなくてもメモリを節約できます。ComfyUI-AnimateDiff-EvolvedのContext Optionsは、クリップを重なり合うウィンドウで処理するため、メモリ使用量は全フレーム数ではなくウィンドウ長（context_length）に左右されます。READMEによると、fp8対応はVRAM使用量を下げますが出力が変わり、最新のComfyUIとPyTorch 2.1以降が必要です。Diffusersのドキュメントは、パイプラインのメモリ削減に`vae.enable_slicing()`、`enable_model_cpu_offload()`、`vae.enab
+- **ネイティブのクリップ長が短い。** モーションモジュールの学習ウィンドウは16フレーム（8 fpsで約2秒）で、ComfyUI-AnimateDiff-Evolvedのドキュメントは16フレームを最適点としています。Context Optionsは重なり合うウィンドウで全体の長さを延ばしますが、[FluxNote](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026)の比較記事（2026年5月2日）は、延長したクリップで不整合とドリフトが起きると報告していま
+- **特に顔や細部でのちらつき。** 公式READMEはv3でわずかなちらつきが目立つと記しています。時間的一貫性は、速い動き、低解像度の詳細な顔、複数の被写体がいる賑やかな背景で最も崩れやすく、これは例外ではなく頻繁に議論される制限です。
+- 公式リポジトリは学術利用向けの公開と記し、sd-webui-animatediffのREADMEは非商用ライセンス（CC BY-NC-SA 4.0）を追加しています。無制限の商用利用権を前提にする前にライセンスの節を確認してください。
+- ComfyUI-AnimateDiff-Evolvedの最後のコミットは2026年7月28日、AUTOMATIC1111拡張機能は2024年9月22日で、どちらもGitHubで文書化されています。
+- 連携ツールにも3つ目の層があります。sd-webui-animatediffのREADMEは非商用ライセンス（CC BY-NC-SA 4.0）を記し、商用利用者には作者への連絡を求めています。GitHubはこのリポジトリに認識済みのライセンスを表示していません。ComfyUI-AnimateDiff-EvolvedにはApache 2.0のLICENSEファイルがあります。AnimateDiff-LightningのモデルカードはCreativeML OpenRAIL-Mライセンスを記載しています。ライセンスの連鎖をすべて確認してください。この一覧は法的助言ではありません。
+- 自動的にはそうなりません。コードはApache 2.0ですが、プロジェクトのREADMEは学術利用向けの公開と記し、拡張機能sd-webui-animatediffのREADMEは非商用ライセンス（CC BY-NC-SA 4.0）を記しています。さらに、アニメーション化するStable Diffusionチェックポイントは通常、独自のライセンス（SD1.5では多くがCreativeML OpenRAIL-M）を持ち、商用利用は認められるものの独自のコンテンツ制限があります。商用展開の前にすべてのライセンス文を確認してください。これは法的助言ではありません。
+- モーションモジュールのネイティブな学習ウィンドウは16フレーム、8 fpsで約2秒です。クリップの長さはフレーム数÷フレームレートです。ComfyUI-AnimateDiff-Evolvedのスライディングコンテキストウィンドウは、重なり合うウィンドウで全体の長さを延ばしますが、[FluxNote](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026)の比較記事（2026年5月2日）は、延長したクリップで不整合とドリフトが起きると報告しています。PromptQu
+- リポジトリによって異なります。公式のguoyww/AnimateDiffリポジトリの最後のpushは2024年7月31日で、リリースはありません。ComfyUI-AnimateDiff-Evolvedの最後のコミットは2026年7月28日（pyprojectのバージョンは1.6.0）、sd-webui-animatediffは2024年9月22日です。日付はGitHubから2026年12月23日に読み取ったものです。利用する前に各リポジトリを確認してください。
+- AnimateDiffでSDXLを使ったアニメーションは作れますか？
+- はい、SDXL用モーションモジュールmm_sdxl_v10_beta.ckptを使います。公式READMEはこれを1024x1024・16フレーム向けのベータ版と説明し、通常は約13 GBのVRAMが必要としています。ComfyUI-AnimateDiff-EvolvedのREADMEは、SDXL対応は数か月後もベータで、beta_scheduleにautoselectまたはlinear (AnimateDiff-SDXL)の設定が必要だと記しています。Hugging Face Diffusersのドキュメントも、SDXLは実験的だとしています。
+- 公式READMEが公式として挙げているのは、[GitHubリポジトリ](https://github.com/guoyww/AnimateDiff)と[animatediff.github.io](https://animatediff.github.io)だけで、それ以外のウェブサイトはプロジェクトと無関係だと明記しています。
+- ComfyUIやAUTOMATIC1111なしでAnimateDiffを使えますか？
+- はい。公式リポジトリにはコマンドラインスクリプトとGradioアプリがあり、Hugging Face DiffusersライブラリにはPythonコード向けのAnimateDiffPipelineとMotionAdapterがあります。
+- AnimateDiffは、すでに気に入っているStable Diffusionチェックポイントを、何も再学習せず、自分のハードウェアから離れることもなくアニメーション化する最も直接的な方法として、その地位を確立しています。トレードオフは実在し具体的です：クリップはデフォルトで短く（16フレーム、約2秒、延長は可能だが長くなるほど品質が低下する）、動きの範囲とプロンプト追従性は同じチェックポイントの静止画と比べてやや低下し、商用利用の前にはライセンスの状況について2つの別々の確認——Apache 2.0コードに加えたプロジェクト自体の学術用途という枠組み、そしてアニメーション化するチェックポイン
+- [Hugging Face Diffusers: AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline、MotionAdapter、メモリ節約オプション。
+- [ComfyUI-AnimateDiff-Evolvedのドキュメント](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options、スケールと効果の設定。
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — Video Combineノード（出力形式、ループ、pingpong）。
+- [AnimateDiff-Lightningのモデルカード](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — ライセンス。
+- [Stable Diffusion v1-5のモデルカード](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — ライセンスと学習言語。
+- [Clore.ai: AnimateDiffガイド](https://docs.clore.ai/guides/video-generation/animatediff) — ベンダー報告のVRAM値。
+- [FluxNote: AnimateDiff vs. Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — 2026年5月2日の比較記事。
+- AnimateDiff（github.com/guoyww/AnimateDiff）是一款开源运动模块，可为现有的Stable Diffusion检查点添加动画能力，无需重新训练基础模型。它不是一个独立的视频模型，而是一个即插即用的组件：将它与您已经在使用的Stable Diffusion 1.5或SDXL检查点搭配，运动模块会注入帧间的时间一致性，让该模型原本以静态图像呈现的风格、角色或艺术方向，变成一段短暂的动画片段。它完全通过ComfyUI或AUTOMATIC1111 WebUI在您自己的GPU上运行，免费使用，项目采用Apache 2.0许可证——但在规划任何商业用途前，有一点需要注意
+- AnimateDiff可在本地让SD 1.5/SDXL模型生成视频。涵盖ComfyUI设置、SDXL运动模块、显存需求、许可证以及各代码库的最近更新时间。
+- **警告：AnimateDiff官方仓库自2024年7月31日以来没有push，可能已无人维护，使用前请先核实。** **AnimateDiff是一个免费的运动模块，无需重新训练即可让现有的Stable Diffusion 1.5或SDXL检查点动起来，通过ComfyUI或AUTOMATIC1111使用。**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- 官方仓库的最后一次push是2024年7月31日；ComfyUI-AnimateDiff-Evolved的最后一次提交是2026年7月28日，sd-webui-animatediff是2024年9月22日（GitHub，2026年12月23日读取）。
+- 代码为Apache 2.0，官方README称发布仅限学术用途，sd-webui-animatediff的README还增加了非商业许可证（CC BY-NC-SA 4.0）——将输出变现前请核实商业条款。
+- 使用几乎都通过两个社区集成：ComfyUI-AnimateDiff-Evolved（由Kosinkadink维护，最后一次提交为2026年7月28日）和AUTOMATIC1111扩展sd-webui-animatediff（由continue-revolution维护，最后一次提交为2024年9月22日），数据来自GitHub，2026年12月23日读取。
+- AnimateDiff的代码为Apache 2.0，但官方README称该发布仅限学术用途，sd-webui-animatediff的README还增加了非商业许可证（CC BY-NC-SA 4.0），而与之搭配的SD1.5检查点通常带有自己的许可证（常见为CreativeML OpenRAIL-M），因此在未核对所有许可证的情况下，“完全可免费商用”并不准确。
+- 运动模块有多个版本。SD1.5有`mm_sd_v15_v2.ckpt`（约1.7 GB）和较新的`v3_sd15_mm.ckpt`（约1.56 GB）。根据官方README，v3增加了域适配器LoRA和两个SparseCtrl编码器（RGB图像和涂鸦）用于控制动画，并把轻微闪烁列为仍存在的限制。另有独立的SDXL运动模块`mm_sdxl_v10_beta.ckpt`（约950 MB），通过beta分支面向更大的SDXL检查点系列；ComfyUI-AnimateDiff-Evolved的README称AnimateDiff-SDXL在数月后仍处于beta阶段。
+- **2026年大多数AnimateDiff的使用都通过两个社区集成之一，因为基础仓库是研究代码库，而不是成熟的应用。** ComfyUI-AnimateDiff-Evolved的最后一次提交是2026年7月28日；AUTOMATIC1111扩展是2024年9月22日，适合已经使用该WebUI的读者。开发者也可以通过Hugging Face Diffusers的`AnimateDiffPipeline`和`MotionAdapter`类，或官方仓库的脚本，用Python运行AnimateDiff（GitHub与Diffusers文档，2026年12月23日读取）。
+- 把运动模块检查点（SD1.5用`v3_sd15_mm.ckpt`，SDXL用`mm_sdxl_v10_beta.ckpt`）下载到`ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/`文件夹，或`ComfyUI/models/animatediff_models`（根据该节点的README，两处都会被读取）。
+- 设置帧数（16是模块的原生窗口）和帧率；片段时长等于帧数除以帧率，所以8 fps下16帧就是2秒。像写静态图提示词一样写提示词并开始生成——耗时取决于分辨率、帧数和GPU。
+- ComfyUI与扩展版本之间的具体文件夹路径和菜单标签会有变化——在排查“节点缺失”错误前，请查看所链接仓库的README以获取当前安装路径。各仓库文档于2026年12月23日读取。
+- 如何在AnimateDiff中控制片段时长、循环和运动？
+- **片段时长等于帧数除以帧率，8 fps下16帧就是2秒。** 其他输出控制位于ComfyUI-AnimateDiff-Evolved和ComfyUI-VideoHelperSuite的Video Combine节点；这些设置来自它们的GitHub文档，2026年12月23日读取。
+- **保存片段。** Video Combine提供`frame_rate`、`loop_count`和`format`选项（视频格式通过ffmpeg处理），以及`pingpong`开关，先正放再倒放帧，使循环更干净。
+- **循环。** ComfyUI-AnimateDiff-Evolved的Looped Context Options有`closed_loop`设置，会增加窗口以改善循环。
+- **提示词旅行。** 根据README，可以使用内置的Prompt Scheduling节点，或ComfyUI_FizzNodes的BatchPromptSchedule，在各帧之间改变提示词。
+- **运动幅度。** `scale_multival`默认是1.0，直接影响运动幅度；`effect_multival`为0.0时输出等同于普通Stable Diffusion。
+- **引导输入。** README列出对ControlNet、SparseCtrl和IPAdapter的支持，用于引导动画。
+- **已知问题。** 根据README，部分输出（尤其是mm_sd_v15）会出现可见水印，它将其归因于作者训练数据中的Shutterstock水印。
+- **提示词用英文。** 根据Stable Diffusion v1-5模型卡，该模型主要用英文标注训练，在其他语言下效果更差；即使在中文页面上，也请用英文写提示词。
+- 不换更大的显卡也能省显存。在ComfyUI-AnimateDiff-Evolved中，Context Options以重叠窗口处理片段，因此显存占用取决于窗口长度（context_length），而不是总帧数；根据README，fp8支持可降低显存占用，但会改变输出，并需要较新的ComfyUI和PyTorch 2.1或更高版本。Diffusers文档为该管线列出了`vae.enable_slicing()`、`enable_model_cpu_offload()`和`vae.enable_tiling()`。Clore.ai的厂商指南称，SD1.5在512x512下生成16帧约需8-10 GB
+- **原生片段长度较短。** 运动模块的训练窗口是16帧（8 fps下约2秒），ComfyUI-AnimateDiff-Evolved的文档称16帧是最佳点。Context Options通过重叠窗口延长总长度，但[FluxNote](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026)的一篇对比文章（2026年5月2日）报告，延长后的片段会出现不一致和漂移。PromptQuorum在所读来源中没有找到明确的最大帧数，也没有做过长度测试。
+- **闪烁，尤其是人脸和细节。** 官方README指出v3中轻微闪烁较为明显；时间一致性最常在快速运动、低分辨率下的细致人脸以及有多个主体的繁忙背景中崩坏——这是被频繁讨论的限制，而不是个别情况。
+- 官方仓库称发布仅限学术用途，sd-webui-animatediff的README还增加了非商业许可证（CC BY-NC-SA 4.0）——在假定拥有不受限制的商业权利之前，请查看许可证部分。
+- ComfyUI-AnimateDiff-Evolved的最后一次提交是2026年7月28日，AUTOMATIC1111扩展是2024年9月22日；两者都在GitHub上有文档。
+- 集成工具还有第三层：sd-webui-animatediff的README写明非商业许可证（CC BY-NC-SA 4.0），并要求商业用户联系作者；GitHub没有为该仓库显示已识别的许可证。ComfyUI-AnimateDiff-Evolved带有Apache 2.0的LICENSE文件。AnimateDiff-Lightning的模型卡列出CreativeML OpenRAIL-M许可证。请核对链条中的每一份许可证；以上列表不构成法律意见。
+- 不会自动免费商用。代码采用Apache 2.0许可证，但项目自己的README称发布仅限学术用途；扩展sd-webui-animatediff的README写明非商业许可证（CC BY-NC-SA 4.0）；而且你所动画化的Stable Diffusion检查点通常带有自己的许可证（SD1.5常见为CreativeML OpenRAIL-M），允许商用，但有自己的内容限制。商业部署前请核对所有许可证文本——这不是法律意见。
+- 运动模块的原生训练窗口是16帧，8 fps下约2秒；片段时长等于帧数除以帧率。ComfyUI-AnimateDiff-Evolved的滑动上下文窗口通过重叠窗口延长总长度，但[FluxNote](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026)的一篇对比文章（2026年5月2日）报告，延长后的片段会出现不一致和漂移。PromptQuorum在所读来源中没有找到明确的最大值，也没有做过长度测试。
+- 这取决于具体仓库。官方仓库guoyww/AnimateDiff的最后一次push是2024年7月31日，没有发布版本。ComfyUI-AnimateDiff-Evolved的最后一次提交是2026年7月28日（pyproject中的版本为1.6.0），sd-webui-animatediff是2024年9月22日。日期来自GitHub，2026年12月23日读取；在采用前请逐个核实各仓库。
+- 可以，使用SDXL运动模块mm_sdxl_v10_beta.ckpt。官方README称其为面向1024x1024、16帧的beta版本，并表示通常需要约13 GB显存。ComfyUI-AnimateDiff-Evolved的README称SDXL支持在数月后仍处于beta阶段，并需要把beta_schedule设为autoselect或linear (AnimateDiff-SDXL)；Hugging Face Diffusers文档也称SDXL是实验性功能。
+- 官方README只把[GitHub仓库](https://github.com/guoyww/AnimateDiff)和[animatediff.github.io](https://animatediff.github.io)列为官方网站，并声明其他网站与该项目无关。
+- 不用ComfyUI或AUTOMATIC1111也能运行AnimateDiff吗？
+- 可以。官方仓库包含命令行脚本和Gradio应用，Hugging Face Diffusers库为Python代码提供了AnimateDiffPipeline和MotionAdapter。
+- AnimateDiff凭借在不重新训练任何东西、也无需离开自有硬件的情况下动画化您已喜欢的Stable Diffusion检查点这一点，确立了其作为最直接方法的地位。这种权衡是真实且具体的：片段默认较短（16帧，约2秒，可延长但时长越长质量损失越大），运动幅度和提示词遵循度相比同一检查点的静态图像有所下降，而在任何商业使用之前，许可证情况都需要两项独立核实——项目自身在Apache 2.0代码之上附加的学术用途表述，以及您所动画化的检查点所带有的许可证。对于已经拥有风格化SD1.5或SDXL检查点、希望在自己的GPU上以零持续成本获得简短、风格一致的运动循环的读者，通过ComfyUI-Anim
+- [Hugging Face Diffusers：AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline、MotionAdapter和显存节省选项。
+- [ComfyUI-AnimateDiff-Evolved文档](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options、缩放与效果设置。
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — Video Combine节点（输出格式、循环、pingpong）。
+- [AnimateDiff-Lightning模型卡](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — 许可证。
+- [Stable Diffusion v1-5模型卡](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — 许可证与训练语言。
+- [Clore.ai：AnimateDiff指南](https://docs.clore.ai/guides/video-generation/animatediff) — 厂商报告的显存数值。
+- [FluxNote：AnimateDiff vs. Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — 2026年5月2日的对比文章。
+- AnimateDiff ([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)) es un módulo de movimiento de código abierto que añade capacidad de animación a checkpoints de Stable Diffusion existentes sin reentrenar el modelo base. En lugar de un modelo de video independiente, es un component
+- AnimateDiff anima checkpoints SD 1.5/SDXL en vídeo, gratis. Instalación en ComfyUI, módulo SDXL beta, VRAM, licencias y última actualización de cada repo.
+- **Advertencia: el repositorio oficial de AnimateDiff no recibe pushes desde el 31 de julio de 2024; puede estar sin mantenimiento, verifícalo.** **AnimateDiff anima checkpoints de Stable Diffusion sin reentrenar, gratis.**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- El repositorio oficial de AnimateDiff recibió su último push el 31 de julio de 2024; ComfyUI-AnimateDiff-Evolved tuvo su último commit el 28 de julio de 2026 y sd-webui-animatediff el 22 de septiembre de 2024 (GitHub, leído el 23 de diciembre de 2026).
+- El código es Apache 2.0, el README oficial indica uso académico y el de sd-webui-animatediff añade una licencia no comercial (CC BY-NC-SA 4.0): verifica los términos comerciales antes de monetizar los resultados.
+- Controlar salida, bucles y movimiento
+- Se usa casi siempre mediante dos integraciones de la comunidad: ComfyUI-AnimateDiff-Evolved (mantenida por Kosinkadink; último commit el 28 de julio de 2026) y la extensión de AUTOMATIC1111 sd-webui-animatediff (mantenida por continue-revolution; último commit el 22 de septiembre de 2024), según Git
+- El código de AnimateDiff es Apache 2.0, pero el README oficial indica que el lanzamiento es para uso académico, el README de sd-webui-animatediff añade una licencia no comercial (CC BY-NC-SA 4.0) y el checkpoint SD1.5 que combinas suele tener su propia licencia (a menudo CreativeML OpenRAIL-M), por 
+- Existen varias versiones del módulo de movimiento. Para SD1.5 están `mm_sd_v15_v2.ckpt` (unos 1,7 GB) y el más reciente `v3_sd15_mm.ckpt` (unos 1,56 GB). Según el README oficial, v3 aporta un LoRA adaptador de dominio y dos codificadores SparseCtrl (imagen RGB y boceto) para guiar la animación; el R
+- **La mayor parte del uso de AnimateDiff en 2026 pasa por una de dos integraciones de la comunidad, porque el repositorio base es código de investigación y no una aplicación pulida.** ComfyUI-AnimateDiff-Evolved tuvo su último commit el 28 de julio de 2026; la extensión de AUTOMATIC1111, el 22 de sep
+- Descarga un checkpoint del módulo de movimiento (`v3_sd15_mm.ckpt` para SD1.5 o `mm_sdxl_v10_beta.ckpt` para SDXL) en la carpeta `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` o en `ComfyUI/models/animatediff_models` (ambas se leen, según el README del nodo).
+- Define el número de fotogramas (16 es la ventana nativa del módulo) y la tasa de fotogramas; la duración del clip es fotogramas divididos entre la tasa, así que 16 fotogramas a 8 fps son 2 segundos. Escribe tu prompt como para una imagen fija y lanza la generación: el tiempo depende de la resolución
+- Las rutas de carpetas y las etiquetas de menú exactas cambian entre versiones de ComfyUI y de la extensión: consulta el README del repositorio enlazado para la ruta de instalación actual antes de resolver un error de nodo faltante. Documentación de los repositorios leída el 23 de diciembre de 2026.
+- ¿Cómo controlas la duración, los bucles y el movimiento en AnimateDiff?
+- **La duración de un clip es el número de fotogramas dividido entre la tasa de fotogramas: 16 fotogramas a 8 fps son 2 segundos.** Los demás controles de salida están en ComfyUI-AnimateDiff-Evolved y en el nodo Video Combine de ComfyUI-VideoHelperSuite; los ajustes proceden de su documentación en Git
+- **Guardar el clip.** Video Combine ofrece las opciones `frame_rate`, `loop_count` y `format` (los formatos de vídeo pasan por ffmpeg) y un interruptor `pingpong` que reproduce los fotogramas hacia delante y luego hacia atrás para lograr un bucle más limpio.
+- **Bucles.** Las Looped Context Options de ComfyUI-AnimateDiff-Evolved tienen un ajuste `closed_loop` que añade ventanas para mejorar el bucle.
+- **Prompt travel.** Según el README, el prompt puede cambiar a lo largo de los fotogramas con los nodos Prompt Scheduling integrados o BatchPromptSchedule de ComfyUI_FizzNodes.
+- **Cantidad de movimiento.** `scale_multival` vale 1,0 por defecto e influye directamente en la cantidad de movimiento; `effect_multival` en 0,0 da la salida normal de Stable Diffusion.
+- **Entradas de guía.** El README menciona compatibilidad con ControlNet, SparseCtrl e IPAdapter para guiar la animación.
+- **Problema conocido.** Según el README, algunas salidas muestran marcas de agua visibles, sobre todo con mm_sd_v15; las atribuye a marcas de agua de Shutterstock en los datos de entrenamiento de los autores.
+- **Prompts en inglés.** Según la ficha del modelo Stable Diffusion v1-5, se entrenó sobre todo con descripciones en inglés y funciona peor en otros idiomas; escribe tus prompts en inglés, incluso en las páginas en español.
+- También se puede ahorrar memoria sin cambiar de tarjeta. En ComfyUI-AnimateDiff-Evolved, las Context Options procesan el clip en ventanas solapadas, de modo que la memoria sigue la longitud de ventana (context_length) y no el total de fotogramas; según el README, la compatibilidad con fp8 reduce la 
+- **Duración nativa corta.** La ventana entrenada del módulo de movimiento es de 16 fotogramas (unos 2 segundos a 8 fps); la documentación de ComfyUI-AnimateDiff-Evolved llama a 16 fotogramas el punto óptimo. Las Context Options alargan la duración total con ventanas solapadas, pero una comparativa de
+- **Parpadeo, sobre todo en rostros y detalles finos.** El README oficial señala un ligero parpadeo perceptible en v3; la coherencia temporal falla con más frecuencia con movimientos rápidos, rostros detallados a baja resolución y fondos recargados con varios sujetos: una limitación muy comentada, no 
+- El repositorio oficial indica uso académico y el README de sd-webui-animatediff añade una licencia no comercial (CC BY-NC-SA 4.0): revisa la sección de licencia antes de suponer derechos comerciales ilimitados.
+- Herramientas de la comunidad
+- ComfyUI-AnimateDiff-Evolved tuvo su último commit el 28 de julio de 2026 y la extensión de AUTOMATIC1111 el 22 de septiembre de 2024; ambas están documentadas en GitHub.
+- Una tercera capa afecta a las integraciones: el README de sd-webui-animatediff indica una licencia no comercial (CC BY-NC-SA 4.0) y pide a los usuarios comerciales que contacten con el autor; GitHub no muestra ninguna licencia reconocida para ese repositorio. ComfyUI-AnimateDiff-Evolved incluye un a
+- No automáticamente. El código tiene licencia Apache 2.0, pero el README del proyecto indica uso académico; el README de la extensión sd-webui-animatediff indica una licencia no comercial (CC BY-NC-SA 4.0); y el checkpoint de Stable Diffusion que animas suele tener su propia licencia (a menudo Creati
+- La ventana nativa entrenada del módulo de movimiento es de 16 fotogramas, unos 2 segundos a 8 fps; la duración del clip es fotogramas divididos entre la tasa. Las ventanas de contexto deslizantes de ComfyUI-AnimateDiff-Evolved alargan la duración total con ventanas solapadas, pero una comparativa de
+- ¿AnimateDiff sigue manteniéndose?
+- Depende del repositorio. El repositorio oficial guoyww/AnimateDiff recibió su último push el 31 de julio de 2024 y no tiene releases. ComfyUI-AnimateDiff-Evolved tuvo su último commit el 28 de julio de 2026 (versión 1.6.0 en su archivo pyproject) y sd-webui-animatediff el 22 de septiembre de 2024. L
+- ¿Puede AnimateDiff crear animaciones con SDXL?
+- Sí, con el módulo de movimiento SDXL mm_sdxl_v10_beta.ckpt, que el README oficial describe como una versión beta para 1024x1024 con 16 fotogramas y para la que indica normalmente unos 13 GB de VRAM. El README de ComfyUI-AnimateDiff-Evolved dice que el soporte SDXL sigue en beta tras varios meses y e
+- ¿Cuál es el sitio web oficial de AnimateDiff?
+- El README oficial solo nombra como oficiales el [repositorio de GitHub](https://github.com/guoyww/AnimateDiff) y [animatediff.github.io](https://animatediff.github.io), y aclara que otros sitios web no están asociados al proyecto.
+- ¿Puedo usar AnimateDiff sin ComfyUI ni AUTOMATIC1111?
+- Sí. El repositorio oficial incluye scripts de línea de comandos y una aplicación Gradio, y la biblioteca Hugging Face Diffusers ofrece una AnimateDiffPipeline con un MotionAdapter para código Python.
+- AnimateDiff se gana su lugar como la forma más directa de animar un checkpoint de Stable Diffusion que ya te gusta, sin reentrenar nada ni salir de tu propio hardware. La contrapartida es real y concreta: los clips son cortos por defecto (16 fotogramas, unos 2 segundos, ampliables pero con pérdida d
+- [Hugging Face Diffusers: AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline, MotionAdapter y opciones de ahorro de memoria.
+- [Documentación de ComfyUI-AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options, ajustes de escala y efecto.
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — nodo Video Combine (formato de salida, bucle, pingpong).
+- [AnimateDiff-Lightning, ficha del modelo](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — licencia.
+- [Stable Diffusion v1-5, ficha del modelo](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — licencia e idioma de entrenamiento.
+- [Clore.ai: guía de AnimateDiff](https://docs.clore.ai/guides/video-generation/animatediff) — cifra de VRAM del proveedor.
+- [FluxNote: AnimateDiff vs. Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — comparativa del 2 de mayo de 2026.
+- O AnimateDiff ([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)) é um módulo de movimento de código aberto que adiciona capacidade de animação a checkpoints existentes do Stable Diffusion, sem retreinar o modelo base. Em vez de um modelo de vídeo independente, é um componente p
+- AnimateDiff anima checkpoints SD 1.5/SDXL em vídeo, grátis. Instalação no ComfyUI, módulo SDXL beta, VRAM, licenças e última atualização de cada repo.
+- **Aviso: o repositório oficial do AnimateDiff não recebe push desde 31 de julho de 2024 e pode estar sem manutenção: confira.** **AnimateDiff anima checkpoints de Stable Diffusion sem retreinar, de graça.**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- O repositório oficial do AnimateDiff recebeu o último push em 31 de julho de 2024; o ComfyUI-AnimateDiff-Evolved teve o último commit em 28 de julho de 2026 e o sd-webui-animatediff em 22 de setembro de 2024 (GitHub, lido em 23 de dezembro de 2026).
+- O código é Apache 2.0, o README oficial indica uso acadêmico e o do sd-webui-animatediff acrescenta uma licença não comercial (CC BY-NC-SA 4.0) — verifique os termos comerciais antes de monetizar os resultados.
+- Controlar saída, loops e movimento
+- É usado quase sempre por duas integrações da comunidade: ComfyUI-AnimateDiff-Evolved (mantido por Kosinkadink; último commit em 28 de julho de 2026) e a extensão do AUTOMATIC1111 sd-webui-animatediff (mantida por continue-revolution; último commit em 22 de setembro de 2024), segundo o GitHub, lido e
+- O código do AnimateDiff é Apache 2.0, mas o README oficial indica que a publicação é para uso acadêmico, o README do sd-webui-animatediff acrescenta uma licença não comercial (CC BY-NC-SA 4.0) e o checkpoint SD1.5 que você combina costuma ter sua própria licença (frequentemente CreativeML OpenRAIL-M
+- Existem várias versões do módulo de movimento. Para SD1.5 há o `mm_sd_v15_v2.ckpt` (cerca de 1,7 GB) e o mais recente `v3_sd15_mm.ckpt` (cerca de 1,56 GB). Segundo o README oficial, o v3 traz um LoRA adaptador de domínio e dois codificadores SparseCtrl (imagem RGB e rabisco) para guiar a animação; o
+- **A maior parte do uso do AnimateDiff em 2026 passa por uma de duas integrações da comunidade, pois o repositório base é código de pesquisa e não um aplicativo polido.** O ComfyUI-AnimateDiff-Evolved teve o último commit em 28 de julho de 2026; a extensão do AUTOMATIC1111, em 22 de setembro de 2024,
+- Baixe um checkpoint do módulo de movimento (`v3_sd15_mm.ckpt` para SD1.5 ou `mm_sdxl_v10_beta.ckpt` para SDXL) na pasta `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` ou em `ComfyUI/models/animatediff_models` (ambas são lidas, segundo o README do nó).
+- Defina o número de quadros (16 é a janela nativa do módulo) e a taxa de quadros; a duração do clipe é o número de quadros dividido pela taxa, então 16 quadros a 8 fps são 2 segundos. Escreva o prompt como para uma imagem estática e inicie a geração — o tempo depende da resolução, do número de quadro
+- Caminhos de pastas e rótulos de menu exatos mudam entre versões do ComfyUI e da extensão — confira o README do repositório vinculado para o caminho de instalação atual antes de resolver um erro de nó ausente. Documentação dos repositórios lida em 23 de dezembro de 2026.
+- Como controlar duração, loops e movimento no AnimateDiff?
+- **A duração de um clipe é o número de quadros dividido pela taxa de quadros: 16 quadros a 8 fps são 2 segundos.** Os demais controles de saída ficam no ComfyUI-AnimateDiff-Evolved e no nó Video Combine do ComfyUI-VideoHelperSuite; os ajustes vêm da documentação deles no GitHub, lida em 23 de dezembr
+- **Salvar o clipe.** O Video Combine oferece as opções `frame_rate`, `loop_count` e `format` (os formatos de vídeo passam pelo ffmpeg) e uma chave `pingpong` que reproduz os quadros para frente e depois para trás, criando um loop mais limpo.
+- **Loops.** As Looped Context Options do ComfyUI-AnimateDiff-Evolved têm um ajuste `closed_loop` que adiciona janelas para melhorar o loop.
+- **Prompt travel.** Segundo o README, o prompt pode mudar ao longo dos quadros com os nós Prompt Scheduling integrados ou o BatchPromptSchedule do ComfyUI_FizzNodes.
+- **Quantidade de movimento.** `scale_multival` vale 1,0 por padrão e influencia diretamente a quantidade de movimento; `effect_multival` em 0,0 resulta na saída normal do Stable Diffusion.
+- **Entradas de orientação.** O README menciona suporte a ControlNet, SparseCtrl e IPAdapter para guiar a animação.
+- **Problema conhecido.** Segundo o README, algumas saídas mostram marcas-d\'água visíveis, principalmente com o mm_sd_v15; ele as atribui a marcas-d\'água da Shutterstock nos dados de treinamento dos autores.
+- **Prompts em inglês.** Segundo o cartão do modelo Stable Diffusion v1-5, ele foi treinado principalmente com legendas em inglês e funciona pior em outros idiomas; escreva seus prompts em inglês, mesmo nas páginas em português.
+- Também é possível economizar memória sem trocar de placa. No ComfyUI-AnimateDiff-Evolved, as Context Options processam o clipe em janelas sobrepostas, de modo que a memória acompanha o tamanho da janela (context_length) e não o total de quadros; segundo o README, o suporte a fp8 reduz a VRAM, mas al
+- **Duração nativa curta.** A janela treinada do módulo de movimento é de 16 quadros (cerca de 2 segundos a 8 fps); a documentação do ComfyUI-AnimateDiff-Evolved chama 16 quadros de ponto ideal. As Context Options estendem a duração total com janelas sobrepostas, mas uma comparação do [FluxNote](https
+- **Cintilação, principalmente em rostos e detalhes finos.** O README oficial aponta uma leve cintilação perceptível no v3; a consistência temporal falha com mais frequência em movimentos rápidos, rostos detalhados em baixa resolução e fundos cheios com vários sujeitos — uma limitação muito discutida,
+- O repositório oficial indica uso acadêmico e o README do sd-webui-animatediff acrescenta uma licença não comercial (CC BY-NC-SA 4.0) — consulte a seção de licença antes de presumir direitos comerciais irrestritos.
+- Ferramentas da comunidade
+- O ComfyUI-AnimateDiff-Evolved teve o último commit em 28 de julho de 2026 e a extensão do AUTOMATIC1111 em 22 de setembro de 2024; ambos estão documentados no GitHub.
+- Uma terceira camada vale para as integrações: o README do sd-webui-animatediff indica uma licença não comercial (CC BY-NC-SA 4.0) e pede que usuários comerciais contatem o autor; o GitHub não mostra licença reconhecida para esse repositório. O ComfyUI-AnimateDiff-Evolved inclui um arquivo LICENSE Ap
+- Não automaticamente. O código tem licença Apache 2.0, mas o README do projeto indica uso acadêmico; o README da extensão sd-webui-animatediff indica uma licença não comercial (CC BY-NC-SA 4.0); e o checkpoint de Stable Diffusion que você anima costuma ter sua própria licença (frequentemente Creative
+- A janela nativa treinada do módulo de movimento é de 16 quadros — cerca de 2 segundos a 8 fps; a duração do clipe é o número de quadros dividido pela taxa. As janelas de contexto deslizantes do ComfyUI-AnimateDiff-Evolved estendem a duração total com janelas sobrepostas, mas uma comparação do [FluxN
+- O AnimateDiff ainda recebe manutenção?
+- Depende do repositório. O repositório oficial guoyww/AnimateDiff recebeu o último push em 31 de julho de 2024 e não tem releases. O ComfyUI-AnimateDiff-Evolved teve o último commit em 28 de julho de 2026 (versão 1.6.0 no arquivo pyproject) e o sd-webui-animatediff em 22 de setembro de 2024. As datas
+- O AnimateDiff cria animações com SDXL?
+- Sim, com o módulo de movimento SDXL mm_sdxl_v10_beta.ckpt, que o README oficial descreve como uma versão beta para 1024x1024 com 16 quadros e para a qual indica normalmente cerca de 13 GB de VRAM. O README do ComfyUI-AnimateDiff-Evolved diz que o suporte a SDXL continua em beta após vários meses e e
+- Qual é o site oficial do AnimateDiff?
+- O README oficial nomeia como oficiais apenas o [repositório no GitHub](https://github.com/guoyww/AnimateDiff) e o [animatediff.github.io](https://animatediff.github.io), e informa que outros sites não são associados ao projeto.
+- Posso usar o AnimateDiff sem ComfyUI nem AUTOMATIC1111?
+- Sim. O repositório oficial inclui scripts de linha de comando e um aplicativo Gradio, e a biblioteca Hugging Face Diffusers oferece uma AnimateDiffPipeline com um MotionAdapter para código Python.
+- O AnimateDiff conquista seu lugar como a forma mais direta de animar um checkpoint do Stable Diffusion que você já gosta, sem retreinar nada nem sair do seu próprio hardware. A contrapartida é real e concreta: os clipes são curtos por padrão (16 quadros, cerca de 2 segundos, extensíveis mas com perd
+- [Hugging Face Diffusers: AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline, MotionAdapter e opções de economia de memória.
+- [Documentação do ComfyUI-AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options, ajustes de escala e efeito.
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — nó Video Combine (formato de saída, loop, pingpong).
+- [AnimateDiff-Lightning, cartão do modelo](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — licença.
+- [Stable Diffusion v1-5, cartão do modelo](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — licença e idioma de treinamento.
+- [Clore.ai: guia do AnimateDiff](https://docs.clore.ai/guides/video-generation/animatediff) — valor de VRAM informado pelo fornecedor.
+- [FluxNote: AnimateDiff vs. Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — comparação de 2 de maio de 2026.
+- AnimateDiff 2026: فيديو محلي مجاني بالذكاء الاصطناعي
+- AnimateDiff ([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)) هو وحدة حركة مفتوحة المصدر تضيف قدرة على التحريك إلى نقاط فحص Stable Diffusion الموجودة بالفعل، دون إعادة تدريب النموذج الأساسي. بدلاً من كونه نموذج فيديو مستقلاً، فهو مكوّن إضافي يُركَّب: تجمعه مع نقطة فحص Stable D
+- يحوّل AnimateDiff نماذج SD 1.5 وSDXL إلى فيديو مجاناً ومحلياً. إعداد ComfyUI، وحدة SDXL، متطلبات VRAM، التراخيص، وتاريخ آخر تحديث لكل مستودع.
+- **تحذير: لم يتلقَّ مستودع AnimateDiff الرسمي أي push منذ 31 يوليو 2024، وقد يكون غير مُصان — تحقّق قبل الاعتماد عليه.** **AnimateDiff وحدة حركة مجانية تُحرّك نقطة فحص موجودة من Stable Diffusion 1.5 أو SDXL دون إعادة تدريب، وتعمل عبر ComfyUI أو AUTOMATIC1111.**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- كان آخر push في مستودع AnimateDiff الرسمي في 31 يوليو 2024؛ وآخر commit في ComfyUI-AnimateDiff-Evolved في 28 يوليو 2026، وفي sd-webui-animatediff في 22 سبتمبر 2024 (GitHub، قُرئ في 23 ديسمبر 2026).
+- الشيفرة بترخيص Apache 2.0، ويذكر README الرسمي أن الإصدار للاستخدام الأكاديمي، ويضيف README الخاص بـ sd-webui-animatediff ترخيصاً غير تجاري (CC BY-NC-SA 4.0) — تحقّق من الشروط التجارية قبل تحقيق ربح من المخرجات.
+- التحكم في الطول والتكرار والحركة
+- يُستخدم تقريباً عبر تكاملين من المجتمع: ComfyUI-AnimateDiff-Evolved (يصونه Kosinkadink؛ آخر commit في 28 يوليو 2026) وإضافة AUTOMATIC1111 المسماة sd-webui-animatediff (يصونها continue-revolution؛ آخر commit في 22 سبتمبر 2024)، وفق GitHub، قُرئ في 23 ديسمبر 2026.
+- شيفرة AnimateDiff بترخيص Apache 2.0، لكن README الرسمي يذكر أن الإصدار للاستخدام الأكاديمي، ويضيف README الخاص بـ sd-webui-animatediff ترخيصاً غير تجاري (CC BY-NC-SA 4.0)، وعادةً ما تحمل نقطة فحص SD1.5 المقترنة به ترخيصها الخاص (غالباً CreativeML OpenRAIL-M)، لذا فإن عبارة "مجاني تماماً للاستخدام ال
+- توجد عدة إصدارات من وحدة الحركة. لـ SD1.5 هناك `mm_sd_v15_v2.ckpt` (نحو 1.7 جيجابايت) والأحدث `v3_sd15_mm.ckpt` (نحو 1.56 جيجابايت). ووفق README الرسمي يضيف v3 محوّل نطاق بصيغة LoRA ومشفّري SparseCtrl (صورة RGB ورسم تخطيطي) للتحكم في الحركة، ويذكر README الوميض الطفيف كقيد متبقٍّ. وتستهدف وحدة SDXL 
+- **يمرّ معظم استخدام AnimateDiff في 2026 عبر أحد تكاملين من المجتمع، لأن المستودع الأساسي قاعدة شيفرة بحثية وليس تطبيقاً مصقولاً.** كان آخر commit في ComfyUI-AnimateDiff-Evolved في 28 يوليو 2026؛ وفي إضافة AUTOMATIC1111 في 22 سبتمبر 2024، وهي مناسبة لمن يعتمدون هذه الواجهة أصلاً. ويمكن للمطورين أيضاً
+- نزّل نقطة فحص وحدة الحركة (`v3_sd15_mm.ckpt` لـ SD1.5 أو `mm_sdxl_v10_beta.ckpt` لـ SDXL) إلى المجلد `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` أو إلى `ComfyUI/models/animatediff_models` (يُقرأ كلاهما وفق README الخاص بالعقدة).
+- اضبط عدد الإطارات (16 هي النافذة الأصلية للوحدة) ومعدل الإطارات؛ مدة المقطع تساوي عدد الإطارات مقسوماً على المعدل، فـ 16 إطاراً بمعدل 8 إطارات في الثانية تساوي ثانيتين. اكتب الوصف كما تكتبه لصورة ثابتة وابدأ التوليد — يعتمد الوقت على الدقة وعدد الإطارات ووحدة GPU.
+- تتغير مسارات المجلدات وتسميات القوائم بين إصدارات ComfyUI والإضافات — راجع README في المستودع المرتبط لمعرفة مسار التثبيت الحالي قبل استكشاف خطأ عقدة مفقودة وإصلاحه. قُرئت وثائق المستودعات في 23 ديسمبر 2026.
+- كيف تتحكم في طول المقطع والتكرار والحركة في AnimateDiff؟
+- **مدة المقطع تساوي عدد الإطارات مقسوماً على معدل الإطارات، فـ 16 إطاراً بمعدل 8 إطارات في الثانية تساوي ثانيتين.** وتوجد بقية عناصر التحكم في الإخراج في ComfyUI-AnimateDiff-Evolved وفي عقدة Video Combine ضمن ComfyUI-VideoHelperSuite؛ والإعدادات من وثائقهما على GitHub، قُرئت في 23 ديسمبر 2026.
+- **حفظ المقطع.** توفر Video Combine الخيارات `frame_rate` و`loop_count` و`format` (تمرّ صيغ الفيديو عبر ffmpeg) ومفتاح `pingpong` الذي يشغّل الإطارات للأمام ثم للخلف للحصول على تكرار أنظف.
+- **التكرار.** تضم Looped Context Options في ComfyUI-AnimateDiff-Evolved إعداد `closed_loop` الذي يضيف نوافذ لتحسين التكرار.
+- **Prompt travel.** وفق README يمكن تغيير الوصف عبر الإطارات باستخدام عقد Prompt Scheduling المدمجة أو BatchPromptSchedule من ComfyUI_FizzNodes.
+- **مقدار الحركة.** القيمة الافتراضية لـ `scale_multival` هي 1.0 وهي تؤثر مباشرة في مقدار الحركة؛ وعند ضبط `effect_multival` على 0.0 يكون الناتج كمخرجات Stable Diffusion العادية.
+- **مدخلات التوجيه.** يذكر README دعم ControlNet وSparseCtrl وIPAdapter لتوجيه الحركة.
+- **مشكلة معروفة.** وفق README تظهر في بعض المخرجات علامات مائية، خصوصاً مع mm_sd_v15، ويعزوها إلى علامات Shutterstock المائية في بيانات تدريب المؤلفين.
+- **اكتب الأوصاف بالإنجليزية.** وفق بطاقة نموذج Stable Diffusion v1-5 دُرّب النموذج أساساً على تعليقات إنجليزية ولا يعمل بالجودة نفسها في اللغات الأخرى؛ لذا اكتب الأوصاف بالإنجليزية حتى في الصفحات العربية.
+- يمكن توفير الذاكرة دون تغيير البطاقة. في ComfyUI-AnimateDiff-Evolved تعالج Context Options المقطع في نوافذ متداخلة، فيرتبط استهلاك الذاكرة بطول النافذة (context_length) وليس بإجمالي الإطارات؛ ووفق README فإن دعم fp8 يخفض استهلاك VRAM لكنه يغيّر المخرجات ويتطلب ComfyUI حديثاً وPyTorch 2.1 أو أحدث. وت
+- **قصر طول المقطع الأصلي.** نافذة التدريب في وحدة الحركة 16 إطاراً (نحو ثانيتين بمعدل 8 إطارات في الثانية)، وتصف وثائق ComfyUI-AnimateDiff-Evolved الـ 16 إطاراً بأنها النقطة المثلى. وتمدّد Context Options الطول الإجمالي عبر نوافذ متداخلة، لكن مقارنة من [FluxNote](https://fluxnote.io/blog/animate-diff
+- **الوميض، خصوصاً في الوجوه والتفاصيل الدقيقة.** يذكر README الرسمي أن وميضاً طفيفاً ملحوظ في v3؛ وينهار الاتساق الزمني غالباً عند الحركة السريعة والوجوه المفصّلة بدقة منخفضة والخلفيات المزدحمة بعدة عناصر — قيد يُناقش كثيراً وليس حالة نادرة.
+- يذكر المستودع الرسمي أن الإصدار للاستخدام الأكاديمي، ويضيف README الخاص بـ sd-webui-animatediff ترخيصاً غير تجاري (CC BY-NC-SA 4.0) — راجع قسم الترخيص قبل افتراض حقوق تجارية غير مقيّدة.
+- كان آخر commit في ComfyUI-AnimateDiff-Evolved في 28 يوليو 2026 وفي إضافة AUTOMATIC1111 في 22 سبتمبر 2024؛ وكلاهما موثّق على GitHub.
+- تنطبق طبقة ثالثة على التكاملات: يذكر README الخاص بـ sd-webui-animatediff ترخيصاً غير تجاري (CC BY-NC-SA 4.0) ويطلب من المستخدمين التجاريين التواصل مع المؤلف، ولا يعرض GitHub ترخيصاً معروفاً لهذا المستودع. ويتضمن ComfyUI-AnimateDiff-Evolved ملف LICENSE بترخيص Apache 2.0. وتذكر بطاقة نموذج AnimateDif
+- ليس تلقائياً. الشيفرة بترخيص Apache 2.0، لكن README الخاص بالمشروع يذكر أن الإصدار للاستخدام الأكاديمي؛ ويذكر README إضافة sd-webui-animatediff ترخيصاً غير تجاري (CC BY-NC-SA 4.0)؛ وعادةً ما تحمل نقطة فحص Stable Diffusion التي تحرّكها ترخيصها الخاص (غالباً CreativeML OpenRAIL-M لـ SD1.5) الذي يسمح ب
+- نافذة التدريب الأصلية لوحدة الحركة 16 إطاراً — نحو ثانيتين بمعدل 8 إطارات في الثانية؛ ومدة المقطع تساوي عدد الإطارات مقسوماً على المعدل. وتمدّد نوافذ السياق المنزلقة في ComfyUI-AnimateDiff-Evolved الطول الإجمالي عبر نوافذ متداخلة، لكن مقارنة من [FluxNote](https://fluxnote.io/blog/animate-diff-vs-sta
+- هل ما زال AnimateDiff يُصان؟
+- يعتمد ذلك على المستودع. كان آخر push في المستودع الرسمي guoyww/AnimateDiff في 31 يوليو 2024 وليست له إصدارات رسمية. وكان آخر commit في ComfyUI-AnimateDiff-Evolved في 28 يوليو 2026 (الإصدار 1.6.0 في ملف pyproject) وفي sd-webui-animatediff في 22 سبتمبر 2024. التواريخ من GitHub، قُرئت في 23 ديسمبر 2026
+- هل يستطيع AnimateDiff إنشاء رسوم متحركة باستخدام SDXL؟
+- نعم، عبر وحدة حركة SDXL المسماة mm_sdxl_v10_beta.ckpt، التي يصفها README الرسمي بأنها إصدار تجريبي لدقة 1024x1024 و16 إطاراً، ويذكر أنها تحتاج عادةً نحو 13 جيجابايت من VRAM. ويذكر README الخاص بـ ComfyUI-AnimateDiff-Evolved أن دعم SDXL ما زال تجريبياً بعد عدة أشهر ويتطلب ضبط beta_schedule على autose
+- ما هو الموقع الرسمي لـ AnimateDiff؟
+- يذكر README الرسمي فقط [مستودع GitHub](https://github.com/guoyww/AnimateDiff) و[animatediff.github.io](https://animatediff.github.io) موقعين رسميين، ويوضح أن المواقع الأخرى غير مرتبطة بالمشروع.
+- هل يمكنني تشغيل AnimateDiff دون ComfyUI أو AUTOMATIC1111؟
+- نعم. يتضمن المستودع الرسمي سكربتات سطر أوامر وتطبيق Gradio، وتوفر مكتبة Hugging Face Diffusers الفئة AnimateDiffPipeline مع MotionAdapter لشيفرة Python.
+- يكتسب AnimateDiff مكانته باعتباره الطريقة الأكثر مباشرة لتحريك نقطة فحص Stable Diffusion تعجبك بالفعل، دون إعادة تدريب أي شيء أو مغادرة أجهزتك الخاصة. المقايضة حقيقية ومحددة: المقاطع قصيرة افتراضياً (16 إطاراً، نحو ثانيتين، قابلة للإطالة لكن بفقدان جودة عند مدد أطول)، ويتدهور نطاق الحركة ومطابقة الم
+- [Hugging Face Diffusers: AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline وMotionAdapter وخيارات توفير الذاكرة.
+- [وثائق ComfyUI-AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options وإعدادات المقياس والتأثير.
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — عقدة Video Combine (صيغة الإخراج والتكرار وpingpong).
+- [بطاقة نموذج AnimateDiff-Lightning](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — الترخيص.
+- [بطاقة نموذج Stable Diffusion v1-5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — الترخيص ولغة التدريب.
+- [Clore.ai: دليل AnimateDiff](https://docs.clore.ai/guides/video-generation/animatediff) — رقم VRAM من المزوّد.
+- [FluxNote: AnimateDiff مقابل Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — مقارنة بتاريخ 2 مايو 2026.
+- AnimateDiff([github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff))는 기존 Stable Diffusion 체크포인트에 애니메이션 기능을 추가하는 오픈소스 모션 모듈로, 기본 모델을 재학습할 필요가 없습니다. 독립된 영상 모델이 아니라 플러그인 형태의 구성 요소로 작동합니다. 이미 사용 중인 Stable Diffusion 1.5 또는 SDXL 체크포인트와 결합하면, 모션 모듈이 프레임 간 시간적 일관성을 더해 해당 모델이 정지 이미지로 이미 만들어내는 
+- AnimateDiff로 SD 1.5/SDXL 모델을 로컬에서 영상으로 만드는 사용법. ComfyUI 설정, SDXL 모듈, VRAM, 라이선스, 저장소별 최종 업데이트를 정리했습니다.
+- **경고: AnimateDiff 공식 저장소는 2024년 7월 31일 이후 push가 없어 유지보수되지 않을 수 있으니, 사용 전에 확인하십시오.** **AnimateDiff는 기존 Stable Diffusion 1.5 또는 SDXL 체크포인트를 재학습 없이 애니메이션으로 만드는 무료 모션 모듈이며, ComfyUI 또는 AUTOMATIC1111로 사용합니다.**
+- The official AnimateDiff repository last had a push on 31 July 2024; ComfyUI-AnimateDiff-Evolved last had a commit on 28 July 2026 and sd-webui-animatediff on 22 September 2024 (GitHub, read on 23 December 2026).
+- Code is Apache 2.0, the official README says academic use, and the sd-webui-animatediff README adds a non-commercial license (CC BY-NC-SA 4.0) — verify commercial terms before monetizing output.
+- 공식 AnimateDiff 저장소의 마지막 push는 2024년 7월 31일이며, ComfyUI-AnimateDiff-Evolved의 마지막 커밋은 2026년 7월 28일, sd-webui-animatediff는 2024년 9월 22일입니다(GitHub, 2026년 12월 23일에 읽음).
+- 코드는 Apache 2.0이지만 공식 README는 학술 용도라고 밝히고, sd-webui-animatediff의 README는 비상업 라이선스(CC BY-NC-SA 4.0)를 추가합니다. 결과물로 수익을 내기 전에 상업적 조건을 확인하십시오.
+- AnimateDiff 클립 길이·루프·움직임 제어
+- 사용은 거의 두 가지 커뮤니티 연동을 통해 이루어집니다. ComfyUI-AnimateDiff-Evolved(Kosinkadink 관리, 마지막 커밋 2026년 7월 28일)와 AUTOMATIC1111 확장 sd-webui-animatediff(continue-revolution 관리, 마지막 커밋 2024년 9월 22일)이며, 출처는 GitHub이고 2026년 12월 23일에 읽었습니다.
+- AnimateDiff 코드는 Apache 2.0이지만, 공식 README는 학술 용도의 릴리스라고 밝히고, sd-webui-animatediff의 README는 비상업 라이선스(CC BY-NC-SA 4.0)를 추가하며, 함께 쓰는 SD1.5 체크포인트도 보통 자체 라이선스(흔히 CreativeML OpenRAIL-M)를 가집니다. 따라서 모두 확인하지 않고 "상업적 이용이 완전히 무료"라고 말하는 것은 정확하지 않습니다.
+- 모션 모듈에는 여러 버전이 있습니다. SD1.5용으로는 `mm_sd_v15_v2.ckpt`(약 1.7GB)와 더 새로운 `v3_sd15_mm.ckpt`(약 1.56GB)가 있습니다. 공식 README에 따르면 v3는 도메인 어댑터 LoRA와 애니메이션 제어용 SparseCtrl 인코더 2개(RGB 이미지, 스크리블)를 추가하며, 약한 깜빡임을 남아 있는 한계로 적고 있습니다. 별도의 SDXL 모듈 `mm_sdxl_v10_beta.ckpt`(약 950MB)는 베타 브랜치를 통해 SDXL 체크포인트 계열을 대상으로 하며, ComfyUI
+- AnimateDiff 사용법: 어떻게 설치하고 설정하나요?
+- **2026년 AnimateDiff 사용은 대부분 두 가지 커뮤니티 연동 중 하나를 거칩니다. 기본 저장소가 완성된 앱이 아니라 연구용 코드베이스이기 때문입니다.** ComfyUI-AnimateDiff-Evolved의 마지막 커밋은 2026년 7월 28일이며, AUTOMATIC1111 확장은 2024년 9월 22일로 이미 그 WebUI를 쓰는 독자에게 맞습니다. 개발자는 Hugging Face Diffusers의 `AnimateDiffPipeline`과 `MotionAdapter` 클래스, 또는 공식 저장소의 스크립트로 Python
+- 모션 모듈 체크포인트(SD1.5는 `v3_sd15_mm.ckpt`, SDXL은 `mm_sdxl_v10_beta.ckpt`)를 `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` 폴더 또는 `ComfyUI/models/animatediff_models`에 내려받습니다(노드의 README에 따르면 둘 다 읽힙니다).
+- 프레임 수(16이 모듈의 기본 윈도우)와 프레임 레이트를 설정합니다. 클립 길이는 프레임 수를 프레임 레이트로 나눈 값이므로 8fps에서 16프레임은 2초입니다. 정지 이미지처럼 프롬프트를 작성하고 생성을 실행합니다. 소요 시간은 해상도, 프레임 수, GPU에 따라 달라집니다.
+- 정확한 폴더 경로와 메뉴 명칭은 ComfyUI 및 확장 버전에 따라 달라집니다 — 노드 누락 오류를 해결하기 전에 링크된 저장소의 README에서 현재 설치 경로를 확인하십시오. 각 저장소의 문서는 2026년 12월 23일에 읽었습니다.
+- AnimateDiff에서 클립 길이, 루프, 움직임은 어떻게 제어하나요?
+- **클립 길이는 프레임 수를 프레임 레이트로 나눈 값이며, 8fps에서 16프레임은 2초입니다.** 나머지 출력 설정은 ComfyUI-AnimateDiff-Evolved와 ComfyUI-VideoHelperSuite의 Video Combine 노드에 있으며, 설정 내용은 이들의 GitHub 문서에 근거하고 2026년 12월 23일에 읽었습니다.
+- **클립 저장.** Video Combine에는 `frame_rate`, `loop_count`, `format`(영상 형식은 ffmpeg를 거칩니다) 옵션과, 프레임을 정방향 뒤에 역방향으로 재생해 더 깔끔한 루프를 만드는 `pingpong` 스위치가 있습니다.
+- **루프.** ComfyUI-AnimateDiff-Evolved의 Looped Context Options에는 루프를 개선하기 위해 윈도우를 추가하는 `closed_loop` 설정이 있습니다.
+- **프롬프트 트래블.** README에 따르면 내장 Prompt Scheduling 노드 또는 ComfyUI_FizzNodes의 BatchPromptSchedule로 프레임에 따라 프롬프트를 바꿀 수 있습니다.
+- **움직임의 양.** `scale_multival`의 기본값은 1.0이며 움직임의 양에 직접 영향을 줍니다. `effect_multival`을 0.0으로 두면 일반 Stable Diffusion 출력이 됩니다.
+- **가이드 입력.** README는 애니메이션을 유도하기 위한 ControlNet, SparseCtrl, IPAdapter 지원을 언급합니다.
+- **알려진 문제.** README에 따르면 특히 mm_sd_v15에서 출력에 워터마크가 보일 수 있으며, 저자들의 학습 데이터에 포함된 Shutterstock 워터마크 때문이라고 설명합니다.
+- **프롬프트는 영어로.** Stable Diffusion v1-5 모델 카드에 따르면 이 모델은 주로 영어 캡션으로 학습되어 다른 언어에서는 성능이 떨어집니다. 한국어 페이지에서도 프롬프트는 영어로 작성하십시오.
+- 더 큰 카드로 바꾸지 않아도 메모리를 줄일 수 있습니다. ComfyUI-AnimateDiff-Evolved의 Context Options는 클립을 겹치는 윈도우로 처리하므로 메모리 사용량이 전체 프레임 수가 아니라 윈도우 길이(context_length)에 좌우됩니다. README에 따르면 fp8 지원은 VRAM 사용량을 낮추지만 출력이 달라지며 최신 ComfyUI와 PyTorch 2.1 이상이 필요합니다. Diffusers 문서는 파이프라인의 메모리 절감 방법으로 `vae.enable_slicing()`, `enable_model
+- **짧은 기본 클립 길이.** 모션 모듈의 학습 윈도우는 16프레임(8fps에서 약 2초)이며, ComfyUI-AnimateDiff-Evolved 문서는 16프레임을 최적 지점이라고 부릅니다. Context Options는 겹치는 윈도우로 전체 길이를 늘리지만, [FluxNote](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026)의 비교 글(2026년 5월 2일)은 늘린 클립에서 불일치와 드리프트가 생긴다고 보고합니
+- **특히 얼굴과 세부 묘사에서의 깜빡임.** 공식 README는 v3에서 약한 깜빡임이 눈에 띈다고 적고 있습니다. 시간적 일관성은 빠른 움직임, 낮은 해상도의 세밀한 얼굴, 여러 피사체가 있는 복잡한 배경에서 가장 자주 무너지며, 이는 예외적인 경우가 아니라 자주 논의되는 한계입니다.
+- 공식 저장소는 학술 용도라고 밝히고, sd-webui-animatediff의 README는 비상업 라이선스(CC BY-NC-SA 4.0)를 추가합니다. 제한 없는 상업적 권리를 가정하기 전에 라이선스 섹션을 확인하십시오.
+- ComfyUI-AnimateDiff-Evolved의 마지막 커밋은 2026년 7월 28일, AUTOMATIC1111 확장은 2024년 9월 22일이며, 둘 다 GitHub에 문서화되어 있습니다.
+- 연동 도구에는 세 번째 계층이 있습니다. sd-webui-animatediff의 README는 비상업 라이선스(CC BY-NC-SA 4.0)를 밝히고 상업 이용자에게 작성자에게 연락하라고 요청하며, GitHub는 이 저장소에 인식된 라이선스를 표시하지 않습니다. ComfyUI-AnimateDiff-Evolved에는 Apache 2.0 LICENSE 파일이 있습니다. AnimateDiff-Lightning의 모델 카드는 CreativeML OpenRAIL-M 라이선스를 기재합니다. 사용하는 체인의 모든 라이선스를 확인하십시오. 이 목
+- 자동으로 그렇지는 않습니다. 코드는 Apache 2.0 라이선스지만 프로젝트 README는 학술 용도라고 밝히고, 확장 sd-webui-animatediff의 README는 비상업 라이선스(CC BY-NC-SA 4.0)를 밝히며, 애니메이션으로 만드는 Stable Diffusion 체크포인트도 보통 별도의 라이선스(SD1.5는 흔히 CreativeML OpenRAIL-M)를 가지는데, 이는 상업적 이용을 허용하되 자체 콘텐츠 제한이 있습니다. 상업적으로 배포하기 전에 모든 라이선스 문구를 확인하십시오. 법률 자문이 아닙니다.
+- 모션 모듈의 기본 학습 윈도우는 16프레임으로 8fps에서 약 2초이며, 클립 길이는 프레임 수를 프레임 레이트로 나눈 값입니다. ComfyUI-AnimateDiff-Evolved의 슬라이딩 컨텍스트 윈도우는 겹치는 윈도우로 전체 길이를 늘리지만, [FluxNote](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026)의 비교 글(2026년 5월 2일)은 늘린 클립에서 불일치와 드리프트가 생긴다고 보고합니다. Promp
+- AnimateDiff는 아직 유지보수되고 있나요?
+- 저장소마다 다릅니다. 공식 guoyww/AnimateDiff 저장소의 마지막 push는 2024년 7월 31일이며 릴리스가 없습니다. ComfyUI-AnimateDiff-Evolved의 마지막 커밋은 2026년 7월 28일(pyproject의 버전 1.6.0), sd-webui-animatediff는 2024년 9월 22일입니다. 날짜는 GitHub에서 2026년 12월 23일에 읽은 것이며, 기반으로 삼기 전에 각 저장소를 확인하십시오.
+- AnimateDiff로 SDXL 애니메이션을 만들 수 있나요?
+- 예, SDXL 모션 모듈 mm_sdxl_v10_beta.ckpt를 사용합니다. 공식 README는 이를 1024x1024, 16프레임용 베타 릴리스로 설명하며 보통 약 13GB VRAM이 필요하다고 밝힙니다. ComfyUI-AnimateDiff-Evolved의 README는 SDXL 지원이 몇 달이 지나도 베타이며 beta_schedule을 autoselect 또는 linear (AnimateDiff-SDXL)로 설정해야 한다고 적고 있고, Hugging Face Diffusers 문서도 SDXL을 실험적 기능이라고 설명합니다.
+- AnimateDiff 공식 웹사이트는 어디인가요?
+- 공식 README가 공식으로 명시하는 것은 [GitHub 저장소](https://github.com/guoyww/AnimateDiff)와 [animatediff.github.io](https://animatediff.github.io)뿐이며, 그 밖의 웹사이트는 프로젝트와 무관하다고 밝힙니다.
+- ComfyUI나 AUTOMATIC1111 없이도 AnimateDiff를 쓸 수 있나요?
+- 예. 공식 저장소에는 명령줄 스크립트와 Gradio 앱이 있고, Hugging Face Diffusers 라이브러리는 Python 코드용으로 MotionAdapter를 쓰는 AnimateDiffPipeline을 제공합니다.
+- AnimateDiff는 아무것도 재학습하지 않고 자신의 하드웨어를 벗어나지 않고도, 이미 마음에 드는 Stable Diffusion 체크포인트를 애니메이션화하는 가장 직접적인 방법으로서 그 위치를 확립했습니다. 이 트레이드오프는 실제적이고 구체적입니다: 클립은 기본적으로 짧고(16프레임, 약 2초, 연장은 가능하지만 길이가 늘어날수록 품질이 저하됨), 움직임 범위와 프롬프트 이행도는 동일 체크포인트의 정지 이미지와 비교해 다소 저하되며, 상업적 이용 전에는 라이선스 상황에 대해 두 가지 별도 확인이 필요합니다 — Apache 2.0
+- [Hugging Face Diffusers: AnimateDiff](https://huggingface.co/docs/diffusers/api/pipelines/animatediff) — AnimateDiffPipeline, MotionAdapter, 메모리 절감 옵션.
+- [ComfyUI-AnimateDiff-Evolved 문서](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved/blob/main/documentation/nodes/README.md) — Context Options, 스케일 및 효과 설정.
+- [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) — Video Combine 노드(출력 형식, 루프, pingpong).
+- [AnimateDiff-Lightning 모델 카드](https://huggingface.co/ByteDance/AnimateDiff-Lightning) — 라이선스.
+- [Stable Diffusion v1-5 모델 카드](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5) — 라이선스와 학습 언어.
+- [Clore.ai: AnimateDiff 가이드](https://docs.clore.ai/guides/video-generation/animatediff) — 공급업체가 보고한 VRAM 수치.
+- [FluxNote: AnimateDiff vs. Stable Video](https://fluxnote.io/blog/animate-diff-vs-stable-video-open-source-video-models-compared-2026) — 2026년 5월 2일 비교 글.

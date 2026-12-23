@@ -5,6 +5,49 @@ const withBundleAnalyzer = bundleAnalyzer({
   enabled: process.env.ANALYZE === 'true',
 })
 
+// Article-key -> URL-slug redirects (2026-12-23, Ahrefs 404 report). Several clusters key articles by a name that differs from the
+// public URL slug (e.g. key prompt-engineering-history, slug how-prompt-engineering-evolved). Anything that links the key (old
+// crawls, hand-written links, absolute URLs) used to 404. Generated from the slugs.ts maps; skips keys that already have a redirect.
+const KEY_TO_SLUG_REDIRECTS: Array<[string, string, string]> = [
+    ['prompt-engineering', 'prompt-engineering-history', 'how-prompt-engineering-evolved'],
+    ['prompt-engineering', 'prompt-building-blocks', '5-building-blocks-every-prompt-needs'],
+    ['prompt-engineering', 'prompt-for-speed', 'faster-ai-answers-how-to-prompt-for-speed'],
+    ['prompt-engineering', 'temperature-and-top-p', 'temperature-and-top-p-control-ai-creativity'],
+    ['prompt-engineering', 'context-windows-explained', 'context-windows-explained-why-ai-forgets'],
+    ['prompt-engineering', 'prompt-with-images', 'beyond-text-how-to-prompt-with-images'],
+    ['prompt-engineering', 'tokens-costs-limits', 'tokens-costs-limits-economics-of-ai-prompting'],
+    ['prompt-engineering', 'system-prompt-vs-user-prompt', 'system-prompt-vs-user-prompt-whats-the-difference'],
+    ['prompt-engineering', 'gpt-claude-gemini-which-model', 'gpt-claude-or-gemini-how-to-pick-the-right-model'],
+    ['prompt-engineering', 'which-framework-to-use', 'which-prompt-framework-should-you-use'],
+    ['prompt-engineering', 'single-prompt-method', 'the-single-step-prompt-method'],
+    ['prompt-engineering', 'google-prompting-guide', 'googles-prompting-guide'],
+    ['prompt-engineering', 'build-your-own-framework', 'build-your-own-prompt-framework'],
+    ['prompt-engineering', 'tree-of-thought-react', 'tree-of-thought-and-react'],
+    ['prompt-engineering', 'structured-output-json-mode', 'structured-output-and-json-mode'],
+    ['prompt-engineering', 'best-pe-tools-2026', 'best-prompt-engineering-tools-2026'],
+    ['prompt-engineering', 'best-prompt-optimization-tools-teams', 'best-prompt-optimization-tools-for-teams'],
+    ['prompt-engineering', 'best-prompt-testing-tools', 'best-prompt-testing-evaluation-tools'],
+    ['prompt-engineering', 'braintrust-vs-prompthub-vs-vellum', 'braintrust-vs-prompthub-vs-vellum-vs-promptfoo'],
+    ['prompt-engineering', 'prompt-engineering-vs-rag', 'prompt-engineering-vs-rag-decision'],
+    ['prompt-engineering', 'prompt-version-control', 'prompt-version-control-workflows'],
+    ['prompt-engineering', 'prompt-governance-production', 'prompt-governance-in-production'],
+    ['prompt-engineering', 'prompt-security-tools', 'prompt-security-tools-injection-testing'],
+    ['prompt-engineering', 'prompt-audit-regression', 'prompt-audit-and-regression-risk'],
+    ['prompt-engineering', 'best-tools-structured-output', 'best-tools-structured-output-json'],
+    ['prompt-engineering', 'multi-model-prompt-testing', 'multi-model-prompt-testing-workflows'],
+    ['prompt-engineering', 'prompt-library-team-management', 'prompt-library-management-for-teams'],
+    ['prompt-engineering', 'pe-for-content-teams', 'prompt-engineering-for-content-teams'],
+    ['prompt-engineering', 'pe-for-developers-workflow', 'prompt-engineering-for-developers-workflow'],
+    ['prompt-engineering', 'pe-for-support-operations', 'prompt-engineering-for-support-operations'],
+    ['prompt-engineering', 'prompt-framework-for-teams', 'prompt-framework-selection-for-teams'],
+    ['prompt-engineering', 'pe-setup-small-teams', 'prompt-engineering-setup-small-teams'],
+]
+
+const keyToSlugRedirects = KEY_TO_SLUG_REDIRECTS.flatMap(([cluster, key, slug]) => [
+  { source: `/${cluster}/${key}`, destination: `/${cluster}/${slug}`, permanent: true },
+  { source: `/:lang(de|fr|ja|zh|es|pt|ar|ko)/${cluster}/${key}`, destination: `/:lang/${cluster}/${slug}`, permanent: true },
+])
+
 const nextConfig: NextConfig = {
   // Frozen at build time so freshness-badge logic (src/lib/article-freshness.ts)
   // is deterministic across ISR revalidations within the same deployment —
@@ -65,6 +108,22 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Wrong-cluster / removed / renamed URLs seen in the Ahrefs 404 report (2026-12-23). Each target verified 200.
+      ...([
+        ['/power-local-llm/localhosted-review', '/power-local-llm'], // Localhosted removed 2026-10-28 (a web directory, not an app)
+        ['/power-local-llm/cherry-studio-ai-desktop-client-2026', '/local-llms/cherry-studio-ai-desktop-client'],
+        ['/prompt-bites/best-local-llm-creative-writing', '/power-local-llm/best-local-llm-creative-writing'],
+        ['/prompt-bites/best-local-llm-creative-writing-2026', '/power-local-llm/best-local-llm-creative-writing'],
+        ['/prompt-bites/sillytavern-vs-agnai-vs-risuai-roleplay', '/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay'],
+        ['/local-llms/llama.cpp-vs-ollama-vs-vllm', '/local-llms/llamacpp-vs-ollama-vs-vllm'],
+        ['/prompt-engineering/fine-tuning-vs-prompting', '/prompt-engineering/prompt-engineering-vs-fine-tuning'],
+        ['/prompt-engineering/fine-tuning-vs-prompt-engineering', '/prompt-engineering/prompt-engineering-vs-fine-tuning'],
+        ['/prompt-engineering/what-is-prompt-engineering-a-beginners-guide', '/prompt-engineering/what-is-prompt-engineering'],
+      ] as Array<[string, string]>).flatMap(([from, to]) => [
+        { source: from, destination: to, permanent: true },
+        { source: `/:lang(de|fr|ja|zh|es|pt|ar|ko)${from}`, destination: to === '/power-local-llm' ? '/:lang/power-local-llm' : `/:lang${to}`, permanent: true },
+      ]),
+      ...keyToSlugRedirects,
       // English lives at the root, never under /en (PATH_PREFIX_LANGS has no 'en'). /en and /en/... used to 404;
       // anyone who guesses or links the prefixed form lands on the real page instead (2026-11-08).
       { source: '/en', destination: '/', permanent: true },

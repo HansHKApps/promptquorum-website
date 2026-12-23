@@ -970,6 +970,9 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'fish-speech-review',
   'mtplx-review',
   'snapotter-review',
+  'wren-ai-review',
+  'bambooai-review',
+  'aipoch-open-science-review',
   'photonix-review',
   'subwave-review',
   'penecho-review',
@@ -979,12 +982,18 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'nocobase-review',
   'budibase-review',
   'tooljet-review',
+  'kady-review',
+  'unstract-review',
+  'pipeshub-review',
   'pandawiki-review',
   'notediscovery-review',
   'docspell-review',
   'taxhacker-review',
   'morphic-review',
 
+  'trailsnap-review',
+  'nocodb-review',
+  'typebot-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

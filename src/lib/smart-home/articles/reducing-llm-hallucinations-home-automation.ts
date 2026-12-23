@@ -185,7 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Connect Ollama to Home Assistant: Local AI Assistant](/smart-home/home-assistant-ollama-integration) — the integration that generates the entity schema',
           '[Small Language Models for Smart Home Control](/smart-home/local-small-language-models-smart-home) — why scoped models help here',
           '[Sensor Fusion in the Smart Home](/smart-home/sensor-fusion-smart-home) — reducing single-sensor state errors',
-          '[Reduce AI Hallucinations: A Practical Guide](/prompt-engineering/ai-hallucinations-how-to-stop) — cross-cluster: general hallucination-reduction techniques',
+          '[Reduce AI Hallucinations: A Practical Guide](/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — cross-cluster: general hallucination-reduction techniques',
         ],
       },
       sources: {
@@ -421,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama mit Home Assistant verbinden: Lokaler KI-Assistent](/de/smart-home/home-assistant-ollama-integration) — die Integration, die das Entitätsschema erzeugt',
           '[Kleine Sprachmodelle für die Smart-Home-Steuerung](/de/smart-home/local-small-language-models-smart-home) — warum eingegrenzte Modelle hier helfen',
           '[Sensorfusion im Smart Home](/de/smart-home/sensor-fusion-smart-home) — Reduktion von Fehlern durch einzelne Sensoren',
-          '[KI-Halluzinationen reduzieren: Ein praktischer Leitfaden](/de/prompt-engineering/ai-hallucinations-how-to-stop) — clusterübergreifend: allgemeine Techniken zur Halluzinationsreduktion',
+          '[KI-Halluzinationen reduzieren: Ein praktischer Leitfaden](/de/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — clusterübergreifend: allgemeine Techniken zur Halluzinationsreduktion',
         ],
       },
       sources: {
@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Connecter Ollama à Home Assistant : assistant IA local](/fr/smart-home/home-assistant-ollama-integration) — l'intégration qui génère le schéma d'entités",
           '[Petits modèles de langage pour le contrôle de la maison connectée](/fr/smart-home/local-small-language-models-smart-home) — pourquoi les modèles cadrés aident ici',
           '[Fusion de capteurs dans la maison connectée](/fr/smart-home/sensor-fusion-smart-home) — réduire les erreurs d\'un seul capteur',
-          "[Réduire les hallucinations IA : un guide pratique](/fr/prompt-engineering/ai-hallucinations-how-to-stop) — transversal : techniques générales de réduction des hallucinations",
+          "[Réduire les hallucinations IA : un guide pratique](/fr/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — transversal : techniques générales de réduction des hallucinations",
         ],
       },
       sources: {
@@ -893,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[OllamaをHome Assistantに接続する：ローカルAIアシスタント](/ja/smart-home/home-assistant-ollama-integration) — エンティティスキーマを生成する統合',
           '[スマートホーム制御のための小規模言語モデル](/ja/smart-home/local-small-language-models-smart-home) — 適切にスコープされたモデルがここで役立つ理由',
           '[スマートホームにおけるセンサーフュージョン](/ja/smart-home/sensor-fusion-smart-home) — 単一センサーの状態エラーを減らす',
-          '[AI幻覚を減らす：実践ガイド](/ja/prompt-engineering/ai-hallucinations-how-to-stop) — クラスター横断：一般的な幻覚低減技術',
+          '[AI幻覚を減らす：実践ガイド](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — クラスター横断：一般的な幻覚低減技術',
         ],
       },
       sources: {
@@ -1129,7 +1129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[将Ollama连接到Home Assistant：本地AI助手](/zh/smart-home/home-assistant-ollama-integration) — 生成实体架构的集成方案',
           '[面向智能家居控制的小型语言模型](/zh/smart-home/local-small-language-models-smart-home) — 为什么范围明确的模型在这里有帮助',
           '[智能家居中的传感器融合](/zh/smart-home/sensor-fusion-smart-home) — 减少单一传感器的状态错误',
-          '[减少AI幻觉：实用指南](/zh/prompt-engineering/ai-hallucinations-how-to-stop) — 跨系列：通用幻觉减少技术',
+          '[减少AI幻觉：实用指南](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 跨系列：通用幻觉减少技术',
         ],
       },
       sources: {
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conectar Ollama a Home Assistant: asistente de IA local](/es/smart-home/home-assistant-ollama-integration) — la integración que genera el esquema de entidades',
           '[Modelos de lenguaje pequeños para el control del hogar inteligente](/es/smart-home/local-small-language-models-smart-home) — por qué los modelos acotados ayudan aquí',
           '[Fusión de sensores en el hogar inteligente](/es/smart-home/sensor-fusion-smart-home) — reducir errores de estado de un solo sensor',
-          '[Reducir las alucinaciones de IA: una guía práctica](/es/prompt-engineering/ai-hallucinations-how-to-stop) — transversal: técnicas generales de reducción de alucinaciones',
+          '[Reducir las alucinaciones de IA: una guía práctica](/es/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — transversal: técnicas generales de reducción de alucinaciones',
         ],
       },
       sources: {
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Conectando o Ollama ao Home Assistant: assistente de IA local](/pt/smart-home/home-assistant-ollama-integration) — a integração que gera o esquema de entidades',
           '[Modelos de linguagem pequenos para controle de casa inteligente](/pt/smart-home/local-small-language-models-smart-home) — por que modelos delimitados ajudam aqui',
           '[Fusão de sensores na casa inteligente](/pt/smart-home/sensor-fusion-smart-home) — reduzindo erros de estado de sensor único',
-          '[Reduzir alucinações de IA: um guia prático](/pt/prompt-engineering/ai-hallucinations-how-to-stop) — entre clusters: técnicas gerais de redução de alucinações',
+          '[Reduzir alucinações de IA: um guia prático](/pt/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — entre clusters: técnicas gerais de redução de alucinações',
         ],
       },
       sources: {
@@ -1837,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ربط Ollama بـHome Assistant: مساعد ذكاء اصطناعي محلي](/ar/smart-home/home-assistant-ollama-integration) — التكامل الذي يولّد مخطط الكيانات',
           '[نماذج اللغة الصغيرة للتحكم في المنزل الذكي](/ar/smart-home/local-small-language-models-smart-home) — لماذا تساعد النماذج المحددة النطاق هنا',
           '[دمج بيانات المستشعرات في المنزل الذكي](/ar/smart-home/sensor-fusion-smart-home) — تقليل أخطاء حالة المستشعر الواحد',
-          '[تقليل هلوسة الذكاء الاصطناعي: دليل عملي](/ar/prompt-engineering/ai-hallucinations-how-to-stop) — مشترك بين المجموعات: تقنيات تقليل الهلوسة العامة',
+          '[تقليل هلوسة الذكاء الاصطناعي: دليل عملي](/ar/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — مشترك بين المجموعات: تقنيات تقليل الهلوسة العامة',
         ],
       },
       sources: {
@@ -2073,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama를 Home Assistant에 연결하기: 로컬 AI 어시스턴트](/ko/smart-home/home-assistant-ollama-integration) — 엔티티 스키마를 생성하는 통합',
           '[스마트홈 제어를 위한 소형 언어 모델](/ko/smart-home/local-small-language-models-smart-home) — 범위가 정해진 모델이 여기서 도움이 되는 이유',
           '[스마트홈의 센서 퓨전](/ko/smart-home/sensor-fusion-smart-home) — 단일 센서 상태 오류 줄이기',
-          '[AI 환각 줄이기: 실용 가이드](/ko/prompt-engineering/ai-hallucinations-how-to-stop) — 클러스터 간: 일반적인 환각 감소 기법',
+          '[AI 환각 줄이기: 실용 가이드](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 클러스터 간: 일반적인 환각 감소 기법',
         ],
       },
       sources: {
