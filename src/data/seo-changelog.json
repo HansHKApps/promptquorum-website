@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -135899,6 +135899,448 @@
       "impressions": 4372,
       "clicks": 66,
       "ctr": 0.015096065873741994,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a0e3c3e8-f241-4c4a-b36e-2968d57b53d2",
+    "slug": "power-local-llm/lexora-review",
+    "date": "2026-12-23T15:46:46.691Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Lexora Review: The Open-Source Desktop AI Agent",
+        "new": "Lexora Review: Open-Source Desktop AI Agent"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Lexora Review: Open-Source Desktop AI Agent",
+        "new": "Lexora Review: Open-Source Desktop AI Agent (AGPL-3.0)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Lexora is a free, open-source (AGPL-3.0) desktop AI agent for Windows, macOS, and Linux that chats and carries out tasks using your own model service or local models.",
+        "new": "Lexora review from its website, README and release notes: AGPL-3.0-only desktop AI agent, Android client, own or local models, optional relay. Not tested."
+      },
+      {
+        "field": "de.title",
+        "old": "Lexora Review: Der quelloffene Desktop-KI-Agent",
+        "new": "Lexora Rezension: Quelloffener Desktop-KI-Agent"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lexora Review: Quelloffener Desktop-KI-Agent",
+        "new": "Lexora Rezension: Quelloffener KI-Agent für den Desktop"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lexora ist ein kostenloser, quelloffener (AGPL-3.0) Desktop-KI-Agent für Windows, macOS und Linux, der chattet und Aufgaben mit Ihrem Modelldienst oder lokalen Modellen übernimmt.",
+        "new": "Lexora-Rezension nach Website, README und Release-Notes: Desktop-KI-Agent (AGPL-3.0-only), Android-Client, eigene oder lokale Modelle. Ungetestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Lexora : l\\'agent IA de bureau open source",
+        "new": "Avis sur Lexora : agent IA de bureau open source"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Lexora : agent IA de bureau open source",
+        "new": "Avis sur Lexora : agent IA de bureau open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Lexora est un agent IA de bureau gratuit et open source (AGPL-3.0) pour Windows, macOS et Linux, qui discute et exécute des tâches avec votre service de modèle ou des modèles locaux.",
+        "new": "Avis sur Lexora d\\'après son site, son README et ses notes de version : agent IA de bureau (AGPL-3.0-only), client Android, modèles locaux. Non testé."
+      },
+      {
+        "field": "es.title",
+        "old": "Lexora: el agente de IA de escritorio de código abierto",
+        "new": "Reseña de Lexora: agente de IA de escritorio de código abierto"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Lexora: agente de IA de escritorio open source",
+        "new": "Reseña de Lexora: agente de IA de escritorio open source"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Lexora es un agente de IA de escritorio gratuito y de código abierto (AGPL-3.0) para Windows, macOS y Linux que conversa y realiza tareas con tu servicio de modelo o modelos locales.",
+        "new": "Reseña de Lexora según su web, README y notas de versión: agente de IA de escritorio (AGPL-3.0-only), cliente Android, modelos locales. No probado."
+      },
+      {
+        "field": "pt.title",
+        "old": "Lexora: o agente de IA de desktop de código aberto",
+        "new": "Resenha do Lexora: agente de IA de desktop de código aberto"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Lexora: agente de IA de desktop open source",
+        "new": "Resenha do Lexora: agente de IA de desktop open source"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Lexora é um agente de IA de desktop gratuito e de código aberto (AGPL-3.0) para Windows, macOS e Linux, que conversa e executa tarefas com seu serviço de modelo ou modelos locais.",
+        "new": "Resenha do Lexora conforme site, README e notas de versão: agente de IA de desktop (AGPL-3.0-only), cliente Android, modelos locais. Não testado."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Lexora: وكيل الذكاء الاصطناعي المكتبي مفتوح المصدر",
+        "new": "مراجعة Lexora: وكيل ذكاء اصطناعي مكتبي مفتوح المصدر"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Lexora وكيل ذكاء اصطناعي مكتبي مجاني ومفتوح المصدر (AGPL-3.0) لأنظمة Windows و macOS و Linux، يتحدث وينفذ مهامًا باستخدام خدمة نموذجك أو نماذج محلية.",
+        "new": "مراجعة Lexora وفق موقعه وREADME وملاحظات الإصدارات: وكيل ذكاء اصطناعي مكتبي (AGPL-3.0-only)، عميل Android، نماذج خاصة أو محلية، ومرحّل اختياري."
+      },
+      {
+        "field": "ja.title",
+        "old": "Lexoraレビュー：オープンソースのデスクトップAIエージェント",
+        "new": "Lexoraとは？オープンソースのデスクトップAIエージェントをレビュー"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Lexoraレビュー：オープンソースAIエージェント",
+        "new": "Lexoraとは？デスクトップAIエージェントのレビュー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LexoraはWindows・macOS・Linux向けの無料でオープンソース（AGPL-3.0）のデスクトップAIエージェント。自分のモデルサービスやローカルモデルでチャットとタスク実行を行える。",
+        "new": "Lexoraとは？公式サイト・README・リリースノートに基づくレビュー。AGPL-3.0-onlyのデスクトップAIエージェント、Androidクライアント、自前またはローカルのモデル、任意のリレー。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Lexora 评测：开源桌面 AI 智能体",
+        "new": "Lexora 点评：开源桌面 AI 智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Lexora 评测：开源桌面 AI 智能体",
+        "new": "Lexora 点评：开源桌面 AI 智能体（AGPL-3.0）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Lexora 是一款面向 Windows、macOS 和 Linux 的免费开源（AGPL-3.0）桌面 AI 智能体，可用你自己的模型服务或本地模型聊天并完成任务。",
+        "new": "Lexora 点评，依据官网、README 和发布说明：AGPL-3.0-only 桌面 AI 智能体、Android 客户端、自选或本地模型、可选中继。未经实测。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Lexora는 Windows, macOS, Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 AI 에이전트로, 자신의 모델 서비스나 로컬 모델로 대화하고 작업을 수행할 수 있습니다.",
+        "new": "공식 사이트와 릴리스 노트 기준 Lexora 리뷰: AGPL-3.0-only 데스크톱 AI 에이전트, Android 클라이언트. 직접 테스트하지 않음."
+      }
+    ],
+    "reason": "Refresh: new titles and meta in 9 locales, sourced read-date wording, Android client and relay section, JA FAQ for the meaning query",
+    "queries": [
+      "lexora",
+      "lexora app",
+      "lexora 意味",
+      "lexora ai"
+    ],
+    "baseline": {
+      "position": 10.17,
+      "impressions": 231,
+      "clicks": 3,
+      "ctr": 0.012987012987012988,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2467f000-eae3-44ba-be61-1e8786aa9507",
+    "slug": "power-local-llm/kition-review",
+    "date": "2026-12-23T15:54:02.456Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Kition Review: The Open Pro Suite for AI Agents",
+        "new": "Kition Review: 16 Editors for You and Your AI Agent"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Kition Review: Open-Source MCP Editors for AI Agents",
+        "new": "Kition AI Review: 16 Open-Source Editors for Agents"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Kition review: free, open-source (Apache-2.0) workspace giving AI agents MCP access to 16 editor kits. Beta, no installer yet, builds from source.",
+        "new": "Kition AI review from its GitHub, site and docs: Apache-2.0 desktop app, 16 editors for agents, 0.2.9 installers, optional paid AI. Not hands-on tested."
+      },
+      {
+        "field": "de.title",
+        "old": "Kition Review: Die offene Profi-Suite für KI-Agenten",
+        "new": "Kition Rezension: 16 Editoren für Sie und Ihren KI-Agenten"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Kition Review: Offene MCP-Editoren für KI-Agenten",
+        "new": "Kition AI Rezension: 16 Open-Source-Editoren für Agenten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Kition Review: kostenloser, quelloffener (Apache-2.0) Arbeitsbereich, der KI-Agenten per MCP Zugriff auf 16 Editor-Kits gibt. Beta, noch kein Installer, Build aus Quellcode.",
+        "new": "Kition AI Rezension nach GitHub, Website und Doku: Apache-2.0, 16 Editoren für KI-Agenten, Installer 0.2.9, optional bezahlte KI. Nicht getestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Kition : la suite pro ouverte pour les agents IA",
+        "new": "Avis sur Kition : 16 éditeurs pour vous et votre agent IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Kition : éditeurs MCP open source pour agents IA",
+        "new": "Avis sur Kition AI : 16 éditeurs open source pour agents"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis Kition : espace de travail gratuit et open source (Apache-2.0) donnant aux agents IA, via MCP, l'accès à 16 kits d'édition. Bêta, pas encore d'installeur, build depuis les sources.",
+        "new": "Avis sur Kition AI d\\'après GitHub, son site et sa doc : app Apache-2.0, 16 éditeurs pour agents, installateurs 0.2.9, IA payante en option. Non testée."
+      },
+      {
+        "field": "ja.title",
+        "old": "Kitionレビュー：AIエージェント向けオープンなプロ向けスイート",
+        "new": "Kitionレビュー：あなたとAIエージェントのための16のエディター"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Kitionレビュー：AI向けMCPエディタ",
+        "new": "Kition AIレビュー：16のOSSエディター"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Kitionレビュー：MCP経由で16種のエディタキットにアクセスできる無料オープンソース（Apache-2.0）ワークスペース。ベータ版でインストーラーなし、ソースからビルド。",
+        "new": "Kition AIのレビュー。GitHub・公式サイト・ドキュメントに基づき、Apache-2.0のデスクトップアプリ、エージェント向け16エディター、0.2.9のインストーラーを整理。実際には試していません。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Kition 点评：面向 AI 智能体的开放专业套件",
+        "new": "Kition 点评：为您和 AI 智能体准备的 16 个编辑器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Kition 点评：面向智能体的开源 MCP 编辑器",
+        "new": "Kition AI 点评：16 个开源智能体编辑器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Kition 点评：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。",
+        "new": "Kition AI 点评：依据 GitHub、官网和文档，介绍 Apache-2.0 桌面应用、面向智能体的 16 个编辑器、0.2.9 安装包与可选的付费 AI。PromptQuorum 未实测。"
+      },
+      {
+        "field": "es.title",
+        "old": "Kition: la suite pro abierta para agentes de IA",
+        "new": "Reseña de Kition: 16 editores para ti y tu agente de IA"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Kition: editores MCP open source para IA",
+        "new": "Reseña de Kition AI: 16 editores de código abierto"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de Kition: espacio de trabajo gratuito y de código abierto (Apache-2.0) que da a agentes de IA acceso vía MCP a 16 kits de edición. Aún en beta, sin instalador, se compila desde el código fuente.",
+        "new": "Reseña de Kition AI según GitHub y su web: app de escritorio Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA de pago opcional. Sin probar."
+      },
+      {
+        "field": "pt.title",
+        "old": "Kition: o pacote profissional aberto para agentes de IA",
+        "new": "Análise do Kition: 16 editores para você e seu agente de IA"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Kition: editores MCP open source para IA",
+        "new": "Análise do Kition AI: 16 editores de código aberto"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Kition: workspace gratuito e de código aberto (Apache-2.0) que dá a agentes de IA acesso via MCP a 16 kits de edição. Ainda em beta, sem instalador, compila a partir do código-fonte.",
+        "new": "Análise do Kition AI segundo o GitHub, o site e a doc: app Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA paga opcional. Sem teste prático."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Kition: الحزمة المهنية المفتوحة لوكلاء الذكاء الاصطناعي",
+        "new": "مراجعة Kition — 16 محررًا لك ولوكيل الذكاء الاصطناعي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Kition: محررات MCP مفتوحة للوكلاء",
+        "new": "مراجعة Kition AI — 16 محررًا مفتوح المصدر للوكلاء"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Kition: بيئة عمل مجانية مفتوحة المصدر (Apache-2.0) تمنح وكلاء الذكاء الاصطناعي عبر MCP وصولاً إلى 16 حزمة تحرير. لا يزال beta، لا يوجد مثبّت، يُبنى من الكود المصدري.",
+        "new": "مراجعة Kition AI من GitHub والموقع والوثائق: تطبيق سطح مكتب برخصة Apache-2.0، و16 محررًا للوكلاء، ومثبّتات 0.2.9، وذكاء اصطناعي مدفوع اختياري."
+      },
+      {
+        "field": "ko.title",
+        "old": "Kition 리뷰: AI 에이전트를 위한 오픈 프로 스위트",
+        "new": "Kition 리뷰: 사용자와 AI 에이전트의 편집기 16개"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Kition 리뷰: 에이전트용 오픈소스 MCP 편집기",
+        "new": "Kition AI 리뷰: AI 에이전트용 오픈소스 편집기 16개"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Kition 리뷰: MCP를 통해 AI 에이전트에게 16개 편집 키트 접근 권한을 주는 무료 오픈소스(Apache-2.0) 워크스페이스. 아직 베타, 설치 프로그램 없음, 소스에서 빌드.",
+        "new": "Kition AI 리뷰: GitHub·공식 사이트·문서 기준 Apache-2.0 데스크톱 앱, 에이전트용 편집기 16개, 0.2.9 설치 파일, 선택형 유료 AI. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Full refresh: v0.2.9 installers, attributed claims, Kition AI/GitHub/download intent in titles and metas",
+    "queries": [
+      "kition ai",
+      "kition",
+      "kition github",
+      "how to download"
+    ],
+    "baseline": {
+      "position": 6.09,
+      "impressions": 162,
+      "clicks": 1,
+      "ctr": 0.006172839506172839,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "deba6ebb-7eec-44aa-a635-6c6d35b807af",
+    "slug": "power-local-llm/inbox-zero-review",
+    "date": "2026-12-23T15:56:13.690Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Inbox Zero Review: AI Email Assistant, Pricing, License",
+        "new": "Inbox Zero Review: AI Email Assistant, GitHub, Pricing"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Inbox Zero sorts Gmail and Outlook mail and drafts replies in your tone, hosted or self-hosted. Pricing, AGPL license terms, privacy and limits.",
+        "new": "Inbox Zero AI email assistant for Gmail and Outlook: GitHub code, hosted pricing, AGPL license terms, self-hosting and data flow. Not tested hands-on."
+      },
+      {
+        "field": "de.title",
+        "old": "Inbox Zero im Test: KI-E-Mail-Assistent für Gmail und Outlook",
+        "new": "Inbox Zero Rezension: KI-E-Mail-Assistent für Gmail und Outlook"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Inbox Zero Rezension: KI-E-Mail-Assistent, Preise, Lizenz",
+        "new": "Inbox Zero Rezension: KI-E-Mail-Assistent, GitHub, Preise"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Inbox Zero sortiert Gmail- und Outlook-Mails und entwirft Antworten in Ihrem Ton, gehostet oder selbst betrieben. Preise, AGPL-Lizenz, Datenschutz.",
+        "new": "Inbox Zero, KI-E-Mail-Assistent für Gmail und Outlook: GitHub-Code, Preise des gehosteten Dienstes, AGPL-Lizenzbedingungen, Self-Hosting und Datenfluss."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Inbox Zero: asistente de correo con IA y precios",
+        "new": "Reseña de Inbox Zero: asistente de correo con IA, GitHub"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Inbox Zero ordena el correo de Gmail y Outlook y redacta respuestas con tu tono, alojado o autoalojado. Precios, licencia AGPL y privacidad.",
+        "new": "Inbox Zero, asistente de correo con IA para Gmail y Outlook: código en GitHub, precios, licencia AGPL, autoalojamiento y flujo de datos. Sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test d\\'Inbox Zero : assistant e-mail IA pour Gmail et Outlook",
+        "new": "Avis sur Inbox Zero : assistant e-mail IA pour Gmail et Outlook"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis Inbox Zero : assistant e-mail IA, tarifs et licence",
+        "new": "Avis Inbox Zero : assistant e-mail IA, GitHub, tarifs"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Inbox Zero trie le courrier Gmail et Outlook et prérédige des réponses dans votre style, hébergé ou auto-hébergé. Tarifs, licence AGPL, confidentialité.",
+        "new": "Inbox Zero, assistant e-mail IA pour Gmail et Outlook : code GitHub, tarifs, licence AGPL, auto-hébergement et flux de données. Non testé en pratique."
+      },
+      {
+        "field": "ja.title",
+        "old": "Inbox Zeroレビュー：GmailとOutlook向けAIメールアシスタント",
+        "new": "Inbox Zeroレビュー:Gmail・Outlook向けAIメール"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Inbox Zeroレビュー：AIメール整理、料金、ライセンス",
+        "new": "Inbox Zeroレビュー:AIメール、GitHub、料金"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Inbox ZeroはGmailとOutlookのメールを仕分け、あなたの文体で返信を下書きします。ホスト型とセルフホスト型。料金、AGPLの追加条件、プライバシーを解説。",
+        "new": "Inbox ZeroはGmailとOutlook向けのAIメールアシスタントです。GitHubのコード、ホスト版の料金、AGPLライセンスの条件、セルフホスト、データの流れを解説します。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Inbox Zero: e-mail com IA, preços e licença",
+        "new": "Análise do Inbox Zero: assistente de e-mail com IA, GitHub"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Inbox Zero organiza e-mails do Gmail e do Outlook e redige respostas no seu tom, hospedado ou auto-hospedado. Preços, licença AGPL e privacidade.",
+        "new": "Inbox Zero, assistente de e-mail com IA para Gmail e Outlook: código no GitHub, preços, licença AGPL, auto-hospedagem e fluxo de dados. Não testado."
+      },
+      {
+        "field": "zh.title",
+        "old": "Inbox Zero 评测：适用于 Gmail 和 Outlook 的 AI 邮件助手",
+        "new": "Inbox Zero点评:Gmail和Outlook的AI邮件助手"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Inbox Zero 评测：AI 邮件助手、价格与许可证",
+        "new": "Inbox Zero点评:AI邮件助手、GitHub、价格"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Inbox Zero 整理 Gmail 和 Outlook 邮件，并按您的语气起草回复，可托管或自建。价格、AGPL 许可证附加条款与隐私要点。",
+        "new": "Inbox Zero 是面向 Gmail 和 Outlook 的 AI 邮件助手:GitHub 代码、托管版价格、AGPL 许可条款、自托管与数据流向。PromptQuorum 未实测。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Inbox Zero: مساعد بريد إلكتروني بالذكاء الاصطناعي لـ Gmail وOutlook",
+        "new": "مراجعة Inbox Zero: مساعد بريد بالذكاء الاصطناعي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Inbox Zero: مساعد بريد بالذكاء الاصطناعي والأسعار",
+        "new": "مراجعة Inbox Zero: مساعد بريد ذكي وGitHub والأسعار"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يرتّب Inbox Zero بريد Gmail وOutlook ويجهّز ردودًا بنبرتك، مستضافًا أو ذاتي الاستضافة. الأسعار وشروط رخصة AGPL والخصوصية والحدود وما لم نتحقق منه.",
+        "new": "Inbox Zero مساعد بريد بالذكاء الاصطناعي لـ Gmail وOutlook — شيفرة GitHub وأسعار النسخة المستضافة وشروط رخصة AGPL والاستضافة الذاتية وتدفق البيانات."
+      },
+      {
+        "field": "ko.title",
+        "old": "Inbox Zero 리뷰: Gmail·Outlook용 AI 이메일 어시스턴트",
+        "new": "Inbox Zero 리뷰: Gmail·Outlook용 AI 메일 비서"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Inbox Zero 리뷰: AI 메일 정리, 요금, 라이선스",
+        "new": "Inbox Zero 리뷰: AI 메일 비서, GitHub, 요금"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Inbox Zero는 Gmail·Outlook 메일을 분류하고 사용자 말투로 답장 초안을 작성합니다. 호스팅과 자체 호스팅. 요금, AGPL 추가 조건, 개인정보를 정리했습니다.",
+        "new": "Gmail과 Outlook용 AI 메일 비서 Inbox Zero의 GitHub 코드, 호스팅 요금, AGPL 라이선스 조건, 셀프 호스팅, 데이터 흐름을 정리했습니다. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Refresh: GitHub and open-source query coverage in title, meta and FAQ; Rezension/Avis/点评 wording; prices and license re-read 23 Dec 2026",
+    "queries": [
+      "inbox zero github",
+      "inbox zero ai",
+      "inbox zero app",
+      "inbox zero self hosted",
+      "inbox zero open source"
+    ],
+    "baseline": {
+      "position": 12.79,
+      "impressions": 820,
+      "clicks": 2,
+      "ctr": 0.0024390243902439024,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null

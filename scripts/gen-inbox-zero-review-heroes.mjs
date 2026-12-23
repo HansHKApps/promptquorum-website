@@ -19,7 +19,7 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 // Arabic: the hero renderer cannot reorder Latin names around the Arabic conjunction, so the hero uses 'Gmail / Outlook'.
-const iso = (t) => t.replace('Gmail وOutlook', 'Gmail / Outlook')
+const iso = (t, lang) => { const x = t.replace('Gmail وOutlook', 'Gmail / Outlook'); return lang === 'ar' ? x.replace(/\s*:\s*/, ' — ') : x }
 
 const L = {
   en: { hl: ['Sorts your inbox with AI rules', 'Drafts replies in your tone', 'Works with Gmail and Outlook'], price: 'Price', priceV: '7-day trial', lic: 'License', licV: 'AGPL-3.0*', plat: 'Platforms', platV: 'Web, Gmail, Outlook', footer: 'PromptQuorum Guide' },
@@ -41,7 +41,7 @@ for (const lang of Object.keys(L)) {
   const t = L[lang]
   const spec = {
     lang,
-    title: iso(stripMd(article[lang].title)),
+    title: iso(stripMd(article[lang].title), lang),
     highlights: t.hl,
     facts: [
       { label: t.price, value: t.priceV },

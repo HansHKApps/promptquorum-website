@@ -1,0 +1,1099 @@
+
+## 2026-12-23 (vs origin/main)
+- Developers and AI power users who want their AI agent to edit real files — documents, spreadsheets, slides, PDFs, layered images, video — instead of only generating text, and anyone comparing open-source desktop tools for AI agents
+- Kition Review: 16 Editors for You and Your AI Agent
+- Kition AI Review: 16 Open-Source Editors for Agents
+- Kition ([kition.ai](https://kition.ai), source code at [github.com/KitionAI/kition](https://github.com/KitionAI/kition)) is a desktop app with sixteen editors, called kits, for files such as Word documents, spreadsheets, presentations, PDF files, layered images, video timelines and CAD drawings. Acc
+- Kition AI review from its GitHub, site and docs: Apache-2.0 desktop app, 16 editors for agents, 0.2.9 installers, optional paid AI. Not hands-on tested.
+- **According to its README (read on 23 December 2026), Kition is a free, Apache-2.0 desktop app with 16 editors that you and an AI agent use on the same files.** Version 0.2.9 is a beta, with installers for macOS, Windows and Linux.
+- According to kition.ai and its README, Kition is an open-source desktop app with 16 editors for documents, spreadsheets, slides, PDFs, images, video and more, which you and an AI agent use on the same files. The pricing page lists no paid feature tiers; hosted AI through Kition Cloud is billed in cr
+- License: the README says Kition Desktop, the sixteen kits and the SDK are Apache-2.0; Kition One, the team server, has its own license
+- Activity: the GitHub repository has ${ST.en('kition')} stars; version 0.2.9 was published on 21 December 2026 and the last push was on 23 December 2026
+- Installers: macOS (Apple silicon and Intel), Windows x64 and Linux x64 (experimental), per kition.ai/download
+- AI: the docs list Kition Cloud credits, your own OpenAI, DeepSeek or custom-endpoint key, or an agent already on your computer
+- Operator: the README says Kition is made by one developer; no page PromptQuorum read names a company or country
+- According to its README, Kition is a free, Apache-2.0 desktop app with 16 editors, called kits, that you and an AI agent use on the same files.
+- You open a document, spreadsheet, slide deck, PDF or image in an editor, and an agent changes the same file with that editor\'s own commands; per the README you can let it edit directly and undo, or review a draft first and then merge or discard it.
+- Version 0.2.9 was published on GitHub on 21 December 2026; the README calls the release a beta and says Linux builds are experimental
+- Per the README, the sixteen kits cover notes, tables, boards, `.docx`, `.xlsx`, `.pptx`, PDF, HTML, layered `.psd` images, vector art, layouts, interface designs, video, motion graphics, CAD drawings and 3D scenes
+- Claude Code, Codex, Cursor and other MCP clients can use the same kits without the app through the `kition` command line, per the README
+- The pricing page lists no paid feature tiers for the desktop app; hosted AI is optional and billed in credits
+- The docs list Kition Cloud, OpenAI, DeepSeek, custom endpoints and agents installed on your computer as AI options
+- The download page lists six interface languages: English, Simplified Chinese, French, Spanish, Brazilian Portuguese and Russian
+- The [GitHub README](https://github.com/KitionAI/kition) calls Kition "The open pro suite for AI" and describes it as "Sixteen professional editors in one free desktop app, used by you and your AI agent on the same files." Each editor is a kit for one kind of file, and the files remain in a folder on
+- Core idea: according to the README, each kit tells the agent which commands it can run, and the agent runs the same commands as the editor on the same document; you can see the steps in the agent panel
+- Editing modes: the README says "Edit directly" is the default and you can undo the agent\'s edits, while "Draft first" lets you review the changes and then merge or discard them
+- Protocol: agents reach the kits through the [Kit Harness Protocol](https://github.com/kitharness/kitharness) (KHP), which the README describes as a neutral protocol that anyone can implement
+- Activity: the GitHub repository has ${ST.en('kition')} stars; the latest release is v0.2.9 (21 December 2026) and the last upstream update was the latest push on 23 December 2026, per GitHub, read on 23 December 2026
+- AI model: according to the docs, Kition works without AI; the agent needs a connected provider, Kition Cloud or an agent already installed on your computer
+- Operator: the README says "Kition is made by one developer", and the terms mention "Kition\'s registered jurisdiction" without naming a country
+- The project calls this release a beta. The [terms](https://kition.ai/terms) (dated 2 December 2026) disclaim liability for "data loss (back up!)", so keep copies of important files.
+- Per the [README](https://github.com/KitionAI/kition) and [developer.kition.ai](https://developer.kition.ai), Kition combines sixteen kits, a built-in agent, a command line for other agents and an SDK for developers. The table below lists the file formats the README gives for each kit.
+- **Edit the file you have** — the README says the agent can work with layers in a `.psd`, formulas in an `.xlsx` workbook and styles in a `.docx` document, and you can keep editing the result and save it in the original format
+- **Full editors** — according to the README, Doc lays out pages with columns, drop caps and footnotes, Sheet calculates formulas and draws charts, Slide plays transitions and animations, and PDF annotates and fills forms
+- **Kition command line** — `npm install -g @kition/cli` gives the `kition` command, and `kition agent add claude` (or `codex`, `cursor`) lets that agent use the sixteen kits without the app, per the README
+- **Agent options in the app** — the docs, dated 22 December 2026, list Kition Cloud, OpenAI, DeepSeek, a custom endpoint, or an agent on your computer such as Codex, Claude Code, Gemini or Grok; they say Anthropic API keys cannot be connected in version 0.2.9
+- **SDK for developers** — `npm i @kition/sdk` embeds the editors in a web page or runs them headless; developer.kition.ai says the SDK needs no key and lists every feature as free
+- **Kition One** — a self-hosted team workspace with real-time co-editing; one.kition.ai says it is not open source
+- A dash means the README lists no view-only formats for that kit. The README marks no kit as a preview, and it calls the release a beta.
+- **Kition Desktop 0.2.9 is a free download for macOS, Windows and Linux.** [kition.ai/download](https://kition.ai/download) lists the installers and says the app is a beta with experimental Linux support and no mobile version; the same files are on [GitHub Releases](https://github.com/KitionAI/kition
+- `.dmg` from [kition.ai/download](https://kition.ai/download); macOS 11.0 or later
+- `.dmg` from [kition.ai/download](https://kition.ai/download); macOS 11.0 or later
+- `-setup.exe`; installs for your user account only
+- `.AppImage`, built on Ubuntu 22.04
+- `npm install -g @kition/cli`, see [developer.kition.ai](https://developer.kition.ai)
+- `npm i @kition/sdk`, see [developer.kition.ai](https://developer.kition.ai)
+- The latest release is **0.2.9**, published on 21 December 2026, and the last upstream update was the latest push on 23 December 2026, per [GitHub](https://github.com/KitionAI/kition/releases), read on 23 December 2026. The file types, system requirements and install notes come from the [install guid
+- These steps follow the [install guide](https://kition.ai/docs/install-kition), the [Set up AI guide](https://kition.ai/docs/configure-provider) and the [download page](https://kition.ai/download), read on 23 December 2026; PromptQuorum has not run them.
+- Pick the file for your system on kition.ai/download; on a Mac, Apple menu › About This Mac shows whether the chip is Apple silicon (M1 or later) or Intel. On macOS open the `.dmg` and drag Kition to Applications, on Windows run the `-setup.exe`, on Linux make the `.AppImage` executable with `chmod +
+- Start Kition and pick a workspace
+- The 0.2.9 release notes say the first launch offers a new workspace, a folder of yours or the sample workspace, and needs no sign-in or AI setup. A workspace is an ordinary folder on your computer.
+- Choose how to use AI, or skip it
+- The install guide lists four first-run answers: sign in to Kition Cloud, bring your own API key, continue without AI, or skip for now. According to the docs, the kits work without AI.
+- Optional: connect an agent you already use
+- Run `npm install -g @kition/cli`, then `kition agent add claude` (or `codex`, `cursor`). The docs say an agent on your computer keeps its own sign-in, model and bill, and that it sends what it reads to its own provider.
+- Press ⌘K on macOS, or Ctrl+K on Windows and Linux, per the download page.
+- According to the install guide, Kition checks for a new release about 30 seconds after it starts and then every six hours, and "Auto-check" in Settings › Updates turns this off.
+- According to [kition.ai/pricing](https://kition.ai/pricing), the desktop app has no paid feature tiers and hosted AI is charged by usage in credits. The dollar prices below are billed by the vendor in US dollars; PromptQuorum read them on 23 December 2026.
+- License: the [README](https://github.com/KitionAI/kition) says Kition Desktop, the sixteen kits and the Kition SDK are Apache-2.0; the [terms](https://kition.ai/terms) add that the Apache License does not grant rights to the Kition name or logo. PromptQuorum did not read each kit repository\'s own l
+- Kition Cloud credits: packs are $1 for 100, $5 for 500 and $19 for 2,000 credits, and the pricing page says packs never expire
+- Optional monthly compute: $9 a month for 600 credits or $19 a month for 1,600 credits, or $90 and $190 a year; the pricing page says you can cancel anytime
+- Your own key: the README says that with your own model provider you pay nothing to Kition; the provider charges its own rates
+- Refunds: the pricing page says "Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe."
+- Kition One: one.kition.ai says it is not open source and is free for up to 10 concurrent connections, then $240 per year for each additional connection
+- Files and AI: the README says you can edit locally without an account, and that with a remote AI model "its provider receives your prompts and may receive document content and attachments"
+- Analytics: the [privacy policy](https://kition.ai/privacy), dated 31 October 2026, says "Kition Desktop collects and sends no usage analytics, and there is no setting that turns them on"; the release notes for 0.2.5 (18 December 2026) say "The usage statistics switch is under Privacy, which says wha
+- Install ID: the README says update checks and sign-in carry an anonymous install ID, which you can turn off in Settings › Privacy; the policy says Google Analytics 4 and a Kition visitor cookie load on the website only after you accept the cookie banner
+- Security: the [security page](https://kition.ai/security) says AI provider keys are stored as plaintext files in Kition\'s application data, not encrypted and not in the operating-system keychain, that shell commands can pause for approval, and that there is no per-tool permission screen
+- Operator and law: no page PromptQuorum read names a company address or a country; the README says "Kition is made by one developer"
+- If a legal, compliance or data-residency decision depends on who runs Kition\'s hosted services, ask the project on [GitHub Discussions](https://github.com/KitionAI/kition/discussions) before relying on it.
+- Kition fits people who want one desktop app in which an agent edits real documents, spreadsheets and images, and who accept a beta release.
+- You want an AI agent to edit `.docx`, `.xlsx`, `.pptx`, PDF or `.psd` files through editors that show each step
+- You want Apache-2.0 software and are happy to bring your own model key or an agent you already use
+- You want to give Claude Code, Codex or Cursor the same editors through the `kition` command line
+- You want to embed editors in your own product through the SDK
+- You need a long-established, stable tool; the project calls this release a beta and Linux builds experimental
+- You need the app in Japanese, Korean or German; the download page lists six interface languages and none of these
+- You need a vendor that names a company, an address and a country
+- You need provider keys held in an operating-system keychain; the security page says Kition stores them as plaintext files
+- Kition is one of several open-source tools that let an AI agent change real files instead of only writing text. The first two below are closest in scope; the other four cover narrower domains. See the [Local AI Directory](/directory) for the full catalog.
+- **[GenOffice](https://genoffice.ai)** — per its [README](https://github.com/genspark-ai/genoffice), an Apache-2.0 desktop suite for real `.docx`, `.xlsx` and `.pptx` files that comes with an AI agent, a command line and an MCP server; Kition lists more kit types, including layered images, video, CAD
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** — per its README, an Apache-2.0 single-binary command-line tool that lets agents read, edit and create Word, Excel and PowerPoint files, with a built-in HTML renderer and MCP server; it is a command-line tool, while Kition is a desktop app with
+- **[Fablecut](https://fablecut.space)** — a browser video editor that AI agents can drive over MCP or REST, editing a single `project.json` timeline; narrower than Kition (video only) and needs no desktop install. See the [Fablecut review](/power-local-llm/fablecut-review).
+- **[CozyClay](https://cozyclay.org)** — a 3D previs studio that runs in the browser, with an MCP server for Claude, Cursor and other agents; comparable to Kition\'s Scene kit, but focused on 3D blocking and camera setup. See the [CozyClay review](/power-local-llm/cozyclay-review).
+- **[YoVoice](https://yovoice.leemysw.com)** — an Apache-2.0 desktop studio for speech, voice cloning and music with local models, exposing a CLI, HTTP API and MCP server; the same "agent drives a real tool" idea, applied to audio. See the [YoVoice review](/power-local-llm/yovoice-review).
+- **[PapersGPT](https://papersgpt.com)** — a Zotero plugin that chats with PDFs and research libraries, with an MCP server for Claude, Cursor and other agents; a narrower, research-focused alternative to Kition\'s PDF and document kits. See the [PapersGPT review](/power-local-llm/papersgpt-review).
+- This is not an exhaustive list of agent-driven editing tools; see the [Local AI Directory](/directory) for the regularly updated catalog, including the Kition entry.
+- Can I download Kition now?
+- According to kition.ai/download, yes: it lists installers for version 0.2.9 for macOS (Apple silicon and Intel), Windows x64 and Linux x64. The project calls the release a beta and Linux support experimental; PromptQuorum has not run the installers.
+- According to kition.ai/pricing, the desktop app and every kit have no paid feature tiers. Hosted AI through Kition Cloud is billed in credits, and a provider you connect charges its own rates.
+- Per the README, Claude Code, Codex, Cursor and any MCP client can use the kits through the `kition` command line. Inside the app, the docs list Kition Cloud, OpenAI, DeepSeek, custom endpoints and agents installed on your computer, and say Anthropic API keys cannot be connected in version 0.2.9.
+- The README says your files remain in a folder on your computer, and you can edit locally without an account. With a remote AI model, its provider receives your prompts and may receive document content and attachments; see Kition Pricing, License, and Privacy for the analytics statements.
+- Which interface languages does the desktop app offer?
+- The download page lists English, Simplified Chinese, French, Spanish, Brazilian Portuguese and Russian. Japanese, Korean and German are not on that list, although the kition.ai website itself offers them in its language menu.
+- Can Kition use a local model?
+- The docs list a custom provider that takes an endpoint address, a wire API and a key. PromptQuorum found no mention of Ollama or LM Studio on the pages it read and did not try a local model.
+- Official site: kits, download, pricing and docs links, read on 23 December 2026.
+- README, Apache-2.0 license, star count and latest push.
+- Release v0.2.9 of 21 December 2026 and its installer files.
+- https://kition.ai/download
+- Installers, beta and Linux notes, interface languages and the command palette shortcut.
+- https://kition.ai/docs/install-kition
+- Builds, system requirements, first launch and update schedule, dated 22 December 2026 by the vendor.
+- https://kition.ai/docs/configure-provider
+- Kition Cloud, own API key and local-agent options for version 0.2.9.
+- https://kition.ai/pricing
+- Free desktop app, credit packs, monthly compute and refund statement.
+- Data handling and analytics statements, dated 31 October 2026.
+- Open-source license note, data and liability statements, dated 2 December 2026.
+- https://kition.ai/security
+- Data storage, API key storage and agent approval statements.
+- https://kition.ai/changelog
+- Release notes for 0.2.0 to 0.2.9.
+- SDK, command line and pricing statements for developers.
+- Self-hosted team workspace, license and connection limits.
+- https://github.com/genspark-ai/genoffice
+- README used for the comparison section.
+- https://github.com/iOfficeAI/OfficeCLI
+- README used for the comparison section.
+- [Local AI Directory](/directory) — the full catalog of local AI tools this article belongs to, including Kition\'s directory entry.
+- [GenOffice Review](/power-local-llm/genoffice-review) — an open-source desktop office suite with a built-in AI agent for Word, Excel and PowerPoint files.
+- [Fablecut Review](/power-local-llm/fablecut-review) — a browser video editor that AI agents can drive over MCP or REST.
+- Entwickler und KI-Power-User, die wollen, dass ihr KI-Agent echte Dateien bearbeitet — Dokumente, Tabellen, Folien, PDFs, Bilder mit Ebenen, Video — statt nur Text zu erzeugen, sowie alle, die quelloffene Desktop-Tools für KI-Agenten vergleichen
+- Kition Rezension: 16 Editoren für Sie und Ihren KI-Agenten
+- Kition AI Rezension: 16 Open-Source-Editoren für Agenten
+- Kition ([kition.ai](https://kition.ai), Quellcode unter [github.com/KitionAI/kition](https://github.com/KitionAI/kition)) ist eine Desktop-App mit sechzehn Editoren, genannt Kits, für Dateien wie Word-Dokumente, Tabellen, Folien, PDFs, Bilder mit Ebenen, Video-Timelines und CAD-Zeichnungen. Laut REA
+- Kition AI Rezension nach GitHub, Website und Doku: Apache-2.0, 16 Editoren für KI-Agenten, Installer 0.2.9, optional bezahlte KI. Nicht getestet.
+- **Laut README (gelesen am 23. Dezember 2026) ist Kition eine kostenlose Desktop-App unter Apache-2.0 mit 16 Editoren, die Sie und ein KI-Agent an denselben Dateien nutzen.** Version 0.2.9 ist eine Beta, mit Installern für macOS, Windows und Linux.
+- Was ist Kition und was kostet es?
+- Laut kition.ai und README ist Kition eine quelloffene Desktop-App mit 16 Editoren für Dokumente, Tabellen, Folien, PDFs, Bilder, Video und mehr, die Sie und ein KI-Agent an denselben Dateien nutzen. Die Preisseite nennt keine kostenpflichtigen Funktionsstufen; gehostete KI über Kition Cloud wird nut
+- Lizenz: Laut README stehen Kition Desktop, die sechzehn Kits und das SDK unter Apache-2.0; Kition One, der Team-Server, hat eine eigene Lizenz
+- Aktivität: Das GitHub-Repository hat ${ST.de('kition')} Sterne; Version 0.2.9 erschien am 21. Dezember 2026, der letzte Push war am 23. Dezember 2026
+- Installer: macOS (Apple Silicon und Intel), Windows x64 und Linux x64 (experimentell), laut kition.ai/download
+- KI: Die Doku nennt Kition-Cloud-Credits, einen eigenen Schlüssel für OpenAI, DeepSeek oder einen eigenen Endpunkt oder einen Agenten, der schon auf Ihrem Rechner läuft
+- Betreiber: Laut README wird Kition von einem einzelnen Entwickler gemacht; keine von PromptQuorum gelesene Seite nennt ein Unternehmen oder ein Land
+- Laut README ist Kition eine kostenlose Desktop-App unter Apache-2.0 mit 16 Editoren, genannt Kits, die Sie und ein KI-Agent an denselben Dateien nutzen.
+- Sie öffnen ein Dokument, eine Tabelle, eine Foliensammlung, ein PDF oder ein Bild in einem Editor, und ein Agent ändert dieselbe Datei mit den eigenen Befehlen dieses Editors; laut README können Sie ihn direkt bearbeiten lassen und rückgängig machen oder zuerst einen Entwurf prüfen und dann übernehm
+- Version 0.2.9 erschien am 21. Dezember 2026 auf GitHub; das README nennt die Version eine Beta und die Linux-Builds experimentell
+- Laut README decken die sechzehn Kits Notizen, Tabellen, Boards, `.docx`, `.xlsx`, `.pptx`, PDF, HTML, `.psd`-Bilder mit Ebenen, Vektorgrafik, Layouts, Oberflächen-Entwürfe, Video, Motion Graphics, CAD-Zeichnungen und 3D-Szenen ab
+- Claude Code, Codex, Cursor und andere MCP-Clients können dieselben Kits laut README ohne die App über die Kommandozeile `kition` nutzen
+- Die Preisseite nennt für die Desktop-App keine kostenpflichtigen Funktionsstufen; gehostete KI ist optional und wird in Credits abgerechnet
+- Die Doku nennt Kition Cloud, OpenAI, DeepSeek, eigene Endpunkte und auf Ihrem Rechner installierte Agenten als KI-Optionen
+- Die Download-Seite nennt sechs Oberflächensprachen: Englisch, vereinfachtes Chinesisch, Französisch, Spanisch, brasilianisches Portugiesisch und Russisch
+- Das [GitHub-README](https://github.com/KitionAI/kition) nennt Kition „The open pro suite for AI“ und beschreibt es als sechzehn professionelle Editoren in einer kostenlosen Desktop-App, die Sie und Ihr KI-Agent an denselben Dateien nutzen. Jeder Editor ist ein Kit für eine Art von Datei, und die Dat
+- Kernidee: Laut README sagt jedes Kit dem Agenten, welche Befehle er ausführen darf, und der Agent führt dieselben Befehle aus wie der Editor am selben Dokument; die Schritte sehen Sie im Agenten-Bereich
+- Bearbeitungsmodi: Laut README ist „Edit directly“ der Standard und Sie können die Änderungen des Agenten rückgängig machen, während Sie bei „Draft first“ die Änderungen prüfen und dann übernehmen oder verwerfen
+- Protokoll: Agenten erreichen die Kits über das [Kit Harness Protocol](https://github.com/kitharness/kitharness) (KHP), das das README als neutrales Protokoll beschreibt, das jeder implementieren kann
+- Aktivität: Das GitHub-Repository hat ${ST.de('kition')} Sterne; das neueste Release ist v0.2.9 (21. Dezember 2026), und das letzte Upstream-Update war der jüngste Push am 23. Dezember 2026, laut GitHub, gelesen am 23. Dezember 2026
+- KI-Modell: Laut Doku funktioniert Kition auch ohne KI; der Agent braucht einen angebundenen Anbieter, Kition Cloud oder einen bereits auf Ihrem Rechner installierten Agenten
+- Betreiber: Laut README wird Kition von einem einzelnen Entwickler gemacht, und die Nutzungsbedingungen erwähnen den „registered jurisdiction“ von Kition, ohne ein Land zu nennen
+- Das Projekt nennt diese Version eine Beta. Die [Nutzungsbedingungen](https://kition.ai/terms) (Stand 2. Dezember 2026) schließen die Haftung für Datenverlust aus („data loss (back up!)“); sichern Sie wichtige Dateien daher separat.
+- Laut [README](https://github.com/KitionAI/kition) und [developer.kition.ai](https://developer.kition.ai) vereint Kition sechzehn Kits, einen eingebauten Agenten, eine Kommandozeile für andere Agenten und ein SDK für Entwickler. Die Tabelle unten nennt die Dateiformate, die das README für jedes Kit a
+- **Die vorhandene Datei bearbeiten** — laut README kann der Agent mit Ebenen in einer `.psd`, Formeln in einer `.xlsx`-Arbeitsmappe und Formaten in einem `.docx`-Dokument arbeiten, und Sie können das Ergebnis weiter bearbeiten und im Originalformat speichern
+- **Vollwertige Editoren** — laut README setzt Doc Seiten mit Spalten, Initialen und Fußnoten, Sheet berechnet Formeln und zeichnet Diagramme, Slide spielt Übergänge und Animationen ab, und PDF kommentiert und füllt Formulare aus
+- **Kition-Kommandozeile** — `npm install -g @kition/cli` liefert den Befehl `kition`, und `kition agent add claude` (oder `codex`, `cursor`) lässt diesen Agenten die sechzehn Kits ohne die App nutzen, laut README
+- **Agenten-Optionen in der App** — die Doku, datiert auf den 22. Dezember 2026, nennt Kition Cloud, OpenAI, DeepSeek, einen eigenen Endpunkt oder einen Agenten auf Ihrem Rechner wie Codex, Claude Code, Gemini oder Grok; Anthropic-API-Schlüssel lassen sich laut Doku in Version 0.2.9 nicht anbinden
+- **SDK für Entwickler** — `npm i @kition/sdk` bettet die Editoren in eine Webseite ein oder führt sie headless aus; developer.kition.ai gibt an, dass das SDK keinen Schlüssel braucht und alle Funktionen als kostenlos aufführt
+- **Kition One** — ein selbst gehosteter Team-Arbeitsbereich mit Echtzeit-Zusammenarbeit; one.kition.ai gibt an, dass er nicht quelloffen ist
+- Ein Strich bedeutet, dass das README für dieses Kit keine reinen Ansichtsformate nennt. Das README kennzeichnet kein Kit als Vorschau und nennt die Version eine Beta.
+- **Kition Desktop 0.2.9 ist ein kostenloser Download für macOS, Windows und Linux.** [kition.ai/download](https://kition.ai/download) listet die Installer auf und nennt die App eine Beta mit experimenteller Linux-Unterstützung und ohne mobile Version; dieselben Dateien liegen auf [GitHub Releases](ht
+- `.dmg` von [kition.ai/download](https://kition.ai/download); ab macOS 11.0
+- `.dmg` von [kition.ai/download](https://kition.ai/download); ab macOS 11.0
+- `-setup.exe`; installiert nur für Ihr Benutzerkonto
+- Linux x64 (experimentell)
+- `.AppImage`, gebaut unter Ubuntu 22.04
+- Kommandozeile für Agenten
+- `npm install -g @kition/cli`, siehe [developer.kition.ai](https://developer.kition.ai)
+- `npm i @kition/sdk`, siehe [developer.kition.ai](https://developer.kition.ai)
+- Das neueste Release ist **0.2.9**, erschienen am 21. Dezember 2026, und das letzte Upstream-Update war der jüngste Push am 23. Dezember 2026, laut [GitHub](https://github.com/KitionAI/kition/releases), gelesen am 23. Dezember 2026. Dateitypen, Systemvoraussetzungen und Installationshinweise stammen 
+- Diese Schritte folgen der [Installationsanleitung](https://kition.ai/docs/install-kition), der Anleitung [Set up AI](https://kition.ai/docs/configure-provider) und der [Download-Seite](https://kition.ai/download), gelesen am 23. Dezember 2026; PromptQuorum hat sie nicht ausgeführt.
+- Wählen Sie auf kition.ai/download die Datei für Ihr System; auf dem Mac zeigt Apple-Menü › Über diesen Mac, ob der Chip Apple Silicon (M1 oder neuer) oder Intel ist. Unter macOS öffnen Sie die `.dmg` und ziehen Kition in den Ordner „Programme“, unter Windows starten Sie die `-setup.exe`, unter Linux
+- Kition starten und einen Workspace wählen
+- Laut den Release-Notes zu 0.2.9 bietet der erste Start einen neuen Workspace, einen Ordner von Ihnen oder den Beispiel-Workspace an und braucht weder Anmeldung noch KI-Einrichtung. Ein Workspace ist ein gewöhnlicher Ordner auf Ihrem Rechner.
+- KI-Nutzung wählen oder überspringen
+- Die Installationsanleitung nennt vier Antworten beim ersten Start: bei Kition Cloud anmelden, einen eigenen API-Schlüssel nutzen, ohne KI fortfahren oder vorerst überspringen. Laut Doku funktionieren die Kits ohne KI.
+- Optional: einen vorhandenen Agenten anbinden
+- Führen Sie `npm install -g @kition/cli` aus, dann `kition agent add claude` (oder `codex`, `cursor`). Laut Doku behält ein Agent auf Ihrem Rechner seine eigene Anmeldung, sein eigenes Modell und seine eigene Rechnung und sendet, was er liest, an seinen eigenen Anbieter.
+- Drücken Sie ⌘K unter macOS oder Strg+K unter Windows und Linux, laut Download-Seite.
+- Laut Installationsanleitung sucht Kition etwa 30 Sekunden nach dem Start und danach alle sechs Stunden nach einem neuen Release; „Auto-check“ unter Settings › Updates schaltet das ab.
+- Laut [kition.ai/pricing](https://kition.ai/pricing) hat die Desktop-App keine kostenpflichtigen Funktionsstufen, und gehostete KI wird nutzungsabhängig in Credits abgerechnet. Die Dollar-Preise unten rechnet der Anbieter in US-Dollar ab; PromptQuorum hat sie am 23. Dezember 2026 gelesen. Preise in U
+- Lizenz: Laut [README](https://github.com/KitionAI/kition) stehen Kition Desktop, die sechzehn Kits und das Kition SDK unter Apache-2.0; die [Nutzungsbedingungen](https://kition.ai/terms) ergänzen, dass die Apache-Lizenz keine Rechte am Namen oder Logo von Kition gewährt. PromptQuorum hat die Lizenzd
+- Kition-Cloud-Credits: Pakete kosten $1 für 100, $5 für 500 und $19 für 2.000 Credits; laut Preisseite verfallen Pakete nie
+- Optionale monatliche Rechenleistung: $9 im Monat für 600 Credits oder $19 im Monat für 1.600 Credits, oder $90 und $190 im Jahr; laut Preisseite jederzeit kündbar
+- Eigener Schlüssel: Laut README zahlen Sie mit einem eigenen Modellanbieter nichts an Kition; der Anbieter berechnet seine eigenen Preise
+- Erstattung: Die Preisseite sagt „Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe.“ (Kition-Support mit der Kaufreferenz kontaktieren; die Berechtigung richtet sich nach den aktuellen Bedingungen und dem bei Stripe erf
+- Kition One: one.kition.ai gibt an, dass es nicht quelloffen und bis zu 10 gleichzeitige Verbindungen kostenlos ist, danach $240 pro Jahr für jede weitere Verbindung
+- Dateien und KI: Laut README können Sie lokal ohne Konto bearbeiten; bei einem Remote-KI-Modell erhält dessen Anbieter Ihre Prompts und möglicherweise Dokumentinhalte und Anhänge
+- Analyse: Die [Datenschutzerklärung](https://kition.ai/privacy), zuletzt aktualisiert am 31. Oktober 2026, sagt, Kition Desktop erfasse und sende keine Nutzungsanalysen und keine Einstellung schalte sie ein; die Release-Notes zu 0.2.5 (18. Dezember 2026) erwähnen dagegen einen Schalter für Nutzungsst
+- Install-ID: Laut README tragen Update-Prüfungen und Anmeldung eine anonyme Install-ID, die Sie unter Settings › Privacy abschalten können; laut Datenschutzerklärung laden Google Analytics 4 und ein Kition-Besuchercookie auf der Website erst nach Ihrer Zustimmung im Cookie-Banner
+- Sicherheit: Die [Sicherheitsseite](https://kition.ai/security) sagt, KI-Anbieter-Schlüssel liegen als Klartextdateien in den Anwendungsdaten von Kition, nicht verschlüsselt und nicht im Schlüsselbund des Betriebssystems, Shell-Befehle können auf eine Freigabe warten, und es gibt keinen Berechtigungs
+- Betreiber und Recht: Keine von PromptQuorum gelesene Seite nennt eine Firmenadresse oder ein Land; laut README wird Kition von einem einzelnen Entwickler gemacht
+- Wenn eine rechtliche, Compliance- oder Datenresidenz-Entscheidung davon abhängt, wer die gehosteten Dienste von Kition betreibt, fragen Sie das Projekt in den [GitHub Discussions](https://github.com/KitionAI/kition/discussions), bevor Sie sich darauf verlassen.
+- Kition passt zu Menschen, die eine Desktop-App suchen, in der ein Agent echte Dokumente, Tabellen und Bilder bearbeitet, und die eine Beta-Version akzeptieren.
+- ein KI-Agent `.docx`-, `.xlsx`-, `.pptx`-, PDF- oder `.psd`-Dateien in Editoren bearbeiten soll, die jeden Schritt zeigen
+- Sie Software unter Apache-2.0 wollen und gern einen eigenen Modellschlüssel oder einen vorhandenen Agenten mitbringen
+- Sie Claude Code, Codex oder Cursor über die Kommandozeile `kition` dieselben Editoren geben wollen
+- Sie Editoren über das SDK in ein eigenes Produkt einbetten wollen
+- Schauen Sie sich anderswo um, wenn
+- Sie ein lange etabliertes, stabiles Tool brauchen; das Projekt nennt diese Version eine Beta und die Linux-Builds experimentell
+- Sie die App auf Japanisch, Koreanisch oder Deutsch brauchen; die Download-Seite nennt sechs Oberflächensprachen, und keine davon gehört dazu
+- Sie einen Anbieter brauchen, der Unternehmen, Adresse und Land nennt
+- Sie Anbieter-Schlüssel im Schlüsselbund des Betriebssystems brauchen; laut Sicherheitsseite speichert Kition sie als Klartextdateien
+- Kition ist eines von mehreren quelloffenen Tools, mit denen ein KI-Agent echte Dateien ändert, statt nur Text zu schreiben. Die ersten beiden unten kommen im Umfang am nächsten; die anderen vier decken engere Bereiche ab. Den vollständigen Katalog finden Sie im [lokalen KI-Verzeichnis](/de/directory
+- **[GenOffice](https://genoffice.ai)** — laut [README](https://github.com/genspark-ai/genoffice) eine Desktop-Suite unter Apache-2.0, die native `.docx`-, `.xlsx`- und `.pptx`-Dateien mit einem KI-Agenten, einer Kommandozeile und einem MCP-Server öffnet und speichert; Kition nennt mehr Kit-Typen, dar
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** — laut README ein Kommandozeilen-Tool unter Apache-2.0 in einer einzigen Programmdatei, mit dem Agenten Word-, Excel- und PowerPoint-Dateien lesen, bearbeiten und erstellen, mit eingebautem HTML-Renderer und MCP-Server; es ist ein Kommandozeile
+- **[Fablecut](https://fablecut.space)** — ein Browser-Videoeditor, den KI-Agenten über MCP oder REST steuern können und der eine einzelne `project.json`-Timeline bearbeitet; enger als Kition (nur Video) und ohne Desktop-Installation. Siehe die [Fablecut Rezension](/de/power-local-llm/fablecut-review)
+- **[CozyClay](https://cozyclay.org)** — ein 3D-Previs-Studio im Browser mit MCP-Server für Claude, Cursor und andere Agenten; vergleichbar mit Kitions Scene-Kit, aber auf 3D-Blocking und Kamera-Setup ausgerichtet. Siehe die [CozyClay Rezension](/de/power-local-llm/cozyclay-review).
+- **[YoVoice](https://yovoice.leemysw.com)** — ein Desktop-Studio unter Apache-2.0 für Sprache, Stimmenklonung und Musik mit lokalen Modellen, mit CLI, HTTP-API und MCP-Server; dieselbe Idee „Agent steuert ein echtes Werkzeug“, angewandt auf Audio. Siehe die [YoVoice Rezension](/de/power-local-llm/yov
+- **[PapersGPT](https://papersgpt.com)** — ein Zotero-Plugin zum Chatten mit PDFs und Forschungsbibliotheken, mit MCP-Server für Claude, Cursor und andere Agenten; eine engere, auf Recherche ausgerichtete Alternative zu Kitions PDF- und Dokument-Kits. Siehe die [PapersGPT Rezension](/de/power-local-ll
+- Dies ist keine erschöpfende Liste agentengesteuerter Bearbeitungstools; den regelmäßig aktualisierten Katalog samt Kition-Eintrag finden Sie im [lokalen KI-Verzeichnis](/de/directory).
+- Kann ich Kition jetzt herunterladen?
+- Laut kition.ai/download ja: Die Seite listet Installer für Version 0.2.9 für macOS (Apple Silicon und Intel), Windows x64 und Linux x64 auf. Das Projekt nennt die Version eine Beta und die Linux-Unterstützung experimentell; PromptQuorum hat die Installer nicht ausgeführt.
+- Ist Kition wirklich kostenlos?
+- Laut kition.ai/pricing hat die Desktop-App samt allen Kits keine kostenpflichtigen Funktionsstufen. Gehostete KI über Kition Cloud wird in Credits abgerechnet, und ein angebundener Anbieter berechnet seine eigenen Preise.
+- Laut README können Claude Code, Codex, Cursor und jeder MCP-Client die Kits über die Kommandozeile `kition` nutzen. In der App nennt die Doku Kition Cloud, OpenAI, DeepSeek, eigene Endpunkte und auf Ihrem Rechner installierte Agenten und sagt, dass sich Anthropic-API-Schlüssel in Version 0.2.9 nicht
+- Laut README bleiben Ihre Dateien in einem Ordner auf Ihrem Rechner, und Sie können lokal ohne Konto bearbeiten. Bei einem Remote-KI-Modell erhält dessen Anbieter Ihre Prompts und möglicherweise Dokumentinhalte und Anhänge; die Aussagen zur Analyse stehen unter Kition: Preise, Lizenz und Datenschutz.
+- Welche Oberflächensprachen bietet die Desktop-App?
+- Die Download-Seite nennt Englisch, vereinfachtes Chinesisch, Französisch, Spanisch, brasilianisches Portugiesisch und Russisch. Deutsch, Japanisch und Koreanisch stehen nicht auf dieser Liste, obwohl die Website kition.ai selbst sie in ihrem Sprachmenü anbietet.
+- Kann Kition ein lokales Modell nutzen?
+- Die Doku nennt einen eigenen Anbieter, der eine Endpunktadresse, eine Wire-API und einen Schlüssel braucht. PromptQuorum fand auf den gelesenen Seiten keine Erwähnung von Ollama oder LM Studio und hat kein lokales Modell ausprobiert.
+- Offizielle Website: Links zu Kits, Download, Preisen und Doku, gelesen am 23. Dezember 2026.
+- README, Apache-2.0-Lizenz, Sternezahl und letzter Push.
+- Release v0.2.9 vom 21. Dezember 2026 und seine Installer-Dateien.
+- https://kition.ai/download
+- Installer, Beta- und Linux-Hinweise, Oberflächensprachen und Tastenkürzel der Befehlspalette.
+- https://kition.ai/docs/install-kition
+- Builds, Systemvoraussetzungen, erster Start und Update-Rhythmus, vom Anbieter auf den 22. Dezember 2026 datiert.
+- https://kition.ai/docs/configure-provider
+- Kition Cloud, eigener API-Schlüssel und lokale Agenten für Version 0.2.9.
+- https://kition.ai/pricing
+- Kostenlose Desktop-App, Credit-Pakete, monatliche Rechenleistung und Aussage zur Erstattung.
+- Aussagen zu Datenverarbeitung und Analyse, zuletzt aktualisiert am 31. Oktober 2026.
+- Kition Nutzungsbedingungen
+- Hinweis zur Open-Source-Lizenz, Aussagen zu Daten und Haftung, datiert auf den 2. Dezember 2026.
+- https://kition.ai/security
+- Aussagen zu Datenspeicherung, Speicherung von API-Schlüsseln und Freigaben für Agenten.
+- https://kition.ai/changelog
+- Release-Notes von 0.2.0 bis 0.2.9.
+- Aussagen zu SDK, Kommandozeile und Preisen für Entwickler.
+- Selbst gehosteter Team-Arbeitsbereich, Lizenz und Verbindungslimits.
+- https://github.com/genspark-ai/genoffice
+- README für den Vergleichsabschnitt.
+- https://github.com/iOfficeAI/OfficeCLI
+- README für den Vergleichsabschnitt.
+- [Lokales KI-Verzeichnis](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich Kitions Verzeichniseintrag.
+- [GenOffice Rezension](/de/power-local-llm/genoffice-review) — eine quelloffene Desktop-Office-Suite mit eingebautem KI-Agenten für Word-, Excel- und PowerPoint-Dateien.
+- [Fablecut Rezension](/de/power-local-llm/fablecut-review) — ein Browser-Videoeditor, den KI-Agenten über MCP oder REST steuern können.
+- [YoVoice Rezension](/de/power-local-llm/yovoice-review) — ein Desktop-Sprach- und Musikstudio unter Apache-2.0 mit CLI, HTTP-API und MCP-Server für KI-Agenten.
+- [PapersGPT Rezension](/de/power-local-llm/papersgpt-review) — ein Zotero-Plugin zum Chatten mit PDFs und Forschungsbibliotheken, mit MCP-Server für KI-Agenten.
+- Développeurs et utilisateurs avancés d\'IA qui veulent que leur agent IA modifie de vrais fichiers — documents, tableurs, diapositives, PDF, images en calques, vidéo — au lieu de seulement générer du texte, et toute personne qui compare des outils de bureau open source pour agents IA
+- Avis sur Kition : 16 éditeurs pour vous et votre agent IA
+- Avis sur Kition AI : 16 éditeurs open source pour agents
+- Kition ([kition.ai](https://kition.ai), code source sur [github.com/KitionAI/kition](https://github.com/KitionAI/kition)) est une application de bureau dotée de seize éditeurs, appelés kits, pour des fichiers comme les documents Word, les tableurs, les diapositives, les PDF, les images en calques, l
+- Avis sur Kition AI d\'après GitHub, son site et sa doc : app Apache-2.0, 16 éditeurs pour agents, installateurs 0.2.9, IA payante en option. Non testée.
+- **Selon son README (lu le 23 décembre 2026), Kition est une application de bureau gratuite sous Apache-2.0 avec 16 éditeurs que vous et un agent IA utilisez sur les mêmes fichiers.** La version 0.2.9 est une bêta, avec des installateurs pour macOS, Windows et Linux.
+- Qu\'est-ce que Kition et combien coûte-t-il ?
+- Selon kition.ai et son README, Kition est une application de bureau open source dotée de 16 éditeurs pour documents, tableurs, diapositives, PDF, images, vidéo et plus, que vous et un agent IA utilisez sur les mêmes fichiers. La page des tarifs ne liste aucun palier de fonctions payant ; l\'IA héber
+- Licence : selon le README, Kition Desktop, les seize kits et le SDK sont sous Apache-2.0 ; Kition One, le serveur d\'équipe, a sa propre licence
+- Activité : le dépôt GitHub compte ${ST.fr('kition')} étoiles ; la version 0.2.9 est parue le 21 décembre 2026 et le dernier push date du 23 décembre 2026
+- Installateurs : macOS (Apple silicon et Intel), Windows x64 et Linux x64 (expérimental), selon kition.ai/download
+- IA : la doc cite les crédits Kition Cloud, votre propre clé OpenAI, DeepSeek ou point d\'accès personnalisé, ou un agent déjà installé sur votre ordinateur
+- Exploitant : selon le README, Kition est réalisé par un seul développeur ; aucune page lue par PromptQuorum ne nomme une société ou un pays
+- À qui s\'adresse Kition ?
+- Selon son README, Kition est une application de bureau gratuite sous Apache-2.0 avec 16 éditeurs, appelés kits, que vous et un agent IA utilisez sur les mêmes fichiers.
+- Vous ouvrez un document, un tableur, une présentation, un PDF ou une image dans un éditeur, et un agent modifie ce même fichier avec les commandes propres à cet éditeur ; selon le README, vous pouvez le laisser modifier directement et annuler, ou relire d\'abord un brouillon puis le fusionner ou l\'
+- La version 0.2.9 a été publiée sur GitHub le 21 décembre 2026 ; le README la qualifie de bêta et indique que les versions Linux sont expérimentales
+- Selon le README, les seize kits couvrent notes, tableaux, tableaux blancs, `.docx`, `.xlsx`, `.pptx`, PDF, HTML, images `.psd` en calques, dessin vectoriel, mises en page, maquettes d\'interface, vidéo, motion design, plans CAO et scènes 3D
+- Claude Code, Codex, Cursor et d\'autres clients MCP peuvent utiliser les mêmes kits sans l\'application via la ligne de commande `kition`, selon le README
+- La page des tarifs ne liste aucun palier payant pour l\'application de bureau ; l\'IA hébergée est facultative et facturée en crédits
+- La doc cite Kition Cloud, OpenAI, DeepSeek, des points d\'accès personnalisés et des agents installés sur votre ordinateur comme options d\'IA
+- La page de téléchargement liste six langues d\'interface : anglais, chinois simplifié, français, espagnol, portugais brésilien et russe
+- Le [README GitHub](https://github.com/KitionAI/kition) présente Kition comme « The open pro suite for AI » et le décrit comme seize éditeurs professionnels dans une application de bureau gratuite, utilisés par vous et votre agent IA sur les mêmes fichiers. Chaque éditeur est un kit pour un type de f
+- Idée centrale : selon le README, chaque kit indique à l\'agent les commandes qu\'il peut exécuter, et l\'agent lance les mêmes commandes que l\'éditeur sur le même document ; vous voyez les étapes dans le panneau de l\'agent
+- Modes d\'édition : le README indique que « Edit directly » est le mode par défaut et que vous pouvez annuler les modifications de l\'agent, tandis que « Draft first » vous laisse relire les changements puis les fusionner ou les abandonner
+- Protocole : les agents atteignent les kits via le [Kit Harness Protocol](https://github.com/kitharness/kitharness) (KHP), que le README décrit comme un protocole neutre que chacun peut implémenter
+- Activité : le dépôt GitHub compte ${ST.fr('kition')} étoiles ; la dernière version est la v0.2.9 (21 décembre 2026) et la dernière mise à jour en amont est le push le plus récent du 23 décembre 2026, selon GitHub, lu le 23 décembre 2026
+- Modèle d\'IA : selon la doc, Kition fonctionne sans IA ; l\'agent a besoin d\'un fournisseur connecté, de Kition Cloud ou d\'un agent déjà installé sur votre ordinateur
+- Exploitant : selon le README, Kition est réalisé par un seul développeur, et les conditions d\'utilisation évoquent la « registered jurisdiction » de Kition sans nommer de pays
+- Le projet qualifie cette version de bêta. Les [conditions d\'utilisation](https://kition.ai/terms) (datées du 2 décembre 2026) excluent la responsabilité en cas de perte de données (« data loss (back up!) ») ; conservez donc des copies des fichiers importants.
+- D\'après le [README](https://github.com/KitionAI/kition) et [developer.kition.ai](https://developer.kition.ai), Kition réunit seize kits, un agent intégré, une ligne de commande pour d\'autres agents et un SDK pour développeurs. Le tableau ci-dessous liste les formats de fichier que le README indiqu
+- **Modifier le fichier existant** — selon le README, l\'agent peut travailler sur les calques d\'un `.psd`, les formules d\'un classeur `.xlsx` et les styles d\'un document `.docx`, et vous pouvez continuer à modifier le résultat et l\'enregistrer au format d\'origine
+- **Des éditeurs complets** — selon le README, Doc met en page avec colonnes, lettrines et notes de bas de page, Sheet calcule les formules et trace des graphiques, Slide joue transitions et animations, et PDF annote et remplit des formulaires
+- **Ligne de commande Kition** — `npm install -g @kition/cli` fournit la commande `kition`, et `kition agent add claude` (ou `codex`, `cursor`) permet à cet agent d\'utiliser les seize kits sans l\'application, selon le README
+- **Options d\'agent dans l\'application** — la doc, datée du 22 décembre 2026, cite Kition Cloud, OpenAI, DeepSeek, un point d\'accès personnalisé ou un agent présent sur votre ordinateur comme Codex, Claude Code, Gemini ou Grok ; elle indique que les clés d\'API Anthropic ne peuvent pas être connect
+- **SDK pour développeurs** — `npm i @kition/sdk` intègre les éditeurs dans une page web ou les exécute sans interface ; developer.kition.ai indique que le SDK n\'exige aucune clé et présente toutes les fonctions comme gratuites
+- **Kition One** — un espace d\'équipe auto-hébergé avec co-édition en temps réel ; one.kition.ai indique qu\'il n\'est pas open source
+- Un tiret signifie que le README ne liste aucun format en lecture seule pour ce kit. Le README ne présente aucun kit comme un aperçu et qualifie la version de bêta.
+- **Kition Desktop 0.2.9 se télécharge gratuitement pour macOS, Windows et Linux.** [kition.ai/download](https://kition.ai/download) liste les installateurs et indique que l\'application est en bêta, avec un support Linux expérimental et sans version mobile ; les mêmes fichiers figurent sur [GitHub Re
+- `.dmg` sur [kition.ai/download](https://kition.ai/download) ; macOS 11.0 ou plus
+- `.dmg` sur [kition.ai/download](https://kition.ai/download) ; macOS 11.0 ou plus
+- `-setup.exe` ; installation pour votre compte utilisateur seul
+- `.AppImage`, compilé sous Ubuntu 22.04
+- Ligne de commande pour agents
+- `npm install -g @kition/cli`, voir [developer.kition.ai](https://developer.kition.ai)
+- `npm i @kition/sdk`, voir [developer.kition.ai](https://developer.kition.ai)
+- La dernière version est la **0.2.9**, publiée le 21 décembre 2026, et la dernière mise à jour en amont est le push le plus récent du 23 décembre 2026, selon [GitHub](https://github.com/KitionAI/kition/releases), lu le 23 décembre 2026. Les types de fichiers, la configuration requise et les notes d\'
+- Ces étapes suivent le [guide d\'installation](https://kition.ai/docs/install-kition), le guide [Set up AI](https://kition.ai/docs/configure-provider) et la [page de téléchargement](https://kition.ai/download), lus le 23 décembre 2026 ; PromptQuorum ne les a pas exécutées.
+- Télécharger l\'installateur
+- Choisissez le fichier de votre système sur kition.ai/download ; sur Mac, menu Pomme › À propos de ce Mac indique si la puce est Apple silicon (M1 ou plus récente) ou Intel. Sous macOS, ouvrez le `.dmg` et glissez Kition dans Applications ; sous Windows, lancez le `-setup.exe` ; sous Linux, rendez le
+- Lancer Kition et choisir un espace de travail
+- Selon les notes de version 0.2.9, le premier lancement propose un nouvel espace de travail, un dossier de votre choix ou l\'espace d\'exemple, sans connexion ni configuration d\'IA. Un espace de travail est un dossier ordinaire de votre ordinateur.
+- Choisir comment utiliser l\'IA, ou s\'en passer
+- Le guide d\'installation liste quatre réponses au premier lancement : se connecter à Kition Cloud, utiliser votre propre clé d\'API, continuer sans IA ou passer pour l\'instant. Selon la doc, les kits fonctionnent sans IA.
+- Facultatif : connecter un agent que vous utilisez déjà
+- Exécutez `npm install -g @kition/cli`, puis `kition agent add claude` (ou `codex`, `cursor`). Selon la doc, un agent présent sur votre ordinateur garde sa propre connexion, son propre modèle et sa propre facture, et envoie ce qu\'il lit à son propre fournisseur.
+- Ouvrir la palette de commandes
+- Appuyez sur ⌘K sous macOS ou sur Ctrl+K sous Windows et Linux, selon la page de téléchargement.
+- Selon le guide d\'installation, Kition cherche une nouvelle version environ 30 secondes après son démarrage, puis toutes les six heures ; « Auto-check » dans Settings › Updates désactive cette vérification.
+- Selon [kition.ai/pricing](https://kition.ai/pricing), l\'application de bureau n\'a aucun palier de fonctions payant et l\'IA hébergée est facturée à l\'usage en crédits. Les prix en dollars ci-dessous sont facturés par l\'éditeur en dollars US ; PromptQuorum les a lus le 23 décembre 2026. Les prix 
+- Licence : selon le [README](https://github.com/KitionAI/kition), Kition Desktop, les seize kits et le SDK Kition sont sous Apache-2.0 ; les [conditions d\'utilisation](https://kition.ai/terms) précisent que la licence Apache ne confère aucun droit sur le nom ou le logo de Kition. PromptQuorum n\'a p
+- Crédits Kition Cloud : les packs coûtent $1 pour 100, $5 pour 500 et $19 pour 2 000 crédits, et la page des tarifs indique que les packs n\'expirent jamais
+- Puissance de calcul mensuelle facultative : $9 par mois pour 600 crédits ou $19 par mois pour 1 600 crédits, ou $90 et $190 par an ; la page des tarifs indique une résiliation possible à tout moment
+- Votre propre clé : selon le README, avec votre propre fournisseur de modèle vous ne payez rien à Kition ; le fournisseur applique ses propres tarifs
+- Remboursement : la page des tarifs dit « Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe. » (contactez le support de Kition avec la référence d\'achat ; l\'éligibilité suit les conditions en vigueur et l\'état du paie
+- Kition One : one.kition.ai indique qu\'il n\'est pas open source et qu\'il est gratuit jusqu\'à 10 connexions simultanées, puis $240 par an pour chaque connexion supplémentaire
+- Fichiers et IA : selon le README, vous pouvez modifier en local sans compte ; avec un modèle d\'IA distant, son fournisseur reçoit vos prompts et peut recevoir le contenu des documents et les pièces jointes
+- Mesure d\'audience : la [politique de confidentialité](https://kition.ai/privacy), mise à jour le 31 octobre 2026, dit que Kition Desktop ne collecte ni n\'envoie de statistiques d\'usage et qu\'aucun réglage ne les active ; les notes de version 0.2.5 (18 décembre 2026) mentionnent en revanche un co
+- Identifiant d\'installation : selon le README, les vérifications de mise à jour et la connexion transmettent un identifiant d\'installation anonyme, que vous pouvez désactiver dans Settings › Privacy ; selon la politique, Google Analytics 4 et un cookie visiteur Kition ne se chargent sur le site qu\
+- Sécurité : la [page sécurité](https://kition.ai/security) indique que les clés des fournisseurs d\'IA sont stockées en fichiers texte brut dans les données d\'application de Kition, ni chiffrées ni placées dans le trousseau du système, que les commandes shell peuvent attendre une validation et qu\'i
+- Exploitant et droit : aucune page lue par PromptQuorum ne donne une adresse de société ni un pays ; selon le README, Kition est réalisé par un seul développeur
+- Si une décision juridique, de conformité ou de résidence des données dépend de la personne qui exploite les services hébergés de Kition, posez la question au projet sur [GitHub Discussions](https://github.com/KitionAI/kition/discussions) avant de vous y fier.
+- À qui s\'adresse Kition ?
+- Kition convient à celles et ceux qui veulent une seule application de bureau où un agent modifie de vrais documents, tableurs et images, et qui acceptent une version bêta.
+- vous voulez qu\'un agent IA modifie des fichiers `.docx`, `.xlsx`, `.pptx`, PDF ou `.psd` dans des éditeurs qui montrent chaque étape
+- vous voulez un logiciel sous Apache-2.0 et apportez volontiers votre propre clé de modèle ou un agent existant
+- vous voulez donner à Claude Code, Codex ou Cursor les mêmes éditeurs via la ligne de commande `kition`
+- vous voulez intégrer des éditeurs dans votre propre produit grâce au SDK
+- vous avez besoin d\'un outil établi de longue date et stable ; le projet qualifie cette version de bêta et les versions Linux d\'expérimentales
+- vous avez besoin de l\'application en japonais, en coréen ou en allemand ; la page de téléchargement liste six langues d\'interface et aucune de celles-ci
+- vous avez besoin d\'un éditeur qui nomme une société, une adresse et un pays
+- vous avez besoin de clés de fournisseur conservées dans le trousseau du système ; selon la page sécurité, Kition les stocke en fichiers texte brut
+- Kition est l\'un des outils open source qui laissent un agent IA modifier de vrais fichiers au lieu de seulement écrire du texte. Les deux premiers ci-dessous sont les plus proches par leur périmètre ; les quatre autres couvrent des domaines plus étroits. Voir le [répertoire de l\'IA locale](/fr/dir
+- **[GenOffice](https://genoffice.ai)** — selon son [README](https://github.com/genspark-ai/genoffice), une suite de bureau sous Apache-2.0 qui ouvre et enregistre des fichiers `.docx`, `.xlsx` et `.pptx` natifs avec un agent IA, une ligne de commande et un serveur MCP ; Kition liste davantage de type
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** — selon son README, un outil en ligne de commande sous Apache-2.0, en un seul binaire, qui permet aux agents de lire, modifier et créer des fichiers Word, Excel et PowerPoint, avec un moteur de rendu HTML et un serveur MCP intégrés ; c\'est un 
+- **[Fablecut](https://fablecut.space)** — un éditeur vidéo dans le navigateur que des agents IA peuvent piloter via MCP ou REST, en modifiant une seule timeline `project.json` ; plus étroit que Kition (vidéo seulement) et sans installation de bureau. Voir l\'[avis sur Fablecut](/fr/power-local-llm/fa
+- **[CozyClay](https://cozyclay.org)** — un studio de prévisualisation 3D dans le navigateur, avec un serveur MCP pour Claude, Cursor et d\'autres agents ; comparable au kit Scene de Kition, mais centré sur le blocking 3D et la mise en place des caméras. Voir l\'[avis sur CozyClay](/fr/power-local-llm
+- **[YoVoice](https://yovoice.leemysw.com)** — un studio de bureau sous Apache-2.0 pour la voix, le clonage vocal et la musique avec des modèles locaux, avec CLI, API HTTP et serveur MCP ; la même idée d\'« agent qui pilote un vrai outil », appliquée à l\'audio. Voir l\'[avis sur YoVoice](/fr/power-lo
+- **[PapersGPT](https://papersgpt.com)** — un plugin Zotero qui dialogue avec des PDF et des bibliothèques de recherche, avec un serveur MCP pour Claude, Cursor et d\'autres agents ; une alternative plus étroite, tournée vers la recherche, aux kits PDF et document de Kition. Voir l\'[avis sur PapersGP
+- Cette liste n\'est pas exhaustive ; voir le [répertoire de l\'IA locale](/fr/directory) pour le catalogue mis à jour régulièrement, avec la fiche Kition.
+- Puis-je télécharger Kition maintenant ?
+- Selon kition.ai/download, oui : la page liste des installateurs de la version 0.2.9 pour macOS (Apple silicon et Intel), Windows x64 et Linux x64. Le projet qualifie la version de bêta et le support Linux d\'expérimental ; PromptQuorum n\'a pas exécuté les installateurs.
+- Kition est-il vraiment gratuit ?
+- Selon kition.ai/pricing, l\'application de bureau et chacun de ses kits n\'ont aucun palier de fonctions payant. L\'IA hébergée via Kition Cloud est facturée en crédits, et un fournisseur que vous connectez applique ses propres tarifs.
+- Selon le README, Claude Code, Codex, Cursor et tout client MCP peuvent utiliser les kits via la ligne de commande `kition`. Dans l\'application, la doc cite Kition Cloud, OpenAI, DeepSeek, des points d\'accès personnalisés et des agents installés sur votre ordinateur, et indique que les clés d\'API 
+- Selon le README, vos fichiers restent dans un dossier de votre ordinateur et vous pouvez modifier en local sans compte. Avec un modèle d\'IA distant, son fournisseur reçoit vos prompts et peut recevoir le contenu des documents et les pièces jointes ; les déclarations sur la mesure d\'audience figure
+- Quelles langues d\'interface l\'application de bureau propose-t-elle ?
+- La page de téléchargement liste l\'anglais, le chinois simplifié, le français, l\'espagnol, le portugais brésilien et le russe. L\'allemand, le japonais et le coréen ne figurent pas dans cette liste, alors que le site kition.ai les propose lui-même dans son menu de langues.
+- Kition peut-il utiliser un modèle local ?
+- La doc cite un fournisseur personnalisé qui demande une adresse de point d\'accès, une API de transport (wire API) et une clé. PromptQuorum n\'a trouvé aucune mention d\'Ollama ni de LM Studio dans les pages lues et n\'a pas essayé de modèle local.
+- Site officiel : liens vers les kits, le téléchargement, les tarifs et la doc, lu le 23 décembre 2026.
+- README, licence Apache-2.0, nombre d\'étoiles et dernier push.
+- Version v0.2.9 du 21 décembre 2026 et ses fichiers d\'installation.
+- https://kition.ai/download
+- Page de téléchargement de Kition
+- Installateurs, notes bêta et Linux, langues d\'interface et raccourci de la palette de commandes.
+- https://kition.ai/docs/install-kition
+- Builds, configuration requise, premier lancement et rythme des mises à jour, datés du 22 décembre 2026 par l\'éditeur.
+- https://kition.ai/docs/configure-provider
+- Kition Cloud, clé d\'API personnelle et agents locaux pour la version 0.2.9.
+- https://kition.ai/pricing
+- Application de bureau gratuite, packs de crédits, puissance de calcul mensuelle et déclaration de remboursement.
+- Déclarations sur le traitement des données et la mesure d\'audience, mises à jour le 31 octobre 2026.
+- Conditions d\'utilisation de Kition
+- Note sur la licence open source, déclarations sur les données et la responsabilité, datées du 2 décembre 2026.
+- https://kition.ai/security
+- Déclarations sur le stockage des données, des clés d\'API et les validations des agents.
+- https://kition.ai/changelog
+- Journal des modifications de Kition
+- Notes de version de 0.2.0 à 0.2.9.
+- Déclarations sur le SDK, la ligne de commande et les prix pour les développeurs.
+- Espace d\'équipe auto-hébergé, licence et limites de connexions.
+- https://github.com/genspark-ai/genoffice
+- README utilisé pour la section de comparaison.
+- https://github.com/iOfficeAI/OfficeCLI
+- README utilisé pour la section de comparaison.
+- [Répertoire de l\'IA locale](/fr/directory) — le catalogue complet des outils d\'IA locale dont fait partie cet article, avec la fiche Kition.
+- [Avis sur GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique open source pour poste de travail avec agent IA intégré pour les fichiers Word, Excel et PowerPoint.
+- [Avis sur Fablecut](/fr/power-local-llm/fablecut-review) — un éditeur vidéo dans le navigateur que des agents IA peuvent piloter via MCP ou REST.
+- [Avis sur YoVoice](/fr/power-local-llm/yovoice-review) — un studio de voix et de musique de bureau sous Apache-2.0 avec CLI, API HTTP et serveur MCP pour agents IA.
+- [Avis sur PapersGPT](/fr/power-local-llm/papersgpt-review) — un plugin Zotero qui dialogue avec des PDF et des bibliothèques de recherche, avec un serveur MCP pour agents IA.
+- AIエージェントに、テキスト生成だけでなく実際のファイル（文書、スプレッドシート、スライド、PDF、レイヤー付き画像、動画）を編集させたい開発者やAI上級ユーザー、およびAIエージェント向けのオープンソースのデスクトップツールを比較している方
+- Kitionレビュー：あなたとAIエージェントのための16のエディター
+- Kition AIレビュー：16のOSSエディター
+- Kition（[kition.ai](https://kition.ai)、ソースコードは[github.com/KitionAI/kition](https://github.com/KitionAI/kition)）は、Word文書、スプレッドシート、スライド、PDF、レイヤー付き画像、動画タイムライン、CAD図面などのファイル向けに、キットと呼ばれる16のエディターを備えたデスクトップアプリです。READMEによると、あなたとAIエージェントが同じファイルを同じコマンドで扱います。このレビューでは、機能、インストール方法、ライセンス・価格・プライバシーに関する記載、類似ツールとの位置づけ
+- Kition AIのレビュー。GitHub・公式サイト・ドキュメントに基づき、Apache-2.0のデスクトップアプリ、エージェント向け16エディター、0.2.9のインストーラーを整理。実際には試していません。
+- **READMEによると（2026年12月23日に読み取った内容）、Kitionは、あなたとAIエージェントが同じファイルを扱える16のエディターを備えた、Apache-2.0ライセンスの無料デスクトップアプリです。** バージョン0.2.9はベータ版で、macOS、Windows、Linux向けのインストーラーがあります。
+- kition.aiとREADMEによると、Kitionは文書、スプレッドシート、スライド、PDF、画像、動画などを扱う16のエディターを備えたオープンソースのデスクトップアプリで、あなたとAIエージェントが同じファイルを扱います。料金ページに有料の機能プランは載っていません。Kition Cloudのホスト型AIは、利用量に応じたクレジットで課金されます。
+- ライセンス：READMEによると、Kition Desktop、16のキット、SDKはApache-2.0で、チーム向けサーバーのKition Oneは別のライセンスです
+- 活動状況：GitHubリポジトリのスターは約${ST.ja('kition')}で、バージョン0.2.9は2026年12月21日に公開され、最新のプッシュは2026年12月23日です
+- インストーラー：kition.ai/downloadによると、macOS（Apple siliconとIntel）、Windows x64、Linux x64（実験的）があります
+- AI：ドキュメントには、Kition Cloudのクレジット、自分のOpenAIキー、DeepSeek、カスタムエンドポイント、またはパソコンにすでにあるエージェントが挙げられています
+- 運営者：READMEによると、Kitionは1人の開発者が作っています。PromptQuorumが読んだどのページにも、会社名や国は記載されていません
+- Kitionと他のAIエージェント向け編集ツールの比較
+- READMEによると、Kitionは、キットと呼ばれる16のエディターを備え、あなたとAIエージェントが同じファイルを扱えるApache-2.0ライセンスの無料デスクトップアプリです。
+- 文書、スプレッドシート、スライド、PDF、画像をエディターで開くと、エージェントがそのエディター固有のコマンドで同じファイルを変更します。READMEによると、直接編集して元に戻すこともできれば、先に下書きを確認してから統合または破棄することもできます。
+- バージョン0.2.9は2026年12月21日にGitHubで公開されました。READMEはベータ版と呼び、Linux向けビルドは実験的だとしています
+- READMEによると、16のキットはノート、表、ボード、`.docx`、`.xlsx`、`.pptx`、PDF、HTML、レイヤー付き`.psd`画像、ベクターグラフィックス、レイアウト、UIデザイン、動画、モーショングラフィックス、CAD図面、3Dシーンを扱います
+- READMEによると、Claude Code、Codex、CursorなどのMCPクライアントは、`kition`コマンドラインを通じて、アプリなしで同じキットを使えます
+- 料金ページにはデスクトップアプリの有料プランは載っていません。ホスト型AIは任意で、クレジットで課金されます
+- ドキュメントには、AIの選択肢としてKition Cloud、OpenAI、DeepSeek、カスタムエンドポイント、パソコン上のエージェントが挙げられています
+- ダウンロードページには6つのインターフェース言語（英語、簡体字中国語、フランス語、スペイン語、ブラジルポルトガル語、ロシア語）が挙げられています
+- [GitHubのREADME](https://github.com/KitionAI/kition)は、Kitionを「The open pro suite for AI」と呼び、あなたとAIエージェントが同じファイルを扱える、16のプロ向けエディターを備えた無料のデスクトップアプリだと説明しています。各エディターは1種類のファイル向けのキットで、READMEによると、ファイルはパソコン上のフォルダーに置かれたままです。
+- 基本の考え方：READMEによると、各キットがエージェントに実行できるコマンドを伝え、エージェントはエディターと同じコマンドを同じ文書に対して実行します。手順はエージェントパネルに表示されます
+- 編集モード：READMEによると、「Edit directly」が既定で、エージェントの編集は元に戻せます。「Draft first」では変更を確認してから統合または破棄できます
+- プロトコル：エージェントは[Kit Harness Protocol](https://github.com/kitharness/kitharness)（KHP）を通じてキットを利用します。READMEは、誰でも実装できる中立的なプロトコルだと説明しています
+- 活動状況：GitHubリポジトリのスターは約${ST.ja('kition')}です。最新リリースはv0.2.9（2026年12月21日）で、上流の最終更新は2026年12月23日の最新プッシュです（GitHub、2026年12月23日に読み取った内容）
+- AIモデル：ドキュメントによると、KitionはAIなしでも動きます。エージェントには、接続したプロバイダー、Kition Cloud、またはパソコンにすでにあるエージェントが必要です
+- 運営者：READMEによると、Kitionは1人の開発者が作っています。利用規約はKitionの「registered jurisdiction」に言及していますが、国は示していません
+- プロジェクトはこのバージョンをベータ版と呼んでいます。[利用規約](https://kition.ai/terms)（2026年12月2日付）はデータ損失について責任を負わないとしています（「data loss (back up!)」）。大切なファイルはバックアップしてください。
+- [README](https://github.com/KitionAI/kition)と[developer.kition.ai](https://developer.kition.ai)によると、Kitionは16のキット、内蔵エージェント、他のエージェント向けのコマンドライン、開発者向けSDKを組み合わせたものです。下の表は、READMEが各キットについて挙げているファイル形式です。
+- **すでにあるファイルを編集する**：READMEによると、エージェントは`.psd`のレイヤー、`.xlsx`ブックの数式、`.docx`文書のスタイルを扱えます。結果をさらに編集し、元の形式で保存できます
+- **本格的なエディター**：READMEによると、Docは段組み、ドロップキャップ、脚注付きのページをレイアウトし、Sheetは数式を計算してグラフを描き、Slideはトランジションとアニメーションを再生し、PDFは注釈の追加とフォームの入力ができます
+- **Kitionのコマンドライン**：`npm install -g @kition/cli`で`kition`コマンドが入り、`kition agent add claude`（または`codex`、`cursor`）を実行すると、そのエージェントがアプリなしで16のキットを使えます（README）
+- **アプリ内のエージェントの選択肢**：2026年12月22日付のドキュメントには、Kition Cloud、OpenAI、DeepSeek、カスタムエンドポイント、パソコン上のCodex・Claude Code・Gemini・Grokなどのエージェントが挙げられています。バージョン0.2.9ではAnthropicのAPIキーは接続できないとされています
+- **開発者向けSDK**：`npm i @kition/sdk`でエディターをWebページに埋め込むか、画面なしで実行できます。developer.kition.aiによると、SDKにキーは不要で、すべての機能が無料と記載されています
+- **Kition One**：リアルタイム共同編集ができる、チーム向けのセルフホスト型ワークスペースです。one.kition.aiはオープンソースではないとしています
+- ダッシュは、READMEがそのキットの閲覧のみの形式を挙げていないことを示します。READMEはどのキットもプレビュー版とはしておらず、バージョンをベータ版と呼んでいます。
+- **Kition Desktop 0.2.9は、macOS、Windows、Linux向けの無料ダウンロードです。** [kition.ai/download](https://kition.ai/download)にインストーラーが並び、ベータ版でLinuxは実験的、モバイル版はないと記載されています。同じファイルは[GitHub Releases](https://github.com/KitionAI/kition/releases)にもあります。
+- [kition.ai/download](https://kition.ai/download)の`.dmg`、macOS 11.0以降
+- [kition.ai/download](https://kition.ai/download)の`.dmg`、macOS 11.0以降
+- `-setup.exe`、自分のユーザーアカウントのみにインストール
+- `.AppImage`、Ubuntu 22.04でビルド
+- `npm install -g @kition/cli`、[developer.kition.ai](https://developer.kition.ai)参照
+- `npm i @kition/sdk`、[developer.kition.ai](https://developer.kition.ai)参照
+- 最新リリースは2026年12月21日公開の**0.2.9**で、上流の最終更新は2026年12月23日の最新プッシュです（[GitHub](https://github.com/KitionAI/kition/releases)、2026年12月23日に読み取った内容）。ファイルの種類、システム要件、インストールの注意点は、提供元が2026年12月22日付とする[インストールガイド](https://kition.ai/docs/install-kition)に基づきます。PromptQuorumはインストーラーをダウンロードも実行もしておらず、コード署名も確認していません。
+- 以下の手順は、2026年12月23日に読み取った[インストールガイド](https://kition.ai/docs/install-kition)、[Set up AIガイド](https://kition.ai/docs/configure-provider)、[ダウンロードページ](https://kition.ai/download)に基づきます。PromptQuorumは実行していません。
+- kition.ai/downloadでお使いのシステム用のファイルを選びます。Macでは、Appleメニュー › このMacについてで、チップがApple silicon（M1以降）かIntelかを確認できます。macOSでは`.dmg`を開いてKitionをアプリケーションにドラッグし、Windowsでは`-setup.exe`を実行し、Linuxでは`chmod +x Kition*.AppImage`で`.AppImage`を実行可能にしてから起動します。
+- バージョン0.2.9のリリースノートによると、初回起動では新しいワークスペース、自分のフォルダー、サンプルワークスペースから選べ、サインインやAIの設定は不要です。ワークスペースは、パソコン上の通常のフォルダーです。
+- インストールガイドは、初回起動時の4つの選択肢を挙げています。Kition Cloudにサインイン、自分のAPIキーを使う、AIなしで続ける、今はスキップする、です。ドキュメントによると、キットはAIなしでも動きます。
+- `npm install -g @kition/cli`を実行し、続けて`kition agent add claude`（または`codex`、`cursor`）を実行します。ドキュメントによると、パソコン上のエージェントは独自のログイン、モデル、請求をそのまま使い、読み取った内容を独自のプロバイダーに送ります。
+- ダウンロードページによると、macOSでは⌘K、WindowsとLinuxではCtrl+Kを押します。
+- インストールガイドによると、Kitionは起動の約30秒後に新バージョンを確認し、その後は6時間ごとに確認します。Settings › Updatesの「Auto-check」でオフにできます。
+- [kition.ai/pricing](https://kition.ai/pricing)によると、デスクトップアプリに有料の機能プランはなく、ホスト型AIは利用量に応じてクレジットで課金されます。以下のドル建て価格は提供元が米ドルで請求するもので、PromptQuorumは2026年12月23日に読み取りました。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- ライセンス：[README](https://github.com/KitionAI/kition)によると、Kition Desktop、16のキット、Kition SDKはApache-2.0です。[利用規約](https://kition.ai/terms)は、Apacheライセンスにより、Kitionの名称やロゴの権利は与えられないと補足しています。PromptQuorumは各キットのリポジトリのライセンスファイルは読んでいません
+- Kition Cloudのクレジット：パックは100クレジットが$1、500クレジットが$5、2,000クレジットが$19で、料金ページによるとパックは失効しません
+- 任意の月額コンピュート：600クレジットが月$9、1,600クレジットが月$19、または年$90・年$190です。料金ページによると、いつでも解約できます
+- 自分のキー：READMEによると、自分のモデルプロバイダーを使えばKitionには何も支払いません。プロバイダーが独自の料金を請求します
+- 返金：料金ページには「Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe.」とあります（購入番号を添えてKitionのサポートに連絡してください。可否は現行の規約とStripeに記録された支払い状況に従います）
+- Kition One：one.kition.aiはオープンソースではなく、同時接続10件まで無料で、それを超える1接続につき年$240としています
+- ファイルとAI：READMEによると、アカウントなしでローカル編集ができます。リモートのAIモデルを使うと、そのプロバイダーにプロンプトが送られ、文書の内容や添付ファイルも送られる場合があります
+- 利用状況の分析：2026年10月31日に最終更新された[プライバシーポリシー](https://kition.ai/privacy)は、Kition Desktopは利用状況の分析を送信せず、オンにする設定もないとしています。一方、バージョン0.2.5（2026年12月18日）のリリースノートには、Privacyの下に利用統計のスイッチがあると書かれています。PromptQuorumはこの2つを突き合わせられませんでした。Settings › Privacyを確認してください
+- インストールID：READMEによると、更新確認とサインインには匿名のインストールIDが含まれ、Settings › Privacyでオフにできます。ポリシーによると、Googleアナリティクス4とKitionの訪問者Cookieは、Webサイトでクッキーバナーに同意した後にのみ読み込まれます
+- セキュリティ：[セキュリティページ](https://kition.ai/security)によると、AIプロバイダーのキーはKitionのアプリデータ内に暗号化なしのプレーンテキストファイルとして保存され、OSのキーチェーンには入りません。シェルコマンドは承認待ちにできますが、ツールごとの権限画面はありません
+- 運営者と準拠法：PromptQuorumが読んだどのページにも、会社の住所や国は記載されていません。READMEによると、Kitionは1人の開発者が作っています
+- Kitionのホスト型サービスの運営者が誰かによって、法務、コンプライアンス、データ所在地の判断が左右される場合は、頼る前に[GitHub Discussions](https://github.com/KitionAI/kition/discussions)でプロジェクトに確認してください。
+- Kitionは、エージェントが実際の文書、スプレッドシート、画像を編集するデスクトップアプリがほしく、ベータ版でも構わない方に向いています。
+- AIエージェントに`.docx`、`.xlsx`、`.pptx`、PDF、`.psd`ファイルを、各手順が見えるエディターで編集させたい
+- Apache-2.0ライセンスのソフトウェアがよく、自分のモデルキーやすでに使っているエージェントを持ち込める
+- Claude Code、Codex、Cursorに、`kition`コマンドラインで同じエディターを使わせたい
+- 長く使われて安定したツールが必要です。プロジェクトはこのバージョンをベータ版、Linux向けビルドを実験的と呼んでいます
+- 日本語、韓国語、ドイツ語のアプリ画面が必要です。ダウンロードページが挙げる6つのインターフェース言語に、この3つは含まれていません
+- プロバイダーのキーをOSのキーチェーンに保存したい。セキュリティページによると、Kitionはキーをプレーンテキストファイルに保存します
+- Kitionと他のAIエージェント向け編集ツールの比較
+- Kitionは、AIエージェントがテキストを書くだけでなく実際のファイルを変更できるようにするオープンソースツールの1つです。下の最初の2つは範囲が最も近く、残りの4つはより限られた領域を扱います。全体のカタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[GenOffice](https://genoffice.ai)**：[README](https://github.com/genspark-ai/genoffice)によると、AIエージェント、コマンドライン、MCPサーバーを備え、ネイティブの`.docx`、`.xlsx`、`.pptx`ファイルを開いて保存できるApache-2.0のデスクトップスイートです。Kitionは、レイヤー付き画像、動画、CAD、3Dシーンなど、より多くの種類のキットを挙げています。[GenOfficeのレビュー](/ja/power-local-llm/genoffice-review)をご覧ください。
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)**：READMEによると、エージェントがWord、Excel、PowerPointのファイルを読み取り、編集し、作成できる、単一バイナリのApache-2.0のコマンドラインツールで、HTMLレンダラーとMCPサーバーを内蔵しています。コマンドラインツールであり、Kitionはエディターを備えたデスクトップアプリです。PromptQuorumは試していません。
+- **[Fablecut](https://fablecut.space)**：AIエージェントがMCPまたはREST経由で操作できるブラウザー上の動画エディターで、1つの`project.json`タイムラインを編集します。Kitionより範囲が狭く（動画のみ）、デスクトップへのインストールは不要です。[Fablecutのレビュー](/ja/power-local-llm/fablecut-review)をご覧ください。
+- **[CozyClay](https://cozyclay.org)**：Claude、Cursorなどのエージェント向けMCPサーバーを備えた、ブラウザー上の3Dプレビズスタジオです。KitionのSceneキットに近いものの、3Dのブロッキングとカメラ設定に重点があります。[CozyClayのレビュー](/ja/power-local-llm/cozyclay-review)をご覧ください。
+- **[YoVoice](https://yovoice.leemysw.com)**：ローカルモデルで音声、ボイスクローン、音楽を扱うApache-2.0のデスクトップスタジオで、CLI、HTTP API、MCPサーバーを備えます。「エージェントが実際のツールを操作する」という同じ考え方を音声に当てはめたものです。[YoVoiceのレビュー](/ja/power-local-llm/yovoice-review)をご覧ください。
+- **[PapersGPT](https://papersgpt.com)**：PDFや研究ライブラリと対話できるZoteroプラグインで、Claude、Cursorなどのエージェント向けMCPサーバーを備えます。KitionのPDF・文書キットに比べ、範囲が狭く研究向けの選択肢です。[PapersGPTのレビュー](/ja/power-local-llm/papersgpt-review)をご覧ください。
+- これはエージェント向け編集ツールを網羅した一覧ではありません。定期的に更新されるカタログは、Kitionの掲載ページを含む[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- kition.ai/downloadによると、はい。ページには、macOS（Apple siliconとIntel）、Windows x64、Linux x64向けのバージョン0.2.9のインストーラーが並んでいます。プロジェクトはこのバージョンをベータ版、Linux対応を実験的と呼んでいます。PromptQuorumはインストーラーを実行していません。
+- kition.ai/pricingによると、デスクトップアプリとすべてのキットに有料の機能プランはありません。Kition Cloudのホスト型AIはクレジットで課金され、接続したプロバイダーは独自の料金を請求します。
+- Kitionで使えるAIエージェントはどれですか？
+- READMEによると、Claude Code、Codex、Cursor、そして任意のMCPクライアントが、`kition`コマンドラインを通じてキットを使えます。アプリ内では、ドキュメントにKition Cloud、OpenAI、DeepSeek、カスタムエンドポイント、パソコン上のエージェントが挙げられており、バージョン0.2.9ではAnthropicのAPIキーは接続できないとされています。
+- READMEによると、ファイルはパソコン上のフォルダーに置かれたままで、アカウントなしでローカル編集ができます。リモートのAIモデルを使うと、そのプロバイダーにプロンプトが送られ、文書の内容や添付ファイルも送られる場合があります。利用状況の分析に関する記載は「価格・ライセンス・プライバシー」にあります。
+- ダウンロードページが挙げるインターフェース言語は、英語、簡体字中国語、フランス語、スペイン語、ブラジルポルトガル語、ロシア語で、日本語、韓国語、ドイツ語は含まれていません。ただし、kition.aiのWebサイト自体は、言語メニューに日本語、韓国語、ドイツ語を挙げています。
+- ドキュメントには、エンドポイントのURL、wire API、キーを求めるカスタムプロバイダーが挙げられています。PromptQuorumが読んだページにはOllamaもLM Studioも出てこず、ローカルモデルは試していません。
+- 公式サイト：キット、ダウンロード、価格、ドキュメントへのリンク（2026年12月23日に読み取った内容）。
+- README、Apache-2.0ライセンス、スター数、最新のプッシュ。
+- 2026年12月21日のv0.2.9リリースとそのインストールファイル。
+- https://kition.ai/download
+- インストーラー、ベータ版とLinuxに関する注意、インターフェース言語、コマンドパレットのショートカット。
+- https://kition.ai/docs/install-kition
+- ビルド、システム要件、初回起動、更新間隔（提供元による2026年12月22日付）。
+- https://kition.ai/docs/configure-provider
+- バージョン0.2.9のKition Cloud、自分のAPIキー、ローカルエージェント。
+- https://kition.ai/pricing
+- 無料のデスクトップアプリ、クレジットパック、月額コンピュート、返金に関する記載。
+- データの扱いと利用状況の分析に関する記載（2026年10月31日更新）。
+- オープンソースライセンスに関する補足と、データと責任に関する記載（2026年12月2日付）。
+- https://kition.ai/security
+- データ保存、APIキー、エージェントの承認に関する記載。
+- https://kition.ai/changelog
+- SDK、コマンドライン、開発者向け価格に関する記載。
+- セルフホスト型のチームワークスペース、ライセンス、接続数の上限。
+- https://github.com/genspark-ai/genoffice
+- https://github.com/iOfficeAI/OfficeCLI
+- [ローカルAIディレクトリ](/ja/directory)：この記事が属するローカルAIツールの完全なカタログで、Kitionの掲載ページもあります。
+- [GenOfficeのレビュー](/ja/power-local-llm/genoffice-review)：Word、Excel、PowerPointファイル向けのAIエージェントを内蔵した、オープンソースのデスクトップオフィススイート。
+- [Fablecutのレビュー](/ja/power-local-llm/fablecut-review)：AIエージェントがMCPまたはREST経由で操作できる、ブラウザー上の動画エディター。
+- [YoVoiceのレビュー](/ja/power-local-llm/yovoice-review)：CLI、HTTP API、AIエージェント向けMCPサーバーを備えた、Apache-2.0のデスクトップ音声・音楽スタジオ。
+- [PapersGPTのレビュー](/ja/power-local-llm/papersgpt-review)：PDFや研究ライブラリと対話でき、AIエージェント向けMCPサーバーを備えたZoteroプラグイン。
+- 希望 AI 智能体不只是生成文字，而是直接编辑真实文件（文档、电子表格、幻灯片、PDF、分层图片、视频）的开发者和 AI 进阶用户，以及正在比较面向 AI 智能体的开源桌面工具的读者
+- Kition 点评：为您和 AI 智能体准备的 16 个编辑器
+- Kition AI 点评：16 个开源智能体编辑器
+- Kition（[kition.ai](https://kition.ai)，源代码见 [github.com/KitionAI/kition](https://github.com/KitionAI/kition)）是一款桌面应用，内置 16 个称为 kit（套件）的编辑器，可处理 Word 文档、电子表格、幻灯片、PDF、分层图片、视频时间线和 CAD 图纸等文件。根据其 README，您和 AI 智能体用相同的命令处理相同的文件。本点评涵盖它的功能、安装方式、许可证、价格与隐私说明，以及它与同类工具的关系。PromptQuorum 没有亲自实测该应用；所有内容均来自参考来源中列出的页面，读
+- Kition AI 点评：依据 GitHub、官网和文档，介绍 Apache-2.0 桌面应用、面向智能体的 16 个编辑器、0.2.9 安装包与可选的付费 AI。PromptQuorum 未实测。
+- **根据其 README（读取于 2026 年 12 月 23 日），Kition 是一款免费、采用 Apache-2.0 许可的桌面应用，内置 16 个编辑器，您和 AI 智能体可以处理相同的文件。** 0.2.9 版为测试版，提供 macOS、Windows 和 Linux 安装包。
+- 根据 kition.ai 和其 README，Kition 是一款开源桌面应用，内置 16 个编辑器，可处理文档、电子表格、幻灯片、PDF、图片、视频等，您和 AI 智能体处理相同的文件。定价页没有列出付费功能档；通过 Kition Cloud 使用的托管 AI 按用量以积分计费。
+- 许可证：根据 README，Kition Desktop、16 个 kit 和 SDK 采用 Apache-2.0 许可；团队服务器 Kition One 有自己的许可证
+- 活跃度：GitHub 仓库约有 ${ST.zh('kition')} 个星标；0.2.9 版发布于 2026 年 12 月 21 日，最近一次推送是 2026 年 12 月 23 日
+- 安装包：根据 kition.ai/download，提供 macOS（Apple 芯片和 Intel）、Windows x64 和 Linux x64（实验性）
+- AI：文档列出 Kition Cloud 积分、您自己的 OpenAI 密钥、DeepSeek、自定义端点，或您电脑上已有的智能体
+- 运营者：根据 README，Kition 由一名开发者开发；PromptQuorum 读取的页面都没有给出公司名称或国家
+- 根据其 README，Kition 是一款免费、采用 Apache-2.0 许可的桌面应用，内置 16 个称为 kit 的编辑器，您和 AI 智能体可以处理相同的文件。
+- 您在编辑器中打开文档、电子表格、幻灯片、PDF 或图片，智能体用该编辑器自己的命令修改同一个文件；根据 README，您可以让它直接编辑并随时撤销，也可以先查看草稿，再合并或丢弃。
+- 0.2.9 版于 2026 年 12 月 21 日发布在 GitHub；README 称其为测试版，并说明 Linux 构建是实验性的
+- 根据 README，16 个 kit 涵盖笔记、表格、白板、`.docx`、`.xlsx`、`.pptx`、PDF、HTML、分层 `.psd` 图片、矢量图形、版面、界面设计、视频、动态图形、CAD 图纸和 3D 场景
+- 根据 README，Claude Code、Codex、Cursor 等 MCP 客户端可以通过 `kition` 命令行，在不使用应用的情况下调用相同的 kit
+- 定价页没有列出桌面应用的付费档；托管 AI 是可选的，按积分计费
+- 文档列出 Kition Cloud、OpenAI、DeepSeek、自定义端点和电脑上已有的智能体，作为 AI 选项
+- 下载页列出六种界面语言：英语、简体中文、法语、西班牙语、巴西葡萄牙语和俄语
+- [GitHub README](https://github.com/KitionAI/kition) 称 Kition 为 “The open pro suite for AI”，并将其描述为一款免费的桌面应用，内置 16 个专业编辑器，您和 AI 智能体可以处理相同的文件。每个编辑器是针对一种文件类型的 kit；根据 README，文件保留在您电脑上的文件夹中。
+- 核心思路：根据 README，每个 kit 告诉智能体它可以运行哪些命令，智能体对同一份文档运行与编辑器相同的命令；每一步都显示在智能体面板中
+- 编辑模式：README 称 “Edit directly” 是默认模式，您可以撤销智能体的编辑；“Draft first” 则让您先查看更改，再合并或丢弃
+- 协议：智能体通过 [Kit Harness Protocol](https://github.com/kitharness/kitharness)（KHP）调用 kit；README 称它是任何人都可以实现的中立协议
+- 活跃度：GitHub 仓库约有 ${ST.zh('kition')} 个星标；最新版本是 v0.2.9（2026 年 12 月 21 日），上游最近一次更新是 2026 年 12 月 23 日的最新推送（GitHub，读取于 2026 年 12 月 23 日）
+- AI 模型：根据文档，Kition 不用 AI 也能运行；智能体需要您连接的服务商、Kition Cloud，或电脑上已有的智能体
+- 运营者：根据 README，Kition 由一名开发者开发；服务条款提到 Kition 的 “registered jurisdiction”，但没有写明国家
+- 项目称此版本为测试版。[服务条款](https://kition.ai/terms)（2026 年 12 月 2 日）排除了数据丢失的责任（“data loss (back up!)”）；请备份重要文件。
+- 根据 [README](https://github.com/KitionAI/kition) 和 [developer.kition.ai](https://developer.kition.ai)，Kition 由 16 个 kit、内置智能体、面向其他智能体的命令行和面向开发者的 SDK 组成。下表列出了 README 为每个 kit 给出的文件格式。
+- **编辑您已有的文件**：根据 README，智能体可以处理 `.psd` 的图层、`.xlsx` 工作簿的公式和 `.docx` 文档的样式；您可以继续编辑结果，并以原格式保存
+- **完整的编辑器**：根据 README，Doc 可排版带分栏、首字下沉和脚注的页面，Sheet 可计算公式并绘制图表，Slide 可播放切换和动画，PDF 可添加批注并填写表单
+- **Kition 命令行**：`npm install -g @kition/cli` 提供 `kition` 命令，运行 `kition agent add claude`（或 `codex`、`cursor`）后，该智能体无需应用即可使用 16 个 kit（README）
+- **应用内的智能体选项**：2026 年 12 月 22 日的文档列出 Kition Cloud、OpenAI、DeepSeek、自定义端点，以及电脑上的 Codex、Claude Code、Gemini 或 Grok 等智能体；文档称 0.2.9 版无法连接 Anthropic API 密钥
+- **开发者 SDK**：`npm i @kition/sdk` 可将编辑器嵌入网页，或无界面运行；developer.kition.ai 称 SDK 无需密钥，并将所有功能标为免费
+- **Kition One**：支持实时共同编辑的自托管团队工作区；one.kition.ai 称它不是开源的
+- 破折号表示 README 没有列出该 kit 的仅查看格式。README 没有把任何 kit 标为预览版，并称此版本为测试版。
+- **Kition Desktop 0.2.9 可免费下载，支持 macOS、Windows 和 Linux。** [kition.ai/download](https://kition.ai/download) 列出了安装包，并说明该应用为测试版，Linux 支持是实验性的，没有移动版；相同的文件也在 [GitHub Releases](https://github.com/KitionAI/kition/releases) 上。
+- [kition.ai/download](https://kition.ai/download) 的 `.dmg`，macOS 11.0 或更高
+- [kition.ai/download](https://kition.ai/download) 的 `.dmg`，macOS 11.0 或更高
+- `.AppImage`，在 Ubuntu 22.04 上构建
+- `npm install -g @kition/cli`，见 [developer.kition.ai](https://developer.kition.ai)
+- `npm i @kition/sdk`，见 [developer.kition.ai](https://developer.kition.ai)
+- 最新版本是 2026 年 12 月 21 日发布的 **0.2.9**，上游最近一次更新是 2026 年 12 月 23 日的最新推送（[GitHub](https://github.com/KitionAI/kition/releases)，读取于 2026 年 12 月 23 日）。文件类型、系统要求和安装说明来自[安装指南](https://kition.ai/docs/install-kition)，厂商标注日期为 2026 年 12 月 22 日。PromptQuorum 没有下载或运行安装包，也没有检查其代码签名。
+- 以下步骤依据读取于 2026 年 12 月 23 日的[安装指南](https://kition.ai/docs/install-kition)、[Set up AI 指南](https://kition.ai/docs/configure-provider)和[下载页](https://kition.ai/download)；PromptQuorum 没有运行过这些步骤。
+- 在 kition.ai/download 选择适合您系统的文件；在 Mac 上，苹果菜单 › 关于本机会显示芯片是 Apple 芯片（M1 或更新）还是 Intel。macOS 上打开 `.dmg` 并将 Kition 拖到“应用程序”，Windows 上运行 `-setup.exe`，Linux 上用 `chmod +x Kition*.AppImage` 使 `.AppImage` 可执行后运行。
+- 根据 0.2.9 版的发布说明，首次启动可以选择新工作区、您自己的文件夹或示例工作区，无需登录或配置 AI。工作区就是您电脑上的普通文件夹。
+- 安装指南列出首次启动时的四种选择：登录 Kition Cloud、使用您自己的 API 密钥、不使用 AI 继续，或暂时跳过。根据文档，kit 不用 AI 也能运行。
+- 运行 `npm install -g @kition/cli`，再运行 `kition agent add claude`（或 `codex`、`cursor`）。根据文档，您电脑上的智能体保留自己的登录、自己的模型和自己的账单，并把读取到的内容发送给自己的服务商。
+- 根据下载页，在 macOS 上按 ⌘K，在 Windows 和 Linux 上按 Ctrl+K。
+- 根据安装指南，Kition 在启动约 30 秒后检查新版本，之后每六小时检查一次；可在 Settings › Updates 中关闭 “Auto-check”。
+- 根据 [kition.ai/pricing](https://kition.ai/pricing)，桌面应用没有付费功能档，托管 AI 按用量以积分计费。以下美元价格由厂商以美元计费；PromptQuorum 读取于 2026 年 12 月 23 日。
+- 许可证：根据 [README](https://github.com/KitionAI/kition)，Kition Desktop、16 个 kit 和 Kition SDK 采用 Apache-2.0 许可；[服务条款](https://kition.ai/terms)补充说明，Apache 许可证不授予 Kition 名称和标志的权利。PromptQuorum 没有读取每个 kit 仓库的许可证文件
+- Kition Cloud 积分：积分包为 $1 兑 100 积分、$5 兑 500 积分、$19 兑 2,000 积分；定价页称积分包永不过期
+- 可选的月度算力：每月 $9 含 600 积分，或每月 $19 含 1,600 积分，也可按年 $90 和 $190；定价页称可随时取消
+- 您自己的密钥：根据 README，使用您自己的模型服务商时，您无需向 Kition 付费；服务商按自己的费率收费
+- 退款：定价页写道 “Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe.”（请携带购买凭证联系 Kition 支持；是否符合条件依据现行条款以及 Stripe 记录的付款状态）
+- Kition One：one.kition.ai 称它不是开源的，最多 10 个并发连接免费，超出部分每个额外连接每年 $240
+- 文件与 AI：根据 README，您无需账号即可在本地编辑；使用远程 AI 模型时，其服务商会收到您的提示词，也可能收到文档内容和附件
+- 使用统计：[隐私政策](https://kition.ai/privacy)（最后更新于 2026 年 10 月 31 日）称 Kition Desktop 不发送使用统计，也没有可以开启它的设置；而 0.2.5 版（2026 年 12 月 18 日）的发布说明提到 Privacy 下有一个使用统计开关。PromptQuorum 无法核对两者；请查看 Settings › Privacy
+- 安装 ID：根据 README，更新检查和登录会带有匿名的安装 ID，可在 Settings › Privacy 中关闭；根据政策，Google Analytics 4 和 Kition 访客 Cookie 仅在网站上接受 Cookie 横幅后才会加载
+- 安全：[安全页](https://kition.ai/security)称，AI 服务商的密钥以未加密的纯文本文件保存在 Kition 的应用数据中，不在系统钥匙串里；Shell 命令可以等待批准，但没有按工具设置的权限界面
+- 运营者与适用法律：PromptQuorum 读取的页面都没有给出公司地址或国家；根据 README，Kition 由一名开发者开发
+- 如果法律、合规或数据驻留方面的决定取决于谁运营 Kition 的托管服务，请在依赖之前通过 [GitHub Discussions](https://github.com/KitionAI/kition/discussions) 向项目询问。
+- Kition 适合想要一款桌面应用、让智能体编辑真实的文档、电子表格和图片，并且能接受测试版的用户。
+- 您希望 AI 智能体在能显示每一步的编辑器中编辑 `.docx`、`.xlsx`、`.pptx`、PDF 或 `.psd` 文件
+- 您想要 Apache-2.0 许可的软件，并且可以自带模型密钥或已在使用的智能体
+- 您想通过 `kition` 命令行，让 Claude Code、Codex 或 Cursor 使用相同的编辑器
+- 您需要长期稳定、久经考验的工具；项目称此版本为测试版，Linux 构建为实验性
+- 您需要日语、韩语或德语的应用界面；下载页列出的六种界面语言不包括这三种
+- 您需要把服务商密钥存放在系统钥匙串中；根据安全页，Kition 把它们存为纯文本文件
+- Kition 是让 AI 智能体修改真实文件、而不只是写文字的几款开源工具之一。下面前两款在范围上最接近；其余四款覆盖的领域更窄。完整目录见[本地 AI 目录](/zh/directory)。
+- **[GenOffice](https://genoffice.ai)**：根据其 [README](https://github.com/genspark-ai/genoffice)，这是一款 Apache-2.0 桌面套件，借助 AI 智能体、命令行和 MCP 服务器打开并保存原生的 `.docx`、`.xlsx` 和 `.pptx` 文件；Kition 列出的 kit 类型更多，包括分层图片、视频、CAD 和 3D 场景。参见 [GenOffice 点评](/zh/power-local-llm/genoffice-review)。
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)**：根据其 README，这是一款单一可执行文件的 Apache-2.0 命令行工具，智能体可用它读取、编辑和创建 Word、Excel 和 PowerPoint 文件，内置 HTML 渲染器和 MCP 服务器；它是命令行工具，而 Kition 是带编辑器的桌面应用。PromptQuorum 未试用。
+- **[Fablecut](https://fablecut.space)**：浏览器中的视频编辑器，AI 智能体可通过 MCP 或 REST 操作，编辑单个 `project.json` 时间线；范围比 Kition 更窄（仅视频），无需安装桌面应用。参见 [Fablecut 点评](/zh/power-local-llm/fablecut-review)。
+- **[CozyClay](https://cozyclay.org)**：浏览器中的 3D 预演工作室，带有面向 Claude、Cursor 等智能体的 MCP 服务器；与 Kition 的 Scene kit 相近，但侧重于 3D 布局和摄像机设置。参见 [CozyClay 点评](/zh/power-local-llm/cozyclay-review)。
+- **[YoVoice](https://yovoice.leemysw.com)**：Apache-2.0 桌面工作室，用本地模型处理语音、声音克隆和音乐，带有命令行、HTTP API 和 MCP 服务器；同样是“智能体操作真实工具”的思路，应用于音频。参见 [YoVoice 点评](/zh/power-local-llm/yovoice-review)。
+- **[PapersGPT](https://papersgpt.com)**：可与 PDF 和研究文献库对话的 Zotero 插件，带有面向 Claude、Cursor 等智能体的 MCP 服务器；与 Kition 的 PDF 和文档 kit 相比，范围更窄、偏重研究。参见 [PapersGPT 点评](/zh/power-local-llm/papersgpt-review)。
+- 这不是智能体编辑工具的完整清单；定期更新的目录（包括 Kition 的条目）见[本地 AI 目录](/zh/directory)。
+- 根据 kition.ai/download，可以：该页面列出了 0.2.9 版的 macOS（Apple 芯片和 Intel）、Windows x64 和 Linux x64 安装包。项目称此版本为测试版，Linux 支持为实验性；PromptQuorum 没有运行过这些安装包。
+- 根据 kition.ai/pricing，桌面应用及其所有 kit 没有付费功能档。通过 Kition Cloud 使用的托管 AI 按积分计费，您连接的服务商按自己的费率收费。
+- 根据 README，Claude Code、Codex、Cursor 和任何 MCP 客户端都可以通过 `kition` 命令行使用这些 kit。在应用内，文档列出 Kition Cloud、OpenAI、DeepSeek、自定义端点和电脑上已有的智能体，并称 0.2.9 版无法连接 Anthropic API 密钥。
+- 根据 README，您的文件保留在电脑上的文件夹中，无需账号即可在本地编辑。使用远程 AI 模型时，其服务商会收到您的提示词，也可能收到文档内容和附件；关于使用统计的说明见“价格、许可与隐私”。
+- 下载页列出英语、简体中文、法语、西班牙语、巴西葡萄牙语和俄语。德语、日语和韩语不在该列表中，不过 kition.ai 网站本身的语言菜单中有这三种。
+- 文档列出了一个自定义服务商，需要填写端点地址、wire API 和密钥。PromptQuorum 读取的页面没有提到 Ollama 或 LM Studio，也没有试用过本地模型。
+- 官网：kit、下载、价格和文档的链接，读取于 2026 年 12 月 23 日。
+- README、Apache-2.0 许可证、星标数和最近一次推送。
+- 2026 年 12 月 21 日的 v0.2.9 版本及其安装文件。
+- https://kition.ai/download
+- 安装包、测试版和 Linux 说明、界面语言和命令面板快捷键。
+- https://kition.ai/docs/install-kition
+- 构建、系统要求、首次启动和更新频率，厂商标注日期为 2026 年 12 月 22 日。
+- https://kition.ai/docs/configure-provider
+- 0.2.9 版的 Kition Cloud、自带 API 密钥和本地智能体。
+- https://kition.ai/pricing
+- 数据处理和使用统计说明，更新于 2026 年 10 月 31 日。
+- 关于开源许可证的补充说明，以及数据和责任说明，日期为 2026 年 12 月 2 日。
+- https://kition.ai/security
+- https://kition.ai/changelog
+- https://github.com/genspark-ai/genoffice
+- https://github.com/iOfficeAI/OfficeCLI
+- [本地 AI 目录](/zh/directory)：本文所属的完整本地 AI 工具目录，包含 Kition 的条目。
+- [GenOffice 点评](/zh/power-local-llm/genoffice-review)：内置 AI 智能体、可处理 Word、Excel 和 PowerPoint 文件的开源桌面办公套件。
+- [Fablecut 点评](/zh/power-local-llm/fablecut-review)：AI 智能体可通过 MCP 或 REST 操作的浏览器视频编辑器。
+- [YoVoice 点评](/zh/power-local-llm/yovoice-review)：带有命令行、HTTP API 和面向 AI 智能体的 MCP 服务器的 Apache-2.0 桌面语音和音乐工作室。
+- [PapersGPT 点评](/zh/power-local-llm/papersgpt-review)：可与 PDF 和研究文献库对话、带有面向 AI 智能体的 MCP 服务器的 Zotero 插件。
+- Desarrolladores y usuarios avanzados de IA que quieren que su agente de IA edite archivos reales — documentos, hojas de cálculo, presentaciones, PDF, imágenes por capas, vídeo — en lugar de solo generar texto, y quienes comparan herramientas de escritorio de código abierto para agentes de IA
+- Reseña de Kition: 16 editores para ti y tu agente de IA
+- Reseña de Kition AI: 16 editores de código abierto
+- Kition ([kition.ai](https://kition.ai), código fuente en [github.com/KitionAI/kition](https://github.com/KitionAI/kition)) es una aplicación de escritorio con dieciséis editores, llamados kits, para archivos como documentos de Word, hojas de cálculo, presentaciones, PDF, imágenes por capas, líneas d
+- Reseña de Kition AI según GitHub y su web: app de escritorio Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA de pago opcional. Sin probar.
+- **Según su README (leído el 23 de diciembre de 2026), Kition es una aplicación de escritorio gratuita con licencia Apache-2.0 y 16 editores que tú y un agente de IA usáis sobre los mismos archivos.** La versión 0.2.9 es beta, con instaladores para macOS, Windows y Linux.
+- Según kition.ai y su README, Kition es una aplicación de escritorio de código abierto con 16 editores para documentos, hojas de cálculo, presentaciones, PDF, imágenes, vídeo y más, que tú y un agente de IA usáis sobre los mismos archivos. La página de precios no lista niveles de funciones de pago; l
+- Licencia: según el README, Kition Desktop, los dieciséis kits y el SDK tienen licencia Apache-2.0; Kition One, el servidor de equipos, tiene su propia licencia
+- Actividad: el repositorio de GitHub tiene ${ST.es('kition')} estrellas; la versión 0.2.9 se publicó el 21 de diciembre de 2026 y el último push fue el 23 de diciembre de 2026
+- Instaladores: macOS (Apple silicon e Intel), Windows x64 y Linux x64 (experimental), según kition.ai/download
+- IA: la doc cita créditos de Kition Cloud, tu propia clave de OpenAI, DeepSeek o un endpoint personalizado, o un agente ya instalado en tu ordenador
+- Responsable: según el README, Kition lo hace un único desarrollador; ninguna página que PromptQuorum leyó nombra una empresa ni un país
+- Kition: precios, licencia y privacidad
+- Según su README, Kition es una aplicación de escritorio gratuita con licencia Apache-2.0 y 16 editores, llamados kits, que tú y un agente de IA usáis sobre los mismos archivos.
+- Abres un documento, una hoja de cálculo, una presentación, un PDF o una imagen en un editor, y un agente cambia ese mismo archivo con los comandos propios de ese editor; según el README, puedes dejar que edite directamente y deshacer, o revisar primero un borrador y luego fusionarlo o descartarlo.
+- La versión 0.2.9 se publicó en GitHub el 21 de diciembre de 2026; el README la llama beta y dice que las compilaciones para Linux son experimentales
+- Según el README, los dieciséis kits cubren notas, tablas, pizarras, `.docx`, `.xlsx`, `.pptx`, PDF, HTML, imágenes `.psd` por capas, gráficos vectoriales, maquetaciones, diseños de interfaz, vídeo, gráficos en movimiento, planos CAD y escenas 3D
+- Claude Code, Codex, Cursor y otros clientes MCP pueden usar los mismos kits sin la aplicación mediante la línea de comandos `kition`, según el README
+- La página de precios no lista niveles de pago para la aplicación de escritorio; la IA alojada es opcional y se factura en créditos
+- La doc cita Kition Cloud, OpenAI, DeepSeek, endpoints personalizados y agentes instalados en tu ordenador como opciones de IA
+- La página de descarga lista seis idiomas de interfaz: inglés, chino simplificado, francés, español, portugués de Brasil y ruso
+- El [README de GitHub](https://github.com/KitionAI/kition) llama a Kition «The open pro suite for AI» y lo describe como dieciséis editores profesionales en una aplicación de escritorio gratuita, que tú y tu agente de IA usáis sobre los mismos archivos. Cada editor es un kit para un tipo de archivo, 
+- Idea central: según el README, cada kit le dice al agente qué comandos puede ejecutar, y el agente ejecuta los mismos comandos que el editor sobre el mismo documento; los pasos se ven en el panel del agente
+- Modos de edición: el README dice que «Edit directly» es el modo por defecto y que puedes deshacer las ediciones del agente, mientras que «Draft first» te deja revisar los cambios y luego fusionarlos o descartarlos
+- Protocolo: los agentes llegan a los kits mediante el [Kit Harness Protocol](https://github.com/kitharness/kitharness) (KHP), que el README describe como un protocolo neutral que cualquiera puede implementar
+- Actividad: el repositorio de GitHub tiene ${ST.es('kition')} estrellas; la última versión es la v0.2.9 (21 de diciembre de 2026) y la última actualización en origen fue el push más reciente del 23 de diciembre de 2026, según GitHub, leído el 23 de diciembre de 2026
+- Modelo de IA: según la doc, Kition funciona sin IA; el agente necesita un proveedor conectado, Kition Cloud o un agente ya instalado en tu ordenador
+- Responsable: según el README, Kition lo hace un único desarrollador, y las condiciones mencionan la «registered jurisdiction» de Kition sin nombrar un país
+- El proyecto llama beta a esta versión. Las [condiciones de uso](https://kition.ai/terms) (fechadas el 2 de diciembre de 2026) excluyen la responsabilidad por pérdida de datos («data loss (back up!)»); guarda copias de los archivos importantes.
+- Según el [README](https://github.com/KitionAI/kition) y [developer.kition.ai](https://developer.kition.ai), Kition combina dieciséis kits, un agente integrado, una línea de comandos para otros agentes y un SDK para desarrolladores. La tabla de abajo lista los formatos de archivo que el README indica
+- **Editar el archivo que ya tienes** — según el README, el agente puede trabajar con las capas de un `.psd`, las fórmulas de un libro `.xlsx` y los estilos de un documento `.docx`, y puedes seguir editando el resultado y guardarlo en el formato original
+- **Editores completos** — según el README, Doc maqueta páginas con columnas, capitulares y notas al pie, Sheet calcula fórmulas y dibuja gráficos, Slide reproduce transiciones y animaciones, y PDF anota y rellena formularios
+- **Línea de comandos de Kition** — `npm install -g @kition/cli` da el comando `kition`, y `kition agent add claude` (o `codex`, `cursor`) permite que ese agente use los dieciséis kits sin la aplicación, según el README
+- **Opciones de agente en la aplicación** — la doc, fechada el 22 de diciembre de 2026, cita Kition Cloud, OpenAI, DeepSeek, un endpoint personalizado o un agente de tu ordenador como Codex, Claude Code, Gemini o Grok; dice que las claves de API de Anthropic no se pueden conectar en la versión 0.2.9
+- **SDK para desarrolladores** — `npm i @kition/sdk` incrusta los editores en una página web o los ejecuta sin interfaz; developer.kition.ai indica que el SDK no necesita clave y presenta todas las funciones como gratuitas
+- **Kition One** — un espacio de trabajo de equipo autoalojado con coedición en tiempo real; one.kition.ai indica que no es de código abierto
+- Un guion significa que el README no lista formatos de solo lectura para ese kit. El README no marca ningún kit como vista previa y llama beta a la versión.
+- **Kition Desktop 0.2.9 es una descarga gratuita para macOS, Windows y Linux.** [kition.ai/download](https://kition.ai/download) lista los instaladores y dice que la aplicación es una beta con compatibilidad experimental con Linux y sin versión móvil; los mismos archivos están en [GitHub Releases](ht
+- `.dmg` de [kition.ai/download](https://kition.ai/download); macOS 11.0 o posterior
+- `.dmg` de [kition.ai/download](https://kition.ai/download); macOS 11.0 o posterior
+- `-setup.exe`; se instala solo para tu cuenta de usuario
+- `.AppImage`, compilado en Ubuntu 22.04
+- Línea de comandos para agentes
+- `npm install -g @kition/cli`, ver [developer.kition.ai](https://developer.kition.ai)
+- `npm i @kition/sdk`, ver [developer.kition.ai](https://developer.kition.ai)
+- La última versión es la **0.2.9**, publicada el 21 de diciembre de 2026, y la última actualización en origen fue el push más reciente del 23 de diciembre de 2026, según [GitHub](https://github.com/KitionAI/kition/releases), leído el 23 de diciembre de 2026. Los tipos de archivo, los requisitos del s
+- Estos pasos siguen la [guía de instalación](https://kition.ai/docs/install-kition), la guía [Set up AI](https://kition.ai/docs/configure-provider) y la [página de descarga](https://kition.ai/download), leídas el 23 de diciembre de 2026; PromptQuorum no los ha ejecutado.
+- Elige el archivo de tu sistema en kition.ai/download; en un Mac, menú Apple › Acerca de este Mac indica si el chip es Apple silicon (M1 o posterior) o Intel. En macOS abre el `.dmg` y arrastra Kition a Aplicaciones, en Windows ejecuta el `-setup.exe`, y en Linux haz ejecutable el `.AppImage` con `ch
+- Inicia Kition y elige un espacio de trabajo
+- Según las notas de la versión 0.2.9, el primer inicio ofrece un espacio de trabajo nuevo, una carpeta tuya o el espacio de ejemplo, y no necesita inicio de sesión ni configurar IA. Un espacio de trabajo es una carpeta normal de tu ordenador.
+- Elige cómo usar la IA, u omítela
+- La guía de instalación lista cuatro respuestas en el primer inicio: iniciar sesión en Kition Cloud, usar tu propia clave de API, continuar sin IA u omitir por ahora. Según la doc, los kits funcionan sin IA.
+- Opcional: conecta un agente que ya uses
+- Ejecuta `npm install -g @kition/cli` y luego `kition agent add claude` (o `codex`, `cursor`). Según la doc, un agente de tu ordenador conserva su propio inicio de sesión, su propio modelo y su propia factura, y envía lo que lee a su propio proveedor.
+- Abre la paleta de comandos
+- Pulsa ⌘K en macOS o Ctrl+K en Windows y Linux, según la página de descarga.
+- Según la guía de instalación, Kition busca una versión nueva unos 30 segundos después de arrancar y luego cada seis horas; «Auto-check» en Settings › Updates lo desactiva.
+- Kition: precios, licencia y privacidad
+- Según [kition.ai/pricing](https://kition.ai/pricing), la aplicación de escritorio no tiene niveles de funciones de pago y la IA alojada se cobra por uso en créditos. Los precios en dólares de abajo los factura el proveedor en dólares estadounidenses; PromptQuorum los leyó el 23 de diciembre de 2026.
+- Licencia: según el [README](https://github.com/KitionAI/kition), Kition Desktop, los dieciséis kits y el SDK de Kition tienen licencia Apache-2.0; las [condiciones de uso](https://kition.ai/terms) añaden que la licencia Apache no concede derechos sobre el nombre ni el logotipo de Kition. PromptQuoru
+- Créditos de Kition Cloud: los paquetes cuestan $1 por 100, $5 por 500 y $19 por 2.000 créditos, y la página de precios dice que los paquetes nunca caducan
+- Cómputo mensual opcional: $9 al mes por 600 créditos o $19 al mes por 1.600 créditos, o $90 y $190 al año; la página de precios dice que puedes cancelar cuando quieras
+- Tu propia clave: según el README, con tu propio proveedor de modelos no pagas nada a Kition; el proveedor cobra sus propias tarifas
+- Reembolsos: la página de precios dice «Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe.» (contacta con el soporte de Kition con la referencia de compra; la elegibilidad sigue las condiciones vigentes y el estado del p
+- Kition One: one.kition.ai indica que no es de código abierto y que es gratuito hasta 10 conexiones simultáneas, y después cuesta $240 al año por cada conexión adicional
+- Archivos e IA: según el README, puedes editar en local sin cuenta; con un modelo de IA remoto, su proveedor recibe tus prompts y puede recibir el contenido de los documentos y los adjuntos
+- Analítica: la [política de privacidad](https://kition.ai/privacy), actualizada por última vez el 31 de octubre de 2026, dice que Kition Desktop no envía analítica de uso y que no existe un ajuste para activarla; las notas de la versión 0.2.5 (18 de diciembre de 2026) mencionan en cambio un interrupt
+- ID de instalación: según el README, las comprobaciones de actualización y el inicio de sesión llevan un ID de instalación anónimo que puedes desactivar en Settings › Privacy; según la política, Google Analytics 4 y una cookie de visitante de Kition solo se cargan en la web tras aceptar el banner de 
+- Seguridad: la [página de seguridad](https://kition.ai/security) dice que las claves de los proveedores de IA se guardan como archivos de texto plano en los datos de aplicación de Kition, sin cifrar y fuera del llavero del sistema operativo, que los comandos de shell pueden esperar una aprobación y q
+- Responsable y ley: ninguna página que PromptQuorum leyó nombra una dirección de empresa ni un país; según el README, Kition lo hace un único desarrollador
+- Si una decisión legal, de cumplimiento o de residencia de datos depende de quién opera los servicios alojados de Kition, pregunta al proyecto en [GitHub Discussions](https://github.com/KitionAI/kition/discussions) antes de fiarte de ella.
+- Kition encaja con quien quiere una aplicación de escritorio en la que un agente edite documentos, hojas de cálculo e imágenes reales, y acepta una versión beta.
+- quieres que un agente de IA edite archivos `.docx`, `.xlsx`, `.pptx`, PDF o `.psd` en editores que muestran cada paso
+- quieres software con licencia Apache-2.0 y no te importa aportar tu propia clave de modelo o un agente que ya usas
+- quieres dar a Claude Code, Codex o Cursor los mismos editores mediante la línea de comandos `kition`
+- quieres incrustar editores en tu propio producto con el SDK
+- necesitas una herramienta estable y consolidada desde hace tiempo; el proyecto llama beta a esta versión y experimentales a las compilaciones para Linux
+- necesitas la aplicación en japonés, coreano o alemán; la página de descarga lista seis idiomas de interfaz y ninguno de ellos
+- necesitas un proveedor que nombre una empresa, una dirección y un país
+- necesitas claves de proveedor guardadas en el llavero del sistema operativo; según la página de seguridad, Kition las guarda como archivos de texto plano
+- Kition es una de varias herramientas de código abierto que permiten a un agente de IA cambiar archivos reales en lugar de solo escribir texto. Las dos primeras de abajo son las más cercanas en alcance; las otras cuatro cubren ámbitos más estrechos. Consulta el [directorio de IA local](/es/directory)
+- **[GenOffice](https://genoffice.ai)** — según su [README](https://github.com/genspark-ai/genoffice), una suite de escritorio Apache-2.0 que abre y guarda archivos `.docx`, `.xlsx` y `.pptx` nativos con un agente de IA, una línea de comandos y un servidor MCP; Kition lista más tipos de kit, entre ell
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** — según su README, una herramienta de línea de comandos Apache-2.0 en un único binario con la que los agentes leen, editan y crean archivos de Word, Excel y PowerPoint, con un renderizador HTML y un servidor MCP integrados; es una herramienta d
+- **[Fablecut](https://fablecut.space)** — un editor de vídeo en el navegador que los agentes de IA pueden manejar por MCP o REST, editando una única línea de tiempo `project.json`; más estrecho que Kition (solo vídeo) y sin instalación de escritorio. Consulta la [reseña de Fablecut](/es/power-local-l
+- **[CozyClay](https://cozyclay.org)** — un estudio de previsualización 3D en el navegador, con servidor MCP para Claude, Cursor y otros agentes; comparable al kit Scene de Kition, pero centrado en el bloqueo 3D y la configuración de cámaras. Consulta la [reseña de CozyClay](/es/power-local-llm/cozycl
+- **[YoVoice](https://yovoice.leemysw.com)** — un estudio de escritorio Apache-2.0 para voz, clonación de voz y música con modelos locales, con CLI, API HTTP y servidor MCP; la misma idea de «agente que maneja una herramienta real», aplicada al audio. Consulta la [reseña de YoVoice](/es/power-local-ll
+- **[PapersGPT](https://papersgpt.com)** — un plugin de Zotero que conversa con PDF y bibliotecas de investigación, con servidor MCP para Claude, Cursor y otros agentes; una alternativa más estrecha y centrada en la investigación frente a los kits de PDF y documentos de Kition. Consulta la [reseña de 
+- Esta no es una lista exhaustiva de herramientas de edición para agentes; consulta el [directorio de IA local](/es/directory) para el catálogo actualizado con regularidad, incluida la ficha de Kition.
+- ¿Puedo descargar Kition ya?
+- Según kition.ai/download, sí: la página lista instaladores de la versión 0.2.9 para macOS (Apple silicon e Intel), Windows x64 y Linux x64. El proyecto llama beta a la versión y experimental a la compatibilidad con Linux; PromptQuorum no ha ejecutado los instaladores.
+- ¿Kition es realmente gratis?
+- Según kition.ai/pricing, la aplicación de escritorio y todos sus kits no tienen niveles de funciones de pago. La IA alojada en Kition Cloud se factura en créditos, y un proveedor que conectes cobra sus propias tarifas.
+- Según el README, Claude Code, Codex, Cursor y cualquier cliente MCP pueden usar los kits mediante la línea de comandos `kition`. Dentro de la aplicación, la doc cita Kition Cloud, OpenAI, DeepSeek, endpoints personalizados y agentes instalados en tu ordenador, y dice que las claves de API de Anthrop
+- ¿Mis datos se quedan en mi ordenador?
+- Según el README, tus archivos permanecen en una carpeta de tu ordenador y puedes editar en local sin cuenta. Con un modelo de IA remoto, su proveedor recibe tus prompts y puede recibir el contenido de los documentos y los adjuntos; las declaraciones sobre analítica están en Kition: precios, licencia
+- ¿Qué idiomas de interfaz ofrece la aplicación de escritorio?
+- La página de descarga lista inglés, chino simplificado, francés, español, portugués de Brasil y ruso. Alemán, japonés y coreano no figuran en esa lista, aunque la propia web kition.ai los ofrece en su menú de idiomas.
+- ¿Puede Kition usar un modelo local?
+- La doc cita un proveedor personalizado que pide una dirección de endpoint, una API de transporte (wire API) y una clave. PromptQuorum no encontró ninguna mención de Ollama ni de LM Studio en las páginas que leyó y no probó un modelo local.
+- Sitio oficial: enlaces a kits, descarga, precios y doc, leído el 23 de diciembre de 2026.
+- README, licencia Apache-2.0, número de estrellas y último push.
+- Versión v0.2.9 del 21 de diciembre de 2026 y sus archivos de instalación.
+- https://kition.ai/download
+- Página de descarga de Kition
+- Instaladores, notas de beta y Linux, idiomas de interfaz y atajo de la paleta de comandos.
+- https://kition.ai/docs/install-kition
+- Compilaciones, requisitos del sistema, primer inicio y ritmo de actualizaciones, fechados el 22 de diciembre de 2026 por el proveedor.
+- https://kition.ai/docs/configure-provider
+- Kition Cloud, clave de API propia y agentes locales para la versión 0.2.9.
+- https://kition.ai/pricing
+- Aplicación de escritorio gratuita, paquetes de créditos, cómputo mensual y declaración de reembolso.
+- Declaraciones sobre tratamiento de datos y analítica, actualizadas el 31 de octubre de 2026.
+- Condiciones de uso de Kition
+- Nota sobre la licencia de código abierto y declaraciones sobre datos y responsabilidad, fechadas el 2 de diciembre de 2026.
+- https://kition.ai/security
+- Página de seguridad de Kition
+- Declaraciones sobre almacenamiento de datos, claves de API y aprobaciones de agentes.
+- https://kition.ai/changelog
+- Registro de cambios de Kition
+- Notas de versión de 0.2.0 a 0.2.9.
+- Declaraciones sobre SDK, línea de comandos y precios para desarrolladores.
+- Espacio de equipo autoalojado, licencia y límites de conexiones.
+- https://github.com/genspark-ai/genoffice
+- README usado para la sección de comparación.
+- https://github.com/iOfficeAI/OfficeCLI
+- README usado para la sección de comparación.
+- [Directorio de IA local](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, con la ficha de Kition.
+- [Reseña de GenOffice](/es/power-local-llm/genoffice-review) — una suite ofimática de escritorio de código abierto con agente de IA integrado para archivos de Word, Excel y PowerPoint.
+- [Reseña de Fablecut](/es/power-local-llm/fablecut-review) — un editor de vídeo en el navegador que los agentes de IA pueden manejar por MCP o REST.
+- [Reseña de YoVoice](/es/power-local-llm/yovoice-review) — un estudio de voz y música de escritorio Apache-2.0 con CLI, API HTTP y servidor MCP para agentes de IA.
+- [Reseña de PapersGPT](/es/power-local-llm/papersgpt-review) — un plugin de Zotero que conversa con PDF y bibliotecas de investigación, con servidor MCP para agentes de IA.
+- Desenvolvedores e usuários avançados de IA que querem que seu agente de IA edite arquivos reais — documentos, planilhas, apresentações, PDFs, imagens em camadas, vídeo — em vez de apenas gerar texto, e quem compara ferramentas de desktop de código aberto para agentes de IA
+- Análise do Kition: 16 editores para você e seu agente de IA
+- Análise do Kition AI: 16 editores de código aberto
+- O Kition ([kition.ai](https://kition.ai), código-fonte em [github.com/KitionAI/kition](https://github.com/KitionAI/kition)) é um aplicativo de desktop com dezesseis editores, chamados kits, para arquivos como documentos do Word, planilhas, apresentações, PDFs, imagens em camadas, linhas do tempo de 
+- Análise do Kition AI segundo o GitHub, o site e a doc: app Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA paga opcional. Sem teste prático.
+- **Segundo o README (lido em 23 de dezembro de 2026), o Kition é um aplicativo de desktop gratuito, com licença Apache-2.0 e 16 editores que você e um agente de IA usam nos mesmos arquivos.** A versão 0.2.9 é beta, com instaladores para macOS, Windows e Linux.
+- Segundo o kition.ai e o README, o Kition é um aplicativo de desktop de código aberto com 16 editores para documentos, planilhas, apresentações, PDFs, imagens, vídeo e mais, que você e um agente de IA usam nos mesmos arquivos. A página de preços não lista níveis de recursos pagos; a IA hospedada no K
+- Licença: segundo o README, o Kition Desktop, os dezesseis kits e o SDK têm licença Apache-2.0; o Kition One, o servidor para equipes, tem licença própria
+- Atividade: o repositório no GitHub tem ${ST.pt('kition')} estrelas; a versão 0.2.9 saiu em 21 de dezembro de 2026 e o último push foi em 23 de dezembro de 2026
+- Instaladores: macOS (Apple silicon e Intel), Windows x64 e Linux x64 (experimental), segundo kition.ai/download
+- IA: a doc cita créditos do Kition Cloud, sua própria chave da OpenAI, DeepSeek ou um endpoint personalizado, ou um agente já instalado no seu computador
+- Responsável: segundo o README, o Kition é feito por um único desenvolvedor; nenhuma página que o PromptQuorum leu nomeia uma empresa ou um país
+- Kition: preços, licença e privacidade
+- Kition comparado a outras ferramentas de edição para agentes de IA
+- Segundo o README, o Kition é um aplicativo de desktop gratuito, com licença Apache-2.0 e 16 editores, chamados kits, que você e um agente de IA usam nos mesmos arquivos.
+- Você abre um documento, uma planilha, uma apresentação, um PDF ou uma imagem em um editor, e um agente altera esse mesmo arquivo com os comandos desse editor; segundo o README, você pode deixar que ele edite diretamente e desfazer, ou revisar primeiro um rascunho e depois mesclá-lo ou descartá-lo.
+- A versão 0.2.9 foi publicada no GitHub em 21 de dezembro de 2026; o README a chama de beta e diz que as compilações para Linux são experimentais
+- Segundo o README, os dezesseis kits cobrem notas, tabelas, quadros, `.docx`, `.xlsx`, `.pptx`, PDF, HTML, imagens `.psd` em camadas, gráficos vetoriais, diagramação, designs de interface, vídeo, gráficos em movimento, desenhos CAD e cenas 3D
+- Claude Code, Codex, Cursor e outros clientes MCP podem usar os mesmos kits sem o aplicativo, pela linha de comando `kition`, segundo o README
+- A página de preços não lista níveis pagos para o aplicativo de desktop; a IA hospedada é opcional e cobrada em créditos
+- A doc cita Kition Cloud, OpenAI, DeepSeek, endpoints personalizados e agentes instalados no seu computador como opções de IA
+- A página de download lista seis idiomas de interface: inglês, chinês simplificado, francês, espanhol, português do Brasil e russo
+- O [README no GitHub](https://github.com/KitionAI/kition) chama o Kition de «The open pro suite for AI» e o descreve como dezesseis editores profissionais em um aplicativo de desktop gratuito, que você e seu agente de IA usam nos mesmos arquivos. Cada editor é um kit para um tipo de arquivo, e os arq
+- Ideia central: segundo o README, cada kit informa ao agente quais comandos ele pode executar, e o agente executa os mesmos comandos do editor no mesmo documento; os passos aparecem no painel do agente
+- Modos de edição: o README diz que «Edit directly» é o modo padrão e que você pode desfazer as edições do agente, enquanto «Draft first» permite revisar as mudanças e depois mesclá-las ou descartá-las
+- Protocolo: os agentes chegam aos kits pelo [Kit Harness Protocol](https://github.com/kitharness/kitharness) (KHP), que o README descreve como um protocolo neutro que qualquer um pode implementar
+- Atividade: o repositório no GitHub tem ${ST.pt('kition')} estrelas; a última versão é a v0.2.9 (21 de dezembro de 2026) e a última atualização na origem foi o push mais recente de 23 de dezembro de 2026, segundo o GitHub, lido em 23 de dezembro de 2026
+- Modelo de IA: segundo a doc, o Kition funciona sem IA; o agente precisa de um provedor conectado, do Kition Cloud ou de um agente já instalado no seu computador
+- Responsável: segundo o README, o Kition é feito por um único desenvolvedor, e os termos mencionam a «registered jurisdiction» do Kition sem citar um país
+- O projeto chama esta versão de beta. Os [termos de uso](https://kition.ai/terms) (de 2 de dezembro de 2026) excluem responsabilidade por perda de dados («data loss (back up!)»); faça cópias de segurança dos arquivos importantes.
+- Segundo o [README](https://github.com/KitionAI/kition) e o [developer.kition.ai](https://developer.kition.ai), o Kition reúne dezesseis kits, um agente integrado, uma linha de comando para outros agentes e um SDK para desenvolvedores. A tabela abaixo lista os formatos de arquivo que o README indica 
+- **Editar o arquivo que você já tem** — segundo o README, o agente pode trabalhar com as camadas de um `.psd`, as fórmulas de uma pasta de trabalho `.xlsx` e os estilos de um documento `.docx`, e você pode continuar editando o resultado e salvá-lo no formato original
+- **Editores completos** — segundo o README, o Doc diagrama páginas com colunas, capitulares e notas de rodapé, o Sheet calcula fórmulas e desenha gráficos, o Slide reproduz transições e animações, e o PDF anota e preenche formulários
+- **Linha de comando do Kition** — `npm install -g @kition/cli` dá o comando `kition`, e `kition agent add claude` (ou `codex`, `cursor`) permite que esse agente use os dezesseis kits sem o aplicativo, segundo o README
+- **Opções de agente no aplicativo** — a doc, de 22 de dezembro de 2026, cita Kition Cloud, OpenAI, DeepSeek, um endpoint personalizado ou um agente no seu computador, como Codex, Claude Code, Gemini ou Grok; ela diz que as chaves de API da Anthropic não podem ser conectadas na versão 0.2.9
+- **SDK para desenvolvedores** — `npm i @kition/sdk` incorpora os editores em uma página da web ou os executa sem interface; o developer.kition.ai diz que o SDK não precisa de chave e apresenta todos os recursos como gratuitos
+- **Kition One** — um espaço de trabalho de equipe auto-hospedado com coedição em tempo real; o one.kition.ai diz que não é de código aberto
+- Um traço significa que o README não lista formatos somente leitura para esse kit. O README não marca nenhum kit como pré-visualização e chama a versão de beta.
+- **O Kition Desktop 0.2.9 é um download gratuito para macOS, Windows e Linux.** O [kition.ai/download](https://kition.ai/download) lista os instaladores e diz que o aplicativo é um beta com suporte experimental a Linux e sem versão para celular; os mesmos arquivos estão no [GitHub Releases](https://g
+- `.dmg` de [kition.ai/download](https://kition.ai/download); macOS 11.0 ou posterior
+- `.dmg` de [kition.ai/download](https://kition.ai/download); macOS 11.0 ou posterior
+- `-setup.exe`; instala apenas para a sua conta de usuário
+- `.AppImage`, compilado no Ubuntu 22.04
+- Linha de comando para agentes
+- `npm install -g @kition/cli`, veja [developer.kition.ai](https://developer.kition.ai)
+- `npm i @kition/sdk`, veja [developer.kition.ai](https://developer.kition.ai)
+- A última versão é a **0.2.9**, publicada em 21 de dezembro de 2026, e a última atualização na origem foi o push mais recente de 23 de dezembro de 2026, segundo o [GitHub](https://github.com/KitionAI/kition/releases), lido em 23 de dezembro de 2026. Os tipos de arquivo, os requisitos do sistema e as 
+- Estes passos seguem o [guia de instalação](https://kition.ai/docs/install-kition), o guia [Set up AI](https://kition.ai/docs/configure-provider) e a [página de download](https://kition.ai/download), lidos em 23 de dezembro de 2026; o PromptQuorum não os executou.
+- Escolha o arquivo do seu sistema em kition.ai/download; em um Mac, o menu Apple › Sobre Este Mac mostra se o chip é Apple silicon (M1 ou posterior) ou Intel. No macOS, abra o `.dmg` e arraste o Kition para Aplicativos; no Windows, execute o `-setup.exe`; no Linux, torne o `.AppImage` executável com 
+- Abra o Kition e escolha um espaço de trabalho
+- Segundo as notas da versão 0.2.9, a primeira abertura oferece um espaço de trabalho novo, uma pasta sua ou o espaço de exemplo, e não exige login nem configuração de IA. Um espaço de trabalho é uma pasta comum do seu computador.
+- Escolha como usar a IA, ou pule
+- O guia de instalação lista quatro respostas na primeira abertura: entrar no Kition Cloud, usar sua própria chave de API, continuar sem IA ou pular por enquanto. Segundo a doc, os kits funcionam sem IA.
+- Opcional: conecte um agente que você já usa
+- Execute `npm install -g @kition/cli` e depois `kition agent add claude` (ou `codex`, `cursor`). Segundo a doc, um agente do seu computador mantém o próprio login, o próprio modelo e a própria cobrança, e envia o que lê ao próprio provedor.
+- Abra a paleta de comandos
+- Pressione ⌘K no macOS ou Ctrl+K no Windows e no Linux, segundo a página de download.
+- Segundo o guia de instalação, o Kition procura uma versão nova cerca de 30 segundos depois de iniciar e depois a cada seis horas; «Auto-check» em Settings › Updates desativa isso.
+- Kition: preços, licença e privacidade
+- Segundo o [kition.ai/pricing](https://kition.ai/pricing), o aplicativo de desktop não tem níveis de recursos pagos e a IA hospedada é cobrada por uso em créditos. Os preços em dólar abaixo são cobrados pelo fornecedor em dólares americanos; o PromptQuorum os leu em 23 de dezembro de 2026. Os preços 
+- Licença: segundo o [README](https://github.com/KitionAI/kition), o Kition Desktop, os dezesseis kits e o SDK do Kition têm licença Apache-2.0; os [termos de uso](https://kition.ai/terms) acrescentam que a licença Apache não concede direitos sobre o nome nem o logotipo do Kition. O PromptQuorum não l
+- Créditos do Kition Cloud: os pacotes custam $1 por 100, $5 por 500 e $19 por 2.000 créditos, e a página de preços diz que os pacotes nunca expiram
+- Computação mensal opcional: $9 por mês por 600 créditos ou $19 por mês por 1.600 créditos, ou $90 e $190 por ano; a página de preços diz que você pode cancelar quando quiser
+- Sua própria chave: segundo o README, com seu próprio provedor de modelos você não paga nada ao Kition; o provedor cobra as próprias tarifas
+- Reembolsos: a página de preços diz «Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe.» (entre em contato com o suporte do Kition com a referência da compra; a elegibilidade segue os termos vigentes e o estado do pagame
+- Kition One: o one.kition.ai diz que não é de código aberto e que é gratuito até 10 conexões simultâneas, e depois custa $240 por ano por conexão adicional
+- Arquivos e IA: segundo o README, você pode editar localmente sem conta; com um modelo de IA remoto, o provedor dele recebe seus prompts e pode receber o conteúdo dos documentos e os anexos
+- Análise de uso: a [política de privacidade](https://kition.ai/privacy), atualizada pela última vez em 31 de outubro de 2026, diz que o Kition Desktop não envia análise de uso e que não existe configuração para ativá-la; as notas da versão 0.2.5 (18 de dezembro de 2026) mencionam, em vez disso, um in
+- ID de instalação: segundo o README, as verificações de atualização e o login levam um ID de instalação anônimo que você pode desativar em Settings › Privacy; segundo a política, o Google Analytics 4 e um cookie de visitante do Kition só são carregados no site após aceitar o banner de cookies
+- Segurança: a [página de segurança](https://kition.ai/security) diz que as chaves dos provedores de IA são guardadas como arquivos de texto simples nos dados do aplicativo Kition, sem criptografia e fora do chaveiro do sistema operacional, que comandos de shell podem aguardar aprovação e que não há u
+- Responsável e lei aplicável: nenhuma página que o PromptQuorum leu nomeia um endereço de empresa ou um país; segundo o README, o Kition é feito por um único desenvolvedor
+- Se uma decisão jurídica, de conformidade ou de residência de dados depende de quem opera os serviços hospedados do Kition, pergunte ao projeto no [GitHub Discussions](https://github.com/KitionAI/kition/discussions) antes de confiar nela.
+- O Kition serve a quem quer um aplicativo de desktop em que um agente edite documentos, planilhas e imagens reais, e aceita uma versão beta.
+- você quer que um agente de IA edite arquivos `.docx`, `.xlsx`, `.pptx`, PDF ou `.psd` em editores que mostram cada passo
+- você quer software com licença Apache-2.0 e aceita trazer sua própria chave de modelo ou um agente que já usa
+- você quer dar ao Claude Code, Codex ou Cursor os mesmos editores pela linha de comando `kition`
+- você quer incorporar editores no seu próprio produto com o SDK
+- você precisa de uma ferramenta estável e consolidada há tempos; o projeto chama esta versão de beta e as compilações para Linux de experimentais
+- você precisa do aplicativo em japonês, coreano ou alemão; a página de download lista seis idiomas de interface e nenhum deles está entre eles
+- você precisa de um fornecedor que nomeie uma empresa, um endereço e um país
+- você precisa de chaves de provedor guardadas no chaveiro do sistema operacional; segundo a página de segurança, o Kition as guarda como arquivos de texto simples
+- Kition comparado a outras ferramentas de edição para agentes de IA
+- O Kition é uma de várias ferramentas de código aberto que permitem a um agente de IA alterar arquivos reais em vez de apenas escrever texto. As duas primeiras abaixo são as mais próximas em escopo; as outras quatro cobrem áreas mais restritas. Veja o [diretório de IA local](/pt/directory) para o cat
+- **[GenOffice](https://genoffice.ai)** — segundo o [README](https://github.com/genspark-ai/genoffice), uma suíte de desktop Apache-2.0 que abre e salva arquivos `.docx`, `.xlsx` e `.pptx` nativos com um agente de IA, uma linha de comando e um servidor MCP; o Kition lista mais tipos de kit, entre eles
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** — segundo o README, uma ferramenta de linha de comando Apache-2.0 em um único binário com a qual agentes leem, editam e criam arquivos do Word, Excel e PowerPoint, com um renderizador HTML e um servidor MCP integrados; é uma ferramenta de linha
+- **[Fablecut](https://fablecut.space)** — um editor de vídeo no navegador que agentes de IA podem operar por MCP ou REST, editando uma única linha do tempo `project.json`; mais restrito que o Kition (só vídeo) e sem instalação de desktop. Veja a [análise do Fablecut](/pt/power-local-llm/fablecut-revi
+- **[CozyClay](https://cozyclay.org)** — um estúdio de pré-visualização 3D no navegador, com servidor MCP para Claude, Cursor e outros agentes; comparável ao kit Scene do Kition, mas focado em bloqueio 3D e configuração de câmeras. Veja a [análise do CozyClay](/pt/power-local-llm/cozyclay-review).
+- **[YoVoice](https://yovoice.leemysw.com)** — um estúdio de desktop Apache-2.0 para voz, clonagem de voz e música com modelos locais, com CLI, API HTTP e servidor MCP; a mesma ideia de «agente que opera uma ferramenta real», aplicada ao áudio. Veja a [análise do YoVoice](/pt/power-local-llm/yovoice-r
+- **[PapersGPT](https://papersgpt.com)** — um plugin do Zotero que conversa com PDFs e bibliotecas de pesquisa, com servidor MCP para Claude, Cursor e outros agentes; uma alternativa mais restrita e voltada à pesquisa em relação aos kits de PDF e documentos do Kition. Veja a [análise do PapersGPT](/pt
+- Esta não é uma lista exaustiva de ferramentas de edição para agentes; veja o [diretório de IA local](/pt/directory) para o catálogo atualizado com regularidade, incluindo a ficha do Kition.
+- Já posso baixar o Kition?
+- Segundo o kition.ai/download, sim: a página lista instaladores da versão 0.2.9 para macOS (Apple silicon e Intel), Windows x64 e Linux x64. O projeto chama a versão de beta e o suporte a Linux de experimental; o PromptQuorum não executou os instaladores.
+- O Kition é realmente gratuito?
+- Segundo o kition.ai/pricing, o aplicativo de desktop e todos os seus kits não têm níveis de recursos pagos. A IA hospedada no Kition Cloud é cobrada em créditos, e um provedor que você conectar cobra as próprias tarifas.
+- Segundo o README, Claude Code, Codex, Cursor e qualquer cliente MCP podem usar os kits pela linha de comando `kition`. Dentro do aplicativo, a doc cita Kition Cloud, OpenAI, DeepSeek, endpoints personalizados e agentes instalados no seu computador, e diz que as chaves de API da Anthropic não podem s
+- Segundo o README, seus arquivos ficam em uma pasta do seu computador e você pode editar localmente sem conta. Com um modelo de IA remoto, o provedor dele recebe seus prompts e pode receber o conteúdo dos documentos e os anexos; as declarações sobre análise de uso estão em Kition: preços, licença e p
+- Quais idiomas de interface o aplicativo de desktop oferece?
+- A página de download lista inglês, chinês simplificado, francês, espanhol, português do Brasil e russo. Alemão, japonês e coreano não constam dessa lista, embora o próprio site kition.ai os ofereça no menu de idiomas.
+- O Kition pode usar um modelo local?
+- A doc cita um provedor personalizado que pede um endereço de endpoint, uma API de transporte (wire API) e uma chave. O PromptQuorum não encontrou nenhuma menção ao Ollama nem ao LM Studio nas páginas que leu e não testou um modelo local.
+- Site oficial: links para kits, download, preços e doc, lido em 23 de dezembro de 2026.
+- README, licença Apache-2.0, número de estrelas e último push.
+- Versão v0.2.9 de 21 de dezembro de 2026 e seus arquivos de instalação.
+- https://kition.ai/download
+- Página de download do Kition
+- Instaladores, notas de beta e Linux, idiomas de interface e atalho da paleta de comandos.
+- https://kition.ai/docs/install-kition
+- Compilações, requisitos do sistema, primeira abertura e ritmo de atualizações, datados de 22 de dezembro de 2026 pelo fornecedor.
+- https://kition.ai/docs/configure-provider
+- Kition Cloud, chave de API própria e agentes locais para a versão 0.2.9.
+- https://kition.ai/pricing
+- Aplicativo de desktop gratuito, pacotes de créditos, computação mensal e declaração de reembolso.
+- Declarações sobre tratamento de dados e análise de uso, atualizadas em 31 de outubro de 2026.
+- Nota sobre a licença de código aberto e declarações sobre dados e responsabilidade, de 2 de dezembro de 2026.
+- https://kition.ai/security
+- Página de segurança do Kition
+- Declarações sobre armazenamento de dados, chaves de API e aprovações de agentes.
+- https://kition.ai/changelog
+- Registro de alterações do Kition
+- Notas de versão de 0.2.0 a 0.2.9.
+- Declarações sobre SDK, linha de comando e preços para desenvolvedores.
+- Espaço de equipe auto-hospedado, licença e limites de conexões.
+- https://github.com/genspark-ai/genoffice
+- README usado na seção de comparação.
+- https://github.com/iOfficeAI/OfficeCLI
+- README usado na seção de comparação.
+- [Diretório de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local a que este artigo pertence, com a ficha do Kition.
+- [Análise do GenOffice](/pt/power-local-llm/genoffice-review) — uma suíte de escritório de desktop de código aberto com agente de IA integrado para arquivos do Word, Excel e PowerPoint.
+- [Análise do Fablecut](/pt/power-local-llm/fablecut-review) — um editor de vídeo no navegador que agentes de IA podem operar por MCP ou REST.
+- [Análise do YoVoice](/pt/power-local-llm/yovoice-review) — um estúdio de voz e música de desktop Apache-2.0 com CLI, API HTTP e servidor MCP para agentes de IA.
+- [Análise do PapersGPT](/pt/power-local-llm/papersgpt-review) — um plugin do Zotero que conversa com PDFs e bibliotecas de pesquisa, com servidor MCP para agentes de IA.
+- المطورون ومستخدمو الذكاء الاصطناعي المتقدمون الذين يريدون أن يحرّر وكيل الذكاء الاصطناعي ملفات حقيقية — مستندات وجداول وعروضًا تقديمية وملفات PDF وصورًا متعددة الطبقات وفيديو — بدل الاكتفاء بتوليد النص، ومن يقارنون أدوات سطح المكتب مفتوحة المصدر لوكلاء الذكاء الاصطناعي
+- مراجعة Kition — 16 محررًا لك ولوكيل الذكاء الاصطناعي
+- مراجعة Kition AI — 16 محررًا مفتوح المصدر للوكلاء
+- Kition ([kition.ai](https://kition.ai)، والشفرة المصدرية على [github.com/KitionAI/kition](https://github.com/KitionAI/kition)) تطبيق لسطح المكتب يضم ستة عشر محررًا، تُسمّى kits، لملفات مثل مستندات Word والجداول والعروض التقديمية وملفات PDF والصور متعددة الطبقات وخطوط الفيديو الزمنية ورسومات CAD. بحس
+- مراجعة Kition AI من GitHub والموقع والوثائق: تطبيق سطح مكتب برخصة Apache-2.0، و16 محررًا للوكلاء، ومثبّتات 0.2.9، وذكاء اصطناعي مدفوع اختياري.
+- **بحسب ملف README (قُرئ في 23 ديسمبر 2026)، Kition تطبيق مجاني لسطح المكتب برخصة Apache-2.0 يضم 16 محررًا تعمل بها أنت ووكيل ذكاء اصطناعي على الملفات نفسها.** الإصدار 0.2.9 نسخة تجريبية، وتتوفر له مثبّتات لأنظمة macOS وWindows وLinux.
+- ما هو Kition وكم تبلغ تكلفته؟
+- بحسب kition.ai وملف README، Kition تطبيق مفتوح المصدر لسطح المكتب يضم 16 محررًا للمستندات والجداول والعروض التقديمية وملفات PDF والصور والفيديو وغيرها، تعمل بها أنت ووكيل ذكاء اصطناعي على الملفات نفسها. لا تعرض صفحة الأسعار مستويات مدفوعة للميزات؛ ويُحاسَب الذكاء الاصطناعي المستضاف عبر Kition Cloud 
+- الرخصة: بحسب README، تعمل Kition Desktop والـ kits الستة عشر وSDK برخصة Apache-2.0؛ أما Kition One، خادم الفرق، فله رخصة خاصة
+- النشاط: لمستودع GitHub نحو ${ST.ar('kition')} نجمة؛ نُشر الإصدار 0.2.9 في 21 ديسمبر 2026، وكان آخر push في 23 ديسمبر 2026
+- المثبّتات: macOS (Apple silicon وIntel) وWindows x64 وLinux x64 (تجريبي)، بحسب kition.ai/download
+- الذكاء الاصطناعي: تذكر الوثائق رصيد Kition Cloud، أو مفتاحك الخاص لدى OpenAI أو DeepSeek، أو نقطة نهاية مخصصة، أو وكيلًا مثبّتًا على جهازك
+- الجهة المشغّلة: بحسب README، يصنع Kition مطور واحد؛ ولا تذكر أي صفحة قرأتها PromptQuorum اسم شركة أو دولة
+- Kition: السعر والرخصة والخصوصية
+- Kition مقارنةً بأدوات تحرير أخرى لوكلاء الذكاء الاصطناعي
+- بحسب README، Kition تطبيق مجاني لسطح المكتب برخصة Apache-2.0 يضم 16 محررًا تُسمّى kits، تعمل بها أنت ووكيل ذكاء اصطناعي على الملفات نفسها.
+- تفتح مستندًا أو جدولًا أو عرضًا تقديميًا أو ملف PDF أو صورة في أحد المحررات، فيغيّر وكيل الذكاء الاصطناعي الملف نفسه بأوامر ذلك المحرر؛ وبحسب README يمكنك أن تتركه يحرّر مباشرة مع إمكان التراجع، أو أن تراجع مسودة أولًا ثم تدمجها أو تتجاهلها.
+- نُشر الإصدار 0.2.9 على GitHub في 21 ديسمبر 2026؛ ويصفه README بأنه نسخة تجريبية، ويذكر أن إصدارات Linux تجريبية
+- بحسب README، تغطي الـ kits الستة عشر الملاحظات والجداول واللوحات و`.docx` و`.xlsx` و`.pptx` وPDF وHTML وصور `.psd` متعددة الطبقات والرسوم المتجهة والتخطيطات وتصاميم الواجهات والفيديو والرسوم المتحركة ورسومات CAD والمشاهد ثلاثية الأبعاد
+- بحسب README، يمكن لعملاء MCP مثل Claude Code وCodex وCursor استخدام الـ kits نفسها دون التطبيق عبر سطر أوامر `kition`
+- لا تعرض صفحة الأسعار مستويات مدفوعة لتطبيق سطح المكتب؛ والذكاء الاصطناعي المستضاف اختياري ويُحاسَب بالرصيد
+- تذكر الوثائق Kition Cloud وOpenAI وDeepSeek ونقاط النهاية المخصصة والوكلاء المثبّتين على جهازك خيارات للذكاء الاصطناعي
+- تعرض صفحة التنزيل ست لغات للواجهة: الإنجليزية والصينية المبسطة والفرنسية والإسبانية والبرتغالية البرازيلية والروسية
+- يصف [README على GitHub](https://github.com/KitionAI/kition) أداة Kition بعبارة «The open pro suite for AI»، ويقدّمها على أنها ستة عشر محررًا احترافيًا في تطبيق مجاني لسطح المكتب، تعمل بها أنت ووكيل الذكاء الاصطناعي على الملفات نفسها. كل محرر هو kit لنوع واحد من الملفات، وبحسب README تبقى الملفات في 
+- الفكرة الأساسية: بحسب README، يخبر كل kit الوكيلَ بالأوامر التي يمكنه تشغيلها، فيشغّل الوكيل أوامر المحرر نفسها على المستند نفسه؛ وتظهر الخطوات في لوحة الوكيل
+- أوضاع التحرير: يذكر README أن «Edit directly» هو الوضع الافتراضي وأنه يمكنك التراجع عن تعديلات الوكيل، بينما يتيح «Draft first» مراجعة التغييرات ثم دمجها أو تجاهلها
+- البروتوكول: يصل الوكلاء إلى الـ kits عبر [Kit Harness Protocol](https://github.com/kitharness/kitharness) (KHP)، الذي يصفه README بأنه بروتوكول محايد يمكن لأي جهة تنفيذه
+- النشاط: لمستودع GitHub نحو ${ST.ar('kition')} نجمة؛ وأحدث إصدار هو v0.2.9 (21 ديسمبر 2026)، وآخر تحديث في المصدر هو أحدث push في 23 ديسمبر 2026، بحسب GitHub، وقُرئ في 23 ديسمبر 2026
+- نموذج الذكاء الاصطناعي: بحسب الوثائق، يعمل Kition دون ذكاء اصطناعي؛ ويحتاج الوكيل إلى مزوّد تربطه، أو Kition Cloud، أو وكيل مثبّت على جهازك
+- الجهة المشغّلة: بحسب README، يصنع Kition مطور واحد، وتذكر الشروط «registered jurisdiction» الخاصة بـ Kition دون أن تسمّي دولة
+- يصف المشروع هذا الإصدار بأنه تجريبي. وتستثني [شروط الاستخدام](https://kition.ai/terms) (بتاريخ 2 ديسمبر 2026) المسؤولية عن فقدان البيانات («data loss (back up!)»)؛ احتفظ بنسخ احتياطية من الملفات المهمة.
+- بحسب [README](https://github.com/KitionAI/kition) و[developer.kition.ai](https://developer.kition.ai)، يجمع Kition بين ستة عشر kit، ووكيل مدمج، وسطر أوامر لوكلاء آخرين، وSDK للمطورين. يسرد الجدول أدناه صيغ الملفات التي يذكرها README لكل kit.
+- **تحرير الملف الذي لديك**: بحسب README، يستطيع الوكيل العمل على طبقات ملف `.psd` ومعادلات مصنف `.xlsx` وأنماط مستند `.docx`، ويمكنك متابعة تحرير النتيجة وحفظها بالصيغة الأصلية
+- **محررات كاملة**: بحسب README، ينسّق Doc صفحات بأعمدة وحروف استهلالية وحواشٍ سفلية، ويحسب Sheet المعادلات ويرسم المخططات، ويشغّل Slide الانتقالات والحركات، ويضيف PDF التعليقات ويملأ النماذج
+- **سطر أوامر Kition**: يمنحك `npm install -g @kition/cli` الأمر `kition`، ويتيح `kition agent add claude` (أو `codex` أو `cursor`) لذلك الوكيل استخدام الـ kits الستة عشر دون التطبيق، بحسب README
+- **خيارات الوكيل داخل التطبيق**: تذكر الوثائق، المؤرخة 22 ديسمبر 2026، Kition Cloud وOpenAI وDeepSeek ونقطة نهاية مخصصة أو وكيلًا على جهازك مثل Codex أو Claude Code أو Gemini أو Grok؛ وتذكر أن مفاتيح Anthropic API لا يمكن ربطها في الإصدار 0.2.9
+- **SDK للمطورين**: يضمّن `npm i @kition/sdk` المحررات في صفحة ويب أو يشغّلها دون واجهة؛ ويذكر developer.kition.ai أن SDK لا يحتاج إلى مفتاح ويصف كل الميزات بأنها مجانية
+- **Kition One**: مساحة عمل للفرق مستضافة ذاتيًا مع تحرير مشترك في الوقت الفعلي؛ ويذكر one.kition.ai أنها ليست مفتوحة المصدر
+- تعني الشرطة أن README لا يسرد صيغ عرض فقط لذلك الـ kit. ولا يضع README علامة «معاينة» على أي kit، ويصف الإصدار بأنه تجريبي.
+- **Kition Desktop 0.2.9 تنزيل مجاني لأنظمة macOS وWindows وLinux.** تسرد [kition.ai/download](https://kition.ai/download) المثبّتات، وتذكر أن التطبيق نسخة تجريبية بدعم تجريبي لنظام Linux وبلا إصدار للجوال؛ والملفات نفسها متاحة على [GitHub Releases](https://github.com/KitionAI/kition/releases).
+- ملف `.dmg` من [kition.ai/download](https://kition.ai/download)؛ macOS 11.0 أو أحدث
+- ملف `.dmg` من [kition.ai/download](https://kition.ai/download)؛ macOS 11.0 أو أحدث
+- `-setup.exe`؛ يثبَّت لحساب المستخدم الحالي فقط
+- `.AppImage` مبني على Ubuntu 22.04
+- `npm install -g @kition/cli`، انظر [developer.kition.ai](https://developer.kition.ai)
+- `npm i @kition/sdk`، انظر [developer.kition.ai](https://developer.kition.ai)
+- أحدث إصدار هو **0.2.9**، نُشر في 21 ديسمبر 2026، وآخر تحديث في المصدر هو أحدث push في 23 ديسمبر 2026، بحسب [GitHub](https://github.com/KitionAI/kition/releases)، وقُرئ في 23 ديسمبر 2026. وتأتي أنواع الملفات ومتطلبات النظام وملاحظات التثبيت من [دليل التثبيت](https://kition.ai/docs/install-kition) الذ
+- تتبع هذه الخطوات [دليل التثبيت](https://kition.ai/docs/install-kition) ودليل [Set up AI](https://kition.ai/docs/configure-provider) و[صفحة التنزيل](https://kition.ai/download)، وقُرئت في 23 ديسمبر 2026؛ ولم تشغّلها PromptQuorum.
+- اختر الملف المناسب لنظامك من kition.ai/download؛ وعلى جهاز Mac تبيّن لك القائمة Apple › حول هذا الـ Mac هل المعالج Apple silicon (M1 أو أحدث) أم Intel. في macOS افتح ملف `.dmg` واسحب Kition إلى التطبيقات، وفي Windows شغّل `-setup.exe`، وفي Linux اجعل ملف `.AppImage` قابلًا للتنفيذ بالأمر `chmod +x K
+- شغّل Kition واختر مساحة عمل
+- بحسب ملاحظات الإصدار 0.2.9، يتيح أول تشغيل مساحة عمل جديدة أو مجلدًا من اختيارك أو مساحة العمل التجريبية، دون تسجيل دخول أو إعداد للذكاء الاصطناعي. ومساحة العمل مجلد عادي على جهازك.
+- اختر طريقة استخدام الذكاء الاصطناعي أو تخطَّ ذلك
+- يسرد دليل التثبيت أربعة اختيارات عند أول تشغيل: تسجيل الدخول إلى Kition Cloud، أو استخدام مفتاح API الخاص بك، أو المتابعة دون ذكاء اصطناعي، أو التخطي الآن. وبحسب الوثائق تعمل الـ kits دون ذكاء اصطناعي.
+- اختياري: اربط وكيلًا تستخدمه بالفعل
+- شغّل `npm install -g @kition/cli` ثم `kition agent add claude` (أو `codex` أو `cursor`). وبحسب الوثائق يحتفظ الوكيل الموجود على جهازك بتسجيل دخوله الخاص ونموذجه الخاص وفاتورته الخاصة، ويرسل ما يقرؤه إلى مزوّده.
+- اضغط ⌘K في macOS أو Ctrl+K في Windows وLinux، بحسب صفحة التنزيل.
+- بحسب دليل التثبيت، يبحث Kition عن إصدار جديد بعد نحو 30 ثانية من التشغيل ثم كل ست ساعات؛ ويوقف الخيار «Auto-check» في Settings › Updates ذلك.
+- Kition: السعر والرخصة والخصوصية
+- بحسب [kition.ai/pricing](https://kition.ai/pricing)، لا توجد لتطبيق سطح المكتب مستويات مدفوعة للميزات، ويُحاسَب الذكاء الاصطناعي المستضاف بحسب الاستخدام بالرصيد. أسعار الدولار أدناه تفوترها الجهة المطوّرة بالدولار الأمريكي؛ وقرأتها PromptQuorum في 23 ديسمبر 2026.
+- الرخصة: بحسب [README](https://github.com/KitionAI/kition)، تعمل Kition Desktop والـ kits الستة عشر وKition SDK برخصة Apache-2.0؛ وتضيف [شروط الاستخدام](https://kition.ai/terms) أن رخصة Apache لا تمنح حقوقًا في اسم Kition أو شعارها. لم تقرأ PromptQuorum ملف الرخصة في مستودع كل kit
+- رصيد Kition Cloud: تباع الباقات بسعر $1 مقابل 100 رصيد، و$5 مقابل 500، و$19 مقابل 2,000، وتذكر صفحة الأسعار أن الباقات لا تنتهي صلاحيتها
+- حوسبة شهرية اختيارية: $9 شهريًا مقابل 600 رصيد أو $19 شهريًا مقابل 1,600 رصيد، أو $90 و$190 سنويًا؛ وتذكر صفحة الأسعار أنه يمكنك الإلغاء في أي وقت
+- مفتاحك الخاص: بحسب README، لا تدفع شيئًا إلى Kition عند استخدام مزوّد النماذج الخاص بك؛ ويفرض المزوّد أسعاره الخاصة
+- الاسترداد: تقول صفحة الأسعار «Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe.» (تواصل مع دعم Kition مع مرجع الشراء؛ وتتبع الأهلية الشروط الحالية وحالة الدفع المسجلة لدى Stripe)
+- Kition One: يذكر one.kition.ai أنه ليس مفتوح المصدر وأنه مجاني حتى 10 اتصالات متزامنة، ثم يكلّف $240 سنويًا لكل اتصال إضافي
+- الملفات والذكاء الاصطناعي: بحسب README، يمكنك التحرير محليًا دون حساب؛ وعند استخدام نموذج ذكاء اصطناعي بعيد يتلقى مزوّده أوامرك، وقد يتلقى محتوى المستندات والمرفقات
+- تحليلات الاستخدام: تذكر [سياسة الخصوصية](https://kition.ai/privacy)، المحدَّثة آخر مرة في 31 أكتوبر 2026، أن Kition Desktop لا يرسل تحليلات استخدام وأنه لا يوجد إعداد لتفعيلها؛ أما ملاحظات الإصدار 0.2.5 (18 ديسمبر 2026) فتذكر مفتاح إحصاءات الاستخدام ضمن «Privacy». لم تستطع PromptQuorum التوفيق بين ا
+- معرّف التثبيت: بحسب README، تحمل عمليات التحقق من التحديثات وتسجيل الدخول معرّف تثبيت مجهول الهوية يمكنك إيقافه في Settings › Privacy؛ وبحسب السياسة لا يُحمَّل Google Analytics 4 وملف تعريف ارتباط زائر Kition على الموقع إلا بعد قبول شريط ملفات تعريف الارتباط
+- الأمان: تذكر [صفحة الأمان](https://kition.ai/security) أن مفاتيح مزوّدي الذكاء الاصطناعي تُحفظ في ملفات نصية عادية غير مشفّرة داخل بيانات تطبيق Kition، لا في سلسلة مفاتيح نظام التشغيل، وأن أوامر shell يمكن أن تنتظر الموافقة، وأنه لا توجد شاشة أذونات لكل أداة
+- الجهة المشغّلة والقانون المطبّق: لا تذكر أي صفحة قرأتها PromptQuorum عنوان شركة أو دولة؛ وبحسب README يصنع Kition مطور واحد
+- إذا كان قرار قانوني أو متعلق بالامتثال أو بمكان تخزين البيانات يتوقف على من يشغّل خدمات Kition المستضافة، فاسأل المشروع عبر [GitHub Discussions](https://github.com/KitionAI/kition/discussions) قبل الاعتماد عليه.
+- يناسب Kition من يريد تطبيقًا لسطح المكتب يحرّر فيه وكيل ذكاء اصطناعي مستندات وجداول وصورًا حقيقية، ويقبل نسخة تجريبية.
+- أردت أن يحرّر وكيل ذكاء اصطناعي ملفات `.docx` و`.xlsx` و`.pptx` وPDF و`.psd` في محررات تُظهر كل خطوة
+- أردت برنامجًا برخصة Apache-2.0 ولا يزعجك أن تجلب مفتاح نموذجك الخاص أو وكيلًا تستخدمه بالفعل
+- أردت أن تمنح Claude Code أو Codex أو Cursor المحررات نفسها عبر سطر أوامر `kition`
+- أردت تضمين محررات في منتجك الخاص باستخدام SDK
+- احتجت أداة مستقرة ومجرَّبة منذ زمن؛ فالمشروع يصف هذا الإصدار بأنه تجريبي وإصدارات Linux بأنها تجريبية
+- احتجت التطبيق بالعربية؛ فصفحة التنزيل تسرد ست لغات للواجهة ليست العربية بينها
+- احتجت جهة مزوّدة تذكر اسم شركة وعنوانًا ودولة
+- احتجت حفظ مفاتيح المزوّدين في سلسلة مفاتيح نظام التشغيل؛ فبحسب صفحة الأمان يحفظها Kition في ملفات نصية عادية
+- Kition مقارنةً بأدوات تحرير أخرى لوكلاء الذكاء الاصطناعي
+- Kition إحدى عدة أدوات مفتوحة المصدر تتيح لوكيل ذكاء اصطناعي تغيير ملفات حقيقية بدل كتابة النص فقط. الأداتان الأوليان أدناه الأقرب في النطاق؛ أما الأربع الأخرى فتغطي مجالات أضيق. انظر [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الفهرس الكامل.
+- **[GenOffice](https://genoffice.ai)**: بحسب [README](https://github.com/genspark-ai/genoffice)، حزمة مكتبية لسطح المكتب برخصة Apache-2.0 تفتح ملفات `.docx` و`.xlsx` و`.pptx` الأصلية وتحفظها بوكيل ذكاء اصطناعي وسطر أوامر وخادم MCP؛ ويسرد Kition أنواع kits أكثر، منها الصور متعددة الطبقات والفيديو وCAD
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)**: بحسب README، أداة سطر أوامر برخصة Apache-2.0 في ملف تنفيذي واحد يقرأ بها الوكلاء ملفات Word وExcel وPowerPoint ويحرّرونها وينشئونها، مع مُصيِّر HTML وخادم MCP مدمجين؛ وهي أداة سطر أوامر بينما Kition تطبيق لسطح المكتب بمحررات. لم تجرّبها Prompt
+- **[Fablecut](https://fablecut.space)**: محرر فيديو داخل المتصفح يمكن لوكلاء الذكاء الاصطناعي تشغيله عبر MCP أو REST، ويحرّر خطًا زمنيًا واحدًا في `project.json`؛ نطاقه أضيق من Kition (فيديو فقط) وبلا تثبيت على سطح المكتب. انظر [مراجعة Fablecut](/ar/power-local-llm/fablecut-review).
+- **[CozyClay](https://cozyclay.org)**: استوديو معاينة ثلاثية الأبعاد داخل المتصفح مع خادم MCP لـ Claude وCursor ووكلاء آخرين؛ يقارَن بـ kit المسمّى Scene في Kition، لكنه يركّز على تخطيط المشاهد ثلاثية الأبعاد وإعداد الكاميرات. انظر [مراجعة CozyClay](/ar/power-local-llm/cozyclay-review).
+- **[YoVoice](https://yovoice.leemysw.com)**: استوديو لسطح المكتب برخصة Apache-2.0 للصوت واستنساخ الصوت والموسيقى بنماذج محلية، مع CLI وواجهة HTTP API وخادم MCP؛ الفكرة نفسها «وكيل يشغّل أداة حقيقية» مطبّقة على الصوت. انظر [مراجعة YoVoice](/ar/power-local-llm/yovoice-review).
+- **[PapersGPT](https://papersgpt.com)**: إضافة لـ Zotero تتحدث مع ملفات PDF والمكتبات البحثية، مع خادم MCP لـ Claude وCursor ووكلاء آخرين؛ بديل أضيق ومركّز على البحث مقارنةً بـ kits الخاصة بـ PDF والمستندات في Kition. انظر [مراجعة PapersGPT](/ar/power-local-llm/papersgpt-review).
+- ليست هذه قائمة شاملة بأدوات التحرير للوكلاء؛ انظر [دليل الذكاء الاصطناعي المحلي](/ar/directory) للفهرس المحدَّث بانتظام، ومنه صفحة Kition.
+- هل يمكنني تنزيل Kition الآن؟
+- بحسب kition.ai/download، نعم: تسرد الصفحة مثبّتات الإصدار 0.2.9 لأنظمة macOS (Apple silicon وIntel) وWindows x64 وLinux x64. ويصف المشروع الإصدار بأنه تجريبي ودعم Linux بأنه تجريبي؛ ولم تشغّل PromptQuorum المثبّتات.
+- بحسب kition.ai/pricing، لا توجد لتطبيق سطح المكتب وكل kits فيه مستويات مدفوعة للميزات. ويُحاسَب الذكاء الاصطناعي المستضاف في Kition Cloud بالرصيد، ويفرض أي مزوّد تربطه أسعاره الخاصة.
+- أي وكلاء ذكاء اصطناعي يعملون مع Kition؟
+- بحسب README، يمكن لـ Claude Code وCodex وCursor وأي عميل MCP استخدام الـ kits عبر سطر أوامر `kition`. وداخل التطبيق تذكر الوثائق Kition Cloud وOpenAI وDeepSeek ونقاط النهاية المخصصة والوكلاء المثبّتين على جهازك، وتذكر أن مفاتيح Anthropic API لا يمكن ربطها في الإصدار 0.2.9.
+- بحسب README، تبقى ملفاتك في مجلد على جهازك ويمكنك التحرير محليًا دون حساب. وعند استخدام نموذج ذكاء اصطناعي بعيد يتلقى مزوّده أوامرك، وقد يتلقى محتوى المستندات والمرفقات؛ وتوجد الأقوال المتعلقة بتحليلات الاستخدام في قسم «Kition: السعر والرخصة والخصوصية».
+- ما لغات الواجهة التي يوفّرها تطبيق سطح المكتب؟
+- تسرد صفحة التنزيل الإنجليزية والصينية المبسطة والفرنسية والإسبانية والبرتغالية البرازيلية والروسية. ولا تظهر العربية في تلك القائمة، ولم تتحقق PromptQuorum من وجودها في أي مكان آخر.
+- هل يمكن لـ Kition استخدام نموذج محلي؟
+- تذكر الوثائق مزوّدًا مخصصًا يطلب عنوان نقطة نهاية وwire API ومفتاحًا. ولم تجد PromptQuorum أي ذكر لـ Ollama أو LM Studio في الصفحات التي قرأتها، ولم تجرّب نموذجًا محليًا.
+- الموقع الرسمي: روابط kits والتنزيل والأسعار والوثائق، وقُرئ في 23 ديسمبر 2026.
+- ملف README ورخصة Apache-2.0 وعدد النجوم وآخر push.
+- الإصدار v0.2.9 بتاريخ 21 ديسمبر 2026 وملفات تثبيته.
+- https://kition.ai/download
+- المثبّتات وملاحظات النسخة التجريبية وLinux ولغات الواجهة واختصار لوحة الأوامر.
+- https://kition.ai/docs/install-kition
+- الإصدارات ومتطلبات النظام وأول تشغيل ووتيرة التحديث، بتاريخ 22 ديسمبر 2026 بحسب الجهة المطوّرة.
+- https://kition.ai/docs/configure-provider
+- Kition Cloud ومفتاح API الخاص والوكلاء المحليون للإصدار 0.2.9.
+- https://kition.ai/pricing
+- تطبيق سطح المكتب المجاني وباقات الرصيد والحوسبة الشهرية وبيان الاسترداد.
+- أقوال معالجة البيانات وتحليلات الاستخدام، المحدَّثة في 31 أكتوبر 2026.
+- ملاحظة عن رخصة المصدر المفتوح وأقوال البيانات والمسؤولية، بتاريخ 2 ديسمبر 2026.
+- https://kition.ai/security
+- أقوال تخزين البيانات ومفاتيح API وموافقات الوكلاء.
+- https://kition.ai/changelog
+- ملاحظات الإصدارات من 0.2.0 إلى 0.2.9.
+- أقوال SDK وسطر الأوامر وأسعار المطورين.
+- مساحة عمل الفرق المستضافة ذاتيًا والرخصة وحدود الاتصالات.
+- https://github.com/genspark-ai/genoffice
+- ملف README المستخدم في قسم المقارنة.
+- https://github.com/iOfficeAI/OfficeCLI
+- ملف README المستخدم في قسم المقارنة.
+- [دليل الذكاء الاصطناعي المحلي](/ar/directory): الفهرس الكامل لأدوات الذكاء الاصطناعي المحلي الذي ينتمي إليه هذا المقال، ومنه صفحة Kition.
+- [مراجعة GenOffice](/ar/power-local-llm/genoffice-review): حزمة مكتبية مفتوحة المصدر لسطح المكتب بوكيل ذكاء اصطناعي مدمج لملفات Word وExcel وPowerPoint.
+- [مراجعة Fablecut](/ar/power-local-llm/fablecut-review): محرر فيديو داخل المتصفح يمكن لوكلاء الذكاء الاصطناعي تشغيله عبر MCP أو REST.
+- [مراجعة YoVoice](/ar/power-local-llm/yovoice-review): استوديو صوت وموسيقى لسطح المكتب برخصة Apache-2.0 مع CLI وواجهة HTTP API وخادم MCP لوكلاء الذكاء الاصطناعي.
+- [مراجعة PapersGPT](/ar/power-local-llm/papersgpt-review): إضافة Zotero تتحدث مع ملفات PDF والمكتبات البحثية مع خادم MCP لوكلاء الذكاء الاصطناعي.
+- AI 에이전트가 텍스트 생성에 그치지 않고 문서, 스프레드시트, 슬라이드, PDF, 레이어 이미지, 영상 같은 실제 파일을 편집하길 원하는 개발자와 AI 파워 유저, 그리고 AI 에이전트용 오픈소스 데스크톱 도구를 비교하는 분
+- Kition 리뷰: 사용자와 AI 에이전트의 편집기 16개
+- Kition AI 리뷰: AI 에이전트용 오픈소스 편집기 16개
+- Kition([kition.ai](https://kition.ai), 소스 코드는 [github.com/KitionAI/kition](https://github.com/KitionAI/kition))은 Word 문서, 스프레드시트, 슬라이드, PDF, 레이어 이미지, 영상 타임라인, CAD 도면 같은 파일을 위해 키트(kit)라 부르는 편집기 16개를 갖춘 데스크톱 앱입니다. README에 따르면 사용자와 AI 에이전트가 같은 파일을 같은 명령으로 다룹니다. 이 리뷰는 기능, 설치 방법, 라이선스·가격·프라이버시에 관한 설명, 비슷
+- Kition AI 리뷰: GitHub·공식 사이트·문서 기준 Apache-2.0 데스크톱 앱, 에이전트용 편집기 16개, 0.2.9 설치 파일, 선택형 유료 AI. 직접 테스트하지 않았습니다.
+- **README에 따르면(2026년 12월 23일에 읽은 내용), Kition은 사용자와 AI 에이전트가 같은 파일을 다루는 편집기 16개를 갖춘 Apache-2.0 라이선스의 무료 데스크톱 앱입니다.** 버전 0.2.9는 베타이며 macOS, Windows, Linux용 설치 파일이 있습니다.
+- kition.ai와 README에 따르면 Kition은 문서, 스프레드시트, 슬라이드, PDF, 이미지, 영상 등을 다루는 편집기 16개를 갖춘 오픈소스 데스크톱 앱으로, 사용자와 AI 에이전트가 같은 파일을 다룹니다. 가격 페이지에는 유료 기능 요금제가 없으며, Kition Cloud의 호스팅 AI는 사용량에 따라 크레딧으로 청구됩니다.
+- 라이선스: README에 따르면 Kition Desktop, 키트 16개, SDK는 Apache-2.0이고, 팀용 서버인 Kition One은 별도 라이선스입니다
+- 활동: GitHub 저장소의 스타는 약 ${ST.ko('kition')}개이며, 버전 0.2.9는 2026년 12월 21일에 공개되었고 마지막 푸시는 2026년 12월 23일입니다
+- 설치 파일: kition.ai/download에 따르면 macOS(Apple silicon과 Intel), Windows x64, Linux x64(실험적)가 있습니다
+- AI: 문서에는 Kition Cloud 크레딧, 본인의 OpenAI 키, DeepSeek, 사용자 지정 엔드포인트, 또는 컴퓨터에 이미 있는 에이전트가 나옵니다
+- 운영자: README에 따르면 Kition은 개발자 한 명이 만듭니다. PromptQuorum이 읽은 어느 페이지에도 회사 이름이나 국가는 나와 있지 않습니다
+- Kition과 다른 AI 에이전트용 편집 도구 비교
+- README에 따르면 Kition은 키트라 부르는 편집기 16개를 갖추고, 사용자와 AI 에이전트가 같은 파일을 다루는 Apache-2.0 라이선스의 무료 데스크톱 앱입니다.
+- 편집기에서 문서, 스프레드시트, 슬라이드, PDF, 이미지를 열면 에이전트가 그 편집기의 명령으로 같은 파일을 바꿉니다. README에 따르면 직접 편집하고 되돌릴 수도 있고, 먼저 초안을 검토한 뒤 병합하거나 버릴 수도 있습니다.
+- 버전 0.2.9는 2026년 12월 21일 GitHub에 공개되었습니다. README는 이를 베타라 부르며 Linux 빌드는 실험적이라고 밝힙니다
+- README에 따르면 키트 16개는 노트, 표, 보드, `.docx`, `.xlsx`, `.pptx`, PDF, HTML, 레이어가 있는 `.psd` 이미지, 벡터 그래픽, 레이아웃, UI 디자인, 영상, 모션 그래픽, CAD 도면, 3D 장면을 다룹니다
+- README에 따르면 Claude Code, Codex, Cursor 같은 MCP 클라이언트는 `kition` 명령줄을 통해 앱 없이도 같은 키트를 쓸 수 있습니다
+- 가격 페이지에는 데스크톱 앱의 유료 요금제가 없으며, 호스팅 AI는 선택 사항이고 크레딧으로 청구됩니다
+- 문서에는 AI 선택지로 Kition Cloud, OpenAI, DeepSeek, 사용자 지정 엔드포인트, 컴퓨터에 설치된 에이전트가 나옵니다
+- 다운로드 페이지에는 인터페이스 언어 6개(영어, 중국어 간체, 프랑스어, 스페인어, 브라질 포르투갈어, 러시아어)가 나옵니다
+- [GitHub README](https://github.com/KitionAI/kition)는 Kition을 “The open pro suite for AI”라 부르며, 사용자와 AI 에이전트가 같은 파일을 다루는 전문가용 편집기 16개를 갖춘 무료 데스크톱 앱이라고 설명합니다. 각 편집기는 한 종류의 파일을 위한 키트이며, README에 따르면 파일은 컴퓨터의 폴더에 그대로 있습니다.
+- 핵심 아이디어: README에 따르면 각 키트가 에이전트에게 실행할 수 있는 명령을 알려 주고, 에이전트는 편집기와 같은 명령을 같은 문서에 실행합니다. 단계는 에이전트 패널에 표시됩니다
+- 편집 모드: README에 따르면 “Edit directly”가 기본이며 에이전트의 편집을 되돌릴 수 있고, “Draft first”는 변경 사항을 검토한 뒤 병합하거나 버릴 수 있게 합니다
+- 프로토콜: 에이전트는 [Kit Harness Protocol](https://github.com/kitharness/kitharness)(KHP)을 통해 키트에 접근합니다. README는 누구나 구현할 수 있는 중립 프로토콜이라고 설명합니다
+- 활동: GitHub 저장소의 스타는 약 ${ST.ko('kition')}개입니다. 최신 릴리스는 v0.2.9(2026년 12월 21일)이고, 업스트림의 마지막 업데이트는 2026년 12월 23일의 최신 푸시입니다(GitHub, 2026년 12월 23일에 읽은 내용)
+- AI 모델: 문서에 따르면 Kition은 AI 없이도 동작합니다. 에이전트에는 연결한 제공업체, Kition Cloud, 또는 컴퓨터에 이미 있는 에이전트가 필요합니다
+- 운영자: README에 따르면 Kition은 개발자 한 명이 만듭니다. 이용 약관은 Kition의 “registered jurisdiction”을 언급하지만 국가를 밝히지 않습니다
+- 프로젝트는 이 버전을 베타라 부릅니다. [이용 약관](https://kition.ai/terms)(2026년 12월 2일자)은 데이터 손실에 대한 책임을 제외합니다(“data loss (back up!)”). 중요한 파일은 백업하세요.
+- [README](https://github.com/KitionAI/kition)와 [developer.kition.ai](https://developer.kition.ai)에 따르면 Kition은 키트 16개, 내장 에이전트, 다른 에이전트를 위한 명령줄, 개발자용 SDK를 합친 것입니다. 아래 표는 README가 각 키트에 대해 나열한 파일 형식입니다.
+- **이미 가진 파일 편집**: README에 따르면 에이전트는 `.psd`의 레이어, `.xlsx` 통합 문서의 수식, `.docx` 문서의 스타일을 다룰 수 있으며, 결과를 계속 편집해 원래 형식으로 저장할 수 있습니다
+- **본격적인 편집기**: README에 따르면 Doc은 단 나누기, 드롭 캡, 각주가 있는 페이지를 배치하고, Sheet는 수식을 계산하고 차트를 그리며, Slide는 전환과 애니메이션을 재생하고, PDF는 주석을 달고 양식을 채웁니다
+- **Kition 명령줄**: `npm install -g @kition/cli`로 `kition` 명령을 받고, `kition agent add claude`(또는 `codex`, `cursor`)를 실행하면 그 에이전트가 앱 없이 키트 16개를 쓸 수 있습니다(README)
+- **앱 안의 에이전트 선택지**: 2026년 12월 22일자 문서에는 Kition Cloud, OpenAI, DeepSeek, 사용자 지정 엔드포인트, 컴퓨터의 Codex·Claude Code·Gemini·Grok 같은 에이전트가 나옵니다. 문서에 따르면 버전 0.2.9에서는 Anthropic API 키를 연결할 수 없습니다
+- **개발자용 SDK**: `npm i @kition/sdk`로 편집기를 웹 페이지에 넣거나 화면 없이 실행할 수 있습니다. developer.kition.ai는 SDK에 키가 필요 없고 모든 기능이 무료라고 밝힙니다
+- **Kition One**: 실시간 공동 편집이 되는 팀용 셀프 호스팅 워크스페이스입니다. one.kition.ai는 오픈소스가 아니라고 밝힙니다
+- 대시는 README가 그 키트의 보기 전용 형식을 나열하지 않았다는 뜻입니다. README는 어느 키트도 미리 보기로 표시하지 않으며 버전을 베타라 부릅니다.
+- **Kition Desktop 0.2.9는 macOS, Windows, Linux용 무료 다운로드입니다.** [kition.ai/download](https://kition.ai/download)에는 설치 파일이 나열되어 있으며, 앱은 베타이고 Linux 지원은 실험적이며 모바일 버전은 없다고 적혀 있습니다. 같은 파일이 [GitHub Releases](https://github.com/KitionAI/kition/releases)에도 있습니다.
+- [kition.ai/download](https://kition.ai/download)의 `.dmg`, macOS 11.0 이상
+- [kition.ai/download](https://kition.ai/download)의 `.dmg`, macOS 11.0 이상
+- `-setup.exe`, 현재 사용자 계정에만 설치
+- `.AppImage`, Ubuntu 22.04에서 빌드
+- `npm install -g @kition/cli`, [developer.kition.ai](https://developer.kition.ai) 참고
+- `npm i @kition/sdk`, [developer.kition.ai](https://developer.kition.ai) 참고
+- 최신 릴리스는 2026년 12월 21일에 공개된 **0.2.9**이며, 업스트림의 마지막 업데이트는 2026년 12월 23일의 최신 푸시입니다([GitHub](https://github.com/KitionAI/kition/releases), 2026년 12월 23일에 읽은 내용). 파일 종류, 시스템 요구 사항, 설치 참고는 제공업체가 2026년 12월 22일자로 표시한 [설치 가이드](https://kition.ai/docs/install-kition)를 따릅니다. PromptQuorum은 설치 파일을 내려받거나 실행하지 않았고 
+- 아래 단계는 2026년 12월 23일에 읽은 [설치 가이드](https://kition.ai/docs/install-kition), [Set up AI 가이드](https://kition.ai/docs/configure-provider), [다운로드 페이지](https://kition.ai/download)를 따릅니다. PromptQuorum은 이 단계를 실행하지 않았습니다.
+- kition.ai/download에서 사용 중인 시스템에 맞는 파일을 고릅니다. Mac에서는 Apple 메뉴 › 이 Mac에 관하여에서 칩이 Apple silicon(M1 이후)인지 Intel인지 확인할 수 있습니다. macOS에서는 `.dmg`를 열어 Kition을 응용 프로그램으로 끌어다 놓고, Windows에서는 `-setup.exe`를 실행하며, Linux에서는 `chmod +x Kition*.AppImage`로 `.AppImage`를 실행 가능하게 만든 뒤 실행합니다.
+- 버전 0.2.9 릴리스 노트에 따르면 첫 실행에서 새 워크스페이스, 본인의 폴더, 예제 워크스페이스 중에서 고를 수 있으며 로그인이나 AI 설정은 필요 없습니다. 워크스페이스는 컴퓨터의 일반 폴더입니다.
+- 설치 가이드는 첫 실행 때의 선택지 네 가지를 나열합니다. Kition Cloud에 로그인, 본인의 API 키 사용, AI 없이 계속, 지금은 건너뛰기입니다. 문서에 따르면 키트는 AI 없이도 동작합니다.
+- `npm install -g @kition/cli`를 실행한 뒤 `kition agent add claude`(또는 `codex`, `cursor`)를 실행합니다. 문서에 따르면 컴퓨터의 에이전트는 자체 로그인, 자체 모델, 자체 청구를 그대로 유지하며, 읽은 내용을 자체 제공업체로 보냅니다.
+- 다운로드 페이지에 따르면 macOS에서는 ⌘K, Windows와 Linux에서는 Ctrl+K를 누릅니다.
+- 설치 가이드에 따르면 Kition은 시작 약 30초 뒤에 새 버전을 확인하고 이후 6시간마다 확인합니다. Settings › Updates의 “Auto-check”로 끌 수 있습니다.
+- [kition.ai/pricing](https://kition.ai/pricing)에 따르면 데스크톱 앱에는 유료 기능 요금제가 없고, 호스팅 AI는 사용량에 따라 크레딧으로 청구됩니다. 아래 달러 가격은 제공업체가 미국 달러로 청구하며, PromptQuorum이 2026년 12월 23일에 읽었습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- 라이선스: [README](https://github.com/KitionAI/kition)에 따르면 Kition Desktop, 키트 16개, Kition SDK는 Apache-2.0입니다. [이용 약관](https://kition.ai/terms)은 Apache 라이선스가 Kition의 이름과 로고에 대한 권리를 주지 않는다고 덧붙입니다. PromptQuorum은 각 키트 저장소의 라이선스 파일은 읽지 않았습니다
+- Kition Cloud 크레딧: 팩은 100 크레딧에 $1, 500 크레딧에 $5, 2,000 크레딧에 $19이며, 가격 페이지에 따르면 팩은 만료되지 않습니다
+- 선택형 월간 컴퓨팅: 600 크레딧에 월 $9, 1,600 크레딧에 월 $19, 또는 연 $90과 연 $190입니다. 가격 페이지에 따르면 언제든 해지할 수 있습니다
+- 본인의 키: README에 따르면 본인의 모델 제공업체를 쓰면 Kition에 아무것도 내지 않으며, 제공업체가 자체 요금을 청구합니다
+- 환불: 가격 페이지는 “Contact Kition support with the purchase reference. Eligibility follows the current terms and the payment state recorded by Stripe.”라고 적고 있습니다(구매 참조 번호와 함께 Kition 지원팀에 문의하세요. 자격은 현재 약관과 Stripe에 기록된 결제 상태를 따릅니다)
+- Kition One: one.kition.ai는 오픈소스가 아니며 동시 연결 10개까지 무료이고, 그 이후에는 연결 하나당 연 $240이라고 밝힙니다
+- 파일과 AI: README에 따르면 계정 없이 로컬에서 편집할 수 있습니다. 원격 AI 모델을 쓰면 그 제공업체가 프롬프트를 받고 문서 내용과 첨부 파일도 받을 수 있습니다
+- 사용 분석: 2026년 10월 31일에 마지막으로 갱신된 [개인정보처리방침](https://kition.ai/privacy)은 Kition Desktop이 사용 분석을 보내지 않으며 이를 켜는 설정도 없다고 밝힙니다. 반면 버전 0.2.5(2026년 12월 18일) 릴리스 노트는 Privacy 아래에 사용 통계 스위치가 있다고 언급합니다. PromptQuorum은 두 내용을 맞춰 보지 못했습니다. Settings › Privacy를 확인하세요
+- 설치 ID: README에 따르면 업데이트 확인과 로그인에는 익명 설치 ID가 포함되며 Settings › Privacy에서 끌 수 있습니다. 방침에 따르면 Google Analytics 4와 Kition 방문자 쿠키는 웹사이트에서 쿠키 배너에 동의한 뒤에만 로드됩니다
+- 보안: [보안 페이지](https://kition.ai/security)에 따르면 AI 제공업체 키는 Kition 앱 데이터 안에 암호화되지 않은 일반 텍스트 파일로 저장되며 운영체제 키체인에는 들어가지 않습니다. 셸 명령은 승인을 기다릴 수 있지만 도구별 권한 화면은 없습니다
+- 운영자와 준거법: PromptQuorum이 읽은 어느 페이지에도 회사 주소나 국가는 나와 있지 않습니다. README에 따르면 Kition은 개발자 한 명이 만듭니다
+- Kition의 호스팅 서비스를 누가 운영하는지에 따라 법률, 컴플라이언스, 데이터 소재지 결정이 달라진다면, 의존하기 전에 [GitHub Discussions](https://github.com/KitionAI/kition/discussions)에서 프로젝트에 문의하세요.
+- Kition은 에이전트가 실제 문서, 스프레드시트, 이미지를 편집하는 데스크톱 앱을 원하고 베타 버전을 받아들일 수 있는 분에게 맞습니다.
+- AI 에이전트가 `.docx`, `.xlsx`, `.pptx`, PDF, `.psd` 파일을 각 단계가 보이는 편집기에서 편집하길 원한다
+- Apache-2.0 라이선스 소프트웨어를 원하고, 본인의 모델 키나 이미 쓰는 에이전트를 가져와도 괜찮다
+- Claude Code, Codex, Cursor에 `kition` 명령줄로 같은 편집기를 쓰게 하고 싶다
+- 오래 검증된 안정적인 도구가 필요합니다. 프로젝트는 이 버전을 베타, Linux 빌드를 실험적이라 부릅니다
+- 한국어, 일본어, 독일어 앱 화면이 필요합니다. 다운로드 페이지가 나열한 인터페이스 언어 6개에 이 셋은 없습니다
+- 회사, 주소, 국가를 밝히는 제공업체가 필요합니다
+- 제공업체 키를 운영체제 키체인에 저장해야 합니다. 보안 페이지에 따르면 Kition은 키를 일반 텍스트 파일로 저장합니다
+- Kition과 다른 AI 에이전트용 편집 도구 비교
+- Kition은 AI 에이전트가 텍스트만 쓰는 데 그치지 않고 실제 파일을 바꾸게 해 주는 여러 오픈소스 도구 중 하나입니다. 아래 처음 두 개는 범위가 가장 가깝고, 나머지 네 개는 더 좁은 영역을 다룹니다. 전체 목록은 [로컬 AI 디렉터리](/ko/directory)를 참고하세요.
+- **[GenOffice](https://genoffice.ai)**: [README](https://github.com/genspark-ai/genoffice)에 따르면 AI 에이전트, 명령줄, MCP 서버로 기본 `.docx`, `.xlsx`, `.pptx` 파일을 열고 저장하는 Apache-2.0 데스크톱 스위트입니다. Kition은 레이어 이미지, 영상, CAD, 3D 장면 등 더 많은 종류의 키트를 나열합니다. [GenOffice 리뷰](/ko/power-local-llm/genoffice-review)를 참고하세요.
+- **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)**: README에 따르면 에이전트가 Word, Excel, PowerPoint 파일을 읽고, 편집하고, 만들 수 있는 단일 바이너리의 Apache-2.0 명령줄 도구로, HTML 렌더러와 MCP 서버를 내장합니다. 명령줄 도구이며, Kition은 편집기를 갖춘 데스크톱 앱입니다. PromptQuorum은 직접 써 보지 않았습니다.
+- **[Fablecut](https://fablecut.space)**: AI 에이전트가 MCP나 REST로 조작할 수 있는 브라우저 영상 편집기로, 하나의 `project.json` 타임라인을 편집합니다. Kition보다 범위가 좁고(영상만) 데스크톱 설치가 필요 없습니다. [Fablecut 리뷰](/ko/power-local-llm/fablecut-review)를 참고하세요.
+- **[CozyClay](https://cozyclay.org)**: Claude, Cursor 등의 에이전트용 MCP 서버가 있는 브라우저 3D 프리비즈 스튜디오입니다. Kition의 Scene 키트와 비슷하지만 3D 블로킹과 카메라 설정에 초점을 둡니다. [CozyClay 리뷰](/ko/power-local-llm/cozyclay-review)를 참고하세요.
+- **[YoVoice](https://yovoice.leemysw.com)**: 로컬 모델로 음성, 음성 복제, 음악을 다루는 Apache-2.0 데스크톱 스튜디오로, CLI, HTTP API, MCP 서버가 있습니다. “에이전트가 실제 도구를 조작한다”는 같은 발상을 오디오에 적용한 것입니다. [YoVoice 리뷰](/ko/power-local-llm/yovoice-review)를 참고하세요.
+- **[PapersGPT](https://papersgpt.com)**: PDF와 연구 라이브러리와 대화하는 Zotero 플러그인으로, Claude, Cursor 등의 에이전트용 MCP 서버가 있습니다. Kition의 PDF·문서 키트보다 범위가 좁고 연구에 초점을 둔 대안입니다. [PapersGPT 리뷰](/ko/power-local-llm/papersgpt-review)를 참고하세요.
+- 에이전트용 편집 도구를 모두 망라한 목록은 아닙니다. 정기적으로 갱신되는 목록과 Kition 항목은 [로컬 AI 디렉터리](/ko/directory)를 참고하세요.
+- kition.ai/download에 따르면 그렇습니다. 이 페이지에는 macOS(Apple silicon과 Intel), Windows x64, Linux x64용 버전 0.2.9 설치 파일이 나열되어 있습니다. 프로젝트는 이 버전을 베타, Linux 지원을 실험적이라 부릅니다. PromptQuorum은 설치 파일을 실행하지 않았습니다.
+- kition.ai/pricing에 따르면 데스크톱 앱과 모든 키트에는 유료 기능 요금제가 없습니다. Kition Cloud의 호스팅 AI는 크레딧으로 청구되고, 연결한 제공업체는 자체 요금을 청구합니다.
+- Kition과 함께 쓸 수 있는 AI 에이전트는 무엇입니까?
+- README에 따르면 Claude Code, Codex, Cursor와 모든 MCP 클라이언트가 `kition` 명령줄을 통해 키트를 쓸 수 있습니다. 앱 안에서는 문서에 Kition Cloud, OpenAI, DeepSeek, 사용자 지정 엔드포인트, 컴퓨터에 설치된 에이전트가 나오며, 버전 0.2.9에서는 Anthropic API 키를 연결할 수 없다고 합니다.
+- README에 따르면 파일은 컴퓨터의 폴더에 그대로 있고 계정 없이 로컬에서 편집할 수 있습니다. 원격 AI 모델을 쓰면 그 제공업체가 프롬프트를 받고 문서 내용과 첨부 파일도 받을 수 있습니다. 사용 분석에 관한 설명은 “가격, 라이선스, 프라이버시”에 있습니다.
+- 다운로드 페이지가 나열한 인터페이스 언어는 영어, 중국어 간체, 프랑스어, 스페인어, 브라질 포르투갈어, 러시아어이며 한국어, 일본어, 독일어는 없습니다. 다만 kition.ai 웹사이트 자체는 언어 메뉴에 한국어, 일본어, 독일어를 제공합니다.
+- 문서에는 엔드포인트 URL, wire API, 키를 요구하는 사용자 지정 제공업체가 나옵니다. PromptQuorum이 읽은 페이지에는 Ollama나 LM Studio에 대한 언급이 없었고, 로컬 모델은 테스트하지 않았습니다.
+- 공식 사이트: 키트, 다운로드, 가격, 문서 링크(2026년 12월 23일에 읽은 내용).
+- README, Apache-2.0 라이선스, 스타 수, 마지막 푸시.
+- 2026년 12월 21일의 v0.2.9 릴리스와 설치 파일.
+- https://kition.ai/download
+- 설치 파일, 베타와 Linux 안내, 인터페이스 언어, 명령 팔레트 단축키.
+- https://kition.ai/docs/install-kition
+- 빌드, 시스템 요구 사항, 첫 실행, 업데이트 주기(제공업체가 2026년 12월 22일자로 표시).
+- https://kition.ai/docs/configure-provider
+- 버전 0.2.9의 Kition Cloud, 본인의 API 키, 로컬 에이전트.
+- https://kition.ai/pricing
+- 무료 데스크톱 앱, 크레딧 팩, 월간 컴퓨팅, 환불 관련 설명.
+- 데이터 처리와 사용 분석에 관한 설명(2026년 10월 31일 갱신).
+- 오픈소스 라이선스 관련 참고, 데이터와 책임에 관한 설명(2026년 12월 2일자).
+- https://kition.ai/security
+- 데이터 저장, API 키, 에이전트 승인에 관한 설명.
+- https://kition.ai/changelog
+- 셀프 호스팅 팀 워크스페이스, 라이선스, 연결 수 한도.
+- https://github.com/genspark-ai/genoffice
+- https://github.com/iOfficeAI/OfficeCLI
+- [로컬 AI 디렉터리](/ko/directory): 이 글이 속한 로컬 AI 도구 전체 목록이며 Kition 항목이 있습니다.
+- [GenOffice 리뷰](/ko/power-local-llm/genoffice-review): Word, Excel, PowerPoint 파일을 위한 AI 에이전트가 내장된 오픈소스 데스크톱 오피스 스위트.
+- [Fablecut 리뷰](/ko/power-local-llm/fablecut-review): AI 에이전트가 MCP나 REST로 조작할 수 있는 브라우저 영상 편집기.
+- [YoVoice 리뷰](/ko/power-local-llm/yovoice-review): CLI, HTTP API, AI 에이전트용 MCP 서버가 있는 Apache-2.0 데스크톱 음성·음악 스튜디오.
+- [PapersGPT 리뷰](/ko/power-local-llm/papersgpt-review): PDF와 연구 라이브러리와 대화하며 AI 에이전트용 MCP 서버가 있는 Zotero 플러그인.
