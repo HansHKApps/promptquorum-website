@@ -5,6 +5,10 @@
       "reason": "All dollar amounts are vendor-billed USD list prices: AWS Capacity Blocks and Nebius GPU rental, OpenAI, Anthropic and Google per-token API prices, Claude subscriptions; no hardware or retail prices.",
       "date": "2026-12-22"
     },
+    "src/lib/power-local-llm/articles/stratosort-review.ts": {
+      "reason": "All dollar amounts are vendor-set USD figures from Kennedy Applied Sciences: the USD 1,000,000 revenue threshold in the small-business permission and the USD 99 optional supporter licence billed in USD before tax; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
     "src/lib/power-local-llm/articles/nutrient-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD prices or licence thresholds set by Nutrient: cloud API plans (Free, Starter, Growth), Vision per-1,000-page price, usage allowances and the USD 1,000,000 revenue threshold in the converter licence; no hardware or retail prices.",
       "date": "2026-12-22"
