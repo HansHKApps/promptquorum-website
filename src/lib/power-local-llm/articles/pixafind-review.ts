@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: "**PixaFind is a desktop app for Windows, Mac and Linux that finds documents, photos and code by meaning, with AI models that, per the maker, run on your computer and keep your files and index on it.** It has a free tier of 1 folder and 2,000 files and paid Pro, Team and Lifetime plans. The first launch downloads the models. Per the maker's pages, read on 23 December 2026, analytics and crash reports are on by default but switchable, and two optional features can send questions or file passages out. PromptQuorum did not test the app.",
+    leadAnswerBlock: '**PixaFind is a desktop app for Windows, Mac and Linux that finds files and photos by meaning, with AI models that, per the maker, run on your computer.** Per its pages (read 23 December 2026), analytics are on by default. PromptQuorum did not test it.',
     quickAnswerTop: {
       en: {
         question: 'Is PixaFind a local AI file search app?',
@@ -435,7 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind ist eine Desktop-App für Windows, Mac und Linux, die Dokumente, Fotos und Code nach Bedeutung findet, mit KI-Modellen, die laut Hersteller auf Ihrem Computer laufen und Ihre Dateien und den Index dort belassen.** Es gibt einen Gratis-Tarif mit 1 Ordner und 2.000 Dateien sowie die kostenpflichtigen Tarife Pro, Team und Lifetime. Beim ersten Start werden die Modelle heruntergeladen. Laut den Seiten des Herstellers, gelesen am 23. Dezember 2026, sind Analysen und Absturzberichte standardmäßig aktiv, aber abschaltbar, und zwei optionale Funktionen können Fragen oder Dateiauszüge nach außen senden. PromptQuorum hat die App nicht getestet.',
+    leadAnswerBlock: '**PixaFind ist eine Desktop-App für Windows, Mac und Linux, die Dateien und Fotos nach Bedeutung findet, mit KI-Modellen, die laut Hersteller auf Ihrem Computer laufen.** Laut den Seiten des Herstellers (gelesen am 23. Dezember 2026) sind Analysen standardmäßig aktiv. PromptQuorum hat die App nicht getestet.',
     quickAnswerTop: {
       de: {
         question: 'Ist PixaFind eine lokale KI-Dateisuche?',
@@ -830,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: "**PixaFind est une application de bureau pour Windows, Mac et Linux qui retrouve documents, photos et code par le sens, avec des modèles d'IA qui, selon l'éditeur, s'exécutent sur votre ordinateur et y gardent vos fichiers et l'index.** Elle propose une offre gratuite limitée à 1 dossier et 2 000 fichiers, et des formules payantes Pro, Team et Lifetime. Le premier lancement télécharge les modèles. Selon les pages de l'éditeur, lues le 23 décembre 2026, l'analytique et les rapports de plantage sont activés par défaut mais désactivables, et deux fonctions facultatives peuvent envoyer des questions ou des extraits de fichiers vers l'extérieur. PromptQuorum n'a pas testé l'application.",
+    leadAnswerBlock: '**PixaFind est une application de bureau pour Windows, Mac et Linux qui retrouve fichiers et photos par le sens, avec des modèles d\'IA exécutés, selon l\'éditeur, sur votre ordinateur.** Selon ses pages (lues le 23 décembre 2026), l\'analytique est activée. PromptQuorum ne l\'a pas testée.',
     quickAnswerTop: {
       fr: {
         question: 'PixaFind est-elle une application locale de recherche de fichiers par IA ?',
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFindは、Windows・Mac・Linux向けのデスクトップアプリで、ドキュメント、写真、コードを意味で探します。開発元によると、AIモデルはお使いのコンピューター上で動作し、ファイルとインデックスもそこにとどまります。** 1フォルダー・2,000ファイルまでの無料枠と、有料のPro、Team、Lifetimeプランがあります。初回起動時にモデルをダウンロードします。開発元のページ（2026年12月23日に読み取り）によると、アナリティクスとクラッシュレポートは既定でオン（切り替え可能）で、任意の2機能は質問やファイルの一部を外部に送ることがあります。PromptQuorumはアプリを試していません。',
+    leadAnswerBlock: '**PixaFindは、Windows・Mac・Linux向けのデスクトップアプリで、ファイルと写真を意味で探します。開発元によると、AIモデルはお使いのコンピューター上で動作します。** 開発元のページ（2026年12月23日に読み取り）では、アナリティクスは既定でオンです。PromptQuorumはアプリを試していません。',
     quickAnswerTop: {
       ja: {
         question: 'PixaFindはローカルで動くAIファイル検索アプリですか？',
@@ -1630,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind是一款适用于Windows、Mac和Linux的桌面应用，按含义查找文档、照片和代码，据开发者称，AI模型在你的电脑上运行，文件和索引也留在本机。** 它提供可处理1个文件夹和2,000个文件的免费版，以及付费的Pro、Team和Lifetime方案。首次启动会下载模型；据开发者网页（读取于2026年12月23日），分析和崩溃报告默认开启但可以关闭，另有两项可选功能会把问题或文件片段发送到外部；PromptQuorum没有测试这款应用。',
+    leadAnswerBlock: '**PixaFind是一款适用于Windows、Mac和Linux的桌面应用，按含义查找文件和照片，据开发者称，AI模型在你的电脑上运行。** 据其网页（读取于2026年12月23日），分析默认开启。PromptQuorum没有测试这款应用。',
     quickAnswerTop: {
       zh: {
         question: 'PixaFind是本地AI文件搜索应用吗？',
@@ -2025,7 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind es una app de escritorio para Windows, Mac y Linux que encuentra documentos, fotos y código por significado, con modelos de IA que, según el fabricante, se ejecutan en tu ordenador y mantienen en él tus archivos y el índice.** Tiene un plan gratis de 1 carpeta y 2000 archivos, y planes de pago Pro, Team y Lifetime. El primer inicio descarga los modelos. Según las páginas del fabricante, leídas el 23 de diciembre de 2026, las analíticas y los informes de fallos vienen activados por defecto pero se pueden desactivar, y dos funciones opcionales pueden enviar preguntas o fragmentos de archivos al exterior. PromptQuorum no probó la app.',
+    leadAnswerBlock: '**PixaFind es una app de escritorio para Windows, Mac y Linux que encuentra archivos y fotos por significado, con modelos de IA que, según el fabricante, se ejecutan en tu equipo.** Según sus páginas (leídas el 23 de diciembre de 2026), las analíticas vienen activadas. PromptQuorum no la probó.',
     quickAnswerTop: {
       es: {
         question: '¿Es PixaFind una app de búsqueda de archivos con IA local?',
@@ -2420,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**O PixaFind é um app de desktop para Windows, Mac e Linux que encontra documentos, fotos e código pelo significado, com modelos de IA que, segundo o fabricante, rodam no seu computador e mantêm seus arquivos e o índice nele.** Ele tem um plano grátis de 1 pasta e 2.000 arquivos e planos pagos Pro, Team e Lifetime. A primeira abertura baixa os modelos. Segundo as páginas do fabricante, lidas em 23 de dezembro de 2026, as análises de uso e os relatórios de falhas vêm ativados por padrão, mas são desativáveis, e duas funções opcionais podem enviar perguntas ou trechos de arquivos para fora. O PromptQuorum não testou o app.',
+    leadAnswerBlock: '**O PixaFind é um app para Windows, Mac e Linux que encontra arquivos e fotos pelo significado, com modelos de IA que, segundo o fabricante, rodam no PC.** Segundo suas páginas (lidas em 23 de dezembro de 2026), a análise de uso vem ativada. O PromptQuorum não o testou.',
     quickAnswerTop: {
       pt: {
         question: 'O PixaFind é um app de busca de arquivos com IA local?',
@@ -2815,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind تطبيق مكتبي لأنظمة Windows وMac وLinux يعثر على المستندات والصور والشيفرة بحسب المعنى، بنماذج ذكاء اصطناعي تعمل بحسب المطوّر على حاسوبك وتُبقي ملفاتك وفهرسها عليه.** فيه نسخة مجانية لمجلد واحد و2,000 ملف، وخطط مدفوعة هي Pro وTeam وLifetime. ينزّل أول تشغيل النماذج. وبحسب صفحات المطوّر التي قُرئت في 23 ديسمبر 2026، التحليلات وتقارير الأعطال مفعّلة افتراضيًا لكن يمكن إيقافها، وميزتان اختياريتان قد ترسلان أسئلة أو مقتطفات من الملفات إلى الخارج. ولم تختبر PromptQuorum التطبيق.',
+    leadAnswerBlock: '**PixaFind تطبيق مكتبي لأنظمة Windows وMac وLinux يعثر على الملفات والصور بحسب المعنى، بنماذج ذكاء اصطناعي تعمل بحسب المطوّر على حاسوبك.** وبحسب صفحاته (قُرئت في 23 ديسمبر 2026) فالتحليلات مفعّلة افتراضيًا. ولم تختبر PromptQuorum التطبيق.',
     quickAnswerTop: {
       ar: {
         question: 'هل PixaFind تطبيق بحث في الملفات بالذكاء الاصطناعي المحلي؟',
@@ -3220,7 +3220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind는 Windows, Mac, Linux용 데스크톱 앱으로, 의미를 기준으로 문서, 사진, 코드를 찾으며, 개발사에 따르면 AI 모델이 사용자의 컴퓨터에서 실행되고 파일과 색인도 컴퓨터에 남습니다.** 폴더 1개와 파일 2,000개까지 쓸 수 있는 무료 플랜과 유료 Pro, Team, Lifetime 플랜이 있습니다. 첫 실행 때 모델을 내려받습니다. 2026년 12월 23일에 읽은 개발사 페이지에 따르면 분석 데이터와 충돌 보고서는 기본적으로 켜져 있지만 끌 수 있고, 선택 기능 두 가지는 질문이나 파일 일부를 외부로 보낼 수 있습니다. PromptQuorum은 앱을 테스트하지 않았습니다.',
+    leadAnswerBlock: '**PixaFind는 Windows, Mac, Linux용 데스크톱 앱으로, 의미를 기준으로 파일과 사진을 찾으며, 개발사에 따르면 AI 모델이 사용자의 컴퓨터에서 실행됩니다.** 개발사 페이지(2026년 12월 23일에 읽음)에 따르면 분석 데이터는 기본적으로 켜져 있습니다. PromptQuorum은 앱을 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'PixaFind는 로컬 AI 파일 검색 앱입니까?',
