@@ -1,0 +1,801 @@
+
+## 2026-12-23 (vs origin/main)
+- Pooled Review: Browser-Based P2P LLM Inference (SwarmLLM)
+- Pooled ([pooled.run](https://pooled.run), source code at [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)) runs one open language model across several devices at once, in browser tabs. According to its v1.0.0 release notes it was called SwarmLLM until September 2026. One device starts 
+- Pooled (formerly SwarmLLM) review: P2P LLM inference in the browser. Per its docs: MIT license, no install, no account, host sees all. Not tested.
+- **According to its [docs](https://pooled.run/docs) and GitHub README, read on 23 December 2026, Pooled (formerly SwarmLLM) is a free MIT-licensed tool that runs one open model across several devices in browser tabs, splitting layers by memory over WebGPU and WebRTC.** PromptQuorum did not test it.
+- According to Pooled\'s docs (read on 23 December 2026), it runs one open model across the devices in a room, each holding part of the model in a browser tab. The docs FAQ says it costs nothing: MIT license, no paid tier, no ads. PromptQuorum did not test it.
+- License: MIT, per the repository\'s LICENSE file and GitHub\'s license field
+- GitHub: about ${ST.en('pooled')} stars, latest release v2.0.0 (16 October 2026), latest commit on main dated 13 December 2026, per GitHub, read on 23 December 2026
+- Every room member sees the questions and answers by default, and the host always does, per the privacy page: a shared conversation by design, not a private chat
+- Code mode: the room\'s model writes, serves, and fixes a small app in a sandboxed local preview
+- Optional `@pooled/cli` (Node.js 22+) can lend a headless computer\'s GPU to a room or expose a local OpenAI- and Anthropic-compatible API on 127.0.0.1
+- According to its own documentation, Pooled is a free, MIT-licensed browser tool that runs one open model across several joined devices by splitting the model\'s layers across their combined GPU memory.
+- If a laptop alone cannot hold a big model in memory, Pooled\'s docs describe adding a second device (a desktop, another laptop, even a phone) so the model is split between them. The same docs say more devices add memory, not speed, and a phone lends only about 0.5 to 2 GB.
+- Per the docs: nothing to install and no account; open a browser tab, then start or join a room with a code, link, or QR code (by default the host approves a device that joins with the code alone)
+- Runs through WebGPU on each device and WebRTC between devices; layers are split by available memory, and each device downloads and caches only its own share
+- Models listed in the docs: Qwen3 1.7B (about 4 to 5.6 GB across the room), Qwen3.8 27B (17 GB), Qwen3.6 35B MoE (22.5 GB), and the experimental Qwen3.8 Flash (125B, partly read from disk)
+- Chat mode for conversation, Code mode where the room\'s model writes, serves, and fixes a small app in a sandboxed preview, and a Serve API for tools such as Codex CLI, Claude Code, and opencode
+- Privacy trade-off, per the project: a room is a shared conversation, the host sees everything, devices holding layers handle a hidden form of each message that the README calls "not private against a determined peer", and nothing checks another device\'s work yet
+- Per the docs FAQ: MIT license, no paid tier, no ads
+- Maturity: the repository has about ${ST.en('pooled')} GitHub stars and 3 tagged releases (v0.2.0, v1.0.0, v2.0.0, dated 16 October 2026); its latest commit on main is dated 13 December 2026, per the GitHub API, read on 23 December 2026
+- Name: the v1.0.0 release notes say "Pooled was called SwarmLLM until September 2026; old links redirect," so pages and repositories under the old name can refer to this project
+- Governance: the repository\'s [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md) describes a small project with a single maintainer
+- Per [pooled.run/docs](https://pooled.run/docs) and the [GitHub README](https://github.com/Nehanth/pooled), read on 23 December 2026, using Pooled has three steps and several ways to use the room.
+- **Start or join** — one device opens [pooled.run/room](https://pooled.run/room), starts a room, and gets a code; other devices (laptops, desktops, phones) join with that code, a link, or a QR code. By default a device that types only the code waits until the host presses Allow; an invite link or QR 
+- **Pick a model and start it** — per the homepage, anyone in the room can start the model; the docs say the picker preselects the biggest model that fits the room\'s memory, and each device then downloads only its assigned layers, from Hugging Face or from another device in the room
+- **Serve API** — `npx @pooled/cli serve "<invite link or code>"` on a computer with Node.js 22+ (no GPU needed) turns the room into a local OpenAI- and Anthropic-compatible endpoint on `127.0.0.1:8080`; the docs name Codex CLI, Claude Code, opencode, Open WebUI, and the OpenAI and Anthropic SDKs as c
+- **Terminal / CLI (preview feature)** — the optional `@pooled/cli` package (Node.js 22+, no GPU required to run it) can `join <ROOM CODE>` to lend a headless computer\'s GPU to a room
+- The `@pooled/cli` "Rooms from the terminal" feature and the OpenClaw integration are marked Preview in the product\'s own docs (read on 23 December 2026) — treat them as less stable than the browser flow.
+- Per [pooled.run/docs/models](https://pooled.run/docs/models), read on 23 December 2026, the room\'s picker lists four models, and the memory a room needs depends on the model. The figures below are the project\'s own; PromptQuorum did not measure them.
+- 5.6 GB at 16K context (4 GB at 8K)
+- Qwen3.8 Flash (experimental)
+- About 72 GB, or about 8 GB with experts on disk
+- More devices add memory, not speed: the docs FAQ says "A model that fits on one device runs fastest there," and that every device an answer passes through adds network delay
+- Phones add little: per the FAQ, an iPhone or iPad lends at most 1 GB and an Android phone 0.5 to 2 GB, and the room gives phones layers only when the computers cannot hold the model
+- Context: per the docs, the 27B and Flash open at up to 64K tokens and the 35B MoE at up to 128K when the room has enough memory
+- Developer-reported speed (README, not measured by PromptQuorum): on one NVIDIA GB10 the 35B MoE decodes at 40 to 46 tokens/s plain and 65 to 84 with speculative decoding (26 September 2026, coding prompts); two devices at 20 ms emulated one-way latency reached 12.9 plain and 20.6 speculative
+- Developer-reported, October 2026: the experimental Qwen3.8 Flash decodes about 8 tokens/s on a Mac Studio alone and about 10 to 12 with an RTX 5070 PC joined; the README says the first run downloads about 99 GB
+- The README itself says native llama.cpp is ahead on plain decoding on the same machine (about 2x on the 35B MoE in its table), with the biggest gap in prompt reading
+- A third-party review by [Wavect](https://wavect.io/blog/swarmllm-browser-p2p-inference-review-2026/), dated 5 December 2026 on its page, notes that the project\'s structured table lists 7.7 tokens/s for a MacBook Pro plus iPhone while a demo caption says 10.7, and advises benchmarking your own hardw
+- **Per the docs, Pooled needs no installation.** Open [pooled.run/room](https://pooled.run/room) in a WebGPU-capable browser to start or join a room — the docs say: "There is nothing to install and no account."
+- Local API bridge (Serve API)
+- `npx @pooled/cli serve "<code>"` — Node.js 22+, see [docs](https://pooled.run/docs/serve)
+- Chrome/Edge 113+, Safari 26+, Chrome 121+ on Android
+- The current version is **2.0.0** (released 16 October 2026), per [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases), read on 23 December 2026. Last upstream update: 13 December 2026, the date of the latest commit on main per the GitHub API. Per [the browsers page](https
+- Per [pooled.run/docs/privacy](https://pooled.run/docs/privacy) and the project\'s [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md), read on 23 December 2026, a Pooled room is a shared conversation on purpose — everyone who joins is meant to see what is asked, unless the host li
+- The room **host** sees every question and answer: the privacy page lists "Every question and answer, always"
+- **Devices running model layers** handle a "hidden form" of every message (the intermediate activations the model computes). The privacy page calls it "Not text, but not private either," and the README says these hidden states are "not private against a determined peer," so it is not a privacy guaran
+- The room page loads the PeerJS connection library from `cdn.jsdelivr.net`, per [the browsers page](https://pooled.run/docs/browsers); if an extension blocks it, the room cannot connect
+- **Nobody checks another device\'s work**, per the privacy page: a device could send back altered results, and weights shared inside the room are not checked either (adding `?peerweights=0` makes every device download from Hugging Face instead)
+- **Network addresses**: devices see each other\'s IP addresses when they link directly; the page describes a relay setting in the room\'s Network options to hide them
+- **Serve API and coding tools**: everything a tool sends goes to the room, including file contents and sometimes secrets, so the docs say to point such tools only at a room you trust
+- Per the docs FAQ (read on 23 December 2026), Pooled is MIT-licensed with "no paid tier and no ads"; PromptQuorum found no paid tier on the pages it read.
+- Pricing: PromptQuorum found no pricing page — [pooled.run/pricing](https://pooled.run/pricing) returned an HTTP 404 on 23 December 2026 — and the docs FAQ answers "Does it cost anything?" with "No."
+- No company name, registered address, or headquarters appears on pooled.run, its privacy page, the README, or GOVERNANCE.md as read on 23 December 2026 — only the GitHub project (maintained by the account "Nehanth") and the pooled.run site, with no separate "About" or company page
+- If a legal, compliance, or data-residency decision depends on who is responsible for Pooled, this review could not confirm a company or jurisdiction from any page read — read [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) in the repository for the project\'s own stated threat
+- You want an MIT-licensed tool that its docs describe as having no paid tier
+- You need a stated company, support contact, or jurisdiction behind the product — PromptQuorum found none on the pages it read
+- You expect more devices to make answers faster — the docs say more devices add memory, not speed
+- **[LLMlet](https://github.com/ktock/llmlet)** — an experimental open-source browser project that runs Wasm-compiled llama.cpp and connects browser tabs over WebRTC with PeerJS; its README lists limits, including that peers cannot connect from restricted networks (the public PeerJS server offers no T
+- **[Petals](https://github.com/bigscience-workshop/petals)** — an open-source system that its README describes as running large models "BitTorrent-style" from a public swarm of volunteers\' GPUs; the README says data is processed with the help of other people in the public swarm and suggests a privat
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — an open-source (Apache-2.0) tool that, per its README, pools GPUs and memory across machines behind one OpenAI-compatible API; it is installed on each machine (install script, Homebrew), unlike a browser room.
+- Pooled\'s README says that, of the projects that pool several devices, Pooled is "the only one where every device just opens a URL"; that is the project\'s own comparison, which PromptQuorum did not verify. This is not an exhaustive list of distributed or multi-device inference tools — see the [Loca
+- According to the docs, a device that holds part of the model needs WebGPU, which the docs say any recent laptop, desktop, or phone has in a current browser; a device without WebGPU can still join to ask questions. The computer that runs `@pooled/cli serve` needs Node.js 22+ and no GPU.
+- By default, yes. Per the privacy page, a room is a shared conversation, the host always sees every question and answer, and the host can limit who else sees the chat ("Only me" or "Whoever asked"). The page adds that devices holding layers could still recover your text, so it says to assume anyone i
+- No, per the docs FAQ: "No. Every device opens a link. There is no account and no API key."
+- The docs FAQ says "No. Pooled is MIT-licensed, with no paid tier and no ads." PromptQuorum also found no pricing page: pooled.run/pricing returned HTTP 404 on 23 December 2026.
+- Is Pooled the same project as SwarmLLM?
+- The v1.0.0 release notes on GitHub say "Pooled was called SwarmLLM until September 2026; old links redirect." The repository is github.com/Nehanth/pooled.
+- Do more devices make Pooled faster?
+- According to the docs FAQ, no: more devices give more memory so a bigger model fits, and a model that fits on one device runs fastest there. The same page says each device an answer passes through adds network delay.
+- Which models can a Pooled room run?
+- The docs list Qwen3 1.7B, Qwen3.8 27B, Qwen3.6 35B MoE, and the experimental Qwen3.8 Flash (125B, partly read from disk), needing about 4 to 5.6 GB, 17 GB, 22.5 GB, and 72 GB (about 8 GB on one tab with experts on disk) across the room. The docs say the picker preselects the biggest model that fits.
+- Can I use Pooled with Claude Code or Codex CLI?
+- The docs say `npx @pooled/cli serve` turns a room into a local OpenAI- and Anthropic-compatible endpoint that Codex CLI, Claude Code, and opencode can use, and recommend the 35B MoE or the 27B for coding agents. They also warn that everything a tool sends, including file contents, goes to the room. 
+- https://pooled.run/docs/models
+- Lists the room\'s models, the memory each needs across the room, context lengths, and the experimental Qwen3.8 Flash.
+- https://pooled.run/docs/faq
+- Answers on cost, accounts, phones, GPUs, speed with more devices, and who can see prompts.
+- https://pooled.run/docs/browsers
+- Supported browsers, WebGPU requirements, and what the page loads from elsewhere.
+- https://pooled.run/docs/serve
+- How `@pooled/cli serve` exposes a room as a local OpenAI- and Anthropic-compatible endpoint.
+- Confirms the current version (2.0.0, 16 October 2026) and release history, read on 23 December 2026.
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- The project\'s own threat model: who joins, what peers can see, and what Pooled cannot promise.
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- Describes a small project with a single maintainer and its design commitments.
+- Pooled Review: Browserbasierte P2P-LLM-Inferenz (SwarmLLM)
+- Pooled ([pooled.run](https://pooled.run), Quellcode unter [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)) führt ein offenes Sprachmodell gleichzeitig auf mehreren Geräten aus, in Browser-Tabs. Laut den Release-Notes zu v1.0.0 hieß das Projekt bis September 2026 SwarmLLM. Ein Gerät st
+- Pooled-Review (früher SwarmLLM): P2P-LLM-Inferenz im Browser. Laut Doku: MIT-Lizenz, ohne Installation und Konto, Host sieht alles. Nicht getestet.
+- **Laut eigener [Doku](https://pooled.run/docs) und GitHub-README, gelesen am 23. Dezember 2026, ist Pooled (früher SwarmLLM) ein kostenloses, MIT-lizenziertes Tool, das ein offenes Modell auf mehreren Geräten in Browser-Tabs ausführt und die Schichten per WebGPU und WebRTC nach Speicher aufteilt.** 
+- Laut der Doku von Pooled (gelesen am 23. Dezember 2026) führt es ein offenes Modell auf den Geräten eines Raums aus, die je einen Teil des Modells in einem Browser-Tab halten. Die FAQ der Doku nennt keine Kosten: MIT-Lizenz, keine Bezahlstufe, keine Werbung. PromptQuorum hat es nicht getestet.
+- Lizenz: MIT, laut LICENSE-Datei des Repositorys und GitHubs Lizenzfeld
+- GitHub: rund ${ST.de('pooled')} Stars, neuestes Release v2.0.0 (16. Oktober 2026), letzter Commit auf main vom 13. Dezember 2026, laut GitHub, gelesen am 23. Dezember 2026
+- Standardmäßig sehen alle im Raum die Fragen und Antworten, und der Host sieht sie laut Datenschutzseite immer: eine bewusst gemeinsame Unterhaltung, kein privater Chat
+- Code-Modus: Das Modell des Raums schreibt, stellt bereit und korrigiert eine kleine App in einer isolierten lokalen Vorschau
+- Das optionale `@pooled/cli` (Node.js 22+) kann die GPU eines Computers ohne Bildschirm an einen Raum verleihen oder eine lokale OpenAI- und Anthropic-kompatible API auf 127.0.0.1 bereitstellen
+- Modelle, Speicher und Geschwindigkeit
+- Laut eigener Dokumentation ist Pooled ein kostenloses, MIT-lizenziertes Browser-Tool, das ein offenes Modell über mehrere verbundene Geräte ausführt, indem es die Schichten des Modells auf deren gemeinsamen GPU-Speicher aufteilt.
+- Wenn ein Laptop allein ein großes Modell nicht im Speicher unterbringt, beschreibt die Doku von Pooled, ein zweites Gerät hinzuzufügen (einen Desktop, einen weiteren Laptop, sogar ein Smartphone), sodass das Modell zwischen ihnen aufgeteilt wird. Dieselbe Doku sagt, dass mehr Geräte mehr Speicher br
+- Laut Doku: nichts zu installieren und kein Konto; einen Browser-Tab öffnen, dann einen Raum mit Code, Link oder QR-Code starten oder beitreten (standardmäßig bestätigt der Host ein Gerät, das nur mit dem Code beitritt)
+- Läuft über WebGPU auf jedem Gerät und WebRTC zwischen den Geräten; die Schichten werden nach verfügbarem Speicher aufgeteilt, und jedes Gerät lädt und speichert nur seinen eigenen Anteil
+- In der Doku genannte Modelle: Qwen3 1.7B (etwa 4 bis 5,6 GB im Raum), Qwen3.8 27B (17 GB), Qwen3.6 35B MoE (22,5 GB) und das experimentelle Qwen3.8 Flash (125B, teilweise von der Festplatte gelesen)
+- Chat-Modus für Unterhaltungen, Code-Modus, in dem das Modell des Raums eine kleine App in einer isolierten Vorschau schreibt, bereitstellt und korrigiert, und eine Serve API für Tools wie Codex CLI, Claude Code und opencode
+- Datenschutz-Kompromiss laut Projekt: Ein Raum ist eine gemeinsame Unterhaltung, der Host sieht alles, Geräte mit Schichten verarbeiten eine verborgene Form jeder Nachricht, die das README „nicht privat gegenüber einem entschlossenen Teilnehmer“ nennt, und nichts prüft bisher die Arbeit eines anderen
+- Laut FAQ der Doku: MIT-Lizenz, keine Bezahlstufe, keine Werbung
+- Reifegrad: Das Repository hat rund ${ST.de('pooled')} GitHub-Stars und 3 getaggte Releases (v0.2.0, v1.0.0, v2.0.0 vom 16. Oktober 2026); der letzte Commit auf main stammt vom 13. Dezember 2026, laut GitHub-API, gelesen am 23. Dezember 2026
+- Name: Die Release-Notes zu v1.0.0 sagen „Pooled was called SwarmLLM until September 2026; old links redirect“ (Pooled hieß bis September 2026 SwarmLLM, alte Links werden weitergeleitet); Seiten und Repositories unter dem alten Namen können sich also auf dieses Projekt beziehen
+- Governance: Die Datei [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md) im Repository beschreibt ein kleines Projekt mit einem einzigen Maintainer
+- Laut [pooled.run/docs](https://pooled.run/docs) und dem [GitHub-README](https://github.com/Nehanth/pooled), gelesen am 23. Dezember 2026, besteht die Nutzung von Pooled aus drei Schritten und mehreren Möglichkeiten, den Raum zu nutzen.
+- **Starten oder beitreten** — ein Gerät öffnet [pooled.run/room](https://pooled.run/room), startet einen Raum und erhält einen Code; andere Geräte (Laptops, Desktops, Smartphones) treten mit diesem Code, einem Link oder einem QR-Code bei. Ein Gerät, das nur den Code eingibt, wartet standardmäßig, bis
+- **Modell wählen und starten** — laut Homepage kann jeder im Raum das Modell starten; laut Doku wählt die Modellauswahl vorab das größte Modell, das in den Speicher des Raums passt, und jedes Gerät lädt dann nur seine zugewiesenen Schichten, von Hugging Face oder von einem anderen Gerät im Raum
+- **Serve API** — `npx @pooled/cli serve "<invite link or code>"` auf einem Computer mit Node.js 22+ (keine GPU nötig) macht den Raum zu einem lokalen OpenAI- und Anthropic-kompatiblen Endpunkt auf `127.0.0.1:8080`; die Doku nennt Codex CLI, Claude Code, opencode, Open WebUI sowie die OpenAI- und Anth
+- **Terminal / CLI (Preview-Funktion)** — das optionale Paket `@pooled/cli` (Node.js 22+, keine GPU nötig, um es selbst auszuführen) kann mit `join <ROOM CODE>` die GPU eines Computers ohne Bildschirm an einen Raum verleihen
+- Die Funktion „Rooms from the terminal“ von `@pooled/cli` und die OpenClaw-Integration sind in der eigenen Dokumentation des Produkts als Preview gekennzeichnet (gelesen am 23. Dezember 2026) — behandeln Sie sie als weniger stabil als den Browser-Ablauf.
+- Modelle, Speicher und Geschwindigkeit
+- Laut [pooled.run/docs/models](https://pooled.run/docs/models), gelesen am 23. Dezember 2026, listet die Modellauswahl des Raums vier Modelle, und der benötigte Speicher hängt vom Modell ab. Die folgenden Zahlen stammen vom Projekt selbst; PromptQuorum hat sie nicht gemessen.
+- 5,6 GB bei 16K Kontext (4 GB bei 8K)
+- Qwen3.8 Flash (experimentell)
+- Etwa 72 GB, oder etwa 8 GB mit Experten auf der Festplatte
+- Mehr Geräte bringen mehr Speicher, nicht mehr Geschwindigkeit: Die FAQ der Doku sagt „A model that fits on one device runs fastest there“ (ein Modell, das auf ein Gerät passt, läuft dort am schnellsten) und dass jedes Gerät, durch das eine Antwort läuft, Netzwerkverzögerung hinzufügt
+- Smartphones bringen wenig: Laut FAQ steuert ein iPhone oder iPad höchstens 1 GB bei, ein Android-Smartphone 0,5 bis 2 GB, und der Raum gibt Smartphones nur dann Schichten, wenn die Computer das Modell nicht halten können
+- Kontext: Laut Doku öffnen das 27B und Flash mit bis zu 64K Tokens und das 35B MoE mit bis zu 128K, wenn der Raum genug Speicher hat
+- Vom Entwickler berichtete Geschwindigkeit (README, von PromptQuorum nicht gemessen): Auf einer NVIDIA GB10 dekodiert das 35B MoE mit 40 bis 46 Tokens/s ohne und 65 bis 84 mit spekulativem Dekodieren (26. September 2026, Coding-Prompts); zwei Geräte mit 20 ms emulierter Einweg-Latenz erreichten 12,9 
+- Vom Entwickler berichtet, Oktober 2026: Das experimentelle Qwen3.8 Flash dekodiert auf einem Mac Studio allein etwa 8 Tokens/s und mit einem zugeschalteten RTX-5070-PC etwa 10 bis 12; laut README lädt der erste Lauf etwa 99 GB herunter
+- Das README selbst sagt, dass natives llama.cpp beim einfachen Dekodieren auf demselben Rechner vorn liegt (in seiner Tabelle etwa 2x beim 35B MoE), die größte Lücke liegt beim Lesen des Prompts
+- Eine [Rezension von Wavect, aktualisiert am 5. Dezember 2026](https://wavect.io/de/blog/swarmllm-browser-p2p-inference-review-2026/), vermerkt, dass die strukturierte Tabelle des Projekts 7,7 Tokens/s für ein MacBook Pro plus iPhone nennt, eine Demo-Beschriftung aber 10,7, und rät, die eigene Hardwa
+- **Laut Doku braucht Pooled keine Installation.** Öffnen Sie [pooled.run/room](https://pooled.run/room) in einem WebGPU-fähigen Browser, um einen Raum zu starten oder ihm beizutreten — die Doku sagt: „There is nothing to install and no account.“
+- Lokale API-Brücke (Serve API)
+- `npx @pooled/cli serve "<code>"` — Node.js 22+, siehe [Docs](https://pooled.run/docs/serve)
+- Chrome/Edge 113+, Safari 26+, Chrome 121+ auf Android
+- Die aktuelle Version ist **2.0.0** (veröffentlicht am 16. Oktober 2026), laut [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases), gelesen am 23. Dezember 2026. Letztes Upstream-Update: 13. Dezember 2026, das Datum des letzten Commits auf main laut GitHub-API. Laut [Brow
+- Laut [pooled.run/docs/privacy](https://pooled.run/docs/privacy) und der [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) des Projekts, gelesen am 23. Dezember 2026, ist ein Pooled-Raum bewusst eine gemeinsame Unterhaltung — jeder, der beitritt, soll sehen, was gefragt wird, sof
+- Der **Raum-Host** sieht jede Frage und Antwort: Die Datenschutzseite nennt „Every question and answer, always“ (jede Frage und Antwort, immer)
+- **Geräte, die Modell-Schichten ausführen**, verarbeiten eine „verborgene Form“ jeder Nachricht (die vom Modell berechneten Zwischenaktivierungen). Die Datenschutzseite nennt sie „Not text, but not private either“ (kein Text, aber auch nicht privat), und das README sagt, diese verborgenen Zustände se
+- Die Raumseite lädt die Verbindungsbibliothek PeerJS von `cdn.jsdelivr.net`, laut [Browser-Seite](https://pooled.run/docs/browsers); blockiert eine Erweiterung sie, kann der Raum keine Verbindung aufbauen
+- **Niemand prüft die Arbeit eines anderen Geräts**, laut Datenschutzseite: Ein Gerät könnte veränderte Ergebnisse zurücksenden, und auch im Raum geteilte Gewichte werden nicht geprüft (mit `?peerweights=0` lädt stattdessen jedes Gerät von Hugging Face herunter)
+- **Netzwerkadressen**: Geräte sehen gegenseitig ihre IP-Adressen, wenn sie sich direkt verbinden; die Seite beschreibt eine Relay-Einstellung in den Netzwerkoptionen des Raums, um sie zu verbergen
+- **Serve API und Coding-Tools**: Alles, was ein Tool sendet, geht an den Raum, auch Dateiinhalte und manchmal Geheimnisse; die Doku sagt daher, solche Tools nur auf einen Raum zu richten, dem Sie vertrauen
+- Laut FAQ der Doku (gelesen am 23. Dezember 2026) ist Pooled MIT-lizenziert, mit „no paid tier and no ads“ (keine Bezahlstufe, keine Werbung); PromptQuorum fand auf den gelesenen Seiten keine Bezahlstufe.
+- Preise: PromptQuorum fand keine Preisseite — [pooled.run/pricing](https://pooled.run/pricing) lieferte am 23. Dezember 2026 einen HTTP-404-Fehler — und die FAQ der Doku beantwortet „Does it cost anything?“ mit „No.“
+- Auf pooled.run, in der Datenschutzseite, im README und in GOVERNANCE.md wird, wie am 23. Dezember 2026 gelesen, kein Firmenname, keine eingetragene Adresse und kein Hauptsitz genannt — nur das GitHub-Projekt (verwaltet vom Konto „Nehanth“) und die Website pooled.run, ohne eigene „Über uns“- oder Fir
+- Falls eine rechtliche, Compliance- oder Datenresidenz-Entscheidung davon abhängt, wer für Pooled verantwortlich ist, konnte diese Rezension auf keiner gelesenen Seite eine Firma oder Rechtsordnung bestätigen — lesen Sie [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) im Reposi
+- Sie ein MIT-lizenziertes Tool möchten, das laut seiner Doku keine Bezahlstufe hat
+- Sie eine genannte Firma, einen Support-Kontakt oder eine Rechtsordnung hinter dem Produkt benötigen — PromptQuorum fand auf den gelesenen Seiten keine
+- Sie erwarten, dass mehr Geräte die Antworten schneller machen — laut Doku bringen mehr Geräte mehr Speicher, nicht mehr Geschwindigkeit
+- **[LLMlet](https://github.com/ktock/llmlet)** — ein experimentelles quelloffenes Browser-Projekt, das nach WebAssembly kompiliertes llama.cpp ausführt und Browser-Tabs über WebRTC mit PeerJS verbindet; sein README nennt Grenzen, darunter dass Teilnehmer aus eingeschränkten Netzwerken keine Verbindun
+- **[Petals](https://github.com/bigscience-workshop/petals)** — ein quelloffenes System, das große Modelle laut README „BitTorrent-style“ über einen öffentlichen Schwarm freiwilliger GPUs ausführt; das README sagt, dass Daten mit Hilfe anderer Personen im öffentlichen Schwarm verarbeitet werden, und e
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — ein quelloffenes (Apache-2.0) Tool, das laut seinem README GPUs und Speicher mehrerer Maschinen hinter einer OpenAI-kompatiblen API bündelt; es wird auf jeder Maschine installiert (Installationsskript, Homebrew), anders als ein Browser-Raum.
+- Das README von Pooled sagt, dass Pooled unter den Projekten, die mehrere Geräte bündeln, „the only one where every device just opens a URL“ sei (das einzige, bei dem jedes Gerät nur eine URL öffnet); das ist der eigene Vergleich des Projekts, den PromptQuorum nicht überprüft hat. Dies ist keine voll
+- Laut Doku braucht ein Gerät, das einen Teil des Modells hält, WebGPU, das laut Doku jeder aktuelle Laptop, Desktop oder jedes aktuelle Smartphone in einem aktuellen Browser hat; ein Gerät ohne WebGPU kann trotzdem beitreten, um Fragen zu stellen. Der Computer, auf dem `@pooled/cli serve` läuft, brau
+- Standardmäßig ja. Laut Datenschutzseite ist ein Raum eine gemeinsame Unterhaltung, der Host sieht jede Frage und Antwort immer, und der Host kann einschränken, wer sonst den Chat sieht („Only me“ oder „Whoever asked“). Die Seite fügt hinzu, dass Geräte mit Schichten Ihren Text trotzdem wiederherstel
+- Nein, laut FAQ der Doku: „No. Every device opens a link. There is no account and no API key.“ (Nein. Jedes Gerät öffnet einen Link. Es gibt kein Konto und keinen API-Schlüssel.)
+- Die FAQ der Doku sagt „No. Pooled is MIT-licensed, with no paid tier and no ads.“ (Nein. Pooled ist MIT-lizenziert, ohne Bezahlstufe und ohne Werbung.) PromptQuorum fand außerdem keine Preisseite: pooled.run/pricing lieferte am 23. Dezember 2026 HTTP 404.
+- Ist Pooled dasselbe Projekt wie SwarmLLM?
+- Die Release-Notes zu v1.0.0 auf GitHub sagen „Pooled was called SwarmLLM until September 2026; old links redirect.“ (Pooled hieß bis September 2026 SwarmLLM; alte Links werden weitergeleitet.) Das Repository ist github.com/Nehanth/pooled.
+- Machen mehr Geräte Pooled schneller?
+- Laut FAQ der Doku nein: Mehr Geräte bringen mehr Speicher, damit ein größeres Modell passt, und ein Modell, das auf ein Gerät passt, läuft dort am schnellsten. Dieselbe Seite sagt, dass jedes Gerät, durch das eine Antwort läuft, Netzwerkverzögerung hinzufügt.
+- Welche Modelle kann ein Pooled-Raum ausführen?
+- Die Doku listet Qwen3 1.7B, Qwen3.8 27B, Qwen3.6 35B MoE und das experimentelle Qwen3.8 Flash (125B, teilweise von der Festplatte gelesen), die im Raum etwa 4 bis 5,6 GB, 17 GB, 22,5 GB und 72 GB brauchen (etwa 8 GB auf einem Tab mit Experten auf der Festplatte). Laut Doku wählt die Modellauswahl vo
+- Kann ich Pooled mit Claude Code oder Codex CLI nutzen?
+- Die Doku sagt, dass `npx @pooled/cli serve` einen Raum zu einem lokalen OpenAI- und Anthropic-kompatiblen Endpunkt macht, den Codex CLI, Claude Code und opencode nutzen können, und empfiehlt für Coding-Agenten das 35B MoE oder das 27B. Sie warnt auch, dass alles, was ein Tool sendet, einschließlich 
+- https://pooled.run/docs/models
+- Listet die Modelle des Raums, den jeweils nötigen Speicher im Raum, Kontextlängen und das experimentelle Qwen3.8 Flash.
+- https://pooled.run/docs/faq
+- Antworten zu Kosten, Konten, Smartphones, GPUs, Geschwindigkeit mit mehr Geräten und dazu, wer Prompts sehen kann.
+- https://pooled.run/docs/browsers
+- Unterstützte Browser, WebGPU-Anforderungen und was die Seite von anderswo lädt.
+- https://pooled.run/docs/serve
+- Wie `@pooled/cli serve` einen Raum als lokalen OpenAI- und Anthropic-kompatiblen Endpunkt bereitstellt.
+- Bestätigt die aktuelle Version (2.0.0, 16. Oktober 2026) und die Release-Historie, gelesen am 23. Dezember 2026.
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- Das eigene Bedrohungsmodell des Projekts: wer beitritt, was Teilnehmer sehen können und was Pooled nicht versprechen kann.
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- Beschreibt ein kleines Projekt mit einem einzigen Maintainer und seine Designzusagen.
+- Pooled ([pooled.run](https://pooled.run), código fuente en [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)) ejecuta un modelo de lenguaje abierto en varios dispositivos a la vez, en pestañas del navegador. Según las notas de la versión v1.0.0, se llamó SwarmLLM hasta septiembre de 202
+- Reseña de Pooled (antes SwarmLLM): inferencia LLM P2P en el navegador. Según su doc: licencia MIT, sin instalar ni cuenta, anfitrión ve todo. Sin probar.
+- **Según su [documentación](https://pooled.run/docs) y su README de GitHub, leídos el 23 de diciembre de 2026, Pooled (antes SwarmLLM) es una herramienta gratuita (MIT) que ejecuta un modelo abierto en varias pestañas del navegador, repartiendo las capas por memoria con WebGPU y WebRTC.** PromptQuoru
+- Según la documentación de Pooled (leída el 23 de diciembre de 2026), ejecuta un modelo abierto en los dispositivos de una sala, cada uno con una parte del modelo en una pestaña del navegador. Las preguntas frecuentes de la documentación indican que no tiene coste: licencia MIT, sin nivel de pago, si
+- Licencia: MIT, según el archivo LICENSE del repositorio y el campo de licencia de GitHub
+- GitHub: unas ${ST.es('pooled')} estrellas, última versión v2.0.0 (16 de octubre de 2026), último commit en main del 13 de diciembre de 2026, según GitHub, leído el 23 de diciembre de 2026
+- Por defecto, todos los miembros de la sala ven las preguntas y respuestas, y el anfitrión siempre las ve, según la página de privacidad: una conversación compartida por diseño, no un chat privado
+- Modo Code: el modelo de la sala escribe, sirve y corrige una app pequeña en una vista previa local aislada
+- La herramienta opcional `@pooled/cli` (Node.js 22+) puede prestar la GPU de un equipo sin pantalla a una sala o exponer una API local compatible con OpenAI y Anthropic en 127.0.0.1
+- Modelos, memoria y velocidad
+- Según su propia documentación, Pooled es una herramienta de navegador gratuita con licencia MIT que ejecuta un modelo abierto en varios dispositivos conectados, repartiendo las capas del modelo entre su memoria GPU combinada.
+- Si un portátil por sí solo no puede alojar un modelo grande en memoria, la documentación de Pooled describe añadir un segundo dispositivo (un equipo de escritorio, otro portátil, incluso un móvil) para que el modelo se reparta entre ellos. La misma documentación dice que más dispositivos aportan mem
+- Según la documentación: nada que instalar y sin cuenta; abre una pestaña del navegador y crea o únete a una sala con un código, un enlace o un código QR (por defecto, el anfitrión aprueba al dispositivo que se une solo con el código)
+- Funciona con WebGPU en cada dispositivo y WebRTC entre dispositivos; las capas se reparten según la memoria disponible y cada dispositivo descarga y guarda solo su parte
+- Modelos que lista la documentación: Qwen3 1.7B (unos 4 a 5,6 GB en la sala), Qwen3.8 27B (17 GB), Qwen3.6 35B MoE (22,5 GB) y el experimental Qwen3.8 Flash (125B, en parte leído desde disco)
+- Modo Chat para conversar, modo Code en el que el modelo de la sala escribe, sirve y corrige una app pequeña en una vista previa aislada, y una Serve API para herramientas como Codex CLI, Claude Code y opencode
+- Compromiso de privacidad según el proyecto: una sala es una conversación compartida, el anfitrión lo ve todo, los dispositivos con capas manejan una forma oculta de cada mensaje que el README llama «no privada frente a un par decidido», y por ahora nada comprueba el trabajo de otro dispositivo
+- Según las preguntas frecuentes de la documentación: licencia MIT, sin nivel de pago, sin anuncios
+- Madurez: el repositorio tiene unas ${ST.es('pooled')} estrellas en GitHub y 3 versiones etiquetadas (v0.2.0, v1.0.0, v2.0.0 del 16 de octubre de 2026); su último commit en main es del 13 de diciembre de 2026, según la API de GitHub, leída el 23 de diciembre de 2026
+- Nombre: las notas de la versión v1.0.0 dicen «Pooled was called SwarmLLM until September 2026; old links redirect» (Pooled se llamó SwarmLLM hasta septiembre de 2026; los enlaces antiguos redirigen), así que páginas y repositorios con el nombre antiguo pueden referirse a este proyecto
+- Gobernanza: el archivo [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md) del repositorio describe un proyecto pequeño con un único mantenedor
+- Según [pooled.run/docs](https://pooled.run/docs) y el [README de GitHub](https://github.com/Nehanth/pooled), leídos el 23 de diciembre de 2026, usar Pooled tiene tres pasos y varias formas de usar la sala.
+- **Crear o unirse** — un dispositivo abre [pooled.run/room](https://pooled.run/room), crea una sala y recibe un código; otros dispositivos (portátiles, equipos de escritorio, móviles) se unen con ese código, un enlace o un código QR. Por defecto, un dispositivo que escribe solo el código espera hasta
+- **Elegir un modelo e iniciarlo** — según la página de inicio, cualquiera en la sala puede iniciar el modelo; según la documentación, el selector preselecciona el modelo más grande que cabe en la memoria de la sala, y cada dispositivo descarga solo las capas que le tocan, desde Hugging Face o desde o
+- **Serve API** — `npx @pooled/cli serve "<invite link or code>"` en un equipo con Node.js 22+ (sin necesidad de GPU) convierte la sala en un punto de acceso local compatible con OpenAI y Anthropic en `127.0.0.1:8080`; la documentación nombra Codex CLI, Claude Code, opencode, Open WebUI y los SDK de O
+- **Terminal / CLI (función en vista previa)** — el paquete opcional `@pooled/cli` (Node.js 22+, sin necesidad de GPU para ejecutarlo) puede usar `join <ROOM CODE>` para prestar la GPU de un equipo sin pantalla a una sala
+- La función «Rooms from the terminal» de `@pooled/cli` y la integración con OpenClaw están marcadas como vista previa en la propia documentación del producto (leída el 23 de diciembre de 2026) — trátalas como menos estables que el flujo del navegador.
+- Modelos, memoria y velocidad
+- Según [pooled.run/docs/models](https://pooled.run/docs/models), leído el 23 de diciembre de 2026, el selector de la sala lista cuatro modelos, y la memoria que necesita una sala depende del modelo. Las cifras siguientes son del propio proyecto; PromptQuorum no las midió.
+- Memoria necesaria en sala
+- Memoria necesaria en sala
+- 5,6 GB con contexto de 16K (4 GB con 8K)
+- Memoria necesaria en sala
+- Memoria necesaria en sala
+- Qwen3.8 Flash (experimental)
+- Memoria necesaria en sala
+- Unos 72 GB, o unos 8 GB con expertos en disco
+- Más dispositivos aportan memoria, no velocidad: las preguntas frecuentes de la documentación dicen «A model that fits on one device runs fastest there» (un modelo que cabe en un dispositivo va más rápido allí) y que cada dispositivo por el que pasa una respuesta añade retardo de red
+- Los móviles aportan poco: según las preguntas frecuentes, un iPhone o iPad presta como máximo 1 GB y un móvil Android de 0,5 a 2 GB, y la sala solo da capas a los móviles cuando los ordenadores no pueden alojar el modelo
+- Contexto: según la documentación, el 27B y Flash abren con hasta 64K tokens y el 35B MoE con hasta 128K cuando la sala tiene memoria suficiente
+- Velocidad informada por el desarrollador (README, no medida por PromptQuorum): en una NVIDIA GB10 el 35B MoE decodifica a 40 a 46 tokens/s en modo normal y a 65 a 84 con decodificación especulativa (26 de septiembre de 2026, prompts de programación); dos dispositivos con 20 ms de latencia unidirecci
+- Informado por el desarrollador, octubre de 2026: el experimental Qwen3.8 Flash decodifica unos 8 tokens/s en un Mac Studio solo y unos 10 a 12 con un PC con RTX 5070 unido; según el README, la primera ejecución descarga unos 99 GB
+- El propio README dice que llama.cpp nativo va por delante en la decodificación normal en la misma máquina (unas 2x en el 35B MoE en su tabla), con la mayor diferencia en la lectura del prompt
+- Una reseña de terceros de Wavect, [actualizada el 5 de diciembre de 2026](https://wavect.io/es/blog/swarmllm-browser-p2p-inference-review-2026/), señala que la tabla estructurada del proyecto da 7,7 tokens/s para un MacBook Pro más un iPhone mientras que el pie de un vídeo de demostración dice 10,7,
+- **Según la documentación, Pooled no necesita instalación.** Abre [pooled.run/room](https://pooled.run/room) en un navegador compatible con WebGPU para crear una sala o unirte a una — la documentación dice: «There is nothing to install and no account.»
+- Puente de API local (Serve API)
+- `npx @pooled/cli serve "<code>"` — Node.js 22+, ver [docs](https://pooled.run/docs/serve)
+- Navegadores (según la documentación)
+- Chrome/Edge 113+, Safari 26+, Chrome 121+ en Android
+- La versión actual es la **2.0.0** (publicada el 16 de octubre de 2026), según [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases), leída el 23 de diciembre de 2026. Última actualización del proyecto: 13 de diciembre de 2026, la fecha del último commit en main según la AP
+- Según [pooled.run/docs/privacy](https://pooled.run/docs/privacy) y el [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) del proyecto, leídos el 23 de diciembre de 2026, una sala de Pooled es a propósito una conversación compartida: todos los que se unen deben ver lo que se pregu
+- El **anfitrión** de la sala ve cada pregunta y respuesta: la página de privacidad indica «Every question and answer, always» (cada pregunta y respuesta, siempre)
+- Los **dispositivos que ejecutan capas del modelo** manejan una «forma oculta» de cada mensaje (las activaciones intermedias que calcula el modelo). La página de privacidad la describe como «Not text, but not private either» (no es texto, pero tampoco es privada), y el README dice que estos estados o
+- La página de la sala carga la biblioteca de conexión PeerJS desde `cdn.jsdelivr.net`, según [la página de navegadores](https://pooled.run/docs/browsers); si una extensión la bloquea, la sala no puede conectarse
+- **Nadie comprueba el trabajo de otro dispositivo**, según la página de privacidad: un dispositivo podría devolver resultados alterados, y los pesos compartidos dentro de la sala tampoco se comprueban (con `?peerweights=0` cada dispositivo descarga desde Hugging Face)
+- **Direcciones de red**: los dispositivos ven mutuamente sus direcciones IP cuando se conectan de forma directa; la página describe un ajuste de relay en las opciones de red de la sala para ocultarlas
+- **Serve API y herramientas de programación**: todo lo que envía una herramienta va a la sala, incluidos contenidos de archivos y a veces secretos, por lo que la documentación dice que se apunte esas herramientas solo a una sala de confianza
+- Según las preguntas frecuentes de la documentación (leídas el 23 de diciembre de 2026), Pooled tiene licencia MIT, con «no paid tier and no ads» (sin nivel de pago ni anuncios); PromptQuorum no encontró ningún nivel de pago en las páginas que leyó.
+- Precio: PromptQuorum no encontró página de precios — [pooled.run/pricing](https://pooled.run/pricing) devolvió un HTTP 404 el 23 de diciembre de 2026 — y las preguntas frecuentes de la documentación responden «Does it cost anything?» con «No.»
+- En pooled.run, su página de privacidad, el README y GOVERNANCE.md, leídos el 23 de diciembre de 2026, no aparece ningún nombre de empresa, domicilio registrado ni sede — solo el proyecto de GitHub (mantenido por la cuenta «Nehanth») y el sitio pooled.run, sin página «Acerca de» ni de empresa aparte
+- Si una decisión legal, de cumplimiento o de residencia de datos depende de quién es responsable de Pooled, esta reseña no pudo confirmar una empresa ni una jurisdicción en ninguna página leída — lee [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) en el repositorio para conocer
+- Quieres una herramienta con licencia MIT que, según su documentación, no tiene nivel de pago
+- Necesitas una empresa, un contacto de soporte o una jurisdicción declarados detrás del producto — PromptQuorum no encontró ninguno en las páginas que leyó
+- Esperas que más dispositivos hagan las respuestas más rápidas — la documentación dice que más dispositivos aportan memoria, no velocidad
+- **[LLMlet](https://github.com/ktock/llmlet)** — un proyecto experimental de código abierto para el navegador que ejecuta llama.cpp compilado a Wasm y conecta pestañas del navegador por WebRTC con PeerJS; su README enumera límites, entre ellos que los pares no pueden conectarse desde redes restringid
+- **[Petals](https://github.com/bigscience-workshop/petals)** — un sistema de código abierto que su README describe como ejecutar modelos grandes «BitTorrent-style» desde un enjambre público de GPU de voluntarios; el README dice que los datos se procesan con la ayuda de otras personas del enjambre púb
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — una herramienta de código abierto (Apache-2.0) que, según su README, agrupa GPU y memoria de varias máquinas tras una única API compatible con OpenAI; se instala en cada máquina (script de instalación, Homebrew), a diferencia de una sala en el n
+- El README de Pooled dice que, entre los proyectos que agrupan varios dispositivos, Pooled es «the only one where every device just opens a URL» (el único en el que cada dispositivo solo abre una URL); es la comparación del propio proyecto, que PromptQuorum no verificó. Esta no es una lista exhaustiv
+- ¿Pooled necesita una GPU en cada dispositivo?
+- Según la documentación, un dispositivo que aloja una parte del modelo necesita WebGPU, que la documentación dice que tiene cualquier portátil, equipo de escritorio o móvil reciente con un navegador actual; un dispositivo sin WebGPU puede unirse igualmente para hacer preguntas. El equipo que ejecuta 
+- ¿Pueden otras personas de una sala leer lo que escribo al modelo?
+- Por defecto, sí. Según la página de privacidad, una sala es una conversación compartida, el anfitrión siempre ve cada pregunta y respuesta, y puede limitar quién más ve el chat («Only me» o «Whoever asked»). La página añade que los dispositivos con capas aún podrían recuperar tu texto, y aconseja su
+- No, según las preguntas frecuentes de la documentación: «No. Every device opens a link. There is no account and no API key.» (No. Cada dispositivo abre un enlace. No hay cuenta ni clave de API.)
+- Las preguntas frecuentes de la documentación dicen «No. Pooled is MIT-licensed, with no paid tier and no ads.» (No. Pooled tiene licencia MIT, sin nivel de pago y sin anuncios.) PromptQuorum tampoco encontró página de precios: pooled.run/pricing devolvió HTTP 404 el 23 de diciembre de 2026.
+- ¿Pooled es el mismo proyecto que SwarmLLM?
+- Las notas de la versión v1.0.0 en GitHub dicen «Pooled was called SwarmLLM until September 2026; old links redirect.» (Pooled se llamó SwarmLLM hasta septiembre de 2026; los enlaces antiguos redirigen.) El repositorio es github.com/Nehanth/pooled.
+- ¿Más dispositivos hacen Pooled más rápido?
+- Según las preguntas frecuentes de la documentación, no: más dispositivos dan más memoria para que quepa un modelo mayor, y un modelo que cabe en un dispositivo va más rápido allí. La misma página dice que cada dispositivo por el que pasa una respuesta añade retardo de red.
+- ¿Qué modelos puede ejecutar una sala de Pooled?
+- La documentación lista Qwen3 1.7B, Qwen3.8 27B, Qwen3.6 35B MoE y el experimental Qwen3.8 Flash (125B, en parte leído desde disco), que necesitan en la sala unos 4 a 5,6 GB, 17 GB, 22,5 GB y 72 GB (unos 8 GB en una pestaña con expertos en disco). Según la documentación, el selector preselecciona el 
+- ¿Puedo usar Pooled con Claude Code o Codex CLI?
+- La documentación dice que `npx @pooled/cli serve` convierte una sala en un punto de acceso local compatible con OpenAI y Anthropic que pueden usar Codex CLI, Claude Code y opencode, y recomienda el 35B MoE o el 27B para agentes de programación. También advierte de que todo lo que envía una herramien
+- https://pooled.run/docs/models
+- Página de modelos de Pooled
+- Lista los modelos de la sala, la memoria que necesita cada uno en la sala, las longitudes de contexto y el experimental Qwen3.8 Flash.
+- https://pooled.run/docs/faq
+- Preguntas frecuentes de Pooled
+- Respuestas sobre coste, cuentas, móviles, GPU, velocidad con más dispositivos y quién puede ver los prompts.
+- https://pooled.run/docs/browsers
+- Página de navegadores de Pooled
+- Navegadores compatibles, requisitos de WebGPU y qué carga la página desde otros sitios.
+- https://pooled.run/docs/serve
+- Página de la Serve API de Pooled
+- Cómo `@pooled/cli serve` expone una sala como punto de acceso local compatible con OpenAI y Anthropic.
+- Confirma la versión actual (2.0.0, 16 de octubre de 2026) y el historial de versiones, leídos el 23 de diciembre de 2026.
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- El modelo de amenazas del propio proyecto: quién se une, qué pueden ver los pares y qué no puede prometer Pooled.
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- Describe un proyecto pequeño con un único mantenedor y sus compromisos de diseño.
+- Pooled ([pooled.run](https://pooled.run), code source sur [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)) exécute un modèle de langage ouvert sur plusieurs appareils à la fois, dans des onglets de navigateur. Selon les notes de version de la v1.0.0, il s\'appelait SwarmLLM jusqu\'en 
+- Avis sur Pooled (ex-SwarmLLM) : inférence LLM P2P dans le navigateur. Selon sa doc : licence MIT, sans installation ni compte, l\'hôte voit tout. Non testé.
+- **Selon sa [documentation](https://pooled.run/docs) et le README GitHub, lus le 23 décembre 2026, Pooled (ex-SwarmLLM) est un outil gratuit sous licence MIT qui exécute un modèle ouvert dans plusieurs onglets de navigateur, en répartissant les couches selon la mémoire avec WebGPU et WebRTC.** Prompt
+- Qu\'est-ce que Pooled et combien coûte-t-il ?
+- Selon la documentation de Pooled (lue le 23 décembre 2026), il exécute un modèle ouvert sur les appareils d\'une salle, chacun détenant une partie du modèle dans un onglet de navigateur. La FAQ de la documentation indique qu\'il est gratuit : licence MIT, pas d\'offre payante, pas de publicité. Prom
+- Licence : MIT, selon le fichier LICENSE du dépôt et le champ de licence de GitHub
+- GitHub : environ ${ST.fr('pooled')} étoiles, dernière version v2.0.0 (16 octobre 2026), dernier commit sur main daté du 13 décembre 2026, selon GitHub, lu le 23 décembre 2026
+- Par défaut, tous les membres d\'une salle voient les questions et réponses, et l\'hôte les voit toujours, selon la page de confidentialité : une conversation partagée par conception, pas un chat privé
+- Mode Code : le modèle de la salle écrit, sert et corrige une petite application dans un aperçu local isolé
+- L\'outil optionnel `@pooled/cli` (Node.js 22+) peut prêter le GPU d\'un ordinateur sans écran à une salle ou exposer une API locale compatible OpenAI et Anthropic sur 127.0.0.1
+- Modèles, mémoire et vitesse
+- Selon sa propre documentation, Pooled est un outil de navigateur gratuit sous licence MIT qui exécute un modèle ouvert sur plusieurs appareils connectés en répartissant les couches du modèle sur leur mémoire GPU cumulée.
+- Si un ordinateur portable seul ne peut pas loger un grand modèle en mémoire, la documentation de Pooled décrit l\'ajout d\'un deuxième appareil (un ordinateur de bureau, un autre portable, voire un téléphone) pour que le modèle soit réparti entre eux. La même documentation dit que plus d\'appareils 
+- Selon la documentation : rien à installer et pas de compte ; ouvrez un onglet de navigateur, puis démarrez ou rejoignez une salle avec un code, un lien ou un QR code (par défaut, l\'hôte valide un appareil qui rejoint avec le seul code)
+- Fonctionne via WebGPU sur chaque appareil et WebRTC entre les appareils ; les couches sont réparties selon la mémoire disponible, et chaque appareil ne télécharge et ne met en cache que sa part
+- Modèles listés dans la documentation : Qwen3 1.7B (environ 4 à 5,6 Go dans la salle), Qwen3.8 27B (17 Go), Qwen3.6 35B MoE (22,5 Go) et l\'expérimental Qwen3.8 Flash (125B, en partie lu depuis le disque)
+- Mode Chat pour converser, mode Code où le modèle de la salle écrit, sert et corrige une petite application dans un aperçu isolé, et une Serve API pour des outils comme Codex CLI, Claude Code et opencode
+- Compromis de confidentialité selon le projet : une salle est une conversation partagée, l\'hôte voit tout, les appareils qui détiennent des couches traitent une forme cachée de chaque message que le README qualifie de « non privée face à un pair déterminé », et rien ne vérifie encore le travail d\'u
+- Selon la FAQ de la documentation : licence MIT, pas d\'offre payante, pas de publicité
+- Maturité : le dépôt compte environ ${ST.fr('pooled')} étoiles GitHub et 3 versions étiquetées (v0.2.0, v1.0.0, v2.0.0 datée du 16 octobre 2026) ; son dernier commit sur main est daté du 13 décembre 2026, selon l'API GitHub, lue le 23 décembre 2026
+- Nom : les notes de version de la v1.0.0 disent « Pooled was called SwarmLLM until September 2026; old links redirect » (Pooled s\'appelait SwarmLLM jusqu\'en septembre 2026 ; les anciens liens redirigent), donc des pages et des dépôts sous l\'ancien nom peuvent concerner ce projet
+- Gouvernance : le fichier [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md) du dépôt décrit un petit projet avec un seul mainteneur
+- Selon [pooled.run/docs](https://pooled.run/docs) et le [README GitHub](https://github.com/Nehanth/pooled), lus le 23 décembre 2026, l\'utilisation de Pooled comporte trois étapes et plusieurs façons d\'utiliser la salle.
+- **Démarrer ou rejoindre** — un appareil ouvre [pooled.run/room](https://pooled.run/room), démarre une salle et obtient un code ; les autres appareils (portables, ordinateurs de bureau, téléphones) la rejoignent avec ce code, un lien ou un QR code. Par défaut, un appareil qui saisit seulement le code
+- **Choisir un modèle et le démarrer** — selon la page d\'accueil, n\'importe qui dans la salle peut démarrer le modèle ; selon la documentation, le sélecteur présélectionne le plus grand modèle qui tient dans la mémoire de la salle, et chaque appareil ne télécharge alors que les couches qui lui sont 
+- **Serve API** — `npx @pooled/cli serve "<invite link or code>"` sur un ordinateur avec Node.js 22+ (sans GPU) transforme la salle en point d\'accès local compatible OpenAI et Anthropic sur `127.0.0.1:8080` ; la documentation cite Codex CLI, Claude Code, opencode, Open WebUI et les SDK OpenAI et Anth
+- **Terminal / CLI (fonction en préversion)** — le paquet optionnel `@pooled/cli` (Node.js 22+, sans GPU pour l\'exécuter lui-même) peut utiliser `join <ROOM CODE>` pour prêter le GPU d\'un ordinateur sans écran à une salle
+- La fonction « Rooms from the terminal » de `@pooled/cli` et l\'intégration OpenClaw sont signalées comme préversion dans la documentation du produit elle-même (lue le 23 décembre 2026) — considérez-les comme moins stables que le parcours dans le navigateur.
+- Modèles, mémoire et vitesse
+- Selon [pooled.run/docs/models](https://pooled.run/docs/models), lu le 23 décembre 2026, le sélecteur de la salle liste quatre modèles, et la mémoire dont une salle a besoin dépend du modèle. Les chiffres ci-dessous viennent du projet lui-même ; PromptQuorum ne les a pas mesurés.
+- 5,6 Go avec contexte de 16K (4 Go avec 8K)
+- Qwen3.8 Flash (expérimental)
+- Environ 72 Go, ou environ 8 Go avec experts sur disque
+- Plus d\'appareils apportent de la mémoire, pas de la vitesse : la FAQ de la documentation dit « A model that fits on one device runs fastest there » (un modèle qui tient sur un appareil y tourne le plus vite) et que chaque appareil traversé par une réponse ajoute du délai réseau
+- Les téléphones apportent peu : selon la FAQ, un iPhone ou un iPad prête au plus 1 Go et un téléphone Android de 0,5 à 2 Go, et la salle ne donne des couches aux téléphones que lorsque les ordinateurs ne peuvent pas loger le modèle
+- Contexte : selon la documentation, le 27B et Flash s\'ouvrent jusqu\'à 64K jetons et le 35B MoE jusqu\'à 128K lorsque la salle a assez de mémoire
+- Vitesse rapportée par le développeur (README, non mesurée par PromptQuorum) : sur un NVIDIA GB10, le 35B MoE décode à 40 à 46 jetons/s en mode normal et à 65 à 84 avec le décodage spéculatif (26 septembre 2026, prompts de code) ; deux appareils avec 20 ms de latence unidirectionnelle émulée ont atte
+- Rapporté par le développeur, octobre 2026 : l\'expérimental Qwen3.8 Flash décode environ 8 jetons/s sur un Mac Studio seul et environ 10 à 12 avec un PC RTX 5070 ajouté ; selon le README, la première exécution télécharge environ 99 Go
+- Le README dit lui-même que llama.cpp natif reste devant en décodage normal sur la même machine (environ 2x sur le 35B MoE dans son tableau), l\'écart le plus grand se situant dans la lecture du prompt
+- Un avis tiers de Wavect, [mis à jour le 5 décembre 2026](https://wavect.io/blog/swarmllm-browser-p2p-inference-review-2026/), note que le tableau structuré du projet donne 7,7 jetons/s pour un MacBook Pro plus un iPhone alors qu\'une légende de démo indique 10,7, et conseille de mesurer sur son prop
+- **Selon la documentation, Pooled ne demande aucune installation.** Ouvrez [pooled.run/room](https://pooled.run/room) dans un navigateur compatible WebGPU pour démarrer ou rejoindre une salle — la documentation dit : « There is nothing to install and no account. »
+- Pont d\'API local (Serve API)
+- `npx @pooled/cli serve "<code>"` — Node.js 22+, voir la [doc](https://pooled.run/docs/serve)
+- Navigateurs (selon la documentation)
+- Chrome/Edge 113+, Safari 26+, Chrome 121+ sur Android
+- La version actuelle est la **2.0.0** (publiée le 16 octobre 2026), selon [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases), lue le 23 décembre 2026. Dernière mise à jour du projet : 13 décembre 2026, date du dernier commit sur main selon l\'API GitHub. Selon [la page s
+- Selon [pooled.run/docs/privacy](https://pooled.run/docs/privacy) et le [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) du projet, lus le 23 décembre 2026, une salle Pooled est volontairement une conversation partagée : chaque personne qui la rejoint est censée voir ce qui est 
+- L\'**hôte** de la salle voit chaque question et réponse : la page de confidentialité indique « Every question and answer, always » (chaque question et réponse, toujours)
+- Les **appareils qui exécutent des couches du modèle** traitent une « forme cachée » de chaque message (les activations intermédiaires que calcule le modèle). La page de confidentialité la décrit comme « Not text, but not private either » (pas du texte, mais pas privée non plus), et le README dit que
+- La page de la salle charge la bibliothèque de connexion PeerJS depuis `cdn.jsdelivr.net`, selon [la page sur les navigateurs](https://pooled.run/docs/browsers) ; si une extension la bloque, la salle ne peut pas se connecter
+- **Personne ne vérifie le travail d\'un autre appareil**, selon la page de confidentialité : un appareil pourrait renvoyer des résultats altérés, et les poids partagés dans la salle ne sont pas vérifiés non plus (avec `?peerweights=0`, chaque appareil télécharge depuis Hugging Face)
+- **Adresses réseau** : les appareils voient mutuellement leurs adresses IP lorsqu\'ils se connectent directement ; la page décrit un réglage de relais dans les options réseau de la salle pour les masquer
+- **Serve API et outils de programmation** : tout ce qu\'un outil envoie part vers la salle, y compris le contenu de fichiers et parfois des secrets ; la documentation dit donc de ne diriger ces outils que vers une salle de confiance
+- Selon la FAQ de la documentation (lue le 23 décembre 2026), Pooled est sous licence MIT, avec « no paid tier and no ads » (pas d\'offre payante, pas de publicité) ; PromptQuorum n\'a trouvé aucune offre payante dans les pages lues.
+- Tarifs : PromptQuorum n\'a pas trouvé de page de tarifs — [pooled.run/pricing](https://pooled.run/pricing) a renvoyé une erreur HTTP 404 le 23 décembre 2026 — et la FAQ de la documentation répond « Does it cost anything? » par « No. »
+- Ni pooled.run, ni sa page de confidentialité, ni le README, ni GOVERNANCE.md, tels que lus le 23 décembre 2026, ne mentionnent de nom d\'entreprise, d\'adresse enregistrée ou de siège — seulement le projet GitHub (maintenu par le compte « Nehanth ») et le site pooled.run, sans page « À propos » ni p
+- Si une décision juridique, de conformité ou de résidence des données dépend de la personne responsable de Pooled, cet avis n\'a pu confirmer ni entreprise ni juridiction sur aucune page lue — lisez [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) dans le dépôt pour le modèle de
+- Vous voulez un outil sous licence MIT qui, selon sa documentation, n\'a pas d\'offre payante
+- Vous avez besoin d\'une entreprise, d\'un contact de support ou d\'une juridiction annoncés derrière le produit — PromptQuorum n\'en a trouvé aucun dans les pages lues
+- Vous comptez sur plus d\'appareils pour accélérer les réponses — la documentation dit que plus d\'appareils apportent de la mémoire, pas de la vitesse
+- **[LLMlet](https://github.com/ktock/llmlet)** — un projet expérimental open source pour navigateur qui exécute llama.cpp compilé en Wasm et relie des onglets de navigateur par WebRTC avec PeerJS ; son README liste des limites, dont l\'impossibilité pour les pairs de se connecter depuis des réseaux r
+- **[Petals](https://github.com/bigscience-workshop/petals)** — un système open source que son README décrit comme exécutant de grands modèles « BitTorrent-style » depuis un essaim public de GPU de bénévoles ; le README dit que les données sont traitées avec l\'aide d\'autres personnes de l\'essaim pu
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — un outil open source (Apache-2.0) qui, selon son README, regroupe les GPU et la mémoire de plusieurs machines derrière une seule API compatible OpenAI ; il s\'installe sur chaque machine (script d\'installation, Homebrew), contrairement à une sa
+- Le README de Pooled dit que, parmi les projets qui regroupent plusieurs appareils, Pooled est « the only one where every device just opens a URL » (le seul où chaque appareil ouvre simplement une URL) ; c\'est la comparaison du projet lui-même, que PromptQuorum n\'a pas vérifiée. Ce n\'est pas une l
+- Pooled exige-t-il un GPU sur chaque appareil ?
+- Selon la documentation, un appareil qui détient une partie du modèle a besoin de WebGPU, que, selon la documentation, tout ordinateur portable, de bureau ou téléphone récent possède dans un navigateur à jour ; un appareil sans WebGPU peut quand même rejoindre pour poser des questions. L\'ordinateur 
+- Les autres personnes d\'une salle peuvent-elles lire ce que j\'écris au modèle ?
+- Par défaut, oui. Selon la page de confidentialité, une salle est une conversation partagée, l\'hôte voit toujours chaque question et réponse, et il peut limiter qui d\'autre voit le chat (« Only me » ou « Whoever asked »). La page ajoute que les appareils qui détiennent des couches pourraient quand 
+- Non, selon la FAQ de la documentation : « No. Every device opens a link. There is no account and no API key. » (Non. Chaque appareil ouvre un lien. Il n\'y a ni compte ni clé d\'API.)
+- Pooled a-t-il une offre payante ?
+- La FAQ de la documentation dit « No. Pooled is MIT-licensed, with no paid tier and no ads. » (Non. Pooled est sous licence MIT, sans offre payante ni publicité.) PromptQuorum n\'a pas non plus trouvé de page de tarifs : pooled.run/pricing a renvoyé HTTP 404 le 23 décembre 2026.
+- Pooled est-il le même projet que SwarmLLM ?
+- Les notes de version de la v1.0.0 sur GitHub disent « Pooled was called SwarmLLM until September 2026; old links redirect. » (Pooled s\'appelait SwarmLLM jusqu\'en septembre 2026 ; les anciens liens redirigent.) Le dépôt est github.com/Nehanth/pooled.
+- Plus d\'appareils rendent-ils Pooled plus rapide ?
+- Selon la FAQ de la documentation, non : plus d\'appareils donnent plus de mémoire pour qu\'un modèle plus grand tienne, et un modèle qui tient sur un appareil y tourne le plus vite. La même page dit que chaque appareil traversé par une réponse ajoute du délai réseau.
+- Quels modèles une salle Pooled peut-elle exécuter ?
+- La documentation liste Qwen3 1.7B, Qwen3.8 27B, Qwen3.6 35B MoE et l\'expérimental Qwen3.8 Flash (125B, en partie lu depuis le disque), qui demandent dans la salle environ 4 à 5,6 Go, 17 Go, 22,5 Go et 72 Go (environ 8 Go sur un onglet avec experts sur disque). Selon la documentation, le sélecteur p
+- Puis-je utiliser Pooled avec Claude Code ou Codex CLI ?
+- La documentation dit que `npx @pooled/cli serve` transforme une salle en point d\'accès local compatible OpenAI et Anthropic que Codex CLI, Claude Code et opencode peuvent utiliser, et recommande le 35B MoE ou le 27B pour les agents de programmation. Elle prévient aussi que tout ce qu\'un outil envo
+- https://pooled.run/docs/models
+- Page des modèles de Pooled
+- Liste les modèles de la salle, la mémoire requise par chacun dans la salle, les longueurs de contexte et l\'expérimental Qwen3.8 Flash.
+- https://pooled.run/docs/faq
+- Réponses sur le coût, les comptes, les téléphones, les GPU, la vitesse avec plus d\'appareils et les personnes qui peuvent voir les prompts.
+- https://pooled.run/docs/browsers
+- Page navigateurs de Pooled
+- Navigateurs pris en charge, exigences WebGPU et ce que la page charge depuis d\'autres sites.
+- https://pooled.run/docs/serve
+- Comment `@pooled/cli serve` expose une salle comme point d\'accès local compatible OpenAI et Anthropic.
+- Confirme la version actuelle (2.0.0, 16 octobre 2026) et l\'historique des versions, lus le 23 décembre 2026.
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- Le modèle de menaces du projet lui-même : qui rejoint, ce que les pairs peuvent voir et ce que Pooled ne peut pas promettre.
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- Décrit un petit projet avec un seul mainteneur et ses engagements de conception.
+- Pooled（[pooled.run](https://pooled.run)、ソースコードは [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)）は、複数のデバイスのブラウザタブを使って1つのオープンな言語モデルを同時に動かすツールです。v1.0.0のリリースノートによると、2026年9月まではSwarmLLMという名前でした。1台のデバイスが「ルーム」を作ってコードを受け取り、ほかのデバイス（ノートPC、デスクトップ、スマートフォンも含む）がそのコード、リンク、またはQRコードで参加し、各デバイスが提供できるメモリに
+- Pooled（旧SwarmLLM）の点評：ブラウザで動くP2P LLM推論。公式ドキュメントによるとMITライセンス、インストール不要、アカウント不要、ホストにはすべて見える。未テスト。
+- **[公式ドキュメント](https://pooled.run/docs)とGitHubのREADMEによると（2026年12月23日に読み取った内容）、Pooled（旧SwarmLLM）はMITライセンスの無料ツールで、WebGPUとWebRTCを使い、メモリに応じてレイヤーを分けながら、複数デバイスのブラウザタブで1つのオープンモデルを動かします。**PromptQuorumはテストしていません。
+- Pooledのドキュメント（2026年12月23日に読み取った内容）によると、ルーム内のデバイスがそれぞれブラウザタブでモデルの一部を担当し、1つのオープンモデルを動かします。ドキュメントのFAQでは、費用はかからず、MITライセンスで、有料プランも広告もないとされています。PromptQuorumはテストしていません。
+- ライセンス：MIT（リポジトリのLICENSEファイルとGitHubのライセンス欄による）
+- GitHub：約${ST.ja('pooled')}個のGitHubスター、最新バージョンはv2.0.0（2026年10月16日）、mainの最新コミットは2026年12月13日（GitHubによる。2026年12月23日に読み取った内容）
+- 既定では、ルームの全員が質問と回答を見られ、ホストは常にすべてを見られます（プライバシーのページによる）：共有された会話であり、非公開のチャットではありません
+- Codeモード：ルームのモデルが小さなアプリを書き、配信し、隔離されたローカルのプレビュー内でデバッグします
+- オプションの `@pooled/cli`（Node.js 22以上）は、画面のないコンピューターのGPUをルームに貸したり、127.0.0.1にOpenAI・Anthropic互換のローカルAPIを公開したりできます
+- 公式ドキュメントによると、Pooledは、接続した複数のデバイスのGPUメモリを合わせてモデルのレイヤーを分割し、1つのオープンモデルを動かす、MITライセンスの無料ブラウザツールです。
+- ノートPC1台では大きなモデルをメモリに載せられないとき、Pooledのドキュメントでは、デスクトップや別のノートPC、さらにはスマートフォンといった2台目のデバイスを加えて、モデルを分け合う方法が説明されています。同じドキュメントは、デバイスを増やして得られるのは速度ではなくメモリであり、スマートフォンが貸せるのは約0.5〜2GBにとどまると述べています。
+- ドキュメントによると：インストール不要でアカウントも不要。ブラウザのタブを開き、コード、リンク、QRコードでルームを作成または参加します（既定では、コードだけで参加したデバイスはホストの承認を待ちます）
+- 各デバイスのWebGPUとデバイス間のWebRTCで動作し、レイヤーは利用可能なメモリに応じて分割され、各デバイスは自分の担当分だけをダウンロードしてキャッシュします
+- ドキュメントに載っているモデル：Qwen3 1.7B（ルーム内で約4〜5.6GB）、Qwen3.8 27B（17GB）、Qwen3.6 35B MoE（22.5GB）、実験的なQwen3.8 Flash（125B、一部をディスクから読み込む）
+- 会話用のChatモード、ルームのモデルが小さなアプリを書き、配信し、隔離されたプレビューでデバッグするCodeモード、Codex CLI、Claude Code、opencodeなどのツール向けのServe API
+- プロジェクト自身が述べるプライバシー上のトレードオフ：ルームは共有された会話であり、ホストにはすべて見え、レイヤーを担当するデバイスは各メッセージの「隠れた形」を扱い、READMEはこれを「決意のあるピアに対しては非公開ではない」としています。ほかのデバイスの処理結果を検証する仕組みもまだありません
+- ドキュメントのFAQによると：MITライセンス、有料プランなし、広告なし
+- 成熟度：リポジトリにはGitHubで約${ST.ja('pooled')}個のGitHubスターと3つのタグ付きバージョン（v0.2.0、v1.0.0、2026年10月16日のv2.0.0）があり、mainの最新コミットは、GitHub APIによると2026年12月13日です（2026年12月23日に読み取った内容）
+- 名称：v1.0.0のリリースノートには「Pooled was called SwarmLLM until September 2026; old links redirect」（PooledはSwarmLLMという名前で2026年9月まで呼ばれていた。古いリンクはリダイレクトされる）とあるため、旧名称のページやリポジトリもこのプロジェクトを指している可能性があります
+- ガバナンス：リポジトリの[GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md)は、メンテナーが1人の小さなプロジェクトだと説明しています
+- [pooled.run/docs](https://pooled.run/docs)と[GitHubのREADME](https://github.com/Nehanth/pooled)（2026年12月23日に読み取った内容）によると、Pooledの使い方は3つのステップと、ルームのいくつかの使い方です。
+- **作成または参加** — 1台のデバイスが[pooled.run/room](https://pooled.run/room)を開いてルームを作成し、コードを受け取ります。ほかのデバイス（ノートPC、デスクトップ、スマートフォン）はそのコード、リンク、またはQRコードで参加します。既定では、コードだけを入力したデバイスはホストがAllowを押すまで待機します。招待リンクまたはQRコードを使うと、確認なしで参加できます（プロジェクトの[SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)による）
+- **モデルを選んで開始** — トップページによると、ルームの誰でもモデルを開始でき、ドキュメントによると、ピッカーはルームのメモリに収まる最大のモデルをあらかじめ選択します。その後、各デバイスは自分に収まるレイヤーだけを、Hugging Faceまたはルーム内のほかのデバイスからダウンロードします
+- **Serve API** — Node.js 22以上のコンピューター（GPUは不要）で `npx @pooled/cli serve "<invite link or code>"` を実行すると、ルームが `127.0.0.1:8080` のOpenAI・Anthropic互換のローカルエンドポイントになります。ドキュメントは、クライアントとしてCodex CLI、Claude Code、opencode、Open WebUI、OpenAIとAnthropicのSDKを挙げ、こうしたツールが送るものはすべてルームに送られると述べています
+- **ターミナル／CLI（プレビュー機能）** — オプションの `@pooled/cli` パッケージ（Node.js 22以上、実行にGPUは不要）では、`join <ROOM CODE>` で画面のないコンピューターのGPUをルームに貸し出せます
+- `@pooled/cli` の「Rooms from the terminal」とOpenClaw連携は、製品のドキュメント自身（2026年12月23日に読み取った内容）でプレビューと表示されています。ブラウザの流れより安定性が低いものとして扱ってください。
+- [pooled.run/docs/models](https://pooled.run/docs/models)（2026年12月23日に読み取った内容）によると、ルームのピッカーには4つのモデルが載っており、ルームに必要なメモリはモデルによって異なります。以下の数値はプロジェクト自身のもので、PromptQuorumは測定していません。
+- 約72GB、エキスパートをディスクに置くと約8GB
+- デバイスを増やして得られるのはメモリであり、速度ではありません。ドキュメントのFAQは「A model that fits on one device runs fastest there」（1台に収まるモデルはそのデバイスで最も速く動く）と述べ、回答が通るデバイスが増えるたびにネットワークの遅延が加わるとしています
+- スマートフォンが貸せる量は多くありません。FAQによると、iPhoneとiPadは最大1GB、Androidスマートフォンは0.5〜2GBで、コンピューターだけではモデルを保持できないときにしかスマートフォンにレイヤーは割り当てられません
+- コンテキスト：ドキュメントによると、ルームのメモリが十分なら、27BとFlashは最大64Kトークン、35B MoEは最大128Kトークンで開きます
+- 開発者が報告した速度（READMEによる。PromptQuorumは測定していません）：NVIDIA GB10 1台で35B MoEのデコードは通常モードで毎秒40〜46トークン、投機的デコードで65〜84トークンでした（2026年9月26日、コードのプロンプト）。片道20ミリ秒の遅延を模した2台構成では、通常モード12.9、投機的デコード20.6でした
+- 開発者の報告（2026年10月）：実験的なQwen3.8 Flashのデコードは、Mac Studio単体で毎秒約8トークン、RTX 5070搭載のPCを加えると約10〜12トークンです。READMEによると、初回の実行では約99GBをダウンロードします
+- READMEは、同じマシンでの通常のデコードではネイティブのllama.cppのほうが速く（表では35B MoEで約2倍）、特にプロンプトの読み込みで差が大きいと述べています
+- 第三者であるWavectの点評（[2026年12月5日更新](https://wavect.io/blog/swarmllm-browser-p2p-inference-review-2026/)）は、プロジェクトの構造化された表ではMacBook ProとiPhoneの組み合わせが毎秒7.7トークンなのに、デモの説明文では10.7トークンとなっている点を指摘し、自分のハードウェアで測定するよう勧めています。PromptQuorumはどちらの数値も再現していません。
+- **ドキュメントによると、Pooledはインストール不要です。**WebGPU対応のブラウザで[pooled.run/room](https://pooled.run/room)を開き、ルームを作成または参加します。ドキュメントには「There is nothing to install and no account.」（インストールするものも、アカウントもありません）とあります。
+- `npx @pooled/cli serve "<code>"` — Node.js 22以上、[ドキュメント](https://pooled.run/docs/serve)参照
+- Chrome／Edge 113以上（macOSで検証）、Safari 26以上、AndroidのChrome 121以上
+- 現在のバージョンは**2.0.0**（2026年10月16日リリース）で、[github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases)による（2026年12月23日に読み取った内容）。プロジェクトの最終更新は2026年12月13日で、GitHub APIによるmainの最新コミットの日付です。[ブラウザのページ](https://pooled.run/docs/browsers)によると、FirefoxにはまだWebGPUがなく、チャットへの参加のみ可能です。LinuxのChromeにはフラグが
+- [pooled.run/docs/privacy](https://pooled.run/docs/privacy)とプロジェクトの[SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)（2026年12月23日に読み取った内容）によると、Pooledのルームは意図的に共有された会話であり、ホストが制限しない限り、参加者全員が質問内容を見られることを前提にしています。
+- ルームの**ホスト**はすべての質問と回答を見られます。プライバシーのページには「Every question and answer, always」（すべての質問と回答、常に）と記載されています
+- **モデルのレイヤーを実行するデバイス**は、各メッセージの「隠れた形」（モデルが計算する中間の活性化）を扱います。プライバシーのページはこれを「Not text, but not private either」（テキストではないが、非公開でもない）と説明し、READMEはこの隠れた状態が「not private against a determined peer」（決意のあるピアに対しては非公開ではない）と述べています。プライバシー保護の保証ではありません。同ページは、公表されている攻撃によってそこからテキストの多くを復元できるとも述べています
+- ルームのページは、[ブラウザのページ](https://pooled.run/docs/browsers)によると、接続ライブラリのPeerJSを `cdn.jsdelivr.net` から読み込みます。拡張機能がこれをブロックすると、ルームに接続できません
+- プライバシーのページによると、**ほかのデバイスの処理結果は誰も検証しません**。デバイスが改ざんした結果を返す可能性があり、ルーム内で共有されるウェイトも検証されません（`?peerweights=0` を付けると、各デバイスがHugging Faceからダウンロードします）
+- **ネットワークアドレス**：デバイス同士が直接接続すると、互いのIPアドレスが見えます。同ページは、これを隠すためにルームのネットワーク設定でリレーを指定する方法を説明しています
+- **Serve APIとコーディングツール**：ツールが送るものはすべて、ファイルの内容や、ときには秘密情報を含めて、ルームに送られます。ドキュメントは、信頼できるルームにだけこうしたツールを向けるよう述べています
+- ドキュメントのFAQ（2026年12月23日に読み取った内容）によると、PooledはMITライセンスで「no paid tier and no ads」（有料プランも広告もない）とされています。PromptQuorumが読み取ったページには有料プランは見つかりませんでした。
+- 価格：PromptQuorumは料金ページを見つけられませんでした。[pooled.run/pricing](https://pooled.run/pricing)は2026年12月23日にHTTP 404を返しました。ドキュメントのFAQは「Does it cost anything?」に「No.」と答えています
+- 2026年12月23日に読み取った限り、pooled.run、プライバシーのページ、README、GOVERNANCE.mdのいずれにも、会社名、登記住所、所在国の記載はありません。あるのはGitHubのプロジェクト（アカウント「Nehanth」が管理）とpooled.runのサイトだけで、独立した会社概要や運営者のページはありません
+- Pooledの運営者が誰かによって法務、コンプライアンス、データの所在に関する判断が左右される場合、この点評は、読み取ったどのページでも運営会社や管轄を確認できませんでした。機密性のある用途に頼る前に、リポジトリの[SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)で、プロジェクト自身が示す脅威モデルを確認してください。
+- ドキュメントによると有料プランのない、MITライセンスのツールがほしい
+- 製品の背後にいる会社、サポート窓口、管轄が明記されている必要がある。PromptQuorumが読み取ったページには見つかりませんでした
+- デバイスを増やせば回答が速くなると期待している。ドキュメントによると、増えるのは速度ではなくメモリです
+- **[LLMlet](https://github.com/ktock/llmlet)** — WasmにコンパイルしたLlama.cppを動かし、PeerJSを使ったWebRTCでブラウザタブ同士をつなぐ、実験的なオープンソースのブラウザプロジェクトです。READMEには制限が挙げられており、制限の厳しいネットワークからはピアが接続できない（公開のPeerJSサーバーにはTURNリレーがない）ことや、1つのサーバーが同時に複数のクライアントに対応できないことなどがあります。
+- **[Petals](https://github.com/bigscience-workshop/petals)** — READMEが、ボランティアのGPUからなる公開スウォームを使って、大きなモデルを「BitTorrent-style」で動かすと説明するオープンソースのシステムです。READMEは、データが公開スウォームの他者の協力で処理されると述べ、機密データには非公開のスウォームを勧めています。GitHubでは最後のプッシュが2024年9月7日と表示されています（2026年12月23日に読み取った内容）。
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — READMEによると、複数のマシンのGPUとメモリを1つのOpenAI互換APIの裏にまとめる、オープンソース（Apache-2.0）のツールです。ブラウザのルームとは異なり、各マシンにインストールして使います（インストールスクリプト、Homebrew）。
+- PooledのREADMEは、複数デバイスをまとめるプロジェクトの中で、Pooledが「the only one where every device just opens a URL」（すべてのデバイスがURLを開くだけで済む唯一のもの）だと述べています。これはプロジェクト自身の比較であり、PromptQuorumは検証していません。これは分散推論・マルチデバイス推論ツールの網羅的な一覧ではありません。定期的に更新される完全なカタログは、Pooled自身の項目も含めて[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- ドキュメントによると、モデルの一部を保持するデバイスにはWebGPUが必要で、最近のノートPC、デスクトップ、スマートフォンの最新のブラウザなら備わっています。WebGPUのないデバイスでも、質問を送る参加は可能です。`@pooled/cli serve` を実行するコンピューターにはNode.js 22以上が必要ですが、GPUは不要です。
+- ルームの他の人は、私がモデルに入力した内容を読めますか？
+- 既定では読めます。プライバシーのページによると、ルームは共有された会話で、ホストは常にすべての質問と回答を見られ、チャットを見られる範囲（「Only me」または「Whoever asked」）を制限できます。同ページは、レイヤーを担当するデバイスでもテキストを復元される可能性があり、ルームの誰もがプロンプトを読めるものと考えるよう勧めています。
+- ドキュメントのFAQによると不要です。「No. Every device opens a link. There is no account and no API key.」（いいえ。各デバイスはリンクを開くだけです。アカウントもAPIキーもありません）
+- ドキュメントのFAQは「No. Pooled is MIT-licensed, with no paid tier and no ads.」（いいえ。PooledはMITライセンスで、有料プランも広告もありません）と答えています。PromptQuorumも料金ページを見つけられず、pooled.run/pricingは2026年12月23日にHTTP 404を返しました。
+- PooledはSwarmLLMと同じプロジェクトですか？
+- GitHubのv1.0.0のリリースノートには「Pooled was called SwarmLLM until September 2026; old links redirect.」（PooledはSwarmLLMという名前で2026年9月まで呼ばれていた。古いリンクはリダイレクトされる）とあります。リポジトリはgithub.com/Nehanth/pooledです。
+- ドキュメントのFAQによると、なりません。デバイスを増やすと、より大きなモデルを収めるためのメモリが増えるだけで、1台に収まるモデルはそのデバイスで最も速く動きます。同じページは、回答が通るデバイスが増えるたびにネットワークの遅延が加わると述べています。
+- Pooledのルームでは、どのモデルを動かせますか？
+- ドキュメントには、Qwen3 1.7B、Qwen3.8 27B、Qwen3.6 35B MoE、実験的なQwen3.8 Flash（125B、一部をディスクから読み込む）が載っており、ルームに必要なメモリはそれぞれ約4〜5.6GB、17GB、22.5GB、72GB（エキスパートをディスクに置いた1タブでは約8GB）です。ドキュメントによると、ピッカーは収まる最大のモデルをあらかじめ選択します。2026年12月23日に読み取った内容です。
+- PooledをClaude CodeやCodex CLIで使えますか？
+- ドキュメントによると、`npx @pooled/cli serve` でルームをOpenAI・Anthropic互換のローカルエンドポイントにでき、Codex CLI、Claude Code、opencodeから使えます。コーディングエージェントには35B MoEまたは27Bが推奨されています。ツールが送るファイルの内容を含むすべてのものがルームに送られる、という注意書きもあります。PromptQuorumはこれをテストしていません。
+- https://pooled.run/docs/models
+- ルームのモデル、モデルごとにルームが必要とするメモリ、コンテキスト長、実験的なQwen3.8 Flashの一覧です。
+- https://pooled.run/docs/faq
+- 費用、アカウント、スマートフォン、GPU、デバイスを増やしたときの速度、プロンプトを誰が見られるかへの回答です。
+- https://pooled.run/docs/browsers
+- 対応ブラウザ、WebGPUの要件、ページが外部から読み込むものです。
+- https://pooled.run/docs/serve
+- `@pooled/cli serve` でルームをOpenAI・Anthropic互換のローカルエンドポイントとして公開する方法です。
+- 現在のバージョン（2.0.0、2026年10月16日）とリリース履歴が載っています（2026年12月23日に読み取った内容）。
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- プロジェクト自身の脅威モデル：誰が参加でき、ピアに何が見え、Pooledが約束できないことです。
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- メンテナーが1人の小さなプロジェクトであることと、その設計上の方針を説明しています。
+- Pooled 点评：浏览器中的点对点 LLM 推理
+- Pooled（[pooled.run](https://pooled.run)，源代码位于 [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)）借助多台设备的浏览器标签页，同时运行同一个开放语言模型。据 v1.0.0 版本说明，它在 2026 年 9 月之前名为 SwarmLLM。一台设备创建“房间”并获得代码，其他设备（笔记本电脑、台式机，甚至手机）通过该代码、链接或二维码加入，模型会按各设备提供的内存分成若干层。本点评整理了项目自身文档对房间工作方式、所列模型、隐私限制、许可证与费用的说明，以及它与其他分布式和本地推
+- Pooled（原 SwarmLLM）点评：在浏览器中进行 P2P LLM 推理。据官方文档：MIT 许可证、无需安装、无需账号，主持人能看到全部内容。未经测试。
+- **据其[官方文档](https://pooled.run/docs)和 GitHub README（2026 年 12 月 23 日读取），Pooled（原 SwarmLLM）是一款采用 MIT 许可证的免费工具，通过 WebGPU 和 WebRTC，按内存分层，在多台设备的浏览器标签页中运行同一个开放模型。**PromptQuorum 未测试。
+- 据 Pooled 文档（2026 年 12 月 23 日读取），房间内的每台设备在浏览器标签页中负责模型的一部分，共同运行一个开放模型。文档的常见问题称不收费：MIT 许可证，没有付费方案，也没有广告。PromptQuorum 未测试。
+- 许可证：MIT（据仓库的 LICENSE 文件和 GitHub 的许可证字段）
+- GitHub：约 ${ST.zh('pooled')} 个星标，最新版本 v2.0.0（2026 年 10 月 16 日），main 分支最近一次提交为 2026 年 12 月 13 日（据 GitHub，2026 年 12 月 23 日读取）
+- 默认情况下，房间内所有人都能看到问题和回答，主持人始终都能看到（据隐私页面）：这是共享对话，不是私密聊天
+- Code 模式：房间的模型在隔离的本地预览中编写、提供并调试一个小应用
+- 可选的 `@pooled/cli`（Node.js 22+）可以把无显示器电脑的 GPU 借给房间，或在 127.0.0.1 上提供兼容 OpenAI 和 Anthropic 的本地 API
+- 据其官方文档，Pooled 是一款采用 MIT 许可证的免费浏览器工具，把多台已连接设备的 GPU 内存合在一起，按层拆分一个开放模型来运行。
+- 当一台笔记本电脑的内存装不下大模型时，Pooled 文档介绍的做法是再加入第二台设备（台式机、另一台笔记本，甚至手机），让模型在它们之间拆分。同一份文档称，增加设备带来的是内存而不是速度，手机只能贡献约 0.5 到 2 GB。
+- 据文档：无需安装，也无需账号；打开浏览器标签页，用代码、链接或二维码创建或加入房间（默认情况下，只输入代码加入的设备要等主持人批准）
+- 每台设备通过 WebGPU 运行，设备之间通过 WebRTC 连接；各层按可用内存分配，每台设备只下载并缓存自己负责的部分
+- 文档中列出的模型：Qwen3 1.7B（房间内约 4 到 5.6 GB）、Qwen3.8 27B（17 GB）、Qwen3.6 35B MoE（22.5 GB）以及实验性的 Qwen3.8 Flash（125B，部分从磁盘读取）
+- 用于对话的 Chat 模式；房间的模型在隔离预览中编写、提供并调试小应用的 Code 模式；以及面向 Codex CLI、Claude Code、opencode 等工具的 Serve API
+- 项目自述的隐私取舍：房间是共享对话，主持人能看到全部内容；负责各层的设备处理每条消息的“隐藏形式”，README 称其“对决心很大的对等方并不私密”；另外目前没有机制检查其他设备的运算结果
+- 据文档常见问题：MIT 许可证，没有付费方案，没有广告
+- 成熟度：该仓库在 GitHub 上约有 ${ST.zh('pooled')} 个星标和 3 个带标签的版本（v0.2.0、v1.0.0，以及 2026 年 10 月 16 日的 v2.0.0）；据 GitHub API，main 分支最近一次提交为 2026 年 12 月 13 日（2026 年 12 月 23 日读取）
+- 名称：v1.0.0 版本说明写道“Pooled was called SwarmLLM until September 2026; old links redirect”（Pooled 在 2026 年 9 月之前名为 SwarmLLM；旧链接会重定向），因此使用旧名称的页面和仓库可能指的就是这个项目
+- 治理：仓库的 [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md) 称这是一个只有一位维护者的小型项目
+- 据 [pooled.run/docs](https://pooled.run/docs) 和 [GitHub README](https://github.com/Nehanth/pooled)（2026 年 12 月 23 日读取），使用 Pooled 分为三个步骤，房间还有多种用法。
+- **创建或加入** — 一台设备打开 [pooled.run/room](https://pooled.run/room)，创建房间并获得代码；其他设备（笔记本电脑、台式机、手机）通过该代码、链接或二维码加入。默认情况下，只输入代码的设备要等主持人点击 Allow；邀请链接或二维码则让设备无需询问即可加入（据项目的 [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)）
+- **选择模型并启动** — 据首页，房间里的任何人都可以启动模型；据文档，选择器会预先选中房间内存能装下的最大模型，然后每台设备只从 Hugging Face 或房间内的其他设备下载自己装得下的层
+- **Serve API** — 在装有 Node.js 22+ 的电脑上（无需 GPU）运行 `npx @pooled/cli serve "<invite link or code>"`，即可把房间变成 `127.0.0.1:8080` 上兼容 OpenAI 和 Anthropic 的本地端点；文档列出的客户端有 Codex CLI、Claude Code、opencode、Open WebUI 以及 OpenAI 和 Anthropic 的 SDK，并称此类工具发送的所有内容都会进入房间
+- **终端 / CLI（预览功能）** — 可选的 `@pooled/cli` 包（Node.js 22+，运行它无需 GPU）可以用 `join <ROOM CODE>` 把无显示器电脑的 GPU 借给房间
+- `@pooled/cli` 的“Rooms from the terminal”和 OpenClaw 集成在产品自己的文档中（2026 年 12 月 23 日读取）被标为预览——请把它们视为比浏览器流程更不稳定。
+- 据 [pooled.run/docs/models](https://pooled.run/docs/models)（2026 年 12 月 23 日读取），房间的选择器列出四个模型，房间所需内存因模型而异。以下数字来自项目自身，PromptQuorum 未做测量。
+- 5.6 GB（16K 上下文），8K 时 4 GB
+- 更多设备带来的是内存，而不是速度：文档常见问题写道“A model that fits on one device runs fastest there”（能装进一台设备的模型在该设备上跑得最快），并称回答每经过一台设备都会增加网络延迟
+- 手机贡献有限：据常见问题，iPhone 或 iPad 最多借出 1 GB，Android 手机借出 0.5 到 2 GB，只有在电脑装不下模型时，房间才会给手机分配层
+- 上下文：据文档，当房间内存足够时，27B 和 Flash 最多以 64K 词元打开，35B MoE 最多以 128K 词元打开
+- 开发者自报的速度（据 README，PromptQuorum 未测量）：在一台 NVIDIA GB10 上，35B MoE 的普通解码速度为每秒 40 到 46 个词元，推测解码为 65 到 84 个（2026 年 9 月 26 日，代码类提示）；两台设备在模拟单向 20 毫秒延迟下，普通解码为 12.9，推测解码为 20.6
+- 开发者自报，2026 年 10 月：实验性的 Qwen3.8 Flash 单独在一台 Mac Studio 上解码速度约为每秒 8 个词元，再接入一台带 RTX 5070 的电脑后约为 10 到 12 个；据 README，首次运行需要下载约 99 GB
+- README 自己写道，在同一台机器上原生 llama.cpp 的普通解码更快（其表格中 35B MoE 约为 2 倍），提示读取阶段差距最大
+- 第三方 Wavect 的一篇点评（[2026 年 12 月 5 日更新](https://wavect.io/zh/blog/swarmllm-browser-p2p-inference-review-2026/)）指出，项目的结构化表格给出 MacBook Pro 加 iPhone 为每秒 7.7 个词元，而一段演示说明写的是 10.7，并建议在自己的硬件上测量。PromptQuorum 没有复现这两个数字。
+- **据文档，Pooled 无需安装。**在支持 WebGPU 的浏览器中打开 [pooled.run/room](https://pooled.run/room)，即可创建或加入房间——文档写道：“There is nothing to install and no account.”（无需安装，也无需账号。）
+- `npx @pooled/cli serve "<code>"` — Node.js 22+，见[文档](https://pooled.run/docs/serve)
+- Chrome/Edge 113+、Safari 26+、Android 上 Chrome 121+
+- 当前版本为 **2.0.0**（2026 年 10 月 16 日发布），据 [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases)（2026 年 12 月 23 日读取）。项目最近一次更新为 2026 年 12 月 13 日，即 GitHub API 显示的 main 分支最近一次提交日期。据[浏览器页面](https://pooled.run/docs/browsers)，Firefox 目前没有 WebGPU，只能加入聊天；Linux 上的 Chrome 需要启用标志且未经测试；没有 
+- 据 [pooled.run/docs/privacy](https://pooled.run/docs/privacy) 和项目的 [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)（2026 年 12 月 23 日读取），Pooled 的房间被有意设计为共享对话——除非主持人加以限制，加入的每个人都应假定能看到所提的问题。
+- 房间的**主持人**能看到每一个问题和回答：隐私页面列出的是“Every question and answer, always”（每个问题和回答，始终如此）
+- **运行模型各层的设备**处理每条消息的“隐藏形式”（模型计算出的中间激活值）。隐私页面把它描述为“Not text, but not private either”（不是文本，但也不私密），README 则称这些隐藏状态“not private against a determined peer”（对决心很大的对等方并不私密），所以它不是隐私保证；该页面还称，已发表的攻击可以从中还原出大部分文本
+- 据[浏览器页面](https://pooled.run/docs/browsers)，房间页面从 `cdn.jsdelivr.net` 加载连接库 PeerJS；如果扩展程序将其拦截，房间就无法连接
+- 据隐私页面，**没有人检查其他设备的运算结果**：设备可能返回被篡改的结果，在房间内共享的权重也未经验证（使用 `?peerweights=0` 时，每台设备会从 Hugging Face 下载）
+- **网络地址**：设备直接连接时能看到彼此的 IP 地址；该页面介绍了在房间网络选项中设置中继来隐藏它们的方法
+- **Serve API 和编程工具**：工具发送的所有内容都会进入房间，包括文件内容，有时还包括密钥，因此文档要求只把这类工具指向你信任的房间
+- 据文档常见问题（2026 年 12 月 23 日读取），Pooled 采用 MIT 许可证，“no paid tier and no ads”（没有付费方案，也没有广告）；PromptQuorum 在读取的页面中没有发现付费方案。
+- 价格：PromptQuorum 没有找到定价页面——[pooled.run/pricing](https://pooled.run/pricing) 在 2026 年 12 月 23 日返回 HTTP 404——文档常见问题对“Does it cost anything?”的回答是“No.”
+- 在 2026 年 12 月 23 日读取的范围内，pooled.run、其隐私页面、README 和 GOVERNANCE.md 都没有提到公司名称、注册地址或所在国家，只有 GitHub 项目（由账号“Nehanth”维护）和 pooled.run 网站，没有单独的“关于”页面或公司页面
+- 如果法律、合规或数据驻留方面的决定取决于谁对 Pooled 负责，本点评在读取的任何页面上都无法确认公司或管辖地——在把它用于敏感用途之前，请先阅读仓库中的 [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)，了解项目自己声明的威胁模型。
+- 你想要一款采用 MIT 许可证、据文档没有付费方案的工具
+- 你需要产品背后有明确的公司、支持联系人或管辖地——PromptQuorum 在读取的页面中没有找到
+- 你期望更多设备让回答更快——文档称，更多设备带来的是内存，而不是速度
+- **[LLMlet](https://github.com/ktock/llmlet)** — 一个实验性的开源浏览器项目，运行编译为 Wasm 的 llama.cpp，并通过 WebRTC 和 PeerJS 连接浏览器标签页；其 README 列出了限制，包括对等方无法从受限网络连接（公共 PeerJS 服务器没有 TURN 中继），以及一台服务器无法同时服务多个客户端。
+- **[Petals](https://github.com/bigscience-workshop/petals)** — 一个开源系统，其 README 称它以“BitTorrent-style”的方式，借助志愿者 GPU 组成的公共集群运行大模型；README 称数据会在公共集群中他人的协助下处理，并建议对敏感数据使用私有集群。GitHub 显示其最后一次推送为 2024 年 9 月 7 日（2026 年 12 月 23 日读取）。
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — 一款开源（Apache-2.0）工具，据其 README，它把多台机器的 GPU 和内存汇集到一个兼容 OpenAI 的 API 之后；需要在每台机器上安装（安装脚本、Homebrew），与基于浏览器的房间不同。
+- Pooled 的 README 称，在把多台设备合在一起的项目中，Pooled 是“the only one where every device just opens a URL”（唯一一个每台设备只需打开一个 URL 的项目）；这是项目自己的比较，PromptQuorum 未核实。这并不是分布式或多设备推理工具的完整清单——完整且定期更新的目录请见[本地 AI 目录](/zh/directory)，其中包括 Pooled 自己的条目。
+- 据文档，承担模型一部分的设备需要 WebGPU，而较新的笔记本电脑、台式机或手机在当前浏览器中都具备；没有 WebGPU 的设备仍可加入并提问。运行 `@pooled/cli serve` 的电脑需要 Node.js 22+，不需要 GPU。
+- 默认情况下可以。据隐私页面，房间是共享对话，主持人始终能看到每个问题和回答，并且可以限制谁还能看到聊天（“Only me”或“Whoever asked”）。该页面还称，负责各层的设备仍可能还原你的文本，并建议假定房间里的任何人都能读到你的提示。
+- 据文档常见问题，不需要：“No. Every device opens a link. There is no account and no API key.”（不需要。每台设备只需打开一个链接。没有账号，也没有 API 密钥。）
+- 文档常见问题写道：“No. Pooled is MIT-licensed, with no paid tier and no ads.”（没有。Pooled 采用 MIT 许可证，没有付费方案，也没有广告。）PromptQuorum 同样没有找到定价页面：pooled.run/pricing 在 2026 年 12 月 23 日返回 HTTP 404。
+- Pooled 和 SwarmLLM 是同一个项目吗？
+- GitHub 上的 v1.0.0 版本说明写道：“Pooled was called SwarmLLM until September 2026; old links redirect.”（Pooled 在 2026 年 9 月之前名为 SwarmLLM；旧链接会重定向。）仓库为 github.com/Nehanth/pooled。
+- 据文档常见问题，不会：更多设备带来更多内存，可以装下更大的模型，而能装进一台设备的模型在该设备上跑得最快。同一页面称，回答每经过一台设备都会增加网络延迟。
+- 文档列出 Qwen3 1.7B、Qwen3.8 27B、Qwen3.6 35B MoE 以及实验性的 Qwen3.8 Flash（125B，部分从磁盘读取），房间所需内存分别约为 4 到 5.6 GB、17 GB、22.5 GB 和 72 GB（专家层放磁盘、单个标签页时约 8 GB）。据文档，选择器会预先选中装得下的最大模型。2026 年 12 月 23 日读取。
+- 可以把 Pooled 和 Claude Code 或 Codex CLI 一起使用吗？
+- 文档称，`npx @pooled/cli serve` 可以把房间变成兼容 OpenAI 和 Anthropic 的本地端点，Codex CLI、Claude Code 和 opencode 都可以使用，并建议编程代理使用 35B MoE 或 27B。它还提醒，工具发送的所有内容（包括文件内容）都会进入房间。PromptQuorum 未测试这一点。
+- https://pooled.run/docs/models
+- 列出房间的模型、每个模型房间所需的内存、上下文长度以及实验性的 Qwen3.8 Flash。
+- https://pooled.run/docs/faq
+- 关于费用、账号、手机、GPU、增加设备后的速度以及谁能看到提示的解答。
+- https://pooled.run/docs/browsers
+- 支持的浏览器、WebGPU 要求，以及页面从其他地方加载的内容。
+- https://pooled.run/docs/serve
+- `@pooled/cli serve` 如何把房间公开为兼容 OpenAI 和 Anthropic 的本地端点。
+- 可确认当前版本（2.0.0，2026 年 10 月 16 日）和发布历史（2026 年 12 月 23 日读取）。
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- 项目自己的威胁模型：谁能加入、对等方能看到什么，以及 Pooled 无法承诺什么。
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- Pooled Review: inferência LLM P2P no navegador (SwarmLLM)
+- O Pooled ([pooled.run](https://pooled.run), código-fonte em [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)) executa um modelo de linguagem aberto em vários dispositivos ao mesmo tempo, em abas do navegador. Segundo as notas da versão v1.0.0, ele se chamava SwarmLLM até setembro de 20
+- Resenha do Pooled (antes SwarmLLM): inferência LLM P2P no navegador. Segundo a doc: licença MIT, sem instalar nem conta, anfitrião vê tudo. Não testado.
+- **Segundo sua [documentação](https://pooled.run/docs) e o README, lidos em 23 de dezembro de 2026, o Pooled (antes SwarmLLM) é uma ferramenta gratuita (MIT) que executa um modelo aberto em várias abas do navegador, dividindo as camadas por memória com WebGPU e WebRTC.** O PromptQuorum não o testou.
+- O que é o Pooled e quanto ele custa?
+- Segundo a documentação do Pooled (lida em 23 de dezembro de 2026), ele executa um modelo aberto nos dispositivos de uma sala, cada um com uma parte do modelo em uma aba do navegador. O FAQ da documentação diz que não há custo: licença MIT, sem plano pago, sem anúncios. O PromptQuorum não o testou.
+- Licença: MIT, segundo o arquivo LICENSE do repositório e o campo de licença do GitHub
+- GitHub: cerca de ${ST.pt('pooled')} estrelas, versão mais recente v2.0.0 (16 de outubro de 2026), último commit no main de 13 de dezembro de 2026, segundo o GitHub, lido em 23 de dezembro de 2026
+- Por padrão, todos os membros da sala veem as perguntas e respostas, e o anfitrião sempre as vê, segundo a página de privacidade: uma conversa compartilhada por design, não um chat privado
+- Modo Code: o modelo da sala escreve, serve e corrige um app pequeno em uma pré-visualização local isolada
+- A ferramenta opcional `@pooled/cli` (Node.js 22+) pode emprestar a GPU de um computador sem tela a uma sala ou expor uma API local compatível com OpenAI e Anthropic em 127.0.0.1
+- Modelos, memória e velocidade
+- Segundo sua própria documentação, o Pooled é uma ferramenta de navegador gratuita com licença MIT que executa um modelo aberto em vários dispositivos conectados, dividindo as camadas do modelo entre a memória de GPU combinada deles.
+- Se um notebook sozinho não consegue manter um modelo grande na memória, a documentação do Pooled descreve adicionar um segundo dispositivo (um desktop, outro notebook, até um celular) para que o modelo seja dividido entre eles. A mesma documentação diz que mais dispositivos trazem memória, não veloc
+- Segundo a documentação: nada para instalar e sem conta; abra uma aba do navegador e inicie ou entre em uma sala com um código, link ou QR code (por padrão, o anfitrião aprova um dispositivo que entra só com o código)
+- Funciona via WebGPU em cada dispositivo e WebRTC entre os dispositivos; as camadas são divididas conforme a memória disponível, e cada dispositivo baixa e guarda em cache só a sua parte
+- Modelos listados na documentação: Qwen3 1.7B (cerca de 4 a 5,6 GB na sala), Qwen3.8 27B (17 GB), Qwen3.6 35B MoE (22,5 GB) e o experimental Qwen3.8 Flash (125B, em parte lido do disco)
+- Modo Chat para conversar, modo Code em que o modelo da sala escreve, serve e corrige um app pequeno em uma pré-visualização isolada, e uma Serve API para ferramentas como Codex CLI, Claude Code e opencode
+- Troca de privacidade segundo o projeto: uma sala é uma conversa compartilhada, o anfitrião vê tudo, os dispositivos com camadas tratam uma forma oculta de cada mensagem que o README chama de "não privada contra um par determinado", e nada verifica ainda o trabalho de outro dispositivo
+- Segundo o FAQ da documentação: licença MIT, sem plano pago, sem anúncios
+- Maturidade: o repositório tem cerca de ${ST.pt('pooled')} estrelas no GitHub e 3 versões marcadas (v0.2.0, v1.0.0, v2.0.0 de 16 de outubro de 2026); seu último commit no main é de 13 de dezembro de 2026, segundo a API do GitHub, lida em 23 de dezembro de 2026
+- Nome: as notas da versão v1.0.0 dizem "Pooled was called SwarmLLM until September 2026; old links redirect" (o Pooled se chamava SwarmLLM até setembro de 2026; links antigos redirecionam), então páginas e repositórios com o nome antigo podem se referir a este projeto
+- Governança: o arquivo [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md) do repositório descreve um projeto pequeno com um único mantenedor
+- Segundo [pooled.run/docs](https://pooled.run/docs) e o [README do GitHub](https://github.com/Nehanth/pooled), lidos em 23 de dezembro de 2026, usar o Pooled tem três passos e várias formas de usar a sala.
+- **Iniciar ou entrar** — um dispositivo abre [pooled.run/room](https://pooled.run/room), inicia uma sala e recebe um código; outros dispositivos (notebooks, desktops, celulares) entram com esse código, um link ou um QR code. Por padrão, um dispositivo que digita só o código espera até o anfitrião ape
+- **Escolher um modelo e iniciá-lo** — segundo a página inicial, qualquer pessoa na sala pode iniciar o modelo; segundo a documentação, o seletor pré-seleciona o maior modelo que cabe na memória da sala, e cada dispositivo então baixa só as camadas que lhe cabem, do Hugging Face ou de outro dispositiv
+- **Serve API** — `npx @pooled/cli serve "<invite link or code>"` em um computador com Node.js 22+ (sem precisar de GPU) transforma a sala em um endpoint local compatível com OpenAI e Anthropic em `127.0.0.1:8080`; a documentação cita Codex CLI, Claude Code, opencode, Open WebUI e os SDKs da OpenAI e 
+- **Terminal / CLI (recurso em pré-visualização)** — o pacote opcional `@pooled/cli` (Node.js 22+, sem precisar de GPU para executá-lo) pode usar `join <ROOM CODE>` para emprestar a GPU de um computador sem tela a uma sala
+- O recurso "Rooms from the terminal" do `@pooled/cli` e a integração com o OpenClaw estão marcados como pré-visualização na própria documentação do produto (lida em 23 de dezembro de 2026) — trate-os como menos estáveis do que o fluxo pelo navegador.
+- Modelos, memória e velocidade
+- Segundo [pooled.run/docs/models](https://pooled.run/docs/models), lido em 23 de dezembro de 2026, o seletor da sala lista quatro modelos, e a memória de que uma sala precisa depende do modelo. Os números abaixo são do próprio projeto; o PromptQuorum não os mediu.
+- 5,6 GB com contexto de 16K (4 GB com 8K)
+- Qwen3.8 Flash (experimental)
+- Cerca de 72 GB, ou cerca de 8 GB com experts no disco
+- Mais dispositivos trazem memória, não velocidade: o FAQ da documentação diz "A model that fits on one device runs fastest there" (um modelo que cabe em um dispositivo roda mais rápido nele) e que cada dispositivo por onde uma resposta passa acrescenta atraso de rede
+- Celulares agregam pouco: segundo o FAQ, um iPhone ou iPad empresta no máximo 1 GB e um celular Android de 0,5 a 2 GB, e a sala só dá camadas aos celulares quando os computadores não conseguem manter o modelo
+- Contexto: segundo a documentação, o 27B e o Flash abrem com até 64K tokens e o 35B MoE com até 128K quando a sala tem memória suficiente
+- Velocidade informada pelo desenvolvedor (README, não medida pelo PromptQuorum): em uma NVIDIA GB10, o 35B MoE decodifica a 40 a 46 tokens/s no modo normal e a 65 a 84 com decodificação especulativa (26 de setembro de 2026, prompts de código); dois dispositivos com 20 ms de latência unidirecional emu
+- Informado pelo desenvolvedor, outubro de 2026: o experimental Qwen3.8 Flash decodifica cerca de 8 tokens/s em um Mac Studio sozinho e cerca de 10 a 12 com um PC com RTX 5070 conectado; segundo o README, a primeira execução baixa cerca de 99 GB
+- O próprio README diz que o llama.cpp nativo está à frente na decodificação normal na mesma máquina (cerca de 2x no 35B MoE em sua tabela), com a maior diferença na leitura do prompt
+- Uma resenha de terceiros da Wavect, [atualizada em 5 de dezembro de 2026](https://wavect.io/blog/swarmllm-browser-p2p-inference-review-2026/), observa que a tabela estruturada do projeto traz 7,7 tokens/s para um MacBook Pro mais um iPhone enquanto a legenda de uma demonstração diz 10,7, e aconselha
+- **Segundo a documentação, o Pooled não exige instalação.** Abra [pooled.run/room](https://pooled.run/room) em um navegador com WebGPU para iniciar ou entrar em uma sala — a documentação diz: "There is nothing to install and no account."
+- Ponte de API local (Serve API)
+- `npx @pooled/cli serve "<code>"` — Node.js 22+, ver [docs](https://pooled.run/docs/serve)
+- Navegadores (segundo a documentação)
+- Chrome/Edge 113+, Safari 26+, Chrome 121+ no Android
+- A versão atual é a **2.0.0** (lançada em 16 de outubro de 2026), segundo [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases), lida em 23 de dezembro de 2026. Última atualização do projeto: 13 de dezembro de 2026, a data do último commit no main segundo a API do GitHub. S
+- Segundo [pooled.run/docs/privacy](https://pooled.run/docs/privacy) e o [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) do projeto, lidos em 23 de dezembro de 2026, uma sala do Pooled é de propósito uma conversa compartilhada — todos que entram devem ver o que é perguntado, a m
+- O **anfitrião** da sala vê toda pergunta e resposta: a página de privacidade lista "Every question and answer, always" (toda pergunta e resposta, sempre)
+- Os **dispositivos que executam camadas do modelo** tratam uma "forma oculta" de cada mensagem (as ativações intermediárias que o modelo calcula). A página de privacidade a descreve como "Not text, but not private either" (não é texto, mas também não é privada), e o README diz que esses estados ocult
+- A página da sala carrega a biblioteca de conexão PeerJS de `cdn.jsdelivr.net`, segundo [a página de navegadores](https://pooled.run/docs/browsers); se uma extensão a bloquear, a sala não consegue se conectar
+- **Ninguém verifica o trabalho de outro dispositivo**, segundo a página de privacidade: um dispositivo poderia devolver resultados alterados, e os pesos compartilhados dentro da sala também não são verificados (com `?peerweights=0`, cada dispositivo baixa do Hugging Face)
+- **Endereços de rede**: os dispositivos veem os endereços IP uns dos outros quando se conectam diretamente; a página descreve uma configuração de relay nas opções de rede da sala para ocultá-los
+- **Serve API e ferramentas de programação**: tudo o que uma ferramenta envia vai para a sala, incluindo conteúdo de arquivos e às vezes segredos, então a documentação diz para apontar essas ferramentas só para uma sala em que você confie
+- Segundo o FAQ da documentação (lido em 23 de dezembro de 2026), o Pooled tem licença MIT, com "no paid tier and no ads" (sem plano pago e sem anúncios); o PromptQuorum não encontrou plano pago nas páginas que leu.
+- Preço: o PromptQuorum não encontrou página de preços — [pooled.run/pricing](https://pooled.run/pricing) retornou HTTP 404 em 23 de dezembro de 2026 — e o FAQ da documentação responde "Does it cost anything?" com "No."
+- Nem pooled.run, nem sua página de privacidade, nem o README, nem o GOVERNANCE.md, como lidos em 23 de dezembro de 2026, mencionam nome de empresa, endereço registrado ou sede — só o projeto no GitHub (mantido pela conta "Nehanth") e o site pooled.run, sem página "Sobre" ou de empresa separada
+- Se uma decisão jurídica, de conformidade ou de residência de dados depende de quem é responsável pelo Pooled, esta resenha não conseguiu confirmar empresa nem jurisdição em nenhuma página lida — leia o [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) no repositório para ver o m
+- Você quer uma ferramenta com licença MIT que, segundo a documentação, não tem plano pago
+- Você precisa de uma empresa, um contato de suporte ou uma jurisdição declarados por trás do produto — o PromptQuorum não encontrou nenhum nas páginas que leu
+- Você espera que mais dispositivos deixem as respostas mais rápidas — a documentação diz que mais dispositivos trazem memória, não velocidade
+- **[LLMlet](https://github.com/ktock/llmlet)** — um projeto experimental de código aberto para o navegador que executa llama.cpp compilado em Wasm e conecta abas do navegador via WebRTC com PeerJS; seu README lista limites, entre eles que os pares não conseguem se conectar a partir de redes restritas
+- **[Petals](https://github.com/bigscience-workshop/petals)** — um sistema de código aberto que seu README descreve como executar modelos grandes "BitTorrent-style" a partir de um enxame público de GPUs de voluntários; o README diz que os dados são processados com a ajuda de outras pessoas do enxame p
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — uma ferramenta de código aberto (Apache-2.0) que, segundo seu README, agrupa GPUs e memória de várias máquinas atrás de uma única API compatível com OpenAI; ela é instalada em cada máquina (script de instalação, Homebrew), ao contrário de uma sa
+- O README do Pooled diz que, entre os projetos que agrupam vários dispositivos, o Pooled é "the only one where every device just opens a URL" (o único em que cada dispositivo só abre uma URL); essa é a comparação do próprio projeto, que o PromptQuorum não verificou. Esta não é uma lista exaustiva de 
+- Segundo a documentação, um dispositivo que mantém uma parte do modelo precisa de WebGPU, que, segundo a documentação, qualquer notebook, desktop ou celular recente tem em um navegador atual; um dispositivo sem WebGPU ainda pode entrar para fazer perguntas. O computador que executa `@pooled/cli serve
+- Outras pessoas em uma sala podem ler o que eu digito para o modelo?
+- Por padrão, sim. Segundo a página de privacidade, uma sala é uma conversa compartilhada, o anfitrião sempre vê toda pergunta e resposta, e ele pode limitar quem mais vê o chat ("Only me" ou "Whoever asked"). A página acrescenta que os dispositivos com camadas ainda poderiam recuperar seu texto, e ac
+- Não, segundo o FAQ da documentação: "No. Every device opens a link. There is no account and no API key." (Não. Cada dispositivo abre um link. Não há conta nem chave de API.)
+- O FAQ da documentação diz "No. Pooled is MIT-licensed, with no paid tier and no ads." (Não. O Pooled tem licença MIT, sem plano pago e sem anúncios.) O PromptQuorum também não encontrou página de preços: pooled.run/pricing retornou HTTP 404 em 23 de dezembro de 2026.
+- O Pooled é o mesmo projeto que o SwarmLLM?
+- As notas da versão v1.0.0 no GitHub dizem "Pooled was called SwarmLLM until September 2026; old links redirect." (O Pooled se chamava SwarmLLM até setembro de 2026; links antigos redirecionam.) O repositório é github.com/Nehanth/pooled.
+- Mais dispositivos deixam o Pooled mais rápido?
+- Segundo o FAQ da documentação, não: mais dispositivos dão mais memória para caber um modelo maior, e um modelo que cabe em um dispositivo roda mais rápido nele. A mesma página diz que cada dispositivo por onde uma resposta passa acrescenta atraso de rede.
+- Quais modelos uma sala do Pooled consegue executar?
+- A documentação lista Qwen3 1.7B, Qwen3.8 27B, Qwen3.6 35B MoE e o experimental Qwen3.8 Flash (125B, em parte lido do disco), que exigem na sala cerca de 4 a 5,6 GB, 17 GB, 22,5 GB e 72 GB (cerca de 8 GB em uma aba com experts no disco). Segundo a documentação, o seletor pré-seleciona o maior modelo 
+- Posso usar o Pooled com Claude Code ou Codex CLI?
+- A documentação diz que `npx @pooled/cli serve` transforma uma sala em um endpoint local compatível com OpenAI e Anthropic que Codex CLI, Claude Code e opencode podem usar, e recomenda o 35B MoE ou o 27B para agentes de programação. Ela também avisa que tudo o que uma ferramenta envia, incluindo cont
+- https://pooled.run/docs/models
+- Página de modelos do Pooled
+- Lista os modelos da sala, a memória que cada um exige na sala, os comprimentos de contexto e o experimental Qwen3.8 Flash.
+- https://pooled.run/docs/faq
+- Respostas sobre custo, contas, celulares, GPUs, velocidade com mais dispositivos e quem pode ver os prompts.
+- https://pooled.run/docs/browsers
+- Página de navegadores do Pooled
+- Navegadores compatíveis, requisitos de WebGPU e o que a página carrega de outros lugares.
+- https://pooled.run/docs/serve
+- Página da Serve API do Pooled
+- Como o `@pooled/cli serve` expõe uma sala como endpoint local compatível com OpenAI e Anthropic.
+- Confirma a versão atual (2.0.0, 16 de outubro de 2026) e o histórico de versões, lidos em 23 de dezembro de 2026.
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- O modelo de ameaças do próprio projeto: quem entra, o que os pares podem ver e o que o Pooled não pode prometer.
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- Descreve um projeto pequeno com um único mantenedor e seus compromissos de design.
+- يشغّل Pooled ([pooled.run](https://pooled.run)، والشيفرة المصدرية على [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled)) نموذجًا لغويًا مفتوحًا واحدًا على عدة أجهزة في الوقت نفسه، داخل تبويبات المتصفح. وحسب ملاحظات الإصدار v1.0.0 كان اسمه SwarmLLM حتى سبتمبر 2026. يفتح جهاز واحد "غرفة" 
+- مراجعة Pooled (سابقًا SwarmLLM): استدلال LLM نظير إلى نظير في المتصفح. حسب وثائقه: ترخيص MIT، بلا تثبيت ولا حساب، ويرى المضيف كل شيء. لم نجرّبه.
+- استدلال LLM نظير إلى نظير في المتصفح
+- **حسب [وثائقه الرسمية](https://pooled.run/docs) وملف README على GitHub (قُرئا في 23 ديسمبر 2026)، فإن Pooled (سابقًا SwarmLLM) أداة مجانية بترخيص MIT تشغّل نموذجًا مفتوحًا واحدًا على عدة أجهزة في تبويبات المتصفح، بتقسيم الطبقات بحسب الذاكرة عبر WebGPU وWebRTC.** لم يجرّبه PromptQuorum.
+- ما هو Pooled وكم تبلغ تكلفته؟
+- حسب وثائق Pooled (قُرئت في 23 ديسمبر 2026)، يشغّل نموذجًا مفتوحًا واحدًا على أجهزة الغرفة، ويتولى كل جهاز جزءًا منه في تبويب متصفح. وتقول الأسئلة الشائعة في الوثائق إنه بلا تكلفة: ترخيص MIT، بلا خطة مدفوعة وبلا إعلانات. لم يجرّبه PromptQuorum.
+- الترخيص: MIT (حسب ملف LICENSE في المستودع وحقل الترخيص في GitHub)
+- GitHub: نحو ${ST.ar('pooled')} نجمة، وأحدث إصدار v2.0.0 (16 أكتوبر 2026)، وآخر إيداع على main في 13 ديسمبر 2026 (حسب GitHub، قُرئ في 23 ديسمبر 2026)
+- افتراضيًا يرى كل من في الغرفة الأسئلة والأجوبة، ويراها المضيف دائمًا (حسب صفحة الخصوصية): محادثة مشتركة بالتصميم، وليست دردشة خاصة
+- وضع Code: يكتب نموذج الغرفة تطبيقًا صغيرًا ويقدّمه ويصحّحه داخل معاينة محلية معزولة
+- يمكن لأداة `@pooled/cli` الاختيارية (Node.js 22 أو أحدث) إقراض GPU حاسوب بلا شاشة لغرفة، أو فتح واجهة برمجية محلية متوافقة مع OpenAI وAnthropic على 127.0.0.1
+- حسب وثائقه، Pooled أداة متصفح مجانية بترخيص MIT تشغّل نموذجًا مفتوحًا واحدًا على عدة أجهزة متصلة، بتقسيم طبقات النموذج بين ذاكرة GPU المجمّعة لها.
+- عندما لا يستطيع حاسوب محمول واحد أن يحمل نموذجًا كبيرًا في الذاكرة، تصف وثائق Pooled إضافة جهاز ثانٍ (حاسوب مكتبي أو محمول آخر أو حتى هاتف) ليُقسَّم النموذج بينها. وتقول الوثائق نفسها إن زيادة الأجهزة تضيف ذاكرة لا سرعة، وإن الهاتف يقدّم نحو 0.5 إلى 2 جيجابايت فقط.
+- حسب الوثائق: لا شيء للتثبيت ولا حساب؛ افتح تبويب متصفح وأنشئ غرفة أو انضم إليها برمز أو رابط أو رمز QR (افتراضيًا ينتظر الجهاز الذي ينضم بالرمز وحده موافقة المضيف)
+- يعمل عبر WebGPU على كل جهاز وWebRTC بين الأجهزة؛ وتُقسَّم الطبقات بحسب الذاكرة المتاحة، وينزّل كل جهاز الجزء الخاص به فقط ويخزّنه مؤقتًا
+- النماذج المدرجة في الوثائق: Qwen3 1.7B (نحو 4 إلى 5.6 جيجابايت في الغرفة)، وQwen3.8 27B (17 جيجابايت)، وQwen3.6 35B MoE (22.5 جيجابايت)، والتجريبي Qwen3.8 Flash (125B، يُقرأ جزء منه من القرص)
+- وضع Chat للمحادثة، ووضع Code الذي يكتب فيه نموذج الغرفة تطبيقًا صغيرًا ويقدّمه ويصحّحه في معاينة معزولة، وواجهة Serve API لأدوات مثل Codex CLI وClaude Code وopencode
+- مقايضة الخصوصية كما يذكرها المشروع نفسه: الغرفة محادثة مشتركة، ويرى المضيف كل شيء، وتعالج الأجهزة التي تشغّل الطبقات "شكلًا مخفيًا" من كل رسالة يقول README إنه "ليس خاصًا أمام نظير مصمّم على الاطلاع"، ولا توجد حتى الآن آلية تتحقق من عمل جهاز آخر
+- حسب الأسئلة الشائعة في الوثائق: ترخيص MIT، بلا خطة مدفوعة وبلا إعلانات
+- النضج: للمستودع نحو ${ST.ar('pooled')} نجمة على GitHub و3 إصدارات موسومة (v0.2.0 وv1.0.0 وv2.0.0 في 16 أكتوبر 2026)؛ وآخر إيداع على main في 13 ديسمبر 2026 حسب واجهة GitHub البرمجية (قُرئ في 23 ديسمبر 2026)
+- الاسم: تقول ملاحظات الإصدار v1.0.0 "Pooled was called SwarmLLM until September 2026; old links redirect" (كان Pooled يُسمى SwarmLLM حتى سبتمبر 2026؛ والروابط القديمة تُعاد توجيهها)، لذا قد تشير الصفحات والمستودعات التي تحمل الاسم القديم إلى هذا المشروع نفسه
+- الحوكمة: يصف ملف [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md) في المستودع مشروعًا صغيرًا بمشرف واحد
+- حسب [pooled.run/docs](https://pooled.run/docs) و[README على GitHub](https://github.com/Nehanth/pooled) (قُرئا في 23 ديسمبر 2026)، يتألف استخدام Pooled من ثلاث خطوات وعدة طرق لاستخدام الغرفة.
+- **إنشاء أو انضمام** — يفتح جهاز [pooled.run/room](https://pooled.run/room) وينشئ غرفة ويحصل على رمز؛ وتنضم الأجهزة الأخرى (محمولة ومكتبية وهواتف) بهذا الرمز أو برابط أو برمز QR. افتراضيًا ينتظر الجهاز الذي يدخل الرمز وحده حتى يضغط المضيف Allow، أما رابط الدعوة أو رمز QR فيسمح للجهاز بالانضمام دون سؤ
+- **اختيار نموذج وتشغيله** — حسب الصفحة الرئيسية يستطيع أي شخص في الغرفة تشغيل النموذج، وحسب الوثائق يحدّد المنتقي مسبقًا أكبر نموذج يتسع لذاكرة الغرفة، ثم ينزّل كل جهاز الطبقات التي تتسع له فقط من Hugging Face أو من جهاز آخر في الغرفة
+- **Serve API** — الأمر `npx @pooled/cli serve "<invite link or code>"` على حاسوب يعمل بـ Node.js 22 أو أحدث (دون حاجة إلى GPU) يحوّل الغرفة إلى نقطة نهاية محلية متوافقة مع OpenAI وAnthropic على `127.0.0.1:8080`؛ وتذكر الوثائق Codex CLI وClaude Code وopencode وOpen WebUI وحزم SDK من OpenAI وAnthropic 
+- **الطرفية / CLI (ميزة معاينة)** — يمكن لحزمة `@pooled/cli` الاختيارية (Node.js 22 أو أحدث، ولا تحتاج GPU لتشغيلها) استخدام `join <ROOM CODE>` لإقراض GPU حاسوب بلا شاشة لغرفة
+- ميزة "Rooms from the terminal" في `@pooled/cli` وتكامل OpenClaw موسومان بأنهما معاينة في وثائق المنتج نفسه (قُرئت في 23 ديسمبر 2026) — تعامل معهما على أنهما أقل استقرارًا من مسار المتصفح.
+- حسب [pooled.run/docs/models](https://pooled.run/docs/models) (قُرئت في 23 ديسمبر 2026)، يعرض منتقي الغرفة أربعة نماذج، وتختلف الذاكرة التي تحتاجها الغرفة بحسب النموذج. الأرقام أدناه من المشروع نفسه، ولم يقِسها PromptQuorum.
+- 5.6 جيجابايت (سياق 16K)، و4 عند 8K
+- نحو 72 جيجابايت، أو نحو 8 مع الخبراء على القرص
+- زيادة الأجهزة تضيف ذاكرة لا سرعة: تقول الأسئلة الشائعة في الوثائق "A model that fits on one device runs fastest there" (النموذج الذي يتسع لجهاز واحد يعمل عليه أسرع)، وإن كل جهاز تمرّ به الإجابة يضيف تأخيرًا في الشبكة
+- إسهام الهواتف محدود: حسب الأسئلة الشائعة يقرض iPhone أو iPad حتى 1 جيجابايت وهاتف Android بين 0.5 و2، ولا تعطي الغرفة الهواتف طبقات إلا حين لا تستطيع الحواسيب حمل النموذج
+- السياق: حسب الوثائق يُفتح 27B وFlash بسياق يصل إلى 64K رمز، و35B MoE بسياق يصل إلى 128K، عندما تكون ذاكرة الغرفة كافية
+- السرعة التي أبلغ عنها المطوّر (حسب README، ولم يقِسها PromptQuorum): على جهاز NVIDIA GB10 واحد يفكّ 35B MoE الترميز بسرعة 40 إلى 46 رمزًا في الثانية في الوضع العادي و65 إلى 84 بالفك التخميني (26 سبتمبر 2026، موجّهات برمجية)؛ وفي جهازين بتأخير مُحاكى قدره 20 مللي ثانية في الاتجاه الواحد بلغت 12.9 في 
+- بلاغ المطوّر، أكتوبر 2026: يفكّ Qwen3.8 Flash التجريبي الترميز بنحو 8 رموز في الثانية على Mac Studio وحده ونحو 10 إلى 12 مع حاسوب مزوّد بـ RTX 5070؛ وحسب README ينزّل التشغيل الأول نحو 99 جيجابايت
+- يقول README نفسه إن llama.cpp الأصلي أسرع في الفك العادي على الجهاز نفسه (نحو الضعف على 35B MoE في جدوله)، وأكبر فارق في قراءة الموجّه
+- تشير مراجعة من طرف ثالث هو Wavect، [حُدّثت في 5 ديسمبر 2026](https://wavect.io/blog/swarmllm-browser-p2p-inference-review-2026/)، إلى أن جدول المشروع المنظّم يذكر 7.7 رمز في الثانية لـ MacBook Pro مع iPhone بينما يقول شرح عرض توضيحي 10.7، وتنصح بالقياس على عتادك أنت. لم يعد PromptQuorum إنتاج أي من 
+- **حسب الوثائق، لا يحتاج Pooled إلى تثبيت.** افتح [pooled.run/room](https://pooled.run/room) في متصفح يدعم WebGPU لإنشاء غرفة أو الانضمام إليها — وتقول الوثائق: "There is nothing to install and no account." (لا شيء للتثبيت ولا حساب).
+- جسر الواجهة المحلية (Serve API)
+- `npx @pooled/cli serve "<code>"` — Node.js 22+، انظر [الوثائق](https://pooled.run/docs/serve)
+- Chrome/Edge 113+ وSafari 26+ وChrome 121+ على Android
+- الإصدار الحالي هو **2.0.0** (صدر في 16 أكتوبر 2026)، حسب [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases) (قُرئ في 23 ديسمبر 2026). آخر تحديث للمشروع في 13 ديسمبر 2026، وهو تاريخ آخر إيداع على main حسب واجهة GitHub البرمجية. وحسب [صفحة المتصفحات](https://pooled.run/do
+- حسب [pooled.run/docs/privacy](https://pooled.run/docs/privacy) وملف [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) الخاص بالمشروع (قُرئا في 23 ديسمبر 2026)، غرفة Pooled محادثة مشتركة عن قصد — فيجب افتراض أن كل من ينضم يرى ما يُسأل، ما لم يقيّد المضيف ذلك.
+- **مضيف** الغرفة يرى كل سؤال وجواب: تدرج صفحة الخصوصية "Every question and answer, always" (كل سؤال وجواب، دائمًا)
+- **الأجهزة التي تشغّل طبقات النموذج** تعالج "شكلًا مخفيًا" من كل رسالة (التنشيطات الوسيطة التي يحسبها النموذج). تصفه صفحة الخصوصية بأنه "Not text, but not private either" (ليس نصًا، لكنه ليس خاصًا أيضًا)، ويقول README إن هذه الحالات المخفية "not private against a determined peer" (ليست خاصة أمام نظير
+- تحمّل صفحة الغرفة مكتبة الاتصال PeerJS من `cdn.jsdelivr.net` حسب [صفحة المتصفحات](https://pooled.run/docs/browsers)؛ وإذا حجبتها إضافة في المتصفح فلا تستطيع الغرفة الاتصال
+- حسب صفحة الخصوصية، **لا أحد يتحقق من عمل جهاز آخر**: فقد يُرجع الجهاز نتائج معدّلة، كما أن الأوزان المشتركة داخل الغرفة غير موثّقة (وعند استخدام `?peerweights=0` ينزّل كل جهاز من Hugging Face)
+- **عناوين الشبكة**: ترى الأجهزة عناوين IP بعضها عند الاتصال المباشر؛ وتصف الصفحة إعداد مرحّل في خيارات شبكة الغرفة لإخفائها
+- **Serve API وأدوات البرمجة**: كل ما ترسله الأداة يذهب إلى الغرفة، بما في ذلك محتوى الملفات وأحيانًا الأسرار، لذا تطلب الوثائق ألا توجّه هذه الأدوات إلا إلى غرفة تثق بها
+- حسب الأسئلة الشائعة في الوثائق (قُرئت في 23 ديسمبر 2026)، Pooled بترخيص MIT مع "no paid tier and no ads" (بلا خطة مدفوعة وبلا إعلانات)؛ ولم يجد PromptQuorum خطة مدفوعة في الصفحات التي قرأها.
+- السعر: لم يجد PromptQuorum صفحة أسعار — فقد أعاد [pooled.run/pricing](https://pooled.run/pricing) الرمز HTTP 404 في 23 ديسمبر 2026 — وتجيب الأسئلة الشائعة في الوثائق عن "Does it cost anything?" بـ "No."
+- لا يذكر pooled.run ولا صفحة الخصوصية فيه ولا README ولا GOVERNANCE.md، كما قُرئت في 23 ديسمبر 2026، اسم شركة أو عنوانًا مسجّلًا أو بلد مقر — بل مشروع على GitHub (يديره الحساب "Nehanth") وموقع pooled.run فقط، دون صفحة "من نحن" أو صفحة شركة منفصلة
+- إذا كان قرار قانوني أو متعلق بالامتثال أو بمكان البيانات يتوقف على من يتحمل مسؤولية Pooled، فلم تتمكن هذه المراجعة من تأكيد شركة أو ولاية قضائية في أي صفحة قرأتها — فاقرأ [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md) في المستودع لمعرفة نموذج التهديدات الذي يعلنه المشروع نفسه
+- تريد أداة بترخيص MIT لا تتضمن خطة مدفوعة حسب الوثائق
+- تحتاج إلى شركة أو جهة دعم أو ولاية قضائية معلنة وراء المنتج — ولم يجد PromptQuorum أيًّا منها في الصفحات التي قرأها
+- تتوقع أن تجعل الأجهزة الإضافية الإجابات أسرع — فالوثائق تقول إن زيادة الأجهزة تضيف ذاكرة لا سرعة
+- **[LLMlet](https://github.com/ktock/llmlet)** — مشروع متصفح تجريبي مفتوح المصدر يشغّل llama.cpp المترجم إلى Wasm ويربط تبويبات المتصفح عبر WebRTC باستخدام PeerJS؛ ويدرج README قيودًا منها تعذّر اتصال النظراء من الشبكات المقيَّدة (خادم PeerJS العام بلا مرحّل TURN) وعدم قدرة الخادم الواحد على خدمة عدة
+- **[Petals](https://github.com/bigscience-workshop/petals)** — نظام مفتوح المصدر يصف README أنه يشغّل نماذج كبيرة بأسلوب "BitTorrent-style" من سرب عام من وحدات GPU لمتطوعين؛ ويقول README إن البيانات تُعالج بمساعدة آخرين في السرب العام ويقترح سربًا خاصًا للبيانات الحساسة. ويُظهر GitHub آخر دفعة له في 
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — أداة مفتوحة المصدر (Apache-2.0) تجمع، حسب README، وحدات GPU وذاكرة عدة أجهزة خلف واجهة برمجية واحدة متوافقة مع OpenAI؛ وتُثبَّت على كل جهاز (سكربت تثبيت، Homebrew) بخلاف غرفة المتصفح.
+- يقول README الخاص بـ Pooled إن Pooled، بين المشاريع التي تجمع عدة أجهزة، هو "the only one where every device just opens a URL" (الوحيد الذي يكفي فيه أن يفتح كل جهاز رابطًا)؛ وهذه مقارنة المشروع نفسه ولم يتحقق منها PromptQuorum. وهذه ليست قائمة شاملة بأدوات الاستدلال الموزّع أو متعدد الأجهزة — راجع [
+- هل يحتاج Pooled إلى GPU في كل جهاز؟
+- حسب الوثائق، يحتاج الجهاز الذي يحمل جزءًا من النموذج إلى WebGPU، وهو متوفر في أي حاسوب محمول أو مكتبي أو هاتف حديث بمتصفح حديث؛ أما الجهاز الذي بلا WebGPU فيمكنه الانضمام لطرح الأسئلة. ويحتاج الحاسوب الذي يشغّل `@pooled/cli serve` إلى Node.js 22 أو أحدث ولا يحتاج إلى GPU.
+- هل يستطيع الآخرون في الغرفة قراءة ما أكتبه للنموذج؟
+- افتراضيًا نعم. حسب صفحة الخصوصية الغرفة محادثة مشتركة، ويرى المضيف كل سؤال وجواب دائمًا، ويمكنه تقييد من يرى الدردشة ("Only me" أو "Whoever asked"). وتضيف الصفحة أن الأجهزة التي تشغّل الطبقات قد تستعيد نصك، وتنصح بافتراض أن أي شخص في الغرفة يستطيع قراءة موجّهاتك.
+- لا، حسب الأسئلة الشائعة في الوثائق: "No. Every device opens a link. There is no account and no API key." (لا. كل جهاز يفتح رابطًا. لا يوجد حساب ولا مفتاح API.)
+- هل لدى Pooled خطة مدفوعة؟
+- تقول الأسئلة الشائعة في الوثائق "No. Pooled is MIT-licensed, with no paid tier and no ads." (لا. Pooled بترخيص MIT، بلا خطة مدفوعة وبلا إعلانات.) ولم يجد PromptQuorum صفحة أسعار أيضًا: أعاد pooled.run/pricing الرمز HTTP 404 في 23 ديسمبر 2026.
+- هل Pooled هو المشروع نفسه SwarmLLM؟
+- تقول ملاحظات الإصدار v1.0.0 على GitHub "Pooled was called SwarmLLM until September 2026; old links redirect." (كان Pooled يُسمى SwarmLLM حتى سبتمبر 2026؛ والروابط القديمة تُعاد توجيهها.) والمستودع هو github.com/Nehanth/pooled.
+- هل تجعل الأجهزة الإضافية Pooled أسرع؟
+- حسب الأسئلة الشائعة في الوثائق، لا: الأجهزة الإضافية تمنح ذاكرة أكبر لاستيعاب نموذج أكبر، والنموذج الذي يتسع لجهاز واحد يعمل عليه أسرع. وتقول الصفحة نفسها إن كل جهاز تمرّ به الإجابة يضيف تأخيرًا في الشبكة.
+- ما النماذج التي تستطيع غرفة Pooled تشغيلها؟
+- تدرج الوثائق Qwen3 1.7B وQwen3.8 27B وQwen3.6 35B MoE والتجريبي Qwen3.8 Flash (125B، يُقرأ جزء منه من القرص)، وتحتاج الغرفة إلى نحو 4 إلى 5.6 جيجابايت و17 و22.5 و72 جيجابايت على الترتيب (نحو 8 جيجابايت في تبويب واحد مع الخبراء على القرص). وحسب الوثائق يحدّد المنتقي مسبقًا أكبر نموذج يتسع. قُرئت في 2
+- هل يمكنني استخدام Pooled مع Claude Code أو Codex CLI؟
+- تقول الوثائق إن `npx @pooled/cli serve` يحوّل الغرفة إلى نقطة نهاية محلية متوافقة مع OpenAI وAnthropic يمكن لـ Codex CLI وClaude Code وopencode استخدامها، وتوصي بـ 35B MoE أو 27B لوكلاء البرمجة. وتحذّر أيضًا من أن كل ما ترسله الأداة، بما في ذلك محتوى الملفات، يذهب إلى الغرفة. لم يجرّب PromptQuorum ذ
+- https://pooled.run/docs/models
+- تدرج نماذج الغرفة والذاكرة التي يحتاجها كل نموذج في الغرفة وأطوال السياق والنموذج التجريبي Qwen3.8 Flash.
+- https://pooled.run/docs/faq
+- الأسئلة الشائعة في Pooled
+- إجابات عن التكلفة والحسابات والهواتف وGPU والسرعة مع زيادة الأجهزة ومن يستطيع رؤية الموجّهات.
+- https://pooled.run/docs/browsers
+- المتصفحات المدعومة ومتطلبات WebGPU وما تحمّله الصفحة من مصادر أخرى.
+- https://pooled.run/docs/serve
+- كيف يعرض `@pooled/cli serve` الغرفة كنقطة نهاية محلية متوافقة مع OpenAI وAnthropic.
+- تؤكد الإصدار الحالي (2.0.0، 16 أكتوبر 2026) وسجل الإصدارات، وقد قُرئت في 23 ديسمبر 2026.
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- ملف SECURITY.md في Pooled
+- نموذج التهديدات الخاص بالمشروع: من يستطيع الانضمام وما يراه النظراء وما لا يستطيع Pooled الوعد به.
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- ملف GOVERNANCE.md في Pooled
+- يصف مشروعًا صغيرًا بمشرف واحد والتزاماته التصميمية.
+- Pooled([pooled.run](https://pooled.run), 소스 코드는 [github.com/Nehanth/pooled](https://github.com/Nehanth/pooled))는 여러 기기의 브라우저 탭을 사용해 하나의 오픈 언어 모델을 동시에 실행하는 도구입니다. v1.0.0 릴리스 노트에 따르면 2026년 9월까지는 SwarmLLM이라는 이름이었습니다. 한 기기가 "방"을 만들고 코드를 받으면, 다른 기기(노트북, 데스크톱, 휴대폰까지)가 그 코드, 링크 또는 QR 코드로 참여하고, 모델은 각 기기가 제공
+- Pooled(구 SwarmLLM) 리뷰: 브라우저에서 P2P LLM 추론. 공식 문서에 따르면 MIT 라이선스, 설치와 계정 불필요, 호스트가 모든 내용을 봅니다. 직접 테스트하지 않았습니다.
+- **[공식 문서](https://pooled.run/docs)와 GitHub README에 따르면(2026년 12월 23일에 읽은 내용), Pooled(구 SwarmLLM)는 MIT 라이선스의 무료 도구로, WebGPU와 WebRTC를 사용해 메모리에 따라 레이어를 나누어 여러 기기의 브라우저 탭에서 하나의 오픈 모델을 실행합니다.** PromptQuorum은 테스트하지 않았습니다.
+- Pooled 문서(2026년 12월 23일에 읽은 내용)에 따르면, 방 안의 각 기기가 브라우저 탭에서 모델의 일부를 맡아 하나의 오픈 모델을 실행합니다. 문서의 FAQ는 비용이 없으며 MIT 라이선스이고 유료 요금제와 광고가 없다고 합니다. PromptQuorum은 테스트하지 않았습니다.
+- 라이선스: MIT(저장소의 LICENSE 파일과 GitHub의 라이선스 항목에 따름)
+- GitHub: 약 ${ST.ko('pooled')}개의 스타, 최신 버전 v2.0.0(2026년 10월 16일), main의 마지막 커밋은 2026년 12월 13일(GitHub에 따름, 2026년 12월 23일에 읽은 내용)
+- 기본적으로 방의 모든 참가자가 질문과 답변을 볼 수 있고 호스트는 항상 모두 볼 수 있습니다(개인정보 페이지에 따름): 공유 대화이며 비공개 채팅이 아닙니다
+- Code 모드: 방의 모델이 격리된 로컬 미리보기 안에서 작은 앱을 작성하고 실행하며 디버그합니다
+- 선택 사항인 `@pooled/cli`(Node.js 22 이상)는 화면 없는 컴퓨터의 GPU를 방에 빌려주거나 127.0.0.1에 OpenAI 및 Anthropic 호환 로컬 API를 열 수 있습니다
+- 공식 문서에 따르면 Pooled는 연결된 여러 기기의 GPU 메모리를 합쳐 모델의 레이어를 나누어 하나의 오픈 모델을 실행하는, MIT 라이선스의 무료 브라우저 도구입니다.
+- 노트북 한 대로는 큰 모델을 메모리에 올릴 수 없을 때, Pooled 문서는 데스크톱이나 다른 노트북, 심지어 휴대폰 같은 두 번째 기기를 추가해 모델을 나누어 맡기는 방법을 설명합니다. 같은 문서는 기기를 늘려서 얻는 것은 속도가 아니라 메모리이며, 휴대폰이 빌려줄 수 있는 것은 약 0.5~2GB에 그친다고 말합니다.
+- 문서에 따르면: 설치도 계정도 필요 없습니다. 브라우저 탭을 열고 코드, 링크 또는 QR 코드로 방을 만들거나 참여합니다(기본적으로 코드만으로 참여한 기기는 호스트의 승인을 기다립니다)
+- 각 기기의 WebGPU와 기기 간 WebRTC로 동작하며, 레이어는 사용 가능한 메모리에 따라 나뉘고 각 기기는 자신이 맡은 부분만 내려받아 캐시합니다
+- 문서에 나온 모델: Qwen3 1.7B(방에서 약 4~5.6GB), Qwen3.8 27B(17GB), Qwen3.6 35B MoE(22.5GB), 실험적인 Qwen3.8 Flash(125B, 일부는 디스크에서 읽음)
+- 대화용 Chat 모드, 방의 모델이 격리된 미리보기에서 작은 앱을 작성하고 실행하며 디버그하는 Code 모드, Codex CLI, Claude Code, opencode 같은 도구를 위한 Serve API
+- 프로젝트 자체가 밝히는 개인정보 보호의 절충: 방은 공유 대화이고 호스트는 모든 내용을 보며, 레이어를 맡은 기기는 각 메시지의 "숨겨진 형태"를 처리하는데 README는 이를 "결심한 피어에 대해서는 비공개가 아니다"라고 말합니다. 또한 다른 기기의 연산 결과를 검증하는 장치는 아직 없습니다
+- 문서의 FAQ에 따르면: MIT 라이선스, 유료 요금제 없음, 광고 없음
+- 성숙도: 저장소는 GitHub에서 약 ${ST.ko('pooled')}개의 스타와 태그가 지정된 3개의 버전(v0.2.0, v1.0.0, 2026년 10월 16일의 v2.0.0)을 갖고 있으며, GitHub API에 따르면 main의 마지막 커밋은 2026년 12월 13일입니다(2026년 12월 23일에 읽은 내용)
+- 이름: v1.0.0 릴리스 노트에는 "Pooled was called SwarmLLM until September 2026; old links redirect"(Pooled는 2026년 9월까지 SwarmLLM이라고 불렸으며 예전 링크는 리디렉션됩니다)라고 되어 있으므로, 예전 이름의 페이지와 저장소도 이 프로젝트를 가리킬 수 있습니다
+- 거버넌스: 저장소의 [GOVERNANCE.md](https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md)는 유지 관리자가 한 명인 작은 프로젝트라고 설명합니다
+- [pooled.run/docs](https://pooled.run/docs)와 [GitHub README](https://github.com/Nehanth/pooled)(2026년 12월 23일에 읽은 내용)에 따르면 Pooled의 사용은 세 단계이며, 방을 쓰는 방법도 여러 가지입니다.
+- **만들거나 참여** — 한 기기가 [pooled.run/room](https://pooled.run/room)을 열어 방을 만들고 코드를 받습니다. 다른 기기(노트북, 데스크톱, 휴대폰)는 그 코드, 링크 또는 QR 코드로 참여합니다. 기본적으로 코드만 입력한 기기는 호스트가 Allow를 누를 때까지 기다리고, 초대 링크나 QR 코드를 쓰면 묻지 않고 참여합니다(프로젝트의 [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)에 따름)
+- **모델을 고르고 시작** — 홈페이지에 따르면 방의 누구나 모델을 시작할 수 있고, 문서에 따르면 선택기는 방의 메모리에 들어가는 가장 큰 모델을 미리 선택해 둡니다. 그다음 각 기기는 자신에게 들어가는 레이어만 Hugging Face 또는 방의 다른 기기에서 내려받습니다
+- **Serve API** — Node.js 22 이상이 설치된 컴퓨터(GPU 불필요)에서 `npx @pooled/cli serve "<invite link or code>"`를 실행하면 방이 `127.0.0.1:8080`의 OpenAI 및 Anthropic 호환 로컬 엔드포인트가 됩니다. 문서는 클라이언트로 Codex CLI, Claude Code, opencode, Open WebUI, OpenAI와 Anthropic SDK를 들며, 이런 도구가 보내는 모든 내용이 방으로 전달된다고 말합니다
+- **터미널 / CLI(미리보기 기능)** — 선택 사항인 `@pooled/cli` 패키지(Node.js 22 이상, 실행에 GPU 불필요)는 `join <ROOM CODE>`로 화면 없는 컴퓨터의 GPU를 방에 빌려줄 수 있습니다
+- `@pooled/cli`의 "Rooms from the terminal"과 OpenClaw 연동은 제품 자체 문서(2026년 12월 23일에 읽은 내용)에서 미리보기로 표시되어 있습니다. 브라우저 흐름보다 덜 안정적이라고 보시기 바랍니다.
+- [pooled.run/docs/models](https://pooled.run/docs/models)(2026년 12월 23일에 읽은 내용)에 따르면 방의 선택기에는 네 가지 모델이 있으며, 방에 필요한 메모리는 모델마다 다릅니다. 아래 수치는 프로젝트 자체의 것이며 PromptQuorum이 측정한 것이 아닙니다.
+- 5.6GB(16K 컨텍스트), 8K에서는 4GB
+- 약 72GB, 전문가를 디스크에 두면 약 8GB
+- 기기를 늘려서 얻는 것은 속도가 아니라 메모리입니다: 문서의 FAQ는 "A model that fits on one device runs fastest there"(한 기기에 들어가는 모델은 그 기기에서 가장 빠르게 실행됩니다)라고 하며, 답변이 거치는 기기가 늘 때마다 네트워크 지연이 더해진다고 합니다
+- 휴대폰이 보태는 양은 적습니다: FAQ에 따르면 iPhone이나 iPad는 최대 1GB, Android 휴대폰은 0.5~2GB를 빌려주며, 컴퓨터만으로 모델을 담을 수 없을 때에만 휴대폰에 레이어가 배정됩니다
+- 컨텍스트: 문서에 따르면 방의 메모리가 충분하면 27B와 Flash는 최대 64K 토큰, 35B MoE는 최대 128K 토큰으로 열립니다
+- 개발자가 보고한 속도(README에 따름, PromptQuorum이 측정하지 않음): NVIDIA GB10 한 대에서 35B MoE의 디코딩은 일반 모드에서 초당 40~46토큰, 추측 디코딩에서 65~84토큰이었습니다(2026년 9월 26일, 코드 프롬프트). 편도 20밀리초 지연을 모의한 두 기기 구성에서는 일반 모드 12.9, 추측 디코딩 20.6이었습니다
+- 개발자 보고, 2026년 10월: 실험적인 Qwen3.8 Flash는 Mac Studio 단독으로 초당 약 8토큰, RTX 5070이 달린 PC를 더하면 약 10~12토큰으로 디코딩합니다. README에 따르면 첫 실행에서 약 99GB를 내려받습니다
+- README는 같은 기계에서 일반 디코딩은 네이티브 llama.cpp가 더 빠르다고 말합니다(표에서 35B MoE 기준 약 2배). 프롬프트 읽기에서 차이가 가장 큽니다
+- 제3자인 Wavect의 리뷰([2026년 12월 5일 업데이트](https://wavect.io/blog/swarmllm-browser-p2p-inference-review-2026/))는 프로젝트의 구조화된 표에는 MacBook Pro와 iPhone 조합이 초당 7.7토큰인데 데모 설명에는 10.7로 적혀 있다고 지적하며, 자신의 하드웨어에서 직접 측정하라고 권합니다. PromptQuorum은 두 수치 모두 재현하지 않았습니다.
+- **문서에 따르면 Pooled는 설치가 필요 없습니다.** WebGPU를 지원하는 브라우저에서 [pooled.run/room](https://pooled.run/room)을 열어 방을 만들거나 참여합니다. 문서에는 "There is nothing to install and no account."(설치할 것도 계정도 없습니다)라고 되어 있습니다.
+- `npx @pooled/cli serve "<code>"` — Node.js 22+, [문서](https://pooled.run/docs/serve) 참조
+- Chrome/Edge 113+, Safari 26+, Android Chrome 121+
+- 현재 버전은 **2.0.0**(2026년 10월 16일 릴리스)이며, [github.com/Nehanth/pooled/releases](https://github.com/Nehanth/pooled/releases)에 따릅니다(2026년 12월 23일에 읽은 내용). 프로젝트의 마지막 업데이트는 2026년 12월 13일로, GitHub API에 표시된 main의 마지막 커밋 날짜입니다. [브라우저 페이지](https://pooled.run/docs/browsers)에 따르면 Firefox에는 아직 WebGPU가 없어 채팅 참여만 가능
+- [pooled.run/docs/privacy](https://pooled.run/docs/privacy)와 프로젝트의 [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)(2026년 12월 23일에 읽은 내용)에 따르면, Pooled의 방은 의도적으로 공유 대화이며 호스트가 제한하지 않는 한 참여한 모든 사람이 질문을 볼 수 있다고 전제해야 합니다.
+- 방의 **호스트**는 모든 질문과 답변을 봅니다. 개인정보 페이지에는 "Every question and answer, always"(모든 질문과 답변, 항상)라고 나와 있습니다
+- **모델의 레이어를 실행하는 기기**는 각 메시지의 "숨겨진 형태"(모델이 계산하는 중간 활성값)를 처리합니다. 개인정보 페이지는 이를 "Not text, but not private either"(텍스트는 아니지만 비공개도 아니다)로 설명하고, README는 이 숨겨진 상태가 "not private against a determined peer"(결심한 피어에 대해서는 비공개가 아니다)라고 말하므로 개인정보 보호의 보장이 아닙니다. 같은 페이지는 공개된 공격으로 여기서 텍스트의 상당 부분을 복원할 수 있다고도 덧붙입니다
+- [브라우저 페이지](https://pooled.run/docs/browsers)에 따르면 방 페이지는 연결 라이브러리 PeerJS를 `cdn.jsdelivr.net`에서 불러옵니다. 확장 프로그램이 이를 차단하면 방에 연결할 수 없습니다
+- 개인정보 페이지에 따르면 **다른 기기의 연산 결과를 아무도 검증하지 않습니다**. 기기가 변조된 결과를 돌려줄 수 있으며, 방에서 공유되는 가중치도 검증되지 않습니다(`?peerweights=0`을 쓰면 각 기기가 Hugging Face에서 내려받습니다)
+- **네트워크 주소**: 기기끼리 직접 연결하면 서로의 IP 주소가 보입니다. 이 페이지는 이를 숨기기 위해 방의 네트워크 옵션에서 릴레이를 설정하는 방법을 설명합니다
+- **Serve API와 코딩 도구**: 도구가 보내는 모든 내용이 파일 내용과 때로는 비밀 정보까지 포함해 방으로 전달되므로, 문서는 신뢰하는 방에만 이런 도구를 연결하라고 말합니다
+- 문서의 FAQ(2026년 12월 23일에 읽은 내용)에 따르면 Pooled는 MIT 라이선스이며 "no paid tier and no ads"(유료 요금제도 광고도 없음)입니다. PromptQuorum이 읽은 페이지에서는 유료 요금제를 찾지 못했습니다.
+- 가격: PromptQuorum은 가격 페이지를 찾지 못했습니다. [pooled.run/pricing](https://pooled.run/pricing)은 2026년 12월 23일에 HTTP 404를 반환했습니다. 문서의 FAQ는 "Does it cost anything?"에 "No."라고 답합니다
+- 2026년 12월 23일에 읽은 범위에서 pooled.run, 개인정보 페이지, README, GOVERNANCE.md 어디에도 회사 이름, 등록 주소, 소재 국가가 나와 있지 않습니다. GitHub 프로젝트(계정 "Nehanth"가 관리)와 pooled.run 사이트만 있고 별도의 소개 페이지나 회사 페이지는 없습니다
+- Pooled를 누가 책임지는지에 따라 법률, 컴플라이언스, 데이터 거주에 관한 결정이 달라진다면, 이 리뷰는 읽은 어떤 페이지에서도 회사나 관할권을 확인하지 못했습니다. 민감한 용도로 의존하기 전에 저장소의 [SECURITY.md](https://github.com/Nehanth/pooled/blob/main/SECURITY.md)에서 프로젝트가 직접 밝힌 위협 모델을 읽어 보시기 바랍니다.
+- 문서에 따르면 유료 요금제가 없는 MIT 라이선스 도구를 원합니다
+- 제품 뒤에 명시된 회사, 지원 연락처, 관할권이 필요합니다. PromptQuorum이 읽은 페이지에서는 찾지 못했습니다
+- 기기를 늘리면 답변이 빨라질 것으로 기대합니다. 문서는 기기를 늘려서 얻는 것은 속도가 아니라 메모리라고 말합니다
+- **[LLMlet](https://github.com/ktock/llmlet)** — Wasm으로 컴파일한 llama.cpp를 실행하고 PeerJS를 쓰는 WebRTC로 브라우저 탭을 연결하는 실험적인 오픈 소스 브라우저 프로젝트입니다. README는 제한 사항을 나열하는데, 제한적인 네트워크에서는 피어가 연결되지 않는 점(공개 PeerJS 서버에는 TURN 릴레이가 없음)과 하나의 서버가 여러 클라이언트를 동시에 처리하지 못하는 점 등이 있습니다.
+- **[Petals](https://github.com/bigscience-workshop/petals)** — README가 자원봉사자의 GPU로 이루어진 공개 스웜을 이용해 큰 모델을 "BitTorrent-style"로 실행한다고 설명하는 오픈 소스 시스템입니다. README는 데이터가 공개 스웜의 다른 사람들의 도움으로 처리된다고 밝히고 민감한 데이터에는 비공개 스웜을 권합니다. GitHub에는 마지막 푸시가 2024년 9월 7일로 표시됩니다(2026년 12월 23일에 읽은 내용).
+- **[Mesh LLM](https://github.com/Mesh-LLM/mesh-llm)** — README에 따르면 여러 기계의 GPU와 메모리를 하나의 OpenAI 호환 API 뒤로 모으는 오픈 소스(Apache-2.0) 도구입니다. 브라우저 방과 달리 각 기계에 설치해야 합니다(설치 스크립트, Homebrew).
+- Pooled의 README는 여러 기기를 묶는 프로젝트 중에서 Pooled가 "the only one where every device just opens a URL"(모든 기기가 URL만 열면 되는 유일한 것)이라고 말합니다. 이는 프로젝트 자체의 비교이며 PromptQuorum은 검증하지 않았습니다. 분산 또는 다중 기기 추론 도구의 전체 목록은 아닙니다. 정기적으로 업데이트되는 전체 카탈로그는 Pooled 항목을 포함한 [로컬 AI 디렉터리](/ko/directory)를 참조하십시오.
+- 문서에 따르면 모델의 일부를 맡는 기기에는 WebGPU가 필요하며, 최근의 노트북, 데스크톱, 휴대폰은 최신 브라우저에서 이를 갖추고 있습니다. WebGPU가 없는 기기도 질문을 하는 참여는 가능합니다. `@pooled/cli serve`를 실행하는 컴퓨터에는 Node.js 22 이상이 필요하지만 GPU는 필요 없습니다.
+- 방의 다른 사람이 내가 모델에 입력한 내용을 읽을 수 있습니까?
+- 기본적으로 그렇습니다. 개인정보 페이지에 따르면 방은 공유 대화이고, 호스트는 항상 모든 질문과 답변을 보며, 채팅을 볼 수 있는 사람을 제한할 수 있습니다("Only me" 또는 "Whoever asked"). 같은 페이지는 레이어를 맡은 기기도 텍스트를 복원할 수 있다고 덧붙이며, 방의 누구나 프롬프트를 읽을 수 있다고 가정하라고 권합니다.
+- Pooled를 쓰려면 계정을 만들어야 합니까?
+- 문서의 FAQ에 따르면 아닙니다. "No. Every device opens a link. There is no account and no API key."(아니요. 각 기기는 링크를 열기만 하면 됩니다. 계정도 API 키도 없습니다.)
+- 문서의 FAQ는 "No. Pooled is MIT-licensed, with no paid tier and no ads."(아니요. Pooled는 MIT 라이선스이며 유료 요금제와 광고가 없습니다.)라고 답합니다. PromptQuorum도 가격 페이지를 찾지 못했습니다. pooled.run/pricing은 2026년 12월 23일에 HTTP 404를 반환했습니다.
+- Pooled는 SwarmLLM과 같은 프로젝트입니까?
+- GitHub의 v1.0.0 릴리스 노트에는 "Pooled was called SwarmLLM until September 2026; old links redirect."(Pooled는 2026년 9월까지 SwarmLLM이라고 불렸으며 예전 링크는 리디렉션됩니다.)라고 되어 있습니다. 저장소는 github.com/Nehanth/pooled입니다.
+- 문서의 FAQ에 따르면 아닙니다. 기기를 늘리면 더 큰 모델을 담을 메모리가 늘어날 뿐이며, 한 기기에 들어가는 모델은 그 기기에서 가장 빠르게 실행됩니다. 같은 페이지는 답변이 거치는 기기가 늘 때마다 네트워크 지연이 더해진다고 말합니다.
+- Pooled 방에서는 어떤 모델을 실행할 수 있습니까?
+- 문서에는 Qwen3 1.7B, Qwen3.8 27B, Qwen3.6 35B MoE, 실험적인 Qwen3.8 Flash(125B, 일부는 디스크에서 읽음)가 나와 있으며, 방에 필요한 메모리는 각각 약 4~5.6GB, 17GB, 22.5GB, 72GB(전문가를 디스크에 둔 탭 하나에서는 약 8GB)입니다. 문서에 따르면 선택기는 들어가는 가장 큰 모델을 미리 선택합니다. 2026년 12월 23일에 읽은 내용입니다.
+- Pooled를 Claude Code나 Codex CLI와 함께 쓸 수 있습니까?
+- 문서에 따르면 `npx @pooled/cli serve`로 방을 OpenAI 및 Anthropic 호환 로컬 엔드포인트로 만들 수 있고 Codex CLI, Claude Code, opencode가 이를 사용할 수 있으며, 코딩 에이전트에는 35B MoE 또는 27B를 권합니다. 도구가 보내는 파일 내용을 포함한 모든 것이 방으로 전달된다는 경고도 있습니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- https://pooled.run/docs/models
+- 방의 모델, 모델별로 방에 필요한 메모리, 컨텍스트 길이, 실험적인 Qwen3.8 Flash를 나열합니다.
+- https://pooled.run/docs/faq
+- 비용, 계정, 휴대폰, GPU, 기기를 늘렸을 때의 속도, 프롬프트를 누가 볼 수 있는지에 대한 답변입니다.
+- https://pooled.run/docs/browsers
+- 지원 브라우저, WebGPU 요구 사항, 페이지가 다른 곳에서 불러오는 것을 설명합니다.
+- https://pooled.run/docs/serve
+- `@pooled/cli serve`로 방을 OpenAI 및 Anthropic 호환 로컬 엔드포인트로 여는 방법입니다.
+- 현재 버전(2.0.0, 2026년 10월 16일)과 릴리스 이력이 나와 있습니다(2026년 12월 23일에 읽은 내용).
+- https://github.com/Nehanth/pooled/blob/main/SECURITY.md
+- 프로젝트 자체의 위협 모델: 누가 참여할 수 있는지, 피어가 무엇을 볼 수 있는지, Pooled가 약속할 수 없는 것.
+- https://github.com/Nehanth/pooled/blob/main/GOVERNANCE.md
+- 유지 관리자가 한 명인 작은 프로젝트와 그 설계상의 약속을 설명합니다.

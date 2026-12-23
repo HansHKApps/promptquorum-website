@@ -1,0 +1,1130 @@
+
+## 2026-12-23 (vs origin/main)
+- OpenHuman is an open-source (GPL-3.0) desktop AI agent from TinyHumans for macOS, Windows and Linux. It combines built-in memory, app integrations, MCP servers and skills, and it can use local models or cloud models. This review is based on the maker\'s website, the GitHub repository and its documen
+- OpenHuman on GitHub: a GPL-3.0 desktop AI agent with memory, 119 app integrations, MCP and local Ollama models. Privacy and pricing, read from its docs.
+- **OpenHuman is a GPL-3.0 desktop AI agent on GitHub for macOS, Windows and Linux with memory, MCP and skills; its README labels it early beta.** Per its docs, read on 23 December 2026, memory is stored in CortexDB, hosted by TinyHumans or at an endpoint you choose.
+- GPL-3.0 licence; the maker calls the software free. The pricing page lists paid credit plans and does not name OpenHuman.
+- What PromptQuorum Could Not Verify
+- A normal download exists for each desktop OS; per the maker\'s INSTALL.md, the curl and PowerShell install scripts check the download but are not signed themselves.
+- The maker\'s site and its docs describe memory storage differently: the site FAQ says on your machine, the privacy docs say CortexDB, not a database on your machine.
+- The app is made by Tiny Human Intelligence Inc (TinyHumans); its privacy policy lists a Delaware, United States address. The GitHub repository is licensed GPL-3.0. Version 0.64.15, published on 9 October 2026, is still the latest GitHub release, and the main branch had its last commit on 15 December
+- The README adds further maker claims that PromptQuorum did not test: that 500 agents fit on one low-cost server, and that a small model named Jev finds the right tool among 1,215 more often than keyword search (86.8% against 70.5%).
+- According to INSTALL.md, the install script checks the SHA-256 of the file it downloads against the checksum GitHub publishes for the release, the script itself is not signed, and it suggests reading the script or running it with --dry-run first. A Homebrew cask also exists and can lag the latest re
+- curl (macOS/Linux) or PowerShell; script unsigned
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (can lag)
+- The first screen of the app is a sign-in screen. The docs do not say whether you can skip it, and they say memory is off if you are signed out and have no CortexDB key.
+- Built-in memory over files, repositories, feeds and apps, recalled before every turn with citations; the TinyHumans engine or your own CortexDB can be selected in settings.
+- Messaging channels as agent front ends: the docs list 15 providers, 14 shipped by default, and the app has a setup flow for eight of them, including Telegram, Discord, iMessage and email.
+- Token compression of large tool results before the model reads them, and a small tool-search model named Jev (README; the figures are the maker\'s own).
+- Interface language files for 16 locales, including German, French, Spanish, Japanese, Korean, Portuguese, Chinese and Arabic, in the repository folder app/src/lib/i18n (read on 23 December 2026).
+- The docs say the default setup uses OpenHuman-hosted services for sign-in, model routing, OAuth, tool calls and web search. Onboarding lets you instead set up your own model, search, embeddings and connector keys. The privacy docs add that the backend brokers integration requests, so the app core do
+- Where memory lives is described in conflicting ways. The site FAQ says the memory the app builds about you lives on your machine and that model calls go to whichever provider you point it at. The privacy docs say memory items are stored in CortexDB and not in a database on your machine, either hoste
+- Per the docs, signing out does not delete stored memory; an erase-all call removes everything the selected engine holds, and you can forget single items or a whole source.
+- Privacy Mode has three values; per the docs only local_only restricts anything today. It refuses external chat providers and blocks network tools, web search, integrations and cloud embeddings, and a request to a runtime that is not running fails instead of falling back to the cloud. The docs say sp
+- The maker\'s privacy policy, dated 14 October 2026, says the service is designed around zero retention by default, that temporary task data is deleted within a maximum of 30 days, that personal information is not sold or rented, and that the service does not perform background system monitoring. The
+- Channels have a default worth checking: per the docs, an empty allowed_senders list in config.toml denies everyone, but a blank field in the Connections screen becomes a wildcard that allows any sender.
+- **The OpenHuman software is GPL-3.0; the maker\'s pricing page sells credits for hosted services and does not name OpenHuman.**
+- According to [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), read on 23 December 2026, every plan is credits: Basic is $20 a month or $200 a year with $21 of credits a month, Pro is $200 a month or $2,000 a year with $210, Enterprise is custom, and pay-as-you-go top-ups start at $5. The page
+- The OpenHuman docs billing page, read the same day, lists different plans: Free, Basic at $19.99 a month or $199 a year, and Pro at $199.99 a month or $1,799.99 a year, with cheaper per-call rates instead of credits. PromptQuorum could not tell which page applies, so confirm the current price with t
+- The pricing page says all sales are final and that subscription payments and credit purchases are non-refundable, including for partial billing periods and unused credits; you can cancel to stop future charges. PromptQuorum read these terms and did not test them.
+- $20/mo or $200/yr; $21 credits/mo
+- $200/mo or $2,000/yr; $210 credits/mo
+- Top-ups from $5, no subscription
+- What PromptQuorum Could Not Verify
+- Unverified: which price applies to the managed TinyHumans route for OpenHuman. The pricing page lists credit plans and does not mention OpenHuman, and the docs billing page lists different plans.
+- Unverified: the maker\'s benchmark figures and its claim that 500 agents fit on one low-cost server, which PromptQuorum did not rerun, and social-media user counts quoted on the maker\'s site.
+- Unverified: telemetry and analytics inside the app. The privacy policy mentions operational monitoring as a safeguard and says the service does not perform background system monitoring; neither it nor the privacy docs name app telemetry or analytics.
+- Unverified: where memory is stored. The site FAQ and the privacy docs differ (see Privacy and Data Flow).
+- The maker\'s README includes its own comparison table against Claude Code, Codex, OpenClaw and Hermes Agent; those figures come from the maker\'s ten-task benchmark and PromptQuorum did not rerun them.
+- The docs say it can use Ollama, LM Studio, MLX or an OpenAI-compatible local server, and that Privacy Mode local_only keeps inference on the device. You install the runtime and pull the models yourself, speech-to-text is not covered by local_only, and local_only needs memory on a CortexDB endpoint o
+- The software is GPL-3.0 and the maker calls it free. The managed route relies on TinyHumans services; the pricing page lists credit plans from $20 a month and does not name OpenHuman, and you can bring your own providers instead.
+- Where does OpenHuman store its memory?
+- The sources differ. The site FAQ says on your machine; the privacy docs say in CortexDB, hosted by TinyHumans or at an endpoint you choose, not in a database on your machine. Under Privacy Mode local_only, the docs require that endpoint to run on the same computer.
+- Not as a shipped product. The docs describe an iOS companion that reaches your desktop OpenHuman by QR-code pairing and call it experimental and not shipping.
+- What does the maker say about the install script?
+- According to INSTALL.md, the script checks the SHA-256 of the file it downloads, but the script itself is not signed; it advises reading it first or running it with --dry-run. The normal installers are the alternative.
+- On paper it covers a lot: installers for all three desktop systems, local and cloud models, MCP, an approval gate and a Privacy Mode. Development is active, with a release on 9 October 2026 and a commit on 15 December 2026.
+- The trade-offs are real. The default route uses hosted services, the maker\'s site and docs disagree on where memory is stored, speech-to-text sits outside Privacy Mode, it is unclear which managed price applies, and the speed and cost figures are the maker\'s own. PromptQuorum has not tested the ap
+- [OpenHuman website](https://tinyhumans.ai/openhuman) — maker\'s description, FAQ and download page, read on 23 December 2026.
+- [OpenHuman GitHub repository](https://github.com/tinyhumansai/openhuman) — license, last commit and README, read on 23 December 2026.
+- [Release v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — latest release, date and installer files, read on 23 December 2026.
+- [Getting started docs](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — install, first run, RAM guidance, read on 23 December 2026.
+- [Privacy Mode docs](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — what local_only restricts and what it does not, read on 23 December 2026.
+- [Local and BYOK models docs](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — supported runtimes and providers, read on 23 December 2026.
+- [Privacy policy](https://tinyhumans.ai/privacy) — company name, address, retention statements, read on 23 December 2026.
+- [Terms of service](https://tinyhumans.ai/terms) — company name and address, read on 23 December 2026.
+- [TinyHumans pricing](https://tinyhumans.ai/pricing) — credit plans and refund wording, no OpenHuman pricing, read on 23 December 2026.
+- [Privacy and security docs](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — memory storage, token custody, training statement, deletion, read on 23 December 2026.
+- [Memory docs](https://tinyhumans.gitbook.io/openhuman/features/memory) — memory engines, CortexDB and the signed-out case, read on 23 December 2026.
+- [Billing and usage docs](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — the plan table in the docs, read on 23 December 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — install routes, checksum check and unsigned-script warning, read on 23 December 2026.
+- [Channels docs](https://tinyhumans.gitbook.io/openhuman/features/channels) — channel providers and the allow-list default, read on 23 December 2026.
+- [iOS companion docs](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — status of the mobile client, read on 23 December 2026.
+- [Interface language files](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 locale files in the repository, read on 23 December 2026.
+- OpenHuman ist ein quelloffener (GPL-3.0) Desktop-KI-Agent von TinyHumans für macOS, Windows und Linux. Er verbindet eingebautes Gedächtnis, App-Integrationen, MCP-Server und Skills und kann lokale oder Cloud-Modelle nutzen. Diese Rezension stützt sich auf die Website des Herstellers, das GitHub-Repo
+- OpenHuman ist ein Desktop-KI-Agent unter GPL-3.0 mit Gedächtnis, 119 App-Integrationen, MCP und lokalen Modellen via Ollama. Datenschutz, Preise, Grenzen.
+- **OpenHuman ist ein Desktop-KI-Agent unter GPL-3.0 für macOS, Windows und Linux mit Gedächtnis, App-Integrationen, MCP und Skills; die README nennt ihn frühe Beta.** Laut Dokumentation, gelesen am 23. Dezember 2026, liegt das Gedächtnis in CortexDB, gehostet von TinyHumans oder an einem Endpunkt Ihr
+- GPL-3.0-Lizenz; der Hersteller nennt die Software kostenlos. Die Preisseite listet kostenpflichtige Credit-Tarife und nennt OpenHuman nicht.
+- Was PromptQuorum nicht überprüfen konnte
+- Für jedes Desktop-Betriebssystem gibt es einen normalen Download; laut INSTALL.md des Herstellers prüfen die curl- und PowerShell-Installationsskripte den Download, sind selbst aber nicht signiert.
+- Website und Dokumentation des Herstellers beschreiben den Speicherort des Gedächtnisses unterschiedlich: Die Website-FAQ sagt, auf Ihrem Rechner; die Datenschutz-Dokumentation sagt, in CortexDB und nicht in einer Datenbank auf Ihrem Rechner.
+- Die App stammt von Tiny Human Intelligence Inc (TinyHumans); die Datenschutzerklärung nennt eine Adresse in Delaware, USA. Das GitHub-Repository steht unter GPL-3.0. Version 0.64.15, veröffentlicht am 9. Oktober 2026, ist weiterhin das neueste GitHub-Release, und der Hauptzweig hatte seinen letzten 
+- Die README nennt weitere Herstellerangaben, die PromptQuorum nicht getestet hat: 500 Agenten passten auf einen günstigen Server, und ein kleines Modell namens Jev finde unter 1.215 Werkzeugen das passende häufiger als eine Stichwortsuche (86,8 % gegenüber 70,5 %).
+- Laut INSTALL.md prüft das Installationsskript die SHA-256-Prüfsumme der heruntergeladenen Datei gegen die Prüfsumme, die GitHub für das Release veröffentlicht; das Skript selbst ist nicht signiert, und die Datei rät, es vorher zu lesen oder mit --dry-run auszuführen. Außerdem gibt es ein Homebrew-Ca
+- curl (macOS/Linux) oder PowerShell; Skript unsigniert
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (kann hinterherhinken)
+- Der erste Bildschirm der App ist eine Anmeldung. Die Dokumentation sagt nicht, ob Sie sie überspringen können, und nennt das Gedächtnis ausgeschaltet, wenn Sie abgemeldet sind und keinen CortexDB-Schlüssel haben.
+- Eingebautes Gedächtnis über Dateien, Repositories, Feeds und Apps, vor jeder Runde mit Quellenangaben abgerufen; in den Einstellungen lassen sich die TinyHumans-Engine oder eine eigene CortexDB wählen.
+- Messaging-Kanäle als Frontends für den Agenten: Die Dokumentation nennt 15 Anbieter, 14 davon standardmäßig ausgeliefert, und die App hat für acht einen Einrichtungsdialog, darunter Telegram, Discord, iMessage und E-Mail.
+- Komprimierung großer Werkzeugergebnisse, bevor das Modell sie liest, und ein kleines Werkzeug-Suchmodell namens Jev (README; die Zahlen stammen vom Hersteller).
+- Dateien für die Oberflächensprache in 16 Sprachen, darunter Deutsch, Französisch, Spanisch, Japanisch, Koreanisch, Portugiesisch, Chinesisch und Arabisch, im Repository-Ordner app/src/lib/i18n (gelesen am 23. Dezember 2026).
+- Laut Dokumentation nutzt die Standardeinrichtung von OpenHuman gehostete Dienste für Anmeldung, Modell-Routing, OAuth, Werkzeugaufrufe und Websuche. Beim Einrichten können Sie stattdessen eigene Schlüssel für Modell, Suche, Embeddings und Konnektoren hinterlegen. Die Datenschutz-Dokumentation ergänz
+- Wo das Gedächtnis liegt, wird widersprüchlich beschrieben. Die FAQ der Website sagt, das von der App aufgebaute Gedächtnis über Sie liege auf Ihrem Rechner, und Modellaufrufe gingen an den Anbieter, auf den Sie die App zeigen lassen. Die Datenschutz-Dokumentation sagt, Gedächtniseinträge würden in C
+- Laut Dokumentation löscht das Abmelden gespeicherte Gedächtnisinhalte nicht; ein Aufruf zum vollständigen Löschen entfernt alles, was die gewählte Engine hält, und einzelne Einträge oder eine ganze Quelle lassen sich vergessen.
+- Der Datenschutzmodus hat drei Werte; laut Dokumentation schränkt derzeit nur local_only etwas ein. Er lehnt externe Chat-Anbieter ab und sperrt Netzwerkwerkzeuge, Websuche, Integrationen und Cloud-Embeddings, und eine Anfrage an eine nicht laufende Laufzeitumgebung schlägt fehl, statt in die Cloud a
+- Die Datenschutzerklärung des Herstellers, zuletzt aktualisiert am 14. Oktober 2026, sagt, der Dienst sei standardmäßig auf null Speicherung ausgelegt, temporäre Aufgabendaten würden spätestens nach 30 Tagen gelöscht, personenbezogene Daten würden weder verkauft noch vermietet, und der Dienst führe k
+- Bei Kanälen lohnt ein Blick auf die Voreinstellung: Laut Dokumentation verweigert eine leere Liste allowed_senders in config.toml allen den Zugriff, ein leeres Feld im Verbindungsbildschirm wird aber zu einem Platzhalter, der jeden Absender zulässt.
+- **Die OpenHuman-Software steht unter GPL-3.0; die Preisseite des Herstellers verkauft Credits für gehostete Dienste und nennt OpenHuman nicht.**
+- Laut [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), gelesen am 23. Dezember 2026, bestehen alle Tarife aus Credits: Basic kostet $20 im Monat oder $200 im Jahr mit $21 Credits pro Monat, Pro $200 im Monat oder $2.000 im Jahr mit $210, Enterprise ist individuell, und Pay-as-you-go-Aufladunge
+- Die Abrechnungsseite der OpenHuman-Dokumentation, am selben Tag gelesen, listet andere Tarife: Free, Basic für $19,99 im Monat oder $199 im Jahr und Pro für $199,99 im Monat oder $1.799,99 im Jahr, mit günstigeren Preisen pro Aufruf statt Credits. PromptQuorum konnte nicht klären, welche Seite gilt;
+- Die Preisseite sagt, alle Verkäufe seien endgültig und Abonnementzahlungen sowie Credit-Käufe seien nicht erstattungsfähig, auch nicht für angebrochene Abrechnungszeiträume und ungenutzte Credits; Sie können kündigen, um künftige Abbuchungen zu stoppen. PromptQuorum hat diese Bedingungen gelesen und
+- $20/Monat oder $200/Jahr; $21 Credits/Monat
+- $200/Monat oder $2.000/Jahr; $210 Credits/Monat
+- Individuell (Vertrieb kontaktieren)
+- Aufladung ab $5, kein Abonnement
+- Was PromptQuorum nicht überprüfen konnte
+- Nicht überprüft: welcher Preis für die verwaltete TinyHumans-Route von OpenHuman gilt. Die Preisseite listet Credit-Tarife und erwähnt OpenHuman nicht, und die Abrechnungsseite der Dokumentation listet andere Tarife.
+- Nicht überprüft: die Benchmark-Werte des Herstellers und seine Aussage, 500 Agenten passten auf einen günstigen Server, die PromptQuorum nicht nachgemessen hat, sowie die auf der Hersteller-Website zitierten Nutzerzahlen aus sozialen Medien.
+- Nicht überprüft: Telemetrie und Analysen in der App. Die Datenschutzerklärung nennt Betriebsüberwachung als Schutzmaßnahme und sagt, der Dienst führe keine Systemüberwachung im Hintergrund durch; weder sie noch die Datenschutz-Dokumentation nennen App-Telemetrie oder Analysen.
+- Nicht überprüft: wo das Gedächtnis gespeichert wird. Die Website-FAQ und die Datenschutz-Dokumentation weichen voneinander ab (siehe Datenschutz und Datenfluss).
+- Die README des Herstellers enthält eine eigene Vergleichstabelle mit Claude Code, Codex, OpenClaw und Hermes Agent; diese Werte stammen aus dem Zehn-Aufgaben-Benchmark des Herstellers und wurden von PromptQuorum nicht nachgemessen.
+- Laut Dokumentation kann es Ollama, LM Studio, MLX oder einen lokalen OpenAI-kompatiblen Server nutzen, und der Datenschutzmodus local_only hält die Inferenz auf dem Gerät. Die Laufzeitumgebung installieren und die Modelle laden Sie selbst, die Spracherkennung ist von local_only nicht abgedeckt, und 
+- Die Software steht unter GPL-3.0, und der Hersteller nennt sie kostenlos. Die verwaltete Route stützt sich auf TinyHumans-Dienste; die Preisseite listet Credit-Tarife ab $20 im Monat und nennt OpenHuman nicht, und Sie können stattdessen eigene Anbieter einbinden.
+- Wo speichert OpenHuman sein Gedächtnis?
+- Die Quellen weichen voneinander ab. Die Website-FAQ sagt, auf Ihrem Rechner; die Datenschutz-Dokumentation sagt, in CortexDB, gehostet von TinyHumans oder an einem Endpunkt Ihrer Wahl, nicht in einer Datenbank auf Ihrem Rechner. Unter dem Datenschutzmodus local_only verlangt die Dokumentation, dass 
+- Nicht als ausgeliefertes Produkt. Die Dokumentation beschreibt eine iOS-Begleit-App, die Ihr Desktop-OpenHuman per QR-Code-Kopplung erreicht, und nennt sie experimentell und nicht ausgeliefert.
+- Was sagt der Hersteller zum Installationsskript?
+- Laut INSTALL.md prüft das Skript die SHA-256-Prüfsumme der heruntergeladenen Datei, ist selbst aber nicht signiert; es rät, es vorher zu lesen oder mit --dry-run auszuführen. Die normalen Installer sind die Alternative.
+- Auf dem Papier deckt es viel ab: Installer für alle drei Desktop-Systeme, lokale und Cloud-Modelle, MCP, eine Freigabeschranke und einen Datenschutzmodus. Die Entwicklung ist aktiv, mit einem Release am 9. Oktober 2026 und einem Commit am 15. Dezember 2026.
+- Die Kompromisse sind real. Die Standardroute nutzt gehostete Dienste, Website und Dokumentation des Herstellers widersprechen sich beim Speicherort des Gedächtnisses, die Spracherkennung liegt außerhalb des Datenschutzmodus, es ist unklar, welcher Preis für die verwaltete Route gilt, und die Geschwi
+- [OpenHuman-Website](https://tinyhumans.ai/openhuman) — Beschreibung des Herstellers, FAQ und Download-Seite, gelesen am 23. Dezember 2026.
+- [OpenHuman-GitHub-Repository](https://github.com/tinyhumansai/openhuman) — Lizenz, letzter Commit und README, gelesen am 23. Dezember 2026.
+- [Release v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — neuestes Release, Datum und Installationsdateien, gelesen am 23. Dezember 2026.
+- [Dokumentation Erste Schritte](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — Installation, erster Start, RAM-Empfehlung, gelesen am 23. Dezember 2026.
+- [Dokumentation Datenschutzmodus](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — was local_only einschränkt und was nicht, gelesen am 23. Dezember 2026.
+- [Dokumentation lokale und BYOK-Modelle](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — unterstützte Laufzeitumgebungen und Anbieter, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://tinyhumans.ai/privacy) — Firmenname, Adresse, Aussagen zur Speicherung, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://tinyhumans.ai/terms) — Firmenname und Adresse, gelesen am 23. Dezember 2026.
+- [TinyHumans-Preise](https://tinyhumans.ai/pricing) — Credit-Tarife und Erstattungsregeln, keine Preise für OpenHuman, gelesen am 23. Dezember 2026.
+- [Dokumentation Datenschutz und Sicherheit](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — Speicherort des Gedächtnisses, Token-Verwahrung, Trainingsaussage, Löschen, gelesen am 23. Dezember 2026.
+- [Dokumentation Gedächtnis](https://tinyhumans.gitbook.io/openhuman/features/memory) — Gedächtnis-Engines, CortexDB und der Fall ohne Anmeldung, gelesen am 23. Dezember 2026.
+- [Dokumentation Abrechnung und Nutzung](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — die Tariftabelle der Dokumentation, gelesen am 23. Dezember 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — Installationswege, Prüfsummenprüfung und Warnung zum unsignierten Skript, gelesen am 23. Dezember 2026.
+- [Dokumentation Kanäle](https://tinyhumans.gitbook.io/openhuman/features/channels) — Kanalanbieter und Voreinstellung der Absenderliste, gelesen am 23. Dezember 2026.
+- [Dokumentation iOS-Begleit-App](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — Status des mobilen Clients, gelesen am 23. Dezember 2026.
+- [Dateien der Oberflächensprachen](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 Sprachdateien im Repository, gelesen am 23. Dezember 2026.
+- OpenHuman es un agente de IA de escritorio de código abierto (GPL-3.0) de TinyHumans para macOS, Windows y Linux. Combina memoria integrada, integraciones con apps, servidores MCP y skills, y puede usar modelos locales o modelos en la nube. Esta reseña se basa en el sitio web del fabricante, el repo
+- OpenHuman es un agente de IA de escritorio GPL-3.0 con memoria, 119 integraciones, MCP y modelos locales con Ollama. Privacidad, precios y límites.
+- **OpenHuman es un agente de IA de escritorio GPL-3.0 con memoria, MCP y skills; su README lo califica de beta temprana.** Según su documentación, leída el 23 de diciembre de 2026, la memoria se guarda en CortexDB, alojado por TinyHumans o en un punto final propio.
+- Licencia GPL-3.0; el fabricante llama gratuito al software. La página de precios lista planes de créditos de pago y no menciona OpenHuman.
+- Lo que PromptQuorum no pudo verificar
+- Hay una descarga normal para cada sistema operativo de escritorio; según el INSTALL.md del fabricante, los scripts de instalación de curl y PowerShell comprueban la descarga, pero ellos mismos no están firmados.
+- El sitio y la documentación del fabricante describen de forma distinta dónde vive la memoria: las preguntas frecuentes del sitio dicen que en tu equipo; la documentación de privacidad dice que en CortexDB y no en una base de datos de tu equipo.
+- La app la crea Tiny Human Intelligence Inc (TinyHumans); su política de privacidad indica una dirección en Delaware, Estados Unidos. El repositorio de GitHub tiene licencia GPL-3.0. La versión 0.64.15, publicada el 9 de octubre de 2026, sigue siendo la última versión de GitHub, y la rama principal t
+- El README añade otras afirmaciones del fabricante que PromptQuorum no ha probado: que caben 500 agentes en un servidor económico, y que un modelo pequeño llamado Jev encuentra la herramienta correcta entre 1.215 con más frecuencia que la búsqueda por palabras clave (86,8 % frente a 70,5 %).
+- Según INSTALL.md, el script de instalación comprueba el SHA-256 del archivo que descarga frente a la suma de verificación que GitHub publica para la versión; el script en sí no está firmado, y el archivo aconseja leerlo antes o ejecutarlo con --dry-run. También existe un cask de Homebrew que puede i
+- curl (macOS/Linux) o PowerShell; script sin firmar
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (puede ir por detrás)
+- La primera pantalla de la app es de inicio de sesión. La documentación no dice si puedes omitirla, y dice que la memoria queda desactivada si no has iniciado sesión y no tienes una clave de CortexDB.
+- Memoria integrada sobre archivos, repositorios, feeds y apps, recuperada antes de cada turno con citas; en los ajustes se puede elegir el motor de TinyHumans o tu propia CortexDB.
+- Canales de mensajería como interfaces del agente: la documentación lista 15 proveedores, 14 incluidos por defecto, y la app tiene un asistente de configuración para ocho de ellos, entre ellos Telegram, Discord, iMessage y correo.
+- Compresión de los resultados grandes de las herramientas antes de que el modelo los lea, y un modelo pequeño de búsqueda de herramientas llamado Jev (README; las cifras son del propio fabricante).
+- Archivos de idioma de la interfaz para 16 idiomas, entre ellos alemán, francés, español, japonés, coreano, portugués, chino y árabe, en la carpeta app/src/lib/i18n del repositorio (leída el 23 de diciembre de 2026).
+- Según la documentación, la configuración por defecto de OpenHuman usa servicios alojados por OpenHuman para el inicio de sesión, el enrutamiento de modelos, OAuth, las llamadas a herramientas y la búsqueda web. Al configurar puedes, en cambio, indicar tus propias claves de modelo, búsqueda, embeddin
+- Dónde vive la memoria se describe de forma contradictoria. Las preguntas frecuentes del sitio dicen que la memoria que la app construye sobre ti vive en tu equipo y que las llamadas al modelo van al proveedor al que apuntes la app. La documentación de privacidad dice que los elementos de memoria se 
+- Según la documentación, cerrar sesión no borra la memoria guardada; una llamada de borrado total elimina todo lo que guarda el motor elegido, y puedes olvidar elementos sueltos o una fuente entera.
+- El modo de privacidad tiene tres valores; según la documentación, hoy solo local_only restringe algo. Rechaza los proveedores de chat externos y bloquea las herramientas de red, la búsqueda web, las integraciones y los embeddings en la nube, y una solicitud a un entorno que no está en marcha falla e
+- La política de privacidad del fabricante, actualizada por última vez el 14 de octubre de 2026, dice que el servicio está diseñado en torno a la retención cero por defecto, que los datos temporales de las tareas se borran en un máximo de 30 días, que la información personal no se vende ni se alquila 
+- En los canales conviene revisar un valor por defecto: según la documentación, una lista allowed_senders vacía en config.toml deniega a todos, pero un campo en blanco en la pantalla de conexiones se convierte en un comodín que admite a cualquier remitente.
+- **El software OpenHuman es GPL-3.0; la página de precios del fabricante vende créditos para servicios alojados y no menciona OpenHuman.**
+- Según [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), leída el 23 de diciembre de 2026, todos los planes son créditos: Basic cuesta $20 al mes o $200 al año con $21 de créditos al mes, Pro $200 al mes o $2.000 al año con $210, Enterprise es a medida y las recargas de pago por uso empiezan en
+- La página de facturación de la documentación de OpenHuman, leída el mismo día, lista planes distintos: Free, Basic a $19,99 al mes o $199 al año y Pro a $199,99 al mes o $1.799,99 al año, con tarifas por llamada más baratas en lugar de créditos. PromptQuorum no pudo determinar qué página es la vigen
+- La página de precios dice que todas las ventas son definitivas y que los pagos de suscripción y las compras de créditos no son reembolsables, ni siquiera por períodos de facturación parciales o créditos sin usar; puedes cancelar para detener los cargos futuros. PromptQuorum leyó estas condiciones y 
+- $20/mes o $200/año; $21 de créditos/mes
+- $200/mes o $2.000/año; $210 de créditos/mes
+- A medida (contactar con ventas)
+- Recargas desde $5, sin suscripción
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: qué precio se aplica a la ruta gestionada de TinyHumans para OpenHuman. La página de precios lista planes de créditos y no menciona OpenHuman, y la página de facturación de la documentación lista planes distintos.
+- Sin verificar: las cifras de la prueba del fabricante y su afirmación de que caben 500 agentes en un servidor económico, que PromptQuorum no repitió, y los recuentos de usuarios de redes sociales citados en el sitio del fabricante.
+- Sin verificar: la telemetría y la analítica dentro de la app. La política de privacidad menciona la supervisión operativa como medida de seguridad y dice que el servicio no realiza supervisión del sistema en segundo plano; ni ella ni la documentación de privacidad nombran telemetría ni analítica de 
+- Sin verificar: dónde se guarda la memoria. Las preguntas frecuentes del sitio y la documentación de privacidad difieren (véase Privacidad y flujo de datos).
+- El README del fabricante incluye su propia tabla comparativa con Claude Code, Codex, OpenClaw y Hermes Agent; esas cifras proceden de la prueba de diez tareas del fabricante y PromptQuorum no las repitió.
+- Según la documentación, puede usar Ollama, LM Studio, MLX o un servidor local compatible con OpenAI, y el modo de privacidad local_only mantiene la inferencia en el dispositivo. El entorno lo instalas tú y los modelos los descargas tú, la voz a texto no está cubierta por local_only, y local_only exi
+- El software es GPL-3.0 y el fabricante lo llama gratuito. La ruta gestionada se apoya en servicios de TinyHumans; la página de precios lista planes de créditos desde $20 al mes y no menciona OpenHuman, y puedes conectar tus propios proveedores en su lugar.
+- ¿Dónde guarda OpenHuman su memoria?
+- Las fuentes difieren. Las preguntas frecuentes del sitio dicen que en tu equipo; la documentación de privacidad dice que en CortexDB, alojado por TinyHumans o en un punto final que elijas, y no en una base de datos de tu equipo. Con el modo de privacidad local_only, la documentación exige que ese pu
+- No como producto distribuido. La documentación describe un acompañante para iOS que llega a tu OpenHuman de escritorio mediante emparejamiento por código QR, y lo califica de experimental y no distribuido.
+- ¿Qué dice el fabricante sobre el script de instalación?
+- Según INSTALL.md, el script comprueba el SHA-256 del archivo que descarga, pero él mismo no está firmado; aconseja leerlo antes o ejecutarlo con --dry-run. Los instaladores normales son la alternativa.
+- Sobre el papel cubre mucho: instaladores para los tres sistemas de escritorio, modelos locales y en la nube, MCP, una puerta de aprobación y un modo de privacidad. El desarrollo es activo, con una versión el 9 de octubre de 2026 y un commit el 15 de diciembre de 2026.
+- Las contrapartidas son reales. La ruta por defecto usa servicios alojados, el sitio y la documentación del fabricante discrepan sobre dónde se guarda la memoria, la voz a texto queda fuera del modo de privacidad, no está claro qué precio se aplica a la ruta gestionada, y las cifras de velocidad y co
+- [Sitio web de OpenHuman](https://tinyhumans.ai/openhuman) — descripción del fabricante, preguntas frecuentes y página de descarga, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub de OpenHuman](https://github.com/tinyhumansai/openhuman) — licencia, último commit y README, leído el 23 de diciembre de 2026.
+- [Versión v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — última versión, fecha y archivos de instalación, leído el 23 de diciembre de 2026.
+- [Documentación de primeros pasos](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — instalación, primer arranque, recomendación de RAM, leído el 23 de diciembre de 2026.
+- [Documentación del modo de privacidad](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — qué restringe local_only y qué no, leído el 23 de diciembre de 2026.
+- [Documentación de modelos locales y con clave propia](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — entornos y proveedores admitidos, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://tinyhumans.ai/privacy) — nombre de la empresa, dirección, afirmaciones de retención, leído el 23 de diciembre de 2026.
+- [Términos del servicio](https://tinyhumans.ai/terms) — nombre de la empresa y dirección, leído el 23 de diciembre de 2026.
+- [Precios de TinyHumans](https://tinyhumans.ai/pricing) — planes de créditos y condiciones de reembolso, sin precios de OpenHuman, leído el 23 de diciembre de 2026.
+- [Documentación de privacidad y seguridad](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — dónde se guarda la memoria, custodia de tokens, declaración sobre entrenamiento, borrado, leído el 23 de diciembre de 2026.
+- [Documentación de memoria](https://tinyhumans.gitbook.io/openhuman/features/memory) — motores de memoria, CortexDB y el caso sin sesión iniciada, leído el 23 de diciembre de 2026.
+- [Documentación de facturación y uso](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — la tabla de planes de la documentación, leído el 23 de diciembre de 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — rutas de instalación, comprobación de la suma de verificación y aviso de script sin firmar, leído el 23 de diciembre de 2026.
+- [Documentación de canales](https://tinyhumans.gitbook.io/openhuman/features/channels) — proveedores de canales y valor por defecto de la lista de remitentes, leído el 23 de diciembre de 2026.
+- [Documentación del acompañante para iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — estado del cliente móvil, leído el 23 de diciembre de 2026.
+- [Archivos de idioma de la interfaz](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 archivos de idioma en el repositorio, leído el 23 de diciembre de 2026.
+- Avis sur OpenHuman : agent IA de bureau open source avec mémoire intégrée
+- Avis sur OpenHuman : agent IA open source avec mémoire
+- OpenHuman est un agent IA de bureau open source (GPL-3.0) de TinyHumans pour macOS, Windows et Linux. Il associe mémoire intégrée, intégrations d\'applications, serveurs MCP et skills, et peut utiliser des modèles locaux ou des modèles cloud. Cet avis s\'appuie sur le site de l\'éditeur, le dépôt Gi
+- OpenHuman est un agent IA de bureau GPL-3.0 avec mémoire, 119 intégrations, MCP et modèles locaux via Ollama. Confidentialité et prix, d\'après la doc.
+- **OpenHuman est un agent IA de bureau GPL-3.0 avec mémoire, MCP et skills ; son README le dit en bêta précoce.** Selon sa documentation, lue le 23 décembre 2026, la mémoire est stockée dans CortexDB, hébergé par TinyHumans ou sur votre propre point d\'accès.
+- Licence GPL-3.0 ; l\'éditeur qualifie le logiciel de gratuit. La page de tarifs liste des forfaits de crédits payants et ne nomme pas OpenHuman.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Un téléchargement classique existe pour chaque système de bureau ; selon l\'INSTALL.md de l\'éditeur, les scripts d\'installation curl et PowerShell vérifient le fichier téléchargé, mais ne sont pas signés eux-mêmes.
+- Le site de l\'éditeur et sa documentation décrivent différemment l\'emplacement de la mémoire : la FAQ du site dit sur votre machine ; la documentation de confidentialité dit dans CortexDB, pas dans une base de données sur votre machine.
+- L\'application est éditée par Tiny Human Intelligence Inc (TinyHumans) ; sa politique de confidentialité indique une adresse dans le Delaware, aux États-Unis. Le dépôt GitHub est sous licence GPL-3.0. La version 0.64.15, publiée le 9 octobre 2026, reste la dernière version GitHub, et la branche prin
+- Le README ajoute d\'autres affirmations de l\'éditeur que PromptQuorum n\'a pas testées : 500 agents tiendraient sur un serveur économique, et un petit modèle nommé Jev trouverait le bon outil parmi 1 215 plus souvent qu\'une recherche par mots-clés (86,8 % contre 70,5 %).
+- Selon INSTALL.md, le script d\'installation compare le SHA-256 du fichier téléchargé à la somme de contrôle que GitHub publie pour la version ; le script lui-même n\'est pas signé, et le fichier conseille de le lire d\'abord ou de l\'exécuter avec --dry-run. Un cask Homebrew existe aussi et peut acc
+- curl (macOS/Linux) ou PowerShell ; script non signé
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (peut être en retard)
+- Le premier écran de l\'application est un écran de connexion. La documentation ne dit pas si vous pouvez l\'ignorer, et précise que la mémoire est désactivée si vous êtes déconnecté et sans clé CortexDB.
+- Mémoire intégrée sur les fichiers, dépôts, flux et applications, rappelée avant chaque tour avec des citations ; le moteur TinyHumans ou votre propre CortexDB se choisit dans les réglages.
+- Canaux de messagerie comme interfaces de l\'agent : la documentation liste 15 fournisseurs, dont 14 livrés par défaut, et l\'application propose un assistant de configuration pour huit d\'entre eux, dont Telegram, Discord, iMessage et la messagerie électronique.
+- Compression des gros résultats d\'outils avant que le modèle ne les lise, et un petit modèle de recherche d\'outils nommé Jev (README ; les chiffres sont ceux de l\'éditeur).
+- Fichiers de langue de l\'interface pour 16 langues, dont l\'allemand, le français, l\'espagnol, le japonais, le coréen, le portugais, le chinois et l\'arabe, dans le dossier app/src/lib/i18n du dépôt (lu le 23 décembre 2026).
+- Selon la documentation, la configuration par défaut d\'OpenHuman utilise des services hébergés par OpenHuman pour la connexion, le routage de modèles, OAuth, les appels d\'outils et la recherche web. À l\'intégration, vous pouvez à la place renseigner vos propres clés de modèle, de recherche, d\'emb
+- L\'emplacement de la mémoire est décrit de façon contradictoire. La FAQ du site dit que la mémoire construite sur vous vit sur votre machine et que les appels de modèle partent vers le fournisseur que vous indiquez. La documentation de confidentialité dit que les éléments de mémoire sont stockés dan
+- Selon la documentation, la déconnexion ne supprime pas la mémoire stockée ; un appel d\'effacement total supprime tout ce que détient le moteur choisi, et vous pouvez oublier des éléments isolés ou toute une source.
+- Le mode confidentialité a trois valeurs ; selon la documentation, seule local_only restreint quelque chose aujourd\'hui. Elle refuse les fournisseurs de chat externes et bloque les outils réseau, la recherche web, les intégrations et les embeddings cloud, et une requête vers un environnement qui ne 
+- La politique de confidentialité de l\'éditeur, mise à jour le 14 octobre 2026, dit que le service est conçu autour d\'une rétention nulle par défaut, que les données temporaires de tâche sont supprimées sous 30 jours au maximum, que les informations personnelles ne sont ni vendues ni louées et que l
+- Les canaux ont une valeur par défaut à contrôler : selon la documentation, une liste allowed_senders vide dans config.toml refuse tout le monde, mais un champ laissé vide dans l\'écran des connexions devient un joker qui autorise n\'importe quel expéditeur.
+- **Le logiciel OpenHuman est sous GPL-3.0 ; la page de tarifs de l\'éditeur vend des crédits pour des services hébergés et ne nomme pas OpenHuman.**
+- Selon [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), lue le 23 décembre 2026, tous les forfaits sont des crédits : Basic coûte $20 par mois ou $200 par an avec $21 de crédits par mois, Pro $200 par mois ou $2 000 par an avec $210, Enterprise est sur mesure, et les recharges à l\'usage comme
+- La page de facturation de la documentation d\'OpenHuman, lue le même jour, liste d\'autres forfaits : Free, Basic à $19,99 par mois ou $199 par an et Pro à $199,99 par mois ou $1 799,99 par an, avec des tarifs par appel réduits au lieu de crédits. PromptQuorum n\'a pas pu établir quelle page fait fo
+- La page de tarifs dit que toutes les ventes sont définitives et que les paiements d\'abonnement et les achats de crédits ne sont pas remboursables, y compris pour les périodes de facturation partielles et les crédits inutilisés ; vous pouvez résilier pour arrêter les prélèvements futurs. PromptQuoru
+- $20/mois ou $200/an ; $21 de crédits/mois
+- $200/mois ou $2 000/an ; $210 de crédits/mois
+- Sur mesure (contacter les ventes)
+- Recharges dès $5, sans abonnement
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Non vérifié : quel tarif s\'applique à la voie gérée TinyHumans pour OpenHuman. La page de tarifs liste des forfaits de crédits et ne mentionne pas OpenHuman, et la page de facturation de la documentation liste d\'autres forfaits.
+- Non vérifié : les chiffres du banc d\'essai de l\'éditeur et son affirmation selon laquelle 500 agents tiendraient sur un serveur économique, que PromptQuorum n\'a pas reproduits, ainsi que les nombres d\'utilisateurs de réseaux sociaux cités sur le site de l\'éditeur.
+- Non vérifié : la télémétrie et les analyses dans l\'application. La politique de confidentialité mentionne la surveillance opérationnelle comme mesure de sécurité et dit que le service n\'effectue pas de surveillance du système en arrière-plan ; ni elle ni la documentation de confidentialité ne nomm
+- Non vérifié : où la mémoire est stockée. La FAQ du site et la documentation de confidentialité divergent (voir Confidentialité et flux de données).
+- Le README de l\'éditeur contient son propre tableau comparatif avec Claude Code, Codex, OpenClaw et Hermes Agent ; ces chiffres proviennent du banc d\'essai de dix tâches de l\'éditeur et PromptQuorum ne les a pas reproduits.
+- Selon la documentation, il peut utiliser Ollama, LM Studio, MLX ou un serveur local compatible OpenAI, et le mode confidentialité local_only garde l\'inférence sur l\'appareil. Vous installez vous-même l\'environnement et téléchargez les modèles, la reconnaissance vocale n\'est pas couverte par loca
+- Le logiciel est sous GPL-3.0 et l\'éditeur le qualifie de gratuit. La voie gérée s\'appuie sur des services TinyHumans ; la page de tarifs liste des forfaits de crédits à partir de $20 par mois et ne nomme pas OpenHuman, et vous pouvez brancher vos propres fournisseurs à la place.
+- Où OpenHuman stocke-t-il sa mémoire ?
+- Les sources divergent. La FAQ du site dit sur votre machine ; la documentation de confidentialité dit dans CortexDB, hébergé par TinyHumans ou sur un point d\'accès de votre choix, et non dans une base de données sur votre machine. Sous le mode confidentialité local_only, la documentation exige que 
+- Existe-t-il une application mobile ?
+- Pas comme produit livré. La documentation décrit un compagnon iOS qui joint votre OpenHuman de bureau par appairage de code QR, et le qualifie d\'expérimental et non livré.
+- Que dit l\'éditeur du script d\'installation ?
+- Selon INSTALL.md, le script compare le SHA-256 du fichier téléchargé, mais n\'est pas signé lui-même ; il conseille de le lire d\'abord ou de l\'exécuter avec --dry-run. Les installateurs classiques en sont l\'alternative.
+- Sur le papier, il couvre beaucoup : des installateurs pour les trois systèmes de bureau, des modèles locaux et cloud, MCP, une barrière d\'approbation et un mode confidentialité. Le développement est actif, avec une version le 9 octobre 2026 et un commit le 15 décembre 2026.
+- Les compromis sont réels. La voie par défaut utilise des services hébergés, le site de l\'éditeur et sa documentation divergent sur l\'emplacement de la mémoire, la reconnaissance vocale reste hors du mode confidentialité, le tarif applicable à la voie gérée n\'est pas clair, et les chiffres de vite
+- [Site web d\'OpenHuman](https://tinyhumans.ai/openhuman) — description de l\'éditeur, FAQ et page de téléchargement, lu le 23 décembre 2026.
+- [Dépôt GitHub d\'OpenHuman](https://github.com/tinyhumansai/openhuman) — licence, dernier commit et README, lu le 23 décembre 2026.
+- [Version v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — dernière version, date et fichiers d\'installation, lu le 23 décembre 2026.
+- [Documentation de prise en main](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — installation, premier lancement, recommandation de RAM, lu le 23 décembre 2026.
+- [Documentation du mode confidentialité](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — ce que local_only restreint et ce qu\'il ne couvre pas, lu le 23 décembre 2026.
+- [Documentation des modèles locaux et à clé personnelle](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — environnements et fournisseurs pris en charge, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://tinyhumans.ai/privacy) — nom de l\'entreprise, adresse, déclarations de rétention, lu le 23 décembre 2026.
+- [Conditions d\'utilisation](https://tinyhumans.ai/terms) — nom de l\'entreprise et adresse, lu le 23 décembre 2026.
+- [Tarifs TinyHumans](https://tinyhumans.ai/pricing) — forfaits de crédits et conditions de remboursement, aucun tarif OpenHuman, lu le 23 décembre 2026.
+- [Documentation confidentialité et sécurité](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — stockage de la mémoire, garde des jetons, déclaration sur l\'entraînement, suppression, lu le 23 décembre 2026.
+- [Documentation de la mémoire](https://tinyhumans.gitbook.io/openhuman/features/memory) — moteurs de mémoire, CortexDB et le cas sans connexion, lu le 23 décembre 2026.
+- [Documentation facturation et usage](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — le tableau de forfaits de la documentation, lu le 23 décembre 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — voies d\'installation, contrôle de la somme de contrôle et avertissement sur le script non signé, lu le 23 décembre 2026.
+- [Documentation des canaux](https://tinyhumans.gitbook.io/openhuman/features/channels) — fournisseurs de canaux et valeur par défaut de la liste d\'expéditeurs, lu le 23 décembre 2026.
+- [Documentation du compagnon iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — état du client mobile, lu le 23 décembre 2026.
+- [Fichiers de langue de l\'interface](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 fichiers de langue dans le dépôt, lu le 23 décembre 2026.
+- [Avis sur OpenClaw](/fr/power-local-llm/openclaw-review) — Passerelle d'agents open source.
+- [Avis sur Hermes Agent](/fr/power-local-llm/hermes-agent-review) — Agent auto-hébergé avec mémoire persistante.
+- [Avis sur Agent Zero](/fr/power-local-llm/agent-zero-review) — Agent autonome minimal capable de programmer.
+- [Avis sur Nanobot](/fr/power-local-llm/nanobot-review) — Agent personnel auto-hébergé avec outils MCP.
+- OpenHumanは、TinyHumansが提供するオープンソース（GPL-3.0）のデスクトップAIエージェントで、macOS、Windows、Linuxに対応します。内蔵メモリ、アプリ連携、MCPサーバー、スキルを備え、ローカルモデルとクラウドモデルのどちらも使えます。このレビューは、提供元のウェブサイト、GitHubリポジトリ、ドキュメントを2026年12月23日に読み取った内容に基づいています。PromptQuorumはこのアプリを実際には試していません。
+- OpenHumanはGPL-3.0のデスクトップAIエージェント。メモリ、119のアプリ連携、MCP、Ollama経由のローカルモデルに対応。ドキュメントに基づきプライバシーと料金を整理。
+- **OpenHumanは、macOS、Windows、Linux向けのGPL-3.0のデスクトップAIエージェントで、メモリ、アプリ連携、MCP、スキルを備え、READMEは初期ベータとしています。** 2026年12月23日に読み取ったドキュメントによると、メモリはCortexDBに保存され、TinyHumansのホスト型か、指定したエンドポイントに置かれます。
+- GPL-3.0で、提供元は無料としています。料金ページは有料のクレジットプランを載せており、OpenHumanには触れていません。
+- 各デスクトップOS向けに通常のダウンロードがあります。提供元のINSTALL.mdによると、curlとPowerShellのインストールスクリプトはダウンロードを検証しますが、スクリプト自体は署名されていません。
+- 提供元のサイトとドキュメントは、メモリの保存場所の説明が異なります。サイトのFAQはご自身のマシン上と述べ、プライバシーのドキュメントはマシン上のデータベースではなくCortexDBと述べています。
+- このアプリはTiny Human Intelligence Inc（TinyHumans）が提供しており、プライバシーポリシーには米国デラウェア州の住所が記載されています。GitHubリポジトリのライセンスはGPL-3.0です。2026年10月9日に公開されたバージョン0.64.15が最新のGitHubリリースで、メインブランチの最新コミットは2026年12月15日です（GitHub API、2026年12月23日に読み取った）。開発は継続しており、放置プロジェクトの警告は該当しません。
+- READMEには、PromptQuorumが試していない提供元の主張がほかにもあります。500のエージェントを低コストのサーバー1台に収められること、Jevという小型モデルが1,215のツールから適切なものを見つける率がキーワード検索より高いこと（86.8%対70.5%）です。
+- INSTALL.mdによると、インストールスクリプトはダウンロードしたファイルのSHA-256を、GitHubがリリースに公開しているチェックサムと照合します。スクリプト自体は署名されておらず、先に読むか--dry-runで実行するよう勧められています。Homebrewのcaskもありますが、最新版より遅れることがあります。
+- curl（macOS/Linux）またはPowerShell。スクリプトは署名なし
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman（遅れる場合あり）
+- アプリの最初の画面はサインイン画面です。スキップできるかどうかはドキュメントに記載がなく、サインインしておらずCortexDBキーもない場合はメモリがオフになると述べています。
+- ファイル、リポジトリ、フィード、アプリを対象にした内蔵メモリ。毎ターンの前に出典付きで呼び出され、設定でTinyHumansのエンジンまたはご自身のCortexDBを選べます。
+- エージェントのフロントエンドとなるメッセージングチャンネル。ドキュメントは15のプロバイダー（うち14が標準搭載）を挙げ、アプリにはTelegram、Discord、iMessage、メールなど8つの設定画面があります。
+- 大きなツール結果をモデルが読む前に圧縮する機能と、Jevという小型のツール検索モデル（README。数値は提供元のもの）。
+- 16言語分のインターフェース言語ファイル。日本語、韓国語、ドイツ語、フランス語、スペイン語、ポルトガル語、中国語、アラビア語を含み、リポジトリのapp/src/lib/i18nフォルダにあります（2026年12月23日に読み取った）。
+- ドキュメントによると、標準設定ではサインイン、モデルルーティング、OAuth、ツール呼び出し、ウェブ検索にOpenHuman提供のホスト型サービスを使います。初期設定では、代わりにご自身のモデル、検索、埋め込み、コネクタのキーを設定することもできます。プライバシーのドキュメントは、バックエンドが連携のリクエストを仲介するため、アプリ本体がサードパーティのAPIを直接呼び出すことはないと付け加えています。
+- メモリの保存場所の説明は食い違っています。サイトのFAQは、アプリが構築するユーザーに関するメモリはご自身のマシン上にあり、モデル呼び出しは指定したプロバイダーに送られると述べています。プライバシーのドキュメントは、メモリ項目はマシン上のデータベースではなくCortexDBに保存され、TinyHumansのホスト型か指定したCortexDBエンドポイントに置かれ、ワークスペースのファイル、設定、音声バッファはローカルに残ると述べています。プライバシーモードのドキュメントは、local_onlyでは同じコンピューター上のCortexDBエンドポイントが必要だと述べています。PromptQuoru
+- ドキュメントによると、サインアウトしても保存済みのメモリは削除されません。全消去の呼び出しは選んだエンジンが保持するすべてを削除し、個々の項目やソース全体だけを忘れさせることもできます。
+- プライバシーモードには3つの値があり、ドキュメントによると現時点で制限が働くのはlocal_onlyだけです。外部のチャットプロバイダーを拒否し、ネットワークツール、ウェブ検索、連携、クラウド埋め込みをブロックします。起動していないランタイムへのリクエストは、クラウドに切り替わらず失敗します。ドキュメントは音声認識が対象外だと述べており、音声コンポーネントを無効にしない限り、音声入力はホスト型プロキシまたは設定したプロバイダーに送られます。
+- 2026年10月14日に更新された提供元のプライバシーポリシーは、サービスが既定でデータを保持しない設計であること、一時的なタスクデータは最長30日以内に削除されること、個人情報を販売も貸与もしないこと、バックグラウンドのシステム監視を行わないことを述べています。プライバシーのドキュメントは、会話とメモリがAIモデルの学習に使われることはないと述べています。ポリシーはモデルプロバイダーの名前を挙げていません。PromptQuorumはこれらの記述を監査していません。
+- チャンネルには注意が必要な初期値があります。ドキュメントによると、config.tomlのallowed_sendersが空なら全員が拒否されますが、接続画面で空欄のままにするとワイルドカードになり、あらゆる送信者が許可されます。
+- **OpenHumanのソフトウェアはGPL-3.0です。提供元の料金ページが販売しているのはホスト型サービス向けのクレジットで、OpenHumanには触れていません。**
+- 2026年12月23日に読み取った[tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)によると、すべてのプランはクレジット制です。Basicは月額$20または年額$200で毎月$21分のクレジット、Proは月額$200または年額$2,000で$210分、Enterpriseは個別見積もりで、従量課金のチャージは$5からです。クレジットはOpenCompany、Medulla、APIで使え、ソフトウェア自体はオープンソースで無料だと述べています。OpenHumanの管理型ルートにどの料金が当てはまるかは書かれていません。
+- 同じ日に読み取ったOpenHumanドキュメントの課金ページは、別のプランを載せています。Free、月額$19.99または年額$199のBasic、月額$199.99または年額$1,799.99のProで、クレジットではなく呼び出しごとの割引料金です。PromptQuorumは、どちらのページが正しいかを判断できませんでした。支払う前に提供元で現在の料金を確認してください。
+- 料金ページは、すべての販売は最終であり、サブスクリプションの支払いとクレジットの購入は、途中の請求期間や未使用のクレジットを含めて返金できないと述べています。解約すれば以降の請求は止まります。PromptQuorumはこの条件を読み取っただけで、試していません。
+- 月$200または年$2,000。月$210分のクレジット
+- 未確認：OpenHumanの管理型TinyHumansルートにどの料金が当てはまるか。料金ページはクレジットプランを載せていてOpenHumanには触れておらず、ドキュメントの課金ページは別のプランを載せています。
+- 未確認：提供元のベンチマーク数値と、500のエージェントを低コストのサーバー1台に収められるという主張（PromptQuorumは再現していません）、および提供元サイトに引用されているSNS上のユーザー数。
+- 未確認：アプリ内のテレメトリと分析。プライバシーポリシーは運用上の監視をセキュリティ対策として挙げ、バックグラウンドのシステム監視は行わないと述べていますが、ポリシーもプライバシーのドキュメントも、アプリのテレメトリや分析には触れていません。
+- 未確認：メモリの保存場所。サイトのFAQとプライバシーのドキュメントの記述が食い違っています（プライバシーとデータの流れを参照）。
+- 提供元のREADMEには、Claude Code、Codex、OpenClaw、Hermes Agentとの独自の比較表があります。その数値は提供元の10タスクのベンチマークによるもので、PromptQuorumは再現していません。
+- ドキュメントによると、Ollama、LM Studio、MLX、またはOpenAI互換のローカルサーバーを使え、プライバシーモードのlocal_onlyで推論を端末内にとどめられます。ランタイムのインストールとモデルの取得はご自身で行い、音声認識はlocal_onlyの対象外で、local_onlyでは同じコンピューター上のCortexDBエンドポイントでのメモリが必要です。
+- ソフトウェアはGPL-3.0で、提供元は無料としています。管理型ルートはTinyHumansのサービスに依存します。料金ページは月額$20からのクレジットプランを載せていてOpenHumanには触れておらず、代わりにご自身のプロバイダーを使うこともできます。
+- 情報源の記述は食い違っています。サイトのFAQはご自身のマシン上と述べ、プライバシーのドキュメントは、マシン上のデータベースではなく、TinyHumansのホスト型または指定したエンドポイントのCortexDBと述べています。プライバシーモードのlocal_onlyでは、ドキュメントはそのエンドポイントが同じコンピューター上にあることを求めています。
+- 提供される製品としてはありません。ドキュメントは、QRコードのペアリングでデスクトップのOpenHumanに接続するiOSコンパニオンを説明し、実験的で提供されていないと述べています。
+- 提供元はインストールスクリプトについて何と述べていますか？
+- INSTALL.mdによると、スクリプトはダウンロードしたファイルのSHA-256を検証しますが、スクリプト自体は署名されていません。先に読むか--dry-runで実行するよう勧めています。通常のインストーラーが代わりの手段です。
+- 紙の上では多くをカバーしています。3つのデスクトップOS向けのインストーラー、ローカルとクラウドのモデル、MCP、承認ゲート、プライバシーモードです。開発は活発で、2026年10月9日にリリース、2026年12月15日にコミットがありました。
+- トレードオフは現実的です。既定のルートはホスト型サービスを使い、提供元のサイトとドキュメントはメモリの保存場所で食い違い、音声認識はプライバシーモードの対象外で、管理型ルートに当てはまる料金は不明で、速度とコストの数値は提供元自身のものです。PromptQuorumはこのアプリを試していません。まず機微でないアカウントで試し、実データを接続する前にローカルモデルと承認を設定してください。
+- [OpenHumanのウェブサイト](https://tinyhumans.ai/openhuman) — 提供元の説明、FAQ、ダウンロードページ。2026年12月23日に読み取った。
+- [OpenHumanのGitHubリポジトリ](https://github.com/tinyhumansai/openhuman) — ライセンス、最新コミット、README。2026年12月23日に読み取った。
+- [リリースv0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — 最新リリース、日付、インストールファイル。2026年12月23日に読み取った。
+- [はじめにのドキュメント](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — インストール、初回起動、推奨RAM。2026年12月23日に読み取った。
+- [プライバシーモードのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — local_onlyが制限するものとしないもの。2026年12月23日に読み取った。
+- [ローカルモデルとBYOKのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — 対応するランタイムとプロバイダー。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://tinyhumans.ai/privacy) — 会社名、住所、保持に関する記述。2026年12月23日に読み取った。
+- [利用規約](https://tinyhumans.ai/terms) — 会社名と住所。2026年12月23日に読み取った。
+- [TinyHumansの料金](https://tinyhumans.ai/pricing) — クレジットプランと返金条件。OpenHumanの料金は記載なし。2026年12月23日に読み取った。
+- [プライバシーとセキュリティのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — メモリの保存場所、トークンの扱い、学習に関する記述、削除。2026年12月23日に読み取った。
+- [メモリのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/memory) — メモリエンジン、CortexDB、サインインしていない場合。2026年12月23日に読み取った。
+- [課金と利用のドキュメント](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — ドキュメント側のプラン表。2026年12月23日に読み取った。
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — インストール方法、チェックサム検証、署名なしスクリプトの注意。2026年12月23日に読み取った。
+- [チャンネルのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/channels) — チャンネルのプロバイダーと送信者リストの初期値。2026年12月23日に読み取った。
+- [iOSコンパニオンのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — モバイルクライアントの状況。2026年12月23日に読み取った。
+- [インターフェース言語ファイル](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — リポジトリ内の16の言語ファイル。2026年12月23日に読み取った。
+- O OpenHuman é um agente de IA de desktop de código aberto (GPL-3.0) da TinyHumans para macOS, Windows e Linux. Ele reúne memória integrada, integrações com apps, servidores MCP e skills e pode usar modelos locais ou modelos na nuvem. Esta análise se baseia no site do fabricante, no repositório do Gi
+- O OpenHuman é um agente de IA de desktop GPL-3.0 com memória, 119 integrações, MCP e modelos locais via Ollama. Privacidade e preços, pela documentação.
+- **O OpenHuman é um agente de IA de desktop GPL-3.0 com memória, MCP e skills; o README o classifica como beta inicial.** Segundo a documentação, lida em 23 de dezembro de 2026, a memória fica no CortexDB, hospedado pela TinyHumans ou em um endpoint próprio.
+- Licença GPL-3.0; o fabricante chama o software de gratuito. A página de preços lista planos pagos de créditos e não cita o OpenHuman.
+- O que a PromptQuorum não conseguiu verificar
+- Há um download comum para cada sistema de desktop; segundo o INSTALL.md do fabricante, os scripts de instalação com curl e PowerShell verificam o download, mas não são assinados.
+- O site e a documentação do fabricante descrevem de modo diferente onde fica a memória: o FAQ do site diz no seu computador; a documentação de privacidade diz no CortexDB, e não em um banco de dados no seu computador.
+- O app é publicado pela Tiny Human Intelligence Inc (TinyHumans); a política de privacidade traz um endereço em Delaware, nos EUA. O repositório do GitHub usa a licença GPL-3.0. A versão 0.64.15, publicada em 9 de outubro de 2026, continua sendo a última versão no GitHub, e o último commit da branch 
+- O README traz outras afirmações do fabricante que a PromptQuorum não testou: 500 agentes caberiam em um servidor barato, e um modelo pequeno chamado Jev acharia a ferramenta certa entre 1.215 mais vezes que uma busca por palavras-chave (86,8% contra 70,5%).
+- Segundo o INSTALL.md, o script de instalação compara o SHA-256 do arquivo baixado com a soma de verificação que o GitHub publica para a versão; o script em si não é assinado, e o arquivo recomenda lê-lo antes ou executá-lo com --dry-run. Também existe um cask do Homebrew, que pode ficar atrás da últ
+- curl (macOS/Linux) ou PowerShell; script não assinado
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (pode atrasar)
+- A primeira tela do app é um login. A documentação não diz se dá para pulá-lo e informa que a memória fica desligada se você não estiver conectado e não tiver uma chave do CortexDB.
+- Memória integrada sobre arquivos, repositórios, feeds e apps, recuperada antes de cada turno com citações; nas configurações, você escolhe o mecanismo da TinyHumans ou o seu próprio CortexDB.
+- Canais de mensagens como interfaces do agente: a documentação lista 15 provedores, 14 deles incluídos por padrão, e o app tem um fluxo de configuração para oito, entre eles Telegram, Discord, iMessage e e-mail.
+- Compressão de resultados grandes de ferramentas antes de o modelo lê-los e um modelo pequeno de busca de ferramentas chamado Jev (README; os números são do fabricante).
+- Arquivos de idioma da interface para 16 idiomas, entre eles alemão, francês, espanhol, japonês, coreano, português, chinês e árabe, na pasta app/src/lib/i18n do repositório (lida em 23 de dezembro de 2026).
+- Segundo a documentação, a configuração padrão do OpenHuman usa serviços hospedados pelo OpenHuman para login, roteamento de modelos, OAuth, chamadas de ferramentas e busca na web. Na configuração inicial, você pode informar em vez disso as suas próprias chaves de modelo, busca, embeddings e conector
+- O local da memória é descrito de formas contraditórias. O FAQ do site diz que a memória construída sobre você fica no seu computador e que as chamadas de modelo vão para o provedor que você indicar. A documentação de privacidade diz que os itens de memória ficam no CortexDB, e não em um banco de dad
+- Segundo a documentação, sair da conta não apaga a memória armazenada; uma chamada de apagar tudo remove o que o mecanismo escolhido guarda, e é possível esquecer itens isolados ou uma fonte inteira.
+- O modo de privacidade tem três valores; segundo a documentação, hoje só local_only restringe algo. Ele recusa provedores de chat externos e bloqueia ferramentas de rede, busca na web, integrações e embeddings na nuvem, e uma requisição a um ambiente que não está rodando falha em vez de passar para a
+- A política de privacidade do fabricante, atualizada em 14 de outubro de 2026, diz que o serviço foi projetado para retenção zero por padrão, que dados temporários de tarefas são apagados em até 30 dias, que informações pessoais não são vendidas nem alugadas e que o serviço não faz monitoramento do s
+- Nos canais, vale conferir o valor padrão: segundo a documentação, uma lista allowed_senders vazia no config.toml recusa todo mundo, mas um campo deixado em branco na tela de conexões vira um curinga que permite qualquer remetente.
+- **O software OpenHuman é GPL-3.0; a página de preços do fabricante vende créditos para serviços hospedados e não cita o OpenHuman.**
+- Segundo [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), lida em 23 de dezembro de 2026, todos os planos são de créditos: o Basic custa $20 por mês ou $200 por ano com $21 em créditos por mês, o Pro $200 por mês ou $2.000 por ano com $210, o Enterprise é sob consulta, e as recargas avulsas co
+- A página de cobrança da documentação do OpenHuman, lida no mesmo dia, lista outros planos: Free, Basic a $19,99 por mês ou $199 por ano e Pro a $199,99 por mês ou $1.799,99 por ano, com tarifas por chamada reduzidas em vez de créditos. A PromptQuorum não conseguiu determinar qual página vale; confir
+- A página de preços diz que todas as vendas são definitivas e que pagamentos de assinatura e compras de créditos não são reembolsáveis, inclusive em períodos de cobrança parciais e créditos não usados; você pode cancelar para interromper cobranças futuras. A PromptQuorum leu essas condições e não as 
+- $20/mês ou $200/ano; $21 em créditos/mês
+- $200/mês ou $2.000/ano; $210 em créditos/mês
+- Sob consulta (falar com vendas)
+- Recargas a partir de $5, sem assinatura
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: qual preço vale para a rota gerenciada da TinyHumans no OpenHuman. A página de preços lista planos de créditos e não cita o OpenHuman, e a página de cobrança da documentação lista outros planos.
+- Não verificado: os números de benchmark do fabricante e a afirmação de que 500 agentes caberiam em um servidor barato, que a PromptQuorum não repetiu, além dos números de usuários de redes sociais citados no site do fabricante.
+- Não verificado: telemetria e análises dentro do app. A política de privacidade cita o monitoramento operacional como medida de segurança e diz que o serviço não faz monitoramento do sistema em segundo plano; nem ela nem a documentação de privacidade mencionam telemetria ou análises do app.
+- Não verificado: onde a memória é armazenada. O FAQ do site e a documentação de privacidade divergem (veja Privacidade e fluxo de dados).
+- O README do fabricante traz uma tabela comparativa própria com Claude Code, Codex, OpenClaw e Hermes Agent; esses números vêm do benchmark de dez tarefas do próprio fabricante, e a PromptQuorum não os repetiu.
+- Segundo a documentação, ele pode usar Ollama, LM Studio, MLX ou um servidor local compatível com a OpenAI, e o modo de privacidade local_only mantém a inferência no dispositivo. Você instala o ambiente e baixa os modelos por conta própria, o reconhecimento de voz fica fora do local_only, e o local_o
+- O software é GPL-3.0, e o fabricante o chama de gratuito. A rota gerenciada depende de serviços da TinyHumans; a página de preços lista planos de créditos a partir de $20 por mês e não cita o OpenHuman, e você pode usar os seus próprios provedores no lugar.
+- Onde o OpenHuman guarda a memória?
+- As fontes divergem. O FAQ do site diz no seu computador; a documentação de privacidade diz no CortexDB, hospedado pela TinyHumans ou em um endpoint que você escolher, e não em um banco de dados no seu computador. No modo de privacidade local_only, a documentação exige que esse endpoint esteja no mes
+- Existe um app para celular?
+- Não como produto lançado. A documentação descreve um app companheiro para iOS que alcança o seu OpenHuman de desktop por pareamento com QR code e o chama de experimental e não lançado.
+- O que o fabricante diz sobre o script de instalação?
+- Segundo o INSTALL.md, o script verifica o SHA-256 do arquivo baixado, mas não é assinado; ele recomenda lê-lo antes ou executá-lo com --dry-run. Os instaladores comuns são a alternativa.
+- No papel, ele cobre muita coisa: instaladores para os três sistemas de desktop, modelos locais e na nuvem, MCP, uma barreira de aprovação e um modo de privacidade. O desenvolvimento é ativo, com uma versão em 9 de outubro de 2026 e um commit em 15 de dezembro de 2026.
+- As trocas são reais. A rota padrão usa serviços hospedados, o site e a documentação do fabricante divergem sobre onde fica a memória, o reconhecimento de voz fica fora do modo de privacidade, o preço da rota gerenciada não está claro, e os números de velocidade e custo são do próprio fabricante. A P
+- [Site do OpenHuman](https://tinyhumans.ai/openhuman) — descrição do fabricante, FAQ e página de download, lido em 23 de dezembro de 2026.
+- [Repositório do OpenHuman no GitHub](https://github.com/tinyhumansai/openhuman) — licença, último commit e README, lido em 23 de dezembro de 2026.
+- [Versão v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — última versão, data e arquivos de instalação, lido em 23 de dezembro de 2026.
+- [Documentação de primeiros passos](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — instalação, primeira execução, RAM recomendada, lido em 23 de dezembro de 2026.
+- [Documentação do modo de privacidade](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — o que o local_only restringe e o que não cobre, lido em 23 de dezembro de 2026.
+- [Documentação de modelos locais e BYOK](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — ambientes e provedores suportados, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://tinyhumans.ai/privacy) — nome da empresa, endereço, declarações de retenção, lido em 23 de dezembro de 2026.
+- [Termos de uso](https://tinyhumans.ai/terms) — nome da empresa e endereço, lido em 23 de dezembro de 2026.
+- [Preços da TinyHumans](https://tinyhumans.ai/pricing) — planos de créditos e regras de reembolso, sem preço do OpenHuman, lido em 23 de dezembro de 2026.
+- [Documentação de privacidade e segurança](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — armazenamento da memória, guarda de tokens, declaração sobre treinamento, exclusão, lido em 23 de dezembro de 2026.
+- [Documentação da memória](https://tinyhumans.gitbook.io/openhuman/features/memory) — mecanismos de memória, CortexDB e o caso sem login, lido em 23 de dezembro de 2026.
+- [Documentação de cobrança e uso](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — a tabela de planos da documentação, lido em 23 de dezembro de 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — caminhos de instalação, verificação da soma e aviso sobre o script não assinado, lido em 23 de dezembro de 2026.
+- [Documentação de canais](https://tinyhumans.gitbook.io/openhuman/features/channels) — provedores de canais e valor padrão da lista de remetentes, lido em 23 de dezembro de 2026.
+- [Documentação do app companheiro para iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — estado do cliente móvel, lido em 23 de dezembro de 2026.
+- [Arquivos de idioma da interface](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 arquivos de idioma no repositório, lido em 23 de dezembro de 2026.
+- OpenHuman 点评：内置记忆的开源桌面 AI 智能体
+- OpenHuman 点评：内置记忆的开源桌面 AI 智能体
+- OpenHuman 是 TinyHumans 推出的开源（GPL-3.0）桌面 AI 智能体，支持 macOS、Windows 和 Linux。它整合了内置记忆、应用集成、MCP 服务器和技能，既可使用本地模型，也可使用云端模型。本点评基于厂商网站、GitHub 仓库及其文档，读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自测试过该应用。
+- OpenHuman 是采用 GPL-3.0 的桌面 AI 智能体，内置记忆，提供 119 个应用集成，支持 MCP，并可通过 Ollama 使用本地模型。基于文档梳理隐私、价格与局限。
+- **OpenHuman 是适用于 macOS、Windows 和 Linux 的 GPL-3.0 桌面 AI 智能体，带有记忆、应用集成、MCP 和技能；其 README 将它标注为早期测试版。** 据其文档（读取于 2026 年 12 月 23 日），记忆保存在 CortexDB 中，由 TinyHumans 托管，或位于您指定的端点。
+- GPL-3.0；厂商称其免费。定价页列出的是付费积分套餐，没有提到 OpenHuman。
+- 每个桌面系统都有常规安装包；据厂商的 INSTALL.md，curl 和 PowerShell 安装脚本会校验下载的文件，但脚本本身没有签名。
+- 厂商网站与文档对记忆的存放位置说法不一：网站 FAQ 称在您自己的电脑上；隐私文档称在 CortexDB 中，而不是在您电脑上的数据库里。
+- 该应用由 Tiny Human Intelligence Inc（TinyHumans）开发，其隐私政策列出了美国特拉华州的地址。GitHub 仓库采用 GPL-3.0 许可。2026 年 10 月 9 日发布的 0.64.15 版仍是 GitHub 上的最新发布，主分支的最近一次提交是 2026 年 12 月 15 日（GitHub API，读取于 2026 年 12 月 23 日），因此开发仍在进行，不适用项目停更警告。
+- README 还有其他厂商说法，PromptQuorum 没有测试：500 个智能体可以放在一台低成本服务器上；名为 Jev 的小模型在 1,215 个工具中找到正确工具的比例高于关键词搜索（86.8% 对 70.5%）。
+- 据 INSTALL.md，安装脚本会把下载文件的 SHA-256 与 GitHub 为该版本公布的校验和比对；脚本本身没有签名，文件建议先阅读脚本，或用 --dry-run 运行。另有 Homebrew cask，可能落后于最新版本。
+- curl（macOS/Linux）或 PowerShell；脚本未签名
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman（可能滞后）
+- 应用的第一个界面是登录界面。文档没有说明能否跳过，并称如果未登录且没有 CortexDB 密钥，记忆会关闭。
+- 覆盖文件、仓库、订阅源和应用的内置记忆，每轮之前连同引用一起调出；可在设置中选择 TinyHumans 引擎或自己的 CortexDB。
+- 消息渠道可作为智能体的前端：文档列出 15 家提供商，其中 14 家默认内置，应用为其中八家提供设置向导，包括 Telegram、Discord、iMessage 和电子邮件。
+- 在模型读取之前压缩大型工具结果，以及名为 Jev 的小型工具搜索模型（README；数字来自厂商）。
+- 16 种语言的界面语言文件，包括德语、法语、西班牙语、日语、韩语、葡萄牙语、中文和阿拉伯语，位于仓库的 app/src/lib/i18n 文件夹（读取于 2026 年 12 月 23 日）。
+- 文档称，默认配置使用 OpenHuman 托管的服务来处理登录、模型路由、OAuth、工具调用和网页搜索。在初始设置中，您也可以改为配置自己的模型、搜索、嵌入和连接器密钥。隐私文档补充说，后端负责代理集成请求，因此应用核心不会直接调用第三方 API。
+- 记忆存放位置的说法互相矛盾。网站 FAQ 称，应用建立的关于您的记忆保存在您的电脑上，模型调用会发往您指定的提供商。隐私文档称，记忆项存放在 CortexDB 中，而不是您电脑上的数据库里，由 TinyHumans 托管或位于您指定的 CortexDB 端点，而工作区文件、设置和音频缓冲区留在本地。隐私模式文档称，local_only 要求 CortexDB 端点在同一台电脑上。PromptQuorum 无法判断哪种说法适用于您的配置。
+- 据文档，退出登录不会删除已存储的记忆；全部清除的调用会删除所选引擎持有的全部内容，也可以只忘掉单个条目或整个来源。
+- 隐私模式有三个取值；据文档，目前只有 local_only 会带来限制。它会拒绝外部聊天提供商，并阻止网络工具、网页搜索、集成和云端嵌入；对未运行的运行环境发出的请求会失败，而不会转到云端。文档称语音转文字不在其范围内，因此除非您关闭语音组件，语音输入会发往托管代理或您配置的提供商。
+- 厂商的隐私政策（2026 年 10 月 14 日更新）称，该服务默认按零留存设计，临时任务数据最迟在 30 天内删除，个人信息不会被出售或出租，服务不进行后台系统监控。隐私文档称，对话和记忆从不用于训练 AI 模型。政策没有点名模型提供商。PromptQuorum 没有审计这些说法。
+- 渠道有一个值得检查的默认值：据文档，config.toml 中 allowed_senders 为空会拒绝所有人，但在连接界面把该字段留空会变成通配符，允许任何发送者。
+- **OpenHuman 软件采用 GPL-3.0；厂商的定价页销售的是托管服务的积分，没有提到 OpenHuman。**
+- 据 [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)（读取于 2026 年 12 月 23 日），所有套餐都按积分计：Basic 每月 $20 或每年 $200，每月含 $21 积分；Pro 每月 $200 或每年 $2,000，含 $210；Enterprise 为定制；按量充值从 $5 起。该页称积分可用于 OpenCompany、Medulla 或 API，软件本身开源且免费。它没有说明 OpenHuman 的托管路线适用哪种价格。
+- 同一天读取的 OpenHuman 文档计费页列出了不同的套餐：Free、每月 $19.99 或每年 $199 的 Basic，以及每月 $199.99 或每年 $1,799.99 的 Pro，采用折扣后的按次计费而不是积分。PromptQuorum 无法判断以哪一页为准；付款前请向厂商确认当前价格。
+- 定价页称所有销售均为最终交易，订阅付款和积分购买均不可退款，包括未满的计费周期和未使用的积分；您可以取消订阅以停止后续扣款。PromptQuorum 只是读取了这些条款，没有测试。
+- $200/月或 $2,000/年；每月 $210 积分
+- 未核实：TinyHumans 为 OpenHuman 提供的托管路线适用哪种价格。定价页列出的是积分套餐，没有提到 OpenHuman，而文档计费页列出的是另一组套餐。
+- 未核实：厂商的基准测试数据，以及 500 个智能体可放在一台低成本服务器上的说法（PromptQuorum 没有复现），还有厂商网站引用的社交媒体用户数。
+- 未核实：应用内的遥测和分析。隐私政策把运营监控列为安全措施，并称不进行后台系统监控；政策和隐私文档都没有提到应用的遥测或分析。
+- 未核实：记忆究竟存放在哪里。网站 FAQ 与隐私文档说法不一（见“隐私与数据流向”）。
+- 厂商的 README 有一张自己的对比表，涉及 Claude Code、Codex、OpenClaw 和 Hermes Agent；这些数字来自厂商自己的十项任务基准测试，PromptQuorum 没有复现。
+- 据文档，它可以使用 Ollama、LM Studio、MLX 或兼容 OpenAI 的本地服务器，隐私模式 local_only 会把推理保留在设备上。运行环境和模型都需要您自己安装和拉取，语音转文字不在 local_only 的范围内，而且 local_only 要求记忆位于同一台电脑上的 CortexDB 端点。
+- 软件采用 GPL-3.0，厂商称其免费。托管路线依赖 TinyHumans 的服务；定价页列出每月 $20 起的积分套餐，没有提到 OpenHuman，您也可以改用自己的提供商。
+- 各来源说法不一。网站 FAQ 称在您自己的电脑上；隐私文档称在 CortexDB 中，由 TinyHumans 托管或位于您指定的端点，而不是在您电脑上的数据库里。在隐私模式 local_only 下，文档要求该端点位于同一台电脑上。
+- 作为已发布的产品没有。文档介绍了一个通过二维码配对连接桌面版 OpenHuman 的 iOS 配套应用，并称其为实验性质、尚未发布。
+- 据 INSTALL.md，脚本会校验下载文件的 SHA-256，但脚本本身没有签名；建议先阅读，或用 --dry-run 运行。常规安装包是替代方案。
+- 从纸面上看，它覆盖面很广：三大桌面系统的安装包、本地和云端模型、MCP、审批关卡和隐私模式。开发十分活跃，2026 年 10 月 9 日有发布，2026 年 12 月 15 日有提交。
+- 取舍是实实在在的。默认路线使用托管服务，厂商网站与文档对记忆存放位置说法不一，语音转文字不在隐私模式范围内，托管路线适用的价格不明确，速度和成本数字来自厂商自己。PromptQuorum 没有测试过该应用。请先用不含敏感数据的账号试用，并在连接真实数据之前配置好本地模型和审批。
+- [OpenHuman 网站](https://tinyhumans.ai/openhuman) — 厂商说明、FAQ 和下载页，读取于 2026 年 12 月 23 日。
+- [OpenHuman GitHub 仓库](https://github.com/tinyhumansai/openhuman) — 许可证、最新提交和 README，读取于 2026 年 12 月 23 日。
+- [v0.64.15 发布](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — 最新发布、日期和安装文件，读取于 2026 年 12 月 23 日。
+- [入门文档](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — 安装、首次运行、推荐内存，读取于 2026 年 12 月 23 日。
+- [隐私模式文档](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — local_only 限制什么、不涵盖什么，读取于 2026 年 12 月 23 日。
+- [本地与自带密钥模型文档](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — 支持的运行环境和提供商，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://tinyhumans.ai/privacy) — 公司名称、地址、留存说明，读取于 2026 年 12 月 23 日。
+- [服务条款](https://tinyhumans.ai/terms) — 公司名称和地址，读取于 2026 年 12 月 23 日。
+- [TinyHumans 定价](https://tinyhumans.ai/pricing) — 积分套餐和退款条款，没有 OpenHuman 价格，读取于 2026 年 12 月 23 日。
+- [隐私与安全文档](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — 记忆存储、令牌保管、训练声明、删除，读取于 2026 年 12 月 23 日。
+- [记忆文档](https://tinyhumans.gitbook.io/openhuman/features/memory) — 记忆引擎、CortexDB 以及未登录的情形，读取于 2026 年 12 月 23 日。
+- [计费与用量文档](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — 文档中的套餐表，读取于 2026 年 12 月 23 日。
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — 安装途径、校验和检查以及未签名脚本的提示，读取于 2026 年 12 月 23 日。
+- [渠道文档](https://tinyhumans.gitbook.io/openhuman/features/channels) — 渠道提供商和发送者名单的默认值，读取于 2026 年 12 月 23 日。
+- [iOS 配套应用文档](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — 移动客户端的状态，读取于 2026 年 12 月 23 日。
+- [界面语言文件](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 仓库中的 16 个语言文件，读取于 2026 年 12 月 23 日。
+- [OpenClaw 点评](/zh/power-local-llm/openclaw-review) — 开源智能体网关。
+- [Hermes Agent 点评](/zh/power-local-llm/hermes-agent-review) — 具备持久记忆的自托管智能体。
+- [Agent Zero 点评](/zh/power-local-llm/agent-zero-review) — 具备编程能力的极简自主智能体。
+- [Nanobot 点评](/zh/power-local-llm/nanobot-review) — 带 MCP 工具的自托管个人智能体。
+- مراجعة OpenHuman — وكيل ذكاء اصطناعي مفتوح بذاكرة
+- OpenHuman وكيل ذكاء اصطناعي مفتوح المصدر (GPL-3.0) لسطح المكتب من TinyHumans يعمل على macOS وWindows وLinux. يجمع بين ذاكرة مدمجة وتكاملات مع التطبيقات وخوادم MCP ومهارات، ويمكنه استخدام نماذج محلية أو نماذج سحابية. تستند هذه المراجعة إلى موقع الجهة المطوِّرة ومستودع GitHub ووثائقه، وقد قُرئت في 23 
+- OpenHuman وكيل ذكاء اصطناعي لسطح المكتب بترخيص GPL-3.0 مع ذاكرة و119 تكاملًا ودعم MCP ونماذج محلية عبر Ollama. الخصوصية والأسعار والحدود بحسب الوثائق.
+- **OpenHuman وكيل ذكاء اصطناعي لسطح المكتب بترخيص GPL-3.0 مع ذاكرة وMCP ومهارات؛ ويصفه README بنسخة تجريبية مبكرة.** بحسب وثائقه، التي قُرئت في 23 ديسمبر 2026، تُخزَّن الذاكرة في CortexDB، مستضافًا لدى TinyHumans أو على نقطة نهاية تختارها.
+- ترخيص GPL-3.0؛ وتصفه الجهة المطوِّرة بأنه مجاني. تعرض صفحة الأسعار خطط رصيد مدفوعة ولا تذكر OpenHuman.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- يتوفر تنزيل عادي لكل نظام تشغيل لسطح المكتب؛ وبحسب ملف INSTALL.md لدى الجهة المطوِّرة، يتحقق سكربتا التثبيت بـ curl وPowerShell من الملف المنزَّل، لكنهما غير موقَّعين.
+- يصف موقع الجهة المطوِّرة ووثائقها مكان الذاكرة بشكل مختلف: تقول الأسئلة الشائعة في الموقع إنها على جهازك؛ وتقول وثائق الخصوصية إنها في CortexDB وليست في قاعدة بيانات على جهازك.
+- التطبيق من شركة Tiny Human Intelligence Inc ‏(TinyHumans)، وتذكر سياسة الخصوصية لديها عنوانًا في ولاية ديلاوير بالولايات المتحدة. مستودع GitHub مرخّص بـ GPL-3.0. الإصدار 0.64.15، المنشور في 9 أكتوبر 2026، ما زال أحدث إصدار على GitHub، وآخر commit في الفرع الرئيسي بتاريخ 15 ديسمبر 2026 (واجهة GitHub 
+- يذكر README ادعاءات أخرى للجهة المطوِّرة لم تختبرها PromptQuorum: يمكن تشغيل 500 وكيل على خادم منخفض التكلفة، ويجد نموذج صغير باسم Jev الأداة المناسبة بين 1,215 أداة بنسبة أعلى من البحث بالكلمات المفتاحية (86.8% مقابل 70.5%).
+- بحسب INSTALL.md، يقارن سكربت التثبيت SHA-256 للملف المنزَّل بمجموع التحقق الذي ينشره GitHub للإصدار؛ والسكربت نفسه غير موقَّع، وينصح الملف بقراءته أولًا أو تشغيله بالخيار --dry-run. ويوجد أيضًا cask في Homebrew قد يتأخر عن أحدث إصدار.
+- curl (macOS/Linux) أو PowerShell؛ السكربت غير موقَّع
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (قد يتأخر)
+- الشاشة الأولى في التطبيق هي شاشة تسجيل الدخول. لا تذكر الوثائق ما إذا كان يمكن تخطيها، وتقول إن الذاكرة تتوقف إذا لم تسجّل الدخول ولم يكن لديك مفتاح CortexDB.
+- ذاكرة مدمجة عبر الملفات والمستودعات والخلاصات والتطبيقات، تُستدعى قبل كل دور مع اقتباسات؛ ويمكنك في الإعدادات اختيار محرك TinyHumans أو CortexDB الخاص بك.
+- قنوات مراسلة تعمل واجهات للوكيل: تذكر الوثائق 15 مزوِّدًا، منها 14 مضمَّنة افتراضيًا، وللتطبيق مسار إعداد داخلي لثمانية منها، منها Telegram وDiscord وiMessage والبريد الإلكتروني.
+- ضغط نتائج الأدوات الكبيرة قبل أن يقرأها النموذج، ونموذج صغير للبحث عن الأدوات باسم Jev (README؛ الأرقام من الجهة المطوِّرة).
+- ملفات لغة الواجهة بـ 16 لغة، منها الألمانية والفرنسية والإسبانية واليابانية والكورية والبرتغالية والصينية والعربية، في مجلد app/src/lib/i18n بالمستودع (قُرئ في 23 ديسمبر 2026).
+- تقول الوثائق إن الإعداد الافتراضي يستخدم خدمات OpenHuman المستضافة لتسجيل الدخول وتوجيه النماذج وOAuth واستدعاء الأدوات والبحث في الويب. وفي الإعداد الأولي يمكنك بدلًا من ذلك تحديد مفاتيحك الخاصة للنموذج والبحث والتضمينات والموصِّلات. وتضيف وثائق الخصوصية أن الخادم الخلفي يتوسط في طلبات التكامل، فلا
+- مكان الذاكرة موصوف بشكل متناقض. تقول الأسئلة الشائعة في الموقع إن الذاكرة التي يبنيها التطبيق عنك تبقى على جهازك وإن استدعاءات النموذج تذهب إلى المزوِّد الذي تحدده. وتقول وثائق الخصوصية إن عناصر الذاكرة تُخزَّن في CortexDB وليس في قاعدة بيانات على جهازك، مستضافة لدى TinyHumans أو على نقطة نهاية Cort
+- بحسب الوثائق، لا يحذف تسجيل الخروج الذاكرة المخزَّنة؛ ويزيل استدعاء المسح الكامل كل ما يحتفظ به المحرك المختار، ويمكنك أيضًا نسيان عناصر مفردة أو مصدر كامل.
+- لوضع الخصوصية ثلاث قيم؛ وبحسب الوثائق لا يقيّد شيئًا حاليًا سوى local_only. فهو يرفض مزوِّدي الدردشة الخارجيين ويحجب أدوات الشبكة والبحث في الويب والتكاملات والتضمينات السحابية، ويفشل أي طلب إلى بيئة تشغيل غير شغّالة بدلًا من التحويل إلى السحابة. وتقول الوثائق إن تحويل الكلام إلى نص خارج نطاقه، فيذه
+- تقول سياسة الخصوصية لدى الجهة المطوِّرة، المحدَّثة في 14 أكتوبر 2026، إن الخدمة مصمَّمة على عدم الاحتفاظ بالبيانات افتراضيًا، وإن بيانات المهام المؤقتة تُحذف خلال 30 يومًا كحد أقصى، وإن المعلومات الشخصية لا تُباع ولا تُؤجَّر، وإن الخدمة لا تجري مراقبة للنظام في الخلفية. وتقول وثائق الخصوصية إن المحا
+- في القنوات قيمة افتراضية تستحق المراجعة: بحسب الوثائق، تمنع القائمة الفارغة allowed_senders في config.toml الجميع، لكن ترك الحقل فارغًا في شاشة الاتصالات يتحول إلى رمز عام يسمح لأي مرسل.
+- **برمجية OpenHuman بترخيص GPL-3.0؛ وصفحة أسعار الجهة المطوِّرة تبيع رصيدًا للخدمات المستضافة ولا تذكر OpenHuman.**
+- بحسب [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)، التي قُرئت في 23 ديسمبر 2026، كل الخطط قائمة على الرصيد: خطة Basic بسعر $20 شهريًا أو $200 سنويًا مع رصيد $21 شهريًا، وخطة Pro بسعر $200 شهريًا أو $2,000 سنويًا مع $210، وخطة Enterprise حسب الطلب، وتبدأ إعادة الشحن حسب الاستخدام من $5. وتق
+- وتعرض صفحة الفوترة في وثائق OpenHuman، التي قُرئت في اليوم نفسه، خططًا أخرى: Free، وBasic بسعر $19.99 شهريًا أو $199 سنويًا، وPro بسعر $199.99 شهريًا أو $1,799.99 سنويًا، مع أسعار مخفضة لكل استدعاء بدلًا من الرصيد. لم تستطع PromptQuorum تحديد أي الصفحتين هي المعتمدة؛ فتأكد من السعر الحالي لدى الجهة 
+- تقول صفحة الأسعار إن كل المبيعات نهائية وإن مدفوعات الاشتراك ومشتريات الرصيد غير قابلة للاسترداد، بما في ذلك فترات الفوترة الجزئية والرصيد غير المستخدم؛ ويمكنك الإلغاء لإيقاف الخصومات المستقبلية. قرأت PromptQuorum هذه الشروط ولم تختبرها.
+- $20/شهر أو $200/سنة؛ رصيد $21/شهر
+- $200/شهر أو $2,000/سنة؛ رصيد $210/شهر
+- حسب الطلب (تواصل مع المبيعات)
+- ما لم تتمكن PromptQuorum من التحقق منه
+- لم يُتحقق منه: أي سعر ينطبق على مسار TinyHumans المُدار في OpenHuman. تعرض صفحة الأسعار خطط رصيد ولا تذكر OpenHuman، وتعرض صفحة الفوترة في الوثائق خططًا أخرى.
+- لم يُتحقق منه: أرقام الاختبارات المرجعية لدى الجهة المطوِّرة وادعاء أن 500 وكيل يعملون على خادم منخفض التكلفة (لم تعدها PromptQuorum)، وأعداد مستخدمي وسائل التواصل المقتبسة في موقع الجهة المطوِّرة.
+- لم يُتحقق منه: القياس عن بُعد والتحليلات داخل التطبيق. تذكر سياسة الخصوصية المراقبة التشغيلية إجراءً أمنيًا وتقول إن الخدمة لا تجري مراقبة للنظام في الخلفية؛ ولا هي ولا وثائق الخصوصية تذكر القياس عن بُعد أو التحليلات في التطبيق.
+- لم يُتحقق منه: مكان تخزين الذاكرة. تختلف الأسئلة الشائعة في الموقع عن وثائق الخصوصية (انظر الخصوصية وتدفق البيانات).
+- يتضمن README لدى الجهة المطوِّرة جدول مقارنة خاصًا بها مع Claude Code وCodex وOpenClaw وHermes Agent؛ هذه الأرقام من اختبارها المرجعي من عشر مهام ولم تعدها PromptQuorum.
+- بحسب الوثائق يمكنه استخدام Ollama أو LM Studio أو MLX أو خادم محلي متوافق مع OpenAI، ويُبقي وضع الخصوصية local_only الاستدلال على الجهاز. تثبّت بيئة التشغيل وتسحب النماذج بنفسك، وتحويل الكلام إلى نص غير مشمول بـ local_only، كما يتطلب local_only أن تكون الذاكرة على نقطة نهاية CortexDB في الحاسوب نفسه
+- البرمجية بترخيص GPL-3.0 وتصفها الجهة المطوِّرة بأنها مجانية. يعتمد المسار المُدار على خدمات TinyHumans؛ وتعرض صفحة الأسعار خطط رصيد تبدأ من $20 شهريًا ولا تذكر OpenHuman، ويمكنك بدلًا من ذلك استخدام مزوِّديك الخاصين.
+- أين يخزّن OpenHuman الذاكرة؟
+- تختلف المصادر. تقول الأسئلة الشائعة في الموقع إنها على جهازك؛ وتقول وثائق الخصوصية إنها في CortexDB، مستضافة لدى TinyHumans أو على نقطة نهاية تختارها، وليست في قاعدة بيانات على جهازك. وفي وضع الخصوصية local_only تشترط الوثائق أن تكون نقطة النهاية على الحاسوب نفسه.
+- ليس كمنتج مُطلَق. تصف الوثائق تطبيقًا مرافقًا لنظام iOS يصل إلى OpenHuman على سطح المكتب عبر اقتران رمز QR، وتصفه بأنه تجريبي وغير مُطلَق.
+- ماذا تقول الجهة المطوِّرة عن سكربت التثبيت؟
+- بحسب INSTALL.md، يتحقق السكربت من SHA-256 للملف المنزَّل لكنه غير موقَّع؛ وينصح بقراءته أولًا أو تشغيله بالخيار --dry-run. وتبقى المثبِّتات العادية بديلًا.
+- على الورق يغطي الكثير: مثبّتات لأنظمة سطح المكتب الثلاثة، ونماذج محلية وسحابية، وMCP، وبوابة موافقة، ووضع خصوصية. والتطوير نشط، مع إصدار في 9 أكتوبر 2026 وcommit في 15 ديسمبر 2026.
+- المفاضلات حقيقية. فالمسار الافتراضي يستخدم خدمات مستضافة، ويختلف موقع الجهة المطوِّرة عن وثائقها في مكان الذاكرة، وتحويل الكلام إلى نص خارج وضع الخصوصية، والسعر المنطبق على المسار المُدار غير واضح، وأرقام السرعة والتكلفة من الجهة المطوِّرة نفسها. لم تختبر PromptQuorum التطبيق. جرّبه أولًا بحساب لا ي
+- [موقع OpenHuman](https://tinyhumans.ai/openhuman) — وصف الجهة المطوِّرة والأسئلة الشائعة وصفحة التنزيل، قُرئ في 23 ديسمبر 2026.
+- [مستودع OpenHuman على GitHub](https://github.com/tinyhumansai/openhuman) — الترخيص وآخر commit وREADME، قُرئ في 23 ديسمبر 2026.
+- [الإصدار v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — أحدث إصدار وتاريخه وملفات التثبيت، قُرئ في 23 ديسمبر 2026.
+- [وثائق البدء](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — التثبيت والتشغيل الأول وذاكرة RAM الموصى بها، قُرئ في 23 ديسمبر 2026.
+- [وثائق وضع الخصوصية](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — ما يقيّده local_only وما لا يشمله، قُرئ في 23 ديسمبر 2026.
+- [وثائق النماذج المحلية ومفاتيحك الخاصة](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — بيئات التشغيل والمزوِّدون المدعومون، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://tinyhumans.ai/privacy) — اسم الشركة والعنوان وتصريحات الاحتفاظ، قُرئ في 23 ديسمبر 2026.
+- [شروط الاستخدام](https://tinyhumans.ai/terms) — اسم الشركة والعنوان، قُرئ في 23 ديسمبر 2026.
+- [أسعار TinyHumans](https://tinyhumans.ai/pricing) — خطط الرصيد وشروط الاسترداد دون سعر لـ OpenHuman، قُرئ في 23 ديسمبر 2026.
+- [وثائق الخصوصية والأمان](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — تخزين الذاكرة وحفظ الرموز وتصريح التدريب والحذف، قُرئ في 23 ديسمبر 2026.
+- [وثائق الذاكرة](https://tinyhumans.gitbook.io/openhuman/features/memory) — محركات الذاكرة وCortexDB وحالة عدم تسجيل الدخول، قُرئ في 23 ديسمبر 2026.
+- [وثائق الفوترة والاستخدام](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — جدول الخطط في الوثائق، قُرئ في 23 ديسمبر 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — طرق التثبيت والتحقق من مجموع التحقق وتحذير السكربت غير الموقَّع، قُرئ في 23 ديسمبر 2026.
+- [وثائق القنوات](https://tinyhumans.gitbook.io/openhuman/features/channels) — مزوِّدو القنوات والقيمة الافتراضية لقائمة المرسلين، قُرئ في 23 ديسمبر 2026.
+- [وثائق التطبيق المرافق لنظام iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — حالة عميل الجوال، قُرئ في 23 ديسمبر 2026.
+- [ملفات لغة الواجهة](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 ملف لغة في المستودع، قُرئ في 23 ديسمبر 2026.
+- OpenHuman은 TinyHumans가 만든 오픈소스(GPL-3.0) 데스크톱 AI 에이전트로, macOS, Windows, Linux에서 사용할 수 있습니다. 내장 메모리, 앱 연동, MCP 서버, 스킬을 결합했으며 로컬 모델과 클라우드 모델을 모두 쓸 수 있습니다. 이 리뷰는 제작사 웹사이트, GitHub 저장소, 문서를 2026년 12월 23일에 읽은 내용을 바탕으로 합니다. PromptQuorum은 이 앱을 직접 사용해 보지 않았습니다.
+- OpenHuman은 GPL-3.0 데스크톱 AI 에이전트로 메모리, 119개 앱 연동, MCP, Ollama 로컬 모델을 지원합니다. 문서 기준으로 개인정보, 요금, 한계를 정리했습니다.
+- **OpenHuman은 macOS, Windows, Linux용 GPL-3.0 데스크톱 AI 에이전트로, 메모리, 앱 연동, MCP, 스킬을 갖추었으며 README는 초기 베타라고 밝힙니다.** 2026년 12월 23일에 읽은 문서에 따르면 메모리는 CortexDB에 저장되며, TinyHumans가 호스팅하거나 사용자가 지정한 엔드포인트에 있습니다.
+- GPL-3.0이며 제작사는 무료라고 설명합니다. 가격 페이지에는 유료 크레딧 요금제가 나와 있고 OpenHuman은 언급되지 않습니다.
+- 데스크톱 OS마다 일반 설치 파일이 있습니다. 제작사의 INSTALL.md에 따르면 curl과 PowerShell 설치 스크립트는 내려받은 파일을 검증하지만, 스크립트 자체는 서명되어 있지 않습니다.
+- 제작사의 사이트와 문서는 메모리 저장 위치를 다르게 설명합니다. 사이트 FAQ는 사용자의 컴퓨터라고 하고, 개인정보 문서는 사용자 컴퓨터의 데이터베이스가 아니라 CortexDB라고 합니다.
+- 이 앱은 Tiny Human Intelligence Inc(TinyHumans)가 만들며, 개인정보 처리방침에는 미국 델라웨어주 주소가 적혀 있습니다. GitHub 저장소의 라이선스는 GPL-3.0입니다. 2026년 10월 9일에 공개된 0.64.15 버전이 여전히 GitHub의 최신 릴리스이고, 메인 브랜치의 마지막 커밋은 2026년 12월 15일입니다(GitHub API, 2026년 12월 23일에 읽음). 따라서 개발이 계속되고 있으며 방치 프로젝트 경고는 해당하지 않습니다.
+- README에는 PromptQuorum이 시험하지 않은 제작사 주장이 더 있습니다. 에이전트 500개를 저비용 서버 한 대에 올릴 수 있다는 것, 그리고 Jev라는 소형 모델이 1,215개 도구 중 알맞은 것을 키워드 검색보다 더 자주 찾는다는 것(86.8% 대 70.5%)입니다.
+- INSTALL.md에 따르면 설치 스크립트는 내려받은 파일의 SHA-256을 GitHub가 릴리스에 게시한 체크섬과 대조합니다. 스크립트 자체는 서명되어 있지 않으며, 먼저 읽어 보거나 --dry-run으로 실행하라고 권합니다. Homebrew cask도 있으며 최신 버전보다 늦을 수 있습니다.
+- curl(macOS/Linux) 또는 PowerShell, 스크립트 서명 없음
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman(늦을 수 있음)
+- 앱의 첫 화면은 로그인 화면입니다. 건너뛸 수 있는지는 문서에 나와 있지 않으며, 로그인하지 않았고 CortexDB 키도 없으면 메모리가 꺼진다고 설명합니다.
+- 파일, 저장소, 피드, 앱을 아우르는 내장 메모리로, 매 턴 전에 인용과 함께 호출되며 설정에서 TinyHumans 엔진 또는 직접 운영하는 CortexDB를 고를 수 있습니다.
+- 에이전트의 프런트엔드로 쓰는 메시징 채널. 문서는 제공업체 15개(기본 포함 14개)를 나열하며, 앱은 Telegram, Discord, iMessage, 이메일 등 8개에 설정 화면을 제공합니다.
+- 모델이 읽기 전에 큰 도구 결과를 압축하는 기능과 Jev라는 소형 도구 검색 모델(README, 수치는 제작사 것).
+- 한국어, 일본어, 독일어, 프랑스어, 스페인어, 포르투갈어, 중국어, 아랍어를 포함해 16개 언어의 인터페이스 언어 파일이 저장소의 app/src/lib/i18n 폴더에 있습니다(2026년 12월 23일에 읽음).
+- 문서에 따르면 기본 설정은 로그인, 모델 라우팅, OAuth, 도구 호출, 웹 검색에 OpenHuman이 호스팅하는 서비스를 사용합니다. 초기 설정에서 대신 사용자의 모델, 검색, 임베딩, 커넥터 키를 지정할 수도 있습니다. 개인정보 문서는 백엔드가 연동 요청을 중개하므로 앱 핵심부가 서드파티 API를 직접 호출하지 않는다고 덧붙입니다.
+- 메모리 저장 위치는 서로 어긋나게 설명됩니다. 사이트 FAQ는 앱이 만드는 사용자에 대한 메모리가 사용자의 컴퓨터에 있고, 모델 호출은 사용자가 지정한 제공업체로 간다고 설명합니다. 개인정보 문서는 메모리 항목이 사용자 컴퓨터의 데이터베이스가 아니라 CortexDB에 저장되며 TinyHumans가 호스팅하거나 사용자가 지정한 CortexDB 엔드포인트에 있고, 작업 공간 파일, 설정, 오디오 버퍼는 로컬에 남는다고 설명합니다. 개인정보 보호 모드 문서는 local_only에서는 같은 컴퓨터의 CortexDB 엔드포인트가 필요하다고 
+- 문서에 따르면 로그아웃해도 저장된 메모리는 삭제되지 않습니다. 전체 삭제 호출은 선택한 엔진이 보유한 모든 것을 제거하며, 개별 항목이나 소스 전체만 잊게 할 수도 있습니다.
+- 개인정보 보호 모드에는 세 가지 값이 있으며, 문서에 따르면 현재 제한을 거는 것은 local_only뿐입니다. 외부 채팅 제공업체를 거부하고 네트워크 도구, 웹 검색, 연동, 클라우드 임베딩을 차단하며, 실행 중이지 않은 런타임에 대한 요청은 클라우드로 넘어가지 않고 실패합니다. 문서는 음성 인식이 대상이 아니라고 설명하므로, 음성 구성 요소를 끄지 않으면 음성 입력은 호스팅 프록시 또는 사용자가 설정한 제공업체로 전달됩니다.
+- 2026년 10월 14일에 갱신된 제작사의 개인정보 처리방침은 서비스가 기본적으로 데이터를 보존하지 않도록 설계되었고, 임시 작업 데이터는 최대 30일 이내에 삭제되며, 개인정보를 판매하거나 대여하지 않고, 백그라운드 시스템 모니터링을 하지 않는다고 밝힙니다. 개인정보 문서는 대화와 메모리가 AI 모델 학습에 쓰이지 않는다고 설명합니다. 방침은 모델 제공업체의 이름을 언급하지 않습니다. PromptQuorum은 이러한 진술을 감사하지 않았습니다.
+- 채널에는 살펴볼 기본값이 있습니다. 문서에 따르면 config.toml의 allowed_senders가 비어 있으면 모두 거부되지만, 연결 화면에서 칸을 비워 두면 와일드카드가 되어 모든 발신자가 허용됩니다.
+- **OpenHuman 소프트웨어는 GPL-3.0이며, 제작사의 가격 페이지는 호스팅 서비스용 크레딧을 판매하고 OpenHuman은 언급하지 않습니다.**
+- 2026년 12월 23일에 읽은 [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)에 따르면 모든 요금제는 크레딧 방식입니다. Basic은 월 $20 또는 연 $200에 월 $21어치 크레딧, Pro는 월 $200 또는 연 $2,000에 $210어치, Enterprise는 맞춤이며, 사용량 기반 충전은 $5부터입니다. 페이지는 크레딧을 OpenCompany, Medulla, API에 쓸 수 있고 소프트웨어 자체는 오픈소스이며 무료라고 설명합니다. OpenHuman의 관리형 경로에 어떤 
+- 같은 날 읽은 OpenHuman 문서의 결제 페이지는 다른 요금제를 나열합니다. Free, 월 $19.99 또는 연 $199의 Basic, 월 $199.99 또는 연 $1,799.99의 Pro이며, 크레딧 대신 호출당 할인 요금을 적용합니다. PromptQuorum은 어느 페이지가 기준인지 판단하지 못했으므로, 결제 전에 제작사에서 현재 가격을 확인하십시오.
+- 가격 페이지는 모든 판매가 최종이며 구독 결제와 크레딧 구매는 일부 청구 기간과 미사용 크레딧을 포함해 환불되지 않는다고 설명합니다. 해지하면 이후 청구가 중단됩니다. PromptQuorum은 이 조건을 읽었을 뿐 시험하지 않았습니다.
+- 월 $20 또는 연 $200, 월 $21어치 크레딧
+- 월 $200 또는 연 $2,000, 월 $210어치 크레딧
+- 확인하지 못함: OpenHuman용 관리형 TinyHumans 경로에 어떤 가격이 적용되는지. 가격 페이지에는 크레딧 요금제가 나와 있고 OpenHuman은 언급되지 않으며, 문서의 결제 페이지에는 다른 요금제가 나와 있습니다.
+- 확인하지 못함: 제작사의 벤치마크 수치와 에이전트 500개를 저비용 서버 한 대에 올릴 수 있다는 주장(PromptQuorum이 재현하지 않았습니다), 그리고 제작사 사이트에 인용된 소셜 미디어상의 사용자 수.
+- 확인하지 못함: 앱 내 원격 측정과 분석. 개인정보 처리방침은 운영 모니터링을 보안 조치로 언급하고 백그라운드 시스템 모니터링은 하지 않는다고 밝히지만, 방침과 개인정보 문서 모두 앱의 원격 측정이나 분석은 언급하지 않습니다.
+- 확인하지 못함: 메모리가 실제로 저장되는 위치. 사이트 FAQ와 개인정보 문서의 설명이 다릅니다(개인정보와 데이터 흐름 참조).
+- 제작사의 README에는 Claude Code, Codex, OpenClaw, Hermes Agent와의 자체 비교표가 있습니다. 그 수치는 제작사의 10개 작업 벤치마크에서 나온 것이며 PromptQuorum은 재현하지 않았습니다.
+- 문서에 따르면 Ollama, LM Studio, MLX 또는 OpenAI 호환 로컬 서버를 쓸 수 있으며, 개인정보 보호 모드 local_only는 추론을 기기 안에 둡니다. 런타임 설치와 모델 내려받기는 사용자가 직접 해야 하고, 음성 인식은 local_only의 대상이 아니며, local_only는 같은 컴퓨터의 CortexDB 엔드포인트에 있는 메모리를 요구합니다.
+- 소프트웨어는 GPL-3.0이며 제작사는 무료라고 설명합니다. 관리형 경로는 TinyHumans 서비스에 의존하며, 가격 페이지에는 월 $20부터의 크레딧 요금제가 나와 있고 OpenHuman은 언급되지 않습니다. 대신 사용자의 제공업체를 연결할 수도 있습니다.
+- OpenHuman은 메모리를 어디에 저장합니까?
+- 출처마다 설명이 다릅니다. 사이트 FAQ는 사용자의 컴퓨터라고 하고, 개인정보 문서는 사용자 컴퓨터의 데이터베이스가 아니라 TinyHumans가 호스팅하거나 사용자가 지정한 엔드포인트의 CortexDB라고 합니다. 개인정보 보호 모드 local_only에서는 문서가 그 엔드포인트가 같은 컴퓨터에 있기를 요구합니다.
+- 출시된 제품으로는 없습니다. 문서는 QR 코드 페어링으로 데스크톱 OpenHuman에 접속하는 iOS 보조 앱을 설명하며, 실험적이고 출시되지 않았다고 밝힙니다.
+- 제작사는 설치 스크립트에 대해 무엇이라고 합니까?
+- INSTALL.md에 따르면 스크립트는 내려받은 파일의 SHA-256을 검증하지만 스크립트 자체는 서명되어 있지 않으며, 먼저 읽어 보거나 --dry-run으로 실행하라고 권합니다. 일반 설치 파일이 대안입니다.
+- 문서상으로는 많은 것을 갖췄습니다. 세 데스크톱 OS용 설치 파일, 로컬 및 클라우드 모델, MCP, 승인 단계, 개인정보 보호 모드입니다. 개발은 활발하며 2026년 10월 9일에 릴리스, 2026년 12월 15일에 커밋이 있었습니다.
+- 절충은 현실적입니다. 기본 경로는 호스팅 서비스를 사용하고, 제작사의 사이트와 문서는 메모리 저장 위치에서 엇갈리며, 음성 인식은 개인정보 보호 모드 밖에 있고, 관리형 경로에 적용되는 가격이 불명확하며, 속도와 비용 수치는 제작사 자신의 것입니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 먼저 민감하지 않은 계정으로 시험해 보고, 실제 데이터를 연결하기 전에 로컬 모델과 승인 설정을 마치십시오.
+- [OpenHuman 웹사이트](https://tinyhumans.ai/openhuman) — 제작사의 설명, FAQ, 다운로드 페이지, 2026년 12월 23일에 읽음.
+- [OpenHuman GitHub 저장소](https://github.com/tinyhumansai/openhuman) — 라이선스, 최신 커밋, README, 2026년 12월 23일에 읽음.
+- [릴리스 v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — 최신 릴리스, 날짜, 설치 파일, 2026년 12월 23일에 읽음.
+- [시작하기 문서](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — 설치, 첫 실행, 권장 RAM, 2026년 12월 23일에 읽음.
+- [개인정보 보호 모드 문서](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — local_only가 제한하는 것과 대상이 아닌 것, 2026년 12월 23일에 읽음.
+- [로컬 및 BYOK 모델 문서](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — 지원하는 런타임과 제공업체, 2026년 12월 23일에 읽음.
+- [개인정보 처리방침](https://tinyhumans.ai/privacy) — 회사 이름, 주소, 보존 관련 진술, 2026년 12월 23일에 읽음.
+- [이용 약관](https://tinyhumans.ai/terms) — 회사 이름과 주소, 2026년 12월 23일에 읽음.
+- [TinyHumans 가격](https://tinyhumans.ai/pricing) — 크레딧 요금제와 환불 조건, OpenHuman 가격 없음, 2026년 12월 23일에 읽음.
+- [개인정보 및 보안 문서](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — 메모리 저장, 토큰 보관, 학습 관련 진술, 삭제, 2026년 12월 23일에 읽음.
+- [메모리 문서](https://tinyhumans.gitbook.io/openhuman/features/memory) — 메모리 엔진, CortexDB, 로그인하지 않은 경우, 2026년 12월 23일에 읽음.
+- [결제 및 사용량 문서](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — 문서의 요금제 표, 2026년 12월 23일에 읽음.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — 설치 경로, 체크섬 검증, 서명 없는 스크립트 안내, 2026년 12월 23일에 읽음.
+- [채널 문서](https://tinyhumans.gitbook.io/openhuman/features/channels) — 채널 제공업체와 발신자 목록 기본값, 2026년 12월 23일에 읽음.
+- [iOS 보조 앱 문서](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — 모바일 클라이언트 상태, 2026년 12월 23일에 읽음.
+- [인터페이스 언어 파일](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 저장소의 16개 언어 파일, 2026년 12월 23일에 읽음.
+
+## 2026-12-23 (vs origin/main)
+- OpenHuman is a desktop AI agent from TinyHumans for macOS, Windows and Linux, released under the open-source GPL-3.0 licence. It combines built-in memory, app integrations, MCP servers and skills, and it can use local models or cloud models. This review is based on the maker\'s website, the GitHub r
+- OpenHuman on GitHub: a GPL-3.0 desktop AI agent with memory, 119 app integrations, MCP and local Ollama models. Privacy and pricing, read from its docs.
+- **OpenHuman is a GPL-3.0 desktop AI agent on GitHub for macOS, Windows and Linux with memory, MCP and skills; its README labels it early beta.** Per its docs, read on 23 December 2026, memory is stored in CortexDB, hosted by TinyHumans or at an endpoint you choose.
+- GPL-3.0 licence; the maker calls the software free. The pricing page lists paid credit plans and does not name OpenHuman.
+- What PromptQuorum Could Not Verify
+- A normal download exists for each desktop OS; per the maker\'s INSTALL.md, the curl and PowerShell install scripts check the download but are not signed themselves.
+- The maker\'s site and its docs describe memory storage differently: the site FAQ says on your machine, the privacy docs say CortexDB, not a database on your machine.
+- The app is made by Tiny Human Intelligence Inc (TinyHumans); its privacy policy lists a Delaware, United States address. The GitHub repository is licensed GPL-3.0. Version 0.64.15, published on 9 October 2026, is still the latest GitHub release, and the main branch had its last commit on 15 December
+- The README adds further maker claims that PromptQuorum did not test: that 500 agents fit on one low-cost server, and that a small model named Jev finds the right tool among 1,215 more often than keyword search (86.8% against 70.5%).
+- According to INSTALL.md, the install script checks the SHA-256 of the file it downloads against the checksum GitHub publishes for the release, the script itself is not signed, and it suggests reading the script or running it with --dry-run first. A Homebrew cask also exists and can lag the latest re
+- curl (macOS/Linux) or PowerShell; script unsigned
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (can lag)
+- The first screen of the app is a sign-in screen. The docs do not say whether you can skip it, and they say memory is off if you are signed out and have no CortexDB key.
+- Built-in memory over files, repositories, feeds and apps, recalled before every turn with citations; the TinyHumans engine or your own CortexDB can be selected in settings.
+- Messaging channels as agent front ends: the docs list 15 providers, 14 shipped by default, and the app has a setup flow for eight of them, including Telegram, Discord, iMessage and email.
+- Token compression of large tool results before the model reads them, and a small tool-search model named Jev (README; the figures are the maker\'s own).
+- Interface language files for 16 locales, including German, French, Spanish, Japanese, Korean, Portuguese, Chinese and Arabic, in the repository folder app/src/lib/i18n (read on 23 December 2026).
+- The docs say the default setup uses OpenHuman-hosted services for sign-in, model routing, OAuth, tool calls and web search. Onboarding lets you instead set up your own model, search, embeddings and connector keys. The privacy docs add that the backend brokers integration requests, so the app core do
+- Where memory lives is described in conflicting ways. The site FAQ says the memory the app builds about you lives on your machine and that model calls go to whichever provider you point it at. The privacy docs say memory items are stored in CortexDB and not in a database on your machine, either hoste
+- Per the docs, signing out does not delete stored memory; an erase-all call removes everything the selected engine holds, and you can forget single items or a whole source.
+- Privacy Mode has three values; per the docs only local_only restricts anything today. It refuses external chat providers and blocks tools that reach the network as well as web search, integrations and cloud embeddings, and a request to a runtime that is not running fails instead of falling back to t
+- The maker\'s privacy policy, dated 14 October 2026, says the service is designed around zero retention by default, that temporary task data is deleted within a maximum of 30 days, that personal information is not sold or rented, and that the service does not perform background system monitoring. The
+- Channels have a default worth checking: per the docs, an empty allowed_senders list in config.toml denies everyone, but a blank field in the Connections screen becomes a wildcard that allows any sender.
+- **The OpenHuman software is GPL-3.0; the maker\'s pricing page sells credits for hosted services and does not name OpenHuman.**
+- According to [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), read on 23 December 2026, every plan is credits: Basic costs $20 monthly or $200 yearly with $21 of monthly credits, Pro $200 monthly or $2,000 yearly with $210, Enterprise is custom, and pay-as-you-go top-ups start at $5. The page
+- The OpenHuman docs billing page, read the same day, lists different plans: Free, Basic at $19.99 a month or $199 a year, and Pro at $199.99 a month or $1,799.99 a year, with cheaper per-call rates instead of credits. PromptQuorum could not tell which page applies, so confirm the current price with t
+- The pricing page says all sales are final and that subscription payments and credit purchases are non-refundable, including for partial billing periods and unused credits; you can cancel to stop future charges. PromptQuorum read these terms and did not test them.
+- $20/mo or $200/yr; $21 credits/mo
+- $200/mo or $2,000/yr; $210 credits/mo
+- Top-ups from $5, no subscription
+- What PromptQuorum Could Not Verify
+- Unverified: which price applies to the managed TinyHumans route for OpenHuman. The pricing page lists credit plans and does not mention OpenHuman, and the docs billing page lists different plans.
+- Unverified: the maker\'s benchmark figures and its claim that 500 agents fit on one low-cost server, which PromptQuorum did not rerun, and social-media user counts quoted on the maker\'s site.
+- Unverified: telemetry and analytics inside the app. The privacy policy mentions operational monitoring as a safeguard and says the service does not perform background system monitoring; neither it nor the privacy docs name app telemetry or analytics.
+- Unverified: where memory is stored. The site FAQ and the privacy docs differ (see Privacy and Data Flow).
+- The maker\'s README includes its own comparison table against Claude Code, Codex, OpenClaw and Hermes Agent; those figures come from the maker\'s ten-task benchmark and PromptQuorum did not rerun them.
+- The docs say it can use Ollama, LM Studio, MLX or an OpenAI-compatible local server, and that Privacy Mode local_only keeps inference on the device. You install the runtime and pull the models yourself, speech-to-text is not covered by local_only, and local_only needs memory on a CortexDB endpoint o
+- The software is GPL-3.0 and the maker calls it free. The managed route relies on TinyHumans services; the pricing page lists credit plans from $20 a month and does not name OpenHuman, and you can bring your own providers instead.
+- Where does OpenHuman store its memory?
+- The sources differ. The site FAQ says on your machine; the privacy docs say in CortexDB, hosted by TinyHumans or at an endpoint you choose, not in a database on your machine. Under Privacy Mode local_only, the docs require that endpoint to run on the same computer.
+- Not as a shipped product. The docs describe an iOS companion that reaches your desktop OpenHuman by QR-code pairing and call it experimental and not shipping.
+- What does the maker say about the install script?
+- According to INSTALL.md, the script checks the SHA-256 of the file it downloads, but the script itself is not signed; it advises reading it first or running it with --dry-run. The normal installers are the alternative.
+- On paper it covers a lot: installers for all three desktop systems, local and cloud models, MCP, an approval gate and a Privacy Mode. Development is active, with a release on 9 October 2026 and a commit on 15 December 2026.
+- The trade-offs are real. The default route uses hosted services, the maker\'s site and docs disagree on where memory is stored, speech-to-text sits outside Privacy Mode, it is unclear which managed price applies, and the speed and cost figures are the maker\'s own. PromptQuorum has not tested the ap
+- [OpenHuman website](https://tinyhumans.ai/openhuman) — maker\'s description, FAQ and download page, read on 23 December 2026.
+- [OpenHuman GitHub repository](https://github.com/tinyhumansai/openhuman) — license, last commit and README, read on 23 December 2026.
+- [Release v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — latest release, date and installer files, read on 23 December 2026.
+- [Getting started docs](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — install, first run, RAM guidance, read on 23 December 2026.
+- [Privacy Mode docs](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — what local_only restricts and what it does not, read on 23 December 2026.
+- [Local and BYOK models docs](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — supported runtimes and providers, read on 23 December 2026.
+- [Privacy policy](https://tinyhumans.ai/privacy) — company name, address, retention statements, read on 23 December 2026.
+- [Terms of service](https://tinyhumans.ai/terms) — company name and address, read on 23 December 2026.
+- [TinyHumans pricing](https://tinyhumans.ai/pricing) — credit plans and refund wording, no OpenHuman pricing, read on 23 December 2026.
+- [Privacy and security docs](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — memory storage, token custody, training statement, deletion, read on 23 December 2026.
+- [Memory docs](https://tinyhumans.gitbook.io/openhuman/features/memory) — memory engines, CortexDB and the signed-out case, read on 23 December 2026.
+- [Billing and usage docs](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — the plan table in the docs, read on 23 December 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — install routes, checksum check and unsigned-script warning, read on 23 December 2026.
+- [Channels docs](https://tinyhumans.gitbook.io/openhuman/features/channels) — channel providers and the allow-list default, read on 23 December 2026.
+- [iOS companion docs](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — status of the mobile client, read on 23 December 2026.
+- [Interface language files](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 locale files in the repository, read on 23 December 2026.
+- OpenHuman ist ein quelloffener (GPL-3.0) Desktop-KI-Agent von TinyHumans für macOS, Windows und Linux. Er verbindet eingebautes Gedächtnis, App-Integrationen, MCP-Server und Skills und kann lokale oder Cloud-Modelle nutzen. Diese Rezension stützt sich auf die Website des Herstellers, das GitHub-Repo
+- OpenHuman ist ein Desktop-KI-Agent unter GPL-3.0 mit Gedächtnis, 119 App-Integrationen, MCP und lokalen Modellen via Ollama. Datenschutz, Preise, Grenzen.
+- **OpenHuman ist ein Desktop-KI-Agent unter GPL-3.0 für macOS, Windows und Linux mit Gedächtnis, App-Integrationen, MCP und Skills; die README nennt ihn frühe Beta.** Laut Dokumentation, gelesen am 23. Dezember 2026, liegt das Gedächtnis in CortexDB, gehostet von TinyHumans oder an einem Endpunkt Ihr
+- GPL-3.0-Lizenz; der Hersteller nennt die Software kostenlos. Die Preisseite listet kostenpflichtige Credit-Tarife und nennt OpenHuman nicht.
+- Was PromptQuorum nicht überprüfen konnte
+- Für jedes Desktop-Betriebssystem gibt es einen normalen Download; laut INSTALL.md des Herstellers prüfen die curl- und PowerShell-Installationsskripte den Download, sind selbst aber nicht signiert.
+- Website und Dokumentation des Herstellers beschreiben den Speicherort des Gedächtnisses unterschiedlich: Die Website-FAQ sagt, auf Ihrem Rechner; die Datenschutz-Dokumentation sagt, in CortexDB und nicht in einer Datenbank auf Ihrem Rechner.
+- Die App stammt von Tiny Human Intelligence Inc (TinyHumans); die Datenschutzerklärung nennt eine Adresse in Delaware, USA. Das GitHub-Repository steht unter GPL-3.0. Version 0.64.15, veröffentlicht am 9. Oktober 2026, ist weiterhin das neueste GitHub-Release, und der Hauptzweig hatte seinen letzten 
+- Die README nennt weitere Herstellerangaben, die PromptQuorum nicht getestet hat: 500 Agenten passten auf einen günstigen Server, und ein kleines Modell namens Jev finde unter 1.215 Werkzeugen das passende häufiger als eine Stichwortsuche (86,8 % gegenüber 70,5 %).
+- Laut INSTALL.md prüft das Installationsskript die SHA-256-Prüfsumme der heruntergeladenen Datei gegen die Prüfsumme, die GitHub für das Release veröffentlicht; das Skript selbst ist nicht signiert, und die Datei rät, es vorher zu lesen oder mit --dry-run auszuführen. Außerdem gibt es ein Homebrew-Ca
+- curl (macOS/Linux) oder PowerShell; Skript unsigniert
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (kann hinterherhinken)
+- Der erste Bildschirm der App ist eine Anmeldung. Die Dokumentation sagt nicht, ob Sie sie überspringen können, und nennt das Gedächtnis ausgeschaltet, wenn Sie abgemeldet sind und keinen CortexDB-Schlüssel haben.
+- Eingebautes Gedächtnis über Dateien, Repositories, Feeds und Apps; es wird vor jeder Runde samt Quellenbelegen abgerufen, in den Einstellungen lassen sich die TinyHumans-Engine oder eine eigene CortexDB wählen.
+- Messaging-Kanäle als Frontends für den Agenten: Die Dokumentation nennt 15 Anbieter, 14 davon standardmäßig ausgeliefert, und die App hat für acht einen Einrichtungsdialog, darunter Telegram, Discord, iMessage und E-Mail.
+- Große Werkzeugergebnisse werden verdichtet, ehe das Modell sie liest; dazu kommt ein kleines Werkzeug-Suchmodell namens Jev (README; die Zahlen stammen vom Hersteller).
+- Dateien für die Oberflächensprache in 16 Sprachen, darunter Deutsch, Französisch, Spanisch, Japanisch, Koreanisch, Portugiesisch, Chinesisch und Arabisch, im Repository-Ordner app/src/lib/i18n (gelesen am 23. Dezember 2026).
+- Laut Dokumentation nutzt die Standardeinrichtung von OpenHuman gehostete Dienste für Anmeldung, Modell-Routing, OAuth, Werkzeugaufrufe und Websuche. Beim Einrichten können Sie stattdessen eigene Schlüssel für Modell, Suche, Embeddings und Konnektoren hinterlegen. Die Datenschutz-Dokumentation ergänz
+- Wo das Gedächtnis liegt, wird widersprüchlich beschrieben. Die FAQ der Website sagt, das von der App aufgebaute Gedächtnis über Sie liege auf Ihrem Rechner, und Modellaufrufe gingen an den Anbieter, auf den Sie die App zeigen lassen. Die Datenschutz-Dokumentation sagt, Gedächtniseinträge würden in C
+- Laut Dokumentation löscht das Abmelden gespeicherte Gedächtnisinhalte nicht; ein Aufruf zum vollständigen Löschen entfernt alles, was die gewählte Engine hält, und einzelne Einträge oder eine ganze Quelle lassen sich vergessen.
+- Der Datenschutzmodus hat drei Werte; laut Dokumentation schränkt derzeit nur local_only etwas ein. Er lehnt externe Chat-Anbieter ab und sperrt Netzwerkwerkzeuge, Websuche, Integrationen und Cloud-Embeddings, und eine Anfrage an eine nicht laufende Laufzeitumgebung schlägt fehl, statt in die Cloud a
+- Die Datenschutzerklärung des Herstellers, zuletzt aktualisiert am 14. Oktober 2026, sagt, der Dienst sei standardmäßig auf null Speicherung ausgelegt, temporäre Aufgabendaten würden spätestens nach 30 Tagen gelöscht, personenbezogene Daten würden weder verkauft noch vermietet, und der Dienst führe k
+- Bei Kanälen lohnt ein Blick auf die Voreinstellung: Laut Dokumentation verweigert eine leere Liste allowed_senders in config.toml allen den Zugriff, ein leeres Feld im Verbindungsbildschirm wird aber zu einem Platzhalter, der jeden Absender zulässt.
+- **Die OpenHuman-Software steht unter GPL-3.0; die Preisseite des Herstellers verkauft Credits für gehostete Dienste und nennt OpenHuman nicht.**
+- Laut [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), gelesen am 23. Dezember 2026, bestehen alle Tarife aus Credits: Basic kostet $20 im Monat oder $200 im Jahr mit $21 Credits pro Monat, Pro $200 im Monat oder $2.000 im Jahr mit $210, Enterprise ist individuell, und Pay-as-you-go-Aufladunge
+- Die Abrechnungsseite der OpenHuman-Dokumentation, am selben Tag gelesen, listet andere Tarife: Free, dazu Basic zu $19,99 monatlich oder $199 jährlich und Pro zu $199,99 monatlich oder $1.799,99 jährlich, mit günstigeren Preisen pro Aufruf statt Credits. PromptQuorum konnte nicht klären, welche Seit
+- Die Preisseite sagt, alle Verkäufe seien endgültig und Abonnementzahlungen sowie Credit-Käufe seien nicht erstattungsfähig, auch nicht für angebrochene Abrechnungszeiträume und ungenutzte Credits; Sie können kündigen, um künftige Abbuchungen zu stoppen. PromptQuorum hat diese Bedingungen gelesen und
+- $20/Monat oder $200/Jahr; $21 Credits/Monat
+- $200/Monat oder $2.000/Jahr; $210 Credits/Monat
+- Individuell (Vertrieb kontaktieren)
+- Aufladung ab $5, kein Abonnement
+- Was PromptQuorum nicht überprüfen konnte
+- Nicht überprüft: welcher Preis für die verwaltete TinyHumans-Route von OpenHuman gilt. Die Preisseite listet Credit-Tarife und erwähnt OpenHuman nicht, und die Abrechnungsseite der Dokumentation listet andere Tarife.
+- Nicht überprüft: die Benchmark-Werte des Herstellers und seine Aussage, 500 Agenten passten auf einen günstigen Server, die PromptQuorum nicht nachgemessen hat, sowie die auf der Hersteller-Website zitierten Nutzerzahlen aus sozialen Medien.
+- Nicht überprüft: Telemetrie und Analysen in der App. Die Datenschutzerklärung nennt Betriebsüberwachung als Schutzmaßnahme und sagt, der Dienst führe keine Systemüberwachung im Hintergrund durch; weder sie noch die Datenschutz-Dokumentation nennen App-Telemetrie oder Analysen.
+- Nicht überprüft: wo das Gedächtnis gespeichert wird. Die Website-FAQ und die Datenschutz-Dokumentation weichen voneinander ab (siehe Datenschutz und Datenfluss).
+- Die README des Herstellers enthält eine eigene Vergleichstabelle mit Claude Code, Codex, OpenClaw und Hermes Agent; diese Werte stammen aus dem Zehn-Aufgaben-Benchmark des Herstellers und wurden von PromptQuorum nicht nachgemessen.
+- Laut Dokumentation kann es Ollama, LM Studio, MLX oder einen lokalen OpenAI-kompatiblen Server nutzen, und der Datenschutzmodus local_only hält die Inferenz auf dem Gerät. Die Laufzeitumgebung installieren und die Modelle laden Sie selbst, die Spracherkennung ist von local_only nicht abgedeckt, und 
+- Die Software steht unter GPL-3.0, und der Hersteller nennt sie kostenlos. Die verwaltete Route stützt sich auf TinyHumans-Dienste; die Preisseite listet Credit-Tarife ab $20 im Monat und nennt OpenHuman nicht, und Sie können stattdessen eigene Anbieter einbinden.
+- Wo speichert OpenHuman sein Gedächtnis?
+- Die Quellen weichen voneinander ab. Die Website-FAQ sagt, auf Ihrem Rechner; die Datenschutz-Dokumentation sagt, in CortexDB, gehostet von TinyHumans oder an einem Endpunkt Ihrer Wahl, nicht in einer Datenbank auf Ihrem Rechner. Unter dem Datenschutzmodus local_only verlangt die Dokumentation, dass 
+- Nicht als ausgeliefertes Produkt. Die Dokumentation beschreibt eine iOS-Begleit-App, die Ihr Desktop-OpenHuman per QR-Code-Kopplung erreicht, und nennt sie experimentell und nicht ausgeliefert.
+- Was sagt der Hersteller zum Installationsskript?
+- Laut INSTALL.md prüft das Skript die SHA-256-Prüfsumme der heruntergeladenen Datei, ist selbst aber nicht signiert; es rät, es vorher zu lesen oder mit --dry-run auszuführen. Die normalen Installer sind die Alternative.
+- Auf dem Papier deckt es viel ab: Installer für alle drei Desktop-Systeme, lokale und Cloud-Modelle, MCP, eine Freigabeschranke und einen Datenschutzmodus. Die Entwicklung ist aktiv, mit einem Release am 9. Oktober 2026 und einem Commit am 15. Dezember 2026.
+- Die Kompromisse sind real. Die Standardroute nutzt gehostete Dienste, Website und Dokumentation des Herstellers widersprechen sich beim Speicherort des Gedächtnisses, die Spracherkennung liegt außerhalb des Datenschutzmodus, es ist unklar, welcher Preis für die verwaltete Route gilt, und die Geschwi
+- [OpenHuman-Website](https://tinyhumans.ai/openhuman) — Beschreibung des Herstellers, FAQ und Download-Seite, gelesen am 23. Dezember 2026.
+- [OpenHuman-GitHub-Repository](https://github.com/tinyhumansai/openhuman) — Lizenz, letzter Commit und README, gelesen am 23. Dezember 2026.
+- [Release v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — neuestes Release, Datum und Installationsdateien, gelesen am 23. Dezember 2026.
+- [Dokumentation Erste Schritte](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — Installation, erster Start, RAM-Empfehlung, gelesen am 23. Dezember 2026.
+- [Dokumentation Datenschutzmodus](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — was local_only einschränkt und was nicht, gelesen am 23. Dezember 2026.
+- [Dokumentation lokale und BYOK-Modelle](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — unterstützte Laufzeitumgebungen und Anbieter, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://tinyhumans.ai/privacy) — Firmenname, Adresse, Aussagen zur Speicherung, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://tinyhumans.ai/terms) — Firmenname und Adresse, gelesen am 23. Dezember 2026.
+- [TinyHumans-Preise](https://tinyhumans.ai/pricing) — Credit-Tarife und Erstattungsregeln, keine Preise für OpenHuman, gelesen am 23. Dezember 2026.
+- [Dokumentation Datenschutz und Sicherheit](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — Speicherort des Gedächtnisses, Token-Verwahrung, Trainingsaussage, Löschen, gelesen am 23. Dezember 2026.
+- [Dokumentation Gedächtnis](https://tinyhumans.gitbook.io/openhuman/features/memory) — Gedächtnis-Engines, CortexDB und der Fall ohne Anmeldung, gelesen am 23. Dezember 2026.
+- [Dokumentation Abrechnung und Nutzung](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — die Tariftabelle der Dokumentation, gelesen am 23. Dezember 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — Installationswege, Prüfsummenprüfung und Warnung zum unsignierten Skript, gelesen am 23. Dezember 2026.
+- [Dokumentation Kanäle](https://tinyhumans.gitbook.io/openhuman/features/channels) — Kanalanbieter und Voreinstellung der Absenderliste, gelesen am 23. Dezember 2026.
+- [Dokumentation iOS-Begleit-App](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — Status des mobilen Clients, gelesen am 23. Dezember 2026.
+- [Dateien der Oberflächensprachen](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 Sprachdateien im Repository, gelesen am 23. Dezember 2026.
+- OpenHuman es un agente de IA de escritorio de código abierto (GPL-3.0) de TinyHumans para macOS, Windows y Linux. Combina memoria integrada, integraciones con apps, servidores MCP y skills, y puede usar modelos locales o modelos en la nube. Esta reseña se basa en el sitio web del fabricante, el repo
+- OpenHuman es un agente de IA de escritorio GPL-3.0 con memoria, 119 integraciones, MCP y modelos locales con Ollama. Privacidad, precios y límites.
+- **OpenHuman es un agente de IA de escritorio GPL-3.0 con memoria, MCP y skills; su README lo califica de beta temprana.** Según su documentación, leída el 23 de diciembre de 2026, la memoria se guarda en CortexDB, alojado por TinyHumans o en un punto final propio.
+- Licencia GPL-3.0; el fabricante llama gratuito al software. La página de precios lista planes de créditos de pago y no menciona OpenHuman.
+- Lo que PromptQuorum no pudo verificar
+- Hay una descarga normal para cada sistema operativo de escritorio; según el INSTALL.md del fabricante, los scripts de instalación de curl y PowerShell comprueban la descarga, pero ellos mismos no están firmados.
+- El sitio y la documentación del fabricante describen de forma distinta dónde vive la memoria: las preguntas frecuentes del sitio dicen que en tu equipo; la documentación de privacidad dice que en CortexDB y no en una base de datos de tu equipo.
+- La app la crea Tiny Human Intelligence Inc (TinyHumans); su política de privacidad indica una dirección en Delaware, Estados Unidos. El repositorio de GitHub tiene licencia GPL-3.0. La versión 0.64.15, publicada el 9 de octubre de 2026, sigue siendo la última versión de GitHub, y la rama principal t
+- El README añade otras afirmaciones del fabricante que PromptQuorum no ha probado: que caben 500 agentes en un servidor económico, y que un modelo pequeño llamado Jev encuentra la herramienta correcta entre 1.215 con más frecuencia que la búsqueda por palabras clave (86,8 % frente a 70,5 %).
+- Según INSTALL.md, el script de instalación comprueba el SHA-256 del archivo que descarga frente a la suma de verificación que GitHub publica para la versión; el script en sí no está firmado, y el archivo aconseja leerlo antes o ejecutarlo con --dry-run. También existe un cask de Homebrew que puede i
+- curl (macOS/Linux) o PowerShell; script sin firmar
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (puede ir por detrás)
+- La primera pantalla de la app es de inicio de sesión. La documentación no dice si puedes omitirla, y dice que la memoria queda desactivada si no has iniciado sesión y no tienes una clave de CortexDB.
+- Memoria integrada sobre archivos, repositorios, feeds y apps, recuperada antes de cada turno con citas; en los ajustes se puede elegir el motor de TinyHumans o tu propia CortexDB.
+- Canales de mensajería como interfaces del agente: la documentación lista 15 proveedores, 14 incluidos por defecto, y la app tiene un asistente de configuración para ocho de ellos, entre ellos Telegram, Discord, iMessage y correo.
+- Compresión de los resultados grandes de las herramientas antes de que el modelo los lea, y un modelo pequeño de búsqueda de herramientas llamado Jev (README; las cifras son del propio fabricante).
+- Archivos de idioma de la interfaz para 16 idiomas, entre ellos alemán, francés, español, japonés, coreano, portugués, chino y árabe, en la carpeta app/src/lib/i18n del repositorio (leída el 23 de diciembre de 2026).
+- Según la documentación, la configuración por defecto de OpenHuman usa servicios alojados por OpenHuman para el inicio de sesión, el enrutamiento de modelos, OAuth, las llamadas a herramientas y la búsqueda web. Al configurar puedes, en cambio, indicar tus propias claves de modelo, búsqueda, embeddin
+- Dónde vive la memoria se describe de forma contradictoria. Las preguntas frecuentes del sitio dicen que la memoria que la app construye sobre ti vive en tu equipo y que las llamadas al modelo van al proveedor al que apuntes la app. La documentación de privacidad dice que los elementos de memoria se 
+- Según la documentación, cerrar sesión no borra la memoria guardada; una llamada de borrado total elimina todo lo que guarda el motor elegido, y puedes olvidar elementos sueltos o una fuente entera.
+- El modo de privacidad tiene tres valores; según la documentación, hoy solo local_only restringe algo. Rechaza los proveedores de chat externos y bloquea las herramientas de red, la búsqueda web, las integraciones y los embeddings en la nube, y una solicitud a un entorno que no está en marcha falla e
+- La política de privacidad del fabricante, actualizada por última vez el 14 de octubre de 2026, dice que el servicio está diseñado en torno a la retención cero por defecto, que los datos temporales de las tareas se borran en un máximo de 30 días, que la información personal no se vende ni se alquila 
+- En los canales conviene revisar un valor por defecto: según la documentación, una lista allowed_senders vacía en config.toml deniega a todos, pero un campo en blanco en la pantalla de conexiones se convierte en un comodín que admite a cualquier remitente.
+- **El software OpenHuman es GPL-3.0; la página de precios del fabricante vende créditos para servicios alojados y no menciona OpenHuman.**
+- Según [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), leída el 23 de diciembre de 2026, todos los planes son créditos: Basic cuesta $20 al mes o $200 al año con $21 de créditos al mes, Pro $200 al mes o $2.000 al año con $210, Enterprise es a medida y las recargas de pago por uso empiezan en
+- La página de facturación de la documentación de OpenHuman, leída el mismo día, lista planes distintos: Free, Basic a $19,99 al mes o $199 al año y Pro a $199,99 al mes o $1.799,99 al año, con tarifas por llamada más baratas en lugar de créditos. PromptQuorum no pudo determinar qué página es la vigen
+- La página de precios dice que todas las ventas son definitivas y que los pagos de suscripción y las compras de créditos no son reembolsables, ni siquiera por períodos de facturación parciales o créditos sin usar; puedes cancelar para detener los cargos futuros. PromptQuorum leyó estas condiciones y 
+- $20/mes o $200/año; $21 de créditos/mes
+- $200/mes o $2.000/año; $210 de créditos/mes
+- A medida (contactar con ventas)
+- Recargas desde $5, sin suscripción
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: qué precio se aplica a la ruta gestionada de TinyHumans para OpenHuman. La página de precios lista planes de créditos y no menciona OpenHuman, y la página de facturación de la documentación lista planes distintos.
+- Sin verificar: las cifras de la prueba del fabricante y su afirmación de que caben 500 agentes en un servidor económico, que PromptQuorum no repitió, y los recuentos de usuarios de redes sociales citados en el sitio del fabricante.
+- Sin verificar: la telemetría y la analítica dentro de la app. La política de privacidad menciona la supervisión operativa como medida de seguridad y dice que el servicio no realiza supervisión del sistema en segundo plano; ni ella ni la documentación de privacidad nombran telemetría ni analítica de 
+- Sin verificar: dónde se guarda la memoria. Las preguntas frecuentes del sitio y la documentación de privacidad difieren (véase Privacidad y flujo de datos).
+- El README del fabricante incluye su propia tabla comparativa con Claude Code, Codex, OpenClaw y Hermes Agent; esas cifras proceden de la prueba de diez tareas del fabricante y PromptQuorum no las repitió.
+- Según la documentación, puede usar Ollama, LM Studio, MLX o un servidor local compatible con OpenAI, y el modo de privacidad local_only mantiene la inferencia en el dispositivo. El entorno lo instalas tú y los modelos los descargas tú, la voz a texto no está cubierta por local_only, y local_only exi
+- El software es GPL-3.0 y el fabricante lo llama gratuito. La ruta gestionada se apoya en servicios de TinyHumans; la página de precios lista planes de créditos desde $20 al mes y no menciona OpenHuman, y puedes conectar tus propios proveedores en su lugar.
+- ¿Dónde guarda OpenHuman su memoria?
+- Las fuentes difieren. Las preguntas frecuentes del sitio dicen que en tu equipo; la documentación de privacidad dice que en CortexDB, alojado por TinyHumans o en un punto final que elijas, y no en una base de datos de tu equipo. Con el modo de privacidad local_only, la documentación exige que ese pu
+- No como producto distribuido. La documentación describe un acompañante para iOS que llega a tu OpenHuman de escritorio mediante emparejamiento por código QR, y lo califica de experimental y no distribuido.
+- ¿Qué dice el fabricante sobre el script de instalación?
+- Según INSTALL.md, el script comprueba el SHA-256 del archivo que descarga, pero él mismo no está firmado; aconseja leerlo antes o ejecutarlo con --dry-run. Los instaladores normales son la alternativa.
+- Sobre el papel cubre mucho: instaladores para los tres sistemas de escritorio, modelos locales y en la nube, MCP, una puerta de aprobación y un modo de privacidad. El desarrollo es activo, con una versión el 9 de octubre de 2026 y un commit el 15 de diciembre de 2026.
+- Las contrapartidas son reales. La ruta por defecto usa servicios alojados, el sitio y la documentación del fabricante discrepan sobre dónde se guarda la memoria, la voz a texto queda fuera del modo de privacidad, no está claro qué precio se aplica a la ruta gestionada, y las cifras de velocidad y co
+- [Sitio web de OpenHuman](https://tinyhumans.ai/openhuman) — descripción del fabricante, preguntas frecuentes y página de descarga, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub de OpenHuman](https://github.com/tinyhumansai/openhuman) — licencia, último commit y README, leído el 23 de diciembre de 2026.
+- [Versión v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — última versión, fecha y archivos de instalación, leído el 23 de diciembre de 2026.
+- [Documentación de primeros pasos](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — instalación, primer arranque, recomendación de RAM, leído el 23 de diciembre de 2026.
+- [Documentación del modo de privacidad](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — qué restringe local_only y qué no, leído el 23 de diciembre de 2026.
+- [Documentación de modelos locales y con clave propia](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — entornos y proveedores admitidos, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://tinyhumans.ai/privacy) — nombre de la empresa, dirección, afirmaciones de retención, leído el 23 de diciembre de 2026.
+- [Términos del servicio](https://tinyhumans.ai/terms) — nombre de la empresa y dirección, leído el 23 de diciembre de 2026.
+- [Precios de TinyHumans](https://tinyhumans.ai/pricing) — planes de créditos y condiciones de reembolso, sin precios de OpenHuman, leído el 23 de diciembre de 2026.
+- [Documentación de privacidad y seguridad](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — dónde se guarda la memoria, custodia de tokens, declaración sobre entrenamiento, borrado, leído el 23 de diciembre de 2026.
+- [Documentación de memoria](https://tinyhumans.gitbook.io/openhuman/features/memory) — motores de memoria, CortexDB y el caso sin sesión iniciada, leído el 23 de diciembre de 2026.
+- [Documentación de facturación y uso](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — la tabla de planes de la documentación, leído el 23 de diciembre de 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — rutas de instalación, comprobación de la suma de verificación y aviso de script sin firmar, leído el 23 de diciembre de 2026.
+- [Documentación de canales](https://tinyhumans.gitbook.io/openhuman/features/channels) — proveedores de canales y valor por defecto de la lista de remitentes, leído el 23 de diciembre de 2026.
+- [Documentación del acompañante para iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — estado del cliente móvil, leído el 23 de diciembre de 2026.
+- [Archivos de idioma de la interfaz](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 archivos de idioma en el repositorio, leído el 23 de diciembre de 2026.
+- Avis sur OpenHuman : agent IA de bureau open source avec mémoire intégrée
+- Avis sur OpenHuman : agent IA open source avec mémoire
+- OpenHuman est un agent IA de bureau open source (GPL-3.0) de TinyHumans pour macOS, Windows et Linux. Il associe mémoire intégrée, intégrations d\'applications, serveurs MCP et skills, et peut utiliser des modèles locaux ou des modèles cloud. Cet avis s\'appuie sur le site de l\'éditeur, le dépôt Gi
+- OpenHuman est un agent IA de bureau GPL-3.0 avec mémoire, 119 intégrations, MCP et modèles locaux via Ollama. Confidentialité et prix, d\'après la doc.
+- **OpenHuman est un agent IA de bureau GPL-3.0 avec mémoire, MCP et skills ; son README le dit en bêta précoce.** Selon sa documentation, lue le 23 décembre 2026, la mémoire est stockée dans CortexDB, hébergé par TinyHumans ou sur votre propre point d\'accès.
+- Licence GPL-3.0 ; l\'éditeur qualifie le logiciel de gratuit. La page de tarifs liste des forfaits de crédits payants et ne nomme pas OpenHuman.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Un téléchargement classique existe pour chaque système de bureau ; selon l\'INSTALL.md de l\'éditeur, les scripts d\'installation curl et PowerShell vérifient le fichier téléchargé, mais ne sont pas signés eux-mêmes.
+- Le site de l\'éditeur et sa documentation décrivent différemment l\'emplacement de la mémoire : la FAQ du site dit sur votre machine ; la documentation de confidentialité dit dans CortexDB, pas dans une base de données sur votre machine.
+- L\'application est éditée par Tiny Human Intelligence Inc (TinyHumans) ; sa politique de confidentialité indique une adresse dans le Delaware, aux États-Unis. Le dépôt GitHub est sous licence GPL-3.0. La version 0.64.15, publiée le 9 octobre 2026, reste la dernière version GitHub, et la branche prin
+- Le README ajoute d\'autres affirmations de l\'éditeur que PromptQuorum n\'a pas testées : 500 agents tiendraient sur un serveur économique, et un petit modèle nommé Jev trouverait le bon outil parmi 1 215 plus souvent qu\'une recherche par mots-clés (86,8 % contre 70,5 %).
+- Selon INSTALL.md, le script d\'installation compare le SHA-256 du fichier téléchargé à la somme de contrôle que GitHub publie pour la version ; le script lui-même n\'est pas signé, et le fichier conseille de le lire d\'abord ou de l\'exécuter avec --dry-run. Un cask Homebrew existe aussi et peut acc
+- curl (macOS/Linux) ou PowerShell ; script non signé
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (peut être en retard)
+- Le premier écran de l\'application est un écran de connexion. La documentation ne dit pas si vous pouvez l\'ignorer, et précise que la mémoire est désactivée si vous êtes déconnecté et sans clé CortexDB.
+- Mémoire intégrée sur les fichiers, dépôts, flux et applications, rappelée avant chaque tour avec des citations ; le moteur TinyHumans ou votre propre CortexDB se choisit dans les réglages.
+- Canaux de messagerie comme interfaces de l\'agent : la documentation liste 15 fournisseurs, dont 14 livrés par défaut, et l\'application propose un assistant de configuration pour huit d\'entre eux, dont Telegram, Discord, iMessage et la messagerie électronique.
+- Compression des gros résultats d\'outils avant que le modèle ne les lise, et un petit modèle de recherche d\'outils nommé Jev (README ; les chiffres sont ceux de l\'éditeur).
+- Fichiers de langue de l\'interface pour 16 langues, dont l\'allemand, le français, l\'espagnol, le japonais, le coréen, le portugais, le chinois et l\'arabe, dans le dossier app/src/lib/i18n du dépôt (lu le 23 décembre 2026).
+- Selon la documentation, la configuration par défaut d\'OpenHuman utilise des services hébergés par OpenHuman pour la connexion, le routage de modèles, OAuth, les appels d\'outils et la recherche web. À l\'intégration, vous pouvez à la place renseigner vos propres clés de modèle, de recherche, d\'emb
+- L\'emplacement de la mémoire est décrit de façon contradictoire. La FAQ du site dit que la mémoire construite sur vous vit sur votre machine et que les appels de modèle partent vers le fournisseur que vous indiquez. La documentation de confidentialité dit que les éléments de mémoire sont stockés dan
+- Selon la documentation, la déconnexion ne supprime pas la mémoire stockée ; un appel d\'effacement total supprime tout ce que détient le moteur choisi, et vous pouvez oublier des éléments isolés ou toute une source.
+- Le mode confidentialité a trois valeurs ; selon la documentation, seule local_only restreint quelque chose aujourd\'hui. Elle refuse les fournisseurs de chat externes et bloque les outils réseau, la recherche web, les intégrations et les embeddings cloud, et une requête vers un environnement qui ne 
+- La politique de confidentialité de l\'éditeur, mise à jour le 14 octobre 2026, dit que le service est conçu autour d\'une rétention nulle par défaut, que les données temporaires de tâche sont supprimées sous 30 jours au maximum, que les informations personnelles ne sont ni vendues ni louées et que l
+- Les canaux ont une valeur par défaut à contrôler : selon la documentation, une liste allowed_senders vide dans config.toml refuse tout le monde, mais un champ laissé vide dans l\'écran des connexions devient un joker qui autorise n\'importe quel expéditeur.
+- **Le logiciel OpenHuman est sous GPL-3.0 ; la page de tarifs de l\'éditeur vend des crédits pour des services hébergés et ne nomme pas OpenHuman.**
+- Selon [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), lue le 23 décembre 2026, tous les forfaits sont des crédits : Basic coûte $20 par mois ou $200 par an avec $21 de crédits par mois, Pro $200 par mois ou $2 000 par an avec $210, Enterprise est sur mesure, et les recharges à l\'usage comme
+- La page de facturation de la documentation d\'OpenHuman, lue le même jour, liste d\'autres forfaits : Free, Basic à $19,99 par mois ou $199 par an et Pro à $199,99 par mois ou $1 799,99 par an, avec des tarifs par appel réduits au lieu de crédits. PromptQuorum n\'a pas pu établir quelle page fait fo
+- La page de tarifs dit que toutes les ventes sont définitives et que les paiements d\'abonnement et les achats de crédits ne sont pas remboursables, y compris pour les périodes de facturation partielles et les crédits inutilisés ; vous pouvez résilier pour arrêter les prélèvements futurs. PromptQuoru
+- $20/mois ou $200/an ; $21 de crédits/mois
+- $200/mois ou $2 000/an ; $210 de crédits/mois
+- Sur mesure (contacter les ventes)
+- Recharges dès $5, sans abonnement
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Non vérifié : quel tarif s\'applique à la voie gérée TinyHumans pour OpenHuman. La page de tarifs liste des forfaits de crédits et ne mentionne pas OpenHuman, et la page de facturation de la documentation liste d\'autres forfaits.
+- Non vérifié : les chiffres du banc d\'essai de l\'éditeur et son affirmation selon laquelle 500 agents tiendraient sur un serveur économique, que PromptQuorum n\'a pas reproduits, ainsi que les nombres d\'utilisateurs de réseaux sociaux cités sur le site de l\'éditeur.
+- Non vérifié : la télémétrie et les analyses dans l\'application. La politique de confidentialité mentionne la surveillance opérationnelle comme mesure de sécurité et dit que le service n\'effectue pas de surveillance du système en arrière-plan ; ni elle ni la documentation de confidentialité ne nomm
+- Non vérifié : où la mémoire est stockée. La FAQ du site et la documentation de confidentialité divergent (voir Confidentialité et flux de données).
+- Le README de l\'éditeur contient son propre tableau comparatif avec Claude Code, Codex, OpenClaw et Hermes Agent ; ces chiffres proviennent du banc d\'essai de dix tâches de l\'éditeur et PromptQuorum ne les a pas reproduits.
+- Selon la documentation, il peut utiliser Ollama, LM Studio, MLX ou un serveur local compatible OpenAI, et le mode confidentialité local_only garde l\'inférence sur l\'appareil. Vous installez vous-même l\'environnement et téléchargez les modèles, la reconnaissance vocale n\'est pas couverte par loca
+- Le logiciel est sous GPL-3.0 et l\'éditeur le qualifie de gratuit. La voie gérée s\'appuie sur des services TinyHumans ; la page de tarifs liste des forfaits de crédits à partir de $20 par mois et ne nomme pas OpenHuman, et vous pouvez brancher vos propres fournisseurs à la place.
+- Où OpenHuman stocke-t-il sa mémoire ?
+- Les sources divergent. La FAQ du site dit sur votre machine ; la documentation de confidentialité dit dans CortexDB, hébergé par TinyHumans ou sur un point d\'accès de votre choix, et non dans une base de données sur votre machine. Sous le mode confidentialité local_only, la documentation exige que 
+- Existe-t-il une application mobile ?
+- Pas comme produit livré. La documentation décrit un compagnon iOS qui joint votre OpenHuman de bureau par appairage de code QR, et le qualifie d\'expérimental et non livré.
+- Que dit l\'éditeur du script d\'installation ?
+- Selon INSTALL.md, le script compare le SHA-256 du fichier téléchargé, mais n\'est pas signé lui-même ; il conseille de le lire d\'abord ou de l\'exécuter avec --dry-run. Les installateurs classiques en sont l\'alternative.
+- Sur le papier, il couvre beaucoup : des installateurs pour les trois systèmes de bureau, des modèles locaux et cloud, MCP, une barrière d\'approbation et un mode confidentialité. Le développement est actif, avec une version le 9 octobre 2026 et un commit le 15 décembre 2026.
+- Les compromis sont réels. La voie par défaut utilise des services hébergés, le site de l\'éditeur et sa documentation divergent sur l\'emplacement de la mémoire, la reconnaissance vocale reste hors du mode confidentialité, le tarif applicable à la voie gérée n\'est pas clair, et les chiffres de vite
+- [Site web d\'OpenHuman](https://tinyhumans.ai/openhuman) — description de l\'éditeur, FAQ et page de téléchargement, lu le 23 décembre 2026.
+- [Dépôt GitHub d\'OpenHuman](https://github.com/tinyhumansai/openhuman) — licence, dernier commit et README, lu le 23 décembre 2026.
+- [Version v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — dernière version, date et fichiers d\'installation, lu le 23 décembre 2026.
+- [Documentation de prise en main](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — installation, premier lancement, recommandation de RAM, lu le 23 décembre 2026.
+- [Documentation du mode confidentialité](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — ce que local_only restreint et ce qu\'il ne couvre pas, lu le 23 décembre 2026.
+- [Documentation des modèles locaux et à clé personnelle](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — environnements et fournisseurs pris en charge, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://tinyhumans.ai/privacy) — nom de l\'entreprise, adresse, déclarations de rétention, lu le 23 décembre 2026.
+- [Conditions d\'utilisation](https://tinyhumans.ai/terms) — nom de l\'entreprise et adresse, lu le 23 décembre 2026.
+- [Tarifs TinyHumans](https://tinyhumans.ai/pricing) — forfaits de crédits et conditions de remboursement, aucun tarif OpenHuman, lu le 23 décembre 2026.
+- [Documentation confidentialité et sécurité](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — stockage de la mémoire, garde des jetons, déclaration sur l\'entraînement, suppression, lu le 23 décembre 2026.
+- [Documentation de la mémoire](https://tinyhumans.gitbook.io/openhuman/features/memory) — moteurs de mémoire, CortexDB et le cas sans connexion, lu le 23 décembre 2026.
+- [Documentation facturation et usage](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — le tableau de forfaits de la documentation, lu le 23 décembre 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — voies d\'installation, contrôle de la somme de contrôle et avertissement sur le script non signé, lu le 23 décembre 2026.
+- [Documentation des canaux](https://tinyhumans.gitbook.io/openhuman/features/channels) — fournisseurs de canaux et valeur par défaut de la liste d\'expéditeurs, lu le 23 décembre 2026.
+- [Documentation du compagnon iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — état du client mobile, lu le 23 décembre 2026.
+- [Fichiers de langue de l\'interface](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 fichiers de langue dans le dépôt, lu le 23 décembre 2026.
+- [Avis sur OpenClaw](/fr/power-local-llm/openclaw-review) — Passerelle d'agents open source.
+- [Avis sur Hermes Agent](/fr/power-local-llm/hermes-agent-review) — Agent auto-hébergé avec mémoire persistante.
+- [Avis sur Agent Zero](/fr/power-local-llm/agent-zero-review) — Agent autonome minimal capable de programmer.
+- [Avis sur Nanobot](/fr/power-local-llm/nanobot-review) — Agent personnel auto-hébergé avec outils MCP.
+- OpenHumanは、TinyHumansが提供するオープンソース（GPL-3.0）のデスクトップAIエージェントで、macOS、Windows、Linuxに対応します。内蔵メモリ、アプリ連携、MCPサーバー、スキルを備え、ローカルモデルとクラウドモデルのどちらも使えます。このレビューは、提供元のウェブサイト、GitHubリポジトリ、ドキュメントを2026年12月23日に読み取った内容に基づいています。PromptQuorumはこのアプリを実際には試していません。
+- OpenHumanはGPL-3.0のデスクトップAIエージェント。メモリ、119のアプリ連携、MCP、Ollama経由のローカルモデルに対応。ドキュメントに基づきプライバシーと料金を整理。
+- **OpenHumanは、macOS、Windows、Linux向けのGPL-3.0のデスクトップAIエージェントで、メモリ、アプリ連携、MCP、スキルを備え、READMEは初期ベータとしています。** 2026年12月23日に読み取ったドキュメントによると、メモリはCortexDBに保存され、TinyHumansのホスト型か、指定したエンドポイントに置かれます。
+- GPL-3.0で、提供元は無料としています。料金ページは有料のクレジットプランを載せており、OpenHumanには触れていません。
+- 各デスクトップOS向けに通常のダウンロードがあります。提供元のINSTALL.mdによると、curlとPowerShellのインストールスクリプトはダウンロードを検証しますが、スクリプト自体は署名されていません。
+- 提供元のサイトとドキュメントは、メモリの保存場所の説明が異なります。サイトのFAQはご自身のマシン上と述べ、プライバシーのドキュメントはマシン上のデータベースではなくCortexDBと述べています。
+- このアプリはTiny Human Intelligence Inc（TinyHumans）が提供しており、プライバシーポリシーには米国デラウェア州の住所が記載されています。GitHubリポジトリのライセンスはGPL-3.0です。2026年10月9日に公開されたバージョン0.64.15が最新のGitHubリリースで、メインブランチの最新コミットは2026年12月15日です（GitHub API、2026年12月23日に読み取った）。開発は継続しており、放置プロジェクトの警告は該当しません。
+- READMEには、PromptQuorumが試していない提供元の主張がほかにもあります。500のエージェントを低コストのサーバー1台に収められること、Jevという小型モデルが1,215のツールから適切なものを見つける率がキーワード検索より高いこと（86.8%対70.5%）です。
+- INSTALL.mdによると、インストールスクリプトはダウンロードしたファイルのSHA-256を、GitHubがリリースに公開しているチェックサムと照合します。スクリプト自体は署名されておらず、先に読むか--dry-runで実行するよう勧められています。Homebrewのcaskもありますが、最新版より遅れることがあります。
+- curl（macOS/Linux）またはPowerShell。スクリプトは署名なし
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman（遅れる場合あり）
+- アプリの最初の画面はサインイン画面です。スキップできるかどうかはドキュメントに記載がなく、サインインしておらずCortexDBキーもない場合はメモリがオフになると述べています。
+- ファイル、リポジトリ、フィード、アプリを対象にした内蔵メモリ。毎ターンの前に出典付きで呼び出され、設定でTinyHumansのエンジンまたはご自身のCortexDBを選べます。
+- エージェントのフロントエンドとなるメッセージングチャンネル。ドキュメントは15のプロバイダー（うち14が標準搭載）を挙げ、アプリにはTelegram、Discord、iMessage、メールなど8つの設定画面があります。
+- 大きなツール結果をモデルが読む前に圧縮する機能と、Jevという小型のツール検索モデル（README。数値は提供元のもの）。
+- 16言語分のインターフェース言語ファイル。日本語、韓国語、ドイツ語、フランス語、スペイン語、ポルトガル語、中国語、アラビア語を含み、リポジトリのapp/src/lib/i18nフォルダにあります（2026年12月23日に読み取った）。
+- ドキュメントによると、標準設定ではサインイン、モデルルーティング、OAuth、ツール呼び出し、ウェブ検索にOpenHuman提供のホスト型サービスを使います。初期設定では、代わりにご自身のモデル、検索、埋め込み、コネクタのキーを設定することもできます。プライバシーのドキュメントは、バックエンドが連携のリクエストを仲介するため、アプリ本体がサードパーティのAPIを直接呼び出すことはないと付け加えています。
+- メモリの保存場所の説明は食い違っています。サイトのFAQは、アプリが構築するユーザーに関するメモリはご自身のマシン上にあり、モデル呼び出しは指定したプロバイダーに送られると述べています。プライバシーのドキュメントは、メモリ項目はマシン上のデータベースではなくCortexDBに保存され、TinyHumansのホスト型か指定したCortexDBエンドポイントに置かれ、ワークスペースのファイル、設定、音声バッファはローカルに残ると述べています。プライバシーモードのドキュメントは、local_onlyでは同じコンピューター上のCortexDBエンドポイントが必要だと述べています。PromptQuoru
+- ドキュメントによると、サインアウトしても保存済みのメモリは削除されません。全消去の呼び出しは選んだエンジンが保持するすべてを削除し、個々の項目やソース全体だけを忘れさせることもできます。
+- プライバシーモードには3つの値があり、ドキュメントによると現時点で制限が働くのはlocal_onlyだけです。外部のチャットプロバイダーを拒否し、ネットワークツール、ウェブ検索、連携、クラウド埋め込みをブロックします。起動していないランタイムへのリクエストは、クラウドに切り替わらず失敗します。ドキュメントは音声認識が対象外だと述べており、音声コンポーネントを無効にしない限り、音声入力はホスト型プロキシまたは設定したプロバイダーに送られます。
+- 2026年10月14日に更新された提供元のプライバシーポリシーは、サービスが既定でデータを保持しない設計であること、一時的なタスクデータは最長30日以内に削除されること、個人情報を販売も貸与もしないこと、バックグラウンドのシステム監視を行わないことを述べています。プライバシーのドキュメントは、会話とメモリがAIモデルの学習に使われることはないと述べています。ポリシーはモデルプロバイダーの名前を挙げていません。PromptQuorumはこれらの記述を監査していません。
+- チャンネルには注意が必要な初期値があります。ドキュメントによると、config.tomlのallowed_sendersが空なら全員が拒否されますが、接続画面で空欄のままにするとワイルドカードになり、あらゆる送信者が許可されます。
+- **OpenHumanのソフトウェアはGPL-3.0です。提供元の料金ページが販売しているのはホスト型サービス向けのクレジットで、OpenHumanには触れていません。**
+- 2026年12月23日に読み取った[tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)によると、すべてのプランはクレジット制です。Basicは月額$20または年額$200で毎月$21分のクレジット、Proは月額$200または年額$2,000で$210分、Enterpriseは個別見積もりで、従量課金のチャージは$5からです。クレジットはOpenCompany、Medulla、APIで使え、ソフトウェア自体はオープンソースで無料だと述べています。OpenHumanの管理型ルートにどの料金が当てはまるかは書かれていません。
+- 同じ日に読み取ったOpenHumanドキュメントの課金ページは、別のプランを載せています。Free、月額$19.99または年額$199のBasic、月額$199.99または年額$1,799.99のProで、クレジットではなく呼び出しごとの割引料金です。PromptQuorumは、どちらのページが正しいかを判断できませんでした。支払う前に提供元で現在の料金を確認してください。
+- 料金ページは、すべての販売は最終であり、サブスクリプションの支払いとクレジットの購入は、途中の請求期間や未使用のクレジットを含めて返金できないと述べています。解約すれば以降の請求は止まります。PromptQuorumはこの条件を読み取っただけで、試していません。
+- 月$200または年$2,000。月$210分のクレジット
+- 未確認：OpenHumanの管理型TinyHumansルートにどの料金が当てはまるか。料金ページはクレジットプランを載せていてOpenHumanには触れておらず、ドキュメントの課金ページは別のプランを載せています。
+- 未確認：提供元のベンチマーク数値と、500のエージェントを低コストのサーバー1台に収められるという主張（PromptQuorumは再現していません）、および提供元サイトに引用されているSNS上のユーザー数。
+- 未確認：アプリ内のテレメトリと分析。プライバシーポリシーは運用上の監視をセキュリティ対策として挙げ、バックグラウンドのシステム監視は行わないと述べていますが、ポリシーもプライバシーのドキュメントも、アプリのテレメトリや分析には触れていません。
+- 未確認：メモリの保存場所。サイトのFAQとプライバシーのドキュメントの記述が食い違っています（プライバシーとデータの流れを参照）。
+- 提供元のREADMEには、Claude Code、Codex、OpenClaw、Hermes Agentとの独自の比較表があります。その数値は提供元の10タスクのベンチマークによるもので、PromptQuorumは再現していません。
+- ドキュメントによると、Ollama、LM Studio、MLX、またはOpenAI互換のローカルサーバーを使え、プライバシーモードのlocal_onlyで推論を端末内にとどめられます。ランタイムのインストールとモデルの取得はご自身で行い、音声認識はlocal_onlyの対象外で、local_onlyでは同じコンピューター上のCortexDBエンドポイントでのメモリが必要です。
+- ソフトウェアはGPL-3.0で、提供元は無料としています。管理型ルートはTinyHumansのサービスに依存します。料金ページは月額$20からのクレジットプランを載せていてOpenHumanには触れておらず、代わりにご自身のプロバイダーを使うこともできます。
+- 情報源の記述は食い違っています。サイトのFAQはご自身のマシン上と述べ、プライバシーのドキュメントは、マシン上のデータベースではなく、TinyHumansのホスト型または指定したエンドポイントのCortexDBと述べています。プライバシーモードのlocal_onlyでは、ドキュメントはそのエンドポイントが同じコンピューター上にあることを求めています。
+- 提供される製品としてはありません。ドキュメントは、QRコードのペアリングでデスクトップのOpenHumanに接続するiOSコンパニオンを説明し、実験的で提供されていないと述べています。
+- 提供元はインストールスクリプトについて何と述べていますか？
+- INSTALL.mdによると、スクリプトはダウンロードしたファイルのSHA-256を検証しますが、スクリプト自体は署名されていません。先に読むか--dry-runで実行するよう勧めています。通常のインストーラーが代わりの手段です。
+- 紙の上では多くをカバーしています。3つのデスクトップOS向けのインストーラー、ローカルとクラウドのモデル、MCP、承認ゲート、プライバシーモードです。開発は活発で、2026年10月9日にリリース、2026年12月15日にコミットがありました。
+- トレードオフは現実的です。既定のルートはホスト型サービスを使い、提供元のサイトとドキュメントはメモリの保存場所で食い違い、音声認識はプライバシーモードの対象外で、管理型ルートに当てはまる料金は不明で、速度とコストの数値は提供元自身のものです。PromptQuorumはこのアプリを試していません。まず機微でないアカウントで試し、実データを接続する前にローカルモデルと承認を設定してください。
+- [OpenHumanのウェブサイト](https://tinyhumans.ai/openhuman) — 提供元の説明、FAQ、ダウンロードページ。2026年12月23日に読み取った。
+- [OpenHumanのGitHubリポジトリ](https://github.com/tinyhumansai/openhuman) — ライセンス、最新コミット、README。2026年12月23日に読み取った。
+- [リリースv0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — 最新リリース、日付、インストールファイル。2026年12月23日に読み取った。
+- [はじめにのドキュメント](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — インストール、初回起動、推奨RAM。2026年12月23日に読み取った。
+- [プライバシーモードのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — local_onlyが制限するものとしないもの。2026年12月23日に読み取った。
+- [ローカルモデルとBYOKのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — 対応するランタイムとプロバイダー。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://tinyhumans.ai/privacy) — 会社名、住所、保持に関する記述。2026年12月23日に読み取った。
+- [利用規約](https://tinyhumans.ai/terms) — 会社名と住所。2026年12月23日に読み取った。
+- [TinyHumansの料金](https://tinyhumans.ai/pricing) — クレジットプランと返金条件。OpenHumanの料金は記載なし。2026年12月23日に読み取った。
+- [プライバシーとセキュリティのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — メモリの保存場所、トークンの扱い、学習に関する記述、削除。2026年12月23日に読み取った。
+- [メモリのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/memory) — メモリエンジン、CortexDB、サインインしていない場合。2026年12月23日に読み取った。
+- [課金と利用のドキュメント](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — ドキュメント側のプラン表。2026年12月23日に読み取った。
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — インストール方法、チェックサム検証、署名なしスクリプトの注意。2026年12月23日に読み取った。
+- [チャンネルのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/channels) — チャンネルのプロバイダーと送信者リストの初期値。2026年12月23日に読み取った。
+- [iOSコンパニオンのドキュメント](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — モバイルクライアントの状況。2026年12月23日に読み取った。
+- [インターフェース言語ファイル](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — リポジトリ内の16の言語ファイル。2026年12月23日に読み取った。
+- O OpenHuman é um agente de IA de desktop de código aberto (GPL-3.0) da TinyHumans para macOS, Windows e Linux. Ele reúne memória integrada, integrações com apps, servidores MCP e skills e pode usar modelos locais ou modelos na nuvem. Esta análise se baseia no site do fabricante, no repositório do Gi
+- O OpenHuman é um agente de IA de desktop GPL-3.0 com memória, 119 integrações, MCP e modelos locais via Ollama. Privacidade e preços, pela documentação.
+- **O OpenHuman é um agente de IA de desktop GPL-3.0 com memória, MCP e skills; o README o classifica como beta inicial.** Segundo a documentação, lida em 23 de dezembro de 2026, a memória fica no CortexDB, hospedado pela TinyHumans ou em um endpoint próprio.
+- Licença GPL-3.0; o fabricante chama o software de gratuito. A página de preços lista planos pagos de créditos e não cita o OpenHuman.
+- O que a PromptQuorum não conseguiu verificar
+- Há um download comum para cada sistema de desktop; segundo o INSTALL.md do fabricante, os scripts de instalação com curl e PowerShell verificam o download, mas não são assinados.
+- O site e a documentação do fabricante descrevem de modo diferente onde fica a memória: o FAQ do site diz no seu computador; a documentação de privacidade diz no CortexDB, e não em um banco de dados no seu computador.
+- O app é publicado pela Tiny Human Intelligence Inc (TinyHumans); a política de privacidade traz um endereço em Delaware, nos EUA. O repositório do GitHub usa a licença GPL-3.0. A versão 0.64.15, publicada em 9 de outubro de 2026, continua sendo a última versão no GitHub, e o último commit da branch 
+- O README traz outras afirmações do fabricante que a PromptQuorum não testou: 500 agentes caberiam em um servidor barato, e um modelo pequeno chamado Jev acharia a ferramenta certa entre 1.215 mais vezes que uma busca por palavras-chave (86,8% contra 70,5%).
+- Segundo o INSTALL.md, o script de instalação compara o SHA-256 do arquivo baixado com a soma de verificação que o GitHub publica para a versão; o script em si não é assinado, e o arquivo recomenda lê-lo antes ou executá-lo com --dry-run. Também existe um cask do Homebrew, que pode ficar atrás da últ
+- curl (macOS/Linux) ou PowerShell; script não assinado
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (pode atrasar)
+- A primeira tela do app é um login. A documentação não diz se dá para pulá-lo e informa que a memória fica desligada se você não estiver conectado e não tiver uma chave do CortexDB.
+- Memória integrada sobre arquivos, repositórios, feeds e apps, recuperada antes de cada turno com citações; nas configurações, você escolhe o mecanismo da TinyHumans ou o seu próprio CortexDB.
+- Canais de mensagens como interfaces do agente: a documentação lista 15 provedores, 14 deles incluídos por padrão, e o app tem um fluxo de configuração para oito, entre eles Telegram, Discord, iMessage e e-mail.
+- Compressão de resultados grandes de ferramentas antes de o modelo lê-los e um modelo pequeno de busca de ferramentas chamado Jev (README; os números são do fabricante).
+- Arquivos de idioma da interface para 16 idiomas, entre eles alemão, francês, espanhol, japonês, coreano, português, chinês e árabe, na pasta app/src/lib/i18n do repositório (lida em 23 de dezembro de 2026).
+- Segundo a documentação, a configuração padrão do OpenHuman usa serviços hospedados pelo OpenHuman para login, roteamento de modelos, OAuth, chamadas de ferramentas e busca na web. Na configuração inicial, você pode informar em vez disso as suas próprias chaves de modelo, busca, embeddings e conector
+- O local da memória é descrito de formas contraditórias. O FAQ do site diz que a memória construída sobre você fica no seu computador e que as chamadas de modelo vão para o provedor que você indicar. A documentação de privacidade diz que os itens de memória ficam no CortexDB, e não em um banco de dad
+- Segundo a documentação, sair da conta não apaga a memória armazenada; uma chamada de apagar tudo remove o que o mecanismo escolhido guarda, e é possível esquecer itens isolados ou uma fonte inteira.
+- O modo de privacidade tem três valores; segundo a documentação, hoje só local_only restringe algo. Ele recusa provedores de chat externos e bloqueia ferramentas de rede, busca na web, integrações e embeddings na nuvem, e uma requisição a um ambiente que não está rodando falha em vez de passar para a
+- A política de privacidade do fabricante, atualizada em 14 de outubro de 2026, diz que o serviço foi projetado para retenção zero por padrão, que dados temporários de tarefas são apagados em até 30 dias, que informações pessoais não são vendidas nem alugadas e que o serviço não faz monitoramento do s
+- Nos canais, vale conferir o valor padrão: segundo a documentação, uma lista allowed_senders vazia no config.toml recusa todo mundo, mas um campo deixado em branco na tela de conexões vira um curinga que permite qualquer remetente.
+- **O software OpenHuman é GPL-3.0; a página de preços do fabricante vende créditos para serviços hospedados e não cita o OpenHuman.**
+- Segundo [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing), lida em 23 de dezembro de 2026, todos os planos são de créditos: o Basic custa $20 por mês ou $200 por ano com $21 em créditos por mês, o Pro $200 por mês ou $2.000 por ano com $210, o Enterprise é sob consulta, e as recargas avulsas co
+- A página de cobrança da documentação do OpenHuman, lida no mesmo dia, lista outros planos: Free, Basic a $19,99 por mês ou $199 por ano e Pro a $199,99 por mês ou $1.799,99 por ano, com tarifas por chamada reduzidas em vez de créditos. A PromptQuorum não conseguiu determinar qual página vale; confir
+- A página de preços diz que todas as vendas são definitivas e que pagamentos de assinatura e compras de créditos não são reembolsáveis, inclusive em períodos de cobrança parciais e créditos não usados; você pode cancelar para interromper cobranças futuras. A PromptQuorum leu essas condições e não as 
+- $20/mês ou $200/ano; $21 em créditos/mês
+- $200/mês ou $2.000/ano; $210 em créditos/mês
+- Sob consulta (falar com vendas)
+- Recargas a partir de $5, sem assinatura
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: qual preço vale para a rota gerenciada da TinyHumans no OpenHuman. A página de preços lista planos de créditos e não cita o OpenHuman, e a página de cobrança da documentação lista outros planos.
+- Não verificado: os números de benchmark do fabricante e a afirmação de que 500 agentes caberiam em um servidor barato, que a PromptQuorum não repetiu, além dos números de usuários de redes sociais citados no site do fabricante.
+- Não verificado: telemetria e análises dentro do app. A política de privacidade cita o monitoramento operacional como medida de segurança e diz que o serviço não faz monitoramento do sistema em segundo plano; nem ela nem a documentação de privacidade mencionam telemetria ou análises do app.
+- Não verificado: onde a memória é armazenada. O FAQ do site e a documentação de privacidade divergem (veja Privacidade e fluxo de dados).
+- O README do fabricante traz uma tabela comparativa própria com Claude Code, Codex, OpenClaw e Hermes Agent; esses números vêm do benchmark de dez tarefas do próprio fabricante, e a PromptQuorum não os repetiu.
+- Segundo a documentação, ele pode usar Ollama, LM Studio, MLX ou um servidor local compatível com a OpenAI, e o modo de privacidade local_only mantém a inferência no dispositivo. Você instala o ambiente e baixa os modelos por conta própria, o reconhecimento de voz fica fora do local_only, e o local_o
+- O software é GPL-3.0, e o fabricante o chama de gratuito. A rota gerenciada depende de serviços da TinyHumans; a página de preços lista planos de créditos a partir de $20 por mês e não cita o OpenHuman, e você pode usar os seus próprios provedores no lugar.
+- Onde o OpenHuman guarda a memória?
+- As fontes divergem. O FAQ do site diz no seu computador; a documentação de privacidade diz no CortexDB, hospedado pela TinyHumans ou em um endpoint que você escolher, e não em um banco de dados no seu computador. No modo de privacidade local_only, a documentação exige que esse endpoint esteja no mes
+- Existe um app para celular?
+- Não como produto lançado. A documentação descreve um app companheiro para iOS que alcança o seu OpenHuman de desktop por pareamento com QR code e o chama de experimental e não lançado.
+- O que o fabricante diz sobre o script de instalação?
+- Segundo o INSTALL.md, o script verifica o SHA-256 do arquivo baixado, mas não é assinado; ele recomenda lê-lo antes ou executá-lo com --dry-run. Os instaladores comuns são a alternativa.
+- No papel, ele cobre muita coisa: instaladores para os três sistemas de desktop, modelos locais e na nuvem, MCP, uma barreira de aprovação e um modo de privacidade. O desenvolvimento é ativo, com uma versão em 9 de outubro de 2026 e um commit em 15 de dezembro de 2026.
+- As trocas são reais. A rota padrão usa serviços hospedados, o site e a documentação do fabricante divergem sobre onde fica a memória, o reconhecimento de voz fica fora do modo de privacidade, o preço da rota gerenciada não está claro, e os números de velocidade e custo são do próprio fabricante. A P
+- [Site do OpenHuman](https://tinyhumans.ai/openhuman) — descrição do fabricante, FAQ e página de download, lido em 23 de dezembro de 2026.
+- [Repositório do OpenHuman no GitHub](https://github.com/tinyhumansai/openhuman) — licença, último commit e README, lido em 23 de dezembro de 2026.
+- [Versão v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — última versão, data e arquivos de instalação, lido em 23 de dezembro de 2026.
+- [Documentação de primeiros passos](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — instalação, primeira execução, RAM recomendada, lido em 23 de dezembro de 2026.
+- [Documentação do modo de privacidade](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — o que o local_only restringe e o que não cobre, lido em 23 de dezembro de 2026.
+- [Documentação de modelos locais e BYOK](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — ambientes e provedores suportados, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://tinyhumans.ai/privacy) — nome da empresa, endereço, declarações de retenção, lido em 23 de dezembro de 2026.
+- [Termos de uso](https://tinyhumans.ai/terms) — nome da empresa e endereço, lido em 23 de dezembro de 2026.
+- [Preços da TinyHumans](https://tinyhumans.ai/pricing) — planos de créditos e regras de reembolso, sem preço do OpenHuman, lido em 23 de dezembro de 2026.
+- [Documentação de privacidade e segurança](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — armazenamento da memória, guarda de tokens, declaração sobre treinamento, exclusão, lido em 23 de dezembro de 2026.
+- [Documentação da memória](https://tinyhumans.gitbook.io/openhuman/features/memory) — mecanismos de memória, CortexDB e o caso sem login, lido em 23 de dezembro de 2026.
+- [Documentação de cobrança e uso](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — a tabela de planos da documentação, lido em 23 de dezembro de 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — caminhos de instalação, verificação da soma e aviso sobre o script não assinado, lido em 23 de dezembro de 2026.
+- [Documentação de canais](https://tinyhumans.gitbook.io/openhuman/features/channels) — provedores de canais e valor padrão da lista de remetentes, lido em 23 de dezembro de 2026.
+- [Documentação do app companheiro para iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — estado do cliente móvel, lido em 23 de dezembro de 2026.
+- [Arquivos de idioma da interface](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 arquivos de idioma no repositório, lido em 23 de dezembro de 2026.
+- OpenHuman 点评：内置记忆的开源桌面 AI 智能体
+- OpenHuman 点评：内置记忆的开源桌面 AI 智能体
+- OpenHuman 是 TinyHumans 推出的开源（GPL-3.0）桌面 AI 智能体，支持 macOS、Windows 和 Linux。它整合了内置记忆、应用集成、MCP 服务器和技能，既可使用本地模型，也可使用云端模型。本点评基于厂商网站、GitHub 仓库及其文档，读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自测试过该应用。
+- OpenHuman 是采用 GPL-3.0 的桌面 AI 智能体，内置记忆，提供 119 个应用集成，支持 MCP，并可通过 Ollama 使用本地模型。基于文档梳理隐私、价格与局限。
+- **OpenHuman 是适用于 macOS、Windows 和 Linux 的 GPL-3.0 桌面 AI 智能体，带有记忆、应用集成、MCP 和技能；其 README 将它标注为早期测试版。** 据其文档（读取于 2026 年 12 月 23 日），记忆保存在 CortexDB 中，由 TinyHumans 托管，或位于您指定的端点。
+- GPL-3.0；厂商称其免费。定价页列出的是付费积分套餐，没有提到 OpenHuman。
+- 每个桌面系统都有常规安装包；据厂商的 INSTALL.md，curl 和 PowerShell 安装脚本会校验下载的文件，但脚本本身没有签名。
+- 厂商网站与文档对记忆的存放位置说法不一：网站 FAQ 称在您自己的电脑上；隐私文档称在 CortexDB 中，而不是在您电脑上的数据库里。
+- 该应用由 Tiny Human Intelligence Inc（TinyHumans）开发，其隐私政策列出了美国特拉华州的地址。GitHub 仓库采用 GPL-3.0 许可。2026 年 10 月 9 日发布的 0.64.15 版仍是 GitHub 上的最新发布，主分支的最近一次提交是 2026 年 12 月 15 日（GitHub API，读取于 2026 年 12 月 23 日），因此开发仍在进行，不适用项目停更警告。
+- README 还有其他厂商说法，PromptQuorum 没有测试：500 个智能体可以放在一台低成本服务器上；名为 Jev 的小模型在 1,215 个工具中找到正确工具的比例高于关键词搜索（86.8% 对 70.5%）。
+- 据 INSTALL.md，安装脚本会把下载文件的 SHA-256 与 GitHub 为该版本公布的校验和比对；脚本本身没有签名，文件建议先阅读脚本，或用 --dry-run 运行。另有 Homebrew cask，可能落后于最新版本。
+- curl（macOS/Linux）或 PowerShell；脚本未签名
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman（可能滞后）
+- 应用的第一个界面是登录界面。文档没有说明能否跳过，并称如果未登录且没有 CortexDB 密钥，记忆会关闭。
+- 覆盖文件、仓库、订阅源和应用的内置记忆，每轮之前连同引用一起调出；可在设置中选择 TinyHumans 引擎或自己的 CortexDB。
+- 消息渠道可作为智能体的前端：文档列出 15 家提供商，其中 14 家默认内置，应用为其中八家提供设置向导，包括 Telegram、Discord、iMessage 和电子邮件。
+- 在模型读取之前压缩大型工具结果，以及名为 Jev 的小型工具搜索模型（README；数字来自厂商）。
+- 16 种语言的界面语言文件，包括德语、法语、西班牙语、日语、韩语、葡萄牙语、中文和阿拉伯语，位于仓库的 app/src/lib/i18n 文件夹（读取于 2026 年 12 月 23 日）。
+- 文档称，默认配置使用 OpenHuman 托管的服务来处理登录、模型路由、OAuth、工具调用和网页搜索。在初始设置中，您也可以改为配置自己的模型、搜索、嵌入和连接器密钥。隐私文档补充说，后端负责代理集成请求，因此应用核心不会直接调用第三方 API。
+- 记忆存放位置的说法互相矛盾。网站 FAQ 称，应用建立的关于您的记忆保存在您的电脑上，模型调用会发往您指定的提供商。隐私文档称，记忆项存放在 CortexDB 中，而不是您电脑上的数据库里，由 TinyHumans 托管或位于您指定的 CortexDB 端点，而工作区文件、设置和音频缓冲区留在本地。隐私模式文档称，local_only 要求 CortexDB 端点在同一台电脑上。PromptQuorum 无法判断哪种说法适用于您的配置。
+- 据文档，退出登录不会删除已存储的记忆；全部清除的调用会删除所选引擎持有的全部内容，也可以只忘掉单个条目或整个来源。
+- 隐私模式有三个取值；据文档，目前只有 local_only 会带来限制。它会拒绝外部聊天提供商，并阻止网络工具、网页搜索、集成和云端嵌入；对未运行的运行环境发出的请求会失败，而不会转到云端。文档称语音转文字不在其范围内，因此除非您关闭语音组件，语音输入会发往托管代理或您配置的提供商。
+- 厂商的隐私政策（2026 年 10 月 14 日更新）称，该服务默认按零留存设计，临时任务数据最迟在 30 天内删除，个人信息不会被出售或出租，服务不进行后台系统监控。隐私文档称，对话和记忆从不用于训练 AI 模型。政策没有点名模型提供商。PromptQuorum 没有审计这些说法。
+- 渠道有一个值得检查的默认值：据文档，config.toml 中 allowed_senders 为空会拒绝所有人，但在连接界面把该字段留空会变成通配符，允许任何发送者。
+- **OpenHuman 软件采用 GPL-3.0；厂商的定价页销售的是托管服务的积分，没有提到 OpenHuman。**
+- 据 [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)（读取于 2026 年 12 月 23 日），所有套餐都按积分计：Basic 每月 $20 或每年 $200，每月含 $21 积分；Pro 每月 $200 或每年 $2,000，含 $210；Enterprise 为定制；按量充值从 $5 起。该页称积分可用于 OpenCompany、Medulla 或 API，软件本身开源且免费。它没有说明 OpenHuman 的托管路线适用哪种价格。
+- 同一天读取的 OpenHuman 文档计费页列出了不同的套餐：Free、每月 $19.99 或每年 $199 的 Basic，以及每月 $199.99 或每年 $1,799.99 的 Pro，采用折扣后的按次计费而不是积分。PromptQuorum 无法判断以哪一页为准；付款前请向厂商确认当前价格。
+- 定价页称所有销售均为最终交易，订阅付款和积分购买均不可退款，包括未满的计费周期和未使用的积分；您可以取消订阅以停止后续扣款。PromptQuorum 只是读取了这些条款，没有测试。
+- $200/月或 $2,000/年；每月 $210 积分
+- 未核实：TinyHumans 为 OpenHuman 提供的托管路线适用哪种价格。定价页列出的是积分套餐，没有提到 OpenHuman，而文档计费页列出的是另一组套餐。
+- 未核实：厂商的基准测试数据，以及 500 个智能体可放在一台低成本服务器上的说法（PromptQuorum 没有复现），还有厂商网站引用的社交媒体用户数。
+- 未核实：应用内的遥测和分析。隐私政策把运营监控列为安全措施，并称不进行后台系统监控；政策和隐私文档都没有提到应用的遥测或分析。
+- 未核实：记忆究竟存放在哪里。网站 FAQ 与隐私文档说法不一（见“隐私与数据流向”）。
+- 厂商的 README 有一张自己的对比表，涉及 Claude Code、Codex、OpenClaw 和 Hermes Agent；这些数字来自厂商自己的十项任务基准测试，PromptQuorum 没有复现。
+- 据文档，它可以使用 Ollama、LM Studio、MLX 或兼容 OpenAI 的本地服务器，隐私模式 local_only 会把推理保留在设备上。运行环境和模型都需要您自己安装和拉取，语音转文字不在 local_only 的范围内，而且 local_only 要求记忆位于同一台电脑上的 CortexDB 端点。
+- 软件采用 GPL-3.0，厂商称其免费。托管路线依赖 TinyHumans 的服务；定价页列出每月 $20 起的积分套餐，没有提到 OpenHuman，您也可以改用自己的提供商。
+- 各来源说法不一。网站 FAQ 称在您自己的电脑上；隐私文档称在 CortexDB 中，由 TinyHumans 托管或位于您指定的端点，而不是在您电脑上的数据库里。在隐私模式 local_only 下，文档要求该端点位于同一台电脑上。
+- 作为已发布的产品没有。文档介绍了一个通过二维码配对连接桌面版 OpenHuman 的 iOS 配套应用，并称其为实验性质、尚未发布。
+- 据 INSTALL.md，脚本会校验下载文件的 SHA-256，但脚本本身没有签名；建议先阅读，或用 --dry-run 运行。常规安装包是替代方案。
+- 从纸面上看，它覆盖面很广：三大桌面系统的安装包、本地和云端模型、MCP、审批关卡和隐私模式。开发十分活跃，2026 年 10 月 9 日有发布，2026 年 12 月 15 日有提交。
+- 取舍是实实在在的。默认路线使用托管服务，厂商网站与文档对记忆存放位置说法不一，语音转文字不在隐私模式范围内，托管路线适用的价格不明确，速度和成本数字来自厂商自己。PromptQuorum 没有测试过该应用。请先用不含敏感数据的账号试用，并在连接真实数据之前配置好本地模型和审批。
+- [OpenHuman 网站](https://tinyhumans.ai/openhuman) — 厂商说明、FAQ 和下载页，读取于 2026 年 12 月 23 日。
+- [OpenHuman GitHub 仓库](https://github.com/tinyhumansai/openhuman) — 许可证、最新提交和 README，读取于 2026 年 12 月 23 日。
+- [v0.64.15 发布](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — 最新发布、日期和安装文件，读取于 2026 年 12 月 23 日。
+- [入门文档](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — 安装、首次运行、推荐内存，读取于 2026 年 12 月 23 日。
+- [隐私模式文档](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — local_only 限制什么、不涵盖什么，读取于 2026 年 12 月 23 日。
+- [本地与自带密钥模型文档](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — 支持的运行环境和提供商，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://tinyhumans.ai/privacy) — 公司名称、地址、留存说明，读取于 2026 年 12 月 23 日。
+- [服务条款](https://tinyhumans.ai/terms) — 公司名称和地址，读取于 2026 年 12 月 23 日。
+- [TinyHumans 定价](https://tinyhumans.ai/pricing) — 积分套餐和退款条款，没有 OpenHuman 价格，读取于 2026 年 12 月 23 日。
+- [隐私与安全文档](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — 记忆存储、令牌保管、训练声明、删除，读取于 2026 年 12 月 23 日。
+- [记忆文档](https://tinyhumans.gitbook.io/openhuman/features/memory) — 记忆引擎、CortexDB 以及未登录的情形，读取于 2026 年 12 月 23 日。
+- [计费与用量文档](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — 文档中的套餐表，读取于 2026 年 12 月 23 日。
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — 安装途径、校验和检查以及未签名脚本的提示，读取于 2026 年 12 月 23 日。
+- [渠道文档](https://tinyhumans.gitbook.io/openhuman/features/channels) — 渠道提供商和发送者名单的默认值，读取于 2026 年 12 月 23 日。
+- [iOS 配套应用文档](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — 移动客户端的状态，读取于 2026 年 12 月 23 日。
+- [界面语言文件](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 仓库中的 16 个语言文件，读取于 2026 年 12 月 23 日。
+- [OpenClaw 点评](/zh/power-local-llm/openclaw-review) — 开源智能体网关。
+- [Hermes Agent 点评](/zh/power-local-llm/hermes-agent-review) — 具备持久记忆的自托管智能体。
+- [Agent Zero 点评](/zh/power-local-llm/agent-zero-review) — 具备编程能力的极简自主智能体。
+- [Nanobot 点评](/zh/power-local-llm/nanobot-review) — 带 MCP 工具的自托管个人智能体。
+- مراجعة OpenHuman — وكيل ذكاء اصطناعي مفتوح بذاكرة
+- OpenHuman وكيل ذكاء اصطناعي مفتوح المصدر (GPL-3.0) لسطح المكتب من TinyHumans يعمل على macOS وWindows وLinux. يجمع بين ذاكرة مدمجة وتكاملات مع التطبيقات وخوادم MCP ومهارات، ويمكنه استخدام نماذج محلية أو نماذج سحابية. تستند هذه المراجعة إلى موقع الجهة المطوِّرة ومستودع GitHub ووثائقه، وقد قُرئت في 23 
+- OpenHuman وكيل ذكاء اصطناعي لسطح المكتب بترخيص GPL-3.0 مع ذاكرة و119 تكاملًا ودعم MCP ونماذج محلية عبر Ollama. الخصوصية والأسعار والحدود بحسب الوثائق.
+- **OpenHuman وكيل ذكاء اصطناعي لسطح المكتب بترخيص GPL-3.0 مع ذاكرة وMCP ومهارات؛ ويصفه README بنسخة تجريبية مبكرة.** بحسب وثائقه، التي قُرئت في 23 ديسمبر 2026، تُخزَّن الذاكرة في CortexDB، مستضافًا لدى TinyHumans أو على نقطة نهاية تختارها.
+- ترخيص GPL-3.0؛ وتصفه الجهة المطوِّرة بأنه مجاني. تعرض صفحة الأسعار خطط رصيد مدفوعة ولا تذكر OpenHuman.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- يتوفر تنزيل عادي لكل نظام تشغيل لسطح المكتب؛ وبحسب ملف INSTALL.md لدى الجهة المطوِّرة، يتحقق سكربتا التثبيت بـ curl وPowerShell من الملف المنزَّل، لكنهما غير موقَّعين.
+- يصف موقع الجهة المطوِّرة ووثائقها مكان الذاكرة بشكل مختلف: تقول الأسئلة الشائعة في الموقع إنها على جهازك؛ وتقول وثائق الخصوصية إنها في CortexDB وليست في قاعدة بيانات على جهازك.
+- التطبيق من شركة Tiny Human Intelligence Inc ‏(TinyHumans)، وتذكر سياسة الخصوصية لديها عنوانًا في ولاية ديلاوير بالولايات المتحدة. مستودع GitHub مرخّص بـ GPL-3.0. الإصدار 0.64.15، المنشور في 9 أكتوبر 2026، ما زال أحدث إصدار على GitHub، وآخر commit في الفرع الرئيسي بتاريخ 15 ديسمبر 2026 (واجهة GitHub 
+- يذكر README ادعاءات أخرى للجهة المطوِّرة لم تختبرها PromptQuorum: يمكن تشغيل 500 وكيل على خادم منخفض التكلفة، ويجد نموذج صغير باسم Jev الأداة المناسبة بين 1,215 أداة بنسبة أعلى من البحث بالكلمات المفتاحية (86.8% مقابل 70.5%).
+- بحسب INSTALL.md، يقارن سكربت التثبيت SHA-256 للملف المنزَّل بمجموع التحقق الذي ينشره GitHub للإصدار؛ والسكربت نفسه غير موقَّع، وينصح الملف بقراءته أولًا أو تشغيله بالخيار --dry-run. ويوجد أيضًا cask في Homebrew قد يتأخر عن أحدث إصدار.
+- curl (macOS/Linux) أو PowerShell؛ السكربت غير موقَّع
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman (قد يتأخر)
+- الشاشة الأولى في التطبيق هي شاشة تسجيل الدخول. لا تذكر الوثائق ما إذا كان يمكن تخطيها، وتقول إن الذاكرة تتوقف إذا لم تسجّل الدخول ولم يكن لديك مفتاح CortexDB.
+- ذاكرة مدمجة عبر الملفات والمستودعات والخلاصات والتطبيقات، تُستدعى قبل كل دور مع اقتباسات؛ ويمكنك في الإعدادات اختيار محرك TinyHumans أو CortexDB الخاص بك.
+- قنوات مراسلة تعمل واجهات للوكيل: تذكر الوثائق 15 مزوِّدًا، منها 14 مضمَّنة افتراضيًا، وللتطبيق مسار إعداد داخلي لثمانية منها، منها Telegram وDiscord وiMessage والبريد الإلكتروني.
+- ضغط نتائج الأدوات الكبيرة قبل أن يقرأها النموذج، ونموذج صغير للبحث عن الأدوات باسم Jev (README؛ الأرقام من الجهة المطوِّرة).
+- ملفات لغة الواجهة بـ 16 لغة، منها الألمانية والفرنسية والإسبانية واليابانية والكورية والبرتغالية والصينية والعربية، في مجلد app/src/lib/i18n بالمستودع (قُرئ في 23 ديسمبر 2026).
+- تقول الوثائق إن الإعداد الافتراضي يستخدم خدمات OpenHuman المستضافة لتسجيل الدخول وتوجيه النماذج وOAuth واستدعاء الأدوات والبحث في الويب. وفي الإعداد الأولي يمكنك بدلًا من ذلك تحديد مفاتيحك الخاصة للنموذج والبحث والتضمينات والموصِّلات. وتضيف وثائق الخصوصية أن الخادم الخلفي يتوسط في طلبات التكامل، فلا
+- مكان الذاكرة موصوف بشكل متناقض. تقول الأسئلة الشائعة في الموقع إن الذاكرة التي يبنيها التطبيق عنك تبقى على جهازك وإن استدعاءات النموذج تذهب إلى المزوِّد الذي تحدده. وتقول وثائق الخصوصية إن عناصر الذاكرة تُخزَّن في CortexDB وليس في قاعدة بيانات على جهازك، مستضافة لدى TinyHumans أو على نقطة نهاية Cort
+- بحسب الوثائق، لا يحذف تسجيل الخروج الذاكرة المخزَّنة؛ ويزيل استدعاء المسح الكامل كل ما يحتفظ به المحرك المختار، ويمكنك أيضًا نسيان عناصر مفردة أو مصدر كامل.
+- لوضع الخصوصية ثلاث قيم؛ وبحسب الوثائق لا يقيّد شيئًا حاليًا سوى local_only. فهو يرفض مزوِّدي الدردشة الخارجيين ويحجب أدوات الشبكة والبحث في الويب والتكاملات والتضمينات السحابية، ويفشل أي طلب إلى بيئة تشغيل غير شغّالة بدلًا من التحويل إلى السحابة. وتقول الوثائق إن تحويل الكلام إلى نص خارج نطاقه، فيذه
+- تقول سياسة الخصوصية لدى الجهة المطوِّرة، المحدَّثة في 14 أكتوبر 2026، إن الخدمة مصمَّمة على عدم الاحتفاظ بالبيانات افتراضيًا، وإن بيانات المهام المؤقتة تُحذف خلال 30 يومًا كحد أقصى، وإن المعلومات الشخصية لا تُباع ولا تُؤجَّر، وإن الخدمة لا تجري مراقبة للنظام في الخلفية. وتقول وثائق الخصوصية إن المحا
+- في القنوات قيمة افتراضية تستحق المراجعة: بحسب الوثائق، تمنع القائمة الفارغة allowed_senders في config.toml الجميع، لكن ترك الحقل فارغًا في شاشة الاتصالات يتحول إلى رمز عام يسمح لأي مرسل.
+- **برمجية OpenHuman بترخيص GPL-3.0؛ وصفحة أسعار الجهة المطوِّرة تبيع رصيدًا للخدمات المستضافة ولا تذكر OpenHuman.**
+- بحسب [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)، التي قُرئت في 23 ديسمبر 2026، كل الخطط قائمة على الرصيد: خطة Basic بسعر $20 شهريًا أو $200 سنويًا مع رصيد $21 شهريًا، وخطة Pro بسعر $200 شهريًا أو $2,000 سنويًا مع $210، وخطة Enterprise حسب الطلب، وتبدأ إعادة الشحن حسب الاستخدام من $5. وتق
+- وتعرض صفحة الفوترة في وثائق OpenHuman، التي قُرئت في اليوم نفسه، خططًا أخرى: Free، وBasic بسعر $19.99 شهريًا أو $199 سنويًا، وPro بسعر $199.99 شهريًا أو $1,799.99 سنويًا، مع أسعار مخفضة لكل استدعاء بدلًا من الرصيد. لم تستطع PromptQuorum تحديد أي الصفحتين هي المعتمدة؛ فتأكد من السعر الحالي لدى الجهة 
+- تقول صفحة الأسعار إن كل المبيعات نهائية وإن مدفوعات الاشتراك ومشتريات الرصيد غير قابلة للاسترداد، بما في ذلك فترات الفوترة الجزئية والرصيد غير المستخدم؛ ويمكنك الإلغاء لإيقاف الخصومات المستقبلية. قرأت PromptQuorum هذه الشروط ولم تختبرها.
+- $20/شهر أو $200/سنة؛ رصيد $21/شهر
+- $200/شهر أو $2,000/سنة؛ رصيد $210/شهر
+- حسب الطلب (تواصل مع المبيعات)
+- ما لم تتمكن PromptQuorum من التحقق منه
+- لم يُتحقق منه: أي سعر ينطبق على مسار TinyHumans المُدار في OpenHuman. تعرض صفحة الأسعار خطط رصيد ولا تذكر OpenHuman، وتعرض صفحة الفوترة في الوثائق خططًا أخرى.
+- لم يُتحقق منه: أرقام الاختبارات المرجعية لدى الجهة المطوِّرة وادعاء أن 500 وكيل يعملون على خادم منخفض التكلفة (لم تعدها PromptQuorum)، وأعداد مستخدمي وسائل التواصل المقتبسة في موقع الجهة المطوِّرة.
+- لم يُتحقق منه: القياس عن بُعد والتحليلات داخل التطبيق. تذكر سياسة الخصوصية المراقبة التشغيلية إجراءً أمنيًا وتقول إن الخدمة لا تجري مراقبة للنظام في الخلفية؛ ولا هي ولا وثائق الخصوصية تذكر القياس عن بُعد أو التحليلات في التطبيق.
+- لم يُتحقق منه: مكان تخزين الذاكرة. تختلف الأسئلة الشائعة في الموقع عن وثائق الخصوصية (انظر الخصوصية وتدفق البيانات).
+- يتضمن README لدى الجهة المطوِّرة جدول مقارنة خاصًا بها مع Claude Code وCodex وOpenClaw وHermes Agent؛ هذه الأرقام من اختبارها المرجعي من عشر مهام ولم تعدها PromptQuorum.
+- بحسب الوثائق يمكنه استخدام Ollama أو LM Studio أو MLX أو خادم محلي متوافق مع OpenAI، ويُبقي وضع الخصوصية local_only الاستدلال على الجهاز. تثبّت بيئة التشغيل وتسحب النماذج بنفسك، وتحويل الكلام إلى نص غير مشمول بـ local_only، كما يتطلب local_only أن تكون الذاكرة على نقطة نهاية CortexDB في الحاسوب نفسه
+- البرمجية بترخيص GPL-3.0 وتصفها الجهة المطوِّرة بأنها مجانية. يعتمد المسار المُدار على خدمات TinyHumans؛ وتعرض صفحة الأسعار خطط رصيد تبدأ من $20 شهريًا ولا تذكر OpenHuman، ويمكنك بدلًا من ذلك استخدام مزوِّديك الخاصين.
+- أين يخزّن OpenHuman الذاكرة؟
+- تختلف المصادر. تقول الأسئلة الشائعة في الموقع إنها على جهازك؛ وتقول وثائق الخصوصية إنها في CortexDB، مستضافة لدى TinyHumans أو على نقطة نهاية تختارها، وليست في قاعدة بيانات على جهازك. وفي وضع الخصوصية local_only تشترط الوثائق أن تكون نقطة النهاية على الحاسوب نفسه.
+- ليس كمنتج مُطلَق. تصف الوثائق تطبيقًا مرافقًا لنظام iOS يصل إلى OpenHuman على سطح المكتب عبر اقتران رمز QR، وتصفه بأنه تجريبي وغير مُطلَق.
+- ماذا تقول الجهة المطوِّرة عن سكربت التثبيت؟
+- بحسب INSTALL.md، يتحقق السكربت من SHA-256 للملف المنزَّل لكنه غير موقَّع؛ وينصح بقراءته أولًا أو تشغيله بالخيار --dry-run. وتبقى المثبِّتات العادية بديلًا.
+- على الورق يغطي الكثير: مثبّتات لأنظمة سطح المكتب الثلاثة، ونماذج محلية وسحابية، وMCP، وبوابة موافقة، ووضع خصوصية. والتطوير نشط، مع إصدار في 9 أكتوبر 2026 وcommit في 15 ديسمبر 2026.
+- المفاضلات حقيقية. فالمسار الافتراضي يستخدم خدمات مستضافة، ويختلف موقع الجهة المطوِّرة عن وثائقها في مكان الذاكرة، وتحويل الكلام إلى نص خارج وضع الخصوصية، والسعر المنطبق على المسار المُدار غير واضح، وأرقام السرعة والتكلفة من الجهة المطوِّرة نفسها. لم تختبر PromptQuorum التطبيق. جرّبه أولًا بحساب لا ي
+- [موقع OpenHuman](https://tinyhumans.ai/openhuman) — وصف الجهة المطوِّرة والأسئلة الشائعة وصفحة التنزيل، قُرئ في 23 ديسمبر 2026.
+- [مستودع OpenHuman على GitHub](https://github.com/tinyhumansai/openhuman) — الترخيص وآخر commit وREADME، قُرئ في 23 ديسمبر 2026.
+- [الإصدار v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — أحدث إصدار وتاريخه وملفات التثبيت، قُرئ في 23 ديسمبر 2026.
+- [وثائق البدء](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — التثبيت والتشغيل الأول وذاكرة RAM الموصى بها، قُرئ في 23 ديسمبر 2026.
+- [وثائق وضع الخصوصية](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — ما يقيّده local_only وما لا يشمله، قُرئ في 23 ديسمبر 2026.
+- [وثائق النماذج المحلية ومفاتيحك الخاصة](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — بيئات التشغيل والمزوِّدون المدعومون، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://tinyhumans.ai/privacy) — اسم الشركة والعنوان وتصريحات الاحتفاظ، قُرئ في 23 ديسمبر 2026.
+- [شروط الاستخدام](https://tinyhumans.ai/terms) — اسم الشركة والعنوان، قُرئ في 23 ديسمبر 2026.
+- [أسعار TinyHumans](https://tinyhumans.ai/pricing) — خطط الرصيد وشروط الاسترداد دون سعر لـ OpenHuman، قُرئ في 23 ديسمبر 2026.
+- [وثائق الخصوصية والأمان](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — تخزين الذاكرة وحفظ الرموز وتصريح التدريب والحذف، قُرئ في 23 ديسمبر 2026.
+- [وثائق الذاكرة](https://tinyhumans.gitbook.io/openhuman/features/memory) — محركات الذاكرة وCortexDB وحالة عدم تسجيل الدخول، قُرئ في 23 ديسمبر 2026.
+- [وثائق الفوترة والاستخدام](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — جدول الخطط في الوثائق، قُرئ في 23 ديسمبر 2026.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — طرق التثبيت والتحقق من مجموع التحقق وتحذير السكربت غير الموقَّع، قُرئ في 23 ديسمبر 2026.
+- [وثائق القنوات](https://tinyhumans.gitbook.io/openhuman/features/channels) — مزوِّدو القنوات والقيمة الافتراضية لقائمة المرسلين، قُرئ في 23 ديسمبر 2026.
+- [وثائق التطبيق المرافق لنظام iOS](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — حالة عميل الجوال، قُرئ في 23 ديسمبر 2026.
+- [ملفات لغة الواجهة](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 16 ملف لغة في المستودع، قُرئ في 23 ديسمبر 2026.
+- OpenHuman은 TinyHumans가 만든 오픈소스(GPL-3.0) 데스크톱 AI 에이전트로, macOS, Windows, Linux에서 사용할 수 있습니다. 내장 메모리, 앱 연동, MCP 서버, 스킬을 결합했으며 로컬 모델과 클라우드 모델을 모두 쓸 수 있습니다. 이 리뷰는 제작사 웹사이트, GitHub 저장소, 문서를 2026년 12월 23일에 읽은 내용을 바탕으로 합니다. PromptQuorum은 이 앱을 직접 사용해 보지 않았습니다.
+- OpenHuman은 GPL-3.0 데스크톱 AI 에이전트로 메모리, 119개 앱 연동, MCP, Ollama 로컬 모델을 지원합니다. 문서 기준으로 개인정보, 요금, 한계를 정리했습니다.
+- **OpenHuman은 macOS, Windows, Linux용 GPL-3.0 데스크톱 AI 에이전트로, 메모리, 앱 연동, MCP, 스킬을 갖추었으며 README는 초기 베타라고 밝힙니다.** 2026년 12월 23일에 읽은 문서에 따르면 메모리는 CortexDB에 저장되며, TinyHumans가 호스팅하거나 사용자가 지정한 엔드포인트에 있습니다.
+- GPL-3.0이며 제작사는 무료라고 설명합니다. 가격 페이지에는 유료 크레딧 요금제가 나와 있고 OpenHuman은 언급되지 않습니다.
+- 데스크톱 OS마다 일반 설치 파일이 있습니다. 제작사의 INSTALL.md에 따르면 curl과 PowerShell 설치 스크립트는 내려받은 파일을 검증하지만, 스크립트 자체는 서명되어 있지 않습니다.
+- 제작사의 사이트와 문서는 메모리 저장 위치를 다르게 설명합니다. 사이트 FAQ는 사용자의 컴퓨터라고 하고, 개인정보 문서는 사용자 컴퓨터의 데이터베이스가 아니라 CortexDB라고 합니다.
+- 이 앱은 Tiny Human Intelligence Inc(TinyHumans)가 만들며, 개인정보 처리방침에는 미국 델라웨어주 주소가 적혀 있습니다. GitHub 저장소의 라이선스는 GPL-3.0입니다. 2026년 10월 9일에 공개된 0.64.15 버전이 여전히 GitHub의 최신 릴리스이고, 메인 브랜치의 마지막 커밋은 2026년 12월 15일입니다(GitHub API, 2026년 12월 23일에 읽음). 따라서 개발이 계속되고 있으며 방치 프로젝트 경고는 해당하지 않습니다.
+- README에는 PromptQuorum이 시험하지 않은 제작사 주장이 더 있습니다. 에이전트 500개를 저비용 서버 한 대에 올릴 수 있다는 것, 그리고 Jev라는 소형 모델이 1,215개 도구 중 알맞은 것을 키워드 검색보다 더 자주 찾는다는 것(86.8% 대 70.5%)입니다.
+- INSTALL.md에 따르면 설치 스크립트는 내려받은 파일의 SHA-256을 GitHub가 릴리스에 게시한 체크섬과 대조합니다. 스크립트 자체는 서명되어 있지 않으며, 먼저 읽어 보거나 --dry-run으로 실행하라고 권합니다. Homebrew cask도 있으며 최신 버전보다 늦을 수 있습니다.
+- curl(macOS/Linux) 또는 PowerShell, 스크립트 서명 없음
+- [Homebrew](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md)
+- brew install --cask openhuman(늦을 수 있음)
+- 앱의 첫 화면은 로그인 화면입니다. 건너뛸 수 있는지는 문서에 나와 있지 않으며, 로그인하지 않았고 CortexDB 키도 없으면 메모리가 꺼진다고 설명합니다.
+- 파일, 저장소, 피드, 앱을 아우르는 내장 메모리로, 매 턴 전에 인용과 함께 호출되며 설정에서 TinyHumans 엔진 또는 직접 운영하는 CortexDB를 고를 수 있습니다.
+- 에이전트의 프런트엔드로 쓰는 메시징 채널. 문서는 제공업체 15개(기본 포함 14개)를 나열하며, 앱은 Telegram, Discord, iMessage, 이메일 등 8개에 설정 화면을 제공합니다.
+- 모델이 읽기 전에 큰 도구 결과를 압축하는 기능과 Jev라는 소형 도구 검색 모델(README, 수치는 제작사 것).
+- 한국어, 일본어, 독일어, 프랑스어, 스페인어, 포르투갈어, 중국어, 아랍어를 포함해 16개 언어의 인터페이스 언어 파일이 저장소의 app/src/lib/i18n 폴더에 있습니다(2026년 12월 23일에 읽음).
+- 문서에 따르면 기본 설정은 로그인, 모델 라우팅, OAuth, 도구 호출, 웹 검색에 OpenHuman이 호스팅하는 서비스를 사용합니다. 초기 설정에서 대신 사용자의 모델, 검색, 임베딩, 커넥터 키를 지정할 수도 있습니다. 개인정보 문서는 백엔드가 연동 요청을 중개하므로 앱 핵심부가 서드파티 API를 직접 호출하지 않는다고 덧붙입니다.
+- 메모리 저장 위치는 서로 어긋나게 설명됩니다. 사이트 FAQ는 앱이 만드는 사용자에 대한 메모리가 사용자의 컴퓨터에 있고, 모델 호출은 사용자가 지정한 제공업체로 간다고 설명합니다. 개인정보 문서는 메모리 항목이 사용자 컴퓨터의 데이터베이스가 아니라 CortexDB에 저장되며 TinyHumans가 호스팅하거나 사용자가 지정한 CortexDB 엔드포인트에 있고, 작업 공간 파일, 설정, 오디오 버퍼는 로컬에 남는다고 설명합니다. 개인정보 보호 모드 문서는 local_only에서는 같은 컴퓨터의 CortexDB 엔드포인트가 필요하다고 
+- 문서에 따르면 로그아웃해도 저장된 메모리는 삭제되지 않습니다. 전체 삭제 호출은 선택한 엔진이 보유한 모든 것을 제거하며, 개별 항목이나 소스 전체만 잊게 할 수도 있습니다.
+- 개인정보 보호 모드에는 세 가지 값이 있으며, 문서에 따르면 현재 제한을 거는 것은 local_only뿐입니다. 외부 채팅 제공업체를 거부하고 네트워크 도구, 웹 검색, 연동, 클라우드 임베딩을 차단하며, 실행 중이지 않은 런타임에 대한 요청은 클라우드로 넘어가지 않고 실패합니다. 문서는 음성 인식이 대상이 아니라고 설명하므로, 음성 구성 요소를 끄지 않으면 음성 입력은 호스팅 프록시 또는 사용자가 설정한 제공업체로 전달됩니다.
+- 2026년 10월 14일에 갱신된 제작사의 개인정보 처리방침은 서비스가 기본적으로 데이터를 보존하지 않도록 설계되었고, 임시 작업 데이터는 최대 30일 이내에 삭제되며, 개인정보를 판매하거나 대여하지 않고, 백그라운드 시스템 모니터링을 하지 않는다고 밝힙니다. 개인정보 문서는 대화와 메모리가 AI 모델 학습에 쓰이지 않는다고 설명합니다. 방침은 모델 제공업체의 이름을 언급하지 않습니다. PromptQuorum은 이러한 진술을 감사하지 않았습니다.
+- 채널에는 살펴볼 기본값이 있습니다. 문서에 따르면 config.toml의 allowed_senders가 비어 있으면 모두 거부되지만, 연결 화면에서 칸을 비워 두면 와일드카드가 되어 모든 발신자가 허용됩니다.
+- **OpenHuman 소프트웨어는 GPL-3.0이며, 제작사의 가격 페이지는 호스팅 서비스용 크레딧을 판매하고 OpenHuman은 언급하지 않습니다.**
+- 2026년 12월 23일에 읽은 [tinyhumans.ai/pricing](https://tinyhumans.ai/pricing)에 따르면 모든 요금제는 크레딧 방식입니다. Basic은 월 $20 또는 연 $200에 월 $21어치 크레딧, Pro는 월 $200 또는 연 $2,000에 $210어치, Enterprise는 맞춤이며, 사용량 기반 충전은 $5부터입니다. 페이지는 크레딧을 OpenCompany, Medulla, API에 쓸 수 있고 소프트웨어 자체는 오픈소스이며 무료라고 설명합니다. OpenHuman의 관리형 경로에 어떤 
+- 같은 날 읽은 OpenHuman 문서의 결제 페이지는 다른 요금제를 나열합니다. Free, 월 $19.99 또는 연 $199의 Basic, 월 $199.99 또는 연 $1,799.99의 Pro이며, 크레딧 대신 호출당 할인 요금을 적용합니다. PromptQuorum은 어느 페이지가 기준인지 판단하지 못했으므로, 결제 전에 제작사에서 현재 가격을 확인하십시오.
+- 가격 페이지는 모든 판매가 최종이며 구독 결제와 크레딧 구매는 일부 청구 기간과 미사용 크레딧을 포함해 환불되지 않는다고 설명합니다. 해지하면 이후 청구가 중단됩니다. PromptQuorum은 이 조건을 읽었을 뿐 시험하지 않았습니다.
+- 월 $20 또는 연 $200, 월 $21어치 크레딧
+- 월 $200 또는 연 $2,000, 월 $210어치 크레딧
+- 확인하지 못함: OpenHuman용 관리형 TinyHumans 경로에 어떤 가격이 적용되는지. 가격 페이지에는 크레딧 요금제가 나와 있고 OpenHuman은 언급되지 않으며, 문서의 결제 페이지에는 다른 요금제가 나와 있습니다.
+- 확인하지 못함: 제작사의 벤치마크 수치와 에이전트 500개를 저비용 서버 한 대에 올릴 수 있다는 주장(PromptQuorum이 재현하지 않았습니다), 그리고 제작사 사이트에 인용된 소셜 미디어상의 사용자 수.
+- 확인하지 못함: 앱 내 원격 측정과 분석. 개인정보 처리방침은 운영 모니터링을 보안 조치로 언급하고 백그라운드 시스템 모니터링은 하지 않는다고 밝히지만, 방침과 개인정보 문서 모두 앱의 원격 측정이나 분석은 언급하지 않습니다.
+- 확인하지 못함: 메모리가 실제로 저장되는 위치. 사이트 FAQ와 개인정보 문서의 설명이 다릅니다(개인정보와 데이터 흐름 참조).
+- 제작사의 README에는 Claude Code, Codex, OpenClaw, Hermes Agent와의 자체 비교표가 있습니다. 그 수치는 제작사의 10개 작업 벤치마크에서 나온 것이며 PromptQuorum은 재현하지 않았습니다.
+- 문서에 따르면 Ollama, LM Studio, MLX 또는 OpenAI 호환 로컬 서버를 쓸 수 있으며, 개인정보 보호 모드 local_only는 추론을 기기 안에 둡니다. 런타임 설치와 모델 내려받기는 사용자가 직접 해야 하고, 음성 인식은 local_only의 대상이 아니며, local_only는 같은 컴퓨터의 CortexDB 엔드포인트에 있는 메모리를 요구합니다.
+- 소프트웨어는 GPL-3.0이며 제작사는 무료라고 설명합니다. 관리형 경로는 TinyHumans 서비스에 의존하며, 가격 페이지에는 월 $20부터의 크레딧 요금제가 나와 있고 OpenHuman은 언급되지 않습니다. 대신 사용자의 제공업체를 연결할 수도 있습니다.
+- OpenHuman은 메모리를 어디에 저장합니까?
+- 출처마다 설명이 다릅니다. 사이트 FAQ는 사용자의 컴퓨터라고 하고, 개인정보 문서는 사용자 컴퓨터의 데이터베이스가 아니라 TinyHumans가 호스팅하거나 사용자가 지정한 엔드포인트의 CortexDB라고 합니다. 개인정보 보호 모드 local_only에서는 문서가 그 엔드포인트가 같은 컴퓨터에 있기를 요구합니다.
+- 출시된 제품으로는 없습니다. 문서는 QR 코드 페어링으로 데스크톱 OpenHuman에 접속하는 iOS 보조 앱을 설명하며, 실험적이고 출시되지 않았다고 밝힙니다.
+- 제작사는 설치 스크립트에 대해 무엇이라고 합니까?
+- INSTALL.md에 따르면 스크립트는 내려받은 파일의 SHA-256을 검증하지만 스크립트 자체는 서명되어 있지 않으며, 먼저 읽어 보거나 --dry-run으로 실행하라고 권합니다. 일반 설치 파일이 대안입니다.
+- 문서상으로는 많은 것을 갖췄습니다. 세 데스크톱 OS용 설치 파일, 로컬 및 클라우드 모델, MCP, 승인 단계, 개인정보 보호 모드입니다. 개발은 활발하며 2026년 10월 9일에 릴리스, 2026년 12월 15일에 커밋이 있었습니다.
+- 절충은 현실적입니다. 기본 경로는 호스팅 서비스를 사용하고, 제작사의 사이트와 문서는 메모리 저장 위치에서 엇갈리며, 음성 인식은 개인정보 보호 모드 밖에 있고, 관리형 경로에 적용되는 가격이 불명확하며, 속도와 비용 수치는 제작사 자신의 것입니다. PromptQuorum은 이 앱을 테스트하지 않았습니다. 먼저 민감하지 않은 계정으로 시험해 보고, 실제 데이터를 연결하기 전에 로컬 모델과 승인 설정을 마치십시오.
+- [OpenHuman 웹사이트](https://tinyhumans.ai/openhuman) — 제작사의 설명, FAQ, 다운로드 페이지, 2026년 12월 23일에 읽음.
+- [OpenHuman GitHub 저장소](https://github.com/tinyhumansai/openhuman) — 라이선스, 최신 커밋, README, 2026년 12월 23일에 읽음.
+- [릴리스 v0.64.15](https://github.com/tinyhumansai/openhuman/releases/tag/v0.64.15) — 최신 릴리스, 날짜, 설치 파일, 2026년 12월 23일에 읽음.
+- [시작하기 문서](https://tinyhumans.gitbook.io/openhuman/overview/getting-started) — 설치, 첫 실행, 권장 RAM, 2026년 12월 23일에 읽음.
+- [개인정보 보호 모드 문서](https://tinyhumans.gitbook.io/openhuman/features/privacy-mode) — local_only가 제한하는 것과 대상이 아닌 것, 2026년 12월 23일에 읽음.
+- [로컬 및 BYOK 모델 문서](https://tinyhumans.gitbook.io/openhuman/features/model-routing/local-and-byok-models) — 지원하는 런타임과 제공업체, 2026년 12월 23일에 읽음.
+- [개인정보 처리방침](https://tinyhumans.ai/privacy) — 회사 이름, 주소, 보존 관련 진술, 2026년 12월 23일에 읽음.
+- [이용 약관](https://tinyhumans.ai/terms) — 회사 이름과 주소, 2026년 12월 23일에 읽음.
+- [TinyHumans 가격](https://tinyhumans.ai/pricing) — 크레딧 요금제와 환불 조건, OpenHuman 가격 없음, 2026년 12월 23일에 읽음.
+- [개인정보 및 보안 문서](https://tinyhumans.gitbook.io/openhuman/features/privacy-and-security) — 메모리 저장, 토큰 보관, 학습 관련 진술, 삭제, 2026년 12월 23일에 읽음.
+- [메모리 문서](https://tinyhumans.gitbook.io/openhuman/features/memory) — 메모리 엔진, CortexDB, 로그인하지 않은 경우, 2026년 12월 23일에 읽음.
+- [결제 및 사용량 문서](https://tinyhumans.gitbook.io/openhuman/features/billing-and-usage) — 문서의 요금제 표, 2026년 12월 23일에 읽음.
+- [INSTALL.md](https://github.com/tinyhumansai/openhuman/blob/main/INSTALL.md) — 설치 경로, 체크섬 검증, 서명 없는 스크립트 안내, 2026년 12월 23일에 읽음.
+- [채널 문서](https://tinyhumans.gitbook.io/openhuman/features/channels) — 채널 제공업체와 발신자 목록 기본값, 2026년 12월 23일에 읽음.
+- [iOS 보조 앱 문서](https://tinyhumans.gitbook.io/openhuman/features/ios-companion) — 모바일 클라이언트 상태, 2026년 12월 23일에 읽음.
+- [인터페이스 언어 파일](https://github.com/tinyhumansai/openhuman/tree/main/app/src/lib/i18n) — 저장소의 16개 언어 파일, 2026년 12월 23일에 읽음.
