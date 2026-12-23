@@ -127696,5 +127696,34 @@
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "fccb7741-9338-47c1-949f-3f2177c7cd3f",
+    "slug": "local-llms/chatbox-review",
+    "date": "2026-12-23T02:09:18.896Z",
+    "fields": [
+      {
+        "field": "title+meta+faq+body",
+        "old": "version 1.24.4, GPLv3 absolute, plans stale, 13 FAQ",
+        "new": "version 1.25.1, README-attributed GPLv3 + Terms conflict, current plans, 15 FAQ incl. name collision, store ratings, DE Rezension, new heroes"
+      }
+    ],
+    "queries": [
+      "chatbox",
+      "chatbox ai",
+      "chatbox free",
+      "chat box",
+      "chatbox ai 評判",
+      "chatbox 후기",
+      "chat-box.ai que es"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 7251,
+      "clicks": 45,
+      "ctr": 0.006206040546131568,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

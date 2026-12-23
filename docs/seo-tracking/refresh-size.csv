@@ -1508,6 +1508,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/local-llms/best-local-llms-business-writing,3101,4403,1356,54,43.7,1.7,48,f07cb34ff,a0b249832
 2026-12-23,batch4,/power-local-llm/voicestudio-review,2734,4099,1678,313,61.4,11.4,62,cb93ca665,a6ff0baf4
 2026-12-23,batch4,/prompt-bites/best-ollama-models-4gb-vram,1696,2348,677,25,39.9,1.5,68,a2457752b,cf3e024b0
+2026-12-23,batch4,/local-llms/chatbox-review,5380,6773,2128,735,39.6,13.7,45,99d1876ad,1c7e96a17
 2026-12-23,batch4,/prompt-engineering/knowledge-cutoffs-and-geo,4899,5000,3630,3529,74.1,72.0,40,96b4ca44c,0782265e7
 2026-12-23,batch4,/power-local-llm/paperclip-review,1940,3050,1234,124,63.6,6.4,34,f3ce25eca,ba272cec8
 2026-12-23,batch4,/power-local-llm/local-llm-chat-assistants-compared,1887,2267,536,156,28.4,8.3,47,9128941a2,8fc5f29a0
