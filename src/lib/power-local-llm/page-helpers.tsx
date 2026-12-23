@@ -1075,6 +1075,7 @@ const HUB_THEMES: Array<{
       'chattermate-review',
       'chatwoot-review',
       'fastgpt-review',
+      'langbot-review',
       'flowise-ai-visual-workflow-builder-review',
       'langchain-review',
       'firecrawl-review',

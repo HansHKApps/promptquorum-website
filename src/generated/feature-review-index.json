@@ -2808,5 +2808,20 @@
     "cluster": "power-local-llm",
     "urlSlug": "typebot-review",
     "url": "/power-local-llm/typebot-review"
+  },
+  "chatwoot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chatwoot-review",
+    "url": "/power-local-llm/chatwoot-review"
+  },
+  "fastgpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fastgpt-review",
+    "url": "/power-local-llm/fastgpt-review"
+  },
+  "langbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "langbot-review",
+    "url": "/power-local-llm/langbot-review"
   }
 }

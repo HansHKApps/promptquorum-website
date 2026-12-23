@@ -973,6 +973,87 @@
   },
   {
     "lang": "en",
+    "title": "How to Write a System Prompt: A Step-by-Step Guide (2026)",
+    "excerpt": "Write a system prompt in six steps: role, rules, format, examples, structure, tests. Template, worked rewrite, and notes for OpenAI, Claude, Gemini and Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "de",
+    "title": "System Prompt schreiben: Schritt-für-Schritt-Anleitung (2026)",
+    "excerpt": "System Prompt in sechs Schritten: Rolle, Regeln, Format, Beispiele, Struktur, Tests. Mit Vorlage, Beispiel und Hinweisen zu OpenAI, Claude, Gemini, Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "fr",
+    "title": "Comment écrire un prompt système : guide pas à pas (2026)",
+    "excerpt": "Écrivez un prompt système en six étapes : rôle, règles, format, exemples, structure, tests. Modèle, réécriture type, notes OpenAI, Claude, Gemini, Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "ja",
+    "title": "システムプロンプトの書き方：ステップ別ガイド（2026年版）",
+    "excerpt": "システムプロンプトを6ステップで書く方法。テンプレート、書き直し例、OpenAI・Claude・Gemini・Ollamaの設定場所を紹介。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "zh",
+    "title": "如何编写系统提示词：分步指南（2026）",
+    "excerpt": "六步写出系统提示词：角色、规则、格式、示例、结构、测试。附模板、改写示例及各服务商字段名，含 Ollama。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "es",
+    "title": "Cómo escribir un system prompt: guía paso a paso (2026)",
+    "excerpt": "Escribe un system prompt en seis pasos: rol, reglas, formato, ejemplos, estructura y pruebas. Plantilla, reescritura y notas de OpenAI, Claude, Gemini y Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "pt",
+    "title": "Como escrever um system prompt: guia passo a passo (2026)",
+    "excerpt": "Escreva um system prompt em seis passos: papel, regras, formato, exemplos, estrutura e testes. Modelo, reescrita e notas para OpenAI, Claude, Gemini e Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "ar",
+    "title": "كيف تكتب System Prompt: دليل خطوة بخطوة (2026)",
+    "excerpt": "اكتب System Prompt في ست خطوات: الدور والقواعد والصيغة والأمثلة والبنية والاختبار. قالب جاهز ومثال إعادة كتابة وملاحظات OpenAI وClaude وGemini وOllama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "ko",
+    "title": "시스템 프롬프트 작성법: 단계별 가이드 (2026)",
+    "excerpt": "시스템 프롬프트를 6단계로 쓰는 법. 템플릿, 재작성 사례, OpenAI·Claude·Gemini·Ollama 필드 정리.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/prompt-engineering/how-to-write-a-system-prompt",
+    "cluster": "prompt-engineering"
+  },
+  {
+    "lang": "en",
     "title": "GPT, Claude or Gemini: How to Pick the Right AI Model",
     "excerpt": "Compare GPT-6.2 Astra, Claude Opus 5.5 and Gemini 4 Carbon by task, price and context window. Decision matrix, vendor price comparison and routing guide.",
     "publishDate": "2026-03-23",
@@ -22924,8 +23005,8 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Apps & Software Directory: 565 Tools for Running AI Locally",
-    "excerpt": "Compare 565 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
+    "title": "Local LLM Apps & Software Directory: 568 Tools for Running AI Locally",
+    "excerpt": "Compare 568 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/directory",
@@ -22933,8 +23014,8 @@
   },
   {
     "lang": "de",
-    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 565 Apps zum lokalen Ausführen",
-    "excerpt": "Lokale KI Software im Vergleich: 565 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 568 Apps zum lokalen Ausführen",
+    "excerpt": "Lokale KI Software im Vergleich: 568 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/de/directory",
@@ -22942,8 +23023,8 @@
   },
   {
     "lang": "fr",
-    "title": "Répertoire des logiciels et outils LLM locaux : 565 apps pour exécuter l'IA en local",
-    "excerpt": "Comparez 565 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
+    "title": "Répertoire des logiciels et outils LLM locaux : 568 apps pour exécuter l'IA en local",
+    "excerpt": "Comparez 568 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/fr/directory",
@@ -22951,8 +23032,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす565のアプリ＆ツール",
-    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを565件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
+    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす568のアプリ＆ツール",
+    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを568件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/ja/directory",
@@ -22960,8 +23041,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI工具与LLM应用目录：565款软件，在本地运行AI",
-    "excerpt": "想知道本地AI有哪些工具？对比565款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
+    "title": "本地AI工具与LLM应用目录：568款软件，在本地运行AI",
+    "excerpt": "想知道本地AI有哪些工具？对比568款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/zh/directory",
@@ -22969,8 +23050,8 @@
   },
   {
     "lang": "es",
-    "title": "Directorio de herramientas y software de LLM local: 565 apps para ejecutar IA en local",
-    "excerpt": "Compara 565 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
+    "title": "Directorio de herramientas y software de LLM local: 568 apps para ejecutar IA en local",
+    "excerpt": "Compara 568 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/es/directory",
@@ -22978,8 +23059,8 @@
   },
   {
     "lang": "pt",
-    "title": "O diretório completo de software de IA e LLM local: 565 apps e ferramentas para executar IA localmente",
-    "excerpt": "Explore 565 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
+    "title": "O diretório completo de software de IA e LLM local: 568 apps e ferramentas para executar IA localmente",
+    "excerpt": "Explore 568 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/pt/directory",
@@ -22987,8 +23068,8 @@
   },
   {
     "lang": "ar",
-    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 565 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
-    "excerpt": "تصفّح 565 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
+    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 568 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
+    "excerpt": "تصفّح 568 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/ar/directory",
@@ -22996,8 +23077,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 565개 앱과 도구",
-    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 565개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
+    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 568개 앱과 도구",
+    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 568개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/ko/directory",
@@ -26894,81 +26975,81 @@
   {
     "lang": "en",
     "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
-    "excerpt": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free, no retraining. ComfyUI/A1111 setup, motion modules, VRAM needs, vs. Stable Video Diffusion.",
+    "excerpt": "AnimateDiff turns SD 1.5/SDXL checkpoints into video, free. ComfyUI setup, SDXL beta module, VRAM needs, licenses and when each repo was last updated.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "AnimateDiff 2026: Stable-Diffusion-Modelle animieren, Kosten & VRAM",
-    "excerpt": "AnimateDiff macht aus Stable-Diffusion-Checkpoints Videos, ohne Neu-Training. ComfyUI- & A1111-Setup, VRAM-Bedarf, Motion-LoRAs und die Lizenz-Feinheiten im Detail.",
+    "excerpt": "AnimateDiff animiert SD-1.5-/SDXL-Checkpoints zu Video, kostenlos. ComfyUI-Setup, SDXL-Beta-Modul, VRAM-Bedarf, Lizenzen und der letzte Stand der Repos.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/de/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "AnimateDiff : animer un modèle Stable Diffusion (guide 2026)",
-    "excerpt": "AnimateDiff transforme des checkpoints Stable Diffusion en vidéo, sans réentraînement. Installation ComfyUI/A1111, besoins VRAM, motion LoRAs et licence en détail.",
+    "excerpt": "AnimateDiff anime les checkpoints SD 1.5/SDXL en vidéo, gratuit. Installation ComfyUI, module SDXL bêta, VRAM, licences et dernière mise à jour des dépôts.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/fr/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "AnimateDiffでStable Diffusionを動画化：2026年ガイド",
-    "excerpt": "AnimateDiffは再学習なしでStable Diffusionチェックポイントを動画化。ComfyUI/A1111のセットアップ、VRAM要件、モーションLoRA、ライセンスの注意点まで解説。",
+    "excerpt": "AnimateDiffでSD 1.5/SDXLモデルをローカルで動画化する方法。ComfyUIの設定、SDXLモジュール、VRAM、ライセンス、各リポジトリの最終更新日を解説します。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/ja/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "AnimateDiff 2026指南：让Stable Diffusion模型动起来",
-    "excerpt": "AnimateDiff无需重新训练即可让Stable Diffusion检查点生成视频。ComfyUI与A1111安装、VRAM需求、运动LoRA与许可证细节全面解析。",
+    "excerpt": "AnimateDiff可在本地让SD 1.5/SDXL模型生成视频。涵盖ComfyUI设置、SDXL运动模块、显存需求、许可证以及各代码库的最近更新时间。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/zh/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "AnimateDiff 2026: anima cualquier modelo Stable Diffusion",
-    "excerpt": "AnimateDiff convierte checkpoints de Stable Diffusion en video sin reentrenar. Instalación en ComfyUI y A1111, VRAM necesaria, motion LoRAs y la letra pequeña de la licencia.",
+    "excerpt": "AnimateDiff anima checkpoints SD 1.5/SDXL en vídeo, gratis. Instalación en ComfyUI, módulo SDXL beta, VRAM, licencias y última actualización de cada repo.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/es/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "AnimateDiff 2026: anime qualquer modelo Stable Diffusion",
-    "excerpt": "O AnimateDiff transforma checkpoints do Stable Diffusion em vídeo sem retreinar. Instalação no ComfyUI e A1111, VRAM necessária, motion LoRAs e detalhes da licença.",
+    "excerpt": "AnimateDiff anima checkpoints SD 1.5/SDXL em vídeo, grátis. Instalação no ComfyUI, módulo SDXL beta, VRAM, licenças e última atualização de cada repo.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/pt/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "دليل AnimateDiff 2026: حرّك أي نموذج Stable Diffusion",
-    "excerpt": "يحوّل AnimateDiff نقاط فحص Stable Diffusion إلى فيديو دون إعادة تدريب. إعداد ComfyUI وA1111، متطلبات VRAM، motion LoRAs، وتفاصيل الترخيص.",
+    "excerpt": "يحوّل AnimateDiff نماذج SD 1.5 وSDXL إلى فيديو مجاناً ومحلياً. إعداد ComfyUI، وحدة SDXL، متطلبات VRAM، التراخيص، وتاريخ آخر تحديث لكل مستودع.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/ar/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "AnimateDiff 2026 가이드: Stable Diffusion 모델 애니메이션화",
-    "excerpt": "AnimateDiff는 재학습 없이 Stable Diffusion 체크포인트를 영상으로 바꿉니다. ComfyUI·A1111 설치, VRAM 요구사항, motion LoRA, 라이선스 세부사항까지 정리했습니다.",
+    "excerpt": "AnimateDiff로 SD 1.5/SDXL 모델을 로컬에서 영상으로 만드는 사용법. ComfyUI 설정, SDXL 모듈, VRAM, 라이선스, 저장소별 최종 업데이트를 정리했습니다.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/animatediff-video-generation-guide",
     "cluster": "power-local-llm"
   },
@@ -35561,7 +35642,7 @@
   {
     "lang": "en",
     "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-    "excerpt": "Compare 121 local knowledge and retrieval tools side by side: RAG frameworks, document chat, vector databases (Chroma, Milvus, Qdrant, Weaviate), notes plugins and search. Licenses, local LLM support, Docker, API, from official docs.",
+    "excerpt": "Compare 122 local knowledge and retrieval tools side by side: RAG frameworks, document chat, vector databases (Chroma, Milvus, Qdrant, Weaviate), notes plugins and search. Licenses, local LLM support, Docker, API, from official docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35570,7 +35651,7 @@
   {
     "lang": "de",
     "title": "Lokale Wissens- und Retrieval-Tools im Vergleich (2026): RAG, Dokumenten-Chat, Vektordatenbanken, Notizen und Suche",
-    "excerpt": "121 lokale Retrieval-Tools im Vergleich: RAG-Frameworks, Dokumenten-Chat, Vektordatenbanken, Notiz-Plugins und Suche. Lizenzen, lokale LLMs, Docker, API — aus offiziellen Docs.",
+    "excerpt": "122 lokale Retrieval-Tools im Vergleich: RAG-Frameworks, Dokumenten-Chat, Vektordatenbanken, Notiz-Plugins und Suche. Lizenzen, lokale LLMs, Docker, API — aus offiziellen Docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/de/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35579,7 +35660,7 @@
   {
     "lang": "fr",
     "title": "Outils locaux de connaissance et de recherche comparés (2026) : RAG, chat avec documents, bases vectorielles, notes et recherche",
-    "excerpt": "Comparez 121 outils locaux de connaissance et de recherche : frameworks RAG, chat de documents, bases vectorielles (Chroma, Milvus, Qdrant, Weaviate), plugins de notes et recherche. Licences, LLM locaux, Docker, API, d'après la documentation officielle.",
+    "excerpt": "Comparez 122 outils locaux de connaissance et de recherche : frameworks RAG, chat de documents, bases vectorielles (Chroma, Milvus, Qdrant, Weaviate), plugins de notes et recherche. Licences, LLM locaux, Docker, API, d'après la documentation officielle.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/fr/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35588,7 +35669,7 @@
   {
     "lang": "ja",
     "title": "ローカル知識・検索ツール比較(2026):RAG、ドキュメントチャット、ベクトルデータベース、ノート、検索",
-    "excerpt": "ローカルの知識・検索ツール121種を比較:RAGフレームワーク、ドキュメントチャット、ベクトルDB(Chroma、Milvus、Qdrant、Weaviate)、ノートプラグイン、検索。ライセンス、ローカルLLM対応、Docker、APIを公式ドキュメントから整理。",
+    "excerpt": "ローカルの知識・検索ツール122種を比較:RAGフレームワーク、ドキュメントチャット、ベクトルDB(Chroma、Milvus、Qdrant、Weaviate)、ノートプラグイン、検索。ライセンス、ローカルLLM対応、Docker、APIを公式ドキュメントから整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ja/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35597,7 +35678,7 @@
   {
     "lang": "zh",
     "title": "本地知识与检索工具对比(2026):RAG、文档对话、向量数据库、笔记与搜索",
-    "excerpt": "并排对比121款本地知识与检索工具:RAG框架、文档对话、向量数据库(Chroma、Milvus、Qdrant、Weaviate)、笔记插件与搜索。许可证、本地LLM支持、Docker、API,均取自官方文档。",
+    "excerpt": "并排对比122款本地知识与检索工具:RAG框架、文档对话、向量数据库(Chroma、Milvus、Qdrant、Weaviate)、笔记插件与搜索。许可证、本地LLM支持、Docker、API,均取自官方文档。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/zh/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35606,7 +35687,7 @@
   {
     "lang": "es",
     "title": "Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda",
-    "excerpt": "Compara 121 herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales (Chroma, Milvus, Qdrant, Weaviate), plugins de notas y búsqueda. Licencias, LLM locales, Docker y API, según la documentación oficial.",
+    "excerpt": "Compara 122 herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales (Chroma, Milvus, Qdrant, Weaviate), plugins de notas y búsqueda. Licencias, LLM locales, Docker y API, según la documentación oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/es/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35615,7 +35696,7 @@
   {
     "lang": "pt",
     "title": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca",
-    "excerpt": "Compare 121 ferramentas locais de conhecimento e recuperação: frameworks RAG, chat com documentos, bancos vetoriais (Chroma, Milvus, Qdrant, Weaviate), plugins de notas e busca. Licenças, LLMs locais, Docker e API, segundo a documentação oficial.",
+    "excerpt": "Compare 122 ferramentas locais de conhecimento e recuperação: frameworks RAG, chat com documentos, bancos vetoriais (Chroma, Milvus, Qdrant, Weaviate), plugins de notas e busca. Licenças, LLMs locais, Docker e API, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/pt/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35624,7 +35705,7 @@
   {
     "lang": "ar",
     "title": "مقارنة أدوات المعرفة والاسترجاع المحلية (2026): RAG ومحادثة المستندات وقواعد البيانات المتجهية والملاحظات والبحث",
-    "excerpt": "قارن 121 أداة معرفة واسترجاع محلية: أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية (Chroma وMilvus وQdrant وWeaviate) وإضافات الملاحظات والبحث. التراخيص ودعم النماذج المحلية وDocker وAPI من الوثائق الرسمية.",
+    "excerpt": "قارن 122 أداة معرفة واسترجاع محلية: أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية (Chroma وMilvus وQdrant وWeaviate) وإضافات الملاحظات والبحث. التراخيص ودعم النماذج المحلية وDocker وAPI من الوثائق الرسمية.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ar/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35633,7 +35714,7 @@
   {
     "lang": "ko",
     "title": "로컬 지식·검색 도구 비교(2026): RAG, 문서 채팅, 벡터 데이터베이스, 노트, 검색",
-    "excerpt": "로컬 지식·검색 도구 121개 비교: RAG 프레임워크, 문서 채팅, 벡터 DB(Chroma, Milvus, Qdrant, Weaviate), 노트 플러그인, 검색. 라이선스, 로컬 LLM, Docker, API를 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 지식·검색 도구 122개 비교: RAG 프레임워크, 문서 채팅, 벡터 DB(Chroma, Milvus, Qdrant, Weaviate), 노트 플러그인, 검색. 라이선스, 로컬 LLM, Docker, API를 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-11-20",
     "url": "/ko/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -35804,7 +35885,7 @@
   {
     "lang": "en",
     "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-    "excerpt": "Compare 126 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
+    "excerpt": "Compare 128 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/power-local-llm/local-llm-code-development-compared",
@@ -35813,7 +35894,7 @@
   {
     "lang": "de",
     "title": "Lokale Coding-Assistenten, Agenten und Workflow-Tools im Vergleich (2026): IDE-Plugins, Agent-Frameworks und autonome Agenten",
-    "excerpt": "Vergleich von 126 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
+    "excerpt": "Vergleich von 128 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/local-llm-code-development-compared",
@@ -35822,7 +35903,7 @@
   {
     "lang": "fr",
     "title": "Assistants de code, agents et outils de workflow locaux : comparatif (2026) — plugins IDE, frameworks d'agents et agents autonomes",
-    "excerpt": "Comparez 126 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
+    "excerpt": "Comparez 128 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/local-llm-code-development-compared",
@@ -35831,7 +35912,7 @@
   {
     "lang": "ja",
     "title": "ローカルのコーディングアシスタント・エージェント・ワークフローツール比較(2026):IDEプラグイン、エージェントフレームワーク、自律型エージェント",
-    "excerpt": "ローカルのコーディング/エージェントツール126件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
+    "excerpt": "ローカルのコーディング/エージェントツール128件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/local-llm-code-development-compared",
@@ -35840,7 +35921,7 @@
   {
     "lang": "zh",
     "title": "本地编程助手、智能体与工作流工具对比(2026):IDE插件、智能体框架与自主智能体",
-    "excerpt": "并排对比126款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
+    "excerpt": "并排对比128款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/local-llm-code-development-compared",
@@ -35849,7 +35930,7 @@
   {
     "lang": "es",
     "title": "Comparativa (2026) de asistentes de código, agentes y herramientas de flujo de trabajo locales: plugins de IDE, frameworks de agentes y agentes autónomos",
-    "excerpt": "Compara 126 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
+    "excerpt": "Compara 128 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/local-llm-code-development-compared",
@@ -35858,7 +35939,7 @@
   {
     "lang": "pt",
     "title": "Assistentes de código, agentes e ferramentas de fluxo de trabalho locais comparados (2026): plugins de IDE, frameworks de agentes e agentes autônomos",
-    "excerpt": "Compare 126 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
+    "excerpt": "Compare 128 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/local-llm-code-development-compared",
@@ -35867,7 +35948,7 @@
   {
     "lang": "ar",
     "title": "مقارنة مساعدات البرمجة المحلية والوكلاء وأدوات سير العمل (2026): إضافات IDE وأطر الوكلاء والوكلاء المستقلة",
-    "excerpt": "قارن 126 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
+    "excerpt": "قارن 128 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/local-llm-code-development-compared",
@@ -35876,7 +35957,7 @@
   {
     "lang": "ko",
     "title": "로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교(2026): IDE 플러그인, 에이전트 프레임워크, 자율 에이전트",
-    "excerpt": "로컬 코딩·에이전트 도구 126개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
+    "excerpt": "로컬 코딩·에이전트 도구 128개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/local-llm-code-development-compared",
@@ -72497,7 +72578,7 @@
   {
     "lang": "en",
     "title": "PandaWiki Review: Open-Source AI Wiki and Knowledge Base You Host on Linux",
-    "excerpt": "PandaWiki is an AGPL-3.0 AI wiki and knowledge base for Linux servers. Local models via Ollama, a cloud-first quick start, usage reports and free limits.",
+    "excerpt": "PandaWiki is an AGPL-3.0 AI wiki and knowledge base for Linux servers. Local models via Ollama, a cloud-first quick start and free limits.",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/power-local-llm/pandawiki-review",
@@ -72506,7 +72587,7 @@
   {
     "lang": "de",
     "title": "PandaWiki Test: Open-Source-KI-Wiki und Wissensdatenbank für Ihren Linux-Server",
-    "excerpt": "PandaWiki ist ein KI-Wiki unter AGPL-3.0 für Linux-Server. Lokale Modelle über Ollama, Cloud-Schnellstart, Nutzungsmeldungen, Grenzen der freien Edition.",
+    "excerpt": "PandaWiki ist ein KI-Wiki unter AGPL-3.0 für Linux-Server. Lokale Modelle über Ollama, Cloud-Schnellstart, Grenzen der freien Edition.",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/de/power-local-llm/pandawiki-review",
@@ -72515,7 +72596,7 @@
   {
     "lang": "fr",
     "title": "Test de PandaWiki : wiki et base de connaissances IA open source sous Linux",
-    "excerpt": "PandaWiki est un wiki IA sous AGPL-3.0 pour serveurs Linux. Modèles locaux via Ollama, démarrage cloud, rapports d’usage et limites de l’édition gratuite.",
+    "excerpt": "PandaWiki est un wiki IA sous AGPL-3.0 pour serveurs Linux. Modèles locaux via Ollama, démarrage cloud et limites de l’édition gratuite.",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/fr/power-local-llm/pandawiki-review",
@@ -72524,7 +72605,7 @@
   {
     "lang": "ja",
     "title": "PandaWikiレビュー：Linuxで自前運用するオープンソースのAI Wiki・ナレッジベース",
-    "excerpt": "PandaWikiはLinuxサーバー向けのAGPL-3.0のAI Wikiです。Ollamaでローカルモデル、クラウド前提のクイックスタート、利用状況の送信、無料版の制限を確認しました。",
+    "excerpt": "PandaWikiはLinuxサーバー向けのAGPL-3.0のAI Wikiです。Ollamaでローカルモデル、クラウド前提のクイックスタート、無料版の制限を確認しました。",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/ja/power-local-llm/pandawiki-review",
@@ -72533,7 +72614,7 @@
   {
     "lang": "zh",
     "title": "PandaWiki 评测：可部署在 Linux 上的开源 AI Wiki 与知识库",
-    "excerpt": "PandaWiki 是适用于 Linux 服务器的 AGPL-3.0 开源 AI Wiki 与知识库。本文介绍 Ollama 本地模型、云端优先的快速上手、使用数据上报和免费版限制。",
+    "excerpt": "PandaWiki 是适用于 Linux 服务器的 AGPL-3.0 开源 AI Wiki 与知识库。本文介绍 Ollama 本地模型、云端优先的快速上手和免费版限制。",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/zh/power-local-llm/pandawiki-review",
@@ -72542,7 +72623,7 @@
   {
     "lang": "es",
     "title": "Reseña de PandaWiki: wiki y base de conocimiento con IA en tu servidor Linux",
-    "excerpt": "PandaWiki es un wiki con IA AGPL-3.0 para servidores Linux. Modelos locales con Ollama, inicio en la nube, informes de uso y límites de la edición gratis.",
+    "excerpt": "PandaWiki es un wiki con IA AGPL-3.0 para servidores Linux. Modelos locales con Ollama, inicio en la nube y límites de la edición gratis.",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/es/power-local-llm/pandawiki-review",
@@ -72551,7 +72632,7 @@
   {
     "lang": "pt",
     "title": "Análise do PandaWiki: wiki e base de conhecimento com IA no seu servidor Linux",
-    "excerpt": "O PandaWiki é um wiki com IA AGPL-3.0 para servidores Linux. Modelos locais com Ollama, início na nuvem, relatórios de uso e limites da edição gratuita.",
+    "excerpt": "O PandaWiki é um wiki com IA AGPL-3.0 para servidores Linux. Modelos locais com Ollama, início na nuvem e limites da edição gratuita.",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/pt/power-local-llm/pandawiki-review",
@@ -72560,7 +72641,7 @@
   {
     "lang": "ar",
     "title": "مراجعة PandaWiki: ويكي وقاعدة معرفة مفتوحة المصدر بالذكاء الاصطناعي على خادم لينكس",
-    "excerpt": "PandaWiki ويكي بالذكاء الاصطناعي برخصة AGPL-3.0 لخوادم لينكس. نماذج محلية عبر Ollama وبدء سحابي وتقارير استخدام وحدود النسخة المجانية وما يلزم قبل التثبيت.",
+    "excerpt": "PandaWiki ويكي بالذكاء الاصطناعي برخصة AGPL-3.0 لخوادم لينكس. نماذج محلية عبر Ollama وبدء سحابي وحدود النسخة المجانية وما يلزم قبل التثبيت.",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/ar/power-local-llm/pandawiki-review",
@@ -72569,7 +72650,7 @@
   {
     "lang": "ko",
     "title": "PandaWiki 리뷰: Linux에 직접 호스팅하는 오픈소스 AI 위키·지식베이스",
-    "excerpt": "PandaWiki는 Linux 서버용 AGPL-3.0 AI 위키입니다. Ollama 로컬 모델, 클라우드 중심 빠른 시작, 사용 현황 전송, 무료 에디션 제약을 확인했습니다.",
+    "excerpt": "PandaWiki는 Linux 서버용 AGPL-3.0 AI 위키입니다. Ollama 로컬 모델, 클라우드 중심 빠른 시작, 무료 에디션 제약을 확인했습니다.",
     "publishDate": "2026-12-22",
     "dateModified": "2026-12-22",
     "url": "/ko/power-local-llm/pandawiki-review",
@@ -74355,6 +74436,249 @@
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/typebot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Chatwoot Review: Self-Hosted Support Desk and Its AI Agent",
+    "excerpt": "Chatwoot is a self-hosted support desk with live chat and a shared inbox. Its Captain AI agent needs a paid plan and an OpenAI key; endpoint optional.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Chatwoot Test: Selbst gehostetes Support-Desk und sein KI-Agent",
+    "excerpt": "Chatwoot ist selbst hostbar, mit Live-Chat und gemeinsamem Postfach. Der KI-Agent Captain braucht einen Bezahltarif und einen OpenAI-Schlüssel.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Chatwoot : centre de support auto-hébergé et son agent IA",
+    "excerpt": "Chatwoot est un centre de support auto-hébergeable avec chat en direct et boîte partagée. L’agent IA Captain exige une offre payante et une clé OpenAI.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Chatwootレビュー：セルフホストのサポートデスクとAIエージェント",
+    "excerpt": "Chatwootはライブチャットと共有受信箱を備えたセルフホスト可能なサポートデスクです。AIエージェントCaptainには有料プランとOpenAIキーが必要で、エンドポイント変更は任意です。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Chatwoot 评测：可自托管的客服台及其 AI 智能体",
+    "excerpt": "Chatwoot 是可自托管的客服台，提供在线聊天和共享收件箱。AI 智能体 Captain 需要付费方案和你自己的 OpenAI 密钥，自定义接口为可选项。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Chatwoot: centro de soporte autoalojado y su agente de IA",
+    "excerpt": "Chatwoot es un centro de soporte autoalojable con chat en vivo y bandeja compartida. Su agente de IA Captain requiere plan de pago y clave de OpenAI.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Chatwoot: central de suporte auto-hospedada e seu agente de IA",
+    "excerpt": "O Chatwoot é uma central de suporte auto-hospedável com chat ao vivo e caixa compartilhada. O agente de IA Captain exige plano pago e chave da OpenAI.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Chatwoot: مكتب دعم قابل للاستضافة الذاتية ووكيله الذكي",
+    "excerpt": "Chatwoot مكتب دعم قابل للاستضافة الذاتية مع دردشة مباشرة وصندوق وارد مشترك. يتطلب وكيل Captain خطة مدفوعة ومفتاح OpenAI، ونقطة اتصال مخصصة اختيارية.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Chatwoot 리뷰: 자체 호스팅 고객 지원 플랫폼과 AI 에이전트",
+    "excerpt": "Chatwoot은 라이브 채팅과 공유 받은편지함을 갖춘 자체 호스팅 지원 플랫폼입니다. AI 에이전트 Captain은 유료 플랜과 OpenAI 키가 필요하며 엔드포인트는 선택입니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/chatwoot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "FastGPT Review: Self-Hosted RAG and Agent Workflow Platform",
+    "excerpt": "FastGPT is a self-hosted RAG and agent workflow platform run with Docker. Its AI Proxy connects local engines such as Ollama; some features are paid.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "FastGPT Test: selbst gehostete RAG- und Agenten-Workflow-Plattform",
+    "excerpt": "FastGPT ist eine selbst gehostete RAG- und Agenten-Plattform mit Docker. Der AI Proxy bindet lokale Engines wie Ollama an; manche Funktionen kosten extra.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de FastGPT : plateforme RAG et workflows d’agents auto-hébergée",
+    "excerpt": "FastGPT est une plateforme RAG et d’agents auto-hébergée avec Docker. Son AI Proxy relie des moteurs locaux comme Ollama ; des fonctions sont payantes.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "FastGPTレビュー：セルフホストのRAG・エージェントワークフロー基盤",
+    "excerpt": "FastGPTはDockerで動かすセルフホストのRAG・ビジュアルなエージェントワークフロー基盤です。AI ProxyでOllamaなどのローカルエンジンにも接続でき、一部機能は有料版が必要です。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "FastGPT 评测：可自托管的 RAG 与智能体工作流平台",
+    "excerpt": "FastGPT 是用 Docker 运行的自托管 RAG 与可视化智能体工作流平台。AI Proxy 可接入 Ollama 等本地引擎，部分功能需要付费版。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de FastGPT: plataforma RAG y de flujos de agentes autoalojada",
+    "excerpt": "FastGPT es una plataforma RAG y de agentes autoalojada con Docker. Su AI Proxy conecta motores locales como Ollama; algunas funciones son de pago.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do FastGPT: plataforma RAG e de fluxos de agentes auto-hospedada",
+    "excerpt": "O FastGPT é uma plataforma RAG e de agentes auto-hospedada com Docker. O AI Proxy conecta motores locais como o Ollama; alguns recursos são pagos.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة FastGPT: منصة RAG وسير عمل وكلاء بالاستضافة الذاتية",
+    "excerpt": "FastGPT منصة RAG وسير عمل وكلاء مرئية بالاستضافة الذاتية عبر Docker. يربط AI Proxy محركات محلية مثل Ollama؛ وبعض الميزات تتطلب النسخة المدفوعة.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "FastGPT 리뷰: 자체 호스팅 RAG·에이전트 워크플로 플랫폼",
+    "excerpt": "FastGPT는 Docker로 실행하는 자체 호스팅 RAG·시각적 에이전트 워크플로 플랫폼입니다. AI Proxy로 Ollama 같은 로컬 엔진도 연결하며, 일부 기능은 유료 에디션이 필요합니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/fastgpt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "LangBot Review: Self-Hosted AI Bots for Chat Apps",
+    "excerpt": "LangBot is a self-hosted platform that connects AI models to chat apps such as Discord and Telegram. Local models via Ollama; telemetry is on by default.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "LangBot Test: selbst gehostete KI-Bots für Chat-Apps",
+    "excerpt": "LangBot ist eine selbst gehostete Plattform, die KI-Modelle mit Chat-Apps wie Discord verbindet. Lokale Modelle über Ollama; Telemetrie standardmäßig an.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de LangBot : bots IA auto-hébergés pour applis de chat",
+    "excerpt": "LangBot est une plateforme auto-hébergée qui relie des modèles d’IA aux applis de chat. Modèles locaux via Ollama ; télémétrie active par défaut.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "LangBotレビュー：チャットアプリ向けセルフホストAIボット",
+    "excerpt": "LangBotはDiscordやTelegramなどのチャットアプリにAIモデルをつなぐセルフホスト基盤です。OllamaでローカルモデルもOK。テレメトリは既定でオンです。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "LangBot 评测：面向聊天应用的自托管 AI 机器人",
+    "excerpt": "LangBot 是自托管平台，把 AI 模型接入 Discord、Telegram 等聊天应用。可通过 Ollama 使用本地模型；遥测默认开启，可在配置中关闭。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de LangBot: bots de IA autoalojados para apps de chat",
+    "excerpt": "LangBot es una plataforma autoalojada que conecta modelos de IA con apps de chat como Discord. Modelos locales con Ollama; telemetría activa por defecto.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do LangBot: bots de IA auto-hospedados para apps de chat",
+    "excerpt": "O LangBot é uma plataforma auto-hospedada que conecta modelos de IA a apps de chat como Discord. Modelos locais via Ollama; telemetria ativada por padrão.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة LangBot: روبوتات ذكاء اصطناعي ذاتية الاستضافة لتطبيقات الدردشة",
+    "excerpt": "LangBot منصة ذاتية الاستضافة تربط نماذج الذكاء الاصطناعي بتطبيقات الدردشة مثل Discord. النماذج المحلية عبر Ollama؛ والقياس عن بُعد مفعّل افتراضيًا.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/langbot-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "LangBot 리뷰: 채팅 앱용 자체 호스팅 AI 봇",
+    "excerpt": "LangBot은 Discord, Telegram 같은 채팅 앱에 AI 모델을 연결하는 자체 호스팅 플랫폼입니다. Ollama로 로컬 모델을 쓸 수 있고 텔레메트리는 기본으로 켜져 있습니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/langbot-review",
     "cluster": "power-local-llm"
   },
   {

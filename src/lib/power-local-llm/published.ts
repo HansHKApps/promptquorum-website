@@ -993,6 +993,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'typebot-review',
   'chatwoot-review',
   'fastgpt-review',
+  'langbot-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true
