@@ -1,0 +1,1209 @@
+
+## 2026-12-23 (vs origin/main)
+- AI Writing Tools for Writers in 2026: Grammarly vs. Jasper vs. Local AI, Cost, Privacy and Dictation
+- G2\'s analysis of 2,771 AI-writing-assistant reviews, published on 31 July 2026, reports that most reviewers saved time, while high-volume professional writers often lose those gains to reviewing AI suggestions. This guide sets cloud writing tools (Grammarly, Jasper, Sudowrite, QuillBot) beside a lo
+- Grammarly vs Jasper, plus Sudowrite, QuillBot and local Whisper: plan prices, dictation support and cloud vs local trade-offs from vendor pages and G2.
+- G2 analysed 2,771 AI writing reviews: most saved time, but high-volume writers face review work. Grammarly vs Jasper vs Sudowrite vs QuillBot vs local AI, from vendor pages.
+- Professional writers, journalists, authors, consultants, marketers and content teams deciding whether to use cloud writing tools or a local voice and writing pipeline for privacy and control.
+- grammarly vs jasper for ai writing
+- **G2\'s 2026 analysis reports time savings for most AI-writing reviewers, but often not for high-volume writers. Per their pages, Grammarly focuses on editing, Jasper on generation; local Whisper plus an LLM can process on your machine. PromptQuorum read these pages on 23 December 2026; it tested no
+- G2 reports that 88% of reviews of AI writing assistants show net time savings, while high-volume writers often lose the gain to reviewing suggestions. Cloud tools such as Grammarly and Jasper offer finished editing or generation; a local Whisper plus LLM pipeline keeps processing on your own machine
+- G2 analysed 2,771 reviews (1 January to 8 July 2026): 88% report net time savings, but the 12% who are high-volume writers often see review work cancel them.
+- Grammarly says its dictation runs in a phone keyboard and needs internet; PromptQuorum found no desktop dictation on the pages it read.
+- Jasper\'s pricing page lists Pro at $59 per month billed yearly or $69 billed monthly; Grammarly\'s plans page showed Pro at €12 per month.
+- Whisper\'s GitHub README states an MIT licence and lists about 6 GB of VRAM for its turbo model; setup and maintenance are yours.
+- A split is one option: cloud tools for routine drafts, a local pipeline for material you may not upload.
+- What G2\'s 2,771 Reviews Say
+- Cloud Writing Tools and Their Plan Pages
+- Which Tool Takes Dictation?
+- Summary and Starting Points
+- PromptQuorum read G2\'s analysis and the vendors\' own plan and support pages on 23 December 2026. PromptQuorum did not test any tool.
+- G2 (2,771 reviews, 1 January to 8 July 2026): 88% of reviews report net time savings, but high-volume writers, 12% of buyers, often see review work cancel them out.
+- Grammarly\'s plans page is about spelling, grammar, tone and rewriting; Jasper calls itself a generative platform for marketing. They sit at different points of the writing process.
+- According to Grammarly\'s support pages, its dictation runs in the iOS keyboard and the Android widget and needs internet; PromptQuorum found no desktop dictation there.
+- Jasper lists Pro at $59 per month billed yearly ($69 monthly); Sudowrite\'s page text lists $10, $22 and $75 per month; Grammarly\'s page showed Pro at €12 per month.
+- A local pipeline (Whisper plus a local LLM) lets you choose where transcription and rewriting run, but setup, updates and hardware are your job.
+- Transcription, rewriting, storage and sync are separate choices: a local transcript can still be sent to a cloud rewriter.
+- A hybrid split is one practical option: cloud tools for routine drafts, a local pipeline for material you may not upload.
+- What G2\'s 2,771-Review Analysis Says About AI Writing Productivity
+- G2 published the analysis on 31 July 2026. It covers 2,771 reviews of AI writing assistants posted between 1 January and 8 July 2026; G2 classified reviewers as casual or high-volume from job titles or review text, and surveyed four vendors (Amplemarket, Conductor, Humantic AI and TextCortex AI). G2
+- **Finding 1: who is buying.** According to G2, 12% of reviewers are high-volume or professional writers and 88% are casual users. G2 notes that this differs from how most vendors position their products.
+- **Finding 2: time savings and review work.** G2 reports that 88% of reviews say buyers saved more time overall. For high-volume writers, G2 reports that reviewing AI suggestions cancels out the overall savings, although they also save time on the writing itself. According to G2, the vendors it surve
+- **Finding 3: context.** G2 concludes that what closes the gap is context, not faster generation: tools that plug into existing systems, know a brand\'s standards and build governance in from the start. G2 does not say which products do this.
+- Suggestions accepted quickly; time saved
+- Lighter editing tools may be enough
+- Review work often cancels time savings
+- Tools with brand context, or a hybrid setup
+- Not covered by G2\'s analysis
+- Local or hybrid, depending on your own rules
+- Context and governance close the gap
+- Jasper lists Brand Voice, per its pricing page
+- G2\'s data does not say cloud tools are poor for professionals; it says generation speed alone is not enough. Which tool or local setup supplies the missing context is PromptQuorum\'s reading, not a G2 finding. The useful question is how much of your writing workflow you can delegate, and where the 
+- Grammarly vs. Jasper: Editor or Generator?
+- Grammarly\'s plans page offers a free plan for writing without spelling and grammar mistakes, with 100 AI prompts a month. Jasper\'s FAQ calls Jasper a generative platform built for marketing. Two independent comparisons that PromptQuorum read (eesel, dated 18 January 2026, and Speakwise) draw the s
+- The table uses the vendors\' own pages, read on 23 December 2026. PromptQuorum did not test either tool.
+- Spelling, grammar, tone, rewriting
+- Marketing content and brand voice
+- Free plan: 100 AI prompts a month
+- No free plan listed; 7-day Pro trial
+- Pro: $59 yearly or $69 monthly
+- Pro: 2,000 prompts per member a month
+- Writing help in 23 languages
+- SOC 2 Type II report, per Grammarly
+- SOC 2 Type II, US data centers, per Jasper
+- eesel says many writers use both, Jasper for a first draft and Grammarly for the final edit. Prices depend on country and billing period; Grammarly\'s page did not state a billing period for the €12 Pro price.
+- "AI writing" is not one product category. Matching the type to your workflow avoids paying for features you will not use.
+- **AI writing assistant:** grammar, rewriting, tone and editing. Examples on this page: Grammarly, QuillBot.
+- **AI plus voice workflow:** dictation, transcription, AI editing, final draft. Possible in cloud and local forms.
+- **Local AI writing pipeline:** Whisper, a local LLM and a local editor, so you choose where each step runs.
+- Which AI Writing Tool Could You Try First?
+- G2\'s analysis suggests that fit with your workflow matters more than raw generation speed. Use this table as a starting point; it reflects PromptQuorum\'s reading of vendor pages, not tests.
+- Editing-heavy everyday writer
+- Editing in many apps; dictation on phones only
+- Brand Voice and Knowledge assets, per Jasper
+- Built for fiction, per its pricing page
+- Rewriting tool; its site could not be read
+- Not allowed to upload drafts
+- You choose where each step runs
+- Mix of routine and sensitive work
+- Cloud for routine drafts, local for the rest
+- Four Cloud Writing Tools and What Their Plan Pages Say
+- Plan details below come from each vendor\'s own pages, read on 23 December 2026. PromptQuorum did not test the tools. Prices change, and some pages show prices by country or billing period.
+- **[Grammarly](https://grammarly.com/desktop)** — Its plans page presents writing support for spelling, grammar, tone and rewriting. According to that page (read from Germany), Free costs €0 with 100 AI prompts a month, and Pro costs €12 with 2,000 AI prompts per member a month and a trial that costs
+- **[Jasper](https://jasper.ai/pricing)** — Jasper\'s FAQ calls it a generative platform for marketing. According to its pricing page, Pro costs $69 per month billed monthly or $59 per month billed yearly, includes 1 seat, 3 Audiences, 5 knowledge assets and 2 Brand Voices, and comes with a 7-day free
+- **[Sudowrite](https://sudowrite.com)** — Its pricing page text lists Hobby & Student at $10, Professional at $22 and Max at $75 per month, plus a free trial without a credit card. The page has a Monthly and a Yearly switch ("up to 50% off"); PromptQuorum could not tell from the page text which view 
+- **[QuillBot](https://quillbot.com)** — PromptQuorum could not read quillbot.com on 23 December 2026 (the site returned a browser-check page instead of its content), so this page states no plan, limit or price for QuillBot. Check its current plans yourself.
+- **Want to try an editing tool before paying?** Grammarly\'s plans page lists a free plan. [Start free with Grammarly →](https://grammarly.com/desktop)
+- Plan details were read from the vendors\' pages on 23 December 2026. Prices, free tiers and billing periods change and can differ by country; confirm current terms before buying.
+- Which Tool Takes Dictation? What the Pages Say
+- A page about voice AI should separate dictation from editing. According to Grammarly\'s support article, speech-to-text works in the Grammarly Keyboard on iOS; its product page adds a microphone in the Grammarly widget on Android. Grammarly says the transcript appears after you stop speaking, needs 
+- **Grammarly:** dictation on iPhone, iPad and Android through its keyboard or widget; PromptQuorum found no desktop dictation on the pages it read.
+- **Jasper and Sudowrite:** the pricing pages PromptQuorum read list writing features but no dictation feature.
+- **QuillBot:** PromptQuorum could not read the site, so it says nothing about dictation.
+- **Local pipeline:** Whisper is an open-source speech-to-text model. Its GitHub README states the MIT licence for code and weights, lists six model sizes (about 2 GB of VRAM for small, 5 GB for medium, 6 GB for turbo, 10 GB for large) and says accuracy varies widely by language. Its tokenizer lists 1
+- PromptQuorum did not test dictation in any of these tools. If you need hands-free drafting on a laptop, check the specific app for a microphone feature before paying.
+- Minutes: sign up and start
+- Hours to days: install, download, configure
+- Account plus browser or app install
+- Install software, download models, set up hardware
+- Finished interface, vendor-run updates
+- You manage updates and compatibility
+- On your machine, unless an app sends data out
+- Set by each vendor\'s policy and plan
+- Set by you and the apps you choose
+- Needs an internet connection
+- Possible once models are installed
+- Limited to vendor features
+- Choose models, prompts and retrieval
+- Built in for many apps, per vendor pages
+- Team plans and seats, per vendor pages
+- Check vendor terms and your own rules
+- Files stay local if no app uploads them
+- "Free software" is not a free workflow. A local setup can involve installing software, downloading models, configuring hardware acceleration, managing model versions, connecting components and upgrading hardware as models grow. Whisper\'s README lists about 6 GB of VRAM for its turbo model, before y
+- For someone who enjoys this, setup is part of the appeal. For someone who just wants to dictate an article, it can become a distraction: your time becomes part of the infrastructure.
+- Transcription and rewriting are separate steps. A Voicy blog post that PromptQuorum read (Voicy sells dictation software) points out that an app can transcribe on a laptop and then send the text to an online service for rewriting, so a local first step does not make the whole workflow local. Check w
+- Local fits when **you may not upload the material**: confidential research or client documents under your own or your employer\'s rules.
+- Local fits when **you need to work offline**: travel, unreliable internet, remote areas.
+- Local fits when **you like technical control**: you already use Ollama or LM Studio.
+- Local fits when **you want to choose models, prompts and retrieval**. For model picks by VRAM tier, see [Best Local LLMs for Creative Writing](/power-local-llm/best-local-llm-creative-writing).
+- For Many Writers, a Hybrid Split Is a Practical Setup
+- G2\'s analysis does not decide between cloud and local. It reports quick wins for casual writers and review overhead for high-volume writers, and it says context and governance close the gap. PromptQuorum\'s reading is that a split can give cloud convenience where your rules allow it and local contr
+- **Cloud tools for:** emails, marketing copy, non-confidential articles, everyday editing, team collaboration.
+- **A local pipeline for:** confidential research, private notes, sensitive documents, offline work, experiments, material you may not upload.
+- For someone already running Ollama or LM Studio, adding a writing workflow may take little extra setup; PromptQuorum did not measure this.
+- Frequently Asked Questions
+- Grammarly vs Jasper: which is better for AI writing?
+- They do different jobs, according to their own pages and two independent write-ups PromptQuorum read (eesel, Speakwise). Grammarly\'s plans page is about spelling, grammar, tone and rewriting, with 100 AI prompts a month on the free plan; Jasper calls itself a generative platform for marketing, with
+- Does Grammarly have voice dictation?
+- According to Grammarly\'s support article, speech-to-text works in the Grammarly Keyboard on iOS, and its product page adds a microphone in the Grammarly widget on Android. Grammarly says it needs an internet connection and does not store the audio. PromptQuorum found no desktop dictation on the pag
+- Do Jasper and Grammarly use my data to train AI models?
+- Jasper\'s pricing page says Jasper does not use customer data to train AI models and hosts data in US data centers. Grammarly\'s speech-to-text page says dictation audio is not used to train models. PromptQuorum did not read Grammarly\'s terms for typed text on 23 December 2026; check each vendor\'s
+- Can a local LLM replace Grammarly?
+- PromptQuorum did not test this. A local setup can edit and rewrite text on your machine, but you supply the model, prompts and checks. Grammarly\'s languages page lists writing support in 23 languages including English; a local model\'s coverage depends on the model you choose, and Whisper\'s tokeni
+- Which languages does Grammarly support?
+- According to Grammarly\'s languages page, spelling and basic grammar suggestions cover 23 languages including German and Korean, while advanced suggestions and paragraph rewrites are listed for English, Spanish, French, German, Portuguese and Italian. Japanese appears there only for in-line translat
+- What does a local Whisper setup need?
+- Whisper\'s README lists about 2 GB of VRAM for the small model, 5 GB for medium and 6 GB for turbo, and releases code and weights under the MIT licence. Speed and accuracy vary by language and hardware. PromptQuorum did not test these figures; [Build a Local Voice Assistant on Your Phone](/power-loc
+- Summary and Starting Points
+- G2\'s data gives no universal winner between cloud and local AI writing: the useful measure is the whole workflow from idea to publishable text, including review. Casual writers may find a lighter editing tool enough, high-volume writers may need brand and context features such as those Jasper lists
+- Everyday writer who edits a lot
+- Not allowed to upload drafts
+- Mixed routine and sensitive work
+- [G2, "The Truth About AI Writing Productivity"](https://learn.g2.com/ai-writing-productivity), by Brandon Summers-Miller, 31 July 2026; read on 23 December 2026. 2,771 reviews, 1 January to 8 July 2026.
+- [Grammarly plans](https://www.grammarly.com/plans), read on 23 December 2026 (page served for Germany, prices in EUR).
+- [Grammarly: Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text) and [Grammarly speech-to-text product page](https://www.grammarly.com/speech-to-text), read on 23 December 2026.
+- [Grammarly languages](https://www.grammarly.com/languages) and [Grammarly support: languages other than English](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English), read on 23 December 2026.
+- [Jasper pricing](https://www.jasper.ai/pricing), read on 23 December 2026.
+- [Sudowrite pricing](https://sudowrite.com/pricing), read on 23 December 2026 (page text; billing view unclear).
+- [quillbot.com](https://quillbot.com) returned a browser-check page on 23 December 2026 and could not be read.
+- [OpenAI Whisper on GitHub](https://github.com/openai/whisper): README, tokenizer list and release page, read on 23 December 2026.
+- [Ollama](https://ollama.com/), the local model runner named on this page.
+- [eesel, "Jasper AI vs Grammarly"](https://www.eesel.ai/blog/jasper-ai-vs-grammarly) (18 January 2026) and [Speakwise, "Grammarly vs Jasper AI"](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai) (German edition): independent comparisons, read on 23 December 2026.
+- [Voicy, cloud vs local dictation](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/) (Japanese), read on 23 December 2026.
+- [Best Local LLMs for Creative Writing (2026)](/power-local-llm/best-local-llm-creative-writing) — local model picks by VRAM tier for fiction and editing.
+- أدوات الكتابة بالذكاء الاصطناعي للكتّاب 2026: Grammarly مقابل Jasper مقابل الذكاء الاصطناعي المحلي، التكلفة والخصوصية والإملاء الصوتي
+- كتابة الذكاء الاصطناعي 2026: Grammarly وJasper والمحلي
+- يشير تحليل نشرته G2 في 31 يوليو 2026 لـ 2,771 تقييمًا لمساعدي الكتابة بالذكاء الاصطناعي إلى أن معظم المقيّمين وفّروا وقتًا، بينما يفقد الكتّاب المحترفون كثيرو الكتابة هذا التوفير غالبًا في مراجعة اقتراحات الذكاء الاصطناعي. يقارن هذا الدليل أدوات الكتابة السحابية (Grammarly وJasper وSudowrite وQuillB
+- مقارنة Grammarly وJasper مع Sudowrite وQuillBot وWhisper المحلي: أسعار الخطط والإملاء الصوتي والسحابي مقابل المحلي، بحسب صفحات الشركات وتحليل G2.
+- حلّلت G2 عدد 2,771 تقييمًا للكتابة بالذكاء الاصطناعي: معظمها يوفّر وقتًا، لكن كثيري الكتابة يتحمّلون عبء المراجعة. مقارنة Grammarly وJasper وSudowrite وQuillBot والذكاء الاصطناعي المحلي.
+- الكتّاب المحترفون والصحفيون والمؤلفون والمستشارون والمسوّقون وفرق المحتوى الذين يقررون بين أدوات الكتابة السحابية وسلسلة محلية للإملاء والكتابة طلبًا للخصوصية والتحكم.
+- مقارنة أدوات الكتابة بالذكاء الاصطناعي
+- الإملاء الصوتي في Grammarly
+- **بحسب تحليل G2 لعام 2026، وفّر معظم مقيّمي أدوات الكتابة بالذكاء الاصطناعي وقتًا، لكن ليس دائمًا كثيرو الكتابة. بحسب الشركات، تركّز Grammarly على التحرير وJasper على التوليد. قرأت PromptQuorum هذه الصفحات في 23 ديسمبر 2026 ولم تختبر شيئًا.**
+- هل أدفع مقابل أداة كتابة سحابية أم أبني سلسلة محلية للذكاء الاصطناعي الصوتي؟
+- بحسب G2، تشير 88% من تقييمات مساعدي الكتابة بالذكاء الاصطناعي إلى توفير صافٍ في الوقت، لكن كثيري الكتابة يفقدون هذا التوفير غالبًا في مراجعة الاقتراحات. تقدّم الأدوات السحابية مثل Grammarly وJasper تحريرًا أو توليدًا جاهزًا، أما سلسلة Whisper مع نموذج لغوي محلي فتُبقي المعالجة على جهازك لكنها تتطلب 
+- حلّلت G2 عدد 2,771 تقييمًا (من 1 يناير إلى 8 يوليو 2026): أفادت 88% بتوفير صافٍ في الوقت، لكن لدى 12% من كثيري الكتابة غالبًا ما يلغي عمل المراجعة هذا التوفير.
+- تذكر Grammarly أن إملاءها الصوتي يعمل على لوحة مفاتيح الهاتف ويحتاج إلى الإنترنت؛ ولم تجد PromptQuorum إملاءً صوتيًا لأجهزة الكمبيوتر في الصفحات المقروءة.
+- تذكر صفحة أسعار Jasper أن خطة Pro بسعر 59 دولارًا شهريًا عند الدفع السنوي أو 69 دولارًا عند الدفع الشهري؛ وعرضت صفحة Grammarly خطة Pro بسعر 12 يورو شهريًا.
+- يذكر ملف README الخاص بـ Whisper على GitHub رخصة MIT وحوالي 6 GB من ذاكرة VRAM لنموذج turbo؛ والإعداد والصيانة على عاتقك.
+- تقسيم العمل خيار: أدوات سحابية للمسودات الروتينية وسلسلة محلية للمواد التي لا يمكنك رفعها.
+- ما يقوله تحليل G2 لـ 2,771 تقييمًا
+- أي نوع من الكتابة بالذكاء الاصطناعي تحتاج؟
+- الأدوات السحابية وصفحات خططها
+- أي أداة تدعم الإملاء الصوتي؟
+- السحابي مقابل المحلي: الفرق الحقيقي
+- تكلفة الذكاء الاصطناعي المحلي
+- قرأت PromptQuorum تحليل G2 وصفحات الخطط والدعم لدى الشركات في 23 ديسمبر 2026. لم تختبر PromptQuorum أي أداة.
+- G2 (2,771 تقييمًا، من 1 يناير إلى 8 يوليو 2026): أفادت 88% من التقييمات بتوفير صافٍ في الوقت، لكن لدى كثيري الكتابة (12% من المشترين) غالبًا ما يلغي عمل المراجعة هذا التوفير.
+- تتناول صفحة خطط Grammarly الإملاء والقواعد والنبرة وإعادة الصياغة؛ وتُقدَّم Jasper كمنصة توليدية للتسويق. تشغلان موضعين مختلفين في عملية الكتابة.
+- بحسب صفحات دعم Grammarly، يعمل إملاؤها الصوتي على لوحة مفاتيح iOS وأداة Android المصغّرة ويحتاج إلى الإنترنت؛ ولم تجد PromptQuorum إملاءً صوتيًا لأجهزة الكمبيوتر.
+- تذكر Jasper خطة Pro بسعر 59 دولارًا شهريًا عند الدفع السنوي (69 دولارًا عند الدفع الشهري)؛ ويذكر نص صفحة Sudowrite مبالغ 10 و22 و75 دولارًا شهريًا؛ وعرضت صفحة Grammarly خطة Pro بسعر 12 يورو شهريًا.
+- مع سلسلة محلية (Whisper مع نموذج لغوي محلي) تختار أين يعمل التفريغ وإعادة الصياغة، لكن الإعداد والتحديثات والعتاد على عاتقك.
+- التفريغ وإعادة الصياغة والتخزين والمزامنة قرارات منفصلة: قد يُرسَل تفريغ محلي بعد ذلك إلى خدمة إعادة صياغة سحابية.
+- التقسيم الهجين خيار عملي: أدوات سحابية للمسودات الروتينية وسلسلة محلية للمواد التي لا يمكنك رفعها.
+- ما يقوله تحليل G2 لـ 2,771 تقييمًا عن إنتاجية الكتابة بالذكاء الاصطناعي
+- نشرت G2 التحليل في 31 يوليو 2026. يغطي 2,771 تقييمًا لمساعدي الكتابة بالذكاء الاصطناعي نُشرت بين 1 يناير و8 يوليو 2026؛ وصنّفت G2 المقيّمين إلى مستخدمين عاديين وكثيري الكتابة بحسب المسمى الوظيفي أو نص التقييم، واستطلعت أربع شركات (Amplemarket وConductor وHumantic AI وTextCortex AI). لا يذكر مقال G2 
+- **النتيجة 1: من يشتري.** بحسب G2، 12% من المقيّمين كتّاب محترفون أو كثيرو الكتابة و88% مستخدمون عاديون. وتشير G2 إلى أن هذا يختلف عن كيفية تموضع معظم الشركات لمنتجاتها.
+- **النتيجة 2: توفير الوقت وعمل المراجعة.** تفيد G2 بأن 88% من التقييمات تقول إن المشترين وفّروا وقتًا أكثر إجمالًا. وبالنسبة لكثيري الكتابة، تفيد G2 بأن مراجعة اقتراحات الذكاء الاصطناعي تلغي التوفير الإجمالي، مع أنهم يوفرون الوقت أثناء الكتابة أيضًا. وتفيد الشركات التي استطلعتها G2 بأن 80 إلى 90% من 
+- **النتيجة 3: السياق.** تخلص G2 إلى أن ما يسدّ الفجوة ليس التوليد الأسرع بل السياق: أدوات تتكامل مع الأنظمة القائمة وتفهم معايير العلامة التجارية وتتعامل مع الحوكمة كمبدأ تصميم. ولا تذكر G2 أي المنتجات تحقق ذلك.
+- قبول سريع للاقتراحات وتوفير وقت
+- قد تكفي أدوات تحرير خفيفة
+- المراجعة تلغي التوفير غالبًا
+- أدوات بسياق العلامة أو نهج هجين
+- السياق والحوكمة يسدّان الفجوة
+- تذكر Jasper صوت العلامة في صفحة الأسعار
+- لا تقول بيانات G2 إن الأدوات السحابية سيئة للمحترفين، بل إن سرعة التوليد وحدها لا تكفي. أما أي أداة أو إعداد محلي يوفر السياق الناقص فهو قراءة PromptQuorum وليس نتيجة من G2. السؤال المفيد هو: كم من سير عملك يمكنك تفويضه وأين يقع عبء المراجعة.
+- Grammarly مقابل Jasper: محرّر أم مولّد؟
+- تقدم صفحة خطط Grammarly خطة مجانية للكتابة دون أخطاء إملائية ونحوية مع 100 طلب ذكاء اصطناعي شهريًا. وتصف الأسئلة الشائعة في Jasper المنتج بأنه منصة توليدية مبنية للتسويق. وتضع مقارنتان مستقلتان قرأتهما PromptQuorum (eesel بتاريخ 18 يناير 2026 وSpeakwise) الخط نفسه: Grammarly تصقل النص الموجود وJaspe
+- يستخدم الجدول صفحات الشركات نفسها، قُرئت في 23 ديسمبر 2026. لم تختبر PromptQuorum أيًّا من الأداتين.
+- إملاء وقواعد ونبرة وإعادة صياغة
+- محتوى تسويقي وصوت العلامة
+- Free: 100 طلب ذكاء اصطناعي شهريًا
+- لا خطة مجانية مذكورة؛ تجربة Pro لسبعة أيام
+- Pro: 12 يورو (عرض ألمانيا)
+- Pro: 59 دولارًا سنويًا أو 69 شهريًا
+- Pro: 2,000 طلب لكل عضو شهريًا
+- تقرير SOC 2 Type II (بحسب Grammarly)
+- SOC 2 Type II، مراكز بيانات أمريكية
+- بحسب eesel، يستخدم كثير من الكتّاب الأداتين معًا: Jasper للمسودة الأولى وGrammarly للتحرير النهائي. تختلف الأسعار بحسب البلد ودورة الفوترة؛ ولم تذكر صفحة Grammarly دورة الفوترة لسعر Pro البالغ 12 يورو.
+- أي نوع من الكتابة بالذكاء الاصطناعي تحتاج فعلًا؟
+- «الكتابة بالذكاء الاصطناعي» ليست فئة منتجات واحدة. اختيار النوع الذي يناسب سير عملك يجنّبك الدفع مقابل ميزات لن تستخدمها.
+- **مساعد كتابة بالذكاء الاصطناعي:** قواعد وإعادة صياغة ونبرة وتحرير. أمثلة في هذه الصفحة: Grammarly وQuillBot.
+- **مولّد محتوى بالذكاء الاصطناعي:** مقالات ونصوص تسويقية وحملات. مثال: Jasper.
+- **مساعد كتابة إبداعية بالذكاء الاصطناعي:** روايات وشخصيات ومشاهد. مثال: Sudowrite.
+- **الذكاء الاصطناعي مع سير عمل صوتي:** إملاء وتفريغ وتحرير بالذكاء الاصطناعي ونص نهائي. ممكن سحابيًا ومحليًا.
+- **سلسلة كتابة محلية بالذكاء الاصطناعي:** Whisper ونموذج لغوي محلي ومحرّر محلي؛ وتختار أنت أين تعمل كل خطوة.
+- أي أداة كتابة بالذكاء الاصطناعي يمكنك تجربتها أولًا؟
+- يشير تحليل G2 إلى أن مواءمة الأداة لسير عملك أهم من سرعة التوليد. استخدم هذا الجدول نقطة انطلاق؛ فهو يعكس قراءة PromptQuorum لصفحات الشركات وليس اختبارات.
+- تحرير في تطبيقات كثيرة؛ إملاء على الهاتف فقط
+- صوت العلامة ومصادر المعرفة (بحسب Jasper)
+- مصمّم للروايات بحسب صفحة أسعاره
+- أداة إعادة صياغة؛ تعذّرت قراءة موقعها
+- تمزج عملًا روتينيًا وحساسًا
+- السحابة للروتيني والمحلي لغيره
+- أربع أدوات كتابة سحابية وما تقوله صفحات خططها
+- تفاصيل الخطط أدناه مأخوذة من صفحات كل شركة، وقُرئت في 23 ديسمبر 2026. لم تختبر PromptQuorum الأدوات. تتغير الأسعار، وتعرضها بعض الصفحات بحسب البلد أو دورة الفوترة.
+- **[Grammarly](https://grammarly.com/desktop)** — تقدّم صفحة خططها مساعدة كتابة للإملاء والقواعد والنبرة وإعادة الصياغة. بحسب تلك الصفحة (قُرئت من ألمانيا)، تبلغ تكلفة Free صفرًا يورو مع 100 طلب ذكاء اصطناعي شهريًا، وتبلغ تكلفة Pro 12 يورو مع 2,000 طلب ذكاء اصطناعي لكل عضو شهريًا وتجربة تكلفتها حاليً
+- **[Jasper](https://jasper.ai/pricing)** — تصف الأسئلة الشائعة في Jasper المنتج بأنه منصة توليدية للتسويق. بحسب صفحة الأسعار، تبلغ تكلفة Pro 69 دولارًا شهريًا عند الدفع الشهري أو 59 دولارًا شهريًا عند الدفع السنوي، وتشمل مقعدًا واحدًا وصوتَي علامة و5 أصول معرفية و3 جماهير، مع تجربة مجانية لسبعة أيام؛
+- **[Sudowrite](https://sudowrite.com)** — يذكر نص صفحة الأسعار Hobby & Student بسعر 10 دولارات وProfessional بسعر 22 دولارًا وMax بسعر 75 دولارًا شهريًا، مع تجربة مجانية دون بطاقة ائتمان. في الصفحة مفتاح تبديل بين الشهري والسنوي («up to 50% off»)؛ ولم تستطع PromptQuorum معرفة أي عرض تقابله هذه المبال
+- **[QuillBot](https://quillbot.com)** — لم تستطع PromptQuorum قراءة quillbot.com في 23 ديسمبر 2026 (أعاد الموقع صفحة تحقق من المتصفح بدلًا من المحتوى)، لذلك لا تذكر هذه الصفحة خطة QuillBot ولا حدودها ولا سعرها. راجع خططه الحالية بنفسك.
+- **تريد تجربة أداة تحرير قبل الدفع؟** تذكر صفحة خطط Grammarly خطة مجانية. [ابدأ مجانًا مع Grammarly →](https://grammarly.com/desktop)
+- قُرئت تفاصيل الخطط من صفحات الشركات في 23 ديسمبر 2026. تتغير الأسعار والمستويات المجانية ودورات الفوترة وقد تختلف بحسب البلد؛ تأكد من الشروط الحالية قبل الشراء.
+- أي أداة تدعم الإملاء الصوتي؟ ما تقوله الصفحات
+- يجب أن تفصل صفحة عن الذكاء الاصطناعي الصوتي بين الإملاء والتحرير. بحسب مقال دعم Grammarly، يعمل الإملاء الصوتي على لوحة مفاتيح Grammarly في iOS؛ وتضيف صفحة المنتج ميكروفونًا في أداة Grammarly المصغّرة على Android. تذكر Grammarly أن النص يظهر بعد أن تنتهي من الكلام، وأنه يحتاج إلى اتصال بالإنترنت، وي
+- **Grammarly:** إملاء صوتي على iPhone وiPad وAndroid عبر لوحة المفاتيح أو الأداة المصغّرة؛ ولم تجد PromptQuorum إملاءً صوتيًا لأجهزة الكمبيوتر في الصفحات المقروءة.
+- **Jasper وSudowrite:** تعدّد صفحتا الأسعار اللتان قرأتهما PromptQuorum ميزات الكتابة، لكن لا ميزة إملاء فيهما.
+- **QuillBot:** لم تستطع PromptQuorum قراءة الموقع، لذلك لا تقول شيئًا عن الإملاء.
+- **السلسلة المحلية:** Whisper نموذج مفتوح المصدر لتحويل الكلام إلى نص. يذكر ملف README على GitHub رخصة MIT للشيفرة والأوزان، ويسرد ستة أحجام للنماذج (حوالي 2 GB من VRAM لـ small و5 GB لـ medium و6 GB لـ turbo و10 GB لـ large)، ويشير إلى أن الدقة تختلف كثيرًا بحسب اللغة. يسرد المُرمِّز 100 لغة، منها ا
+- لم تختبر PromptQuorum الإملاء الصوتي في أي من هذه الأدوات. إذا كنت تحتاج إلى الكتابة بدون استخدام اليدين على حاسوب محمول، فتأكد قبل الدفع من أن التطبيق يتضمن وظيفة ميكروفون.
+- السحابي مقابل المحلي: ماذا تشتري فعلًا؟
+- ساعات أو أيام: تثبيت وتنزيل وإعداد
+- تثبيت البرامج والنماذج وضبط العتاد
+- واجهة جاهزة والشركة تحدّثها
+- تدير التحديثات والتوافق بنفسك
+- على جهازك ما لم يرسل تطبيق البيانات
+- بحسب إعداداتك والتطبيقات التي تختارها
+- اختيار النماذج والموجّهات والاسترجاع
+- كثيرًا ما يكون جاهزًا بحسب الشركات
+- غالبًا يحتاج تطويرًا مخصصًا
+- خطط فرق ومقاعد بحسب الشركات
+- راجع الشروط وقواعدك الخاصة
+- ملفات محلية إن لم يرفعها أي تطبيق
+- يبدو الذكاء الاصطناعي المحلي أرخص. هل هو كذلك؟
+- «البرنامج المجاني» لا يعني «سير عمل مجانيًا». قد يتطلب الإعداد المحلي تثبيت البرامج وتنزيل النماذج وضبط تسريع العتاد وإدارة إصدارات النماذج وربط المكوّنات وترقية العتاد عندما تكبر النماذج. يذكر README الخاص بـ Whisper حوالي 6 GB من VRAM لنموذج turbo، قبل إضافة نموذج لغوي لإعادة الصياغة.
+- لمن يحبون الإعداد، يكون ذلك جزءًا من الجاذبية. أما لمن يريد فقط إملاء مقال، فقد يصبح مشتتًا: يصبح وقتك جزءًا من البنية التحتية.
+- التفريغ وإعادة الصياغة خطوتان منفصلتان. يشير منشور في مدونة Voicy قرأته PromptQuorum (تبيع Voicy برنامج إملاء) إلى أن التطبيق قد يفرّغ الصوت على الحاسوب المحمول ثم يرسل النص إلى خدمة عبر الإنترنت لإعادة صياغته، فخطوة أولى محلية لا تجعل سير العمل كله محليًا. تحقق من مكان تشغيل كل خطوة ومكان حفظ التسج
+- يناسب المحلي عندما **لا يمكنك رفع المواد**: أبحاث سرية أو مستندات عملاء، بحسب قواعدك أو قواعد جهة عملك.
+- يناسب المحلي عندما **تحتاج إلى العمل دون اتصال**: السفر أو الإنترنت غير المستقر أو المناطق النائية.
+- يناسب المحلي عندما **تحب التحكم التقني**: إذا كنت تستخدم Ollama أو LM Studio بالفعل.
+- يناسب المحلي عندما **تريد اختيار النماذج والموجّهات والاسترجاع**. لاختيار النماذج بحسب مستوى VRAM، راجع [أفضل نماذج LLM المحلية للكتابة الإبداعية](/ar/power-local-llm/best-local-llm-creative-writing).
+- بالنسبة إلى كثير من الكتّاب، التقسيم الهجين إعداد عملي
+- لا يفصل تحليل G2 بين السحابي والمحلي. فهو يفيد بمكاسب سريعة للكتّاب العاديين وعبء مراجعة لكثيري الكتابة، ويقول إن السياق والحوكمة يسدّان الفجوة. وتقرأ PromptQuorum ذلك هكذا: يمكن للتقسيم أن يمنح راحة السحابة حيث تسمح قواعدك، وتحكّم المحلي حيث لا تسمح.
+- لا يلزمك اختيار منظومة واحدة إلى الأبد.
+- **أدوات سحابية لـ:** البريد الإلكتروني والنصوص التسويقية والمقالات غير السرية والتحرير اليومي والعمل الجماعي.
+- **سلسلة محلية لـ:** الأبحاث السرية والملاحظات الخاصة والمستندات الحساسة والعمل دون اتصال والتجارب والمواد التي لا يمكنك رفعها.
+- إذا كنت تشغّل Ollama أو LM Studio بالفعل، فقد تحتاج إضافة سير عمل للكتابة إلى إعداد إضافي قليل؛ ولم تقس PromptQuorum ذلك.
+- Grammarly مقابل Jasper: أيهما أفضل للكتابة بالذكاء الاصطناعي؟
+- بحسب صفحاتهما ومقارنتين مستقلتين قرأتهما PromptQuorum (eesel وSpeakwise)، تؤديان وظيفتين مختلفتين. تتناول صفحة خطط Grammarly الإملاء والقواعد والنبرة وإعادة الصياغة، مع 100 طلب ذكاء اصطناعي شهريًا في الخطة المجانية؛ وتُقدَّم Jasper كمنصة توليدية للتسويق، وخطة Pro بسعر 59 دولارًا شهريًا عند الدفع الس
+- هل لدى Grammarly إملاء صوتي؟
+- بحسب مقال دعم Grammarly، يعمل الإملاء الصوتي على لوحة مفاتيح Grammarly في iOS، وتضيف صفحة المنتج ميكروفونًا في أداة Grammarly المصغّرة على Android. تذكر Grammarly أنه يحتاج إلى اتصال بالإنترنت وأنها لا تخزّن الصوت. ولم تجد PromptQuorum إملاءً صوتيًا لأجهزة الكمبيوتر في الصفحات المقروءة في 23 ديسمبر 
+- هل تستخدم Jasper وGrammarly بياناتي لتدريب نماذج الذكاء الاصطناعي؟
+- تذكر صفحة أسعار Jasper أن Jasper لا تستخدم بيانات العملاء لتدريب نماذج الذكاء الاصطناعي وتستضيف البيانات في مراكز بيانات أمريكية. وتذكر صفحة الإملاء الصوتي في Grammarly أن صوت الإملاء لا يُستخدم لتدريب النماذج. لم تقرأ PromptQuorum في 23 ديسمبر 2026 شروط Grammarly المتعلقة بالنص المكتوب؛ راجع سياسة 
+- هل يمكن لنموذج LLM محلي أن يحل محل Grammarly؟
+- لم تختبر PromptQuorum ذلك. يمكن للإعداد المحلي تحرير النص وإعادة صياغته على جهازك، لكنك توفّر النموذج والموجّهات وعمليات التحقق. تذكر صفحة اللغات في Grammarly دعم كتابة بـ 23 لغة تشمل الإنجليزية، وليست العربية بين اللغات المسرودة؛ أما مع نموذج محلي فتعتمد التغطية على النموذج الذي تختاره، ويسرد مُرمِ
+- ما اللغات التي تدعمها Grammarly؟
+- بحسب صفحة اللغات في Grammarly، تغطي اقتراحات الإملاء والقواعد الأساسية 23 لغة منها الألمانية والكورية، بينما تُدرج الاقتراحات المتقدمة وإعادة صياغة الفقرات للإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والإيطالية. وترد اليابانية هناك في قائمة الترجمة المضمّنة فقط، بينما يذكر مقال دعم Gramma
+- ماذا يتطلب إعداد Whisper محليًا؟
+- يذكر README الخاص بـ Whisper حوالي 2 GB من VRAM لنموذج small و5 GB لـ medium و6 GB لـ turbo، وينشر الشيفرة والأوزان برخصة MIT. تختلف السرعة والدقة بحسب اللغة والعتاد. لم تختبر PromptQuorum هذه الأرقام؛ ويصف [ابنِ مساعدًا صوتيًا محليًا على هاتفك](/ar/power-local-llm/voice-assistant-local-mobile-offli
+- لا تشير بيانات G2 إلى فائز واحد للجميع بين الكتابة السحابية والمحلية بالذكاء الاصطناعي: المهم هو سير العمل كاملًا من الفكرة إلى نص صالح للنشر، بما فيه المراجعة. قد تكفي الكتّاب العاديين أداة تحرير أخف، وقد يحتاج كثيرو الكتابة إلى ميزات العلامة والسياق التي تذكرها Jasper، وقد يدرس من لا يستطيع رفع مو
+- ذكاء اصطناعي محلي (Whisper + Ollama)
+- تمزج عملًا روتينيًا وحساسًا
+- [G2، «The Truth About AI Writing Productivity»](https://learn.g2.com/ai-writing-productivity)، Brandon Summers-Miller، 31 يوليو 2026؛ قُرئ في 23 ديسمبر 2026. 2,771 تقييمًا، من 1 يناير إلى 8 يوليو 2026.
+- [خطط Grammarly](https://www.grammarly.com/plans)، قُرئت في 23 ديسمبر 2026 (الصفحة معروضة لألمانيا والأسعار باليورو).
+- [Grammarly: Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text) و[صفحة منتج الإملاء الصوتي في Grammarly](https://www.grammarly.com/speech-to-text)، قُرئتا في 23 ديسمبر 2026.
+- [لغات Grammarly](https://www.grammarly.com/languages) و[دعم Grammarly: لغات غير الإنجليزية](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English)، قُرئتا في 23 ديسمبر 2026.
+- [أسعار Jasper](https://www.jasper.ai/pricing)، قُرئت في 23 ديسمبر 2026.
+- [أسعار Sudowrite](https://sudowrite.com/pricing)، قُرئت في 23 ديسمبر 2026 (نص الصفحة؛ عرض الفوترة غير واضح).
+- أعاد [quillbot.com](https://quillbot.com) صفحة تحقق من المتصفح في 23 ديسمبر 2026 وتعذّرت قراءته.
+- [OpenAI Whisper على GitHub](https://github.com/openai/whisper): README وقائمة المُرمِّز وصفحة الإصدارات، قُرئت في 23 ديسمبر 2026.
+- [Ollama](https://ollama.com/)، أداة تشغيل النماذج المحلية المذكورة في هذه الصفحة.
+- [eesel، «Jasper AI vs Grammarly»](https://www.eesel.ai/blog/jasper-ai-vs-grammarly) (18 يناير 2026) و[Speakwise، «Grammarly vs Jasper AI»](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai) (النسخة الألمانية): مقارنتان مستقلتان، قُرئتا في 23 ديسمبر 2026.
+- [Voicy، الإملاء السحابي أو المحلي](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/) (باليابانية)، قُرئ في 23 ديسمبر 2026.
+- [ابنِ مساعدًا صوتيًا محليًا على هاتفك: Whisper + نموذج LLM محلي](/ar/power-local-llm/voice-assistant-local-mobile-offline) — سلسلة صوتية كاملة دون اتصال مع بيانات أداء حقيقية.
+- [أفضل نماذج LLM المحلية للكتابة الإبداعية (2026)](/ar/power-local-llm/best-local-llm-creative-writing) — نماذج محلية بحسب مستوى VRAM للروايات والتحرير.
+- [أفضل تطبيقات LLM المحلية لـ iPhone في 2026](/ar/power-local-llm/best-local-llm-apps-iphone-2026) — تطبيقات بإدخال صوتي للإملاء على الهاتف.
+- [أفضل تطبيقات LLM المحلية لـ Android في 2026](/ar/power-local-llm/best-local-llm-apps-android-2026) — بدائل لـ Android بإدخال صوتي.
+- [مراجعة Loci AI: ذكاء اصطناعي دون اتصال لـ iPhone وAndroid وiPad وMac وWindows](/ar/power-local-llm/loci-ai-review-offline-local-ai) — تطبيق صوتي ونصي يضع الخصوصية أولًا.
+- [دليل برامج LLM المحلية 2026](/ar/directory) — دليل شامل للأدوات.
+- KI-Schreibtools für Autoren 2026: Grammarly vs. Jasper vs. lokale KI, Kosten, Datenschutz und Diktat
+- Eine G2-Analyse von 2.771 Bewertungen zu KI-Schreibassistenten, veröffentlicht am 31. Juli 2026, berichtet, dass die meisten Bewertenden Zeit sparen, vielschreibende Profis diesen Gewinn aber oft beim Prüfen von KI-Vorschlägen verlieren. Dieser Leitfaden stellt Cloud-Schreibtools (Grammarly, Jasper,
+- Grammarly vs. Jasper, Sudowrite, QuillBot und lokales Whisper: Tarifpreise, Diktat-Unterstützung und Cloud-vs.-lokal-Abwägungen laut Anbieterseiten.
+- G2 analysierte 2.771 Bewertungen zu KI-Schreibtools: Die meisten sparen Zeit, vielschreibende Profis haben Prüfaufwand. Grammarly, Jasper, Sudowrite, QuillBot und lokale KI laut Anbieterseiten.
+- Professionelle Autoren, Journalisten, Berater, Marketer und Content-Teams, die entscheiden, ob sie Cloud-Schreibtools nutzen oder eine lokale Diktier- und Schreib-Pipeline für mehr Datenschutz und Kontrolle aufbauen.
+- whisper lokal transkribieren
+- **Laut G2-Analyse 2026 sparen die meisten Bewertenden von KI-Schreibtools Zeit, vielschreibende Profis aber oft nicht. Laut Anbieterseiten setzt Grammarly auf Bearbeiten, Jasper auf Erstellen; lokales Whisper mit LLM kann auf Ihrem Rechner laufen. PromptQuorum las die Seiten am 23. Dezember 2026 und
+- Soll ich ein Cloud-Schreibtool bezahlen oder eine lokale Voice-KI-Pipeline aufbauen?
+- Laut G2 zeigen 88 % der Bewertungen von KI-Schreibassistenten insgesamt eine Zeitersparnis, vielschreibende Profis verlieren den Gewinn aber oft beim Prüfen der Vorschläge. Cloud-Tools wie Grammarly und Jasper bieten fertiges Bearbeiten oder Erstellen; eine lokale Pipeline aus Whisper und LLM hält d
+- G2 wertete 2.771 Bewertungen aus (1. Januar bis 8. Juli 2026): 88 % berichten eine Zeitersparnis, doch bei den 12 % vielschreibenden Profis hebt Prüfaufwand sie oft auf.
+- Grammarly nennt sein Diktat eine Funktion der Handy-Tastatur mit Internetbedarf; PromptQuorum fand auf den gelesenen Seiten kein Desktop-Diktat.
+- Jaspers Preisseite nennt Pro mit 59 $ pro Monat bei jährlicher Zahlung oder 69 $ bei monatlicher; Grammarlys Tarifseite zeigte Pro mit 12 € pro Monat.
+- Das GitHub-README von Whisper nennt die MIT-Lizenz und rund 6 GB VRAM für das Modell turbo; Einrichtung und Wartung liegen bei Ihnen.
+- Eine Aufteilung ist eine Option: Cloud-Tools für Routineentwürfe, lokale Pipeline für Material, das Sie nicht hochladen dürfen.
+- Was die 2.771 G2-Bewertungen zeigen
+- Cloud-Schreibtools und ihre Tarifseiten
+- Cloud vs. lokal: der echte Unterschied
+- Zusammenfassung und Ausgangspunkte
+- PromptQuorum las die G2-Analyse sowie die Tarif- und Support-Seiten der Anbieter am 23. Dezember 2026. PromptQuorum hat kein Tool getestet.
+- G2 (2.771 Bewertungen, 1. Januar bis 8. Juli 2026): 88 % der Bewertungen berichten eine Zeitersparnis, doch bei vielschreibenden Profis (12 % der Käufer) hebt Prüfaufwand sie oft auf.
+- Grammarlys Tarifseite handelt von Rechtschreibung, Grammatik, Ton und Umformulieren; Jasper nennt sich eine generative Plattform für Marketing. Beide stehen an verschiedenen Stellen des Schreibprozesses.
+- Laut Grammarlys Support-Seiten läuft das Diktat in der iOS-Tastatur und im Android-Widget und braucht Internet; ein Desktop-Diktat fand PromptQuorum dort nicht.
+- Jasper nennt Pro mit 59 $ pro Monat bei jährlicher Zahlung (69 $ monatlich); der Text der Sudowrite-Seite nennt 10 $, 22 $ und 75 $ pro Monat; Grammarlys Seite zeigte Pro mit 12 € pro Monat.
+- Mit einer lokalen Pipeline (Whisper plus lokales LLM) bestimmen Sie, wo Transkription und Umformulierung laufen; Einrichtung, Updates und Hardware sind aber Ihre Aufgabe.
+- Transkription, Umformulierung, Speicherung und Synchronisierung sind getrennte Entscheidungen: Ein lokales Transkript kann trotzdem an einen Cloud-Umformulierer gehen.
+- Eine hybride Aufteilung ist eine praktische Option: Cloud-Tools für Routineentwürfe, lokale Pipeline für Material, das Sie nicht hochladen dürfen.
+- Was die G2-Analyse von 2.771 Bewertungen zur Produktivität beim KI-Schreiben sagt
+- G2 veröffentlichte die Analyse am 31. Juli 2026. Sie umfasst 2.771 Bewertungen von KI-Schreibassistenten, die zwischen dem 1. Januar und 8. Juli 2026 erschienen; G2 ordnete Bewertende anhand von Berufsbezeichnung oder Bewertungstext als Gelegenheitsnutzer oder Vielschreiber ein und befragte vier Anb
+- **Befund 1: wer kauft.** Laut G2 sind 12 % der Bewertenden Vielschreiber oder Profis, 88 % Gelegenheitsnutzer. G2 merkt an, dass dies von der Positionierung der meisten Anbieter abweicht.
+- **Befund 2: Zeitersparnis und Prüfaufwand.** G2 berichtet, dass 88 % der Bewertungen insgesamt mehr gesparte Zeit nennen. Bei Vielschreibern hebt das Prüfen von KI-Vorschlägen laut G2 die Gesamtersparnis auf, obwohl auch sie beim Schreiben selbst Zeit sparen. Die von G2 befragten Anbieter berichten,
+- **Befund 3: Kontext.** G2 folgert, dass nicht schnellere Textgenerierung die Lücke schließt, sondern Kontext: Tools, die sich in bestehende Systeme einfügen, Markenstandards kennen und Governance als Gestaltungsprinzip behandeln. Welche Produkte das leisten, sagt G2 nicht.
+- Einschätzung PromptQuorum
+- Gelegenheits- und Wenigschreiber
+- Vorschläge schnell übernommen; Zeit gespart
+- Einschätzung PromptQuorum
+- Leichtere Editiertools können genügen
+- Prüfaufwand hebt Zeitersparnis oft auf
+- Einschätzung PromptQuorum
+- Tools mit Markenkontext oder Hybrid-Setup
+- Datenschutzsensible Arbeit
+- Einschätzung PromptQuorum
+- Lokal oder hybrid, je nach Ihren Regeln
+- Marketing- und Markenteams
+- Kontext und Governance schließen die Lücke
+- Einschätzung PromptQuorum
+- Jasper nennt Brand Voice laut Preisseite
+- Die G2-Daten sagen nicht, dass Cloud-Tools für Profis schlecht sind; sie sagen, dass Generierungsgeschwindigkeit allein nicht reicht. Welches Tool oder welche lokale Einrichtung den fehlenden Kontext liefert, ist die Einschätzung von PromptQuorum und kein G2-Befund. Die nützliche Frage lautet, wie v
+- Grammarly vs. Jasper: Lektor oder Textgenerator?
+- Grammarlys Tarifseite bietet einen kostenlosen Tarif zum Schreiben ohne Rechtschreib- und Grammatikfehler mit 100 KI-Prompts pro Monat. Jaspers FAQ nennt Jasper eine generative Plattform für Marketing. Zwei unabhängige Vergleiche, die PromptQuorum las (eesel vom 18. Januar 2026 und Speakwise), ziehe
+- Die Tabelle nutzt die eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026. PromptQuorum hat keines der beiden Tools getestet.
+- Rolle laut Anbieterseiten
+- Rechtschreibung, Grammatik, Ton, Umformulieren
+- Marketinginhalte und Markenstimme
+- Free: 100 KI-Prompts pro Monat
+- Kein Free-Tarif genannt; 7 Tage Pro testen
+- Pro: 12 € (Ansicht Deutschland)
+- Pro: 59 $ jährlich oder 69 $ monatlich
+- Pro: 2.000 Prompts pro Mitglied und Monat
+- Schreibhilfe in 23 Sprachen
+- SOC-2-Typ-II-Bericht laut Grammarly
+- SOC 2 Typ II, US-Rechenzentren, laut Jasper
+- Laut eesel nutzen viele Autoren beide Tools, Jasper für den ersten Entwurf und Grammarly für die Endkorrektur. Preise hängen von Land und Abrechnungszeitraum ab; Grammarlys Seite nannte für den Pro-Preis von 12 € keinen Abrechnungszeitraum.
+- "KI-Schreiben" ist keine einzelne Produktkategorie. Wer den Typ zum Workflow passend wählt, bezahlt keine Funktionen, die er nicht nutzt.
+- **KI-Schreibassistent:** Grammatik, Umformulieren, Ton und Lektorat. Beispiele auf dieser Seite: Grammarly, QuillBot.
+- **KI plus Sprach-Workflow:** Diktat, Transkription, KI-Lektorat, fertiger Text. In Cloud- und lokaler Form möglich.
+- **Lokale KI-Schreibpipeline:** Whisper, ein lokales LLM und ein lokaler Editor; Sie bestimmen, wo jeder Schritt läuft.
+- Welches KI-Schreibtool könnten Sie zuerst ausprobieren?
+- Die G2-Analyse legt nahe, dass die Passung zum Workflow wichtiger ist als reine Generierungsgeschwindigkeit. Nutzen Sie die Tabelle als Ausgangspunkt; sie gibt die Einschätzung von PromptQuorum nach Anbieterseiten wieder, keine Tests.
+- Viel bearbeitende Alltagsschreiber sind
+- Lektorat in vielen Apps; Diktat nur am Handy
+- Marketing- oder Content-Team sind
+- Brand Voice und Wissens-Assets laut Jasper
+- Für Belletristik gebaut, laut Preisseite
+- Nur schnell umformulieren wollen
+- Umformulier-Tool; Seite nicht lesbar
+- Entwürfe nicht hochladen dürfen
+- Sie bestimmen, wo jeder Schritt läuft
+- Routine- und sensible Arbeit mischen
+- Cloud für Routine, lokal für den Rest
+- Vier Cloud-Schreibtools und was ihre Tarifseiten sagen
+- Die folgenden Tarifangaben stammen von den eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026. PromptQuorum hat die Tools nicht getestet. Preise ändern sich, und manche Seiten zeigen Preise nach Land oder Abrechnungszeitraum.
+- **[Grammarly](https://grammarly.com/desktop)** — Die Tarifseite stellt Schreibhilfe für Rechtschreibung, Grammatik, Ton und Umformulieren vor. Laut dieser Seite (aus Deutschland gelesen) kostet Free 0 € mit 100 KI-Prompts pro Monat, und Pro kostet 12 € mit 2.000 KI-Prompts pro Mitglied und Monat sow
+- **[Jasper](https://jasper.ai/pricing)** — Jaspers FAQ nennt es eine generative Plattform für Marketing. Laut der Preisseite kostet Pro 69 $ pro Monat bei monatlicher oder 59 $ pro Monat bei jährlicher Zahlung, enthält 1 Platz, 2 Brand Voices, 5 Wissens-Assets und 3 Zielgruppen und hat eine 7-tägige 
+- **[Sudowrite](https://sudowrite.com)** — Der Text der Preisseite nennt Hobby & Student mit 10 $, Professional mit 22 $ und Max mit 75 $ pro Monat sowie eine kostenlose Testphase ohne Kreditkarte. Die Seite hat einen Schalter für Monatlich und Jährlich ("up to 50% off"); PromptQuorum konnte aus dem S
+- **[QuillBot](https://quillbot.com)** — PromptQuorum konnte quillbot.com am 23. Dezember 2026 nicht lesen (die Seite lieferte statt ihres Inhalts eine Browser-Prüfung), daher nennt dieser Beitrag keinen Tarif, kein Limit und keinen Preis für QuillBot. Prüfen Sie die aktuellen Tarife selbst.
+- **Möchten Sie ein Lektorat-Tool vor dem Bezahlen ausprobieren?** Grammarlys Tarifseite führt einen kostenlosen Tarif auf. [Kostenlos mit Grammarly starten →](https://grammarly.com/desktop)
+- Die Tarifangaben wurden am 23. Dezember 2026 von den Seiten der Anbieter gelesen. Preise, kostenlose Stufen und Abrechnungszeiträume ändern sich und können je nach Land abweichen; prüfen Sie die aktuellen Bedingungen vor dem Kauf.
+- Welches Tool diktiert? Was die Seiten sagen
+- Eine Seite über Voice-KI sollte Diktat und Lektorat trennen. Laut Grammarlys Support-Artikel funktioniert Speech-to-Text in der Grammarly-Tastatur unter iOS; die Produktseite ergänzt ein Mikrofon im Grammarly-Widget unter Android. Grammarly gibt an, dass das Transkript erst nach dem Sprechen erschei
+- **Grammarly:** Diktat auf iPhone, iPad und Android über Tastatur oder Widget; ein Desktop-Diktat fand PromptQuorum auf den gelesenen Seiten nicht.
+- **Jasper und Sudowrite:** Die von PromptQuorum gelesenen Preisseiten nennen Schreibfunktionen, aber keine Diktatfunktion.
+- **QuillBot:** PromptQuorum konnte die Seite nicht lesen und sagt deshalb nichts zum Diktat.
+- **Lokale Pipeline:** Whisper ist ein quelloffenes Speech-to-Text-Modell. Das GitHub-README nennt die MIT-Lizenz für Code und Gewichte, führt sechs Modellgrößen auf (rund 2 GB VRAM für small, 5 GB für medium, 6 GB für turbo, 10 GB für large) und sagt, die Genauigkeit variiere stark je nach Sprache. D
+- PromptQuorum hat das Diktat in keinem dieser Tools getestet. Wenn Sie am Laptop freihändig entwerfen möchten, prüfen Sie vor dem Bezahlen, ob die jeweilige App eine Mikrofonfunktion hat.
+- Zeit bis zur ersten Ausgabe
+- Minuten: anmelden und loslegen
+- Stunden bis Tage: installieren, laden, einrichten
+- Konto plus Browser oder App-Installation
+- Software installieren, Modelle laden, Hardware einrichten
+- Fertige Oberfläche, Updates vom Anbieter
+- Sie verwalten Updates und Kompatibilität
+- Wo die Verarbeitung läuft
+- Auf Servern des Anbieters
+- Auf Ihrem Rechner, sofern keine App Daten sendet
+- Nach Richtlinie und Tarif des Anbieters
+- Nach Ihren Einstellungen und gewählten Apps
+- Braucht eine Internetverbindung
+- Möglich, sobald Modelle installiert sind
+- Auf Anbieterfunktionen begrenzt
+- Modelle, Prompts und Retrieval wählbar
+- Laut Anbieterseiten oft eingebaut
+- Teamtarife und Plätze laut Anbieterseiten
+- Anbieterbedingungen und eigene Regeln prüfen
+- Dateien bleiben lokal, wenn keine App hochlädt
+- Lokale KI klingt günstiger. Stimmt das?
+- "Kostenlose Software" ist kein kostenloser Workflow. Eine lokale Einrichtung kann bedeuten: Software installieren, Modelle herunterladen, Hardwarebeschleunigung konfigurieren, Modellversionen verwalten, Komponenten verbinden und Hardware aufrüsten, wenn Modelle größer werden. Whispers README nennt r
+- Wer das gern macht, empfindet die Einrichtung als Teil des Reizes. Wer nur einen Artikel diktieren will, den kann sie ablenken: Ihre Zeit wird Teil der Infrastruktur.
+- Transkription und Umformulierung sind getrennte Schritte. Ein Voicy-Blogbeitrag, den PromptQuorum las (Voicy verkauft Diktiersoftware), weist darauf hin, dass eine App auf dem Laptop transkribieren und den Text dann zum Umformulieren an einen Online-Dienst senden kann; ein lokaler erster Schritt mac
+- Lokal passt, wenn **Sie das Material nicht hochladen dürfen**: vertrauliche Recherchen oder Kundendokumente nach Ihren eigenen oder den Regeln Ihres Arbeitgebers.
+- Lokal passt, wenn **Sie offline arbeiten müssen**: Reisen, unzuverlässiges Internet, abgelegene Gegenden.
+- Lokal passt, wenn **Sie technische Kontrolle mögen**: Sie nutzen bereits Ollama oder LM Studio.
+- Lokal passt, wenn **Sie Modelle, Prompts und Retrieval selbst wählen wollen**. Modellempfehlungen nach VRAM-Stufe finden Sie in [Beste lokale LLMs für kreatives Schreiben](/de/power-local-llm/best-local-llm-creative-writing).
+- Für viele Autoren ist eine hybride Aufteilung ein praktisches Setup
+- Die G2-Analyse entscheidet nicht zwischen Cloud und lokal. Sie berichtet schnelle Gewinne für Gelegenheitsschreiber und Prüfaufwand für Vielschreiber und sagt, dass Kontext und Governance die Lücke schließen. PromptQuorum versteht das so: Eine Aufteilung kann Cloud-Komfort bieten, wo Ihre Regeln es 
+- Sie müssen sich nicht für immer auf ein Ökosystem festlegen.
+- **Cloud-Tools für:** E-Mails, Marketingtexte, nicht vertrauliche Artikel, tägliches Lektorat, Teamarbeit.
+- **Eine lokale Pipeline für:** vertrauliche Recherchen, private Notizen, sensible Dokumente, Offline-Arbeit, Experimente, Material, das Sie nicht hochladen dürfen.
+- Wer bereits Ollama oder LM Studio betreibt, braucht für einen Schreib-Workflow womöglich wenig zusätzliche Einrichtung; PromptQuorum hat das nicht gemessen.
+- Grammarly vs. Jasper: Was ist besser zum Schreiben mit KI?
+- Laut ihren eigenen Seiten und zwei unabhängigen Beiträgen, die PromptQuorum las (eesel, Speakwise), erfüllen sie unterschiedliche Aufgaben. Grammarlys Tarifseite handelt von Rechtschreibung, Grammatik, Ton und Umformulieren, im Free-Tarif mit 100 KI-Prompts pro Monat; Jasper nennt sich eine generati
+- Hat Grammarly ein Sprachdiktat?
+- Laut Grammarlys Support-Artikel funktioniert Speech-to-Text in der Grammarly-Tastatur unter iOS, und die Produktseite ergänzt ein Mikrofon im Grammarly-Widget unter Android. Grammarly gibt an, dass eine Internetverbindung nötig ist und das Audio nicht gespeichert wird. Ein Desktop-Diktat fand Prompt
+- Nutzen Jasper und Grammarly meine Daten zum Training von KI-Modellen?
+- Jaspers Preisseite gibt an, Jasper nutze Kundendaten nicht zum Training von KI-Modellen und hoste Daten in US-Rechenzentren. Grammarlys Speech-to-Text-Seite gibt an, Diktat-Audio werde nicht zum Training von Modellen genutzt. Grammarlys Bedingungen für getippten Text hat PromptQuorum am 23. Dezember
+- Kann ein lokales LLM Grammarly ersetzen?
+- PromptQuorum hat das nicht getestet. Eine lokale Einrichtung kann Texte auf Ihrem Rechner bearbeiten und umformulieren, aber Modell, Prompts und Prüfung liefern Sie selbst. Grammarlys Sprachenseite nennt Schreibhilfe in 23 Sprachen einschließlich Englisch, darunter Deutsch auch mit erweiterten Vorsc
+- Welche Sprachen unterstützt Grammarly?
+- Laut Grammarlys Sprachenseite decken Rechtschreib- und einfache Grammatikvorschläge 23 Sprachen ab, darunter Deutsch und Koreanisch, während erweiterte Vorschläge und Absatz-Umformulierungen für Englisch, Spanisch, Französisch, Deutsch, Portugiesisch und Italienisch genannt werden. Japanisch erschei
+- Was braucht eine lokale Whisper-Einrichtung?
+- Whispers README nennt rund 2 GB VRAM für das Modell small, 5 GB für medium und 6 GB für turbo und veröffentlicht Code und Gewichte unter der MIT-Lizenz. Geschwindigkeit und Genauigkeit hängen von Sprache und Hardware ab. PromptQuorum hat diese Angaben nicht getestet; [Lokalen Sprachassistenten auf d
+- Zusammenfassung und Ausgangspunkte
+- Die G2-Daten ergeben keinen allgemeinen Sieger zwischen Cloud und lokalem KI-Schreiben: Maßgeblich ist der gesamte Workflow von der Idee bis zum veröffentlichbaren Text, einschließlich Prüfung. Gelegenheitsschreibern kann ein leichteres Editiertool genügen, Vielschreiber brauchen womöglich Marken- u
+- Viel bearbeitende Alltagsschreiber sind
+- Nur umformulieren / paraphrasieren
+- Entwürfe nicht hochladen dürfen
+- Routine- und sensible Arbeit mischen
+- Siehe Abschnitt Hybrid oben
+- [G2, "The Truth About AI Writing Productivity"](https://learn.g2.com/ai-writing-productivity), von Brandon Summers-Miller, 31. Juli 2026; gelesen am 23. Dezember 2026. 2.771 Bewertungen, 1. Januar bis 8. Juli 2026.
+- [Grammarly-Tarife](https://www.grammarly.com/plans), gelesen am 23. Dezember 2026 (Seite für Deutschland ausgeliefert, Preise in EUR).
+- [Grammarly: Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text) und [Grammarly-Produktseite zu Speech-to-Text](https://www.grammarly.com/speech-to-text), gelesen am 23. Dezember 2026.
+- [Grammarly-Sprachen](https://www.grammarly.com/languages) und [Grammarly-Support: Sprachen außer Englisch](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English), gelesen am 23. Dezember 2026.
+- [Jasper-Preise](https://www.jasper.ai/pricing), gelesen am 23. Dezember 2026.
+- [Sudowrite-Preise](https://sudowrite.com/pricing), gelesen am 23. Dezember 2026 (Seitentext; Abrechnungsansicht unklar).
+- [quillbot.com](https://quillbot.com) lieferte am 23. Dezember 2026 eine Browser-Prüfung und konnte nicht gelesen werden.
+- [OpenAI Whisper auf GitHub](https://github.com/openai/whisper): README, Tokenizer-Liste und Release-Seite, gelesen am 23. Dezember 2026.
+- [Ollama](https://ollama.com/), der auf dieser Seite genannte Runner für lokale Modelle.
+- [eesel, "Jasper AI vs Grammarly"](https://www.eesel.ai/blog/jasper-ai-vs-grammarly) (18. Januar 2026) und [Speakwise, "Grammarly vs Jasper AI"](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai): unabhängige Vergleiche, gelesen am 23. Dezember 2026.
+- [Voicy, Cloud- vs. lokale Spracheingabe](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/) (Japanisch), gelesen am 23. Dezember 2026.
+- [Lokalen Sprachassistenten auf dem Handy bauen: Whisper + lokales LLM](/de/power-local-llm/voice-assistant-local-mobile-offline) — vollständige Offline-Sprachpipeline mit echten Leistungsdaten.
+- [Beste lokale LLMs für kreatives Schreiben (2026)](/de/power-local-llm/best-local-llm-creative-writing) — lokale Modellempfehlungen nach VRAM-Stufe für Belletristik und Lektorat.
+- [Beste lokale LLM-Apps für das iPhone 2026](/de/power-local-llm/best-local-llm-apps-iphone-2026) — sprachfähige Apps zum Diktieren am Handy.
+- [Beste lokale LLM-Apps für Android 2026](/de/power-local-llm/best-local-llm-apps-android-2026) — Android-Alternativen für Spracheingabe.
+- [Loci AI Rezension: Offline-KI für iPhone, Android, iPad, Mac und Windows](/de/power-local-llm/loci-ai-review-offline-local-ai) — Sprach- und Text-App mit Datenschutz an erster Stelle.
+- Herramientas de escritura con IA para escritores en 2026: Grammarly vs. Jasper vs. IA local, costo, privacidad y dictado
+- Un análisis de G2 sobre 2.771 reseñas de asistentes de escritura con IA, publicado el 31 de julio de 2026, indica que la mayoría de los reseñadores ahorra tiempo, mientras que los escritores profesionales de alto volumen suelen perder esa ganancia revisando las sugerencias de la IA. Esta guía compar
+- Grammarly vs Jasper, además de Sudowrite, QuillBot y Whisper local: precios de planes, dictado y nube frente a local, según páginas de proveedores y G2.
+- G2 analizó 2.771 reseñas de escritura con IA: la mayoría ahorra tiempo, pero los de alto volumen cargan con la revisión. Grammarly, Jasper, Sudowrite, QuillBot e IA local.
+- Escritores profesionales, periodistas, autores, consultores, especialistas en marketing y equipos de contenido que deciden entre herramientas de escritura en la nube o una cadena local de dictado y escritura para ganar privacidad y control.
+- comparativa herramientas de escritura con IA
+- transcripción local whisper
+- **Según G2 (2026), la mayoría de quienes reseñan herramientas de escritura con IA ahorra tiempo, pero no siempre los de alto volumen. Según los proveedores, Grammarly edita y Jasper genera. PromptQuorum leyó estas páginas el 23 de diciembre de 2026 y no realizó pruebas.**
+- ¿Debo pagar una herramienta de escritura en la nube o montar una cadena local de IA de voz?
+- Según G2, el 88 % de las reseñas de asistentes de escritura con IA indica un ahorro de tiempo neto, pero los escritores de alto volumen suelen perder esa ganancia revisando sugerencias. Las herramientas en la nube como Grammarly y Jasper ofrecen edición o generación ya listas; una cadena local de Wh
+- G2 analizó 2.771 reseñas (del 1 de enero al 8 de julio de 2026): el 88 % informa de un ahorro de tiempo neto, pero en el 12 % de escritores de alto volumen el trabajo de revisión suele anularlo.
+- Grammarly indica que su dictado funciona en el teclado del móvil y necesita internet; PromptQuorum no encontró dictado para ordenador en las páginas leídas.
+- La página de precios de Jasper indica Pro a 59 $ al mes con facturación anual o 69 $ con facturación mensual; la página de Grammarly mostraba Pro a 12 € al mes.
+- El README de Whisper en GitHub indica la licencia MIT y unos 6 GB de VRAM para el modelo turbo; la configuración y el mantenimiento corren por tu cuenta.
+- Repartir el trabajo es una opción: herramientas en la nube para borradores rutinarios y una cadena local para material que no puedes subir.
+- Qué dicen las 2.771 reseñas de G2
+- Herramientas en la nube y sus páginas de planes
+- Resumen y puntos de partida
+- PromptQuorum leyó el análisis de G2 y las páginas de planes y soporte de los proveedores el 23 de diciembre de 2026. PromptQuorum no probó las herramientas.
+- G2 (2.771 reseñas, del 1 de enero al 8 de julio de 2026): el 88 % de las reseñas informa de un ahorro de tiempo neto, pero en los escritores de alto volumen (12 % de los compradores) el trabajo de revisión suele anularlo.
+- La página de planes de Grammarly trata de ortografía, gramática, tono y reescritura; Jasper se presenta como plataforma generativa para marketing. Ocupan puntos distintos del proceso de escritura.
+- Según las páginas de soporte de Grammarly, su dictado funciona en el teclado de iOS y en el widget de Android y necesita internet; PromptQuorum no encontró dictado para ordenador.
+- Jasper indica Pro a 59 $ al mes con facturación anual (69 $ mensual); el texto de la página de Sudowrite indica 10 $, 22 $ y 75 $ al mes; la página de Grammarly mostraba Pro a 12 € al mes.
+- Con una cadena local (Whisper más un LLM local) eliges dónde se ejecutan la transcripción y la reescritura, pero la configuración, las actualizaciones y el hardware son cosa tuya.
+- Transcripción, reescritura, almacenamiento y sincronización son decisiones separadas: una transcripción local aún puede enviarse a un servicio de reescritura en la nube.
+- Un reparto híbrido es una opción práctica: herramientas en la nube para borradores rutinarios y una cadena local para material que no puedes subir.
+- Qué dice el análisis de 2.771 reseñas de G2 sobre la productividad de la escritura con IA
+- G2 publicó el análisis el 31 de julio de 2026. Abarca 2.771 reseñas de asistentes de escritura con IA publicadas entre el 1 de enero y el 8 de julio de 2026; G2 clasificó a los reseñadores como ocasionales o de alto volumen según su cargo o el texto de la reseña, y encuestó a cuatro proveedores (Amp
+- **Hallazgo 1: quién compra.** Según G2, el 12 % de los reseñadores son escritores profesionales o de alto volumen y el 88 % son usuarios ocasionales. G2 señala que esto difiere de cómo la mayoría de los proveedores posiciona sus productos.
+- **Hallazgo 2: ahorro de tiempo y trabajo de revisión.** G2 informa de que el 88 % de las reseñas dice que los compradores ahorraron más tiempo en total. En los escritores de alto volumen, G2 informa de que revisar las sugerencias de la IA anula el ahorro total, aunque también ahorran tiempo al escri
+- **Hallazgo 3: el contexto.** G2 concluye que lo que cierra la brecha no es una generación más rápida, sino el contexto: herramientas que se integran con los sistemas existentes, comprenden los estándares de marca y tratan la gobernanza como principio de diseño. G2 no dice qué productos lo logran.
+- Sugerencias aceptadas rápido; tiempo ahorrado
+- Pueden bastar herramientas de edición ligeras
+- La revisión suele anular el ahorro
+- Herramientas con contexto de marca, o híbrido
+- Trabajo sensible a la privacidad
+- No lo cubre el análisis de G2
+- Local o híbrido, según tus propias reglas
+- Equipos de marketing y marca
+- Contexto y gobernanza cierran la brecha
+- Jasper cita Brand Voice en su página de precios
+- Los datos de G2 no dicen que las herramientas en la nube sean malas para profesionales; dicen que la velocidad de generación no basta. Qué herramienta o qué configuración local aporta el contexto que falta es lectura de PromptQuorum, no un hallazgo de G2. La pregunta útil es cuánto de tu flujo de es
+- Grammarly vs. Jasper: ¿editor o generador?
+- La página de planes de Grammarly ofrece un plan gratuito para escribir sin errores de ortografía ni gramática, con 100 solicitudes de IA al mes. Las preguntas frecuentes de Jasper lo describen como una plataforma generativa creada para marketing. Dos comparativas independientes que PromptQuorum leyó
+- La tabla usa las páginas de los propios proveedores, leídas el 23 de diciembre de 2026. PromptQuorum no probó estas dos herramientas.
+- Función según los proveedores
+- Ortografía, gramática, tono, reescritura
+- Contenido de marketing y voz de marca
+- Free: 100 solicitudes de IA al mes
+- Plan gratuito no indicado; prueba Pro de 7 días
+- Pro: 12 € (vista de Alemania)
+- Pro: 59 $ anual o 69 $ mensual
+- Pro: 2.000 solicitudes por miembro al mes
+- Ayuda de escritura en 23 idiomas
+- Declaraciones de seguridad
+- Informe SOC 2 Tipo II, según Grammarly
+- SOC 2 Tipo II, centros de datos de EE. UU.
+- Según eesel, muchos escritores usan ambas: Jasper para el primer borrador y Grammarly para la edición final. Los precios dependen del país y del periodo de facturación; la página de Grammarly no indicaba periodo para el precio Pro de 12 €.
+- "Escritura con IA" no es una sola categoría de producto. Elegir el tipo que encaja con tu flujo de trabajo evita pagar por funciones que no usarás.
+- **Asistente de escritura con IA:** gramática, reescritura, tono y edición. Ejemplos en esta página: Grammarly, QuillBot.
+- **Generador de contenido con IA:** artículos, textos de marketing, campañas. Ejemplo: Jasper.
+- **IA más flujo de voz:** dictado, transcripción, edición con IA, texto final. Posible en versión en la nube y local.
+- **Cadena local de escritura con IA:** Whisper, un LLM local y un editor local; tú eliges dónde se ejecuta cada paso.
+- ¿Qué herramienta de escritura con IA podrías probar primero?
+- El análisis de G2 sugiere que encajar con tu flujo de trabajo importa más que la velocidad de generación. Usa esta tabla como punto de partida; refleja la lectura de PromptQuorum de las páginas de los proveedores, no pruebas.
+- Edición en muchas apps; dictado solo en móvil
+- Brand Voice y fuentes de conocimiento, según Jasper
+- Hecho para ficción, según su página de precios
+- Solo necesitas reescribir rápido
+- Herramienta de reescritura; sitio no legible
+- No puedes subir tus borradores
+- Tú eliges dónde se ejecuta cada paso
+- Mezclas trabajo rutinario y sensible
+- Nube para lo rutinario, local para el resto
+- Cuatro herramientas de escritura en la nube y lo que dicen sus páginas de planes
+- Los detalles de planes siguientes proceden de las páginas de cada proveedor, leídas el 23 de diciembre de 2026. PromptQuorum no probó las herramientas. Los precios cambian y algunas páginas los muestran por país o periodo de facturación.
+- **[Grammarly](https://grammarly.com/desktop)** — Su página de planes presenta ayuda de escritura para ortografía, gramática, tono y reescritura. Según esa página (leída desde Alemania), Free cuesta 0 € con 100 solicitudes de IA al mes, y Pro cuesta 12 € con 2.000 solicitudes de IA por miembro al mes
+- **[Jasper](https://jasper.ai/pricing)** — Las preguntas frecuentes de Jasper lo describen como plataforma generativa para marketing. Según su página de precios, Pro cuesta 69 $ al mes con facturación mensual o 59 $ al mes con facturación anual, incluye 1 puesto, 2 Brand Voices, 5 recursos de conocim
+- **[Sudowrite](https://sudowrite.com)** — El texto de su página de precios indica Hobby & Student a 10 $, Professional a 22 $ y Max a 75 $ al mes, con una prueba gratuita sin tarjeta de crédito. La página tiene un selector Mensual y Anual ("up to 50% off"); PromptQuorum no pudo saber por el texto a q
+- **[QuillBot](https://quillbot.com)** — PromptQuorum no pudo leer quillbot.com el 23 de diciembre de 2026 (el sitio devolvió una verificación del navegador en lugar de su contenido), así que esta página omite el plan, el límite y el precio de QuillBot. Consulta tú mismo sus planes actuales.
+- **¿Quieres probar una herramienta de edición antes de pagar?** La página de planes de Grammarly menciona un plan gratuito. [Empieza gratis con Grammarly →](https://grammarly.com/desktop)
+- Los detalles de los planes se leyeron en las páginas de los proveedores el 23 de diciembre de 2026. Los precios, los niveles gratuitos y los periodos de facturación cambian y pueden variar según el país; confirma las condiciones vigentes antes de comprar.
+- ¿Qué herramienta dicta? Lo que dicen las páginas
+- Una página sobre IA de voz debe separar el dictado de la edición. Según el artículo de soporte de Grammarly, el dictado funciona en el teclado de Grammarly en iOS; su página de producto añade un micrófono en el widget de Grammarly en Android. Grammarly indica que la transcripción aparece cuando term
+- **Grammarly:** dictado en iPhone, iPad y Android mediante su teclado o widget; PromptQuorum no encontró dictado para ordenador en las páginas leídas.
+- **Jasper y Sudowrite:** las páginas de precios que PromptQuorum leyó enumeran funciones de escritura, pero ninguna función de dictado.
+- **QuillBot:** PromptQuorum no pudo leer el sitio, así que esta página no incluye datos sobre su dictado.
+- **Cadena local:** Whisper es un modelo de voz a texto de código abierto. Su README en GitHub indica la licencia MIT para el código y los pesos, enumera seis tamaños de modelo (unos 2 GB de VRAM para small, 5 GB para medium, 6 GB para turbo, 10 GB para large) y señala que la precisión varía mucho seg
+- PromptQuorum no probó el dictado de estas herramientas. Si necesitas redactar con manos libres en un portátil, comprueba antes de pagar que la app tenga una función de micrófono.
+- Tiempo hasta el primer resultado
+- Minutos: te registras y empiezas
+- Horas o días: instalar, descargar, configurar
+- Cuenta más navegador o app
+- Instalar software, modelos y configurar hardware
+- Interfaz lista, actualiza el proveedor
+- Tú gestionas actualizaciones y compatibilidad
+- En servidores del proveedor
+- En tu equipo, salvo que una app envíe datos
+- Según política y plan del proveedor
+- Según tus ajustes y las apps que elijas
+- Requiere conexión a internet
+- Posible una vez instalados los modelos
+- Modelos, prompts y recuperación a elegir
+- A menudo integradas, según proveedores
+- A menudo desarrollo a medida
+- Planes de equipo y puestos, según proveedores
+- Más trabajo de configuración
+- Revisa condiciones y tus propias reglas
+- Archivos locales si las apps no los suben
+- La IA local parece más barata. ¿Lo es?
+- "Software gratuito" no significa flujo de trabajo gratuito. Una configuración local puede implicar instalar software, descargar modelos, configurar la aceleración de hardware, gestionar versiones de modelos, conectar componentes y ampliar el hardware cuando los modelos crecen. El README de Whisper i
+- A quien le gusta, la configuración le resulta parte del atractivo. Para quien solo quiere dictar un artículo, puede convertirse en una distracción: tu tiempo pasa a ser parte de la infraestructura.
+- Transcripción y reescritura son pasos separados. Una entrada del blog de Voicy que PromptQuorum leyó (Voicy vende software de dictado) señala que una app puede transcribir en el portátil y luego enviar el texto a un servicio en línea para reescribirlo, así que un primer paso local no hace local todo
+- Lo local encaja cuando **no puedes subir el material**: investigación confidencial o documentos de clientes, según tus reglas o las de tu empleador.
+- Lo local encaja cuando **necesitas trabajar sin conexión**: viajes, internet poco fiable, zonas remotas.
+- Lo local encaja cuando **te gusta el control técnico**: ya usas Ollama o LM Studio.
+- Lo local encaja cuando **quieres elegir modelos, prompts y recuperación**. Para elegir modelos por nivel de VRAM, consulta [Mejores LLM locales para escritura creativa](/es/power-local-llm/best-local-llm-creative-writing).
+- Para muchos escritores, un reparto híbrido es una configuración práctica
+- El análisis de G2 no decide entre nube y local. Informa de ganancias rápidas para escritores ocasionales y de carga de revisión para los de alto volumen, y dice que contexto y gobernanza cierran la brecha. PromptQuorum lo lee así: un reparto puede dar la comodidad de la nube donde tus reglas lo perm
+- **Herramientas en la nube para:** correos, textos de marketing, artículos no confidenciales, edición diaria, trabajo en equipo.
+- **Una cadena local para:** investigación confidencial, notas privadas, documentos sensibles, trabajo sin conexión, experimentos, material que no puedes subir.
+- Si ya ejecutas Ollama o LM Studio, añadir un flujo de escritura puede requerir poca configuración adicional; PromptQuorum no lo midió.
+- Grammarly vs. Jasper: ¿cuál es mejor para escribir con IA?
+- Según sus propias páginas y dos comparativas independientes que PromptQuorum leyó (eesel, Speakwise), cumplen funciones distintas. La página de planes de Grammarly trata de ortografía, gramática, tono y reescritura, con 100 solicitudes de IA al mes en el plan gratuito; Jasper se presenta como plataf
+- ¿Tiene Grammarly dictado por voz?
+- Según el artículo de soporte de Grammarly, el dictado funciona en el teclado de Grammarly en iOS, y su página de producto añade un micrófono en el widget de Grammarly en Android. Grammarly indica que necesita conexión a internet y que no almacena el audio. PromptQuorum no encontró dictado para orden
+- ¿Usan Jasper y Grammarly mis datos para entrenar modelos de IA?
+- La página de precios de Jasper indica que Jasper no usa los datos de los clientes para entrenar modelos de IA y aloja los datos en centros de datos de EE. UU. La página de dictado de Grammarly indica que el audio dictado no se usa para entrenar modelos. PromptQuorum no leyó las condiciones de Gramma
+- ¿Puede un LLM local sustituir a Grammarly?
+- PromptQuorum no lo probó. Una configuración local puede editar y reescribir texto en tu equipo, pero tú aportas el modelo, los prompts y las comprobaciones. La página de idiomas de Grammarly menciona ayuda de escritura en 23 idiomas, inglés incluido, entre ellos el español con sugerencias avanzadas 
+- ¿Qué idiomas admite Grammarly?
+- Según la página de idiomas de Grammarly, las sugerencias de ortografía y gramática básica cubren 23 idiomas, entre ellos alemán y coreano, mientras que las sugerencias avanzadas y la reescritura de párrafos figuran para inglés, español, francés, alemán, portugués e italiano. El japonés aparece allí 
+- ¿Qué necesita una configuración local de Whisper?
+- El README de Whisper indica unos 2 GB de VRAM para el modelo small, 5 GB para medium y 6 GB para turbo, y publica el código y los pesos con licencia MIT. La velocidad y la precisión varían según el idioma y el hardware. PromptQuorum no probó estas cifras; [Crea un asistente de voz local en tu teléfo
+- Resumen y puntos de partida
+- Los datos de G2 no señalan un ganador universal entre la escritura con IA en la nube y la local: lo que cuenta es el flujo completo desde la idea hasta el texto publicable, revisión incluida. A los escritores ocasionales puede bastarles una herramienta de edición más ligera, los de alto volumen pued
+- Solo reescribir / parafrasear
+- No puedes subir tus borradores
+- Trabajo rutinario y sensible mezclado
+- [G2, "The Truth About AI Writing Productivity"](https://learn.g2.com/ai-writing-productivity), de Brandon Summers-Miller, 31 de julio de 2026; leído el 23 de diciembre de 2026. 2.771 reseñas, del 1 de enero al 8 de julio de 2026.
+- [Planes de Grammarly](https://www.grammarly.com/plans), leído el 23 de diciembre de 2026 (página servida para Alemania, precios en EUR).
+- [Grammarly: Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text) y [página de producto de dictado de Grammarly](https://www.grammarly.com/speech-to-text), leídas el 23 de diciembre de 2026.
+- [Idiomas de Grammarly](https://www.grammarly.com/languages) y [soporte de Grammarly: idiomas distintos del inglés](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English), leídos el 23 de diciembre de 2026.
+- [Precios de Jasper](https://www.jasper.ai/pricing), leído el 23 de diciembre de 2026.
+- [Precios de Sudowrite](https://sudowrite.com/pricing), leído el 23 de diciembre de 2026 (texto de la página; vista de facturación poco clara).
+- [quillbot.com](https://quillbot.com) devolvió una verificación del navegador el 23 de diciembre de 2026 y no pudo leerse.
+- [OpenAI Whisper en GitHub](https://github.com/openai/whisper): README, lista del tokenizer y página de versiones, leídos el 23 de diciembre de 2026.
+- [Ollama](https://ollama.com/), el ejecutor de modelos locales mencionado en esta página.
+- [eesel, "Jasper AI vs Grammarly"](https://www.eesel.ai/blog/jasper-ai-vs-grammarly) (18 de enero de 2026) y [Speakwise, "Grammarly vs Jasper AI"](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai) (edición alemana): comparativas independientes, leídas el 23 de diciembre de 2026.
+- [Voicy, dictado en la nube o local](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/) (en japonés), leído el 23 de diciembre de 2026.
+- [Crea un asistente de voz local en tu teléfono: Whisper + LLM local](/es/power-local-llm/voice-assistant-local-mobile-offline) — cadena de voz completa sin conexión con datos reales de rendimiento.
+- [Mejores LLM locales para escritura creativa (2026)](/es/power-local-llm/best-local-llm-creative-writing) — modelos locales por nivel de VRAM para ficción y edición.
+- [Mejores apps de LLM locales para iPhone en 2026](/es/power-local-llm/best-local-llm-apps-iphone-2026) — apps con voz para dictar en el móvil.
+- [Mejores apps de LLM locales para Android en 2026](/es/power-local-llm/best-local-llm-apps-android-2026) — alternativas para Android con entrada de voz.
+- [Reseña de Loci AI: IA sin conexión para iPhone, Android, iPad, Mac y Windows](/es/power-local-llm/loci-ai-review-offline-local-ai) — app de voz y texto que prioriza la privacidad.
+- [Directorio de software de LLM locales 2026](/es/directory) — directorio completo de herramientas.
+- Outils d\'écriture IA pour rédacteurs en 2026 : Grammarly vs Jasper vs IA locale, coût, confidentialité et dictée
+- Une analyse de G2 portant sur 2 771 avis d\'assistants d\'écriture IA, publiée le 31 juillet 2026, indique que la plupart des auteurs d\'avis gagnent du temps, alors que les rédacteurs professionnels à gros volume perdent souvent ce gain à relire les suggestions de l\'IA. Ce guide met les outils d\'
+- Grammarly vs Jasper, Sudowrite, QuillBot et Whisper en local : tarifs, dictée vocale et compromis cloud ou local, d\'après les pages des éditeurs et G2.
+- G2 a analysé 2 771 avis d\'outils d\'écriture IA : la plupart gagnent du temps, mais les gros volumes subissent la relecture. Grammarly, Jasper, Sudowrite, QuillBot et IA locale.
+- Rédacteurs professionnels, journalistes, auteurs, consultants, marketeurs et équipes de contenu qui choisissent entre outils d\'écriture cloud et chaîne locale de dictée et d\'écriture, pour la confidentialité et le contrôle.
+- comparatif outils écriture IA
+- whisper local transcription
+- **Selon G2 (2026), la plupart des auteurs d\'avis sur l\'écriture IA gagnent du temps, mais pas toujours les gros volumes. Selon les éditeurs, Grammarly vise la correction, Jasper la génération. PromptQuorum a lu ces pages le 23 décembre 2026 sans rien tester.**
+- Faut-il payer un outil d\'écriture cloud ou monter une chaîne vocale IA locale ?
+- Selon G2, 88 % des avis d\'assistants d\'écriture IA indiquent un gain de temps global, mais les rédacteurs à gros volume perdent souvent ce gain à relire les suggestions. Les outils cloud comme Grammarly et Jasper proposent une correction ou une génération toutes prêtes ; une chaîne locale Whisper 
+- G2 a analysé 2 771 avis (du 1er janvier au 8 juillet 2026) : 88 % rapportent un gain de temps, mais pour les 12 % de rédacteurs à gros volume, la relecture l\'annule souvent.
+- Grammarly indique que sa dictée fonctionne dans le clavier du téléphone et exige Internet ; PromptQuorum n\'a trouvé aucune dictée pour ordinateur sur les pages lues.
+- La page de tarifs de Jasper indique Pro à 59 $ par mois en facturation annuelle ou 69 $ en mensuel ; la page de Grammarly affichait Pro à 12 € par mois.
+- Le README GitHub de Whisper mentionne la licence MIT et environ 6 Go de VRAM pour le modèle turbo ; installation et maintenance vous incombent.
+- Un partage est une option : outils cloud pour les brouillons courants, chaîne locale pour les contenus que vous n\'avez pas le droit de téléverser.
+- Ce que disent les 2 771 avis G2
+- Outils cloud et pages de tarifs
+- Quel outil gère la dictée ?
+- Cloud ou local : la vraie différence
+- Synthèse et points de départ
+- PromptQuorum a lu l\'analyse de G2 et les pages de tarifs et d\'assistance des éditeurs le 23 décembre 2026. PromptQuorum n\'a testé aucun outil.
+- G2 (2 771 avis, du 1er janvier au 8 juillet 2026) : 88 % des avis rapportent un gain de temps, mais chez les rédacteurs à gros volume (12 % des acheteurs), la relecture l\'annule souvent.
+- La page de tarifs de Grammarly parle d\'orthographe, de grammaire, de ton et de reformulation ; Jasper se présente comme une plateforme générative pour le marketing. Ils interviennent à des étapes différentes de l\'écriture.
+- Selon les pages d\'assistance de Grammarly, la dictée fonctionne dans le clavier iOS et le widget Android et exige Internet ; PromptQuorum n\'y a trouvé aucune dictée pour ordinateur.
+- Jasper indique Pro à 59 $ par mois en facturation annuelle (69 $ en mensuel) ; le texte de la page Sudowrite indique 10 $, 22 $ et 75 $ par mois ; la page de Grammarly affichait Pro à 12 € par mois.
+- Avec une chaîne locale (Whisper plus LLM local), vous choisissez où tournent la transcription et la reformulation, mais installation, mises à jour et matériel sont votre affaire.
+- Transcription, reformulation, stockage et synchronisation sont des choix distincts : une transcription locale peut quand même partir vers un service de reformulation en ligne.
+- Un partage hybride est une option pratique : outils cloud pour les brouillons courants, chaîne locale pour les contenus que vous ne pouvez pas téléverser.
+- Ce que dit l\'analyse de 2 771 avis de G2 sur la productivité de l\'écriture IA
+- G2 a publié l\'analyse le 31 juillet 2026. Elle porte sur 2 771 avis d\'assistants d\'écriture IA postés entre le 1er janvier et le 8 juillet 2026 ; G2 a classé les auteurs d\'avis comme occasionnels ou à gros volume d\'après leur intitulé de poste ou le texte de l\'avis, et a interrogé quatre édite
+- **Constat 1 : qui achète.** Selon G2, 12 % des auteurs d\'avis sont des rédacteurs professionnels ou à gros volume et 88 % des utilisateurs occasionnels. G2 note que cela diffère du positionnement de la plupart des éditeurs.
+- **Constat 2 : gain de temps et relecture.** G2 rapporte que 88 % des avis indiquent un gain de temps global. Pour les rédacteurs à gros volume, G2 rapporte que la relecture des suggestions de l\'IA annule le gain global, même s\'ils gagnent aussi du temps à l\'écriture. Les éditeurs interrogés par G
+- **Constat 3 : le contexte.** G2 conclut que ce n\'est pas une génération plus rapide qui comble l\'écart, mais le contexte : des outils qui s\'intègrent aux systèmes existants, connaissent les standards de marque et traitent la gouvernance comme un principe de conception. G2 ne dit pas quels produit
+- Suggestions acceptées vite ; temps gagné
+- Des outils de correction légers peuvent suffire
+- Rédacteurs pros à gros volume
+- La relecture annule souvent le gain
+- Outils avec contexte de marque, ou hybride
+- Travail sensible à la confidentialité
+- Non couvert par l\'analyse de G2
+- Local ou hybride, selon vos propres règles
+- Équipes marketing et marque
+- Contexte et gouvernance comblent l\'écart
+- Jasper cite Brand Voice sur sa page de tarifs
+- Les données de G2 ne disent pas que les outils cloud conviennent mal aux professionnels ; elles disent que la vitesse de génération ne suffit pas. Savoir quel outil ou quelle installation locale apporte le contexte manquant relève de la lecture de PromptQuorum, pas d\'un constat de G2. La question u
+- Grammarly vs Jasper : correcteur ou générateur ?
+- La page de tarifs de Grammarly propose une formule gratuite pour écrire sans fautes d\'orthographe ni de grammaire, avec 100 requêtes IA par mois. La FAQ de Jasper le décrit comme une plateforme générative conçue pour le marketing. Deux comparatifs indépendants lus par PromptQuorum (eesel, daté du 1
+- Le tableau s\'appuie sur les pages des éditeurs, lues le 23 décembre 2026. PromptQuorum n\'a testé aucun des deux outils.
+- Orthographe, grammaire, ton, reformulation
+- Contenu marketing et voix de marque
+- Free : 100 requêtes IA par mois
+- Formule gratuite non indiquée ; essai Pro 7 jours
+- Pro : 12 € (vue Allemagne)
+- Pro : 59 $ en annuel ou 69 $ en mensuel
+- Pro : 2 000 requêtes par membre et par mois
+- Aide à l\'écriture en 23 langues
+- Rapport SOC 2 Type II, selon Grammarly
+- SOC 2 Type II, centres de données US, selon Jasper
+- Selon eesel, beaucoup de rédacteurs utilisent les deux, Jasper pour le premier jet et Grammarly pour la correction finale. Les prix dépendent du pays et de la période de facturation ; la page de Grammarly n\'indiquait pas de période pour le prix Pro de 12 €.
+- « Écriture IA » n\'est pas une catégorie de produit unique. Choisir le type adapté à votre flux de travail évite de payer des fonctions que vous n\'utiliserez pas.
+- **Assistant d\'écriture IA :** grammaire, reformulation, ton et correction. Exemples sur cette page : Grammarly, QuillBot.
+- **Assistant IA d\'écriture créative :** fiction, personnages, scènes. Exemple : Sudowrite.
+- **IA plus flux vocal :** dictée, transcription, correction par IA, texte final. Possible en version cloud comme locale.
+- **Chaîne d\'écriture IA locale :** Whisper, un LLM local et un éditeur local ; vous choisissez où tourne chaque étape.
+- Quel outil d\'écriture IA pouvez-vous essayer en premier ?
+- L\'analyse de G2 suggère que l\'adéquation à votre flux de travail compte plus que la vitesse de génération brute. Utilisez ce tableau comme point de départ ; il reflète la lecture de PromptQuorum des pages d\'éditeurs, pas des tests.
+- Rédacteur qui corrige beaucoup
+- Correction dans de nombreuses apps ; dictée sur mobile
+- Brand Voice et sources de connaissances, selon Jasper
+- Conçu pour la fiction, selon sa page de tarifs
+- Besoin de reformuler vite
+- Outil de reformulation ; site non lisible
+- Interdit de téléverser vos textes
+- Vous choisissez où tourne chaque étape
+- Travail courant et sensible mêlés
+- Cloud pour le courant, local pour le reste
+- Quatre outils d\'écriture cloud et ce que disent leurs pages de tarifs
+- Les détails ci-dessous viennent des pages des éditeurs, lues le 23 décembre 2026. PromptQuorum n\'a pas testé ces outils. Les prix évoluent, et certaines pages les affichent selon le pays ou la période de facturation.
+- **[Grammarly](https://grammarly.com/desktop)** — Sa page de tarifs présente une aide à l\'écriture : orthographe, grammaire, ton et reformulation. Selon cette page (lue depuis l\'Allemagne), Free coûte 0 € avec 100 requêtes IA par mois, et Pro coûte 12 € avec 2 000 requêtes IA par membre et par mois
+- **[Jasper](https://jasper.ai/pricing)** — La FAQ de Jasper le décrit comme une plateforme générative pour le marketing. Selon sa page de tarifs, Pro coûte 69 $ par mois en facturation mensuelle ou 59 $ par mois en facturation annuelle, inclut 1 siège, 2 Brand Voices, 5 ressources de connaissances et
+- **[Sudowrite](https://sudowrite.com)** — Le texte de sa page de tarifs indique Hobby & Student à 10 $, Professional à 22 $ et Max à 75 $ par mois, avec un essai gratuit sans carte bancaire. La page propose un commutateur Mensuel et Annuel (« up to 50% off ») ; PromptQuorum n\'a pas pu déterminer d\'
+- **[QuillBot](https://quillbot.com)** — PromptQuorum n\'a pas pu lire quillbot.com le 23 décembre 2026 (le site a renvoyé une vérification du navigateur au lieu de son contenu) ; cette page n\'indique donc ni formule, ni limite, ni prix pour QuillBot. Consultez vous-même ses formules actuelles.
+- **Envie d\'essayer un outil de correction avant de payer ?** La page de tarifs de Grammarly mentionne une formule gratuite. [Commencer gratuitement avec Grammarly →](https://grammarly.com/desktop)
+- Les détails des formules ont été lus sur les pages des éditeurs le 23 décembre 2026. Prix, formules gratuites et périodes de facturation évoluent et peuvent varier selon le pays ; vérifiez les conditions actuelles avant d\'acheter.
+- Quel outil gère la dictée ? Ce que disent les pages
+- Une page sur la voix IA doit distinguer dictée et correction. Selon l\'article d\'assistance de Grammarly, la dictée vocale fonctionne dans le clavier Grammarly sur iOS ; sa page produit ajoute un micro dans le widget Grammarly sur Android. Grammarly indique que la transcription apparaît une fois la
+- **Grammarly :** dictée sur iPhone, iPad et Android via son clavier ou son widget ; PromptQuorum n\'a trouvé aucune dictée pour ordinateur sur les pages lues.
+- **Jasper et Sudowrite :** les pages de tarifs lues par PromptQuorum listent des fonctions d\'écriture, mais aucune fonction de dictée.
+- **QuillBot :** PromptQuorum n\'a pas pu lire le site et ne dit donc rien de la dictée.
+- **Chaîne locale :** Whisper est un modèle de reconnaissance vocale open source. Son README GitHub indique la licence MIT pour le code et les poids, liste six tailles de modèle (environ 2 Go de VRAM pour small, 5 Go pour medium, 6 Go pour turbo, 10 Go pour large) et précise que la précision varie for
+- PromptQuorum n\'a pas testé la dictée de ces outils. Pour rédiger mains libres sur un portable, vérifiez avant de payer que l\'application propose une fonction micro.
+- Cloud ou local : que payez-vous vraiment ?
+- Délai avant le premier résultat
+- Minutes : inscription et départ
+- Heures à jours : installer, télécharger, régler
+- Compte plus navigateur ou app
+- Installer logiciel, modèles, régler le matériel
+- Interface prête, mises à jour de l\'éditeur
+- Vous gérez mises à jour et compatibilité
+- Sur les serveurs de l\'éditeur
+- Sur votre machine, sauf envoi par une app
+- Selon la politique et la formule
+- Selon vos réglages et vos apps
+- Connexion Internet requise
+- Possible une fois les modèles installés
+- Limitée aux fonctions de l\'éditeur
+- Modèles, prompts et recherche au choix
+- Souvent intégrées, selon les éditeurs
+- Souvent du développement sur mesure
+- Formules équipe et sièges, selon éditeurs
+- Plus lourd à mettre en place
+- Vérifier les conditions et vos règles
+- Fichiers locaux si aucune app ne téléverse
+- L\'IA locale semble moins chère. Est-ce vrai ?
+- « Logiciel gratuit » ne veut pas dire flux de travail gratuit. Une installation locale peut impliquer : installer des logiciels, télécharger des modèles, configurer l\'accélération matérielle, gérer les versions de modèles, relier les composants et renouveler le matériel quand les modèles grossissen
+- Pour qui aime cela, l\'installation fait partie du plaisir. Pour qui veut simplement dicter un article, elle peut devenir une distraction : votre temps fait partie de l\'infrastructure.
+- Transcription et reformulation sont deux étapes distinctes. Un article de blog de Voicy lu par PromptQuorum (Voicy vend des logiciels de dictée) rappelle qu\'une application peut transcrire sur l\'ordinateur puis envoyer le texte à un service en ligne pour le reformuler : une première étape locale n
+- Le local convient quand **vous n\'avez pas le droit de téléverser le contenu** : recherches confidentielles ou documents clients, selon vos règles ou celles de votre employeur.
+- Le local convient quand **vous devez travailler hors ligne** : voyages, connexion instable, zones isolées.
+- Le local convient quand **vous aimez la maîtrise technique** : vous utilisez déjà Ollama ou LM Studio.
+- Le local convient quand **vous voulez choisir modèles, prompts et recherche**. Pour des choix de modèles par palier de VRAM, voir [Meilleurs LLM locaux pour l\'écriture créative](/fr/power-local-llm/best-local-llm-creative-writing).
+- Pour beaucoup de rédacteurs, un partage hybride est une installation pratique
+- L\'analyse de G2 ne tranche pas entre cloud et local. Elle rapporte des gains rapides pour les rédacteurs occasionnels et une charge de relecture pour les gros volumes, et indique que contexte et gouvernance comblent l\'écart. PromptQuorum y lit ceci : un partage peut offrir le confort du cloud là o
+- Vous n\'avez pas à choisir un seul écosystème pour toujours.
+- **Outils cloud pour :** e-mails, textes marketing, articles non confidentiels, correction courante, travail en équipe.
+- **Une chaîne locale pour :** recherches confidentielles, notes privées, documents sensibles, travail hors ligne, expériences, contenus que vous ne pouvez pas téléverser.
+- Pour qui fait déjà tourner Ollama ou LM Studio, ajouter un flux d\'écriture peut demander peu de configuration supplémentaire ; PromptQuorum ne l\'a pas mesuré.
+- Grammarly vs Jasper : lequel choisir pour écrire avec l\'IA ?
+- Selon leurs propres pages et deux comparatifs indépendants lus par PromptQuorum (eesel, Speakwise), ils remplissent des fonctions différentes. La page de tarifs de Grammarly parle d\'orthographe, de grammaire, de ton et de reformulation, avec 100 requêtes IA par mois dans la formule gratuite ; Jaspe
+- Grammarly propose-t-il la dictée vocale ?
+- Selon l\'article d\'assistance de Grammarly, la dictée vocale fonctionne dans le clavier Grammarly sur iOS, et sa page produit ajoute un micro dans le widget Grammarly sur Android. Grammarly indique qu\'une connexion Internet est requise et que l\'audio n\'est pas conservé. PromptQuorum n\'a trouvé 
+- Jasper et Grammarly utilisent-ils mes données pour entraîner des modèles d\'IA ?
+- La page de tarifs de Jasper indique que Jasper n\'utilise pas les données clients pour entraîner des modèles d\'IA et héberge les données dans des centres de données aux États-Unis. La page de dictée de Grammarly indique que l\'audio dicté n\'est pas utilisé pour entraîner des modèles. PromptQuorum 
+- Un LLM local peut-il remplacer Grammarly ?
+- PromptQuorum ne l\'a pas testé. Une installation locale peut corriger et reformuler des textes sur votre machine, mais vous fournissez le modèle, les prompts et les vérifications. La page des langues de Grammarly cite une aide à l\'écriture en 23 langues, anglais compris, dont le français avec sugge
+- Quelles langues Grammarly prend-il en charge ?
+- Selon la page des langues de Grammarly, les suggestions d\'orthographe et de grammaire de base couvrent 23 langues, dont l\'allemand et le coréen, tandis que les suggestions avancées et la reformulation de paragraphes sont citées pour l\'anglais, l\'espagnol, le français, l\'allemand, le portugais e
+- De quoi une installation locale de Whisper a-t-elle besoin ?
+- Le README de Whisper indique environ 2 Go de VRAM pour le modèle small, 5 Go pour medium et 6 Go pour turbo, et publie le code et les poids sous licence MIT. Vitesse et précision varient selon la langue et le matériel. PromptQuorum n\'a pas testé ces chiffres ; [Créer un assistant vocal local sur vo
+- Synthèse et points de départ
+- Les données de G2 ne désignent pas de gagnant universel entre écriture IA cloud et locale : ce qui compte, c\'est le flux complet de l\'idée au texte publiable, relecture comprise. Les rédacteurs occasionnels peuvent se contenter d\'un outil de correction plus léger, les gros volumes peuvent avoir b
+- Rédacteur qui corrige beaucoup
+- Reformulation / paraphrase seulement
+- Interdit de téléverser vos textes
+- Travail courant et sensible mêlés
+- [G2, « The Truth About AI Writing Productivity »](https://learn.g2.com/ai-writing-productivity), par Brandon Summers-Miller, 31 juillet 2026 ; lu le 23 décembre 2026. 2 771 avis, du 1er janvier au 8 juillet 2026.
+- [Tarifs de Grammarly](https://www.grammarly.com/plans), lu le 23 décembre 2026 (page servie pour l\'Allemagne, prix en EUR).
+- [Grammarly : Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text) et [page produit Grammarly sur la dictée](https://www.grammarly.com/speech-to-text), lues le 23 décembre 2026.
+- [Langues de Grammarly](https://www.grammarly.com/languages) et [assistance Grammarly : langues autres que l\'anglais](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English), lues le 23 décembre 2026.
+- [Tarifs de Jasper](https://www.jasper.ai/pricing), lu le 23 décembre 2026.
+- [Tarifs de Sudowrite](https://sudowrite.com/pricing), lu le 23 décembre 2026 (texte de la page ; vue de facturation peu claire).
+- [quillbot.com](https://quillbot.com) a renvoyé une vérification du navigateur le 23 décembre 2026 et n\'a pas pu être lu.
+- [OpenAI Whisper sur GitHub](https://github.com/openai/whisper) : README, liste du tokenizer et page des versions, lus le 23 décembre 2026.
+- [Ollama](https://ollama.com/), l\'outil d\'exécution de modèles locaux cité sur cette page.
+- [eesel, « Jasper AI vs Grammarly »](https://www.eesel.ai/blog/jasper-ai-vs-grammarly) (18 janvier 2026) et [Speakwise, « Grammarly vs Jasper AI »](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai) (édition allemande) : comparatifs indépendants, lus le 23 décembre 2026.
+- [Voicy, dictée cloud ou locale](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/) (en japonais), lu le 23 décembre 2026.
+- [Créer un assistant vocal local sur votre téléphone : Whisper + LLM local](/fr/power-local-llm/voice-assistant-local-mobile-offline) — chaîne vocale hors ligne complète avec des données de performance réelles.
+- [Meilleurs LLM locaux pour l\'écriture créative (2026)](/fr/power-local-llm/best-local-llm-creative-writing) — choix de modèles locaux par palier de VRAM pour la fiction et la correction.
+- [Meilleures applications LLM locales pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — applications compatibles voix pour dicter sur mobile.
+- [Avis sur Loci AI : IA hors ligne pour iPhone, Android, iPad, Mac et Windows](/fr/power-local-llm/loci-ai-review-offline-local-ai) — application vocale et texte axée sur la confidentialité.
+- [Annuaire des logiciels LLM locaux 2026](/fr/directory) — annuaire complet d\'outils.
+- ライター向けAI執筆ツール2026:Grammarly対Jasper対ローカルAI、料金・プライバシー・音声入力
+- AI執筆2026:Grammarly対Jasper対ローカル
+- G2が2026年7月31日に公開した、AI執筆アシスタントの2,771件のレビューの分析によると、レビュー投稿者の多くは時間を節約している一方、大量に書くプロのライターはAIの提案を確認する作業で、その節約分を失うことが多いとされています。このガイドは、クラウド執筆ツール(Grammarly、Jasper、Sudowrite、QuillBot)と、WhisperにローカルLLMを組み合わせたローカル構成を、G2の分析と、PromptQuorumが2026年12月23日に読み取った各社の料金・サポートページに基づいて比較します。PromptQuorumはこれらのツールをテストしていません。
+- GrammarlyとJasper、Sudowrite、QuillBot、ローカルWhisperの料金プラン、音声入力、クラウドとローカルの違いを、各社ページとG2の分析から整理します。
+- G2が2,771件のAI執筆レビューを分析:多くは時間を節約するが、大量に書く人は確認作業を負担。Grammarly、Jasper、Sudowrite、QuillBot、ローカルAIを比較。
+- プライバシーと管理のために、クラウド執筆ツールとローカルの音声入力・執筆構成のどちらにするかを検討している、プロのライター、ジャーナリスト、著者、コンサルタント、マーケター、コンテンツチーム。
+- **G2の2026年の分析によると、AI執筆ツールのレビュー投稿者の多くは時間を節約していますが、大量に書く人は必ずしもそうではありません。各社の説明では、Grammarlyは編集、Jasperは生成が中心です。PromptQuorumは2026年12月23日にこれらのページを読み取っており、テストはしていません。**
+- クラウド執筆ツールにお金を払うべきか、ローカルのAI音声構成を組むべきか?
+- G2によると、AI執筆アシスタントのレビューの88%が全体として時間の節約を挙げていますが、大量に書く人は提案の確認でその節約分を失うことが多いとされています。GrammarlyやJasperなどのクラウドツールは編集や生成をすぐ使える形で提供し、WhisperにローカルLLMを組み合わせた構成は処理を手元のコンピューターで行えますが、設定が必要です。両方を組み合わせるライターも多くいます。PromptQuorumは2026年12月23日にこれらの情報源を読み取っており、ツールのテストはしていません。
+- G2は2,771件のレビュー(2026年1月1日から7月8日)を分析:88%が全体の時間節約を報告していますが、大量に書く12%では確認作業がそれを打ち消すことが多いとされています。
+- Grammarlyは、音声入力はスマートフォンのキーボードで動作しインターネット接続が必要と説明しています。PromptQuorumは、読み取ったページでパソコン向けの音声入力を見つけられませんでした。
+- Jasperの料金ページには、Proが年払いで月額59ドル、月払いで69ドルとあります。Grammarlyのページには、Proが月額12ユーロと表示されていました。
+- GitHubのWhisperのREADMEには、MITライセンスと、turboモデルで約6GBのVRAMとあります。設定と保守は自分で行います。
+- 役割分担も選択肢です。日常の下書きにはクラウドツール、アップロードできない資料にはローカル構成を使います。
+- PromptQuorumは、G2の分析と各社の料金・サポートページを2026年12月23日に読み取りました。PromptQuorumはどのツールもテストしていません。
+- G2(2,771件のレビュー、2026年1月1日から7月8日):88%のレビューが全体の時間節約を報告していますが、大量に書く人(購入者の12%)では確認作業がそれを打ち消すことが多いとされています。
+- Grammarlyの料金ページは、スペル、文法、トーン、書き換えを扱っています。Jasperはマーケティング向けの生成プラットフォームと説明されています。執筆工程の異なる部分を担います。
+- Grammarlyのサポートページによると、音声入力はiOSのキーボードとAndroidのウィジェットで動作しインターネット接続が必要です。PromptQuorumはパソコン向けの音声入力を見つけられませんでした。
+- Jasperは、Proを年払いで月額59ドル(月払いは69ドル)としています。Sudowriteのページ本文には月額10ドル、22ドル、75ドルとあります。Grammarlyのページには、Proが月額12ユーロと表示されていました。
+- ローカル構成(Whisperに、ローカルのLLM)なら文字起こしと書き換えの実行場所を選べますが、設定、更新、ハードウェアは自分で用意します。
+- 文字起こし、書き換え、保存、同期は別々の判断です。ローカルで文字起こしをしても、その後クラウドの書き換えサービスに送られることがあります。
+- ハイブリッドな分担は現実的な選択肢です。日常の下書きにはクラウドツール、アップロードできない資料にはローカル構成を使います。
+- G2の2,771件のレビュー分析が示すAI執筆の生産性
+- G2は2026年7月31日にこの分析を公開しました。対象は2026年1月1日から7月8日に投稿されたAI執筆アシスタントの2,771件のレビューです。G2は、役職やレビュー本文から投稿者を一般ユーザーと大量に書くユーザーに分け、4社のベンダー(Amplemarket、Conductor、Humantic AI、TextCortex AI)にも調査しています。G2の記事は、Grammarly、Jasper、Sudowrite、QuillBotの名前を挙げておらず、クラウドとローカルの比較もしていません。
+- **所見1:誰が買っているか。** G2によると、レビュー投稿者の12%がプロまたは大量に書くライターで、88%が一般的な利用者です。G2は、これが多くのベンダーの位置づけとは異なると指摘しています。
+- **所見2:時間の節約と確認作業。** G2は、レビューの88%が全体としてより多くの時間を節約できたと述べていると報告しています。大量に書くライターについては、AIの提案を確認する作業が全体の節約を打ち消すと報告しており、執筆自体では時間を節約できているともしています。G2が調査したベンダーは、AI生成コンテンツの80〜90%に人による確認が必要だと報告しています。
+- **所見3:文脈。** G2は、差を埋めるのは生成の速さではなく文脈だと結論づけています。既存のシステムと連携し、ブランド基準を理解し、ガバナンスを設計原則とするツールです。G2は、どの製品がそれに当たるかは述べていません。
+- Jasperは料金ページでBrand Voiceに言及
+- G2のデータは、クラウドツールがプロに向かないと言っているのではなく、生成の速さだけでは足りないと言っています。不足している文脈をどのツールやローカル構成が補えるかは、G2の所見ではなくPromptQuorumの読み方です。大切なのは、執筆の流れのどこまでを任せられるか、確認の負担がどこに残るかです。
+- Grammarly対Jasper:編集ツールか生成ツールか
+- Grammarlyの料金ページには、スペルと文法の誤りなく書ける無料プランがあり、AIプロンプトは月100回です。Jasperのよくある質問は、これをマーケティング向けに作られた生成プラットフォームと説明しています。PromptQuorumが読み取った2件の独立した比較記事(2026年1月18日付のeeselとSpeakwise)は、同じ線を引いています。Grammarlyは既存の文章を磨き、Jasperは新しい文章を作る、という整理です。eeselは競合する執筆ツールを販売しています。
+- 表は各社自身のページを2026年12月23日に読み取ったものです。PromptQuorumはどちらのツールもテストしていません。
+- SOC 2 Type IIレポート(Grammarly)
+- eeselによると、多くのライターは両方を使い、初稿にJasper、最終編集にGrammarlyを使っています。価格は国や支払い期間によって異なります。Grammarlyのページは、Proの12ユーロの支払い期間を示していませんでした。
+- 「AI執筆」は単一の製品カテゴリーではありません。自分の流れに合う種類を選べば、使わない機能にお金を払わずに済みます。
+- **AI執筆アシスタント:**文法、書き換え、トーン、編集。このページの例:Grammarly、QuillBot。
+- **AIコンテンツ生成ツール:**記事、マーケティング文、キャンペーン。例:Jasper。
+- **AI創作支援:**小説、登場人物、場面。例:Sudowrite。
+- **AIと音声の流れ:**音声入力、文字起こし、AIによる編集、完成原稿。クラウドでもローカルでも可能です。
+- **ローカルAI執筆構成:**Whisper、ローカルLLM、ローカルエディター。各工程の実行場所を自分で選べます。
+- G2の分析は、生成の速さよりも自分の流れに合うことが重要だと示唆しています。この表は出発点として使ってください。各社ページのPromptQuorumによる読み取りを反映したもので、テスト結果ではありません。
+- Brand Voiceとナレッジ(Jasper説明)
+- 以下のプランの詳細は、各社のページを2026年12月23日に読み取ったものです。PromptQuorumはツールをテストしていません。価格は変わり、国や支払い期間ごとに表示するページもあります。
+- **[Grammarly](https://grammarly.com/desktop)** — 料金ページは、スペル、文法、トーン、書き換えの執筆支援を紹介しています。そのページ(ドイツから読み取り)によると、Freeは0ユーロでAIプロンプトは月100回、Proは12ユーロでメンバーあたり月2,000回のAIプロンプトがあり、現在は0ユーロのトライアルがあります。ページは支払い期間を示しておらず、Grammarlyは国ごとに価格を設定しています。
+- **[Jasper](https://jasper.ai/pricing)** — Jasperのよくある質問は、マーケティング向けの生成プラットフォームと説明しています。料金ページによると、Proは月払いで月額69ドル、年払いで月額59ドルで、1席、2つのBrand Voice、5つのナレッジ資産、3つのオーディエンスを含み、7日間の無料トライアルがあります。Businessは個別見積りです。Jasperは、価格はUSDで、購入時に換算されると説明しています。
+- **[Sudowrite](https://sudowrite.com)** — 料金ページの本文には、Hobby & Studentが月額10ドル、Professionalが22ドル、Maxが75ドルとあり、クレジットカード不要の無料トライアルがあります。ページには月払いと年払いの切り替え(「up to 50% off」)があり、PromptQuorumは本文からこれらの金額がどちらの表示に当たるか判断できませんでした。ページに埋め込まれた構造化データには別の金額が書かれています。購入前にページを確認してください。
+- **[QuillBot](https://quillbot.com)** — PromptQuorumは2026年12月23日にquillbot.comを読み取れませんでした(サイトが内容の代わりにブラウザー確認を返しました)。そのため、このページにはQuillBotのプラン、上限、価格を記載していません。現在のプランはご自身で確認してください。
+- **支払う前に編集ツールを試したいですか?** Grammarlyの料金ページには無料プランが記載されています。[Grammarlyを無料で始める →](https://grammarly.com/desktop)
+- プランの詳細は、各社のページを2026年12月23日に読み取ったものです。価格、無料枠、支払い期間は変わり、国によって異なることがあります。購入前に最新の条件を確認してください。
+- 音声AIのページでは、音声入力と編集を分けて考える必要があります。Grammarlyのサポート記事によると、音声入力はiOSのGrammarlyキーボードで動作し、製品ページではAndroidのGrammarlyウィジェットにマイクが加わるとあります。Grammarlyは、話し終えると文字が表示され、インターネット接続が必要で、フィラーを取り除いて句読点を加え、文章の書き換えはしないと説明しています。また、音声入力の音声は保存せず、モデルの学習にも使わないとしています。Business、Enterprise、ProでのGrammarlyの「voice」機能は、話すことではなく文章のスタイルを指
+- **Grammarly:**iPhone、iPad、Androidでキーボードまたはウィジェットから音声入力ができます。PromptQuorumは、読み取ったページでパソコン向けの音声入力を見つけられませんでした。
+- **JasperとSudowrite:**PromptQuorumが読み取った料金ページには執筆機能が並びますが、音声入力の機能はありませんでした。
+- **QuillBot:**PromptQuorumはサイトを読み取れなかったため、音声入力については何も述べません。
+- **ローカル構成:**Whisperはオープンソースの音声認識モデルです。GitHubのREADMEは、コードと重みにMITライセンスを示し、6種類のモデルサイズ(smallで約2GB、mediumで5GB、turboで6GB、largeで10GBのVRAM)を挙げ、精度は言語によって大きく異なると記しています。トークナイザーには日本語と韓国語を含む100の言語が載っています。GitHubは最新リリースとしてv20250625(2025年6月26日)を表示しています。
+- PromptQuorumは、これらのツールの音声入力をテストしていません。ノートパソコンでハンズフリーで書きたい場合は、支払う前にアプリにマイク機能があるか確認してください。
+- 「無料のソフト」は「無料のワークフロー」ではありません。ローカル構成では、ソフトの導入、モデルの取得、ハードウェアアクセラレーションの設定、モデルのバージョン管理、各部品の接続、モデルが大きくなったときのハードの増強が必要になることがあります。WhisperのREADMEは、turboモデルに約6GBのVRAMとしており、書き換え用の言語モデルを加える前の数字です。
+- 設定そのものを楽しめる人には、それも魅力の一部です。記事を1本音声入力したいだけの人にとっては、気が散る原因になり、自分の時間がインフラの一部になります。
+- 文字起こしと書き換えは別の工程です。PromptQuorumが読み取ったVoicyのブログ記事(Voicyは音声入力ソフトを販売しています)は、アプリがノートPCで文字起こしをしても、書き換えのために文章をオンラインのサービスに送ることがあるため、最初の工程がローカルでもフロー全体がローカルになるわけではないと述べています。各工程がどこで実行され、録音や下書きがどこに保存され、オンラインで同期されるかを確認してください。
+- ローカルが向くのは、**資料をアップロードできない**場合です。自分や雇用主のルールに応じて、機密の調査資料や顧客の文書などが該当します。
+- ローカルが向くのは、**オフラインで作業する必要がある**場合です。出張、不安定な回線、遠隔地などです。
+- ローカルが向くのは、**技術的な管理が好き**な場合です。すでにOllamaやLM Studioを使っている人です。
+- ローカルが向くのは、**モデル、プロンプト、検索を選びたい**場合です。VRAMの水準別のモデルは、[創作に向くローカルLLM](/ja/power-local-llm/best-local-llm-creative-writing)をご覧ください。
+- 多くのライターにとって、ハイブリッドな分担は現実的な構成です
+- G2の分析は、クラウドかローカルかを決めるものではありません。一般のライターには早い効果、大量に書くライターには確認の負担があると報告し、文脈とガバナンスが差を埋めると述べています。PromptQuorumは次のように読みます。分担すれば、ルールが許す範囲ではクラウドの手軽さを、許さない範囲ではローカルの管理を得られます。
+- **クラウドツールを使う場面:**メール、マーケティング文、機密でない記事、日常の編集、チームでの作業。
+- **ローカル構成を使う場面:**機密の調査、個人的なメモ、機微な文書、オフライン作業、実験、アップロードできない資料。
+- すでにOllamaやLM Studioを動かしているなら、執筆ワークフローの追加に必要な設定は少なくて済む可能性があります。PromptQuorumはこれを計測していません。
+- Grammarly対Jasper:AI執筆にはどちらがよいですか?
+- 各社のページと、PromptQuorumが読み取った2件の独立した比較記事(eesel、Speakwise)によると、役割が異なります。Grammarlyの料金ページはスペル、文法、トーン、書き換えを扱い、無料プランではAIプロンプトが月100回です。Jasperはマーケティング向けの生成プラットフォームと説明され、Proは年払いで月額59ドルです。eeselによると、多くのライターは両方を使っています。PromptQuorumは2026年12月23日にこれらのページを読み取っており、どのツールもテストしていません。
+- Grammarlyのサポート記事によると、音声入力はiOSのGrammarlyキーボードで動作し、製品ページではAndroidのGrammarlyウィジェットにマイクが加わるとあります。Grammarlyは、インターネット接続が必要で、音声は保存しないと説明しています。PromptQuorumは、2026年12月23日に読み取ったページでパソコン向けの音声入力を見つけられませんでした。
+- JasperやGrammarlyは私のデータをAIモデルの学習に使いますか?
+- Jasperの料金ページによると、Jasperは顧客データをAIモデルの学習に使わず、データを米国のデータセンターに置いています。Grammarlyの音声入力のページによると、音声はモデルの学習に使われません。PromptQuorumは、2026年12月23日の時点でタイプした文章に関するGrammarlyの規約を読み取っていません。各社の最新のプライバシーポリシーをご確認ください。
+- ローカルLLMでGrammarlyの代わりになりますか?
+- PromptQuorumはテストしていません。ローカル構成でも手元のコンピューターで文章を編集・書き換えできますが、モデル、プロンプト、チェックは自分で用意します。Grammarlyの言語ページには、英語を含む23言語の執筆支援が記載されており、日本語は文中翻訳の一覧に載っています。ローカルモデルの場合は選ぶモデル次第で、Whisperのトークナイザーには文字起こし用に日本語を含む100の言語が載っています。
+- Grammarlyの言語ページによると、基本的なスペルと文法の提案は、ドイツ語と韓国語を含む23言語が対象で、高度な提案と段落の書き換えは英語、スペイン語、フランス語、ドイツ語、ポルトガル語、イタリア語が対象です。日本語は同ページでは文中翻訳の一覧にのみ載っています。一方、Grammarlyのサポート記事は提案の対応言語として日本語と中国語を挙げており、2つのページは食い違っています。アラビア語はどちらの一覧にもありません。
+- WhisperのREADMEによると、VRAMはsmallで約2GB、mediumで5GB、turboで6GBで、コードと重みはMITライセンスで公開されています。速度と精度は言語とハードウェアによって異なります。PromptQuorumはこれらの数字をテストしていません。[スマートフォンでローカル音声アシスタントを作る](/ja/power-local-llm/voice-assistant-local-mobile-offline)では、一連の構成を説明しています。
+- G2のデータは、クラウドとローカルのAI執筆の間に万人向けの勝者を示してはいません。大切なのは、アイデアから公開できる文章までの流れ全体で、確認作業も含みます。一般的な利用者は軽い編集ツールで足りることがあり、大量に書く人はJasperが挙げるようなブランドや文脈の機能が必要になることがあり、資料をアップロードできない人はローカル構成を検討できます。迷ったら、自分の流れに合うプランから試し(Grammarlyは無料プラン、Jasperは7日間トライアル、Sudowriteは無料トライアルに言及しています)、アップロードの規則やオフラインの必要がある場合にだけローカル構成を加えてください。Pro
+- [G2「The Truth About AI Writing Productivity」](https://learn.g2.com/ai-writing-productivity)、Brandon Summers-Miller、2026年7月31日。2026年12月23日に読み取り。2,771件のレビュー、2026年1月1日から7月8日。
+- [Grammarlyのプラン](https://www.grammarly.com/plans)、2026年12月23日に読み取り(ドイツ向けに表示されたページ、価格はユーロ)。
+- [Grammarly:Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text)と[Grammarlyの音声入力の製品ページ](https://www.grammarly.com/speech-to-text)、2026年12月23日に読み取り。
+- [Grammarlyの対応言語](https://www.grammarly.com/languages)と[Grammarlyサポート:英語以外の言語](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English)、2026年12月23日に読み取り。
+- [Jasperの料金](https://www.jasper.ai/pricing)、2026年12月23日に読み取り。
+- [Sudowriteの料金](https://sudowrite.com/pricing)、2026年12月23日に読み取り(ページ本文。請求の表示は不明)。
+- [quillbot.com](https://quillbot.com)は2026年12月23日にブラウザー確認を返し、読み取れませんでした。
+- [GitHubのOpenAI Whisper](https://github.com/openai/whisper):README、トークナイザーの一覧、リリースページ。2026年12月23日に読み取り。
+- [Ollama](https://ollama.com/)、このページで触れたローカルモデルの実行環境。
+- [eesel「Jasper AI vs Grammarly」](https://www.eesel.ai/blog/jasper-ai-vs-grammarly)(2026年1月18日)と[Speakwise「Grammarly vs Jasper AI」](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai)(ドイツ語版):独立した比較記事、2026年12月23日に読み取り。
+- [Voicy、クラウドとローカルの音声入力](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/)、2026年12月23日に読み取り。
+- [スマートフォンでローカル音声アシスタントを作る:Whisper + ローカルLLM](/ja/power-local-llm/voice-assistant-local-mobile-offline) — 実際の性能データつきの、オフラインで動く音声構成の全体。
+- [創作に向くローカルLLM(2026)](/ja/power-local-llm/best-local-llm-creative-writing) — 小説や編集向けの、VRAM水準別のローカルモデル。
+- [2026年のiPhone向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-iphone-2026) — スマートフォンで音声入力できるアプリ。
+- [2026年のAndroid向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026) — 音声入力に対応したAndroidの選択肢。
+- [Loci AIレビュー:iPhone、Android、iPad、Mac、Windows向けのオフラインAI](/ja/power-local-llm/loci-ai-review-offline-local-ai) — プライバシー重視の音声・テキストアプリ。
+- [ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — ツールの総合ディレクトリ。
+- 작가를 위한 AI 글쓰기 도구 2026: Grammarly vs. Jasper vs. 로컬 AI, 비용, 개인정보, 음성 입력
+- AI 글쓰기 2026: Grammarly vs Jasper vs 로컬
+- G2가 2026년 7월 31일에 공개한 AI 글쓰기 어시스턴트 리뷰 2,771건의 분석에 따르면, 리뷰어 대부분은 시간을 절약하지만 대량으로 글을 쓰는 전문 작가는 AI 제안을 검토하느라 그 절약분을 잃는 경우가 많습니다. 이 가이드는 클라우드 글쓰기 도구(Grammarly, Jasper, Sudowrite, QuillBot)와 Whisper에 로컬 LLM을 결합한 로컬 구성을, G2 분석과 PromptQuorum이 2026년 12월 23일에 읽은 각 공급업체의 요금제·지원 페이지를 바탕으로 비교합니다. PromptQuorum은 이
+- Grammarly와 Jasper, Sudowrite, QuillBot, 로컬 Whisper의 요금제, 음성 입력, 클라우드와 로컬의 차이를 각 공급업체 페이지와 G2 분석으로 정리했습니다.
+- G2가 AI 글쓰기 리뷰 2,771건을 분석했습니다. 대부분 시간을 절약하지만 대량으로 쓰는 사람은 검토 부담을 집니다. Grammarly, Jasper, Sudowrite, QuillBot, 로컬 AI 비교.
+- 개인정보 보호와 통제를 위해 클라우드 글쓰기 도구와 로컬 음성 입력·글쓰기 구성 중 무엇을 쓸지 고민하는 전문 작가, 기자, 저자, 컨설턴트, 마케터, 콘텐츠 팀.
+- **G2의 2026년 분석에 따르면 AI 글쓰기 도구 리뷰어 대부분은 시간을 절약하지만, 대량으로 쓰는 사람은 꼭 그렇지 않습니다. 공급업체 설명으로 Grammarly는 편집, Jasper는 생성 중심입니다. PromptQuorum은 2026년 12월 23일에 이 페이지들을 읽었으며 테스트하지 않았습니다.**
+- 클라우드 글쓰기 도구에 비용을 내야 할까요, 아니면 로컬 AI 음성 구성을 직접 만들어야 할까요?
+- G2에 따르면 AI 글쓰기 어시스턴트 리뷰의 88%가 전체적인 시간 절약을 꼽지만, 대량으로 쓰는 작가는 제안을 검토하느라 그 절약분을 잃는 경우가 많습니다. Grammarly와 Jasper 같은 클라우드 도구는 편집이나 생성을 바로 쓸 수 있게 제공하고, Whisper에 로컬 LLM을 결합한 구성은 처리를 내 컴퓨터에서 하지만 설정이 필요합니다. 둘을 함께 쓰는 작가도 많습니다. PromptQuorum은 2026년 12월 23일에 이 자료들을 읽었으며 도구를 테스트하지 않았습니다.
+- G2는 리뷰 2,771건(2026년 1월 1일부터 7월 8일)을 분석했습니다. 88%가 전체적인 시간 절약을 보고하지만, 대량으로 쓰는 12%에서는 검토 작업이 이를 상쇄하는 경우가 많습니다.
+- Grammarly는 음성 입력이 휴대폰 키보드에서 작동하고 인터넷 연결이 필요하다고 설명합니다. PromptQuorum은 읽은 페이지에서 컴퓨터용 음성 입력을 찾지 못했습니다.
+- Jasper 가격 페이지에는 Pro가 연간 결제 시 월 59달러, 월간 결제 시 69달러로 나와 있습니다. Grammarly 페이지에는 Pro가 월 12유로로 표시되어 있었습니다.
+- GitHub의 Whisper README에는 MIT 라이선스와 turbo 모델 기준 약 6GB VRAM이 나와 있습니다. 설정과 유지관리는 직접 해야 합니다.
+- 역할을 나누는 방법도 있습니다. 일상적인 초안에는 클라우드 도구를, 업로드할 수 없는 자료에는 로컬 구성을 씁니다.
+- PromptQuorum은 G2 분석과 각 공급업체의 요금제·지원 페이지를 2026년 12월 23일에 읽었습니다. PromptQuorum은 어떤 도구도 테스트하지 않았습니다.
+- G2(리뷰 2,771건, 2026년 1월 1일부터 7월 8일): 리뷰의 88%가 전체적인 시간 절약을 보고하지만, 대량으로 쓰는 사람(구매자의 12%)에서는 검토 작업이 이를 상쇄하는 경우가 많습니다.
+- Grammarly 요금제 페이지는 맞춤법, 문법, 어조, 다시 쓰기를 다룹니다. Jasper는 마케팅용 생성 플랫폼으로 소개됩니다. 글쓰기 과정의 서로 다른 지점을 맡습니다.
+- Grammarly 지원 페이지에 따르면 음성 입력은 iOS 키보드와 Android 위젯에서 작동하며 인터넷 연결이 필요합니다. PromptQuorum은 컴퓨터용 음성 입력을 찾지 못했습니다.
+- Jasper는 Pro를 연간 결제 시 월 59달러(월간 결제는 69달러)로 안내합니다. Sudowrite 페이지 본문에는 월 10달러, 22달러, 75달러로 나와 있습니다. Grammarly 페이지에는 Pro가 월 12유로로 표시되어 있었습니다.
+- 로컬 구성(Whisper와 로컬 LLM)이면 음성 인식과 다시 쓰기를 어디서 실행할지 고를 수 있지만, 설정, 업데이트, 하드웨어는 직접 마련해야 합니다.
+- 음성 인식, 다시 쓰기, 저장, 동기화는 별개의 결정입니다. 로컬에서 음성을 인식해도 이후 클라우드 다시 쓰기 서비스로 전송될 수 있습니다.
+- 하이브리드 분담은 현실적인 선택지입니다. 일상적인 초안에는 클라우드 도구를, 업로드할 수 없는 자료에는 로컬 구성을 씁니다.
+- G2의 리뷰 2,771건 분석이 말하는 AI 글쓰기 생산성
+- G2는 2026년 7월 31일에 이 분석을 공개했습니다. 2026년 1월 1일부터 7월 8일 사이에 게시된 AI 글쓰기 어시스턴트 리뷰 2,771건을 대상으로 하며, G2는 직함이나 리뷰 내용을 기준으로 리뷰어를 일반 사용자와 대량 작성 사용자로 나누고 공급업체 4곳(Amplemarket, Conductor, Humantic AI, TextCortex AI)도 조사했습니다. G2 글은 Grammarly, Jasper, Sudowrite, QuillBot을 언급하지 않으며 클라우드와 로컬을 비교하지도 않습니다.
+- **발견 1: 누가 구매하는가.** G2에 따르면 리뷰어의 12%는 전문 작가 또는 대량 작성자이고 88%는 일반 사용자입니다. G2는 이것이 대부분 공급업체의 포지셔닝과 다르다고 지적합니다.
+- **발견 2: 시간 절약과 검토 작업.** G2는 리뷰의 88%가 전체적으로 더 많은 시간을 절약했다고 말한다고 보고합니다. 대량으로 쓰는 작가에 대해서는 AI 제안을 검토하는 작업이 전체 절약분을 상쇄한다고 보고하면서, 글을 쓰는 동안에는 시간을 절약한다고도 밝힙니다. G2가 조사한 공급업체들은 AI 생성 콘텐츠의 80~90%에 사람의 검토가 필요하다고 보고합니다.
+- **발견 3: 맥락.** G2는 격차를 메우는 것이 더 빠른 생성이 아니라 맥락이라고 결론짓습니다. 기존 시스템과 연동하고, 브랜드 기준을 이해하며, 거버넌스를 설계 원칙으로 다루는 도구입니다. G2는 어떤 제품이 그렇다고 밝히지는 않습니다.
+- Jasper는 가격 페이지에서 Brand Voice 언급
+- G2 데이터는 클라우드 도구가 전문가에게 나쁘다고 말하는 것이 아니라, 생성 속도만으로는 부족하다고 말합니다. 부족한 맥락을 어떤 도구나 로컬 구성이 채우는지는 G2의 발견이 아니라 PromptQuorum의 해석입니다. 유용한 질문은 글쓰기 흐름의 어디까지를 맡길 수 있는지, 검토 부담이 어디에 남는지입니다.
+- Grammarly vs. Jasper: 편집 도구인가, 생성 도구인가
+- Grammarly 요금제 페이지에는 맞춤법과 문법 오류 없이 쓸 수 있는 무료 플랜이 있으며 AI 프롬프트는 월 100회입니다. Jasper의 자주 묻는 질문은 이를 마케팅용으로 만든 생성 플랫폼이라고 설명합니다. PromptQuorum이 읽은 독립 비교 글 2건(2026년 1월 18일자 eesel과 Speakwise)도 같은 선을 긋습니다. Grammarly는 기존 글을 다듬고 Jasper는 새 글을 만든다는 정리입니다. eesel은 경쟁 글쓰기 도구를 판매합니다.
+- 표는 각 공급업체 자체 페이지를 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 두 도구 모두 테스트하지 않았습니다.
+- SOC 2 Type II 보고서(Grammarly)
+- eesel에 따르면 많은 작가가 둘 다 사용하며, 첫 초안에는 Jasper를, 최종 편집에는 Grammarly를 씁니다. 가격은 국가와 결제 주기에 따라 다릅니다. Grammarly 페이지는 Pro 12유로의 결제 주기를 밝히지 않았습니다.
+- 실제로 필요한 AI 글쓰기는 어떤 유형인가요?
+- "AI 글쓰기"는 하나의 제품 범주가 아닙니다. 내 작업 흐름에 맞는 유형을 고르면 쓰지 않을 기능에 비용을 내지 않아도 됩니다.
+- **AI 글쓰기 어시스턴트:** 문법, 다시 쓰기, 어조, 편집. 이 페이지의 예: Grammarly, QuillBot.
+- **AI 콘텐츠 생성 도구:** 기사, 마케팅 문구, 캠페인. 예: Jasper.
+- **AI 창작 글쓰기 어시스턴트:** 소설, 인물, 장면. 예: Sudowrite.
+- **AI와 음성 흐름:** 음성 입력, 음성 인식, AI 편집, 완성 원고. 클라우드와 로컬 모두 가능합니다.
+- **로컬 AI 글쓰기 구성:** Whisper, 로컬 LLM, 로컬 편집기. 각 단계를 어디서 실행할지 직접 고릅니다.
+- 어떤 AI 글쓰기 도구부터 써 볼 수 있을까요?
+- G2 분석은 생성 속도보다 내 작업 흐름에 맞는지가 더 중요하다고 시사합니다. 이 표를 출발점으로 삼으세요. 공급업체 페이지를 PromptQuorum이 읽은 내용을 반영한 것이며 테스트 결과가 아닙니다.
+- Brand Voice와 지식 자료(Jasper 설명)
+- 클라우드 글쓰기 도구 4가지와 요금제 페이지의 내용
+- 아래 플랜 정보는 각 공급업체 페이지를 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 도구를 테스트하지 않았습니다. 가격은 바뀌며 일부 페이지는 국가나 결제 주기별로 표시합니다.
+- **[Grammarly](https://grammarly.com/desktop)** — 요금제 페이지는 맞춤법, 문법, 어조, 다시 쓰기 글쓰기 지원을 소개합니다. 해당 페이지(독일에서 읽음)에 따르면 Free는 0유로에 AI 프롬프트 월 100회, Pro는 12유로에 멤버당 월 2,000회의 AI 프롬프트가 있고 현재는 0유로 체험이 있습니다. 페이지는 결제 주기를 밝히지 않으며 Grammarly는 국가별로 가격을 정합니다.
+- **[Jasper](https://jasper.ai/pricing)** — Jasper의 자주 묻는 질문은 마케팅용 생성 플랫폼이라고 설명합니다. 가격 페이지에 따르면 Pro는 월간 결제 시 월 69달러, 연간 결제 시 월 59달러이며 1좌석, Brand Voice 2개, 지식 자료 5개, 오디언스 3개를 포함하고 7일 무료 체험이 있습니다. Business는 맞춤 견적입니다. Jasper는 가격이 USD이며 구매 시 환산된다고 밝힙니다.
+- **[Sudowrite](https://sudowrite.com)** — 가격 페이지 본문에는 Hobby & Student가 월 10달러, Professional이 22달러, Max가 75달러로 나와 있으며 신용카드 없는 무료 체험이 있습니다. 페이지에는 월간과 연간 전환("up to 50% off")이 있어, PromptQuorum은 본문만으로 이 금액이 어느 쪽 표시인지 알 수 없었고 페이지에 삽입된 구조화 데이터에는 다른 금액이 적혀 있습니다. 구매 전에 페이지를 확인하세요.
+- **[QuillBot](https://quillbot.com)** — PromptQuorum은 2026년 12월 23일에 quillbot.com을 읽을 수 없었습니다(사이트가 내용 대신 브라우저 확인 화면을 반환했습니다). 그래서 이 페이지는 QuillBot의 플랜, 한도, 가격을 적지 않습니다. 현재 플랜은 직접 확인하세요.
+- **결제 전에 편집 도구를 써 보고 싶으신가요?** Grammarly 요금제 페이지에는 무료 플랜이 나와 있습니다. [Grammarly 무료로 시작하기 →](https://grammarly.com/desktop)
+- 플랜 정보는 각 공급업체 페이지를 2026년 12월 23일에 읽은 내용입니다. 가격, 무료 등급, 결제 주기는 바뀌며 국가에 따라 다를 수 있습니다. 구매 전에 현재 조건을 확인하세요.
+- 음성 AI 페이지는 음성 입력과 편집을 구분해야 합니다. Grammarly 지원 문서에 따르면 음성 입력은 iOS의 Grammarly 키보드에서 작동하며, 제품 페이지는 Android의 Grammarly 위젯에 마이크가 추가된다고 합니다. Grammarly는 말을 마치면 텍스트가 나타나고, 인터넷 연결이 필요하며, 군더더기 말을 없애고 문장부호를 더하되 문장을 다시 쓰지는 않는다고 설명합니다. 또한 음성 입력 오디오를 저장하지 않고 모델 학습에도 쓰지 않는다고 밝힙니다. Business, Enterprise, Pro의 Grammar
+- **Grammarly:** iPhone, iPad, Android에서 키보드나 위젯으로 음성 입력이 됩니다. PromptQuorum은 읽은 페이지에서 컴퓨터용 음성 입력을 찾지 못했습니다.
+- **Jasper와 Sudowrite:** PromptQuorum이 읽은 가격 페이지에는 글쓰기 기능이 나열되어 있지만 음성 입력 기능은 없었습니다.
+- **QuillBot:** PromptQuorum은 사이트를 읽지 못해 음성 입력에 대해 아무것도 말하지 않습니다.
+- **로컬 구성:** Whisper는 오픈소스 음성 인식 모델입니다. GitHub README는 코드와 가중치에 MIT 라이선스를 표기하고, 모델 크기 6종(small은 약 2GB, medium은 5GB, turbo는 6GB, large는 10GB VRAM)을 나열하며, 정확도는 언어에 따라 크게 다르다고 밝힙니다. 토크나이저에는 일본어와 한국어를 포함한 100개 언어가 나와 있습니다. GitHub는 최신 릴리스로 v20250625(2025년 6월 26일)를 표시합니다.
+- PromptQuorum은 이 도구들의 음성 입력을 테스트하지 않았습니다. 노트북에서 손을 쓰지 않고 쓰고 싶다면 결제 전에 앱에 마이크 기능이 있는지 확인하세요.
+- 클라우드 vs. 로컬: 실제로 무엇을 사는 것인가요?
+- 로컬 AI는 더 싸 보입니다. 정말 그럴까요?
+- "무료 소프트웨어"가 "무료 워크플로"는 아닙니다. 로컬 구성에는 소프트웨어 설치, 모델 다운로드, 하드웨어 가속 설정, 모델 버전 관리, 구성 요소 연결, 모델이 커질 때의 하드웨어 증설이 필요할 수 있습니다. Whisper README는 turbo 모델에 약 6GB VRAM을 안내하며, 이는 다시 쓰기용 언어 모델을 더하기 전의 수치입니다.
+- 설정 자체를 즐기는 사람에게는 그것도 매력의 일부입니다. 기사 한 편을 음성으로 쓰고 싶을 뿐인 사람에게는 방해가 될 수 있고, 내 시간이 인프라의 일부가 됩니다.
+- 음성 인식과 다시 쓰기는 별개의 단계입니다. PromptQuorum이 읽은 Voicy 블로그 글(Voicy는 음성 입력 소프트웨어를 판매합니다)은 앱이 노트북에서 음성을 인식한 뒤 다시 쓰기를 위해 텍스트를 온라인 서비스로 보낼 수 있어서, 첫 단계가 로컬이라고 전체 흐름이 로컬이 되는 것은 아니라고 설명합니다. 각 단계가 어디서 실행되는지, 녹음과 초안이 어디에 저장되는지, 온라인으로 동기화되는지 확인하세요.
+- 로컬이 맞는 경우는 **자료를 업로드할 수 없을 때**입니다. 본인이나 고용주의 규칙에 따라 기밀 조사 자료나 고객 문서가 해당할 수 있습니다.
+- 로컬이 맞는 경우는 **오프라인으로 작업해야 할 때**입니다. 출장, 불안정한 인터넷, 외진 지역 등입니다.
+- 로컬이 맞는 경우는 **기술적 통제를 좋아할 때**입니다. 이미 Ollama나 LM Studio를 쓰는 사람입니다.
+- 로컬이 맞는 경우는 **모델, 프롬프트, 검색을 직접 고르고 싶을 때**입니다. VRAM 등급별 모델은 [창작 글쓰기에 좋은 로컬 LLM](/ko/power-local-llm/best-local-llm-creative-writing)을 참고하세요.
+- 많은 작가에게 하이브리드 분담은 현실적인 구성입니다
+- G2 분석은 클라우드와 로컬 중 하나를 고르는 분석이 아닙니다. 일반 작가에게는 빠른 효과, 대량으로 쓰는 작가에게는 검토 부담이 있다고 보고하며, 맥락과 거버넌스가 격차를 메운다고 말합니다. PromptQuorum은 이렇게 해석합니다. 분담하면 규칙이 허용하는 곳에서는 클라우드의 편리함을, 허용하지 않는 곳에서는 로컬의 통제를 얻을 수 있습니다.
+- 하나의 생태계를 영원히 고를 필요는 없습니다.
+- **클라우드 도구를 쓸 때:** 이메일, 마케팅 문구, 기밀이 아닌 기사, 일상 편집, 팀 작업.
+- **로컬 구성을 쓸 때:** 기밀 조사, 개인 메모, 민감한 문서, 오프라인 작업, 실험, 업로드할 수 없는 자료.
+- 이미 Ollama나 LM Studio를 실행하고 있다면 글쓰기 워크플로를 추가하는 데 필요한 설정이 적을 수 있습니다. PromptQuorum은 이를 측정하지 않았습니다.
+- Grammarly vs. Jasper: AI 글쓰기에는 어느 쪽이 더 나은가요?
+- 각 공급업체 페이지와 PromptQuorum이 읽은 독립 비교 글 2건(eesel, Speakwise)에 따르면 역할이 다릅니다. Grammarly 요금제 페이지는 맞춤법, 문법, 어조, 다시 쓰기를 다루며 무료 플랜에서 AI 프롬프트가 월 100회입니다. Jasper는 마케팅용 생성 플랫폼으로 소개되며 Pro는 연간 결제 시 월 59달러입니다. eesel에 따르면 많은 작가가 둘 다 씁니다. PromptQuorum은 2026년 12월 23일에 이 페이지들을 읽었으며 어떤 도구도 테스트하지 않았습니다.
+- Grammarly 지원 문서에 따르면 음성 입력은 iOS의 Grammarly 키보드에서 작동하고, 제품 페이지는 Android의 Grammarly 위젯에 마이크가 추가된다고 합니다. Grammarly는 인터넷 연결이 필요하며 오디오를 저장하지 않는다고 밝힙니다. PromptQuorum은 2026년 12월 23일에 읽은 페이지에서 컴퓨터용 음성 입력을 찾지 못했습니다.
+- Jasper와 Grammarly는 제 데이터를 AI 모델 학습에 사용하나요?
+- Jasper 가격 페이지에 따르면 Jasper는 고객 데이터를 AI 모델 학습에 사용하지 않으며 데이터를 미국 데이터센터에 둡니다. Grammarly 음성 입력 페이지에 따르면 음성 입력 오디오는 모델 학습에 쓰이지 않습니다. PromptQuorum은 2026년 12월 23일 기준으로 입력한 텍스트에 대한 Grammarly 약관을 읽지 않았습니다. 각 공급업체의 현재 개인정보 처리방침을 확인하세요.
+- 로컬 LLM이 Grammarly를 대체할 수 있나요?
+- PromptQuorum은 테스트하지 않았습니다. 로컬 구성으로도 내 컴퓨터에서 텍스트를 편집하고 다시 쓸 수 있지만, 모델, 프롬프트, 점검은 직접 마련해야 합니다. Grammarly 언어 페이지에는 영어를 포함한 23개 언어의 글쓰기 지원이 나와 있으며 한국어는 기본 맞춤법·문법 제안 목록에 있습니다. 로컬 모델은 선택한 모델에 따라 다르며, Whisper 토크나이저에는 음성 인식용으로 한국어를 포함한 100개 언어가 나와 있습니다.
+- Grammarly 언어 페이지에 따르면 기본 맞춤법·문법 제안은 독일어와 한국어를 포함한 23개 언어가 대상이고, 고급 제안과 문단 다시 쓰기는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 이탈리아어가 대상입니다. 즉 한국어는 기본 점검 수준으로 나와 있습니다. 일본어는 그 페이지에서 문서 내 번역 목록에만 나오지만, Grammarly 지원 문서는 제안 언어로 일본어와 중국어를 들고 있어 두 페이지가 서로 다릅니다. 아랍어는 어느 목록에도 없습니다.
+- 로컬 Whisper 구성에는 무엇이 필요한가요?
+- Whisper README에 따르면 VRAM은 small 약 2GB, medium 5GB, turbo 6GB이며 코드와 가중치는 MIT 라이선스로 공개됩니다. 속도와 정확도는 언어와 하드웨어에 따라 다릅니다. PromptQuorum은 이 수치를 테스트하지 않았습니다. [휴대폰에서 로컬 음성 비서 만들기](/ko/power-local-llm/voice-assistant-local-mobile-offline)가 전체 구성을 설명합니다.
+- G2 데이터는 클라우드와 로컬 AI 글쓰기 사이에 모두에게 맞는 승자를 가리키지 않습니다. 중요한 것은 아이디어에서 발행 가능한 글까지의 전체 흐름이며 검토도 포함됩니다. 일반 사용자는 가벼운 편집 도구로 충분할 수 있고, 대량으로 쓰는 사람은 Jasper가 언급하는 브랜드·맥락 기능이 필요할 수 있으며, 자료를 업로드할 수 없는 사람은 로컬 구성을 검토할 수 있습니다. 망설여진다면 내 작업 흐름에 맞는 플랜부터 써 보고(Grammarly는 무료 플랜, Jasper는 7일 체험, Sudowrite는 무료 체험을 언급합니다), 업로드
+- [G2, "The Truth About AI Writing Productivity"](https://learn.g2.com/ai-writing-productivity), Brandon Summers-Miller, 2026년 7월 31일. 2026년 12월 23일에 읽음. 리뷰 2,771건, 2026년 1월 1일부터 7월 8일.
+- [Grammarly 플랜](https://www.grammarly.com/plans), 2026년 12월 23일에 읽음(독일 기준으로 제공된 페이지, 가격은 유로).
+- [Grammarly: Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text) 및 [Grammarly 음성 입력 제품 페이지](https://www.grammarly.com/speech-to-text), 2026년 12월 23일에 읽음.
+- [Grammarly 지원 언어](https://www.grammarly.com/languages) 및 [Grammarly 지원: 영어 외 언어](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English), 2026년 12월 23일에 읽음.
+- [Jasper 가격](https://www.jasper.ai/pricing), 2026년 12월 23일에 읽음.
+- [Sudowrite 가격](https://sudowrite.com/pricing), 2026년 12월 23일에 읽음(페이지 본문, 결제 표시 방식은 불명확).
+- [quillbot.com](https://quillbot.com)은 2026년 12월 23일에 브라우저 확인 화면을 반환해 읽을 수 없었습니다.
+- [GitHub의 OpenAI Whisper](https://github.com/openai/whisper): README, 토크나이저 목록, 릴리스 페이지. 2026년 12월 23일에 읽음.
+- [Ollama](https://ollama.com/), 이 페이지에서 언급한 로컬 모델 실행기.
+- [eesel, "Jasper AI vs Grammarly"](https://www.eesel.ai/blog/jasper-ai-vs-grammarly)(2026년 1월 18일) 및 [Speakwise, "Grammarly vs Jasper AI"](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai)(독일어판): 독립 비교 글, 2026년 12월 23일에 읽음.
+- [Voicy, 클라우드와 로컬 음성 입력](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/)(일본어), 2026년 12월 23일에 읽음.
+- [휴대폰에서 로컬 음성 비서 만들기: Whisper + 로컬 LLM](/ko/power-local-llm/voice-assistant-local-mobile-offline) — 실제 성능 데이터가 있는 오프라인 음성 구성 전체.
+- [창작 글쓰기에 좋은 로컬 LLM(2026)](/ko/power-local-llm/best-local-llm-creative-writing) — 소설과 편집용, VRAM 등급별 로컬 모델.
+- [2026년 iPhone용 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-iphone-2026) — 휴대폰에서 음성 입력이 되는 앱.
+- [2026년 Android용 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026) — 음성 입력을 지원하는 Android 대안.
+- [Loci AI 리뷰: iPhone, Android, iPad, Mac, Windows용 오프라인 AI](/ko/power-local-llm/loci-ai-review-offline-local-ai) — 개인정보 보호 중심의 음성·텍스트 앱.
+- [로컬 LLM 소프트웨어 디렉터리 2026](/ko/directory) — 도구 종합 디렉터리.
+- Ferramentas de escrita com IA para escritores em 2026: Grammarly vs. Jasper vs. IA local, custo, privacidade e ditado
+- Uma análise da G2 sobre 2.771 avaliações de assistentes de escrita com IA, publicada em 31 de julho de 2026, indica que a maioria dos avaliadores economiza tempo, enquanto escritores profissionais de alto volume costumam perder esse ganho revisando as sugestões da IA. Este guia compara ferramentas d
+- Grammarly vs Jasper, além de Sudowrite, QuillBot e Whisper local: preços de planos, ditado e nuvem versus local, segundo páginas de fornecedores e G2.
+- A G2 analisou 2.771 avaliações de escrita com IA: a maioria economiza tempo, mas quem escreve em alto volume carrega a revisão. Grammarly, Jasper, Sudowrite, QuillBot e IA local.
+- Escritores profissionais, jornalistas, autores, consultores, profissionais de marketing e equipes de conteúdo que decidem entre ferramentas de escrita na nuvem ou uma cadeia local de ditado e escrita para ganhar privacidade e controle.
+- comparativo ferramentas de escrita com IA
+- transcrição local whisper
+- **Segundo a G2 (2026), a maioria de quem avalia ferramentas de escrita com IA economiza tempo, mas nem sempre quem escreve muito. Segundo os fornecedores, o Grammarly edita e o Jasper gera. A PromptQuorum leu estas páginas em 23 de dezembro de 2026 e não realizou testes.**
+- Devo pagar por uma ferramenta de escrita na nuvem ou montar uma cadeia local de IA de voz?
+- Segundo a G2, 88% das avaliações de assistentes de escrita com IA indicam economia líquida de tempo, mas quem escreve em alto volume costuma perder esse ganho revisando sugestões. Ferramentas na nuvem como Grammarly e Jasper oferecem edição ou geração prontas; uma cadeia local de Whisper mais LLM ma
+- A G2 analisou 2.771 avaliações (de 1º de janeiro a 8 de julho de 2026): 88% relatam economia líquida de tempo, mas entre os 12% de escritores de alto volume o trabalho de revisão costuma anulá-la.
+- O Grammarly informa que o ditado funciona no teclado do celular e exige internet; a PromptQuorum não encontrou ditado para computador nas páginas lidas.
+- A página de preços do Jasper indica o Pro a US$ 59 por mês no plano anual ou US$ 69 no mensal; a página do Grammarly mostrava o Pro a € 12 por mês.
+- O README do Whisper no GitHub indica a licença MIT e cerca de 6 GB de VRAM para o modelo turbo; configuração e manutenção ficam por sua conta.
+- Dividir o trabalho é uma opção: ferramentas na nuvem para rascunhos de rotina e uma cadeia local para material que você não pode enviar.
+- O que dizem as 2.771 avaliações da G2
+- Que tipo de escrita com IA você precisa?
+- Ferramentas na nuvem e suas páginas de planos
+- Qual ferramenta faz ditado?
+- Resumo e pontos de partida
+- A PromptQuorum leu a análise da G2 e as páginas de planos e suporte dos fornecedores em 23 de dezembro de 2026. A PromptQuorum não testou as ferramentas.
+- G2 (2.771 avaliações, de 1º de janeiro a 8 de julho de 2026): 88% das avaliações indicam economia líquida de tempo, mas entre quem escreve em alto volume (12% dos compradores) o trabalho de revisão costuma anulá-la.
+- A página de planos do Grammarly trata de ortografia, gramática, tom e reescrita; o Jasper se apresenta como plataforma generativa para marketing. Ocupam pontos diferentes do processo de escrita.
+- Segundo as páginas de suporte do Grammarly, o ditado funciona no teclado do iOS e no widget do Android e exige internet; a PromptQuorum não encontrou ditado para computador.
+- O Jasper indica o Pro a US$ 59 por mês no plano anual (US$ 69 no mensal); o texto da página do Sudowrite indica US$ 10, US$ 22 e US$ 75 por mês; a página do Grammarly mostrava o Pro a € 12 por mês.
+- Com uma cadeia local (Whisper mais um LLM local) você escolhe onde rodam a transcrição e a reescrita, mas configuração, atualizações e hardware são com você.
+- Transcrição, reescrita, armazenamento e sincronização são decisões separadas: uma transcrição local ainda pode ser enviada a um serviço de reescrita na nuvem.
+- Uma divisão híbrida é uma opção prática: ferramentas na nuvem para rascunhos de rotina e uma cadeia local para material que você não pode enviar.
+- O que a análise de 2.771 avaliações da G2 diz sobre a produtividade da escrita com IA
+- A G2 publicou a análise em 31 de julho de 2026. Ela abrange 2.771 avaliações de assistentes de escrita com IA publicadas entre 1º de janeiro e 8 de julho de 2026; a G2 classificou os avaliadores como ocasionais ou de alto volume pelo cargo ou pelo texto da avaliação e consultou quatro fornecedores (
+- **Achado 1: quem compra.** Segundo a G2, 12% dos avaliadores são escritores profissionais ou de alto volume e 88% são usuários ocasionais. A G2 observa que isso difere de como a maioria dos fornecedores posiciona seus produtos.
+- **Achado 2: economia de tempo e trabalho de revisão.** A G2 informa que 88% das avaliações dizem que os compradores economizaram mais tempo no total. Entre os escritores de alto volume, a G2 informa que revisar as sugestões da IA anula a economia total, embora também ganhem tempo ao escrever. Os for
+- **Achado 3: o contexto.** A G2 conclui que o que fecha a lacuna não é uma geração mais rápida, e sim o contexto: ferramentas que se integram aos sistemas existentes, entendem os padrões da marca e tratam a governança como princípio de design. A G2 não diz quais produtos conseguem isso.
+- Sugestões aceitas rápido; tempo economizado
+- Ferramentas de edição leves podem bastar
+- A revisão costuma anular a economia
+- Ferramentas com contexto de marca, ou híbrido
+- Trabalho sensível à privacidade
+- Não coberto pela análise da G2
+- Local ou híbrido, conforme suas regras
+- Equipes de marketing e marca
+- Contexto e governança fecham a lacuna
+- O Jasper cita Brand Voice na página de preços
+- Os dados da G2 não dizem que ferramentas na nuvem são ruins para profissionais; dizem que a velocidade de geração não basta. Qual ferramenta ou configuração local traz o contexto que falta é leitura da PromptQuorum, não um achado da G2. A pergunta útil é quanto do seu fluxo de escrita você pode dele
+- Grammarly vs. Jasper: editor ou gerador?
+- A página de planos do Grammarly oferece um plano gratuito para escrever sem erros de ortografia e gramática, com 100 solicitações de IA por mês. As perguntas frequentes do Jasper o descrevem como uma plataforma generativa criada para marketing. Dois comparativos independentes que a PromptQuorum leu 
+- A tabela usa as páginas dos próprios fornecedores, lidas em 23 de dezembro de 2026. A PromptQuorum não testou estas duas ferramentas.
+- Função segundo os fornecedores
+- Ortografia, gramática, tom, reescrita
+- Conteúdo de marketing e voz da marca
+- Free: 100 solicitações de IA por mês
+- Plano gratuito não indicado; teste do Pro de 7 dias
+- Pro: € 12 (visão da Alemanha)
+- Pro: US$ 59 anual ou US$ 69 mensal
+- Pro: 2.000 solicitações por membro/mês
+- Ajuda de escrita em 23 idiomas
+- Relatório SOC 2 Tipo II, segundo o Grammarly
+- SOC 2 Tipo II, data centers nos EUA
+- Segundo a eesel, muitos escritores usam os dois: o Jasper para o primeiro rascunho e o Grammarly para a edição final. Os preços dependem do país e do período de cobrança; a página do Grammarly não indicava o período do preço Pro de € 12.
+- Que tipo de escrita com IA você realmente precisa?
+- "Escrita com IA" não é uma única categoria de produto. Escolher o tipo que combina com seu fluxo de trabalho evita pagar por recursos que você não vai usar.
+- **Assistente de escrita com IA:** gramática, reescrita, tom e edição. Exemplos nesta página: Grammarly, QuillBot.
+- **IA mais fluxo de voz:** ditado, transcrição, edição com IA, texto final. Possível na versão em nuvem e local.
+- **Cadeia local de escrita com IA:** Whisper, um LLM local e um editor local; você escolhe onde cada etapa roda.
+- Qual ferramenta de escrita com IA você poderia testar primeiro?
+- A análise da G2 sugere que combinar com seu fluxo de trabalho importa mais que a velocidade de geração. Use esta tabela como ponto de partida; ela reflete a leitura da PromptQuorum das páginas dos fornecedores, não testes.
+- Edição em muitos apps; ditado só no celular
+- Brand Voice e fontes de conhecimento, segundo o Jasper
+- Feito para ficção, segundo a página de preços
+- Só precisa reescrever rápido
+- Ferramenta de reescrita; site não legível
+- Não pode enviar seus rascunhos
+- Você escolhe onde cada etapa roda
+- Mistura trabalho de rotina e sensível
+- Nuvem para a rotina, local para o resto
+- Quatro ferramentas de escrita na nuvem e o que dizem suas páginas de planos
+- Os detalhes de planos abaixo vêm das páginas de cada fornecedor, lidas em 23 de dezembro de 2026. A PromptQuorum não testou as ferramentas. Os preços mudam e algumas páginas os mostram por país ou período de cobrança.
+- **[Grammarly](https://grammarly.com/desktop)** — A página de planos apresenta ajuda de escrita para ortografia, gramática, tom e reescrita. Segundo essa página (lida a partir da Alemanha), o Free custa € 0 com 100 solicitações de IA por mês, e o Pro custa € 12 com 2.000 solicitações de IA por membro
+- **[Jasper](https://jasper.ai/pricing)** — As perguntas frequentes do Jasper o descrevem como plataforma generativa para marketing. Segundo a página de preços, o Pro custa US$ 69 por mês no plano mensal ou US$ 59 por mês no anual, inclui 1 assento, 2 Brand Voices, 5 recursos de conhecimento e 3 públi
+- **[Sudowrite](https://sudowrite.com)** — O texto da página de preços indica Hobby & Student a US$ 10, Professional a US$ 22 e Max a US$ 75 por mês, com teste gratuito sem cartão de crédito. A página tem um seletor Mensal e Anual ("up to 50% off"); a PromptQuorum não conseguiu saber pelo texto a qual
+- **[QuillBot](https://quillbot.com)** — A PromptQuorum não conseguiu ler quillbot.com em 23 de dezembro de 2026 (o site devolveu uma verificação do navegador em vez do conteúdo), portanto esta página não indica plano, limite nem preço do QuillBot. Consulte você mesmo os planos atuais.
+- **Quer testar uma ferramenta de edição antes de pagar?** A página de planos do Grammarly menciona um plano gratuito. [Comece grátis com o Grammarly →](https://grammarly.com/desktop)
+- Os detalhes dos planos foram lidos nas páginas dos fornecedores em 23 de dezembro de 2026. Preços, níveis gratuitos e períodos de cobrança mudam e podem variar por país; confirme as condições vigentes antes de comprar.
+- Qual ferramenta faz ditado? O que dizem as páginas
+- Uma página sobre IA de voz precisa separar o ditado da edição. Segundo o artigo de suporte do Grammarly, o ditado funciona no teclado do Grammarly no iOS; a página do produto acrescenta um microfone no widget do Grammarly no Android. O Grammarly informa que a transcrição aparece quando você termina 
+- **Grammarly:** ditado em iPhone, iPad e Android pelo teclado ou widget; a PromptQuorum não encontrou ditado para computador nas páginas lidas.
+- **Jasper e Sudowrite:** as páginas de preços que a PromptQuorum leu listam recursos de escrita, mas nenhum recurso de ditado.
+- **QuillBot:** a PromptQuorum não conseguiu ler o site, então esta página não traz dados sobre o ditado dele.
+- **Cadeia local:** o Whisper é um modelo de voz para texto de código aberto. O README no GitHub indica a licença MIT para código e pesos, lista seis tamanhos de modelo (cerca de 2 GB de VRAM para small, 5 GB para medium, 6 GB para turbo, 10 GB para large) e observa que a precisão varia muito conforme
+- A PromptQuorum não testou o ditado dessas ferramentas. Se você precisa redigir com as mãos livres num notebook, confirme antes de pagar que o app tem função de microfone.
+- Nuvem vs. local: o que você está comprando de fato?
+- Tempo até o primeiro resultado
+- Minutos: cadastre-se e comece
+- Horas ou dias: instalar, baixar, configurar
+- Conta mais navegador ou app
+- Instalar software, modelos e configurar hardware
+- Interface pronta, o fornecedor atualiza
+- Você cuida de atualizações e compatibilidade
+- Nos servidores do fornecedor
+- No seu computador, salvo se um app enviar dados
+- Conforme política e plano do fornecedor
+- Conforme seus ajustes e os apps escolhidos
+- Exige conexão com a internet
+- Possível depois de instalar os modelos
+- Modelos, prompts e recuperação à escolha
+- Muitas vezes prontas, segundo fornecedores
+- Muitas vezes desenvolvimento sob medida
+- Planos de equipe e assentos, segundo fornecedores
+- Mais trabalho de configuração
+- Revise os termos e suas próprias regras
+- Arquivos locais se os apps não os enviarem
+- A IA local parece mais barata. Será que é?
+- "Software gratuito" não significa fluxo de trabalho gratuito. Uma configuração local pode envolver instalar software, baixar modelos, configurar a aceleração de hardware, gerenciar versões de modelos, conectar componentes e ampliar o hardware quando os modelos crescem. O README do Whisper indica cer
+- Para quem gosta, a configuração faz parte do atrativo. Para quem só quer ditar um artigo, pode virar distração: seu tempo passa a fazer parte da infraestrutura.
+- Transcrição e reescrita são etapas separadas. Uma publicação do blog da Voicy que a PromptQuorum leu (a Voicy vende software de ditado) observa que um app pode transcrever no notebook e depois enviar o texto a um serviço online para reescrevê-lo, então uma primeira etapa local não torna local todo o
+- O local faz sentido quando **você não pode enviar o material**: pesquisa confidencial ou documentos de clientes, conforme suas regras ou as do seu empregador.
+- O local faz sentido quando **você precisa trabalhar offline**: viagens, internet instável, regiões remotas.
+- O local faz sentido quando **você gosta de controle técnico**: já usa Ollama ou LM Studio.
+- O local faz sentido quando **você quer escolher modelos, prompts e recuperação**. Para escolher modelos por nível de VRAM, veja [Melhores LLMs locais para escrita criativa](/pt/power-local-llm/best-local-llm-creative-writing).
+- Para muitos escritores, uma divisão híbrida é uma configuração prática
+- A análise da G2 não decide entre nuvem e local. Ela informa ganhos rápidos para escritores ocasionais e carga de revisão para os de alto volume, e diz que contexto e governança fecham a lacuna. A PromptQuorum lê assim: uma divisão pode dar a comodidade da nuvem onde suas regras permitirem e o contro
+- **Ferramentas na nuvem para:** e-mails, textos de marketing, artigos não confidenciais, edição diária, trabalho em equipe.
+- **Uma cadeia local para:** pesquisa confidencial, anotações privadas, documentos sensíveis, trabalho offline, experimentos, material que você não pode enviar.
+- Se você já roda Ollama ou LM Studio, adicionar um fluxo de escrita pode exigir pouca configuração extra; a PromptQuorum não mediu isso.
+- Grammarly vs. Jasper: qual é melhor para escrever com IA?
+- Segundo as páginas deles e dois comparativos independentes que a PromptQuorum leu (eesel, Speakwise), cumprem funções diferentes. A página de planos do Grammarly trata de ortografia, gramática, tom e reescrita, com 100 solicitações de IA por mês no plano gratuito; o Jasper se apresenta como platafor
+- O Grammarly tem ditado por voz?
+- Segundo o artigo de suporte do Grammarly, o ditado funciona no teclado do Grammarly no iOS, e a página do produto acrescenta um microfone no widget do Grammarly no Android. O Grammarly informa que exige conexão com a internet e que não armazena o áudio. A PromptQuorum não encontrou ditado para compu
+- Jasper e Grammarly usam meus dados para treinar modelos de IA?
+- A página de preços do Jasper informa que o Jasper não usa dados de clientes para treinar modelos de IA e hospeda os dados em data centers nos EUA. A página de ditado do Grammarly informa que o áudio ditado não é usado para treinar modelos. A PromptQuorum não leu em 23 de dezembro de 2026 os termos d
+- Um LLM local pode substituir o Grammarly?
+- A PromptQuorum não testou isso. Uma configuração local pode editar e reescrever texto no seu computador, mas você fornece o modelo, os prompts e as verificações. A página de idiomas do Grammarly menciona ajuda de escrita em 23 idiomas, inclusive inglês e, com sugestões avançadas e reescrita de parág
+- Quais idiomas o Grammarly aceita?
+- Segundo a página de idiomas do Grammarly, as sugestões básicas de ortografia e gramática cobrem 23 idiomas, entre eles alemão e coreano, enquanto as sugestões avançadas e a reescrita de parágrafos constam para inglês, espanhol, francês, alemão, português e italiano. O japonês aparece ali apenas na t
+- O que uma configuração local do Whisper exige?
+- O README do Whisper indica cerca de 2 GB de VRAM para o modelo small, 5 GB para o medium e 6 GB para o turbo, e publica código e pesos com licença MIT. Velocidade e precisão variam conforme o idioma e o hardware. A PromptQuorum não testou esses números; [Crie um assistente de voz local no celular](/
+- Resumo e pontos de partida
+- Os dados da G2 não apontam um vencedor universal entre escrita com IA na nuvem e local: o que conta é o fluxo completo da ideia ao texto publicável, revisão incluída. Escritores ocasionais podem se contentar com uma ferramenta de edição mais leve, os de alto volume podem precisar de recursos de marc
+- Só reescrever / parafrasear
+- Não pode enviar seus rascunhos
+- Trabalho de rotina e sensível misturado
+- Veja a seção híbrida acima
+- [G2, "The Truth About AI Writing Productivity"](https://learn.g2.com/ai-writing-productivity), de Brandon Summers-Miller, 31 de julho de 2026; lido em 23 de dezembro de 2026. 2.771 avaliações, de 1º de janeiro a 8 de julho de 2026.
+- [Planos do Grammarly](https://www.grammarly.com/plans), lido em 23 de dezembro de 2026 (página servida para a Alemanha, preços em EUR).
+- [Grammarly: Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text) e [página de produto de ditado do Grammarly](https://www.grammarly.com/speech-to-text), lidas em 23 de dezembro de 2026.
+- [Idiomas do Grammarly](https://www.grammarly.com/languages) e [suporte do Grammarly: idiomas além do inglês](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English), lidos em 23 de dezembro de 2026.
+- [Preços do Jasper](https://www.jasper.ai/pricing), lido em 23 de dezembro de 2026.
+- [Preços do Sudowrite](https://sudowrite.com/pricing), lido em 23 de dezembro de 2026 (texto da página; visão de cobrança pouco clara).
+- [quillbot.com](https://quillbot.com) devolveu uma verificação do navegador em 23 de dezembro de 2026 e não pôde ser lido.
+- [OpenAI Whisper no GitHub](https://github.com/openai/whisper): README, lista do tokenizer e página de versões, lidos em 23 de dezembro de 2026.
+- [Ollama](https://ollama.com/), o executor de modelos locais mencionado nesta página.
+- [eesel, "Jasper AI vs Grammarly"](https://www.eesel.ai/blog/jasper-ai-vs-grammarly) (18 de janeiro de 2026) e [Speakwise, "Grammarly vs Jasper AI"](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai) (edição alemã): comparativos independentes, lidos em 23 de dezembro de 2026.
+- [Voicy, ditado na nuvem ou local](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/) (em japonês), lido em 23 de dezembro de 2026.
+- [Crie um assistente de voz local no celular: Whisper + LLM local](/pt/power-local-llm/voice-assistant-local-mobile-offline) — cadeia de voz completa offline com dados reais de desempenho.
+- [Melhores LLMs locais para escrita criativa (2026)](/pt/power-local-llm/best-local-llm-creative-writing) — modelos locais por nível de VRAM para ficção e edição.
+- [Melhores apps de LLM local para iPhone em 2026](/pt/power-local-llm/best-local-llm-apps-iphone-2026) — apps com voz para ditar no celular.
+- [Avaliação do Loci AI: IA offline para iPhone, Android, iPad, Mac e Windows](/pt/power-local-llm/loci-ai-review-offline-local-ai) — app de voz e texto que prioriza a privacidade.
+- 写作者的AI写作工具2026：Grammarly对比Jasper对比本地AI，成本、隐私与语音输入
+- AI写作2026：Grammarly、Jasper与本地AI对比
+- G2于2026年7月31日发布的分析涵盖2,771条AI写作助手评价，其中多数评价者表示节省了时间，而大量写作的专业写作者往往因为要审核AI的建议而失去这部分节省。本指南依据G2的分析，以及PromptQuorum于2026年12月23日读取的各厂商定价与支持页面，对比云端写作工具（Grammarly、Jasper、Sudowrite、QuillBot）与Whisper加本地LLM的本地方案。PromptQuorum没有测试过这些工具。
+- 对比Grammarly与Jasper，并涵盖Sudowrite、QuillBot和本地Whisper：依据厂商页面与G2分析，梳理套餐价格、语音输入，以及云端与本地的取舍。
+- G2分析了2,771条AI写作评价：多数人节省时间，但大量写作者要承担审核负担。对比Grammarly、Jasper、Sudowrite、QuillBot与本地AI。
+- 正在为隐私与掌控权，在云端写作工具与本地语音输入加写作方案之间做选择的专业写作者、记者、作者、顾问、市场人员与内容团队。
+- **根据G2的2026年分析，多数AI写作工具的评价者节省了时间，但大量写作的人未必如此。据厂商介绍，Grammarly侧重编辑，Jasper侧重生成。PromptQuorum于2026年12月23日读取了这些页面，没有做任何测试。**
+- 我应该为云端写作工具付费，还是自己搭建本地AI语音方案？
+- 据G2，AI写作助手评价中有88%提到整体节省了时间，但大量写作者往往因审核建议而失去这部分节省。Grammarly和Jasper等云端工具提供现成的编辑或生成功能，而Whisper加本地LLM的方案把处理放在你自己的电脑上，但需要配置。不少写作者会两者结合。PromptQuorum于2026年12月23日读取了这些资料，没有测试这些工具。
+- G2分析了2,771条评价（2026年1月1日至7月8日）：88%报告整体节省了时间，但在大量写作的12%中，审核工作往往会抵消这一点。
+- Grammarly表示语音输入在手机键盘上可用，并且需要联网；PromptQuorum在读取的页面中没有找到电脑端的语音输入。
+- Jasper定价页显示，Pro按年付费为每月59美元，按月付费为69美元；Grammarly页面显示Pro为每月12欧元。
+- GitHub上的Whisper README标明MIT许可证，turbo模型约需6GB显存；配置与维护由你自己负责。
+- 分工也是一种选择：日常草稿用云端工具，不能上传的资料用本地方案。
+- PromptQuorum于2026年12月23日读取了G2的分析以及各厂商的定价与支持页面。PromptQuorum没有测试任何工具。
+- G2（2,771条评价，2026年1月1日至7月8日）：88%的评价报告整体节省了时间，但在大量写作者（占购买者的12%）中，审核工作往往会抵消这一点。
+- Grammarly的定价页面涉及拼写、语法、语气和改写；Jasper被介绍为面向营销的生成式平台。两者处于写作流程的不同位置。
+- 据Grammarly支持页面，语音输入在iOS键盘和Android小组件上可用，并且需要联网；PromptQuorum没有找到电脑端的语音输入。
+- Jasper标明Pro按年付费为每月59美元（按月付费为69美元）；Sudowrite页面正文标明每月10美元、22美元和75美元；Grammarly页面显示Pro为每月12欧元。
+- 使用本地方案（Whisper加本地LLM），可以选择转写和改写在哪里运行，但配置、更新和硬件需要你自己准备。
+- 转写、改写、存储和同步是彼此独立的决定：本地转写之后，文字仍可能被发送到云端改写服务。
+- 混合分工是一个务实的选择：日常草稿用云端工具，不能上传的资料用本地方案。
+- G2对2,771条评价的分析如何看AI写作的生产力
+- G2于2026年7月31日发布了这项分析。它涵盖2026年1月1日至7月8日发布的2,771条AI写作助手评价；G2根据职位或评价内容把评价者分为普通用户和大量写作用户，并调查了四家厂商（Amplemarket、Conductor、Humantic AI和TextCortex AI）。G2的文章没有点名Grammarly、Jasper、Sudowrite或QuillBot，也没有比较云端与本地工具。
+- **发现1：谁在购买。** 据G2，12%的评价者是专业或大量写作者，88%是普通用户。G2指出，这与多数厂商的定位不同。
+- **发现2：节省时间与审核工作。** G2报告称，88%的评价表示购买者整体节省了更多时间。对于大量写作者，G2报告称审核AI建议的工作抵消了整体节省，不过他们在写作过程中同样节省了时间。G2调查的厂商报告称，80%至90%的AI生成内容需要人工审核。
+- **发现3：上下文。** G2的结论是，缩小差距的不是更快的生成，而是上下文：能与现有系统集成、理解品牌标准并把治理作为设计原则的工具。G2没有说明哪些产品做到了这一点。
+- G2的数据并不是说云端工具对专业人士不好，而是说生成速度并不够。哪个工具或本地方案能补上缺少的上下文，是PromptQuorum的解读，不是G2的发现。有用的问题是：你的写作流程有多少可以交出去，审核负担落在哪里。
+- Grammarly对比Jasper：编辑工具还是生成工具？
+- Grammarly定价页提供一个免费套餐，用于写出没有拼写和语法错误的文字，AI提示每月100次。Jasper的常见问题把它描述为专为营销打造的生成式平台。PromptQuorum读取的两篇独立对比文章（2026年1月18日的eesel和Speakwise）划出了同样的界线：Grammarly润色现有文字，Jasper创作新内容。eesel自己销售一款竞争的写作工具。
+- 表格使用各厂商自己的页面，读取于2026年12月23日。PromptQuorum没有测试这两款工具。
+- SOC 2 Type II报告（据Grammarly）
+- 据eesel，许多写作者两者都用：初稿用Jasper，终稿编辑用Grammarly。价格因国家和计费周期而异；Grammarly页面没有说明Pro的12欧元对应的计费周期。
+- “AI写作”并不是单一的产品类别。选择与你的工作流程匹配的类型，可以避免为用不到的功能付费。
+- **AI写作助手：**语法、改写、语气和编辑。本页示例：Grammarly、QuillBot。
+- **AI内容生成工具：**文章、营销文案、活动内容。示例：Jasper。
+- **AI创意写作助手：**小说、人物、场景。示例：Sudowrite。
+- **AI加语音流程：**语音输入、转写、AI编辑、成稿。云端和本地都可以实现。
+- **本地AI写作方案：**Whisper、本地LLM和本地编辑器；每一步在哪里运行由你选择。
+- G2的分析表明，与你的工作流程匹配比生成速度更重要。请把这张表当作起点；它反映的是PromptQuorum对厂商页面的读取，不是测试结果。
+- 以下套餐信息来自各厂商页面，读取于2026年12月23日。PromptQuorum没有测试这些工具。价格会变化，有些页面按国家或计费周期显示。
+- **[Grammarly](https://grammarly.com/desktop)** — 其定价页介绍了针对拼写、语法、语气和改写的写作辅助。据该页面（从德国读取），Free为0欧元，AI提示每月100次；Pro为12欧元，每位成员每月2,000次AI提示，目前提供0欧元的试用。页面没有说明计费周期，Grammarly按国家定价。
+- **[Jasper](https://jasper.ai/pricing)** — Jasper的常见问题把它描述为面向营销的生成式平台。据其定价页，Pro按月付费为每月69美元，按年付费为每月59美元，含1个席位、2个Brand Voice、5个知识资产和3个受众，并提供7天免费试用；Business为定制价格。Jasper表示价格以USD计，购买时换算。
+- **[Sudowrite](https://sudowrite.com)** — 其定价页正文列出Hobby & Student为每月10美元，Professional为22美元，Max为75美元，并提供无需信用卡的免费试用。页面有按月和按年的切换（“up to 50% off”）；PromptQuorum无法从正文判断这些金额对应哪种视图，页面内嵌的结构化数据列出了其他金额。购买前请自行查看页面。
+- **[QuillBot](https://quillbot.com)** — PromptQuorum于2026年12月23日无法读取quillbot.com（网站返回的是浏览器验证页面，而不是内容），因此本页没有列出QuillBot的套餐、限额或价格。请自行查看其当前套餐。
+- **想在付费之前先试一款编辑工具？** Grammarly的定价页提到了免费套餐。[免费开始使用Grammarly →](https://grammarly.com/desktop)
+- 套餐信息读取自各厂商页面，日期为2026年12月23日。价格、免费额度和计费周期会变化，也可能因国家而异；购买前请确认当前条款。
+- 关于语音AI的页面需要把语音输入和编辑分开。据Grammarly支持文章，语音输入在iOS的Grammarly键盘上可用；其产品页补充说Android的Grammarly小组件上有麦克风。Grammarly表示，说完后文字才会出现，需要联网，会去掉口头禅并加上标点，但不会改写句子。Grammarly还表示不存储语音输入的音频，也不用它训练模型。Grammarly在Business、Enterprise和Pro中的“voice”功能指的是写作风格，不是说话。
+- **Grammarly：**可在iPhone、iPad和Android上通过键盘或小组件语音输入；PromptQuorum在读取的页面中没有找到电脑端的语音输入。
+- **Jasper和Sudowrite：**PromptQuorum读取的定价页列出了写作功能，但没有语音输入功能。
+- **QuillBot：**PromptQuorum无法读取该网站，因此不对其语音输入作任何说明。
+- **本地方案：**Whisper是开源的语音转文字模型。其GitHub README为代码和权重标明MIT许可证，列出六种模型尺寸（small约2GB、medium约5GB、turbo约6GB、large约10GB显存），并指出准确度因语言而异。其分词器列出了包括日语和韩语在内的100种语言。GitHub显示最新版本为v20250625（2025年6月26日）。
+- PromptQuorum没有测试这些工具的语音输入。如果你需要在笔记本电脑上免提写作，付费前请确认该应用有麦克风功能。
+- “免费软件”不等于“免费工作流程”。本地方案可能需要安装软件、下载模型、配置硬件加速、管理模型版本、连接各个组件，并在模型变大时升级硬件。Whisper的README为turbo模型标注约6GB显存，这还没有算上用于改写的语言模型。
+- 对喜欢折腾的人来说，配置本身就是乐趣的一部分。对只想口述一篇文章的人来说，它可能变成干扰：你的时间也成了基础设施的一部分。
+- 转写和改写是两个独立的步骤。PromptQuorum读取的一篇Voicy博客文章（Voicy销售语音输入软件）指出，应用可能在笔记本电脑上转写，然后把文字发送到在线服务改写，所以第一步在本地并不意味着整个流程都在本地。请查看每一步在哪里运行、录音和草稿存放在哪里，以及是否在线同步。
+- 本地适合**不能上传资料**的情况：按你或雇主的规则，涉及机密调研或客户文件。
+- 本地适合**需要离线工作**的情况：出差、网络不稳定、偏远地区。
+- 本地适合**喜欢技术掌控**的人：已经在用Ollama或LM Studio。
+- 本地适合**想自己选模型、提示词和检索**的人。按显存档位选择模型，请参阅[适合创意写作的本地LLM](/zh/power-local-llm/best-local-llm-creative-writing)。
+- G2的分析并不是在云端和本地之间做选择。它报告普通写作者见效快、大量写作者有审核负担，并指出上下文与治理缩小了差距。PromptQuorum的解读是：分工可以在你的规则允许的地方获得云端的便利，在不允许的地方获得本地的掌控。
+- **云端工具适用于：**邮件、营销文案、非机密文章、日常编辑、团队协作。
+- **本地方案适用于：**机密调研、私人笔记、敏感文件、离线工作、实验、不能上传的资料。
+- 如果你已经在运行Ollama或LM Studio，增加一个写作流程可能只需要很少的额外配置；PromptQuorum没有测量过这一点。
+- Grammarly对比Jasper：哪个更适合AI写作？
+- 据它们自己的页面以及PromptQuorum读取的两篇独立对比文章（eesel、Speakwise），两者的功能不同。Grammarly的定价页涉及拼写、语法、语气和改写，免费套餐的AI提示为每月100次；Jasper被介绍为面向营销的生成式平台，Pro按年付费为每月59美元。据eesel，许多写作者两者都用。PromptQuorum于2026年12月23日读取了这些页面，没有测试任何一款工具。
+- 据Grammarly支持文章，语音输入在iOS的Grammarly键盘上可用，其产品页补充说Android的Grammarly小组件上有麦克风。Grammarly表示需要联网，并且不存储音频。PromptQuorum在2026年12月23日读取的页面中没有找到电脑端的语音输入。
+- Jasper和Grammarly会用我的数据训练AI模型吗？
+- Jasper定价页表示，Jasper不会用客户数据训练AI模型，并把数据存放在美国的数据中心。Grammarly的语音输入页面表示，语音输入的音频不会用于训练模型。PromptQuorum在2026年12月23日没有读取Grammarly关于键入文字的条款；请查看各厂商当前的隐私政策。
+- PromptQuorum没有测试过。本地方案同样可以在你的电脑上编辑和改写文字，但模型、提示词和检查都要自己准备。Grammarly的语言页面提到包含英语在内的23种语言的写作辅助，中文出现在文中翻译的语言列表中；本地模型的覆盖取决于你选的模型，Whisper的分词器则列出了用于转写的100种语言。
+- 据Grammarly语言页面，基础拼写和语法建议覆盖23种语言，包括德语和韩语，而高级建议和段落改写列出的是英语、西班牙语、法语、德语、葡萄牙语和意大利语。中文在该页面中只出现在文中翻译的列表里，而Grammarly支持文章把日语和中文列为建议语言，两个页面并不一致。阿拉伯语在两份列表中都没有出现。
+- 据Whisper README，small约需2GB显存，medium约5GB，turbo约6GB，代码和权重以MIT许可证发布。速度和准确度因语言和硬件而异。PromptQuorum没有测试这些数字；[在手机上构建本地语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)介绍了完整的方案。
+- G2的数据没有在云端与本地AI写作之间给出一个适合所有人的赢家：重要的是从想法到可发布文字的整个流程，包括审核。普通用户可能用轻量的编辑工具就够了，大量写作的人可能需要Jasper所提到的品牌与上下文功能，不能上传资料的人可以考虑本地方案。拿不准时，先试一个与你的流程匹配的套餐（Grammarly提到免费套餐，Jasper提到7天试用，Sudowrite提到免费试用），只有在上传规则或离线需求要求时才加上本地方案。PromptQuorum没有测试这些工具。
+- [G2，“The Truth About AI Writing Productivity”](https://learn.g2.com/ai-writing-productivity)，Brandon Summers-Miller，2026年7月31日；读取于2026年12月23日。2,771条评价，2026年1月1日至7月8日。
+- [Grammarly套餐](https://www.grammarly.com/plans)，读取于2026年12月23日（页面按德国提供，价格为欧元）。
+- [Grammarly：Introducing speech-to-text](https://support.grammarly.com/hc/en-us/articles/46245126716941-Introducing-speech-to-text)和[Grammarly语音输入产品页](https://www.grammarly.com/speech-to-text)，读取于2026年12月23日。
+- [Grammarly支持的语言](https://www.grammarly.com/languages)和[Grammarly支持：英语以外的语言](https://support.grammarly.com/hc/en-us/articles/115000090971-Does-Grammarly-support-languages-other-than-English)，读取于2026年12月23日。
+- [Jasper定价](https://www.jasper.ai/pricing)，读取于2026年12月23日。
+- [Sudowrite定价](https://sudowrite.com/pricing)，读取于2026年12月23日（页面正文；计费视图不明确）。
+- [quillbot.com](https://quillbot.com)在2026年12月23日返回浏览器验证页面，无法读取。
+- [GitHub上的OpenAI Whisper](https://github.com/openai/whisper)：README、分词器语言列表和发布页面，读取于2026年12月23日。
+- [Ollama](https://ollama.com/)，本页提到的本地模型运行工具。
+- [eesel，“Jasper AI vs Grammarly”](https://www.eesel.ai/blog/jasper-ai-vs-grammarly)（2026年1月18日）和[Speakwise，“Grammarly vs Jasper AI”](https://speakwiseapp.com/de/blog/grammarly-vs-jasper-ai)（德语版）：独立对比文章，读取于2026年12月23日。
+- [Voicy，云端与本地语音输入](https://usevoicy.com/ja/blog/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB-%E9%9F%B3%E5%A3%B0%E5%85%A5%E5%8A%9B-%E6%AF%94%E8%BC%83/)（日语），读取于2026年12月23日。
+- [在手机上构建本地语音助手：Whisper + 本地LLM](/zh/power-local-llm/voice-assistant-local-mobile-offline) — 带有真实性能数据的完整离线语音方案。
+- [适合创意写作的本地LLM（2026）](/zh/power-local-llm/best-local-llm-creative-writing) — 按显存档位划分的、适合小说与编辑的本地模型。
+- [2026年iPhone上的本地LLM应用](/zh/power-local-llm/best-local-llm-apps-iphone-2026) — 可在手机上语音输入的应用。
+- [2026年Android上的本地LLM应用](/zh/power-local-llm/best-local-llm-apps-android-2026) — 支持语音输入的Android替代方案。
+- [Loci AI点评：适用于iPhone、Android、iPad、Mac和Windows的离线AI](/zh/power-local-llm/loci-ai-review-offline-local-ai) — 注重隐私的语音与文本应用。
+- [本地LLM软件目录2026](/zh/directory) — 完整的工具目录。

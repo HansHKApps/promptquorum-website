@@ -196,6 +196,10 @@
     "src/lib/power-local-llm/articles/enterprise-rag-vector-database-deployment-guide-2026.ts": {
       "reason": "All dollar amounts are vendor-billed USD SaaS plan prices from Pinecone, Zilliz Cloud, Weaviate Cloud and Actian VectorAI DB pricing pages (USD only); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/voice-ai-writers-cloud-vs-local.ts": {
+      "reason": "All dollar amounts are vendor-billed USD SaaS prices read from the Jasper and Sudowrite pricing pages (Jasper states prices are in USD and converted at purchase); the Grammarly euro price is the vendor's own country price for Germany; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
