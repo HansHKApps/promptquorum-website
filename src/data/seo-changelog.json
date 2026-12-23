@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -136702,6 +136702,140 @@
     "baseline": {
       "position": 14.43,
       "impressions": 1250,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2bbf7af1-6764-4f18-a932-6477f6a9fd93",
+    "slug": "power-local-llm/voice-ai-writers-cloud-vs-local",
+    "date": "2026-12-23T17:18:20.425Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Best AI Writing Tools for Writers in 2026: Cloud vs. Local, Cost, Privacy & Productivity",
+        "new": "AI Writing Tools for Writers in 2026: Grammarly vs. Jasper vs. Local AI, Cost, Privacy and Dictation"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite and QuillBot vs local AI in 2026: G2-backed comparison of cost, privacy and productivity to decide what is worth paying for.",
+        "new": "Grammarly vs Jasper, plus Sudowrite, QuillBot and local Whisper: plan prices, dictation support and cloud vs local trade-offs from vendor pages and G2."
+      },
+      {
+        "field": "ar.title",
+        "old": "أفضل أدوات الكتابة بالذكاء الاصطناعي للكتّاب في 2026: السحابة مقابل التشغيل المحلي، التكلفة، الخصوصية، والإنتاجية",
+        "new": "أدوات الكتابة بالذكاء الاصطناعي للكتّاب 2026: Grammarly مقابل Jasper مقابل الذكاء الاصطناعي المحلي، التكلفة والخصوصية والإملاء الصوتي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أدوات الكتابة بالذكاء الاصطناعي 2026: السحابة والمحلي",
+        "new": "كتابة الذكاء الاصطناعي 2026: Grammarly وJasper والمحلي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Grammarly وJasper وSudowrite وQuillBot مقابل الذكاء الاصطناعي المحلي في 2026: مقارنة مدعومة ببيانات G2 للتكلفة والخصوصية والإنتاجية.",
+        "new": "مقارنة Grammarly وJasper مع Sudowrite وQuillBot وWhisper المحلي: أسعار الخطط والإملاء الصوتي والسحابي مقابل المحلي، بحسب صفحات الشركات وتحليل G2."
+      },
+      {
+        "field": "de.title",
+        "old": "Die besten KI-Schreibtools für Autoren 2026: Cloud vs. lokal – Kosten, Datenschutz und Produktivität",
+        "new": "KI-Schreibtools für Autoren 2026: Grammarly vs. Jasper vs. lokale KI, Kosten, Datenschutz und Diktat"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite und QuillBot vs. lokale KI 2026: G2-gestützter Vergleich von Kosten, Datenschutz und Produktivität für Ihre Kaufentscheidung.",
+        "new": "Grammarly vs. Jasper, Sudowrite, QuillBot und lokales Whisper: Tarifpreise, Diktat-Unterstützung und Cloud-vs.-lokal-Abwägungen laut Anbieterseiten."
+      },
+      {
+        "field": "es.title",
+        "old": "Las mejores herramientas de escritura con IA para escritores en 2026: nube vs. local, costo, privacidad y productividad",
+        "new": "Herramientas de escritura con IA para escritores en 2026: Grammarly vs. Jasper vs. IA local, costo, privacidad y dictado"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite y QuillBot frente a la IA local en 2026: comparativa basada en G2 de costes, privacidad y productividad para decidir.",
+        "new": "Grammarly vs Jasper, además de Sudowrite, QuillBot y Whisper local: precios de planes, dictado y nube frente a local, según páginas de proveedores y G2."
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleurs outils d\\'écriture IA pour rédacteurs en 2026 : cloud vs local, coût, confidentialité et productivité",
+        "new": "Outils d\\'écriture IA pour rédacteurs en 2026 : Grammarly vs Jasper vs IA locale, coût, confidentialité et dictée"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite et QuillBot face à l’IA locale en 2026 : comparatif appuyé sur G2 des coûts, de la confidentialité et de la productivité.",
+        "new": "Grammarly vs Jasper, Sudowrite, QuillBot et Whisper en local : tarifs, dictée vocale et compromis cloud ou local, d\\'après les pages des éditeurs et G2."
+      },
+      {
+        "field": "ja.title",
+        "old": "2026年ライター向けAI執筆ツール比較：クラウドvs.ローカル、コスト・プライバシー・生産性",
+        "new": "ライター向けAI執筆ツール2026:Grammarly対Jasper対ローカルAI、料金・プライバシー・音声入力"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "AI執筆ツール2026：Grammarly vsローカル",
+        "new": "AI執筆2026:Grammarly対Jasper対ローカル"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年のAI執筆ツール：Grammarly・Jasper・Sudowrite・QuillBotとローカルAIをG2データでコスト・プライバシー・生産性から比較します。",
+        "new": "GrammarlyとJasper、Sudowrite、QuillBot、ローカルWhisperの料金プラン、音声入力、クラウドとローカルの違いを、各社ページとG2の分析から整理します。"
+      },
+      {
+        "field": "ko.title",
+        "old": "2026년 작가를 위한 최고의 AI 글쓰기 도구: 클라우드 vs. 로컬, 비용, 개인정보 보호, 생산성",
+        "new": "작가를 위한 AI 글쓰기 도구 2026: Grammarly vs. Jasper vs. 로컬 AI, 비용, 개인정보, 음성 입력"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "AI 글쓰기 도구 2026: Grammarly vs 로컬",
+        "new": "AI 글쓰기 2026: Grammarly vs Jasper vs 로컬"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 AI 글쓰기 도구: Grammarly, Jasper, Sudowrite, QuillBot과 로컬 AI를 G2 데이터로 비용·개인정보·생산성 면에서 비교합니다.",
+        "new": "Grammarly와 Jasper, Sudowrite, QuillBot, 로컬 Whisper의 요금제, 음성 입력, 클라우드와 로컬의 차이를 각 공급업체 페이지와 G2 분석으로 정리했습니다."
+      },
+      {
+        "field": "pt.title",
+        "old": "Melhores Ferramentas de IA para Escrita em 2026: Nuvem vs. Local, Custo, Privacidade e Produtividade",
+        "new": "Ferramentas de escrita com IA para escritores em 2026: Grammarly vs. Jasper vs. IA local, custo, privacidade e ditado"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Grammarly, Jasper, Sudowrite e QuillBot vs IA local em 2026: comparação baseada no G2 de custo, privacidade e produtividade para decidir o que pagar.",
+        "new": "Grammarly vs Jasper, além de Sudowrite, QuillBot e Whisper local: preços de planos, ditado e nuvem versus local, segundo páginas de fornecedores e G2."
+      },
+      {
+        "field": "zh.title",
+        "old": "2026年最佳AI写作工具:云端与本地对比、成本、隐私与效率",
+        "new": "写作者的AI写作工具2026：Grammarly对比Jasper对比本地AI，成本、隐私与语音输入"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "AI写作工具2026：Grammarly、Jasper与本地方案",
+        "new": "AI写作2026：Grammarly、Jasper与本地AI对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年最佳AI写作工具:Grammarly、Jasper、Sudowrite、QuillBot对比本地AI。基于G2数据的成本、隐私与效率对比,帮你判断哪款值得付费。",
+        "new": "对比Grammarly与Jasper，并涵盖Sudowrite、QuillBot和本地Whisper：依据厂商页面与G2分析，梳理套餐价格、语音输入，以及云端与本地的取舍。"
+      }
+    ],
+    "reason": "Full refresh from G2 analysis and vendor pages read 23 December 2026; new Grammarly vs Jasper, dictation and FAQ sections; attributed prices; 9 localized heroes",
+    "queries": [
+      "grammarly vs jasper for ai writing",
+      "grammarly business vs jasper for teams",
+      "which is better: jasper vs. grammarly",
+      "based on reviews jasper vs. grammarly",
+      "grammarly vs jasper ai",
+      "jasper ai vs grammarly"
+    ],
+    "baseline": {
+      "position": 7.89,
+      "impressions": 331,
       "clicks": 0,
       "ctr": 0,
       "period": "28d to 2026-12-23"
