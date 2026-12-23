@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -137507,6 +137507,201 @@
       "impressions": 331,
       "clicks": 0,
       "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "62375638-d6c4-4736-bd30-74d284c1d485",
+    "slug": "power-local-llm/local-llm-knowledge-retrieval-compared",
+    "date": "2026-12-23T17:53:35.121Z",
+    "fields": [
+      {
+        "field": "es.title",
+        "old": "Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda",
+        "new": "Herramientas locales de recuperación comparadas (2026): RAG, documentos, bases vectoriales, notas y búsqueda"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地RAG、文档对话与向量数据库对比2026",
+        "new": "本地RAG、文档对话与向量数据库工具对比2026"
+      },
+      {
+        "field": "pt.title",
+        "old": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca",
+        "new": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, documentos, bancos vetoriais, notas e busca"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 RAG·문서 채팅·벡터 DB 비교 2026",
+        "new": "로컬 RAG·문서 채팅·벡터 DB 도구 비교 2026"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead and metas rewritten to budget in 9 locales, quiet GitHub projects list, retrieval basics, license section, attributed claims, new FAQs",
+    "queries": [
+      "custom rag vs packaged tools",
+      "graphrag alternatives for complex regulatory documents",
+      "best local llm for document analysis",
+      "best vector database for llamaindex rag applications",
+      "open source rag chat ui with search integration",
+      "best sota self-hosted knowledge graph graphrag service",
+      "ragチャットボット 導入 比較",
+      "ローカル rag"
+    ],
+    "baseline": {
+      "position": 25.03,
+      "impressions": 616,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "633ca7de-1b14-4ac1-babc-96f8f64a1dbb",
+    "slug": "power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim",
+    "date": "2026-12-23T18:19:21.359Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama for enterprise LLM inference: multi-GPU, Kubernetes, licensing cost, and why TGI is now in maintenance mode.",
+        "new": "vLLM, TGI, NVIDIA NIM and Ollama compared for enterprise LLM inference: multi-GPU, Kubernetes, licensing, vLLM alternatives and TGI maintenance mode."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama für Enterprise-Inferenz: Multi-GPU-Betrieb, Kubernetes, Lizenzkosten und warum TGI jetzt im Wartungsmodus ist.",
+        "new": "vLLM, TGI, NVIDIA NIM und Ollama im Vergleich für Enterprise-LLM-Inferenz: Multi-GPU, Kubernetes, Lizenzierung, vLLM-Alternativen und TGI im Wartungsmodus."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence en entreprise : multi-GPU, Kubernetes, coût des licences et pourquoi TGI est en mode maintenance.",
+        "new": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence LLM en entreprise : multi-GPU, Kubernetes, licences, alternatives à vLLM et TGI en maintenance."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia empresarial: multi-GPU, Kubernetes, coste de licencias y por qué TGI está en modo de mantenimiento.",
+        "new": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia LLM empresarial: multi-GPU, Kubernetes, licencias, alternativas a vLLM y TGI en mantenimiento."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM e Ollama para inferência corporativa: multi-GPU, Kubernetes, custo de licenças e por que o TGI está em modo de manutenção.",
+        "new": "vLLM, TGI, NVIDIA NIM e Ollama para inferência LLM empresarial: multi-GPU, Kubernetes, licenciamento, alternativas ao vLLM e TGI em manutenção."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM、Ollamaをエンタープライズ推論で比較。マルチGPU、Kubernetes、ライセンス費用、TGIがメンテナンスモードである理由。",
+        "new": "vLLM、TGI、NVIDIA NIM、Ollamaを企業向けLLM推論で比較。マルチGPU、Kubernetes、ライセンス、vLLMの代替、メンテナンスモードのTGI。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业推理对比：多 GPU、Kubernetes、许可成本，以及 TGI 为何进入维护模式。",
+        "new": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业级 LLM 推理对比：多 GPU、Kubernetes、许可、vLLM 替代方案与维护模式的 TGI。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة vLLM وTGI وNVIDIA NIM وOllama للاستدلال المؤسسي: عدة GPU وKubernetes وتكلفة التراخيص ولماذا دخل TGI وضع الصيانة.",
+        "new": "مقارنة vLLM وTGI وNVIDIA NIM وOllama لاستدلال LLM في المؤسسات: عدة GPU وKubernetes والترخيص وبدائل vLLM وTGI في وضع الصيانة."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "엔터프라이즈 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스 비용, TGI가 유지보수 모드인 이유.",
+        "new": "엔터프라이즈 LLM 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스, vLLM 대안, 유지보수 모드의 TGI."
+      }
+    ],
+    "reason": "Refresh: attributed vendor claims, vLLM alternatives (SGLang, Red Hat AI Inference) and TGI maintenance mode in meta description, all 9 locales",
+    "queries": [
+      "vllm vs tgi",
+      "nvidia nim vs vllm",
+      "tgi vs vllm",
+      "enterprise llm inference",
+      "vllm alternatives"
+    ],
+    "baseline": {
+      "position": 12.05,
+      "impressions": 1478,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "64901aea-044c-40c3-a4f8-f223405c33de",
+    "slug": "power-local-llm/local-multimodal-pipeline-voice-vision-text",
+    "date": "2026-12-23T17:55:33.873Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision, and Text Models Offline",
+        "new": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision and Text Offline"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Run a GPT-4V alternative fully on-device in 2026: whisper.cpp, Gemma 4, Qwen3-VL, Ollama and Piper TTS. Full Python orchestrator, no cloud.",
+        "new": "Build an on-device alternative to GPT-4V in 2026: whisper.cpp, Gemma 4, Qwen3-VL, Ollama and Piper TTS, with sizes, hardware tiers and Python code."
+      },
+      {
+        "field": "de.title",
+        "old": "Lokale multimodale KI-Pipeline 2026: Sprache, Vision und Text-Modelle offline kombinieren",
+        "new": "Lokale multimodale KI-Pipeline 2026: Sprache, Bild und Text offline kombinieren"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale multimodale KI-Pipeline 2026: whisper.cpp (Sprache), Gemma 4 E4B (Vision), Ollama (Text) und Piper TTS. Architektur, Hardware-Tiers und Code. Offline.",
+        "new": "On-Device-Alternative zu GPT-4V 2026 aufbauen: whisper.cpp, Gemma 4, Qwen3-VL, Ollama und Piper TTS, mit Modellgrößen, Hardware-Stufen und Python-Code."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Construire un pipeline IA multimodal local en 2026 : whisper.cpp pour la saisie vocale, Gemma 4 E4B pour la vision, Ollama pour le raisonnement textuel, Piper TTS pour la sortie vocale. Architecture, niveaux matériels, cas d\\'usage et code Python de l\\'orchestrateur. Entièrement hors ligne.",
+        "new": "Construire en 2026 une alternative locale à GPT-4V : whisper.cpp, Gemma 4, Qwen3-VL, Ollama et Piper TTS, avec tailles, niveaux de matériel et code Python."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルマルチモーダルAIパイプライン2026：音声+ビジョン+テキストをオフラインで",
+        "new": "ローカルマルチモーダルAI 2026：音声・画像・テキスト"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年にローカルマルチモーダルAIパイプラインを構築：音声入力にwhisper.cpp、ビジョンにGemma 4 E4B、テキスト推論にOllama、音声出力にPiper TTS。アーキテクチャ、ハードウェア階層、ユースケース、Pythonオーケストレーターコード。完全オフライン対応。",
+        "new": "2026年版GPT-4Vのオンデバイス代替を構築：whisper.cpp、Gemma 4、Qwen3-VL、Ollama、Piper TTS。モデルサイズ、ハードウェア階層、Pythonコード付き。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年构建本地多模态AI流水线：语音输入用whisper.cpp，视觉用Gemma 4 E4B，文本推理用Ollama，语音输出用Piper TTS。包含架构设计、硬件配置层级、使用场景和Python编排器代码。完全离线运行。",
+        "new": "2026年搭建GPT-4V的设备端替代方案：whisper.cpp、Gemma 4、Qwen3-VL、Ollama 和 Piper TTS，附模型大小、硬件层级和 Python 代码。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Ejecuta IA de voz, visión y texto en local en 2026 con whisper.cpp, Gemma 4 E4B, Ollama y Piper TTS. Orquestador Python completo, sin nube ni claves de API.",
+        "new": "Construye en 2026 una alternativa local a GPT-4V: whisper.cpp, Gemma 4, Qwen3-VL, Ollama y Piper TTS, con tamaños, niveles de hardware y código Python."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Rode IA de voz, visão e texto localmente em 2026 com whisper.cpp, Gemma 4 E4B, Ollama e Piper TTS. Orquestrador Python completo, sem nuvem nem chaves de API.",
+        "new": "Monte em 2026 uma alternativa local ao GPT-4V: whisper.cpp, Gemma 4, Qwen3-VL, Ollama e Piper TTS, com tamanhos, níveis de hardware e código Python."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "خط أنابيب بدون اتصال: whisper.cpp للصوت وGemma 4 E4B للرؤية وOllama للنص وPiper TTS للإخراج. منسِّق Python غير متزامن مع 5 حالات استخدام عملية محلية.",
+        "new": "ابنِ في 2026 بديلًا محليًا لـ GPT-4V: whisper.cpp وGemma 4 وQwen3-VL وOllama وPiper TTS، مع أحجام النماذج ومستويات الأجهزة وشيفرة Python."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 whisper.cpp, Gemma 4 E4B, Ollama, Piper TTS로 음성·비전·텍스트 AI를 로컬에서 실행하세요. 완전한 Python 오케스트레이터 코드 포함, 클라우드나 API 키 불필요.",
+        "new": "2026년 GPT-4V의 온디바이스 대안 구축: whisper.cpp, Gemma 4, Qwen3-VL, Ollama, Piper TTS. 모델 크기, 하드웨어 등급, Python 코드 포함."
+      }
+    ],
+    "reason": "full refresh: sourced sizes, prices, hardware tiers; data-free meta review (GSC too sparse per locale); EN/DE titles shortened for mobile first screen",
+    "queries": [
+      "how to use llm with computer vision pipeline",
+      "i want to build a proactive ai assistant that continuously understands live camera and microphone input",
+      "best realtime voice and video understanding models for edge devices?"
+    ],
+    "baseline": {
+      "position": 12.3,
+      "impressions": 580,
+      "clicks": 2,
+      "ctr": 0.0034482758620689655,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null

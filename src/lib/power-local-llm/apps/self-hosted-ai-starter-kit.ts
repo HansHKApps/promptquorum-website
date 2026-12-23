@@ -40,10 +40,9 @@ export const app: ToolRecord = {
   // apiServer confirmed via n8n's own REST API, exposed on every self-hosted n8n instance the kit bundles: https://docs.n8n.io/connect/n8n-api/
   compare: { visualBuilder: true, localLlm: true, agents: true, multiVector: false, dockerDeploy: true, apiServer: true, ollama: true },
   lastVerifiedDate: '2026-12-22',
-  // 2026-07-23 = latest commit on the default branch (README link fix only; the compose file last changed 2026-01-06). Re-read 2026-12-22 via the GitHub API: main is unchanged since then.
-  // Not counted on purpose: the 2026-10-12 push to the unmerged side branch mlupton/add-updated-starter-kit, and the v2 rewrite on the unmerged branch self-hosted-ai-starter-kit-next (32 commits ahead of main, first 2026-11-12, last 2026-12-05, checked 2026-12-22). Neither is what `git clone` checks out; both are described on the review page. If n8n merges v2 into main, set this to the merge date and clear the stale warning. No releases or tags exist (re-checked 2026-12-22).
-  lastUpstreamUpdate: '2026-07-23',
-  lastUpstreamUpdateSource: 'https://github.com/n8n-io/self-hosted-ai-starter-kit/commits/main',
+  // 2026-12-05 = pushed_at (any branch) read via the GitHub API on 2026-12-23: push to the unmerged branch self-hosted-ai-starter-kit-next (v2 rewrite, open PR #154). Method (all tiles): later of latest release and latest push to any branch; no GitHub Releases or tags exist. Default branch `main` last commit 2026-07-23 (README link fix only; the compose file last changed 2026-01-06); the v2 branch is not what `git clone` checks out and is described on the review page.
+  lastUpstreamUpdate: '2026-12-05',
+  lastUpstreamUpdateSource: 'https://github.com/n8n-io/self-hosted-ai-starter-kit',
   installEffort: 'terminal-setup',
   installEvidence: 'github.com/n8n-io/self-hosted-ai-starter-kit (main branch) checked 2026-12-22: no GitHub Releases or tags and no binary installer; the README install is git clone, cp .env.example .env, then docker compose --profile cpu|gpu-nvidia|gpu-amd up (Docker and Docker Compose required); n8n docs (docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit) label the kit for testing only',
 }
