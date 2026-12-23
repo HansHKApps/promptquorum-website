@@ -1021,6 +1021,7 @@ const HUB_THEMES: Array<{
       'opencode-review',
       'aichat-review',
       'aider-review',
+      'terax-review',
       'pr-agent-review',
       'openqodex-review',
       'blackbox-ai-cli-review',
