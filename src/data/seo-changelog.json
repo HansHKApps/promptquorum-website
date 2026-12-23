@@ -135060,5 +135060,113 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "48c31fed-f5d6-4c0b-ad7e-bdb73a666645",
+    "slug": "power-local-llm/reactive-resume-review",
+    "date": "2026-12-23T14:59:14.705Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Reactive Resume review: free MIT-licensed resume and cover-letter builder with PDF, Word and Markdown export, an optional AI assistant and self-hosting.",
+        "new": "Reactive Resume review from its README, docs and privacy policy: MIT resume builder, Docker self-hosting, ATS checker, optional AI. Not hands-on tested."
+      },
+      {
+        "field": "de.title",
+        "old": "Reactive Resume Review: Kostenloser Open-Source-Lebenslauf-Baukasten",
+        "new": "Reactive Resume Rezension: Kostenloser Open-Source-Lebenslauf-Baukasten"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Reactive Resume Review: Open-Source-Lebenslauf-Tool",
+        "new": "Reactive Resume Rezension: Open-Source-Lebenslauf-Tool"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Reactive Resume Review: kostenloser Lebenslauf-Baukasten unter MIT-Lizenz mit PDF-, Word- und Markdown-Export, optionaler KI und Self-Hosting.",
+        "new": "Reactive Resume Rezension nach README, Doku und Datenschutzerklärung: MIT-Lebenslauf-Tool, Docker-Self-Hosting, ATS-Checker, optionale KI. Nicht getestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Reactive Resume : créateur de CV gratuit et open source",
+        "new": "Avis sur Reactive Resume : créateur de CV gratuit et open source"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Reactive Resume : créateur de CV open source",
+        "new": "Avis sur Reactive Resume : créateur de CV open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Reactive Resume : créateur de CV et de lettres gratuit sous licence MIT, export PDF, Word et Markdown, assistant IA optionnel et auto-hébergement.",
+        "new": "Avis sur Reactive Resume d\\'après son README, sa doc et sa politique de confidentialité : CV MIT, Docker, vérificateur ATS, IA facultative. Non testé."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Reactive Resumeのレビュー。MITライセンスの無料履歴書・カバーレター作成ツール。PDF・Word・Markdown出力、任意のAI、セルフホストに対応。",
+        "new": "Reactive ResumeのレビューをREADME・ドキュメント・プライバシーポリシーから作成。MITの履歴書作成ツール、Docker、ATSチェッカー、任意のAI。実際には試していません。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Reactive Resume 评测：免费开源的简历制作工具",
+        "new": "Reactive Resume 点评：免费开源的简历制作工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Reactive Resume 评测：免费开源的简历制作工具",
+        "new": "Reactive Resume 点评：免费开源的简历制作工具"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Reactive Resume 评测：MIT 许可的免费简历与求职信制作工具，支持 PDF、Word、Markdown 导出，提供可选 AI 助手和自托管。",
+        "new": "Reactive Resume 点评：依据 README、文档和隐私政策，介绍 MIT 许可的简历制作工具、Docker 自托管、ATS 检查器与可选 AI。PromptQuorum 未实测。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Reactive Resume: creador de CV gratuito con licencia MIT, exportación a PDF, Word y Markdown, asistente de IA opcional y autoalojamiento.",
+        "new": "Reseña de Reactive Resume según su README, docs y política de privacidad: creador de CV MIT, Docker, comprobador ATS, IA opcional. Sin probar."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Reactive Resume: criador de currículos gratuito sob licença MIT, com exportação em PDF, Word e Markdown, IA opcional e auto-hospedagem.",
+        "new": "Análise do Reactive Resume pelo README, docs e política de privacidade: criador de CV com licença MIT, Docker, verificador ATS, IA opcional. Não testado."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Reactive Resume: أداة مجانية مفتوحة المصدر لإنشاء السيرة الذاتية",
+        "new": "مراجعة Reactive Resume — أداة مجانية مفتوحة المصدر لإنشاء السيرة الذاتية"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Reactive Resume: أداة سيرة ذاتية مفتوحة المصدر",
+        "new": "مراجعة Reactive Resume — أداة سيرة ذاتية مفتوحة المصدر"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Reactive Resume: أداة مجانية برخصة MIT لإنشاء السيرة الذاتية مع تصدير PDF وWord وMarkdown ومساعد ذكاء اصطناعي اختياري واستضافة ذاتية.",
+        "new": "مراجعة Reactive Resume من README والوثائق وسياسة الخصوصية: سيرة ذاتية برخصة MIT، استضافة Docker، فاحص ATS، ذكاء اصطناعي اختياري. لم تُجرَّب."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Reactive Resume 리뷰: MIT 라이선스의 무료 이력서·자기소개서 작성 도구. PDF·Word·Markdown 내보내기, 선택형 AI, 셀프 호스팅 지원.",
+        "new": "Reactive Resume 리뷰: README·문서·개인정보처리방침 기준 MIT 이력서 도구, Docker 셀프 호스팅, ATS 검사기, 선택형 AI. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Page refresh batch 6: read-form attributions, v6.1.3 facts, meta rewritten (README/docs/privacy, Docker, ATS checker, optional AI), FR/DE/ZH titles to Avis sur/Rezension/点评, new FAQs (data sale, ATS score, non-Latin scripts)",
+    "queries": [
+      "reactive resume",
+      "rxresu.me",
+      "reactive resume github",
+      "reactive resume docker",
+      "reactive cv"
+    ],
+    "baseline": {
+      "position": 7.36,
+      "impressions": 899,
+      "clicks": 2,
+      "ctr": 0.002224694104560623,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
