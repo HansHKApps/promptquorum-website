@@ -20,14 +20,14 @@ const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([
 
 const L = {
   en: { hl: ['Terms read from provider pages', 'Cursor: no public program found', 'Compare duration, not only percent'], footer: 'PromptQuorum Guide' },
-  de: { hl: ['Konditionen von Anbieterseiten gelesen', 'Cursor: kein öffentliches Programm', 'Laufzeit vergleichen, nicht nur Prozent'], footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Conditions lues sur les pages officielles', 'Cursor : aucun programme public', 'Comparer la durée, pas que le taux'], footer: 'Guide PromptQuorum' },
-  es: { hl: ['Condiciones leídas en páginas oficiales', 'Cursor: sin programa público', 'Compara duración, no solo porcentaje'], footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['各社ページの条件を読み取り', 'Cursorは公開プログラムなし', '料率より期間も比べる'], footer: 'PromptQuorumガイド' },
+  de: { hl: ['Konditionen von Anbieterseiten gelesen', 'Cursor: kein Programm gefunden', 'Laufzeit vergleichen, nicht nur Prozent'], footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Conditions lues sur les pages officielles', 'Cursor : aucun programme trouvé', 'Comparer la durée, pas que le taux'], footer: 'Guide PromptQuorum' },
+  es: { hl: ['Condiciones leídas en páginas oficiales', 'Cursor: ningún programa hallado', 'Compara duración, no solo porcentaje'], footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['各社ページの条件を読み取り', 'Cursor：公開プログラム未確認', '料率より期間も比べる'], footer: 'PromptQuorumガイド' },
   zh: { hl: ['读取各提供方页面条款', 'Cursor：未找到公开计划', '不只比百分比，也比期限'], footer: 'PromptQuorum 指南' },
-  pt: { hl: ['Condições lidas nas páginas oficiais', 'Cursor: sem programa público', 'Compare duração, não só porcentagem'], footer: 'Guia PromptQuorum' },
-  ar: { hl: ['شروط قُرئت من صفحات الجهات', 'Cursor — لا برنامج علني', 'قارن المدة لا النسبة فقط'], footer: 'دليل PromptQuorum' },
-  ko: { hl: ['업체 페이지 조건을 읽음', 'Cursor: 공개 프로그램 없음', '비율보다 기간도 비교'], footer: 'PromptQuorum 가이드' },
+  pt: { hl: ['Condições lidas nas páginas oficiais', 'Cursor: nenhum programa encontrado', 'Compare duração, não só porcentagem'], footer: 'Guia PromptQuorum' },
+  ar: { hl: ['شروط قُرئت من صفحات الجهات', 'Cursor — لم يُعثر على برنامج علني', 'قارن المدة لا النسبة فقط'], footer: 'دليل PromptQuorum' },
+  ko: { hl: ['업체 페이지 조건을 읽음', 'Cursor: 공개 프로그램 못 찾음', '비율보다 기간도 비교'], footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0

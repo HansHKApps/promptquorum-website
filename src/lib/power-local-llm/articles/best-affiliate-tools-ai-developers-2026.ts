@@ -29,13 +29,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Coursera affiliate commission',
       'AI developer monetization',
     ],
-    leadAnswerBlock: 'PromptQuorum read the affiliate pages of Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai and Amazon Associates on 23 December 2026; NordVPN refused access. Cursor and v0/Vercel state no commission amounts. No program was tested.',
+    leadAnswerBlock: 'PromptQuorum read the affiliate pages of Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai and Amazon Associates on 23 December 2026; NordVPN returned an access error (403). Cursor and v0/Vercel state no commission amounts. No program was tested.',
     quickAnswerTop: {
       en: {
         question: 'Which affiliate programs pay the most for AI developer traffic?',
         answer: 'According to the pages PromptQuorum read on 23 December 2026, DataCamp lists 15–20% on yearly plans and 50–80% of the first month on monthly plans, Coursera 15–45%, Runpod 10% cash for 6 months after 25 paying referrals, DigitalOcean 10% of monthly spend for 12 months and Vast.ai 3% in credits for the lifetime of an account. NordVPN\'s page could not be opened; search-result excerpts of it list 100% on the one-month offer, 40% on one- and two-year offers and 30% on renewals. A headline percentage says little without the duration and the rules for what counts as a sale.',
         bullets: [
-          'NordVPN: page not readable (access refused); excerpts list 100% on the one-month offer, 40% on 1–2-year offers, 30% on renewals',
+          'NordVPN: page not readable (access error 403); excerpts list 100% on the one-month offer, 40% on 1–2-year offers, 30% on renewals',
           'Coursera: 15–45% baseline on eligible purchases within 30 days of a click; monthly subscriptions pay on the first month only',
           'DataCamp: 15–20% of yearly plans, 50–80% of the first month on monthly plans; credit for sign-ups within 7–30 days',
           'Runpod: 10% cash for 6 months after 25 paying referrals; the referral program pays 5% (Serverless) or 3% (Pods) in credits for 6 months',
@@ -67,11 +67,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'You link to a product with your tracking link and, if the program\'s rules are met, earn a share when readers sign up or buy; duration, cookie length and what counts as a sale differ by program.' },
         ],
         items: [
-          'NordVPN: access refused; excerpts list 100%, 40% and 30% by plan',
+          'NordVPN: access error (403); excerpts list 100%, 40% and 30% by plan',
           'Coursera: 15–45% baseline within 30 days of a click; monthly subscriptions pay on the first month only',
           'DataCamp: 15–20% of yearly plans, 50–80% of the first month on monthly plans; credit within 7–30 days',
           'Runpod: 10% cash for 6 months after 25 paying referrals; 90-day cookie; the referral program pays credits',
-          'DigitalOcean: 10% of monthly spend for 12 months, via CJ',
+          'DigitalOcean: 10% of monthly spend for 12 months; sign-up network CJ or Awin (the page shows both)',
           'Vast.ai: 3% referral credits for the account lifetime, 75% cash-out',
           'Amazon Associates (US): 2.50% for PC components, 4.00% for other categories; 24-hour session',
           'Cursor and v0/Vercel: no public commission amounts found',
@@ -87,7 +87,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 100% or 40% on New Sales, 30% on Renewals (Excerpts)',
-            content: 'PromptQuorum could not open NordVPN\'s affiliate page on 23 December 2026 because the server refused access. Search-result excerpts of the page state 100% for new sign-ups on the one-month offer, 40% on one- and two-year offers and 30% on renewals. The sign-in page at [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), which PromptQuorum could read, states no rates, cookie period or payout terms, so those are unverified. A percentage on a one-month plan applies to a small purchase.',
+            content: 'PromptQuorum could not open NordVPN\'s affiliate page on 23 December 2026 because the server returned an access error (403) to PromptQuorum\'s automated request. Search-result excerpts of the page state 100% for new sign-ups on the one-month offer, 40% on one- and two-year offers and 30% on renewals. The sign-in page at [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), which PromptQuorum could read, states no rates, cookie period or payout terms, so those are unverified. A percentage on a one-month plan applies to a small purchase.',
             steps: [
               'Read the current terms on NordVPN\'s affiliate program page before applying',
               'Apply through the portal at [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)',
@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 10% Cash After 25 Paying Referrals; Credits Before',
-            content: 'According to [Runpod\'s documentation](https://docs.runpod.io/accounts-billing/referrals), read on 23 December 2026, the referral program pays 5% of Serverless spend and 3% of Pod spend as Runpod credits for the first 6 months; users referred before June 2025 are paid without a time limit. A referral qualifies only if the user signs up with Google SSO, is new to Runpod and loads at least $10. The affiliate tier pays 10% cash on referral spend for the first 6 months, requires 25 paying referred users and cannot be reversed once chosen. Runpod\'s [PartnerStack page](https://runpod.partnerstack.com/) states a 90-day cookie, payout by PayPal or Stripe and payment the month after a commission is earned.',
+            content: 'According to [Runpod\'s documentation](https://docs.runpod.io/accounts-billing/referrals), read on 23 December 2026, the referral program pays 5% of Serverless spend and 3% of Pod spend as Runpod credits for the first 6 months; users referred before June 2025 are paid without a time limit (the documentation names two cut-off dates, 16 June and 26 June 2025). A referral qualifies only if the user signs up with Google SSO, is new to Runpod and loads at least $10. The affiliate tier pays 10% cash on referral spend for the first 6 months, requires 25 paying referred users and cannot be reversed once chosen. Runpod\'s [PartnerStack page](https://runpod.partnerstack.com/) states a 90-day cookie, payout by PayPal or Stripe and payment the month after a commission is earned.',
           },
         ],
         affiliateLinks: [
@@ -139,7 +139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Retail programs pay a small percentage of a large order, which suits reviews of developer equipment such as GPUs, RAM and NAS drives. In the US standard fee table, read on 23 December 2026, "PC, PC Components" pay 2.50% and "All Other Categories" 4.00%, so a 100-dollar order of PC components earns 2.50 dollars before returns and exclusions. For GPU cloud, see the [cloud GPU provider comparison](/power-local-llm/best-cloud-gpu-providers) and the [Runpod review](/power-local-llm/runpod-review).',
         items: [
           'Amazon Associates (US): per Amazon\'s [fee table](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ), 2.50% for "PC, PC Components" and 4.00% for all other categories. Amazon\'s [policies](https://affiliate-program.amazon.com/help/operating/policies) end a session 24 hours after the click; items added to the cart count if ordered within 89 days. Amazon requires the statement "As an Amazon Associate I earn from qualifying purchases."',
-          'Newegg: PromptQuorum could not read Newegg\'s affiliate page (access refused on 23 December 2026). Third-party directories list rates between about 0.5% and 2% and a 7-day cookie; none could be confirmed, so check the rate in the program dashboard.',
+          'Newegg: PromptQuorum could not read Newegg\'s affiliate page (it returned an access error (403) on 23 December 2026). The rate and cookie period are unknown, so check the rate in the program dashboard.',
         ],
         note: 'Amazon runs separate programs per country; its help page lists 23 country sites, including Germany, France and Japan, and the rate tables differ.',
         affiliateLinks: [
@@ -154,7 +154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 10% of Monthly Spend for 12 Months',
-            content: 'According to [DigitalOcean\'s affiliate page](https://www.digitalocean.com/affiliates), an affiliate who refers a new paying user receives 10% commission each month for a year on that user\'s monthly spend. Sign-up runs through CJ (Commission Junction), and the page says top affiliate partners get additional commissions and payouts. DigitalOcean lists GPU Droplets among its products.',
+            content: 'According to [DigitalOcean\'s affiliate page](https://www.digitalocean.com/affiliates), an affiliate who refers a new paying user receives 10% commission each month for a year on that user\'s monthly spend. The page text says sign-up runs through CJ (Commission Junction), but both "Become an affiliate" buttons link to Awin; check which network applies before applying. The page also says top affiliate partners get additional commissions and payouts. DigitalOcean lists GPU Droplets among its products.',
           },
           {
             title: 'Vast.ai — 3% Referral Credits for the Account Lifetime',
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: 'Monthly Earnings Calculator',
+        title: 'Earnings Arithmetic: An Illustration',
         content: 'This is arithmetic with stated assumptions, not a forecast or a result PromptQuorum measured: 2% of visitors click, 3% of clicks buy, and the average commission is $66 per sale.',
         numberedItems: [
           '1,000 visitors a month → 20 clicks → 0.6 sales → about $40',
@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Read each program\'s current terms before applying: Runpod\'s cash tier needs 25 paying referrals, Vercel accepts at its sole discretion, DataCamp states a decision within 72 hours, and Coursera\'s page does not mention its combination with Udemy.',
           'Set up link tracking. Add data-affiliate="program-name" to affiliate links and record an affiliate_click event in umami or GA4 on each click.',
           'Place the disclosure above the fold on every page with affiliate links. Example wording: "This page contains affiliate links. If you buy through them, the publisher may earn a commission at no extra cost to you." Amazon requires its own sentence: "As an Amazon Associate I earn from qualifying purchases."',
-          'Review each dashboard monthly (PartnerStack for Runpod, Impact for Coursera and DataCamp, CJ for DigitalOcean) and drop links that do not convert.',
+          'Review each dashboard monthly (PartnerStack for Runpod, Impact for Coursera and DataCamp, CJ or Awin for DigitalOcean, whichever network its sign-up uses) and drop links that do not convert.',
         ],
         faqs: [
           { q: 'Do affiliate programs require a minimum traffic threshold?', a: 'The Coursera, DataCamp and DigitalOcean pages PromptQuorum read state no audience minimum. Runpod\'s cash tier requires 25 paying referred users, Vercel accepts applicants at its sole discretion and DataCamp says it decides within 72 hours. PromptQuorum could not read NordVPN\'s terms.' },
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Which affiliate program lists the highest first-sale percentage for AI developers?', a: 'Among the pages PromptQuorum read or saw excerpts of on 23 December 2026, NordVPN lists the highest first-sale percentage: 100% on the one-month offer and 40% on one- and two-year offers, with 30% on renewals. These figures come from search-result excerpts because NordVPN\'s page refused access. A percentage on a one-month plan applies to a small purchase, so compare earnings per sale, not percentages.' },
+          { q: 'Which affiliate program lists the highest first-sale percentage for AI developers?', a: 'Among the pages PromptQuorum read or saw excerpts of on 23 December 2026, NordVPN lists the highest first-sale percentage: 100% on the one-month offer and 40% on one- and two-year offers, with 30% on renewals. These figures come from search-result excerpts because NordVPN\'s page returned an access error (403) to PromptQuorum\'s automated request. A percentage on a one-month plan applies to a small purchase, so compare earnings per sale, not percentages.' },
           { q: 'Does Runpod have an affiliate program or just a referral program?', a: 'Both, according to Runpod\'s documentation read on 23 December 2026. The referral program pays 5% of Serverless spend and 3% of Pod spend as credits for 6 months. After 25 paying referred users an affiliate can opt into the PartnerStack tier, which pays 10% cash on referral spend for 6 months; the opt-in is permanent. The cash tier pays money instead of credits but is reachable only after the 25 referrals.' },
           { q: 'Is it worth joining Amazon Associates if the commission rate is low?', a: 'It can be if your audience buys hardware. At the US standard rate of 2.50% for PC components, a 100-dollar order earns 2.50 dollars before returns and exclusions, and Amazon\'s session ends 24 hours after the click. The rate tables differ by country and category, so read the one for your marketplace.' },
           { q: 'Can I use these affiliate programs outside the United States?', a: 'Eligibility differs by program and PromptQuorum could not confirm country rules for most of them. Amazon runs separate programs per country; its help page lists 23 country sites, and the rate tables differ (for example 2.00% for PC on Amazon.co.jp). Check each program\'s terms for your country.' },
@@ -237,12 +237,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN affiliate sign-in portal', description: 'Sign-in page read on 23 December 2026; it states no commission rates or cookie period. The program page itself refused access.' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN affiliate sign-in portal', description: 'Sign-in page read on 23 December 2026; it states no commission rates or cookie period. The program page itself returned an access error (403).' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Coursera Affiliate Program', description: 'Commission range, 30-day window, eligible products and subscription rule, read on 23 December 2026.' },
           { url: 'https://www.datacamp.com/affiliates', title: 'DataCamp Affiliate Program', description: 'Commission rates, 7–30-day credit window and Impact application, read on 23 December 2026.' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Runpod referral, affiliate and creator programs', description: 'Referral credits, affiliate tier and eligibility, read on 23 December 2026.' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'Cookie period and payout method, read on 23 December 2026.' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean Affiliate Program', description: 'Commission and CJ network, read on 23 December 2026.' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean Affiliate Program', description: 'Commission; the page names CJ, its sign-up buttons link to Awin; read on 23 December 2026.' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Vast.ai Referral Program', description: 'Referral rate and cash-out rules, read on 23 December 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Amazon Associates fee table (US)', description: 'Standard commission rates by category, read on 23 December 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/operating/policies', title: 'Amazon Associates program policies', description: 'Session length and cart rule, read on 23 December 2026.' },
@@ -306,13 +306,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Coursera Affiliate Provision',
       'KI-Entwickler Nebeneinkommen',
     ],
-    leadAnswerBlock: 'PromptQuorum las die Affiliate-Seiten von Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai und Amazon am 23. Dezember 2026; NordVPN verweigerte den Zugriff. Cursor und v0/Vercel nennen keine Provisionssätze. Kein Programm wurde getestet.',
+    leadAnswerBlock: 'PromptQuorum las die Affiliate-Seiten von Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai und Amazon am 23. Dezember 2026; NordVPN lieferte einen Zugriffsfehler (403). Cursor und v0/Vercel nennen keine Provisionssätze. Kein Programm wurde getestet.',
     quickAnswerTop: {
       de: {
         question: 'Welche Affiliate-Programme zahlen für KI-Entwickler-Traffic am meisten?',
         answer: 'Laut den am 23. Dezember 2026 gelesenen Seiten nennt DataCamp 15–20 % auf Jahrespläne und 50–80 % des ersten Monats auf Monatspläne, Coursera 15–45 %, Runpod 10 % bar für 6 Monate nach 25 zahlenden Empfehlungen, DigitalOcean 10 % der Monatsausgaben für 12 Monate und Vast.ai 3 % in Guthaben für die Lebensdauer eines Kontos. NordVPNs Seite ließ sich nicht öffnen; Suchergebnis-Auszüge nennen 100 % beim Ein-Monats-Angebot, 40 % bei Ein- und Zwei-Jahres-Angeboten und 30 % bei Verlängerungen. Ein Prozentsatz sagt ohne Laufzeit und Zählregeln wenig aus.',
         bullets: [
-          'NordVPN: Seite nicht lesbar (Zugriff verweigert); Auszüge nennen 100 % beim Ein-Monats-Angebot, 40 % bei 1–2 Jahren, 30 % bei Verlängerungen',
+          'NordVPN: Seite nicht lesbar (Zugriffsfehler 403); Auszüge nennen 100 % beim Ein-Monats-Angebot, 40 % bei 1–2 Jahren, 30 % bei Verlängerungen',
           'Coursera: 15–45 % Basis auf berechtigte Käufe binnen 30 Tagen nach einem Klick; bei Monatsabos nur der erste Monat',
           'DataCamp: 15–20 % der Jahrespläne, 50–80 % des ersten Monats bei Monatsplänen; Gutschrift bei Anmeldung binnen 7–30 Tagen',
           'Runpod: 10 % bar für 6 Monate ab 25 zahlenden Empfehlungen; das Empfehlungsprogramm zahlt 5 % (Serverless) bzw. 3 % (Pods) in Guthaben',
@@ -344,11 +344,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Sie verlinken ein Produkt mit Ihrem Tracking-Link und erhalten, wenn die Programmregeln erfüllt sind, einen Anteil, sobald Leser sich anmelden oder kaufen; Laufzeit, Cookie-Dauer und Zählregeln unterscheiden sich je Programm.' },
         ],
         items: [
-          'NordVPN: Zugriff verweigert; Auszüge nennen 100 %, 40 % und 30 % je Tarif',
+          'NordVPN: Zugriffsfehler (403); Auszüge nennen 100 %, 40 % und 30 % je Tarif',
           'Coursera: 15–45 % Basis binnen 30 Tagen nach einem Klick; bei Monatsabos nur der erste Monat',
           'DataCamp: 15–20 % der Jahrespläne, 50–80 % des ersten Monats bei Monatsplänen; Gutschrift binnen 7–30 Tagen',
           'Runpod: 10 % bar für 6 Monate ab 25 zahlenden Empfehlungen; 90-Tage-Cookie; das Empfehlungsprogramm zahlt Guthaben',
-          'DigitalOcean: 10 % der Monatsausgaben für 12 Monate, über CJ',
+          'DigitalOcean: 10 % der Monatsausgaben für 12 Monate; Anmeldenetzwerk CJ oder Awin (die Seite nennt beide)',
           'Vast.ai: 3 % Empfehlungsguthaben für die Lebensdauer des Kontos, 75 % auszahlbar',
           'Amazon Partnerprogramm (Amazon.de): 3,0 % in „Alle anderen Kategorien“; US-Richtlinien: 24-Stunden-Session',
           'Cursor und v0/Vercel: keine öffentlichen Provisionssätze gefunden',
@@ -364,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 100 % oder 40 % bei Neuverkäufen, 30 % bei Verlängerungen (Auszüge)',
-            content: 'PromptQuorum konnte die Affiliate-Seite von NordVPN am 23. Dezember 2026 nicht öffnen, weil der Server den Zugriff verweigerte. Suchergebnis-Auszüge der Seite nennen 100 % für Neuanmeldungen beim Ein-Monats-Angebot, 40 % bei Ein- und Zwei-Jahres-Angeboten und 30 % bei Verlängerungen. Die Anmeldeseite unter [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), die PromptQuorum lesen konnte, nennt weder Sätze noch Cookie-Dauer oder Auszahlungsbedingungen; diese Angaben sind daher unbestätigt. Ein Prozentsatz auf einen Ein-Monats-Tarif betrifft einen kleinen Kauf.',
+            content: 'PromptQuorum konnte die Affiliate-Seite von NordVPN am 23. Dezember 2026 nicht öffnen, weil der Server auf die automatisierte Anfrage von PromptQuorum mit einem Zugriffsfehler (403) antwortete. Suchergebnis-Auszüge der Seite nennen 100 % für Neuanmeldungen beim Ein-Monats-Angebot, 40 % bei Ein- und Zwei-Jahres-Angeboten und 30 % bei Verlängerungen. Die Anmeldeseite unter [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), die PromptQuorum lesen konnte, nennt weder Sätze noch Cookie-Dauer oder Auszahlungsbedingungen; diese Angaben sind daher unbestätigt. Ein Prozentsatz auf einen Ein-Monats-Tarif betrifft einen kleinen Kauf.',
             steps: [
               'Aktuelle Bedingungen auf der Affiliate-Seite von NordVPN vor der Bewerbung lesen',
               'Über das Portal [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) bewerben',
@@ -377,7 +377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 10 % bar ab 25 zahlenden Empfehlungen, davor Guthaben',
-            content: 'Laut [Runpods Dokumentation](https://docs.runpod.io/accounts-billing/referrals), gelesen am 23. Dezember 2026, zahlt das Empfehlungsprogramm 5 % der Serverless-Ausgaben und 3 % der Pod-Ausgaben als Runpod-Guthaben für die ersten 6 Monate; vor Juni 2025 geworbene Nutzer werden ohne zeitliche Grenze vergütet. Eine Empfehlung zählt nur, wenn sich der Nutzer per Google SSO anmeldet, neu bei Runpod ist und mindestens 10 $ lädt. Die Affiliate-Stufe zahlt 10 % bar auf die Ausgaben der Geworbenen in den ersten 6 Monaten, setzt 25 zahlende geworbene Nutzer voraus und lässt sich nach der Wahl nicht rückgängig machen. Auf Runpods [PartnerStack-Seite](https://runpod.partnerstack.com/) stehen ein 90-Tage-Cookie, Auszahlung per PayPal oder Stripe und Zahlung im Monat nach dem Verdienst.',
+            content: 'Laut [Runpods Dokumentation](https://docs.runpod.io/accounts-billing/referrals), gelesen am 23. Dezember 2026, zahlt das Empfehlungsprogramm 5 % der Serverless-Ausgaben und 3 % der Pod-Ausgaben als Runpod-Guthaben für die ersten 6 Monate; vor Juni 2025 geworbene Nutzer werden ohne zeitliche Grenze vergütet (die Dokumentation nennt zwei Stichtage, den 16. und den 26. Juni 2025). Eine Empfehlung zählt nur, wenn sich der Nutzer per Google SSO anmeldet, neu bei Runpod ist und mindestens 10 $ lädt. Die Affiliate-Stufe zahlt 10 % bar auf die Ausgaben der Geworbenen in den ersten 6 Monaten, setzt 25 zahlende geworbene Nutzer voraus und lässt sich nach der Wahl nicht rückgängig machen. Auf Runpods [PartnerStack-Seite](https://runpod.partnerstack.com/) stehen ein 90-Tage-Cookie, Auszahlung per PayPal oder Stripe und Zahlung im Monat nach dem Verdienst.',
           },
         ],
         affiliateLinks: [
@@ -432,7 +432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 10 % der Monatsausgaben für 12 Monate',
-            content: 'Laut [DigitalOceans Affiliate-Seite](https://www.digitalocean.com/affiliates) erhält ein Affiliate, der einen neuen zahlenden Nutzer wirbt, ein Jahr lang monatlich 10 % Provision auf dessen Monatsausgaben. Die Anmeldung läuft über CJ (Commission Junction); laut Seite erhalten Top-Partner zusätzliche Provisionen und Auszahlungen. DigitalOcean führt GPU Droplets unter seinen Produkten auf.',
+            content: 'Laut [DigitalOceans Affiliate-Seite](https://www.digitalocean.com/affiliates) erhält ein Affiliate, der einen neuen zahlenden Nutzer wirbt, ein Jahr lang monatlich 10 % Provision auf dessen Monatsausgaben. Laut Seitentext läuft die Anmeldung über CJ (Commission Junction), beide Schaltflächen „Become an affiliate“ verweisen jedoch auf Awin; vor der Bewerbung klären, welches Netzwerk gilt. Laut Seite erhalten Top-Partner zusätzliche Provisionen und Auszahlungen. DigitalOcean führt GPU Droplets unter seinen Produkten auf.',
           },
           {
             title: 'Vast.ai — 3 % Empfehlungsguthaben für die Lebensdauer des Kontos',
@@ -470,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: 'Monatlicher Einnahmen-Rechner',
+        title: 'Einnahmen-Rechenbeispiel',
         content: 'Dies ist Rechnen mit genannten Annahmen, keine Prognose und kein von PromptQuorum gemessenes Ergebnis: 2 % der Besucher klicken, 3 % der Klicks kaufen, und die durchschnittliche Provision beträgt 60 € pro Verkauf.',
         numberedItems: [
           '1.000 Besucher pro Monat → 20 Klicks → 0,6 Verkäufe → etwa 36 €',
@@ -490,7 +490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vor der Bewerbung die aktuellen Bedingungen jedes Programms lesen: Runpods Barstufe braucht 25 zahlende Empfehlungen, Vercel nimmt nach eigenem Ermessen auf, DataCamp nennt eine Entscheidung binnen 72 Stunden, und Courseras Seite erwähnt den Zusammenschluss mit Udemy nicht.',
           'Link-Tracking einrichten. data-affiliate="programmname" zu Affiliate-Links hinzufügen und bei jedem Klick ein affiliate_click-Event in umami oder GA4 auslösen.',
           'Den Hinweis oberhalb des sichtbaren Bereichs auf jeder Seite mit Affiliate-Links platzieren. Beispiel: „Diese Seite enthält Affiliate-Links. Wenn Sie darüber kaufen, erhält der Herausgeber möglicherweise eine Provision ohne Mehrkosten für Sie.“ Amazon verlangt einen eigenen Satz; dessen Wortlaut im Partnernet prüfen.',
-          'Das Dashboard monatlich prüfen (PartnerStack bei Runpod, Impact bei Coursera und DataCamp, CJ bei DigitalOcean) und Links entfernen, die nicht konvertieren.',
+          'Das Dashboard monatlich prüfen (PartnerStack bei Runpod, Impact bei Coursera und DataCamp, CJ oder Awin bei DigitalOcean, je nach Anmeldenetzwerk) und Links entfernen, die nicht konvertieren.',
         ],
         faqs: [
           { q: 'Erfordern Affiliate-Programme einen Mindest-Traffic?', a: 'Die gelesenen Seiten von Coursera, DataCamp und DigitalOcean nennen keinen Mindest-Traffic. Runpods Barstufe setzt 25 zahlende geworbene Nutzer voraus, Vercel nimmt Bewerber nach eigenem Ermessen auf, und DataCamp nennt eine Entscheidung binnen 72 Stunden. NordVPNs Bedingungen konnte PromptQuorum nicht lesen.' },
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welche Offenlegungsformulierung ist vorgeschrieben?', a: 'Das unterscheidet sich je Programm und Land. Amazons [Operating Agreement](https://affiliate-program.amazon.com/help/operating/agreement) verlangt den Satz „As an Amazon Associate I earn from qualifying purchases.“ (für Amazon.de bitte die deutsche Fassung im Partnernet prüfen). Vercels Bedingungen verlangen eine Erklärung nach den FTC-Offenlegungsregeln. In Deutschland behandelt [§ 5a Abs. 4 UWG](https://www.gesetze-im-internet.de/uwg_2004/__5a.html) das Nichtkenntlichmachen des kommerziellen Zwecks als unlauter, wenn es die geschäftliche Entscheidung beeinflussen kann. Dies ist keine Rechtsberatung.' },
           { q: 'Wie lange gelten Affiliate-Cookies?', a: 'Laut den am 23. Dezember 2026 gelesenen Seiten: Coursera 30 Tage; DataCamp Gutschrift bei Anmeldung binnen 7–30 Tagen; Runpod PartnerStack 90 Tage; nach Amazons US-Richtlinien endet eine Session 24 Stunden nach dem Klick, Warenkorb-Bestellungen zählen binnen 89 Tagen. Für NordVPN, Vercel und DigitalOcean fand PromptQuorum keine Cookie-Dauer.' },
           { q: 'Wie hoch ist der Mindest-Auszahlungsbetrag?', a: 'Amazons US-[Hilfeseite](https://affiliate-program.amazon.com/help/node/topic/G63DR893K4DH55XZ) nennt eine Schwelle für Auszahlungen per Gutschein und zahlt etwa 60 Tage nach Monatsende; die Regeln für Amazon.de hat PromptQuorum nicht gelesen. Runpods PartnerStack-Seite nennt Auszahlung per PayPal oder Stripe im Monat nach dem Verdienst und keine Schwelle. Bei Vast.ai sind 75 % des Empfehlungsguthabens auszahlbar. Für die übrigen Programme fand PromptQuorum keine Schwelle.' },
-          { q: 'Müssen Affiliate-Einnahmen in Deutschland versteuert werden?', a: 'Einnahmen aus Affiliate-Programmen sind grundsätzlich steuerlich zu erklären. Nach [§ 19 UStG](https://www.gesetze-im-internet.de/ustg_1980/__19.html), gelesen am 23. Dezember 2026, wird die Umsatzsteuer nicht erhoben, wenn der Gesamtumsatz im Vorjahr 25.000 € nicht überstiegen hat und im laufenden Jahr 100.000 € voraussichtlich nicht übersteigt. Für die eigene Situation einen Steuerberater fragen; dies ist keine Steuerberatung.' },
+          { q: 'Müssen Affiliate-Einnahmen in Deutschland versteuert werden?', a: 'Einnahmen aus Affiliate-Programmen sind grundsätzlich steuerlich zu erklären. Nach [§ 19 UStG](https://www.gesetze-im-internet.de/ustg_1980/__19.html), gelesen am 23. Dezember 2026, ist der Umsatz eines Kleinunternehmers steuerfrei, wenn der Gesamtumsatz im vorangegangenen Kalenderjahr 25.000 € nicht überschritten hat und im laufenden Kalenderjahr 100.000 € nicht überschreitet. Das betrifft nur die Umsatzsteuer; Einkommensteuer und gegebenenfalls Gewerbesteuer sind getrennt zu prüfen. Für die eigene Situation einen Steuerberater fragen; dies ist keine Steuerberatung.' },
           { q: 'Welche Programme passen zu deutschsprachigen Tech-Blogs?', a: 'Das hängt vom Thema ab. Die gelesenen Seiten von Coursera, DataCamp, DigitalOcean und Runpod waren englischsprachig und sagen nicht, ob deutschsprachige Publisher ausgeschlossen sind. Für Hardware nennt Amazons Tabelle für Amazon.de 3,0 % in „Alle anderen Kategorien“; die Bedingungen von Mindfactory und Alternate hat PromptQuorum nicht gelesen.' },
         ],
       },
@@ -506,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Welches Affiliate-Programm nennt für KI-Entwickler den höchsten Prozentsatz beim ersten Verkauf?', a: 'Unter den am 23. Dezember 2026 gelesenen oder als Auszug gesehenen Seiten nennt NordVPN den höchsten Prozentsatz beim ersten Verkauf: 100 % beim Ein-Monats-Angebot und 40 % bei Ein- und Zwei-Jahres-Angeboten, dazu 30 % bei Verlängerungen. Diese Zahlen stammen aus Suchergebnis-Auszügen, weil NordVPNs Seite den Zugriff verweigerte. Ein Prozentsatz auf einen Ein-Monats-Tarif betrifft einen kleinen Kauf; verglichen werden sollte der Verdienst pro Verkauf, nicht der Prozentsatz.' },
+          { q: 'Welches Affiliate-Programm nennt für KI-Entwickler den höchsten Prozentsatz beim ersten Verkauf?', a: 'Unter den am 23. Dezember 2026 gelesenen oder als Auszug gesehenen Seiten nennt NordVPN den höchsten Prozentsatz beim ersten Verkauf: 100 % beim Ein-Monats-Angebot und 40 % bei Ein- und Zwei-Jahres-Angeboten, dazu 30 % bei Verlängerungen. Diese Zahlen stammen aus Suchergebnis-Auszügen, weil NordVPNs Seite auf die automatisierte Anfrage von PromptQuorum mit einem Zugriffsfehler (403) antwortete. Ein Prozentsatz auf einen Ein-Monats-Tarif betrifft einen kleinen Kauf; verglichen werden sollte der Verdienst pro Verkauf, nicht der Prozentsatz.' },
           { q: 'Hat Runpod ein Affiliate-Programm oder nur ein Empfehlungsprogramm?', a: 'Beides, laut Runpods Dokumentation vom 23. Dezember 2026. Das Empfehlungsprogramm zahlt 5 % der Serverless-Ausgaben und 3 % der Pod-Ausgaben als Guthaben für 6 Monate. Nach 25 zahlenden geworbenen Nutzern kann ein Affiliate in die PartnerStack-Stufe wechseln, die 10 % bar auf Ausgaben der Geworbenen für 6 Monate zahlt; die Wahl ist dauerhaft. Die Barstufe zahlt Geld statt Guthaben, ist aber erst nach den 25 Empfehlungen erreichbar.' },
           { q: 'Lohnt sich das Amazon Partnerprogramm bei niedrigem Provisionssatz?', a: 'Möglicherweise, wenn die Zielgruppe Hardware kauft. Laut Amazons Tabelle für Amazon.de liegt der Satz in „Alle anderen Kategorien“ bei 3,0 %; eine Bestellung über 100 € bringt 3 € vor Retouren und Ausschlüssen, und nach Amazons US-Richtlinien endet die Session 24 Stunden nach dem Klick. Die Tabellen unterscheiden sich je Land und Kategorie; die Tabelle des eigenen Marktplatzes lesen.' },
           { q: 'Kann ich diese Affiliate-Programme außerhalb der USA nutzen?', a: 'Die Teilnahmebedingungen unterscheiden sich je Programm, und PromptQuorum konnte die Länderregeln für die meisten nicht bestätigen. Amazon betreibt je Land eigene Programme; die Hilfeseite nennt 23 Länderseiten, und die Vergütungstabellen unterscheiden sich (zum Beispiel 3,0 % in „Alle anderen Kategorien“ auf Amazon.de und 2,00 % für PC auf Amazon.co.jp). Die Bedingungen jedes Programms für das eigene Land prüfen.' },
@@ -517,12 +517,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN-Affiliate-Anmeldeportal', description: 'Anmeldeseite, gelesen am 23. Dezember 2026; sie nennt keine Provisionssätze oder Cookie-Dauer. Die Programmseite verweigerte den Zugriff.' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN-Affiliate-Anmeldeportal', description: 'Anmeldeseite, gelesen am 23. Dezember 2026; sie nennt keine Provisionssätze oder Cookie-Dauer. Die Programmseite lieferte einen Zugriffsfehler (403).' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Coursera-Affiliate-Programm', description: 'Provisionsspanne, 30-Tage-Fenster, berechtigte Produkte und Abo-Regel, gelesen am 23. Dezember 2026.' },
           { url: 'https://www.datacamp.com/affiliates', title: 'DataCamp-Affiliate-Programm', description: 'Provisionssätze, 7–30-Tage-Gutschriftfenster und Impact-Bewerbung, gelesen am 23. Dezember 2026.' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Runpod-Empfehlungs-, Affiliate- und Creator-Programm', description: 'Empfehlungsguthaben, Affiliate-Stufe und Voraussetzungen, gelesen am 23. Dezember 2026.' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'Cookie-Dauer und Auszahlungsweg, gelesen am 23. Dezember 2026.' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean-Affiliate-Programm', description: 'Provision und CJ-Netzwerk, gelesen am 23. Dezember 2026.' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean-Affiliate-Programm', description: 'Provision; die Seite nennt CJ, die Anmeldeschaltflächen verweisen auf Awin; gelesen am 23. Dezember 2026.' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Vast.ai-Empfehlungsprogramm', description: 'Empfehlungssatz und Auszahlungsregeln, gelesen am 23. Dezember 2026.' },
           { url: 'https://partnernet.amazon.de/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Amazon-Vergütungstabelle (Amazon.de)', description: 'Standardvergütung nach Kategorie für Amazon.de, gelesen am 23. Dezember 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/operating/policies', title: 'Amazon-Partnerprogramm-Richtlinien (US)', description: 'Session-Dauer und Warenkorb-Regel, gelesen am 23. Dezember 2026.' },
@@ -587,13 +587,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'commission affiliation Coursera',
       'monétisation développeur IA',
     ],
-    leadAnswerBlock: 'PromptQuorum a lu les pages d\'affiliation de Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai et Amazon le 23 décembre 2026 ; NordVPN a refusé l\'accès. Cursor et v0/Vercel n\'indiquent aucun montant de commission. Aucun programme n\'a été testé.',
+    leadAnswerBlock: 'PromptQuorum a lu les pages d\'affiliation de Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai et Amazon le 23 décembre 2026 ; NordVPN a renvoyé une erreur 403. Cursor et v0/Vercel n\'indiquent aucun montant. Aucun programme n\'a été testé.',
     quickAnswerTop: {
       fr: {
         question: 'Quels programmes d\'affiliation rapportent le plus pour le trafic de développeurs IA ?',
         answer: 'D\'après les pages lues le 23 décembre 2026, DataCamp indique 15–20 % sur les abonnements annuels et 50–80 % du premier mois sur les abonnements mensuels, Coursera 15–45 %, Runpod 10 % en argent pendant 6 mois après 25 parrainages payants, DigitalOcean 10 % des dépenses mensuelles pendant 12 mois et Vast.ai 3 % en crédits pendant toute la vie d\'un compte. La page de NordVPN n\'a pas pu être ouverte ; des extraits de résultats de recherche indiquent 100 % sur l\'offre d\'un mois, 40 % sur les offres d\'un et deux ans et 30 % sur les renouvellements. Un pourcentage dit peu sans la durée et les règles de comptage.',
         bullets: [
-          'NordVPN : page non lisible (accès refusé) ; des extraits indiquent 100 % sur l\'offre d\'un mois, 40 % sur 1–2 ans, 30 % sur les renouvellements',
+          'NordVPN : page illisible (403) ; extraits : 100 %, 40 % et 30 % selon l\'offre',
           'Coursera : 15–45 % de base sur les achats éligibles dans les 30 jours suivant un clic ; abonnement mensuel : premier mois seulement',
           'DataCamp : 15–20 % des abonnements annuels, 50–80 % du premier mois en mensuel ; crédit pour inscription sous 7–30 jours',
           'Runpod : 10 % en argent pendant 6 mois dès 25 parrainages payants ; le parrainage verse 5 % (Serverless) ou 3 % (Pods) en crédits',
@@ -625,11 +625,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Vous liez un produit avec votre lien de suivi et, si les règles du programme sont remplies, touchez une part quand des lecteurs s\'inscrivent ou achètent ; la durée, la fenêtre de cookie et ce qui compte comme vente varient selon le programme.' },
         ],
         items: [
-          'NordVPN : accès refusé ; extraits : 100 %, 40 % et 30 % selon l\'offre',
+          'NordVPN : erreur d\'accès (403) ; extraits : 100 %, 40 % et 30 % selon l\'offre',
           'Coursera : 15–45 % de base dans les 30 jours suivant un clic ; abonnement mensuel : premier mois seulement',
           'DataCamp : 15–20 % des abonnements annuels, 50–80 % du premier mois en mensuel ; crédit sous 7–30 jours',
           'Runpod : 10 % en argent pendant 6 mois dès 25 parrainages payants ; cookie de 90 jours ; le parrainage verse des crédits',
-          'DigitalOcean : 10 % des dépenses mensuelles pendant 12 mois, via CJ',
+          'DigitalOcean : 10 % des dépenses mensuelles pendant 12 mois ; réseau d\'inscription CJ ou Awin (la page cite les deux)',
           'Vast.ai : 3 % de crédits de parrainage pendant toute la vie du compte, 75 % retirables',
           'Amazon Partenaires (Amazon.fr) : 3,0 % dans « Toutes les autres catégories » ; règles US : session de 24 heures',
           'Cursor et v0/Vercel : aucun montant de commission public trouvé',
@@ -645,7 +645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 100 % ou 40 % sur les nouvelles ventes, 30 % sur les renouvellements (extraits)',
-            content: 'PromptQuorum n\'a pas pu ouvrir la page d\'affiliation de NordVPN le 23 décembre 2026, car le serveur a refusé l\'accès. Des extraits de résultats de recherche de la page indiquent 100 % pour les nouvelles inscriptions sur l\'offre d\'un mois, 40 % sur les offres d\'un et deux ans et 30 % sur les renouvellements. La page de connexion [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), que PromptQuorum a pu lire, n\'indique ni taux, ni durée de cookie, ni conditions de paiement ; ces points restent donc non confirmés. Un pourcentage sur un forfait d\'un mois porte sur un petit achat.',
+            content: 'PromptQuorum n\'a pas pu ouvrir la page d\'affiliation de NordVPN le 23 décembre 2026, car le serveur a renvoyé une erreur d\'accès (403) à la requête automatisée de PromptQuorum. Des extraits de résultats de recherche de la page indiquent 100 % pour les nouvelles inscriptions sur l\'offre d\'un mois, 40 % sur les offres d\'un et deux ans et 30 % sur les renouvellements. La page de connexion [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), que PromptQuorum a pu lire, n\'indique ni taux, ni durée de cookie, ni conditions de paiement ; ces points restent donc non confirmés. Un pourcentage sur un forfait d\'un mois porte sur un petit achat.',
             steps: [
               'Lire les conditions en vigueur sur la page d\'affiliation de NordVPN avant de candidater',
               'Candidater via le portail [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)',
@@ -658,7 +658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 10 % en argent dès 25 parrainages payants, crédits avant',
-            content: 'D\'après la [documentation de Runpod](https://docs.runpod.io/accounts-billing/referrals), lue le 23 décembre 2026, le programme de parrainage verse 5 % des dépenses Serverless et 3 % des dépenses Pods sous forme de crédits Runpod pendant les 6 premiers mois ; les utilisateurs parrainés avant juin 2025 sont rémunérés sans limite de durée. Un parrainage ne compte que si l\'utilisateur s\'inscrit avec Google SSO, est nouveau chez Runpod et charge au moins 10 $. Le niveau affilié verse 10 % en argent sur les dépenses des parrainés pendant 6 mois, exige 25 utilisateurs parrainés payants et ne peut pas être annulé après choix. La [page PartnerStack](https://runpod.partnerstack.com/) de Runpod indique un cookie de 90 jours, un paiement par PayPal ou Stripe et un versement le mois suivant le gain.',
+            content: 'D\'après la [documentation de Runpod](https://docs.runpod.io/accounts-billing/referrals), lue le 23 décembre 2026, le programme de parrainage verse 5 % des dépenses Serverless et 3 % des dépenses Pods sous forme de crédits Runpod pendant les 6 premiers mois ; les utilisateurs parrainés avant juin 2025 sont rémunérés sans limite de durée (la documentation cite deux dates limites, le 16 et le 26 juin 2025). Un parrainage ne compte que si l\'utilisateur s\'inscrit avec Google SSO, est nouveau chez Runpod et charge au moins 10 $. Le niveau affilié verse 10 % en argent sur les dépenses des parrainés pendant 6 mois, exige 25 utilisateurs parrainés payants et ne peut pas être annulé après choix. La [page PartnerStack](https://runpod.partnerstack.com/) de Runpod indique un cookie de 90 jours, un paiement par PayPal ou Stripe et un versement le mois suivant le gain.',
           },
         ],
         affiliateLinks: [
@@ -712,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 10 % des dépenses mensuelles pendant 12 mois',
-            content: 'D\'après la [page d\'affiliation de DigitalOcean](https://www.digitalocean.com/affiliates), un affilié qui parraine un nouvel utilisateur payant reçoit pendant un an 10 % de commission chaque mois sur les dépenses mensuelles de cet utilisateur. L\'inscription passe par CJ (Commission Junction), et la page indique que les meilleurs partenaires reçoivent des commissions et paiements supplémentaires. DigitalOcean cite les GPU Droplets parmi ses produits.',
+            content: 'D\'après la [page d\'affiliation de DigitalOcean](https://www.digitalocean.com/affiliates), un affilié qui parraine un nouvel utilisateur payant reçoit pendant un an 10 % de commission chaque mois sur les dépenses mensuelles de cet utilisateur. Selon le texte de la page, l\'inscription passe par CJ (Commission Junction), mais les deux boutons « Become an affiliate » renvoient vers Awin ; vérifiez le réseau applicable avant de postuler. La page indique aussi que les meilleurs partenaires reçoivent des commissions et paiements supplémentaires. DigitalOcean cite les GPU Droplets parmi ses produits.',
           },
           {
             title: 'Vast.ai — 3 % de crédits de parrainage pendant toute la vie du compte',
@@ -750,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: 'Calculateur de revenus mensuels',
+        title: 'Exemple de calcul des gains',
         content: 'Il s\'agit d\'un calcul avec des hypothèses indiquées, non d\'une prévision ni d\'un résultat mesuré par PromptQuorum : 2 % des visiteurs cliquent, 3 % des clics achètent, et la commission moyenne est de 60 € par vente.',
         numberedItems: [
           '1 000 visiteurs par mois → 20 clics → 0,6 vente → environ 36 €',
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lisez les conditions en vigueur de chaque programme avant de candidater : le niveau en argent de Runpod exige 25 parrainages payants, Vercel accepte à sa seule discrétion, DataCamp annonce une décision sous 72 heures, et la page de Coursera ne mentionne pas son rapprochement avec Udemy.',
           'Mettez en place le suivi des liens. Ajoutez data-affiliate="nom-du-programme" aux liens d\'affiliation et enregistrez un événement affiliate_click dans umami ou GA4 à chaque clic.',
           'Placez la mention d\'affiliation en haut de chaque page contenant des liens d\'affiliation. Exemple : « Cette page contient des liens d\'affiliation. Si vous achetez via ces liens, l\'éditeur peut toucher une commission sans frais supplémentaires pour vous. » Amazon exige sa propre phrase ; vérifiez sa formulation dans le portail partenaires.',
-          'Consultez chaque tableau de bord chaque mois (PartnerStack pour Runpod, Impact pour Coursera et DataCamp, CJ pour DigitalOcean) et retirez les liens qui ne convertissent pas.',
+          'Consultez chaque tableau de bord chaque mois (PartnerStack pour Runpod, Impact pour Coursera et DataCamp, CJ ou Awin pour DigitalOcean, selon le réseau d\'inscription) et retirez les liens qui ne convertissent pas.',
         ],
         faqs: [
           { q: 'Les programmes d\'affiliation exigent-ils un trafic minimum ?', a: 'Les pages de Coursera, DataCamp et DigitalOcean lues par PromptQuorum n\'indiquent aucun minimum d\'audience. Le niveau en argent de Runpod exige 25 utilisateurs parrainés payants, Vercel accepte les candidats à sa seule discrétion et DataCamp annonce une décision sous 72 heures. PromptQuorum n\'a pas pu lire les conditions de NordVPN.' },
@@ -784,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Quel programme d\'affiliation indique le pourcentage le plus élevé sur la première vente pour les développeurs IA ?', a: 'Parmi les pages lues ou vues en extraits le 23 décembre 2026, NordVPN indique le pourcentage le plus élevé sur la première vente : 100 % sur l\'offre d\'un mois et 40 % sur les offres d\'un et deux ans, avec 30 % sur les renouvellements. Ces chiffres viennent d\'extraits de résultats de recherche, car la page de NordVPN a refusé l\'accès. Un pourcentage sur un forfait d\'un mois porte sur un petit achat ; comparez le gain par vente, pas le pourcentage.' },
+          { q: 'Quel programme d\'affiliation indique le pourcentage le plus élevé sur la première vente pour les développeurs IA ?', a: 'Parmi les pages lues ou vues en extraits le 23 décembre 2026, NordVPN indique le pourcentage le plus élevé sur la première vente : 100 % sur l\'offre d\'un mois et 40 % sur les offres d\'un et deux ans, avec 30 % sur les renouvellements. Ces chiffres viennent d\'extraits de résultats de recherche, car la page de NordVPN a renvoyé une erreur d\'accès (403) à la requête automatisée de PromptQuorum. Un pourcentage sur un forfait d\'un mois porte sur un petit achat ; comparez le gain par vente, pas le pourcentage.' },
           { q: 'Runpod a-t-il un programme d\'affiliation ou seulement un programme de parrainage ?', a: 'Les deux, d\'après la documentation de Runpod lue le 23 décembre 2026. Le programme de parrainage verse 5 % des dépenses Serverless et 3 % des dépenses Pods sous forme de crédits pendant 6 mois. Après 25 utilisateurs parrainés payants, un affilié peut passer au niveau PartnerStack, qui verse 10 % en argent sur les dépenses des parrainés pendant 6 mois ; ce choix est définitif. Le niveau en argent paie de l\'argent plutôt que des crédits, mais n\'est accessible qu\'après les 25 parrainages.' },
           { q: 'Amazon Partenaires vaut-il la peine avec un taux de commission faible ?', a: 'Peut-être, si votre audience achète du matériel. D\'après le barème d\'Amazon.fr, le taux de « Toutes les autres catégories » est de 3,0 % ; une commande de 100 € rapporte 3 € avant retours et exclusions, et selon les règles américaines d\'Amazon la session s\'achève 24 heures après le clic. Les barèmes varient selon le pays et la catégorie ; lisez celui de votre place de marché.' },
           { q: 'Puis-je utiliser ces programmes d\'affiliation hors des États-Unis ?', a: 'L\'éligibilité varie selon le programme et PromptQuorum n\'a pas pu confirmer les règles par pays pour la plupart. Amazon gère un programme par pays ; sa page d\'aide cite 23 sites nationaux et les barèmes diffèrent (par exemple 3,0 % dans « Toutes les autres catégories » sur Amazon.fr et 2,00 % pour les PC sur Amazon.co.jp). Vérifiez les conditions de chaque programme pour votre pays.' },
@@ -795,12 +795,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'Portail de connexion affilié NordVPN', description: 'Page de connexion lue le 23 décembre 2026 ; elle n\'indique ni taux ni durée de cookie. La page du programme a refusé l\'accès.' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'Portail de connexion affilié NordVPN', description: 'Page de connexion lue le 23 décembre 2026 ; elle n\'indique ni taux ni durée de cookie. La page du programme a renvoyé une erreur d\'accès (403).' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Programme d\'affiliation Coursera', description: 'Fourchette de commission, fenêtre de 30 jours, produits éligibles et règle d\'abonnement, lus le 23 décembre 2026.' },
           { url: 'https://www.datacamp.com/affiliates', title: 'Programme d\'affiliation DataCamp', description: 'Taux de commission, fenêtre de crédit de 7–30 jours et candidature Impact, lus le 23 décembre 2026.' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Programmes de parrainage, d\'affiliation et créateur de Runpod', description: 'Crédits de parrainage, niveau affilié et conditions, lus le 23 décembre 2026.' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'Durée de cookie et mode de paiement, lus le 23 décembre 2026.' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'Programme d\'affiliation DigitalOcean', description: 'Commission et réseau CJ, lus le 23 décembre 2026.' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'Programme d\'affiliation DigitalOcean', description: 'Commission ; la page cite CJ, ses boutons d\'inscription renvoient vers Awin ; lus le 23 décembre 2026.' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Programme de parrainage Vast.ai', description: 'Taux de parrainage et règles de retrait, lus le 23 décembre 2026.' },
           { url: 'https://partenaires.amazon.fr/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Barème de commission Amazon (Amazon.fr)', description: 'Commission standard par catégorie pour Amazon.fr, lue le 23 décembre 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/operating/policies', title: 'Règles du programme Amazon Associates (US)', description: 'Durée de session et règle du panier, lues le 23 décembre 2026.' },
@@ -863,13 +863,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Coursera アフィリエイト 報酬',
       'アフィリエイト プログラミング',
     ],
-    leadAnswerBlock: 'PromptQuorumは2026年12月23日にCoursera、DataCamp、Runpod、DigitalOcean、Vast.ai、Amazonアソシエイトのアフィリエイトページを読み取りました。NordVPNのページはアクセスを拒否されました。CursorとV0/Vercelは報酬額を公開していません。料率は変わり、PromptQuorumはどのプログラムもテストしていません。',
+    leadAnswerBlock: 'PromptQuorumは2026年12月23日にCoursera、DataCamp、Runpod、DigitalOcean、Vast.ai、Amazonアソシエイトのアフィリエイトページを読み取りました。NordVPNのページはアクセスエラー（403）を返しました。CursorとV0/Vercelは報酬額を公開していません。料率は変わり、PromptQuorumはどのプログラムもテストしていません。',
     quickAnswerTop: {
       ja: {
         question: 'AIデベロッパーのトラフィックで報酬が高いアフィリエイトプログラムはどれですか？',
         answer: '2026年12月23日に読み取ったページによると、DataCampは年間プランの15〜20%と月額プランの初月の50〜80%、Courseraは15〜45%、Runpodは有料紹介25人以降に6か月間10%の現金、DigitalOceanは12か月間の月額利用額の10%、Vast.aiはアカウントの存続期間中3%のクレジットです。NordVPNのページは開けず、検索結果の抜粋では1か月プラン100%、1年・2年プラン40%、更新30%とされています。パーセントは、期間と成果の条件がないと比較できません。',
         bullets: [
-          'NordVPN：ページは読み取れず（アクセス拒否）、抜粋では1か月プラン100%、1〜2年プラン40%、更新30%',
+          'NordVPN：ページは読み取れず（アクセスエラー403）、抜粋では1か月プラン100%、1〜2年プラン40%、更新30%',
           'Coursera：クリックから30日以内の対象購入に基本15〜45%、月額サブスクは初月のみ',
           'DataCamp：年間プランの15〜20%、月額プランは初月の50〜80%、7〜30日以内の登録が対象',
           'Runpod：有料紹介25人以降は6か月間10%現金、紹介プログラムはクレジットで5%（Serverless）または3%（Pod）',
@@ -901,11 +901,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '自分の追跡リンクで製品を紹介し、プログラムの条件を満たせば、読者の登録や購入に応じた報酬を得ます。期間、Cookieの長さ、成果の扱いはプログラムごとに異なります。' },
         ],
         items: [
-          'NordVPN：プログラムページはアクセス拒否、抜粋では1か月プラン100%、1〜2年プラン40%、更新30%',
+          'NordVPN：プログラムページはアクセスエラー（403）、抜粋では1か月プラン100%、1〜2年プラン40%、更新30%',
           'Coursera：クリックから30日以内に基本15〜45%、月額サブスクは初月のみ',
           'DataCamp：年間プラン15〜20%、月額プランは初月の50〜80%、7〜30日以内の登録が対象',
           'Runpod：有料紹介25人以降は6か月間10%現金、Cookieは90日、紹介プログラムはクレジット',
-          'DigitalOcean：月額利用額の10%を12か月間（CJ経由）',
+          'DigitalOcean：月額利用額の10%を12か月間（登録ネットワークはCJまたはAwin、ページに両方の記載）',
           'Vast.ai：紹介クレジット3%をアカウント存続期間中、75%を現金化可能',
           'Amazonアソシエイト（日本）：「PC」は2.00%、米国規約ではセッション24時間',
           'CursorとV0/Vercel：公開された報酬額は見つからず',
@@ -921,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 新規100%または40%、更新30%（抜粋）',
-            content: 'PromptQuorumは2026年12月23日、サーバーがアクセスを拒否したためNordVPNのアフィリエイトページを開けませんでした。ページの検索結果の抜粋では、新規登録は1か月プラン100%、1年・2年プラン40%、更新30%とされています。読み取れたサインインページ [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) には、料率、Cookie期間、支払い条件の記載がなく、これらは未確認です。1か月プランへの料率は小さな購入が対象です。',
+            content: 'PromptQuorumは2026年12月23日、PromptQuorumの自動リクエストに対しサーバーがアクセスエラー（403）を返したため、NordVPNのアフィリエイトページを開けませんでした。ページの検索結果の抜粋では、新規登録は1か月プラン100%、1年・2年プラン40%、更新30%とされています。読み取れたサインインページ [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) には、料率、Cookie期間、支払い条件の記載がなく、これらは未確認です。1か月プランへの料率は小さな購入が対象です。',
             steps: [
               '応募の前にNordVPNのアフィリエイトページで最新の条件を読む',
               'ポータル [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) から応募する',
@@ -934,7 +934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 有料紹介25人以降は10%現金、それまではクレジット',
-            content: '[Runpodのドキュメント](https://docs.runpod.io/accounts-billing/referrals)（2026年12月23日に読み取った）によると、紹介プログラムは最初の6か月間、Serverless利用額の5%とPod利用額の3%をRunpodクレジットで支払います。2025年6月より前に紹介されたユーザーは期限なしです。紹介が成立するのは、ユーザーがGoogle SSOで登録し、Runpodの新規ユーザーで、10ドル以上をチャージした場合に限られます。アフィリエイト層は紹介先の最初の6か月の利用額に10%を現金で支払い、有料の紹介ユーザー25人が必要で、選択後は取り消せません。Runpodの[PartnerStackページ](https://runpod.partnerstack.com/)には、90日のCookie、PayPalまたはStripeでの支払い、発生の翌月払いが記載されています。',
+            content: '[Runpodのドキュメント](https://docs.runpod.io/accounts-billing/referrals)（2026年12月23日に読み取った）によると、紹介プログラムは最初の6か月間、Serverless利用額の5%とPod利用額の3%をRunpodクレジットで支払います。2025年6月より前に紹介されたユーザーは期限なしです（ドキュメントには2025年6月16日と6月26日の2つの期限日が記載されています）。紹介が成立するのは、ユーザーがGoogle SSOで登録し、Runpodの新規ユーザーで、10ドル以上をチャージした場合に限られます。アフィリエイト層は紹介先の最初の6か月の利用額に10%を現金で支払い、有料の紹介ユーザー25人が必要で、選択後は取り消せません。Runpodの[PartnerStackページ](https://runpod.partnerstack.com/)には、90日のCookie、PayPalまたはStripeでの支払い、発生の翌月払いが記載されています。',
           },
         ],
         affiliateLinks: [
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 月額利用額の10%を12か月間',
-            content: '[DigitalOceanのアフィリエイトページ](https://www.digitalocean.com/affiliates)によると、新規の有料ユーザーを紹介したアフィリエイターは、そのユーザーの月額利用額の10%を1年間、毎月受け取ります。登録はCJ（Commission Junction）経由で、上位パートナーには追加の報酬と支払いがあるとページに記載されています。DigitalOceanは製品にGPU Dropletsを挙げています。',
+            content: '[DigitalOceanのアフィリエイトページ](https://www.digitalocean.com/affiliates)によると、新規の有料ユーザーを紹介したアフィリエイターは、そのユーザーの月額利用額の10%を1年間、毎月受け取ります。ページの本文には登録はCJ（Commission Junction）経由とありますが、「Become an affiliate」ボタンは2つともAwinにリンクしています。申し込み前にどのネットワークが適用されるか確認してください。上位パートナーには追加の報酬と支払いがあるともページに記載されています。DigitalOceanは製品にGPU Dropletsを挙げています。',
           },
           {
             title: 'Vast.ai — 紹介クレジット3%をアカウント存続期間中',
@@ -1024,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: '月間収益計算機',
+        title: '収益の計算例',
         content: 'これは前提を明示した計算であり、予測でもPromptQuorumが測定した結果でもありません。訪問者の2%がクリックし、クリックの3%が購入し、1件あたりの平均報酬は10,000円とします。',
         numberedItems: [
           '月1,000訪問 → 20クリック → 0.6件 → 約6,000円',
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '応募前に各プログラムの最新の条件を読みます。Runpodの現金層は有料紹介25人、Vercelは単独の裁量で承認、DataCampは72時間以内の結果を示し、CourseraのページにはUdemyとの統合の記載がありません。',
           'リンクの追跡を設定します。アフィリエイトリンクにdata-affiliate="プログラム名"を付け、クリックごとにumamiまたはGA4でaffiliate_clickイベントを記録します。',
           'アフィリエイトリンクのある全ページの冒頭に表示を置きます。例：「このページにはアフィリエイトリンクが含まれます。リンク経由で購入すると、運営者が追加費用なしで報酬を受け取ることがあります。」Amazonは独自の文言を求めるため、アソシエイト・セントラルで文言を確認してください。',
-          '各ダッシュボードを毎月確認します（RunpodはPartnerStack、CourseraとDataCampはImpact、DigitalOceanはCJ）。成果が出ないリンクは外します。',
+          '各ダッシュボードを毎月確認します（RunpodはPartnerStack、CourseraとDataCampはImpact、DigitalOceanはCJまたはAwin、登録先のネットワークに応じて）。成果が出ないリンクは外します。',
         ],
         faqs: [
           { q: 'アフィリエイトプログラムに最低アクセス数の条件はありますか？', a: 'PromptQuorumが読み取ったCoursera、DataCamp、DigitalOceanのページには、最低アクセス数の記載がありません。Runpodの現金層は有料の紹介ユーザー25人が必要で、Vercelは単独の裁量で承認し、DataCampは72時間以内に結果を出すとしています。NordVPNの条件はPromptQuorumは読み取れませんでした。' },
@@ -1058,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: '初回の成果で最も高い料率を示しているプログラムはどれですか？', a: '2026年12月23日に読み取った、または抜粋を見たページのうち、初回の成果で最も高い料率を示しているのはNordVPNで、1か月プラン100%、1年・2年プラン40%、更新30%です。この数字はNordVPNのページがアクセスを拒否したため、検索結果の抜粋によるものです。1か月プランへの料率は小さな購入が対象なので、料率ではなく1件あたりの報酬額で比べてください。' },
+          { q: '初回の成果で最も高い料率を示しているプログラムはどれですか？', a: '2026年12月23日に読み取った、または抜粋を見たページのうち、初回の成果で最も高い料率を示しているのはNordVPNで、1か月プラン100%、1年・2年プラン40%、更新30%です。この数字はNordVPNのページがPromptQuorumの自動リクエストにアクセスエラー（403）を返したため、検索結果の抜粋によるものです。1か月プランへの料率は小さな購入が対象なので、料率ではなく1件あたりの報酬額で比べてください。' },
           { q: 'Runpodにはアフィリエイトプログラムがありますか、それとも紹介プログラムだけですか？', a: '2026年12月23日に読み取ったRunpodのドキュメントによると、両方あります。紹介プログラムは6か月間、Serverless利用額の5%とPod利用額の3%をクレジットで支払います。有料の紹介ユーザー25人以降、アフィリエイターはPartnerStack層に切り替えられ、紹介先の6か月間の利用額に10%を現金で受け取れます。この選択は取り消せません。現金層はクレジットではなく現金ですが、25人の紹介後にしか使えません。' },
           { q: '料率が低くてもAmazonアソシエイトに参加する価値はありますか？', a: '読者がハードウェアを買うなら、価値がある場合があります。Amazon.co.jpの料率表では「PC」が2.00%で、10万円の注文は返品や対象外を除く前で2,000円です。米国規約ではセッションはクリックの24時間後に終わります。料率は国とカテゴリーで異なるため、自分のマーケットプレイスの表を読んでください。' },
           { q: 'アメリカ国外でもこれらのプログラムを使えますか？', a: '参加条件はプログラムごとに異なり、PromptQuorumは多くの国別ルールを確認できていません。Amazonは国ごとに別のプログラムを運営し、ヘルプページには23か国のサイトが載っています。料率表も異なります（例：Amazon.co.jpの「PC」は2.00%、Amazon.deの「その他のカテゴリー」は3.0%）。各プログラムの条件を、自分の国について確認してください。' },
@@ -1069,12 +1069,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN アフィリエイト サインインポータル', description: 'サインインページを2026年12月23日に読み取った。料率やCookie期間の記載なし。プログラムページはアクセス拒否。' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN アフィリエイト サインインポータル', description: 'サインインページを2026年12月23日に読み取った。料率やCookie期間の記載なし。プログラムページはアクセスエラー（403）。' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Coursera アフィリエイトプログラム', description: '報酬の範囲、30日の期間、対象商品、サブスクの規則を2026年12月23日に読み取った。' },
           { url: 'https://www.datacamp.com/affiliates', title: 'DataCamp アフィリエイトプログラム', description: '報酬率、7〜30日の計上期間、Impactでの応募を2026年12月23日に読み取った。' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Runpod 紹介・アフィリエイト・クリエイタープログラム', description: '紹介クレジット、アフィリエイト層、条件を2026年12月23日に読み取った。' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'Cookie期間と支払い方法を2026年12月23日に読み取った。' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean アフィリエイトプログラム', description: '報酬とCJネットワークを2026年12月23日に読み取った。' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean アフィリエイトプログラム', description: '報酬。ページ本文はCJ、登録ボタンはAwinにリンク。2026年12月23日に読み取った。' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Vast.ai 紹介プログラム', description: '紹介率と現金化の規則を2026年12月23日に読み取った。' },
           { url: 'https://affiliate.amazon.co.jp/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Amazon 紹介料率表（日本）', description: 'Amazon.co.jpのカテゴリー別の標準紹介料率を2026年12月23日に読み取った。' },
           { url: 'https://affiliate-program.amazon.com/help/operating/policies', title: 'Amazonアソシエイト プログラム規約（米国）', description: 'セッションの長さとカートの規則を2026年12月23日に読み取った。' },
@@ -1137,13 +1137,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Coursera 佣金',
       'AI开发者变现',
     ],
-    leadAnswerBlock: 'PromptQuorum于2026年12月23日读取了Coursera、DataCamp、Runpod、DigitalOcean、Vast.ai和亚马逊联盟的页面；NordVPN拒绝访问其页面。Cursor和v0/Vercel没有公开佣金金额。比例会变化，PromptQuorum没有测试任何计划。',
+    leadAnswerBlock: 'PromptQuorum于2026年12月23日读取了Coursera、DataCamp、Runpod、DigitalOcean、Vast.ai和亚马逊联盟的页面；NordVPN的页面对PromptQuorum的请求返回了访问错误（403）。Cursor和v0/Vercel没有公开佣金金额。比例会变化，PromptQuorum没有测试任何计划。',
     quickAnswerTop: {
       zh: {
         question: '哪些联盟计划对AI开发者流量的回报最高？',
         answer: '根据2026年12月23日读取的页面，DataCamp列出年度方案15–20%、月度方案首月50–80%，Coursera为15–45%，Runpod在25名付费推荐用户后6个月内10%现金，DigitalOcean为12个月内月度支出的10%，Vast.ai为账户存续期内3%的积分。NordVPN的页面无法打开；其搜索结果摘录列出一个月方案100%、一年和两年方案40%、续费30%。没有期限和计费规则，单看百分比说明不了什么。',
         bullets: [
-          'NordVPN：页面无法读取（访问被拒）；摘录列出一个月方案100%、1–2年方案40%、续费30%',
+          'NordVPN：页面无法读取（访问错误403）；摘录列出一个月方案100%、1–2年方案40%、续费30%',
           'Coursera：点击后30天内合格购买基础15–45%；月度订阅仅首月计佣',
           'DataCamp：年度方案15–20%，月度方案首月50–80%；7–30天内注册计入',
           'Runpod：25名付费推荐用户后6个月内10%现金；推荐计划以积分发放5%（Serverless）或3%（Pod）',
@@ -1175,11 +1175,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '您用自己的跟踪链接推荐产品，满足计划规则后，读者注册或购买时可获得一定份额；期限、Cookie时长和计入规则因计划而异。' },
         ],
         items: [
-          'NordVPN：计划页面访问被拒；摘录列出一个月方案100%、1–2年方案40%、续费30%',
+          'NordVPN：计划页面返回访问错误（403）；摘录列出一个月方案100%、1–2年方案40%、续费30%',
           'Coursera：点击后30天内基础15–45%；月度订阅仅首月',
           'DataCamp：年度方案15–20%，月度方案首月50–80%；7–30天内计入',
           'Runpod：25名付费推荐用户后6个月内10%现金；Cookie 90天；推荐计划发放积分',
-          'DigitalOcean：月度支出的10%，持续12个月，经CJ',
+          'DigitalOcean：月度支出的10%，持续12个月；注册网络为CJ或Awin（页面两者都出现）',
           'Vast.ai：3%推荐积分，账户存续期内有效，75%可提现',
           '亚马逊联盟（美国）：电脑组件2.50%，其他类别4.00%；会话24小时',
           'Cursor和v0/Vercel：未找到公开佣金金额',
@@ -1195,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 新销售100%或40%，续费30%（摘录）',
-            content: 'PromptQuorum于2026年12月23日无法打开NordVPN的联盟页面，因为服务器拒绝访问。该页面的搜索结果摘录称：新注册的一个月方案100%，一年和两年方案40%，续费30%。PromptQuorum能读取的登录页 [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) 没有列出比例、Cookie期限或付款条款，因此这些内容未经证实。一个月方案上的百分比对应的是小额购买。',
+            content: 'PromptQuorum于2026年12月23日无法打开NordVPN的联盟页面，因为服务器对PromptQuorum的自动请求返回了访问错误（403）。该页面的搜索结果摘录称：新注册的一个月方案100%，一年和两年方案40%，续费30%。PromptQuorum能读取的登录页 [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) 没有列出比例、Cookie期限或付款条款，因此这些内容未经证实。一个月方案上的百分比对应的是小额购买。',
             steps: [
               '申请前先阅读NordVPN联盟页面上的当前条款',
               '通过门户 [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) 申请',
@@ -1208,7 +1208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 25名付费推荐用户后10%现金，之前为积分',
-            content: '根据[Runpod文档](https://docs.runpod.io/accounts-billing/referrals)（读取于2026年12月23日），推荐计划在前6个月以Runpod积分发放Serverless支出的5%和Pod支出的3%；2025年6月之前被推荐的用户不限期。推荐只在用户通过Google SSO注册、是Runpod新用户且充值至少10美元时计入。联盟层对被推荐用户前6个月的支出发放10%现金，需要25名付费被推荐用户，选择后不可撤销。Runpod的[PartnerStack页面](https://runpod.partnerstack.com/)列出90天Cookie、通过PayPal或Stripe付款，以及在佣金产生的次月支付。',
+            content: '根据[Runpod文档](https://docs.runpod.io/accounts-billing/referrals)（读取于2026年12月23日），推荐计划在前6个月以Runpod积分发放Serverless支出的5%和Pod支出的3%；2025年6月之前被推荐的用户不限期（文档给出了两个截止日期：2025年6月16日和6月26日）。推荐只在用户通过Google SSO注册、是Runpod新用户且充值至少10美元时计入。联盟层对被推荐用户前6个月的支出发放10%现金，需要25名付费被推荐用户，选择后不可撤销。Runpod的[PartnerStack页面](https://runpod.partnerstack.com/)列出90天Cookie、通过PayPal或Stripe付款，以及在佣金产生的次月支付。',
           },
         ],
         affiliateLinks: [
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '零售计划对大额订单支付较小的百分比。在亚马逊美国的标准佣金表（读取于2026年12月23日）中，“PC, PC Components”为2.50%，“All Other Categories”为4.00%，因此100美元的电脑组件订单在扣除退货和排除项之前可得2.50美元。GPU云部分见[云GPU提供商对比](/zh/power-local-llm/best-cloud-gpu-providers)和[Runpod点评](/zh/power-local-llm/runpod-review)。',
         items: [
           '亚马逊联盟（美国）：根据亚马逊的[佣金表](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ)，“PC, PC Components”为2.50%，其他类别为4.00%。亚马逊的[政策](https://affiliate-program.amazon.com/help/operating/policies)规定会话在点击24小时后结束；加入购物车的商品在89天内下单计入。亚马逊要求使用语句“As an Amazon Associate I earn from qualifying purchases.”。',
-          'Newegg：PromptQuorum无法读取Newegg的联盟页面（2026年12月23日访问被拒）。第三方目录列出约0.5%至2%的比例和7天Cookie，均无法确认，请在计划后台核对比例。',
+          'Newegg：PromptQuorum无法读取Newegg的联盟页面（2026年12月23日返回访问错误403）。比例和Cookie期限未知，请在计划后台核对比例。',
         ],
         note: '亚马逊按国家运营各自的计划；其帮助页面列出23个国家站点，佣金表各不相同。PromptQuorum没有读取京东等国内平台的联盟条款。',
         affiliateLinks: [
@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 月度支出的10%，持续12个月',
-            content: '根据[DigitalOcean联盟页面](https://www.digitalocean.com/affiliates)，联盟成员推荐新的付费用户后，一年内每月可获得该用户月度支出的10%佣金。注册经由CJ（Commission Junction），页面称顶级合作伙伴可获得额外佣金和付款。DigitalOcean在其产品中列出GPU Droplets。',
+            content: '根据[DigitalOcean联盟页面](https://www.digitalocean.com/affiliates)，联盟成员推荐新的付费用户后，一年内每月可获得该用户月度支出的10%佣金。页面文字称注册经由CJ（Commission Junction），但两个“Become an affiliate”按钮都链接到Awin，申请前请确认适用的是哪个网络。页面还称顶级合作伙伴可获得额外佣金和付款。DigitalOcean在其产品中列出GPU Droplets。',
           },
           {
             title: 'Vast.ai — 账户存续期内3%推荐积分',
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: '月收益计算器',
+        title: '收入计算示例',
         content: '这是带有明确假设的算术，不是预测，也不是PromptQuorum测得的结果：2%的访客点击，3%的点击购买，每笔销售的平均佣金为66美元。',
         numberedItems: [
           '每月1,000名访客 → 20次点击 → 0.6笔销售 → 约40美元',
@@ -1320,7 +1320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '申请前阅读各计划的当前条款：Runpod的现金层需要25名付费推荐用户，Vercel自行决定是否接受，DataCamp称72小时内决定，Coursera的页面没有提到与Udemy的合并。',
           '设置链接跟踪。给联盟链接添加data-affiliate="计划名称"，并在每次点击时于umami或GA4记录affiliate_click事件。',
           '在每个含联盟链接的页面首屏放置披露声明。示例：“本页包含联盟链接。如果您通过这些链接购买，发布者可能获得佣金，您无需额外付费。”亚马逊要求使用其指定语句，请在其后台确认措辞。',
-          '每月查看各后台（Runpod用PartnerStack，Coursera和DataCamp用Impact，DigitalOcean用CJ），移除没有转化的链接。',
+          '每月查看各后台（Runpod用PartnerStack，Coursera和DataCamp用Impact，DigitalOcean用CJ或Awin，视注册网络而定），移除没有转化的链接。',
         ],
         faqs: [
           { q: '联盟计划是否要求最低流量？', a: 'PromptQuorum读取的Coursera、DataCamp和DigitalOcean页面没有列出最低受众要求。Runpod的现金层需要25名付费被推荐用户，Vercel自行决定是否接受，DataCamp称72小时内决定。PromptQuorum无法读取NordVPN的条款。' },
@@ -1334,7 +1334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '哪个联盟计划列出的首单百分比最高？', a: '在2026年12月23日读取或看到摘录的页面中，NordVPN列出的首单百分比最高：一个月方案100%，一年和两年方案40%，续费30%。这些数字来自搜索结果摘录，因为NordVPN的页面拒绝访问。一个月方案上的百分比对应小额购买，应比较每笔销售的收入，而不是百分比。' },
+          { q: '哪个联盟计划列出的首单百分比最高？', a: '在2026年12月23日读取或看到摘录的页面中，NordVPN列出的首单百分比最高：一个月方案100%，一年和两年方案40%，续费30%。这些数字来自搜索结果摘录，因为NordVPN的页面对PromptQuorum的自动请求返回了访问错误（403）。一个月方案上的百分比对应小额购买，应比较每笔销售的收入，而不是百分比。' },
           { q: 'Runpod有联盟计划还是只有推荐计划？', a: '根据Runpod文档（读取于2026年12月23日），两者都有。推荐计划在6个月内以积分发放Serverless支出的5%和Pod支出的3%。25名付费被推荐用户之后，联盟成员可选择PartnerStack层，对被推荐用户6个月的支出发放10%现金；该选择是永久的。现金层发放的是现金而不是积分，但必须先完成25次推荐。' },
           { q: '佣金比例低，加入亚马逊联盟还值得吗？', a: '如果您的受众购买硬件，可能值得。按美国标准表，电脑组件为2.50%，100美元订单在扣除退货和排除项之前可得2.50美元，且会话在点击24小时后结束。各国、各类别的表格不同，请阅读您所在站点的表格。' },
           { q: '这些联盟计划可以在美国以外使用吗？', a: '资格因计划而异，PromptQuorum无法确认其中多数的国家规则。亚马逊按国家运营各自的计划；其帮助页面列出23个国家站点，佣金表各不相同（例如Amazon.co.jp的PC为2.00%）。请按您所在国家核对各计划的条款。' },
@@ -1345,12 +1345,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN联盟登录门户', description: '登录页读取于2026年12月23日，未列出佣金比例或Cookie期限。计划页面本身拒绝访问。' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN联盟登录门户', description: '登录页读取于2026年12月23日，未列出佣金比例或Cookie期限。计划页面本身返回了访问错误（403）。' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Coursera联盟计划', description: '佣金范围、30天窗口、合格产品和订阅规则，读取于2026年12月23日。' },
           { url: 'https://www.datacamp.com/affiliates', title: 'DataCamp联盟计划', description: '佣金比例、7–30天计入窗口和Impact申请，读取于2026年12月23日。' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Runpod推荐、联盟和创作者计划', description: '推荐积分、联盟层和资格，读取于2026年12月23日。' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'Cookie期限和付款方式，读取于2026年12月23日。' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean联盟计划', description: '佣金和CJ网络，读取于2026年12月23日。' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean联盟计划', description: '佣金；页面文字称CJ，注册按钮链接到Awin；读取于2026年12月23日。' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Vast.ai推荐计划', description: '推荐比例和提现规则，读取于2026年12月23日。' },
           { url: 'https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ', title: '亚马逊联盟佣金表（美国）', description: '按类别的标准佣金比例，读取于2026年12月23日。' },
           { url: 'https://affiliate-program.amazon.com/help/operating/policies', title: '亚马逊联盟计划政策', description: '会话时长和购物车规则，读取于2026年12月23日。' },
@@ -1413,13 +1413,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comisión afiliados Coursera',
       'monetización desarrollador IA',
     ],
-    leadAnswerBlock: 'PromptQuorum leyó las páginas de afiliados de Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai y Amazon el 23 de diciembre de 2026; NordVPN denegó el acceso. Cursor y v0/Vercel no publican importes de comisión. No se probó ningún programa.',
+    leadAnswerBlock: 'PromptQuorum leyó las páginas de afiliados de Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai y Amazon el 23 de diciembre de 2026; NordVPN devolvió un error de acceso (403). Cursor y v0/Vercel no publican importes de comisión. No se probó ningún programa.',
     quickAnswerTop: {
       es: {
         question: '¿Qué programas de afiliados pagan más por el tráfico de desarrolladores de IA?',
         answer: 'Según las páginas leídas el 23 de diciembre de 2026, DataCamp indica 15–20% en planes anuales y 50–80% del primer mes en planes mensuales, Coursera 15–45%, Runpod 10% en efectivo durante 6 meses tras 25 referidos de pago, DigitalOcean 10% del gasto mensual durante 12 meses y Vast.ai 3% en créditos durante la vida de una cuenta. La página de NordVPN no se pudo abrir; extractos de resultados de búsqueda indican 100% en la oferta de un mes, 40% en ofertas de uno y dos años y 30% en renovaciones. Un porcentaje dice poco sin la duración y las reglas de cómputo.',
         bullets: [
-          'NordVPN: página no legible (acceso denegado); los extractos indican 100% en la oferta de un mes, 40% en 1–2 años, 30% en renovaciones',
+          'NordVPN: página no legible (error de acceso 403); los extractos indican 100% en la oferta de un mes, 40% en 1–2 años, 30% en renovaciones',
           'Coursera: 15–45% base en compras elegibles dentro de los 30 días posteriores a un clic; suscripción mensual: solo el primer mes',
           'DataCamp: 15–20% de los planes anuales, 50–80% del primer mes en mensuales; crédito si te registras en 7–30 días',
           'Runpod: 10% en efectivo durante 6 meses tras 25 referidos de pago; el programa de referidos paga 5% (Serverless) o 3% (Pods) en créditos',
@@ -1451,11 +1451,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Enlazas un producto con tu enlace de seguimiento y, si cumples las reglas del programa, ganas una parte cuando los lectores se registran o compran; la duración, la ventana de cookie y lo que cuenta como venta varían según el programa.' },
         ],
         items: [
-          'NordVPN: acceso denegado; extractos indican 100%, 40% y 30% según oferta',
+          'NordVPN: error de acceso (403); extractos indican 100%, 40% y 30% según oferta',
           'Coursera: 15–45% base dentro de los 30 días posteriores a un clic; suscripción mensual: solo el primer mes',
           'DataCamp: 15–20% de los planes anuales, 50–80% del primer mes en mensuales; crédito en 7–30 días',
           'Runpod: 10% en efectivo durante 6 meses tras 25 referidos de pago; cookie de 90 días; el programa de referidos paga créditos',
-          'DigitalOcean: 10% del gasto mensual durante 12 meses, vía CJ',
+          'DigitalOcean: 10% del gasto mensual durante 12 meses; red de registro CJ o Awin (la página cita ambas)',
           'Vast.ai: 3% de créditos de referido durante la vida de la cuenta, 75% retirable',
           'Amazon Afiliados (Amazon.es): 3,0% en «Todas las demás categorías»; reglas de EE. UU.: sesión de 24 horas',
           'Cursor y v0/Vercel: no se encontraron importes de comisión públicos',
@@ -1471,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 100% o 40% en ventas nuevas, 30% en renovaciones (extractos)',
-            content: 'PromptQuorum no pudo abrir la página de afiliados de NordVPN el 23 de diciembre de 2026 porque el servidor denegó el acceso. Los extractos de resultados de búsqueda de la página indican 100% en altas nuevas de la oferta de un mes, 40% en ofertas de uno y dos años y 30% en renovaciones. La página de inicio de sesión [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), que PromptQuorum sí pudo leer, no indica tarifas, duración de cookie ni condiciones de pago, así que esos datos no están confirmados. Un porcentaje sobre un plan de un mes se aplica a una compra pequeña.',
+            content: 'PromptQuorum no pudo abrir la página de afiliados de NordVPN el 23 de diciembre de 2026 porque el servidor devolvió un error de acceso (403) a la solicitud automatizada de PromptQuorum. Los extractos de resultados de búsqueda de la página indican 100% en altas nuevas de la oferta de un mes, 40% en ofertas de uno y dos años y 30% en renovaciones. La página de inicio de sesión [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), que PromptQuorum sí pudo leer, no indica tarifas, duración de cookie ni condiciones de pago, así que esos datos no están confirmados. Un porcentaje sobre un plan de un mes se aplica a una compra pequeña.',
             steps: [
               'Lee las condiciones vigentes en la página de afiliados de NordVPN antes de solicitar',
               'Solicita el alta en el portal [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)',
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 10% en efectivo tras 25 referidos de pago, antes créditos',
-            content: 'Según la [documentación de Runpod](https://docs.runpod.io/accounts-billing/referrals), leída el 23 de diciembre de 2026, el programa de referidos paga 5% del gasto Serverless y 3% del gasto en Pods como créditos de Runpod durante los primeros 6 meses; los usuarios referidos antes de junio de 2025 cobran sin límite de tiempo. Un referido solo cuenta si el usuario se registra con Google SSO, es nuevo en Runpod y carga al menos 10 $. El nivel de afiliado paga 10% en efectivo sobre el gasto de los referidos durante los primeros 6 meses, exige 25 usuarios referidos de pago y no se puede revertir una vez elegido. La [página de PartnerStack](https://runpod.partnerstack.com/) de Runpod indica cookie de 90 días, pago por PayPal o Stripe y cobro el mes siguiente a ganar la comisión.',
+            content: 'Según la [documentación de Runpod](https://docs.runpod.io/accounts-billing/referrals), leída el 23 de diciembre de 2026, el programa de referidos paga 5% del gasto Serverless y 3% del gasto en Pods como créditos de Runpod durante los primeros 6 meses; los usuarios referidos antes de junio de 2025 cobran sin límite de tiempo (la documentación indica dos fechas límite, el 16 y el 26 de junio de 2025). Un referido solo cuenta si el usuario se registra con Google SSO, es nuevo en Runpod y carga al menos 10 $. El nivel de afiliado paga 10% en efectivo sobre el gasto de los referidos durante los primeros 6 meses, exige 25 usuarios referidos de pago y no se puede revertir una vez elegido. La [página de PartnerStack](https://runpod.partnerstack.com/) de Runpod indica cookie de 90 días, pago por PayPal o Stripe y cobro el mes siguiente a ganar la comisión.',
           },
         ],
         affiliateLinks: [
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Amazon Afiliados (EE. UU.): según la [tabla de comisiones](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ), 2,50% para «PC, PC Components» y 4,00% para las demás categorías. Las [políticas](https://affiliate-program.amazon.com/help/operating/policies) de Amazon terminan la sesión 24 horas después del clic; los artículos añadidos al carrito cuentan si se piden en 89 días. Amazon exige la frase «As an Amazon Associate I earn from qualifying purchases.».',
           'Amazon.es y Amazon.com.mx: Amazon.es indica 3,0% en «Todas las demás categorías»; Amazon.com.mx indica 5,00% para «Cómputo…» con un límite de 800 MXN por compra en ese grupo, según su [tabla](https://afiliados.amazon.com.mx/help/node/topic/GRXPHT8U84RAYDXZ).',
-          'Newegg: PromptQuorum no pudo leer la página de afiliados de Newegg (acceso denegado el 23 de diciembre de 2026). Directorios de terceros indican entre 0,5% y 2% y una cookie de 7 días; no se pudo confirmar nada, así que revisa la tarifa en el panel del programa.',
+          'Newegg: PromptQuorum no pudo leer la página de afiliados de Newegg (devolvió un error de acceso 403 el 23 de diciembre de 2026). La tarifa y la duración de la cookie se desconocen, así que revisa la tarifa en el panel del programa.',
         ],
         note: 'Amazon gestiona programas por país; su página de ayuda enumera 23 sitios nacionales, incluidos España y México, y las tablas de comisiones difieren.',
         affiliateLinks: [
@@ -1539,7 +1539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 10% del gasto mensual durante 12 meses',
-            content: 'Según la [página de afiliados de DigitalOcean](https://www.digitalocean.com/affiliates), un afiliado que refiere a un usuario nuevo de pago recibe 10% de comisión cada mes durante un año sobre el gasto mensual de ese usuario. El alta pasa por CJ (Commission Junction), y la página dice que los mejores socios reciben comisiones y pagos adicionales. DigitalOcean incluye GPU Droplets entre sus productos.',
+            content: 'Según la [página de afiliados de DigitalOcean](https://www.digitalocean.com/affiliates), un afiliado que refiere a un usuario nuevo de pago recibe 10% de comisión cada mes durante un año sobre el gasto mensual de ese usuario. El texto de la página dice que el alta pasa por CJ (Commission Junction), pero los dos botones "Become an affiliate" enlazan a Awin; confirma qué red aplica antes de solicitar. La página dice además que los mejores socios reciben comisiones y pagos adicionales. DigitalOcean incluye GPU Droplets entre sus productos.',
           },
           {
             title: 'Vast.ai — 3% en créditos de referido durante la vida de la cuenta',
@@ -1577,7 +1577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: 'Calculadora de ingresos mensuales',
+        title: 'Ejemplo de cálculo de ingresos',
         content: 'Es aritmética con supuestos indicados, no una previsión ni un resultado medido por PromptQuorum: 2% de los visitantes hace clic, 3% de los clics compra y la comisión media es de 60 € por venta.',
         numberedItems: [
           '1.000 visitantes al mes → 20 clics → 0,6 ventas → unos 36 €',
@@ -1597,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lee las condiciones vigentes de cada programa antes de solicitar: el nivel en efectivo de Runpod exige 25 referidos de pago, Vercel acepta a su criterio exclusivo, DataCamp indica una decisión en 72 horas y la página de Coursera no menciona su combinación con Udemy.',
           'Configura el seguimiento de enlaces. Añade data-affiliate="nombre-del-programa" a los enlaces de afiliado y registra un evento affiliate_click en umami o GA4 en cada clic.',
           'Coloca el aviso de afiliación en la parte superior de cada página con enlaces de afiliado. Ejemplo: «Esta página contiene enlaces de afiliado. Si compras a través de ellos, el editor puede recibir una comisión sin coste adicional para ti.» Amazon exige su propia frase; confirma su redacción en su portal de afiliados.',
-          'Revisa cada panel una vez al mes (PartnerStack para Runpod, Impact para Coursera y DataCamp, CJ para DigitalOcean) y elimina los enlaces que no convierten.',
+          'Revisa cada panel una vez al mes (PartnerStack para Runpod, Impact para Coursera y DataCamp, CJ o Awin para DigitalOcean, según la red de registro) y elimina los enlaces que no convierten.',
         ],
         faqs: [
           { q: '¿Los programas de afiliados exigen un tráfico mínimo?', a: 'Las páginas de Coursera, DataCamp y DigitalOcean que leyó PromptQuorum no indican una audiencia mínima. El nivel en efectivo de Runpod exige 25 usuarios referidos de pago, Vercel acepta solicitantes a su criterio exclusivo y DataCamp indica una decisión en 72 horas. PromptQuorum no pudo leer las condiciones de NordVPN.' },
@@ -1611,7 +1611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Qué programa de afiliados indica el porcentaje más alto en la primera venta?', a: 'Entre las páginas leídas o vistas en extracto el 23 de diciembre de 2026, NordVPN indica el porcentaje más alto en la primera venta: 100% en la oferta de un mes y 40% en las de uno y dos años, con 30% en renovaciones. Estas cifras vienen de extractos de resultados de búsqueda, porque la página de NordVPN denegó el acceso. Un porcentaje sobre un plan de un mes se aplica a una compra pequeña; compara lo que ganas por venta, no el porcentaje.' },
+          { q: '¿Qué programa de afiliados indica el porcentaje más alto en la primera venta?', a: 'Entre las páginas leídas o vistas en extracto el 23 de diciembre de 2026, NordVPN indica el porcentaje más alto en la primera venta: 100% en la oferta de un mes y 40% en las de uno y dos años, con 30% en renovaciones. Estas cifras vienen de extractos de resultados de búsqueda, porque la página de NordVPN devolvió un error de acceso (403) a la solicitud automatizada de PromptQuorum. Un porcentaje sobre un plan de un mes se aplica a una compra pequeña; compara lo que ganas por venta, no el porcentaje.' },
           { q: '¿Runpod tiene un programa de afiliados o solo de referidos?', a: 'Ambos, según la documentación de Runpod leída el 23 de diciembre de 2026. El programa de referidos paga 5% del gasto Serverless y 3% del gasto en Pods como créditos durante 6 meses. Tras 25 usuarios referidos de pago, un afiliado puede pasar al nivel PartnerStack, que paga 10% en efectivo sobre el gasto de los referidos durante 6 meses; la elección es permanente. El nivel en efectivo paga dinero en lugar de créditos, pero solo se alcanza tras los 25 referidos.' },
           { q: '¿Merece la pena Amazon Afiliados con una comisión baja?', a: 'Posiblemente, si tu audiencia compra hardware. Según la tabla de Amazon.es, «Todas las demás categorías» paga 3,0%; un pedido de 100 € genera 3 € antes de devoluciones y exclusiones, y según las políticas de Amazon de EE. UU. la sesión termina 24 horas después del clic. Las tablas varían por país y categoría; lee la de tu tienda.' },
           { q: '¿Puedo usar estos programas fuera de Estados Unidos?', a: 'La elegibilidad varía según el programa y PromptQuorum no pudo confirmar las reglas por país de la mayoría. Amazon gestiona programas por país; su página de ayuda enumera 23 sitios nacionales y las tablas difieren (por ejemplo, 3,0% en «Todas las demás categorías» en Amazon.es y 2,00% para PC en Amazon.co.jp). Revisa las condiciones de cada programa para tu país.' },
@@ -1622,12 +1622,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'Portal de acceso de afiliados de NordVPN', description: 'Página de inicio de sesión leída el 23 de diciembre de 2026; no indica comisiones ni duración de cookie. La página del programa denegó el acceso.' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'Portal de acceso de afiliados de NordVPN', description: 'Página de inicio de sesión leída el 23 de diciembre de 2026; no indica comisiones ni duración de cookie. La página del programa devolvió un error de acceso (403).' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Programa de afiliados de Coursera', description: 'Rango de comisión, ventana de 30 días, productos elegibles y regla de suscripción, leídos el 23 de diciembre de 2026.' },
           { url: 'https://www.datacamp.com/affiliates', title: 'Programa de afiliados de DataCamp', description: 'Tarifas de comisión, ventana de crédito de 7–30 días y solicitud por Impact, leídas el 23 de diciembre de 2026.' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Programas de referidos, afiliados y creadores de Runpod', description: 'Créditos de referido, nivel de afiliado y requisitos, leídos el 23 de diciembre de 2026.' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'Duración de cookie y método de pago, leídos el 23 de diciembre de 2026.' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'Programa de afiliados de DigitalOcean', description: 'Comisión y red CJ, leídas el 23 de diciembre de 2026.' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'Programa de afiliados de DigitalOcean', description: 'Comisión; la página cita CJ y sus botones de registro enlazan a Awin; leídas el 23 de diciembre de 2026.' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Programa de referidos de Vast.ai', description: 'Tarifa de referido y reglas de retirada, leídas el 23 de diciembre de 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Tabla de comisiones de Amazon Afiliados (EE. UU.)', description: 'Comisiones estándar por categoría, leídas el 23 de diciembre de 2026.' },
           { url: 'https://afiliados.amazon.es/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Tabla de comisiones de Amazon.es', description: 'Comisión estándar por categoría para Amazon.es, leída el 23 de diciembre de 2026.' },
@@ -1692,13 +1692,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'comissão afiliados Coursera',
       'monetização desenvolvedor IA',
     ],
-    leadAnswerBlock: 'O PromptQuorum leu as páginas de afiliados de Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai e Amazon em 23 de dezembro de 2026; a NordVPN negou acesso. Cursor e v0/Vercel não publicam valores de comissão.',
+    leadAnswerBlock: 'O PromptQuorum leu as páginas de afiliados de Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai e Amazon em 23 de dezembro de 2026; a NordVPN retornou um erro 403. Cursor e v0/Vercel não publicam valores de comissão.',
     quickAnswerTop: {
       pt: {
         question: 'Quais programas de afiliados pagam mais pelo tráfego de desenvolvedores de IA?',
         answer: 'Segundo as páginas lidas em 23 de dezembro de 2026, a DataCamp indica 15–20% em planos anuais e 50–80% do primeiro mês em planos mensais, a Coursera 15–45%, a Runpod 10% em dinheiro por 6 meses após 25 indicados pagantes, a DigitalOcean 10% do gasto mensal por 12 meses e a Vast.ai 3% em créditos durante a vida de uma conta. A página da NordVPN não pôde ser aberta; trechos de resultados de busca indicam 100% na oferta de um mês, 40% nas ofertas de um e dois anos e 30% nas renovações. Uma porcentagem diz pouco sem a duração e as regras de contagem.',
         bullets: [
-          'NordVPN: página não legível (acesso negado); os trechos indicam 100% na oferta de um mês, 40% em 1–2 anos, 30% nas renovações',
+          'NordVPN: página ilegível (erro 403); trechos: 100% (1 mês), 40% (1–2 anos), 30% (renovações)',
           'Coursera: 15–45% base em compras elegíveis em até 30 dias após um clique; assinatura mensal: só o primeiro mês',
           'DataCamp: 15–20% dos planos anuais, 50–80% do primeiro mês nos mensais; crédito para cadastros em 7–30 dias',
           'Runpod: 10% em dinheiro por 6 meses após 25 indicados pagantes; o programa de indicação paga 5% (Serverless) ou 3% (Pods) em créditos',
@@ -1730,11 +1730,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Você linka um produto com seu link de rastreamento e, se cumprir as regras do programa, ganha uma parte quando leitores se cadastram ou compram; a duração, a janela de cookie e o que conta como venda variam por programa.' },
         ],
         items: [
-          'NordVPN: acesso negado; trechos: 100%, 40% e 30%',
+          'NordVPN: erro de acesso (403); trechos: 100%, 40% e 30%',
           'Coursera: 15–45% base em até 30 dias após um clique; assinatura mensal: só o primeiro mês',
           'DataCamp: 15–20% dos planos anuais, 50–80% do primeiro mês nos mensais; crédito em 7–30 dias',
           'Runpod: 10% em dinheiro por 6 meses após 25 indicados pagantes; cookie de 90 dias; o programa de indicação paga créditos',
-          'DigitalOcean: 10% do gasto mensal por 12 meses, via CJ',
+          'DigitalOcean: 10% do gasto mensal por 12 meses; rede de cadastro CJ ou Awin (a página cita ambas)',
           'Vast.ai: 3% em créditos de indicação durante a vida da conta, 75% sacáveis',
           'Amazon Associados (EUA): 2,50% para componentes de PC, 4,00% para outras categorias; sessão de 24 horas',
           'Cursor e v0/Vercel: nenhum valor público de comissão encontrado',
@@ -1750,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 100% ou 40% em vendas novas, 30% em renovações (trechos)',
-            content: 'O PromptQuorum não conseguiu abrir a página de afiliados da NordVPN em 23 de dezembro de 2026, porque o servidor negou o acesso. Trechos de resultados de busca da página indicam 100% em novos cadastros na oferta de um mês, 40% nas ofertas de um e dois anos e 30% nas renovações. A página de login [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), que o PromptQuorum conseguiu ler, não indica taxas, duração de cookie nem condições de pagamento; esses dados não estão confirmados. Uma porcentagem sobre um plano de um mês incide sobre uma compra pequena.',
+            content: 'O PromptQuorum não conseguiu abrir a página de afiliados da NordVPN em 23 de dezembro de 2026, porque o servidor retornou um erro de acesso (403) à solicitação automatizada do PromptQuorum. Trechos de resultados de busca da página indicam 100% em novos cadastros na oferta de um mês, 40% nas ofertas de um e dois anos e 30% nas renovações. A página de login [affiliates.nordvpn.com](https://affiliates.nordvpn.com/), que o PromptQuorum conseguiu ler, não indica taxas, duração de cookie nem condições de pagamento; esses dados não estão confirmados. Uma porcentagem sobre um plano de um mês incide sobre uma compra pequena.',
             steps: [
               'Leia as condições vigentes na página de afiliados da NordVPN antes de se candidatar',
               'Candidate-se pelo portal [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)',
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 10% em dinheiro após 25 indicados pagantes, antes créditos',
-            content: 'Segundo a [documentação da Runpod](https://docs.runpod.io/accounts-billing/referrals), lida em 23 de dezembro de 2026, o programa de indicação paga 5% do gasto Serverless e 3% do gasto em Pods como créditos Runpod nos primeiros 6 meses; usuários indicados antes de junho de 2025 recebem sem limite de tempo. Uma indicação só conta se o usuário se cadastrar com Google SSO, for novo na Runpod e carregar pelo menos 10 $. O nível de afiliado paga 10% em dinheiro sobre o gasto dos indicados nos primeiros 6 meses, exige 25 usuários indicados pagantes e não pode ser revertido depois de escolhido. A [página do PartnerStack](https://runpod.partnerstack.com/) da Runpod indica cookie de 90 dias, pagamento por PayPal ou Stripe e recebimento no mês seguinte ao ganho.',
+            content: 'Segundo a [documentação da Runpod](https://docs.runpod.io/accounts-billing/referrals), lida em 23 de dezembro de 2026, o programa de indicação paga 5% do gasto Serverless e 3% do gasto em Pods como créditos Runpod nos primeiros 6 meses; usuários indicados antes de junho de 2025 recebem sem limite de tempo (a documentação indica duas datas-limite, 16 e 26 de junho de 2025). Uma indicação só conta se o usuário se cadastrar com Google SSO, for novo na Runpod e carregar pelo menos 10 $. O nível de afiliado paga 10% em dinheiro sobre o gasto dos indicados nos primeiros 6 meses, exige 25 usuários indicados pagantes e não pode ser revertido depois de escolhido. A [página do PartnerStack](https://runpod.partnerstack.com/) da Runpod indica cookie de 90 dias, pagamento por PayPal ou Stripe e recebimento no mês seguinte ao ganho.',
           },
         ],
         affiliateLinks: [
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Amazon Associados (Brasil): 8% para «Informática» e outras categorias listadas na mesma linha, 7% para «Outros». Esse programa tem tabela e regras próprias; confirme no portal brasileiro.',
           'Amazon Associados (EUA): segundo a [tabela de comissões](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ), 2,50% para «PC, PC Components» e 4,00% para as demais categorias. As [políticas](https://affiliate-program.amazon.com/help/operating/policies) da Amazon encerram a sessão 24 horas após o clique; itens no carrinho contam se pedidos em 89 dias. A Amazon exige a frase «As an Amazon Associate I earn from qualifying purchases.».',
-          'Newegg: o PromptQuorum não conseguiu ler a página de afiliados da Newegg (acesso negado em 23 de dezembro de 2026). Diretórios de terceiros indicam entre cerca de 0,5% e 2% e cookie de 7 dias; nada foi confirmado, então verifique a taxa no painel do programa.',
+          'Newegg: o PromptQuorum não conseguiu ler a página de afiliados da Newegg (retornou um erro de acesso 403 em 23 de dezembro de 2026). A taxa e a duração do cookie são desconhecidas, então verifique a taxa no painel do programa.',
         ],
         note: 'A Amazon opera programas por país; sua página de ajuda lista 23 sites nacionais, incluindo o Brasil, e as tabelas de comissão diferem.',
         affiliateLinks: [
@@ -1818,7 +1818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 10% do gasto mensal por 12 meses',
-            content: 'Segundo a [página de afiliados da DigitalOcean](https://www.digitalocean.com/affiliates), um afiliado que indica um novo usuário pagante recebe 10% de comissão por mês, durante um ano, sobre o gasto mensal desse usuário. O cadastro passa pela CJ (Commission Junction), e a página diz que os principais parceiros recebem comissões e pagamentos adicionais. A DigitalOcean lista GPU Droplets entre seus produtos.',
+            content: 'Segundo a [página de afiliados da DigitalOcean](https://www.digitalocean.com/affiliates), um afiliado que indica um novo usuário pagante recebe 10% de comissão por mês, durante um ano, sobre o gasto mensal desse usuário. O texto da página diz que o cadastro passa pela CJ (Commission Junction), mas os dois botões "Become an affiliate" levam à Awin; confirme qual rede se aplica antes de se candidatar. A página diz ainda que os principais parceiros recebem comissões e pagamentos adicionais. A DigitalOcean lista GPU Droplets entre seus produtos.',
           },
           {
             title: 'Vast.ai — 3% em créditos de indicação durante a vida da conta',
@@ -1856,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: 'Calculadora de ganhos mensais',
+        title: 'Exemplo de cálculo de ganhos',
         content: 'É aritmética com premissas declaradas, não uma previsão nem um resultado medido pelo PromptQuorum: 2% dos visitantes clicam, 3% dos cliques compram e a comissão média é de R$ 300 por venda.',
         numberedItems: [
           '1.000 visitantes por mês → 20 cliques → 0,6 venda → cerca de R$ 180',
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Leia as condições vigentes de cada programa antes de se candidatar: o nível em dinheiro da Runpod exige 25 indicados pagantes, a Vercel aceita a critério exclusivo, a DataCamp indica decisão em 72 horas e a página da Coursera não menciona a combinação com a Udemy.',
           'Configure o rastreamento de links. Adicione data-affiliate="nome-do-programa" aos links de afiliado e registre um evento affiliate_click no umami ou GA4 a cada clique.',
           'Coloque o aviso de afiliação no topo de cada página com links de afiliado. Exemplo: «Esta página contém links de afiliado. Se você comprar por eles, o editor pode receber uma comissão sem custo adicional para você.» A Amazon exige sua própria frase; confirme a redação no portal dela.',
-          'Revise cada painel uma vez por mês (PartnerStack para Runpod, Impact para Coursera e DataCamp, CJ para DigitalOcean) e remova os links que não convertem.',
+          'Revise cada painel uma vez por mês (PartnerStack para Runpod, Impact para Coursera e DataCamp, CJ ou Awin para DigitalOcean, conforme a rede de cadastro) e remova os links que não convertem.',
         ],
         faqs: [
           { q: 'Os programas de afiliados exigem um tráfego mínimo?', a: 'As páginas de Coursera, DataCamp e DigitalOcean lidas pelo PromptQuorum não indicam audiência mínima. O nível em dinheiro da Runpod exige 25 usuários indicados pagantes, a Vercel aceita candidatos a critério exclusivo e a DataCamp indica decisão em 72 horas. O PromptQuorum não conseguiu ler as condições da NordVPN.' },
@@ -1890,7 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'Qual programa de afiliados indica a maior porcentagem na primeira venda?', a: 'Entre as páginas lidas ou vistas em trechos em 23 de dezembro de 2026, a NordVPN indica a maior porcentagem na primeira venda: 100% na oferta de um mês e 40% nas de um e dois anos, com 30% nas renovações. Esses números vêm de trechos de resultados de busca, porque a página da NordVPN negou o acesso. Uma porcentagem sobre um plano de um mês incide sobre uma compra pequena; compare o ganho por venda, não a porcentagem.' },
+          { q: 'Qual programa de afiliados indica a maior porcentagem na primeira venda?', a: 'Entre as páginas lidas ou vistas em trechos em 23 de dezembro de 2026, a NordVPN indica a maior porcentagem na primeira venda: 100% na oferta de um mês e 40% nas de um e dois anos, com 30% nas renovações. Esses números vêm de trechos de resultados de busca, porque a página da NordVPN retornou um erro de acesso (403) à solicitação automatizada do PromptQuorum. Uma porcentagem sobre um plano de um mês incide sobre uma compra pequena; compare o ganho por venda, não a porcentagem.' },
           { q: 'A Runpod tem programa de afiliados ou só de indicação?', a: 'Os dois, segundo a documentação da Runpod lida em 23 de dezembro de 2026. O programa de indicação paga 5% do gasto Serverless e 3% do gasto em Pods como créditos por 6 meses. Após 25 usuários indicados pagantes, um afiliado pode passar ao nível PartnerStack, que paga 10% em dinheiro sobre o gasto dos indicados por 6 meses; a escolha é permanente. O nível em dinheiro paga dinheiro em vez de créditos, mas só é alcançado depois das 25 indicações.' },
           { q: 'Vale a pena entrar no Amazon Associados com uma comissão baixa?', a: 'Possivelmente, se seu público compra hardware. Segundo a tabela da Amazon.com.br, «Informática» paga 8%; um pedido de R$ 100 gera R$ 8 antes de devoluções e exclusões. As tabelas variam por país e categoria; leia a do seu marketplace.' },
           { q: 'Posso usar esses programas fora dos Estados Unidos?', a: 'A elegibilidade varia por programa e o PromptQuorum não conseguiu confirmar as regras por país da maioria. A Amazon opera programas por país; sua página de ajuda lista 23 sites nacionais e as tabelas diferem (por exemplo, 8% para «Informática» na Amazon.com.br e 2,00% para PC na Amazon.co.jp). Confira as condições de cada programa para o seu país.' },
@@ -1901,12 +1901,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'Portal de login de afiliados da NordVPN', description: 'Página de login lida em 23 de dezembro de 2026; não indica comissões nem duração de cookie. A página do programa negou o acesso.' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'Portal de login de afiliados da NordVPN', description: 'Página de login lida em 23 de dezembro de 2026; não indica comissões nem duração de cookie. A página do programa retornou um erro de acesso (403).' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Programa de afiliados da Coursera', description: 'Faixa de comissão, janela de 30 dias, produtos elegíveis e regra de assinatura, lidos em 23 de dezembro de 2026.' },
           { url: 'https://www.datacamp.com/affiliates', title: 'Programa de afiliados da DataCamp', description: 'Taxas de comissão, janela de crédito de 7–30 dias e candidatura pelo Impact, lidas em 23 de dezembro de 2026.' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Programas de indicação, afiliados e criadores da Runpod', description: 'Créditos de indicação, nível de afiliado e requisitos, lidos em 23 de dezembro de 2026.' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'Duração de cookie e forma de pagamento, lidas em 23 de dezembro de 2026.' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'Programa de afiliados da DigitalOcean', description: 'Comissão e rede CJ, lidas em 23 de dezembro de 2026.' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'Programa de afiliados da DigitalOcean', description: 'Comissão; a página cita CJ e seus botões de cadastro levam à Awin; lidas em 23 de dezembro de 2026.' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Programa de indicação da Vast.ai', description: 'Taxa de indicação e regras de saque, lidas em 23 de dezembro de 2026.' },
           { url: 'https://associados.amazon.com.br/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Tabela de comissões da Amazon.com.br', description: 'Comissão padrão por categoria para a Amazon.com.br, lida em 23 de dezembro de 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Tabela de comissões do Amazon Associados (EUA)', description: 'Comissões padrão por categoria, lidas em 23 de dezembro de 2026.' },
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'عمولة Coursera',
       'تحقيق الدخل لمطوّري الذكاء الاصطناعي',
     ],
-    leadAnswerBlock: 'قرأ PromptQuorum صفحات الشراكة لدى Coursera وDataCamp وRunpod وDigitalOcean وVast.ai وAmazon في 23 ديسمبر 2026، بينما رفضت NordVPN الوصول إلى صفحتها. لا تنشر Cursor وv0/Vercel مبالغ عمولة علناً. تتغير النسب، ولم يختبر PromptQuorum أي برنامج.',
+    leadAnswerBlock: 'قرأ PromptQuorum صفحات الشراكة لدى Coursera وDataCamp وRunpod وDigitalOcean وVast.ai وAmazon في 23 ديسمبر 2026، بينما أعادت صفحة NordVPN خطأ وصول (403). لا تنشر Cursor وv0/Vercel مبالغ عمولة علناً. تتغير النسب، ولم يختبر PromptQuorum أي برنامج.',
     quickAnswerTop: {
       ar: {
         question: 'أي برامج الشراكة تدفع أكثر لزيارات مطوّري الذكاء الاصطناعي؟',
@@ -2012,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Coursera: 15–45% أساسية خلال 30 يوماً من النقرة؛ الاشتراك الشهري: الشهر الأول فقط',
           'DataCamp: 15–20% من الخطط السنوية و50–80% من الشهر الأول في الخطط الشهرية؛ يُحتسب التسجيل خلال 7–30 يوماً',
           'Runpod: 10% نقداً لمدة 6 أشهر بعد 25 مُحالاً دافعاً؛ ملف الارتباط 90 يوماً؛ برنامج الإحالة يدفع رصيداً',
-          'DigitalOcean: 10% من الإنفاق الشهري لمدة 12 شهراً، عبر CJ',
+          'DigitalOcean: 10% من الإنفاق الشهري لمدة 12 شهراً؛ شبكة التسجيل CJ أو Awin (الصفحة تذكر الاثنتين)',
           'Vast.ai: رصيد إحالة 3% طوال عمر الحساب، ويمكن سحب 75%',
           'Amazon Associates (الولايات المتحدة): 2.50% لمكوّنات الحاسب و4.00% للفئات الأخرى؛ جلسة 24 ساعة',
           'Cursor وv0/Vercel: لم يُعثر على مبالغ عمولة علنية',
@@ -2028,7 +2028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 100% أو 40% على المبيعات الجديدة و30% على التجديدات (مقتطفات)',
-            content: 'لم يتمكن PromptQuorum من فتح صفحة الشراكة لدى NordVPN في 23 ديسمبر 2026 لأن الخادم رفض الوصول. وتذكر مقتطفات نتائج البحث للصفحة نسبة 100% للتسجيلات الجديدة على عرض الشهر الواحد، و40% على عروض السنة والسنتين، و30% على التجديدات. أما صفحة تسجيل الدخول [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) التي استطاع PromptQuorum قراءتها فلا تذكر نسباً ولا مدة ملف الارتباط ولا شروط الدفع، لذا فهذه البيانات غير مؤكدة. والنسبة على خطة الشهر الواحد تنطبق على عملية شراء صغيرة.',
+            content: 'لم يتمكن PromptQuorum من فتح صفحة الشراكة لدى NordVPN في 23 ديسمبر 2026 لأن الخادم أعاد خطأ وصول (403) لطلب PromptQuorum الآلي. وتذكر مقتطفات نتائج البحث للصفحة نسبة 100% للتسجيلات الجديدة على عرض الشهر الواحد، و40% على عروض السنة والسنتين، و30% على التجديدات. أما صفحة تسجيل الدخول [affiliates.nordvpn.com](https://affiliates.nordvpn.com/) التي استطاع PromptQuorum قراءتها فلا تذكر نسباً ولا مدة ملف الارتباط ولا شروط الدفع، لذا فهذه البيانات غير مؤكدة. والنسبة على خطة الشهر الواحد تنطبق على عملية شراء صغيرة.',
             steps: [
               'اقرأ الشروط الحالية في صفحة الشراكة لدى NordVPN قبل التقديم',
               'قدّم عبر البوابة [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)',
@@ -2041,7 +2041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 10% نقداً بعد 25 مُحالاً دافعاً، وقبلها رصيد',
-            content: 'بحسب [وثائق Runpod](https://docs.runpod.io/accounts-billing/referrals) التي قُرئت في 23 ديسمبر 2026، يدفع برنامج الإحالة 5% من إنفاق Serverless و3% من إنفاق Pods على شكل رصيد Runpod خلال أول 6 أشهر؛ ويُدفع للمستخدمين المُحالين قبل يونيو 2025 دون حد زمني. لا تُحتسب الإحالة إلا إذا سجّل المستخدم عبر Google SSO وكان جديداً على Runpod وشحن 10 دولارات على الأقل. وتدفع فئة الشراكة 10% نقداً على إنفاق المُحالين في أول 6 أشهر، وتتطلب 25 مستخدماً مُحالاً دافعاً، ولا يمكن التراجع عنها بعد اختيارها. وتذكر [صفحة PartnerStack](https://runpod.partnerstack.com/) لدى Runpod ملف ارتباط مدته 90 يوماً، والدفع عبر PayPal أو Stripe، والدفع في الشهر التالي لاكتساب العمولة.',
+            content: 'بحسب [وثائق Runpod](https://docs.runpod.io/accounts-billing/referrals) التي قُرئت في 23 ديسمبر 2026، يدفع برنامج الإحالة 5% من إنفاق Serverless و3% من إنفاق Pods على شكل رصيد Runpod خلال أول 6 أشهر؛ ويُدفع للمستخدمين المُحالين قبل يونيو 2025 دون حد زمني (تذكر الوثائق تاريخي قطع مختلفين: 16 و26 يونيو 2025). لا تُحتسب الإحالة إلا إذا سجّل المستخدم عبر Google SSO وكان جديداً على Runpod وشحن 10 دولارات على الأقل. وتدفع فئة الشراكة 10% نقداً على إنفاق المُحالين في أول 6 أشهر، وتتطلب 25 مستخدماً مُحالاً دافعاً، ولا يمكن التراجع عنها بعد اختيارها. وتذكر [صفحة PartnerStack](https://runpod.partnerstack.com/) لدى Runpod ملف ارتباط مدته 90 يوماً، والدفع عبر PayPal أو Stripe، والدفع في الشهر التالي لاكتساب العمولة.',
           },
         ],
         affiliateLinks: [
@@ -2080,7 +2080,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'تدفع برامج التجزئة نسبة صغيرة على طلبات كبيرة. في جدول العمولات القياسي الأمريكي لدى Amazon، الذي قُرئ في 23 ديسمبر 2026، تبلغ نسبة «PC, PC Components» ‏2.50% و«All Other Categories» ‏4.00%، فطلب مكوّنات حاسب بقيمة 100 دولار يحقق 2.50 دولار قبل المرتجعات والاستثناءات. وبخصوص سحابة GPU راجع [مقارنة مزوّدي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers) و[مراجعة Runpod](/ar/power-local-llm/runpod-review).',
         items: [
           'Amazon Associates (الولايات المتحدة): بحسب [جدول العمولات](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ)، تبلغ 2.50% لـ«PC, PC Components» و4.00% لباقي الفئات. وتنهي [سياسات](https://affiliate-program.amazon.com/help/operating/policies) Amazon الجلسة بعد 24 ساعة من النقرة؛ وتُحتسب عناصر السلة إذا طُلبت خلال 89 يوماً. وتشترط Amazon العبارة «As an Amazon Associate I earn from qualifying purchases.».',
-          'Newegg: لم يتمكن PromptQuorum من قراءة صفحة الشراكة لدى Newegg (رُفض الوصول في 23 ديسمبر 2026). وتذكر أدلة من جهات خارجية نسباً بين 0.5% و2% تقريباً وملف ارتباط مدته 7 أيام؛ ولم يتأكد أي منها، فتحقق من النسبة في لوحة البرنامج.',
+          'Newegg: لم يتمكن PromptQuorum من قراءة صفحة الشراكة لدى Newegg (أعادت خطأ وصول 403 في 23 ديسمبر 2026). النسبة ومدة ملف الارتباط غير معروفتين، فتحقق من النسبة في لوحة البرنامج.',
         ],
         note: 'تشغّل Amazon برامج مستقلة لكل بلد؛ وتسرد صفحة المساعدة لديها 23 موقعاً وطنياً، منها السعودية والإمارات ومصر، وتختلف جداول العمولات بينها. ولم يقرأ PromptQuorum شروط هذه المواقع.',
         affiliateLinks: [
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 10% من الإنفاق الشهري لمدة 12 شهراً',
-            content: 'بحسب [صفحة الشراكة لدى DigitalOcean](https://www.digitalocean.com/affiliates)، يحصل الشريك الذي يُحيل مستخدماً جديداً دافعاً على عمولة 10% كل شهر لمدة سنة من الإنفاق الشهري لذلك المستخدم. ويتم التسجيل عبر CJ (Commission Junction)، وتذكر الصفحة أن أفضل الشركاء يحصلون على عمولات ودفعات إضافية. وتدرج DigitalOcean أجهزة GPU Droplets ضمن منتجاتها.',
+            content: 'بحسب [صفحة الشراكة لدى DigitalOcean](https://www.digitalocean.com/affiliates)، يحصل الشريك الذي يُحيل مستخدماً جديداً دافعاً على عمولة 10% كل شهر لمدة سنة من الإنفاق الشهري لذلك المستخدم. ويقول نص الصفحة إن التسجيل يتم عبر CJ (Commission Junction)، لكن زرَّي "Become an affiliate" كليهما يرتبطان بـAwin؛ تحقق من الشبكة المطبقة قبل التقديم. وتذكر الصفحة أيضاً أن أفضل الشركاء يحصلون على عمولات ودفعات إضافية. وتدرج DigitalOcean أجهزة GPU Droplets ضمن منتجاتها.',
           },
           {
             title: 'Vast.ai — 3% رصيد إحالة طوال عمر الحساب',
@@ -2133,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: 'حاسبة الأرباح الشهرية',
+        title: 'مثال حسابي للدخل',
         content: 'هذه عملية حسابية بافتراضات معلنة، وليست توقعاً ولا نتيجة قاسها PromptQuorum: ينقر 2% من الزوار، ويشتري 3% من النقرات، ومتوسط العمولة 66 دولاراً لكل عملية بيع.',
         numberedItems: [
           '1,000 زائر شهرياً ← 20 نقرة ← 0.6 عملية بيع ← نحو 40 دولاراً',
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'اقرأ الشروط الحالية لكل برنامج قبل التقديم: فئة Runpod النقدية تتطلب 25 مُحالاً دافعاً، وتقبل Vercel بتقديرها وحدها، وتذكر DataCamp قراراً خلال 72 ساعة، ولا تذكر صفحة Coursera دمجها مع Udemy.',
           'أعدّ تتبع الروابط. أضف data-affiliate="اسم-البرنامج" إلى روابط الشراكة وسجّل حدث affiliate_click في umami أو GA4 عند كل نقرة.',
           'ضع إفصاح الشراكة في أعلى كل صفحة تحتوي روابط شراكة. مثال: «تحتوي هذه الصفحة على روابط شراكة. إذا اشتريت عبرها فقد يحصل الناشر على عمولة دون تكلفة إضافية عليك.» وتشترط Amazon عبارتها الخاصة؛ تحقق من صياغتها في بوابتها.',
-          'راجع كل لوحة شهرياً (PartnerStack لـRunpod، وImpact لـCoursera وDataCamp، وCJ لـDigitalOcean) وأزل الروابط التي لا تحقق تحويلات.',
+          'راجع كل لوحة شهرياً (PartnerStack لـRunpod، وImpact لـCoursera وDataCamp، وCJ أو Awin لـDigitalOcean بحسب شبكة التسجيل) وأزل الروابط التي لا تحقق تحويلات.',
         ],
         faqs: [
           { q: 'هل تشترط برامج الشراكة حداً أدنى من الزيارات؟', a: 'لا تذكر صفحات Coursera وDataCamp وDigitalOcean التي قرأها PromptQuorum حداً أدنى للجمهور. وتتطلب فئة Runpod النقدية 25 مستخدماً مُحالاً دافعاً، وتقبل Vercel المتقدمين بتقديرها وحدها، وتذكر DataCamp قراراً خلال 72 ساعة. ولم يتمكن PromptQuorum من قراءة شروط NordVPN.' },
@@ -2167,7 +2167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'أي برنامج شراكة يذكر أعلى نسبة على أول عملية بيع؟', a: 'من بين الصفحات التي قُرئت أو شوهدت مقتطفاتها في 23 ديسمبر 2026، تذكر NordVPN أعلى نسبة على أول عملية بيع: 100% على عرض الشهر الواحد و40% على عروض السنة والسنتين، مع 30% على التجديدات. هذه الأرقام من مقتطفات نتائج البحث لأن صفحة NordVPN رفضت الوصول. والنسبة على خطة الشهر الواحد تنطبق على شراء صغير؛ لذا قارن الدخل لكل عملية بيع لا النسبة.' },
+          { q: 'أي برنامج شراكة يذكر أعلى نسبة على أول عملية بيع؟', a: 'من بين الصفحات التي قُرئت أو شوهدت مقتطفاتها في 23 ديسمبر 2026، تذكر NordVPN أعلى نسبة على أول عملية بيع: 100% على عرض الشهر الواحد و40% على عروض السنة والسنتين، مع 30% على التجديدات. هذه الأرقام من مقتطفات نتائج البحث لأن صفحة NordVPN أعادت خطأ وصول (403) لطلب PromptQuorum الآلي. والنسبة على خطة الشهر الواحد تنطبق على شراء صغير؛ لذا قارن الدخل لكل عملية بيع لا النسبة.' },
           { q: 'هل لدى Runpod برنامج شراكة أم برنامج إحالة فقط؟', a: 'كلاهما، بحسب وثائق Runpod التي قُرئت في 23 ديسمبر 2026. يدفع برنامج الإحالة 5% من إنفاق Serverless و3% من إنفاق Pods رصيداً لمدة 6 أشهر. وبعد 25 مستخدماً مُحالاً دافعاً يمكن للشريك الانتقال إلى فئة PartnerStack التي تدفع 10% نقداً على إنفاق المُحالين لمدة 6 أشهر؛ والاختيار دائم. تدفع الفئة النقدية مالاً بدل الرصيد، لكن لا يمكن الوصول إليها إلا بعد 25 إحالة.' },
           { q: 'هل يستحق الانضمام إلى Amazon Associates مع نسبة عمولة منخفضة؟', a: 'ربما، إذا كان جمهورك يشتري الأجهزة. بحسب الجدول الأمريكي، تبلغ نسبة مكوّنات الحاسب 2.50%، وطلب بقيمة 100 دولار يحقق 2.50 دولار قبل المرتجعات والاستثناءات، وتنتهي الجلسة بعد 24 ساعة من النقرة. وتختلف الجداول بحسب البلد والفئة، فاقرأ جدول متجرك.' },
           { q: 'هل يمكن استخدام برامج الشراكة هذه خارج الولايات المتحدة؟', a: 'تختلف الأهلية من برنامج إلى آخر، ولم يتمكن PromptQuorum من تأكيد قواعد الدول لمعظمها. تشغّل Amazon برامج مستقلة لكل بلد؛ وتسرد صفحة المساعدة لديها 23 موقعاً وطنياً، وتختلف الجداول (مثلاً 2.00% لـPC على Amazon.co.jp). تحقق من شروط كل برنامج لبلدك.' },
@@ -2178,12 +2178,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'بوابة تسجيل الدخول لشراكة NordVPN', description: 'صفحة تسجيل الدخول قُرئت في 23 ديسمبر 2026؛ لا تذكر نسب عمولة أو مدة ملف ارتباط. ورفضت صفحة البرنامج نفسها الوصول.' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'بوابة تسجيل الدخول لشراكة NordVPN', description: 'صفحة تسجيل الدخول قُرئت في 23 ديسمبر 2026؛ لا تذكر نسب عمولة أو مدة ملف ارتباط. وأعادت صفحة البرنامج نفسها خطأ وصول (403).' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'برنامج شراكة Coursera', description: 'نطاق العمولة ونافذة 30 يوماً والمنتجات المؤهلة وقاعدة الاشتراك، قُرئت في 23 ديسمبر 2026.' },
           { url: 'https://www.datacamp.com/affiliates', title: 'برنامج شراكة DataCamp', description: 'نسب العمولة ونافذة الاحتساب 7–30 يوماً والتقديم عبر Impact، قُرئت في 23 ديسمبر 2026.' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'برامج الإحالة والشراكة والمبدعين لدى Runpod', description: 'رصيد الإحالة وفئة الشراكة والشروط، قُرئت في 23 ديسمبر 2026.' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: 'مدة ملف الارتباط وطريقة الدفع، قُرئت في 23 ديسمبر 2026.' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'برنامج شراكة DigitalOcean', description: 'العمولة وشبكة CJ، قُرئت في 23 ديسمبر 2026.' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'برنامج شراكة DigitalOcean', description: 'العمولة؛ نص الصفحة يذكر CJ وأزرار التسجيل ترتبط بـAwin؛ قُرئت في 23 ديسمبر 2026.' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'برنامج إحالة Vast.ai', description: 'نسبة الإحالة وقواعد السحب، قُرئت في 23 ديسمبر 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ', title: 'جدول عمولات Amazon Associates (الولايات المتحدة)', description: 'نسب العمولة القياسية بحسب الفئة، قُرئت في 23 ديسمبر 2026.' },
           { url: 'https://affiliate-program.amazon.com/help/operating/policies', title: 'سياسات برنامج Amazon Associates', description: 'مدة الجلسة وقاعدة السلة، قُرئت في 23 ديسمبر 2026.' },
@@ -2246,13 +2246,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Coursera 제휴 수수료',
       'AI 개발자 수익화',
     ],
-    leadAnswerBlock: 'PromptQuorum는 2026년 12월 23일에 Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon Associates의 제휴 페이지를 읽었습니다. NordVPN은 페이지 접근을 거부했습니다. Cursor와 v0/Vercel은 수수료 금액을 공개하지 않습니다. 수수료율은 바뀌며, PromptQuorum는 어떤 프로그램도 테스트하지 않았습니다.',
+    leadAnswerBlock: 'PromptQuorum는 2026년 12월 23일에 Coursera, DataCamp, Runpod, DigitalOcean, Vast.ai, Amazon Associates의 제휴 페이지를 읽었습니다. NordVPN 페이지는 접근 오류(403)를 반환했습니다. Cursor와 v0/Vercel은 수수료 금액을 공개하지 않습니다. 수수료율은 바뀌며, PromptQuorum는 어떤 프로그램도 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'AI 개발자 트래픽에서 수익이 가장 큰 제휴 프로그램은 무엇입니까?',
         answer: '2026년 12월 23일에 읽은 페이지에 따르면 DataCamp는 연간 플랜 15–20%와 월간 플랜 첫 달 50–80%, Coursera는 15–45%, Runpod는 유료 추천 25명 이후 6개월간 현금 10%, DigitalOcean은 12개월간 월 지출의 10%, Vast.ai는 계정 존속 기간 동안 크레딧 3%를 제시합니다. NordVPN 페이지는 열 수 없었고, 검색 결과 발췌에는 1개월 상품 100%, 1년·2년 상품 40%, 갱신 30%로 나와 있습니다. 기간과 실적 인정 규칙 없이 비율만으로는 비교하기 어렵습니다.',
         bullets: [
-          'NordVPN: 페이지를 읽을 수 없음(접근 거부), 발췌에는 1개월 상품 100%, 1–2년 상품 40%, 갱신 30%',
+          'NordVPN: 페이지를 읽을 수 없음(접근 오류 403), 발췌에는 1개월 상품 100%, 1–2년 상품 40%, 갱신 30%',
           'Coursera: 클릭 후 30일 이내 대상 구매에 기본 15–45%, 월간 구독은 첫 달만',
           'DataCamp: 연간 플랜 15–20%, 월간 플랜 첫 달 50–80%, 7–30일 이내 가입 인정',
           'Runpod: 유료 추천 25명 이후 6개월간 현금 10%, 추천 프로그램은 크레딧 5%(Serverless) 또는 3%(Pod)',
@@ -2284,11 +2284,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '자신의 추적 링크로 제품을 소개하고, 프로그램 규칙을 충족하면 독자가 가입하거나 구매할 때 일정 몫을 받습니다. 기간, 쿠키 길이, 실적 인정 기준은 프로그램마다 다릅니다.' },
         ],
         items: [
-          'NordVPN: 프로그램 페이지 접근 거부, 발췌에는 1개월 상품 100%, 1–2년 상품 40%, 갱신 30%',
+          'NordVPN: 프로그램 페이지 접근 오류(403), 발췌에는 1개월 상품 100%, 1–2년 상품 40%, 갱신 30%',
           'Coursera: 클릭 후 30일 이내 기본 15–45%, 월간 구독은 첫 달만',
           'DataCamp: 연간 플랜 15–20%, 월간 플랜 첫 달 50–80%, 7–30일 이내 인정',
           'Runpod: 유료 추천 25명 이후 6개월간 현금 10%, 쿠키 90일, 추천 프로그램은 크레딧 지급',
-          'DigitalOcean: 월 지출의 10%를 12개월간, CJ 경유',
+          'DigitalOcean: 월 지출의 10%를 12개월간, 가입 네트워크는 CJ 또는 Awin(페이지에 둘 다 나옴)',
           'Vast.ai: 추천 크레딧 3%를 계정 존속 기간 동안, 75% 현금화 가능',
           'Amazon Associates(미국): PC 부품 2.50%, 기타 카테고리 4.00%, 세션 24시간',
           'Cursor와 v0/Vercel: 공개된 수수료 금액을 찾지 못함',
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'NordVPN — 신규 100% 또는 40%, 갱신 30%(발췌)',
-            content: 'PromptQuorum는 서버가 접근을 거부해 2026년 12월 23일에 NordVPN의 제휴 페이지를 열 수 없었습니다. 페이지의 검색 결과 발췌에는 신규 가입 시 1개월 상품 100%, 1년·2년 상품 40%, 갱신 30%로 나와 있습니다. 읽을 수 있었던 로그인 페이지 [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)에는 수수료율, 쿠키 기간, 지급 조건이 없어 이 항목들은 확인되지 않았습니다. 1개월 상품에 적용되는 비율은 소액 구매에 대한 것입니다.',
+            content: 'PromptQuorum는 서버가 PromptQuorum의 자동 요청에 접근 오류(403)를 반환해 2026년 12월 23일에 NordVPN의 제휴 페이지를 열 수 없었습니다. 페이지의 검색 결과 발췌에는 신규 가입 시 1개월 상품 100%, 1년·2년 상품 40%, 갱신 30%로 나와 있습니다. 읽을 수 있었던 로그인 페이지 [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)에는 수수료율, 쿠키 기간, 지급 조건이 없어 이 항목들은 확인되지 않았습니다. 1개월 상품에 적용되는 비율은 소액 구매에 대한 것입니다.',
             steps: [
               '신청 전에 NordVPN 제휴 페이지에서 최신 조건을 읽습니다',
               '포털 [affiliates.nordvpn.com](https://affiliates.nordvpn.com/)에서 신청합니다',
@@ -2317,7 +2317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Runpod — 유료 추천 25명 이후 현금 10%, 그 전에는 크레딧',
-            content: '[Runpod 문서](https://docs.runpod.io/accounts-billing/referrals)(2026년 12월 23일에 읽은 내용)에 따르면 추천 프로그램은 처음 6개월 동안 Serverless 지출의 5%와 Pod 지출의 3%를 Runpod 크레딧으로 지급합니다. 2025년 6월 이전에 추천된 사용자는 기간 제한이 없습니다. 추천은 사용자가 Google SSO로 가입하고, Runpod 신규 사용자이며, 10달러 이상을 충전한 경우에만 인정됩니다. 제휴 단계는 추천 대상의 처음 6개월 지출에 현금 10%를 지급하고, 유료 추천 사용자 25명이 필요하며, 선택한 뒤에는 되돌릴 수 없습니다. Runpod의 [PartnerStack 페이지](https://runpod.partnerstack.com/)에는 쿠키 90일, PayPal 또는 Stripe 지급, 발생 다음 달 지급이 적혀 있습니다.',
+            content: '[Runpod 문서](https://docs.runpod.io/accounts-billing/referrals)(2026년 12월 23일에 읽은 내용)에 따르면 추천 프로그램은 처음 6개월 동안 Serverless 지출의 5%와 Pod 지출의 3%를 Runpod 크레딧으로 지급합니다. 2025년 6월 이전에 추천된 사용자는 기간 제한이 없습니다(문서에는 2025년 6월 16일과 6월 26일, 두 개의 기준일이 나옵니다). 추천은 사용자가 Google SSO로 가입하고, Runpod 신규 사용자이며, 10달러 이상을 충전한 경우에만 인정됩니다. 제휴 단계는 추천 대상의 처음 6개월 지출에 현금 10%를 지급하고, 유료 추천 사용자 25명이 필요하며, 선택한 뒤에는 되돌릴 수 없습니다. Runpod의 [PartnerStack 페이지](https://runpod.partnerstack.com/)에는 쿠키 90일, PayPal 또는 Stripe 지급, 발생 다음 달 지급이 적혀 있습니다.',
           },
         ],
         affiliateLinks: [
@@ -2353,10 +2353,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       tier3: {
         id: 'tier-3-hardware-infrastructure',
         title: '3단계 — 하드웨어 및 인프라',
-        content: '판매 프로그램은 큰 주문에 작은 비율을 지급합니다. Amazon 미국의 표준 수수료표(2026년 12월 23일에 읽은 내용)에서 "PC, PC Components"는 2.50%, "All Other Categories"는 4.00%이므로, 10만 원어치 PC 부품 주문은 반품과 제외 항목을 반영하기 전 2,500원입니다. GPU 클라우드는 [클라우드 GPU 제공업체 비교](/ko/power-local-llm/best-cloud-gpu-providers)와 [Runpod 리뷰](/ko/power-local-llm/runpod-review)를 참고하십시오.',
+        content: '판매 프로그램은 큰 주문에 작은 비율을 지급합니다. Amazon 미국의 표준 수수료표(2026년 12월 23일에 읽은 내용)에서 "PC, PC Components"는 2.50%, "All Other Categories"는 4.00%이므로, 100달러어치 PC 부품 주문은 반품과 제외 항목을 반영하기 전 2.50달러입니다. GPU 클라우드는 [클라우드 GPU 제공업체 비교](/ko/power-local-llm/best-cloud-gpu-providers)와 [Runpod 리뷰](/ko/power-local-llm/runpod-review)를 참고하십시오.',
         items: [
           'Amazon Associates(미국): Amazon의 [수수료표](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ)에 따르면 "PC, PC Components"는 2.50%, 그 밖의 카테고리는 4.00%입니다. Amazon의 [정책](https://affiliate-program.amazon.com/help/operating/policies)은 클릭 24시간 뒤 세션이 끝나며, 장바구니에 담은 상품은 89일 이내 주문 시 인정된다고 합니다. Amazon은 "As an Amazon Associate I earn from qualifying purchases." 문구를 요구합니다.',
-          'Newegg: PromptQuorum는 Newegg의 제휴 페이지를 읽을 수 없었습니다(2026년 12월 23일 접근 거부). 제3자 디렉터리에는 약 0.5%에서 2%, 쿠키 7일로 나와 있으나 확인하지 못했으므로, 프로그램 대시보드에서 비율을 확인하십시오.',
+          'Newegg: PromptQuorum는 Newegg의 제휴 페이지를 읽을 수 없었습니다(2026년 12월 23일 접근 오류 403 반환). 수수료율과 쿠키 기간은 알 수 없으므로, 프로그램 대시보드에서 비율을 확인하십시오.',
         ],
         note: 'Amazon은 국가별로 별도 프로그램을 운영하며 도움말 페이지에 23개 국가 사이트가 나와 있고 수수료표는 서로 다릅니다. 쿠팡 파트너스의 약관은 PromptQuorum가 읽지 못했습니다.',
         affiliateLinks: [
@@ -2371,7 +2371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'DigitalOcean — 월 지출의 10%를 12개월간',
-            content: '[DigitalOcean 제휴 페이지](https://www.digitalocean.com/affiliates)에 따르면 신규 유료 사용자를 추천한 제휴 회원은 그 사용자의 월 지출에 대해 1년간 매달 10% 수수료를 받습니다. 가입은 CJ(Commission Junction)를 통하며, 페이지에는 상위 파트너가 추가 수수료와 지급을 받는다고 되어 있습니다. DigitalOcean은 제품으로 GPU Droplets를 소개합니다.',
+            content: '[DigitalOcean 제휴 페이지](https://www.digitalocean.com/affiliates)에 따르면 신규 유료 사용자를 추천한 제휴 회원은 그 사용자의 월 지출에 대해 1년간 매달 10% 수수료를 받습니다. 페이지 본문에는 가입이 CJ(Commission Junction)를 통한다고 되어 있지만, "Become an affiliate" 버튼 두 개는 모두 Awin으로 연결됩니다. 신청 전에 어느 네트워크가 적용되는지 확인하십시오. 페이지에는 상위 파트너가 추가 수수료와 지급을 받는다고도 되어 있습니다. DigitalOcean은 제품으로 GPU Droplets를 소개합니다.',
           },
           {
             title: 'Vast.ai — 추천 크레딧 3%를 계정 존속 기간 동안',
@@ -2409,7 +2409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       earningsCalculator: {
         id: 'earnings-calculator',
-        title: '월 수익 계산기',
+        title: '수익 계산 예시',
         content: '이것은 가정을 밝힌 산수이며, 예측도 PromptQuorum가 측정한 결과도 아닙니다. 방문자의 2%가 클릭하고, 클릭의 3%가 구매하며, 건당 평균 수수료는 80,000원이라고 가정합니다.',
         numberedItems: [
           '월 1,000명 방문 → 20회 클릭 → 0.6건 → 약 48,000원',
@@ -2429,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '신청 전에 각 프로그램의 최신 조건을 읽습니다. Runpod의 현금 단계는 유료 추천 25명이 필요하고, Vercel은 단독 재량으로 승인하며, DataCamp는 72시간 이내 결정을 밝히고, Coursera 페이지에는 Udemy와의 통합 언급이 없습니다.',
           '링크 추적을 설정합니다. 제휴 링크에 data-affiliate="프로그램명"을 추가하고, 클릭할 때마다 umami 또는 GA4에 affiliate_click 이벤트를 기록합니다.',
           '제휴 링크가 있는 모든 페이지 상단에 고지 문구를 넣습니다. 예: "이 페이지에는 제휴 링크가 포함되어 있습니다. 링크를 통해 구매하시면 추가 비용 없이 게시자가 수수료를 받을 수 있습니다." Amazon은 자체 문구를 요구하므로 포털에서 문구를 확인하십시오.',
-          '대시보드를 매달 확인합니다(Runpod는 PartnerStack, Coursera와 DataCamp는 Impact, DigitalOcean은 CJ). 전환이 없는 링크는 제거합니다.',
+          '대시보드를 매달 확인합니다(Runpod는 PartnerStack, Coursera와 DataCamp는 Impact, DigitalOcean은 CJ 또는 Awin, 가입 네트워크에 따라). 전환이 없는 링크는 제거합니다.',
         ],
         faqs: [
           { q: '제휴 프로그램에 최소 트래픽 기준이 있습니까?', a: 'PromptQuorum가 읽은 Coursera, DataCamp, DigitalOcean 페이지에는 최소 방문자 기준이 없습니다. Runpod의 현금 단계는 유료 추천 사용자 25명이 필요하고, Vercel은 단독 재량으로 승인하며, DataCamp는 72시간 이내 결정을 밝힙니다. NordVPN의 조건은 PromptQuorum가 읽지 못했습니다.' },
@@ -2443,9 +2443,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '첫 판매에서 가장 높은 비율을 제시하는 제휴 프로그램은 무엇입니까?', a: '2026년 12월 23일에 읽었거나 발췌로 확인한 페이지 중 첫 판매에서 가장 높은 비율을 제시하는 곳은 NordVPN으로, 1개월 상품 100%, 1년·2년 상품 40%, 갱신 30%입니다. NordVPN 페이지가 접근을 거부했으므로 이 수치는 검색 결과 발췌에서 나온 것입니다. 1개월 상품에 적용되는 비율은 소액 구매에 대한 것이므로, 비율이 아니라 건당 수익을 비교하십시오.' },
+          { q: '첫 판매에서 가장 높은 비율을 제시하는 제휴 프로그램은 무엇입니까?', a: '2026년 12월 23일에 읽었거나 발췌로 확인한 페이지 중 첫 판매에서 가장 높은 비율을 제시하는 곳은 NordVPN으로, 1개월 상품 100%, 1년·2년 상품 40%, 갱신 30%입니다. NordVPN 페이지가 PromptQuorum의 자동 요청에 접근 오류(403)를 반환했으므로 이 수치는 검색 결과 발췌에서 나온 것입니다. 1개월 상품에 적용되는 비율은 소액 구매에 대한 것이므로, 비율이 아니라 건당 수익을 비교하십시오.' },
           { q: 'Runpod에는 제휴 프로그램이 있습니까, 추천 프로그램만 있습니까?', a: '2026년 12월 23일에 읽은 Runpod 문서에 따르면 둘 다 있습니다. 추천 프로그램은 6개월 동안 Serverless 지출의 5%와 Pod 지출의 3%를 크레딧으로 지급합니다. 유료 추천 사용자 25명 이후 제휴 회원은 PartnerStack 단계로 전환할 수 있으며, 추천 대상의 6개월 지출에 현금 10%를 받습니다. 이 선택은 되돌릴 수 없습니다. 현금 단계는 크레딧이 아닌 현금을 지급하지만 25명을 추천한 뒤에만 이용할 수 있습니다.' },
-          { q: '수수료율이 낮아도 Amazon Associates에 가입할 가치가 있습니까?', a: '독자가 하드웨어를 구매한다면 가치가 있을 수 있습니다. 미국 표준표에서 PC 부품은 2.50%이므로 10만 원어치 주문은 반품과 제외 항목을 반영하기 전 2,500원이고, 세션은 클릭 24시간 뒤 끝납니다. 표는 국가와 카테고리에 따라 다르므로 자신의 마켓플레이스 표를 읽으십시오.' },
+          { q: '수수료율이 낮아도 Amazon Associates에 가입할 가치가 있습니까?', a: '독자가 하드웨어를 구매한다면 가치가 있을 수 있습니다. 미국 표준표에서 PC 부품은 2.50%이므로 100달러어치 주문은 반품과 제외 항목을 반영하기 전 2.50달러이고, 세션은 클릭 24시간 뒤 끝납니다. 표는 국가와 카테고리에 따라 다르므로 자신의 마켓플레이스 표를 읽으십시오.' },
           { q: '미국 밖에서도 이 제휴 프로그램을 사용할 수 있습니까?', a: '참여 자격은 프로그램마다 다르며 PromptQuorum는 대부분의 국가별 규칙을 확인하지 못했습니다. Amazon은 국가별로 별도 프로그램을 운영하고 도움말 페이지에 23개 국가 사이트가 나와 있으며 수수료표도 다릅니다(예: Amazon.co.jp의 PC는 2.00%). 각 프로그램의 조건을 자신의 국가 기준으로 확인하십시오.' },
           { q: '제휴 링크 성과는 어떻게 추적합니까?', a: 'data-affiliate 속성을 추가하고, 클릭할 때마다 분석 도구(umami, GA4, Plausible)에서 affiliate_click 이벤트를 발생시킵니다. 클릭 이벤트를 수수료 대시보드와 대조합니다. 추적 파라미터가 붙은 링크를 제공하는 프로그램도 있으니 각 프로그램이 지원하는 방식을 확인하십시오.' },
         ],
@@ -2454,12 +2454,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         links: [
-          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN 제휴 로그인 포털', description: '2026년 12월 23일에 읽은 로그인 페이지로, 수수료율이나 쿠키 기간은 없습니다. 프로그램 페이지는 접근을 거부했습니다.' },
+          { url: 'https://affiliates.nordvpn.com/', title: 'NordVPN 제휴 로그인 포털', description: '2026년 12월 23일에 읽은 로그인 페이지로, 수수료율이나 쿠키 기간은 없습니다. 프로그램 페이지는 접근 오류(403)를 반환했습니다.' },
           { url: 'https://www.coursera.org/about/affiliates', title: 'Coursera 제휴 프로그램', description: '수수료 범위, 30일 기간, 대상 상품, 구독 규칙을 2026년 12월 23일에 읽었습니다.' },
           { url: 'https://www.datacamp.com/affiliates', title: 'DataCamp 제휴 프로그램', description: '수수료율, 7–30일 인정 기간, Impact 신청을 2026년 12월 23일에 읽었습니다.' },
           { url: 'https://docs.runpod.io/accounts-billing/referrals', title: 'Runpod 추천·제휴·크리에이터 프로그램', description: '추천 크레딧, 제휴 단계, 자격 조건을 2026년 12월 23일에 읽었습니다.' },
           { url: 'https://runpod.partnerstack.com/', title: 'Runpod PartnerStack', description: '쿠키 기간과 지급 방식을 2026년 12월 23일에 읽었습니다.' },
-          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean 제휴 프로그램', description: '수수료와 CJ 네트워크를 2026년 12월 23일에 읽었습니다.' },
+          { url: 'https://www.digitalocean.com/affiliates', title: 'DigitalOcean 제휴 프로그램', description: '수수료. 페이지 본문은 CJ, 가입 버튼은 Awin으로 연결. 2026년 12월 23일에 읽었습니다.' },
           { url: 'https://docs.vast.ai/guides/reference/referral-program', title: 'Vast.ai 추천 프로그램', description: '추천 비율과 현금화 규칙을 2026년 12월 23일에 읽었습니다.' },
           { url: 'https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ', title: 'Amazon Associates 수수료표(미국)', description: '카테고리별 표준 수수료율을 2026년 12월 23일에 읽었습니다.' },
           { url: 'https://affiliate-program.amazon.com/help/operating/policies', title: 'Amazon Associates 프로그램 정책', description: '세션 길이와 장바구니 규칙을 2026년 12월 23일에 읽었습니다.' },
