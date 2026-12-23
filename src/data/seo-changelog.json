@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -129748,9 +129748,11 @@
     ],
     "reason": "content refresh: per-country rules, safety FAQ, H1 kept",
     "queries": [
-      "balcony solar",
-      "balcony solar kit",
-      "balkonkraftwerk"
+      "balkonkraftwerk",
+      "balcony solar power",
+      "balcony solar panels",
+      "what is balcony solar",
+      "balcony solar"
     ],
     "baseline": {
       "position": 12.57,
@@ -129759,7 +129761,8 @@
       "ctr": 0.0011933174224343676,
       "period": "2026-11-26..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "d191d282-780e-493e-8690-6276cd18756e",
@@ -129809,7 +129812,7 @@
     ],
     "reason": "localized meta (was English) + local rules",
     "queries": [
-      "balkonkraftwerk"
+      "balcony solar"
     ],
     "baseline": {
       "position": 8.22,
@@ -129818,7 +129821,8 @@
       "ctr": 0.007246376811594203,
       "period": "2026-09-25..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "9254ec5c-a0fe-4594-a079-50754b62431c",
@@ -129838,7 +129842,9 @@
     ],
     "reason": "localized meta (was English) + local rules",
     "queries": [
-      "kit solar balcón"
+      "panel solar de balcon",
+      "kit solar balcón enchufable",
+      "kit solar balcón con batería"
     ],
     "baseline": {
       "position": 9.22,
@@ -129847,7 +129853,8 @@
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "60481471-7d9f-4d95-974e-bb36ad8af1fa",
@@ -129867,7 +129874,7 @@
     ],
     "reason": "localized meta (was English) + local rules",
     "queries": [
-      "energia solar varanda"
+      "balkonkraftwerk portugal"
     ],
     "baseline": {
       "position": 12.72,
@@ -129876,7 +129883,8 @@
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "fe2647c8-bb05-432d-82ba-823391828d2f",
@@ -129895,9 +129903,6 @@
       }
     ],
     "reason": "localized meta (was English) + local rules",
-    "queries": [
-      "ベランダ ソーラー"
-    ],
     "baseline": {
       "position": 12.41,
       "impressions": 68,
@@ -129905,7 +129910,8 @@
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "d2aa05ad-acb5-4c0e-b8c4-43bd1c05402f",
@@ -129924,10 +129930,6 @@
       }
     ],
     "reason": "localized meta (was English) + local rules",
-    "queries": [
-      "阳台光伏",
-      "阳台储能"
-    ],
     "baseline": {
       "position": 5.04,
       "impressions": 343,
@@ -129935,7 +129937,8 @@
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "0673db95-1e54-4a55-89ad-529cc99f731e",
@@ -129955,7 +129958,8 @@
     ],
     "reason": "localized meta (was English) + local rules",
     "queries": [
-      "베란다 태양광"
+      "플러그인 태양광",
+      "발코니 태양광"
     ],
     "baseline": {
       "position": 10.5,
@@ -129964,7 +129968,8 @@
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "78f588c7-c2c0-4b69-ae08-3eb5f2e38abe",
@@ -129983,9 +129988,6 @@
       }
     ],
     "reason": "localized meta (was English) + local rules",
-    "queries": [
-      "الطاقة الشمسية للشرفة"
-    ],
     "baseline": {
       "position": 6.81,
       "impressions": 16,
@@ -129993,7 +129995,8 @@
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
     },
-    "deployedAt": null
+    "deployedAt": null,
+    "queriesNote": "GSC 90d 2026-09-25..2026-12-23, hub URL only; replaced placeholder terms"
   },
   {
     "id": "c5bff7f4-a30c-4e63-9848-7c0829d4a6b7",
@@ -130800,6 +130803,396 @@
       "clicks": 3,
       "ctr": 0.0026761819803746653,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1f67cb6a-dab5-470d-8928-6e8ce9722dd9",
+    "slug": "/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:10.911Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York awaits its governor; Texas and Florida have none. Bills, caps, dates.",
+        "new": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York's was vetoed; Texas and Florida have none. Bills, caps, dates."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "queries": [
+      "what states allow balcony solar",
+      "what states allow plug in solar",
+      "which states allow plug in solar panels",
+      "balcony solar legislation",
+      "which states allow balcony solar"
+    ],
+    "baseline": {
+      "position": 9.87,
+      "impressions": 837,
+      "clicks": 5,
+      "ctr": 0.005973715651135006,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "aa4b0bb8-6ca4-4f41-ad6f-170a7ef9c76d",
+    "slug": "/de/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:11.074Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Balkonkraftwerk in Ihrem US-Bundesstaat legal? 10 Bundesstaaten haben Steckersolar-Gesetze unterzeichnet, New York wartet auf den Gouverneur. Daten, Grenzen.",
+        "new": "Balkonkraftwerk in Ihrem US-Bundesstaat legal? 10 Bundesstaaten haben Steckersolar-Gesetze unterzeichnet, in New York kam ein Veto. Daten, Grenzen."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 7.41,
+      "impressions": 37,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6cf00265-511f-4576-b644-0d51ce35357f",
+    "slug": "/es/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:11.213Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "¿Es legal el balcony solar en tu estado? 10 estados de EE. UU. firmaron leyes de solar enchufable y Nueva York espera a su gobernadora. Fechas y límites.",
+        "new": "¿Es legal el balcony solar en tu estado? 10 estados de EE. UU. firmaron leyes de solar enchufable; en Nueva York hubo veto. Fechas y límites."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 3.09,
+      "impressions": 11,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "391a071a-bbbe-4cb6-a36b-066a4f5ff9f2",
+    "slug": "/pt/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:11.362Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "A energia solar de varanda é legal no seu estado? 10 estados dos EUA assinaram leis de solar plug-in e Nova York aguarda o governo. Projetos, limites e datas.",
+        "new": "A energia solar de varanda é legal no seu estado? 10 estados dos EUA assinaram leis de solar plug-in; Nova York teve veto. Projetos, limites e datas."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 15.17,
+      "impressions": 6,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "dfab6f76-7e51-4e82-ab3c-296205d62a9a",
+    "slug": "/ar/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:11.499Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "هل الطاقة الشمسية للشرفات قانونية في ولايتك؟ وقّعت 10 ولايات أمريكية قوانين، وتنتظر نيويورك حاكمتها. أرقام المشاريع والحدود وتواريخ النفاذ.",
+        "new": "هل الطاقة الشمسية للشرفات قانونية في ولايتك؟ وقّعت 10 ولايات أمريكية قوانين، ونُقض مشروع نيويورك. أرقام المشاريع والحدود وتواريخ النفاذ."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4e8b094b-41bb-4ec8-bf65-d614b6c4c15c",
+    "slug": "/ja/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:11.638Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "バルコニーソーラーは自分の州で合法？米国10州がプラグイン式の法律に署名済み、ニューヨークは知事の判断待ち。法案番号、出力上限、施行日を確認できます。",
+        "new": "バルコニーソーラーは自分の州で合法？米国10州がプラグイン式の法律に署名済み、ニューヨークは知事が拒否権を行使。法案番号、出力上限、施行日を確認できます。"
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 1,
+      "impressions": 1,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9c6e9eef-158b-44b4-9243-450ece3bb69f",
+    "slug": "/zh/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:11.774Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "阳台光伏在你所在的州合法吗？美国已有10个州签署插电式光伏法律，纽约等待州长决定。法案编号、功率上限和生效日期一览。",
+        "new": "阳台光伏在你所在的州合法吗？美国已有10个州签署插电式光伏法律，纽约法案遭州长否决。法案编号、功率上限和生效日期一览。"
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 6.31,
+      "impressions": 29,
+      "clicks": 1,
+      "ctr": 0.034482758620689655,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b9d98336-2079-48fd-93ec-ef11b7af3eeb",
+    "slug": "/fr/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:11.915Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Solaire de balcon légal dans votre État ? 10 États américains ont signé des lois ; New York attend sa gouverneure. Numéros de projets, plafonds et dates.",
+        "new": "Solaire de balcon légal dans votre État ? 10 États américains ont signé des lois ; veto à New York. Numéros de projets, plafonds et dates."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "560c78c2-ff8a-4788-b9d8-f65eaae3a9a7",
+    "slug": "/ko/balcony-solar/balcony-solar-legal-us-states",
+    "date": "2026-12-23T11:04:12.062Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "내 주에서 발코니 태양광이 합법인가요? 미국 10개 주가 플러그인 태양광 법에 서명했고 뉴욕은 주지사 결정을 기다립니다. 법안 번호, 출력 한도, 시행일.",
+        "new": "내 주에서 발코니 태양광이 합법인가요? 미국 10개 주가 플러그인 태양광 법에 서명했고 뉴욕은 주지사가 거부권을 행사했습니다. 법안 번호, 출력 한도, 시행일."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c477b969-bbd7-4e7a-a593-ac00faa4cd26",
+    "slug": "/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:12.226Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Not yet: the SUNNY Act was sent to Governor Hochul on December 8, 2026. She has until December 19. It would allow plug-in devices up to 1,200W.",
+        "new": "No: Governor Hochul vetoed New York's SUNNY Act in 2026 over fire safety concerns. Plug-in solar still falls under existing utility interconnection rules."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "queries": [
+      "is balcony solar legal in new york",
+      "new york plug in solar",
+      "sunny act"
+    ],
+    "baseline": {
+      "position": 12.88,
+      "impressions": 315,
+      "clicks": 5,
+      "ctr": 0.015873015873015872,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "74492bc6-217b-4939-8fad-c14d09536111",
+    "slug": "/de/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:12.364Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Noch nicht: Der SUNNY Act liegt seit dem 8. Dezember 2026 bei Gouverneurin Hochul, Frist 19. Dezember. Er würde Steckersolar bis 1.200 W erlauben.",
+        "new": "Nein: Gouverneurin Hochul hat den SUNNY Act 2026 wegen Brandschutzbedenken per Veto gestoppt. Für Steckersolar gelten weiter die Netzanschlussregeln."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0de5297b-2e0d-406c-a79c-7a8ae669636d",
+    "slug": "/es/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:12.500Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Todavía no: la SUNNY Act llegó a la gobernadora Hochul el 8 de diciembre de 2026 y tiene hasta el 19. Permitiría equipos enchufables de hasta 1.200 W.",
+        "new": "No: la gobernadora Hochul vetó la SUNNY Act en 2026 por dudas sobre incendios. La solar enchufable sigue sujeta a las reglas de interconexión vigentes."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d5027c6e-3d38-4cae-b430-52b28f0f7ed7",
+    "slug": "/fr/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:12.636Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Pas encore : le SUNNY Act a été transmis à la gouverneure Hochul le 8 décembre 2026. Elle a jusqu'au 19. Il autoriserait des kits jusqu'à 1 200 W.",
+        "new": "Non : la gouverneure Hochul a opposé son veto au SUNNY Act en 2026 pour des raisons de sécurité incendie. Les règles de raccordement actuelles s’appliquent."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "671c9b35-004f-4d4b-a05b-09a3dece0ad0",
+    "slug": "/ja/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:12.772Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "まだ合法ではない。SUNNY法案は2026年12月8日にホークル知事へ送付され、期限は12月19日。成立すれば1,200Wまでのプラグイン式太陽光が認められる。",
+        "new": "いいえ。ホークル知事は2026年、防火上の懸念からSUNNY法案に拒否権を行使しました。プラグイン式太陽光には現行の系統連系ルールが適用されます。"
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b73276e9-fbd7-4ebb-9e32-055e689c5837",
+    "slug": "/zh/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:12.907Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "尚未合法：SUNNY法案已于2026年12月8日送交霍楚尔州长，决定期限为12月19日。法案若生效，将允许最高1200瓦的插电式太阳能设备。",
+        "new": "否：霍楚尔州长于2026年以消防安全顾虑否决了SUNNY法案。纽约的插电式太阳能仍适用电力公司现行的并网规则。"
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 6.86,
+      "impressions": 7,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2ff04492-4705-4a53-a4a2-2b7821cd58bd",
+    "slug": "/pt/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:13.045Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Ainda não: o SUNNY Act chegou à governadora Hochul em 8 de dezembro de 2026, com prazo até o dia 19. Liberaria aparelhos plug-in de até 1.200 W.",
+        "new": "Não: a governadora Hochul vetou o SUNNY Act em 2026 por dúvidas sobre incêndio. A energia solar plug-in em Nova York segue as regras de interconexão atuais."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "adaee860-078c-4a49-933e-b5e5916775b6",
+    "slug": "/ar/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:13.182Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "ليس بعد: أُرسل قانون SUNNY إلى الحاكمة هوكول في 8 ديسمبر 2026 ومهلتها حتى 19 ديسمبر. سيسمح بأجهزة شمسية بمقبس حتى 1200 واط.",
+        "new": "لا: نقضت الحاكمة هوكول قانون SUNNY في 2026 بسبب مخاوف السلامة من الحرائق، وتخضع الأنظمة الشمسية بالمقبس في نيويورك لقواعد الربط الحالية."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "79670d20-b2a6-44a0-b504-b1ee9a8ffe3b",
+    "slug": "/ko/prompt-bites/is-balcony-solar-legal-new-york",
+    "date": "2026-12-23T11:04:13.320Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "아직 합법이 아닙니다. SUNNY 법안은 2026년 12월 8일 호컬 주지사에게 전달되었고 기한은 12월 19일입니다. 1,200W 이하 플러그인 태양광을 허용합니다.",
+        "new": "아닙니다. 호컬 주지사가 2026년 화재 안전 우려로 SUNNY 법안에 거부권을 행사했습니다. 플러그인 태양광에는 기존 계통 연계 규정이 적용됩니다."
+      }
+    ],
+    "reason": "Fact fix: New York SUNNY Act vetoed 2026-12-19; meta no longer says pending",
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d"
     },
     "deployedAt": null
   }
