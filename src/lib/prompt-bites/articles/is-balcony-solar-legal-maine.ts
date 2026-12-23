@@ -46,10 +46,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Maine\'s LD 1730 (Chapter 644), signed April 6, 2026, allows plug-in systems up to 1,200 watts; the Legislature gives July 29, 2026 as the effective date for non-emergency laws. Above 420 watts, the text requires a licensed electrician, a dedicated single-outlet circuit and utility notice.</strong>',
+    leadAnswerBlock: '<strong>Maine\'s LD 1730 (Chapter 644), signed April 6, 2026, allows plug-in systems up to 1,200 watts; the Maine House report gives July 29, 2026 as the effective date for regular laws. Above 420 watts, the text requires a licensed electrician, a dedicated circuit and utility notice.</strong>',
     toc: [
       { label: 'LD 1730 Sets Two Size Tiers Between 420 W and 1,200 W', anchor: '#what-ld-1730-requires' },
-      { label: 'The Law Accepts Three Certification Routes; Product Reports Differ', anchor: '#certification-products' },
+      { label: 'The Law Accepts Three Certification Routes; Secondary Reports Describe Them Differently', anchor: '#certification-products' },
       { label: 'Above 420 W, a Notice Goes to Your Utility Within 30 Days', anchor: '#utility-notice' },
       { label: 'The Text Covers Structures You Do Not Own, Not Lease Terms', anchor: '#rentals' },
       { label: 'FAQ', anchor: '#faq' },
@@ -58,9 +58,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Is balcony solar legal in Maine?',
-        answer: 'In effect, per the Maine Legislature. LD 1730 (Chapter 644) was signed on April 6, 2026, and the Legislature\'s weekly report gives July 29, 2026 as the effective date for laws of that session. According to the chaptered text, eligible plug-in systems up to 1,200 W are permitted; above 420 W it requires a licensed electrician, a dedicated single-outlet circuit and a notice to the utility within 30 days. This is not legal advice.',
+        answer: 'In effect, going by the Maine House\'s weekly report (the chaptered text has no effective-date clause). LD 1730 (Chapter 644) was signed on April 6, 2026, and that report gives July 29, 2026 as the effective date for laws of that session. According to the chaptered text, eligible plug-in systems up to 1,200 W are permitted; above 420 W it requires a licensed electrician, a dedicated single-outlet circuit and a notice to the utility within 30 days. This is not legal advice.',
         bullets: [
-          'Status: signed April 6, 2026 (Chapter 644); the Legislature gives July 29, 2026 for laws of the session, while other sources say July 15',
+          'Status: signed April 6, 2026 (Chapter 644); the Maine House\'s weekly report gives July 29, 2026 for laws of the session, while other sources say July 15',
           'Tiers: up to 420 W combined inverter output per service address; above 420 W and up to 1,200 W only with a licensed electrician, a dedicated single-outlet circuit and utility notice within 30 days',
           'Standards: UL 3700, a comparable standard from a nationally recognized testing laboratory, or National Electrical Code configuration; PromptQuorum has not verified any product certificate',
         ],
@@ -88,29 +88,29 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Maine LD 1730 enacted 35-A MRSA §3475 (Public Law 2025, chapter 644), which the governor signed on April 6, 2026.</strong> PromptQuorum read the three-page chaptered law on the Maine Legislature\'s site on 23 December 2026; the legislature\'s statute page lists it as PL 2025, c. 644, §1.',
           'The chaptered text has no effective-date clause of its own. The Maine House weekly legislative report of May 1, 2026 says regular bills passed in the Second Regular Session of the 132nd Legislature become effective Wednesday, July 29, 2026, and the Legislature\'s history document gives April 29, 2026 as the adjournment date. pv magazine USA estimated 90 days after adjournment, "on or after July 15", and EcoFlow and Bright Saver state July 15; PromptQuorum follows the Legislature\'s own report.',
-          'Per the text, up to 420 W of combined inverter output (AC) per service address is allowed. Above 420 W and up to 1,200 W, each system must be installed by an electrician licensed in Maine on a dedicated single-outlet circuit, and the customer must notify the utility. The law covers plug-in photovoltaic systems and plug-in battery systems; a plug-in photovoltaic system needs inverters that stop exporting within 0.2 seconds of a power disruption.',
+          'Per the text, up to 420 W of combined inverter output (AC) per service address is allowed. Above 420 W and up to 1,200 W, each system must be installed by an electrician licensed in Maine on a dedicated single-outlet circuit, and the customer must notify the utility. The law covers plug-in photovoltaic systems and plug-in battery systems; a plug-in photovoltaic system needs inverters configured to shut off after 0.2 seconds if power is disrupted.',
           'The text bars utilities from requiring prior approval, an interconnection application, agreement or study, a fee, or controls or equipment beyond what is integrated into the system. It also says utilities are not liable for damage from a compliant installation and that eligible systems may not be used for net energy billing. Confirm details with the Maine Legislature (35-A MRSA §3475), your utility and a licensed electrician.',
         ],
         columns: ['Item', 'Maine LD 1730'],
         rows: [
           { 'Item': 'Signed', 'Maine LD 1730': 'Apr 6, 2026 (Chapter 644)' },
-          { 'Item': 'Effective', 'Maine LD 1730': 'Jul 29, 2026 per Legislature report' },
+          { 'Item': 'Effective', 'Maine LD 1730': 'Jul 29, 2026 per Maine House report' },
           { 'Item': 'Size cap', 'Maine LD 1730': '1,200 W export capacity' },
           { 'Item': 'Up to 420 W', 'Maine LD 1730': 'Combined AC inverter output per service address' },
           { 'Item': '420 to 1,200 W', 'Maine LD 1730': 'Licensed electrician, dedicated single-outlet circuit' },
           { 'Item': 'Utility notice', 'Maine LD 1730': 'Above 420 W: within 30 days of installation' },
           { 'Item': 'Net energy billing', 'Maine LD 1730': 'Eligible systems may not be used for it' },
           { 'Item': 'Utility may not', 'Maine LD 1730': 'Require approval, application, fee or extra gear' },
-          { 'Item': 'Inverter', 'Maine LD 1730': 'Stops within 0.2 s of a power disruption' },
+          { 'Item': 'Inverter', 'Maine LD 1730': 'Shuts off after 0.2 s if power is disrupted' },
           { 'Item': 'Standards', 'Maine LD 1730': 'UL 3700, comparable NRTL standard, or NEC setup' },
-          { 'Item': 'Rented structure', 'Maine LD 1730': 'No harm to structure or code breach; restore on removal' },
+          { 'Item': 'Structure you do not own', 'Maine LD 1730': 'No harm to structure or code breach; restore on removal' },
         ],
         tableFormat: true,
         callouts: [{ type: 'warning', text: '<strong>Not legal or electrical advice.</strong> This page summarizes public documents read on 23 December 2026. Check the current statute, and ask your utility, a licensed electrician or an attorney before relying on it.' }],
       },
       body2: {
         id: 'certification-products',
-        title: 'The Law Accepts Three Certification Routes; Product Reports Differ',
+        title: 'The Law Accepts Three Certification Routes; Secondary Reports Describe Them Differently',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -147,14 +147,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Quick Answers About Maine Balcony Solar',
         faqs: [
-          { q: 'Is balcony solar legal in Maine right now?', a: 'According to the chaptered text of LD 1730 (Chapter 644), signed April 6, 2026, eligible plug-in systems up to 1,200 W are permitted under conditions; the Maine Legislature gives July 29, 2026 as the effective date for laws of that session. This is not legal advice.' },
+          { q: 'Is balcony solar legal in Maine right now?', a: 'According to the chaptered text of LD 1730 (Chapter 644), signed April 6, 2026, eligible plug-in systems up to 1,200 W are permitted under conditions; the Maine House weekly legislative report gives July 29, 2026 as the effective date for laws of that session. This is not legal advice.' },
           { q: 'When did Maine\'s plug-in solar law take effect?', a: 'The Maine House weekly legislative report of May 1, 2026 gives Wednesday, July 29, 2026 for regular bills of that session; pv magazine USA, EcoFlow and Bright Saver give July 15. The chaptered text has no effective-date clause of its own.' },
           { q: 'Can I install a 1,200 W balcony solar kit myself in Maine?', a: 'According to the chaptered text, no: systems above 420 W and up to 1,200 W per service address must be installed by a licensed electrician on a dedicated single-outlet circuit, with notice to the utility within 30 days. The text sets no electrician rule for up to 420 W, but the system must connect consistently with the National Electrical Code, and NRCM recommends an electrician check.' },
           { q: 'Does Maine require notifying the utility?', a: 'According to the chaptered text, only above 420 W, within 30 days of installation, in a form prescribed by the commission. Utilities may not require prior approval, an interconnection application, fees or extra equipment.' },
           { q: 'Is UL 3700 required in Maine?', a: 'The chaptered text lists three routes: UL 3700 and other applicable UL standards, a comparable standard from a nationally recognized testing laboratory, or configuration under the National Electrical Code adopted by the Electricians\' Examining Board. Some secondary reports describe UL 3700 as required; PromptQuorum has not verified any product certificate.' },
           { q: 'Can my landlord or HOA in Maine ban balcony solar?', a: 'The chaptered text does not mention landlord consent, leases or HOAs; subsection 8 requires structural and code compliance and restoration for structures you do not own. NRCM says the law does not address lease terms, so check your lease or HOA documents. For how another state handles this, see the <a href="/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Colorado balcony solar law</a>. This is not legal advice.' },
           { q: 'Do I get paid for excess power in Maine?', a: 'According to the chaptered text, eligible systems may not be used for net energy billing, and Versant Power says customers should not expect bill credits.' },
-          { q: 'How much could a plug-in system save in Maine?', a: 'PromptQuorum has no measurement. NRCM (April 9, 2026) cites the Maine Office of the Public Advocate for nearly 20 percent off an average household\'s electricity bill with a 1,200 W system; this is an advocacy group\'s report of an agency estimate, and actual savings depend on use and sunlight.' },
+          { q: 'How much could a plug-in system save in Maine?', a: 'PromptQuorum has no measurement. NRCM (April 9, 2026) cites the Maine Office of the Public Advocate for a possible cut of nearly 20 percent in an average household\'s electricity bill with a 1,200 W system; this is an advocacy group\'s report of an agency estimate, and actual savings depend on use and sunlight.' },
         ],
       },
       relatedReading: {
@@ -183,7 +183,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech: Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — April 10, 2026 report, read 23 December 2026',
           '[UL Solutions: testing and certification framework for plug-in solar](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700-based program announced January 8, 2026, read 23 December 2026',
           '[EcoFlow: Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — manufacturer post dated July 4, 2026 giving July 15, read 23 December 2026',
-          '[Bright Saver: balcony solar in Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — seller page giving July 15, read 23 December 2026',
+          '[Bright Saver: balcony solar in Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — nonprofit\'s page (it also sells plug-in kits) giving July 15, read 23 December 2026',
           '[Kiplinger: balcony solar for renters](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — lease and HOA caution, read 23 December 2026',
         ],
       },
@@ -219,10 +219,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Maines LD 1730 (Chapter 644), am 6. April 2026 unterzeichnet, erlaubt Steckersolar-Systeme bis 1.200 Watt; die Legislative nennt den 29. Juli 2026 als Inkrafttreten. Über 420 Watt verlangt der Text eine lizenzierte Elektrofachkraft, einen eigenen Stromkreis mit einer Steckdose und eine Meldung an den Versorger.</strong>',
+    leadAnswerBlock: '<strong>Maines LD 1730 (Chapter 644), am 6. April 2026 unterzeichnet, erlaubt Steckersolar-Systeme bis 1.200 Watt; der Wochenbericht des Maine-Repräsentantenhauses nennt den 29. Juli 2026 als Inkrafttreten. Über 420 Watt verlangt der Text eine lizenzierte Elektrofachkraft, einen eigenen Stromkreis mit einer Steckdose und eine Meldung an den Versorger.</strong>',
     toc: [
       { label: 'LD 1730 kennt zwei Größenstufen zwischen 420 W und 1.200 W', anchor: '#what-ld-1730-requires' },
-      { label: 'Das Gesetz lässt drei Zertifizierungswege zu; Produktberichte weichen ab', anchor: '#certification-products' },
+      { label: 'Das Gesetz lässt drei Zertifizierungswege zu; Sekundärberichte beschreiben sie unterschiedlich', anchor: '#certification-products' },
       { label: 'Über 420 W geht binnen 30 Tagen eine Meldung an den Versorger', anchor: '#utility-notice' },
       { label: 'Der Text regelt fremde Gebäude, nicht Mietvertragsklauseln', anchor: '#rentals' },
       { label: 'FAQ', anchor: '#faq' },
@@ -231,9 +231,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Ist ein Balkonkraftwerk in Maine legal?',
-        answer: 'In Kraft, laut der Legislative von Maine. LD 1730 (Chapter 644) wurde am 6. April 2026 unterzeichnet; der Wochenbericht der Legislative nennt den 29. Juli 2026 als Inkrafttreten für die Gesetze dieser Sitzung. Laut Gesetzestext sind zulässige Steckersolar-Systeme bis 1.200 W erlaubt; über 420 W sind eine lizenzierte Elektrofachkraft, ein eigener Stromkreis mit einer Steckdose und eine Meldung an den Versorger binnen 30 Tagen nötig. Das ist keine Rechtsberatung.',
+        answer: 'In Kraft, laut Wochenbericht des Repräsentantenhauses von Maine (der Gesetzestext selbst enthält keine Inkrafttretensklausel). LD 1730 (Chapter 644) wurde am 6. April 2026 unterzeichnet; dieser Bericht nennt den 29. Juli 2026 als Inkrafttreten für die Gesetze dieser Sitzung. Laut Gesetzestext sind zulässige Steckersolar-Systeme bis 1.200 W erlaubt; über 420 W sind eine lizenzierte Elektrofachkraft, ein eigener Stromkreis mit einer Steckdose und eine Meldung an den Versorger binnen 30 Tagen nötig. Das ist keine Rechtsberatung.',
         bullets: [
-          'Stand: am 6. April 2026 unterzeichnet (Chapter 644); die Legislative nennt für Gesetze der Sitzung den 29. Juli 2026, andere Quellen den 15. Juli',
+          'Stand: am 6. April 2026 unterzeichnet (Chapter 644); der Wochenbericht des Repräsentantenhauses von Maine nennt für Gesetze der Sitzung den 29. Juli 2026, andere Quellen den 15. Juli',
           'Stufen: bis 420 W kombinierte Wechselrichterleistung je Anschlussadresse; über 420 W bis 1.200 W nur mit lizenzierter Elektrofachkraft, eigenem Stromkreis mit einer Steckdose und Meldung binnen 30 Tagen',
           'Normen: UL 3700, ein vergleichbarer Standard eines national anerkannten Prüflabors oder Konfiguration nach dem National Electrical Code; PromptQuorum hat kein Produktzertifikat geprüft',
         ],
@@ -267,7 +267,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Punkt', 'Maine LD 1730'],
         rows: [
           { 'Punkt': 'Unterzeichnet', 'Maine LD 1730': '6. Apr. 2026 (Chapter 644)' },
-          { 'Punkt': 'In Kraft', 'Maine LD 1730': '29. Juli 2026 laut Bericht der Legislative' },
+          { 'Punkt': 'In Kraft', 'Maine LD 1730': '29. Juli 2026 laut Bericht des Repräsentantenhauses' },
           { 'Punkt': 'Obergrenze', 'Maine LD 1730': '1.200 W Einspeiseleistung' },
           { 'Punkt': 'Bis 420 W', 'Maine LD 1730': 'Kombinierte AC-Leistung je Anschlussadresse' },
           { 'Punkt': '420 bis 1.200 W', 'Maine LD 1730': 'Lizenzierte Elektrofachkraft, eigener Stromkreis' },
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       body2: {
         id: 'certification-products',
-        title: 'Das Gesetz lässt drei Zertifizierungswege zu; Produktberichte weichen ab',
+        title: 'Das Gesetz lässt drei Zertifizierungswege zu; Sekundärberichte beschreiben sie unterschiedlich',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -320,14 +320,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Kurze Antworten zum Balkonkraftwerk in Maine',
         faqs: [
-          { q: 'Ist ein Balkonkraftwerk in Maine derzeit legal?', a: 'Laut dem veröffentlichten Gesetzestext von LD 1730 (Chapter 644), am 6. April 2026 unterzeichnet, sind zulässige Steckersolar-Systeme bis 1.200 W unter Bedingungen erlaubt; die Legislative von Maine nennt den 29. Juli 2026 als Inkrafttreten für Gesetze dieser Sitzung. Das ist keine Rechtsberatung.' },
+          { q: 'Ist ein Balkonkraftwerk in Maine derzeit legal?', a: 'Laut dem veröffentlichten Gesetzestext von LD 1730 (Chapter 644), am 6. April 2026 unterzeichnet, sind zulässige Steckersolar-Systeme bis 1.200 W unter Bedingungen erlaubt; der Wochenbericht des Repräsentantenhauses von Maine nennt den 29. Juli 2026 als Inkrafttreten für Gesetze dieser Sitzung. Das ist keine Rechtsberatung.' },
           { q: 'Wann ist Maines Steckersolar-Gesetz in Kraft getreten?', a: 'Der Wochenbericht des Repräsentantenhauses von Maine vom 1. Mai 2026 nennt Mittwoch, den 29. Juli 2026, für reguläre Gesetze dieser Sitzung; pv magazine USA, EcoFlow und Bright Saver nennen den 15. Juli. Der veröffentlichte Gesetzestext enthält keine eigene Inkrafttretensklausel.' },
           { q: 'Kann ich in Maine ein 1.200-W-Balkonkraftwerk selbst installieren?', a: 'Laut Gesetzestext nein: Systeme über 420 W bis 1.200 W je Anschlussadresse muss eine lizenzierte Elektrofachkraft an einem eigenen Stromkreis mit einer Steckdose installieren, mit Meldung an den Versorger binnen 30 Tagen. Für Systeme bis 420 W nennt der Text keine Elektrofachkraft, verlangt aber einen Anschluss im Einklang mit dem National Electrical Code; NRCM empfiehlt eine Prüfung durch eine Elektrofachkraft.' },
           { q: 'Muss in Maine der Versorger informiert werden?', a: 'Laut Gesetzestext nur über 420 W, binnen 30 Tagen nach der Installation, in einem von der Commission vorgeschriebenen Formular. Versorger dürfen keine vorherige Genehmigung, keinen Netzanschlussantrag, keine Gebühren und keine zusätzliche Ausrüstung verlangen.' },
           { q: 'Ist UL 3700 in Maine vorgeschrieben?', a: 'Der Gesetzestext nennt drei Wege: UL 3700 und weitere einschlägige UL-Normen, einen vergleichbaren Standard eines national anerkannten Prüflabors oder eine Konfiguration nach dem vom Electricians\' Examining Board übernommenen National Electrical Code. Manche Sekundärberichte nennen UL 3700 als Pflicht; PromptQuorum hat kein Produktzertifikat geprüft.' },
           { q: 'Kann mein Vermieter oder meine HOA in Maine ein Balkonkraftwerk verbieten?', a: 'Der Gesetzestext erwähnt weder Vermieterzustimmung noch Mietverträge oder HOAs; Absatz 8 verlangt bei fremden Gebäuden bauliche und rechtliche Konformität sowie Rückbau. Laut NRCM regelt das Gesetz keine Mietvertragsklauseln; prüfen Sie daher Mietvertrag oder HOA-Unterlagen. Wie ein anderer Bundesstaat das handhabt, sehen Sie im <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">Balkonsolar-Gesetz von Colorado</a>. Das ist keine Rechtsberatung.' },
           { q: 'Werde ich in Maine für überschüssigen Strom bezahlt?', a: 'Laut Gesetzestext dürfen zulässige Systeme nicht für Net Energy Billing genutzt werden, und Versant Power sagt, Kunden sollten nicht mit Gutschriften rechnen.' },
-          { q: 'Wie viel könnte ein Steckersolar-System in Maine sparen?', a: 'PromptQuorum hat nichts gemessen. NRCM (9. April 2026) nennt unter Berufung auf das Office of the Public Advocate von Maine fast 20 Prozent weniger Stromkosten für einen Durchschnittshaushalt mit einem 1.200-W-System; das ist die Wiedergabe einer Schätzung einer Behörde durch eine Interessengruppe, und die tatsächliche Ersparnis hängt von Verbrauch und Sonneneinstrahlung ab.' },
+          { q: 'Wie viel könnte ein Steckersolar-System in Maine sparen?', a: 'PromptQuorum hat nichts gemessen. NRCM (9. April 2026) nennt unter Berufung auf das Office of the Public Advocate von Maine eine mögliche Senkung der Stromkosten eines Durchschnittshaushalts um fast 20 Prozent mit einem 1.200-W-System; das ist die Wiedergabe einer Schätzung einer Behörde durch eine Interessengruppe, und die tatsächliche Ersparnis hängt von Verbrauch und Sonneneinstrahlung ab.' },
         ],
       },
       relatedReading: {
@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech: Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — Bericht vom 10. April 2026, gelesen am 23. Dezember 2026',
           '[UL Solutions: Prüf- und Zertifizierungsrahmen für Steckersolar](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — auf UL 3700 basierendes Programm, angekündigt am 8. Januar 2026, gelesen am 23. Dezember 2026',
           '[EcoFlow: Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — Herstellerbeitrag vom 4. Juli 2026 mit dem 15. Juli, gelesen am 23. Dezember 2026',
-          '[Bright Saver: Balkonsolar in Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — Verkäuferseite mit dem 15. Juli, gelesen am 23. Dezember 2026',
+          '[Bright Saver: Balkonsolar in Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — Seite einer Non-Profit-Organisation (die auch Steckersolar-Kits verkauft) mit dem 15. Juli, gelesen am 23. Dezember 2026',
           '[Kiplinger: Balkonsolar für Mieter](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — Hinweis zu Mietvertrag und HOA, gelesen am 23. Dezember 2026',
         ],
       },
@@ -392,10 +392,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>La LD 1730 du Maine (Chapter 644), signée le 6 avril 2026, autorise les systèmes enfichables jusqu\'à 1 200 W ; entrée en vigueur le 29 juillet 2026 selon la Législature. Au-delà de 420 W : électricien agréé, circuit dédié et avis au fournisseur, selon le texte.</strong>',
+    leadAnswerBlock: '<strong>La LD 1730 du Maine (Chapter 644), signée le 6 avril 2026, autorise les systèmes enfichables jusqu\'à 1 200 W ; en vigueur le 29 juillet 2026 d\'après le rapport hebdomadaire de la Chambre des représentants. Au-delà de 420 W : électricien agréé, circuit dédié, avis au fournisseur.</strong>',
     toc: [
       { label: 'La LD 1730 fixe deux paliers de taille entre 420 W et 1 200 W', anchor: '#what-ld-1730-requires' },
-      { label: 'La loi admet trois voies de certification ; les informations sur les produits divergent', anchor: '#certification-products' },
+      { label: 'La loi admet trois voies de certification ; les rapports secondaires les décrivent différemment', anchor: '#certification-products' },
       { label: 'Au-delà de 420 W, une notification est due au fournisseur sous 30 jours', anchor: '#utility-notice' },
       { label: 'Le texte vise les structures qui ne vous appartiennent pas, pas les clauses de bail', anchor: '#rentals' },
       { label: 'FAQ', anchor: '#faq' },
@@ -404,9 +404,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Le solaire de balcon est-il légal dans le Maine ?',
-        answer: 'En vigueur, selon la Législature du Maine. La loi LD 1730 (Chapter 644) a été signée le 6 avril 2026 ; le rapport hebdomadaire de la Législature donne le 29 juillet 2026 comme date d\'entrée en vigueur des lois de cette session. D\'après le texte promulgué, les systèmes enfichables éligibles jusqu\'à 1 200 W sont autorisés ; au-delà de 420 W, il faut un électricien agréé, un circuit dédié à une seule prise et une notification au fournisseur sous 30 jours. Ceci n\'est pas un avis juridique.',
+        answer: 'En vigueur, selon le rapport hebdomadaire de la Chambre des représentants du Maine (le texte promulgué n\'a pas de clause d\'entrée en vigueur). La loi LD 1730 (Chapter 644) a été signée le 6 avril 2026 ; ce rapport donne le 29 juillet 2026 comme date d\'entrée en vigueur des lois de cette session. D\'après le texte promulgué, les systèmes enfichables éligibles jusqu\'à 1 200 W sont autorisés ; au-delà de 420 W, il faut un électricien agréé, un circuit dédié à une seule prise et une notification au fournisseur sous 30 jours. Ceci n\'est pas un avis juridique.',
         bullets: [
-          'Statut : signée le 6 avril 2026 (Chapter 644) ; la Législature donne le 29 juillet 2026 pour les lois de la session, d\'autres sources le 15 juillet',
+          'Statut : signée le 6 avril 2026 (Chapter 644) ; le rapport hebdomadaire de la Chambre des représentants du Maine donne le 29 juillet 2026 pour les lois de la session, d\'autres sources le 15 juillet',
           'Paliers : jusqu\'à 420 W de puissance d\'onduleur cumulée par adresse de service ; de 420 W à 1 200 W uniquement avec un électricien agréé, un circuit dédié à une seule prise et une notification sous 30 jours',
           'Normes : UL 3700, une norme comparable d\'un laboratoire d\'essai reconnu au niveau national, ou une configuration conforme au National Electrical Code ; PromptQuorum n\'a vérifié aucun certificat de produit',
         ],
@@ -440,7 +440,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Élément', 'Maine LD 1730'],
         rows: [
           { 'Élément': 'Signature', 'Maine LD 1730': '6 avr. 2026 (Chapter 644)' },
-          { 'Élément': 'Entrée en vigueur', 'Maine LD 1730': '29 juil. 2026 selon la Législature' },
+          { 'Élément': 'Entrée en vigueur', 'Maine LD 1730': '29 juil. 2026 selon le rapport de la Chambre' },
           { 'Élément': 'Plafond', 'Maine LD 1730': '1 200 W de capacité d\'injection' },
           { 'Élément': 'Jusqu\'à 420 W', 'Maine LD 1730': 'Puissance d\'onduleur CA cumulée par adresse' },
           { 'Élément': '420 à 1 200 W', 'Maine LD 1730': 'Électricien agréé, circuit dédié à une prise' },
@@ -449,14 +449,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Élément': 'Le fournisseur ne peut', 'Maine LD 1730': 'Exiger approbation, demande, frais ou matériel' },
           { 'Élément': 'Onduleur', 'Maine LD 1730': 'Arrêt après 0,2 s en cas de coupure' },
           { 'Élément': 'Normes', 'Maine LD 1730': 'UL 3700, norme NRTL comparable ou NEC' },
-          { 'Élément': 'Structure louée', 'Maine LD 1730': 'Pas d\'atteinte ni d\'infraction ; remise en état' },
+          { 'Élément': 'Structure dont vous n\'êtes pas propriétaire', 'Maine LD 1730': 'Pas d\'atteinte ni d\'infraction ; remise en état' },
         ],
         tableFormat: true,
         callouts: [{ type: 'warning', text: '<strong>Ceci n\'est pas un conseil juridique ou électrique.</strong> Cette page résume des documents publics lus le 23 décembre 2026. Consultez le texte de loi en vigueur et interrogez votre fournisseur, un électricien agréé ou un avocat avant de vous y fier.' }],
       },
       body2: {
         id: 'certification-products',
-        title: 'La loi admet trois voies de certification ; les informations sur les produits divergent',
+        title: 'La loi admet trois voies de certification ; les rapports secondaires les décrivent différemment',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -493,14 +493,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Réponses rapides sur le solaire de balcon dans le Maine',
         faqs: [
-          { q: 'Le solaire de balcon est-il légal dans le Maine en ce moment ?', a: 'D\'après le texte promulgué de la LD 1730 (Chapter 644), signée le 6 avril 2026, les systèmes enfichables éligibles jusqu\'à 1 200 W sont autorisés sous conditions ; la Législature du Maine donne le 29 juillet 2026 comme date d\'entrée en vigueur des lois de cette session. Ceci n\'est pas un avis juridique.' },
+          { q: 'Le solaire de balcon est-il légal dans le Maine en ce moment ?', a: 'D\'après le texte promulgué de la LD 1730 (Chapter 644), signée le 6 avril 2026, les systèmes enfichables éligibles jusqu\'à 1 200 W sont autorisés sous conditions ; le rapport hebdomadaire de la Chambre des représentants du Maine donne le 29 juillet 2026 comme date d\'entrée en vigueur des lois de cette session. Ceci n\'est pas un avis juridique.' },
           { q: 'Quand la loi du Maine sur le solaire enfichable est-elle entrée en vigueur ?', a: 'Le rapport hebdomadaire de la Chambre des représentants du Maine du 1er mai 2026 donne le mercredi 29 juillet 2026 pour les lois ordinaires de cette session ; pv magazine USA, EcoFlow et Bright Saver donnent le 15 juillet. Le texte promulgué ne contient pas de clause d\'entrée en vigueur propre.' },
           { q: 'Puis-je installer moi-même un kit de solaire de balcon de 1 200 W dans le Maine ?', a: 'D\'après le texte promulgué, non : les systèmes de 420 W à 1 200 W par adresse de service doivent être installés par un électricien agréé sur un circuit dédié à une seule prise, avec notification au fournisseur sous 30 jours. Le texte ne fixe pas d\'exigence d\'électricien jusqu\'à 420 W, mais le raccordement doit respecter le National Electrical Code, et NRCM recommande une vérification par un électricien.' },
           { q: 'Faut-il informer le fournisseur d\'électricité dans le Maine ?', a: 'D\'après le texte promulgué, uniquement au-delà de 420 W, dans les 30 jours suivant l\'installation, dans un formulaire prescrit par la Commission. Les fournisseurs ne peuvent exiger ni approbation préalable, ni demande de raccordement, ni frais, ni équipement supplémentaire.' },
           { q: 'UL 3700 est-elle obligatoire dans le Maine ?', a: 'Le texte promulgué énumère trois voies : UL 3700 et d\'autres normes UL applicables, une norme comparable d\'un laboratoire d\'essai reconnu au niveau national, ou une configuration conforme au National Electrical Code adopté par l\'Electricians\' Examining Board. Certains articles secondaires décrivent UL 3700 comme obligatoire ; PromptQuorum n\'a vérifié aucun certificat de produit.' },
           { q: 'Mon bailleur ou ma HOA dans le Maine peut-il interdire le solaire de balcon ?', a: 'Le texte promulgué ne mentionne ni l\'accord du bailleur, ni les baux, ni les HOA ; le paragraphe 8 exige, pour les structures qui ne vous appartiennent pas, la conformité structurelle et aux codes ainsi que la remise en état. Selon NRCM, la loi ne traite pas les clauses de bail ; vérifiez donc votre bail ou les documents de votre HOA. Pour voir comment un autre État traite la question, consultez la page <a href="/fr/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">loi du Colorado sur le solaire de balcon</a>. Ceci n\'est pas un avis juridique.' },
           { q: 'Suis-je rémunéré pour l\'électricité excédentaire dans le Maine ?', a: 'D\'après le texte promulgué, les systèmes éligibles ne peuvent pas servir au net energy billing, et Versant Power indique que les clients ne doivent pas compter sur des crédits de facturation.' },
-          { q: 'Combien un système enfichable pourrait-il faire économiser dans le Maine ?', a: 'PromptQuorum n\'a rien mesuré. NRCM (9 avril 2026) cite le Office of the Public Advocate du Maine pour près de 20 % de moins sur la facture d\'électricité d\'un ménage moyen avec un système de 1 200 W ; il s\'agit du compte rendu, par un groupe de défense, d\'une estimation d\'un organisme public, et l\'économie réelle dépend de la consommation et de l\'ensoleillement.' },
+          { q: 'Combien un système enfichable pourrait-il faire économiser dans le Maine ?', a: 'PromptQuorum n\'a rien mesuré. NRCM (9 avril 2026) cite le Office of the Public Advocate du Maine pour une baisse possible de près de 20 % de la facture d\'électricité d\'un ménage moyen avec un système de 1 200 W ; il s\'agit du compte rendu, par un groupe de défense, d\'une estimation d\'un organisme public, et l\'économie réelle dépend de la consommation et de l\'ensoleillement.' },
         ],
       },
       relatedReading: {
@@ -529,7 +529,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech : Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — article du 10 avril 2026, lu le 23 décembre 2026',
           '[UL Solutions : cadre d\'essais et de certification du solaire branchable](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programme fondé sur UL 3700, annoncé le 8 janvier 2026, lu le 23 décembre 2026',
           '[EcoFlow : Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — article du fabricant du 4 juillet 2026 donnant le 15 juillet, lu le 23 décembre 2026',
-          '[Bright Saver : solaire de balcon dans le Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — page d\'un vendeur donnant le 15 juillet, lue le 23 décembre 2026',
+          '[Bright Saver : solaire de balcon dans le Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — page d\'une organisation à but non lucratif (qui vend aussi des kits enfichables) donnant le 15 juillet, lue le 23 décembre 2026',
           '[Kiplinger : solaire de balcon pour locataires](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — mise en garde sur bail et HOA, lue le 23 décembre 2026',
         ],
       },
@@ -565,10 +565,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>メイン州のLD 1730（Chapter 644）は2026年4月6日に署名され、1,200Wまでのプラグイン式システムを認めています。州議会は通常の法律の施行日を2026年7月29日としています。420Wを超えると、条文は免許を持つ電気技師、コンセント1口の専用回路、電力会社への届出を求めます。</strong>',
+    leadAnswerBlock: '<strong>メイン州のLD 1730（Chapter 644）は2026年4月6日に署名され、1,200Wまでのプラグイン式システムを認めています。メイン州下院の週報は、通常の法律の施行日を2026年7月29日としています。420Wを超えると、条文は免許を持つ電気技師、コンセント1口の専用回路、電力会社への届出を求めます。</strong>',
     toc: [
       { label: 'LD 1730は420Wと1,200Wの間で2つのサイズ区分を定める', anchor: '#what-ld-1730-requires' },
-      { label: '法律は3つの認証ルートを認め、製品の報道は食い違う', anchor: '#certification-products' },
+      { label: '法律は3つの認証ルートを認めるが、二次報道の説明は食い違う', anchor: '#certification-products' },
       { label: '420W超は30日以内に電力会社へ届け出る', anchor: '#utility-notice' },
       { label: '条文が扱うのは他人所有の構造物で、賃貸契約の条項ではない', anchor: '#rentals' },
       { label: 'よくある質問', anchor: '#faq' },
@@ -577,9 +577,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'メイン州でバルコニーソーラーは合法ですか？',
-        answer: 'メイン州議会によると施行済みです。LD 1730（Chapter 644）は2026年4月6日に署名され、州議会の週報はこの会期の法律の施行日を2026年7月29日としています。成立した条文によれば、適格なプラグイン式システムは1,200Wまで認められ、420Wを超える場合は免許を持つ電気技師、コンセント1口の専用回路、30日以内の電力会社への届出が必要です。法的助言ではありません。',
+        answer: 'メイン州下院の週報によると施行済みです（成立した条文に独自の施行日の規定はありません）。LD 1730（Chapter 644）は2026年4月6日に署名され、この週報はこの会期の法律の施行日を2026年7月29日としています。成立した条文によれば、適格なプラグイン式システムは1,200Wまで認められ、420Wを超える場合は免許を持つ電気技師、コンセント1口の専用回路、30日以内の電力会社への届出が必要です。法的助言ではありません。',
         bullets: [
-          '状況：2026年4月6日に署名（Chapter 644）。州議会はこの会期の法律の施行日を2026年7月29日とし、他の情報源は7月15日としています',
+          '状況：2026年4月6日に署名（Chapter 644）。メイン州下院の週報はこの会期の法律の施行日を2026年7月29日とし、他の情報源は7月15日としています',
           '区分：1住所あたりインバーター出力の合計420Wまで。420W超1,200Wまでは、免許を持つ電気技師、コンセント1口の専用回路、30日以内の電力会社への届出が必要です',
           '規格：UL 3700、全国認定試験機関による同等の規格、または全米電気規定（NEC）に沿った構成。PromptQuorumは製品の認証書を確認していません',
         ],
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['項目', 'Maine LD 1730'],
         rows: [
           { '項目': '署名', 'Maine LD 1730': '2026年4月6日（Chapter 644）' },
-          { '項目': '施行', 'Maine LD 1730': '州議会の週報では2026年7月29日' },
+          { '項目': '施行', 'Maine LD 1730': 'メイン州下院の週報では2026年7月29日' },
           { '項目': '上限', 'Maine LD 1730': '1,200W（系統への出力容量）' },
           { '項目': '420Wまで', 'Maine LD 1730': '1住所あたり交流インバーター出力の合計' },
           { '項目': '420W超～1,200W', 'Maine LD 1730': '電気技師、コンセント1口の専用回路' },
@@ -629,7 +629,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       body2: {
         id: 'certification-products',
-        title: '法律は3つの認証ルートを認め、製品の報道は食い違う',
+        title: '法律は3つの認証ルートを認めるが、二次報道の説明は食い違う',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -666,14 +666,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'メイン州のバルコニーソーラーに関する簡単な回答',
         faqs: [
-          { q: 'メイン州で今、バルコニーソーラーは合法ですか？', a: '2026年4月6日に署名されたLD 1730（Chapter 644）の成立した条文によれば、適格なプラグイン式システムは条件付きで1,200Wまで認められます。メイン州議会は、この会期の法律の施行日を2026年7月29日としています。法的助言ではありません。' },
+          { q: 'メイン州で今、バルコニーソーラーは合法ですか？', a: '2026年4月6日に署名されたLD 1730（Chapter 644）の成立した条文によれば、適格なプラグイン式システムは条件付きで1,200Wまで認められます。メイン州下院の週報は、この会期の法律の施行日を2026年7月29日としています。法的助言ではありません。' },
           { q: 'メイン州のプラグイン式ソーラー法はいつ施行されましたか？', a: 'メイン州下院の2026年5月1日付の週報は、この会期の通常の法律について2026年7月29日（水）としています。pv magazine USA、EcoFlow、Bright Saverは7月15日としています。成立した条文には独自の施行日の規定がありません。' },
           { q: 'メイン州で1,200Wのバルコニーソーラーキットを自分で設置できますか？', a: '成立した条文によれば、できません。1住所あたり420Wを超え1,200W以下のシステムは、免許を持つ電気技師がコンセント1口の専用回路に設置し、30日以内に電力会社へ届け出る必要があります。420Wまでは電気技師の要件を条文は定めていませんが、全米電気規定に沿った接続が必要で、NRCMは電気技師による確認を勧めています。' },
           { q: 'メイン州では電力会社への通知が必要ですか？', a: '成立した条文によれば、420Wを超える場合のみ、設置後30日以内に、委員会が定める様式で届け出ます。電力会社は、事前の承認、系統連系の申請、手数料、追加機器を求めることはできません。' },
           { q: 'メイン州ではUL 3700が必須ですか？', a: '成立した条文は3つのルートを挙げています。UL 3700およびその他の該当するUL規格、全国認定試験機関による同等の規格、または電気技師審査会が規則で採用した全米電気規定に沿った構成です。二次的な報道の中にはUL 3700を必須とするものがあります。PromptQuorumは製品の認証書を確認していません。' },
           { q: 'メイン州で家主やHOAはバルコニーソーラーを禁止できますか？', a: '成立した条文は家主の同意、賃貸契約、HOAに触れていません。第8項は、他人所有の構造物について構造・法規の遵守と原状回復を求めています。NRCMはこの法律が賃貸契約の条項を扱っていないとしているため、賃貸契約やHOAの文書を確認してください。他の州の扱いは<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラー法</a>をご覧ください。法的助言ではありません。' },
           { q: 'メイン州では余剰電力に対して支払いを受けられますか？', a: '成立した条文によれば、適格なシステムはネット・エナジー・ビリングに使えません。Versant Powerも、顧客は料金のクレジットを期待しないほうがよいとしています。' },
-          { q: 'メイン州でプラグイン式システムはどれくらい節約できますか？', a: 'PromptQuorumは測定していません。NRCM（2026年4月9日）は、メイン州の公益事業担当官事務所（Office of the Public Advocate）の見積もりとして、1,200Wのシステムで平均的な世帯の電気料金が20%近く下がるとしています。これは州機関の見積もりを擁護団体が伝えたもので、実際の節約額は使用量と日照によります。' },
+          { q: 'メイン州でプラグイン式システムはどれくらい節約できますか？', a: 'PromptQuorumは測定していません。NRCM（2026年4月9日）は、メイン州の公益事業担当官事務所（Office of the Public Advocate）の見積もりとして、1,200Wのシステムで平均的な世帯の電気料金を20%近く減らせる可能性があるとしています。これは州機関の見積もりを擁護団体が伝えたもので、実際の節約額は使用量と日照によります。' },
         ],
       },
       relatedReading: {
@@ -702,7 +702,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech：Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — 2026年4月10日の記事（2026年12月23日に読み取り）',
           '[UL Solutions：プラグイン式ソーラーの試験・認証の枠組み](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700に基づくプログラム、2026年1月8日発表（2026年12月23日に読み取り）',
           '[EcoFlow：Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — 7月15日を挙げる2026年7月4日付のメーカー記事（2026年12月23日に読み取り）',
-          '[Bright Saver：メイン州のバルコニーソーラー](https://brightsaver.org/is-plug-in-solar-legal-/maine) — 7月15日を挙げる販売者のページ（2026年12月23日に読み取り）',
+          '[Bright Saver：メイン州のバルコニーソーラー](https://brightsaver.org/is-plug-in-solar-legal-/maine) — 7月15日を挙げる非営利団体のページ（プラグイン式キットも販売）（2026年12月23日に読み取り）',
           '[Kiplinger：借主向けバルコニーソーラー](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — 賃貸契約とHOAへの注意（2026年12月23日に読み取り）',
         ],
       },
@@ -738,10 +738,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>缅因州LD 1730法案（Chapter 644）于2026年4月6日签署，允许最高1,200瓦的插电式系统；州议会给出普通法律的生效日为2026年7月29日。超过420瓦时，法案文本要求持证电工安装、单插座专用回路，并通知电力公司。</strong>',
+    leadAnswerBlock: '<strong>缅因州LD 1730法案（Chapter 644）于2026年4月6日签署，允许最高1,200瓦的插电式系统；缅因州众议院周报给出普通法律的生效日为2026年7月29日。超过420瓦时，法案文本要求持证电工安装、单插座专用回路，并通知电力公司。</strong>',
     toc: [
       { label: 'LD 1730在420瓦与1,200瓦之间设两档规模', anchor: '#what-ld-1730-requires' },
-      { label: '法律接受三种认证路径，产品报道各不相同', anchor: '#certification-products' },
+      { label: '法律接受三种认证路径，二手报道的描述各不相同', anchor: '#certification-products' },
       { label: '超过420瓦须在30天内通知电力公司', anchor: '#utility-notice' },
       { label: '文本涉及非自有建筑，而非租约条款', anchor: '#rentals' },
       { label: '常见问题', anchor: '#faq' },
@@ -750,9 +750,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '缅因州的阳台太阳能合法吗？',
-        answer: '据缅因州议会，已生效。LD 1730法案（Chapter 644）于2026年4月6日签署，州议会周报给出该会期法律的生效日为2026年7月29日。根据成文法案文本，符合条件的插电式系统最高可达1,200瓦；超过420瓦须由持证电工安装、使用单插座专用回路，并在30天内通知电力公司。本文非法律意见。',
+        answer: '据缅因州众议院周报，已生效（成文法案文本没有自己的生效条款）。LD 1730法案（Chapter 644）于2026年4月6日签署，该周报给出该会期法律的生效日为2026年7月29日。根据成文法案文本，符合条件的插电式系统最高可达1,200瓦；超过420瓦须由持证电工安装、使用单插座专用回路，并在30天内通知电力公司。本文非法律意见。',
         bullets: [
-          '状态：2026年4月6日签署（Chapter 644）；州议会给出该会期法律的生效日为2026年7月29日，其他来源称7月15日',
+          '状态：2026年4月6日签署（Chapter 644）；缅因州众议院周报给出该会期法律的生效日为2026年7月29日，其他来源称7月15日',
           '分档：每个服务地址逆变器合计输出最高420瓦；420瓦以上至1,200瓦须有持证电工、单插座专用回路，并在30天内通知电力公司',
           '标准：UL 3700、全国认可测试实验室的同等标准，或按《美国国家电气规范》（NEC）配置；PromptQuorum未核实任何产品证书',
         ],
@@ -780,20 +780,20 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>LD 1730新增了缅因州修订法规35-A MRSA §3475（Public Law 2025, chapter 644），州长于2026年4月6日签署。</strong>PromptQuorum于2026年12月23日在缅因州议会网站读取了这部三页的成文法律；议会的法规页面将其列为PL 2025, c. 644, §1。',
           '成文法案文本没有自己的生效条款。缅因州众议院2026年5月1日的周报称，第132届议会第二个常会期通过的普通法律于2026年7月29日（周三）生效，议会的历史文件给出休会日为2026年4月29日。pv magazine USA估计为休会后90天，即“7月15日或之后”，EcoFlow和Bright Saver称为7月15日；PromptQuorum以议会自己的周报为准。',
-          '按文本，每个服务地址逆变器合计输出（交流）最高420瓦即可。420瓦以上至1,200瓦，每套系统须由缅因州持证电工安装在仅有一个插座的专用回路上，且客户须通知电力公司。该法同时涵盖插电式光伏系统和插电式储能系统；插电式光伏系统须使用在断电后0.2秒内关闭的逆变器。',
+          '按文本，符合条件的系统在每个服务地址的逆变器合计输出（交流）不超过420瓦时是允许的。420瓦以上至1,200瓦，每套系统须由缅因州持证电工安装在仅有一个插座的专用回路上，且客户须通知电力公司。该法同时涵盖插电式光伏系统和插电式储能系统；插电式光伏系统须使用配置为在断电后0.2秒关闭的逆变器。',
           '文本禁止电力公司要求事先批准、并网申请、协议或研究、费用，或系统已集成内容之外的控制装置和设备。文本还规定，电力公司对符合规定的安装所造成的损害不承担责任，符合条件的系统不得用于净能源计量。请向缅因州议会（35-A MRSA §3475）、您的电力公司和持证电工确认细节。',
         ],
         columns: ['项目', 'Maine LD 1730'],
         rows: [
           { '项目': '签署', 'Maine LD 1730': '2026年4月6日（Chapter 644）' },
-          { '项目': '生效', 'Maine LD 1730': '议会周报给出2026年7月29日' },
+          { '项目': '生效', 'Maine LD 1730': '众议院周报给出2026年7月29日' },
           { '项目': '规模上限', 'Maine LD 1730': '1,200瓦输出容量' },
           { '项目': '420瓦以内', 'Maine LD 1730': '每个服务地址交流逆变器合计输出' },
           { '项目': '420至1,200瓦', 'Maine LD 1730': '持证电工、单插座专用回路' },
           { '项目': '通知电力公司', 'Maine LD 1730': '420瓦以上：安装后30天内' },
           { '项目': '净能源计量', 'Maine LD 1730': '符合条件的系统不得使用' },
           { '项目': '电力公司不得', 'Maine LD 1730': '要求批准、申请、费用或额外设备' },
-          { '项目': '逆变器', 'Maine LD 1730': '断电后0.2秒内关闭' },
+          { '项目': '逆变器', 'Maine LD 1730': '断电后0.2秒关闭' },
           { '项目': '标准', 'Maine LD 1730': 'UL 3700、同等NRTL标准或NEC配置' },
           { '项目': '非自有建筑', 'Maine LD 1730': '不得损害结构或违规；拆除时须恢复原状' },
         ],
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       body2: {
         id: 'certification-products',
-        title: '法律接受三种认证路径，产品报道各不相同',
+        title: '法律接受三种认证路径，二手报道的描述各不相同',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -839,7 +839,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: '缅因州阳台太阳能简明问答',
         faqs: [
-          { q: '缅因州目前阳台太阳能合法吗？', a: '根据2026年4月6日签署的LD 1730（Chapter 644）成文法案文本，符合条件的插电式系统在满足条件时最高可达1,200瓦；缅因州议会给出该会期法律的生效日为2026年7月29日。本文非法律意见。' },
+          { q: '缅因州目前阳台太阳能合法吗？', a: '根据2026年4月6日签署的LD 1730（Chapter 644）成文法案文本，符合条件的插电式系统在满足条件时最高可达1,200瓦；缅因州众议院周报给出该会期法律的生效日为2026年7月29日。本文非法律意见。' },
           { q: '缅因州的插电式太阳能法何时生效？', a: '缅因州众议院2026年5月1日的周报给出该会期普通法律的生效日为2026年7月29日（周三）；pv magazine USA、EcoFlow和Bright Saver称为7月15日。成文法案文本没有自己的生效条款。' },
           { q: '我能在缅因州自行安装1,200瓦的阳台太阳能套件吗？', a: '根据成文法案文本，不能：每个服务地址420瓦以上至1,200瓦的系统须由持证电工安装在仅有一个插座的专用回路上，并在30天内通知电力公司。420瓦以内，文本未规定须有电工，但连接须符合《美国国家电气规范》，NRCM建议由电工检查。' },
           { q: '缅因州要求通知电力公司吗？', a: '根据成文法案文本，仅在超过420瓦时需要，须在安装后30天内按委员会规定的表格通知。电力公司不得要求事先批准、并网申请、费用或额外设备。' },
@@ -875,7 +875,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech：Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — 2026年4月10日的报道，读取于2026年12月23日',
           '[UL Solutions：插电式太阳能测试与认证框架](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 基于UL 3700的计划，2026年1月8日宣布，读取于2026年12月23日',
           '[EcoFlow：Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — 制造商2026年7月4日的文章，称7月15日，读取于2026年12月23日',
-          '[Bright Saver：缅因州的阳台太阳能](https://brightsaver.org/is-plug-in-solar-legal-/maine) — 销售方页面，称7月15日，读取于2026年12月23日',
+          '[Bright Saver：缅因州的阳台太阳能](https://brightsaver.org/is-plug-in-solar-legal-/maine) — 非营利组织的页面（也销售插电式套件），称7月15日，读取于2026年12月23日',
           '[Kiplinger：面向租户的阳台太阳能](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — 关于租约和HOA的提醒，读取于2026年12月23日',
         ],
       },
@@ -911,10 +911,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>La LD 1730 de Maine (Chapter 644), firmada el 6 de abril de 2026, permite sistemas enchufables de hasta 1.200 W; vigencia el 29 de julio de 2026 según la Legislatura. Sobre 420 W, el texto exige electricista con licencia, circuito dedicado y aviso a la eléctrica.</strong>',
+    leadAnswerBlock: '<strong>La LD 1730 de Maine (Chapter 644), firmada el 6 de abril de 2026, permite sistemas enchufables hasta 1.200 W; vigencia el 29 de julio de 2026 según el informe semanal de la Cámara de Representantes. Sobre 420 W: electricista con licencia, circuito dedicado y aviso a la eléctrica.</strong>',
     toc: [
       { label: 'La LD 1730 fija dos niveles de tamaño entre 420 W y 1.200 W', anchor: '#what-ld-1730-requires' },
-      { label: 'La ley admite tres vías de certificación; los informes sobre productos difieren', anchor: '#certification-products' },
+      { label: 'La ley admite tres vías de certificación; los informes secundarios las describen de forma distinta', anchor: '#certification-products' },
       { label: 'Sobre 420 W, el aviso a la eléctrica se da en 30 días', anchor: '#utility-notice' },
       { label: 'El texto cubre estructuras ajenas, no las cláusulas del contrato de alquiler', anchor: '#rentals' },
       { label: 'Preguntas frecuentes', anchor: '#faq' },
@@ -923,9 +923,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Es legal la energía solar de balcón en Maine?',
-        answer: 'En vigor, según la Legislatura de Maine. La LD 1730 (Chapter 644) se firmó el 6 de abril de 2026, y el informe semanal de la Legislatura da el 29 de julio de 2026 como fecha de entrada en vigor de las leyes de esa sesión. Según el texto promulgado, se permiten sistemas enchufables elegibles de hasta 1.200 W; sobre 420 W exige electricista con licencia, un circuito dedicado con una sola toma y un aviso a la eléctrica en 30 días. Esto no es asesoría legal.',
+        answer: 'En vigor, según el informe semanal de la Cámara de Representantes de Maine (el texto promulgado no tiene cláusula de entrada en vigor). La LD 1730 (Chapter 644) se firmó el 6 de abril de 2026, y ese informe da el 29 de julio de 2026 como fecha de entrada en vigor de las leyes de esa sesión. Según el texto promulgado, se permiten sistemas enchufables elegibles de hasta 1.200 W; sobre 420 W exige electricista con licencia, un circuito dedicado con una sola toma y un aviso a la eléctrica en 30 días. Esto no es asesoría legal.',
         bullets: [
-          'Estado: firmada el 6 de abril de 2026 (Chapter 644); la Legislatura da el 29 de julio de 2026 para las leyes de la sesión y otras fuentes el 15 de julio',
+          'Estado: firmada el 6 de abril de 2026 (Chapter 644); el informe semanal de la Cámara de Representantes de Maine da el 29 de julio de 2026 para las leyes de la sesión y otras fuentes el 15 de julio',
           'Niveles: hasta 420 W de potencia combinada del inversor por dirección de servicio; de 420 W a 1.200 W solo con electricista con licencia, circuito dedicado con una sola toma y aviso en 30 días',
           'Normas: UL 3700, una norma comparable de un laboratorio de pruebas reconocido a nivel nacional, o configuración según el National Electrical Code; PromptQuorum no ha verificado ningún certificado de producto',
         ],
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Elemento', 'Maine LD 1730'],
         rows: [
           { 'Elemento': 'Firma', 'Maine LD 1730': '6 abr. 2026 (Chapter 644)' },
-          { 'Elemento': 'Entrada en vigor', 'Maine LD 1730': '29 jul. 2026 según la Legislatura' },
+          { 'Elemento': 'Entrada en vigor', 'Maine LD 1730': '29 jul. 2026 según informe de la Cámara' },
           { 'Elemento': 'Tope', 'Maine LD 1730': '1.200 W de capacidad de exportación' },
           { 'Elemento': 'Hasta 420 W', 'Maine LD 1730': 'Potencia CA combinada por dirección de servicio' },
           { 'Elemento': 'De 420 a 1.200 W', 'Maine LD 1730': 'Electricista con licencia, circuito con una toma' },
@@ -975,7 +975,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       body2: {
         id: 'certification-products',
-        title: 'La ley admite tres vías de certificación; los informes sobre productos difieren',
+        title: 'La ley admite tres vías de certificación; los informes secundarios las describen de forma distinta',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -1012,14 +1012,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Respuestas rápidas sobre el solar de balcón en Maine',
         faqs: [
-          { q: '¿Es legal el solar de balcón en Maine ahora mismo?', a: 'Según el texto promulgado de la LD 1730 (Chapter 644), firmada el 6 de abril de 2026, se permiten con condiciones los sistemas enchufables elegibles de hasta 1.200 W; la Legislatura de Maine da el 29 de julio de 2026 como fecha de entrada en vigor de las leyes de esa sesión. Esto no es asesoría legal.' },
+          { q: '¿Es legal el solar de balcón en Maine ahora mismo?', a: 'Según el texto promulgado de la LD 1730 (Chapter 644), firmada el 6 de abril de 2026, se permiten con condiciones los sistemas enchufables elegibles de hasta 1.200 W; el informe semanal de la Cámara de Representantes de Maine da el 29 de julio de 2026 como fecha de entrada en vigor de las leyes de esa sesión. Esto no es asesoría legal.' },
           { q: '¿Cuándo entró en vigor la ley de solar enchufable de Maine?', a: 'El informe semanal de la Cámara de Representantes de Maine del 1 de mayo de 2026 da el miércoles 29 de julio de 2026 para las leyes ordinarias de esa sesión; pv magazine USA, EcoFlow y Bright Saver dan el 15 de julio. El texto promulgado no tiene cláusula propia de entrada en vigor.' },
           { q: '¿Puedo instalar yo mismo un kit de solar de balcón de 1.200 W en Maine?', a: 'Según el texto promulgado, no: los sistemas de 420 W a 1.200 W por dirección de servicio deben ser instalados por un electricista con licencia en un circuito dedicado con una sola toma, con aviso a la eléctrica en 30 días. El texto no fija exigencia de electricista hasta 420 W, pero la conexión debe ser coherente con el National Electrical Code, y NRCM recomienda que lo revise un electricista.' },
           { q: '¿Maine exige avisar a la eléctrica?', a: 'Según el texto promulgado, solo sobre 420 W, en los 30 días siguientes a la instalación, en un formulario prescrito por la Comisión. Las eléctricas no pueden exigir aprobación previa, solicitud de interconexión, tarifas ni equipo adicional.' },
           { q: '¿Es obligatoria la norma UL 3700 en Maine?', a: 'El texto promulgado enumera tres vías: UL 3700 y otras normas UL aplicables, una norma comparable de un laboratorio de pruebas reconocido a nivel nacional, o una configuración según el National Electrical Code adoptado por el Electricians\' Examining Board. Algunos informes secundarios describen UL 3700 como obligatoria; PromptQuorum no ha verificado ningún certificado de producto.' },
           { q: '¿Puede mi arrendador o mi HOA en Maine prohibir el solar de balcón?', a: 'El texto promulgado no menciona consentimiento del arrendador, contratos de alquiler ni HOA; el apartado 8 exige, en estructuras ajenas, cumplimiento estructural y de códigos y restitución. Según NRCM, la ley no aborda las cláusulas del contrato; revisa por tanto tu contrato o los documentos de tu HOA. Para ver cómo lo trata otro estado, consulta la <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">ley de solar de balcón de Colorado</a>. Esto no es asesoría legal.' },
           { q: '¿Me pagan por el excedente de energía en Maine?', a: 'Según el texto promulgado, los sistemas elegibles no pueden usarse para la facturación neta, y Versant Power indica que los clientes no deben esperar créditos en la factura.' },
-          { q: '¿Cuánto podría ahorrar un sistema enchufable en Maine?', a: 'PromptQuorum no ha medido nada. NRCM (9 de abril de 2026) cita a la Office of the Public Advocate de Maine para casi un 20 % menos en la factura eléctrica de un hogar medio con un sistema de 1.200 W; es el relato de un grupo de defensa sobre una estimación de un organismo público, y el ahorro real depende del consumo y del sol.' },
+          { q: '¿Cuánto podría ahorrar un sistema enchufable en Maine?', a: 'PromptQuorum no ha medido nada. NRCM (9 de abril de 2026) cita a la Office of the Public Advocate de Maine para una posible reducción de casi un 20 % en la factura eléctrica de un hogar medio con un sistema de 1.200 W; es el relato de un grupo de defensa sobre una estimación de un organismo público, y el ahorro real depende del consumo y del sol.' },
         ],
       },
       relatedReading: {
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech: Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — informe del 10 de abril de 2026, leído el 23 de diciembre de 2026',
           '[UL Solutions: marco de pruebas y certificación para solar enchufable](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programa basado en UL 3700, anunciado el 8 de enero de 2026, leído el 23 de diciembre de 2026',
           '[EcoFlow: Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — publicación del fabricante del 4 de julio de 2026 que da el 15 de julio, leída el 23 de diciembre de 2026',
-          '[Bright Saver: solar de balcón en Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — página de un vendedor que da el 15 de julio, leída el 23 de diciembre de 2026',
+          '[Bright Saver: solar de balcón en Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — página de una organización sin fines de lucro (que también vende kits enchufables) que da el 15 de julio, leída el 23 de diciembre de 2026',
           '[Kiplinger: solar de balcón para inquilinos](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — advertencia sobre contrato de alquiler y HOA, leída el 23 de diciembre de 2026',
         ],
       },
@@ -1084,10 +1084,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>A LD 1730 do Maine (Chapter 644), sancionada em 6 de abril de 2026, permite sistemas plug-in de até 1.200 W; vigência em 29 de julho de 2026, segundo a Legislatura. Acima de 420 W, o texto exige eletricista licenciado, circuito dedicado e aviso à concessionária.</strong>',
+    leadAnswerBlock: '<strong>A LD 1730 do Maine (Chapter 644), sancionada em 6 de abril de 2026, permite sistemas plug-in até 1.200 W; vigência em 29 de julho de 2026, segundo o relatório semanal da Câmara dos Representantes. Acima de 420 W: eletricista licenciado, circuito dedicado e aviso à concessionária.</strong>',
     toc: [
       { label: 'A LD 1730 define dois níveis de tamanho entre 420 W e 1.200 W', anchor: '#what-ld-1730-requires' },
-      { label: 'A lei admite três vias de certificação; os relatos sobre produtos divergem', anchor: '#certification-products' },
+      { label: 'A lei admite três vias de certificação; os relatos secundários as descrevem de forma diferente', anchor: '#certification-products' },
       { label: 'Acima de 420 W, o aviso à concessionária é feito em 30 dias', anchor: '#utility-notice' },
       { label: 'O texto trata de estruturas de terceiros, não de cláusulas de aluguel', anchor: '#rentals' },
       { label: 'Perguntas frequentes', anchor: '#faq' },
@@ -1096,9 +1096,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'A energia solar de varanda é legal no Maine?',
-        answer: 'Em vigor, segundo a Legislatura do Maine. A LD 1730 (Chapter 644) foi sancionada em 6 de abril de 2026, e o relatório semanal da Legislatura indica 29 de julho de 2026 como data de vigência das leis dessa sessão. Segundo o texto promulgado, sistemas plug-in elegíveis de até 1.200 W são permitidos; acima de 420 W, exige eletricista licenciado, circuito dedicado com uma única tomada e aviso à concessionária em 30 dias. Isto não é aconselhamento jurídico.',
+        answer: 'Em vigor, segundo o relatório semanal da Câmara dos Representantes do Maine (o texto promulgado não tem cláusula de vigência). A LD 1730 (Chapter 644) foi sancionada em 6 de abril de 2026, e esse relatório indica 29 de julho de 2026 como data de vigência das leis dessa sessão. Segundo o texto promulgado, sistemas plug-in elegíveis de até 1.200 W são permitidos; acima de 420 W, exige eletricista licenciado, circuito dedicado com uma única tomada e aviso à concessionária em 30 dias. Isto não é aconselhamento jurídico.',
         bullets: [
-          'Situação: sancionada em 6 de abril de 2026 (Chapter 644); a Legislatura indica 29 de julho de 2026 para as leis da sessão e outras fontes citam 15 de julho',
+          'Situação: sancionada em 6 de abril de 2026 (Chapter 644); o relatório semanal da Câmara dos Representantes do Maine indica 29 de julho de 2026 para as leis da sessão e outras fontes citam 15 de julho',
           'Níveis: até 420 W de potência combinada do inversor por endereço de serviço; de 420 W a 1.200 W somente com eletricista licenciado, circuito dedicado com uma única tomada e aviso em 30 dias',
           'Normas: UL 3700, uma norma comparável de um laboratório de testes reconhecido nacionalmente ou configuração conforme o National Electrical Code; a PromptQuorum não verificou nenhum certificado de produto',
         ],
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['Item', 'Maine LD 1730'],
         rows: [
           { 'Item': 'Sanção', 'Maine LD 1730': '6 abr. 2026 (Chapter 644)' },
-          { 'Item': 'Vigência', 'Maine LD 1730': '29 jul. 2026 segundo a Legislatura' },
+          { 'Item': 'Vigência', 'Maine LD 1730': '29 jul. 2026 segundo relatório da Câmara' },
           { 'Item': 'Limite', 'Maine LD 1730': '1.200 W de capacidade de exportação' },
           { 'Item': 'Até 420 W', 'Maine LD 1730': 'Potência CA combinada por endereço de serviço' },
           { 'Item': '420 a 1.200 W', 'Maine LD 1730': 'Eletricista licenciado, circuito com uma tomada' },
@@ -1148,7 +1148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       body2: {
         id: 'certification-products',
-        title: 'A lei admite três vias de certificação; os relatos sobre produtos divergem',
+        title: 'A lei admite três vias de certificação; os relatos secundários as descrevem de forma diferente',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -1185,14 +1185,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'Respostas rápidas sobre solar de varanda no Maine',
         faqs: [
-          { q: 'A energia solar de varanda é legal no Maine agora?', a: 'Segundo o texto promulgado da LD 1730 (Chapter 644), sancionada em 6 de abril de 2026, sistemas plug-in elegíveis de até 1.200 W são permitidos sob condições; a Legislatura do Maine indica 29 de julho de 2026 como data de vigência das leis dessa sessão. Isto não é aconselhamento jurídico.' },
+          { q: 'A energia solar de varanda é legal no Maine agora?', a: 'Segundo o texto promulgado da LD 1730 (Chapter 644), sancionada em 6 de abril de 2026, sistemas plug-in elegíveis de até 1.200 W são permitidos sob condições; o relatório semanal da Câmara dos Representantes do Maine indica 29 de julho de 2026 como data de vigência das leis dessa sessão. Isto não é aconselhamento jurídico.' },
           { q: 'Quando a lei de solar plug-in do Maine entrou em vigor?', a: 'O relatório semanal da Câmara dos Representantes do Maine de 1º de maio de 2026 indica a quarta-feira, 29 de julho de 2026, para as leis ordinárias dessa sessão; pv magazine USA, EcoFlow e Bright Saver citam 15 de julho. O texto promulgado não tem cláusula própria de vigência.' },
           { q: 'Posso instalar sozinho um kit de solar de varanda de 1.200 W no Maine?', a: 'Segundo o texto promulgado, não: sistemas de 420 W a 1.200 W por endereço de serviço devem ser instalados por um eletricista licenciado em um circuito dedicado com uma única tomada, com aviso à concessionária em 30 dias. O texto não fixa exigência de eletricista até 420 W, mas a conexão deve ser compatível com o National Electrical Code, e a NRCM recomenda a conferência por um eletricista.' },
           { q: 'O Maine exige avisar a concessionária?', a: 'Segundo o texto promulgado, somente acima de 420 W, em até 30 dias após a instalação, em formulário prescrito pela Comissão. As concessionárias não podem exigir aprovação prévia, pedido de interconexão, taxas nem equipamento adicional.' },
           { q: 'A UL 3700 é obrigatória no Maine?', a: 'O texto promulgado lista três vias: UL 3700 e outras normas UL aplicáveis, uma norma comparável de um laboratório de testes reconhecido nacionalmente, ou configuração conforme o National Electrical Code adotado pelo Electricians\' Examining Board. Alguns relatos secundários descrevem a UL 3700 como obrigatória; a PromptQuorum não verificou nenhum certificado de produto.' },
           { q: 'Meu locador ou minha HOA no Maine pode proibir o solar de varanda?', a: 'O texto promulgado não menciona consentimento do locador, contratos de aluguel nem HOAs; o item 8 exige, em estruturas de terceiros, conformidade estrutural e com os códigos e restauração. Segundo a NRCM, a lei não trata das cláusulas do contrato; confira, portanto, o seu contrato ou os documentos da HOA. Para ver como outro estado lida com isso, consulte a <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">lei de solar de varanda do Colorado</a>. Isto não é aconselhamento jurídico.' },
           { q: 'Recebo pelo excedente de energia no Maine?', a: 'Segundo o texto promulgado, os sistemas elegíveis não podem ser usados para o net energy billing, e a Versant Power diz que os clientes não devem esperar créditos na conta.' },
-          { q: 'Quanto um sistema plug-in poderia economizar no Maine?', a: 'A PromptQuorum não mediu nada. A NRCM (9 de abril de 2026) cita o Office of the Public Advocate do Maine para quase 20 % a menos na conta de luz de uma residência média com um sistema de 1.200 W; é o relato de um grupo de defesa sobre uma estimativa de um órgão público, e a economia real depende do consumo e do sol.' },
+          { q: 'Quanto um sistema plug-in poderia economizar no Maine?', a: 'A PromptQuorum não mediu nada. A NRCM (9 de abril de 2026) cita o Office of the Public Advocate do Maine para uma possível redução de quase 20 % na conta de luz de uma residência média com um sistema de 1.200 W; é o relato de um grupo de defesa sobre uma estimativa de um órgão público, e a economia real depende do consumo e do sol.' },
         ],
       },
       relatedReading: {
@@ -1221,7 +1221,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech: Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — reportagem de 10 de abril de 2026, lida em 23 de dezembro de 2026',
           '[UL Solutions: estrutura de testes e certificação para solar plug-in](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — programa baseado na UL 3700, anunciado em 8 de janeiro de 2026, lido em 23 de dezembro de 2026',
           '[EcoFlow: Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — publicação do fabricante de 4 de julho de 2026 que cita 15 de julho, lida em 23 de dezembro de 2026',
-          '[Bright Saver: solar de varanda no Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — página de um vendedor que cita 15 de julho, lida em 23 de dezembro de 2026',
+          '[Bright Saver: solar de varanda no Maine](https://brightsaver.org/is-plug-in-solar-legal-/maine) — página de uma organização sem fins lucrativos (que também vende kits plug-in) que cita 15 de julho, lida em 23 de dezembro de 2026',
           '[Kiplinger: solar de varanda para locatários](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — aviso sobre contrato de aluguel e HOA, lido em 23 de dezembro de 2026',
         ],
       },
@@ -1257,10 +1257,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>يسمح قانون LD 1730 في مين (Chapter 644)، الموقّع في 6 أبريل 2026، بأنظمة قابلة للتوصيل حتى 1,200 واط، وتذكر الهيئة التشريعية 29 يوليو 2026 موعدًا لسريان القوانين العادية. وفوق 420 واط يشترط النص كهربائيًا مرخّصًا ودائرة مخصصة بمأخذ واحد وإخطار شركة الكهرباء.</strong>',
+    leadAnswerBlock: '<strong>يسمح قانون LD 1730 في مين (Chapter 644)، الموقّع في 6 أبريل 2026، بأنظمة قابلة للتوصيل حتى 1,200 واط، ويذكر التقرير الأسبوعي لمجلس النواب في مين 29 يوليو 2026 موعدًا لسريان القوانين العادية. وفوق 420 واط يشترط النص كهربائيًا مرخّصًا ودائرة مخصصة بمأخذ واحد وإخطار شركة الكهرباء.</strong>',
     toc: [
       { label: 'يضع LD 1730 فئتين للحجم بين 420 و1,200 واط', anchor: '#what-ld-1730-requires' },
-      { label: 'يقبل القانون ثلاثة مسارات للاعتماد وتختلف تقارير المنتجات', anchor: '#certification-products' },
+      { label: 'يقبل القانون ثلاثة مسارات للاعتماد وتصفها التقارير الثانوية بطرق مختلفة', anchor: '#certification-products' },
       { label: 'فوق 420 واط يُرسل إخطار إلى شركة الكهرباء خلال 30 يومًا', anchor: '#utility-notice' },
       { label: 'يتناول النص المباني التي لا تملكها لا شروط عقد الإيجار', anchor: '#rentals' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
@@ -1269,9 +1269,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل الطاقة الشمسية للشرفات قانونية في ولاية مين؟',
-        answer: 'ساري المفعول بحسب الهيئة التشريعية في مين. وُقّع LD 1730 (Chapter 644) في 6 أبريل 2026، ويذكر التقرير الأسبوعي للهيئة 29 يوليو 2026 موعدًا لسريان قوانين تلك الدورة. وبحسب النص الصادر، تُسمح الأنظمة القابلة للتوصيل المؤهلة حتى 1,200 واط؛ وفوق 420 واط يلزم كهربائي مرخّص ودائرة مخصصة بمأخذ واحد وإخطار لشركة الكهرباء خلال 30 يومًا. هذا ليس استشارة قانونية.',
+        answer: 'ساري المفعول بحسب التقرير الأسبوعي لمجلس النواب في مين (لا يتضمن النص الصادر بندًا خاصًا بالسريان). وُقّع LD 1730 (Chapter 644) في 6 أبريل 2026، ويذكر هذا التقرير 29 يوليو 2026 موعدًا لسريان قوانين تلك الدورة. وبحسب النص الصادر، تُسمح الأنظمة القابلة للتوصيل المؤهلة حتى 1,200 واط؛ وفوق 420 واط يلزم كهربائي مرخّص ودائرة مخصصة بمأخذ واحد وإخطار لشركة الكهرباء خلال 30 يومًا. هذا ليس استشارة قانونية.',
         bullets: [
-          'الحالة: وُقّع في 6 أبريل 2026 (Chapter 644)؛ تذكر الهيئة التشريعية 29 يوليو 2026 لقوانين الدورة وتذكر مصادر أخرى 15 يوليو',
+          'الحالة: وُقّع في 6 أبريل 2026 (Chapter 644)؛ يذكر التقرير الأسبوعي لمجلس النواب في مين 29 يوليو 2026 لقوانين الدورة وتذكر مصادر أخرى 15 يوليو',
           'الفئتان: حتى 420 واط من إجمالي خرج العاكس لكل عنوان خدمة؛ ومن 420 إلى 1,200 واط فقط مع كهربائي مرخّص ودائرة مخصصة بمأخذ واحد وإخطار خلال 30 يومًا',
           'المعايير: UL 3700 أو معيار مماثل من مختبر اختبار معتمد وطنيًا أو تهيئة وفق National Electrical Code؛ لم تتحقق PromptQuorum من أي شهادة منتج',
         ],
@@ -1305,7 +1305,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['البند', 'Maine LD 1730'],
         rows: [
           { 'البند': 'التوقيع', 'Maine LD 1730': '6 أبريل 2026 (Chapter 644)' },
-          { 'البند': 'السريان', 'Maine LD 1730': '29 يوليو 2026 بحسب تقرير الهيئة' },
+          { 'البند': 'السريان', 'Maine LD 1730': '29 يوليو 2026 بحسب تقرير مجلس النواب' },
           { 'البند': 'الحد الأقصى', 'Maine LD 1730': '1,200 واط من سعة التصدير' },
           { 'البند': 'حتى 420 واط', 'Maine LD 1730': 'إجمالي خرج العاكس لكل عنوان خدمة' },
           { 'البند': 'من 420 إلى 1,200 واط', 'Maine LD 1730': 'كهربائي مرخّص ودائرة بمأخذ واحد' },
@@ -1321,7 +1321,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       body2: {
         id: 'certification-products',
-        title: 'يقبل القانون ثلاثة مسارات للاعتماد وتختلف تقارير المنتجات',
+        title: 'يقبل القانون ثلاثة مسارات للاعتماد وتصفها التقارير الثانوية بطرق مختلفة',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -1358,14 +1358,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: 'إجابات سريعة عن الطاقة الشمسية للشرفات في مين',
         faqs: [
-          { q: 'هل الطاقة الشمسية للشرفات قانونية في مين الآن؟', a: 'بحسب النص الصادر لـ LD 1730 (Chapter 644)، الموقّع في 6 أبريل 2026، تُسمح الأنظمة القابلة للتوصيل المؤهلة حتى 1,200 واط بشروط؛ وتذكر الهيئة التشريعية في مين 29 يوليو 2026 موعدًا لسريان قوانين تلك الدورة. هذا ليس استشارة قانونية.' },
+          { q: 'هل الطاقة الشمسية للشرفات قانونية في مين الآن؟', a: 'بحسب النص الصادر لـ LD 1730 (Chapter 644)، الموقّع في 6 أبريل 2026، تُسمح الأنظمة القابلة للتوصيل المؤهلة حتى 1,200 واط بشروط؛ ويذكر التقرير الأسبوعي لمجلس النواب في مين 29 يوليو 2026 موعدًا لسريان قوانين تلك الدورة. هذا ليس استشارة قانونية.' },
           { q: 'متى بدأ سريان قانون الطاقة الشمسية القابلة للتوصيل في مين؟', a: 'يذكر التقرير الأسبوعي لمجلس النواب في مين بتاريخ 1 مايو 2026 يوم الأربعاء 29 يوليو 2026 للقوانين العادية لتلك الدورة؛ وتذكر pv magazine USA وEcoFlow وBright Saver يوم 15 يوليو. ولا يتضمن النص الصادر بندًا خاصًا بالسريان.' },
           { q: 'هل يمكنني تركيب طقم طاقة شمسية للشرفة بقدرة 1,200 واط بنفسي في مين؟', a: 'بحسب النص الصادر، لا: يجب أن يركّب الأنظمة من 420 إلى 1,200 واط لكل عنوان خدمة كهربائي مرخّص على دائرة مخصصة بمأخذ واحد، مع إخطار شركة الكهرباء خلال 30 يومًا. ولا يحدد النص شرط كهربائي حتى 420 واط، لكن يجب أن يكون التوصيل متوافقًا مع National Electrical Code، وتوصي NRCM بفحص كهربائي.' },
           { q: 'هل تشترط مين إخطار شركة الكهرباء؟', a: 'بحسب النص الصادر، فقط فوق 420 واط، خلال 30 يومًا من التركيب، بنموذج تحدده اللجنة. ولا يجوز لشركات الكهرباء اشتراط موافقة مسبقة أو طلب ربط بالشبكة أو رسوم أو معدات إضافية.' },
           { q: 'هل UL 3700 إلزامي في مين؟', a: 'يسرد النص الصادر ثلاثة مسارات: UL 3700 ومعايير UL الأخرى المنطبقة، أو معيار مماثل من مختبر اختبار معتمد وطنيًا، أو تهيئة وفق National Electrical Code الذي اعتمده مجلس فحص الكهربائيين. وتصف بعض التقارير الثانوية UL 3700 بأنه إلزامي؛ ولم تتحقق PromptQuorum من أي شهادة منتج.' },
           { q: 'هل يمكن لمالكي أو لجمعية الملاك في مين منع الطاقة الشمسية للشرفات؟', a: 'لا يذكر النص الصادر موافقة المالك ولا عقود الإيجار ولا HOA؛ وتشترط الفقرة 8 في المباني غير المملوكة الامتثال الإنشائي والمعماري وإعادة المبنى إلى حالته. وتقول NRCM إن القانون لا يتناول شروط العقد، لذا راجع عقد الإيجار أو وثائق HOA. ولمعرفة كيف تتعامل ولاية أخرى مع ذلك، راجع <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">قانون الطاقة الشمسية للشرفات في كولورادو</a>. هذا ليس استشارة قانونية.' },
           { q: 'هل أحصل على مقابل عن الكهرباء الفائضة في مين؟', a: 'بحسب النص الصادر، لا يجوز استخدام الأنظمة المؤهلة في الفوترة بصافي الطاقة، وتقول Versant Power إن على العملاء ألا يتوقعوا أرصدة في الفاتورة.' },
-          { q: 'كم يمكن أن يوفّر نظام قابل للتوصيل في مين؟', a: 'لم تُجرِ PromptQuorum أي قياس. تنقل NRCM (9 أبريل 2026) عن مكتب المدافع العام في مين (Office of the Public Advocate) انخفاضًا يقارب 20 في المئة في فاتورة الكهرباء لمنزل متوسط مع نظام 1,200 واط؛ وهذا نقل من جهة مناصرة لتقدير جهة حكومية، ويعتمد التوفير الفعلي على الاستهلاك وأشعة الشمس.' },
+          { q: 'كم يمكن أن يوفّر نظام قابل للتوصيل في مين؟', a: 'لم تُجرِ PromptQuorum أي قياس. تنقل NRCM (9 أبريل 2026) عن مكتب المدافع العام في مين (Office of the Public Advocate) انخفاضًا محتملًا يقارب 20 في المئة في فاتورة الكهرباء لمنزل متوسط مع نظام 1,200 واط؛ وهذا نقل من جهة مناصرة لتقدير جهة حكومية، ويعتمد التوفير الفعلي على الاستهلاك وأشعة الشمس.' },
         ],
       },
       relatedReading: {
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech: Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — تقرير 10 أبريل 2026، قُرئ في 23 ديسمبر 2026',
           '[UL Solutions: إطار اختبار واعتماد الطاقة الشمسية القابلة للتوصيل](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — برنامج مبني على UL 3700 أُعلن في 8 يناير 2026، قُرئ في 23 ديسمبر 2026',
           '[EcoFlow: Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — مقالة الشركة المصنّعة بتاريخ 4 يوليو 2026 التي تذكر 15 يوليو، قُرئت في 23 ديسمبر 2026',
-          '[Bright Saver: الطاقة الشمسية للشرفات في مين](https://brightsaver.org/is-plug-in-solar-legal-/maine) — صفحة بائع تذكر 15 يوليو، قُرئت في 23 ديسمبر 2026',
+          '[Bright Saver: الطاقة الشمسية للشرفات في مين](https://brightsaver.org/is-plug-in-solar-legal-/maine) — صفحة منظمة غير ربحية (تبيع أيضًا مجموعات قابلة للتوصيل) تذكر 15 يوليو، قُرئت في 23 ديسمبر 2026',
           '[Kiplinger: الطاقة الشمسية للشرفات للمستأجرين](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — تنبيه بشأن عقد الإيجار وHOA، قُرئ في 23 ديسمبر 2026',
         ],
       },
@@ -1430,10 +1430,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'is-balcony-solar-legal-new-york',
     ],
     is_living_page: false,
-    leadAnswerBlock: '<strong>메인주 LD 1730(Chapter 644)은 2026년 4월 6일 서명되어 1,200W 이하 플러그인 시스템을 허용합니다. 주 의회는 일반 법률의 시행일을 2026년 7월 29일로 제시합니다. 420W를 넘으면 조문은 면허 전기기사, 콘센트 1개짜리 전용 회로, 전력회사 통보를 요구합니다.</strong>',
+    leadAnswerBlock: '<strong>메인주 LD 1730(Chapter 644)은 2026년 4월 6일 서명되어 1,200W 이하 플러그인 시스템을 허용합니다. 메인주 하원 주간 보고서는 일반 법률의 시행일을 2026년 7월 29일로 제시합니다. 420W를 넘으면 조문은 면허 전기기사, 콘센트 1개짜리 전용 회로, 전력회사 통보를 요구합니다.</strong>',
     toc: [
       { label: 'LD 1730은 420W와 1,200W 사이에 두 가지 규모 구간을 둡니다', anchor: '#what-ld-1730-requires' },
-      { label: '법은 세 가지 인증 경로를 인정하며 제품 보도는 엇갈립니다', anchor: '#certification-products' },
+      { label: '법은 세 가지 인증 경로를 인정하지만 2차 보도는 서로 다르게 설명합니다', anchor: '#certification-products' },
       { label: '420W 초과는 30일 이내에 전력회사에 통보합니다', anchor: '#utility-notice' },
       { label: '조문이 다루는 것은 본인 소유가 아닌 구조물이며 임대차 조항이 아닙니다', anchor: '#rentals' },
       { label: '자주 묻는 질문', anchor: '#faq' },
@@ -1442,9 +1442,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '메인주에서 발코니 태양광이 합법입니까?',
-        answer: '메인주 의회에 따르면 시행 중입니다. LD 1730(Chapter 644)은 2026년 4월 6일 서명되었고, 주 의회 주간 보고서는 이번 회기 법률의 시행일을 2026년 7월 29일로 제시합니다. 확정된 조문에 따르면 적격 플러그인 시스템은 1,200W까지 허용되며, 420W를 넘으면 면허 전기기사, 콘센트 1개짜리 전용 회로, 30일 이내 전력회사 통보가 필요합니다. 법률 자문이 아닙니다.',
+        answer: '메인주 하원 주간 보고서에 따르면 시행 중입니다(확정된 조문에는 자체 시행일 조항이 없습니다). LD 1730(Chapter 644)은 2026년 4월 6일 서명되었고, 이 보고서는 이번 회기 법률의 시행일을 2026년 7월 29일로 제시합니다. 확정된 조문에 따르면 적격 플러그인 시스템은 1,200W까지 허용되며, 420W를 넘으면 면허 전기기사, 콘센트 1개짜리 전용 회로, 30일 이내 전력회사 통보가 필요합니다. 법률 자문이 아닙니다.',
         bullets: [
-          '상태: 2026년 4월 6일 서명(Chapter 644). 주 의회는 이번 회기 법률의 시행일을 2026년 7월 29일로 제시하고, 다른 자료는 7월 15일이라고 합니다',
+          '상태: 2026년 4월 6일 서명(Chapter 644). 메인주 하원 주간 보고서는 이번 회기 법률의 시행일을 2026년 7월 29일로 제시하고, 다른 자료는 7월 15일이라고 합니다',
           '구간: 서비스 주소당 인버터 출력 합계 420W까지. 420W 초과 1,200W 이하는 면허 전기기사, 콘센트 1개짜리 전용 회로, 30일 이내 전력회사 통보가 필요합니다',
           '규격: UL 3700, 전국 공인 시험기관의 동등한 규격, 또는 미국 전기 규정(NEC)에 따른 구성. PromptQuorum은 제품 인증서를 확인하지 않았습니다',
         ],
@@ -1478,7 +1478,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         columns: ['항목', 'Maine LD 1730'],
         rows: [
           { '항목': '서명', 'Maine LD 1730': '2026년 4월 6일(Chapter 644)' },
-          { '항목': '시행', 'Maine LD 1730': '의회 보고서 기준 2026년 7월 29일' },
+          { '항목': '시행', 'Maine LD 1730': '하원 보고서 기준 2026년 7월 29일' },
           { '항목': '상한', 'Maine LD 1730': '1,200W(계통 출력 용량)' },
           { '항목': '420W까지', 'Maine LD 1730': '서비스 주소당 교류 인버터 출력 합계' },
           { '항목': '420W 초과~1,200W', 'Maine LD 1730': '전기기사, 콘센트 1개짜리 전용 회로' },
@@ -1494,7 +1494,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       body2: {
         id: 'certification-products',
-        title: '법은 세 가지 인증 경로를 인정하며 제품 보도는 엇갈립니다',
+        title: '법은 세 가지 인증 경로를 인정하지만 2차 보도는 서로 다르게 설명합니다',
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=EcoFlow%20STREAM%20Ultra',
@@ -1531,7 +1531,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'faq',
         title: '메인주 발코니 태양광 빠른 답변',
         faqs: [
-          { q: '메인주에서 지금 발코니 태양광이 합법입니까?', a: '2026년 4월 6일 서명된 LD 1730(Chapter 644)의 확정된 조문에 따르면 적격 플러그인 시스템은 조건부로 1,200W까지 허용됩니다. 메인주 의회는 이번 회기 법률의 시행일을 2026년 7월 29일로 제시합니다. 법률 자문이 아닙니다.' },
+          { q: '메인주에서 지금 발코니 태양광이 합법입니까?', a: '2026년 4월 6일 서명된 LD 1730(Chapter 644)의 확정된 조문에 따르면 적격 플러그인 시스템은 조건부로 1,200W까지 허용됩니다. 메인주 하원 주간 보고서는 이번 회기 법률의 시행일을 2026년 7월 29일로 제시합니다. 법률 자문이 아닙니다.' },
           { q: '메인주 플러그인 태양광 법은 언제 시행되었습니까?', a: '메인주 하원의 2026년 5월 1일자 주간 보고서는 이번 회기 일반 법률에 대해 2026년 7월 29일(수)을 제시하며, pv magazine USA, EcoFlow, Bright Saver는 7월 15일이라고 합니다. 확정된 조문에는 자체 시행일 조항이 없습니다.' },
           { q: '메인주에서 1,200W 발코니 태양광 키트를 직접 설치할 수 있습니까?', a: '확정된 조문에 따르면 할 수 없습니다. 서비스 주소당 420W를 넘고 1,200W 이하인 시스템은 면허 전기기사가 콘센트 1개짜리 전용 회로에 설치하고 30일 이내에 전력회사에 통보해야 합니다. 420W까지는 조문이 전기기사 요건을 정하지 않지만 미국 전기 규정에 맞게 연결해야 하며, NRCM은 전기기사의 점검을 권합니다.' },
           { q: '메인주에서는 전력회사에 알려야 합니까?', a: '확정된 조문에 따르면 420W를 넘는 경우에만, 설치 후 30일 이내에 위원회가 정한 양식으로 통보합니다. 전력회사는 사전 승인, 계통 연계 신청, 수수료, 추가 장비를 요구할 수 없습니다.' },
@@ -1567,7 +1567,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[PV Tech: Maine passes balcony solar law](https://www.pv-tech.org/maine-passes-balcony-solar-law-virginia-and-colorado-to-follow/) — 2026년 4월 10일 보도, 2026년 12월 23일에 읽음',
           '[UL Solutions: 플러그인 태양광 시험·인증 체계](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — UL 3700 기반 프로그램, 2026년 1월 8일 발표, 2026년 12월 23일에 읽음',
           '[EcoFlow: Plug-in solar in Maine](https://www.ecoflow.com/us/blog/plug-in-solar-maine-law-overview) — 7월 15일을 제시한 제조사의 2026년 7월 4일 글, 2026년 12월 23일에 읽음',
-          '[Bright Saver: 메인주 발코니 태양광](https://brightsaver.org/is-plug-in-solar-legal-/maine) — 7월 15일을 제시한 판매자 페이지, 2026년 12월 23일에 읽음',
+          '[Bright Saver: 메인주 발코니 태양광](https://brightsaver.org/is-plug-in-solar-legal-/maine) — 7월 15일을 제시한 비영리 단체의 페이지(플러그인 키트도 판매), 2026년 12월 23일에 읽음',
           '[Kiplinger: 세입자를 위한 발코니 태양광](https://www.kiplinger.com/personal-finance/home-savings/balcony-solar-for-renters) — 임대차 계약과 HOA에 관한 주의, 2026년 12월 23일에 읽음',
         ],
       },
