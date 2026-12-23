@@ -33,7 +33,7 @@ const SPECS = {
       ],
       [
         "Version",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "PromptQuorum Guide"
@@ -60,13 +60,13 @@ const SPECS = {
       ],
       [
         "Version",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "PromptQuorum-Leitfaden"
   },
   "fr": {
-    "title": "Test de PixaFind : recherche IA locale pour vos fichiers et photos",
+    "title": "Avis sur PixaFind : recherche IA locale pour vos fichiers et photos",
     "highlights": [
       "Cherche vos fichiers par le sens",
       "Offre gratuite, Pro payant",
@@ -87,7 +87,7 @@ const SPECS = {
       ],
       [
         "Version",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "Guide PromptQuorum"
@@ -114,13 +114,13 @@ const SPECS = {
       ],
       [
         "バージョン",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "PromptQuorumガイド"
   },
   "zh": {
-    "title": "PixaFind评测：按含义搜索文件和照片的本地AI工具",
+    "title": "PixaFind点评：按含义搜索文件和照片的本地AI工具",
     "highlights": [
       "按含义找文件和照片",
       "免费版，Pro付费",
@@ -141,7 +141,7 @@ const SPECS = {
       ],
       [
         "版本",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "PromptQuorum 指南"
@@ -168,7 +168,7 @@ const SPECS = {
       ],
       [
         "Versión",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "Guía de PromptQuorum"
@@ -195,7 +195,7 @@ const SPECS = {
       ],
       [
         "Versão",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "Guia PromptQuorum"
@@ -222,7 +222,7 @@ const SPECS = {
       ],
       [
         "الإصدار",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "دليل PromptQuorum"
@@ -249,7 +249,7 @@ const SPECS = {
       ],
       [
         "버전",
-        "0.7.40"
+        "0.8.11"
       ]
     ],
     "footer": "PromptQuorum 가이드"

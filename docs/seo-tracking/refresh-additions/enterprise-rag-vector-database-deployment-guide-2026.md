@@ -1,0 +1,353 @@
+
+## 2026-12-23 (vs origin/main)
+- Enterprise Vector DB: Self-Hosted vs Managed, SSO (2026)
+- Which vector database plans list SSO, audit logs, private networking and SLA, plus self-hosted vs managed, tenant isolation and a procurement checklist.
+- **Self-host a vector database when your platform team can operate it and data must stay under your physical control; buy managed cloud when time-to-production matters more and a vendor DPA satisfies compliance.**
+- Customer-Managed Keys, Private Networking and SSO
+- Free tier; Enterprise from $197/mo (dedicated); pricing page read on 23 December 2026
+- Standard $50/mo min; Enterprise $500/mo min; pricing page read on 23 December 2026
+- Custom enterprise pricing; pricing page read on 23 December 2026
+- Free tier; Flex from $45/mo; Premium: contact sales; pricing page read on 23 December 2026
+- **Self-hosted vs managed is about who owns operations, not features.**
+- **The plan tier, not the product, usually decides SLA, SSO and audit logging.** On the vendors\' public pricing pages (read on 23 December 2026), Pinecone lists a 99.95% SLA (with an annual commitment), audit logs and private endpoints on Enterprise only, while Qdrant Cloud lists SSO, private VPC li
+- **Regions (example: Frankfurt):** according to Zilliz\'s [cloud providers and regions page](https://docs.zilliz.com/docs/cloud-providers-and-regions), read on 23 December 2026, Zilliz Cloud lists Frankfurt on AWS (eu-central-1), Google Cloud (europe-west3) and Azure (Germany West Central), and state
+- **SLA uptime:** published SLAs differ by plan tier. According to the vendors\' public pricing pages (read on 23 December 2026), Qdrant Cloud lists 99.5% on Standard and 99.9% on Premium (single availability zone; 99.95% multi-AZ), Weaviate Cloud lists 99.5% on Flex, 99.9% on Premium (shared) and 99.
+- Enterprise: 99.95% (annual commitment)
+- Enterprise: 99.95% (99.99% multi-replica)
+- Standard 99.5% / Premium 99.9% (99.95% multi-AZ)
+- SSO: Premium; HIPAA: Dedicated (vendor-stated)
+- Read from each vendor\'s public pricing page on 23 December 2026; plans, prices and tier boundaries change, and "not listed" means the pricing page does not say, not that the feature is absent. Weaviate\'s page states that Weaviate Cloud is SOC 2 Type II audited without naming plans. Confirm every i
+- Which Vendors List Customer-Managed Keys, Private Networking and SSO With SCIM?
+- **Customer-managed keys and private networking are listed only on higher plans at the four managed vendors read, and the tier differs by vendor.** The table shows what each public pricing page listed on 23 December 2026; "not listed" means the page does not say, not that the feature is absent.
+- **Identity provider integration:** ask whether SSO covers only the vendor console or also database access. Weaviate\'s [enterprise security guide](https://weaviate.io/blog/weaviate-security-enterprise) describes OIDC sign-in, role-based access control and audit logging for the database itself, and m
+- **Audit log delivery:** according to Zilliz\'s [announcement of 29 August 2025](https://zilliz.com/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale), audit logs stream to your own object storage bucket (AWS S3, Google Cloud Storage or Azure Blob) within minutes of a
+- **Scoped access keys:** Qdrant says its Database API keys can be limited to a cluster, collection or vector and given a time-to-live; Weaviate\'s guide shows roles scoped to a collection and a tenant. Check whether the access model, not only application code, can enforce the tenant-isolation design 
+- Enterprise: private endpoints
+- SAML SSO: Standard+; SCIM: Enterprise
+- Enterprise: private endpoint, VPC peering
+- Enterprise: SAML SSO; SCIM not listed
+- Premium: custom-key disk encryption
+- Premium: private VPC links
+- Premium: SSO; SCIM not listed
+- Premium Dedicated: PrivateLink (AWS)
+- Premium: SSO; SCIM not listed
+- Source: the vendors\' pricing pages linked in the previous section, read on 23 December 2026. PromptQuorum did not test any of these features; confirm each one in the order form.
+- **Weaviate lists Namespaces as generally available, with a licence requirement.** According to the [Weaviate v1.40.0 release notes](https://github.com/weaviate/weaviate/releases/tag/v1.40.0), Namespaces (GA) "add control-plane and data isolation between users on a shared cluster", and the same notes
+- **Milvus and Zilliz Cloud target this scale tier.** Per the [Milvus documentation](https://milvus.io/docs/overview.md), Milvus supports distributed deployment and, per its [GPU index guide](https://milvus.io/docs/gpu_index.md), GPU-accelerated indexing for billion-scale scenarios. Evaluate all five 
+- Namespaces: GA per notes, preview per docs; licence
+- **Actian VectorAI DB (added on the vendor\'s suggestion).** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/) is a self-hosted vector database for RAG and AI-agent memory that, according to Actian, keeps data on infrastructure you control: on-premises, air-gapped with no outbound n
+- It depends on the plan tier. Public pricing pages (read on 23 December 2026) list 99.5% (Qdrant Cloud Standard, Weaviate Cloud Flex), 99.9% (Qdrant Cloud Premium single-AZ, Weaviate Cloud Premium shared) and 99.95% (Pinecone Enterprise with an annual commitment, Zilliz Cloud Enterprise, Weaviate Clo
+- On the vendors\' public pricing pages (read on 23 December 2026): Pinecone lists SAML SSO from its Standard plan and audit logs, private endpoints and customer-managed keys on Enterprise; Zilliz Cloud lists audit logs, SAML SSO and granular RBAC on Enterprise; Qdrant Cloud lists SSO and private VPC 
+- According to its documentation (read on 23 December 2026), Pinecone is a managed service on AWS, GCP and Azure; PromptQuorum found no self-hosted edition on the pages it read. Its pricing page lists a BYOC option, a $500 per month Enterprise minimum and a 99.95% Enterprise SLA with an annual commitm
+- Which vector database vendors list customer-managed keys, private networking and SSO with SCIM?
+- On their public pricing pages (read on 23 December 2026): Pinecone lists customer-managed keys, private endpoints and SCIM on Enterprise and SAML SSO from Standard; Zilliz Cloud lists a private endpoint with VPC peering and SAML SSO on Enterprise and CMEK on Business Critical; Qdrant Cloud lists cus
+- Which managed vector databases list a Frankfurt or other EU region?
+- According to Zilliz\'s [regions page](https://docs.zilliz.com/docs/cloud-providers-and-regions) (read on 23 December 2026), Zilliz Cloud lists Frankfurt on AWS (eu-central-1), Google Cloud (europe-west3) and Azure (Germany West Central), plus further EU and UK regions, and notes that regional availa
+- Which vector database plans list SSO, audit logs, private networking and SLA, plus self-hosted vs managed, tenant isolation and a procurement checklist.
+- **Self-Hosting lohnt sich, wenn Ihr Platform-Team den Betrieb übernehmen kann und die Daten physisch unter Ihrer Kontrolle bleiben müssen; Managed Cloud lohnt sich, wenn Time-to-Production wichtiger ist und ein Anbieter-DPA die Compliance abdeckt.**
+- Kundenschlüssel (CMK), privates Networking und SSO
+- Free Tier; Enterprise ab 197 $/Mon. (Dedicated); Preisseite gelesen am 23. Dezember 2026
+- Standard ab 50 $/Mon.; Enterprise ab 500 $/Mon.; Preisseite gelesen am 23. Dezember 2026
+- Individuelle Enterprise-Preise; Preisseite gelesen am 23. Dezember 2026
+- Free Tier; Flex ab 45 $/Mon.; Premium: Vertrieb kontaktieren; Preisseite gelesen am 23. Dezember 2026
+- **Die Self-Hosted-vs-Managed-Entscheidung betrifft die Betriebshoheit, nicht Produkt-Features.**
+- **Meist entscheidet die Tarifstufe, nicht das Produkt, über SLA, SSO und Audit-Logging.** Auf den öffentlichen Preisseiten der Anbieter (gelesen am 23. Dezember 2026) führt Pinecone ein SLA von 99,95 % (mit jährlicher Bindung), Audit-Logs und Private Endpoints nur bei Enterprise auf, Qdrant Cloud da
+- **Regionen (Beispiel Frankfurt):** Laut der [Seite zu Cloud-Anbietern und Regionen](https://docs.zilliz.com/docs/cloud-providers-and-regions) von Zilliz (gelesen am 23. Dezember 2026) führt Zilliz Cloud Frankfurt bei AWS (eu-central-1), Google Cloud (europe-west3) und Azure (Germany West Central) au
+- **SLA-Verfügbarkeit:** veröffentlichte SLAs unterscheiden sich je nach Tarifstufe. Laut den öffentlichen Preisseiten der Anbieter (gelesen am 23. Dezember 2026) nennt Qdrant Cloud 99,5 % bei Standard und 99,9 % bei Premium (eine Availability Zone; 99,95 % bei Multi-AZ), Weaviate Cloud 99,5 % bei Fle
+- Enterprise: 99,95 % (jährliche Bindung)
+- Enterprise: 99,95 % (99,99 % Multi-Replica)
+- Standard 99,5 % / Premium 99,9 % (99,95 % Multi-AZ)
+- SSO: Premium; HIPAA: Dedicated (laut Anbieter)
+- Gelesen am 23. Dezember 2026 von der öffentlichen Preisseite des jeweiligen Anbieters; Tarife, Preise und Stufengrenzen ändern sich, und „nicht genannt“ heißt, dass die Preisseite dazu nichts sagt — nicht, dass die Funktion fehlt. Die Seite von Weaviate nennt Weaviate Cloud SOC-2-Type-II-auditiert, 
+- Welche Anbieter nennen kundenverwaltete Schlüssel, privates Networking und SSO mit SCIM?
+- **Kundenschlüssel (CMK) und privates Networking werden bei den vier gelesenen Managed-Anbietern nur in höheren Tarifen genannt, und die Stufe unterscheidet sich je Anbieter.** Die Tabelle zeigt, was die öffentliche Preisseite des jeweiligen Anbieters am 23. Dezember 2026 aufführte; „nicht genannt“ h
+- **Anbindung an den Identity Provider:** klären, ob SSO nur die Konsole des Anbieters oder auch den Datenbankzugriff abdeckt. Der [Enterprise-Security-Leitfaden](https://weaviate.io/blog/weaviate-security-enterprise) von Weaviate beschreibt OIDC-Anmeldung, rollenbasierte Zugriffskontrolle und Audit-L
+- **Zustellung der Audit-Logs:** Laut der [Ankündigung von Zilliz vom 29. August 2025](https://zilliz.com/de/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale) werden Audit-Logs innerhalb von Minuten nach einer Aktion in einen eigenen Object-Storage-Bucket (AWS S3, Goo
+- **Eingeschränkte Zugriffsschlüssel:** Qdrant gibt an, dass sich seine Database-API-Keys auf einen Cluster, eine Collection oder einen Vektor beschränken und mit einer Gültigkeitsdauer versehen lassen; der Leitfaden von Weaviate zeigt Rollen, die auf eine Collection und einen Mandanten begrenzt sind.
+- Enterprise: Private Endpoints
+- SAML-SSO: Standard+; SCIM: Enterprise
+- Enterprise: Private Endpoint, VPC-Peering
+- Enterprise: SAML-SSO; SCIM nicht genannt
+- Premium: Festplattenverschlüsselung, eigener Schlüssel
+- Premium: private VPC-Links
+- Premium: SSO; SCIM nicht genannt
+- Premium Dedicated: PrivateLink (AWS)
+- Premium: SSO; SCIM nicht genannt
+- Quelle: die im vorigen Abschnitt verlinkten Preisseiten der Anbieter, gelesen am 23. Dezember 2026. PromptQuorum hat keine dieser Funktionen getestet; jeden Punkt im Bestellformular bestätigen lassen.
+- **Weaviate führt Namespaces als allgemein verfügbar auf, mit Lizenzpflicht.** Laut den [Release Notes zu Weaviate v1.40.0](https://github.com/weaviate/weaviate/releases/tag/v1.40.0) „add control-plane and data isolation between users on a shared cluster“ (Namespaces, GA), und dieselben Notes nennen 
+- **Milvus und Zilliz Cloud zielen auf diese Größenordnung.** Laut [Milvus-Dokumentation](https://milvus.io/docs/overview.md) unterstützt Milvus verteiltes Deployment und laut [GPU-Index-Anleitung](https://milvus.io/docs/gpu_index.md) GPU-beschleunigte Indexierung für Szenarien im Milliarden-Maßstab. 
+- Namespaces: GA laut Notes, Preview laut Doku; Lizenz
+- **Actian VectorAI DB (auf Anregung des Anbieters aufgenommen).** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/) ist eine selbst gehostete Vektordatenbank für RAG und KI-Agenten-Speicher, die laut Actian die Daten auf Infrastruktur hält, die Sie kontrollieren: On-Premises, Air-Ga
+- Das hängt von der Tarifstufe ab. Öffentliche Preisseiten (gelesen am 23. Dezember 2026) nennen 99,5 % (Qdrant Cloud Standard, Weaviate Cloud Flex), 99,9 % (Qdrant Cloud Premium mit einer Availability Zone, Weaviate Cloud Premium Shared) und 99,95 % (Pinecone Enterprise mit jährlicher Bindung, Zilliz
+- Laut den öffentlichen Preisseiten der Anbieter (gelesen am 23. Dezember 2026): Pinecone führt SAML-SSO ab dem Standard-Tarif sowie Audit-Logs, Private Endpoints und kundenverwaltete Schlüssel bei Enterprise auf; Zilliz Cloud nennt Audit-Logs, SAML-SSO und granulares RBAC bei Enterprise; Qdrant Cloud
+- Laut ihrer Dokumentation (gelesen am 23. Dezember 2026) ist Pinecone ein Managed-Dienst auf AWS, GCP und Azure; PromptQuorum fand auf den gelesenen Seiten keine selbst gehostete Variante. Die Preisseite nennt eine BYOC-Option, ein Enterprise-Minimum von 500 $ pro Monat und ein Enterprise-SLA von 99,
+- Welche Vektordatenbank-Anbieter nennen kundenverwaltete Schlüssel, privates Networking und SSO mit SCIM?
+- Laut ihren öffentlichen Preisseiten (gelesen am 23. Dezember 2026): Pinecone nennt kundenverwaltete Schlüssel, Private Endpoints und SCIM bei Enterprise sowie SAML-SSO ab Standard; Zilliz Cloud nennt einen Private Endpoint mit VPC-Peering und SAML-SSO bei Enterprise sowie CMEK bei Business Critical;
+- Welche Managed-Vektordatenbanken nennen eine Region in Frankfurt oder der EU?
+- Laut der [Regionen-Seite](https://docs.zilliz.com/docs/cloud-providers-and-regions) von Zilliz (gelesen am 23. Dezember 2026) führt Zilliz Cloud Frankfurt bei AWS (eu-central-1), Google Cloud (europe-west3) und Azure (Germany West Central) auf, dazu weitere EU- und UK-Regionen, und weist darauf hin,
+- **Auto-hébergez si votre équipe peut l\'exploiter et si les données doivent rester sous votre contrôle ; choisissez le cloud managé si la mise en production prime et si un DPA fournisseur couvre la conformité.**
+- Clés gérées par le client, réseau privé et SSO
+- Offre gratuite ; Enterprise dès 197 $/mois (dédié) ; page tarifaire lue le 23 décembre 2026
+- Standard dès 50 $/mois ; Enterprise dès 500 $/mois ; page tarifaire lue le 23 décembre 2026
+- Tarification entreprise personnalisée ; page tarifaire lue le 23 décembre 2026
+- Offre gratuite ; Flex dès 45 $/mois ; Premium : contacter les ventes ; page tarifaire lue le 23 décembre 2026
+- **La décision auto-hébergé vs managé porte sur la propriété des opérations, pas sur les fonctionnalités du produit.**
+- **Le palier du plan, et non le produit, décide généralement du SLA, du SSO et de la journalisation d\'audit.** Sur les pages tarifaires publiques des fournisseurs (lues le 23 décembre 2026), Pinecone indique un SLA de 99,95 % (avec engagement annuel), des journaux d\'audit et des endpoints privés un
+- **Régions (exemple : Francfort) :** d\'après la [page des fournisseurs cloud et régions](https://docs.zilliz.com/docs/cloud-providers-and-regions) de Zilliz, lue le 23 décembre 2026, Zilliz Cloud indique Francfort sur AWS (eu-central-1), Google Cloud (europe-west3) et Azure (Germany West Central), a
+- **Disponibilité du SLA :** les SLA publiés varient selon le palier du plan. D\'après les pages tarifaires publiques des fournisseurs (lues le 23 décembre 2026), Qdrant Cloud indique 99,5 % pour Standard et 99,9 % pour Premium (une seule zone de disponibilité ; 99,95 % en multi-AZ), Weaviate Cloud in
+- Enterprise : 99,95 % (engagement annuel)
+- Enterprise : 99,95 % (99,99 % multi-réplica)
+- Standard 99,5 % / Premium 99,9 % (99,95 % multi-AZ)
+- SSO : Premium ; HIPAA : dédié (selon le fournisseur)
+- Lu le 23 décembre 2026 sur la page tarifaire publique de chaque fournisseur ; les plans, prix et limites de palier changent, et « non indiqué » signifie que la page tarifaire ne le dit pas, non que la fonction n\'existe pas. La page de Weaviate indique que Weaviate Cloud est audité SOC 2 Type II san
+- Quels fournisseurs indiquent des clés gérées par le client, un réseau privé et le SSO avec SCIM ?
+- **Les clés gérées par le client et le réseau privé ne sont indiqués que sur les plans supérieurs chez les quatre fournisseurs managés lus, et le palier diffère selon le fournisseur.** Le tableau reprend ce que chaque page tarifaire publique indiquait le 23 décembre 2026 ; « non indiqué » signifie qu
+- **Intégration du fournisseur d\'identité :** demandez si le SSO couvre seulement la console du fournisseur ou aussi l\'accès à la base. Le [guide de sécurité entreprise](https://weaviate.io/blog/weaviate-security-enterprise) de Weaviate décrit la connexion OIDC, le contrôle d\'accès par rôles et la 
+- **Livraison des journaux d\'audit :** d\'après l\'[annonce de Zilliz du 29 août 2025](https://zilliz.com/fr/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale), les journaux d\'audit sont diffusés dans votre propre bucket de stockage objet (AWS S3, Google Cloud Storag
+- **Clés d\'accès restreintes :** Qdrant indique que ses clés d\'API de base de données peuvent être limitées à un cluster, une collection ou un vecteur et dotées d\'une durée de vie ; le guide de Weaviate montre des rôles limités à une collection et à un tenant. Vérifiez si le modèle d\'accès, et pas
+- Clés gérées par le client
+- Clés gérées par le client
+- Enterprise : endpoints privés
+- SSO SAML : Standard+ ; SCIM : Enterprise
+- Clés gérées par le client
+- Enterprise : endpoint privé, VPC peering
+- Enterprise : SSO SAML ; SCIM non indiqué
+- Clés gérées par le client
+- Premium : chiffrement disque, clé propre
+- Premium : liens VPC privés
+- Premium : SSO ; SCIM non indiqué
+- Clés gérées par le client
+- Premium dédié : PrivateLink (AWS)
+- Premium : SSO ; SCIM non indiqué
+- Source : les pages tarifaires des fournisseurs liées dans la section précédente, lues le 23 décembre 2026. PromptQuorum n\'a testé aucune de ces fonctions ; faites confirmer chaque point dans le bon de commande.
+- **Weaviate indique que les Namespaces sont en disponibilité générale, avec une exigence de licence.** D\'après les [notes de version de Weaviate v1.40.0](https://github.com/weaviate/weaviate/releases/tag/v1.40.0), les Namespaces (GA) « add control-plane and data isolation between users on a shared c
+- **Milvus et Zilliz Cloud visent ce palier d\'échelle.** Selon la [documentation de Milvus](https://milvus.io/docs/overview.md), Milvus prend en charge le déploiement distribué et, d\'après son [guide des index GPU](https://milvus.io/docs/gpu_index.md), l\'indexation accélérée par GPU pour des scénar
+- Namespaces : GA selon notes, préversion selon doc ; licence
+- **Actian VectorAI DB (ajouté à la suggestion du fournisseur).** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/) est une base de données vectorielle auto-hébergée pour le RAG et la mémoire d\'agents IA qui, selon Actian, conserve les données sur une infrastructure que vous contrôl
+- Cela dépend du palier du plan. Les pages tarifaires publiques (lues le 23 décembre 2026) indiquent 99,5 % (Qdrant Cloud Standard, Weaviate Cloud Flex), 99,9 % (Qdrant Cloud Premium en une zone, Weaviate Cloud Premium partagé) et 99,95 % (Pinecone Enterprise avec engagement annuel, Zilliz Cloud Enter
+- Selon les pages tarifaires publiques des fournisseurs (lues le 23 décembre 2026) : Pinecone indique le SSO SAML dès le plan Standard, et les journaux d\'audit, les endpoints privés et les clés gérées par le client pour Enterprise ; Zilliz Cloud indique journaux d\'audit, SSO SAML et RBAC granulaire 
+- D\'après sa documentation (lue le 23 décembre 2026), Pinecone est un service managé sur AWS, GCP et Azure ; PromptQuorum n\'a trouvé aucune édition auto-hébergée sur les pages lues. Sa page tarifaire indique une option BYOC, un minimum Enterprise de 500 $ par mois et un SLA Enterprise de 99,95 % ave
+- Quels fournisseurs de bases vectorielles indiquent des clés gérées par le client, un réseau privé et le SSO avec SCIM ?
+- Selon leurs pages tarifaires publiques (lues le 23 décembre 2026) : Pinecone indique les clés gérées par le client, les endpoints privés et SCIM pour Enterprise, et le SSO SAML dès Standard ; Zilliz Cloud indique un endpoint privé avec VPC peering et le SSO SAML pour Enterprise, et le CMEK pour Busi
+- Quelles bases vectorielles managées indiquent une région à Francfort ou ailleurs dans l\'UE ?
+- D\'après la [page des régions](https://docs.zilliz.com/docs/cloud-providers-and-regions) de Zilliz (lue le 23 décembre 2026), Zilliz Cloud indique Francfort sur AWS (eu-central-1), Google Cloud (europe-west3) et Azure (Germany West Central), ainsi que d\'autres régions de l\'UE et du Royaume-Uni, et
+- **Conviene autoalojar cuando el equipo puede operarla y los datos deben quedar bajo control físico; conviene la nube gestionada cuando el tiempo hasta producción pesa más y un DPA del proveedor cubre el cumplimiento.**
+- Claves del cliente (CMK), red privada y SSO
+- Nivel gratuito; Enterprise desde 197 $/mes (dedicado); página de precios leída el 23 de diciembre de 2026
+- Standard desde 50 $/mes; Enterprise desde 500 $/mes; página de precios leída el 23 de diciembre de 2026
+- Precios empresariales a medida; página de precios leída el 23 de diciembre de 2026
+- Nivel gratuito; Flex desde 45 $/mes; Premium: contactar con ventas; página de precios leída el 23 de diciembre de 2026
+- **La decisión autoalojada vs gestionada es sobre la propiedad de las operaciones, no sobre funcionalidades del producto.**
+- **Normalmente el nivel del plan, y no el producto, decide el SLA, el SSO y el registro de auditoría.** En las páginas de precios públicas de los proveedores (leídas el 23 de diciembre de 2026), Pinecone indica un SLA de 99,95% (con compromiso anual), registros de auditoría y endpoints privados solo 
+- **Regiones (ejemplo: Fráncfort):** según la [página de proveedores cloud y regiones](https://docs.zilliz.com/docs/cloud-providers-and-regions) de Zilliz, leída el 23 de diciembre de 2026, Zilliz Cloud indica Fráncfort en AWS (eu-central-1), Google Cloud (europe-west3) y Azure (Germany West Central),
+- **Disponibilidad del SLA:** los SLA publicados varían según el nivel del plan. Según las páginas de precios públicas de los proveedores (leídas el 23 de diciembre de 2026), Qdrant Cloud indica 99,5% en Standard y 99,9% en Premium (una zona de disponibilidad; 99,95% en multi-AZ), Weaviate Cloud indic
+- Enterprise: 99,95% (compromiso anual)
+- Enterprise: 99,95% (99,99% multirréplica)
+- Standard 99,5% / Premium 99,9% (99,95% multi-AZ)
+- SSO: Premium; HIPAA: dedicado (según el proveedor)
+- Leído el 23 de diciembre de 2026 en la página de precios pública de cada proveedor; los planes, precios y límites de nivel cambian, y «no indicado» significa que la página de precios no lo dice, no que la función no exista. La página de Weaviate indica que Weaviate Cloud está auditado SOC 2 Type II 
+- ¿Qué proveedores indican claves gestionadas por el cliente, red privada y SSO con SCIM?
+- **Las claves gestionadas por el cliente y la red privada solo se indican en los planes superiores de los cuatro proveedores gestionados leídos, y el nivel varía según el proveedor.** La tabla muestra lo que cada página de precios pública indicaba el 23 de diciembre de 2026; «no indicado» significa q
+- **Integración con el proveedor de identidad:** pregunta si el SSO cubre solo la consola del proveedor o también el acceso a la base de datos. La [guía de seguridad empresarial](https://weaviate.io/blog/weaviate-security-enterprise) de Weaviate describe el inicio de sesión OIDC, el control de acceso 
+- **Entrega de los registros de auditoría:** según el [anuncio de Zilliz del 29 de agosto de 2025](https://zilliz.com/es/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale), los registros de auditoría se envían a tu propio bucket de almacenamiento de objetos (AWS S3, Go
+- **Claves de acceso acotadas:** Qdrant indica que sus claves de API de base de datos pueden limitarse a un clúster, una colección o un vector y tener un tiempo de vida; la guía de Weaviate muestra roles acotados a una colección y a un inquilino. Comprueba si el modelo de acceso, y no solo el código d
+- Enterprise: endpoints privados
+- SSO SAML: Standard+; SCIM: Enterprise
+- Enterprise: endpoint privado, VPC peering
+- Enterprise: SSO SAML; SCIM no indicado
+- Premium: cifrado de disco, clave propia
+- Premium: enlaces VPC privados
+- Premium: SSO; SCIM no indicado
+- Premium dedicado: PrivateLink (AWS)
+- Premium: SSO; SCIM no indicado
+- Fuente: las páginas de precios de los proveedores enlazadas en la sección anterior, leídas el 23 de diciembre de 2026. PromptQuorum no probó ninguna de estas funciones; confirma cada punto en el formulario de pedido.
+- **Weaviate indica que los Namespaces están disponibles de forma general, con un requisito de licencia.** Según las [notas de versión de Weaviate v1.40.0](https://github.com/weaviate/weaviate/releases/tag/v1.40.0), los Namespaces (GA) «add control-plane and data isolation between users on a shared cl
+- **Milvus y Zilliz Cloud apuntan a este nivel de escala.** Según la [documentación de Milvus](https://milvus.io/docs/overview.md), Milvus admite despliegue distribuido y, según su [guía de índices GPU](https://milvus.io/docs/gpu_index.md), indexación acelerada por GPU para escenarios a escala de mile
+- Namespaces: GA según notas, preliminar según docs; licencia
+- **Actian VectorAI DB (añadido por sugerencia del proveedor).** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/) es una base de datos vectorial autoalojada para RAG y memoria de agentes de IA que, según Actian, mantiene los datos en infraestructura que tú controlas: on-premises, en
+- Depende del nivel del plan. Las páginas de precios públicas (leídas el 23 de diciembre de 2026) indican 99,5% (Qdrant Cloud Standard, Weaviate Cloud Flex), 99,9% (Qdrant Cloud Premium en una zona, Weaviate Cloud Premium compartido) y 99,95% (Pinecone Enterprise con compromiso anual, Zilliz Cloud Ent
+- Según las páginas de precios públicas de los proveedores (leídas el 23 de diciembre de 2026): Pinecone indica SSO SAML desde el plan Standard, y registros de auditoría, endpoints privados y claves gestionadas por el cliente en Enterprise; Zilliz Cloud indica registros de auditoría, SSO SAML y RBAC g
+- Según su documentación (leída el 23 de diciembre de 2026), Pinecone es un servicio gestionado en AWS, GCP y Azure; PromptQuorum no encontró ninguna versión autoalojada en las páginas leídas. Su página de precios indica una opción BYOC, un mínimo de 500 $ al mes en Enterprise y un SLA Enterprise de 9
+- ¿Qué proveedores de bases de datos vectoriales indican claves gestionadas por el cliente, red privada y SSO con SCIM?
+- Según sus páginas de precios públicas (leídas el 23 de diciembre de 2026): Pinecone indica claves gestionadas por el cliente, endpoints privados y SCIM en Enterprise, y SSO SAML desde Standard; Zilliz Cloud indica un endpoint privado con VPC peering y SSO SAML en Enterprise, y CMEK en Business Criti
+- ¿Qué bases de datos vectoriales gestionadas indican una región en Fráncfort u otra región de la UE?
+- Según la [página de regiones](https://docs.zilliz.com/docs/cloud-providers-and-regions) de Zilliz (leída el 23 de diciembre de 2026), Zilliz Cloud indica Fráncfort en AWS (eu-central-1), Google Cloud (europe-west3) y Azure (Germany West Central), además de otras regiones de la UE y del Reino Unido, 
+- **Convém self-hosting quando a equipe consegue operá-lo e os dados precisam ficar sob controle físico; convém a nuvem gerenciada quando o tempo até a produção pesa mais e um DPA do fornecedor cobre a conformidade.**
+- Chaves do cliente (CMK), rede privada e SSO
+- Nível gratuito; Enterprise a partir de US$ 197/mês (dedicado); página de preços lida em 23 de dezembro de 2026
+- Standard a partir de US$ 50/mês; Enterprise a partir de US$ 500/mês; página de preços lida em 23 de dezembro de 2026
+- Preços empresariais sob consulta; página de preços lida em 23 de dezembro de 2026
+- Nível gratuito; Flex a partir de US$ 45/mês; Premium: falar com vendas; página de preços lida em 23 de dezembro de 2026
+- **A decisão self-hosted vs. gerenciado é sobre propriedade das operações, não sobre funcionalidades do produto.**
+- **Em geral, o nível do plano, e não o produto, decide o SLA, o SSO e o log de auditoria.** Nas páginas de preços públicas dos fornecedores (lidas em 23 de dezembro de 2026), a Pinecone lista SLA de 99,95% (com compromisso anual), logs de auditoria e endpoints privados apenas no Enterprise, enquanto 
+- **Regiões (exemplo: Frankfurt):** segundo a [página de provedores de nuvem e regiões](https://docs.zilliz.com/docs/cloud-providers-and-regions) da Zilliz, lida em 23 de dezembro de 2026, o Zilliz Cloud lista Frankfurt na AWS (eu-central-1), no Google Cloud (europe-west3) e no Azure (Germany West Cen
+- **Disponibilidade do SLA:** os SLAs publicados variam conforme o nível do plano. Segundo as páginas de preços públicas dos fornecedores (lidas em 23 de dezembro de 2026), o Qdrant Cloud lista 99,5% no Standard e 99,9% no Premium (uma zona de disponibilidade; 99,95% em multi-AZ), o Weaviate Cloud lis
+- Enterprise: 99,95% (compromisso anual)
+- Enterprise: 99,95% (99,99% multirréplica)
+- Standard 99,5% / Premium 99,9% (99,95% multi-AZ)
+- SSO: Premium; HIPAA: dedicado (segundo o fornecedor)
+- Lido em 23 de dezembro de 2026 na página de preços pública de cada fornecedor; planos, preços e limites de nível mudam, e «não listado» significa que a página de preços não informa, não que o recurso não exista. A página da Weaviate afirma que o Weaviate Cloud é auditado SOC 2 Type II sem citar plan
+- Quais fornecedores listam chaves gerenciadas pelo cliente, rede privada e SSO com SCIM?
+- **Chaves do cliente (CMK) e rede privada são listadas apenas nos planos superiores dos quatro fornecedores gerenciados lidos, e o nível varia conforme o fornecedor.** A tabela mostra o que cada página de preços pública listava em 23 de dezembro de 2026; «não listado» significa que a página não infor
+- **Integração com o provedor de identidade:** pergunte se o SSO cobre apenas o console do fornecedor ou também o acesso ao banco de dados. O [guia de segurança empresarial](https://weaviate.io/blog/weaviate-security-enterprise) da Weaviate descreve login OIDC, controle de acesso baseado em papéis e l
+- **Entrega dos logs de auditoria:** segundo o [anúncio da Zilliz de 29 de agosto de 2025](https://zilliz.com/pt/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale), os logs de auditoria são enviados ao seu próprio bucket de armazenamento de objetos (AWS S3, Google Clou
+- **Chaves de acesso restritas:** a Qdrant afirma que suas chaves de API de banco de dados podem ser limitadas a um cluster, uma coleção ou um vetor e receber um tempo de vida; o guia da Weaviate mostra papéis restritos a uma coleção e a um tenant. Verifique se o modelo de acesso, e não só o código da
+- Enterprise: endpoints privados
+- SSO SAML: Standard+; SCIM: Enterprise
+- Enterprise: endpoint privado, VPC peering
+- Enterprise: SSO SAML; SCIM não listado
+- Premium: criptografia de disco, chave própria
+- Premium: links VPC privados
+- Premium: SSO; SCIM não listado
+- Premium dedicado: PrivateLink (AWS)
+- Premium: SSO; SCIM não listado
+- Fonte: as páginas de preços dos fornecedores linkadas na seção anterior, lidas em 23 de dezembro de 2026. A PromptQuorum não testou nenhum desses recursos; confirme cada item no formulário de pedido.
+- **O Weaviate lista os Namespaces como geralmente disponíveis, com exigência de licença.** Segundo as [notas de versão do Weaviate v1.40.0](https://github.com/weaviate/weaviate/releases/tag/v1.40.0), os Namespaces (GA) «add control-plane and data isolation between users on a shared cluster», e as mes
+- **Milvus e Zilliz Cloud miram essa faixa de escala.** Segundo a [documentação do Milvus](https://milvus.io/docs/overview.md), o Milvus oferece suporte a implantação distribuída e, conforme seu [guia de índices GPU](https://milvus.io/docs/gpu_index.md), a indexação acelerada por GPU para cenários em 
+- Namespaces: GA nas notas, pré-visualização na doc; licença
+- **Actian VectorAI DB (adicionado por sugestão do fornecedor).** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/) é um banco de dados vetorial self-hosted para RAG e memória de agentes de IA que, segundo a Actian, mantém os dados em infraestrutura sob seu controle: on-premises, em 
+- Depende do nível do plano. As páginas de preços públicas (lidas em 23 de dezembro de 2026) listam 99,5% (Qdrant Cloud Standard, Weaviate Cloud Flex), 99,9% (Qdrant Cloud Premium em uma zona, Weaviate Cloud Premium compartilhado) e 99,95% (Pinecone Enterprise com compromisso anual, Zilliz Cloud Enter
+- Segundo as páginas de preços públicas dos fornecedores (lidas em 23 de dezembro de 2026): a Pinecone lista SSO SAML a partir do plano Standard e logs de auditoria, endpoints privados e chaves gerenciadas pelo cliente no Enterprise; o Zilliz Cloud lista logs de auditoria, SSO SAML e RBAC granular no 
+- Segundo sua documentação (lida em 23 de dezembro de 2026), a Pinecone é um serviço gerenciado na AWS, no GCP e no Azure; a PromptQuorum não encontrou nenhuma versão self-hosted nas páginas lidas. Sua página de preços lista uma opção BYOC, um mínimo de US$ 500 por mês no Enterprise e um SLA Enterpris
+- Quais fornecedores de bancos de dados vetoriais listam chaves gerenciadas pelo cliente, rede privada e SSO com SCIM?
+- Segundo suas páginas de preços públicas (lidas em 23 de dezembro de 2026): a Pinecone lista chaves gerenciadas pelo cliente, endpoints privados e SCIM no Enterprise, e SSO SAML a partir do Standard; o Zilliz Cloud lista um endpoint privado com VPC peering e SSO SAML no Enterprise, e CMEK no Business
+- Quais bancos de dados vetoriais gerenciados listam uma região em Frankfurt ou em outro ponto da UE?
+- Segundo a [página de regiões](https://docs.zilliz.com/docs/cloud-providers-and-regions) da Zilliz (lida em 23 de dezembro de 2026), o Zilliz Cloud lista Frankfurt na AWS (eu-central-1), no Google Cloud (europe-west3) e no Azure (Germany West Central), além de outras regiões da UE e do Reino Unido, e
+- 無料枠あり、Enterprise 197ドル/月〜（専有）、2026年12月23日に読み取った料金ページ
+- Standard 50ドル/月〜、Enterprise 500ドル/月〜、2026年12月23日に読み取った料金ページ
+- カスタムエンタープライズ料金、2026年12月23日に読み取った料金ページ
+- 無料枠あり、Flex 45ドル/月〜、Premiumは営業に問い合わせ、2026年12月23日に読み取った料金ページ
+- **セルフホストかマネージドかは運用の所有権の問題であり、製品機能の問題ではない。**
+- **SLA・SSO・監査ログを左右するのは、多くの場合、製品ではなく料金プランの等級です。** ベンダーの公開料金ページ（2026年12月23日に読み取った内容）では、Pineconeは99.95%のSLA（年間契約が前提）、監査ログ、プライベートエンドポイントをEnterpriseのみに記載し、Qdrant CloudはSSO、プライベートVPCリンク、独自キーによるディスク暗号化をPremiumに記載しています。下の等級表を読み、各項目を契約に盛り込んでください。
+- **リージョン（例：東京）：** Zillizの[クラウドプロバイダーとリージョンのページ](https://docs.zilliz.com/docs/cloud-providers-and-regions)（2026年12月23日に読み取った内容）によると、Zilliz Cloudは東京をAWS（ap-northeast-1）、Google Cloud（asia-northeast1）、Azure（Japan East）に記載しており、リージョンの提供はすべてのデプロイ方式やプランでの提供を保証するものではないと述べています。ヨーロッパではフランクフルトも記載されています。PromptQuo
+- **SLA稼働率：** 公開されているSLAはプランの等級によって異なります。各ベンダーの公開料金ページ（2026年12月23日に読み取った内容）によると、Qdrant CloudはStandardで99.5%、Premiumで99.9%（単一アベイラビリティゾーン。マルチAZでは99.95%）、Weaviate CloudはFlexで99.5%、Premium（共有）で99.9%、Premium（専有）で99.95%、PineconeはEnterpriseで年間契約付きの99.95%、Zilliz CloudはEnterpriseで99.95%（比較表ではマルチレプリカ有効時に99.99%）
+- Enterprise：99.95%（マルチレプリカ99.99%）
+- Standard 99.5%／Premium 99.9%（マルチAZ 99.95%）
+- SSO：Premium。HIPAA：専有（ベンダー表記）
+- 2026年12月23日に各ベンダーの公開料金ページから読み取った内容です。プラン、価格、等級の境界は変わり、「記載なし」は料金ページに書かれていないという意味であり、機能がないという意味ではありません。Weaviateのページは、Weaviate CloudがSOC 2 Type IIの監査を受けているとプラン名を挙げずに述べています。各項目は契約書または注文書で確認してください。セルフホストでは料金プランの等級はなくなりますが、SSO、監査ログ、稼働率の責任は自社チームに移ります。料金ページ（2026年12月23日に読み取った内容）： [Pinecone](https://www.pinec
+- 顧客管理キー、プライベートネットワーク、SCIM対応SSOを記載しているのはどのベンダーか
+- **読み取った4つのマネージドベンダーでは、顧客管理キーとプライベートネットワークは上位プランにのみ記載されており、どの等級かはベンダーごとに異なります。** 表は、2026年12月23日時点で各公開料金ページが記載していた内容です。「記載なし」はページに書かれていないという意味であり、機能がないという意味ではありません。
+- **IDプロバイダー連携：** SSOがベンダーのコンソールだけを対象とするのか、データベースへのアクセスも対象とするのかを確認してください。Weaviateの[エンタープライズセキュリティガイド](https://weaviate.io/blog/weaviate-security-enterprise)は、データベース自体に対するOIDCサインイン、ロールベースのアクセス制御、監査ログを説明し、自社のCloudプラン比較は古くなっていると明記しています。Qdrantの[エンタープライズ機能に関する記事](https://qdrant.tech/blog/enterprise-vector-
+- **監査ログの配信：** Zillizの[2025年8月29日の発表](https://zilliz.com/jp/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale)によると、監査ログは操作から数分以内に、自社のオブジェクトストレージのバケット（AWS S3、Google Cloud Storage、Azure Blob）へ配信され、Dedicated-Enterprise以上のプランが必要です。各ベンダーに、ログの保存先、保存期間、自社のSIEMに届くかどうかを確認してください
+- **範囲を絞ったアクセスキー：** Qdrantは、データベースAPIキーをクラスタ、コレクション、ベクトル単位に限定し、有効期限を設定できると述べています。Weaviateのガイドは、コレクションとテナントに限定したロールを示しています。上で選んだテナント分離の設計を、アプリケーションコードだけでなくアクセスモデルでも強制できるかを確認してください。
+- SAML SSO：Standard以上、SCIM：Enterprise
+- Enterprise：プライベートEP、VPCピアリング
+- Enterprise：SAML SSO。SCIMは記載なし
+- Premium専有：PrivateLink（AWS）
+- 出典：前の節でリンクした各ベンダーの料金ページ（2026年12月23日に読み取った内容）。PromptQuorumはこれらの機能をいずれもテストしていません。各項目は注文書で確認してください。
+- **WeaviateはNamespacesを一般提供（GA）としていますが、ライセンスが必要とされています。** [Weaviate v1.40.0のリリースノート](https://github.com/weaviate/weaviate/releases/tag/v1.40.0)によると、Namespaces（GA）は「add control-plane and data isolation between users on a shared cluster」とされ、同じリリースノートに「Make namespaces a feature requiring license」という変更も記
+- **MilvusとZilliz Cloudはこの規模帯を対象としている。** [Milvusのドキュメント](https://milvus.io/docs/overview.md)によれば、Milvusは分散デプロイをサポートし、[GPUインデックスのガイド](https://milvus.io/docs/gpu_index.md)によれば数十億規模のシナリオ向けにGPUアクセラレーションインデックスをサポートする。5つのシステムすべてを自社のボリュームでパイロット評価すること。WeaviateとQdrantもシャーディングによるマルチノード構成を文書化しており（[Weaviate](http
+- Namespaces：リリースノートはGA、文書はプレビュー。要ライセンス
+- **Actian VectorAI DB（ベンダーの提案により追加）。** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/)は、RAGやAIエージェントのメモリ向けのセルフホスト型ベクトルデータベースで、Actianによれば、オンプレミス、外部ネットワーク接続を必要としないエアギャップ環境、エッジ、または自社クラウドなど、自社で管理するインフラ上にデータを保持します。Actianは、これを単一のDockerコンテナ（Kubernetes、Helm、Terraform互換）として説明しており、Pythonおよび
+- プランの等級によって異なります。公開料金ページ（2026年12月23日に読み取った内容）には、99.5%（Qdrant Cloud Standard、Weaviate Cloud Flex）、99.9%（Qdrant Cloud Premiumの単一AZ、Weaviate Cloud Premium共有）、99.95%（年間契約付きのPinecone Enterprise、Zilliz Cloud Enterprise、Weaviate Cloud Premium専有、Qdrant Cloud PremiumのマルチAZ）が記載されています。正確なパーセンテージ、補償クレジット、SLAがクエリ
+- 各ベンダーの公開料金ページ（2026年12月23日に読み取った内容）では、PineconeはSAML SSOをStandardプランから、監査ログ、プライベートエンドポイント、顧客管理キーをEnterpriseに記載しています。Zilliz Cloudは監査ログ、SAML SSO、詳細なRBACをEnterpriseに記載しています。Qdrant CloudはSSOとプライベートVPCリンクをPremiumに記載し、監査ログは記載していません。Weaviate CloudはSSOをPremiumに記載し、監査ログはプランごとに記載していません。出発点として扱い、各項目を注文書で確認してください
+- ドキュメント（2026年12月23日に読み取った内容）によると、PineconeはAWS、GCP、Azure上のマネージドサービスです。PromptQuorumは、読み取ったページにセルフホスト版を見つけられませんでした。料金ページには、BYOCオプション、Enterpriseの月額500ドルの最低料金、年間契約付きのEnterprise SLA 99.95%が記載されています。Zilliz CloudはApache 2.0のオープンソースであるMilvusのマネージドサービスのため、セルフホストへ移る出口があります。料金ページには、専有クラスタが月額126ドル（Standard）と月額197
+- 顧客管理キー、プライベートネットワーク、SCIM対応SSOを記載しているベクトルDBベンダーはどこですか？
+- 各社の公開料金ページ（2026年12月23日に読み取った内容）では、Pineconeは顧客管理キー、プライベートエンドポイント、SCIMをEnterpriseに、SAML SSOをStandardから記載しています。Zilliz CloudはVPCピアリング付きのプライベートエンドポイントとSAML SSOをEnterpriseに、CMEKをBusiness Criticalに記載しています。Qdrant Cloudは独自キーのディスク暗号化、プライベートVPCリンク、SSOをPremiumに記載しています。Weaviate CloudはSSOをPremiumに、AWS PrivateLink
+- 東京リージョンやEU内のリージョンを記載しているマネージドベクトルDBはどれですか？
+- Zillizの[リージョンのページ](https://docs.zilliz.com/docs/cloud-providers-and-regions)（2026年12月23日に読み取った内容）によると、Zilliz Cloudは東京をAWS（ap-northeast-1）、Google Cloud（asia-northeast1）、Azure（Japan East）に記載し、フランクフルトをAWS（eu-central-1）、Google Cloud（europe-west3）、Azure（Germany West Central）に記載しています。リージョンの提供はすべてのプランでの提供を
+- 提供免费层；Enterprise每月197美元起（专用）；定价页读取于2026年12月23日
+- Standard每月50美元起；Enterprise每月500美元起；定价页读取于2026年12月23日
+- 提供免费层；Flex每月45美元起；Premium：联系销售；定价页读取于2026年12月23日
+- **自托管 vs 托管的决策关乎运营所有权，而非产品功能。**
+- **决定SLA、SSO和审计日志的通常是套餐等级，而不是产品本身。** 在各供应商的公开定价页上（读取于2026年12月23日），Pinecone仅在Enterprise列出99.95%的SLA（需年度承诺）、审计日志和私有端点，Qdrant Cloud则在Premium列出SSO、私有VPC链接和自带密钥的磁盘加密；请阅读下方的等级表，并把每一项写进合同。
+- **区域（以法兰克福为例）：** 根据Zilliz的[云服务商与区域页面](https://docs.zilliz.com/docs/cloud-providers-and-regions)（读取于2026年12月23日），Zilliz Cloud在AWS（eu-central-1）、Google Cloud（europe-west3）和Azure（Germany West Central）列出法兰克福，并说明区域可用并不保证每种部署方式或套餐都可用。PromptQuorum在当天读取的Pinecone、Qdrant和Weaviate文档页面上未找到带名称的区域列表；请在各供应商的控制台和合同
+- **SLA可用性：** 已公布的SLA因套餐等级而异。根据各供应商的公开定价页（读取于2026年12月23日），Qdrant Cloud在Standard列出99.5%，在Premium列出99.9%（单可用区；多可用区为99.95%）；Weaviate Cloud在Flex列出99.5%，在Premium（共享）列出99.9%，在Premium（专用）列出99.95%；Pinecone在Enterprise列出99.95%（需年度承诺）；Zilliz Cloud在Enterprise列出99.95%（其对比表称启用多副本后为99.99%）。确切百分比、补偿额度，以及SLA是否覆盖查询延迟，请
+- Enterprise：99.95%（多副本99.99%）
+- Standard 99.5%／Premium 99.9%（多可用区99.95%）
+- SSO：Premium；HIPAA：专用（供应商声明）
+- 内容读取于2026年12月23日各供应商的公开定价页；套餐、价格和等级边界会变化，“未列示”表示定价页没有说明，并不表示该功能不存在。Weaviate的页面称Weaviate Cloud已通过SOC 2 Type II审计，但未指明适用的套餐。请在合同或订单中逐项确认。自托管没有套餐等级之分，但SSO、审计日志和可用性的责任会转到你自己的团队身上。定价页面（读取于2026年12月23日）：[Pinecone](https://www.pinecone.io/pricing/)、[Zilliz Cloud](https://zilliz.com/pricing)、[Qdrant](https:/
+- 哪些供应商列出了客户自管密钥、私有网络以及支持SCIM的SSO？
+- **在读取的四家托管供应商中，客户自管密钥和私有网络只列在较高等级的套餐中，且各家的等级不同。** 下表是各公开定价页在2026年12月23日列出的内容；“未列示”表示页面没有说明，并不表示该功能不存在。
+- **身份提供商集成：** 请确认SSO只覆盖供应商控制台，还是也覆盖数据库访问。Weaviate的[企业安全指南](https://weaviate.io/blog/weaviate-security-enterprise)介绍了数据库本身的OIDC登录、基于角色的访问控制和审计日志，并注明其自身的Cloud套餐对比已过时；Qdrant的[企业功能文章](https://qdrant.tech/blog/enterprise-vector-search/)称Premium客户可通过Okta、Google Workspace、Microsoft Entra ID、SAML和PingFederat
+- **审计日志的投递：** 根据Zilliz[2025年8月29日的公告](https://zilliz.com/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale)，审计日志会在操作发生后几分钟内流式写入你自己的对象存储桶（AWS S3、Google Cloud Storage或Azure Blob），并需要Dedicated-Enterprise或更高等级的套餐。请向每家供应商询问日志存放位置、保留时长，以及能否送达你的SIEM。
+- **限定范围的访问密钥：** Qdrant称其数据库API密钥可限定到集群、集合或向量，并可设置有效期；Weaviate的指南展示了限定到某个集合和某个租户的角色。请检查访问模型（而不只是应用代码）能否落实上文选定的租户隔离设计。
+- SAML SSO：Standard起；SCIM：Enterprise
+- Enterprise：SAML SSO；SCIM未列示
+- Premium专用：PrivateLink（AWS）
+- 来源：上一节链接的各供应商定价页，读取于2026年12月23日。PromptQuorum没有测试上述任何功能；请在订单中逐项确认。
+- **Weaviate将Namespaces列为正式发布（GA），但附带许可证要求。** 根据[Weaviate v1.40.0发布说明](https://github.com/weaviate/weaviate/releases/tag/v1.40.0)，Namespaces（GA）“add control-plane and data isolation between users on a shared cluster”，同一份说明还列出了变更“Make namespaces a feature requiring license”；Weaviate的[企业页面](https://weav
+- **Milvus和Zilliz Cloud面向这一规模级别。** 据[Milvus文档](https://milvus.io/docs/overview.md)，Milvus支持分布式部署，并据其[GPU索引指南](https://milvus.io/docs/gpu_index.md)支持面向数十亿规模场景的GPU加速索引。请在自有数据量下通过试点评估全部五个系统；Weaviate和Qdrant也记载了分片的多节点部署（[Weaviate](https://docs.weaviate.io/weaviate/concepts/cluster)、[Qdrant](https://qdrant.
+- Namespaces：发布说明称GA，文档称预览；需许可证
+- **Actian VectorAI DB（应供应商建议添加）。** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/)是面向RAG和AI智能体记忆的自托管向量数据库，据Actian称，它将数据保留在您可控的基础设施上：本地部署、无需出站网络的气隙环境、边缘或您自己的云。Actian将其描述为单个Docker容器（兼容Kubernetes、Helm和Terraform），提供Python和JavaScript SDK、带量化的HNSW/IVF索引和原生Prometheus指标，也可通过AWS Marketplac
+- 取决于套餐等级。公开定价页（读取于2026年12月23日）列出的数字有：99.5%（Qdrant Cloud Standard、Weaviate Cloud Flex）、99.9%（Qdrant Cloud Premium单可用区、Weaviate Cloud Premium共享）、99.95%（需年度承诺的Pinecone Enterprise、Zilliz Cloud Enterprise、Weaviate Cloud Premium专用、Qdrant Cloud Premium多可用区）。确切百分比、补偿额度，以及SLA是否覆盖查询延迟还是只覆盖可用性，应写入合同，而不是只看定价页。定价
+- 在各供应商的公开定价页上（读取于2026年12月23日）：Pinecone从Standard套餐起列出SAML SSO，并在Enterprise列出审计日志、私有端点和客户自管密钥；Zilliz Cloud在Enterprise列出审计日志、SAML SSO和细粒度RBAC；Qdrant Cloud在Premium列出SSO和私有VPC链接，未列出审计日志；Weaviate Cloud在Premium列出SSO，未按套餐列出审计日志。请把它当作起点，并在订单中逐项确认。定价页面：[Pinecone](https://www.pinecone.io/pricing/)、[Zilliz Cloud
+- 据其文档（读取于2026年12月23日），Pinecone是运行在AWS、GCP和Azure上的托管服务；PromptQuorum在读取的页面上没有找到自托管版本。其定价页列出BYOC选项、Enterprise每月500美元起的最低消费，以及需年度承诺的Enterprise 99.95% SLA。Zilliz Cloud是Milvus的托管服务，而Milvus是Apache 2.0开源项目，因此保留了自托管的退出路径；其定价页列出专用集群Standard每月126美元起、Enterprise每月197美元起，Enterprise的99.95% SLA（对比表称多副本为99.99%）、审计日志和
+- 哪些向量数据库供应商列出了客户自管密钥、私有网络以及支持SCIM的SSO？
+- 根据各家的公开定价页（读取于2026年12月23日）：Pinecone在Enterprise列出客户自管密钥、私有端点和SCIM，并从Standard起列出SAML SSO；Zilliz Cloud在Enterprise列出带VPC对等连接的私有端点和SAML SSO，在Business Critical列出CMEK；Qdrant Cloud在Premium列出自带密钥的磁盘加密、私有VPC链接和SSO；Weaviate Cloud在Premium列出SSO，在Premium专用列出AWS PrivateLink。在读取的页面上，Zilliz Cloud、Qdrant Cloud和Weavia
+- 根据Zilliz的[区域页面](https://docs.zilliz.com/docs/cloud-providers-and-regions)（读取于2026年12月23日），Zilliz Cloud在AWS（eu-central-1）、Google Cloud（europe-west3）和Azure（Germany West Central）列出法兰克福，另有其他欧盟和英国区域，并说明区域可用并不保证每个套餐都可用。PromptQuorum在读取的Pinecone、Qdrant和Weaviate文档页面上没有找到带名称的区域列表；请在各供应商的控制台和合同中确认你需要的区域及数据驻留承诺
+- **استضف قاعدة بيانات المتجهات ذاتيًا عندما يستطيع فريق المنصة تشغيلها وتحتاج البيانات إلى البقاء تحت سيطرتك الفعلية؛ واختر السحابة المُدارة عندما يكون الوصول السريع للإنتاج أهم وتكفي اتفاقية DPA لدى المزوّد للامتثال.**
+- مفاتيح يديرها العميل والشبكات الخاصة وSSO
+- مستوى مجاني؛ Enterprise ابتداءً من 197 دولارًا شهريًا (مخصص)؛ قُرئت صفحة الأسعار في 23 ديسمبر 2026
+- Standard ابتداءً من 50 دولارًا شهريًا؛ Enterprise ابتداءً من 500 دولار شهريًا؛ قُرئت صفحة الأسعار في 23 ديسمبر 2026
+- أسعار مؤسسية مخصصة؛ قُرئت صفحة الأسعار في 23 ديسمبر 2026
+- مستوى مجاني؛ Flex ابتداءً من 45 دولارًا شهريًا؛ Premium: التواصل مع المبيعات؛ قُرئت صفحة الأسعار في 23 ديسمبر 2026
+- **الاستضافة الذاتية أم المُدارة؟ القرار يتعلق بملكية العمليات لا بالميزات.**
+- **عادةً ما يحدد مستوى الخطة، لا المنتج، اتفاقية مستوى الخدمة وSSO وتسجيل التدقيق.** في صفحات الأسعار العامة لدى المزوّدين (قُرئت في 23 ديسمبر 2026)، تذكر Pinecone اتفاقية 99.95% (مع التزام سنوي) وسجلات التدقيق ونقاط النهاية الخاصة في Enterprise فقط، بينما تذكر Qdrant Cloud وجود SSO وروابط VPC الخاصة
+- **المناطق (مثال: فرانكفورت):** بحسب [صفحة مزوّدي السحابة والمناطق](https://docs.zilliz.com/docs/cloud-providers-and-regions) لدى Zilliz (قُرئت في 23 ديسمبر 2026)، تذكر Zilliz Cloud مدينة فرانكفورت على AWS (eu-central-1) وGoogle Cloud (europe-west3) وAzure (Germany West Central)، وتنص على أن توفر الم
+- **توفر اتفاقية مستوى الخدمة:** تختلف الاتفاقيات المنشورة باختلاف مستوى الخطة. بحسب صفحات الأسعار العامة لدى المزوّدين (قُرئت في 23 ديسمبر 2026)، تذكر Qdrant Cloud نسبة 99.5% في Standard و99.9% في Premium (منطقة توفر واحدة؛ و99.95% عند تعدد المناطق)، وتذكر Weaviate Cloud نسبة 99.5% في Flex و99.9% في 
+- Enterprise: 99.95% (التزام سنوي)
+- Enterprise: 99.95% (99.99% نسخ متعددة)
+- Enterprise: التدقيق وSAML SSO وRBAC دقيق
+- Standard 99.5% / Premium 99.9% (99.95% مناطق متعددة)
+- SSO: Premium؛ HIPAA: مخصص (بحسب المزوّد)
+- قُرئت من صفحة الأسعار العامة لكل مزوّد في 23 ديسمبر 2026؛ تتغير الخطط والأسعار وحدود المستويات، ويعني «غير مذكور» أن صفحة الأسعار لا تذكره وليس أن الميزة غير موجودة. تذكر صفحة Weaviate أن Weaviate Cloud خضعت لتدقيق SOC 2 Type II دون تحديد الخطط. أكّد كل بند في العقد أو نموذج الطلب. تلغي الاستضافة ال
+- أي المزوّدين يذكرون مفاتيح يديرها العميل وشبكات خاصة وSSO مع SCIM؟
+- **تُذكر المفاتيح التي يديرها العميل والشبكات الخاصة في الخطط الأعلى فقط لدى المزوّدين الأربعة المُدارين الذين قُرئت صفحاتهم، ويختلف المستوى باختلاف المزوّد.** يعرض الجدول ما ذكرته كل صفحة أسعار عامة في 23 ديسمبر 2026؛ ويعني «غير مذكور» أن الصفحة لا تذكره وليس أن الميزة غير موجودة.
+- **التكامل مع مزوّد الهوية:** اسأل هل يغطي SSO وحدة تحكم المزوّد فقط أم الوصول إلى قاعدة البيانات أيضًا. يصف [دليل الأمان المؤسسي](https://weaviate.io/blog/weaviate-security-enterprise) لدى Weaviate تسجيل الدخول عبر OIDC والتحكم في الوصول القائم على الأدوار وتسجيل التدقيق لقاعدة البيانات نفسها، ويشير
+- **تسليم سجلات التدقيق:** بحسب [إعلان Zilliz في 29 أغسطس 2025](https://zilliz.com/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale)، تُبث سجلات التدقيق إلى حاوية التخزين الخاصة بك (AWS S3 أو Google Cloud Storage أو Azure Blob) خلال دقائق من وقوع الإجراء، وتتطلب مستوى
+- **مفاتيح وصول محدودة النطاق:** تذكر Qdrant أن مفاتيح واجهة قاعدة البيانات لديها يمكن حصرها في عنقود أو مجموعة أو متجه وتحديد مدة صلاحية لها؛ ويُظهر دليل Weaviate أدوارًا محصورة في مجموعة ومستأجر. تحقق هل يستطيع نموذج الوصول، لا شيفرة التطبيق وحدها، فرض تصميم عزل المستأجرين الذي اخترته أعلاه.
+- Enterprise: نقاط نهاية خاصة
+- SAML SSO: من Standard؛ SCIM: Enterprise
+- Enterprise: نقطة خاصة وVPC peering
+- Enterprise: SAML SSO؛ SCIM غير مذكور
+- Premium: تشفير القرص بمفتاح خاص
+- Premium: SSO؛ SCIM غير مذكور
+- Premium مخصص: PrivateLink (AWS)
+- Premium: SSO؛ SCIM غير مذكور
+- المصدر: صفحات أسعار المزوّدين المرتبطة في القسم السابق، قُرئت في 23 ديسمبر 2026. لم تختبر PromptQuorum أيًا من هذه الميزات؛ أكّد كل بند في نموذج الطلب.
+- **تذكر Weaviate أن Namespaces متاحة بشكل عام، مع اشتراط ترخيص.** بحسب [ملاحظات إصدار Weaviate v1.40.0](https://github.com/weaviate/weaviate/releases/tag/v1.40.0)، فإن Namespaces (GA) «add control-plane and data isolation between users on a shared cluster»، وتذكر الملاحظات نفسها التغيير «Make namespa
+- **يستهدف Milvus وZilliz Cloud هذا المستوى من الحجم.** بحسب [وثائق Milvus](https://milvus.io/docs/overview.md)، يدعم Milvus النشر الموزَّع، وبحسب [دليل فهارس GPU](https://milvus.io/docs/gpu_index.md) يدعم الفهرسة المُسرَّعة بوحدة معالجة الرسومات لسيناريوهات بحجم مليارات المتجهات. قيّم الأنظمة الخمسة 
+- Namespaces: GA بحسب الملاحظات، معاينة بحسب الوثائق؛ ترخيص
+- **Actian VectorAI DB (أُضيف بناءً على اقتراح المزوّد).** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/) قاعدة بيانات متجهات ذاتية الاستضافة لـ RAG وذاكرة وكلاء الذكاء الاصطناعي، وهي بحسب Actian تُبقي البيانات على بنية تحتية تتحكم بها: داخل المؤسسة، أو في بيئة معزولة (air-gapped)
+- يعتمد على مستوى الخطة. تذكر صفحات الأسعار العامة (قُرئت في 23 ديسمبر 2026) نسبة 99.5% (Qdrant Cloud Standard وWeaviate Cloud Flex) و99.9% (Qdrant Cloud Premium بمنطقة توفر واحدة وWeaviate Cloud Premium المشترك) و99.95% (Pinecone Enterprise مع التزام سنوي وZilliz Cloud Enterprise وWeaviate Cloud Prem
+- بحسب صفحات الأسعار العامة لدى المزوّدين (قُرئت في 23 ديسمبر 2026): تذكر Pinecone وجود SAML SSO ابتداءً من خطة Standard، وسجلات التدقيق ونقاط النهاية الخاصة والمفاتيح التي يديرها العميل في Enterprise؛ وتذكر Zilliz Cloud سجلات التدقيق وSAML SSO وRBAC الدقيق في Enterprise؛ وتذكر Qdrant Cloud وجود SSO و
+- بحسب وثائقها (قُرئت في 23 ديسمبر 2026)، Pinecone خدمة مُدارة على AWS وGCP وAzure؛ ولم تعثر PromptQuorum على نسخة للاستضافة الذاتية في الصفحات التي قرأتها. وتذكر صفحة أسعارها خيار BYOC وحدًا أدنى لخطة Enterprise قدره 500 دولار شهريًا واتفاقية مستوى خدمة 99.95% مع التزام سنوي. أما Zilliz Cloud فهي الخ
+- أي مزوّدي قواعد بيانات المتجهات يذكرون مفاتيح يديرها العميل وشبكات خاصة وSSO مع SCIM؟
+- بحسب صفحات أسعارهم العامة (قُرئت في 23 ديسمبر 2026): تذكر Pinecone المفاتيح التي يديرها العميل ونقاط النهاية الخاصة وSCIM في Enterprise وSAML SSO ابتداءً من Standard؛ وتذكر Zilliz Cloud نقطة نهاية خاصة مع VPC peering وSAML SSO في Enterprise وCMEK في Business Critical؛ وتذكر Qdrant Cloud تشفير القرص 
+- أي قواعد بيانات المتجهات المُدارة تذكر منطقة في فرانكفورت أو في الاتحاد الأوروبي؟
+- بحسب [صفحة المناطق](https://docs.zilliz.com/docs/cloud-providers-and-regions) لدى Zilliz (قُرئت في 23 ديسمبر 2026)، تذكر Zilliz Cloud مدينة فرانكفورت على AWS (eu-central-1) وGoogle Cloud (europe-west3) وAzure (Germany West Central)، إضافة إلى مناطق أخرى في الاتحاد الأوروبي والمملكة المتحدة، وتنص على
+- 무료 등급, Enterprise 월 197달러부터(전용), 2026년 12월 23일에 읽은 가격 페이지
+- Standard 월 50달러부터, Enterprise 월 500달러부터, 2026년 12월 23일에 읽은 가격 페이지
+- 맞춤형 엔터프라이즈 요금, 2026년 12월 23일에 읽은 가격 페이지
+- 무료 등급, Flex 월 45달러부터, Premium은 영업팀 문의, 2026년 12월 23일에 읽은 가격 페이지
+- **자체 호스팅 vs 매니지드 결정은 제품 기능이 아니라 운영 소유권에 관한 것입니다.**
+- **SLA, SSO, 감사 로그를 좌우하는 것은 대개 제품이 아니라 요금제 등급입니다.** 벤더의 공개 요금 페이지(2026년 12월 23일에 읽은 내용)에서 Pinecone은 99.95% SLA(연간 약정 조건), 감사 로그, 프라이빗 엔드포인트를 Enterprise에만 기재하고, Qdrant Cloud는 SSO, 프라이빗 VPC 링크, 자체 키 디스크 암호화를 Premium에 기재합니다. 아래 등급 표를 읽고 각 항목을 계약에 반영하십시오.
+- **리전(예: 서울):** Zilliz의 [클라우드 제공업체 및 리전 페이지](https://docs.zilliz.com/docs/cloud-providers-and-regions)(2026년 12월 23일에 읽은 내용)에 따르면 Zilliz Cloud는 서울을 AWS(ap-northeast-2)에 기재하고, 리전 제공이 모든 배포 옵션이나 요금제에서의 제공을 보장하는 것은 아니라고 밝힙니다. 도쿄는 AWS, Google Cloud, Azure에 기재되어 있습니다. PromptQuorum은 같은 날 읽은 Pinecone, Qdran
+- **SLA 가동률:** 공개된 SLA는 요금제 등급에 따라 다릅니다. 각 벤더의 공개 요금 페이지(2026년 12월 23일에 읽은 내용)에 따르면 Qdrant Cloud는 Standard 99.5%, Premium 99.9%(단일 가용 영역, 멀티 AZ는 99.95%), Weaviate Cloud는 Flex 99.5%, Premium(공유) 99.9%, Premium(전용) 99.95%, Pinecone은 연간 약정 조건의 Enterprise 99.95%, Zilliz Cloud는 Enterprise 99.95%(비교표에는 멀티 레
+- Enterprise: 99.95%(연간 약정)
+- Enterprise: 99.95%(멀티 레플리카 99.99%)
+- Standard 99.5% / Premium 99.9%(멀티 AZ 99.95%)
+- SSO: Premium; HIPAA: 전용(벤더 표기)
+- 2026년 12월 23일에 각 벤더의 공개 요금 페이지에서 읽은 내용입니다. 요금제, 가격, 등급 경계는 바뀔 수 있으며, “기재 없음”은 요금 페이지에 언급이 없다는 뜻이지 기능이 없다는 뜻이 아닙니다. Weaviate의 페이지는 Weaviate Cloud가 SOC 2 Type II 감사를 받았다고 밝히지만 요금제를 특정하지 않습니다. 모든 항목을 계약서 또는 주문서에서 확인하십시오. 자체 호스팅에는 요금제 등급이 없지만 SSO, 감사 로그, 가동 시간의 책임이 자사 팀으로 넘어옵니다. 가격 페이지(2026년 12월 23일에 읽은
+- 고객 관리형 키, 프라이빗 네트워크, SCIM 지원 SSO를 기재한 벤더는 어디입니까?
+- **읽은 4개 매니지드 벤더에서 고객 관리형 키와 프라이빗 네트워크는 상위 요금제에만 기재되어 있으며, 어느 등급인지는 벤더마다 다릅니다.** 표는 2026년 12월 23일에 각 공개 요금 페이지가 기재한 내용입니다. “기재 없음”은 페이지에 언급이 없다는 뜻이지 기능이 없다는 뜻이 아닙니다.
+- **ID 공급자 연동:** SSO가 벤더 콘솔만 대상으로 하는지, 데이터베이스 접근까지 대상으로 하는지 확인하십시오. Weaviate의 [엔터프라이즈 보안 가이드](https://weaviate.io/blog/weaviate-security-enterprise)는 데이터베이스 자체에 대한 OIDC 로그인, 역할 기반 접근 제어, 감사 로그를 설명하고 자사 Cloud 요금제 비교가 오래되었다고 표시합니다. Qdrant의 [엔터프라이즈 기능 게시물](https://qdrant.tech/blog/enterprise-vector-searc
+- **감사 로그 전달:** Zilliz의 [2025년 8월 29일 발표](https://zilliz.com/ko/blog/zilliz-cloud-audit-logs-goes-ga-security-compliance-and-transparency-at-scale)에 따르면 감사 로그는 작업 후 몇 분 안에 사용자의 오브젝트 스토리지 버킷(AWS S3, Google Cloud Storage, Azure Blob)으로 스트리밍되며 Dedicated-Enterprise 이상의 요금제 등급이 필요합니다. 각 벤더에게 로그가 어디에 저장되는지,
+- **범위를 제한한 액세스 키:** Qdrant는 데이터베이스 API 키를 클러스터, 컬렉션, 벡터 단위로 제한하고 유효 기간을 지정할 수 있다고 밝힙니다. Weaviate의 가이드는 컬렉션과 테넌트로 범위를 좁힌 역할을 보여줍니다. 위에서 선택한 테넌트 격리 설계를 애플리케이션 코드뿐 아니라 접근 모델로도 강제할 수 있는지 확인하십시오.
+- SAML SSO: Standard 이상; SCIM: Enterprise
+- Enterprise: 프라이빗 엔드포인트, VPC 피어링
+- Enterprise: SAML SSO; SCIM 기재 없음
+- Premium 전용: PrivateLink(AWS)
+- 출처: 앞 섹션에서 링크한 각 벤더의 요금 페이지(2026년 12월 23일에 읽은 내용). PromptQuorum은 이 기능들을 테스트하지 않았습니다. 각 항목은 주문서에서 확인하십시오.
+- **Weaviate는 Namespaces를 정식 출시(GA)로 기재하지만 라이선스 요건이 있습니다.** [Weaviate v1.40.0 릴리스 노트](https://github.com/weaviate/weaviate/releases/tag/v1.40.0)에 따르면 Namespaces(GA)는 “add control-plane and data isolation between users on a shared cluster”이며, 같은 릴리스 노트에 “Make namespaces a feature requiring license”라는 변
+- **Milvus와 Zilliz Cloud는 이 규모 구간을 대상으로 합니다.** [Milvus 문서](https://milvus.io/docs/overview.md)에 따르면 Milvus는 분산 배포를 지원하며, [GPU 인덱스 가이드](https://milvus.io/docs/gpu_index.md)에 따르면 수십억 규모 시나리오를 위한 GPU 가속 인덱싱을 지원합니다. 다섯 시스템 모두를 자체 데이터 규모로 파일럿에서 평가하십시오. Weaviate와 Qdrant도 샤딩을 사용하는 멀티 노드 배포를 문서화하고 있으며([Weavia
+- Namespaces: 릴리스 노트는 GA, 문서는 미리 보기; 라이선스 필요
+- **Actian VectorAI DB(벤더의 제안으로 추가).** [Actian VectorAI DB](https://www.actian.com/databases/vectorai-db/)는 RAG와 AI 에이전트 메모리를 위한 자체 호스팅 벡터 데이터베이스로, Actian에 따르면 온프레미스, 외부 네트워크 연결이 필요 없는 에어갭, 엣지 또는 자체 클라우드 등 사용자가 통제하는 인프라에 데이터를 보관합니다. Actian은 이를 단일 Docker 컨테이너(Kubernetes, Helm, Terraform 호환)로 설명하며, Pyth
+- 요금제 등급에 따라 다릅니다. 공개 요금 페이지(2026년 12월 23일에 읽은 내용)에는 99.5%(Qdrant Cloud Standard, Weaviate Cloud Flex), 99.9%(Qdrant Cloud Premium 단일 AZ, Weaviate Cloud Premium 공유), 99.95%(연간 약정 조건의 Pinecone Enterprise, Zilliz Cloud Enterprise, Weaviate Cloud Premium 전용, Qdrant Cloud Premium 멀티 AZ)가 기재되어 있습니다. 정확한 퍼센
+- 각 벤더의 공개 요금 페이지(2026년 12월 23일에 읽은 내용)에서 Pinecone은 SAML SSO를 Standard 요금제부터, 감사 로그, 프라이빗 엔드포인트, 고객 관리형 키를 Enterprise에 기재합니다. Zilliz Cloud는 감사 로그, SAML SSO, 세분화된 RBAC를 Enterprise에 기재합니다. Qdrant Cloud는 SSO와 프라이빗 VPC 링크를 Premium에 기재하고 감사 로그는 기재하지 않습니다. Weaviate Cloud는 SSO를 Premium에 기재하고 감사 로그는 요금제별로 기재하
+- 문서(2026년 12월 23일에 읽은 내용)에 따르면 Pinecone은 AWS, GCP, Azure에서 운영되는 매니지드 서비스입니다. PromptQuorum은 읽은 페이지에서 자체 호스팅 버전을 찾지 못했습니다. 요금 페이지에는 BYOC 옵션, 월 500달러의 Enterprise 최소 금액, 연간 약정 조건의 Enterprise SLA 99.95%가 기재되어 있습니다. Zilliz Cloud는 Apache 2.0 오픈소스인 Milvus의 매니지드 서비스이므로 자체 호스팅으로 빠져나올 경로가 있습니다. 요금 페이지에는 전용 클러스터
+- 고객 관리형 키, 프라이빗 네트워크, SCIM 지원 SSO를 기재한 벡터 데이터베이스 벤더는 어디입니까?
+- 각 벤더의 공개 요금 페이지(2026년 12월 23일에 읽은 내용)에서 Pinecone은 고객 관리형 키, 프라이빗 엔드포인트, SCIM을 Enterprise에, SAML SSO를 Standard부터 기재합니다. Zilliz Cloud는 VPC 피어링을 갖춘 프라이빗 엔드포인트와 SAML SSO를 Enterprise에, CMEK를 Business Critical에 기재합니다. Qdrant Cloud는 자체 키 디스크 암호화, 프라이빗 VPC 링크, SSO를 Premium에 기재합니다. Weaviate Cloud는 SSO를 Premi
+- 서울 리전이나 EU 리전을 기재한 매니지드 벡터 데이터베이스는 무엇입니까?
+- Zilliz의 [리전 페이지](https://docs.zilliz.com/docs/cloud-providers-and-regions)(2026년 12월 23일에 읽은 내용)에 따르면 Zilliz Cloud는 서울을 AWS(ap-northeast-2)에 기재하고, 프랑크푸르트를 AWS(eu-central-1), Google Cloud(europe-west3), Azure(Germany West Central)에 기재하며, 리전 제공이 모든 요금제에서의 제공을 보장하는 것은 아니라고 밝힙니다. PromptQuorum은 읽은 Pineco

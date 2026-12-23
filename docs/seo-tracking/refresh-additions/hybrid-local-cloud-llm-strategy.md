@@ -1,0 +1,254 @@
+
+## 2026-12-23 (vs origin/main)
+- <strong>A hybrid local-cloud strategy makes sense when your workload has spiky demand: run a default model locally for everyday use, and burst to a rented cloud GPU only for occasional larger models or batch jobs that exceed your local hardware.</strong>
+- Decide which requests may leave your machine before choosing a routing pattern: sort workloads into cloud allowed, cloud not allowed and case by case
+- Check the local side first: the context size the local server runs with, its request queue and its output format decide what can stay local
+- For the cloud side of a hybrid setup, compare [cloud GPU and API providers](/power-local-llm/best-cloud-gpu-providers); the [Novita AI review](/power-local-llm/novita-ai-review) covers one provider whose [documentation](https://docs.novita.ai/), read on 23 December 2026, describes model APIs and a G
+- Local Limits to Check Before You Route
+- <strong>A routing rule only works if it knows what the local server can actually take.</strong> Three limits cause most surprises.
+- **Context size:** a local server runs with a configured context size that can be smaller than the one the model supports. Ollama\'s [context length documentation](https://docs.ollama.com/context-length) says its default depends on available VRAM (4k tokens below 24 GiB) and that agents and coding to
+- **Queue and load:** Ollama\'s [FAQ](https://docs.ollama.com/faq) says a busy server queues requests and answers with a 503 overloaded error once the queue limit is reached (default 512), and that on backends other than MLX on Metal each model processes one request at a time by default unless OLLAMA_
+- **Output format:** the same developer reports that a small local model sometimes wrapped the requested JSON in extra text, and that the router escalated to the cloud after two failed parse attempts because a second local retry was slower than one cloud call. Validate the structure of every local ans
+- Deciding Which Requests May Leave Your Machine
+- <strong>Routing code can only enforce a data policy that already exists.</strong> Write the policy first, then pick the pattern.
+- **Three groups:** cloud allowed, cloud not allowed, and case by case with a named owner who decides. Send the third group to the local side until that owner has decided.
+- **Tag by data source, not by keyword:** a developer [writes](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) that routing on words such as "bank" or "password" was easy to bypass, that the sensitive data was already in the prompt before the routing de
+- **Placeholders as a middle path:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 November 2026, read on 23 December 2026) describes a vendor product that replaces names and organisations with labels such as "Person 1" before a prompt goes t
+- **Keep the cloud for general work:** an enterprise-IT guide on [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) lists moving all work on-premises as a common mistake, because convenience drops and staff end up on unapproved tools (read on 23 December 2026). Send only th
+- **PromptQuorum did not run the tools or routers named on this page.** The routing patterns summarise common practice; statements by vendors and developers are attributed and were read on 23 December 2026.
+- **Documentation:** [Ollama context length](https://docs.ollama.com/context-length) and [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing) and [Novita AI](https://docs.novita.ai/).
+- **Third-party write-ups, cited as published:** two DEV Community posts by individual developers, a Computerwoche report on a vendor product and a Hatenabase guide. PromptQuorum did not reproduce their results.
+- **Not covered:** prices, speed and quality of any local model or cloud service; check provider pages before deciding.
+- **Examples:** the 95% figure above is an illustration, not a measurement.
+- How do I avoid context-window problems when routing between local and cloud models?
+- Compare each request\'s token count with the context size the local server is actually configured for, not the size the model supports. Ollama\'s documentation (read on 23 December 2026) says its default depends on VRAM, 4k tokens below 24 GiB, and that agents and coding tools should be set to at le
+- Should sensitive prompts run locally or in a managed cloud LLM?
+- That is a policy decision, not a technical default. Where a policy or contract rules out external processing, keep those requests local and let them fail instead of falling back to the cloud. Where the cloud is allowed, a managed model can handle them. Sort workloads into cloud allowed, cloud not al
+- What can route requests between a local server and a cloud API?
+- A gateway or router layer between the application and both backends. LiteLLM\'s router documentation describes retries, cooldowns, timeouts and fallbacks across several providers, and Ollama\'s documentation describes a subset of the OpenAI API, so client code written for the OpenAI API can address 
+- Is a hybrid setup worth it for a single developer?
+- It depends on how uneven the demand is. If one local model covers almost everything and the larger model is needed rarely, a simple local-first fallback to a cloud API is usually enough; a router with queue monitoring is worth building only when real traffic data shows it would help. If usage is ste
+- Wann hybrides Lokal-Cloud-LLM-Routing sinnvoll ist, wie Sie Anfragen aufteilen und welche lokalen Grenzen und Datenregeln Sie vorher prüfen sollten.
+- <strong>Eine hybride Lokal-Cloud-Strategie ist sinnvoll, wenn Ihre Auslastung stoßweise auftritt: Betreiben Sie ein Standardmodell lokal für den Alltag und weichen Sie nur bei gelegentlich größeren Modellen oder Batch-Jobs, die Ihre lokale Hardware übersteigen, auf eine gemietete Cloud-GPU aus.</str
+- Legen Sie fest, welche Anfragen Ihre Maschine verlassen dürfen, bevor Sie ein Routing-Muster wählen: Workloads in „Cloud erlaubt“, „Cloud nicht erlaubt“ und „im Einzelfall“ einteilen
+- Prüfen Sie zuerst die lokale Seite: Kontextgröße, Anfragewarteschlange und Ausgabeformat des lokalen Servers bestimmen, was lokal bleiben kann
+- Für die Cloud-Seite eines Hybrid-Setups vergleichen Sie [Cloud-GPU- und API-Anbieter](/de/power-local-llm/best-cloud-gpu-providers); die [Novita-AI-Rezension](/de/power-local-llm/novita-ai-review) behandelt einen Anbieter, dessen [Dokumentation](https://docs.novita.ai/) (gelesen am 23. Dezember 2026
+- Lokale Grenzen, die Sie vor dem Routing prüfen sollten
+- <strong>Eine Routing-Regel funktioniert nur, wenn sie weiß, was der lokale Server tatsächlich verarbeiten kann.</strong> Drei Grenzen sorgen für die meisten Überraschungen.
+- **Kontextgröße:** Ein lokaler Server läuft mit einer eingestellten Kontextgröße, die kleiner sein kann als die vom Modell unterstützte. Laut der [Dokumentation zur Kontextlänge von Ollama](https://docs.ollama.com/context-length) hängt der Standardwert vom verfügbaren VRAM ab (4k Tokens unter 24 GiB)
+- **Warteschlange und Last:** Laut dem [FAQ von Ollama](https://docs.ollama.com/faq) stellt ein ausgelasteter Server Anfragen in eine Warteschlange und antwortet mit einem 503-Fehler (overloaded), sobald das Limit der Warteschlange erreicht ist (Standard 512); außerdem verarbeitet jedes Modell auf and
+- **Ausgabeformat:** Derselbe Entwickler berichtet, dass ein kleines lokales Modell das angeforderte JSON manchmal in zusätzlichen Text packte und der Router nach zwei fehlgeschlagenen Parse-Versuchen in die Cloud auswich, weil ein zweiter lokaler Versuch langsamer war als ein einzelner Cloud-Aufruf. 
+- Entscheiden, welche Anfragen Ihre Maschine verlassen dürfen
+- <strong>Routing-Code kann nur eine Datenrichtlinie durchsetzen, die bereits existiert.</strong> Legen Sie zuerst die Richtlinie fest und wählen Sie dann das Muster.
+- **Drei Gruppen:** Cloud erlaubt, Cloud nicht erlaubt und im Einzelfall mit einer benannten Person, die entscheidet. Leiten Sie die dritte Gruppe an die lokale Seite, bis diese Person entschieden hat.
+- **Nach Datenquelle markieren, nicht nach Stichwort:** Ein Entwickler [schreibt](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166), dass sich ein Routing nach Wörtern wie „bank“ oder „password“ leicht umgehen ließ, dass die sensiblen Daten schon im Promp
+- **Platzhalter als Mittelweg:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19. November 2026, gelesen am 23. Dezember 2026) beschreibt ein Anbieterprodukt, das Namen und Organisationen vor dem Senden eines Prompts an ein Cloud-Modell durch B
+- **Die Cloud für allgemeine Arbeit behalten:** Ein Leitfaden zur Unternehmens-IT auf [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) nennt es einen häufigen Fehler, alle Arbeit On-Premises zu verlagern, weil dann der Komfort sinkt und Mitarbeitende zu nicht freigegebene
+- So ist diese Seite entstanden
+- **PromptQuorum hat die auf dieser Seite genannten Tools und Router nicht ausgeführt.** Die Routing-Muster fassen gängige Praxis zusammen; Aussagen von Anbietern und Entwicklern sind zugeordnet und wurden am 23. Dezember 2026 gelesen.
+- **Dokumentation:** [Ollama Kontextlänge](https://docs.ollama.com/context-length) und [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI-Kompatibilität](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing) und [Novita AI](https://docs.novita.ai/).
+- **Beiträge Dritter, wie veröffentlicht zitiert:** zwei DEV-Community-Beiträge einzelner Entwickler, ein Computerwoche-Bericht über ein Anbieterprodukt und ein Hatenabase-Leitfaden. PromptQuorum hat deren Ergebnisse nicht nachgestellt.
+- **Nicht abgedeckt:** Preise, Geschwindigkeit und Qualität lokaler Modelle oder Cloud-Dienste; prüfen Sie vor der Entscheidung die Seiten der Anbieter.
+- **Beispiele:** Die Zahl 95 % oben ist ein Beispiel, keine Messung.
+- Wie vermeide ich Kontextfenster-Probleme beim Routing zwischen lokalen und Cloud-Modellen?
+- Vergleichen Sie die Token-Zahl jeder Anfrage mit der Kontextgröße, für die der lokale Server tatsächlich konfiguriert ist, nicht mit der vom Modell unterstützten. Laut der Ollama-Dokumentation (gelesen am 23. Dezember 2026) hängt der Standardwert vom VRAM ab, 4k Tokens unter 24 GiB, und Agenten sowi
+- Sollten sensible Prompts lokal oder in einem verwalteten Cloud-LLM laufen?
+- Das ist eine Richtlinienentscheidung, kein technischer Standard. Wo eine Richtlinie oder ein Vertrag externe Verarbeitung ausschließt, bleiben diese Anfragen lokal und scheitern, statt auf die Cloud auszuweichen. Wo die Cloud erlaubt ist, kann ein verwaltetes Modell sie übernehmen. Teilen Sie die Wo
+- Was kann Anfragen zwischen einem lokalen Server und einer Cloud-API verteilen?
+- Eine Gateway- oder Router-Schicht zwischen Anwendung und beiden Backends. Die Router-Dokumentation von LiteLLM beschreibt Wiederholungen, Cooldowns, Timeouts und Fallbacks über mehrere Anbieter hinweg, und die Dokumentation von Ollama beschreibt eine Teilmenge der OpenAI-API, sodass für die OpenAI-A
+- Lohnt sich ein Hybrid-Setup für einen einzelnen Entwickler?
+- Das hängt davon ab, wie ungleichmäßig die Auslastung ist. Deckt ein lokales Modell fast alles ab und wird das größere Modell nur selten gebraucht, genügt meist ein einfacher Lokal-zuerst-Fallback auf eine Cloud-API; ein Router mit Warteschlangenüberwachung lohnt sich erst, wenn echte Traffic-Daten z
+- Quand une stratégie hybride LLM locale et cloud est utile, comment répartir les requêtes et quelles limites locales et règles de données vérifier avant.
+- <strong>Une stratégie hybride locale-cloud est pertinente lorsque votre charge est irrégulière : exécutez un modèle par défaut en local pour l\'usage quotidien, et basculez vers un GPU cloud loué uniquement pour les modèles occasionnellement plus grands ou les tâches par lots qui dépassent votre mat
+- Décidez quelles requêtes peuvent quitter votre machine avant de choisir un schéma de routage : classez les charges en « cloud autorisé », « cloud interdit » et « au cas par cas »
+- Examinez d\'abord le côté local : la taille de contexte du serveur local, sa file d\'attente et son format de sortie déterminent ce qui peut rester en local
+- Pour le côté cloud d\'une architecture hybride, comparez les [fournisseurs de GPU cloud et d\'API](/fr/power-local-llm/best-cloud-gpu-providers) ; l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review) porte sur un fournisseur dont la [documentation](https://docs.novita.ai/) (lue le 23 décemb
+- Limites locales à examiner avant de router
+- <strong>Une règle de routage ne fonctionne que si elle sait ce que le serveur local peut réellement traiter.</strong> Trois limites causent la plupart des surprises.
+- **Taille de contexte :** un serveur local tourne avec une taille de contexte configurée, qui peut être inférieure à celle que le modèle prend en charge. D\'après la [documentation d\'Ollama sur la longueur de contexte](https://docs.ollama.com/context-length), la valeur par défaut dépend de la VRAM d
+- **File d\'attente et charge :** d\'après la [FAQ d\'Ollama](https://docs.ollama.com/faq), un serveur occupé met les requêtes en file d\'attente et répond par une erreur 503 (overloaded) lorsque la limite de la file est atteinte (512 par défaut) ; sur les backends autres que MLX sur Metal, chaque mod
+- **Format de sortie :** le même développeur rapporte qu\'un petit modèle local enveloppait parfois le JSON demandé dans du texte supplémentaire, et que le routeur basculait vers le cloud après deux échecs d\'analyse, car une seconde tentative locale était plus lente qu\'un seul appel cloud. Validez l
+- Décider quelles requêtes peuvent quitter votre machine
+- <strong>Le code de routage ne peut appliquer qu\'une politique de données qui existe déjà.</strong> Rédigez d\'abord la politique, puis choisissez le schéma.
+- **Trois groupes :** cloud autorisé, cloud interdit, et au cas par cas avec une personne nommée qui tranche. Envoyez le troisième groupe vers le côté local jusqu\'à ce que cette personne ait tranché.
+- **Étiqueter selon la source des données, pas selon des mots-clés :** un développeur [écrit](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) que le routage sur des mots comme « bank » ou « password » était facile à contourner, que les données sensibles
+- **Les marqueurs de remplacement, une voie intermédiaire :** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 novembre 2026, lu le 23 décembre 2026) décrit un produit d\'éditeur qui remplace noms et organisations par des étiquettes comme « Pers
+- **Garder le cloud pour le travail courant :** un guide d\'informatique d\'entreprise sur [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) cite comme erreur fréquente le fait de tout déplacer sur site, car le confort baisse et le personnel se tourne vers des outils non a
+- Comment cette page a été établie
+- **PromptQuorum n\'a pas exécuté les outils et routeurs cités sur cette page.** Les schémas de routage résument des pratiques courantes ; les déclarations d\'éditeurs et de développeurs sont attribuées et ont été lues le 23 décembre 2026.
+- **Documentation :** [longueur de contexte Ollama](https://docs.ollama.com/context-length) et [FAQ](https://docs.ollama.com/faq), [compatibilité OpenAI d\'Ollama](https://docs.ollama.com/api/openai-compatibility), [routeur LiteLLM](https://docs.litellm.ai/docs/routing) et [Novita AI](https://docs.nov
+- **Contributions de tiers, citées telles que publiées :** deux articles de développeurs sur DEV Community, un reportage de Computerwoche sur un produit d\'éditeur et un guide de Hatenabase. PromptQuorum n\'a pas reproduit leurs résultats.
+- **Hors périmètre :** prix, vitesses et qualité des modèles locaux ou des services cloud ; consultez les pages des fournisseurs avant de décider.
+- **Exemples :** le chiffre de 95 % ci-dessus est une illustration, pas une mesure.
+- Comment éviter les problèmes de fenêtre de contexte lors du routage entre modèles locaux et cloud ?
+- Comparez le nombre de jetons de chaque requête avec la taille de contexte pour laquelle le serveur local est réellement configuré, et non avec celle que le modèle prend en charge. D\'après la documentation d\'Ollama (lue le 23 décembre 2026), la valeur par défaut dépend de la VRAM, 4k jetons sous 24
+- Les prompts sensibles doivent-ils tourner en local ou dans un LLM cloud géré ?
+- C\'est une décision de politique, pas un réglage technique par défaut. Lorsqu\'une politique ou un contrat exclut tout traitement externe, ces requêtes restent en local et échouent au lieu de basculer vers le cloud. Lorsque le cloud est autorisé, un modèle géré peut les traiter. Classez d\'abord les
+- Qu\'est-ce qui peut répartir les requêtes entre un serveur local et une API cloud ?
+- Une couche de passerelle ou de routeur entre l\'application et les deux backends. La documentation du routeur LiteLLM décrit des nouvelles tentatives, des temps de repos, des délais d\'attente et des replis entre plusieurs fournisseurs, et la documentation d\'Ollama décrit un sous-ensemble de l\'API
+- Un montage hybride vaut-il la peine pour un développeur seul ?
+- Cela dépend de l\'irrégularité de la demande. Si un modèle local couvre presque tout et que le modèle plus grand est rarement nécessaire, un simple repli local d\'abord vers une API cloud suffit généralement ; un routeur avec surveillance de la file d\'attente ne vaut la peine que lorsque des donnée
+- ローカル+クラウドのLLM戦略 | Prompt Bites
+- <strong>ハイブリッドなローカル・クラウド戦略が有効なのは、負荷が突発的な場合です。日常的な用途にはデフォルトモデルをローカルで実行し、ローカルのハードウェアを超える大きめのモデルやバッチ処理が発生したときだけ、レンタルのクラウドGPUにバーストします。</strong>
+- ルーティング方式を選ぶ前に、どのリクエストをマシンの外に出してよいかを決めてください。ワークロードを「クラウド可」「クラウド不可」「ケースバイケース」に分けます
+- 先にローカル側を調べてください。ローカルサーバーのコンテキストサイズ、リクエストキュー、出力形式が、ローカルに残せるものを左右します
+- ハイブリッド構成のクラウド側には、[クラウドGPU・APIプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を比較してください。[Novita AIレビュー](/ja/power-local-llm/novita-ai-review)では、[ドキュメント](https://docs.novita.ai/)（2026年12月23日に読み取った）がモデルAPIとGPUクラウドを説明している1社を取り上げています。PromptQuorumはこのサービスを試していません。
+- <strong>ルーティングのルールは、ローカルサーバーが実際に何を処理できるかを知っていて初めて機能します。</strong>驚きの多くは次の3つの制限から生じます。
+- **コンテキストサイズ：** ローカルサーバーは設定されたコンテキストサイズで動作し、それがモデルの対応サイズより小さいことがあります。[Ollamaのコンテキスト長のドキュメント](https://docs.ollama.com/context-length)によると、既定値は利用可能なVRAMによって決まり（24GiB未満では4kトークン）、エージェントやコーディングツールには少なくとも64,000トークンを設定すべきとされています（2026年12月23日に読み取った）。ある開発者は、割り当てられたコンテキストより長いリクエストがエラーなしで切り詰められたと[報告しています](https:
+- **キューと負荷：** [OllamaのFAQ](https://docs.ollama.com/faq)によると、混雑したサーバーはリクエストをキューに入れ、キューの上限（既定は512）に達すると503（overloaded）エラーで応答します。また、MLX on Metal以外のバックエンドでは、OLLAMA_NUM_PARALLELを引き上げない限り、各モデルは既定で一度に1件のリクエストを処理します（2026年12月23日に読み取った）。同じ開発者は、p95レイテンシが上限を超えたときに全トラフィックをクラウドへ送るサーキットブレーカーを、ルーティングの分類器とは別に置く方法を述べてい
+- **出力形式：** 同じ開発者は、小さなローカルモデルが求めたJSONを余分な文章で包んでしまうことがあり、解析に2回失敗した時点でルーターがクラウドへ切り替えたと報告しています。ローカルで2回目を再試行するより、クラウドを1回呼ぶほうが速かったためです。ローカルの回答はすべて構造を検証し、ローカルでの再試行回数に上限を設けてください。
+- <strong>ルーティングのコードが強制できるのは、すでに存在するデータポリシーだけです。</strong>まずポリシーを決め、そのあとで方式を選んでください。
+- **3つのグループ：** クラウド可、クラウド不可、そして判断する担当者を決めたケースバイケースです。担当者が判断するまで、3つ目のグループはローカル側へ送ってください。
+- **キーワードではなくデータの出どころでタグ付けする：** ある開発者は、「bank」や「password」といった語でのルーティングは回避されやすく、ルーティングの判断が行われる前に機密データがすでにプロンプトに入っていたこと、さらにローカルノードのタイムアウトがクラウドAPIへのフォールバックを起動していたことを[書いています](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166)。紹介されている対策は、機密データ源のリクエストをクラウドへのフォールバ
+- **プレースホルダーという中間策：** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)（2026年11月19日付、2026年12月23日に読み取った）は、プロンプトをクラウドモデルへ送る前に氏名や組織を「Person 1」のようなラベルに置き換え、あとでローカルで元に戻すベンダー製品を紹介しています。ベンダーによれば、ポリシーが求める場合はリクエスト全体をローカルで処理することもできます。PromptQuorumはこの製品を試しておらず、こ
+- **一般的な業務にはクラウドを残す：** [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/)の企業IT向けガイドは、すべての業務をオンプレミスに移すことを、利便性が下がって従業員が未承認のツールに流れるため、よくある失敗の1つとして挙げています（2026年12月23日に読み取った）。ローカル側へ送るのは、それが必要なワークロードだけにしてください。
+- **ローカルとクラウドのモデルが同じ挙動をすると思い込む:** モデルが違えば、出力の整形、指示への従い方、長いコンテキストの扱いも異なります。両方のバックエンドでプロンプトをテストし、返す前に出力の構造を検証してください。日本語の例として、[WEELのページ](https://weel.co.jp/media/hybrid-ai/)（2026年12月23日に読み取った）は、AnythingLLM Desktopの既定の類似度しきい値0.25のままでは日本語文書の検索スコア（0.14〜0.26）が足切りされ、6問中3問で文書が検索に当たらなかったが、しきい値の調整後は6問とも正答だったと報告し
+- **PromptQuorumは、このページに登場するツールやルーターを実行していません。** ルーティング方式は一般的な実務の要約であり、ベンダーや開発者の発言は出典を示し、2026年12月23日に読み取ったものです。
+- **ドキュメント：** [Ollamaのコンテキスト長](https://docs.ollama.com/context-length)と[FAQ](https://docs.ollama.com/faq)、[OllamaのOpenAI互換](https://docs.ollama.com/api/openai-compatibility)、[LiteLLM Router](https://docs.litellm.ai/docs/routing)、[Novita AI](https://docs.novita.ai/)。
+- **第三者の記事（公開されたとおりに引用）：** 個人開発者によるDEV Communityの投稿2件、ベンダー製品に関するComputerwocheの記事、Hatenabaseのガイド、WEELのページ。PromptQuorumはこれらの結果を再現していません。
+- **対象外：** ローカルモデルやクラウドサービスの価格、速度、品質です。判断の前に各プロバイダーのページを見てください。
+- **例：** 上の95％という数字は例示であり、測定値ではありません。
+- ローカルとクラウドのモデルを切り替えるとき、コンテキストウィンドウの問題を避けるにはどうすればよいですか？
+- 各リクエストのトークン数を、モデルが対応するサイズではなく、ローカルサーバーが実際に設定されているコンテキストサイズと比較してください。Ollamaのドキュメント（2026年12月23日に読み取った）によると、既定値はVRAMによって決まり、24GiB未満では4kトークンです。エージェントやコーディングツールには少なくとも64,000トークンを設定すべきとされています。収まらないリクエストはクラウドへ送るか、メモリに余裕があればローカルの設定を引き上げ、ルーティングの判断ごとにトークン数を記録してください。
+- 機密性の高いプロンプトはローカルで実行すべきですか、それともマネージドのクラウドLLMですか？
+- これは技術上の既定値ではなく、ポリシーの判断です。ポリシーや契約が外部での処理を認めていない場合、そのリクエストはローカルにとどめ、クラウドへフォールバックせずに失敗させてください。クラウドが認められている場合は、マネージドモデルが処理できます。まずワークロードを「クラウド可」「クラウド不可」「ケースバイケース」に分けてください。PromptQuorumは法的助言を行いません。ご自身の義務を調べてください。
+- ローカルサーバーとクラウドAPIの間でリクエストを振り分けるには何を使えますか？
+- アプリケーションと2つのバックエンドの間に置くゲートウェイまたはルーター層です。LiteLLMのRouterのドキュメントには複数プロバイダーにまたがる再試行、クールダウン、タイムアウト、フォールバックが記載され、OllamaのドキュメントにはOpenAI APIのサブセットが記載されているため、OpenAI API向けに書いたクライアントコードでローカルのエンドポイントを呼び出せます（どちらも2026年12月23日に読み取った。PromptQuorumはこれらのツールを試していません）。
+- 個人の開発者にとってハイブリッド構成は価値がありますか？
+- 需要の偏りの大きさ次第です。ローカルモデル1つでほぼ足り、大きなモデルが必要になるのがまれなら、ローカル優先でクラウドAPIにフォールバックするだけの構成で十分なことが多く、キューを監視するルーターは、実際のトラフィックデータが役立つと示してから作る価値があります。利用が一定なら、単一の環境のほうがシンプルです。
+- 混合本地-云端LLM策略何时优于纯本地或纯云端运行，如何设计本地与云端之间的路由逻辑，以及路由前要先检查的本地限制、数据规则和常见路由错误。
+- <strong>当工作负载呈突发性时,混合本地-云端策略最有意义:日常使用默认在本地运行模型,只有在偶尔需要更大模型或批处理任务超出本地硬件能力时,才突发到租用的云端GPU。</strong>
+- 在选择路由方式之前，先决定哪些请求可以离开你的设备：把工作负载分为“允许上云”“不允许上云”和“逐案判断”
+- 先检查本地一侧：本地服务器的上下文大小、请求队列和输出格式，决定了哪些请求可以留在本地
+- 混合方案中的云端部分，可对比[云GPU与API服务商](/zh/power-local-llm/best-cloud-gpu-providers)；[Novita AI点评](/zh/power-local-llm/novita-ai-review)介绍了一家服务商，其[文档](https://docs.novita.ai/)（读取于2026年12月23日）描述了模型API和GPU云；PromptQuorum未测试该服务。
+- <strong>路由规则只有在清楚本地服务器实际能承受什么时才有效。</strong>大多数意外来自下面三项限制。
+- **上下文大小：** 本地服务器按设定的上下文大小运行，该大小可能小于模型支持的大小。根据[Ollama上下文长度文档](https://docs.ollama.com/context-length)，默认值取决于可用显存（显存低于24 GiB时为4k个token），并且智能体和编程工具应设置为至少64,000个token（读取于2026年12月23日）。有开发者[报告](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b)称，超过已分配上下文的请求被无声截断
+- **队列与负载：** 根据[Ollama常见问题](https://docs.ollama.com/faq)，繁忙的服务器会把请求排队，队列达到上限（默认512）后返回503（overloaded）错误；在MLX on Metal以外的后端上，除非调高OLLAMA_NUM_PARALLEL，每个模型默认一次只处理一个请求（读取于2026年12月23日）。同一位开发者描述了一种断路器：当p95延迟超过某个上限时，把全部流量切到云端，并与路由分类器分开设置。请把503错误或延迟上升当作路由信号。
+- **输出格式：** 同一位开发者报告称，小型本地模型有时会在要求的JSON外多包一层文字，路由器在两次解析失败后切换到云端，因为在本地再重试一次比直接调用一次云端更慢。请校验每个本地回答的结构，并为本地重试设置次数上限。
+- <strong>路由代码只能执行已经存在的数据政策。</strong>先定政策，再选方式。
+- **分三组：** 允许上云、不允许上云，以及逐案判断（由指定的负责人决定）。在负责人作出决定之前，把第三组发送到本地一侧。
+- **按数据来源打标签，而不是按关键词：** 有开发者[写道](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166)，按“bank”“password”之类的词来路由很容易被绕过，敏感数据在路由决策运行之前就已经在提示词里，而且本地节点的一次超时曾触发了回退到云端API；文中描述的做法是把来自敏感数据源的请求固定到本地节点，不设云端回退（读取于2026年12月23日；PromptQuorum未测试此方法）。
+- **用占位符走中间路线：** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)（2026年11月19日，读取于2026年12月23日）介绍了一款厂商产品：在提示词发送给云端模型之前，把姓名和机构替换成“Person 1”之类的标签，之后在本地还原；据该厂商称，当政策要求时，它也可以让整个请求完全在本地处理。PromptQuorum未测试该产品，这类过滤器可能漏掉敏感数据。
+- **通用工作继续用云端：** [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/)上一份企业IT指南把“全部工作都迁到本地部署”列为常见错误之一，因为便利性下降，员工会转向未经批准的工具（读取于2026年12月23日）。只把确实需要的工作负载发送到本地一侧。
+- **PromptQuorum没有运行本页提到的工具和路由器。** 路由方式是对常见做法的归纳；厂商和开发者的说法均已注明出处，并读取于2026年12月23日。
+- **文档：** [Ollama上下文长度](https://docs.ollama.com/context-length)与[常见问题](https://docs.ollama.com/faq)、[Ollama的OpenAI兼容性](https://docs.ollama.com/api/openai-compatibility)、[LiteLLM Router](https://docs.litellm.ai/docs/routing)和[Novita AI](https://docs.novita.ai/)。
+- **第三方文章（按原样引用）：** 两篇个人开发者的DEV Community文章、一篇关于厂商产品的Computerwoche报道和一份Hatenabase指南。PromptQuorum未复现这些结果。
+- **不涉及：** 本地模型或云服务的价格、速度和质量；决定前请查看各提供商的页面。
+- 在本地和云端模型之间路由时，如何避免上下文窗口问题？
+- 把每个请求的token数与本地服务器实际配置的上下文大小比较，而不是与模型支持的大小比较。根据Ollama文档（读取于2026年12月23日），默认值取决于显存，显存低于24 GiB时为4k个token，并且智能体和编程工具应设置为至少64,000个token。放不下的请求发送到云端，或在内存允许时调高本地设置，并在每次路由决策中记录token数。
+- 敏感提示词应该在本地运行，还是交给托管的云端LLM？
+- 这是政策决定，而不是技术默认值。如果政策或合同不允许外部处理，这些请求就留在本地，并且让它们失败，而不是回退到云端。如果允许上云，托管模型可以处理它们。先把工作负载分为“允许上云”“不允许上云”和“逐案判断”。PromptQuorum不提供法律建议；请自行了解你的义务。
+- 在应用与两个后端之间放一层网关或路由器。LiteLLM的Router文档描述了跨多个提供商的重试、冷却、超时和回退，Ollama的文档描述了OpenAI API的一个子集，因此为OpenAI API编写的客户端代码可以访问本地端点（两者均读取于2026年12月23日；PromptQuorum未测试这些工具）。
+- 取决于需求有多不均匀。如果一个本地模型几乎能覆盖全部需求，而更大的模型很少用到，简单的“本地优先、云端API回退”通常就够了；只有真实流量数据表明有帮助时，带队列监控的路由器才值得搭建。如果用量稳定，单一环境更简单。
+- <strong>Una estrategia híbrida local-nube tiene sentido cuando tu carga de trabajo es irregular: ejecuta un modelo por defecto localmente para el uso diario, y recurre a una GPU en la nube alquilada solo para modelos ocasionalmente más grandes o tareas por lotes que superen tu hardware local.</stron
+- Decide qué solicitudes pueden salir de tu equipo antes de elegir un patrón de enrutamiento: clasifica las cargas en «nube permitida», «nube no permitida» y «caso por caso»
+- Revisa primero el lado local: el tamaño de contexto del servidor local, su cola de solicitudes y su formato de salida determinan qué puede quedarse en local
+- Para la parte cloud de una configuración híbrida, compara [proveedores de GPU cloud y API](/es/power-local-llm/best-cloud-gpu-providers); la [reseña de Novita AI](/es/power-local-llm/novita-ai-review) trata de un proveedor cuya [documentación](https://docs.novita.ai/) (leída el 23 de diciembre de 20
+- Límites locales que debes revisar antes de enrutar
+- <strong>Una regla de enrutamiento solo funciona si sabe qué puede procesar realmente el servidor local.</strong> Tres límites causan la mayoría de las sorpresas.
+- **Tamaño de contexto:** un servidor local funciona con un tamaño de contexto configurado que puede ser menor que el que admite el modelo. Según la [documentación de longitud de contexto de Ollama](https://docs.ollama.com/context-length), el valor por defecto depende de la VRAM disponible (4k tokens 
+- **Cola y carga:** según las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq), un servidor ocupado pone las solicitudes en cola y responde con un error 503 (overloaded) cuando se alcanza el límite de la cola (512 por defecto); en los backends distintos de MLX en Metal, cada modelo proces
+- **Formato de salida:** el mismo desarrollador informa de que un modelo local pequeño a veces envolvía el JSON solicitado en texto adicional y de que el enrutador pasaba a la nube tras dos fallos de análisis, porque un segundo intento local era más lento que una sola llamada a la nube. Valida la estr
+- Decidir qué solicitudes pueden salir de tu equipo
+- <strong>El código de enrutamiento solo puede aplicar una política de datos que ya exista.</strong> Define primero la política y elige después el patrón.
+- **Tres grupos:** nube permitida, nube no permitida y caso por caso, con una persona designada que decide. Envía el tercer grupo al lado local hasta que esa persona decida.
+- **Etiqueta por origen de los datos, no por palabras clave:** un desarrollador [escribe](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) que enrutar según palabras como «bank» o «password» era fácil de eludir, que los datos sensibles ya estaban en el p
+- **Marcadores de posición como término medio:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 de noviembre de 2026, leído el 23 de diciembre de 2026) describe un producto de un proveedor que sustituye nombres y organizaciones por etiquetas c
+- **Mantén la nube para el trabajo general:** una guía de TI empresarial en [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) cita como error frecuente trasladar todo el trabajo a infraestructura propia, porque baja la comodidad y el personal recurre a herramientas no apro
+- Cómo se elaboró esta página
+- **PromptQuorum no ejecutó las herramientas y enrutadores citados en esta página.** Los patrones de enrutamiento resumen prácticas habituales; las afirmaciones de proveedores y desarrolladores están atribuidas y se leyeron el 23 de diciembre de 2026.
+- **Documentación:** [longitud de contexto de Ollama](https://docs.ollama.com/context-length) y [preguntas frecuentes](https://docs.ollama.com/faq), [compatibilidad OpenAI de Ollama](https://docs.ollama.com/api/openai-compatibility), [enrutador de LiteLLM](https://docs.litellm.ai/docs/routing) y [Novi
+- **Aportes de terceros, citados tal como se publicaron:** dos publicaciones de desarrolladores en DEV Community, un reportaje de Computerwoche sobre un producto de un proveedor y una guía de Hatenabase. PromptQuorum no reprodujo sus resultados.
+- **Fuera del alcance:** precios, velocidad y calidad de los modelos locales o de los servicios en la nube; consulta las páginas de los proveedores antes de decidir.
+- **Ejemplos:** la cifra del 95% de arriba es una ilustración, no una medición.
+- ¿Cómo evito problemas de ventana de contexto al enrutar entre modelos locales y en la nube?
+- Compara el número de tokens de cada solicitud con el tamaño de contexto para el que está configurado realmente el servidor local, no con el que admite el modelo. Según la documentación de Ollama (leída el 23 de diciembre de 2026), el valor por defecto depende de la VRAM, 4k tokens por debajo de 24 G
+- ¿Los prompts sensibles deben ejecutarse en local o en un LLM en la nube gestionado?
+- Es una decisión de política, no un valor técnico por defecto. Cuando una política o un contrato excluye el procesamiento externo, esas solicitudes se quedan en local y fallan en lugar de recurrir a la nube. Cuando la nube está permitida, un modelo gestionado puede encargarse de ellas. Clasifica prim
+- ¿Qué puede enrutar solicitudes entre un servidor local y una API en la nube?
+- Una capa de pasarela o enrutador entre la aplicación y ambos backends. La documentación del enrutador de LiteLLM describe reintentos, periodos de enfriamiento, tiempos de espera y respaldos entre varios proveedores, y la documentación de Ollama describe un subconjunto de la API de OpenAI, de modo qu
+- ¿Vale la pena una configuración híbrida para un desarrollador individual?
+- Depende de lo irregular que sea la demanda. Si un modelo local cubre casi todo y el modelo más grande se necesita pocas veces, suele bastar un simple respaldo local primero hacia una API en la nube; un enrutador con monitoreo de cola solo vale la pena cuando datos reales de tráfico muestren que ayud
+- <strong>Uma estratégia híbrida local-nuvem faz sentido quando sua carga de trabalho tem demanda instável: rode um modelo padrão localmente para o uso cotidiano, e recorra a uma GPU na nuvem alugada apenas para modelos ocasionalmente maiores ou tarefas em lote que excedam seu hardware local.</strong>
+- Decida quais requisições podem sair da sua máquina antes de escolher um padrão de roteamento: classifique as cargas em «nuvem permitida», «nuvem não permitida» e «caso a caso»
+- Examine primeiro o lado local: o tamanho de contexto do servidor local, a fila de requisições e o formato de saída determinam o que pode ficar local
+- Para a parte de nuvem de uma configuração híbrida, compare [provedores de GPU cloud e API](/pt/power-local-llm/best-cloud-gpu-providers); a [análise de Novita AI](/pt/power-local-llm/novita-ai-review) trata de um provedor cuja [documentação](https://docs.novita.ai/) (lida em 23 de dezembro de 2026) 
+- Limites locais a examinar antes de rotear
+- <strong>Uma regra de roteamento só funciona se souber o que o servidor local realmente consegue processar.</strong> Três limites causam a maioria das surpresas.
+- **Tamanho de contexto:** um servidor local roda com um tamanho de contexto configurado que pode ser menor do que o suportado pelo modelo. Segundo a [documentação de comprimento de contexto do Ollama](https://docs.ollama.com/context-length), o padrão depende da VRAM disponível (4k tokens abaixo de 24
+- **Fila e carga:** segundo o [FAQ do Ollama](https://docs.ollama.com/faq), um servidor ocupado coloca as requisições em fila e responde com um erro 503 (overloaded) quando o limite da fila é atingido (512 por padrão); nos backends diferentes de MLX no Metal, cada modelo processa por padrão uma requis
+- **Formato de saída:** o mesmo desenvolvedor relata que um modelo local pequeno às vezes embrulhava o JSON pedido em texto adicional e que o roteador passava para a nuvem após duas falhas de análise, porque uma segunda tentativa local era mais lenta do que uma única chamada à nuvem. Valide a estrutur
+- Decidir quais requisições podem sair da sua máquina
+- <strong>O código de roteamento só consegue aplicar uma política de dados que já existe.</strong> Defina primeiro a política e escolha depois o padrão.
+- **Três grupos:** nuvem permitida, nuvem não permitida e caso a caso, com uma pessoa designada que decide. Envie o terceiro grupo para o lado local até essa pessoa decidir.
+- **Marque pela origem dos dados, não por palavras-chave:** um desenvolvedor [escreve](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) que rotear por palavras como «bank» ou «password» era fácil de contornar, que os dados sensíveis já estavam no prompt 
+- **Marcadores de posição como meio-termo:** o [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 de novembro de 2026, lido em 23 de dezembro de 2026) descreve um produto de um fornecedor que substitui nomes e organizações por rótulos como «Person
+- **Mantenha a nuvem para o trabalho geral:** um guia de TI corporativa em [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) cita como erro comum levar todo o trabalho para infraestrutura própria, porque o conforto cai e a equipe recorre a ferramentas não aprovadas (lido e
+- Como esta página foi elaborada
+- **A PromptQuorum não executou as ferramentas e os roteadores citados nesta página.** Os padrões de roteamento resumem práticas comuns; as afirmações de fornecedores e desenvolvedores são atribuídas e foram lidas em 23 de dezembro de 2026.
+- **Documentação:** [comprimento de contexto do Ollama](https://docs.ollama.com/context-length) e [FAQ](https://docs.ollama.com/faq), [compatibilidade OpenAI do Ollama](https://docs.ollama.com/api/openai-compatibility), [roteador do LiteLLM](https://docs.litellm.ai/docs/routing) e [Novita AI](https://
+- **Contribuições de terceiros, citadas como publicadas:** duas publicações de desenvolvedores no DEV Community, uma reportagem do Computerwoche sobre um produto de um fornecedor e um guia da Hatenabase. A PromptQuorum não reproduziu os resultados deles.
+- **Fora do escopo:** preços, velocidade e qualidade de modelos locais ou serviços de nuvem; consulte as páginas dos provedores antes de decidir.
+- **Exemplos:** o número de 95% acima é uma ilustração, não uma medição.
+- Como evito problemas de janela de contexto ao rotear entre modelos locais e na nuvem?
+- Compare a contagem de tokens de cada requisição com o tamanho de contexto para o qual o servidor local está realmente configurado, e não com o que o modelo suporta. Segundo a documentação do Ollama (lida em 23 de dezembro de 2026), o padrão depende da VRAM, 4k tokens abaixo de 24 GiB, e agentes e fe
+- Prompts sensíveis devem rodar localmente ou em um LLM gerenciado na nuvem?
+- É uma decisão de política, não um padrão técnico. Quando uma política ou um contrato exclui o processamento externo, essas requisições ficam locais e falham em vez de recorrer à nuvem. Quando a nuvem é permitida, um modelo gerenciado pode cuidar delas. Classifique primeiro as cargas em «nuvem permit
+- O que pode rotear requisições entre um servidor local e uma API na nuvem?
+- Uma camada de gateway ou roteador entre a aplicação e os dois backends. A documentação do roteador do LiteLLM descreve novas tentativas, períodos de espera, timeouts e fallbacks entre vários provedores, e a documentação do Ollama descreve um subconjunto da API da OpenAI, de modo que o código de clie
+- Vale a pena uma configuração híbrida para um desenvolvedor sozinho?
+- Depende de quão irregular é a demanda. Se um modelo local cobre quase tudo e o modelo maior é necessário raramente, um simples fallback local primeiro para uma API na nuvem costuma bastar; um roteador com monitoramento de fila só compensa quando dados reais de tráfego mostram que ajudaria. Se o uso 
+- <strong>تكون الاستراتيجية الهجينة المحلية-السحابية منطقية عندما يكون الطلب متقطعًا: شغّل نموذجًا افتراضيًا محليًا للاستخدام اليومي، وانتقل إلى GPU سحابي مستأجر فقط عند الحاجة العرضية لنماذج أكبر أو مهام دفعية تتجاوز قدرة أجهزتك المحلية.</strong>
+- حدّد أي الطلبات يجوز أن تغادر جهازك قبل اختيار نمط التوجيه: صنّف أعباء العمل إلى «السحابة مسموحة» و«السحابة غير مسموحة» و«حالة بحالة»
+- افحص الجانب المحلي أولًا: حجم السياق في الخادم المحلي وقائمة انتظار الطلبات وصيغة المخرجات تحدد ما يمكن أن يبقى محليًا
+- بالنسبة إلى الجانب السحابي في الإعداد الهجين، قارن بين [مزوّدي GPU السحابية وواجهات API](/ar/power-local-llm/best-cloud-gpu-providers)؛ وتتناول [مراجعة Novita AI](/ar/power-local-llm/novita-ai-review) مزوّدًا تصف [وثائقه](https://docs.novita.ai/) (قُرئت في 23 ديسمبر 2026) واجهات API للنماذج وسحابة G
+- حدود الجانب المحلي التي تفحصها قبل التوجيه
+- <strong>لا تعمل قاعدة التوجيه إلا إذا عرفت ما يستطيع الخادم المحلي معالجته فعلًا.</strong> ثلاثة حدود تسبب معظم المفاجآت.
+- **حجم السياق:** يعمل الخادم المحلي بحجم سياق مضبوط قد يكون أصغر من الحجم الذي يدعمه النموذج. وفق [وثائق طول السياق في Ollama](https://docs.ollama.com/context-length)، تعتمد القيمة الافتراضية على ذاكرة VRAM المتاحة (4k رمز أقل من 24 GiB)، ويجب ضبط الوكلاء وأدوات البرمجة على 64,000 رمز على الأقل (قُرئ
+- **قائمة الانتظار والحمل:** وفق [الأسئلة الشائعة في Ollama](https://docs.ollama.com/faq)، يضع الخادم المشغول الطلبات في قائمة انتظار ويردّ بخطأ 503 (overloaded) عند بلوغ حد القائمة (512 افتراضيًا)؛ وعلى الواجهات الخلفية غير MLX على Metal يعالج كل نموذج افتراضيًا طلبًا واحدًا في كل مرة ما لم يُرفع OLL
+- **صيغة المخرجات:** يذكر المطور نفسه أن نموذجًا محليًا صغيرًا كان يغلّف أحيانًا JSON المطلوب بنص إضافي، وأن الموجّه كان ينتقل إلى السحابة بعد محاولتي تحليل فاشلتين لأن إعادة المحاولة محليًا مرة ثانية كانت أبطأ من استدعاء سحابي واحد. تحقق من بنية كل إجابة محلية وضع حدًا لعدد المحاولات المحلية المعادة.
+- تحديد الطلبات التي يجوز أن تغادر جهازك
+- <strong>لا يستطيع كود التوجيه فرض إلا سياسة بيانات موجودة بالفعل.</strong> حدّد السياسة أولًا ثم اختر النمط.
+- **ثلاث مجموعات:** السحابة مسموحة، والسحابة غير مسموحة، وحالة بحالة مع شخص مسمّى يقرر. وجّه المجموعة الثالثة إلى الجانب المحلي إلى أن يقرر هذا الشخص.
+- **ضع الوسوم حسب مصدر البيانات لا حسب الكلمات المفتاحية:** يكتب [أحد المطورين](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) أن التوجيه بحسب كلمات مثل «bank» أو «password» كان سهل التجاوز، وأن البيانات الحساسة كانت موجودة في الموجّه (prompt) قبل تنفي
+- **العناصر النائبة كحل وسط:** تصف [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 نوفمبر 2026، قُرئ في 23 ديسمبر 2026) منتجًا لشركة يستبدل الأسماء والمؤسسات بتسميات مثل «Person 1» قبل إرسال الموجّه إلى نموذج سحابي، ثم يعيدها محليًا؛ وبحسب الشر
+- **أبقِ السحابة للعمل العام:** يذكر دليل لتقنية معلومات المؤسسات على [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) أن نقل كل العمل إلى بنية محلية خطأ شائع، لأن الراحة تنخفض ويلجأ الموظفون إلى أدوات غير معتمدة (قُرئ في 23 ديسمبر 2026). وجّه إلى الجانب المحلي فقط أعباء 
+- **لم تشغّل PromptQuorum الأدوات والموجّهات المذكورة في هذه الصفحة.** أنماط التوجيه ملخص للممارسة الشائعة؛ وأقوال الشركات والمطورين منسوبة إلى أصحابها وقُرئت في 23 ديسمبر 2026.
+- **الوثائق:** [طول السياق في Ollama](https://docs.ollama.com/context-length) و[الأسئلة الشائعة](https://docs.ollama.com/faq)، و[توافق Ollama مع OpenAI](https://docs.ollama.com/api/openai-compatibility)، و[موجّه LiteLLM](https://docs.litellm.ai/docs/routing)، و[Novita AI](https://docs.novita.ai/).
+- **مواد من أطراف ثالثة، تُذكر كما نُشرت:** منشوران لمطورين أفراد على DEV Community، وتقرير من Computerwoche عن منتج لشركة، ودليل من Hatenabase. لم تعيد PromptQuorum إنتاج نتائجها.
+- **خارج النطاق:** أسعار النماذج المحلية أو الخدمات السحابية وسرعتها وجودتها؛ راجع صفحات المزودين قبل القرار.
+- **أمثلة:** الرقم 95% أعلاه توضيح وليس قياسًا.
+- كيف أتجنب مشكلات نافذة السياق عند التوجيه بين النماذج المحلية والسحابية؟
+- قارن عدد الرموز في كل طلب بحجم السياق الذي ضُبط عليه الخادم المحلي فعلًا، لا بالحجم الذي يدعمه النموذج. وفق وثائق Ollama (قُرئت في 23 ديسمبر 2026) تعتمد القيمة الافتراضية على VRAM، وهي 4k رمز أقل من 24 GiB، ويجب ضبط الوكلاء وأدوات البرمجة على 64,000 رمز على الأقل. وجّه إلى السحابة الطلبات التي لا تت
+- هل تُشغَّل الموجّهات الحساسة محليًا أم في نموذج LLM سحابي مُدار؟
+- هذا قرار سياسة وليس إعدادًا تقنيًا افتراضيًا. حيث تستبعد سياسة أو عقد المعالجة الخارجية، تبقى هذه الطلبات محلية وتفشل بدل التحويل إلى السحابة. وحيث تكون السحابة مسموحة، يمكن لنموذج مُدار التعامل معها. صنّف أعباء العمل أولًا إلى «السحابة مسموحة» و«السحابة غير مسموحة» و«حالة بحالة». لا تقدم PromptQuor
+- ما الذي يمكنه توجيه الطلبات بين خادم محلي وواجهة API سحابية؟
+- طبقة بوابة أو موجّه بين التطبيق والواجهتين الخلفيتين. تصف وثائق موجّه LiteLLM إعادة المحاولة وفترات التهدئة والمهل والتحويل الاحتياطي عبر عدة مزودين، وتصف وثائق Ollama مجموعة جزئية من واجهة OpenAI API، ولذلك يمكن لكود عميل مكتوب لواجهة OpenAI API أن يخاطب نقطة نهاية محلية (قُرئت الوثيقتان في 23 ديسم
+- هل يستحق إعداد هجين العناء لمطور فرد؟
+- يعتمد ذلك على مدى تفاوت الطلب. إذا كان نموذج محلي واحد يغطي كل شيء تقريبًا ولا يُحتاج إلى النموذج الأكبر إلا نادرًا، فعادة يكفي تحويل احتياطي بسيط إلى واجهة API سحابية مع أولوية للمحلي؛ ولا يستحق موجّه بمراقبة قائمة الانتظار بناءه إلا عندما تُظهر بيانات حركة فعلية أنه سيفيد. وإذا كان الاستخدام ثابتً
+- <strong>하이브리드 로컬-클라우드 전략은 워크로드가 불규칙한 수요를 보일 때 의미가 있습니다. 일상적인 용도로는 기본 모델을 로컬에서 실행하고, 로컬 하드웨어를 초과하는 더 큰 모델이나 배치 작업이 가끔 필요할 때만 임대한 클라우드 GPU로 확장합니다.</strong>
+- 라우팅 방식을 고르기 전에 어떤 요청이 내 컴퓨터 밖으로 나가도 되는지 정하십시오. 워크로드를 「클라우드 허용」, 「클라우드 불허」, 「건별 판단」으로 나눕니다
+- 먼저 로컬 쪽을 살펴보십시오. 로컬 서버의 컨텍스트 크기, 요청 큐, 출력 형식이 로컬에 남길 수 있는 범위를 좌우합니다
+- 하이브리드 구성의 클라우드 쪽에서는 [클라우드 GPU 및 API 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 비교해 보십시오. [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)에서는 [문서](https://docs.novita.ai/)(2026년 12월 23일에 읽은 내용)가 모델 API와 GPU 클라우드를 설명하는 한 제공업체를 다룹니다. PromptQuorum는 이 서비스를 시험하지 않았습니다.
+- <strong>라우팅 규칙은 로컬 서버가 실제로 무엇을 처리할 수 있는지 알아야 제대로 작동합니다.</strong> 대부분의 뜻밖의 문제는 다음 세 가지 한계에서 나옵니다.
+- **컨텍스트 크기:** 로컬 서버는 설정된 컨텍스트 크기로 실행되며, 이는 모델이 지원하는 크기보다 작을 수 있습니다. [Ollama 컨텍스트 길이 문서](https://docs.ollama.com/context-length)에 따르면 기본값은 사용 가능한 VRAM에 따라 달라지며(24GiB 미만에서는 4k 토큰), 에이전트와 코딩 도구에는 최소 64,000 토큰을 설정해야 합니다(2026년 12월 23일에 읽은 내용). 한 개발자는 할당된 컨텍스트보다 긴 요청이 아무 오류 없이 잘렸다고 [보고합니다](https://dev.to/l
+- **큐와 부하:** [Ollama FAQ](https://docs.ollama.com/faq)에 따르면 바쁜 서버는 요청을 큐에 넣고, 큐 한도(기본 512)에 도달하면 503(overloaded) 오류로 응답합니다. 또한 MLX on Metal 이외의 백엔드에서는 OLLAMA_NUM_PARALLEL을 높이지 않는 한 각 모델이 기본적으로 한 번에 요청 하나를 처리합니다(2026년 12월 23일에 읽은 내용). 같은 개발자는 p95 지연 시간이 한도를 넘으면 모든 트래픽을 클라우드로 보내는 서킷 브레이커를 라우팅 분류기와 분리해 두
+- **출력 형식:** 같은 개발자는 작은 로컬 모델이 요청한 JSON을 불필요한 문장으로 감싸는 경우가 있었고, 로컬에서 한 번 더 재시도하는 것이 클라우드를 한 번 호출하는 것보다 느렸기 때문에 라우터가 파싱 실패 두 번 뒤에 클라우드로 전환했다고 보고합니다. 로컬 응답의 구조를 모두 검증하고, 로컬 재시도 횟수에 상한을 두십시오.
+- <strong>라우팅 코드가 강제할 수 있는 것은 이미 존재하는 데이터 정책뿐입니다.</strong> 먼저 정책을 정한 다음 방식을 고르십시오.
+- **세 그룹:** 클라우드 허용, 클라우드 불허, 그리고 결정할 담당자를 정해 둔 건별 판단입니다. 담당자가 결정할 때까지 세 번째 그룹은 로컬 쪽으로 보내십시오.
+- **키워드가 아니라 데이터 출처로 태그를 붙이십시오:** 한 개발자는 「bank」나 「password」 같은 단어로 라우팅하면 쉽게 우회되고, 라우팅 결정이 실행되기 전에 이미 민감한 데이터가 프롬프트에 들어 있었으며, 로컬 노드의 타임아웃이 클라우드 API로의 폴백을 일으켰다고 [썼습니다](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166). 소개된 해결책은 민감한 데이터 출처의 요청을 클라우드 폴백 없이 로컬
+- **자리표시자라는 중간 방법:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)(2026년 11월 19일 기사, 2026년 12월 23일에 읽은 내용)는 프롬프트를 클라우드 모델로 보내기 전에 이름과 조직을 「Person 1」 같은 표시로 바꾸고 나중에 로컬에서 원래대로 복원하는 업체 제품을 소개합니다. 업체에 따르면 정책이 요구할 때는 요청 전체를 로컬에서 처리할 수도 있습니다. PromptQuo
+- **일반 업무에는 클라우드를 남기십시오:** [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/)의 기업 IT 가이드는 모든 업무를 온프레미스로 옮기는 것을 흔한 실수로 꼽는데, 편의성이 떨어져 직원이 승인되지 않은 도구로 옮겨 가기 때문입니다(2026년 12월 23일에 읽은 내용). 로컬 쪽으로는 그것이 필요한 워크로드만 보내십시오.
+- **PromptQuorum는 이 페이지에 나오는 도구와 라우터를 실행하지 않았습니다.** 라우팅 방식은 일반적인 실무를 요약한 것이며, 업체와 개발자의 발언은 출처를 밝혔고 2026년 12월 23일에 읽은 내용입니다.
+- **문서:** [Ollama 컨텍스트 길이](https://docs.ollama.com/context-length)와 [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI 호환성](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing), [Novita AI](https://docs.novita.ai/).
+- **제3자 자료(게시된 그대로 인용):** 개인 개발자의 DEV Community 글 2건, 업체 제품에 대한 Computerwoche 기사, Hatenabase 가이드, 요즘IT 기사. PromptQuorum는 이들의 결과를 재현하지 않았습니다.
+- **다루지 않은 것:** 로컬 모델이나 클라우드 서비스의 가격, 속도, 품질입니다. 결정하기 전에 각 제공업체의 페이지를 살펴보십시오.
+- **예시:** 위의 95%라는 수치는 예시이며 측정값이 아닙니다.
+- 로컬 모델과 클라우드 모델 사이를 라우팅할 때 컨텍스트 윈도우 문제를 어떻게 피합니까?
+- 각 요청의 토큰 수를 모델이 지원하는 크기가 아니라 로컬 서버가 실제로 설정된 컨텍스트 크기와 비교하십시오. Ollama 문서(2026년 12월 23일에 읽은 내용)에 따르면 기본값은 VRAM에 따라 달라지며 24GiB 미만에서는 4k 토큰이고, 에이전트와 코딩 도구에는 최소 64,000 토큰을 설정해야 합니다. 맞지 않는 요청은 클라우드로 보내거나 메모리가 허용하면 로컬 설정을 높이고, 라우팅 결정마다 토큰 수를 기록하십시오.
+- 민감한 프롬프트는 로컬에서 실행해야 합니까, 관리형 클라우드 LLM에서 실행해야 합니까?
+- 이는 기술적 기본값이 아니라 정책에 관한 결정입니다. 정책이나 계약이 외부 처리를 허용하지 않는다면 해당 요청은 로컬에 두고, 클라우드로 폴백하지 말고 실패하게 하십시오. 클라우드가 허용된다면 관리형 모델이 처리할 수 있습니다. 먼저 워크로드를 「클라우드 허용」, 「클라우드 불허」, 「건별 판단」으로 나누십시오. PromptQuorum는 법률 자문을 하지 않으므로 각자의 의무를 직접 살펴보십시오.
+- 로컬 서버와 클라우드 API 사이에서 요청을 라우팅하는 데 무엇을 쓸 수 있습니까?
+- 애플리케이션과 두 백엔드 사이에 두는 게이트웨이 또는 라우터 계층입니다. LiteLLM Router 문서는 여러 제공업체에 걸친 재시도, 쿨다운, 타임아웃, 폴백을 설명하고, Ollama 문서는 OpenAI API의 일부를 지원한다고 설명하므로, OpenAI API용으로 작성한 클라이언트 코드로 로컬 엔드포인트를 호출할 수 있습니다(두 문서 모두 2026년 12월 23일에 읽은 내용이며 PromptQuorum는 이 도구들을 시험하지 않았습니다).
+- 개인 개발자에게도 하이브리드 구성은 가치가 있습니까?
+- 수요가 얼마나 불규칙한지에 달려 있습니다. 로컬 모델 하나로 거의 다 처리되고 더 큰 모델이 드물게만 필요하다면, 로컬 우선에 클라우드 API 폴백을 두는 단순한 구성으로 대개 충분하며, 큐를 모니터링하는 라우터는 실제 트래픽 데이터가 도움이 된다고 보여 줄 때 만들 가치가 있습니다. 사용량이 일정하다면 단일 환경이 더 단순합니다.

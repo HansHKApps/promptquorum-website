@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -136341,6 +136341,608 @@
       "impressions": 820,
       "clicks": 2,
       "ctr": 0.0024390243902439024,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4bd2239f-1717-4314-a3f9-8d7dc83c8ed7",
+    "slug": "power-local-llm/aqbot-review",
+    "date": "2026-12-23T16:08:14.811Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "AQBot is an open-source desktop AI client with agents, MCP, document chat and a local API gateway for macOS, Windows and Linux. What is confirmed.",
+        "new": "AQBot is an open-source desktop AI client with agents, MCP, document chat and a local API gateway for macOS, Windows and Linux. What the maker states."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "AQBot ist ein quelloffener Desktop-KI-Client mit Agenten, MCP, Dokumenten-Chat und lokalem API-Gateway für macOS, Windows und Linux. Was belegt ist.",
+        "new": "AQBot ist ein quelloffener Desktop-KI-Client mit Agenten, MCP, Dokumenten-Chat und lokalem API-Gateway für macOS, Windows, Linux. Laut Hersteller."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "AQBot est un client IA de bureau open source avec agents, MCP, discussion sur documents et passerelle API locale. Ce qui est confirmé, ou non.",
+        "new": "AQBot est un client IA de bureau open source avec agents, MCP, discussion sur documents et passerelle API locale. Ce que l’éditeur indique, sans test."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "AQBot es un cliente de IA de escritorio de código abierto con agentes, MCP, chat con documentos y pasarela API local. Qué está confirmado y qué no.",
+        "new": "AQBot es un cliente de IA de escritorio de código abierto con agentes, MCP, chat con documentos y pasarela API local. Lo que indica el desarrollador."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O AQBot é um cliente de IA para desktop de código aberto com agentes, MCP, chat com documentos e gateway de API local. O que está confirmado.",
+        "new": "O AQBot é um cliente de IA para desktop de código aberto com agentes, MCP, chat com documentos e gateway de API local. O que o desenvolvedor informa."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "AQBotは、エージェント、MCP、ドキュメントチャット、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアントです。確認できたことと、できなかったことをまとめました。",
+        "new": "AQBotは、エージェント、MCP、ドキュメントチャット、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアントです。開発元の説明と、確認できなかったことをまとめました。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AQBot 是支持 macOS、Windows 和 Linux 的开源桌面 AI 客户端，带智能体、MCP、文档对话和本地 API 网关。已确认和未确认的内容一览。",
+        "new": "AQBot 是支持 macOS、Windows 和 Linux 的开源桌面 AI 客户端，带智能体、MCP、文档对话和本地 API 网关。开发者的说明与未核实的内容一览。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "AQBot은 에이전트, MCP, 문서 채팅, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트입니다. 확인된 내용과 확인되지 않은 내용을 정리했습니다.",
+        "new": "AQBot은 에이전트, MCP, 문서 채팅, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트입니다. 개발사의 설명과 확인하지 못한 내용을 정리했습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "AQBot عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع وكلاء وMCP ودردشة مع المستندات وبوابة API محلية. ما الذي تأكد وما الذي لم يتأكد.",
+        "new": "AQBot عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع وكلاء وMCP ودردشة مع المستندات وبوابة API محلية. ما يقوله المطوّر وما لم يتأكد."
+      }
+    ],
+    "reason": "Refresh: meta descriptions now attribute to the maker (was 'what is confirmed'); no GSC data beyond brand queries",
+    "queries": [
+      "aqbot",
+      "abqtbot",
+      "aq bot"
+    ],
+    "baseline": {
+      "position": 9.3,
+      "impressions": 225,
+      "clicks": 2,
+      "ctr": 0.008888888888888889,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "23175a2d-0013-44de-b130-ae36249aa76d",
+    "slug": "power-local-llm/fablecut-review",
+    "date": "2026-12-23T16:05:03.136Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "FableCut Review: AI-Agent-Driven Video Editor",
+        "new": "FableCut Review: Browser Video Editor for AI Agents"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "FableCut is a free, open-source browser video editor that AI agents can drive over MCP or REST, editing one project.json timeline while clips stay on your disk.",
+        "new": "FableCut review: a browser video editor with one project.json timeline that AI agents edit over MCP or REST. Version 1.24.0, MIT license per its site."
+      },
+      {
+        "field": "de.title",
+        "old": "FableCut Review: Der Browser-Videoeditor, den KI-Agenten steuern können",
+        "new": "FableCut Rezension: Der Browser-Videoeditor, den KI-Agenten steuern können"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "FableCut Review: KI-Agent-gesteuerter Videoeditor",
+        "new": "FableCut Rezension: Browser-Videoeditor für KI-Agenten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "FableCut ist ein kostenloser, quelloffener Browser-Videoeditor, den KI-Agenten über MCP oder REST steuern können, mit einer project.json-Timeline, während Clips auf Ihrer Festplatte bleiben.",
+        "new": "FableCut Rezension: Browser-Videoeditor, dessen project.json-Timeline KI-Agenten über MCP oder REST bearbeiten. Version 1.24.0, laut Website MIT-Lizenz."
+      },
+      {
+        "field": "fr.title",
+        "old": "FableCut : l\\'éditeur vidéo dans le navigateur que des agents IA peuvent piloter",
+        "new": "Avis sur FableCut : l\\'éditeur vidéo dans le navigateur que des agents IA peuvent piloter"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "FableCut : éditeur vidéo piloté par un agent IA",
+        "new": "Avis sur FableCut : éditeur vidéo pour agents IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "FableCut est un éditeur vidéo gratuit et open source dans le navigateur, piloté par des agents IA via MCP ou REST, avec une timeline project.json et des clips qui restent sur votre disque.",
+        "new": "Avis sur FableCut : éditeur vidéo web dont la timeline project.json se pilote par agent IA via MCP ou REST. Version 1.24.0, licence MIT selon le site."
+      },
+      {
+        "field": "es.title",
+        "old": "FableCut: el editor de vídeo en el navegador que pueden manejar agentes de IA",
+        "new": "Reseña de FableCut: el editor de vídeo en el navegador que pueden manejar agentes de IA"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "FableCut: editor de vídeo guiado por un agente de IA",
+        "new": "Reseña de FableCut: editor de vídeo para agentes IA"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "FableCut es un editor de vídeo gratuito y de código abierto en el navegador que los agentes de IA pueden manejar vía MCP o REST, con una línea de tiempo project.json y clips en tu disco.",
+        "new": "Reseña de FableCut: editor de vídeo en el navegador con línea de tiempo project.json que editan agentes de IA por MCP o REST. Versión 1.24.0, licencia MIT."
+      },
+      {
+        "field": "pt.title",
+        "old": "FableCut: o editor de vídeo no navegador que agentes de IA podem controlar",
+        "new": "Análise do FableCut: o editor de vídeo no navegador que agentes de IA podem controlar"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "FableCut: editor de vídeo controlado por agente de IA",
+        "new": "Análise do FableCut: editor de vídeo para agentes de IA"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "FableCut é um editor de vídeo gratuito e de código aberto no navegador que agentes de IA podem controlar via MCP ou REST, com uma linha do tempo project.json e clipes no seu disco.",
+        "new": "Análise do FableCut: editor de vídeo no navegador com linha do tempo project.json que agentes de IA editam por MCP ou REST. Versão 1.24.0, licença MIT."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "FableCutレビュー：AIエージェント駆動の動画エディタ",
+        "new": "FableCutレビュー：AIエージェント向け動画エディタ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "FableCutは無料・オープンソースのブラウザ動画エディタで、AIエージェントがMCPやRESTで操作でき、project.jsonタイムラインを編集してもクリップは自分のディスクに残ります。",
+        "new": "FableCutレビュー：AIエージェントがMCPやRESTでproject.jsonタイムラインを編集できるブラウザ動画エディタ。バージョン1.24.0、公式サイトによるとMITライセンス。"
+      },
+      {
+        "field": "zh.title",
+        "old": "FableCut 评测：AI 智能体可驱动的浏览器视频编辑器",
+        "new": "FableCut 点评：AI 智能体可驱动的浏览器视频编辑器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "FableCut 评测：AI 智能体驱动的视频编辑器",
+        "new": "FableCut 点评：AI 智能体驱动的视频编辑器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "FableCut 是一款免费开源的浏览器视频编辑器，AI 智能体可通过 MCP 或 REST 驱动，编辑 project.json 时间线时剪辑文件始终保留在你自己的磁盘上。",
+        "new": "FableCut 点评：浏览器视频编辑器，AI 智能体可通过 MCP 或 REST 编辑 project.json 时间线。版本 1.24.0，据官网采用 MIT 许可证。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة FableCut: محرر فيديو يقوده وكيل ذكاء اصطناعي",
+        "new": "مراجعة FableCut: محرر فيديو بالمتصفح لوكلاء الذكاء"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "FableCut محرر فيديو مجاني ومفتوح المصدر في المتصفح يمكن لوكلاء الذكاء الاصطناعي التحكم فيه عبر MCP أو REST، مع خط زمني project.json بينما تبقى الملفات على قرصك.",
+        "new": "مراجعة FableCut: محرر فيديو في المتصفح يعدّل وكلاء الذكاء الاصطناعي خطه الزمني project.json عبر MCP أو REST. الإصدار 1.24.0 ورخصة MIT بحسب موقعه."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "FableCut 리뷰: AI 에이전트 기반 영상 편집기",
+        "new": "FableCut 리뷰: AI 에이전트용 브라우저 영상 편집기"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "FableCut은 AI 에이전트가 MCP나 REST로 조작할 수 있는 무료 오픈소스 브라우저 영상 편집기로, project.json 타임라인을 편집해도 클립은 본인 디스크에 그대로 남습니다.",
+        "new": "FableCut 리뷰: AI 에이전트가 MCP나 REST로 project.json 타임라인을 편집하는 브라우저 영상 편집기. 버전 1.24.0, 공식 사이트 기준 MIT 라이선스."
+      }
+    ],
+    "reason": "Batch 6 refresh: titles and meta rewritten with read-form attribution, version 1.24.0, query coverage for fable cut",
+    "queries": [
+      "fablecut",
+      "fable cut"
+    ],
+    "baseline": {
+      "position": 12.94,
+      "impressions": 194,
+      "clicks": 1,
+      "ctr": 0.005154639175257732,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "09ff3467-276d-4a40-bccb-5d318725fdbb",
+    "slug": "power-local-llm/browser-use-review",
+    "date": "2026-12-23T16:16:50.327Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Browser Use Review: Open-Source Browser Agent, Pricing",
+        "new": "Browser Use Review: Pricing, Python Library, Open Source"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Browser Use is an MIT-licensed Python library and CLI that lets an AI model drive a browser. Local or hosted models, cloud pricing, privacy; untested.",
+        "new": "Browser Use is a Python library and CLI that lets an AI model drive a browser. MIT license per its README, cloud pricing, privacy and limits. Untested."
+      },
+      {
+        "field": "de.title",
+        "old": "Browser Use im Test: Open-Source-KI-Browser-Agent für Python",
+        "new": "Browser Use Rezension: Open-Source-KI-Browser-Agent für Python"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Browser Use Rezension: Open-Source-Browser-Agent, Preise",
+        "new": "Browser Use Rezension: Preise, Python-Bibliothek, Kosten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Browser Use: MIT-lizenzierte Python-Bibliothek und CLI, mit der ein KI-Modell einen Browser steuert. Lokale oder gehostete Modelle, Preise, Datenschutz.",
+        "new": "Was ist Browser Use? Python-Bibliothek und CLI, mit der ein KI-Modell einen Browser steuert. Lizenz laut README MIT, Cloud-Kosten, Datenschutz. Ungetestet."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Análisis de Browser Use: agente de navegador y precios",
+        "new": "Análisis de Browser Use: precios, Python y código abierto"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Browser Use es una biblioteca de Python y CLI con licencia MIT para que una IA controle un navegador. Modelos locales o alojados, precios y privacidad.",
+        "new": "Browser Use: biblioteca de Python y CLI para que una IA maneje un navegador. Licencia MIT según el README, precios de la nube, privacidad. Sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Browser Use : agent de navigateur IA open source pour Python",
+        "new": "Avis sur Browser Use : agent de navigateur IA open source pour Python"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Browser Use : agent de navigateur open source",
+        "new": "Avis sur Browser Use : tarifs, Python et open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Browser Use : bibliothèque Python et CLI sous licence MIT pour piloter un navigateur avec une IA. Modèles locaux ou hébergés, tarifs, confidentialité.",
+        "new": "Browser Use : bibliothèque Python et CLI pour piloter un navigateur avec une IA. Licence MIT selon le README, tarifs du cloud, confidentialité. Non testé."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Browser Use レビュー：ブラウザエージェントと料金",
+        "new": "Browser Use レビュー：料金とPython・OSS"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Browser UseはAIモデルにブラウザを操作させるMITライセンスのPythonライブラリ兼CLIです。ローカル／ホスト型モデル、クラウド料金、プライバシーを整理。未検証。",
+        "new": "Browser UseはAIモデルにブラウザを操作させるPythonライブラリ兼CLIです。READMEによるMITライセンス、クラウド料金、プライバシー、制約を整理。未テスト。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Browser Use: agente de navegador e preços",
+        "new": "Análise do Browser Use: preços, Python, código aberto"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Browser Use é uma biblioteca Python e CLI com licença MIT para um modelo de IA controlar um navegador. Modelos locais ou hospedados, preços, privacidade.",
+        "new": "Browser Use: biblioteca Python e CLI para uma IA controlar um navegador. Licença MIT segundo o README, preços da nuvem, privacidade. Não testado."
+      },
+      {
+        "field": "zh.title",
+        "old": "Browser Use 评测：面向 Python 的开源 AI 浏览器智能体",
+        "new": "Browser Use 点评：面向 Python 的开源 AI 浏览器智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Browser Use 评测：开源浏览器智能体与价格",
+        "new": "Browser Use 点评：价格、Python 库与开源"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Browser Use 是采用 MIT 许可证的 Python 库和命令行工具，可让 AI 模型驱动浏览器。本地或托管模型、云端价格、隐私情况；未经测试。",
+        "new": "Browser Use 是让 AI 模型驱动浏览器的 Python 库和命令行工具。据 README 为 MIT 许可证，含云端价格、隐私和局限；未经测试。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Browser Use: وكيل متصفح مفتوح المصدر والأسعار",
+        "new": "مراجعة Browser Use: الأسعار وPython والمصدر المفتوح"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Browser Use مكتبة Python وأداة CLI برخصة MIT تتيح لنموذج ذكاء اصطناعي تشغيل متصفح. نماذج محلية أو مستضافة، أسعار السحابة، الخصوصية؛ دون اختبار.",
+        "new": "Browser Use مكتبة Python وأداة CLI تتيح لنموذج ذكاء اصطناعي تشغيل متصفح. رخصة MIT وفق README وأسعار السحابة والخصوصية والحدود؛ دون اختبار."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Browser Use 리뷰: 오픈소스 브라우저 에이전트와 가격",
+        "new": "Browser Use 리뷰: 가격, Python 라이브러리, 오픈소스"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Browser Use는 AI 모델이 브라우저를 조작하게 하는 MIT 라이선스 Python 라이브러리이자 CLI입니다. 로컬·호스팅 모델, 클라우드 요금, 개인정보. 미검증.",
+        "new": "Browser Use는 AI 모델이 브라우저를 조작하게 하는 Python 라이브러리이자 CLI입니다. README상 MIT 라이선스, 클라우드 가격, 개인정보, 한계. 미테스트."
+      }
+    ],
+    "reason": "Refresh for 1.0.12: pricing, Python, open source terms in seoTitle, attributed descriptions, de/fr/zh titles renamed to untested wording",
+    "queries": [
+      "browser use",
+      "browser use pricing",
+      "browser use free",
+      "browser use python",
+      "browser use cost",
+      "browser use github"
+    ],
+    "baseline": {
+      "position": 14.9,
+      "impressions": 566,
+      "clicks": 1,
+      "ctr": 0.0017667844522968198,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "30001e45-9c27-4bbd-a11d-6f5fcbe3d769",
+    "slug": "power-local-llm/enterprise-rag-vector-database-deployment-guide",
+    "date": "2026-12-23T16:27:08.208Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Enterprise Vector DB: Self-Hosted vs Managed (2026)",
+        "new": "Enterprise Vector DB: Self-Hosted vs Managed, SSO (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Self-hosted vs managed vector database for enterprise RAG: SLA and SSO tiers by vendor, multi-tenant isolation, migration and a procurement checklist.",
+        "new": "Which vector database plans list SSO, audit logs, private networking and SLA, plus self-hosted vs managed, tenant isolation and a procurement checklist."
+      }
+    ],
+    "reason": "EN seoTitle and metaDescription rewritten to name SSO, audit logs, private networking and SLA (GSC: top queries on SSO and audit logging, 1250 impressions, 0 clicks); no non-EN meta change",
+    "queries": [
+      "vector databases with enterprise sso and audit logging",
+      "managed vs self-hosted vector database: which should i pick?",
+      "when should i self-host a vector database instead of using a managed one?",
+      "vector database self-hosted vs cloud deployment options",
+      "enterprise vector database"
+    ],
+    "baseline": {
+      "position": 14.43,
+      "impressions": 1250,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ef5ee2f5-7491-41f2-b5a1-d6cc1af569e3",
+    "slug": "power-local-llm/pixafind-review",
+    "date": "2026-12-23T16:44:45.201Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "PixaFind Rezension: Dateien und Fotos nach Bedeutung suchen",
+        "new": "PixaFind Rezension: Dateien & Fotos nach Bedeutung suchen"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "PixaFind Rezension: KI-Suche nach Bedeutung für Dateien und Fotos auf Windows, Mac, Linux, laut Hersteller lokal. Gratis-Tarif, Preise, Datenschutz, Grenzen.",
+        "new": "PixaFind Rezension: KI-Suche nach Bedeutung für Dateien und Fotos auf Windows, Mac, Linux, laut Hersteller lokal. Gratis-Tarif, Preise, Datenschutz."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de PixaFind : recherche IA locale pour vos fichiers et photos",
+        "new": "Avis sur PixaFind : recherche IA locale pour vos fichiers et photos"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de PixaFind : chercher fichiers et photos par le sens",
+        "new": "Avis sur PixaFind : trouver fichiers et photos par le sens"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de PixaFind : recherche IA de fichiers et photos par le sens pour Windows, Mac, Linux, modèles sur votre PC selon l'éditeur. Offre gratuite, tarifs, limites.",
+        "new": "Avis sur PixaFind : recherche IA de fichiers et photos par le sens sur Windows, Mac, Linux ; modèles sur votre PC selon l\\'éditeur. Gratuit, prix."
+      },
+      {
+        "field": "zh.title",
+        "old": "PixaFind评测：按含义搜索文件和照片的本地AI工具",
+        "new": "PixaFind点评：按含义搜索文件和照片的本地AI工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "PixaFind评测：按含义搜索文件与照片的本地AI",
+        "new": "PixaFind点评：按含义搜索文件与照片的本地AI"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "PixaFind评测：适用于Windows、Mac和Linux的AI文件与照片语义搜索，据开发者称模型在本机运行。免费版、价格、隐私与限制。",
+        "new": "PixaFind点评：适用于Windows、Mac和Linux的AI文件与照片语义搜索，据开发者称模型在本机运行。免费版、价格、隐私与限制。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de PixaFind: búsqueda de archivos y fotos por significado con IA para Windows, Mac y Linux, modelos en tu PC según el fabricante. Plan gratis, precios, privacidad.",
+        "new": "Reseña de PixaFind: búsqueda de archivos y fotos por significado con IA en Windows, Mac y Linux, modelos en tu PC según el fabricante. Gratis, precios."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do PixaFind: busque arquivos e fotos pelo significado",
+        "new": "Análise do PixaFind: arquivos e fotos pelo significado"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do PixaFind: busca de arquivos e fotos pelo significado para Windows, Mac e Linux, com modelos no seu PC segundo o fabricante. Plano grátis, preços, privacidade.",
+        "new": "Análise do PixaFind: busca de arquivos e fotos pelo significado no Windows, Mac e Linux, modelos no seu PC segundo o fabricante. Plano grátis e preços."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة PixaFind: بحث بالذكاء الاصطناعي في الملفات والصور بحسب المعنى لأنظمة Windows وMac وLinux، والنماذج على حاسوبك بحسب المطوّر. نسخة مجانية والأسعار والخصوصية.",
+        "new": "مراجعة PixaFind: بحث بالذكاء الاصطناعي في الملفات والصور بحسب المعنى على Windows وMac وLinux، والنماذج على حاسوبك بحسب المطوّر. نسخة مجانية وأسعار."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "PixaFind 리뷰: 의미로 파일과 사진 검색",
+        "new": "PixaFind 리뷰: 의미로 파일과 사진을 찾는 로컬 AI"
+      }
+    ],
+    "reason": "per-locale title/meta budget fixes (DE/FR/ES/PT/AR/KO), FR Test->Avis sur and ZH 评测->点评 retitle with new heroes, refresh to v0.8.11 facts read 2026-12-23",
+    "queries": [
+      "pixafind",
+      "windows smart app control",
+      "face search ai",
+      "pixa focus id"
+    ],
+    "baseline": {
+      "position": 12.35,
+      "impressions": 74,
+      "clicks": 1,
+      "ctr": 0.013513513513513514,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "680f839a-6cc4-44e1-8f76-17421f70be2f",
+    "slug": "prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "date": "2026-12-23T16:38:27.891Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local AI Trends 2027, Part 9: The Regulatory Calendar | Prompt Bites",
+        "new": "Local AI Trends 2027, Part 9: Regulatory Calendar"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Part 9 of 10: the Digital Omnibus moved EU AI Act high-risk dates to December 2027 and August 2028; plus Data Act cloud-switching rules and data localization.",
+        "new": "Part 9 of 10: per the European Commission, EU AI Act high-risk rules apply from 2 December 2027 and 2 August 2028; plus Data Act, Japan and Korea."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale KI-Trends 2027, Teil 9: Der regulatorische Kalender | Prompt Bites",
+        "new": "Lokale KI-Trends 2027, Teil 9: Regulatorischer Kalender"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Teil 9 von 10: Der Digital Omnibus verschiebt die Hochrisiko-Fristen des EU AI Act auf Dezember 2027 und August 2028 — plus Data Act und Datenlokalisierung.",
+        "new": "Teil 9 von 10: Laut EU-Kommission gelten die Hochrisiko-Regeln des EU AI Act ab 2. Dezember 2027 und 2. August 2028; plus Data Act, Japan und Korea."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Tendances de l'IA locale 2027, partie 9 : le calendrier réglementaire | Prompt Bites",
+        "new": "IA locale 2027, partie 9 : le calendrier réglementaire"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Partie 9/10 : l'omnibus numérique reporte les échéances à haut risque de l'AI Act à décembre 2027 et août 2028, avec le Data Act et la localisation des données.",
+        "new": "Partie 9/10 : selon la Commission européenne, l'AI Act applique ses règles à haut risque dès le 2 décembre 2027 et le 2 août 2028 ; Data Act, Japon, Corée."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルAIトレンド2027 第9回:規制カレンダー | Prompt Bites",
+        "new": "ローカルAIトレンド2027 第9回:規制カレンダー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "第9回/全10回:Digital OmnibusによりEU AI Actの高リスク義務は2027年12月と2028年8月に延期。Data Actやデータローカライゼーションも解説。",
+        "new": "全10回の第9回:欧州委員会によると、EU AI Actの高リスク規則は2027年12月2日と2028年8月2日から適用。データ法の乗り換え規則、日本・韓国のAI法も整理。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地AI趋势2027,第9篇:监管日历 | Prompt Bites",
+        "new": "本地AI趋势2027第9篇:欧盟及各国监管日历与期限"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "第9篇(共10篇):Digital Omnibus将欧盟AI法案的高风险义务推迟至2027年12月和2028年8月;另含《数据法案》云切换规则与数据本地化。",
+        "new": "第9篇(共10篇):据欧盟委员会,欧盟AI法案的高风险规则自2027年12月2日和2028年8月2日起适用;另含数据法转换规则及日本、韩国AI法。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Tendencias de IA local 2027, parte 9: el calendario regulatorio | Prompt Bites",
+        "new": "Tendencias IA local 2027, parte 9: calendario regulatorio"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Parte 9 de 10: el Digital Omnibus aplaza los plazos de alto riesgo de la Ley de IA de la UE a diciembre de 2027 y agosto de 2028, más Data Act y localización.",
+        "new": "Parte 9/10: según la Comisión Europea, la Ley de IA de la UE aplica sus normas de alto riesgo desde el 2 de diciembre de 2027 y el 2 de agosto de 2028."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Tendências de IA local 2027, parte 9: o calendário regulatório | Prompt Bites",
+        "new": "Tendências IA local 2027, parte 9: calendário regulatório"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Parte 9 de 10: o Digital Omnibus adiou os prazos de alto risco da Lei de IA da UE para dezembro de 2027 e agosto de 2028, com Data Act e localização de dados.",
+        "new": "Parte 9 de 10: segundo a Comissão Europeia, as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 e 2 de agosto de 2028."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "اتجاهات الذكاء الاصطناعي المحلي 2027، الجزء 9: التقويم التنظيمي | Prompt Bites",
+        "new": "اتجاهات الذكاء الاصطناعي المحلي 2027: التقويم التنظيمي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الجزء 9 من 10: أجّل Digital Omnibus مواعيد المخاطر العالية في قانون الذكاء الاصطناعي الأوروبي إلى ديسمبر 2027 وأغسطس 2028، مع Data Act وتوطين البيانات.",
+        "new": "الجزء 9 من 10: بحسب المفوضية الأوروبية، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 و2 أغسطس 2028."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 AI 트렌드 2027, 9부: 규제 일정 | Prompt Bites",
+        "new": "로컬 AI 트렌드 2027, 9편: 규제 일정과 주요 날짜"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "10부작 중 9부: Digital Omnibus로 EU AI 법의 고위험 의무가 2027년 12월과 2028년 8월로 연기됐습니다. Data Act와 데이터 현지화도 다룹니다.",
+        "new": "10편 중 9편: 유럽연합 집행위원회에 따르면 EU AI 법의 고위험 규칙은 2027년 12월 2일과 2028년 8월 2일부터 적용되며, 데이터법과 한일 AI법도 다룹니다."
+      }
+    ],
+    "reason": "Full refresh from primary sources: new calendar table, Japan/Korea section, shorter lead, seoTitle/meta rewritten in 9 locales, 9 heroes regenerated",
+    "queries": [
+      "new laws going into effect in 2027",
+      "national ai strategy regulation local market"
+    ],
+    "baseline": {
+      "position": 11.42,
+      "impressions": 31,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bfd9c953-d063-4fe5-8af0-42594f44a8d7",
+    "slug": "prompt-bites/hybrid-local-cloud-llm-strategy",
+    "date": "2026-12-23T16:48:44.478Z",
+    "fields": [
+      {
+        "field": "de.metaDescription",
+        "old": "Wann eine hybride Lokal-Cloud-LLM-Strategie besser funktioniert als ein reiner Lokal- oder Cloud-Betrieb, und wie Sie die Routing-Logik zwischen beiden Umgebungen aufbauen.",
+        "new": "Wann hybrides Lokal-Cloud-LLM-Routing sinnvoll ist, wie Sie Anfragen aufteilen und welche lokalen Grenzen und Datenregeln Sie vorher prüfen sollten."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Quand une stratégie hybride locale-cloud pour les LLM surpasse un fonctionnement entièrement local ou entièrement cloud, et comment architecturer la logique de routage entre les deux.",
+        "new": "Quand une stratégie hybride LLM locale et cloud est utile, comment répartir les requêtes et quelles limites locales et règles de données vérifier avant."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ハイブリッド ローカル+クラウド LLM戦略 | Prompt Bites",
+        "new": "ローカル+クラウドのLLM戦略 | Prompt Bites"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "混合本地-云端LLM策略在什么情况下优于完全本地或完全云端运行,以及如何设计两者之间的路由逻辑。",
+        "new": "混合本地-云端LLM策略何时优于纯本地或纯云端运行，如何设计本地与云端之间的路由逻辑，以及路由前要先检查的本地限制、数据规则和常见路由错误。"
+      }
+    ],
+    "reason": "Meta resized to locale budgets (DE/FR desc, JA title, ZH desc) after data-free review; EN/ES/PT/AR/KO unchanged. Content gaps added from competitor review: local limits, sensitive-data routing, how-built, 4 FAQs, 9 new heroes",
+    "queries": [
+      "hybrid llm",
+      "should sensitive enterprise prompts run locally or in a managed cloud llm?",
+      "how do i avoid context-window problems when routing between local and cloud models?",
+      "how do i run llm inference on my own gpus and burst to the cloud when demand spikes?"
+    ],
+    "baseline": {
+      "position": 14.41,
+      "impressions": 145,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
