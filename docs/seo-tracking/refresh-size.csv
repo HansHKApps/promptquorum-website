@@ -1526,3 +1526,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/power-local-llm/cozyclay-review,3103,4307,1618,414,52.1,13.3,20,48032d5e5,2d10a0460
 2026-12-23,batch4,/power-local-llm/best-rag-tools-for-business-documents-2026,5470,7140,2374,704,43.4,12.9,16,414274e99,242c0c99b
 2026-12-23,batch4,/power-local-llm/alpaca-review,2143,2836,1803,1110,84.1,51.8,17,414274e99,e5808bc03
+2026-12-23,batch5,/power-local-llm/rin-chat-review,3100,3650,767,217,24.7,7.0,15,9f205858e,5af22ba0c
