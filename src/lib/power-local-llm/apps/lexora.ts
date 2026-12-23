@@ -8,7 +8,7 @@
 // uselexora.app/guide/local-models (local-model plugin system; remote models via a generic "custom API" field,
 // no specific provider named), uselexora.app/guide/skills-and-mcp (MCP server connections, a Skills system, and a
 // separate plugin system), and the GitHub API for github.com/useLexora/Lexora (description "A self-evolved,
-// sovereign desktop AI agent built for real-world action"; license AGPL-3.0; 763 stars; created_at 2026-03-30;
+// sovereign desktop AI agent built for real-world action"; license AGPL-3.0; 763 stars on 2026-11-18; created_at 2026-03-30;
 // pushed_at 2026-11-18T08:34:45Z — same day as this check, so the 3-month stale warning is OFF; latest release
 // 0.22.0, 2026-11-13, per github.com/useLexora/Lexora/releases).
 // Notes:
@@ -30,10 +30,18 @@
 //   Google/Ollama stated by name on any page checked).
 // - Install: installer tier confirmed from uselexora.app/guide/quick-start — Windows .exe/.zip (portable),
 //   macOS .dmg (Apple Silicon, macOS 15+, requires one `xattr` unquarantine command), and Linux .deb/.rpm/
-//   .pkg.tar.zst packages, all distributed via GitHub Releases (github.com/useLexora/Lexora/releases). No
-//   one-command or terminal-setup path is offered as the primary route on any platform.
-// Last upstream update: 2026-11-18 (GitHub API pushed_at 2026-11-18T08:34:45Z; latest release 0.22.0,
-// 2026-11-13, per the Releases page) → NOT stale (3-month rule), checked 2026-11-18.
+//   .pkg.tar.zst packages, all distributed via GitHub Releases (github.com/useLexora/Lexora/releases). Installers are
+//   the primary route; macOS needs one `xattr` command and Fedora a `dnf install` command (corrected 2026-12-23).
+// Refreshed 2026-12-23 (read from uselexora.app/en/ and guides, GitHub API, README, LICENSING.md, releases 0.23.0-0.27.1):
+// - Latest release 0.27.1 (2026-12-23) with Lexora-Android-0.5.1.apk attached; GitHub API pushed_at 2026-12-23T09:23:41Z.
+// - Android is a remote client for the desktop app (tasks still run on the computer); platforms stay desktop only.
+//   Optional, experimental official relay needs a Lexora Cloud account (0.27.0 notes); remote model requests still go
+//   straight to the configured service per the website. The quick-start guide describes a "Built-in service" (API key
+//   or OAuth) next to Custom API, but the guide text names no provider, so worksWith stays unset.
+// - No company name, address, country or privacy policy on uselexora.app, the README or LICENSING.md; /privacy,
+//   /terms, /legal and /about return 404. hqCountry stays unset.
+// Last upstream update: 2026-12-23 (GitHub API pushed_at 2026-12-23T09:23:41Z; release v0.27.1 published
+// 2026-12-23T01:49:53Z) → NOT stale (3-month rule), read 2026-12-23.
 
 import type { ToolRecord } from './types'
 
@@ -47,9 +55,9 @@ export const app: ToolRecord = {
   worksWith: null, // local-models guide describes a generic local-model plugin system and a generic "custom API" field, naming no specific provider
   engine: 'both', // runs local models itself via a model plugin, and connects to any external model service the user configures
   license: 'AGPL-3.0',
-  price: 'free', // no account needed; no bundled remote-model credits — the user's own model service/API usage is billed separately by that provider
+  price: 'free', // PromptQuorum found no price page or subscription on 2026-12-23 (website says no Lexora account is needed); no account needed; no bundled remote-model credits — the user's own model service/API usage is billed separately by that provider
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // depends entirely on whether the user runs a local model plugin or an external API
-  stars: 763, // GitHub API, github.com/useLexora/Lexora, read 2026-11-18
+  stars: 777, // GitHub API, github.com/useLexora/Lexora, read 2026-12-23
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['agent', 'chat', 'build'],
@@ -79,12 +87,12 @@ export const app: ToolRecord = {
   compare: { localLlm: true, toolUse: true },
   reviewSlug: 'lexora-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '0.22.0',
+    date: '2026-12-23',
+    version: '0.27.1',
     versionSourceUrl: 'https://github.com/useLexora/Lexora/releases',
   },
-  verdict: 'Best for people who want a free, open-source (AGPL-3.0), cross-platform desktop AI agent that keeps tasks and settings on-device and are willing to bring their own model service or run a local model; limited by no stated company or HQ, no formal privacy policy, no named supported model providers, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-18', // GitHub API: repo pushed_at 2026-11-18T08:34:45Z; latest release 0.22.0 (2026-11-13); read 2026-11-18
+  verdict: 'Best for people who want an open-source (AGPL-3.0), cross-platform desktop AI agent, with an Android remote client, that, per its data guide, keeps tasks and settings on the computer and are willing to bring their own model service or run a local model; limited by no stated company or HQ, no formal privacy policy, an experimental relay that needs a Lexora Cloud account, and no hands-on testing by PromptQuorum.',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-23', // GitHub API: repo pushed_at 2026-12-23T09:23:41Z; release v0.27.1 published 2026-12-23T01:49:53Z; read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/useLexora/Lexora',
 }
