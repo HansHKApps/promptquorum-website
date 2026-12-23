@@ -995,6 +995,7 @@ const HUB_THEMES: Array<{
       'nutrient-review',
       'unstructured-review',
       'stirling-pdf-review',
+      'snapotter-review',
     ],
   },
   {
@@ -1054,7 +1055,7 @@ const HUB_THEMES: Array<{
     slugs: [
       'local-ai-agents-with-mcp',
       'mcp-spec-changes-local-ai',
-      'best-local-models-tool-calling-2026',
+      'best-local-models-tool-calling',
       'autonomous-local-agents-actually-work',
       'replace-zapier-with-local-ai-agents',
       'local-ai-agents-business-workflows-eu-compliance',
@@ -1308,6 +1309,7 @@ const HUB_THEMES: Array<{
       'translate-books-with-llms-review',
       'argos-translate-review',
       'libretranslate-review',
+      'lingarr-review',
       'linguister-review',
       'presenton-review',
       'genoffice-review',
@@ -1475,6 +1477,7 @@ const HUB_THEMES: Array<{
       'librephotos-review',
       'ente-photos-review',
       'immich-review',
+      'photonix-review',
       'facet-review',
       'home-gallery-review',
       'excire-foto-review',

@@ -2,7 +2,7 @@
 // Added 2026-09-18 per the queued Friday batch from the 2026-09-14 cross-check.
 // Disambiguation: this is github.com/chroma-core/chroma, the open-source AI
 // search/vector database (trychroma.com) — not a color/design tool of the
-// same name — verified 2026-09-18.
+// same name — disambiguation read from the project README on 2026-09-18.
 
 import type { ToolRecord } from './types'
 
@@ -11,14 +11,14 @@ export const app: ToolRecord = {
   name: 'Chroma',
   categories: ['vector-databases'],
   interfaces: ['cli', 'library'],
-  locality: 'local', // fully self-hostable OSS under Apache-2.0; Chroma Cloud is a separate managed offering, verified 2026-09-18
+  locality: 'local', // fully self-hostable OSS under Apache-2.0; Chroma's managed Chroma Cloud is being wound down per Chroma's notice (read 2026-12-22); the open-source project continues
   platforms: ['selfhosted'], // researched 2026-11-01 — docs.trychroma.com getting-started: `docker run chromadb/chroma` client-server mode; pip install lists no OSes
   worksWith: ['LangChain', 'LlamaIndex'],
   engine: 'library',
   license: 'Apache-2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true },
-  stars: 29622, // github.com/chroma-core/chroma, verified 2026-09-18
+  stars: 29931, // github.com/chroma-core/chroma, read from GitHub's public API on 2026-12-22
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -35,9 +35,9 @@ export const app: ToolRecord = {
     ko: 'RAG 및 AI 메모리 애플리케이션 구축을 위한 오픈소스 임베딩 데이터베이스 및 검색 인프라',
   },
   reviewSlug: 'chroma-review', // dedicated PromptQuorum review — added 2026-09-18
-  // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
-  compare: { metadataFilter: true, managedCloud: true },
-  lastVerifiedDate: '2026-12-12',
-  lastUpstreamUpdate: '2026-12-11', // GitHub newest activity (release 1.5.9 2026-05-05), read 2026-12-12
+  // Comparison attributes: each value read from the project's official README/site on 2026-09-20; managedCloud removed after Chroma's Chroma Cloud wind-down notice (published 2026-10-23, reads disabled 2026-12-22, read on 2026-12-22); a missing key = not stated there, never false.
+  compare: { metadataFilter: true },
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-18', // GitHub newest activity (last push; release 1.5.9 2026-05-05), read 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/chroma-core/chroma',
 }

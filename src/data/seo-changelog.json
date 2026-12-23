@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -674,7 +674,7 @@
   },
   {
     "id": "4a1d65cb-f8ab-43b9-a2c4-0198d06315d9",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
     "date": "2026-08-29T06:33:32.691Z",
     "fields": [
       {
@@ -6199,7 +6199,7 @@
   },
   {
     "id": "da4dac77-34e4-46a3-b94c-520cd69c5c61",
-    "slug": "/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.091Z",
     "fields": [
       {
@@ -6224,7 +6224,7 @@
   },
   {
     "id": "1f213fa4-c0b5-4394-bcc3-e185cb19b705",
-    "slug": "/de/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/de/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.274Z",
     "fields": [
       {
@@ -6250,7 +6250,7 @@
   },
   {
     "id": "2d0de0c5-5dba-43a0-b2f3-485b92ec17ae",
-    "slug": "/fr/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/fr/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.402Z",
     "fields": [
       {
@@ -6276,7 +6276,7 @@
   },
   {
     "id": "2f3935ae-35c5-4320-a7cb-5542a7cb7a1d",
-    "slug": "/ja/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ja/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.526Z",
     "fields": [
       {
@@ -6302,7 +6302,7 @@
   },
   {
     "id": "31a4ac03-da5f-46ae-9eda-e567c0a6cf3a",
-    "slug": "/zh/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/zh/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.650Z",
     "fields": [
       {
@@ -6328,7 +6328,7 @@
   },
   {
     "id": "2681fa4c-3b9b-4980-b5a8-157cf2d06d56",
-    "slug": "/es/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/es/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.773Z",
     "fields": [
       {
@@ -6354,7 +6354,7 @@
   },
   {
     "id": "3d61545b-d1ee-41a0-96b0-b548563297e9",
-    "slug": "/pt/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/pt/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:17.895Z",
     "fields": [
       {
@@ -6380,7 +6380,7 @@
   },
   {
     "id": "038bd32d-193b-41d0-85b7-f4bc5f3958c2",
-    "slug": "/ar/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ar/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:18.027Z",
     "fields": [
       {
@@ -6406,7 +6406,7 @@
   },
   {
     "id": "960c0703-3a1e-47a2-a1de-d3b985e0216f",
-    "slug": "/ko/power-local-llm/best-local-models-tool-calling-2026",
+    "slug": "/ko/power-local-llm/best-local-models-tool-calling",
     "date": "2026-10-19T20:22:18.149Z",
     "fields": [
       {
@@ -126758,6 +126758,149 @@
       "t14": "2027-01-05",
       "t28": "2027-01-19"
     }
+  },
+  {
+    "id": "09959119-723b-4276-95a5-700535b75db6",
+    "slug": "/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma",
+    "date": "2026-12-22T20:38:12.727Z",
+    "fields": [
+      {
+        "field": "seoTitle (9 locales) + body refresh + 3 FAQs",
+        "old": "Pinecone vs Weaviate vs Qdrant vs Chroma: Vector Database Comparison (2026) (EN title unchanged; seoTitle per-locale length fixes)",
+        "new": "seoTitle EN: Pinecone vs Weaviate vs Qdrant vs Chroma Compared (2026); body refreshed"
+      }
+    ],
+    "reason": "Full refresh 2026-12-22: facts re-read from primary sources (Chroma Cloud wind-down, Qdrant free tier credit card, Weaviate license, Pinecone/Weaviate/Qdrant pricing); seoTitle adjusted to locale length budgets in all 9 locales; 3 new FAQs for switching Weaviate to Chroma, Qdrant free cluster credit card, Chroma Cloud status",
+    "queries": [
+      "switching from weaviate to chroma",
+      "vector database comparison",
+      "does qdrant's free cluster require a credit card?",
+      "qdrant vs weaviate pricing: which gives better value?",
+      "pinecone vs weaviate vs chroma"
+    ],
+    "baseline": {
+      "position": 6.13,
+      "impressions": 1390,
+      "clicks": 1,
+      "ctr": 0.0007194244604316547,
+      "period": "90d 2026-09-24 to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "32a279c4-95b4-46a1-a9aa-f8b5e7f39ad3",
+    "slug": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
+    "date": "2026-12-22T23:22:20.311Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Local AI Agents for EU Business Workflows: Compliance 2026",
+        "new": "Local AI Agents for EU Business Workflows: GDPR 2026"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Deploy local AI agents for document processing, email triage, and reporting under GDPR and EU AI Act. Architecture, compliance controls, and 5 workflow templates.",
+        "new": "Local AI agents for documents, email and reports in the EU: GDPR duties, AI Act dates after Regulation (EU) 2026/1744, works councils. Not legal advice."
+      }
+    ],
+    "reason": "Full refresh: primary-source EU AI Act, 2026/1744 and GDPR statements with read-forms, new Art. 27 FRIA, Art. 36 and BayLDA agent-guidance items, KO PIPC note, localized heroes; no compliance claim in titles/meta; data-free meta review (GSC 28d: 0 clicks, top queries empty)",
+    "queries": [
+      "eu ai act vorlagen kaufen",
+      "ki-compliance vorlagen 2026",
+      "plantillas cumplimiento ia",
+      "agente ia conforme rgpd"
+    ],
+    "baseline": {
+      "position": 7.19,
+      "impressions": 210,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a9f097b6-b200-4df1-89b5-7d636ec103e1",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
+    "date": "2026-12-22T23:54:19.755Z",
+    "fields": [
+      {
+        "field": "leadAnswerBlock",
+        "old": "Five local models tool-call reliably in 2026: Gemma 4 27B ... (128-word lead)",
+        "new": "Five local models tool-call reliably in PromptQuorum's MCP tests ... (44 words)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead shortened to 44 words, runtime-layer and other-tests sections, 3 FAQs (runtime setup, sub-7B, newer models), DE meta within budget, DE legal wording hedged",
+    "queries": [
+      "best local model for tool calling",
+      "best small model for tool calling",
+      "best local llm for tool calling",
+      "best tool calling platform",
+      "best tool calling local llm"
+    ],
+    "baseline": {
+      "position": 7.74,
+      "impressions": 8741,
+      "clicks": 56,
+      "ctr": 0.006406589635053197,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "68b22879-b4af-4119-9f45-e26be76f4479",
+    "slug": "/power-local-llm/best-local-models-tool-calling",
+    "date": "2026-12-22T23:54:19.883Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "13 FAQs (EN)",
+        "new": "16 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQ on best platform and how to enable tool calling in Ollama, LM Studio, llama.cpp, vLLM; 2 more FAQs",
+    "queries": [
+      "best tool calling platform",
+      "best tool calling tools"
+    ],
+    "baseline": {
+      "position": 17.12,
+      "impressions": 8,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "27fde0f1-d7fa-43bd-a95b-4e2530274945",
+    "slug": "/power-local-llm/local-ai-image-generation-vs-cloud",
+    "date": "2026-12-22T23:54:58.334Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Run FLUX, SD 3.5 and Qwen-Image free on your own GPU, or use Adobe Firefly and getimg.ai in the cloud. VRAM, licenses and fine print compared.",
+        "new": "Compare FLUX, SD 3.5, Qwen-Image and Z-Image Turbo on your own GPU with Adobe Firefly and getimg.ai in the cloud: VRAM, licenses and prices."
+      }
+    ],
+    "reason": "batch4 full refresh 2026-12-23: Qwen-Image-2.1 licence correction, Z-Image Turbo, prices with read dates, interfaces and break-even sections, 9 new heroes, meta rewrites for KO/JA/ES/DE query coverage",
+    "queries": [
+      "로컬 ai 이미지 생성",
+      "로컬 이미지 생성 ai",
+      "로컬 ai 이미지 생성 모델",
+      "flux ai ローカル",
+      "画像生成ai ローカル 比較",
+      "hay algun modelo local para generacion de imagenes",
+      "flux lokal"
+    ],
+    "baseline": {
+      "position": 5.5,
+      "impressions": 5680,
+      "clicks": 113,
+      "ctr": 0.0199,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   },
   {
     "id": "e82d0387-c67c-4015-abca-06e2120cc0ef",

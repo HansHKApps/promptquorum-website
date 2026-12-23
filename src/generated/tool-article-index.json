@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 475,
+    "totalCount": 476,
     "capped": true
   },
   "llama.cpp": {
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -5688,7 +5688,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 260,
+    "totalCount": 261,
     "capped": true
   },
   "Piper TTS": {
@@ -14075,6 +14075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lingarr-review",
+        "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
+        "url": "/power-local-llm/lingarr-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
@@ -14090,7 +14098,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Humla": {
@@ -15472,7 +15480,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 330,
+    "totalCount": 331,
     "capped": true
   },
   "Qdrant": {
@@ -21069,6 +21077,48 @@
         "title": "bolt.diy Review: AI Web App Builder With Local Model Support",
         "url": "/power-local-llm/bolt-diy-review",
         "dateModified": "2026-12-21",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SnapOtter": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "snapotter-review",
+        "title": "SnapOtter Review: Self-Hosted File Toolkit with Local AI",
+        "url": "/power-local-llm/snapotter-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Photonix": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "photonix-review",
+        "title": "Photonix Review: Self-Hosted Photo Manager with Local AI",
+        "url": "/power-local-llm/photonix-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Lingarr": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "lingarr-review",
+        "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
+        "url": "/power-local-llm/lingarr-review",
+        "dateModified": "2026-12-22",
         "tier": "about"
       }
     ],

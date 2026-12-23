@@ -2644,6 +2644,21 @@
     "urlSlug": "bolt-diy-review",
     "url": "/power-local-llm/bolt-diy-review"
   },
+  "snapotter": {
+    "cluster": "power-local-llm",
+    "urlSlug": "snapotter-review",
+    "url": "/power-local-llm/snapotter-review"
+  },
+  "photonix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "photonix-review",
+    "url": "/power-local-llm/photonix-review"
+  },
+  "lingarr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lingarr-review",
+    "url": "/power-local-llm/lingarr-review"
+  },
   "weknora": {
     "cluster": "power-local-llm",
     "urlSlug": "weknora-review",

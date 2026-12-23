@@ -343,7 +343,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       { ref: 'replace-github-copilot-with-local-llm', reasoning: 'broader replacement context' },
       { ref: 'best-local-coding-models-2026', reasoning: 'model side of the equation' },
       { ref: 'local-ai-agents-with-mcp', reasoning: 'for users who want extended tool calling' },
-      { ref: 'best-local-models-tool-calling-2026', reasoning: 'adjacent technical depth' },
+      { ref: 'best-local-models-tool-calling', reasoning: 'adjacent technical depth' },
     ],
     externalLinks: [{ url: '/local-llms/llamacpp-vs-ollama-vs-vllm', reasoning: 'engine layer authority' }],
     structure: {
@@ -515,7 +515,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     writingBrief:
       'Frontier topic. MCP (Model Context Protocol) connects LLMs to tools — and as of 2026 it works fully local. Setup guide for Ollama + MCP servers (filesystem, database, browser, GitHub). Use Gemma 4 or GLM-5.1 for native tool calling. Show working examples: agent queries SQL database, agent reads/writes files, agent browses web locally. Cover security model (sandboxing, permissions, audit logs). Compare to cloud-only MCP (Claude Desktop). Include working config JSON. This is "plant the flag" content — almost zero competition. Lead with what MCP unlocks; don\'t bury the value behind explanation.',
     internalLinks: [
-      { ref: 'best-local-models-tool-calling-2026', reasoning: 'model side of the equation' },
+      { ref: 'best-local-models-tool-calling', reasoning: 'model side of the equation' },
       { ref: 'autonomous-local-agents-actually-work', reasoning: 'reality check follow-up' },
       { ref: 'continue-dev-vs-cline-vs-aider-local', reasoning: 'adjacent agent context' },
     ],
@@ -546,7 +546,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
     mobileAngle: 'Mobile-first early sections (the "what + why"), technical depth in second half for desktop readers.',
   },
 
-  'best-local-models-tool-calling-2026': {
+  'best-local-models-tool-calling': {
     title: 'Best Local Models for Tool Calling in 2026: Gemma 4 vs GLM-5.1 vs Qwen',
     meta: 'Tool calling benchmarks across 5 local models. One model nails 94% of function calls, another fails at 31%. Detailed scoring.',
     articleType: 'Comparison (technical benchmark)',
@@ -598,7 +598,7 @@ export const POWER_LLM_BRIEFS: Record<string, ArticleBrief> = {
       'Reality-check decision page based on the "what actually works" research framing. Test 6 local agent stacks (Cline+Ollama, Continue.dev agent mode, custom LangGraph+Ollama, AutoGPT-local, OpenInterpreter local, MetaGPT local) on 5 real tasks: research a topic, refactor a codebase, manage email drafts, scrape and summarize, debug an issue. Document successes and failures honestly. Measure cost (electricity, time), success rate, supervision required. Position as "the article that cuts through the hype" — high CTR via curiosity gap. Be willing to call out failures by name. Strong opinion required.',
     internalLinks: [
       { ref: 'local-ai-agents-with-mcp', reasoning: 'what enables agents' },
-      { ref: 'best-local-models-tool-calling-2026', reasoning: 'model layer' },
+      { ref: 'best-local-models-tool-calling', reasoning: 'model layer' },
       { ref: 'local-ai-agents-business-workflows-eu-compliance', reasoning: 'applied context' },
     ],
     externalLinks: [{ url: '/local-llms/best-local-llms-2026', reasoning: 'model authority' }],

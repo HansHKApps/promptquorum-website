@@ -36,7 +36,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
 
   // Category 4 — Local AI Agents & Tool Use
   'local-ai-agents-with-mcp':               'local-ai-agents-with-mcp',
-  'best-local-models-tool-calling-2026':         'best-local-models-tool-calling-2026',
+  'best-local-models-tool-calling':         'best-local-models-tool-calling',
   'autonomous-local-agents-actually-work':       'autonomous-local-agents-actually-work',
   'autogpt-local-review':                   'autogpt-local-review-2026',
   'open-interpreter-review':                     'open-interpreter-review',
@@ -816,6 +816,9 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'remynd-review':                            'remynd-review',
   'rowboat-review':                           'rowboat-review',
   'pyvideotrans-review':                      'pyvideotrans-review',
+  'snapotter-review': 'snapotter-review',
+  'photonix-review': 'photonix-review',
+  'lingarr-review': 'lingarr-review',
   'weknora-review': 'weknora-review',
   'pandawiki-review': 'pandawiki-review',
   'notediscovery-review': 'notediscovery-review',

@@ -1,5 +1,5 @@
 // Power Local LLM — Best Local Models for Tool Calling in 2026: Benchmarks & Comparison
-// Slug: best-local-models-tool-calling-2026
+// Slug: best-local-models-tool-calling
 // All 9 languages (en, de, es, fr, ja, zh, pt, ar, ko) are fully authored below.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -9,8 +9,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Best Local Models for Tool Calling in 2026: Benchmarks & Comparison',
@@ -31,6 +31,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -51,7 +53,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'qwen3-coder mcp',
     ],
     leadAnswerBlock:
-      '**Five local models tool-call reliably in 2026: Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, and Llama 3.3 70B. Llama 3.3 70B has the highest ceiling (~97% well-formed call rate across MCP servers) but wants 48 GB+ VRAM. Qwen3-Coder 30B is the best pick for code-shaped tool work. Gemma 4 27B is the best general-purpose pick for 24 GB VRAM rigs. GLM-4.7 32B wins on long-context agent tasks (128K context out of the box). Qwen3 32B is the well-rounded fallback. Models below 7B and most general-purpose models without explicit tool-call training emit malformed calls in the same workloads — the failure attributes to the model, not the harness. Quantisation harsher than Q4_K_M on the smaller end of this list degrades reliability noticeably; Q4_K_M is the production floor.**',
+      '**Five local models tool-call reliably in PromptQuorum\'s MCP tests: Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B and Llama 3.3 70B. Llama 3.3 70B scores highest (~97% well-formed calls) but needs 48 GB+ VRAM; Gemma 4 27B is the pick for 24 GB.**',
     quickAnswerTop: {
       en: {
         question: 'Which local model is best for tool calling in 2026?',
@@ -65,7 +67,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Format-portability is high — the same model handles OpenAI tools, Cline\'s XML, MCP JSON-RPC, and Aider\'s diff blocks without reconfiguration.',
           'Real-world reliability is rate-of-well-formed-calls × rate-of-correct-tool-selection × rate-of-correct-arguments. The 90%+ headline numbers compound; expect 80–90% end-to-end on real workflows.',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -81,6 +83,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: 'Models That Do Not Work', anchor: '#non-starters' },
       { label: 'Tool-Call Format Comparison', anchor: '#format-comparison' },
+      { label: 'The runtime layer', anchor: '#runtime-layer' },
+      { label: 'Other published tests', anchor: '#other-tests' },
       { label: 'Common Mistakes', anchor: '#common-mistakes' },
       { label: 'Sources', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
@@ -307,6 +311,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-en.webp',
         imageCaption: 'Four tool-call wire formats compared: OpenAI JSON (schema-validated, Continue.dev), Cline XML (very strict, first to surface failures), MCP JSON-RPC 2.0 (ecosystem standard, schema-validated), Aider SEARCH/REPLACE (pattern-matched verbatim) — all five benchmark models handle all four formats.',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: 'Why a reliable model still fails: the runtime layer',
+        content:
+          '**A model that tool-calls well in one setup can fail in another, because the runtime has to turn the model\'s output into a structured call.** PromptQuorum read the documentation of four runtimes on 23 December 2026. The tests above kept the runtime fixed; the settings below come from those documents and were not part of those tests.',
+        items: [
+          '**llama.cpp:** its function-calling document says tool calls need the `--jinja` flag so the model\'s chat template is used. Models with a built-in handler (the document lists Llama 3.x, Qwen 2.5, Hermes-style models, Mistral Nemo and GPT-OSS) are parsed natively; others fall back to a generic handler. The same document warns that extreme KV-cache quantization (for example `-ctk q4_0`) can hurt tool calling.',
+          '**vLLM:** its documentation requires `--enable-auto-tool-choice` plus a `--tool-call-parser` that matches the model (for example `hermes`, `llama3_json` or `qwen3_xml`). It states that the parser guarantees a parsable call, not a good one. The Qwen3.6-27B model card on Hugging Face lists `--tool-call-parser qwen3_coder` for vLLM.',
+          '**LM Studio:** its tool-use documentation separates models with native tool support (marked with a hammer badge) from models with default support. When the output cannot be parsed, the call appears as plain text in `content` instead of in `tool_calls`.',
+          '**Ollama:** each model page in the Ollama library lists its capabilities. A `tools` tag means the model can be used with the `tools` field of the chat API, which also supports parallel calls and streaming. Check the tag before testing a model. Library page example: [Qwen3.6](https://ollama.com/library/qwen3.6), read 23 December 2026.',
+          '**Template mismatch looks like a model failure:** the jdhodges test (below) attributes the low scores of xLAM-2 8B (15%) and Hammer 2.1 7B (20%) in LM Studio to chat-template compatibility, not to the models themselves. If a model scores far below its published numbers, test it on a runtime and template its authors document.',
+          '**Number of tools:** [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) reports that tool selection gets harder the more tools or MCP servers are active. [InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/) reports that invented function names are more frequent with many tools defined on smaller models and advises keeping tool counts under 5-10 for 7B models (both read 23 December 2026). PromptQuorum did not measure this; expose only the MCP tools a task needs.',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: 'How other published tests compare',
+        content:
+          '**Independent tests of local models rate some small models higher than this guide does, and they use different metrics.** PromptQuorum read the three write-ups below on 23 December 2026. The figures are the authors\' own and are not comparable with each other or with the well-formed-call rate above.',
+        columns: ['Test', 'Setup', 'Reported result'],
+        rows: [
+          { 'Test': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/), 30 Jun 2025', 'Setup': '21 models, 3,570 tests, MacBook Pro M4 Max 128 GB', 'Reported result': 'Qwen3 14B Q4_K_M F1 0.971; Llama 3.3 70B 0.607' },
+          { 'Test': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/), 19 Mar 2026', 'Setup': '13 models, 40 cases, LM Studio, AMD AI Max+ 395', 'Reported result': 'Qwen3.5 4B 97.5%; GLM-4.7-Flash 95%; Qwen3 8B 85%' },
+          { 'Test': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd), 11 Oct 2026', 'Setup': 'Ollama, 6 GB GPU, 42 cases x 5 runs per model', 'Reported result': 'Qwen3 8B 3-bit 93%; gemma4:latest 78%; Llama 3.2 71%' },
+          { 'Test': 'PromptQuorum (this guide)', 'Setup': 'Cline 3.x, Ollama, ~3,000 graded calls, 5 models', 'Reported result': '~91-97% well-formed calls per model' },
+        ],
+        items: [
+          '**Docker (30 June 2025):** scored tool selection as F1 over 3,570 tests. Qwen3 14B Q4_K_M reached 0.971 at about 142 seconds per interaction, while Llama 3.3 70B Q4_K_M scored 0.607 in that harness. Docker reports no significant difference between quantized and non-quantized variants for the models where it tried both. That differs from the ~97% above, which counts well-formed calls, not tool-selection F1.',
+          '**jdhodges (19 March 2026):** scored 13 models on 40 cases in LM Studio. Qwen3.5 4B passed 97.5% and GLM-4.7-Flash 95%. The author found that model size did not predict quality in that set; the 3.4 GB Qwen3.5 4B beat larger models.',
+          '**sumikaapp, in Japanese (11 October 2026):** ran 42 cases five times per model on Ollama with a 6 GB GPU. A 3-bit Qwen3 8B reached 93% (Q4_K_M 84%), gemma4:latest 78%, Llama 3.2 3B 71% and gemma4:e2b-it-qat 41%.',
+          '**What this means for this page:** in PromptQuorum\'s own tests, the sub-7B models it ran (Llama 3.2 1B and 3B, Phi-3 Mini, Gemma 2 2B) emitted malformed calls. The tests above rate Qwen3.5 4B- and 8B-class models differently, but those are newer models run in other harnesses. Model generation, chat template and scoring differ, so the results are hard to compare; test a small model on your own tools and its documented template before ruling it in or out.',
+          '**Korean-language posts:** a brunch.co.kr post ([link](https://brunch.co.kr/@2a50c213d2ac47c/118), 26 June 2026) says Qwen 3.5 9B on an RTX 4060 Ti 8 GB fell into repeat loops during tool-using coding work; its author adds that models in the 27B to 35B class are reportedly good enough that coding is "not a major problem" (hearsay; PromptQuorum did not test this). A velog tutorial ([link](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent), 19 April 2026) states that the `qwen3_coder` tool-call parser is required for Qwen3.6-35B-A3B on vLLM.',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Common Mistakes Picking a Tool-Calling Model',
@@ -327,6 +365,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Model Library](https://ollama.com/library) — model availability, tool-call support flags, quantisation levels referenced above.',
           '[modelcontextprotocol/servers GitHub repository](https://github.com/modelcontextprotocol/servers) — reference filesystem, sqlite, postgres, puppeteer, and github servers used in the test set.',
           '[Hugging Face model cards for Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — official tool-call training documentation per model.',
+          '[Ollama tool-calling documentation](https://docs.ollama.com/capabilities/tool-calling) — `tools` field, parallel calls and streaming; read 23 December 2026.',
+          '[llama.cpp function-calling document](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, native handlers and the KV-cache warning; read 23 December 2026.',
+          '[vLLM tool-calling documentation](https://docs.vllm.ai/en/latest/features/tool_calling/) — auto tool choice and tool-call parsers; read 23 December 2026.',
+          '[LM Studio tool-use documentation](https://lmstudio.ai/docs/developer/openai-compat/tools) — native versus default tool support; read 23 December 2026.',
+          '[Qwen3.6-27B model card](https://huggingface.co/Qwen/Qwen3.6-27B) — tool-calling statement and vLLM serving flags; read 23 December 2026.',
+          '[Qwen3.8-27B model card](https://huggingface.co/Qwen/Qwen3.8-27B) — license and agent-use description; read 23 December 2026.',
+          '[Ollama library: Qwen3.6](https://ollama.com/library/qwen3.6) — tags and capabilities; read 23 December 2026.',
+          '[Ollama library: Qwen4](https://ollama.com/library/qwen4) — tags and capabilities; read 23 December 2026.',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — 21-model evaluation, 30 June 2025; read 23 December 2026.',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — LM Studio evaluation, 19 March 2026; read 23 December 2026.',
+          '[sumikaapp on note.com](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — Japanese Ollama comparison, 11 October 2026; read 23 December 2026.',
+          '[brunch.co.kr: what local LLMs can and cannot do](https://brunch.co.kr/@2a50c213d2ac47c/118) — Korean post on a 9B model on an 8 GB GPU, 26 June 2026; read 23 December 2026.',
+          '[velog: Qwen3.6 vLLM tool-calling tutorial](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — parser setup, 19 April 2026; read 23 December 2026.',
+          '[NeverCodeAlone: models for MCP and tool handling](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — practitioner notes on templates, parsers and tool count; read 23 December 2026.',
+          '[InsiderLLM: function calling with local LLMs](https://insiderllm.com/guides/function-calling-local-llms/) — practitioner guide to runtimes and tool lists; read 23 December 2026.',
         ],
       },
       faq: {
@@ -369,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { q: 'Which open source models support tool calling, and what is the smallest one?', a: 'Every model ranked here is open weight and downloadable as GGUF, so tool calling works the same way offline as it does through a hosted API \u2014 function calling and tool use are the same capability under two names. On size, the smallest tool calling model that stays reliable is meaningfully larger than the smallest model that merely emits a tool call: small models will produce well-formed calls and then pick the wrong tool, or loop. The table above gives the floor. For an agent harness where an AI model has to chain several calls without supervision, take the highest-scoring option your hardware allows rather than the smallest that fits.' },
           {
             q: 'Do newer releases like Qwen3.6 or Llama 4 change these picks?',
-            a: 'Not yet for tool calling. Qwen3.6 (27B dense, plus a 35B-A3B MoE) is the newer Qwen generation and the natural candidate to trial first on a 24 GB rig, but it has not been through this MCP test round, and Qwen3.6 has not shipped a dedicated coder variant to replace Qwen3-Coder 30B. Llama 4 Scout and Maverick are large MoE models — Scout wants ~55 GB VRAM at Q4, a different hardware class than the 24 GB rigs this guide targets, not a drop-in upgrade over Llama 3.3 70B. The five tested models above remain the recommendations until they go through the same benchmark; treat newer releases as candidates to evaluate on your own workload, not as automatic upgrades.',
+            a: 'Not yet for tool calling. Qwen3.6 (27B dense and a 35B model) is one of the newer Qwen generations and a natural first candidate for a 24 GB rig, but it has not been through this MCP test round. PromptQuorum found no dedicated Qwen3.6 coder variant on 23 December 2026. Llama 4 Scout and Maverick are large MoE models — Scout wants ~55 GB VRAM at Q4, a different hardware class than the 24 GB rigs this guide targets, not a drop-in upgrade over Llama 3.3 70B. The five tested models above remain the recommendations until they go through the same benchmark; treat newer releases as candidates to evaluate on your own workload, not as automatic upgrades.',
           },
           {
             q: 'What is the best small local model for tool calling?',
@@ -378,6 +431,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'How do I benchmark tool-calling accuracy for a local LLM?',
             a: 'Hold the harness constant and vary only the model. Pick the MCP servers or tools you actually use, write 30–50 task prompts per tool (single calls, multi-step plans, parallel calls), run each prompt 3 times, and grade four signals per call: well-formed against the schema, correct tool selected, correct arguments, successful execution. Report ranges, not falsely sharp numbers. Our own run is 600 graded calls per model. Public suites such as BFCL give directional signal but do not match MCP workloads, so use them to shortlist and your own prompts to decide.',
+          },
+          {
+            q: 'Which is the best platform for local tool calling, and how do I turn it on in Ollama, LM Studio, llama.cpp or vLLM?',
+            a: 'PromptQuorum has not ranked these runtimes; its tests above used Ollama. Tool calling is a runtime setting as well as a model trait. In Ollama, choose a model whose library page lists the `tools` capability and send a `tools` array with the chat request. In LM Studio, prefer a model with the hammer badge (native support) and check that the call arrives in `tool_calls`, not in `content`. In llama.cpp, start `llama-server` with `--jinja`. In vLLM, start the server with `--enable-auto-tool-choice` and a `--tool-call-parser` that matches the model. These settings come from each project\'s documentation, read on 23 December 2026.',
+          },
+          {
+            q: 'Do models under 7B handle tool calling?',
+            a: 'In PromptQuorum\'s tests, the sub-7B models it ran (Llama 3.2 1B and 3B, Phi-3 Mini, Gemma 2 2B) emitted malformed calls beyond trivial single-step tasks. Other published tests rate some small, newer models much higher: the jdhodges test (19 March 2026) passed Qwen3.5 4B on 97.5% of 40 cases, and a Japanese test (11 October 2026) reached 93% with a 3-bit Qwen3 8B on a 6 GB GPU. The results differ because of model generation, chat template and scoring. Test a small model on your own tools before relying on it.',
+          },
+          {
+            q: 'Which newer local models list tool calling, and were they tested here?',
+            a: 'None of the models in this answer were part of PromptQuorum\'s tests. On 23 December 2026, the Qwen3.6-27B model card on Hugging Face (Apache-2.0, April 2026) says the model excels at tool calling, and the Ollama library lists `qwen3.6:27b` and `qwen3.6:35b` with a `tools` capability. The Qwen3.8-27B card (August 2026, Apache-2.0) describes agent use, and Ollama lists a Qwen4 35B-A3B model with a `tools` tag. Treat them as candidates to run on your own tools.',
           },
         ],
       },
@@ -399,16 +464,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Beste lokale Modelle für Tool Calling in 2026: Benchmarks und Vergleich',
-    seoTitle: 'Beste kleine lokale Modelle für Tool Calling 2026: MCP-Tests',
+    seoTitle: 'Beste kleine lokale LLMs für Tool Calling 2026: MCP-Tests',
     intro:
       'Die Zuverlässigkeit von Tool Calls ist der wichtigste Faktor dafür, ob ein lokaler Agent eine Aufgabe abschließt oder stehen bleibt. Das Harness, das das Modell umhüllt, spielt weniger Rolle — bei gleichen Cline-, MCP-Servern und gleichem Prompt: Das Modell gibt korrekt geformte Tool Calls ab oder nicht. Dieser Leitfaden benchmarkt die fünf zuverlässigen Tool-Caller im Jahr 2026 (Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B) auf echten MCP-Workflows, benennt die Fehlermuster und sagt Ihnen, welches Modell Sie je nach VRAM-Budget wählen sollten.',
     metaDescription:
-      'Bestes kleines lokales LLM für Tool Calling? Gemma 4 27B: 16 GB VRAM, ca. 95 % wohlgeformte Aufrufe. Verglichen mit Qwen3, GLM-4.7, Llama 3.3 auf echtem MCP.',
+      'Bestes kleines lokales LLM für Tool Calling? Gemma 4 27B: 16 GB VRAM, ca. 95 % gültige Aufrufe. Vergleich mit Qwen3, GLM-4.7, Llama 3.3 in MCP-Tests.',
     heroImage: '/images/best-local-models-tool-calling-2026-comparison-hero-de.webp',
     twitterDescription:
       '5 lokale Modelle auf echten MCP Tool Calls getestet: Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3. Zuverlässigkeitsraten, VRAM-Budgets und Fehlermuster.',
@@ -421,6 +486,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -441,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3-Coder MCP',
     ],
     leadAnswerBlock:
-      '**Fünf lokale Modelle führen im Jahr 2026 zuverlässig Tool Calls durch: Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B und Llama 3.3 70B. Llama 3.3 70B hat die höchste Obergrenze (~97 % Well-Formed-Call-Rate über MCP-Server hinweg), benötigt aber 48 GB+ VRAM. Qwen3-Coder 30B ist die beste Wahl für Code-orientierte Tool-Arbeit. Gemma 4 27B ist die beste universelle Wahl für 24-GB-VRAM-Rigs. GLM-4.7 32B gewinnt bei Long-Context-Agent-Aufgaben (128K-Kontextfenster direkt aus der Box). Qwen3 32B ist der ausgewogene Fallback. Modelle unter 7B und die meisten universellen Modelle ohne explizites Tool-Call-Training geben in denselben Workloads falsch geformte Calls aus — der Fehler liegt am Modell, nicht am Harness. Quantisierung härter als Q4_K_M bei den kleineren Modellen dieser Liste beeinträchtigt die Zuverlässigkeit merklich; Q4_K_M ist die Produktionsuntergrenze.**',
+      '**Fünf lokale Modelle rufen Tools in den MCP-Tests von PromptQuorum zuverlässig auf. Llama 3.3 70B erreicht den höchsten Wert (~97 % wohlgeformte Aufrufe), braucht aber 48 GB+ VRAM; für 24 GB ist Gemma 4 27B die Wahl, daneben GLM-4.7 32B, Qwen3 32B und Qwen3-Coder 30B.**',
     quickAnswerTop: {
       de: {
         question: 'Welches lokale Modell ist 2026 am besten für Tool Calling?',
@@ -455,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Format-Portabilität ist hoch — das gleiche Modell verarbeitet OpenAI-Tools, Clines XML, MCP-JSON-RPC und Aiders Diff-Blöcke ohne Neukonfiguration.',
           'Real-World-Zuverlässigkeit ist Rate-der-korrekt-geformten-Calls × Rate-der-korrekten-Tool-Auswahl × Rate-der-korrekten-Argumente. Die 90%+-Schlagzahlen schreiben sich zusammen; erwarten Sie 80–90 % End-to-End bei echten Workflows.',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -471,6 +538,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: 'Modelle, die nicht funktionieren', anchor: '#non-starters' },
       { label: 'Tool-Call-Format-Vergleich', anchor: '#format-comparison' },
+      { label: 'Die Laufzeitschicht', anchor: '#runtime-layer' },
+      { label: 'Andere veröffentlichte Tests', anchor: '#other-tests' },
       { label: 'Häufige Fehler', anchor: '#common-mistakes' },
       { label: 'Im DACH-Kontext', anchor: '#regional-context' },
       { label: 'Quellen', anchor: '#sources' },
@@ -513,7 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tool Calling ist das Modell, das strukturiertes JSON ausgibt, das ein Tool und seine Argumente benennt — die LLM-seitige Fähigkeit, die ein Chat-Modell in einen Agent umwandelt.** MCP, OpenAI-Tools, Anthropic-Tools und Clines XML sind alle Drahtformat-Ausdrücke der gleichen zugrundeliegenden Fähigkeit.',
         items: [
           '**Die Fähigkeit, die das Modell braucht:** ein Tool-Schema lesen, entscheiden, ob die Benutzeranfrage auf einen Tool-Call abgebildet wird, und eine strukturierte Antwort ausgeben, die das Tool benennt und Argumente liefert, die dem Schema entsprechen. Nicht freie Prosa mit Tool-Call-förmigen Text darin — ein strukturiertes Objekt, das das Harness ohne Heuristiken analysieren kann.',
-          '**Das Drahtformat variiert; die Fähigkeit nicht.** Ein Modell, das zuverlässig bei Openais JSON-Tools-Format Tool-Calls durchführt, führt normalerweise zuverlässig auch bei Clines XML und MCPs JSON-RPC Tool-Calls durch. Die Fähigkeit wird portiert; Reformatierungsfehler sind oberflächlich.',
+          '**Das Drahtformat variiert; die Fähigkeit nicht.** Ein Modell, das zuverlässig beim JSON-Tools-Format von OpenAI Tool-Calls durchführt, führt normalerweise zuverlässig auch bei Clines XML und MCPs JSON-RPC Tool-Calls durch. Die Fähigkeit wird portiert; Reformatierungsfehler sind oberflächlich.',
           '**Tool-Call-Training ist der günstigste und höchste Einfluss-Post-Training-Pass.** Die Schritte Gemma 3 → Gemma 4, Qwen2.5 → Qwen3 und Llama 3 → Llama 3.3 spiegeln alle dies wider. Neue Flagship-Open-Weight-Releases fügen regelmäßig Tool-Call-Training hinzu oder verbessern es; das ist das, was die zuverlässige Liste oben vom Rest der Open-Weight-Landschaft trennt.',
           '**Warum es für Agenten spezifisch wichtig ist:** Eine Agent-Schleife ist eine Sequenz von Tool Calls. Auch eine 95%ige Pro-Call-Zuverlässigkeitsrate schreibt sich zusammen — acht Schritte bei 95 % landen erfolgreich ~66 % der Zeit. Deshalb übertreffen eingegrenzte Harnesse mit Genehmigungstoren autonome Agenten bei echten Aufgaben: menschliche Genehmigung erholt sich von den Pro-Call-Fehlern.',
           'Für die Prompting-Techniken, die die Tool-Call-Zuverlässigkeit bei jedem konformen Modell verbessern, siehe [Chain-of-Thought-Prompting](/de/prompt-engineering/chain-of-thought-prompting) und [Tree-of-Thought und ReAct](/de/prompt-engineering/tree-of-thought-and-react) — beide reduzieren die Rate, mit der das Modell das falsche Tool wählt oder falsche Argumente liefert.',
@@ -593,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Stärken:** strikte Einhaltung von Tool-Schemas (niedrige Malformed-Call-Rate), gutes allgemeines Reasoning bei der Tool-Auswahl, komfortabel auf 24-GB-Consumer-GPUs und Apple-M-Series-Maschinen.',
           '**Fehlermodus:** konservativ bei verketteten Tool Calls. Gemma 4 pausiert manchmal, um den Benutzer nach einer klärenden Frage zu fragen, wo Llama 3.3 den nächsten Tool aufgerufen hätte. Dies ist eine Funktion, wenn Aufsicht das Ziel ist; ein Reibungspunkt, wenn Sie Autonomie möchten.',
-          '**Empfohlene Quantisierung:** Q4_K_M. Q5_K_M verbessert die Chat-Qualität, aber nicht merklich die Tool-Call-Zuverlässigkeit — der Dollar an zusätzlichem VRAM wird besser für einen längeren Kontext-Budget ausgegeben.',
+          '**Empfohlene Quantisierung:** Q4_K_M. Q5_K_M verbessert die Chat-Qualität, aber nicht merklich die Tool-Call-Zuverlässigkeit — der zusätzliche VRAM lässt sich besser für ein längeres Kontextbudget nutzen.',
           '**Beste Harness-Paarung:** jede der zuverlässigen Laufzeiten. Cline + Gemma 4 ist eine besonders saubere Paarung, weil Gemmas Konservativismus mit Clines Pro-Schritt-Genehmigung UX ausgerichtet ist.',
           '**Wo man es verwendet:** universelle Agent-Arbeit, Dokumentenverarbeitung, E-Mail-Triage, MCP-basierte Dateisystem- und Datenbankarbeit. Die Standard-Wahl, wenn Sie keinen bestimmten Grund haben, eines der anderen zu wählen.',
         ],
@@ -698,6 +767,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-de.webp',
         imageCaption: 'Vier Tool-Call-Formate verglichen: OpenAI JSON (Schema-validiert), Cline XML (sehr streng), MCP JSON-RPC 2.0 (Ecosystem-Standard), Aider SEARCH/REPLACE (exakt musterabgeglichen) — alle fünf Benchmark-Modelle verarbeiten alle vier Formate.',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: 'Warum ein zuverlässiges Modell trotzdem scheitert: die Laufzeitschicht',
+        content:
+          '**Ein Modell, das in einem Setup sauber Tools aufruft, kann in einem anderen scheitern, weil die Laufzeitumgebung die Ausgabe des Modells in einen strukturierten Aufruf übersetzen muss.** PromptQuorum hat die Dokumentation von vier Laufzeitumgebungen am 23. Dezember 2026 gelesen. Die Tests oben hielten die Laufzeitumgebung konstant; die folgenden Einstellungen stammen aus diesen Dokumenten und waren nicht Teil dieser Tests.',
+        items: [
+          '**llama.cpp:** Laut Dokument zu Function Calling brauchen Tool-Aufrufe das Flag `--jinja`, damit das Chat-Template des Modells verwendet wird. Modelle mit eingebautem Handler (das Dokument nennt Llama 3.x, Qwen 2.5, Hermes-artige Modelle, Mistral Nemo und GPT-OSS) werden nativ geparst, andere fallen auf einen generischen Handler zurück. Dasselbe Dokument warnt, dass extreme KV-Cache-Quantisierung (zum Beispiel `-ctk q4_0`) Tool Calling verschlechtern kann.',
+          '**vLLM:** Die Dokumentation verlangt `--enable-auto-tool-choice` und einen `--tool-call-parser`, der zum Modell passt (zum Beispiel `hermes`, `llama3_json` oder `qwen3_xml`). Sie hält fest, dass der Parser einen parsbaren, aber nicht unbedingt guten Aufruf garantiert. Die Modellkarte von Qwen3.6-27B auf Hugging Face nennt für vLLM `--tool-call-parser qwen3_coder`.',
+          '**LM Studio:** Die Dokumentation zur Tool-Nutzung unterscheidet Modelle mit nativer Tool-Unterstützung (mit Hammer-Symbol) von Modellen mit Standardunterstützung. Lässt sich die Ausgabe nicht parsen, erscheint der Aufruf als Klartext in `content` statt in `tool_calls`.',
+          '**Ollama:** Jede Modellseite in der Ollama-Bibliothek listet die Fähigkeiten. Ein `tools`-Tag bedeutet, dass sich das Modell mit dem Feld `tools` der Chat-API nutzen lässt, die auch parallele Aufrufe und Streaming unterstützt. Prüfen Sie das Tag, bevor Sie ein Modell testen. Beispiel einer Bibliotheksseite: [Qwen3.6](https://ollama.com/library/qwen3.6), gelesen am 23. Dezember 2026.',
+          '**Template-Unterschiede sehen wie Modellfehler aus:** Der Test von jdhodges (unten) führt die niedrigen Werte von xLAM-2 8B (15 %) und Hammer 2.1 7B (20 %) in LM Studio auf die Kompatibilität mit dem Chat-Template zurück, nicht auf die Modelle selbst. Liegt ein Modell weit unter seinen veröffentlichten Werten, testen Sie es mit einer Laufzeitumgebung und einem Template, die seine Autoren dokumentieren.',
+          '**Anzahl der Tools:** [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) berichtet, dass die Auswahl schwerer fällt, je mehr Tools oder MCP-Server aktiv sind. [InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/) berichtet, dass erfundene Funktionsnamen bei kleineren Modellen mit vielen definierten Tools häufiger auftreten, und rät bei 7B-Modellen zu weniger als 5-10 Tools (beide gelesen am 23. Dezember 2026). PromptQuorum hat das nicht gemessen; stellen Sie nur die MCP-Tools bereit, die eine Aufgabe braucht.',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: 'So schneiden andere veröffentlichte Tests ab',
+        content:
+          '**Unabhängige Tests lokaler Modelle bewerten manche kleinen Modelle höher als dieser Leitfaden und verwenden andere Kennzahlen.** PromptQuorum hat die drei folgenden Beiträge am 23. Dezember 2026 gelesen. Die Zahlen stammen von den jeweiligen Autoren und sind weder untereinander noch mit der Rate wohlgeformter Aufrufe oben vergleichbar.',
+        columns: ['Test', 'Aufbau', 'Berichtetes Ergebnis'],
+        rows: [
+          { 'Test': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/), 30. Juni 2025', 'Aufbau': '21 Modelle, 3.570 Tests, MacBook Pro M4 Max 128 GB', 'Berichtetes Ergebnis': 'Qwen3 14B Q4_K_M F1 0,971; Llama 3.3 70B 0,607' },
+          { 'Test': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/), 19. März 2026', 'Aufbau': '13 Modelle, 40 Fälle, LM Studio, AMD AI Max+ 395', 'Berichtetes Ergebnis': 'Qwen3.5 4B 97,5 %; GLM-4.7-Flash 95 %; Qwen3 8B 85 %' },
+          { 'Test': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd), 11. Okt. 2026', 'Aufbau': 'Ollama, 6-GB-GPU, 42 Fälle x 5 Läufe je Modell', 'Berichtetes Ergebnis': 'Qwen3 8B 3-Bit 93 %; gemma4:latest 78 %; Llama 3.2 71 %' },
+          { 'Test': 'PromptQuorum (dieser Leitfaden)', 'Aufbau': 'Cline 3.x, Ollama, ~3.000 bewertete Aufrufe, 5 Modelle', 'Berichtetes Ergebnis': '~91–97 % wohlgeformte Aufrufe je Modell' },
+        ],
+        items: [
+          '**Docker (30. Juni 2025):** bewertete die Tool-Auswahl als F1 über 3.570 Tests. Qwen3 14B Q4_K_M erreichte 0,971 bei rund 142 Sekunden je Interaktion, Llama 3.3 70B Q4_K_M kam in diesem Aufbau auf 0,607. Docker berichtet für die Modelle, bei denen es beide Varianten ausprobierte, keinen signifikanten Unterschied zwischen quantisierten und nicht quantisierten Varianten. Das weicht von den ~97 % oben ab, die wohlgeformte Aufrufe zählen, nicht den F1 der Tool-Auswahl.',
+          '**jdhodges (19. März 2026):** bewertete 13 Modelle an 40 Fällen in LM Studio. Qwen3.5 4B bestand 97,5 %, GLM-4.7-Flash 95 %. Der Autor stellt fest, dass die Modellgröße in diesem Satz die Qualität nicht vorhersagte; das 3,4 GB große Qwen3.5 4B schlug größere Modelle.',
+          '**sumikaapp, auf Japanisch (11. Oktober 2026):** ließ 42 Fälle je Modell fünfmal auf Ollama mit einer 6-GB-GPU laufen. Ein 3-Bit-Qwen3 8B erreichte 93 % (Q4_K_M 84 %), gemma4:latest 78 %, Llama 3.2 3B 71 % und gemma4:e2b-it-qat 41 %.',
+          '**Was das für diese Seite bedeutet:** In den eigenen Tests von PromptQuorum gaben die geprüften Modelle unter 7B (Llama 3.2 1B und 3B, Phi-3 Mini, Gemma 2 2B) fehlerhafte Aufrufe aus. Die Tests oben bewerten Modelle der Klassen Qwen3.5 4B und 8B anders, nutzten aber neuere Modelle in anderen Aufbauten. Modellgeneration, Chat-Template und Bewertung unterscheiden sich, daher sind die Ergebnisse schwer vergleichbar; testen Sie ein kleines Modell mit Ihren eigenen Tools und seinem dokumentierten Template, bevor Sie es ausschließen oder einsetzen.',
+          '**Koreanischsprachige Beiträge:** Ein Beitrag auf brunch.co.kr ([Link](https://brunch.co.kr/@2a50c213d2ac47c/118), 26. Juni 2026) berichtet, dass Qwen 3.5 9B auf einer RTX 4060 Ti mit 8 GB bei Programmieraufgaben mit Tool-Nutzung in Wiederholungsschleifen geriet; der Autor ergänzt, Modelle der Klasse 27B bis 35B seien Berichten zufolge gut genug, dass Programmieren „kein großes Problem“ sei (Hörensagen; PromptQuorum hat das nicht getestet). Ein velog-Tutorial ([Link](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent), 19. April 2026) gibt an, dass der Tool-Call-Parser `qwen3_coder` für Qwen3.6-35B-A3B unter vLLM erforderlich ist.',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Häufige Fehler beim Auswahl eines Tool-Calling-Modells',
@@ -713,11 +816,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'regional-context',
         title: 'Im DACH-Kontext: Lokale Inferenz und regulatorische Anforderungen',
         content:
-          '**Lokale Modell-Inferenz bietet erhebliche Vorteile für DACH-Unternehmen unter Datenschutz- und Compliance-Anforderungen.** Die fünf zuverlässigen Tool-Calling-Modelle in diesem Leitfaden können vollständig lokal, on-premise oder in privaten Clouds ausgeführt werden — ein kritischer Vorteil für regulierte Industrien.',
+          '**Lokale Inferenz kann für Unternehmen im DACH-Raum relevant sein, weil Eingaben das eigene Netz nicht verlassen müssen; ob das für einen konkreten Einsatz reicht, hängt vom Einzelfall ab.** Die fünf Modelle dieses Leitfadens lassen sich lokal oder on-premise betreiben. Dieser Abschnitt ist keine Rechtsberatung.',
         items: [
-          '**DSGVO Artikel 28 (Auftragsverarbeitung):** Lokale Inferenz auf unternehmenseigener Hardware oder privaten Clouds erfüllt die Anforderungen für Auftragsverarbeiter, da keine personenbezogenen Daten an externe Anbieter übertragen werden. Stellen Sie sicher, dass Ihr Ollama-Setup auf gesicherter, mit BSI-Grundschutz-Katalogen konformer Infrastruktur läuft. Dies ist ein Wettbewerbsvorteil: Anbieter von Cloud-KI-APIs können "On-Demand-Abschaltung" nicht garantieren, wenn Anforderungen DSGVO erzwingen.',
-          '**BSI-Grundschutz-Kataloge:** Das Bundesamt für Sicherheit in der Informationstechnik (BSI) empfiehlt für kritische Systeme: lokale Datenverarbeitung, Verschlüsselung in Ruhe und Transporte, und regelmäßige Sicherheitsaudits. Alle fünf Modelle dieser Liste können auf BSI-zertifizierte oder -erprobte Infrastruktur (Univention UCSM, NetScaler-Appliances, Kubernetes unter Sicherheitshärtung) bereitgestellt werden.',
-          '**Deutscher Mittelstand und Enterprise-Standards:** DACH-Mittelstandsunternehmen bevorzugen Kontrollierbarkeit. On-Premise-Modelle wie Gemma 4 27B oder Qwen3 32B auf lokaler Hardware (M-series MacBooks für kleine Teams, RTX-Rigs für größere Abteilungen) entsprechen den Erwartungen, dass keine Daten das Unternehmen verlassen. Für Finanzdienstleistungen (BaFin-reguliert), im Gesundheitswesen (KHZV, IfSG) und Rechtswesen wird dies zum Einkaufskriterium.',
+          '**DSGVO und Auftragsverarbeitung (Art. 28, [EUR-Lex](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679), gelesen am 23. Dezember 2026):** Läuft ein Modell auf eigener Hardware, werden je nach Aufbau keine personenbezogenen Daten an einen externen API-Anbieter weitergegeben; dadurch kann sich der Umfang nötiger Auftragsverarbeitungsverträge ändern. Welche DSGVO-Pflichten bleiben (Rechtsgrundlage, Verzeichnis der Verarbeitungstätigkeiten, technische und organisatorische Maßnahmen), klären Sie mit Ihrer oder Ihrem Datenschutzbeauftragten.',
+          '**BSI-Grundschutz:** Das BSI beschreibt den [IT-Grundschutz](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) (gelesen am 23. Dezember 2026) als Methode, Anleitung und Empfehlung zur Absicherung von Daten, Systemen und Informationen für Behörden, Unternehmen und Institutionen. Ein lokal betriebenes Modell ersetzt eine solche Absicherung nicht; der Rechner, auf dem es läuft, gehört in Ihr bestehendes Sicherheitskonzept (Zugriffe, Updates, Verschlüsselung, Protokollierung).',
+          '**Mittelstand und regulierte Branchen:** Für manche Unternehmen ist die Kontrolle über die eigenen Daten ein Auswahlkriterium. In Branchen mit eigenen Aufsichtsanforderungen, etwa im Finanz- oder Gesundheitswesen, gelten zusätzliche Vorgaben, die dieser Leitfaden nicht prüft; klären Sie sie vor dem Einsatz mit der zuständigen Stelle.',
         ],
       },
       sources: {
@@ -729,6 +832,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama Model Library](https://ollama.com/library) — Modellverfügbarkeit, Tool-Call-Support-Flaggen, oben referenzierte Quantisierungsstufen.',
           '[modelcontextprotocol/servers GitHub repository](https://github.com/modelcontextprotocol/servers) — referenzielle Dateisystem-, sqlite-, postgres-, Puppeteer- und GitHub-Server, die im Test-Set verwendet werden.',
           '[Hugging Face model cards for Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — offizielle Tool-Call-Training-Dokumentation pro Modell.',
+          '[Ollama-Dokumentation zu Tool Calling](https://docs.ollama.com/capabilities/tool-calling) — Feld `tools`, parallele Aufrufe und Streaming; gelesen am 23. Dezember 2026.',
+          '[llama.cpp-Dokument zu Function Calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, native Handler und die KV-Cache-Warnung; gelesen am 23. Dezember 2026.',
+          '[vLLM-Dokumentation zu Tool Calling](https://docs.vllm.ai/en/latest/features/tool_calling/) — automatische Tool-Auswahl und Parser; gelesen am 23. Dezember 2026.',
+          '[LM-Studio-Dokumentation zur Tool-Nutzung](https://lmstudio.ai/docs/developer/openai-compat/tools) — native gegenüber Standard-Unterstützung; gelesen am 23. Dezember 2026.',
+          '[Modellkarte Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) — Aussage zu Tool Calling und vLLM-Startparameter; gelesen am 23. Dezember 2026.',
+          '[Modellkarte Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — Lizenz und Beschreibung des Agenten-Einsatzes; gelesen am 23. Dezember 2026.',
+          '[Ollama-Bibliothek: Qwen3.6](https://ollama.com/library/qwen3.6) — Tags und Fähigkeiten; gelesen am 23. Dezember 2026.',
+          '[Ollama-Bibliothek: Qwen4](https://ollama.com/library/qwen4) — Tags und Fähigkeiten; gelesen am 23. Dezember 2026.',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — Test mit 21 Modellen, 30. Juni 2025; gelesen am 23. Dezember 2026.',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — LM-Studio-Test, 19. März 2026; gelesen am 23. Dezember 2026.',
+          '[sumikaapp auf note.com](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — japanischer Ollama-Vergleich, 11. Oktober 2026; gelesen am 23. Dezember 2026.',
+          '[brunch.co.kr: Was lokale LLMs können und was nicht](https://brunch.co.kr/@2a50c213d2ac47c/118) — koreanischer Beitrag zu einem 9B-Modell auf einer 8-GB-GPU, 26. Juni 2026; gelesen am 23. Dezember 2026.',
+          '[velog: Tutorial zu Qwen3.6, vLLM und Tool Calling](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — Parser-Einrichtung, 19. April 2026; gelesen am 23. Dezember 2026.',
+          '[NeverCodeAlone: Modelle für MCP und Tool Handling](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — Praxisnotizen zu Templates, Parsern und Tool-Anzahl; gelesen am 23. Dezember 2026.',
+          '[InsiderLLM: Function Calling mit lokalen LLMs](https://insiderllm.com/guides/function-calling-local-llms/) — Praxisleitfaden zu Laufzeitumgebungen und Tool-Listen; gelesen am 23. Dezember 2026.',
+          '[EUR-Lex: Verordnung (EU) 2016/679 (DSGVO)](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32016R0679) — Art. 28 „Auftragsverarbeiter“; gelesen am 23. Dezember 2026.',
+          '[BSI: IT-Grundschutz](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) — Beschreibung der Methodik; gelesen am 23. Dezember 2026.',
         ],
       },
       faq: {
@@ -777,15 +897,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ändern neuere Releases wie Qwen3.6 oder Llama 4 diese Empfehlungen?',
-            a: 'Für Tool Calling noch nicht. Qwen3.6 (27B dense plus ein 35B-A3B-MoE) ist die neuere Qwen-Generation und der natürliche Kandidat für einen ersten Test auf einem 24-GB-Rig, hat aber diese MCP-Testrunde noch nicht durchlaufen, und Qwen3.6 hat noch keine dedizierte Coder-Variante als Ersatz für Qwen3-Coder 30B veröffentlicht. Llama 4 Scout und Maverick sind große MoE-Modelle — Scout benötigt ~55 GB VRAM bei Q4, eine andere Hardware-Klasse als die 24-GB-Rigs dieses Leitfadens, kein Drop-in-Upgrade gegenüber Llama 3.3 70B. Die fünf getesteten Modelle oben bleiben die Empfehlungen, bis neuere Releases denselben Benchmark durchlaufen haben; behandeln Sie sie als Kandidaten für eine Evaluation auf Ihrem eigenen Workload, nicht als automatische Upgrades.',
+            a: 'Für Tool Calling noch nicht. Qwen3.6 (27B dense und ein 35B-Modell) ist eine der neueren Qwen-Generationen und ein naheliegender erster Kandidat für ein 24-GB-Rig, hat aber diese MCP-Testrunde nicht durchlaufen. PromptQuorum fand am 23. Dezember 2026 keine dedizierte Qwen3.6-Coder-Variante. Llama 4 Scout und Maverick sind große MoE-Modelle — Scout benötigt ~55 GB VRAM bei Q4, eine andere Hardware-Klasse als die 24-GB-Rigs dieses Leitfadens, kein Drop-in-Upgrade gegenüber Llama 3.3 70B. Die fünf getesteten Modelle oben bleiben die Empfehlungen, bis neuere Releases denselben Benchmark durchlaufen haben; behandeln Sie sie als Kandidaten für eine Evaluation auf Ihrem eigenen Workload, nicht als automatische Upgrades.',
           },
           {
             q: 'Muss ich die DSGVO bei lokaler Inferenz von Tool-Calling-Modellen beachten?',
-            a: 'Ja, wenn personenbezogene Daten betroffen sind. DSGVO Artikel 28 regelt Auftragsverarbeitung — die lokale Inferenz auf unternehmenseigener Hardware erfüllt diese Anforderungen, da keine Daten an externe API-Anbieter übertragen werden. Stellen Sie sicher, dass Ihr Ollama-Setup auf BSI-Grundschutz-konformer Infrastruktur läuft. Dokumentieren Sie die Datenschutz-Architektur für interne Audits und BaFin-/KDG-Überprüfungen. Dies ist ein großer Wettbewerbsvorteil für DACH-Unternehmen im Finanzsektor, Gesundheitswesen und Rechtswesen.',
+            a: 'Ja, wenn personenbezogene Daten verarbeitet werden: Die DSGVO gilt unabhängig davon, ob ein Modell lokal oder in der Cloud läuft. Bei lokaler Inferenz gehen die Daten des Modells je nach Aufbau nicht an einen externen API-Anbieter; Tools wie GitHub- oder Browser-Server können Daten dennoch extern übertragen. Ob sich die Auftragsverarbeitung nach Art. 28 DSGVO dadurch erübrigt, hängt vom Aufbau ab. Verantwortlich bleiben Sie für Rechtsgrundlage, Zugriffsschutz und Dokumentation. Dies ist keine Rechtsberatung; lassen Sie den konkreten Einsatz von Ihrer oder Ihrem Datenschutzbeauftragten prüfen.',
           },
           {
             q: 'Ist dieses Setup für deutsche Mittelstand-Unternehmen geeignet?',
-            a: 'Ja, besonders für kleine bis mittlere Unternehmen (SMEs) in DACH. Gemma 4 27B auf einem Apple M-series MacBook Pro (64 GB) oder einer RTX 4090 bietet vollständige Kontrolle über die Modell-Inferenz ohne Cloud-Abhängigkeiten — das entspricht deutschen Unternehmensstandards für IT-Kontrolle und Datenschutz. Viele DACH-Mittelstände bevorzugen lokale Systeme aus Gründen der Kontrolle, Compliance und niedrigeren Betriebskosten. Q4_K_M-Quantisierung bietet auch ein gutes Preis-Leistungs-Verhältnis für die Mittelstandskalkulation — ein einzelnes MacBook oder ein RTX-Rig ersetzt Tausende in API-Gebühren.',
+            a: 'Das hängt vom Einsatz ab. Für kleine und mittlere Unternehmen kann das Setup passen, wenn sie Hardware und Betrieb selbst verantworten wollen. Gemma 4 27B läuft laut diesem Leitfaden in Q4_K_M mit ~16 GB VRAM, also auf einer 24-GB-GPU oder einem Mac mit 32 GB Unified Memory. Das Modell ist nur ein Teil: Updates, Zugriffsschutz, Backups und Betrieb liegen bei Ihnen. Ob sich das gegenüber API-Gebühren rechnet, hängt von Ihrer Nutzung ab; diese Seite hat das nicht berechnet.',
           },
           {
             q: 'Was ist das beste kleine lokale Modell für Tool Calling?',
@@ -794,6 +914,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Wie teste ich die Tool-Calling-Genauigkeit eines lokalen LLM?',
             a: 'Halten Sie das Harness konstant und variieren Sie nur das Modell. Wählen Sie die MCP-Server oder Tools, die Sie wirklich einsetzen, schreiben Sie 30–50 Aufgaben-Prompts pro Tool (Einzelaufrufe, mehrstufige Pläne, parallele Aufrufe), lassen Sie jeden Prompt dreimal laufen und bewerten Sie pro Aufruf vier Signale: wohlgeformt gemäß Schema, richtiges Tool gewählt, richtige Argumente, erfolgreiche Ausführung. Geben Sie Bandbreiten statt scheinpräziser Zahlen an. Unser eigener Lauf umfasst 600 bewertete Aufrufe pro Modell. Öffentliche Suiten wie BFCL liefern eine Richtung, bilden MCP-Workloads aber nicht eins zu eins ab – nutzen Sie sie für die Vorauswahl und Ihre eigenen Prompts für die Entscheidung.',
+          },
+          {
+            q: 'Welche Plattform ist die beste für lokales Tool Calling, und wie schalte ich es in Ollama, LM Studio, llama.cpp oder vLLM ein?',
+            a: 'PromptQuorum hat diese Laufzeitumgebungen nicht gerankt; die Tests oben nutzten Ollama. Tool Calling ist eine Einstellung der Laufzeitumgebung und eine Eigenschaft des Modells. In Ollama wählen Sie ein Modell, dessen Bibliotheksseite die Fähigkeit `tools` nennt, und senden ein `tools`-Array mit der Chat-Anfrage. In LM Studio bevorzugen Sie ein Modell mit Hammer-Symbol (native Unterstützung) und prüfen, dass der Aufruf in `tool_calls` ankommt, nicht in `content`. Bei llama.cpp starten Sie `llama-server` mit `--jinja`. Bei vLLM starten Sie den Server mit `--enable-auto-tool-choice` und einem `--tool-call-parser`, der zum Modell passt. Die Angaben stammen aus der Dokumentation der Projekte, gelesen am 23. Dezember 2026.',
+          },
+          {
+            q: 'Beherrschen Modelle unter 7B Tool Calling?',
+            a: 'In den Tests von PromptQuorum gaben die geprüften Modelle unter 7B (Llama 3.2 1B und 3B, Phi-3 Mini, Gemma 2 2B) jenseits trivialer Einzelschritt-Aufgaben fehlerhafte Aufrufe aus. Andere veröffentlichte Tests bewerten einige kleine, neuere Modelle deutlich höher: Im Test von jdhodges (19. März 2026) bestand Qwen3.5 4B 97,5 % von 40 Fällen, und ein japanischer Test (11. Oktober 2026) erreichte mit einem 3-Bit-Qwen3 8B auf einer 6-GB-GPU 93 %. Die Ergebnisse unterscheiden sich wegen Modellgeneration, Chat-Template und Bewertung. Testen Sie ein kleines Modell mit Ihren eigenen Tools, bevor Sie sich darauf verlassen.',
+          },
+          {
+            q: 'Welche neueren lokalen Modelle nennen Tool Calling, und wurden sie hier getestet?',
+            a: 'Keines der Modelle in dieser Antwort war Teil der Tests von PromptQuorum. Am 23. Dezember 2026 sagt die Modellkarte von Qwen3.6-27B auf Hugging Face (Apache-2.0, April 2026), das Modell sei stark im Tool Calling, und die Ollama-Bibliothek führt `qwen3.6:27b` und `qwen3.6:35b` mit der Fähigkeit `tools`. Die Karte von Qwen3.8-27B (August 2026, Apache-2.0) beschreibt den Einsatz in Agenten, und Ollama führt ein Modell Qwen4 35B-A3B mit dem Tag `tools`. Behandeln Sie sie als Kandidaten, die Sie mit Ihren eigenen Tools prüfen.',
           },
         ],
       },
@@ -815,8 +947,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Meilleurs modèles locaux pour Tool Calling en 2026 : Benchmarks et comparaison',
@@ -837,6 +969,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -857,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3-Coder MCP',
     ],
     leadAnswerBlock:
-      '**Cinq modèles locaux exécutent fiablement les Tool Calls en 2026 : Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B et Llama 3.3 70B. Llama 3.3 70B a le plafond le plus élevé (~97 % de taux d\'appel bien formé sur les serveurs MCP) mais nécessite 48 GB+ VRAM. Qwen3-Coder 30B est le meilleur choix pour le travail orienté code. Gemma 4 27B est le meilleur choix polyvalent pour les plates-formes VRAM 24 GB. GLM-4.7 32B gagne sur les tâches d\'agent long contexte (fenêtre de contexte 128K directement). Qwen3 32B est le recours équilibré. Les modèles en dessous de 7B et la plupart des modèles polyvalents sans entraînement explicite Tool Call émettent des appels mal formés dans les mêmes charges de travail — l\'échec incombe au modèle, pas au harness. La quantification plus dure que Q4_K_M sur les plus petits modèles de cette liste dégrade la fiabilité sensiblement ; Q4_K_M est le plancher de production.**',
+      '**Cinq modèles locaux appellent les outils de façon fiable dans les tests MCP de PromptQuorum. Llama 3.3 70B a le score le plus haut (~97 % d\'appels bien formés) mais exige 48 GB+ de VRAM ; pour 24 GB, Gemma 4 27B (ou GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B).**',
     quickAnswerTop: {
       fr: {
         question: 'Quel modèle local est le meilleur pour Tool Calling en 2026 ?',
@@ -871,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La portabilité de format est élevée — le même modèle gère les outils OpenAI, le XML de Cline, le JSON-RPC MCP et les blocs diff d\'Aider sans reconfiguration.',
           'La fiabilité du monde réel est taux-d\'appels-bien-formés × taux-de-sélection-correcte-d\'outil × taux-d\'arguments-corrects. Les chiffres 90%+ se composent ; attendez-vous à 80–90 % end-to-end sur les flux de travail réels multi-étapes.',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -887,6 +1021,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: 'Modèles qui ne fonctionnent pas', anchor: '#non-starters' },
       { label: 'Comparaison des formats Tool Call', anchor: '#format-comparison' },
+      { label: 'La couche d\'exécution', anchor: '#runtime-layer' },
+      { label: 'Autres tests publiés', anchor: '#other-tests' },
       { label: 'Erreurs courantes', anchor: '#common-mistakes' },
       { label: 'Sources', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
@@ -912,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          '**Meilleur dans l\'ensemble (24 GB VRAM) :** Gemma 4 27B — Q4_K_M, ~16 GB VRAM, fiable sur les quatre serveurs MCP de référence (système de fichiers, sqlite, marionnette, GitHub).',
+          '**Meilleur dans l\'ensemble (24 GB VRAM) :** Gemma 4 27B — Q4_K_M, ~16 GB VRAM, fiable sur les quatre serveurs MCP de référence (système de fichiers, sqlite, puppeteer, GitHub).',
           '**Meilleur long contexte (24 GB VRAM) :** GLM-4.7 32B — contexte 128K, ~20 GB VRAM à Q4_K_M.',
           '**Meilleur pour le code :** Qwen3-Coder 30B — ~18 GB VRAM à Q4_K_M, le plus fort sur `replace_in_file` et outils MCP de code.',
           '**Plafond le plus élevé :** Llama 3.3 70B — ~42 GB VRAM à Q4_K_M, plus lent que les cinq autres mais plus fiable sur les appels d\'outils chaînés.',
@@ -959,7 +1095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Le test a maintenu le harness constant et n\'a varié que le modèle.** Même client MCP, mêmes serveurs, mêmes prompts — les défaillances reviennent au modèle, pas au runtime.',
         items: [
           '**Setup :** Cline 3.x dans VS Code (le validateur Tool Call le plus strict que nous avons testé) plus Goose+MCP pour le côté headless. Backend Ollama 0.5+ servant chaque modèle à Q4_K_M sauf indication contraire.',
-          '**Serveurs :** les quatre serveurs MCP de référence — `système de fichiers` (lire/écrire un répertoire en sandbox), `sqlite` (lecture seule par défaut, rôle d\'écriture pour tâches spécifiques), `marionnette` (navigateur headless), `GitHub` (gestion PR et problèmes avec PAT à granularité fine). Mêmes versions de serveur sur tous les modèles.',
+          '**Serveurs :** les quatre serveurs MCP de référence — `système de fichiers` (lire/écrire un répertoire en sandbox), `sqlite` (lecture seule par défaut, rôle d\'écriture pour tâches spécifiques), `puppeteer` (navigateur headless), `GitHub` (gestion PR et problèmes avec PAT à granularité fine). Mêmes versions de serveur sur tous les modèles.',
           '**Ensemble de prompts :** 50 prompts de tâche par serveur, répétés 3 fois par modèle = 600 appels notés par modèle sur 4 serveurs (~3 000 au total sur les 5 modèles). Les prompts couvrent les tâches single-outil ("lire ce fichier"), les plans multi-étapes ("trouver les références à X dans le repo"), et les appels parallèles ("lister ces 3 répertoires").',
           '**Notation :** quatre signaux par appel. **Bien formé** — l\'appel analyse correctement par rapport au schéma d\'outil. **Sélection correcte** — le bon outil a été choisi pour la tâche. **Arguments corrects** — les valeurs d\'argument correspondent à ce que la tâche a exigé. **Succès d\'exécution** — l\'appel a produit le résultat attendu.',
           '**Matériel :** MacBook Pro Apple M5 Max 64 GB pour les petits modèles (jusqu\'à GLM-4.7 32B) ; NVIDIA L40S 48 GB et 2× RTX 3090 24 GB pour Llama 3.3 70B. Tous les modèles maintenus à des débits de jetons utilisables (≥10 tokens/s) donc la latence n\'était pas le mode de défaillance.',
@@ -1044,7 +1180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3-Coder 30B est le meilleur Tool Caller sur travail MCP orienté code.** `replace_in_file`, `read_file`, actions de navigateur conscientes du code et gestion GitHub PR bénéficient toutes du code-finetuning intégré.',
         items: [
           '**Points forts :** taux d\'appel bien formé le plus élevé sur outils MCP code (~96 %), fort sur tâches d\'agent multi-fichiers, VRAM inférieur aux autres picks 32B (~18 GB à Q4_K_M).',
-          '**Mode de défaillance :** plus faible sur serveurs non-code. Fiabilité sqlite et marionnette baisse par rapport à Gemma 4 — Qwen3-Coder traite les requêtes de base de données et les actions de navigateur moins idiomatiquement que les modèles polyvalents.',
+          '**Mode de défaillance :** plus faible sur serveurs non-code. Fiabilité sqlite et puppeteer baisse par rapport à Gemma 4 — Qwen3-Coder traite les requêtes de base de données et les actions de navigateur moins idiomatiquement que les modèles polyvalents.',
           '**Quantification recommandée :** Q4_K_M. Q5_K_M est le petit pas vers le haut si vous voulez raisonnement code plus aiguisé.',
           '**Où l\'utiliser :** agents de codage Cline + Continue.dev, refactors de repo, débogage explorateur de bug. Appariez avec Gemma 4 si votre agent touche aussi serveurs non-code.',
         ],
@@ -1113,6 +1249,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-fr.webp',
         imageCaption: 'Quatre formats de tool calling comparés : OpenAI JSON (validé par schéma), Cline XML (très strict), MCP JSON-RPC 2.0 (standard de l\'écosystème), Aider SEARCH/REPLACE (correspondance mot pour mot) — les cinq modèles gèrent les quatre formats.',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: 'Pourquoi un modèle fiable échoue quand même : la couche d\'exécution',
+        content:
+          '**Un modèle qui appelle bien les outils dans une configuration peut échouer dans une autre, car l\'environnement d\'exécution doit transformer la sortie du modèle en appel structuré.** PromptQuorum a lu la documentation de quatre environnements d\'exécution le 23 décembre 2026. Les tests ci-dessus ont gardé l\'environnement fixe ; les réglages ci-dessous viennent de ces documents et ne faisaient pas partie de ces tests.',
+        items: [
+          '**llama.cpp :** son document sur le function calling indique que les appels d\'outils exigent l\'option `--jinja` pour utiliser le modèle de chat du modèle. Les modèles dotés d\'un gestionnaire intégré (le document cite Llama 3.x, Qwen 2.5, les modèles de type Hermes, Mistral Nemo et GPT-OSS) sont analysés nativement ; les autres passent par un gestionnaire générique. Le même document avertit qu\'une quantification extrême du cache KV (par exemple `-ctk q4_0`) peut nuire au tool calling.',
+          '**vLLM :** la documentation exige `--enable-auto-tool-choice` et un `--tool-call-parser` adapté au modèle (par exemple `hermes`, `llama3_json` ou `qwen3_xml`). Elle précise que l\'analyseur garantit un appel analysable, pas un bon appel. La fiche du modèle Qwen3.6-27B sur Hugging Face indique `--tool-call-parser qwen3_coder` pour vLLM.',
+          '**LM Studio :** sa documentation sur l\'usage des outils distingue les modèles à prise en charge native (repérés par une icône de marteau) de ceux à prise en charge par défaut. Si la sortie ne peut pas être analysée, l\'appel apparaît en texte brut dans `content` au lieu de `tool_calls`.',
+          '**Ollama :** chaque page de modèle de la bibliothèque Ollama liste ses capacités. Une étiquette `tools` signifie que le modèle s\'utilise avec le champ `tools` de l\'API de chat, qui prend aussi en charge les appels parallèles et le streaming. Vérifiez l\'étiquette avant de tester un modèle. Exemple de page de la bibliothèque : [Qwen3.6](https://ollama.com/library/qwen3.6), lu le 23 décembre 2026.',
+          '**Un modèle de chat inadapté ressemble à un échec du modèle :** le test de jdhodges (ci-dessous) attribue les faibles scores de xLAM-2 8B (15 %) et de Hammer 2.1 7B (20 %) dans LM Studio à la compatibilité du modèle de chat, et non aux modèles eux-mêmes. Si un modèle score très en dessous de ses chiffres publiés, testez-le sur un environnement et un modèle de chat documentés par ses auteurs.',
+          '**Nombre d\'outils :** [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) rapporte que le choix de l\'outil devient plus difficile plus il y a d\'outils ou de serveurs MCP actifs. [InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/) rapporte que les noms de fonctions inventés sont plus fréquents quand beaucoup d\'outils sont définis sur de petits modèles, et conseille de rester sous 5 à 10 outils pour les modèles 7B (les deux lus le 23 décembre 2026). PromptQuorum ne l\'a pas mesuré ; n\'exposez que les outils MCP dont la tâche a besoin.',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: 'Comment se comparent les autres tests publiés',
+        content:
+          '**Des tests indépendants de modèles locaux notent certains petits modèles plus haut que ce guide, avec d\'autres métriques.** PromptQuorum a lu les trois articles ci-dessous le 23 décembre 2026. Les chiffres sont ceux des auteurs et ne sont comparables ni entre eux ni avec le taux d\'appels bien formés ci-dessus.',
+        columns: ['Test', 'Configuration', 'Résultat rapporté'],
+        rows: [
+          { 'Test': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/), 30 juin 2025', 'Configuration': '21 modèles, 3 570 tests, MacBook Pro M4 Max 128 GB', 'Résultat rapporté': 'Qwen3 14B Q4_K_M F1 0,971 ; Llama 3.3 70B 0,607' },
+          { 'Test': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/), 19 mars 2026', 'Configuration': '13 modèles, 40 cas, LM Studio, AMD AI Max+ 395', 'Résultat rapporté': 'Qwen3.5 4B 97,5 % ; GLM-4.7-Flash 95 % ; Qwen3 8B 85 %' },
+          { 'Test': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd), 11 oct. 2026', 'Configuration': 'Ollama, GPU 6 GB, 42 cas x 5 passages par modèle', 'Résultat rapporté': 'Qwen3 8B 3 bits 93 % ; gemma4:latest 78 % ; Llama 3.2 71 %' },
+          { 'Test': 'PromptQuorum (ce guide)', 'Configuration': 'Cline 3.x, Ollama, ~3 000 appels notés, 5 modèles', 'Résultat rapporté': '~91-97 % d\'appels bien formés par modèle' },
+        ],
+        items: [
+          '**Docker (30 juin 2025) :** a noté le choix d\'outil en F1 sur 3 570 tests. Qwen3 14B Q4_K_M a atteint 0,971 pour environ 142 secondes par interaction, tandis que Llama 3.3 70B Q4_K_M a obtenu 0,607 dans ce banc. Docker ne rapporte aucune différence significative entre variantes quantifiées et non quantifiées pour les modèles où il a essayé les deux. Cela diffère des ~97 % ci-dessus, qui comptent les appels bien formés et non le F1 du choix d\'outil.',
+          '**jdhodges (19 mars 2026) :** a évalué 13 modèles sur 40 cas dans LM Studio. Qwen3.5 4B a réussi 97,5 % et GLM-4.7-Flash 95 %. L\'auteur constate que la taille du modèle ne prédisait pas la qualité dans cet ensemble ; Qwen3.5 4B (3,4 GB) a devancé des modèles plus grands.',
+          '**sumikaapp, en japonais (11 octobre 2026) :** a lancé 42 cas cinq fois par modèle sur Ollama avec un GPU de 6 GB. Un Qwen3 8B en 3 bits a atteint 93 % (Q4_K_M 84 %), gemma4:latest 78 %, Llama 3.2 3B 71 % et gemma4:e2b-it-qat 41 %.',
+          '**Ce que cela signifie pour cette page :** dans les tests propres de PromptQuorum, les modèles de moins de 7B exécutés (Llama 3.2 1B et 3B, Phi-3 Mini, Gemma 2 2B) ont produit des appels mal formés. Les tests ci-dessus notent différemment des modèles de classe Qwen3.5 4B et 8B, mais ce sont des modèles plus récents exécutés dans d\'autres bancs. Génération du modèle, modèle de chat et notation diffèrent, donc les résultats se comparent mal ; testez un petit modèle sur vos propres outils et son modèle de chat documenté avant de l\'écarter ou de l\'adopter.',
+          '**Articles en coréen :** un billet sur brunch.co.kr ([lien](https://brunch.co.kr/@2a50c213d2ac47c/118), 26 juin 2026) indique que Qwen 3.5 9B sur une RTX 4060 Ti de 8 GB est tombé dans des boucles de répétition pendant des tâches de code avec outils ; son auteur ajoute que les modèles de la classe 27B à 35B seraient assez bons pour que coder ne soit « pas un problème majeur » (de seconde main ; PromptQuorum ne l\'a pas testé). Un tutoriel velog ([lien](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent), 19 avril 2026) indique que l\'analyseur d\'appels d\'outils `qwen3_coder` est requis pour Qwen3.6-35B-A3B sous vLLM.',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Erreurs courantes dans sélection de modèle Tool Calling',
@@ -1131,8 +1301,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Spécification du protocole contexte modèle](https://modelcontextprotocol.io/) — Définitions JSON-RPC schéma, transport et lifecycle utilisées dans harness de test.',
           '[Leaderboard Berkeley Function Calling (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — Benchmark function-calling public ; signal directional utile, non MCP-équivalent.',
           '[Bibliothèque modèle Ollama](https://ollama.com/library) — Disponibilité modèle, drapeaux support Tool Call, niveaux quantification référencés ci-dessus.',
-          '[Dépôt GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Système fichiers référence, sqlite, postgres, marionnette et serveurs GitHub utilisés dans ensemble de tests.',
+          '[Dépôt GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Système fichiers référence, sqlite, postgres, puppeteer et serveurs GitHub utilisés dans ensemble de tests.',
           '[Cartes modèle Hugging Face pour Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — Documentation d\'entraînement Tool Call officielle par modèle.',
+          '[Documentation Ollama sur le tool calling](https://docs.ollama.com/capabilities/tool-calling) — champ `tools`, appels parallèles et streaming ; lu le 23 décembre 2026.',
+          '[Document llama.cpp sur le function calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, gestionnaires natifs et avertissement sur le cache KV ; lu le 23 décembre 2026.',
+          '[Documentation vLLM sur le tool calling](https://docs.vllm.ai/en/latest/features/tool_calling/) — choix automatique d\'outil et analyseurs ; lu le 23 décembre 2026.',
+          '[Documentation LM Studio sur l\'usage des outils](https://lmstudio.ai/docs/developer/openai-compat/tools) — prise en charge native ou par défaut ; lu le 23 décembre 2026.',
+          '[Fiche du modèle Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) — mention du tool calling et options de service vLLM ; lu le 23 décembre 2026.',
+          '[Fiche du modèle Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — licence et description de l\'usage en agent ; lu le 23 décembre 2026.',
+          '[Bibliothèque Ollama : Qwen3.6](https://ollama.com/library/qwen3.6) — étiquettes et capacités ; lu le 23 décembre 2026.',
+          '[Bibliothèque Ollama : Qwen4](https://ollama.com/library/qwen4) — étiquettes et capacités ; lu le 23 décembre 2026.',
+          '[Docker : Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — évaluation de 21 modèles, 30 juin 2025 ; lu le 23 décembre 2026.',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — évaluation LM Studio, 19 mars 2026 ; lu le 23 décembre 2026.',
+          '[sumikaapp sur note.com](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — comparatif Ollama en japonais, 11 octobre 2026 ; lu le 23 décembre 2026.',
+          '[brunch.co.kr : ce que les LLM locaux peuvent et ne peuvent pas faire](https://brunch.co.kr/@2a50c213d2ac47c/118) — billet en coréen sur un modèle 9B sur un GPU de 8 GB, 26 juin 2026 ; lu le 23 décembre 2026.',
+          '[velog : tutoriel Qwen3.6, vLLM et tool calling](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — configuration de l\'analyseur, 19 avril 2026 ; lu le 23 décembre 2026.',
+          '[NeverCodeAlone : modèles pour MCP et gestion d\'outils](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — notes de praticiens sur modèles de chat, analyseurs et nombre d\'outils ; lu le 23 décembre 2026.',
+          '[InsiderLLM : function calling avec des LLM locaux](https://insiderllm.com/guides/function-calling-local-llms/) — guide de praticiens sur environnements d\'exécution et listes d\'outils ; lu le 23 décembre 2026.',
         ],
       },
       faq: {
@@ -1181,7 +1366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les nouvelles versions comme Qwen3.6 ou Llama 4 changent-elles ces choix ?',
-            a: 'Pas encore pour le Tool Calling. Qwen3.6 (27B dense, plus un MoE 35B-A3B) est la nouvelle génération Qwen et le candidat naturel à essayer d\'abord sur une machine 24 GB, mais elle n\'a pas encore traversé cette série de tests MCP, et Qwen3.6 n\'a pas publié de variante Coder dédiée pour remplacer Qwen3-Coder 30B. Llama 4 Scout et Maverick sont de grands modèles MoE — Scout demande ~55 GB de VRAM en Q4, une classe de matériel différente des machines 24 GB visées par ce guide, pas un remplacement direct de Llama 3.3 70B. Les cinq modèles testés restent les recommandations jusqu\'à ce que les nouvelles versions passent le même benchmark ; traitez-les comme des candidats à évaluer sur votre propre charge de travail, pas comme des mises à niveau automatiques.',
+            a: 'Pas encore pour le Tool Calling. Qwen3.6 (27B dense et un modèle 35B) est l\'une des générations Qwen récentes et un premier candidat naturel pour une machine 24 GB, mais elle n\'a pas passé cette série de tests MCP. PromptQuorum n\'a trouvé aucune variante Coder dédiée de Qwen3.6 le 23 décembre 2026. Llama 4 Scout et Maverick sont de grands modèles MoE — Scout demande ~55 GB de VRAM en Q4, une classe de matériel différente des machines 24 GB visées par ce guide, pas un remplacement direct de Llama 3.3 70B. Les cinq modèles testés restent les recommandations jusqu\'à ce que les nouvelles versions passent le même benchmark ; traitez-les comme des candidats à évaluer sur votre propre charge de travail, pas comme des mises à niveau automatiques.',
           },
           {
             q: 'Quel est le meilleur petit modèle local pour le tool calling ?',
@@ -1190,6 +1375,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Comment mesurer la précision du tool calling d\'un LLM local ?',
             a: 'Gardez le harness constant et ne faites varier que le modèle. Choisissez les serveurs MCP ou les outils que vous utilisez réellement, rédigez 30 à 50 prompts de tâches par outil (appels simples, plans en plusieurs étapes, appels parallèles), exécutez chacun trois fois et notez quatre signaux par appel : bien formé selon le schéma, bon outil choisi, bons arguments, exécution réussie. Publiez des fourchettes plutôt que des chiffres faussement précis. Notre propre campagne compte 600 appels notés par modèle. Les suites publiques comme BFCL donnent une tendance, mais ne reflètent pas les charges MCP : servez-vous-en pour présélectionner, et de vos propres prompts pour décider.',
+          },
+          {
+            q: 'Quelle est la meilleure plateforme pour le tool calling local, et comment l\'activer dans Ollama, LM Studio, llama.cpp ou vLLM ?',
+            a: 'PromptQuorum n\'a pas classé ces environnements d\'exécution ; les tests ci-dessus utilisaient Ollama. Le tool calling est un réglage de l\'environnement d\'exécution autant qu\'une propriété du modèle. Dans Ollama, choisissez un modèle dont la page de bibliothèque indique la capacité `tools` et envoyez un tableau `tools` avec la requête de chat. Dans LM Studio, préférez un modèle avec l\'icône de marteau (prise en charge native) et vérifiez que l\'appel arrive dans `tool_calls`, pas dans `content`. Dans llama.cpp, lancez `llama-server` avec `--jinja`. Dans vLLM, lancez le serveur avec `--enable-auto-tool-choice` et un `--tool-call-parser` adapté au modèle. Ces réglages viennent de la documentation de chaque projet, lue le 23 décembre 2026.',
+          },
+          {
+            q: 'Les modèles de moins de 7B gèrent-ils le tool calling ?',
+            a: 'Dans les tests de PromptQuorum, les modèles de moins de 7B exécutés (Llama 3.2 1B et 3B, Phi-3 Mini, Gemma 2 2B) ont produit des appels mal formés au-delà de tâches triviales en une étape. D\'autres tests publiés notent nettement plus haut certains petits modèles récents : le test de jdhodges (19 mars 2026) a fait réussir Qwen3.5 4B sur 97,5 % de 40 cas, et un test japonais (11 octobre 2026) a atteint 93 % avec un Qwen3 8B en 3 bits sur un GPU de 6 GB. Les résultats diffèrent selon la génération du modèle, le modèle de chat et la notation. Testez un petit modèle sur vos propres outils avant de vous y fier.',
+          },
+          {
+            q: 'Quels modèles locaux récents annoncent le tool calling, et ont-ils été testés ici ?',
+            a: 'Aucun des modèles de cette réponse n\'a fait partie des tests de PromptQuorum. Le 23 décembre 2026, la fiche du modèle Qwen3.6-27B sur Hugging Face (Apache-2.0, avril 2026) indique que le modèle excelle en tool calling, et la bibliothèque Ollama liste `qwen3.6:27b` et `qwen3.6:35b` avec la capacité `tools`. La fiche de Qwen3.8-27B (août 2026, Apache-2.0) décrit un usage en agent, et Ollama liste un modèle Qwen4 35B-A3B avec l\'étiquette `tools`. Considérez-les comme des candidats à essayer sur vos propres outils.',
           },
         ],
       },
@@ -1203,7 +1400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Remplacer GitHub Copilot par un LLM local](/fr/power-local-llm/replace-github-copilot-with-local-llm) — cas d\'usage appliqué pour modèles Tool Call de codage ci-dessus.',
           '[Meilleurs modèles open-source dans Ollama](/fr/local-llms/top-open-source-models-ollama) — autorité modèle plus large pour le paysage open-weight.',
           '[Quantification LLM expliquée](/fr/local-llms/llm-quantization-explained) — théorie quantification ; pourquoi Q4_K_M est plancher de production pour charges de travail Tool Call.',
-          '[Test de Nanobrowser](/fr/power-local-llm/nanobrowser-review) — un agent de navigateur dont la documentation exige que le modèle connecté prenne en charge l\'appel d\'outils, y compris pour les modèles locaux Ollama et LM Studio.',
+          '[Avis sur Nanobrowser](/fr/power-local-llm/nanobrowser-review) — un agent de navigateur dont la documentation exige que le modèle connecté prenne en charge l\'appel d\'outils, y compris pour les modèles locaux Ollama et LM Studio.',
         ],
       },
     },
@@ -1211,8 +1408,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: '2026年のベストローカルツール呼び出しモデル : ベンチマークと比較',
@@ -1233,6 +1430,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -1253,7 +1452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3-Coder MCP',
     ],
     leadAnswerBlock:
-      '**5つのローカルモデルが2026年に確実にツール呼び出しを実行します : Gemma 4 27B、GLM-4.7 32B、Qwen3 32B、Qwen3-Coder 30B、Llama 3.3 70B。Llama 3.3 70Bは最高の天井(~97%)を持っていますが、MCPサーバー全体で正しく形成された呼び出し率)が、48 GB + VRAMが必要です。Qwen3-Coder 30Bはコード指向のツール作業に最適です。Gemma 4 27Bは24GB VRAMリグに最適な汎用ピックです。GLM-4.7 32Bは長いコンテキストエージェントタスク(128Kコンテキストウィンドウボックスから直接)で優位です。Qwen3 32Bはバランスの取れたフォールバックです。7B以下のモデルと、明示的なツール呼び出しトレーニングのない汎用モデルのほとんどは、同じワークロードで不正な形式の呼び出しを出力します — 失敗はハーネスではなく、モデルに起因します。このリストの小さい方の端でQ4_K_Mより厳しい量子化は、信頼性を著しく低下させます。Q4_K_Mは本番フロアです。**',
+      '**PromptQuorumのMCPテストで、5つのローカルモデルがツール呼び出しを安定して行いました。最も高いのはLlama 3.3 70B（整形済み呼び出し約97%）ですが、48GB以上のVRAMが必要です。24GBではGemma 4 27Bが第一候補で、ほかにGLM-4.7 32B、Qwen3 32B、Qwen3-Coder 30Bがあります。**',
     quickAnswerTop: {
       ja: {
         question: '2026年のツール呼び出しに最適なローカルモデルは何ですか?',
@@ -1267,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'フォーマットの移植性は高いです — 同じモデルがOpenAIツール、ClineのXML、MCPのJSON-RPC、AiderのDiffブロックを処理します。',
           '実世界の信頼性は、正しく形成されたレート × 正しいツール選択レート × 正しい引数レートです。90%+のヘッドラインはコンパイルされます。マルチステップの実際のワークフロー全体で80–90%エンドツーエンドを期待してください。',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1283,6 +1482,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: 'ツール呼び出しが機能しないモデル', anchor: '#non-starters' },
       { label: 'ツール呼び出し形式の比較', anchor: '#format-comparison' },
+      { label: '実行環境の層', anchor: '#runtime-layer' },
+      { label: '他の公開テスト', anchor: '#other-tests' },
       { label: '一般的なミス', anchor: '#common-mistakes' },
       { label: 'ソース', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
@@ -1308,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'クイックファクト',
         items: [
-          '**ベスト全体(24GB VRAM) :** Gemma 4 27B — Q4_K_M、~16GB VRAM、4つの参照MCPサーバー(ファイルシステム、sqlite、puppet、github)全体で信頼できます。',
+          '**ベスト全体(24GB VRAM) :** Gemma 4 27B — Q4_K_M、~16GB VRAM、4つの参照MCPサーバー(ファイルシステム、sqlite、puppeteer、github)全体で信頼できます。',
           '**ベスト長コンテキスト(24GB VRAM) :** GLM-4.7 32B — 128Kコンテキスト、Q4_K_Mで~20GB VRAM。',
           '**ベストコード形状 :** Qwen3-Coder 30B — Q4_K_Mで~18GB VRAM、`replace_in_file`とコードMCPツールで最も強い。',
           '**最高の天井 :** Llama 3.3 70B — Q4_K_Mで~42GB VRAM、チェーンされたツール呼び出しでより信頼できるが遅い。',
@@ -1355,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**テストはハーネスを一定に保ち、モデルのみを変更しました。** 同じMCPクライアント、同じサーバー、同じプロンプト — 障害はランタイムではなく、モデルに起因します。',
         items: [
           '**セットアップ :** VS Code内のCline 3.x(テストした最も厳密なツール呼び出し検証器)とヘッドレス側のGoose+MCP。バックエンドOllama 0.5 +は、特に指定されない限り、各モデルをQ4_K_Mで処理します。',
-          '**サーバー :** 4つの参照MCPサーバー — `ファイルシステム`(サンドボックスディレクトリを読み書き)、`sqlite`(デフォルトでは読み取り専用、特定のタスク用)、`puppet`(ヘッドレスブラウザ)、`GitHub`(PAT付きPR・問題管理)。すべてのモデル実行でサーバーバージョンを同じにします。',
+          '**サーバー :** 4つの参照MCPサーバー — `ファイルシステム`(サンドボックスディレクトリを読み書き)、`sqlite`(デフォルトでは読み取り専用、特定のタスク用)、`puppeteer`(ヘッドレスブラウザ)、`GitHub`(PAT付きPR・問題管理)。すべてのモデル実行でサーバーバージョンを同じにします。',
           '**プロンプトセット :** サーバーあたり50タスクプロンプト、モデルあたり3回繰り返し = 4サーバー全体でモデルあたり600件の採点済み呼び出し(5モデル合計で約3,000件)。プロンプトは単一ツールタスク、マルチステッププラン、並列呼び出しをカバーします。',
           '**グレーディング :** ツール呼び出しあたり4つのシグナル。正しく形成された、正しい選択、正しい引数、実行成功。',
           'ハードウェア: 小型モデルにはApple M5 Max 64GB MacBook Proを使用。NVIDIA L40S 48GBと2×RTX 3090 24GBはLlama 3.3 70B向けです。すべてが使用可能なトークンレート(≥10トークン/秒)で維持されました。',
@@ -1509,6 +1710,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-ja.webp',
         imageCaption: '4つのツールコールフォーマットを比較：OpenAI JSON（スキーマ検証済み）、Cline XML（非常に厳格、最初に失敗が現れる）、MCP JSON-RPC 2.0（エコシステム標準、スキーマ検証）、Aider SEARCH/REPLACE（逐語一致マッチング）— 5つのベンチマークモデルすべてが4つのフォーマットに対応。',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: '信頼できるモデルでも失敗する理由：実行環境の層',
+        content:
+          '**ある環境でツール呼び出しがうまくいくモデルでも、別の環境では失敗することがあります。実行環境がモデルの出力を構造化された呼び出しに変換するためです。** PromptQuorumは2026年12月23日に4つの実行環境のドキュメントを読み取りました。上記のテストは実行環境を固定しており、以下の設定はそれらのドキュメントに基づくもので、そのテストの対象ではありませんでした。',
+        items: [
+          '**llama.cpp：** function callingのドキュメントによると、ツール呼び出しにはモデルのチャットテンプレートを使うための`--jinja`フラグが必要です。専用ハンドラを持つモデル（ドキュメントはLlama 3.x、Qwen 2.5、Hermes系、Mistral Nemo、GPT-OSSを挙げています）はネイティブに解析され、それ以外は汎用ハンドラにフォールバックします。同じドキュメントは、KVキャッシュの極端な量子化（例：`-ctk q4_0`）がツール呼び出しを損なう可能性があると警告しています。',
+          '**vLLM：** ドキュメントは`--enable-auto-tool-choice`と、モデルに合う`--tool-call-parser`（例：`hermes`、`llama3_json`、`qwen3_xml`）を求めています。パーサーが保証するのは解析可能な呼び出しであり、質の高い呼び出しではないと記されています。Hugging FaceのQwen3.6-27Bモデルカードは、vLLM向けに`--tool-call-parser qwen3_coder`を挙げています。',
+          '**LM Studio：** ツール利用のドキュメントは、ネイティブ対応のモデル（ハンマーのバッジ付き）と標準対応のモデルを区別しています。出力を解析できない場合、呼び出しは`tool_calls`ではなく`content`内のプレーンテキストとして現れます。',
+          '**Ollama：** Ollamaライブラリの各モデルページには機能が一覧されています。`tools`タグは、チャットAPIの`tools`フィールドでそのモデルを使えることを意味し、並列呼び出しとストリーミングにも対応します。モデルを試す前にこのタグを確認してください。ライブラリページの例：[Qwen3.6](https://ollama.com/library/qwen3.6)（2026年12月23日に読み取り）。',
+          '**テンプレートの不一致はモデルの失敗に見えます：** jdhodgesのテスト（後述）は、LM StudioでのxLAM-2 8B（15%）とHammer 2.1 7B（20%）の低いスコアを、モデル自体ではなくチャットテンプレートの互換性によるものとしています。公表値を大きく下回る場合は、作者が文書化した実行環境とテンプレートで試してください。',
+          '**ツールの数：** [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026)は、有効なツールやMCPサーバーが多いほどツール選択が難しくなると報告しています。[InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/)は、小型モデルで多くのツールを定義すると存在しない関数名がより頻繁に現れると報告し、7Bモデルではツール数を5〜10未満に抑えるよう勧めています（いずれも2026年12月23日に読み取り）。PromptQuorumはこれを測定していません。タスクに必要なMCPツールだけを公開してください。',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: '他の公開テストとの比較',
+        content:
+          '**ローカルモデルの独立したテストには、このガイドより高く評価される小型モデルがあり、指標も異なります。** PromptQuorumは2026年12月23日に以下の3件の記事を読み取りました。数値は各筆者のもので、互いに、また上記の整形済み呼び出し率とも直接比較できません。',
+        columns: ['テスト', '条件', '報告された結果'],
+        rows: [
+          { 'テスト': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)、2025年6月30日', '条件': '21モデル、3,570テスト、MacBook Pro M4 Max 128GB', '報告された結果': 'Qwen3 14B Q4_K_M F1 0.971；Llama 3.3 70B 0.607' },
+          { 'テスト': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/)、2026年3月19日', '条件': '13モデル、40ケース、LM Studio、AMD AI Max+ 395', '報告された結果': 'Qwen3.5 4B 97.5%；GLM-4.7-Flash 95%；Qwen3 8B 85%' },
+          { 'テスト': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd)、2026年10月11日', '条件': 'Ollama、6GB GPU、42ケース×モデルごと5回', '報告された結果': 'Qwen3 8B 3ビット 93%；gemma4:latest 78%；Llama 3.2 71%' },
+          { 'テスト': 'PromptQuorum（本ガイド）', '条件': 'Cline 3.x、Ollama、採点した呼び出し約3,000件、5モデル', '報告された結果': 'モデルごとの整形済み呼び出し 約91〜97%' },
+        ],
+        items: [
+          '**Docker（2025年6月30日）：** ツール選択を3,570テストのF1で採点しました。Qwen3 14B Q4_K_Mは1回のやり取りあたり約142秒で0.971に達し、Llama 3.3 70B Q4_K_Mはそのテスト環境で0.607でした。Dockerは、両方を試したモデルについて、量子化版と非量子化版の間に有意な差はなかったと報告しています。上記の約97%は整形済み呼び出しを数えたもので、ツール選択のF1ではないため、これとは異なります。',
+          '**jdhodges（2026年3月19日）：** LM Studioで13モデルを40ケースで評価しました。Qwen3.5 4Bは97.5%、GLM-4.7-Flashは95%に合格しました。筆者は、このセットではモデルサイズが品質を予測しなかったと述べており、3.4GBのQwen3.5 4Bがより大きなモデルを上回りました。',
+          '**sumikaapp（日本語、2026年10月11日）：** 6GBのGPUを積んだOllamaで、モデルごとに42ケースを5回実行しました。3ビット版Qwen3 8Bは93%（Q4_K_M 84%）、gemma4:latestは78%、Llama 3.2 3Bは71%、gemma4:e2b-it-qatは41%でした。テストの指示文は日本語（例：「3分タイマーかけて」）です。',
+          '**このページにとっての意味：** PromptQuorum自身のテストでは、実行した7B未満のモデル（Llama 3.2 1Bと3B、Phi-3 Mini、Gemma 2 2B）が不正な呼び出しを出力しました。上記のテストはQwen3.5 4Bや8B級のモデルを異なる評価にしていますが、それらはより新しいモデルで、別の環境で実行されています。モデルの世代、チャットテンプレート、採点方法が異なるため結果は比較しにくく、小型モデルは自分のツールと文書化されたテンプレートで試してから判断してください。',
+          '**韓国語の投稿：** brunch.co.krの投稿（[リンク](https://brunch.co.kr/@2a50c213d2ac47c/118)、2026年6月26日）は、RTX 4060 Ti 8GBでQwen 3.5 9Bがツールを使うコーディング作業中に繰り返しループに陥ったと伝えています。筆者は、27B〜35Bクラスのモデルはコーディングで「大きな問題はない」水準だと言われている、とも述べています（伝聞であり、PromptQuorumは検証していません）。velogのチュートリアル（[リンク](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent)、2026年4月19日）は、vLLMでQwen3.6-35B-A3Bを使う際に`qwen3_coder`ツール呼び出しパーサーが必須だと説明しています。',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'ツール呼び出しモデルの選択でよくある誤り',
@@ -1527,8 +1762,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[モデルコンテキストプロトコル仕様](https://modelcontextprotocol.io/) — JSON-RPCスキーマ、トランスポート、テストハーネスで使用されるライフサイクル定義。',
           '[Berkeley Function Calling Leaderboard (BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — 公開関数呼び出しベンチマーク; 有用な方向信号、MCP相当ではなく。',
           '[Ollama Model Library](https://ollama.com/library) — モデル可用性、ツール呼び出しサポートフラグ、上記の量子化レベル。',
-          '[modelcontextprotocol/servers GitHub Repository](https://github.com/modelcontextprotocol/servers) — テストセットで使用される参照ファイルシステム、sqlite、postgres、puppet、githubサーバー。',
+          '[modelcontextprotocol/servers GitHub Repository](https://github.com/modelcontextprotocol/servers) — テストセットで使用される参照ファイルシステム、sqlite、postgres、puppeteer、githubサーバー。',
           '[Hugging Face モデルカード Gemma 4、GLM-4.7、Qwen3、Qwen3-Coder、Llama 3.3向け](https://huggingface.co/) — 公式ツール呼び出しトレーニングドキュメント。',
+          '[Ollamaのツール呼び出しドキュメント](https://docs.ollama.com/capabilities/tool-calling) — `tools`フィールド、並列呼び出し、ストリーミング（2026年12月23日に読み取り）。',
+          '[llama.cppのfunction callingドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`、ネイティブハンドラ、KVキャッシュの警告（2026年12月23日に読み取り）。',
+          '[vLLMのツール呼び出しドキュメント](https://docs.vllm.ai/en/latest/features/tool_calling/) — 自動ツール選択とパーサー（2026年12月23日に読み取り）。',
+          '[LM Studioのツール利用ドキュメント](https://lmstudio.ai/docs/developer/openai-compat/tools) — ネイティブ対応と標準対応の違い（2026年12月23日に読み取り）。',
+          '[Qwen3.6-27Bモデルカード](https://huggingface.co/Qwen/Qwen3.6-27B) — ツール呼び出しの記述とvLLMの起動オプション（2026年12月23日に読み取り）。',
+          '[Qwen3.8-27Bモデルカード](https://huggingface.co/Qwen/Qwen3.8-27B) — ライセンスとエージェント利用の説明（2026年12月23日に読み取り）。',
+          '[Ollamaライブラリ：Qwen3.6](https://ollama.com/library/qwen3.6) — タグと機能（2026年12月23日に読み取り）。',
+          '[Ollamaライブラリ：Qwen4](https://ollama.com/library/qwen4) — タグと機能（2026年12月23日に読み取り）。',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — 21モデルの評価、2025年6月30日（2026年12月23日に読み取り）。',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — LM Studioでの評価、2026年3月19日（2026年12月23日に読み取り）。',
+          '[note.comのsumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — Ollamaでの日本語比較、2026年10月11日（2026年12月23日に読み取り）。',
+          '[brunch.co.kr：ローカルLLMにできること・できないこと](https://brunch.co.kr/@2a50c213d2ac47c/118) — 8GB GPUでの9Bモデルに関する韓国語の投稿、2026年6月26日（2026年12月23日に読み取り）。',
+          '[velog：Qwen3.6・vLLM・ツール呼び出しのチュートリアル](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — パーサー設定、2026年4月19日（2026年12月23日に読み取り）。',
+          '[NeverCodeAlone：MCPとツール処理のモデル](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — テンプレート、パーサー、ツール数に関する実務者のメモ（2026年12月23日に読み取り）。',
+          '[InsiderLLM：ローカルLLMのfunction calling](https://insiderllm.com/guides/function-calling-local-llms/) — 実行環境とツール一覧に関する実務者ガイド（2026年12月23日に読み取り）。',
         ],
       },
       faq: {
@@ -1577,7 +1827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qwen3.6やLlama 4のような新しいリリースはこの選択を変えますか?',
-            a: 'ツール呼び出しに関してはまだ変わりません。Qwen3.6(27B denseと35B-A3B MoE)は新しいQwen世代で、24GBリグで最初に試す自然な候補ですが、このMCPテストラウンドをまだ通過しておらず、Qwen3-Coder 30Bを置き換える専用Coderバリアントも出ていません。Llama 4 ScoutとMaverickは大型MoEモデルで、ScoutはQ4で~55 GBのVRAMを必要とします — このガイドが対象とする24GBリグとは異なるハードウェアクラスであり、Llama 3.3 70Bのドロップイン・アップグレードではありません。新しいリリースが同じベンチマークを通過するまで、テスト済みの5モデルが引き続き推奨です。新モデルは自動アップグレードではなく、自身のワークロードで評価する候補として扱ってください。',
+            a: 'ツール呼び出しに関してはまだ変わりません。Qwen3.6(27B denseと35Bモデル)は比較的新しいQwen世代の一つで、24GBリグで最初に試す自然な候補ですが、このMCPテストラウンドは通過していません。PromptQuorumは2026年12月23日にQwen3.6の専用Coderバリアントを見つけられませんでした。Llama 4 ScoutとMaverickは大型MoEモデルで、ScoutはQ4で~55 GBのVRAMを必要とします — このガイドが対象とする24GBリグとは異なるハードウェアクラスであり、Llama 3.3 70Bのドロップイン・アップグレードではありません。新しいリリースが同じベンチマークを通過するまで、テスト済みの5モデルが引き続き推奨です。新モデルは自動アップグレードではなく、自身のワークロードで評価する候補として扱ってください。',
           },
           {
             q: 'ツール呼び出しに最適な小型ローカルモデルはどれですか？',
@@ -1586,6 +1836,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'ローカルLLMのツール呼び出し精度はどう測定しますか？',
             a: 'ハーネスを固定し、モデルだけを変えます。実際に使う MCP サーバーやツールを選び、ツールごとに30〜50件のタスクプロンプト（単発呼び出し、複数ステップ、並列呼び出し）を用意して各3回実行し、呼び出しごとに4つの指標を採点します。スキーマに対する整形式、正しいツールの選択、正しい引数、実行の成功です。結果は精密に見える数値ではなく範囲で報告してください。当サイトのテストでは1モデルあたり600回の呼び出しを採点しました。BFCL などの公開ベンチマークは傾向を示しますが、MCP ワークロードとは一致しません。候補の絞り込みに使い、最終判断は自分のプロンプトで行ってください。',
+          },
+          {
+            q: 'ローカルのツール呼び出しに最適なプラットフォームは？Ollama、LM Studio、llama.cpp、vLLMで有効にするには？',
+            a: 'PromptQuorumはこれらの実行環境を順位付けしておらず、上記のテストはOllamaを使いました。ツール呼び出しは、モデルの性質であると同時に実行環境の設定でもあります。Ollamaでは、ライブラリのページに`tools`機能が記載されたモデルを選び、チャットリクエストに`tools`配列を付けます。LM Studioでは、ハンマーのバッジが付いたモデル（ネイティブ対応）を選び、呼び出しが`content`ではなく`tool_calls`に届くか確認します。llama.cppでは`llama-server`を`--jinja`付きで起動します。vLLMでは`--enable-auto-tool-choice`と、モデルに合う`--tool-call-parser`を付けて起動します。これらは各プロジェクトのドキュメント（2026年12月23日に読み取り）に基づくものです。',
+          },
+          {
+            q: '7B未満のモデルでツール呼び出しはできますか？',
+            a: 'PromptQuorumのテストでは、実行した7B未満のモデル（Llama 3.2 1Bと3B、Phi-3 Mini、Gemma 2 2B）は、単純な1ステップの作業を超えると不正な呼び出しを出力しました。他の公開テストでは、新しい小型モデルがはるかに高く評価されています。jdhodgesのテスト（2026年3月19日）ではQwen3.5 4Bが40ケースの97.5%に合格し、日本語のテスト（2026年10月11日）では6GBのGPU上の3ビット版Qwen3 8Bが93%に達しました。結果の違いは、モデルの世代、チャットテンプレート、採点方法によるものです。小型モデルは自分のツールで試してから使ってください。',
+          },
+          {
+            q: 'ツール呼び出しに対応する新しいローカルモデルは？ここでテストしましたか？',
+            a: 'この回答のモデルはいずれもPromptQuorumのテスト対象ではありません。2026年12月23日に読み取ったところ、Hugging FaceのQwen3.6-27Bモデルカード（Apache-2.0、2026年4月）はこのモデルがツール呼び出しに優れるとしており、Ollamaライブラリは`qwen3.6:27b`と`qwen3.6:35b`を`tools`機能付きで掲載しています。Qwen3.8-27Bのカード（2026年8月、Apache-2.0）はエージェントでの利用を説明し、OllamaはQwen4 35B-A3Bを`tools`タグ付きで掲載しています。自分のツールで試す候補として扱ってください。',
           },
         ],
       },
@@ -1607,8 +1869,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: '2026年最佳本地工具调用模型：基准和比较',
@@ -1629,6 +1891,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -1649,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Qwen3-Coder MCP',
     ],
     leadAnswerBlock:
-      '**5个本地模型在2026年可靠地执行工具调用：Gemma 4 27B、GLM-4.7 32B、Qwen3 32B、Qwen3-Coder 30B和Llama 3.3 70B。Llama 3.3 70B具有最高的上限（跨MCP服务器~97%格式良好调用率），但需要48 GB+ VRAM。Qwen3-Coder 30B是代码形工具工作的最佳选择。Gemma 4 27B是24GB VRAM平台的最佳通用选择。GLM-4.7 32B在长上下文代理任务（128K上下文窗口开箱即用）上领先。Qwen3 32B是均衡的备选项。7B以下的模型和大多数没有明确工具调用训练的通用模型在相同工作负载中发出格式错误的调用——故障源于模型，而不是工具框架。此列表中较小端的Q4_K_M以上的量化会显著降低可靠性；Q4_K_M是生产下限。**',
+      '**在PromptQuorum的MCP测试中，5个本地模型能稳定调用工具。Llama 3.3 70B得分最高（格式正确的调用约97%），但需要48GB以上VRAM；24GB显存首选Gemma 4 27B，另有GLM-4.7 32B、Qwen3 32B和Qwen3-Coder 30B。**',
     quickAnswerTop: {
       zh: {
         question: '2026年最佳的本地工具调用模型是什么？',
@@ -1663,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '格式可移植性很高——相同模型处理OpenAI工具、Cline的XML、MCP的JSON-RPC和Aider的Diff块，无需重新配置。',
           '实际可靠性 = 格式良好的速率 × 正确工具选择速率 × 正确参数速率。90%+的头条数复合；期望多步实际工作流中80-90%的端到端。',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1679,6 +1943,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: '工具调用不工作的模型', anchor: '#non-starters' },
       { label: '工具调用格式比较', anchor: '#format-comparison' },
+      { label: '运行时层', anchor: '#runtime-layer' },
+      { label: '其他已发布测试', anchor: '#other-tests' },
       { label: '常见错误', anchor: '#common-mistakes' },
       { label: '来源', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
@@ -1704,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '快速要点',
         items: [
-          '**最佳整体(24GB VRAM):** Gemma 4 27B——Q4_K_M、~16GB VRAM、在4个参考MCP服务器（文件系统、sqlite、puppet、github）中可靠。',
+          '**最佳整体(24GB VRAM):** Gemma 4 27B——Q4_K_M、~16GB VRAM、在4个参考MCP服务器（文件系统、sqlite、puppeteer、github）中可靠。',
           '**最佳长上下文(24GB VRAM):** GLM-4.7 32B——128K上下文、Q4_K_M下~20GB VRAM。',
           '**最佳代码形:** Qwen3-Coder 30B——Q4_K_M下~18GB VRAM、在`replace_in_file`和代码MCP工具上最强。',
           '**最高上限:** Llama 3.3 70B——Q4_K_M下~42GB VRAM、在链式工具调用上更可靠但较慢。',
@@ -1751,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**测试保持工具框架恒定，仅改变模型。** 相同的MCP客户端、相同的服务器、相同的提示——失败归因于模型，不是运行时。',
         items: [
           '**设置：** VS Code中的Cline 3.x（我们测试过的最严格的工具调用验证器）以及无头端的Goose+MCP。后端Ollama 0.5+在Q4_K_M下处理每个模型，除非另有说明。',
-          '**服务器：** 4个参考MCP服务器——`文件系统`（读/写沙箱目录）、`sqlite`（默认只读，特定任务的写角色）、`puppet`（无头浏览器）、`github`（带细粒度PAT的PR和问题管理）。所有模型运行的服务器版本相同。',
+          '**服务器：** 4个参考MCP服务器——`文件系统`（读/写沙箱目录）、`sqlite`（默认只读，特定任务的写角色）、`puppeteer`（无头浏览器）、`github`（带细粒度PAT的PR和问题管理）。所有模型运行的服务器版本相同。',
           '**提示集：** 每个服务器50个任务提示，每个模型重复3次 = 跨4个服务器每个模型600个评分调用（~3000跨5个模型）。提示涵盖单工具任务、多步计划和并行调用。',
           '**评分：** 每个调用4个信号。格式良好、正确选择、正确参数、执行成功。',
           '**硬件：** 较小模型用Apple M5 Max 64GB MacBook Pro（至GLM-4.7 32B）；Llama 3.3 70B用NVIDIA L40S 48GB和2×RTX 3090 24GB。所有运行以可用令牌速率维护（≥10令牌/秒）以便延迟不是故障模式。',
@@ -1836,7 +2102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qwen3-Coder 30B是代码形MCP工作的最好工具调用者。** `replace_in_file`、`read_file`、代码感知浏览器操作和GitHub PR管理都从烘焙的代码微调中受益。',
         items: [
           '**优点：** 代码MCP工具上最高的格式良好调用率(~96%)、多文件代理任务上强、比其他32B选择更低的VRAM(Q4_K_M下~18GB)。',
-          '**故障模式：** 非代码服务器上较弱。Sqlite和puppet可靠性与Gemma 4相比下降——Qwen3-Coder比通用模型更少慣用地处理数据库查询和浏览器操作。',
+          '**故障模式：** 非代码服务器上较弱。Sqlite和puppeteer可靠性与Gemma 4相比下降——Qwen3-Coder比通用模型更少慣用地处理数据库查询和浏览器操作。',
           '**推荐量化：** Q4_K_M。如果想要更尖锐的代码推理，Q5_K_M是小步。',
           '**使用地点：** Cline + Continue.dev代码代理、回购重构、探索性漏洞调试。如果你的代理也触碰非代码服务器，与Gemma 4配对。',
         ],
@@ -1905,6 +2171,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-zh.webp',
         imageCaption: '四种工具调用线格式对比：OpenAI JSON（Schema验证）、Cline XML（非常严格，最先暴露失败）、MCP JSON-RPC 2.0（生态系统标准，Schema验证）、Aider SEARCH/REPLACE（逐字模式匹配）——5个基准模型均支持4种格式。',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: '可靠的模型为何仍会失败：运行时层',
+        content:
+          '**在某个环境里工具调用表现良好的模型，换一个环境可能失败，因为运行时必须把模型的输出转换为结构化调用。** PromptQuorum于2026年12月23日读取了四个运行时的文档。上文测试固定了运行时；下面的设置来自这些文档，不属于那些测试。',
+        items: [
+          '**llama.cpp：** 其function calling文档称，工具调用需要`--jinja`参数，才会使用模型的聊天模板。带有内置处理器的模型（文档列出Llama 3.x、Qwen 2.5、Hermes风格模型、Mistral Nemo和GPT-OSS）按原生方式解析，其余回退到通用处理器。同一文档还警告，KV缓存的极端量化（例如`-ctk q4_0`）可能损害工具调用。',
+          '**vLLM：** 文档要求`--enable-auto-tool-choice`，并配合与模型匹配的`--tool-call-parser`（例如`hermes`、`llama3_json`或`qwen3_xml`）。文档指出，解析器保证的是可解析的调用，而不是高质量的调用。Hugging Face上的Qwen3.6-27B模型卡为vLLM列出`--tool-call-parser qwen3_coder`。',
+          '**LM Studio：** 其工具使用文档区分原生支持的模型（带锤子标志）和默认支持的模型。输出无法解析时，调用会以纯文本出现在`content`中，而不是`tool_calls`中。',
+          '**Ollama：** Ollama模型库的每个模型页面都列出其能力。`tools`标签表示该模型可通过聊天API的`tools`字段使用，该API也支持并行调用和流式输出。测试模型前先查看这个标签。模型库页面示例：[Qwen3.6](https://ollama.com/library/qwen3.6)，2026年12月23日读取。',
+          '**模板不匹配看起来像模型失败：** jdhodges的测试（见下文）把xLAM-2 8B（15%）和Hammer 2.1 7B（20%）在LM Studio中的低分归因于聊天模板兼容性，而非模型本身。如果某个模型的得分远低于其公布的数字，请在其作者有文档说明的运行时和模板上再测。',
+          '**工具数量：** [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026)报告称，启用的工具或MCP服务器越多，工具选择越困难。[InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/)报告称，在较小模型上定义大量工具时，虚构的函数名出现得更频繁，并建议7B模型的工具数量保持在5到10个以下（两者均于2026年12月23日读取）。PromptQuorum没有测量这一点；只开放任务需要的MCP工具。',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: '其他已发布测试的对比',
+        content:
+          '**本地模型的独立测试给某些小型模型的评价高于本指南，且使用不同的指标。** PromptQuorum于2026年12月23日读取了下面三篇文章。数字来自各自作者，彼此之间以及与上文格式正确调用率之间都不能直接比较。',
+        columns: ['测试', '设置', '报告结果'],
+        rows: [
+          { '测试': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)，2025年6月30日', '设置': '21个模型，3,570项测试，MacBook Pro M4 Max 128GB', '报告结果': 'Qwen3 14B Q4_K_M F1 0.971；Llama 3.3 70B 0.607' },
+          { '测试': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/)，2026年3月19日', '设置': '13个模型，40个用例，LM Studio，AMD AI Max+ 395', '报告结果': 'Qwen3.5 4B 97.5%；GLM-4.7-Flash 95%；Qwen3 8B 85%' },
+          { '测试': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd)，2026年10月11日', '设置': 'Ollama，6GB GPU，42个用例，每个模型5次', '报告结果': 'Qwen3 8B 3位 93%；gemma4:latest 78%；Llama 3.2 71%' },
+          { '测试': 'PromptQuorum（本指南）', '设置': 'Cline 3.x，Ollama，约3,000次评分调用，5个模型', '报告结果': '每个模型格式正确调用约91-97%' },
+        ],
+        items: [
+          '**Docker（2025年6月30日）：** 以F1对3,570项测试的工具选择评分。Qwen3 14B Q4_K_M达到0.971，每次交互约142秒；Llama 3.3 70B Q4_K_M在该测试环境中为0.607。Docker报告，在两种版本都试过的模型上，量化与非量化版本之间没有显著差异。这与上文约97%不同，后者统计的是格式正确的调用，而不是工具选择的F1。',
+          '**jdhodges（2026年3月19日）：** 在LM Studio中用40个用例评估13个模型。Qwen3.5 4B通过97.5%，GLM-4.7-Flash通过95%。作者发现，在该组测试中模型大小并不能预测质量；3.4GB的Qwen3.5 4B胜过更大的模型。',
+          '**sumikaapp（日语，2026年10月11日）：** 在Ollama上用6GB GPU，每个模型把42个用例各运行5次。3位量化的Qwen3 8B达到93%（Q4_K_M为84%），gemma4:latest为78%，Llama 3.2 3B为71%，gemma4:e2b-it-qat为41%。',
+          '**这对本页意味着什么：** 在PromptQuorum自己的测试中，所运行的7B以下模型（Llama 3.2 1B和3B、Phi-3 Mini、Gemma 2 2B）输出了格式错误的调用。上述测试对Qwen3.5 4B和8B级别模型的评价不同，但它们是更新的模型，并在其他测试环境中运行。模型代际、聊天模板和评分方式都不同，结果难以比较；请先用自己的工具和有文档的模板测试小型模型，再决定取舍。',
+          '**韩语文章：** brunch.co.kr上的一篇文章（[链接](https://brunch.co.kr/@2a50c213d2ac47c/118)，2026年6月26日）称，Qwen 3.5 9B在RTX 4060 Ti 8GB上进行使用工具的编程任务时陷入重复循环；作者还提到，27B到35B级别的模型据称在编程上“没有大问题”（转述，PromptQuorum没有测试）。一篇velog教程（[链接](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent)，2026年4月19日）指出，在vLLM上使用Qwen3.6-35B-A3B时必须使用`qwen3_coder`工具调用解析器。',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: '工具调用模型选择中常见错误',
@@ -1923,8 +2223,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[模型上下文协议规范](https://modelcontextprotocol.io/) — JSON-RPC模式、传输和测试工具框架中使用的生命周期定义。',
           '[Berkeley函数调用排行榜(BFCL)](https://gorilla.cs.berkeley.edu/leaderboard.html) — 公共函数调用基准; 有用的方向信号，不是MCP等价。',
           '[Ollama模型库](https://ollama.com/library) — 模型可用性、工具调用支持标志、上述量化级别。',
-          '[modelcontextprotocol/servers GitHub仓库](https://github.com/modelcontextprotocol/servers) — 测试集使用的参考文件系统、sqlite、postgres、puppet和github服务器。',
+          '[modelcontextprotocol/servers GitHub仓库](https://github.com/modelcontextprotocol/servers) — 测试集使用的参考文件系统、sqlite、postgres、puppeteer和github服务器。',
           '[Hugging Face模型卡 Gemma 4、GLM-4.7、Qwen3、Qwen3-Coder、Llama 3.3](https://huggingface.co/) — 官方工具调用训练文档。',
+          '[Ollama工具调用文档](https://docs.ollama.com/capabilities/tool-calling) — `tools`字段、并行调用和流式输出；2026年12月23日读取。',
+          '[llama.cpp function calling文档](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`、原生处理器和KV缓存警告；2026年12月23日读取。',
+          '[vLLM工具调用文档](https://docs.vllm.ai/en/latest/features/tool_calling/) — 自动工具选择和解析器；2026年12月23日读取。',
+          '[LM Studio工具使用文档](https://lmstudio.ai/docs/developer/openai-compat/tools) — 原生支持与默认支持；2026年12月23日读取。',
+          '[Qwen3.6-27B模型卡](https://huggingface.co/Qwen/Qwen3.6-27B) — 工具调用表述和vLLM启动参数；2026年12月23日读取。',
+          '[Qwen3.8-27B模型卡](https://huggingface.co/Qwen/Qwen3.8-27B) — 许可证和智能体用途描述；2026年12月23日读取。',
+          '[Ollama模型库：Qwen3.6](https://ollama.com/library/qwen3.6) — 标签和能力；2026年12月23日读取。',
+          '[Ollama模型库：Qwen4](https://ollama.com/library/qwen4) — 标签和能力；2026年12月23日读取。',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — 21个模型的评估，2025年6月30日；2026年12月23日读取。',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — LM Studio评估，2026年3月19日；2026年12月23日读取。',
+          '[note.com上的sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — 日语Ollama对比，2026年10月11日；2026年12月23日读取。',
+          '[brunch.co.kr：本地LLM能做什么、不能做什么](https://brunch.co.kr/@2a50c213d2ac47c/118) — 关于8GB GPU上9B模型的韩语文章，2026年6月26日；2026年12月23日读取。',
+          '[velog：Qwen3.6、vLLM与工具调用教程](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — 解析器设置，2026年4月19日；2026年12月23日读取。',
+          '[NeverCodeAlone：MCP与工具处理的模型](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — 从业者关于模板、解析器和工具数量的笔记；2026年12月23日读取。',
+          '[InsiderLLM：本地LLM的function calling](https://insiderllm.com/guides/function-calling-local-llms/) — 从业者关于运行时和工具列表的指南；2026年12月23日读取。',
         ],
       },
       faq: {
@@ -1973,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qwen3.6或Llama 4等较新版本会改变这些推荐吗？',
-            a: '在工具调用方面还没有。Qwen3.6（27B dense加35B-A3B MoE）是较新的Qwen世代，是24GB平台上最值得先试的候选，但尚未经过本轮MCP测试，Qwen3.6也还没有发布替代Qwen3-Coder 30B的专用Coder变体。Llama 4 Scout和Maverick是大型MoE模型——Scout在Q4下需要约55 GB VRAM，与本指南针对的24GB平台属于不同硬件级别，不是Llama 3.3 70B的直接升级。在较新版本通过相同基准测试之前，上述五个已测模型仍是推荐；请将新版本视为在你自己的工作负载上评估的候选，而不是自动升级。',
+            a: '在工具调用方面还没有。Qwen3.6（27B dense和一个35B模型）是较新的Qwen世代之一，是24GB平台上最值得先试的候选，但尚未经过本轮MCP测试。PromptQuorum在2026年12月23日没有找到Qwen3.6的专用Coder变体。Llama 4 Scout和Maverick是大型MoE模型——Scout在Q4下需要约55 GB VRAM，与本指南针对的24GB平台属于不同硬件级别，不是Llama 3.3 70B的直接升级。在较新版本通过相同基准测试之前，上述五个已测模型仍是推荐；请将新版本视为在你自己的工作负载上评估的候选，而不是自动升级。',
           },
           {
             q: '工具调用最佳的小型本地模型是哪个？',
@@ -1982,6 +2297,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '如何测试本地 LLM 的工具调用准确率？',
             a: '固定测试框架，只更换模型。选择你实际使用的 MCP 服务器或工具，为每个工具编写 30–50 个任务提示词（单次调用、多步骤、并行调用），每个运行 3 次，并对每次调用评估四项：是否符合 schema、是否选对工具、参数是否正确、是否执行成功。报告区间，而不是虚假的精确数字。我们自己的测试为每个模型评分 600 次调用。BFCL 等公开基准能提供方向，但与 MCP 工作负载并不一一对应：用它们做初筛，用你自己的提示词做决定。',
+          },
+          {
+            q: '本地工具调用的最佳平台是什么？如何在Ollama、LM Studio、llama.cpp或vLLM中启用？',
+            a: 'PromptQuorum没有对这些运行时排名；上文测试使用的是Ollama。工具调用既是模型的属性，也是运行时的设置。在Ollama中，选择模型库页面列出`tools`能力的模型，并在聊天请求中附带`tools`数组。在LM Studio中，优先选择带锤子标志（原生支持）的模型，并确认调用出现在`tool_calls`而不是`content`中。在llama.cpp中，用`--jinja`启动`llama-server`。在vLLM中，用`--enable-auto-tool-choice`和与模型匹配的`--tool-call-parser`启动服务器。这些设置来自各项目的文档（2026年12月23日读取）。',
+          },
+          {
+            q: '7B以下的模型能处理工具调用吗？',
+            a: '在PromptQuorum的测试中，所运行的7B以下模型（Llama 3.2 1B和3B、Phi-3 Mini、Gemma 2 2B）在超出简单单步任务后会输出格式错误的调用。其他已发布测试对一些更新的小型模型评价高得多：jdhodges的测试（2026年3月19日）中Qwen3.5 4B通过了40个用例的97.5%，一项日语测试（2026年10月11日）中3位量化的Qwen3 8B在6GB GPU上达到93%。结果不同源于模型代际、聊天模板和评分方式。依赖小型模型之前，请先用自己的工具测试。',
+          },
+          {
+            q: '哪些较新的本地模型标明支持工具调用？这里测试过吗？',
+            a: '这个回答中的模型都不属于PromptQuorum的测试。2026年12月23日读取时，Hugging Face上的Qwen3.6-27B模型卡（Apache-2.0，2026年4月）称该模型擅长工具调用，Ollama模型库列出`qwen3.6:27b`和`qwen3.6:35b`，并带有`tools`能力。Qwen3.8-27B的模型卡（2026年8月，Apache-2.0）描述了智能体用途，Ollama列出带`tools`标签的Qwen4 35B-A3B模型。请把它们当作候选，在自己的工具上测试。',
           },
         ],
       },
@@ -2003,8 +2330,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Mejores modelos locales para Tool Calling en 2026: Benchmarks y comparativa',
@@ -2025,6 +2352,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -2045,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'qwen3-coder mcp',
     ],
     leadAnswerBlock:
-      '**Cinco modelos locales realizan tool calls de forma fiable en 2026: Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B y Llama 3.3 70B. Llama 3.3 70B tiene el techo más alto (~97% de tasa de llamadas bien formadas en servidores MCP) pero requiere 48 GB+ de VRAM. Qwen3-Coder 30B es la mejor opción para trabajo orientado a código. Gemma 4 27B es la mejor opción de uso general para rigs con 24 GB de VRAM. GLM-4.7 32B gana en tareas de agente con contexto largo (128K de contexto de serie). Qwen3 32B es el fallback equilibrado. Los modelos por debajo de 7B y la mayoría de los modelos de uso general sin entrenamiento explícito para tool calling emiten llamadas malformadas en los mismos flujos de trabajo — el fallo corresponde al modelo, no al harness. Una cuantización más agresiva que Q4_K_M en los modelos más pequeños de esta lista degrada la fiabilidad de forma notable; Q4_K_M es el mínimo de producción.**',
+      '**Cinco modelos locales hacen tool calls de forma fiable en las pruebas MCP de PromptQuorum. Llama 3.3 70B puntúa más alto (~97 % de llamadas bien formadas) pero requiere 48 GB+ de VRAM; con 24 GB, elige Gemma 4 27B (o GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B).**',
     quickAnswerTop: {
       es: {
         question: '¿Qué modelo local es el mejor para Tool Calling en 2026?',
@@ -2059,7 +2388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La portabilidad de formato es alta — el mismo modelo gestiona las herramientas de OpenAI, el XML de Cline, MCP JSON-RPC y los bloques diff de Aider sin reconfiguración.',
           'La fiabilidad en el mundo real es tasa-de-llamadas-bien-formadas × tasa-de-selección-correcta × tasa-de-argumentos-correctos. Los números del 90%+ se componen; espera un 80–90% end-to-end en flujos de trabajo reales de múltiples pasos.',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2075,6 +2404,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: 'Modelos que no funcionan', anchor: '#non-starters' },
       { label: 'Comparativa de formatos de Tool Call', anchor: '#format-comparison' },
+      { label: 'La capa de ejecución', anchor: '#runtime-layer' },
+      { label: 'Otras pruebas publicadas', anchor: '#other-tests' },
       { label: 'Errores comunes', anchor: '#common-mistakes' },
       { label: 'Fuentes', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
@@ -2301,6 +2632,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-es.webp',
         imageCaption: 'Cuatro formatos de tool call comparados: OpenAI JSON (validado por esquema, Continue.dev), Cline XML (muy estricto, el primero en mostrar fallos), MCP JSON-RPC 2.0 (estándar del ecosistema, validado por esquema), Aider SEARCH/REPLACE (coincidencia literal de patrón) — los cinco modelos de benchmark gestionan los cuatro formatos.',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: 'Por qué un modelo fiable sigue fallando: la capa de ejecución',
+        content:
+          '**Un modelo que hace bien tool calls en una configuración puede fallar en otra, porque el entorno de ejecución tiene que convertir la salida del modelo en una llamada estructurada.** PromptQuorum leyó la documentación de cuatro entornos de ejecución el 23 de diciembre de 2026. Las pruebas de arriba mantuvieron fijo el entorno; los ajustes de abajo provienen de esos documentos y no formaron parte de esas pruebas.',
+        items: [
+          '**llama.cpp:** su documento de function calling indica que las llamadas a herramientas necesitan la opción `--jinja` para usar la plantilla de chat del modelo. Los modelos con manejador integrado (el documento cita Llama 3.x, Qwen 2.5, modelos de estilo Hermes, Mistral Nemo y GPT-OSS) se analizan de forma nativa; los demás recurren a un manejador genérico. El mismo documento advierte de que una cuantización extrema de la caché KV (por ejemplo `-ctk q4_0`) puede perjudicar el tool calling.',
+          '**vLLM:** su documentación exige `--enable-auto-tool-choice` y un `--tool-call-parser` que coincida con el modelo (por ejemplo `hermes`, `llama3_json` o `qwen3_xml`). Indica que el analizador garantiza una llamada analizable, no una buena. La ficha del modelo Qwen3.6-27B en Hugging Face indica `--tool-call-parser qwen3_coder` para vLLM.',
+          '**LM Studio:** su documentación sobre el uso de herramientas distingue los modelos con soporte nativo (marcados con un icono de martillo) de los de soporte predeterminado. Si la salida no se puede analizar, la llamada aparece como texto plano en `content` en lugar de en `tool_calls`.',
+          '**Ollama:** cada página de modelo de la biblioteca de Ollama lista sus capacidades. Una etiqueta `tools` significa que el modelo se puede usar con el campo `tools` de la API de chat, que también admite llamadas paralelas y streaming. Comprueba la etiqueta antes de probar un modelo. Ejemplo de página de la biblioteca: [Qwen3.6](https://ollama.com/library/qwen3.6), leído el 23 de diciembre de 2026.',
+          '**Una plantilla incompatible parece un fallo del modelo:** la prueba de jdhodges (abajo) atribuye las puntuaciones bajas de xLAM-2 8B (15 %) y Hammer 2.1 7B (20 %) en LM Studio a la compatibilidad de la plantilla de chat, no a los modelos. Si un modelo puntúa muy por debajo de sus cifras publicadas, pruébalo en un entorno y con una plantilla que documenten sus autores.',
+          '**Número de herramientas:** [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) informa de que la elección de herramienta se vuelve más difícil cuantas más herramientas o servidores MCP estén activos. [InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/) informa de que los nombres de función inventados son más frecuentes con muchas herramientas definidas en modelos pequeños y aconseja mantener menos de 5-10 herramientas en modelos de 7B (ambos leídos el 23 de diciembre de 2026). PromptQuorum no lo midió; expón solo las herramientas MCP que necesita una tarea.',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: 'Cómo se comparan otras pruebas publicadas',
+        content:
+          '**Pruebas independientes de modelos locales puntúan más alto que esta guía a algunos modelos pequeños y usan otras métricas.** PromptQuorum leyó los tres artículos de abajo el 23 de diciembre de 2026. Las cifras son de sus autores y no son comparables entre sí ni con la tasa de llamadas bien formadas de arriba.',
+        columns: ['Prueba', 'Configuración', 'Resultado informado'],
+        rows: [
+          { 'Prueba': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/), 30 jun. 2025', 'Configuración': '21 modelos, 3.570 pruebas, MacBook Pro M4 Max 128 GB', 'Resultado informado': 'Qwen3 14B Q4_K_M F1 0,971; Llama 3.3 70B 0,607' },
+          { 'Prueba': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/), 19 mar. 2026', 'Configuración': '13 modelos, 40 casos, LM Studio, AMD AI Max+ 395', 'Resultado informado': 'Qwen3.5 4B 97,5 %; GLM-4.7-Flash 95 %; Qwen3 8B 85 %' },
+          { 'Prueba': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd), 11 oct. 2026', 'Configuración': 'Ollama, GPU de 6 GB, 42 casos x 5 ejecuciones por modelo', 'Resultado informado': 'Qwen3 8B 3 bits 93 %; gemma4:latest 78 %; Llama 3.2 71 %' },
+          { 'Prueba': 'PromptQuorum (esta guía)', 'Configuración': 'Cline 3.x, Ollama, ~3.000 llamadas evaluadas, 5 modelos', 'Resultado informado': '~91-97 % de llamadas bien formadas por modelo' },
+        ],
+        items: [
+          '**Docker (30 de junio de 2025):** puntuó la elección de herramienta como F1 sobre 3.570 pruebas. Qwen3 14B Q4_K_M alcanzó 0,971 con unos 142 segundos por interacción, mientras que Llama 3.3 70B Q4_K_M obtuvo 0,607 en ese banco. En los modelos en los que probó ambas variantes, Docker no informa de diferencias significativas entre variantes cuantizadas y no cuantizadas. Eso difiere del ~97 % de arriba, que cuenta llamadas bien formadas, no el F1 de la elección de herramienta.',
+          '**jdhodges (19 de marzo de 2026):** evaluó 13 modelos en 40 casos con LM Studio. Qwen3.5 4B aprobó el 97,5 % de los casos y GLM-4.7-Flash el 95 %. El autor observó que el tamaño del modelo no predecía la calidad en ese conjunto; Qwen3.5 4B (3,4 GB) superó a modelos mayores.',
+          '**sumikaapp, en japonés (11 de octubre de 2026):** ejecutó 42 casos cinco veces por modelo en Ollama con una GPU de 6 GB. Un Qwen3 8B de 3 bits alcanzó el 93 % (Q4_K_M: 84 %), gemma4:latest el 78 %, Llama 3.2 3B el 71 % y gemma4:e2b-it-qat el 41 %.',
+          '**Qué significa para esta página:** en las pruebas propias de PromptQuorum, los modelos de menos de 7B que ejecutó (Llama 3.2 1B y 3B, Phi-3 Mini, Gemma 2 2B) emitieron llamadas malformadas. Las pruebas de arriba puntúan distinto a los modelos de clase Qwen3.5 4B y 8B, pero son modelos más nuevos ejecutados en otros bancos. Generación del modelo, plantilla de chat y puntuación difieren, así que los resultados son difíciles de comparar; prueba un modelo pequeño con tus propias herramientas y su plantilla documentada antes de descartarlo o adoptarlo.',
+          '**Publicaciones en coreano:** una publicación de brunch.co.kr ([enlace](https://brunch.co.kr/@2a50c213d2ac47c/118), 26 de junio de 2026) cuenta que Qwen 3.5 9B en una RTX 4060 Ti de 8 GB cayó en bucles de repetición durante tareas de programación con herramientas; su autor añade que los modelos de la clase 27B a 35B serían, según se dice, lo bastante buenos como para que programar «no sea un problema grave» (de segunda mano; PromptQuorum no lo probó). Un tutorial de velog ([enlace](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent), 19 de abril de 2026) indica que el analizador de llamadas a herramientas `qwen3_coder` es obligatorio para Qwen3.6-35B-A3B en vLLM.',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Errores comunes al elegir un modelo de Tool Calling',
@@ -2321,6 +2686,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Biblioteca de modelos de Ollama](https://ollama.com/library) — Disponibilidad de modelos, indicadores de soporte para tool calling, niveles de cuantización referenciados arriba.',
           '[Repositorio GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Servidores de referencia filesystem, sqlite, postgres, puppeteer y github usados en el conjunto de pruebas.',
           '[Fichas de modelos de Hugging Face para Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — Documentación oficial de entrenamiento para tool calling por modelo.',
+          '[Documentación de Ollama sobre tool calling](https://docs.ollama.com/capabilities/tool-calling) — campo `tools`, llamadas paralelas y streaming; leído el 23 de diciembre de 2026.',
+          '[Documento de llama.cpp sobre function calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, manejadores nativos y la advertencia sobre la caché KV; leído el 23 de diciembre de 2026.',
+          '[Documentación de vLLM sobre tool calling](https://docs.vllm.ai/en/latest/features/tool_calling/) — elección automática de herramienta y analizadores; leído el 23 de diciembre de 2026.',
+          '[Documentación de LM Studio sobre uso de herramientas](https://lmstudio.ai/docs/developer/openai-compat/tools) — soporte nativo frente a predeterminado; leído el 23 de diciembre de 2026.',
+          '[Ficha del modelo Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) — mención del tool calling y opciones de servicio de vLLM; leído el 23 de diciembre de 2026.',
+          '[Ficha del modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — licencia y descripción del uso en agentes; leído el 23 de diciembre de 2026.',
+          '[Biblioteca de Ollama: Qwen3.6](https://ollama.com/library/qwen3.6) — etiquetas y capacidades; leído el 23 de diciembre de 2026.',
+          '[Biblioteca de Ollama: Qwen4](https://ollama.com/library/qwen4) — etiquetas y capacidades; leído el 23 de diciembre de 2026.',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — evaluación de 21 modelos, 30 de junio de 2025; leído el 23 de diciembre de 2026.',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — evaluación con LM Studio, 19 de marzo de 2026; leído el 23 de diciembre de 2026.',
+          '[sumikaapp en note.com](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — comparativa japonesa con Ollama, 11 de octubre de 2026; leído el 23 de diciembre de 2026.',
+          '[brunch.co.kr: qué pueden y qué no pueden hacer los LLM locales](https://brunch.co.kr/@2a50c213d2ac47c/118) — publicación en coreano sobre un modelo de 9B en una GPU de 8 GB, 26 de junio de 2026; leído el 23 de diciembre de 2026.',
+          '[velog: tutorial de Qwen3.6, vLLM y tool calling](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — configuración del analizador, 19 de abril de 2026; leído el 23 de diciembre de 2026.',
+          '[NeverCodeAlone: modelos para MCP y manejo de herramientas](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — notas de profesionales sobre plantillas, analizadores y número de herramientas; leído el 23 de diciembre de 2026.',
+          '[InsiderLLM: function calling con LLM locales](https://insiderllm.com/guides/function-calling-local-llms/) — guía de profesionales sobre entornos de ejecución y listas de herramientas; leído el 23 de diciembre de 2026.',
         ],
       },
       faq: {
@@ -2369,7 +2749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Las versiones más nuevas como Qwen3.6 o Llama 4 cambian estas recomendaciones?',
-            a: 'Para tool calling, todavía no. Qwen3.6 (27B dense, más un MoE 35B-A3B) es la generación Qwen más nueva y el candidato natural para probar primero en un rig de 24 GB, pero aún no ha pasado por esta ronda de pruebas MCP, y Qwen3.6 no ha publicado una variante Coder dedicada que sustituya a Qwen3-Coder 30B. Llama 4 Scout y Maverick son modelos MoE grandes — Scout necesita ~55 GB de VRAM en Q4, una clase de hardware distinta de los rigs de 24 GB de esta guía, no una mejora directa sobre Llama 3.3 70B. Los cinco modelos probados siguen siendo las recomendaciones hasta que las versiones nuevas pasen el mismo benchmark; trátalas como candidatas a evaluar en tu propia carga de trabajo, no como mejoras automáticas.',
+            a: 'Para tool calling, todavía no. Qwen3.6 (27B dense y un modelo de 35B) es una de las generaciones Qwen más recientes y un candidato natural para probar primero en un rig de 24 GB, pero no ha pasado por esta ronda de pruebas MCP. PromptQuorum no encontró una variante Coder dedicada de Qwen3.6 el 23 de diciembre de 2026. Llama 4 Scout y Maverick son modelos MoE grandes — Scout necesita ~55 GB de VRAM en Q4, una clase de hardware distinta de los rigs de 24 GB de esta guía, no una mejora directa sobre Llama 3.3 70B. Los cinco modelos probados siguen siendo las recomendaciones hasta que las versiones nuevas pasen el mismo benchmark; trátalas como candidatas a evaluar en tu propia carga de trabajo, no como mejoras automáticas.',
           },
           {
             q: '¿Cuál es el mejor modelo local pequeño para tool calling?',
@@ -2378,6 +2758,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Cómo mido la precisión de tool calling de un LLM local?',
             a: 'Mantén el harness constante y cambia solo el modelo. Elige los servidores MCP o las herramientas que usas de verdad, escribe entre 30 y 50 prompts de tareas por herramienta (llamadas simples, planes de varios pasos, llamadas en paralelo), ejecuta cada uno tres veces y puntúa cuatro señales por llamada: bien formada según el esquema, herramienta correcta, argumentos correctos y ejecución exitosa. Informa rangos, no cifras falsamente precisas. Nuestra propia prueba suma 600 llamadas puntuadas por modelo. Las suites públicas como BFCL dan una orientación, pero no reflejan las cargas MCP: úsalas para preseleccionar y tus propios prompts para decidir.',
+          },
+          {
+            q: '¿Cuál es la mejor plataforma para tool calling local y cómo lo activo en Ollama, LM Studio, llama.cpp o vLLM?',
+            a: 'PromptQuorum no ha clasificado estos entornos de ejecución; las pruebas de arriba usaron Ollama. El tool calling es un ajuste del entorno de ejecución además de una propiedad del modelo. En Ollama, elige un modelo cuya página de biblioteca indique la capacidad `tools` y envía un array `tools` con la solicitud de chat. En LM Studio, prefiere un modelo con icono de martillo (soporte nativo) y comprueba que la llamada llegue en `tool_calls`, no en `content`. En llama.cpp, inicia `llama-server` con `--jinja`. En vLLM, inicia el servidor con `--enable-auto-tool-choice` y un `--tool-call-parser` que coincida con el modelo. Estos ajustes proceden de la documentación de cada proyecto, leída el 23 de diciembre de 2026.',
+          },
+          {
+            q: '¿Los modelos de menos de 7B manejan el tool calling?',
+            a: 'En las pruebas de PromptQuorum, los modelos de menos de 7B que ejecutó (Llama 3.2 1B y 3B, Phi-3 Mini, Gemma 2 2B) emitieron llamadas malformadas más allá de tareas triviales de un solo paso. Otras pruebas publicadas puntúan mucho más alto a algunos modelos pequeños y más nuevos: la prueba de jdhodges (19 de marzo de 2026) aprobó Qwen3.5 4B en el 97,5 % de 40 casos, y una prueba japonesa (11 de octubre de 2026) alcanzó el 93 % con un Qwen3 8B de 3 bits en una GPU de 6 GB. Los resultados difieren por la generación del modelo, la plantilla de chat y la puntuación. Prueba un modelo pequeño con tus propias herramientas antes de confiar en él.',
+          },
+          {
+            q: '¿Qué modelos locales más nuevos indican tool calling y se probaron aquí?',
+            a: 'Ninguno de los modelos de esta respuesta formó parte de las pruebas de PromptQuorum. El 23 de diciembre de 2026, la ficha del modelo Qwen3.6-27B en Hugging Face (Apache-2.0, abril de 2026) dice que el modelo destaca en tool calling, y la biblioteca de Ollama lista `qwen3.6:27b` y `qwen3.6:35b` con la capacidad `tools`. La ficha de Qwen3.8-27B (agosto de 2026, Apache-2.0) describe su uso en agentes, y Ollama lista un modelo Qwen4 35B-A3B con la etiqueta `tools`. Trátalos como candidatos para probar con tus propias herramientas.',
           },
         ],
       },
@@ -2399,8 +2791,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'Melhores modelos locais para Tool Calling em 2026: Benchmarks e comparativo',
@@ -2421,6 +2813,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -2441,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'qwen3-coder mcp',
     ],
     leadAnswerBlock:
-      '**Cinco modelos locais realizam tool calls de forma confiável em 2026: Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B e Llama 3.3 70B. O Llama 3.3 70B tem o teto mais alto (~97% de taxa de chamadas bem formadas em servidores MCP), mas exige 48 GB+ de VRAM. O Qwen3-Coder 30B é a melhor escolha para trabalho voltado a código. O Gemma 4 27B é a melhor opção de uso geral para rigs com 24 GB de VRAM. O GLM-4.7 32B vence em tarefas de agente com contexto longo (128K de contexto de fábrica). O Qwen3 32B é o fallback equilibrado. Os modelos abaixo de 7B e a maioria dos modelos de uso geral sem treinamento explícito para tool calling emitem chamadas malformadas nos mesmos fluxos de trabalho — a falha corresponde ao modelo, não ao harness. Uma quantização mais agressiva que Q4_K_M nos modelos menores desta lista degrada a confiabilidade de forma notável; Q4_K_M é o mínimo de produção.**',
+      '**Cinco modelos locais fazem tool calls de forma confiável nos testes MCP da PromptQuorum. O Llama 3.3 70B pontua mais alto (~97% de chamadas bem formadas), mas exige 48 GB+ de VRAM; com 24 GB, escolha o Gemma 4 27B (ou GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B).**',
     quickAnswerTop: {
       pt: {
         question: 'Qual modelo local é o melhor para Tool Calling em 2026?',
@@ -2455,7 +2849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A portabilidade de formato é alta — o mesmo modelo gerencia as ferramentas da OpenAI, o XML do Cline, o MCP JSON-RPC e os blocos diff do Aider sem reconfiguração.',
           'A confiabilidade no mundo real é taxa-de-chamadas-bem-formadas × taxa-de-seleção-correta × taxa-de-argumentos-corretos. Os números de 90%+ se compõem; espere de 80 a 90% end-to-end em fluxos de trabalho reais de múltiplas etapas.',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2471,6 +2865,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: 'Modelos que não funcionam', anchor: '#non-starters' },
       { label: 'Comparativo de formatos de Tool Call', anchor: '#format-comparison' },
+      { label: 'A camada de execução', anchor: '#runtime-layer' },
+      { label: 'Outros testes publicados', anchor: '#other-tests' },
       { label: 'Erros comuns', anchor: '#common-mistakes' },
       { label: 'Fontes', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
@@ -2697,6 +3093,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-pt.webp',
         imageCaption: 'Quatro formatos de tool call comparados: OpenAI JSON (validado por esquema, Continue.dev), Cline XML (muito estrito, o primeiro a mostrar falhas), MCP JSON-RPC 2.0 (padrão do ecossistema, validado por esquema), Aider SEARCH/REPLACE (correspondência literal de padrão) — os cinco modelos de benchmark gerenciam os quatro formatos.',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: 'Por que um modelo confiável ainda falha: a camada de execução',
+        content:
+          '**Um modelo que faz bem tool calls em uma configuração pode falhar em outra, porque o ambiente de execução precisa converter a saída do modelo em uma chamada estruturada.** A PromptQuorum leu a documentação de quatro ambientes de execução em 23 de dezembro de 2026. Os testes acima mantiveram o ambiente fixo; as configurações abaixo vêm desses documentos e não fizeram parte desses testes.',
+        items: [
+          '**llama.cpp:** o documento de function calling diz que as chamadas de ferramentas exigem a opção `--jinja` para usar o template de chat do modelo. Modelos com manipulador embutido (o documento cita Llama 3.x, Qwen 2.5, modelos no estilo Hermes, Mistral Nemo e GPT-OSS) são analisados nativamente; os demais recorrem a um manipulador genérico. O mesmo documento alerta que uma quantização extrema do cache KV (por exemplo `-ctk q4_0`) pode prejudicar o tool calling.',
+          '**vLLM:** a documentação exige `--enable-auto-tool-choice` e um `--tool-call-parser` compatível com o modelo (por exemplo `hermes`, `llama3_json` ou `qwen3_xml`). Ela afirma que o analisador garante uma chamada analisável, não uma boa. A ficha do modelo Qwen3.6-27B no Hugging Face indica `--tool-call-parser qwen3_coder` para o vLLM.',
+          '**LM Studio:** a documentação sobre uso de ferramentas separa modelos com suporte nativo (marcados com um ícone de martelo) dos de suporte padrão. Se a saída não puder ser analisada, a chamada aparece como texto simples em `content` em vez de em `tool_calls`.',
+          '**Ollama:** cada página de modelo na biblioteca do Ollama lista suas capacidades. A etiqueta `tools` significa que o modelo pode ser usado com o campo `tools` da API de chat, que também aceita chamadas paralelas e streaming. Verifique a etiqueta antes de testar um modelo. Exemplo de página da biblioteca: [Qwen3.6](https://ollama.com/library/qwen3.6), lido em 23 de dezembro de 2026.',
+          '**Template incompatível parece falha do modelo:** o teste de jdhodges (abaixo) atribui as pontuações baixas de xLAM-2 8B (15%) e Hammer 2.1 7B (20%) no LM Studio à compatibilidade do template de chat, e não aos modelos. Se um modelo pontuar bem abaixo dos números publicados, teste-o em um ambiente e com um template documentados por seus autores.',
+          '**Número de ferramentas:** o [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) relata que a escolha da ferramenta fica mais difícil quanto mais ferramentas ou servidores MCP estão ativos. O [InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/) relata que nomes de função inventados são mais frequentes com muitas ferramentas definidas em modelos menores e aconselha manter menos de 5 a 10 ferramentas em modelos de 7B (ambos lidos em 23 de dezembro de 2026). A PromptQuorum não mediu isso; exponha apenas as ferramentas MCP de que a tarefa precisa.',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: 'Como outros testes publicados se comparam',
+        content:
+          '**Testes independentes de modelos locais pontuam alguns modelos pequenos acima deste guia e usam outras métricas.** A PromptQuorum leu os três textos abaixo em 23 de dezembro de 2026. Os números são dos autores e não são comparáveis entre si nem com a taxa de chamadas bem formadas acima.',
+        columns: ['Teste', 'Configuração', 'Resultado informado'],
+        rows: [
+          { 'Teste': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/), 30 jun. 2025', 'Configuração': '21 modelos, 3.570 testes, MacBook Pro M4 Max 128 GB', 'Resultado informado': 'Qwen3 14B Q4_K_M F1 0,971; Llama 3.3 70B 0,607' },
+          { 'Teste': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/), 19 mar. 2026', 'Configuração': '13 modelos, 40 casos, LM Studio, AMD AI Max+ 395', 'Resultado informado': 'Qwen3.5 4B 97,5%; GLM-4.7-Flash 95%; Qwen3 8B 85%' },
+          { 'Teste': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd), 11 out. 2026', 'Configuração': 'Ollama, GPU de 6 GB, 42 casos x 5 execuções por modelo', 'Resultado informado': 'Qwen3 8B 3 bits 93%; gemma4:latest 78%; Llama 3.2 71%' },
+          { 'Teste': 'PromptQuorum (este guia)', 'Configuração': 'Cline 3.x, Ollama, ~3.000 chamadas avaliadas, 5 modelos', 'Resultado informado': '~91-97% de chamadas bem formadas por modelo' },
+        ],
+        items: [
+          '**Docker (30 de junho de 2025):** pontuou a escolha de ferramenta como F1 em 3.570 testes. O Qwen3 14B Q4_K_M chegou a 0,971 com cerca de 142 segundos por interação, enquanto o Llama 3.3 70B Q4_K_M obteve 0,607 nesse banco. Nos modelos em que testou as duas variantes, a Docker não relata diferença significativa entre variantes quantizadas e não quantizadas. Isso difere dos ~97% acima, que contam chamadas bem formadas, não o F1 da escolha de ferramenta.',
+          '**jdhodges (19 de março de 2026):** avaliou 13 modelos em 40 casos no LM Studio. O Qwen3.5 4B passou em 97,5% e o GLM-4.7-Flash em 95%. O autor observou que o tamanho do modelo não previa a qualidade nesse conjunto; o Qwen3.5 4B (3,4 GB) superou modelos maiores.',
+          '**sumikaapp, em japonês (11 de outubro de 2026):** executou 42 casos cinco vezes por modelo no Ollama com uma GPU de 6 GB. Um Qwen3 8B de 3 bits chegou a 93% (Q4_K_M: 84%), o gemma4:latest a 78%, o Llama 3.2 3B a 71% e o gemma4:e2b-it-qat a 41%.',
+          '**O que isso significa para esta página:** nos testes próprios da PromptQuorum, os modelos abaixo de 7B executados (Llama 3.2 1B e 3B, Phi-3 Mini, Gemma 2 2B) emitiram chamadas malformadas. Os testes acima pontuam de outra forma modelos da classe Qwen3.5 4B e 8B, mas são modelos mais novos executados em outros bancos. Geração do modelo, template de chat e pontuação diferem, então os resultados são difíceis de comparar; teste um modelo pequeno com suas próprias ferramentas e seu template documentado antes de descartá-lo ou adotá-lo.',
+          '**Publicações em coreano:** uma publicação do brunch.co.kr ([link](https://brunch.co.kr/@2a50c213d2ac47c/118), 26 de junho de 2026) relata que o Qwen 3.5 9B em uma RTX 4060 Ti de 8 GB entrou em loops de repetição durante tarefas de programação com ferramentas; o autor acrescenta que os modelos da classe de 27B a 35B seriam, segundo se diz, bons o bastante para que programar «não seja um problema grave» (de segunda mão; a PromptQuorum não testou isso). Um tutorial do velog ([link](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent), 19 de abril de 2026) afirma que o parser de chamadas de ferramentas `qwen3_coder` é obrigatório para o Qwen3.6-35B-A3B no vLLM.',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Erros comuns ao escolher um modelo de Tool Calling',
@@ -2717,6 +3147,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Biblioteca de modelos do Ollama](https://ollama.com/library) — Disponibilidade de modelos, indicadores de suporte para tool calling, níveis de quantização referenciados acima.',
           '[Repositório GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — Servidores de referência filesystem, sqlite, postgres, puppeteer e github usados no conjunto de testes.',
           '[Fichas de modelos do Hugging Face para Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3](https://huggingface.co/) — Documentação oficial de treinamento para tool calling por modelo.',
+          '[Documentação do Ollama sobre tool calling](https://docs.ollama.com/capabilities/tool-calling) — campo `tools`, chamadas paralelas e streaming; lido em 23 de dezembro de 2026.',
+          '[Documento do llama.cpp sobre function calling](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, manipuladores nativos e o alerta sobre o cache KV; lido em 23 de dezembro de 2026.',
+          '[Documentação do vLLM sobre tool calling](https://docs.vllm.ai/en/latest/features/tool_calling/) — escolha automática de ferramenta e analisadores; lido em 23 de dezembro de 2026.',
+          '[Documentação do LM Studio sobre uso de ferramentas](https://lmstudio.ai/docs/developer/openai-compat/tools) — suporte nativo versus padrão; lido em 23 de dezembro de 2026.',
+          '[Ficha do modelo Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) — menção ao tool calling e opções de serviço do vLLM; lido em 23 de dezembro de 2026.',
+          '[Ficha do modelo Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — licença e descrição do uso em agentes; lido em 23 de dezembro de 2026.',
+          '[Biblioteca do Ollama: Qwen3.6](https://ollama.com/library/qwen3.6) — etiquetas e capacidades; lido em 23 de dezembro de 2026.',
+          '[Biblioteca do Ollama: Qwen4](https://ollama.com/library/qwen4) — etiquetas e capacidades; lido em 23 de dezembro de 2026.',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — avaliação de 21 modelos, 30 de junho de 2025; lido em 23 de dezembro de 2026.',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — avaliação com LM Studio, 19 de março de 2026; lido em 23 de dezembro de 2026.',
+          '[sumikaapp no note.com](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — comparativo japonês com Ollama, 11 de outubro de 2026; lido em 23 de dezembro de 2026.',
+          '[brunch.co.kr: o que os LLMs locais podem e não podem fazer](https://brunch.co.kr/@2a50c213d2ac47c/118) — publicação em coreano sobre um modelo de 9B em uma GPU de 8 GB, 26 de junho de 2026; lido em 23 de dezembro de 2026.',
+          '[velog: tutorial de Qwen3.6, vLLM e tool calling](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — configuração do parser, 19 de abril de 2026; lido em 23 de dezembro de 2026.',
+          '[NeverCodeAlone: modelos para MCP e manejo de ferramentas](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — notas de profissionais sobre templates, analisadores e número de ferramentas; lido em 23 de dezembro de 2026.',
+          '[InsiderLLM: function calling com LLMs locais](https://insiderllm.com/guides/function-calling-local-llms/) — guia de profissionais sobre ambientes de execução e listas de ferramentas; lido em 23 de dezembro de 2026.',
         ],
       },
       faq: {
@@ -2765,7 +3210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Versões mais novas como Qwen3.6 ou Llama 4 mudam essas recomendações?',
-            a: 'Para tool calling, ainda não. O Qwen3.6 (27B dense, mais um MoE 35B-A3B) é a geração Qwen mais nova e o candidato natural para testar primeiro em um rig de 24 GB, mas ainda não passou por esta rodada de testes MCP, e o Qwen3.6 não lançou uma variante Coder dedicada para substituir o Qwen3-Coder 30B. O Llama 4 Scout e o Maverick são modelos MoE grandes — o Scout exige ~55 GB de VRAM em Q4, uma classe de hardware diferente dos rigs de 24 GB deste guia, não um upgrade direto sobre o Llama 3.3 70B. Os cinco modelos testados continuam sendo as recomendações até que as versões novas passem pelo mesmo benchmark; trate-as como candidatas a avaliar na sua própria carga de trabalho, não como upgrades automáticos.',
+            a: 'Para tool calling, ainda não. O Qwen3.6 (27B dense e um modelo de 35B) é uma das gerações Qwen mais recentes e um candidato natural para testar primeiro em um rig de 24 GB, mas não passou por esta rodada de testes MCP. A PromptQuorum não encontrou uma variante Coder dedicada do Qwen3.6 em 23 de dezembro de 2026. O Llama 4 Scout e o Maverick são modelos MoE grandes — o Scout exige ~55 GB de VRAM em Q4, uma classe de hardware diferente dos rigs de 24 GB deste guia, não um upgrade direto sobre o Llama 3.3 70B. Os cinco modelos testados continuam sendo as recomendações até que as versões novas passem pelo mesmo benchmark; trate-as como candidatas a avaliar na sua própria carga de trabalho, não como upgrades automáticos.',
           },
           {
             q: 'Qual é o melhor modelo local pequeno para tool calling?',
@@ -2774,6 +3219,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Como medir a precisão de tool calling de um LLM local?',
             a: 'Mantenha o harness constante e varie apenas o modelo. Escolha os servidores MCP ou as ferramentas que você realmente usa, escreva de 30 a 50 prompts de tarefa por ferramenta (chamadas simples, planos de vários passos, chamadas paralelas), execute cada um três vezes e avalie quatro sinais por chamada: bem formada conforme o schema, ferramenta correta, argumentos corretos e execução bem-sucedida. Reporte faixas, não números falsamente precisos. Nosso próprio teste soma 600 chamadas avaliadas por modelo. Suítes públicas como o BFCL dão uma direção, mas não refletem cargas MCP: use-as para pré-selecionar e seus próprios prompts para decidir.',
+          },
+          {
+            q: 'Qual é a melhor plataforma para tool calling local e como o ativo no Ollama, LM Studio, llama.cpp ou vLLM?',
+            a: 'A PromptQuorum não classificou esses ambientes de execução; os testes acima usaram o Ollama. O tool calling é uma configuração do ambiente de execução além de uma propriedade do modelo. No Ollama, escolha um modelo cuja página na biblioteca indique a capacidade `tools` e envie um array `tools` com a requisição de chat. No LM Studio, prefira um modelo com ícone de martelo (suporte nativo) e confira se a chamada chega em `tool_calls`, não em `content`. No llama.cpp, inicie o `llama-server` com `--jinja`. No vLLM, inicie o servidor com `--enable-auto-tool-choice` e um `--tool-call-parser` compatível com o modelo. Essas configurações vêm da documentação de cada projeto, lida em 23 de dezembro de 2026.',
+          },
+          {
+            q: 'Modelos abaixo de 7B dão conta de tool calling?',
+            a: 'Nos testes da PromptQuorum, os modelos abaixo de 7B executados (Llama 3.2 1B e 3B, Phi-3 Mini, Gemma 2 2B) emitiram chamadas malformadas além de tarefas triviais de uma etapa. Outros testes publicados pontuam bem mais alto alguns modelos pequenos e mais novos: o teste de jdhodges (19 de março de 2026) aprovou o Qwen3.5 4B em 97,5% de 40 casos, e um teste japonês (11 de outubro de 2026) chegou a 93% com um Qwen3 8B de 3 bits em uma GPU de 6 GB. Os resultados diferem por causa da geração do modelo, do template de chat e da pontuação. Teste um modelo pequeno com suas próprias ferramentas antes de confiar nele.',
+          },
+          {
+            q: 'Quais modelos locais mais novos citam tool calling e foram testados aqui?',
+            a: 'Nenhum dos modelos desta resposta fez parte dos testes da PromptQuorum. Em 23 de dezembro de 2026, a ficha do modelo Qwen3.6-27B no Hugging Face (Apache-2.0, abril de 2026) diz que o modelo se destaca em tool calling, e a biblioteca do Ollama lista `qwen3.6:27b` e `qwen3.6:35b` com a capacidade `tools`. A ficha do Qwen3.8-27B (agosto de 2026, Apache-2.0) descreve o uso em agentes, e o Ollama lista um modelo Qwen4 35B-A3B com a etiqueta `tools`. Trate-os como candidatos para testar com suas próprias ferramentas.',
           },
         ],
       },
@@ -2796,8 +3253,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: 'أفضل النماذج المحلية لاستدعاء الأدوات في ⁨2026⁩: المعايير والمقارنة',
@@ -2818,6 +3275,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -2838,7 +3297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'qwen3-coder mcp',
     ],
     leadAnswerBlock:
-      '**خمسة نماذج محلية تُجري استدعاءات أدوات بموثوقية في عام 2026: Gemma 4 27B وGLM-4.7 32B وQwen3 32B وQwen3-Coder 30B وLlama 3.3 70B. يمتلك Llama 3.3 70B أعلى سقف (~97% من معدل الاستدعاءات المشكّلة جيداً على خوادم MCP) لكنه يتطلب 48 GB+ من VRAM. Qwen3-Coder 30B هو الأفضل للعمل الموجّه للكود. Gemma 4 27B هو الخيار الأمثل للأغراض العامة على أجهزة 24 GB. يتفوق GLM-4.7 32B في مهام الوكلاء ذات السياق الطويل (128K سياق متوفر افتراضياً). Qwen3 32B هو البديل المتوازن. النماذج دون 7B ومعظم النماذج العامة التي لا تحمل تدريباً صريحاً على استدعاء الأدوات تُصدر استدعاءات مشوّهة على نفس سير العمل — الفشل يعود للنموذج لا للمنظومة. التكميم الأعدى من Q4_K_M على النماذج الأصغر في هذه القائمة يُخفّض الموثوقية بشكل ملحوظ؛ Q4_K_M هو الحد الأدنى للإنتاج.**',
+      '**خمسة نماذج محلية تُجري استدعاءات الأدوات بموثوقية في اختبارات MCP لدى PromptQuorum. يسجّل Llama 3.3 70B أعلى نتيجة (~97% من الاستدعاءات سليمة الصياغة) لكنه يحتاج 48 GB+ من VRAM؛ ولسعة 24 GB يُعدّ Gemma 4 27B الخيار، إلى جانب GLM-4.7 32B وQwen3 32B وQwen3-Coder 30B.**',
     quickAnswerTop: {
       ar: {
         question: 'ما النموذج المحلي الأفضل لاستدعاء الأدوات في 2026؟',
@@ -2852,7 +3311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'قابلية نقل التنسيق عالية — نفس النموذج يتعامل مع أدوات OpenAI وXML لـCline وMCP JSON-RPC وكتل diff لـAider دون إعادة إعداد.',
           'الموثوقية الحقيقية = معدل_الاستدعاءات_المشكّلة × معدل_الاختيار_الصحيح × معدل_الوسائط_الصحيحة. الأرقام 90%+ تتراكم؛ توقع 80–90% شاملاً في سير العمل الحقيقية متعددة الخطوات.',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2868,6 +3327,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: 'النماذج غير الصالحة', anchor: '#non-starters' },
       { label: 'مقارنة تنسيقات استدعاء الأدوات', anchor: '#format-comparison' },
+      { label: 'طبقة بيئة التشغيل', anchor: '#runtime-layer' },
+      { label: 'اختبارات منشورة أخرى', anchor: '#other-tests' },
       { label: 'الأخطاء الشائعة', anchor: '#common-mistakes' },
       { label: 'المصادر', anchor: '#sources' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
@@ -3094,6 +3555,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-ar.webp',
         imageCaption: 'أربعة تنسيقات لاستدعاء الأدوات مُقارَنة: OpenAI JSON (مُتحقَّق من المخطط، Continue.dev)، Cline XML (صارم جداً، أول ما يُظهر الأخطاء)، MCP JSON-RPC 2.0 (معيار النظام البيئي، مُتحقَّق من المخطط)، Aider SEARCH/REPLACE (مطابقة نمط حرفية) — الخمسة النماذج تُعالج التنسيقات الأربعة.',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: 'لماذا يفشل نموذج موثوق مع ذلك: طبقة بيئة التشغيل',
+        content:
+          '**قد ينجح نموذج في استدعاء الأدوات ضمن إعداد ويفشل في آخر، لأن بيئة التشغيل هي التي تحوّل مخرجات النموذج إلى استدعاء منظّم.** قرأت PromptQuorum وثائق أربع بيئات تشغيل في 23 ديسمبر 2026. أبقت الاختبارات أعلاه بيئة التشغيل ثابتة؛ والإعدادات أدناه مأخوذة من تلك الوثائق ولم تكن جزءاً من تلك الاختبارات.',
+        items: [
+          '**llama.cpp:** تنص وثيقة استدعاء الدوال فيه على أن استدعاء الأدوات يتطلب الخيار `--jinja` حتى يُستخدم قالب الدردشة الخاص بالنموذج. النماذج التي لها معالج مدمج (تذكر الوثيقة Llama 3.x وQwen 2.5 والنماذج على نمط Hermes وMistral Nemo وGPT-OSS) تُحلَّل أصلاً؛ وغيرها يعود إلى معالج عام. وتحذّر الوثيقة نفسها من أن التكميم الشديد لذاكرة KV (مثل `-ctk q4_0`) قد يضر باستدعاء الأدوات.',
+          '**vLLM:** تشترط وثائقه `--enable-auto-tool-choice` مع `--tool-call-parser` يطابق النموذج (مثل `hermes` أو `llama3_json` أو `qwen3_xml`). وتذكر أن المحلل يضمن استدعاءً قابلاً للتحليل لا استدعاءً جيداً. وتذكر بطاقة نموذج Qwen3.6-27B على Hugging Face الخيار `--tool-call-parser qwen3_coder` لـvLLM.',
+          '**LM Studio:** تميّز وثائق استخدام الأدوات فيه بين النماذج ذات الدعم الأصلي (بأيقونة المطرقة) والنماذج ذات الدعم الافتراضي. وإذا تعذّر تحليل المخرجات يظهر الاستدعاء نصاً عادياً في `content` بدل `tool_calls`.',
+          '**Ollama:** تسرد كل صفحة نموذج في مكتبة Ollama قدراته. وتعني الوسم `tools` أن النموذج يمكن استخدامه مع الحقل `tools` في واجهة الدردشة، وهي تدعم أيضاً الاستدعاءات المتوازية والبث. تحقّق من الوسم قبل اختبار نموذج. مثال على صفحة في المكتبة: [Qwen3.6](https://ollama.com/library/qwen3.6)، قُرئت في 23 ديسمبر 2026.',
+          '**عدم توافق القالب يبدو كفشل في النموذج:** يعزو اختبار jdhodges (أدناه) الدرجات المنخفضة لـxLAM-2 8B (15%) وHammer 2.1 7B (20%) في LM Studio إلى توافق قالب الدردشة لا إلى النموذجين نفسيهما. وإذا جاءت درجة نموذج دون أرقامه المنشورة بكثير، فاختبره في بيئة تشغيل وبقالب يوثّقهما مؤلفوه.',
+          '**عدد الأدوات:** يذكر [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) أن اختيار الأداة يصبح أصعب كلما زاد عدد الأدوات أو خوادم MCP النشطة. ويذكر [InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/) أن أسماء الدوال المختلقة تتكرر أكثر عند تعريف أدوات كثيرة على النماذج الأصغر، وينصح بإبقاء عدد الأدوات دون 5 إلى 10 للنماذج بحجم 7B (قُرئ كلاهما في 23 ديسمبر 2026). لم تقس PromptQuorum ذلك؛ اعرض فقط أدوات MCP التي تحتاجها المهمة.',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: 'كيف تقارن الاختبارات المنشورة الأخرى',
+        content:
+          '**تمنح اختبارات مستقلة للنماذج المحلية بعض النماذج الصغيرة درجات أعلى مما يمنحه هذا الدليل، وتستخدم مقاييس مختلفة.** قرأت PromptQuorum المقالات الثلاث أدناه في 23 ديسمبر 2026. الأرقام من مؤلفيها ولا تصح مقارنتها فيما بينها ولا بمعدل الاستدعاءات سليمة الصياغة أعلاه.',
+        columns: ['الاختبار', 'الإعداد', 'النتيجة المعلنة'],
+        rows: [
+          { 'الاختبار': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)، 30 يونيو 2025', 'الإعداد': '21 نموذجاً، 3,570 اختباراً، MacBook Pro M4 Max 128 GB', 'النتيجة المعلنة': 'Qwen3 14B Q4_K_M F1 0.971؛ Llama 3.3 70B 0.607' },
+          { 'الاختبار': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/)، 19 مارس 2026', 'الإعداد': '13 نموذجاً، 40 حالة، LM Studio، AMD AI Max+ 395', 'النتيجة المعلنة': 'Qwen3.5 4B 97.5%؛ GLM-4.7-Flash 95%؛ Qwen3 8B 85%' },
+          { 'الاختبار': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd)، 11 أكتوبر 2026', 'الإعداد': 'Ollama، GPU بسعة 6 GB، 42 حالة × 5 مرات لكل نموذج', 'النتيجة المعلنة': 'Qwen3 8B 3 بت 93%؛ gemma4:latest 78%؛ Llama 3.2 71%' },
+          { 'الاختبار': 'PromptQuorum (هذا الدليل)', 'الإعداد': 'Cline 3.x وOllama، ~3,000 استدعاء مُقيَّم، 5 نماذج', 'النتيجة المعلنة': '~91-97% استدعاءات سليمة الصياغة لكل نموذج' },
+        ],
+        items: [
+          '**Docker (30 يونيو 2025):** قيّمت اختيار الأداة بمقياس F1 على 3,570 اختباراً. بلغ Qwen3 14B Q4_K_M ما قيمته 0.971 بنحو 142 ثانية للتفاعل الواحد، بينما سجّل Llama 3.3 70B Q4_K_M ما قيمته 0.607 في ذلك الاختبار. ولا تذكر Docker فرقاً مهماً بين النسخ المكمّمة وغير المكمّمة في النماذج التي جرّبت النسختين لها. وهذا يختلف عن ~97% أعلاه، التي تحسب الاستدعاءات سليمة الصياغة لا مقياس F1 لاختيار الأداة.',
+          '**jdhodges (19 مارس 2026):** قيّم 13 نموذجاً على 40 حالة في LM Studio. اجتاز Qwen3.5 4B ما نسبته 97.5% وGLM-4.7-Flash نسبة 95%. ولاحظ المؤلف أن حجم النموذج لم يتنبأ بالجودة في تلك المجموعة؛ إذ تفوّق Qwen3.5 4B (3.4 GB) على نماذج أكبر.',
+          '**sumikaapp، باليابانية (11 أكتوبر 2026):** شغّل 42 حالة خمس مرات لكل نموذج على Ollama بوحدة GPU سعتها 6 GB. بلغ Qwen3 8B بتكميم 3 بت نسبة 93% (Q4_K_M: 84%)، وgemma4:latest نسبة 78%، وLlama 3.2 3B نسبة 71%، وgemma4:e2b-it-qat نسبة 41%.',
+          '**ما يعنيه ذلك لهذه الصفحة:** في اختبارات PromptQuorum نفسها، أصدرت النماذج دون 7B التي شغّلتها (Llama 3.2 1B و3B وPhi-3 Mini وGemma 2 2B) استدعاءات مشوّهة. تقيّم الاختبارات أعلاه نماذج من فئة Qwen3.5 4B و8B تقييماً مختلفاً، لكنها نماذج أحدث شُغّلت في بيئات أخرى. يختلف جيل النموذج وقالب الدردشة وطريقة التقييم، فيصعب مقارنة النتائج؛ اختبر نموذجاً صغيراً على أدواتك وبقالبه الموثّق قبل استبعاده أو اعتماده.',
+          '**منشورات بالكورية:** يذكر منشور على brunch.co.kr ([رابط](https://brunch.co.kr/@2a50c213d2ac47c/118)، 26 يونيو 2026) أن Qwen 3.5 9B على RTX 4060 Ti بذاكرة 8 GB وقع في حلقات تكرار أثناء مهام برمجة تستخدم الأدوات؛ ويضيف كاتبه أن نماذج فئة 27B إلى 35B جيدة بما يكفي، بحسب ما يُقال، بحيث لا تكون البرمجة «مشكلة كبيرة» (نقلاً عن الغير؛ لم تختبر PromptQuorum ذلك). ويذكر درس على velog ([رابط](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent)، 19 أبريل 2026) أن محلل استدعاء الأدوات `qwen3_coder` مطلوب لـ Qwen3.6-35B-A3B على vLLM.',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'الأخطاء الشائعة عند اختيار نموذج استدعاء الأدوات',
@@ -3114,6 +3609,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مكتبة نماذج Ollama](https://ollama.com/library) — توافر النماذج ومؤشرات دعم استدعاء الأدوات ومستويات التكميم المُشار إليها أعلاه.',
           '[مستودع GitHub modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) — خوادم المرجع filesystem وsqlite وpostgres وpuppeteer وgithub المستخدمة في مجموعة الاختبار.',
           '[بطاقات نماذج Hugging Face لـGemma 4 وGLM-4.7 وQwen3 وQwen3-Coder وLlama 3.3](https://huggingface.co/) — التوثيق الرسمي لتدريب استدعاء الأدوات لكل نموذج.',
+          '[وثائق Ollama عن استدعاء الأدوات](https://docs.ollama.com/capabilities/tool-calling) — الحقل `tools` والاستدعاءات المتوازية والبث؛ قُرئت في 23 ديسمبر 2026.',
+          '[وثيقة llama.cpp عن استدعاء الدوال](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja` والمعالجات الأصلية وتحذير ذاكرة KV؛ قُرئت في 23 ديسمبر 2026.',
+          '[وثائق vLLM عن استدعاء الأدوات](https://docs.vllm.ai/en/latest/features/tool_calling/) — الاختيار التلقائي للأداة والمحللات؛ قُرئت في 23 ديسمبر 2026.',
+          '[وثائق LM Studio عن استخدام الأدوات](https://lmstudio.ai/docs/developer/openai-compat/tools) — الدعم الأصلي مقابل الافتراضي؛ قُرئت في 23 ديسمبر 2026.',
+          '[بطاقة نموذج Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) — عبارة عن استدعاء الأدوات وخيارات تشغيل vLLM؛ قُرئت في 23 ديسمبر 2026.',
+          '[بطاقة نموذج Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — الترخيص ووصف الاستخدام في الوكلاء؛ قُرئت في 23 ديسمبر 2026.',
+          '[مكتبة Ollama: Qwen3.6](https://ollama.com/library/qwen3.6) — الوسوم والقدرات؛ قُرئت في 23 ديسمبر 2026.',
+          '[مكتبة Ollama: Qwen4](https://ollama.com/library/qwen4) — الوسوم والقدرات؛ قُرئت في 23 ديسمبر 2026.',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — تقييم 21 نموذجاً، 30 يونيو 2025؛ قُرئ في 23 ديسمبر 2026.',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — تقييم LM Studio، 19 مارس 2026؛ قُرئ في 23 ديسمبر 2026.',
+          '[sumikaapp على note.com](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — مقارنة يابانية على Ollama، 11 أكتوبر 2026؛ قُرئت في 23 ديسمبر 2026.',
+          '[brunch.co.kr: ما يستطيع LLM المحلي فعله وما لا يستطيعه](https://brunch.co.kr/@2a50c213d2ac47c/118) — منشور كوري عن نموذج 9B على وحدة GPU بذاكرة 8 GB، 26 يونيو 2026؛ قُرئ في 23 ديسمبر 2026.',
+          '[velog: درس Qwen3.6 وvLLM واستدعاء الأدوات](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — إعداد المحلل، 19 أبريل 2026؛ قُرئ في 23 ديسمبر 2026.',
+          '[NeverCodeAlone: نماذج MCP والتعامل مع الأدوات](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — ملاحظات ممارسين عن القوالب والمحللات وعدد الأدوات؛ قُرئت في 23 ديسمبر 2026.',
+          '[InsiderLLM: استدعاء الدوال مع النماذج المحلية](https://insiderllm.com/guides/function-calling-local-llms/) — دليل ممارسين عن بيئات التشغيل وقوائم الأدوات؛ قُرئ في 23 ديسمبر 2026.',
         ],
       },
       faq: {
@@ -3162,7 +3672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تُغيّر الإصدارات الأحدث مثل Qwen3.6 أو Llama 4 هذه التوصيات؟',
-            a: 'ليس بعد فيما يخص استدعاء الأدوات. Qwen3.6 (نموذج dense بحجم 27B، إضافةً إلى MoE بحجم 35B-A3B) هو جيل Qwen الأحدث والمرشح الطبيعي لتجربته أولاً على جهاز بذاكرة 24 GB، لكنه لم يخضع بعد لجولة اختبارات MCP هذه، ولم يُصدر Qwen3.6 نسخة Coder مخصصة لتحل محل Qwen3-Coder 30B. أما Llama 4 Scout وMaverick فهما نموذجا MoE كبيران — يحتاج Scout إلى ~55 GB من VRAM عند Q4، وهي فئة أجهزة مختلفة عن أجهزة 24 GB التي يستهدفها هذا الدليل، وليس ترقية مباشرة عن Llama 3.3 70B. تبقى النماذج الخمسة المختبرة أعلاه هي التوصيات حتى تجتاز الإصدارات الأحدث المعيار نفسه؛ تعامل معها كمرشحة للتقييم على عبء العمل الخاص بك، لا كترقيات تلقائية.',
+            a: 'ليس بعد فيما يخص استدعاء الأدوات. Qwen3.6 (نموذج dense بحجم 27B ونموذج بحجم 35B) هو أحد أجيال Qwen الأحدث ومرشح طبيعي لتجربته أولاً على جهاز بذاكرة 24 GB، لكنه لم يخضع لجولة اختبارات MCP هذه. ولم تجد PromptQuorum نسخة Coder مخصصة لـ Qwen3.6 في 23 ديسمبر 2026. أما Llama 4 Scout وMaverick فهما نموذجا MoE كبيران — يحتاج Scout إلى ~55 GB من VRAM عند Q4، وهي فئة أجهزة مختلفة عن أجهزة 24 GB التي يستهدفها هذا الدليل، وليس ترقية مباشرة عن Llama 3.3 70B. تبقى النماذج الخمسة المختبرة أعلاه هي التوصيات حتى تجتاز الإصدارات الأحدث المعيار نفسه؛ تعامل معها كمرشحة للتقييم على عبء العمل الخاص بك، لا كترقيات تلقائية.',
           },
           {
             q: 'ما أفضل نموذج محلي صغير لاستدعاء الأدوات؟',
@@ -3171,6 +3681,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'كيف أقيس دقة استدعاء الأدوات في نموذج LLM محلي؟',
             a: 'ثبّت بيئة الاختبار (harness) وغيّر النموذج فقط. اختر خوادم MCP أو الأدوات التي تستخدمها فعلاً، واكتب من 30 إلى 50 مهمة لكل أداة (استدعاءات مفردة، وخطوات متعددة، واستدعاءات متوازية)، ونفّذ كل مهمة ثلاث مرات، وقيّم أربع إشارات لكل استدعاء: سلامة البنية وفق المخطط (schema)، واختيار الأداة الصحيحة، وصحة المعاملات، ونجاح التنفيذ. أبلغ عن نطاقات لا عن أرقام دقيقة زائفة. تضم تجربتنا 600 استدعاء مُقيَّم لكل نموذج. توفر المقاييس العامة مثل BFCL اتجاهًا عامًا لكنها لا تطابق أحمال MCP، فاستخدمها للتصفية الأولية واعتمد على مهامك الخاصة للقرار.',
+          },
+          {
+            q: 'ما أفضل منصة لاستدعاء الأدوات محلياً، وكيف أفعّله في Ollama وLM Studio وllama.cpp وvLLM؟',
+            a: 'لم تصنّف PromptQuorum بيئات التشغيل هذه؛ واستخدمت الاختبارات أعلاه Ollama. استدعاء الأدوات إعداد في بيئة التشغيل وخاصية في النموذج معاً. في Ollama اختر نموذجاً تذكر صفحته في المكتبة القدرة `tools` وأرسل مصفوفة `tools` مع طلب الدردشة. في LM Studio فضّل نموذجاً بأيقونة المطرقة (دعم أصلي) وتحقق من أن الاستدعاء يصل في `tool_calls` لا في `content`. في llama.cpp شغّل `llama-server` بالخيار `--jinja`. في vLLM شغّل الخادم بالخيارين `--enable-auto-tool-choice` و`--tool-call-parser` المطابق للنموذج. هذه الإعدادات من وثائق كل مشروع، قُرئت في 23 ديسمبر 2026.',
+          },
+          {
+            q: 'هل تتعامل النماذج دون 7B مع استدعاء الأدوات؟',
+            a: 'في اختبارات PromptQuorum أصدرت النماذج دون 7B التي شغّلتها (Llama 3.2 1B و3B وPhi-3 Mini وGemma 2 2B) استدعاءات مشوّهة بعد المهام البسيطة ذات الخطوة الواحدة. وتمنح اختبارات منشورة أخرى درجات أعلى بكثير لبعض النماذج الصغيرة الأحدث: اجتاز Qwen3.5 4B في اختبار jdhodges (19 مارس 2026) ما نسبته 97.5% من 40 حالة، وبلغ اختبار ياباني (11 أكتوبر 2026) نسبة 93% مع Qwen3 8B بتكميم 3 بت على GPU سعتها 6 GB. وتختلف النتائج بسبب جيل النموذج وقالب الدردشة وطريقة التقييم. اختبر نموذجاً صغيراً على أدواتك قبل أن تعتمد عليه.',
+          },
+          {
+            q: 'أي النماذج المحلية الأحدث تذكر استدعاء الأدوات، وهل اختُبرت هنا؟',
+            a: 'لم يكن أي من النماذج في هذه الإجابة جزءاً من اختبارات PromptQuorum. في 23 ديسمبر 2026 تقول بطاقة نموذج Qwen3.6-27B على Hugging Face (Apache-2.0، أبريل 2026) إن النموذج يتفوق في استدعاء الأدوات، وتسرد مكتبة Ollama النموذجين `qwen3.6:27b` و`qwen3.6:35b` بالقدرة `tools`. وتصف بطاقة Qwen3.8-27B (أغسطس 2026، Apache-2.0) الاستخدام في الوكلاء، وتسرد Ollama نموذج Qwen4 35B-A3B بالوسم `tools`. تعامل معها كمرشحات تجربها على أدواتك.',
           },
         ],
       },
@@ -3192,8 +3714,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-01',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'Local AI Agents & Tool Use',
     title: '2026년 Tool Calling 최고의 로컬 모델: 벤치마크 및 비교',
@@ -3214,6 +3736,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Llama 3.2 3B',
       'Qwen3.6 27B',
       'Llama 4 Scout',
+      'Qwen3.8 27B',
+      'Qwen3.5 4B',
     ],
     current_hardware_mentioned: [
       'Apple M5 Max 64 GB',
@@ -3234,7 +3758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'qwen3-coder mcp',
     ],
     leadAnswerBlock:
-      '**2026년 기준 신뢰할 수 있는 tool call을 수행하는 5개 로컬 모델: Gemma 4 27B, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B, Llama 3.3 70B. Llama 3.3 70B는 가장 높은 성능을 보이며(MCP 서버에서 올바르게 형성된 호출 비율 ~97%), 48GB+ VRAM이 필요합니다. Qwen3-Coder 30B는 코드 중심 작업에 최적입니다. Gemma 4 27B는 24GB VRAM 환경의 범용 작업에 최고의 선택입니다. GLM-4.7 32B는 긴 컨텍스트 에이전트 작업(기본 128K 컨텍스트)에서 뛰어납니다. Qwen3 32B는 균형 잡힌 대안입니다. 7B 이하 모델과 명시적인 tool calling 훈련 없는 대부분의 범용 모델은 동일한 워크플로우에서 잘못 형성된 호출을 발행합니다 — 실패는 harness가 아닌 모델에 있습니다. 이 목록의 소형 모델에서 Q4_K_M보다 공격적인 양자화는 신뢰성을 눈에 띄게 저하시킵니다; Q4_K_M이 프로덕션 최솟값입니다.**',
+      '**PromptQuorum의 MCP 테스트에서 5개 로컬 모델이 도구 호출을 안정적으로 수행했습니다. Llama 3.3 70B가 가장 높은 점수(올바르게 형성된 호출 약 97%)를 기록했지만 48GB 이상의 VRAM이 필요합니다. 24GB 환경에서는 Gemma 4 27B를 우선 선택하며, GLM-4.7 32B, Qwen3 32B, Qwen3-Coder 30B도 있습니다.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 Tool Calling에 가장 좋은 로컬 모델은 무엇입니까?',
@@ -3248,7 +3772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '형식 이식성이 높습니다 — 동일한 모델이 재설정 없이 OpenAI 도구, Cline XML, MCP JSON-RPC, Aider diff 블록을 모두 처리합니다.',
           '실제 신뢰성은 올바른-형성-비율 × 올바른-선택-비율 × 올바른-인수-비율입니다. 90%+ 숫자는 복합되므로, 실제 다단계 워크플로우에서 end-to-end 80–90%를 예상하십시오.',
         ],
-        updatedDate: '2026-09-01',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -3264,6 +3788,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Llama 3.3 70B', anchor: '#llama-3-3' },
       { label: '적합하지 않은 모델', anchor: '#non-starters' },
       { label: 'Tool Call 형식 비교', anchor: '#format-comparison' },
+      { label: '런타임 계층', anchor: '#runtime-layer' },
+      { label: '다른 공개 테스트', anchor: '#other-tests' },
       { label: '흔한 실수', anchor: '#common-mistakes' },
       { label: '출처', anchor: '#sources' },
       { label: 'FAQ', anchor: '#faq' },
@@ -3490,6 +4016,40 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         image: '/images/best-local-models-tool-calling-2026-format-comparison-hero-ko.webp',
         imageCaption: '4가지 tool call 형식 비교: OpenAI JSON(스키마 검증됨, Continue.dev), Cline XML(매우 엄격, 처음으로 실패를 드러냄), MCP JSON-RPC 2.0(생태계 표준, 스키마 검증됨), Aider SEARCH/REPLACE(리터럴 패턴 매칭) — 벤치마크된 5개 모델 모두 4가지 형식을 처리합니다.',
       },
+      runtimeLayer: {
+        id: 'runtime-layer',
+        title: '신뢰할 수 있는 모델도 실패하는 이유: 런타임 계층',
+        content:
+          '**한 환경에서 도구 호출을 잘하는 모델도 다른 환경에서는 실패할 수 있습니다. 런타임이 모델의 출력을 구조화된 호출로 바꿔야 하기 때문입니다.** PromptQuorum은 2026년 12월 23일에 네 가지 런타임의 문서를 읽었습니다. 위의 테스트는 런타임을 고정했으며, 아래 설정은 해당 문서에서 가져온 것이고 그 테스트에 포함되지 않았습니다.',
+        items: [
+          '**llama.cpp:** function calling 문서에 따르면 도구 호출에는 모델의 채팅 템플릿을 사용하도록 하는 `--jinja` 플래그가 필요합니다. 내장 핸들러가 있는 모델(문서는 Llama 3.x, Qwen 2.5, Hermes 계열, Mistral Nemo, GPT-OSS를 나열합니다)은 기본으로 파싱되고, 나머지는 범용 핸들러로 대체됩니다. 같은 문서는 KV 캐시의 극단적인 양자화(예: `-ctk q4_0`)가 도구 호출을 해칠 수 있다고 경고합니다.',
+          '**vLLM:** 문서는 `--enable-auto-tool-choice`와 모델에 맞는 `--tool-call-parser`(예: `hermes`, `llama3_json`, `qwen3_xml`)를 요구합니다. 파서가 보장하는 것은 파싱 가능한 호출이지 품질이 좋은 호출이 아니라고 명시합니다. Hugging Face의 Qwen3.6-27B 모델 카드는 vLLM용으로 `--tool-call-parser qwen3_coder`를 제시합니다.',
+          '**LM Studio:** 도구 사용 문서는 네이티브 지원 모델(망치 배지 표시)과 기본 지원 모델을 구분합니다. 출력을 파싱할 수 없으면 호출이 `tool_calls`가 아니라 `content`에 일반 텍스트로 나타납니다.',
+          '**Ollama:** Ollama 라이브러리의 각 모델 페이지에는 기능이 나열되어 있습니다. `tools` 태그는 채팅 API의 `tools` 필드로 모델을 사용할 수 있음을 뜻하며, 이 API는 병렬 호출과 스트리밍도 지원합니다. 모델을 테스트하기 전에 태그를 확인하십시오. 라이브러리 페이지 예시: [Qwen3.6](https://ollama.com/library/qwen3.6)(2026년 12월 23일에 읽음).',
+          '**템플릿 불일치는 모델의 실패처럼 보입니다:** jdhodges의 테스트(아래)는 LM Studio에서 xLAM-2 8B(15%)와 Hammer 2.1 7B(20%)의 낮은 점수를 모델 자체가 아니라 채팅 템플릿 호환성 탓으로 돌립니다. 모델의 점수가 공개된 수치보다 크게 낮다면, 작성자가 문서화한 런타임과 템플릿에서 다시 테스트하십시오.',
+          '**도구의 수:** [NeverCodeAlone](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026)은 활성화된 도구나 MCP 서버가 많을수록 도구 선택이 어려워진다고 보고합니다. [InsiderLLM](https://insiderllm.com/guides/function-calling-local-llms/)은 작은 모델에 도구를 많이 정의하면 지어낸 함수 이름이 더 자주 나타난다고 보고하며, 7B 모델에서는 도구를 5~10개 미만으로 유지하라고 권합니다(둘 다 2026년 12월 23일에 읽음). PromptQuorum은 이를 측정하지 않았습니다. 작업에 필요한 MCP 도구만 노출하십시오.',
+        ],
+      },
+      otherTests: {
+        id: 'other-tests',
+        title: '다른 공개 테스트와의 비교',
+        content:
+          '**로컬 모델의 독립 테스트 중에는 이 가이드보다 소형 모델을 높게 평가하는 것이 있으며, 지표도 다릅니다.** PromptQuorum은 2026년 12월 23일에 아래 세 글을 읽었습니다. 수치는 각 저자의 것이며, 서로 또는 위의 올바르게 형성된 호출 비율과 직접 비교할 수 없습니다.',
+        columns: ['테스트', '구성', '보고된 결과'],
+        rows: [
+          { '테스트': '[Docker](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/), 2025년 6월 30일', '구성': '21개 모델, 3,570개 테스트, MacBook Pro M4 Max 128GB', '보고된 결과': 'Qwen3 14B Q4_K_M F1 0.971; Llama 3.3 70B 0.607' },
+          { '테스트': '[jdhodges](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/), 2026년 3월 19일', '구성': '13개 모델, 40개 케이스, LM Studio, AMD AI Max+ 395', '보고된 결과': 'Qwen3.5 4B 97.5%; GLM-4.7-Flash 95%; Qwen3 8B 85%' },
+          { '테스트': '[sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd), 2026년 10월 11일', '구성': 'Ollama, 6GB GPU, 42개 케이스 x 모델당 5회', '보고된 결과': 'Qwen3 8B 3비트 93%; gemma4:latest 78%; Llama 3.2 71%' },
+          { '테스트': 'PromptQuorum(이 가이드)', '구성': 'Cline 3.x, Ollama, 채점한 호출 약 3,000건, 5개 모델', '보고된 결과': '모델별 올바르게 형성된 호출 약 91-97%' },
+        ],
+        items: [
+          '**Docker(2025년 6월 30일):** 도구 선택을 3,570개 테스트의 F1로 채점했습니다. Qwen3 14B Q4_K_M은 상호작용당 약 142초에 0.971에 도달했고, Llama 3.3 70B Q4_K_M은 해당 환경에서 0.607을 기록했습니다. Docker는 두 버전을 모두 시도한 모델에서 양자화 버전과 비양자화 버전 사이에 유의미한 차이가 없었다고 보고합니다. 이는 위의 약 97%와 다르며, 그 수치는 도구 선택 F1이 아니라 올바르게 형성된 호출을 센 것입니다.',
+          '**jdhodges(2026년 3월 19일):** LM Studio에서 13개 모델을 40개 케이스로 평가했습니다. Qwen3.5 4B는 97.5%, GLM-4.7-Flash는 95%를 통과했습니다. 저자는 이 세트에서 모델 크기가 품질을 예측하지 못했다고 밝혔으며, 3.4GB인 Qwen3.5 4B가 더 큰 모델을 앞섰습니다.',
+          '**sumikaapp(일본어, 2026년 10월 11일):** 6GB GPU의 Ollama에서 모델당 42개 케이스를 5회씩 실행했습니다. 3비트 Qwen3 8B는 93%(Q4_K_M 84%), gemma4:latest는 78%, Llama 3.2 3B는 71%, gemma4:e2b-it-qat는 41%였습니다.',
+          '**이 페이지에 주는 의미:** PromptQuorum 자체 테스트에서 실행한 7B 미만 모델(Llama 3.2 1B와 3B, Phi-3 Mini, Gemma 2 2B)은 잘못 형성된 호출을 발행했습니다. 위의 테스트는 Qwen3.5 4B와 8B급 모델을 다르게 평가하지만, 이들은 더 최근 모델이며 다른 환경에서 실행되었습니다. 모델 세대, 채팅 템플릿, 채점 방식이 달라 결과를 비교하기 어렵습니다. 소형 모델은 자신의 도구와 문서화된 템플릿으로 시험한 뒤 판단하십시오.',
+          '**한국어 글:** brunch.co.kr의 글([링크](https://brunch.co.kr/@2a50c213d2ac47c/118), 2026년 6월 26일)은 RTX 4060 Ti 8GB에서 Qwen 3.5 9B가 도구를 쓰는 코딩 작업 중 반복 루프에 빠졌다고 전하며, 글쓴이는 27B~35B급 모델이 코딩에 "큰 문제가 없는 수준"이라고 한다고 덧붙입니다(전해 들은 내용이며 PromptQuorum은 이를 테스트하지 않았습니다). velog 튜토리얼([링크](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent), 2026년 4월 19일)은 vLLM에서 Qwen3.6-35B-A3B를 쓸 때 `qwen3_coder` 도구 호출 파서가 필수라고 설명합니다.',
+        ],
+      },
       commonMistakes: {
         id: 'common-mistakes',
         title: 'Tool Calling 모델 선택 시 흔한 실수',
@@ -3510,6 +4070,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ollama 모델 라이브러리](https://ollama.com/library) — 모델 가용성, tool calling 지원 표시기, 위에 참조된 양자화 수준.',
           '[modelcontextprotocol/servers GitHub 저장소](https://github.com/modelcontextprotocol/servers) — 테스트 세트에 사용된 참고 filesystem, sqlite, postgres, puppeteer, github 서버.',
           '[Gemma 4, GLM-4.7, Qwen3, Qwen3-Coder, Llama 3.3 Hugging Face 모델 카드](https://huggingface.co/) — 모델별 공식 tool calling 훈련 문서.',
+          '[Ollama 도구 호출 문서](https://docs.ollama.com/capabilities/tool-calling) — `tools` 필드, 병렬 호출, 스트리밍(2026년 12월 23일에 읽음).',
+          '[llama.cpp function calling 문서](https://github.com/ggml-org/llama.cpp/blob/master/docs/function-calling.md) — `--jinja`, 네이티브 핸들러, KV 캐시 경고(2026년 12월 23일에 읽음).',
+          '[vLLM 도구 호출 문서](https://docs.vllm.ai/en/latest/features/tool_calling/) — 자동 도구 선택과 파서(2026년 12월 23일에 읽음).',
+          '[LM Studio 도구 사용 문서](https://lmstudio.ai/docs/developer/openai-compat/tools) — 네이티브 지원과 기본 지원의 차이(2026년 12월 23일에 읽음).',
+          '[Qwen3.6-27B 모델 카드](https://huggingface.co/Qwen/Qwen3.6-27B) — 도구 호출 관련 설명과 vLLM 실행 옵션(2026년 12월 23일에 읽음).',
+          '[Qwen3.8-27B 모델 카드](https://huggingface.co/Qwen/Qwen3.8-27B) — 라이선스와 에이전트 용도 설명(2026년 12월 23일에 읽음).',
+          '[Ollama 라이브러리: Qwen3.6](https://ollama.com/library/qwen3.6) — 태그와 기능(2026년 12월 23일에 읽음).',
+          '[Ollama 라이브러리: Qwen4](https://ollama.com/library/qwen4) — 태그와 기능(2026년 12월 23일에 읽음).',
+          '[Docker: Tool Calling with Local LLMs](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/) — 21개 모델 평가, 2025년 6월 30일(2026년 12월 23일에 읽음).',
+          '[jdhodges.com: 13 local LLMs on tool calling](https://www.jdhodges.com/blog/local-llms-on-tool-calling-2026-pt1-local-lm/) — LM Studio 평가, 2026년 3월 19일(2026년 12월 23일에 읽음).',
+          '[note.com의 sumikaapp](https://note.com/teketeke_14293/n/n9f3df52ed5dd) — 일본어 Ollama 비교, 2026년 10월 11일(2026년 12월 23일에 읽음).',
+          '[brunch.co.kr: 로컬 LLM로 가능한 일과 하지 못하는 일](https://brunch.co.kr/@2a50c213d2ac47c/118) — 8GB GPU에서의 9B 모델 경험, 2026년 6월 26일(2026년 12월 23일에 읽음).',
+          '[velog: Qwen3.6 vLLM 도구 호출 튜토리얼](https://velog.io/@lavellehatcherjr/qwen36-vllm-tool-calling-coding-agent) — 파서 설정 안내, 2026년 4월 19일(2026년 12월 23일에 읽음).',
+          '[NeverCodeAlone: MCP와 도구 처리 모델](https://nevercodealone.de/de/vibe-coding/vibe-coding-modelle/lokale-modelle-tool-calling-mcp-2026) — 템플릿, 파서, 도구 수에 관한 실무자 메모(2026년 12월 23일에 읽음).',
+          '[InsiderLLM: 로컬 LLM의 function calling](https://insiderllm.com/guides/function-calling-local-llms/) — 런타임과 도구 목록에 관한 실무자 가이드(2026년 12월 23일에 읽음).',
         ],
       },
       faq: {
@@ -3558,7 +4133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qwen3.6이나 Llama 4 같은 최신 릴리스가 이 추천을 바꿉니까?',
-            a: 'Tool calling에 관해서는 아직 아닙니다. Qwen3.6(27B dense와 35B-A3B MoE)은 최신 Qwen 세대이며 24GB 환경에서 가장 먼저 시험해 볼 만한 후보이지만, 아직 이번 MCP 테스트 라운드를 거치지 않았고, Qwen3-Coder 30B를 대체할 전용 Coder 변형도 출시되지 않았습니다. Llama 4 Scout와 Maverick은 대형 MoE 모델로, Scout는 Q4에서 약 55 GB VRAM을 요구합니다 — 이 가이드가 대상으로 하는 24GB 환경과는 다른 하드웨어 등급이며, Llama 3.3 70B의 직접적인 업그레이드가 아닙니다. 최신 릴리스가 동일한 벤치마크를 통과할 때까지 위의 다섯 개 테스트된 모델이 계속 추천이며, 새 모델은 자동 업그레이드가 아니라 자신의 워크로드에서 평가할 후보로 취급하십시오.',
+            a: 'Tool calling에 관해서는 아직 아닙니다. Qwen3.6(27B dense와 35B 모델)은 비교적 최신 Qwen 세대 중 하나이며 24GB 환경에서 가장 먼저 시험해 볼 만한 후보이지만, 이번 MCP 테스트 라운드를 거치지 않았습니다. PromptQuorum은 2026년 12월 23일에 Qwen3.6의 전용 Coder 변형을 찾지 못했습니다. Llama 4 Scout와 Maverick은 대형 MoE 모델로, Scout는 Q4에서 약 55 GB VRAM을 요구합니다 — 이 가이드가 대상으로 하는 24GB 환경과는 다른 하드웨어 등급이며, Llama 3.3 70B의 직접적인 업그레이드가 아닙니다. 최신 릴리스가 동일한 벤치마크를 통과할 때까지 위의 다섯 개 테스트된 모델이 계속 추천이며, 새 모델은 자동 업그레이드가 아니라 자신의 워크로드에서 평가할 후보로 취급하십시오.',
           },
           {
             q: '가장 좋은 소형 로컬 Tool Calling 모델은 무엇입니까?',
@@ -3567,6 +4142,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '로컬 LLM의 Tool Calling 정확도는 어떻게 벤치마크합니까?',
             a: '하네스는 고정하고 모델만 바꿉니다. 실제로 사용하는 MCP 서버나 도구를 고르고, 도구마다 30~50개의 작업 프롬프트(단일 호출, 다단계, 병렬 호출)를 작성해 각각 3회 실행한 뒤, 호출마다 네 가지를 채점합니다. 스키마에 맞는 올바른 형식, 올바른 도구 선택, 올바른 인수, 실행 성공입니다. 정밀해 보이는 수치 대신 범위로 보고하십시오. 저희 테스트는 모델당 600회의 호출을 채점했습니다. BFCL 같은 공개 벤치마크는 방향을 보여 주지만 MCP 워크로드와 일치하지 않으므로, 후보를 좁히는 데 쓰고 최종 결정은 직접 만든 프롬프트로 하십시오.',
+          },
+          {
+            q: '로컬 도구 호출에 가장 좋은 플랫폼은 무엇이며, Ollama, LM Studio, llama.cpp, vLLM에서 어떻게 켭니까?',
+            a: 'PromptQuorum은 이 런타임들의 순위를 매기지 않았으며, 위 테스트는 Ollama를 사용했습니다. 도구 호출은 모델의 특성이면서 런타임의 설정이기도 합니다. Ollama에서는 라이브러리 페이지에 `tools` 기능이 표시된 모델을 고르고 채팅 요청에 `tools` 배열을 보냅니다. LM Studio에서는 망치 배지가 있는 모델(네이티브 지원)을 우선 선택하고, 호출이 `content`가 아니라 `tool_calls`로 도착하는지 확인합니다. llama.cpp에서는 `llama-server`를 `--jinja`와 함께 시작합니다. vLLM에서는 `--enable-auto-tool-choice`와 모델에 맞는 `--tool-call-parser`로 서버를 시작합니다. 이 설정은 각 프로젝트 문서(2026년 12월 23일에 읽음)에 따른 것입니다.',
+          },
+          {
+            q: '7B 미만 모델도 도구 호출을 처리합니까?',
+            a: 'PromptQuorum 테스트에서 실행한 7B 미만 모델(Llama 3.2 1B와 3B, Phi-3 Mini, Gemma 2 2B)은 단순한 1단계 작업을 넘어서면 잘못 형성된 호출을 발행했습니다. 다른 공개 테스트는 일부 최신 소형 모델을 훨씬 높게 평가합니다. jdhodges의 테스트(2026년 3월 19일)에서는 Qwen3.5 4B가 40개 케이스의 97.5%를 통과했고, 일본어 테스트(2026년 10월 11일)에서는 6GB GPU의 3비트 Qwen3 8B가 93%에 도달했습니다. 결과 차이는 모델 세대, 채팅 템플릿, 채점 방식에서 비롯됩니다. 소형 모델은 자신의 도구로 시험한 뒤 의존하십시오.',
+          },
+          {
+            q: '도구 호출을 내세우는 더 새로운 로컬 모델은 무엇이며, 여기서 테스트했습니까?',
+            a: '이 답변의 모델은 모두 PromptQuorum의 테스트 대상이 아니었습니다. 2026년 12월 23일에 읽은 Hugging Face의 Qwen3.6-27B 모델 카드(Apache-2.0, 2026년 4월)는 이 모델이 도구 호출에 뛰어나다고 하며, Ollama 라이브러리는 `qwen3.6:27b`와 `qwen3.6:35b`를 `tools` 기능과 함께 나열합니다. Qwen3.8-27B 카드(2026년 8월, Apache-2.0)는 에이전트 용도를 설명하고, Ollama는 `tools` 태그가 붙은 Qwen4 35B-A3B 모델을 나열합니다. 자신의 도구로 시험해 볼 후보로 취급하십시오.',
           },
         ],
       },
