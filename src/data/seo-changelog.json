@@ -134890,5 +134890,83 @@
       "period": "90d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ee4bbb2b-8cb9-47ed-9071-ccec926fa9e7",
+    "slug": "/power-local-llm/rescript-review",
+    "date": "2026-12-23T14:35:32.307Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Rescript Review: Edit Video by Editing Its Transcript",
+        "new": "Rescript Video Editor Review: Cut Video by Editing Text"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Rescript is a source-available editor that cuts video and audio by deleting words in a Whisper transcript. Free for noncommercial use. What is confirmed.",
+        "new": "Rescript is a source-available editor that cuts video and audio by deleting words in a Whisper transcript. Free for noncommercial use. Maker claims only."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Rescript schneidet Video und Audio durch Löschen von Wörtern im Whisper-Transkript. Kostenlos für nicht kommerzielle Nutzung. Das ist belegt.",
+        "new": "Rescript schneidet Video und Audio durch Löschen von Wörtern im Whisper-Transkript. Kostenlos für nicht kommerzielle Nutzung. Laut Hersteller, ungetestet."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Rescriptは、Whisperの文字起こしから単語を削除して動画・音声をカットできるソース公開型エディターです。非商用は無料。確認できた内容を整理しました。",
+        "new": "Rescriptは、Whisperの文字起こしから単語を削除して動画・音声をカットできるソース公開型エディターです。非商用は無料。メーカーの記載を整理しました。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Rescript 是一款源码可见的编辑器，在 Whisper 转写文本中删除词语即可剪辑视频和音频，非商业使用免费。以下整理了已确认的信息和未核实的部分。",
+        "new": "Rescript 是一款源码可见的编辑器，在 Whisper 转写文本中删除词语即可剪辑视频和音频，非商业使用免费。以下整理了厂商的说法和未核实的部分。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Rescript 리뷰: 전사 텍스트로 영상 편집",
+        "new": "Rescript 리뷰: 전사 텍스트로 영상을 편집하는 도구"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Rescript는 Whisper 전사 텍스트에서 단어를 지우면 영상과 오디오가 잘리는 소스 공개형 편집기입니다. 비상업적 이용은 무료입니다. 확인된 내용을 정리했습니다.",
+        "new": "Rescript는 Whisper 전사 텍스트에서 단어를 지우면 영상과 오디오가 잘리는 소스 공개형 편집기입니다. 비상업적 이용은 무료입니다. 제조사의 설명을 정리했습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من نص Whisper المفرَّغ. مجاني للاستخدام غير التجاري وبترخيص PolyForm. ما تم تأكيده.",
+        "new": "Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من النص المفرَّغ. مجاني للاستخدام غير التجاري، بحسب الشركة المصنِّعة، دون اختبار."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Rescript, éditeur à code source disponible, coupe vidéo et audio en supprimant des mots d’une transcription Whisper. Gratuit hors usage commercial.",
+        "new": "Rescript, éditeur à code source disponible, coupe vidéo et son en effaçant des mots de la transcription. Gratuit hors usage commercial. Selon le fabricant."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Rescript es un editor con código fuente disponible que corta vídeo y audio borrando palabras de una transcripción de Whisper. Gratis para uso no comercial.",
+        "new": "Rescript, editor con código fuente disponible, corta vídeo y audio borrando texto de la transcripción. Gratis para uso no comercial. Según el fabricante."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Rescript é um editor com código-fonte disponível que corta vídeo e áudio ao apagar palavras de uma transcrição do Whisper. Grátis para uso não comercial.",
+        "new": "O Rescript, editor com código-fonte disponível, corta vídeo e áudio ao apagar palavras da transcrição. Grátis para uso não comercial. Segundo o fabricante."
+      }
+    ],
+    "reason": "Batch-6 refresh: v1.2.6, read-dates, language and limits facts, new FAQs, meta wording without confirmed claims",
+    "queries": [
+      "rescript",
+      "rescript ai",
+      "rescript editor",
+      "rescript video editor",
+      "how much is commercial"
+    ],
+    "baseline": {
+      "position": 12.6,
+      "impressions": 248,
+      "clicks": 1,
+      "ctr": 0.004032258064516129,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
