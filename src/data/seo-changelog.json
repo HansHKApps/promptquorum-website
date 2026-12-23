@@ -135266,5 +135266,38 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "05d52508-9a32-4e24-96ad-104a73ff1e37",
+    "slug": "power-local-llm/minutes-review",
+    "date": "2026-12-23T15:19:06.286Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Minutes Review: Free Conversation Memory for AI Agents",
+        "new": "Minutes Review: Open-Source Meeting Memory for AI Agents"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Minutes is a free MIT app that records meetings, voice memos and dictation as Markdown files that MCP clients can search. Per its docs; not tested.",
+        "new": "Minutes is an MIT app that records meetings, voice memos and dictation as Markdown files MCP clients can search; no paid tier per its README. Not tested."
+      }
+    ],
+    "reason": "EN seoTitle now carries meeting memory (top query), new FAQ on source code location (minutes github), body refreshed to 0.46.0 with attributed claims, 2 new FAQs",
+    "queries": [
+      "minutes meeting memory for ai",
+      "minutes conversation memory",
+      "minutes github",
+      "minutes ai",
+      "is minutes ai free"
+    ],
+    "baseline": {
+      "position": 13.4,
+      "impressions": 446,
+      "clicks": 2,
+      "ctr": 0.004484304932735426,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
