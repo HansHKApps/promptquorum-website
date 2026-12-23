@@ -36,6 +36,10 @@
     "src/lib/power-local-llm/articles/univocal-review.ts": {
       "reason": "All dollar amounts are Univocal's own vendor-billed USD prices on its purchase page: one-time $39 licence and the $27.30 holiday price; no hardware, shop or retail prices.",
       "date": "2026-12-22"
+    },
+    "src/lib/power-local-llm/articles/voicestudio-review.ts": {
+      "reason": "All dollar amounts are VoiceStudio Pro prices (yearly and Lifetime, launch and list) billed by the vendor in USD only and shown in USD on its Pro page; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
