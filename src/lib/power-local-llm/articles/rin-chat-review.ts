@@ -223,7 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy, License and Cost',
         content: [
-          '**The maker says cards and chats are encrypted with AES-256-GCM on your computer, protected by your password or operating-system keychain, with a 24-word recovery phrase.** Per the privacy policy, requests go directly from your device to the provider you choose and do not pass through the maker\'s servers.',
+          '**The maker says cards and chats are encrypted with AES-256-GCM on your computer, protected by your password or operating-system keychain, with a 24-word recovery phrase.** Per the privacy policy, requests go directly from your device to the provider you choose and do not pass through the maker\'s servers. The policy lists exceptions: hosted web search passes through the maker, and in multiplayer the host\'s provider receives the prompts; PromptQuorum found no statement on the subscription\'s hosted models.',
           'The maker describes a way to check the encryption without the source code. The vault is a folder, by default the rin-chat folder inside Documents, in a subfolder named after your user name. Its index file, aicc.db, is SQLCipher-encrypted, so any SQLite tool reports "file is not a database", and every card, chat, image and setting is its own AES-256-GCM .blob file that reads as random bytes, with no PNG, JSON or plain text inside. Per the maker, nothing is readable until the vault is unlocked with a key held in your operating system\'s keychain. PromptQuorum did not run this check.',
           'The terms say the app sends usage statistics at install and launch (a random installation ID, version, operating system, architecture, package format and language) and that this "cannot be switched off"; the policy says it never includes prompts or characters. Further statistics, such as providers used, are optional. The website uses Google Analytics, with consent in the EU, UK and Switzerland. The changelog also describes a Rin Chat subscription: a Plan row and a Rin Chat provider with hosted models appear in the app for a signed-in account that has a plan. The homepage, read on 23 December 2026, still says every feature is unlocked, with no subscription and no message limits, and PromptQuorum found no price page. On 22 November 2026 the maker said the service would never paywall any part of Rin Chat and would never be required, because every feature works with your own API key or a local model.',
           'The privacy policy, effective 13 December 2026, adds an optional Rin Chat account (email address, password hash and display name) and multiplayer and device sync through a relay server in New York that, per the policy, cannot read the encrypted content; encrypted sync content is deleted from the relay after three days. It names Consul Hosting in the Netherlands for the website, installers and accounts, and says prompts still go directly from your device to the provider. PromptQuorum could not confirm any of this.',
@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat vs. Alternatives',
         content: [
-          'These are the closest roleplay frontends in the directory: the most customizable self-hosted option, one with a shared-server mode, a lighter multi-platform client and a desktop app with a built-in character hub.',
+          'These are the closest roleplay frontends in the directory: a self-hosted option with a large extension ecosystem, one with a shared-server mode, a lighter multi-platform client and a desktop app with a built-in character hub.',
         ],
         columns: ['App', 'Platforms', 'Price and license', 'Role', 'Key difference'],
         rows: [
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Platforms: 'Windows, Mac, Linux',
             'Price and license': 'Free, AGPL-3.0',
             Role: 'Self-hosted roleplay frontend',
-            'Key difference': 'Deepest customization; needs Node.js setup',
+            'Key difference': 'Large extension ecosystem; needs Node.js setup',
           },
           {
             App: '[RisuAI](/power-local-llm/risuai-review)',
@@ -373,11 +373,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Rin Chat safe to download?',
-            a: 'PromptQuorum did not scan or test the installer, so it cannot say. The maker\'s download page says the Windows installer is not code-signed yet, so Windows SmartScreen warns about an unknown publisher, and that a few antivirus tools have warned since multiplayer arrived in version 1.1.1. The maker says its Windows installer 1.1.2 came back clean from all 65 engines on VirusTotal and publishes a SHA-256 fingerprint for that file, so you can compare your download. The app is closed source, so its code cannot be inspected.',
+            a: 'PromptQuorum did not scan or test the installer, so it cannot say. The maker\'s download page says the Windows installer is not code-signed yet, so Windows SmartScreen warns about an unknown publisher, and that some antivirus tools have warned since multiplayer arrived in version 1.1.1. The maker says its Windows installer 1.1.2 came back clean from all 65 engines on VirusTotal and publishes a SHA-256 fingerprint for that file, so you can compare your download; the page gives no scan or fingerprint for the current version 1.1.9. The app is closed source, so its code cannot be inspected.',
           },
           {
             q: 'How does Rin Chat compare with SillyTavern?',
-            a: 'Rin Chat is a packaged, closed-source desktop app that opens SillyTavern cards and, per the maker, can migrate a SillyTavern user folder (characters, chats, group chats, lorebooks, personas and presets; API keys are not copied). SillyTavern is a self-hosted, open-source frontend with deeper customization. The maker\'s own comparison page lists Rin Chat\'s limits: no macOS build, no on-phone app yet, a small extension catalog and a design built around chat-completion APIs rather than raw text completion. PromptQuorum did not test the migration and could not confirm these statements.',
+            a: 'Rin Chat is a packaged, closed-source desktop app that opens SillyTavern cards and, per the maker, can migrate a SillyTavern user folder (characters, chats, group chats, lorebooks, personas and presets; API keys are not copied). SillyTavern is a self-hosted, open-source frontend; per the maker\'s comparison page it has a much larger extension ecosystem. The maker\'s own comparison page lists Rin Chat\'s limits: no macOS build, no on-phone app yet, a small extension catalog and a design built around chat-completion APIs rather than raw text completion. PromptQuorum did not test the migration and could not confirm these statements.',
           },
           {
             q: 'Who makes Rin Chat?',
@@ -625,7 +625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
-          '**Laut Hersteller werden Karten und Chats auf Ihrem Computer mit AES-256-GCM verschlüsselt, geschützt durch Ihr Passwort oder den Schlüsselbund des Betriebssystems, mit einer Wiederherstellungsphrase aus 24 Wörtern.** Laut Datenschutzerklärung gehen Anfragen direkt von Ihrem Gerät an den gewählten Anbieter und laufen nicht über die Server des Herstellers.',
+          '**Laut Hersteller werden Karten und Chats auf Ihrem Computer mit AES-256-GCM verschlüsselt, geschützt durch Ihr Passwort oder den Schlüsselbund des Betriebssystems, mit einer Wiederherstellungsphrase aus 24 Wörtern.** Laut Datenschutzerklärung gehen Anfragen direkt von Ihrem Gerät an den gewählten Anbieter und laufen nicht über die Server des Herstellers. Die Richtlinie nennt Ausnahmen: die gehostete Websuche läuft über den Hersteller, und im Mehrspielermodus erhält der Anbieter des Hosts die Prompts; zu den gehosteten Modellen des Abonnements hat PromptQuorum keine Angabe gefunden.',
           'Der Hersteller beschreibt, wie sich die Verschlüsselung ohne Quellcode prüfen lässt. Der Tresor ist ein Ordner, standardmäßig der Ordner „rin-chat“ in Dokumente, darin ein Unterordner mit Ihrem Benutzernamen. Seine Indexdatei aicc.db ist mit SQLCipher verschlüsselt, daher meldet jedes SQLite-Werkzeug „file is not a database“, und jede Karte, jeder Chat, jedes Bild und jede Einstellung ist eine eigene AES-256-GCM-.blob-Datei, die wie Zufallsdaten aussieht, ohne PNG, JSON oder Klartext darin. Laut Hersteller ist nichts lesbar, bis der Tresor mit einem im Schlüsselbund Ihres Betriebssystems gespeicherten Schlüssel entsperrt wird. PromptQuorum hat diese Prüfung nicht durchgeführt.',
           'Die Nutzungsbedingungen sagen, die App sende bei Installation und Start Nutzungsstatistiken (eine zufällige Installations-ID, Version, Betriebssystem, Architektur, Paketformat und Sprache) und das lasse sich „nicht abschalten“; die Datenschutzerklärung sagt, dass sie nie Prompts oder Charaktere enthalten. Weitere Statistiken, etwa zu genutzten Anbietern, sind optional. Die Website nutzt Google Analytics, in der EU, im Vereinigten Königreich und in der Schweiz mit Einwilligung. Der Changelog beschreibt außerdem ein Rin-Chat-Abonnement: Eine Zeile „Tarif“ und ein Rin-Chat-Anbieter mit gehosteten Modellen erscheinen in der App für ein angemeldetes Konto mit einem Tarif. Die Startseite (gelesen am 23. Dezember 2026) sagt weiterhin, alle Funktionen seien freigeschaltet, ohne Abonnement und ohne Nachrichtenlimit, und PromptQuorum hat keine Preisseite gefunden. Am 22. November 2026 sagte der Hersteller, der Dienst werde nie einen Teil von Rin Chat hinter eine Bezahlschranke stellen und nie Pflicht sein, denn jede Funktion läuft mit Ihrem eigenen API-Schlüssel oder einem lokalen Modell.',
           'Die Datenschutzerklärung (gültig ab 13. Dezember 2026) ergänzt ein optionales Rin-Chat-Konto (E-Mail-Adresse, Passwort-Hash und Anzeigename) sowie Mehrspieler und Geräte-Synchronisierung über einen Relay-Server in New York, der verschlüsselte Inhalte laut Erklärung nicht lesen kann; verschlüsselte Sync-Inhalte werden auf dem Relay nach drei Tagen gelöscht. Sie nennt Consul Hosting in den Niederlanden für Website, Installer und Konten und sagt, dass Prompts weiterhin direkt von Ihrem Gerät zum Anbieter gehen. PromptQuorum konnte nichts davon bestätigen.',
@@ -665,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Kostenlos nutzbar',
-            'Bedeutung im Alltag': 'Laut Hersteller sind weder Test noch Konto nötig.',
+            'Bedeutung im Alltag': 'Laut Hersteller sind weder Testphase noch Konto nötig.',
             'Einschränkung / Hinweis': 'Nur private Nutzung; Nutzungsstatistiken sind verpflichtend.',
           },
           {
@@ -680,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat im Vergleich zu Alternativen',
         content: [
-          'Das sind die nächstliegenden Rollenspiel-Frontends im Verzeichnis: die am stärksten anpassbare selbst gehostete Option, eine mit Server-Modus für mehrere Nutzer, ein schlankerer Multiplattform-Client und eine Desktop-App mit eingebautem Charakter-Hub.',
+          'Das sind die nächstliegenden Rollenspiel-Frontends im Verzeichnis: eine selbst gehostete Option mit großem Erweiterungsökosystem, eine mit Server-Modus für mehrere Nutzer, ein schlankerer Multiplattform-Client und eine Desktop-App mit eingebautem Charakter-Hub.',
         ],
         columns: ['App', 'Plattformen', 'Preis und Lizenz', 'Rolle', 'Wichtigster Unterschied'],
         rows: [
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plattformen: 'Windows, Mac, Linux',
             'Preis und Lizenz': 'Gratis, AGPL-3.0',
             Rolle: 'Selbst gehostetes Rollenspiel-Frontend',
-            'Wichtigster Unterschied': 'Größte Anpassbarkeit; Node.js-Einrichtung nötig',
+            'Wichtigster Unterschied': 'Großes Erweiterungsökosystem; Node.js-Einrichtung nötig',
           },
           {
             App: '[RisuAI](/de/power-local-llm/risuai-review)',
@@ -763,7 +763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Rin Chat kostenlos?',
-            a: 'Die Startseite (gelesen am 23. Dezember 2026) sagt, alle Funktionen seien ohne Test, Konto und Abonnement freigeschaltet. Der Changelog beschreibt außerdem ein Rin-Chat-Abonnement für Konten mit einem Tarif; eine Preisseite wurde nicht gefunden. Am 22. November 2026 sagte der Hersteller, ein solcher Dienst werde nie Pflicht sein und nie einen Teil von Rin Chat hinter eine Bezahlschranke stellen.',
+            a: 'Die Startseite (gelesen am 23. Dezember 2026) sagt, alle Funktionen seien ohne Testphase, Konto und Abonnement freigeschaltet. Der Changelog beschreibt außerdem ein Rin-Chat-Abonnement für Konten mit einem Tarif; eine Preisseite wurde nicht gefunden. Am 22. November 2026 sagte der Hersteller, ein solcher Dienst werde nie Pflicht sein und nie einen Teil von Rin Chat hinter eine Bezahlschranke stellen.',
           },
           {
             q: 'Kann ich meine SillyTavern-Karten verwenden?',
@@ -775,11 +775,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Rin Chat sicher herunterzuladen?',
-            a: 'PromptQuorum hat den Installer weder gescannt noch getestet und kann das daher nicht beurteilen. Laut Download-Seite des Herstellers ist der Windows-Installer noch nicht code-signiert, weshalb Windows SmartScreen vor einem unbekannten Herausgeber warnt, und einige Virenscanner haben seit Version 1.1.1, die den Mehrspielermodus brachte, gewarnt. Der Hersteller sagt, sein Windows-Installer 1.1.2 sei bei allen 65 Engines von VirusTotal sauber gewesen, und veröffentlicht für diese Datei einen SHA-256-Fingerabdruck, mit dem Sie Ihren Download vergleichen können. Die App ist Closed Source, ihr Code lässt sich also nicht einsehen.',
+            a: 'PromptQuorum hat den Installer weder gescannt noch getestet und kann das daher nicht beurteilen. Laut Download-Seite des Herstellers ist der Windows-Installer noch nicht code-signiert, weshalb Windows SmartScreen vor einem unbekannten Herausgeber warnt, und einige Virenscanner haben seit Version 1.1.1, die den Mehrspielermodus brachte, gewarnt. Der Hersteller sagt, sein Windows-Installer 1.1.2 sei bei allen 65 Engines von VirusTotal sauber gewesen, und veröffentlicht für diese Datei einen SHA-256-Fingerabdruck, mit dem Sie Ihren Download vergleichen können; für die aktuelle Version 1.1.9 nennt die Seite weder einen Scan noch einen Fingerabdruck. Die App ist Closed Source, ihr Code lässt sich also nicht einsehen.',
           },
           {
             q: 'Wie schneidet Rin Chat im Vergleich zu SillyTavern ab?',
-            a: 'Rin Chat ist eine fertig verpackte Desktop-App mit geschlossenem Quellcode, die SillyTavern-Karten öffnet und laut Hersteller einen SillyTavern-Benutzerordner übernehmen kann (Charaktere, Chats, Gruppenchats, Lorebooks, Personas und Voreinstellungen; API-Schlüssel werden nicht kopiert). SillyTavern ist ein selbst gehostetes Open-Source-Frontend mit tieferer Anpassung. Die eigene Vergleichsseite des Herstellers nennt als Grenzen von Rin Chat: keinen macOS-Build, noch keine App auf dem Telefon, einen kleinen Erweiterungskatalog und ein Design rund um Chat-Completion-APIs statt reiner Textvervollständigung. PromptQuorum hat die Übernahme nicht getestet und die Angaben nicht bestätigen können.',
+            a: 'Rin Chat ist eine fertig verpackte Desktop-App mit geschlossenem Quellcode, die SillyTavern-Karten öffnet und laut Hersteller einen SillyTavern-Benutzerordner übernehmen kann (Charaktere, Chats, Gruppenchats, Lorebooks, Personas und Voreinstellungen; API-Schlüssel werden nicht kopiert). SillyTavern ist ein selbst gehostetes Open-Source-Frontend; laut Vergleichsseite des Herstellers hat es ein deutlich größeres Erweiterungsökosystem. Die eigene Vergleichsseite des Herstellers nennt als Grenzen von Rin Chat: keinen macOS-Build, noch keine App auf dem Telefon, einen kleinen Erweiterungskatalog und ein Design rund um Chat-Completion-APIs statt reiner Textvervollständigung. PromptQuorum hat die Übernahme nicht getestet und die Angaben nicht bestätigen können.',
           },
           {
             q: 'Wer macht Rin Chat?',
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité, licence et coût',
         content: [
-          "**L'éditeur indique que cartes et conversations sont chiffrées avec AES-256-GCM sur votre ordinateur, protégées par votre mot de passe ou le trousseau du système, avec une phrase de récupération de 24 mots.** Selon la politique de confidentialité, les requêtes partent directement de votre appareil vers le fournisseur choisi et ne transitent pas par les serveurs de l'éditeur.",
+          "**L'éditeur indique que cartes et conversations sont chiffrées avec AES-256-GCM sur votre ordinateur, protégées par votre mot de passe ou le trousseau du système, avec une phrase de récupération de 24 mots.** Selon la politique de confidentialité, les requêtes partent directement de votre appareil vers le fournisseur choisi et ne transitent pas par les serveurs de l'éditeur. La politique énumère des exceptions : la recherche web hébergée transite par l'éditeur, et en mode multijoueur le fournisseur de l'hôte reçoit les prompts ; PromptQuorum n'a trouvé aucune mention des modèles hébergés de l'abonnement.",
           "L'éditeur décrit une vérification du chiffrement qui ne demande pas le code source. Le coffre est un dossier, par défaut le dossier « rin-chat » dans Documents, avec un sous-dossier à votre nom d'utilisateur. Son index, aicc.db, est chiffré avec SQLCipher : tout outil SQLite répond « file is not a database », et chaque carte, conversation, image et réglage est un fichier .blob AES-256-GCM distinct qui ressemble à des octets aléatoires, sans PNG, JSON ni texte brut à l'intérieur. Selon l'éditeur, rien n'est lisible tant que le coffre n'est pas déverrouillé avec la clé conservée dans le trousseau de votre système. PromptQuorum n'a pas effectué cette vérification.",
           "Les conditions d'utilisation indiquent que l'application envoie des statistiques d'usage à l'installation et au lancement (un identifiant d'installation aléatoire, la version, le système d'exploitation, l'architecture, le format de paquet et la langue) et que cela « ne peut pas être désactivé » ; la politique précise qu'elles n'incluent jamais de prompts ni de personnages. D'autres statistiques, comme les fournisseurs utilisés, sont facultatives. Le site utilise Google Analytics, avec consentement dans l'UE, au Royaume-Uni et en Suisse. Le journal des modifications décrit aussi un abonnement Rin Chat : une ligne Forfait et un fournisseur Rin Chat avec des modèles hébergés apparaissent dans l'application pour un compte connecté qui a un forfait. La page d'accueil (lue le 23 décembre 2026) dit toujours que toutes les fonctions sont débloquées, sans abonnement ni limite de messages, et PromptQuorum n'a trouvé aucune page de prix. Le 22 novembre 2026, l'éditeur a affirmé que ce service ne bloquerait jamais aucune partie de Rin Chat derrière un paiement et ne serait jamais obligatoire, car chaque fonction marche avec votre propre clé API ou un modèle local.",
           "La politique de confidentialité (en vigueur le 13 décembre 2026) ajoute un compte Rin Chat facultatif (adresse e-mail, empreinte du mot de passe et nom affiché) ainsi que le multijoueur et la synchronisation entre appareils via un serveur relais à New York qui, selon la politique, ne peut pas lire le contenu chiffré ; le contenu de synchronisation chiffré est supprimé du relais après trois jours. Elle cite Consul Hosting, aux Pays-Bas, pour le site, les installateurs et les comptes, et précise que les prompts vont toujours directement de votre appareil au fournisseur. PromptQuorum n'a rien pu confirmer de tout cela.",
@@ -1082,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat face aux alternatives',
         content: [
-          "Voici les interfaces de jeu de rôle les plus proches du répertoire : l'option auto-hébergée la plus personnalisable, une avec un mode serveur partagé, un client multiplateforme plus léger et une application de bureau avec un hub de personnages intégré.",
+          "Voici les interfaces de jeu de rôle les plus proches du répertoire : une option auto-hébergée avec un vaste écosystème d'extensions, une avec un mode serveur partagé, un client multiplateforme plus léger et une application de bureau avec un hub de personnages intégré.",
         ],
         columns: ['Application', 'Plateformes', 'Prix et licence', 'Rôle', 'Différence clé'],
         rows: [
@@ -1098,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plateformes: 'Windows, Mac, Linux',
             'Prix et licence': 'Gratuit, AGPL-3.0',
             Rôle: 'Interface de jeu de rôle auto-hébergée',
-            'Différence clé': 'Personnalisation maximale ; Node.js requis',
+            'Différence clé': "Grand écosystème d'extensions ; Node.js requis",
           },
           {
             Application: '[RisuAI](/fr/power-local-llm/risuai-review)',
@@ -1176,12 +1176,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: "Pas encore en application native. Selon l'éditeur, macOS est en cours, sans date. Le 22 novembre 2026, il a indiqué que l'application Android serait publique d'ici environ deux semaines ; la page de téléchargement (lue le 23 décembre 2026) ne propose aucune version Android, et la page de comparaison de l'éditeur avec SillyTavern dit que l'application est en test et pas encore publique. Téléphones et tablettes peuvent déjà utiliser Rin Chat via l'accès à distance, qui sert l'application depuis votre ordinateur au navigateur du téléphone.",
           },
           {
-            q: 'Rin Chat est-il sûr à télécharger ?',
-            a: "PromptQuorum n'a ni analysé ni testé l'installateur et ne peut donc pas se prononcer. Selon la page de téléchargement de l'éditeur, l'installateur Windows n'est pas encore signé, si bien que Windows SmartScreen avertit d'un éditeur inconnu, et quelques antivirus ont émis des alertes depuis la version 1.1.1, qui a introduit le multijoueur. L'éditeur affirme que son installateur Windows 1.1.2 est ressorti propre des 65 moteurs de VirusTotal et publie une empreinte SHA-256 de ce fichier, que vous pouvez comparer à votre téléchargement. L'application est à code fermé : son code ne peut pas être consulté.",
+            q: 'Rin Chat est-elle sûre à télécharger ?',
+            a: "PromptQuorum n'a ni analysé ni testé l'installateur et ne peut donc pas se prononcer. Selon la page de téléchargement de l'éditeur, l'installateur Windows n'est pas encore signé, si bien que Windows SmartScreen avertit d'un éditeur inconnu, et certains antivirus ont émis des alertes depuis la version 1.1.1, qui a introduit le multijoueur. L'éditeur affirme que son installateur Windows 1.1.2 est ressorti propre des 65 moteurs de VirusTotal et publie une empreinte SHA-256 de ce fichier, que vous pouvez comparer à votre téléchargement ; la page ne donne ni analyse ni empreinte pour la version actuelle 1.1.9. L'application est à code fermé : son code ne peut pas être consulté.",
           },
           {
-            q: 'Comment Rin Chat se compare-t-il à SillyTavern ?',
-            a: "Rin Chat est une application de bureau toute prête, à code fermé, qui ouvre les cartes SillyTavern et, selon l'éditeur, peut migrer un dossier utilisateur SillyTavern (personnages, conversations, discussions de groupe, lorebooks, personas et préréglages ; les clés d'API ne sont pas copiées). SillyTavern est une interface auto-hébergée et open source, personnalisable plus en profondeur. La page de comparaison de l'éditeur énumère elle-même les limites de Rin Chat : pas de version macOS, pas encore d'application sur téléphone, un petit catalogue d'extensions et une conception centrée sur les API de chat completion plutôt que sur la complétion de texte brute. PromptQuorum n'a pas testé la migration ni pu confirmer ces indications.",
+            q: 'Comment Rin Chat se compare-t-elle à SillyTavern ?',
+            a: "Rin Chat est une application de bureau toute prête, à code fermé, qui ouvre les cartes SillyTavern et, selon l'éditeur, peut migrer un dossier utilisateur SillyTavern (personnages, conversations, discussions de groupe, lorebooks, personas et préréglages ; les clés d'API ne sont pas copiées). SillyTavern est une interface auto-hébergée et open source ; selon la page de comparaison de l'éditeur, elle dispose d'un écosystème d'extensions bien plus vaste. La page de comparaison de l'éditeur énumère elle-même les limites de Rin Chat : pas de version macOS, pas encore d'application sur téléphone, un petit catalogue d'extensions et une conception centrée sur les API de chat completion plutôt que sur la complétion de texte brute. PromptQuorum n'a pas testé la migration ni pu confirmer ces indications.",
           },
           {
             q: 'Qui édite Rin Chat ?',
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'プライバシー・ライセンス・費用',
         content: [
-          '**開発元によると、カードとチャットはAES-256-GCMで暗号化されてお使いのコンピューターに保存され、パスワードまたはOSのキーチェーンで保護され、24語のリカバリーフレーズが付きます。** ポリシーによると、リクエストはお使いのデバイスから選んだプロバイダーへ直接送られ、開発元のサーバーを経由しません。',
+          '**開発元によると、カードとチャットはAES-256-GCMで暗号化されてお使いのコンピューターに保存され、パスワードまたはOSのキーチェーンで保護され、24語のリカバリーフレーズが付きます。** ポリシーによると、リクエストはお使いのデバイスから選んだプロバイダーへ直接送られ、開発元のサーバーを経由しません。ポリシーには例外も挙げられています。ホスト型のウェブ検索は開発元を経由し、マルチプレイヤーではホストのプロバイダーがプロンプトを受け取ります。サブスクリプションのホスト型モデルについては、PromptQuorumは記載を見つけられませんでした。',
           '開発元は、ソースコードがなくても暗号化を確認できる方法を説明しています。保管庫（ボールト）はフォルダーで、標準ではドキュメント内のrin-chatフォルダーの下に、ユーザー名のサブフォルダーとして作られます。インデックスのaicc.dbはSQLCipherで暗号化されているため、どのSQLiteツールでも「file is not a database」と表示されます。カード、チャット、画像、設定はそれぞれ個別のAES-256-GCM形式の.blobファイルで、ランダムなバイト列にしか見えず、PNGやJSON、平文は含まれません。開発元によると、OSのキーチェーンに保管された鍵でボールトを解除するまで、何も読めません。PromptQuorumはこの確認を実施していません。',
           '利用規約には、アプリはインストール時と起動時に利用統計（ランダムなインストールID、バージョン、オペレーティングシステム、アーキテクチャ、パッケージ形式、言語）を送信し、これは「オフにできない」と書かれています。ポリシーによると、プロンプトやキャラクターが含まれることはありません。使用したプロバイダーなどのさらなる統計は任意です。ウェブサイトではGoogle Analyticsを使っており、EU、英国、スイスでは同意を得ています。変更履歴には、Rin Chatのサブスクリプションも記載されています。プランを持つサインイン済みアカウントには、アプリ内に「プラン」の行と、ホスト型モデルを使うRin Chatプロバイダーが表示されます。ホームページ（2026年12月23日に読み取った内容）は、すべての機能が解放済みで、サブスクリプションもメッセージ上限もないと今も述べており、PromptQuorumは料金ページを見つけられませんでした。開発元は2026年11月22日に、このサービスはRin Chatのどの部分も有料化せず、必須にもならないと述べています。すべての機能は自分のAPIキーまたはローカルモデルで使えるためです。',
           'プライバシーポリシー（2026年12月13日施行）には、任意のRin Chatアカウント（メールアドレス、パスワードのハッシュ、表示名）と、ニューヨークのリレーサーバー経由のマルチプレイヤーおよびデバイス間同期が追加されています。ポリシーによると、リレーは暗号化された内容を読めず、暗号化された同期内容は3日後にリレーから削除されます。ウェブサイト、インストーラー、アカウントにはオランダのConsul Hostingを挙げ、プロンプトは引き続きお使いのデバイスからプロバイダーへ直接送られるとしています。PromptQuorumはこれらを確認できていません。',
@@ -1484,7 +1484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chatと代替ツールの比較',
         content: [
-          'ディレクトリ内で最も近いロールプレイ用フロントエンドは、最もカスタマイズしやすい自己ホスト型、共有サーバーモードを備えたもの、より軽量なマルチプラットフォームのクライアント、そしてキャラクターハブを内蔵したデスクトップアプリです。',
+          'ディレクトリ内で最も近いロールプレイ用フロントエンドは、拡張機能のエコシステムが大きい自己ホスト型、共有サーバーモードを備えたもの、より軽量なマルチプラットフォームのクライアント、そしてキャラクターハブを内蔵したデスクトップアプリです。',
         ],
         columns: ['アプリ', '対応', '価格とライセンス', '役割', '主な違い'],
         rows: [
@@ -1500,7 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '対応': 'Windows、Mac、Linux',
             '価格とライセンス': '無料、AGPL-3.0',
             '役割': '自己ホスト型のロールプレイ用フロントエンド',
-            '主な違い': '最も深いカスタマイズ。Node.jsの設定が必要',
+            '主な違い': '拡張機能のエコシステムが大きい。Node.jsの設定が必要',
           },
           {
             'アプリ': '[RisuAI](/ja/power-local-llm/risuai-review)',
@@ -1579,11 +1579,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rin Chatは安全にダウンロードできますか？',
-            a: 'PromptQuorumはインストーラーをスキャンもテストもしていないため、安全かどうかは判断できません。開発元のダウンロードページによると、Windowsインストーラーにはまだコード署名がなく、Windows SmartScreenが発行元不明の警告を出します。また、マルチプレイヤーが加わったバージョン1.1.1以降、一部のウイルス対策ソフトが警告を出したとしています。開発元は、Windowsインストーラーのバージョン1.1.2がVirusTotalの65のエンジンすべてで問題なしだったと述べ、そのファイルのSHA-256ハッシュを公開しているので、ダウンロードしたファイルと照合できます。アプリはクローズドソースのため、コードを確認することはできません。',
+            a: 'PromptQuorumはインストーラーをスキャンもテストもしていないため、安全かどうかは判断できません。開発元のダウンロードページによると、Windowsインストーラーにはまだコード署名がなく、Windows SmartScreenが発行元不明の警告を出します。また、マルチプレイヤーが加わったバージョン1.1.1以降、一部のウイルス対策ソフトが警告を出したとしています。開発元は、Windowsインストーラーのバージョン1.1.2がVirusTotalの65のエンジンすべてで問題なしだったと述べ、そのファイルのSHA-256ハッシュを公開しているので、ダウンロードしたファイルと照合できます。ただし、ページには現行バージョン1.1.9のスキャン結果もハッシュも載っていません。アプリはクローズドソースのため、コードを確認することはできません。',
           },
           {
             q: 'Rin ChatとSillyTavernはどう違いますか？',
-            a: 'Rin Chatはインストーラー付きのクローズドソースのデスクトップアプリで、SillyTavernのカードを開けます。開発元によると、SillyTavernのユーザーフォルダー（キャラクター、チャット、グループチャット、ロアブック、ペルソナ、プリセット）を移行することもでき、APIキーはコピーされません。SillyTavernはセルフホスト型のオープンソースのフロントエンドで、カスタマイズの自由度が高い点が違いです。開発元自身の比較ページは、Rin Chatの制限として、macOS版がないこと、スマホ向けアプリがまだないこと、拡張機能のカタログが小さいこと、生のテキスト補完ではなくチャット補完APIを前提とした設計であることを挙げています。PromptQuorumは移行機能を試しておらず、これらの記述も確認できていません。',
+            a: 'Rin Chatはインストーラー付きのクローズドソースのデスクトップアプリで、SillyTavernのカードを開けます。開発元によると、SillyTavernのユーザーフォルダー（キャラクター、チャット、グループチャット、ロアブック、ペルソナ、プリセット）を移行することもでき、APIキーはコピーされません。SillyTavernはセルフホスト型のオープンソースのフロントエンドで、開発元の比較ページによると、拡張機能のエコシステムがはるかに大きいとされています。開発元自身の比較ページは、Rin Chatの制限として、macOS版がないこと、スマホ向けアプリがまだないこと、拡張機能のカタログが小さいこと、生のテキスト補完ではなくチャット補完APIを前提とした設計であることを挙げています。PromptQuorumは移行機能を試しておらず、これらの記述も確認できていません。',
           },
           {
             q: 'Rin Chatは誰が作っていますか？',
@@ -1831,7 +1831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '隐私、许可与费用',
         content: [
-          '**开发者称，角色卡和聊天记录以AES-256-GCM加密保存在你的电脑上，由你的密码或操作系统钥匙串保护，并附带24个单词的恢复短语。** 据隐私政策，请求直接从你的设备发送到你选择的服务商，不经过开发者的服务器。',
+          '**开发者称，角色卡和聊天记录以AES-256-GCM加密保存在你的电脑上，由你的密码或操作系统钥匙串保护，并附带24个单词的恢复短语。** 据隐私政策，请求直接从你的设备发送到你选择的服务商，不经过开发者的服务器。该政策也列出了例外：托管的网页搜索会经过开发者，多人模式下主机所用的服务商会收到提示词；至于订阅的托管模型，PromptQuorum没有找到相关说明。',
           '开发者介绍了一种无需源代码即可检查加密的方法。保险库是一个文件夹，默认位于“文档”中的rin-chat文件夹下，以你的用户名命名的子文件夹里。其索引文件aicc.db使用SQLCipher加密，因此任何SQLite工具都会提示“file is not a database”；每张角色卡、每段聊天、每张图片和每项设置都是各自独立的AES-256-GCM格式.blob文件，看起来是随机字节，内部没有PNG、JSON或明文。开发者称，只有用保存在操作系统钥匙串中的密钥解锁保险库后，才能读取其中内容。PromptQuorum没有进行这项检查。',
           '条款称，应用在安装和启动时会发送使用统计（随机的安装ID、版本、操作系统、架构、安装包格式和语言），并且这“无法关闭”；政策称其中绝不包含提示词或角色。其他统计（例如使用过的服务商）是可选的。网站使用Google Analytics，在欧盟、英国和瑞士需经同意。更新日志还描述了一项Rin Chat订阅：已登录且有套餐的账号会在应用中看到“套餐”一行和使用托管模型的Rin Chat提供商。首页（2026年12月23日读取）仍称所有功能均已解锁，没有订阅也没有消息数量限制，PromptQuorum没有找到价格页面。开发者在2026年11月22日称，该服务绝不会对Rin Chat的任何部分设置付费墙，也绝不会成为必需，因为所有功能都可使用你自己的API密钥或本地模型。',
           '隐私政策（2026年12月13日生效）新增了可选的Rin Chat账号（电子邮箱、密码哈希和显示名称），以及经由纽约中继服务器的多人游戏和设备同步；政策称中继服务器无法读取加密内容，加密的同步内容在中继上三天后删除。政策提到网站、安装程序和账号由荷兰的Consul Hosting托管，并称提示词仍从你的设备直接发送给服务商。PromptQuorum无法确认其中任何一项。',
@@ -1886,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat与替代方案对比',
         content: [
-          '以下是目录中最接近的角色扮演前端：可定制性最强的自行托管方案、带共享服务器模式的方案、更轻量的多平台客户端，以及内置角色中心的桌面应用。',
+          '以下是目录中最接近的角色扮演前端：扩展生态庞大的自行托管方案、带共享服务器模式的方案、更轻量的多平台客户端，以及内置角色中心的桌面应用。',
         ],
         columns: ['应用', '平台', '价格与许可', '定位', '主要区别'],
         rows: [
@@ -1902,7 +1902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台': 'Windows、Mac、Linux',
             '价格与许可': '免费，AGPL-3.0',
             '定位': '自行托管的角色扮演前端',
-            '主要区别': '定制性最深；需要配置Node.js',
+            '主要区别': '扩展生态大；需要配置Node.js',
           },
           {
             '应用': '[RisuAI](/zh/power-local-llm/risuai-review)',
@@ -1981,11 +1981,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '下载Rin Chat安全吗？',
-            a: 'PromptQuorum没有扫描也没有测试过该安装程序，因此无法下结论。据开发者的下载页面，Windows安装程序尚未进行代码签名，所以Windows SmartScreen会提示发布者未知；自1.1.1版加入多人游戏以来，也有少数杀毒软件发出过警告。开发者称其Windows安装程序1.1.2版通过了VirusTotal全部65个引擎的检测且无报告，并公布了该文件的SHA-256指纹，你可以用它核对自己下载的文件。该应用闭源，因此无法查看其代码。',
+            a: 'PromptQuorum没有扫描也没有测试过该安装程序，因此无法下结论。据开发者的下载页面，Windows安装程序尚未进行代码签名，所以Windows SmartScreen会提示发布者未知；自1.1.1版加入多人游戏以来，也有部分杀毒软件发出过警告。开发者称其Windows安装程序1.1.2版通过了VirusTotal全部65个引擎的检测且无报告，并公布了该文件的SHA-256指纹，你可以用它核对自己下载的文件，但页面没有给出当前1.1.9版的扫描结果或指纹。该应用闭源，因此无法查看其代码。',
           },
           {
             q: 'Rin Chat与SillyTavern相比如何？',
-            a: 'Rin Chat是已经打包好的闭源桌面应用，可以打开SillyTavern的角色卡；据开发者称，它还能迁移SillyTavern用户文件夹（角色、聊天、群聊、世界书、用户设定和预设，API密钥不会被复制）。SillyTavern是自托管的开源前端，自定义程度更深。开发者自己的对比页面列出了Rin Chat的局限：没有macOS版本、还没有手机端应用、扩展目录较小，以及围绕聊天补全API而不是原始文本补全设计。PromptQuorum没有测试迁移功能，也无法确认这些说法。',
+            a: 'Rin Chat是已经打包好的闭源桌面应用，可以打开SillyTavern的角色卡；据开发者称，它还能迁移SillyTavern用户文件夹（角色、聊天、群聊、世界书、用户设定和预设，API密钥不会被复制）。SillyTavern是自托管的开源前端；据开发者的对比页面，它的扩展生态要大得多。开发者自己的对比页面列出了Rin Chat的局限：没有macOS版本、还没有手机端应用、扩展目录较小，以及围绕聊天补全API而不是原始文本补全设计。PromptQuorum没有测试迁移功能，也无法确认这些说法。',
           },
           {
             q: 'Rin Chat是谁开发的？',
@@ -2233,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad, licencia y coste',
         content: [
-          '**El fabricante dice que las tarjetas y los chats se cifran con AES-256-GCM en tu ordenador, protegidos por tu contraseña o por el llavero del sistema operativo, con una frase de recuperación de 24 palabras.** Según la política de privacidad, las solicitudes van directamente desde tu dispositivo al proveedor que elijas y no pasan por los servidores del fabricante.',
+          '**El fabricante dice que las tarjetas y los chats se cifran con AES-256-GCM en tu ordenador, protegidos por tu contraseña o por el llavero del sistema operativo, con una frase de recuperación de 24 palabras.** Según la política de privacidad, las solicitudes van directamente desde tu dispositivo al proveedor que elijas y no pasan por los servidores del fabricante. La política enumera excepciones: la búsqueda web alojada pasa por el fabricante, y en el modo multijugador el proveedor del anfitrión recibe los prompts; PromptQuorum no encontró ninguna indicación sobre los modelos alojados de la suscripción.',
           'El fabricante describe una forma de comprobar el cifrado sin el código fuente. La bóveda es una carpeta, por defecto la carpeta rin-chat dentro de Documentos, en una subcarpeta con tu nombre de usuario. Su archivo de índice, aicc.db, está cifrado con SQLCipher, así que cualquier herramienta de SQLite indica "file is not a database", y cada tarjeta, chat, imagen y ajuste es su propio archivo .blob AES-256-GCM que parece bytes aleatorios, sin PNG, JSON ni texto plano dentro. Según el fabricante, nada se puede leer hasta desbloquear la bóveda con una clave guardada en el llavero de tu sistema operativo. PromptQuorum no realizó esta comprobación.',
           'Las condiciones dicen que la app envía estadísticas de uso al instalar y al iniciar (un identificador de instalación aleatorio, la versión, el sistema operativo, la arquitectura, el formato del paquete y el idioma) y que esto "no se puede desactivar"; la política dice que nunca incluye prompts ni personajes. Otras estadísticas, como los proveedores usados, son opcionales. El sitio web usa Google Analytics, con consentimiento en la UE, el Reino Unido y Suiza. El registro de cambios también describe una suscripción de Rin Chat: una fila Plan y un proveedor Rin Chat con modelos alojados aparecen en la app para una cuenta con sesión iniciada que tiene un plan. La página de inicio (leída el 23 de diciembre de 2026) sigue diciendo que todas las funciones están desbloqueadas, sin suscripción ni límite de mensajes, y PromptQuorum no encontró ninguna página de precios. El 22 de noviembre de 2026 el fabricante dijo que el servicio nunca pondría ninguna parte de Rin Chat tras un muro de pago ni sería obligatorio, porque todas las funciones van con tu propia clave de API o con un modelo local.',
           'La política de privacidad (en vigor desde el 13 de diciembre de 2026) añade una cuenta de Rin Chat opcional (correo electrónico, hash de la contraseña y nombre visible) y el modo multijugador y la sincronización entre dispositivos mediante un servidor de retransmisión en Nueva York que, según la política, no puede leer el contenido cifrado; el contenido de sincronización cifrado se borra del servidor a los tres días. Nombra a Consul Hosting, en los Países Bajos, para el sitio web, los instaladores y las cuentas, y dice que los prompts siguen yendo directamente de tu dispositivo al proveedor. PromptQuorum no pudo confirmar nada de esto.',
@@ -2288,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat frente a alternativas',
         content: [
-          'Estos son los frontends de rol más cercanos del directorio: la opción autoalojada más personalizable, una con modo de servidor compartido, un cliente multiplataforma más ligero y una app de escritorio con un centro de personajes integrado.',
+          'Estos son los frontends de rol más cercanos del directorio: una opción autoalojada con un gran ecosistema de extensiones, una con modo de servidor compartido, un cliente multiplataforma más ligero y una app de escritorio con un centro de personajes integrado.',
         ],
         columns: ['App', 'Plataformas', 'Precio y licencia', 'Papel', 'Diferencia clave'],
         rows: [
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plataformas: 'Windows, Mac, Linux',
             'Precio y licencia': 'Gratis, AGPL-3.0',
             Papel: 'Frontend de rol autoalojado',
-            'Diferencia clave': 'La personalización más profunda; requiere configurar Node.js',
+            'Diferencia clave': 'Gran ecosistema de extensiones; requiere configurar Node.js',
           },
           {
             App: '[RisuAI](/es/power-local-llm/risuai-review)',
@@ -2383,11 +2383,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es seguro descargar Rin Chat?',
-            a: 'PromptQuorum no analizó ni probó el instalador, así que no puede afirmarlo. Según la página de descarga del fabricante, el instalador de Windows aún no está firmado, por lo que Windows SmartScreen avisa de un editor desconocido, y algunos antivirus han dado avisos desde la versión 1.1.1, que introdujo el multijugador. El fabricante dice que su instalador de Windows 1.1.2 salió limpio en los 65 motores de VirusTotal y publica una huella SHA-256 de ese archivo, con la que puedes comparar tu descarga. La app es de código cerrado, así que su código no se puede inspeccionar.',
+            a: 'PromptQuorum no analizó ni probó el instalador, así que no puede afirmarlo. Según la página de descarga del fabricante, el instalador de Windows aún no está firmado, por lo que Windows SmartScreen avisa de un editor desconocido, y algunos antivirus han dado avisos desde la versión 1.1.1, que introdujo el multijugador. El fabricante dice que su instalador de Windows 1.1.2 salió limpio en los 65 motores de VirusTotal y publica una huella SHA-256 de ese archivo, con la que puedes comparar tu descarga; la página no ofrece análisis ni huella para la versión actual 1.1.9. La app es de código cerrado, así que su código no se puede inspeccionar.',
           },
           {
             q: '¿Cómo se compara Rin Chat con SillyTavern?',
-            a: 'Rin Chat es una app de escritorio ya empaquetada y de código cerrado que abre tarjetas de SillyTavern y, según el fabricante, puede migrar una carpeta de usuario de SillyTavern (personajes, chats, chats grupales, lorebooks, personas y preajustes; las claves de API no se copian). SillyTavern es una interfaz autoalojada y de código abierto con una personalización más profunda. La propia página de comparación del fabricante enumera los límites de Rin Chat: sin versión para macOS, aún sin app en el teléfono, un catálogo de extensiones pequeño y un diseño centrado en las API de chat completion en lugar de la completación de texto en bruto. PromptQuorum no probó la migración ni pudo confirmar estas afirmaciones.',
+            a: 'Rin Chat es una app de escritorio ya empaquetada y de código cerrado que abre tarjetas de SillyTavern y, según el fabricante, puede migrar una carpeta de usuario de SillyTavern (personajes, chats, chats grupales, lorebooks, personas y preajustes; las claves de API no se copian). SillyTavern es una interfaz autoalojada y de código abierto; según la página de comparación del fabricante, tiene un ecosistema de extensiones mucho mayor. La propia página de comparación del fabricante enumera los límites de Rin Chat: sin versión para macOS, aún sin app en el teléfono, un catálogo de extensiones pequeño y un diseño centrado en las API de chat completion en lugar de la completación de texto en bruto. PromptQuorum no probó la migración ni pudo confirmar estas afirmaciones.',
           },
           {
             q: '¿Quién hace Rin Chat?',
@@ -2635,7 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade, licença e custo',
         content: [
-          '**O fabricante diz que cartões e chats são criptografados com AES-256-GCM no seu computador, protegidos pela sua senha ou pelo chaveiro do sistema operacional, com uma frase de recuperação de 24 palavras.** Segundo a política de privacidade, as requisições vão direto do seu dispositivo para o provedor que você escolher e não passam pelos servidores do fabricante.',
+          '**O fabricante diz que cartões e chats são criptografados com AES-256-GCM no seu computador, protegidos pela sua senha ou pelo chaveiro do sistema operacional, com uma frase de recuperação de 24 palavras.** Segundo a política de privacidade, as requisições vão direto do seu dispositivo para o provedor que você escolher e não passam pelos servidores do fabricante. A política lista exceções: a busca na web hospedada passa pelo fabricante, e no modo multijogador o provedor do anfitrião recebe os prompts; o PromptQuorum não encontrou nenhuma indicação sobre os modelos hospedados da assinatura.',
           'O fabricante descreve uma forma de verificar a criptografia sem o código-fonte. O cofre é uma pasta, por padrão a pasta rin-chat dentro de Documentos, em uma subpasta com o seu nome de usuário. Seu arquivo de índice, aicc.db, é criptografado com SQLCipher, então qualquer ferramenta SQLite informa "file is not a database", e cada cartão, chat, imagem e configuração é um arquivo .blob AES-256-GCM próprio que parece bytes aleatórios, sem PNG, JSON ou texto simples dentro. Segundo o fabricante, nada pode ser lido até o cofre ser desbloqueado com uma chave guardada no chaveiro do seu sistema operacional. O PromptQuorum não executou essa verificação.',
           'Os termos dizem que o app envia estatísticas de uso na instalação e na abertura (um ID de instalação aleatório, versão, sistema operacional, arquitetura, formato do pacote e idioma) e que isso "não pode ser desativado"; a política diz que nunca inclui prompts nem personagens. Outras estatísticas, como os provedores usados, são opcionais. O site usa o Google Analytics, com consentimento na UE, no Reino Unido e na Suíça. O registro de alterações também descreve uma assinatura do Rin Chat: uma linha Plano e um provedor Rin Chat com modelos hospedados aparecem no app para uma conta conectada que tem um plano. A página inicial (lida em 23 de dezembro de 2026) continua dizendo que todos os recursos estão liberados, sem assinatura nem limite de mensagens, e o PromptQuorum não encontrou nenhuma página de preços. Em 22 de novembro de 2026, o fabricante disse que o serviço nunca colocaria nenhuma parte do Rin Chat atrás de um paywall nem seria obrigatório, porque todos os recursos funcionam com a sua própria chave de API ou com um modelo local.',
           'A política de privacidade (em vigor desde 13 de dezembro de 2026) acrescenta uma conta opcional do Rin Chat (e-mail, hash da senha e nome de exibição) e o multijogador e a sincronização entre dispositivos por um servidor de retransmissão em Nova York que, segundo a política, não consegue ler o conteúdo criptografado; o conteúdo de sincronização criptografado é apagado do servidor após três dias. Ela cita a Consul Hosting, nos Países Baixos, para o site, os instaladores e as contas, e diz que os prompts continuam indo direto do seu dispositivo ao provedor. O PromptQuorum não conseguiu confirmar nada disso.',
@@ -2690,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat e as alternativas',
         content: [
-          'Estes são os frontends de roleplay mais próximos do diretório: a opção auto-hospedada mais personalizável, uma com modo de servidor compartilhado, um cliente multiplataforma mais leve e um app de desktop com um hub de personagens integrado.',
+          'Estes são os frontends de roleplay mais próximos do diretório: uma opção auto-hospedada com um grande ecossistema de extensões, uma com modo de servidor compartilhado, um cliente multiplataforma mais leve e um app de desktop com um hub de personagens integrado.',
         ],
         columns: ['App', 'Plataformas', 'Preço e licença', 'Função', 'Diferença principal'],
         rows: [
@@ -2706,7 +2706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plataformas: 'Windows, Mac, Linux',
             'Preço e licença': 'Grátis, AGPL-3.0',
             Função: 'Frontend de roleplay auto-hospedado',
-            'Diferença principal': 'Personalização mais profunda; exige configurar o Node.js',
+            'Diferença principal': 'Grande ecossistema de extensões; exige configurar o Node.js',
           },
           {
             App: '[RisuAI](/pt/power-local-llm/risuai-review)',
@@ -2785,11 +2785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Rin Chat é seguro para baixar?',
-            a: 'O PromptQuorum não analisou nem testou o instalador, então não pode afirmar. Segundo a página de download do fabricante, o instalador do Windows ainda não tem assinatura de código, por isso o Windows SmartScreen avisa sobre um editor desconhecido, e algumas ferramentas antivírus emitiram alertas desde a versão 1.1.1, que trouxe o multijogador. O fabricante diz que o instalador 1.1.2 para Windows saiu limpo nos 65 mecanismos do VirusTotal e publica uma impressão digital SHA-256 desse arquivo, com a qual você pode comparar o seu download. O app é de código fechado, então o código não pode ser inspecionado.',
+            a: 'O PromptQuorum não analisou nem testou o instalador, então não pode afirmar. Segundo a página de download do fabricante, o instalador do Windows ainda não tem assinatura de código, por isso o Windows SmartScreen avisa sobre um editor desconhecido, e algumas ferramentas antivírus emitiram alertas desde a versão 1.1.1, que trouxe o multijogador. O fabricante diz que o instalador 1.1.2 para Windows saiu limpo nos 65 mecanismos do VirusTotal e publica uma impressão digital SHA-256 desse arquivo, com a qual você pode comparar o seu download; a página não traz análise nem impressão digital da versão atual 1.1.9. O app é de código fechado, então o código não pode ser inspecionado.',
           },
           {
             q: 'Como o Rin Chat se compara ao SillyTavern?',
-            a: 'O Rin Chat é um app de desktop já empacotado e de código fechado que abre cartões do SillyTavern e, segundo o fabricante, pode migrar uma pasta de usuário do SillyTavern (personagens, chats, chats em grupo, lorebooks, personas e predefinições; as chaves de API não são copiadas). O SillyTavern é uma interface auto-hospedada e de código aberto, com personalização mais profunda. A própria página de comparação do fabricante lista os limites do Rin Chat: sem versão para macOS, ainda sem app no celular, um catálogo de extensões pequeno e um design centrado em APIs de chat completion em vez de completação de texto bruto. O PromptQuorum não testou a migração nem conseguiu confirmar essas informações.',
+            a: 'O Rin Chat é um app de desktop já empacotado e de código fechado que abre cartões do SillyTavern e, segundo o fabricante, pode migrar uma pasta de usuário do SillyTavern (personagens, chats, chats em grupo, lorebooks, personas e predefinições; as chaves de API não são copiadas). O SillyTavern é uma interface auto-hospedada e de código aberto; segundo a página de comparação do fabricante, tem um ecossistema de extensões muito maior. A própria página de comparação do fabricante lista os limites do Rin Chat: sem versão para macOS, ainda sem app no celular, um catálogo de extensões pequeno e um design centrado em APIs de chat completion em vez de completação de texto bruto. O PromptQuorum não testou a migração nem conseguiu confirmar essas informações.',
           },
           {
             q: 'Quem faz o Rin Chat?',
@@ -3037,7 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
-          '**يقول المطوّر إن البطاقات والمحادثات مشفّرة بـ AES-256-GCM على حاسوبك، ومحمية بكلمة المرور أو بسلسلة مفاتيح نظام التشغيل، مع عبارة استرداد من 24 كلمة.** وبحسب سياسة الخصوصية، تنتقل الطلبات مباشرةً من جهازك إلى المزوّد الذي تختاره ولا تمر عبر خوادم المطوّر.',
+          '**يقول المطوّر إن البطاقات والمحادثات مشفّرة بـ AES-256-GCM على حاسوبك، ومحمية بكلمة المرور أو بسلسلة مفاتيح نظام التشغيل، مع عبارة استرداد من 24 كلمة.** وبحسب سياسة الخصوصية، تنتقل الطلبات مباشرةً من جهازك إلى المزوّد الذي تختاره ولا تمر عبر خوادم المطوّر. وتذكر السياسة استثناءات: البحث المستضاف على الويب يمر عبر المطوّر، وفي اللعب الجماعي يتلقى مزوّد المضيف الطلبات؛ ولم تجد PromptQuorum أي إشارة إلى النماذج المستضافة في الاشتراك.',
           'يصف المطوّر طريقة للتحقق من التشفير دون الشيفرة المصدرية. الخزنة مجلد، وهو افتراضيًا مجلد rin-chat داخل المستندات، في مجلد فرعي باسم المستخدم. وملف الفهرس aicc.db مشفّر بـ SQLCipher، لذا تُبلغ أي أداة SQLite بالرسالة "file is not a database"، وكل بطاقة ومحادثة وصورة وإعداد هو ملف .blob مستقل بتشفير AES-256-GCM يبدو بايتات عشوائية، دون PNG أو JSON أو نص صريح بداخله. ويقول المطوّر إن شيئًا لا يُقرأ حتى تُفتح الخزنة بمفتاح محفوظ في سلسلة مفاتيح نظام التشغيل لديك. ولم تُجرِ PromptQuorum هذا الفحص.',
           'تقول الشروط إن التطبيق يرسل إحصاءات استخدام عند التثبيت وعند التشغيل (معرّف تثبيت عشوائي والإصدار ونظام التشغيل والمعمارية وصيغة الحزمة واللغة) وإن هذا «لا يمكن إيقافه»؛ وتقول السياسة إنها لا تتضمن أبدًا الرسائل ولا الشخصيات. أما الإحصاءات الإضافية، مثل المزوّدين المستخدمين، فاختيارية. ويستخدم الموقع Google Analytics، بموافقة المستخدم في الاتحاد الأوروبي والمملكة المتحدة وسويسرا. ويصف سجل التغييرات أيضًا اشتراكًا في Rin Chat: يظهر في التطبيق صف «الخطة» ومزوّد Rin Chat بنماذج مستضافة للحساب المسجَّل دخوله الذي لديه خطة. وما زالت الصفحة الرئيسية (قُرئت في 23 ديسمبر 2026) تقول إن كل الميزات مفتوحة دون اشتراك ودون حد للرسائل، ولم تجد PromptQuorum صفحة أسعار. وقال المطوّر في 22 نوفمبر 2026 إن هذه الخدمة لن تضع أي جزء من Rin Chat خلف جدار دفع ولن تكون إلزامية، لأن كل ميزة تعمل بمفتاح API الخاص بك أو بنموذج محلي.',
           'تضيف سياسة الخصوصية (سارية من 13 ديسمبر 2026) حسابًا اختياريًّا في Rin Chat (البريد الإلكتروني وبصمة كلمة المرور واسم العرض)، واللعب الجماعي ومزامنة الأجهزة عبر خادم ترحيل في نيويورك لا يستطيع بحسب السياسة قراءة المحتوى المشفّر؛ ويُحذف محتوى المزامنة المشفّر من الخادم بعد ثلاثة أيام. وتذكر السياسة شركة Consul Hosting في هولندا لاستضافة الموقع والمثبّتات والحسابات، وتقول إن الطلبات ما زالت تنتقل مباشرةً من جهازك إلى المزوّد. ولم تستطع PromptQuorum تأكيد أي من ذلك.',
@@ -3092,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat مقابل البدائل',
         content: [
-          'هذه أقرب واجهات لعب الأدوار في الدليل: الخيار المستضاف ذاتيًا الأكثر قابلية للتخصيص، وخيار بوضع خادم مشترك، وعميل أخف متعدد المنصات، وتطبيق مكتبي بمركز شخصيات مدمج.',
+          'هذه أقرب واجهات لعب الأدوار في الدليل: خيار مستضاف ذاتيًا بمنظومة إضافات كبيرة، وخيار بوضع خادم مشترك، وعميل أخف متعدد المنصات، وتطبيق مكتبي بمركز شخصيات مدمج.',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر والترخيص', 'الدور', 'الفرق الرئيسي'],
         rows: [
@@ -3108,7 +3108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المنصات': 'Windows وMac وLinux',
             'السعر والترخيص': 'مجاني، AGPL-3.0',
             'الدور': 'واجهة لعب أدوار مستضافة ذاتيًا',
-            'الفرق الرئيسي': 'أعمق تخصيص؛ يحتاج إعداد Node.js',
+            'الفرق الرئيسي': 'منظومة إضافات كبيرة؛ يحتاج إعداد Node.js',
           },
           {
             'التطبيق': '[RisuAI](/ar/power-local-llm/risuai-review)',
@@ -3187,11 +3187,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تنزيل Rin Chat آمن؟',
-            a: 'لم تفحص PromptQuorum المثبّت ولم تختبره، لذا لا تستطيع الحكم. تقول صفحة التنزيل لدى المطوّر إن مثبّت Windows غير موقَّع بالشيفرة بعد، ولذلك يحذّر Windows SmartScreen من ناشر غير معروف، وإن بعض برامج مكافحة الفيروسات أصدرت تحذيرات منذ الإصدار 1.1.1 الذي أضاف اللعب الجماعي. ويقول المطوّر إن مثبّت Windows الإصدار 1.1.2 خرج نظيفًا من محركات VirusTotal الخمسة والستين جميعها، وينشر بصمة SHA-256 لهذا الملف يمكنك مقارنتها بما نزّلته. والتطبيق مغلق المصدر، فلا يمكن فحص شيفرته.',
+            a: 'لم تفحص PromptQuorum المثبّت ولم تختبره، لذا لا تستطيع الحكم. تقول صفحة التنزيل لدى المطوّر إن مثبّت Windows غير موقَّع بالشيفرة بعد، ولذلك يحذّر Windows SmartScreen من ناشر غير معروف، وإن بعض برامج مكافحة الفيروسات أصدرت تحذيرات منذ الإصدار 1.1.1 الذي أضاف اللعب الجماعي. ويقول المطوّر إن مثبّت Windows الإصدار 1.1.2 خرج نظيفًا من محركات VirusTotal الخمسة والستين جميعها، وينشر بصمة SHA-256 لهذا الملف يمكنك مقارنتها بما نزّلته؛ ولا تعرض الصفحة فحصًا ولا بصمة للإصدار الحالي 1.1.9. والتطبيق مغلق المصدر، فلا يمكن فحص شيفرته.',
           },
           {
             q: 'كيف يقارن Rin Chat بـ SillyTavern؟',
-            a: 'Rin Chat تطبيق مكتبي جاهز ومغلق المصدر يفتح بطاقات SillyTavern، ويمكنه بحسب المطوّر نقل مجلد مستخدم SillyTavern (الشخصيات والمحادثات والمحادثات الجماعية وكتب المعرفة وهويات المستخدم (personas) والإعدادات المسبقة؛ ولا تُنسخ مفاتيح API). أما SillyTavern فواجهة مستضافة ذاتيًا ومفتوحة المصدر وبتخصيص أعمق. وتذكر صفحة المقارنة لدى المطوّر نفسه حدود Rin Chat: لا نسخة لـ macOS، ولا تطبيق على الهاتف بعد، وكتالوج إضافات صغير، وتصميم مبني على واجهات chat completion بدل إكمال النص الخام. ولم تختبر PromptQuorum النقل ولم تستطع تأكيد هذه الأقوال.',
+            a: 'Rin Chat تطبيق مكتبي جاهز ومغلق المصدر يفتح بطاقات SillyTavern، ويمكنه بحسب المطوّر نقل مجلد مستخدم SillyTavern (الشخصيات والمحادثات والمحادثات الجماعية وكتب المعرفة وهويات المستخدم (personas) والإعدادات المسبقة؛ ولا تُنسخ مفاتيح API). أما SillyTavern فواجهة مستضافة ذاتيًا ومفتوحة المصدر؛ وبحسب صفحة المقارنة لدى المطوّر، فلديها منظومة إضافات أكبر بكثير. وتذكر صفحة المقارنة لدى المطوّر نفسه حدود Rin Chat: لا نسخة لـ macOS، ولا تطبيق على الهاتف بعد، وكتالوج إضافات صغير، وتصميم مبني على واجهات chat completion بدل إكمال النص الخام. ولم تختبر PromptQuorum النقل ولم تستطع تأكيد هذه الأقوال.',
           },
           {
             q: 'من يصنع Rin Chat؟',
@@ -3439,7 +3439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '개인정보 보호, 라이선스, 비용',
         content: [
-          '**개발사는 카드와 채팅이 컴퓨터에 AES-256-GCM으로 암호화되고, 비밀번호 또는 운영체제 키체인으로 보호되며, 24단어 복구 문구가 있다고 밝힙니다.** 방침에 따르면 요청은 기기에서 선택한 제공업체로 직접 전송되며 개발사의 서버를 거치지 않습니다.',
+          '**개발사는 카드와 채팅이 컴퓨터에 AES-256-GCM으로 암호화되고, 비밀번호 또는 운영체제 키체인으로 보호되며, 24단어 복구 문구가 있다고 밝힙니다.** 방침에 따르면 요청은 기기에서 선택한 제공업체로 직접 전송되며 개발사의 서버를 거치지 않습니다. 방침은 예외도 명시합니다. 호스팅된 웹 검색은 개발사를 거치고, 멀티플레이어에서는 호스트의 제공업체가 프롬프트를 받으며, 구독의 호스팅 모델에 대해서는 PromptQuorum이 관련 설명을 찾지 못했습니다.',
           '개발사는 소스 코드 없이 암호화를 확인하는 방법을 설명합니다. 볼트는 폴더이며, 기본적으로 문서 안의 rin-chat 폴더 아래에 사용자 이름으로 된 하위 폴더입니다. 색인 파일 aicc.db는 SQLCipher로 암호화되어 있어 어떤 SQLite 도구에서든 "file is not a database"라고 표시되고, 모든 카드, 채팅, 이미지, 설정은 각각 별도의 AES-256-GCM .blob 파일로 무작위 바이트처럼 보이며 PNG, JSON, 평문이 들어 있지 않습니다. 개발사에 따르면 운영체제 키체인에 보관된 키로 볼트를 잠금 해제하기 전에는 아무것도 읽을 수 없습니다. PromptQuorum은 이 확인을 수행하지 않았습니다.',
           '약관에 따르면 앱은 설치 시와 실행 시 사용 통계(무작위 설치 ID, 버전, 운영체제, 아키텍처, 패키지 형식, 언어)를 보내며 이를 "끌 수 없습니다". 방침은 여기에 프롬프트나 캐릭터가 포함되지 않는다고 설명합니다. 사용 중인 제공업체 같은 추가 통계는 선택 사항입니다. 웹사이트는 Google Analytics를 사용하며, EU, 영국, 스위스에서는 동의를 받습니다. 변경 기록에는 Rin Chat 구독도 나와 있습니다. 요금제가 있는 로그인 계정에는 앱에 \'요금제\' 항목과 호스팅 모델을 쓰는 Rin Chat 제공업체가 표시됩니다. 홈페이지(2026년 12월 23일에 읽은 내용)는 여전히 모든 기능이 열려 있고 구독도 메시지 제한도 없다고 밝히며, PromptQuorum은 가격 페이지를 찾지 못했습니다. 개발사는 2026년 11월 22일에 이 서비스가 Rin Chat의 어떤 부분도 유료화하지 않고 필수가 되지도 않을 것이라고 밝혔습니다. 모든 기능이 본인의 API 키나 로컬 모델로 작동하기 때문입니다.',
           '개인정보 처리방침(2026년 12월 13일 시행)에는 선택형 Rin Chat 계정(이메일 주소, 비밀번호 해시, 표시 이름)과, 뉴욕의 릴레이 서버를 거치는 멀티플레이어 및 기기 간 동기화가 추가되어 있습니다. 방침에 따르면 릴레이는 암호화된 내용을 읽을 수 없고, 암호화된 동기화 내용은 사흘 뒤 릴레이에서 삭제됩니다. 웹사이트, 설치 파일, 계정에는 네덜란드의 Consul Hosting을 명시하며, 프롬프트는 여전히 기기에서 제공업체로 직접 전송된다고 밝힙니다. PromptQuorum은 이 중 어느 것도 확인하지 못했습니다.',
@@ -3494,7 +3494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Rin Chat과 대안 비교',
         content: [
-          '디렉터리에서 가장 가까운 롤플레이 프런트엔드입니다. 가장 맞춤화가 자유로운 자체 호스팅 옵션, 공유 서버 모드를 갖춘 옵션, 더 가벼운 멀티 플랫폼 클라이언트, 캐릭터 허브가 내장된 데스크톱 앱입니다.',
+          '디렉터리에서 가장 가까운 롤플레이 프런트엔드입니다. 확장 기능 생태계가 큰 자체 호스팅 옵션, 공유 서버 모드를 갖춘 옵션, 더 가벼운 멀티 플랫폼 클라이언트, 캐릭터 허브가 내장된 데스크톱 앱입니다.',
         ],
         columns: ['앱', '플랫폼', '가격과 라이선스', '역할', '주요 차이'],
         rows: [
@@ -3510,7 +3510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼': 'Windows, Mac, Linux',
             '가격과 라이선스': '무료, AGPL-3.0',
             '역할': '자체 호스팅 롤플레이 프런트엔드',
-            '주요 차이': '가장 깊은 맞춤화, Node.js 설정 필요',
+            '주요 차이': '확장 기능 생태계가 큼, Node.js 설정 필요',
           },
           {
             '앱': '[RisuAI](/ko/power-local-llm/risuai-review)',
@@ -3589,11 +3589,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Rin Chat은 내려받아도 안전합니까?',
-            a: 'PromptQuorum은 설치 파일을 검사하거나 테스트하지 않았으므로 판단할 수 없습니다. 개발사의 다운로드 페이지에 따르면 Windows 설치 파일에는 아직 코드 서명이 없어 Windows SmartScreen이 알 수 없는 게시자라고 경고하며, 멀티플레이어가 추가된 버전 1.1.1부터 일부 백신 프로그램이 경고를 낸 적이 있습니다. 개발사는 Windows 설치 파일 1.1.2가 VirusTotal의 65개 엔진에서 모두 깨끗하게 나왔다고 밝히고, 그 파일의 SHA-256 해시를 공개해 내려받은 파일과 대조할 수 있게 합니다. 앱은 비공개 소스이므로 코드를 확인할 수 없습니다.',
+            a: 'PromptQuorum은 설치 파일을 검사하거나 테스트하지 않았으므로 판단할 수 없습니다. 개발사의 다운로드 페이지에 따르면 Windows 설치 파일에는 아직 코드 서명이 없어 Windows SmartScreen이 알 수 없는 게시자라고 경고하며, 멀티플레이어가 추가된 버전 1.1.1부터 일부 백신 프로그램이 경고를 낸 적이 있습니다. 개발사는 Windows 설치 파일 1.1.2가 VirusTotal의 65개 엔진에서 모두 깨끗하게 나왔다고 밝히고, 그 파일의 SHA-256 해시를 공개해 내려받은 파일과 대조할 수 있게 합니다. 다만 페이지에는 현재 버전 1.1.9의 검사 결과나 해시가 없습니다. 앱은 비공개 소스이므로 코드를 확인할 수 없습니다.',
           },
           {
             q: 'Rin Chat과 SillyTavern은 어떻게 다릅니까?',
-            a: 'Rin Chat은 설치 파일로 제공되는 비공개 소스 데스크톱 앱으로 SillyTavern 카드를 열 수 있으며, 개발사에 따르면 SillyTavern 사용자 폴더(캐릭터, 채팅, 그룹 채팅, 로어북, 페르소나, 프리셋)를 옮겨 올 수도 있습니다. API 키는 복사되지 않습니다. SillyTavern은 직접 호스팅하는 오픈 소스 프런트엔드로 맞춤화가 더 깊습니다. 개발사의 비교 페이지는 Rin Chat의 한계로 macOS 빌드 없음, 아직 휴대폰용 앱 없음, 작은 확장 기능 목록, 원시 텍스트 완성이 아닌 채팅 완성 API 중심의 설계를 꼽습니다. PromptQuorum은 이전 기능을 테스트하지 않았고 이 설명도 확인하지 못했습니다.',
+            a: 'Rin Chat은 설치 파일로 제공되는 비공개 소스 데스크톱 앱으로 SillyTavern 카드를 열 수 있으며, 개발사에 따르면 SillyTavern 사용자 폴더(캐릭터, 채팅, 그룹 채팅, 로어북, 페르소나, 프리셋)를 옮겨 올 수도 있습니다. API 키는 복사되지 않습니다. SillyTavern은 직접 호스팅하는 오픈 소스 프런트엔드이며, 개발사의 비교 페이지에 따르면 확장 기능 생태계가 훨씬 큽니다. 개발사의 비교 페이지는 Rin Chat의 한계로 macOS 빌드 없음, 아직 휴대폰용 앱 없음, 작은 확장 기능 목록, 원시 텍스트 완성이 아닌 채팅 완성 API 중심의 설계를 꼽습니다. PromptQuorum은 이전 기능을 테스트하지 않았고 이 설명도 확인하지 못했습니다.',
           },
           {
             q: 'Rin Chat은 누가 만듭니까?',
