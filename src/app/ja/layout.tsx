@@ -1,10 +1,8 @@
-import { HtmlLangUpdater } from '@/components/HtmlLangUpdater'
+import { SiteRootLayout, siteMetadata } from '@/components/SiteRootLayout'
 
-export default function JaLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      <HtmlLangUpdater lang="ja" />
-      {children}
-    </>
-  )
+// Root layout for /ja: sets <html lang/dir> in the server HTML (see src/app/(en)/layout.tsx).
+export const metadata = siteMetadata
+
+export default function JaRootLayout({ children }: { children: React.ReactNode }) {
+  return <SiteRootLayout lang="ja">{children}</SiteRootLayout>
 }

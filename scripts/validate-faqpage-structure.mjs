@@ -82,9 +82,9 @@ function scanArticles() {
 // Verify page render logic
 function checkPageHelpers() {
   const files = [
-    'src/app/local-llms/[slug]/page.tsx',
-    'src/app/power-local-llm/[slug]/page.tsx',
-    'src/app/prompt-engineering/[slug]/page.tsx',
+    'src/app/(en)/local-llms/[slug]/page.tsx',
+    'src/app/(en)/power-local-llm/[slug]/page.tsx',
+    'src/app/(en)/prompt-engineering/[slug]/page.tsx',
   ]
 
   for (const filePath of files) {
