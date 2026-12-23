@@ -2,6 +2,7 @@
 // BSOL-01 — Tier 1 hub/explainer, semi_annual (dated legal and price reads, refreshed 2026-12-23). Cluster anchor other articles link to.
 import type { Language } from "@/lib/blog/blogContent";
 import type { LLMArticle } from "@/lib/local-llms/types";
+import { authorPerson } from '@/lib/author';
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -29,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Mounts on a railing, wall, facade or ground stand — no roof required',
           'Connects through a plug and micro-inverter; VDE FNN (read on 23 December 2026) advises an electrician check of the circuit',
-          'Offsets part of your use; surplus can flow to the grid, unpaid under German rules (Bundesnetzagentur)',
+          'Offsets part of your use; surplus can flow to the grid, unpaid in the standard case under German rules (Bundesnetzagentur)',
           'Bought outright and movable; in Germany a landlord may refuse only if unreasonable (§ 554 BGB)',
           'Germany: up to 800 VA inverter output and 2,000 Wp of panels, one registration (Bundesnetzagentur)',
         ],
@@ -55,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Balcony solar is a plug-in kit of one to a few panels and a micro-inverter that offsets household electricity use without a rooftop installation.',
           'It differs from rooftop solar in scale, ownership and installation: rooftop systems are larger and usually installed by professionals, while plug-in kits are small and bought outright.',
           'Legal limits vary by country and, in the US, by state: the Bundesnetzagentur lists 800 VA inverter output and 2,000 Wp of panels for Germany, and Utah\'s HB 340 sets 1,200 watts (both read on 23 December 2026). Not legal advice.',
-          'VDE FNN advises having an electrician check the circuit before connecting, and says plug-in devices must not be coupled through multi-socket strips.',
+          'VDE FNN advises having an electrician check the circuit before connecting, and says several plug-in devices must never be connected to one household socket through a multi-way distribution socket (overload and fire risk).',
           'A kit offsets part of baseline use: the Verbraucherzentrale (page dated 24 July 2026) gives about 280 kWh a year for a 400 W panel mounted vertically on an unshaded south balcony.',
           'The kit is movable, and in Germany a landlord may refuse a tenant\'s plug-in solar request only if it is unreasonable for the landlord (§ 554 BGB).',
         ],
@@ -78,7 +79,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How Does Balcony Solar Work?',
         content: [
           '**Power flows in three steps: panel captures sunlight, micro-inverter converts it to usable AC power, and that power feeds into your home\'s wiring through the outlet it\'s plugged into.** There is no battery requirement — the system simply supplies power to whatever is drawing electricity in your home at that moment.',
-          'Because the kit does not know which appliance uses the power, running appliances draw from it first and the meter counts less grid power. If the kit produces more than the home uses at that moment, surplus can flow into the public grid: the [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) says this happens regularly unless a technical device prevents it, and that under the German special rules it is accepted without payment (read on 23 December 2026). A battery in the kit can store surplus instead.',
+          'Because the kit does not know which appliance uses the power, running appliances draw from it first and the meter counts less grid power. If the kit produces more than the home uses at that moment, surplus can flow into the public grid: the [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) says this happens regularly unless a technical device prevents it, and that under the German special rules it is accepted without payment in the standard case (read on 23 December 2026). A battery in the kit can store surplus instead.',
         ],
         numberedItems: [
           'Sunlight hits the panel(s), generating DC electricity',
@@ -87,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Whatever appliances are actively running draw from that local supply first, reducing grid draw',
         ],
         callouts: [
-          { type: 'tip', text: 'Several micro-inverter apps report production data to the manufacturer\'s cloud, and some hardware also offers a local interface that works with Home Assistant. PromptQuorum did not test any device for this page. See [no-cloud balcony solar](/balcony-solar/home-assistant-balcony-solar-no-cloud) if keeping production data local matters to you.' },
+          { type: 'tip', text: 'Some micro-inverter apps may send production data to the manufacturer\'s cloud, and some hardware offers a local interface for Home Assistant; check each maker\'s privacy policy and documentation. PromptQuorum did not test any device for this page. See [no-cloud balcony solar](/balcony-solar/home-assistant-balcony-solar-no-cloud) if keeping production data local matters to you.' },
         ],
       },
       vsRooftop: {
@@ -100,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { factor: 'Installation', balcony: 'Plug-in kit; VDE advises a circuit check by a pro', rooftop: 'Installer, permits, structural check (typical)' },
           { factor: 'Scale', balcony: 'Germany: 800 VA inverter, 2,000 Wp panels', rooftop: 'Several kilowatts, sized to whole-home use' },
           { factor: 'Ownership', balcony: 'Bought outright; can be moved', rooftop: 'Often financed or leased, tied to the property' },
-          { factor: 'Grid interaction', balcony: 'Self-use first; surplus unpaid under German rules', rooftop: 'Often paid or credited for exported surplus' },
+          { factor: 'Grid interaction', balcony: 'Self-use first; DE surplus unpaid in standard case', rooftop: 'Often paid or credited for exported surplus' },
           { factor: 'Who it suits', balcony: 'Renters, condo owners, no-roof-access households', rooftop: 'Homeowners with roof access and long tenure plans' },
         ],
         columns: ['factor', 'balcony', 'rooftop'],
@@ -126,9 +127,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: 'Is Balcony Solar Safe, and Do I Need an Electrician?',
         content: [
-          '**Safety depends on a device that meets the applicable standard and a circuit that can take feed-in: [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) says an electrician should check whether the existing circuit is suitable, and that plug-in devices must not be coupled through multi-socket strips (read on 23 December 2026).**',
+          '**Safety depends on a device that meets the applicable standard and a circuit that can take feed-in: [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) says an electrician should check whether the existing circuit is suitable, and that several plug-in devices must never be connected to one household socket through a multi-way distribution socket (read on 23 December 2026).**',
           'VDE FNN says the product standard DIN VDE V 0126-95 allows connection through a household socket at up to 800 VA inverter output and 960 Wp of panels when basic protection is ensured mechanically or electromechanically, and that up to 2,000 Wp needs a special energy socket. The [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) says the standard applies to devices without storage.',
-          'United States: [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (May 2026) quotes Joseph Bablo of UL Solutions naming three concerns — circuit overload, outdoor GFCI outlets and touch safety — and saying that meeting the UL 3700 framework would probably need a dedicated outlet and an electrician in many homes. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) launched its certification program on 8 January 2026.',
+          'United States: [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (May 2026) reports that Joseph Bablo of UL Solutions named three concerns — circuit overload, outdoor GFCI outlets and touch safety — and that meeting the UL 3700 framework would probably need a dedicated outlet and an electrician in many homes. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) launched its certification program on 8 January 2026.',
         ],
         callouts: [
           { type: 'info', text: 'General information only, not electrical advice. Have a qualified electrician assess your circuit and follow the maker\'s instructions.' },
@@ -139,9 +140,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Is Balcony Solar Legal Where You Live?',
         content: [
           '**Legality, power limits and registration vary by country — and within the US, by state.** PromptQuorum read the sources named below on 23 December 2026 and did not test any kit.',
-          'Germany: the [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) lists plug-in devices with up to 2,000 Wp of panels and 800 VA of inverter output, registered only in the Marktstammdatenregister (MaStR), with no feed-in payment. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) says the product standard DIN VDE V 0126-95, published in December 2025, sets the safety requirements for connecting through a household socket.',
+          'Germany: the [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) lists plug-in devices with up to 2,000 Wp of panels and 800 VA of inverter output, registered only in the Marktstammdatenregister (MaStR), and in the standard case receive no feed-in payment (the Bundesnetzagentur adds that regular feed-in payment can be chosen with a two-way meter; for the amended EEG see [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules)). [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) says the product standard DIN VDE V 0126-95, published in December 2025, sets the safety requirements for connecting through a household socket.',
           'United States: Utah\'s [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf), effective 7 May 2025, defines a portable solar generation device of up to 1,200 watts that is certified by UL or an equivalent laboratory, and exempts it from interconnection agreements. [National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy) reported on 7 October 2026 that nine more states had passed similar laws; the state tracker linked below covers the current status.',
-          'Japan: according to [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 October 2026), a Tokyo Metropolitan Government survey says household solar is meant to connect by dedicated wiring, and that connecting to indoor wiring without prior consultation breaches the Electricity Business Act. PromptQuorum could not read the survey PDF and could not open the METI guide (page not found), so it treats this as a secondary report.',
+          'Japan: according to [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 October 2026), a Tokyo Metropolitan Government survey says household solar is meant to connect by dedicated wiring, and that connecting to indoor wiring without prior consultation breaches the Electricity Business Act. PromptQuorum read the [survey report](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704) itself on 23 December 2026: its summary lists connecting to indoor wiring without prior consultation as a breach of the Electricity Business Act. PromptQuorum could not open the METI guide (page not found).',
         ],
         callouts: [
           { type: 'info', text: 'General information only, not legal advice. Rules change and local details differ; confirm with the competent authority, grid operator or a qualified professional before buying or connecting a system.' },
@@ -161,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Balcony solar is a smaller purchase than a rooftop system because the hardware is smaller and needs no roof work; the figures below come from named sources.** Savings depend on local electricity prices, how much sun the panels get and how well your use lines up with daylight hours.',
           'Germany: the [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (page dated 24 July 2026) lists about €200–300 for a two-module kit without mounting material, plus €50–100 per module for mounting and no VAT for private buyers. For a 400 W panel mounted vertically on an unshaded south balcony it gives about 280 kWh of output a year and a saving of about €60 a year at 30 cents per kWh.',
-          'United States: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page dated 9 November 2026) puts a 400–800 W kit at $500–1,500 and savings at roughly $13–50 a month, depending on location and utility rate.',
+          'United States: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page dated 9 November 2026) puts a 400–800 W kit at $500–1,500 and savings at typically about $13–21 a month, up to $50 in high-rate states.',
         ],
         links: [
           { url: '/balcony-solar/best-balcony-solar-kits-2026', title: 'Best Balcony Solar Kits', description: 'Current buyer\'s guide with pricing by category' },
@@ -172,10 +173,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Do I need an electrician to install balcony solar?', a: 'It depends on the country and the device. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) says an electrician should first check that the circuit is sized and fused for feed-in; if the house installation meets the requirements and the device meets DIN VDE V 0126-95, a layperson can then put it into operation through a household socket. For US systems built to UL 3700, MIT Technology Review quotes UL Solutions saying an electrician may be needed to fit a special outlet. Not electrical advice.' },
+          { q: 'Do I need an electrician to install balcony solar?', a: 'It depends on the country and the device. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) says an electrician should first check that the circuit is sized and fused for feed-in; if the house installation meets the requirements and the device meets DIN VDE V 0126-95, a layperson can then put it into operation through a household socket. For US systems built to UL 3700, MIT Technology Review reports that UL Solutions sees a possible need for an electrician to fit a special outlet. Not electrical advice.' },
           { q: 'Can balcony solar power my whole apartment?', a: 'No. According to the [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715), a 400 W panel on an unshaded south balcony yields about 280 kWh a year and cuts grid purchases by about 200 kWh; the kit does not replace the electricity supply, it covers a part of it.' },
           { q: 'Do I need permission from my landlord or HOA?', a: 'In Germany, [§ 554 BGB](https://www.gesetze-im-internet.de/bgb/__554.html) lets a tenant demand that the landlord permit plug-in solar devices unless that is unreasonable for the landlord, and the Verbraucherzentrale says owners\' associations may refuse only on the same ground; mounting outside the flat needs their consent. Elsewhere rules vary by building, HOA and jurisdiction, so check your lease and local law.' },
-          { q: 'What happens to excess power my panel generates?', a: 'The [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) says surplus power regularly flows into the grid unless a technical device prevents it, and that under the German special rules it is accepted without payment (read on 23 December 2026). A kit with a battery can store surplus instead. Feed-in rules differ by country.' },
+          { q: 'What happens to excess power my panel generates?', a: 'The [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) says surplus power regularly flows into the grid unless a technical device prevents it, and that under the German special rules it is accepted without payment in the standard case (read on 23 December 2026). A kit with a battery can store surplus instead. Feed-in rules differ by country.' },
           { q: 'Is balcony solar the same as a portable solar generator?', a: 'No. A portable solar generator charges an internal battery you carry and plug devices into directly. Balcony solar feeds power into your home\'s existing wiring through a wall outlet and does not require carrying a battery pack around.' },
           { q: 'How long does a balcony solar system last?', a: 'Manufacturers state warranty periods for panels and inverters in their datasheets, and PromptQuorum did not read a primary lifetime source for this page. The Verbraucherzentrale says lightweight flexible modules usually last somewhat shorter than framed modules, so compare warranty terms before buying.' },
           { q: 'Can I take my balcony solar system with me when I move?', a: 'Yes. Because the kit is plugged in rather than hardwired, the Verbraucherzentrale says it can be removed and used elsewhere, for example after a move. Check any registration duty at the new address.' },
@@ -232,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Se instala en barandilla, pared, fachada o soporte de suelo — sin tejado',
           'Se conecta mediante enchufe y microinversor; VDE FNN (leído el 23 de diciembre de 2026) aconseja que un electricista revise el circuito',
-          'Reduce parte del consumo; el excedente puede ir a la red, sin remuneración según las normas alemanas (Bundesnetzagentur)',
+          'Reduce parte del consumo; el excedente puede ir a la red, sin remuneración en el caso estándar según las normas alemanas (Bundesnetzagentur)',
           'Se compra y se puede trasladar; en Alemania el arrendador solo puede negarse si resulta irrazonable (§ 554 BGB)',
           'Alemania: hasta 800 VA de inversor y 2.000 Wp de paneles, un único registro (Bundesnetzagentur)',
         ],
@@ -258,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La energía solar de balcón es un kit enchufable de uno a unos pocos paneles y un microinversor que reduce el consumo eléctrico del hogar sin instalación en el tejado.',
           'Se diferencia de la solar en tejado en escala, propiedad e instalación: los sistemas de tejado son mayores y suelen instalarlos profesionales; los kits enchufables son pequeños y se compran directamente.',
           'Los límites legales varían según el país y, en EE. UU., según el estado: la Bundesnetzagentur indica 800 VA de inversor y 2.000 Wp de paneles para Alemania, y la ley HB 340 de Utah fija 1.200 vatios (ambos leídos el 23 de diciembre de 2026). No es asesoramiento legal.',
-          'VDE FNN aconseja que un electricista revise el circuito antes de conectar y advierte contra conectar el equipo a una regleta (riesgo de sobrecarga e incendio).',
+          'VDE FNN aconseja que un electricista revise el circuito antes de conectar y advierte de que nunca se conecten varios equipos enchufables a un mismo enchufe doméstico mediante una regleta de varias tomas (riesgo de sobrecarga e incendio).',
           'Un kit cubre parte del consumo base: la Verbraucherzentrale (página del 24 de julio de 2026) indica unos 280 kWh al año para un panel de 400 W montado en vertical en un balcón sur sin sombra.',
           'El kit se puede trasladar, y en Alemania un arrendador solo puede rechazar la solicitud de un inquilino si resulta irrazonable para él (§ 554 BGB).',
         ],
@@ -281,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Cómo funciona la energía solar de balcón?',
         content: [
           '**La energía fluye en tres pasos: el panel capta la luz solar, el microinversor la convierte en corriente alterna utilizable, y esa energía se envía al cableado de tu hogar a través del enchufe donde está conectado.** No es necesaria ninguna batería — el sistema simplemente suministra energía a lo que esté consumiendo electricidad en tu hogar en ese momento.',
-          'El kit no sabe qué aparato usa la energía: los aparatos en marcha la toman primero de él y el contador registra menos electricidad de la red. Si en ese momento el kit produce más de lo que consume la vivienda, el excedente puede ir a la red pública: según la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), ocurre con regularidad salvo que un dispositivo técnico lo impida, y con las normas especiales alemanas se acepta sin remuneración (leído el 23 de diciembre de 2026). Una batería en el kit puede almacenar el excedente en su lugar.',
+          'El kit no sabe qué aparato usa la energía: los aparatos en marcha la toman primero de él y el contador registra menos electricidad de la red. Si en ese momento el kit produce más de lo que consume la vivienda, el excedente puede ir a la red pública: según la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), ocurre con regularidad salvo que un dispositivo técnico lo impida, y con las normas especiales alemanas se acepta en el caso estándar sin remuneración (leído el 23 de diciembre de 2026). Una batería en el kit puede almacenar el excedente en su lugar.',
         ],
         numberedItems: [
           'La luz solar incide sobre el panel o paneles, generando electricidad en CC',
@@ -290,7 +291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los electrodomésticos que estén encendidos consumen primero de ese suministro local, reduciendo el consumo de la red',
         ],
         callouts: [
-          { type: 'tip', text: 'Varias aplicaciones de microinversores envían los datos de producción a la nube del fabricante; algunos equipos ofrecen además una interfaz local para Home Assistant. PromptQuorum no probó ningún equipo para esto. Consulta [solar de balcón sin nube](/es/balcony-solar/home-assistant-balcony-solar-no-cloud) si te importa mantener los datos en local.' },
+          { type: 'tip', text: 'Algunas aplicaciones de microinversores pueden enviar los datos de producción a la nube del fabricante; algunos equipos ofrecen una interfaz local para Home Assistant. Consulta la política de privacidad y la documentación de cada fabricante. PromptQuorum no probó ningún equipo para esto. Consulta [solar de balcón sin nube](/es/balcony-solar/home-assistant-balcony-solar-no-cloud) si te importa mantener los datos en local.' },
         ],
       },
       vsRooftop: {
@@ -303,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Factor: 'Instalación', 'Balcón': 'Kit enchufable; VDE aconseja revisar el circuito', Tejado: 'Instalador, permisos, evaluación estructural (habitual)' },
           { Factor: 'Escala', 'Balcón': 'Alemania: inversor 800 VA, paneles 2.000 Wp', Tejado: 'Varios kilovatios, dimensionados para toda la casa' },
           { Factor: 'Propiedad', 'Balcón': 'Comprado; se puede trasladar', Tejado: 'A menudo financiado o alquilado, ligado al inmueble' },
-          { Factor: 'Interacción con la red', 'Balcón': 'Autoconsumo primero; excedente sin pago (DE)', Tejado: 'Excedente a menudo pagado o compensado' },
+          { Factor: 'Interacción con la red', 'Balcón': 'Autoconsumo primero; DE: sin pago en el caso estándar', Tejado: 'Excedente a menudo pagado o compensado' },
           { Factor: 'A quién le conviene', 'Balcón': 'Inquilinos, pisos, hogares sin acceso al tejado', Tejado: 'Propietarios con tejado y plan a largo plazo' },
         ],
         columns: ['Factor', 'Balcón', 'Tejado'],
@@ -329,9 +330,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: '¿Es segura la energía solar de balcón y hace falta un electricista?',
         content: [
-          '**La seguridad depende de un equipo que cumpla la norma aplicable y de un circuito que admita la inyección: [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) aconseja que un electricista compruebe si el circuito es adecuado y que los equipos enchufables no se conecten mediante regletas (leído el 23 de diciembre de 2026).**',
+          '**La seguridad depende de un equipo que cumpla la norma aplicable y de un circuito que admita la inyección: [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) aconseja que un electricista compruebe si el circuito es adecuado y que nunca se conecten varios equipos enchufables a un mismo enchufe doméstico mediante una regleta de varias tomas (leído el 23 de diciembre de 2026).**',
           'VDE FNN indica que la norma de producto DIN VDE V 0126-95 permite la conexión a un enchufe doméstico hasta 800 VA de inversor y 960 Wp de paneles cuando la protección contra contactos está garantizada de forma mecánica o electromecánica, y que hasta 2.000 Wp hace falta un enchufe de energía especial. Según la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715), la norma se aplica a equipos sin almacenamiento.',
-          'EE. UU.: [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (mayo de 2026) cita a Joseph Bablo, de UL Solutions, que menciona tres preocupaciones — sobrecarga del circuito, enchufes exteriores GFCI y seguridad ante contactos — y dice que cumplir el marco UL 3700 requeriría probablemente un enchufe dedicado y un electricista en muchas viviendas. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) lanzó su programa de certificación el 8 de enero de 2026.',
+          'EE. UU.: [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (mayo de 2026) informa de que Joseph Bablo, de UL Solutions, mencionó tres preocupaciones — sobrecarga del circuito, enchufes exteriores GFCI y seguridad ante contactos — y de que cumplir el marco UL 3700 requeriría probablemente un enchufe dedicado y un electricista en muchas viviendas. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) lanzó su programa de certificación el 8 de enero de 2026.',
         ],
         callouts: [
           { type: 'info', text: 'Información general, no asesoramiento eléctrico. Pide a un electricista cualificado que evalúe tu circuito y sigue las instrucciones del fabricante.' },
@@ -342,15 +343,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Es legal la energía solar de balcón donde vives?',
         content: [
           '**La legalidad, los límites de potencia y el registro varían según el país — y, en EE. UU., según el estado.** PromptQuorum leyó las fuentes citadas el 23 de diciembre de 2026 y no probó ningún kit.',
-          'Alemania: la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) indica equipos enchufables de hasta 2.000 Wp de paneles y 800 VA de inversor, que se registran solo en el Marktstammdatenregister (MaStR) y sin remuneración por la inyección. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) cita la norma de producto DIN VDE V 0126-95, publicada en diciembre de 2025, como base de seguridad para conectar a un enchufe doméstico.',
+          'Alemania: la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) indica equipos enchufables de hasta 2.000 Wp de paneles y 800 VA de inversor, que se registran solo en el Marktstammdatenregister (MaStR) y, en el caso estándar, sin remuneración por la inyección (según la Bundesnetzagentur, con un contador bidireccional se puede optar por la remuneración regular; para la EEG modificada véase [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules)). [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) cita la norma de producto DIN VDE V 0126-95, publicada en diciembre de 2025, como base de seguridad para conectar a un enchufe doméstico.',
           'EE. UU.: la ley [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) de Utah, en vigor desde el 7 de mayo de 2025, define un dispositivo solar portátil de hasta 1.200 vatios, certificado por UL o un laboratorio equivalente, y lo exime de los acuerdos de interconexión. [National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy) informó el 7 de octubre de 2026 de que otros nueve estados habían aprobado leyes similares; el seguimiento enlazado abajo recoge la situación actual.',
-          'Japón: según [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 de octubre de 2026), una encuesta del Gobierno Metropolitano de Tokio indica que la solar doméstica debe conectarse por cableado dedicado y que enchufarla al cableado interior sin consulta previa infringe la Ley de Negocios de Electricidad. PromptQuorum no pudo leer el PDF de la encuesta ni abrir la guía del METI (página no encontrada), así que lo trata como un informe secundario.',
+          'Japón: según [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 de octubre de 2026), una encuesta del Gobierno Metropolitano de Tokio indica que la solar doméstica debe conectarse por cableado dedicado y que enchufarla al cableado interior sin consulta previa infringe la Ley de Negocios de Electricidad. PromptQuorum leyó el [informe de la encuesta](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704) el 23 de diciembre de 2026: su resumen menciona como infracción de la Ley de Negocios de Electricidad conectar al cableado interior sin consulta previa. PromptQuorum no pudo abrir la guía del METI (página no encontrada).',
         ],
         callouts: [
           { type: 'info', text: 'Información general, no constituye asesoramiento legal. Las normas cambian y los detalles locales varían; confirma con la autoridad competente, la distribuidora o un profesional cualificado antes de comprar o conectar un sistema.' },
         ],
         links: [
           { url: '/es/balcony-solar/is-balcony-solar-legal-country-guide', title: '¿Es legal la energía solar de balcón? Guía país por país', description: 'Seguimiento completo del estado legal en todos los mercados principales' },
+          { url: '/es/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: 'Cómo el balcony solar se volvió legal en EE. UU.', description: 'De Utah a Nueva York: por qué la legalización en EE. UU. tardó tanto' },
           { url: '/es/balcony-solar/balkonkraftwerk-germany-rules', title: 'Normas del Balkonkraftwerk en Alemania: La guía completa 2026', description: 'Límites, registro y normas en detalle' },
           { url: '/es/balcony-solar/plug-in-balcony-solar-uk-rules', title: '¿Es legal la solar enchufable en Reino Unido? Normas 2026', description: 'Las normas británicas para kits enchufables' },
           { url: '/es/balcony-solar/balcony-solar-japan-status-2027', title: '¿Es legal la energía solar de balcón en Japón? 2027', description: 'Situación de la solar enchufable en Japón' },
@@ -363,7 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Un kit de balcón supone una compra menor que un sistema de tejado porque el equipo es más pequeño y no requiere obra en la cubierta; las cifras siguientes proceden de fuentes citadas.** El ahorro depende del precio local de la electricidad, del sol que reciban los paneles y de cuánto coincida tu consumo con las horas de luz.',
           'Alemania: la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (página del 24 de julio de 2026) indica unos 200–300 € para un kit de dos módulos sin material de montaje, más 50–100 € de montaje por módulo, y sin IVA para particulares. Para un panel de 400 W montado en vertical en un balcón sur sin sombra indica unos 280 kWh de producción al año y unos 60 € de ahorro anual a 30 céntimos por kWh.',
-          'EE. UU.: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página del 9 de noviembre de 2026) sitúa un kit de 400–800 W entre 500 y 1.500 dólares y el ahorro en unos 13–50 dólares al mes, según la ubicación y la tarifa. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
+          'EE. UU.: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página del 9 de noviembre de 2026) sitúa un kit de 400–800 W entre 500 y 1.500 dólares y el ahorro, por lo general, en unos 13–21 dólares al mes y hasta 50 dólares en estados con tarifas altas. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
         links: [
           { url: '/es/balcony-solar/best-balcony-solar-kits-2026', title: 'Los mejores kits de energía solar de balcón', description: 'Guía de compra actualizada con precios por categoría' },
@@ -374,10 +376,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Necesito un electricista para instalar energía solar de balcón?', a: 'Depende del país y del equipo. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) aconseja que un electricista compruebe primero que el circuito está dimensionado y protegido para la inyección; si la instalación de la vivienda cumple los requisitos y el equipo cumple la norma DIN VDE V 0126-95, un particular puede ponerlo en marcha después en un enchufe doméstico. Para sistemas estadounidenses según UL 3700, MIT Technology Review cita a UL Solutions, que indica que puede hacer falta un electricista para instalar un enchufe especial. No es asesoramiento eléctrico.' },
+          { q: '¿Necesito un electricista para instalar energía solar de balcón?', a: 'Depende del país y del equipo. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) aconseja que un electricista compruebe primero que el circuito está dimensionado y protegido para la inyección; si la instalación de la vivienda cumple los requisitos y el equipo cumple la norma DIN VDE V 0126-95, un particular puede ponerlo en marcha después en un enchufe doméstico. Para sistemas estadounidenses según UL 3700, MIT Technology Review informa de que UL Solutions ve posible que haga falta un electricista para instalar un enchufe especial. No es asesoramiento eléctrico.' },
           { q: '¿Puede la energía solar de balcón alimentar todo mi piso?', a: 'No. Según la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715), un panel de 400 W en un balcón sur sin sombra produce unos 280 kWh al año y reduce la compra a la red en unos 200 kWh; el kit no sustituye el suministro eléctrico, sino que cubre una parte.' },
           { q: '¿Necesito permiso de mi arrendador o de la comunidad de propietarios?', a: 'En Alemania, el [§ 554 BGB](https://www.gesetze-im-internet.de/bgb/__554.html) permite al inquilino exigir que el arrendador autorice equipos solares enchufables, salvo que sea irrazonable para él; según la Verbraucherzentrale, las comunidades de propietarios solo pueden negarse por ese motivo, y para montar fuera de la vivienda se necesita su consentimiento. En otros lugares las normas varían según el edificio, la comunidad y la jurisdicción; revisa tu contrato y la ley local.' },
-          { q: '¿Qué pasa con el excedente de energía que genera mi panel?', a: 'Según la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), el excedente fluye con regularidad a la red salvo que un dispositivo técnico lo impida, y con las normas especiales alemanas se acepta sin remuneración (leído el 23 de diciembre de 2026). Un kit con batería puede almacenar el excedente en su lugar. Las reglas de inyección difieren según el país.' },
+          { q: '¿Qué pasa con el excedente de energía que genera mi panel?', a: 'Según la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), el excedente fluye con regularidad a la red salvo que un dispositivo técnico lo impida, y con las normas especiales alemanas se acepta en el caso estándar sin remuneración (leído el 23 de diciembre de 2026). Un kit con batería puede almacenar el excedente en su lugar. Las reglas de inyección difieren según el país.' },
           { q: '¿Es lo mismo la energía solar de balcón que un generador solar portátil?', a: 'No. Un generador solar portátil carga una batería interna que se transporta y a la que se conectan los aparatos directamente. La solar de balcón inyecta energía en el cableado existente de la vivienda a través de un enchufe de pared y no requiere llevar una batería.' },
           { q: '¿Cuánto dura un sistema solar de balcón?', a: 'Los fabricantes indican los plazos de garantía de paneles e inversores en sus fichas técnicas; PromptQuorum no leyó una fuente primaria sobre la vida útil. Según la Verbraucherzentrale, los módulos flexibles y ligeros suelen durar algo menos que los módulos con marco; compara las garantías antes de comprar.' },
           { q: '¿Puedo llevarme mi sistema solar de balcón si me mudo?', a: 'Sí. Como el kit se enchufa y no se cablea, la Verbraucherzentrale indica que se puede desmontar y usar en otro lugar, por ejemplo tras una mudanza. Comprueba si hay obligación de registro en la nueva dirección.' },
@@ -434,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Instala-se em guarda-corpo, parede, fachada ou suporte de chão — sem telhado',
           'Liga-se por tomada e microinversor; a VDE FNN (lido em 23 de dezembro de 2026) recomenda que um eletricista verifique o circuito',
-          'Reduz parte do consumo; o excedente pode ir para a rede, sem pagamento pelas regras alemãs (Bundesnetzagentur)',
+          'Reduz parte do consumo; o excedente pode ir para a rede, sem pagamento no caso padrão pelas regras alemãs (Bundesnetzagentur)',
           'Comprado e transportável; na Alemanha, o locador só pode recusar se for desarrazoado (§ 554 BGB)',
           'Alemanha: até 800 VA de inversor e 2.000 Wp de painéis, um único registro (Bundesnetzagentur)',
         ],
@@ -460,7 +462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A energia solar de varanda é um kit plug-in de um a poucos painéis e um microinversor que reduz o consumo de eletricidade da casa sem instalação no telhado.',
           'Difere da solar de telhado em escala, propriedade e instalação: os sistemas de telhado são maiores e em geral instalados por profissionais; os kits plug-in são pequenos e comprados diretamente.',
           'Os limites legais variam por país e, nos EUA, por estado: a Bundesnetzagentur indica 800 VA de inversor e 2.000 Wp de painéis para a Alemanha, e a lei HB 340 de Utah fixa 1.200 watts (ambos lidos em 23 de dezembro de 2026). Não é aconselhamento jurídico.',
-          'A VDE FNN recomenda que um eletricista verifique o circuito antes de ligar e alerta contra ligar o equipamento em régua de tomadas (risco de sobrecarga e incêndio).',
+          'A VDE FNN recomenda que um eletricista verifique o circuito antes de ligar e alerta que nunca se devem ligar vários equipamentos a uma mesma tomada doméstica por meio de uma régua de várias tomadas (risco de sobrecarga e incêndio).',
           'Um kit cobre parte do consumo básico: a Verbraucherzentrale (página de 24 de julho de 2026) indica cerca de 280 kWh por ano para um painel de 400 W montado na vertical em uma varanda sul sem sombra.',
           'O kit é transportável e, na Alemanha, um locador só pode recusar o pedido de um inquilino se for desarrazoado para ele (§ 554 BGB).',
         ],
@@ -483,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como Funciona a Energia Solar de Varanda?',
         content: [
           '**A energia flui em três etapas: o painel capta a luz solar, o microinversor a converte em energia CA utilizável, e essa energia entra na fiação da sua casa pela tomada onde está conectado.** Não há exigência de bateria — o sistema simplesmente fornece energia para o que estiver consumindo eletricidade na sua casa naquele momento.',
-          'O kit não sabe qual aparelho usa a energia: os aparelhos ligados a consomem primeiro dele, e o medidor registra menos eletricidade da rede. Se naquele momento o kit produz mais do que a casa consome, o excedente pode seguir para a rede pública: segundo a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), isso acontece com regularidade, a menos que um dispositivo técnico o impeça, e pelas regras especiais alemãs ele é aceito sem pagamento (lido em 23 de dezembro de 2026). Uma bateria no kit pode armazenar o excedente.',
+          'O kit não sabe qual aparelho usa a energia: os aparelhos ligados a consomem primeiro dele, e o medidor registra menos eletricidade da rede. Se naquele momento o kit produz mais do que a casa consome, o excedente pode seguir para a rede pública: segundo a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), isso acontece com regularidade, a menos que um dispositivo técnico o impeça, e pelas regras especiais alemãs ele é aceito sem pagamento no caso padrão (lido em 23 de dezembro de 2026). Uma bateria no kit pode armazenar o excedente.',
         ],
         numberedItems: [
           'A luz solar atinge o(s) painel(éis), gerando eletricidade em CC',
@@ -492,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os aparelhos que estiverem ligados consomem primeiro desse fornecimento local, reduzindo o consumo da rede',
         ],
         callouts: [
-          { type: 'tip', text: 'Vários aplicativos de microinversores enviam os dados de produção para a nuvem do fabricante; alguns equipamentos oferecem também uma interface local para o Home Assistant. A PromptQuorum não testou nenhum equipamento para isso. Veja [solar de varanda sem nuvem](/pt/balcony-solar/home-assistant-balcony-solar-no-cloud) se manter os dados locais é importante para você.' },
+          { type: 'tip', text: 'Alguns aplicativos de microinversores podem enviar os dados de produção para a nuvem do fabricante; alguns equipamentos oferecem uma interface local para o Home Assistant. Consulte a política de privacidade e a documentação de cada fabricante. A PromptQuorum não testou nenhum equipamento para isso. Veja [solar de varanda sem nuvem](/pt/balcony-solar/home-assistant-balcony-solar-no-cloud) se manter os dados locais é importante para você.' },
         ],
       },
       vsRooftop: {
@@ -505,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Fator: 'Instalação', Varanda: 'Kit plug-in; VDE recomenda verificar o circuito', Telhado: 'Instalador, licenças, avaliação estrutural (típico)' },
           { Fator: 'Escala', Varanda: 'Alemanha: inversor 800 VA, painéis 2.000 Wp', Telhado: 'Vários quilowatts, dimensionados para toda a casa' },
           { Fator: 'Propriedade', Varanda: 'Comprado; transportável', Telhado: 'Muitas vezes financiado ou alugado, preso ao imóvel' },
-          { Fator: 'Interação com a rede', Varanda: 'Autoconsumo primeiro; excedente sem pagamento (DE)', Telhado: 'Excedente muitas vezes pago ou creditado' },
+          { Fator: 'Interação com a rede', Varanda: 'Autoconsumo primeiro; DE: sem pagamento no caso padrão', Telhado: 'Excedente muitas vezes pago ou creditado' },
           { Fator: 'Para quem é indicado', Varanda: 'Inquilinos, apartamentos, casas sem acesso ao telhado', Telhado: 'Proprietários com telhado e plano de longo prazo' },
         ],
         columns: ['Fator', 'Varanda', 'Telhado'],
@@ -531,9 +533,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: 'A energia solar de varanda é segura e preciso de um eletricista?',
         content: [
-          '**A segurança depende de um equipamento que cumpra a norma aplicável e de um circuito que aceite a injeção: a [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) recomenda que um eletricista verifique se o circuito é adequado e que os equipamentos plug-in não sejam ligados por réguas de tomadas (lido em 23 de dezembro de 2026).**',
+          '**A segurança depende de um equipamento que cumpra a norma aplicável e de um circuito que aceite a injeção: a [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) recomenda que um eletricista verifique se o circuito é adequado e que nunca se liguem vários equipamentos plug-in a uma mesma tomada doméstica por meio de uma régua de várias tomadas (lido em 23 de dezembro de 2026).**',
           'A VDE FNN indica que a norma de produto DIN VDE V 0126-95 permite a ligação a uma tomada doméstica até 800 VA de inversor e 960 Wp de painéis quando a proteção contra contato é garantida de forma mecânica ou eletromecânica, e que até 2.000 Wp é necessária uma tomada de energia especial. Segundo a [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715), a norma se aplica a equipamentos sem armazenamento.',
-          'EUA: a [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (maio de 2026) cita Joseph Bablo, da UL Solutions, que menciona três preocupações — sobrecarga do circuito, tomadas externas GFCI e segurança contra contato — e diz que cumprir o quadro UL 3700 provavelmente exigiria tomada dedicada e eletricista em muitas casas. A [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) lançou seu programa de certificação em 8 de janeiro de 2026.',
+          'EUA: a [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (maio de 2026) informa que Joseph Bablo, da UL Solutions, mencionou três preocupações — sobrecarga do circuito, tomadas externas GFCI e segurança contra contato — e que cumprir o quadro UL 3700 provavelmente exigiria tomada dedicada e eletricista em muitas casas. A [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) lançou seu programa de certificação em 8 de janeiro de 2026.',
         ],
         callouts: [
           { type: 'info', text: 'Informações gerais, não constituem aconselhamento elétrico. Peça a um eletricista qualificado que avalie seu circuito e siga as instruções do fabricante.' },
@@ -544,15 +546,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'A Energia Solar de Varanda É Legal Onde Você Mora?',
         content: [
           '**A legalidade, os limites de potência e o registro variam por país — e, nos EUA, por estado.** A PromptQuorum leu as fontes abaixo em 23 de dezembro de 2026 e não testou nenhum kit.',
-          'Alemanha: a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) indica equipamentos plug-in de até 2.000 Wp de painéis e 800 VA de inversor, registrados apenas no Marktstammdatenregister (MaStR), sem remuneração pela injeção. A [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) cita a norma de produto DIN VDE V 0126-95, publicada em dezembro de 2025, como base de segurança para a ligação a uma tomada doméstica.',
+          'Alemanha: a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) indica equipamentos plug-in de até 2.000 Wp de painéis e 800 VA de inversor, registrados apenas no Marktstammdatenregister (MaStR) e, no caso padrão, sem remuneração pela injeção (segundo a Bundesnetzagentur, com um medidor bidirecional é possível optar pela remuneração regular; sobre a EEG alterada, veja [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules)). A [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) cita a norma de produto DIN VDE V 0126-95, publicada em dezembro de 2025, como base de segurança para a ligação a uma tomada doméstica.',
           'EUA: a lei [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) de Utah, em vigor desde 7 de maio de 2025, define um dispositivo solar portátil de até 1.200 watts, certificado pela UL ou por laboratório equivalente, e o isenta de acordos de interconexão. A [National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy) informou em 7 de outubro de 2026 que outros nove estados aprovaram leis semelhantes; o acompanhamento linkado abaixo mostra a situação atual.',
-          'Japão: segundo a [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 de outubro de 2026), uma pesquisa do Governo Metropolitano de Tóquio diz que a solar doméstica deve ser ligada por fiação dedicada e que ligá-la à fiação interna sem consulta prévia viola a Lei de Negócios de Eletricidade. A PromptQuorum não conseguiu ler o PDF da pesquisa nem abrir o guia do METI (página não encontrada) e trata isso como um relato secundário.',
+          'Japão: segundo a [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 de outubro de 2026), uma pesquisa do Governo Metropolitano de Tóquio diz que a solar doméstica deve ser ligada por fiação dedicada e que ligá-la à fiação interna sem consulta prévia viola a Lei de Negócios de Eletricidade. A PromptQuorum leu o [relatório da pesquisa](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704) em 23 de dezembro de 2026: o resumo aponta como violação da Lei de Negócios de Eletricidade ligar à fiação interna sem consulta prévia. A PromptQuorum não conseguiu abrir o guia do METI (página não encontrada).',
         ],
         callouts: [
           { type: 'info', text: 'Informações gerais, não constituem aconselhamento jurídico. As regras mudam e os detalhes locais variam; confirme com a autoridade competente, a distribuidora ou um profissional qualificado antes de comprar ou conectar um sistema.' },
         ],
         links: [
           { url: '/pt/balcony-solar/is-balcony-solar-legal-country-guide', title: 'A Energia Solar de Varanda É Legal? Guia País a País', description: 'Rastreador completo do status legal em todos os principais mercados' },
+          { url: '/pt/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: 'Como a energia solar de varanda se tornou legal nos EUA', description: 'De Utah a Nova York: por que a legalização nos EUA demorou tanto' },
           { url: '/pt/balcony-solar/balkonkraftwerk-germany-rules', title: 'Regras do Balkonkraftwerk na Alemanha: O Guia Completo 2026', description: 'Limites, registro e normas em detalhe' },
           { url: '/pt/balcony-solar/plug-in-balcony-solar-uk-rules', title: 'Solar plug-in é legal no Reino Unido? Regras de 2026', description: 'As regras britânicas para kits plug-in' },
           { url: '/pt/balcony-solar/balcony-solar-japan-status-2027', title: 'A energia solar de varanda é legal no Japão? 2027', description: 'Situação da solar plug-in no Japão' },
@@ -565,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Um kit de varanda é uma compra menor do que um sistema de telhado, porque o equipamento é menor e não exige obra na cobertura; os números abaixo vêm de fontes citadas.** A economia depende do preço local da eletricidade, do sol que os painéis recebem e de quanto o seu consumo coincide com as horas de luz.',
           'Alemanha: a [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (página de 24 de julho de 2026) indica cerca de 200–300 € por um kit de dois módulos sem material de fixação, mais 50–100 € de fixação por módulo, e sem IVA para particulares. Para um painel de 400 W montado na vertical em uma varanda sul sem sombra, indica cerca de 280 kWh de produção por ano e cerca de 60 € de economia por ano a 30 centavos por kWh.',
-          'EUA: a [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página de 9 de novembro de 2026) situa um kit de 400–800 W entre 500 e 1.500 dólares e a economia em cerca de 13–50 dólares por mês, conforme o local e a tarifa. Preços em dólares americanos. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+          'EUA: a [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (página de 9 de novembro de 2026) situa um kit de 400–800 W entre 500 e 1.500 dólares e a economia, em geral, em cerca de 13–21 dólares por mês e até 50 dólares em estados com tarifas altas. Preços em dólares americanos. Os preços no Brasil podem variar conforme o fornecedor e os impostos aplicáveis; consulte lojas locais.',
         ],
         links: [
           { url: '/pt/balcony-solar/best-balcony-solar-kits-2026', title: 'Melhores Kits de Energia Solar de Varanda', description: 'Guia de compra atualizado com preços por categoria' },
@@ -576,10 +579,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas Frequentes',
         faqs: [
-          { q: 'Preciso de um eletricista para instalar energia solar de varanda?', a: 'Depende do país e do equipamento. A [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) recomenda que um eletricista verifique antes se o circuito está dimensionado e protegido para a injeção; se a instalação da casa atende aos requisitos e o equipamento atende à norma DIN VDE V 0126-95, um leigo pode depois colocá-lo em operação em uma tomada doméstica. Para sistemas americanos conforme a UL 3700, a MIT Technology Review cita a UL Solutions, que diz que um eletricista pode ser necessário para instalar uma tomada especial. Não é aconselhamento elétrico.' },
+          { q: 'Preciso de um eletricista para instalar energia solar de varanda?', a: 'Depende do país e do equipamento. A [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) recomenda que um eletricista verifique antes se o circuito está dimensionado e protegido para a injeção; se a instalação da casa atende aos requisitos e o equipamento atende à norma DIN VDE V 0126-95, um leigo pode depois colocá-lo em operação em uma tomada doméstica. Para sistemas americanos conforme a UL 3700, a MIT Technology Review informa que a UL Solutions vê como possível a necessidade de um eletricista para instalar uma tomada especial. Não é aconselhamento elétrico.' },
           { q: 'A energia solar de varanda pode alimentar todo o meu apartamento?', a: 'Não. Segundo a [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715), um painel de 400 W em uma varanda sul sem sombra produz cerca de 280 kWh por ano e reduz a compra da rede em cerca de 200 kWh; o kit não substitui o fornecimento de eletricidade, cobre uma parte.' },
           { q: 'Preciso de autorização do meu locador ou condomínio?', a: 'Na Alemanha, o [§ 554 BGB](https://www.gesetze-im-internet.de/bgb/__554.html) permite ao inquilino exigir que o locador autorize equipamentos solares plug-in, salvo se for desarrazoado para ele; segundo a Verbraucherzentrale, as comunidades de proprietários só podem recusar por esse motivo, e a fixação fora do apartamento exige o consentimento delas. Em outros lugares as regras variam conforme o prédio, o condomínio e a jurisdição; confira seu contrato e a lei local.' },
-          { q: 'O que acontece com o excedente de energia que meu painel gera?', a: 'Segundo a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), o excedente segue com regularidade para a rede, a menos que um dispositivo técnico o impeça, e pelas regras especiais alemãs é aceito sem pagamento (lido em 23 de dezembro de 2026). Um kit com bateria pode armazenar o excedente. As regras de injeção diferem por país.' },
+          { q: 'O que acontece com o excedente de energia que meu painel gera?', a: 'Segundo a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), o excedente segue com regularidade para a rede, a menos que um dispositivo técnico o impeça, e pelas regras especiais alemãs é aceito sem pagamento no caso padrão (lido em 23 de dezembro de 2026). Um kit com bateria pode armazenar o excedente. As regras de injeção diferem por país.' },
           { q: 'Energia solar de varanda é a mesma coisa que um gerador solar portátil?', a: 'Não. Um gerador solar portátil carrega uma bateria interna que você carrega e na qual liga os aparelhos diretamente. A solar de varanda injeta energia na fiação existente da casa por uma tomada de parede e não exige carregar uma bateria.' },
           { q: 'Quanto tempo dura um sistema de energia solar de varanda?', a: 'Os fabricantes informam prazos de garantia de painéis e inversores nas fichas técnicas; a PromptQuorum não leu uma fonte primária sobre a vida útil. Segundo a Verbraucherzentrale, módulos flexíveis e leves costumam durar um pouco menos que módulos com moldura; compare as garantias antes de comprar.' },
           { q: 'Posso levar meu sistema de energia solar de varanda quando eu me mudar?', a: 'Sim. Como o kit é ligado à tomada e não instalado em fiação fixa, a Verbraucherzentrale indica que ele pode ser desmontado e usado em outro lugar, por exemplo após uma mudança. Verifique se há obrigação de registro no novo endereço.' },
@@ -636,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'تُثبَّت على الدرابزين أو الجدار أو الواجهة أو حامل أرضي — دون سطح',
           'تتصل عبر قابس وعاكس دقيق؛ وتنصح VDE FNN (قُرئ في 23 ديسمبر 2026) بأن يفحص كهربائي الدارة',
-          'تخفّض جزءًا من الاستهلاك؛ وقد يتدفق الفائض إلى الشبكة دون مقابل وفق القواعد الألمانية (Bundesnetzagentur)',
+          'تخفّض جزءًا من الاستهلاك؛ وقد يتدفق الفائض إلى الشبكة دون مقابل في الحالة القياسية وفق القواعد الألمانية (Bundesnetzagentur)',
           'تُشترى وتُنقل معك؛ وفي ألمانيا لا يجوز للمؤجّر الرفض إلا إذا كان غير معقول (§ 554 BGB)',
           'ألمانيا: حتى 800 فولت-أمبير للعاكس و2000 واط ذروة للألواح، وتسجيل واحد (Bundesnetzagentur)',
         ],
@@ -662,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الطاقة الشمسية للشرفة مجموعة قابلة للتوصيل من لوح واحد إلى بضعة ألواح وعاكس دقيق، تخفّض استهلاك الأسرة من الكهرباء دون تركيب على السطح.',
           'تختلف عن الطاقة الشمسية على السطح في الحجم والملكية والتركيب: أنظمة السطح أكبر وغالبًا ما يركّبها محترفون، أما المجموعات القابلة للتوصيل فصغيرة وتُشترى مباشرة.',
           'تختلف الحدود القانونية حسب البلد، وفي الولايات المتحدة حسب الولاية: تذكر Bundesnetzagentur لألمانيا 800 فولت-أمبير للعاكس و2000 واط ذروة للألواح، ويحدد قانون HB 340 في يوتا 1200 واط (كلاهما قُرئ في 23 ديسمبر 2026). ليست استشارة قانونية.',
-          'تنصح VDE FNN بأن يفحص كهربائي الدارة قبل التوصيل، وتحذّر من التوصيل عبر مشترك متعدد المآخذ (خطر الحمل الزائد والحريق).',
+          'تنصح VDE FNN بأن يفحص كهربائي الدارة قبل التوصيل، وتنبّه إلى أنه لا يجوز أبدًا توصيل عدة أجهزة بمقبس منزلي واحد عبر مشترك متعدد المآخذ (خطر الحمل الزائد والحريق).',
           'تغطي المجموعة جزءًا من الاستهلاك الأساسي: تذكر Verbraucherzentrale (صفحة 24 يوليو 2026) نحو 280 كيلوواط-ساعة سنويًا للوح 400 واط مركّب عموديًا على شرفة جنوبية غير مظللة.',
           'يمكن نقل المجموعة، وفي ألمانيا لا يجوز للمؤجّر رفض طلب المستأجر إلا إذا كان غير معقول بالنسبة إليه (§ 554 BGB).',
         ],
@@ -685,7 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيف تعمل الطاقة الشمسية للشرفة؟',
         content: [
           '**تتدفق الطاقة عبر ثلاث خطوات: يلتقط اللوح ضوء الشمس، ويحوّله العاكس الدقيق (micro-inverter) إلى طاقة تيار متردد (AC) قابلة للاستخدام، وتتدفق هذه الطاقة إلى أسلاك منزلك عبر المقبس المتصل به.** لا حاجة لبطارية — يزوّد النظام ببساطة الطاقة لأي جهاز يسحب الكهرباء في منزلك في تلك اللحظة.',
-          'لا تعرف المجموعة أي جهاز يستهلك الطاقة: فالأجهزة العاملة تسحب منها أولًا، ويسجّل العداد كهرباء أقل من الشبكة. وإذا أنتجت المجموعة في تلك اللحظة أكثر مما يستهلكه المنزل، فقد يتدفق الفائض إلى الشبكة العامة: وفق [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) يحدث ذلك بانتظام ما لم يمنعه جهاز تقني، وبموجب القواعد الألمانية الخاصة يُقبل دون مقابل (قُرئ في 23 ديسمبر 2026). ويمكن لبطارية في المجموعة تخزين الفائض بدلًا من ذلك.',
+          'لا تعرف المجموعة أي جهاز يستهلك الطاقة: فالأجهزة العاملة تسحب منها أولًا، ويسجّل العداد كهرباء أقل من الشبكة. وإذا أنتجت المجموعة في تلك اللحظة أكثر مما يستهلكه المنزل، فقد يتدفق الفائض إلى الشبكة العامة: وفق [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) يحدث ذلك بانتظام ما لم يمنعه جهاز تقني، وبموجب القواعد الألمانية الخاصة يُقبل دون مقابل في الحالة القياسية (قُرئ في 23 ديسمبر 2026). ويمكن لبطارية في المجموعة تخزين الفائض بدلًا من ذلك.',
         ],
         numberedItems: [
           'يصل ضوء الشمس إلى اللوح (أو الألواح)، فيولّد كهرباء تيار مستمر (DC)',
@@ -694,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تسحب الأجهزة العاملة فعليًا من هذا الإمداد المحلي أولًا، ما يقلل السحب من الشبكة',
         ],
         callouts: [
-          { type: 'tip', text: 'ترسل عدة تطبيقات للعواكس الدقيقة بيانات الإنتاج إلى سحابة الشركة المصنّعة؛ وتوفر بعض الأجهزة أيضًا واجهة محلية تعمل مع Home Assistant. لم تختبر PromptQuorum أي جهاز لهذا الغرض. راجع [الطاقة الشمسية للشرفة دون سحابة](/ar/balcony-solar/home-assistant-balcony-solar-no-cloud) إذا كان إبقاء بيانات الإنتاج محليًا مهمًا لك.' },
+          { type: 'tip', text: 'قد ترسل بعض تطبيقات العواكس الدقيقة بيانات الإنتاج إلى سحابة الشركة المصنّعة؛ وتوفر بعض الأجهزة واجهة محلية لـ Home Assistant. راجع سياسة الخصوصية والتوثيق لدى كل شركة مصنّعة. لم تختبر PromptQuorum أي جهاز لهذا الغرض. راجع [الطاقة الشمسية للشرفة دون سحابة](/ar/balcony-solar/home-assistant-balcony-solar-no-cloud) إذا كان إبقاء بيانات الإنتاج محليًا مهمًا لك.' },
         ],
       },
       vsRooftop: {
@@ -707,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'العامل': 'التركيب', 'الشرفة': 'مجموعة بقابس؛ وتنصح VDE بفحص الدارة', 'السطح': 'مركّب ومعاملات وتقييم إنشائي (عادةً)' },
           { 'العامل': 'الحجم', 'الشرفة': 'ألمانيا: عاكس 800 فولت-أمبير وألواح 2000 واط', 'السطح': 'عدة كيلوواط بحجم يلائم المنزل كله' },
           { 'العامل': 'الملكية', 'الشرفة': 'تُشترى؛ قابلة للنقل', 'السطح': 'غالبًا بتمويل أو إيجار، مرتبطة بالعقار' },
-          { 'العامل': 'التفاعل مع الشبكة', 'الشرفة': 'الاستهلاك الذاتي أولًا؛ الفائض دون مقابل (DE)', 'السطح': 'الفائض غالبًا مدفوع أو يُحتسب رصيدًا' },
+          { 'العامل': 'التفاعل مع الشبكة', 'الشرفة': 'الاستهلاك الذاتي أولًا؛ DE: دون مقابل افتراضيًا', 'السطح': 'الفائض غالبًا مدفوع أو يُحتسب رصيدًا' },
           { 'العامل': 'الفئة المناسبة', 'الشرفة': 'المستأجرون وأصحاب الشقق دون وصول إلى السطح', 'السطح': 'أصحاب منازل لديهم وصول إلى السطح وخطط طويلة' },
         ],
         columns: ['العامل', 'الشرفة', 'السطح'],
@@ -733,9 +736,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: 'هل الطاقة الشمسية للشرفة آمنة وهل أحتاج إلى كهربائي؟',
         content: [
-          '**تعتمد السلامة على جهاز يطابق المعيار المطبَّق وعلى دارة تتحمل التغذية: تنصح [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) بأن يفحص كهربائي مدى ملاءمة الدارة، وبألا تُوصَّل الأجهزة القابلة للتوصيل عبر مشتركات متعددة المآخذ (قُرئ في 23 ديسمبر 2026).**',
+          '**تعتمد السلامة على جهاز يطابق المعيار المطبَّق وعلى دارة تتحمل التغذية: تنصح [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) بأن يفحص كهربائي مدى ملاءمة الدارة، وبألا تُوصَّل عدة أجهزة قابلة للتوصيل بمقبس منزلي واحد عبر مشترك متعدد المآخذ أبدًا (قُرئ في 23 ديسمبر 2026).**',
           'تذكر VDE FNN أن معيار المنتج DIN VDE V 0126-95 يسمح بالتوصيل بمقبس منزلي حتى 800 فولت-أمبير للعاكس و960 واط ذروة للألواح عند ضمان الحماية من اللمس ميكانيكيًا أو كهروميكانيكيًا، وأن ما يصل إلى 2000 واط ذروة يحتاج إلى مقبس طاقة خاص. وتذكر [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) أن المعيار ينطبق على الأجهزة دون تخزين.',
-          'الولايات المتحدة: تنقل [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (مايو 2026) عن جوزيف بابلو من UL Solutions ثلاثة مخاوف — حمل زائد على الدارة، ومآخذ خارجية من نوع GFCI، وسلامة اللمس — وقوله إن استيفاء إطار UL 3700 سيتطلب على الأرجح مأخذًا مخصصًا وكهربائيًا في كثير من المنازل. وأطلقت [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) برنامج الاعتماد في 8 يناير 2026.',
+          'الولايات المتحدة: تفيد [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (مايو 2026) بأن جوزيف بابلو من UL Solutions ذكر ثلاثة مخاوف — حمل زائد على الدارة، ومآخذ خارجية من نوع GFCI، وسلامة اللمس — وبأن استيفاء إطار UL 3700 سيتطلب على الأرجح مأخذًا مخصصًا وكهربائيًا في كثير من المنازل. وأطلقت [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) برنامج الاعتماد في 8 يناير 2026.',
         ],
         callouts: [
           { type: 'info', text: 'معلومات عامة وليست استشارة كهربائية. اطلب من كهربائي مؤهل تقييم دارتك واتبع تعليمات الشركة المصنّعة.' },
@@ -746,15 +749,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'هل الطاقة الشمسية للشرفة قانونية في مكان إقامتك؟',
         content: [
           '**تختلف المشروعية وحدود القدرة والتسجيل حسب البلد — وفي الولايات المتحدة حسب الولاية.** قرأت PromptQuorum المصادر المذكورة أدناه في 23 ديسمبر 2026 ولم تختبر أي مجموعة.',
-          'ألمانيا: تذكر [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) أجهزة قابلة للتوصيل بألواح حتى 2000 واط ذروة وعاكس حتى 800 فولت-أمبير، تُسجَّل في سجل بيانات السوق (MaStR) فقط ودون مقابل عن الفائض. وتذكر [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) المعيار DIN VDE V 0126-95 الذي صدر في ديسمبر 2025 أساسًا للسلامة عند التوصيل بمقبس منزلي.',
+          'ألمانيا: تذكر [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) أجهزة قابلة للتوصيل بألواح حتى 2000 واط ذروة وعاكس حتى 800 فولت-أمبير، تُسجَّل في سجل بيانات السوق (MaStR) فقط، ودون مقابل عن الفائض في الحالة القياسية (وتضيف Bundesnetzagentur أنه يمكن اختيار التعرفة العادية للتغذية مع عدّاد ثنائي الاتجاه؛ وللقانون EEG المعدَّل راجع [قواعد Balkonkraftwerk في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules)). وتذكر [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) المعيار DIN VDE V 0126-95 الذي صدر في ديسمبر 2025 أساسًا للسلامة عند التوصيل بمقبس منزلي.',
           'الولايات المتحدة: يعرّف قانون [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) في يوتا، النافذ منذ 7 مايو 2025، جهازًا شمسيًا محمولًا حتى 1200 واط معتمدًا من UL أو مختبر معادل، ويعفيه من اتفاقيات الربط بالشبكة. وأفادت [National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy) في 7 أكتوبر 2026 بأن تسع ولايات أخرى أقرت قوانين مشابهة؛ ويعرض المتتبّع المرتبط أدناه الوضع الحالي.',
-          'اليابان: وفق [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 أكتوبر 2026) تذكر دراسة مسحية لحكومة طوكيو الحضرية أن الطاقة الشمسية المنزلية تُوصَّل بتمديد مخصص، وأن التوصيل بالتمديدات الداخلية دون استشارة مسبقة يخالف قانون أعمال الكهرباء. لم تتمكن PromptQuorum من قراءة ملف PDF للدراسة ولا من فتح دليل وزارة METI (الصفحة غير موجودة)، لذا تعامل هذا الأمر كتقرير ثانوي.',
+          'اليابان: وفق [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 أكتوبر 2026) تذكر دراسة مسحية لحكومة طوكيو الحضرية أن الطاقة الشمسية المنزلية تُوصَّل بتمديد مخصص، وأن التوصيل بالتمديدات الداخلية دون استشارة مسبقة يخالف قانون أعمال الكهرباء. قرأت PromptQuorum [تقرير الدراسة](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704) نفسه في 23 ديسمبر 2026، ويذكر ملخصه أن التوصيل بالتمديدات الداخلية دون استشارة مسبقة يخالف قانون أعمال الكهرباء. ولم تتمكن PromptQuorum من فتح دليل وزارة METI (الصفحة غير موجودة).',
         ],
         callouts: [
           { type: 'info', text: 'معلومات عامة وليست استشارة قانونية. القواعد تتغيّر والتفاصيل المحلية تختلف؛ تأكد من الجهة المختصة أو مشغّل الشبكة أو مختص مؤهل قبل شراء أي نظام أو توصيله.' },
         ],
         links: [
           { url: '/ar/balcony-solar/is-balcony-solar-legal-country-guide', title: 'هل الطاقة الشمسية للشرفة قانونية؟ دليل حسب كل دولة', description: 'متتبّع كامل للوضع القانوني في كل الأسواق الرئيسية' },
+          { url: '/ar/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: 'كيف أصبحت الطاقة الشمسية للشرفات قانونية في الولايات المتحدة', description: 'من يوتا إلى نيويورك: لماذا استغرق تقنين الطاقة الشمسية للشرفات في الولايات المتحدة وقتًا طويلًا' },
           { url: '/ar/balcony-solar/balkonkraftwerk-germany-rules', title: 'قواعد Balkonkraftwerk في ألمانيا: الدليل الكامل 2026', description: 'الحدود والتسجيل والمعايير بالتفصيل' },
           { url: '/ar/balcony-solar/plug-in-balcony-solar-uk-rules', title: 'هل الطاقة الشمسية بالقابس قانونية في بريطانيا؟ قواعد 2026', description: 'القواعد البريطانية للمجموعات القابلة للتوصيل' },
           { url: '/ar/balcony-solar/balcony-solar-japan-status-2027', title: 'هل الطاقة الشمسية للشرفات قانونية في اليابان؟ 2027', description: 'وضع الطاقة الشمسية القابلة للتوصيل في اليابان' },
@@ -767,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**تمثل مجموعة الشرفة شراءً أصغر من نظام السطح لأن العتاد أصغر ولا يتطلب أعمالًا على السطح؛ والأرقام أدناه من مصادر مسماة.** يعتمد التوفير على سعر الكهرباء المحلي وكمية الشمس التي تصل الألواح ومدى توافق استهلاكك مع ساعات النهار.',
           'ألمانيا: تذكر [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (صفحة 24 يوليو 2026) نحو 200–300 يورو لمجموعة من وحدتين دون مواد التثبيت، مع 50–100 يورو للتثبيت لكل وحدة، ودون ضريبة قيمة مضافة للمشترين الأفراد. وللوح 400 واط مركّب عموديًا على شرفة جنوبية غير مظللة تذكر نحو 280 كيلوواط-ساعة إنتاجًا سنويًا ونحو 60 يورو توفيرًا سنويًا بسعر 30 سنتًا للكيلوواط-ساعة.',
-          'الولايات المتحدة: تضع [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (صفحة 9 نوفمبر 2026) مجموعة 400–800 واط بين 500 و1500 دولار والتوفير بنحو 13–50 دولارًا شهريًا حسب الموقع وتعرفة الكهرباء.',
+          'الولايات المتحدة: تضع [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (صفحة 9 نوفمبر 2026) مجموعة 400–800 واط بين 500 و1500 دولار والتوفير عادةً بنحو 13–21 دولارًا شهريًا وحتى 50 دولارًا في الولايات ذات التعرفة المرتفعة.',
         ],
         links: [
           { url: '/ar/balcony-solar/best-balcony-solar-kits-2026', title: 'أفضل أطقم الطاقة الشمسية للشرفة', description: 'دليل شراء محدث مع الأسعار حسب الفئة' },
@@ -778,10 +782,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'هل أحتاج إلى كهربائي لتركيب الطاقة الشمسية للشرفة؟', a: 'يعتمد ذلك على البلد والجهاز. تنصح [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) بأن يتحقق كهربائي أولًا من أن الدارة مناسبة الحجم ومحمية للتغذية؛ وإذا استوفت التمديدات المنزلية المتطلبات وطابق الجهاز DIN VDE V 0126-95 فيمكن لغير المختص تشغيله عبر مقبس منزلي. وللأنظمة الأمريكية وفق UL 3700 تنقل MIT Technology Review عن UL Solutions أن كهربائيًا قد يلزم لتركيب مأخذ خاص. ليست استشارة كهربائية.' },
+          { q: 'هل أحتاج إلى كهربائي لتركيب الطاقة الشمسية للشرفة؟', a: 'يعتمد ذلك على البلد والجهاز. تنصح [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) بأن يتحقق كهربائي أولًا من أن الدارة مناسبة الحجم ومحمية للتغذية؛ وإذا استوفت التمديدات المنزلية المتطلبات وطابق الجهاز DIN VDE V 0126-95 فيمكن لغير المختص تشغيله عبر مقبس منزلي. وللأنظمة الأمريكية وفق UL 3700 تفيد MIT Technology Review بأن UL Solutions ترى أن كهربائيًا قد يلزم لتركيب مأخذ خاص. ليست استشارة كهربائية.' },
           { q: 'هل يمكن للطاقة الشمسية للشرفة تشغيل شقتي بالكامل؟', a: 'لا. وفق [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) ينتج لوح 400 واط على شرفة جنوبية غير مظللة نحو 280 كيلوواط-ساعة سنويًا ويقلل الشراء من الشبكة بنحو 200 كيلوواط-ساعة؛ فالمجموعة لا تحل محل إمداد الكهرباء بل تغطي جزءًا منه.' },
           { q: 'هل أحتاج إلى إذن من المالك أو اتحاد الملاك؟', a: 'في ألمانيا يتيح [§ 554 BGB](https://www.gesetze-im-internet.de/bgb/__554.html) للمستأجر أن يطلب من المؤجّر السماح بأجهزة الطاقة الشمسية القابلة للتوصيل ما لم يكن ذلك غير معقول بالنسبة إليه؛ وتذكر Verbraucherzentrale أن جمعيات الملاك لا يجوز لها الرفض إلا لهذا السبب، وأن التركيب خارج الشقة يحتاج إلى موافقتها. وفي أماكن أخرى تختلف القواعد حسب المبنى والجمعية والولاية القضائية؛ راجع عقد الإيجار والقانون المحلي.' },
-          { q: 'ماذا يحدث للطاقة الزائدة التي يولّدها لوحي؟', a: 'وفق [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) يتدفق الفائض بانتظام إلى الشبكة ما لم يمنعه جهاز تقني، وبموجب القواعد الألمانية الخاصة يُقبل دون مقابل (قُرئ في 23 ديسمبر 2026). ويمكن لمجموعة مزوّدة ببطارية تخزين الفائض بدلًا من ذلك. وتختلف قواعد التغذية حسب البلد.' },
+          { q: 'ماذا يحدث للطاقة الزائدة التي يولّدها لوحي؟', a: 'وفق [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) يتدفق الفائض بانتظام إلى الشبكة ما لم يمنعه جهاز تقني، وبموجب القواعد الألمانية الخاصة يُقبل دون مقابل في الحالة القياسية (قُرئ في 23 ديسمبر 2026). ويمكن لمجموعة مزوّدة ببطارية تخزين الفائض بدلًا من ذلك. وتختلف قواعد التغذية حسب البلد.' },
           { q: 'هل الطاقة الشمسية للشرفة هي نفسها المولد الشمسي المحمول؟', a: 'لا. المولد الشمسي المحمول يشحن بطارية داخلية تحملها وتصل بها الأجهزة مباشرة. أما الطاقة الشمسية للشرفة فتغذّي تمديدات منزلك القائمة عبر مقبس جداري ولا تتطلب حمل بطارية.' },
           { q: 'كم تدوم صلاحية نظام الطاقة الشمسية للشرفة؟', a: 'تذكر الشركات المصنّعة فترات الضمان للألواح والعواكس في أوراق البيانات، ولم تقرأ PromptQuorum مصدرًا أوليًا عن العمر الافتراضي. وتذكر Verbraucherzentrale أن الوحدات المرنة الخفيفة تدوم عادة أقل قليلًا من الوحدات ذات الإطار؛ قارن شروط الضمان قبل الشراء.' },
           { q: 'هل يمكنني أخذ نظام الطاقة الشمسية للشرفة معي عند الانتقال؟', a: 'نعم. لأن المجموعة تُوصَّل بقابس ولا تُمدَّد بسلك ثابت، تذكر Verbraucherzentrale أنه يمكن فكّها واستخدامها في مكان آخر، مثلًا بعد الانتقال. تحقق من أي التزام بالتسجيل في العنوان الجديد.' },
@@ -838,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '手すり・壁・外壁・地面置きの架台に設置でき、屋根は不要',
           'プラグとマイクロインバーターで接続。VDE FNN(2026年12月23日に読み取った)は電気技術者による回路確認を勧めている',
-          '使用量の一部を減らす。余剰は系統に流れ得るが、ドイツの特例では無償(Bundesnetzagentur)',
+          '使用量の一部を減らす。余剰は系統に流れ得るが、ドイツの特例では標準的な場合は無償(Bundesnetzagentur)',
           '購入して持ち運べる。ドイツでは家主は不合理な場合に限り拒否できる(BGB第554条)',
           'ドイツ:インバーター出力800VAまで、パネル2,000Wpまで、登録は1回(Bundesnetzagentur)',
         ],
@@ -864,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'バルコニーソーラーは、1枚から数枚のパネルとマイクロインバーターで構成するプラグイン式キットで、屋根への設置なしに家庭の電力使用量を減らします。',
           '屋根置きソーラーとは規模・所有形態・設置方法が異なります。屋根置きは大型で通常は専門業者が設置し、プラグイン式は小型で購入して使います。',
           '法的な上限は国ごとに、米国では州ごとに異なります。Bundesnetzagentur(2026年12月23日に読み取った)はドイツについてインバーター出力800VA・パネル2,000Wpとし、ユタ州のHB 340は1,200ワットと定めています。法的助言ではありません。',
-          'VDE FNNは、接続前に電気技術者が回路を確認することを勧め、テーブルタップ経由の接続は過負荷・火災のリスクがあるとしています。',
+          'VDE FNNは、接続前に電気技術者が回路を確認することを勧め、複数の機器を分配用テーブルタップ経由で1つの家庭用コンセントにつなぐことは決してしないよう求めています(過負荷・火災のリスク)。',
           'キットが減らすのは基本的な使用量の一部です。Verbraucherzentrale(2026年7月24日付ページ)は、影のない南向きバルコニーに垂直設置した400Wパネルで年約280kWhとしています。',
           'キットは持ち運べます。ドイツでは、家主にとって不合理でない限り、借主のプラグイン式ソーラーの申請を拒否できません(BGB第554条)。',
         ],
@@ -887,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'バルコニーソーラーはどのように機能するか',
         content: [
           '**電力は3つのステップで流れます。パネルが太陽光を受け取り、マイクロインバーターがそれを使用可能な交流電力に変換し、その電力が差し込まれたコンセントを通じて家庭の配線に供給されます。**バッテリーは必須ではありません。システムはその瞬間に家庭内で電力を使用している機器へ単純に電力を供給します。',
-          'キットはどの機器が電気を使うかを区別しません。稼働中の機器がまずその電力を使い、メーターが数える系統の電力は少なくなります。その瞬間に家庭の使用量より多く発電すると、余剰は公共の系統に流れ得ます。[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)によると、技術的に防ぐ装置がない限り定期的に起こり、ドイツの特例では無償で受け入れられます(2026年12月23日に読み取った)。キットに蓄電池があれば余剰をためることもできます。',
+          'キットはどの機器が電気を使うかを区別しません。稼働中の機器がまずその電力を使い、メーターが数える系統の電力は少なくなります。その瞬間に家庭の使用量より多く発電すると、余剰は公共の系統に流れ得ます。[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)によると、技術的に防ぐ装置がない限り定期的に起こり、ドイツの特例では標準的な場合は無償で受け入れられます(2026年12月23日に読み取った)。キットに蓄電池があれば余剰をためることもできます。',
         ],
         numberedItems: [
           '太陽光がパネルに当たり、直流(DC)電力を生成する',
@@ -896,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '実際に稼働している家電がまずその地域供給から電力を取り、電力網からの購入量が減る',
         ],
         callouts: [
-          { type: 'tip', text: 'マイクロインバーターの多くのアプリは、発電データをメーカーのクラウドに送ります。機種によってはHome Assistantと連携するローカル用インターフェースもあります。PromptQuorumはこの点でどの機器も試験していません。発電データをローカルに置きたい場合は[クラウドなしのバルコニーソーラー](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud)を参照してください。' },
+          { type: 'tip', text: 'マイクロインバーターのアプリには、発電データをメーカーのクラウドに送るものがある場合があります。機種によってはHome Assistantと連携するローカル用インターフェースもあります。各メーカーのプライバシーポリシーと資料を確認してください。PromptQuorumはこの点でどの機器も試験していません。発電データをローカルに置きたい場合は[クラウドなしのバルコニーソーラー](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud)を参照してください。' },
         ],
       },
       vsRooftop: {
@@ -909,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '要素': '設置', 'バルコニー': 'プラグイン式。VDEは回路確認を勧める', '屋根': '施工業者・許可・構造確認(一般的)' },
           { '要素': '規模', 'バルコニー': 'ドイツ:インバーター800VA、パネル2,000Wp', '屋根': '数kW、家全体の使用量に合わせた規模' },
           { '要素': '所有形態', 'バルコニー': '購入して所有。持ち運べる', '屋根': 'ローンやリースが多く、建物に固定' },
-          { '要素': '電力網との関係', 'バルコニー': '自家消費が先。余剰は無償(ドイツ)', '屋根': '余剰は買取や相殺の対象になることが多い' },
+          { '要素': '電力網との関係', 'バルコニー': '自家消費が先。余剰はドイツでは標準で無償', '屋根': '余剰は買取や相殺の対象になることが多い' },
           { '要素': '向いている人', 'バルコニー': '賃貸居住者、マンション所有者、屋根にアクセスできない世帯', '屋根': '屋根にアクセスでき長期居住予定の持ち家世帯' },
         ],
         columns: ['要素', 'バルコニー', '屋根'],
@@ -935,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: 'バルコニーソーラーは安全ですか?電気工事士は必要ですか?',
         content: [
-          '**安全性は、適用規格に適合した機器と、逆潮流に耐えられる回路にかかっています。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)は、既存の回路が適しているか電気技術者が確認すること、プラグイン式機器をテーブルタップ経由で接続しないことを勧めています(2026年12月23日に読み取った)。**',
+          '**安全性は、適用規格に適合した機器と、逆潮流に耐えられる回路にかかっています。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)は、既存の回路が適しているか電気技術者が確認すること、複数のプラグイン式機器を分配用テーブルタップ経由で1つの家庭用コンセントに接続しないことを求めています(2026年12月23日に読み取った)。**',
           'VDE FNNによると、製品規格DIN VDE V 0126-95は、接触保護が機械的または電気機械的に確保されている場合に、インバーター出力800VA・パネル960Wpまでの家庭用コンセント接続を認めており、2,000Wpまでは専用のエネルギー用コンセントが必要です。[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)によると、この規格は蓄電池なしの機器に適用されます。',
           '米国:[MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/)(2026年5月)は、UL SolutionsのJoseph Bablo氏が回路の過負荷、屋外GFCIコンセント、接触安全の3点を挙げ、UL 3700の枠組みを満たすには多くの住宅で専用コンセントと電気工事士が必要になりそうだと述べたと伝えています。[UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)は2026年1月8日に認証プログラムを開始しました。',
         ],
@@ -948,15 +952,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'お住まいの地域でバルコニーソーラーは合法か',
         content: [
           '**合法性・出力上限・登録の要否は国ごとに、米国では州ごとに異なります。** PromptQuorumは下記の情報源を2026年12月23日に読み取り、どのキットも試験していません。',
-          'ドイツ:[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)は、パネル2,000Wpまで・インバーター出力800VAまでのプラグイン式機器を、ドイツの登録簿MaStRのみに登録し、売電の対価は受け取れないとしています。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)は、2025年12月に公表された製品規格DIN VDE V 0126-95を、家庭用コンセントへの接続の安全基準としています。',
+          'ドイツ:[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)は、パネル2,000Wpまで・インバーター出力800VAまでのプラグイン式機器を、ドイツの登録簿MaStRのみに登録し、標準の場合は売電の対価(固定価格買取)は受け取れないとしています(Bundesnetzagenturは双方向メーターがあれば通常の買取を選べるとも述べています。改正EEGについては[ドイツのBalkonkraftwerkルール](/ja/balcony-solar/balkonkraftwerk-germany-rules)を参照)。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)は、2025年12月に公表された製品規格DIN VDE V 0126-95を、家庭用コンセントへの接続の安全基準としています。',
           '米国:ユタ州の[HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf)(2025年5月7日施行)は、ULまたは同等の試験機関が認証した最大1,200ワットの可搬型太陽光発電装置を定め、系統連系契約を不要としています。[National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy)は2026年10月7日、さらに9州が同様の法律を成立させたと報じました。最新の状況は下記のトラッカーを参照してください。',
-          '日本:[Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026年10月27日)によると、東京都の調査は、家庭用太陽光は専用の配線で接続するものであり、事前相談なしに屋内配線へ接続することは電気事業法に抵触するとしています。PromptQuorumは調査のPDFを読めず、経済産業省(METI)のガイドも開けなかった(ページが見つからない)ため、二次情報として扱っています。',
+          '日本:[Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026年10月27日)によると、東京都の調査は、家庭用太陽光は専用の配線で接続するものであり、事前相談なしに屋内配線へ接続することは電気事業法に抵触するとしています。PromptQuorumは2026年12月23日に[調査報告書](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)そのものを読み、その「まとめ」が事前協議なく屋内配線に接続した場合を電気事業法違反としていることを読み取りました。経済産業省(METI)のガイドは開けませんでした(ページが見つからない)。',
         ],
         callouts: [
           { type: 'info', text: '一般的な情報であり、法的助言ではありません。ルールは変わり、地域ごとに細部も異なります。システムの購入や接続の前に、所管機関、系統事業者、または資格のある専門家に確認してください。' },
         ],
         links: [
           { url: '/ja/balcony-solar/is-balcony-solar-legal-country-guide', title: 'バルコニーソーラーは合法か?国別ガイド', description: '主要市場すべての法的状況を網羅した完全トラッカー' },
+          { url: '/ja/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: 'バルコニーソーラーが米国で合法になるまで', description: 'ユタ州からニューヨーク州まで、米国での合法化に時間がかかった理由' },
           { url: '/ja/balcony-solar/balkonkraftwerk-germany-rules', title: 'ドイツのBalkonkraftwerkルール：2026年完全ガイド', description: '上限・登録・規格の詳細' },
           { url: '/ja/balcony-solar/plug-in-balcony-solar-uk-rules', title: '英国でプラグインソーラーは合法？2026年のルール', description: '英国のプラグイン式ソーラーの規則' },
           { url: '/ja/balcony-solar/balcony-solar-japan-status-2027', title: '日本でバルコニーソーラーは合法?2027年ステータスレポート', description: '日本のプラグイン式ソーラーの現状' },
@@ -969,8 +974,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**バルコニー用キットは、機器が小さく屋根工事も不要なため、屋根置きシステムより購入規模が小さくなります。以下の数字は出典を明記した情報です。** 節約額は、地域の電気料金、パネルが受ける日照、使用が日中にどれだけ重なるかで変わります。',
           'ドイツ:[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)(2026年7月24日付ページ)は、取り付け材を除く2枚組キットを約200〜300ユーロ、取り付けにモジュール1枚あたり50〜100ユーロ、個人購入者には付加価値税なしとしています。影のない南向きバルコニーに垂直設置した400Wパネルで、年約280kWhの発電、1kWhあたり30セントで年約60ユーロの節約としています。',
-          '米国:[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026年11月9日付ページ)は、400〜800Wのキットを500〜1,500ドル、節約額を月約13〜50ドル(地域と電気料金による)としています。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
-          '日本の例:[Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026年10月27日)によると、東京都の試算では南向きに230Wクラスのパネル1枚(蓄電池なし)を設置した場合、設置費用は約21.7万円、電気代のメリットは年約7,500円、元が取れるまで29年です。PromptQuorumは都の資料そのものを読めていないため、二次情報として扱っています。',
+          '米国:[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026年11月9日付ページ)は、400〜800Wのキットを500〜1,500ドル、節約額を通常は月約13〜21ドル、電気料金の高い州では最大50ドルとしています。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
+          '日本の例:[Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026年10月27日)によると、東京都の試算では南向きに230Wクラスのパネル1枚(蓄電池なし)を設置した場合、設置費用は約21.7万円と伝えています。PromptQuorumが2026年12月23日に東京都の[調査報告書](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)を読んだところ、同じ条件(230Wパネル1枚・蓄電池なし、設置費用217,340円)の試算は、南・東・西向き、傾斜60〜90度の12パターンで年間メリット額が4,202〜7,458円、回収年数が29.2〜51.8年でした。年約7,500円・約29年は、そのうち最も有利な南向き60度のパターンです(詳しくは[日本のバルコニーソーラーの現状](/ja/balcony-solar/balcony-solar-japan-status-2027)を参照)。',
         ],
         links: [
           { url: '/ja/balcony-solar/best-balcony-solar-kits-2026', title: 'おすすめのバルコニーソーラーキット', description: 'カテゴリー別価格を含む最新の購入ガイド' },
@@ -984,7 +989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'バルコニーソーラーの設置に電気工事士は必要ですか?', a: '国と機器によって異なります。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)は、まず電気技術者が回路が逆潮流に適した容量と保護になっているか確認することを勧めています。住宅の設備が要件を満たし、機器がDIN VDE V 0126-95に適合していれば、その後は一般の人が家庭用コンセントで運転開始できるとしています。UL 3700に基づく米国のシステムについては、MIT Technology ReviewがUL Solutionsの発言として、専用コンセントの取り付けに電気工事士が必要になる場合があると伝えています。電気工事の助言ではありません。' },
           { q: 'バルコニーソーラーでマンション全体に電力を供給できますか?', a: 'いいえ。[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)によると、影のない南向きバルコニーの400Wパネルは年約280kWhを発電し、系統からの購入を約200kWh減らします。キットは電力供給の代わりではなく、一部をまかなうものです。' },
           { q: '大家や管理組合の許可は必要ですか?', a: 'ドイツでは[BGB第554条](https://www.gesetze-im-internet.de/bgb/__554.html)により、借主は、家主にとって不合理でない限り、プラグイン式ソーラー機器を認めるよう求められます。Verbraucherzentrale によると、区分所有者の管理組合も同じ理由でのみ拒否でき、住戸の外への取り付けには同意が必要です。他の国では建物・管理組合・法域によって異なるため、賃貸契約と現地の法令を確認してください。' },
-          { q: 'パネルが発電した余剰電力はどうなりますか?', a: '[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)によると、技術的に防ぐ装置がない限り余剰は定期的に系統へ流れ、ドイツの特例では無償で受け入れられます(2026年12月23日に読み取った)。蓄電池付きのキットなら余剰をためることもできます。逆潮流のルールは国によって異なります。' },
+          { q: 'パネルが発電した余剰電力はどうなりますか?', a: '[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)によると、技術的に防ぐ装置がない限り余剰は定期的に系統へ流れ、ドイツの特例では標準的な場合は無償で受け入れられます(2026年12月23日に読み取った)。蓄電池付きのキットなら余剰をためることもできます。逆潮流のルールは国によって異なります。' },
           { q: 'バルコニーソーラーは携帯型ソーラー発電機と同じですか?', a: 'いいえ。携帯型ソーラー発電機は内蔵バッテリーを充電し、持ち運んで機器を直接つなぎます。バルコニーソーラーは壁のコンセントを通じて家の既存配線に給電するため、バッテリーを持ち運ぶ必要はありません。' },
           { q: 'バルコニーソーラーシステムはどのくらい長持ちしますか?', a: 'メーカーはパネルとインバーターの保証期間をデータシートに記載しています。PromptQuorumは寿命についての一次情報を読んでいません。Verbraucherzentrale によると、薄型のフレキシブルモジュールは、フレーム付きモジュールより寿命がやや短い傾向があります。購入前に保証条件を比較してください。' },
           { q: '引っ越しの際にバルコニーソーラーシステムを持って行けますか?', a: 'はい。キットはプラグで接続し配線工事をしないため、Verbraucherzentrale によると、取り外して別の場所で使えます(例:引っ越し後)。新しい住所での登録義務を確認してください。' },
@@ -1001,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'バルコニーソーラー(バルコニー発電所)は、小型パネルとマイクロインバーターを家庭の回路に接続するプラグイン式キットで、屋根は不要です。ルールと安全要件は国により異なります。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       url: 'https://www.promptquorum.com/ja/balcony-solar/what-is-balcony-solar',
       speakable: {
         '@type': 'SpeakableSpecification',
@@ -1035,7 +1040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '安装在栏杆、墙面、外墙或地面支架上,无需屋顶',
           '通过插头和微型逆变器连接;VDE FNN(读取于2026年12月23日)建议由电工检查回路',
-          '抵消一部分用电;余电可能流入电网,按德国特别规则无偿(Bundesnetzagentur)',
+          '抵消一部分用电;余电可能流入电网,按德国特别规则在标准情形下无偿(Bundesnetzagentur)',
           '购买后可带走;在德国,房东仅在不合理时才可拒绝(BGB第554条)',
           '德国:逆变器最高800 VA、光伏板最高2000 Wp,仅需一次登记(Bundesnetzagentur)',
         ],
@@ -1061,7 +1066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '阳台光伏是由一到数块光伏板和微型逆变器组成的插电式套件,无需屋顶安装即可减少家庭用电。',
           '它与屋顶光伏在规模、所有权和安装方式上不同:屋顶系统更大,通常由专业人员安装;插电式套件体积小,直接购买即可使用。',
           '法律限制因国家而异,在美国因州而异:Bundesnetzagentur 给出的德国限值为逆变器800 VA、光伏板2000 Wp,犹他州 HB 340 规定为1200瓦(均读取于2026年12月23日)。不构成法律建议。',
-          'VDE FNN 建议接入前由电工检查回路,并提醒不要通过多孔插线板连接(过载和火灾风险)。',
+          'VDE FNN 建议接入前由电工检查回路,并提醒绝不要通过多孔分线插座把多套设备连接到同一个家用插座(过载和火灾风险)。',
           '套件抵消的是一部分基础用电:Verbraucherzentrale(2026年7月24日页面)给出的数据是,400 W 光伏板垂直安装在无遮挡的朝南阳台上,每年约280 kWh。',
           '套件可以带走;在德国,房东仅在对其不合理时才可拒绝租户的插电式光伏申请(BGB第554条)。',
         ],
@@ -1084,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '阳台光伏如何工作?',
         content: [
           '**电力经过三个步骤:太阳能板捕获阳光,微型逆变器将其转换为可用的交流电,这些电力通过插座接入家中电路。**该系统不需要电池——它只是把电力提供给当下家中正在用电的任何设备。',
-          '套件并不知道哪台设备在用电:运行中的设备会先使用它的电力,电表计量的电网用电随之减少。如果此刻套件发电量超过家中用电,余电可能流入公共电网:据 [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html),除非有技术手段阻止,否则这种情况经常发生,按德国特别规则余电被无偿接收(读取于2026年12月23日)。套件中的电池可以改为存储余电。',
+          '套件并不知道哪台设备在用电:运行中的设备会先使用它的电力,电表计量的电网用电随之减少。如果此刻套件发电量超过家中用电,余电可能流入公共电网:据 [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html),除非有技术手段阻止,否则这种情况经常发生,按德国特别规则在标准情形下余电被无偿接收(读取于2026年12月23日)。套件中的电池可以改为存储余电。',
         ],
         numberedItems: [
           '阳光照射到太阳能板上,产生直流电(DC)',
@@ -1093,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '正在运行的电器优先从这部分本地供电中取电,从而减少电网购电量',
         ],
         callouts: [
-          { type: 'tip', text: '许多微型逆变器的应用会把发电数据上传到制造商的云端;部分硬件还提供可与 Home Assistant 配合的本地接口。PromptQuorum 未就此测试任何设备。如果你希望发电数据留在本地,请参阅[无云阳台光伏](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud)。' },
+          { type: 'tip', text: '部分微型逆变器的应用可能会把发电数据上传到制造商的云端;部分硬件提供可与 Home Assistant 配合的本地接口。请查看各制造商的隐私政策和文档。PromptQuorum 未就此测试任何设备。如果你希望发电数据留在本地,请参阅[无云阳台光伏](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud)。' },
         ],
       },
       vsRooftop: {
@@ -1106,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '比较项': '安装', '阳台': '插电式套件;VDE 建议检查回路', '屋顶': '安装商、许可、结构评估(通常)' },
           { '比较项': '规模', '阳台': '德国:逆变器800 VA,光伏板2000 Wp', '屋顶': '数千瓦,按全屋用电规模配置' },
           { '比较项': '所有权', '阳台': '购买后拥有;可带走', '屋顶': '常为融资或租赁,与房产绑定' },
-          { '比较项': '与电网的关系', '阳台': '先自用;余电无偿(德国)', '屋顶': '余电常有付费或抵扣' },
+          { '比较项': '与电网的关系', '阳台': '先自用;德国标准情形下余电无偿', '屋顶': '余电常有付费或抵扣' },
           { '比较项': '适合人群', '阳台': '租房者、公寓业主、无法接触屋顶的家庭', '屋顶': '有屋顶使用权且计划长期居住的业主' },
         ],
         columns: ['比较项', '阳台', '屋顶'],
@@ -1132,9 +1137,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: '阳台光伏安全吗?需要电工吗?',
         content: [
-          '**安全取决于符合适用标准的设备,以及能承受反向送电的回路:[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)建议由电工检查现有回路是否适合,并建议不要通过多孔插线板连接插电式设备(读取于2026年12月23日)。**',
+          '**安全取决于符合适用标准的设备,以及能承受反向送电的回路:[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)建议由电工检查现有回路是否适合,并指出绝不应通过多孔分线插座把多套插电式设备连接到同一个家用插座(读取于2026年12月23日)。**',
           'VDE FNN 称,产品标准 DIN VDE V 0126-95 在机械或机电方式保证触电防护的前提下,允许通过家用插座接入,逆变器最高800 VA、光伏板最高960 Wp;最高2000 Wp 需要专用能源插座。据 [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715),该标准适用于不带储能的设备。',
-          '美国:[MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/)(2026年5月)引述 UL Solutions 的 Joseph Bablo 提出三点担忧——回路过载、室外 GFCI 插座和触电安全——并称要满足 UL 3700 框架,许多住宅可能需要专用插座和电工。[UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)于2026年1月8日推出认证计划。',
+          '美国:[MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/)(2026年5月)报道称 UL Solutions 的 Joseph Bablo 提出了三点担忧——回路过载、室外 GFCI 插座和触电安全——并称要满足 UL 3700 框架,许多住宅可能需要专用插座和电工。[UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)于2026年1月8日推出认证计划。',
         ],
         callouts: [
           { type: 'info', text: '仅为一般性信息,不构成电气专业建议。请让具备资质的电工评估你的回路,并遵循制造商说明。' },
@@ -1145,15 +1150,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '在你所在地区,阳台光伏是否合法?',
         content: [
           '**合法性、功率限制和登记要求因国家而异,在美国因州而异。** PromptQuorum 于2026年12月23日读取了下列来源,未测试任何套件。',
-          '德国:[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)给出的插电式设备限值为光伏板最高2000 Wp、逆变器最高800 VA,仅需在市场主数据登记册(MaStR)登记,无上网补偿。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)将2025年12月发布的产品标准 DIN VDE V 0126-95 列为通过家用插座接入的安全依据。',
+          '德国:[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)给出的插电式设备限值为光伏板最高2000 Wp、逆变器最高800 VA,仅需在市场主数据登记册(MaStR)登记,标准情形下无上网补偿(Bundesnetzagentur 还称,有双向电表时可改选常规上网补偿;修订后的 EEG 见[德国Balkonkraftwerk规定](/zh/balcony-solar/balkonkraftwerk-germany-rules))。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)将2025年12月发布的产品标准 DIN VDE V 0126-95 列为通过家用插座接入的安全依据。',
           '美国:犹他州的 [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf)(2025年5月7日生效)定义了最高1200瓦、经 UL 或同等实验室认证的便携式光伏发电装置,并免除其并网协议。[National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy)于2026年10月7日报道,另有九个州通过了类似法律;最新情况见下方链接的各州追踪页。',
-          '日本:据 [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026年10月27日),东京都的一项调查称,家用光伏应通过专用线路接入,未经事先咨询就接入室内布线违反《电气事业法》。PromptQuorum 无法读取该调查的 PDF,也无法打开经济产业省(METI)的指南(页面未找到),因此将其视为二手报道。',
+          '日本:据 [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026年10月27日),东京都的一项调查称,家用光伏应通过专用线路接入,未经事先咨询就接入室内布线违反《电气事业法》。PromptQuorum 于2026年12月23日读取了该[调查报告](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)本身,其总结指出未经事先咨询接入室内布线违反《电气事业法》。PromptQuorum 无法打开经济产业省(METI)的指南(页面未找到)。',
         ],
         callouts: [
           { type: 'info', text: '本文为一般性信息,不构成法律建议。规则会变化,各地细节也不同;购买或接入系统之前,请向主管部门、电网运营商或具备资质的专业人士确认。' },
         ],
         links: [
           { url: '/zh/balcony-solar/is-balcony-solar-legal-country-guide', title: '阳台光伏合法吗?各国指南', description: '覆盖各主要市场的完整法律状态追踪' },
+          { url: '/zh/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: '阳台光伏如何在美国合法化', description: '从犹他州到纽约州:美国合法化为何耗时这么久' },
           { url: '/zh/balcony-solar/balkonkraftwerk-germany-rules', title: '德国Balkonkraftwerk规定：2026年完整指南', description: '限值、登记和标准详解' },
           { url: '/zh/balcony-solar/plug-in-balcony-solar-uk-rules', title: '英国插电式光伏合法吗？2026年规则', description: '英国插电式光伏套件规则' },
           { url: '/zh/balcony-solar/balcony-solar-japan-status-2027', title: '日本的阳台光伏合法吗？2027年现状报告与REI路线图', description: '日本插电式光伏现状' },
@@ -1166,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**阳台套件的购买规模小于屋顶系统,因为硬件更小且无需屋顶施工;以下数字来自所列来源。** 节省多少取决于当地电价、光伏板的日照,以及你的用电与白天时段的重合程度。',
           '德国:[Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)(2026年7月24日页面)给出两块组件的套件(不含安装材料)约200–300欧元,每块组件另加50–100欧元的安装费,个人买家免增值税。对于垂直安装在无遮挡朝南阳台上的400 W 光伏板,它给出年发电约280 kWh,按每千瓦时30欧分计,年节省约60欧元。',
-          '美国:[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026年11月9日页面)给出400–800 W 套件的价格为500–1500美元,每月节省约13–50美元,视地点和电价而定。价格以美元计;中国大陆的价格可能因渠道和税费不同而有差异。',
+          '美国:[EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026年11月9日页面)给出400–800 W 套件的价格为500–1500美元,每月节省通常约13–21美元,电价高的州最高约50美元。价格以美元计;中国大陆的价格可能因渠道和税费不同而有差异。',
         ],
         links: [
           { url: '/zh/balcony-solar/best-balcony-solar-kits-2026', title: '最佳阳台光伏套件推荐', description: '最新购买指南,按类别列出价格' },
@@ -1177,10 +1183,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '安装阳台光伏需要电工吗?', a: '这取决于国家和设备。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)建议先由电工检查回路的容量和保护是否适合反向送电;如果住宅线路满足要求且设备符合 DIN VDE V 0126-95,外行此后可通过家用插座投入使用。对于按 UL 3700 的美国系统,MIT Technology Review 引述 UL Solutions 称,安装专用插座可能需要电工。不构成电气专业建议。' },
+          { q: '安装阳台光伏需要电工吗?', a: '这取决于国家和设备。[VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)建议先由电工检查回路的容量和保护是否适合反向送电;如果住宅线路满足要求且设备符合 DIN VDE V 0126-95,外行此后可通过家用插座投入使用。对于按 UL 3700 的美国系统,MIT Technology Review 报道称 UL Solutions 认为,安装专用插座可能需要电工。不构成电气专业建议。' },
           { q: '阳台光伏能为我的整套公寓供电吗?', a: '不能。据 [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715),无遮挡朝南阳台上的400 W 光伏板每年约发电280 kWh,使电网购电减少约200 kWh;套件并不取代电力供应,只是承担其中一部分。' },
           { q: '我需要房东或业主委员会的许可吗?', a: '在德国,[BGB第554条](https://www.gesetze-im-internet.de/bgb/__554.html)允许租户要求房东同意安装插电式光伏设备,除非对房东不合理;据 Verbraucherzentrale,业主委员会也仅可基于同一理由拒绝,在住宅之外安装需要其同意。其他地方的规则因楼宇、业主委员会和司法辖区而异;请查看租约和当地法律。' },
-          { q: '太阳能板产生的多余电量会怎样处理?', a: '据 [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html),除非有技术手段阻止,余电经常流入电网,按德国特别规则被无偿接收(读取于2026年12月23日)。带电池的套件可以改为存储余电。各国的上网规则不同。' },
+          { q: '太阳能板产生的多余电量会怎样处理?', a: '据 [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html),除非有技术手段阻止,余电经常流入电网,按德国特别规则在标准情形下被无偿接收(读取于2026年12月23日)。带电池的套件可以改为存储余电。各国的上网规则不同。' },
           { q: '阳台光伏和便携式太阳能发电机是一回事吗?', a: '不是。便携式太阳能发电机给内置电池充电,你把它带在身边并直接给设备供电。阳台光伏则通过墙上插座向家中现有布线供电,无需随身携带电池。' },
           { q: '阳台光伏系统能用多久?', a: '制造商在数据手册中给出光伏板和逆变器的质保期;PromptQuorum 未读取关于使用寿命的一手来源。据 Verbraucherzentrale,轻薄柔性组件的寿命通常比带边框组件略短;购买前请比较质保条款。' },
           { q: '搬家时我能带走阳台光伏系统吗?', a: '可以。由于套件是插接而非固定布线,Verbraucherzentrale 称它可以拆下并在别处使用,例如搬家后。请确认新地址是否有登记义务。' },
@@ -1197,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: '阳台光伏是由小型光伏板和微型逆变器组成的插电式套件,通过插头接入家庭回路,无需屋顶。本文说明工作原理、安全检查要点,以及各国规则与费用的来源。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       url: 'https://www.promptquorum.com/zh/balcony-solar/what-is-balcony-solar',
       speakable: {
         '@type': 'SpeakableSpecification',
@@ -1237,7 +1243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Fixation sur garde-corps, mur, façade ou support au sol — toit non requis',
           'Raccordement par prise et micro-onduleur ; VDE FNN (lu le 23 décembre 2026) conseille de faire vérifier le circuit par un électricien',
-          'Réduit une partie de la consommation ; le surplus peut aller au réseau, sans rémunération selon les règles allemandes (Bundesnetzagentur)',
+          'Réduit une partie de la consommation ; le surplus peut aller au réseau, sans rémunération dans le cas standard selon les règles allemandes (Bundesnetzagentur)',
           'Acheté et déplaçable ; en Allemagne, un bailleur ne peut refuser que si c\'est déraisonnable (§ 554 BGB)',
           'Allemagne : jusqu\'à 800 VA d\'onduleur et 2 000 Wc de panneaux, une seule déclaration (Bundesnetzagentur)',
         ],
@@ -1263,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le solaire de balcon est un kit enfichable d\'un à quelques panneaux et d\'un micro-onduleur qui réduit la consommation électrique d\'un foyer, sans installation en toiture.',
           'Il diffère du solaire en toiture par sa taille, sa propriété et son installation : les systèmes en toiture sont plus grands et en général posés par des professionnels, les kits enfichables sont petits et achetés comptant.',
           'Les limites légales varient selon le pays et, aux États-Unis, selon l\'État : la Bundesnetzagentur indique 800 VA d\'onduleur et 2 000 Wc de panneaux pour l\'Allemagne, et la loi HB 340 de l\'Utah fixe 1 200 watts (les deux lus le 23 décembre 2026). Pas un conseil juridique.',
-          'VDE FNN conseille de faire vérifier le circuit par un électricien avant le raccordement et met en garde contre le branchement sur une multiprise (risque de surcharge et d\'incendie).',
+          'VDE FNN conseille de faire vérifier le circuit par un électricien avant le raccordement et précise qu\'il ne faut jamais brancher plusieurs appareils enfichables sur une même prise domestique via une multiprise de distribution (risque de surcharge et d\'incendie).',
           'Un kit couvre une partie de la consommation de base : la Verbraucherzentrale (page du 24 juillet 2026) indique environ 280 kWh par an pour un panneau de 400 W posé à la verticale sur un balcon sud sans ombre.',
           'Le kit est déplaçable, et en Allemagne un bailleur ne peut refuser la demande d\'un locataire que si elle est déraisonnable pour lui (§ 554 BGB).',
         ],
@@ -1286,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comment fonctionne le solaire de balcon ?',
         content: [
           '**L\'électricité circule en trois étapes : le panneau capte la lumière solaire, le micro-onduleur la convertit en courant alternatif utilisable, et cette énergie rejoint le câblage du logement via la prise sur laquelle il est branché.** Aucune batterie n\'est nécessaire — le système fournit simplement de l\'énergie à ce qui consomme de l\'électricité dans le foyer à cet instant.',
-          'Le kit ne sait pas quel appareil consomme : les appareils en marche puisent d\'abord dans sa production, et le compteur enregistre moins d\'électricité du réseau. Si le kit produit à cet instant plus que le logement ne consomme, le surplus peut partir vers le réseau public : selon la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), cela arrive régulièrement sauf si un dispositif technique l\'empêche, et selon les règles spéciales allemandes il est repris sans rémunération (lu le 23 décembre 2026). Une batterie intégrée au kit peut stocker le surplus à la place.',
+          'Le kit ne sait pas quel appareil consomme : les appareils en marche puisent d\'abord dans sa production, et le compteur enregistre moins d\'électricité du réseau. Si le kit produit à cet instant plus que le logement ne consomme, le surplus peut partir vers le réseau public : selon la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), cela arrive régulièrement sauf si un dispositif technique l\'empêche, et selon les règles spéciales allemandes il est repris sans rémunération dans le cas standard (lu le 23 décembre 2026). Une batterie intégrée au kit peut stocker le surplus à la place.',
         ],
         numberedItems: [
           'La lumière solaire frappe le ou les panneaux, générant de l\'électricité en CC',
@@ -1295,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les appareils en fonctionnement puisent d\'abord dans cette alimentation locale, réduisant la consommation du réseau',
         ],
         callouts: [
-          { type: 'tip', text: 'Plusieurs applications de micro-onduleurs envoient les données de production vers le cloud du fabricant ; certains matériels offrent aussi une interface locale compatible avec Home Assistant. PromptQuorum n\'a testé aucun appareil à ce sujet. Voir [solaire de balcon sans cloud](/fr/balcony-solar/home-assistant-balcony-solar-no-cloud) si la conservation locale des données vous importe.' },
+          { type: 'tip', text: 'Certaines applications de micro-onduleurs peuvent envoyer les données de production vers le cloud du fabricant ; certains matériels offrent aussi une interface locale compatible avec Home Assistant. Consultez la politique de confidentialité et la documentation de chaque fabricant. PromptQuorum n\'a testé aucun appareil à ce sujet. Voir [solaire de balcon sans cloud](/fr/balcony-solar/home-assistant-balcony-solar-no-cloud) si la conservation locale des données vous importe.' },
         ],
       },
       vsRooftop: {
@@ -1308,7 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Facteur: 'Installation', Balcon: 'Kit enfichable ; VDE conseille un contrôle du circuit', Toiture: 'Installateur, autorisations, étude de structure (courant)' },
           { Facteur: 'Échelle', Balcon: 'Allemagne : onduleur 800 VA, panneaux 2 000 Wc', Toiture: 'Plusieurs kilowatts, dimensionnés pour tout le foyer' },
           { Facteur: 'Propriété', Balcon: 'Acheté ; déplaçable', Toiture: 'Souvent financé ou loué, lié au bien' },
-          { Facteur: 'Interaction avec le réseau', Balcon: 'Autoconsommation d\'abord ; surplus non payé (DE)', Toiture: 'Surplus souvent payé ou crédité' },
+          { Facteur: 'Interaction avec le réseau', Balcon: 'Autoconsommation d\'abord ; DE : non payé en cas standard', Toiture: 'Surplus souvent payé ou crédité' },
           { Facteur: 'Public concerné', Balcon: 'Locataires, copropriétaires, foyers sans accès au toit', Toiture: 'Propriétaires avec accès au toit et projet de long terme' },
         ],
         columns: ['Facteur', 'Balcon', 'Toiture'],
@@ -1334,9 +1340,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: 'Le solaire de balcon est-il sûr, et faut-il un électricien ?',
         content: [
-          '**La sécurité dépend d\'un appareil conforme à la norme applicable et d\'un circuit capable d\'accepter l\'injection : [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) conseille qu\'un électricien vérifie si le circuit convient et que les appareils enfichables ne soient pas branchés sur une multiprise (lu le 23 décembre 2026).**',
+          '**La sécurité dépend d\'un appareil conforme à la norme applicable et d\'un circuit capable d\'accepter l\'injection : [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) conseille qu\'un électricien vérifie si le circuit convient et que plusieurs appareils enfichables ne soient jamais branchés sur une même prise domestique via une multiprise de distribution (lu le 23 décembre 2026).**',
           'VDE FNN indique que la norme produit DIN VDE V 0126-95 permet le raccordement sur prise domestique jusqu\'à 800 VA d\'onduleur et 960 Wc de panneaux lorsque la protection contre les contacts est assurée mécaniquement ou électromécaniquement, et qu\'une prise d\'énergie spéciale est nécessaire jusqu\'à 2 000 Wc. Selon la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715), la norme s\'applique aux appareils sans stockage.',
-          'États-Unis : [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (mai 2026) cite Joseph Bablo, d\'UL Solutions, qui évoque trois préoccupations — surcharge du circuit, prises extérieures GFCI et protection contre les contacts — et estime que le cadre UL 3700 exigerait probablement une prise dédiée et un électricien dans de nombreux logements. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) a lancé son programme de certification le 8 janvier 2026.',
+          'États-Unis : [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (mai 2026) rapporte que Joseph Bablo, d\'UL Solutions, évoque trois préoccupations — surcharge du circuit, prises extérieures GFCI et protection contre les contacts — et estime que le cadre UL 3700 exigerait probablement une prise dédiée et un électricien dans de nombreux logements. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) a lancé son programme de certification le 8 janvier 2026.',
         ],
         callouts: [
           { type: 'info', text: 'Informations générales, pas un conseil d\'électricien. Faites évaluer votre circuit par un électricien qualifié et suivez les consignes du fabricant.' },
@@ -1347,15 +1353,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Le solaire de balcon est-il légal là où vous vivez ?',
         content: [
           '**La légalité, les limites de puissance et la déclaration varient selon le pays — et, aux États-Unis, selon l\'État.** PromptQuorum a lu les sources ci-dessous le 23 décembre 2026 et n\'a testé aucun kit.',
-          'Allemagne : la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) indique des appareils enfichables jusqu\'à 2 000 Wc de panneaux et 800 VA d\'onduleur, à déclarer uniquement dans le Marktstammdatenregister (MaStR), sans rémunération de l\'injection. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) cite la norme produit DIN VDE V 0126-95, publiée en décembre 2025, comme base de sécurité pour un raccordement sur prise domestique.',
+          'Allemagne : la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) indique des appareils enfichables jusqu\'à 2 000 Wc de panneaux et 800 VA d\'onduleur, à déclarer uniquement dans le Marktstammdatenregister (MaStR) et, dans le cas standard, sans rémunération de l\'injection (selon la Bundesnetzagentur, un compteur bidirectionnel permet d\'opter pour la rémunération habituelle ; pour l\'EEG modifiée, voir [Règles du Balkonkraftwerk en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules)). [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) cite la norme produit DIN VDE V 0126-95, publiée en décembre 2025, comme base de sécurité pour un raccordement sur prise domestique.',
           'États-Unis : la loi [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) de l\'Utah, en vigueur depuis le 7 mai 2025, définit un dispositif solaire portable jusqu\'à 1 200 watts, certifié par UL ou un laboratoire équivalent, et le dispense des accords d\'interconnexion. [National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy) a rapporté le 7 octobre 2026 que neuf autres États avaient adopté des lois comparables ; le suivi lié ci-dessous donne l\'état actuel.',
-          'Japon : selon [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 octobre 2026), une enquête du gouvernement métropolitain de Tokyo indique que le solaire domestique doit être raccordé par un câblage dédié et que se brancher sur l\'installation intérieure sans consultation préalable enfreint la loi sur l\'électricité. PromptQuorum n\'a pas pu lire le PDF de l\'enquête ni ouvrir le guide du METI (page introuvable) et le traite donc comme un compte rendu secondaire.',
+          'Japon : selon [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27 octobre 2026), une enquête du gouvernement métropolitain de Tokyo indique que le solaire domestique doit être raccordé par un câblage dédié et que se brancher sur l\'installation intérieure sans consultation préalable enfreint la loi sur l\'électricité. PromptQuorum a lu le [rapport d\'enquête](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704) lui-même le 23 décembre 2026 : sa synthèse cite le raccordement à l\'installation intérieure sans consultation préalable comme une infraction à la loi sur l\'électricité. PromptQuorum n\'a pas pu ouvrir le guide du METI (page introuvable).',
         ],
         callouts: [
           { type: 'info', text: 'Informations générales, ne constituant pas un conseil juridique. Les règles évoluent et les détails locaux varient ; vérifiez auprès de l\'autorité compétente, du gestionnaire de réseau ou d\'un professionnel qualifié avant d\'acheter ou de raccorder un système.' },
         ],
         links: [
           { url: '/fr/balcony-solar/is-balcony-solar-legal-country-guide', title: 'Le solaire de balcon est-il légal ? Guide pays par pays', description: 'Suivi complet du statut légal sur tous les principaux marchés' },
+          { url: '/fr/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: 'Comment le solaire de balcon est devenu légal aux États-Unis', description: 'De l\'Utah à New York : pourquoi la légalisation américaine a pris tant de temps' },
           { url: '/fr/balcony-solar/balkonkraftwerk-germany-rules', title: 'Règles du Balkonkraftwerk en Allemagne : le guide complet 2026', description: 'Limites, déclaration et normes en détail' },
           { url: '/fr/balcony-solar/plug-in-balcony-solar-uk-rules', title: 'Le solaire plug-in est-il légal au Royaume-Uni ? Règles 2026', description: 'Les règles britanniques pour les kits enfichables' },
           { url: '/fr/balcony-solar/balcony-solar-japan-status-2027', title: 'Le solaire de balcon est-il légal au Japon ? Bilan 2027', description: 'Situation du solaire enfichable au Japon' },
@@ -1368,7 +1375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Un kit de balcon représente un achat plus petit qu\'un système en toiture, car le matériel est plus réduit et aucun travail en toiture n\'est nécessaire ; les chiffres ci-dessous viennent de sources citées.** L\'économie dépend du prix local de l\'électricité, de l\'ensoleillement et de l\'adéquation de votre consommation avec les heures de jour.',
           'Allemagne : la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (page du 24 juillet 2026) indique environ 200–300 € pour un kit à deux modules sans matériel de fixation, plus 50–100 € de fixation par module, et pas de TVA pour les particuliers. Pour un panneau de 400 W posé à la verticale sur un balcon sud sans ombre, elle indique environ 280 kWh de production par an et environ 60 € d\'économie par an à 30 centimes le kWh.',
-          'États-Unis : [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page du 9 novembre 2026) situe un kit de 400–800 W entre 500 et 1 500 dollars et l\'économie à environ 13–50 dollars par mois, selon le lieu et le tarif. Prix en dollars US ; les prix en France peuvent varier.',
+          'États-Unis : [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (page du 9 novembre 2026) situe un kit de 400–800 W entre 500 et 1 500 dollars et l\'économie, en général, à environ 13–21 dollars par mois, jusqu\'à 50 dollars dans les États à tarifs élevés. Prix en dollars US ; les prix en France peuvent varier.',
         ],
         links: [
           { url: '/fr/balcony-solar/best-balcony-solar-kits-2026', title: 'Meilleurs kits solaires de balcon', description: 'Guide d\'achat actualisé avec les prix par catégorie' },
@@ -1379,10 +1386,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Ai-je besoin d\'un électricien pour installer le solaire de balcon ?', a: 'Cela dépend du pays et de l\'appareil. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) conseille qu\'un électricien vérifie d\'abord que le circuit est dimensionné et protégé pour l\'injection ; si l\'installation du logement répond aux exigences et que l\'appareil respecte la norme DIN VDE V 0126-95, un particulier peut ensuite le mettre en service sur une prise domestique. Pour les systèmes américains selon UL 3700, MIT Technology Review cite UL Solutions, selon qui un électricien peut être nécessaire pour poser une prise spéciale. Pas un conseil d\'électricien.' },
+          { q: 'Ai-je besoin d\'un électricien pour installer le solaire de balcon ?', a: 'Cela dépend du pays et de l\'appareil. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) conseille qu\'un électricien vérifie d\'abord que le circuit est dimensionné et protégé pour l\'injection ; si l\'installation du logement répond aux exigences et que l\'appareil respecte la norme DIN VDE V 0126-95, un particulier peut ensuite le mettre en service sur une prise domestique. Pour les systèmes américains selon UL 3700, MIT Technology Review rapporte que, selon UL Solutions, un électricien peut être nécessaire pour poser une prise spéciale. Pas un conseil d\'électricien.' },
           { q: 'Le solaire de balcon peut-il alimenter tout mon appartement ?', a: 'Non. Selon la [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715), un panneau de 400 W sur un balcon sud sans ombre produit environ 280 kWh par an et réduit les achats au réseau d\'environ 200 kWh ; le kit ne remplace pas l\'alimentation électrique, il en couvre une partie.' },
           { q: 'Ai-je besoin de l\'autorisation de mon propriétaire ou de ma copropriété ?', a: 'En Allemagne, le [§ 554 BGB](https://www.gesetze-im-internet.de/bgb/__554.html) permet au locataire d\'exiger que le bailleur autorise les appareils solaires enfichables, sauf si c\'est déraisonnable pour lui ; selon la Verbraucherzentrale, les copropriétés ne peuvent refuser que pour ce motif, et leur accord reste nécessaire pour une fixation hors du logement. Ailleurs, les règles varient selon l\'immeuble, la copropriété et la juridiction ; vérifiez votre bail et le droit local.' },
-          { q: 'Que devient l\'excédent d\'énergie produit par mon panneau ?', a: 'Selon la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), le surplus part régulièrement vers le réseau sauf si un dispositif technique l\'empêche, et selon les règles spéciales allemandes il est repris sans rémunération (lu le 23 décembre 2026). Un kit avec batterie peut stocker le surplus à la place. Les règles d\'injection diffèrent selon le pays.' },
+          { q: 'Que devient l\'excédent d\'énergie produit par mon panneau ?', a: 'Selon la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html), le surplus part régulièrement vers le réseau sauf si un dispositif technique l\'empêche, et selon les règles spéciales allemandes il est repris sans rémunération dans le cas standard (lu le 23 décembre 2026). Un kit avec batterie peut stocker le surplus à la place. Les règles d\'injection diffèrent selon le pays.' },
           { q: 'Le solaire de balcon est-il la même chose qu\'un générateur solaire portable ?', a: 'Non. Un générateur solaire portable charge une batterie interne que l\'on transporte et sur laquelle on branche directement les appareils. Le solaire de balcon injecte l\'électricité dans le câblage existant du logement par une prise murale et n\'exige pas de batterie à transporter.' },
           { q: 'Combien de temps dure un système solaire de balcon ?', a: 'Les fabricants indiquent des durées de garantie pour les panneaux et les onduleurs dans leurs fiches techniques ; PromptQuorum n\'a pas lu de source primaire sur la durée de vie. Selon la Verbraucherzentrale, les modules souples et légers durent en général un peu moins longtemps que les modules à cadre ; comparez les garanties avant l\'achat.' },
           { q: 'Puis-je emporter mon système solaire de balcon en cas de déménagement ?', a: 'Oui. Le kit étant branché et non câblé, la Verbraucherzentrale indique qu\'il peut être démonté et utilisé ailleurs, par exemple après un déménagement. Vérifiez l\'obligation de déclaration à la nouvelle adresse.' },
@@ -1433,7 +1440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '난간, 벽, 외벽, 바닥 거치대에 설치 — 지붕 불필요',
           '플러그와 마이크로인버터로 연결; VDE FNN(2026년 12월 23일 읽은 자료)은 전기 기술자의 회로 점검을 권고',
-          '사용량 일부를 줄임; 잉여 전력은 계통으로 흐를 수 있으며 독일 특례에서는 무상(Bundesnetzagentur)',
+          '사용량 일부를 줄임; 잉여 전력은 계통으로 흐를 수 있으며 독일 특례의 표준적인 경우 무상(Bundesnetzagentur)',
           '구입해 가져갈 수 있음; 독일에서는 임대인이 부당한 경우에만 거부 가능(BGB 제554조)',
           '독일: 인버터 출력 최대 800VA, 패널 최대 2,000Wp, 등록 1회(Bundesnetzagentur)',
         ],
@@ -1459,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '베란다 태양광은 패널 한 장에서 몇 장과 마이크로인버터로 이루어진 플러그인 키트로, 지붕 설치 없이 가정의 전력 사용량을 줄입니다.',
           '지붕형 태양광과는 규모, 소유 방식, 설치가 다릅니다. 지붕형은 크고 보통 전문가가 설치하며, 플러그인 키트는 작고 직접 구입해 사용합니다.',
           '법적 한도는 나라마다, 미국에서는 주마다 다릅니다. Bundesnetzagentur는 독일에 대해 인버터 출력 800VA, 패널 2,000Wp를 제시하고, 유타주 HB 340은 1,200와트로 정합니다(모두 2026년 12월 23일 읽은 자료). 법률 자문이 아닙니다.',
-          'VDE FNN은 연결 전에 전기 기술자가 회로를 점검할 것을 권고하고, 멀티탭을 통한 연결은 과부하·화재 위험이 있다고 경고합니다.',
+          'VDE FNN은 연결 전에 전기 기술자가 회로를 점검할 것을 권고하고, 여러 기기를 멀티탭(분배 콘센트)으로 하나의 가정용 콘센트에 연결해서는 안 된다고 밝힙니다(과부하·화재 위험).',
           '키트가 줄이는 것은 기본 사용량의 일부입니다. Verbraucherzentrale(2026년 7월 24일 페이지)는 그늘이 없는 남향 베란다에 수직으로 단 400W 패널이 연 약 280kWh라고 밝힙니다.',
           '키트는 가져갈 수 있습니다. 독일에서는 임대인에게 부당한 경우가 아니면 세입자의 플러그인 태양광 요청을 거부할 수 없습니다(BGB 제554조).',
         ],
@@ -1482,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '베란다 태양광은 어떻게 작동하나?',
         content: [
           '**전력은 세 단계로 흐릅니다. 패널이 햇빛을 받고, 마이크로인버터가 이를 사용 가능한 교류 전력으로 변환하며, 그 전력은 꽂혀 있는 콘센트를 통해 가정 배선으로 공급됩니다.** 배터리는 필수가 아닙니다. 시스템은 그 순간 집 안에서 전력을 사용하고 있는 기기에 단순히 전력을 공급합니다.',
-          '키트는 어떤 기기가 전기를 쓰는지 구분하지 않습니다. 가동 중인 기기가 먼저 그 전력을 쓰고, 계량기에 잡히는 계통 전력이 줄어듭니다. 그 순간 가정 사용량보다 발전량이 많으면 잉여 전력이 공공 계통으로 흐를 수 있습니다. [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)에 따르면 기술적으로 막는 장치가 없으면 정기적으로 일어나며, 독일 특례에서는 무상으로 받아들여집니다(2026년 12월 23일 읽은 자료). 키트에 배터리가 있으면 잉여 전력을 저장할 수도 있습니다.',
+          '키트는 어떤 기기가 전기를 쓰는지 구분하지 않습니다. 가동 중인 기기가 먼저 그 전력을 쓰고, 계량기에 잡히는 계통 전력이 줄어듭니다. 그 순간 가정 사용량보다 발전량이 많으면 잉여 전력이 공공 계통으로 흐를 수 있습니다. [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)에 따르면 기술적으로 막는 장치가 없으면 정기적으로 일어나며, 독일 특례의 표준적인 경우 무상으로 받아들여집니다(2026년 12월 23일 읽은 자료). 키트에 배터리가 있으면 잉여 전력을 저장할 수도 있습니다.',
         ],
         numberedItems: [
           '햇빛이 패널(들)에 닿아 직류(DC) 전력을 생성함',
@@ -1491,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '실제로 작동 중인 기기가 이 지역 전력을 먼저 사용해 전력망 사용량을 줄임',
         ],
         callouts: [
-          { type: 'tip', text: '여러 마이크로인버터 앱은 발전 데이터를 제조사 클라우드로 보냅니다. 일부 기기는 Home Assistant와 연동되는 로컬 인터페이스도 제공합니다. PromptQuorum은 이 점에 대해 어떤 기기도 시험하지 않았습니다. 발전 데이터를 로컬에 두고 싶다면 [클라우드 없는 베란다 태양광](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud)을 참고하세요.' },
+          { type: 'tip', text: '일부 마이크로인버터 앱은 발전 데이터를 제조사 클라우드로 보낼 수 있습니다. 일부 기기는 Home Assistant와 연동되는 로컬 인터페이스도 제공합니다. 제조사별 개인정보처리방침과 문서를 확인하세요. PromptQuorum은 이 점에 대해 어떤 기기도 시험하지 않았습니다. 발전 데이터를 로컬에 두고 싶다면 [클라우드 없는 베란다 태양광](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud)을 참고하세요.' },
         ],
       },
       vsRooftop: {
@@ -1504,7 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '요소': '설치', '베란다': '플러그인 키트; VDE는 회로 점검 권고', '지붕': '시공업체, 허가, 구조 검토(일반적)' },
           { '요소': '규모', '베란다': '독일: 인버터 800VA, 패널 2,000Wp', '지붕': '수 kW, 집 전체 사용량에 맞춘 규모' },
           { '요소': '소유권', '베란다': '구입해 소유; 이동 가능', '지붕': '금융·리스가 많고 건물에 귀속' },
-          { '요소': '전력망과의 관계', '베란다': '자가 소비 우선; 잉여는 무상(독일)', '지붕': '잉여는 대가나 상계를 받는 경우가 많음' },
+          { '요소': '전력망과의 관계', '베란다': '자가 소비 우선; 독일 표준 경우 잉여 무상', '지붕': '잉여는 대가나 상계를 받는 경우가 많음' },
           { '요소': '적합한 대상', '베란다': '세입자, 콘도 소유자, 지붕 접근이 어려운 가구', '지붕': '지붕 접근이 가능하고 장기 거주 계획이 있는 주택 소유자' },
         ],
         columns: ['요소', '베란다', '지붕'],
@@ -1530,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: '베란다 태양광은 안전한가요? 전기 기사가 필요한가요?',
         content: [
-          '**안전은 적용 규격에 맞는 기기와 역송전을 견딜 수 있는 회로에 달려 있습니다. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)은 기존 회로가 적합한지 전기 기술자가 점검하고, 플러그인 기기를 멀티탭으로 연결하지 말 것을 권고합니다(2026년 12월 23일 읽은 자료).**',
+          '**안전은 적용 규격에 맞는 기기와 역송전을 견딜 수 있는 회로에 달려 있습니다. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)은 기존 회로가 적합한지 전기 기술자가 점검하고, 여러 플러그인 기기를 멀티탭(분배 콘센트)으로 하나의 가정용 콘센트에 연결하지 말 것을 권고합니다(2026년 12월 23일 읽은 자료).**',
           'VDE FNN에 따르면 제품 규격 DIN VDE V 0126-95는 접촉 보호가 기계적 또는 전기기계적으로 확보된 경우 인버터 출력 800VA, 패널 960Wp까지 가정용 콘센트 연결을 허용하며, 2,000Wp까지는 전용 에너지 콘센트가 필요합니다. [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)에 따르면 이 규격은 저장장치가 없는 기기에 적용됩니다.',
           '미국: [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/)(2026년 5월)는 UL Solutions의 Joseph Bablo가 회로 과부하, 실외 GFCI 콘센트, 접촉 안전의 세 가지를 우려로 꼽고, UL 3700 틀을 충족하려면 많은 주택에서 전용 콘센트와 전기 기사가 필요할 것 같다고 말했다고 전합니다. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)는 2026년 1월 8일 인증 프로그램을 시작했습니다.',
         ],
@@ -1543,15 +1550,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '거주 지역에서 베란다 태양광은 합법인가?',
         content: [
           '**적법성, 출력 한도, 등록 요건은 나라마다, 미국에서는 주마다 다릅니다.** PromptQuorum은 아래 자료를 2026년 12월 23일 읽었으며 어떤 키트도 시험하지 않았습니다.',
-          '독일: [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)는 패널 최대 2,000Wp, 인버터 출력 최대 800VA의 플러그인 기기를 마스터 데이터 등록부(MaStR)에만 등록하며 매전 대가는 없다고 밝힙니다. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)은 2025년 12월에 발표된 제품 규격 DIN VDE V 0126-95를 가정용 콘센트 연결의 안전 기준으로 제시합니다.',
+          '독일: [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)는 패널 최대 2,000Wp, 인버터 출력 최대 800VA의 플러그인 기기를 마스터 데이터 등록부(MaStR)에만 등록하며 표준적인 경우 매전 대가는 없다고 밝힙니다(양방향 계량기가 있으면 일반 매전 보상을 선택할 수 있다고도 안내합니다. 개정 EEG는 [독일 Balkonkraftwerk 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules)을 참고하세요). [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)은 2025년 12월에 발표된 제품 규격 DIN VDE V 0126-95를 가정용 콘센트 연결의 안전 기준으로 제시합니다.',
           '미국: 유타주의 [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf)(2025년 5월 7일 시행)은 UL 또는 동등한 시험기관의 인증을 받은 최대 1,200와트의 휴대형 태양광 발전 장치를 정의하고 계통 연계 협약을 면제합니다. [National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy)은 2026년 10월 7일 다른 아홉 개 주가 비슷한 법을 통과시켰다고 보도했습니다. 최신 현황은 아래 링크한 주별 추적 페이지를 참고하세요.',
-          '일본: [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026년 10월 27일)에 따르면 도쿄도 조사는 가정용 태양광을 전용 배선으로 연결해야 하며, 사전 상담 없이 실내 배선에 연결하면 전기사업법에 저촉된다고 밝힙니다. PromptQuorum은 조사 PDF를 읽지 못했고 경제산업성(METI) 안내도 열지 못해(페이지 없음) 2차 보도로 다룹니다.',
+          '일본: [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/)(2026년 10월 27일)에 따르면 도쿄도 조사는 가정용 태양광을 전용 배선으로 연결해야 하며, 사전 상담 없이 실내 배선에 연결하면 전기사업법에 저촉된다고 밝힙니다. PromptQuorum은 2026년 12월 23일 [조사 보고서](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704) 자체를 읽었으며, 그 요약에는 사전 협의 없이 실내 배선에 연결하면 전기사업법 위반이 된다고 적혀 있습니다. 경제산업성(METI) 안내는 열지 못했습니다(페이지 없음).',
         ],
         callouts: [
           { type: 'info', text: '일반적인 정보이며 법률 자문이 아닙니다. 규정은 바뀌고 지역별 세부 사항도 다릅니다. 시스템을 구매하거나 연결하기 전에 관할 기관, 계통 운영자 또는 자격을 갖춘 전문가에게 확인하십시오.' },
         ],
         links: [
           { url: '/ko/balcony-solar/is-balcony-solar-legal-country-guide', title: '베란다 태양광은 합법인가? 국가별 가이드', description: '주요 시장 전체의 법적 상태를 추적하는 완전한 가이드' },
+          { url: '/ko/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: '발코니 태양광은 어떻게 미국에서 합법이 되었나', description: '유타에서 뉴욕까지: 미국에서 합법화가 오래 걸린 이유' },
           { url: '/ko/balcony-solar/balkonkraftwerk-germany-rules', title: '독일 Balkonkraftwerk 규정: 2026년 완전 가이드', description: '한도, 등록, 규격 상세' },
           { url: '/ko/balcony-solar/plug-in-balcony-solar-uk-rules', title: '영국에서 플러그인 태양광은 합법입니까? 2026년 규정', description: '영국의 플러그인 태양광 키트 규정' },
           { url: '/ko/balcony-solar/balcony-solar-japan-status-2027', title: '일본에서 발코니 태양광은 합법인가? 2027년 현황 보고서', description: '일본 플러그인 태양광 현황' },
@@ -1564,8 +1572,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**베란다 키트는 장비가 작고 지붕 공사가 필요 없어 지붕형 시스템보다 구입 규모가 작습니다. 아래 수치는 출처를 밝힌 자료입니다.** 절감액은 지역 전기 요금, 패널이 받는 일조량, 사용 시간이 낮 시간과 얼마나 겹치는지에 따라 달라집니다.',
           '독일: [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)(2026년 7월 24일 페이지)는 설치 자재를 뺀 모듈 2장 키트를 약 200~300유로, 설치비는 모듈당 50~100유로, 개인 구매자는 부가가치세 없음으로 밝힙니다. 그늘 없는 남향 베란다에 수직으로 단 400W 패널은 연 약 280kWh를 발전하고 kWh당 30센트 기준 연 약 60유로를 절감한다고 합니다.',
-          '미국: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026년 11월 9일 페이지)는 400~800W 키트를 500~1,500달러, 절감액을 월 약 13~50달러(지역과 요금제에 따라)로 제시합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
-          '한국의 사례: 서울시 보도 자료([서울시 미디어허브](https://mediahub.seoul.go.kr/archives/1146358))에 따르면 2018년 서울시 베란다형(260W) 미니 태양광 사업에서 보조금은 36만 4,000원이었고 참여 업체는 전기공사업 등록 업체로 한정되었습니다. 다른 서울시 페이지는 2018년 기준 260W 1장 설치비를 53만 4,000~67만 원으로 안내했습니다. 이는 2018년 자료이며 PromptQuorum은 2026년 서울시 지원 사업 페이지를 찾지 못했으므로 현재 조건이 아닙니다. 한국 현황은 [대한민국 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea)을 참고하세요.',
+          '미국: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/)(2026년 11월 9일 페이지)는 400~800W 키트를 500~1,500달러, 절감액을 보통 월 약 13~21달러, 전기요금이 높은 주에서는 최대 50달러로 제시합니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
+          '한국의 사례: 서울시 2018년 3월 보도자료([서울시 미디어허브](https://mediahub.seoul.go.kr/archives/1146358))에 따르면 2018년 서울시 베란다형(260W) 미니 태양광 사업의 보조금은 36만 4,000원, 260W 1장 설치비는 53만 4,000~67만 원이었고, 참여 업체는 전기공사업 등록 업체로 한정되었습니다. 이는 2018년 자료이며 현재 조건이 아닙니다. 2026년 국가 지원은 [에너지데일리 2026년 9월 23일자 보도](https://www.energydaily.co.kr/news/articleView.html?idxno=203607)에 따르면 서울 와트당 600원, 그 외 지역 와트당 800원이며 가구당 최대 500W입니다. 자세한 내용은 [대한민국 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea)을 참고하세요.',
         ],
         links: [
           { url: '/ko/balcony-solar/best-balcony-solar-kits-2026', title: '베란다 태양광 키트 추천', description: '카테고리별 가격을 포함한 최신 구매 가이드' },
@@ -1576,10 +1584,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '베란다 태양광 자가 설치에 전기 기사가 필요한가요?', a: '나라와 기기에 따라 다릅니다. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)은 먼저 전기 기술자가 회로의 용량과 보호가 역송전에 적합한지 점검할 것을 권고합니다. 주택 설비가 요건을 충족하고 기기가 DIN VDE V 0126-95를 충족하면 일반인이 가정용 콘센트로 가동할 수 있다고 합니다. UL 3700에 따른 미국 시스템에 대해서는 MIT Technology Review가 UL Solutions를 인용해 전용 콘센트 설치에 전기 기사가 필요할 수 있다고 전합니다. 전기 공사에 대한 조언이 아닙니다.' },
+          { q: '베란다 태양광 자가 설치에 전기 기사가 필요한가요?', a: '나라와 기기에 따라 다릅니다. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose)은 먼저 전기 기술자가 회로의 용량과 보호가 역송전에 적합한지 점검할 것을 권고합니다. 주택 설비가 요건을 충족하고 기기가 DIN VDE V 0126-95를 충족하면 일반인이 가정용 콘센트로 가동할 수 있다고 합니다. UL 3700에 따른 미국 시스템에 대해서는 MIT Technology Review는 UL Solutions가 전용 콘센트 설치에 전기 기사가 필요할 수 있다고 본다고 전합니다. 전기 공사에 대한 조언이 아닙니다.' },
           { q: '베란다 태양광으로 아파트 전체에 전력을 공급할 수 있나요?', a: '아니요. [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)에 따르면 그늘 없는 남향 베란다의 400W 패널은 연 약 280kWh를 발전해 계통 구입량을 약 200kWh 줄입니다. 키트는 전력 공급을 대체하지 않고 일부를 담당합니다.' },
           { q: '집주인이나 주택조합의 허가가 필요한가요?', a: '독일에서는 [BGB 제554조](https://www.gesetze-im-internet.de/bgb/__554.html)에 따라 세입자가 임대인에게 플러그인 태양광 기기를 허용하라고 요구할 수 있으며, 임대인에게 부당한 경우는 예외입니다. Verbraucherzentrale에 따르면 소유자 협회도 같은 이유로만 거부할 수 있고, 주택 밖 설치에는 동의가 필요합니다. 다른 곳에서는 건물, 관리 단체, 관할에 따라 다르므로 임대 계약과 현지 법을 확인하세요.' },
-          { q: '패널이 생산한 여분의 전력은 어떻게 되나요?', a: '[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)에 따르면 기술적으로 막는 장치가 없으면 잉여 전력은 정기적으로 계통으로 흐르며, 독일 특례에서는 무상으로 받아들여집니다(2026년 12월 23일 읽은 자료). 배터리가 있는 키트는 잉여 전력을 저장할 수 있습니다. 역송전 규정은 나라마다 다릅니다.' },
+          { q: '패널이 생산한 여분의 전력은 어떻게 되나요?', a: '[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html)에 따르면 기술적으로 막는 장치가 없으면 잉여 전력은 정기적으로 계통으로 흐르며, 독일 특례의 표준적인 경우 무상으로 받아들여집니다(2026년 12월 23일 읽은 자료). 배터리가 있는 키트는 잉여 전력을 저장할 수 있습니다. 역송전 규정은 나라마다 다릅니다.' },
           { q: '베란다 태양광은 휴대용 태양광 발전기와 같은 것인가요?', a: '아니요. 휴대용 태양광 발전기는 내장 배터리를 충전하며, 이를 들고 다니면서 기기를 직접 연결합니다. 베란다 태양광은 벽면 콘센트를 통해 집의 기존 배선에 전기를 공급하므로 배터리를 가지고 다닐 필요가 없습니다.' },
           { q: '베란다 태양광 시스템은 얼마나 오래 사용할 수 있나요?', a: '제조사는 데이터시트에 패널과 인버터의 보증 기간을 명시합니다. PromptQuorum은 수명에 관한 1차 자료를 읽지 않았습니다. Verbraucherzentrale에 따르면 얇은 플렉시블 모듈은 프레임 모듈보다 수명이 다소 짧은 편이므로 구입 전에 보증 조건을 비교하세요.' },
           { q: '이사할 때 베란다 태양광 시스템을 가져갈 수 있나요?', a: '네. 키트는 배선 공사 없이 플러그로 연결하므로 Verbraucherzentrale에 따르면 떼어서 다른 곳에서 쓸 수 있습니다(예: 이사 후). 새 주소에서 등록 의무가 있는지 확인하세요.' },
@@ -1596,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: '베란다 태양광은 소형 패널과 마이크로인버터를 플러그로 가정 회로에 연결하는 플러그인 키트로, 지붕이 필요 없습니다. 규정과 안전 요건은 나라마다 다릅니다.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       url: 'https://www.promptquorum.com/ko/balcony-solar/what-is-balcony-solar',
       speakable: {
         '@type': 'SpeakableSpecification',
@@ -1630,7 +1638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Montage an Geländer, Wand, Fassade oder Bodenständer — kein Dach nötig',
           'Anschluss über Stecker und Mikrowechselrichter; VDE FNN rät (gelesen am 23. Dezember 2026) zur Prüfung des Stromkreises durch eine Elektrofachkraft',
-          'Senkt einen Teil des Strombezugs; Überschuss kann ins Netz fließen, nach deutschen Sonderregeln unvergütet (Bundesnetzagentur)',
+          'Senkt einen Teil des Strombezugs; Überschuss kann ins Netz fließen, nach deutschen Sonderregeln im Standardfall unvergütet (Bundesnetzagentur)',
           'Gekauft und mitnehmbar; in Deutschland darf der Vermieter nur ablehnen, wenn es unzumutbar ist (§ 554 BGB)',
           'Deutschland: bis zu 800 VA Wechselrichterleistung und 2.000 Wp Modulleistung, eine Registrierung (Bundesnetzagentur)',
         ],
@@ -1656,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ein Balkonkraftwerk ist ein Steckersolar-Set aus ein bis wenigen Panels und einem Mikrowechselrichter, das den Strombezug eines Haushalts senkt, ohne Dachinstallation.',
           'Es unterscheidet sich von der Dachanlage in Größe, Eigentum und Installation: Dachanlagen sind größer und meist von Fachbetrieben installiert, Steckersolar-Sets sind klein und werden gekauft.',
           'Die rechtlichen Grenzen unterscheiden sich je nach Land und in den USA je nach Bundesstaat: Die Bundesnetzagentur nennt für Deutschland 800 VA Wechselrichterleistung und 2.000 Wp Modulleistung, Utahs HB 340 nennt 1.200 Watt (beides gelesen am 23. Dezember 2026). Keine Rechtsberatung.',
-          'VDE FNN rät, den Stromkreis vor dem Anschluss von einer Elektrofachkraft prüfen zu lassen, und warnt vor dem Anschluss über Mehrfachsteckdosen (Überlast- und Brandrisiko).',
+          'VDE FNN rät, den Stromkreis vor dem Anschluss von einer Elektrofachkraft prüfen zu lassen, und weist darauf hin, dass nie mehrere Steckersolargeräte über eine Mehrfach-Verteilersteckdose an eine Haushaltssteckdose angeschlossen werden dürfen (Überlast- und Brandrisiko).',
           'Ein Set ersetzt einen Teil des Grundverbrauchs: Die Verbraucherzentrale (Seite vom 24. Juli 2026) nennt rund 280 kWh pro Jahr für ein 400-W-Modul, senkrecht an einem unverschatteten Südbalkon.',
           'Das Set ist mitnehmbar, und in Deutschland darf ein Vermieter den Wunsch nach Steckersolar nur ablehnen, wenn er für ihn unzumutbar ist (§ 554 BGB).',
         ],
@@ -1679,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wie funktioniert ein Balkonkraftwerk?',
         content: [
           '**Der Strom fließt in drei Schritten: Das Panel fängt Sonnenlicht ein, der Mikrowechselrichter wandelt es in nutzbaren Wechselstrom um, und dieser Strom wird über die Steckdose ins Hausnetz eingespeist.** Ein Akku ist nicht zwingend erforderlich — die Anlage versorgt einfach das, was im Haushalt gerade Strom verbraucht.',
-          'Das Set weiß nicht, welches Gerät den Strom nutzt: Laufende Geräte beziehen ihn zuerst von dort, und der Zähler erfasst weniger Netzstrom. Erzeugt das Set in dem Moment mehr, als der Haushalt braucht, kann der Überschuss ins öffentliche Netz fließen: Laut [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) geschieht das regelmäßig, sofern es nicht technisch verhindert wird, und nach den deutschen Sonderregeln wird er ohne Vergütung abgenommen (gelesen am 23. Dezember 2026). Ein Speicher im Set kann den Überschuss stattdessen aufnehmen.',
+          'Das Set weiß nicht, welches Gerät den Strom nutzt: Laufende Geräte beziehen ihn zuerst von dort, und der Zähler erfasst weniger Netzstrom. Erzeugt das Set in dem Moment mehr, als der Haushalt braucht, kann der Überschuss ins öffentliche Netz fließen: Laut [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) geschieht das regelmäßig, sofern es nicht technisch verhindert wird, und nach den deutschen Sonderregeln wird er im Standardfall ohne Vergütung abgenommen (gelesen am 23. Dezember 2026). Ein Speicher im Set kann den Überschuss stattdessen aufnehmen.',
         ],
         numberedItems: [
           'Sonnenlicht trifft auf das Panel und erzeugt Gleichstrom (DC)',
@@ -1688,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Aktive Verbraucher im Haus beziehen zuerst diesen lokalen Strom und reduzieren so den Netzbezug',
         ],
         callouts: [
-          { type: 'tip', text: 'Mehrere Apps für Mikrowechselrichter übertragen Erzeugungsdaten in die Cloud des Herstellers; manche Geräte bieten zusätzlich eine lokale Schnittstelle für Home Assistant. PromptQuorum hat dafür kein Gerät getestet. Siehe [Balkonkraftwerk ohne Cloud](/de/balcony-solar/home-assistant-balcony-solar-no-cloud), wenn Ihnen lokale Erzeugungsdaten wichtig sind.' },
+          { type: 'tip', text: 'Manche Apps für Mikrowechselrichter können Erzeugungsdaten in die Cloud des Herstellers übertragen; manche Geräte bieten eine lokale Schnittstelle für Home Assistant. Prüfen Sie Datenschutzerklärung und Dokumentation des jeweiligen Herstellers. PromptQuorum hat dafür kein Gerät getestet. Siehe [Balkonkraftwerk ohne Cloud](/de/balcony-solar/home-assistant-balcony-solar-no-cloud), wenn Ihnen lokale Erzeugungsdaten wichtig sind.' },
         ],
       },
       vsRooftop: {
@@ -1701,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Merkmal: 'Installation', Balkon: 'Steckerset; VDE rät zur Stromkreisprüfung', Dach: 'Fachbetrieb, Genehmigung, Statikprüfung (typisch)' },
           { Merkmal: 'Leistung', Balkon: 'Deutschland: 800 VA, 2.000 Wp Module', Dach: 'Mehrere Kilowatt, auf den Hausverbrauch ausgelegt' },
           { Merkmal: 'Eigentum', Balkon: 'Gekauft; mitnehmbar', Dach: 'Oft finanziert oder geleast, ans Gebäude gebunden' },
-          { Merkmal: 'Netzinteraktion', Balkon: 'Eigenverbrauch zuerst; Überschuss unvergütet (DE)', Dach: 'Überschuss oft vergütet oder gutgeschrieben' },
+          { Merkmal: 'Netzinteraktion', Balkon: 'Eigenverbrauch zuerst; DE: im Standardfall unvergütet', Dach: 'Überschuss oft vergütet oder gutgeschrieben' },
           { Merkmal: 'Geeignet für', Balkon: 'Mieter, Wohnungseigentümer, Haushalte ohne Dachzugang', Dach: 'Eigentümer mit Dachzugang und langfristigem Plan' },
         ],
         columns: ['Merkmal', 'Balkon', 'Dach'],
@@ -1727,9 +1735,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'safety',
         title: 'Ist ein Balkonkraftwerk sicher, und brauche ich einen Elektriker?',
         content: [
-          '**Sicherheit hängt von einem Gerät nach der geltenden Norm und einem Stromkreis ab, der die Einspeisung verträgt: [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) rät, dass eine Elektrofachkraft prüft, ob der Stromkreis geeignet ist, und dass Steckersolargeräte nicht über Mehrfachsteckdosen verbunden werden (gelesen am 23. Dezember 2026).**',
+          '**Sicherheit hängt von einem Gerät nach der geltenden Norm und einem Stromkreis ab, der die Einspeisung verträgt: [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) rät, dass eine Elektrofachkraft prüft, ob der Stromkreis geeignet ist, und dass nie mehrere Steckersolargeräte über eine Mehrfach-Verteilersteckdose an eine Haushaltssteckdose angeschlossen werden dürfen (gelesen am 23. Dezember 2026).**',
           'VDE FNN nennt die Produktnorm DIN VDE V 0126-95: Sie erlaubt den Anschluss über eine Haushaltssteckdose bis 800 VA Wechselrichterleistung und 960 Wp Modulleistung, wenn der Berührungsschutz mechanisch oder elektromechanisch sichergestellt ist; bis 2.000 Wp ist eine spezielle Energiesteckdose nötig. Laut [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) gilt die Norm für Geräte ohne Speicher.',
-          'USA: [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (Mai 2026) zitiert Joseph Bablo von UL Solutions mit drei Bedenken — Überlast des Stromkreises, GFCI-Außensteckdosen und Berührungsschutz — und mit der Aussage, dass die Erfüllung von UL 3700 in vielen Haushalten wohl eine eigene Steckdose und einen Elektriker erfordere. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) startete sein Zertifizierungsprogramm am 8. Januar 2026.',
+          'USA: [MIT Technology Review](https://www.technologyreview.com/2026/05/07/1136933/balcony-solar-boom/) (Mai 2026) berichtet, Joseph Bablo von UL Solutions nenne drei Bedenken — Überlast des Stromkreises, GFCI-Außensteckdosen und Berührungsschutz — und halte für viele Haushalte eine eigene Steckdose und einen Elektriker für wahrscheinlich nötig, um UL 3700 zu erfüllen. [UL Solutions](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) startete sein Zertifizierungsprogramm am 8. Januar 2026.',
         ],
         callouts: [
           { type: 'info', text: 'Nur allgemeine Informationen, keine Elektrikerberatung. Lassen Sie Ihren Stromkreis von einer Elektrofachkraft beurteilen und beachten Sie die Herstellerangaben.' },
@@ -1740,15 +1748,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Ist ein Balkonkraftwerk bei mir erlaubt?',
         content: [
           '**Zulässigkeit, Leistungsgrenzen und Registrierung unterscheiden sich je nach Land — und in den USA je nach Bundesstaat.** PromptQuorum hat die unten genannten Quellen am 23. Dezember 2026 gelesen und kein Set getestet.',
-          'Deutschland: Die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) nennt Steckersolargeräte mit bis zu 2.000 Wp Modulleistung und 800 VA Wechselrichterleistung, die nur im Marktstammdatenregister (MaStR) zu registrieren sind und keine Einspeisevergütung erhalten. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) nennt als Sicherheitsgrundlage für den Anschluss über eine Haushaltssteckdose die Produktnorm DIN VDE V 0126-95 (erschienen im Dezember 2025).',
+          'Deutschland: Die [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) nennt Steckersolargeräte mit bis zu 2.000 Wp Modulleistung und 800 VA Wechselrichterleistung, die nur im Marktstammdatenregister (MaStR) zu registrieren sind und im Standardfall keine Einspeisevergütung erhalten (laut Bundesnetzagentur ist mit Zweirichtungszähler stattdessen die reguläre Einspeisevergütung wählbar; zur EEG-Änderung siehe [Balkonkraftwerk in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules)). [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) nennt als Sicherheitsgrundlage für den Anschluss über eine Haushaltssteckdose die Produktnorm DIN VDE V 0126-95 (erschienen im Dezember 2025).',
           'USA: Utahs [HB 340](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf), in Kraft seit 7. Mai 2025, definiert ein tragbares Solarerzeugungsgerät mit bis zu 1.200 Watt, das von UL oder einem gleichwertigen Prüflabor zertifiziert ist, und nimmt es von Netzanschlussvereinbarungen aus. [National Geographic](https://www.nationalgeographic.com/environment/article/balcony-plug-in-solar-panels-renewable-energy) berichtete am 7. Oktober 2026, neun weitere Bundesstaaten hätten ähnliche Gesetze verabschiedet; den aktuellen Stand zeigt die unten verlinkte Übersicht.',
-          'Japan: Laut [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27. Oktober 2026) heißt es in einer Umfrage der Stadt Tokio, Solaranlagen für Haushalte seien über eigene Leitungen anzuschließen, und der Anschluss an die Innenverkabelung ohne vorherige Absprache verstoße gegen das Elektrizitätsgeschäftsgesetz. PromptQuorum konnte die PDF der Umfrage nicht lesen und den Leitfaden des Wirtschaftsministeriums METI nicht öffnen (Seite nicht gefunden) und behandelt dies daher als Sekundärbericht.',
+          'Japan: Laut [Gizmodo Japan](https://www.gizmodo.jp/article/2610-balcony-solar-power-japan/) (27. Oktober 2026) heißt es in einer Umfrage der Stadt Tokio, Solaranlagen für Haushalte seien über eigene Leitungen anzuschließen, und der Anschluss an die Innenverkabelung ohne vorherige Absprache verstoße gegen das Elektrizitätsgeschäftsgesetz. PromptQuorum hat den [Umfragebericht](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704) am 23. Dezember 2026 selbst gelesen: Dessen Zusammenfassung nennt den Anschluss an die Innenverkabelung ohne vorherige Absprache als Verstoß gegen das Elektrizitätsgeschäftsgesetz. Den Leitfaden des Wirtschaftsministeriums METI konnte PromptQuorum nicht öffnen (Seite nicht gefunden).',
         ],
         callouts: [
           { type: 'info', text: 'Allgemeine Informationen, keine Rechtsberatung. Regeln ändern sich und lokale Details unterscheiden sich; klären Sie vor Kauf oder Anschluss einer Anlage die Lage mit der zuständigen Behörde, dem Netzbetreiber oder einer qualifizierten Fachperson.' },
         ],
         links: [
           { url: '/de/balcony-solar/is-balcony-solar-legal-country-guide', title: 'Ist ein Balkonkraftwerk erlaubt? Länderübersicht', description: 'Vollständiger Rechtsstatus-Überblick für alle wichtigen Märkte' },
+          { url: '/de/balcony-solar/how-balcony-solar-became-legal-in-the-us', title: 'Wie Balkonkraftwerke in den USA legal wurden', description: 'Von Utah bis New York: warum die Legalisierung in den USA so lange dauerte' },
           { url: '/de/balcony-solar/balkonkraftwerk-germany-rules', title: 'Balkonkraftwerk in Deutschland: Der vollständige Ratgeber 2026', description: 'Grenzwerte, Registrierung und Normen im Detail' },
           { url: '/de/balcony-solar/plug-in-balcony-solar-uk-rules', title: 'Ist Plug-in-Solar in Großbritannien legal? Regeln 2026', description: 'Die britischen Regeln für Steckersolar-Sets' },
           { url: '/de/balcony-solar/balcony-solar-japan-status-2027', title: 'Ist ein Balkonkraftwerk in Japan legal? Statusbericht 2027', description: 'Stand von Steckersolar in Japan' },
@@ -1761,7 +1770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Ein Balkonkraftwerk ist eine kleinere Anschaffung als eine Dachanlage, weil die Hardware kleiner ist und keine Dacharbeiten nötig sind; die folgenden Zahlen stammen aus genannten Quellen.** Die Ersparnis hängt von den Strompreisen vor Ort, der Sonneneinstrahlung und davon ab, wie gut Ihr Verbrauch zu den Tagesstunden passt.',
           'Deutschland: Die [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) (Seite vom 24. Juli 2026) nennt rund 200–300 € für ein Set mit zwei Modulen ohne Montagematerial, zuzüglich 50–100 € Montage pro Modul, und keine Umsatzsteuer für private Käufer. Für ein 400-W-Modul, senkrecht an einem unverschatteten Südbalkon, nennt sie rund 280 kWh Ertrag pro Jahr und rund 60 € Ersparnis pro Jahr bei 30 Cent pro kWh.',
-          'USA: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (Seite vom 9. November 2026) nennt für ein Set mit 400–800 W 500–1.500 US-Dollar und eine Ersparnis von rund 13–50 US-Dollar pro Monat, je nach Standort und Stromtarif. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
+          'USA: [EnergySage](https://www.energysage.com/news/plug-in-balcony-solar-panels/) (Seite vom 9. November 2026) nennt für ein Set mit 400–800 W 500–1.500 US-Dollar und eine Ersparnis von typischerweise rund 13–21 US-Dollar pro Monat, in Bundesstaaten mit hohen Strompreisen bis zu 50 US-Dollar. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         ],
         links: [
           { url: '/de/balcony-solar/best-balcony-solar-kits-2026', title: 'Die besten Balkonkraftwerk-Sets', description: 'Aktueller Kaufratgeber mit Preisen nach Kategorie' },
@@ -1772,10 +1781,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufige Fragen',
         faqs: [
-          { q: 'Brauche ich einen Elektriker für die Installation eines Balkonkraftwerks?', a: 'Das hängt vom Land und vom Gerät ab. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) rät, dass eine Elektrofachkraft zuerst prüft, ob der Stromkreis für die Einspeisung ausgelegt und abgesichert ist; erfüllt die Hausinstallation die Anforderungen und das Gerät DIN VDE V 0126-95, kann ein Laie es danach über eine Haushaltssteckdose in Betrieb nehmen. Für US-Systeme nach UL 3700 zitiert MIT Technology Review UL Solutions mit der Aussage, dass für eine Spezialsteckdose ein Elektriker nötig sein könne. Keine Elektrikerberatung.' },
+          { q: 'Brauche ich einen Elektriker für die Installation eines Balkonkraftwerks?', a: 'Das hängt vom Land und vom Gerät ab. [VDE FNN](https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-steckdose) rät, dass eine Elektrofachkraft zuerst prüft, ob der Stromkreis für die Einspeisung ausgelegt und abgesichert ist; erfüllt die Hausinstallation die Anforderungen und das Gerät DIN VDE V 0126-95, kann ein Laie es danach über eine Haushaltssteckdose in Betrieb nehmen. Für US-Systeme nach UL 3700 berichtet MIT Technology Review, UL Solutions halte für eine Spezialsteckdose einen Elektriker für möglicherweise nötig. Keine Elektrikerberatung.' },
           { q: 'Kann ein Balkonkraftwerk meine ganze Wohnung versorgen?', a: 'Nein. Laut [Verbraucherzentrale](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) bringt ein 400-W-Modul an einem unverschatteten Südbalkon rund 280 kWh pro Jahr und senkt den Netzbezug um rund 200 kWh; das Set ersetzt die Stromversorgung nicht, sondern deckt einen Teil des Verbrauchs.' },
           { q: 'Brauche ich die Erlaubnis meines Vermieters oder der Eigentümergemeinschaft?', a: 'In Deutschland kann ein Mieter nach [§ 554 BGB](https://www.gesetze-im-internet.de/bgb/__554.html) verlangen, dass der Vermieter Steckersolargeräte gestattet, sofern es für ihn nicht unzumutbar ist; laut Verbraucherzentrale dürfen auch Eigentümergemeinschaften nur aus diesem Grund ablehnen, und für die Montage außerhalb der Wohnung ist ihre Zustimmung nötig. Anderswo hängen die Regeln von Gebäude, Eigentümergemeinschaft und Rechtsordnung ab; prüfen Sie Mietvertrag und lokales Recht.' },
-          { q: 'Was passiert mit dem Überschussstrom meines Panels?', a: 'Laut [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) fließt Überschuss regelmäßig ins Netz, sofern es nicht technisch verhindert wird, und nach den deutschen Sonderregeln wird er ohne Vergütung abgenommen (gelesen am 23. Dezember 2026). Ein Set mit Speicher kann den Überschuss stattdessen aufnehmen. Die Einspeiseregeln unterscheiden sich je nach Land.' },
+          { q: 'Was passiert mit dem Überschussstrom meines Panels?', a: 'Laut [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) fließt Überschuss regelmäßig ins Netz, sofern es nicht technisch verhindert wird, und nach den deutschen Sonderregeln wird er im Standardfall ohne Vergütung abgenommen (gelesen am 23. Dezember 2026). Ein Set mit Speicher kann den Überschuss stattdessen aufnehmen. Die Einspeiseregeln unterscheiden sich je nach Land.' },
           { q: 'Ist ein Balkonkraftwerk dasselbe wie ein Solargenerator?', a: 'Nein. Ein Solargenerator lädt einen internen Akku, den Sie tragen und an den Sie Geräte direkt anschließen. Ein Balkonkraftwerk speist über eine Steckdose in die vorhandene Hausverkabelung ein und braucht keinen mitgeführten Akku.' },
           { q: 'Wie lange hält ein Balkonkraftwerk?', a: 'Hersteller geben Garantiezeiten für Panels und Wechselrichter in ihren Datenblättern an; PromptQuorum hat dafür keine Primärquelle zur Lebensdauer gelesen. Laut Verbraucherzentrale halten leichte, flexible Module meist etwas kürzer als gerahmte Module; vergleichen Sie vor dem Kauf die Garantiebedingungen.' },
           { q: 'Kann ich mein Balkonkraftwerk beim Umzug mitnehmen?', a: 'Ja. Da das Set eingesteckt statt fest verdrahtet wird, lässt es sich laut Verbraucherzentrale abbauen und anderswo verwenden, etwa nach einem Umzug. Prüfen Sie eine Registrierungspflicht an der neuen Adresse.' },
