@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -127722,6 +127722,190 @@
       "impressions": 7251,
       "clicks": 45,
       "ctr": 0.006206040546131568,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c52bd058-26e1-4093-8085-31d4b06e9da0",
+    "slug": "/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.218Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDF Review: Features, Install, Privacy",
+        "new": "Stirling PDF Review: Features, Installation, Privacy"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Factual review of Stirling PDF, an open-core PDF editor and API that runs on desktop, Docker or Kubernetes. Install options, license limits and open questions.",
+        "new": "Review of Stirling PDF, an open-core PDF editor for desktop, browser or self-hosting: plans, license limits, install options and maker privacy claims."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf review",
+      "stirling pdf reviews",
+      "is stirling pdf free",
+      "is stirling pdf safe"
+    ],
+    "baseline": {
+      "position": 13.35,
+      "impressions": 1377,
+      "clicks": 7,
+      "ctr": 0.005083514887436456,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "eeae5cc9-1078-4774-ab9d-e85d0ca8ff32",
+    "slug": "/de/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.349Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDF im Überblick: Funktionen, Installation, Datenschutz",
+        "new": "Stirling PDF auf Deutsch: Überblick, Preise, Datenschutz"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Sachlicher Überblick über Stirling PDF, einen Open-Core-PDF-Editor mit API für Desktop, Docker und Kubernetes. Installation, Lizenzgrenzen und offene Fragen.",
+        "new": "Überblick über Stirling PDF, einen Open-Core-PDF-Editor für Desktop, Browser oder Self-Hosting: Tarife, Lizenzgrenzen, Installation, Datenschutz."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf deutsch",
+      "stirlingpdf",
+      "stirling pdf"
+    ],
+    "baseline": {
+      "position": 7.84,
+      "impressions": 593,
+      "clicks": 3,
+      "ctr": 0.00505902192242833,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "917ade44-3d57-420f-bc86-ccdd226991e9",
+    "slug": "/fr/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.476Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Avis Stirling PDF : fonctions, installation, vie privée",
+        "new": "Avis Stirling PDF : fonctions, installation, vie privée"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Avis factuel sur Stirling PDF, éditeur PDF open-core sur poste, Docker ou Kubernetes : installation, limites de licence et points non vérifiés.",
+        "new": "Avis sur Stirling PDF, éditeur PDF open-core pour poste, navigateur ou auto-hébergement : offres, limites de licence, installation et vie privée."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf avis",
+      "stirling pdf"
+    ],
+    "baseline": {
+      "position": 7.93,
+      "impressions": 205,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7960ae99-3a88-4ec5-ba1b-f0bd376c7dda",
+    "slug": "/ja/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.615Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDFレビュー：機能・導入・プライバシー",
+        "new": "Stirling PDFレビュー：機能・導入・プライバシー"
+      },
+      {
+        "field": "metaDescription",
+        "old": "デスクトップ、Docker、Kubernetesで動くオープンコアのPDFエディタ兼APIであるStirling PDFの事実ベースのレビュー。導入方法、ライセンスの制約、未確認事項を整理します。",
+        "new": "オープンコアのPDFエディタStirling PDFのレビュー。デスクトップ、ブラウザ、セルフホストで使えます。料金、ライセンスの制限、導入方法、プライバシーを解説します。"
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf",
+      "stirling-pdf"
+    ],
+    "baseline": {
+      "position": 7.9,
+      "impressions": 354,
+      "clicks": 2,
+      "ctr": 0.005649717514124294,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0627ce6e-b37a-47ab-82cd-6b074b44e3ec",
+    "slug": "/es/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.746Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Reseña de Stirling PDF: funciones, instalación y privacidad",
+        "new": "Reseña de Stirling PDF: funciones, instalación, privacidad"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Reseña factual de Stirling PDF, un editor y API de PDF open-core para escritorio, Docker o Kubernetes. Opciones de instalación, límites de licencia y dudas abiertas.",
+        "new": "Reseña de Stirling PDF, editor PDF open-core para escritorio, navegador o autoalojamiento: planes, límites de licencia, instalación y privacidad."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf",
+      "stirling pdf español"
+    ],
+    "baseline": {
+      "position": 7.65,
+      "impressions": 748,
+      "clicks": 4,
+      "ctr": 0.0053475935828877,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7f381cb1-4f17-4070-8ce2-c966f64effed",
+    "slug": "/ko/power-local-llm/stirling-pdf-review",
+    "date": "2026-12-23T03:08:41.876Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stirling PDF 리뷰: 기능·설치·개인정보",
+        "new": "Stirling PDF 리뷰: 기능, 설치, 개인정보"
+      },
+      {
+        "field": "metaDescription",
+        "old": "데스크톱, Docker, Kubernetes에서 실행되는 오픈코어 PDF 편집기이자 API인 Stirling PDF의 사실 기반 리뷰. 설치 방법, 라이선스 제한, 미확인 사항.",
+        "new": "오픈코어 PDF 편집기 Stirling PDF 리뷰입니다. 데스크톱, 브라우저, 셀프 호스팅 사용 방식과 요금제, 라이선스 제한, 개인정보에 관한 제작사 설명을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: current facts (release 3.6.2, pricing, cloud and AI data flow, OCR languages), titles and descriptions inside locale budget, FAQ extended to 10",
+    "queries": [
+      "stirling pdf",
+      "stirling-pdf",
+      "stirling pdf 사용법"
+    ],
+    "baseline": {
+      "position": 6.63,
+      "impressions": 185,
+      "clicks": 3,
+      "ctr": 0.016216216216216217,
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
