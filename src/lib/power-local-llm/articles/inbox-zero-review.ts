@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'How to Get It',
           content: [
             '**The easiest route is the hosted service: sign in with a Google or Microsoft account on the maker\'s website, with nothing to install.**',
-            'The email client is also offered as a desktop download for macOS and Windows on GitHub Releases, as an iPhone app and as an Android app. Self-hosting needs Docker and Node.js 24+, OAuth setup with Google or Microsoft and an AI provider key, per the README. The US App Store listing read on 23 December 2026 shows iPhone app version 2.0.11 from 19 December 2026; the listings in the Japanese, Korean and German App Stores list English as their only language.',
+            'The email client is also offered as a desktop download for macOS and Windows on GitHub Releases, as an iPhone app and as an Android app. Self-hosting needs Docker and Node.js 24+, OAuth setup with Google or Microsoft and an AI provider key, per the README. The US App Store listing read on 23 December 2026 shows iPhone app version 2.0.11 from 19 December 2026; the German, French, Spanish, Brazilian, Japanese and Korean App Store listings list English as their only language.',
           ],
           columns: ['Route', 'How to get it'],
           rows: [
@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Privacy and Data Flow',
           content: [
-            '**Inbox Zero reads your mail to do its work, and the AI step is performed by third-party AI providers, so email text leaves your mailbox provider.**',
+            '**Per its privacy policy and subprocessor list, Inbox Zero reads your mail to do its work and third-party AI providers perform the AI step, so email text leaves your mailbox provider.**',
             'The privacy policy (dated 4 May 2026, read on 23 December 2026) says the company uses only AI providers that do not train their models on data submitted through the service, although providers may retain data as needed and retention varies by provider and feature. It says full email body text is not stored permanently, that temporary summaries for active features such as digest emails are deleted when the feature completes, and that sender information, summaries of email history and metadata for automation rules are stored.',
             'The [subprocessor list](https://www.getinboxzero.com/subprocessors) for the hosted service, read on 23 December 2026, names OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq and TypeSafe AI as AI providers, and says which providers process your data depends on the features you use.',
             'The homepage states SOC 2 Type 2 certification, and the maker\'s [trust center](https://security.getinboxzero.com) lists a SOC 2 Type 2 framework as "Compliant". PromptQuorum has not seen an audit report and has not verified either statement.',
@@ -398,7 +398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'So bekommen Sie die App',
           content: [
             '**Am einfachsten ist der gehostete Dienst: Sie melden sich auf der Website des Herstellers mit einem Google- oder Microsoft-Konto an, ohne etwas zu installieren.**',
-            'Der E-Mail-Client wird außerdem als Desktop-Download für macOS und Windows auf GitHub Releases, als iPhone-App und als Android-App angeboten. Self-Hosting erfordert laut README Docker und Node.js 24+, die OAuth-Einrichtung bei Google oder Microsoft und einen API-Schlüssel eines KI-Anbieters. Der am 23. Dezember 2026 gelesene US-App-Store-Eintrag zeigt die iPhone-App in Version 2.0.11 vom 19. Dezember 2026; die Einträge im deutschen, japanischen und koreanischen App Store nennen Englisch als einzige Sprache.',
+            'Der E-Mail-Client wird außerdem als Desktop-Download für macOS und Windows auf GitHub Releases, als iPhone-App und als Android-App angeboten. Self-Hosting erfordert laut README Docker und Node.js 24+, die OAuth-Einrichtung bei Google oder Microsoft und einen API-Schlüssel eines KI-Anbieters. Der am 23. Dezember 2026 gelesene US-App-Store-Eintrag zeigt die iPhone-App in Version 2.0.11 vom 19. Dezember 2026; die Einträge im deutschen, französischen, spanischen, brasilianischen, japanischen und koreanischen App Store nennen Englisch als einzige Sprache.',
           ],
           columns: ['Weg', 'So bekommen Sie es'],
           rows: [
@@ -436,7 +436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Datenschutz und Datenfluss',
           content: [
-            '**Inbox Zero liest Ihre Mails, um zu arbeiten, und der KI-Schritt wird von externen KI-Anbietern ausgeführt; der E-Mail-Text verlässt also Ihren Postfachanbieter.**',
+            '**Laut Datenschutzerklärung und Liste der Unterauftragsverarbeiter liest Inbox Zero Ihre Mails, um zu arbeiten, und externe KI-Anbieter führen den KI-Schritt aus; der E-Mail-Text verlässt also Ihren Postfachanbieter.**',
             'Laut Datenschutzerklärung (zuletzt aktualisiert am 4. Mai 2026, gelesen am 23. Dezember 2026) nutzt das Unternehmen nur KI-Anbieter, die ihre Modelle nicht mit über den Dienst übermittelten Daten trainieren; Anbieter dürfen Daten aber nach Bedarf speichern, und die Aufbewahrung unterscheidet sich je nach Anbieter und Funktion. Der vollständige Mailtext werde nicht dauerhaft gespeichert, temporäre Zusammenfassungen für aktive Funktionen wie Digest-Mails würden nach Abschluss der Funktion gelöscht, und Absenderangaben, Zusammenfassungen des Mailverlaufs und Metadaten für Automatisierungsregeln würden gespeichert.',
             'Die am 23. Dezember 2026 gelesene [Liste der Unterauftragsverarbeiter](https://www.getinboxzero.com/subprocessors) des gehosteten Dienstes nennt OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq und TypeSafe AI als KI-Anbieter und sagt, welche Anbieter Ihre Daten verarbeiten, hänge von den genutzten Funktionen ab.',
             'Die Startseite nennt eine SOC-2-Type-2-Zertifizierung, und das [Trust Center](https://security.getinboxzero.com) des Herstellers führt ein SOC-2-Type-2-Framework als „Compliant“. PromptQuorum hat keinen Prüfbericht gesehen und keine der beiden Angaben überprüft.',
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Cómo conseguirla',
           content: [
             '**La vía más sencilla es el servicio alojado: inicias sesión con una cuenta de Google o Microsoft en el sitio del desarrollador, sin instalar nada.**',
-            'El cliente de correo se ofrece también como descarga de escritorio para macOS y Windows en GitHub Releases, como aplicación para iPhone y como aplicación para Android. El autoalojamiento requiere, según el README, Docker y Node.js 24+, la configuración de OAuth con Google o Microsoft y una clave de un proveedor de IA. La ficha de la App Store de EE. UU. leída el 23 de diciembre de 2026 muestra la versión 2.0.11 de la aplicación para iPhone, del 19 de diciembre de 2026; las fichas de las App Store de España, Japón y Corea indican el inglés como único idioma.',
+            'El cliente de correo se ofrece también como descarga de escritorio para macOS y Windows en GitHub Releases, como aplicación para iPhone y como aplicación para Android. El autoalojamiento requiere, según el README, Docker y Node.js 24+, la configuración de OAuth con Google o Microsoft y una clave de un proveedor de IA. La ficha de la App Store de EE. UU. leída el 23 de diciembre de 2026 muestra la versión 2.0.11 de la aplicación para iPhone, del 19 de diciembre de 2026; las fichas de las App Store de Alemania, España, Francia, Brasil, Japón y Corea indican el inglés como único idioma.',
           ],
           columns: ['Vía', 'Cómo conseguirla'],
           rows: [
@@ -724,7 +724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Privacidad y flujo de datos',
           content: [
-            '**Inbox Zero lee tu correo para funcionar, y el paso de IA lo realizan proveedores de IA externos, por lo que el texto de tus correos sale de tu proveedor de correo.**',
+            '**Según su política de privacidad y su lista de subencargados, Inbox Zero lee tu correo para funcionar y proveedores de IA externos realizan el paso de IA, por lo que el texto de tus correos sale de tu proveedor de correo.**',
             'La política de privacidad (última actualización el 4 de mayo de 2026, leída el 23 de diciembre de 2026) dice que la empresa solo usa proveedores de IA que no entrenan sus modelos con los datos enviados a través del servicio, aunque los proveedores pueden conservar datos según lo necesiten y la retención varía según proveedor y función. Indica que el cuerpo completo de los correos no se almacena de forma permanente, que los resúmenes temporales de funciones activas, como los correos de resumen, se eliminan cuando termina la función, y que se guardan la información del remitente, resúmenes del historial y metadatos de las reglas de automatización.',
             'La [lista de subencargados](https://www.getinboxzero.com/subprocessors) del servicio alojado, leída el 23 de diciembre de 2026, nombra a OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq y TypeSafe AI como proveedores de IA, y dice que los proveedores que procesan tus datos dependen de las funciones que uses.',
             'La página de inicio indica la certificación SOC 2 Type 2, y el [centro de confianza](https://security.getinboxzero.com) del desarrollador enumera un marco SOC 2 Type 2 con el estado «Compliant». PromptQuorum no ha visto ningún informe de auditoría y no ha verificado ninguna de las dos afirmaciones.',
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Comment l\'obtenir',
           content: [
             '**Le plus simple est le service hébergé : connectez-vous avec un compte Google ou Microsoft sur le site de l\'éditeur, sans rien installer.**',
-            'Le client de messagerie existe aussi en téléchargement pour macOS et Windows sur GitHub Releases, en application iPhone et en application Android. L\'auto-hébergement demande, selon le README, Docker et Node.js 24+, la configuration OAuth avec Google ou Microsoft et une clé d\'un fournisseur d\'IA. La fiche de l\'App Store américain lue le 23 décembre 2026 affiche l\'application iPhone en version 2.0.11 du 19 décembre 2026 ; les fiches des App Store français, japonais et coréen indiquent l\'anglais comme seule langue.',
+            'Le client de messagerie existe aussi en téléchargement pour macOS et Windows sur GitHub Releases, en application iPhone et en application Android. L\'auto-hébergement demande, selon le README, Docker et Node.js 24+, la configuration OAuth avec Google ou Microsoft et une clé d\'un fournisseur d\'IA. La fiche de l\'App Store américain lue le 23 décembre 2026 affiche l\'application iPhone en version 2.0.11 du 19 décembre 2026 ; les fiches des App Store allemand, français, espagnol, brésilien, japonais et coréen indiquent l\'anglais comme seule langue.',
           ],
           columns: ['Voie', 'Comment l\'obtenir'],
           rows: [
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Confidentialité et flux de données',
           content: [
-            '**Inbox Zero lit vos e-mails pour fonctionner, et l\'étape d\'IA est exécutée par des fournisseurs d\'IA tiers : le texte de vos e-mails quitte donc votre fournisseur de messagerie.**',
+            '**D\'après sa politique de confidentialité et sa liste de sous-traitants, Inbox Zero lit vos e-mails pour fonctionner et des fournisseurs d\'IA tiers exécutent l\'étape d\'IA : le texte de vos e-mails quitte donc votre fournisseur de messagerie.**',
             'La politique de confidentialité (dernière mise à jour le 4 mai 2026, lue le 23 décembre 2026) indique que la société n\'utilise que des fournisseurs d\'IA qui n\'entraînent pas leurs modèles sur les données transmises via le service, tout en précisant que les fournisseurs peuvent conserver des données selon leurs besoins et que la durée varie selon le fournisseur et la fonction. Elle indique que le texte complet des e-mails n\'est pas conservé durablement, que les résumés temporaires pour des fonctions actives comme les e-mails de synthèse sont supprimés à la fin de la fonction, et que les informations sur les expéditeurs, les résumés de l\'historique et les métadonnées des règles d\'automatisation sont conservés.',
             'La [liste des sous-traitants](https://www.getinboxzero.com/subprocessors) du service hébergé, lue le 23 décembre 2026, cite OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq et TypeSafe AI comme fournisseurs d\'IA, et précise que les fournisseurs qui traitent vos données dépendent des fonctions utilisées.',
             'La page d\'accueil indique une certification SOC 2 Type 2, et le [centre de confiance](https://security.getinboxzero.com) de l\'éditeur liste un cadre SOC 2 Type 2 avec le statut « Compliant ». PromptQuorum n\'a pas vu de rapport d\'audit et n\'a vérifié aucune des deux déclarations.',
@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '入手方法',
           content: [
             '**いちばん簡単なのはホスト版です。開発元のサイトでGoogleまたはMicrosoftのアカウントでサインインするだけで、インストールは不要です。**',
-            'メールクライアントは、GitHub Releasesのクライアント(macOSとWindows)、iPhoneアプリ、Androidアプリとしても提供されています。READMEによると、セルフホストにはDockerとNode.js 24以上、GoogleまたはMicrosoftのOAuth設定、AIプロバイダーのキーが必要です。2026年12月23日に読み取った米国App Storeの掲載ページでは、iPhoneアプリはバージョン2.0.11(2026年12月19日)でした。日本、韓国、ドイツのApp Storeの掲載ページでは、対応言語は英語のみです。',
+            'メールクライアントは、GitHub Releasesのクライアント(macOSとWindows)、iPhoneアプリ、Androidアプリとしても提供されています。READMEによると、セルフホストにはDockerとNode.js 24以上、GoogleまたはMicrosoftのOAuth設定、AIプロバイダーのキーが必要です。2026年12月23日に読み取った米国App Storeの掲載ページでは、iPhoneアプリはバージョン2.0.11(2026年12月19日)でした。ドイツ、フランス、スペイン、ブラジル、日本、韓国のApp Storeの掲載ページでは、対応言語は英語のみです。',
           ],
           columns: ['方法', '入手方法'],
           rows: [
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'プライバシーとデータの流れ',
           content: [
-            '**Inbox Zeroは動作のためにメールを読み、AI処理は外部のAIプロバイダーが行うため、メール本文はメールプロバイダーの外に出ます。**',
+            '**プライバシーポリシーとサブプロセッサー一覧によると、Inbox Zeroは動作のためにメールを読み、AI処理は外部のAIプロバイダーが行うため、メール本文はメールプロバイダーの外に出ます。**',
             'プライバシーポリシー(最終更新は2026年5月4日、2026年12月23日に読み取った)には、サービスに送信されたデータでモデルを学習しないAIプロバイダーのみを使うとあります。ただし、プロバイダーは必要に応じてデータを保持することがあり、保持期間はプロバイダーと機能によって異なるとも書かれています。メール本文の全文は永続的には保存されず、ダイジェストメールなど有効な機能のための一時的な要約は機能の完了時に削除される一方、送信者情報、メール履歴の要約、自動化ルールのメタデータは保存されると説明されています。',
             'ホスト版の[サブプロセッサー一覧](https://www.getinboxzero.com/subprocessors)(2026年12月23日に読み取った)には、AIプロバイダーとしてOpenRouter、OpenAI、Anthropic、Google Vertex AI / Gemini、Amazon Web Services / Bedrock、Groq、TypeSafe AIが挙がっており、データを処理するプロバイダーは使う機能によって変わると書かれています。',
             'トップページにはSOC 2 Type 2認証と書かれており、開発元の[トラストセンター](https://security.getinboxzero.com)にはSOC 2 Type 2のフレームワークが「Compliant」と表示されています。PromptQuorumは監査レポートを見ておらず、どちらの記述も確認していません。',
@@ -1550,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Como obter',
           content: [
             '**O caminho mais simples é o serviço hospedado: você entra com uma conta do Google ou da Microsoft no site do desenvolvedor, sem instalar nada.**',
-            'O cliente de e-mail também é oferecido como download para desktop no macOS e no Windows em GitHub Releases, como aplicativo para iPhone e como aplicativo para Android. A auto-hospedagem exige, segundo o README, Docker e Node.js 24+, configuração de OAuth com Google ou Microsoft e uma chave de provedor de IA. A ficha da App Store dos EUA lida em 23 de dezembro de 2026 mostra o aplicativo para iPhone na versão 2.0.11, de 19 de dezembro de 2026; as fichas das App Stores do Brasil, do Japão e da Coreia indicam o inglês como único idioma.',
+            'O cliente de e-mail também é oferecido como download para desktop no macOS e no Windows em GitHub Releases, como aplicativo para iPhone e como aplicativo para Android. A auto-hospedagem exige, segundo o README, Docker e Node.js 24+, configuração de OAuth com Google ou Microsoft e uma chave de provedor de IA. A ficha da App Store dos EUA lida em 23 de dezembro de 2026 mostra o aplicativo para iPhone na versão 2.0.11, de 19 de dezembro de 2026; as fichas das App Stores da Alemanha, da França, da Espanha, do Brasil, do Japão e da Coreia indicam o inglês como único idioma.',
           ],
           columns: ['Caminho', 'Como obter'],
           rows: [
@@ -1588,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Privacidade e fluxo de dados',
           content: [
-            '**O Inbox Zero lê seus e-mails para funcionar, e a etapa de IA é feita por provedores de IA de terceiros, então o texto dos e-mails sai do seu provedor de e-mail.**',
+            '**Segundo sua política de privacidade e sua lista de subprocessadores, o Inbox Zero lê seus e-mails para funcionar e provedores de IA de terceiros fazem a etapa de IA, então o texto dos e-mails sai do seu provedor de e-mail.**',
             'A política de privacidade (última atualização em 4 de maio de 2026, lida em 23 de dezembro de 2026) diz que a empresa usa apenas provedores de IA que não treinam seus modelos com dados enviados pelo serviço, embora os provedores possam reter dados conforme necessário e a retenção varie por provedor e função. Informa que o corpo completo dos e-mails não é armazenado de forma permanente, que resumos temporários de funções ativas, como e-mails de resumo, são apagados quando a função termina, e que informações do remetente, resumos do histórico e metadados das regras de automação são armazenados.',
             'A [lista de subprocessadores](https://www.getinboxzero.com/subprocessors) do serviço hospedado, lida em 23 de dezembro de 2026, cita OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq e TypeSafe AI como provedores de IA, e diz que os provedores que processam seus dados dependem das funções que você usa.',
             'A página inicial indica certificação SOC 2 Type 2, e a [central de confiança](https://security.getinboxzero.com) do desenvolvedor lista uma estrutura SOC 2 Type 2 com o status «Compliant». A PromptQuorum não viu nenhum relatório de auditoria e não verificou nenhuma das duas afirmações.',
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '获取方式',
           content: [
             '**最简单的方式是托管服务:在开发方网站用 Google 或 Microsoft 账户登录,无需安装。**',
-            '邮件客户端还提供 GitHub Releases 上的 macOS 和 Windows 桌面版下载、iPhone 应用和 Android 应用。据 README,自托管需要 Docker 和 Node.js 24+、Google 或 Microsoft 的 OAuth 设置,以及一个 AI 提供商密钥。读取于2026年12月23日的美国 App Store 页面显示 iPhone 应用版本为 2.0.11(2026年12月19日);日本、韩国和德国 App Store 的页面只列出英语一种语言。',
+            '邮件客户端还提供 GitHub Releases 上的 macOS 和 Windows 桌面版下载、iPhone 应用和 Android 应用。据 README,自托管需要 Docker 和 Node.js 24+、Google 或 Microsoft 的 OAuth 设置,以及一个 AI 提供商密钥。读取于2026年12月23日的美国 App Store 页面显示 iPhone 应用版本为 2.0.11(2026年12月19日);德国、法国、西班牙、巴西、日本和韩国 App Store 的页面只列出英语一种语言。',
           ],
           columns: ['途径', '获取方式'],
           rows: [
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: '隐私与数据流向',
           content: [
-            '**Inbox Zero 需要读取你的邮件才能工作,AI 处理由第三方 AI 提供商完成,因此邮件文本会离开你的邮箱服务商。**',
+            '**据其隐私政策和子处理方名单,Inbox Zero 需要读取你的邮件才能工作,AI 处理由第三方 AI 提供商完成,因此邮件文本会离开你的邮箱服务商。**',
             '隐私政策(最后更新于2026年5月4日,读取于2026年12月23日)称,公司只使用不会用通过服务提交的数据训练模型的 AI 提供商,但提供商可能按需保留数据,保留时长因提供商和功能而异。政策称邮件正文不会被永久存储,摘要邮件等活动功能的临时摘要会在功能完成时删除,而发件人信息、邮件历史摘要和自动化规则的元数据会被存储。',
             '托管服务的[子处理方列表](https://www.getinboxzero.com/subprocessors)(读取于2026年12月23日)把 OpenRouter、OpenAI、Anthropic、Google Vertex AI / Gemini、Amazon Web Services / Bedrock、Groq 和 TypeSafe AI 列为 AI 提供商,并称处理你数据的提供商取决于你使用的功能。',
             '主页写有 SOC 2 Type 2 认证,开发方的[信任中心](https://security.getinboxzero.com)把 SOC 2 Type 2 框架列为 “Compliant”。PromptQuorum 没有看到审计报告,也没有核实这两项说法。',
@@ -2126,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'كيفية الحصول عليه',
           content: [
             '**أسهل طريقة هي الخدمة المستضافة: تسجّل الدخول بحساب Google أو Microsoft على موقع المطوّر دون تثبيت أي شيء.**',
-            'يتوفر عميل البريد أيضًا كتنزيل لسطح المكتب على macOS وWindows من GitHub Releases، وكتطبيق iPhone وتطبيق Android. وفقًا لـ README، تتطلب الاستضافة الذاتية Docker وNode.js 24+ وإعداد OAuth مع Google أو Microsoft ومفتاح جهة ذكاء اصطناعي. تعرض صفحة App Store في الولايات المتحدة، المقروءة في 23 ديسمبر 2026، الإصدار 2.0.11 من تطبيق iPhone بتاريخ 19 ديسمبر 2026؛ وتذكر صفحات App Store في اليابان وكوريا وألمانيا الإنجليزية لغةً وحيدة.',
+            'يتوفر عميل البريد أيضًا كتنزيل لسطح المكتب على macOS وWindows من GitHub Releases، وكتطبيق iPhone وتطبيق Android. وفقًا لـ README، تتطلب الاستضافة الذاتية Docker وNode.js 24+ وإعداد OAuth مع Google أو Microsoft ومفتاح جهة ذكاء اصطناعي. تعرض صفحة App Store في الولايات المتحدة، المقروءة في 23 ديسمبر 2026، الإصدار 2.0.11 من تطبيق iPhone بتاريخ 19 ديسمبر 2026؛ وتذكر صفحات App Store في ألمانيا وفرنسا وإسبانيا والبرازيل واليابان وكوريا الإنجليزية لغةً وحيدة.',
           ],
           columns: ['الطريق', 'كيفية الحصول عليه'],
           rows: [
@@ -2164,7 +2164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'الخصوصية ومسار البيانات',
           content: [
-            '**يقرأ Inbox Zero بريدك ليعمل، وتتولى جهات ذكاء اصطناعي خارجية خطوة الذكاء الاصطناعي، لذا يغادر نص الرسائل مزوّد بريدك.**',
+            '**وفقًا لسياسة الخصوصية وقائمة المعالجين الفرعيين لديه، يقرأ Inbox Zero بريدك ليعمل، وتتولى جهات ذكاء اصطناعي خارجية خطوة الذكاء الاصطناعي، لذا يغادر نص الرسائل مزوّد بريدك.**',
             'تقول سياسة الخصوصية (آخر تحديث في 4 مايو 2026، قُرئت في 23 ديسمبر 2026) إن الشركة تستخدم فقط جهات ذكاء اصطناعي لا تدرّب نماذجها على البيانات المرسلة عبر الخدمة، مع أن هذه الجهات قد تحتفظ بالبيانات حسب الحاجة وتختلف مدة الاحتفاظ بحسب الجهة والميزة. وتذكر أن نص الرسائل الكامل لا يُخزَّن بصورة دائمة، وأن الملخصات المؤقتة للميزات النشطة مثل رسائل الملخص تُحذف عند اكتمال الميزة، وأن معلومات المرسل وملخصات سجل البريد وبيانات وصفية لقواعد الأتمتة تُخزَّن.',
             'تسمّي [قائمة المعالجين الفرعيين](https://www.getinboxzero.com/subprocessors) للخدمة المستضافة، المقروءة في 23 ديسمبر 2026، كلًّا من OpenRouter وOpenAI وAnthropic وGoogle Vertex AI / Gemini وAmazon Web Services / Bedrock وGroq وTypeSafe AI جهات ذكاء اصطناعي، وتقول إن الجهات التي تعالج بياناتك تتوقف على الميزات التي تستخدمها.',
             'تذكر الصفحة الرئيسية شهادة SOC 2 Type 2، ويسرد [مركز الثقة](https://security.getinboxzero.com) لدى المطوّر إطار SOC 2 Type 2 بحالة «Compliant». لم تطّلع PromptQuorum على تقرير تدقيق ولم تتحقق من أي من القولين.',
@@ -2414,7 +2414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '설치 방법',
           content: [
             '**가장 쉬운 방법은 호스팅 서비스입니다. 개발사 웹사이트에서 Google 또는 Microsoft 계정으로 로그인하면 되고 설치할 것이 없습니다.**',
-            '메일 클라이언트는 GitHub Releases의 macOS·Windows 데스크톱 다운로드, iPhone 앱, Android 앱으로도 제공됩니다. README에 따르면 셀프 호스팅에는 Docker와 Node.js 24 이상, Google 또는 Microsoft OAuth 설정, AI 제공업체 키가 필요합니다. 2026년 12월 23일에 읽은 미국 App Store 등록 페이지에는 iPhone 앱 버전 2.0.11(2026년 12월 19일)이 표시되며, 한국·일본·독일 App Store 등록 페이지에는 지원 언어가 영어뿐입니다.',
+            '메일 클라이언트는 GitHub Releases의 macOS·Windows 데스크톱 다운로드, iPhone 앱, Android 앱으로도 제공됩니다. README에 따르면 셀프 호스팅에는 Docker와 Node.js 24 이상, Google 또는 Microsoft OAuth 설정, AI 제공업체 키가 필요합니다. 2026년 12월 23일에 읽은 미국 App Store 등록 페이지에는 iPhone 앱 버전 2.0.11(2026년 12월 19일)이 표시되며, 독일·프랑스·스페인·브라질·일본·한국 App Store 등록 페이지에는 지원 언어가 영어뿐입니다.',
           ],
           columns: ['경로', '설치 방법'],
           rows: [
@@ -2452,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: '개인정보와 데이터 흐름',
           content: [
-            '**Inbox Zero는 동작을 위해 메일을 읽고 AI 처리는 외부 AI 제공업체가 수행하므로, 메일 본문이 메일 제공업체 밖으로 나갑니다.**',
+            '**개인정보 처리방침과 하위 처리자 목록에 따르면 Inbox Zero는 동작을 위해 메일을 읽고 AI 처리는 외부 AI 제공업체가 수행하므로, 메일 본문이 메일 제공업체 밖으로 나갑니다.**',
             '개인정보 처리방침(최종 업데이트 2026년 5월 4일, 2026년 12월 23일에 읽음)에는 서비스로 전송된 데이터로 모델을 학습하지 않는 AI 제공업체만 쓴다고 되어 있습니다. 다만 제공업체가 필요에 따라 데이터를 보관할 수 있고 보관 기간은 제공업체와 기능에 따라 다르다고도 적혀 있습니다. 메일 본문 전체는 영구 저장되지 않고, 요약 메일 같은 활성 기능의 임시 요약은 기능이 끝나면 삭제되지만, 발신자 정보, 메일 기록 요약, 자동화 규칙의 메타데이터는 저장된다고 설명합니다.',
             '호스팅 서비스의 [하위 처리자 목록](https://www.getinboxzero.com/subprocessors)(2026년 12월 23일에 읽음)에는 AI 제공업체로 OpenRouter, OpenAI, Anthropic, Google Vertex AI / Gemini, Amazon Web Services / Bedrock, Groq, TypeSafe AI가 나와 있으며, 데이터를 처리하는 제공업체는 사용하는 기능에 따라 달라진다고 적혀 있습니다.',
             '홈페이지에는 SOC 2 Type 2 인증이 적혀 있고, 개발사의 [신뢰 센터](https://security.getinboxzero.com)에는 SOC 2 Type 2 프레임워크가 "Compliant"로 표시되어 있습니다. PromptQuorum은 감사 보고서를 보지 못했고 두 설명 모두 확인하지 않았습니다.',

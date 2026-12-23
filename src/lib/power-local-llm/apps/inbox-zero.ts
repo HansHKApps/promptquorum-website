@@ -28,6 +28,7 @@ export const app: ToolRecord = {
   worksWith: ['Gmail', 'Outlook', 'Slack', 'Telegram', 'Ollama'],
   engine: 'external', // LLM provider is configured per deployment (OpenAI, Anthropic, Google, Ollama and others per the self-hosting docs)
   license: 'AGPL-3.0 (with additional terms)', // LICENSE: AGPL v3 plus Inbox Zero additional terms; not plain OSI open source
+  // NOTE: 'freemium' reflects free self-hosting within the license terms; the hosted service has no permanent free plan (7-day trial only, per the pricing page). Do not render this as a free plan.
   price: 'freemium', // 7-day free trial on every plan (card required per the maker's support FAQ); Starter $20/user/month billed annually; self-hosting free within the license terms
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // hosted service needs no local hardware; self-hosting needs Docker + Node.js 24+
   stars: 13437,
@@ -42,7 +43,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=com.getinboxzero.app',
   },
   installEffort: 'hosted',
-  installEvidence: 'On 2026-12-23 the maker site offered sign-in with Google or Microsoft and nothing to install for the AI assistant. Optional installers: GitHub Releases desktop-v0.1.32 ships Inbox-Zero-0.1.32-mac-arm64.dmg, mac-x64.dmg and win-x64/win-arm64 .exe files for the email client; the iPhone app is on the App Store (free); an Android app is on Google Play. Self-hosting needs Docker and Node.js 24+ (npx @inbox-zero/cli setup).',
+  installEvidence: 'According to the maker site, read on 23 December 2026, the site offered sign-in with Google or Microsoft and nothing to install for the AI assistant. Optional installers: GitHub Releases desktop-v0.1.32 ships Inbox-Zero-0.1.32-mac-arm64.dmg, mac-x64.dmg and win-x64/win-arm64 .exe files for the email client; the iPhone app is on the App Store (free); an Android app is on Google Play. Self-hosting needs Docker and Node.js 24+ (npx @inbox-zero/cli setup).',
   tagline: {
     en: 'AI email assistant for Gmail and Outlook that sorts your inbox and pre-drafts replies in your tone; hosted, with an optional email app and a self-hostable codebase under an AGPL-based license.',
     de: 'KI-E-Mail-Assistent für Gmail und Outlook, der Ihren Posteingang sortiert und Antworten in Ihrem Ton vorformuliert; gehostet, mit optionaler E-Mail-App und selbst hostbarer Codebasis unter einer AGPL-basierten Lizenz.',
