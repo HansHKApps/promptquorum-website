@@ -18,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       title: t.promptEngineeringHubTitle,
       description: t.promptEngineeringHubOgDescription ?? t.promptEngineeringHubDescription,
-      images: [{ url: '/og-image.png', alt: 'PromptQuorum' }],
+      images: [{ url: '/images/prompt-engineering-hub-overview-hero-pt.webp', width: 1200, height: 675, alt: t.promptEngineeringHubTitle }],
       type: 'website',
       siteName: 'PromptQuorum',
       ...ogLocale(lang),

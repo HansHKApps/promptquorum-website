@@ -40,6 +40,19 @@ const TOOL_COUNT = getPowerLocalLlmToolCount();
 // non-empty body — this is longer than the site's actual UI copy for this
 // hub and is not meant to match it verbatim.
 const HUBS = {
+  // Added 2026-12-23: the prompt-engineering hub had no own share image. Highlights come from the
+  // hub's own copy (official-guide best practices FAQ, framework and technique chips in the hero).
+  'prompt-engineering': {
+    en: { title: 'Prompt Engineering Guide', highlights: ['Best practices from official guides', 'Frameworks: CO-STAR, CRAFT, RTF', 'Chain-of-thought, few-shot, RAG'] },
+    de: { title: 'Prompt Engineering lernen', highlights: ['Best Practices aus offiziellen Leitfäden', 'Frameworks: CO-STAR, CRAFT, RTF', 'Chain-of-Thought, Few-Shot, RAG'] },
+    fr: { title: 'Guide du prompt engineering', highlights: ['Bonnes pratiques des guides officiels', 'Frameworks : CO-STAR, CRAFT, RTF', 'Chain-of-thought, few-shot, RAG'] },
+    es: { title: 'Guía de prompt engineering', highlights: ['Mejores prácticas de guías oficiales', 'Frameworks: CO-STAR, CRAFT, RTF', 'Chain-of-thought, few-shot, RAG'] },
+    pt: { title: 'Guia de engenharia de prompts', highlights: ['Boas práticas dos guias oficiais', 'Frameworks: CO-STAR, CRAFT, RTF', 'Chain-of-thought, few-shot, RAG'] },
+    ja: { title: 'プロンプトエンジニアリング入門', highlights: ['公式ガイドのベストプラクティス', 'CO-STAR・CRAFT・RTF', 'CoT・Few-shot・RAG'] },
+    zh: { title: '提示词工程指南', highlights: ['官方指南的最佳实践', 'CO-STAR、CRAFT、RTF框架', '思维链、少样本、RAG'] },
+    ko: { title: '프롬프트 엔지니어링 가이드', highlights: ['공식 가이드 기반 모범 사례', 'CO-STAR·CRAFT·RTF', '연쇄 사고·퓨샷·RAG'] },
+    ar: { title: 'دليل هندسة التوجيهات', highlights: ['ممارسات من الأدلة الرسمية', 'أطر CO-STAR وCRAFT وRTF', 'سلسلة التفكير وRAG'] },
+  },
   'power-local-llm': {
     en: { title: 'Local LLM Software', subtitle: 'Guides & Comparisons by Use Case — coding assistants, RAG stacks, agent frameworks, and mobile runtimes, each compared by hardware needs, licensing, and offline support so you can pick the right local LLM tool for your workflow.', footer: `Coding, RAG, agents, mobile — ${TOOL_COUNT}-tool directory` },
     de: { title: 'Lokale LLM-Software', subtitle: 'Guides und Vergleiche nach Anwendungsfall — Coding-Assistenten, RAG-Stacks, Agenten-Frameworks und mobile Runtimes, jeweils verglichen nach Hardwarebedarf, Lizenz und Offline-Fähigkeit, damit du das passende lokale LLM-Tool für deinen Workflow findest.', footer: `Coding, RAG, Agenten, Mobile — ${TOOL_COUNT} Tools` },
