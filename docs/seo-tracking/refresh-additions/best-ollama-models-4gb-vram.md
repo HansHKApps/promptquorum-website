@@ -1,0 +1,403 @@
+
+## 2026-12-23 (vs origin/main)
+- Best Ollama Models Under 4 GB VRAM (2026) | PromptQuorum
+- Phi-4 Mini and Qwen3 4B (2.5 GB each), Qwen3.5 2B (1.9 GB) and Gemma 3 1B (0.8 GB) can fit in 4 GB VRAM; Llama 3.1 8B (4.9 GB) cannot. 4-bit tags included.
+- On a 4 GB GPU, models up to about 4 billion parameters can fit at 4-bit. In the Ollama library (read on 23 December 2026), Phi-4 Mini and Qwen3 4B download at 2.5 GB each and Gemma 3 1B at 0.8 GB; Llama 3.1 8B (4.9 GB) does not fit.
+- Run ollama ps after loading: "100% GPU" in the PROCESSOR column means the whole model is in VRAM
+- Phi-4 Mini and Qwen3 4B are the largest models in the table that leave that headroom, at 2.5 GB each. Qwen3.5 2B is the newest family and accepts images as well as text. Gemma 3 1B and Qwen3 1.7B suit a small file with a long context. File sizes come from the <a href="https://ollama.com/library" cla
+- <strong>Most Ollama default tags are already 4-bit: phi4-mini, qwen3:1.7b, gemma3:4b and llama3.1:8b share their file hash with the q4_K_M entry, a 4-bit quantization.</strong> The library page often does not name the quantization on the default tag, so for certainty pull the tag with it in the name
+- qwen3.5:2b — default is listed as 2.7–3.1 GB; qwen3.5:2b-q4_K_M is 1.9 GB
+- qwen3:4b — the default is the same file as qwen3:4b-thinking-2507-q4_K_M (2.5 GB, 256K context); qwen3:4b-q4_K_M is a different, older build (2.6 GB, 40K context)
+- Keeping the Model on the GPU
+- <strong>After a model loads, run ollama ps: according to the Ollama FAQ (read on 23 December 2026), "100% GPU" in the PROCESSOR column means the whole model sits in VRAM.</strong> A split such as "48%/52% CPU/GPU" means part of the model runs from system RAM, which works but is slower.
+- The context window uses VRAM as well. The Ollama context-length documentation (read on 23 December 2026) gives a default of 4k tokens on GPUs with under 24 GiB of VRAM, so a larger num_ctx adds cache that a 4 GB card may not have room for. These settings from the <a href="https://docs.ollama.com/faq
+- ollama ps — PROCESSOR "100% GPU" means the model is fully in VRAM
+- num_ctx — raise the context window only as far as VRAM allows
+- OLLAMA_FLASH_ATTENTION=1 — turns on Flash Attention, which the Ollama FAQ says can significantly reduce memory use as the context grows
+- OLLAMA_KV_CACHE_TYPE=q8_0 — per the Ollama FAQ, about half the cache memory of the default f16 with a very small loss in precision; needs Flash Attention
+- Most of them. Default tags such as phi4-mini and gemma3:4b share their hash with the q4_K_M (4-bit) entry. Some defaults differ: smollm2 is q8_0 and gemma2:2b is q4_0. qwen3:4b differs too: its default matches qwen3:4b-thinking-2507-q4_K_M, not qwen3:4b-q4_K_M. Pull a tag with q4_K_M in its name to 
+- NVIDIA lists the RTX 3050 Ti Laptop GPU with 4 GB, the RTX 3050 Laptop GPU with 4 GB or 6 GB, and the GTX 1650 and GTX 1650 Super with 4 GB (NVIDIA product pages, read on 23 December 2026); the AMD RX 6500 XT is also sold with 4 GB. Ollama requires NVIDIA compute capability 5.0 or higher and documen
+- How big is the Ollama download?
+- It depends on the platform. The latest Ollama release on GitHub, v0.40.25 (published 19 December 2026), lists a 239 MB macOS Ollama.dmg, a 1.8 GB Linux amd64 archive and a 2.1 GB Windows OllamaSetup.exe (GitHub release page, read on 23 December 2026). The Ollama Windows documentation (read on 23 Dec
+- Which Ollama coding model fits 4 GB VRAM?
+- qwen2.5-coder:3b is a 1.9 GB download with a 32K context window in the Ollama library (read on 23 December 2026), so it can fit with room left for context. The plain qwen2.5-coder tag points to the 7B model (4.7 GB), which does not fit. Phi-4 Mini and Qwen3 4B (2.5 GB each) are general models that c
+- How do I check that a model runs fully on the GPU?
+- Run ollama ps while the model is loaded. According to the Ollama FAQ (read on 23 December 2026), the PROCESSOR column shows 100% GPU when the model is fully in VRAM, 100% CPU when it is fully in system RAM, and a split such as 48%/52% CPU/GPU when it is shared. On a split, try a smaller model or a s
+- Beste Ollama-Modelle für 4 GB VRAM (2026) | PromptQuorum
+- Phi-4 Mini und Qwen3 4B (je 2,5 GB), Qwen3.5 2B (1,9 GB) und Gemma 3 1B (0,8 GB) können in 4 GB VRAM passen; Llama 3.1 8B (4,9 GB) nicht. Mit 4-Bit-Tags.
+- Auf einer 4-GB-GPU können Modelle bis etwa 4 Milliarden Parameter in 4-Bit passen. In der Ollama-Bibliothek (gelesen am 23. Dezember 2026) sind Phi-4 Mini und Qwen3 4B je 2,5 GB groß, Gemma 3 1B 0,8 GB; Llama 3.1 8B (4,9 GB) passt nicht.
+- Nach dem Laden ollama ps ausführen: „100% GPU“ in der Spalte PROCESSOR heißt, das ganze Modell liegt im VRAM
+- Phi-4 Mini und Qwen3 4B sind mit je 2,5 GB die größten Modelle der Tabelle, die diese Reserve lassen. Qwen3.5 2B ist die neueste Familie und verarbeitet neben Text auch Bilder. Gemma 3 1B und Qwen3 1.7B eignen sich für kleine Dateien mit langem Kontext. Die Dateigrößen stammen aus der <a href="https
+- <strong>Die meisten Standard-Tags bei Ollama sind bereits 4-Bit: phi4-mini, qwen3:1.7b, gemma3:4b und llama3.1:8b haben denselben Datei-Hash wie der Eintrag q4_K_M, eine 4-Bit-Quantisierung.</strong> Die Bibliotheksseite nennt die Quantisierung beim Standard-Tag oft nicht; für Gewissheit laden Sie d
+- qwen3.5:2b — Standard ist mit 2,7–3,1 GB angegeben; qwen3.5:2b-q4_K_M hat 1,9 GB
+- qwen3:4b — der Standard ist dieselbe Datei wie qwen3:4b-thinking-2507-q4_K_M (2,5 GB, 256K Kontext); qwen3:4b-q4_K_M ist ein anderer, älterer Build (2,6 GB, 40K Kontext)
+- So bleibt das Modell auf der GPU
+- <strong>Führen Sie nach dem Laden ollama ps aus: „100% GPU“ in der Spalte PROCESSOR bedeutet laut Ollama-FAQ (gelesen am 23. Dezember 2026), dass das ganze Modell im VRAM liegt.</strong> Eine Aufteilung wie „48%/52% CPU/GPU“ heißt, dass ein Teil des Modells aus dem Arbeitsspeicher läuft, was funktio
+- Auch das Kontextfenster belegt VRAM. Die Ollama-Dokumentation zur Kontextlänge (gelesen am 23. Dezember 2026) nennt als Standard 4k Token auf GPUs mit weniger als 24 GiB VRAM; ein größeres num_ctx braucht daher Cache, für den eine 4-GB-Karte womöglich keinen Platz hat. Diese Einstellungen aus der <a
+- ollama ps — PROCESSOR „100% GPU“ bedeutet: Das Modell liegt vollständig im VRAM
+- num_ctx — das Kontextfenster nur so weit erhöhen, wie der VRAM es zulässt
+- OLLAMA_FLASH_ATTENTION=1 — schaltet Flash Attention ein, das laut Ollama-FAQ den Speicherbedarf bei wachsendem Kontext deutlich senken kann
+- OLLAMA_KV_CACHE_TYPE=q8_0 — laut Ollama-FAQ etwa die Hälfte des Cache-Speichers von f16 (Standard) bei sehr geringem Genauigkeitsverlust; setzt Flash Attention voraus
+- Die meisten. Standard-Tags wie phi4-mini und gemma3:4b haben denselben Hash wie der Eintrag q4_K_M (4-Bit). Einige Standards weichen ab: smollm2 ist q8_0, gemma2:2b ist q4_0. Auch qwen3:4b weicht ab: Der Standard entspricht qwen3:4b-thinking-2507-q4_K_M, nicht qwen3:4b-q4_K_M. Laden Sie einen Tag mi
+- NVIDIA nennt für die RTX 3050 Ti Laptop GPU 4 GB, für die RTX 3050 Laptop GPU 4 oder 6 GB und für GTX 1650 und GTX 1650 Super 4 GB (NVIDIA-Produktseiten, gelesen am 23. Dezember 2026); die AMD RX 6500 XT gibt es ebenfalls mit 4 GB. Ollama verlangt bei NVIDIA Compute Capability 5.0 oder höher und bes
+- Wie groß ist der Ollama-Download?
+- Das hängt von der Plattform ab. Die neueste Ollama-Version auf GitHub, v0.40.25 (veröffentlicht am 19. Dezember 2026), führt für macOS eine Ollama.dmg mit 239 MB, für Linux (amd64) ein Archiv mit 1,8 GB und für Windows eine OllamaSetup.exe mit 2,1 GB auf (GitHub-Release-Seite, gelesen am 23. Dezembe
+- Welches Ollama-Coding-Modell passt in 4 GB VRAM?
+- qwen2.5-coder:3b ist in der Ollama-Bibliothek (gelesen am 23. Dezember 2026) ein Download von 1,9 GB mit 32K Kontextfenster und kann daher mit Platz für den Kontext passen. Der einfache Tag qwen2.5-coder verweist auf das 7B-Modell (4,7 GB), das nicht passt. Phi-4 Mini und Qwen3 4B (je 2,5 GB) sind A
+- Wie prüfe ich, ob ein Modell vollständig auf der GPU läuft?
+- Führen Sie ollama ps aus, solange das Modell geladen ist. Laut Ollama-FAQ (gelesen am 23. Dezember 2026) zeigt die Spalte PROCESSOR 100% GPU, wenn das Modell vollständig im VRAM liegt, 100% CPU, wenn es ganz im Arbeitsspeicher liegt, und eine Aufteilung wie 48%/52% CPU/GPU, wenn es geteilt ist. Bei 
+- Meilleurs modèles Ollama 4 Go VRAM (2026) | PromptQuorum
+- Phi-4 Mini et Qwen3 4B (2,5 Go chacun), Qwen3.5 2B (1,9 Go) et Gemma 3 1B (0,8 Go) peuvent tenir dans 4 Go de VRAM ; Llama 3.1 8B non. Tags 4 bits.
+- Sur un GPU de 4 Go, des modèles jusqu\'à environ 4 milliards de paramètres peuvent tenir en 4 bits. Dans la bibliothèque Ollama (lue le 23 décembre 2026), Phi-4 Mini et Qwen3 4B pèsent 2,5 Go chacun et Gemma 3 1B 0,8 Go ; Llama 3.1 8B (4,9 Go) ne rentre pas.
+- Après le chargement, lancez ollama ps : « 100% GPU » dans la colonne PROCESSOR signifie que tout le modèle est en VRAM
+- Phi-4 Mini et Qwen3 4B sont les plus grands modèles du tableau à laisser cette marge, avec 2,5 Go chacun. Qwen3.5 2B est la famille la plus récente et accepte les images en plus du texte. Gemma 3 1B et Qwen3 1.7B conviennent pour un petit fichier et un long contexte. Les tailles proviennent de la <a
+- Modèle de code, contexte 32K
+- <strong>La plupart des tags Ollama par défaut sont déjà en 4 bits : phi4-mini, qwen3:1.7b, gemma3:4b et llama3.1:8b partagent leur empreinte avec l\'entrée q4_K_M, une quantification 4 bits.</strong> La page de la bibliothèque ne nomme souvent pas la quantification du tag par défaut ; pour être sûr,
+- qwen3.5:2b — par défaut 2,7 à 3,1 Go ; qwen3.5:2b-q4_K_M fait 1,9 Go
+- qwen3:4b — le défaut est le même fichier que qwen3:4b-thinking-2507-q4_K_M (2,5 Go, contexte 256K) ; qwen3:4b-q4_K_M est une autre version, plus ancienne (2,6 Go, contexte 40K)
+- Garder le modèle sur le GPU
+- <strong>Après le chargement, lancez ollama ps : selon la FAQ d\'Ollama (lue le 23 décembre 2026), « 100% GPU » dans la colonne PROCESSOR signifie que tout le modèle est en VRAM.</strong> Une répartition comme « 48%/52% CPU/GPU » signifie qu\'une partie du modèle tourne depuis la RAM système, ce qui 
+- La fenêtre de contexte consomme aussi de la VRAM. La documentation d\'Ollama sur la longueur de contexte (lue le 23 décembre 2026) indique 4k jetons par défaut sur les GPU de moins de 24 GiB de VRAM ; un num_ctx plus grand ajoute donc du cache pour lequel une carte de 4 Go peut manquer de place. Ces
+- ollama ps — PROCESSOR « 100% GPU » : le modèle est entièrement en VRAM
+- num_ctx — n\'augmentez la fenêtre de contexte que dans la limite de la VRAM
+- OLLAMA_FLASH_ATTENTION=1 — active Flash Attention, qui peut, selon la FAQ d\'Ollama, réduire nettement la mémoire utilisée quand le contexte grandit
+- OLLAMA_KV_CACHE_TYPE=q8_0 — selon la FAQ d\'Ollama, environ la moitié de la mémoire de cache de f16 (défaut) pour une très faible perte de précision ; nécessite Flash Attention
+- La plupart. Les tags par défaut comme phi4-mini et gemma3:4b partagent leur empreinte avec l\'entrée q4_K_M (4 bits). Certains défauts diffèrent : smollm2 est en q8_0, gemma2:2b en q4_0. qwen3:4b diffère aussi : son défaut correspond à qwen3:4b-thinking-2507-q4_K_M, pas à qwen3:4b-q4_K_M. Télécharge
+- NVIDIA indique 4 Go pour la RTX 3050 Ti Laptop GPU, 4 ou 6 Go pour la RTX 3050 Laptop GPU et 4 Go pour les GTX 1650 et GTX 1650 Super (pages produit NVIDIA, lues le 23 décembre 2026) ; l\'AMD RX 6500 XT existe aussi en 4 Go. Ollama exige une compute capability NVIDIA de 5.0 ou plus et décrit Vulkan 
+- Combien pèse le téléchargement d\'Ollama ?
+- Cela dépend de la plateforme. La dernière version d\'Ollama sur GitHub, v0.40.25 (publiée le 19 décembre 2026), propose un Ollama.dmg de 239 Mo pour macOS, une archive Linux amd64 de 1,8 Go et un OllamaSetup.exe de 2,1 Go pour Windows (page de version GitHub, lue le 23 décembre 2026). La documentati
+- Quel modèle Ollama de code tient dans 4 Go de VRAM ?
+- qwen2.5-coder:3b est un téléchargement de 1,9 Go avec une fenêtre de contexte de 32K dans la bibliothèque Ollama (lue le 23 décembre 2026) ; il peut donc tenir en laissant de la place pour le contexte. Le tag simple qwen2.5-coder désigne le modèle 7B (4,7 Go), qui ne tient pas. Phi-4 Mini et Qwen3 4
+- Comment vérifier qu\'un modèle tourne entièrement sur le GPU ?
+- Lancez ollama ps pendant que le modèle est chargé. Selon la FAQ d\'Ollama (lue le 23 décembre 2026), la colonne PROCESSOR affiche 100% GPU quand le modèle est entièrement en VRAM, 100% CPU quand il est entièrement en RAM système, et une répartition comme 48%/52% CPU/GPU quand il est partagé. En cas 
+- 4 GB VRAMにはPhi-4 MiniとQwen3 4B（各2.5 GB）、Qwen3.5 2B（1.9 GB）、Gemma 3 1B（0.8 GB）が収まる可能性があります。Llama 3.1 8Bは不可。
+- 4 GB GPUでは、4ビット量子化で約40億パラメータまでのモデルが収まる可能性があります。Ollamaライブラリ（2026年12月23日に読み取り）では、Phi-4 MiniとQwen3 4Bが各2.5 GB、Gemma 3 1Bが0.8 GBで、Llama 3.1 8B（4.9 GB）は収まりません。
+- 読み込み後にollama psを実行します。PROCESSOR列が「100% GPU」なら、モデル全体がVRAMに載っています
+- Phi-4 MiniとQwen3 4Bは、表の中でこの余裕を残せる最大のモデルで、各2.5 GBです。Qwen3.5 2Bは最新ファミリーで、テキストに加えて画像も扱えます。Gemma 3 1BとQwen3 1.7Bは、小さなファイルで長いコンテキストを使いたい場合に向きます。ファイルサイズは<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollamaモデルライブラリ</a>（2026年12月23日に読み取り）によるものです。速度はGPUに依存するため、トークン毎秒
+- <strong>Ollamaの既定タグの多くはすでに4ビットです。phi4-mini、qwen3:1.7b、gemma3:4b、llama3.1:8bは、4ビット量子化であるq4_K_Mと同じファイルハッシュを持ちます。</strong>ライブラリのページでは既定タグの量子化が明記されないことが多いため、確実にするには量子化名入りのタグを取得します（例: ollama run qwen3:4b-thinking-2507-q4_K_M）。
+- qwen3.5:2b — 既定は2.7～3.1 GBと表示。qwen3.5:2b-q4_K_Mは1.9 GB
+- qwen3:4b — 既定はqwen3:4b-thinking-2507-q4_K_Mと同じファイル（2.5 GB、256Kコンテキスト）。qwen3:4b-q4_K_Mは別の古いビルド（2.6 GB、40Kコンテキスト）
+- <strong>モデルの読み込み後にollama psを実行します。OllamaのFAQ（2026年12月23日に読み取り）によると、PROCESSOR列が「100% GPU」ならモデル全体がVRAMに載っています。</strong>「48%/52% CPU/GPU」のように分かれている場合は、モデルの一部がシステムRAMで動いており、動作はしますが遅くなります。
+- コンテキストウィンドウもVRAMを使います。Ollamaのコンテキスト長に関するドキュメント（2026年12月23日に読み取り）では、VRAMが24 GiB未満のGPUの既定は4kトークンとされており、num_ctxを大きくすると、4 GBのカードでは収まらない量のキャッシュが加わることがあります。<a href="https://docs.ollama.com/faq" class="text-primary hover:underline" rel="noopener">OllamaのFAQ</a>にある次の設定が役立つ場合があります。
+- ollama ps — PROCESSORが「100% GPU」ならモデルは完全にVRAM内にあります
+- num_ctx — コンテキストウィンドウはVRAMが許す範囲でのみ広げます
+- OLLAMA_FLASH_ATTENTION=1 — Flash Attentionを有効にします。OllamaのFAQによると、コンテキストが伸びたときのメモリ使用量を大きく減らせます
+- OLLAMA_KV_CACHE_TYPE=q8_0 — OllamaのFAQによると、既定のf16の約半分のキャッシュメモリで、精度の低下はごくわずかです。Flash Attentionが必要です
+- ほとんどです。phi4-miniやgemma3:4bなどの既定タグは、q4_K_M（4ビット）と同じハッシュを持ちます。例外もあり、smollm2はq8_0、gemma2:2bはq4_0です。qwen3:4bも例外で、既定はqwen3:4b-q4_K_Mではなくqwen3:4b-thinking-2507-q4_K_Mと一致します。確実にするにはq4_K_M入りのタグを取得してください。
+- NVIDIAの製品ページ（2026年12月23日に読み取り）では、RTX 3050 Ti Laptop GPUが4 GB、RTX 3050 Laptop GPUが4 GBまたは6 GB、GTX 1650とGTX 1650 Superが4 GBです。AMD RX 6500 XTにも4 GB版があります。OllamaはNVIDIAのcompute capability 5.0以上を必要とし、WindowsとLinuxでは追加のGPUを使う手段としてVulkanを記載しています。RX 6500 XTはROCm対応リストにないため、購入前に<a href="https://docs.ollama.co
+- プラットフォームによって異なります。GitHubの最新リリースv0.40.25（2026年12月19日公開）には、macOS用Ollama.dmgが239 MB、Linux amd64用アーカイブが1.8 GB、Windows用OllamaSetup.exeが2.1 GBと記載されています（GitHubリリースページ、2026年12月23日に読み取り）。OllamaのWindowsドキュメント（2026年12月23日に読み取り）はバイナリのインストールに4 GB以上の空き容量を求めており、モデルはそれぞれ別のダウンロードで、0.3 GB（Gemma 3 270M）から243 GB（Llama 
+- 4 GB VRAMに収まるOllamaのコード向けモデルは？
+- Ollamaライブラリ（2026年12月23日に読み取り）では、qwen2.5-coder:3bは32Kコンテキストでダウンロード1.9 GBのため、コンテキスト用の余地を残して収まる可能性があります。qwen2.5-coderをサイズ指定なしで取得すると7Bモデル（4.7 GB）になり、収まりません。Phi-4 MiniとQwen3 4B（各2.5 GB）は汎用モデルで、軽いコードの質問にも使える場合があります。
+- モデルを読み込んだ状態でollama psを実行します。OllamaのFAQ（2026年12月23日に読み取り）によると、PROCESSOR列は、モデルがすべてVRAM内なら100% GPU、すべてシステムRAM内なら100% CPU、分かれているなら48%/52% CPU/GPUのように表示されます。分かれている場合は、小さいモデルか短いコンテキストを試してください。
+- 4 GB显存可能放下Phi-4 Mini和Qwen3 4B（各2.5 GB）、Qwen3.5 2B（1.9 GB）、Gemma 3 1B（0.8 GB）；Llama 3.1 8B（4.9 GB）放不下。含4位量化标签。
+- 在4 GB显卡上，4位量化下约40亿参数以内的模型有可能放得下。Ollama模型库（读取于2026年12月23日）中，Phi-4 Mini和Qwen3 4B各为2.5 GB，Gemma 3 1B为0.8 GB；Llama 3.1 8B（4.9 GB）放不下。
+- 加载后运行ollama ps：PROCESSOR列显示“100% GPU”表示整个模型都在显存中
+- Phi-4 Mini和Qwen3 4B是表中仍能留出这一余量的最大模型，各2.5 GB。Qwen3.5 2B是最新系列，除文本外还支持图像。Gemma 3 1B和Qwen3 1.7B适合文件小、上下文长的需求。文件大小来自<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama模型库</a>（读取于2026年12月23日）；速度取决于你的GPU，因此这里不列出每秒token数。新一代模型在这个体量上也无法替代它们：Qwen3.6和Qwen3.8都从27B（17-
+- <strong>Ollama的大多数默认标签已是4位：phi4-mini、qwen3:1.7b、gemma3:4b和llama3.1:8b与q4_K_M条目的文件哈希相同，q4_K_M即4位量化。</strong>模型库页面通常不标明默认标签的量化方式，想确认可以拉取名称里带量化的标签，例如ollama run qwen3:4b-thinking-2507-q4_K_M。
+- qwen3.5:2b — 默认标注为2.7–3.1 GB；qwen3.5:2b-q4_K_M为1.9 GB
+- qwen3:4b — 默认与qwen3:4b-thinking-2507-q4_K_M是同一文件（2.5 GB，256K上下文）；qwen3:4b-q4_K_M是另一个较旧的版本（2.6 GB，40K上下文）
+- <strong>模型加载后运行ollama ps：根据Ollama FAQ（读取于2026年12月23日），PROCESSOR列显示“100% GPU”表示整个模型都在显存中。</strong>如果显示“48%/52% CPU/GPU”这样的拆分，说明部分模型在系统内存中运行，能用但更慢。
+- 上下文窗口同样占用显存。Ollama的上下文长度文档（读取于2026年12月23日）给出的默认值是：显存低于24 GiB的GPU为4k token，因此调大num_ctx会增加缓存，4 GB显卡可能放不下。<a href="https://docs.ollama.com/faq" class="text-primary hover:underline" rel="noopener">Ollama FAQ</a>中的以下设置可能有帮助：
+- ollama ps — PROCESSOR为“100% GPU”表示模型完全在显存中
+- num_ctx — 仅在显存允许的范围内调大上下文窗口
+- OLLAMA_FLASH_ATTENTION=1 — 开启Flash Attention；Ollama FAQ称它可在上下文变长时显著减少内存占用
+- OLLAMA_KV_CACHE_TYPE=q8_0 — 据Ollama FAQ，缓存内存约为默认f16的一半，精度损失很小；需要开启Flash Attention
+- 大多数都是。phi4-mini和gemma3:4b等默认标签与q4_K_M（4位）条目的哈希相同。也有例外：smollm2默认是q8_0，gemma2:2b默认是q4_0。qwen3:4b也是例外：默认对应qwen3:4b-thinking-2507-q4_K_M，而不是qwen3:4b-q4_K_M。拉取名称里带q4_K_M的标签即可确保无误。
+- NVIDIA产品页面（读取于2026年12月23日）列出：RTX 3050 Ti Laptop GPU为4 GB，RTX 3050 Laptop GPU为4 GB或6 GB，GTX 1650和GTX 1650 Super为4 GB；AMD RX 6500 XT也有4 GB版本。Ollama要求NVIDIA显卡的compute capability为5.0或更高，并说明在Windows和Linux上可通过Vulkan支持更多GPU。RX 6500 XT不在ROCm列表中，购买前请查看<a href="https://docs.ollama.com/gpu" class="text-primary
+- 因平台而异。GitHub上Ollama的最新版本v0.40.25（2026年12月19日发布）列出：macOS版Ollama.dmg为239 MB，Linux amd64压缩包为1.8 GB，Windows版OllamaSetup.exe为2.1 GB（GitHub发布页，读取于2026年12月23日）。Ollama的Windows文档（读取于2026年12月23日）要求至少4 GB可用空间用于安装程序文件，而每个模型都是单独下载：从0.3 GB（Gemma 3 270M）到243 GB（Llama 3.1 405B）。4 GB显存请选约3 GB或更小的模型。
+- Ollama模型库（读取于2026年12月23日）中，qwen2.5-coder:3b下载大小为1.9 GB，上下文窗口为32K，因此有可能放下并留出上下文空间。不带参数规格的qwen2.5-coder指向7B模型（4.7 GB），放不下。Phi-4 Mini和Qwen3 4B（各2.5 GB）是通用模型，处理简单的代码问题时也可能有帮助。
+- 模型加载后运行ollama ps。根据Ollama FAQ（读取于2026年12月23日），模型完全在显存中时PROCESSOR列显示100% GPU，完全在系统内存中时显示100% CPU，两者共用时显示48%/52% CPU/GPU这样的拆分。出现拆分时，可尝试更小的模型或更短的上下文。
+- Los mejores modelos Ollama para 4 GB de VRAM (2026)
+- Phi-4 Mini y Qwen3 4B (2,5 GB cada uno), Qwen3.5 2B (1,9 GB) y Gemma 3 1B (0,8 GB) pueden caber en 4 GB de VRAM; Llama 3.1 8B no. Con etiquetas de 4 bits.
+- En una GPU de 4 GB pueden caber modelos de hasta unos 4000 millones de parámetros en 4 bits. En la biblioteca de Ollama (leída el 23 de diciembre de 2026), Phi-4 Mini y Qwen3 4B pesan 2,5 GB cada uno y Gemma 3 1B 0,8 GB; Llama 3.1 8B (4,9 GB) no cabe.
+- Tras cargar, ejecute ollama ps: «100% GPU» en la columna PROCESSOR indica que todo el modelo está en VRAM
+- Phi-4 Mini y Qwen3 4B son los mayores modelos de la tabla que dejan ese margen, con 2,5 GB cada uno. Qwen3.5 2B es la familia más reciente y admite imágenes además de texto. Gemma 3 1B y Qwen3 1.7B sirven para un archivo pequeño con contexto largo. Los tamaños proceden de la <a href="https://ollama.
+- Modelo de código, contexto 32K
+- <strong>La mayoría de las etiquetas predeterminadas de Ollama ya son de 4 bits: phi4-mini, qwen3:1.7b, gemma3:4b y llama3.1:8b comparten el hash de archivo con la entrada q4_K_M, una cuantización de 4 bits.</strong> La página de la biblioteca suele no nombrar la cuantización de la etiqueta predeterm
+- qwen3.5:2b — el predeterminado figura con 2,7 a 3,1 GB; qwen3.5:2b-q4_K_M pesa 1,9 GB
+- qwen3:4b — el predeterminado es el mismo archivo que qwen3:4b-thinking-2507-q4_K_M (2,5 GB, contexto 256K); qwen3:4b-q4_K_M es otra compilación, más antigua (2,6 GB, contexto 40K)
+- Cómo mantener el modelo en la GPU
+- <strong>Tras cargar el modelo, ejecute ollama ps: según las preguntas frecuentes de Ollama (leídas el 23 de diciembre de 2026), «100% GPU» en la columna PROCESSOR significa que todo el modelo está en VRAM.</strong> Un reparto como «48%/52% CPU/GPU» indica que parte del modelo se ejecuta desde la RAM
+- La ventana de contexto también consume VRAM. La documentación de Ollama sobre la longitud de contexto (leída el 23 de diciembre de 2026) indica 4k tokens por defecto en GPU con menos de 24 GiB de VRAM, así que un num_ctx mayor añade caché para la que una tarjeta de 4 GB quizá no tenga sitio. Estos a
+- ollama ps — PROCESSOR «100% GPU» significa que el modelo está entero en VRAM
+- num_ctx — amplíe la ventana de contexto solo hasta donde permita la VRAM
+- OLLAMA_FLASH_ATTENTION=1 — activa Flash Attention, que según las preguntas frecuentes de Ollama puede reducir bastante el uso de memoria al crecer el contexto
+- OLLAMA_KV_CACHE_TYPE=q8_0 — según las preguntas frecuentes de Ollama, usa aproximadamente la mitad de memoria de caché que f16 (predeterminado) con una pérdida de precisión muy pequeña; requiere Flash Attention
+- La mayoría. Etiquetas predeterminadas como phi4-mini y gemma3:4b comparten el hash con la entrada q4_K_M (4 bits). Algunas difieren: smollm2 es q8_0 y gemma2:2b es q4_0. qwen3:4b también difiere: su etiqueta predeterminada coincide con qwen3:4b-thinking-2507-q4_K_M, no con qwen3:4b-q4_K_M. Descargue
+- NVIDIA indica 4 GB para la RTX 3050 Ti Laptop GPU, 4 o 6 GB para la RTX 3050 Laptop GPU y 4 GB para la GTX 1650 y la GTX 1650 Super (páginas de producto de NVIDIA, leídas el 23 de diciembre de 2026); la AMD RX 6500 XT también se vende con 4 GB. Ollama exige compute capability 5.0 o superior en NVIDI
+- Depende de la plataforma. La versión más reciente de Ollama en GitHub, v0.40.25 (publicada el 19 de diciembre de 2026), incluye un Ollama.dmg de 239 MB para macOS, un archivo Linux amd64 de 1,8 GB y un OllamaSetup.exe de 2,1 GB para Windows (página de la versión en GitHub, leída el 23 de diciembre d
+- ¿Qué modelo de código de Ollama cabe en 4 GB de VRAM?
+- En la biblioteca de Ollama (leída el 23 de diciembre de 2026), qwen2.5-coder:3b es una descarga de 1,9 GB con ventana de contexto de 32K, así que puede caber dejando espacio para el contexto. La etiqueta simple qwen2.5-coder apunta al modelo de 7B (4,7 GB), que no cabe. Phi-4 Mini y Qwen3 4B (2,5 GB
+- ¿Cómo compruebo que un modelo se ejecuta por completo en la GPU?
+- Ejecute ollama ps con el modelo cargado. Según las preguntas frecuentes de Ollama (leídas el 23 de diciembre de 2026), la columna PROCESSOR muestra 100% GPU cuando el modelo está entero en VRAM, 100% CPU cuando está entero en la RAM del sistema y un reparto como 48%/52% CPU/GPU cuando se comparte. S
+- Phi-4 Mini e Qwen3 4B (2,5 GB cada), Qwen3.5 2B (1,9 GB) e Gemma 3 1B (0,8 GB) podem caber em 4 GB de VRAM; Llama 3.1 8B (4,9 GB) não. Com tags de 4 bits.
+- Em uma GPU de 4 GB, modelos de até cerca de 4 bilhões de parâmetros podem caber em 4 bits. Na biblioteca do Ollama (lida em 23 de dezembro de 2026), Phi-4 Mini e Qwen3 4B têm 2,5 GB cada e Gemma 3 1B tem 0,8 GB; Llama 3.1 8B (4,9 GB) não cabe.
+- Depois de carregar, execute ollama ps: «100% GPU» na coluna PROCESSOR significa que o modelo inteiro está na VRAM
+- Phi-4 Mini e Qwen3 4B são os maiores modelos da tabela que deixam essa folga, com 2,5 GB cada. Qwen3.5 2B é a família mais recente e aceita imagens além de texto. Gemma 3 1B e Qwen3 1.7B servem para um arquivo pequeno com contexto longo. Os tamanhos vêm da <a href="https://ollama.com/library" class=
+- Modelo de código, contexto de 32K
+- <strong>A maioria das tags padrão do Ollama já é de 4 bits: phi4-mini, qwen3:1.7b, gemma3:4b e llama3.1:8b compartilham o hash do arquivo com a entrada q4_K_M, uma quantização de 4 bits.</strong> A página da biblioteca muitas vezes não nomeia a quantização da tag padrão; para ter certeza, baixe a ta
+- qwen3.5:2b — o padrão consta com 2,7 a 3,1 GB; qwen3.5:2b-q4_K_M tem 1,9 GB
+- qwen3:4b — o padrão é o mesmo arquivo que qwen3:4b-thinking-2507-q4_K_M (2,5 GB, contexto de 256K); qwen3:4b-q4_K_M é outra versão, mais antiga (2,6 GB, contexto de 40K)
+- Como manter o modelo na GPU
+- <strong>Depois de carregar o modelo, execute ollama ps: segundo o FAQ do Ollama (lido em 23 de dezembro de 2026), «100% GPU» na coluna PROCESSOR significa que o modelo inteiro está na VRAM.</strong> Uma divisão como «48%/52% CPU/GPU» indica que parte do modelo roda a partir da RAM do sistema, o que 
+- A janela de contexto também usa VRAM. A documentação do Ollama sobre o tamanho do contexto (lida em 23 de dezembro de 2026) indica 4k tokens como padrão em GPUs com menos de 24 GiB de VRAM; um num_ctx maior acrescenta cache para o qual uma placa de 4 GB pode não ter espaço. Estes ajustes do <a href=
+- ollama ps — PROCESSOR «100% GPU» significa que o modelo está inteiro na VRAM
+- num_ctx — aumente a janela de contexto só até onde a VRAM permitir
+- OLLAMA_FLASH_ATTENTION=1 — ativa o Flash Attention, que, segundo o FAQ do Ollama, pode reduzir bastante o uso de memória conforme o contexto cresce
+- OLLAMA_KV_CACHE_TYPE=q8_0 — segundo o FAQ do Ollama, cerca de metade da memória de cache do f16 (padrão), com perda de precisão muito pequena; exige Flash Attention
+- A maioria. Tags padrão como phi4-mini e gemma3:4b compartilham o hash com a entrada q4_K_M (4 bits). Algumas diferem: smollm2 é q8_0 e gemma2:2b é q4_0. O qwen3:4b também difere: o padrão corresponde a qwen3:4b-thinking-2507-q4_K_M, não a qwen3:4b-q4_K_M. Baixe uma tag com q4_K_M no nome para ter ce
+- A NVIDIA lista 4 GB para a RTX 3050 Ti Laptop GPU, 4 ou 6 GB para a RTX 3050 Laptop GPU e 4 GB para a GTX 1650 e a GTX 1650 Super (páginas de produto da NVIDIA, lidas em 23 de dezembro de 2026); a AMD RX 6500 XT também é vendida com 4 GB. O Ollama exige compute capability 5.0 ou superior na NVIDIA e
+- Depende da plataforma. A versão mais recente do Ollama no GitHub, v0.40.25 (publicada em 19 de dezembro de 2026), lista um Ollama.dmg de 239 MB para macOS, um arquivo Linux amd64 de 1,8 GB e um OllamaSetup.exe de 2,1 GB para Windows (página da versão no GitHub, lida em 23 de dezembro de 2026). A doc
+- Qual modelo de código do Ollama cabe em 4 GB de VRAM?
+- Na biblioteca do Ollama (lida em 23 de dezembro de 2026), o qwen2.5-coder:3b é um download de 1,9 GB com janela de contexto de 32K, então pode caber deixando espaço para o contexto. A tag simples qwen2.5-coder aponta para o modelo de 7B (4,7 GB), que não cabe. Phi-4 Mini e Qwen3 4B (2,5 GB cada) são
+- Como verifico se um modelo roda inteiramente na GPU?
+- Execute ollama ps com o modelo carregado. Segundo o FAQ do Ollama (lido em 23 de dezembro de 2026), a coluna PROCESSOR mostra 100% GPU quando o modelo está inteiro na VRAM, 100% CPU quando está inteiro na RAM do sistema e uma divisão como 48%/52% CPU/GPU quando é compartilhado. Havendo divisão, test
+- قد تتسع ⁨4 GB VRAM⁩ لـ⁨Phi-4 Mini⁩ و⁨Qwen3 4B⁩ (⁨2.5 GB⁩ لكل منهما) و⁨Qwen3.5 2B⁩ (⁨1.9 GB⁩) و⁨Gemma 3 1B⁩ (⁨0.8 GB⁩). أما ⁨Llama 3.1 8B⁩ فلا يتسع.
+- على بطاقة 4 GB قد تتسع نماذج حتى نحو 4 مليارات معامل بتكميم 4 بت. في مكتبة Ollama (قُرئت في 23 ديسمبر 2026) حجم تنزيل Phi-4 Mini وQwen3 4B هو 2.5 GB لكل منهما، وGemma 3 1B هو 0.8 GB؛ أما Llama 3.1 8B (‏4.9 GB) فلا يتسع.
+- بعد التحميل شغّل ollama ps: القيمة "100% GPU" في عمود PROCESSOR تعني أن النموذج كله في VRAM
+- Phi-4 Mini وQwen3 4B هما أكبر نموذجين في الجدول يتركان هذا الهامش، بواقع 2.5 GB لكل منهما. Qwen3.5 2B هو أحدث عائلة ويقبل الصور إضافة إلى النص. يناسب Gemma 3 1B وQwen3 1.7B ملفاً صغيراً بسياق طويل. الأحجام من <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">مك
+- <strong>معظم وسوم Ollama الافتراضية بتكميم 4 بت أصلاً: phi4-mini وqwen3:1.7b وgemma3:4b وllama3.1:8b تشترك في بصمة الملف مع إدخال q4_K_M، وهو تكميم 4 بت.</strong> كثيراً ما لا تذكر صفحة المكتبة التكميم في الوسم الافتراضي، ولليقين نزّل الوسم الذي يحمل التكميم في اسمه، مثل ollama run qwen3:4b-thinking
+- qwen3.5:2b — الافتراضي مدرج بحجم 2.7–3.1 GB؛ وqwen3.5:2b-q4_K_M حجمه 1.9 GB
+- qwen3:4b — الافتراضي هو الملف نفسه qwen3:4b-thinking-2507-q4_K_M (‏2.5 GB، سياق 256K)؛ أما qwen3:4b-q4_K_M فهو إصدار آخر أقدم (‏2.6 GB، سياق 40K)
+- إبقاء النموذج على البطاقة
+- <strong>بعد تحميل النموذج شغّل ollama ps: بحسب الأسئلة الشائعة لـ Ollama (قُرئت في 23 ديسمبر 2026)، تعني القيمة "100% GPU" في عمود PROCESSOR أن النموذج كله في VRAM.</strong> أما التوزيع مثل "48%/52% CPU/GPU" فيعني أن جزءاً من النموذج يعمل من ذاكرة النظام، وهذا يعمل لكنه أبطأ.
+- نافذة السياق تستهلك VRAM أيضاً. توثيق Ollama عن طول السياق (قُرئ في 23 ديسمبر 2026) يذكر 4k رمز افتراضياً على البطاقات التي تقل عن 24 GiB من VRAM، لذا فإن رفع num_ctx يضيف ذاكرة مؤقتة قد لا تتسع لها بطاقة 4 GB. وقد تفيد هذه الإعدادات من <a href="https://docs.ollama.com/faq" class="text-primary hover
+- ollama ps — القيمة "100% GPU" في PROCESSOR تعني أن النموذج كله في VRAM
+- num_ctx — ارفع نافذة السياق بالقدر الذي يسمح به VRAM فقط
+- OLLAMA_FLASH_ATTENTION=1 — يفعّل Flash Attention، وتذكر الأسئلة الشائعة لـ Ollama أنه قد يقلل استهلاك الذاكرة كثيراً مع نمو السياق
+- OLLAMA_KV_CACHE_TYPE=q8_0 — بحسب الأسئلة الشائعة لـ Ollama، نحو نصف ذاكرة التخزين المؤقت لـ f16 (الافتراضي) مع فقدان دقة صغير جداً؛ ويتطلب Flash Attention
+- معظمها. الوسوم الافتراضية مثل phi4-mini وgemma3:4b تشترك في البصمة مع إدخال q4_K_M (4 بت). بعض الافتراضيات تختلف: smollm2 هو q8_0 وgemma2:2b هو q4_0. ويختلف qwen3:4b أيضاً: افتراضيه يطابق qwen3:4b-thinking-2507-q4_K_M لا qwen3:4b-q4_K_M. نزّل وسماً يحمل q4_K_M في اسمه لتتأكد.
+- تذكر صفحات منتجات NVIDIA (قُرئت في 23 ديسمبر 2026) سعة 4 GB لبطاقة RTX 3050 Ti Laptop GPU، و4 أو 6 GB لبطاقة RTX 3050 Laptop GPU، و4 GB لبطاقتي GTX 1650 وGTX 1650 Super؛ كما تُباع AMD RX 6500 XT بسعة 4 GB. يشترط Ollama مع بطاقات NVIDIA compute capability بقيمة 5.0 أو أعلى، ويذكر Vulkan طريقاً إلى بط
+- ما حجم تنزيل Ollama نفسه؟
+- يعتمد ذلك على المنصة. تذكر آخر نسخة من Ollama على GitHub، وهي v0.40.25 (نُشرت في 19 ديسمبر 2026)، ملف Ollama.dmg لنظام macOS بحجم 239 MB، وأرشيف Linux amd64 بحجم 1.8 GB، وملف OllamaSetup.exe لنظام Windows بحجم 2.1 GB (صفحة الإصدار على GitHub، قُرئت في 23 ديسمبر 2026). وتطلب وثائق Ollama لنظام Window
+- أي نموذج برمجة في Ollama يتسع في 4 GB VRAM؟
+- في مكتبة Ollama (قُرئت في 23 ديسمبر 2026) يبلغ حجم تنزيل qwen2.5-coder:3b ‏1.9 GB بنافذة سياق 32K، لذا قد يتسع مع ترك مساحة للسياق. أما الوسم المجرد qwen2.5-coder فيشير إلى نموذج 7B (‏4.7 GB) الذي لا يتسع. وPhi-4 Mini وQwen3 4B (‏2.5 GB لكل منهما) نموذجان عامان قد يفيدان أيضاً في أسئلة البرمجة البسي
+- كيف أتحقق من أن النموذج يعمل بالكامل على البطاقة؟
+- شغّل ollama ps والنموذج محمّل. بحسب الأسئلة الشائعة لـ Ollama (قُرئت في 23 ديسمبر 2026) يعرض عمود PROCESSOR القيمة 100% GPU عندما يكون النموذج كله في VRAM، و100% CPU عندما يكون كله في ذاكرة النظام، وتوزيعاً مثل 48%/52% CPU/GPU عندما يكون موزعاً بينهما. عند التوزيع جرّب نموذجاً أصغر أو سياقاً أقصر.
+- 4GB VRAM에는 Phi-4 Mini·Qwen3 4B(각 2.5GB), Qwen3.5 2B(1.9GB), Gemma 3 1B(0.8GB)가 들어갈 수 있습니다. Llama 3.1 8B는 불가.
+- 4GB GPU에는 4비트 양자화 기준 약 40억 파라미터까지의 모델이 들어갈 수 있습니다. Ollama 라이브러리(2026년 12월 23일에 읽음)에서 Phi-4 Mini와 Qwen3 4B는 각 2.5GB, Gemma 3 1B는 0.8GB이며, Llama 3.1 8B(4.9GB)는 들어가지 않습니다.
+- 로드 후 ollama ps를 실행하십시오. PROCESSOR 열이 "100% GPU"이면 모델 전체가 VRAM에 있습니다
+- Phi-4 Mini와 Qwen3 4B는 표에서 이 여유를 남기는 가장 큰 모델이며 각 2.5GB입니다. Qwen3.5 2B는 최신 계열로 텍스트와 함께 이미지도 처리합니다. Gemma 3 1B와 Qwen3 1.7B는 작은 파일에 긴 컨텍스트가 필요할 때 적합합니다. 파일 크기는 <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama 모델 라이브러리</a>(2026년 12월 23일에 읽음) 기준이며, 속도는 GPU에 따
+- <strong>Ollama 기본 태그의 대부분은 이미 4비트입니다: phi4-mini, qwen3:1.7b, gemma3:4b, llama3.1:8b는 4비트 양자화인 q4_K_M 항목과 파일 해시가 같습니다.</strong> 라이브러리 페이지는 기본 태그의 양자화를 명시하지 않는 경우가 많으므로, 확실히 하려면 이름에 양자화가 들어 있는 태그를 받으십시오. 예: ollama run qwen3:4b-thinking-2507-q4_K_M.
+- qwen3.5:2b — 기본은 2.7~3.1GB로 표기. qwen3.5:2b-q4_K_M은 1.9GB
+- qwen3:4b — 기본은 qwen3:4b-thinking-2507-q4_K_M과 같은 파일(2.5GB, 256K 컨텍스트). qwen3:4b-q4_K_M은 다른 구버전 빌드(2.6GB, 40K 컨텍스트)
+- <strong>모델을 로드한 뒤 ollama ps를 실행하십시오. Ollama FAQ(2026년 12월 23일에 읽음)에 따르면 PROCESSOR 열이 "100% GPU"이면 모델 전체가 VRAM에 있습니다.</strong> "48%/52% CPU/GPU"처럼 나뉘어 있으면 모델 일부가 시스템 RAM에서 실행되며, 동작은 하지만 느립니다.
+- 컨텍스트 윈도우도 VRAM을 사용합니다. Ollama의 컨텍스트 길이 문서(2026년 12월 23일에 읽음)는 VRAM이 24 GiB 미만인 GPU의 기본값을 4k 토큰으로 안내하므로, num_ctx를 키우면 4GB 카드에는 자리가 없을 수 있는 캐시가 추가됩니다. <a href="https://docs.ollama.com/faq" class="text-primary hover:underline" rel="noopener">Ollama FAQ</a>의 다음 설정이 도움이 될 수 있습니다:
+- ollama ps — PROCESSOR가 "100% GPU"이면 모델이 전부 VRAM에 있습니다
+- num_ctx — 컨텍스트 윈도우는 VRAM이 허용하는 만큼만 늘리십시오
+- OLLAMA_FLASH_ATTENTION=1 — Flash Attention을 켭니다. Ollama FAQ에 따르면 컨텍스트가 길어질 때 메모리 사용을 크게 줄일 수 있습니다
+- OLLAMA_KV_CACHE_TYPE=q8_0 — Ollama FAQ에 따르면 기본값 f16의 약 절반 캐시 메모리를 쓰며 정밀도 손실은 매우 작습니다. Flash Attention이 필요합니다
+- 대부분입니다. phi4-mini, gemma3:4b 같은 기본 태그는 q4_K_M(4비트) 항목과 해시가 같습니다. 예외도 있어 smollm2는 q8_0, gemma2:2b는 q4_0입니다. qwen3:4b도 예외로, 기본은 qwen3:4b-q4_K_M이 아니라 qwen3:4b-thinking-2507-q4_K_M과 일치합니다. 확실히 하려면 이름에 q4_K_M이 들어간 태그를 받으십시오.
+- NVIDIA 제품 페이지(2026년 12월 23일에 읽음)에는 RTX 3050 Ti Laptop GPU가 4GB, RTX 3050 Laptop GPU가 4GB 또는 6GB, GTX 1650과 GTX 1650 Super가 4GB로 나와 있으며, AMD RX 6500 XT도 4GB 제품이 판매됩니다. Ollama는 NVIDIA의 compute capability 5.0 이상을 요구하고, Windows와 Linux에서 추가 GPU를 쓰는 방법으로 Vulkan을 안내합니다. RX 6500 XT는 ROCm 지원 목록에 없으므로 구매 전에 <
+- Ollama 자체의 다운로드 크기는 얼마입니까?
+- 플랫폼에 따라 다릅니다. GitHub의 최신 Ollama 릴리스 v0.40.25(2026년 12월 19일 게시)에는 macOS용 Ollama.dmg 239MB, Linux amd64 아카이브 1.8GB, Windows용 OllamaSetup.exe 2.1GB가 올라와 있습니다(GitHub 릴리스 페이지, 2026년 12월 23일에 읽음). Ollama의 Windows 문서(2026년 12월 23일에 읽음)는 바이너리 설치에 4GB 이상의 여유 공간을 요구하며, 모델은 각각 별도 다운로드로 0.3GB(Gemma 3 270M)부터 24
+- 4GB VRAM에 들어가는 Ollama 코딩 모델은 무엇입니까?
+- Ollama 라이브러리(2026년 12월 23일에 읽음)에서 qwen2.5-coder:3b는 다운로드 1.9GB에 32K 컨텍스트 윈도우를 제공하므로, 컨텍스트 여유를 남기고 들어갈 수 있습니다. 크기 지정 없는 qwen2.5-coder는 7B 모델(4.7GB)을 가리키며 들어가지 않습니다. Phi-4 Mini와 Qwen3 4B(각 2.5GB)는 범용 모델로, 간단한 코드 질문에도 도움이 될 수 있습니다.
+- 모델이 GPU에서만 실행되는지 어떻게 확인합니까?
+- 모델이 로드된 상태에서 ollama ps를 실행하십시오. Ollama FAQ(2026년 12월 23일에 읽음)에 따르면 PROCESSOR 열은 모델이 전부 VRAM에 있으면 100% GPU, 전부 시스템 RAM에 있으면 100% CPU, 나뉘어 있으면 48%/52% CPU/GPU 같은 비율로 표시됩니다. 나뉘어 있다면 더 작은 모델이나 더 짧은 컨텍스트를 시도하십시오.
+
+## 2026-12-23 (vs origin/main)
+- Best Ollama Models Under 4 GB VRAM (2026) | PromptQuorum
+- Phi-4 Mini and Qwen3 4B (2.5 GB each), Qwen3.5 2B (1.9 GB) and Gemma 3 1B (0.8 GB) can fit in 4 GB VRAM; Llama 3.1 8B (4.9 GB) cannot. 4-bit tags included.
+- On a 4 GB GPU, models up to about 4 billion parameters can fit at 4-bit. In the Ollama library (read on 23 December 2026), Phi-4 Mini and Qwen3 4B download at 2.5 GB each and Gemma 3 1B at 0.8 GB; Llama 3.1 8B (4.9 GB) does not fit.
+- Run ollama ps after loading: "100% GPU" in the PROCESSOR column means the whole model is in VRAM
+- Phi-4 Mini and Qwen3 4B are the largest models in the table that leave that headroom, at 2.5 GB each. Qwen3.5 2B is the newest family and accepts images as well as text. Gemma 3 1B and Qwen3 1.7B suit a small file with a long context. File sizes come from the <a href="https://ollama.com/library" cla
+- <strong>Most Ollama default tags are already 4-bit: phi4-mini, qwen3:1.7b, gemma3:4b and llama3.1:8b share their file hash with the q4_K_M entry, a 4-bit quantization.</strong> The library page often does not name the quantization on the default tag, so for certainty pull the tag with it in the name
+- qwen3.5:2b — default is listed as 2.7–3.1 GB; qwen3.5:2b-q4_K_M is 1.9 GB
+- qwen3:4b — the default is the same file as qwen3:4b-thinking-2507-q4_K_M (2.5 GB, 256K context); qwen3:4b-q4_K_M is a different, older build (2.6 GB, 40K context)
+- Keeping the Model on the GPU
+- <strong>After a model loads, run ollama ps: according to the Ollama FAQ (read on 23 December 2026), "100% GPU" in the PROCESSOR column means the whole model sits in VRAM.</strong> A split such as "48%/52% CPU/GPU" means part of the model runs from system RAM, which works but is slower.
+- The context window uses VRAM as well. The Ollama context-length documentation (read on 23 December 2026) gives a default of 4k tokens on GPUs with under 24 GiB of VRAM, so a larger num_ctx adds cache that a 4 GB card may not have room for. These settings from the <a href="https://docs.ollama.com/faq
+- ollama ps — PROCESSOR "100% GPU" means the model is fully in VRAM
+- num_ctx — raise the context window only as far as VRAM allows
+- OLLAMA_FLASH_ATTENTION=1 — turns on Flash Attention, which the Ollama FAQ says can significantly reduce memory use as the context grows
+- OLLAMA_KV_CACHE_TYPE=q8_0 — per the Ollama FAQ, about half the cache memory of the default f16 with a very small loss in precision; needs Flash Attention
+- Most of them. Default tags such as phi4-mini and gemma3:4b share their hash with the q4_K_M (4-bit) entry. Some defaults differ: smollm2 is q8_0 and gemma2:2b is q4_0. qwen3:4b differs too: its default matches qwen3:4b-thinking-2507-q4_K_M, not qwen3:4b-q4_K_M. Pull a tag with q4_K_M in its name to 
+- What GPU has 4 GB VRAM (RTX 3050 Laptop, GTX 1650)?
+- NVIDIA lists the RTX 3050 Ti Laptop GPU with 4 GB, the RTX 3050 Laptop GPU with 4 GB or 6 GB, and the GTX 1650 and GTX 1650 Super with 4 GB (NVIDIA product pages, read on 23 December 2026); the AMD RX 6500 XT is also sold with 4 GB. Ollama requires NVIDIA compute capability 5.0 or higher and documen
+- How big is the Ollama download?
+- It depends on the platform. The latest Ollama release on GitHub, v0.40.25 (published 19 December 2026), lists a 239 MB macOS Ollama.dmg, a 1.8 GB Linux amd64 archive and a 2.1 GB Windows OllamaSetup.exe (GitHub release page, read on 23 December 2026). The Ollama Windows documentation (read on 23 Dec
+- Which Ollama coding model fits 4 GB VRAM?
+- qwen2.5-coder:3b is a 1.9 GB download with a 32K context window in the Ollama library (read on 23 December 2026), so it can fit with room left for context. The plain qwen2.5-coder tag points to the 7B model (4.7 GB), which does not fit. Phi-4 Mini and Qwen3 4B (2.5 GB each) are general models that c
+- How do I check that a model runs fully on the GPU?
+- Run ollama ps while the model is loaded. According to the Ollama FAQ (read on 23 December 2026), the PROCESSOR column shows 100% GPU when the model is fully in VRAM, 100% CPU when it is fully in system RAM, and a split such as 48%/52% CPU/GPU when it is shared. On a split, try a smaller model or a s
+- Beste Ollama-Modelle für 4 GB VRAM (2026) | PromptQuorum
+- Phi-4 Mini und Qwen3 4B (je 2,5 GB), Qwen3.5 2B (1,9 GB) und Gemma 3 1B (0,8 GB) können in 4 GB VRAM passen; Llama 3.1 8B (4,9 GB) nicht. Mit 4-Bit-Tags.
+- Auf einer 4-GB-GPU können Modelle bis etwa 4 Milliarden Parameter in 4-Bit passen. In der Ollama-Bibliothek (gelesen am 23. Dezember 2026) sind Phi-4 Mini und Qwen3 4B je 2,5 GB groß, Gemma 3 1B 0,8 GB; Llama 3.1 8B (4,9 GB) passt nicht.
+- Nach dem Laden ollama ps ausführen: „100% GPU“ in der Spalte PROCESSOR heißt, das ganze Modell liegt im VRAM
+- Phi-4 Mini und Qwen3 4B sind mit je 2,5 GB die größten Modelle der Tabelle, die diese Reserve lassen. Qwen3.5 2B ist die neueste Familie und verarbeitet neben Text auch Bilder. Gemma 3 1B und Qwen3 1.7B eignen sich für kleine Dateien mit langem Kontext. Die Dateigrößen stammen aus der <a href="https
+- <strong>Die meisten Standard-Tags bei Ollama sind bereits 4-Bit: phi4-mini, qwen3:1.7b, gemma3:4b und llama3.1:8b haben denselben Datei-Hash wie der Eintrag q4_K_M, eine 4-Bit-Quantisierung.</strong> Die Bibliotheksseite nennt die Quantisierung beim Standard-Tag oft nicht; für Gewissheit laden Sie d
+- qwen3.5:2b — Standard ist mit 2,7–3,1 GB angegeben; qwen3.5:2b-q4_K_M hat 1,9 GB
+- qwen3:4b — der Standard ist dieselbe Datei wie qwen3:4b-thinking-2507-q4_K_M (2,5 GB, 256K Kontext); qwen3:4b-q4_K_M ist ein anderer, älterer Build (2,6 GB, 40K Kontext)
+- So bleibt das Modell auf der GPU
+- <strong>Führen Sie nach dem Laden ollama ps aus: „100% GPU“ in der Spalte PROCESSOR bedeutet laut Ollama-FAQ (gelesen am 23. Dezember 2026), dass das ganze Modell im VRAM liegt.</strong> Eine Aufteilung wie „48%/52% CPU/GPU“ heißt, dass ein Teil des Modells aus dem Arbeitsspeicher läuft, was funktio
+- Auch das Kontextfenster belegt VRAM. Die Ollama-Dokumentation zur Kontextlänge (gelesen am 23. Dezember 2026) nennt als Standard 4k Token auf GPUs mit weniger als 24 GiB VRAM; ein größeres num_ctx braucht daher Cache, für den eine 4-GB-Karte womöglich keinen Platz hat. Diese Einstellungen aus der <a
+- ollama ps — PROCESSOR „100% GPU“ bedeutet: Das Modell liegt vollständig im VRAM
+- num_ctx — das Kontextfenster nur so weit erhöhen, wie der VRAM es zulässt
+- OLLAMA_FLASH_ATTENTION=1 — schaltet Flash Attention ein, das laut Ollama-FAQ den Speicherbedarf bei wachsendem Kontext deutlich senken kann
+- OLLAMA_KV_CACHE_TYPE=q8_0 — laut Ollama-FAQ etwa die Hälfte des Cache-Speichers von f16 (Standard) bei sehr geringem Genauigkeitsverlust; setzt Flash Attention voraus
+- Die meisten. Standard-Tags wie phi4-mini und gemma3:4b haben denselben Hash wie der Eintrag q4_K_M (4-Bit). Einige Standards weichen ab: smollm2 ist q8_0, gemma2:2b ist q4_0. Auch qwen3:4b weicht ab: Der Standard entspricht qwen3:4b-thinking-2507-q4_K_M, nicht qwen3:4b-q4_K_M. Laden Sie einen Tag mi
+- Welche GPU hat 4 GB VRAM (RTX 3050 Laptop, GTX 1650)?
+- NVIDIA nennt für die RTX 3050 Ti Laptop GPU 4 GB, für die RTX 3050 Laptop GPU 4 oder 6 GB und für GTX 1650 und GTX 1650 Super 4 GB (NVIDIA-Produktseiten, gelesen am 23. Dezember 2026); die AMD RX 6500 XT gibt es ebenfalls mit 4 GB. Ollama verlangt bei NVIDIA Compute Capability 5.0 oder höher und bes
+- Wie groß ist der Ollama-Download?
+- Das hängt von der Plattform ab. Die neueste Ollama-Version auf GitHub, v0.40.25 (veröffentlicht am 19. Dezember 2026), führt für macOS eine Ollama.dmg mit 239 MB, für Linux (amd64) ein Archiv mit 1,8 GB und für Windows eine OllamaSetup.exe mit 2,1 GB auf (GitHub-Release-Seite, gelesen am 23. Dezembe
+- Welches Ollama-Coding-Modell passt in 4 GB VRAM?
+- qwen2.5-coder:3b ist in der Ollama-Bibliothek (gelesen am 23. Dezember 2026) ein Download von 1,9 GB mit 32K Kontextfenster und kann daher mit Platz für den Kontext passen. Der einfache Tag qwen2.5-coder verweist auf das 7B-Modell (4,7 GB), das nicht passt. Phi-4 Mini und Qwen3 4B (je 2,5 GB) sind A
+- Wie prüfe ich, ob ein Modell vollständig auf der GPU läuft?
+- Führen Sie ollama ps aus, solange das Modell geladen ist. Laut Ollama-FAQ (gelesen am 23. Dezember 2026) zeigt die Spalte PROCESSOR 100% GPU, wenn das Modell vollständig im VRAM liegt, 100% CPU, wenn es ganz im Arbeitsspeicher liegt, und eine Aufteilung wie 48%/52% CPU/GPU, wenn es geteilt ist. Bei 
+- Meilleurs modèles Ollama 4 Go VRAM (2026) | PromptQuorum
+- Phi-4 Mini et Qwen3 4B (2,5 Go chacun), Qwen3.5 2B (1,9 Go) et Gemma 3 1B (0,8 Go) peuvent tenir dans 4 Go de VRAM ; Llama 3.1 8B non. Tags 4 bits.
+- Sur un GPU de 4 Go, des modèles jusqu\'à environ 4 milliards de paramètres peuvent tenir en 4 bits. Selon la bibliothèque Ollama (lue le 23 décembre 2026), Phi-4 Mini et Qwen3 4B pèsent 2,5 Go chacun ; Llama 3.1 8B (4,9 Go) ne rentre pas.
+- Après le chargement, lancez ollama ps : « 100% GPU » dans la colonne PROCESSOR signifie que tout le modèle est en VRAM
+- Phi-4 Mini et Qwen3 4B sont les plus grands modèles du tableau à laisser cette marge, avec 2,5 Go chacun. Qwen3.5 2B est la famille la plus récente et accepte les images en plus du texte. Gemma 3 1B et Qwen3 1.7B conviennent pour un petit fichier et un long contexte. Les tailles proviennent de la <a
+- Modèle de code, contexte 32K
+- <strong>La plupart des tags Ollama par défaut sont déjà en 4 bits : phi4-mini, qwen3:1.7b, gemma3:4b et llama3.1:8b partagent leur empreinte avec l\'entrée q4_K_M, une quantification 4 bits.</strong> La page de la bibliothèque ne nomme souvent pas la quantification du tag par défaut ; pour être sûr,
+- qwen3.5:2b — par défaut 2,7 à 3,1 Go ; qwen3.5:2b-q4_K_M fait 1,9 Go
+- qwen3:4b — le défaut est le même fichier que qwen3:4b-thinking-2507-q4_K_M (2,5 Go, contexte 256K) ; qwen3:4b-q4_K_M est une autre version, plus ancienne (2,6 Go, contexte 40K)
+- Garder le modèle sur le GPU
+- <strong>Après le chargement, lancez ollama ps : selon la FAQ d\'Ollama (lue le 23 décembre 2026), « 100% GPU » dans la colonne PROCESSOR signifie que tout le modèle est en VRAM.</strong> Une répartition comme « 48%/52% CPU/GPU » signifie qu\'une partie du modèle tourne depuis la RAM système, ce qui 
+- La fenêtre de contexte consomme aussi de la VRAM. La documentation d\'Ollama sur la longueur de contexte (lue le 23 décembre 2026) indique 4k jetons par défaut sur les GPU de moins de 24 GiB de VRAM ; un num_ctx plus grand ajoute donc du cache pour lequel une carte de 4 Go peut manquer de place. Ces
+- ollama ps — PROCESSOR « 100% GPU » : le modèle est entièrement en VRAM
+- num_ctx — n\'augmentez la fenêtre de contexte que dans la limite de la VRAM
+- OLLAMA_FLASH_ATTENTION=1 — active Flash Attention, qui peut, selon la FAQ d\'Ollama, réduire nettement la mémoire utilisée quand le contexte grandit
+- OLLAMA_KV_CACHE_TYPE=q8_0 — selon la FAQ d\'Ollama, environ la moitié de la mémoire de cache de f16 (défaut) pour une très faible perte de précision ; nécessite Flash Attention
+- La plupart. Les tags par défaut comme phi4-mini et gemma3:4b partagent leur empreinte avec l\'entrée q4_K_M (4 bits). Certains défauts diffèrent : smollm2 est en q8_0, gemma2:2b en q4_0. qwen3:4b diffère aussi : son défaut correspond à qwen3:4b-thinking-2507-q4_K_M, pas à qwen3:4b-q4_K_M. Télécharge
+- Quels GPU ont 4 Go de VRAM (RTX 3050 portable, GTX 1650) ?
+- NVIDIA indique 4 Go pour la RTX 3050 Ti Laptop GPU, 4 ou 6 Go pour la RTX 3050 Laptop GPU et 4 Go pour les GTX 1650 et GTX 1650 Super (pages produit NVIDIA, lues le 23 décembre 2026) ; l\'AMD RX 6500 XT existe aussi en 4 Go. Ollama exige une compute capability NVIDIA de 5.0 ou plus et décrit Vulkan 
+- Combien pèse le téléchargement d\'Ollama ?
+- Cela dépend de la plateforme. La dernière version d\'Ollama sur GitHub, v0.40.25 (publiée le 19 décembre 2026), propose un Ollama.dmg de 239 Mo pour macOS, une archive Linux amd64 de 1,8 Go et un OllamaSetup.exe de 2,1 Go pour Windows (page de version GitHub, lue le 23 décembre 2026). La documentati
+- Quel modèle Ollama de code tient dans 4 Go de VRAM ?
+- qwen2.5-coder:3b est un téléchargement de 1,9 Go avec une fenêtre de contexte de 32K dans la bibliothèque Ollama (lue le 23 décembre 2026) ; il peut donc tenir en laissant de la place pour le contexte. Le tag simple qwen2.5-coder désigne le modèle 7B (4,7 Go), qui ne tient pas. Phi-4 Mini et Qwen3 4
+- Comment vérifier qu\'un modèle tourne entièrement sur le GPU ?
+- Lancez ollama ps pendant que le modèle est chargé. Selon la FAQ d\'Ollama (lue le 23 décembre 2026), la colonne PROCESSOR affiche 100% GPU quand le modèle est entièrement en VRAM, 100% CPU quand il est entièrement en RAM système, et une répartition comme 48%/52% CPU/GPU quand il est partagé. En cas 
+- 4 GB VRAMにはPhi-4 MiniとQwen3 4B（各2.5 GB）、Qwen3.5 2B（1.9 GB）、Gemma 3 1B（0.8 GB）が収まる可能性があります。Llama 3.1 8Bは不可。
+- 4 GB GPUでは、4ビット量子化で約40億パラメータまでのモデルが収まる可能性があります。Ollamaライブラリ（2026年12月23日に読み取り）では、Phi-4 MiniとQwen3 4Bが各2.5 GB、Gemma 3 1Bが0.8 GBで、Llama 3.1 8B（4.9 GB）は収まりません。
+- 読み込み後にollama psを実行します。PROCESSOR列が「100% GPU」なら、モデル全体がVRAMに載っています
+- Phi-4 MiniとQwen3 4Bは、表の中でこの余裕を残せる最大のモデルで、各2.5 GBです。Qwen3.5 2Bは最新ファミリーで、テキストに加えて画像も扱えます。Gemma 3 1BとQwen3 1.7Bは、小さなファイルで長いコンテキストを使いたい場合に向きます。ファイルサイズは<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollamaモデルライブラリ</a>（2026年12月23日に読み取り）によるものです。速度はGPUに依存するため、トークン毎秒
+- <strong>Ollamaの既定タグの多くはすでに4ビットです。phi4-mini、qwen3:1.7b、gemma3:4b、llama3.1:8bは、4ビット量子化であるq4_K_Mと同じファイルハッシュを持ちます。</strong>ライブラリのページでは既定タグの量子化が明記されないことが多いため、確実にするには量子化名入りのタグを取得します（例: ollama run qwen3:4b-thinking-2507-q4_K_M）。
+- qwen3.5:2b — 既定は2.7～3.1 GBと表示。qwen3.5:2b-q4_K_Mは1.9 GB
+- qwen3:4b — 既定はqwen3:4b-thinking-2507-q4_K_Mと同じファイル（2.5 GB、256Kコンテキスト）。qwen3:4b-q4_K_Mは別の古いビルド（2.6 GB、40Kコンテキスト）
+- <strong>モデルの読み込み後にollama psを実行します。OllamaのFAQ（2026年12月23日に読み取り）によると、PROCESSOR列が「100% GPU」ならモデル全体がVRAMに載っています。</strong>「48%/52% CPU/GPU」のように分かれている場合は、モデルの一部がシステムRAMで動いており、動作はしますが遅くなります。
+- コンテキストウィンドウもVRAMを使います。Ollamaのコンテキスト長に関するドキュメント（2026年12月23日に読み取り）では、VRAMが24 GiB未満のGPUの既定は4kトークンとされており、num_ctxを大きくすると、4 GBのカードでは収まらない量のキャッシュが加わることがあります。<a href="https://docs.ollama.com/faq" class="text-primary hover:underline" rel="noopener">OllamaのFAQ</a>にある次の設定が役立つ場合があります。
+- ollama ps — PROCESSORが「100% GPU」ならモデルは完全にVRAM内にあります
+- num_ctx — コンテキストウィンドウはVRAMが許す範囲でのみ広げます
+- OLLAMA_FLASH_ATTENTION=1 — Flash Attentionを有効にします。OllamaのFAQによると、コンテキストが伸びたときのメモリ使用量を大きく減らせます
+- OLLAMA_KV_CACHE_TYPE=q8_0 — OllamaのFAQによると、既定のf16の約半分のキャッシュメモリで、精度の低下はごくわずかです。Flash Attentionが必要です
+- ほとんどです。phi4-miniやgemma3:4bなどの既定タグは、q4_K_M（4ビット）と同じハッシュを持ちます。例外もあり、smollm2はq8_0、gemma2:2bはq4_0です。qwen3:4bも例外で、既定はqwen3:4b-q4_K_Mではなくqwen3:4b-thinking-2507-q4_K_Mと一致します。確実にするにはq4_K_M入りのタグを取得してください。
+- 4 GB VRAMのGPUはどれですか（RTX 3050 Laptop、GTX 1650など）？
+- NVIDIAの製品ページ（2026年12月23日に読み取り）では、RTX 3050 Ti Laptop GPUが4 GB、RTX 3050 Laptop GPUが4 GBまたは6 GB、GTX 1650とGTX 1650 Superが4 GBです。AMD RX 6500 XTにも4 GB版があります。OllamaはNVIDIAのcompute capability 5.0以上を必要とし、WindowsとLinuxでは追加のGPUを使う手段としてVulkanを記載しています。RX 6500 XTはROCm対応リストにないため、購入前に<a href="https://docs.ollama.co
+- プラットフォームによって異なります。GitHubの最新リリースv0.40.25（2026年12月19日公開）には、macOS用Ollama.dmgが239 MB、Linux amd64用アーカイブが1.8 GB、Windows用OllamaSetup.exeが2.1 GBと記載されています（GitHubリリースページ、2026年12月23日に読み取り）。OllamaのWindowsドキュメント（2026年12月23日に読み取り）はバイナリのインストールに4 GB以上の空き容量を求めており、モデルはそれぞれ別のダウンロードで、0.3 GB（Gemma 3 270M）から243 GB（Llama 
+- 4 GB VRAMに収まるOllamaのコード向けモデルは？
+- Ollamaライブラリ（2026年12月23日に読み取り）では、qwen2.5-coder:3bは32Kコンテキストでダウンロード1.9 GBのため、コンテキスト用の余地を残して収まる可能性があります。qwen2.5-coderをサイズ指定なしで取得すると7Bモデル（4.7 GB）になり、収まりません。Phi-4 MiniとQwen3 4B（各2.5 GB）は汎用モデルで、軽いコードの質問にも使える場合があります。
+- モデルを読み込んだ状態でollama psを実行します。OllamaのFAQ（2026年12月23日に読み取り）によると、PROCESSOR列は、モデルがすべてVRAM内なら100% GPU、すべてシステムRAM内なら100% CPU、分かれているなら48%/52% CPU/GPUのように表示されます。分かれている場合は、小さいモデルか短いコンテキストを試してください。
+- 4 GB显存可能放下Phi-4 Mini和Qwen3 4B（各2.5 GB）、Qwen3.5 2B（1.9 GB）、Gemma 3 1B（0.8 GB）；Llama 3.1 8B（4.9 GB）放不下。含4位量化标签。
+- 在4 GB显卡上，4位量化下约40亿参数以内的模型有可能放得下。Ollama模型库（读取于2026年12月23日）中，Phi-4 Mini和Qwen3 4B各为2.5 GB，Gemma 3 1B为0.8 GB；Llama 3.1 8B（4.9 GB）放不下。
+- 加载后运行ollama ps：PROCESSOR列显示“100% GPU”表示整个模型都在显存中
+- Phi-4 Mini和Qwen3 4B是表中仍能留出这一余量的最大模型，各2.5 GB。Qwen3.5 2B是最新系列，除文本外还支持图像。Gemma 3 1B和Qwen3 1.7B适合文件小、上下文长的需求。文件大小来自<a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama模型库</a>（读取于2026年12月23日）；速度取决于你的GPU，因此这里不列出每秒token数。新一代模型在这个体量上也无法替代它们：Qwen3.6和Qwen3.8都从27B（17-
+- <strong>Ollama的大多数默认标签已是4位：phi4-mini、qwen3:1.7b、gemma3:4b和llama3.1:8b与q4_K_M条目的文件哈希相同，q4_K_M即4位量化。</strong>模型库页面通常不标明默认标签的量化方式，想确认可以拉取名称里带量化的标签，例如ollama run qwen3:4b-thinking-2507-q4_K_M。
+- qwen3.5:2b — 默认标注为2.7–3.1 GB；qwen3.5:2b-q4_K_M为1.9 GB
+- qwen3:4b — 默认与qwen3:4b-thinking-2507-q4_K_M是同一文件（2.5 GB，256K上下文）；qwen3:4b-q4_K_M是另一个较旧的版本（2.6 GB，40K上下文）
+- <strong>模型加载后运行ollama ps：根据Ollama FAQ（读取于2026年12月23日），PROCESSOR列显示“100% GPU”表示整个模型都在显存中。</strong>如果显示“48%/52% CPU/GPU”这样的拆分，说明部分模型在系统内存中运行，能用但更慢。
+- 上下文窗口同样占用显存。Ollama的上下文长度文档（读取于2026年12月23日）给出的默认值是：显存低于24 GiB的GPU为4k token，因此调大num_ctx会增加缓存，4 GB显卡可能放不下。<a href="https://docs.ollama.com/faq" class="text-primary hover:underline" rel="noopener">Ollama FAQ</a>中的以下设置可能有帮助：
+- ollama ps — PROCESSOR为“100% GPU”表示模型完全在显存中
+- num_ctx — 仅在显存允许的范围内调大上下文窗口
+- OLLAMA_FLASH_ATTENTION=1 — 开启Flash Attention；Ollama FAQ称它可在上下文变长时显著减少内存占用
+- OLLAMA_KV_CACHE_TYPE=q8_0 — 据Ollama FAQ，缓存内存约为默认f16的一半，精度损失很小；需要开启Flash Attention
+- 大多数都是。phi4-mini和gemma3:4b等默认标签与q4_K_M（4位）条目的哈希相同。也有例外：smollm2默认是q8_0，gemma2:2b默认是q4_0。qwen3:4b也是例外：默认对应qwen3:4b-thinking-2507-q4_K_M，而不是qwen3:4b-q4_K_M。拉取名称里带q4_K_M的标签即可确保无误。
+- 哪些GPU有4 GB显存（RTX 3050 Laptop、GTX 1650等）？
+- NVIDIA产品页面（读取于2026年12月23日）列出：RTX 3050 Ti Laptop GPU为4 GB，RTX 3050 Laptop GPU为4 GB或6 GB，GTX 1650和GTX 1650 Super为4 GB；AMD RX 6500 XT也有4 GB版本。Ollama要求NVIDIA显卡的compute capability为5.0或更高，并说明在Windows和Linux上可通过Vulkan支持更多GPU。RX 6500 XT不在ROCm列表中，购买前请查看<a href="https://docs.ollama.com/gpu" class="text-primary
+- 因平台而异。GitHub上Ollama的最新版本v0.40.25（2026年12月19日发布）列出：macOS版Ollama.dmg为239 MB，Linux amd64压缩包为1.8 GB，Windows版OllamaSetup.exe为2.1 GB（GitHub发布页，读取于2026年12月23日）。Ollama的Windows文档（读取于2026年12月23日）要求至少4 GB可用空间用于安装程序文件，而每个模型都是单独下载：从0.3 GB（Gemma 3 270M）到243 GB（Llama 3.1 405B）。4 GB显存请选约3 GB或更小的模型。
+- Ollama模型库（读取于2026年12月23日）中，qwen2.5-coder:3b下载大小为1.9 GB，上下文窗口为32K，因此有可能放下并留出上下文空间。不带参数规格的qwen2.5-coder指向7B模型（4.7 GB），放不下。Phi-4 Mini和Qwen3 4B（各2.5 GB）是通用模型，处理简单的代码问题时也可能有帮助。
+- 模型加载后运行ollama ps。根据Ollama FAQ（读取于2026年12月23日），模型完全在显存中时PROCESSOR列显示100% GPU，完全在系统内存中时显示100% CPU，两者共用时显示48%/52% CPU/GPU这样的拆分。出现拆分时，可尝试更小的模型或更短的上下文。
+- Los mejores modelos Ollama para 4 GB de VRAM (2026)
+- Phi-4 Mini y Qwen3 4B (2,5 GB cada uno), Qwen3.5 2B (1,9 GB) y Gemma 3 1B (0,8 GB) pueden caber en 4 GB de VRAM; Llama 3.1 8B no. Con etiquetas de 4 bits.
+- En una GPU de 4 GB pueden caber modelos de hasta unos 4000 millones de parámetros en 4 bits. En la biblioteca de Ollama (leída el 23 de diciembre de 2026), Phi-4 Mini y Qwen3 4B pesan 2,5 GB cada uno; Llama 3.1 8B (4,9 GB) no cabe.
+- Tras cargar, ejecute ollama ps: «100% GPU» en la columna PROCESSOR indica que todo el modelo está en VRAM
+- Phi-4 Mini y Qwen3 4B son los mayores modelos de la tabla que dejan ese margen, con 2,5 GB cada uno. Qwen3.5 2B es la familia más reciente y admite imágenes además de texto. Gemma 3 1B y Qwen3 1.7B sirven para un archivo pequeño con contexto largo. Los tamaños proceden de la <a href="https://ollama.
+- Modelo de código, contexto 32K
+- <strong>La mayoría de las etiquetas predeterminadas de Ollama ya son de 4 bits: phi4-mini, qwen3:1.7b, gemma3:4b y llama3.1:8b comparten el hash de archivo con la entrada q4_K_M, una cuantización de 4 bits.</strong> La página de la biblioteca suele no nombrar la cuantización de la etiqueta predeterm
+- qwen3.5:2b — el predeterminado figura con 2,7 a 3,1 GB; qwen3.5:2b-q4_K_M pesa 1,9 GB
+- qwen3:4b — el predeterminado es el mismo archivo que qwen3:4b-thinking-2507-q4_K_M (2,5 GB, contexto 256K); qwen3:4b-q4_K_M es otra compilación, más antigua (2,6 GB, contexto 40K)
+- Cómo mantener el modelo en la GPU
+- <strong>Tras cargar el modelo, ejecute ollama ps: según las preguntas frecuentes de Ollama (leídas el 23 de diciembre de 2026), «100% GPU» en la columna PROCESSOR significa que todo el modelo está en VRAM.</strong> Un reparto como «48%/52% CPU/GPU» indica que parte del modelo se ejecuta desde la RAM
+- La ventana de contexto también consume VRAM. La documentación de Ollama sobre la longitud de contexto (leída el 23 de diciembre de 2026) indica 4k tokens por defecto en GPU con menos de 24 GiB de VRAM, así que un num_ctx mayor añade caché para la que una tarjeta de 4 GB quizá no tenga sitio. Estos a
+- ollama ps — PROCESSOR «100% GPU» significa que el modelo está entero en VRAM
+- num_ctx — amplíe la ventana de contexto solo hasta donde permita la VRAM
+- OLLAMA_FLASH_ATTENTION=1 — activa Flash Attention, que según las preguntas frecuentes de Ollama puede reducir bastante el uso de memoria al crecer el contexto
+- OLLAMA_KV_CACHE_TYPE=q8_0 — según las preguntas frecuentes de Ollama, usa aproximadamente la mitad de memoria de caché que f16 (predeterminado) con una pérdida de precisión muy pequeña; requiere Flash Attention
+- La mayoría. Etiquetas predeterminadas como phi4-mini y gemma3:4b comparten el hash con la entrada q4_K_M (4 bits). Algunas difieren: smollm2 es q8_0 y gemma2:2b es q4_0. qwen3:4b también difiere: su etiqueta predeterminada coincide con qwen3:4b-thinking-2507-q4_K_M, no con qwen3:4b-q4_K_M. Descargue
+- ¿Qué GPU tiene 4 GB de VRAM (RTX 3050 portátil, GTX 1650)?
+- NVIDIA indica 4 GB para la RTX 3050 Ti Laptop GPU, 4 o 6 GB para la RTX 3050 Laptop GPU y 4 GB para la GTX 1650 y la GTX 1650 Super (páginas de producto de NVIDIA, leídas el 23 de diciembre de 2026); la AMD RX 6500 XT también se vende con 4 GB. Ollama exige compute capability 5.0 o superior en NVIDI
+- Depende de la plataforma. La versión más reciente de Ollama en GitHub, v0.40.25 (publicada el 19 de diciembre de 2026), incluye un Ollama.dmg de 239 MB para macOS, un archivo Linux amd64 de 1,8 GB y un OllamaSetup.exe de 2,1 GB para Windows (página de la versión en GitHub, leída el 23 de diciembre d
+- ¿Qué modelo de código de Ollama cabe en 4 GB de VRAM?
+- En la biblioteca de Ollama (leída el 23 de diciembre de 2026), qwen2.5-coder:3b es una descarga de 1,9 GB con ventana de contexto de 32K, así que puede caber dejando espacio para el contexto. La etiqueta simple qwen2.5-coder apunta al modelo de 7B (4,7 GB), que no cabe. Phi-4 Mini y Qwen3 4B (2,5 GB
+- ¿Cómo compruebo que un modelo se ejecuta por completo en la GPU?
+- Ejecute ollama ps con el modelo cargado. Según las preguntas frecuentes de Ollama (leídas el 23 de diciembre de 2026), la columna PROCESSOR muestra 100% GPU cuando el modelo está entero en VRAM, 100% CPU cuando está entero en la RAM del sistema y un reparto como 48%/52% CPU/GPU cuando se comparte. S
+- Phi-4 Mini e Qwen3 4B (2,5 GB cada), Qwen3.5 2B (1,9 GB) e Gemma 3 1B (0,8 GB) podem caber em 4 GB de VRAM; Llama 3.1 8B (4,9 GB) não. Com tags de 4 bits.
+- Em uma GPU de 4 GB, modelos de até cerca de 4 bilhões de parâmetros podem caber em 4 bits. Na biblioteca do Ollama (lida em 23 de dezembro de 2026), Phi-4 Mini e Qwen3 4B têm 2,5 GB cada; Llama 3.1 8B (4,9 GB) não cabe.
+- Depois de carregar, execute ollama ps: «100% GPU» na coluna PROCESSOR significa que o modelo inteiro está na VRAM
+- Phi-4 Mini e Qwen3 4B são os maiores modelos da tabela que deixam essa folga, com 2,5 GB cada. Qwen3.5 2B é a família mais recente e aceita imagens além de texto. Gemma 3 1B e Qwen3 1.7B servem para um arquivo pequeno com contexto longo. Os tamanhos vêm da <a href="https://ollama.com/library" class=
+- Modelo de código, contexto de 32K
+- <strong>A maioria das tags padrão do Ollama já é de 4 bits: phi4-mini, qwen3:1.7b, gemma3:4b e llama3.1:8b compartilham o hash do arquivo com a entrada q4_K_M, uma quantização de 4 bits.</strong> A página da biblioteca muitas vezes não nomeia a quantização da tag padrão; para ter certeza, baixe a ta
+- qwen3.5:2b — o padrão consta com 2,7 a 3,1 GB; qwen3.5:2b-q4_K_M tem 1,9 GB
+- qwen3:4b — o padrão é o mesmo arquivo que qwen3:4b-thinking-2507-q4_K_M (2,5 GB, contexto de 256K); qwen3:4b-q4_K_M é outra versão, mais antiga (2,6 GB, contexto de 40K)
+- Como manter o modelo na GPU
+- <strong>Depois de carregar o modelo, execute ollama ps: segundo o FAQ do Ollama (lido em 23 de dezembro de 2026), «100% GPU» na coluna PROCESSOR significa que o modelo inteiro está na VRAM.</strong> Uma divisão como «48%/52% CPU/GPU» indica que parte do modelo roda a partir da RAM do sistema, o que 
+- A janela de contexto também usa VRAM. A documentação do Ollama sobre o tamanho do contexto (lida em 23 de dezembro de 2026) indica 4k tokens como padrão em GPUs com menos de 24 GiB de VRAM; um num_ctx maior acrescenta cache para o qual uma placa de 4 GB pode não ter espaço. Estes ajustes do <a href=
+- ollama ps — PROCESSOR «100% GPU» significa que o modelo está inteiro na VRAM
+- num_ctx — aumente a janela de contexto só até onde a VRAM permitir
+- OLLAMA_FLASH_ATTENTION=1 — ativa o Flash Attention, que, segundo o FAQ do Ollama, pode reduzir bastante o uso de memória conforme o contexto cresce
+- OLLAMA_KV_CACHE_TYPE=q8_0 — segundo o FAQ do Ollama, cerca de metade da memória de cache do f16 (padrão), com perda de precisão muito pequena; exige Flash Attention
+- A maioria. Tags padrão como phi4-mini e gemma3:4b compartilham o hash com a entrada q4_K_M (4 bits). Algumas diferem: smollm2 é q8_0 e gemma2:2b é q4_0. O qwen3:4b também difere: o padrão corresponde a qwen3:4b-thinking-2507-q4_K_M, não a qwen3:4b-q4_K_M. Baixe uma tag com q4_K_M no nome para ter ce
+- Qual GPU tem 4 GB de VRAM (RTX 3050 notebook, GTX 1650)?
+- A NVIDIA lista 4 GB para a RTX 3050 Ti Laptop GPU, 4 ou 6 GB para a RTX 3050 Laptop GPU e 4 GB para a GTX 1650 e a GTX 1650 Super (páginas de produto da NVIDIA, lidas em 23 de dezembro de 2026); a AMD RX 6500 XT também é vendida com 4 GB. O Ollama exige compute capability 5.0 ou superior na NVIDIA e
+- Depende da plataforma. A versão mais recente do Ollama no GitHub, v0.40.25 (publicada em 19 de dezembro de 2026), lista um Ollama.dmg de 239 MB para macOS, um arquivo Linux amd64 de 1,8 GB e um OllamaSetup.exe de 2,1 GB para Windows (página da versão no GitHub, lida em 23 de dezembro de 2026). A doc
+- Qual modelo de código do Ollama cabe em 4 GB de VRAM?
+- Na biblioteca do Ollama (lida em 23 de dezembro de 2026), o qwen2.5-coder:3b é um download de 1,9 GB com janela de contexto de 32K, então pode caber deixando espaço para o contexto. A tag simples qwen2.5-coder aponta para o modelo de 7B (4,7 GB), que não cabe. Phi-4 Mini e Qwen3 4B (2,5 GB cada) são
+- Como verifico se um modelo roda inteiramente na GPU?
+- Execute ollama ps com o modelo carregado. Segundo o FAQ do Ollama (lido em 23 de dezembro de 2026), a coluna PROCESSOR mostra 100% GPU quando o modelo está inteiro na VRAM, 100% CPU quando está inteiro na RAM do sistema e uma divisão como 48%/52% CPU/GPU quando é compartilhado. Havendo divisão, test
+- قد تتسع ⁨4 GB VRAM⁩ لـ⁨Phi-4 Mini⁩ و⁨Qwen3 4B⁩ (⁨2.5 GB⁩ لكل منهما) و⁨Qwen3.5 2B⁩ (⁨1.9 GB⁩) و⁨Gemma 3 1B⁩ (⁨0.8 GB⁩). أما ⁨Llama 3.1 8B⁩ فلا يتسع.
+- على بطاقة 4 GB قد تتسع نماذج حتى نحو 4 مليارات معامل بتكميم 4 بت. في مكتبة Ollama (قُرئت في 23 ديسمبر 2026) حجم تنزيل Phi-4 Mini وQwen3 4B هو 2.5 GB لكل منهما، وGemma 3 1B هو 0.8 GB؛ أما Llama 3.1 8B (‏4.9 GB) فلا يتسع.
+- بعد التحميل شغّل ollama ps: القيمة "100% GPU" في عمود PROCESSOR تعني أن النموذج كله في VRAM
+- Phi-4 Mini وQwen3 4B هما أكبر نموذجين في الجدول يتركان هذا الهامش، بواقع 2.5 GB لكل منهما. Qwen3.5 2B هو أحدث عائلة ويقبل الصور إضافة إلى النص. يناسب Gemma 3 1B وQwen3 1.7B ملفاً صغيراً بسياق طويل. الأحجام من <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">مك
+- <strong>معظم وسوم Ollama الافتراضية بتكميم 4 بت أصلاً: phi4-mini وqwen3:1.7b وgemma3:4b وllama3.1:8b تشترك في بصمة الملف مع إدخال q4_K_M، وهو تكميم 4 بت.</strong> كثيراً ما لا تذكر صفحة المكتبة التكميم في الوسم الافتراضي، ولليقين نزّل الوسم الذي يحمل التكميم في اسمه، مثل ollama run qwen3:4b-thinking
+- qwen3.5:2b — الافتراضي مدرج بحجم 2.7–3.1 GB؛ وqwen3.5:2b-q4_K_M حجمه 1.9 GB
+- qwen3:4b — الافتراضي هو الملف نفسه qwen3:4b-thinking-2507-q4_K_M (‏2.5 GB، سياق 256K)؛ أما qwen3:4b-q4_K_M فهو إصدار آخر أقدم (‏2.6 GB، سياق 40K)
+- إبقاء النموذج على البطاقة
+- <strong>بعد تحميل النموذج شغّل ollama ps: بحسب الأسئلة الشائعة لـ Ollama (قُرئت في 23 ديسمبر 2026)، تعني القيمة "100% GPU" في عمود PROCESSOR أن النموذج كله في VRAM.</strong> أما التوزيع مثل "48%/52% CPU/GPU" فيعني أن جزءاً من النموذج يعمل من ذاكرة النظام، وهذا يعمل لكنه أبطأ.
+- نافذة السياق تستهلك VRAM أيضاً. توثيق Ollama عن طول السياق (قُرئ في 23 ديسمبر 2026) يذكر 4k رمز افتراضياً على البطاقات التي تقل عن 24 GiB من VRAM، لذا فإن رفع num_ctx يضيف ذاكرة مؤقتة قد لا تتسع لها بطاقة 4 GB. وقد تفيد هذه الإعدادات من <a href="https://docs.ollama.com/faq" class="text-primary hover
+- ollama ps — القيمة "100% GPU" في PROCESSOR تعني أن النموذج كله في VRAM
+- num_ctx — ارفع نافذة السياق بالقدر الذي يسمح به VRAM فقط
+- OLLAMA_FLASH_ATTENTION=1 — يفعّل Flash Attention، وتذكر الأسئلة الشائعة لـ Ollama أنه قد يقلل استهلاك الذاكرة كثيراً مع نمو السياق
+- OLLAMA_KV_CACHE_TYPE=q8_0 — بحسب الأسئلة الشائعة لـ Ollama، نحو نصف ذاكرة التخزين المؤقت لـ f16 (الافتراضي) مع فقدان دقة صغير جداً؛ ويتطلب Flash Attention
+- معظمها. الوسوم الافتراضية مثل phi4-mini وgemma3:4b تشترك في البصمة مع إدخال q4_K_M (4 بت). بعض الافتراضيات تختلف: smollm2 هو q8_0 وgemma2:2b هو q4_0. ويختلف qwen3:4b أيضاً: افتراضيه يطابق qwen3:4b-thinking-2507-q4_K_M لا qwen3:4b-q4_K_M. نزّل وسماً يحمل q4_K_M في اسمه لتتأكد.
+- ما بطاقات GPU التي تحتوي 4 GB VRAM (مثل RTX 3050 Laptop وGTX 1650)؟
+- تذكر صفحات منتجات NVIDIA (قُرئت في 23 ديسمبر 2026) سعة 4 GB لبطاقة RTX 3050 Ti Laptop GPU، و4 أو 6 GB لبطاقة RTX 3050 Laptop GPU، و4 GB لبطاقتي GTX 1650 وGTX 1650 Super؛ كما تُباع AMD RX 6500 XT بسعة 4 GB. يشترط Ollama مع بطاقات NVIDIA compute capability بقيمة 5.0 أو أعلى، ويذكر Vulkan طريقاً إلى بط
+- ما حجم تنزيل Ollama نفسه؟
+- يعتمد ذلك على المنصة. تذكر آخر نسخة من Ollama على GitHub، وهي v0.40.25 (نُشرت في 19 ديسمبر 2026)، ملف Ollama.dmg لنظام macOS بحجم 239 MB، وأرشيف Linux amd64 بحجم 1.8 GB، وملف OllamaSetup.exe لنظام Windows بحجم 2.1 GB (صفحة الإصدار على GitHub، قُرئت في 23 ديسمبر 2026). وتطلب وثائق Ollama لنظام Window
+- أي نموذج برمجة في Ollama يتسع في 4 GB VRAM؟
+- في مكتبة Ollama (قُرئت في 23 ديسمبر 2026) يبلغ حجم تنزيل qwen2.5-coder:3b ‏1.9 GB بنافذة سياق 32K، لذا قد يتسع مع ترك مساحة للسياق. أما الوسم المجرد qwen2.5-coder فيشير إلى نموذج 7B (‏4.7 GB) الذي لا يتسع. وPhi-4 Mini وQwen3 4B (‏2.5 GB لكل منهما) نموذجان عامان قد يفيدان أيضاً في أسئلة البرمجة البسي
+- كيف أتحقق من أن النموذج يعمل بالكامل على البطاقة؟
+- شغّل ollama ps والنموذج محمّل. بحسب الأسئلة الشائعة لـ Ollama (قُرئت في 23 ديسمبر 2026) يعرض عمود PROCESSOR القيمة 100% GPU عندما يكون النموذج كله في VRAM، و100% CPU عندما يكون كله في ذاكرة النظام، وتوزيعاً مثل 48%/52% CPU/GPU عندما يكون موزعاً بينهما. عند التوزيع جرّب نموذجاً أصغر أو سياقاً أقصر.
+- 4GB VRAM에는 Phi-4 Mini·Qwen3 4B(각 2.5GB), Qwen3.5 2B(1.9GB), Gemma 3 1B(0.8GB)가 들어갈 수 있습니다. Llama 3.1 8B는 불가.
+- 4GB GPU에는 4비트 양자화 기준 약 40억 파라미터까지의 모델이 들어갈 수 있습니다. Ollama 라이브러리(2026년 12월 23일에 읽음)에서 Phi-4 Mini와 Qwen3 4B는 각 2.5GB, Gemma 3 1B는 0.8GB이며, Llama 3.1 8B(4.9GB)는 들어가지 않습니다.
+- 로드 후 ollama ps를 실행하십시오. PROCESSOR 열이 "100% GPU"이면 모델 전체가 VRAM에 있습니다
+- Phi-4 Mini와 Qwen3 4B는 표에서 이 여유를 남기는 가장 큰 모델이며 각 2.5GB입니다. Qwen3.5 2B는 최신 계열로 텍스트와 함께 이미지도 처리합니다. Gemma 3 1B와 Qwen3 1.7B는 작은 파일에 긴 컨텍스트가 필요할 때 적합합니다. 파일 크기는 <a href="https://ollama.com/library" class="text-primary hover:underline" rel="noopener">Ollama 모델 라이브러리</a>(2026년 12월 23일에 읽음) 기준이며, 속도는 GPU에 따
+- <strong>Ollama 기본 태그의 대부분은 이미 4비트입니다: phi4-mini, qwen3:1.7b, gemma3:4b, llama3.1:8b는 4비트 양자화인 q4_K_M 항목과 파일 해시가 같습니다.</strong> 라이브러리 페이지는 기본 태그의 양자화를 명시하지 않는 경우가 많으므로, 확실히 하려면 이름에 양자화가 들어 있는 태그를 받으십시오. 예: ollama run qwen3:4b-thinking-2507-q4_K_M.
+- qwen3.5:2b — 기본은 2.7~3.1GB로 표기. qwen3.5:2b-q4_K_M은 1.9GB
+- qwen3:4b — 기본은 qwen3:4b-thinking-2507-q4_K_M과 같은 파일(2.5GB, 256K 컨텍스트). qwen3:4b-q4_K_M은 다른 구버전 빌드(2.6GB, 40K 컨텍스트)
+- <strong>모델을 로드한 뒤 ollama ps를 실행하십시오. Ollama FAQ(2026년 12월 23일에 읽음)에 따르면 PROCESSOR 열이 "100% GPU"이면 모델 전체가 VRAM에 있습니다.</strong> "48%/52% CPU/GPU"처럼 나뉘어 있으면 모델 일부가 시스템 RAM에서 실행되며, 동작은 하지만 느립니다.
+- 컨텍스트 윈도우도 VRAM을 사용합니다. Ollama의 컨텍스트 길이 문서(2026년 12월 23일에 읽음)는 VRAM이 24 GiB 미만인 GPU의 기본값을 4k 토큰으로 안내하므로, num_ctx를 키우면 4GB 카드에는 자리가 없을 수 있는 캐시가 추가됩니다. <a href="https://docs.ollama.com/faq" class="text-primary hover:underline" rel="noopener">Ollama FAQ</a>의 다음 설정이 도움이 될 수 있습니다:
+- ollama ps — PROCESSOR가 "100% GPU"이면 모델이 전부 VRAM에 있습니다
+- num_ctx — 컨텍스트 윈도우는 VRAM이 허용하는 만큼만 늘리십시오
+- OLLAMA_FLASH_ATTENTION=1 — Flash Attention을 켭니다. Ollama FAQ에 따르면 컨텍스트가 길어질 때 메모리 사용을 크게 줄일 수 있습니다
+- OLLAMA_KV_CACHE_TYPE=q8_0 — Ollama FAQ에 따르면 기본값 f16의 약 절반 캐시 메모리를 쓰며 정밀도 손실은 매우 작습니다. Flash Attention이 필요합니다
+- 대부분입니다. phi4-mini, gemma3:4b 같은 기본 태그는 q4_K_M(4비트) 항목과 해시가 같습니다. 예외도 있어 smollm2는 q8_0, gemma2:2b는 q4_0입니다. qwen3:4b도 예외로, 기본은 qwen3:4b-q4_K_M이 아니라 qwen3:4b-thinking-2507-q4_K_M과 일치합니다. 확실히 하려면 이름에 q4_K_M이 들어간 태그를 받으십시오.
+- 4GB VRAM을 갖춘 GPU는 어떤 것이 있습니까(RTX 3050 Laptop, GTX 1650 등)?
+- NVIDIA 제품 페이지(2026년 12월 23일에 읽음)에는 RTX 3050 Ti Laptop GPU가 4GB, RTX 3050 Laptop GPU가 4GB 또는 6GB, GTX 1650과 GTX 1650 Super가 4GB로 나와 있으며, AMD RX 6500 XT도 4GB 제품이 판매됩니다. Ollama는 NVIDIA의 compute capability 5.0 이상을 요구하고, Windows와 Linux에서 추가 GPU를 쓰는 방법으로 Vulkan을 안내합니다. RX 6500 XT는 ROCm 지원 목록에 없으므로 구매 전에 <
+- Ollama 자체의 다운로드 크기는 얼마입니까?
+- 플랫폼에 따라 다릅니다. GitHub의 최신 Ollama 릴리스 v0.40.25(2026년 12월 19일 게시)에는 macOS용 Ollama.dmg 239MB, Linux amd64 아카이브 1.8GB, Windows용 OllamaSetup.exe 2.1GB가 올라와 있습니다(GitHub 릴리스 페이지, 2026년 12월 23일에 읽음). Ollama의 Windows 문서(2026년 12월 23일에 읽음)는 바이너리 설치에 4GB 이상의 여유 공간을 요구하며, 모델은 각각 별도 다운로드로 0.3GB(Gemma 3 270M)부터 24
+- 4GB VRAM에 들어가는 Ollama 코딩 모델은 무엇입니까?
+- Ollama 라이브러리(2026년 12월 23일에 읽음)에서 qwen2.5-coder:3b는 다운로드 1.9GB에 32K 컨텍스트 윈도우를 제공하므로, 컨텍스트 여유를 남기고 들어갈 수 있습니다. 크기 지정 없는 qwen2.5-coder는 7B 모델(4.7GB)을 가리키며 들어가지 않습니다. Phi-4 Mini와 Qwen3 4B(각 2.5GB)는 범용 모델로, 간단한 코드 질문에도 도움이 될 수 있습니다.
+- 모델이 GPU에서만 실행되는지 어떻게 확인합니까?
+- 모델이 로드된 상태에서 ollama ps를 실행하십시오. Ollama FAQ(2026년 12월 23일에 읽음)에 따르면 PROCESSOR 열은 모델이 전부 VRAM에 있으면 100% GPU, 전부 시스템 RAM에 있으면 100% CPU, 나뉘어 있으면 48%/52% CPU/GPU 같은 비율로 표시됩니다. 나뉘어 있다면 더 작은 모델이나 더 짧은 컨텍스트를 시도하십시오.
