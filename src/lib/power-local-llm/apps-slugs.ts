@@ -235,6 +235,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'exprism':                   'exprism',
   'vanta-client':                            'vanta-client',
   'diffusionbear':                           'diffusionbear',
+  'amuse':                                   'amuse',
   'phosphene':                               'phosphene',
   'llm-radar':                               'llm-radar',
   'docsgpt': 'docsgpt',

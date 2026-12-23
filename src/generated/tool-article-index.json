@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 241,
+    "totalCount": 242,
     "capped": true
   },
   "vLLM": {
@@ -5697,22 +5697,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "askimo-review",
-        "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
-        "url": "/power-local-llm/askimo-review",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-ai-marketing-software-enterprise-2026",
-        "title": "Best AI-Powered Marketing Software for Enterprises 2026: Privacy-First Options Compared",
-        "url": "/power-local-llm/best-ai-marketing-software-enterprise",
+        "slug": "askimo-review",
+        "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
+        "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 276,
+    "totalCount": 277,
     "capped": true
   },
   "Piper TTS": {
@@ -7423,6 +7423,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "animatediff-video-generation-guide-2026",
         "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
         "url": "/power-local-llm/animatediff-video-generation-guide",
@@ -7484,17 +7492,9 @@
         "url": "/power-local-llm/chaterminal-review",
         "dateModified": "2026-12-19",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 44,
     "capped": true
   },
   "ComfyUI": {
@@ -7580,7 +7580,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -7851,6 +7851,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-image-generation-vs-cloud",
         "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
         "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
@@ -7864,17 +7872,9 @@
         "url": "/power-local-llm/krita-ai-diffusion-review",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "comfyui-review",
-        "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
-        "url": "/power-local-llm/comfyui-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Real-ESRGAN": {
@@ -18371,6 +18371,28 @@
         "title": "DiffusionBear Review: Free Local Image Studio for Apple Silicon Macs",
         "url": "/power-local-llm/diffusionbear-review",
         "dateModified": "2026-12-07",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Amuse": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
