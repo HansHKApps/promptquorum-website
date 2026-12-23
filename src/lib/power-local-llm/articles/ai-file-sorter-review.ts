@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test d’Hyperlink (Nexa AI)](/fr/power-local-llm/hyperlink-nexa-review) — assistant sur l’appareil qui recherche dans les fichiers locaux et répond à des questions à leur sujet.',
           '[Test de PixlStash](/fr/power-local-llm/pixlstash-review) — gestionnaire de bibliothèque d’images auto-hébergé avec étiquetage par IA locale.',
-          '[Test de StratoSort](/fr/power-local-llm/stratosort-review) — un organiseur de fichiers de bureau avec modèles llama.cpp locaux, qui propose aussi recherche sémantique et chat avec les documents.',
+          '[Avis sur StratoSort](/fr/power-local-llm/stratosort-review) — un organiseur de fichiers de bureau avec modèles llama.cpp locaux, qui propose aussi recherche sémantique et chat avec les documents.',
           '[Répertoire de logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
         ],
       },
@@ -2059,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'تدفق البيانات والخصوصية',
         content: [
           '**يقول README إنه مع نموذج محلي تبقى ملفاتك وأسماؤها وصورك وبياناتها الوصفية على حاسوبك، ولا تُرسل بيانات قياس، ولا يلزم الاتصال بالإنترنت إلا للنموذج البعيد.** وذاكرة التصنيف المؤقتة قاعدة بيانات SQLite محلية بجوار config.ini تخزّن مسارات المجلدات وأسماء الملفات والفئات والأسماء المقترحة.',
-          'إذا اخترت OpenAI أو Gemini أو نقطة وصول مخصصة فستذهب البيانات إلى تلك الخدمة تحت حسابك الخاص، وتنطبق سياستها. والنص الوحيد عن الخصوصية الذي وجدناه للتطبيق نفسه بيان من جملة واحدة مرتبط من صفحة Microsoft Store، ويقول إنه لا تُجمع بيانات شخصية ولا تُخزَّن ولا تُنقل، وإن المعالجة كلها تبقى على الجهاز.',
+          'إذا اخترت OpenAI أو Gemini أو نقطة وصول مخصصة فستذهب البيانات إلى تلك الخدمة تحت حسابك الخاص، وتنطبق سياستها. والنص الوحيد عن الخصوصية الذي وجدته PromptQuorum للتطبيق نفسه بيان من جملة واحدة مرتبط من صفحة Microsoft Store، ويقول إنه لا تُجمع بيانات شخصية ولا تُخزَّن ولا تُنقل، وإن المعالجة كلها تبقى على الجهاز.',
         ],
         callouts: [
           {

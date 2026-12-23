@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage is a free, open-source toolkit that your AI coding assistant drives to produce finished videos, from research and script to final render.** It is aimed at people comfortable with a terminal and API keys. It is not a standalone app: the assistant and most media generators are cloud services, so only editing and rendering are guaranteed to run on your machine.',
+    leadAnswerBlock: '**OpenMontage is a free, open-source toolkit that your AI coding assistant drives to produce finished videos, from research and script to final render.** It is aimed at people comfortable with a terminal and API keys. It is not a standalone app: the assistant and most media generators are cloud services, so only editing and rendering run on your machine, per the README.',
     quickAnswerTop: {
       en: {
         question: 'Who makes OpenMontage and when was it last updated?',
@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: ['Wan 2.2', 'Wan 2.1', 'Hunyuan 1.5', 'LTX-2', 'CogVideo'],
     current_hardware_mentioned: ['NVIDIA GPU'],
-    leadAnswerBlock: '**OpenMontage ist ein kostenloses Open-Source-Toolkit, das Ihr KI-Coding-Assistent steuert, um fertige Videos zu produzieren – von Recherche und Skript bis zum finalen Render.** Es richtet sich an Personen, die mit Terminal und API-Schlüsseln vertraut sind. Es ist keine eigenständige App: Assistent und die meisten Medien-Generatoren sind Cloud-Dienste, sodass nur Schnitt und Rendering garantiert auf Ihrem Rechner laufen.',
+    leadAnswerBlock: '**OpenMontage ist ein kostenloses Open-Source-Toolkit, das Ihr KI-Coding-Assistent steuert, um fertige Videos zu produzieren – von Recherche und Skript bis zum finalen Render.** Es richtet sich an Personen, die mit Terminal und API-Schlüsseln vertraut sind. Es ist keine eigenständige App: Assistent und die meisten Medien-Generatoren sind Cloud-Dienste, sodass laut README nur Schnitt und Rendering auf Ihrem Rechner laufen.',
     quickAnswerTop: {
       de: {
         question: 'Wer entwickelt OpenMontage, und wann gab es das letzte Update?',
