@@ -103,14 +103,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-23',
     audience: 'Leser, die Enphase als Mikrowechselrichter-Unternehmen recherchieren',
     intro: `Laut den eigenen Länderseiten von Enphase, gelesen am 23. Dezember 2026, hat das Steckerkit IQ Balcony System Produktseiten für Deutschland, Belgien, die Niederlande, Österreich, Luxemburg und Frankreich. Pressemitteilungen von Enphase vom 7. Mai 2025 (Deutschland) und 12. Mai 2025 (Belgien) kündigten die ersten beiden Starts an. PromptQuorum hat das Kit nicht getestet.`,
-    leadAnswerBlock: `**Laut den Länderseiten von Enphase (gelesen am 23. Dezember 2026) hat das Steckerkit IQ Balcony System Produktseiten für Deutschland, Belgien, die Niederlande, Österreich, Luxemburg und Frankreich; Mitteilungen vom 7. und 12. Mai 2025 kündigten Deutschland und Belgien an. PromptQuorum hat das Kit nicht getestet.**`,
+    leadAnswerBlock: `**Laut den Länderseiten von Enphase (gelesen am 23. Dezember 2026) hat das Steckerkit IQ Balcony System Produktseiten in sechs Ländern; Mitteilungen vom 7. und 12. Mai 2025 kündigten Deutschland und Belgien an. PromptQuorum hat das Kit nicht getestet.**`,
     sections: {
       tldr: {
         id: 'tldr',
         isTldr: true,
         title: 'Enphase: Die wichtigsten Fakten',
         items: [
-          `Laut Enphases [Mitteilung zum dritten Quartal 2026](https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm) (27. Oktober 2026, gelesen am 23. Dezember 2026) ist Enphase Energy ein globales Energietechnologie-Unternehmen mit Ortsangabe Fremont, Kalifornien, notiert als NASDAQ: ENPH; der [Jahresbericht für 2024](https://www.sec.gov/Archives/edgar/data/1463101/000146310125000024/enph-20241231.htm) nennt März 2006 als ursprüngliche Gründung.`,
+          `Laut Enphases [Mitteilung zum dritten Quartal 2026](https://www.sec.gov/Archives/edgar/data/0001463101/000146310126000101/a2026q3exx991pressrelease.htm) (27. Oktober 2026, gelesen am 23. Dezember 2026) ist Enphase Energy ein Energietechnologie-Unternehmen aus Fremont, Kalifornien (NASDAQ: ENPH); der [Jahresbericht 2024](https://www.sec.gov/Archives/edgar/data/1463101/000146310125000024/enph-20241231.htm) nennt März 2006 als Gründung.`,
           `Dieselbe Mitteilung nennt rund 1,42 Millionen ausgelieferte IQ Microinverters und 129,9 MWh IQ Batteries im dritten Quartal 2026 und erwähnt keine Balkon- oder Plug-in-Produkte; PromptQuorum kann daher keine balkonspezifische Menge nennen.`,
           `Auf den Länderseiten von Enphase für Deutschland, Belgien (Niederländisch und Französisch), die Niederlande, Österreich, Luxemburg (Französisch) und Frankreich gibt es eine Seite zum Steckerkit; auf den Startseiten für die Schweiz, das Vereinigte Königreich, Spanien, Italien, Polen und Japan war beim Lesen keine zu sehen. Lagerbestand, Preise und Versand wurden nicht gelesen.`,
           `Enphases [deutsche Produktseite](https://enphase.com/de-de/homeowners/iq-balkonkraftwerk) nennt je Elektronikpaket zwei IQ8HC-Mikrowechselrichter und ein IQ Balcony Gateway, die Erweiterung auf sieben Module mit sieben Mikrowechselrichtern und 800 W als Höchstwert für die Einspeisung in die Steckdose (VDE 0126-95); der deutsche Shop listet außerdem Komplettpakete mit zwei 460-W-Modulen.`,
