@@ -127725,5 +127725,34 @@
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "2b8ad78a-6f7d-43fb-983f-768592d9a480",
+    "slug": "power-local-llm/newelle-review",
+    "date": "2026-12-23T03:00:18.621Z",
+    "fields": [
+      {
+        "field": "body+faq+sources",
+        "old": "version 1.6.1, 13 FAQ, checked-stamps, we-headings, lead 51-67 words, no demo API / MCP guide / press",
+        "new": "version 1.6.2, 16 FAQ (distro, size, UI languages), demo API + provider docs + MCP host note, press quotes attributed, read-forms 23 Dec 2026, leads <=48 words, fr+zh heroes regenerated"
+      }
+    ],
+    "queries": [
+      "newelle",
+      "newelle ai",
+      "newelle ai linux",
+      "newelle linux",
+      "linux assistant download deutsch",
+      "linux ki assistent",
+      "linux ai 無料"
+    ],
+    "baseline": {
+      "position": 6.74,
+      "impressions": 1772,
+      "clicks": 26,
+      "ctr": 0.014672686230248307,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
