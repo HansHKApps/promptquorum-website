@@ -1592,3 +1592,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim,4544,5695,1672,521,36.8,11.5,0,fcdb05c69,30b2c9dac
 2026-12-23,batch6,/power-local-llm/local-llm-knowledge-retrieval-compared,1897,2941,1257,213,66.3,11.2,0,a48e32b82,f052043d8
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-utah,1095,2994,2204,305,201.3,27.9,1,19d0a471d,1c5ee70b1
+2026-12-23,batch6,/balcony-solar/balcony-solar-sizing-yield-payback,1762,3248,2247,761,127.5,43.2,1,d9163fdc4,37910d508
