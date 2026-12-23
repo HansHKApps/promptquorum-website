@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiff turns SD 1.5/SDXL checkpoints into video, free. ComfyUI setup, SDXL beta module, VRAM needs, licenses and when each repo was last updated.',
     twitterDescription:
-      'AnimateDiff 2026: free, Apache-2.0 motion module that animates SD 1.5/SDXL checkpoints into video, no retraining. Setup, VRAM needs, motion LoRAs, and the license caveat most guides skip.',
+      'AnimateDiff 2026: free, Apache-2.0 motion module that animates SD 1.5/SDXL checkpoints into video, no retraining. Setup, VRAM needs, motion LoRAs and the license terms to check.',
     audience:
       'Digital artists and hobbyists already running Stable Diffusion locally who want short stylized animation clips from their existing checkpoints and LoRAs, without a cloud video subscription.',
     readTime: '11 min read',
@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Route': 'ComfyUI-AnimateDiff-Evolved',
-            'Best for': 'Node-based control, active development, motion-LoRA and context-window options',
+            'Best for': 'Node-based control, commit on 28 July 2026, motion-LoRA and context-window options',
             'Setup steps': 'Install via ComfyUI Manager or clone into custom_nodes; download a motion module checkpoint; build/load a text-to-video workflow graph',
           },
           {
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Download a motion module checkpoint (`v3_sd15_mm.ckpt` for SD1.5, or `mm_sdxl_v10_beta.ckpt` for SDXL) into the `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` folder or into `ComfyUI/models/animatediff_models` (both are read, per the node\'s README).',
           'Load or build a workflow: an SD1.5 or SDXL checkpoint loader feeding into an AnimateDiff Loader node, then a standard KSampler and a video-combine or GIF-output node in place of a single-image save node.',
           'Set the frame count (16 is the module\'s native window) and the frame rate; clip length is frames divided by frame rate, so 16 frames at 8 fps is 2 seconds. Write your prompt as you would for a still image and queue the generation — generation time depends on resolution, frame count and GPU.',
-          'For AUTOMATIC1111 instead: install [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) from the Extensions tab, download the same motion module into the extension\'s model folder, then enable the AnimateDiff panel under the txt2img tab and generate as usual.',
+          'For AUTOMATIC1111 instead: install [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) from the Extensions tab, download the same motion module into the extension\'s model folder, then enable the AnimateDiff panel under the txt2img tab and generate as usual. The sd-webui-animatediff repository\'s last commit was on 22 September 2024 (read on 23 December 2026).',
         ],
         note: 'Exact folder paths and menu labels change between ComfyUI and extension versions — check the linked repository\'s README for the current install path before troubleshooting a missing-node error. Repository documentation read on 23 December 2026.',
       },
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Reader who wants stylized, anime-style, or illustrative motion loops.** The technique holds up best on the kind of content Stable Diffusion checkpoints are already strong at — art styles rather than photorealism.',
           '**Reader comfortable in ComfyUI or AUTOMATIC1111.** Setup assumes familiarity with one of those interfaces; there is no dedicated standalone AnimateDiff app.',
           '**Reader who wants short clips (a few seconds) rather than long-form video.** The 16-frame native window fits loops, GIFs, and short stylized clips better than a narrative sequence.',
-          '**Reader with a mid-range consumer GPU (8 GB+ VRAM) who wants zero recurring cost.** No subscription, no credits, no cloud account for local generation.',
+          '**Reader with a mid-range consumer GPU (8 GB+ VRAM) who wants no subscription or per-generation fee.** Local generation needs no credits and no cloud account; electricity and GPU time are your own cost.',
         ],
       },
       whoShouldNotUse: {
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'AnimateDiff earns its place as the most direct way to animate a Stable Diffusion checkpoint you already like, without retraining anything or leaving your own hardware. The trade-off is real and specific: clips are short by default (16 frames, about 2 seconds, extendable but with quality loss at longer lengths), motion range and prompt-following degrade somewhat compared to a still image from the same checkpoint, and the license picture requires two separate checks — the project\'s own academic-use framing on top of its Apache 2.0 code, and whatever license the checkpoint you animate carries — before any commercial use. For readers who already have a stylized SD1.5 or SDXL checkpoint and want short, style-matched motion loops on their own GPU at zero recurring cost, AnimateDiff through ComfyUI-AnimateDiff-Evolved or the AUTOMATIC1111 extension is the practical starting point. Readers who need longer, more coherent, or photorealistic video should compare it against newer native video models in [Local AI Video Generation vs. Cloud](/power-local-llm/local-ai-video-generation-vs-cloud) instead. Check how current each integration is first: the official repository\'s last push was on 31 July 2024, ComfyUI-AnimateDiff-Evolved\'s last commit on 28 July 2026 and sd-webui-animatediff\'s last commit on 22 September 2024.',
+          'AnimateDiff is one practical way to animate a Stable Diffusion checkpoint you already like, without retraining anything or leaving your own hardware. The trade-off is real and specific: clips are short by default (16 frames, about 2 seconds, extendable but with quality loss at longer lengths), motion range and prompt-following degrade somewhat compared to a still image from the same checkpoint, and the license picture requires two separate checks — the project\'s own academic-use framing on top of its Apache 2.0 code, and whatever license the checkpoint you animate carries — before any commercial use. For readers who already have a stylized SD1.5 or SDXL checkpoint and want short, style-matched motion loops on their own GPU with no subscription or per-generation fee, AnimateDiff through ComfyUI-AnimateDiff-Evolved or the AUTOMATIC1111 extension is the practical starting point. Readers who need longer, more coherent, or photorealistic video should compare it against newer native video models in [Local AI Video Generation vs. Cloud](/power-local-llm/local-ai-video-generation-vs-cloud) instead. Check how current each integration is first: the official repository\'s last push was on 31 July 2024, ComfyUI-AnimateDiff-Evolved\'s last commit on 28 July 2026 and sd-webui-animatediff\'s last commit on 22 September 2024.',
       },
       sources: {
         id: 'sources',
@@ -420,7 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiff animiert SD-1.5-/SDXL-Checkpoints zu Video, kostenlos. ComfyUI-Setup, SDXL-Beta-Modul, VRAM-Bedarf, Lizenzen und der letzte Stand der Repos.',
     twitterDescription:
-      'AnimateDiff im Test 2026: kostenloses, Apache-2.0-lizenziertes Motion-Modul, das jeden Stable-Diffusion-Checkpoint animiert. Setup, VRAM-Bedarf, Motion-LoRAs und der Lizenz-Vorbehalt, den viele Guides auslassen.',
+      'AnimateDiff 2026: kostenloses, Apache-2.0-lizenziertes Motion-Modul, das jeden Stable-Diffusion-Checkpoint animiert. Setup, VRAM-Bedarf, Motion-LoRAs und die Lizenzhinweise im Detail.',
     audience:
       'Digitale Künstler und Hobbyisten, die bereits lokal Stable Diffusion nutzen und aus ihren vorhandenen Checkpoints und LoRAs kurze stilisierte Animationsclips erstellen möchten, ohne ein Cloud-Video-Abo.',
     readTime: '11 Min. Lesezeit',
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Weg': 'ComfyUI-AnimateDiff-Evolved',
-            'Am besten für': 'Node-basierte Kontrolle, aktive Entwicklung, Motion-LoRA- und Context-Window-Optionen',
+            'Am besten für': 'Node-basierte Kontrolle, Commit am 28. Juli 2026, Motion-LoRA- und Context-Window-Optionen',
             'Setup-Schritte': 'Installation über ComfyUI Manager oder Klonen in custom_nodes; Motion-Modul-Checkpoint herunterladen; Text-zu-Video-Workflow-Graph aufbauen/laden',
           },
           {
@@ -561,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Laden Sie einen Motion-Modul-Checkpoint herunter (`v3_sd15_mm.ckpt` für SD1.5 oder `mm_sdxl_v10_beta.ckpt` für SDXL) in den Ordner `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` oder in `ComfyUI/models/animatediff_models` (beide werden laut README des Nodes gelesen).',
           'Laden oder bauen Sie einen Workflow: ein SD1.5- oder SDXL-Checkpoint-Loader speist einen AnimateDiff-Loader-Node, danach ein Standard-KSampler und ein Video-Combine- bzw. GIF-Output-Node anstelle eines einzelnen Bild-Speicher-Nodes.',
           'Stellen Sie die Frame-Anzahl (16 ist das native Fenster des Moduls) und die Framerate ein; die Clip-Länge ist Frames geteilt durch Framerate, also sind 16 Frames bei 8 fps 2 Sekunden. Schreiben Sie Ihren Prompt wie für ein Einzelbild und starten Sie die Generierung — die Dauer hängt von Auflösung, Frame-Anzahl und GPU ab.',
-          'Für AUTOMATIC1111 stattdessen: [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) über den Extensions-Tab installieren, dasselbe Motion-Modul in den Modell-Ordner der Erweiterung laden, dann das AnimateDiff-Panel unter dem txt2img-Tab aktivieren und wie gewohnt generieren.',
+          'Für AUTOMATIC1111 stattdessen: [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) über den Extensions-Tab installieren, dasselbe Motion-Modul in den Modell-Ordner der Erweiterung laden, dann das AnimateDiff-Panel unter dem txt2img-Tab aktivieren und wie gewohnt generieren. Der letzte Commit des Repositorys sd-webui-animatediff war am 22. September 2024 (gelesen am 23. Dezember 2026).',
         ],
         note: 'Genaue Ordnerpfade und Menübezeichnungen ändern sich zwischen ComfyUI- und Erweiterungsversionen — prüfen Sie vor der Fehlersuche bei fehlenden Nodes das README des verlinkten Repositorys auf den aktuellen Installationspfad. Repository-Dokumentation gelesen am 23. Dezember 2026.',
       },
@@ -697,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Leser, die stilisierte, Anime-artige oder illustrative Bewegungsloops möchten.** Die Technik hält sich am besten bei der Art Inhalt, für die Stable-Diffusion-Checkpoints bereits stark sind — Kunststile statt Fotorealismus.',
           '**Leser, die mit ComfyUI oder AUTOMATIC1111 vertraut sind.** Das Setup setzt Vertrautheit mit einer dieser Oberflächen voraus; eine eigenständige AnimateDiff-App gibt es nicht.',
           '**Leser, die kurze Clips (wenige Sekunden) statt Langform-Video möchten.** Das native 16-Frame-Fenster passt besser zu Loops, GIFs und kurzen stilisierten Clips als zu einer erzählerischen Sequenz.',
-          '**Leser mit einer Mittelklasse-Consumer-GPU (8 GB+ VRAM), die keine laufenden Kosten wollen.** Kein Abo, keine Credits, kein Cloud-Konto für die lokale Generierung.',
+          '**Leser mit einer Mittelklasse-Consumer-GPU (8 GB+ VRAM), die kein Abo und keine Gebühr pro Generierung wollen.** Die lokale Generierung braucht weder Credits noch ein Cloud-Konto; Strom und GPU-Zeit tragen Sie selbst.',
         ],
       },
       whoShouldNotUse: {
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'AnimateDiff verdient seinen Platz als direktester Weg, einen bereits geschätzten Stable-Diffusion-Checkpoint zu animieren, ohne irgendetwas neu zu trainieren oder die eigene Hardware zu verlassen. Der Kompromiss ist real und konkret: Clips sind standardmäßig kurz (16 Frames, rund 2 Sekunden, erweiterbar, aber mit Qualitätsverlust bei größerer Länge), Bewegungsspielraum und Prompt-Treue verschlechtern sich etwas gegenüber einem Einzelbild desselben Checkpoints, und die Lizenzlage erfordert zwei separate Prüfungen — die eigene akademische Rahmung des Projekts zusätzlich zu seinem Apache-2.0-Code, und welche Lizenz der animierte Checkpoint trägt — vor jeder kommerziellen Nutzung. Für Leser, die bereits einen stilisierten SD1.5- oder SDXL-Checkpoint besitzen und kurze, stilkonsistente Bewegungsloops auf der eigenen GPU ohne laufende Kosten möchten, ist AnimateDiff über ComfyUI-AnimateDiff-Evolved oder die AUTOMATIC1111-Erweiterung der praktische Einstiegspunkt. Leser, die längeres, kohärenteres oder fotorealistisches Video brauchen, sollten es stattdessen mit neueren nativen Video-Modellen in [Lokale KI-Videogenerierung vs. Cloud](/de/power-local-llm/local-ai-video-generation-vs-cloud) vergleichen. Prüfen Sie zuerst, wie aktuell jede Integration ist: Der letzte Push des offiziellen Repositorys war am 31. Juli 2024, der letzte Commit von ComfyUI-AnimateDiff-Evolved am 28. Juli 2026 und der von sd-webui-animatediff am 22. September 2024.',
+          'AnimateDiff ist ein praktischer Weg, einen bereits geschätzten Stable-Diffusion-Checkpoint zu animieren, ohne irgendetwas neu zu trainieren oder die eigene Hardware zu verlassen. Der Kompromiss ist real und konkret: Clips sind standardmäßig kurz (16 Frames, rund 2 Sekunden, erweiterbar, aber mit Qualitätsverlust bei größerer Länge), Bewegungsspielraum und Prompt-Treue verschlechtern sich etwas gegenüber einem Einzelbild desselben Checkpoints, und die Lizenzlage erfordert zwei separate Prüfungen — die eigene akademische Rahmung des Projekts zusätzlich zu seinem Apache-2.0-Code, und welche Lizenz der animierte Checkpoint trägt — vor jeder kommerziellen Nutzung. Für Leser, die bereits einen stilisierten SD1.5- oder SDXL-Checkpoint besitzen und kurze, stilkonsistente Bewegungsloops auf der eigenen GPU ohne Abo und ohne Gebühr pro Generierung möchten, ist AnimateDiff über ComfyUI-AnimateDiff-Evolved oder die AUTOMATIC1111-Erweiterung der praktische Einstiegspunkt. Leser, die längeres, kohärenteres oder fotorealistisches Video brauchen, sollten es stattdessen mit neueren nativen Video-Modellen in [Lokale KI-Videogenerierung vs. Cloud](/de/power-local-llm/local-ai-video-generation-vs-cloud) vergleichen. Prüfen Sie zuerst, wie aktuell jede Integration ist: Der letzte Push des offiziellen Repositorys war am 31. Juli 2024, der letzte Commit von ComfyUI-AnimateDiff-Evolved am 28. Juli 2026 und der von sd-webui-animatediff am 22. September 2024.',
       },
       sources: {
         id: 'sources',
@@ -829,7 +829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiff anime les checkpoints SD 1.5/SDXL en vidéo, gratuit. Installation ComfyUI, module SDXL bêta, VRAM, licences et dernière mise à jour des dépôts.',
     twitterDescription:
-      'AnimateDiff 2026 : module de mouvement gratuit, sous licence Apache 2.0, qui anime n\'importe quel checkpoint Stable Diffusion. Installation, VRAM, motion LoRAs et la nuance de licence que peu de guides mentionnent.',
+      'AnimateDiff 2026 : module de mouvement gratuit, sous licence Apache 2.0, qui anime n\'importe quel checkpoint Stable Diffusion. Installation, VRAM, motion LoRAs et les points de licence à vérifier.',
     audience:
       'Artistes numériques et amateurs utilisant déjà Stable Diffusion en local qui veulent créer de courts clips animés stylisés à partir de leurs checkpoints et LoRA existants, sans abonnement vidéo cloud.',
     readTime: '11 min de lecture',
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Voie': 'ComfyUI-AnimateDiff-Evolved',
-            'Idéal pour': 'Contrôle par nœuds, développement actif, options motion LoRA et fenêtre de contexte',
+            'Idéal pour': 'Contrôle par nœuds, commit du 28 juillet 2026, options motion LoRA et fenêtre de contexte',
             'Étapes d\'installation': 'Installation via ComfyUI Manager ou clonage dans custom_nodes ; téléchargement d\'un checkpoint de module de mouvement ; construction/chargement d\'un graphe de workflow texte-vers-vidéo',
           },
           {
@@ -970,7 +970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Téléchargez un checkpoint de module de mouvement (`v3_sd15_mm.ckpt` pour SD1.5 ou `mm_sdxl_v10_beta.ckpt` pour SDXL) dans le dossier `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` ou dans `ComfyUI/models/animatediff_models` (les deux sont lus, selon le README du nœud).',
           'Chargez ou construisez un workflow : un loader de checkpoint SD1.5 ou SDXL alimentant un nœud AnimateDiff Loader, puis un KSampler standard et un nœud video-combine ou de sortie GIF à la place d\'un nœud de sauvegarde d\'image unique.',
           'Réglez le nombre d\'images (16 est la fenêtre native du module) et la fréquence d\'images ; la durée du clip est le nombre d\'images divisé par la fréquence, donc 16 images à 8 fps font 2 secondes. Rédigez votre prompt comme pour une image fixe et lancez la génération — la durée dépend de la résolution, du nombre d\'images et du GPU.',
-          'Pour AUTOMATIC1111 à la place : installez [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) depuis l\'onglet Extensions, téléchargez le même module de mouvement dans le dossier de modèles de l\'extension, puis activez le panneau AnimateDiff sous l\'onglet txt2img et générez comme d\'habitude.',
+          'Pour AUTOMATIC1111 à la place : installez [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) depuis l\'onglet Extensions, téléchargez le même module de mouvement dans le dossier de modèles de l\'extension, puis activez le panneau AnimateDiff sous l\'onglet txt2img et générez comme d\'habitude. Le dernier commit du dépôt sd-webui-animatediff date du 22 septembre 2024 (lu le 23 décembre 2026).',
         ],
         note: 'Les chemins de dossiers et libellés de menus exacts changent entre les versions de ComfyUI et de l\'extension — vérifiez le README du dépôt lié pour le chemin d\'installation actuel avant de diagnostiquer une erreur de nœud manquant. Documentation des dépôts lue le 23 décembre 2026.',
       },
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lecteur qui veut des boucles de mouvement stylisées, de style anime ou illustratives.** La technique tient le mieux sur le type de contenu où les checkpoints Stable Diffusion excellent déjà — les styles artistiques plutôt que le photoréalisme.',
           '**Lecteur à l\'aise avec ComfyUI ou AUTOMATIC1111.** L\'installation suppose une familiarité avec l\'une de ces interfaces ; il n\'existe pas d\'application AnimateDiff autonome dédiée.',
           '**Lecteur qui veut des clips courts (quelques secondes) plutôt qu\'une vidéo longue.** La fenêtre native de 16 images convient mieux aux boucles, GIFs et courts clips stylisés qu\'à une séquence narrative.',
-          '**Lecteur avec un GPU grand public milieu de gamme (8 Go+ de VRAM) qui veut zéro coût récurrent.** Aucun abonnement, aucun crédit, aucun compte cloud pour la génération locale.',
+          '**Lecteur avec un GPU grand public milieu de gamme (8 Go+ de VRAM) qui ne veut ni abonnement ni frais par génération.** La génération locale n\'exige ni crédits ni compte cloud ; l\'électricité et le temps GPU restent à votre charge.',
         ],
       },
       whoShouldNotUse: {
@@ -1190,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'AnimateDiff mérite sa place comme la façon la plus directe d\'animer un checkpoint Stable Diffusion déjà apprécié, sans rien réentraîner ni quitter son propre matériel. Le compromis est réel et concret : les clips sont courts par défaut (16 images, environ 2 secondes, extensibles mais avec perte de qualité sur des durées plus longues), l\'amplitude de mouvement et le suivi de prompt se dégradent quelque peu par rapport à une image fixe du même checkpoint, et la situation de licence exige deux vérifications distinctes — le cadrage académique propre du projet en plus de son code Apache 2.0, et la licence portée par le checkpoint animé — avant tout usage commercial. Pour les lecteurs qui possèdent déjà un checkpoint SD1.5 ou SDXL stylisé et veulent de courtes boucles de mouvement au style cohérent sur leur propre GPU sans coût récurrent, AnimateDiff via ComfyUI-AnimateDiff-Evolved ou l\'extension AUTOMATIC1111 est le point de départ pratique. Les lecteurs qui ont besoin de vidéo plus longue, plus cohérente ou photoréaliste devraient plutôt le comparer aux modèles vidéo natifs plus récents dans [Génération vidéo IA locale vs. cloud](/fr/power-local-llm/local-ai-video-generation-vs-cloud). Vérifiez d\'abord l\'actualité de chaque intégration : le dernier push du dépôt officiel date du 31 juillet 2024, le dernier commit de ComfyUI-AnimateDiff-Evolved du 28 juillet 2026 et celui de sd-webui-animatediff du 22 septembre 2024.',
+          'AnimateDiff est une façon pratique d\'animer un checkpoint Stable Diffusion déjà apprécié, sans rien réentraîner ni quitter son propre matériel. Le compromis est réel et concret : les clips sont courts par défaut (16 images, environ 2 secondes, extensibles mais avec perte de qualité sur des durées plus longues), l\'amplitude de mouvement et le suivi de prompt se dégradent quelque peu par rapport à une image fixe du même checkpoint, et la situation de licence exige deux vérifications distinctes — le cadrage académique propre du projet en plus de son code Apache 2.0, et la licence portée par le checkpoint animé — avant tout usage commercial. Pour les lecteurs qui possèdent déjà un checkpoint SD1.5 ou SDXL stylisé et veulent de courtes boucles de mouvement au style cohérent sur leur propre GPU sans abonnement ni frais par génération, AnimateDiff via ComfyUI-AnimateDiff-Evolved ou l\'extension AUTOMATIC1111 est le point de départ pratique. Les lecteurs qui ont besoin de vidéo plus longue, plus cohérente ou photoréaliste devraient plutôt le comparer aux modèles vidéo natifs plus récents dans [Génération vidéo IA locale vs. cloud](/fr/power-local-llm/local-ai-video-generation-vs-cloud). Vérifiez d\'abord l\'actualité de chaque intégration : le dernier push du dépôt officiel date du 31 juillet 2024, le dernier commit de ComfyUI-AnimateDiff-Evolved du 28 juillet 2026 et celui de sd-webui-animatediff du 22 septembre 2024.',
       },
       sources: {
         id: 'sources',
@@ -1238,7 +1238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiffでSD 1.5/SDXLモデルをローカルで動画化する方法。ComfyUIの設定、SDXLモジュール、VRAM、ライセンス、各リポジトリの最終更新日を解説します。',
     twitterDescription:
-      'AnimateDiff 2026年版レビュー：無料・Apache 2.0ライセンスのモーションモジュールで、任意のStable Diffusionチェックポイントをアニメーション化。セットアップ、VRAM要件、モーションLoRA、多くのガイドが省くライセンスの注意点も解説。',
+      'AnimateDiff 2026年版ガイド：無料・Apache 2.0ライセンスのモーションモジュールで、任意のStable Diffusionチェックポイントをアニメーション化。セットアップ、VRAM要件、モーションLoRA、ライセンス上の注意点も解説。',
     audience:
       'すでにローカルでStable Diffusionを使用しており、クラウド動画サービスの契約なしに、既存のチェックポイントやLoRAから短いスタイル調のアニメーションクリップを作りたいデジタルアーティストやホビイスト。',
     readTime: '11分で読了',
@@ -1365,7 +1365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'ルート': 'ComfyUI-AnimateDiff-Evolved',
-            '最適な用途': 'ノードベースの制御、活発な開発、モーションLoRAとコンテキストウィンドウのオプション',
+            '最適な用途': 'ノードベースの制御、2026年7月28日のコミット、モーションLoRAとコンテキストウィンドウのオプション',
             'セットアップ手順': 'ComfyUI Manager経由でインストールまたはcustom_nodesにクローン、モーションモジュールのチェックポイントをダウンロード、テキスト動画ワークフローグラフを構築/読み込み',
           },
           {
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'モーションモジュールのチェックポイント（SD1.5なら`v3_sd15_mm.ckpt`、SDXLなら`mm_sdxl_v10_beta.ckpt`）を、`ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/`フォルダ、または`ComfyUI/models/animatediff_models`にダウンロードします（ノードのREADMEによると、どちらも読み込まれます）。',
           'ワークフローを読み込むか構築する：SD1.5またはSDXLチェックポイントローダーをAnimateDiff Loaderノードに接続し、標準のKSampler、そして単一画像保存ノードの代わりにvideo-combineまたはGIF出力ノードを追加する。',
           'フレーム数（16がモジュールのネイティブウィンドウ）とフレームレートを設定します。クリップの長さはフレーム数÷フレームレートなので、8 fpsで16フレームなら2秒です。静止画と同じようにプロンプトを書いて生成を実行します。所要時間は解像度、フレーム数、GPUによって変わります。',
-          'AUTOMATIC1111の場合は代わりに：Extensionsタブから[continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff)をインストールし、同じモーションモジュールを拡張機能のモデルフォルダにダウンロードした後、txt2imgタブ下でAnimateDiffパネルを有効化していつも通り生成する。',
+          'AUTOMATIC1111の場合は代わりに：Extensionsタブから[continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff)をインストールし、同じモーションモジュールを拡張機能のモデルフォルダにダウンロードした後、txt2imgタブ下でAnimateDiffパネルを有効化していつも通り生成する。sd-webui-animatediffリポジトリの最後のコミットは2024年9月22日です（2026年12月23日に読み取った）。',
         ],
         note: 'フォルダパスやメニュー名はComfyUIや拡張機能のバージョンによって変わります——ノードが見つからないエラーのトラブルシューティングの前に、リンク先リポジトリのREADMEで最新のインストールパスを確認してください。各リポジトリのドキュメントは2026年12月23日に読み取った。',
       },
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**スタイル調、アニメ調、イラスト調の動きのループを求める読者。** この技術は、Stable Diffusionチェックポイントがすでに得意とする種類のコンテンツ——フォトリアルではなくアートスタイル——で最も安定した結果を出します。',
           '**ComfyUIまたはAUTOMATIC1111に慣れている読者。** セットアップはこれらのインターフェースのいずれかに慣れていることを前提としており、専用のスタンドアロンAnimateDiffアプリは存在しません。',
           '**長編動画ではなく短いクリップ（数秒）を求める読者。** ネイティブな16フレームウィンドウは、物語的なシーケンスよりもループ、GIF、短いスタイル調クリップに向いています。',
-          '**継続コストゼロを望む、ミドルレンジのコンシューマー向けGPU（8GB以上のVRAM）を持つ読者。** ローカル生成にはサブスクリプションもクレジットもクラウドアカウントも不要です。',
+          '**サブスクリプションや生成ごとの料金を避けたい、ミドルレンジのコンシューマー向けGPU（8GB以上のVRAM）を持つ読者。** ローカル生成にクレジットやクラウドアカウントは不要で、電気代とGPUの稼働時間は自己負担です。',
         ],
       },
       whoShouldNotUse: {
@@ -1599,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'AnimateDiffは、すでに気に入っているStable Diffusionチェックポイントを、何も再学習せず、自分のハードウェアから離れることもなくアニメーション化する最も直接的な方法として、その地位を確立しています。トレードオフは実在し具体的です：クリップはデフォルトで短く（16フレーム、約2秒、延長は可能だが長くなるほど品質が低下する）、動きの範囲とプロンプト追従性は同じチェックポイントの静止画と比べてやや低下し、商用利用の前にはライセンスの状況について2つの別々の確認——Apache 2.0コードに加えたプロジェクト自体の学術用途という枠組み、そしてアニメーション化するチェックポイントが持つライセンス——が必要です。すでにスタイル調のSD1.5またはSDXLチェックポイントを持ち、継続コストゼロで自分のGPU上で短いスタイル一致の動きのループを求める読者にとって、ComfyUI-AnimateDiff-EvolvedまたはAUTOMATIC1111拡張経由のAnimateDiffは実用的な出発点です。より長く、一貫性が高く、フォトリアルな動画が必要な読者は、代わりに[ローカルAI動画生成 vs. クラウド](/ja/power-local-llm/local-ai-video-generation-vs-cloud)で新しいネイティブ動画モデルと比較すべきです。まず各連携の更新状況を確認してください。公式リポジトリの最後のpushは2024年7月31日、ComfyUI-AnimateDiff-Evolvedの最後のコミットは2026年7月28日、sd-webui-animatediffは2024年9月22日です。',
+          'AnimateDiffは、すでに気に入っているStable Diffusionチェックポイントを、何も再学習せず、自分のハードウェアから離れることもなくアニメーション化する実用的な方法の一つです。トレードオフは実在し具体的です：クリップはデフォルトで短く（16フレーム、約2秒、延長は可能だが長くなるほど品質が低下する）、動きの範囲とプロンプト追従性は同じチェックポイントの静止画と比べてやや低下し、商用利用の前にはライセンスの状況について2つの別々の確認——Apache 2.0コードに加えたプロジェクト自体の学術用途という枠組み、そしてアニメーション化するチェックポイントが持つライセンス——が必要です。すでにスタイル調のSD1.5またはSDXLチェックポイントを持ち、サブスクリプションや生成ごとの料金なしで自分のGPU上で短いスタイル一致の動きのループを求める読者にとって、ComfyUI-AnimateDiff-EvolvedまたはAUTOMATIC1111拡張経由のAnimateDiffは実用的な出発点です。より長く、一貫性が高く、フォトリアルな動画が必要な読者は、代わりに[ローカルAI動画生成 vs. クラウド](/ja/power-local-llm/local-ai-video-generation-vs-cloud)で新しいネイティブ動画モデルと比較すべきです。まず各連携の更新状況を確認してください。公式リポジトリの最後のpushは2024年7月31日、ComfyUI-AnimateDiff-Evolvedの最後のコミットは2026年7月28日、sd-webui-animatediffは2024年9月22日です。',
       },
       sources: {
         id: 'sources',
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiff可在本地让SD 1.5/SDXL模型生成视频。涵盖ComfyUI设置、SDXL运动模块、显存需求、许可证以及各代码库的最近更新时间。',
     twitterDescription:
-      'AnimateDiff 2026评测：免费、Apache 2.0许可的运动模块，可为任意Stable Diffusion检查点添加动画。安装、VRAM需求、运动LoRA，以及多数指南忽略的许可证细节。',
+      'AnimateDiff 2026指南：免费、Apache 2.0许可的运动模块，可为任意Stable Diffusion检查点添加动画。安装、VRAM需求、运动LoRA，以及许可证注意事项。',
     audience:
       '已经在本地使用Stable Diffusion的数字艺术家和爱好者，希望用现有检查点和LoRA制作简短的风格化动画片段，而无需订阅云端视频服务。',
     readTime: '11分钟阅读',
@@ -1774,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '途径': 'ComfyUI-AnimateDiff-Evolved',
-            '最适合': '基于节点的精细控制、活跃的开发、运动LoRA与上下文窗口选项',
+            '最适合': '基于节点的精细控制、2026年7月28日的提交、运动LoRA与上下文窗口选项',
             '安装步骤': '通过ComfyUI Manager安装或克隆到custom_nodes；下载运动模块检查点；构建/加载文本转视频工作流图',
           },
           {
@@ -1788,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '把运动模块检查点（SD1.5用`v3_sd15_mm.ckpt`，SDXL用`mm_sdxl_v10_beta.ckpt`）下载到`ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/`文件夹，或`ComfyUI/models/animatediff_models`（根据该节点的README，两处都会被读取）。',
           '加载或构建工作流：一个SD1.5或SDXL检查点加载器接入AnimateDiff Loader节点，随后是标准KSampler，以及用于替代单图保存节点的video-combine或GIF输出节点。',
           '设置帧数（16是模块的原生窗口）和帧率；片段时长等于帧数除以帧率，所以8 fps下16帧就是2秒。像写静态图提示词一样写提示词并开始生成——耗时取决于分辨率、帧数和GPU。',
-          '若改用AUTOMATIC1111：从Extensions标签安装[continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff)，将同一运动模块下载到该扩展的模型文件夹中，然后在txt2img标签下启用AnimateDiff面板并照常生成。',
+          '若改用AUTOMATIC1111：从Extensions标签安装[continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff)，将同一运动模块下载到该扩展的模型文件夹中，然后在txt2img标签下启用AnimateDiff面板并照常生成。sd-webui-animatediff仓库的最后一次提交是2024年9月22日（2026年12月23日读取）。',
         ],
         note: 'ComfyUI与扩展版本之间的具体文件夹路径和菜单标签会有变化——在排查“节点缺失”错误前，请查看所链接仓库的README以获取当前安装路径。各仓库文档于2026年12月23日读取。',
       },
@@ -1924,7 +1924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**希望获得风格化、动漫风格或插画风格运动循环的读者。** 该技术在Stable Diffusion检查点已经擅长的内容类型上表现最佳——艺术风格而非照片级真实感。',
           '**熟悉ComfyUI或AUTOMATIC1111的读者。** 安装过程假定用户熟悉其中一个界面；目前没有专门的独立AnimateDiff应用程序。',
           '**希望获得短片段（数秒）而非长篇视频的读者。** 原生16帧窗口更适合循环、GIF和短暂的风格化片段，而非叙事性序列。',
-          '**拥有中端消费级GPU（8GB以上VRAM）、希望零持续成本的读者。** 本地生成无需订阅、无需积分、无需云端账户。',
+          '**拥有中端消费级GPU（8GB以上VRAM）、不想付订阅费或按次生成费用的读者。** 本地生成无需积分和云端账户；电费和GPU运行时间由您自己承担。',
         ],
       },
       whoShouldNotUse: {
@@ -2008,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'AnimateDiff凭借在不重新训练任何东西、也无需离开自有硬件的情况下动画化您已喜欢的Stable Diffusion检查点这一点，确立了其作为最直接方法的地位。这种权衡是真实且具体的：片段默认较短（16帧，约2秒，可延长但时长越长质量损失越大），运动幅度和提示词遵循度相比同一检查点的静态图像有所下降，而在任何商业使用之前，许可证情况都需要两项独立核实——项目自身在Apache 2.0代码之上附加的学术用途表述，以及您所动画化的检查点所带有的许可证。对于已经拥有风格化SD1.5或SDXL检查点、希望在自己的GPU上以零持续成本获得简短、风格一致的运动循环的读者，通过ComfyUI-AnimateDiff-Evolved或AUTOMATIC1111扩展使用AnimateDiff是实用的起点。需要更长、更连贯或照片级真实感视频的读者，则应改为在[本地AI视频生成 vs. 云端](/zh/power-local-llm/local-ai-video-generation-vs-cloud)中与更新的原生视频模型进行比较。请先核实各集成的更新情况：官方仓库的最后一次push是2024年7月31日，ComfyUI-AnimateDiff-Evolved的最后一次提交是2026年7月28日，sd-webui-animatediff是2024年9月22日。',
+          'AnimateDiff是在不重新训练任何东西、也无需离开自有硬件的情况下，动画化您已喜欢的Stable Diffusion检查点的一种实用方法。这种权衡是真实且具体的：片段默认较短（16帧，约2秒，可延长但时长越长质量损失越大），运动幅度和提示词遵循度相比同一检查点的静态图像有所下降，而在任何商业使用之前，许可证情况都需要两项独立核实——项目自身在Apache 2.0代码之上附加的学术用途表述，以及您所动画化的检查点所带有的许可证。对于已经拥有风格化SD1.5或SDXL检查点、希望在自己的GPU上无需订阅或按次生成费用即可获得简短、风格一致的运动循环的读者，通过ComfyUI-AnimateDiff-Evolved或AUTOMATIC1111扩展使用AnimateDiff是实用的起点。需要更长、更连贯或照片级真实感视频的读者，则应改为在[本地AI视频生成 vs. 云端](/zh/power-local-llm/local-ai-video-generation-vs-cloud)中与更新的原生视频模型进行比较。请先核实各集成的更新情况：官方仓库的最后一次push是2024年7月31日，ComfyUI-AnimateDiff-Evolved的最后一次提交是2026年7月28日，sd-webui-animatediff是2024年9月22日。',
       },
       sources: {
         id: 'sources',
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiff anima checkpoints SD 1.5/SDXL en vídeo, gratis. Instalación en ComfyUI, módulo SDXL beta, VRAM, licencias y última actualización de cada repo.',
     twitterDescription:
-      'AnimateDiff 2026: módulo de movimiento gratuito con licencia Apache 2.0 que anima cualquier checkpoint de Stable Diffusion. Instalación, VRAM, motion LoRAs y el matiz de licencia que muchas guías omiten.',
+      'AnimateDiff 2026: módulo de movimiento gratuito con licencia Apache 2.0 que anima cualquier checkpoint de Stable Diffusion. Instalación, VRAM, motion LoRAs y los términos de licencia a revisar.',
     audience:
       'Artistas digitales y aficionados que ya usan Stable Diffusion en local y quieren crear breves clips animados y estilizados a partir de sus checkpoints y LoRA existentes, sin una suscripción de video en la nube.',
     readTime: '11 min de lectura',
@@ -2183,7 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Vía': 'ComfyUI-AnimateDiff-Evolved',
-            'Ideal para': 'Control basado en nodos, desarrollo activo, opciones de motion LoRA y ventana de contexto',
+            'Ideal para': 'Control basado en nodos, commit del 28 de julio de 2026, opciones de motion LoRA y ventana de contexto',
             'Pasos de instalación': 'Instalar vía ComfyUI Manager o clonar en custom_nodes; descargar un checkpoint de módulo de movimiento; construir/cargar un grafo de workflow texto a video',
           },
           {
@@ -2197,7 +2197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Descarga un checkpoint del módulo de movimiento (`v3_sd15_mm.ckpt` para SD1.5 o `mm_sdxl_v10_beta.ckpt` para SDXL) en la carpeta `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` o en `ComfyUI/models/animatediff_models` (ambas se leen, según el README del nodo).',
           'Carga o construye un workflow: un cargador de checkpoint SD1.5 o SDXL que alimenta un nodo AnimateDiff Loader, luego un KSampler estándar y un nodo video-combine o de salida GIF en lugar de un nodo de guardado de imagen única.',
           'Define el número de fotogramas (16 es la ventana nativa del módulo) y la tasa de fotogramas; la duración del clip es fotogramas divididos entre la tasa, así que 16 fotogramas a 8 fps son 2 segundos. Escribe tu prompt como para una imagen fija y lanza la generación: el tiempo depende de la resolución, del número de fotogramas y de la GPU.',
-          'Para AUTOMATIC1111 en su lugar: instala [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) desde la pestaña Extensions, descarga el mismo módulo de movimiento en la carpeta de modelos de la extensión, luego activa el panel AnimateDiff bajo la pestaña txt2img y genera como de costumbre.',
+          'Para AUTOMATIC1111 en su lugar: instala [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) desde la pestaña Extensions, descarga el mismo módulo de movimiento en la carpeta de modelos de la extensión, luego activa el panel AnimateDiff bajo la pestaña txt2img y genera como de costumbre. El último commit del repositorio sd-webui-animatediff fue el 22 de septiembre de 2024 (leído el 23 de diciembre de 2026).',
         ],
         note: 'Las rutas de carpetas y las etiquetas de menú exactas cambian entre versiones de ComfyUI y de la extensión: consulta el README del repositorio enlazado para la ruta de instalación actual antes de resolver un error de nodo faltante. Documentación de los repositorios leída el 23 de diciembre de 2026.',
       },
@@ -2333,7 +2333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Lector que quiere bucles de movimiento estilizados, de estilo anime o ilustrativos.** La técnica funciona mejor en el tipo de contenido en el que los checkpoints de Stable Diffusion ya destacan — estilos artísticos en lugar de fotorrealismo.',
           '**Lector cómodo con ComfyUI o AUTOMATIC1111.** La instalación asume familiaridad con una de esas interfaces; no existe una app AnimateDiff independiente dedicada.',
           '**Lector que quiere clips cortos (unos segundos) en lugar de video largo.** La ventana nativa de 16 fotogramas se ajusta mejor a bucles, GIFs y clips estilizados cortos que a una secuencia narrativa.',
-          '**Lector con una GPU de consumo de gama media (8 GB+ de VRAM) que quiere costo recurrente cero.** Sin suscripción, sin créditos, sin cuenta en la nube para la generación local.',
+          '**Lector con una GPU de consumo de gama media (8 GB+ de VRAM) que no quiere suscripción ni tarifa por generación.** La generación local no requiere créditos ni cuenta en la nube; la electricidad y el tiempo de GPU corren por tu cuenta.',
         ],
       },
       whoShouldNotUse: {
@@ -2417,7 +2417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'AnimateDiff se gana su lugar como la forma más directa de animar un checkpoint de Stable Diffusion que ya te gusta, sin reentrenar nada ni salir de tu propio hardware. La contrapartida es real y concreta: los clips son cortos por defecto (16 fotogramas, unos 2 segundos, ampliables pero con pérdida de calidad en duraciones mayores), el rango de movimiento y el seguimiento del prompt se degradan algo frente a una imagen fija del mismo checkpoint, y el panorama de licencias requiere dos verificaciones separadas — el marco de uso académico propio del proyecto además de su código Apache 2.0, y la licencia que lleve el checkpoint que animes — antes de cualquier uso comercial. Para lectores que ya tienen un checkpoint SD1.5 o SDXL estilizado y quieren bucles de movimiento cortos y consistentes en estilo en su propia GPU sin costo recurrente, AnimateDiff a través de ComfyUI-AnimateDiff-Evolved o la extensión de AUTOMATIC1111 es el punto de partida práctico. Los lectores que necesiten video más largo, coherente o fotorrealista deberían compararlo en su lugar con modelos de video nativos más nuevos en [Generación de video IA local vs. la nube](/es/power-local-llm/local-ai-video-generation-vs-cloud). Comprueba primero qué tan actual es cada integración: el último push del repositorio oficial fue el 31 de julio de 2024, el último commit de ComfyUI-AnimateDiff-Evolved el 28 de julio de 2026 y el de sd-webui-animatediff el 22 de septiembre de 2024.',
+          'AnimateDiff es una forma práctica de animar un checkpoint de Stable Diffusion que ya te gusta, sin reentrenar nada ni salir de tu propio hardware. La contrapartida es real y concreta: los clips son cortos por defecto (16 fotogramas, unos 2 segundos, ampliables pero con pérdida de calidad en duraciones mayores), el rango de movimiento y el seguimiento del prompt se degradan algo frente a una imagen fija del mismo checkpoint, y el panorama de licencias requiere dos verificaciones separadas — el marco de uso académico propio del proyecto además de su código Apache 2.0, y la licencia que lleve el checkpoint que animes — antes de cualquier uso comercial. Para lectores que ya tienen un checkpoint SD1.5 o SDXL estilizado y quieren bucles de movimiento cortos y consistentes en estilo en su propia GPU sin suscripción ni tarifa por generación, AnimateDiff a través de ComfyUI-AnimateDiff-Evolved o la extensión de AUTOMATIC1111 es el punto de partida práctico. Los lectores que necesiten video más largo, coherente o fotorrealista deberían compararlo en su lugar con modelos de video nativos más nuevos en [Generación de video IA local vs. la nube](/es/power-local-llm/local-ai-video-generation-vs-cloud). Comprueba primero qué tan actual es cada integración: el último push del repositorio oficial fue el 31 de julio de 2024, el último commit de ComfyUI-AnimateDiff-Evolved el 28 de julio de 2026 y el de sd-webui-animatediff el 22 de septiembre de 2024.',
       },
       sources: {
         id: 'sources',
@@ -2465,7 +2465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiff anima checkpoints SD 1.5/SDXL em vídeo, grátis. Instalação no ComfyUI, módulo SDXL beta, VRAM, licenças e última atualização de cada repo.',
     twitterDescription:
-      'AnimateDiff 2026: módulo de movimento gratuito com licença Apache 2.0 que anima qualquer checkpoint do Stable Diffusion. Instalação, VRAM, motion LoRAs e a ressalva de licença que a maioria dos guias ignora.',
+      'AnimateDiff 2026: módulo de movimento gratuito com licença Apache 2.0 que anima qualquer checkpoint do Stable Diffusion. Instalação, VRAM, motion LoRAs e os termos de licença a conferir.',
     audience:
       'Artistas digitais e entusiastas que já usam o Stable Diffusion localmente e querem criar clipes animados curtos e estilizados a partir de seus checkpoints e LoRAs existentes, sem assinatura de vídeo em nuvem.',
     readTime: '11 min de leitura',
@@ -2592,7 +2592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Caminho': 'ComfyUI-AnimateDiff-Evolved',
-            'Ideal para': 'Controle baseado em nós, desenvolvimento ativo, opções de motion LoRA e janela de contexto',
+            'Ideal para': 'Controle baseado em nós, commit de 28 de julho de 2026, opções de motion LoRA e janela de contexto',
             'Passos de instalação': 'Instalar via ComfyUI Manager ou clonar em custom_nodes; baixar um checkpoint de módulo de movimento; construir/carregar um grafo de workflow texto-em-vídeo',
           },
           {
@@ -2606,7 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Baixe um checkpoint do módulo de movimento (`v3_sd15_mm.ckpt` para SD1.5 ou `mm_sdxl_v10_beta.ckpt` para SDXL) na pasta `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` ou em `ComfyUI/models/animatediff_models` (ambas são lidas, segundo o README do nó).',
           'Carregue ou construa um workflow: um carregador de checkpoint SD1.5 ou SDXL alimentando um nó AnimateDiff Loader, depois um KSampler padrão e um nó video-combine ou de saída GIF no lugar de um nó de salvamento de imagem única.',
           'Defina o número de quadros (16 é a janela nativa do módulo) e a taxa de quadros; a duração do clipe é o número de quadros dividido pela taxa, então 16 quadros a 8 fps são 2 segundos. Escreva o prompt como para uma imagem estática e inicie a geração — o tempo depende da resolução, do número de quadros e da GPU.',
-          'Para o AUTOMATIC1111 em vez disso: instale o [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) pela aba Extensions, baixe o mesmo módulo de movimento na pasta de modelos da extensão, depois ative o painel AnimateDiff sob a aba txt2img e gere normalmente.',
+          'Para o AUTOMATIC1111 em vez disso: instale o [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) pela aba Extensions, baixe o mesmo módulo de movimento na pasta de modelos da extensão, depois ative o painel AnimateDiff sob a aba txt2img e gere normalmente. O último commit do repositório sd-webui-animatediff foi em 22 de setembro de 2024 (lido em 23 de dezembro de 2026).',
         ],
         note: 'Caminhos de pastas e rótulos de menu exatos mudam entre versões do ComfyUI e da extensão — confira o README do repositório vinculado para o caminho de instalação atual antes de resolver um erro de nó ausente. Documentação dos repositórios lida em 23 de dezembro de 2026.',
       },
@@ -2742,7 +2742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Leitor que quer loops de movimento estilizados, no estilo anime ou ilustrativos.** A técnica se sai melhor no tipo de conteúdo em que checkpoints do Stable Diffusion já são fortes — estilos artísticos em vez de fotorrealismo.',
           '**Leitor confortável com ComfyUI ou AUTOMATIC1111.** A instalação pressupõe familiaridade com uma dessas interfaces; não existe um app AnimateDiff independente dedicado.',
           '**Leitor que quer clipes curtos (poucos segundos) em vez de vídeo longo.** A janela nativa de 16 quadros se encaixa melhor em loops, GIFs e clipes estilizados curtos do que em uma sequência narrativa.',
-          '**Leitor com uma GPU doméstica de gama média (8 GB+ de VRAM) que quer custo recorrente zero.** Sem assinatura, sem créditos, sem conta em nuvem para geração local.',
+          '**Leitor com uma GPU doméstica de gama média (8 GB+ de VRAM) que não quer assinatura nem taxa por geração.** A geração local não exige créditos nem conta em nuvem; a eletricidade e o tempo de GPU ficam por sua conta.',
         ],
       },
       whoShouldNotUse: {
@@ -2826,7 +2826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O AnimateDiff conquista seu lugar como a forma mais direta de animar um checkpoint do Stable Diffusion que você já gosta, sem retreinar nada nem sair do seu próprio hardware. A contrapartida é real e concreta: os clipes são curtos por padrão (16 quadros, cerca de 2 segundos, extensíveis mas com perda de qualidade em durações maiores), a faixa de movimento e a fidelidade ao prompt se degradam um pouco em relação a uma imagem estática do mesmo checkpoint, e o panorama de licenças exige duas verificações separadas — o enquadramento acadêmico próprio do projeto além do seu código Apache 2.0, e a licença que o checkpoint animado carrega — antes de qualquer uso comercial. Para leitores que já têm um checkpoint SD1.5 ou SDXL estilizado e querem loops de movimento curtos e consistentes em estilo na própria GPU sem custo recorrente, o AnimateDiff via ComfyUI-AnimateDiff-Evolved ou a extensão do AUTOMATIC1111 é o ponto de partida prático. Leitores que precisam de vídeo mais longo, coerente ou fotorrealista devem compará-lo com modelos de vídeo nativos mais recentes em [Geração de vídeo IA local vs. nuvem](/pt/power-local-llm/local-ai-video-generation-vs-cloud) em vez disso. Confira primeiro quão atual é cada integração: o último push do repositório oficial foi em 31 de julho de 2024, o último commit do ComfyUI-AnimateDiff-Evolved em 28 de julho de 2026 e o do sd-webui-animatediff em 22 de setembro de 2024.',
+          'O AnimateDiff é uma forma prática de animar um checkpoint do Stable Diffusion que você já gosta, sem retreinar nada nem sair do seu próprio hardware. A contrapartida é real e concreta: os clipes são curtos por padrão (16 quadros, cerca de 2 segundos, extensíveis mas com perda de qualidade em durações maiores), a faixa de movimento e a fidelidade ao prompt se degradam um pouco em relação a uma imagem estática do mesmo checkpoint, e o panorama de licenças exige duas verificações separadas — o enquadramento acadêmico próprio do projeto além do seu código Apache 2.0, e a licença que o checkpoint animado carrega — antes de qualquer uso comercial. Para leitores que já têm um checkpoint SD1.5 ou SDXL estilizado e querem loops de movimento curtos e consistentes em estilo na própria GPU sem assinatura nem taxa por geração, o AnimateDiff via ComfyUI-AnimateDiff-Evolved ou a extensão do AUTOMATIC1111 é o ponto de partida prático. Leitores que precisam de vídeo mais longo, coerente ou fotorrealista devem compará-lo com modelos de vídeo nativos mais recentes em [Geração de vídeo IA local vs. nuvem](/pt/power-local-llm/local-ai-video-generation-vs-cloud) em vez disso. Confira primeiro quão atual é cada integração: o último push do repositório oficial foi em 31 de julho de 2024, o último commit do ComfyUI-AnimateDiff-Evolved em 28 de julho de 2026 e o do sd-webui-animatediff em 22 de setembro de 2024.',
       },
       sources: {
         id: 'sources',
@@ -2874,7 +2874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'يحوّل AnimateDiff نماذج SD 1.5 وSDXL إلى فيديو مجاناً ومحلياً. إعداد ComfyUI، وحدة SDXL، متطلبات VRAM، التراخيص، وتاريخ آخر تحديث لكل مستودع.',
     twitterDescription:
-      'مراجعة AnimateDiff 2026: وحدة حركة مجانية مرخّصة بموجب Apache 2.0 تحرّك أي نقطة فحص Stable Diffusion. الإعداد، متطلبات VRAM، motion LoRAs، وتفصيل الترخيص الذي تتجاهله معظم الأدلة.',
+      'دليل AnimateDiff 2026: وحدة حركة مجانية مرخّصة بموجب Apache 2.0 تحرّك أي نقطة فحص Stable Diffusion. الإعداد، متطلبات VRAM، motion LoRAs، وشروط الترخيص الواجب مراجعتها.',
     audience:
       'الفنانون الرقميون والهواة الذين يستخدمون بالفعل Stable Diffusion محلياً ويريدون إنشاء مقاطع متحركة قصيرة ذات طابع فني من نقاط الفحص وLoRAs الموجودة لديهم، دون اشتراك في خدمة فيديو سحابية.',
     readTime: '11 دقيقة قراءة',
@@ -3001,7 +3001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'المسار': 'ComfyUI-AnimateDiff-Evolved',
-            'الأفضل لـ': 'تحكم قائم على العُقد، تطوير نشط، خيارات motion LoRA ونافذة السياق',
+            'الأفضل لـ': 'تحكم قائم على العُقد، commit في 28 يوليو 2026، خيارات motion LoRA ونافذة السياق',
             'خطوات الإعداد': 'التثبيت عبر ComfyUI Manager أو الاستنساخ في custom_nodes؛ تنزيل نقطة فحص لوحدة الحركة؛ بناء/تحميل مخطط سير عمل من نص إلى فيديو',
           },
           {
@@ -3015,7 +3015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'نزّل نقطة فحص وحدة الحركة (`v3_sd15_mm.ckpt` لـ SD1.5 أو `mm_sdxl_v10_beta.ckpt` لـ SDXL) إلى المجلد `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` أو إلى `ComfyUI/models/animatediff_models` (يُقرأ كلاهما وفق README الخاص بالعقدة).',
           'حمّل أو ابنِ سير عمل: أداة تحميل نقطة فحص SD1.5 أو SDXL تغذّي عقدة AnimateDiff Loader، ثم عقدة KSampler قياسية وعقدة video-combine أو مخرج GIF بدلاً من عقدة حفظ صورة واحدة.',
           'اضبط عدد الإطارات (16 هي النافذة الأصلية للوحدة) ومعدل الإطارات؛ مدة المقطع تساوي عدد الإطارات مقسوماً على المعدل، فـ 16 إطاراً بمعدل 8 إطارات في الثانية تساوي ثانيتين. اكتب الوصف كما تكتبه لصورة ثابتة وابدأ التوليد — يعتمد الوقت على الدقة وعدد الإطارات ووحدة GPU.',
-          'بالنسبة لـ AUTOMATIC1111 بدلاً من ذلك: ثبّت [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) من تبويب Extensions، نزّل نفس وحدة الحركة إلى مجلد النماذج الخاص بالامتداد، ثم فعّل لوحة AnimateDiff ضمن تبويب txt2img وولّد كالمعتاد.',
+          'بالنسبة لـ AUTOMATIC1111 بدلاً من ذلك: ثبّت [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff) من تبويب Extensions، نزّل نفس وحدة الحركة إلى مجلد النماذج الخاص بالامتداد، ثم فعّل لوحة AnimateDiff ضمن تبويب txt2img وولّد كالمعتاد. كان آخر commit في مستودع sd-webui-animatediff في 22 سبتمبر 2024 (قُرئ في 23 ديسمبر 2026).',
         ],
         note: 'تتغير مسارات المجلدات وتسميات القوائم بين إصدارات ComfyUI والإضافات — راجع README في المستودع المرتبط لمعرفة مسار التثبيت الحالي قبل استكشاف خطأ عقدة مفقودة وإصلاحه. قُرئت وثائق المستودعات في 23 ديسمبر 2026.',
       },
@@ -3151,7 +3151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**القارئ الذي يريد حلقات حركة ذات طابع فني أو أسلوب أنمي أو توضيحي.** تعمل التقنية بشكل أفضل مع نوع المحتوى الذي تتفوق فيه نقاط فحص Stable Diffusion بالفعل — الأساليب الفنية بدلاً من الواقعية الفوتوغرافية.',
           '**القارئ المرتاح مع ComfyUI أو AUTOMATIC1111.** يفترض الإعداد إلماماً بإحدى هاتين الواجهتين؛ لا يوجد تطبيق AnimateDiff مستقل مخصص.',
           '**القارئ الذي يريد مقاطع قصيرة (بضع ثوانٍ) بدلاً من فيديو طويل.** تناسب النافذة الأصلية المكونة من 16 إطاراً الحلقات وصور GIF والمقاطع القصيرة ذات الطابع الفني أكثر من التسلسل السردي.',
-          '**القارئ الذي يملك وحدة معالجة رسومات استهلاكية متوسطة (8 جيجابايت وما فوق من VRAM) ويريد تكلفة متكررة صفرية.** لا اشتراك، ولا أرصدة، ولا حساب سحابي للتوليد المحلي.',
+          '**القارئ الذي يملك وحدة معالجة رسومات استهلاكية متوسطة (8 جيجابايت وما فوق من VRAM) ولا يريد اشتراكاً ولا رسماً عن كل عملية توليد.** لا يتطلب التوليد المحلي أرصدة ولا حساباً سحابياً؛ وتكلفة الكهرباء ووقت وحدة معالجة الرسومات على عاتقك.',
         ],
       },
       whoShouldNotUse: {
@@ -3235,7 +3235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'يكتسب AnimateDiff مكانته باعتباره الطريقة الأكثر مباشرة لتحريك نقطة فحص Stable Diffusion تعجبك بالفعل، دون إعادة تدريب أي شيء أو مغادرة أجهزتك الخاصة. المقايضة حقيقية ومحددة: المقاطع قصيرة افتراضياً (16 إطاراً، نحو ثانيتين، قابلة للإطالة لكن بفقدان جودة عند مدد أطول)، ويتدهور نطاق الحركة ومطابقة المطالبة إلى حد ما مقارنة بصورة ثابتة من نفس نقطة الفحص، وتتطلب صورة الترخيص تحققين منفصلين — إطار الاستخدام الأكاديمي الخاص بالمشروع فوق كوده المرخّص بموجب Apache 2.0، والترخيص الذي تحمله نقطة الفحص التي تحرّكها — قبل أي استخدام تجاري. بالنسبة للقراء الذين يملكون بالفعل نقطة فحص SD1.5 أو SDXL ذات طابع فني ويريدون حلقات حركة قصيرة ومتسقة الأسلوب على وحدة معالجة الرسومات الخاصة بهم دون تكلفة متكررة، يُعد AnimateDiff عبر ComfyUI-AnimateDiff-Evolved أو امتداد AUTOMATIC1111 نقطة الانطلاق العملية. أما القراء الذين يحتاجون فيديو أطول أو أكثر اتساقاً أو واقعياً فوتوغرافياً فيجب أن يقارنوه بدلاً من ذلك بنماذج الفيديو الأصلية الأحدث في [توليد الفيديو المحلي بالذكاء الاصطناعي مقابل السحابة](/ar/power-local-llm/local-ai-video-generation-vs-cloud). تحقّق أولاً من مدى حداثة كل تكامل: كان آخر push في المستودع الرسمي في 31 يوليو 2024، وآخر commit في ComfyUI-AnimateDiff-Evolved في 28 يوليو 2026، وفي sd-webui-animatediff في 22 سبتمبر 2024.',
+          'يُعد AnimateDiff طريقة عملية واحدة لتحريك نقطة فحص Stable Diffusion تعجبك بالفعل، دون إعادة تدريب أي شيء أو مغادرة أجهزتك الخاصة. المقايضة حقيقية ومحددة: المقاطع قصيرة افتراضياً (16 إطاراً، نحو ثانيتين، قابلة للإطالة لكن بفقدان جودة عند مدد أطول)، ويتدهور نطاق الحركة ومطابقة المطالبة إلى حد ما مقارنة بصورة ثابتة من نفس نقطة الفحص، وتتطلب صورة الترخيص تحققين منفصلين — إطار الاستخدام الأكاديمي الخاص بالمشروع فوق كوده المرخّص بموجب Apache 2.0، والترخيص الذي تحمله نقطة الفحص التي تحرّكها — قبل أي استخدام تجاري. بالنسبة للقراء الذين يملكون بالفعل نقطة فحص SD1.5 أو SDXL ذات طابع فني ويريدون حلقات حركة قصيرة ومتسقة الأسلوب على وحدة معالجة الرسومات الخاصة بهم دون اشتراك أو رسم عن كل عملية توليد، يُعد AnimateDiff عبر ComfyUI-AnimateDiff-Evolved أو امتداد AUTOMATIC1111 نقطة الانطلاق العملية. أما القراء الذين يحتاجون فيديو أطول أو أكثر اتساقاً أو واقعياً فوتوغرافياً فيجب أن يقارنوه بدلاً من ذلك بنماذج الفيديو الأصلية الأحدث في [توليد الفيديو المحلي بالذكاء الاصطناعي مقابل السحابة](/ar/power-local-llm/local-ai-video-generation-vs-cloud). تحقّق أولاً من مدى حداثة كل تكامل: كان آخر push في المستودع الرسمي في 31 يوليو 2024، وآخر commit في ComfyUI-AnimateDiff-Evolved في 28 يوليو 2026، وفي sd-webui-animatediff في 22 سبتمبر 2024.',
       },
       sources: {
         id: 'sources',
@@ -3283,7 +3283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription:
       'AnimateDiff로 SD 1.5/SDXL 모델을 로컬에서 영상으로 만드는 사용법. ComfyUI 설정, SDXL 모듈, VRAM, 라이선스, 저장소별 최종 업데이트를 정리했습니다.',
     twitterDescription:
-      'AnimateDiff 2026 리뷰: 무료, Apache 2.0 라이선스 모션 모듈로 어떤 Stable Diffusion 체크포인트든 애니메이션화. 설치, VRAM 요구사항, motion LoRA, 대부분의 가이드가 생략하는 라이선스 유의사항까지.',
+      'AnimateDiff 2026 가이드: 무료, Apache 2.0 라이선스 모션 모듈로 어떤 Stable Diffusion 체크포인트든 애니메이션화. 설치, VRAM 요구사항, motion LoRA, 확인해야 할 라이선스 조건까지.',
     audience:
       '이미 로컬에서 Stable Diffusion을 사용 중이며 클라우드 영상 구독 없이 기존 체크포인트와 LoRA로 짧은 스타일화된 애니메이션 클립을 만들고 싶은 디지털 아티스트와 취미 사용자.',
     readTime: '11분 읽기',
@@ -3410,7 +3410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '경로': 'ComfyUI-AnimateDiff-Evolved',
-            '적합한 대상': '노드 기반 제어, 활발한 개발, motion LoRA 및 컨텍스트 윈도우 옵션',
+            '적합한 대상': '노드 기반 제어, 2026년 7월 28일 커밋, motion LoRA 및 컨텍스트 윈도우 옵션',
             '설치 단계': 'ComfyUI Manager를 통해 설치하거나 custom_nodes에 클론; 모션 모듈 체크포인트 다운로드; 텍스트-투-비디오 워크플로 그래프 구성/불러오기',
           },
           {
@@ -3424,7 +3424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '모션 모듈 체크포인트(SD1.5는 `v3_sd15_mm.ckpt`, SDXL은 `mm_sdxl_v10_beta.ckpt`)를 `ComfyUI/custom_nodes/ComfyUI-AnimateDiff-Evolved/models/` 폴더 또는 `ComfyUI/models/animatediff_models`에 내려받습니다(노드의 README에 따르면 둘 다 읽힙니다).',
           '워크플로를 불러오거나 구성합니다: SD1.5 또는 SDXL 체크포인트 로더를 AnimateDiff Loader 노드에 연결한 뒤, 표준 KSampler와 단일 이미지 저장 노드 대신 video-combine 또는 GIF 출력 노드를 배치합니다.',
           '프레임 수(16이 모듈의 기본 윈도우)와 프레임 레이트를 설정합니다. 클립 길이는 프레임 수를 프레임 레이트로 나눈 값이므로 8fps에서 16프레임은 2초입니다. 정지 이미지처럼 프롬프트를 작성하고 생성을 실행합니다. 소요 시간은 해상도, 프레임 수, GPU에 따라 달라집니다.',
-          'AUTOMATIC1111을 대신 사용하려면: Extensions 탭에서 [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff)를 설치하고, 동일한 모션 모듈을 해당 확장의 모델 폴더에 다운로드한 다음, txt2img 탭 아래에서 AnimateDiff 패널을 활성화하고 평소처럼 생성합니다.',
+          'AUTOMATIC1111을 대신 사용하려면: Extensions 탭에서 [continue-revolution/sd-webui-animatediff](https://github.com/continue-revolution/sd-webui-animatediff)를 설치하고, 동일한 모션 모듈을 해당 확장의 모델 폴더에 다운로드한 다음, txt2img 탭 아래에서 AnimateDiff 패널을 활성화하고 평소처럼 생성합니다. sd-webui-animatediff 저장소의 마지막 커밋은 2024년 9월 22일입니다(2026년 12월 23일에 읽었습니다).',
         ],
         note: '정확한 폴더 경로와 메뉴 명칭은 ComfyUI 및 확장 버전에 따라 달라집니다 — 노드 누락 오류를 해결하기 전에 링크된 저장소의 README에서 현재 설치 경로를 확인하십시오. 각 저장소의 문서는 2026년 12월 23일에 읽었습니다.',
       },
@@ -3560,7 +3560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**스타일화되거나 애니메 스타일, 또는 일러스트 느낌의 움직임 루프를 원하는 독자.** 이 기술은 Stable Diffusion 체크포인트가 이미 강점을 가진 콘텐츠 종류 — 사실주의가 아닌 아트 스타일 — 에서 가장 잘 작동합니다.',
           '**ComfyUI나 AUTOMATIC1111에 익숙한 독자.** 설치 과정은 두 인터페이스 중 하나에 대한 익숙함을 전제로 합니다. 전용 독립형 AnimateDiff 앱은 존재하지 않습니다.',
           '**장편 영상이 아닌 짧은 클립(수 초)을 원하는 독자.** 기본 16프레임 윈도우는 서사적 시퀀스보다는 루프, GIF, 짧은 스타일화된 클립에 더 잘 맞습니다.',
-          '**지속적인 비용을 원하지 않는, 중급 사양 소비자용 GPU(8GB 이상 VRAM)를 보유한 독자.** 로컬 생성에는 구독료도, 크레딧도, 클라우드 계정도 필요 없습니다.',
+          '**구독료나 생성당 요금을 원하지 않는, 중급 사양 소비자용 GPU(8GB 이상 VRAM)를 보유한 독자.** 로컬 생성에는 크레딧도 클라우드 계정도 필요 없으며, 전기 요금과 GPU 사용 시간은 직접 부담합니다.',
         ],
       },
       whoShouldNotUse: {
@@ -3644,7 +3644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'AnimateDiff는 아무것도 재학습하지 않고 자신의 하드웨어를 벗어나지 않고도, 이미 마음에 드는 Stable Diffusion 체크포인트를 애니메이션화하는 가장 직접적인 방법으로서 그 위치를 확립했습니다. 이 트레이드오프는 실제적이고 구체적입니다: 클립은 기본적으로 짧고(16프레임, 약 2초, 연장은 가능하지만 길이가 늘어날수록 품질이 저하됨), 움직임 범위와 프롬프트 이행도는 동일 체크포인트의 정지 이미지와 비교해 다소 저하되며, 상업적 이용 전에는 라이선스 상황에 대해 두 가지 별도 확인이 필요합니다 — Apache 2.0 코드 위에 얹힌 프로젝트 자체의 학술적 용도 프레이밍, 그리고 애니메이션화하는 체크포인트가 지닌 라이선스입니다. 이미 스타일화된 SD1.5나 SDXL 체크포인트를 보유하고 있으며 지속적인 비용 없이 자신의 GPU에서 짧고 스타일이 일치하는 움직임 루프를 원하는 독자에게는, ComfyUI-AnimateDiff-Evolved나 AUTOMATIC1111 확장을 통한 AnimateDiff가 실용적인 출발점입니다. 더 길고 일관되거나 사실적인 영상이 필요한 독자는 대신 [로컬 AI 영상 생성 vs. 클라우드](/ko/power-local-llm/local-ai-video-generation-vs-cloud)에서 최신 네이티브 영상 모델과 비교해 보아야 합니다. 먼저 각 연동의 최신 상태를 확인하십시오. 공식 저장소의 마지막 push는 2024년 7월 31일, ComfyUI-AnimateDiff-Evolved의 마지막 커밋은 2026년 7월 28일, sd-webui-animatediff는 2024년 9월 22일입니다.',
+          'AnimateDiff는 이미 마음에 드는 Stable Diffusion 체크포인트를, 아무것도 재학습하지 않고 자신의 하드웨어를 벗어나지 않고도 애니메이션화할 수 있는 실용적인 방법 중 하나입니다. 이 트레이드오프는 실제적이고 구체적입니다: 클립은 기본적으로 짧고(16프레임, 약 2초, 연장은 가능하지만 길이가 늘어날수록 품질이 저하됨), 움직임 범위와 프롬프트 이행도는 동일 체크포인트의 정지 이미지와 비교해 다소 저하되며, 상업적 이용 전에는 라이선스 상황에 대해 두 가지 별도 확인이 필요합니다 — Apache 2.0 코드 위에 얹힌 프로젝트 자체의 학술적 용도 프레이밍, 그리고 애니메이션화하는 체크포인트가 지닌 라이선스입니다. 이미 스타일화된 SD1.5나 SDXL 체크포인트를 보유하고 있으며 구독료나 생성당 요금 없이 자신의 GPU에서 짧고 스타일이 일치하는 움직임 루프를 원하는 독자에게는, ComfyUI-AnimateDiff-Evolved나 AUTOMATIC1111 확장을 통한 AnimateDiff가 실용적인 출발점입니다. 더 길고 일관되거나 사실적인 영상이 필요한 독자는 대신 [로컬 AI 영상 생성 vs. 클라우드](/ko/power-local-llm/local-ai-video-generation-vs-cloud)에서 최신 네이티브 영상 모델과 비교해 보아야 합니다. 먼저 각 연동의 최신 상태를 확인하십시오. 공식 저장소의 마지막 push는 2024년 7월 31일, ComfyUI-AnimateDiff-Evolved의 마지막 커밋은 2026년 7월 28일, sd-webui-animatediff는 2024년 9월 22일입니다.',
       },
       sources: {
         id: 'sources',
