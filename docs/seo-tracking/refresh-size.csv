@@ -1586,3 +1586,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/prompt-bites/how-much-vram-for-local-llm,833,2444,2035,424,244.3,50.9,1,f9c13ace0,7635a1956
 2026-12-23,batch6,/prompt-engineering/prompt-version-control-workflows,3223,3993,919,149,28.5,4.6,0,f9c13ace0,9717ea213
 2026-12-23,batch6,/prompt-bites/hybrid-local-cloud-llm-strategy,1391,2417,1082,56,77.8,4.0,1,aed2e1956,970415a04
+2026-12-23,batch6,/power-local-llm/local-llm-knowledge-retrieval-compared,1897,2941,1257,213,66.3,11.2,0,a48e32b82,f052043d8
