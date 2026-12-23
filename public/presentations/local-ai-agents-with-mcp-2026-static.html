@@ -255,7 +255,7 @@
             items: [
               '<strong>Gemma 4 31B</strong> (gemma4:31b) — a 19–20 GB download in the Ollama library; check ollama ps on a 24 GB card. Good general reasoning.',
               '<strong>GLM-4.7 Flash</strong> (glm-4.7-flash) — strong tool-call reliability reported, 198K context in the Ollama library. Fits comfortably on a 24 GB GPU.',
-              '<strong>Qwen3.6 27B</strong> (qwen3.6:27b) and <strong>Qwen3 32B</strong> (qwen3:32b) — well-rounded for long agent loops. Qwen3-Coder 30B is aimed at code-shaped agent work.',
+              '<strong>Qwen3.6 27B</strong> (qwen3.6:27b) — well-rounded for long agent loops. <strong>Qwen3 32B</strong> (qwen3:32b): 40K context in the Ollama library, below the 64,000 tokens Ollama recommends for agents. Qwen3-Coder 30B is aimed at code-shaped agent work.',
               '<strong>Llama 3.3 70B</strong> (llama3.3:70b) — highest ceiling, heaviest. Needs 48 GB+ unified memory or 2x 24 GB GPUs at Q4_K_M.',
               '<strong>Avoid for MCP:</strong> anything under 7B and general-purpose models without explicit tool-call training. Third-party guides report malformed calls from them, which can stall the loop.'
             ]
@@ -306,7 +306,7 @@
             h2: 'Wichtigste Erkenntnisse (Forts.)',
             items: [
               '<strong>Das Sicherheitsmodell setzt voraus, dass das LLM nicht vertrauenswürdig ist.</strong> Filesystem auf ein Verzeichnis beschränken, Datenbanken read-only betreiben, Schreib-/Shell-Tools nie automatisch genehmigen.',
-              '<strong>Lokales MCP vs. Claude Desktop:</strong> identisches Protokoll, identische Server. Der lokale Stack tauscht das Cloud-Modell gegen ein Offline-Modell — Privatsphäre, keine Token-Kosten, keine Rate-Limits.',
+              '<strong>Lokales MCP vs. Claude Desktop:</strong> identisches Protokoll, identische Server. Der lokale Stack tauscht das Cloud-Modell gegen ein lokales Modell — Privatsphäre, keine Token-Kosten, keine Rate-Limits.',
               '<strong>Kosten: 0 € an API-Gebühren, aber real bei Tokens.</strong> Ollama nutzt unter 24 GiB VRAM standardmäßig 4k Kontext, laut Doku sind für Agenten und Tools mindestens 64.000 Tokens empfohlen.'
             ]
           },
@@ -412,7 +412,7 @@
             items: [
               '<strong>Gemma 4 31B</strong> (gemma4:31b) — 19–20 GB Download in der Ollama-Bibliothek; prüfen Sie auf einer 24-GB-Karte mit ollama ps. Gutes allgemeines Denkvermögen.',
               '<strong>GLM-4.7 Flash</strong> (glm-4.7-flash) — starke Tool-Call-Zuverlässigkeit berichtet, 198K Context in der Ollama-Bibliothek. Passt bequem auf eine 24-GB-GPU.',
-              '<strong>Qwen3.6 27B</strong> (qwen3.6:27b) und <strong>Qwen3 32B</strong> (qwen3:32b) — ausgewogen für lange Agent-Loops. Qwen3-Coder 30B zielt auf Code-bezogene Agent-Arbeit.',
+              '<strong>Qwen3.6 27B</strong> (qwen3.6:27b) — ausgewogen für lange Agent-Loops. <strong>Qwen3 32B</strong> (qwen3:32b): 40K Kontext in der Ollama-Bibliothek, unter den von Ollama für Agenten empfohlenen 64.000 Tokens. Qwen3-Coder 30B zielt auf Code-bezogene Agent-Arbeit.',
               '<strong>Llama 3.3 70B</strong> (llama3.3:70b) — höchste Leistung, aber schwer. 48 GB+ Unified Memory oder 2× 24 GB GPU bei Q4_K_M.',
               '<strong>Für MCP vermeiden:</strong> Alles unter 7B und allgemeine Modelle ohne Tool-Call-Fine-Tuning. Laut Drittanbieter-Anleitungen geben sie fehlerhafte Calls aus, was den Loop blockieren kann.'
             ]
@@ -569,7 +569,7 @@
             items: [
               '<strong>Gemma 4 31B</strong> (gemma4:31b) — téléchargement de 19–20 Go dans la bibliothèque Ollama ; vérifiez avec ollama ps sur une carte de 24 Go.',
               '<strong>GLM-4.7 Flash</strong> (glm-4.7-flash) — fiabilité tool calling élevée rapportée, contexte 198K dans la bibliothèque Ollama. Tient confortablement sur un GPU 24 Go.',
-              '<strong>Qwen3.6 27B</strong> (qwen3.6:27b) et <strong>Qwen3 32B</strong> (qwen3:32b) — équilibrés pour les longues boucles. Qwen3-Coder 30B vise le travail d\'agent orienté code.',
+              '<strong>Qwen3.6 27B</strong> (qwen3.6:27b) — équilibré pour les longues boucles. <strong>Qwen3 32B</strong> (qwen3:32b) : contexte 40K dans la bibliothèque Ollama, sous les 64 000 tokens que recommande Ollama pour les agents. Qwen3-Coder 30B vise le travail d\'agent orienté code.',
               '<strong>Llama 3.3 70B</strong> (llama3.3:70b) — plafond le plus élevé, mais le plus lourd. 48 Go+ de mémoire ou 2× 24 Go GPU en Q4_K_M.',
               "<strong>À éviter pour MCP :</strong> tout modèle sous 7B et les modèles généralistes sans training tool-call explicite. Selon des guides tiers, ils émettent des appels malformés, ce qui peut bloquer la boucle."
             ]
@@ -726,7 +726,7 @@
             items: [
               '<strong>Gemma 4 31B</strong>（gemma4:31b）— Ollama ライブラリで 19〜20 GB のダウンロード。24 GB のカードでは ollama ps で確認してください。',
               '<strong>GLM-4.7 Flash</strong>（glm-4.7-flash）— 高いツールコール信頼性が報告されており、Ollama ライブラリ上のコンテキストは 198K。24 GB GPU に余裕で収まる。',
-              '<strong>Qwen3.6 27B</strong>（qwen3.6:27b）と <strong>Qwen3 32B</strong>（qwen3:32b）— バランスが良く、長いエージェントループ向け。Qwen3-Coder 30B はコード寄りのエージェント作業向け。',
+              '<strong>Qwen3.6 27B</strong>（qwen3.6:27b）— バランスが良く、長いエージェントループ向け。<strong>Qwen3 32B</strong>（qwen3:32b）：Ollama ライブラリ上のコンテキストは 40K で、エージェント向けに推奨される 64,000 トークンを下回ります。Qwen3-Coder 30B はコード寄りのエージェント作業向け。',
               '<strong>Llama 3.3 70B</strong>（llama3.3:70b）— 最高性能だが最も重い。Q4_K_M で 48 GB+ ユニファイドメモリまたは 2x 24 GB GPU が必要。',
               '<strong>MCP での使用を避けるもの：</strong>7B 未満のモデルおよびツールコールの明示的トレーニングなしの汎用モデル。第三者のガイドでは不正なツールコールの報告があり、ループが止まることがあります。'
             ]
@@ -883,7 +883,7 @@
             items: [
               '<strong>Gemma 4 31B</strong>（gemma4:31b）——在 Ollama 库中约 19–20 GB 下载；24 GB 显卡上请用 ollama ps 确认。',
               '<strong>GLM-4.7 Flash</strong>（glm-4.7-flash）——据报告工具调用可靠性较高，Ollama 库中的上下文为 198K。可在 24 GB GPU 上流畅运行。',
-              '<strong>Qwen3.6 27B</strong>（qwen3.6:27b）和 <strong>Qwen3 32B</strong>（qwen3:32b）——均衡全面，适合较长的智能体循环。Qwen3-Coder 30B 面向代码类智能体工作。',
+              '<strong>Qwen3.6 27B</strong>（qwen3.6:27b）——均衡全面，适合较长的智能体循环。<strong>Qwen3 32B</strong>（qwen3:32b）：Ollama 库中的上下文为 40K，低于 Ollama 为智能体推荐的 64000 token。Qwen3-Coder 30B 面向代码类智能体工作。',
               '<strong>Llama 3.3 70B</strong>（llama3.3:70b）——上限最高但最重。Q4_K_M 下需 48 GB+ 统一内存或 2x 24 GB GPU。',
               '<strong>MCP 中应避免使用：</strong>7B 以下的模型以及没有显式 tool calling 训练的通用模型。第三方指南称它们会输出格式错误的调用，可能导致循环卡死。'
             ]
