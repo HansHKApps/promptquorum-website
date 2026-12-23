@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'What happens when the year of updates ends?',
             a: 
-              'Nothing stops working. You keep every release from your year of updates, and the app checks the license key offline. The pricing page says you can renew for another year at 25% off from your dashboard or switch to Pro Lifetime.',
+              'According to the maker, the version you have keeps working, and the app checks the license key offline. The pricing page says you can renew for another year at 25% off from your dashboard or switch to Pro Lifetime.',
           },
           {
             q: 'Do my images leave my computer?',
@@ -545,7 +545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Version 7.11.1 ist das neueste Release (25. November 2026), und GitHub zeigte am 23. Dezember 2026 einen Commit, daher gilt keine Warnung vor einem verwaisten Projekt.',
-          'Für den Download der eigenständigen App ist die Anmeldung mit einem labelme.io-Konto nötig, und die App läuft als 3-Tage-Test, bis Sie einen Lizenzschlüssel eingeben.',
+          'Für den Download der eigenständigen App ist die Anmeldung mit einem labelme.io-Konto nötig, und die App läuft als 3-Tage-Testversion, bis Sie einen Lizenzschlüssel eingeben.',
           'Das Open-Source-Paket hat laut Hersteller keine Lizenzgebühr, verlangt aber eine Python-Einrichtung; die eigenständige App ist ein Einmalkauf.',
           'Laut Datenschutzerklärung lädt die App keines Ihrer Bilder und keine Ihrer Annotationen hoch; Modellgewichte werden bei der ersten Nutzung heruntergeladen.',
           'PromptQuorum hat die App nicht getestet, und die Quellen nennen keine Mindestanforderungen an RAM oder GPU, obwohl das Änderungsprotokoll zu 7.11.0 sagt, die KI laufe jetzt auf der GPU.',
@@ -679,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pro: 79 US-Dollar einmalig, mit einem Jahr Updates; die vorhandene Version läuft danach weiter. Laut Hersteller ergänzt es die KI-Agenten-Anbindung, das Datensatz-Toolkit, einen Spiegelserver für Modell-Downloads und E-Mail-Support.',
           'Pro (Lifetime): 249 US-Dollar einmalig, mit allen künftigen Updates, einschließlich großer Versionssprünge.',
           'Team: 249 US-Dollar pro Platz bei fünf oder mehr Plätzen, die neu zugewiesen werden können; Angebote auf Anfrage.',
-          'Test und Erstattung: 3 Tage ohne Kreditkarte, ohne das Datensatz-Toolkit. Laut Preisseite können Sie den Support des Herstellers innerhalb von 14 Tagen nach der Zahlung per E-Mail um eine volle Erstattung bitten, und laut Lizenzvereinbarung beendet eine Erstattung die Lizenz für diesen Kauf.',
+          'Testversion und Erstattung: 3 Tage ohne Kreditkarte, ohne das Datensatz-Toolkit. Laut Preisseite können Sie den Support des Herstellers innerhalb von 14 Tagen nach der Zahlung per E-Mail um eine volle Erstattung bitten, und laut Lizenzvereinbarung beendet eine Erstattung die Lizenz für diesen Kauf.',
         ],
         note: 
           'Die Preise stehen in US-Dollar auf der Preisseite des Herstellers, gelesen am 23. Dezember 2026, und es kann Mehrwertsteuer anfallen; als Zahlungsabwickler wird Paddle genannt. Laut Preisseite gilt eine Lizenz für eine namentlich genannte Person auf allen ihren eigenen Computern und erlaubt die kommerzielle Nutzung für interne Annotations- und Datensatzarbeit im eigenen Unternehmen. Die Lizenzvereinbarung trägt das Datum 22. Dezember 2026. Die Lizenzvereinbarung verbietet Weiterverkauf, Weitergabe und Reverse Engineering der App. Sie besagt, dass die GPL-3.0 für den Quellcode und das PyPI-Paket gilt, nicht für die Vereinbarung, und dass KI-Modelle gesondert lizenziert sind; SAM 3 unterliegt der SAM License von Meta mit eigenen Nutzungsbeschränkungen. Es gilt japanisches Recht mit Gerichtsstand Tokio und einer Ausnahme für den Heimatgerichtsstand von Verbrauchern.',
@@ -752,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Was passiert, wenn das Jahr der Updates endet?',
             a: 
-              'Nichts hört auf zu funktionieren. Sie behalten jedes Release aus Ihrem Update-Jahr, und die App prüft den Lizenzschlüssel offline. Laut Preisseite können Sie über Ihr Dashboard ein weiteres Jahr mit 25 % Rabatt verlängern oder zu Pro Lifetime wechseln.',
+              'Laut Hersteller läuft die vorhandene Version weiter, und die App prüft den Lizenzschlüssel offline. Laut Preisseite können Sie über Ihr Dashboard ein weiteres Jahr mit 25 % Rabatt verlängern oder zu Pro Lifetime wechseln.',
           },
           {
             q: 'Verlassen meine Bilder meinen Computer?',
@@ -794,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Labelme ist einen Versuch wert, wenn Sie Bilder für Computer-Vision-Modelle annotieren und Arbeit und KI-Modelle auf dem eigenen Rechner behalten möchten.**',
           'Es hat eine lange Geschichte, mit einer ersten Version 2016 und einem Commit im Repository am 23. Dezember 2026. Dazu kommen ein Open-Source-Weg ohne Lizenzgebühr, nach Angaben des Herstellers KI-Entwürfe offline und einfache JSON-Ausgabe. Die Bezahl-App erspart die Python-Einrichtung.',
-          'Die Kompromisse sind real. Es ist ein Werkzeug für eine Person an einem Desktop, ohne beschriebene Funktionen für Zusammenarbeit. Hardwareanforderungen und Geschwindigkeit sind ungeprüft, der Download verlangt eine Anmeldung, und die Agenten-Funktionen können Bilddaten an einen Cloud-Anbieter weitergeben. PromptQuorum hat die App nicht getestet; probieren Sie den Test oder das pip-Paket an einigen Bildern aus, bevor Sie kaufen.',
+          'Die Kompromisse sind real. Es ist ein Werkzeug für eine Person an einem Desktop, ohne beschriebene Funktionen für Zusammenarbeit. Hardwareanforderungen und Geschwindigkeit sind ungeprüft, der Download verlangt eine Anmeldung, und die Agenten-Funktionen können Bilddaten an einen Cloud-Anbieter weitergeben. PromptQuorum hat die App nicht getestet; probieren Sie die Testversion oder das pip-Paket an einigen Bildern aus, bevor Sie kaufen.',
         ],
       },
       sources: {
@@ -802,9 +802,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         items: [
           '[Labelme-Website](https://labelme.io) — Beschreibung des Herstellers zu App, KI-Modellen, Agenten und Offline-Nutzung, gelesen am 23. Dezember 2026.',
-          '[Preisseite](https://labelme.io/pricing) — Tarife, Preise, Test, Erstattung und Lizenzbedingungen, gelesen am 23. Dezember 2026.',
+          '[Preisseite](https://labelme.io/pricing) — Tarife, Preise, Testversion, Erstattung und Lizenzbedingungen, gelesen am 23. Dezember 2026.',
           '[Download-Seite](https://labelme.io/download) — Downloads je System, Version 7.11.1 und Windows-Hinweis, gelesen am 23. Dezember 2026.',
-          '[Installationsanleitung](https://www.labelme.io/docs/install-labelme-app) — Installationsschritte, Anmeldung, Test und Lizenzschlüssel, gelesen am 23. Dezember 2026.',
+          '[Installationsanleitung](https://www.labelme.io/docs/install-labelme-app) — Installationsschritte, Anmeldung, Testversion und Lizenzschlüssel, gelesen am 23. Dezember 2026.',
           '[Änderungsprotokoll](https://labelme.io/changelog) — Pro-Funktion für KI-Agenten, Formwerkzeuge und die Einträge zu 7.10.0 und 7.11.0, gelesen am 23. Dezember 2026.',
           '[Datenschutzerklärung](https://labelme.io/privacy-policy) — Datenfluss, Telemetrie, Agenten, Betreiber mit Sitz in Japan; zuletzt aktualisiert am 3. Dezember 2026, gelesen am 23. Dezember 2026.',
           '[Lizenzvereinbarung](https://labelme.io/eula) — Lizenzumfang, Einschränkungen, Modelllizenzen und anwendbares Recht; datiert 22. Dezember 2026, gelesen am 23. Dezember 2026.',
@@ -1162,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '¿Qué pasa cuando termina el año de actualizaciones?',
             a: 
-              'No deja de funcionar nada. Conservas todas las versiones de tu año de actualizaciones y la app comprueba la clave de licencia sin conexión. Según la página de precios, puedes renovar otro año con un 25 % de descuento desde tu panel o cambiar a Pro Lifetime.',
+              'Según el fabricante, la versión que tienes sigue funcionando y la app comprueba la clave de licencia sin conexión. Según la página de precios, puedes renovar otro año con un 25 % de descuento desde tu panel o cambiar a Pro Lifetime.',
           },
           {
             q: '¿Salen mis imágenes de mi equipo?',
@@ -1571,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'Que se passe-t-il à la fin de l\'année de mises à jour ?',
             a: 
-              'Rien ne cesse de fonctionner. Vous gardez chaque version de votre année de mises à jour, et l\'application vérifie la clé de licence hors ligne. Selon la page des tarifs, vous pouvez renouveler pour une année de plus avec 25 % de réduction depuis votre tableau de bord ou passer à Pro Lifetime.',
+              'Selon l\'éditeur, la version que vous avez continue de fonctionner et l\'application vérifie la clé de licence hors ligne. Selon la page des tarifs, vous pouvez renouveler pour une année de plus avec 25 % de réduction depuis votre tableau de bord ou passer à Pro Lifetime.',
           },
           {
             q: 'Mes images quittent-elles mon ordinateur ?',
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'アップデート期間の1年が終わるとどうなりますか？',
             a: 
-              '使えなくなることはありません。アップデート期間中のリリースはすべて使い続けられ、アプリはライセンスキーをオフラインで確認します。価格ページによると、ダッシュボードから25％引きでもう1年分を更新するか、Pro Lifetimeに切り替えられます。',
+              '開発元によると、手元のバージョンは使い続けられ、アプリはライセンスキーをオフラインで確認します。価格ページによると、ダッシュボードから25％引きでもう1年分を更新するか、Pro Lifetimeに切り替えられます。',
           },
           {
             q: '画像はコンピュータの外に出ますか？',
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'A versão 7.11.1 é a mais recente (25 de novembro de 2026) e o GitHub mostrava um commit em 23 de dezembro de 2026, então o aviso de projeto abandonado não se aplica.',
-          'Baixar o app independente exige entrar com uma conta do labelme.io, e o app funciona como teste de 3 dias até você digitar uma chave de licença.',
+          'Baixar o app independente exige entrar com uma conta do labelme.io, e o app funciona como período de teste de 3 dias até você digitar uma chave de licença.',
           'O pacote de código aberto não tem taxa de licença, segundo o fabricante, mas exige uma configuração de Python; o app independente é uma compra única.',
           'Segundo a política de privacidade, o app não envia nenhuma das suas imagens nem anotações; os pesos dos modelos são baixados no primeiro uso.',
           'A PromptQuorum não testou o app, e as fontes não indicam requisitos mínimos de RAM ou de GPU, embora o registro de alterações da 7.11.0 diga que a IA agora roda na GPU.',
@@ -2294,7 +2294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Segundo a política de privacidade, o app não envia nenhuma das suas imagens nem anotações, mas vários recursos usam a rede.**',
           'A política, atualizada pela última vez em 3 de dezembro de 2026, diz que o app verifica a chave de licença offline e não procura atualizações. Ele se conecta, porém, para baixar os modelos de IA que você escolher. Os arquivos vêm de um servidor do Labelme hospedado na Cloudflare ou, como alternativa, do GitHub ou do Hugging Face, que veem o seu endereço IP.',
           'Se você conectar um agente de IA, a política diz que o agente recebe a imagem aberta, o caminho do arquivo, o caminho do arquivo de anotações, os rótulos e, de cada forma, o rótulo, os pontos, as marcações e a descrição. O provedor do agente rege esses dados, enquanto um agente que roda localmente os mantém no seu computador.',
-          'Segundo a política, a telemetria do aplicativo é opcional. Ela abrange aberturas do app, status do teste, cliques em Comprar, ativação da licença e erros inesperados, vai para o PostHog com um identificador aleatório e pode ser desligada no menu do app. O site usa Google Analytics e PostHog, e o cadastro guarda dados de origem. A Paddle processa os pagamentos como comerciante de registro. A política diz que o operador está sediado no Japão e que seus provedores tratam dados em outros países, incluindo os Estados Unidos.',
+          'Segundo a política, a telemetria do aplicativo é opcional. Ela abrange aberturas do app, status do período de teste, cliques em Comprar, ativação da licença e erros inesperados, vai para o PostHog com um identificador aleatório e pode ser desligada no menu do app. O site usa Google Analytics e PostHog, e o cadastro guarda dados de origem. A Paddle processa os pagamentos como comerciante de registro. A política diz que o operador está sediado no Japão e que seus provedores tratam dados em outros países, incluindo os Estados Unidos.',
         ],
       },
       pricing: {
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pro: US$ 79 uma única vez, com um ano de atualizações; a versão que você tem continua funcionando depois. Segundo o fabricante, ele acrescenta a conexão com agentes de IA, o kit de ferramentas de conjuntos de dados, um espelho para download de modelos e suporte por e-mail.',
           'Pro (Lifetime): US$ 249 uma única vez, com todas as atualizações futuras, incluindo versões principais.',
           'Team: US$ 249 por assento, a partir de cinco assentos que podem ser reatribuídos; orçamentos sob consulta.',
-          'Teste e reembolso: 3 dias sem cartão de crédito, sem o kit de ferramentas de conjuntos de dados. A página de preços diz para escrever ao suporte do fabricante em até 14 dias após o pagamento para pedir reembolso integral, e o contrato de licença diz que um reembolso encerra a licença dessa compra.',
+          'Período de teste e reembolso: 3 dias sem cartão de crédito, sem o kit de ferramentas de conjuntos de dados. A página de preços diz para escrever ao suporte do fabricante em até 14 dias após o pagamento para pedir reembolso integral, e o contrato de licença diz que um reembolso encerra a licença dessa compra.',
         ],
         note: 
           'Os preços estão em dólares americanos na página de preços do fabricante, lida em 23 de dezembro de 2026, e pode incidir imposto; a Paddle é citada como processadora de pagamentos. Segundo a página de preços, uma licença cobre uma pessoa nomeada em todos os seus próprios computadores e permite uso comercial em trabalho interno de anotação e de conjuntos de dados dentro da sua organização. O contrato de licença é datado de 22 de dezembro de 2026. O contrato de licença proíbe revender, redistribuir e fazer engenharia reversa do app. Ele diz que a GPL-3.0 se aplica ao código-fonte e ao pacote do PyPI, não ao contrato, e que os modelos de IA têm licença separada; o SAM 3 fica sob a SAM License da Meta, com restrições de uso próprias. A lei aplicável é a japonesa, com foro em Tóquio e uma exceção para os tribunais do domicílio do consumidor.',
@@ -2381,7 +2381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'O que acontece quando termina o ano de atualizações?',
             a: 
-              'Nada deixa de funcionar. Você mantém todas as versões do seu ano de atualizações, e o app verifica a chave de licença offline. Segundo a página de preços, você pode renovar por mais um ano com 25% de desconto pelo seu painel ou mudar para o Pro Lifetime.',
+              'Segundo o fabricante, a versão que você tem continua funcionando e o app verifica a chave de licença offline. Segundo a página de preços, você pode renovar por mais um ano com 25% de desconto pelo seu painel ou mudar para o Pro Lifetime.',
           },
           {
             q: 'Minhas imagens saem do meu computador?',
@@ -2421,9 +2421,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          '**O Labelme vale um teste se você anota imagens para modelos de visão computacional e quer manter o trabalho e os modelos de IA na sua própria máquina.**',
+          '**Vale a pena experimentar o Labelme se você anota imagens para modelos de visão computacional e quer manter o trabalho e os modelos de IA na sua própria máquina.**',
           'Ele tem uma longa trajetória, com uma primeira versão em 2016 e um commit no repositório em 23 de dezembro de 2026. Também oferece um caminho de código aberto sem taxa de licença, rascunhos de IA offline segundo o fabricante e saída em JSON simples. O app pago elimina a configuração do Python.',
-          'As contrapartidas são reais. É uma pessoa em um desktop, sem recursos de colaboração descritos. Os requisitos de hardware e a velocidade não foram verificados, o download exige login e os recursos de agentes podem passar dados de imagem a um provedor na nuvem. A PromptQuorum não testou o app, então experimente o teste ou o pacote pip com algumas imagens antes de comprar.',
+          'As contrapartidas são reais. É uma pessoa em um desktop, sem recursos de colaboração descritos. Os requisitos de hardware e a velocidade não foram verificados, o download exige login e os recursos de agentes podem passar dados de imagem a um provedor na nuvem. A PromptQuorum não testou o app, então experimente o período de teste ou o pacote pip com algumas imagens antes de comprar.',
         ],
       },
       sources: {
@@ -2431,9 +2431,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         items: [
           '[Site do Labelme](https://labelme.io) — descrição do fabricante sobre o app, os modelos de IA, os agentes e o uso offline, lido em 23 de dezembro de 2026.',
-          '[Página de preços](https://labelme.io/pricing) — planos, preços, teste, reembolso e termos de licença, lida em 23 de dezembro de 2026.',
+          '[Página de preços](https://labelme.io/pricing) — planos, preços, período de teste, reembolso e termos de licença, lida em 23 de dezembro de 2026.',
           '[Página de download](https://labelme.io/download) — downloads por sistema, versão 7.11.1 e aviso do Windows, lida em 23 de dezembro de 2026.',
-          '[Guia de instalação](https://www.labelme.io/docs/install-labelme-app) — passos de instalação, login, teste e chave de licença, lido em 23 de dezembro de 2026.',
+          '[Guia de instalação](https://www.labelme.io/docs/install-labelme-app) — passos de instalação, login, período de teste e chave de licença, lido em 23 de dezembro de 2026.',
           '[Registro de alterações](https://labelme.io/changelog) — recurso Pro de agentes de IA, ferramentas de formas e as entradas da 7.10.0 e da 7.11.0, lido em 23 de dezembro de 2026.',
           '[Política de privacidade](https://labelme.io/privacy-policy) — fluxo de dados, telemetria, agentes e operador sediado no Japão; atualizada em 3 de dezembro de 2026, lida em 23 de dezembro de 2026.',
           '[Contrato de licença](https://labelme.io/eula) — alcance da licença, restrições, licenças dos modelos e lei aplicável; datado de 22 de dezembro de 2026, lido em 23 de dezembro de 2026.',
@@ -2782,7 +2782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '一年更新期结束后会怎样？',
-            a: '不会有任何功能失效。您保留更新期内的所有版本，应用离线校验许可证密钥。据价格页，您可以在控制台中以 75% 的价格续订一年，或改选 Pro Lifetime。',
+            a: '据开发者称，您已有的版本仍可继续使用，应用离线校验许可证密钥。据价格页，您可以在控制台中以 75% 的价格续订一年，或改选 Pro Lifetime。',
           },
           {
             q: '我的图像会离开我的电脑吗？',
@@ -3186,7 +3186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: 'ماذا يحدث عند انتهاء سنة التحديثات؟',
             a: 
-              'لا يتوقف شيء عن العمل. تحتفظ بكل إصدار صدر خلال سنة تحديثاتك، ويتحقق التطبيق من مفتاح الترخيص دون اتصال. بحسب صفحة الأسعار يمكنك التجديد لسنة أخرى بخصم 25% من لوحة التحكم أو التحويل إلى Pro Lifetime.',
+              'بحسب الجهة المطوّرة، تستمر النسخة التي لديك في العمل، ويتحقق التطبيق من مفتاح الترخيص دون اتصال. بحسب صفحة الأسعار يمكنك التجديد لسنة أخرى بخصم 25% من لوحة التحكم أو التحويل إلى Pro Lifetime.',
           },
           {
             q: 'هل تغادر صوري حاسوبي؟',
@@ -3589,7 +3589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '1년간의 업데이트 기간이 끝나면 어떻게 됩니까?',
             a: 
-              '작동이 멈추는 것은 없습니다. 업데이트 기간 중 나온 모든 릴리스를 계속 사용할 수 있고, 앱은 라이선스 키를 오프라인으로 확인합니다. 가격 페이지에 따르면 대시보드에서 25% 할인된 가격으로 1년을 연장하거나 Pro Lifetime으로 전환할 수 있습니다.',
+              '제작사에 따르면 보유한 버전은 계속 작동하며, 앱은 라이선스 키를 오프라인으로 확인합니다. 가격 페이지에 따르면 대시보드에서 25% 할인된 가격으로 1년을 연장하거나 Pro Lifetime으로 전환할 수 있습니다.',
           },
           {
             q: '제 이미지가 제 컴퓨터 밖으로 나갑니까?',
