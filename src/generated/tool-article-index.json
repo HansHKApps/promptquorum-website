@@ -20361,6 +20361,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "deeix-chat-review",
+        "title": "DEEIX Chat Review: Self-Hosted Multi-User AI Workspace",
+        "url": "/power-local-llm/deeix-chat-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kotaemon-review",
         "title": "Kotaemon Review: Open-Source Chat With Your Documents",
         "url": "/power-local-llm/kotaemon-review",
@@ -20382,17 +20390,9 @@
         "url": "/power-local-llm/mineru-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "surfsense-review",
-        "title": "SurfSense Review: Open-Source Desktop NotebookLM Alternative",
-        "url": "/power-local-llm/surfsense-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "Marker": {
@@ -21571,6 +21571,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "DEEIX Chat": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "deeix-chat-review",
+        "title": "DEEIX Chat Review: Self-Hosted Multi-User AI Workspace",
+        "url": "/power-local-llm/deeix-chat-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

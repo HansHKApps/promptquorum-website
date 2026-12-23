@@ -9,6 +9,7 @@
 // 2026-05-14: Opened all remaining 20 articles.
 
 export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
+  'deeix-chat-review',
   'moltis-review',
   'openagent-review',
   'cindy-review',
