@@ -77,6 +77,7 @@ import { app as app_quivr } from './apps/quivr'
 import { app as app_khoj } from './apps/khoj'
 import { app as app_dify } from './apps/dify'
 import { app as app_flowise } from './apps/flowise'
+import { app as app_feeds_fun } from './apps/feeds-fun'
 import { app as app_langflow } from './apps/langflow'
 import { app as app_llamaindex } from './apps/llamaindex'
 import { app as app_haystack } from './apps/haystack'
@@ -668,6 +669,7 @@ export const localAiApps: ToolRecord[] = [
   app_khoj,
   app_dify,
   app_flowise,
+  app_feeds_fun,
   app_langflow,
   app_llamaindex,
   app_haystack,
