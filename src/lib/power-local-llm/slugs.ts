@@ -457,6 +457,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'keeploop-review':                        'keeploop-review',
   'stability-matrix-review':                'stability-matrix-review',
   'upscayl-review':                         'upscayl-review',
+  'alh-pro-review':                         'alh-pro-review',
   'phosphene-review':                       'phosphene-review',
   'llm-radar-review':                       'llm-radar-review',
   'docsgpt-review': 'docsgpt-review',

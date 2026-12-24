@@ -1544,6 +1544,7 @@ const HUB_THEMES: Array<{
       'real-esrgan-ai-image-upscaler-review',
       'chainner-review',
       'upscayl-review',
+      'alh-pro-review',
       'stable-diffusion-review',
       'stableswarmui-review',
       'animatediff-video-generation-guide',

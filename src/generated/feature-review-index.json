@@ -2134,6 +2134,11 @@
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
   },
+  "alh-pro": {
+    "cluster": "power-local-llm",
+    "urlSlug": "alh-pro-review",
+    "url": "/power-local-llm/alh-pro-review"
+  },
   "phosphene": {
     "cluster": "power-local-llm",
     "urlSlug": "phosphene-review",
