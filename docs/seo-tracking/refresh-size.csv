@@ -1610,6 +1610,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/balcony-solar/meyer-burger-solarwatt-heckert-balcony-solar,683,1649,1139,173,166.8,25.3,1,e9e8cf53d,c2c6e3c6d
 2026-12-23,batch6,/balcony-solar/enphase-microinverter-balcony-solar,1741,1970,1658,1429,95.2,82.1,0,e9e8cf53d,05fbfeca8
 2026-12-23,batch6,/balcony-solar/yuma-balcony-solar,1336,2018,1503,821,112.5,61.5,2,c0f218bb1,48ccba816
+2026-12-24,batch6,/balcony-solar/balcony-solar-brazil-status-2027,1849,2845,2255,1259,122.0,68.1,1,1e2adb7ac,35a40e49d
 2026-12-24,batch6,/balcony-solar/apsystems-microinverter-balcony-solar,1927,2468,2246,1705,116.6,88.5,0,bac0ad658,dbbd83b77
 2026-12-24,batch6,/balcony-solar/connect-balcony-solar-home-assistant-local,3089,3376,451,164,14.6,5.3,2,716566063,e7dfb5d21
 2026-12-24,batch6,/balcony-solar/hoymiles-microinverter-balcony-solar,2838,2874,37,1,1.3,0.0,2,1cf38dbcf,b9123bb07,not_run,0,0,sibling consistency fix

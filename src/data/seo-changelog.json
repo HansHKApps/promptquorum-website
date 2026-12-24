@@ -140542,5 +140542,122 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "11028df9-854b-4d4e-aa11-2d7fdae2e377",
+    "slug": "balcony-solar/balcony-solar-brazil-status-2027",
+    "date": "2026-12-24T06:16:14.236Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar in Brazil: Status Report 2027",
+        "new": "Balcony Solar in Brazil 2027: Status and Bill PL 5376/2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Brazil\\'s Lei 14.300/2022 regulates micro- and mini-geração distribuída, building on ANEEL\\'s Resolução Normativa 482/2012. But plug-and-play balcony solar specifically has no dedicated regulation, per MIT Technology Review Brasil (May 2026) — despite Brazil reaching 53.65 GW of distributed solar by 3 October 2026.",
+        "new": "MIT Technology Review Brasil (May 2026): no simplified plug-in balcony solar category in Brazil. Bill PL 5376/2026 proposes one; Lei 14.300/2022 context."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerke in Brasilien: Statusbericht 2027",
+        "new": "Balkonkraftwerke in Brasilien 2027: Status, PL 5376/2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Brasiliens Lei 14.300/2022 regelt die micro- und mini-geração distribuída und baut auf der früheren Resolução Normativa 482/2012 der ANEEL auf.",
+        "new": "Brasilien: laut MIT Technology Review Brasil (Mai 2026) keine Sonderregel für Balkonkraftwerke; der Gesetzentwurf PL 5376/2026 schlägt eine vor."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Energía solar de balcón en Brasil: informe de estado 2027",
+        "new": "Solar de balcón en Brasil 2027: estado y PL 5376/2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La Lei 14.300/2022 de Brasil regula la micro- y mini-geração distribuída, sobre la base de la Resolução Normativa 482/2012 de ANEEL. Pero la energía solar de balcón enchufable en concreto no tiene regulación dedicada, según MIT Technology Review Brasil (mayo de 2026) — pese a que Brasil alcanzaba 53.65 GW de solar distribuida a 3 de octubre de 2026.",
+        "new": "Brasil: sin categoría simplificada para solar de balcón, según MIT Technology Review Brasil (mayo de 2026). El proyecto PL 5376/2026 propone una."
+      },
+      {
+        "field": "fr.title",
+        "old": "L'énergie solaire de balcon au Brésil : rapport de situation 2027",
+        "new": "Le solaire de balcon au Brésil : rapport de situation 2027"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "L'énergie solaire de balcon au Brésil : rapport de situation 2027",
+        "new": "Solaire de balcon au Brésil 2027 : état et PL 5376/2026"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "La loi brésilienne Lei 14.300/2022 encadre la micro- et la mini-geração distribuída, en s'appuyant sur la Resolução Normativa 482/2012 de l'ANEEL. Mais le solaire de balcon prêt à brancher n'a, lui, aucune réglementation dédiée, selon MIT Technology Review Brasil (mai 2026) — alors que le Brésil atteignait 53.65 GW de solaire distribué au 3 octobre 2026.",
+        "new": "Brésil : aucune catégorie simplifiée pour le solaire de balcon, selon MIT Technology Review Brasil (mai 2026). Le projet PL 5376/2026 en propose une."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "الطاقة الشمسية للشرفات في البرازيل: تقرير الحالة 2027",
+        "new": "الطاقة الشمسية للشرفات في البرازيل 2027 ومشروع PL 5376"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ينظم قانون Lei 14.300/2022 البرازيلي micro-geração distribuída وmini-geração distribuída، بناءً على القرار التنظيمي Resolução Normativa 482/2012 الصادر عن ANEEL. لكن الطاقة الشمسية للشرفات ذات التوصيل المباشر بالمقبس تحديدًا لا تخضع لأي لائحة مخصصة، بحسب MIT Technology Review Brasil (مايو 2026) — رغم أن البرازيل بلغت 53.65 GW من الطاقة الشمسية الموزعة حتى 3 أكتوبر 2026.",
+        "new": "لا توجد في البرازيل فئة مبسطة للطاقة الشمسية للشرفات بحسب MIT Technology Review Brasil (مايو 2026)، ومشروع القانون PL 5376/2026 يقترح فئة كهذه."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ブラジルのバルコニーソーラー：2027年現状レポート",
+        "new": "ブラジルのバルコニーソーラー2027と法案PL 5376"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ブラジルのLei 14.300/2022は、ANEELの旧Resolução Normativa 482/2012を基盤として、micro-geração distribuída（マイクロ分散発電）とmini-geração distribuída（ミニ分散発電）を規制しています。しかし、MIT Technology Review Brasil（2026年5月）によれば、プラグアンドプレイ型バルコニーソーラーには専用の規制が存在しません — ブラジルが2026年10月3日時点で53.65GWの分散型太陽光を導入しているにもかかわらずです。",
+        "new": "MIT Technology Review Brasil（2026年5月）によれば、ブラジルにはプラグイン式バルコニーソーラーの簡易区分がありません。法案PL 5376/2026が新設を提案しています。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "브라질 발코니 태양광 현황 보고서 2027",
+        "new": "브라질 발코니 태양광 2027: 현황과 PL 5376/2026 법안"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "브라질의 Lei 14.300/2022는 ANEEL의 이전 Resolução Normativa 482/2012를 기반으로 마이크로 및 미니 분산발전(micro-/mini-geração distribuída)을 규제합니다. 하지만 MIT Technology Review Brasil(2026년 5월)에 따르면 플러그 앤 플레이 방식의 발코니 태양광 자체에는 전용 규정이 없습니다 — 브라질이 2026년 10월 3일 기준 53.65GW의 분산형 태양광을 갖추고 있음에도 그렇습니다.",
+        "new": "MIT Technology Review Brasil(2026년 5월)에 따르면 브라질에는 플러그인 발코니 태양광을 위한 간소화된 범주가 없습니다. 법안 PL 5376/2026이 신설을 제안합니다."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia solar de varanda no Brasil: relatório de status 2027",
+        "new": "Solar de varanda no Brasil 2027: status e PL 5376/2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A Lei 14.300/2022 do Brasil regula a micro- e mini-geração distribuída, com base na Resolução Normativa 482/2012 da ANEEL. Mas a energia solar de varanda plug-and-play especificamente não tem regulamentação dedicada, segundo a MIT Technology Review Brasil (maio de 2026) — apesar de o Brasil ter chegado a 53.65 GW de solar distribuída em 3 de outubro de 2026.",
+        "new": "Brasil: sem categoria simplificada para energia solar de varanda plug-in, segundo a MIT Technology Review Brasil (maio de 2026). O PL 5376/2026 propõe uma."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "巴西阳台光伏现状报告2027",
+        "new": "巴西阳台光伏2027：现状与PL 5376/2026法案"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "巴西的Lei 14.300/2022法规规范了micro-geração distribuída(微型分布式发电)和mini-geração distribuída(小型分布式发电),该法以ANEEL此前的Resolução Normativa 482/2012号决议为基础。但根据《麻省理工科技评论》巴西版(2026年5月)报道,即插即用式阳台光伏并没有专门的监管规定——尽管巴西分布式太阳能累计装机已在2026年10月3日达到53.65 GW。",
+        "new": "据《麻省理工科技评论》巴西版（2026年5月），巴西尚无针对插座式阳台光伏的简化类别。法案PL 5376/2026提议设立该类别，目前仍处于提案阶段。"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new PL 5376/2026 section, sourced Lei 14.300 framework, sources section, 7 FAQs, 9 locale metas rewritten, new heroes",
+    "queries": [
+      "brazil solar rooftop sales market",
+      "status in brazil",
+      "when will plug in solar be available",
+      "einspeisevergütung brasilien"
+    ],
+    "baseline": {
+      "position": 14.64,
+      "impressions": 61,
+      "clicks": 1,
+      "ctr": 0.01639344262295082,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

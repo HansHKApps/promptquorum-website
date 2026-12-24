@@ -1,0 +1,1676 @@
+
+## 2026-12-24 (vs origin/main)
+- Balcony Solar in Brazil 2027: Status and Bill PL 5376/2026
+- Brazil has one of the world's largest distributed-generation solar markets, but that market is not specific to plug-in balcony kits. This page is a status report on that gap: according to MIT Technology Review Brasil, no simplified category exists yet for kits plugged directly into an outlet, and a 
+- MIT Technology Review Brasil (May 2026): no simplified plug-in balcony solar category in Brazil. Bill PL 5376/2026 proposes one; Lei 14.300/2022 context.
+- **MIT Technology Review Brasil said in May 2026 that Brazil has no simplified category for plug-in balcony solar kits. PromptQuorum read on 23 December 2026 that bill PL 5376/2026 proposes one; the Câmara page showed it awaiting a rapporteur.**
+- PromptQuorum read no Brazilian text that bans plug-in balcony kits, and none that creates a simplified category for them. MIT Technology Review Brasil (15 and 20 May 2026) says the plug-and-play model connected to an outlet has no specific regulation, which makes adoption “more incipient” than in in
+- MIT Technology Review Brasil (15 May 2026): “não surgiu até agora uma categoria simplificada” for balcony panels plugged into a household outlet; its 20 May 2026 article calls adoption “mais incipiente” than in international markets
+- Bill PL 5376/2026 (José Medeiros, PL/MT), presented 15 September 2026, proposes a “Microgeração Solar Residencial Simplificada”; the Câmara page showed it awaiting a rapporteur on 23 December 2026
+- General framework: ANEEL's RN 482/2012, then Lei 14.300/2022 (microgeneration up to 75 kW AC; minigeneration above 75 kW up to 5 MW dispatchable or 3 MW non-dispatchable), regulated by ANEEL's REN 1.059/2023
+- ANEEL registry data dated 3 October 2026: 53.65 GW of distributed solar and about 8.95 million consumer units receiving credits, per Click Petróleo e Gás: general distributed generation, not balcony-specific
+- Brazil credits surplus energy under a compensation system rather than paying a feed-in tariff; PromptQuorum found no balcony-specific subsidy program in the sources it read
+- Proposed Bill PL 5376/2026
+- Latest Developments: Bill, Regulation and Figures
+- **On 23 December 2026 PromptQuorum read the Câmara dos Deputados page for bill PL 5376/2026, which proposes a simplified category for low-power plug-in solar systems in homes. It is a proposal, not law.** According to that page, deputy José Medeiros (PL/MT) presented it on 15 September 2026, and it 
+- On the regulator's side, [Canal Solar (15 December 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) and [pv magazine (17 December 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) report that ANEEL published Res
+- ANEEL registry data dated 3 October 2026, reported by [Click Petróleo e Gás (4 October 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), show 53.65 GW of distributed solar
+- The statements on the missing plug-in category come from two MIT Technology Review Brasil articles (15 and 20 May 2026), listed under Sources. This is a summary of public information, not legal advice.
+- MIT Technology Review Brasil (15 May 2026) writes that no simplified category has emerged in Brazil for balcony panels plugged directly into a household outlet; its 20 May 2026 article says the model “ainda não conta com uma regulamentação específica”.
+- Bill PL 5376/2026, presented on 15 September 2026, proposes a simplified residential solar microgeneration category for plug-in systems and would amend Lei 14.300/2022. It is a proposal: on 23 December 2026 the Câmara page showed it awaiting a rapporteur.
+- Lineage of the general framework: ANEEL's Resolução Normativa 482/2012, then Lei 14.300/2022 (6 January 2022), regulated by ANEEL's REN 1.059/2023 (7 February 2023). PromptQuorum found no plug-in-kit category in the text of Lei 14.300/2022 it read.
+- Lei 14.300/2022 defines microgeneration as up to 75 kW AC and minigeneration as above 75 kW, up to 5 MW for dispatchable sources and up to 3 MW for non-dispatchable ones.
+- ANEEL registry data dated 3 October 2026 show 53.65 GW of distributed solar and about 8.95 million consumer units receiving credits, per Click Petróleo e Gás. This is general distributed generation, not a balcony-plug-in market.
+- Brazil compensates surplus energy with credits rather than a feed-in tariff, and PromptQuorum found no balcony-specific subsidy program in the sources it read.
+- **MIT Technology Review Brasil writes that no simplified category has emerged in Brazil for balcony solar panels plugged directly into a household outlet.** Its article of 15 May 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)) says that, al
+- The 15 May article adds that the more common route in Brazilian apartments remains “sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto”, not balcony kits sold like an appliance. It also notes that ANEEL opened consultations in 2026 on the treatme
+- PromptQuorum read no Brazilian text that bans plug-in kits and none that gives them a simplified process. That is not a statement that connecting a kit is lawful: a reader who wants to connect one should ask the local distribution company first.
+- Proposed Bill PL 5376/2026: Simplified Residential Solar Microgeneration
+- **Bill PL 5376/2026 would create a “Microgeração Solar Residencial Simplificada” category for low-power plug-in photovoltaic systems in homes and would amend Lei 14.300/2022.** The [Câmara dos Deputados page](https://www.camara.leg.br/propostas-legislativas/2646458), read on 23 December 2026, shows 
+- PromptQuorum could not open the bill text because the Câmara server declined the request, so the following details come from a secondary report, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): a maximum nominal output of 800 VA at 
+- A bill can be amended, merged with other bills or rejected. It changes nothing in the current rules until it becomes law and ANEEL regulates it, and the Câmara page showed no vote when read.
+- **Brazil's general distributed-generation regulation follows a clear lineage: ANEEL's Resolução Normativa 482/2012, then Lei 14.300/2022, then ANEEL's REN 1.059/2023.** RN 482/2012 first created the compensation system for distributed generation, and [Lei 14.300/2022](https://www.planalto.gov.br/cci
+- According to [Canal Solar (10 February 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), ANEEL's REN 1.059/2023 (7 February 2023) regulates the law by amending REN 1.000/2021 on connection and billing rules for micro and mini plants and on the compensation
+- In the text of Lei 14.300/2022 that PromptQuorum read on 23 December 2026, no category or exemption for plug-in kits appears. On that reading, a balcony kit would fall under the general microgeneration rules, which fits MIT Technology Review Brasil's description of regulation organized around Lei 14
+- For equipment, [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), as reproduced by Normas Brasil, makes conformity assessment compulsory for PV modules of 5 Wp or more, charge controllers, batteries and inverters up to 75 kW, including microinverters, a
+- Brazil credits surplus energy instead of paying a feed-in tariff: according to [Agência Senado (7 January 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), surplus energy becomes credits valid for 60 months. Art. 27 of Lei 14.30
+- **ANEEL registry data dated 3 October 2026 show 53.65 GW of distributed solar and about 8.95 million consumer units receiving credits, according to Click Petróleo e Gás (4 October 2026).** The same report counts 4,656,839 registry records and notes that each record is a project, not a household. [Ca
+- These figures describe general distributed generation under Lei 14.300/2022, whose modalities on [ANEEL's page](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) include local and remote self-consumption, generation across several consumer units and shared generation. They are not evidenc
+- Do not read the 53.65 GW and 8.95 million consumer-unit figures as balcony-solar statistics: they describe general distributed generation, and the sources PromptQuorum read show no separate reporting category for plug-in kits.
+- PromptQuorum read no Brazilian text that bans plug-in balcony kits, and none that creates a simplified category for them. MIT Technology Review Brasil (15 and 20 May 2026) says the plug-and-play model connected to a household outlet has no specific regulation, which makes adoption more incipient tha
+- Brazil's legal framework for micro and mini distributed generation, dated 6 January 2022. It defines microgeneration as up to 75 kW AC and minigeneration as above 75 kW, up to 5 MW for dispatchable sources or 3 MW for non-dispatchable ones, and builds on ANEEL's earlier RN 482/2012. ANEEL's REN 1.05
+- Is there a bill to legalize plug-in solar in Brazil?
+- Bill PL 5376/2026, presented by deputy José Medeiros (PL/MT) on 15 September 2026, proposes a “Microgeração Solar Residencial Simplificada” category for low-power plug-in systems. According to the Câmara dos Deputados page read on 23 December 2026, it awaited a rapporteur in the Committee on Industr
+- Does Brazil pay a feed-in tariff for surplus solar power?
+- Not in the sources PromptQuorum read: Brazil's distributed-generation system credits surplus energy, which according to Agência Senado (7 January 2022) stays valid for 60 months. Lei 14.300/2022 phases in grid-cost charges on compensated energy for newer units, 60% in 2026 and 75% in 2027 under Art.
+- PromptQuorum found none in the sources it read. Brazil's large distributed-generation market, with 53.65 GW in ANEEL registry data dated 3 October 2026, is general and not balcony-specific. According to Atlas Público, bill PL 5376/2026 mentions public policies for low-income households, such as fina
+- MIT Technology Review Brasil (May 2026) links the more incipient adoption to the lack of specific regulation, and adds that the more common route in Brazilian apartments is condominium rooftop systems, shared generation or remote self-consumption, not balcony kits.
+- The Portugal/Brazil comparison article covers Brazil's legal status next to Portugal's codified exemption. This page goes deeper on Brazil: the regulatory lineage from RN 482/2012 to Lei 14.300/2022 and REN 1.059/2023, the 2026 bill, and the contrast between the large general distributed-generation 
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 May 2026: no simplified category for plug-in balcony panels
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 May 2026: no specific regulation, adoption more incipient
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Câmara dos Deputados page for bill PL 5376/2026: author, status, committees
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Secondary report on the content of PL 5376/2026 (800 VA, condominiums, ANEEL deadline)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Primary text of Lei 14.300/2022: definitions in Art. 1, transition in Arts. 26 and 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEEL registration page for micro and mini plants, page date 9 June 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEEL overview of micro and mini distributed generation and its modalities
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- ANEEL news of 8 September 2026 on grid-preparation rules
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 February 2023: what REN 1.059/2023 regulates
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 December 2026: ANEEL REN 1.191/2026 and the regularization window
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 December 2026: ANEEL tightens distributed solar rules
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 October 2026: ANEEL registry data of 3 October 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 February 2026: earlier capacity figures
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 January 2022: what the law does, credits valid for 60 months
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Inmetro Portaria 140/2022 on PV equipment conformity assessment, as reproduced by Normas Brasil
+- Balkonkraftwerke in Brasilien 2027: Status, PL 5376/2026
+- Brasilien hat einen der größten Märkte für dezentrale Solarstromerzeugung, doch dieser Markt ist nicht auf steckerfertige Balkonkraftwerke ausgerichtet. Diese Seite ist ein Statusbericht zu dieser Lücke: Laut MIT Technology Review Brasil gibt es für direkt an die Steckdose angeschlossene Sets noch k
+- Brasilien: Gutschriften statt Einspeisevergütung. Balkonkraftwerke ohne Sonderregel (MIT Technology Review Brasil, Mai 2026); PL 5376/2026 schlägt sie vor.
+- **MIT Technology Review Brasil schrieb im Mai 2026, dass Brasilien keine vereinfachte Kategorie für steckerfertige Balkonkraftwerke kennt. PromptQuorum las am 23. Dezember 2026, dass der Gesetzentwurf PL 5376/2026 eine solche vorschlägt; laut Seite der Câmara wartete er auf einen Berichterstatter.**
+- PromptQuorum las keinen brasilianischen Text, der steckerfertige Balkonkraftwerke verbietet, und keinen, der eine vereinfachte Kategorie für sie schafft. Laut MIT Technology Review Brasil (15. und 20. Mai 2026) hat das an die Steckdose angeschlossene Plug-and-play-Modell keine spezifische Regelung, 
+- MIT Technology Review Brasil (15. Mai 2026): „não surgiu até agora uma categoria simplificada“ für Balkonmodule an der Haushaltssteckdose; der Artikel vom 20. Mai 2026 sagt, die Verbreitung sei „mais incipiente“ (unausgereifter) als in internationalen Märkten
+- Der Gesetzentwurf PL 5376/2026 (José Medeiros, PL/MT), eingebracht am 15. September 2026, schlägt eine „Microgeração Solar Residencial Simplificada“ vor; die Seite der Câmara zeigte ihn am 23. Dezember 2026 als wartend auf einen Berichterstatter
+- Allgemeiner Rahmen: RN 482/2012 der ANEEL, dann Lei 14.300/2022 (Mikroerzeugung bis 75 kW AC; Mini-Erzeugung über 75 kW bis 5 MW bei regelbaren, bis 3 MW bei nicht regelbaren Quellen), geregelt durch die REN 1.059/2023 der ANEEL
+- ANEEL-Registerdaten vom 3. Oktober 2026: 53,65 GW verteilte Solarleistung und rund 8,95 Mio. Verbrauchseinheiten mit Gutschriften, laut Click Petróleo e Gás: allgemeine dezentrale Erzeugung, nicht balkonspezifisch
+- Brasilien schreibt überschüssige Energie als Gutschrift gut, statt eine Einspeisevergütung zu zahlen; PromptQuorum fand in den gelesenen Quellen kein balkonspezifisches Förderprogramm
+- Gesetzentwurf PL 5376/2026
+- Neueste Entwicklungen: Gesetzentwurf, Regulierung und Zahlen
+- **Am 23. Dezember 2026 las PromptQuorum die Seite der Câmara dos Deputados zum Gesetzentwurf PL 5376/2026, der eine vereinfachte Kategorie für steckerfertige Solarsysteme mit geringer Leistung in Wohnungen vorschlägt. Es ist ein Vorschlag, kein Gesetz.** Laut dieser Seite brachte ihn der Abgeordnete
+- Auf Seiten der Regulierungsbehörde berichten [Canal Solar (15. Dezember 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) und [pv magazine (17. Dezember 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/), dass die
+- ANEEL-Registerdaten vom 3. Oktober 2026, berichtet von [Click Petróleo e Gás (4. Oktober 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), zeigen 53,65 GW verteilte Solarl
+- Die Aussagen zur fehlenden Stecker-Kategorie stammen aus zwei Artikeln von MIT Technology Review Brasil (15. und 20. Mai 2026), die unter Quellen aufgeführt sind. Dies ist eine Zusammenfassung öffentlicher Informationen und keine Rechtsberatung.
+- MIT Technology Review Brasil (15. Mai 2026) schreibt, in Brasilien sei bisher keine vereinfachte Kategorie für Balkonmodule entstanden, die direkt an die Haushaltssteckdose angeschlossen werden; der Artikel vom 20. Mai 2026 sagt, das Modell „ainda não conta com uma regulamentação específica“.
+- Der Gesetzentwurf PL 5376/2026, eingebracht am 15. September 2026, schlägt eine vereinfachte Kategorie für Solar-Mikroerzeugung in Wohnungen vor und würde die Lei 14.300/2022 ändern. Er ist ein Vorschlag: Am 23. Dezember 2026 zeigte die Seite der Câmara, dass er auf einen Berichterstatter wartete.
+- Entwicklungslinie des allgemeinen Rahmens: Resolução Normativa 482/2012 der ANEEL, dann Lei 14.300/2022 (6. Januar 2022), geregelt durch die REN 1.059/2023 der ANEEL (7. Februar 2023). PromptQuorum fand im gelesenen Text der Lei 14.300/2022 keine Kategorie für Stecker-Sets.
+- Die Lei 14.300/2022 definiert Mikroerzeugung als bis 75 kW AC und Mini-Erzeugung als über 75 kW, bis 5 MW bei regelbaren und bis 3 MW bei nicht regelbaren Quellen.
+- ANEEL-Registerdaten vom 3. Oktober 2026 zeigen 53,65 GW verteilte Solarleistung und rund 8,95 Mio. Verbrauchseinheiten mit Gutschriften, laut Click Petróleo e Gás. Das ist allgemeine dezentrale Erzeugung, kein Markt für Balkonkraftwerke.
+- Brasilien vergütet überschüssige Energie mit Gutschriften statt mit einer Einspeisevergütung, und PromptQuorum fand in den gelesenen Quellen kein balkonspezifisches Förderprogramm.
+- **MIT Technology Review Brasil schreibt, in Brasilien sei bisher keine vereinfachte Kategorie für Balkon-Solarmodule entstanden, die direkt an die Haushaltssteckdose angeschlossen werden.** Der Artikel vom 15. Mai 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br
+- Der Artikel vom 15. Mai ergänzt, in brasilianischen Wohnungen bleibe der übliche Weg „sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto“, nicht Balkon-Sets, die wie ein Haushaltsgerät verkauft werden. Er erwähnt auch, dass die ANEEL 2026 Konsult
+- PromptQuorum las keinen brasilianischen Text, der Stecker-Sets verbietet, und keinen, der ihnen ein vereinfachtes Verfahren gibt. Das ist keine Aussage, dass der Anschluss eines Sets rechtmäßig ist: Wer eines anschließen möchte, sollte zuerst den örtlichen Verteilnetzbetreiber fragen.
+- Gesetzentwurf PL 5376/2026: Vereinfachte Solar-Mikroerzeugung für Wohnungen
+- **Der Gesetzentwurf PL 5376/2026 würde eine Kategorie „Microgeração Solar Residencial Simplificada“ für steckerfertige Photovoltaiksysteme mit geringer Leistung in Wohnungen schaffen und die Lei 14.300/2022 ändern.** Die [Seite der Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativ
+- PromptQuorum konnte den Gesetzestext nicht öffnen, weil der Server der Câmara die Anfrage ablehnte; die folgenden Angaben stammen deshalb aus einem Sekundärbericht, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): eine maximale Nenn
+- Ein Gesetzentwurf kann geändert, mit anderen Entwürfen zusammengelegt oder abgelehnt werden. An den geltenden Regeln ändert er nichts, bis er Gesetz wird und die ANEEL ihn regelt; die Seite der Câmara zeigte beim Lesen keine Abstimmung.
+- **Brasiliens allgemeine Regulierung der dezentralen Erzeugung folgt einer klaren Entwicklungslinie: Resolução Normativa 482/2012 der ANEEL, dann Lei 14.300/2022, dann REN 1.059/2023 der ANEEL.** Die RN 482/2012 schuf zuerst das Vergütungssystem für dezentrale Erzeugung, und die [Lei 14.300/2022](htt
+- Laut [Canal Solar (10. Februar 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/) regelt die REN 1.059/2023 der ANEEL (7. Februar 2023) das Gesetz, indem sie die REN 1.000/2021 zu Anschluss- und Abrechnungsregeln für Mikro- und Minianlagen sowie zum Vergütun
+- Im Text der Lei 14.300/2022, den PromptQuorum am 23. Dezember 2026 las, findet sich keine Kategorie und keine Ausnahme für Stecker-Sets. Nach dieser Lesart würde ein Balkon-Set unter die allgemeinen Regeln der Mikroerzeugung fallen, was zur Beschreibung von MIT Technology Review Brasil passt, die Re
+- Für Geräte macht die [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), wiedergegeben von Normas Brasil, die Konformitätsbewertung verpflichtend für PV-Module ab 5 Wp, Laderegler, Batterien und Wechselrichter bis 75 kW, einschließlich Mikrowechselrichte
+- Brasilien schreibt überschüssige Energie gut, statt eine Einspeisevergütung zu zahlen: Laut [Agência Senado (7. Januar 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia) werden Überschüsse zu Gutschriften, die 60 Monate gültig sin
+- **ANEEL-Registerdaten vom 3. Oktober 2026 zeigen 53,65 GW verteilte Solarleistung und rund 8,95 Mio. Verbrauchseinheiten mit Gutschriften, laut Click Petróleo e Gás (4. Oktober 2026).** Derselbe Bericht zählt 4.656.839 Registereinträge und merkt an, dass jeder Eintrag ein Projekt ist, kein Haushalt.
+- Diese Zahlen beschreiben die allgemeine dezentrale Erzeugung unter der Lei 14.300/2022, zu deren Modalitäten laut [Seite der ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) lokaler und entfernter Eigenverbrauch, Erzeugung über mehrere Verbrauchseinheiten und gemeinsame Erzeugung 
+- Lesen Sie die Zahlen von 53,65 GW und 8,95 Mio. Verbrauchseinheiten nicht als Balkonkraftwerk-Statistik: Sie beschreiben die allgemeine dezentrale Erzeugung, und die von PromptQuorum gelesenen Quellen zeigen keine eigene Berichtskategorie für Stecker-Sets.
+- PromptQuorum las keinen brasilianischen Text, der steckerfertige Balkonkraftwerke verbietet, und keinen, der eine vereinfachte Kategorie für sie schafft. Laut MIT Technology Review Brasil (15. und 20. Mai 2026) hat das an die Haushaltssteckdose angeschlossene Plug-and-play-Modell keine spezifische R
+- Was ist die Lei 14.300/2022?
+- Brasiliens Rechtsrahmen für Mikro- und Mini-Erzeugung, datiert auf den 6. Januar 2022. Sie definiert Mikroerzeugung als bis 75 kW AC und Mini-Erzeugung als über 75 kW, bis 5 MW bei regelbaren oder bis 3 MW bei nicht regelbaren Quellen, und baut auf der früheren RN 482/2012 der ANEEL auf. Die REN 1.0
+- Gibt es in Brasilien einen Gesetzentwurf zur Legalisierung von Balkonkraftwerken?
+- Der Gesetzentwurf PL 5376/2026, am 15. September 2026 vom Abgeordneten José Medeiros (PL/MT) eingebracht, schlägt eine Kategorie „Microgeração Solar Residencial Simplificada“ für steckerfertige Systeme mit geringer Leistung vor. Laut der am 23. Dezember 2026 gelesenen Seite der Câmara dos Deputados 
+- Gibt es in Brasilien eine Einspeisevergütung für überschüssigen Solarstrom?
+- Nicht in den Quellen, die PromptQuorum las: Brasiliens System der dezentralen Erzeugung schreibt Überschüsse als Gutschrift gut, die laut Agência Senado (7. Januar 2022) 60 Monate gültig bleibt. Die Lei 14.300/2022 führt für neuere Einheiten schrittweise Netzkostenanteile auf kompensierte Energie ei
+- PromptQuorum fand in den gelesenen Quellen keines. Brasiliens großer Markt für dezentrale Erzeugung mit 53,65 GW in ANEEL-Registerdaten vom 3. Oktober 2026 ist allgemein und nicht balkonspezifisch. Laut Atlas Público erwähnt der Gesetzentwurf PL 5376/2026 öffentliche Maßnahmen für einkommensschwache
+- MIT Technology Review Brasil (Mai 2026) führt die „mais incipiente“ Verbreitung auf das Fehlen einer spezifischen Regelung zurück und ergänzt, dass in brasilianischen Wohnungen der übliche Weg Dachanlagen von Eigentümergemeinschaften, gemeinsame Erzeugung oder entfernter Eigenverbrauch sei, nicht Ba
+- Der Portugal/Brasilien-Vergleichsartikel behandelt Brasiliens rechtlichen Status neben Portugals kodifizierter Ausnahmeregelung. Diese Seite geht bei Brasilien tiefer: die Entwicklungslinie von RN 482/2012 über Lei 14.300/2022 zur REN 1.059/2023, der Gesetzentwurf von 2026 und der Kontrast zwischen 
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15. Mai 2026: keine vereinfachte Kategorie für Balkonmodule mit Steckdosenanschluss
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20. Mai 2026: keine spezifische Regelung, Verbreitung „mais incipiente“
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Seite der Câmara dos Deputados zum Gesetzentwurf PL 5376/2026: Autor, Status, Ausschüsse
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Sekundärbericht zum Inhalt von PL 5376/2026 (800 VA, Eigentümergemeinschaften, ANEEL-Frist)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Originaltext der Lei 14.300/2022: Definitionen in Art. 1, Übergang in Art. 26 und 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Registrierungsseite der ANEEL für Mikro- und Minianlagen, aktualisiert am 9. Juni 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEEL-Überblick zur Mikro- und Mini-Erzeugung und ihren Modalitäten
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- ANEEL-Meldung vom 8. September 2026 zu Netzvorbereitungsregeln
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10. Februar 2023: was die REN 1.059/2023 regelt
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15. Dezember 2026: REN 1.191/2026 der ANEEL und das Regularisierungsfenster
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17. Dezember 2026: ANEEL verschärft Regeln für verteilte Solaranlagen
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4. Oktober 2026: ANEEL-Registerdaten vom 3. Oktober 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13. Februar 2026: frühere Kapazitätszahlen
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7. Januar 2022: was das Gesetz regelt, Gutschriften 60 Monate gültig
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 zur Konformitätsbewertung von PV-Geräten, wiedergegeben von Normas Brasil
+- Solar de balcón en Brasil 2027: estado y PL 5376/2026
+- Brasil tiene uno de los mercados de generación distribuida solar más grandes del mundo, pero ese mercado no es específico de los kits de balcón enchufables. Esta página es un informe de estado sobre esa brecha: según MIT Technology Review Brasil, todavía no existe una categoría simplificada para los
+- Brasil: sin categoría simplificada para solar de balcón, según MIT Technology Review Brasil (mayo de 2026). El proyecto PL 5376/2026 propone una.
+- **MIT Technology Review Brasil escribió en mayo de 2026 que Brasil no tiene categoría simplificada para kits solares de balcón enchufables. PromptQuorum leyó el 23 de diciembre de 2026 que el proyecto PL 5376/2026 propone una; la Câmara lo mostraba pendiente de ponente.**
+- PromptQuorum no leyó ningún texto brasileño que prohíba los kits de balcón enchufables, ni ninguno que cree una categoría simplificada para ellos. Según MIT Technology Review Brasil (15 y 20 de mayo de 2026), el modelo plug-and-play conectado a un enchufe no tiene regulación específica, lo que hace 
+- MIT Technology Review Brasil (15 de mayo de 2026): «não surgiu até agora uma categoria simplificada» para paneles de balcón conectados a un enchufe doméstico; su artículo del 20 de mayo de 2026 dice que la adopción es «mais incipiente» (más incipiente) que en mercados internacionales
+- El proyecto PL 5376/2026 (José Medeiros, PL/MT), presentado el 15 de septiembre de 2026, propone una «Microgeração Solar Residencial Simplificada»; la página de la Câmara lo mostraba a la espera de ponente el 23 de diciembre de 2026
+- Marco general: la RN 482/2012 de ANEEL, luego la Lei 14.300/2022 (microgeneración hasta 75 kW CA; minigeneración de más de 75 kW hasta 5 MW en fuentes despachables o 3 MW en no despachables), reglamentada por la REN 1.059/2023 de ANEEL
+- Datos del registro de ANEEL del 3 de octubre de 2026: 53,65 GW de solar distribuida y unos 8,95 millones de unidades consumidoras con créditos, según Click Petróleo e Gás: generación distribuida general, no específica de balcón
+- Brasil compensa los excedentes con créditos en lugar de pagar una tarifa de alimentación (feed-in); PromptQuorum no encontró en las fuentes leídas ningún programa de subsidios específico para balcón
+- Proyecto de ley PL 5376/2026
+- Últimos acontecimientos: proyecto de ley, regulación y cifras
+- **El 23 de diciembre de 2026 PromptQuorum leyó la página de la Câmara dos Deputados sobre el proyecto de ley PL 5376/2026, que propone una categoría simplificada para sistemas solares enchufables de baja potencia en viviendas. Es una propuesta, no una ley.** Según esa página, el diputado José Medeir
+- Por parte del regulador, [Canal Solar (15 de diciembre de 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) y [pv magazine (17 de diciembre de 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) informan de que ANE
+- Los datos del registro de ANEEL del 3 de octubre de 2026, recogidos por [Click Petróleo e Gás (4 de octubre de 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), muestran 5
+- Las afirmaciones sobre la categoría enchufable ausente proceden de dos artículos de MIT Technology Review Brasil (15 y 20 de mayo de 2026), indicados en Fuentes. Es un resumen de información pública, no asesoramiento jurídico.
+- MIT Technology Review Brasil (15 de mayo de 2026) escribe que en Brasil no ha surgido una categoría simplificada para paneles de balcón conectados directamente a un enchufe doméstico; su artículo del 20 de mayo de 2026 dice que el modelo «ainda não conta com uma regulamentação específica».
+- El proyecto PL 5376/2026, presentado el 15 de septiembre de 2026, propone una categoría simplificada de microgeneración solar residencial para sistemas enchufables y modificaría la Lei 14.300/2022. Es una propuesta: el 23 de diciembre de 2026 la página de la Câmara lo mostraba a la espera de ponente
+- Evolución del marco general: la Resolução Normativa 482/2012 de ANEEL, luego la Lei 14.300/2022 (6 de enero de 2022), reglamentada por la REN 1.059/2023 de ANEEL (7 de febrero de 2023). PromptQuorum no encontró ninguna categoría para kits enchufables en el texto de la Lei 14.300/2022 que leyó.
+- La Lei 14.300/2022 define la microgeneración como hasta 75 kW CA y la minigeneración como más de 75 kW, hasta 5 MW en fuentes despachables y hasta 3 MW en no despachables.
+- Los datos del registro de ANEEL del 3 de octubre de 2026 muestran 53,65 GW de solar distribuida y unos 8,95 millones de unidades consumidoras con créditos, según Click Petróleo e Gás. Es generación distribuida general, no un mercado de balcón enchufable.
+- Brasil compensa los excedentes con créditos y no con una tarifa de alimentación, y PromptQuorum no encontró en las fuentes leídas ningún programa de subsidios específico para balcón.
+- **MIT Technology Review Brasil escribe que en Brasil no ha surgido una categoría simplificada para paneles solares de balcón conectados directamente a un enchufe doméstico.** Su artículo del 15 de mayo de 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-va
+- El artículo del 15 de mayo añade que la vía más común en los apartamentos brasileños sigue siendo «sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto», no los kits de balcón vendidos como un electrodoméstico. También señala que ANEEL abrió en 202
+- PromptQuorum no leyó ningún texto brasileño que prohíba los kits enchufables ni ninguno que les dé un proceso simplificado. Eso no significa que conectar un kit sea lícito: quien quiera conectar uno debería preguntar antes a la distribuidora local.
+- Proyecto de ley PL 5376/2026: microgeneración solar residencial simplificada
+- **El proyecto PL 5376/2026 crearía una categoría «Microgeração Solar Residencial Simplificada» para sistemas fotovoltaicos enchufables de baja potencia en viviendas y modificaría la Lei 14.300/2022.** La [página de la Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativas/2646458), l
+- PromptQuorum no pudo abrir el texto del proyecto porque el servidor de la Câmara rechazó la solicitud, así que los detalles siguientes proceden de un informe secundario, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): una potencia 
+- Un proyecto de ley puede enmendarse, fusionarse con otros o rechazarse. No cambia nada de las reglas vigentes hasta que se convierta en ley y ANEEL lo reglamente, y la página de la Câmara no mostraba ninguna votación al leerla.
+- **La regulación general de la generación distribuida en Brasil sigue una evolución clara: la Resolução Normativa 482/2012 de ANEEL, luego la Lei 14.300/2022 y después la REN 1.059/2023 de ANEEL.** La RN 482/2012 creó primero el sistema de compensación para la generación distribuida, y la [Lei 14.300
+- Según [Canal Solar (10 de febrero de 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), la REN 1.059/2023 de ANEEL (7 de febrero de 2023) reglamenta la ley modificando la REN 1.000/2021 en las reglas de conexión y facturación de centrales de micro y minigen
+- En el texto de la Lei 14.300/2022 que PromptQuorum leyó el 23 de diciembre de 2026 no aparece ninguna categoría ni excepción para kits enchufables. Con esa lectura, un kit de balcón caería bajo las reglas generales de microgeneración, lo que concuerda con la descripción de MIT Technology Review Bras
+- En cuanto a los equipos, la [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), tal como la reproduce Normas Brasil, hace obligatoria la evaluación de la conformidad de módulos fotovoltaicos de 5 Wp o más, controladores de carga, baterías e inversores de
+- Brasil compensa los excedentes con créditos en lugar de pagar una tarifa de alimentación: según [Agência Senado (7 de enero de 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), la energía excedente se convierte en créditos válid
+- **Los datos del registro de ANEEL del 3 de octubre de 2026 muestran 53,65 GW de solar distribuida y unos 8,95 millones de unidades consumidoras con créditos, según Click Petróleo e Gás (4 de octubre de 2026).** El mismo informe cuenta 4.656.839 registros y señala que cada registro es un proyecto, no
+- Estas cifras describen la generación distribuida general bajo la Lei 14.300/2022, cuyas modalidades en la [página de ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) incluyen el autoconsumo local y remoto, la generación en varias unidades consumidoras y la generación compartida. N
+- No interpretes los 53,65 GW y los 8,95 millones de unidades consumidoras como estadísticas de energía solar de balcón: describen la generación distribuida general, y las fuentes que leyó PromptQuorum no muestran una categoría de informes separada para kits enchufables.
+- PromptQuorum no leyó ningún texto brasileño que prohíba los kits de balcón enchufables, ni ninguno que cree una categoría simplificada para ellos. Según MIT Technology Review Brasil (15 y 20 de mayo de 2026), el modelo plug-and-play conectado a un enchufe doméstico no tiene regulación específica, lo
+- El marco legal de Brasil para la micro y minigeneración distribuida, fechado el 6 de enero de 2022. Define la microgeneración como hasta 75 kW CA y la minigeneración como más de 75 kW, hasta 5 MW en fuentes despachables o 3 MW en no despachables, y se apoya en la anterior RN 482/2012 de ANEEL. La RE
+- ¿Hay un proyecto de ley para legalizar la energía solar enchufable en Brasil?
+- El proyecto PL 5376/2026, presentado por el diputado José Medeiros (PL/MT) el 15 de septiembre de 2026, propone una categoría «Microgeração Solar Residencial Simplificada» para sistemas enchufables de baja potencia. Según la página de la Câmara dos Deputados leída el 23 de diciembre de 2026, esperab
+- ¿Paga Brasil una tarifa de alimentación por la energía solar excedente?
+- No en las fuentes que leyó PromptQuorum: el sistema de generación distribuida de Brasil compensa los excedentes con créditos, que según Agência Senado (7 de enero de 2022) siguen siendo válidos durante 60 meses. La Lei 14.300/2022 introduce de forma gradual cargos de red sobre la energía compensada 
+- ¿Tiene Brasil un programa de subsidios para la energía solar de balcón?
+- PromptQuorum no encontró ninguno en las fuentes leídas. El gran mercado de generación distribuida de Brasil, con 53,65 GW en datos del registro de ANEEL del 3 de octubre de 2026, es general y no específico de balcón. Según Atlas Público, el proyecto PL 5376/2026 menciona políticas públicas para hoga
+- MIT Technology Review Brasil (mayo de 2026) vincula la adopción más incipiente con la falta de regulación específica y añade que la vía más común en los apartamentos brasileños son los sistemas en tejados de condominios, la generación compartida o el autoconsumo remoto, no los kits de balcón.
+- El artículo de comparación Portugal/Brasil cubre el estado legal de Brasil junto con la exención codificada de Portugal. Esta página profundiza en Brasil: la evolución desde la RN 482/2012 hasta la Lei 14.300/2022 y la REN 1.059/2023, el proyecto de ley de 2026 y el contraste entre el gran mercado g
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 de mayo de 2026: sin categoría simplificada para paneles de balcón enchufables
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 de mayo de 2026: sin regulación específica, adopción más incipiente
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Página de la Câmara dos Deputados sobre el proyecto PL 5376/2026: autor, estado, comisiones
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Informe secundario sobre el contenido del PL 5376/2026 (800 VA, condominios, plazo de ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Texto primario de la Lei 14.300/2022: definiciones en el art. 1, transición en los arts. 26 y 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Página de registro de ANEEL para centrales de micro y minigeneración, actualizada el 9 de junio de 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- Resumen de ANEEL sobre la micro y minigeneración distribuida y sus modalidades
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- Noticia de ANEEL del 8 de septiembre de 2026 sobre reglas de preparación de la red
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 de febrero de 2023: qué reglamenta la REN 1.059/2023
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 de diciembre de 2026: REN 1.191/2026 de ANEEL y la ventana de regularización
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 de diciembre de 2026: ANEEL endurece las reglas de la solar distribuida
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 de octubre de 2026: datos del registro de ANEEL del 3 de octubre de 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 de febrero de 2026: cifras de capacidad anteriores
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 de enero de 2022: qué hace la ley, créditos válidos durante 60 meses
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 sobre evaluación de la conformidad de equipos fotovoltaicos, reproducida por Normas Brasil
+- Le solaire de balcon au Brésil : rapport de situation 2027
+- Solaire de balcon au Brésil 2027 : état et PL 5376/2026
+- Le Brésil possède l'un des plus grands marchés de production solaire distribuée au monde, mais ce marché n'est pas propre aux kits de balcon prêts à brancher. Cette page est un rapport de situation sur cette lacune : selon MIT Technology Review Brasil, il n'existe pas encore de catégorie simplifiée 
+- Brésil : aucune catégorie simplifiée pour le solaire de balcon, selon MIT Technology Review Brasil (mai 2026). Le projet PL 5376/2026 en propose une.
+- **MIT Technology Review Brasil écrivait en mai 2026 que le Brésil n'a pas de catégorie simplifiée pour les kits de balcon prêts à brancher. PromptQuorum a lu le 23 décembre 2026 que le projet PL 5376/2026 en propose une ; la Câmara l'indiquait en attente de rapporteur.**
+- PromptQuorum n'a lu aucun texte brésilien qui interdise les kits de balcon prêts à brancher, ni aucun qui crée une catégorie simplifiée pour eux. Selon MIT Technology Review Brasil (15 et 20 mai 2026), le modèle plug-and-play branché sur une prise n'a pas de réglementation spécifique, ce qui rend so
+- MIT Technology Review Brasil (15 mai 2026) : « não surgiu até agora uma categoria simplificada » pour les panneaux de balcon branchés sur une prise domestique ; son article du 20 mai 2026 dit que l'adoption est « mais incipiente » (plus balbutiante) que sur les marchés internationaux
+- Le projet PL 5376/2026 (José Medeiros, PL/MT), présenté le 15 septembre 2026, propose une « Microgeração Solar Residencial Simplificada » ; la page de la Câmara l'indiquait en attente de rapporteur le 23 décembre 2026
+- Cadre général : la RN 482/2012 de l'ANEEL, puis la Lei 14.300/2022 (microproduction jusqu'à 75 kW en courant alternatif ; miniproduction au-delà de 75 kW jusqu'à 5 MW pour les sources pilotables ou 3 MW pour les non pilotables), encadrée par la REN 1.059/2023 de l'ANEEL
+- Données du registre de l'ANEEL du 3 octobre 2026 : 53,65 GW de solaire distribué et environ 8,95 millions d'unités de consommation recevant des crédits, selon Click Petróleo e Gás : production distribuée générale, pas spécifique au balcon
+- Le Brésil compense les surplus par des crédits plutôt que par un tarif d'achat (feed-in) ; PromptQuorum n'a trouvé aucun programme de subvention propre au balcon dans les sources lues
+- Projet de loi PL 5376/2026
+- Le marché brésilien de la production distribuée n'est pas la même chose
+- Derniers développements : projet de loi, réglementation et chiffres
+- **Le 23 décembre 2026, PromptQuorum a lu la page de la Câmara dos Deputados consacrée au projet de loi PL 5376/2026, qui propose une catégorie simplifiée pour les systèmes solaires prêts à brancher de faible puissance dans les logements. C'est une proposition, pas une loi.** Selon cette page, le dép
+- Côté régulateur, [Canal Solar (15 décembre 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) et [pv magazine (17 décembre 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) rapportent que l'ANEEL a publié la Resol
+- Les données du registre de l'ANEEL du 3 octobre 2026, rapportées par [Click Petróleo e Gás (4 octobre 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), indiquent 53,65 GW 
+- Les affirmations sur l'absence de catégorie prête à brancher proviennent de deux articles de MIT Technology Review Brasil (15 et 20 mai 2026), listés sous Sources. Ceci est un résumé d'informations publiques, pas un conseil juridique.
+- MIT Technology Review Brasil (15 mai 2026) écrit qu'aucune catégorie simplifiée n'est apparue au Brésil pour les panneaux de balcon branchés directement sur une prise domestique ; son article du 20 mai 2026 dit que le modèle « ainda não conta com uma regulamentação específica ».
+- Le projet PL 5376/2026, présenté le 15 septembre 2026, propose une catégorie simplifiée de microproduction solaire résidentielle pour les systèmes prêts à brancher et modifierait la Lei 14.300/2022. C'est une proposition : le 23 décembre 2026, la page de la Câmara l'indiquait en attente de rapporteu
+- Filiation du cadre général : la Resolução Normativa 482/2012 de l'ANEEL, puis la Lei 14.300/2022 (6 janvier 2022), encadrée par la REN 1.059/2023 de l'ANEEL (7 février 2023). PromptQuorum n'a trouvé aucune catégorie pour les kits prêts à brancher dans le texte de la Lei 14.300/2022 qu'il a lu.
+- La Lei 14.300/2022 définit la microproduction comme jusqu'à 75 kW en courant alternatif et la miniproduction comme au-delà de 75 kW, jusqu'à 5 MW pour les sources pilotables et jusqu'à 3 MW pour les sources non pilotables.
+- Les données du registre de l'ANEEL du 3 octobre 2026 indiquent 53,65 GW de solaire distribué et environ 8,95 millions d'unités de consommation recevant des crédits, selon Click Petróleo e Gás. C'est de la production distribuée générale, pas un marché de balcon prêt à brancher.
+- Le Brésil compense les surplus par des crédits plutôt que par un tarif d'achat, et PromptQuorum n'a trouvé aucun programme de subvention propre au balcon dans les sources lues.
+- **MIT Technology Review Brasil écrit qu'aucune catégorie simplifiée n'est apparue au Brésil pour les panneaux solaires de balcon branchés directement sur une prise domestique.** Son article du 15 mai 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda
+- L'article du 15 mai ajoute que la voie la plus courante dans les appartements brésiliens reste « sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto », et non les kits de balcon vendus comme un appareil électroménager. Il note aussi que l'ANEEL a 
+- PromptQuorum n'a lu aucun texte brésilien qui interdise les kits prêts à brancher ni aucun qui leur donne une procédure simplifiée. Ce n'est pas une affirmation que le raccordement d'un kit est licite : qui souhaite en raccorder un devrait d'abord interroger le distributeur local.
+- Projet de loi PL 5376/2026 : microproduction solaire résidentielle simplifiée
+- **Le projet PL 5376/2026 créerait une catégorie « Microgeração Solar Residencial Simplificada » pour les systèmes photovoltaïques prêts à brancher de faible puissance dans les logements et modifierait la Lei 14.300/2022.** La [page de la Câmara dos Deputados](https://www.camara.leg.br/propostas-legi
+- PromptQuorum n'a pas pu ouvrir le texte du projet, le serveur de la Câmara ayant refusé la requête ; les détails suivants proviennent donc d'un compte rendu secondaire, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495) : une puissance
+- Un projet de loi peut être amendé, fusionné avec d'autres ou rejeté. Il ne change rien aux règles actuelles tant qu'il n'est pas devenu loi et que l'ANEEL ne l'a pas réglementé, et la page de la Câmara n'affichait aucun vote à la lecture.
+- **La réglementation générale de la production distribuée au Brésil suit une filiation claire : la Resolução Normativa 482/2012 de l'ANEEL, puis la Lei 14.300/2022, puis la REN 1.059/2023 de l'ANEEL.** La RN 482/2012 a d'abord créé le système de compensation pour la production distribuée, et la [Lei 
+- Selon [Canal Solar (10 février 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), la REN 1.059/2023 de l'ANEEL (7 février 2023) réglemente la loi en modifiant la REN 1.000/2021 sur les règles de raccordement et de facturation des centrales de micro et minip
+- Dans le texte de la Lei 14.300/2022 que PromptQuorum a lu le 23 décembre 2026, aucune catégorie ni dérogation pour les kits prêts à brancher n'apparaît. Selon cette lecture, un kit de balcon relèverait des règles générales de microproduction, ce qui correspond à la description par MIT Technology Rev
+- Pour les équipements, la [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), telle que reproduite par Normas Brasil, rend obligatoire l'évaluation de la conformité des modules photovoltaïques de 5 Wc ou plus, des régulateurs de charge, des batteries et d
+- Le Brésil compense les surplus par des crédits au lieu de verser un tarif d'achat : selon [Agência Senado (7 janvier 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), l'énergie excédentaire devient des crédits valables 60 mois. 
+- Le marché brésilien de la production distribuée n'est pas la même chose
+- **Les données du registre de l'ANEEL du 3 octobre 2026 indiquent 53,65 GW de solaire distribué et environ 8,95 millions d'unités de consommation recevant des crédits, selon Click Petróleo e Gás (4 octobre 2026).** Le même article compte 4 656 839 enregistrements et précise que chaque enregistrement 
+- Ces chiffres décrivent la production distribuée générale sous la Lei 14.300/2022, dont les modalités sur la [page de l'ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) incluent l'autoconsommation locale et à distance, la production répartie sur plusieurs unités de consommation et 
+- Ne lisez pas les 53,65 GW et les 8,95 millions d'unités de consommation comme des statistiques de solaire de balcon : ils décrivent la production distribuée générale, et les sources lues par PromptQuorum ne montrent pas de catégorie de suivi distincte pour les kits prêts à brancher.
+- PromptQuorum n'a lu aucun texte brésilien qui interdise les kits de balcon prêts à brancher, ni aucun qui crée une catégorie simplifiée pour eux. Selon MIT Technology Review Brasil (15 et 20 mai 2026), le modèle plug-and-play branché sur une prise domestique n'a pas de réglementation spécifique, ce 
+- Qu'est-ce que la Lei 14.300/2022 ?
+- Le cadre légal brésilien de la micro et miniproduction distribuée, daté du 6 janvier 2022. Il définit la microproduction comme jusqu'à 75 kW en courant alternatif et la miniproduction comme au-delà de 75 kW, jusqu'à 5 MW pour les sources pilotables ou 3 MW pour les non pilotables, et s'appuie sur la
+- Existe-t-il un projet de loi pour légaliser le solaire prêt à brancher au Brésil ?
+- Le projet PL 5376/2026, présenté par le député José Medeiros (PL/MT) le 15 septembre 2026, propose une catégorie « Microgeração Solar Residencial Simplificada » pour les systèmes prêts à brancher de faible puissance. Selon la page de la Câmara dos Deputados lue le 23 décembre 2026, il attendait un r
+- Le Brésil verse-t-il un tarif d'achat pour le surplus d'électricité solaire ?
+- Pas dans les sources lues par PromptQuorum : le système brésilien de production distribuée compense les surplus par des crédits, qui restent valables 60 mois selon Agência Senado (7 janvier 2022). La Lei 14.300/2022 introduit progressivement des charges de réseau sur l'énergie compensée pour les uni
+- PromptQuorum n'en a trouvé aucun dans les sources lues. Le vaste marché brésilien de la production distribuée, avec 53,65 GW dans les données du registre de l'ANEEL du 3 octobre 2026, est général et non spécifique au balcon. Selon Atlas Público, le projet PL 5376/2026 mentionne des politiques publiq
+- Pourquoi l'adoption du solaire de balcon est-elle plus lente au Brésil que sur certains autres marchés ?
+- MIT Technology Review Brasil (mai 2026) relie l'adoption plus balbutiante à l'absence de réglementation spécifique et ajoute que la voie la plus courante dans les appartements brésiliens passe par les toitures de copropriétés, la production partagée ou l'autoconsommation à distance, et non par les k
+- Quel lien avec la comparaison juridique Portugal/Brésil de ce site ?
+- L'article de comparaison Portugal/Brésil couvre le statut juridique du Brésil à côté de la dérogation codifiée du Portugal. Cette page va plus loin sur le Brésil : la filiation de la RN 482/2012 à la Lei 14.300/2022 puis à la REN 1.059/2023, le projet de loi de 2026 et le contraste entre le vaste ma
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 mai 2026 : pas de catégorie simplifiée pour les panneaux de balcon sur prise
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 mai 2026 : pas de réglementation spécifique, adoption plus balbutiante
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Page de la Câmara dos Deputados sur le projet PL 5376/2026 : auteur, statut, commissions
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Compte rendu secondaire du contenu du PL 5376/2026 (800 VA, copropriétés, délai de l'ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Texte primaire de la Lei 14.300/2022 : définitions à l'art. 1, transition aux art. 26 et 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Page d'enregistrement de l'ANEEL pour les centrales de micro et miniproduction, mise à jour le 9 juin 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- Présentation de l'ANEEL de la micro et miniproduction distribuée et de ses modalités
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- Actualité de l'ANEEL du 8 septembre 2026 sur les règles de préparation du réseau
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 février 2023 : ce que réglemente la REN 1.059/2023
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 décembre 2026 : REN 1.191/2026 de l'ANEEL et la fenêtre de régularisation
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 décembre 2026 : l'ANEEL durcit les règles du solaire distribué
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 octobre 2026 : données du registre de l'ANEEL du 3 octobre 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 février 2026 : chiffres de capacité antérieurs
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 janvier 2022 : ce que fait la loi, crédits valables 60 mois
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 sur l'évaluation de la conformité des équipements photovoltaïques, reproduite par Normas Brasil
+- الطاقة الشمسية للشرفات في البرازيل 2027 ومشروع PL 5376
+- تمتلك البرازيل واحدًا من أكبر أسواق التوليد الموزع للطاقة الشمسية في العالم، لكن هذا السوق ليس خاصًا بمجموعات الشرفات القابلة للتوصيل بالمقبس. هذه الصفحة تقرير حالة عن هذه الفجوة: بحسب MIT Technology Review Brasil لا توجد حتى الآن فئة مبسطة للمجموعات المتصلة مباشرة بالمقبس، ويقترح مشروع قانون قُدّم 
+- لا توجد في البرازيل فئة مبسطة للطاقة الشمسية للشرفات بحسب MIT Technology Review Brasil (مايو 2026)، ومشروع القانون PL 5376/2026 يقترح فئة كهذه.
+- **كتبت MIT Technology Review Brasil في مايو 2026 أن البرازيل لا تملك فئة مبسطة لمجموعات الطاقة الشمسية للشرفات القابلة للتوصيل بالمقبس. وقرأت PromptQuorum في 23 ديسمبر 2026 أن مشروع القانون PL 5376/2026 يقترح فئة كهذه؛ وأظهرت صفحة Câmara أنه ينتظر تعيين مقرّر.**
+- لم تقرأ PromptQuorum أي نص برازيلي يحظر مجموعات الشرفات القابلة للتوصيل بالمقبس، ولا نصًا ينشئ لها فئة مبسطة. بحسب MIT Technology Review Brasil (15 و20 مايو 2026) لا توجد لائحة محددة لنموذج plug-and-play المتصل بالمقبس، ما يجعل تبنّيه «mais incipiente» (أقل نضجًا) من الأسواق الدولية. ويقترح مشروع ال
+- MIT Technology Review Brasil (15 مايو 2026): «não surgiu até agora uma categoria simplificada» للألواح المتصلة بمقبس منزلي؛ وتقول مقالتها في 20 مايو 2026 إن التبنّي «mais incipiente» (أقل نضجًا) من الأسواق الدولية
+- مشروع القانون PL 5376/2026 (خوسيه ميديروس، PL/MT)، المقدَّم في 15 سبتمبر 2026، يقترح «Microgeração Solar Residencial Simplificada»؛ وأظهرت صفحة Câmara في 23 ديسمبر 2026 أنه ينتظر تعيين مقرّر
+- الإطار العام: القرار RN 482/2012 الصادر عن ANEEL، ثم Lei 14.300/2022 (التوليد الصغير جدًا حتى 75 kW تيارًا متناوبًا؛ والتوليد الصغير فوق 75 kW حتى 5 MW للمصادر القابلة للتحكم أو 3 MW لغير القابلة)، وتنظمه REN 1.059/2023 الصادرة عن ANEEL
+- بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026: 53.65 GW من الطاقة الشمسية الموزعة وقرابة 8.95 مليون وحدة استهلاكية تتلقى أرصدة، بحسب Click Petróleo e Gás: توليد موزع عام وليس خاصًا بالشرفات
+- تعوّض البرازيل الفائض بأرصدة بدلًا من دفع تعرفة تغذية (feed-in)؛ ولم تجد PromptQuorum في المصادر التي قرأتها أي برنامج دعم خاص بالشرفات
+- مشروع القانون PL 5376/2026
+- سوق التوليد الموزع في البرازيل ليس الشيء نفسه
+- آخر التطورات: مشروع القانون واللوائح والأرقام
+- **في 23 ديسمبر 2026 قرأت PromptQuorum صفحة Câmara dos Deputados الخاصة بمشروع القانون PL 5376/2026، الذي يقترح فئة مبسطة لأنظمة الطاقة الشمسية القابلة للتوصيل بالمقبس ومنخفضة القدرة في المنازل. إنه اقتراح وليس قانونًا.** بحسب هذه الصفحة قدّمه النائب خوسيه ميديروس (PL/MT) في 15 سبتمبر 2026، وكان ينتظ
+- من جهة الجهة المنظمة، يفيد [Canal Solar (15 ديسمبر 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) و[pv magazine (17 ديسمبر 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) بأن ANEEL نشرت القرار التنظيمي Resol
+- تُظهر بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026، كما نقلها [Click Petróleo e Gás (4 أكتوبر 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)، 53.65 GW من الطاقة الشمسية الموزعة
+- تأتي الأقوال عن غياب فئة القابس من مقالتين لـ MIT Technology Review Brasil (15 و20 مايو 2026) مدرجتين في المصادر. هذا ملخص لمعلومات عامة وليس استشارة قانونية.
+- تكتب MIT Technology Review Brasil (15 مايو 2026) أنه لم تظهر في البرازيل فئة مبسطة لألواح الشرفات المتصلة مباشرة بمقبس منزلي؛ وتقول مقالتها في 20 مايو 2026 إن النموذج «ainda não conta com uma regulamentação específica».
+- يقترح مشروع القانون PL 5376/2026، المقدَّم في 15 سبتمبر 2026، فئة مبسطة للتوليد الشمسي السكني الصغير لأنظمة القابس، وسيعدّل Lei 14.300/2022. إنه اقتراح: ففي 23 ديسمبر 2026 أظهرت صفحة Câmara أنه ينتظر تعيين مقرّر.
+- تسلسل الإطار العام: القرار Resolução Normativa 482/2012 الصادر عن ANEEL، ثم Lei 14.300/2022 (6 يناير 2022)، وتنظمه REN 1.059/2023 الصادرة عن ANEEL (7 فبراير 2023). لم تجد PromptQuorum في نص Lei 14.300/2022 الذي قرأته أي فئة لمجموعات القابس.
+- يعرّف Lei 14.300/2022 التوليد الصغير جدًا بأنه حتى 75 kW تيارًا متناوبًا، والتوليد الصغير بأنه ما فوق 75 kW حتى 5 MW للمصادر القابلة للتحكم وحتى 3 MW لغير القابلة للتحكم.
+- تُظهر بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026 أن 53.65 GW من الطاقة الشمسية الموزعة وقرابة 8.95 مليون وحدة استهلاكية تتلقى أرصدة، بحسب Click Petróleo e Gás. هذا توليد موزع عام وليس سوقًا للشرفات القابلة للتوصيل بالمقبس.
+- تعوّض البرازيل الفائض بأرصدة لا بتعرفة تغذية، ولم تجد PromptQuorum في المصادر المقروءة أي برنامج دعم خاص بالشرفات.
+- **تكتب MIT Technology Review Brasil أنه لم تظهر في البرازيل فئة مبسطة لألواح الطاقة الشمسية للشرفات المتصلة مباشرة بمقبس منزلي.** تقول مقالتها بتاريخ 15 مايو 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)) إنه رغم وجود سوق واسعة للتوليد الم
+- وتضيف مقالة 15 مايو أن المسار الأكثر شيوعًا في الشقق البرازيلية يظل «sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto»، لا مجموعات الشرفات التي تُباع كجهاز منزلي. كما تشير إلى أن ANEEL فتحت في 2026 استشارات بشأن معالجة الفائض وتحديث أنظمة القيا
+- لم تقرأ PromptQuorum أي نص برازيلي يحظر مجموعات القابس، ولا نصًا يمنحها إجراءً مبسطًا. وهذا ليس تأكيدًا بأن توصيل مجموعة أمر جائز قانونًا: من يريد توصيل مجموعة فعليه أن يسأل شركة التوزيع المحلية أولًا.
+- مشروع القانون PL 5376/2026: التوليد الشمسي السكني الصغير المبسط
+- **سينشئ مشروع القانون PL 5376/2026 فئة «Microgeração Solar Residencial Simplificada» لأنظمة الطاقة الكهروضوئية القابلة للتوصيل بالمقبس ومنخفضة القدرة في المنازل، وسيعدّل Lei 14.300/2022.** تُظهر [صفحة Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativas/2646458)، المقروءة في 23 ديس
+- لم تتمكن PromptQuorum من فتح نص المشروع لأن خادم Câmara رفض الطلب، ولذلك تأتي التفاصيل التالية من تقرير ثانوي هو [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): حد أقصى للقدرة الاسمية 800 VA عند خرج المحوّل أو المحوّل الدقيق لكل وح
+- يمكن تعديل مشروع القانون أو ضمه إلى مشاريع أخرى أو رفضه. ولا يغيّر شيئًا في القواعد الحالية حتى يصبح قانونًا وتنظّمه ANEEL، ولم تُظهر صفحة Câmara أي تصويت عند القراءة.
+- **يتبع التنظيم العام للتوليد الموزع في البرازيل تسلسلًا واضحًا: القرار Resolução Normativa 482/2012 الصادر عن ANEEL، ثم Lei 14.300/2022، ثم REN 1.059/2023 الصادرة عن ANEEL.** أنشأ القرار RN 482/2012 أولًا نظام التعويض للتوليد الموزع، ومنحه [Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato
+- بحسب [Canal Solar (10 فبراير 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/) تنظّم REN 1.059/2023 الصادرة عن ANEEL (7 فبراير 2023) القانون بتعديل REN 1.000/2021 في قواعد الربط والفوترة لمحطات التوليد الصغير جدًا والصغير ونظام التعويض. وتقول [صفحة التسجيل 
+- في نص Lei 14.300/2022 الذي قرأته PromptQuorum في 23 ديسمبر 2026 لا تظهر أي فئة أو استثناء لمجموعات القابس. وبهذه القراءة تندرج مجموعة الشرفة تحت القواعد العامة للتوليد الصغير جدًا، وهو ما ينسجم مع وصف MIT Technology Review Brasil لتنظيم منظَّم حول Lei 14.300.
+- أما المعدات، فإن [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)، كما يعرضها موقع Normas Brasil، تجعل تقييم المطابقة إلزاميًا للوحدات الكهروضوئية بقدرة 5 Wp أو أكثر، ومنظّمات الشحن، والبطاريات، والمحوّلات حتى 75 kW بما فيها المحوّلات الدقيقة، وتقول إن
+- تعوّض البرازيل الفائض بأرصدة بدلًا من دفع تعرفة تغذية: بحسب [Agência Senado (7 يناير 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia) يتحول الفائض إلى أرصدة صالحة 60 شهرًا. وتحدد المادة 27 من Lei 14.300/2022 حصة مكوّنات تكلفة ال
+- سوق التوليد الموزع في البرازيل ليس الشيء نفسه
+- **تُظهر بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026 أن 53.65 GW من الطاقة الشمسية الموزعة وقرابة 8.95 مليون وحدة استهلاكية تتلقى أرصدة، بحسب Click Petróleo e Gás (4 أكتوبر 2026).** ويحصي التقرير نفسه 4,656,839 سجلًا ويشير إلى أن كل سجل هو مشروع وليس أسرة. وكان [Canal Solar (13 فبراير 2026)](https://canals
+- تصف هذه الأرقام التوليد الموزع العام بموجب Lei 14.300/2022، وتشمل أنماطه في [صفحة ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) الاستهلاك الذاتي المحلي والبعيد والتوليد عبر عدة وحدات استهلاكية والتوليد المشترك. وليست دليلًا على سوق أو برنامج للشرفات القابلة للتوصيل بالمقبس. ولم
+- لا تقرأ أرقام 53.65 GW و8.95 مليون وحدة استهلاكية كإحصاءات خاصة بالطاقة الشمسية للشرفات: فهي تصف التوليد الموزع العام، ولا تُظهر المصادر التي قرأتها PromptQuorum فئة إبلاغ منفصلة لمجموعات القابس.
+- لم تقرأ PromptQuorum أي نص برازيلي يحظر مجموعات الشرفات القابلة للتوصيل بالمقبس، ولا نصًا ينشئ لها فئة مبسطة. بحسب MIT Technology Review Brasil (15 و20 مايو 2026) لا توجد لائحة محددة لنموذج plug-and-play المتصل بمقبس منزلي، ما يجعل تبنّيه أقل نضجًا من الأسواق الدولية. ومن ينوي توصيل مجموعة فعليه سؤا
+- الإطار القانوني البرازيلي للتوليد الموزع الصغير جدًا والصغير، المؤرخ في 6 يناير 2022. يعرّف التوليد الصغير جدًا بأنه حتى 75 kW تيارًا متناوبًا، والتوليد الصغير بأنه ما فوق 75 kW وحتى 5 MW للمصادر القابلة للتحكم أو 3 MW لغيرها، ويستند إلى القرار السابق RN 482/2012 الصادر عن ANEEL. وتنظمه REN 1.059/20
+- هل يوجد مشروع قانون لإضفاء الشرعية على الطاقة الشمسية القابلة للتوصيل بالمقبس في البرازيل؟
+- يقترح مشروع القانون PL 5376/2026، الذي قدّمه النائب خوسيه ميديروس (PL/MT) في 15 سبتمبر 2026، فئة «Microgeração Solar Residencial Simplificada» لأنظمة القابس منخفضة القدرة. وبحسب صفحة Câmara dos Deputados المقروءة في 23 ديسمبر 2026 كان ينتظر مقرّرًا في لجنة الصناعة والتجارة والخدمات. إنه اقتراح وليس 
+- هل تدفع البرازيل تعرفة تغذية مقابل الفائض من الطاقة الشمسية؟
+- ليس في المصادر التي قرأتها PromptQuorum: فنظام التوليد الموزع في البرازيل يعوّض الفائض بأرصدة تظل صالحة 60 شهرًا بحسب Agência Senado (7 يناير 2022). ويُدخل Lei 14.300/2022 تدريجيًا رسوم الشبكة على الطاقة المعوَّضة للوحدات الأحدث: 60% في 2026 و75% في 2027 بموجب المادة 27.
+- لم تجد PromptQuorum أي برنامج في المصادر المقروءة. وسوق التوليد الموزع الكبير في البرازيل، بـ 53.65 GW في بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026، سوق عام وليس خاصًا بالشرفات. وبحسب Atlas Público يذكر مشروع القانون PL 5376/2026 سياسات عامة للأسر منخفضة الدخل، مثل التمويل والشراء المدعوم، لكنه ليس قانو
+- لماذا يتباطأ تبنّي الطاقة الشمسية للشرفات في البرازيل مقارنة ببعض الأسواق الأخرى؟
+- تربط MIT Technology Review Brasil (مايو 2026) التبنّي الأقل نضجًا بغياب لائحة محددة، وتضيف أن المسار الأكثر شيوعًا في الشقق البرازيلية هو أنظمة أسطح العمارات المشتركة أو التوليد المشترك أو الاستهلاك الذاتي البعيد، لا مجموعات الشرفات.
+- كيف يرتبط هذا بالمقارنة القانونية بين البرتغال والبرازيل في هذا الموقع؟
+- تتناول مقالة المقارنة بين البرتغال والبرازيل الوضع القانوني للبرازيل إلى جانب الاستثناء المقنَّن في البرتغال. وتتعمق هذه الصفحة في البرازيل: تسلسل التنظيم من RN 482/2012 إلى Lei 14.300/2022 وREN 1.059/2023، ومشروع قانون 2026، والتباين بين سوق التوليد الموزع العام الكبير والفئة التي لا ترى MIT Techno
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil، 15 مايو 2026: لا فئة مبسطة لألواح الشرفات المتصلة بالمقبس
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil، 20 مايو 2026: لا لائحة محددة، والتبنّي أقل نضجًا
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- صفحة Câmara dos Deputados لمشروع القانون PL 5376/2026: المؤلف والحالة واللجان
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- تقرير ثانوي عن محتوى PL 5376/2026 (800 VA، العمارات المشتركة، مهلة ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- النص الأصلي لـ Lei 14.300/2022: التعريفات في المادة 1 والانتقال في المادتين 26 و27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- صفحة تسجيل ANEEL لمحطات التوليد الصغير جدًا والصغير، محدَّثة في 9 يونيو 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- نظرة ANEEL العامة على التوليد الموزع الصغير جدًا والصغير وأنماطه
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- خبر ANEEL في 8 سبتمبر 2026 عن قواعد تهيئة الشبكة
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar، 10 فبراير 2023: ما تنظمه REN 1.059/2023
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar، 15 ديسمبر 2026: REN 1.191/2026 الصادرة عن ANEEL ونافذة التسوية
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine، 17 ديسمبر 2026: ANEEL تشدد قواعد الطاقة الشمسية الموزعة
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás، 4 أكتوبر 2026: بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar، 13 فبراير 2026: أرقام القدرة السابقة
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado، 7 يناير 2022: ما يفعله القانون، أرصدة صالحة 60 شهرًا
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 لتقييم مطابقة المعدات الكهروضوئية، كما يعرضها Normas Brasil
+- ブラジルのバルコニーソーラー2027と法案PL 5376
+- ブラジルは世界有数の分散型太陽光発電市場を持ちますが、その市場はコンセントに差し込むバルコニーキット専用ではありません。このページはその空白についての現状レポートです。MIT Technology Review Brasilによると、コンセントに直接接続するキットの簡易区分はまだなく、2026年9月に提出された法案がその新設を提案しています。
+- MIT Technology Review Brasil（2026年5月）によれば、ブラジルにはプラグイン式バルコニーソーラーの簡易区分がありません。法案PL 5376/2026が新設を提案しています。
+- ポルトガルとブラジルの法的比較にとどまらず、ブラジルの状況を確かめたいバルコニーソーラーの購入検討者と市場ウォッチャー
+- **MIT Technology Review Brasilは2026年5月、ブラジルにプラグイン式バルコニーソーラーキットの簡易区分はないと書きました。PromptQuorumが2026年12月23日に読み取った法案PL 5376/2026はその区分を提案しており、下院のページでは報告者の指名待ちでした。**
+- PromptQuorumは、プラグイン式バルコニーキットを禁止するブラジルの条文も、そのための簡易区分を設ける条文も読み取っていません。MIT Technology Review Brasil（2026年5月15日と20日）は、コンセントに接続するプラグアンドプレイ型には固有の規制がなく、国際市場より普及が「mais incipiente」（未成熟）だと述べています。法案PL 5376/2026は簡易区分を提案していますが、法律ではありません。ブラジルの分散型発電市場全体は大きく、ANEELの登録簿（2026年10月3日付）では53.65 GWですが、この数字はバルコニー専用ではありません。法
+- MIT Technology Review Brasil（2026年5月15日）：家庭用コンセントに接続するバルコニーパネルについて「não surgiu até agora uma categoria simplificada」。5月20日付の記事は、普及が国際市場より「mais incipiente」だとしています
+- 法案PL 5376/2026（José Medeiros、PL/MT）は2026年9月15日に提出され、「Microgeração Solar Residencial Simplificada」を提案しています。2026年12月23日時点の下院のページでは報告者の指名待ちでした
+- 一般的な枠組み：ANEELのRN 482/2012、続いてLei 14.300/2022（マイクロ発電は交流75 kWまで、ミニ発電は75 kW超から、出力調整可能な電源で5 MW、調整不可の電源で3 MWまで）。ANEELのREN 1.059/2023が規定
+- ANEELの登録簿（2026年10月3日付）：分散型太陽光53.65 GW、クレジットを受ける需要家ユニット約895万。Click Petróleo e Gásによる。一般の分散型発電であり、バルコニー専用ではありません
+- ブラジルは余剰電力を固定価格買取ではなくクレジット方式で補償します。PromptQuorumが読んだ資料にバルコニー専用の補助金制度はありませんでした
+- **PromptQuorumは2026年12月23日に、家庭用の低出力プラグイン式太陽光システムの簡易区分を提案する法案PL 5376/2026の[下院のページ](https://www.camara.leg.br/propostas-legislativas/2646458)を読み取りました。これは提案であり、法律ではありません。** そのページによると、José Medeiros議員（PL/MT）が2026年9月15日に提出し、産業・商業・サービス委員会での報告者の指名を待っていました（[Câmara dos Deputados: PL 5376/2026](https://www.cam
+- 規制当局については、[Canal Solar（2026年12月15日）](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/)と[pv magazine（2026年12月17日）](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/)が、ANEELが2026年12月15日に規範決議1.191/2026（Resolução Normativa 1.191/20
+- [Click Petróleo e Gás（2026年10月4日）](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)が伝えるANEELの登録簿（2026年10月3日付）では、分散型太陽光は53.65 GW、分散型発電の登録は約466万件、クレジットを受ける需要家ユニットは約895万です。[Canal So
+- プラグイン区分がないという記述は、情報源に挙げたMIT Technology Review Brasilの2本の記事（2026年5月15日と20日）に基づきます。本ページは公開情報の要約であり、法的助言ではありません。
+- MIT Technology Review Brasil（2026年5月15日）は、家庭用コンセントに直接接続するバルコニーパネルの簡易区分はブラジルにまだ生まれていないと書いています。5月20日付の記事は、このモデルに「ainda não conta com uma regulamentação específica」と述べています。
+- 2026年9月15日に提出された法案PL 5376/2026は、プラグイン式システム向けの住宅用太陽光マイクロ発電の簡易区分を提案し、Lei 14.300/2022を改正します。これは提案段階で、2026年12月23日時点の下院のページでは報告者の指名待ちでした。
+- 一般的な枠組みの流れ：ANEELの規範決議482/2012、続いてLei 14.300/2022（2022年1月6日）、ANEELのREN 1.059/2023（2023年2月7日）が規定。PromptQuorumが読んだLei 14.300/2022の条文に、プラグイン式キットの区分はありませんでした。
+- Lei 14.300/2022は、マイクロ発電を交流75 kWまで、ミニ発電を75 kW超から、出力調整可能な電源で5 MW、調整不可の電源で3 MWまでと定義しています。
+- ANEELの登録簿（2026年10月3日付）では分散型太陽光が53.65 GW、クレジットを受ける需要家ユニットが約895万です（Click Petróleo e Gás）。これは一般の分散型発電であり、バルコニー向けのプラグイン市場ではありません。
+- ブラジルは余剰電力を固定価格買取ではなくクレジットで補償します。PromptQuorumが読んだ資料に、バルコニー専用の補助金制度はありませんでした。
+- **MIT Technology Review Brasilは、家庭用コンセントに直接接続するバルコニーソーラーパネルの簡易区分は、ブラジルにまだ生まれていないと書いています。** 2026年5月15日付の記事（[O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)）は、ブラジルに広い分散型発電市場がある一方で、規制は「segue organizada em torno da micro e da minigeração distribuída pr
+- 5月15日付の記事は、ブラジルの集合住宅で一般的な方法は、家電のように売られるバルコニーキットではなく、引き続き「sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto」だと付け加えています。また、ANEELが2026年に余剰電力の扱いと計量の近代化について意見募集を開いたことにも触れ、これらの議論がより小型でデジタル化された住宅向けの解決策への道を整えると述べています。
+- PromptQuorumは、プラグイン式キットを禁止するブラジルの条文も、簡易手続きを認める条文も読み取っていません。これはキットの接続が合法だという意味ではありません。接続したい場合は、まず地域の配電会社に確認してください。
+- 法案PL 5376/2026：住宅用太陽光の簡易マイクロ発電
+- **法案PL 5376/2026は、家庭用の低出力プラグイン式太陽光発電システムに「Microgeração Solar Residencial Simplificada」区分を設け、Lei 14.300/2022を改正します。** 2026年12月23日に読み取った[下院のページ](https://www.camara.leg.br/propostas-legislativas/2646458)では、提出者はJosé Medeiros議員（PL/MT）、提出日は2026年9月15日、状態は「Aguardando Designação de Relator(a) na Comissão de 
+- PromptQuorumは、下院のサーバーがリクエストを拒否したため法案本文を開けませんでした。以下の詳細は二次的な報道である[Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495)によります。需要家ユニットあたりインバーターまたはマイクロインバーターで定格800 VAまで、InmetroとANEELの要件を満たす認証機器、できれば電子的な簡易の届出・登録手続き、安全・構造・外観に影響しない限り区分所有建物の専有部での一律
+- 法案は修正されることも、他の法案と併合されることも、否決されることもあります。法律となってANEELが規則化するまで、現行の規則は何も変わりません。読み取った時点で、下院のページに採決は示されていませんでした。
+- **ブラジルの分散型発電の一般的な規制は、ANEELの規範決議482/2012、Lei 14.300/2022、ANEELのREN 1.059/2023という流れです。** RN 482/2012がまず分散型発電の補償制度を設け、[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)（2022年1月6日付、2022年1月7日に官報掲載）が法的根拠を与えました。同法第1条は、マイクロ発電を設置容量が交流75 kWまでの発電所、ミニ発電を75 kW超から、出力調整可能な電源
+- [Canal Solar（2023年2月10日）](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/)によれば、ANEELのREN 1.059/2023（2023年2月7日）は、REN 1.000/2021のうちマイクロ発電・ミニ発電の接続、料金請求、補償制度の規則を改正することでこの法律を規定します。[ANEELの登録ページ](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-ins
+- PromptQuorumが2026年12月23日に読んだLei 14.300/2022の条文には、プラグイン式キットの区分も例外も出てきません。この読み取りでは、バルコニーキットは超小型発電の一般規則の下に入り、これはLei 14.300を軸に規制が組み立てられているというMIT Technology Review Brasilの説明と一致します。
+- 機器については、Normas Brasilが掲載する[Inmetro規則140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)が、5 Wp以上の太陽光モジュール、充電コントローラー、蓄電池、マイクロインバーターを含む75 kWまでのインバーターに適合性評価を義務づけ、分散型マイクロ発電の機器はこれを満たす必要があるとしています。輸入キットにどう適用されるかは、PromptQuorumは読んでいません。
+- ブラジルは余剰電力を固定価格買取ではなくクレジットで補償します。[Agência Senado（2022年1月7日）](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia)によれば、余剰はクレジットになり60か月有効です。Lei 14.300/2022第27条は、第26条の経過措置の対象外のユニットについて、補償される電力に課される系統費用の割合を、2026年から60%、2027年から75%、2028年から90%、2029
+- **ANEELの登録簿（2026年10月3日付）では、分散型太陽光は53.65 GW、クレジットを受ける需要家ユニットは約895万です（Click Petróleo e Gás、2026年10月4日）。** 同じ報道は4,656,839件の登録を数え、1件は1世帯ではなく1案件だと指摘しています。[Canal Solar（2026年2月13日）](https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/)は、44 GWをわずかに上回る容量と報じていました。
+- これらの数字は、Lei 14.300/2022に基づく一般の分散型発電を表します。[ANEELのページ](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida)の方式には、同一敷地での自家消費、遠隔自家消費、複数需要家ユニットによる発電、共同発電があります。プラグイン式バルコニーの市場や制度の証拠ではありません。PromptQuorumが読んだ資料に、バルコニーソーラー専用の補助金や導入プログラムはありませんでした。
+- 53.65 GWや約895万の需要家ユニットをバルコニーソーラー専用の統計として読まないでください。これらは一般の分散型発電を表しており、PromptQuorumが読んだ資料に、プラグイン式キット専用の報告区分は示されていません。
+- PromptQuorumは、プラグイン式バルコニーキットを禁止するブラジルの条文も、簡易区分を設ける条文も読み取っていません。MIT Technology Review Brasil（2026年5月15日と20日）によれば、家庭用コンセントに接続するプラグアンドプレイ型には固有の規制がなく、国際市場より普及が未成熟です。接続を考える場合は、まず地域の配電会社に確認してください。法的助言ではありません。
+- 2022年1月6日付の、ブラジルの超小型・小型分散型発電の法的枠組みです。マイクロ発電を交流75 kWまで、ミニ発電を75 kW超から、出力調整可能な電源で5 MW、それ以外で3 MWまでと定義し、先行するANEELのRN 482/2012を土台にしています。ANEELのREN 1.059/2023が規定します。
+- ブラジルでプラグイン式ソーラーを合法化する法案はありますか？
+- José Medeiros議員（PL/MT）が2026年9月15日に提出した法案PL 5376/2026は、低出力プラグイン式システム向けに「Microgeração Solar Residencial Simplificada」区分を提案しています。2026年12月23日に読み取った下院のページでは、産業・商業・サービス委員会での報告者の指名待ちでした。これは提案であり、法律ではありません。
+- ブラジルは余剰太陽光に固定価格買取を支払いますか？
+- PromptQuorumが読んだ資料では支払っていません。ブラジルの分散型発電制度は余剰をクレジットで補償し、Agência Senado（2022年1月7日）によれば有効期間は60か月です。Lei 14.300/2022は、新しいユニットの補償電力に系統費用を段階的に課します（第27条により2026年に60%、2027年に75%）。
+- ブラジルにバルコニーソーラーの補助金制度はありますか？
+- PromptQuorumが読んだ資料に、該当する制度はありませんでした。ブラジルの大きな分散型発電市場は、ANEELの登録簿（2026年10月3日付）で53.65 GWですが、バルコニー専用ではなく一般の市場です。Atlas Públicoによれば、法案PL 5376/2026は低所得世帯向けの融資や補助付き購入などの公共政策に触れていますが、法律ではありません。
+- ブラジルでバルコニーソーラーの普及が他の市場より遅いのはなぜですか？
+- MIT Technology Review Brasil（2026年5月）は、普及が未成熟なのは固有の規制がないためだとし、ブラジルの集合住宅で一般的な方法は、バルコニーキットではなく、共用部の屋根設置、共同発電、遠隔自家消費だと付け加えています。
+- これは当サイトのポルトガルとブラジルの法的比較とどう関係しますか？
+- ポルトガルとブラジルの比較記事は、ポルトガルの法制化された例外と並べてブラジルの法的状況を扱います。このページはブラジルを掘り下げ、RN 482/2012からLei 14.300/2022、REN 1.059/2023に至る規則の流れ、2026年の法案、そして大きな一般の分散型発電市場と、MIT Technology Review Brasilが簡易規則はまだないとする区分との違いを示します。
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil、2026年5月15日：プラグイン式バルコニーパネルの簡易区分はない
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil、2026年5月20日：固有の規制はなく、普及は未成熟
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- 法案PL 5376/2026の下院のページ：提出者、状態、委員会
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- PL 5376/2026の内容に関する二次的な報道（800 VA、区分所有建物、ANEELの期限）
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Lei 14.300/2022の原文：第1条の定義、第26条と第27条の経過措置
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEELのマイクロ・ミニ発電所登録ページ、2026年6月9日更新
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEELによる超小型・小型分散型発電の概要と方式
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- 2026年9月8日のANEELのニュース：系統整備の規則案
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar、2023年2月10日：REN 1.059/2023が規定する内容
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar、2026年12月15日：ANEELのREN 1.191/2026と是正期間
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine、2026年12月17日：ANEELが分散型太陽光の規則を厳格化
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás、2026年10月4日：ANEEL登録簿（2026年10月3日付）の数値
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar、2026年2月13日：以前の容量の数値
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado、2022年1月7日：法律の内容、60か月有効のクレジット
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- 太陽光機器の適合性評価に関するInmetro規則140/2022（Normas Brasil掲載）
+- 브라질 발코니 태양광 2027: 현황과 PL 5376/2026 법안
+- 브라질은 세계 최대 수준의 분산형 태양광 발전 시장을 갖고 있지만, 이 시장은 콘센트에 꽂는 발코니 키트에 한정된 것이 아닙니다. 이 페이지는 그 공백에 대한 현황 보고서입니다. MIT Technology Review Brasil에 따르면 콘센트에 직접 연결하는 키트를 위한 간소화된 범주는 아직 없으며, 2026년 9월에 제출된 법안이 그 신설을 제안합니다.
+- MIT Technology Review Brasil(2026년 5월)에 따르면 브라질에는 플러그인 발코니 태양광을 위한 간소화된 범주가 없습니다. 법안 PL 5376/2026이 신설을 제안합니다.
+- 포르투갈과 브라질의 법적 비교를 넘어 브라질 상황을 확인하려는 발코니 태양광 구매 검토자와 시장 관찰자
+- **MIT Technology Review Brasil은 2026년 5월 브라질에 플러그인 발코니 태양광 키트를 위한 간소화된 범주가 없다고 썼습니다. PromptQuorum이 2026년 12월 23일에 읽은 법안 PL 5376/2026은 그 범주를 제안하며, 하원 페이지에는 보고위원 지정을 기다리는 상태로 나와 있었습니다.**
+- PromptQuorum은 플러그인 발코니 키트를 금지하는 브라질 조문도, 이를 위한 간소화된 범주를 만드는 조문도 읽지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일과 20일)은 콘센트에 연결하는 플러그 앤 플레이 모델에 전용 규제가 없어 보급이 국제 시장보다 'mais incipiente'(덜 성숙)하다고 말합니다. 법안 PL 5376/2026은 간소화된 범주를 제안하지만 법률은 아닙니다. 브라질의 분산형 발전 시장 전체는 크며 ANEEL 등록부(2026년 10월 3일 기준)에서 53.65
+- MIT Technology Review Brasil(2026년 5월 15일): 가정용 콘센트에 연결하는 발코니 패널에 대해 'não surgiu até agora uma categoria simplificada'. 5월 20일 기사는 보급이 국제 시장보다 'mais incipiente'라고 말합니다
+- 법안 PL 5376/2026(José Medeiros, PL/MT)은 2026년 9월 15일에 제출되어 'Microgeração Solar Residencial Simplificada'를 제안합니다. 2026년 12월 23일 하원 페이지에는 보고위원 지정을 기다리는 상태였습니다
+- 일반 체계: ANEEL의 RN 482/2012, 이어서 Lei 14.300/2022(마이크로 발전은 교류 75 kW까지, 미니 발전은 75 kW 초과 출력 조절 가능 전원 5 MW, 조절 불가 전원 3 MW까지), ANEEL의 REN 1.059/2023이 시행 규정
+- ANEEL 등록부(2026년 10월 3일 기준): 분산형 태양광 53.65 GW, 크레딧을 받는 수용가 단위 약 895만 개(Click Petróleo e Gás 인용). 일반 분산형 발전이며 발코니 전용이 아닙니다
+- 브라질은 잉여 전력을 발전차액지원 대신 크레딧으로 보상합니다. PromptQuorum이 읽은 자료에서 발코니 전용 보조금 제도는 찾지 못했습니다
+- 브라질의 분산형 발전 시장은 같은 것이 아닙니다
+- **PromptQuorum은 2026년 12월 23일에 가정용 저출력 플러그인 태양광 시스템을 위한 간소화된 범주를 제안하는 법안 PL 5376/2026의 [하원 페이지](https://www.camara.leg.br/propostas-legislativas/2646458)를 읽었습니다. 이것은 제안이며 법률이 아닙니다.** 해당 페이지에 따르면 José Medeiros 의원(PL/MT)이 2026년 9월 15일에 제출했으며, 산업·상업·서비스 위원회의 보고위원 지정을 기다리고 있었습니다([Câmara dos Deputados: P
+- 규제 기관 측에서는 [Canal Solar(2026년 12월 15일)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/)와 [pv magazine(2026년 12월 17일)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/)이 ANEEL이 2026년 12월 15일에 규범 결의 1.191/2026(Resolução Normat
+- [Click Petróleo e Gás(2026년 10월 4일)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)가 전한 ANEEL 등록부(2026년 10월 3일 기준)에 따르면 분산형 태양광은 53.65 GW, 분산형 발전 등록은 약 466만 건, 크레딧을 받는 수용가 단위는 
+- 플러그 범주가 없다는 서술은 출처에 실은 MIT Technology Review Brasil의 두 기사(2026년 5월 15일과 20일)에 근거합니다. 이 글은 공개 정보의 요약이며 법률 자문이 아닙니다.
+- MIT Technology Review Brasil(2026년 5월 15일)은 가정용 콘센트에 직접 연결하는 발코니 패널을 위한 간소화된 범주가 브라질에 아직 생기지 않았다고 씁니다. 5월 20일 기사는 이 모델에 'ainda não conta com uma regulamentação específica'라고 말합니다.
+- 2026년 9월 15일에 제출된 법안 PL 5376/2026은 플러그인 시스템을 위한 주거용 태양광 마이크로 발전의 간소화된 범주를 제안하며 Lei 14.300/2022를 개정합니다. 제안 단계이며 2026년 12월 23일 하원 페이지에는 보고위원 지정을 기다리는 상태였습니다.
+- 일반 체계의 흐름: ANEEL의 규범 결의 482/2012, 이어서 Lei 14.300/2022(2022년 1월 6일), ANEEL의 REN 1.059/2023(2023년 2월 7일)이 시행 규정. PromptQuorum이 읽은 Lei 14.300/2022 조문에서 플러그인 키트 범주는 찾지 못했습니다.
+- Lei 14.300/2022는 마이크로 발전을 교류 75 kW까지, 미니 발전을 75 kW 초과로 정의하며 출력 조절 가능 전원은 5 MW, 조절 불가 전원은 3 MW까지입니다.
+- ANEEL 등록부(2026년 10월 3일 기준)에서 분산형 태양광은 53.65 GW, 크레딧을 받는 수용가 단위는 약 895만 개입니다(Click Petróleo e Gás). 일반 분산형 발전이며 발코니용 플러그인 시장이 아닙니다.
+- 브라질은 잉여 전력을 발전차액지원 대신 크레딧으로 보상하며, PromptQuorum이 읽은 자료에서 발코니 전용 보조금 제도는 찾지 못했습니다.
+- **MIT Technology Review Brasil은 가정용 콘센트에 직접 연결하는 발코니 태양광 패널을 위한 간소화된 범주가 브라질에 아직 생기지 않았다고 씁니다.** 2026년 5월 15일 기사([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/))는 브라질에 넓은 분산형 발전 시장이 있지만 규제는 'segue organizada em torno da micro e da minigeração dist
+- 5월 15일 기사는 브라질 아파트에서 더 흔한 방식은 가전처럼 판매되는 발코니 키트가 아니라 여전히 'sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto'라고 덧붙입니다. 또한 ANEEL이 2026년에 잉여 전력 처리와 계량 현대화에 대한 의견 수렴을 열었으며, 이 논의가 더 작고 디지털화된 주거용 해법의 길을 닦는다고 말합니다.
+- PromptQuorum은 플러그 키트를 금지하는 브라질 조문도, 간소화된 절차를 인정하는 조문도 읽지 못했습니다. 이것이 키트 연결이 합법이라는 뜻은 아닙니다. 연결하려면 먼저 지역 배전 회사에 문의하십시오.
+- 법안 PL 5376/2026: 주거용 태양광 간소화 마이크로 발전
+- **법안 PL 5376/2026은 가정용 저출력 플러그인 태양광 시스템을 위한 'Microgeração Solar Residencial Simplificada' 범주를 만들고 Lei 14.300/2022를 개정합니다.** 2026년 12월 23일에 읽은 [하원 페이지](https://www.camara.leg.br/propostas-legislativas/2646458)에는 제안자 José Medeiros 의원(PL/MT), 제출일 2026년 9월 15일, 상태 'Aguardando Designação de Relator(a) na
+- PromptQuorum은 하원 서버가 요청을 거부하여 법안 본문을 열지 못했습니다. 아래 세부 사항은 2차 보도인 [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495)에 근거합니다. 수용가 단위당 인버터 또는 마이크로 인버터 정격 출력 800 VA 이하, Inmetro와 ANEEL의 요건을 충족하는 인증 장비, 가급적 전자적인 간소화된 통보·등록 절차, 안전·구조·외관에 영향이 없
+- 법안은 수정되거나 다른 법안과 병합되거나 부결될 수 있습니다. 법률이 되어 ANEEL이 규정화하기 전까지 현행 규칙은 바뀌지 않으며, 읽은 시점에 하원 페이지에는 표결이 나와 있지 않았습니다.
+- **브라질의 분산형 발전 일반 규제는 ANEEL의 규범 결의 482/2012, Lei 14.300/2022, ANEEL의 REN 1.059/2023이라는 흐름을 따릅니다.** RN 482/2012가 먼저 분산형 발전의 보상 제도를 만들었고, [Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)(2022년 1월 6일자, 2022년 1월 7일 관보 게재)가 법적 근거를 부여했습니다. 이 법 제1조는 마이크로 발전을 설비 용량이 
+- [Canal Solar(2023년 2월 10일)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/)에 따르면 ANEEL의 REN 1.059/2023(2023년 2월 7일)은 REN 1.000/2021 중 마이크로·미니 발전의 접속, 요금 청구, 보상 제도 규칙을 개정하는 방식으로 이 법을 시행합니다. [ANEEL 등록 페이지](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manua
+- PromptQuorum이 2026년 12월 23일에 읽은 Lei 14.300/2022 조문에는 플러그 키트를 위한 범주나 예외가 나오지 않습니다. 이 읽기에서 발코니 키트는 마이크로 발전의 일반 규칙 아래에 들어가며, 이는 Lei 14.300을 중심으로 규제가 짜여 있다는 MIT Technology Review Brasil의 설명과 일치합니다.
+- 장비에 대해서는 Normas Brasil이 게재한 [Inmetro 규정 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)가 5 Wp 이상 태양광 모듈, 충전 컨트롤러, 배터리, 마이크로 인버터를 포함한 75 kW까지의 인버터에 적합성 평가를 의무화하며, 분산형 마이크로 발전 장비는 이를 충족해야 한다고 말합니다. 수입 키트에 어떻게 적용되는지는 PromptQuorum이 읽지 못했습니다.
+- 브라질은 잉여 전력을 발전차액지원 대신 크레딧으로 보상합니다. [Agência Senado(2022년 1월 7일)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia)에 따르면 잉여는 크레딧이 되어 60개월간 유효합니다. Lei 14.300/2022 제27조는 제26조의 경과 규정 대상이 아닌 단위에 대해 보상 전력에 부과되는 계통 비용의 비율을 2026년부터 60%, 2027년부터
+- 브라질의 분산형 발전 시장은 같은 것이 아닙니다
+- **ANEEL 등록부(2026년 10월 3일 기준)에서 분산형 태양광은 53.65 GW, 크레딧을 받는 수용가 단위는 약 895만 개입니다(Click Petróleo e Gás, 2026년 10월 4일).** 같은 보도는 4,656,839건의 등록을 세며 한 건은 한 가구가 아니라 한 프로젝트라고 지적합니다. [Canal Solar(2026년 2월 13일)](https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/)는 44 GW를 조금 넘는 용량을 보도했습니다.
+- 이 수치는 Lei 14.300/2022에 따른 일반 분산형 발전을 나타냅니다. [ANEEL 페이지](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida)의 방식에는 동일 장소 자가소비, 원격 자가소비, 여러 수용가 단위에 의한 발전, 공동 발전이 있습니다. 플러그인 발코니 시장이나 제도의 증거가 아닙니다. PromptQuorum이 읽은 자료에서 발코니 태양광 전용 보조금이나 보급 프로그램은 찾지 못했습니다.
+- 53.65 GW와 약 895만 개 수용가 단위를 발코니 태양광 전용 통계로 읽지 마십시오. 이는 일반 분산형 발전을 나타내며, PromptQuorum이 읽은 자료에서 플러그 키트 전용 보고 범주는 나타나지 않습니다.
+- PromptQuorum은 플러그인 발코니 키트를 금지하는 브라질 조문도, 간소화된 범주를 만드는 조문도 읽지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일과 20일)에 따르면 가정용 콘센트에 연결하는 플러그 앤 플레이 모델에는 전용 규제가 없어 보급이 국제 시장보다 덜 성숙합니다. 연결을 생각한다면 먼저 지역 배전 회사에 문의하십시오. 법률 자문이 아닙니다.
+- 2022년 1월 6일자 브라질의 마이크로·미니 분산형 발전 법적 체계입니다. 마이크로 발전을 교류 75 kW까지, 미니 발전을 75 kW 초과로 정의하며 출력 조절 가능 전원은 5 MW, 그 외는 3 MW까지입니다. 앞선 ANEEL의 RN 482/2012를 토대로 하며, ANEEL의 REN 1.059/2023이 시행 규정입니다.
+- 브라질에서 플러그인 태양광을 합법화하는 법안이 있습니까?
+- José Medeiros 의원(PL/MT)이 2026년 9월 15일에 제출한 법안 PL 5376/2026은 저출력 플러그인 시스템을 위한 'Microgeração Solar Residencial Simplificada' 범주를 제안합니다. 2026년 12월 23일에 읽은 하원 페이지에는 산업·상업·서비스 위원회의 보고위원 지정을 기다리는 상태였습니다. 이것은 제안이며 법률이 아닙니다.
+- 브라질은 잉여 태양광 전력에 발전차액지원을 지급합니까?
+- PromptQuorum이 읽은 자료에서는 그렇지 않습니다. 브라질의 분산형 발전 제도는 잉여를 크레딧으로 보상하며 Agência Senado(2022년 1월 7일)에 따르면 유효 기간은 60개월입니다. Lei 14.300/2022는 새 단위의 보상 전력에 계통 비용을 단계적으로 부과합니다(제27조에 따라 2026년 60%, 2027년 75%).
+- 브라질에 발코니 태양광 보조금 제도가 있습니까?
+- PromptQuorum이 읽은 자료에서 해당 제도는 찾지 못했습니다. 브라질의 큰 분산형 발전 시장은 ANEEL 등록부(2026년 10월 3일 기준) 53.65 GW이지만 발코니 전용이 아니라 일반 시장입니다. Atlas Público에 따르면 법안 PL 5376/2026은 저소득 가구를 위한 금융이나 보조 구매 같은 공공 정책을 언급하지만 법률이 아닙니다.
+- 브라질에서 발코니 태양광 보급이 다른 시장보다 더딘 이유는 무엇입니까?
+- MIT Technology Review Brasil(2026년 5월)은 보급이 덜 성숙한 것을 전용 규제의 부재와 연결하며, 브라질 아파트에서 더 흔한 방식은 발코니 키트가 아니라 공용부 지붕 설치, 공동 발전, 원격 자가소비라고 덧붙입니다.
+- 이것은 이 사이트의 포르투갈과 브라질 법적 비교와 어떤 관계입니까?
+- 포르투갈과 브라질 비교 글은 포르투갈의 법제화된 예외와 함께 브라질의 법적 상황을 다룹니다. 이 페이지는 브라질을 더 깊이 다루며, RN 482/2012에서 Lei 14.300/2022와 REN 1.059/2023으로 이어지는 규칙의 흐름, 2026년 법안, 큰 일반 분산형 발전 시장과 MIT Technology Review Brasil이 간소화된 규칙이 아직 없다고 보는 범주의 차이를 보여줍니다.
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 2026년 5월 15일: 플러그인 발코니 패널의 간소화된 범주 없음
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 2026년 5월 20일: 전용 규제 없음, 보급은 덜 성숙
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- 법안 PL 5376/2026의 하원 페이지: 제안자, 상태, 위원회
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- PL 5376/2026 내용에 대한 2차 보도(800 VA, 공동주택, ANEEL 기한)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Lei 14.300/2022 원문: 제1조의 정의, 제26조와 제27조의 경과 규정
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEEL의 마이크로·미니 발전소 등록 페이지, 2026년 6월 9일 갱신
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEEL의 마이크로·미니 분산형 발전 개요와 방식
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- 2026년 9월 8일 ANEEL 뉴스: 계통 정비 규칙안
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 2023년 2월 10일: REN 1.059/2023이 시행하는 내용
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 2026년 12월 15일: ANEEL의 REN 1.191/2026과 정리 기간
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 2026년 12월 17일: ANEEL이 분산형 태양광 규칙을 강화
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 2026년 10월 4일: ANEEL 등록부(2026년 10월 3일 기준) 수치
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 2026년 2월 13일: 이전 용량 수치
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 2022년 1월 7일: 법의 내용, 60개월 유효 크레딧
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- 태양광 장비 적합성 평가에 대한 Inmetro 규정 140/2022(Normas Brasil 게재)
+- Solar de varanda no Brasil 2027: status e PL 5376/2026
+- O Brasil tem um dos maiores mercados de geração distribuída solar do mundo, mas esse mercado não é específico dos kits plug-in de varanda. Esta página é um relatório de status sobre essa lacuna: segundo a MIT Technology Review Brasil, ainda não existe uma categoria simplificada para kits ligados dir
+- Brasil: sem categoria simplificada para energia solar de varanda plug-in, segundo a MIT Technology Review Brasil (maio de 2026). O PL 5376/2026 propõe uma.
+- **A MIT Technology Review Brasil escreveu em maio de 2026 que o Brasil não tem categoria simplificada para kits solares plug-in de varanda. A PromptQuorum leu em 23 de dezembro de 2026 que o PL 5376/2026 propõe uma; a página da Câmara o mostrava aguardando relator.**
+- A PromptQuorum não leu nenhum texto brasileiro que proíba os kits plug-in de varanda, nem algum que crie uma categoria simplificada para eles. Segundo a MIT Technology Review Brasil (15 e 20 de maio de 2026), o modelo plug-and-play ligado à tomada ainda não conta com uma regulamentação específica, o
+- MIT Technology Review Brasil (15 de maio de 2026): “não surgiu até agora uma categoria simplificada” para painéis de varanda ligados a uma tomada residencial; o artigo de 20 de maio de 2026 diz que a adoção é “mais incipiente” do que em mercados internacionais
+- O PL 5376/2026 (José Medeiros, PL/MT), apresentado em 15 de setembro de 2026, propõe a “Microgeração Solar Residencial Simplificada”; a página da Câmara o mostrava aguardando relator em 23 de dezembro de 2026
+- Marco geral: a RN 482/2012 da ANEEL, depois a Lei 14.300/2022 (microgeração até 75 kW em CA; minigeração acima de 75 kW até 5 MW para fontes despacháveis ou 3 MW para não despacháveis), regulamentada pela REN 1.059/2023 da ANEEL
+- Dados do cadastro da ANEEL de 3 de outubro de 2026: 53,65 GW de solar distribuída e cerca de 8,95 milhões de unidades consumidoras com créditos, segundo o Click Petróleo e Gás: geração distribuída geral, não específica de varanda
+- O Brasil compensa excedentes com créditos, em vez de pagar uma tarifa feed-in; a PromptQuorum não encontrou nas fontes lidas nenhum programa de subsídio específico para varanda
+- Projeto de lei PL 5376/2026
+- O marco sob o qual se enquadraria
+- Últimos desdobramentos: projeto de lei, regulação e números
+- **Em 23 de dezembro de 2026, a PromptQuorum leu a página da Câmara dos Deputados sobre o projeto de lei PL 5376/2026, que propõe uma categoria simplificada para sistemas solares plug-in de baixa potência em residências. É uma proposta, não uma lei.** Segundo essa página, o deputado José Medeiros (PL
+- Do lado do regulador, o [Canal Solar (15 de dezembro de 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) e a [pv magazine (17 de dezembro de 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) informam que a ANEEL
+- Os dados do cadastro da ANEEL de 3 de outubro de 2026, relatados pelo [Click Petróleo e Gás (4 de outubro de 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), mostram 53,6
+- As afirmações sobre a categoria plug-in ausente vêm de dois artigos da MIT Technology Review Brasil (15 e 20 de maio de 2026), listados em Fontes. Este é um resumo de informações públicas, não aconselhamento jurídico.
+- A MIT Technology Review Brasil (15 de maio de 2026) escreve que não surgiu no Brasil uma categoria simplificada para painéis de varanda ligados diretamente a uma tomada residencial; o artigo de 20 de maio de 2026 diz que o modelo “ainda não conta com uma regulamentação específica”.
+- O PL 5376/2026, apresentado em 15 de setembro de 2026, propõe uma categoria simplificada de microgeração solar residencial para sistemas plug-in e alteraria a Lei 14.300/2022. É uma proposta: em 23 de dezembro de 2026, a página da Câmara o mostrava aguardando relator.
+- Linhagem do marco geral: a Resolução Normativa 482/2012 da ANEEL, depois a Lei 14.300/2022 (6 de janeiro de 2022), regulamentada pela REN 1.059/2023 da ANEEL (7 de fevereiro de 2023). A PromptQuorum não encontrou categoria para kits plug-in no texto da Lei 14.300/2022 que leu.
+- A Lei 14.300/2022 define microgeração como até 75 kW em CA e minigeração como acima de 75 kW, até 5 MW para fontes despacháveis e até 3 MW para fontes não despacháveis.
+- Os dados do cadastro da ANEEL de 3 de outubro de 2026 mostram 53,65 GW de solar distribuída e cerca de 8,95 milhões de unidades consumidoras com créditos, segundo o Click Petróleo e Gás. É geração distribuída geral, não um mercado de varanda plug-in.
+- O Brasil compensa excedentes com créditos, e não com tarifa feed-in, e a PromptQuorum não encontrou nas fontes lidas nenhum programa de subsídio específico para varanda.
+- **A MIT Technology Review Brasil escreve que não surgiu no Brasil uma categoria simplificada para painéis solares de varanda ligados diretamente a uma tomada residencial.** O artigo de 15 de maio de 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-
+- O artigo de 15 de maio acrescenta que, nos apartamentos brasileiros, a rota mais comum continua sendo “sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto”, e não kits de varanda vendidos como um eletrodoméstico. Também observa que a ANEEL abriu e
+- A PromptQuorum não leu nenhum texto brasileiro que proíba kits plug-in, nem algum que lhes dê um processo simplificado. Isso não afirma que conectar um kit seja lícito: quem quiser conectar um deve consultar antes a distribuidora local.
+- Projeto de lei PL 5376/2026: microgeração solar residencial simplificada
+- **O PL 5376/2026 criaria uma categoria “Microgeração Solar Residencial Simplificada” para sistemas fotovoltaicos plug-in de baixa potência em residências e alteraria a Lei 14.300/2022.** A [página da Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativas/2646458), lida em 23 de dezem
+- A PromptQuorum não conseguiu abrir o texto do projeto porque o servidor da Câmara recusou a solicitação; por isso, os detalhes a seguir vêm de um relato secundário, o [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): potência nominal
+- Um projeto de lei pode ser alterado, apensado a outros ou rejeitado. Ele não muda nada nas regras atuais até virar lei e a ANEEL regulamentá-lo, e a página da Câmara não mostrava votação na hora da leitura.
+- O marco sob o qual se enquadraria
+- **A regulação geral da geração distribuída no Brasil segue uma linhagem clara: a Resolução Normativa 482/2012 da ANEEL, depois a Lei 14.300/2022, depois a REN 1.059/2023 da ANEEL.** A RN 482/2012 criou primeiro o sistema de compensação para a geração distribuída, e a [Lei 14.300/2022](https://www.pl
+- Segundo o [Canal Solar (10 de fevereiro de 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), a REN 1.059/2023 da ANEEL (7 de fevereiro de 2023) regulamenta a lei alterando a REN 1.000/2021 nas regras de conexão e faturamento de centrais de micro e minigera
+- No texto da Lei 14.300/2022 que a PromptQuorum leu em 23 de dezembro de 2026, não aparece categoria nem exceção para kits plug-in. Por essa leitura, um kit de varanda se enquadraria nas regras gerais de microgeração, o que combina com a descrição da MIT Technology Review Brasil de uma regulação orga
+- Quanto aos equipamentos, a [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), como reproduzida pelo Normas Brasil, torna compulsória a avaliação da conformidade de módulos fotovoltaicos de 5 Wp ou mais, controladores de carga, baterias e inversores de a
+- O Brasil compensa excedentes com créditos, em vez de pagar uma tarifa feed-in: segundo a [Agência Senado (7 de janeiro de 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), a energia excedente vira créditos com validade de 60 mes
+- **Os dados do cadastro da ANEEL de 3 de outubro de 2026 mostram 53,65 GW de solar distribuída e cerca de 8,95 milhões de unidades consumidoras com créditos, segundo o Click Petróleo e Gás (4 de outubro de 2026).** A mesma reportagem conta 4.656.839 registros e observa que cada registro é um projeto,
+- Esses números descrevem a geração distribuída geral sob a Lei 14.300/2022, cujas modalidades na [página da ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) incluem autoconsumo local e remoto, geração em múltiplas unidades consumidoras e geração compartilhada. Eles não são prova de
+- Não leia os 53,65 GW e os 8,95 milhões de unidades consumidoras como estatísticas de energia solar de varanda: eles descrevem a geração distribuída geral, e as fontes que a PromptQuorum leu não mostram categoria de relatório separada para kits plug-in.
+- A PromptQuorum não leu nenhum texto brasileiro que proíba os kits plug-in de varanda, nem algum que crie uma categoria simplificada para eles. Segundo a MIT Technology Review Brasil (15 e 20 de maio de 2026), o modelo plug-and-play ligado à tomada residencial ainda não conta com regulamentação espec
+- O marco legal brasileiro da micro e minigeração distribuída, datado de 6 de janeiro de 2022. Define microgeração como até 75 kW em CA e minigeração como acima de 75 kW, até 5 MW para fontes despacháveis ou 3 MW para não despacháveis, e se apoia na anterior RN 482/2012 da ANEEL. A REN 1.059/2023 da A
+- Existe um projeto de lei para legalizar a energia solar plug-in no Brasil?
+- O PL 5376/2026, apresentado pelo deputado José Medeiros (PL/MT) em 15 de setembro de 2026, propõe uma categoria “Microgeração Solar Residencial Simplificada” para sistemas plug-in de baixa potência. Segundo a página da Câmara dos Deputados lida em 23 de dezembro de 2026, ele aguardava relator na Com
+- O Brasil paga tarifa feed-in pelo excedente de energia solar?
+- Não nas fontes que a PromptQuorum leu: o sistema brasileiro de geração distribuída compensa excedentes com créditos, que segundo a Agência Senado (7 de janeiro de 2022) valem por 60 meses. A Lei 14.300/2022 introduz gradualmente cobranças de rede sobre a energia compensada para unidades mais novas: 
+- O Brasil tem programa de subsídio para energia solar de varanda?
+- A PromptQuorum não encontrou nenhum nas fontes lidas. O grande mercado brasileiro de geração distribuída, com 53,65 GW nos dados do cadastro da ANEEL de 3 de outubro de 2026, é geral e não específico de varanda. Segundo o Atlas Público, o PL 5376/2026 menciona políticas públicas para famílias de bai
+- A MIT Technology Review Brasil (maio de 2026) liga a adoção mais incipiente à falta de regulamentação específica e acrescenta que a rota mais comum nos apartamentos brasileiros são os sistemas em telhados de condomínios, a geração compartilhada ou o autoconsumo remoto, e não os kits de varanda.
+- O artigo de comparação Portugal/Brasil cobre a situação legal do Brasil ao lado da isenção codificada de Portugal. Esta página aprofunda o Brasil: a linhagem da RN 482/2012 à Lei 14.300/2022 e à REN 1.059/2023, o projeto de lei de 2026 e o contraste entre o grande mercado geral de geração distribuíd
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 de maio de 2026: sem categoria simplificada para painéis de varanda na tomada
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 de maio de 2026: sem regulamentação específica, adoção mais incipiente
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Página da Câmara dos Deputados sobre o PL 5376/2026: autor, situação, comissões
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Relato secundário sobre o conteúdo do PL 5376/2026 (800 VA, condomínios, prazo da ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Texto primário da Lei 14.300/2022: definições no art. 1º, transição nos arts. 26 e 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Página de registro da ANEEL para centrais de micro e minigeração, atualizada em 9 de junho de 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- Visão geral da ANEEL sobre micro e minigeração distribuída e suas modalidades
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- Notícia da ANEEL de 8 de setembro de 2026 sobre regras de preparação da rede
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 de fevereiro de 2023: o que a REN 1.059/2023 regulamenta
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 de dezembro de 2026: REN 1.191/2026 da ANEEL e a janela de regularização
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 de dezembro de 2026: ANEEL endurece regras da solar distribuída
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 de outubro de 2026: dados do cadastro da ANEEL de 3 de outubro de 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 de fevereiro de 2026: números de capacidade anteriores
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 de janeiro de 2022: o que a lei faz, créditos com validade de 60 meses
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 sobre avaliação da conformidade de equipamentos fotovoltaicos, como reproduzida pelo Normas Brasil
+- 巴西阳台光伏2027：现状与PL 5376/2026法案
+- 巴西拥有全球规模最大之一的分布式光伏发电市场，但这个市场并不专属于插电式阳台套件。本页是关于这一空白的现状报告：据《麻省理工科技评论》巴西版，直接接入插座的套件目前没有简化类别，2026年9月提交的一项法案提议设立这一类别。
+- 据《麻省理工科技评论》巴西版（2026年5月），巴西尚无针对插座式阳台光伏的简化类别。法案PL 5376/2026提议设立该类别，目前仍处于提案阶段。
+- 希望在葡萄牙与巴西法律对比之外了解巴西情况的阳台光伏购买者和市场观察者
+- **《麻省理工科技评论》巴西版在2026年5月写道，巴西没有针对插电式阳台光伏套件的简化类别。PromptQuorum于2026年12月23日读取到，法案PL 5376/2026提议设立该类别，众议院页面显示其正等待指定报告人。**
+- PromptQuorum没有读取到禁止插电式阳台套件的巴西条文，也没有读取到为其设立简化类别的条文。《麻省理工科技评论》巴西版（2026年5月15日和20日）称，接入插座的即插即用模式没有专门规定，因此其普及程度比国际市场“mais incipiente”（更不成熟）。法案PL 5376/2026提议设立简化类别，但它不是法律。巴西整体分布式发电市场规模很大，ANEEL登记数据（截至2026年10月3日）为53.65 GW，但这一数字并非阳台专用。本文不构成法律意见。
+- 《麻省理工科技评论》巴西版（2026年5月15日）：对于接入家用插座的阳台面板，“não surgiu até agora uma categoria simplificada”；其5月20日的文章称普及程度比国际市场“mais incipiente”
+- 法案PL 5376/2026（José Medeiros，PL/MT）于2026年9月15日提交，提议设立“Microgeração Solar Residencial Simplificada”；2026年12月23日众议院页面显示其等待指定报告人
+- 一般框架：ANEEL的RN 482/2012，其后是Lei 14.300/2022（微型发电最高交流75 kW；小型发电超过75 kW，可调度电源最高5 MW，不可调度电源最高3 MW），由ANEEL的REN 1.059/2023实施
+- ANEEL登记数据（截至2026年10月3日）：分布式光伏53.65 GW，约895万个用电单元获得抵扣额度，来自Click Petróleo e Gás；属一般分布式发电，并非阳台专用
+- 巴西以抵扣额度补偿余电，而非支付上网电价；PromptQuorum读取的资料中没有阳台专用补贴计划
+- **2026年12月23日，PromptQuorum读取了法案PL 5376/2026的[众议院页面](https://www.camara.leg.br/propostas-legislativas/2646458)，该法案提议为家庭低功率插电式光伏系统设立简化类别。这是提案，不是法律。** 据该页面，议员José Medeiros（PL/MT）于2026年9月15日提交，法案正等待在工业、商业与服务委员会指定报告人（[Câmara dos Deputados：PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/264
+- 监管机构方面，[Canal Solar（2026年12月15日）](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/)和[pv magazine（2026年12月17日）](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/)报道，ANEEL于2026年12月15日发布了规范决议1.191/2026（Resolução Normativa 1.191/20
+- [Click Petróleo e Gás（2026年10月4日）](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)转述的ANEEL登记数据（截至2026年10月3日）显示，分布式光伏为53.65 GW，分布式发电登记约466万条，获得抵扣额度的用电单元约895万个。[Canal Solar（2026年2
+- 关于缺少插头类别的表述，来自来源中列出的《麻省理工科技评论》巴西版两篇文章（2026年5月15日和20日）。本文是公开信息摘要，不构成法律意见。
+- 《麻省理工科技评论》巴西版（2026年5月15日）写道，巴西尚未出现针对直接接入家用插座的阳台面板的简化类别；其2026年5月20日的文章称该模式“ainda não conta com uma regulamentação específica”。
+- 2026年9月15日提交的法案PL 5376/2026提议为插电式系统设立住宅光伏微型发电简化类别，并将修订Lei 14.300/2022。这是提案：2026年12月23日众议院页面显示其等待指定报告人。
+- 一般框架的脉络：ANEEL的规范决议482/2012，其后是Lei 14.300/2022（2022年1月6日），由ANEEL的REN 1.059/2023（2023年2月7日）实施。PromptQuorum读取的Lei 14.300/2022文本中没有插电套件类别。
+- Lei 14.300/2022将微型发电定义为交流75 kW以内，将小型发电定义为超过75 kW，可调度电源最高5 MW，不可调度电源最高3 MW。
+- ANEEL登记数据（截至2026年10月3日）显示分布式光伏53.65 GW，约895万个用电单元获得抵扣额度（Click Petróleo e Gás）。这是一般分布式发电，并非阳台插电式市场。
+- 巴西以额度补偿余电，而非上网电价；PromptQuorum读取的资料中没有阳台专用补贴计划。
+- **《麻省理工科技评论》巴西版写道，巴西尚未出现针对直接接入家用插座的阳台光伏面板的简化类别。** 其2026年5月15日的文章（[O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)）称，尽管巴西有广泛的分布式发电市场，但监管“segue organizada em torno da micro e da minigeração distribuída prevista na Lei 14.300”，由ANEEL实施，并称“no Brasil, o
+- 5月15日的文章补充说，巴西公寓中更常见的途径仍是“sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto”，而不是像家电一样销售的阳台套件。文章还指出，ANEEL在2026年就余电处理和计量现代化开展了意见征集，并称这些讨论为更小型、更数字化的住宅方案铺路。
+- PromptQuorum没有读取到禁止插头套件的巴西条文，也没有读取到赋予其简化流程的条文。这并不表示接入套件合法：想要接入的读者应先询问当地配电公司。
+- 法案PL 5376/2026：住宅光伏简化微型发电
+- **法案PL 5376/2026将为家庭低功率插电式光伏系统设立“Microgeração Solar Residencial Simplificada”类别，并修订Lei 14.300/2022。** 2026年12月23日读取的[众议院页面](https://www.camara.leg.br/propostas-legislativas/2646458)显示，提案人为José Medeiros（PL/MT），提交日期为2026年9月15日，状态为“Aguardando Designação de Relator(a) na Comissão de Indústria, Comércio 
+- 由于众议院服务器拒绝了请求，PromptQuorum未能打开法案正文，因此以下细节来自二手报道[Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495)：每个用电单元在逆变器或微型逆变器处的额定输出上限为800 VA；设备须经认证并符合Inmetro和ANEEL要求；采用简化的、最好是电子化的通知与登记程序；除非影响安全、结构或外立面，不得在共有产权建筑的专有区域一概禁止；并由ANEEL在公布后180天内制定实施规则。
+- 法案可能被修改、与其他法案合并或被否决。在成为法律并由ANEEL制定实施规则之前，现行规则不会改变；读取时，众议院页面未显示任何表决。
+- **巴西分布式发电的一般监管遵循一条清晰的脉络：ANEEL的规范决议482/2012、Lei 14.300/2022，以及ANEEL的REN 1.059/2023。** RN 482/2012首先建立了分布式发电的补偿制度，[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)（2022年1月6日签署，2022年1月7日刊于官方公报）赋予其法律依据。该法第1条将微型发电定义为装机容量在交流75 kW以内的电站，将小型发电定义为超过75 kW，可调度电源最高5 MW，不可
+- 据[Canal Solar（2023年2月10日）](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/)，ANEEL的REN 1.059/2023（2023年2月7日）通过修订REN 1.000/2021中关于微型和小型发电并网、计费及补偿制度的规则来实施该法。[ANEEL登记页面](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-miniger
+- 在PromptQuorum于2026年12月23日读取的Lei 14.300/2022文本中，没有出现针对插头套件的类别或例外。按这一读取，阳台套件属于微型发电的一般规则，这与《麻省理工科技评论》巴西版所称监管围绕Lei 14.300组织的说法一致。
+- 设备方面，Normas Brasil刊载的[Inmetro第140/2022号规定](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)将合格评定列为强制，适用于5 Wp及以上的光伏组件、充电控制器、电池以及75 kW以内（含微型逆变器）的逆变器，并称分布式微型发电设备须符合该规定。PromptQuorum没有读取其如何适用于进口套件。
+- 巴西以额度补偿余电，而非支付上网电价：据[Agência Senado（2022年1月7日）](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia)，余电转为额度，有效期60个月。Lei 14.300/2022第27条规定，对不属于第26条过渡安排的单元，补偿电量所负担的电网成本比例为2026年起60%、2027年起75%、2028年起90%，2029年起适用第17条规则。第26条使该法公布时已存在或在12个月内提出申请的
+- **ANEEL登记数据（截至2026年10月3日）显示，分布式光伏为53.65 GW，约895万个用电单元获得抵扣额度（Click Petróleo e Gás，2026年10月4日）。** 同一报道统计了4,656,839条登记，并指出一条登记是一个项目而非一户家庭。[Canal Solar（2026年2月13日）](https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/)曾报道略高于44 GW。
+- 这些数字描述的是Lei 14.300/2022下的一般分布式发电，其方式见[ANEEL页面](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida)，包括同址自用、异地自用、多用电单元发电和共享发电。它们不是插电式阳台市场或计划的证据。PromptQuorum读取的资料中没有阳台光伏专用的补贴或推广计划。
+- 请不要把53.65 GW和约895万个用电单元当作阳台光伏专用统计：它们描述的是一般分布式发电，PromptQuorum读取的资料并未显示插头套件有单独的申报类别。
+- PromptQuorum没有读取到禁止插电式阳台套件的巴西条文，也没有读取到设立简化类别的条文。据《麻省理工科技评论》巴西版（2026年5月15日和20日），接入家用插座的即插即用模式没有专门规定，普及程度比国际市场更不成熟。打算接入套件的读者应先询问当地配电公司。本文不构成法律意见。
+- 这是巴西2022年1月6日关于微型和小型分布式发电的法律框架。它将微型发电定义为交流75 kW以内，将小型发电定义为超过75 kW，可调度电源最高5 MW，其他最高3 MW，并建立在ANEEL此前的RN 482/2012之上。由ANEEL的REN 1.059/2023实施。
+- 议员José Medeiros（PL/MT）于2026年9月15日提交的法案PL 5376/2026提议为低功率插电式系统设立“Microgeração Solar Residencial Simplificada”类别。据2026年12月23日读取的众议院页面，它正等待在工业、商业与服务委员会指定报告人。这是提案，不是法律。
+- 在PromptQuorum读取的资料中不会：巴西的分布式发电制度以额度补偿余电，据Agência Senado（2022年1月7日），额度有效期60个月。Lei 14.300/2022对较新的单元逐步对补偿电量征收电网成本（依第27条，2026年60%，2027年75%）。
+- PromptQuorum读取的资料中没有发现。巴西规模庞大的分布式发电市场在ANEEL登记数据（截至2026年10月3日）中为53.65 GW，是一般市场而非阳台专用。据Atlas Público，法案PL 5376/2026提到针对低收入家庭的融资或补贴购买等公共政策，但它不是法律。
+- 《麻省理工科技评论》巴西版（2026年5月）把普及程度较不成熟与缺少专门规定联系起来，并补充说巴西公寓中更常见的途径是公共屋顶系统、共享发电或异地自用，而不是阳台套件。
+- 葡萄牙与巴西对比文章把巴西的法律状况与葡萄牙的法定例外放在一起讨论。本页深入巴西：从RN 482/2012到Lei 14.300/2022和REN 1.059/2023的规则脉络、2026年的法案，以及庞大的一般分布式发电市场与《麻省理工科技评论》巴西版认为尚无简化规则的类别之间的区别。
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- 《麻省理工科技评论》巴西版，2026年5月15日：插电式阳台面板没有简化类别
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- 《麻省理工科技评论》巴西版，2026年5月20日：没有专门规定，普及较不成熟
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- 法案PL 5376/2026的众议院页面：提案人、状态、委员会
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- 关于PL 5376/2026内容的二手报道（800 VA、共有产权建筑、ANEEL期限）
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Lei 14.300/2022原文：第1条定义，第26条和第27条过渡安排
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEEL微型和小型发电站登记页面，2026年6月9日更新
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- 2026年9月8日ANEEL新闻：电网准备规则提案
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar，2023年2月10日：REN 1.059/2023实施的内容
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar，2026年12月15日：ANEEL的REN 1.191/2026与整改窗口
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine，2026年12月17日：ANEEL收紧分布式光伏规则
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás，2026年10月4日：ANEEL登记数据（截至2026年10月3日）
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar，2026年2月13日：此前的装机数字
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado，2022年1月7日：法律内容，额度有效期60个月
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- 关于光伏设备合格评定的Inmetro第140/2022号规定（Normas Brasil刊载）
+
+## 2026-12-24 (vs origin/main)
+- Balcony Solar in Brazil 2027: Status and Bill PL 5376/2026
+- Brazil has one of the world's largest distributed-generation solar markets, but that market is not specific to plug-in balcony kits. This page is a status report on that gap: according to MIT Technology Review Brasil, no simplified category exists yet for kits plugged directly into an outlet, and a 
+- MIT Technology Review Brasil (May 2026): no simplified plug-in balcony solar category in Brazil. Bill PL 5376/2026 proposes one; Lei 14.300/2022 context.
+- **MIT Technology Review Brasil said in May 2026 that Brazil has no simplified category for plug-in balcony solar kits. PromptQuorum read on 23 December 2026 that bill PL 5376/2026 proposes one; the Câmara page showed it awaiting a rapporteur.**
+- PromptQuorum read no Brazilian text that bans plug-in balcony kits, and none that creates a simplified category for them. MIT Technology Review Brasil (15 and 20 May 2026) says the plug-and-play model connected to an outlet has no specific regulation, which makes adoption “more incipient” than in in
+- MIT Technology Review Brasil (15 May 2026): “não surgiu até agora uma categoria simplificada” for balcony panels plugged into a household outlet; its 20 May 2026 article calls adoption “mais incipiente” than in international markets
+- Bill PL 5376/2026 (José Medeiros, PL/MT), presented 15 September 2026, proposes a “Microgeração Solar Residencial Simplificada”; the Câmara page showed it awaiting a rapporteur on 23 December 2026
+- General framework: ANEEL's RN 482/2012, then Lei 14.300/2022 (microgeneration up to 75 kW AC; minigeneration above 75 kW up to 5 MW dispatchable or 3 MW non-dispatchable), regulated by ANEEL's REN 1.059/2023
+- ANEEL registry data dated 3 October 2026: 53.65 GW of distributed solar and about 8.95 million consumer units receiving credits, per Click Petróleo e Gás: general distributed generation, not balcony-specific
+- Brazil credits surplus energy under a compensation system rather than paying a feed-in tariff; PromptQuorum found no balcony-specific subsidy program in the sources it read
+- Proposed Bill PL 5376/2026
+- Latest Developments: Bill, Regulation and Figures
+- **On 23 December 2026 PromptQuorum read the Câmara dos Deputados page for bill PL 5376/2026, which proposes a simplified category for low-power plug-in solar systems in homes. It is a proposal, not law.** According to that page, deputy José Medeiros (PL/MT) presented it on 15 September 2026, and it 
+- On the regulator's side, [Canal Solar (15 December 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) and [pv magazine (17 December 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) report that ANEEL published Res
+- ANEEL registry data dated 3 October 2026, reported by [Click Petróleo e Gás (4 October 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), show 53.65 GW of distributed solar
+- The statements on the missing plug-in category come from two MIT Technology Review Brasil articles (15 and 20 May 2026), listed under Sources. This is a summary of public information, not legal advice.
+- MIT Technology Review Brasil (15 May 2026) writes that no simplified category has emerged in Brazil for balcony panels plugged directly into a household outlet; its 20 May 2026 article says the model “ainda não conta com uma regulamentação específica”.
+- Bill PL 5376/2026, presented on 15 September 2026, proposes a simplified residential solar microgeneration category for plug-in systems and would amend Lei 14.300/2022. It is a proposal: on 23 December 2026 the Câmara page showed it awaiting a rapporteur.
+- Lineage of the general framework: ANEEL's Resolução Normativa 482/2012, then Lei 14.300/2022 (6 January 2022), regulated by ANEEL's REN 1.059/2023 (7 February 2023). PromptQuorum found no plug-in-kit category in the text of Lei 14.300/2022 it read.
+- Lei 14.300/2022 defines microgeneration as up to 75 kW AC and minigeneration as above 75 kW, up to 5 MW for dispatchable sources and up to 3 MW for non-dispatchable ones.
+- ANEEL registry data dated 3 October 2026 show 53.65 GW of distributed solar and about 8.95 million consumer units receiving credits, per Click Petróleo e Gás. This is general distributed generation, not a balcony-plug-in market.
+- Brazil compensates surplus energy with credits rather than a feed-in tariff, and PromptQuorum found no balcony-specific subsidy program in the sources it read.
+- **MIT Technology Review Brasil writes that no simplified category has emerged in Brazil for balcony solar panels plugged directly into a household outlet.** Its article of 15 May 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)) says that, al
+- The 15 May article adds that the more common route in Brazilian apartments remains “sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto”, not balcony kits sold like an appliance. It also notes that ANEEL opened consultations in 2026 on the treatme
+- PromptQuorum read no Brazilian text that bans plug-in kits and none that gives them a simplified process. That is not a statement that connecting a kit is lawful: a reader who wants to connect one should ask the local distribution company first.
+- Proposed Bill PL 5376/2026: Simplified Residential Solar Microgeneration
+- **Bill PL 5376/2026 would create a “Microgeração Solar Residencial Simplificada” category for low-power plug-in photovoltaic systems in homes and would amend Lei 14.300/2022.** The [Câmara dos Deputados page](https://www.camara.leg.br/propostas-legislativas/2646458), read on 23 December 2026, shows 
+- PromptQuorum could not open the bill text because the Câmara server declined the request, so the following details come from a secondary report, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): a maximum nominal output of 800 VA at 
+- A bill can be amended, merged with other bills or rejected. It changes nothing in the current rules until it becomes law and ANEEL regulates it, and the Câmara page showed no vote when read.
+- **Brazil's general distributed-generation regulation follows a clear lineage: ANEEL's Resolução Normativa 482/2012, then Lei 14.300/2022, then ANEEL's REN 1.059/2023.** RN 482/2012 first created the compensation system for distributed generation, and [Lei 14.300/2022](https://www.planalto.gov.br/cci
+- According to [Canal Solar (10 February 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), ANEEL's REN 1.059/2023 (7 February 2023) regulates the law by amending REN 1.000/2021 on connection and billing rules for micro and mini plants and on the compensation
+- In the text of Lei 14.300/2022 that PromptQuorum read on 23 December 2026, no category or exemption for plug-in kits appears. On that reading, a balcony kit would fall under the general microgeneration rules, which fits MIT Technology Review Brasil's description of regulation organized around Lei 14
+- For equipment, [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), as reproduced by Normas Brasil, makes conformity assessment compulsory for PV modules of 5 Wp or more, charge controllers, batteries and inverters up to 75 kW, including microinverters, a
+- Brazil credits surplus energy instead of paying a feed-in tariff: according to [Agência Senado (7 January 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), surplus energy becomes credits valid for 60 months. Art. 27 of Lei 14.30
+- **ANEEL registry data dated 3 October 2026 show 53.65 GW of distributed solar and about 8.95 million consumer units receiving credits, according to Click Petróleo e Gás (4 October 2026).** The same report counts 4,656,839 registry records and notes that each record is a project, not a household. [Ca
+- These figures describe general distributed generation under Lei 14.300/2022, whose modalities on [ANEEL's page](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) include local and remote self-consumption, generation across several consumer units and shared generation. They are not evidenc
+- Do not read the 53.65 GW and 8.95 million consumer-unit figures as balcony-solar statistics: they describe general distributed generation, and the sources PromptQuorum read show no separate reporting category for plug-in kits.
+- PromptQuorum read no Brazilian text that bans plug-in balcony kits, and none that creates a simplified category for them. MIT Technology Review Brasil (15 and 20 May 2026) says the plug-and-play model connected to a household outlet has no specific regulation, which makes adoption more incipient tha
+- Brazil's legal framework for micro and mini distributed generation, dated 6 January 2022. It defines microgeneration as up to 75 kW AC and minigeneration as above 75 kW, up to 5 MW for dispatchable sources or 3 MW for non-dispatchable ones, and builds on ANEEL's earlier RN 482/2012. ANEEL's REN 1.05
+- Is there a bill to legalize plug-in solar in Brazil?
+- Bill PL 5376/2026, presented by deputy José Medeiros (PL/MT) on 15 September 2026, proposes a “Microgeração Solar Residencial Simplificada” category for low-power plug-in systems. According to the Câmara dos Deputados page read on 23 December 2026, it awaited a rapporteur in the Committee on Industr
+- Does Brazil pay a feed-in tariff for surplus solar power?
+- Not in the sources PromptQuorum read: Brazil's distributed-generation system credits surplus energy, which according to Agência Senado (7 January 2022) stays valid for 60 months. Lei 14.300/2022 phases in grid-cost charges on compensated energy for newer units, 60% in 2026 and 75% in 2027 under Art.
+- PromptQuorum found none in the sources it read. Brazil's large distributed-generation market, with 53.65 GW in ANEEL registry data dated 3 October 2026, is general and not balcony-specific. According to Atlas Público, bill PL 5376/2026 mentions public policies for low-income households, such as fina
+- MIT Technology Review Brasil (May 2026) links the more incipient adoption to the lack of specific regulation, and adds that the more common route in Brazilian apartments is condominium rooftop systems, shared generation or remote self-consumption, not balcony kits.
+- The Portugal/Brazil comparison article covers Brazil's legal status next to Portugal's codified exemption. This page goes deeper on Brazil: the regulatory lineage from RN 482/2012 to Lei 14.300/2022 and REN 1.059/2023, the 2026 bill, and the contrast between the large general distributed-generation 
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 May 2026: no simplified category for plug-in balcony panels
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 May 2026: no specific regulation, adoption more incipient
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Câmara dos Deputados page for bill PL 5376/2026: author, status, committees
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Secondary report on the content of PL 5376/2026 (800 VA, condominiums, ANEEL deadline)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Primary text of Lei 14.300/2022: definitions in Art. 1, transition in Arts. 26 and 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEEL registration page for micro and mini plants, page date 9 June 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEEL overview of micro and mini distributed generation and its modalities
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- ANEEL news of 8 September 2026 on grid-preparation rules
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 February 2023: what REN 1.059/2023 regulates
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 December 2026: ANEEL REN 1.191/2026 and the regularization window
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 December 2026: ANEEL tightens distributed solar rules
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 October 2026: ANEEL registry data of 3 October 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 February 2026: earlier capacity figures
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 January 2022: what the law does, credits valid for 60 months
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Inmetro Portaria 140/2022 on PV equipment conformity assessment, as reproduced by Normas Brasil
+- Balkonkraftwerke in Brasilien 2027: Status, PL 5376/2026
+- Brasilien hat einen der größten Märkte für dezentrale Solarstromerzeugung, doch dieser Markt ist nicht auf steckerfertige Balkonkraftwerke ausgerichtet. Diese Seite ist ein Statusbericht zu dieser Lücke: Laut MIT Technology Review Brasil gibt es für direkt an die Steckdose angeschlossene Sets noch k
+- Brasilien: Gutschriften statt Einspeisevergütung. Balkonkraftwerke ohne Sonderregel (MIT Technology Review Brasil, Mai 2026); PL 5376/2026 schlägt sie vor.
+- **MIT Technology Review Brasil schrieb im Mai 2026, dass Brasilien keine vereinfachte Kategorie für steckerfertige Balkonkraftwerke kennt. PromptQuorum las am 23. Dezember 2026, dass der Gesetzentwurf PL 5376/2026 eine solche vorschlägt; laut Seite der Câmara wartete er auf einen Berichterstatter.**
+- PromptQuorum las keinen brasilianischen Text, der steckerfertige Balkonkraftwerke verbietet, und keinen, der eine vereinfachte Kategorie für sie schafft. Laut MIT Technology Review Brasil (15. und 20. Mai 2026) hat das an die Steckdose angeschlossene Plug-and-play-Modell keine spezifische Regelung, 
+- MIT Technology Review Brasil (15. Mai 2026): „não surgiu até agora uma categoria simplificada“ für Balkonmodule an der Haushaltssteckdose; der Artikel vom 20. Mai 2026 sagt, die Verbreitung sei „mais incipiente“ (unausgereifter) als in internationalen Märkten
+- Der Gesetzentwurf PL 5376/2026 (José Medeiros, PL/MT), eingebracht am 15. September 2026, schlägt eine „Microgeração Solar Residencial Simplificada“ vor; die Seite der Câmara zeigte ihn am 23. Dezember 2026 als wartend auf einen Berichterstatter
+- Allgemeiner Rahmen: RN 482/2012 der ANEEL, dann Lei 14.300/2022 (Mikroerzeugung bis 75 kW AC; Mini-Erzeugung über 75 kW bis 5 MW bei regelbaren, bis 3 MW bei nicht regelbaren Quellen), geregelt durch die REN 1.059/2023 der ANEEL
+- ANEEL-Registerdaten vom 3. Oktober 2026: 53,65 GW verteilte Solarleistung und rund 8,95 Mio. Verbrauchseinheiten mit Gutschriften, laut Click Petróleo e Gás: allgemeine dezentrale Erzeugung, nicht balkonspezifisch
+- Brasilien schreibt überschüssige Energie als Gutschrift gut, statt eine Einspeisevergütung zu zahlen; PromptQuorum fand in den gelesenen Quellen kein balkonspezifisches Förderprogramm
+- Gesetzentwurf PL 5376/2026
+- Neueste Entwicklungen: Gesetzentwurf, Regulierung und Zahlen
+- **Am 23. Dezember 2026 las PromptQuorum die Seite der Câmara dos Deputados zum Gesetzentwurf PL 5376/2026, der eine vereinfachte Kategorie für steckerfertige Solarsysteme mit geringer Leistung in Wohnungen vorschlägt. Es ist ein Vorschlag, kein Gesetz.** Laut dieser Seite brachte ihn der Abgeordnete
+- Auf Seiten der Regulierungsbehörde berichten [Canal Solar (15. Dezember 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) und [pv magazine (17. Dezember 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/), dass die
+- ANEEL-Registerdaten vom 3. Oktober 2026, berichtet von [Click Petróleo e Gás (4. Oktober 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), zeigen 53,65 GW verteilte Solarl
+- Die Aussagen zur fehlenden Stecker-Kategorie stammen aus zwei Artikeln von MIT Technology Review Brasil (15. und 20. Mai 2026), die unter Quellen aufgeführt sind. Dies ist eine Zusammenfassung öffentlicher Informationen und keine Rechtsberatung.
+- MIT Technology Review Brasil (15. Mai 2026) schreibt, in Brasilien sei bisher keine vereinfachte Kategorie für Balkonmodule entstanden, die direkt an die Haushaltssteckdose angeschlossen werden; der Artikel vom 20. Mai 2026 sagt, das Modell „ainda não conta com uma regulamentação específica“.
+- Der Gesetzentwurf PL 5376/2026, eingebracht am 15. September 2026, schlägt eine vereinfachte Kategorie für Solar-Mikroerzeugung in Wohnungen vor und würde die Lei 14.300/2022 ändern. Er ist ein Vorschlag: Am 23. Dezember 2026 zeigte die Seite der Câmara, dass er auf einen Berichterstatter wartete.
+- Entwicklungslinie des allgemeinen Rahmens: Resolução Normativa 482/2012 der ANEEL, dann Lei 14.300/2022 (6. Januar 2022), geregelt durch die REN 1.059/2023 der ANEEL (7. Februar 2023). PromptQuorum fand im gelesenen Text der Lei 14.300/2022 keine Kategorie für Stecker-Sets.
+- Die Lei 14.300/2022 definiert Mikroerzeugung als bis 75 kW AC und Mini-Erzeugung als über 75 kW, bis 5 MW bei regelbaren und bis 3 MW bei nicht regelbaren Quellen.
+- ANEEL-Registerdaten vom 3. Oktober 2026 zeigen 53,65 GW verteilte Solarleistung und rund 8,95 Mio. Verbrauchseinheiten mit Gutschriften, laut Click Petróleo e Gás. Das ist allgemeine dezentrale Erzeugung, kein Markt für Balkonkraftwerke.
+- Brasilien vergütet überschüssige Energie mit Gutschriften statt mit einer Einspeisevergütung, und PromptQuorum fand in den gelesenen Quellen kein balkonspezifisches Förderprogramm.
+- **MIT Technology Review Brasil schreibt, in Brasilien sei bisher keine vereinfachte Kategorie für Balkon-Solarmodule entstanden, die direkt an die Haushaltssteckdose angeschlossen werden.** Der Artikel vom 15. Mai 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br
+- Der Artikel vom 15. Mai ergänzt, in brasilianischen Wohnungen bleibe der übliche Weg „sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto“, nicht Balkon-Sets, die wie ein Haushaltsgerät verkauft werden. Er erwähnt auch, dass die ANEEL 2026 Konsult
+- PromptQuorum las keinen brasilianischen Text, der Stecker-Sets verbietet, und keinen, der ihnen ein vereinfachtes Verfahren gibt. Das ist keine Aussage, dass der Anschluss eines Sets rechtmäßig ist: Wer eines anschließen möchte, sollte zuerst den örtlichen Verteilnetzbetreiber fragen.
+- Gesetzentwurf PL 5376/2026: Vereinfachte Solar-Mikroerzeugung für Wohnungen
+- **Der Gesetzentwurf PL 5376/2026 würde eine Kategorie „Microgeração Solar Residencial Simplificada“ für steckerfertige Photovoltaiksysteme mit geringer Leistung in Wohnungen schaffen und die Lei 14.300/2022 ändern.** Die [Seite der Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativ
+- PromptQuorum konnte den Gesetzestext nicht öffnen, weil der Server der Câmara die Anfrage ablehnte; die folgenden Angaben stammen deshalb aus einem Sekundärbericht, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): eine maximale Nenn
+- Ein Gesetzentwurf kann geändert, mit anderen Entwürfen zusammengelegt oder abgelehnt werden. An den geltenden Regeln ändert er nichts, bis er Gesetz wird und die ANEEL ihn regelt; die Seite der Câmara zeigte beim Lesen keine Abstimmung.
+- **Brasiliens allgemeine Regulierung der dezentralen Erzeugung folgt einer klaren Entwicklungslinie: Resolução Normativa 482/2012 der ANEEL, dann Lei 14.300/2022, dann REN 1.059/2023 der ANEEL.** Die RN 482/2012 schuf zuerst das Vergütungssystem für dezentrale Erzeugung, und die [Lei 14.300/2022](htt
+- Laut [Canal Solar (10. Februar 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/) regelt die REN 1.059/2023 der ANEEL (7. Februar 2023) das Gesetz, indem sie die REN 1.000/2021 zu Anschluss- und Abrechnungsregeln für Mikro- und Minianlagen sowie zum Vergütun
+- Im Text der Lei 14.300/2022, den PromptQuorum am 23. Dezember 2026 las, findet sich keine Kategorie und keine Ausnahme für Stecker-Sets. Nach dieser Lesart würde ein Balkon-Set unter die allgemeinen Regeln der Mikroerzeugung fallen, was zur Beschreibung von MIT Technology Review Brasil passt, die Re
+- Für Geräte macht die [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), wiedergegeben von Normas Brasil, die Konformitätsbewertung verpflichtend für PV-Module ab 5 Wp, Laderegler, Batterien und Wechselrichter bis 75 kW, einschließlich Mikrowechselrichte
+- Brasilien schreibt überschüssige Energie gut, statt eine Einspeisevergütung zu zahlen: Laut [Agência Senado (7. Januar 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia) werden Überschüsse zu Gutschriften, die 60 Monate gültig sin
+- **ANEEL-Registerdaten vom 3. Oktober 2026 zeigen 53,65 GW verteilte Solarleistung und rund 8,95 Mio. Verbrauchseinheiten mit Gutschriften, laut Click Petróleo e Gás (4. Oktober 2026).** Derselbe Bericht zählt 4.656.839 Registereinträge und merkt an, dass jeder Eintrag ein Projekt ist, kein Haushalt.
+- Diese Zahlen beschreiben die allgemeine dezentrale Erzeugung unter der Lei 14.300/2022, zu deren Modalitäten laut [Seite der ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) lokaler und entfernter Eigenverbrauch, Erzeugung über mehrere Verbrauchseinheiten und gemeinsame Erzeugung 
+- Lesen Sie die Zahlen von 53,65 GW und 8,95 Mio. Verbrauchseinheiten nicht als Balkonkraftwerk-Statistik: Sie beschreiben die allgemeine dezentrale Erzeugung, und die von PromptQuorum gelesenen Quellen zeigen keine eigene Berichtskategorie für Stecker-Sets.
+- PromptQuorum las keinen brasilianischen Text, der steckerfertige Balkonkraftwerke verbietet, und keinen, der eine vereinfachte Kategorie für sie schafft. Laut MIT Technology Review Brasil (15. und 20. Mai 2026) hat das an die Haushaltssteckdose angeschlossene Plug-and-play-Modell keine spezifische R
+- Was ist die Lei 14.300/2022?
+- Brasiliens Rechtsrahmen für Mikro- und Mini-Erzeugung, datiert auf den 6. Januar 2022. Sie definiert Mikroerzeugung als bis 75 kW AC und Mini-Erzeugung als über 75 kW, bis 5 MW bei regelbaren oder bis 3 MW bei nicht regelbaren Quellen, und baut auf der früheren RN 482/2012 der ANEEL auf. Die REN 1.0
+- Gibt es in Brasilien einen Gesetzentwurf zur Legalisierung von Balkonkraftwerken?
+- Der Gesetzentwurf PL 5376/2026, am 15. September 2026 vom Abgeordneten José Medeiros (PL/MT) eingebracht, schlägt eine Kategorie „Microgeração Solar Residencial Simplificada“ für steckerfertige Systeme mit geringer Leistung vor. Laut der am 23. Dezember 2026 gelesenen Seite der Câmara dos Deputados 
+- Gibt es in Brasilien eine Einspeisevergütung für überschüssigen Solarstrom?
+- Nicht in den Quellen, die PromptQuorum las: Brasiliens System der dezentralen Erzeugung schreibt Überschüsse als Gutschrift gut, die laut Agência Senado (7. Januar 2022) 60 Monate gültig bleibt. Die Lei 14.300/2022 führt für neuere Einheiten schrittweise Netzkostenanteile auf kompensierte Energie ei
+- PromptQuorum fand in den gelesenen Quellen keines. Brasiliens großer Markt für dezentrale Erzeugung mit 53,65 GW in ANEEL-Registerdaten vom 3. Oktober 2026 ist allgemein und nicht balkonspezifisch. Laut Atlas Público erwähnt der Gesetzentwurf PL 5376/2026 öffentliche Maßnahmen für einkommensschwache
+- MIT Technology Review Brasil (Mai 2026) führt die „mais incipiente“ Verbreitung auf das Fehlen einer spezifischen Regelung zurück und ergänzt, dass in brasilianischen Wohnungen der übliche Weg Dachanlagen von Eigentümergemeinschaften, gemeinsame Erzeugung oder entfernter Eigenverbrauch sei, nicht Ba
+- Der Portugal/Brasilien-Vergleichsartikel behandelt Brasiliens rechtlichen Status neben Portugals kodifizierter Ausnahmeregelung. Diese Seite geht bei Brasilien tiefer: die Entwicklungslinie von RN 482/2012 über Lei 14.300/2022 zur REN 1.059/2023, der Gesetzentwurf von 2026 und der Kontrast zwischen 
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15. Mai 2026: keine vereinfachte Kategorie für Balkonmodule mit Steckdosenanschluss
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20. Mai 2026: keine spezifische Regelung, Verbreitung „mais incipiente“
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Seite der Câmara dos Deputados zum Gesetzentwurf PL 5376/2026: Autor, Status, Ausschüsse
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Sekundärbericht zum Inhalt von PL 5376/2026 (800 VA, Eigentümergemeinschaften, ANEEL-Frist)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Originaltext der Lei 14.300/2022: Definitionen in Art. 1, Übergang in Art. 26 und 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Registrierungsseite der ANEEL für Mikro- und Minianlagen, aktualisiert am 9. Juni 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEEL-Überblick zur Mikro- und Mini-Erzeugung und ihren Modalitäten
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- ANEEL-Meldung vom 8. September 2026 zu Netzvorbereitungsregeln
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10. Februar 2023: was die REN 1.059/2023 regelt
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15. Dezember 2026: REN 1.191/2026 der ANEEL und das Regularisierungsfenster
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17. Dezember 2026: ANEEL verschärft Regeln für verteilte Solaranlagen
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4. Oktober 2026: ANEEL-Registerdaten vom 3. Oktober 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13. Februar 2026: frühere Kapazitätszahlen
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7. Januar 2022: was das Gesetz regelt, Gutschriften 60 Monate gültig
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 zur Konformitätsbewertung von PV-Geräten, wiedergegeben von Normas Brasil
+- Solar de balcón en Brasil 2027: estado y PL 5376/2026
+- Brasil tiene uno de los mercados de generación distribuida solar más grandes del mundo, pero ese mercado no es específico de los kits de balcón enchufables. Esta página es un informe de estado sobre esa brecha: según MIT Technology Review Brasil, todavía no existe una categoría simplificada para los
+- Brasil: sin categoría simplificada para solar de balcón, según MIT Technology Review Brasil (mayo de 2026). El proyecto PL 5376/2026 propone una.
+- **MIT Technology Review Brasil escribió en mayo de 2026 que Brasil no tiene categoría simplificada para kits solares de balcón enchufables. PromptQuorum leyó el 23 de diciembre de 2026 que el proyecto PL 5376/2026 propone una; la Câmara lo mostraba pendiente de ponente.**
+- PromptQuorum no leyó ningún texto brasileño que prohíba los kits de balcón enchufables, ni ninguno que cree una categoría simplificada para ellos. Según MIT Technology Review Brasil (15 y 20 de mayo de 2026), el modelo plug-and-play conectado a un enchufe no tiene regulación específica, lo que hace 
+- MIT Technology Review Brasil (15 de mayo de 2026): «não surgiu até agora uma categoria simplificada» para paneles de balcón conectados a un enchufe doméstico; su artículo del 20 de mayo de 2026 dice que la adopción es «mais incipiente» (más incipiente) que en mercados internacionales
+- El proyecto PL 5376/2026 (José Medeiros, PL/MT), presentado el 15 de septiembre de 2026, propone una «Microgeração Solar Residencial Simplificada»; la página de la Câmara lo mostraba a la espera de ponente el 23 de diciembre de 2026
+- Marco general: la RN 482/2012 de ANEEL, luego la Lei 14.300/2022 (microgeneración hasta 75 kW CA; minigeneración de más de 75 kW hasta 5 MW en fuentes despachables o 3 MW en no despachables), reglamentada por la REN 1.059/2023 de ANEEL
+- Datos del registro de ANEEL del 3 de octubre de 2026: 53,65 GW de solar distribuida y unos 8,95 millones de unidades consumidoras con créditos, según Click Petróleo e Gás: generación distribuida general, no específica de balcón
+- Brasil compensa los excedentes con créditos en lugar de pagar una tarifa de alimentación (feed-in); PromptQuorum no encontró en las fuentes leídas ningún programa de subsidios específico para balcón
+- Proyecto de ley PL 5376/2026
+- Últimos acontecimientos: proyecto de ley, regulación y cifras
+- **El 23 de diciembre de 2026 PromptQuorum leyó la página de la Câmara dos Deputados sobre el proyecto de ley PL 5376/2026, que propone una categoría simplificada para sistemas solares enchufables de baja potencia en viviendas. Es una propuesta, no una ley.** Según esa página, el diputado José Medeir
+- Por parte del regulador, [Canal Solar (15 de diciembre de 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) y [pv magazine (17 de diciembre de 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) informan de que ANE
+- Los datos del registro de ANEEL del 3 de octubre de 2026, recogidos por [Click Petróleo e Gás (4 de octubre de 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), muestran 5
+- Las afirmaciones sobre la categoría enchufable ausente proceden de dos artículos de MIT Technology Review Brasil (15 y 20 de mayo de 2026), indicados en Fuentes. Es un resumen de información pública, no asesoramiento jurídico.
+- MIT Technology Review Brasil (15 de mayo de 2026) escribe que en Brasil no ha surgido una categoría simplificada para paneles de balcón conectados directamente a un enchufe doméstico; su artículo del 20 de mayo de 2026 dice que el modelo «ainda não conta com uma regulamentação específica».
+- El proyecto PL 5376/2026, presentado el 15 de septiembre de 2026, propone una categoría simplificada de microgeneración solar residencial para sistemas enchufables y modificaría la Lei 14.300/2022. Es una propuesta: el 23 de diciembre de 2026 la página de la Câmara lo mostraba a la espera de ponente
+- Evolución del marco general: la Resolução Normativa 482/2012 de ANEEL, luego la Lei 14.300/2022 (6 de enero de 2022), reglamentada por la REN 1.059/2023 de ANEEL (7 de febrero de 2023). PromptQuorum no encontró ninguna categoría para kits enchufables en el texto de la Lei 14.300/2022 que leyó.
+- La Lei 14.300/2022 define la microgeneración como hasta 75 kW CA y la minigeneración como más de 75 kW, hasta 5 MW en fuentes despachables y hasta 3 MW en no despachables.
+- Los datos del registro de ANEEL del 3 de octubre de 2026 muestran 53,65 GW de solar distribuida y unos 8,95 millones de unidades consumidoras con créditos, según Click Petróleo e Gás. Es generación distribuida general, no un mercado de balcón enchufable.
+- Brasil compensa los excedentes con créditos y no con una tarifa de alimentación, y PromptQuorum no encontró en las fuentes leídas ningún programa de subsidios específico para balcón.
+- **MIT Technology Review Brasil escribe que en Brasil no ha surgido una categoría simplificada para paneles solares de balcón conectados directamente a un enchufe doméstico.** Su artículo del 15 de mayo de 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-va
+- El artículo del 15 de mayo añade que la vía más común en los apartamentos brasileños sigue siendo «sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto», no los kits de balcón vendidos como un electrodoméstico. También señala que ANEEL abrió en 202
+- PromptQuorum no leyó ningún texto brasileño que prohíba los kits enchufables ni ninguno que les dé un proceso simplificado. Eso no significa que conectar un kit sea lícito: quien quiera conectar uno debería preguntar antes a la distribuidora local.
+- Proyecto de ley PL 5376/2026: microgeneración solar residencial simplificada
+- **El proyecto PL 5376/2026 crearía una categoría «Microgeração Solar Residencial Simplificada» para sistemas fotovoltaicos enchufables de baja potencia en viviendas y modificaría la Lei 14.300/2022.** La [página de la Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativas/2646458), l
+- PromptQuorum no pudo abrir el texto del proyecto porque el servidor de la Câmara rechazó la solicitud, así que los detalles siguientes proceden de un informe secundario, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): una potencia 
+- Un proyecto de ley puede enmendarse, fusionarse con otros o rechazarse. No cambia nada de las reglas vigentes hasta que se convierta en ley y ANEEL lo reglamente, y la página de la Câmara no mostraba ninguna votación al leerla.
+- **La regulación general de la generación distribuida en Brasil sigue una evolución clara: la Resolução Normativa 482/2012 de ANEEL, luego la Lei 14.300/2022 y después la REN 1.059/2023 de ANEEL.** La RN 482/2012 creó primero el sistema de compensación para la generación distribuida, y la [Lei 14.300
+- Según [Canal Solar (10 de febrero de 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), la REN 1.059/2023 de ANEEL (7 de febrero de 2023) reglamenta la ley modificando la REN 1.000/2021 en las reglas de conexión y facturación de centrales de micro y minigen
+- En el texto de la Lei 14.300/2022 que PromptQuorum leyó el 23 de diciembre de 2026 no aparece ninguna categoría ni excepción para kits enchufables. Con esa lectura, un kit de balcón caería bajo las reglas generales de microgeneración, lo que concuerda con la descripción de MIT Technology Review Bras
+- En cuanto a los equipos, la [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), tal como la reproduce Normas Brasil, hace obligatoria la evaluación de la conformidad de módulos fotovoltaicos de 5 Wp o más, controladores de carga, baterías e inversores de
+- Brasil compensa los excedentes con créditos en lugar de pagar una tarifa de alimentación: según [Agência Senado (7 de enero de 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), la energía excedente se convierte en créditos válid
+- **Los datos del registro de ANEEL del 3 de octubre de 2026 muestran 53,65 GW de solar distribuida y unos 8,95 millones de unidades consumidoras con créditos, según Click Petróleo e Gás (4 de octubre de 2026).** El mismo informe cuenta 4.656.839 registros y señala que cada registro es un proyecto, no
+- Estas cifras describen la generación distribuida general bajo la Lei 14.300/2022, cuyas modalidades en la [página de ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) incluyen el autoconsumo local y remoto, la generación en varias unidades consumidoras y la generación compartida. N
+- No interpretes los 53,65 GW y los 8,95 millones de unidades consumidoras como estadísticas de energía solar de balcón: describen la generación distribuida general, y las fuentes que leyó PromptQuorum no muestran una categoría de informes separada para kits enchufables.
+- PromptQuorum no leyó ningún texto brasileño que prohíba los kits de balcón enchufables, ni ninguno que cree una categoría simplificada para ellos. Según MIT Technology Review Brasil (15 y 20 de mayo de 2026), el modelo plug-and-play conectado a un enchufe doméstico no tiene regulación específica, lo
+- El marco legal de Brasil para la micro y minigeneración distribuida, fechado el 6 de enero de 2022. Define la microgeneración como hasta 75 kW CA y la minigeneración como más de 75 kW, hasta 5 MW en fuentes despachables o 3 MW en no despachables, y se apoya en la anterior RN 482/2012 de ANEEL. La RE
+- ¿Hay un proyecto de ley para legalizar la energía solar enchufable en Brasil?
+- El proyecto PL 5376/2026, presentado por el diputado José Medeiros (PL/MT) el 15 de septiembre de 2026, propone una categoría «Microgeração Solar Residencial Simplificada» para sistemas enchufables de baja potencia. Según la página de la Câmara dos Deputados leída el 23 de diciembre de 2026, esperab
+- ¿Paga Brasil una tarifa de alimentación por la energía solar excedente?
+- No en las fuentes que leyó PromptQuorum: el sistema de generación distribuida de Brasil compensa los excedentes con créditos, que según Agência Senado (7 de enero de 2022) siguen siendo válidos durante 60 meses. La Lei 14.300/2022 introduce de forma gradual cargos de red sobre la energía compensada 
+- ¿Tiene Brasil un programa de subsidios para la energía solar de balcón?
+- PromptQuorum no encontró ninguno en las fuentes leídas. El gran mercado de generación distribuida de Brasil, con 53,65 GW en datos del registro de ANEEL del 3 de octubre de 2026, es general y no específico de balcón. Según Atlas Público, el proyecto PL 5376/2026 menciona políticas públicas para hoga
+- MIT Technology Review Brasil (mayo de 2026) vincula la adopción más incipiente con la falta de regulación específica y añade que la vía más común en los apartamentos brasileños son los sistemas en tejados de condominios, la generación compartida o el autoconsumo remoto, no los kits de balcón.
+- El artículo de comparación Portugal/Brasil cubre el estado legal de Brasil junto con la exención codificada de Portugal. Esta página profundiza en Brasil: la evolución desde la RN 482/2012 hasta la Lei 14.300/2022 y la REN 1.059/2023, el proyecto de ley de 2026 y el contraste entre el gran mercado g
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 de mayo de 2026: sin categoría simplificada para paneles de balcón enchufables
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 de mayo de 2026: sin regulación específica, adopción más incipiente
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Página de la Câmara dos Deputados sobre el proyecto PL 5376/2026: autor, estado, comisiones
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Informe secundario sobre el contenido del PL 5376/2026 (800 VA, condominios, plazo de ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Texto primario de la Lei 14.300/2022: definiciones en el art. 1, transición en los arts. 26 y 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Página de registro de ANEEL para centrales de micro y minigeneración, actualizada el 9 de junio de 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- Resumen de ANEEL sobre la micro y minigeneración distribuida y sus modalidades
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- Noticia de ANEEL del 8 de septiembre de 2026 sobre reglas de preparación de la red
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 de febrero de 2023: qué reglamenta la REN 1.059/2023
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 de diciembre de 2026: REN 1.191/2026 de ANEEL y la ventana de regularización
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 de diciembre de 2026: ANEEL endurece las reglas de la solar distribuida
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 de octubre de 2026: datos del registro de ANEEL del 3 de octubre de 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 de febrero de 2026: cifras de capacidad anteriores
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 de enero de 2022: qué hace la ley, créditos válidos durante 60 meses
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 sobre evaluación de la conformidad de equipos fotovoltaicos, reproducida por Normas Brasil
+- Le solaire de balcon au Brésil : rapport de situation 2027
+- Solaire de balcon au Brésil 2027 : état et PL 5376/2026
+- Le Brésil possède l'un des plus grands marchés de production solaire distribuée au monde, mais ce marché n'est pas propre aux kits de balcon prêts à brancher. Cette page est un rapport de situation sur cette lacune : selon MIT Technology Review Brasil, il n'existe pas encore de catégorie simplifiée 
+- Brésil : aucune catégorie simplifiée pour le solaire de balcon, selon MIT Technology Review Brasil (mai 2026). Le projet PL 5376/2026 en propose une.
+- **MIT Technology Review Brasil écrivait en mai 2026 que le Brésil n'a pas de catégorie simplifiée pour les kits de balcon prêts à brancher. PromptQuorum a lu le 23 décembre 2026 que le projet PL 5376/2026 en propose une ; la Câmara l'indiquait en attente de rapporteur.**
+- PromptQuorum n'a lu aucun texte brésilien qui interdise les kits de balcon prêts à brancher, ni aucun qui crée une catégorie simplifiée pour eux. Selon MIT Technology Review Brasil (15 et 20 mai 2026), le modèle plug-and-play branché sur une prise n'a pas de réglementation spécifique, ce qui rend so
+- MIT Technology Review Brasil (15 mai 2026) : « não surgiu até agora uma categoria simplificada » pour les panneaux de balcon branchés sur une prise domestique ; son article du 20 mai 2026 dit que l'adoption est « mais incipiente » (plus balbutiante) que sur les marchés internationaux
+- Le projet PL 5376/2026 (José Medeiros, PL/MT), présenté le 15 septembre 2026, propose une « Microgeração Solar Residencial Simplificada » ; la page de la Câmara l'indiquait en attente de rapporteur le 23 décembre 2026
+- Cadre général : la RN 482/2012 de l'ANEEL, puis la Lei 14.300/2022 (microproduction jusqu'à 75 kW en courant alternatif ; miniproduction au-delà de 75 kW jusqu'à 5 MW pour les sources pilotables ou 3 MW pour les non pilotables), encadrée par la REN 1.059/2023 de l'ANEEL
+- Données du registre de l'ANEEL du 3 octobre 2026 : 53,65 GW de solaire distribué et environ 8,95 millions d'unités de consommation recevant des crédits, selon Click Petróleo e Gás : production distribuée générale, pas spécifique au balcon
+- Le Brésil compense les surplus par des crédits plutôt que par un tarif d'achat (feed-in) ; PromptQuorum n'a trouvé aucun programme de subvention propre au balcon dans les sources lues
+- Projet de loi PL 5376/2026
+- Le marché brésilien de la production distribuée n'est pas la même chose
+- Derniers développements : projet de loi, réglementation et chiffres
+- **Le 23 décembre 2026, PromptQuorum a lu la page de la Câmara dos Deputados consacrée au projet de loi PL 5376/2026, qui propose une catégorie simplifiée pour les systèmes solaires prêts à brancher de faible puissance dans les logements. C'est une proposition, pas une loi.** Selon cette page, le dép
+- Côté régulateur, [Canal Solar (15 décembre 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) et [pv magazine (17 décembre 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) rapportent que l'ANEEL a publié la Resol
+- Les données du registre de l'ANEEL du 3 octobre 2026, rapportées par [Click Petróleo e Gás (4 octobre 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), indiquent 53,65 GW 
+- Les affirmations sur l'absence de catégorie prête à brancher proviennent de deux articles de MIT Technology Review Brasil (15 et 20 mai 2026), listés sous Sources. Ceci est un résumé d'informations publiques, pas un conseil juridique.
+- MIT Technology Review Brasil (15 mai 2026) écrit qu'aucune catégorie simplifiée n'est apparue au Brésil pour les panneaux de balcon branchés directement sur une prise domestique ; son article du 20 mai 2026 dit que le modèle « ainda não conta com uma regulamentação específica ».
+- Le projet PL 5376/2026, présenté le 15 septembre 2026, propose une catégorie simplifiée de microproduction solaire résidentielle pour les systèmes prêts à brancher et modifierait la Lei 14.300/2022. C'est une proposition : le 23 décembre 2026, la page de la Câmara l'indiquait en attente de rapporteu
+- Filiation du cadre général : la Resolução Normativa 482/2012 de l'ANEEL, puis la Lei 14.300/2022 (6 janvier 2022), encadrée par la REN 1.059/2023 de l'ANEEL (7 février 2023). PromptQuorum n'a trouvé aucune catégorie pour les kits prêts à brancher dans le texte de la Lei 14.300/2022 qu'il a lu.
+- La Lei 14.300/2022 définit la microproduction comme jusqu'à 75 kW en courant alternatif et la miniproduction comme au-delà de 75 kW, jusqu'à 5 MW pour les sources pilotables et jusqu'à 3 MW pour les sources non pilotables.
+- Les données du registre de l'ANEEL du 3 octobre 2026 indiquent 53,65 GW de solaire distribué et environ 8,95 millions d'unités de consommation recevant des crédits, selon Click Petróleo e Gás. C'est de la production distribuée générale, pas un marché de balcon prêt à brancher.
+- Le Brésil compense les surplus par des crédits plutôt que par un tarif d'achat, et PromptQuorum n'a trouvé aucun programme de subvention propre au balcon dans les sources lues.
+- **MIT Technology Review Brasil écrit qu'aucune catégorie simplifiée n'est apparue au Brésil pour les panneaux solaires de balcon branchés directement sur une prise domestique.** Son article du 15 mai 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda
+- L'article du 15 mai ajoute que la voie la plus courante dans les appartements brésiliens reste « sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto », et non les kits de balcon vendus comme un appareil électroménager. Il note aussi que l'ANEEL a 
+- PromptQuorum n'a lu aucun texte brésilien qui interdise les kits prêts à brancher ni aucun qui leur donne une procédure simplifiée. Ce n'est pas une affirmation que le raccordement d'un kit est licite : qui souhaite en raccorder un devrait d'abord interroger le distributeur local.
+- Projet de loi PL 5376/2026 : microproduction solaire résidentielle simplifiée
+- **Le projet PL 5376/2026 créerait une catégorie « Microgeração Solar Residencial Simplificada » pour les systèmes photovoltaïques prêts à brancher de faible puissance dans les logements et modifierait la Lei 14.300/2022.** La [page de la Câmara dos Deputados](https://www.camara.leg.br/propostas-legi
+- PromptQuorum n'a pas pu ouvrir le texte du projet, le serveur de la Câmara ayant refusé la requête ; les détails suivants proviennent donc d'un compte rendu secondaire, [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495) : une puissance
+- Un projet de loi peut être amendé, fusionné avec d'autres ou rejeté. Il ne change rien aux règles actuelles tant qu'il n'est pas devenu loi et que l'ANEEL ne l'a pas réglementé, et la page de la Câmara n'affichait aucun vote à la lecture.
+- **La réglementation générale de la production distribuée au Brésil suit une filiation claire : la Resolução Normativa 482/2012 de l'ANEEL, puis la Lei 14.300/2022, puis la REN 1.059/2023 de l'ANEEL.** La RN 482/2012 a d'abord créé le système de compensation pour la production distribuée, et la [Lei 
+- Selon [Canal Solar (10 février 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), la REN 1.059/2023 de l'ANEEL (7 février 2023) réglemente la loi en modifiant la REN 1.000/2021 sur les règles de raccordement et de facturation des centrales de micro et minip
+- Dans le texte de la Lei 14.300/2022 que PromptQuorum a lu le 23 décembre 2026, aucune catégorie ni dérogation pour les kits prêts à brancher n'apparaît. Selon cette lecture, un kit de balcon relèverait des règles générales de microproduction, ce qui correspond à la description par MIT Technology Rev
+- Pour les équipements, la [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), telle que reproduite par Normas Brasil, rend obligatoire l'évaluation de la conformité des modules photovoltaïques de 5 Wc ou plus, des régulateurs de charge, des batteries et d
+- Le Brésil compense les surplus par des crédits au lieu de verser un tarif d'achat : selon [Agência Senado (7 janvier 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), l'énergie excédentaire devient des crédits valables 60 mois. 
+- Le marché brésilien de la production distribuée n'est pas la même chose
+- **Les données du registre de l'ANEEL du 3 octobre 2026 indiquent 53,65 GW de solaire distribué et environ 8,95 millions d'unités de consommation recevant des crédits, selon Click Petróleo e Gás (4 octobre 2026).** Le même article compte 4 656 839 enregistrements et précise que chaque enregistrement 
+- Ces chiffres décrivent la production distribuée générale sous la Lei 14.300/2022, dont les modalités sur la [page de l'ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) incluent l'autoconsommation locale et à distance, la production répartie sur plusieurs unités de consommation et 
+- Ne lisez pas les 53,65 GW et les 8,95 millions d'unités de consommation comme des statistiques de solaire de balcon : ils décrivent la production distribuée générale, et les sources lues par PromptQuorum ne montrent pas de catégorie de suivi distincte pour les kits prêts à brancher.
+- PromptQuorum n'a lu aucun texte brésilien qui interdise les kits de balcon prêts à brancher, ni aucun qui crée une catégorie simplifiée pour eux. Selon MIT Technology Review Brasil (15 et 20 mai 2026), le modèle plug-and-play branché sur une prise domestique n'a pas de réglementation spécifique, ce 
+- Qu'est-ce que la Lei 14.300/2022 ?
+- Le cadre légal brésilien de la micro et miniproduction distribuée, daté du 6 janvier 2022. Il définit la microproduction comme jusqu'à 75 kW en courant alternatif et la miniproduction comme au-delà de 75 kW, jusqu'à 5 MW pour les sources pilotables ou 3 MW pour les non pilotables, et s'appuie sur la
+- Existe-t-il un projet de loi pour légaliser le solaire prêt à brancher au Brésil ?
+- Le projet PL 5376/2026, présenté par le député José Medeiros (PL/MT) le 15 septembre 2026, propose une catégorie « Microgeração Solar Residencial Simplificada » pour les systèmes prêts à brancher de faible puissance. Selon la page de la Câmara dos Deputados lue le 23 décembre 2026, il attendait un r
+- Le Brésil verse-t-il un tarif d'achat pour le surplus d'électricité solaire ?
+- Pas dans les sources lues par PromptQuorum : le système brésilien de production distribuée compense les surplus par des crédits, qui restent valables 60 mois selon Agência Senado (7 janvier 2022). La Lei 14.300/2022 introduit progressivement des charges de réseau sur l'énergie compensée pour les uni
+- PromptQuorum n'en a trouvé aucun dans les sources lues. Le vaste marché brésilien de la production distribuée, avec 53,65 GW dans les données du registre de l'ANEEL du 3 octobre 2026, est général et non spécifique au balcon. Selon Atlas Público, le projet PL 5376/2026 mentionne des politiques publiq
+- Pourquoi l'adoption du solaire de balcon est-elle plus lente au Brésil que sur certains autres marchés ?
+- MIT Technology Review Brasil (mai 2026) relie l'adoption plus balbutiante à l'absence de réglementation spécifique et ajoute que la voie la plus courante dans les appartements brésiliens passe par les toitures de copropriétés, la production partagée ou l'autoconsommation à distance, et non par les k
+- Quel lien avec la comparaison juridique Portugal/Brésil de ce site ?
+- L'article de comparaison Portugal/Brésil couvre le statut juridique du Brésil à côté de la dérogation codifiée du Portugal. Cette page va plus loin sur le Brésil : la filiation de la RN 482/2012 à la Lei 14.300/2022 puis à la REN 1.059/2023, le projet de loi de 2026 et le contraste entre le vaste ma
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 mai 2026 : pas de catégorie simplifiée pour les panneaux de balcon sur prise
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 mai 2026 : pas de réglementation spécifique, adoption plus balbutiante
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Page de la Câmara dos Deputados sur le projet PL 5376/2026 : auteur, statut, commissions
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Compte rendu secondaire du contenu du PL 5376/2026 (800 VA, copropriétés, délai de l'ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Texte primaire de la Lei 14.300/2022 : définitions à l'art. 1, transition aux art. 26 et 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Page d'enregistrement de l'ANEEL pour les centrales de micro et miniproduction, mise à jour le 9 juin 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- Présentation de l'ANEEL de la micro et miniproduction distribuée et de ses modalités
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- Actualité de l'ANEEL du 8 septembre 2026 sur les règles de préparation du réseau
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 février 2023 : ce que réglemente la REN 1.059/2023
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 décembre 2026 : REN 1.191/2026 de l'ANEEL et la fenêtre de régularisation
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 décembre 2026 : l'ANEEL durcit les règles du solaire distribué
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 octobre 2026 : données du registre de l'ANEEL du 3 octobre 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 février 2026 : chiffres de capacité antérieurs
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 janvier 2022 : ce que fait la loi, crédits valables 60 mois
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 sur l'évaluation de la conformité des équipements photovoltaïques, reproduite par Normas Brasil
+- الطاقة الشمسية للشرفات في البرازيل 2027 ومشروع PL 5376
+- تمتلك البرازيل واحدًا من أكبر أسواق التوليد الموزع للطاقة الشمسية في العالم، لكن هذا السوق ليس خاصًا بمجموعات الشرفات القابلة للتوصيل بالمقبس. هذه الصفحة تقرير حالة عن هذه الفجوة: بحسب MIT Technology Review Brasil لا توجد حتى الآن فئة مبسطة للمجموعات المتصلة مباشرة بالمقبس، ويقترح مشروع قانون قُدّم 
+- لا توجد في البرازيل فئة مبسطة للطاقة الشمسية للشرفات بحسب MIT Technology Review Brasil (مايو 2026)، ومشروع القانون PL 5376/2026 يقترح فئة كهذه.
+- **كتبت MIT Technology Review Brasil في مايو 2026 أن البرازيل لا تملك فئة مبسطة لمجموعات الطاقة الشمسية للشرفات القابلة للتوصيل بالمقبس. وقرأت PromptQuorum في 23 ديسمبر 2026 أن مشروع القانون PL 5376/2026 يقترح فئة كهذه؛ وأظهرت صفحة Câmara أنه ينتظر تعيين مقرّر.**
+- لم تقرأ PromptQuorum أي نص برازيلي يحظر مجموعات الشرفات القابلة للتوصيل بالمقبس، ولا نصًا ينشئ لها فئة مبسطة. بحسب MIT Technology Review Brasil (15 و20 مايو 2026) لا توجد لائحة محددة لنموذج plug-and-play المتصل بالمقبس، ما يجعل تبنّيه «mais incipiente» (أقل نضجًا) من الأسواق الدولية. ويقترح مشروع ال
+- MIT Technology Review Brasil (15 مايو 2026): «não surgiu até agora uma categoria simplificada» للألواح المتصلة بمقبس منزلي؛ وتقول مقالتها في 20 مايو 2026 إن التبنّي «mais incipiente» (أقل نضجًا) من الأسواق الدولية
+- مشروع القانون PL 5376/2026 (خوسيه ميديروس، PL/MT)، المقدَّم في 15 سبتمبر 2026، يقترح «Microgeração Solar Residencial Simplificada»؛ وأظهرت صفحة Câmara في 23 ديسمبر 2026 أنه ينتظر تعيين مقرّر
+- الإطار العام: القرار RN 482/2012 الصادر عن ANEEL، ثم Lei 14.300/2022 (التوليد الصغير جدًا حتى 75 kW تيارًا متناوبًا؛ والتوليد الصغير فوق 75 kW حتى 5 MW للمصادر القابلة للتحكم أو 3 MW لغير القابلة)، وتنظمه REN 1.059/2023 الصادرة عن ANEEL
+- بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026: 53.65 GW من الطاقة الشمسية الموزعة وقرابة 8.95 مليون وحدة استهلاكية تتلقى أرصدة، بحسب Click Petróleo e Gás: توليد موزع عام وليس خاصًا بالشرفات
+- تعوّض البرازيل الفائض بأرصدة بدلًا من دفع تعرفة تغذية (feed-in)؛ ولم تجد PromptQuorum في المصادر التي قرأتها أي برنامج دعم خاص بالشرفات
+- مشروع القانون PL 5376/2026
+- سوق التوليد الموزع في البرازيل ليس الشيء نفسه
+- آخر التطورات: مشروع القانون واللوائح والأرقام
+- **في 23 ديسمبر 2026 قرأت PromptQuorum صفحة Câmara dos Deputados الخاصة بمشروع القانون PL 5376/2026، الذي يقترح فئة مبسطة لأنظمة الطاقة الشمسية القابلة للتوصيل بالمقبس ومنخفضة القدرة في المنازل. إنه اقتراح وليس قانونًا.** بحسب هذه الصفحة قدّمه النائب خوسيه ميديروس (PL/MT) في 15 سبتمبر 2026، وكان ينتظ
+- من جهة الجهة المنظمة، يفيد [Canal Solar (15 ديسمبر 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) و[pv magazine (17 ديسمبر 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) بأن ANEEL نشرت القرار التنظيمي Resol
+- تُظهر بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026، كما نقلها [Click Petróleo e Gás (4 أكتوبر 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)، 53.65 GW من الطاقة الشمسية الموزعة
+- تأتي الأقوال عن غياب فئة القابس من مقالتين لـ MIT Technology Review Brasil (15 و20 مايو 2026) مدرجتين في المصادر. هذا ملخص لمعلومات عامة وليس استشارة قانونية.
+- تكتب MIT Technology Review Brasil (15 مايو 2026) أنه لم تظهر في البرازيل فئة مبسطة لألواح الشرفات المتصلة مباشرة بمقبس منزلي؛ وتقول مقالتها في 20 مايو 2026 إن النموذج «ainda não conta com uma regulamentação específica».
+- يقترح مشروع القانون PL 5376/2026، المقدَّم في 15 سبتمبر 2026، فئة مبسطة للتوليد الشمسي السكني الصغير لأنظمة القابس، وسيعدّل Lei 14.300/2022. إنه اقتراح: ففي 23 ديسمبر 2026 أظهرت صفحة Câmara أنه ينتظر تعيين مقرّر.
+- تسلسل الإطار العام: القرار Resolução Normativa 482/2012 الصادر عن ANEEL، ثم Lei 14.300/2022 (6 يناير 2022)، وتنظمه REN 1.059/2023 الصادرة عن ANEEL (7 فبراير 2023). لم تجد PromptQuorum في نص Lei 14.300/2022 الذي قرأته أي فئة لمجموعات القابس.
+- يعرّف Lei 14.300/2022 التوليد الصغير جدًا بأنه حتى 75 kW تيارًا متناوبًا، والتوليد الصغير بأنه ما فوق 75 kW حتى 5 MW للمصادر القابلة للتحكم وحتى 3 MW لغير القابلة للتحكم.
+- تُظهر بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026 أن 53.65 GW من الطاقة الشمسية الموزعة وقرابة 8.95 مليون وحدة استهلاكية تتلقى أرصدة، بحسب Click Petróleo e Gás. هذا توليد موزع عام وليس سوقًا للشرفات القابلة للتوصيل بالمقبس.
+- تعوّض البرازيل الفائض بأرصدة لا بتعرفة تغذية، ولم تجد PromptQuorum في المصادر المقروءة أي برنامج دعم خاص بالشرفات.
+- **تكتب MIT Technology Review Brasil أنه لم تظهر في البرازيل فئة مبسطة لألواح الطاقة الشمسية للشرفات المتصلة مباشرة بمقبس منزلي.** تقول مقالتها بتاريخ 15 مايو 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)) إنه رغم وجود سوق واسعة للتوليد الم
+- وتضيف مقالة 15 مايو أن المسار الأكثر شيوعًا في الشقق البرازيلية يظل «sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto»، لا مجموعات الشرفات التي تُباع كجهاز منزلي. كما تشير إلى أن ANEEL فتحت في 2026 استشارات بشأن معالجة الفائض وتحديث أنظمة القيا
+- لم تقرأ PromptQuorum أي نص برازيلي يحظر مجموعات القابس، ولا نصًا يمنحها إجراءً مبسطًا. وهذا ليس تأكيدًا بأن توصيل مجموعة أمر جائز قانونًا: من يريد توصيل مجموعة فعليه أن يسأل شركة التوزيع المحلية أولًا.
+- مشروع القانون PL 5376/2026: التوليد الشمسي السكني الصغير المبسط
+- **سينشئ مشروع القانون PL 5376/2026 فئة «Microgeração Solar Residencial Simplificada» لأنظمة الطاقة الكهروضوئية القابلة للتوصيل بالمقبس ومنخفضة القدرة في المنازل، وسيعدّل Lei 14.300/2022.** تُظهر [صفحة Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativas/2646458)، المقروءة في 23 ديس
+- لم تتمكن PromptQuorum من فتح نص المشروع لأن خادم Câmara رفض الطلب، ولذلك تأتي التفاصيل التالية من تقرير ثانوي هو [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): حد أقصى للقدرة الاسمية 800 VA عند خرج المحوّل أو المحوّل الدقيق لكل وح
+- يمكن تعديل مشروع القانون أو ضمه إلى مشاريع أخرى أو رفضه. ولا يغيّر شيئًا في القواعد الحالية حتى يصبح قانونًا وتنظّمه ANEEL، ولم تُظهر صفحة Câmara أي تصويت عند القراءة.
+- **يتبع التنظيم العام للتوليد الموزع في البرازيل تسلسلًا واضحًا: القرار Resolução Normativa 482/2012 الصادر عن ANEEL، ثم Lei 14.300/2022، ثم REN 1.059/2023 الصادرة عن ANEEL.** أنشأ القرار RN 482/2012 أولًا نظام التعويض للتوليد الموزع، ومنحه [Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato
+- بحسب [Canal Solar (10 فبراير 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/) تنظّم REN 1.059/2023 الصادرة عن ANEEL (7 فبراير 2023) القانون بتعديل REN 1.000/2021 في قواعد الربط والفوترة لمحطات التوليد الصغير جدًا والصغير ونظام التعويض. وتقول [صفحة التسجيل 
+- في نص Lei 14.300/2022 الذي قرأته PromptQuorum في 23 ديسمبر 2026 لا تظهر أي فئة أو استثناء لمجموعات القابس. وبهذه القراءة تندرج مجموعة الشرفة تحت القواعد العامة للتوليد الصغير جدًا، وهو ما ينسجم مع وصف MIT Technology Review Brasil لتنظيم منظَّم حول Lei 14.300.
+- أما المعدات، فإن [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)، كما يعرضها موقع Normas Brasil، تجعل تقييم المطابقة إلزاميًا للوحدات الكهروضوئية بقدرة 5 Wp أو أكثر، ومنظّمات الشحن، والبطاريات، والمحوّلات حتى 75 kW بما فيها المحوّلات الدقيقة، وتقول إن
+- تعوّض البرازيل الفائض بأرصدة بدلًا من دفع تعرفة تغذية: بحسب [Agência Senado (7 يناير 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia) يتحول الفائض إلى أرصدة صالحة 60 شهرًا. وتحدد المادة 27 من Lei 14.300/2022 حصة مكوّنات تكلفة ال
+- سوق التوليد الموزع في البرازيل ليس الشيء نفسه
+- **تُظهر بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026 أن 53.65 GW من الطاقة الشمسية الموزعة وقرابة 8.95 مليون وحدة استهلاكية تتلقى أرصدة، بحسب Click Petróleo e Gás (4 أكتوبر 2026).** ويحصي التقرير نفسه 4,656,839 سجلًا ويشير إلى أن كل سجل هو مشروع وليس أسرة. وكان [Canal Solar (13 فبراير 2026)](https://canals
+- تصف هذه الأرقام التوليد الموزع العام بموجب Lei 14.300/2022، وتشمل أنماطه في [صفحة ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) الاستهلاك الذاتي المحلي والبعيد والتوليد عبر عدة وحدات استهلاكية والتوليد المشترك. وليست دليلًا على سوق أو برنامج للشرفات القابلة للتوصيل بالمقبس. ولم
+- لا تقرأ أرقام 53.65 GW و8.95 مليون وحدة استهلاكية كإحصاءات خاصة بالطاقة الشمسية للشرفات: فهي تصف التوليد الموزع العام، ولا تُظهر المصادر التي قرأتها PromptQuorum فئة إبلاغ منفصلة لمجموعات القابس.
+- لم تقرأ PromptQuorum أي نص برازيلي يحظر مجموعات الشرفات القابلة للتوصيل بالمقبس، ولا نصًا ينشئ لها فئة مبسطة. بحسب MIT Technology Review Brasil (15 و20 مايو 2026) لا توجد لائحة محددة لنموذج plug-and-play المتصل بمقبس منزلي، ما يجعل تبنّيه أقل نضجًا من الأسواق الدولية. ومن ينوي توصيل مجموعة فعليه سؤا
+- الإطار القانوني البرازيلي للتوليد الموزع الصغير جدًا والصغير، المؤرخ في 6 يناير 2022. يعرّف التوليد الصغير جدًا بأنه حتى 75 kW تيارًا متناوبًا، والتوليد الصغير بأنه ما فوق 75 kW وحتى 5 MW للمصادر القابلة للتحكم أو 3 MW لغيرها، ويستند إلى القرار السابق RN 482/2012 الصادر عن ANEEL. وتنظمه REN 1.059/20
+- هل يوجد مشروع قانون لإضفاء الشرعية على الطاقة الشمسية القابلة للتوصيل بالمقبس في البرازيل؟
+- يقترح مشروع القانون PL 5376/2026، الذي قدّمه النائب خوسيه ميديروس (PL/MT) في 15 سبتمبر 2026، فئة «Microgeração Solar Residencial Simplificada» لأنظمة القابس منخفضة القدرة. وبحسب صفحة Câmara dos Deputados المقروءة في 23 ديسمبر 2026 كان ينتظر مقرّرًا في لجنة الصناعة والتجارة والخدمات. إنه اقتراح وليس 
+- هل تدفع البرازيل تعرفة تغذية مقابل الفائض من الطاقة الشمسية؟
+- ليس في المصادر التي قرأتها PromptQuorum: فنظام التوليد الموزع في البرازيل يعوّض الفائض بأرصدة تظل صالحة 60 شهرًا بحسب Agência Senado (7 يناير 2022). ويُدخل Lei 14.300/2022 تدريجيًا رسوم الشبكة على الطاقة المعوَّضة للوحدات الأحدث: 60% في 2026 و75% في 2027 بموجب المادة 27.
+- لم تجد PromptQuorum أي برنامج في المصادر المقروءة. وسوق التوليد الموزع الكبير في البرازيل، بـ 53.65 GW في بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026، سوق عام وليس خاصًا بالشرفات. وبحسب Atlas Público يذكر مشروع القانون PL 5376/2026 سياسات عامة للأسر منخفضة الدخل، مثل التمويل والشراء المدعوم، لكنه ليس قانو
+- لماذا يتباطأ تبنّي الطاقة الشمسية للشرفات في البرازيل مقارنة ببعض الأسواق الأخرى؟
+- تربط MIT Technology Review Brasil (مايو 2026) التبنّي الأقل نضجًا بغياب لائحة محددة، وتضيف أن المسار الأكثر شيوعًا في الشقق البرازيلية هو أنظمة أسطح العمارات المشتركة أو التوليد المشترك أو الاستهلاك الذاتي البعيد، لا مجموعات الشرفات.
+- كيف يرتبط هذا بالمقارنة القانونية بين البرتغال والبرازيل في هذا الموقع؟
+- تتناول مقالة المقارنة بين البرتغال والبرازيل الوضع القانوني للبرازيل إلى جانب الاستثناء المقنَّن في البرتغال. وتتعمق هذه الصفحة في البرازيل: تسلسل التنظيم من RN 482/2012 إلى Lei 14.300/2022 وREN 1.059/2023، ومشروع قانون 2026، والتباين بين سوق التوليد الموزع العام الكبير والفئة التي لا ترى MIT Techno
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil، 15 مايو 2026: لا فئة مبسطة لألواح الشرفات المتصلة بالمقبس
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil، 20 مايو 2026: لا لائحة محددة، والتبنّي أقل نضجًا
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- صفحة Câmara dos Deputados لمشروع القانون PL 5376/2026: المؤلف والحالة واللجان
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- تقرير ثانوي عن محتوى PL 5376/2026 (800 VA، العمارات المشتركة، مهلة ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- النص الأصلي لـ Lei 14.300/2022: التعريفات في المادة 1 والانتقال في المادتين 26 و27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- صفحة تسجيل ANEEL لمحطات التوليد الصغير جدًا والصغير، محدَّثة في 9 يونيو 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- نظرة ANEEL العامة على التوليد الموزع الصغير جدًا والصغير وأنماطه
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- خبر ANEEL في 8 سبتمبر 2026 عن قواعد تهيئة الشبكة
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar، 10 فبراير 2023: ما تنظمه REN 1.059/2023
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar، 15 ديسمبر 2026: REN 1.191/2026 الصادرة عن ANEEL ونافذة التسوية
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine، 17 ديسمبر 2026: ANEEL تشدد قواعد الطاقة الشمسية الموزعة
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás، 4 أكتوبر 2026: بيانات سجل ANEEL بتاريخ 3 أكتوبر 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar، 13 فبراير 2026: أرقام القدرة السابقة
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado، 7 يناير 2022: ما يفعله القانون، أرصدة صالحة 60 شهرًا
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 لتقييم مطابقة المعدات الكهروضوئية، كما يعرضها Normas Brasil
+- ブラジルのバルコニーソーラー2027と法案PL 5376
+- ブラジルは世界有数の分散型太陽光発電市場を持ちますが、その市場はコンセントに差し込むバルコニーキット専用ではありません。このページはその空白についての現状レポートです。MIT Technology Review Brasilによると、コンセントに直接接続するキットの簡易区分はまだなく、2026年9月に提出された法案がその新設を提案しています。
+- MIT Technology Review Brasil（2026年5月）によれば、ブラジルにはプラグイン式バルコニーソーラーの簡易区分がありません。法案PL 5376/2026が新設を提案しています。
+- ポルトガルとブラジルの法的比較にとどまらず、ブラジルの状況を確かめたいバルコニーソーラーの購入検討者と市場ウォッチャー
+- **MIT Technology Review Brasilは2026年5月、ブラジルにプラグイン式バルコニーソーラーキットの簡易区分はないと書きました。PromptQuorumが2026年12月23日に読み取った法案PL 5376/2026はその区分を提案しており、下院のページでは報告者の指名待ちでした。**
+- PromptQuorumは、プラグイン式バルコニーキットを禁止するブラジルの条文も、そのための簡易区分を設ける条文も読み取っていません。MIT Technology Review Brasil（2026年5月15日と20日）は、コンセントに接続するプラグアンドプレイ型には固有の規制がなく、国際市場より普及が「mais incipiente」（未成熟）だと述べています。法案PL 5376/2026は簡易区分を提案していますが、法律ではありません。ブラジルの分散型発電市場全体は大きく、ANEELの登録簿（2026年10月3日付）では53.65 GWですが、この数字はバルコニー専用ではありません。法
+- MIT Technology Review Brasil（2026年5月15日）：家庭用コンセントに接続するバルコニーパネルについて「não surgiu até agora uma categoria simplificada」。5月20日付の記事は、普及が国際市場より「mais incipiente」だとしています
+- 法案PL 5376/2026（José Medeiros、PL/MT）は2026年9月15日に提出され、「Microgeração Solar Residencial Simplificada」を提案しています。2026年12月23日時点の下院のページでは報告者の指名待ちでした
+- 一般的な枠組み：ANEELのRN 482/2012、続いてLei 14.300/2022（マイクロ発電は交流75 kWまで、ミニ発電は75 kW超から、出力調整可能な電源で5 MW、調整不可の電源で3 MWまで）。ANEELのREN 1.059/2023が規定
+- ANEELの登録簿（2026年10月3日付）：分散型太陽光53.65 GW、クレジットを受ける需要家ユニット約895万。Click Petróleo e Gásによる。一般の分散型発電であり、バルコニー専用ではありません
+- ブラジルは余剰電力を固定価格買取ではなくクレジット方式で補償します。PromptQuorumが読んだ資料にバルコニー専用の補助金制度はありませんでした
+- **PromptQuorumは2026年12月23日に、家庭用の低出力プラグイン式太陽光システムの簡易区分を提案する法案PL 5376/2026の[下院のページ](https://www.camara.leg.br/propostas-legislativas/2646458)を読み取りました。これは提案であり、法律ではありません。** そのページによると、José Medeiros議員（PL/MT）が2026年9月15日に提出し、産業・商業・サービス委員会での報告者の指名を待っていました（[Câmara dos Deputados: PL 5376/2026](https://www.cam
+- 規制当局については、[Canal Solar（2026年12月15日）](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/)と[pv magazine（2026年12月17日）](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/)が、ANEELが2026年12月15日に規範決議1.191/2026（Resolução Normativa 1.191/20
+- [Click Petróleo e Gás（2026年10月4日）](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)が伝えるANEELの登録簿（2026年10月3日付）では、分散型太陽光は53.65 GW、分散型発電の登録は約466万件、クレジットを受ける需要家ユニットは約895万です。[Canal So
+- プラグイン区分がないという記述は、情報源に挙げたMIT Technology Review Brasilの2本の記事（2026年5月15日と20日）に基づきます。本ページは公開情報の要約であり、法的助言ではありません。
+- MIT Technology Review Brasil（2026年5月15日）は、家庭用コンセントに直接接続するバルコニーパネルの簡易区分はブラジルにまだ生まれていないと書いています。5月20日付の記事は、このモデルに「ainda não conta com uma regulamentação específica」と述べています。
+- 2026年9月15日に提出された法案PL 5376/2026は、プラグイン式システム向けの住宅用太陽光マイクロ発電の簡易区分を提案し、Lei 14.300/2022を改正します。これは提案段階で、2026年12月23日時点の下院のページでは報告者の指名待ちでした。
+- 一般的な枠組みの流れ：ANEELの規範決議482/2012、続いてLei 14.300/2022（2022年1月6日）、ANEELのREN 1.059/2023（2023年2月7日）が規定。PromptQuorumが読んだLei 14.300/2022の条文に、プラグイン式キットの区分はありませんでした。
+- Lei 14.300/2022は、マイクロ発電を交流75 kWまで、ミニ発電を75 kW超から、出力調整可能な電源で5 MW、調整不可の電源で3 MWまでと定義しています。
+- ANEELの登録簿（2026年10月3日付）では分散型太陽光が53.65 GW、クレジットを受ける需要家ユニットが約895万です（Click Petróleo e Gás）。これは一般の分散型発電であり、バルコニー向けのプラグイン市場ではありません。
+- ブラジルは余剰電力を固定価格買取ではなくクレジットで補償します。PromptQuorumが読んだ資料に、バルコニー専用の補助金制度はありませんでした。
+- **MIT Technology Review Brasilは、家庭用コンセントに直接接続するバルコニーソーラーパネルの簡易区分は、ブラジルにまだ生まれていないと書いています。** 2026年5月15日付の記事（[O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)）は、ブラジルに広い分散型発電市場がある一方で、規制は「segue organizada em torno da micro e da minigeração distribuída pr
+- 5月15日付の記事は、ブラジルの集合住宅で一般的な方法は、家電のように売られるバルコニーキットではなく、引き続き「sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto」だと付け加えています。また、ANEELが2026年に余剰電力の扱いと計量の近代化について意見募集を開いたことにも触れ、これらの議論がより小型でデジタル化された住宅向けの解決策への道を整えると述べています。
+- PromptQuorumは、プラグイン式キットを禁止するブラジルの条文も、簡易手続きを認める条文も読み取っていません。これはキットの接続が合法だという意味ではありません。接続したい場合は、まず地域の配電会社に確認してください。
+- 法案PL 5376/2026：住宅用太陽光の簡易マイクロ発電
+- **法案PL 5376/2026は、家庭用の低出力プラグイン式太陽光発電システムに「Microgeração Solar Residencial Simplificada」区分を設け、Lei 14.300/2022を改正します。** 2026年12月23日に読み取った[下院のページ](https://www.camara.leg.br/propostas-legislativas/2646458)では、提出者はJosé Medeiros議員（PL/MT）、提出日は2026年9月15日、状態は「Aguardando Designação de Relator(a) na Comissão de 
+- PromptQuorumは、下院のサーバーがリクエストを拒否したため法案本文を開けませんでした。以下の詳細は二次的な報道である[Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495)によります。需要家ユニットあたりインバーターまたはマイクロインバーターで定格800 VAまで、InmetroとANEELの要件を満たす認証機器、できれば電子的な簡易の届出・登録手続き、安全・構造・外観に影響しない限り区分所有建物の専有部での一律
+- 法案は修正されることも、他の法案と併合されることも、否決されることもあります。法律となってANEELが規則化するまで、現行の規則は何も変わりません。読み取った時点で、下院のページに採決は示されていませんでした。
+- **ブラジルの分散型発電の一般的な規制は、ANEELの規範決議482/2012、Lei 14.300/2022、ANEELのREN 1.059/2023という流れです。** RN 482/2012がまず分散型発電の補償制度を設け、[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)（2022年1月6日付、2022年1月7日に官報掲載）が法的根拠を与えました。同法第1条は、マイクロ発電を設置容量が交流75 kWまでの発電所、ミニ発電を75 kW超から、出力調整可能な電源
+- [Canal Solar（2023年2月10日）](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/)によれば、ANEELのREN 1.059/2023（2023年2月7日）は、REN 1.000/2021のうちマイクロ発電・ミニ発電の接続、料金請求、補償制度の規則を改正することでこの法律を規定します。[ANEELの登録ページ](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-ins
+- PromptQuorumが2026年12月23日に読んだLei 14.300/2022の条文には、プラグイン式キットの区分も例外も出てきません。この読み取りでは、バルコニーキットは超小型発電の一般規則の下に入り、これはLei 14.300を軸に規制が組み立てられているというMIT Technology Review Brasilの説明と一致します。
+- 機器については、Normas Brasilが掲載する[Inmetro規則140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)が、5 Wp以上の太陽光モジュール、充電コントローラー、蓄電池、マイクロインバーターを含む75 kWまでのインバーターに適合性評価を義務づけ、分散型マイクロ発電の機器はこれを満たす必要があるとしています。輸入キットにどう適用されるかは、PromptQuorumは読んでいません。
+- ブラジルは余剰電力を固定価格買取ではなくクレジットで補償します。[Agência Senado（2022年1月7日）](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia)によれば、余剰はクレジットになり60か月有効です。Lei 14.300/2022第27条は、第26条の経過措置の対象外のユニットについて、補償される電力に課される系統費用の割合を、2026年から60%、2027年から75%、2028年から90%、2029
+- **ANEELの登録簿（2026年10月3日付）では、分散型太陽光は53.65 GW、クレジットを受ける需要家ユニットは約895万です（Click Petróleo e Gás、2026年10月4日）。** 同じ報道は4,656,839件の登録を数え、1件は1世帯ではなく1案件だと指摘しています。[Canal Solar（2026年2月13日）](https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/)は、44 GWをわずかに上回る容量と報じていました。
+- これらの数字は、Lei 14.300/2022に基づく一般の分散型発電を表します。[ANEELのページ](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida)の方式には、同一敷地での自家消費、遠隔自家消費、複数需要家ユニットによる発電、共同発電があります。プラグイン式バルコニーの市場や制度の証拠ではありません。PromptQuorumが読んだ資料に、バルコニーソーラー専用の補助金や導入プログラムはありませんでした。
+- 53.65 GWや約895万の需要家ユニットをバルコニーソーラー専用の統計として読まないでください。これらは一般の分散型発電を表しており、PromptQuorumが読んだ資料に、プラグイン式キット専用の報告区分は示されていません。
+- PromptQuorumは、プラグイン式バルコニーキットを禁止するブラジルの条文も、簡易区分を設ける条文も読み取っていません。MIT Technology Review Brasil（2026年5月15日と20日）によれば、家庭用コンセントに接続するプラグアンドプレイ型には固有の規制がなく、国際市場より普及が未成熟です。接続を考える場合は、まず地域の配電会社に確認してください。法的助言ではありません。
+- 2022年1月6日付の、ブラジルの超小型・小型分散型発電の法的枠組みです。マイクロ発電を交流75 kWまで、ミニ発電を75 kW超から、出力調整可能な電源で5 MW、それ以外で3 MWまでと定義し、先行するANEELのRN 482/2012を土台にしています。ANEELのREN 1.059/2023が規定します。
+- ブラジルでプラグイン式ソーラーを合法化する法案はありますか？
+- José Medeiros議員（PL/MT）が2026年9月15日に提出した法案PL 5376/2026は、低出力プラグイン式システム向けに「Microgeração Solar Residencial Simplificada」区分を提案しています。2026年12月23日に読み取った下院のページでは、産業・商業・サービス委員会での報告者の指名待ちでした。これは提案であり、法律ではありません。
+- ブラジルは余剰太陽光に固定価格買取を支払いますか？
+- PromptQuorumが読んだ資料では支払っていません。ブラジルの分散型発電制度は余剰をクレジットで補償し、Agência Senado（2022年1月7日）によれば有効期間は60か月です。Lei 14.300/2022は、新しいユニットの補償電力に系統費用を段階的に課します（第27条により2026年に60%、2027年に75%）。
+- ブラジルにバルコニーソーラーの補助金制度はありますか？
+- PromptQuorumが読んだ資料に、該当する制度はありませんでした。ブラジルの大きな分散型発電市場は、ANEELの登録簿（2026年10月3日付）で53.65 GWですが、バルコニー専用ではなく一般の市場です。Atlas Públicoによれば、法案PL 5376/2026は低所得世帯向けの融資や補助付き購入などの公共政策に触れていますが、法律ではありません。
+- ブラジルでバルコニーソーラーの普及が他の市場より遅いのはなぜですか？
+- MIT Technology Review Brasil（2026年5月）は、普及が未成熟なのは固有の規制がないためだとし、ブラジルの集合住宅で一般的な方法は、バルコニーキットではなく、共用部の屋根設置、共同発電、遠隔自家消費だと付け加えています。
+- これは当サイトのポルトガルとブラジルの法的比較とどう関係しますか？
+- ポルトガルとブラジルの比較記事は、ポルトガルの法制化された例外と並べてブラジルの法的状況を扱います。このページはブラジルを掘り下げ、RN 482/2012からLei 14.300/2022、REN 1.059/2023に至る規則の流れ、2026年の法案、そして大きな一般の分散型発電市場と、MIT Technology Review Brasilが簡易規則はまだないとする区分との違いを示します。
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil、2026年5月15日：プラグイン式バルコニーパネルの簡易区分はない
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil、2026年5月20日：固有の規制はなく、普及は未成熟
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- 法案PL 5376/2026の下院のページ：提出者、状態、委員会
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- PL 5376/2026の内容に関する二次的な報道（800 VA、区分所有建物、ANEELの期限）
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Lei 14.300/2022の原文：第1条の定義、第26条と第27条の経過措置
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEELのマイクロ・ミニ発電所登録ページ、2026年6月9日更新
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEELによる超小型・小型分散型発電の概要と方式
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- 2026年9月8日のANEELのニュース：系統整備の規則案
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar、2023年2月10日：REN 1.059/2023が規定する内容
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar、2026年12月15日：ANEELのREN 1.191/2026と是正期間
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine、2026年12月17日：ANEELが分散型太陽光の規則を厳格化
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás、2026年10月4日：ANEEL登録簿（2026年10月3日付）の数値
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar、2026年2月13日：以前の容量の数値
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado、2022年1月7日：法律の内容、60か月有効のクレジット
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- 太陽光機器の適合性評価に関するInmetro規則140/2022（Normas Brasil掲載）
+- 브라질 발코니 태양광 2027: 현황과 PL 5376/2026 법안
+- 브라질은 세계 최대 수준의 분산형 태양광 발전 시장을 갖고 있지만, 이 시장은 콘센트에 꽂는 발코니 키트에 한정된 것이 아닙니다. 이 페이지는 그 공백에 대한 현황 보고서입니다. MIT Technology Review Brasil에 따르면 콘센트에 직접 연결하는 키트를 위한 간소화된 범주는 아직 없으며, 2026년 9월에 제출된 법안이 그 신설을 제안합니다.
+- MIT Technology Review Brasil(2026년 5월)에 따르면 브라질에는 플러그인 발코니 태양광을 위한 간소화된 범주가 없습니다. 법안 PL 5376/2026이 신설을 제안합니다.
+- 포르투갈과 브라질의 법적 비교를 넘어 브라질 상황을 확인하려는 발코니 태양광 구매 검토자와 시장 관찰자
+- **MIT Technology Review Brasil은 2026년 5월 브라질에 플러그인 발코니 태양광 키트를 위한 간소화된 범주가 없다고 썼습니다. PromptQuorum이 2026년 12월 23일에 읽은 법안 PL 5376/2026은 그 범주를 제안하며, 하원 페이지에는 보고위원 지정을 기다리는 상태로 나와 있었습니다.**
+- PromptQuorum은 플러그인 발코니 키트를 금지하는 브라질 조문도, 이를 위한 간소화된 범주를 만드는 조문도 읽지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일과 20일)은 콘센트에 연결하는 플러그 앤 플레이 모델에 전용 규제가 없어 보급이 국제 시장보다 'mais incipiente'(덜 성숙)하다고 말합니다. 법안 PL 5376/2026은 간소화된 범주를 제안하지만 법률은 아닙니다. 브라질의 분산형 발전 시장 전체는 크며 ANEEL 등록부(2026년 10월 3일 기준)에서 53.65
+- MIT Technology Review Brasil(2026년 5월 15일): 가정용 콘센트에 연결하는 발코니 패널에 대해 'não surgiu até agora uma categoria simplificada'. 5월 20일 기사는 보급이 국제 시장보다 'mais incipiente'라고 말합니다
+- 법안 PL 5376/2026(José Medeiros, PL/MT)은 2026년 9월 15일에 제출되어 'Microgeração Solar Residencial Simplificada'를 제안합니다. 2026년 12월 23일 하원 페이지에는 보고위원 지정을 기다리는 상태였습니다
+- 일반 체계: ANEEL의 RN 482/2012, 이어서 Lei 14.300/2022(마이크로 발전은 교류 75 kW까지, 미니 발전은 75 kW 초과 출력 조절 가능 전원 5 MW, 조절 불가 전원 3 MW까지), ANEEL의 REN 1.059/2023이 시행 규정
+- ANEEL 등록부(2026년 10월 3일 기준): 분산형 태양광 53.65 GW, 크레딧을 받는 수용가 단위 약 895만 개(Click Petróleo e Gás 인용). 일반 분산형 발전이며 발코니 전용이 아닙니다
+- 브라질은 잉여 전력을 발전차액지원 대신 크레딧으로 보상합니다. PromptQuorum이 읽은 자료에서 발코니 전용 보조금 제도는 찾지 못했습니다
+- 브라질의 분산형 발전 시장은 같은 것이 아닙니다
+- **PromptQuorum은 2026년 12월 23일에 가정용 저출력 플러그인 태양광 시스템을 위한 간소화된 범주를 제안하는 법안 PL 5376/2026의 [하원 페이지](https://www.camara.leg.br/propostas-legislativas/2646458)를 읽었습니다. 이것은 제안이며 법률이 아닙니다.** 해당 페이지에 따르면 José Medeiros 의원(PL/MT)이 2026년 9월 15일에 제출했으며, 산업·상업·서비스 위원회의 보고위원 지정을 기다리고 있었습니다([Câmara dos Deputados: P
+- 규제 기관 측에서는 [Canal Solar(2026년 12월 15일)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/)와 [pv magazine(2026년 12월 17일)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/)이 ANEEL이 2026년 12월 15일에 규범 결의 1.191/2026(Resolução Normat
+- [Click Petróleo e Gás(2026년 10월 4일)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)가 전한 ANEEL 등록부(2026년 10월 3일 기준)에 따르면 분산형 태양광은 53.65 GW, 분산형 발전 등록은 약 466만 건, 크레딧을 받는 수용가 단위는 
+- 플러그 범주가 없다는 서술은 출처에 실은 MIT Technology Review Brasil의 두 기사(2026년 5월 15일과 20일)에 근거합니다. 이 글은 공개 정보의 요약이며 법률 자문이 아닙니다.
+- MIT Technology Review Brasil(2026년 5월 15일)은 가정용 콘센트에 직접 연결하는 발코니 패널을 위한 간소화된 범주가 브라질에 아직 생기지 않았다고 씁니다. 5월 20일 기사는 이 모델에 'ainda não conta com uma regulamentação específica'라고 말합니다.
+- 2026년 9월 15일에 제출된 법안 PL 5376/2026은 플러그인 시스템을 위한 주거용 태양광 마이크로 발전의 간소화된 범주를 제안하며 Lei 14.300/2022를 개정합니다. 제안 단계이며 2026년 12월 23일 하원 페이지에는 보고위원 지정을 기다리는 상태였습니다.
+- 일반 체계의 흐름: ANEEL의 규범 결의 482/2012, 이어서 Lei 14.300/2022(2022년 1월 6일), ANEEL의 REN 1.059/2023(2023년 2월 7일)이 시행 규정. PromptQuorum이 읽은 Lei 14.300/2022 조문에서 플러그인 키트 범주는 찾지 못했습니다.
+- Lei 14.300/2022는 마이크로 발전을 교류 75 kW까지, 미니 발전을 75 kW 초과로 정의하며 출력 조절 가능 전원은 5 MW, 조절 불가 전원은 3 MW까지입니다.
+- ANEEL 등록부(2026년 10월 3일 기준)에서 분산형 태양광은 53.65 GW, 크레딧을 받는 수용가 단위는 약 895만 개입니다(Click Petróleo e Gás). 일반 분산형 발전이며 발코니용 플러그인 시장이 아닙니다.
+- 브라질은 잉여 전력을 발전차액지원 대신 크레딧으로 보상하며, PromptQuorum이 읽은 자료에서 발코니 전용 보조금 제도는 찾지 못했습니다.
+- **MIT Technology Review Brasil은 가정용 콘센트에 직접 연결하는 발코니 태양광 패널을 위한 간소화된 범주가 브라질에 아직 생기지 않았다고 씁니다.** 2026년 5월 15일 기사([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/))는 브라질에 넓은 분산형 발전 시장이 있지만 규제는 'segue organizada em torno da micro e da minigeração dist
+- 5월 15일 기사는 브라질 아파트에서 더 흔한 방식은 가전처럼 판매되는 발코니 키트가 아니라 여전히 'sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto'라고 덧붙입니다. 또한 ANEEL이 2026년에 잉여 전력 처리와 계량 현대화에 대한 의견 수렴을 열었으며, 이 논의가 더 작고 디지털화된 주거용 해법의 길을 닦는다고 말합니다.
+- PromptQuorum은 플러그 키트를 금지하는 브라질 조문도, 간소화된 절차를 인정하는 조문도 읽지 못했습니다. 이것이 키트 연결이 합법이라는 뜻은 아닙니다. 연결하려면 먼저 지역 배전 회사에 문의하십시오.
+- 법안 PL 5376/2026: 주거용 태양광 간소화 마이크로 발전
+- **법안 PL 5376/2026은 가정용 저출력 플러그인 태양광 시스템을 위한 'Microgeração Solar Residencial Simplificada' 범주를 만들고 Lei 14.300/2022를 개정합니다.** 2026년 12월 23일에 읽은 [하원 페이지](https://www.camara.leg.br/propostas-legislativas/2646458)에는 제안자 José Medeiros 의원(PL/MT), 제출일 2026년 9월 15일, 상태 'Aguardando Designação de Relator(a) na
+- PromptQuorum은 하원 서버가 요청을 거부하여 법안 본문을 열지 못했습니다. 아래 세부 사항은 2차 보도인 [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495)에 근거합니다. 수용가 단위당 인버터 또는 마이크로 인버터 정격 출력 800 VA 이하, Inmetro와 ANEEL의 요건을 충족하는 인증 장비, 가급적 전자적인 간소화된 통보·등록 절차, 안전·구조·외관에 영향이 없
+- 법안은 수정되거나 다른 법안과 병합되거나 부결될 수 있습니다. 법률이 되어 ANEEL이 규정화하기 전까지 현행 규칙은 바뀌지 않으며, 읽은 시점에 하원 페이지에는 표결이 나와 있지 않았습니다.
+- **브라질의 분산형 발전 일반 규제는 ANEEL의 규범 결의 482/2012, Lei 14.300/2022, ANEEL의 REN 1.059/2023이라는 흐름을 따릅니다.** RN 482/2012가 먼저 분산형 발전의 보상 제도를 만들었고, [Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)(2022년 1월 6일자, 2022년 1월 7일 관보 게재)가 법적 근거를 부여했습니다. 이 법 제1조는 마이크로 발전을 설비 용량이 
+- [Canal Solar(2023년 2월 10일)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/)에 따르면 ANEEL의 REN 1.059/2023(2023년 2월 7일)은 REN 1.000/2021 중 마이크로·미니 발전의 접속, 요금 청구, 보상 제도 규칙을 개정하는 방식으로 이 법을 시행합니다. [ANEEL 등록 페이지](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manua
+- PromptQuorum이 2026년 12월 23일에 읽은 Lei 14.300/2022 조문에는 플러그 키트를 위한 범주나 예외가 나오지 않습니다. 이 읽기에서 발코니 키트는 마이크로 발전의 일반 규칙 아래에 들어가며, 이는 Lei 14.300을 중심으로 규제가 짜여 있다는 MIT Technology Review Brasil의 설명과 일치합니다.
+- 장비에 대해서는 Normas Brasil이 게재한 [Inmetro 규정 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)가 5 Wp 이상 태양광 모듈, 충전 컨트롤러, 배터리, 마이크로 인버터를 포함한 75 kW까지의 인버터에 적합성 평가를 의무화하며, 분산형 마이크로 발전 장비는 이를 충족해야 한다고 말합니다. 수입 키트에 어떻게 적용되는지는 PromptQuorum이 읽지 못했습니다.
+- 브라질은 잉여 전력을 발전차액지원 대신 크레딧으로 보상합니다. [Agência Senado(2022년 1월 7일)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia)에 따르면 잉여는 크레딧이 되어 60개월간 유효합니다. Lei 14.300/2022 제27조는 제26조의 경과 규정 대상이 아닌 단위에 대해 보상 전력에 부과되는 계통 비용의 비율을 2026년부터 60%, 2027년부터
+- 브라질의 분산형 발전 시장은 같은 것이 아닙니다
+- **ANEEL 등록부(2026년 10월 3일 기준)에서 분산형 태양광은 53.65 GW, 크레딧을 받는 수용가 단위는 약 895만 개입니다(Click Petróleo e Gás, 2026년 10월 4일).** 같은 보도는 4,656,839건의 등록을 세며 한 건은 한 가구가 아니라 한 프로젝트라고 지적합니다. [Canal Solar(2026년 2월 13일)](https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/)는 44 GW를 조금 넘는 용량을 보도했습니다.
+- 이 수치는 Lei 14.300/2022에 따른 일반 분산형 발전을 나타냅니다. [ANEEL 페이지](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida)의 방식에는 동일 장소 자가소비, 원격 자가소비, 여러 수용가 단위에 의한 발전, 공동 발전이 있습니다. 플러그인 발코니 시장이나 제도의 증거가 아닙니다. PromptQuorum이 읽은 자료에서 발코니 태양광 전용 보조금이나 보급 프로그램은 찾지 못했습니다.
+- 53.65 GW와 약 895만 개 수용가 단위를 발코니 태양광 전용 통계로 읽지 마십시오. 이는 일반 분산형 발전을 나타내며, PromptQuorum이 읽은 자료에서 플러그 키트 전용 보고 범주는 나타나지 않습니다.
+- PromptQuorum은 플러그인 발코니 키트를 금지하는 브라질 조문도, 간소화된 범주를 만드는 조문도 읽지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일과 20일)에 따르면 가정용 콘센트에 연결하는 플러그 앤 플레이 모델에는 전용 규제가 없어 보급이 국제 시장보다 덜 성숙합니다. 연결을 생각한다면 먼저 지역 배전 회사에 문의하십시오. 법률 자문이 아닙니다.
+- 2022년 1월 6일자 브라질의 마이크로·미니 분산형 발전 법적 체계입니다. 마이크로 발전을 교류 75 kW까지, 미니 발전을 75 kW 초과로 정의하며 출력 조절 가능 전원은 5 MW, 그 외는 3 MW까지입니다. 앞선 ANEEL의 RN 482/2012를 토대로 하며, ANEEL의 REN 1.059/2023이 시행 규정입니다.
+- 브라질에서 플러그인 태양광을 합법화하는 법안이 있습니까?
+- José Medeiros 의원(PL/MT)이 2026년 9월 15일에 제출한 법안 PL 5376/2026은 저출력 플러그인 시스템을 위한 'Microgeração Solar Residencial Simplificada' 범주를 제안합니다. 2026년 12월 23일에 읽은 하원 페이지에는 산업·상업·서비스 위원회의 보고위원 지정을 기다리는 상태였습니다. 이것은 제안이며 법률이 아닙니다.
+- 브라질은 잉여 태양광 전력에 발전차액지원을 지급합니까?
+- PromptQuorum이 읽은 자료에서는 그렇지 않습니다. 브라질의 분산형 발전 제도는 잉여를 크레딧으로 보상하며 Agência Senado(2022년 1월 7일)에 따르면 유효 기간은 60개월입니다. Lei 14.300/2022는 새 단위의 보상 전력에 계통 비용을 단계적으로 부과합니다(제27조에 따라 2026년 60%, 2027년 75%).
+- 브라질에 발코니 태양광 보조금 제도가 있습니까?
+- PromptQuorum이 읽은 자료에서 해당 제도는 찾지 못했습니다. 브라질의 큰 분산형 발전 시장은 ANEEL 등록부(2026년 10월 3일 기준) 53.65 GW이지만 발코니 전용이 아니라 일반 시장입니다. Atlas Público에 따르면 법안 PL 5376/2026은 저소득 가구를 위한 금융이나 보조 구매 같은 공공 정책을 언급하지만 법률이 아닙니다.
+- 브라질에서 발코니 태양광 보급이 다른 시장보다 더딘 이유는 무엇입니까?
+- MIT Technology Review Brasil(2026년 5월)은 보급이 덜 성숙한 것을 전용 규제의 부재와 연결하며, 브라질 아파트에서 더 흔한 방식은 발코니 키트가 아니라 공용부 지붕 설치, 공동 발전, 원격 자가소비라고 덧붙입니다.
+- 이것은 이 사이트의 포르투갈과 브라질 법적 비교와 어떤 관계입니까?
+- 포르투갈과 브라질 비교 글은 포르투갈의 법제화된 예외와 함께 브라질의 법적 상황을 다룹니다. 이 페이지는 브라질을 더 깊이 다루며, RN 482/2012에서 Lei 14.300/2022와 REN 1.059/2023으로 이어지는 규칙의 흐름, 2026년 법안, 큰 일반 분산형 발전 시장과 MIT Technology Review Brasil이 간소화된 규칙이 아직 없다고 보는 범주의 차이를 보여줍니다.
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 2026년 5월 15일: 플러그인 발코니 패널의 간소화된 범주 없음
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 2026년 5월 20일: 전용 규제 없음, 보급은 덜 성숙
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- 법안 PL 5376/2026의 하원 페이지: 제안자, 상태, 위원회
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- PL 5376/2026 내용에 대한 2차 보도(800 VA, 공동주택, ANEEL 기한)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Lei 14.300/2022 원문: 제1조의 정의, 제26조와 제27조의 경과 규정
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEEL의 마이크로·미니 발전소 등록 페이지, 2026년 6월 9일 갱신
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- ANEEL의 마이크로·미니 분산형 발전 개요와 방식
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- 2026년 9월 8일 ANEEL 뉴스: 계통 정비 규칙안
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 2023년 2월 10일: REN 1.059/2023이 시행하는 내용
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 2026년 12월 15일: ANEEL의 REN 1.191/2026과 정리 기간
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 2026년 12월 17일: ANEEL이 분산형 태양광 규칙을 강화
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 2026년 10월 4일: ANEEL 등록부(2026년 10월 3일 기준) 수치
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 2026년 2월 13일: 이전 용량 수치
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 2022년 1월 7일: 법의 내용, 60개월 유효 크레딧
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- 태양광 장비 적합성 평가에 대한 Inmetro 규정 140/2022(Normas Brasil 게재)
+- Solar de varanda no Brasil 2027: status e PL 5376/2026
+- O Brasil tem um dos maiores mercados de geração distribuída solar do mundo, mas esse mercado não é específico dos kits plug-in de varanda. Esta página é um relatório de status sobre essa lacuna: segundo a MIT Technology Review Brasil, ainda não existe uma categoria simplificada para kits ligados dir
+- Brasil: sem categoria simplificada para energia solar de varanda plug-in, segundo a MIT Technology Review Brasil (maio de 2026). O PL 5376/2026 propõe uma.
+- **A MIT Technology Review Brasil escreveu em maio de 2026 que o Brasil não tem categoria simplificada para kits solares plug-in de varanda. A PromptQuorum leu em 23 de dezembro de 2026 que o PL 5376/2026 propõe uma; a página da Câmara o mostrava aguardando relator.**
+- A PromptQuorum não leu nenhum texto brasileiro que proíba os kits plug-in de varanda, nem algum que crie uma categoria simplificada para eles. Segundo a MIT Technology Review Brasil (15 e 20 de maio de 2026), o modelo plug-and-play ligado à tomada ainda não conta com uma regulamentação específica, o
+- MIT Technology Review Brasil (15 de maio de 2026): “não surgiu até agora uma categoria simplificada” para painéis de varanda ligados a uma tomada residencial; o artigo de 20 de maio de 2026 diz que a adoção é “mais incipiente” do que em mercados internacionais
+- O PL 5376/2026 (José Medeiros, PL/MT), apresentado em 15 de setembro de 2026, propõe a “Microgeração Solar Residencial Simplificada”; a página da Câmara o mostrava aguardando relator em 23 de dezembro de 2026
+- Marco geral: a RN 482/2012 da ANEEL, depois a Lei 14.300/2022 (microgeração até 75 kW em CA; minigeração acima de 75 kW até 5 MW para fontes despacháveis ou 3 MW para não despacháveis), regulamentada pela REN 1.059/2023 da ANEEL
+- Dados do cadastro da ANEEL de 3 de outubro de 2026: 53,65 GW de solar distribuída e cerca de 8,95 milhões de unidades consumidoras com créditos, segundo o Click Petróleo e Gás: geração distribuída geral, não específica de varanda
+- O Brasil compensa excedentes com créditos, em vez de pagar uma tarifa feed-in; a PromptQuorum não encontrou nas fontes lidas nenhum programa de subsídio específico para varanda
+- Projeto de lei PL 5376/2026
+- O marco sob o qual se enquadraria
+- Últimos desdobramentos: projeto de lei, regulação e números
+- **Em 23 de dezembro de 2026, a PromptQuorum leu a página da Câmara dos Deputados sobre o projeto de lei PL 5376/2026, que propõe uma categoria simplificada para sistemas solares plug-in de baixa potência em residências. É uma proposta, não uma lei.** Segundo essa página, o deputado José Medeiros (PL
+- Do lado do regulador, o [Canal Solar (15 de dezembro de 2026)](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/) e a [pv magazine (17 de dezembro de 2026)](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/) informam que a ANEEL
+- Os dados do cadastro da ANEEL de 3 de outubro de 2026, relatados pelo [Click Petróleo e Gás (4 de outubro de 2026)](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01), mostram 53,6
+- As afirmações sobre a categoria plug-in ausente vêm de dois artigos da MIT Technology Review Brasil (15 e 20 de maio de 2026), listados em Fontes. Este é um resumo de informações públicas, não aconselhamento jurídico.
+- A MIT Technology Review Brasil (15 de maio de 2026) escreve que não surgiu no Brasil uma categoria simplificada para painéis de varanda ligados diretamente a uma tomada residencial; o artigo de 20 de maio de 2026 diz que o modelo “ainda não conta com uma regulamentação específica”.
+- O PL 5376/2026, apresentado em 15 de setembro de 2026, propõe uma categoria simplificada de microgeração solar residencial para sistemas plug-in e alteraria a Lei 14.300/2022. É uma proposta: em 23 de dezembro de 2026, a página da Câmara o mostrava aguardando relator.
+- Linhagem do marco geral: a Resolução Normativa 482/2012 da ANEEL, depois a Lei 14.300/2022 (6 de janeiro de 2022), regulamentada pela REN 1.059/2023 da ANEEL (7 de fevereiro de 2023). A PromptQuorum não encontrou categoria para kits plug-in no texto da Lei 14.300/2022 que leu.
+- A Lei 14.300/2022 define microgeração como até 75 kW em CA e minigeração como acima de 75 kW, até 5 MW para fontes despacháveis e até 3 MW para fontes não despacháveis.
+- Os dados do cadastro da ANEEL de 3 de outubro de 2026 mostram 53,65 GW de solar distribuída e cerca de 8,95 milhões de unidades consumidoras com créditos, segundo o Click Petróleo e Gás. É geração distribuída geral, não um mercado de varanda plug-in.
+- O Brasil compensa excedentes com créditos, e não com tarifa feed-in, e a PromptQuorum não encontrou nas fontes lidas nenhum programa de subsídio específico para varanda.
+- **A MIT Technology Review Brasil escreve que não surgiu no Brasil uma categoria simplificada para painéis solares de varanda ligados diretamente a uma tomada residencial.** O artigo de 15 de maio de 2026 ([O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-
+- O artigo de 15 de maio acrescenta que, nos apartamentos brasileiros, a rota mais comum continua sendo “sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto”, e não kits de varanda vendidos como um eletrodoméstico. Também observa que a ANEEL abriu e
+- A PromptQuorum não leu nenhum texto brasileiro que proíba kits plug-in, nem algum que lhes dê um processo simplificado. Isso não afirma que conectar um kit seja lícito: quem quiser conectar um deve consultar antes a distribuidora local.
+- Projeto de lei PL 5376/2026: microgeração solar residencial simplificada
+- **O PL 5376/2026 criaria uma categoria “Microgeração Solar Residencial Simplificada” para sistemas fotovoltaicos plug-in de baixa potência em residências e alteraria a Lei 14.300/2022.** A [página da Câmara dos Deputados](https://www.camara.leg.br/propostas-legislativas/2646458), lida em 23 de dezem
+- A PromptQuorum não conseguiu abrir o texto do projeto porque o servidor da Câmara recusou a solicitação; por isso, os detalhes a seguir vêm de um relato secundário, o [Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495): potência nominal
+- Um projeto de lei pode ser alterado, apensado a outros ou rejeitado. Ele não muda nada nas regras atuais até virar lei e a ANEEL regulamentá-lo, e a página da Câmara não mostrava votação na hora da leitura.
+- O marco sob o qual se enquadraria
+- **A regulação geral da geração distribuída no Brasil segue uma linhagem clara: a Resolução Normativa 482/2012 da ANEEL, depois a Lei 14.300/2022, depois a REN 1.059/2023 da ANEEL.** A RN 482/2012 criou primeiro o sistema de compensação para a geração distribuída, e a [Lei 14.300/2022](https://www.pl
+- Segundo o [Canal Solar (10 de fevereiro de 2023)](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/), a REN 1.059/2023 da ANEEL (7 de fevereiro de 2023) regulamenta a lei alterando a REN 1.000/2021 nas regras de conexão e faturamento de centrais de micro e minigera
+- No texto da Lei 14.300/2022 que a PromptQuorum leu em 23 de dezembro de 2026, não aparece categoria nem exceção para kits plug-in. Por essa leitura, um kit de varanda se enquadraria nas regras gerais de microgeração, o que combina com a descrição da MIT Technology Review Brasil de uma regulação orga
+- Quanto aos equipamentos, a [Portaria Inmetro 140/2022](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), como reproduzida pelo Normas Brasil, torna compulsória a avaliação da conformidade de módulos fotovoltaicos de 5 Wp ou mais, controladores de carga, baterias e inversores de a
+- O Brasil compensa excedentes com créditos, em vez de pagar uma tarifa feed-in: segundo a [Agência Senado (7 de janeiro de 2022)](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia), a energia excedente vira créditos com validade de 60 mes
+- **Os dados do cadastro da ANEEL de 3 de outubro de 2026 mostram 53,65 GW de solar distribuída e cerca de 8,95 milhões de unidades consumidoras com créditos, segundo o Click Petróleo e Gás (4 de outubro de 2026).** A mesma reportagem conta 4.656.839 registros e observa que cada registro é um projeto,
+- Esses números descrevem a geração distribuída geral sob a Lei 14.300/2022, cujas modalidades na [página da ANEEL](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida) incluem autoconsumo local e remoto, geração em múltiplas unidades consumidoras e geração compartilhada. Eles não são prova de
+- Não leia os 53,65 GW e os 8,95 milhões de unidades consumidoras como estatísticas de energia solar de varanda: eles descrevem a geração distribuída geral, e as fontes que a PromptQuorum leu não mostram categoria de relatório separada para kits plug-in.
+- A PromptQuorum não leu nenhum texto brasileiro que proíba os kits plug-in de varanda, nem algum que crie uma categoria simplificada para eles. Segundo a MIT Technology Review Brasil (15 e 20 de maio de 2026), o modelo plug-and-play ligado à tomada residencial ainda não conta com regulamentação espec
+- O marco legal brasileiro da micro e minigeração distribuída, datado de 6 de janeiro de 2022. Define microgeração como até 75 kW em CA e minigeração como acima de 75 kW, até 5 MW para fontes despacháveis ou 3 MW para não despacháveis, e se apoia na anterior RN 482/2012 da ANEEL. A REN 1.059/2023 da A
+- Existe um projeto de lei para legalizar a energia solar plug-in no Brasil?
+- O PL 5376/2026, apresentado pelo deputado José Medeiros (PL/MT) em 15 de setembro de 2026, propõe uma categoria “Microgeração Solar Residencial Simplificada” para sistemas plug-in de baixa potência. Segundo a página da Câmara dos Deputados lida em 23 de dezembro de 2026, ele aguardava relator na Com
+- O Brasil paga tarifa feed-in pelo excedente de energia solar?
+- Não nas fontes que a PromptQuorum leu: o sistema brasileiro de geração distribuída compensa excedentes com créditos, que segundo a Agência Senado (7 de janeiro de 2022) valem por 60 meses. A Lei 14.300/2022 introduz gradualmente cobranças de rede sobre a energia compensada para unidades mais novas: 
+- O Brasil tem programa de subsídio para energia solar de varanda?
+- A PromptQuorum não encontrou nenhum nas fontes lidas. O grande mercado brasileiro de geração distribuída, com 53,65 GW nos dados do cadastro da ANEEL de 3 de outubro de 2026, é geral e não específico de varanda. Segundo o Atlas Público, o PL 5376/2026 menciona políticas públicas para famílias de bai
+- A MIT Technology Review Brasil (maio de 2026) liga a adoção mais incipiente à falta de regulamentação específica e acrescenta que a rota mais comum nos apartamentos brasileiros são os sistemas em telhados de condomínios, a geração compartilhada ou o autoconsumo remoto, e não os kits de varanda.
+- O artigo de comparação Portugal/Brasil cobre a situação legal do Brasil ao lado da isenção codificada de Portugal. Esta página aprofunda o Brasil: a linhagem da RN 482/2012 à Lei 14.300/2022 e à REN 1.059/2023, o projeto de lei de 2026 e o contraste entre o grande mercado geral de geração distribuíd
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 15 de maio de 2026: sem categoria simplificada para painéis de varanda na tomada
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- MIT Technology Review Brasil, 20 de maio de 2026: sem regulamentação específica, adoção mais incipiente
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- Página da Câmara dos Deputados sobre o PL 5376/2026: autor, situação, comissões
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- Relato secundário sobre o conteúdo do PL 5376/2026 (800 VA, condomínios, prazo da ANEEL)
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Texto primário da Lei 14.300/2022: definições no art. 1º, transição nos arts. 26 e 27
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- Página de registro da ANEEL para centrais de micro e minigeração, atualizada em 9 de junho de 2026
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- Visão geral da ANEEL sobre micro e minigeração distribuída e suas modalidades
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- Notícia da ANEEL de 8 de setembro de 2026 sobre regras de preparação da rede
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar, 10 de fevereiro de 2023: o que a REN 1.059/2023 regulamenta
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar, 15 de dezembro de 2026: REN 1.191/2026 da ANEEL e a janela de regularização
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine, 17 de dezembro de 2026: ANEEL endurece regras da solar distribuída
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás, 4 de outubro de 2026: dados do cadastro da ANEEL de 3 de outubro de 2026
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar, 13 de fevereiro de 2026: números de capacidade anteriores
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado, 7 de janeiro de 2022: o que a lei faz, créditos com validade de 60 meses
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- Portaria Inmetro 140/2022 sobre avaliação da conformidade de equipamentos fotovoltaicos, como reproduzida pelo Normas Brasil
+- 巴西阳台光伏2027：现状与PL 5376/2026法案
+- 巴西拥有全球规模最大之一的分布式光伏发电市场，但这个市场并不专属于插电式阳台套件。本页是关于这一空白的现状报告：据《麻省理工科技评论》巴西版，直接接入插座的套件目前没有简化类别，2026年9月提交的一项法案提议设立这一类别。
+- 据《麻省理工科技评论》巴西版（2026年5月），巴西尚无针对插座式阳台光伏的简化类别。法案PL 5376/2026提议设立该类别，目前仍处于提案阶段。
+- 希望在葡萄牙与巴西法律对比之外了解巴西情况的阳台光伏购买者和市场观察者
+- **《麻省理工科技评论》巴西版在2026年5月写道，巴西没有针对插电式阳台光伏套件的简化类别。PromptQuorum于2026年12月23日读取到，法案PL 5376/2026提议设立该类别，众议院页面显示其正等待指定报告人。**
+- PromptQuorum没有读取到禁止插电式阳台套件的巴西条文，也没有读取到为其设立简化类别的条文。《麻省理工科技评论》巴西版（2026年5月15日和20日）称，接入插座的即插即用模式没有专门规定，因此其普及程度比国际市场“mais incipiente”（更不成熟）。法案PL 5376/2026提议设立简化类别，但它不是法律。巴西整体分布式发电市场规模很大，ANEEL登记数据（截至2026年10月3日）为53.65 GW，但这一数字并非阳台专用。本文不构成法律意见。
+- 《麻省理工科技评论》巴西版（2026年5月15日）：对于接入家用插座的阳台面板，“não surgiu até agora uma categoria simplificada”；其5月20日的文章称普及程度比国际市场“mais incipiente”
+- 法案PL 5376/2026（José Medeiros，PL/MT）于2026年9月15日提交，提议设立“Microgeração Solar Residencial Simplificada”；2026年12月23日众议院页面显示其等待指定报告人
+- 一般框架：ANEEL的RN 482/2012，其后是Lei 14.300/2022（微型发电最高交流75 kW；小型发电超过75 kW，可调度电源最高5 MW，不可调度电源最高3 MW），由ANEEL的REN 1.059/2023实施
+- ANEEL登记数据（截至2026年10月3日）：分布式光伏53.65 GW，约895万个用电单元获得抵扣额度，来自Click Petróleo e Gás；属一般分布式发电，并非阳台专用
+- 巴西以抵扣额度补偿余电，而非支付上网电价；PromptQuorum读取的资料中没有阳台专用补贴计划
+- **2026年12月23日，PromptQuorum读取了法案PL 5376/2026的[众议院页面](https://www.camara.leg.br/propostas-legislativas/2646458)，该法案提议为家庭低功率插电式光伏系统设立简化类别。这是提案，不是法律。** 据该页面，议员José Medeiros（PL/MT）于2026年9月15日提交，法案正等待在工业、商业与服务委员会指定报告人（[Câmara dos Deputados：PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/264
+- 监管机构方面，[Canal Solar（2026年12月15日）](https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/)和[pv magazine（2026年12月17日）](https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/)报道，ANEEL于2026年12月15日发布了规范决议1.191/2026（Resolução Normativa 1.191/20
+- [Click Petróleo e Gás（2026年10月4日）](https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01)转述的ANEEL登记数据（截至2026年10月3日）显示，分布式光伏为53.65 GW，分布式发电登记约466万条，获得抵扣额度的用电单元约895万个。[Canal Solar（2026年2
+- 关于缺少插头类别的表述，来自来源中列出的《麻省理工科技评论》巴西版两篇文章（2026年5月15日和20日）。本文是公开信息摘要，不构成法律意见。
+- 《麻省理工科技评论》巴西版（2026年5月15日）写道，巴西尚未出现针对直接接入家用插座的阳台面板的简化类别；其2026年5月20日的文章称该模式“ainda não conta com uma regulamentação específica”。
+- 2026年9月15日提交的法案PL 5376/2026提议为插电式系统设立住宅光伏微型发电简化类别，并将修订Lei 14.300/2022。这是提案：2026年12月23日众议院页面显示其等待指定报告人。
+- 一般框架的脉络：ANEEL的规范决议482/2012，其后是Lei 14.300/2022（2022年1月6日），由ANEEL的REN 1.059/2023（2023年2月7日）实施。PromptQuorum读取的Lei 14.300/2022文本中没有插电套件类别。
+- Lei 14.300/2022将微型发电定义为交流75 kW以内，将小型发电定义为超过75 kW，可调度电源最高5 MW，不可调度电源最高3 MW。
+- ANEEL登记数据（截至2026年10月3日）显示分布式光伏53.65 GW，约895万个用电单元获得抵扣额度（Click Petróleo e Gás）。这是一般分布式发电，并非阳台插电式市场。
+- 巴西以额度补偿余电，而非上网电价；PromptQuorum读取的资料中没有阳台专用补贴计划。
+- **《麻省理工科技评论》巴西版写道，巴西尚未出现针对直接接入家用插座的阳台光伏面板的简化类别。** 其2026年5月15日的文章（[O boom da energia solar de varanda está chegando?](https://mittechreview.com.br/solar-varanda-eua/)）称，尽管巴西有广泛的分布式发电市场，但监管“segue organizada em torno da micro e da minigeração distribuída prevista na Lei 14.300”，由ANEEL实施，并称“no Brasil, o
+- 5月15日的文章补充说，巴西公寓中更常见的途径仍是“sistemas instalados em telhados e coberturas de condomínios, geração compartilhada ou autoconsumo remoto”，而不是像家电一样销售的阳台套件。文章还指出，ANEEL在2026年就余电处理和计量现代化开展了意见征集，并称这些讨论为更小型、更数字化的住宅方案铺路。
+- PromptQuorum没有读取到禁止插头套件的巴西条文，也没有读取到赋予其简化流程的条文。这并不表示接入套件合法：想要接入的读者应先询问当地配电公司。
+- 法案PL 5376/2026：住宅光伏简化微型发电
+- **法案PL 5376/2026将为家庭低功率插电式光伏系统设立“Microgeração Solar Residencial Simplificada”类别，并修订Lei 14.300/2022。** 2026年12月23日读取的[众议院页面](https://www.camara.leg.br/propostas-legislativas/2646458)显示，提案人为José Medeiros（PL/MT），提交日期为2026年9月15日，状态为“Aguardando Designação de Relator(a) na Comissão de Indústria, Comércio 
+- 由于众议院服务器拒绝了请求，PromptQuorum未能打开法案正文，因此以下细节来自二手报道[Atlas Público](https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495)：每个用电单元在逆变器或微型逆变器处的额定输出上限为800 VA；设备须经认证并符合Inmetro和ANEEL要求；采用简化的、最好是电子化的通知与登记程序；除非影响安全、结构或外立面，不得在共有产权建筑的专有区域一概禁止；并由ANEEL在公布后180天内制定实施规则。
+- 法案可能被修改、与其他法案合并或被否决。在成为法律并由ANEEL制定实施规则之前，现行规则不会改变；读取时，众议院页面未显示任何表决。
+- **巴西分布式发电的一般监管遵循一条清晰的脉络：ANEEL的规范决议482/2012、Lei 14.300/2022，以及ANEEL的REN 1.059/2023。** RN 482/2012首先建立了分布式发电的补偿制度，[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)（2022年1月6日签署，2022年1月7日刊于官方公报）赋予其法律依据。该法第1条将微型发电定义为装机容量在交流75 kW以内的电站，将小型发电定义为超过75 kW，可调度电源最高5 MW，不可
+- 据[Canal Solar（2023年2月10日）](https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/)，ANEEL的REN 1.059/2023（2023年2月7日）通过修订REN 1.000/2021中关于微型和小型发电并网、计费及补偿制度的规则来实施该法。[ANEEL登记页面](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-miniger
+- 在PromptQuorum于2026年12月23日读取的Lei 14.300/2022文本中，没有出现针对插头套件的类别或例外。按这一读取，阳台套件属于微型发电的一般规则，这与《麻省理工科技评论》巴西版所称监管围绕Lei 14.300组织的说法一致。
+- 设备方面，Normas Brasil刊载的[Inmetro第140/2022号规定](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)将合格评定列为强制，适用于5 Wp及以上的光伏组件、充电控制器、电池以及75 kW以内（含微型逆变器）的逆变器，并称分布式微型发电设备须符合该规定。PromptQuorum没有读取其如何适用于进口套件。
+- 巴西以额度补偿余电，而非支付上网电价：据[Agência Senado（2022年1月7日）](https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia)，余电转为额度，有效期60个月。Lei 14.300/2022第27条规定，对不属于第26条过渡安排的单元，补偿电量所负担的电网成本比例为2026年起60%、2027年起75%、2028年起90%，2029年起适用第17条规则。第26条使该法公布时已存在或在12个月内提出申请的
+- **ANEEL登记数据（截至2026年10月3日）显示，分布式光伏为53.65 GW，约895万个用电单元获得抵扣额度（Click Petróleo e Gás，2026年10月4日）。** 同一报道统计了4,656,839条登记，并指出一条登记是一个项目而非一户家庭。[Canal Solar（2026年2月13日）](https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/)曾报道略高于44 GW。
+- 这些数字描述的是Lei 14.300/2022下的一般分布式发电，其方式见[ANEEL页面](https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida)，包括同址自用、异地自用、多用电单元发电和共享发电。它们不是插电式阳台市场或计划的证据。PromptQuorum读取的资料中没有阳台光伏专用的补贴或推广计划。
+- 请不要把53.65 GW和约895万个用电单元当作阳台光伏专用统计：它们描述的是一般分布式发电，PromptQuorum读取的资料并未显示插头套件有单独的申报类别。
+- PromptQuorum没有读取到禁止插电式阳台套件的巴西条文，也没有读取到设立简化类别的条文。据《麻省理工科技评论》巴西版（2026年5月15日和20日），接入家用插座的即插即用模式没有专门规定，普及程度比国际市场更不成熟。打算接入套件的读者应先询问当地配电公司。本文不构成法律意见。
+- 这是巴西2022年1月6日关于微型和小型分布式发电的法律框架。它将微型发电定义为交流75 kW以内，将小型发电定义为超过75 kW，可调度电源最高5 MW，其他最高3 MW，并建立在ANEEL此前的RN 482/2012之上。由ANEEL的REN 1.059/2023实施。
+- 议员José Medeiros（PL/MT）于2026年9月15日提交的法案PL 5376/2026提议为低功率插电式系统设立“Microgeração Solar Residencial Simplificada”类别。据2026年12月23日读取的众议院页面，它正等待在工业、商业与服务委员会指定报告人。这是提案，不是法律。
+- 在PromptQuorum读取的资料中不会：巴西的分布式发电制度以额度补偿余电，据Agência Senado（2022年1月7日），额度有效期60个月。Lei 14.300/2022对较新的单元逐步对补偿电量征收电网成本（依第27条，2026年60%，2027年75%）。
+- PromptQuorum读取的资料中没有发现。巴西规模庞大的分布式发电市场在ANEEL登记数据（截至2026年10月3日）中为53.65 GW，是一般市场而非阳台专用。据Atlas Público，法案PL 5376/2026提到针对低收入家庭的融资或补贴购买等公共政策，但它不是法律。
+- 《麻省理工科技评论》巴西版（2026年5月）把普及程度较不成熟与缺少专门规定联系起来，并补充说巴西公寓中更常见的途径是公共屋顶系统、共享发电或异地自用，而不是阳台套件。
+- 葡萄牙与巴西对比文章把巴西的法律状况与葡萄牙的法定例外放在一起讨论。本页深入巴西：从RN 482/2012到Lei 14.300/2022和REN 1.059/2023的规则脉络、2026年的法案，以及庞大的一般分布式发电市场与《麻省理工科技评论》巴西版认为尚无简化规则的类别之间的区别。
+- https://mittechreview.com.br/solar-varanda-eua/
+- O boom da energia solar de varanda está chegando? — MIT Technology Review Brasil
+- 《麻省理工科技评论》巴西版，2026年5月15日：插电式阳台面板没有简化类别
+- https://mittechreview.com.br/energia-solar-de-varanda/
+- Energia solar de varanda: a geração distribuída vai caber no apartamento? — MIT Technology Review Brasil
+- 《麻省理工科技评论》巴西版，2026年5月20日：没有专门规定，普及较不成熟
+- https://www.camara.leg.br/propostas-legislativas/2646458
+- PL 5376/2026 — Câmara dos Deputados
+- 法案PL 5376/2026的众议院页面：提案人、状态、委员会
+- https://atlaspublico.com.br/camara/noticias/jose-medeiros-apresenta-projeto-para-simplificar-87495
+- José Medeiros apresenta projeto para simplificar — Atlas Público
+- 关于PL 5376/2026内容的二手报道（800 VA、共有产权建筑、ANEEL期限）
+- https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm
+- Lei nº 14.300/2022 — Planalto
+- Lei 14.300/2022原文：第1条定义，第26条和第27条过渡安排
+- https://www.gov.br/aneel/pt-br/centrais-de-conteudos/manuais-modelos-e-instrucoes/micro-e-minigeracao-distribuida/registro-geracao-distribuida
+- Registro de geração distribuída — ANEEL
+- ANEEL微型和小型发电站登记页面，2026年6月9日更新
+- https://www.gov.br/aneel/pt-br/assuntos/geracao-distribuida
+- Micro e Minigeração Distribuída — ANEEL
+- https://www.gov.br/aneel/pt-br/assuntos/noticias/2026-defeso-eleitoral/aneel-propoe-novas-regras-para-preparar-a-rede-eletrica-para-geracao-solar-baterias-e-veiculos-eletricos
+- ANEEL propõe novas regras para preparar a rede elétrica — ANEEL
+- 2026年9月8日ANEEL新闻：电网准备规则提案
+- https://canalsolar.com.br/aneel-publica-resolucao-que-regulamenta-a-lei-14-300-2022/
+- ANEEL publica resolução que regulamenta a Lei 14.300/2022 — Canal Solar
+- Canal Solar，2023年2月10日：REN 1.059/2023实施的内容
+- https://canalsolar.com.br/aneel-publica-norma-gd-solar-a-revelia/
+- ANEEL publica norma sobre GD solar à revelia — Canal Solar
+- Canal Solar，2026年12月15日：ANEEL的REN 1.191/2026与整改窗口
+- https://www.pv-magazine.com/2026/12/17/aneel-tightens-brazil-distributed-solar-rules-and-battery-exports/
+- Regulator tightens Brazil distributed solar rules and battery exports — pv magazine
+- pv magazine，2026年12月17日：ANEEL收紧分布式光伏规则
+- https://clickpetroleoegas.com.br/geracao-distribuida-solar-chega-a-54-gw-e-ja-supera-a-potencia-de-todas-as-termeletricas-do-brasil-49-9-gw-mostram-dados-da-aneel-mhbb01
+- Geração distribuída solar chega a 54 GW — Click Petróleo e Gás
+- Click Petróleo e Gás，2026年10月4日：ANEEL登记数据（截至2026年10月3日）
+- https://canalsolar.com.br/gd-solar-capacidade-instalada-fevereiro/
+- GD solar: capacidade instalada em fevereiro — Canal Solar
+- Canal Solar，2026年2月13日：此前的装机数字
+- https://www12.senado.leg.br/noticias/materias/2022/01/07/sancionado-marco-legal-para-quem-gera-a-propria-energia
+- Sancionado marco legal para quem gera a própria energia — Agência Senado
+- Agência Senado，2022年1月7日：法律内容，额度有效期60个月
+- https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html
+- Portaria Inmetro nº 140/2022 — Normas Brasil
+- 关于光伏设备合格评定的Inmetro第140/2022号规定（Normas Brasil刊载）
