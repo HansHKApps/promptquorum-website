@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "thunderai-review",
         "title": "ThunderAI Review: A Thunderbird Add-on for AI Email Help with Cloud or Local Models",
         "url": "/power-local-llm/thunderai-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/chatbox-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "fastest-local-llms-low-end-pcs",
-        "title": "Fastest Local LLMs for Low-End PCs 2026: CPU-Only Guide",
-        "url": "/local-llms/fastest-local-llms-low-end-pcs",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 512,
+    "totalCount": 513,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 144,
+    "totalCount": 145,
     "capped": true
   },
   "LocalAI": {
@@ -3038,7 +3038,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "Atlarix": {
@@ -8818,7 +8818,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Zed": {
@@ -9154,7 +9154,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 44,
+    "totalCount": 45,
     "capped": true
   },
   "MaxKB": {
@@ -10458,7 +10458,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "multica": {
@@ -10473,6 +10473,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agentic-inbox-review",
         "title": "Agentic Inbox Review: A Self-Hosted Email Client With an AI Agent",
         "url": "/power-local-llm/agentic-inbox-review",
@@ -10480,7 +10488,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "nanobot": {
@@ -14257,6 +14265,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "paperclip-review",
         "title": "Paperclip Review: Open-Source Control Plane for AI Agent Teams",
         "url": "/power-local-llm/paperclip-review",
@@ -14272,7 +14288,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "LibreTranslate": {
@@ -15637,6 +15653,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictate-keyboard-review",
         "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
         "url": "/power-local-llm/dictate-keyboard-review",
@@ -15698,17 +15722,9 @@
         "url": "/local-llms/gpu-vs-ai-subscription-roi",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llms-vs-cloud-apis",
-        "title": "Local LLMs vs Cloud APIs: Which Should You Use in 2026?",
-        "url": "/local-llms/local-llms-vs-cloud-apis",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 359,
+    "totalCount": 360,
     "capped": true
   },
   "Qdrant": {
@@ -18717,6 +18733,36 @@
     "totalCount": 2,
     "capped": false
   },
+  "Bloks": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
   "Vibe": {
     "articles": [
       {
@@ -18812,9 +18858,17 @@
         "url": "/power-local-llm/localtext2voice-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Dictate Keyboard": {
