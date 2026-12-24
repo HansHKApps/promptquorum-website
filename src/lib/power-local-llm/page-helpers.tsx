@@ -1375,6 +1375,7 @@ const HUB_THEMES: Array<{
       'murmur-review',
       'subwave-review',
       'subtitle-edit-review',
+      'tero-subtitler-review',
       'home-assistant-assist-review',
       'llm-vision-review',
       'frigate-review',

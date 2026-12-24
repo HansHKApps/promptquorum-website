@@ -275,6 +275,7 @@ import { article as a_voicebox_review } from './articles/voicebox-review'
 import { article as a_krita_ai_diffusion_review } from './articles/krita-ai-diffusion-review'
 import { article as a_tolaria_review } from './articles/tolaria-review'
 import { article as a_subtitle_edit_review } from './articles/subtitle-edit-review'
+import { article as a_tero_subtitler_review } from './articles/tero-subtitler-review'
 import { article as a_home_assistant_assist_review } from './articles/home-assistant-assist-review'
 import { article as a_home_generative_agent_review } from './articles/home-generative-agent-review'
 import { article as a_ente_photos_review } from './articles/ente-photos-review'
@@ -1236,6 +1237,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'krita-ai-diffusion-review':                     a_krita_ai_diffusion_review,
   'tolaria-review':                                a_tolaria_review,
   'subtitle-edit-review':                          a_subtitle_edit_review,
+  'tero-subtitler-review':                         a_tero_subtitler_review,
   'home-assistant-assist-review':                  a_home_assistant_assist_review,
   'home-generative-agent-review':                  a_home_generative_agent_review,
   'ente-photos-review':                            a_ente_photos_review,
