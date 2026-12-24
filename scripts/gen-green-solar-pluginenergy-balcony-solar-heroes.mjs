@@ -15,39 +15,39 @@ const SLUG = 'green-solar-pluginenergy-balcony-solar'
 const SPECS = {
   en: {
     title: 'Green Solar and PluginEnergy: Balkonkraftwerk Shop Profile',
-    highlights: ['Per imprints: Austria and Germany', '2025 Stiftung Warentest included one set', 'Prices and returns per shop pages'],
+    highlights: ['Per imprints: Austria and Germany', 'Press: 2025 Stiftung Warentest had one set', 'Prices and returns per shop pages'],
   },
   de: {
     title: 'Green Solar und PluginEnergy: Balkonkraftwerk-Shops im Profil',
-    highlights: ['Laut Impressum: Österreich, Deutschland', 'Stiftung Warentest 2025 testete ein Set', 'Preise und Rückgabe laut Shops'],
+    highlights: ['Laut Impressum: Österreich, Deutschland', 'Laut Presse: Stiftung Warentest 2025, ein Set', 'Preise und Rückgabe laut Shops'],
   },
   fr: {
     title: 'Green Solar et PluginEnergy : profil des boutiques Balkonkraftwerk',
-    highlights: ['Mentions légales : Autriche, Allemagne', 'Stiftung Warentest 2025 : un kit testé', 'Prix et retours selon les boutiques'],
+    highlights: ['Mentions légales : Autriche, Allemagne', 'Presse : Stiftung Warentest 2025, un kit', 'Prix et retours selon les boutiques'],
   },
   ja: {
     title: 'Green SolarとPluginEnergyのショップ紹介',
-    highlights: ['運営者情報:オーストリア、ドイツ', '2025年テストに1セット', '価格と返品は各社ページより'],
+    highlights: ['運営者情報:オーストリア、ドイツ', '報道：2025年テストに1セット', '価格と返品は各社ページより'],
   },
   zh: {
     title: 'Green Solar与PluginEnergy商店简介',
-    highlights: ['法律声明：奥地利、德国', '2025年测试含一款套件', '价格与退货据商店页面'],
+    highlights: ['法律声明：奥地利、德国', '据报道：2025年测试含一款套件', '价格与退货据商店页面'],
   },
   es: {
     title: 'Green Solar y PluginEnergy: perfil de las tiendas Balkonkraftwerk',
-    highlights: ['Aviso legal: Austria y Alemania', 'Stiftung Warentest 2025 incluyó un kit', 'Precios y devoluciones según tiendas'],
+    highlights: ['Aviso legal: Austria y Alemania', 'Prensa: Stiftung Warentest 2025, un kit', 'Precios y devoluciones según tiendas'],
   },
   pt: {
     title: 'Green Solar e PluginEnergy: perfil das lojas de Balkonkraftwerk',
-    highlights: ['Dados legais: Áustria e Alemanha', 'Stiftung Warentest 2025 incluiu um kit', 'Preços e devoluções segundo as lojas'],
+    highlights: ['Dados legais: Áustria e Alemanha', 'Imprensa: Stiftung Warentest 2025, um kit', 'Preços e devoluções segundo as lojas'],
   },
   ar: {
     title: 'Green Solar — PluginEnergy — ملف المتجرين',
-    highlights: ['بحسب الإفصاح القانوني — النمسا، ألمانيا', 'اختبار Stiftung Warentest 2025 شمل طقمًا', 'الأسعار، الإرجاع — بحسب صفحات المتجرين'],
+    highlights: ['بحسب الإفصاح القانوني — النمسا، ألمانيا', 'بحسب الصحافة — اختبار Stiftung Warentest 2025 شمل طقمًا', 'الأسعار، الإرجاع — بحسب صفحات المتجرين'],
   },
   ko: {
     title: 'Green Solar와 PluginEnergy 쇼핑몰 소개',
-    highlights: ['사업자 정보: 오스트리아·독일', '2025년 시험에 세트 1종', '가격·반품은 각사 페이지 기준'],
+    highlights: ['사업자 정보: 오스트리아·독일', '보도: 2025년 시험에 세트 1종', '가격·반품은 각사 페이지 기준'],
   },
 }
 
