@@ -5663,6 +5663,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "alh-pro-review",
+        "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
+        "url": "/power-local-llm/alh-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
@@ -5724,17 +5732,9 @@
         "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 283,
+    "totalCount": 284,
     "capped": true
   },
   "Piper TTS": {
@@ -7911,6 +7911,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "alh-pro-review",
+        "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
+        "url": "/power-local-llm/alh-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "upscayl-review",
         "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
         "url": "/power-local-llm/upscayl-review",
@@ -7934,7 +7942,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "AnimateDiff": {
@@ -12896,7 +12904,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 123,
+    "totalCount": 124,
     "capped": true
   },
   "Sokuji": {
@@ -15653,6 +15661,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "alh-pro-review",
+        "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
+        "url": "/power-local-llm/alh-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "bloks-review",
         "title": "Bloks Review: Desktop App for a Team of AI Agents",
         "url": "/power-local-llm/bloks-review",
@@ -15714,17 +15730,9 @@
         "url": "/local-llms/chatbox-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gpu-vs-ai-subscription-roi",
-        "title": "GPU vs ChatGPT Plus 2026: When Buying a GPU Pays Back the Subscription",
-        "url": "/local-llms/gpu-vs-ai-subscription-roi",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 360,
+    "totalCount": 361,
     "capped": true
   },
   "Qdrant": {
@@ -18582,9 +18590,31 @@
         "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
         "dateModified": "2026-12-12",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "alh-pro-review",
+        "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
+        "url": "/power-local-llm/alh-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
+    "capped": false
+  },
+  "ALH Pro": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "alh-pro-review",
+        "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
+        "url": "/power-local-llm/alh-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Phosphene": {
@@ -19961,6 +19991,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "alh-pro-review",
+        "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
+        "url": "/power-local-llm/alh-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "upscayl-review",
         "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
         "url": "/power-local-llm/upscayl-review",
@@ -19968,7 +20006,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "5ire": {
