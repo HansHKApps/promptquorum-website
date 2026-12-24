@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 510,
+    "totalCount": 511,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 241,
+    "totalCount": 242,
     "capped": true
   },
   "vLLM": {
@@ -5697,22 +5697,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "askimo-review",
-        "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
-        "url": "/power-local-llm/askimo-review",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-ai-marketing-software-enterprise-2026",
-        "title": "Best AI-Powered Marketing Software for Enterprises 2026: Privacy-First Options Compared",
-        "url": "/power-local-llm/best-ai-marketing-software-enterprise",
+        "slug": "askimo-review",
+        "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
+        "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 274,
+    "totalCount": 277,
     "capped": true
   },
   "Piper TTS": {
@@ -7423,6 +7423,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "animatediff-video-generation-guide-2026",
         "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
         "url": "/power-local-llm/animatediff-video-generation-guide",
@@ -7476,25 +7492,9 @@
         "url": "/power-local-llm/lekh-ai-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chaterminal-review",
-        "title": "Mobile LM Server Review: Android App for Local Models and a Phone-Hosted API",
-        "url": "/power-local-llm/chaterminal-review",
-        "dateModified": "2026-12-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 45,
     "capped": true
   },
   "ComfyUI": {
@@ -7505,6 +7505,14 @@
         "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
         "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -7570,17 +7578,9 @@
         "url": "/power-local-llm/spiritbox-ultimate-review",
         "dateModified": "2026-12-15",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tina-review",
-        "title": "Tina Review: Ollama Client for iPhone with ComfyUI",
-        "url": "/power-local-llm/tina-review",
-        "dateModified": "2026-12-14",
-        "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 31,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -7591,6 +7591,14 @@
         "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
         "url": "/power-local-llm/automatic1111-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -7656,17 +7664,9 @@
         "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-12",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "text-generation-webui-review",
-        "title": "text-generation-webui in 2026: How Oobabooga's Local LLM UI Became \"TextGen\"",
-        "url": "/local-llms/text-generation-webui-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 17,
+    "totalCount": 18,
     "capped": true
   },
   "Invoke AI": {
@@ -7691,6 +7691,14 @@
         "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
         "url": "/power-local-llm/fooocus-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -7756,17 +7764,9 @@
         "url": "/power-local-llm/stable-diffusion-forge-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "invokeai-review",
-        "title": "InvokeAI Review: Professional-Grade Stable Diffusion Studio",
-        "url": "/power-local-llm/invokeai-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "StableSwarmUI": {
@@ -7851,6 +7851,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-image-generation-vs-cloud",
         "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
         "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
@@ -7864,17 +7872,9 @@
         "url": "/power-local-llm/krita-ai-diffusion-review",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "comfyui-review",
-        "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
-        "url": "/power-local-llm/comfyui-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Real-ESRGAN": {
@@ -7885,6 +7885,14 @@
         "title": "Real-ESRGAN Review: Free, Local AI Image Upscaler",
         "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "upscayl-review",
+        "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
+        "url": "/power-local-llm/upscayl-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -7904,7 +7912,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "AnimateDiff": {
@@ -9988,9 +9996,17 @@
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "MacWhisper": {
@@ -11255,6 +11271,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "superwhisper-review",
+        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
+        "url": "/power-local-llm/superwhisper-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voicestudio-review",
         "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
         "url": "/power-local-llm/voicestudio-review",
@@ -11268,17 +11292,9 @@
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "appflowy-review",
-        "title": "AppFlowy Review: Open-Source Notes and Projects Workspace with Optional Self-Hosting",
-        "url": "/power-local-llm/appflowy-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 51,
+    "totalCount": 52,
     "capped": true
   },
   "FluidVoice": {
@@ -15648,7 +15664,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 353,
+    "totalCount": 354,
     "capped": true
   },
   "Qdrant": {
@@ -18385,6 +18401,80 @@
     "totalCount": 2,
     "capped": false
   },
+  "Amuse": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "amuse-review",
+        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
+        "url": "/power-local-llm/amuse-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Stability Matrix": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Upscayl": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "upscayl-review",
+        "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
+        "url": "/power-local-llm/upscayl-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "real-esrgan-ai-image-upscaler-review",
+        "title": "Real-ESRGAN Review: Free, Local AI Image Upscaler",
+        "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Phosphene": {
     "articles": [
       {
@@ -18485,6 +18575,114 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Superwhisper": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "superwhisper-review",
+        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
+        "url": "/power-local-llm/superwhisper-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Vibe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vibe-transcribe-review",
+        "title": "Vibe Review: Free Local Audio and Video Transcription",
+        "url": "/power-local-llm/vibe-transcribe-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "snug-protocol-review",
+        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
+        "url": "/power-local-llm/snug-protocol-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "transcriptionsuite-review",
+        "title": "TranscriptionSuite Review: Free Local Speech-to-Text with Speaker Labels",
+        "url": "/power-local-llm/transcriptionsuite-review",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "quivr-self-hosted-knowledge-assistant-review",
+        "title": "Quivr Review: The Former \"Second Brain\" Is Now a Search Engine",
+        "url": "/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
+        "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "llm-hub-review",
+        "title": "LLM Hub Review: On-Device AI Suite for Android and iPhone",
+        "url": "/power-local-llm/llm-hub-review",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-models-tool-calling",
+        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
+        "url": "/power-local-llm/best-local-models-tool-calling",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "hyperlink-nexa-review",
+        "title": "Hyperlink (Nexa AI) Review: On-Device File Search",
+        "url": "/power-local-llm/hyperlink-nexa-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-generative-ai-review",
+        "title": "Open Generative AI Review: Open-Source Image and Video Studio",
+        "url": "/power-local-llm/open-generative-ai-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "omlx-review",
+        "title": "oMLX Review: Apple Silicon Inference Server With SSD Caching",
+        "url": "/power-local-llm/omlx-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 10,
     "capped": false
   },
   "MacParakeet": {
@@ -19192,9 +19390,17 @@
         "url": "/power-local-llm/localsr-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "upscayl-review",
+        "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
+        "url": "/power-local-llm/upscayl-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Mercury CLI": {
@@ -19508,9 +19714,17 @@
         "url": "/power-local-llm/chainner-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "upscayl-review",
+        "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
+        "url": "/power-local-llm/upscayl-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "5ire": {
@@ -19649,6 +19863,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -19664,7 +19886,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "DeepChat": {
@@ -21253,6 +21475,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stability-matrix-review",
+        "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
+        "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-train-operate-compared",
         "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
         "url": "/power-local-llm/local-llm-train-operate-compared",
@@ -21260,7 +21490,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "PR-Agent": {

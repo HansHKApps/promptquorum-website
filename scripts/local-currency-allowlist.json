@@ -228,6 +228,10 @@
     "src/lib/power-local-llm/articles/best-affiliate-tools-ai-developers-2026.ts": {
       "reason": "Remaining dollar amounts are vendor-billed USD terms (Runpod 10 dollar minimum load, Cursor 250 dollar referral cap); the page quotes no retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/superwhisper-review.ts": {
+      "reason": "All dollar amounts are Superwhisper plan prices billed by the maker in US dollars (Pro 8.49 monthly, 84.99 yearly, 249.99 lifetime per its price markup); no hardware or shop prices.",
+      "date": "2026-12-23"
     }
   }
 }
