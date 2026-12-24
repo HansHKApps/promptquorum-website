@@ -247,6 +247,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'keeploop':                                'keeploop',
   'davinci-resolve-studio':                  'davinci-resolve-studio',
   'raycast':                                'raycast',
+  'enconvo':                                'enconvo',
   'kerlig':                                 'kerlig',
   'immersive-translate':                    'immersive-translate',
   'thunderai':                               'thunderai',

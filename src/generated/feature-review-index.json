@@ -2189,6 +2189,11 @@
     "urlSlug": "raycast-review",
     "url": "/power-local-llm/raycast-review"
   },
+  "enconvo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "enconvo-review",
+    "url": "/power-local-llm/enconvo-review"
+  },
   "kerlig": {
     "cluster": "power-local-llm",
     "urlSlug": "kerlig-review",

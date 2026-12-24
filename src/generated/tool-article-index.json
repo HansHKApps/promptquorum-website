@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "frona-review",
         "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
         "url": "/power-local-llm/frona-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/kerlig-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "libre-webui-review",
-        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
-        "url": "/power-local-llm/libre-webui-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 529,
+    "totalCount": 530,
     "capped": true
   },
   "llama.cpp": {
@@ -885,6 +885,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "feeds-fun-review",
         "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
         "url": "/power-local-llm/feeds-fun-review",
@@ -938,17 +946,9 @@
         "url": "/local-llms/page-assist-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agenvoy-review",
-        "title": "Agenvoy Review: Local AI Agent in One Go Binary with MCP and Ollama",
-        "url": "/power-local-llm/agenvoy-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 252,
+    "totalCount": 253,
     "capped": true
   },
   "Atomic Chat": {
@@ -5763,6 +5763,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
@@ -5792,17 +5800,9 @@
         "url": "/power-local-llm/libre-webui-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "localtext2voice-review",
-        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
-        "url": "/power-local-llm/localtext2voice-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 296,
+    "totalCount": 297,
     "capped": true
   },
   "Piper TTS": {
@@ -11361,6 +11361,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
@@ -11406,17 +11414,9 @@
         "url": "/power-local-llm/loci-ai-review-offline-local-ai",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "minutes-review",
-        "title": "Minutes Review: Free Open-Source Meeting, Voice Memo and Dictation Memory for AI Agents",
-        "url": "/power-local-llm/minutes-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 56,
+    "totalCount": 57,
     "capped": true
   },
   "FluidVoice": {
@@ -12295,6 +12295,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "openwork-review",
         "title": "OpenWork Review: Open-Source Desktop AI Agent for Your Files",
         "url": "/power-local-llm/openwork-review",
@@ -12318,7 +12326,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Nanobrowser": {
@@ -15843,6 +15851,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "feeds-fun-review",
         "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
         "url": "/power-local-llm/feeds-fun-review",
@@ -15872,17 +15888,9 @@
         "url": "/power-local-llm/immersive-translate-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kuku-review",
-        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
-        "url": "/power-local-llm/kuku-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 370,
+    "totalCount": 371,
     "capped": true
   },
   "Qdrant": {
@@ -18847,6 +18855,28 @@
       }
     ],
     "totalCount": 5,
+    "capped": false
+  },
+  "Enconvo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Kerlig": {
