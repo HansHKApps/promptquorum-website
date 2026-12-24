@@ -814,6 +814,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'excire-foto-review',
   'mylio-photos-review',
   'acdsee-photo-studio-ultimate-review',
+  'aftershoot-review',
   'tonfotos-review',
   'ai-file-sorter-review',
   'home-gallery-review',
@@ -928,6 +929,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'amuse-review',
   // Keeploop review (MCP servers & skills / personal assistants, Mac menu-bar connector for Mail, Calendar, Messages, Notes, Contacts and Slack; hybrid) — 2026-12-24
   'keeploop-review',
+  // Raycast review (Overview & Reference, Mac and Windows launcher whose Raycast AI uses cloud models and, on the Pro plan, local models through Ollama; hybrid) — 2026-12-24
+  'raycast-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',
   // Guaardvark review (Images & Video, free MIT self-hosted AI studio with local chat and RAG, agents and video, image, music and voice generation) — 2026-12-24
@@ -1007,6 +1010,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'kelivo-review',
   'applio-review',
   'chainner-review',
+  // Topaz Video review (Overview & Reference, video enhancement for Windows and Mac, local GPU rendering + cloud rendering) — 2026-12-24
+  'topaz-video-review',
   '5ire-review',
   'selene-review',
   'short-video-factory-review',
