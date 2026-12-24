@@ -3004,6 +3004,11 @@
     "urlSlug": "activepieces-review",
     "url": "/power-local-llm/activepieces-review"
   },
+  "libre-webui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "libre-webui-review",
+    "url": "/power-local-llm/libre-webui-review"
+  },
   "tabpilot": {
     "cluster": "power-local-llm",
     "urlSlug": "tabpilot-review",

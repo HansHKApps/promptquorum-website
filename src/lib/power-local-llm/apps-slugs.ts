@@ -543,6 +543,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'fastgpt': 'fastgpt',
   'langbot': 'langbot',
   'localtext2voice': 'localtext2voice',
+  'libre-webui': 'libre-webui',
   'utsuwa': 'utsuwa',
 }
 

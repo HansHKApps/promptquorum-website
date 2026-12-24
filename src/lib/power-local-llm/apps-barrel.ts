@@ -616,6 +616,7 @@ import { app as app_trailsnap } from './apps/trailsnap'
 import { app as app_nocodb } from './apps/nocodb'
 import { app as app_typebot } from './apps/typebot'
 import { app as app_activepieces } from './apps/activepieces'
+import { app as app_libre_webui } from './apps/libre-webui'
 import { app as app_tabpilot } from './apps/tabpilot'
 import { app as app_opcode } from './apps/opcode'
 import { app as app_emdash } from './apps/emdash'
@@ -1229,6 +1230,7 @@ export const localAiApps: ToolRecord[] = [
   app_nocodb,
   app_typebot,
   app_activepieces,
+  app_libre_webui,
   app_tabpilot,
   app_opcode,
   app_emdash,

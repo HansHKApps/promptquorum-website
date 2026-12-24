@@ -1114,6 +1114,7 @@ const HUB_THEMES: Array<{
       'kruvo-review',
       'atomic-bot-review',
       'librechat-review',
+      'libre-webui-review',
       'obscurify-review',
       'hermes-agent-review',
       'msty-go-review',
