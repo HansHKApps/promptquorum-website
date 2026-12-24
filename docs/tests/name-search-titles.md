@@ -37,6 +37,7 @@ Only a correction of a wrong fact is allowed; record it there and note the date 
 
 | Page | Status | Commit |
 |---|---|---|
+| koboldcpp-review | DONE: 9 locales, risk PASS | a4b15a973 |
 | pocketpal-ai-review | DONE: 9 locales, risk PASS | 59c4baf2f |
 | tgpt-review | DONE: 9 locales, risk PASS 10/10 | 3d595697c |
 
