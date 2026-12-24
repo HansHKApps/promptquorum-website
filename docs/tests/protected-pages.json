@@ -1,0 +1,4 @@
+{
+  "note": "Pages whose title, description and content must not change until 'until' (inclusive). Enforced by scripts/check-protected-pages.mjs. Only a correction of a wrong fact is allowed: add {\"date\",\"note\"} to the entry's 'corrections'. Entry: {\"path\":\"/<cluster>/<slug>\",\"until\":\"YYYY-MM-DD\",\"reason\":\"...\",\"corrections\":[]}",
+  "pages": []
+}

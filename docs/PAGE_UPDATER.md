@@ -191,7 +191,7 @@ Examples: "Ollama vs LM Studio," "Best Local LLM Frontends," "One-Click Installe
 
 2. **Flag query-content mismatches** — if a top query asks about a model, tool, or concept that the page doesn't mention or mentions only in passing, that's a gap. Add or expand coverage for that query.
 
-3. **Flag zero-click high-impression queries** — these indicate the page is appearing but not compelling enough to earn clicks. Check if the title tag and meta description directly address these queries. If the query says "ollama vs lm studio vs gpt4all 2026" and the page title doesn't mention these tools, the title needs work.
+3. **Flag zero-click high-impression queries** — these indicate the page is appearing but not compelling enough to earn clicks. Check if the title tag and meta description directly address these queries. If the query says "ollama vs lm studio vs gpt4all 2026" and the page title doesn't mention these tools, the title needs work. **For a page that competes with an original (Step 0.3), matching the query words is necessary but not enough: the title must also carry the nugget (Step 0.4).**
 
 4. **Check position vs CTR** — queries at position 5-8 with 0% CTR have a title/description problem. Queries at position 10+ with 0% CTR are a ranking problem (content depth or authority). Different fixes needed.
 
@@ -215,7 +215,7 @@ Examples: "Ollama vs LM Studio," "Best Local LLM Frontends," "One-Click Installe
 node scripts/query-coverage.mjs <page-url> --queries-file <gsc-queries.csv> --top=20 [--locales=en,de,...] [--interactive]
 ```
 
-It grades every query A–D against the title, meta, H1, H2s, lead and FAQ questions, prints the gaps, proposes fix options (title / meta / H2 / FAQ / lead) and, with `--interactive`, records the options you confirm as a fix plan in `docs/seo-tracking/fix-plans/`. Apply the plan in this run, then re-run the script: the Step 4 checkboxes "top 5 queries are answered" and "title contains words from the top queries" are satisfied only when the targeted queries reach grade A. Matching is lexical, so judge synonyms by hand. Tag locale-specific queries (`de:...` or a `locale` CSV column); never translate query wording literally.
+It grades every query A–D against the title, meta, H1, H2s, lead and FAQ questions, prints the gaps, proposes fix options (title / meta / H2 / FAQ / lead) and, with `--interactive`, records the options you confirm as a fix plan in `docs/seo-tracking/fix-plans/`. Apply the plan in this run, then re-run the script: the Step 4 checkboxes "top 5 queries are answered" and "title contains words from the top queries" are satisfied only when the targeted queries reach grade A. Matching is lexical, so judge synonyms by hand. For a page with an original the script prints `differentiation missing` even when every query is grade A; that line must be cleared (or read `none found`) before the run is done. Tag locale-specific queries (`de:...` or a `locale` CSV column); never translate query wording literally.
 
 **Log the change so it can be measured** (Step 6): `npm run seo:log -- --slug <path> --queries "q1|q2" --position P --impressions N --clicks C --period "<window>" --field ... --old ... --new ...`. Deploys are on demand, so record the live date after shipping with `npm run seo:log -- --mark-deployed --all-pending --date YYYY-MM-DD`. At T+14 and T+28 Claude pulls the numbers itself with the `gsc` tool (`mcp__gsc__query`, `page_equals` per due page; CSV columns `page,clicks,impressions,position` and `query,clicks,impressions,position`; see the automatic measurement paragraph in `/geo-meta-optimizer`), then runs `npm run seo:measure -- --export pages.csv --exported YYYY-MM-DD [--queries-export queries.csv] --write`; `npm run seo:measure -- --status` lists what is due. A change logged without a baseline cannot be measured.
 
@@ -230,11 +230,80 @@ Control-aware read (2026-12-11): the per-page CTR test in `seo-measure.mjs` has 
 
 **Owner decisions 2026-12-11:** (1) freshness is the main driver of the gains seen so far (impressions and CTR), not position; the refresh tool does not improve rankings on existing queries by itself. (2) Internal linking across the site is planned as a separate linking project, not done page by page inside refresh runs; in this step only add links where a page genuinely needs one.
 
+### Step 0.3: Original source check (MANDATORY on every run, after the GSC pull; owner decision 2026-12-24)
+
+**Ask:** *Is there one original page, from one supplier, that is the source of truth for this subject?*
+
+It covers any page type: app, tool, hardware, model, service, platform, standard, official programme. One supplier's product or project qualifies. A subject with several suppliers, or a general topic, does not.
+
+| Answer | Page kind | Title job |
+|---|---|---|
+| Yes | Competes with an original | Give a reason to click us instead |
+| No (several suppliers or a general topic) | Comparison, overview or guide | Say what the reader can compare or decide (current rules) |
+
+Store it in the EN block of the article: `originalSource: '<URL of the original page>' | 'none'`.
+
+**Why:** when a searcher wants the original, a title that repeats the product name makes our result look like a weaker copy of it. Matching the query words is how we get shown; it is not why anyone clicks us.
+
+### Step 0.4: Differentiating nugget (MANDATORY for pages with an original)
+
+1. Read the original's title, description and first screen. Write down what it leads with. **We do not repeat that.**
+2. Look for what it does not lead with, in this order:
+   - who should not use or buy it, and why,
+   - real limits and requirements,
+   - costs, price traps, paid add-ons,
+   - risks: permissions, data leaving the machine, licence, unsigned installer, maintenance,
+   - a better alternative for a named case,
+   - something our page has that theirs cannot: a comparison or a neutral check.
+3. Sources: official docs and README, licence, release notes, issue tracker. A user report is labelled as a report.
+
+**A nugget passes only if all are true:** specific; sourced and dated; not led with by the original; affects the decision to buy, install, pay or trust; worth a click; answered on the first screen.
+
+Store it in the EN block:
+
+```ts
+nugget: { angle: '<short phrase in the words the title uses>', fact: '<the fact>', sourceUrl: '<URL>', readDate: 'YYYY-MM-DD' },
+// or
+nugget: 'none-found',
+```
+
+A price inside a nugget follows the price rules of the run (§ UPDATE RULE at the top).
+
+#### Writing rules for pages with an original
+
+- Prefer the contrarian angle when the facts carry it: "Who Should Not Use <Name>", "Skip <Name> If <condition>", "Before You Choose <Name>: <drawback>".
+- Say what to use instead, and when the product is the right choice.
+- No "hidden", "secret", "scam" or "dangerous" without proof. No claim of testing unless we tested.
+- Vary the formula. Choose it from the page's facts, not from the last page written.
+- The name stays in the title so it matches the search. The nugget comes with it.
+- The description gives a second fact.
+- **No nugget: keep the current title. Never manufacture one.**
+- Every locale: same fact, natural wording, checked against that language's own queries. Follow `docs/geo-translation.md`.
+- The nugget is answered on the first screen. All risk-gate rules (Step 5.7) apply to it: it is a statement about a named product, so it is sourced, dated and attributed.
+
+#### When a title may change
+
+The existing rule stands: **facts-only refreshes do not rewrite titles.**
+
+| Run | What happens |
+|---|---|
+| Facts-only refresh | Record `originalSource` and the nugget. Change the title only if it now contradicts the page |
+| SEO review, new page, or a page the owner names | Apply the nugget to title and description |
+| A nugget fact turns false | Correct it at once, in any run |
+
+Later runs, by any skill, **keep a nugget title unless its fact changed.** Never replace it with a generic "<Name> Review: Features, Pricing" title.
+
+#### Protected pages
+
+`docs/tests/protected-pages.json` lists pages with an end date. Until then, do not change their title, description or content, not even in a refresh run. `scripts/check-protected-pages.mjs` enforces it (`npm run check:page-updater`, and `scripts/session.sh finish` refuses the merge). Only a correction of a wrong fact is allowed: record `{ "date", "note" }` under the entry's `corrections`, and report it.
+
 ### Step 0.5: Competitor Gap Check (MANDATORY when GSC data exists; owner decision 2026-12-11)
 
 **Why:** a same-query test on 28 refreshed pages against 84 untouched pages (desktop, 4 Sep-8 Oct vs 13 Nov-10 Dec 2026) showed no proven position gain: refreshed pages stayed flat, untouched pages slipped. Step 0 widens query coverage (more impressions); nothing in the protocol looked at who ranks above the page. This step does.
 
 **Which queries:** from the Step 0 pull, take queries with average position 4 to 15 and at least 50 impressions in the window, max 3 per page (highest impressions first). Skip brand-name head queries, typos and operator/off-topic queries. Skip queries already at position 1 to 3.
+
+**Brand-name queries are not ignored:** they are handled by Steps 0.3 and 0.4. On a page that competes with an original, do not copy the angle of the top results for them.
 
 **What to do, per selected query (WebSearch, then WebFetch of the top 3 results; max 3 queries x 3 pages per page):**
 1. Open the pages ranking 1 to 3 for the query. Note which sub-topics, questions, tables, examples, numbers, tools and sources they cover.
@@ -246,6 +315,8 @@ Control-aware read (2026-12-11): the per-page CTR test in `seo-measure.mjs` has 
 **Measure it (tool: `npm run seo:qpos -- --pre pre.csv --post post.csv --from <date> --to <date>`, added 2026-12-11):** pull `[page,query]` rows per window and device with the gsc tool (slices until row_count < row_limit), then run it; it prints same-query position change for edited vs never-logged control pages with a bootstrap range. Also log the page with `seo:log` as usual, then compare same-query position against never-edited control pages at T+28/T+56 (fixed pre-window impression weights, queries present in both windows with at least 5 impressions before). Position per query is the success measure of this step, not page-level impressions.
 
 #### No-GSC mode: the Data-Free Meta Review
+
+**Steps 0.3 and 0.4 run here too: they need no GSC data.**
 
 When no GSC data exists, review the meta fields against the page itself instead of query data. Intent proxy = the page's own content + web research + the freshness tier. For **every locale block** (en, de, fr, ja, zh, es, pt, ar, ko), check and fix:
 
@@ -323,6 +394,7 @@ After updating, verify:
 - [ ] Benchmark references are consistent (don't use HumanEval in one table and SWE-bench in another without explanation)
 - [ ] The top 5 GSC queries by impressions are directly answered by the page content
 - [ ] The title tag contains words that match the highest-impression GSC queries
+- [ ] `originalSource` is set (Step 0.3). With an original: `nugget` is set (Step 0.4); where the run may change titles, the title carries it as well as the query words, the description gives a second fact and the first screen answers it
 - [ ] Zero-click high-impression queries have been addressed (content gap filled or title/meta improved)
 - [ ] If this page links to, or is linked from, a hub/comparison/review page for the same product — run the Step 4.5 Hub-vs-Review Price/Spec Cross-Check below
 
@@ -446,6 +518,11 @@ After completing the update, output a section-by-section report:
 - Currency fallbacks: [locale — product — reason] | none
 - Localization local-example (R3): ja added | present | none found; ko added | present | none found — source for each "added"
 - GSC data reviewed: [date range], [X] queries, [Y] impressions, [Z] clicks
+- Original source (Step 0.3): [URL | none]
+- Original leads with: [its title, description, first screen | n/a]
+- Nugget (Step 0.4): [angle — fact | none-found | n/a]; source: [URL, read date]
+- Title: old "[…]" → new "[… | unchanged, with reason]"
+- Protected page corrections: [date and note | none]
 - Top GSC query gaps addressed: [list queries that were missing from content]
 - Query coverage: [n] of [m] top queries at grade A before → [n'] after (`scripts/query-coverage.mjs`); fix plan: [path or N/A — no GSC data]
 - Logged: seo:log entry [id] with --queries and baseline; deploy date pending/recorded
@@ -549,15 +626,16 @@ A premise-check finding that saves a full refresh is a good outcome — log it i
 
 ### b. The agent brief carries the gates
 
-Every brief for a writing agent must include, in full (five elements):
+Every brief for a writing agent must include, in full (six elements):
 
 - The risk-pattern table (§Step 5.7 — Risk patterns the independent reviews actually found)
 - The translation gate reminder (`docs/geo-translation.md` must be opened and applied; `geo-translation: APPLIED` must appear in the report)
 - The freshness tier decision tree (evergreen / semi_annual / annual; workflow pages are evergreen, model/price/ranking pages are not)
 - The commit rules (see §d below)
 - The localization minimum R1-R6 (Step 5 *Localization minimum*; the brief template carries the text)
+- Steps 0.3 and 0.4 (original source and nugget), the writing and title-timing rules, and the protected-page list
 
-Use `docs/REFRESH_BRIEF_TEMPLATE.md` as the canonical starting point for every brief. Do not send a brief that omits any of these five elements — an agent that does not receive the gates will not apply them.
+Use `docs/REFRESH_BRIEF_TEMPLATE.md` as the canonical starting point for every brief. Do not send a brief that omits any of these six elements — an agent that does not receive the gates will not apply them.
 
 ### c. Independent review (mandatory for every batch)
 
@@ -757,6 +835,7 @@ npm run check:page-updater          # articles refreshed in the last 3 days + lo
 npm run test:article-skin           # same-DOM guard for the hub skin
 ```
 
+- **Original source and nugget:** a refreshed article in any of the six clusters fails without `originalSource`, and, when there is an original, without `nugget` (with `sourceUrl` and `readDate`). Required for `dateModified` from 2026-12-25; `prebuild` runs the same check, so a missing field fails the deploy build. A `PROTECTED` line means a protected page changed: revert it.
 - Any `INCOMPLETE` line is a failed run: fix it (usually Step 4.9, `designSkin: 'hub'` in all 9 locales, or Step 5 *Localization minimum* for a missing local currency) and re-run. The local-currency line is the one check in `check:page-updater` that also fails the exit code. Never hand back a "done" with an open line.
 - **Every 3rd page-updater run** (count them in the update report: "Run N since last sweep") also run the full sweep: `npm run check:page-updater -- --all`. It checks `designSkin` parity (all 9 locales or none) across every article in a skin-supporting cluster.
 - **No risk-checker report, no completion:** the Update Report must contain the risk-checker skill's gate line and score for every changed article file (Step 5.7). Missing or "manual" = INCOMPLETE.

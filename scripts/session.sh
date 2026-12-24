@@ -141,6 +141,11 @@ cmd_finish() {
     (cd "$dir" && node scripts/validate-localized-titles.mjs --changed=origin/main --strict) \
       || die "title check failed in $slug - fix the untranslated title(s), commit, then retry"
   fi
+  # Block a merge that edits a protected page (docs/tests/protected-pages.json).
+  if [ -f "$dir/scripts/check-protected-pages.mjs" ]; then
+    (cd "$dir" && node scripts/check-protected-pages.mjs --base=origin/main) \
+      || die "protected page changed in $slug - revert it (or record a fact correction), commit, then retry"
+  fi
   # Merge in a throwaway worktree so no session's checkout is touched.
   local tmp="/tmp/pq-finish-$slug"
   rm -rf "$tmp"

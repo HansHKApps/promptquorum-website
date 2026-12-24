@@ -21,6 +21,10 @@ en: {
   title: '...',                         // semi_annual must include year; evergreen must not
   seoTitle: '...',                      // ≤60 chars; drop "| PromptQuorum" if title >45 chars
 
+  // ── Original source + nugget (EN block; PAGE_UPDATER.md Steps 0.3 / 0.4) ──
+  originalSource: '<URL>' | 'none',    // [required] one supplier's official page, else 'none'
+  nugget: { angle, fact, sourceUrl, readDate } | 'none-found', // [required] when there is an original
+
   // ── Content Fields ─────────────────────────────────────────────────────
   intro: '...',
   metaDescription: '...',              // 140–160 chars

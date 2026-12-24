@@ -26,6 +26,8 @@ export interface PESection {
 
 export interface PEArticle {
   theme: string
+  originalSource?: string    // EN block: official page of the one supplier, or 'none' (docs/PAGE_UPDATER.md Step 0.3)
+  nugget?: { angle: string; fact: string; sourceUrl: string; readDate: string } | 'none-found' // EN block (Step 0.4)
   designSkin?: 'hub'         // Hub-template colours for this article (colour classes only; see components/article-skin/skin.ts)
   title?: string
   heroImage?: string
