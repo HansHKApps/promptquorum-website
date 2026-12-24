@@ -2189,6 +2189,11 @@
     "urlSlug": "raycast-review",
     "url": "/power-local-llm/raycast-review"
   },
+  "enconvo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "enconvo-review",
+    "url": "/power-local-llm/enconvo-review"
+  },
   "kerlig": {
     "cluster": "power-local-llm",
     "urlSlug": "kerlig-review",
@@ -2278,6 +2283,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "superwhisper-review",
     "url": "/power-local-llm/superwhisper-review"
+  },
+  "typingmind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typingmind-review",
+    "url": "/power-local-llm/typingmind-review"
   },
   "brainsoup": {
     "cluster": "power-local-llm",

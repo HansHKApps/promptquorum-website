@@ -27,17 +27,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "chatwise-review",
-        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
-        "url": "/power-local-llm/chatwise-review",
+        "slug": "doodlenote-review",
+        "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
+        "url": "/power-local-llm/doodlenote-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "doodlenote-review",
-        "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
-        "url": "/power-local-llm/doodlenote-review",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 530,
+    "totalCount": 531,
     "capped": true
   },
   "llama.cpp": {
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -885,9 +885,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "chatwise-review",
-        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
-        "url": "/power-local-llm/chatwise-review",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 253,
+    "totalCount": 254,
     "capped": true
   },
   "Atomic Chat": {
@@ -5763,6 +5763,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
@@ -5792,17 +5800,9 @@
         "url": "/power-local-llm/libre-webui-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "localtext2voice-review",
-        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
-        "url": "/power-local-llm/localtext2voice-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 296,
+    "totalCount": 298,
     "capped": true
   },
   "Piper TTS": {
@@ -11361,6 +11361,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
@@ -11406,17 +11414,9 @@
         "url": "/power-local-llm/loci-ai-review-offline-local-ai",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "minutes-review",
-        "title": "Minutes Review: Free Open-Source Meeting, Voice Memo and Dictation Memory for AI Agents",
-        "url": "/power-local-llm/minutes-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 56,
+    "totalCount": 57,
     "capped": true
   },
   "FluidVoice": {
@@ -12295,6 +12295,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "openwork-review",
         "title": "OpenWork Review: Open-Source Desktop AI Agent for Your Files",
         "url": "/power-local-llm/openwork-review",
@@ -12318,7 +12326,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Nanobrowser": {
@@ -15835,17 +15843,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "chatwise-review",
-        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
-        "url": "/power-local-llm/chatwise-review",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "dictate-keyboard-review",
-        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
-        "url": "/power-local-llm/dictate-keyboard-review",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -18849,6 +18857,28 @@
     "totalCount": 5,
     "capped": false
   },
+  "Enconvo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "enconvo-review",
+        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
+        "url": "/power-local-llm/enconvo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Kerlig": {
     "articles": [
       {
@@ -18883,28 +18913,6 @@
       }
     ],
     "totalCount": 1,
-    "capped": false
-  },
-  "ChatWise": {
-    "articles": [
-      {
-        "cluster": "power-local-llm",
-        "slug": "chatwise-review",
-        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
-        "url": "/power-local-llm/chatwise-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      }
-    ],
-    "totalCount": 2,
     "capped": false
   },
   "Utsuwa": {
@@ -19247,6 +19255,28 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "TypingMind": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "typingmind-review",
+        "title": "TypingMind Review: Chat Front End for Your Own API Keys and Model Servers",
+        "url": "/power-local-llm/typingmind-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],

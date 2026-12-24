@@ -936,6 +936,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'keeploop-review',
   // Raycast review (Overview & Reference, Mac and Windows launcher whose Raycast AI uses cloud models and, on the Pro plan, local models through Ollama; hybrid) — 2026-12-24
   'raycast-review',
+  'enconvo-review',
   // Kerlig review (Overview & Reference, Mac writing and chat app with own API keys and Ollama, LM Studio and Apple Foundation Models as local options per the maker; hybrid) — 2026-12-24
   'kerlig-review',
   'immersive-translate-review',
@@ -963,6 +964,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voiceink-review',
   // Superwhisper review (Overview & Reference, dictation for Mac/Windows/Linux/iOS/Android, local + cloud models) — 2026-12-23
   'superwhisper-review',
+  'typingmind-review',
   'brainsoup-review',
   // Yap review (Overview & Reference, free MIT Mac dictation app, Apple on-device Speech framework) — 2026-12-24
   'yap-dictation-review',
