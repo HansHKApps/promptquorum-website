@@ -1,8 +1,8 @@
 // Strata Review: A 125B-Parameter Open Model on a Gaming PC
 // Slug: strata-review
 // Companion to: ollama-review, llama-cpp-explained, koboldcpp-review, lucebox-review
-// Sources: the Niko1221/Strata GitHub repository (README, docs/SAFETY.md, docs/MAC.md, docs/HOW_IT_WORKS.md), its v0.2.2
-// release page and asset list, and the Hugging Face page of the model, all checked 2026-10-23 — no hands-on testing.
+// Sources: the Niko1221/Strata GitHub repository (README, docs/SAFETY.md, docs/MAC.md, docs/HOW_IT_WORKS.md), its v0.2.42
+// release page and asset list; facts re-checked 2026-12-24 — no hands-on testing.
 // No separate product website exists (GitHub homepage field and profile link are empty; a web search found none), so there is no
 // Website row. Prices: the app is free and the project lists no other prices, so non-EN blocks carry no currency figures.
 
@@ -11,21 +11,23 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
+    originalSource: "https://github.com/Niko1221/Strata",
+    nugget: {"angle":"the chat agent reads files without asking","fact":"The safety notes say that in Manual mode reading files and look-only commands do not ask, and the chat folder does not confine the agent.","sourceUrl":"https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md","readDate":"2026-12-24"},
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-en.webp',
     title: 'Strata Review: A 125B-Parameter Open Model on a Gaming PC',
-    seoTitle: 'Strata Review: Run a 125B Open Model on a Gaming PC',
+    seoTitle: "Before You Install Strata: the Windows App Is Unsigned",
     intro:
-      'Strata is an MIT-licensed engine, desktop app and Terminal tool that, per its README, runs Qwen3.8-Flash-Next, a 125-billion-parameter open model, on a gaming PC by sharing the work between graphics memory, RAM and the SSD. This review reflects the project\'s README, safety notes and v0.2.2 release page as checked on 23 October 2026.',
+      "Strata is an MIT-licensed engine, desktop app and Terminal tool that runs large open models on your own computer by sharing the work between graphics memory, RAM and the SSD. This review reflects the project’s README, install, model and safety guides and the v0.2.42 release, as checked on 24 December 2026.",
     metaDescription:
-      'Strata review: free, MIT-licensed engine and app that runs a 125B open model on a gaming PC. Requirements, installers, local API and unverified claims.',
+      "Strata’s Windows installer is unsigned, and its chat agent reads files without asking. What to check first, memory needs by model and alternatives.",
     twitterDescription:
-      'Strata review: an MIT-licensed app that runs a 125B open model on a gaming PC, with OpenAI- and Anthropic-style local APIs. Needs, claims, open questions.',
+      "Strata’s Windows installer is unsigned, and its chat agent reads files without asking. What to check first, memory needs by model and alternatives.",
     audience:
       'People with a gaming PC or a high-memory Mac who want to know what Strata needs, what it costs, how it installs and which of its speed and privacy claims the sources leave unconfirmed.',
     readTime: '9 min read',
@@ -42,23 +44,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (version 0.2.2, released 21 October 2026) is a free, MIT-licensed app and Terminal tool that, per its README, runs one 125-billion-parameter open model on an ordinary gaming PC and serves it to your other programs through a local API.** Every speed, quality and privacy statement in this review comes from the project; PromptQuorum has not installed or tested it.',
+      "**Strata (version 0.2.42, released 24 December 2026) is a free, MIT-licensed app and Terminal tool that runs large open models on your own computer and serves them to other programs through a local API.** Every speed, quality and privacy statement in this review comes from the project; PromptQuorum has not installed or tested it.",
     quickAnswerTop: {
       en: {
         question: 'What do I need to run Strata?',
         answer:
-          'At least 32 GB of RAM and graphics memory combined, about 80 GB of free disk and a supported graphics card or Apple Silicon Mac, according to the README. The app itself costs nothing.',
+          "A supported graphics card or an Apple Silicon Mac with macOS 15 or newer. Memory and disk needs depend on the model you choose. The app itself costs nothing.",
         bullets: [
-          'Supports NVIDIA RTX 20 to 50 series, AMD Radeon RX 6800 and newer, Intel Arc and Apple Silicon Macs.',
-          'Offers an OpenAI-compatible and an Anthropic-compatible API for tools such as Claude Code, Codex CLI and OpenCode.',
-          'Reads pictures; the picture reader is on by default for models that support it.',
-          'Installs with a double-click app or a one-line Terminal command.',
-        ],
-        updatedDate: '2026-10',
+  "Supports NVIDIA, AMD, Intel Arc, Apple Silicon and DGX Spark systems, with limits per platform.",
+  "Offers OpenAI-compatible and Anthropic-compatible APIs for tools such as Claude Code, Codex CLI and OpenCode.",
+  "Lists several model families, from small packs to very large ones.",
+  "Installs with one app file per system or a one-line Terminal command.",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: 'Quick Answer', anchor: 'quick-answer' },
+      { label: 'Quick Answer', anchor: 'quick-answer' }, { label: "Before You Install Strata", anchor: 'before-you-install' },
       { label: 'What Is Strata?', anchor: 'what-is-strata' },
       { label: 'Get It', anchor: 'get-it' },
       { label: 'What You Need', anchor: 'requirements' },
@@ -84,7 +86,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strata is an MIT-licensed engine and desktop app that runs a single 125-billion-parameter open model on a gaming PC.',
+            text: "Strata is an MIT-licensed engine and desktop app that runs large open models on your own computer.",
           },
           {
             type: 'plain-terms',
@@ -92,11 +94,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: the repository was created on 24 September 2026 and versions 0.2.0-beta, 0.2.1 and 0.2.2 appeared between 19 and 21 October 2026, so it is active but only a month old; no stale-project warning applies.',
+          "Maintenance: the repository was created on 24 September 2026 and version 0.2.42 was released on 24 December 2026, so it is very active but only three months old; no stale-project warning applies.",
           'License: MIT for Strata itself; each model file carries its own licence.',
           'Cost: free, with no account; support is voluntary.',
           'Installers: the Windows installer is not code-signed yet, per the README.',
-          'Basis: the README, safety notes and release page, read on 23 October 2026, with no hands-on testing.',
+          "Basis: the README, project guides and release page, read on 24 December 2026, with no hands-on testing.",
         ],
         callouts: [
           {
@@ -105,60 +107,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Before You Install Strata","content":"**Strata’s chats run through an agent that works with your files, so read its permission modes before the first chat.**","items":["What a quick install does not show: per the [safety notes](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), the default Manual mode reads files and runs look-only commands without asking, and the chat folder does not confine the agent.","Known limit: the [install guide](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) says macOS 15 reads prompts much more slowly on the Qwen engine, and Intel Arc has no desktop installer.","Be careful: the Windows installer is not code-signed, saved API keys for outside services are not encrypted, and the notes say there has been no outside security audit.","Alternatives: [Ollama](/power-local-llm/ollama-review), [KoboldCpp](/power-local-llm/koboldcpp-review) or [llama.cpp](/power-local-llm/llama-cpp-explained).","What this page adds: memory figures for each model family, limits per platform and the permission facts in one place."],"note":"Read on 24 December 2026; PromptQuorum has not installed or tested Strata."},
       overview: {
         id: 'what-is-strata',
         title: 'What Is Strata?',
         content: [
-          '**Strata is an inference engine, a desktop app and a Terminal client built around one model, Qwen3.8-Flash-Next, which the README describes as a 125-billion-parameter model that normally needs a server.** The Qwen team publishes the model on [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next); Strata, published under the GitHub account Niko1221, runs it on consumer hardware.',
-          'The README explains the trick with a library: the model is a team of 24,576 small specialists ("experts") and each word needs only 10 of them. The graphics card holds the most-used experts, RAM holds all of them and the SSD holds a 29 GB lookup table. A small helper also guesses the next few words, which the big model checks in one pass; the project says this returns the same answer 1.6 to 1.8 times sooner. The engine uses parts of [llama.cpp](https://github.com/ggml-org/llama.cpp), and the code lives at [Niko1221/Strata](https://github.com/Niko1221/Strata).',
-        ],
+  "**Strata is an inference engine, a desktop app and a Terminal client for running large open models locally.** It is published under the GitHub account Niko1221 and lists several model families, among them Qwen, DeepSeek, Mistral and Meta models.",
+  "Per the README, one model pack places its parts on the graphics card, in RAM or on the SSD as needed, so a model can be larger than the graphics memory. The project explains the method in [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md), and the code lives at [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+],
       },
       getIt: {
         id: 'get-it',
         title: 'Get It',
         content: [
-          '**Strata is downloaded from the Releases page on GitHub, one installer per system and graphics card.**',
-        ],
+  "**Strata is downloaded from the Releases page on GitHub, with one app installer per operating system.**",
+],
         columns: ['System and card', 'Download'],
         rows: [
-          { 'System and card': 'Windows, NVIDIA (driver 580+)', 'Download': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { 'System and card': 'Windows, older NVIDIA or driver', 'Download': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { 'System and card': 'Windows, AMD RX 9000 / R9700', 'Download': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { 'System and card': 'Windows, AMD RX 7000 / Strix Halo', 'Download': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { 'System and card': 'Linux, NVIDIA (driver 580+)', 'Download': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { 'System and card': 'Linux, older NVIDIA or driver', 'Download': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { 'System and card': 'Linux, AMD RX 9000 / R9700', 'Download': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { 'System and card': 'Linux, AMD RX 7000', 'Download': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { 'System and card': 'Linux, Strix Halo', 'Download': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { 'System and card': 'Mac, Apple Silicon (macOS 15+)', 'Download': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { 'System and card': 'Terminal, Linux and Mac', 'Download': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh) (one line from the README)' },
-          { 'System and card': 'Terminal, Windows', 'Download': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1) (one line from the README)' },
-          { 'System and card': 'Source code', 'Download': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { 'System and card': 'Safety and privacy notes', 'Download': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: 'Version reviewed: 0.2.2 (engine 0.1.47), published on 21 October 2026 per the GitHub release page, which is the latest upstream update at the time of checking. No separate product website was found: the repository\'s homepage field and the maintainer\'s profile link are empty, and a web search turned up only the repository and third-party write-ups. The README says the Windows installer is not code-signed, so Windows may show "Windows protected your PC", and Linux AppImages need FUSE 2. RX 6000 cards have no installer of their own, and the README says that engine is not yet tested on a real RX 6000 card.',
+  { "System and card": "Windows (x64)", Download: "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "System and card": "Linux (x86-64)", Download: "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "System and card": "Mac, Apple Silicon (macOS 15+)", Download: "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "System and card": "Terminal, Linux and Mac", Download: "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh) (one line from the README)" },
+  { "System and card": "Terminal, Windows", Download: "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1) (one line from the README)" },
+  { "System and card": "Source code", Download: "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "System and card": "Safety and privacy notes", Download: "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "Version reviewed: 0.2.42, published on 24 December 2026 per the GitHub release page, which is the latest upstream update at the time of checking. On Windows and Linux the app downloads the engine for your graphics card on first start. The Windows installer is not code-signed, so Windows shows \"Windows protected your PC\".",
       },
       requirements: {
         id: 'requirements',
         title: 'What You Need',
         content: [
-          '**Strata needs at least 32 GB of RAM and graphics memory (VRAM) combined, about 80 GB of free disk, a current graphics driver and Windows 10/11, Linux or macOS 15 or newer.** On a Mac or a Ryzen AI Max, the unified memory counts for both.',
-        ],
+  "**Strata needs a supported graphics card or Apple Silicon Mac, and memory and disk space that depend on the model.** x86-64 processors also need AVX2, FMA and F16C for the prebuilt engines.",
+],
         columns: ['Computer', 'Support per the README'],
         rows: [
-          { 'Computer': 'NVIDIA', 'Support per the README': 'GeForce RTX 20, 30, 40, 50 series, 12 GB or more' },
-          { 'Computer': 'AMD', 'Support per the README': 'Radeon RX 6800 and newer, Radeon AI PRO R9700, 12 GB or more' },
-          { 'Computer': 'Intel', 'Support per the README': 'Arc cards; the smallest model is tested on an Arc A750 (Linux) only' },
-          { 'Computer': 'Apple Silicon', 'Support per the README': 'M1 or newer, macOS 15 or newer; Intel Macs cannot run it' },
-          { 'Computer': 'Ryzen AI Max (Strix Halo)', 'Support per the README': 'Unified-memory systems, own installers for Windows and Linux' },
-        ],
-        note: 'Per the README, two or three cards of the same make can share a model; Strata never splits a model across NVIDIA and AMD cards. Older cards and processors have separate experimental pages in the repository.',
+  { Computer: "NVIDIA", "Support per the README": "GeForce RTX 20 to 50 series; GTX 10, Tesla P40 and V100 have their own guides" },
+  { Computer: "AMD", "Support per the README": "Radeon RX 6700 to 6900, RX 7600 to 7900, RX 9060 and 9070, AI PRO R9700" },
+  { Computer: "Intel", "Support per the README": "Arc B-Series and Arc Pro B70; the install guide says Linux and Terminal only" },
+  { Computer: "Apple Silicon", "Support per the README": "M1 or newer, macOS 15 or newer; Intel Macs cannot run it" },
+  { Computer: "Ryzen AI Max (Strix Halo)", "Support per the README": "Windows and Linux; unified memory counts once" },
+  { Computer: "NVIDIA DGX Spark", "Support per the README": "Linux ARM64, Terminal only (no desktop app)" },
+],
+        note: "Support differs by model and platform; check the project’s guide for your card before downloading a large model.",
       },
       pricing: {
         id: 'pricing',
         title: 'Pricing',
         content: [
-          '**Strata is free: the README states an MIT license, no account and no cloud.**',
+          '**Strata is free: the README states an MIT license, and no account needed.**',
         ],
         columns: ['Item', 'Cost (USD)'],
         rows: [
@@ -166,18 +163,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Model files', 'Cost (USD)': 'No price listed; own licences apply' },
           { 'Item': 'Support the project', 'Cost (USD)': 'Optional, via [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Read from the README on 23 October 2026. It also invites sponsors to make contact through the maintainer\'s [GitHub profile](https://github.com/Niko1221). The model download is the real cost: about 40 to 70 GB per the README.',
+        note: "Read from the README on 24 December 2026. The model download is the real cost in disk space and time; its size depends on the model, from about 10 GB to more than 100 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'How to Get Started',
         content: [
-          '**The steps follow the README\'s "Option A: the Strata app"; PromptQuorum has not run them.**',
-        ],
+  "**The steps follow the project’s install guide; PromptQuorum has not run them.**",
+],
         numberedItems: [
           {
             title: 'Compare your PC with the requirements',
-            whyItMatters: 'Check memory, free disk and graphics card against the table above before downloading.',
+            whyItMatters: 'Check your graphics card against the table above, and memory and disk space against the model you want.',
           },
           {
             title: 'Download the installer for your system and card',
@@ -185,11 +182,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Install and let the app read your PC',
-            whyItMatters: 'The first screen recommends a model that fits; press install. The model download is large and continues where it stopped if interrupted.',
+            whyItMatters: "On Windows and Linux the app first offers the engine for your graphics card; then choose a model and its storage folder and let it download.",
           },
           {
             title: 'Wait through the first load',
-            whyItMatters: 'The README says the PC can be slow or stop responding for 1 to 3 minutes while the model loads into RAM, longest the first time. Do not close the window.',
+            whyItMatters: "The install guide says the first launch can take time to check and prepare large model files; there is no fixed startup time.",
           },
           {
             title: 'Chat, or connect your other tools',
@@ -204,44 +201,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Every item below comes from the README or the project\'s docs.**',
         ],
         items: [
-          '**Local API.** The server offers an OpenAI-compatible API, an Anthropic-style API on the same port and the OpenAI Responses API for Codex CLI; `strata connect` prints settings for OpenCode, Codex CLI, Claude Code, oh-my-pi, pi, Hermes Agent and OpenClaw.',
-          '**Pictures.** Picture input is on by default for models that can read it; the reader runs on the processor when the graphics card has under 24 GB.',
-          '**Chat app.** The app has a Chat, a Monitor of model, GPU, CPU and RAM, a Models page and Settings; in Manual mode the chat asks before it changes a file or runs a command.',
-          '**Several cards.** Each graphics card can be set to Main, Helper or Off, and a thinking level (off, low, medium or high) can be chosen per chat.',
-          '**MCP.** AI tools can install, start and stop Strata through its MCP server.',
-          '**Terminal.** `strata launch` asks for model, context, pictures and access one question at a time; flags let scripts and AI agents run it without prompts.',
-        ],
+  "**Local API.** OpenAI-compatible and Anthropic-compatible APIs; `strata connect` shows setup steps for your coding tool.",
+  "**Pictures.** Several listed models have a vision add-on for reading images.",
+  "**Chat app.** Chats run through an agent that can read files, run commands and search the web; in Manual mode, the default, changes need your approval.",
+  "**Several cards.** The project documents [multi-GPU setups](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md).",
+  "**Terminal.** `strata launch` asks for model, context, storage folder and access; `--plan` shows what is missing before a download.",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: 'Model Sizes by Memory',
         content: [
-          '**Strata ships one model in several compressed sizes; the README says smaller sizes are faster and larger ones a bit smarter.**',
-        ],
-        columns: ['Memory (RAM + VRAM)', 'Size suggested by the README'],
+  "**The model decides how much memory you need.** These are the README’s own figures, not our measurements.",
+],
+        columns: [
+  "Model",
+  "Memory per the project",
+],
         rows: [
-          { 'Memory (RAM + VRAM)': '32 GB', 'Size suggested by the README': 'Gyro-S, or the Coder for code' },
-          { 'Memory (RAM + VRAM)': '40 GB', 'Size suggested by the README': 'Swift 1.5 IQ2_XS, or Gyro-M' },
-          { 'Memory (RAM + VRAM)': '48 GB', 'Size suggested by the README': 'IQ3_XXS: slower, better' },
-          { 'Memory (RAM + VRAM)': '64 GB', 'Size suggested by the README': 'IQ3_S: slowest, best' },
-          { 'Memory (RAM + VRAM)': '96 GB or more', 'Size suggested by the README': 'Unsloth UD-IQ4_XS up to Q8_0' },
-        ],
-        note: 'The README counts RAM plus VRAM less 5 GB that the system keeps. Gyro-S needs 27.6 GB of that memory for a 58.5 GB download and, per the README, has lower quality than IQ2_XS; Gyro-M needs 35 GB for a 92 GB download. The README says IQ3_S matches the full model on the published tests; PromptQuorum has not checked those tests.',
+  { Model: "Qwen4-35B-A3B", "Memory per the project": "Starts on a 6 GB card or a 16 GB Mac; packs 11.49 to 28.08 GB" },
+  { Model: "Mistral 5 NemoChonk Nano", "Memory per the project": "Starts on an 8 GB card; packs 35.53 or 47.22 GiB" },
+  { Model: "Meta Muse-Glimmer 1.5 30B", "Memory per the project": "Fits 11 to 32 GB cards; smaller cards use RAM too" },
+  { Model: "DeepSeek-V4.1-Flash", "Memory per the project": "12 GB cards or larger; packs from 96.71 GiB" },
+  { Model: "Qwen3.8-Flash-Next", "Memory per the project": "37.6 to 54.8 GB of RAM plus VRAM (ISTA-DASLab sizes)" },
+  { Model: "Tencent Hy4-Flash", "Memory per the project": "64 to 128 GB of RAM plus an 8 to 16 GB card" },
+  { Model: "Ling 3.2 Air", "Memory per the project": "96 GB of RAM or more, or 128 GB unified memory" },
+  { Model: "Inkling 2 Mini", "Memory per the project": "A 4 GB card is enough to start; packs about 10 to 19 GB" },
+],
+        note: "Card sizes are the README’s \"starts on\" or \"fits\" figures; more memory runs faster. Qwen3.8-Flash-Next figures come from the [model guide](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md), which also lists a coding variant for about 32 GB of RAM with a suitable card.",
       },
       speed: {
         id: 'speed',
         title: 'Speed: The Project\'s Numbers',
         content: [
-          '**The README reports 94 tokens per second for its fastest size and 53 for IQ3_S on an RTX 5070; PromptQuorum has not reproduced any figure.** A token is about three quarters of a word.',
-        ],
-        columns: ['Size and card', 'Answers (tok/s)', 'Prompt (tok/s)'],
-        rows: [
-          { 'Size and card': 'Q2_0, RTX 5070 (12 GB)', 'Answers (tok/s)': '94', 'Prompt (tok/s)': '2,650' },
-          { 'Size and card': 'IQ3_S, RTX 5070 (12 GB)', 'Answers (tok/s)': '53', 'Prompt (tok/s)': '1,620' },
-          { 'Size and card': 'Coder, RTX 5070 (12 GB)', 'Answers (tok/s)': '55', 'Prompt (tok/s)': '2,180' },
-          { 'Size and card': 'Q2_0, RX 9070 XT (16 GB)', 'Answers (tok/s)': '60', 'Prompt (tok/s)': '1,160' },
-        ],
-        note: 'Source: the README\'s "How fast is it?" tables, measured by the project on a Ryzen 5 7600 with 64 GB RAM (RTX 5070) and a Ryzen 9 3900X with 47 GB RAM (RX 9070 XT). The README adds that Strata reads the first message of a chat in full, at about one minute per 30,000 tokens, and that later messages start in seconds.',
+  "**We quote no speed figures: the README no longer prints speed tables.** The project collects results in its [community benchmarks](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); PromptQuorum has not reproduced any of them.",
+],
       },
       privacy: {
         id: 'privacy',
@@ -261,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Who Should Use It',
         items: [
-          '**Owners of a recent gaming PC or a high-memory Mac** who want one very large open model without renting a server.',
+          "**Owners of a recent gaming PC or a high-memory Mac** who want large open models without renting a server.",
           '**Developers who use Claude Code, Codex CLI or OpenCode** and want a local OpenAI- or Anthropic-style endpoint.',
           '**People who want chats kept on their own machine,** per the project\'s safety notes.',
         ],
@@ -272,8 +266,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Hands-on quality and speed.** PromptQuorum did not run Strata, so answer quality, the speed figures and the claim of matching the full model are the project\'s.',
           '**Privacy and download checks.** The no-telemetry, offline and signed-update statements were not checked against the code or network traffic.',
-          '**Maturity.** The repository dates from 24 September 2026 and showed 697 open issues on 23 October 2026; the Mac and Intel Arc paths are new in 0.2.2, and the project names few tested machines for them.',
-          '**Model choice.** The pages checked describe one model in several sizes plus a few named alternatives, not a general model library.',
+          "**Maturity.** The repository dates from 24 September 2026 and showed 2,023 open issues on 24 December 2026; support differs between NVIDIA, AMD, Intel Arc and Mac.",
+          "**Model choice.** The README lists its own set of model families and packs; check that the model you want is on it.",
         ],
       },
       vsAlternatives: {
@@ -282,8 +276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competitors and Alternatives',
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
-          { 'App': '[Ollama](/power-local-llm/ollama-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free / MIT', 'Key difference': 'One-command install and a large model library, not tied to a single model' },
-          { 'App': '[llama.cpp](/power-local-llm/llama-cpp-explained)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free / MIT', 'Key difference': 'The C++ engine behind many tools, including parts of Strata; command line first' },
+          { 'App': '[Ollama](/power-local-llm/ollama-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free / MIT', 'Key difference': "One-command install and a broad general model library" },
+          { 'App': '[llama.cpp](/power-local-llm/llama-cpp-explained)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free / MIT', 'Key difference': "General C++ engine behind many tools; Strata uses its model-preparation scripts" },
           { 'App': '[KoboldCpp](/power-local-llm/koboldcpp-review)', 'Platforms': 'Windows, Linux, macOS', 'Price / license': 'Free / AGPL 3.0', 'Key difference': 'Lightweight llama.cpp wrapper with a built-in web UI' },
           { 'App': '[Lucebox](/power-local-llm/lucebox-review)', 'Platforms': 'Linux', 'Price / license': 'Free / Apache-2.0', 'Key difference': 'Hand-tuned kernels and speculative decoding for specific consumer GPUs' },
         ],
@@ -295,38 +289,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Does Strata work without a graphics card?',
-            a: 'The README says the CUDA, HIP and SYCL engines need a card to start, so a PC needs a supported one. The Mac engine can run without a separate card.',
+            a: "The install guide lists a supported graphics card or an Apple Silicon Mac; it describes no CPU-only setup.",
           },
           {
             q: 'Can I use Strata with Claude Code?',
-            a: 'Per the README, yes, through the Anthropic-style API by setting ANTHROPIC_BASE_URL to the local address. The model that answers is Qwen3.8-Flash-Next, not a Claude model.',
+            a: "Per the README, yes, through the Anthropic-compatible API; `strata connect` shows the setup. The answers come from the local model you loaded, not from a Claude model.",
           },
           {
             q: 'Can I reach it from my phone or another PC?',
-            a: 'The README names `strata launch --access lan`, which creates an API key by default; `--no-api-key` skips the key and prints a warning.',
+            a: "The safety notes say the server listens on your PC only by default; if you pick wider access in `strata launch`, it creates an API key.",
           },
           {
             q: 'Is the Windows installer safe to run?',
-            a: 'The README says it is not code-signed yet and says the Terminal installer checks a SHA-256 hash. PromptQuorum has not verified either statement.',
+            a: "The project says the Windows installer is not code-signed yet. Its one-line install checks a SHA-256 hash that comes from the same release. PromptQuorum has not verified either.",
           },
-          { q: "What is the latest version of Strata?", a: "The latest release on GitHub is [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29), published on 8 December 2026. Checked on 11 December 2026. Changes made after the version this review describes are not covered here." },
+          { q: "What is the latest version of Strata?", a: "The latest release on GitHub is [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42), published on 24 December 2026. Checked on 24 December 2026." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Strata is a free, MIT-licensed app and Terminal tool that, per its README, makes a 125-billion-parameter open model usable on a gaming PC and exposes it through OpenAI- and Anthropic-style APIs; it shipped three releases in the week before this check and installs by double-click on Windows, Linux and Apple Silicon Macs. Against that, every speed, quality and privacy statement comes from the project, the repository is about a month old, the Windows installer is not code-signed and it is built around one model rather than a library. It suits people with enough combined memory who want that model for chat or coding agents; readers who want many models and a longer track record can compare [Ollama](/power-local-llm/ollama-review) or [llama.cpp](/power-local-llm/llama-cpp-explained).',
+          "Strata is a free, MIT-licensed app and Terminal tool that, per its README, makes large open models usable on your own computer and exposes them through OpenAI- and Anthropic-compatible APIs. It is updated very often and lists several model families. Against that, every speed, quality and privacy statement comes from the project, the repository is three months old, the Windows installer is not code-signed and support differs by graphics card. It suits people willing to follow a fast-changing project; readers who want a longer track record can compare [Ollama](/power-local-llm/ollama-review) or [llama.cpp](/power-local-llm/llama-cpp-explained).",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Strata on GitHub](https://github.com/Niko1221/Strata) — README, MIT license, requirements, install options, speed tables and credits, checked 23 October 2026.',
-          '[Strata v0.2.2 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.2) — release date, release notes and the installer file list.',
-          '[Strata safety notes](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) and [Mac guide](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — data handling, outbound connections and Mac limits.',
-          '[Qwen3.8-Flash-Next on Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — the model page that the README links.',
-        ],
+  "[Strata on GitHub](https://github.com/Niko1221/Strata) — README, MIT license, models and supported hardware, checked 24 December 2026.",
+  "[Strata v0.2.42 release](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — release date and installer files.",
+  "[Install guide](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) and [model guide](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — requirements and memory figures.",
+  "[Safety notes](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) and [Mac guide](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — data handling, agent permissions and Mac limits.",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -347,11 +341,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'Strata Review: A 125B-Parameter Open Model on a Gaming PC',
       description:
-        'Strata review: a free, MIT-licensed engine and app that runs a 125B open model on a gaming PC. Requirements, installers, local API and what the sources leave unconfirmed.',
+        "Strata review: a free, MIT-licensed engine and app for running large open models locally. Requirements, installers, local API and what the sources leave unconfirmed.",
       url: 'https://promptquorum.com/power-local-llm/strata-review',
       inLanguage: 'en',
       datePublished: '2026-10-23',
-      dateModified: '2026-12-11',
+      dateModified: "2026-12-24",
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -379,18 +373,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-de.webp',
     title: 'Strata-Rezension: Ein Open-Modell mit 125B Parametern auf dem Gaming-PC',
-    seoTitle: 'Strata-Rezension: 125B-Open-Modell auf dem Gaming-PC',
+    seoTitle: "Vor der Strata-Installation: Windows-App ohne Signatur",
     intro:
-      'Strata ist eine unter MIT lizenzierte Engine, Desktop-App und Terminal-Anwendung, die laut README Qwen3.8-Flash-Next, ein offenes Modell mit 125 Milliarden Parametern, auf einem Gaming-PC ausführt, indem sie die Arbeit auf Grafikspeicher, RAM und SSD verteilt. Diese Rezension gibt README, Sicherheitshinweise und die Release-Seite zu v0.2.2 wieder, wie am 23. Oktober 2026 geprüft.',
+      "Strata ist eine unter MIT lizenzierte Engine, Desktop-App und Terminal-Anwendung, die große offene Modelle auf dem eigenen Rechner ausführt, indem sie die Arbeit auf Grafikspeicher, RAM und SSD verteilt. Dieser Test gibt README, Installations-, Modell- und Sicherheitsanleitung des Projekts sowie das Release v0.2.42 wieder, Stand 24. Dezember 2026.",
     metaDescription:
-      'Strata-Rezension: kostenlose MIT-Engine und App, die ein 125B-Open-Modell auf dem Gaming-PC ausführt. Anforderungen, Installer, lokale API, offene Punkte.',
+      "Der Windows-Installer von Strata ist unsigniert, und der Chat-Agent liest Dateien ohne Rückfrage. Was vorab zu prüfen ist, Speicherbedarf, Alternativen.",
     twitterDescription:
-      'Strata-Rezension: MIT-App für ein 125B-Open-Modell auf dem Gaming-PC, mit lokalen APIs im OpenAI- und Anthropic-Stil. Bedarf, Angaben, offene Fragen.',
+      "Der Windows-Installer von Strata ist unsigniert, und der Chat-Agent liest Dateien ohne Rückfrage. Was vorab zu prüfen ist, Speicherbedarf, Alternativen.",
     audience:
       'Menschen mit einem Gaming-PC oder einem Mac mit viel Speicher, die wissen möchten, was Strata benötigt, was es kostet, wie es sich installiert und welche Geschwindigkeits- und Datenschutzangaben die Quellen unbestätigt lassen.',
     readTime: '9 Min. Lesezeit',
@@ -407,23 +401,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (Version 0.2.2, veröffentlicht am 21. Oktober 2026) ist eine kostenlose App und Terminal-Anwendung unter MIT-Lizenz, die laut README ein einziges offenes Modell mit 125 Milliarden Parametern auf einem gewöhnlichen Gaming-PC ausführt und es Ihren anderen Programmen über eine lokale API bereitstellt.** Jede Aussage zu Geschwindigkeit, Qualität und Datenschutz in dieser Rezension stammt vom Projekt; PromptQuorum hat Strata weder installiert noch getestet.',
+      "**Strata (Version 0.2.42, veröffentlicht am 24. Dezember 2026) ist eine kostenlose App und Terminal-Anwendung unter MIT-Lizenz, die große offene Modelle auf dem eigenen Rechner ausführt und sie anderen Programmen über eine lokale API bereitstellt.** Alle Angaben zu Geschwindigkeit, Qualität und Datenschutz stammen vom Projekt; PromptQuorum hat Strata nicht installiert oder getestet.",
     quickAnswerTop: {
       de: {
         question: 'Was brauche ich, um Strata auszuführen?',
         answer:
-          'Laut README mindestens 32 GB RAM und Grafikspeicher zusammen, etwa 80 GB freien Speicherplatz und eine unterstützte Grafikkarte oder einen Mac mit Apple Silicon. Die App selbst kostet nichts.',
+          "Eine unterstützte Grafikkarte oder einen Mac mit Apple Silicon und macOS 15 oder neuer. Speicher- und Plattenbedarf hängen vom gewählten Modell ab. Die App selbst kostet nichts.",
         bullets: [
-          'Unterstützt NVIDIA-RTX-Karten der Serien 20 bis 50, AMD Radeon RX 6800 und neuer, Intel Arc und Macs mit Apple Silicon.',
-          'Bietet eine OpenAI-kompatible und eine Anthropic-kompatible API für Werkzeuge wie Claude Code, Codex CLI und OpenCode.',
-          'Liest Bilder; der Bildleser ist für Modelle, die dies unterstützen, standardmäßig aktiv.',
-          'Installiert sich per Doppelklick als App oder mit einem einzeiligen Terminal-Befehl.',
-        ],
-        updatedDate: '2026-10',
+  "Unterstützt Systeme mit NVIDIA, AMD, Intel Arc, Apple Silicon und DGX Spark, mit Einschränkungen je Plattform.",
+  "Bietet OpenAI- und Anthropic-kompatible APIs für Werkzeuge wie Claude Code, Codex CLI und OpenCode.",
+  "Listet mehrere Modellfamilien, von kleinen Paketen bis zu sehr großen.",
+  "Installiert sich mit einer App-Datei pro System oder einem einzeiligen Terminal-Befehl.",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: 'Kurzantwort', anchor: 'quick-answer' },
+      { label: 'Kurzantwort', anchor: 'quick-answer' }, { label: "Bevor Sie Strata installieren", anchor: 'before-you-install' },
       { label: 'Was ist Strata?', anchor: 'what-is-strata' },
       { label: 'Bezugsquelle', anchor: 'get-it' },
       { label: 'Das brauchen Sie', anchor: 'requirements' },
@@ -449,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strata ist eine Engine und Desktop-App unter MIT-Lizenz, die ein einziges offenes Modell mit 125 Milliarden Parametern auf einem Gaming-PC ausführt.',
+            text: "Strata ist eine Engine und Desktop-App unter MIT-Lizenz, die große offene Modelle auf dem eigenen Rechner ausführt.",
           },
           {
             type: 'plain-terms',
@@ -457,11 +451,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Das Repository wurde am 24. September 2026 angelegt, und zwischen dem 19. und 21. Oktober 2026 erschienen die Versionen 0.2.0-beta, 0.2.1 und 0.2.2; das Projekt ist also aktiv, aber erst einen Monat alt, und eine Warnung vor einem veralteten Projekt gilt nicht.',
+          "Pflege: Das Repository wurde am 24. September 2026 angelegt, und Version 0.2.42 erschien am 24. Dezember 2026; das Projekt ist also sehr aktiv, aber erst drei Monate alt. Eine Warnung vor einem veralteten Projekt gilt nicht.",
           'Lizenz: MIT für Strata selbst; jede Modelldatei trägt ihre eigene Lizenz.',
           'Kosten: kostenlos und ohne Konto; Unterstützung ist freiwillig.',
           'Installer: Der Windows-Installer ist laut README noch nicht code-signiert.',
-          'Grundlage: README, Sicherheitshinweise und Release-Seite, gelesen am 23. Oktober 2026, ohne eigenen Praxistest.',
+          "Grundlage: README, Projektanleitungen und Release-Seite, gelesen am 24. Dezember 2026, ohne eigenen Praxistest.",
         ],
         callouts: [
           {
@@ -470,60 +464,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie Strata installieren","content":"**Die Chats in Strata laufen über einen Agenten, der mit Ihren Dateien arbeitet. Lesen Sie daher vor dem ersten Chat die Berechtigungsmodi.**","items":["Was die schnelle Installation nicht zeigt: Laut den [Sicherheitshinweisen](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) liest der Standardmodus Manual Dateien und führt reine Lesebefehle ohne Rückfrage aus; der Chat-Ordner begrenzt den Agenten nicht.","Bekannte Grenze: Laut [Installationsanleitung](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) liest die Qwen-Engine Prompts unter macOS 15 deutlich langsamer, und für Intel Arc gibt es keinen Desktop-Installer.","Vorsicht: Der Windows-Installer ist nicht code-signiert, gespeicherte API-Schlüssel für externe Dienste sind nicht verschlüsselt, und laut den Hinweisen gab es noch kein externes Sicherheitsaudit.","Alternativen: [Ollama](/de/power-local-llm/ollama-review), [KoboldCpp](/de/power-local-llm/koboldcpp-review) oder [llama.cpp](/de/power-local-llm/llama-cpp-explained).","Was diese Seite ergänzt: Speicherangaben je Modellfamilie, Grenzen je Plattform und die Fakten zu den Berechtigungen an einer Stelle."],"note":"Gelesen am 24. Dezember 2026; PromptQuorum hat Strata nicht installiert oder getestet."},
       overview: {
         id: 'what-is-strata',
         title: 'Was ist Strata?',
         content: [
-          '**Strata ist eine Inferenz-Engine, eine Desktop-App und ein Terminal-Client rund um ein einziges Modell, Qwen3.8-Flash-Next, das die README als Modell mit 125 Milliarden Parametern beschreibt, das normalerweise einen Server braucht.** Das Qwen-Team veröffentlicht das Modell auf [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next); Strata, veröffentlicht unter dem GitHub-Konto Niko1221, führt es auf Verbraucher-Hardware aus.',
-          'Die README erklärt den Kniff mit einer Bibliothek: Das Modell ist ein Team aus 24.576 kleinen Spezialisten („Experten“), und jedes Wort braucht nur 10 davon. Die Grafikkarte hält die am häufigsten genutzten Experten, der RAM hält alle, und die SSD hält eine Nachschlagetabelle von 29 GB. Ein kleiner Helfer rät außerdem die nächsten Wörter, die das große Modell in einem Durchgang prüft; das Projekt sagt, so komme dieselbe Antwort 1,6- bis 1,8-mal früher. Die Engine nutzt Teile von [llama.cpp](https://github.com/ggml-org/llama.cpp), und der Code liegt unter [Niko1221/Strata](https://github.com/Niko1221/Strata).',
-        ],
+  "**Strata ist eine Inferenz-Engine, eine Desktop-App und ein Terminal-Client, um große offene Modelle lokal auszuführen.** Veröffentlicht wird es unter dem GitHub-Konto Niko1221; es listet mehrere Modellfamilien, darunter Modelle von Qwen, DeepSeek, Mistral und Meta.",
+  "Laut README verteilt ein Modellpaket seine Teile je nach Bedarf auf Grafikkarte, RAM oder SSD, sodass ein Modell größer sein kann als der Grafikspeicher. Das Projekt erklärt das Verfahren unter [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md); der Code liegt bei [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+],
       },
       getIt: {
         id: 'get-it',
         title: 'Bezugsquelle',
         content: [
-          '**Strata wird von der Releases-Seite auf GitHub heruntergeladen, mit je einem Installer pro System und Grafikkarte.**',
-        ],
+  "**Strata wird von der Releases-Seite auf GitHub heruntergeladen, mit einem App-Installer pro Betriebssystem.**",
+],
         columns: ['System und Karte', 'Download'],
         rows: [
-          { 'System und Karte': 'Windows, NVIDIA (Treiber 580+)', 'Download': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { 'System und Karte': 'Windows, ältere NVIDIA oder Treiber', 'Download': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { 'System und Karte': 'Windows, AMD RX 9000 / R9700', 'Download': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { 'System und Karte': 'Windows, AMD RX 7000 / Strix Halo', 'Download': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { 'System und Karte': 'Linux, NVIDIA (Treiber 580+)', 'Download': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { 'System und Karte': 'Linux, ältere NVIDIA oder Treiber', 'Download': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { 'System und Karte': 'Linux, AMD RX 9000 / R9700', 'Download': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { 'System und Karte': 'Linux, AMD RX 7000', 'Download': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { 'System und Karte': 'Linux, Strix Halo', 'Download': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { 'System und Karte': 'Mac, Apple Silicon (macOS 15+)', 'Download': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { 'System und Karte': 'Terminal, Linux und Mac', 'Download': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh) (eine Zeile aus der README)' },
-          { 'System und Karte': 'Terminal, Windows', 'Download': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1) (eine Zeile aus der README)' },
-          { 'System und Karte': 'Quellcode', 'Download': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { 'System und Karte': 'Sicherheits- und Datenschutzhinweise', 'Download': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: 'Geprüfte Version: 0.2.2 (Engine 0.1.47), laut GitHub-Release-Seite am 21. Oktober 2026 veröffentlicht; das ist das neueste Upstream-Update zum Zeitpunkt der Prüfung. Eine eigene Produktwebsite wurde nicht gefunden: Das Homepage-Feld des Repositorys und der Profillink des Maintainers sind leer, und eine Websuche ergab nur das Repository und Beiträge Dritter. Laut README ist der Windows-Installer nicht code-signiert, daher kann Windows „Der Computer wurde durch Windows geschützt“ anzeigen, und Linux-AppImages brauchen FUSE 2. Für RX-6000-Karten gibt es keinen eigenen Installer, und laut README ist diese Engine noch nicht auf einer echten RX-6000-Karte getestet.',
+  { "System und Karte": "Windows (x64)", Download: "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "System und Karte": "Linux (x86-64)", Download: "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "System und Karte": "Mac, Apple Silicon (macOS 15+)", Download: "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "System und Karte": "Terminal, Linux und Mac", Download: "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh) (eine Zeile aus der README)" },
+  { "System und Karte": "Terminal, Windows", Download: "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1) (eine Zeile aus der README)" },
+  { "System und Karte": "Quellcode", Download: "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "System und Karte": "Sicherheits- und Datenschutzhinweise", Download: "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "Geprüfte Version: 0.2.42, laut GitHub-Release-Seite am 24. Dezember 2026 veröffentlicht; das ist das neueste Upstream-Update zum Zeitpunkt der Prüfung. Unter Windows und Linux lädt die App beim ersten Start die Engine für Ihre Grafikkarte herunter. Der Windows-Installer ist nicht code-signiert, daher zeigt Windows \"Windows protected your PC\".",
       },
       requirements: {
         id: 'requirements',
         title: 'Das brauchen Sie',
         content: [
-          '**Strata braucht mindestens 32 GB RAM und Grafikspeicher (VRAM) zusammen, etwa 80 GB freien Speicherplatz, einen aktuellen Grafiktreiber und Windows 10/11, Linux oder macOS 15 oder neuer.** Bei einem Mac oder einem Ryzen AI Max zählt der einheitliche Speicher für beides.',
-        ],
+  "**Strata braucht eine unterstützte Grafikkarte oder einen Mac mit Apple Silicon sowie Speicher und Plattenplatz, die vom Modell abhängen.** x86-64-Prozessoren benötigen für die fertigen Engines außerdem AVX2, FMA und F16C.",
+],
         columns: ['Rechner', 'Unterstützung laut README'],
         rows: [
-          { 'Rechner': 'NVIDIA', 'Unterstützung laut README': 'GeForce RTX 20, 30, 40, 50, ab 12 GB' },
-          { 'Rechner': 'AMD', 'Unterstützung laut README': 'Radeon RX 6800 und neuer, Radeon AI PRO R9700, ab 12 GB' },
-          { 'Rechner': 'Intel', 'Unterstützung laut README': 'Arc-Karten; das kleinste Modell ist nur auf einer Arc A750 (Linux) getestet' },
-          { 'Rechner': 'Apple Silicon', 'Unterstützung laut README': 'M1 oder neuer, macOS 15 oder neuer; Intel-Macs können es nicht ausführen' },
-          { 'Rechner': 'Ryzen AI Max (Strix Halo)', 'Unterstützung laut README': 'Systeme mit einheitlichem Speicher, eigene Installer für Windows und Linux' },
-        ],
-        note: 'Laut README können sich zwei oder drei Karten desselben Herstellers ein Modell teilen; Strata teilt ein Modell nie auf NVIDIA- und AMD-Karten auf. Für ältere Karten und Prozessoren gibt es im Repository eigene experimentelle Seiten.',
+  { Rechner: "NVIDIA", "Unterstützung laut README": "GeForce RTX 20 bis 50; für GTX 10, Tesla P40 und V100 gibt es eigene Anleitungen" },
+  { Rechner: "AMD", "Unterstützung laut README": "Radeon RX 6700 bis 6900, RX 7600 bis 7900, RX 9060 und 9070, AI PRO R9700" },
+  { Rechner: "Intel", "Unterstützung laut README": "Arc B-Serie und Arc Pro B70; laut Installationsanleitung nur Linux und Terminal" },
+  { Rechner: "Apple Silicon", "Unterstützung laut README": "M1 oder neuer, macOS 15 oder neuer; Intel-Macs können es nicht ausführen" },
+  { Rechner: "Ryzen AI Max (Strix Halo)", "Unterstützung laut README": "Windows und Linux; einheitlicher Speicher zählt nur einmal" },
+  { Rechner: "NVIDIA DGX Spark", "Unterstützung laut README": "Linux ARM64, nur Terminal (keine Desktop-App)" },
+],
+        note: "Die Unterstützung unterscheidet sich je nach Modell und Plattform; prüfen Sie die Projektanleitung für Ihre Karte, bevor Sie ein großes Modell laden.",
       },
       pricing: {
         id: 'pricing',
         title: 'Preise',
         content: [
-          '**Strata ist kostenlos: Die README nennt eine MIT-Lizenz, kein Konto und keine Cloud.**',
+          '**Strata ist kostenlos: Die README nennt eine MIT-Lizenz, kein Konto erforderlich.**',
         ],
         columns: ['Posten', 'Kosten (USD)'],
         rows: [
@@ -531,18 +520,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Posten': 'Modelldateien', 'Kosten (USD)': 'Kein Preis genannt; eigene Lizenzen gelten' },
           { 'Posten': 'Das Projekt unterstützen', 'Kosten (USD)': 'Optional, über [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Aus der README gelesen am 23. Oktober 2026. Sie lädt außerdem Sponsoren ein, über das [GitHub-Profil](https://github.com/Niko1221) des Maintainers Kontakt aufzunehmen. Die eigentlichen Kosten verursacht der Modell-Download: laut README etwa 40 bis 70 GB.',
+        note: "Aus der README gelesen am 24. Dezember 2026. Die eigentlichen Kosten sind Speicherplatz und Zeit für den Modell-Download; die Größe hängt vom Modell ab, von etwa 10 GB bis über 100 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'So gelingt der Einstieg',
         content: [
-          '**Die Schritte folgen dem README-Abschnitt „Option A: the Strata app“; PromptQuorum hat sie nicht ausgeführt.**',
-        ],
+  "**Die Schritte folgen der Installationsanleitung des Projekts; PromptQuorum hat sie nicht ausgeführt.**",
+],
         numberedItems: [
           {
             title: 'Den PC mit den Anforderungen abgleichen',
-            whyItMatters: 'Prüfen Sie vor dem Download Speicher, freien Speicherplatz und Grafikkarte anhand der Tabelle oben.',
+            whyItMatters: 'Prüfen Sie die Grafikkarte anhand der Tabelle oben sowie Speicher und Plattenplatz anhand des gewünschten Modells.',
           },
           {
             title: 'Den Installer für System und Karte herunterladen',
@@ -550,11 +539,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Installieren und die App den PC auslesen lassen',
-            whyItMatters: 'Der erste Bildschirm empfiehlt ein passendes Modell; klicken Sie auf „Installieren“. Der Modell-Download ist groß und wird nach einer Unterbrechung dort fortgesetzt, wo er stehen blieb.',
+            whyItMatters: "Unter Windows und Linux bietet die App zuerst die Engine für Ihre Grafikkarte an; danach wählen Sie Modell und Speicherordner und lassen das Modell herunterladen.",
           },
           {
             title: 'Das erste Laden abwarten',
-            whyItMatters: 'Laut README kann der PC 1 bis 3 Minuten langsam sein oder nicht reagieren, während das Modell in den RAM geladen wird, beim ersten Mal am längsten. Schließen Sie das Fenster nicht.',
+            whyItMatters: "Laut Installationsanleitung kann der erste Start dauern, weil große Modelldateien geprüft und vorbereitet werden; eine feste Startzeit gibt es nicht.",
           },
           {
             title: 'Chatten oder die anderen Werkzeuge verbinden',
@@ -569,44 +558,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jeder der folgenden Punkte stammt aus der README oder den Dokumenten des Projekts.**',
         ],
         items: [
-          '**Lokale API.** Der Server bietet eine OpenAI-kompatible API, eine API im Anthropic-Stil auf demselben Port und die OpenAI Responses API für Codex CLI; `strata connect` gibt Einstellungen für OpenCode, Codex CLI, Claude Code, oh-my-pi, pi, Hermes Agent und OpenClaw aus.',
-          '**Bilder.** Die Bildeingabe ist für Modelle, die Bilder lesen können, standardmäßig aktiv; der Bildleser läuft auf dem Prozessor, wenn die Grafikkarte unter 24 GB hat.',
-          '**Chat-App.** Die App hat einen Chat, einen Monitor für Modell, GPU, CPU und RAM, eine Modell-Seite und Einstellungen; im manuellen Modus fragt der Chat nach, bevor er eine Datei ändert oder einen Befehl ausführt.',
-          '**Mehrere Karten.** Jede Grafikkarte lässt sich auf „Main“, „Helper“ oder „Off“ setzen, und pro Chat lässt sich eine Denkstufe (aus, niedrig, mittel oder hoch) wählen.',
-          '**MCP.** KI-Werkzeuge können Strata über dessen MCP-Server installieren, starten und stoppen.',
-          '**Terminal.** `strata launch` fragt Modell, Kontext, Bilder und Zugriff nacheinander ab; mit Flags können Skripte und KI-Agenten es ohne Rückfragen ausführen.',
-        ],
+  "**Lokale API.** OpenAI- und Anthropic-kompatible APIs; `strata connect` zeigt die Einrichtung für Ihr Coding-Werkzeug.",
+  "**Bilder.** Mehrere gelistete Modelle haben ein Vision-Zusatzmodul zum Lesen von Bildern.",
+  "**Chat-App.** Chats laufen über einen Agenten, der Dateien lesen, Befehle ausführen und im Web suchen kann; im Standardmodus Manual brauchen Änderungen Ihre Zustimmung.",
+  "**Mehrere Karten.** Das Projekt dokumentiert [Multi-GPU-Setups](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md).",
+  "**Terminal.** `strata launch` fragt Modell, Kontext, Speicherordner und Zugriff ab; `--plan` zeigt vor dem Download, was fehlt.",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: 'Modellgrößen nach Speicher',
         content: [
-          '**Strata liefert ein Modell in mehreren komprimierten Größen; laut README sind kleinere Größen schneller und größere etwas klüger.**',
-        ],
-        columns: ['Speicher (RAM + VRAM)', 'Größe laut README'],
+  "**Das Modell bestimmt, wie viel Speicher Sie brauchen.** Dies sind die Angaben der README, keine eigenen Messungen.",
+],
+        columns: [
+  "Modell",
+  "Speicher laut Projekt",
+],
         rows: [
-          { 'Speicher (RAM + VRAM)': '32 GB', 'Größe laut README': 'Gyro-S oder der Coder für Code' },
-          { 'Speicher (RAM + VRAM)': '40 GB', 'Größe laut README': 'Swift 1.5 IQ2_XS oder Gyro-M' },
-          { 'Speicher (RAM + VRAM)': '48 GB', 'Größe laut README': 'IQ3_XXS: langsamer, besser' },
-          { 'Speicher (RAM + VRAM)': '64 GB', 'Größe laut README': 'IQ3_S: am langsamsten, am besten' },
-          { 'Speicher (RAM + VRAM)': '96 GB oder mehr', 'Größe laut README': 'Unsloth UD-IQ4_XS bis Q8_0' },
-        ],
-        note: 'Die README rechnet RAM plus VRAM abzüglich 5 GB, die das System behält. Gyro-S braucht von diesem Speicher 27,6 GB bei einem Download von 58,5 GB und hat laut README eine geringere Qualität als IQ2_XS; Gyro-M braucht 35 GB bei einem Download von 92 GB. Laut README entspricht IQ3_S in den veröffentlichten Tests dem vollständigen Modell; PromptQuorum hat diese Tests nicht geprüft.',
+  { Modell: "Qwen4-35B-A3B", "Speicher laut Projekt": "Startet auf einer 6-GB-Karte oder einem 16-GB-Mac; Pakete 11,49 bis 28,08 GB" },
+  { Modell: "Mistral 5 NemoChonk Nano", "Speicher laut Projekt": "Startet auf einer 8-GB-Karte; Pakete 35,53 oder 47,22 GiB" },
+  { Modell: "Meta Muse-Glimmer 1.5 30B", "Speicher laut Projekt": "Passt auf Karten mit 11 bis 32 GB; kleinere nutzen zusätzlich RAM" },
+  { Modell: "DeepSeek-V4.1-Flash", "Speicher laut Projekt": "Karten ab 12 GB; Pakete ab 96,71 GiB" },
+  { Modell: "Qwen3.8-Flash-Next", "Speicher laut Projekt": "37,6 bis 54,8 GB RAM plus VRAM (Größen von ISTA-DASLab)" },
+  { Modell: "Tencent Hy4-Flash", "Speicher laut Projekt": "64 bis 128 GB RAM plus eine Karte mit 8 bis 16 GB" },
+  { Modell: "Ling 3.2 Air", "Speicher laut Projekt": "96 GB RAM oder mehr, oder 128 GB einheitlicher Speicher" },
+  { Modell: "Inkling 2 Mini", "Speicher laut Projekt": "Eine 4-GB-Karte reicht zum Start; Pakete etwa 10 bis 19 GB" },
+],
+        note: "Die Kartengrößen sind die README-Angaben „startet auf“ oder „passt auf“; mehr Speicher ist schneller. Die Werte für Qwen3.8-Flash-Next stammen aus der [Modellanleitung](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md), die auch eine Coding-Variante für etwa 32 GB RAM mit passender Karte nennt.",
       },
       speed: {
         id: 'speed',
         title: 'Geschwindigkeit: Die Zahlen des Projekts',
         content: [
-          '**Die README nennt 94 Tokens pro Sekunde für die schnellste Größe und 53 für IQ3_S auf einer RTX 5070; PromptQuorum hat keine dieser Zahlen nachgemessen.** Ein Token entspricht etwa drei Vierteln eines Wortes.',
-        ],
-        columns: ['Größe und Karte', 'Antworten (Tok./s)', 'Prompt (Tok./s)'],
-        rows: [
-          { 'Größe und Karte': 'Q2_0, RTX 5070 (12 GB)', 'Antworten (Tok./s)': '94', 'Prompt (Tok./s)': '2.650' },
-          { 'Größe und Karte': 'IQ3_S, RTX 5070 (12 GB)', 'Antworten (Tok./s)': '53', 'Prompt (Tok./s)': '1.620' },
-          { 'Größe und Karte': 'Coder, RTX 5070 (12 GB)', 'Antworten (Tok./s)': '55', 'Prompt (Tok./s)': '2.180' },
-          { 'Größe und Karte': 'Q2_0, RX 9070 XT (16 GB)', 'Antworten (Tok./s)': '60', 'Prompt (Tok./s)': '1.160' },
-        ],
-        note: 'Quelle: die Tabellen „How fast is it?“ der README, vom Projekt gemessen auf einem Ryzen 5 7600 mit 64 GB RAM (RTX 5070) und einem Ryzen 9 3900X mit 47 GB RAM (RX 9070 XT). Die README fügt hinzu, dass Strata die erste Nachricht eines Chats vollständig liest, mit etwa einer Minute pro 30.000 Tokens, und dass spätere Nachrichten in Sekunden starten.',
+  "**Wir nennen keine Geschwindigkeitswerte: Die README enthält keine Geschwindigkeitstabellen mehr.** Das Projekt sammelt Ergebnisse in seinen [Community-Benchmarks](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); PromptQuorum hat keine davon nachgemessen.",
+],
       },
       privacy: {
         id: 'privacy',
@@ -626,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Für wen sich die App eignet',
         items: [
-          '**Besitzer eines aktuellen Gaming-PCs oder eines Macs mit viel Speicher,** die ein sehr großes offenes Modell ohne gemieteten Server nutzen möchten.',
+          "**Besitzer eines aktuellen Gaming-PCs oder eines Macs mit viel Speicher,** die große offene Modelle ohne gemieteten Server nutzen möchten.",
           '**Entwickler, die Claude Code, Codex CLI oder OpenCode nutzen** und einen lokalen Endpunkt im OpenAI- oder Anthropic-Stil wünschen.',
           '**Menschen, die ihre Chats laut den Sicherheitshinweisen des Projekts auf dem eigenen Rechner behalten möchten.**',
         ],
@@ -637,8 +623,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualität und Geschwindigkeit im Praxistest.** PromptQuorum hat Strata nicht ausgeführt; Antwortqualität, die Geschwindigkeitszahlen und die Aussage, dem vollständigen Modell zu entsprechen, stammen daher vom Projekt.',
           '**Datenschutz- und Download-Prüfungen.** Die Aussagen zu fehlender Telemetrie, Offline-Betrieb und signierten Updates wurden nicht anhand von Code oder Netzwerkverkehr geprüft.',
-          '**Reife.** Das Repository stammt vom 24. September 2026 und zeigte am 23. Oktober 2026 697 offene Issues; die Pfade für Mac und Intel Arc sind neu in 0.2.2, und das Projekt nennt dafür nur wenige getestete Rechner.',
-          '**Modellauswahl.** Die geprüften Seiten beschreiben ein Modell in mehreren Größen sowie einige benannte Alternativen, keine allgemeine Modellbibliothek.',
+          "**Reife.** Das Repository stammt vom 24. September 2026 und zeigte am 24. Dezember 2026 2.023 offene Issues; die Unterstützung unterscheidet sich zwischen NVIDIA, AMD, Intel Arc und Mac.",
+          "**Modellauswahl.** Die README listet eine eigene Auswahl an Modellfamilien und Paketen; prüfen Sie, ob Ihr Wunschmodell dabei ist.",
         ],
       },
       vsAlternatives: {
@@ -647,8 +633,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wettbewerber und Alternativen',
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Hauptunterschied'],
         rows: [
-          { 'App': '[Ollama](/de/power-local-llm/ollama-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos / MIT', 'Hauptunterschied': 'Installation mit einem Befehl und große Modellbibliothek, nicht an ein einzelnes Modell gebunden' },
-          { 'App': '[llama.cpp](/de/power-local-llm/llama-cpp-explained)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos / MIT', 'Hauptunterschied': 'Die C++-Engine hinter vielen Werkzeugen, auch hinter Teilen von Strata; Kommandozeile zuerst' },
+          { 'App': '[Ollama](/de/power-local-llm/ollama-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos / MIT', 'Hauptunterschied': "Installation mit einem Befehl und breite allgemeine Modellbibliothek" },
+          { 'App': '[llama.cpp](/de/power-local-llm/llama-cpp-explained)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos / MIT', 'Hauptunterschied': "Allgemeine C++-Engine hinter vielen Werkzeugen; Strata nutzt ihre Skripte zur Modellaufbereitung" },
           { 'App': '[KoboldCpp](/de/power-local-llm/koboldcpp-review)', 'Plattformen': 'Windows, Linux, macOS', 'Preis / Lizenz': 'Kostenlos / AGPL 3.0', 'Hauptunterschied': 'Schlanker llama.cpp-Wrapper mit eingebauter Web-Oberfläche' },
           { 'App': '[Lucebox](/de/power-local-llm/lucebox-review)', 'Plattformen': 'Linux', 'Preis / Lizenz': 'Kostenlos / Apache-2.0', 'Hauptunterschied': 'Handoptimierte Kernels und spekulatives Decodieren für bestimmte Consumer-GPUs' },
         ],
@@ -660,38 +646,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Funktioniert Strata ohne Grafikkarte?',
-            a: 'Laut README brauchen die CUDA-, HIP- und SYCL-Engines eine Karte zum Starten, der PC benötigt also eine unterstützte. Die Mac-Engine kann ohne separate Karte laufen.',
+            a: "Die Installationsanleitung nennt eine unterstützte Grafikkarte oder einen Mac mit Apple Silicon; einen reinen CPU-Betrieb beschreibt sie nicht.",
           },
           {
             q: 'Kann ich Strata mit Claude Code nutzen?',
-            a: 'Laut README ja, über die API im Anthropic-Stil, indem ANTHROPIC_BASE_URL auf die lokale Adresse gesetzt wird. Das Modell, das antwortet, ist Qwen3.8-Flash-Next, kein Claude-Modell.',
+            a: "Laut README ja, über die Anthropic-kompatible API; `strata connect` zeigt die Einrichtung. Die Antworten kommen vom geladenen lokalen Modell, nicht von einem Claude-Modell.",
           },
           {
             q: 'Kann ich von meinem Handy oder einem anderen PC darauf zugreifen?',
-            a: 'Die README nennt `strata launch --access lan`, das standardmäßig einen API-Schlüssel erzeugt; `--no-api-key` überspringt den Schlüssel und gibt eine Warnung aus.',
+            a: "Laut Sicherheitshinweisen lauscht der Server standardmäßig nur auf Ihrem PC; wählen Sie in `strata launch` einen weiteren Zugriff, wird ein API-Schlüssel erzeugt.",
           },
           {
             q: 'Ist der Windows-Installer sicher auszuführen?',
-            a: 'Laut README ist er noch nicht code-signiert, und der Terminal-Installer prüfe einen SHA-256-Hash. PromptQuorum hat keine der beiden Aussagen überprüft.',
+            a: "Laut Projekt ist der Windows-Installer noch nicht code-signiert. Die einzeilige Installation prüft einen SHA-256-Hash aus demselben Release. PromptQuorum hat beides nicht überprüft.",
           },
-          { q: "Was ist die neueste Version von Strata?", a: "Die neueste Version auf GitHub ist [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29), veröffentlicht am 8. Dezember 2026. Stand: 11. Dezember 2026. Änderungen nach der in diesem Test beschriebenen Version sind hier nicht berücksichtigt." },
+          { q: "Was ist die neueste Version von Strata?", a: "Die neueste Version auf GitHub ist [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42), veröffentlicht am 24. Dezember 2026. Stand: 24. Dezember 2026." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Strata ist eine kostenlose App und Terminal-Anwendung unter MIT-Lizenz, die laut README ein offenes Modell mit 125 Milliarden Parametern auf einem Gaming-PC nutzbar macht und über APIs im OpenAI- und Anthropic-Stil bereitstellt; in der Woche vor dieser Prüfung erschienen drei Releases, und die Installation erfolgt per Doppelklick unter Windows, Linux und auf Macs mit Apple Silicon. Dagegen stehen: Jede Aussage zu Geschwindigkeit, Qualität und Datenschutz stammt vom Projekt, das Repository ist etwa einen Monat alt, der Windows-Installer ist nicht code-signiert, und die App ist um ein einziges Modell statt um eine Bibliothek gebaut. Sie eignet sich für Menschen mit genug kombiniertem Speicher, die dieses Modell für Chat oder Coding-Agenten wollen; wer viele Modelle und eine längere Erfolgsbilanz möchte, kann [Ollama](/de/power-local-llm/ollama-review) oder [llama.cpp](/de/power-local-llm/llama-cpp-explained) vergleichen.',
+          "Strata ist eine kostenlose App und Terminal-Anwendung unter MIT-Lizenz, die laut README große offene Modelle auf dem eigenen Rechner nutzbar macht und über OpenAI- und Anthropic-kompatible APIs bereitstellt. Sie wird sehr häufig aktualisiert und listet mehrere Modellfamilien. Dagegen steht: Alle Angaben zu Geschwindigkeit, Qualität und Datenschutz stammen vom Projekt, das Repository ist drei Monate alt, der Windows-Installer ist nicht code-signiert, und die Unterstützung hängt von der Grafikkarte ab. Sie passt zu Menschen, die einem sich schnell ändernden Projekt folgen mögen; wer eine längere Erfolgsgeschichte möchte, kann [Ollama](/de/power-local-llm/ollama-review) oder [llama.cpp](/de/power-local-llm/llama-cpp-explained) vergleichen.",
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Strata auf GitHub](https://github.com/Niko1221/Strata) — README, MIT-Lizenz, Anforderungen, Installationsoptionen, Geschwindigkeitstabellen und Danksagungen, geprüft am 23. Oktober 2026.',
-          '[Strata-Release v0.2.2](https://github.com/Niko1221/Strata/releases/tag/v0.2.2) — Veröffentlichungsdatum, Release Notes und die Liste der Installer-Dateien.',
-          '[Sicherheitshinweise zu Strata](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) und [Mac-Anleitung](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — Datenverarbeitung, ausgehende Verbindungen und Mac-Einschränkungen.',
-          '[Qwen3.8-Flash-Next auf Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — die Modellseite, auf die die README verweist.',
-        ],
+  "[Strata auf GitHub](https://github.com/Niko1221/Strata) — README, MIT-Lizenz, Modelle und unterstützte Hardware, geprüft am 24. Dezember 2026.",
+  "[Strata-Release v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — Veröffentlichungsdatum und Installer-Dateien.",
+  "[Installationsanleitung](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) und [Modellanleitung](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — Anforderungen und Speicherangaben.",
+  "[Sicherheitshinweise](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) und [Mac-Anleitung](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — Datenverarbeitung, Rechte des Agenten und Mac-Einschränkungen.",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -712,18 +698,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-es.webp',
     title: 'Reseña de Strata: un modelo abierto de 125B en un PC gamer',
-    seoTitle: 'Reseña de Strata: modelo abierto de 125B en un PC gamer',
+    seoTitle: "Antes de instalar Strata: app de Windows sin firma",
     intro:
-      'Strata es un motor, una aplicación de escritorio y una herramienta de Terminal con licencia MIT que, según su README, ejecuta Qwen3.8-Flash-Next, un modelo abierto de 125.000 millones de parámetros, en un PC gamer repartiendo el trabajo entre la memoria gráfica, la RAM y el SSD. Esta reseña refleja el README del proyecto, sus notas de seguridad y la página de la versión 0.2.2, según se comprobaron el 23 de octubre de 2026.',
+      "Strata es un motor, una aplicación de escritorio y una herramienta de terminal con licencia MIT que ejecuta grandes modelos abiertos en tu propio ordenador repartiendo el trabajo entre la memoria gráfica, la RAM y el SSD. Este análisis recoge el README, las guías de instalación, modelos y seguridad del proyecto y la versión v0.2.42, consultados el 24 de diciembre de 2026.",
     metaDescription:
-      'Reseña de Strata: motor y app gratuitos con licencia MIT que ejecutan un modelo abierto de 125B en un PC gamer. Requisitos, instaladores, API local, dudas.',
+      "El instalador de Strata para Windows no está firmado y su agente de chat lee archivos sin preguntar. Qué revisar antes, memoria por modelo y alternativas.",
     twitterDescription:
-      'Reseña de Strata: app MIT que ejecuta un modelo abierto de 125B en un PC gamer, con APIs locales al estilo OpenAI y Anthropic. Requisitos y dudas.',
+      "El instalador de Strata para Windows no está firmado y su agente de chat lee archivos sin preguntar. Qué revisar antes, memoria por modelo y alternativas.",
     audience:
       'Personas con un PC gamer o un Mac con mucha memoria que quieren saber qué necesita Strata, cuánto cuesta, cómo se instala y qué afirmaciones de velocidad y privacidad no confirman las fuentes.',
     readTime: '9 min de lectura',
@@ -740,23 +726,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (versión 0.2.2, publicada el 21 de octubre de 2026) es una aplicación y herramienta de Terminal gratuita, con licencia MIT, que según su README ejecuta un modelo abierto de 125.000 millones de parámetros en un PC gamer corriente y lo ofrece a tus otros programas mediante una API local.** Toda afirmación de velocidad, calidad y privacidad de esta reseña procede del proyecto; PromptQuorum no la ha instalado ni probado.',
+      "**Strata (versión 0.2.42, publicada el 24 de diciembre de 2026) es una aplicación y herramienta de terminal gratuita con licencia MIT que ejecuta grandes modelos abiertos en tu ordenador y los ofrece a otros programas mediante una API local.** Todas las afirmaciones sobre velocidad, calidad y privacidad son del proyecto; PromptQuorum no la ha instalado ni probado.",
     quickAnswerTop: {
       es: {
         question: '¿Qué necesito para ejecutar Strata?',
         answer:
-          'Según el README, al menos 32 GB de RAM y memoria gráfica combinadas, unos 80 GB de disco libre y una tarjeta gráfica compatible o un Mac con Apple Silicon. La aplicación en sí no cuesta nada.',
+          "Una tarjeta gráfica compatible o un Mac con Apple Silicon y macOS 15 o posterior. La memoria y el disco necesarios dependen del modelo que elijas. La aplicación es gratuita.",
         bullets: [
-          'Es compatible con NVIDIA RTX series 20 a 50, AMD Radeon RX 6800 y posteriores, Intel Arc y Macs con Apple Silicon.',
-          'Ofrece una API compatible con OpenAI y otra compatible con Anthropic para herramientas como Claude Code, Codex CLI y OpenCode.',
-          'Lee imágenes; el lector de imágenes está activado por defecto en los modelos que lo admiten.',
-          'Se instala con una app de doble clic o con un comando de Terminal de una sola línea.',
-        ],
-        updatedDate: '2026-10',
+  "Compatible con sistemas NVIDIA, AMD, Intel Arc, Apple Silicon y DGX Spark, con límites según la plataforma.",
+  "Ofrece API compatibles con OpenAI y Anthropic para herramientas como Claude Code, Codex CLI y OpenCode.",
+  "Incluye varias familias de modelos, desde paquetes pequeños hasta muy grandes.",
+  "Se instala con un archivo de aplicación por sistema o con un comando de una línea en la terminal.",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: 'Respuesta rápida', anchor: 'quick-answer' },
+      { label: 'Respuesta rápida', anchor: 'quick-answer' }, { label: "Antes de instalar Strata", anchor: 'before-you-install' },
       { label: '¿Qué es Strata?', anchor: 'what-is-strata' },
       { label: 'Dónde conseguirla', anchor: 'get-it' },
       { label: 'Qué necesitas', anchor: 'requirements' },
@@ -782,7 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strata es un motor y una aplicación de escritorio con licencia MIT que ejecuta un único modelo abierto de 125.000 millones de parámetros en un PC gamer.',
+            text: "Strata es un motor y una aplicación de escritorio con licencia MIT que ejecuta grandes modelos abiertos en tu ordenador.",
           },
           {
             type: 'plain-terms',
@@ -790,11 +776,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: el repositorio se creó el 24 de septiembre de 2026 y las versiones 0.2.0-beta, 0.2.1 y 0.2.2 aparecieron entre el 19 y el 21 de octubre de 2026, así que está activo pero solo tiene un mes; no se aplica ninguna advertencia de proyecto abandonado.',
+          "Mantenimiento: el repositorio se creó el 24 de septiembre de 2026 y la versión 0.2.42 salió el 24 de diciembre de 2026; el proyecto está muy activo pero solo tiene tres meses. No corresponde ningún aviso de proyecto abandonado.",
           'Licencia: MIT para Strata; cada archivo de modelo tiene su propia licencia.',
           'Coste: gratis y sin cuenta; el apoyo es voluntario.',
           'Instaladores: el instalador de Windows aún no está firmado con certificado de código, según el README.',
-          'Base: el README, las notas de seguridad y la página de la versión, leídos el 23 de octubre de 2026, sin pruebas prácticas.',
+          "Base: el README, las guías del proyecto y la página de la versión, leídos el 24 de diciembre de 2026, sin pruebas prácticas.",
         ],
         callouts: [
           {
@@ -803,60 +789,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar Strata","content":"**Los chats de Strata usan un agente que trabaja con tus archivos, así que revisa sus modos de permiso antes del primer chat.**","items":["Lo que no muestra la instalación rápida: según las [notas de seguridad](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), el modo Manual, el predeterminado, lee archivos y ejecuta comandos de solo consulta sin preguntar, y la carpeta del chat no limita al agente.","Límite conocido: la [guía de instalación](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) dice que en macOS 15 el motor Qwen lee los prompts mucho más despacio, y que Intel Arc no tiene instalador de escritorio.","Cuidado: el instalador de Windows no está firmado, las claves de API guardadas para servicios externos no están cifradas y, según las notas, no ha habido auditoría de seguridad externa.","Alternativas: [Ollama](/es/power-local-llm/ollama-review), [KoboldCpp](/es/power-local-llm/koboldcpp-review) o [llama.cpp](/es/power-local-llm/llama-cpp-explained).","Lo que añade esta página: la memoria por familia de modelos, los límites por plataforma y los datos sobre permisos en un solo lugar."],"note":"Consultado el 24 de diciembre de 2026; PromptQuorum no ha instalado ni probado Strata."},
       overview: {
         id: 'what-is-strata',
         title: '¿Qué es Strata?',
         content: [
-          '**Strata es un motor de inferencia, una aplicación de escritorio y un cliente de Terminal construidos en torno a un solo modelo, Qwen3.8-Flash-Next, que el README describe como un modelo de 125.000 millones de parámetros que normalmente necesita un servidor.** El equipo de Qwen publica el modelo en [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next); Strata, publicada bajo la cuenta de GitHub Niko1221, lo ejecuta en hardware de consumo.',
-          'El README explica el truco con una analogía de biblioteca: el modelo es un equipo de 24.576 pequeños especialistas («expertos») y cada palabra necesita solo 10 de ellos. La tarjeta gráfica guarda los expertos más usados, la RAM los guarda todos y el SSD guarda una tabla de consulta de 29 GB. Además, un pequeño ayudante adivina las siguientes palabras y el modelo grande las comprueba de una sola pasada; el proyecto afirma que así se obtiene la misma respuesta entre 1,6 y 1,8 veces antes. El motor usa partes de [llama.cpp](https://github.com/ggml-org/llama.cpp) y el código está en [Niko1221/Strata](https://github.com/Niko1221/Strata).',
-        ],
+  "**Strata es un motor de inferencia, una aplicación de escritorio y un cliente de terminal para ejecutar en local grandes modelos abiertos.** Se publica bajo la cuenta de GitHub Niko1221 e incluye varias familias de modelos, entre ellas modelos de Qwen, DeepSeek, Mistral y Meta.",
+  "Según el README, un paquete de modelo coloca sus partes en la tarjeta gráfica, en la RAM o en el SSD según haga falta, así que un modelo puede ser mayor que la memoria gráfica. El proyecto explica el método en [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md) y el código está en [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+],
       },
       getIt: {
         id: 'get-it',
         title: 'Dónde conseguirla',
         content: [
-          '**Strata se descarga desde la página de versiones (Releases) de GitHub, con un instalador por sistema y tarjeta gráfica.**',
-        ],
+  "**Strata se descarga desde la página Releases de GitHub, con un instalador de la aplicación por sistema operativo.**",
+],
         columns: ['Sistema y tarjeta', 'Descarga'],
         rows: [
-          { 'Sistema y tarjeta': 'Windows, NVIDIA (driver 580+)', 'Descarga': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { 'Sistema y tarjeta': 'Windows, NVIDIA o driver anteriores', 'Descarga': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { 'Sistema y tarjeta': 'Windows, AMD RX 9000 / R9700', 'Descarga': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { 'Sistema y tarjeta': 'Windows, AMD RX 7000 / Strix Halo', 'Descarga': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { 'Sistema y tarjeta': 'Linux, NVIDIA (driver 580+)', 'Descarga': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { 'Sistema y tarjeta': 'Linux, NVIDIA o driver anteriores', 'Descarga': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { 'Sistema y tarjeta': 'Linux, AMD RX 9000 / R9700', 'Descarga': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { 'Sistema y tarjeta': 'Linux, AMD RX 7000', 'Descarga': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { 'Sistema y tarjeta': 'Linux, Strix Halo', 'Descarga': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { 'Sistema y tarjeta': 'Mac, Apple Silicon (macOS 15+)', 'Descarga': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { 'Sistema y tarjeta': 'Terminal, Linux y Mac', 'Descarga': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh) (una línea del README)' },
-          { 'Sistema y tarjeta': 'Terminal, Windows', 'Descarga': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1) (una línea del README)' },
-          { 'Sistema y tarjeta': 'Código fuente', 'Descarga': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { 'Sistema y tarjeta': 'Notas de seguridad y privacidad', 'Descarga': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: 'Versión revisada: 0.2.2 (motor 0.1.47), publicada el 21 de octubre de 2026 según la página de versiones de GitHub, que es la última actualización del proyecto en el momento de la comprobación. No se encontró un sitio web de producto independiente: el campo de página web del repositorio y el enlace del perfil del responsable están vacíos, y una búsqueda web solo mostró el repositorio y artículos de terceros. El README indica que el instalador de Windows no está firmado con certificado de código, por lo que Windows puede mostrar «Windows protegió tu PC», y que los AppImage de Linux necesitan FUSE 2. Las tarjetas RX 6000 no tienen instalador propio, y el README dice que ese motor aún no se ha probado en una tarjeta RX 6000 real.',
+  { "Sistema y tarjeta": "Windows (x64)", Descarga: "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "Sistema y tarjeta": "Linux (x86-64)", Descarga: "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "Sistema y tarjeta": "Mac, Apple Silicon (macOS 15+)", Descarga: "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "Sistema y tarjeta": "Terminal, Linux y Mac", Descarga: "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh) (una línea del README)" },
+  { "Sistema y tarjeta": "Terminal, Windows", Descarga: "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1) (una línea del README)" },
+  { "Sistema y tarjeta": "Código fuente", Descarga: "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "Sistema y tarjeta": "Notas de seguridad y privacidad", Descarga: "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "Versión analizada: 0.2.42, publicada el 24 de diciembre de 2026 según la página de la versión en GitHub; es la última actualización del proyecto en el momento de la comprobación. En Windows y Linux, la aplicación descarga en el primer arranque el motor para tu tarjeta gráfica. El instalador de Windows no está firmado, por lo que Windows muestra \"Windows protected your PC\".",
       },
       requirements: {
         id: 'requirements',
         title: 'Qué necesitas',
         content: [
-          '**Strata necesita al menos 32 GB de RAM y memoria gráfica (VRAM) combinadas, unos 80 GB de disco libre, un driver gráfico actual y Windows 10/11, Linux o macOS 15 o posterior.** En un Mac o un Ryzen AI Max, la memoria unificada cuenta para ambas.',
-        ],
+  "**Strata necesita una tarjeta gráfica compatible o un Mac con Apple Silicon, y memoria y espacio en disco que dependen del modelo.** Los procesadores x86-64 también necesitan AVX2, FMA y F16C para los motores precompilados.",
+],
         columns: ['Equipo', 'Soporte según el README'],
         rows: [
-          { 'Equipo': 'NVIDIA', 'Soporte según el README': 'GeForce RTX series 20, 30, 40 y 50, con 12 GB o más' },
-          { 'Equipo': 'AMD', 'Soporte según el README': 'Radeon RX 6800 y posteriores, Radeon AI PRO R9700, 12 GB o más' },
-          { 'Equipo': 'Intel', 'Soporte según el README': 'Tarjetas Arc; el modelo más pequeño solo se probó en una Arc A750 (Linux)' },
-          { 'Equipo': 'Apple Silicon', 'Soporte según el README': 'M1 o posterior, macOS 15 o posterior; los Mac Intel no pueden ejecutarlo' },
-          { 'Equipo': 'Ryzen AI Max (Strix Halo)', 'Soporte según el README': 'Sistemas de memoria unificada, con instaladores propios para Windows y Linux' },
-        ],
-        note: 'Según el README, dos o tres tarjetas de la misma marca pueden compartir un modelo; Strata nunca reparte un modelo entre tarjetas NVIDIA y AMD. Las tarjetas y procesadores más antiguos tienen páginas experimentales aparte en el repositorio.',
+  { Equipo: "NVIDIA", "Soporte según el README": "GeForce RTX 20 a 50; las GTX 10, Tesla P40 y V100 tienen guías propias" },
+  { Equipo: "AMD", "Soporte según el README": "Radeon RX 6700 a 6900, RX 7600 a 7900, RX 9060 y 9070, AI PRO R9700" },
+  { Equipo: "Intel", "Soporte según el README": "Arc serie B y Arc Pro B70; según la guía de instalación, solo Linux y terminal" },
+  { Equipo: "Apple Silicon", "Soporte según el README": "M1 o posterior, macOS 15 o posterior; los Mac Intel no pueden ejecutarlo" },
+  { Equipo: "Ryzen AI Max (Strix Halo)", "Soporte según el README": "Windows y Linux; la memoria unificada cuenta una sola vez" },
+  { Equipo: "NVIDIA DGX Spark", "Soporte según el README": "Linux ARM64, solo terminal (sin aplicación de escritorio)" },
+],
+        note: "La compatibilidad varía según el modelo y la plataforma; revisa la guía del proyecto para tu tarjeta antes de descargar un modelo grande.",
       },
       pricing: {
         id: 'pricing',
         title: 'Precios',
         content: [
-          '**Strata es gratuita: el README indica licencia MIT, sin cuenta y sin nube.**',
+          '**Strata es gratuita: el README indica licencia MIT, sin necesidad de cuenta.**',
         ],
         columns: ['Elemento', 'Coste (USD)'],
         rows: [
@@ -864,18 +845,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Elemento': 'Archivos de modelo', 'Coste (USD)': 'Sin precio indicado; rigen sus licencias' },
           { 'Elemento': 'Apoyar el proyecto', 'Coste (USD)': 'Opcional, vía [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Leído en el README el 23 de octubre de 2026. También invita a los patrocinadores a ponerse en contacto a través del [perfil de GitHub](https://github.com/Niko1221) del responsable. El coste real es la descarga del modelo: de unos 40 a 70 GB según el README.',
+        note: "Leído en el README el 24 de diciembre de 2026. El coste real es el espacio en disco y el tiempo de descarga del modelo; su tamaño depende del modelo, de unos 10 GB a más de 100 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'Cómo empezar',
         content: [
-          '**Los pasos siguen la «Opción A: la app Strata» del README; PromptQuorum no los ha ejecutado.**',
-        ],
+  "**Los pasos siguen la guía de instalación del proyecto; PromptQuorum no los ha ejecutado.**",
+],
         numberedItems: [
           {
             title: 'Compara tu PC con los requisitos',
-            whyItMatters: 'Antes de descargar, comprueba la memoria, el disco libre y la tarjeta gráfica con la tabla anterior.',
+            whyItMatters: 'Comprueba la tarjeta gráfica con la tabla anterior, y la memoria y el disco según el modelo que quieras.',
           },
           {
             title: 'Descarga el instalador de tu sistema y tarjeta',
@@ -883,11 +864,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Instala y deja que la app lea tu PC',
-            whyItMatters: 'La primera pantalla recomienda un modelo que quepa; pulsa instalar. La descarga del modelo es grande y, si se interrumpe, continúa donde se quedó.',
+            whyItMatters: "En Windows y Linux, la aplicación ofrece primero el motor para tu tarjeta gráfica; después elige un modelo y su carpeta y deja que se descargue.",
           },
           {
             title: 'Espera durante la primera carga',
-            whyItMatters: 'El README dice que el PC puede ir lento o dejar de responder de 1 a 3 minutos mientras el modelo se carga en la RAM, más tiempo la primera vez. No cierres la ventana.',
+            whyItMatters: "Según la guía de instalación, el primer arranque puede tardar mientras comprueba y prepara archivos grandes; no hay un tiempo fijo.",
           },
           {
             title: 'Chatea o conecta tus otras herramientas',
@@ -902,44 +883,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Cada punto siguiente procede del README o de la documentación del proyecto.**',
         ],
         items: [
-          '**API local.** El servidor ofrece una API compatible con OpenAI, una API al estilo Anthropic en el mismo puerto y la API Responses de OpenAI para Codex CLI; `strata connect` imprime los ajustes de OpenCode, Codex CLI, Claude Code, oh-my-pi, pi, Hermes Agent y OpenClaw.',
-          '**Imágenes.** La entrada de imágenes está activada por defecto en los modelos que pueden leerlas; el lector se ejecuta en el procesador cuando la tarjeta gráfica tiene menos de 24 GB.',
-          '**App de chat.** La app tiene un Chat, un Monitor del modelo, la GPU, la CPU y la RAM, una página de Modelos y Ajustes; en modo Manual, el chat pide permiso antes de cambiar un archivo o ejecutar un comando.',
-          '**Varias tarjetas.** Cada tarjeta gráfica puede configurarse como Principal, Auxiliar o Desactivada, y se puede elegir un nivel de razonamiento (desactivado, bajo, medio o alto) en cada chat.',
-          '**MCP.** Las herramientas de IA pueden instalar, iniciar y detener Strata mediante su servidor MCP.',
-          '**Terminal.** `strata launch` pregunta una a una por el modelo, el contexto, las imágenes y el acceso; con parámetros, los scripts y los agentes de IA pueden ejecutarlo sin preguntas.',
-        ],
+  "**API local.** API compatibles con OpenAI y Anthropic; `strata connect` muestra la configuración para tu herramienta de programación.",
+  "**Imágenes.** Varios de los modelos incluidos tienen un complemento de visión para leer imágenes.",
+  "**Aplicación de chat.** Los chats usan un agente que puede leer archivos, ejecutar comandos y buscar en la web; en modo Manual, el predeterminado, los cambios requieren tu aprobación.",
+  "**Varias tarjetas.** El proyecto documenta [configuraciones multi-GPU](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md).",
+  "**Terminal.** `strata launch` pregunta el modelo, el contexto, la carpeta y el acceso; `--plan` muestra lo que falta antes de descargar.",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: 'Tamaños de modelo según la memoria',
         content: [
-          '**Strata incluye un solo modelo en varios tamaños comprimidos; el README dice que los tamaños menores son más rápidos y los mayores algo más inteligentes.**',
-        ],
-        columns: ['Memoria (RAM + VRAM)', 'Tamaño según el README'],
+  "**El modelo decide cuánta memoria necesitas.** Estas son las cifras del README, no mediciones nuestras.",
+],
+        columns: [
+  "Modelo",
+  "Memoria según el proyecto",
+],
         rows: [
-          { 'Memoria (RAM + VRAM)': '32 GB', 'Tamaño según el README': 'Gyro-S, o el Coder para código' },
-          { 'Memoria (RAM + VRAM)': '40 GB', 'Tamaño según el README': 'Swift 1.5 IQ2_XS, o Gyro-M' },
-          { 'Memoria (RAM + VRAM)': '48 GB', 'Tamaño según el README': 'IQ3_XXS: más lento, mejor' },
-          { 'Memoria (RAM + VRAM)': '64 GB', 'Tamaño según el README': 'IQ3_S: el más lento, el mejor' },
-          { 'Memoria (RAM + VRAM)': '96 GB o más', 'Tamaño según el README': 'Unsloth UD-IQ4_XS hasta Q8_0' },
-        ],
-        note: 'El README cuenta la RAM más la VRAM menos 5 GB que se reserva el sistema. Gyro-S necesita 27.6 GB de esa memoria para una descarga de 58.5 GB y, según el README, tiene menor calidad que IQ2_XS; Gyro-M necesita 35 GB para una descarga de 92 GB. El README afirma que IQ3_S iguala al modelo completo en las pruebas publicadas; PromptQuorum no ha comprobado esas pruebas.',
+  { Modelo: "Qwen4-35B-A3B", "Memoria según el proyecto": "Arranca con una tarjeta de 6 GB o un Mac de 16 GB; paquetes de 11,49 a 28,08 GB" },
+  { Modelo: "Mistral 5 NemoChonk Nano", "Memoria según el proyecto": "Arranca con una tarjeta de 8 GB; paquetes de 35,53 o 47,22 GiB" },
+  { Modelo: "Meta Muse-Glimmer 1.5 30B", "Memoria según el proyecto": "Cabe en tarjetas de 11 a 32 GB; las menores usan además la RAM" },
+  { Modelo: "DeepSeek-V4.1-Flash", "Memoria según el proyecto": "Tarjetas de 12 GB o más; paquetes desde 96,71 GiB" },
+  { Modelo: "Qwen3.8-Flash-Next", "Memoria según el proyecto": "37,6 a 54,8 GB de RAM más VRAM (tamaños de ISTA-DASLab)" },
+  { Modelo: "Tencent Hy4-Flash", "Memoria según el proyecto": "64 a 128 GB de RAM más una tarjeta de 8 a 16 GB" },
+  { Modelo: "Ling 3.2 Air", "Memoria según el proyecto": "96 GB de RAM o más, o 128 GB de memoria unificada" },
+  { Modelo: "Inkling 2 Mini", "Memoria según el proyecto": "Una tarjeta de 4 GB basta para arrancar; paquetes de unos 10 a 19 GB" },
+],
+        note: "Los tamaños de tarjeta son los «arranca con» o «cabe en» del README; con más memoria va más rápido. Las cifras de Qwen3.8-Flash-Next proceden de la [guía de modelos](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md), que también cita una variante para programar con unos 32 GB de RAM y una tarjeta adecuada.",
       },
       speed: {
         id: 'speed',
         title: 'Velocidad: las cifras del proyecto',
         content: [
-          '**El README indica 94 tokens por segundo para su tamaño más rápido y 53 para IQ3_S en una RTX 5070; PromptQuorum no ha reproducido ninguna cifra.** Un token equivale a unas tres cuartas partes de una palabra.',
-        ],
-        columns: ['Tamaño y tarjeta', 'Respuestas (tok/s)', 'Prompt (tok/s)'],
-        rows: [
-          { 'Tamaño y tarjeta': 'Q2_0, RTX 5070 (12 GB)', 'Respuestas (tok/s)': '94', 'Prompt (tok/s)': '2,650' },
-          { 'Tamaño y tarjeta': 'IQ3_S, RTX 5070 (12 GB)', 'Respuestas (tok/s)': '53', 'Prompt (tok/s)': '1,620' },
-          { 'Tamaño y tarjeta': 'Coder, RTX 5070 (12 GB)', 'Respuestas (tok/s)': '55', 'Prompt (tok/s)': '2,180' },
-          { 'Tamaño y tarjeta': 'Q2_0, RX 9070 XT (16 GB)', 'Respuestas (tok/s)': '60', 'Prompt (tok/s)': '1,160' },
-        ],
-        note: 'Fuente: las tablas de velocidad del README, medidas por el propio proyecto en un Ryzen 5 7600 con 64 GB de RAM (RTX 5070) y en un Ryzen 9 3900X con 47 GB de RAM (RX 9070 XT). El README añade que Strata lee íntegro el primer mensaje de un chat, a unos 30.000 tokens por minuto, y que los mensajes siguientes empiezan en segundos.',
+  "**No citamos cifras de velocidad: el README ya no publica tablas de velocidad.** El proyecto reúne resultados en sus [benchmarks de la comunidad](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); PromptQuorum no ha reproducido ninguno.",
+],
       },
       privacy: {
         id: 'privacy',
@@ -959,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Para quién es',
         items: [
-          '**Quienes tienen un PC gamer reciente o un Mac con mucha memoria** y quieren un modelo abierto muy grande sin alquilar un servidor.',
+          "**Quienes tienen un PC gaming reciente o un Mac con mucha memoria** y quieren grandes modelos abiertos sin alquilar un servidor.",
           '**Desarrolladores que usan Claude Code, Codex CLI u OpenCode** y quieren un endpoint local al estilo OpenAI o Anthropic.',
           '**Personas que quieren mantener sus chats en su propio equipo,** según las notas de seguridad del proyecto.',
         ],
@@ -970,8 +948,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Calidad y velocidad en la práctica.** PromptQuorum no ejecutó Strata, así que la calidad de las respuestas, las cifras de velocidad y la afirmación de igualar al modelo completo son del proyecto.',
           '**Comprobaciones de privacidad y descargas.** Las afirmaciones de ausencia de telemetría, funcionamiento sin conexión y actualizaciones firmadas no se contrastaron con el código ni con el tráfico de red.',
-          '**Madurez.** El repositorio data del 24 de septiembre de 2026 y mostraba 697 incidencias abiertas el 23 de octubre de 2026; las rutas para Mac e Intel Arc son nuevas en la 0.2.2 y el proyecto nombra pocos equipos probados para ellas.',
-          '**Elección de modelo.** Las páginas revisadas describen un modelo en varios tamaños más unas pocas alternativas con nombre, no una biblioteca general de modelos.',
+          "**Madurez.** El repositorio es del 24 de septiembre de 2026 y tenía 2023 incidencias abiertas el 24 de diciembre de 2026; la compatibilidad difiere entre NVIDIA, AMD, Intel Arc y Mac.",
+          "**Elección de modelos.** El README ofrece su propia selección de familias y paquetes; comprueba que esté el modelo que quieres.",
         ],
       },
       vsAlternatives: {
@@ -980,8 +958,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competidores y alternativas',
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
-          { 'App': '[Ollama](/es/power-local-llm/ollama-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'Instalación con un comando y una gran biblioteca de modelos, sin depender de un solo modelo' },
-          { 'App': '[llama.cpp](/es/power-local-llm/llama-cpp-explained)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'El motor en C++ detrás de muchas herramientas, incluidas partes de Strata; se maneja primero desde la línea de comandos' },
+          { 'App': '[Ollama](/es/power-local-llm/ollama-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': "Instalación con un comando y amplia biblioteca general de modelos" },
+          { 'App': '[llama.cpp](/es/power-local-llm/llama-cpp-explained)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': "Motor C++ general detrás de muchas herramientas; Strata usa sus scripts de preparación de modelos" },
           { 'App': '[KoboldCpp](/es/power-local-llm/koboldcpp-review)', 'Plataformas': 'Windows, Linux, macOS', 'Precio / licencia': 'Gratis / AGPL 3.0', 'Diferencia clave': 'Envoltorio ligero de llama.cpp con interfaz web integrada' },
           { 'App': '[Lucebox](/es/power-local-llm/lucebox-review)', 'Plataformas': 'Linux', 'Precio / licencia': 'Gratis / Apache-2.0', 'Diferencia clave': 'Kernels ajustados a mano y decodificación especulativa para GPU de consumo concretas' },
         ],
@@ -993,38 +971,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Funciona Strata sin tarjeta gráfica?',
-            a: 'El README dice que los motores CUDA, HIP y SYCL necesitan una tarjeta para arrancar, así que el PC debe tener una compatible. El motor para Mac puede funcionar sin una tarjeta aparte.',
+            a: "La guía de instalación pide una tarjeta gráfica compatible o un Mac con Apple Silicon; no describe un uso solo con CPU.",
           },
           {
             q: '¿Puedo usar Strata con Claude Code?',
-            a: 'Según el README, sí, mediante la API al estilo Anthropic, configurando ANTHROPIC_BASE_URL con la dirección local. El modelo que responde es Qwen3.8-Flash-Next, no un modelo de Claude.',
+            a: "Según el README, sí, mediante la API compatible con Anthropic; `strata connect` muestra la configuración. Las respuestas vienen del modelo local cargado, no de un modelo Claude.",
           },
           {
             q: '¿Puedo acceder desde el móvil o desde otro PC?',
-            a: 'El README menciona `strata launch --access lan`, que crea una clave de API por defecto; `--no-api-key` omite la clave e imprime una advertencia.',
+            a: "Según las notas de seguridad, el servidor solo escucha en tu PC por defecto; si eliges un acceso más amplio en `strata launch`, crea una clave de API.",
           },
           {
             q: '¿Es seguro ejecutar el instalador de Windows?',
-            a: 'El README dice que aún no está firmado con certificado de código y que el instalador de Terminal comprueba un hash SHA-256. PromptQuorum no ha verificado ninguna de las dos afirmaciones.',
+            a: "El proyecto indica que el instalador de Windows aún no está firmado. La instalación de una línea comprueba un hash SHA-256 de la misma versión. PromptQuorum no ha verificado ninguna de las dos cosas.",
           },
-          { q: "¿Cuál es la última versión de Strata?", a: "La última versión publicada en GitHub es [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29), del 8 de diciembre de 2026. Comprobado el 11 de diciembre de 2026. Esta reseña no cubre los cambios posteriores a la versión que describe." },
+          { q: "¿Cuál es la última versión de Strata?", a: "La última versión en GitHub es [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42), publicada el 24 de diciembre de 2026. Comprobado el 24 de diciembre de 2026." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Strata es una aplicación y herramienta de Terminal gratuita, con licencia MIT, que según su README hace utilizable un modelo abierto de 125.000 millones de parámetros en un PC gamer y lo expone mediante APIs al estilo OpenAI y Anthropic; publicó tres versiones en la semana previa a esta comprobación y se instala con doble clic en Windows, Linux y Macs con Apple Silicon. En contra, toda afirmación de velocidad, calidad y privacidad procede del proyecto, el repositorio tiene aproximadamente un mes, el instalador de Windows no está firmado con certificado de código y está construida en torno a un solo modelo, no a una biblioteca. Encaja con quien tiene suficiente memoria combinada y quiere ese modelo para chatear o para agentes de programación; quien prefiera muchos modelos y un historial más largo puede comparar [Ollama](/es/power-local-llm/ollama-review) o [llama.cpp](/es/power-local-llm/llama-cpp-explained).',
+          "Strata es una aplicación y herramienta de terminal gratuita con licencia MIT que, según su README, permite usar grandes modelos abiertos en tu ordenador y los expone mediante API compatibles con OpenAI y Anthropic. Se actualiza muy a menudo e incluye varias familias de modelos. En contra: todas las afirmaciones sobre velocidad, calidad y privacidad son del proyecto, el repositorio tiene tres meses, el instalador de Windows no está firmado y la compatibilidad depende de la tarjeta gráfica. Conviene a quien esté dispuesto a seguir un proyecto que cambia deprisa; para una trayectoria más larga, compara [Ollama](/es/power-local-llm/ollama-review) o [llama.cpp](/es/power-local-llm/llama-cpp-explained).",
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Strata en GitHub](https://github.com/Niko1221/Strata) — README, licencia MIT, requisitos, opciones de instalación, tablas de velocidad y créditos, comprobados el 23 de octubre de 2026.',
-          '[Versión v0.2.2 de Strata](https://github.com/Niko1221/Strata/releases/tag/v0.2.2) — fecha de publicación, notas de la versión y lista de archivos de instalación.',
-          '[Notas de seguridad de Strata](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) y [guía para Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — tratamiento de datos, conexiones salientes y límites en Mac.',
-          '[Qwen3.8-Flash-Next en Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — la página del modelo que enlaza el README.',
-        ],
+  "[Strata en GitHub](https://github.com/Niko1221/Strata) — README, licencia MIT, modelos y hardware compatible, consultado el 24 de diciembre de 2026.",
+  "[Versión Strata v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — fecha de publicación y archivos de instalación.",
+  "[Guía de instalación](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) y [guía de modelos](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — requisitos y memoria.",
+  "[Notas de seguridad](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) y [guía para Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — tratamiento de datos, permisos del agente y límites en Mac.",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1045,18 +1023,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-fr.webp',
     title: 'Test de Strata : un modèle ouvert de 125B sur un PC de jeu',
-    seoTitle: 'Test de Strata : un modèle ouvert 125B sur un PC de jeu',
+    seoTitle: "Avant d’installer Strata : appli Windows non signée",
     intro:
-      'Strata est un moteur, une application de bureau et un outil Terminal sous licence MIT qui, d’après son README, fait tourner Qwen3.8-Flash-Next, un modèle ouvert de 125 milliards de paramètres, sur un PC de jeu en répartissant le travail entre la mémoire graphique, la RAM et le SSD. Ce test reflète le README du projet, ses notes de sécurité et sa page de la version 0.2.2, consultés le 23 octobre 2026.',
+      "Strata est un moteur, une application de bureau et un outil Terminal sous licence MIT qui fait tourner de grands modèles ouverts sur votre propre ordinateur en répartissant le travail entre la mémoire graphique, la RAM et le SSD. Ce test reprend le README, les guides d’installation, de modèles et de sécurité du projet ainsi que la version v0.2.42, consultés le 24 décembre 2026.",
     metaDescription:
-      'Test de Strata : application gratuite sous licence MIT qui fait tourner un modèle ouvert de 125B sur un PC de jeu. Prérequis, API locale, zones d’ombre.',
+      "L’installateur Windows de Strata n’est pas signé et son agent de chat lit des fichiers sans demander. À vérifier avant, mémoire par modèle, alternatives.",
     twitterDescription:
-      'Test de Strata : une application sous licence MIT qui fait tourner un modèle ouvert de 125B sur un PC de jeu, avec API locales style OpenAI et Anthropic.',
+      "L’installateur Windows de Strata n’est pas signé et son agent de chat lit des fichiers sans demander. À vérifier avant, mémoire par modèle, alternatives.",
     audience:
       'Les personnes qui possèdent un PC de jeu ou un Mac à grande mémoire et veulent savoir ce que Strata exige, ce qu’il coûte, comment il s’installe et quelles affirmations de vitesse et de confidentialité les sources ne confirment pas.',
     readTime: '9 min de lecture',
@@ -1073,23 +1051,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (version 0.2.2, publiée le 21 octobre 2026) est une application et un outil Terminal gratuits, sous licence MIT, qui, d’après son README, font tourner un modèle ouvert de 125 milliards de paramètres sur un PC de jeu ordinaire et le mettent à disposition de vos autres programmes via une API locale.** Toutes les affirmations de ce test sur la vitesse, la qualité et la confidentialité viennent du projet ; PromptQuorum n’a ni installé ni testé Strata.',
+      "**Strata (version 0.2.42, publiée le 24 décembre 2026) est une application et un outil Terminal gratuits sous licence MIT qui font tourner de grands modèles ouverts sur votre ordinateur et les servent à d’autres programmes via une API locale.** Toutes les affirmations sur la vitesse, la qualité et la confidentialité viennent du projet ; PromptQuorum ne l’a ni installé ni testé.",
     quickAnswerTop: {
       fr: {
         question: 'De quoi ai-je besoin pour faire tourner Strata ?',
         answer:
-          'Au moins 32 GB de RAM et de mémoire graphique cumulées, environ 80 GB d’espace disque libre et une carte graphique prise en charge ou un Mac Apple Silicon, selon le README. L’application elle-même est gratuite.',
+          "Une carte graphique prise en charge ou un Mac Apple Silicon sous macOS 15 ou plus récent. Les besoins en mémoire et en disque dépendent du modèle choisi. L’application est gratuite.",
         bullets: [
-          'Prend en charge les NVIDIA RTX séries 20 à 50, les AMD Radeon RX 6800 et plus récentes, les Intel Arc et les Mac Apple Silicon.',
-          'Propose une API compatible OpenAI et une API compatible Anthropic pour des outils comme Claude Code, Codex CLI et OpenCode.',
-          'Lit les images ; le lecteur d’images est activé par défaut pour les modèles qui le permettent.',
-          'S’installe avec une application à double-clic ou une commande Terminal d’une ligne.',
-        ],
-        updatedDate: '2026-10',
+  "Prend en charge les systèmes NVIDIA, AMD, Intel Arc, Apple Silicon et DGX Spark, avec des limites selon la plateforme.",
+  "Propose des API compatibles OpenAI et Anthropic pour des outils comme Claude Code, Codex CLI et OpenCode.",
+  "Répertorie plusieurs familles de modèles, des petits packs aux très grands.",
+  "S’installe avec un fichier d’application par système ou une commande Terminal d’une ligne.",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: 'Réponse rapide', anchor: 'quick-answer' },
+      { label: 'Réponse rapide', anchor: 'quick-answer' }, { label: "Avant d’installer Strata", anchor: 'before-you-install' },
       { label: 'Qu’est-ce que Strata ?', anchor: 'what-is-strata' },
       { label: 'Où l’obtenir', anchor: 'get-it' },
       { label: 'Ce qu’il vous faut', anchor: 'requirements' },
@@ -1115,7 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strata est un moteur et une application de bureau sous licence MIT qui font tourner un seul modèle ouvert de 125 milliards de paramètres sur un PC de jeu.',
+            text: "Strata est un moteur et une application de bureau sous licence MIT qui fait tourner de grands modèles ouverts sur votre ordinateur.",
           },
           {
             type: 'plain-terms',
@@ -1123,11 +1101,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : le dépôt a été créé le 24 septembre 2026 et les versions 0.2.0-beta, 0.2.1 et 0.2.2 sont parues entre le 19 et le 21 octobre 2026 ; le projet est donc actif mais n’a qu’un mois, et aucun avertissement de projet inactif ne s’applique.',
+          "Maintenance : le dépôt a été créé le 24 septembre 2026 et la version 0.2.42 est sortie le 24 décembre 2026 ; le projet est donc très actif mais n’a que trois mois. Aucun avertissement de projet abandonné ne s’applique.",
           'Licence : MIT pour Strata lui-même ; chaque fichier de modèle a sa propre licence.',
           'Coût : gratuit, sans compte ; le soutien financier est volontaire.',
           'Installeurs : l’installeur Windows n’est pas encore signé, selon le README.',
-          'Base : le README, les notes de sécurité et la page de version, lus le 23 octobre 2026, sans test pratique.',
+          "Base : le README, les guides du projet et la page de la version, lus le 24 décembre 2026, sans test pratique.",
         ],
         callouts: [
           {
@@ -1136,60 +1114,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Avant d’installer Strata","content":"**Les discussions de Strata passent par un agent qui travaille avec vos fichiers : lisez ses modes d’autorisation avant la première.**","items":["Ce que l’installation rapide ne montre pas : selon les [notes de sécurité](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), le mode Manual, par défaut, lit des fichiers et lance des commandes de simple consultation sans demander, et le dossier de discussion ne limite pas l’agent.","Limite connue : le [guide d’installation](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) indique que sous macOS 15 le moteur Qwen lit les prompts bien plus lentement, et qu’Intel Arc n’a pas d’installateur de bureau.","Prudence : l’installateur Windows n’est pas signé, les clés API enregistrées pour des services externes ne sont pas chiffrées et, selon ces notes, aucun audit de sécurité externe n’a eu lieu.","Alternatives : [Ollama](/fr/power-local-llm/ollama-review), [KoboldCpp](/fr/power-local-llm/koboldcpp-review) ou [llama.cpp](/fr/power-local-llm/llama-cpp-explained).","Ce que cette page apporte : la mémoire par famille de modèles, les limites par plateforme et les faits sur les autorisations au même endroit."],"note":"Consulté le 24 décembre 2026 ; PromptQuorum n’a ni installé ni testé Strata."},
       overview: {
         id: 'what-is-strata',
         title: 'Qu’est-ce que Strata ?',
         content: [
-          '**Strata est un moteur d’inférence, une application de bureau et un client Terminal construits autour d’un seul modèle, Qwen3.8-Flash-Next, que le README décrit comme un modèle de 125 milliards de paramètres qui exige normalement un serveur.** L’équipe Qwen publie le modèle sur [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) ; Strata, publié sous le compte GitHub Niko1221, le fait tourner sur du matériel grand public.',
-          'Le README explique l’astuce par une image : le modèle est une équipe de 24 576 petits spécialistes (« experts ») et chaque mot n’en sollicite que 10. La carte graphique conserve les experts les plus utilisés, la RAM les conserve tous et le SSD héberge une table de correspondance de 29 GB. Un petit assistant devine aussi les quelques mots suivants, que le grand modèle vérifie en une seule passe ; le projet affirme que cela donne la même réponse de 1,6 à 1,8 fois plus vite. Le moteur reprend des parties de [llama.cpp](https://github.com/ggml-org/llama.cpp), et le code se trouve sur [Niko1221/Strata](https://github.com/Niko1221/Strata).',
-        ],
+  "**Strata est un moteur d’inférence, une application de bureau et un client Terminal pour faire tourner localement de grands modèles ouverts.** Il est publié sous le compte GitHub Niko1221 et répertorie plusieurs familles de modèles, dont des modèles Qwen, DeepSeek, Mistral et Meta.",
+  "D’après le README, un pack de modèle place ses parties sur la carte graphique, en RAM ou sur le SSD selon les besoins ; un modèle peut donc dépasser la mémoire graphique. Le projet explique la méthode dans [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md), et le code se trouve sur [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+],
       },
       getIt: {
         id: 'get-it',
         title: 'Où l’obtenir',
         content: [
-          '**Strata se télécharge depuis la page Releases de GitHub, avec un installeur par système et par carte graphique.**',
-        ],
+  "**Strata se télécharge depuis la page Releases de GitHub, avec un installateur d’application par système d’exploitation.**",
+],
         columns: ['Système et carte', 'Téléchargement'],
         rows: [
-          { 'Système et carte': 'Windows, NVIDIA (pilote 580+)', 'Téléchargement': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { 'Système et carte': 'Windows, NVIDIA ou pilote plus ancien', 'Téléchargement': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { 'Système et carte': 'Windows, AMD RX 9000 / R9700', 'Téléchargement': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { 'Système et carte': 'Windows, AMD RX 7000 / Strix Halo', 'Téléchargement': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { 'Système et carte': 'Linux, NVIDIA (pilote 580+)', 'Téléchargement': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { 'Système et carte': 'Linux, NVIDIA ou pilote plus ancien', 'Téléchargement': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { 'Système et carte': 'Linux, AMD RX 9000 / R9700', 'Téléchargement': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { 'Système et carte': 'Linux, AMD RX 7000', 'Téléchargement': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { 'Système et carte': 'Linux, Strix Halo', 'Téléchargement': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { 'Système et carte': 'Mac, Apple Silicon (macOS 15+)', 'Téléchargement': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { 'Système et carte': 'Terminal, Linux et Mac', 'Téléchargement': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh) (une ligne du README)' },
-          { 'Système et carte': 'Terminal, Windows', 'Téléchargement': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1) (une ligne du README)' },
-          { 'Système et carte': 'Code source', 'Téléchargement': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { 'Système et carte': 'Notes de sécurité et de confidentialité', 'Téléchargement': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: 'Version testée : 0.2.2 (moteur 0.1.47), publiée le 21 octobre 2026 selon la page de version GitHub, soit la dernière mise à jour du projet au moment de la vérification. Aucun site de produit distinct n’a été trouvé : le champ « homepage » du dépôt et le lien du profil du mainteneur sont vides, et une recherche web n’a livré que le dépôt et des articles de tiers. Le README précise que l’installeur Windows n’est pas signé, donc Windows peut afficher « Windows a protégé votre ordinateur », et que les AppImage Linux nécessitent FUSE 2. Les cartes RX 6000 n’ont pas d’installeur dédié, et le README indique que ce moteur n’a pas encore été testé sur une vraie carte RX 6000.',
+  { "Système et carte": "Windows (x64)", "Téléchargement": "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "Système et carte": "Linux (x86-64)", "Téléchargement": "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "Système et carte": "Mac, Apple Silicon (macOS 15+)", "Téléchargement": "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "Système et carte": "Terminal, Linux et Mac", "Téléchargement": "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh) (une ligne du README)" },
+  { "Système et carte": "Terminal, Windows", "Téléchargement": "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1) (une ligne du README)" },
+  { "Système et carte": "Code source", "Téléchargement": "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "Système et carte": "Notes de sécurité et de confidentialité", "Téléchargement": "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "Version examinée : 0.2.42, publiée le 24 décembre 2026 selon la page de la version sur GitHub ; c’est la dernière mise à jour du projet au moment de la vérification. Sous Windows et Linux, l’application télécharge au premier démarrage le moteur adapté à votre carte graphique. L’installateur Windows n’est pas signé, Windows affiche donc \"Windows protected your PC\".",
       },
       requirements: {
         id: 'requirements',
         title: 'Ce qu’il vous faut',
         content: [
-          '**Strata exige au moins 32 GB de RAM et de mémoire graphique (VRAM) cumulées, environ 80 GB d’espace disque libre, un pilote graphique récent et Windows 10/11, Linux ou macOS 15 ou plus récent.** Sur un Mac ou un Ryzen AI Max, la mémoire unifiée compte pour les deux.',
-        ],
+  "**Strata demande une carte graphique prise en charge ou un Mac Apple Silicon, ainsi que de la mémoire et de l’espace disque qui dépendent du modèle.** Les processeurs x86-64 doivent aussi gérer AVX2, FMA et F16C pour les moteurs précompilés.",
+],
         columns: ['Ordinateur', 'Prise en charge (README)'],
         rows: [
-          { 'Ordinateur': 'NVIDIA', 'Prise en charge (README)': 'GeForce RTX séries 20, 30, 40, 50, 12 GB ou plus' },
-          { 'Ordinateur': 'AMD', 'Prise en charge (README)': 'Radeon RX 6800 et plus récentes, Radeon AI PRO R9700, 12 GB ou plus' },
-          { 'Ordinateur': 'Intel', 'Prise en charge (README)': 'Cartes Arc ; le plus petit modèle n’est testé que sur une Arc A750 (Linux)' },
-          { 'Ordinateur': 'Apple Silicon', 'Prise en charge (README)': 'M1 ou plus récent, macOS 15 ou plus ; Mac Intel non pris en charge' },
-          { 'Ordinateur': 'Ryzen AI Max (Strix Halo)', 'Prise en charge (README)': 'Systèmes à mémoire unifiée, installeurs Windows et Linux dédiés' },
-        ],
-        note: 'Selon le README, deux ou trois cartes de la même marque peuvent se partager un modèle ; Strata ne répartit jamais un modèle entre des cartes NVIDIA et AMD. Les cartes et processeurs plus anciens ont des pages expérimentales distinctes dans le dépôt.',
+  { Ordinateur: "NVIDIA", "Prise en charge (README)": "GeForce RTX 20 à 50 ; les GTX 10, Tesla P40 et V100 ont leurs propres guides" },
+  { Ordinateur: "AMD", "Prise en charge (README)": "Radeon RX 6700 à 6900, RX 7600 à 7900, RX 9060 et 9070, AI PRO R9700" },
+  { Ordinateur: "Intel", "Prise en charge (README)": "Arc série B et Arc Pro B70 ; selon le guide d’installation, Linux et Terminal uniquement" },
+  { Ordinateur: "Apple Silicon", "Prise en charge (README)": "M1 ou plus récent, macOS 15 ou plus récent ; les Mac Intel ne peuvent pas l’exécuter" },
+  { Ordinateur: "Ryzen AI Max (Strix Halo)", "Prise en charge (README)": "Windows et Linux ; la mémoire unifiée ne compte qu’une fois" },
+  { Ordinateur: "NVIDIA DGX Spark", "Prise en charge (README)": "Linux ARM64, Terminal uniquement (pas d’application de bureau)" },
+],
+        note: "La prise en charge varie selon le modèle et la plateforme ; consultez le guide du projet pour votre carte avant de télécharger un grand modèle.",
       },
       pricing: {
         id: 'pricing',
         title: 'Tarifs',
         content: [
-          '**Strata est gratuit : le README indique une licence MIT, aucun compte et aucun cloud.**',
+          '**Strata est gratuit : le README indique une licence MIT, aucun compte nécessaire.**',
         ],
         columns: ['Élément', 'Coût (USD)'],
         rows: [
@@ -1197,18 +1170,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Fichiers de modèle', 'Coût (USD)': 'Aucun prix indiqué ; licences propres' },
           { 'Élément': 'Soutenir le projet', 'Coût (USD)': 'Facultatif, via [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Relevé dans le README le 23 octobre 2026. Il invite aussi les sponsors à prendre contact via le [profil GitHub](https://github.com/Niko1221) du mainteneur. Le vrai coût est le téléchargement du modèle : environ 40 à 70 GB selon le README.',
+        note: "Lu dans le README le 24 décembre 2026. Le vrai coût est l’espace disque et le temps de téléchargement du modèle ; sa taille dépend du modèle, d’environ 10 Go à plus de 100 Go.",
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'Premiers pas',
         content: [
-          '**Les étapes suivent l’« Option A : l’application Strata » du README ; PromptQuorum ne les a pas exécutées.**',
-        ],
+  "**Les étapes suivent le guide d’installation du projet ; PromptQuorum ne les a pas exécutées.**",
+],
         numberedItems: [
           {
             title: 'Comparer votre PC aux prérequis',
-            whyItMatters: 'Vérifiez la mémoire, l’espace disque libre et la carte graphique par rapport au tableau ci-dessus avant de télécharger.',
+            whyItMatters: 'Vérifiez la carte graphique avec le tableau ci-dessus, puis la mémoire et le disque selon le modèle voulu.',
           },
           {
             title: 'Télécharger l’installeur de votre système et de votre carte',
@@ -1216,11 +1189,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Installer et laisser l’application analyser votre PC',
-            whyItMatters: 'Le premier écran recommande un modèle adapté ; appuyez sur installer. Le téléchargement du modèle est volumineux et reprend là où il s’est arrêté en cas d’interruption.',
+            whyItMatters: "Sous Windows et Linux, l’application propose d’abord le moteur pour votre carte graphique ; choisissez ensuite un modèle et son dossier, puis laissez-le se télécharger.",
           },
           {
             title: 'Patienter pendant le premier chargement',
-            whyItMatters: 'Le README indique que le PC peut être lent ou ne plus répondre pendant 1 à 3 minutes le temps que le modèle se charge en RAM, plus longtemps la première fois. Ne fermez pas la fenêtre.',
+            whyItMatters: "Selon le guide d’installation, le premier lancement peut prendre du temps pour vérifier et préparer les gros fichiers ; il n’y a pas de durée fixe.",
           },
           {
             title: 'Discuter, ou connecter vos autres outils',
@@ -1235,44 +1208,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chaque élément ci-dessous provient du README ou de la documentation du projet.**',
         ],
         items: [
-          '**API locale.** Le serveur propose une API compatible OpenAI, une API de style Anthropic sur le même port et l’API OpenAI Responses pour Codex CLI ; `strata connect` affiche les réglages d’OpenCode, de Codex CLI, de Claude Code, d’oh-my-pi, de pi, de Hermes Agent et d’OpenClaw.',
-          '**Images.** La saisie d’images est activée par défaut pour les modèles qui savent les lire ; le lecteur tourne sur le processeur lorsque la carte graphique a moins de 24 GB.',
-          '**Application de discussion.** L’application comprend un Chat, un Monitor du modèle, du GPU, du CPU et de la RAM, une page Models et des Settings ; en mode Manual, le chat demande confirmation avant de modifier un fichier ou d’exécuter une commande.',
-          '**Plusieurs cartes.** Chaque carte graphique peut être réglée sur Main, Helper ou Off, et un niveau de réflexion (off, low, medium ou high) peut être choisi pour chaque discussion.',
-          '**MCP.** Les outils d’IA peuvent installer, démarrer et arrêter Strata via son serveur MCP.',
-          '**Terminal.** `strata launch` demande le modèle, le contexte, les images et l’accès, une question à la fois ; des options permettent aux scripts et aux agents d’IA de l’exécuter sans invite.',
-        ],
+  "**API locale.** API compatibles OpenAI et Anthropic ; `strata connect` affiche la configuration pour votre outil de code.",
+  "**Images.** Plusieurs modèles répertoriés ont un module de vision pour lire les images.",
+  "**Application de chat.** Les discussions passent par un agent qui peut lire des fichiers, exécuter des commandes et chercher sur le web ; en mode Manual, par défaut, les modifications demandent votre accord.",
+  "**Plusieurs cartes.** Le projet documente les [configurations multi-GPU](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md).",
+  "**Terminal.** `strata launch` demande le modèle, le contexte, le dossier et l’accès ; `--plan` montre ce qui manque avant un téléchargement.",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: 'Tailles de modèle selon la mémoire',
         content: [
-          '**Strata fournit un seul modèle en plusieurs tailles compressées ; selon le README, les petites tailles sont plus rapides et les grandes un peu plus intelligentes.**',
-        ],
-        columns: ['Mémoire (RAM + VRAM)', 'Taille suggérée (README)'],
+  "**C’est le modèle qui détermine la mémoire nécessaire.** Ces chiffres sont ceux du README, pas nos mesures.",
+],
+        columns: [
+  "Modèle",
+  "Mémoire selon le projet",
+],
         rows: [
-          { 'Mémoire (RAM + VRAM)': '32 GB', 'Taille suggérée (README)': 'Gyro-S, ou le Coder pour le code' },
-          { 'Mémoire (RAM + VRAM)': '40 GB', 'Taille suggérée (README)': 'Swift 1.5 IQ2_XS, ou Gyro-M' },
-          { 'Mémoire (RAM + VRAM)': '48 GB', 'Taille suggérée (README)': 'IQ3_XXS : plus lent, meilleur' },
-          { 'Mémoire (RAM + VRAM)': '64 GB', 'Taille suggérée (README)': 'IQ3_S : le plus lent, le meilleur' },
-          { 'Mémoire (RAM + VRAM)': '96 GB ou plus', 'Taille suggérée (README)': 'Unsloth UD-IQ4_XS jusqu’à Q8_0' },
-        ],
-        note: 'Le README compte la RAM plus la VRAM moins 5 GB que le système conserve. Gyro-S exige 27.6 GB de cette mémoire pour un téléchargement de 58.5 GB et, selon le README, offre une qualité inférieure à IQ2_XS ; Gyro-M exige 35 GB pour un téléchargement de 92 GB. Le README affirme qu’IQ3_S égale le modèle complet sur les tests publiés ; PromptQuorum n’a pas vérifié ces tests.',
+  { "Modèle": "Qwen4-35B-A3B", "Mémoire selon le projet": "Démarre avec une carte de 6 Go ou un Mac de 16 Go ; packs de 11,49 à 28,08 Go" },
+  { "Modèle": "Mistral 5 NemoChonk Nano", "Mémoire selon le projet": "Démarre avec une carte de 8 Go ; packs de 35,53 ou 47,22 Gio" },
+  { "Modèle": "Meta Muse-Glimmer 1.5 30B", "Mémoire selon le projet": "Convient aux cartes de 11 à 32 Go ; les plus petites utilisent aussi la RAM" },
+  { "Modèle": "DeepSeek-V4.1-Flash", "Mémoire selon le projet": "Cartes de 12 Go ou plus ; packs à partir de 96,71 Gio" },
+  { "Modèle": "Qwen3.8-Flash-Next", "Mémoire selon le projet": "37,6 à 54,8 Go de RAM et VRAM (tailles ISTA-DASLab)" },
+  { "Modèle": "Tencent Hy4-Flash", "Mémoire selon le projet": "64 à 128 Go de RAM plus une carte de 8 à 16 Go" },
+  { "Modèle": "Ling 3.2 Air", "Mémoire selon le projet": "96 Go de RAM ou plus, ou 128 Go de mémoire unifiée" },
+  { "Modèle": "Inkling 2 Mini", "Mémoire selon le projet": "Une carte de 4 Go suffit pour démarrer ; packs d’environ 10 à 19 Go" },
+],
+        note: "Les tailles de carte sont les mentions « démarre avec » ou « convient à » du README ; plus de mémoire va plus vite. Les chiffres de Qwen3.8-Flash-Next viennent du [guide des modèles](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md), qui cite aussi une variante pour le code avec environ 32 Go de RAM et une carte adaptée.",
       },
       speed: {
         id: 'speed',
         title: 'Vitesse : les chiffres du projet',
         content: [
-          '**Le README indique 94 tokens par seconde pour sa taille la plus rapide et 53 pour IQ3_S sur une RTX 5070 ; PromptQuorum n’a reproduit aucun de ces chiffres.** Un token représente environ trois quarts de mot.',
-        ],
-        columns: ['Taille et carte', 'Réponses (tok/s)', 'Prompt (tok/s)'],
-        rows: [
-          { 'Taille et carte': 'Q2_0, RTX 5070 (12 GB)', 'Réponses (tok/s)': '94', 'Prompt (tok/s)': '2,650' },
-          { 'Taille et carte': 'IQ3_S, RTX 5070 (12 GB)', 'Réponses (tok/s)': '53', 'Prompt (tok/s)': '1,620' },
-          { 'Taille et carte': 'Coder, RTX 5070 (12 GB)', 'Réponses (tok/s)': '55', 'Prompt (tok/s)': '2,180' },
-          { 'Taille et carte': 'Q2_0, RX 9070 XT (16 GB)', 'Réponses (tok/s)': '60', 'Prompt (tok/s)': '1,160' },
-        ],
-        note: 'Source : les tableaux « How fast is it? » du README, mesurés par le projet sur un Ryzen 5 7600 avec 64 GB de RAM (RTX 5070) et un Ryzen 9 3900X avec 47 GB de RAM (RX 9070 XT). Le README ajoute que Strata lit en entier le premier message d’une discussion, à raison d’environ une minute pour 30 000 tokens, et que les messages suivants démarrent en quelques secondes.',
+  "**Nous ne citons aucune vitesse : le README n’affiche plus de tableaux de vitesse.** Le projet rassemble des résultats dans ses [benchmarks communautaires](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md) ; PromptQuorum n’en a reproduit aucun.",
+],
       },
       privacy: {
         id: 'privacy',
@@ -1292,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'À qui il s’adresse',
         items: [
-          '**Les propriétaires d’un PC de jeu récent ou d’un Mac à grande mémoire** qui veulent un très grand modèle ouvert sans louer de serveur.',
+          "**Les propriétaires d’un PC de jeu récent ou d’un Mac à grande mémoire** qui veulent de grands modèles ouverts sans louer de serveur.",
           '**Les développeurs qui utilisent Claude Code, Codex CLI ou OpenCode** et veulent un point d’accès local de style OpenAI ou Anthropic.',
           '**Les personnes qui veulent garder leurs discussions sur leur propre machine,** selon les notes de sécurité du projet.',
         ],
@@ -1303,8 +1273,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualité et vitesse en pratique.** PromptQuorum n’a pas exécuté Strata ; la qualité des réponses, les chiffres de vitesse et l’affirmation d’égaler le modèle complet sont donc ceux du projet.',
           '**Confidentialité et téléchargements.** Les déclarations d’absence de télémétrie, de fonctionnement hors ligne et de mises à jour signées n’ont été vérifiées ni dans le code ni dans le trafic réseau.',
-          '**Maturité.** Le dépôt date du 24 septembre 2026 et affichait 697 tickets ouverts le 23 octobre 2026 ; les voies Mac et Intel Arc sont nouvelles dans la 0.2.2, et le projet cite peu de machines testées pour elles.',
-          '**Choix de modèles.** Les pages consultées décrivent un seul modèle en plusieurs tailles, plus quelques alternatives nommées, et non une bibliothèque générale de modèles.',
+          "**Maturité.** Le dépôt date du 24 septembre 2026 et comptait 2 023 tickets ouverts le 24 décembre 2026 ; la prise en charge diffère entre NVIDIA, AMD, Intel Arc et Mac.",
+          "**Choix des modèles.** Le README propose sa propre sélection de familles et de packs ; vérifiez que le modèle voulu y figure.",
         ],
       },
       vsAlternatives: {
@@ -1313,8 +1283,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concurrents et alternatives',
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
-          { 'Application': '[Ollama](/fr/power-local-llm/ollama-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Installation en une commande et grande bibliothèque de modèles, sans être lié à un seul modèle' },
-          { 'Application': '[llama.cpp](/fr/power-local-llm/llama-cpp-explained)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Le moteur C++ derrière de nombreux outils, dont des parties de Strata ; d’abord en ligne de commande' },
+          { 'Application': '[Ollama](/fr/power-local-llm/ollama-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': "Installation en une commande et vaste bibliothèque de modèles générale" },
+          { 'Application': '[llama.cpp](/fr/power-local-llm/llama-cpp-explained)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': "Moteur C++ généraliste derrière de nombreux outils ; Strata utilise ses scripts de préparation de modèles" },
           { 'Application': '[KoboldCpp](/fr/power-local-llm/koboldcpp-review)', 'Plateformes': 'Windows, Linux, macOS', 'Prix / licence': 'Gratuit / AGPL 3.0', 'Différence clé': 'Surcouche légère de llama.cpp avec interface web intégrée' },
           { 'Application': '[Lucebox](/fr/power-local-llm/lucebox-review)', 'Plateformes': 'Linux', 'Prix / licence': 'Gratuit / Apache-2.0', 'Différence clé': 'Noyaux optimisés à la main et décodage spéculatif pour des GPU grand public précis' },
         ],
@@ -1326,38 +1296,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Strata fonctionne-t-il sans carte graphique ?',
-            a: 'Le README indique que les moteurs CUDA, HIP et SYCL ont besoin d’une carte pour démarrer ; il faut donc un PC doté d’une carte prise en charge. Le moteur Mac peut fonctionner sans carte séparée.',
+            a: "Le guide d’installation exige une carte graphique prise en charge ou un Mac Apple Silicon ; il ne décrit pas de configuration sur processeur seul.",
           },
           {
             q: 'Puis-je utiliser Strata avec Claude Code ?',
-            a: 'Selon le README, oui, via l’API de style Anthropic en définissant ANTHROPIC_BASE_URL sur l’adresse locale. Le modèle qui répond est Qwen3.8-Flash-Next, et non un modèle Claude.',
+            a: "D’après le README, oui, via l’API compatible Anthropic ; `strata connect` affiche la configuration. Les réponses viennent du modèle local chargé, pas d’un modèle Claude.",
           },
           {
             q: 'Puis-je y accéder depuis mon téléphone ou un autre PC ?',
-            a: 'Le README cite `strata launch --access lan`, qui crée une clé d’API par défaut ; `--no-api-key` supprime la clé et affiche un avertissement.',
+            a: "Selon les notes de sécurité, le serveur n’écoute par défaut que sur votre PC ; si vous choisissez un accès plus large dans `strata launch`, il crée une clé API.",
           },
           {
             q: 'L’installeur Windows est-il sûr à exécuter ?',
-            a: 'Le README indique qu’il n’est pas encore signé et que l’installeur Terminal vérifie une empreinte SHA-256. PromptQuorum n’a vérifié aucune de ces deux déclarations.',
+            a: "Le projet indique que l’installateur Windows n’est pas encore signé. L’installation en une ligne vérifie une empreinte SHA-256 issue de la même version. PromptQuorum n’a vérifié aucun des deux points.",
           },
-          { q: "Quelle est la dernière version de Strata ?", a: "La dernière version publiée sur GitHub est [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29), datée du 8 décembre 2026. Vérifié le 11 décembre 2026. Les changements postérieurs à la version décrite dans ce test ne sont pas couverts." },
+          { q: "Quelle est la dernière version de Strata ?", a: "La dernière version sur GitHub est [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42), publiée le 24 décembre 2026. Vérifié le 24 décembre 2026." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Strata est une application et un outil Terminal gratuits, sous licence MIT, qui, d’après son README, rendent un modèle ouvert de 125 milliards de paramètres utilisable sur un PC de jeu et l’exposent via des API de style OpenAI et Anthropic ; il a publié trois versions la semaine précédant cette vérification et s’installe d’un double-clic sur Windows, Linux et les Mac Apple Silicon. En contrepartie, toutes les affirmations de vitesse, de qualité et de confidentialité viennent du projet, le dépôt a environ un mois, l’installeur Windows n’est pas signé et l’outil est bâti autour d’un seul modèle plutôt que d’une bibliothèque. Il convient aux personnes disposant d’assez de mémoire cumulée qui veulent ce modèle pour discuter ou pour des agents de code ; celles qui veulent de nombreux modèles et un historique plus long peuvent comparer [Ollama](/fr/power-local-llm/ollama-review) ou [llama.cpp](/fr/power-local-llm/llama-cpp-explained).',
+          "Strata est une application et un outil Terminal gratuits sous licence MIT qui, d’après son README, rendent de grands modèles ouverts utilisables sur votre ordinateur et les exposent via des API compatibles OpenAI et Anthropic. Il est mis à jour très souvent et répertorie plusieurs familles de modèles. En revanche, toutes les affirmations sur la vitesse, la qualité et la confidentialité viennent du projet, le dépôt a trois mois, l’installateur Windows n’est pas signé et la prise en charge dépend de la carte graphique. Il convient à qui accepte de suivre un projet qui évolue vite ; pour un historique plus long, comparez [Ollama](/fr/power-local-llm/ollama-review) ou [llama.cpp](/fr/power-local-llm/llama-cpp-explained).",
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Strata sur GitHub](https://github.com/Niko1221/Strata) — README, licence MIT, prérequis, options d’installation, tableaux de vitesse et crédits, consultés le 23 octobre 2026.',
-          '[Version Strata v0.2.2](https://github.com/Niko1221/Strata/releases/tag/v0.2.2) — date de publication, notes de version et liste des fichiers d’installation.',
-          '[Notes de sécurité de Strata](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) et [guide Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — traitement des données, connexions sortantes et limites sur Mac.',
-          '[Qwen3.8-Flash-Next sur Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — la page du modèle vers laquelle renvoie le README.',
-        ],
+  "[Strata sur GitHub](https://github.com/Niko1221/Strata) — README, licence MIT, modèles et matériel pris en charge, consulté le 24 décembre 2026.",
+  "[Version Strata v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — date de publication et fichiers d’installation.",
+  "[Guide d’installation](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) et [guide des modèles](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — configuration requise et mémoire.",
+  "[Notes de sécurité](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) et [guide Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — traitement des données, droits de l’agent et limites sur Mac.",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1378,18 +1348,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ja.webp',
     title: 'Strataレビュー：ゲーミングPCで動く125Bパラメータのオープンモデル',
-    seoTitle: 'Strataレビュー：ゲーミングPCで125Bモデルを動かす',
+    seoTitle: "Strata導入前に：Windows版は未署名です",
     intro:
-      'Strataは、READMEによれば、グラフィックスメモリ、RAM、SSDで処理を分担することで、1250億パラメータのオープンモデルQwen3.8-Flash-NextをゲーミングPCで動かす、MITライセンスのエンジン兼デスクトップアプリ兼Terminalツールです。本レビューは、2026年10月23日に確認したプロジェクトのREADME、安全に関する注意書き、v0.2.2のリリースページに基づきます。',
+      "Strataは、MITライセンスのエンジン、デスクトップアプリ、ターミナルツールです。処理をグラフィックスメモリ、RAM、SSDに分担させ、大規模なオープンモデルを自分のコンピュータで動かします。このレビューは、プロジェクトのREADME、インストール・モデル・安全性の各ガイド、v0.2.42リリースを2026年12月24日に確認した内容に基づきます。",
     metaDescription:
-      'Strataのレビュー：125BのオープンモデルをゲーミングPCで動かす無料のMITライセンス製アプリ。必要環境、インストーラー、ローカルAPI、未確認の点を解説します。',
+      "StrataのWindows版インストーラーは未署名で、チャットエージェントは確認なしにファイルを読みます。事前確認の要点、モデル別メモリ、代替候補を紹介します。",
     twitterDescription:
-      'Strataのレビュー：125BのオープンモデルをゲーミングPCで動かすMITライセンスのアプリ。OpenAI・Anthropic型のローカルAPI付き。必要環境、主張、未確認の点を解説します。',
+      "StrataのWindows版インストーラーは未署名で、チャットエージェントは確認なしにファイルを読みます。事前確認の要点、モデル別メモリ、代替候補を紹介します。",
     audience:
       'ゲーミングPCまたは大容量メモリのMacをお持ちで、Strataに必要な環境、費用、インストール方法、そして速度やプライバシーに関する主張のうち情報源で確認できない点を知りたい方。',
     readTime: '9分で読める',
@@ -1406,23 +1376,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata（バージョン0.2.2、2026年10月21日公開）は、READMEによれば、1250億パラメータのオープンモデルを一般的なゲーミングPCで動かし、ローカルAPI経由で他のプログラムに提供する、無料のMITライセンスのアプリ兼Terminalツールです。** 本レビューにある速度、品質、プライバシーに関する記述はすべてプロジェクト側のものであり、PromptQuorumはインストールもテストも行っていません。',
+      "**Strata（バージョン0.2.42、2026年12月24日公開）は、大規模なオープンモデルを自分のコンピュータで動かし、ローカルAPIで他のプログラムに提供する、MITライセンスの無料アプリ兼ターミナルツールです。** 速度、品質、プライバシーに関する記述はすべてプロジェクト側のものです。PromptQuorumはインストールもテストもしていません。",
     quickAnswerTop: {
       ja: {
         question: 'Strataを動かすには何が必要ですか？',
         answer:
-          'READMEによれば、RAMとグラフィックスメモリの合計で32 GB以上、約80 GBの空きディスク、対応するグラフィックスカードまたはApple Silicon搭載Macが必要です。アプリ自体は無料です。',
+          "対応するグラフィックカード、またはmacOS 15以降のApple Silicon搭載Macが必要です。必要なメモリとディスク容量は選ぶモデルによって変わります。アプリ自体は無料です。",
         bullets: [
-          'NVIDIA RTX 20〜50シリーズ、AMD Radeon RX 6800以降、Intel Arc、Apple Silicon搭載Macに対応しています。',
-          'Claude Code、Codex CLI、OpenCodeなどのツール向けに、OpenAI互換とAnthropic互換のAPIを提供します。',
-          '画像を読み取れます。対応するモデルでは、画像リーダーが初期状態でオンです。',
-          'ダブルクリックで入れるアプリか、Terminalの1行コマンドでインストールできます。',
-        ],
-        updatedDate: '2026-10',
+  "NVIDIA、AMD、Intel Arc、Apple Silicon、DGX Sparkに対応しますが、プラットフォームごとに制限があります。",
+  "Claude Code、Codex CLI、OpenCodeなどに使えるOpenAI互換・Anthropic互換APIを備えます。",
+  "小さなパックから非常に大きなものまで、複数のモデルファミリーを掲載しています。",
+  "OSごとに1つのアプリファイル、または1行のターミナルコマンドで導入できます。",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: 'クイックアンサー', anchor: 'quick-answer' },
+      { label: 'クイックアンサー', anchor: 'quick-answer' }, { label: "Strataをインストールする前に", anchor: 'before-you-install' },
       { label: 'Strataとは', anchor: 'what-is-strata' },
       { label: '入手方法', anchor: 'get-it' },
       { label: '必要な環境', anchor: 'requirements' },
@@ -1448,7 +1418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strataは、1250億パラメータのオープンモデル1つをゲーミングPCで動かす、MITライセンスのエンジン兼デスクトップアプリです。',
+            text: "Strataは、大規模なオープンモデルを自分のコンピュータで動かすMITライセンスのエンジン兼デスクトップアプリです。",
           },
           {
             type: 'plain-terms',
@@ -1456,11 +1426,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '保守状況：リポジトリは2026年9月24日に作成され、0.2.0-beta、0.2.1、0.2.2が2026年10月19日から21日にかけて公開されています。活発ですが、まだ1か月ほどで、放置プロジェクトの警告は該当しません。',
+          "メンテナンス：リポジトリは2026年9月24日に作成され、バージョン0.2.42は2026年12月24日に公開されました。非常に活発ですが、まだ3か月の新しいプロジェクトです。更新停止の警告には該当しません。",
           'ライセンス：Strata本体はMITで、各モデルファイルには個別のライセンスが付いています。',
           '費用：無料でアカウントも不要で、支援は任意です。',
           'インストーラー：READMEによれば、Windows用インストーラーにはまだコード署名がありません。',
-          '根拠：2026年10月23日に読んだREADME、安全に関する注意書き、リリースページで、実機での検証は行っていません。',
+          "根拠：2026年12月24日に確認したREADME、プロジェクトのガイド、リリースページ。実機テストはしていません。",
         ],
         callouts: [
           {
@@ -1469,60 +1439,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Strataをインストールする前に","content":"**Strataのチャットはあなたのファイルを扱うエージェントを通るため、最初に使う前に権限モードを確認してください。**","items":["かんたん導入では分からないこと：[安全性の説明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)によると、既定のManualモードはファイルの読み取りと参照のみのコマンドを確認なしで実行し、チャットのフォルダーはエージェントの範囲を限定しません。","既知の制限：[インストールガイド](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)によると、macOS 15ではQwenエンジンのプロンプト読み込みが大幅に遅く、Intel Arc向けのデスクトップ版インストーラーはありません。","注意点：Windows版インストーラーは未署名で、外部サービス用に保存したAPIキーは暗号化されず、外部のセキュリティ監査はまだ受けていないと説明されています。","代替候補：[Ollama](/ja/power-local-llm/ollama-review)、[KoboldCpp](/ja/power-local-llm/koboldcpp-review)、[llama.cpp](/ja/power-local-llm/llama-cpp-explained)。","このページで分かること：モデルファミリー別のメモリ、プラットフォームごとの制限、権限に関する事実をまとめています。"],"note":"2026年12月24日に確認しました。PromptQuorumはStrataをインストール・テストしていません。"},
       overview: {
         id: 'what-is-strata',
         title: 'Strataとは',
         content: [
-          '**Strataは、1つのモデル、Qwen3.8-Flash-Nextを中心に作られた推論エンジン、デスクトップアプリ、Terminalクライアントです。READMEはこのモデルを、通常はサーバーが必要な1250億パラメータのモデルと説明しています。** このモデルはQwenチームが[Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)で公開しており、GitHubアカウントNiko1221が公開するStrataが、それを一般向けのハードウェアで動かします。',
-          'READMEは、その仕組みを図書館にたとえて説明しています。モデルは2万4576人の小さな専門家（「エキスパート」）のチームで、1語ごとに使うのはそのうち10人だけです。グラフィックスカードがよく使うエキスパートを持ち、RAMがすべてを持ち、SSDが29 GBの索引表を持ちます。さらに小さな補助モデルが次の数語を予測し、大きなモデルが1回の処理でそれを検証します。プロジェクトによれば、これで同じ答えが1.6〜1.8倍速く得られます。エンジンには[llama.cpp](https://github.com/ggml-org/llama.cpp)の一部が使われており、コードは[Niko1221/Strata](https://github.com/Niko1221/Strata)にあります。',
-        ],
+  "**Strataは、大規模なオープンモデルをローカルで動かすための推論エンジン、デスクトップアプリ、ターミナルクライアントです。** GitHubアカウントNiko1221で公開され、Qwen、DeepSeek、Mistral、Metaのモデルなど複数のモデルファミリーを掲載しています。",
+  "READMEによると、1つのモデルパックは必要に応じて各部分をグラフィックカード、RAM、SSDに配置するため、グラフィックスメモリより大きいモデルも扱えます。仕組みは[How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md)で説明されており、コードは[Niko1221/Strata](https://github.com/Niko1221/Strata)にあります。",
+],
       },
       getIt: {
         id: 'get-it',
         title: '入手方法',
         content: [
-          '**Strataは、GitHubのReleasesページから、システムとグラフィックスカードごとのインストーラーをダウンロードします。**',
-        ],
+  "**StrataはGitHubのReleasesページから入手します。アプリのインストーラーはOSごとに1つです。**",
+],
         columns: ['システムとカード', 'ダウンロード'],
         rows: [
-          { 'システムとカード': 'Windows、NVIDIA（ドライバー580以降）', 'ダウンロード': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { 'システムとカード': 'Windows、旧世代のNVIDIAまたはドライバー', 'ダウンロード': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { 'システムとカード': 'Windows、AMD RX 9000 / R9700', 'ダウンロード': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { 'システムとカード': 'Windows、AMD RX 7000 / Strix Halo', 'ダウンロード': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { 'システムとカード': 'Linux、NVIDIA（ドライバー580以降）', 'ダウンロード': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { 'システムとカード': 'Linux、旧世代のNVIDIAまたはドライバー', 'ダウンロード': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { 'システムとカード': 'Linux、AMD RX 9000 / R9700', 'ダウンロード': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { 'システムとカード': 'Linux、AMD RX 7000', 'ダウンロード': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { 'システムとカード': 'Linux、Strix Halo', 'ダウンロード': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { 'システムとカード': 'Mac、Apple Silicon（macOS 15以降）', 'ダウンロード': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { 'システムとカード': 'Terminal、LinuxとMac', 'ダウンロード': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh)（READMEの1行コマンド）' },
-          { 'システムとカード': 'Terminal、Windows', 'ダウンロード': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1)（READMEの1行コマンド）' },
-          { 'システムとカード': 'ソースコード', 'ダウンロード': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { 'システムとカード': '安全とプライバシーの注意書き', 'ダウンロード': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: '確認したバージョン：0.2.2（エンジン0.1.47）。GitHubのリリースページによれば2026年10月21日公開で、確認時点での最新の上流アップデートです。独立した製品サイトは見つかりませんでした。リポジトリのホームページ欄とメンテナーのプロフィールのリンクは空で、Web検索で見つかったのはリポジトリとサードパーティの解説記事だけです。READMEによれば、Windows用インストーラーにはコード署名がないため、Windowsに「Windows によってPCが保護されました」と表示されることがあり、LinuxのAppImageにはFUSE 2が必要です。RX 6000シリーズ用の専用インストーラーはなく、READMEはそのエンジンを実際のRX 6000カードではまだテストしていないとしています。',
+  { "システムとカード": "Windows (x64)", "ダウンロード": "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "システムとカード": "Linux (x86-64)", "ダウンロード": "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "システムとカード": "Mac、Apple Silicon（macOS 15以降）", "ダウンロード": "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "システムとカード": "Terminal、LinuxとMac", "ダウンロード": "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh)（READMEの1行コマンド）" },
+  { "システムとカード": "Terminal、Windows", "ダウンロード": "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1)（READMEの1行コマンド）" },
+  { "システムとカード": "ソースコード", "ダウンロード": "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "システムとカード": "安全とプライバシーの注意書き", "ダウンロード": "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "確認したバージョン：0.2.42。GitHubのリリースページによると2026年12月24日公開で、確認時点で最新の更新です。WindowsとLinuxでは、初回起動時にグラフィックカード向けのエンジンをアプリがダウンロードします。Windows版インストーラーはコード署名されていないため、「Windows protected your PC」と表示されます。",
       },
       requirements: {
         id: 'requirements',
         title: '必要な環境',
         content: [
-          '**Strataには、RAMとグラフィックスメモリ（VRAM）の合計で32 GB以上、約80 GBの空きディスク、最新のグラフィックスドライバー、そしてWindows 10/11、Linux、またはmacOS 15以降が必要です。** MacやRyzen AI Maxでは、ユニファイドメモリがその両方として数えられます。',
-        ],
+  "**Strataには対応するグラフィックカードかApple Silicon搭載Macが必要で、メモリとディスク容量はモデルによって変わります。** ビルド済みエンジンを使うx86-64 CPUには、AVX2、FMA、F16Cも必要です。",
+],
         columns: ['PC', 'READMEの対応状況'],
         rows: [
-          { 'PC': 'NVIDIA', 'READMEの対応状況': 'GeForce RTX 20、30、40、50シリーズ、12 GB以上' },
-          { 'PC': 'AMD', 'READMEの対応状況': 'Radeon RX 6800以降、Radeon AI PRO R9700、12 GB以上' },
-          { 'PC': 'Intel', 'READMEの対応状況': 'Arcカード。最小モデルはArc A750（Linux）のみでテスト済み' },
-          { 'PC': 'Apple Silicon', 'READMEの対応状況': 'M1以降、macOS 15以降。Intel Macでは動作不可' },
-          { 'PC': 'Ryzen AI Max (Strix Halo)', 'READMEの対応状況': 'ユニファイドメモリ搭載機。WindowsとLinux用に専用インストーラー' },
-        ],
-        note: 'READMEによれば、同じメーカーのカード2〜3枚でモデルを共有できますが、StrataがモデルをNVIDIAとAMDのカードにまたがって分割することはありません。旧世代のカードやプロセッサー向けには、リポジトリに試験的な専用ページがあります。',
+  { PC: "NVIDIA", "READMEの対応状況": "GeForce RTX 20〜50シリーズ。GTX 10、Tesla P40、V100には専用ガイドがあります" },
+  { PC: "AMD", "READMEの対応状況": "Radeon RX 6700〜6900、RX 7600〜7900、RX 9060・9070、AI PRO R9700" },
+  { PC: "Intel", "READMEの対応状況": "Arc BシリーズとArc Pro B70。インストールガイドではLinuxのターミナルのみです" },
+  { PC: "Apple Silicon", "READMEの対応状況": "M1以降、macOS 15以降。Intel Macでは動きません" },
+  { PC: "Ryzen AI Max (Strix Halo)", "READMEの対応状況": "WindowsとLinux。ユニファイドメモリは1回だけ数えます" },
+  { PC: "NVIDIA DGX Spark", "READMEの対応状況": "Linux ARM64、ターミナルのみ（デスクトップアプリはありません）" },
+],
+        note: "対応状況はモデルとプラットフォームで異なります。大きなモデルをダウンロードする前に、お使いのカードのガイドを確認してください。",
       },
       pricing: {
         id: 'pricing',
         title: '料金',
         content: [
-          '**Strataは無料です。READMEには、MITライセンスで、アカウントもクラウドも不要と記載されています。**',
+          '**Strataは無料です。READMEには、MITライセンスで、アカウント不要と記載されています。**',
         ],
         columns: ['項目', '費用（USD）'],
         rows: [
@@ -1530,18 +1495,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'モデルファイル', '費用（USD）': '価格の記載なし。個別のライセンスが適用' },
           { '項目': 'プロジェクトを支援する', '費用（USD）': '任意。[Buy Me a Coffee](https://buymeacoffee.com/strataengine)から' },
         ],
-        note: '2026年10月23日にREADMEで確認しました。READMEはスポンサーに対し、メンテナーの[GitHubプロフィール](https://github.com/Niko1221)から連絡するよう案内もしています。実質的な負担はモデルのダウンロードで、READMEによれば約40〜70 GBです。',
+        note: "2026年12月24日にREADMEで確認しました。実際の負担はモデルのダウンロードに必要な容量と時間で、サイズはモデルにより約10GBから100GB超です。",
       },
       gettingStarted: {
         id: 'getting-started',
         title: '始め方',
         content: [
-          '**以下の手順はREADMEの「Option A: the Strata app」に沿ったもので、PromptQuorumは実行していません。**',
-        ],
+  "**手順はプロジェクトのインストールガイドに沿ったもので、PromptQuorumは実行していません。**",
+],
         numberedItems: [
           {
             title: 'お使いのPCを必要な環境と照らし合わせる',
-            whyItMatters: 'ダウンロードの前に、メモリ、空きディスク、グラフィックスカードを上の表と照らし合わせて確認します。',
+            whyItMatters: 'グラフィックスカードは上の表で、メモリと空き容量は使いたいモデルに合わせて確認します。',
           },
           {
             title: 'お使いのシステムとカード用のインストーラーをダウンロードする',
@@ -1549,11 +1514,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'インストールして、アプリにPCを読み取らせる',
-            whyItMatters: '最初の画面に収まるモデルが推奨されるので、インストールを押します。モデルのダウンロードは大きく、中断しても途中から再開されます。',
+            whyItMatters: "WindowsとLinuxでは、アプリがまずグラフィックカード向けのエンジンを提示します。次にモデルと保存先フォルダーを選び、ダウンロードします。",
           },
           {
             title: '初回のロードを待つ',
-            whyItMatters: 'READMEによれば、モデルがRAMに読み込まれる間、PCが1〜3分ほど遅くなったり応答しなくなったりすることがあり、初回が最も長くなります。ウィンドウは閉じないでください。',
+            whyItMatters: "インストールガイドによると、初回起動では大きなモデルファイルの確認と準備に時間がかかることがあります。起動時間は一定ではありません。",
           },
           {
             title: 'チャットするか、他のツールを接続する',
@@ -1568,44 +1533,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下の項目はすべて、READMEまたはプロジェクトのドキュメントに基づきます。**',
         ],
         items: [
-          '**ローカルAPI。** サーバーは、OpenAI互換API、同じポートのAnthropic型API、Codex CLI用のOpenAI Responses APIを提供します。`strata connect`は、OpenCode、Codex CLI、Claude Code、oh-my-pi、pi、Hermes Agent、OpenClawの設定を表示します。',
-          '**画像。** 画像を読み取れるモデルでは、画像入力が初期状態でオンです。グラフィックスカードが24 GB未満の場合、リーダーはプロセッサー上で動作します。',
-          '**チャットアプリ。** アプリには、Chat、モデル・GPU・CPU・RAMのMonitor、Modelsページ、Settingsがあります。Manualモードでは、ファイルを変更したりコマンドを実行したりする前にチャットが確認を求めます。',
-          '**複数のカード。** 各グラフィックスカードをMain、Helper、Offに設定でき、思考レベル（off、low、medium、high）をチャットごとに選べます。',
-          '**MCP。** AIツールは、StrataのMCPサーバーを通じてStrataのインストール、起動、停止を行えます。',
-          '**Terminal。** `strata launch`は、モデル、コンテキスト、画像、アクセスを1つずつ質問します。フラグを使うと、スクリプトやAIエージェントが確認なしで実行できます。',
-        ],
+  "**ローカルAPI。** OpenAI互換とAnthropic互換のAPIがあり、`strata connect`でコーディングツールの設定手順を表示します。",
+  "**画像。** 掲載モデルのいくつかには、画像を読み取るビジョン用の追加ファイルがあります。",
+  "**チャットアプリ。** チャットは、ファイルの読み取り、コマンド実行、Web検索ができるエージェントを通ります。既定のManualモードでは、変更には承認が必要です。",
+  "**複数カード。** [マルチGPU構成](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md)の説明があります。",
+  "**ターミナル。** `strata launch`はモデル、コンテキスト、保存先、アクセス範囲を尋ねます。`--plan`でダウンロード前に不足分を確認できます。",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: 'メモリ別のモデルサイズ',
         content: [
-          '**Strataは1つのモデルを、圧縮度の異なる複数のサイズで提供します。READMEによれば、小さいサイズほど高速で、大きいサイズほど少し賢くなります。**',
-        ],
-        columns: ['メモリ（RAM + VRAM）', 'READMEの推奨サイズ'],
+  "**必要なメモリはモデルで決まります。** 以下はREADMEの数値で、当サイトの実測ではありません。",
+],
+        columns: [
+  "モデル",
+  "プロジェクトが示すメモリ",
+],
         rows: [
-          { 'メモリ（RAM + VRAM）': '32 GB', 'READMEの推奨サイズ': 'Gyro-S、コード向けならCoder' },
-          { 'メモリ（RAM + VRAM）': '40 GB', 'READMEの推奨サイズ': 'Swift 1.5 IQ2_XS、またはGyro-M' },
-          { 'メモリ（RAM + VRAM）': '48 GB', 'READMEの推奨サイズ': 'IQ3_XXS：より低速、より高品質' },
-          { 'メモリ（RAM + VRAM）': '64 GB', 'READMEの推奨サイズ': 'IQ3_S：最も低速、最高品質' },
-          { 'メモリ（RAM + VRAM）': '96 GB以上', 'READMEの推奨サイズ': 'Unsloth UD-IQ4_XSからQ8_0まで' },
-        ],
-        note: 'READMEでは、RAMとVRAMの合計からシステム用の5 GBを引いた量で数えます。Gyro-Sは、58.5 GBのダウンロードに対しそのメモリが27.6 GB必要で、READMEによれば品質はIQ2_XSより低くなります。Gyro-Mは、92 GBのダウンロードに対して35 GB必要です。READMEは、公開されたテストでIQ3_Sがフルモデルに並ぶとしていますが、PromptQuorumはそのテストを確認していません。',
+  { "モデル": "Qwen4-35B-A3B", "プロジェクトが示すメモリ": "6GBのカードか16GBのMacで起動。パックは11.49〜28.08GB" },
+  { "モデル": "Mistral 5 NemoChonk Nano", "プロジェクトが示すメモリ": "8GBのカードで起動。パックは35.53または47.22GiB" },
+  { "モデル": "Meta Muse-Glimmer 1.5 30B", "プロジェクトが示すメモリ": "11〜32GBのカードに収まり、小さいカードはRAMも使います" },
+  { "モデル": "DeepSeek-V4.1-Flash", "プロジェクトが示すメモリ": "12GB以上のカード。パックは96.71GiBから" },
+  { "モデル": "Qwen3.8-Flash-Next", "プロジェクトが示すメモリ": "RAMとVRAMで37.6〜54.8GB（ISTA-DASLab版）" },
+  { "モデル": "Tencent Hy4-Flash", "プロジェクトが示すメモリ": "RAM 64〜128GBと8〜16GBのカード" },
+  { "モデル": "Ling 3.2 Air", "プロジェクトが示すメモリ": "RAM 96GB以上、またはユニファイドメモリ128GB" },
+  { "モデル": "Inkling 2 Mini", "プロジェクトが示すメモリ": "4GBのカードで起動可能。パックは約10〜19GB" },
+],
+        note: "カード容量はREADMEの「起動できる」「収まる」という記載で、メモリが多いほど速くなります。Qwen3.8-Flash-Nextの数値は[モデルガイド](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md)によるもので、適したカードとRAM約32GBで使えるコーディング向け版も掲載されています。",
       },
       speed: {
         id: 'speed',
         title: '速度：プロジェクトの数値',
         content: [
-          '**READMEは、RTX 5070で最速サイズが毎秒94トークン、IQ3_Sが53トークンと報告しています。PromptQuorumはどの数値も再現していません。** 1トークンは、おおよそ単語の4分の3に相当します。',
-        ],
-        columns: ['サイズとカード', '回答（tok/s）', 'プロンプト（tok/s）'],
-        rows: [
-          { 'サイズとカード': 'Q2_0、RTX 5070（12 GB）', '回答（tok/s）': '94', 'プロンプト（tok/s）': '2,650' },
-          { 'サイズとカード': 'IQ3_S、RTX 5070（12 GB）', '回答（tok/s）': '53', 'プロンプト（tok/s）': '1,620' },
-          { 'サイズとカード': 'Coder、RTX 5070（12 GB）', '回答（tok/s）': '55', 'プロンプト（tok/s）': '2,180' },
-          { 'サイズとカード': 'Q2_0、RX 9070 XT（16 GB）', '回答（tok/s）': '60', 'プロンプト（tok/s）': '1,160' },
-        ],
-        note: '出典：READMEの「How fast is it?」の表で、プロジェクトがRyzen 5 7600とRAM 64 GB（RTX 5070）、およびRyzen 9 3900XとRAM 47 GB（RX 9070 XT）で測定したものです。READMEはさらに、Strataはチャットの最初のメッセージを全文読み込み、30,000トークンあたり約1分かかるが、以降のメッセージは数秒で始まると述べています。',
+  "**速度の数値は掲載しません。READMEに速度表がなくなったためです。** プロジェクトは結果を[コミュニティベンチマーク](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)にまとめていますが、PromptQuorumは再現していません。",
+],
       },
       privacy: {
         id: 'privacy',
@@ -1625,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: '向いている人',
         items: [
-          '**最近のゲーミングPCや大容量メモリのMacをお持ちで、** サーバーを借りずに非常に大きなオープンモデルを1つ使いたい人。',
+          "**最近のゲーミングPCや大容量メモリのMacを持ち**、サーバーを借りずに大規模なオープンモデルを使いたい人。",
           '**Claude Code、Codex CLI、OpenCodeを使っていて、** ローカルのOpenAI型またはAnthropic型のエンドポイントが欲しい開発者。',
           '**チャットを自分のマシンに残したい人。** プロジェクトの安全に関する注意書きによります。',
         ],
@@ -1636,8 +1598,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**実際の品質と速度。** PromptQuorumはStrataを実行していないため、回答の質、速度の数値、フルモデルに並ぶという主張はプロジェクト側のものです。',
           '**プライバシーとダウンロードの検証。** テレメトリなし、オフライン動作、署名付き更新という説明は、コードやネットワーク通信と照合していません。',
-          '**成熟度。** リポジトリは2026年9月24日に作られ、2026年10月23日時点で未解決のIssueが697件ありました。MacとIntel Arcの対応は0.2.2で加わったばかりで、プロジェクトがテスト済みとして挙げるマシンはわずかです。',
-          '**モデルの選択肢。** 確認したページに書かれているのは、複数のサイズで提供される1つのモデルといくつかの名前付きの代替だけで、汎用のモデルライブラリではありません。',
+          "**成熟度。** リポジトリは2026年9月24日作成で、2026年12月24日時点の未解決Issueは2,023件でした。対応状況はNVIDIA、AMD、Intel Arc、Macで異なります。",
+          "**モデルの選択肢。** READMEに掲載されたファミリーとパックが対象です。使いたいモデルがあるか確認してください。",
         ],
       },
       vsAlternatives: {
@@ -1646,8 +1608,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '競合と代替ツール',
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
-          { 'アプリ': '[Ollama](/ja/power-local-llm/ollama-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料／MIT', '主な違い': '1コマンドでインストールでき、モデルライブラリが豊富。特定の1モデルに縛られない' },
-          { 'アプリ': '[llama.cpp](/ja/power-local-llm/llama-cpp-explained)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料／MIT', '主な違い': '多くのツールの土台となるC++エンジンで、Strataの一部にも使用。コマンドライン中心' },
+          { 'アプリ': '[Ollama](/ja/power-local-llm/ollama-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料／MIT', '主な違い': "1コマンドで導入でき、汎用モデルライブラリが幅広い" },
+          { 'アプリ': '[llama.cpp](/ja/power-local-llm/llama-cpp-explained)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料／MIT', '主な違い': "多くのツールの基盤となる汎用C++エンジン。Strataはモデル準備スクリプトを利用" },
           { 'アプリ': '[KoboldCpp](/ja/power-local-llm/koboldcpp-review)', '対応プラットフォーム': 'Windows、Linux、macOS', '価格／ライセンス': '無料／AGPL 3.0', '主な違い': 'Web UI内蔵の軽量なllama.cppラッパー' },
           { 'アプリ': '[Lucebox](/ja/power-local-llm/lucebox-review)', '対応プラットフォーム': 'Linux', '価格／ライセンス': '無料／Apache-2.0', '主な違い': '特定の一般向けGPU向けに手作業で調整したカーネルと投機的デコーディング' },
         ],
@@ -1659,38 +1621,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Strataはグラフィックスカードなしで動きますか？',
-            a: 'READMEによれば、CUDA、HIP、SYCLのエンジンは起動にカードが必要なため、PCには対応するカードが必要です。Mac用エンジンは、別途カードがなくても動作します。',
+            a: "インストールガイドは対応グラフィックカードかApple Silicon搭載Macを挙げており、CPUのみの構成は説明していません。",
           },
           {
             q: 'StrataをClaude Codeと使えますか？',
-            a: 'READMEによれば、ANTHROPIC_BASE_URLをローカルのアドレスに設定すれば、Anthropic型APIを通じて使えます。応答するモデルはQwen3.8-Flash-Nextで、Claudeのモデルではありません。',
+            a: "READMEによると、Anthropic互換APIで利用できます。設定は`strata connect`で表示します。回答するのは読み込んだローカルモデルで、Claudeのモデルではありません。",
           },
           {
             q: 'スマートフォンや別のPCからアクセスできますか？',
-            a: 'READMEは`strata launch --access lan`を挙げており、これは既定でAPIキーを作成します。`--no-api-key`を付けるとキーを省略でき、その際は警告が表示されます。',
+            a: "安全性の説明によると、サーバーは既定では自分のPCからのみ接続できます。`strata launch`で公開範囲を広げると、APIキーが作成されます。",
           },
           {
             q: 'Windows用インストーラーは安全に実行できますか？',
-            a: 'READMEによれば、コード署名はまだなく、Terminal用インストーラーはSHA-256ハッシュを確認します。PromptQuorumは、どちらの説明も検証していません。',
+            a: "プロジェクトによると、Windows版インストーラーはまだコード署名されていません。1行インストールは同じリリースのSHA-256ハッシュを照合します。PromptQuorumはどちらも検証していません。",
           },
-          { q: "Strataの最新バージョンは？", a: "GitHubの最新リリースは2026年12月8日公開の[v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29)です。2026年12月11日に確認しました。このレビューで扱ったバージョン以降の変更は反映していません。" },
+          { q: "Strataの最新バージョンは？", a: "GitHubの最新版は[v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42)で、2026年12月24日に公開されました。確認日は2026年12月24日です。" },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '総評',
         content:
-          'Strataは、READMEによれば、1250億パラメータのオープンモデルをゲーミングPCで実用的に動かし、OpenAI型とAnthropic型のAPIで提供する、無料のMITライセンスのアプリ兼Terminalツールです。今回の確認の前の1週間に3回リリースされ、Windows、Linux、Apple Silicon搭載Macでダブルクリックでインストールできます。一方で、速度、品質、プライバシーに関する記述はすべてプロジェクト側のものであり、リポジトリはまだ1か月ほどで、Windows用インストーラーにはコード署名がなく、モデルライブラリではなく1つのモデルを中心に作られています。十分な合計メモリがあり、そのモデルをチャットやコーディングエージェントで使いたい人に向きます。多くのモデルや長い実績を求める場合は、[Ollama](/ja/power-local-llm/ollama-review)や[llama.cpp](/ja/power-local-llm/llama-cpp-explained)と比べてみてください。',
+          "Strataは、READMEによると大規模なオープンモデルを自分のコンピュータで使えるようにし、OpenAI互換・Anthropic互換APIで提供する、MITライセンスの無料アプリ兼ターミナルツールです。更新は非常に頻繁で、複数のモデルファミリーを掲載しています。一方、速度・品質・プライバシーの記述はすべてプロジェクト側のもので、リポジトリはまだ3か月、Windows版インストーラーは未署名、対応状況はグラフィックカードで異なります。変化の速いプロジェクトに付き合える人向きです。実績の長さを重視するなら[Ollama](/ja/power-local-llm/ollama-review)や[llama.cpp](/ja/power-local-llm/llama-cpp-explained)と比較してください。",
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
-          '[GitHubのStrata](https://github.com/Niko1221/Strata)：README、MITライセンス、必要環境、インストール方法、速度の表、クレジット。2026年10月23日確認。',
-          '[Strata v0.2.2リリース](https://github.com/Niko1221/Strata/releases/tag/v0.2.2)：公開日、リリースノート、インストーラーのファイル一覧。',
-          '[Strataの安全に関する注意書き](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)と[Macガイド](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md)：データの扱い、外部への接続、Macでの制限。',
-          '[Hugging FaceのQwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)：READMEがリンクしているモデルのページ。',
-        ],
+  "[GitHubのStrata](https://github.com/Niko1221/Strata) — README、MITライセンス、モデルと対応ハードウェア。2026年12月24日確認。",
+  "[Strata v0.2.42リリース](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — 公開日とインストーラー。",
+  "[インストールガイド](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)と[モデルガイド](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — 要件とメモリの数値。",
+  "[安全性の説明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)と[Macガイド](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — データの扱い、エージェントの権限、Macの制限。",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1711,18 +1673,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-pt.webp',
     title: 'Análise do Strata: um modelo aberto de 125B parâmetros em um PC gamer',
-    seoTitle: 'Análise do Strata: modelo aberto de 125B em um PC gamer',
+    seoTitle: "Antes de instalar o Strata: app do Windows sem assinatura",
     intro:
-      'O Strata é um mecanismo, aplicativo de desktop e ferramenta de Terminal com licença MIT que, segundo o README, executa o Qwen3.8-Flash-Next, um modelo aberto de 125 bilhões de parâmetros, em um PC gamer, dividindo o trabalho entre a memória da placa de vídeo, a RAM e o SSD. Esta análise reflete o README, as notas de segurança e a página da versão 0.2.2 do projeto, conforme verificados em 23 de outubro de 2026.',
+      "O Strata é um motor, um aplicativo de desktop e uma ferramenta de terminal sob licença MIT que executa grandes modelos abertos no seu próprio computador, dividindo o trabalho entre a memória gráfica, a RAM e o SSD. Esta análise reflete o README, os guias de instalação, modelos e segurança do projeto e a versão v0.2.42, consultados em 24 de dezembro de 2026.",
     metaDescription:
-      'Análise do Strata: app gratuito com licença MIT que roda um modelo aberto de 125B em PC gamer. Requisitos, instaladores, API local e dúvidas em aberto.',
+      "O instalador do Strata para Windows não é assinado e o agente de chat lê arquivos sem perguntar. O que checar antes, memória por modelo e alternativas.",
     twitterDescription:
-      'Análise do Strata: app MIT que roda um modelo aberto de 125B em PC gamer, com APIs locais no estilo OpenAI e Anthropic. Requisitos e dúvidas.',
+      "O instalador do Strata para Windows não é assinado e o agente de chat lê arquivos sem perguntar. O que checar antes, memória por modelo e alternativas.",
     audience:
       'Pessoas com um PC gamer ou um Mac com bastante memória que querem saber o que o Strata exige, quanto custa, como é instalado e quais afirmações de velocidade e privacidade as fontes deixam sem confirmação.',
     readTime: '9 min de leitura',
@@ -1739,23 +1701,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**O Strata (versão 0.2.2, lançada em 21 de outubro de 2026) é um aplicativo e uma ferramenta de Terminal gratuitos, com licença MIT, que, segundo o README, executam um modelo aberto de 125 bilhões de parâmetros em um PC gamer comum e o disponibilizam aos seus outros programas por uma API local.** Toda afirmação de velocidade, qualidade e privacidade desta análise vem do projeto; a PromptQuorum não instalou nem testou o Strata.',
+      "**O Strata (versão 0.2.42, publicada em 24 de dezembro de 2026) é um aplicativo e uma ferramenta de terminal gratuitos, sob licença MIT, que executam grandes modelos abertos no seu computador e os oferecem a outros programas por uma API local.** Todas as afirmações sobre velocidade, qualidade e privacidade são do projeto; a PromptQuorum não o instalou nem testou.",
     quickAnswerTop: {
       pt: {
         question: 'O que preciso para executar o Strata?',
         answer:
-          'No mínimo 32 GB somados de RAM e memória de vídeo, cerca de 80 GB de disco livre e uma placa de vídeo compatível ou um Mac com Apple Silicon, segundo o README. O aplicativo em si não custa nada.',
+          "Uma placa de vídeo compatível ou um Mac com Apple Silicon e macOS 15 ou mais recente. A memória e o disco necessários dependem do modelo escolhido. O aplicativo é gratuito.",
         bullets: [
-          'Aceita placas NVIDIA RTX das séries 20 a 50, AMD Radeon RX 6800 e mais novas, Intel Arc e Macs com Apple Silicon.',
-          'Oferece uma API compatível com a OpenAI e outra compatível com a Anthropic para ferramentas como Claude Code, Codex CLI e OpenCode.',
-          'Lê imagens; o leitor de imagens vem ativado por padrão nos modelos que o aceitam.',
-          'Instala com um aplicativo de duplo clique ou com um comando de uma linha no Terminal.',
-        ],
-        updatedDate: '2026-10',
+  "Compatível com sistemas NVIDIA, AMD, Intel Arc, Apple Silicon e DGX Spark, com limites conforme a plataforma.",
+  "Oferece APIs compatíveis com OpenAI e Anthropic para ferramentas como Claude Code, Codex CLI e OpenCode.",
+  "Lista várias famílias de modelos, de pacotes pequenos a muito grandes.",
+  "Instala-se com um arquivo de aplicativo por sistema ou um comando de uma linha no terminal.",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: 'Resposta rápida', anchor: 'quick-answer' },
+      { label: 'Resposta rápida', anchor: 'quick-answer' }, { label: "Antes de instalar o Strata", anchor: 'before-you-install' },
       { label: 'O que é o Strata?', anchor: 'what-is-strata' },
       { label: 'Onde obter', anchor: 'get-it' },
       { label: 'O que você precisa', anchor: 'requirements' },
@@ -1781,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O Strata é um mecanismo e aplicativo de desktop com licença MIT que executa um único modelo aberto de 125 bilhões de parâmetros em um PC gamer.',
+            text: "O Strata é um motor e um aplicativo de desktop sob licença MIT que executa grandes modelos abertos no seu computador.",
           },
           {
             type: 'plain-terms',
@@ -1789,11 +1751,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: o repositório foi criado em 24 de setembro de 2026 e as versões 0.2.0-beta, 0.2.1 e 0.2.2 apareceram entre 19 e 21 de outubro de 2026; portanto, o projeto está ativo, mas tem só um mês, e não se aplica aviso de projeto abandonado.',
+          "Manutenção: o repositório foi criado em 24 de setembro de 2026 e a versão 0.2.42 saiu em 24 de dezembro de 2026; o projeto está muito ativo, mas tem apenas três meses. Nenhum aviso de projeto abandonado se aplica.",
           'Licença: MIT para o próprio Strata; cada arquivo de modelo traz a sua licença.',
           'Custo: gratuito, sem conta; o apoio é voluntário.',
           'Instaladores: o instalador do Windows ainda não tem assinatura de código, segundo o README.',
-          'Base: o README, as notas de segurança e a página de versões, lidos em 23 de outubro de 2026, sem testes na prática.',
+          "Base: o README, os guias do projeto e a página da versão, lidos em 24 de dezembro de 2026, sem teste prático.",
         ],
         callouts: [
           {
@@ -1802,60 +1764,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar o Strata","content":"**As conversas do Strata passam por um agente que trabalha com seus arquivos, então veja os modos de permissão antes da primeira.**","items":["O que a instalação rápida não mostra: segundo as [notas de segurança](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md), o modo Manual, o padrão, lê arquivos e executa comandos apenas de consulta sem perguntar, e a pasta da conversa não restringe o agente.","Limite conhecido: o [guia de instalação](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) diz que no macOS 15 o motor Qwen lê prompts bem mais devagar, e que o Intel Arc não tem instalador de desktop.","Cuidado: o instalador para Windows não é assinado, as chaves de API salvas para serviços externos não são criptografadas e, segundo as notas, não houve auditoria de segurança externa.","Alternativas: [Ollama](/pt/power-local-llm/ollama-review), [KoboldCpp](/pt/power-local-llm/koboldcpp-review) ou [llama.cpp](/pt/power-local-llm/llama-cpp-explained).","O que esta página acrescenta: a memória por família de modelos, os limites por plataforma e os fatos sobre permissões em um só lugar."],"note":"Consultado em 24 de dezembro de 2026; a PromptQuorum não instalou nem testou o Strata."},
       overview: {
         id: 'what-is-strata',
         title: 'O que é o Strata?',
         content: [
-          '**O Strata é um mecanismo de inferência, um aplicativo de desktop e um cliente de Terminal construídos em torno de um único modelo, o Qwen3.8-Flash-Next, que o README descreve como um modelo de 125 bilhões de parâmetros que normalmente exige um servidor.** A equipe do Qwen publica o modelo no [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next); o Strata, publicado na conta do GitHub Niko1221, o executa em hardware de consumo.',
-          'O README explica o truque com uma biblioteca: o modelo é uma equipe de 24,576 pequenos especialistas ("experts") e cada palavra usa apenas 10 deles. A placa de vídeo guarda os especialistas mais usados, a RAM guarda todos e o SSD guarda uma tabela de consulta de 29 GB. Um pequeno auxiliar também adivinha as próximas palavras, que o modelo grande confere de uma só vez; o projeto diz que isso devolve a mesma resposta de 1.6 a 1.8 vez mais rápido. O mecanismo usa partes do [llama.cpp](https://github.com/ggml-org/llama.cpp), e o código está em [Niko1221/Strata](https://github.com/Niko1221/Strata).',
-        ],
+  "**O Strata é um motor de inferência, um aplicativo de desktop e um cliente de terminal para rodar localmente grandes modelos abertos.** É publicado na conta do GitHub Niko1221 e lista várias famílias de modelos, entre elas modelos Qwen, DeepSeek, Mistral e Meta.",
+  "Segundo o README, um pacote de modelo coloca suas partes na placa de vídeo, na RAM ou no SSD conforme necessário, então um modelo pode ser maior que a memória gráfica. O projeto explica o método em [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md), e o código está em [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+],
       },
       getIt: {
         id: 'get-it',
         title: 'Onde obter',
         content: [
-          '**O Strata é baixado na página de versões (Releases) do GitHub, com um instalador para cada sistema e placa de vídeo.**',
-        ],
+  "**O Strata é baixado da página Releases no GitHub, com um instalador do aplicativo por sistema operacional.**",
+],
         columns: ['Sistema e placa', 'Download'],
         rows: [
-          { 'Sistema e placa': 'Windows, NVIDIA (driver 580+)', 'Download': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { 'Sistema e placa': 'Windows, NVIDIA/driver antigo', 'Download': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { 'Sistema e placa': 'Windows, AMD RX 9000 / R9700', 'Download': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { 'Sistema e placa': 'Windows, AMD RX 7000 / Strix Halo', 'Download': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { 'Sistema e placa': 'Linux, NVIDIA (driver 580+)', 'Download': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { 'Sistema e placa': 'Linux, NVIDIA/driver antigo', 'Download': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { 'Sistema e placa': 'Linux, AMD RX 9000 / R9700', 'Download': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { 'Sistema e placa': 'Linux, AMD RX 7000', 'Download': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { 'Sistema e placa': 'Linux, Strix Halo', 'Download': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { 'Sistema e placa': 'Mac, Apple Silicon (macOS 15+)', 'Download': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { 'Sistema e placa': 'Terminal, Linux e Mac', 'Download': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh) (uma linha do README)' },
-          { 'Sistema e placa': 'Terminal, Windows', 'Download': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1) (uma linha do README)' },
-          { 'Sistema e placa': 'Código-fonte', 'Download': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { 'Sistema e placa': 'Notas de segurança e privacidade', 'Download': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: 'Versão analisada: 0.2.2 (mecanismo 0.1.47), publicada em 21 de outubro de 2026 segundo a página de versões do GitHub, que é a atualização mais recente do projeto no momento da verificação. Não foi encontrado um site de produto separado: o campo de página inicial do repositório e o link do perfil do mantenedor estão vazios, e uma busca na web só achou o repositório e textos de terceiros. O README diz que o instalador do Windows não tem assinatura de código, então o Windows pode exibir "O Windows protegeu seu PC", e os AppImages do Linux precisam do FUSE 2. As placas RX 6000 não têm instalador próprio, e o README diz que esse mecanismo ainda não foi testado em uma RX 6000 real.',
+  { "Sistema e placa": "Windows (x64)", Download: "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "Sistema e placa": "Linux (x86-64)", Download: "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "Sistema e placa": "Mac, Apple Silicon (macOS 15+)", Download: "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "Sistema e placa": "Terminal, Linux e Mac", Download: "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh) (uma linha do README)" },
+  { "Sistema e placa": "Terminal, Windows", Download: "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1) (uma linha do README)" },
+  { "Sistema e placa": "Código-fonte", Download: "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "Sistema e placa": "Notas de segurança e privacidade", Download: "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "Versão analisada: 0.2.42, publicada em 24 de dezembro de 2026 segundo a página da versão no GitHub; é a atualização mais recente do projeto no momento da verificação. No Windows e no Linux, o aplicativo baixa na primeira execução o motor para a sua placa de vídeo. O instalador para Windows não é assinado, por isso o Windows mostra \"Windows protected your PC\".",
       },
       requirements: {
         id: 'requirements',
         title: 'O que você precisa',
         content: [
-          '**O Strata exige no mínimo 32 GB somados de RAM e memória de vídeo (VRAM), cerca de 80 GB de disco livre, um driver de vídeo atual e Windows 10/11, Linux ou macOS 15 ou mais novo.** Em um Mac ou em um Ryzen AI Max, a memória unificada conta para os dois.',
-        ],
+  "**O Strata precisa de uma placa de vídeo compatível ou de um Mac com Apple Silicon, e de memória e espaço em disco que dependem do modelo.** Processadores x86-64 também precisam de AVX2, FMA e F16C para os motores pré-compilados.",
+],
         columns: ['Computador', 'Suporte segundo o README'],
         rows: [
-          { 'Computador': 'NVIDIA', 'Suporte segundo o README': 'GeForce RTX séries 20, 30, 40, 50, com 12 GB ou mais' },
-          { 'Computador': 'AMD', 'Suporte segundo o README': 'Radeon RX 6800 e mais novas, Radeon AI PRO R9700, com 12 GB ou mais' },
-          { 'Computador': 'Intel', 'Suporte segundo o README': 'Placas Arc; o menor modelo foi testado só em uma Arc A750 (Linux)' },
-          { 'Computador': 'Apple Silicon', 'Suporte segundo o README': 'M1 ou mais novo, macOS 15 ou mais novo; Macs Intel não conseguem executá-lo' },
-          { 'Computador': 'Ryzen AI Max (Strix Halo)', 'Suporte segundo o README': 'Sistemas de memória unificada, com instaladores próprios para Windows e Linux' },
-        ],
-        note: 'Segundo o README, duas ou três placas da mesma marca podem dividir um modelo; o Strata nunca divide um modelo entre placas NVIDIA e AMD. Placas e processadores mais antigos têm páginas experimentais separadas no repositório.',
+  { Computador: "NVIDIA", "Suporte segundo o README": "GeForce RTX 20 a 50; GTX 10, Tesla P40 e V100 têm guias próprios" },
+  { Computador: "AMD", "Suporte segundo o README": "Radeon RX 6700 a 6900, RX 7600 a 7900, RX 9060 e 9070, AI PRO R9700" },
+  { Computador: "Intel", "Suporte segundo o README": "Arc série B e Arc Pro B70; segundo o guia de instalação, apenas Linux e terminal" },
+  { Computador: "Apple Silicon", "Suporte segundo o README": "M1 ou mais recente, macOS 15 ou mais recente; Macs Intel não conseguem executá-lo" },
+  { Computador: "Ryzen AI Max (Strix Halo)", "Suporte segundo o README": "Windows e Linux; a memória unificada conta uma só vez" },
+  { Computador: "NVIDIA DGX Spark", "Suporte segundo o README": "Linux ARM64, apenas terminal (sem aplicativo de desktop)" },
+],
+        note: "A compatibilidade varia conforme o modelo e a plataforma; consulte o guia do projeto para a sua placa antes de baixar um modelo grande.",
       },
       pricing: {
         id: 'pricing',
         title: 'Preços',
         content: [
-          '**O Strata é gratuito: o README informa licença MIT, sem conta e sem nuvem.**',
+          '**O Strata é gratuito: o README informa licença MIT, sem necessidade de conta.**',
         ],
         columns: ['Item', 'Custo (USD)'],
         rows: [
@@ -1863,18 +1820,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Arquivos de modelo', 'Custo (USD)': 'Sem preço listado; valem licenças próprias' },
           { 'Item': 'Apoiar o projeto', 'Custo (USD)': 'Opcional, via [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Lido no README em 23 de outubro de 2026. Ele também convida patrocinadores a entrar em contato pelo [perfil no GitHub](https://github.com/Niko1221) do mantenedor. O custo real é o download do modelo: cerca de 40 a 70 GB, segundo o README.',
+        note: "Lido no README em 24 de dezembro de 2026. O custo real é o espaço em disco e o tempo de download do modelo; o tamanho depende do modelo, de cerca de 10 GB a mais de 100 GB.",
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'Como começar',
         content: [
-          '**Os passos seguem a "Opção A: o app Strata" do README; a PromptQuorum não os executou.**',
-        ],
+  "**Os passos seguem o guia de instalação do projeto; a PromptQuorum não os executou.**",
+],
         numberedItems: [
           {
             title: 'Compare o seu PC com os requisitos',
-            whyItMatters: 'Confira memória, disco livre e placa de vídeo com a tabela acima antes de baixar.',
+            whyItMatters: 'Confira a placa de vídeo na tabela acima, e a memória e o disco conforme o modelo desejado.',
           },
           {
             title: 'Baixe o instalador do seu sistema e da sua placa',
@@ -1882,11 +1839,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Instale e deixe o app ler o seu PC',
-            whyItMatters: 'A primeira tela recomenda um modelo que cabe no seu PC; pressione instalar. O download do modelo é grande e continua de onde parou se for interrompido.',
+            whyItMatters: "No Windows e no Linux, o aplicativo oferece primeiro o motor para a sua placa de vídeo; depois escolha um modelo e a pasta e deixe baixar.",
           },
           {
             title: 'Aguarde o primeiro carregamento',
-            whyItMatters: 'O README diz que o PC pode ficar lento ou parar de responder por 1 a 3 minutos enquanto o modelo é carregado na RAM, e o primeiro carregamento é o mais demorado. Não feche a janela.',
+            whyItMatters: "Segundo o guia de instalação, a primeira execução pode demorar para verificar e preparar arquivos grandes; não há um tempo fixo.",
           },
           {
             title: 'Converse ou conecte as suas outras ferramentas',
@@ -1901,44 +1858,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Cada item abaixo vem do README ou da documentação do projeto.**',
         ],
         items: [
-          '**API local.** O servidor oferece uma API compatível com a OpenAI, uma API no estilo Anthropic na mesma porta e a API OpenAI Responses para o Codex CLI; `strata connect` exibe as configurações de OpenCode, Codex CLI, Claude Code, oh-my-pi, pi, Hermes Agent e OpenClaw.',
-          '**Imagens.** A entrada de imagens vem ativada por padrão nos modelos que conseguem lê-las; o leitor roda no processador quando a placa de vídeo tem menos de 24 GB.',
-          '**App de chat.** O app tem um Chat, um Monitor de modelo, GPU, CPU e RAM, uma página Models e Settings; no modo Manual, o chat pergunta antes de alterar um arquivo ou executar um comando.',
-          '**Várias placas.** Cada placa de vídeo pode ser definida como Main, Helper ou Off, e um nível de raciocínio (desligado, baixo, médio ou alto) pode ser escolhido por chat.',
-          '**MCP.** Ferramentas de IA podem instalar, iniciar e parar o Strata pelo servidor MCP dele.',
-          '**Terminal.** `strata launch` pergunta modelo, contexto, imagens e acesso, uma pergunta por vez; com flags, scripts e agentes de IA o executam sem perguntas.',
-        ],
+  "**API local.** APIs compatíveis com OpenAI e Anthropic; `strata connect` mostra a configuração para a sua ferramenta de código.",
+  "**Imagens.** Vários modelos listados têm um complemento de visão para ler imagens.",
+  "**Aplicativo de chat.** As conversas passam por um agente que pode ler arquivos, executar comandos e pesquisar na web; no modo Manual, o padrão, alterações exigem sua aprovação.",
+  "**Várias placas.** O projeto documenta [configurações multi-GPU](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md).",
+  "**Terminal.** `strata launch` pergunta modelo, contexto, pasta e acesso; `--plan` mostra o que falta antes do download.",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: 'Tamanhos de modelo por memória',
         content: [
-          '**O Strata traz um único modelo em vários tamanhos compactados; o README diz que os tamanhos menores são mais rápidos e os maiores, um pouco mais inteligentes.**',
-        ],
-        columns: ['Memória (RAM + VRAM)', 'Tamanho sugerido'],
+  "**O modelo determina quanta memória você precisa.** Estes são os números do README, não medições nossas.",
+],
+        columns: [
+  "Modelo",
+  "Memória segundo o projeto",
+],
         rows: [
-          { 'Memória (RAM + VRAM)': '32 GB', 'Tamanho sugerido': 'Gyro-S, ou o Coder para código' },
-          { 'Memória (RAM + VRAM)': '40 GB', 'Tamanho sugerido': 'Swift 1.5 IQ2_XS, ou Gyro-M' },
-          { 'Memória (RAM + VRAM)': '48 GB', 'Tamanho sugerido': 'IQ3_XXS: mais lento, melhor' },
-          { 'Memória (RAM + VRAM)': '64 GB', 'Tamanho sugerido': 'IQ3_S: o mais lento, o melhor' },
-          { 'Memória (RAM + VRAM)': '96 GB ou mais', 'Tamanho sugerido': 'Unsloth UD-IQ4_XS até Q8_0' },
-        ],
-        note: 'O README soma RAM e VRAM e desconta 5 GB que o sistema reserva. O Gyro-S precisa de 27.6 GB dessa memória para um download de 58.5 GB e, segundo o README, tem qualidade menor que o IQ2_XS; o Gyro-M precisa de 35 GB para um download de 92 GB. O README diz que o IQ3_S iguala o modelo completo nos testes publicados; a PromptQuorum não conferiu esses testes.',
+  { Modelo: "Qwen4-35B-A3B", "Memória segundo o projeto": "Inicia com uma placa de 6 GB ou um Mac de 16 GB; pacotes de 11,49 a 28,08 GB" },
+  { Modelo: "Mistral 5 NemoChonk Nano", "Memória segundo o projeto": "Inicia com uma placa de 8 GB; pacotes de 35,53 ou 47,22 GiB" },
+  { Modelo: "Meta Muse-Glimmer 1.5 30B", "Memória segundo o projeto": "Cabe em placas de 11 a 32 GB; menores usam também a RAM" },
+  { Modelo: "DeepSeek-V4.1-Flash", "Memória segundo o projeto": "Placas de 12 GB ou mais; pacotes a partir de 96,71 GiB" },
+  { Modelo: "Qwen3.8-Flash-Next", "Memória segundo o projeto": "37,6 a 54,8 GB de RAM mais VRAM (tamanhos da ISTA-DASLab)" },
+  { Modelo: "Tencent Hy4-Flash", "Memória segundo o projeto": "64 a 128 GB de RAM mais uma placa de 8 a 16 GB" },
+  { Modelo: "Ling 3.2 Air", "Memória segundo o projeto": "96 GB de RAM ou mais, ou 128 GB de memória unificada" },
+  { Modelo: "Inkling 2 Mini", "Memória segundo o projeto": "Uma placa de 4 GB basta para iniciar; pacotes de cerca de 10 a 19 GB" },
+],
+        note: "Os tamanhos de placa são os “inicia com” ou “cabe em” do README; mais memória roda mais rápido. Os números do Qwen3.8-Flash-Next vêm do [guia de modelos](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md), que também cita uma variante para código com cerca de 32 GB de RAM e uma placa adequada.",
       },
       speed: {
         id: 'speed',
         title: 'Velocidade: os números do projeto',
         content: [
-          '**O README informa 94 tokens por segundo para o tamanho mais rápido e 53 para o IQ3_S em uma RTX 5070; a PromptQuorum não reproduziu nenhum dos números.** Um token equivale a cerca de três quartos de uma palavra.',
-        ],
-        columns: ['Tamanho e placa', 'Respostas (tok/s)', 'Prompt (tok/s)'],
-        rows: [
-          { 'Tamanho e placa': 'Q2_0, RTX 5070 (12 GB)', 'Respostas (tok/s)': '94', 'Prompt (tok/s)': '2,650' },
-          { 'Tamanho e placa': 'IQ3_S, RTX 5070 (12 GB)', 'Respostas (tok/s)': '53', 'Prompt (tok/s)': '1,620' },
-          { 'Tamanho e placa': 'Coder, RTX 5070 (12 GB)', 'Respostas (tok/s)': '55', 'Prompt (tok/s)': '2,180' },
-          { 'Tamanho e placa': 'Q2_0, RX 9070 XT (16 GB)', 'Respostas (tok/s)': '60', 'Prompt (tok/s)': '1,160' },
-        ],
-        note: 'Fonte: as tabelas "How fast is it?" do README, medidas pelo projeto em um Ryzen 5 7600 com 64 GB de RAM (RTX 5070) e em um Ryzen 9 3900X com 47 GB de RAM (RX 9070 XT). O README acrescenta que o Strata lê a primeira mensagem de um chat por inteiro, a cerca de um minuto para cada 30,000 tokens, e que as mensagens seguintes começam em segundos.',
+  "**Não citamos velocidades: o README não traz mais tabelas de velocidade.** O projeto reúne resultados nos [benchmarks da comunidade](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md); a PromptQuorum não reproduziu nenhum deles.",
+],
       },
       privacy: {
         id: 'privacy',
@@ -1958,7 +1912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'Para quem serve',
         items: [
-          '**Donos de um PC gamer recente ou de um Mac com bastante memória** que querem um modelo aberto muito grande sem alugar um servidor.',
+          "**Quem tem um PC gamer recente ou um Mac com muita memória** e quer grandes modelos abertos sem alugar um servidor.",
           '**Desenvolvedores que usam Claude Code, Codex CLI ou OpenCode** e querem um endpoint local no estilo OpenAI ou Anthropic.',
           '**Pessoas que querem os chats guardados na própria máquina,** segundo as notas de segurança do projeto.',
         ],
@@ -1969,8 +1923,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualidade e velocidade na prática.** A PromptQuorum não executou o Strata, então a qualidade das respostas, os números de velocidade e a afirmação de igualar o modelo completo são do projeto.',
           '**Verificações de privacidade e de download.** As afirmações de ausência de telemetria, de uso offline e de atualizações assinadas não foram conferidas com o código nem com o tráfego de rede.',
-          '**Maturidade.** O repositório é de 24 de setembro de 2026 e mostrava 697 issues abertas em 23 de outubro de 2026; os caminhos para Mac e Intel Arc são novos na 0.2.2, e o projeto cita poucas máquinas testadas para eles.',
-          '**Escolha de modelo.** As páginas consultadas descrevem um modelo em vários tamanhos e algumas alternativas citadas, não uma biblioteca geral de modelos.',
+          "**Maturidade.** O repositório é de 24 de setembro de 2026 e tinha 2.023 issues abertas em 24 de dezembro de 2026; o suporte difere entre NVIDIA, AMD, Intel Arc e Mac.",
+          "**Escolha de modelos.** O README oferece sua própria seleção de famílias e pacotes; confira se o modelo desejado está nela.",
         ],
       },
       vsAlternatives: {
@@ -1979,8 +1933,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concorrentes e alternativas',
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
-          { 'App': '[Ollama](/pt/power-local-llm/ollama-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'Instalação com um comando e uma grande biblioteca de modelos, sem depender de um único modelo' },
-          { 'App': '[llama.cpp](/pt/power-local-llm/llama-cpp-explained)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'O mecanismo em C++ por trás de muitas ferramentas, inclusive de partes do Strata; foco na linha de comando' },
+          { 'App': '[Ollama](/pt/power-local-llm/ollama-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': "Instalação com um comando e ampla biblioteca geral de modelos" },
+          { 'App': '[llama.cpp](/pt/power-local-llm/llama-cpp-explained)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': "Motor C++ geral por trás de muitas ferramentas; o Strata usa seus scripts de preparação de modelos" },
           { 'App': '[KoboldCpp](/pt/power-local-llm/koboldcpp-review)', 'Plataformas': 'Windows, Linux, macOS', 'Preço / licença': 'Grátis / AGPL 3.0', 'Diferença principal': 'Wrapper leve do llama.cpp com interface web integrada' },
           { 'App': '[Lucebox](/pt/power-local-llm/lucebox-review)', 'Plataformas': 'Linux', 'Preço / licença': 'Grátis / Apache-2.0', 'Diferença principal': 'Kernels ajustados à mão e decodificação especulativa para GPUs de consumo específicas' },
         ],
@@ -1992,38 +1946,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Strata funciona sem placa de vídeo?',
-            a: 'O README diz que os mecanismos CUDA, HIP e SYCL precisam de uma placa para iniciar, então o PC precisa ter uma compatível. O mecanismo do Mac pode funcionar sem placa separada.',
+            a: "O guia de instalação pede uma placa de vídeo compatível ou um Mac com Apple Silicon; não descreve uso apenas com CPU.",
           },
           {
             q: 'Posso usar o Strata com o Claude Code?',
-            a: 'Segundo o README, sim, pela API no estilo Anthropic, definindo ANTHROPIC_BASE_URL com o endereço local. O modelo que responde é o Qwen3.8-Flash-Next, não um modelo Claude.',
+            a: "Segundo o README, sim, pela API compatível com Anthropic; `strata connect` mostra a configuração. As respostas vêm do modelo local carregado, não de um modelo Claude.",
           },
           {
             q: 'Posso acessá-lo do celular ou de outro PC?',
-            a: 'O README cita `strata launch --access lan`, que cria uma chave de API por padrão; `--no-api-key` dispensa a chave e exibe um aviso.',
+            a: "Segundo as notas de segurança, o servidor escuta por padrão apenas no seu PC; se você escolher um acesso mais amplo em `strata launch`, ele cria uma chave de API.",
           },
           {
             q: 'O instalador do Windows é seguro para executar?',
-            a: 'O README diz que ele ainda não tem assinatura de código e que o instalador do Terminal confere um hash SHA-256. A PromptQuorum não verificou nenhuma das duas afirmações.',
+            a: "O projeto informa que o instalador para Windows ainda não é assinado. A instalação de uma linha confere um hash SHA-256 da mesma versão. A PromptQuorum não verificou nenhum dos dois pontos.",
           },
-          { q: "Qual é a versão mais recente do Strata?", a: "A versão mais recente no GitHub é a [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29), publicada em 8 de dezembro de 2026. Verificado em 11 de dezembro de 2026. Mudanças posteriores à versão descrita nesta análise não estão incluídas." },
+          { q: "Qual é a versão mais recente do Strata?", a: "A versão mais recente no GitHub é a [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42), publicada em 24 de dezembro de 2026. Verificado em 24 de dezembro de 2026." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Strata é um aplicativo e uma ferramenta de Terminal gratuitos, com licença MIT, que, segundo o README, tornam utilizável em um PC gamer um modelo aberto de 125 bilhões de parâmetros e o expõem por APIs no estilo OpenAI e Anthropic; lançou três versões na semana anterior a esta verificação e instala com duplo clique no Windows, no Linux e em Macs com Apple Silicon. Em contrapartida, toda afirmação de velocidade, qualidade e privacidade vem do projeto, o repositório tem cerca de um mês, o instalador do Windows não tem assinatura de código e ele é construído em torno de um único modelo, não de uma biblioteca. Serve a quem tem memória combinada suficiente e quer esse modelo para chat ou agentes de programação; quem quer vários modelos e um histórico mais longo pode comparar [Ollama](/pt/power-local-llm/ollama-review) ou [llama.cpp](/pt/power-local-llm/llama-cpp-explained).',
+          "O Strata é um aplicativo e uma ferramenta de terminal gratuitos, sob licença MIT, que, segundo o README, permitem usar grandes modelos abertos no seu computador e os expõem por APIs compatíveis com OpenAI e Anthropic. É atualizado com muita frequência e lista várias famílias de modelos. Por outro lado, todas as afirmações sobre velocidade, qualidade e privacidade são do projeto, o repositório tem três meses, o instalador para Windows não é assinado e o suporte depende da placa de vídeo. Serve a quem aceita acompanhar um projeto que muda rápido; para um histórico mais longo, compare o [Ollama](/pt/power-local-llm/ollama-review) ou o [llama.cpp](/pt/power-local-llm/llama-cpp-explained).",
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Strata no GitHub](https://github.com/Niko1221/Strata) — README, licença MIT, requisitos, opções de instalação, tabelas de velocidade e créditos, verificados em 23 de outubro de 2026.',
-          '[Versão v0.2.2 do Strata](https://github.com/Niko1221/Strata/releases/tag/v0.2.2) — data da versão, notas da versão e lista de arquivos de instalação.',
-          '[Notas de segurança do Strata](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) e [guia para Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — tratamento de dados, conexões de saída e limites no Mac.',
-          '[Qwen3.8-Flash-Next no Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — a página do modelo para a qual o README aponta.',
-        ],
+  "[Strata no GitHub](https://github.com/Niko1221/Strata) — README, licença MIT, modelos e hardware compatível, consultado em 24 de dezembro de 2026.",
+  "[Versão Strata v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — data de publicação e arquivos de instalação.",
+  "[Guia de instalação](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) e [guia de modelos](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — requisitos e memória.",
+  "[Notas de segurança](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) e [guia para Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — tratamento de dados, permissões do agente e limites no Mac.",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -2044,18 +1998,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ar.webp',
     title: 'مراجعة Strata: نموذج مفتوح بـ 125 مليار معامل على حاسوب ألعاب',
-    seoTitle: 'مراجعة Strata: تشغيل نموذج مفتوح بـ 125B على حاسوب ألعاب',
+    seoTitle: "قبل تثبيت Strata: تطبيق Windows غير موقّع",
     intro:
-      'Strata محرك واستدلال وتطبيق سطح مكتب وأداة للطرفية برخصة MIT، يشغّل بحسب ملف README الخاص به نموذج Qwen3.8-Flash-Next المفتوح ذا 125 مليار معامل على حاسوب ألعاب، بتوزيع العمل بين ذاكرة الرسوميات وذاكرة RAM والقرص SSD. تعكس هذه المراجعة ملف README وملاحظات الأمان وصفحة الإصدار v0.2.2 للمشروع كما جرى التحقق منها في 23 أكتوبر 2026.',
+      "Strata محرك وتطبيق سطح مكتب وأداة طرفية برخصة MIT، يشغّل نماذج مفتوحة كبيرة على حاسوبك الخاص بتوزيع العمل بين ذاكرة الرسوميات والذاكرة العشوائية وقرص SSD. تعكس هذه المراجعة ملف README وأدلة التثبيت والنماذج والأمان الخاصة بالمشروع والإصدار v0.2.42، كما اطّلعنا عليها في 24 ديسمبر 2026.",
     metaDescription:
-      'مراجعة Strata: محرك وتطبيق مجاني برخصة MIT يشغّل نموذجًا مفتوحًا بـ 125B على حاسوب ألعاب. المتطلبات وواجهة API المحلية وادعاءات لم يُتحقق منها.',
+      "مثبّت Strata على Windows غير موقّع، ووكيل المحادثة يقرأ الملفات دون استئذان. ما يجب فحصه أولًا، والذاكرة لكل نموذج، والبدائل.",
     twitterDescription:
-      'مراجعة Strata: تطبيق برخصة MIT يشغّل نموذجًا مفتوحًا بـ 125B على حاسوب ألعاب مع واجهتي API محليتين. المتطلبات والادعاءات والأسئلة المفتوحة.',
+      "مثبّت Strata على Windows غير موقّع، ووكيل المحادثة يقرأ الملفات دون استئذان. ما يجب فحصه أولًا، والذاكرة لكل نموذج، والبدائل.",
     audience:
       'من لديهم حاسوب ألعاب أو جهاز Mac بذاكرة كبيرة ويريدون معرفة ما يحتاجه Strata وكلفته وطريقة تثبيته وأي ادعاءات السرعة والخصوصية فيه لا تؤكدها المصادر.',
     readTime: '9 دقائق للقراءة',
@@ -2072,23 +2026,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (الإصدار 0.2.2، صدر في 21 أكتوبر 2026) تطبيق وأداة للطرفية مجانيان برخصة MIT، يشغّلان بحسب ملف README الخاص بهما نموذجًا مفتوحًا واحدًا ذا 125 مليار معامل على حاسوب ألعاب عادي ويقدّمانه لبرامجك الأخرى عبر واجهة API محلية.** كل ما يخص السرعة والجودة والخصوصية في هذه المراجعة مصدره المشروع؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره.',
+      "**Strata (الإصدار 0.2.42، الصادر في 24 ديسمبر 2026) تطبيق وأداة طرفية مجانيان برخصة MIT، يشغّلان نماذج مفتوحة كبيرة على حاسوبك ويقدّمانها للبرامج الأخرى عبر واجهة API محلية.** جميع ما يُقال هنا عن السرعة والجودة والخصوصية صادر عن المشروع؛ ولم تقم PromptQuorum بتثبيته أو اختباره.",
     quickAnswerTop: {
       ar: {
         question: 'ماذا أحتاج لتشغيل Strata؟',
         answer:
-          'بحسب ملف README: 32 GB على الأقل من RAM وذاكرة الرسوميات معًا، ونحو 80 GB من مساحة القرص الخالية، وبطاقة رسوميات مدعومة أو جهاز Mac بمعالج Apple Silicon. التطبيق نفسه مجاني.',
+          "بطاقة رسوميات مدعومة أو جهاز Mac بمعالج Apple Silicon ونظام macOS 15 أو أحدث. تعتمد الذاكرة ومساحة القرص المطلوبتان على النموذج الذي تختاره. التطبيق نفسه مجاني.",
         bullets: [
-          'يدعم بطاقات NVIDIA من الفئات RTX 20 إلى 50 وبطاقات AMD Radeon RX 6800 وما بعدها وبطاقات Intel Arc وأجهزة Mac بمعالج Apple Silicon.',
-          'يوفّر واجهتي API متوافقتين مع OpenAI وAnthropic لأدوات مثل Claude Code وCodex CLI وOpenCode.',
-          'يقرأ الصور؛ وقارئ الصور مفعّل افتراضيًا للنماذج التي تدعمه.',
-          'يُثبَّت بتطبيق بنقرتين أو بأمر واحد في الطرفية.',
-        ],
-        updatedDate: '2026-10',
+  "يدعم أنظمة NVIDIA وAMD وIntel Arc وApple Silicon وDGX Spark، مع قيود تختلف حسب المنصة.",
+  "يوفّر واجهتي API متوافقتين مع OpenAI وAnthropic لأدوات مثل Claude Code وCodex CLI وOpenCode.",
+  "يسرد عدة عائلات من النماذج، من الحزم الصغيرة إلى الكبيرة جدًا.",
+  "يُثبَّت بملف تطبيق واحد لكل نظام أو بأمر طرفي من سطر واحد.",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: 'إجابة سريعة', anchor: 'quick-answer' },
+      { label: 'إجابة سريعة', anchor: 'quick-answer' }, { label: "قبل تثبيت Strata", anchor: 'before-you-install' },
       { label: 'ما هو Strata؟', anchor: 'what-is-strata' },
       { label: 'كيف تحصل عليه', anchor: 'get-it' },
       { label: 'ما تحتاجه', anchor: 'requirements' },
@@ -2114,7 +2068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strata محرك وتطبيق سطح مكتب برخصة MIT يشغّل نموذجًا مفتوحًا واحدًا ذا 125 مليار معامل على حاسوب ألعاب.',
+            text: "Strata محرك وتطبيق سطح مكتب برخصة MIT يشغّل نماذج مفتوحة كبيرة على حاسوبك.",
           },
           {
             type: 'plain-terms',
@@ -2122,11 +2076,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: أُنشئ المستودع في 24 سبتمبر 2026 وظهرت الإصدارات 0.2.0-beta و0.2.1 و0.2.2 بين 19 و21 أكتوبر 2026، فهو نشط لكن عمره شهر واحد فقط؛ ولا ينطبق تحذير المشروع المتوقف.',
+          "الصيانة: أُنشئ المستودع في 24 سبتمبر 2026 وصدر الإصدار 0.2.42 في 24 ديسمبر 2026؛ فالمشروع نشط جدًا لكن عمره ثلاثة أشهر فقط، ولا ينطبق عليه تحذير المشروع المهجور.",
           'الرخصة: MIT لـ Strata نفسه؛ ولكل ملف نموذج رخصته الخاصة.',
           'التكلفة: مجاني ودون حساب؛ والدعم طوعي.',
           'المثبّتات: مثبّت Windows غير موقّع رقميًا بعد، بحسب ملف README.',
-          'الأساس: ملف README وملاحظات الأمان وصفحة الإصدار، قُرئت في 23 أكتوبر 2026، دون اختبار عملي.',
+          "الأساس: ملف README وأدلة المشروع وصفحة الإصدار، قُرئت في 24 ديسمبر 2026، دون اختبار عملي.",
         ],
         callouts: [
           {
@@ -2135,60 +2089,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"قبل تثبيت Strata","content":"**تمر محادثات Strata عبر وكيل يعمل على ملفاتك، لذا اقرأ أوضاع الأذونات قبل أول محادثة.**","items":["ما لا يظهره التثبيت السريع: وفق [ملاحظات الأمان](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)، يقرأ الوضع الافتراضي Manual الملفات وينفّذ أوامر الاطّلاع فقط دون استئذان، ولا يقيّد مجلدُ المحادثة الوكيلَ.","قيد معروف: يذكر [دليل التثبيت](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) أن محرك Qwen يقرأ المطالبات على macOS 15 ببطء أكبر بكثير، وأنه لا يوجد مثبّت سطح مكتب لبطاقات Intel Arc.","احذر: مثبّت Windows غير موقّع رقميًا، ومفاتيح API المحفوظة للخدمات الخارجية غير مشفّرة، وتذكر الملاحظات أنه لم يجرِ تدقيق أمني خارجي.","البدائل: [Ollama](/ar/power-local-llm/ollama-review) أو [KoboldCpp](/ar/power-local-llm/koboldcpp-review) أو [llama.cpp](/ar/power-local-llm/llama-cpp-explained).","ما تضيفه هذه الصفحة: أرقام الذاكرة لكل عائلة نماذج، وقيود كل منصة، وحقائق الأذونات في مكان واحد."],"note":"اطّلعنا عليها في 24 ديسمبر 2026؛ ولم تقم PromptQuorum بتثبيت Strata أو اختباره."},
       overview: {
         id: 'what-is-strata',
         title: 'ما هو Strata؟',
         content: [
-          '**Strata محرك استدلال وتطبيق سطح مكتب وعميل للطرفية مبنية حول نموذج واحد هو Qwen3.8-Flash-Next، الذي يصفه ملف README بأنه نموذج ذو 125 مليار معامل يحتاج عادةً إلى خادم.** ينشر فريق Qwen النموذج على [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)؛ أما Strata، المنشور تحت حساب GitHub باسم Niko1221، فيشغّله على عتاد المستهلكين.',
-          'يشرح ملف README الفكرة بمثال المكتبة: النموذج فريق من 24,576 متخصصًا صغيرًا («خبراء») وتحتاج كل كلمة إلى 10 منهم فقط. تحتفظ بطاقة الرسوميات بالخبراء الأكثر استخدامًا، وتحتفظ RAM بجميعهم، ويحتفظ القرص SSD بجدول بحث حجمه 29 GB. كما يخمّن مساعد صغير الكلمات القليلة التالية ويتحقق منها النموذج الكبير في تمريرة واحدة؛ ويقول المشروع إن ذلك يعطي الإجابة نفسها أسرع بمقدار 1.6 إلى 1.8 مرة. يستخدم المحرك أجزاء من [llama.cpp](https://github.com/ggml-org/llama.cpp)، والشيفرة المصدرية على [Niko1221/Strata](https://github.com/Niko1221/Strata).',
-        ],
+  "**Strata محرك استدلال وتطبيق سطح مكتب وعميل طرفي لتشغيل نماذج مفتوحة كبيرة محليًا.** يُنشر تحت حساب GitHub باسم Niko1221، ويسرد عدة عائلات من النماذج، منها نماذج Qwen وDeepSeek وMistral وMeta.",
+  "وفق ملف README، توزّع حزمة النموذج أجزاءها على بطاقة الرسوميات أو الذاكرة العشوائية أو قرص SSD حسب الحاجة، لذا يمكن أن يكون النموذج أكبر من ذاكرة الرسوميات. يشرح المشروع الطريقة في [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md)، والشيفرة متاحة في [Niko1221/Strata](https://github.com/Niko1221/Strata).",
+],
       },
       getIt: {
         id: 'get-it',
         title: 'كيف تحصل عليه',
         content: [
-          '**يُنزَّل Strata من صفحة الإصدارات على GitHub، بمثبّت واحد لكل نظام وبطاقة رسوميات.**',
-        ],
+  "**يُنزَّل Strata من صفحة Releases على GitHub، بمثبّت تطبيق واحد لكل نظام تشغيل.**",
+],
         columns: ['النظام والبطاقة', 'التنزيل'],
         rows: [
-          { 'النظام والبطاقة': 'Windows وNVIDIA (برنامج التشغيل 580+)', 'التنزيل': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { 'النظام والبطاقة': 'Windows وNVIDIA أقدم أو برنامج تشغيل أقدم', 'التنزيل': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { 'النظام والبطاقة': 'Windows وAMD RX 9000 / R9700', 'التنزيل': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { 'النظام والبطاقة': 'Windows وAMD RX 7000 / Strix Halo', 'التنزيل': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { 'النظام والبطاقة': 'Linux وNVIDIA (برنامج التشغيل 580+)', 'التنزيل': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { 'النظام والبطاقة': 'Linux وNVIDIA أقدم أو برنامج تشغيل أقدم', 'التنزيل': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { 'النظام والبطاقة': 'Linux وAMD RX 9000 / R9700', 'التنزيل': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { 'النظام والبطاقة': 'Linux وAMD RX 7000', 'التنزيل': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { 'النظام والبطاقة': 'Linux وStrix Halo', 'التنزيل': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { 'النظام والبطاقة': 'Mac وApple Silicon (macOS 15+)', 'التنزيل': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { 'النظام والبطاقة': 'الطرفية، Linux وMac', 'التنزيل': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh) (سطر واحد من README)' },
-          { 'النظام والبطاقة': 'الطرفية، Windows', 'التنزيل': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1) (سطر واحد من README)' },
-          { 'النظام والبطاقة': 'الشيفرة المصدرية', 'التنزيل': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { 'النظام والبطاقة': 'ملاحظات الأمان والخصوصية', 'التنزيل': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: 'الإصدار الذي روجع: 0.2.2 (المحرك 0.1.47)، نُشر في 21 أكتوبر 2026 بحسب صفحة الإصدار على GitHub، وهو أحدث تحديث للمشروع وقت التحقق. لم يُعثر على موقع منتج مستقل: حقل الصفحة الرئيسية في المستودع ورابط الملف الشخصي للمشرف فارغان، ولم يُظهر البحث على الويب سوى المستودع ومقالات من أطراف ثالثة. يقول ملف README إن مثبّت Windows غير موقّع رقميًا، لذا قد يعرض Windows الرسالة «Windows protected your PC»، وتحتاج ملفات Linux AppImage إلى FUSE 2. ولا يوجد مثبّت خاص ببطاقات RX 6000، ويقول ملف README إن ذلك المحرك لم يُختبر بعد على بطاقة RX 6000 حقيقية.',
+  { "النظام والبطاقة": "Windows (x64)", "التنزيل": "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "النظام والبطاقة": "Linux (x86-64)", "التنزيل": "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "النظام والبطاقة": "Mac وApple Silicon (macOS 15+)", "التنزيل": "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "النظام والبطاقة": "الطرفية، Linux وMac", "التنزيل": "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh) (سطر واحد من README)" },
+  { "النظام والبطاقة": "الطرفية، Windows", "التنزيل": "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1) (سطر واحد من README)" },
+  { "النظام والبطاقة": "الشيفرة المصدرية", "التنزيل": "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "النظام والبطاقة": "ملاحظات الأمان والخصوصية", "التنزيل": "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "الإصدار المُراجَع: 0.2.42، المنشور في 24 ديسمبر 2026 وفق صفحة الإصدار على GitHub، وهو آخر تحديث للمشروع وقت التحقق. على Windows وLinux ينزّل التطبيق عند أول تشغيل المحرك المناسب لبطاقة الرسوميات لديك. مثبّت Windows غير موقّع رقميًا، لذا يعرض Windows رسالة \"Windows protected your PC\".",
       },
       requirements: {
         id: 'requirements',
         title: 'ما تحتاجه',
         content: [
-          '**يحتاج Strata إلى 32 GB على الأقل من RAM وذاكرة الرسوميات (VRAM) معًا، ونحو 80 GB من القرص الخالي، وبرنامج تشغيل حديث للرسوميات، ونظام Windows 10/11 أو Linux أو macOS 15 أو أحدث.** وفي جهاز Mac أو Ryzen AI Max تُحتسب الذاكرة الموحّدة للغرضين معًا.',
-        ],
+  "**يحتاج Strata إلى بطاقة رسوميات مدعومة أو جهاز Mac بمعالج Apple Silicon، وإلى ذاكرة ومساحة قرص تعتمدان على النموذج.** كما تحتاج معالجات x86-64 إلى AVX2 وFMA وF16C للمحركات الجاهزة.",
+],
         columns: ['الجهاز', 'الدعم بحسب README'],
         rows: [
-          { 'الجهاز': 'NVIDIA', 'الدعم بحسب README': 'GeForce RTX من الفئات 20 و30 و40 و50، بذاكرة 12 GB أو أكثر' },
-          { 'الجهاز': 'AMD', 'الدعم بحسب README': 'Radeon RX 6800 وما بعدها وRadeon AI PRO R9700، بذاكرة 12 GB أو أكثر' },
-          { 'الجهاز': 'Intel', 'الدعم بحسب README': 'بطاقات Arc؛ اختُبر أصغر نموذج على Arc A750 (Linux) فقط' },
-          { 'الجهاز': 'Apple Silicon', 'الدعم بحسب README': 'M1 أو أحدث وmacOS 15 أو أحدث؛ لا تشغّله أجهزة Mac بمعالج Intel' },
-          { 'الجهاز': 'Ryzen AI Max (Strix Halo)', 'الدعم بحسب README': 'أنظمة الذاكرة الموحّدة، ومثبّتات خاصة لـ Windows وLinux' },
-        ],
-        note: 'بحسب README، يمكن لبطاقتين أو ثلاث من الصانع نفسه أن تتشاركا نموذجًا واحدًا؛ ولا يقسّم Strata نموذجًا بين بطاقات NVIDIA وAMD أبدًا. وللبطاقات والمعالجات الأقدم صفحات تجريبية منفصلة في المستودع.',
+  { "الجهاز": "NVIDIA", "الدعم بحسب README": "GeForce RTX من الفئة 20 إلى 50؛ ولبطاقات GTX 10 وTesla P40 وV100 أدلة خاصة" },
+  { "الجهاز": "AMD", "الدعم بحسب README": "Radeon RX 6700 إلى 6900 وRX 7600 إلى 7900 وRX 9060 و9070 وAI PRO R9700" },
+  { "الجهاز": "Intel", "الدعم بحسب README": "Arc من فئة B وArc Pro B70؛ وفق دليل التثبيت على Linux ومن الطرفية فقط" },
+  { "الجهاز": "Apple Silicon", "الدعم بحسب README": "M1 أو أحدث مع macOS 15 أو أحدث؛ أجهزة Mac بمعالج Intel لا تشغّله" },
+  { "الجهاز": "Ryzen AI Max (Strix Halo)", "الدعم بحسب README": "Windows وLinux؛ تُحتسب الذاكرة الموحّدة مرة واحدة" },
+  { "الجهاز": "NVIDIA DGX Spark", "الدعم بحسب README": "Linux ARM64، من الطرفية فقط (دون تطبيق سطح مكتب)" },
+],
+        note: "يختلف الدعم حسب النموذج والمنصة؛ راجع دليل المشروع الخاص ببطاقتك قبل تنزيل نموذج كبير.",
       },
       pricing: {
         id: 'pricing',
         title: 'الأسعار',
         content: [
-          '**Strata مجاني: يذكر ملف README رخصة MIT ودون حساب ودون سحابة.**',
+          '**Strata مجاني: يذكر ملف README رخصة MIT ودون الحاجة إلى حساب.**',
         ],
         columns: ['البند', 'التكلفة (USD)'],
         rows: [
@@ -2196,18 +2145,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البند': 'ملفات النموذج', 'التكلفة (USD)': 'لا سعر مذكور؛ تسري رخصها الخاصة' },
           { 'البند': 'دعم المشروع', 'التكلفة (USD)': 'اختياري عبر [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'قُرئت من ملف README في 23 أكتوبر 2026. ويدعو الملف الرعاة أيضًا إلى التواصل عبر [الملف الشخصي للمشرف على GitHub](https://github.com/Niko1221). والكلفة الحقيقية هي تنزيل النموذج: نحو 40 إلى 70 GB بحسب ملف README.',
+        note: "قُرئ من ملف README في 24 ديسمبر 2026. التكلفة الحقيقية هي مساحة القرص ووقت تنزيل النموذج؛ ويعتمد الحجم على النموذج، من نحو 10 غيغابايت إلى أكثر من 100 غيغابايت.",
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'كيف تبدأ',
         content: [
-          '**تتبع الخطوات «الخيار A: تطبيق Strata» في ملف README؛ ولم تنفذها PromptQuorum.**',
-        ],
+  "**تتبع الخطوات دليل التثبيت الخاص بالمشروع؛ ولم تنفّذها PromptQuorum.**",
+],
         numberedItems: [
           {
             title: 'قارن حاسوبك بالمتطلبات',
-            whyItMatters: 'تحقق من الذاكرة والقرص الخالي وبطاقة الرسوميات مقابل الجدول أعلاه قبل التنزيل.',
+            whyItMatters: 'تحقق من بطاقة الرسوميات بالجدول أعلاه، ومن الذاكرة ومساحة القرص حسب النموذج الذي تريده.',
           },
           {
             title: 'نزّل المثبّت المناسب لنظامك وبطاقتك',
@@ -2215,11 +2164,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'ثبّت ودع التطبيق يقرأ حاسوبك',
-            whyItMatters: 'تقترح الشاشة الأولى نموذجًا يناسب جهازك؛ اضغط تثبيت. تنزيل النموذج كبير ويُستأنف من حيث توقف إذا انقطع.',
+            whyItMatters: "على Windows وLinux يعرض التطبيق أولًا محرك بطاقة الرسوميات لديك؛ ثم اختر نموذجًا ومجلد تخزينه ودعه يُنزَّل.",
           },
           {
             title: 'انتظر أثناء التحميل الأول',
-            whyItMatters: 'يقول ملف README إن الحاسوب قد يبطؤ أو يتوقف عن الاستجابة من دقيقة إلى 3 دقائق أثناء تحميل النموذج في RAM، والمدة أطول في المرة الأولى. لا تغلق النافذة.',
+            whyItMatters: "وفق دليل التثبيت، قد يستغرق التشغيل الأول وقتًا للتحقق من ملفات النموذج الكبيرة وتجهيزها؛ ولا يوجد وقت ثابت للبدء.",
           },
           {
             title: 'تحدّث، أو اربط أدواتك الأخرى',
@@ -2234,44 +2183,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**كل بند أدناه مصدره ملف README أو وثائق المشروع.**',
         ],
         items: [
-          '**واجهة API محلية.** يوفّر الخادم واجهة API متوافقة مع OpenAI، وواجهة بأسلوب Anthropic على المنفذ نفسه، وواجهة OpenAI Responses لـ Codex CLI؛ ويطبع `strata connect` إعدادات OpenCode وCodex CLI وClaude Code وoh-my-pi وpi وHermes Agent وOpenClaw.',
-          '**الصور.** إدخال الصور مفعّل افتراضيًا للنماذج القادرة على قراءتها؛ ويعمل القارئ على المعالج عندما تقل ذاكرة بطاقة الرسوميات عن 24 GB.',
-          '**تطبيق الدردشة.** يضم التطبيق صفحة دردشة، ولوحة مراقبة للنموذج وGPU وCPU وRAM، وصفحة نماذج، وإعدادات؛ وفي الوضع اليدوي تسأل الدردشة قبل أن تغيّر ملفًا أو تشغّل أمرًا.',
-          '**عدة بطاقات.** يمكن ضبط كل بطاقة رسوميات على رئيسية أو مساعدة أو متوقفة، واختيار مستوى التفكير (متوقف أو منخفض أو متوسط أو عالٍ) لكل محادثة.',
-          '**MCP.** يمكن لأدوات الذكاء الاصطناعي تثبيت Strata وتشغيله وإيقافه عبر خادم MCP الخاص به.',
-          '**الطرفية.** يسأل `strata launch` عن النموذج والسياق والصور والوصول سؤالًا واحدًا في كل مرة؛ وتتيح الخيارات للسكربتات ووكلاء الذكاء الاصطناعي تشغيله دون أسئلة.',
-        ],
+  "**واجهة API محلية.** واجهتان متوافقتان مع OpenAI وAnthropic؛ ويعرض `strata connect` خطوات الإعداد لأداة البرمجة لديك.",
+  "**الصور.** لعدة نماذج مدرجة إضافة رؤية لقراءة الصور.",
+  "**تطبيق المحادثة.** تمر المحادثات عبر وكيل يستطيع قراءة الملفات وتشغيل الأوامر والبحث في الويب؛ وفي الوضع الافتراضي Manual تتطلب التغييرات موافقتك.",
+  "**عدة بطاقات.** يوثّق المشروع [إعدادات تعدد وحدات GPU](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md).",
+  "**الطرفية.** يسأل `strata launch` عن النموذج والسياق ومجلد التخزين والوصول؛ ويعرض `--plan` ما ينقص قبل التنزيل.",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: 'أحجام النموذج بحسب الذاكرة',
         content: [
-          '**يقدّم Strata نموذجًا واحدًا بعدة أحجام مضغوطة؛ ويقول ملف README إن الأحجام الأصغر أسرع والأكبر أذكى قليلًا.**',
-        ],
-        columns: ['الذاكرة (RAM + VRAM)', 'الحجم المقترح في README'],
+  "**النموذج هو ما يحدد مقدار الذاكرة المطلوبة.** هذه أرقام ملف README وليست قياساتنا.",
+],
+        columns: [
+  "النموذج",
+  "الذاكرة وفق المشروع",
+],
         rows: [
-          { 'الذاكرة (RAM + VRAM)': '32 GB', 'الحجم المقترح في README': 'Gyro-S، أو Coder للبرمجة' },
-          { 'الذاكرة (RAM + VRAM)': '40 GB', 'الحجم المقترح في README': 'Swift 1.5 IQ2_XS، أو Gyro-M' },
-          { 'الذاكرة (RAM + VRAM)': '48 GB', 'الحجم المقترح في README': 'IQ3_XXS: أبطأ وأفضل' },
-          { 'الذاكرة (RAM + VRAM)': '64 GB', 'الحجم المقترح في README': 'IQ3_S: الأبطأ والأفضل' },
-          { 'الذاكرة (RAM + VRAM)': '96 GB أو أكثر', 'الحجم المقترح في README': 'من Unsloth UD-IQ4_XS إلى Q8_0' },
-        ],
-        note: 'يحتسب ملف README مجموع RAM وVRAM مطروحًا منه 5 GB يحتفظ بها النظام. يحتاج Gyro-S إلى 27.6 GB من تلك الذاكرة لتنزيل حجمه 58.5 GB وتقل جودته بحسب README عن IQ2_XS؛ ويحتاج Gyro-M إلى 35 GB لتنزيل حجمه 92 GB. ويقول README إن IQ3_S يطابق النموذج الكامل في الاختبارات المنشورة؛ ولم تتحقق PromptQuorum من تلك الاختبارات.',
+  { "النموذج": "Qwen4-35B-A3B", "الذاكرة وفق المشروع": "يبدأ على بطاقة 6 غيغابايت أو Mac بذاكرة 16 غيغابايت؛ الحزم من 11.49 إلى 28.08 غيغابايت" },
+  { "النموذج": "Mistral 5 NemoChonk Nano", "الذاكرة وفق المشروع": "يبدأ على بطاقة 8 غيغابايت؛ الحزم 35.53 أو 47.22 GiB" },
+  { "النموذج": "Meta Muse-Glimmer 1.5 30B", "الذاكرة وفق المشروع": "يناسب بطاقات من 11 إلى 32 غيغابايت؛ والأصغر تستعين بالذاكرة العشوائية" },
+  { "النموذج": "DeepSeek-V4.1-Flash", "الذاكرة وفق المشروع": "بطاقات 12 غيغابايت أو أكبر؛ الحزم من 96.71 GiB فأكثر" },
+  { "النموذج": "Qwen3.8-Flash-Next", "الذاكرة وفق المشروع": "من 37.6 إلى 54.8 غيغابايت من RAM مع VRAM (أحجام ISTA-DASLab)" },
+  { "النموذج": "Tencent Hy4-Flash", "الذاكرة وفق المشروع": "من 64 إلى 128 غيغابايت RAM مع بطاقة من 8 إلى 16 غيغابايت" },
+  { "النموذج": "Ling 3.2 Air", "الذاكرة وفق المشروع": "96 غيغابايت RAM أو أكثر، أو 128 غيغابايت ذاكرة موحّدة" },
+  { "النموذج": "Inkling 2 Mini", "الذاكرة وفق المشروع": "تكفي بطاقة 4 غيغابايت للبدء؛ الحزم من نحو 10 إلى 19 غيغابايت" },
+],
+        note: "أحجام البطاقات هي ما يذكره README بعبارتي \"يبدأ على\" و\"يناسب\"؛ والذاكرة الأكبر أسرع. أرقام Qwen3.8-Flash-Next مأخوذة من [دليل النماذج](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md)، الذي يذكر أيضًا نسخة للبرمجة بنحو 32 غيغابايت RAM مع بطاقة مناسبة.",
       },
       speed: {
         id: 'speed',
         title: 'السرعة: أرقام المشروع',
         content: [
-          '**يذكر ملف README 94 رمزًا (token) في الثانية لأسرع أحجامه و53 لحجم IQ3_S على بطاقة RTX 5070؛ ولم تعِد PromptQuorum إنتاج أي رقم.** والرمز الواحد يعادل نحو ثلاثة أرباع الكلمة.',
-        ],
-        columns: ['الحجم والبطاقة', 'الإجابات (tok/s)', 'المطالبة (tok/s)'],
-        rows: [
-          { 'الحجم والبطاقة': 'Q2_0 وRTX 5070 (12 GB)', 'الإجابات (tok/s)': '94', 'المطالبة (tok/s)': '2,650' },
-          { 'الحجم والبطاقة': 'IQ3_S وRTX 5070 (12 GB)', 'الإجابات (tok/s)': '53', 'المطالبة (tok/s)': '1,620' },
-          { 'الحجم والبطاقة': 'Coder وRTX 5070 (12 GB)', 'الإجابات (tok/s)': '55', 'المطالبة (tok/s)': '2,180' },
-          { 'الحجم والبطاقة': 'Q2_0 وRX 9070 XT (16 GB)', 'الإجابات (tok/s)': '60', 'المطالبة (tok/s)': '1,160' },
-        ],
-        note: 'المصدر: جداول «How fast is it?» في ملف README، قاسها المشروع على Ryzen 5 7600 مع 64 GB من RAM (RTX 5070) وRyzen 9 3900X مع 47 GB من RAM (RX 9070 XT). ويضيف README أن Strata يقرأ الرسالة الأولى في المحادثة كاملةً بمعدل دقيقة واحدة تقريبًا لكل 30,000 رمز، وأن الرسائل اللاحقة تبدأ في ثوانٍ.',
+  "**لا نذكر أرقام سرعة: لم يعد ملف README ينشر جداول سرعة.** يجمع المشروع النتائج في [اختبارات المجتمع](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)؛ ولم تُعِد PromptQuorum قياس أي منها.",
+],
       },
       privacy: {
         id: 'privacy',
@@ -2291,7 +2237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: 'لمن يناسب',
         items: [
-          '**أصحاب حاسوب ألعاب حديث أو جهاز Mac بذاكرة كبيرة** ممن يريدون نموذجًا مفتوحًا كبيرًا جدًا دون استئجار خادم.',
+          "**أصحاب حاسوب ألعاب حديث أو Mac بذاكرة كبيرة** ممن يريدون نماذج مفتوحة كبيرة دون استئجار خادم.",
           '**المطورون الذين يستخدمون Claude Code أو Codex CLI أو OpenCode** ويريدون نقطة وصول محلية بأسلوب OpenAI أو Anthropic.',
           '**من يريدون إبقاء محادثاتهم على أجهزتهم،** بحسب ملاحظات الأمان في المشروع.',
         ],
@@ -2302,8 +2248,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الجودة والسرعة عمليًا.** لم تشغّل PromptQuorum تطبيق Strata، لذا فجودة الإجابات وأرقام السرعة وادعاء مطابقة النموذج الكامل كلها من أقوال المشروع.',
           '**فحوص الخصوصية والتنزيل.** لم تُقارن عبارات غياب القياس عن بُعد والعمل دون اتصال والتحديثات الموقّعة بالشيفرة أو بحركة الشبكة.',
-          '**النضج.** يعود المستودع إلى 24 سبتمبر 2026 وكان فيه 697 مشكلة مفتوحة في 23 أكتوبر 2026؛ ومسارا Mac وIntel Arc جديدان في الإصدار 0.2.2، ولا يذكر المشروع إلا عددًا قليلًا من الأجهزة المختبرة لهما.',
-          '**خيارات النموذج.** تصف الصفحات التي روجعت نموذجًا واحدًا بعدة أحجام مع بعض البدائل المسماة، لا مكتبة نماذج عامة.',
+          "**النضج.** يعود المستودع إلى 24 سبتمبر 2026 وكانت فيه 2023 مشكلة مفتوحة في 24 ديسمبر 2026؛ ويختلف الدعم بين NVIDIA وAMD وIntel Arc وMac.",
+          "**اختيار النماذج.** يعرض README مجموعته الخاصة من العائلات والحزم؛ تأكّد أن النموذج الذي تريده ضمنها.",
         ],
       },
       vsAlternatives: {
@@ -2312,8 +2258,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المنافسون والبدائل',
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
-          { 'التطبيق': '[Ollama](/ar/power-local-llm/ollama-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'تثبيت بأمر واحد ومكتبة نماذج كبيرة، غير مرتبط بنموذج واحد' },
-          { 'التطبيق': '[llama.cpp](/ar/power-local-llm/llama-cpp-explained)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'محرك C++ وراء أدوات كثيرة، منها أجزاء من Strata؛ يعتمد سطر الأوامر أولًا' },
+          { 'التطبيق': '[Ollama](/ar/power-local-llm/ollama-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': "تثبيت بأمر واحد ومكتبة نماذج عامة واسعة" },
+          { 'التطبيق': '[llama.cpp](/ar/power-local-llm/llama-cpp-explained)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': "محرك C++ عام خلف أدوات كثيرة؛ ويستخدم Strata نصوصه لتجهيز النماذج" },
           { 'التطبيق': '[KoboldCpp](/ar/power-local-llm/koboldcpp-review)', 'المنصات': 'Windows وLinux وmacOS', 'السعر / الرخصة': 'مجاني / AGPL 3.0', 'الفرق الأبرز': 'غلاف خفيف لـ llama.cpp مع واجهة ويب مدمجة' },
           { 'التطبيق': '[Lucebox](/ar/power-local-llm/lucebox-review)', 'المنصات': 'Linux', 'السعر / الرخصة': 'مجاني / Apache-2.0', 'الفرق الأبرز': 'نوى مضبوطة يدويًا وفك ترميز استباقي لبطاقات رسوميات استهلاكية محددة' },
         ],
@@ -2325,38 +2271,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يعمل Strata دون بطاقة رسوميات؟',
-            a: 'يقول ملف README إن محركات CUDA وHIP وSYCL تحتاج إلى بطاقة لتبدأ، لذا يلزم حاسوب ببطاقة مدعومة. أما محرك Mac فيمكنه العمل دون بطاقة منفصلة.',
+            a: "يشترط دليل التثبيت بطاقة رسوميات مدعومة أو Mac بمعالج Apple Silicon؛ ولا يصف تشغيلًا على المعالج وحده.",
           },
           {
             q: 'هل يمكنني استخدام Strata مع Claude Code؟',
-            a: 'بحسب ملف README نعم، عبر واجهة API بأسلوب Anthropic بضبط ANTHROPIC_BASE_URL على العنوان المحلي. والنموذج الذي يجيب هو Qwen3.8-Flash-Next وليس نموذج Claude.',
+            a: "نعم وفق README، عبر الواجهة المتوافقة مع Anthropic؛ ويعرض `strata connect` الإعداد. تأتي الإجابات من النموذج المحلي الذي حمّلته، لا من نموذج Claude.",
           },
           {
             q: 'هل يمكنني الوصول إليه من هاتفي أو من حاسوب آخر؟',
-            a: 'يذكر ملف README الأمر `strata launch --access lan`، الذي ينشئ مفتاح API افتراضيًا؛ أما `--no-api-key` فيتخطى المفتاح ويطبع تحذيرًا.',
+            a: "وفق ملاحظات الأمان، لا يستمع الخادم افتراضيًا إلا على حاسوبك؛ وإذا اخترت وصولًا أوسع في `strata launch` فإنه ينشئ مفتاح API.",
           },
           {
             q: 'هل مثبّت Windows آمن للتشغيل؟',
-            a: 'يقول ملف README إنه غير موقّع رقميًا بعد، وإن مثبّت الطرفية يتحقق من تجزئة SHA-256. ولم تتحقق PromptQuorum من أي من العبارتين.',
+            a: "يقول المشروع إن مثبّت Windows غير موقّع رقميًا بعد. ويتحقق التثبيت بسطر واحد من بصمة SHA-256 مأخوذة من الإصدار نفسه. ولم تتحقق PromptQuorum من أي منهما.",
           },
-          { q: "ما أحدث إصدار من Strata؟", a: "أحدث إصدار على GitHub هو [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29) المنشور في 8 ديسمبر 2026. تم التحقق في 11 ديسمبر 2026. لا تغطي هذه المراجعة التغييرات اللاحقة للإصدار الذي تصفه." },
+          { q: "ما أحدث إصدار من Strata؟", a: "أحدث إصدار على GitHub هو [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42)، المنشور في 24 ديسمبر 2026. تم التحقق في 24 ديسمبر 2026." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Strata تطبيق وأداة للطرفية مجانيان برخصة MIT يجعلان، بحسب ملف README الخاص بهما، نموذجًا مفتوحًا ذا 125 مليار معامل قابلًا للاستخدام على حاسوب ألعاب ويعرضانه عبر واجهتي API بأسلوب OpenAI وAnthropic؛ وقد أصدر ثلاثة إصدارات في الأسبوع السابق لهذا التحقق، ويُثبَّت بنقرتين على Windows وLinux وأجهزة Mac بمعالج Apple Silicon. في المقابل، كل ما يخص السرعة والجودة والخصوصية مصدره المشروع، وعمر المستودع نحو شهر، ومثبّت Windows غير موقّع رقميًا، والأداة مبنية حول نموذج واحد لا مكتبة نماذج. يناسب من لديهم ذاكرة مجمّعة كافية ويريدون هذا النموذج للدردشة أو لوكلاء البرمجة؛ ومن يريد نماذج كثيرة وسجلًا أطول يمكنه مقارنة [Ollama](/ar/power-local-llm/ollama-review) أو [llama.cpp](/ar/power-local-llm/llama-cpp-explained).',
+          "Strata تطبيق وأداة طرفية مجانيان برخصة MIT يتيحان، وفق ملف README، استخدام نماذج مفتوحة كبيرة على حاسوبك ويقدّمانها عبر واجهات متوافقة مع OpenAI وAnthropic. يُحدَّث كثيرًا جدًا ويسرد عدة عائلات من النماذج. في المقابل، جميع ما يُقال عن السرعة والجودة والخصوصية صادر عن المشروع، وعمر المستودع ثلاثة أشهر، ومثبّت Windows غير موقّع، والدعم يختلف حسب بطاقة الرسوميات. يناسب من يقبل متابعة مشروع سريع التغير؛ ومن يريد سجلًا أطول يمكنه مقارنة [Ollama](/ar/power-local-llm/ollama-review) أو [llama.cpp](/ar/power-local-llm/llama-cpp-explained).",
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Strata على GitHub](https://github.com/Niko1221/Strata) — ملف README ورخصة MIT والمتطلبات وخيارات التثبيت وجداول السرعة والإسنادات، جرى التحقق منها في 23 أكتوبر 2026.',
-          '[الإصدار Strata v0.2.2](https://github.com/Niko1221/Strata/releases/tag/v0.2.2) — تاريخ الإصدار وملاحظاته وقائمة ملفات المثبّتات.',
-          '[ملاحظات الأمان في Strata](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) و[دليل Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — التعامل مع البيانات والاتصالات الصادرة وحدود Mac.',
-          '[Qwen3.8-Flash-Next على Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — صفحة النموذج التي يربط بها ملف README.',
-        ],
+  "[Strata على GitHub](https://github.com/Niko1221/Strata) — ملف README ورخصة MIT والنماذج والعتاد المدعوم، اطّلعنا عليه في 24 ديسمبر 2026.",
+  "[إصدار Strata v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — تاريخ النشر وملفات التثبيت.",
+  "[دليل التثبيت](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md) و[دليل النماذج](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — المتطلبات وأرقام الذاكرة.",
+  "[ملاحظات الأمان](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md) و[دليل Mac](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — معالجة البيانات وصلاحيات الوكيل وقيود Mac.",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -2377,18 +2323,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-zh.webp',
     title: 'Strata 评测：在游戏电脑上运行 125B 参数开源模型',
-    seoTitle: 'Strata 评测：在游戏电脑上运行 125B 开源模型',
+    seoTitle: "安装 Strata 前须知：Windows 安装包未签名",
     intro:
-      'Strata 是一款采用 MIT 许可的引擎、桌面应用和终端工具，据其 README 介绍，它通过在显存、内存和 SSD 之间分担运算，让游戏电脑运行 1250 亿参数的开源模型 Qwen3.8-Flash-Next。本评测依据 2026 年 10 月 23 日核对的项目 README、安全说明和 v0.2.2 发布页面。',
+      "Strata 是一款采用 MIT 许可证的引擎、桌面应用和终端工具。它把工作分配给显存、内存和 SSD，让大型开源模型在你自己的电脑上运行。本评测依据项目的 README、安装、模型与安全指南以及 v0.2.42 版本，核对日期为 2026年12月24日。",
     metaDescription:
-      'Strata 评测：免费、MIT 许可的引擎与应用，可在游戏电脑上运行 125B 开源模型。涵盖配置要求、安装包、本地 API 及未核实的说法。',
+      "Strata 的 Windows 安装包未签名，其聊天代理读取文件时不会询问。本页介绍安装前应检查的事项、各模型所需内存，以及 Ollama 等替代方案。",
     twitterDescription:
-      'Strata 评测：采用 MIT 许可的应用，可在游戏电脑上运行 125B 开源模型，并提供 OpenAI 和 Anthropic 风格的本地 API。要求、说法与未解问题。',
+      "Strata 的 Windows 安装包未签名，其聊天代理读取文件时不会询问。本页介绍安装前应检查的事项、各模型所需内存，以及 Ollama 等替代方案。",
     audience:
       '拥有游戏电脑或大内存 Mac，想了解 Strata 的配置要求、费用、安装方式，以及哪些速度和隐私说法在来源中未能证实的读者。',
     readTime: '阅读约9分钟',
@@ -2405,23 +2351,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata（0.2.2 版，2026 年 10 月 21 日发布）是一款免费、采用 MIT 许可的应用和终端工具，据其 README 介绍，它能在普通游戏电脑上运行一个 1250 亿参数的开源模型，并通过本地 API 提供给你的其他程序。** 本评测中所有关于速度、质量和隐私的说法都来自项目方；PromptQuorum 未安装或测试该应用。',
+      "**Strata（0.2.42 版，2026年12月24日发布）是一款免费、采用 MIT 许可证的应用和终端工具，可在你自己的电脑上运行大型开源模型，并通过本地 API 提供给其他程序。** 文中有关速度、质量和隐私的说法均来自项目方；PromptQuorum 未安装或测试过它。",
     quickAnswerTop: {
       zh: {
         question: '运行 Strata 需要什么？',
         answer:
-          '据 README，内存与显存合计至少 32 GB，约 80 GB 可用磁盘空间，以及受支持的显卡或 Apple Silicon Mac。应用本身免费。',
+          "你需要一块受支持的显卡，或一台运行 macOS 15 及以上的 Apple Silicon Mac。内存和磁盘需求取决于所选模型。应用本身免费。",
         bullets: [
-          '支持 NVIDIA RTX 20 至 50 系列、AMD Radeon RX 6800 及更新型号、Intel Arc 和 Apple Silicon Mac。',
-          '提供兼容 OpenAI 和兼容 Anthropic 的 API，可供 Claude Code、Codex CLI 和 OpenCode 等工具使用。',
-          '可读取图片；对支持图片的模型，图片读取器默认开启。',
-          '可通过双击安装的应用或一行终端命令安装。',
-        ],
-        updatedDate: '2026-10',
+  "支持 NVIDIA、AMD、Intel Arc、Apple Silicon 和 DGX Spark 系统，各平台有不同限制。",
+  "提供兼容 OpenAI 和 Anthropic 的 API，可用于 Claude Code、Codex CLI、OpenCode 等工具。",
+  "列出多个模型系列，从小型模型包到超大型模型包。",
+  "每个系统一个应用安装文件，或用一行终端命令安装。",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: '快速回答', anchor: 'quick-answer' },
+      { label: '快速回答', anchor: 'quick-answer' }, { label: "安装 Strata 之前", anchor: 'before-you-install' },
       { label: 'Strata 是什么？', anchor: 'what-is-strata' },
       { label: '获取方式', anchor: 'get-it' },
       { label: '配置要求', anchor: 'requirements' },
@@ -2447,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strata 是一款采用 MIT 许可的引擎和桌面应用，可在游戏电脑上运行一个 1250 亿参数的开源模型。',
+            text: "Strata 是一款采用 MIT 许可证的引擎和桌面应用，可在你自己的电脑上运行大型开源模型。",
           },
           {
             type: 'plain-terms',
@@ -2455,11 +2401,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：代码仓库创建于 2026 年 9 月 24 日，0.2.0-beta、0.2.1 和 0.2.2 三个版本于 2026 年 10 月 19 日至 21 日陆续发布，因此更新活跃，但项目只有一个月历史；不适用停止维护警告。',
+          "维护情况：仓库创建于 2026年9月24日，0.2.42 版发布于 2026年12月24日。项目非常活跃，但只有三个月历史，不适用停止维护警告。",
           '许可证：Strata 本身采用 MIT；每个模型文件各有自己的许可证。',
           '费用：免费，无需账号；支持项目属自愿。',
           '安装程序：据 README，Windows 安装程序尚未代码签名。',
-          '依据：2026 年 10 月 23 日阅读的 README、安全说明和发布页面，未做实际测试。',
+          "依据：2026年12月24日查阅的 README、项目指南和版本发布页面，未做实机测试。",
         ],
         callouts: [
           {
@@ -2468,60 +2414,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"安装 Strata 之前","content":"**Strata 的对话由会处理你文件的代理执行，因此首次对话前请先了解它的权限模式。**","items":["快速安装时看不到的内容：据[安全说明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)，默认的 Manual 模式读取文件和执行只读命令时不会询问，对话文件夹也不会限制代理的访问范围。","已知限制：[安装指南](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)称，在 macOS 15 上 Qwen 引擎读取提示词要慢得多，Intel Arc 也没有桌面安装包。","注意：Windows 安装包没有代码签名，保存的外部服务 API 密钥未加密，且说明称尚未进行过外部安全审计。","替代方案：[Ollama](/zh/power-local-llm/ollama-review)、[KoboldCpp](/zh/power-local-llm/koboldcpp-review) 或 [llama.cpp](/zh/power-local-llm/llama-cpp-explained)。","本页的补充：把各模型系列的内存数字、各平台限制和权限事实汇总在一处。"],"note":"查阅日期：2026年12月24日；PromptQuorum 未安装或测试 Strata。"},
       overview: {
         id: 'what-is-strata',
         title: 'Strata 是什么？',
         content: [
-          '**Strata 是围绕单一模型 Qwen3.8-Flash-Next 构建的推理引擎、桌面应用和终端客户端；README 称该模型为 1250 亿参数，通常需要服务器才能运行。** 该模型由 Qwen 团队发布在 [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) 上；Strata 由 GitHub 账号 Niko1221 发布，让它能在消费级硬件上运行。',
-          'README 用图书馆来比喻其原理：该模型由 24,576 位小专家（“experts”）组成，每个词只需调用其中 10 位。显卡存放最常用的专家，内存存放全部专家，SSD 则存放一份 29 GB 的查找表。另有一个小型辅助模型会预测接下来的几个词，由大模型一次性校验；项目方称这样能以 1.6 至 1.8 倍的速度得到相同的答案。该引擎使用了 [llama.cpp](https://github.com/ggml-org/llama.cpp) 的部分代码，源码位于 [Niko1221/Strata](https://github.com/Niko1221/Strata)。',
-        ],
+  "**Strata 是一个用于在本地运行大型开源模型的推理引擎、桌面应用和终端客户端。** 它发布在 GitHub 账号 Niko1221 下，列出多个模型系列，包括 Qwen、DeepSeek、Mistral 和 Meta 的模型。",
+  "据 README 介绍，一个模型包会按需要把各部分放在显卡、内存或 SSD 上，因此模型可以大于显存。项目在 [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md) 中说明了原理，代码位于 [Niko1221/Strata](https://github.com/Niko1221/Strata)。",
+],
       },
       getIt: {
         id: 'get-it',
         title: '获取方式',
         content: [
-          '**Strata 从 GitHub 的 Releases 页面下载，每种系统和显卡对应一个安装程序。**',
-        ],
+  "**Strata 从 GitHub 的 Releases 页面下载，每个操作系统一个应用安装包。**",
+],
         columns: ['系统与显卡', '下载'],
         rows: [
-          { '系统与显卡': 'Windows，NVIDIA（驱动 580+）', '下载': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { '系统与显卡': 'Windows，较旧的 NVIDIA 或驱动', '下载': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { '系统与显卡': 'Windows，AMD RX 9000 / R9700', '下载': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { '系统与显卡': 'Windows，AMD RX 7000 / Strix Halo', '下载': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { '系统与显卡': 'Linux，NVIDIA（驱动 580+）', '下载': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { '系统与显卡': 'Linux，较旧的 NVIDIA 或驱动', '下载': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { '系统与显卡': 'Linux，AMD RX 9000 / R9700', '下载': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { '系统与显卡': 'Linux，AMD RX 7000', '下载': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { '系统与显卡': 'Linux，Strix Halo', '下载': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { '系统与显卡': 'Mac，Apple Silicon（macOS 15+）', '下载': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { '系统与显卡': '终端，Linux 和 Mac', '下载': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh)（README 中的单行命令）' },
-          { '系统与显卡': '终端，Windows', '下载': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1)（README 中的单行命令）' },
-          { '系统与显卡': '源代码', '下载': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { '系统与显卡': '安全与隐私说明', '下载': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: '评测版本：0.2.2（引擎 0.1.47），据 GitHub 发布页面于 2026 年 10 月 21 日发布，是核对时的最新上游更新。未找到独立的产品官网：代码仓库的主页字段和维护者的个人资料链接均为空，网络搜索也只找到代码仓库和第三方文章。README 称 Windows 安装程序未经代码签名，因此 Windows 可能显示“Windows 已保护你的电脑”，Linux 的 AppImage 需要 FUSE 2。RX 6000 显卡没有专用安装程序，README 称该引擎尚未在真实的 RX 6000 显卡上测试。',
+  { "系统与显卡": "Windows (x64)", "下载": "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "系统与显卡": "Linux (x86-64)", "下载": "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "系统与显卡": "Mac，Apple Silicon（macOS 15+）", "下载": "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "系统与显卡": "终端，Linux 和 Mac", "下载": "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh)（README 中的单行命令）" },
+  { "系统与显卡": "终端，Windows", "下载": "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1)（README 中的单行命令）" },
+  { "系统与显卡": "源代码", "下载": "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "系统与显卡": "安全与隐私说明", "下载": "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "评测版本：0.2.42，据 GitHub 版本页面发布于 2026年12月24日，是核对时最新的上游更新。在 Windows 和 Linux 上，应用首次启动时会下载适合你显卡的引擎。Windows 安装包没有代码签名，因此 Windows 会显示“Windows protected your PC”。",
       },
       requirements: {
         id: 'requirements',
         title: '配置要求',
         content: [
-          '**Strata 要求内存与显存（VRAM）合计至少 32 GB，约 80 GB 可用磁盘空间，较新的显卡驱动，以及 Windows 10/11、Linux 或 macOS 15 及以上版本。** 在 Mac 或 Ryzen AI Max 上，统一内存同时计入两者。',
-        ],
+  "**Strata 需要受支持的显卡或 Apple Silicon Mac，内存和磁盘空间取决于模型。** 使用预编译引擎的 x86-64 处理器还需支持 AVX2、FMA 和 F16C。",
+],
         columns: ['电脑', 'README 中的支持情况'],
         rows: [
-          { '电脑': 'NVIDIA', 'README 中的支持情况': 'GeForce RTX 20、30、40、50 系列，12 GB 或以上' },
-          { '电脑': 'AMD', 'README 中的支持情况': 'Radeon RX 6800 及更新型号、Radeon AI PRO R9700，12 GB 或以上' },
-          { '电脑': 'Intel', 'README 中的支持情况': 'Arc 显卡；仅在 Arc A750（Linux）上测试过最小的模型' },
-          { '电脑': 'Apple Silicon', 'README 中的支持情况': 'M1 或更新、macOS 15 或更新；Intel Mac 无法运行' },
-          { '电脑': 'Ryzen AI Max（Strix Halo）', 'README 中的支持情况': '统一内存系统，Windows 和 Linux 各有专用安装程序' },
-        ],
-        note: '据 README 介绍，同一品牌的两三张显卡可共同承载一个模型；Strata 绝不会把一个模型拆分到 NVIDIA 和 AMD 显卡上。较旧的显卡和处理器在代码仓库中有单独的实验性页面。',
+  { "电脑": "NVIDIA", "README 中的支持情况": "GeForce RTX 20 至 50 系列；GTX 10、Tesla P40 和 V100 有单独指南" },
+  { "电脑": "AMD", "README 中的支持情况": "Radeon RX 6700 至 6900、RX 7600 至 7900、RX 9060 和 9070、AI PRO R9700" },
+  { "电脑": "Intel", "README 中的支持情况": "Arc B 系列和 Arc Pro B70；安装指南称仅支持 Linux 终端" },
+  { "电脑": "Apple Silicon", "README 中的支持情况": "M1 及以上、macOS 15 及以上；Intel Mac 无法运行" },
+  { "电脑": "Ryzen AI Max（Strix Halo）", "README 中的支持情况": "Windows 和 Linux；统一内存只计一次" },
+  { "电脑": "NVIDIA DGX Spark", "README 中的支持情况": "Linux ARM64，仅终端（无桌面应用）" },
+],
+        note: "支持情况因模型和平台而异；下载大型模型前，请先查看项目中针对你显卡的指南。",
       },
       pricing: {
         id: 'pricing',
         title: '定价',
         content: [
-          '**Strata 免费：README 称其采用 MIT 许可，无需账号，也无需云端。**',
+          '**Strata 免费：README 称其采用 MIT 许可，无需账号。**',
         ],
         columns: ['项目', '费用（USD）'],
         rows: [
@@ -2529,18 +2470,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '模型文件', '费用（USD）': '未列出价格；适用各自的许可证' },
           { '项目': '支持项目', '费用（USD）': '可选，通过 [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: '读取自 2026 年 10 月 23 日的 README。README 还邀请赞助商通过维护者的 [GitHub 个人主页](https://github.com/Niko1221)联系。真正的成本是模型下载：据 README 约为 40 至 70 GB。',
+        note: "2026年12月24日查阅 README。真正的成本是模型下载占用的磁盘和时间；大小取决于模型，从约 10 GB 到超过 100 GB。",
       },
       gettingStarted: {
         id: 'getting-started',
         title: '上手步骤',
         content: [
-          '**以下步骤依照 README 的“方案 A：Strata 应用”；PromptQuorum 未实际执行。**',
-        ],
+  "**以下步骤依据项目的安装指南，PromptQuorum 未实际执行。**",
+],
         numberedItems: [
           {
             title: '对照配置要求检查你的电脑',
-            whyItMatters: '下载前，先对照上表核对内存、可用磁盘空间和显卡。',
+            whyItMatters: '先对照上表核对显卡，再按想用的模型核对内存和磁盘空间。',
           },
           {
             title: '下载适合你的系统和显卡的安装程序',
@@ -2548,11 +2489,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '安装，并让应用读取你的电脑配置',
-            whyItMatters: '第一个界面会推荐适合的模型，点击安装即可。模型下载量很大，中断后会从断点继续。',
+            whyItMatters: "在 Windows 和 Linux 上，应用会先提供适合你显卡的引擎；然后选择模型和存储文件夹，等待下载完成。",
           },
           {
             title: '等待首次加载完成',
-            whyItMatters: 'README 称，模型加载到内存期间，电脑可能变慢或停止响应 1 到 3 分钟，首次最久。请不要关闭窗口。',
+            whyItMatters: "安装指南称，首次启动需要检查并准备大型模型文件，可能耗时较长；没有固定的启动时间。",
           },
           {
             title: '开始聊天，或连接你的其他工具',
@@ -2567,44 +2508,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下每一项都来自 README 或项目文档。**',
         ],
         items: [
-          '**本地 API。** 服务器提供兼容 OpenAI 的 API、同一端口上的 Anthropic 风格 API，以及供 Codex CLI 使用的 OpenAI Responses API；`strata connect` 会为 OpenCode、Codex CLI、Claude Code、oh-my-pi、pi、Hermes Agent 和 OpenClaw 打印设置。',
-          '**图片。** 对能读取图片的模型，图片输入默认开启；显卡显存低于 24 GB 时，读取器在处理器上运行。',
-          '**聊天应用。** 应用包含聊天、显示模型、GPU、CPU 和内存的监控页、模型页和设置；在手动模式下，聊天在修改文件或运行命令前会先询问。',
-          '**多张显卡。** 每张显卡可设为 Main、Helper 或 Off，每次聊天还可选择思考级别（关闭、低、中或高）。',
-          '**MCP。** AI 工具可通过其 MCP 服务器安装、启动和停止 Strata。',
-          '**终端。** `strata launch` 会逐个询问模型、上下文、图片和访问权限；通过参数，脚本和 AI 智能体可无需提示直接运行。',
-        ],
+  "**本地 API。** 提供兼容 OpenAI 和 Anthropic 的 API；`strata connect` 显示编程工具的配置方法。",
+  "**图片。** 所列的多个模型带有用于读取图片的视觉附加文件。",
+  "**聊天应用。** 对话由一个可读取文件、运行命令和搜索网页的代理处理；默认的 Manual 模式下，修改操作需要你批准。",
+  "**多显卡。** 项目提供 [多 GPU 配置说明](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md)。",
+  "**终端。** `strata launch` 会询问模型、上下文、存储文件夹和访问范围；`--plan` 可在下载前列出缺少的内容。",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: '按内存选择模型大小',
         content: [
-          '**Strata 提供同一个模型的多种压缩规格；README 称较小的规格更快，较大的规格略聪明一些。**',
-        ],
-        columns: ['内存（RAM + VRAM）', 'README 建议的规格'],
+  "**需要多少内存由模型决定。** 以下为 README 给出的数字，并非本站实测。",
+],
+        columns: [
+  "模型",
+  "项目给出的内存需求",
+],
         rows: [
-          { '内存（RAM + VRAM）': '32 GB', 'README 建议的规格': 'Gyro-S，写代码可选 Coder' },
-          { '内存（RAM + VRAM）': '40 GB', 'README 建议的规格': 'Swift 1.5 IQ2_XS，或 Gyro-M' },
-          { '内存（RAM + VRAM）': '48 GB', 'README 建议的规格': 'IQ3_XXS：较慢，较好' },
-          { '内存（RAM + VRAM）': '64 GB', 'README 建议的规格': 'IQ3_S：最慢，最好' },
-          { '内存（RAM + VRAM）': '96 GB 或以上', 'README 建议的规格': 'Unsloth UD-IQ4_XS 至 Q8_0' },
-        ],
-        note: 'README 的算法是内存加显存，再减去系统保留的 5 GB。Gyro-S 需要其中 27.6 GB 的内存，下载量为 58.5 GB，据 README，其质量低于 IQ2_XS；Gyro-M 需要 35 GB，下载量为 92 GB。README 称 IQ3_S 在已公布的测试中与完整模型相当；PromptQuorum 未核对这些测试。',
+  { "模型": "Qwen4-35B-A3B", "项目给出的内存需求": "6 GB 显卡或 16 GB Mac 即可启动；模型包 11.49 至 28.08 GB" },
+  { "模型": "Mistral 5 NemoChonk Nano", "项目给出的内存需求": "8 GB 显卡即可启动；模型包 35.53 或 47.22 GiB" },
+  { "模型": "Meta Muse-Glimmer 1.5 30B", "项目给出的内存需求": "适合 11 至 32 GB 显卡；更小的显卡会借用内存" },
+  { "模型": "DeepSeek-V4.1-Flash", "项目给出的内存需求": "12 GB 及以上显卡；模型包 96.71 GiB 起" },
+  { "模型": "Qwen3.8-Flash-Next", "项目给出的内存需求": "内存加显存 37.6 至 54.8 GB（ISTA-DASLab 版本）" },
+  { "模型": "Tencent Hy4-Flash", "项目给出的内存需求": "64 至 128 GB 内存加 8 至 16 GB 显卡" },
+  { "模型": "Ling 3.2 Air", "项目给出的内存需求": "96 GB 及以上内存，或 128 GB 统一内存" },
+  { "模型": "Inkling 2 Mini", "项目给出的内存需求": "4 GB 显卡即可启动；模型包约 10 至 19 GB" },
+],
+        note: "显卡容量是 README 中“可启动”或“可容纳”的说法，内存越多越快。Qwen3.8-Flash-Next 的数字来自[模型指南](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md)，其中还列出一个编程版本，配合合适的显卡约需 32 GB 内存。",
       },
       speed: {
         id: 'speed',
         title: '速度：项目方公布的数字',
         content: [
-          '**README 报告称，在 RTX 5070 上最快规格为每秒 94 个 token，IQ3_S 为 53 个；PromptQuorum 未复现任何数字。** 一个 token 约相当于四分之三个英文单词。',
-        ],
-        columns: ['规格与显卡', '回答（tok/s）', '提示词（tok/s）'],
-        rows: [
-          { '规格与显卡': 'Q2_0，RTX 5070（12 GB）', '回答（tok/s）': '94', '提示词（tok/s）': '2,650' },
-          { '规格与显卡': 'IQ3_S，RTX 5070（12 GB）', '回答（tok/s）': '53', '提示词（tok/s）': '1,620' },
-          { '规格与显卡': 'Coder，RTX 5070（12 GB）', '回答（tok/s）': '55', '提示词（tok/s）': '2,180' },
-          { '规格与显卡': 'Q2_0，RX 9070 XT（16 GB）', '回答（tok/s）': '60', '提示词（tok/s）': '1,160' },
-        ],
-        note: '来源：README 中“How fast is it?”的表格，由项目方在 Ryzen 5 7600 搭配 64 GB 内存（RTX 5070）和 Ryzen 9 3900X 搭配 47 GB 内存（RX 9070 XT）上测得。README 还称，Strata 会完整读取一次聊天的第一条消息，速度约为每 30,000 个 token 一分钟，之后的消息几秒内即可开始。',
+  "**本文不引用速度数字：README 已不再列出速度表。** 项目在[社区基准测试](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)中汇总结果，PromptQuorum 未复现其中任何一项。",
+],
       },
       privacy: {
         id: 'privacy',
@@ -2624,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: '适合哪些人',
         items: [
-          '**拥有较新游戏电脑或大内存 Mac 的用户**，想使用一个超大的开源模型，又不想租用服务器。',
+          "**拥有较新游戏电脑或大内存 Mac**、想在不租服务器的情况下使用大型开源模型的人。",
           '**使用 Claude Code、Codex CLI 或 OpenCode 的开发者**，想要本地的 OpenAI 或 Anthropic 风格端点。',
           '**希望聊天内容留在自己电脑上的人**，依据项目方的安全说明。',
         ],
@@ -2635,8 +2573,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**实际质量与速度。** PromptQuorum 未运行 Strata，因此回答质量、速度数字以及与完整模型相当的说法均来自项目方。',
           '**隐私与下载核查。** 无遥测、可离线和更新签名的说法，未与代码或网络流量对照核实。',
-          '**成熟度。** 代码仓库始于 2026 年 9 月 24 日，2026 年 10 月 23 日显示有 697 个未解决的 issue；Mac 和 Intel Arc 的支持路径是 0.2.2 新增的，项目方列出的已测试机器很少。',
-          '**模型选择。** 所查页面介绍的是同一个模型的多种规格，外加几个点名的替代模型，而不是通用的模型库。',
+          "**成熟度。** 仓库建于 2026年9月24日，2026年12月24日时有 2,023 个未关闭 issue；NVIDIA、AMD、Intel Arc 和 Mac 的支持程度不同。",
+          "**模型选择。** README 列出的是项目自己的模型系列和模型包；请确认其中有你想用的模型。",
         ],
       },
       vsAlternatives: {
@@ -2645,8 +2583,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '竞品与替代方案',
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
-          { '应用': '[Ollama](/zh/power-local-llm/ollama-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费 / MIT', '主要区别': '一条命令即可安装，模型库庞大，不局限于单一模型' },
-          { '应用': '[llama.cpp](/zh/power-local-llm/llama-cpp-explained)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费 / MIT', '主要区别': '众多工具背后的 C++ 引擎，Strata 也使用了其中部分代码；以命令行为主' },
+          { '应用': '[Ollama](/zh/power-local-llm/ollama-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费 / MIT', '主要区别': "一条命令即可安装，通用模型库广泛" },
+          { '应用': '[llama.cpp](/zh/power-local-llm/llama-cpp-explained)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费 / MIT', '主要区别': "众多工具背后的通用 C++ 引擎；Strata 使用其模型准备脚本" },
           { '应用': '[KoboldCpp](/zh/power-local-llm/koboldcpp-review)', '平台': 'Windows、Linux、macOS', '价格 / 许可证': '免费 / AGPL 3.0', '主要区别': '轻量的 llama.cpp 封装，内置网页界面' },
           { '应用': '[Lucebox](/zh/power-local-llm/lucebox-review)', '平台': 'Linux', '价格 / 许可证': '免费 / Apache-2.0', '主要区别': '针对特定消费级 GPU 手工调优的内核和推测解码' },
         ],
@@ -2658,38 +2596,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Strata 没有显卡能用吗？',
-            a: 'README 称，CUDA、HIP 和 SYCL 引擎需要显卡才能启动，因此电脑必须配备受支持的显卡。Mac 引擎无需单独的显卡即可运行。',
+            a: "安装指南要求受支持的显卡或 Apple Silicon Mac，没有介绍仅用 CPU 的运行方式。",
           },
           {
             q: '能在 Claude Code 中使用 Strata 吗？',
-            a: '据 README，可以：通过 Anthropic 风格的 API，把 ANTHROPIC_BASE_URL 设置为本地地址即可。作答的模型是 Qwen3.8-Flash-Next，而不是 Claude 模型。',
+            a: "据 README 介绍，可以，通过兼容 Anthropic 的 API；`strata connect` 会显示配置方法。回答来自你加载的本地模型，而不是 Claude 模型。",
           },
           {
             q: '能从手机或另一台电脑访问吗？',
-            a: 'README 提到了 `strata launch --access lan`，默认会创建 API 密钥；`--no-api-key` 会跳过密钥并打印警告。',
+            a: "安全说明称，服务器默认只在本机监听；如果在 `strata launch` 中选择更大的访问范围，它会生成 API 密钥。",
           },
           {
             q: 'Windows 安装程序运行起来安全吗？',
-            a: 'README 称该安装程序尚未代码签名，并称终端安装程序会校验 SHA-256 哈希值。PromptQuorum 未核实这两项说法。',
+            a: "项目表示 Windows 安装包尚未做代码签名。一行安装命令会用同一版本提供的 SHA-256 进行校验。PromptQuorum 未核实这两点。",
           },
-          { q: "Strata 的最新版本是什么？", a: "GitHub 上的最新版本是 [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29)，发布于 2026年12月8日。核查日期：2026年12月11日。本评测所述版本之后的变化未包含在内。" },
+          { q: "Strata 的最新版本是什么？", a: "GitHub 上的最新版本是 [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42)，发布于 2026年12月24日。核对日期：2026年12月24日。" },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content:
-          '据其 README，Strata 是一款免费、采用 MIT 许可的应用和终端工具，让游戏电脑也能使用 1250 亿参数的开源模型，并通过 OpenAI 和 Anthropic 风格的 API 对外提供；本次核对前一周内发布了三个版本，在 Windows、Linux 和 Apple Silicon Mac 上可双击安装。不足之处是：所有关于速度、质量和隐私的说法都来自项目方，代码仓库只有大约一个月历史，Windows 安装程序未经代码签名，而且它围绕单一模型构建，而非一个模型库。它适合内存合计足够、想把该模型用于聊天或编程智能体的人；更看重多种模型和更长运行记录的读者，可对比 [Ollama](/zh/power-local-llm/ollama-review) 或 [llama.cpp](/zh/power-local-llm/llama-cpp-explained)。',
+          "Strata 是一款免费、采用 MIT 许可证的应用和终端工具。据其 README，它能让大型开源模型在你自己的电脑上使用，并通过兼容 OpenAI 和 Anthropic 的 API 提供服务。它更新非常频繁，并列出多个模型系列。但有关速度、质量和隐私的说法均来自项目方，仓库只有三个月历史，Windows 安装包未签名，支持情况也因显卡而异。它适合愿意跟进快速变化项目的人；看重长期积累的读者可以比较 [Ollama](/zh/power-local-llm/ollama-review) 或 [llama.cpp](/zh/power-local-llm/llama-cpp-explained)。",
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[GitHub 上的 Strata](https://github.com/Niko1221/Strata)：README、MIT 许可证、配置要求、安装方式、速度表和致谢，核对于 2026 年 10 月 23 日。',
-          '[Strata v0.2.2 版本](https://github.com/Niko1221/Strata/releases/tag/v0.2.2)：发布日期、发布说明和安装文件列表。',
-          '[Strata 安全说明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)和 [Mac 指南](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md)：数据处理、对外连接和 Mac 限制。',
-          '[Hugging Face 上的 Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)：README 所链接的模型页面。',
-        ],
+  "[GitHub 上的 Strata](https://github.com/Niko1221/Strata) — README、MIT 许可证、模型与支持的硬件，2026年12月24日查阅。",
+  "[Strata v0.2.42 版本](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — 发布日期和安装文件。",
+  "[安装指南](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)和[模型指南](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — 系统要求与内存数字。",
+  "[安全说明](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)和 [Mac 指南](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — 数据处理、代理权限和 Mac 限制。",
+],
       },
       relatedReading: {
         id: 'related-reading',
@@ -2710,18 +2648,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ko.webp',
     title: 'Strata 리뷰: 게이밍 PC에서 125B 파라미터 오픈 모델 실행',
-    seoTitle: 'Strata 리뷰: 게이밍 PC에서 125B 모델 실행',
+    seoTitle: "Strata 설치 전 확인: Windows 앱은 서명이 없습니다",
     intro:
-      'Strata는 MIT 라이선스의 엔진, 데스크톱 앱, Terminal 도구로, README에 따르면 그래픽 메모리, RAM, SSD가 작업을 나누어 맡는 방식으로 1,250억 파라미터 오픈 모델인 Qwen3.8-Flash-Next를 게이밍 PC에서 실행합니다. 이 리뷰는 2026년 10월 23일에 확인한 프로젝트의 README, 안전 안내, v0.2.2 릴리스 페이지를 기준으로 합니다.',
+      "Strata는 MIT 라이선스의 엔진, 데스크톱 앱, 터미널 도구입니다. 그래픽 메모리, RAM, SSD에 작업을 나눠 대형 오픈 모델을 내 컴퓨터에서 실행합니다. 이 리뷰는 2026년 12월 24일에 확인한 프로젝트의 README, 설치·모델·안전 가이드와 v0.2.42 릴리스를 바탕으로 합니다.",
     metaDescription:
-      'Strata 리뷰: 게이밍 PC에서 125B 오픈 모델을 실행하는 무료 MIT 라이선스 앱. 요구 사양, 설치 파일, 로컬 API, 확인하지 못한 주장을 정리했습니다.',
+      "Strata의 Windows 설치 파일은 서명되지 않았고 채팅 에이전트는 묻지 않고 파일을 읽습니다. 설치 전 확인 사항, 모델별 메모리, 대안을 정리했습니다.",
     twitterDescription:
-      'Strata 리뷰: 게이밍 PC에서 125B 오픈 모델을 실행하고 OpenAI·Anthropic 방식 로컬 API를 제공하는 MIT 앱. 요구 사양, 주장, 남은 의문점을 정리했습니다.',
+      "Strata의 Windows 설치 파일은 서명되지 않았고 채팅 에이전트는 묻지 않고 파일을 읽습니다. 설치 전 확인 사항, 모델별 메모리, 대안을 정리했습니다.",
     audience:
       '게이밍 PC나 고용량 메모리 Mac을 가진 독자 가운데 Strata에 무엇이 필요한지, 비용은 얼마인지, 어떻게 설치하는지, 속도와 개인정보 보호에 관한 어떤 주장을 출처로 확인할 수 없는지 알고 싶은 분.',
     readTime: '9분 읽기',
@@ -2738,23 +2676,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata(0.2.2 버전, 2026년 10월 21일 출시)는 README에 따르면 1,250억 파라미터 오픈 모델 하나를 일반 게이밍 PC에서 실행하고 로컬 API로 다른 프로그램에 제공하는 무료 MIT 라이선스 앱이자 Terminal 도구입니다.** 이 리뷰의 속도, 품질, 개인정보 보호에 관한 모든 설명은 프로젝트 측에서 나온 것이며, PromptQuorum은 설치하거나 테스트하지 않았습니다.',
+      "**Strata(버전 0.2.42, 2026년 12월 24일 출시)는 대형 오픈 모델을 내 컴퓨터에서 실행하고 로컬 API로 다른 프로그램에 제공하는 MIT 라이선스의 무료 앱이자 터미널 도구입니다.** 속도, 품질, 개인정보에 관한 내용은 모두 프로젝트 측 설명이며, PromptQuorum은 설치하거나 테스트하지 않았습니다.",
     quickAnswerTop: {
       ko: {
         question: 'Strata를 실행하려면 무엇이 필요한가요?',
         answer:
-          'README에 따르면 RAM과 그래픽 메모리를 합쳐 최소 32 GB, 여유 디스크 약 80 GB, 지원되는 그래픽카드 또는 Apple Silicon Mac이 필요합니다. 앱 자체는 무료입니다.',
+          "지원되는 그래픽 카드 또는 macOS 15 이상의 Apple Silicon Mac이 필요합니다. 필요한 메모리와 디스크 용량은 선택한 모델에 따라 다릅니다. 앱 자체는 무료입니다.",
         bullets: [
-          'NVIDIA RTX 20~50 시리즈, AMD Radeon RX 6800 이상, Intel Arc, Apple Silicon Mac을 지원합니다.',
-          'Claude Code, Codex CLI, OpenCode 같은 도구를 위해 OpenAI 호환 API와 Anthropic 호환 API를 제공합니다.',
-          '이미지를 읽을 수 있으며, 이를 지원하는 모델에서는 이미지 리더가 기본으로 켜져 있습니다.',
-          '더블클릭으로 설치하는 앱이나 한 줄짜리 Terminal 명령으로 설치합니다.',
-        ],
-        updatedDate: '2026-10',
+  "NVIDIA, AMD, Intel Arc, Apple Silicon, DGX Spark를 지원하며 플랫폼별 제한이 있습니다.",
+  "Claude Code, Codex CLI, OpenCode 같은 도구를 위한 OpenAI 호환 및 Anthropic 호환 API를 제공합니다.",
+  "작은 모델 팩부터 아주 큰 팩까지 여러 모델 계열을 제공합니다.",
+  "운영체제별 앱 파일 하나 또는 터미널 명령 한 줄로 설치합니다.",
+],
+        updatedDate: "2026-12",
       },
     },
     toc: [
-      { label: '빠른 답변', anchor: 'quick-answer' },
+      { label: '빠른 답변', anchor: 'quick-answer' }, { label: "Strata를 설치하기 전에", anchor: 'before-you-install' },
       { label: 'Strata란?', anchor: 'what-is-strata' },
       { label: '입수 방법', anchor: 'get-it' },
       { label: '필요한 사양', anchor: 'requirements' },
@@ -2780,7 +2718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Strata는 1,250억 파라미터 오픈 모델 하나를 게이밍 PC에서 실행하는 MIT 라이선스의 엔진 겸 데스크톱 앱입니다.',
+            text: "Strata는 대형 오픈 모델을 내 컴퓨터에서 실행하는 MIT 라이선스의 엔진 겸 데스크톱 앱입니다.",
           },
           {
             type: 'plain-terms',
@@ -2788,11 +2726,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지보수: 저장소는 2026년 9월 24일에 만들어졌고 0.2.0-beta, 0.2.1, 0.2.2 버전이 2026년 10월 19일부터 21일 사이에 나왔습니다. 활발하지만 생긴 지 한 달밖에 되지 않았으며, 방치 프로젝트 경고는 해당되지 않습니다.',
+          "유지보수: 저장소는 2026년 9월 24일에 만들어졌고 0.2.42 버전은 2026년 12월 24일에 출시되었습니다. 매우 활발하지만 3개월밖에 되지 않은 프로젝트이며, 방치 프로젝트 경고는 해당하지 않습니다.",
           '라이선스: Strata 자체는 MIT이며, 각 모델 파일에는 자체 라이선스가 있습니다.',
           '비용: 무료이며 계정이 필요 없고, 후원은 자발적입니다.',
           '설치 프로그램: README에 따르면 Windows 설치 프로그램은 아직 코드 서명이 되어 있지 않습니다.',
-          '근거: 2026년 10월 23일에 읽은 README, 안전 안내, 릴리스 페이지이며 직접 테스트는 하지 않았습니다.',
+          "근거: 2026년 12월 24일에 확인한 README, 프로젝트 가이드, 릴리스 페이지이며 직접 테스트하지 않았습니다.",
         ],
         callouts: [
           {
@@ -2801,60 +2739,55 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Strata를 설치하기 전에","content":"**Strata의 채팅은 파일을 다루는 에이전트를 거치므로 첫 채팅 전에 권한 모드를 확인하십시오.**","items":["빠른 설치만으로는 알 수 없는 점: [안전 안내](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)에 따르면 기본값인 Manual 모드는 파일 읽기와 조회 전용 명령을 묻지 않고 실행하며, 채팅 폴더가 에이전트의 접근 범위를 제한하지 않습니다.","알려진 제한: [설치 가이드](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)에 따르면 macOS 15에서는 Qwen 엔진의 프롬프트 읽기가 훨씬 느리고, Intel Arc용 데스크톱 설치 파일은 없습니다.","주의: Windows 설치 파일은 코드 서명이 없고, 외부 서비스용으로 저장한 API 키는 암호화되지 않으며, 안내에 따르면 외부 보안 감사를 받은 적이 없습니다.","대안: [Ollama](/ko/power-local-llm/ollama-review), [KoboldCpp](/ko/power-local-llm/koboldcpp-review), [llama.cpp](/ko/power-local-llm/llama-cpp-explained).","이 페이지가 더하는 것: 모델 계열별 메모리 수치, 플랫폼별 제한, 권한 관련 사실을 한곳에 모았습니다."],"note":"2026년 12월 24일에 확인했습니다. PromptQuorum은 Strata를 설치하거나 테스트하지 않았습니다."},
       overview: {
         id: 'what-is-strata',
         title: 'Strata란?',
         content: [
-          '**Strata는 모델 하나, 곧 Qwen3.8-Flash-Next를 중심으로 만든 추론 엔진, 데스크톱 앱, Terminal 클라이언트이며, README는 이 모델을 보통은 서버가 필요한 1,250억 파라미터 모델로 설명합니다.** Qwen 팀이 [Hugging Face](https://huggingface.co/Qwen/Qwen3.8-Flash-Next)에 모델을 공개했고, GitHub 계정 Niko1221로 공개된 Strata가 이를 일반 소비자용 하드웨어에서 실행합니다.',
-          'README는 이 방식을 도서관에 비유해 설명합니다. 모델은 24,576명의 작은 전문가("experts") 팀이고 단어 하나를 만드는 데는 그중 10명만 필요합니다. 그래픽카드는 가장 자주 쓰이는 전문가를 담고, RAM은 전체를 담으며, SSD는 29 GB 조회 테이블을 담습니다. 작은 보조 모델이 다음 몇 단어를 미리 추측하고 큰 모델이 이를 한 번에 검증하는데, 프로젝트는 이렇게 하면 같은 답을 1.6배에서 1.8배 빠르게 얻는다고 밝힙니다. 엔진은 [llama.cpp](https://github.com/ggml-org/llama.cpp)의 일부를 사용하며, 코드는 [Niko1221/Strata](https://github.com/Niko1221/Strata)에 있습니다.',
-        ],
+  "**Strata는 대형 오픈 모델을 로컬에서 실행하기 위한 추론 엔진, 데스크톱 앱, 터미널 클라이언트입니다.** GitHub 계정 Niko1221에서 공개하며 Qwen, DeepSeek, Mistral, Meta 모델 등 여러 모델 계열을 제공합니다.",
+  "README에 따르면 하나의 모델 팩이 필요에 따라 각 부분을 그래픽 카드, RAM, SSD에 배치하므로 모델이 그래픽 메모리보다 클 수 있습니다. 작동 방식은 [How it works](https://github.com/Niko1221/Strata/blob/main/docs/HOW_IT_WORKS.md)에 설명되어 있고 코드는 [Niko1221/Strata](https://github.com/Niko1221/Strata)에 있습니다.",
+],
       },
       getIt: {
         id: 'get-it',
         title: '입수 방법',
         content: [
-          '**Strata는 GitHub의 Releases 페이지에서 내려받으며, 시스템과 그래픽카드별로 설치 파일이 따로 있습니다.**',
-        ],
+  "**Strata는 GitHub의 Releases 페이지에서 내려받으며, 앱 설치 파일은 운영체제마다 하나입니다.**",
+],
         columns: ['시스템과 그래픽카드', '다운로드'],
         rows: [
-          { '시스템과 그래픽카드': 'Windows, NVIDIA(드라이버 580+)', '다운로드': '[windows-cuda13.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda13.exe)' },
-          { '시스템과 그래픽카드': 'Windows, 이전 NVIDIA 또는 드라이버', '다운로드': '[windows-cuda12.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-cuda12.exe)' },
-          { '시스템과 그래픽카드': 'Windows, AMD RX 9000 / R9700', '다운로드': '[windows-hip.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip.exe)' },
-          { '시스템과 그래픽카드': 'Windows, AMD RX 7000 / Strix Halo', '다운로드': '[windows-hip-rdna3.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-windows-hip-rdna3.exe)' },
-          { '시스템과 그래픽카드': 'Linux, NVIDIA(드라이버 580+)', '다운로드': '[linux-nvidia-cuda13.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda13.AppImage)' },
-          { '시스템과 그래픽카드': 'Linux, 이전 NVIDIA 또는 드라이버', '다운로드': '[linux-nvidia-cuda12.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-nvidia-cuda12.AppImage)' },
-          { '시스템과 그래픽카드': 'Linux, AMD RX 9000 / R9700', '다운로드': '[linux-amd-rx9070.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx9070.AppImage)' },
-          { '시스템과 그래픽카드': 'Linux, AMD RX 7000', '다운로드': '[linux-amd-rx7900.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-rx7900.AppImage)' },
-          { '시스템과 그래픽카드': 'Linux, Strix Halo', '다운로드': '[linux-amd-strixhalo.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-linux-amd-strixhalo.AppImage)' },
-          { '시스템과 그래픽카드': 'Mac, Apple Silicon(macOS 15+)', '다운로드': '[mac.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.2/Strata-0.2.2-mac.dmg)' },
-          { '시스템과 그래픽카드': 'Terminal, Linux 및 Mac', '다운로드': '[install.sh](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.sh)(README의 한 줄 명령)' },
-          { '시스템과 그래픽카드': 'Terminal, Windows', '다운로드': '[install.ps1](https://github.com/Niko1221/Strata/releases/download/v0.2.2/install.ps1)(README의 한 줄 명령)' },
-          { '시스템과 그래픽카드': '소스 코드', '다운로드': '[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)' },
-          { '시스템과 그래픽카드': '안전 및 개인정보 안내', '다운로드': '[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)' },
-        ],
-        note: '검토한 버전: 0.2.2(엔진 0.1.47). GitHub 릴리스 페이지에 따르면 2026년 10월 21일에 공개되었으며, 확인 시점의 최신 업스트림 업데이트입니다. 별도의 제품 웹사이트는 찾지 못했습니다. 저장소의 홈페이지 항목과 관리자의 프로필 링크가 비어 있고, 웹 검색에서도 저장소와 제3자 글만 나왔습니다. README에 따르면 Windows 설치 프로그램은 코드 서명이 되어 있지 않아 Windows에서 「Windows protected your PC」 경고가 표시될 수 있으며, Linux AppImage에는 FUSE 2가 필요합니다. RX 6000 카드에는 전용 설치 파일이 없고, README는 해당 엔진을 실제 RX 6000 카드에서 아직 테스트하지 않았다고 밝힙니다.',
+  { "시스템과 그래픽카드": "Windows (x64)", "다운로드": "[Strata-0.2.42-windows-x64-setup.exe](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-windows-x64-setup.exe)" },
+  { "시스템과 그래픽카드": "Linux (x86-64)", "다운로드": "[Strata-0.2.42-linux-x86_64.AppImage](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-linux-x86_64.AppImage)" },
+  { "시스템과 그래픽카드": "Mac, Apple Silicon(macOS 15+)", "다운로드": "[Strata-0.2.42-macos-arm64.dmg](https://github.com/Niko1221/Strata/releases/download/v0.2.42/Strata-0.2.42-macos-arm64.dmg)" },
+  { "시스템과 그래픽카드": "Terminal, Linux 및 Mac", "다운로드": "[install.sh](https://github.com/Niko1221/Strata/releases/latest/download/install.sh)(README의 한 줄 명령)" },
+  { "시스템과 그래픽카드": "Terminal, Windows", "다운로드": "[install.ps1](https://github.com/Niko1221/Strata/releases/latest/download/install.ps1)(README의 한 줄 명령)" },
+  { "시스템과 그래픽카드": "소스 코드", "다운로드": "[github.com/Niko1221/Strata](https://github.com/Niko1221/Strata)" },
+  { "시스템과 그래픽카드": "안전 및 개인정보 안내", "다운로드": "[docs/SAFETY.md](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)" },
+],
+        note: "검토 버전: 0.2.42. GitHub 릴리스 페이지 기준 2026년 12월 24일 공개이며 확인 시점의 최신 업데이트입니다. Windows와 Linux에서는 앱이 첫 실행 때 그래픽 카드에 맞는 엔진을 내려받습니다. Windows 설치 파일은 코드 서명이 되어 있지 않아 \"Windows protected your PC\" 메시지가 표시됩니다.",
       },
       requirements: {
         id: 'requirements',
         title: '필요한 사양',
         content: [
-          '**Strata에는 RAM과 그래픽 메모리(VRAM)를 합쳐 최소 32 GB, 여유 디스크 약 80 GB, 최신 그래픽 드라이버, 그리고 Windows 10/11, Linux 또는 macOS 15 이상이 필요합니다.** Mac이나 Ryzen AI Max에서는 통합 메모리가 둘 모두로 계산됩니다.',
-        ],
+  "**Strata에는 지원되는 그래픽 카드 또는 Apple Silicon Mac이 필요하며, 메모리와 디스크 용량은 모델에 따라 다릅니다.** 사전 빌드 엔진을 쓰는 x86-64 프로세서는 AVX2, FMA, F16C도 지원해야 합니다.",
+],
         columns: ['컴퓨터', 'README 기준 지원'],
         rows: [
-          { '컴퓨터': 'NVIDIA', 'README 기준 지원': 'GeForce RTX 20, 30, 40, 50 시리즈, 12 GB 이상' },
-          { '컴퓨터': 'AMD', 'README 기준 지원': 'Radeon RX 6800 이상, Radeon AI PRO R9700, 12 GB 이상' },
-          { '컴퓨터': 'Intel', 'README 기준 지원': 'Arc 카드, 가장 작은 모델만 Arc A750(Linux)에서 테스트됨' },
-          { '컴퓨터': 'Apple Silicon', 'README 기준 지원': 'M1 이상, macOS 15 이상, Intel Mac은 실행 불가' },
-          { '컴퓨터': 'Ryzen AI Max (Strix Halo)', 'README 기준 지원': '통합 메모리 시스템, Windows와 Linux용 전용 설치 파일' },
-        ],
-        note: 'README에 따르면 같은 제조사의 카드 두세 장이 모델 하나를 나누어 맡을 수 있으며, Strata는 모델을 NVIDIA와 AMD 카드에 걸쳐 나누지 않습니다. 이전 세대 카드와 프로세서에 대해서는 저장소에 별도의 실험적 페이지가 있습니다.',
+  { "컴퓨터": "NVIDIA", "README 기준 지원": "GeForce RTX 20~50 시리즈. GTX 10, Tesla P40, V100은 별도 가이드가 있습니다" },
+  { "컴퓨터": "AMD", "README 기준 지원": "Radeon RX 6700~6900, RX 7600~7900, RX 9060·9070, AI PRO R9700" },
+  { "컴퓨터": "Intel", "README 기준 지원": "Arc B 시리즈와 Arc Pro B70. 설치 가이드에 따르면 Linux 터미널 전용입니다" },
+  { "컴퓨터": "Apple Silicon", "README 기준 지원": "M1 이상, macOS 15 이상. Intel Mac에서는 실행되지 않습니다" },
+  { "컴퓨터": "Ryzen AI Max (Strix Halo)", "README 기준 지원": "Windows와 Linux. 통합 메모리는 한 번만 계산합니다" },
+  { "컴퓨터": "NVIDIA DGX Spark", "README 기준 지원": "Linux ARM64, 터미널 전용(데스크톱 앱 없음)" },
+],
+        note: "지원 범위는 모델과 플랫폼마다 다릅니다. 큰 모델을 내려받기 전에 사용 중인 카드의 프로젝트 가이드를 확인하십시오.",
       },
       pricing: {
         id: 'pricing',
         title: '요금',
         content: [
-          '**Strata는 무료이며, README는 MIT 라이선스, 계정 없음, 클라우드 없음을 명시합니다.**',
+          '**Strata는 무료이며, README는 MIT 라이선스, 계정 불필요를 명시합니다.**',
         ],
         columns: ['항목', '비용(USD)'],
         rows: [
@@ -2862,18 +2795,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '모델 파일', '비용(USD)': '표기된 가격 없음, 자체 라이선스 적용' },
           { '항목': '프로젝트 후원', '비용(USD)': '선택 사항, [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: '2026년 10월 23일에 README에서 확인한 내용입니다. 스폰서는 관리자의 [GitHub 프로필](https://github.com/Niko1221)을 통해 연락해 달라고 안내합니다. 실제 비용은 모델 다운로드이며, README 기준 약 40~70 GB입니다.',
+        note: "2026년 12월 24일 README에서 확인했습니다. 실제 비용은 모델 다운로드에 드는 디스크 공간과 시간이며, 크기는 모델에 따라 약 10GB에서 100GB 이상입니다.",
       },
       gettingStarted: {
         id: 'getting-started',
         title: '시작하는 방법',
         content: [
-          '**아래 단계는 README의 「Option A: the Strata app」를 따른 것이며 PromptQuorum이 직접 실행하지는 않았습니다.**',
-        ],
+  "**아래 단계는 프로젝트의 설치 가이드를 따른 것이며 PromptQuorum은 실행하지 않았습니다.**",
+],
         numberedItems: [
           {
             title: '내 PC를 요구 사양과 비교',
-            whyItMatters: '다운로드하기 전에 메모리, 여유 디스크, 그래픽카드를 위 표와 비교해 확인합니다.',
+            whyItMatters: '그래픽 카드는 위 표로, 메모리와 디스크 공간은 원하는 모델 기준으로 확인합니다.',
           },
           {
             title: '내 시스템과 카드에 맞는 설치 파일 다운로드',
@@ -2881,11 +2814,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '설치하고 앱이 PC를 읽도록 하기',
-            whyItMatters: '첫 화면에서 PC에 맞는 모델을 추천하며, 설치를 누르면 됩니다. 모델 다운로드는 용량이 크고, 중단되면 멈춘 지점부터 이어집니다.',
+            whyItMatters: "Windows와 Linux에서는 앱이 먼저 그래픽 카드용 엔진을 안내합니다. 그다음 모델과 저장 폴더를 선택해 내려받습니다.",
           },
           {
             title: '첫 로딩이 끝날 때까지 기다리기',
-            whyItMatters: 'README에 따르면 모델이 RAM에 올라가는 동안 1~3분 정도 PC가 느려지거나 응답하지 않을 수 있으며, 처음이 가장 오래 걸립니다. 창을 닫지 마십시오.',
+            whyItMatters: "설치 가이드에 따르면 첫 실행은 큰 모델 파일을 확인하고 준비하느라 시간이 걸릴 수 있으며, 정해진 시작 시간은 없습니다.",
           },
           {
             title: '채팅하거나 다른 도구 연결',
@@ -2900,44 +2833,41 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**아래 항목은 모두 README나 프로젝트 문서에서 확인한 내용입니다.**',
         ],
         items: [
-          '**로컬 API.** 서버는 OpenAI 호환 API, 같은 포트의 Anthropic 방식 API, Codex CLI용 OpenAI Responses API를 제공하며, `strata connect`는 OpenCode, Codex CLI, Claude Code, oh-my-pi, pi, Hermes Agent, OpenClaw의 설정을 출력합니다.',
-          '**이미지.** 이미지를 읽을 수 있는 모델에서는 이미지 입력이 기본으로 켜져 있으며, 그래픽카드 메모리가 24 GB 미만이면 이미지 리더는 프로세서에서 실행됩니다.',
-          '**채팅 앱.** 앱에는 Chat, 모델·GPU·CPU·RAM을 보여 주는 Monitor, Models 페이지, Settings가 있으며, Manual 모드에서는 파일을 바꾸거나 명령을 실행하기 전에 채팅이 먼저 확인을 요청합니다.',
-          '**여러 카드.** 그래픽카드마다 Main, Helper, Off를 지정할 수 있고, 채팅별로 사고 수준(off, low, medium, high)을 고를 수 있습니다.',
-          '**MCP.** AI 도구가 MCP 서버를 통해 Strata를 설치, 시작, 중지할 수 있습니다.',
-          '**Terminal.** `strata launch`는 모델, 컨텍스트, 이미지, 접근 권한을 한 번에 하나씩 묻고, 플래그를 쓰면 스크립트와 AI 에이전트가 묻지 않고 실행할 수 있습니다.',
-        ],
+  "**로컬 API.** OpenAI 호환 및 Anthropic 호환 API를 제공하며, `strata connect`가 코딩 도구 설정 방법을 보여 줍니다.",
+  "**이미지.** 제공 모델 중 여러 개에 이미지를 읽는 비전 추가 파일이 있습니다.",
+  "**채팅 앱.** 채팅은 파일을 읽고 명령을 실행하며 웹을 검색할 수 있는 에이전트를 거칩니다. 기본값인 Manual 모드에서는 변경 작업에 승인이 필요합니다.",
+  "**여러 카드.** 프로젝트는 [멀티 GPU 구성](https://github.com/Niko1221/Strata/blob/main/docs/MULTI_GPU.md)을 안내합니다.",
+  "**터미널.** `strata launch`는 모델, 컨텍스트, 저장 폴더, 접근 범위를 묻고, `--plan`은 다운로드 전에 부족한 항목을 보여 줍니다.",
+],
       },
       modelSizes: {
         id: 'model-sizes',
         title: '메모리별 모델 크기',
         content: [
-          '**Strata는 모델 하나를 여러 압축 크기로 제공하며, README는 작은 크기가 더 빠르고 큰 크기가 조금 더 똑똑하다고 밝힙니다.**',
-        ],
-        columns: ['메모리(RAM + VRAM)', 'README 권장 크기'],
+  "**필요한 메모리는 모델이 결정합니다.** 아래는 README의 수치이며 자체 측정값이 아닙니다.",
+],
+        columns: [
+  "모델",
+  "프로젝트 기준 메모리",
+],
         rows: [
-          { '메모리(RAM + VRAM)': '32 GB', 'README 권장 크기': 'Gyro-S, 코드용은 Coder' },
-          { '메모리(RAM + VRAM)': '40 GB', 'README 권장 크기': 'Swift 1.5 IQ2_XS 또는 Gyro-M' },
-          { '메모리(RAM + VRAM)': '48 GB', 'README 권장 크기': 'IQ3_XXS: 더 느리지만 더 좋음' },
-          { '메모리(RAM + VRAM)': '64 GB', 'README 권장 크기': 'IQ3_S: 가장 느리지만 가장 좋음' },
-          { '메모리(RAM + VRAM)': '96 GB 이상', 'README 권장 크기': 'Unsloth UD-IQ4_XS부터 Q8_0까지' },
-        ],
-        note: 'README는 RAM과 VRAM을 합한 값에서 시스템이 따로 확보하는 5 GB를 뺀 값을 기준으로 합니다. Gyro-S는 58.5 GB 다운로드에 그 메모리 27.6 GB가 필요하며, README에 따르면 IQ2_XS보다 품질이 낮습니다. Gyro-M은 92 GB 다운로드에 35 GB가 필요합니다. README는 IQ3_S가 공개된 테스트에서 전체 모델과 동등하다고 밝히지만, PromptQuorum은 그 테스트를 확인하지 않았습니다.',
+  { "모델": "Qwen4-35B-A3B", "프로젝트 기준 메모리": "6GB 카드 또는 16GB Mac에서 시작. 팩 11.49~28.08GB" },
+  { "모델": "Mistral 5 NemoChonk Nano", "프로젝트 기준 메모리": "8GB 카드에서 시작. 팩 35.53 또는 47.22GiB" },
+  { "모델": "Meta Muse-Glimmer 1.5 30B", "프로젝트 기준 메모리": "11~32GB 카드에 적합하며 더 작은 카드는 RAM도 사용합니다" },
+  { "모델": "DeepSeek-V4.1-Flash", "프로젝트 기준 메모리": "12GB 이상 카드. 팩 96.71GiB부터" },
+  { "모델": "Qwen3.8-Flash-Next", "프로젝트 기준 메모리": "RAM과 VRAM 합계 37.6~54.8GB(ISTA-DASLab 크기)" },
+  { "모델": "Tencent Hy4-Flash", "프로젝트 기준 메모리": "RAM 64~128GB와 8~16GB 카드" },
+  { "모델": "Ling 3.2 Air", "프로젝트 기준 메모리": "RAM 96GB 이상 또는 통합 메모리 128GB" },
+  { "모델": "Inkling 2 Mini", "프로젝트 기준 메모리": "4GB 카드로 시작 가능. 팩 약 10~19GB" },
+],
+        note: "카드 용량은 README의 \"시작 가능\" 또는 \"적합\" 표기이며 메모리가 많을수록 빠릅니다. Qwen3.8-Flash-Next 수치는 [모델 가이드](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md)에서 가져왔고, 가이드에는 알맞은 카드와 약 32GB RAM으로 쓰는 코딩용 버전도 있습니다.",
       },
       speed: {
         id: 'speed',
         title: '속도: 프로젝트가 제시한 수치',
         content: [
-          '**README는 RTX 5070에서 가장 빠른 크기가 초당 토큰 94개, IQ3_S가 53개라고 밝히며, PromptQuorum은 어떤 수치도 재현하지 않았습니다.** 토큰 하나는 단어의 약 4분의 3입니다.',
-        ],
-        columns: ['크기와 카드', '응답(tok/s)', '프롬프트(tok/s)'],
-        rows: [
-          { '크기와 카드': 'Q2_0, RTX 5070 (12 GB)', '응답(tok/s)': '94', '프롬프트(tok/s)': '2,650' },
-          { '크기와 카드': 'IQ3_S, RTX 5070 (12 GB)', '응답(tok/s)': '53', '프롬프트(tok/s)': '1,620' },
-          { '크기와 카드': 'Coder, RTX 5070 (12 GB)', '응답(tok/s)': '55', '프롬프트(tok/s)': '2,180' },
-          { '크기와 카드': 'Q2_0, RX 9070 XT (16 GB)', '응답(tok/s)': '60', '프롬프트(tok/s)': '1,160' },
-        ],
-        note: '출처: README의 「How fast is it?」 표이며, 프로젝트가 Ryzen 5 7600과 RAM 64 GB(RTX 5070), Ryzen 9 3900X와 RAM 47 GB(RX 9070 XT)에서 측정한 값입니다. README는 또한 Strata가 채팅의 첫 메시지를 전부 읽는 데 토큰 30,000개당 약 1분이 걸리고 이후 메시지는 몇 초 만에 시작된다고 덧붙입니다.',
+  "**속도 수치는 싣지 않습니다. README에서 속도 표가 사라졌기 때문입니다.** 프로젝트는 결과를 [커뮤니티 벤치마크](https://github.com/Niko1221/Strata/blob/main/docs/COMMUNITY_BENCHMARKS.md)에 모으며, PromptQuorum은 어느 것도 재현하지 않았습니다.",
+],
       },
       privacy: {
         id: 'privacy',
@@ -2957,7 +2887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-use',
         title: '이런 분께 적합합니다',
         items: [
-          '**최신 게이밍 PC나 고용량 메모리 Mac을 가진 분.** 서버를 빌리지 않고 매우 큰 오픈 모델 하나를 쓰고 싶은 경우입니다.',
+          "**최신 게이밍 PC나 메모리가 큰 Mac을 가지고** 서버를 빌리지 않고 대형 오픈 모델을 쓰려는 사람.",
           '**Claude Code, Codex CLI, OpenCode를 쓰는 개발자.** 로컬 OpenAI 방식 또는 Anthropic 방식 엔드포인트가 필요한 경우입니다.',
           '**채팅을 내 컴퓨터에 보관하고 싶은 분.** 프로젝트의 안전 안내에 따른 설명입니다.',
         ],
@@ -2968,8 +2898,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**실사용 품질과 속도.** PromptQuorum은 Strata를 실행하지 않았으므로 답변 품질, 속도 수치, 전체 모델과 동등하다는 주장은 모두 프로젝트 측의 설명입니다.',
           '**개인정보 보호와 다운로드 검증.** 원격 측정 없음, 오프라인 실행, 서명된 업데이트라는 설명은 코드나 네트워크 트래픽과 대조하지 않았습니다.',
-          '**성숙도.** 저장소는 2026년 9월 24일에 만들어졌고 2026년 10월 23일 기준 열린 이슈가 697건이었습니다. Mac과 Intel Arc 경로는 0.2.2에서 새로 추가되었으며, 프로젝트가 밝힌 테스트 완료 기기도 많지 않습니다.',
-          '**모델 선택.** 확인한 페이지는 크기가 여러 가지인 모델 하나와 이름이 언급된 몇 가지 대안만 설명할 뿐, 범용 모델 라이브러리가 아닙니다.',
+          "**성숙도.** 저장소는 2026년 9월 24일에 만들어졌고 2026년 12월 24일 기준 열린 이슈가 2,023개였습니다. NVIDIA, AMD, Intel Arc, Mac의 지원 수준이 서로 다릅니다.",
+          "**모델 선택.** README는 자체 모델 계열과 팩 목록을 제공합니다. 원하는 모델이 있는지 확인하십시오.",
         ],
       },
       vsAlternatives: {
@@ -2978,8 +2908,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '경쟁 제품과 대안',
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이'],
         rows: [
-          { '앱': '[Ollama](/ko/power-local-llm/ollama-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / MIT', '핵심 차이': '명령 한 줄로 설치하고 모델 라이브러리가 방대하며 특정 모델에 묶여 있지 않음' },
-          { '앱': '[llama.cpp](/ko/power-local-llm/llama-cpp-explained)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / MIT', '핵심 차이': 'Strata의 일부를 포함해 많은 도구의 기반이 되는 C++ 엔진으로, 명령줄 중심' },
+          { '앱': '[Ollama](/ko/power-local-llm/ollama-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / MIT', '핵심 차이': "명령 한 줄로 설치하고 범용 모델 라이브러리가 넓음" },
+          { '앱': '[llama.cpp](/ko/power-local-llm/llama-cpp-explained)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / MIT', '핵심 차이': "많은 도구의 기반인 범용 C++ 엔진. Strata는 모델 준비 스크립트를 사용" },
           { '앱': '[KoboldCpp](/ko/power-local-llm/koboldcpp-review)', '플랫폼': 'Windows, Linux, macOS', '가격 / 라이선스': '무료 / AGPL 3.0', '핵심 차이': '웹 UI를 내장한 가벼운 llama.cpp 래퍼' },
           { '앱': '[Lucebox](/ko/power-local-llm/lucebox-review)', '플랫폼': 'Linux', '가격 / 라이선스': '무료 / Apache-2.0', '핵심 차이': '특정 소비자용 GPU를 위해 직접 튜닝한 커널과 추측 디코딩' },
         ],
@@ -2991,38 +2921,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Strata는 그래픽카드 없이도 작동하나요?',
-            a: 'README에 따르면 CUDA, HIP, SYCL 엔진은 시작하는 데 그래픽카드가 필요하므로 PC에 지원되는 카드가 있어야 합니다. Mac 엔진은 별도의 카드 없이 실행할 수 있습니다.',
+            a: "설치 가이드는 지원되는 그래픽 카드 또는 Apple Silicon Mac을 요구하며, CPU만으로 쓰는 구성은 설명하지 않습니다.",
           },
           {
             q: 'Strata를 Claude Code와 함께 쓸 수 있나요?',
-            a: 'README에 따르면 가능하며, ANTHROPIC_BASE_URL을 로컬 주소로 설정해 Anthropic 방식 API로 연결합니다. 답변하는 모델은 Claude 모델이 아니라 Qwen3.8-Flash-Next입니다.',
+            a: "README에 따르면 Anthropic 호환 API로 사용할 수 있으며 `strata connect`가 설정을 보여 줍니다. 답변은 Claude 모델이 아니라 불러온 로컬 모델이 생성합니다.",
           },
           {
             q: '휴대폰이나 다른 PC에서 접속할 수 있나요?',
-            a: 'README는 `strata launch --access lan`을 안내하며, 이 명령은 기본으로 API 키를 만듭니다. `--no-api-key`는 키를 생략하고 경고를 출력합니다.',
+            a: "안전 안내에 따르면 서버는 기본적으로 내 PC에서만 접속을 받습니다. `strata launch`에서 접근 범위를 넓히면 API 키를 만듭니다.",
           },
           {
             q: 'Windows 설치 프로그램을 실행해도 안전한가요?',
-            a: 'README에 따르면 아직 코드 서명이 되어 있지 않으며, Terminal 설치 프로그램은 SHA-256 해시를 확인합니다. PromptQuorum은 두 설명 모두 검증하지 않았습니다.',
+            a: "프로젝트는 Windows 설치 파일이 아직 코드 서명되지 않았다고 밝힙니다. 한 줄 설치는 같은 릴리스의 SHA-256 해시를 확인합니다. PromptQuorum은 두 가지 모두 검증하지 않았습니다.",
           },
-          { q: "Strata의 최신 버전은 무엇인가요?", a: "GitHub의 최신 릴리스는 2026년 12월 8일에 공개된 [v0.2.29](https://github.com/Niko1221/Strata/releases/tag/v0.2.29)입니다. 2026년 12월 11일에 확인했습니다. 이 리뷰에서 다룬 버전 이후의 변경 사항은 반영되지 않았습니다." },
+          { q: "Strata의 최신 버전은 무엇인가요?", a: "GitHub의 최신 버전은 2026년 12월 24일에 공개된 [v0.2.42](https://github.com/Niko1221/Strata/releases/tag/v0.2.42)입니다. 2026년 12월 24일에 확인했습니다." },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content:
-          'Strata는 README에 따르면 1,250억 파라미터 오픈 모델을 게이밍 PC에서 쓸 수 있게 하고 OpenAI 방식과 Anthropic 방식 API로 제공하는 무료 MIT 라이선스 앱이자 Terminal 도구이며, 이번 확인 직전 한 주에 세 번 릴리스되었고 Windows, Linux, Apple Silicon Mac에서 더블클릭으로 설치됩니다. 반면 속도, 품질, 개인정보 보호에 관한 모든 설명은 프로젝트 측에서 나온 것이고, 저장소는 생긴 지 약 한 달이며, Windows 설치 프로그램은 코드 서명이 되어 있지 않고, 모델 라이브러리가 아니라 모델 하나를 중심으로 만들어졌습니다. 합산 메모리가 충분하고 채팅이나 코딩 에이전트에 그 모델을 쓰고 싶은 분께 적합하며, 다양한 모델과 더 긴 이력을 원한다면 [Ollama](/ko/power-local-llm/ollama-review)나 [llama.cpp](/ko/power-local-llm/llama-cpp-explained)와 비교해 볼 수 있습니다.',
+          "Strata는 README에 따르면 대형 오픈 모델을 내 컴퓨터에서 쓸 수 있게 하고 OpenAI·Anthropic 호환 API로 제공하는 MIT 라이선스의 무료 앱이자 터미널 도구입니다. 업데이트가 매우 잦고 여러 모델 계열을 제공합니다. 반면 속도, 품질, 개인정보에 관한 설명은 모두 프로젝트 측 주장이며, 저장소는 3개월 되었고, Windows 설치 파일은 서명되지 않았으며, 지원 범위는 그래픽 카드마다 다릅니다. 빠르게 바뀌는 프로젝트를 따라갈 수 있는 사람에게 맞습니다. 더 긴 이력을 원한다면 [Ollama](/ko/power-local-llm/ollama-review)나 [llama.cpp](/ko/power-local-llm/llama-cpp-explained)를 비교해 보십시오.",
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[GitHub의 Strata](https://github.com/Niko1221/Strata) — README, MIT 라이선스, 요구 사양, 설치 옵션, 속도 표, 크레딧. 2026년 10월 23일 확인.',
-          '[Strata v0.2.2 릴리스](https://github.com/Niko1221/Strata/releases/tag/v0.2.2) — 릴리스 날짜, 릴리스 노트, 설치 파일 목록.',
-          '[Strata 안전 안내](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)와 [Mac 가이드](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — 데이터 처리, 외부 연결, Mac 제한 사항.',
-          '[Hugging Face의 Qwen3.8-Flash-Next](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) — README가 링크한 모델 페이지.',
-        ],
+  "[GitHub의 Strata](https://github.com/Niko1221/Strata) — README, MIT 라이선스, 모델과 지원 하드웨어. 2026년 12월 24일 확인.",
+  "[Strata v0.2.42 릴리스](https://github.com/Niko1221/Strata/releases/tag/v0.2.42) — 출시일과 설치 파일.",
+  "[설치 가이드](https://github.com/Niko1221/Strata/blob/main/docs/INSTALL.md)와 [모델 가이드](https://github.com/Niko1221/Strata/blob/main/docs/MODELS.md) — 요구 사항과 메모리 수치.",
+  "[안전 안내](https://github.com/Niko1221/Strata/blob/main/docs/SAFETY.md)와 [Mac 가이드](https://github.com/Niko1221/Strata/blob/main/docs/MAC.md) — 데이터 처리, 에이전트 권한, Mac 제한.",
+],
       },
       relatedReading: {
         id: 'related-reading',

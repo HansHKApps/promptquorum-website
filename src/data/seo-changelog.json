@@ -141635,5 +141635,32 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "2585ece9-6070-4faa-93fb-ffeb94b1a5e7",
+    "slug": "/power-local-llm/strata-review",
+    "date": "2026-12-24T22:45:25.777Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Strata Review: Run a 125B Open Model on a Gaming PC",
+        "new": "Before You Install Strata: the Windows App Is Unsigned"
+      }
+    ],
+    "reason": "Title test (pair 1): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "strata llm",
+      "strata",
+      "strata desktop"
+    ],
+    "angle": "the chat agent reads files without asking",
+    "baseline": {
+      "position": 7.7,
+      "impressions": 31493,
+      "clicks": 99,
+      "ctr": 0.0031435557107928748,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]
