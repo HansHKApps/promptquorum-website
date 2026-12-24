@@ -1383,6 +1383,7 @@ const HUB_THEMES: Array<{
       'voiceink-review',
       'superwhisper-review',
       'vibe-transcribe-review',
+      'localtext2voice-review',
       'macparakeet-review',
       'dicta-actnow-review',
       'murmure-review',

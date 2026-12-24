@@ -5603,6 +5603,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localtext2voice-review",
+        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
+        "url": "/power-local-llm/localtext2voice-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-multimodal-pipeline-voice-vision-text",
         "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision and Text Offline",
         "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
@@ -5616,17 +5624,9 @@
         "url": "/power-local-llm/pyvideotrans-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "smartsub-review",
-        "title": "SmartSub Review: Subtitles, Translation and Dubbing",
-        "url": "/power-local-llm/smartsub-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Voz": {
@@ -5644,6 +5644,14 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "localtext2voice-review",
+        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
+        "url": "/power-local-llm/localtext2voice-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -5702,17 +5710,9 @@
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "amuse-review",
-        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
-        "url": "/power-local-llm/amuse-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 277,
+    "totalCount": 278,
     "capped": true
   },
   "Piper TTS": {
@@ -7580,7 +7580,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -18713,6 +18713,28 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "LocalText2Voice": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "localtext2voice-review",
+        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
+        "url": "/power-local-llm/localtext2voice-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "MacParakeet": {

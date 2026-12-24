@@ -2164,6 +2164,11 @@
     "urlSlug": "vibe-transcribe-review",
     "url": "/power-local-llm/vibe-transcribe-review"
   },
+  "localtext2voice": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localtext2voice-review",
+    "url": "/power-local-llm/localtext2voice-review"
+  },
   "macparakeet": {
     "cluster": "power-local-llm",
     "urlSlug": "macparakeet-review",
