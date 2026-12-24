@@ -367,7 +367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/stableswarmui-review-hero-de.webp',
     title: 'SwarmUI-Rezension: Die Multi-GPU-Weboberfläche für Stable Diffusion',
-    seoTitle: "Vor der Installation: SwarmUI richtig absichern",
+    seoTitle: "Vor der Installation von SwarmUI: erst absichern",
     intro:
       'SwarmUI — früher StableSwarmUI genannt — ist eine kostenlose, quelloffene, modulare Weboberfläche für lokales Stable Diffusion, FLUX und andere Bild- und Videogenerierungsmodelle, die speziell dafür gebaut wurde, mehrere GPUs und mehrere Nutzer aus einer gemeinsamen Installation heraus anzusteuern. Es nutzt [ComfyUI](https://github.com/comfy-org/ComfyUI) als zugrunde liegende Inferenz-Engine: Statt ein konkurrierendes Bildgenerierungs-Backend von Grund auf neu zu bauen, umhüllt SwarmUI ComfyUI mit einem formularbasierten „Generate"-Tab für den Alltagsgebrauch und legt dabei den rohen ComfyUI-Node-Graph für Leser frei, die volle manuelle Kontrolle wollen. Diese Rezension erklärt, was SwarmUI heute tatsächlich ist (inklusive der ehrlichen Geschichte seiner Umbenennung und seines inzwischen vollständig unabhängigen Verhältnisses zu Stability AI), seine Multi-GPU- und Multi-User-Architektur, die Modellunterstützung, die Installation, die Lizenz und den Vergleich mit Single-User-Tools wie AUTOMATIC1111 und Fooocus.',
     metaDescription:
