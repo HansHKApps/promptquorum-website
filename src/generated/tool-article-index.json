@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "guaardvark-review",
         "title": "Guaardvark Review: Self-Hosted AI Studio for Chat, Agents and Local Media Generation",
         "url": "/power-local-llm/guaardvark-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/thunderai-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "utsuwa-review",
-        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
-        "url": "/power-local-llm/utsuwa-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 522,
+    "totalCount": 523,
     "capped": true
   },
   "llama.cpp": {
@@ -885,6 +885,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "utsuwa-review",
         "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
         "url": "/power-local-llm/utsuwa-review",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/best-local-models-tool-calling",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "laya-review",
-        "title": "Laya Review: Local-First AI Command Center for Work Notifications",
-        "url": "/power-local-llm/laya-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 249,
+    "totalCount": 250,
     "capped": true
   },
   "Atomic Chat": {
@@ -14405,6 +14405,20 @@
     "totalCount": 4,
     "capped": false
   },
+  "GameStringer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Humla": {
     "articles": [
       {
@@ -15791,6 +15805,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kuku-review",
         "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
         "url": "/power-local-llm/kuku-review",
@@ -15812,17 +15834,9 @@
         "url": "/power-local-llm/tero-subtitler-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "thunderai-review",
-        "title": "ThunderAI Review: A Thunderbird Add-on for AI Email Help with Cloud or Local Models",
-        "url": "/power-local-llm/thunderai-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 364,
+    "totalCount": 365,
     "capped": true
   },
   "Qdrant": {

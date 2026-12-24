@@ -1509,6 +1509,11 @@
     "urlSlug": "libretranslate-review",
     "url": "/power-local-llm/libretranslate-review"
   },
+  "gamestringer": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gamestringer-review",
+    "url": "/power-local-llm/gamestringer-review"
+  },
   "humla": {
     "cluster": "power-local-llm",
     "urlSlug": "humla-review",
