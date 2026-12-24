@@ -77,9 +77,9 @@ export interface USStateEntry {
 
 export const US_FEDERAL_CERTIFICATION: CertificationInfo = {
   standard: 'UL 3700',
-  available: false,
+  available: true,
   note:
-    'Standard published Dec 2025; certification program launched Jan 8 2026. As of 2026-11-20 the picture is mixed: Hoymiles HiFlow Pro (announced 2026-07-15) is marketed as UL 3700-compliant but InsideEVs/pv magazine USA report it is not UL-Solutions-certified, while APsystems states on its US page that the EZ1 is "CSA certified to UL 3700 standards" (vendor claim, not checked against a certification database). Attribute any "UL 3700-certified" statement to its source; do not state it as independently verified.',
+    'Standard published Dec 2025 (per Electrek and the ANSI webstore listing); certification program announced Jan 8 2026. Per pv magazine USA (2026-12-17), APsystems and Mango Power have received UL 3700 certifications for their microinverters, and Hoymiles says it holds the first system-level certification (vendor claim; certificate not seen). A CSA Group certificate copy dated 2026-07-15 lists the Hoymiles HiFlow Pro microinverter under UL 3700 (copy read, not CSA\'s own record). The number of kits on the market with a listing has not been counted. Attribute any "UL 3700-certified" statement to its source; do not state it as independently verified.',
 };
 
 export const CHINA_PV_EXPORT_POLICY = {
@@ -117,7 +117,7 @@ export const US_STATES: USStateEntry[] = [
     signedDate: '2025-03',
     effectiveDate: '2025-05-07',
     powerLimitW: 1200,
-    powerLimitNote: 'Cap per HB 340 as reported by press and trackers (Grist, Bright Saver); not independently re-checked against the enrolled text on 2026-10-19.',
+    powerLimitNote: 'Enrolled HB 340 text read 2026-12-24: 1,200W cap, effective May 7, 2025; certification by Underwriters Laboratories or an equivalent nationally recognized testing laboratory (UL 3700 is not named); no utility notification step. Grist and Bright Saver are press and tracker sources for the signing.',
     sourceUrls: ['https://grist.org/energy/utah-portable-plug-in-solar-law/', 'https://pluginsolarus.com/learn/state-legislation-roundup-2026'],
   },
   {
@@ -125,10 +125,10 @@ export const US_STATES: USStateEntry[] = [
     status: 'Signed',
     bill: 'LD 1730',
     signedDate: '2026-04-06',
-    effectiveDate: '2026-07',
+    effectiveDate: '2026-07-29',
     powerLimitW: 1200,
-    powerLimitNote: 'Two tiers: 420W or less may be self-installed; up to 1,200W needs a certified electrician (pv magazine USA). Non-emergency laws take effect 90 days after adjournment — pv magazine USA says on or after July 15, 2026; trackers give July 15 or July 29. Exact day not verified against the enacted text.',
-    sourceUrls: ['https://pv-magazine-usa.com/2026/04/16/maines-plug-in-solar-law-takes-effect-in-july-but-some-companies-are-already-selling-products-in-the-state/'],
+    powerLimitNote: 'Two tiers per Public Law Chapter 644 (text read 2026-12-24): up to 420W combined inverter output; above 420W up to 1,200W needs installation by an electrician licensed in Maine, a dedicated circuit with a single outlet and notice to the utility within 30 days. The chapter has no emergency clause; the Maine Legislature session summary (https://legislature.maine.gov/doc/12558) gives July 29, 2026 as the effective date for non-emergency second-session laws, and the Maine Senate release of that day says the same, while earlier press and trackers gave July 15.',
+    sourceUrls: ['https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132', 'https://legislature.maine.gov/doc/12558', 'https://pv-magazine-usa.com/2026/04/16/maines-plug-in-solar-law-takes-effect-in-july-but-some-companies-are-already-selling-products-in-the-state/'],
   },
   {
     state: 'Virginia',
@@ -217,13 +217,13 @@ export const US_STATES: USStateEntry[] = [
     signedDate: '2026-09-01',
     effectiveDate: '2027-03-01',
     powerLimitW: 1200,
-    powerLimitNote: 'Devices of 400W or less get a lighter installation/certification exemption tier. Explicitly preempts HOA/landlord bans (2nd state after Colorado) — "reasonable restrictions" on size/placement allowed with 14 days\' written notice + safety docs.',
-    sourceUrls: ['https://pv-magazine-usa.com/2026/09/01/new-jersey-legalizes-plug-in-solar-up-to-1200-w/', 'https://www.nj.gov/governor/news/2026/approved/20260901a.shtml'],
+    powerLimitNote: 'Reported (pv magazine, 2026-09-02): devices of 400W or less are exempt from the UL listing requirement and from NEC/state building-code compliance; larger systems up to 1,200W must be listed or certified under UL 3700. Electrek (2026-09-01) describes the certification requirement without a 400W carve-out and mentions 400W relief only for building and wiring code, so the reports differ; the chapter text was not opened and the Governor\'s release states neither. Landlord/HOA bans: pv magazine says landlords and HOAs are restricted from prohibiting; per Electrek a landlord is barred only if the tenant pays the unit\'s electric bill.',
+    sourceUrls: ['https://www.pv-magazine.com/2026/09/02/new-jersey-legalizes-plug-in-solar-up-to-1200-w/', 'https://electrek.co/2026/09/01/new-jersey-just-made-plug-in-solar-panels-legal/', 'https://www.nj.gov/governor/news/2026/approved/20260901a.shtml'],
   },
 ];
 
 export const US_STATE_COUNT_NOTE =
-  'State count moves monthly — New York status re-checked 2026-12-23 (vetoed December 19, 2026, Canary Media); state list re-checked 2026-11-27 against secondary trackers and press (individual signing/effective dates last checked 2026-10-19); originally verified 2026-10-19 (BSOL-12 next_refresh_due is +60 days, not the default 6-month semi_annual interval, for this reason). 10 states signed (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey, California — California SB 868 signed 2026-09-30); New York\'s SUNNY Act passed its legislature but was vetoed by Gov. Hochul on December 19, 2026 (fire safety concerns; her office said she will look for ways to advance the issue in 2027). In effect: Utah, Maine, Maryland, Colorado, Vermont, Connecticut. Signed but not yet in effect: Virginia (Jan 1 2027), California (Jan 1 2027), New Hampshire (Jan 1 2027), New Jersey (Mar 1 2027). Date disagreements between trackers remain for Virginia, Maryland and Maine — Colorado/Maryland dates were checked on the legislature bill pages, Connecticut via Environment America/Bright Saver; none of the exact dates were checked against enrolled bill text. Massachusetts H 5175 (energy bill with reported plug-in provisions) went to conference in July 2026; no enactment found as of 2026-11-27 (official bill page not reachable). DC: GRID Act passed a first Council vote, final vote pending (The Cooldown, 2026-11-16). Bright Saver headline on 2026-11-27: 11 passed, 2 active, 21 reintroduce in 2027, 16 not introduced.';
+  'State count moves monthly — New York status re-checked 2026-12-23 (vetoed December 19, 2026, Canary Media); state list re-checked 2026-11-27 against secondary trackers and press (individual signing/effective dates last checked 2026-10-19); originally verified 2026-10-19 (BSOL-12 next_refresh_due is +60 days, not the default 6-month semi_annual interval, for this reason). 10 states signed (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey, California — California SB 868 signed 2026-09-30); New York\'s SUNNY Act passed its legislature but was vetoed by Gov. Hochul on December 19, 2026 (fire safety concerns; her office said she will look for ways to advance the issue in 2027). In effect: Utah, Maine, Maryland, Colorado, Vermont, Connecticut. Signed but not yet in effect: Virginia (Jan 1 2027), California (Jan 1 2027), New Hampshire (Jan 1 2027), New Jersey (Mar 1 2027). Date disagreements between trackers remain for Virginia and Maryland — Colorado/Maryland dates were checked on the legislature bill pages, Connecticut via Environment America/Bright Saver; Maine\'s chapter text (Chapter 644) was read 2026-12-24 and its July 29, 2026 date comes from the Maine Legislature session summary (https://legislature.maine.gov/doc/12558; the Maine Senate release of that day says the same); Utah\'s enrolled HB 340 text (1,200W, effective May 7, 2025) was read 2026-12-24; New Jersey\'s March 1, 2027 date and 400W relief come from pv magazine (2026-09-02; Electrek, 2026-09-01, describes the UL requirement without a 400W carve-out) because the chapter text was not read; the other exact dates were not checked against enrolled bill text. Massachusetts H 5175 (energy bill with reported plug-in provisions) went to conference in July 2026; no enactment found as of 2026-11-27 (official bill page not reachable). DC: GRID Act passed a first Council vote, final vote pending (The Cooldown, 2026-11-16). Bright Saver headline on 2026-11-27: 11 passed, 2 active, 21 reintroduce in 2027, 16 not introduced.';
 
 // ─── PER-COUNTRY / PER-REGION DATA ─────────────────────────────────────────────
 

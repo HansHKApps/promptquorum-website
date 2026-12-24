@@ -140891,5 +140891,151 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "7edbb3df-244c-4cee-bb2f-629def36bbfa",
+    "slug": "balcony-solar-legal-us-states",
+    "date": "2026-12-24T06:50:49.001Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Which States Allow Plug-In Solar? Balcony Solar Guide (2026)",
+        "new": "Which States Allow Plug-In Solar? Balcony Solar (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York's was vetoed; Texas and Florida have none. Bills, caps, dates.",
+        "new": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York's was vetoed; none found in Texas or Florida. Bills, caps, dates by state."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk legal nach Bundesstaat: US-Leitfaden (2026)",
+        "new": "Balkonkraftwerk legal je Bundesstaat: US-Leitfaden (2026)"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "قانونية الطاقة الشمسية للشرفات حسب الولاية: دليل أمريكا (2026)",
+        "new": "قانونية الطاقة الشمسية للشرفات حسب الولاية: دليل (2026)"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "各州阳台光伏合法性:美国指南(2026年)",
+        "new": "美国各州阳台光伏合法性：插电式光伏指南（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏在你所在的州合法吗？美国已有10个州签署插电式光伏法律，纽约法案遭州长否决。法案编号、功率上限和生效日期一览。",
+        "new": "阳台光伏在你所在的州合法吗？美国已有10个州签署插电式光伏法律，纽约法案遭州长否决。法案编号、功率上限和生效日期一览，另附各州的现状与官方来源说明。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Solaire de balcon légal dans votre État ? 10 États américains ont signé des lois ; veto à New York. Numéros de projets, plafonds et dates.",
+        "new": "Solaire de balcon légal dans votre État ? 10 États américains ont signé des lois ; veto à New York. Numéros de projets, plafonds et dates par État."
+      }
+    ],
+    "reason": "Meta length fix to locale budgets (en/de/ar titles over, en/fr/zh descriptions under); small wording changes",
+    "queries": [
+      "balcony solar; balcony solar legislation; balcony solar states"
+    ],
+    "baseline": {
+      "position": 9.87,
+      "impressions": 858,
+      "clicks": 5,
+      "ctr": 0.005827505827505828,
+      "period": "2026-11-27..2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7f1800c7-ac53-4d70-91f9-b0b25ff00569",
+    "slug": "how-to-install-balcony-solar",
+    "date": "2026-12-24T06:50:49.191Z",
+    "fields": [
+      {
+        "field": "es.metaDescription",
+        "old": "Cómo instalar solar de balcón paso a paso, con las advertencias de seguridad eléctrica y lo que no debes hacer explicados antes de empezar.",
+        "new": "Cómo instalar solar de balcón paso a paso, con las advertencias de seguridad eléctrica y lo que no debes hacer explicados antes de empezar la instalación."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "如何安全安装阳台光伏:分步指南",
+        "new": "如何安全安装阳台光伏系统：分步指南与安全注意事项"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "如何分步安装阳台光伏系统,电气安全警告和禁止事项在开始前就已说明,而不是事后补充。",
+        "new": "如何分步安装阳台光伏系统，电气安全警告和禁止事项在开始前就已说明，而不是事后补充，帮助你在动手前先看清风险、选对插座并避开常见的错误做法和误区。"
+      }
+    ],
+    "reason": "Meta length fix to locale budgets (es description, zh title and description under)",
+    "queries": [
+      "balcony solar installation; can i install a balcony solar panel myself"
+    ],
+    "baseline": {
+      "position": 11.98,
+      "impressions": 117,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-27..2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c0186ee5-b996-46a3-ab36-dd194fbebda9",
+    "slug": "how-balcony-solar-became-legal-in-the-us",
+    "date": "2026-12-24T07:33:20.645Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Is balcony solar legal in Florida or Texas? Neither has a law. How Utah and nine other states legalized plug-in solar, plus UL 3700 and New York.",
+        "new": "Is balcony solar legal in Florida or Texas? No law found in either. How Utah and nine other states legalized plug-in solar, UL 3700 and New York."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ist ein Balkonkraftwerk in Florida oder Texas legal? Beide haben kein Gesetz. Wie Utah und neun Staaten Plug-in-Solar legalisierten, plus UL 3700.",
+        "new": "Ist ein Balkonkraftwerk in Florida oder Texas legal? Kein Gesetz gefunden. Wie Utah und neun Staaten Plug-in-Solar legalisierten, plus UL 3700."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Es legal el balcony solar en Florida o Texas? Ninguno tiene ley. Cómo Utah y nueve estados lo legalizaron, qué es UL 3700 y qué pasa en Nueva York.",
+        "new": "¿Es legal el balcony solar en Florida o Texas? No se halló ninguna ley. Cómo Utah y nueve estados lo legalizaron, qué es UL 3700 y qué pasa en Nueva York."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon est-il légal en Floride ou au Texas ? Aucune loi. Comment l'Utah et neuf États l'ont légalisé, et ce que signifie UL 3700.",
+        "new": "Le solaire de balcon est-il légal en Floride ou au Texas ? Aucune loi trouvée. Comment l'Utah et neuf États l'ont légalisé, et ce que signifie UL 3700."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda é legal na Flórida ou no Texas? Nenhum tem lei. Como Utah e nove estados a legalizaram, o que é UL 3700 e o caso de Nova York.",
+        "new": "A energia solar de varanda é legal na Flórida ou no Texas? Nenhuma lei encontrada. Como Utah e nove estados a legalizaram e o que é UL 3700."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل الطاقة الشمسية للشرفات قانونية في فلوريدا أو تكساس؟ لا قانون فيهما. كيف أجازتها يوتا وتسع ولايات، وماذا يعني UL 3700.",
+        "new": "هل الطاقة الشمسية للشرفات قانونية في فلوريدا أو تكساس؟ لم يُعثر على قانون في أيٍّ منهما. كيف أجازتها يوتا وتسع ولايات، وماذا يعني UL 3700."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "フロリダ州・テキサス州でバルコニーソーラーは合法？どちらも法律はありません。ユタ州と他の9州が合法化した経緯、UL 3700の意味、ニューヨーク州の状況を解説します。",
+        "new": "フロリダ州・テキサス州でバルコニーソーラーは合法？どちらも法律は見つかっていません。ユタ州と他の9州が合法化した経緯、UL 3700の意味、ニューヨーク州の状況を解説します。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "佛罗里达州和得克萨斯州的阳台光伏合法吗？两州均无专门立法。本文解析犹他州及另外9个州如何使其合法化、UL 3700的意义，以及纽约州的最新进展。",
+        "new": "佛罗里达州和得克萨斯州的阳台光伏合法吗？两州均未发现专门立法。本文解析犹他州及另外9个州如何使其合法化、UL 3700的意义，以及纽约州的最新进展。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "플로리다·텍사스에서 발코니 태양광은 합법일까요? 두 주 모두 법이 없습니다. 유타와 9개 주의 합법화 경위와 UL 3700의 의미.",
+        "new": "플로리다·텍사스에서 발코니 태양광은 합법일까요? 두 주 모두 법을 찾지 못했습니다. 유타와 9개 주의 합법화 경위와 UL 3700의 의미."
+      }
+    ],
+    "reason": "Florida/Texas meta wording hedged to sources read (risk fix); no ranking intent",
+    "queries": [
+      "balcony solar law us"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

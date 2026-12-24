@@ -14,13 +14,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Balcony solar is designed for self-installation, but "plug-in" doesn\'t mean "no risk." This guide covers the mounting and electrical steps in order, with the safety warnings placed where they matter — before you start, not buried at the end.',
     metaDescription: 'How to install balcony solar step by step, with the electrical safety warnings and the list of what not to do placed before you start, not at the end.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-24',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'First-time balcony solar buyers preparing to self-install their system',
     primaryTerm: 'how to install balcony solar',
     targetKeywords: ['how to install balcony solar', 'balcony solar installation steps', 'is balcony solar safe to install', 'balcony solar electrical safety'],
-    leadAnswerBlock: '**Installing balcony solar means mounting the panel securely, connecting it to the micro-inverter, and plugging the inverter into a dedicated wall outlet — but confirm legality and any registration requirement in your area before you buy, and never plug the system into an outlet shared with other high-draw devices or an extension cord/power strip.** The mounting is the easy part; the electrical connection is where mistakes carry real safety consequences.',
+    leadAnswerBlock: '**Installing balcony solar means mounting the panel securely, connecting it to the micro-inverter and plugging that into a dedicated wall outlet — never an extension cord or a shared outlet. Confirm legality and any registration requirement in your area before you buy.**',
     quickAnswerTop: {
       en: {
         question: 'Is it safe to install balcony solar yourself?',
@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Never open, modify, or attempt to repair the micro-inverter yourself',
           'If anything about the outlet, wiring, or mounting surface seems abnormal, stop and consult a licensed electrician',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -63,7 +63,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Before You Start',
         content: [
           '**Confirm two things before you buy anything: whether balcony solar is legal where you live, and whether any registration is required.** Both vary significantly by country and, in the US, by state — check the [legal status guide](/balcony-solar/is-balcony-solar-legal-country-guide) and the [registration how-to](/balcony-solar/how-to-register-balcony-solar) first, since installing before confirming either can mean undoing work later or running afoul of local rules.',
-          'Installation-side rules differ too. In Germany, a plug-in device must be entered in the Marktstammdatenregister within one month of commissioning; [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/) notes that missing the deadline is an administrative offence with fines of up to €50,000 under § 95 EnWG, and that an older meter that still runs backwards is tolerated only until the grid operator replaces it. In the US, state laws set their own certification and wattage tiers — Maine, for example, lets a homeowner or renter connect a single device of 420 W or less, while up to 1,200 W requires a certified electrician (pv magazine USA) — so read your own state\'s rule, not a general guide.',
+          'Installation-side rules differ too. In Germany, a plug-in device must be entered in the Marktstammdatenregister within one month of commissioning; [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/) notes that missing the deadline is an administrative offence with fines of up to €50,000 under § 95 EnWG, and that an older meter that still runs backwards is tolerated only until the grid operator replaces it. In the US, state laws set their own certification and wattage tiers — Maine, for example, allows up to 420 W of combined inverter output, while above 420 W, up to 1,200 W, requires installation by an electrician licensed in Maine ([Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132), read 2026-12-24) — so read your own state\'s rule, not a general guide.',
           'This is a general overview, not legal or electrical advice — confirm the rules that apply to you with your grid operator, your landlord or a qualified professional.',
         ],
       },
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Do I need an electrician to install balcony solar?', a: 'In most markets that permit self-installation, no — but always confirm your specific local requirements first, since some jurisdictions require professional installation above certain power thresholds.' },
+          { q: 'Do I need an electrician to install balcony solar?', a: 'Where self-installation is permitted, often not — but requirements differ by country and state, and some jurisdictions require professional installation above certain power thresholds (Maine, for example, requires a licensed electrician above 420 W). Check your local rules before you start.' },
           { q: 'Can I plug balcony solar into a power strip?', a: 'No. The micro-inverter must connect to a dedicated wall outlet — never a shared power strip, extension cord, or an outlet already loaded with other high-draw devices.' },
           { q: 'What tools do I need to install balcony solar?', a: 'Basic hand tools for your specific mounting hardware — the exact set depends on your bracket type (railing, wall, or ground stand) and is usually specified in your kit\'s manual.' },
           { q: 'How long does installation take?', a: 'Most self-installations take well under an hour for the mounting and electrical connection, though this varies by mounting surface complexity and your familiarity with basic tools.' },
@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'How to Install Balcony Solar: A Safety-First Step-by-Step Guide',
       description: 'How to install balcony solar step by step, with the electrical safety warnings and what-not-to-do guidance placed before you start, not as an afterthought.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/balcony-solar/how-to-install-balcony-solar',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
@@ -176,13 +176,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Cómo instalar energía solar de balcón: guía de seguridad paso a paso',
     seoTitle: 'Cómo instalar solar de balcón con seguridad, paso a paso',
     intro: 'La energía solar de balcón está diseñada para que la instales tú mismo, pero que sea "enchufar y listo" no significa "sin riesgo". Esta guía cubre los pasos de montaje y conexión eléctrica en orden, con las advertencias de seguridad colocadas donde realmente importan: antes de empezar, no al final.',
-    metaDescription: 'Cómo instalar solar de balcón paso a paso, con las advertencias de seguridad eléctrica y lo que no debes hacer explicados antes de empezar.',
+    metaDescription: 'Cómo instalar solar de balcón paso a paso, con las advertencias de seguridad eléctrica y lo que no debes hacer explicados antes de empezar la instalación.',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores primerizos de energía solar de balcón que se preparan para instalar el sistema por su cuenta',
     primaryTerm: 'cómo instalar energía solar de balcón',
     targetKeywords: ['cómo instalar energía solar de balcón', 'pasos para instalar energía solar de balcón', 'es seguro instalar energía solar de balcón', 'seguridad eléctrica energía solar de balcón'],
-    leadAnswerBlock: '**Instalar energía solar de balcón significa montar el panel de forma segura, conectarlo al microinversor y enchufar el microinversor a una toma de corriente exclusiva de pared — pero antes de comprar, confirma si es legal y si necesitas registrarlo en tu zona, y nunca enchufes el sistema a una toma compartida con otros aparatos de alto consumo ni a una regleta o alargador.** El montaje es la parte fácil; la conexión eléctrica es donde los errores tienen consecuencias reales de seguridad.',
+    leadAnswerBlock: '**Instalar solar de balcón significa montar el panel de forma segura, conectarlo al microinversor y enchufarlo a una toma de pared exclusiva — nunca a un alargador ni a una toma compartida. Antes de comprar, confirma si es legal y si debes registrarlo en tu zona.**',
     quickAnswerTop: {
       es: {
         question: '¿Es seguro instalar energía solar de balcón por tu cuenta?',
@@ -194,7 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nunca abras, modifiques ni intentes reparar el microinversor tú mismo',
           'Si algo en la toma, el cableado o la superficie de montaje parece anómalo, detente y consulta a un electricista con licencia',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Antes de empezar',
         content: [
           '**Confirma dos cosas antes de comprar nada: si la energía solar de balcón es legal donde vives y si necesita registro.** Ambas cosas varían mucho según el país y, en EE. UU., según el estado — revisa primero la [guía de estado legal](/es/balcony-solar/is-balcony-solar-legal-country-guide) y la [guía de registro](/es/balcony-solar/how-to-register-balcony-solar), ya que instalar antes de confirmar cualquiera de las dos puede significar deshacer el trabajo después o incumplir la normativa local.',
-          'Las reglas también difieren en la instalación. En Alemania, un dispositivo plug-in debe inscribirse en el Marktstammdatenregister en el plazo de un mes desde su puesta en marcha; según [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/), no hacerlo a tiempo es una infracción administrativa con multas de hasta 50 000 euros conforme al § 95 EnWG, y un contador antiguo que gira hacia atrás solo se tolera hasta que el operador de red lo sustituya. En EE. UU., las leyes estatales fijan sus propios niveles de certificación y potencia: Maine, por ejemplo, permite que un propietario o inquilino conecte un único dispositivo de 420 W o menos, mientras que hasta 1,200 W exige un electricista certificado (pv magazine USA). Por eso conviene leer la norma de tu propio estado y no una guía general.',
+          'Las reglas también difieren en la instalación. En Alemania, un dispositivo plug-in debe inscribirse en el Marktstammdatenregister en el plazo de un mes desde su puesta en marcha; según [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/), no hacerlo a tiempo es una infracción administrativa con multas de hasta 50 000 euros conforme al § 95 EnWG, y un contador antiguo que gira hacia atrás solo se tolera hasta que el operador de red lo sustituya. En EE. UU., las leyes estatales fijan sus propios niveles de certificación y potencia: Maine, por ejemplo, permite hasta 420 W de potencia combinada de inversor, mientras que por encima de 420 W y hasta 1,200 W exige la instalación por un electricista con licencia en Maine ([Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132), leído el 24/12/2026). Por eso conviene leer la norma de tu propio estado y no una guía general.',
           'Esto es una visión general, no asesoramiento legal ni eléctrico: confirma las normas que te afectan con tu operador de red, tu arrendador o un profesional cualificado.',
         ],
       },
@@ -291,7 +291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Necesito un electricista para instalar energía solar de balcón?', a: 'En la mayoría de los mercados que permiten la autoinstalación, no — pero confirma siempre los requisitos locales específicos primero, ya que algunas jurisdicciones exigen instalación profesional por encima de ciertos umbrales de potencia.' },
+          { q: '¿Necesito un electricista para instalar energía solar de balcón?', a: 'Donde se permite la autoinstalación, a menudo no — pero los requisitos varían según el país y el estado, y algunas jurisdicciones exigen instalación profesional por encima de ciertos umbrales de potencia (Maine, por ejemplo, exige un electricista con licencia por encima de 420 W). Consulta las normas locales antes de empezar.' },
           { q: '¿Puedo enchufar la energía solar de balcón a una regleta?', a: 'No. El microinversor debe conectarse a una toma de corriente exclusiva de pared — nunca a una regleta compartida, un alargador, o una toma que ya tenga cargados otros aparatos de alto consumo.' },
           { q: '¿Qué herramientas necesito para instalar energía solar de balcón?', a: 'Herramientas manuales básicas para tu hardware de montaje específico — el conjunto exacto depende de tu tipo de soporte (barandilla, pared o soporte de suelo) y suele estar especificado en el manual de tu kit.' },
           { q: '¿Cuánto tarda la instalación?', a: 'La mayoría de las autoinstalaciones tardan bastante menos de una hora en el montaje y la conexión eléctrica, aunque esto varía según la complejidad de la superficie de montaje y tu familiaridad con herramientas básicas.' },
@@ -310,7 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Cómo instalar energía solar de balcón: guía de seguridad paso a paso',
       description: 'Cómo instalar energía solar de balcón paso a paso, con las advertencias de seguridad eléctrica y las indicaciones de qué NO hacer explicadas antes de empezar, no como una nota al final.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/es/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'es',
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores de primeira viagem de energia solar de varanda que estão se preparando para instalar o sistema sozinhos',
     primaryTerm: 'como instalar energia solar de varanda',
     targetKeywords: ['como instalar energia solar de varanda', 'passos para instalar energia solar de varanda', 'energia solar de varanda é segura de instalar', 'segurança elétrica energia solar de varanda'],
-    leadAnswerBlock: '**Instalar energia solar de varanda significa montar o painel com firmeza, conectá-lo ao microinversor e ligar o microinversor em uma tomada de parede exclusiva — mas confirme a legalidade e qualquer exigência de registro na sua região antes de comprar, e nunca ligue o sistema em uma tomada compartilhada com outros aparelhos de alto consumo ou em um filtro de linha/extensão.** A montagem é a parte fácil; a ligação elétrica é onde os erros trazem consequências reais de segurança.',
+    leadAnswerBlock: '**Instalar energia solar de varanda significa montar o painel com firmeza, conectá-lo ao microinversor e ligá-lo a uma tomada de parede exclusiva — nunca a uma extensão ou tomada compartilhada. Antes de comprar, confirme a legalidade e qualquer exigência de registro na sua região.**',
     quickAnswerTop: {
       pt: {
         question: 'É seguro instalar energia solar de varanda sozinho?',
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nunca abra, modifique ou tente consertar o microinversor você mesmo',
           'Se algo na tomada, na fiação ou na superfície de montagem parecer fora do normal, pare e procure um eletricista licenciado',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Antes de começar',
         content: [
           '**Confirme duas coisas antes de comprar qualquer coisa: se a energia solar de varanda é legal onde você mora e se é preciso registro.** As duas coisas variam bastante de país para país e, nos EUA, de estado para estado — confira primeiro o [guia de status legal](/pt/balcony-solar/is-balcony-solar-legal-country-guide) e o [guia de registro](/pt/balcony-solar/how-to-register-balcony-solar), já que instalar antes de confirmar qualquer um dos dois pode significar desfazer o trabalho depois ou infringir regras locais.',
-          'As regras também variam na instalação. Na Alemanha, um dispositivo plug-in precisa ser registrado no Marktstammdatenregister em até um mês após o início da operação; segundo o [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/), não cumprir o prazo é infração administrativa, com multas de até 50 000 euros conforme o § 95 EnWG, e um medidor antigo que gira ao contrário só é tolerado até a operadora de rede substituí-lo. Nos EUA, as leis estaduais definem suas próprias faixas de certificação e potência: o Maine, por exemplo, permite que um proprietário ou inquilino conecte um único dispositivo de 420 W ou menos, enquanto até 1,200 W exige um eletricista certificado (pv magazine USA). Por isso, leia a regra do seu próprio estado, não um guia genérico.',
+          'As regras também variam na instalação. Na Alemanha, um dispositivo plug-in precisa ser registrado no Marktstammdatenregister em até um mês após o início da operação; segundo o [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/), não cumprir o prazo é infração administrativa, com multas de até 50 000 euros conforme o § 95 EnWG, e um medidor antigo que gira ao contrário só é tolerado até a operadora de rede substituí-lo. Nos EUA, as leis estaduais definem suas próprias faixas de certificação e potência: o Maine, por exemplo, permite até 420 W de potência combinada de inversor, enquanto acima de 420 W e até 1,200 W exige instalação por um eletricista licenciado em Maine ([Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132), lido em 24/12/2026). Por isso, leia a regra do seu próprio estado, não um guia genérico.',
           'Esta é uma visão geral, não aconselhamento jurídico nem elétrico: confirme as regras que valem para você com sua operadora de rede, seu locador ou um profissional qualificado.',
         ],
       },
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'Preciso de um eletricista para instalar energia solar de varanda?', a: 'Na maioria dos mercados que permitem autoinstalação, não — mas confirme sempre as exigências locais específicas primeiro, já que algumas jurisdições exigem instalação profissional acima de determinados limites de potência.' },
+          { q: 'Preciso de um eletricista para instalar energia solar de varanda?', a: 'Onde a autoinstalação é permitida, muitas vezes não — mas as exigências variam conforme o país e o estado, e algumas jurisdições exigem instalação profissional acima de determinados limites de potência (o Maine, por exemplo, exige um eletricista licenciado acima de 420 W). Consulte as regras locais antes de começar.' },
           { q: 'Posso ligar a energia solar de varanda em um filtro de linha?', a: 'Não. O microinversor precisa ser conectado a uma tomada de parede exclusiva — nunca a um filtro de linha compartilhado, uma extensão, ou uma tomada que já tenha outros aparelhos de alto consumo ligados.' },
           { q: 'Quais ferramentas eu preciso para instalar energia solar de varanda?', a: 'Ferramentas manuais básicas para o seu hardware de montagem específico — o conjunto exato depende do tipo de suporte (grade, parede ou suporte de chão) e geralmente vem especificado no manual do seu kit.' },
           { q: 'Quanto tempo leva a instalação?', a: 'A maioria das autoinstalações leva bem menos de uma hora para a montagem e a ligação elétrica, embora isso varie conforme a complexidade da superfície de montagem e a sua familiaridade com ferramentas básicas.' },
@@ -474,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Como instalar energia solar de varanda: guia de segurança passo a passo',
       description: 'Como instalar energia solar de varanda passo a passo, com os avisos de segurança elétrica e as orientações do que NÃO fazer apresentados antes de você começar, não como nota de rodapé.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/pt/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'pt-BR',
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'المشترون لأول مرة لأنظمة الطاقة الشمسية للشرفة الذين يستعدون لتركيب النظام بأنفسهم',
     primaryTerm: 'كيفية تركيب الطاقة الشمسية للشرفة',
     targetKeywords: ['كيفية تركيب الطاقة الشمسية للشرفة', 'خطوات تركيب الطاقة الشمسية للشرفة', 'هل تركيب الطاقة الشمسية للشرفة آمن', 'السلامة الكهربائية للطاقة الشمسية للشرفة'],
-    leadAnswerBlock: '**يعني تركيب الطاقة الشمسية للشرفة تثبيت اللوح بإحكام، وتوصيله بالـ micro-inverter، وتوصيل الـ micro-inverter بمقبس حائط مخصص — لكن يجب عليك التأكد من قانونية النظام وأي متطلبات تسجيل في منطقتك قبل الشراء، ويُمنع منعًا باتًا توصيل النظام بمقبس مشترك مع أجهزة أخرى عالية الاستهلاك أو بموزع كهرباء (extension cord/power strip).** التثبيت هو الجزء السهل؛ التوصيل الكهربائي هو حيث تترتب على الأخطاء عواقب حقيقية على السلامة.',
+    leadAnswerBlock: '**يعني تركيب الطاقة الشمسية للشرفة تثبيت اللوح بإحكام وتوصيله بالمحوّل الصغير ثم بمقبس حائط مخصص — وليس بوصلة تمديد أو مقبس مشترك. تأكد قبل الشراء من قانونية النظام وأي متطلبات تسجيل في منطقتك.**',
     quickAnswerTop: {
       ar: {
         question: 'هل تركيب الطاقة الشمسية للشرفة بنفسك آمن؟',
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يُمنع منعًا باتًا فتح الـ micro-inverter أو تعديله أو محاولة إصلاحه بنفسك',
           'إذا بدا أي شيء في المقبس أو الأسلاك أو سطح التثبيت غير طبيعي، توقف واستشر كهربائيًا مرخصًا',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -553,7 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قبل أن تبدأ',
         content: [
           '**تأكد من أمرين قبل شراء أي شيء: ما إذا كانت الطاقة الشمسية للشرفة قانونية في مكان إقامتك، وما إذا كانت تتطلب تسجيلًا.** يختلف كلا الأمرين بشكل كبير حسب الدولة، وفي الولايات المتحدة حسب الولاية — راجع أولًا [دليل الوضع القانوني](/ar/balcony-solar/is-balcony-solar-legal-country-guide) و[دليل التسجيل](/ar/balcony-solar/how-to-register-balcony-solar)، لأن التركيب قبل التأكد من أي منهما قد يعني التراجع عن العمل لاحقًا أو مخالفة القواعد المحلية.',
-          'تختلف القواعد المتعلقة بالتركيب أيضًا. ففي ألمانيا يجب تسجيل جهاز الطاقة الشمسية القابل للتوصيل المباشر في سجل Marktstammdatenregister خلال شهر واحد من بدء التشغيل؛ وبحسب [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/) فإن تجاوز المهلة مخالفة إدارية بغرامة تصل إلى 50,000 يورو بموجب المادة 95 من قانون EnWG، ولا يُتسامح مع العداد القديم الذي يدور عكسيًا إلا إلى حين يستبدله مشغل الشبكة. وفي الولايات المتحدة تضع قوانين الولايات مستويات اعتماد وقدرة خاصة بها — فولاية Maine مثلًا تسمح لمالك المنزل أو المستأجر بتوصيل جهاز واحد بقدرة 420 واط أو أقل، بينما يتطلب ما يصل إلى 1,200 واط كهربائيًا معتمدًا (pv magazine USA) — لذا اقرأ قاعدة ولايتك بدلًا من دليل عام.',
+          'تختلف القواعد المتعلقة بالتركيب أيضًا. ففي ألمانيا يجب تسجيل جهاز الطاقة الشمسية القابل للتوصيل المباشر في سجل Marktstammdatenregister خلال شهر واحد من بدء التشغيل؛ وبحسب [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/) فإن تجاوز المهلة مخالفة إدارية بغرامة تصل إلى 50,000 يورو بموجب المادة 95 من قانون EnWG، ولا يُتسامح مع العداد القديم الذي يدور عكسيًا إلا إلى حين يستبدله مشغل الشبكة. وفي الولايات المتحدة تضع قوانين الولايات مستويات اعتماد وقدرة خاصة بها — فولاية Maine مثلًا تسمح بما يصل إلى 420 واط من قدرة العاكس المجمّعة، بينما يتطلب ما فوق 420 واط وحتى 1,200 واط التركيب بواسطة كهربائي مرخَّص في Maine ([Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)، قُرئ في 24/12/2026) — لذا اقرأ قاعدة ولايتك بدلًا من دليل عام.',
           'هذه نظرة عامة وليست استشارة قانونية أو كهربائية — تأكد من القواعد التي تنطبق عليك لدى مشغل الشبكة أو المؤجر أو مختص مؤهل.',
         ],
       },
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'هل أحتاج إلى كهربائي لتركيب الطاقة الشمسية للشرفة؟', a: 'في معظم الأسواق التي تسمح بالتركيب الذاتي، لا — لكن تأكد دائمًا من المتطلبات المحلية المحددة أولًا، لأن بعض الجهات القضائية تشترط التركيب الاحترافي فوق حدود طاقة معينة.' },
+          { q: 'هل أحتاج إلى كهربائي لتركيب الطاقة الشمسية للشرفة؟', a: 'حيث يُسمح بالتركيب الذاتي، غالبًا لا — لكن المتطلبات تختلف بحسب البلد والولاية، وتشترط بعض الجهات القضائية التركيب الاحترافي فوق حدود طاقة معينة (تشترط Maine مثلًا كهربائيًا مرخَّصًا فوق 420 واط). راجع القواعد المحلية قبل أن تبدأ.' },
           { q: 'هل يمكنني توصيل الطاقة الشمسية للشرفة بموزع كهرباء؟', a: 'لا. يجب توصيل الـ micro-inverter بمقبس حائط مخصص — ويُمنع منعًا باتًا استخدام موزع كهرباء مشترك، أو extension cord، أو مقبس محمّل بالفعل بأجهزة أخرى عالية الاستهلاك.' },
           { q: 'ما الأدوات التي أحتاجها لتركيب الطاقة الشمسية للشرفة؟', a: 'أدوات يدوية أساسية لعتاد التثبيت الخاص بك — المجموعة الدقيقة تعتمد على نوع الحامل لديك (درابزين، جدار، أو حامل أرضي) وعادة ما تكون محددة في دليل مجموعتك.' },
           { q: 'كم يستغرق التركيب؟', a: 'تستغرق معظم عمليات التركيب الذاتي أقل من ساعة بكثير للتثبيت والتوصيل الكهربائي، رغم أن هذا يختلف حسب تعقيد سطح التثبيت ومدى إلمامك بالأدوات الأساسية.' },
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'كيفية تركيب الطاقة الشمسية للشرفة: دليل خطوة بخطوة يركز على السلامة',
       description: 'كيفية تركيب الطاقة الشمسية للشرفة خطوة بخطوة، مع تحذيرات السلامة الكهربائية وإرشادات ما يجب عدم فعله موضوعة قبل البدء، وليست فكرة لاحقة.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/ar/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'ar',
@@ -673,9 +673,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Erstkäufer eines Balkonkraftwerks, die das System selbst installieren möchten',
     primaryTerm: 'Balkonkraftwerk installieren',
     targetKeywords: ['Balkonkraftwerk installieren', 'Balkonkraftwerk Installationsschritte', 'Balkonkraftwerk sicher installieren', 'Balkonkraftwerk elektrische Sicherheit'],
-    leadAnswerBlock: '**Ein Balkonkraftwerk zu installieren bedeutet, das Solarmodul sicher zu befestigen, es mit dem Mikrowechselrichter zu verbinden und den Mikrowechselrichter in eine dedizierte Steckdose – empfohlen: Wieland RST20i3 – einzustecken. Klären Sie aber vor dem Kauf die Legalität und die Anmeldepflicht in Ihrer Region, und stecken Sie das System niemals in eine Steckdose, die bereits mit anderen Verbrauchern geteilt wird, oder in eine Steckerleiste bzw. ein Verlängerungskabel.** Die Montage ist der einfache Teil; der Elektroanschluss ist der Punkt, an dem Fehler echte Sicherheitsfolgen haben.',
+    leadAnswerBlock: '**Ein Balkonkraftwerk zu installieren bedeutet, das Modul sicher zu befestigen, mit dem Mikrowechselrichter zu verbinden und diesen in eine dedizierte Steckdose – empfohlen: Wieland RST20i3 – einzustecken, nie in eine Steckerleiste oder ein Verlängerungskabel. Klären Sie vor dem Kauf Legalität und Anmeldepflicht in Ihrer Region.**',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-24',
     quickAnswerTop: {
       de: {
         question: 'Ist es sicher, ein Balkonkraftwerk selbst zu installieren?',
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Den Mikrowechselrichter niemals selbst öffnen, modifizieren oder versuchen zu reparieren',
           'Wenn irgendetwas an der Steckdose, der Verkabelung oder der Montagefläche ungewöhnlich erscheint, die Arbeit einstellen und einen Elektrofachmann hinzuziehen',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -718,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vor dem Start',
         content: [
           '**Klären Sie zwei Dinge, bevor Sie irgendetwas kaufen: ob Balkonkraftwerke in Ihrer Gemeinde legal sind, und ob eine Anmeldung erforderlich ist.** In Deutschland ist die Registrierung im Marktstammdatenregister (MaStR) vor Inbetriebnahme gesetzlich vorgeschrieben – prüfen Sie zunächst den [Legalitätsleitfaden](/de/balcony-solar/is-balcony-solar-legal-country-guide) und den [Anmeldungsguide](/de/balcony-solar/how-to-register-balcony-solar), denn das Installieren, ohne beides geprüft zu haben, kann nachträgliche Rückbauarbeit oder Verstöße gegen örtliche Vorschriften bedeuten.',
-          'Auch auf der Installationsseite unterscheiden sich die Regeln. In Deutschland muss ein Steckersolargerät innerhalb eines Monats nach Inbetriebnahme im Marktstammdatenregister eingetragen werden; laut [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/) ist eine verspätete Meldung eine Ordnungswidrigkeit nach § 95 EnWG mit einem Bußgeld von bis zu 50 000 €, und ein älterer, rückwärts laufender Zähler wird nur so lange geduldet, bis der Netzbetreiber ihn austauscht. In den USA legen die Bundesstaaten eigene Zertifizierungs- und Leistungsstufen fest — Maine erlaubt etwa Hausbesitzern oder Mietern den Anschluss eines einzelnen Geräts mit bis zu 420 W, für bis zu 1 200 W ist ein zertifizierter Elektriker nötig (pv magazine USA) — lesen Sie also die Regel Ihres eigenen Bundesstaats statt eines allgemeinen Ratgebers.',
+          'Auch auf der Installationsseite unterscheiden sich die Regeln. In Deutschland muss ein Steckersolargerät innerhalb eines Monats nach Inbetriebnahme im Marktstammdatenregister eingetragen werden; laut [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/) ist eine verspätete Meldung eine Ordnungswidrigkeit nach § 95 EnWG mit einem Bußgeld von bis zu 50 000 €, und ein älterer, rückwärts laufender Zähler wird nur so lange geduldet, bis der Netzbetreiber ihn austauscht. In den USA legen die Bundesstaaten eigene Zertifizierungs- und Leistungsstufen fest — Maine erlaubt etwa bis zu 420 W gesamte Wechselrichterleistung, für über 420 W bis 1 200 W ist die Installation durch einen in Maine zugelassenen Elektriker nötig ([Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132), gelesen am 24.12.2026) — lesen Sie also die Regel Ihres eigenen Bundesstaats statt eines allgemeinen Ratgebers.',
           'Dies ist ein allgemeiner Überblick und keine Rechts- oder Elektroberatung — klären Sie die für Sie geltenden Regeln mit Ihrem Netzbetreiber, Ihrem Vermieter oder einer Fachperson ab.',
         ],
       },
@@ -784,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufige Fragen',
         faqs: [
-          { q: 'Brauche ich einen Elektriker, um ein Balkonkraftwerk zu installieren?', a: 'Auf den meisten Märkten, die die Selbstinstallation erlauben, nein – prüfen Sie aber immer zuerst die spezifischen lokalen Anforderungen, da manche Kommunen ab bestimmten Leistungsgrenzen eine Fachinstallation vorschreiben.' },
+          { q: 'Brauche ich einen Elektriker, um ein Balkonkraftwerk zu installieren?', a: 'Wo die Selbstinstallation erlaubt ist, oft nicht – die Anforderungen unterscheiden sich aber je nach Land und Bundesstaat, und manche Gebiete schreiben ab bestimmten Leistungsgrenzen eine Fachinstallation vor (Maine verlangt etwa über 420 W einen in Maine zugelassenen Elektriker). Prüfen Sie die lokalen Regeln, bevor Sie beginnen.' },
           { q: 'Darf ich das Balkonkraftwerk an eine Steckerleiste anschließen?', a: 'Nein. Der Mikrowechselrichter muss an eine dedizierte Steckdose angeschlossen werden – niemals an eine geteilte Steckerleiste, ein Verlängerungskabel oder eine Steckdose, die bereits von Hochverbrauchern belastet wird.' },
           { q: 'Welches Werkzeug brauche ich zur Installation?', a: 'Grundlegendes Handwerkzeug für Ihre spezifische Montagehardware – der genaue Umfang hängt von Ihrem Halterungstyp (Geländer, Wand oder Bodenständer) ab und ist in der Regel im Handbuch Ihres Sets angegeben.' },
           { q: 'Wie lange dauert die Installation?', a: 'Die meisten Selbstinstallationen dauern deutlich weniger als eine Stunde für die Montage und den Elektroanschluss, variieren aber je nach Komplexität der Montagefläche und Ihrer Erfahrung mit Handwerkzeug.' },
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Balkonkraftwerk installieren: Sicherheits-Schritt-für-Schritt-Anleitung',
       description: 'Balkonkraftwerk Schritt für Schritt installieren – mit Sicherheitshinweisen zur Elektrik und Verbotsliste, die vor dem Start erklärt werden, nicht als Nachgedanke.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/de/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'de',
@@ -851,7 +851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'マイクロインバーターを自分で開けたり、改造したり、修理しようとしたりしない',
           'コンセント、配線、設置面のいずれかに異常が見られる場合は、作業を中止し、有資格の電気技師に相談する',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '始める前に',
         content: [
           '**何かを購入する前に、2つのことを確認してください:お住まいの地域でバルコニーソーラーが合法かどうか、そして登録が必要かどうかです。** これらは国によって、そして米国では州によって大きく異なります。まず[法的状況ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide)と[登録方法ガイド](/ja/balcony-solar/how-to-register-balcony-solar)を確認してください。どちらかを確認せずに設置してしまうと、後で作業をやり直したり、地域の規則に違反したりする可能性があります。',
-          '設置に関するルールも国や地域で異なります。ドイツでは、プラグイン型ソーラー機器は運転開始から1か月以内にMarktstammdatenregister（マスター登録簿）への登録が必要です。[ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/)によると、期限を過ぎると § 95 EnWG に基づく秩序違反となり、最大5万ユーロの過料が科される可能性があります。また、逆回転する古いメーターは、系統事業者が交換するまでの間だけ容認されます。米国では州法が独自の認証・出力区分を定めており、たとえばメイン州では、住宅所有者や賃借人が接続できるのは420W以下の機器1台までで、最大1,200Wの機器には認定電気技師が必要です（pv magazine USA）。一般的なガイドではなく、お住まいの州の規則を確認してください。',
+          '設置に関するルールも国や地域で異なります。ドイツでは、プラグイン型ソーラー機器は運転開始から1か月以内にMarktstammdatenregister（マスター登録簿）への登録が必要です。[ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/)によると、期限を過ぎると § 95 EnWG に基づく秩序違反となり、最大5万ユーロの過料が科される可能性があります。また、逆回転する古いメーターは、系統事業者が交換するまでの間だけ容認されます。米国では州法が独自の認証・出力区分を定めており、たとえばメイン州では、インバーター出力の合計が420Wまでを認め、420Wを超え1,200Wまでの場合はメイン州で免許を持つ電気技師による設置が必要です（[Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)、2026年12月24日に読み取った）。一般的なガイドではなく、お住まいの州の規則を確認してください。',
           'これは一般的な概要であり、法的助言や電気工事上の助言ではありません。お客様に適用される規則は、系統事業者、大家さん、または有資格の専門家に確認してください。',
         ],
       },
@@ -948,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'バルコニーソーラーの設置に電気技師は必要ですか?', a: '自己設置が認められているほとんどの市場では不要です — ただし、一部の地域では一定の出力を超える場合に専門業者による設置を義務付けているため、必ず事前にお住まいの地域固有の要件を確認してください。' },
+          { q: 'バルコニーソーラーの設置に電気技師は必要ですか?', a: '自己設置が認められている地域では不要なことが多いですが、要件は国や州によって異なり、一定の出力を超える場合に専門業者による設置を義務付ける地域もあります（たとえばメイン州は420Wを超える場合に免許を持つ電気技師を求めます）。開始前にお住まいの地域の規則を確認してください。' },
           { q: 'バルコニーソーラーを電源タップに接続できますか?', a: 'いいえ。マイクロインバーターは専用の壁コンセントに接続する必要があります — 共有の電源タップ、延長コード、または他の高消費電力機器がすでに使用しているコンセントは絶対に使用できません。' },
           { q: 'バルコニーソーラーの設置にはどのような工具が必要ですか?', a: 'お使いの取り付け金具に対応した基本的な手工具です — 具体的なセットはブラケットの種類(手すり、壁、または地上スタンド)によって異なり、通常はキットのマニュアルに記載されています。' },
           { q: '設置にはどれくらい時間がかかりますか?', a: 'ほとんどの自己設置は、取り付けと電気接続を含めて1時間もかからずに完了しますが、設置面の複雑さや基本工具への慣れによって異なります。' },
@@ -967,7 +967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'バルコニーソーラーの設置方法:安全第一のステップバイステップガイド',
       description: 'バルコニーソーラーの設置手順をステップバイステップで解説。電気安全に関する注意点と「やってはいけないこと」は後付けではなく、始める前に説明します。',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/ja/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'ja',
@@ -995,9 +995,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Balcony Solar Foundations',
     heroImage: '/images/how-to-install-balcony-solar-overview-hero-zh.webp',
     title: '如何安装阳台光伏:安全优先的分步指南',
-    seoTitle: '如何安全安装阳台光伏:分步指南',
+    seoTitle: '如何安全安装阳台光伏系统：分步指南与安全注意事项',
     intro: '阳台光伏系统设计为可自行安装,但"即插即用"并不等于"零风险"。本指南按顺序介绍安装和电气连接步骤,并将安全提示放在真正重要的位置——开始之前,而不是藏在文末。',
-    metaDescription: '如何分步安装阳台光伏系统,电气安全警告和禁止事项在开始前就已说明,而不是事后补充。',
+    metaDescription: '如何分步安装阳台光伏系统，电气安全警告和禁止事项在开始前就已说明，而不是事后补充，帮助你在动手前先看清风险、选对插座并避开常见的错误做法和误区。',
     readTime: '约10分钟',
     educationalLevel: 'Intermediate',
     audience: '首次购买阳台光伏系统、准备自行安装的用户',
@@ -1015,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '切勿自行打开、改装或尝试维修微型逆变器',
           '如果插座、线路或安装表面出现任何异常,请立即停止并咨询持证电工',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -1046,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '开始之前',
         content: [
           '**在购买任何物品之前,先确认两件事:阳台光伏在您所在地是否合法,以及是否需要登记。** 这两点因国家而异,在美国还因州而异——请先查阅[合法性指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide)和[登记指南](/zh/balcony-solar/how-to-register-balcony-solar),因为在未确认这两点之前就安装,可能意味着日后需要拆除,或违反当地规定。',
-          '安装方面的规则同样因地而异。在德国，插拔式光伏设备须在投运后一个月内登记到 Marktstammdatenregister；据 [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/)，逾期属于违反秩序的行为，依据 EnWG 第 95 条最高可罚 5 万欧元，而仍会反转的旧电表只在电网运营商更换之前被容忍。在美国，各州法律自行规定认证和功率分级——例如缅因州允许房主或租户连接单台 420 瓦及以下的设备，最高 1,200 瓦则需要持证电工（pv magazine USA）——因此请查阅你所在州的规定，而不要只看通用指南。',
+          '安装方面的规则同样因地而异。在德国，插拔式光伏设备须在投运后一个月内登记到 Marktstammdatenregister；据 [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/)，逾期属于违反秩序的行为，依据 EnWG 第 95 条最高可罚 5 万欧元，而仍会反转的旧电表只在电网运营商更换之前被容忍。在美国，各州法律自行规定认证和功率分级——例如缅因州允许逆变器合计输出最高 420 瓦，超过 420 瓦至 1,200 瓦则要求由缅因州持牌电工安装（[Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)，读取于2026年12月24日）——因此请查阅你所在州的规定，而不要只看通用指南。',
           '以上仅为一般性概述，不构成法律或电气方面的建议——请向电网运营商、房东或合格专业人士确认适用于你的规定。',
         ],
       },
@@ -1112,7 +1112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '安装阳台光伏系统需要电工吗?', a: '在大多数允许自行安装的市场中不需要——但请务必先确认所在地区的具体要求,因为部分地区规定超过一定功率阈值时必须由专业人员安装。' },
+          { q: '安装阳台光伏系统需要电工吗?', a: '在允许自行安装的地区通常不需要——但各国和各州的要求不同，部分地区规定超过一定功率阈值时必须由专业人员安装（例如缅因州要求超过 420 瓦时使用持牌电工）。开始前请先确认所在地区的规定。' },
           { q: '阳台光伏系统可以插在接线板上吗?', a: '不可以。微型逆变器必须连接到专用墙壁插座——绝不能使用共用接线板、延长线,或已经接有其他高耗电设备的插座。' },
           { q: '安装阳台光伏系统需要哪些工具?', a: '需要与您的安装五金相匹配的基本手动工具——具体工具取决于支架类型(栏杆式、墙面式或地面支架式),通常在套件说明书中有详细说明。' },
           { q: '安装需要多长时间?', a: '大多数自行安装(包括固定和电气连接)所需时间远不到一小时,但具体时长因安装表面复杂程度以及您对基本工具的熟悉程度而异。' },
@@ -1131,7 +1131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '如何安装阳台光伏:安全优先的分步指南',
       description: '如何分步安装阳台光伏系统,电气安全警告和禁止事项在开始前就已说明,而不是事后补充。',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/zh/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'zh',
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Acheteurs de solaire de balcon novices qui se préparent à installer leur système eux-mêmes',
     primaryTerm: 'comment installer un panneau solaire de balcon',
     targetKeywords: ['comment installer un panneau solaire de balcon', 'étapes d\'installation solaire de balcon', 'le solaire de balcon est-il sûr à installer', 'sécurité électrique solaire de balcon'],
-    leadAnswerBlock: '**Installer un panneau solaire de balcon consiste à fixer le panneau solidement, à le raccorder au micro-onduleur, puis à brancher le micro-onduleur sur une prise murale dédiée — mais vérifiez d\'abord la légalité et toute exigence d\'enregistrement dans votre région avant d\'acheter, et ne branchez jamais le système sur une prise partagée avec d\'autres appareils à forte consommation ni sur une multiprise ou une rallonge.** Le montage est la partie facile ; le raccordement électrique est celui où les erreurs ont de réelles conséquences pour la sécurité.',
+    leadAnswerBlock: '**Installer un panneau solaire de balcon consiste à fixer le panneau solidement, à le raccorder au micro-onduleur puis à le brancher sur une prise murale dédiée — jamais sur une multiprise, une rallonge ou une prise partagée. Vérifiez avant d\'acheter la légalité et toute exigence d\'enregistrement dans votre région.**',
     quickAnswerTop: {
       fr: {
         question: 'Est-il sûr d\'installer soi-même un panneau solaire de balcon ?',
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'N\'ouvrez, ne modifiez et n\'essayez jamais de réparer le micro-onduleur vous-même',
           'Si quelque chose semble anormal au niveau de la prise, du câblage ou de la surface de fixation, arrêtez-vous et consultez un électricien agréé',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -1210,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Avant de commencer',
         content: [
           '**Vérifiez deux choses avant d\'acheter quoi que ce soit : si le solaire de balcon est légal là où vous vivez, et s\'il nécessite un enregistrement.** Ces deux points varient considérablement selon le pays et, aux États-Unis, selon l\'État — consultez d\'abord le [guide du statut légal](/fr/balcony-solar/is-balcony-solar-legal-country-guide) et le [guide d\'enregistrement](/fr/balcony-solar/how-to-register-balcony-solar), car installer avant d\'avoir vérifié l\'un ou l\'autre peut signifier devoir défaire le travail plus tard ou enfreindre la réglementation locale.',
-          'Les règles diffèrent aussi côté installation. En Allemagne, un appareil solaire enfichable doit être inscrit au Marktstammdatenregister dans le mois suivant sa mise en service ; selon l\'[ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/), un retard est une infraction administrative passible d\'une amende pouvant atteindre 50 000 € (§ 95 EnWG), et un ancien compteur qui tourne à l\'envers n\'est toléré que jusqu\'à son remplacement par le gestionnaire de réseau. Aux États-Unis, les lois des États fixent leurs propres niveaux de certification et de puissance : le Maine, par exemple, autorise un propriétaire ou un locataire à raccorder un seul appareil de 420 W ou moins, tandis que jusqu\'à 1 200 W il faut un électricien certifié (pv magazine USA). Lisez donc la règle de votre propre État plutôt qu\'un guide général.',
+          'Les règles diffèrent aussi côté installation. En Allemagne, un appareil solaire enfichable doit être inscrit au Marktstammdatenregister dans le mois suivant sa mise en service ; selon l\'[ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/), un retard est une infraction administrative passible d\'une amende pouvant atteindre 50 000 € (§ 95 EnWG), et un ancien compteur qui tourne à l\'envers n\'est toléré que jusqu\'à son remplacement par le gestionnaire de réseau. Aux États-Unis, les lois des États fixent leurs propres niveaux de certification et de puissance : le Maine, par exemple, autorise jusqu\'à 420 W de puissance combinée d\'onduleur, tandis qu\'au-delà de 420 W et jusqu\'à 1 200 W il faut une installation par un électricien titulaire d\'une licence du Maine ([Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132), lu le 24/12/2026). Lisez donc la règle de votre propre État plutôt qu\'un guide général.',
           'Ceci est un aperçu général, pas un conseil juridique ni électrique : confirmez les règles qui vous concernent auprès de votre gestionnaire de réseau, de votre bailleur ou d\'un professionnel qualifié.',
         ],
       },
@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'FAQ',
         faqs: [
-          { q: 'Ai-je besoin d\'un électricien pour installer un panneau solaire de balcon ?', a: 'Dans la plupart des marchés autorisant l\'auto-installation, non — mais vérifiez toujours d\'abord les exigences locales spécifiques, car certaines juridictions exigent une installation professionnelle au-delà de certains seuils de puissance.' },
+          { q: 'Ai-je besoin d\'un électricien pour installer un panneau solaire de balcon ?', a: 'Là où l\'auto-installation est autorisée, souvent non — mais les exigences varient selon le pays et l\'État, et certaines juridictions exigent une installation professionnelle au-delà de certains seuils de puissance (le Maine, par exemple, exige un électricien titulaire d\'une licence au-delà de 420 W). Consultez les règles locales avant de commencer.' },
           { q: 'Puis-je brancher le solaire de balcon sur une multiprise ?', a: 'Non. Le micro-onduleur doit être connecté à une prise murale dédiée — jamais à une multiprise partagée, une rallonge, ou une prise déjà chargée par d\'autres appareils à forte consommation.' },
           { q: 'De quels outils ai-je besoin pour installer un panneau solaire de balcon ?', a: 'Des outils manuels de base adaptés à votre quincaillerie de fixation spécifique — l\'ensemble exact dépend de votre type de support (garde-corps, mur ou support au sol) et est généralement précisé dans le manuel de votre kit.' },
           { q: 'Combien de temps prend l\'installation ?', a: 'La plupart des auto-installations prennent bien moins d\'une heure pour la fixation et le raccordement électrique, bien que cela varie selon la complexité de la surface de fixation et votre familiarité avec les outils de base.' },
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Comment installer un panneau solaire de balcon : guide de sécurité étape par étape',
       description: 'Comment installer un panneau solaire de balcon étape par étape, avec les avertissements de sécurité électrique et les précautions à prendre présentés avant de commencer, pas comme un ajout de dernière minute.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/fr/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'fr',
@@ -1343,7 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '마이크로인버터를 직접 열거나 개조하거나 수리하려고 하지 마세요',
           '콘센트, 배선, 거치 표면 중 어느 하나라도 이상해 보이면 즉시 작업을 중단하고 자격을 갖춘 전기 기술자에게 문의하세요',
         ],
-        updatedDate: '2026-12-18',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -1374,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '시작하기 전에',
         content: [
           '**무엇이든 구매하기 전에 두 가지를 확인하세요: 거주 지역에서 발코니 태양광이 합법인지, 그리고 등록이 필요한지입니다.** 이 두 가지는 국가별로, 미국의 경우 주별로 크게 다릅니다 — 먼저 [법적 상태 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide)와 [등록 방법 가이드](/ko/balcony-solar/how-to-register-balcony-solar)를 확인하세요. 둘 중 하나라도 확인하지 않고 설치하면 나중에 작업을 되돌리거나 지역 규정을 위반하게 될 수 있습니다.',
-          '설치와 관련한 규정도 국가마다 다릅니다. 독일에서는 플러그인 태양광 장치를 가동 후 1개월 이내에 Marktstammdatenregister에 등록해야 하며, [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/)에 따르면 기한을 넘기면 EnWG § 95에 따른 질서위반으로 최대 5만 유로의 과태료가 부과될 수 있습니다. 또한 역회전하는 구형 계량기는 배전사업자가 교체할 때까지만 용인됩니다. 미국에서는 주법이 인증과 출력 구간을 각자 정하며, 예를 들어 메인주는 주택 소유자나 임차인이 420W 이하 장치 1대를 연결할 수 있게 하고 최대 1,200W는 공인 전기기술자가 필요합니다(pv magazine USA). 일반 가이드가 아니라 거주 주의 규정을 확인하십시오.',
+          '설치와 관련한 규정도 국가마다 다릅니다. 독일에서는 플러그인 태양광 장치를 가동 후 1개월 이내에 Marktstammdatenregister에 등록해야 하며, [ADAC](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-anmelden/)에 따르면 기한을 넘기면 EnWG § 95에 따른 질서위반으로 최대 5만 유로의 과태료가 부과될 수 있습니다. 또한 역회전하는 구형 계량기는 배전사업자가 교체할 때까지만 용인됩니다. 미국에서는 주법이 인증과 출력 구간을 각자 정하며, 예를 들어 메인주는 인버터 출력 합계 420W까지를 허용하고 420W를 넘어 1,200W까지는 메인주 면허를 가진 전기기술자의 설치를 요구합니다([Chapter 644](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132), 2026년 12월 24일에 읽음). 일반 가이드가 아니라 거주 주의 규정을 확인하십시오.',
           '이는 일반적인 개요이며 법률 또는 전기 관련 자문이 아닙니다. 적용되는 규정은 배전사업자, 집주인 또는 자격을 갖춘 전문가에게 확인하십시오.',
         ],
       },
@@ -1440,7 +1440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '발코니 태양광을 설치하려면 전기 기술자가 필요한가요?', a: '자가 설치가 허용되는 대부분의 시장에서는 필요하지 않습니다 — 다만 일부 관할 구역에서는 특정 출력 한계를 초과할 경우 전문 설치를 요구하므로, 먼저 해당 지역의 구체적인 요건을 반드시 확인하세요.' },
+          { q: '발코니 태양광을 설치하려면 전기 기술자가 필요한가요?', a: '자가 설치가 허용되는 곳에서는 필요하지 않은 경우가 많지만, 요건은 국가와 주마다 다르고 일부 관할 구역에서는 특정 출력 한계를 초과할 경우 전문 설치를 요구합니다(예를 들어 메인주는 420W를 넘으면 면허를 가진 전기기술자를 요구합니다). 시작하기 전에 해당 지역의 규정을 확인하세요.' },
           { q: '발코니 태양광을 멀티탭에 연결할 수 있나요?', a: '아니요. 마이크로인버터는 반드시 전용 벽면 콘센트에 연결해야 합니다 — 공유 멀티탭, 연장 코드, 또는 이미 다른 고전력 기기가 사용 중인 콘센트는 절대 사용할 수 없습니다.' },
           { q: '발코니 태양광 설치에는 어떤 공구가 필요한가요?', a: '거치 하드웨어에 맞는 기본 수공구입니다 — 정확한 구성은 브래킷 유형(난간형, 벽면형, 또는 지상 스탠드형)에 따라 다르며, 대개 키트 매뉴얼에 명시되어 있습니다.' },
           { q: '설치에는 시간이 얼마나 걸리나요?', a: '대부분의 자가 설치는 거치와 전기 연결을 포함해 한 시간이 채 걸리지 않지만, 설치 표면의 복잡도와 기본 공구 사용 숙련도에 따라 차이가 있습니다.' },
@@ -1459,7 +1459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '발코니 태양광 설치 방법: 안전 우선 단계별 가이드',
       description: '발코니 태양광을 단계별로 설치하는 방법. 전기 안전 경고와 하지 말아야 할 사항을 나중에 덧붙이지 않고 시작하기 전에 안내합니다.',
       datePublished: '2026-07-02',
-      dateModified: '2026-12-18',
+      dateModified: '2026-12-24',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       url: 'https://www.promptquorum.com/ko/balcony-solar/how-to-install-balcony-solar',
       inLanguage: 'ko',
