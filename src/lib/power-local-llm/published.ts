@@ -297,6 +297,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'msty-review',
   'enchanted-review',
   'boltai-review',
+  'recursechat-review',
   'jan-review',
   'gpt4all-review',
   'locally-uncensored-review',

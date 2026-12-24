@@ -119,6 +119,11 @@
     "urlSlug": "boltai-review",
     "url": "/power-local-llm/boltai-review"
   },
+  "recursechat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "recursechat-review",
+    "url": "/power-local-llm/recursechat-review"
+  },
   "draw-things": {
     "cluster": "power-local-llm",
     "urlSlug": "draw-things-review",

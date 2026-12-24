@@ -34,6 +34,7 @@ import { app as app_h2ogpt } from './apps/h2ogpt'
 import { app as app_open_interpreter } from './apps/open-interpreter'
 import { app as app_locally_uncensored } from './apps/locally-uncensored'
 import { app as app_boltai } from './apps/boltai'
+import { app as app_recursechat } from './apps/recursechat'
 import { app as app_draw_things } from './apps/draw-things'
 import { app as app_ekorbia } from './apps/ekorbia'
 import { app as app_hanoki } from './apps/hanoki'
@@ -662,6 +663,7 @@ export const localAiApps: ToolRecord[] = [
   app_open_interpreter,
   app_locally_uncensored,
   app_boltai,
+  app_recursechat,
   app_draw_things,
   app_ekorbia,
   app_hanoki,
