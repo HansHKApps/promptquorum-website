@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-en.webp',
@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories is an iPhone app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.35.0, updated December 11, 2026, from public sources only, without hands-on testing.',
+      '**Swerve: AI Chat & Stories is an iPhone app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.35.0, updated December 11, 2026, from public sources only, without hands-on testing. The developer lists no official Android app or APK yet, and other "Swerve AI" apps and sites are not from the company.',
     quickAnswerTop: {
       en: {
         question: 'Is Swerve worth installing for AI character chat and stories on an iPhone?',
@@ -372,7 +372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-de.webp',
@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories ist eine iPhone-App für KI-Charakter-Chats und verzweigte Geschichten, kostenlos ladbar mit In-App-Käufen und ohne gefundenes öffentliches Repository; sie läuft als Online-Dienst statt als lokale KI.** Geprüfte Version: 1.35.0, aktualisiert am 11. Dezember 2026, nur aus öffentlichen Quellen, ohne praktische Tests.',
+      '**Swerve: AI Chat & Stories ist eine iPhone-App für KI-Charakter-Chats und verzweigte Geschichten, kostenlos ladbar mit In-App-Käufen und ohne gefundenes öffentliches Repository; sie läuft als Online-Dienst statt als lokale KI.** Geprüfte Version: 1.35.0, aktualisiert am 11. Dezember 2026, nur aus öffentlichen Quellen, ohne praktische Tests. Der Entwickler führt bisher keine offizielle Android-App und kein APK auf; andere „Swerve AI“-Apps und -Seiten stammen nicht vom Unternehmen.',
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich Swerve für KI-Charakter-Chat und Geschichten auf dem iPhone?',
@@ -725,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-fr.webp',
@@ -758,7 +758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories est une appli iPhone de chat avec personnages IA et d’histoires à embranchements, gratuite à télécharger avec achats intégrés, sans dépôt public trouvé, en service en ligne et non en IA locale.** Version 1.35.0 (11 décembre 2026), sources publiques, sans essais pratiques.',
+      '**Swerve: AI Chat & Stories est une appli iPhone de chat avec personnages IA et d’histoires à embranchements, gratuite à télécharger avec achats intégrés, sans dépôt public trouvé, en service en ligne et non en IA locale.** Version 1.35.0 (11 décembre 2026), sources publiques, sans essais pratiques. Le développeur n’indique pour l’instant ni application Android officielle ni APK ; les autres applications et sites « Swerve AI » ne viennent pas de l’entreprise.',
     quickAnswerTop: {
       fr: {
         question: 'Swerve vaut-il l’installation pour le chat avec personnages IA et les histoires sur iPhone ?',
@@ -1081,7 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-ja.webp',
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories は、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhoneアプリで、ダウンロードは無料でアプリ内課金があり、公開リポジトリは見つかっていません。ローカルAIアプリではなく、オンラインサービスです。** App Storeの掲載情報によると、iOS 18.0以降が必要です。このレビューはバージョン1.35.0（最終更新日：2026年12月11日）が対象で、公開されている掲載情報、公式サイト、プライバシー通知、利用規約に基づいており、実機での検証は行っていません。',
+      '**Swerve: AI Chat & Stories は、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhoneアプリで、ダウンロードは無料でアプリ内課金があり、公開リポジトリは見つかっていません。ローカルAIアプリではなく、オンラインサービスです。** App Storeの掲載情報によると、iOS 18.0以降が必要です。このレビューはバージョン1.35.0（最終更新日：2026年12月11日）が対象で、公開されている掲載情報、公式サイト、プライバシー通知、利用規約に基づいており、実機での検証は行っていません。 開発元は現時点で公式のAndroidアプリもAPKも公開しておらず、「Swerve AI」を名乗る他のアプリやサイトは同社のものではありません。',
     quickAnswerTop: {
       ja: {
         question: 'iPhoneでAIキャラクターチャットやストーリーを楽しむなら、Swerveは入れる価値がありますか？',
@@ -1434,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-zh.webp',
@@ -1464,7 +1464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories 是一款用于与AI角色聊天并游玩分支故事的iPhone应用，可免费下载并含应用内购买，未找到公开代码仓库；它是在线服务，而非本地AI应用。** 根据App Store页面，它需要iOS 18.0或更高版本。本评测针对1.35.0版本（最后更新于2026年12月11日），依据公开的页面、官网、隐私声明和条款，并非实际上手测试。',
+      '**Swerve: AI Chat & Stories 是一款用于与AI角色聊天并游玩分支故事的iPhone应用，可免费下载并含应用内购买，未找到公开代码仓库；它是在线服务，而非本地AI应用。** 根据App Store页面，它需要iOS 18.0或更高版本。本评测针对1.35.0版本（最后更新于2026年12月11日），依据公开的页面、官网、隐私声明和条款，并非实际上手测试。 开发者目前没有提供官方Android应用或APK，其他名为“Swerve AI”的应用和网站并非来自该公司。',
     quickAnswerTop: {
       zh: {
         question: '想在iPhone上玩AI角色聊天和故事，Swerve值得安装吗？',
@@ -1787,7 +1787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-es.webp',
@@ -1820,7 +1820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories es una app para iPhone de chat con personajes de IA e historias ramificadas, de descarga gratuita con compras en la app, sin repositorio público encontrado, servicio en línea, no IA local.** Versión 1.35.0 (11 de diciembre de 2026), fuentes públicas, sin pruebas prácticas.',
+      '**Swerve: AI Chat & Stories es una app para iPhone de chat con personajes de IA e historias ramificadas, de descarga gratuita con compras en la app, sin repositorio público encontrado, servicio en línea, no IA local.** Versión 1.35.0 (11 de diciembre de 2026), fuentes públicas, sin pruebas prácticas. El desarrollador no indica todavía ninguna app oficial para Android ni APK, y otras apps y sitios llamados «Swerve AI» no son de la empresa.',
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena instalar Swerve para chatear con personajes de IA y jugar historias en el iPhone?',
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-pt.webp',
@@ -2173,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories é um app para iPhone de chat com personagens de IA e histórias ramificadas, de download gratuito com compras no app, sem repositório público encontrado, como serviço online e não IA local.** Versão 1.35.0 (11 de dezembro de 2026), fontes públicas, sem testes práticos.',
+      '**Swerve: AI Chat & Stories é um app para iPhone de chat com personagens de IA e histórias ramificadas, de download gratuito com compras no app, sem repositório público encontrado, como serviço online e não IA local.** Versão 1.35.0 (11 de dezembro de 2026), fontes públicas, sem testes práticos. O desenvolvedor ainda não informa nenhum app oficial para Android nem APK, e outros apps e sites chamados «Swerve AI» não são da empresa.',
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena instalar o Swerve para chat com personagens de IA e histórias no iPhone?',
@@ -2496,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-ar.webp',
@@ -2526,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories تطبيق iPhone للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة، مجاني التنزيل مع عمليات شراء داخل التطبيق، دون مستودع عام معروف، وهو خدمة إنترنت لا ذكاء اصطناعيًا محليًا.** الإصدار 1.35.0 (11 ديسمبر 2026)، من مصادر عامة ودون اختبار عملي.',
+      '**Swerve: AI Chat & Stories تطبيق iPhone للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة، مجاني التنزيل مع عمليات شراء داخل التطبيق، دون مستودع عام معروف، وهو خدمة إنترنت لا ذكاء اصطناعيًا محليًا.** الإصدار 1.35.0 (11 ديسمبر 2026)، من مصادر عامة ودون اختبار عملي. لا يعرض المطوّر حتى الآن تطبيق أندرويد رسميًا ولا ملف APK، والتطبيقات والمواقع الأخرى باسم «Swerve AI» ليست من الشركة.',
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق Swerve التثبيت للدردشة مع شخصيات الذكاء الاصطناعي ولعب القصص على iPhone؟',
@@ -2849,7 +2849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-ko.webp',
@@ -2879,7 +2879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는 iPhone 앱으로, 무료로 내려받을 수 있고 앱 내 구매가 있으며 공개 저장소는 찾지 못했습니다. 로컬 AI 앱이 아니라 온라인 서비스입니다.** iOS 18.0 이상이 필요하며, 이 리뷰는 버전 1.35.0(2026년 12월 11일 업데이트)을 공개 자료만으로 다루고 직접 사용해 본 결과는 아닙니다.',
+      '**Swerve: AI Chat & Stories는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는 iPhone 앱으로, 무료로 내려받을 수 있고 앱 내 구매가 있으며 공개 저장소는 찾지 못했습니다. 로컬 AI 앱이 아니라 온라인 서비스입니다.** iOS 18.0 이상이 필요하며, 이 리뷰는 버전 1.35.0(2026년 12월 11일 업데이트)을 공개 자료만으로 다루고 직접 사용해 본 결과는 아닙니다. 개발사는 아직 공식 Android 앱이나 APK를 제공한다고 밝히지 않았으며, "Swerve AI"라는 이름의 다른 앱과 사이트는 해당 회사의 것이 아닙니다.',
     quickAnswerTop: {
       ko: {
         question: 'iPhone에서 AI 캐릭터 채팅과 스토리를 즐기려면 Swerve를 설치할 만한가요?',
