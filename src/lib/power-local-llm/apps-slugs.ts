@@ -439,6 +439,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'nativemind':                             'nativemind',
   'audiosmith':                             'audiosmith',
   'atomic':                                 'atomic',
+  'kuku':                                   'kuku',
   'reactive-resume':                        'reactive-resume',
   'paperclip':                              'paperclip',
   'next-ai-draw-io':                        'next-ai-draw-io',

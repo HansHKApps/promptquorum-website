@@ -1539,6 +1539,11 @@
     "urlSlug": "atomic-review",
     "url": "/power-local-llm/atomic-review"
   },
+  "kuku": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kuku-review",
+    "url": "/power-local-llm/kuku-review"
+  },
   "reactive-resume": {
     "cluster": "power-local-llm",
     "urlSlug": "reactive-resume-review",

@@ -5687,6 +5687,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kuku-review",
+        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
+        "url": "/power-local-llm/kuku-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -5724,17 +5732,9 @@
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-business-writing",
-        "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
-        "url": "/local-llms/best-local-llms-business-writing",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 282,
+    "totalCount": 283,
     "capped": true
   },
   "Piper TTS": {
@@ -14625,6 +14625,28 @@
     "totalCount": 11,
     "capped": true
   },
+  "Kuku": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kuku-review",
+        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
+        "url": "/power-local-llm/kuku-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Reactive Resume": {
     "articles": [
       {
@@ -15653,6 +15675,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kuku-review",
+        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
+        "url": "/power-local-llm/kuku-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -15698,17 +15728,9 @@
         "url": "/local-llms/local-llms-vs-cloud-apis",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "page-assist-review",
-        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
-        "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 358,
+    "totalCount": 359,
     "capped": true
   },
   "Qdrant": {
@@ -18790,9 +18812,17 @@
         "url": "/power-local-llm/dictate-keyboard-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SpeakoFlow": {
