@@ -1552,6 +1552,7 @@ const HUB_THEMES: Array<{
       'excire-foto-review',
       'mylio-photos-review',
       'acdsee-photo-studio-ultimate-review',
+      'luminar-neo-review',
       'aftershoot-review',
       'tonfotos-review',
       'controlnet-review',
