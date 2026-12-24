@@ -463,6 +463,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'stability-matrix-review':                'stability-matrix-review',
   'guaardvark-review':                      'guaardvark-review',
   'upscayl-review':                         'upscayl-review',
+  'topaz-gigapixel-review':                 'topaz-gigapixel-review',
   'unbagrnd-review':                        'unbagrnd-review',
   'alh-pro-review':                         'alh-pro-review',
   'phosphene-review':                       'phosphene-review',

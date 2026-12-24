@@ -44713,6 +44713,87 @@
   },
   {
     "lang": "en",
+    "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
+    "excerpt": "Topaz Gigapixel is a paid Mac and Windows image upscaler with optional cloud rendering. Plans, GPU needs, cloud limits and maker claims checked.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Topaz Gigapixel Rezension: Kostenpflichtiger Bild-Upscaler mit optionalem Cloud-Rendering",
+    "excerpt": "Topaz Gigapixel ist ein kostenpflichtiger Bild-Upscaler für Mac und Windows mit optionalem Cloud-Rendering. Tarife, GPU-Bedarf und Cloud-Grenzen geprüft.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/de/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Topaz Gigapixel : upscaler d’images payant avec rendu cloud en option",
+    "excerpt": "Topaz Gigapixel est un upscaler d’images payant pour Mac et Windows avec rendu cloud en option. Formules, GPU requis et limites du cloud vérifiés.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/fr/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Topaz Gigapixelレビュー：クラウドレンダリングも選べる有料の画像アップスケーラー",
+    "excerpt": "Topaz GigapixelはMac・Windows向けの有料画像アップスケーラーで、クラウドレンダリングも選べます。プラン、GPU要件、クラウドの制限を確認しました。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ja/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Topaz Gigapixel 评测：提供可选云端渲染的付费图像放大工具",
+    "excerpt": "Topaz Gigapixel 是适用于 Mac 和 Windows 的付费图像放大工具，提供可选云端渲染。已核对方案、GPU 要求和云端限制。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/zh/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Topaz Gigapixel: escalador de imágenes de pago con renderizado en la nube opcional",
+    "excerpt": "Topaz Gigapixel es un escalador de imágenes de pago para Mac y Windows con renderizado en la nube opcional. Planes, GPU y límites de la nube revisados.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/es/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Topaz Gigapixel: upscaler de imagens pago com renderização na nuvem opcional",
+    "excerpt": "O Topaz Gigapixel é um upscaler de imagens pago para Mac e Windows com renderização na nuvem opcional. Planos, GPU e limites da nuvem verificados.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/pt/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Topaz Gigapixel: أداة مدفوعة لتكبير الصور بمعالجة سحابية اختيارية",
+    "excerpt": "Topaz Gigapixel أداة مدفوعة لتكبير الصور على Mac وWindows بمعالجة سحابية اختيارية. تم فحص الخطط ومتطلبات GPU وحدود السحابة.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ar/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Topaz Gigapixel 리뷰: 클라우드 렌더링을 선택할 수 있는 유료 이미지 업스케일러",
+    "excerpt": "Topaz Gigapixel은 Mac·Windows용 유료 이미지 업스케일러로 선택형 클라우드 렌더링을 지원합니다. 요금제, GPU 요건, 클라우드 제한을 확인했습니다.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ko/power-local-llm/topaz-gigapixel-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "unbagrnd Review: Free Open-Source Local AI Background Remover for Desktop and Android",
     "excerpt": "unbagrnd is a free MIT background remover that, per its maker, runs local AI on your device (Mac, Windows, Linux, Android). Sources checked, not tested.",
     "publishDate": "2026-12-24",

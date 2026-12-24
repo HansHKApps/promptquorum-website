@@ -1566,6 +1566,7 @@ const HUB_THEMES: Array<{
       'chainner-review',
       'topaz-video-review',
       'upscayl-review',
+      'topaz-gigapixel-review',
       'unbagrnd-review',
       'alh-pro-review',
       'stable-diffusion-review',
