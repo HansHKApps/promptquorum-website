@@ -2169,6 +2169,11 @@
     "urlSlug": "guaardvark-review",
     "url": "/power-local-llm/guaardvark-review"
   },
+  "topaz-photo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-photo-review",
+    "url": "/power-local-llm/topaz-photo-review"
+  },
   "upscayl": {
     "cluster": "power-local-llm",
     "urlSlug": "upscayl-review",

@@ -18729,6 +18729,20 @@
     "totalCount": 3,
     "capped": false
   },
+  "Topaz Photo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-photo-review",
+        "title": "Topaz Photo Review: AI Photo Enhancer for Mac and Windows",
+        "url": "/power-local-llm/topaz-photo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Upscayl": {
     "articles": [
       {

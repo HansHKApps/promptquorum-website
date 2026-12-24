@@ -243,8 +243,14 @@
     },
     "src/lib/power-local-llm/articles/doodlenote-review.ts": {
       "reason": "The only dollar amount is the vendor-set optional Sync subscription of USD 10 per user per month, billed in US dollars by Onyx Dev Labs (Stripe) and stated in USD on its pricing page and README; no hardware or retail prices.",
+      "date": "2026-12-24"
+    },
     "src/lib/power-local-llm/articles/kuku-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD prices from kuku.mom: the Pro plan per month, the Team plan per seat per month and the free plan price, stated in US dollars on its pricing page; the Gemini key costs are billed by Google. No hardware or retail prices.",
+      "date": "2026-12-24"
+    },
+    "src/lib/power-local-llm/articles/topaz-photo-review.ts": {
+      "reason": "All dollar amounts are Topaz Labs subscription prices (Personal, Pro, Topaz Studio) billed by the maker in US dollars only, per its currency page (\"Our prices are in USD, and all purchases are processed in USD\") and stated in USD on its product page; no hardware or retail prices.",
       "date": "2026-12-24"
     }
   }

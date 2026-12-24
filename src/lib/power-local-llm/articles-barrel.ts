@@ -85,6 +85,7 @@ import { article as a_utsuwa_review } from './articles/utsuwa-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
 import { article as a_guaardvark_review } from './articles/guaardvark-review'
+import { article as a_topaz_photo_review } from './articles/topaz-photo-review'
 import { article as a_upscayl_review } from './articles/upscayl-review'
 import { article as a_unbagrnd_review } from './articles/unbagrnd-review'
 import { article as a_alh_pro_review } from './articles/alh-pro-review'
@@ -1072,6 +1073,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
   'guaardvark-review':                             a_guaardvark_review,
+  'topaz-photo-review':                            a_topaz_photo_review,
   'upscayl-review':                                a_upscayl_review,
   'unbagrnd-review':                               a_unbagrnd_review,
   'alh-pro-review':                                a_alh_pro_review,
