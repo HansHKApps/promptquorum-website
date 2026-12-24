@@ -2149,6 +2149,11 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "davinci-resolve-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "davinci-resolve-studio-review",
+    "url": "/power-local-llm/davinci-resolve-studio-review"
+  },
   "utsuwa": {
     "cluster": "power-local-llm",
     "urlSlug": "utsuwa-review",

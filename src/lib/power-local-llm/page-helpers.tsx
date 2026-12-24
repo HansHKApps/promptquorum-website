@@ -1573,6 +1573,7 @@ const HUB_THEMES: Array<{
       'diffusionbear-review',
       'amuse-review',
       'stability-matrix-review',
+      'davinci-resolve-studio-review',
       'guaardvark-review',
       'phosphene-review',
       'easy-diffusion-review',

@@ -456,6 +456,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'diffusionbear-review':                   'diffusionbear-review',
   'amuse-review':                           'amuse-review',
   'keeploop-review':                        'keeploop-review',
+  'davinci-resolve-studio-review':          'davinci-resolve-studio-review',
   'thunderai-review':                       'thunderai-review',
   'stability-matrix-review':                'stability-matrix-review',
   'guaardvark-review':                      'guaardvark-review',

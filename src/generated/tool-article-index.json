@@ -18633,6 +18633,20 @@
     "totalCount": 3,
     "capped": false
   },
+  "DaVinci Resolve Studio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "davinci-resolve-studio-review",
+        "title": "DaVinci Resolve Studio Review: The AI Tools of Blackmagic Design's Paid Video Editor",
+        "url": "/power-local-llm/davinci-resolve-studio-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Utsuwa": {
     "articles": [
       {
