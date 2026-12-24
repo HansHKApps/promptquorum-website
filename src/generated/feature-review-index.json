@@ -2184,6 +2184,11 @@
     "urlSlug": "raycast-review",
     "url": "/power-local-llm/raycast-review"
   },
+  "kerlig": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kerlig-review",
+    "url": "/power-local-llm/kerlig-review"
+  },
   "immersive-translate": {
     "cluster": "power-local-llm",
     "urlSlug": "immersive-translate-review",
