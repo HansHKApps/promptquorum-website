@@ -2264,6 +2264,11 @@
     "urlSlug": "superwhisper-review",
     "url": "/power-local-llm/superwhisper-review"
   },
+  "typingmind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typingmind-review",
+    "url": "/power-local-llm/typingmind-review"
+  },
   "yap-dictation": {
     "cluster": "power-local-llm",
     "urlSlug": "yap-dictation-review",
