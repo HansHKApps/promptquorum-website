@@ -1,0 +1,2298 @@
+
+## 2026-12-23 (vs origin/main)
+- GoodWe Profile: Origin, Ownership and Balcony Storage
+- GoodWe Profile: Origin, Owner and Balcony Solar Products
+- Where GoodWe comes from, who controls it and what it sells for balconies: Suzhou base, Shanghai listing, ESA Athena storage and Suncake kit.
+- Readers researching GoodWe as a company and manufacturer, not comparing products to buy
+- According to GoodWe\'s own pages and its 2025 annual report (read on 23 December 2026), GoodWe is a China-based company, founded in 2010, that makes inverters and batteries, including balcony products. This profile sets out where it comes from, who controls it, how its ESA Athena models are specifie
+- **According to GoodWe\'s pages and its 2025 annual report (read on 23 December 2026), GoodWe was founded in 2010, is based in Suzhou, China, has been listed in Shanghai since 2020 and sells balcony storage and the Suncake kit. PromptQuorum did not test them.**
+- According to GoodWe\'s history page and the Shanghai Stock Exchange listing notice (read on 23 December 2026), GoodWe was founded in 2010, has its registered address in the Suzhou New District, China, and has been listed on the Shanghai STAR Market since 4 September 2020 (stock code 688390).
+- According to its 2025 annual report, published on 29 April 2026, the chairman and general manager Huang Min directly holds 30.77% of GoodWe and controls 33.00% together with an employee holding vehicle; the report calls him the controlling shareholder and actual controller.
+- According to GoodWe\'s history page, it opened a manufacturing base in Guangde in 2017, a European headquarters in Germany in 2018 and a first overseas factory in Vietnam in 2024. PromptQuorum did not find which site builds a given balcony product.
+- GoodWe lists the ESA-Athena Series (0.8 kW inverter, 1.92 kWh, expandable to 9.6 kWh) and the newer ESA Athena S3 (0.8 kW or 3 kW, 3–15 kWh) as balcony storage; sources name the two differently, so check the datasheet of the exact model.
+- According to pv magazine (5 January 2026), Wood Mackenzie ranked GoodWe sixth in its H1 2025 inverter ranking; Saur Energy (11 June 2026) places it in the top five of the 2026 ranking. GoodWe also reports Tier 1 listings from S&P Global (2026) and BloombergNEF (Q3 2026). These rate its inverter busi
+- GoodWe\'s ESA-Athena page cites TÜV Rheinland and does not mention VDE-AR-N 4105; a PVBM FAQ cites CE and VDE 4110. PromptQuorum did not read any certificate, so ask the seller which grid-connection certificate applies in your country.
+- GoodWe: Origin and Ownership at a Glance
+- According to the Shanghai Stock Exchange listing notice of 3 September 2020 (read on 23 December 2026), shares of what was then Jiangsu GoodWe Power Supply Technology started trading on the STAR Market on 4 September 2020 under stock code 688390. The 2025 annual report names the company GoodWe Techn
+- According to GoodWe\'s annual report and exchange notice (read on 23 December 2026), GoodWe is a Suzhou-based inverter and battery maker, founded in 2010 and listed in Shanghai since 2020, whose chairman is the controlling shareholder.
+- GoodWe comes from China, is publicly listed and names one controlling shareholder in its own report; PromptQuorum read the documents and did not test the products.
+- The dates below come from GoodWe\'s history page, the Shanghai Stock Exchange notice, GoodWe press releases, trade press and the PVBM site, all read on 23 December 2026.
+- 2010: GoodWe founded; Huang Min has been chairman and general manager since November 2010 (GoodWe history page; 2025 annual report).
+- 2017: manufacturing base in Guangde (GoodWe history page).
+- 2018: GoodWe Europe headquarters in Germany (GoodWe history page).
+- 4 September 2020: shares start trading on the Shanghai STAR Market; GoodWe Japan is also set up in 2020 (exchange notice; GoodWe history page).
+- 2024: first overseas factory in Vietnam and new global headquarters (GoodWe history page).
+- 10 June 2026: TaiyangNews reports GoodWe presenting its ESA Athena balcony storage at SNEC 2026.
+- 26 June 2026: PVBM announces the ESA Athena S3 for Intersolar Europe 2026 (PVBM news).
+- 18 August 2026 and 1 September 2026: GoodWe announces its S&P Global and BloombergNEF Tier 1 listings (GoodWe press releases).
+- ESA Athena Models and Specifications
+- GoodWe\'s pages describe two ESA Athena generations. The ESA-Athena Series (model GW0.8/1.9-ESA-PS-G10) is listed as a 0.8 kW single-phase balcony all-in-one with a 1.92 kWh battery, expandable to 9.6 kWh, four MPPT inputs for up to 2,400 W of PV, 1,500 W off-grid output, 26 kg, IP65 and a 10-year w
+- Where GoodWe Sits in the Balcony Market
+- According to its own pages, GoodWe builds inverters for homes, businesses and utility projects and lists balcony products (ESA Athena storage, the Suncake kit with 200 W panels and a microinverter) among them. PromptQuorum places it with the inverter and battery makers; shop brands such as Anker SOL
+- Rankings and Tier 1 Listings
+- pv magazine reported on 5 January 2026 that Wood Mackenzie ranked GoodWe sixth in its H1 2025 inverter ranking, behind Huawei, Sungrow, SMA, Fronius and Ginlong/Solis. Wood Mackenzie says the ranking covers 23 manufacturers and rates them on eight criteria. Saur Energy (11 June 2026) reports that Go
+- GoodWe\'s ESA-Athena page states that the system is certified by TÜV Rheinland and meets European safety standards; it does not mention VDE-AR-N 4105 (read on 23 December 2026). A PVBM FAQ states that Suncake and the micro storage unit meet key EU safety and grid-connection standards, "such as CE an
+- According to GoodWe\'s pages and annual report (read on 23 December 2026), GoodWe is an inverter and battery-storage maker founded in 2010 in China and listed on the Shanghai STAR Market since 4 September 2020. Its balcony products include the ESA Athena storage and the Suncake kit. PromptQuorum did
+- Where is GoodWe from and where is it made?
+- According to GoodWe\'s history page and annual report (read on 23 December 2026), GoodWe comes from China: founded in 2010, registered address in the Suzhou New District, listed in Shanghai since 2020. Its history page lists a plant in Guangde (2017) and a first overseas factory in Vietnam (2024). P
+- According to its 2025 annual report (published 29 April 2026), GoodWe is a listed company whose chairman and general manager Huang Min directly holds 30.77% and controls 33.00% with an employee holding vehicle; the report calls him the controlling shareholder. Shareholdings change, so check the late
+- According to the PVBM site, PVBM stands for Photovoltaic Building Materials, and it calls itself "GoodWe PVBM Solutions"; GoodWe lists a "PV Building Material" line and the Suncake kit on its own site (read on 23 December 2026). PromptQuorum did not check company registers for the legal relationship
+- What is the difference between the ESA-Athena Series and the ESA Athena S3?
+- GoodWe lists the ESA-Athena Series as a 0.8 kW unit with 1.92 kWh, expandable to 9.6 kWh, and the ESA Athena S3 as a 0.8 kW or 3 kW unit with 3–15 kWh. TaiyangNews uses the S3 name for the 1.92 kWh figures, so names differ between sources; check the model code on the datasheet.
+- Is GoodWe a balcony kit brand like Anker SOLIX?
+- According to its own pages, GoodWe sells the Suncake plug-and-play kit and ESA Athena storage next to its inverter range. Anker SOLIX, EcoFlow and Zendure sell complete kits under their own brand. PromptQuorum did not compare ranges or prices on this page.
+- Does the shop priwatt sell GoodWe products?
+- priwatt describes the GoodWe ESA Athena in a blog post, and the PVBM site names Priwatt as a distribution partner (read on 23 December 2026). Verbraucherzentrale Niedersachsen and pv magazine Deutschland report insolvency proceedings against Priwatt GmbH, so check who handles orders and warranty bef
+- pv magazine (5 January 2026) reports Wood Mackenzie placed GoodWe sixth in H1 2025; Saur Energy (11 June 2026) reports a top-five place in 2026. GoodWe reports S&P Global (2026) and BloombergNEF (Q3 2026) Tier 1 listings. These rate its inverter business as a whole, not its balcony products.
+- Does the ESA Athena have VDE certification?
+- GoodWe\'s ESA-Athena page (read on 23 December 2026) cites TÜV Rheinland and does not mention VDE-AR-N 4105; a PVBM FAQ cites CE and VDE 4110. PromptQuorum did not read a certificate. Ask the seller for the grid-connection certificate that applies in your country.
+- According to GoodWe\'s history page, the company was founded in 2010; the Shanghai Stock Exchange notice says its shares started trading on the STAR Market on 4 September 2020.
+- Does GoodWe have offices outside China?
+- According to GoodWe\'s history and contact pages (read on 23 December 2026), it set up GoodWe Europe in Germany in 2018 and GoodWe Japan in 2020 and lists offices in Tokyo (Chuo-ku) and Seoul (Seocho-gu). PromptQuorum did not visit them.
+- https://en.goodwe.com/company-profile
+- https://en.goodwe.com/company-history
+- https://en.goodwe.com/contact-us
+- GoodWe: Contact and regional offices
+- https://en.goodwe.com/esa-athena
+- GoodWe: ESA-Athena Series
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: 2025 annual report (PDF, Chinese)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Shanghai Stock Exchange: GoodWe listing notice, 3 September 2020 (PDF, Chinese)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: S&P Global Tier 1 release, 18 August 2026
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: BloombergNEF Tier 1 release, 1 September 2026
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wood Mackenzie inverter ranking, 5 January 2026
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: H1 2025 inverter ranking release
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood Mackenzie 2026 ranking, 11 June 2026
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe at SNEC 2026, 10 June 2026
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Priwatt GmbH insolvency
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Priwatt stock sale, 24 November 2026
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog on GoodWe ESA Athena
+- GoodWe: Herkunft, Eigentümer und Balkonspeicher im Profil
+- GoodWe Herkunft: Hersteller, Eigentümer und Balkonprodukte
+- Woher kommt GoodWe, wem gehört es und was bietet es für Balkonkraftwerke? Herstellerland China, Sitz Suzhou, Börse Shanghai, ESA Athena, Suncake.
+- Leser, die GoodWe als Unternehmen und Hersteller recherchieren und keine Kaufvergleiche suchen
+- Laut den eigenen Seiten von GoodWe und dem Jahresbericht 2025 (gelesen am 23. Dezember 2026) ist GoodWe ein 2010 gegründetes Unternehmen aus China, das Wechselrichter und Batterien herstellt, auch für Balkonkraftwerke. Dieses Profil zeigt, woher GoodWe kommt, wer das Unternehmen kontrolliert, wie di
+- **Laut den Seiten von GoodWe und dem Jahresbericht 2025 (gelesen am 23. Dezember 2026) stammt GoodWe aus China: 2010 gegründet, Sitz in Suzhou, seit 2020 in Shanghai börsennotiert, mit Balkonspeichern und dem Suncake-Set im Angebot. PromptQuorum hat sie nicht getestet.**
+- Laut der Firmenchronik von GoodWe und der Mitteilung der Shanghaier Börse (gelesen am 23. Dezember 2026) wurde GoodWe 2010 gegründet, hat seine Anschrift im Suzhou New District in China und ist seit dem 4. September 2020 am STAR Market in Shanghai notiert (Aktiencode 688390). Herstellerland ist dami
+- Laut dem Jahresbericht 2025 vom 29. April 2026 hält der Vorsitzende und Geschäftsführer Huang Min direkt 30,77 % an GoodWe und kontrolliert zusammen mit einer Mitarbeiterbeteiligung 33,00 %; der Bericht nennt ihn beherrschenden Aktionär und tatsächlichen Kontrolleur.
+- Laut der Firmenchronik eröffnete GoodWe 2017 einen Fertigungsstandort in Guangde, 2018 eine Europazentrale in Deutschland und 2024 die erste Auslandsfabrik in Vietnam. PromptQuorum hat nicht gefunden, an welchem Standort ein bestimmtes Balkonprodukt gebaut wird.
+- GoodWe führt die ESA-Athena-Serie (0,8-kW-Wechselrichter, 1,92 kWh, erweiterbar auf 9,6 kWh) und den neueren ESA Athena S3 (0,8 kW oder 3 kW, 3–15 kWh) als Balkonspeicher; Quellen benennen beide unterschiedlich, deshalb im Datenblatt das genaue Modell prüfen.
+- Laut pv magazine (5. Januar 2026) stufte Wood Mackenzie GoodWe im Wechselrichter-Ranking für das erste Halbjahr 2025 auf Platz sechs ein; Saur Energy (11. Juni 2026) nennt GoodWe in den Top fünf des Rankings 2026. GoodWe meldet außerdem Tier-1-Listungen von S&P Global (2026) und BloombergNEF (dritte
+- Die ESA-Athena-Seite von GoodWe nennt TÜV Rheinland und erwähnt VDE-AR-N 4105 nicht; eine FAQ von PVBM nennt CE und VDE 4110. PromptQuorum hat kein Zertifikat gelesen. Fragen Sie den Verkäufer, welches Netzanschlusszertifikat in Ihrem Land gilt.
+- GoodWe Herkunft: Sitz und Eigentümer im Überblick
+- Laut der Mitteilung der Shanghaier Börse vom 3. September 2020 (gelesen am 23. Dezember 2026) begann der Handel mit den Aktien der damaligen Jiangsu GoodWe Power Supply Technology am 4. September 2020 am STAR Market unter dem Aktiencode 688390. Der Jahresbericht 2025 nennt das Unternehmen GoodWe Tec
+- Laut Jahresbericht und Börsenmitteilung (gelesen am 23. Dezember 2026) ist GoodWe ein Wechselrichter- und Batteriehersteller aus Suzhou, 2010 gegründet, seit 2020 in Shanghai börsennotiert, dessen Vorsitzender der beherrschende Aktionär ist.
+- GoodWe kommt aus China, ist börsennotiert und nennt in seinem eigenen Bericht einen beherrschenden Aktionär; PromptQuorum hat die Dokumente gelesen und die Produkte nicht getestet.
+- Die folgenden Daten stammen aus der Firmenchronik von GoodWe, der Mitteilung der Shanghaier Börse, Pressemitteilungen von GoodWe, der Fachpresse und der PVBM-Seite, alle gelesen am 23. Dezember 2026.
+- 2010: Gründung von GoodWe; Huang Min ist seit November 2010 Vorsitzender und Geschäftsführer (Firmenchronik; Jahresbericht 2025).
+- 2017: Fertigungsstandort in Guangde (Firmenchronik von GoodWe).
+- 2018: Europazentrale GoodWe Europe in Deutschland (Firmenchronik von GoodWe).
+- 4. September 2020: Börsenstart am STAR Market in Shanghai; 2020 entsteht auch GoodWe Japan (Börsenmitteilung; Firmenchronik).
+- 2024: erste Auslandsfabrik in Vietnam und neue Konzernzentrale (Firmenchronik von GoodWe).
+- 10. Juni 2026: TaiyangNews berichtet, GoodWe zeige den Balkonspeicher ESA Athena auf der SNEC 2026.
+- 26. Juni 2026: PVBM meldet den ESA Athena S3 zur Intersolar Europe 2026 (Meldung von PVBM).
+- 18. August 2026 und 1. September 2026: GoodWe meldet die Tier-1-Listungen von S&P Global und BloombergNEF (Pressemitteilungen von GoodWe).
+- ESA Athena: Modelle und technische Angaben
+- Die Seiten von GoodWe beschreiben zwei Generationen des ESA Athena. Die ESA-Athena-Serie (Modell GW0.8/1.9-ESA-PS-G10) ist als einphasiges Balkon-All-in-One mit 0,8 kW, 1,92 kWh Batterie (erweiterbar auf 9,6 kWh), vier MPP-Trackern für bis zu 2.400 W PV, 1.500 W Inselbetrieb-Ausgang, 26 kg, IP65 und
+- Wo GoodWe im Balkonkraftwerk-Markt steht
+- Laut den eigenen Seiten baut GoodWe Wechselrichter für Haushalte, Gewerbe und Großprojekte und führt Balkonprodukte darunter auf (ESA-Athena-Speicher, das Suncake-Set mit 200-W-Modulen und Mikrowechselrichter). PromptQuorum ordnet GoodWe den Wechselrichter- und Batterieherstellern zu; Shop-Marken wi
+- Rankings und Tier-1-Listungen
+- pv magazine berichtete am 5. Januar 2026, Wood Mackenzie habe GoodWe im Wechselrichter-Ranking für das erste Halbjahr 2025 auf Platz sechs gesetzt, hinter Huawei, Sungrow, SMA, Fronius und Ginlong/Solis. Laut Wood Mackenzie umfasst das Ranking 23 Hersteller, bewertet nach acht Kriterien. Saur Energy
+- Die ESA-Athena-Seite von GoodWe gibt an, das System sei von TÜV Rheinland zertifiziert und erfülle europäische Sicherheitsstandards; VDE-AR-N 4105 wird dort nicht erwähnt (gelesen am 23. Dezember 2026). Eine PVBM-FAQ gibt an, Suncake und die Mikrospeicher-Einheit erfüllten zentrale EU-Sicherheits- u
+- Regeln zu Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesland und Netzbetreiber; dieses Profil ist keine Rechts- oder Elektroberatung. Fragen Sie Ihren Netzbetreiber oder eine Elektrofachkraft.
+- Laut den Seiten und dem Jahresbericht von GoodWe (gelesen am 23. Dezember 2026) ist GoodWe ein Hersteller von Wechselrichtern und Batteriespeichern, 2010 in China gegründet und seit dem 4. September 2020 am STAR Market in Shanghai notiert. Zu den Balkonprodukten zählen der ESA-Athena-Speicher und da
+- Woher kommt GoodWe? Herkunft, Herstellerland und Produktion
+- Laut der Firmenchronik und dem Jahresbericht von GoodWe (gelesen am 23. Dezember 2026) stammt GoodWe aus China: 2010 gegründet, Anschrift im Suzhou New District, seit 2020 in Shanghai börsennotiert. Herkunfts- und Herstellerland ist damit laut diesen Quellen China. Die Chronik nennt ein Werk in Guan
+- Laut dem Jahresbericht 2025 (veröffentlicht am 29. April 2026) ist GoodWe ein börsennotiertes Unternehmen, dessen Vorsitzender und Geschäftsführer Huang Min direkt 30,77 % hält und mit einer Mitarbeiterbeteiligung 33,00 % kontrolliert; der Bericht nennt ihn beherrschenden Aktionär. Beteiligungen änd
+- Laut der PVBM-Seite steht PVBM für Photovoltaic Building Materials, und sie nennt sich „GoodWe PVBM Solutions“; GoodWe führt auf der eigenen Seite eine Linie „PV Building Material“ und das Suncake-Set (gelesen am 23. Dezember 2026). Das rechtliche Verhältnis hat PromptQuorum nicht in Handelsregister
+- Was unterscheidet die ESA-Athena-Serie vom ESA Athena S3?
+- GoodWe führt die ESA-Athena-Serie als 0,8-kW-Gerät mit 1,92 kWh, erweiterbar auf 9,6 kWh, und den ESA Athena S3 als 0,8-kW- oder 3-kW-Gerät mit 3–15 kWh. TaiyangNews verwendet den S3-Namen für die 1,92-kWh-Werte, die Benennung weicht also zwischen Quellen ab; den Modellcode im Datenblatt prüfen.
+- Ist GoodWe eine Balkonkraftwerk-Marke wie Anker SOLIX?
+- Laut den eigenen Seiten verkauft GoodWe neben seinen Wechselrichtern das Suncake-Plug-and-play-Set und den ESA-Athena-Speicher. Anker SOLIX, EcoFlow und Zendure verkaufen komplette Sets unter eigener Marke. PromptQuorum hat Sortimente und Preise auf dieser Seite nicht verglichen.
+- Verkauft der Shop priwatt GoodWe-Produkte?
+- priwatt beschreibt den GoodWe ESA Athena in einem Blogbeitrag, und die PVBM-Seite nennt Priwatt als Vertriebspartner (gelesen am 23. Dezember 2026). Die Verbraucherzentrale Niedersachsen und pv magazine Deutschland berichten über ein Insolvenzverfahren gegen die Priwatt GmbH; klären Sie daher, wer B
+- Wie wird GoodWe eingestuft?
+- pv magazine (5. Januar 2026) berichtet, Wood Mackenzie habe GoodWe im ersten Halbjahr 2025 auf Platz sechs gesetzt; Saur Energy (11. Juni 2026) nennt einen Platz in den Top fünf für 2026. GoodWe meldet Tier-1-Listungen von S&P Global (2026) und BloombergNEF (drittes Quartal 2026). Sie bewerten das W
+- Hat der ESA Athena eine VDE-Zertifizierung?
+- Die ESA-Athena-Seite von GoodWe (gelesen am 23. Dezember 2026) nennt TÜV Rheinland und erwähnt VDE-AR-N 4105 nicht; eine PVBM-FAQ nennt CE und VDE 4110. PromptQuorum hat kein Zertifikat gelesen. Verlangen Sie vom Verkäufer das Netzanschlusszertifikat, das in Ihrem Land gilt.
+- Laut der Firmenchronik von GoodWe wurde das Unternehmen 2010 gegründet; laut Mitteilung der Shanghaier Börse begann der Aktienhandel am STAR Market am 4. September 2020.
+- Hat GoodWe Standorte außerhalb Chinas?
+- Laut Firmenchronik und Kontaktseiten von GoodWe (gelesen am 23. Dezember 2026) entstand 2018 GoodWe Europe in Deutschland und 2020 GoodWe Japan; aufgeführt sind Büros in Tokio (Chuo-ku) und Seoul (Seocho-gu). PromptQuorum hat sie nicht besucht.
+- https://de.goodwe.com/company-profile
+- GoodWe: Unternehmensprofil
+- https://de.goodwe.com/company-history
+- https://de.goodwe.com/contact-us
+- GoodWe: Kontakt und Niederlassungen
+- https://de.goodwe.com/esa-athena
+- https://de.goodwe.com/esa-athena-s3
+- https://de.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: Jahresbericht 2025 (PDF, Chinesisch)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Shanghaier Börse: Börsenmitteilung zu GoodWe vom 3. September 2020 (PDF, Chinesisch)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: Meldung zur Tier-1-Listung von S&P Global, 18. August 2026 (englisch)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: Meldung zur Tier-1-Listung von BloombergNEF, 1. September 2026 (englisch)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wechselrichter-Ranking von Wood Mackenzie, 5. Januar 2026 (englisch)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: Meldung zum Wechselrichter-Ranking H1 2025 (englisch)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood-Mackenzie-Ranking 2026, 11. Juni 2026 (englisch)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe auf der SNEC 2026, 10. Juni 2026 (englisch)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Insolvenz der Priwatt GmbH
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Verkauf des Priwatt-Lagerbestands, 24. November 2026
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: Blog zum GoodWe ESA Athena
+- GoodWe : origine, propriétaire et stockage pour balcon
+- GoodWe : origine, propriétaire et produits solaires balcon
+- D\'où vient GoodWe, qui le contrôle et que propose-t-il pour le balcon ? Siège à Suzhou, cotation à Shanghai, stockage ESA Athena et kit Suncake.
+- Lecteurs qui se renseignent sur GoodWe comme entreprise et fabricant, sans chercher à comparer des produits à acheter
+- Selon les pages de GoodWe et son rapport annuel 2025 (lus le 23 décembre 2026), GoodWe est une entreprise chinoise, fondée en 2010, qui fabrique des onduleurs et des batteries, y compris pour le balcon. Ce profil présente son origine, qui la contrôle, comment les modèles ESA Athena sont décrits et c
+- **Selon les pages de GoodWe et son rapport annuel 2025 (lus le 23 décembre 2026), GoodWe vient de Chine : fondée en 2010, basée à Suzhou, cotée à Shanghai depuis 2020, avec du stockage pour balcon et le kit Suncake. PromptQuorum ne les a pas testés.**
+- Selon la page d\'historique de GoodWe et l\'avis de cotation de la Bourse de Shanghai (lus le 23 décembre 2026), GoodWe a été fondée en 2010, a son adresse officielle dans le Suzhou New District en Chine et est cotée sur le STAR Market de Shanghai depuis le 4 septembre 2020 (code 688390). Le pays d\
+- Selon son rapport annuel 2025, publié le 29 avril 2026, le président et directeur général Huang Min détient directement 30,77 % de GoodWe et en contrôle 33,00 % avec un véhicule d\'actionnariat salarié ; le rapport le désigne comme actionnaire de contrôle et contrôleur effectif.
+- Selon la page d\'historique, GoodWe a ouvert un site de fabrication à Guangde en 2017, un siège européen en Allemagne en 2018 et sa première usine à l\'étranger au Vietnam en 2024. PromptQuorum n\'a pas trouvé quel site fabrique un produit pour balcon donné.
+- GoodWe présente la série ESA-Athena (onduleur de 0,8 kW, 1,92 kWh, extensible à 9,6 kWh) et l\'ESA Athena S3, plus récent (0,8 kW ou 3 kW, 3 à 15 kWh), comme stockage pour balcon ; les sources les nomment différemment, il faut donc vérifier la fiche technique du modèle exact.
+- Selon pv magazine (5 janvier 2026), Wood Mackenzie a classé GoodWe sixième de son classement des onduleurs du premier semestre 2025 ; Saur Energy (11 juin 2026) le place dans les cinq premiers du classement 2026. GoodWe annonce aussi des listes Tier 1 de S&P Global (2026) et de BloombergNEF (troisiè
+- La page ESA-Athena de GoodWe cite TÜV Rheinland et ne mentionne pas VDE-AR-N 4105 ; une FAQ de PVBM cite CE et VDE 4110. PromptQuorum n\'a lu aucun certificat : demandez au vendeur quel certificat de raccordement au réseau s\'applique dans votre pays.
+- GoodWe : origine et actionnariat en bref
+- Selon l\'avis de cotation de la Bourse de Shanghai du 3 septembre 2020 (lu le 23 décembre 2026), les actions de ce qui s\'appelait alors Jiangsu GoodWe Power Supply Technology ont commencé à s\'échanger sur le STAR Market le 4 septembre 2020 sous le code 688390. Le rapport annuel 2025 nomme l\'entre
+- Selon le rapport annuel et l\'avis de cotation (lus le 23 décembre 2026), GoodWe est un fabricant d\'onduleurs et de batteries basé à Suzhou, fondé en 2010, coté à Shanghai depuis 2020, dont le président est l\'actionnaire de contrôle.
+- GoodWe vient de Chine, est cotée en Bourse et désigne dans son propre rapport un actionnaire de contrôle ; PromptQuorum a lu les documents et n\'a pas testé les produits.
+- Les dates ci-dessous proviennent de la page d\'historique de GoodWe, de l\'avis de la Bourse de Shanghai, des communiqués de GoodWe, de la presse spécialisée et du site PVBM, tous lus le 23 décembre 2026.
+- 2010 : fondation de GoodWe ; Huang Min est président et directeur général depuis novembre 2010 (page d\'historique ; rapport annuel 2025).
+- 2017 : site de fabrication à Guangde (page d\'historique de GoodWe).
+- 2018 : siège européen GoodWe Europe en Allemagne (page d\'historique de GoodWe).
+- 4 septembre 2020 : début de la cotation sur le STAR Market de Shanghai ; GoodWe Japan est aussi créée en 2020 (avis de cotation ; page d\'historique).
+- 2024 : première usine à l\'étranger au Vietnam et nouveau siège mondial (page d\'historique de GoodWe).
+- 10 juin 2026 : TaiyangNews rapporte que GoodWe présente son stockage pour balcon ESA Athena au SNEC 2026.
+- 26 juin 2026 : PVBM annonce l\'ESA Athena S3 pour Intersolar Europe 2026 (actualité de PVBM).
+- 18 août 2026 et 1er septembre 2026 : GoodWe annonce ses listes Tier 1 de S&P Global et de BloombergNEF (communiqués de GoodWe).
+- ESA Athena : modèles et caractéristiques
+- Les pages de GoodWe décrivent deux générations d\'ESA Athena. La série ESA-Athena (modèle GW0.8/1.9-ESA-PS-G10) est présentée comme un tout-en-un monophasé pour balcon de 0,8 kW avec une batterie de 1,92 kWh, extensible à 9,6 kWh, quatre entrées MPPT pour jusqu\'à 2 400 W de photovoltaïque, une sort
+- Où se situe GoodWe sur le marché du solaire balcon
+- Selon ses propres pages, GoodWe construit des onduleurs pour les particuliers, les entreprises et les grands projets, et y range des produits pour balcon (stockage ESA Athena, kit Suncake avec panneaux de 200 W et micro-onduleur). PromptQuorum le classe parmi les fabricants d\'onduleurs et de batter
+- Classements et listes Tier 1
+- pv magazine a rapporté le 5 janvier 2026 que Wood Mackenzie avait classé GoodWe sixième de son classement des onduleurs du premier semestre 2025, derrière Huawei, Sungrow, SMA, Fronius et Ginlong/Solis. Selon Wood Mackenzie, le classement couvre 23 fabricants évalués selon huit critères. Saur Energy
+- La page ESA-Athena de GoodWe indique que le système est certifié par TÜV Rheinland et respecte les normes de sécurité européennes ; elle ne mentionne pas VDE-AR-N 4105 (lu le 23 décembre 2026). Une FAQ de PVBM indique que Suncake et l\'unité de micro-stockage respectent les principales normes europé
+- Les règles de raccordement, de déclaration et de certification varient selon le pays, la région et le gestionnaire de réseau ; ce profil ne constitue ni un conseil juridique ni un conseil électrique. Renseignez-vous auprès de votre gestionnaire de réseau ou d\'un électricien qualifié.
+- Selon les pages et le rapport annuel de GoodWe (lus le 23 décembre 2026), GoodWe est un fabricant d\'onduleurs et de stockage par batterie, fondé en 2010 en Chine et coté sur le STAR Market de Shanghai depuis le 4 septembre 2020. Ses produits pour balcon comprennent le stockage ESA Athena et le kit 
+- D\'où vient GoodWe et où est-il fabriqué ?
+- Selon la page d\'historique et le rapport annuel de GoodWe (lus le 23 décembre 2026), GoodWe vient de Chine : fondée en 2010, adresse dans le Suzhou New District, cotée à Shanghai depuis 2020. Le pays d\'origine est donc la Chine selon ces sources. L\'historique cite une usine à Guangde (2017) et un
+- À qui appartient GoodWe ?
+- Selon son rapport annuel 2025 (publié le 29 avril 2026), GoodWe est une société cotée dont le président et directeur général Huang Min détient directement 30,77 % et en contrôle 33,00 % avec un véhicule d\'actionnariat salarié ; le rapport le désigne comme actionnaire de contrôle. Les participations
+- Qu\'est-ce que PVBM et quel lien avec GoodWe ?
+- Selon le site PVBM, PVBM signifie Photovoltaic Building Materials, et il se présente comme « GoodWe PVBM Solutions » ; GoodWe présente sur son propre site une gamme « PV Building Material » et le kit Suncake (lus le 23 décembre 2026). PromptQuorum n\'a pas consulté les registres du commerce sur le l
+- Quelle différence entre la série ESA-Athena et l\'ESA Athena S3 ?
+- GoodWe présente la série ESA-Athena comme un appareil de 0,8 kW avec 1,92 kWh, extensible à 9,6 kWh, et l\'ESA Athena S3 comme un appareil de 0,8 kW ou 3 kW avec 3 à 15 kWh. TaiyangNews emploie le nom S3 pour les valeurs de 1,92 kWh : les noms varient selon les sources, vérifiez le code du modèle su
+- GoodWe est-il une marque de kits pour balcon comme Anker SOLIX ?
+- Selon ses propres pages, GoodWe vend le kit prêt à brancher Suncake et le stockage ESA Athena à côté de sa gamme d\'onduleurs. Anker SOLIX, EcoFlow et Zendure vendent des kits complets sous leur propre marque. PromptQuorum n\'a comparé ni les gammes ni les prix sur cette page.
+- La boutique priwatt vend-elle des produits GoodWe ?
+- priwatt décrit le GoodWe ESA Athena dans un article de blog, et le site PVBM cite Priwatt comme partenaire de distribution (lus le 23 décembre 2026). Verbraucherzentrale Niedersachsen et pv magazine Deutschland rapportent une procédure d\'insolvabilité contre Priwatt GmbH ; vérifiez qui traite les c
+- Comment GoodWe est-il classé ?
+- pv magazine (5 janvier 2026) rapporte que Wood Mackenzie a placé GoodWe sixième au premier semestre 2025 ; Saur Energy (11 juin 2026) indique une place dans les cinq premiers en 2026. GoodWe annonce des listes Tier 1 de S&P Global (2026) et de BloombergNEF (troisième trimestre 2026). Elles évaluent 
+- L\'ESA Athena a-t-il une certification VDE ?
+- La page ESA-Athena de GoodWe (lue le 23 décembre 2026) cite TÜV Rheinland et ne mentionne pas VDE-AR-N 4105 ; une FAQ de PVBM cite CE et VDE 4110. PromptQuorum n\'a lu aucun certificat. Demandez au vendeur le certificat de raccordement au réseau qui s\'applique dans votre pays.
+- Quand GoodWe a-t-il été fondé et introduit en Bourse ?
+- Selon la page d\'historique de GoodWe, l\'entreprise a été fondée en 2010 ; selon l\'avis de la Bourse de Shanghai, ses actions se sont échangées sur le STAR Market à partir du 4 septembre 2020.
+- GoodWe a-t-il des bureaux hors de Chine ?
+- Selon les pages d\'historique et de contact de GoodWe (lues le 23 décembre 2026), GoodWe Europe a été créée en Allemagne en 2018 et GoodWe Japan en 2020 ; des bureaux sont indiqués à Tokyo (Chuo-ku) et à Séoul (Seocho-gu). PromptQuorum ne les a pas visités.
+- https://fr.goodwe.com/company-profile
+- GoodWe : profil de l\'entreprise
+- https://fr.goodwe.com/company-history
+- https://fr.goodwe.com/contact-us
+- GoodWe : contact et bureaux régionaux
+- https://fr.goodwe.com/esa-athena
+- GoodWe : série ESA-Athena
+- https://fr.goodwe.com/esa-athena-s3
+- https://fr.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe : rapport annuel 2025 (PDF, chinois)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bourse de Shanghai : avis de cotation de GoodWe du 3 septembre 2020 (PDF, chinois)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe : communiqué sur le Tier 1 de S&P Global, 18 août 2026 (anglais)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe : communiqué sur le Tier 1 de BloombergNEF, 1er septembre 2026 (anglais)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine : classement des onduleurs de Wood Mackenzie, 5 janvier 2026 (anglais)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie : communiqué sur le classement des onduleurs H1 2025 (anglais)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy : classement Wood Mackenzie 2026, 11 juin 2026 (anglais)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews : GoodWe au SNEC 2026, 10 juin 2026 (anglais)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN : VDE-AR-N 4105:2026-03 (allemand)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN : VDE-AR-N 4110 (allemand)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen : insolvabilité de Priwatt GmbH (allemand)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland : vente du stock de Priwatt, 24 novembre 2026 (allemand)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt : blog sur le GoodWe ESA Athena (allemand)
+- GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要
+- GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要
+- GoodWeはどこの国の会社で、誰が支配し、ベランダ向けに何を出しているのか。蘇州の本社、上海上場、ESA Athena蓄電池とSuncakeキットを出典付きで整理します。
+- GoodWeを企業・メーカーとして調べたい読者(購入比較が目的ではない方)
+- GoodWe自身のページと2025年度年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年設立の中国の企業で、パワコン(インバーター)と蓄電池を製造し、ベランダ向け製品も扱っています。このプロフィールでは、出身国、支配株主、ESA Athenaの仕様の記載、ランキングと認証の内容を整理します。PromptQuorumはGoodWeの製品を試験していません。
+- **GoodWeのページと2025年度年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年設立の中国企業で、蘇州に拠点を置き、2020年から上海市場に上場し、ベランダ向け蓄電池とSuncakeキットを扱っています。PromptQuorumは試験していません。**
+- GoodWeの沿革ページと上海証券取引所の上場通知(2026年12月23日に読み取った)によると、GoodWeは2010年に設立され、登記住所は中国の蘇州新区にあり、2020年9月4日から上海のSTAR Marketに上場しています(銘柄コード688390)。これらの出典では、出身国は中国です。
+- 2026年4月29日公表の2025年度年次報告書によると、会長兼総経理のHuang Min氏がGoodWe株の30.77%を直接保有し、従業員持株の仕組みを合わせて33.00%を支配しています。報告書は同氏を支配株主かつ実質支配者としています。
+- 沿革ページによると、GoodWeは2017年に広徳の製造拠点、2018年にドイツの欧州本社、2024年にベトナムの初の海外工場を開設しました。特定のベランダ向け製品をどの拠点で造っているかは、PromptQuorumでは確認できませんでした。
+- GoodWeは、ESA-Athenaシリーズ(0.8 kWインバーター、1.92 kWh、9.6 kWhまで拡張)と、新しいESA Athena S3(0.8 kWまたは3 kW、3~15 kWh)をベランダ向け蓄電池として掲載しています。出典によって呼び名が異なるため、購入前に正確なモデルのデータシートを確認してください。
+- pv magazine(2026年1月5日)によると、Wood Mackenzieは2025年上期のインバーターランキングでGoodWeを6位としました。Saur Energy(2026年6月11日)は2026年版の上位5社に挙げています。GoodWeはS&P Global(2026年)とBloombergNEF(2026年第3四半期)のTier 1掲載も発表しています。これらはインバーター事業全体の評価で、ベランダ向け製品の評価ではありません。
+- GoodWeのESA-AthenaページはTÜV Rheinlandに言及し、VDE-AR-N 4105には触れていません。PVBMのFAQはCEとVDE 4110を挙げています。PromptQuorumは認証書を読んでいません。お住まいの国で必要な系統連系の認証書を販売店に確認してください。
+- 2020年9月3日付の上海証券取引所の上場通知(2026年12月23日に読み取った)によると、当時の江蘇固徳威電源科技(Jiangsu GoodWe Power Supply Technology)の株式は、2020年9月4日にSTAR Marketで銘柄コード688390として取引が始まりました。2025年度年次報告書は社名をGoodWe Technologies Co., Ltd.とし、登記住所を蘇州新区のZijin Road 90としています。同報告書によると、2010年11月から会長兼総経理を務めるHuang Min氏が30.77%を直接保有し、従業員持株の仕組みを含め33.00%を支
+- 年次報告書と取引所の通知(2026年12月23日に読み取った)によると、GoodWeは蘇州に拠点を置くインバーター・蓄電池メーカーで、2010年設立、2020年から上海に上場し、会長が支配株主です。
+- GoodWeは中国の上場企業で、自社の報告書で支配株主を明示しています。PromptQuorumは文書を読んだだけで、製品は試験していません。
+- 以下の日付は、GoodWeの沿革ページ、上海証券取引所の通知、GoodWeのプレスリリース、専門メディア、PVBMのサイトによるもので、すべて2026年12月23日に読み取りました。
+- 2010年:GoodWe設立。Huang Min氏は2010年11月から会長兼総経理(沿革ページ、2025年度年次報告書)。
+- 2017年:広徳に製造拠点(GoodWe沿革ページ)。
+- 2018年:ドイツにGoodWe Europe本社(GoodWe沿革ページ)。
+- 2020年9月4日:上海STAR Marketで取引開始。同年にGoodWe Japanも設立(取引所の通知、沿革ページ)。
+- 2024年:ベトナムに初の海外工場、新しいグローバル本社(GoodWe沿革ページ)。
+- 2026年6月10日:TaiyangNewsが、GoodWeがSNEC 2026でベランダ向け蓄電池ESA Athenaを展示したと報道。
+- 2026年6月26日:PVBMがIntersolar Europe 2026向けにESA Athena S3を発表(PVBMのニュース)。
+- 2026年8月18日と9月1日:GoodWeがS&P GlobalとBloombergNEFのTier 1掲載を発表(GoodWeのプレスリリース)。
+- GoodWeのページは、ESA Athenaの2世代を掲載しています。ESA-Athenaシリーズ(型式GW0.8/1.9-ESA-PS-G10)は、0.8 kWの単相ベランダ向けオールインワンで、1.92 kWhのバッテリー(9.6 kWhまで拡張)、最大2,400 WのPV入力に対応する4系統のMPPT、1,500 Wの自立出力、26 kg、IP65、10年保証と記載されています。ESA Athena S3は「0.8kW/3kW」、3~15 kWh、4系統のMPPT、20 dB未満のファンレス設計、2モードのプラグアンドプレイ設置と記載されています。PVBMのFAQによると、バックアップ出
+- GoodWe自身のページによると、同社は家庭、法人、大規模案件向けのインバーターを造り、ベランダ向け製品(ESA Athena蓄電池、200 Wパネルとマイクロインバーター付きのSuncakeキット)もその中に挙げています。PromptQuorumはGoodWeをインバーター・蓄電池メーカーの側に位置づけます。Anker SOLIX、EcoFlow、Zendureのような販売ブランドは、完成キットを自社名で売っています。PVBMのサイトは、SolarV GmbH、Priwatt、Enerunity GmbH、WEECOOを販売パートナーとして挙げ、priwattはブログでESA Athenaを
+- pv magazineは2026年1月5日に、Wood Mackenzieが2025年上期のインバーターランキングでGoodWeを、Huawei、Sungrow、SMA、Fronius、Ginlong/Solisに次ぐ6位としたと報じました。Wood Mackenzieによると、このランキングは23社を8つの基準で評価しています。Saur Energy(2026年6月11日)は、GoodWeとEnphaseが2026年版の上位5社に入ったと伝えています。GoodWeはまた、S&P Global Energyが2026年報告年度のTier 1 PVインバーターサプライヤーに選んだ(2年連続、20
+- GoodWeのESA-Athenaページは、システムがTÜV Rheinlandの認証を受け、欧州の安全基準を満たすと記載しています。VDE-AR-N 4105には触れていません(2026年12月23日に読み取った)。PVBMのFAQは、Suncakeとマイクロ蓄電ユニットが「CEやVDE 4110など」EUの主要な安全・系統連系規格を満たすとしています。VDE FNNは、VDE-AR-N 4105:2026-03を低圧系統への発電設備の接続に関するドイツの国内規格、VDE-AR-N 4110を中圧系統の技術的な接続規則と説明しています。PromptQuorumはこれらの製品の認証書を読んでい
+- 系統連系、届出、認証のルールは国、地域、電力会社によって異なります。このプロフィールは法律・電気工事の助言ではありません。電力会社または有資格の電気工事士にご確認ください。
+- GoodWeのページと年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年に中国で設立されたインバーター・蓄電池メーカーで、2020年9月4日から上海のSTAR Marketに上場しています。ベランダ向け製品にはESA Athena蓄電池とSuncakeキットがあります。PromptQuorumは試験していません。
+- GoodWeはどこの国の会社で、どこで造られていますか?
+- GoodWeの沿革ページと年次報告書(2026年12月23日に読み取った)によると、GoodWeは中国の企業で、2010年設立、登記住所は蘇州新区、2020年から上海に上場しています。これらの出典では、出身国は中国です。沿革には広徳の工場(2017年)とベトナムの初の海外工場(2024年)が記載されています。特定のベランダ向け製品をどの拠点で造っているかは、PromptQuorumでは確認できませんでした。
+- 2025年度年次報告書(2026年4月29日公表)によると、GoodWeは上場企業で、会長兼総経理のHuang Min氏が30.77%を直接保有し、従業員持株の仕組みと合わせて33.00%を支配しています。報告書は同氏を支配株主としています。持株比率は変わるため、最新の開示資料をご確認ください。
+- PVBMとは何で、GoodWeとどう関係しますか?
+- PVBMのサイトによると、PVBMはPhotovoltaic Building Materialsの略で、「GoodWe PVBM Solutions」を名乗っています。GoodWeも自社サイトで「PV Building Material」の製品群とSuncakeキットを掲載しています(2026年12月23日に読み取った)。法的な関係は、PromptQuorumは商業登記で確認していません。
+- ESA-AthenaシリーズとESA Athena S3の違いは何ですか?
+- GoodWeは、ESA-Athenaシリーズを0.8 kW・1.92 kWh(9.6 kWhまで拡張)、ESA Athena S3を0.8 kWまたは3 kW・3~15 kWhとして掲載しています。TaiyangNewsは1.92 kWhの数値にS3の名称を使っており、出典によって呼び名が違います。データシートの型式を確認してください。
+- GoodWeはAnker SOLIXのようなベランダキットのブランドですか?
+- GoodWe自身のページによると、同社はインバーターの製品群に加えて、プラグアンドプレイのSuncakeキットとESA Athena蓄電池を販売しています。Anker SOLIX、EcoFlow、Zendureは完成キットを自社ブランドで販売しています。PromptQuorumはこのページで製品ラインや価格を比較していません。
+- 販売店のpriwattはGoodWe製品を扱っていますか?
+- priwattはブログでGoodWe ESA Athenaを紹介し、PVBMのサイトはPriwattを販売パートナーとして挙げています(2026年12月23日に読み取った)。Verbraucherzentrale Niedersachsenとpv magazine DeutschlandはPriwatt GmbHに対する倒産手続きを報じているため、この掲載に頼る前に、注文と保証を誰が扱うかを確認してください。
+- pv magazine(2026年1月5日)は、Wood Mackenzieが2025年上期にGoodWeを6位としたと報じ、Saur Energy(2026年6月11日)は2026年に上位5社に入ったと伝えています。GoodWeはS&P Global(2026年)とBloombergNEF(2026年第3四半期)のTier 1掲載を発表しています。これらはインバーター事業全体の評価で、ベランダ向け製品の評価ではありません。
+- GoodWeのESA-Athenaページ(2026年12月23日に読み取った)はTÜV Rheinlandに言及し、VDE-AR-N 4105には触れていません。PVBMのFAQはCEとVDE 4110を挙げています。PromptQuorumは認証書を読んでいません。お住まいの国で適用される系統連系の認証書を販売店に確認してください。
+- GoodWeの沿革ページによると、同社は2010年に設立されました。上海証券取引所の通知によると、株式は2020年9月4日にSTAR Marketで取引が始まりました。
+- GoodWeの沿革ページと連絡先ページ(2026年12月23日に読み取った)によると、2018年にドイツでGoodWe Europe、2020年にGoodWe Japanが設立され、東京(中央区)とソウル(瑞草区)の拠点が掲載されています。PromptQuorumは訪問していません。
+- https://jp.goodwe.com/company-profile
+- https://jp.goodwe.com/company-history
+- https://jp.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- GoodWe:ESA-Athenaシリーズ(英語)
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe:2025年度年次報告書(PDF、中国語)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 上海証券取引所:GoodWe上場通知、2020年9月3日(PDF、中国語)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe:S&P Global Tier 1のリリース、2026年8月18日(英語)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe:BloombergNEF Tier 1のリリース、2026年9月1日(英語)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine:Wood Mackenzieのインバーターランキング、2026年1月5日(英語)
+- https://www.woodmac.com/ja/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie:2025年上期インバーターランキングのリリース
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy:Wood Mackenzie 2026年ランキング、2026年6月11日(英語)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews:SNEC 2026のGoodWe、2026年6月10日(英語)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN:VDE-AR-N 4105:2026-03(ドイツ語)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN:VDE-AR-N 4110(ドイツ語)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen:Priwatt GmbHの倒産(ドイツ語)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland:Priwatt在庫の売却、2026年11月24日(ドイツ語)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt:GoodWe ESA Athenaのブログ(ドイツ語)
+- GoodWe公司简介:来历、控股股东与阳台储能产品
+- GoodWe公司简介:来历、控股股东与阳台储能产品
+- GoodWe来自哪里、由谁控制、为阳台提供什么产品?苏州总部、上海上市、ESA Athena储能和Suncake套件,并附资料来源和读取日期。
+- 想把GoodWe当作公司和制造商来了解的读者,而不是做购买比较
+- 根据GoodWe自己的页面和2025年年度报告(读取于2026年12月23日),GoodWe是一家2010年成立的中国公司,生产逆变器和电池,也包括阳台产品。本简介说明它来自哪里、由谁控制、ESA Athena型号如何标注,以及排名和认证怎么说。PromptQuorum没有测试任何GoodWe产品。
+- **根据GoodWe页面和2025年年度报告(读取于2026年12月23日),GoodWe成立于2010年,总部位于中国苏州,2020年起在上海上市,提供阳台储能和Suncake套件。PromptQuorum没有测试这些产品。**
+- 根据GoodWe的发展历程页面和上海证券交易所上市公告(读取于2026年12月23日),GoodWe成立于2010年,注册地址在中国苏州高新区,自2020年9月4日起在上海证券交易所科创板上市(股票代码688390)。按这些来源,其来源国是中国。
+- 根据2026年4月29日发布的2025年年度报告,董事长兼总经理黄敏直接持有GoodWe 30.77%的股份,连同员工持股平台共控制33.00%;报告称他是控股股东和实际控制人。
+- 根据发展历程页面,GoodWe于2017年建成广德制造基地,2018年在德国设立欧洲总部,2024年在越南开设首家海外工厂。PromptQuorum没有查到某款阳台产品具体在哪个基地生产。
+- GoodWe将ESA-Athena系列(0.8 kW逆变器,1.92 kWh,可扩展到9.6 kWh)和较新的ESA Athena S3(0.8 kW或3 kW,3–15 kWh)列为阳台储能;不同来源的叫法不一致,购买前请核对具体型号的数据手册。
+- 据pv magazine(2026年1月5日)报道,Wood Mackenzie在2025年上半年逆变器排名中将GoodWe列为第六;Saur Energy(2026年6月11日)称其进入2026年排名前五。GoodWe还公布了S&P Global(2026年)和BloombergNEF(2026年第三季度)的Tier 1名单。这些评价针对其逆变器业务,而非阳台产品。
+- GoodWe的ESA-Athena页面提到TÜV Rheinland,没有提到VDE-AR-N 4105;PVBM的常见问题提到CE和VDE 4110。PromptQuorum没有读取任何证书,请向卖家询问您所在国家适用的并网证书。
+- 根据上海证券交易所2020年9月3日的上市公告(读取于2026年12月23日),当时名为江苏固德威电源科技(Jiangsu GoodWe Power Supply Technology)的公司股票于2020年9月4日在科创板开始交易,股票代码688390。2025年年度报告将公司名称写为固德威技术股份有限公司(GoodWe Technologies Co., Ltd.),注册地址为苏州高新区紫金路90号。报告称,自2010年11月起担任董事长兼总经理的黄敏直接持股30.77%,连同员工持股平台共控制33.00%,并列出了广德(中国)和越南的生产销售子公司,以及一家德国子公司。GoodWe网站设
+- 根据年度报告和交易所公告(读取于2026年12月23日),GoodWe是总部位于苏州的逆变器和电池制造商,2010年成立,2020年起在上海上市,其董事长是控股股东。
+- GoodWe来自中国,是上市公司,并在自己的报告中点明了控股股东;PromptQuorum读取了这些文件,没有测试产品。
+- 以下日期来自GoodWe的发展历程页面、上海证券交易所公告、GoodWe新闻稿、行业媒体和PVBM网站,均读取于2026年12月23日。
+- 2010年:GoodWe成立;黄敏自2010年11月起担任董事长兼总经理(发展历程页面;2025年年度报告)。
+- 2017年:广德制造基地(GoodWe发展历程页面)。
+- 2018年:德国GoodWe Europe欧洲总部(GoodWe发展历程页面)。
+- 2020年9月4日:在上海科创板开始交易;同年成立GoodWe Japan(交易所公告;发展历程页面)。
+- 2024年:越南首家海外工厂和新的全球总部(GoodWe发展历程页面)。
+- 2026年6月10日:TaiyangNews报道GoodWe在SNEC 2026展示ESA Athena阳台储能。
+- 2026年6月26日:PVBM为Intersolar Europe 2026发布ESA Athena S3(PVBM新闻)。
+- 2026年8月18日和9月1日:GoodWe宣布入选S&P Global和BloombergNEF的Tier 1名单(GoodWe新闻稿)。
+- GoodWe页面描述了两代ESA Athena。ESA-Athena系列(型号GW0.8/1.9-ESA-PS-G10)标注为0.8 kW单相阳台一体机,电池1.92 kWh(可扩展到9.6 kWh),四路MPPT输入,光伏输入最高2,400 W,离网输出1,500 W,重26 kg,防护等级IP65,质保10年。ESA Athena S3标注为“0.8kW/3kW”,3–15 kWh,四路MPPT,无风扇设计,噪声低于20 dB,支持两种模式的即插即用安装;据PVBM的常见问题,其备用输出为3,000 W,初代Athena为1,500 W。TaiyangNews(2026年6月10日)用“E
+- 根据自己的页面,GoodWe为家庭、企业和大型项目制造逆变器,并把阳台产品(ESA Athena储能、配200 W组件和微型逆变器的Suncake套件)列在其中。PromptQuorum把它归入逆变器和电池制造商一侧;Anker SOLIX、EcoFlow和Zendure等店铺品牌则以自有品牌销售完整套件。PVBM网站列出SolarV GmbH、Priwatt、Enerunity GmbH和WEECOO为分销伙伴,priwatt在博客中介绍了ESA Athena。Verbraucherzentrale Niedersachsen和pv magazine Deutschland(2026年11月
+- pv magazine在2026年1月5日报道,Wood Mackenzie在2025年上半年逆变器排名中把GoodWe列为第六,排在华为、阳光电源、SMA、Fronius和锦浪科技之后。Wood Mackenzie表示,该排名涵盖23家制造商,依据八项标准评分。Saur Energy(2026年6月11日)称,GoodWe和Enphase位列2026年排名前五。GoodWe还表示,S&P Global Energy将其列为2026报告年度的Tier 1光伏逆变器供应商(连续第二年,2026年8月18日),BloombergNEF将其列入2026年第三季度Tier 1逆变器名单(2026年9月
+- GoodWe的ESA-Athena页面称该系统获得TÜV Rheinland认证并符合欧洲安全标准;页面没有提到VDE-AR-N 4105(读取于2026年12月23日)。PVBM的常见问题称,Suncake和微储能单元符合欧盟主要的安全与并网标准,“如CE和VDE 4110”。VDE FNN将VDE-AR-N 4105:2026-03描述为发电设备接入低压电网的德国国家标准,将VDE-AR-N 4110描述为中压电网的技术接入规则。PromptQuorum没有读取这些产品的任何证书。购买前,请向卖家询问您所在国家适用的并网证书。
+- 并网、登记和认证规则因国家、地区和电网公司而异;本简介不构成法律或电气方面的建议。请咨询您的电网公司或有资质的电工。
+- 根据GoodWe的页面和年度报告(读取于2026年12月23日),GoodWe是2010年在中国成立的逆变器和储能电池制造商,自2020年9月4日起在上海证券交易所科创板上市。其阳台产品包括ESA Athena储能和Suncake套件。PromptQuorum没有测试这些产品。
+- 根据GoodWe的发展历程页面和年度报告(读取于2026年12月23日),GoodWe来自中国:2010年成立,注册地址在苏州高新区,2020年起在上海上市。按这些来源,其来源国是中国。发展历程提到广德工厂(2017年)和越南首家海外工厂(2024年)。PromptQuorum没有查到某款阳台产品具体在哪个基地生产。
+- 根据2025年年度报告(2026年4月29日发布),GoodWe是上市公司,董事长兼总经理黄敏直接持股30.77%,连同员工持股平台共控制33.00%;报告称他是控股股东。持股会变化,请查看最新的交易所披露文件。
+- 根据PVBM网站,PVBM是Photovoltaic Building Materials的缩写,并自称“GoodWe PVBM Solutions”;GoodWe在自己的网站上列有“PV Building Material”产品线和Suncake套件(读取于2026年12月23日)。两者的法律关系,PromptQuorum没有通过商业登记核实。
+- ESA-Athena系列与ESA Athena S3有什么区别?
+- GoodWe把ESA-Athena系列列为0.8 kW、1.92 kWh(可扩展到9.6 kWh),把ESA Athena S3列为0.8 kW或3 kW、3–15 kWh。TaiyangNews用S3的名称描述1.92 kWh的数据,不同来源叫法不一,请核对数据手册上的型号代码。
+- GoodWe是像Anker SOLIX那样的阳台套件品牌吗?
+- 根据自己的页面,GoodWe在逆变器产品之外,还销售即插即用的Suncake套件和ESA Athena储能。Anker SOLIX、EcoFlow和Zendure则以自有品牌销售完整套件。PromptQuorum在本页没有比较产品线或价格。
+- priwatt在博客中介绍了GoodWe ESA Athena,PVBM网站把Priwatt列为分销伙伴(读取于2026年12月23日)。Verbraucherzentrale Niedersachsen和pv magazine Deutschland报道了针对Priwatt GmbH的破产程序;在依赖该商品页面之前,请先弄清楚由谁处理订单和保修。
+- pv magazine(2026年1月5日)报道Wood Mackenzie在2025年上半年将GoodWe列为第六;Saur Energy(2026年6月11日)称其在2026年进入前五。GoodWe公布了S&P Global(2026年)和BloombergNEF(2026年第三季度)的Tier 1名单。这些评价针对其整体逆变器业务,而非阳台产品。
+- GoodWe的ESA-Athena页面(读取于2026年12月23日)提到TÜV Rheinland,没有提到VDE-AR-N 4105;PVBM的常见问题提到CE和VDE 4110。PromptQuorum没有读取任何证书。请向卖家索取您所在国家适用的并网证书。
+- 根据GoodWe的发展历程页面,公司成立于2010年;根据上海证券交易所公告,其股票自2020年9月4日起在科创板交易。
+- 根据GoodWe的发展历程和联系页面(读取于2026年12月23日),2018年在德国成立GoodWe Europe,2020年成立GoodWe Japan,并列出了东京(中央区)和首尔(瑞草区)的办公室。PromptQuorum没有实地走访。
+- https://en.goodwe.com/company-profile
+- https://en.goodwe.com/company-history
+- https://en.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions(英文)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 上海证券交易所:GoodWe上市公告,2020年9月3日(PDF,中文)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe:S&P Global Tier 1新闻稿,2026年8月18日(英文)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe:BloombergNEF Tier 1新闻稿,2026年9月1日(英文)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine:Wood Mackenzie逆变器排名,2026年1月5日(英文)
+- https://www.woodmac.com/zh/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie:2025年上半年逆变器排名新闻稿
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy:Wood Mackenzie 2026年排名,2026年6月11日(英文)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews:SNEC 2026上的GoodWe,2026年6月10日(英文)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN:VDE-AR-N 4105:2026-03(德文)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN:VDE-AR-N 4110(德文)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen:Priwatt GmbH破产(德文)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland:Priwatt库存出售,2026年11月24日(德文)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt:GoodWe ESA Athena博客(德文)
+- GoodWe: origen, propietario y almacenamiento para balcón
+- GoodWe: origen, propietario y productos solares de balcón
+- De dónde es GoodWe, quién lo controla y qué ofrece para balcones: sede en Suzhou, cotización en Shanghái, almacenamiento ESA Athena y kit Suncake.
+- Lectores que investigan a GoodWe como empresa y fabricante, sin buscar comparar productos para comprar
+- Según las páginas de GoodWe y su informe anual de 2025 (leídos el 23 de diciembre de 2026), GoodWe es una empresa china, fundada en 2010, que fabrica inversores y baterías, también para balcones. Este perfil explica de dónde procede, quién la controla, cómo se describen los modelos ESA Athena y qué 
+- **Según las páginas de GoodWe y su informe anual de 2025 (leídos el 23 de diciembre de 2026), GoodWe procede de China: fundada en 2010, con sede en Suzhou, cotiza en Shanghái desde 2020 y ofrece almacenamiento para balcón y el kit Suncake. PromptQuorum no los probó.**
+- Según la página de historia de GoodWe y el aviso de cotización de la Bolsa de Shanghái (leídos el 23 de diciembre de 2026), GoodWe se fundó en 2010, tiene su domicilio en el Suzhou New District, en China, y cotiza en el STAR Market de Shanghái desde el 4 de septiembre de 2020 (código 688390). El paí
+- Según su informe anual de 2025, publicado el 29 de abril de 2026, el presidente y director general Huang Min posee directamente el 30,77 % de GoodWe y controla el 33,00 % junto con un vehículo de participación de empleados; el informe lo describe como accionista de control y controlador real.
+- Según la página de historia, GoodWe abrió una base de fabricación en Guangde en 2017, una sede europea en Alemania en 2018 y su primera fábrica en el extranjero, en Vietnam, en 2024. PromptQuorum no encontró en qué planta se fabrica un producto concreto para balcón.
+- GoodWe presenta la serie ESA-Athena (inversor de 0,8 kW, 1,92 kWh, ampliable a 9,6 kWh) y el más reciente ESA Athena S3 (0,8 kW o 3 kW, 3–15 kWh) como almacenamiento para balcón; las fuentes los nombran de forma distinta, así que revisa la ficha técnica del modelo exacto.
+- Según pv magazine (5 de enero de 2026), Wood Mackenzie colocó a GoodWe en sexto lugar de su ranking de inversores del primer semestre de 2025; Saur Energy (11 de junio de 2026) lo sitúa entre los cinco primeros del ranking de 2026. GoodWe también comunica listados Tier 1 de S&P Global (2026) y Bloom
+- La página ESA-Athena de GoodWe cita a TÜV Rheinland y no menciona VDE-AR-N 4105; una FAQ de PVBM cita CE y VDE 4110. PromptQuorum no leyó ningún certificado: pregunta al vendedor qué certificado de conexión a red se aplica en tu país.
+- GoodWe: origen y propiedad de un vistazo
+- Según el aviso de cotización de la Bolsa de Shanghái del 3 de septiembre de 2020 (leído el 23 de diciembre de 2026), las acciones de la entonces Jiangsu GoodWe Power Supply Technology empezaron a negociarse en el STAR Market el 4 de septiembre de 2020 con el código 688390. El informe anual de 2025 l
+- Según el informe anual y el aviso bursátil (leídos el 23 de diciembre de 2026), GoodWe es un fabricante de inversores y baterías con sede en Suzhou, fundado en 2010 y cotizado en Shanghái desde 2020, cuyo presidente es el accionista de control.
+- GoodWe procede de China, cotiza en bolsa y nombra en su propio informe a un accionista de control; PromptQuorum leyó los documentos y no probó los productos.
+- Las fechas siguientes proceden de la página de historia de GoodWe, el aviso de la Bolsa de Shanghái, comunicados de GoodWe, prensa especializada y el sitio de PVBM, todos leídos el 23 de diciembre de 2026.
+- 2010: se funda GoodWe; Huang Min es presidente y director general desde noviembre de 2010 (página de historia; informe anual de 2025).
+- 2017: base de fabricación en Guangde (página de historia de GoodWe).
+- 2018: sede europea GoodWe Europe en Alemania (página de historia de GoodWe).
+- 4 de septiembre de 2020: comienza la cotización en el STAR Market de Shanghái; en 2020 también se crea GoodWe Japan (aviso bursátil; página de historia).
+- 2024: primera fábrica en el extranjero, en Vietnam, y nueva sede global (página de historia de GoodWe).
+- 10 de junio de 2026: TaiyangNews informa de que GoodWe presenta su almacenamiento de balcón ESA Athena en SNEC 2026.
+- 26 de junio de 2026: PVBM anuncia el ESA Athena S3 para Intersolar Europe 2026 (noticia de PVBM).
+- 18 de agosto de 2026 y 1 de septiembre de 2026: GoodWe anuncia sus listados Tier 1 de S&P Global y BloombergNEF (comunicados de GoodWe).
+- ESA Athena: modelos y especificaciones
+- Las páginas de GoodWe describen dos generaciones del ESA Athena. La serie ESA-Athena (modelo GW0.8/1.9-ESA-PS-G10) figura como un todo en uno monofásico para balcón de 0,8 kW con batería de 1,92 kWh, ampliable a 9,6 kWh, cuatro entradas MPPT para hasta 2.400 W de fotovoltaica, salida aislada de 1.50
+- Dónde se sitúa GoodWe en el mercado de solar de balcón
+- Según sus propias páginas, GoodWe fabrica inversores para hogares, empresas y grandes proyectos y incluye entre ellos productos de balcón (almacenamiento ESA Athena y el kit Suncake con paneles de 200 W y microinversor). PromptQuorum lo sitúa entre los fabricantes de inversores y baterías; marcas de
+- Rankings y listados Tier 1
+- pv magazine informó el 5 de enero de 2026 de que Wood Mackenzie colocó a GoodWe en sexto lugar de su ranking de inversores del primer semestre de 2025, tras Huawei, Sungrow, SMA, Fronius y Ginlong/Solis. Según Wood Mackenzie, el ranking abarca 23 fabricantes valorados con ocho criterios. Saur Energy
+- La página ESA-Athena de GoodWe indica que el sistema está certificado por TÜV Rheinland y cumple normas europeas de seguridad; no menciona VDE-AR-N 4105 (leído el 23 de diciembre de 2026). Una FAQ de PVBM afirma que Suncake y la unidad de microalmacenamiento cumplen normas clave de seguridad y conex
+- Las reglas de conexión a red, registro y certificación varían según el país, la región y la distribuidora; este perfil no es asesoramiento jurídico ni eléctrico. Consulta con tu distribuidora o con un electricista cualificado.
+- Según las páginas y el informe anual de GoodWe (leídos el 23 de diciembre de 2026), GoodWe es un fabricante de inversores y almacenamiento con baterías, fundado en 2010 en China y cotizado en el STAR Market de Shanghái desde el 4 de septiembre de 2020. Sus productos de balcón incluyen el almacenamie
+- ¿De dónde es GoodWe y dónde se fabrica?
+- Según la página de historia y el informe anual de GoodWe (leídos el 23 de diciembre de 2026), GoodWe procede de China: fundada en 2010, domicilio en el Suzhou New District y cotizada en Shanghái desde 2020. El país de origen es, por tanto, China según estas fuentes. La historia cita una planta en Gu
+- Según su informe anual de 2025 (publicado el 29 de abril de 2026), GoodWe es una empresa cotizada cuyo presidente y director general, Huang Min, posee directamente el 30,77 % y controla el 33,00 % con un vehículo de participación de empleados; el informe lo describe como accionista de control. Las p
+- ¿Qué es PVBM y qué relación tiene con GoodWe?
+- Según el sitio de PVBM, PVBM significa Photovoltaic Building Materials y se presenta como «GoodWe PVBM Solutions»; GoodWe muestra en su propio sitio una línea «PV Building Material» y el kit Suncake (leídos el 23 de diciembre de 2026). PromptQuorum no consultó registros mercantiles sobre la relación
+- ¿Qué diferencia hay entre la serie ESA-Athena y el ESA Athena S3?
+- GoodWe presenta la serie ESA-Athena como un equipo de 0,8 kW con 1,92 kWh, ampliable a 9,6 kWh, y el ESA Athena S3 como un equipo de 0,8 kW o 3 kW con 3–15 kWh. TaiyangNews usa el nombre S3 para las cifras de 1,92 kWh, de modo que los nombres varían según la fuente; revisa el código del modelo en la
+- ¿Es GoodWe una marca de kits de balcón como Anker SOLIX?
+- Según sus propias páginas, GoodWe vende el kit plug-and-play Suncake y el almacenamiento ESA Athena junto a su gama de inversores. Anker SOLIX, EcoFlow y Zendure venden kits completos con su propia marca. PromptQuorum no comparó gamas ni precios en esta página.
+- ¿Vende la tienda priwatt productos de GoodWe?
+- priwatt describe el GoodWe ESA Athena en una entrada de blog, y el sitio de PVBM nombra a Priwatt como socio de distribución (leídos el 23 de diciembre de 2026). Verbraucherzentrale Niedersachsen y pv magazine Deutschland informan de un procedimiento de insolvencia contra Priwatt GmbH; averigua quié
+- ¿Cómo está clasificado GoodWe?
+- pv magazine (5 de enero de 2026) informa de que Wood Mackenzie lo colocó en sexto lugar en el primer semestre de 2025; Saur Energy (11 de junio de 2026) indica un puesto entre los cinco primeros en 2026. GoodWe comunica listados Tier 1 de S&P Global (2026) y BloombergNEF (tercer trimestre de 2026). 
+- ¿Tiene el ESA Athena certificación VDE?
+- La página ESA-Athena de GoodWe (leída el 23 de diciembre de 2026) cita a TÜV Rheinland y no menciona VDE-AR-N 4105; una FAQ de PVBM cita CE y VDE 4110. PromptQuorum no leyó ningún certificado. Pide al vendedor el certificado de conexión a red que se aplique en tu país.
+- Según la página de historia de GoodWe, la empresa se fundó en 2010; según el aviso de la Bolsa de Shanghái, sus acciones empezaron a negociarse en el STAR Market el 4 de septiembre de 2020.
+- ¿Tiene GoodWe oficinas fuera de China?
+- Según las páginas de historia y contacto de GoodWe (leídas el 23 de diciembre de 2026), GoodWe Europe se creó en Alemania en 2018 y GoodWe Japan en 2020; figuran oficinas en Tokio (Chuo-ku) y Seúl (Seocho-gu). PromptQuorum no las visitó.
+- https://es.goodwe.com/company-profile
+- GoodWe: perfil de la empresa
+- https://es.goodwe.com/company-history
+- https://es.goodwe.com/contact-us
+- GoodWe: contacto y oficinas regionales
+- https://es.goodwe.com/esa-athena
+- https://es.goodwe.com/esa-athena-s3
+- https://es.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: informe anual de 2025 (PDF, chino)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bolsa de Shanghái: aviso de cotización de GoodWe del 3 de septiembre de 2020 (PDF, chino)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: comunicado sobre el Tier 1 de S&P Global, 18 de agosto de 2026 (inglés)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: comunicado sobre el Tier 1 de BloombergNEF, 1 de septiembre de 2026 (inglés)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: ranking de inversores de Wood Mackenzie, 5 de enero de 2026 (inglés)
+- https://www.woodmac.com/es/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: comunicado del ranking de inversores H1 2025
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: ranking de Wood Mackenzie 2026, 11 de junio de 2026 (inglés)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe en SNEC 2026, 10 de junio de 2026 (inglés)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03 (alemán)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110 (alemán)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: insolvencia de Priwatt GmbH (alemán)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: venta del stock de Priwatt, 24 de noviembre de 2026 (alemán)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog sobre el GoodWe ESA Athena (alemán)
+- GoodWe: origem, proprietário e armazenamento para varanda
+- GoodWe: origem, proprietário e produtos solares de varanda
+- De onde é a GoodWe, quem a controla e o que oferece para varandas: sede em Suzhou, listagem em Xangai, armazenamento ESA Athena e kit Suncake.
+- Leitores que pesquisam a GoodWe como empresa e fabricante, sem buscar comparar produtos para comprar
+- Segundo as páginas da GoodWe e seu relatório anual de 2025 (lidos em 23 de dezembro de 2026), a GoodWe é uma empresa chinesa, fundada em 2010, que fabrica inversores e baterias, inclusive para varandas. Este perfil mostra de onde ela vem, quem a controla, como os modelos ESA Athena são descritos e o
+- **Segundo a GoodWe e seu relatório anual de 2025 (lidos em 23 de dezembro de 2026), a empresa vem da China: fundada em 2010, sediada em Suzhou, listada em Xangai desde 2020, com armazenamento para varanda e o kit Suncake. A PromptQuorum não os testou.**
+- Segundo a página de história da GoodWe e o aviso de listagem da Bolsa de Xangai (lidos em 23 de dezembro de 2026), a GoodWe foi fundada em 2010, tem endereço no Suzhou New District, na China, e é listada no STAR Market de Xangai desde 4 de setembro de 2020 (código 688390). O país de origem é, portan
+- Segundo seu relatório anual de 2025, publicado em 29 de abril de 2026, o presidente e diretor-geral Huang Min detém diretamente 30,77 % da GoodWe e controla 33,00 % junto com um veículo de participação de funcionários; o relatório o descreve como acionista controlador e controlador efetivo.
+- Segundo a página de história, a GoodWe abriu uma base de fabricação em Guangde em 2017, uma sede europeia na Alemanha em 2018 e sua primeira fábrica no exterior, no Vietnã, em 2024. A PromptQuorum não encontrou em qual unidade um produto específico para varanda é fabricado.
+- A GoodWe apresenta a série ESA-Athena (inversor de 0,8 kW, 1,92 kWh, expansível até 9,6 kWh) e o mais novo ESA Athena S3 (0,8 kW ou 3 kW, 3 a 15 kWh) como armazenamento para varanda; as fontes os nomeiam de formas diferentes, por isso confira a ficha técnica do modelo exato.
+- Segundo a pv magazine (5 de janeiro de 2026), a Wood Mackenzie colocou a GoodWe em sexto lugar no ranking de inversores do primeiro semestre de 2025; a Saur Energy (11 de junho de 2026) a situa entre os cinco primeiros do ranking de 2026. A GoodWe também divulga listagens Tier 1 da S&P Global (2026)
+- A página ESA-Athena da GoodWe cita a TÜV Rheinland e não menciona a VDE-AR-N 4105; uma FAQ da PVBM cita CE e VDE 4110. A PromptQuorum não leu nenhum certificado: pergunte ao vendedor qual certificado de conexão à rede vale no seu país.
+- GoodWe: origem e propriedade em resumo
+- Segundo o aviso de listagem da Bolsa de Xangai de 3 de setembro de 2020 (lido em 23 de dezembro de 2026), as ações da então Jiangsu GoodWe Power Supply Technology começaram a ser negociadas no STAR Market em 4 de setembro de 2020 com o código 688390. O relatório anual de 2025 chama a empresa de Good
+- Segundo o relatório anual e o aviso da bolsa (lidos em 23 de dezembro de 2026), a GoodWe é uma fabricante de inversores e baterias sediada em Suzhou, fundada em 2010 e listada em Xangai desde 2020, cujo presidente é o acionista controlador.
+- A GoodWe vem da China, tem capital aberto e nomeia no próprio relatório um acionista controlador; a PromptQuorum leu os documentos e não testou os produtos.
+- As datas abaixo vêm da página de história da GoodWe, do aviso da Bolsa de Xangai, de comunicados da GoodWe, da imprensa especializada e do site da PVBM, todos lidos em 23 de dezembro de 2026.
+- 2010: fundação da GoodWe; Huang Min é presidente e diretor-geral desde novembro de 2010 (página de história; relatório anual de 2025).
+- 2017: base de fabricação em Guangde (página de história da GoodWe).
+- 2018: sede europeia GoodWe Europe na Alemanha (página de história da GoodWe).
+- 4 de setembro de 2020: início da negociação no STAR Market de Xangai; em 2020 também surge a GoodWe Japan (aviso da bolsa; página de história).
+- 2024: primeira fábrica no exterior, no Vietnã, e nova sede global (página de história da GoodWe).
+- 10 de junho de 2026: a TaiyangNews relata que a GoodWe apresenta seu armazenamento para varanda ESA Athena na SNEC 2026.
+- 26 de junho de 2026: a PVBM anuncia o ESA Athena S3 para a Intersolar Europe 2026 (notícia da PVBM).
+- 18 de agosto de 2026 e 1º de setembro de 2026: a GoodWe anuncia as listagens Tier 1 da S&P Global e da BloombergNEF (comunicados da GoodWe).
+- ESA Athena: modelos e especificações
+- As páginas da GoodWe descrevem duas gerações do ESA Athena. A série ESA-Athena (modelo GW0.8/1.9-ESA-PS-G10) é listada como um tudo-em-um monofásico para varanda de 0,8 kW com bateria de 1,92 kWh, expansível até 9,6 kWh, quatro entradas MPPT para até 2.400 W de fotovoltaico, saída off-grid de 1.500 
+- Onde a GoodWe se posiciona no mercado de solar de varanda
+- Segundo as próprias páginas, a GoodWe fabrica inversores para residências, empresas e grandes projetos e inclui entre eles produtos para varanda (armazenamento ESA Athena e o kit Suncake com painéis de 200 W e microinversor). A PromptQuorum a coloca entre os fabricantes de inversores e baterias; mar
+- Rankings e listagens Tier 1
+- A pv magazine relatou em 5 de janeiro de 2026 que a Wood Mackenzie colocou a GoodWe em sexto lugar no ranking de inversores do primeiro semestre de 2025, atrás de Huawei, Sungrow, SMA, Fronius e Ginlong/Solis. Segundo a Wood Mackenzie, o ranking abrange 23 fabricantes avaliados por oito critérios. A
+- A página ESA-Athena da GoodWe informa que o sistema é certificado pela TÜV Rheinland e atende a normas europeias de segurança; ela não menciona a VDE-AR-N 4105 (lido em 23 de dezembro de 2026). Uma FAQ da PVBM afirma que o Suncake e a unidade de microarmazenamento atendem a normas centrais de segura
+- As regras de conexão à rede, registro e certificação variam conforme o país, o estado e a distribuidora; este perfil não é aconselhamento jurídico nem elétrico. Consulte sua distribuidora ou um eletricista qualificado.
+- Segundo as páginas e o relatório anual da GoodWe (lidos em 23 de dezembro de 2026), a GoodWe é uma fabricante de inversores e armazenamento com baterias, fundada em 2010 na China e listada no STAR Market de Xangai desde 4 de setembro de 2020. Seus produtos para varanda incluem o armazenamento ESA At
+- De onde é a GoodWe e onde ela fabrica?
+- Segundo a página de história e o relatório anual da GoodWe (lidos em 23 de dezembro de 2026), a GoodWe vem da China: fundada em 2010, endereço no Suzhou New District, listada em Xangai desde 2020. O país de origem é, portanto, a China, segundo essas fontes. A história cita uma fábrica em Guangde (20
+- Segundo o relatório anual de 2025 (publicado em 29 de abril de 2026), a GoodWe é uma empresa de capital aberto cujo presidente e diretor-geral, Huang Min, detém diretamente 30,77 % e controla 33,00 % com um veículo de participação de funcionários; o relatório o descreve como acionista controlador. A
+- O que é a PVBM e qual a relação com a GoodWe?
+- Segundo o site da PVBM, a sigla significa Photovoltaic Building Materials, e ele se apresenta como «GoodWe PVBM Solutions»; a GoodWe mostra no próprio site uma linha «PV Building Material» e o kit Suncake (lidos em 23 de dezembro de 2026). A PromptQuorum não consultou registros empresariais sobre a 
+- Qual a diferença entre a série ESA-Athena e o ESA Athena S3?
+- A GoodWe lista a série ESA-Athena como um equipamento de 0,8 kW com 1,92 kWh, expansível até 9,6 kWh, e o ESA Athena S3 como um equipamento de 0,8 kW ou 3 kW com 3 a 15 kWh. A TaiyangNews usa o nome S3 para os valores de 1,92 kWh, então os nomes variam entre as fontes; confira o código do modelo na 
+- A GoodWe é uma marca de kits para varanda como a Anker SOLIX?
+- Segundo as próprias páginas, a GoodWe vende o kit plug-and-play Suncake e o armazenamento ESA Athena ao lado de sua linha de inversores. Anker SOLIX, EcoFlow e Zendure vendem kits completos com marca própria. A PromptQuorum não comparou linhas nem preços nesta página.
+- A loja priwatt vende produtos da GoodWe?
+- A priwatt descreve o GoodWe ESA Athena em um post de blog, e o site da PVBM cita a Priwatt como parceira de distribuição (lidos em 23 de dezembro de 2026). A Verbraucherzentrale Niedersachsen e a pv magazine Deutschland relatam um processo de insolvência contra a Priwatt GmbH; descubra quem cuida de
+- Como a GoodWe é classificada?
+- A pv magazine (5 de janeiro de 2026) relata que a Wood Mackenzie a colocou em sexto lugar no primeiro semestre de 2025; a Saur Energy (11 de junho de 2026) indica um lugar entre os cinco primeiros em 2026. A GoodWe divulga listagens Tier 1 da S&P Global (2026) e da BloombergNEF (terceiro trimestre d
+- O ESA Athena tem certificação VDE?
+- A página ESA-Athena da GoodWe (lida em 23 de dezembro de 2026) cita a TÜV Rheinland e não menciona a VDE-AR-N 4105; uma FAQ da PVBM cita CE e VDE 4110. A PromptQuorum não leu nenhum certificado. Peça ao vendedor o certificado de conexão à rede que vale no seu país.
+- Quando a GoodWe foi fundada e quando abriu o capital?
+- Segundo a página de história da GoodWe, a empresa foi fundada em 2010; segundo o aviso da Bolsa de Xangai, suas ações começaram a ser negociadas no STAR Market em 4 de setembro de 2020.
+- A GoodWe tem escritórios fora da China?
+- Segundo as páginas de história e contato da GoodWe (lidas em 23 de dezembro de 2026), a GoodWe Europe foi criada na Alemanha em 2018 e a GoodWe Japan em 2020; constam escritórios em Tóquio (Chuo-ku) e Seul (Seocho-gu). A PromptQuorum não os visitou.
+- https://br.goodwe.com/company-profile
+- GoodWe: perfil da empresa
+- https://br.goodwe.com/company-history
+- https://br.goodwe.com/contact-us
+- GoodWe: contato e escritórios regionais
+- https://en.goodwe.com/esa-athena
+- GoodWe: série ESA-Athena (inglês)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe: ESA Athena S3 (inglês)
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions (inglês)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: relatório anual de 2025 (PDF, chinês)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bolsa de Xangai: aviso de listagem da GoodWe de 3 de setembro de 2020 (PDF, chinês)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: comunicado sobre o Tier 1 da S&P Global, 18 de agosto de 2026 (inglês)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: comunicado sobre o Tier 1 da BloombergNEF, 1º de setembro de 2026 (inglês)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: ranking de inversores da Wood Mackenzie, 5 de janeiro de 2026 (inglês)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: comunicado do ranking de inversores H1 2025 (inglês)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: ranking da Wood Mackenzie 2026, 11 de junho de 2026 (inglês)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe na SNEC 2026, 10 de junho de 2026 (inglês)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03 (alemão)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110 (alemão)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: insolvência da Priwatt GmbH (alemão)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: venda do estoque da Priwatt, 24 de novembro de 2026 (alemão)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog sobre o GoodWe ESA Athena (alemão)
+- GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات
+- GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات
+- من أين تأتي GoodWe، ومن يسيطر عليها، وماذا تقدّم للشرفات؟ مقرّ في سوتشو، إدراج في شنغهاي، تخزين ESA Athena وطقم Suncake، مع المصادر المقروءة في 2026.
+- قراء يبحثون عن GoodWe بوصفها شركة ومصنّعًا، لا لمقارنة منتجات قبل الشراء
+- وفق صفحات GoodWe نفسها وتقريرها السنوي لعام 2025 (قُرئ في 23 ديسمبر 2026)، GoodWe شركة صينية تأسست عام 2010 وتصنّع العاكسات والبطاريات، ومنها منتجات للشرفات. يعرض هذا الملف من أين جاءت الشركة، ومن يسيطر عليها، وكيف تُوصف نماذج ESA Athena، وما الذي تقوله التصنيفات والشهادات. لم تختبر PromptQuorum أي 
+- **وفق صفحات GoodWe وتقريرها السنوي لعام 2025 (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe عام 2010 في الصين ومقرها سوتشو، وهي مدرجة في شنغهاي منذ 2020 وتبيع تخزين الشرفات وطقم Suncake. لم تختبرها PromptQuorum.**
+- وفق صفحة تاريخ GoodWe وإشعار الإدراج الصادر عن بورصة شنغهاي (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe عام 2010، وعنوانها المسجّل في منطقة Suzhou New District بالصين، وهي مدرجة في سوق STAR Market بشنغهاي منذ 4 سبتمبر 2020 (رمز السهم 688390). وبحسب هذه المصادر فبلد المنشأ هو الصين.
+- وفق تقريرها السنوي لعام 2025 الصادر في 29 أبريل 2026، يملك رئيس مجلس الإدارة والمدير العام Huang Min مباشرةً 30.77% من GoodWe ويتحكم في 33.00% مع كيان لملكية الموظفين؛ ويصفه التقرير بالمساهم المسيطر والمتحكم الفعلي.
+- وفق صفحة التاريخ، افتتحت GoodWe قاعدة تصنيع في Guangde عام 2017، ومقرًا أوروبيًا في ألمانيا عام 2018، وأول مصنع خارجي في فيتنام عام 2024. لم تجد PromptQuorum أي موقع يُصنَّع فيه منتج معيّن للشرفات.
+- تعرض GoodWe سلسلة ESA-Athena (عاكس 0.8 kW وبطارية 1.92 kWh قابلة للتوسعة حتى 9.6 kWh) والطراز الأحدث ESA Athena S3 (0.8 kW أو 3 kW، من 3 إلى 15 kWh) بوصفها تخزينًا للشرفات؛ وتسمّيهما المصادر بأسماء مختلفة، لذا راجع ورقة البيانات للطراز المحدد.
+- وفق pv magazine (5 يناير 2026)، وضعت Wood Mackenzie شركة GoodWe في المرتبة السادسة في تصنيف العاكسات للنصف الأول من 2025؛ وتذكر Saur Energy (11 يونيو 2026) أنها ضمن الخمس الأوائل في تصنيف 2026. وتعلن GoodWe أيضًا إدراجها في قوائم Tier 1 لدى S&P Global (2026) وBloombergNEF (الربع الثالث 2026). وهي تق
+- تذكر صفحة ESA-Athena لدى GoodWe شهادة TÜV Rheinland ولا تذكر VDE-AR-N 4105؛ وتذكر إحدى أسئلة PVBM الشائعة CE وVDE 4110. لم تقرأ PromptQuorum أي شهادة، فاسأل البائع عن شهادة الربط بالشبكة السارية في بلدك.
+- GoodWe — الأصل والملكية في لمحة
+- وفق إشعار الإدراج الصادر عن بورصة شنغهاي بتاريخ 3 سبتمبر 2020 (قُرئ في 23 ديسمبر 2026)، بدأ تداول أسهم شركة Jiangsu GoodWe Power Supply Technology (اسمها آنذاك) في سوق STAR Market في 4 سبتمبر 2020 برمز 688390. ويسمّي التقرير السنوي لعام 2025 الشركة GoodWe Technologies Co., Ltd. ويذكر عنوانها المسجّل
+- وفق التقرير السنوي وإشعار البورصة (قُرئ في 23 ديسمبر 2026)، GoodWe مصنّع عاكسات وبطاريات مقرّه سوتشو، تأسس عام 2010 ومدرج في شنغهاي منذ 2020، ورئيس مجلس إدارته هو المساهم المسيطر.
+- GoodWe شركة صينية مدرجة في البورصة وتسمّي في تقريرها مساهمًا مسيطرًا؛ قرأت PromptQuorum المستندات ولم تختبر المنتجات.
+- التواريخ التالية مأخوذة من صفحة تاريخ GoodWe وإشعار بورصة شنغهاي وبيانات GoodWe الصحفية والصحافة المتخصصة وموقع PVBM، وقد قُرئت جميعها في 23 ديسمبر 2026.
+- 2010 — تأسيس GoodWe؛ Huang Min رئيس مجلس الإدارة والمدير العام منذ نوفمبر 2010 (صفحة التاريخ؛ التقرير السنوي 2025).
+- 2017 — قاعدة تصنيع في Guangde (صفحة تاريخ GoodWe).
+- 2018 — المقر الأوروبي GoodWe Europe في ألمانيا (صفحة تاريخ GoodWe).
+- 4 سبتمبر 2020 — بدء التداول في سوق STAR Market بشنغهاي؛ وتأسست GoodWe Japan في العام نفسه (إشعار البورصة؛ صفحة التاريخ).
+- 2024 — أول مصنع خارجي في فيتنام ومقر عالمي جديد (صفحة تاريخ GoodWe).
+- 10 يونيو 2026 — تفيد TaiyangNews بأن GoodWe عرضت تخزين الشرفات ESA Athena في SNEC 2026.
+- 26 يونيو 2026 — تعلن PVBM عن ESA Athena S3 لمعرض Intersolar Europe 2026 (خبر PVBM).
+- 18 أغسطس و1 سبتمبر 2026 — تعلن GoodWe إدراجها في قوائم Tier 1 لدى S&P Global وBloombergNEF (بيانات GoodWe الصحفية).
+- ESA Athena — الطرازات والمواصفات
+- تصف صفحات GoodWe جيلين من ESA Athena. تُعرض سلسلة ESA-Athena (الطراز GW0.8/1.9-ESA-PS-G10) بوصفها جهازًا متكاملًا أحادي الطور للشرفات بقدرة 0.8 kW مع بطارية 1.92 kWh قابلة للتوسعة حتى 9.6 kWh، وأربعة مداخل MPPT لقدرة PV تصل إلى 2,400 W، وخرج خارج الشبكة 1,500 W، ووزن 26 kg، ودرجة حماية IP65، وضمان 1
+- موقع GoodWe في سوق الطاقة الشمسية للشرفات
+- وفق صفحاتها الخاصة، تصنّع GoodWe عاكسات للمنازل والشركات والمشاريع الكبيرة وتدرج بينها منتجات للشرفات (تخزين ESA Athena وطقم Suncake بألواح 200 W وعاكس صغير). وتضعها PromptQuorum ضمن مصنّعي العاكسات والبطاريات؛ أما علامات المتاجر مثل Anker SOLIX وEcoFlow وZendure فتبيع أطقمًا كاملة باسمها. ويذكر موق
+- ذكرت pv magazine في 5 يناير 2026 أن Wood Mackenzie وضعت GoodWe في المرتبة السادسة في تصنيف العاكسات للنصف الأول من 2025، بعد Huawei وSungrow وSMA وFronius وGinlong/Solis. وبحسب Wood Mackenzie يشمل التصنيف 23 مصنّعًا يُقيَّمون وفق ثمانية معايير. وتذكر Saur Energy (11 يونيو 2026) أن GoodWe وEnphase أك
+- تذكر صفحة ESA-Athena لدى GoodWe أن النظام معتمد من TÜV Rheinland ويستوفي معايير السلامة الأوروبية، ولا تذكر VDE-AR-N 4105 (قُرئ في 23 ديسمبر 2026). وتذكر إحدى أسئلة PVBM الشائعة أن Suncake ووحدة التخزين الصغيرة تستوفيان معايير السلامة والربط بالشبكة الرئيسية في الاتحاد الأوروبي، «مثل CE وVDE 4110». 
+- تختلف قواعد الربط بالشبكة والتسجيل والاعتماد بحسب البلد والمنطقة وشركة الكهرباء؛ هذا الملف ليس استشارة قانونية أو كهربائية. راجع شركة الكهرباء أو كهربائيًا مؤهلًا.
+- وفق صفحات GoodWe وتقريرها السنوي (قُرئ في 23 ديسمبر 2026)، GoodWe مصنّع عاكسات وتخزين بالبطاريات تأسس عام 2010 في الصين ومدرج في سوق STAR Market بشنغهاي منذ 4 سبتمبر 2020. وتشمل منتجاتها للشرفات تخزين ESA Athena وطقم Suncake. لم تختبرها PromptQuorum.
+- من أين تأتي GoodWe وأين تُصنَّع منتجاتها؟
+- وفق صفحة تاريخ GoodWe وتقريرها السنوي (قُرئ في 23 ديسمبر 2026)، تأتي GoodWe من الصين: تأسست عام 2010، وعنوانها المسجّل في Suzhou New District، ومدرجة في شنغهاي منذ 2020. وبحسب هذه المصادر فبلد المنشأ هو الصين. وتذكر صفحة التاريخ مصنعًا في Guangde (2017) وأول مصنع خارجي في فيتنام (2024). لم تجد Promp
+- وفق تقريرها السنوي لعام 2025 (صدر في 29 أبريل 2026)، GoodWe شركة مدرجة يملك رئيس مجلس إدارتها ومديرها العام Huang Min مباشرةً 30.77% ويتحكم في 33.00% مع كيان لملكية الموظفين؛ ويصفه التقرير بالمساهم المسيطر. تتغير الحصص، فراجع أحدث إفصاح لدى البورصة.
+- ما هي PVBM وما علاقتها بـ GoodWe؟
+- وفق موقع PVBM، يرمز الاسم إلى Photovoltaic Building Materials، ويقدّم الموقع نفسه باسم «GoodWe PVBM Solutions»؛ وتعرض GoodWe في موقعها خط منتجات «PV Building Material» وطقم Suncake (قُرئ في 23 ديسمبر 2026). لم تتحقق PromptQuorum من العلاقة القانونية في السجلات التجارية.
+- ما الفرق بين سلسلة ESA-Athena وطراز ESA Athena S3؟
+- تعرض GoodWe سلسلة ESA-Athena بقدرة 0.8 kW وسعة 1.92 kWh قابلة للتوسعة حتى 9.6 kWh، وتعرض ESA Athena S3 بقدرة 0.8 kW أو 3 kW وسعة من 3 إلى 15 kWh. وتستخدم TaiyangNews اسم S3 لأرقام 1.92 kWh، فالأسماء تختلف بين المصادر؛ راجع رمز الطراز في ورقة البيانات.
+- هل GoodWe علامة أطقم للشرفات مثل Anker SOLIX؟
+- وفق صفحاتها الخاصة، تبيع GoodWe طقم Suncake الجاهز للتركيب وتخزين ESA Athena إلى جانب عاكساتها. أما Anker SOLIX وEcoFlow وZendure فتبيع أطقمًا كاملة بعلامتها. لم تقارن PromptQuorum الفئات أو الأسعار في هذه الصفحة.
+- هل يبيع متجر priwatt منتجات GoodWe؟
+- تصف priwatt الجهاز GoodWe ESA Athena في تدوينة، ويذكر موقع PVBM شركة Priwatt شريك توزيع (قُرئ في 23 ديسمبر 2026). وأفادت Verbraucherzentrale Niedersachsen وpv magazine Deutschland بإجراءات إعسار ضد Priwatt GmbH؛ فتحقق ممن يعالج الطلبات والضمان قبل الاعتماد على هذا الإدراج.
+- تفيد pv magazine (5 يناير 2026) بأن Wood Mackenzie وضعتها في المرتبة السادسة في النصف الأول من 2025؛ وتذكر Saur Energy (11 يونيو 2026) أنها ضمن الخمس الأوائل في 2026. وتعلن GoodWe إدراجها في قوائم Tier 1 لدى S&P Global (2026) وBloombergNEF (الربع الثالث 2026). وهي تقيّم أعمال العاكسات ككل، لا منتجات
+- هل لدى ESA Athena شهادة VDE؟
+- تذكر صفحة ESA-Athena لدى GoodWe (قُرئ في 23 ديسمبر 2026) شهادة TÜV Rheinland ولا تذكر VDE-AR-N 4105؛ وتذكر إحدى أسئلة PVBM الشائعة CE وVDE 4110. لم تقرأ PromptQuorum أي شهادة. اطلب من البائع شهادة الربط بالشبكة السارية في بلدك.
+- متى تأسست GoodWe ومتى أُدرجت في البورصة؟
+- وفق صفحة تاريخ GoodWe، تأسست الشركة عام 2010؛ ووفق إشعار بورصة شنغهاي بدأ تداول أسهمها في سوق STAR Market في 4 سبتمبر 2020.
+- هل لدى GoodWe مكاتب خارج الصين؟
+- وفق صفحتي التاريخ والاتصال لدى GoodWe (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe Europe في ألمانيا عام 2018 وGoodWe Japan عام 2020، وتُدرج مكاتب في طوكيو (Chuo-ku) وسيول (Seocho-gu). لم تزرها PromptQuorum.
+- https://en.goodwe.com/company-profile
+- GoodWe — نبذة عن الشركة (بالإنجليزية)
+- https://en.goodwe.com/company-history
+- GoodWe — التاريخ (بالإنجليزية)
+- https://en.goodwe.com/contact-us
+- GoodWe — الاتصال والمكاتب الإقليمية (بالإنجليزية)
+- https://en.goodwe.com/esa-athena
+- GoodWe — سلسلة ESA-Athena (بالإنجليزية)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe — ESA Athena S3 (بالإنجليزية)
+- https://en.goodwe.com/suncake
+- GoodWe — Suncake (بالإنجليزية)
+- GoodWe PVBM Solutions (بالإنجليزية)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe — التقرير السنوي 2025 (PDF، بالصينية)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- بورصة شنغهاي — إشعار إدراج GoodWe، 3 سبتمبر 2020 (PDF، بالصينية)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe — بيان Tier 1 لدى S&P Global، 18 أغسطس 2026 (بالإنجليزية)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe — بيان Tier 1 لدى BloombergNEF، 1 سبتمبر 2026 (بالإنجليزية)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine — تصنيف Wood Mackenzie للعاكسات، 5 يناير 2026 (بالإنجليزية)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie — بيان تصنيف العاكسات للنصف الأول 2025 (بالإنجليزية)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy — تصنيف Wood Mackenzie لعام 2026، 11 يونيو 2026 (بالإنجليزية)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews — GoodWe في SNEC 2026، 10 يونيو 2026 (بالإنجليزية)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN — VDE-AR-N 4105:2026-03 (بالألمانية)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN — VDE-AR-N 4110 (بالألمانية)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen — إعسار Priwatt GmbH (بالألمانية)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland — بيع مخزون Priwatt، 24 نوفمبر 2026 (بالألمانية)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt — تدوينة عن GoodWe ESA Athena (بالألمانية)
+- GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리
+- GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리
+- GoodWe는 어느 나라 기업이고 누가 지배하며 발코니용으로 무엇을 내놓는지 정리했습니다. 쑤저우 본사, 상하이 상장, ESA Athena와 Suncake 키트를 출처와 함께 다룹니다.
+- GoodWe를 기업과 제조사로 조사하려는 독자(구매 비교가 목적이 아닌 경우)
+- GoodWe 자체 페이지와 2025년 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면, GoodWe는 2010년에 설립된 중국 기업으로 인버터와 배터리를 만들며 발코니용 제품도 취급합니다. 이 프로필은 출신 국가, 지배 주주, ESA Athena 모델의 표기 사양, 순위와 인증이 말하는 내용을 정리합니다. PromptQuorum은 GoodWe 제품을 시험하지 않았습니다.
+- **GoodWe 페이지와 2025년 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 2010년 설립된 중국 기업으로, 쑤저우에 본사를 두고 2020년부터 상하이에 상장했으며 발코니용 ESS와 Suncake 키트를 판매합니다. PromptQuorum은 시험하지 않았습니다.**
+- GoodWe의 연혁 페이지와 상하이증권거래소 상장 공고(2026년 12월 23일에 읽은 내용)에 따르면, GoodWe는 2010년에 설립되었고 등록 주소는 중국 쑤저우 신구에 있으며 2020년 9월 4일부터 상하이 STAR Market에 상장되어 있습니다(종목 코드 688390). 이 출처들 기준으로 출신 국가는 중국입니다.
+- 2026년 4월 29일 공개된 2025년 연차보고서에 따르면, 회장 겸 총경리 Huang Min이 GoodWe 지분 30.77%를 직접 보유하고 직원 지분 법인을 합쳐 33.00%를 지배합니다. 보고서는 그를 지배 주주이자 실질 지배자로 기재했습니다.
+- 연혁 페이지에 따르면 GoodWe는 2017년 광더 제조 거점, 2018년 독일 유럽 본사, 2024년 베트남 첫 해외 공장을 열었습니다. 특정 발코니용 제품을 어느 거점에서 만드는지는 PromptQuorum이 찾지 못했습니다.
+- GoodWe는 ESA-Athena 시리즈(0.8 kW 인버터, 1.92 kWh, 9.6 kWh까지 확장)와 더 새로운 ESA Athena S3(0.8 kW 또는 3 kW, 3~15 kWh)를 발코니용 저장장치로 소개합니다. 출처마다 명칭이 달라, 구매 전에 정확한 모델의 데이터시트를 확인해야 합니다.
+- pv magazine(2026년 1월 5일)에 따르면 Wood Mackenzie는 2025년 상반기 인버터 순위에서 GoodWe를 6위로 평가했고, Saur Energy(2026년 6월 11일)는 2026년 순위 상위 5개 사에 포함했다고 전합니다. GoodWe는 S&P Global(2026년)과 BloombergNEF(2026년 3분기)의 Tier 1 등재도 발표했습니다. 이는 인버터 사업 전체에 대한 평가이며 발코니용 제품 평가가 아닙니다.
+- GoodWe의 ESA-Athena 페이지는 TÜV Rheinland를 언급하고 VDE-AR-N 4105는 언급하지 않습니다. PVBM의 FAQ는 CE와 VDE 4110을 언급합니다. PromptQuorum은 인증서를 읽지 않았으므로, 거주 국가에서 적용되는 계통 연계 인증서를 판매자에게 문의하십시오.
+- 2020년 9월 3일자 상하이증권거래소 상장 공고(2026년 12월 23일에 읽은 내용)에 따르면, 당시 Jiangsu GoodWe Power Supply Technology의 주식은 2020년 9월 4일 STAR Market에서 종목 코드 688390으로 거래를 시작했습니다. 2025년 연차보고서는 회사명을 GoodWe Technologies Co., Ltd.로 적고 등록 주소를 쑤저우 신구의 Zijin Road 90으로 기재했습니다. 보고서에 따르면 2010년 11월부터 회장 겸 총경리인 Huang Min이 30.77%를 직접 
+- 연차보고서와 거래소 공고(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 쑤저우에 본사를 둔 인버터·배터리 제조사로, 2010년 설립되어 2020년부터 상하이에 상장했으며 회장이 지배 주주입니다.
+- GoodWe는 중국의 상장 기업이며 자체 보고서에 지배 주주를 밝히고 있습니다. PromptQuorum은 문서를 읽었을 뿐 제품을 시험하지 않았습니다.
+- 아래 날짜는 GoodWe 연혁 페이지, 상하이증권거래소 공고, GoodWe 보도자료, 업계 매체, PVBM 사이트에서 가져온 것이며 모두 2026년 12월 23일에 읽었습니다.
+- 2010년: GoodWe 설립. Huang Min은 2010년 11월부터 회장 겸 총경리(연혁 페이지, 2025년 연차보고서).
+- 2017년: 광더 제조 거점(GoodWe 연혁 페이지).
+- 2018년: 독일 GoodWe Europe 본사(GoodWe 연혁 페이지).
+- 2020년 9월 4일: 상하이 STAR Market 거래 시작. 같은 해 GoodWe Japan도 설립(거래소 공고, 연혁 페이지).
+- 2024년: 베트남 첫 해외 공장과 새 글로벌 본사(GoodWe 연혁 페이지).
+- 2026년 6월 10일: TaiyangNews가 GoodWe의 SNEC 2026 ESA Athena 발코니 ESS 전시를 보도.
+- 2026년 6월 26일: PVBM이 Intersolar Europe 2026을 위해 ESA Athena S3를 발표(PVBM 소식).
+- 2026년 8월 18일과 9월 1일: GoodWe가 S&P Global과 BloombergNEF의 Tier 1 등재를 발표(GoodWe 보도자료).
+- GoodWe 페이지는 ESA Athena의 두 세대를 소개합니다. ESA-Athena 시리즈(모델 GW0.8/1.9-ESA-PS-G10)는 0.8 kW 단상 발코니용 올인원으로, 1.92 kWh 배터리(9.6 kWh까지 확장), 최대 2,400 W의 PV 입력을 받는 MPPT 4개, 1,500 W 독립 출력, 26 kg, IP65, 10년 보증으로 표기되어 있습니다. ESA Athena S3는 「0.8kW/3kW」, 3~15 kWh, MPPT 4개, 20 dB 미만의 팬리스 설계, 두 가지 모드의 플러그 앤 플레이 설치로 표기되어 
+- 자체 페이지에 따르면 GoodWe는 가정, 기업, 대규모 프로젝트용 인버터를 만들며 발코니용 제품(ESA Athena 저장장치, 200 W 패널과 마이크로인버터가 포함된 Suncake 키트)을 그 안에 소개합니다. PromptQuorum은 GoodWe를 인버터·배터리 제조사 쪽에 둡니다. Anker SOLIX, EcoFlow, Zendure 같은 판매 브랜드는 완제품 키트를 자사 이름으로 판매합니다. PVBM 사이트는 SolarV GmbH, Priwatt, Enerunity GmbH, WEECOO를 유통 파트너로 소개하고, priw
+- pv magazine은 2026년 1월 5일, Wood Mackenzie가 2025년 상반기 인버터 순위에서 GoodWe를 Huawei, Sungrow, SMA, Fronius, Ginlong/Solis에 이어 6위로 평가했다고 보도했습니다. Wood Mackenzie에 따르면 이 순위는 23개 제조사를 8개 기준으로 평가합니다. Saur Energy(2026년 6월 11일)는 GoodWe와 Enphase가 2026년 순위 상위 5개 사에 들었다고 전합니다. GoodWe는 또한 S&P Global Energy가 2026 보고 연도의
+- GoodWe의 ESA-Athena 페이지는 시스템이 TÜV Rheinland 인증을 받았고 유럽 안전 기준을 충족한다고 밝히며, VDE-AR-N 4105는 언급하지 않습니다(2026년 12월 23일에 읽은 내용). PVBM의 FAQ는 Suncake와 마이크로 저장 장치가 「CE와 VDE 4110 등」 EU의 주요 안전·계통 연계 규격을 충족한다고 밝힙니다. VDE FNN은 VDE-AR-N 4105:2026-03을 저압 계통에 발전 설비를 연결하는 독일 국가 규격으로, VDE-AR-N 4110을 중압 계통의 기술 접속 규칙으로 설명합
+- 계통 연계, 등록, 인증 규칙은 국가, 지역, 전력 회사에 따라 다릅니다. 이 프로필은 법률 또는 전기 공사에 대한 조언이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 확인하십시오.
+- GoodWe의 페이지와 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 2010년 중국에서 설립된 인버터·배터리 저장장치 제조사이며 2020년 9월 4일부터 상하이 STAR Market에 상장되어 있습니다. 발코니용 제품에는 ESA Athena 저장장치와 Suncake 키트가 있습니다. PromptQuorum은 시험하지 않았습니다.
+- GoodWe는 어느 나라 기업이며 어디서 만듭니까?
+- GoodWe의 연혁 페이지와 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 중국 기업으로, 2010년 설립되었고 등록 주소는 쑤저우 신구이며 2020년부터 상하이에 상장되어 있습니다. 이 출처들 기준으로 출신 국가는 중국입니다. 연혁에는 광더 공장(2017년)과 베트남 첫 해외 공장(2024년)이 나옵니다. 특정 발코니용 제품을 어느 거점에서 만드는지는 PromptQuorum이 찾지 못했습니다.
+- 2025년 연차보고서(2026년 4월 29일 공개)에 따르면 GoodWe는 상장 기업이며 회장 겸 총경리 Huang Min이 30.77%를 직접 보유하고 직원 지분 법인과 합쳐 33.00%를 지배합니다. 보고서는 그를 지배 주주로 기재했습니다. 지분은 바뀔 수 있으므로 최신 거래소 공시를 확인하십시오.
+- PVBM이란 무엇이며 GoodWe와 어떤 관계입니까?
+- PVBM 사이트에 따르면 PVBM은 Photovoltaic Building Materials의 약자이며 「GoodWe PVBM Solutions」라고 자칭합니다. GoodWe도 자사 사이트에 「PV Building Material」 제품군과 Suncake 키트를 소개합니다(2026년 12월 23일에 읽은 내용). 법적 관계는 PromptQuorum이 상업 등기로 확인하지 않았습니다.
+- ESA-Athena 시리즈와 ESA Athena S3는 무엇이 다릅니까?
+- GoodWe는 ESA-Athena 시리즈를 0.8 kW, 1.92 kWh(9.6 kWh까지 확장), ESA Athena S3를 0.8 kW 또는 3 kW, 3~15 kWh로 소개합니다. TaiyangNews는 1.92 kWh 수치에 S3 이름을 사용하므로 출처마다 명칭이 다릅니다. 데이터시트의 모델 코드를 확인하십시오.
+- GoodWe는 Anker SOLIX 같은 발코니 키트 브랜드입니까?
+- 자체 페이지에 따르면 GoodWe는 인버터 제품군과 함께 플러그 앤 플레이 Suncake 키트와 ESA Athena 저장장치를 판매합니다. Anker SOLIX, EcoFlow, Zendure는 완제품 키트를 자사 브랜드로 판매합니다. PromptQuorum은 이 페이지에서 제품군이나 가격을 비교하지 않았습니다.
+- priwatt 쇼핑몰은 GoodWe 제품을 판매합니까?
+- priwatt는 블로그에서 GoodWe ESA Athena를 설명하고, PVBM 사이트는 Priwatt를 유통 파트너로 소개합니다(2026년 12월 23일에 읽은 내용). Verbraucherzentrale Niedersachsen과 pv magazine Deutschland가 Priwatt GmbH에 대한 도산 절차를 보도했으므로, 이 목록을 믿기 전에 주문과 보증을 누가 처리하는지 확인하십시오.
+- pv magazine(2026년 1월 5일)은 Wood Mackenzie가 2025년 상반기에 GoodWe를 6위로 평가했다고 보도했고, Saur Energy(2026년 6월 11일)는 2026년 상위 5개 사에 들었다고 전합니다. GoodWe는 S&P Global(2026년)과 BloombergNEF(2026년 3분기)의 Tier 1 등재를 발표했습니다. 이는 인버터 사업 전체에 대한 평가이며 발코니용 제품 평가가 아닙니다.
+- ESA Athena에 VDE 인증이 있습니까?
+- GoodWe의 ESA-Athena 페이지(2026년 12월 23일에 읽은 내용)는 TÜV Rheinland를 언급하고 VDE-AR-N 4105는 언급하지 않습니다. PVBM의 FAQ는 CE와 VDE 4110을 언급합니다. PromptQuorum은 인증서를 읽지 않았습니다. 거주 국가에서 적용되는 계통 연계 인증서를 판매자에게 요청하십시오.
+- GoodWe는 언제 설립되었고 언제 상장했습니까?
+- GoodWe의 연혁 페이지에 따르면 회사는 2010년에 설립되었고, 상하이증권거래소 공고에 따르면 주식은 2020년 9월 4일 STAR Market에서 거래를 시작했습니다.
+- GoodWe의 연혁 및 연락처 페이지(2026년 12월 23일에 읽은 내용)에 따르면 2018년 독일에 GoodWe Europe, 2020년 GoodWe Japan이 설립되었고, 도쿄(주오구)와 서울(서초구) 사무실이 기재되어 있습니다. PromptQuorum은 방문하지 않았습니다.
+- https://kr.goodwe.com/company-profile
+- https://kr.goodwe.com/company-history
+- https://kr.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- GoodWe: ESA-Athena 시리즈(영어)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe: ESA Athena S3(영어)
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions(영어)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: 2025년 연차보고서(PDF, 중국어)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 상하이증권거래소: GoodWe 상장 공고, 2020년 9월 3일(PDF, 중국어)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: S&P Global Tier 1 보도자료, 2026년 8월 18일(영어)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: BloombergNEF Tier 1 보도자료, 2026년 9월 1일(영어)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wood Mackenzie 인버터 순위, 2026년 1월 5일(영어)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: 2025년 상반기 인버터 순위 보도자료(영어)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood Mackenzie 2026년 순위, 2026년 6월 11일(영어)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: SNEC 2026의 GoodWe, 2026년 6월 10일(영어)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03(독일어)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110(독일어)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Priwatt GmbH 도산(독일어)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Priwatt 재고 매각, 2026년 11월 24일(독일어)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: GoodWe ESA Athena 블로그(독일어)
+
+## 2026-12-23 (vs origin/main)
+- GoodWe Profile: Origin, Ownership and Balcony Storage
+- GoodWe Profile: Origin, Owner and Balcony Solar Products
+- Where GoodWe comes from, who controls it and what it sells for balconies: Suzhou base, Shanghai listing, ESA Athena storage and Suncake kit.
+- Readers researching GoodWe as a company and manufacturer, not comparing products to buy
+- According to GoodWe\'s own pages and its 2025 annual report (read on 23 December 2026), GoodWe is a China-based company, founded in 2010, that makes inverters and batteries, including balcony products. This profile sets out where it comes from, who controls it, how its ESA Athena models are specifie
+- **According to GoodWe\'s pages and its 2025 annual report (read on 23 December 2026), GoodWe was founded in 2010, is based in Suzhou, China, has been listed in Shanghai since 2020 and sells balcony storage and the Suncake kit. PromptQuorum did not test them.**
+- According to GoodWe\'s history page and the Shanghai Stock Exchange listing notice (read on 23 December 2026), GoodWe was founded in 2010, has its registered address in the Suzhou New District, China, and has been listed on the Shanghai STAR Market since 4 September 2020 (stock code 688390).
+- According to its 2025 annual report, published on 29 April 2026, the chairman and general manager Huang Min directly holds 30.77% of GoodWe and controls 33.00% together with an employee holding vehicle; the report calls him the controlling shareholder and actual controller.
+- According to GoodWe\'s history page, it opened a manufacturing base in Guangde in 2017, a European headquarters in Germany in 2018 and a first overseas factory in Vietnam in 2024. PromptQuorum did not find which site builds a given balcony product.
+- GoodWe lists the ESA-Athena Series (0.8 kW inverter, 1.92 kWh, expandable to 9.6 kWh) and the newer ESA Athena S3 (0.8 kW or 3 kW, 3–15 kWh) as balcony storage; sources name the two differently, so check the datasheet of the exact model.
+- According to pv magazine (5 January 2026), Wood Mackenzie ranked GoodWe sixth in its H1 2025 inverter ranking; Saur Energy (11 June 2026) places it in the top five of the 2026 ranking. GoodWe also reports Tier 1 listings from S&P Global (2026) and BloombergNEF (Q3 2026). These rate its inverter busi
+- GoodWe\'s ESA-Athena page cites TÜV Rheinland and does not mention VDE-AR-N 4105; a PVBM FAQ cites CE and VDE 4110. PromptQuorum did not read any certificate, so ask the seller which grid-connection certificate applies in your country.
+- GoodWe: Origin and Ownership at a Glance
+- According to the Shanghai Stock Exchange listing notice of 3 September 2020 (read on 23 December 2026), shares of what was then Jiangsu GoodWe Power Supply Technology started trading on the STAR Market on 4 September 2020 under stock code 688390. The 2025 annual report names the company GoodWe Techn
+- According to GoodWe\'s annual report and exchange notice (read on 23 December 2026), GoodWe is a Suzhou-based inverter and battery maker, founded in 2010 and listed in Shanghai since 2020, whose chairman is the controlling shareholder.
+- GoodWe comes from China, is publicly listed and names one controlling shareholder in its own report; PromptQuorum read the documents and did not test the products.
+- The dates below come from GoodWe\'s history page, the Shanghai Stock Exchange notice, GoodWe press releases, trade press and the PVBM site, all read on 23 December 2026.
+- 2010: GoodWe founded; Huang Min has been chairman and general manager since November 2010 (GoodWe history page; 2025 annual report).
+- 2017: manufacturing base in Guangde (GoodWe history page).
+- 2018: GoodWe Europe headquarters in Germany (GoodWe history page).
+- 4 September 2020: shares start trading on the Shanghai STAR Market; GoodWe Japan is also set up in 2020 (exchange notice; GoodWe history page).
+- 2024: first overseas factory in Vietnam and new global headquarters (GoodWe history page).
+- 10 June 2026: TaiyangNews reports GoodWe presenting its ESA Athena balcony storage at SNEC 2026.
+- 26 June 2026: PVBM announces the ESA Athena S3 for Intersolar Europe 2026 (PVBM news).
+- 18 August 2026 and 1 September 2026: GoodWe announces its S&P Global and BloombergNEF Tier 1 listings (GoodWe press releases).
+- ESA Athena Models and Specifications
+- GoodWe\'s pages describe two ESA Athena generations. The ESA-Athena Series (model GW0.8/1.9-ESA-PS-G10) is listed as a 0.8 kW single-phase balcony all-in-one with a 1.92 kWh battery, expandable to 9.6 kWh, four MPPT inputs for up to 2,400 W of PV, 1,500 W off-grid output, 26 kg, IP65 and a 10-year w
+- Where GoodWe Sits in the Balcony Market
+- According to its own pages, GoodWe builds inverters for homes, businesses and utility projects and lists balcony products (ESA Athena storage, the Suncake kit with 200 W panels and a microinverter) among them. PromptQuorum places it with the inverter and battery makers; shop brands such as Anker SOL
+- Rankings and Tier 1 Listings
+- pv magazine reported on 5 January 2026 that Wood Mackenzie ranked GoodWe sixth in its H1 2025 inverter ranking, behind Huawei, Sungrow, SMA, Fronius and Ginlong/Solis. Wood Mackenzie says the ranking covers 23 manufacturers and rates them on eight criteria. Saur Energy (11 June 2026) reports that Go
+- GoodWe\'s ESA-Athena page states that the system is certified by TÜV Rheinland and meets European safety standards; it does not mention VDE-AR-N 4105 (read on 23 December 2026). A PVBM FAQ states that Suncake and the micro storage unit meet key EU safety and grid-connection standards, "such as CE an
+- According to GoodWe\'s pages and annual report (read on 23 December 2026), GoodWe is an inverter and battery-storage maker founded in 2010 in China and listed on the Shanghai STAR Market since 4 September 2020. Its balcony products include the ESA Athena storage and the Suncake kit. PromptQuorum did
+- Where is GoodWe from and where is it made?
+- According to GoodWe\'s history page and annual report (read on 23 December 2026), GoodWe comes from China: founded in 2010, registered address in the Suzhou New District, listed in Shanghai since 2020. Its history page lists a plant in Guangde (2017) and a first overseas factory in Vietnam (2024). P
+- According to its 2025 annual report (published 29 April 2026), GoodWe is a listed company whose chairman and general manager Huang Min directly holds 30.77% and controls 33.00% with an employee holding vehicle; the report calls him the controlling shareholder. Shareholdings change, so check the late
+- According to the PVBM site, PVBM stands for Photovoltaic Building Materials, and it calls itself "GoodWe PVBM Solutions"; GoodWe lists a "PV Building Material" line and the Suncake kit on its own site (read on 23 December 2026). PromptQuorum did not check company registers for the legal relationship
+- What is the difference between the ESA-Athena Series and the ESA Athena S3?
+- GoodWe lists the ESA-Athena Series as a 0.8 kW unit with 1.92 kWh, expandable to 9.6 kWh, and the ESA Athena S3 as a 0.8 kW or 3 kW unit with 3–15 kWh. TaiyangNews uses the S3 name for the 1.92 kWh figures, so names differ between sources; check the model code on the datasheet.
+- Is GoodWe a balcony kit brand like Anker SOLIX?
+- According to its own pages, GoodWe sells the Suncake plug-and-play kit and ESA Athena storage next to its inverter range. Anker SOLIX, EcoFlow and Zendure sell complete kits under their own brand. PromptQuorum did not compare ranges or prices on this page.
+- Does the shop priwatt sell GoodWe products?
+- priwatt describes the GoodWe ESA Athena in a blog post, and the PVBM site names Priwatt as a distribution partner (read on 23 December 2026). Verbraucherzentrale Niedersachsen and pv magazine Deutschland report insolvency proceedings against Priwatt GmbH, so check who handles orders and warranty bef
+- pv magazine (5 January 2026) reports Wood Mackenzie placed GoodWe sixth in H1 2025; Saur Energy (11 June 2026) reports a top-five place in 2026. GoodWe reports S&P Global (2026) and BloombergNEF (Q3 2026) Tier 1 listings. These rate its inverter business as a whole, not its balcony products.
+- Does the ESA Athena have VDE certification?
+- GoodWe\'s ESA-Athena page (read on 23 December 2026) cites TÜV Rheinland and does not mention VDE-AR-N 4105; a PVBM FAQ cites CE and VDE 4110. PromptQuorum did not read a certificate. Ask the seller for the grid-connection certificate that applies in your country.
+- According to GoodWe\'s history page, the company was founded in 2010; the Shanghai Stock Exchange notice says its shares started trading on the STAR Market on 4 September 2020.
+- Does GoodWe have offices outside China?
+- According to GoodWe\'s history and contact pages (read on 23 December 2026), it set up GoodWe Europe in Germany in 2018 and GoodWe Japan in 2020 and lists offices in Tokyo (Chuo-ku) and Seoul (Seocho-gu). PromptQuorum did not visit them.
+- https://en.goodwe.com/company-profile
+- https://en.goodwe.com/company-history
+- https://en.goodwe.com/contact-us
+- GoodWe: Contact and regional offices
+- https://en.goodwe.com/esa-athena
+- GoodWe: ESA-Athena Series
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: 2025 annual report (PDF, Chinese)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Shanghai Stock Exchange: GoodWe listing notice, 3 September 2020 (PDF, Chinese)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: S&P Global Tier 1 release, 18 August 2026
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: BloombergNEF Tier 1 release, 1 September 2026
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wood Mackenzie inverter ranking, 5 January 2026
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: H1 2025 inverter ranking release
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood Mackenzie 2026 ranking, 11 June 2026
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe at SNEC 2026, 10 June 2026
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Priwatt GmbH insolvency
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Priwatt stock sale, 24 November 2026
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog on GoodWe ESA Athena
+- GoodWe: Herkunft, Eigentümer und Balkonspeicher im Profil
+- GoodWe Herkunft: Hersteller, Eigentümer und Balkonprodukte
+- Woher kommt GoodWe, wem gehört es und was bietet es für Balkonkraftwerke? Herstellerland China, Sitz Suzhou, Börse Shanghai, ESA Athena, Suncake.
+- Leser, die GoodWe als Unternehmen und Hersteller recherchieren und keine Kaufvergleiche suchen
+- Laut den eigenen Seiten von GoodWe und dem Jahresbericht 2025 (gelesen am 23. Dezember 2026) ist GoodWe ein 2010 gegründetes Unternehmen aus China, das Wechselrichter und Batterien herstellt, auch für Balkonkraftwerke. Dieses Profil zeigt, woher GoodWe kommt, wer das Unternehmen kontrolliert, wie di
+- **Laut den Seiten von GoodWe und dem Jahresbericht 2025 (gelesen am 23. Dezember 2026) stammt GoodWe aus China: 2010 gegründet, Sitz in Suzhou, seit 2020 in Shanghai börsennotiert, mit Balkonspeichern und dem Suncake-Set im Angebot. PromptQuorum hat sie nicht getestet.**
+- Laut der Firmenchronik von GoodWe und der Mitteilung der Shanghaier Börse (gelesen am 23. Dezember 2026) wurde GoodWe 2010 gegründet, hat seine Anschrift im Suzhou New District in China und ist seit dem 4. September 2020 am STAR Market in Shanghai notiert (Aktiencode 688390). Herstellerland ist dami
+- Laut dem Jahresbericht 2025 vom 29. April 2026 hält der Vorsitzende und Geschäftsführer Huang Min direkt 30,77 % an GoodWe und kontrolliert zusammen mit einer Mitarbeiterbeteiligung 33,00 %; der Bericht nennt ihn beherrschenden Aktionär und tatsächlichen Kontrolleur.
+- Laut der Firmenchronik eröffnete GoodWe 2017 einen Fertigungsstandort in Guangde, 2018 eine Europazentrale in Deutschland und 2024 die erste Auslandsfabrik in Vietnam. PromptQuorum hat nicht gefunden, an welchem Standort ein bestimmtes Balkonprodukt gebaut wird.
+- GoodWe führt die ESA-Athena-Serie (0,8-kW-Wechselrichter, 1,92 kWh, erweiterbar auf 9,6 kWh) und den neueren ESA Athena S3 (0,8 kW oder 3 kW, 3–15 kWh) als Balkonspeicher; Quellen benennen beide unterschiedlich, deshalb im Datenblatt das genaue Modell prüfen.
+- Laut pv magazine (5. Januar 2026) stufte Wood Mackenzie GoodWe im Wechselrichter-Ranking für das erste Halbjahr 2025 auf Platz sechs ein; Saur Energy (11. Juni 2026) nennt GoodWe in den Top fünf des Rankings 2026. GoodWe meldet außerdem Tier-1-Listungen von S&P Global (2026) und BloombergNEF (dritte
+- Die ESA-Athena-Seite von GoodWe nennt TÜV Rheinland und erwähnt VDE-AR-N 4105 nicht; eine FAQ von PVBM nennt CE und VDE 4110. PromptQuorum hat kein Zertifikat gelesen. Fragen Sie den Verkäufer, welches Netzanschlusszertifikat in Ihrem Land gilt.
+- GoodWe Herkunft: Sitz und Eigentümer im Überblick
+- Laut der Mitteilung der Shanghaier Börse vom 3. September 2020 (gelesen am 23. Dezember 2026) begann der Handel mit den Aktien der damaligen Jiangsu GoodWe Power Supply Technology am 4. September 2020 am STAR Market unter dem Aktiencode 688390. Der Jahresbericht 2025 nennt das Unternehmen GoodWe Tec
+- Laut Jahresbericht und Börsenmitteilung (gelesen am 23. Dezember 2026) ist GoodWe ein Wechselrichter- und Batteriehersteller aus Suzhou, 2010 gegründet, seit 2020 in Shanghai börsennotiert, dessen Vorsitzender der beherrschende Aktionär ist.
+- GoodWe kommt aus China, ist börsennotiert und nennt in seinem eigenen Bericht einen beherrschenden Aktionär; PromptQuorum hat die Dokumente gelesen und die Produkte nicht getestet.
+- Die folgenden Daten stammen aus der Firmenchronik von GoodWe, der Mitteilung der Shanghaier Börse, Pressemitteilungen von GoodWe, der Fachpresse und der PVBM-Seite, alle gelesen am 23. Dezember 2026.
+- 2010: Gründung von GoodWe; Huang Min ist seit November 2010 Vorsitzender und Geschäftsführer (Firmenchronik; Jahresbericht 2025).
+- 2017: Fertigungsstandort in Guangde (Firmenchronik von GoodWe).
+- 2018: Europazentrale GoodWe Europe in Deutschland (Firmenchronik von GoodWe).
+- 4. September 2020: Börsenstart am STAR Market in Shanghai; 2020 entsteht auch GoodWe Japan (Börsenmitteilung; Firmenchronik).
+- 2024: erste Auslandsfabrik in Vietnam und neue Konzernzentrale (Firmenchronik von GoodWe).
+- 10. Juni 2026: TaiyangNews berichtet, GoodWe zeige den Balkonspeicher ESA Athena auf der SNEC 2026.
+- 26. Juni 2026: PVBM meldet den ESA Athena S3 zur Intersolar Europe 2026 (Meldung von PVBM).
+- 18. August 2026 und 1. September 2026: GoodWe meldet die Tier-1-Listungen von S&P Global und BloombergNEF (Pressemitteilungen von GoodWe).
+- ESA Athena: Modelle und technische Angaben
+- Die Seiten von GoodWe beschreiben zwei Generationen des ESA Athena. Die ESA-Athena-Serie (Modell GW0.8/1.9-ESA-PS-G10) ist als einphasiges Balkon-All-in-One mit 0,8 kW, 1,92 kWh Batterie (erweiterbar auf 9,6 kWh), vier MPP-Trackern für bis zu 2.400 W PV, 1.500 W Inselbetrieb-Ausgang, 26 kg, IP65 und
+- Wo GoodWe im Balkonkraftwerk-Markt steht
+- Laut den eigenen Seiten baut GoodWe Wechselrichter für Haushalte, Gewerbe und Großprojekte und führt Balkonprodukte darunter auf (ESA-Athena-Speicher, das Suncake-Set mit 200-W-Modulen und Mikrowechselrichter). PromptQuorum ordnet GoodWe den Wechselrichter- und Batterieherstellern zu; Shop-Marken wi
+- Rankings und Tier-1-Listungen
+- pv magazine berichtete am 5. Januar 2026, Wood Mackenzie habe GoodWe im Wechselrichter-Ranking für das erste Halbjahr 2025 auf Platz sechs gesetzt, hinter Huawei, Sungrow, SMA, Fronius und Ginlong/Solis. Laut Wood Mackenzie umfasst das Ranking 23 Hersteller, bewertet nach acht Kriterien. Saur Energy
+- Die ESA-Athena-Seite von GoodWe gibt an, das System sei von TÜV Rheinland zertifiziert und erfülle europäische Sicherheitsstandards; VDE-AR-N 4105 wird dort nicht erwähnt (gelesen am 23. Dezember 2026). Eine PVBM-FAQ gibt an, Suncake und die Mikrospeicher-Einheit erfüllten zentrale EU-Sicherheits- u
+- Regeln zu Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesland und Netzbetreiber; dieses Profil ist keine Rechts- oder Elektroberatung. Fragen Sie Ihren Netzbetreiber oder eine Elektrofachkraft.
+- Laut den Seiten und dem Jahresbericht von GoodWe (gelesen am 23. Dezember 2026) ist GoodWe ein Hersteller von Wechselrichtern und Batteriespeichern, 2010 in China gegründet und seit dem 4. September 2020 am STAR Market in Shanghai notiert. Zu den Balkonprodukten zählen der ESA-Athena-Speicher und da
+- Woher kommt GoodWe? Herkunft, Herstellerland und Produktion
+- Laut der Firmenchronik und dem Jahresbericht von GoodWe (gelesen am 23. Dezember 2026) stammt GoodWe aus China: 2010 gegründet, Anschrift im Suzhou New District, seit 2020 in Shanghai börsennotiert. Herkunfts- und Herstellerland ist damit laut diesen Quellen China. Die Chronik nennt ein Werk in Guan
+- Laut dem Jahresbericht 2025 (veröffentlicht am 29. April 2026) ist GoodWe ein börsennotiertes Unternehmen, dessen Vorsitzender und Geschäftsführer Huang Min direkt 30,77 % hält und mit einer Mitarbeiterbeteiligung 33,00 % kontrolliert; der Bericht nennt ihn beherrschenden Aktionär. Beteiligungen änd
+- Laut der PVBM-Seite steht PVBM für Photovoltaic Building Materials, und sie nennt sich „GoodWe PVBM Solutions“; GoodWe führt auf der eigenen Seite eine Linie „PV Building Material“ und das Suncake-Set (gelesen am 23. Dezember 2026). Das rechtliche Verhältnis hat PromptQuorum nicht in Handelsregister
+- Was unterscheidet die ESA-Athena-Serie vom ESA Athena S3?
+- GoodWe führt die ESA-Athena-Serie als 0,8-kW-Gerät mit 1,92 kWh, erweiterbar auf 9,6 kWh, und den ESA Athena S3 als 0,8-kW- oder 3-kW-Gerät mit 3–15 kWh. TaiyangNews verwendet den S3-Namen für die 1,92-kWh-Werte, die Benennung weicht also zwischen Quellen ab; den Modellcode im Datenblatt prüfen.
+- Ist GoodWe eine Balkonkraftwerk-Marke wie Anker SOLIX?
+- Laut den eigenen Seiten verkauft GoodWe neben seinen Wechselrichtern das Suncake-Plug-and-play-Set und den ESA-Athena-Speicher. Anker SOLIX, EcoFlow und Zendure verkaufen komplette Sets unter eigener Marke. PromptQuorum hat Sortimente und Preise auf dieser Seite nicht verglichen.
+- Verkauft der Shop priwatt GoodWe-Produkte?
+- priwatt beschreibt den GoodWe ESA Athena in einem Blogbeitrag, und die PVBM-Seite nennt Priwatt als Vertriebspartner (gelesen am 23. Dezember 2026). Die Verbraucherzentrale Niedersachsen und pv magazine Deutschland berichten über ein Insolvenzverfahren gegen die Priwatt GmbH; klären Sie daher, wer B
+- Wie wird GoodWe eingestuft?
+- pv magazine (5. Januar 2026) berichtet, Wood Mackenzie habe GoodWe im ersten Halbjahr 2025 auf Platz sechs gesetzt; Saur Energy (11. Juni 2026) nennt einen Platz in den Top fünf für 2026. GoodWe meldet Tier-1-Listungen von S&P Global (2026) und BloombergNEF (drittes Quartal 2026). Sie bewerten das W
+- Hat der ESA Athena eine VDE-Zertifizierung?
+- Die ESA-Athena-Seite von GoodWe (gelesen am 23. Dezember 2026) nennt TÜV Rheinland und erwähnt VDE-AR-N 4105 nicht; eine PVBM-FAQ nennt CE und VDE 4110. PromptQuorum hat kein Zertifikat gelesen. Verlangen Sie vom Verkäufer das Netzanschlusszertifikat, das in Ihrem Land gilt.
+- Laut der Firmenchronik von GoodWe wurde das Unternehmen 2010 gegründet; laut Mitteilung der Shanghaier Börse begann der Aktienhandel am STAR Market am 4. September 2020.
+- Hat GoodWe Standorte außerhalb Chinas?
+- Laut Firmenchronik und Kontaktseiten von GoodWe (gelesen am 23. Dezember 2026) entstand 2018 GoodWe Europe in Deutschland und 2020 GoodWe Japan; aufgeführt sind Büros in Tokio (Chuo-ku) und Seoul (Seocho-gu). PromptQuorum hat sie nicht besucht.
+- https://de.goodwe.com/company-profile
+- GoodWe: Unternehmensprofil
+- https://de.goodwe.com/company-history
+- https://de.goodwe.com/contact-us
+- GoodWe: Kontakt und Niederlassungen
+- https://de.goodwe.com/esa-athena
+- https://de.goodwe.com/esa-athena-s3
+- https://de.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: Jahresbericht 2025 (PDF, Chinesisch)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Shanghaier Börse: Börsenmitteilung zu GoodWe vom 3. September 2020 (PDF, Chinesisch)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: Meldung zur Tier-1-Listung von S&P Global, 18. August 2026 (englisch)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: Meldung zur Tier-1-Listung von BloombergNEF, 1. September 2026 (englisch)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wechselrichter-Ranking von Wood Mackenzie, 5. Januar 2026 (englisch)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: Meldung zum Wechselrichter-Ranking H1 2025 (englisch)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood-Mackenzie-Ranking 2026, 11. Juni 2026 (englisch)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe auf der SNEC 2026, 10. Juni 2026 (englisch)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Insolvenz der Priwatt GmbH
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Verkauf des Priwatt-Lagerbestands, 24. November 2026
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: Blog zum GoodWe ESA Athena
+- GoodWe : origine, propriétaire et stockage pour balcon
+- GoodWe : origine, propriétaire et produits solaires balcon
+- D\'où vient GoodWe, qui le contrôle et que propose-t-il pour le balcon ? Siège à Suzhou, cotation à Shanghai, stockage ESA Athena et kit Suncake.
+- Lecteurs qui se renseignent sur GoodWe comme entreprise et fabricant, sans chercher à comparer des produits à acheter
+- Selon les pages de GoodWe et son rapport annuel 2025 (lus le 23 décembre 2026), GoodWe est une entreprise chinoise, fondée en 2010, qui fabrique des onduleurs et des batteries, y compris pour le balcon. Ce profil présente son origine, qui la contrôle, comment les modèles ESA Athena sont décrits et c
+- **Selon les pages de GoodWe et son rapport annuel 2025 (lus le 23 décembre 2026), GoodWe vient de Chine : fondée en 2010, basée à Suzhou, cotée à Shanghai depuis 2020, avec du stockage pour balcon et le kit Suncake. PromptQuorum ne les a pas testés.**
+- Selon la page d\'historique de GoodWe et l\'avis de cotation de la Bourse de Shanghai (lus le 23 décembre 2026), GoodWe a été fondée en 2010, a son adresse officielle dans le Suzhou New District en Chine et est cotée sur le STAR Market de Shanghai depuis le 4 septembre 2020 (code 688390). Le pays d\
+- Selon son rapport annuel 2025, publié le 29 avril 2026, le président et directeur général Huang Min détient directement 30,77 % de GoodWe et en contrôle 33,00 % avec un véhicule d\'actionnariat salarié ; le rapport le désigne comme actionnaire de contrôle et contrôleur effectif.
+- Selon la page d\'historique, GoodWe a ouvert un site de fabrication à Guangde en 2017, un siège européen en Allemagne en 2018 et sa première usine à l\'étranger au Vietnam en 2024. PromptQuorum n\'a pas trouvé quel site fabrique un produit pour balcon donné.
+- GoodWe présente la série ESA-Athena (onduleur de 0,8 kW, 1,92 kWh, extensible à 9,6 kWh) et l\'ESA Athena S3, plus récent (0,8 kW ou 3 kW, 3 à 15 kWh), comme stockage pour balcon ; les sources les nomment différemment, il faut donc vérifier la fiche technique du modèle exact.
+- Selon pv magazine (5 janvier 2026), Wood Mackenzie a classé GoodWe sixième de son classement des onduleurs du premier semestre 2025 ; Saur Energy (11 juin 2026) le place dans les cinq premiers du classement 2026. GoodWe annonce aussi des listes Tier 1 de S&P Global (2026) et de BloombergNEF (troisiè
+- La page ESA-Athena de GoodWe cite TÜV Rheinland et ne mentionne pas VDE-AR-N 4105 ; une FAQ de PVBM cite CE et VDE 4110. PromptQuorum n\'a lu aucun certificat : demandez au vendeur quel certificat de raccordement au réseau s\'applique dans votre pays.
+- GoodWe : origine et actionnariat en bref
+- Selon l\'avis de cotation de la Bourse de Shanghai du 3 septembre 2020 (lu le 23 décembre 2026), les actions de ce qui s\'appelait alors Jiangsu GoodWe Power Supply Technology ont commencé à s\'échanger sur le STAR Market le 4 septembre 2020 sous le code 688390. Le rapport annuel 2025 nomme l\'entre
+- Selon le rapport annuel et l\'avis de cotation (lus le 23 décembre 2026), GoodWe est un fabricant d\'onduleurs et de batteries basé à Suzhou, fondé en 2010, coté à Shanghai depuis 2020, dont le président est l\'actionnaire de contrôle.
+- GoodWe vient de Chine, est cotée en Bourse et désigne dans son propre rapport un actionnaire de contrôle ; PromptQuorum a lu les documents et n\'a pas testé les produits.
+- Les dates ci-dessous proviennent de la page d\'historique de GoodWe, de l\'avis de la Bourse de Shanghai, des communiqués de GoodWe, de la presse spécialisée et du site PVBM, tous lus le 23 décembre 2026.
+- 2010 : fondation de GoodWe ; Huang Min est président et directeur général depuis novembre 2010 (page d\'historique ; rapport annuel 2025).
+- 2017 : site de fabrication à Guangde (page d\'historique de GoodWe).
+- 2018 : siège européen GoodWe Europe en Allemagne (page d\'historique de GoodWe).
+- 4 septembre 2020 : début de la cotation sur le STAR Market de Shanghai ; GoodWe Japan est aussi créée en 2020 (avis de cotation ; page d\'historique).
+- 2024 : première usine à l\'étranger au Vietnam et nouveau siège mondial (page d\'historique de GoodWe).
+- 10 juin 2026 : TaiyangNews rapporte que GoodWe présente son stockage pour balcon ESA Athena au SNEC 2026.
+- 26 juin 2026 : PVBM annonce l\'ESA Athena S3 pour Intersolar Europe 2026 (actualité de PVBM).
+- 18 août 2026 et 1er septembre 2026 : GoodWe annonce ses listes Tier 1 de S&P Global et de BloombergNEF (communiqués de GoodWe).
+- ESA Athena : modèles et caractéristiques
+- Les pages de GoodWe décrivent deux générations d\'ESA Athena. La série ESA-Athena (modèle GW0.8/1.9-ESA-PS-G10) est présentée comme un tout-en-un monophasé pour balcon de 0,8 kW avec une batterie de 1,92 kWh, extensible à 9,6 kWh, quatre entrées MPPT pour jusqu\'à 2 400 W de photovoltaïque, une sort
+- Où se situe GoodWe sur le marché du solaire balcon
+- Selon ses propres pages, GoodWe construit des onduleurs pour les particuliers, les entreprises et les grands projets, et y range des produits pour balcon (stockage ESA Athena, kit Suncake avec panneaux de 200 W et micro-onduleur). PromptQuorum le classe parmi les fabricants d\'onduleurs et de batter
+- Classements et listes Tier 1
+- pv magazine a rapporté le 5 janvier 2026 que Wood Mackenzie avait classé GoodWe sixième de son classement des onduleurs du premier semestre 2025, derrière Huawei, Sungrow, SMA, Fronius et Ginlong/Solis. Selon Wood Mackenzie, le classement couvre 23 fabricants évalués selon huit critères. Saur Energy
+- La page ESA-Athena de GoodWe indique que le système est certifié par TÜV Rheinland et respecte les normes de sécurité européennes ; elle ne mentionne pas VDE-AR-N 4105 (lu le 23 décembre 2026). Une FAQ de PVBM indique que Suncake et l\'unité de micro-stockage respectent les principales normes europé
+- Les règles de raccordement, de déclaration et de certification varient selon le pays, la région et le gestionnaire de réseau ; ce profil ne constitue ni un conseil juridique ni un conseil électrique. Renseignez-vous auprès de votre gestionnaire de réseau ou d\'un électricien qualifié.
+- Selon les pages et le rapport annuel de GoodWe (lus le 23 décembre 2026), GoodWe est un fabricant d\'onduleurs et de stockage par batterie, fondé en 2010 en Chine et coté sur le STAR Market de Shanghai depuis le 4 septembre 2020. Ses produits pour balcon comprennent le stockage ESA Athena et le kit 
+- D\'où vient GoodWe et où est-il fabriqué ?
+- Selon la page d\'historique et le rapport annuel de GoodWe (lus le 23 décembre 2026), GoodWe vient de Chine : fondée en 2010, adresse dans le Suzhou New District, cotée à Shanghai depuis 2020. Le pays d\'origine est donc la Chine selon ces sources. L\'historique cite une usine à Guangde (2017) et un
+- À qui appartient GoodWe ?
+- Selon son rapport annuel 2025 (publié le 29 avril 2026), GoodWe est une société cotée dont le président et directeur général Huang Min détient directement 30,77 % et en contrôle 33,00 % avec un véhicule d\'actionnariat salarié ; le rapport le désigne comme actionnaire de contrôle. Les participations
+- Qu\'est-ce que PVBM et quel lien avec GoodWe ?
+- Selon le site PVBM, PVBM signifie Photovoltaic Building Materials, et il se présente comme « GoodWe PVBM Solutions » ; GoodWe présente sur son propre site une gamme « PV Building Material » et le kit Suncake (lus le 23 décembre 2026). PromptQuorum n\'a pas consulté les registres du commerce sur le l
+- Quelle différence entre la série ESA-Athena et l\'ESA Athena S3 ?
+- GoodWe présente la série ESA-Athena comme un appareil de 0,8 kW avec 1,92 kWh, extensible à 9,6 kWh, et l\'ESA Athena S3 comme un appareil de 0,8 kW ou 3 kW avec 3 à 15 kWh. TaiyangNews emploie le nom S3 pour les valeurs de 1,92 kWh : les noms varient selon les sources, vérifiez le code du modèle su
+- GoodWe est-il une marque de kits pour balcon comme Anker SOLIX ?
+- Selon ses propres pages, GoodWe vend le kit prêt à brancher Suncake et le stockage ESA Athena à côté de sa gamme d\'onduleurs. Anker SOLIX, EcoFlow et Zendure vendent des kits complets sous leur propre marque. PromptQuorum n\'a comparé ni les gammes ni les prix sur cette page.
+- La boutique priwatt vend-elle des produits GoodWe ?
+- priwatt décrit le GoodWe ESA Athena dans un article de blog, et le site PVBM cite Priwatt comme partenaire de distribution (lus le 23 décembre 2026). Verbraucherzentrale Niedersachsen et pv magazine Deutschland rapportent une procédure d\'insolvabilité contre Priwatt GmbH ; vérifiez qui traite les c
+- Comment GoodWe est-il classé ?
+- pv magazine (5 janvier 2026) rapporte que Wood Mackenzie a placé GoodWe sixième au premier semestre 2025 ; Saur Energy (11 juin 2026) indique une place dans les cinq premiers en 2026. GoodWe annonce des listes Tier 1 de S&P Global (2026) et de BloombergNEF (troisième trimestre 2026). Elles évaluent 
+- L\'ESA Athena a-t-il une certification VDE ?
+- La page ESA-Athena de GoodWe (lue le 23 décembre 2026) cite TÜV Rheinland et ne mentionne pas VDE-AR-N 4105 ; une FAQ de PVBM cite CE et VDE 4110. PromptQuorum n\'a lu aucun certificat. Demandez au vendeur le certificat de raccordement au réseau qui s\'applique dans votre pays.
+- Quand GoodWe a-t-il été fondé et introduit en Bourse ?
+- Selon la page d\'historique de GoodWe, l\'entreprise a été fondée en 2010 ; selon l\'avis de la Bourse de Shanghai, ses actions se sont échangées sur le STAR Market à partir du 4 septembre 2020.
+- GoodWe a-t-il des bureaux hors de Chine ?
+- Selon les pages d\'historique et de contact de GoodWe (lues le 23 décembre 2026), GoodWe Europe a été créée en Allemagne en 2018 et GoodWe Japan en 2020 ; des bureaux sont indiqués à Tokyo (Chuo-ku) et à Séoul (Seocho-gu). PromptQuorum ne les a pas visités.
+- https://fr.goodwe.com/company-profile
+- GoodWe : profil de l\'entreprise
+- https://fr.goodwe.com/company-history
+- https://fr.goodwe.com/contact-us
+- GoodWe : contact et bureaux régionaux
+- https://fr.goodwe.com/esa-athena
+- GoodWe : série ESA-Athena
+- https://fr.goodwe.com/esa-athena-s3
+- https://fr.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe : rapport annuel 2025 (PDF, chinois)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bourse de Shanghai : avis de cotation de GoodWe du 3 septembre 2020 (PDF, chinois)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe : communiqué sur le Tier 1 de S&P Global, 18 août 2026 (anglais)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe : communiqué sur le Tier 1 de BloombergNEF, 1er septembre 2026 (anglais)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine : classement des onduleurs de Wood Mackenzie, 5 janvier 2026 (anglais)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie : communiqué sur le classement des onduleurs H1 2025 (anglais)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy : classement Wood Mackenzie 2026, 11 juin 2026 (anglais)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews : GoodWe au SNEC 2026, 10 juin 2026 (anglais)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN : VDE-AR-N 4105:2026-03 (allemand)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN : VDE-AR-N 4110 (allemand)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen : insolvabilité de Priwatt GmbH (allemand)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland : vente du stock de Priwatt, 24 novembre 2026 (allemand)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt : blog sur le GoodWe ESA Athena (allemand)
+- GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要
+- GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要
+- GoodWeはどこの国の会社で、誰が支配し、ベランダ向けに何を出しているのか。蘇州の本社、上海上場、ESA Athena蓄電池とSuncakeキットを出典付きで整理します。
+- GoodWeを企業・メーカーとして調べたい読者(購入比較が目的ではない方)
+- GoodWe自身のページと2025年度年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年設立の中国の企業で、パワコン(インバーター)と蓄電池を製造し、ベランダ向け製品も扱っています。このプロフィールでは、出身国、支配株主、ESA Athenaの仕様の記載、ランキングと認証の内容を整理します。PromptQuorumはGoodWeの製品を試験していません。
+- **GoodWeのページと2025年度年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年設立の中国企業で、蘇州に拠点を置き、2020年から上海市場に上場し、ベランダ向け蓄電池とSuncakeキットを扱っています。PromptQuorumは試験していません。**
+- GoodWeの沿革ページと上海証券取引所の上場通知(2026年12月23日に読み取った)によると、GoodWeは2010年に設立され、登記住所は中国の蘇州新区にあり、2020年9月4日から上海のSTAR Marketに上場しています(銘柄コード688390)。これらの出典では、出身国は中国です。
+- 2026年4月29日公表の2025年度年次報告書によると、会長兼総経理のHuang Min氏がGoodWe株の30.77%を直接保有し、従業員持株の仕組みを合わせて33.00%を支配しています。報告書は同氏を支配株主かつ実質支配者としています。
+- 沿革ページによると、GoodWeは2017年に広徳の製造拠点、2018年にドイツの欧州本社、2024年にベトナムの初の海外工場を開設しました。特定のベランダ向け製品をどの拠点で造っているかは、PromptQuorumでは確認できませんでした。
+- GoodWeは、ESA-Athenaシリーズ(0.8 kWインバーター、1.92 kWh、9.6 kWhまで拡張)と、新しいESA Athena S3(0.8 kWまたは3 kW、3~15 kWh)をベランダ向け蓄電池として掲載しています。出典によって呼び名が異なるため、購入前に正確なモデルのデータシートを確認してください。
+- pv magazine(2026年1月5日)によると、Wood Mackenzieは2025年上期のインバーターランキングでGoodWeを6位としました。Saur Energy(2026年6月11日)は2026年版の上位5社に挙げています。GoodWeはS&P Global(2026年)とBloombergNEF(2026年第3四半期)のTier 1掲載も発表しています。これらはインバーター事業全体の評価で、ベランダ向け製品の評価ではありません。
+- GoodWeのESA-AthenaページはTÜV Rheinlandに言及し、VDE-AR-N 4105には触れていません。PVBMのFAQはCEとVDE 4110を挙げています。PromptQuorumは認証書を読んでいません。お住まいの国で必要な系統連系の認証書を販売店に確認してください。
+- 2020年9月3日付の上海証券取引所の上場通知(2026年12月23日に読み取った)によると、当時の江蘇固徳威電源科技(Jiangsu GoodWe Power Supply Technology)の株式は、2020年9月4日にSTAR Marketで銘柄コード688390として取引が始まりました。2025年度年次報告書は社名をGoodWe Technologies Co., Ltd.とし、登記住所を蘇州新区のZijin Road 90としています。同報告書によると、2010年11月から会長兼総経理を務めるHuang Min氏が30.77%を直接保有し、従業員持株の仕組みを含め33.00%を支
+- 年次報告書と取引所の通知(2026年12月23日に読み取った)によると、GoodWeは蘇州に拠点を置くインバーター・蓄電池メーカーで、2010年設立、2020年から上海に上場し、会長が支配株主です。
+- GoodWeは中国の上場企業で、自社の報告書で支配株主を明示しています。PromptQuorumは文書を読んだだけで、製品は試験していません。
+- 以下の日付は、GoodWeの沿革ページ、上海証券取引所の通知、GoodWeのプレスリリース、専門メディア、PVBMのサイトによるもので、すべて2026年12月23日に読み取りました。
+- 2010年:GoodWe設立。Huang Min氏は2010年11月から会長兼総経理(沿革ページ、2025年度年次報告書)。
+- 2017年:広徳に製造拠点(GoodWe沿革ページ)。
+- 2018年:ドイツにGoodWe Europe本社(GoodWe沿革ページ)。
+- 2020年9月4日:上海STAR Marketで取引開始。同年にGoodWe Japanも設立(取引所の通知、沿革ページ)。
+- 2024年:ベトナムに初の海外工場、新しいグローバル本社(GoodWe沿革ページ)。
+- 2026年6月10日:TaiyangNewsが、GoodWeがSNEC 2026でベランダ向け蓄電池ESA Athenaを展示したと報道。
+- 2026年6月26日:PVBMがIntersolar Europe 2026向けにESA Athena S3を発表(PVBMのニュース)。
+- 2026年8月18日と9月1日:GoodWeがS&P GlobalとBloombergNEFのTier 1掲載を発表(GoodWeのプレスリリース)。
+- GoodWeのページは、ESA Athenaの2世代を掲載しています。ESA-Athenaシリーズ(型式GW0.8/1.9-ESA-PS-G10)は、0.8 kWの単相ベランダ向けオールインワンで、1.92 kWhのバッテリー(9.6 kWhまで拡張)、最大2,400 WのPV入力に対応する4系統のMPPT、1,500 Wの自立出力、26 kg、IP65、10年保証と記載されています。ESA Athena S3は「0.8kW/3kW」、3~15 kWh、4系統のMPPT、20 dB未満のファンレス設計、2モードのプラグアンドプレイ設置と記載されています。PVBMのFAQによると、バックアップ出
+- GoodWe自身のページによると、同社は家庭、法人、大規模案件向けのインバーターを造り、ベランダ向け製品(ESA Athena蓄電池、200 Wパネルとマイクロインバーター付きのSuncakeキット)もその中に挙げています。PromptQuorumはGoodWeをインバーター・蓄電池メーカーの側に位置づけます。Anker SOLIX、EcoFlow、Zendureのような販売ブランドは、完成キットを自社名で売っています。PVBMのサイトは、SolarV GmbH、Priwatt、Enerunity GmbH、WEECOOを販売パートナーとして挙げ、priwattはブログでESA Athenaを
+- pv magazineは2026年1月5日に、Wood Mackenzieが2025年上期のインバーターランキングでGoodWeを、Huawei、Sungrow、SMA、Fronius、Ginlong/Solisに次ぐ6位としたと報じました。Wood Mackenzieによると、このランキングは23社を8つの基準で評価しています。Saur Energy(2026年6月11日)は、GoodWeとEnphaseが2026年版の上位5社に入ったと伝えています。GoodWeはまた、S&P Global Energyが2026年報告年度のTier 1 PVインバーターサプライヤーに選んだ(2年連続、20
+- GoodWeのESA-Athenaページは、システムがTÜV Rheinlandの認証を受け、欧州の安全基準を満たすと記載しています。VDE-AR-N 4105には触れていません(2026年12月23日に読み取った)。PVBMのFAQは、Suncakeとマイクロ蓄電ユニットが「CEやVDE 4110など」EUの主要な安全・系統連系規格を満たすとしています。VDE FNNは、VDE-AR-N 4105:2026-03を低圧系統への発電設備の接続に関するドイツの国内規格、VDE-AR-N 4110を中圧系統の技術的な接続規則と説明しています。PromptQuorumはこれらの製品の認証書を読んでい
+- 系統連系、届出、認証のルールは国、地域、電力会社によって異なります。このプロフィールは法律・電気工事の助言ではありません。電力会社または有資格の電気工事士にご確認ください。
+- GoodWeのページと年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年に中国で設立されたインバーター・蓄電池メーカーで、2020年9月4日から上海のSTAR Marketに上場しています。ベランダ向け製品にはESA Athena蓄電池とSuncakeキットがあります。PromptQuorumは試験していません。
+- GoodWeはどこの国の会社で、どこで造られていますか?
+- GoodWeの沿革ページと年次報告書(2026年12月23日に読み取った)によると、GoodWeは中国の企業で、2010年設立、登記住所は蘇州新区、2020年から上海に上場しています。これらの出典では、出身国は中国です。沿革には広徳の工場(2017年)とベトナムの初の海外工場(2024年)が記載されています。特定のベランダ向け製品をどの拠点で造っているかは、PromptQuorumでは確認できませんでした。
+- 2025年度年次報告書(2026年4月29日公表)によると、GoodWeは上場企業で、会長兼総経理のHuang Min氏が30.77%を直接保有し、従業員持株の仕組みと合わせて33.00%を支配しています。報告書は同氏を支配株主としています。持株比率は変わるため、最新の開示資料をご確認ください。
+- PVBMとは何で、GoodWeとどう関係しますか?
+- PVBMのサイトによると、PVBMはPhotovoltaic Building Materialsの略で、「GoodWe PVBM Solutions」を名乗っています。GoodWeも自社サイトで「PV Building Material」の製品群とSuncakeキットを掲載しています(2026年12月23日に読み取った)。法的な関係は、PromptQuorumは商業登記で確認していません。
+- ESA-AthenaシリーズとESA Athena S3の違いは何ですか?
+- GoodWeは、ESA-Athenaシリーズを0.8 kW・1.92 kWh(9.6 kWhまで拡張)、ESA Athena S3を0.8 kWまたは3 kW・3~15 kWhとして掲載しています。TaiyangNewsは1.92 kWhの数値にS3の名称を使っており、出典によって呼び名が違います。データシートの型式を確認してください。
+- GoodWeはAnker SOLIXのようなベランダキットのブランドですか?
+- GoodWe自身のページによると、同社はインバーターの製品群に加えて、プラグアンドプレイのSuncakeキットとESA Athena蓄電池を販売しています。Anker SOLIX、EcoFlow、Zendureは完成キットを自社ブランドで販売しています。PromptQuorumはこのページで製品ラインや価格を比較していません。
+- 販売店のpriwattはGoodWe製品を扱っていますか?
+- priwattはブログでGoodWe ESA Athenaを紹介し、PVBMのサイトはPriwattを販売パートナーとして挙げています(2026年12月23日に読み取った)。Verbraucherzentrale Niedersachsenとpv magazine DeutschlandはPriwatt GmbHに対する倒産手続きを報じているため、この掲載に頼る前に、注文と保証を誰が扱うかを確認してください。
+- pv magazine(2026年1月5日)は、Wood Mackenzieが2025年上期にGoodWeを6位としたと報じ、Saur Energy(2026年6月11日)は2026年に上位5社に入ったと伝えています。GoodWeはS&P Global(2026年)とBloombergNEF(2026年第3四半期)のTier 1掲載を発表しています。これらはインバーター事業全体の評価で、ベランダ向け製品の評価ではありません。
+- GoodWeのESA-Athenaページ(2026年12月23日に読み取った)はTÜV Rheinlandに言及し、VDE-AR-N 4105には触れていません。PVBMのFAQはCEとVDE 4110を挙げています。PromptQuorumは認証書を読んでいません。お住まいの国で適用される系統連系の認証書を販売店に確認してください。
+- GoodWeの沿革ページによると、同社は2010年に設立されました。上海証券取引所の通知によると、株式は2020年9月4日にSTAR Marketで取引が始まりました。
+- GoodWeの沿革ページと連絡先ページ(2026年12月23日に読み取った)によると、2018年にドイツでGoodWe Europe、2020年にGoodWe Japanが設立され、東京(中央区)とソウル(瑞草区)の拠点が掲載されています。PromptQuorumは訪問していません。
+- https://jp.goodwe.com/company-profile
+- https://jp.goodwe.com/company-history
+- https://jp.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- GoodWe:ESA-Athenaシリーズ(英語)
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe:2025年度年次報告書(PDF、中国語)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 上海証券取引所:GoodWe上場通知、2020年9月3日(PDF、中国語)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe:S&P Global Tier 1のリリース、2026年8月18日(英語)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe:BloombergNEF Tier 1のリリース、2026年9月1日(英語)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine:Wood Mackenzieのインバーターランキング、2026年1月5日(英語)
+- https://www.woodmac.com/ja/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie:2025年上期インバーターランキングのリリース
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy:Wood Mackenzie 2026年ランキング、2026年6月11日(英語)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews:SNEC 2026のGoodWe、2026年6月10日(英語)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN:VDE-AR-N 4105:2026-03(ドイツ語)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN:VDE-AR-N 4110(ドイツ語)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen:Priwatt GmbHの倒産(ドイツ語)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland:Priwatt在庫の売却、2026年11月24日(ドイツ語)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt:GoodWe ESA Athenaのブログ(ドイツ語)
+- GoodWe公司简介:来历、控股股东与阳台储能产品
+- GoodWe公司简介:来历、控股股东与阳台储能产品
+- GoodWe来自哪里、由谁控制、为阳台提供什么产品?苏州总部、上海上市、ESA Athena储能和Suncake套件,并附资料来源和读取日期。
+- 想把GoodWe当作公司和制造商来了解的读者,而不是做购买比较
+- 根据GoodWe自己的页面和2025年年度报告(读取于2026年12月23日),GoodWe是一家2010年成立的中国公司,生产逆变器和电池,也包括阳台产品。本简介说明它来自哪里、由谁控制、ESA Athena型号如何标注,以及排名和认证怎么说。PromptQuorum没有测试任何GoodWe产品。
+- **根据GoodWe页面和2025年年度报告(读取于2026年12月23日),GoodWe成立于2010年,总部位于中国苏州,2020年起在上海上市,提供阳台储能和Suncake套件。PromptQuorum没有测试这些产品。**
+- 根据GoodWe的发展历程页面和上海证券交易所上市公告(读取于2026年12月23日),GoodWe成立于2010年,注册地址在中国苏州高新区,自2020年9月4日起在上海证券交易所科创板上市(股票代码688390)。按这些来源,其来源国是中国。
+- 根据2026年4月29日发布的2025年年度报告,董事长兼总经理黄敏直接持有GoodWe 30.77%的股份,连同员工持股平台共控制33.00%;报告称他是控股股东和实际控制人。
+- 根据发展历程页面,GoodWe于2017年建成广德制造基地,2018年在德国设立欧洲总部,2024年在越南开设首家海外工厂。PromptQuorum没有查到某款阳台产品具体在哪个基地生产。
+- GoodWe将ESA-Athena系列(0.8 kW逆变器,1.92 kWh,可扩展到9.6 kWh)和较新的ESA Athena S3(0.8 kW或3 kW,3–15 kWh)列为阳台储能;不同来源的叫法不一致,购买前请核对具体型号的数据手册。
+- 据pv magazine(2026年1月5日)报道,Wood Mackenzie在2025年上半年逆变器排名中将GoodWe列为第六;Saur Energy(2026年6月11日)称其进入2026年排名前五。GoodWe还公布了S&P Global(2026年)和BloombergNEF(2026年第三季度)的Tier 1名单。这些评价针对其逆变器业务,而非阳台产品。
+- GoodWe的ESA-Athena页面提到TÜV Rheinland,没有提到VDE-AR-N 4105;PVBM的常见问题提到CE和VDE 4110。PromptQuorum没有读取任何证书,请向卖家询问您所在国家适用的并网证书。
+- 根据上海证券交易所2020年9月3日的上市公告(读取于2026年12月23日),当时名为江苏固德威电源科技(Jiangsu GoodWe Power Supply Technology)的公司股票于2020年9月4日在科创板开始交易,股票代码688390。2025年年度报告将公司名称写为固德威技术股份有限公司(GoodWe Technologies Co., Ltd.),注册地址为苏州高新区紫金路90号。报告称,自2010年11月起担任董事长兼总经理的黄敏直接持股30.77%,连同员工持股平台共控制33.00%,并列出了广德(中国)和越南的生产销售子公司,以及一家德国子公司。GoodWe网站设
+- 根据年度报告和交易所公告(读取于2026年12月23日),GoodWe是总部位于苏州的逆变器和电池制造商,2010年成立,2020年起在上海上市,其董事长是控股股东。
+- GoodWe来自中国,是上市公司,并在自己的报告中点明了控股股东;PromptQuorum读取了这些文件,没有测试产品。
+- 以下日期来自GoodWe的发展历程页面、上海证券交易所公告、GoodWe新闻稿、行业媒体和PVBM网站,均读取于2026年12月23日。
+- 2010年:GoodWe成立;黄敏自2010年11月起担任董事长兼总经理(发展历程页面;2025年年度报告)。
+- 2017年:广德制造基地(GoodWe发展历程页面)。
+- 2018年:德国GoodWe Europe欧洲总部(GoodWe发展历程页面)。
+- 2020年9月4日:在上海科创板开始交易;同年成立GoodWe Japan(交易所公告;发展历程页面)。
+- 2024年:越南首家海外工厂和新的全球总部(GoodWe发展历程页面)。
+- 2026年6月10日:TaiyangNews报道GoodWe在SNEC 2026展示ESA Athena阳台储能。
+- 2026年6月26日:PVBM为Intersolar Europe 2026发布ESA Athena S3(PVBM新闻)。
+- 2026年8月18日和9月1日:GoodWe宣布入选S&P Global和BloombergNEF的Tier 1名单(GoodWe新闻稿)。
+- GoodWe页面描述了两代ESA Athena。ESA-Athena系列(型号GW0.8/1.9-ESA-PS-G10)标注为0.8 kW单相阳台一体机,电池1.92 kWh(可扩展到9.6 kWh),四路MPPT输入,光伏输入最高2,400 W,离网输出1,500 W,重26 kg,防护等级IP65,质保10年。ESA Athena S3标注为“0.8kW/3kW”,3–15 kWh,四路MPPT,无风扇设计,噪声低于20 dB,支持两种模式的即插即用安装;据PVBM的常见问题,其备用输出为3,000 W,初代Athena为1,500 W。TaiyangNews(2026年6月10日)用“E
+- 根据自己的页面,GoodWe为家庭、企业和大型项目制造逆变器,并把阳台产品(ESA Athena储能、配200 W组件和微型逆变器的Suncake套件)列在其中。PromptQuorum把它归入逆变器和电池制造商一侧;Anker SOLIX、EcoFlow和Zendure等店铺品牌则以自有品牌销售完整套件。PVBM网站列出SolarV GmbH、Priwatt、Enerunity GmbH和WEECOO为分销伙伴,priwatt在博客中介绍了ESA Athena。Verbraucherzentrale Niedersachsen和pv magazine Deutschland(2026年11月
+- pv magazine在2026年1月5日报道,Wood Mackenzie在2025年上半年逆变器排名中把GoodWe列为第六,排在华为、阳光电源、SMA、Fronius和锦浪科技之后。Wood Mackenzie表示,该排名涵盖23家制造商,依据八项标准评分。Saur Energy(2026年6月11日)称,GoodWe和Enphase位列2026年排名前五。GoodWe还表示,S&P Global Energy将其列为2026报告年度的Tier 1光伏逆变器供应商(连续第二年,2026年8月18日),BloombergNEF将其列入2026年第三季度Tier 1逆变器名单(2026年9月
+- GoodWe的ESA-Athena页面称该系统获得TÜV Rheinland认证并符合欧洲安全标准;页面没有提到VDE-AR-N 4105(读取于2026年12月23日)。PVBM的常见问题称,Suncake和微储能单元符合欧盟主要的安全与并网标准,“如CE和VDE 4110”。VDE FNN将VDE-AR-N 4105:2026-03描述为发电设备接入低压电网的德国国家标准,将VDE-AR-N 4110描述为中压电网的技术接入规则。PromptQuorum没有读取这些产品的任何证书。购买前,请向卖家询问您所在国家适用的并网证书。
+- 并网、登记和认证规则因国家、地区和电网公司而异;本简介不构成法律或电气方面的建议。请咨询您的电网公司或有资质的电工。
+- 根据GoodWe的页面和年度报告(读取于2026年12月23日),GoodWe是2010年在中国成立的逆变器和储能电池制造商,自2020年9月4日起在上海证券交易所科创板上市。其阳台产品包括ESA Athena储能和Suncake套件。PromptQuorum没有测试这些产品。
+- 根据GoodWe的发展历程页面和年度报告(读取于2026年12月23日),GoodWe来自中国:2010年成立,注册地址在苏州高新区,2020年起在上海上市。按这些来源,其来源国是中国。发展历程提到广德工厂(2017年)和越南首家海外工厂(2024年)。PromptQuorum没有查到某款阳台产品具体在哪个基地生产。
+- 根据2025年年度报告(2026年4月29日发布),GoodWe是上市公司,董事长兼总经理黄敏直接持股30.77%,连同员工持股平台共控制33.00%;报告称他是控股股东。持股会变化,请查看最新的交易所披露文件。
+- 根据PVBM网站,PVBM是Photovoltaic Building Materials的缩写,并自称“GoodWe PVBM Solutions”;GoodWe在自己的网站上列有“PV Building Material”产品线和Suncake套件(读取于2026年12月23日)。两者的法律关系,PromptQuorum没有通过商业登记核实。
+- ESA-Athena系列与ESA Athena S3有什么区别?
+- GoodWe把ESA-Athena系列列为0.8 kW、1.92 kWh(可扩展到9.6 kWh),把ESA Athena S3列为0.8 kW或3 kW、3–15 kWh。TaiyangNews用S3的名称描述1.92 kWh的数据,不同来源叫法不一,请核对数据手册上的型号代码。
+- GoodWe是像Anker SOLIX那样的阳台套件品牌吗?
+- 根据自己的页面,GoodWe在逆变器产品之外,还销售即插即用的Suncake套件和ESA Athena储能。Anker SOLIX、EcoFlow和Zendure则以自有品牌销售完整套件。PromptQuorum在本页没有比较产品线或价格。
+- priwatt在博客中介绍了GoodWe ESA Athena,PVBM网站把Priwatt列为分销伙伴(读取于2026年12月23日)。Verbraucherzentrale Niedersachsen和pv magazine Deutschland报道了针对Priwatt GmbH的破产程序;在依赖该商品页面之前,请先弄清楚由谁处理订单和保修。
+- pv magazine(2026年1月5日)报道Wood Mackenzie在2025年上半年将GoodWe列为第六;Saur Energy(2026年6月11日)称其在2026年进入前五。GoodWe公布了S&P Global(2026年)和BloombergNEF(2026年第三季度)的Tier 1名单。这些评价针对其整体逆变器业务,而非阳台产品。
+- GoodWe的ESA-Athena页面(读取于2026年12月23日)提到TÜV Rheinland,没有提到VDE-AR-N 4105;PVBM的常见问题提到CE和VDE 4110。PromptQuorum没有读取任何证书。请向卖家索取您所在国家适用的并网证书。
+- 根据GoodWe的发展历程页面,公司成立于2010年;根据上海证券交易所公告,其股票自2020年9月4日起在科创板交易。
+- 根据GoodWe的发展历程和联系页面(读取于2026年12月23日),2018年在德国成立GoodWe Europe,2020年成立GoodWe Japan,并列出了东京(中央区)和首尔(瑞草区)的办公室。PromptQuorum没有实地走访。
+- https://en.goodwe.com/company-profile
+- https://en.goodwe.com/company-history
+- https://en.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions(英文)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 上海证券交易所:GoodWe上市公告,2020年9月3日(PDF,中文)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe:S&P Global Tier 1新闻稿,2026年8月18日(英文)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe:BloombergNEF Tier 1新闻稿,2026年9月1日(英文)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine:Wood Mackenzie逆变器排名,2026年1月5日(英文)
+- https://www.woodmac.com/zh/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie:2025年上半年逆变器排名新闻稿
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy:Wood Mackenzie 2026年排名,2026年6月11日(英文)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews:SNEC 2026上的GoodWe,2026年6月10日(英文)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN:VDE-AR-N 4105:2026-03(德文)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN:VDE-AR-N 4110(德文)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen:Priwatt GmbH破产(德文)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland:Priwatt库存出售,2026年11月24日(德文)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt:GoodWe ESA Athena博客(德文)
+- GoodWe: origen, propietario y almacenamiento para balcón
+- GoodWe: origen, propietario y productos solares de balcón
+- De dónde es GoodWe, quién lo controla y qué ofrece para balcones: sede en Suzhou, cotización en Shanghái, almacenamiento ESA Athena y kit Suncake.
+- Lectores que investigan a GoodWe como empresa y fabricante, sin buscar comparar productos para comprar
+- Según las páginas de GoodWe y su informe anual de 2025 (leídos el 23 de diciembre de 2026), GoodWe es una empresa china, fundada en 2010, que fabrica inversores y baterías, también para balcones. Este perfil explica de dónde procede, quién la controla, cómo se describen los modelos ESA Athena y qué 
+- **Según las páginas de GoodWe y su informe anual de 2025 (leídos el 23 de diciembre de 2026), GoodWe procede de China: fundada en 2010, con sede en Suzhou, cotiza en Shanghái desde 2020 y ofrece almacenamiento para balcón y el kit Suncake. PromptQuorum no los probó.**
+- Según la página de historia de GoodWe y el aviso de cotización de la Bolsa de Shanghái (leídos el 23 de diciembre de 2026), GoodWe se fundó en 2010, tiene su domicilio en el Suzhou New District, en China, y cotiza en el STAR Market de Shanghái desde el 4 de septiembre de 2020 (código 688390). El paí
+- Según su informe anual de 2025, publicado el 29 de abril de 2026, el presidente y director general Huang Min posee directamente el 30,77 % de GoodWe y controla el 33,00 % junto con un vehículo de participación de empleados; el informe lo describe como accionista de control y controlador real.
+- Según la página de historia, GoodWe abrió una base de fabricación en Guangde en 2017, una sede europea en Alemania en 2018 y su primera fábrica en el extranjero, en Vietnam, en 2024. PromptQuorum no encontró en qué planta se fabrica un producto concreto para balcón.
+- GoodWe presenta la serie ESA-Athena (inversor de 0,8 kW, 1,92 kWh, ampliable a 9,6 kWh) y el más reciente ESA Athena S3 (0,8 kW o 3 kW, 3–15 kWh) como almacenamiento para balcón; las fuentes los nombran de forma distinta, así que revisa la ficha técnica del modelo exacto.
+- Según pv magazine (5 de enero de 2026), Wood Mackenzie colocó a GoodWe en sexto lugar de su ranking de inversores del primer semestre de 2025; Saur Energy (11 de junio de 2026) lo sitúa entre los cinco primeros del ranking de 2026. GoodWe también comunica listados Tier 1 de S&P Global (2026) y Bloom
+- La página ESA-Athena de GoodWe cita a TÜV Rheinland y no menciona VDE-AR-N 4105; una FAQ de PVBM cita CE y VDE 4110. PromptQuorum no leyó ningún certificado: pregunta al vendedor qué certificado de conexión a red se aplica en tu país.
+- GoodWe: origen y propiedad de un vistazo
+- Según el aviso de cotización de la Bolsa de Shanghái del 3 de septiembre de 2020 (leído el 23 de diciembre de 2026), las acciones de la entonces Jiangsu GoodWe Power Supply Technology empezaron a negociarse en el STAR Market el 4 de septiembre de 2020 con el código 688390. El informe anual de 2025 l
+- Según el informe anual y el aviso bursátil (leídos el 23 de diciembre de 2026), GoodWe es un fabricante de inversores y baterías con sede en Suzhou, fundado en 2010 y cotizado en Shanghái desde 2020, cuyo presidente es el accionista de control.
+- GoodWe procede de China, cotiza en bolsa y nombra en su propio informe a un accionista de control; PromptQuorum leyó los documentos y no probó los productos.
+- Las fechas siguientes proceden de la página de historia de GoodWe, el aviso de la Bolsa de Shanghái, comunicados de GoodWe, prensa especializada y el sitio de PVBM, todos leídos el 23 de diciembre de 2026.
+- 2010: se funda GoodWe; Huang Min es presidente y director general desde noviembre de 2010 (página de historia; informe anual de 2025).
+- 2017: base de fabricación en Guangde (página de historia de GoodWe).
+- 2018: sede europea GoodWe Europe en Alemania (página de historia de GoodWe).
+- 4 de septiembre de 2020: comienza la cotización en el STAR Market de Shanghái; en 2020 también se crea GoodWe Japan (aviso bursátil; página de historia).
+- 2024: primera fábrica en el extranjero, en Vietnam, y nueva sede global (página de historia de GoodWe).
+- 10 de junio de 2026: TaiyangNews informa de que GoodWe presenta su almacenamiento de balcón ESA Athena en SNEC 2026.
+- 26 de junio de 2026: PVBM anuncia el ESA Athena S3 para Intersolar Europe 2026 (noticia de PVBM).
+- 18 de agosto de 2026 y 1 de septiembre de 2026: GoodWe anuncia sus listados Tier 1 de S&P Global y BloombergNEF (comunicados de GoodWe).
+- ESA Athena: modelos y especificaciones
+- Las páginas de GoodWe describen dos generaciones del ESA Athena. La serie ESA-Athena (modelo GW0.8/1.9-ESA-PS-G10) figura como un todo en uno monofásico para balcón de 0,8 kW con batería de 1,92 kWh, ampliable a 9,6 kWh, cuatro entradas MPPT para hasta 2.400 W de fotovoltaica, salida aislada de 1.50
+- Dónde se sitúa GoodWe en el mercado de solar de balcón
+- Según sus propias páginas, GoodWe fabrica inversores para hogares, empresas y grandes proyectos y incluye entre ellos productos de balcón (almacenamiento ESA Athena y el kit Suncake con paneles de 200 W y microinversor). PromptQuorum lo sitúa entre los fabricantes de inversores y baterías; marcas de
+- Rankings y listados Tier 1
+- pv magazine informó el 5 de enero de 2026 de que Wood Mackenzie colocó a GoodWe en sexto lugar de su ranking de inversores del primer semestre de 2025, tras Huawei, Sungrow, SMA, Fronius y Ginlong/Solis. Según Wood Mackenzie, el ranking abarca 23 fabricantes valorados con ocho criterios. Saur Energy
+- La página ESA-Athena de GoodWe indica que el sistema está certificado por TÜV Rheinland y cumple normas europeas de seguridad; no menciona VDE-AR-N 4105 (leído el 23 de diciembre de 2026). Una FAQ de PVBM afirma que Suncake y la unidad de microalmacenamiento cumplen normas clave de seguridad y conex
+- Las reglas de conexión a red, registro y certificación varían según el país, la región y la distribuidora; este perfil no es asesoramiento jurídico ni eléctrico. Consulta con tu distribuidora o con un electricista cualificado.
+- Según las páginas y el informe anual de GoodWe (leídos el 23 de diciembre de 2026), GoodWe es un fabricante de inversores y almacenamiento con baterías, fundado en 2010 en China y cotizado en el STAR Market de Shanghái desde el 4 de septiembre de 2020. Sus productos de balcón incluyen el almacenamie
+- ¿De dónde es GoodWe y dónde se fabrica?
+- Según la página de historia y el informe anual de GoodWe (leídos el 23 de diciembre de 2026), GoodWe procede de China: fundada en 2010, domicilio en el Suzhou New District y cotizada en Shanghái desde 2020. El país de origen es, por tanto, China según estas fuentes. La historia cita una planta en Gu
+- Según su informe anual de 2025 (publicado el 29 de abril de 2026), GoodWe es una empresa cotizada cuyo presidente y director general, Huang Min, posee directamente el 30,77 % y controla el 33,00 % con un vehículo de participación de empleados; el informe lo describe como accionista de control. Las p
+- ¿Qué es PVBM y qué relación tiene con GoodWe?
+- Según el sitio de PVBM, PVBM significa Photovoltaic Building Materials y se presenta como «GoodWe PVBM Solutions»; GoodWe muestra en su propio sitio una línea «PV Building Material» y el kit Suncake (leídos el 23 de diciembre de 2026). PromptQuorum no consultó registros mercantiles sobre la relación
+- ¿Qué diferencia hay entre la serie ESA-Athena y el ESA Athena S3?
+- GoodWe presenta la serie ESA-Athena como un equipo de 0,8 kW con 1,92 kWh, ampliable a 9,6 kWh, y el ESA Athena S3 como un equipo de 0,8 kW o 3 kW con 3–15 kWh. TaiyangNews usa el nombre S3 para las cifras de 1,92 kWh, de modo que los nombres varían según la fuente; revisa el código del modelo en la
+- ¿Es GoodWe una marca de kits de balcón como Anker SOLIX?
+- Según sus propias páginas, GoodWe vende el kit plug-and-play Suncake y el almacenamiento ESA Athena junto a su gama de inversores. Anker SOLIX, EcoFlow y Zendure venden kits completos con su propia marca. PromptQuorum no comparó gamas ni precios en esta página.
+- ¿Vende la tienda priwatt productos de GoodWe?
+- priwatt describe el GoodWe ESA Athena en una entrada de blog, y el sitio de PVBM nombra a Priwatt como socio de distribución (leídos el 23 de diciembre de 2026). Verbraucherzentrale Niedersachsen y pv magazine Deutschland informan de un procedimiento de insolvencia contra Priwatt GmbH; averigua quié
+- ¿Cómo está clasificado GoodWe?
+- pv magazine (5 de enero de 2026) informa de que Wood Mackenzie lo colocó en sexto lugar en el primer semestre de 2025; Saur Energy (11 de junio de 2026) indica un puesto entre los cinco primeros en 2026. GoodWe comunica listados Tier 1 de S&P Global (2026) y BloombergNEF (tercer trimestre de 2026). 
+- ¿Tiene el ESA Athena certificación VDE?
+- La página ESA-Athena de GoodWe (leída el 23 de diciembre de 2026) cita a TÜV Rheinland y no menciona VDE-AR-N 4105; una FAQ de PVBM cita CE y VDE 4110. PromptQuorum no leyó ningún certificado. Pide al vendedor el certificado de conexión a red que se aplique en tu país.
+- Según la página de historia de GoodWe, la empresa se fundó en 2010; según el aviso de la Bolsa de Shanghái, sus acciones empezaron a negociarse en el STAR Market el 4 de septiembre de 2020.
+- ¿Tiene GoodWe oficinas fuera de China?
+- Según las páginas de historia y contacto de GoodWe (leídas el 23 de diciembre de 2026), GoodWe Europe se creó en Alemania en 2018 y GoodWe Japan en 2020; figuran oficinas en Tokio (Chuo-ku) y Seúl (Seocho-gu). PromptQuorum no las visitó.
+- https://es.goodwe.com/company-profile
+- GoodWe: perfil de la empresa
+- https://es.goodwe.com/company-history
+- https://es.goodwe.com/contact-us
+- GoodWe: contacto y oficinas regionales
+- https://es.goodwe.com/esa-athena
+- https://es.goodwe.com/esa-athena-s3
+- https://es.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: informe anual de 2025 (PDF, chino)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bolsa de Shanghái: aviso de cotización de GoodWe del 3 de septiembre de 2020 (PDF, chino)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: comunicado sobre el Tier 1 de S&P Global, 18 de agosto de 2026 (inglés)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: comunicado sobre el Tier 1 de BloombergNEF, 1 de septiembre de 2026 (inglés)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: ranking de inversores de Wood Mackenzie, 5 de enero de 2026 (inglés)
+- https://www.woodmac.com/es/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: comunicado del ranking de inversores H1 2025
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: ranking de Wood Mackenzie 2026, 11 de junio de 2026 (inglés)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe en SNEC 2026, 10 de junio de 2026 (inglés)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03 (alemán)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110 (alemán)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: insolvencia de Priwatt GmbH (alemán)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: venta del stock de Priwatt, 24 de noviembre de 2026 (alemán)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog sobre el GoodWe ESA Athena (alemán)
+- GoodWe: origem, proprietário e armazenamento para varanda
+- GoodWe: origem, proprietário e produtos solares de varanda
+- De onde é a GoodWe, quem a controla e o que oferece para varandas: sede em Suzhou, listagem em Xangai, armazenamento ESA Athena e kit Suncake.
+- Leitores que pesquisam a GoodWe como empresa e fabricante, sem buscar comparar produtos para comprar
+- Segundo as páginas da GoodWe e seu relatório anual de 2025 (lidos em 23 de dezembro de 2026), a GoodWe é uma empresa chinesa, fundada em 2010, que fabrica inversores e baterias, inclusive para varandas. Este perfil mostra de onde ela vem, quem a controla, como os modelos ESA Athena são descritos e o
+- **Segundo a GoodWe e seu relatório anual de 2025 (lidos em 23 de dezembro de 2026), a empresa vem da China: fundada em 2010, sediada em Suzhou, listada em Xangai desde 2020, com armazenamento para varanda e o kit Suncake. A PromptQuorum não os testou.**
+- Segundo a página de história da GoodWe e o aviso de listagem da Bolsa de Xangai (lidos em 23 de dezembro de 2026), a GoodWe foi fundada em 2010, tem endereço no Suzhou New District, na China, e é listada no STAR Market de Xangai desde 4 de setembro de 2020 (código 688390). O país de origem é, portan
+- Segundo seu relatório anual de 2025, publicado em 29 de abril de 2026, o presidente e diretor-geral Huang Min detém diretamente 30,77 % da GoodWe e controla 33,00 % junto com um veículo de participação de funcionários; o relatório o descreve como acionista controlador e controlador efetivo.
+- Segundo a página de história, a GoodWe abriu uma base de fabricação em Guangde em 2017, uma sede europeia na Alemanha em 2018 e sua primeira fábrica no exterior, no Vietnã, em 2024. A PromptQuorum não encontrou em qual unidade um produto específico para varanda é fabricado.
+- A GoodWe apresenta a série ESA-Athena (inversor de 0,8 kW, 1,92 kWh, expansível até 9,6 kWh) e o mais novo ESA Athena S3 (0,8 kW ou 3 kW, 3 a 15 kWh) como armazenamento para varanda; as fontes os nomeiam de formas diferentes, por isso confira a ficha técnica do modelo exato.
+- Segundo a pv magazine (5 de janeiro de 2026), a Wood Mackenzie colocou a GoodWe em sexto lugar no ranking de inversores do primeiro semestre de 2025; a Saur Energy (11 de junho de 2026) a situa entre os cinco primeiros do ranking de 2026. A GoodWe também divulga listagens Tier 1 da S&P Global (2026)
+- A página ESA-Athena da GoodWe cita a TÜV Rheinland e não menciona a VDE-AR-N 4105; uma FAQ da PVBM cita CE e VDE 4110. A PromptQuorum não leu nenhum certificado: pergunte ao vendedor qual certificado de conexão à rede vale no seu país.
+- GoodWe: origem e propriedade em resumo
+- Segundo o aviso de listagem da Bolsa de Xangai de 3 de setembro de 2020 (lido em 23 de dezembro de 2026), as ações da então Jiangsu GoodWe Power Supply Technology começaram a ser negociadas no STAR Market em 4 de setembro de 2020 com o código 688390. O relatório anual de 2025 chama a empresa de Good
+- Segundo o relatório anual e o aviso da bolsa (lidos em 23 de dezembro de 2026), a GoodWe é uma fabricante de inversores e baterias sediada em Suzhou, fundada em 2010 e listada em Xangai desde 2020, cujo presidente é o acionista controlador.
+- A GoodWe vem da China, tem capital aberto e nomeia no próprio relatório um acionista controlador; a PromptQuorum leu os documentos e não testou os produtos.
+- As datas abaixo vêm da página de história da GoodWe, do aviso da Bolsa de Xangai, de comunicados da GoodWe, da imprensa especializada e do site da PVBM, todos lidos em 23 de dezembro de 2026.
+- 2010: fundação da GoodWe; Huang Min é presidente e diretor-geral desde novembro de 2010 (página de história; relatório anual de 2025).
+- 2017: base de fabricação em Guangde (página de história da GoodWe).
+- 2018: sede europeia GoodWe Europe na Alemanha (página de história da GoodWe).
+- 4 de setembro de 2020: início da negociação no STAR Market de Xangai; em 2020 também surge a GoodWe Japan (aviso da bolsa; página de história).
+- 2024: primeira fábrica no exterior, no Vietnã, e nova sede global (página de história da GoodWe).
+- 10 de junho de 2026: a TaiyangNews relata que a GoodWe apresenta seu armazenamento para varanda ESA Athena na SNEC 2026.
+- 26 de junho de 2026: a PVBM anuncia o ESA Athena S3 para a Intersolar Europe 2026 (notícia da PVBM).
+- 18 de agosto de 2026 e 1º de setembro de 2026: a GoodWe anuncia as listagens Tier 1 da S&P Global e da BloombergNEF (comunicados da GoodWe).
+- ESA Athena: modelos e especificações
+- As páginas da GoodWe descrevem duas gerações do ESA Athena. A série ESA-Athena (modelo GW0.8/1.9-ESA-PS-G10) é listada como um tudo-em-um monofásico para varanda de 0,8 kW com bateria de 1,92 kWh, expansível até 9,6 kWh, quatro entradas MPPT para até 2.400 W de fotovoltaico, saída off-grid de 1.500 
+- Onde a GoodWe se posiciona no mercado de solar de varanda
+- Segundo as próprias páginas, a GoodWe fabrica inversores para residências, empresas e grandes projetos e inclui entre eles produtos para varanda (armazenamento ESA Athena e o kit Suncake com painéis de 200 W e microinversor). A PromptQuorum a coloca entre os fabricantes de inversores e baterias; mar
+- Rankings e listagens Tier 1
+- A pv magazine relatou em 5 de janeiro de 2026 que a Wood Mackenzie colocou a GoodWe em sexto lugar no ranking de inversores do primeiro semestre de 2025, atrás de Huawei, Sungrow, SMA, Fronius e Ginlong/Solis. Segundo a Wood Mackenzie, o ranking abrange 23 fabricantes avaliados por oito critérios. A
+- A página ESA-Athena da GoodWe informa que o sistema é certificado pela TÜV Rheinland e atende a normas europeias de segurança; ela não menciona a VDE-AR-N 4105 (lido em 23 de dezembro de 2026). Uma FAQ da PVBM afirma que o Suncake e a unidade de microarmazenamento atendem a normas centrais de segura
+- As regras de conexão à rede, registro e certificação variam conforme o país, o estado e a distribuidora; este perfil não é aconselhamento jurídico nem elétrico. Consulte sua distribuidora ou um eletricista qualificado.
+- Segundo as páginas e o relatório anual da GoodWe (lidos em 23 de dezembro de 2026), a GoodWe é uma fabricante de inversores e armazenamento com baterias, fundada em 2010 na China e listada no STAR Market de Xangai desde 4 de setembro de 2020. Seus produtos para varanda incluem o armazenamento ESA At
+- De onde é a GoodWe e onde ela fabrica?
+- Segundo a página de história e o relatório anual da GoodWe (lidos em 23 de dezembro de 2026), a GoodWe vem da China: fundada em 2010, endereço no Suzhou New District, listada em Xangai desde 2020. O país de origem é, portanto, a China, segundo essas fontes. A história cita uma fábrica em Guangde (20
+- Segundo o relatório anual de 2025 (publicado em 29 de abril de 2026), a GoodWe é uma empresa de capital aberto cujo presidente e diretor-geral, Huang Min, detém diretamente 30,77 % e controla 33,00 % com um veículo de participação de funcionários; o relatório o descreve como acionista controlador. A
+- O que é a PVBM e qual a relação com a GoodWe?
+- Segundo o site da PVBM, a sigla significa Photovoltaic Building Materials, e ele se apresenta como «GoodWe PVBM Solutions»; a GoodWe mostra no próprio site uma linha «PV Building Material» e o kit Suncake (lidos em 23 de dezembro de 2026). A PromptQuorum não consultou registros empresariais sobre a 
+- Qual a diferença entre a série ESA-Athena e o ESA Athena S3?
+- A GoodWe lista a série ESA-Athena como um equipamento de 0,8 kW com 1,92 kWh, expansível até 9,6 kWh, e o ESA Athena S3 como um equipamento de 0,8 kW ou 3 kW com 3 a 15 kWh. A TaiyangNews usa o nome S3 para os valores de 1,92 kWh, então os nomes variam entre as fontes; confira o código do modelo na 
+- A GoodWe é uma marca de kits para varanda como a Anker SOLIX?
+- Segundo as próprias páginas, a GoodWe vende o kit plug-and-play Suncake e o armazenamento ESA Athena ao lado de sua linha de inversores. Anker SOLIX, EcoFlow e Zendure vendem kits completos com marca própria. A PromptQuorum não comparou linhas nem preços nesta página.
+- A loja priwatt vende produtos da GoodWe?
+- A priwatt descreve o GoodWe ESA Athena em um post de blog, e o site da PVBM cita a Priwatt como parceira de distribuição (lidos em 23 de dezembro de 2026). A Verbraucherzentrale Niedersachsen e a pv magazine Deutschland relatam um processo de insolvência contra a Priwatt GmbH; descubra quem cuida de
+- Como a GoodWe é classificada?
+- A pv magazine (5 de janeiro de 2026) relata que a Wood Mackenzie a colocou em sexto lugar no primeiro semestre de 2025; a Saur Energy (11 de junho de 2026) indica um lugar entre os cinco primeiros em 2026. A GoodWe divulga listagens Tier 1 da S&P Global (2026) e da BloombergNEF (terceiro trimestre d
+- O ESA Athena tem certificação VDE?
+- A página ESA-Athena da GoodWe (lida em 23 de dezembro de 2026) cita a TÜV Rheinland e não menciona a VDE-AR-N 4105; uma FAQ da PVBM cita CE e VDE 4110. A PromptQuorum não leu nenhum certificado. Peça ao vendedor o certificado de conexão à rede que vale no seu país.
+- Quando a GoodWe foi fundada e quando abriu o capital?
+- Segundo a página de história da GoodWe, a empresa foi fundada em 2010; segundo o aviso da Bolsa de Xangai, suas ações começaram a ser negociadas no STAR Market em 4 de setembro de 2020.
+- A GoodWe tem escritórios fora da China?
+- Segundo as páginas de história e contato da GoodWe (lidas em 23 de dezembro de 2026), a GoodWe Europe foi criada na Alemanha em 2018 e a GoodWe Japan em 2020; constam escritórios em Tóquio (Chuo-ku) e Seul (Seocho-gu). A PromptQuorum não os visitou.
+- https://br.goodwe.com/company-profile
+- GoodWe: perfil da empresa
+- https://br.goodwe.com/company-history
+- https://br.goodwe.com/contact-us
+- GoodWe: contato e escritórios regionais
+- https://en.goodwe.com/esa-athena
+- GoodWe: série ESA-Athena (inglês)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe: ESA Athena S3 (inglês)
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions (inglês)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: relatório anual de 2025 (PDF, chinês)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bolsa de Xangai: aviso de listagem da GoodWe de 3 de setembro de 2020 (PDF, chinês)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: comunicado sobre o Tier 1 da S&P Global, 18 de agosto de 2026 (inglês)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: comunicado sobre o Tier 1 da BloombergNEF, 1º de setembro de 2026 (inglês)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: ranking de inversores da Wood Mackenzie, 5 de janeiro de 2026 (inglês)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: comunicado do ranking de inversores H1 2025 (inglês)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: ranking da Wood Mackenzie 2026, 11 de junho de 2026 (inglês)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe na SNEC 2026, 10 de junho de 2026 (inglês)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03 (alemão)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110 (alemão)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: insolvência da Priwatt GmbH (alemão)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: venda do estoque da Priwatt, 24 de novembro de 2026 (alemão)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog sobre o GoodWe ESA Athena (alemão)
+- GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات
+- GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات
+- من أين تأتي GoodWe، ومن يسيطر عليها، وماذا تقدّم للشرفات؟ مقرّ في سوتشو، إدراج في شنغهاي، تخزين ESA Athena وطقم Suncake، مع المصادر المقروءة في 2026.
+- قراء يبحثون عن GoodWe بوصفها شركة ومصنّعًا، لا لمقارنة منتجات قبل الشراء
+- وفق صفحات GoodWe نفسها وتقريرها السنوي لعام 2025 (قُرئ في 23 ديسمبر 2026)، GoodWe شركة صينية تأسست عام 2010 وتصنّع العاكسات والبطاريات، ومنها منتجات للشرفات. يعرض هذا الملف من أين جاءت الشركة، ومن يسيطر عليها، وكيف تُوصف نماذج ESA Athena، وما الذي تقوله التصنيفات والشهادات. لم تختبر PromptQuorum أي 
+- **وفق صفحات GoodWe وتقريرها السنوي لعام 2025 (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe عام 2010 في الصين ومقرها سوتشو، وهي مدرجة في شنغهاي منذ 2020 وتبيع تخزين الشرفات وطقم Suncake. لم تختبرها PromptQuorum.**
+- وفق صفحة تاريخ GoodWe وإشعار الإدراج الصادر عن بورصة شنغهاي (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe عام 2010، وعنوانها المسجّل في منطقة Suzhou New District بالصين، وهي مدرجة في سوق STAR Market بشنغهاي منذ 4 سبتمبر 2020 (رمز السهم 688390). وبحسب هذه المصادر فبلد المنشأ هو الصين.
+- وفق تقريرها السنوي لعام 2025 الصادر في 29 أبريل 2026، يملك رئيس مجلس الإدارة والمدير العام Huang Min مباشرةً 30.77% من GoodWe ويتحكم في 33.00% مع كيان لملكية الموظفين؛ ويصفه التقرير بالمساهم المسيطر والمتحكم الفعلي.
+- وفق صفحة التاريخ، افتتحت GoodWe قاعدة تصنيع في Guangde عام 2017، ومقرًا أوروبيًا في ألمانيا عام 2018، وأول مصنع خارجي في فيتنام عام 2024. لم تجد PromptQuorum أي موقع يُصنَّع فيه منتج معيّن للشرفات.
+- تعرض GoodWe سلسلة ESA-Athena (عاكس 0.8 kW وبطارية 1.92 kWh قابلة للتوسعة حتى 9.6 kWh) والطراز الأحدث ESA Athena S3 (0.8 kW أو 3 kW، من 3 إلى 15 kWh) بوصفها تخزينًا للشرفات؛ وتسمّيهما المصادر بأسماء مختلفة، لذا راجع ورقة البيانات للطراز المحدد.
+- وفق pv magazine (5 يناير 2026)، وضعت Wood Mackenzie شركة GoodWe في المرتبة السادسة في تصنيف العاكسات للنصف الأول من 2025؛ وتذكر Saur Energy (11 يونيو 2026) أنها ضمن الخمس الأوائل في تصنيف 2026. وتعلن GoodWe أيضًا إدراجها في قوائم Tier 1 لدى S&P Global (2026) وBloombergNEF (الربع الثالث 2026). وهي تق
+- تذكر صفحة ESA-Athena لدى GoodWe شهادة TÜV Rheinland ولا تذكر VDE-AR-N 4105؛ وتذكر إحدى أسئلة PVBM الشائعة CE وVDE 4110. لم تقرأ PromptQuorum أي شهادة، فاسأل البائع عن شهادة الربط بالشبكة السارية في بلدك.
+- GoodWe — الأصل والملكية في لمحة
+- وفق إشعار الإدراج الصادر عن بورصة شنغهاي بتاريخ 3 سبتمبر 2020 (قُرئ في 23 ديسمبر 2026)، بدأ تداول أسهم شركة Jiangsu GoodWe Power Supply Technology (اسمها آنذاك) في سوق STAR Market في 4 سبتمبر 2020 برمز 688390. ويسمّي التقرير السنوي لعام 2025 الشركة GoodWe Technologies Co., Ltd. ويذكر عنوانها المسجّل
+- وفق التقرير السنوي وإشعار البورصة (قُرئ في 23 ديسمبر 2026)، GoodWe مصنّع عاكسات وبطاريات مقرّه سوتشو، تأسس عام 2010 ومدرج في شنغهاي منذ 2020، ورئيس مجلس إدارته هو المساهم المسيطر.
+- GoodWe شركة صينية مدرجة في البورصة وتسمّي في تقريرها مساهمًا مسيطرًا؛ قرأت PromptQuorum المستندات ولم تختبر المنتجات.
+- التواريخ التالية مأخوذة من صفحة تاريخ GoodWe وإشعار بورصة شنغهاي وبيانات GoodWe الصحفية والصحافة المتخصصة وموقع PVBM، وقد قُرئت جميعها في 23 ديسمبر 2026.
+- 2010 — تأسيس GoodWe؛ Huang Min رئيس مجلس الإدارة والمدير العام منذ نوفمبر 2010 (صفحة التاريخ؛ التقرير السنوي 2025).
+- 2017 — قاعدة تصنيع في Guangde (صفحة تاريخ GoodWe).
+- 2018 — المقر الأوروبي GoodWe Europe في ألمانيا (صفحة تاريخ GoodWe).
+- 4 سبتمبر 2020 — بدء التداول في سوق STAR Market بشنغهاي؛ وتأسست GoodWe Japan في العام نفسه (إشعار البورصة؛ صفحة التاريخ).
+- 2024 — أول مصنع خارجي في فيتنام ومقر عالمي جديد (صفحة تاريخ GoodWe).
+- 10 يونيو 2026 — تفيد TaiyangNews بأن GoodWe عرضت تخزين الشرفات ESA Athena في SNEC 2026.
+- 26 يونيو 2026 — تعلن PVBM عن ESA Athena S3 لمعرض Intersolar Europe 2026 (خبر PVBM).
+- 18 أغسطس و1 سبتمبر 2026 — تعلن GoodWe إدراجها في قوائم Tier 1 لدى S&P Global وBloombergNEF (بيانات GoodWe الصحفية).
+- ESA Athena — الطرازات والمواصفات
+- تصف صفحات GoodWe جيلين من ESA Athena. تُعرض سلسلة ESA-Athena (الطراز GW0.8/1.9-ESA-PS-G10) بوصفها جهازًا متكاملًا أحادي الطور للشرفات بقدرة 0.8 kW مع بطارية 1.92 kWh قابلة للتوسعة حتى 9.6 kWh، وأربعة مداخل MPPT لقدرة PV تصل إلى 2,400 W، وخرج خارج الشبكة 1,500 W، ووزن 26 kg، ودرجة حماية IP65، وضمان 1
+- موقع GoodWe في سوق الطاقة الشمسية للشرفات
+- وفق صفحاتها الخاصة، تصنّع GoodWe عاكسات للمنازل والشركات والمشاريع الكبيرة وتدرج بينها منتجات للشرفات (تخزين ESA Athena وطقم Suncake بألواح 200 W وعاكس صغير). وتضعها PromptQuorum ضمن مصنّعي العاكسات والبطاريات؛ أما علامات المتاجر مثل Anker SOLIX وEcoFlow وZendure فتبيع أطقمًا كاملة باسمها. ويذكر موق
+- ذكرت pv magazine في 5 يناير 2026 أن Wood Mackenzie وضعت GoodWe في المرتبة السادسة في تصنيف العاكسات للنصف الأول من 2025، بعد Huawei وSungrow وSMA وFronius وGinlong/Solis. وبحسب Wood Mackenzie يشمل التصنيف 23 مصنّعًا يُقيَّمون وفق ثمانية معايير. وتذكر Saur Energy (11 يونيو 2026) أن GoodWe وEnphase أك
+- تذكر صفحة ESA-Athena لدى GoodWe أن النظام معتمد من TÜV Rheinland ويستوفي معايير السلامة الأوروبية، ولا تذكر VDE-AR-N 4105 (قُرئ في 23 ديسمبر 2026). وتذكر إحدى أسئلة PVBM الشائعة أن Suncake ووحدة التخزين الصغيرة تستوفيان معايير السلامة والربط بالشبكة الرئيسية في الاتحاد الأوروبي، «مثل CE وVDE 4110». 
+- تختلف قواعد الربط بالشبكة والتسجيل والاعتماد بحسب البلد والمنطقة وشركة الكهرباء؛ هذا الملف ليس استشارة قانونية أو كهربائية. راجع شركة الكهرباء أو كهربائيًا مؤهلًا.
+- وفق صفحات GoodWe وتقريرها السنوي (قُرئ في 23 ديسمبر 2026)، GoodWe مصنّع عاكسات وتخزين بالبطاريات تأسس عام 2010 في الصين ومدرج في سوق STAR Market بشنغهاي منذ 4 سبتمبر 2020. وتشمل منتجاتها للشرفات تخزين ESA Athena وطقم Suncake. لم تختبرها PromptQuorum.
+- من أين تأتي GoodWe وأين تُصنَّع منتجاتها؟
+- وفق صفحة تاريخ GoodWe وتقريرها السنوي (قُرئ في 23 ديسمبر 2026)، تأتي GoodWe من الصين: تأسست عام 2010، وعنوانها المسجّل في Suzhou New District، ومدرجة في شنغهاي منذ 2020. وبحسب هذه المصادر فبلد المنشأ هو الصين. وتذكر صفحة التاريخ مصنعًا في Guangde (2017) وأول مصنع خارجي في فيتنام (2024). لم تجد Promp
+- وفق تقريرها السنوي لعام 2025 (صدر في 29 أبريل 2026)، GoodWe شركة مدرجة يملك رئيس مجلس إدارتها ومديرها العام Huang Min مباشرةً 30.77% ويتحكم في 33.00% مع كيان لملكية الموظفين؛ ويصفه التقرير بالمساهم المسيطر. تتغير الحصص، فراجع أحدث إفصاح لدى البورصة.
+- ما هي PVBM وما علاقتها بـ GoodWe؟
+- وفق موقع PVBM، يرمز الاسم إلى Photovoltaic Building Materials، ويقدّم الموقع نفسه باسم «GoodWe PVBM Solutions»؛ وتعرض GoodWe في موقعها خط منتجات «PV Building Material» وطقم Suncake (قُرئ في 23 ديسمبر 2026). لم تتحقق PromptQuorum من العلاقة القانونية في السجلات التجارية.
+- ما الفرق بين سلسلة ESA-Athena وطراز ESA Athena S3؟
+- تعرض GoodWe سلسلة ESA-Athena بقدرة 0.8 kW وسعة 1.92 kWh قابلة للتوسعة حتى 9.6 kWh، وتعرض ESA Athena S3 بقدرة 0.8 kW أو 3 kW وسعة من 3 إلى 15 kWh. وتستخدم TaiyangNews اسم S3 لأرقام 1.92 kWh، فالأسماء تختلف بين المصادر؛ راجع رمز الطراز في ورقة البيانات.
+- هل GoodWe علامة أطقم للشرفات مثل Anker SOLIX؟
+- وفق صفحاتها الخاصة، تبيع GoodWe طقم Suncake الجاهز للتركيب وتخزين ESA Athena إلى جانب عاكساتها. أما Anker SOLIX وEcoFlow وZendure فتبيع أطقمًا كاملة بعلامتها. لم تقارن PromptQuorum الفئات أو الأسعار في هذه الصفحة.
+- هل يبيع متجر priwatt منتجات GoodWe؟
+- تصف priwatt الجهاز GoodWe ESA Athena في تدوينة، ويذكر موقع PVBM شركة Priwatt شريك توزيع (قُرئ في 23 ديسمبر 2026). وأفادت Verbraucherzentrale Niedersachsen وpv magazine Deutschland بإجراءات إعسار ضد Priwatt GmbH؛ فتحقق ممن يعالج الطلبات والضمان قبل الاعتماد على هذا الإدراج.
+- تفيد pv magazine (5 يناير 2026) بأن Wood Mackenzie وضعتها في المرتبة السادسة في النصف الأول من 2025؛ وتذكر Saur Energy (11 يونيو 2026) أنها ضمن الخمس الأوائل في 2026. وتعلن GoodWe إدراجها في قوائم Tier 1 لدى S&P Global (2026) وBloombergNEF (الربع الثالث 2026). وهي تقيّم أعمال العاكسات ككل، لا منتجات
+- هل لدى ESA Athena شهادة VDE؟
+- تذكر صفحة ESA-Athena لدى GoodWe (قُرئ في 23 ديسمبر 2026) شهادة TÜV Rheinland ولا تذكر VDE-AR-N 4105؛ وتذكر إحدى أسئلة PVBM الشائعة CE وVDE 4110. لم تقرأ PromptQuorum أي شهادة. اطلب من البائع شهادة الربط بالشبكة السارية في بلدك.
+- متى تأسست GoodWe ومتى أُدرجت في البورصة؟
+- وفق صفحة تاريخ GoodWe، تأسست الشركة عام 2010؛ ووفق إشعار بورصة شنغهاي بدأ تداول أسهمها في سوق STAR Market في 4 سبتمبر 2020.
+- هل لدى GoodWe مكاتب خارج الصين؟
+- وفق صفحتي التاريخ والاتصال لدى GoodWe (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe Europe في ألمانيا عام 2018 وGoodWe Japan عام 2020، وتُدرج مكاتب في طوكيو (Chuo-ku) وسيول (Seocho-gu). لم تزرها PromptQuorum.
+- https://en.goodwe.com/company-profile
+- GoodWe — نبذة عن الشركة (بالإنجليزية)
+- https://en.goodwe.com/company-history
+- GoodWe — التاريخ (بالإنجليزية)
+- https://en.goodwe.com/contact-us
+- GoodWe — الاتصال والمكاتب الإقليمية (بالإنجليزية)
+- https://en.goodwe.com/esa-athena
+- GoodWe — سلسلة ESA-Athena (بالإنجليزية)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe — ESA Athena S3 (بالإنجليزية)
+- https://en.goodwe.com/suncake
+- GoodWe — Suncake (بالإنجليزية)
+- GoodWe PVBM Solutions (بالإنجليزية)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe — التقرير السنوي 2025 (PDF، بالصينية)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- بورصة شنغهاي — إشعار إدراج GoodWe، 3 سبتمبر 2020 (PDF، بالصينية)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe — بيان Tier 1 لدى S&P Global، 18 أغسطس 2026 (بالإنجليزية)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe — بيان Tier 1 لدى BloombergNEF، 1 سبتمبر 2026 (بالإنجليزية)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine — تصنيف Wood Mackenzie للعاكسات، 5 يناير 2026 (بالإنجليزية)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie — بيان تصنيف العاكسات للنصف الأول 2025 (بالإنجليزية)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy — تصنيف Wood Mackenzie لعام 2026، 11 يونيو 2026 (بالإنجليزية)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews — GoodWe في SNEC 2026، 10 يونيو 2026 (بالإنجليزية)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN — VDE-AR-N 4105:2026-03 (بالألمانية)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN — VDE-AR-N 4110 (بالألمانية)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen — إعسار Priwatt GmbH (بالألمانية)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland — بيع مخزون Priwatt، 24 نوفمبر 2026 (بالألمانية)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt — تدوينة عن GoodWe ESA Athena (بالألمانية)
+- GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리
+- GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리
+- GoodWe는 어느 나라 기업이고 누가 지배하며 발코니용으로 무엇을 내놓는지 정리했습니다. 쑤저우 본사, 상하이 상장, ESA Athena와 Suncake 키트를 출처와 함께 다룹니다.
+- GoodWe를 기업과 제조사로 조사하려는 독자(구매 비교가 목적이 아닌 경우)
+- GoodWe 자체 페이지와 2025년 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면, GoodWe는 2010년에 설립된 중국 기업으로 인버터와 배터리를 만들며 발코니용 제품도 취급합니다. 이 프로필은 출신 국가, 지배 주주, ESA Athena 모델의 표기 사양, 순위와 인증이 말하는 내용을 정리합니다. PromptQuorum은 GoodWe 제품을 시험하지 않았습니다.
+- **GoodWe 페이지와 2025년 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 2010년 설립된 중국 기업으로, 쑤저우에 본사를 두고 2020년부터 상하이에 상장했으며 발코니용 ESS와 Suncake 키트를 판매합니다. PromptQuorum은 시험하지 않았습니다.**
+- GoodWe의 연혁 페이지와 상하이증권거래소 상장 공고(2026년 12월 23일에 읽은 내용)에 따르면, GoodWe는 2010년에 설립되었고 등록 주소는 중국 쑤저우 신구에 있으며 2020년 9월 4일부터 상하이 STAR Market에 상장되어 있습니다(종목 코드 688390). 이 출처들 기준으로 출신 국가는 중국입니다.
+- 2026년 4월 29일 공개된 2025년 연차보고서에 따르면, 회장 겸 총경리 Huang Min이 GoodWe 지분 30.77%를 직접 보유하고 직원 지분 법인을 합쳐 33.00%를 지배합니다. 보고서는 그를 지배 주주이자 실질 지배자로 기재했습니다.
+- 연혁 페이지에 따르면 GoodWe는 2017년 광더 제조 거점, 2018년 독일 유럽 본사, 2024년 베트남 첫 해외 공장을 열었습니다. 특정 발코니용 제품을 어느 거점에서 만드는지는 PromptQuorum이 찾지 못했습니다.
+- GoodWe는 ESA-Athena 시리즈(0.8 kW 인버터, 1.92 kWh, 9.6 kWh까지 확장)와 더 새로운 ESA Athena S3(0.8 kW 또는 3 kW, 3~15 kWh)를 발코니용 저장장치로 소개합니다. 출처마다 명칭이 달라, 구매 전에 정확한 모델의 데이터시트를 확인해야 합니다.
+- pv magazine(2026년 1월 5일)에 따르면 Wood Mackenzie는 2025년 상반기 인버터 순위에서 GoodWe를 6위로 평가했고, Saur Energy(2026년 6월 11일)는 2026년 순위 상위 5개 사에 포함했다고 전합니다. GoodWe는 S&P Global(2026년)과 BloombergNEF(2026년 3분기)의 Tier 1 등재도 발표했습니다. 이는 인버터 사업 전체에 대한 평가이며 발코니용 제품 평가가 아닙니다.
+- GoodWe의 ESA-Athena 페이지는 TÜV Rheinland를 언급하고 VDE-AR-N 4105는 언급하지 않습니다. PVBM의 FAQ는 CE와 VDE 4110을 언급합니다. PromptQuorum은 인증서를 읽지 않았으므로, 거주 국가에서 적용되는 계통 연계 인증서를 판매자에게 문의하십시오.
+- 2020년 9월 3일자 상하이증권거래소 상장 공고(2026년 12월 23일에 읽은 내용)에 따르면, 당시 Jiangsu GoodWe Power Supply Technology의 주식은 2020년 9월 4일 STAR Market에서 종목 코드 688390으로 거래를 시작했습니다. 2025년 연차보고서는 회사명을 GoodWe Technologies Co., Ltd.로 적고 등록 주소를 쑤저우 신구의 Zijin Road 90으로 기재했습니다. 보고서에 따르면 2010년 11월부터 회장 겸 총경리인 Huang Min이 30.77%를 직접 
+- 연차보고서와 거래소 공고(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 쑤저우에 본사를 둔 인버터·배터리 제조사로, 2010년 설립되어 2020년부터 상하이에 상장했으며 회장이 지배 주주입니다.
+- GoodWe는 중국의 상장 기업이며 자체 보고서에 지배 주주를 밝히고 있습니다. PromptQuorum은 문서를 읽었을 뿐 제품을 시험하지 않았습니다.
+- 아래 날짜는 GoodWe 연혁 페이지, 상하이증권거래소 공고, GoodWe 보도자료, 업계 매체, PVBM 사이트에서 가져온 것이며 모두 2026년 12월 23일에 읽었습니다.
+- 2010년: GoodWe 설립. Huang Min은 2010년 11월부터 회장 겸 총경리(연혁 페이지, 2025년 연차보고서).
+- 2017년: 광더 제조 거점(GoodWe 연혁 페이지).
+- 2018년: 독일 GoodWe Europe 본사(GoodWe 연혁 페이지).
+- 2020년 9월 4일: 상하이 STAR Market 거래 시작. 같은 해 GoodWe Japan도 설립(거래소 공고, 연혁 페이지).
+- 2024년: 베트남 첫 해외 공장과 새 글로벌 본사(GoodWe 연혁 페이지).
+- 2026년 6월 10일: TaiyangNews가 GoodWe의 SNEC 2026 ESA Athena 발코니 ESS 전시를 보도.
+- 2026년 6월 26일: PVBM이 Intersolar Europe 2026을 위해 ESA Athena S3를 발표(PVBM 소식).
+- 2026년 8월 18일과 9월 1일: GoodWe가 S&P Global과 BloombergNEF의 Tier 1 등재를 발표(GoodWe 보도자료).
+- GoodWe 페이지는 ESA Athena의 두 세대를 소개합니다. ESA-Athena 시리즈(모델 GW0.8/1.9-ESA-PS-G10)는 0.8 kW 단상 발코니용 올인원으로, 1.92 kWh 배터리(9.6 kWh까지 확장), 최대 2,400 W의 PV 입력을 받는 MPPT 4개, 1,500 W 독립 출력, 26 kg, IP65, 10년 보증으로 표기되어 있습니다. ESA Athena S3는 「0.8kW/3kW」, 3~15 kWh, MPPT 4개, 20 dB 미만의 팬리스 설계, 두 가지 모드의 플러그 앤 플레이 설치로 표기되어 
+- 자체 페이지에 따르면 GoodWe는 가정, 기업, 대규모 프로젝트용 인버터를 만들며 발코니용 제품(ESA Athena 저장장치, 200 W 패널과 마이크로인버터가 포함된 Suncake 키트)을 그 안에 소개합니다. PromptQuorum은 GoodWe를 인버터·배터리 제조사 쪽에 둡니다. Anker SOLIX, EcoFlow, Zendure 같은 판매 브랜드는 완제품 키트를 자사 이름으로 판매합니다. PVBM 사이트는 SolarV GmbH, Priwatt, Enerunity GmbH, WEECOO를 유통 파트너로 소개하고, priw
+- pv magazine은 2026년 1월 5일, Wood Mackenzie가 2025년 상반기 인버터 순위에서 GoodWe를 Huawei, Sungrow, SMA, Fronius, Ginlong/Solis에 이어 6위로 평가했다고 보도했습니다. Wood Mackenzie에 따르면 이 순위는 23개 제조사를 8개 기준으로 평가합니다. Saur Energy(2026년 6월 11일)는 GoodWe와 Enphase가 2026년 순위 상위 5개 사에 들었다고 전합니다. GoodWe는 또한 S&P Global Energy가 2026 보고 연도의
+- GoodWe의 ESA-Athena 페이지는 시스템이 TÜV Rheinland 인증을 받았고 유럽 안전 기준을 충족한다고 밝히며, VDE-AR-N 4105는 언급하지 않습니다(2026년 12월 23일에 읽은 내용). PVBM의 FAQ는 Suncake와 마이크로 저장 장치가 「CE와 VDE 4110 등」 EU의 주요 안전·계통 연계 규격을 충족한다고 밝힙니다. VDE FNN은 VDE-AR-N 4105:2026-03을 저압 계통에 발전 설비를 연결하는 독일 국가 규격으로, VDE-AR-N 4110을 중압 계통의 기술 접속 규칙으로 설명합
+- 계통 연계, 등록, 인증 규칙은 국가, 지역, 전력 회사에 따라 다릅니다. 이 프로필은 법률 또는 전기 공사에 대한 조언이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 확인하십시오.
+- GoodWe의 페이지와 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 2010년 중국에서 설립된 인버터·배터리 저장장치 제조사이며 2020년 9월 4일부터 상하이 STAR Market에 상장되어 있습니다. 발코니용 제품에는 ESA Athena 저장장치와 Suncake 키트가 있습니다. PromptQuorum은 시험하지 않았습니다.
+- GoodWe는 어느 나라 기업이며 어디서 만듭니까?
+- GoodWe의 연혁 페이지와 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 중국 기업으로, 2010년 설립되었고 등록 주소는 쑤저우 신구이며 2020년부터 상하이에 상장되어 있습니다. 이 출처들 기준으로 출신 국가는 중국입니다. 연혁에는 광더 공장(2017년)과 베트남 첫 해외 공장(2024년)이 나옵니다. 특정 발코니용 제품을 어느 거점에서 만드는지는 PromptQuorum이 찾지 못했습니다.
+- 2025년 연차보고서(2026년 4월 29일 공개)에 따르면 GoodWe는 상장 기업이며 회장 겸 총경리 Huang Min이 30.77%를 직접 보유하고 직원 지분 법인과 합쳐 33.00%를 지배합니다. 보고서는 그를 지배 주주로 기재했습니다. 지분은 바뀔 수 있으므로 최신 거래소 공시를 확인하십시오.
+- PVBM이란 무엇이며 GoodWe와 어떤 관계입니까?
+- PVBM 사이트에 따르면 PVBM은 Photovoltaic Building Materials의 약자이며 「GoodWe PVBM Solutions」라고 자칭합니다. GoodWe도 자사 사이트에 「PV Building Material」 제품군과 Suncake 키트를 소개합니다(2026년 12월 23일에 읽은 내용). 법적 관계는 PromptQuorum이 상업 등기로 확인하지 않았습니다.
+- ESA-Athena 시리즈와 ESA Athena S3는 무엇이 다릅니까?
+- GoodWe는 ESA-Athena 시리즈를 0.8 kW, 1.92 kWh(9.6 kWh까지 확장), ESA Athena S3를 0.8 kW 또는 3 kW, 3~15 kWh로 소개합니다. TaiyangNews는 1.92 kWh 수치에 S3 이름을 사용하므로 출처마다 명칭이 다릅니다. 데이터시트의 모델 코드를 확인하십시오.
+- GoodWe는 Anker SOLIX 같은 발코니 키트 브랜드입니까?
+- 자체 페이지에 따르면 GoodWe는 인버터 제품군과 함께 플러그 앤 플레이 Suncake 키트와 ESA Athena 저장장치를 판매합니다. Anker SOLIX, EcoFlow, Zendure는 완제품 키트를 자사 브랜드로 판매합니다. PromptQuorum은 이 페이지에서 제품군이나 가격을 비교하지 않았습니다.
+- priwatt 쇼핑몰은 GoodWe 제품을 판매합니까?
+- priwatt는 블로그에서 GoodWe ESA Athena를 설명하고, PVBM 사이트는 Priwatt를 유통 파트너로 소개합니다(2026년 12월 23일에 읽은 내용). Verbraucherzentrale Niedersachsen과 pv magazine Deutschland가 Priwatt GmbH에 대한 도산 절차를 보도했으므로, 이 목록을 믿기 전에 주문과 보증을 누가 처리하는지 확인하십시오.
+- pv magazine(2026년 1월 5일)은 Wood Mackenzie가 2025년 상반기에 GoodWe를 6위로 평가했다고 보도했고, Saur Energy(2026년 6월 11일)는 2026년 상위 5개 사에 들었다고 전합니다. GoodWe는 S&P Global(2026년)과 BloombergNEF(2026년 3분기)의 Tier 1 등재를 발표했습니다. 이는 인버터 사업 전체에 대한 평가이며 발코니용 제품 평가가 아닙니다.
+- ESA Athena에 VDE 인증이 있습니까?
+- GoodWe의 ESA-Athena 페이지(2026년 12월 23일에 읽은 내용)는 TÜV Rheinland를 언급하고 VDE-AR-N 4105는 언급하지 않습니다. PVBM의 FAQ는 CE와 VDE 4110을 언급합니다. PromptQuorum은 인증서를 읽지 않았습니다. 거주 국가에서 적용되는 계통 연계 인증서를 판매자에게 요청하십시오.
+- GoodWe는 언제 설립되었고 언제 상장했습니까?
+- GoodWe의 연혁 페이지에 따르면 회사는 2010년에 설립되었고, 상하이증권거래소 공고에 따르면 주식은 2020년 9월 4일 STAR Market에서 거래를 시작했습니다.
+- GoodWe의 연혁 및 연락처 페이지(2026년 12월 23일에 읽은 내용)에 따르면 2018년 독일에 GoodWe Europe, 2020년 GoodWe Japan이 설립되었고, 도쿄(주오구)와 서울(서초구) 사무실이 기재되어 있습니다. PromptQuorum은 방문하지 않았습니다.
+- https://kr.goodwe.com/company-profile
+- https://kr.goodwe.com/company-history
+- https://kr.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- GoodWe: ESA-Athena 시리즈(영어)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe: ESA Athena S3(영어)
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions(영어)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: 2025년 연차보고서(PDF, 중국어)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 상하이증권거래소: GoodWe 상장 공고, 2020년 9월 3일(PDF, 중국어)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: S&P Global Tier 1 보도자료, 2026년 8월 18일(영어)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: BloombergNEF Tier 1 보도자료, 2026년 9월 1일(영어)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wood Mackenzie 인버터 순위, 2026년 1월 5일(영어)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: 2025년 상반기 인버터 순위 보도자료(영어)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood Mackenzie 2026년 순위, 2026년 6월 11일(영어)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: SNEC 2026의 GoodWe, 2026년 6월 10일(영어)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03(독일어)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110(독일어)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Priwatt GmbH 도산(독일어)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Priwatt 재고 매각, 2026년 11월 24일(독일어)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: GoodWe ESA Athena 블로그(독일어)
+
+## 2026-12-23 (vs origin/main)
+- GoodWe Profile: Origin, Ownership and Balcony Storage
+- GoodWe Profile: Origin, Owner and Balcony Solar Products
+- Where GoodWe comes from, who controls it and what it sells for balconies: Suzhou base, Shanghai listing, ESA Athena storage and Suncake kit.
+- Readers researching GoodWe as a company and manufacturer, not comparing products to buy
+- According to GoodWe\'s own pages and its 2025 annual report (read on 23 December 2026), GoodWe is a China-based company, founded in 2010, that makes inverters and batteries, including balcony products. This profile sets out where it comes from, who controls it, how its ESA Athena models are specifie
+- **According to GoodWe\'s pages and its 2025 annual report (read on 23 December 2026), GoodWe was founded in 2010, is based in Suzhou, China, has been listed in Shanghai since 2020 and sells balcony storage and the Suncake kit. PromptQuorum did not test them.**
+- According to GoodWe\'s history page and the Shanghai Stock Exchange listing notice (read on 23 December 2026), GoodWe was founded in 2010, has its registered address in the Suzhou New District, China, and has been listed on the Shanghai STAR Market since 4 September 2020 (stock code 688390).
+- According to its 2025 annual report, published on 29 April 2026, the chairman and general manager Huang Min directly holds 30.77% of GoodWe and controls 33.00% together with an employee holding vehicle; the report calls him the controlling shareholder and actual controller.
+- According to GoodWe\'s history page, it opened a manufacturing base in Guangde in 2017, a European headquarters in Germany in 2018 and a first overseas factory in Vietnam in 2024. PromptQuorum did not find which site builds a given balcony product.
+- GoodWe lists the ESA-Athena Series (0.8 kW inverter, 1.92 kWh, expandable to 9.6 kWh) and the newer ESA Athena S3 (0.8 kW or 3 kW, 3–15 kWh) as balcony storage; sources name the two differently, so check the datasheet of the exact model.
+- According to pv magazine (5 January 2026), Wood Mackenzie ranked GoodWe sixth in its H1 2025 inverter ranking; Saur Energy (11 June 2026) places it in the top five of the 2026 ranking. GoodWe also reports Tier 1 listings from S&P Global (2026) and BloombergNEF (Q3 2026). These rate its inverter busi
+- GoodWe\'s ESA-Athena page cites TÜV Rheinland and does not mention VDE-AR-N 4105; a PVBM FAQ cites CE and VDE 4110. PromptQuorum did not read any certificate, so ask the seller which grid-connection certificate applies in your country.
+- GoodWe: Origin and Ownership at a Glance
+- According to the Shanghai Stock Exchange listing notice of 3 September 2020 (read on 23 December 2026), shares of what was then Jiangsu GoodWe Power Supply Technology started trading on the STAR Market on 4 September 2020 under stock code 688390. The 2025 annual report names the company GoodWe Techn
+- According to GoodWe\'s annual report and exchange notice (read on 23 December 2026), GoodWe is a Suzhou-based inverter and battery maker, founded in 2010 and listed in Shanghai since 2020, whose chairman is the controlling shareholder.
+- GoodWe comes from China, is publicly listed and names one controlling shareholder in its own report; PromptQuorum read the documents and did not test the products.
+- The dates below come from GoodWe\'s history page, the Shanghai Stock Exchange notice, GoodWe press releases, trade press and the PVBM site, all read on 23 December 2026.
+- 2010: GoodWe founded; Huang Min has been chairman and general manager since November 2010 (GoodWe history page; 2025 annual report).
+- 2017: manufacturing base in Guangde (GoodWe history page).
+- 2018: GoodWe Europe headquarters in Germany (GoodWe history page).
+- 4 September 2020: shares start trading on the Shanghai STAR Market; GoodWe Japan is also set up in 2020 (exchange notice; GoodWe history page).
+- 2024: first overseas factory in Vietnam and new global headquarters (GoodWe history page).
+- 10 June 2026: TaiyangNews reports GoodWe presenting its ESA Athena balcony storage at SNEC 2026.
+- 26 June 2026: PVBM announces the ESA Athena S3 for Intersolar Europe 2026 (PVBM news).
+- 18 August 2026 and 1 September 2026: GoodWe announces its S&P Global and BloombergNEF Tier 1 listings (GoodWe press releases).
+- ESA Athena Models and Specifications
+- GoodWe\'s pages describe two ESA Athena generations. The ESA-Athena Series (model code GW0.8/1.9-ESA-PS-G10) is listed as a 0.8 kW single-phase balcony all-in-one with a 1.92 kWh battery, expandable to 9.6 kWh, four MPPT inputs for up to 2,400 W of PV, 1,500 W off-grid output, 26 kg, IP65 and a 10-y
+- Where GoodWe Sits in the Balcony Market
+- According to its own pages, GoodWe builds inverters for homes, businesses and utility projects and lists balcony products (ESA Athena storage, the Suncake kit with 200 W panels and a microinverter) among them. PromptQuorum places it with the inverter and battery makers; shop brands such as Anker SOL
+- Rankings and Tier 1 Listings
+- pv magazine reported on 5 January 2026 that Wood Mackenzie ranked GoodWe sixth in its H1 2025 inverter ranking, behind Huawei, Sungrow, SMA, Fronius and Ginlong/Solis. Wood Mackenzie says the ranking covers 23 manufacturers and rates them on eight criteria. Saur Energy (11 June 2026) names GoodWe an
+- GoodWe\'s ESA-Athena page states that the system is certified by TÜV Rheinland and meets European safety standards; it does not mention VDE-AR-N 4105 (read on 23 December 2026). A PVBM FAQ states that Suncake and the micro storage unit meet the main EU safety and grid-connection standards and names 
+- According to GoodWe\'s pages and annual report (read on 23 December 2026), GoodWe is an inverter and battery-storage maker founded in 2010 in China and listed on the Shanghai STAR Market since 4 September 2020. Its balcony products include the ESA Athena storage and the Suncake kit. PromptQuorum did
+- Where is GoodWe from and where is it made?
+- According to GoodWe\'s history page and annual report (read on 23 December 2026), GoodWe comes from China: founded in 2010, registered address in the Suzhou New District, listed in Shanghai since 2020. Its history page lists a plant in Guangde (2017) and a first overseas factory in Vietnam (2024). P
+- According to its 2025 annual report (published 29 April 2026), GoodWe is a listed company whose chairman and general manager Huang Min directly holds 30.77% and controls 33.00% with an employee holding vehicle; the report calls him the controlling shareholder. Shareholdings change, so check the late
+- According to the PVBM site, PVBM stands for Photovoltaic Building Materials, and it calls itself "GoodWe PVBM Solutions"; GoodWe lists a "PV Building Material" line and the Suncake kit on its own site (read on 23 December 2026). PromptQuorum did not check company registers for the legal relationship
+- What is the difference between the ESA-Athena Series and the ESA Athena S3?
+- GoodWe lists the ESA-Athena Series as a 0.8 kW unit with 1.92 kWh, expandable to 9.6 kWh, and the ESA Athena S3 as a 0.8 kW or 3 kW unit with 3–15 kWh. TaiyangNews uses the S3 name for the 1.92 kWh figures, so names differ between sources; check the model code on the datasheet.
+- Is GoodWe a balcony kit brand like Anker SOLIX?
+- According to its own pages, GoodWe sells the Suncake plug-and-play kit and ESA Athena storage next to its inverter range. Anker SOLIX, EcoFlow and Zendure sell complete kits under their own brand. PromptQuorum did not compare ranges or prices on this page.
+- Does the shop priwatt sell GoodWe products?
+- priwatt describes the GoodWe ESA Athena in a blog post, and the PVBM site names Priwatt as a distribution partner (read on 23 December 2026). Verbraucherzentrale Niedersachsen and pv magazine Deutschland report insolvency proceedings against Priwatt GmbH, so check who handles orders and warranty bef
+- pv magazine (5 January 2026) reports Wood Mackenzie placed GoodWe sixth in H1 2025; Saur Energy (11 June 2026) reports a top-five place in 2026. GoodWe reports S&P Global (2026) and BloombergNEF (Q3 2026) Tier 1 listings. These rate its inverter business as a whole, not its balcony products.
+- Does the ESA Athena have VDE certification?
+- GoodWe\'s ESA-Athena page (read on 23 December 2026) cites TÜV Rheinland and does not mention VDE-AR-N 4105; a PVBM FAQ cites CE and VDE 4110. PromptQuorum did not read a certificate. Ask the seller for the grid-connection certificate that applies in your country.
+- According to GoodWe\'s history page, the company was founded in 2010; the Shanghai Stock Exchange notice says its shares started trading on the STAR Market on 4 September 2020.
+- Does GoodWe have offices outside China?
+- According to GoodWe\'s history and contact pages (read on 23 December 2026), it set up GoodWe Europe in Germany in 2018 and GoodWe Japan in 2020 and lists offices in Tokyo (Chuo-ku) and Seoul (Seocho-gu). PromptQuorum did not visit them.
+- https://en.goodwe.com/company-profile
+- https://en.goodwe.com/company-history
+- https://en.goodwe.com/contact-us
+- GoodWe: Contact and regional offices
+- https://en.goodwe.com/esa-athena
+- GoodWe: ESA-Athena Series
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: 2025 annual report (PDF, Chinese)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Shanghai Stock Exchange: GoodWe listing notice, 3 September 2020 (PDF, Chinese)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: S&P Global Tier 1 release, 18 August 2026
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: BloombergNEF Tier 1 release, 1 September 2026
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wood Mackenzie inverter ranking, 5 January 2026
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: H1 2025 inverter ranking release
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood Mackenzie 2026 ranking, 11 June 2026
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe at SNEC 2026, 10 June 2026
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Priwatt GmbH insolvency
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Priwatt stock sale, 24 November 2026
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog on GoodWe ESA Athena
+- GoodWe: Herkunft, Eigentümer und Balkonspeicher im Profil
+- GoodWe Herkunft: Hersteller, Eigentümer und Balkonprodukte
+- Woher kommt GoodWe, wem gehört es und was bietet es für Balkonkraftwerke? Herstellerland China, Sitz Suzhou, Börse Shanghai, ESA Athena, Suncake.
+- Leser, die GoodWe als Unternehmen und Hersteller recherchieren und keine Kaufvergleiche suchen
+- Laut den eigenen Seiten von GoodWe und dem Jahresbericht 2025 (gelesen am 23. Dezember 2026) ist GoodWe ein 2010 gegründetes Unternehmen aus China, das Wechselrichter und Batterien herstellt, auch für Balkonkraftwerke. Dieses Profil zeigt, woher GoodWe kommt, wer das Unternehmen kontrolliert, wie di
+- **Laut den Seiten von GoodWe und dem Jahresbericht 2025 (gelesen am 23. Dezember 2026) stammt GoodWe aus China: 2010 gegründet, Sitz in Suzhou, seit 2020 in Shanghai börsennotiert, mit Balkonspeichern und dem Suncake-Set im Angebot. PromptQuorum hat sie nicht getestet.**
+- Laut der Firmenchronik von GoodWe und der Mitteilung der Shanghaier Börse (gelesen am 23. Dezember 2026) wurde GoodWe 2010 gegründet, hat seine Anschrift im Suzhou New District in China und ist seit dem 4. September 2020 am STAR Market in Shanghai notiert (Aktiencode 688390). Herstellerland ist dami
+- Laut dem Jahresbericht 2025 vom 29. April 2026 hält der Vorsitzende und Geschäftsführer Huang Min direkt 30,77 % an GoodWe und kontrolliert zusammen mit einer Mitarbeiterbeteiligung 33,00 %; der Bericht nennt ihn beherrschenden Aktionär und tatsächlichen Kontrolleur.
+- Laut der Firmenchronik eröffnete GoodWe 2017 einen Fertigungsstandort in Guangde, 2018 eine Europazentrale in Deutschland und 2024 die erste Auslandsfabrik in Vietnam. PromptQuorum hat nicht gefunden, an welchem Standort ein bestimmtes Balkonprodukt gebaut wird.
+- GoodWe führt die ESA-Athena-Serie (0,8-kW-Wechselrichter, 1,92 kWh, erweiterbar auf 9,6 kWh) und den neueren ESA Athena S3 (0,8 kW oder 3 kW, 3–15 kWh) als Balkonspeicher; Quellen benennen beide unterschiedlich, deshalb im Datenblatt das genaue Modell prüfen.
+- Laut pv magazine (5. Januar 2026) stufte Wood Mackenzie GoodWe im Wechselrichter-Ranking für das erste Halbjahr 2025 auf Platz sechs ein; Saur Energy (11. Juni 2026) nennt GoodWe in den Top fünf des Rankings 2026. GoodWe meldet außerdem Tier-1-Listungen von S&P Global (2026) und BloombergNEF (dritte
+- Die ESA-Athena-Seite von GoodWe nennt TÜV Rheinland und erwähnt VDE-AR-N 4105 nicht; eine FAQ von PVBM nennt CE und VDE 4110. PromptQuorum hat kein Zertifikat gelesen. Fragen Sie den Verkäufer, welches Netzanschlusszertifikat in Ihrem Land gilt.
+- GoodWe Herkunft: Sitz und Eigentümer im Überblick
+- Laut der Mitteilung der Shanghaier Börse vom 3. September 2020 (gelesen am 23. Dezember 2026) begann der Handel mit den Aktien der damaligen Jiangsu GoodWe Power Supply Technology am 4. September 2020 am STAR Market unter dem Aktiencode 688390. Der Jahresbericht 2025 nennt das Unternehmen GoodWe Tec
+- Laut Jahresbericht und Börsenmitteilung (gelesen am 23. Dezember 2026) ist GoodWe ein Wechselrichter- und Batteriehersteller aus Suzhou, 2010 gegründet, seit 2020 in Shanghai börsennotiert, dessen Vorsitzender der beherrschende Aktionär ist.
+- GoodWe kommt aus China, ist börsennotiert und nennt in seinem eigenen Bericht einen beherrschenden Aktionär; PromptQuorum hat die Dokumente gelesen und die Produkte nicht getestet.
+- Die folgenden Daten stammen aus der Firmenchronik von GoodWe, der Mitteilung der Shanghaier Börse, Pressemitteilungen von GoodWe, der Fachpresse und der PVBM-Seite, alle gelesen am 23. Dezember 2026.
+- 2010: Gründung von GoodWe; Huang Min ist seit November 2010 Vorsitzender und Geschäftsführer (Firmenchronik; Jahresbericht 2025).
+- 2017: Fertigungsstandort in Guangde (Firmenchronik von GoodWe).
+- 2018: Europazentrale GoodWe Europe in Deutschland (Firmenchronik von GoodWe).
+- 4. September 2020: Börsenstart am STAR Market in Shanghai; 2020 entsteht auch GoodWe Japan (Börsenmitteilung; Firmenchronik).
+- 2024: erste Auslandsfabrik in Vietnam und neue Konzernzentrale (Firmenchronik von GoodWe).
+- 10. Juni 2026: TaiyangNews berichtet, GoodWe zeige den Balkonspeicher ESA Athena auf der SNEC 2026.
+- 26. Juni 2026: PVBM meldet den ESA Athena S3 zur Intersolar Europe 2026 (Meldung von PVBM).
+- 18. August 2026 und 1. September 2026: GoodWe meldet die Tier-1-Listungen von S&P Global und BloombergNEF (Pressemitteilungen von GoodWe).
+- ESA Athena: Modelle und technische Angaben
+- Die Seiten von GoodWe beschreiben zwei Generationen des ESA Athena. Die ESA-Athena-Serie (Modellcode GW0.8/1.9-ESA-PS-G10) ist als einphasiges Balkon-All-in-One mit 0,8 kW, 1,92 kWh Batterie (erweiterbar auf 9,6 kWh), vier MPP-Trackern für bis zu 2.400 W PV, 1.500 W Inselbetrieb-Ausgang, 26 kg, IP65
+- Wo GoodWe im Balkonkraftwerk-Markt steht
+- Laut den eigenen Seiten baut GoodWe Wechselrichter für Haushalte, Gewerbe und Großprojekte und führt Balkonprodukte darunter auf (ESA-Athena-Speicher, das Suncake-Set mit 200-W-Modulen und Mikrowechselrichter). PromptQuorum ordnet GoodWe den Wechselrichter- und Batterieherstellern zu; Shop-Marken wi
+- Rankings und Tier-1-Listungen
+- pv magazine berichtete am 5. Januar 2026, Wood Mackenzie habe GoodWe im Wechselrichter-Ranking für das erste Halbjahr 2025 auf Platz sechs gesetzt, hinter Huawei, Sungrow, SMA, Fronius und Ginlong/Solis. Laut Wood Mackenzie umfasst das Ranking 23 Hersteller, bewertet nach acht Kriterien. Saur Energy
+- Die ESA-Athena-Seite von GoodWe gibt an, das System sei von TÜV Rheinland zertifiziert und erfülle europäische Sicherheitsstandards; VDE-AR-N 4105 wird dort nicht erwähnt (gelesen am 23. Dezember 2026). Eine PVBM-FAQ gibt an, Suncake und die Mikrospeicher-Einheit erfüllten zentrale EU-Sicherheits- u
+- Regeln zu Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesland und Netzbetreiber; dieses Profil ist keine Rechts- oder Elektroberatung. Fragen Sie Ihren Netzbetreiber oder eine Elektrofachkraft.
+- Laut den Seiten und dem Jahresbericht von GoodWe (gelesen am 23. Dezember 2026) ist GoodWe ein Hersteller von Wechselrichtern und Batteriespeichern, 2010 in China gegründet und seit dem 4. September 2020 am STAR Market in Shanghai notiert. Zu den Balkonprodukten zählen der ESA-Athena-Speicher und da
+- Woher kommt GoodWe? Herkunft, Herstellerland und Produktion
+- Laut der Firmenchronik und dem Jahresbericht von GoodWe (gelesen am 23. Dezember 2026) stammt GoodWe aus China: 2010 gegründet, Anschrift im Suzhou New District, seit 2020 in Shanghai börsennotiert. Herkunfts- und Herstellerland ist damit laut diesen Quellen China. Die Chronik nennt ein Werk in Guan
+- Laut dem Jahresbericht 2025 (veröffentlicht am 29. April 2026) ist GoodWe ein börsennotiertes Unternehmen, dessen Vorsitzender und Geschäftsführer Huang Min direkt 30,77 % hält und mit einer Mitarbeiterbeteiligung 33,00 % kontrolliert; der Bericht nennt ihn beherrschenden Aktionär. Beteiligungen änd
+- Laut der PVBM-Seite steht PVBM für Photovoltaic Building Materials, und sie nennt sich „GoodWe PVBM Solutions“; GoodWe führt auf der eigenen Seite eine Linie „PV Building Material“ und das Suncake-Set (gelesen am 23. Dezember 2026). Das rechtliche Verhältnis hat PromptQuorum nicht in Handelsregister
+- Was unterscheidet die ESA-Athena-Serie vom ESA Athena S3?
+- GoodWe führt die ESA-Athena-Serie als 0,8-kW-Gerät mit 1,92 kWh, erweiterbar auf 9,6 kWh, und den ESA Athena S3 als 0,8-kW- oder 3-kW-Gerät mit 3–15 kWh. TaiyangNews verwendet den S3-Namen für die 1,92-kWh-Werte, die Benennung weicht also zwischen Quellen ab; den Modellcode im Datenblatt prüfen.
+- Ist GoodWe eine Balkonkraftwerk-Marke wie Anker SOLIX?
+- Laut den eigenen Seiten verkauft GoodWe neben seinen Wechselrichtern das Suncake-Plug-and-play-Set und den ESA-Athena-Speicher. Anker SOLIX, EcoFlow und Zendure verkaufen komplette Sets unter eigener Marke. PromptQuorum hat Sortimente und Preise auf dieser Seite nicht verglichen.
+- Verkauft der Shop priwatt GoodWe-Produkte?
+- priwatt beschreibt den GoodWe ESA Athena in einem Blogbeitrag, und die PVBM-Seite nennt Priwatt als Vertriebspartner (gelesen am 23. Dezember 2026). Die Verbraucherzentrale Niedersachsen und pv magazine Deutschland berichten über ein Insolvenzverfahren gegen die Priwatt GmbH; klären Sie daher, wer B
+- Wie wird GoodWe eingestuft?
+- pv magazine (5. Januar 2026) berichtet, Wood Mackenzie habe GoodWe im ersten Halbjahr 2025 auf Platz sechs gesetzt; Saur Energy (11. Juni 2026) nennt einen Platz in den Top fünf für 2026. GoodWe meldet Tier-1-Listungen von S&P Global (2026) und BloombergNEF (drittes Quartal 2026). Sie bewerten das W
+- Hat der ESA Athena eine VDE-Zertifizierung?
+- Die ESA-Athena-Seite von GoodWe (gelesen am 23. Dezember 2026) nennt TÜV Rheinland und erwähnt VDE-AR-N 4105 nicht; eine PVBM-FAQ nennt CE und VDE 4110. PromptQuorum hat kein Zertifikat gelesen. Verlangen Sie vom Verkäufer das Netzanschlusszertifikat, das in Ihrem Land gilt.
+- Laut der Firmenchronik von GoodWe wurde das Unternehmen 2010 gegründet; laut Mitteilung der Shanghaier Börse begann der Aktienhandel am STAR Market am 4. September 2020.
+- Hat GoodWe Standorte außerhalb Chinas?
+- Laut Firmenchronik und Kontaktseiten von GoodWe (gelesen am 23. Dezember 2026) entstand 2018 GoodWe Europe in Deutschland und 2020 GoodWe Japan; aufgeführt sind Büros in Tokio (Chuo-ku) und Seoul (Seocho-gu). PromptQuorum hat sie nicht besucht.
+- https://de.goodwe.com/company-profile
+- GoodWe: Unternehmensprofil
+- https://de.goodwe.com/company-history
+- https://de.goodwe.com/contact-us
+- GoodWe: Kontakt und Niederlassungen
+- https://de.goodwe.com/esa-athena
+- https://de.goodwe.com/esa-athena-s3
+- https://de.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: Jahresbericht 2025 (PDF, Chinesisch)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Shanghaier Börse: Börsenmitteilung zu GoodWe vom 3. September 2020 (PDF, Chinesisch)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: Meldung zur Tier-1-Listung von S&P Global, 18. August 2026 (englisch)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: Meldung zur Tier-1-Listung von BloombergNEF, 1. September 2026 (englisch)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wechselrichter-Ranking von Wood Mackenzie, 5. Januar 2026 (englisch)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: Meldung zum Wechselrichter-Ranking H1 2025 (englisch)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood-Mackenzie-Ranking 2026, 11. Juni 2026 (englisch)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe auf der SNEC 2026, 10. Juni 2026 (englisch)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Insolvenz der Priwatt GmbH
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Verkauf des Priwatt-Lagerbestands, 24. November 2026
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: Blog zum GoodWe ESA Athena
+- GoodWe : origine, propriétaire et stockage pour balcon
+- GoodWe : origine, propriétaire et produits solaires balcon
+- D\'où vient GoodWe, qui le contrôle et que propose-t-il pour le balcon ? Siège à Suzhou, cotation à Shanghai, stockage ESA Athena et kit Suncake.
+- Lecteurs qui se renseignent sur GoodWe comme entreprise et fabricant, sans chercher à comparer des produits à acheter
+- Selon les pages de GoodWe et son rapport annuel 2025 (lus le 23 décembre 2026), GoodWe est une entreprise chinoise, fondée en 2010, qui fabrique des onduleurs et des batteries, y compris pour le balcon. Ce profil présente son origine, qui la contrôle, comment les modèles ESA Athena sont décrits et c
+- **Selon les pages de GoodWe et son rapport annuel 2025 (lus le 23 décembre 2026), GoodWe vient de Chine : fondée en 2010, basée à Suzhou, cotée à Shanghai depuis 2020, avec du stockage pour balcon et le kit Suncake. PromptQuorum ne les a pas testés.**
+- Selon la page d\'historique de GoodWe et l\'avis de cotation de la Bourse de Shanghai (lus le 23 décembre 2026), GoodWe a été fondée en 2010, a son adresse officielle dans le Suzhou New District en Chine et est cotée sur le STAR Market de Shanghai depuis le 4 septembre 2020 (code 688390). Le pays d\
+- Selon son rapport annuel 2025, publié le 29 avril 2026, le président et directeur général Huang Min détient directement 30,77 % de GoodWe et en contrôle 33,00 % avec un véhicule d\'actionnariat salarié ; le rapport le désigne comme actionnaire de contrôle et contrôleur effectif.
+- Selon la page d\'historique, GoodWe a ouvert un site de fabrication à Guangde en 2017, un siège européen en Allemagne en 2018 et sa première usine à l\'étranger au Vietnam en 2024. PromptQuorum n\'a pas trouvé quel site fabrique un produit pour balcon donné.
+- GoodWe présente la série ESA-Athena (onduleur de 0,8 kW, 1,92 kWh, extensible à 9,6 kWh) et l\'ESA Athena S3, plus récent (0,8 kW ou 3 kW, 3 à 15 kWh), comme stockage pour balcon ; les sources les nomment différemment, il faut donc vérifier la fiche technique du modèle exact.
+- Selon pv magazine (5 janvier 2026), Wood Mackenzie a classé GoodWe sixième de son classement des onduleurs du premier semestre 2025 ; Saur Energy (11 juin 2026) le place dans les cinq premiers du classement 2026. GoodWe annonce aussi des listes Tier 1 de S&P Global (2026) et de BloombergNEF (troisiè
+- La page ESA-Athena de GoodWe cite TÜV Rheinland et ne mentionne pas VDE-AR-N 4105 ; une FAQ de PVBM cite CE et VDE 4110. PromptQuorum n\'a lu aucun certificat : demandez au vendeur quel certificat de raccordement au réseau s\'applique dans votre pays.
+- GoodWe : origine et actionnariat en bref
+- Selon l\'avis de cotation de la Bourse de Shanghai du 3 septembre 2020 (lu le 23 décembre 2026), les actions de ce qui s\'appelait alors Jiangsu GoodWe Power Supply Technology ont commencé à s\'échanger sur le STAR Market le 4 septembre 2020 sous le code 688390. Le rapport annuel 2025 nomme l\'entre
+- Selon le rapport annuel et l\'avis de cotation (lus le 23 décembre 2026), GoodWe est un fabricant d\'onduleurs et de batteries basé à Suzhou, fondé en 2010, coté à Shanghai depuis 2020, dont le président est l\'actionnaire de contrôle.
+- GoodWe vient de Chine, est cotée en Bourse et désigne dans son propre rapport un actionnaire de contrôle ; PromptQuorum a lu les documents et n\'a pas testé les produits.
+- Les dates ci-dessous proviennent de la page d\'historique de GoodWe, de l\'avis de la Bourse de Shanghai, des communiqués de GoodWe, de la presse spécialisée et du site PVBM, tous lus le 23 décembre 2026.
+- 2010 : fondation de GoodWe ; Huang Min est président et directeur général depuis novembre 2010 (page d\'historique ; rapport annuel 2025).
+- 2017 : site de fabrication à Guangde (page d\'historique de GoodWe).
+- 2018 : siège européen GoodWe Europe en Allemagne (page d\'historique de GoodWe).
+- 4 septembre 2020 : début de la cotation sur le STAR Market de Shanghai ; GoodWe Japan est aussi créée en 2020 (avis de cotation ; page d\'historique).
+- 2024 : première usine à l\'étranger au Vietnam et nouveau siège mondial (page d\'historique de GoodWe).
+- 10 juin 2026 : TaiyangNews rapporte que GoodWe présente son stockage pour balcon ESA Athena au SNEC 2026.
+- 26 juin 2026 : PVBM annonce l\'ESA Athena S3 pour Intersolar Europe 2026 (actualité de PVBM).
+- 18 août 2026 et 1er septembre 2026 : GoodWe annonce ses listes Tier 1 de S&P Global et de BloombergNEF (communiqués de GoodWe).
+- ESA Athena : modèles et caractéristiques
+- Les pages de GoodWe décrivent deux générations d\'ESA Athena. La série ESA-Athena (code de modèle GW0.8/1.9-ESA-PS-G10) est présentée comme un tout-en-un monophasé pour balcon de 0,8 kW avec une batterie de 1,92 kWh, extensible à 9,6 kWh, quatre entrées MPPT pour jusqu\'à 2 400 W de photovoltaïque, 
+- Où se situe GoodWe sur le marché du solaire balcon
+- Selon ses propres pages, GoodWe construit des onduleurs pour les particuliers, les entreprises et les grands projets, et y range des produits pour balcon (stockage ESA Athena, kit Suncake avec panneaux de 200 W et micro-onduleur). PromptQuorum le classe parmi les fabricants d\'onduleurs et de batter
+- Classements et listes Tier 1
+- pv magazine a rapporté le 5 janvier 2026 que Wood Mackenzie avait classé GoodWe sixième de son classement des onduleurs du premier semestre 2025, derrière Huawei, Sungrow, SMA, Fronius et Ginlong/Solis. Selon Wood Mackenzie, le classement couvre 23 fabricants évalués selon huit critères. Saur Energy
+- La page ESA-Athena de GoodWe indique que le système est certifié par TÜV Rheinland et respecte les normes de sécurité européennes ; elle ne mentionne pas VDE-AR-N 4105 (lu le 23 décembre 2026). Une FAQ de PVBM indique que Suncake et l\'unité de micro-stockage respectent les principales normes europé
+- Les règles de raccordement, de déclaration et de certification varient selon le pays, la région et le gestionnaire de réseau ; ce profil ne constitue ni un conseil juridique ni un conseil électrique. Renseignez-vous auprès de votre gestionnaire de réseau ou d\'un électricien qualifié.
+- Selon les pages et le rapport annuel de GoodWe (lus le 23 décembre 2026), GoodWe est un fabricant d\'onduleurs et de stockage par batterie, fondé en 2010 en Chine et coté sur le STAR Market de Shanghai depuis le 4 septembre 2020. Ses produits pour balcon comprennent le stockage ESA Athena et le kit 
+- D\'où vient GoodWe et où est-il fabriqué ?
+- Selon la page d\'historique et le rapport annuel de GoodWe (lus le 23 décembre 2026), GoodWe vient de Chine : fondée en 2010, adresse dans le Suzhou New District, cotée à Shanghai depuis 2020. Le pays d\'origine est donc la Chine selon ces sources. L\'historique cite une usine à Guangde (2017) et un
+- À qui appartient GoodWe ?
+- Selon son rapport annuel 2025 (publié le 29 avril 2026), GoodWe est une société cotée dont le président et directeur général Huang Min détient directement 30,77 % et en contrôle 33,00 % avec un véhicule d\'actionnariat salarié ; le rapport le désigne comme actionnaire de contrôle. Les participations
+- Qu\'est-ce que PVBM et quel lien avec GoodWe ?
+- Selon le site PVBM, PVBM signifie Photovoltaic Building Materials, et il se présente comme « GoodWe PVBM Solutions » ; GoodWe présente sur son propre site une gamme « PV Building Material » et le kit Suncake (lus le 23 décembre 2026). PromptQuorum n\'a pas consulté les registres du commerce sur le l
+- Quelle différence entre la série ESA-Athena et l\'ESA Athena S3 ?
+- GoodWe présente la série ESA-Athena comme un appareil de 0,8 kW avec 1,92 kWh, extensible à 9,6 kWh, et l\'ESA Athena S3 comme un appareil de 0,8 kW ou 3 kW avec 3 à 15 kWh. TaiyangNews emploie le nom S3 pour les valeurs de 1,92 kWh : les noms varient selon les sources, vérifiez le code du modèle su
+- GoodWe est-il une marque de kits pour balcon comme Anker SOLIX ?
+- Selon ses propres pages, GoodWe vend le kit prêt à brancher Suncake et le stockage ESA Athena à côté de sa gamme d\'onduleurs. Anker SOLIX, EcoFlow et Zendure vendent des kits complets sous leur propre marque. PromptQuorum n\'a comparé ni les gammes ni les prix sur cette page.
+- La boutique priwatt vend-elle des produits GoodWe ?
+- priwatt décrit le GoodWe ESA Athena dans un article de blog, et le site PVBM cite Priwatt comme partenaire de distribution (lus le 23 décembre 2026). Verbraucherzentrale Niedersachsen et pv magazine Deutschland rapportent une procédure d\'insolvabilité contre Priwatt GmbH ; vérifiez qui traite les c
+- Comment GoodWe est-il classé ?
+- pv magazine (5 janvier 2026) rapporte que Wood Mackenzie a placé GoodWe sixième au premier semestre 2025 ; Saur Energy (11 juin 2026) indique une place dans les cinq premiers en 2026. GoodWe annonce des listes Tier 1 de S&P Global (2026) et de BloombergNEF (troisième trimestre 2026). Elles évaluent 
+- L\'ESA Athena a-t-il une certification VDE ?
+- La page ESA-Athena de GoodWe (lue le 23 décembre 2026) cite TÜV Rheinland et ne mentionne pas VDE-AR-N 4105 ; une FAQ de PVBM cite CE et VDE 4110. PromptQuorum n\'a lu aucun certificat. Demandez au vendeur le certificat de raccordement au réseau qui s\'applique dans votre pays.
+- Quand GoodWe a-t-il été fondé et introduit en Bourse ?
+- Selon la page d\'historique de GoodWe, l\'entreprise a été fondée en 2010 ; selon l\'avis de la Bourse de Shanghai, ses actions se sont échangées sur le STAR Market à partir du 4 septembre 2020.
+- GoodWe a-t-il des bureaux hors de Chine ?
+- Selon les pages d\'historique et de contact de GoodWe (lues le 23 décembre 2026), GoodWe Europe a été créée en Allemagne en 2018 et GoodWe Japan en 2020 ; des bureaux sont indiqués à Tokyo (Chuo-ku) et à Séoul (Seocho-gu). PromptQuorum ne les a pas visités.
+- https://fr.goodwe.com/company-profile
+- GoodWe : profil de l\'entreprise
+- https://fr.goodwe.com/company-history
+- https://fr.goodwe.com/contact-us
+- GoodWe : contact et bureaux régionaux
+- https://fr.goodwe.com/esa-athena
+- GoodWe : série ESA-Athena
+- https://fr.goodwe.com/esa-athena-s3
+- https://fr.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe : rapport annuel 2025 (PDF, chinois)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bourse de Shanghai : avis de cotation de GoodWe du 3 septembre 2020 (PDF, chinois)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe : communiqué sur le Tier 1 de S&P Global, 18 août 2026 (anglais)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe : communiqué sur le Tier 1 de BloombergNEF, 1er septembre 2026 (anglais)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine : classement des onduleurs de Wood Mackenzie, 5 janvier 2026 (anglais)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie : communiqué sur le classement des onduleurs H1 2025 (anglais)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy : classement Wood Mackenzie 2026, 11 juin 2026 (anglais)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews : GoodWe au SNEC 2026, 10 juin 2026 (anglais)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN : VDE-AR-N 4105:2026-03 (allemand)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN : VDE-AR-N 4110 (allemand)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen : insolvabilité de Priwatt GmbH (allemand)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland : vente du stock de Priwatt, 24 novembre 2026 (allemand)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt : blog sur le GoodWe ESA Athena (allemand)
+- GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要
+- GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要
+- GoodWeはどこの国の会社で、誰が支配し、ベランダ向けに何を出しているのか。蘇州の本社、上海上場、ESA Athena蓄電池とSuncakeキットを出典付きで整理します。
+- GoodWeを企業・メーカーとして調べたい読者(購入比較が目的ではない方)
+- GoodWe自身のページと2025年度年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年設立の中国の企業で、パワコン(インバーター)と蓄電池を製造し、ベランダ向け製品も扱っています。このプロフィールでは、出身国、支配株主、ESA Athenaの仕様の記載、ランキングと認証の内容を整理します。PromptQuorumはGoodWeの製品を試験していません。
+- **GoodWeのページと2025年度年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年設立の中国企業で、蘇州に拠点を置き、2020年から上海市場に上場し、ベランダ向け蓄電池とSuncakeキットを扱っています。PromptQuorumは試験していません。**
+- GoodWeの沿革ページと上海証券取引所の上場通知(2026年12月23日に読み取った)によると、GoodWeは2010年に設立され、登記住所は中国の蘇州新区にあり、2020年9月4日から上海のSTAR Marketに上場しています(銘柄コード688390)。これらの出典では、出身国は中国です。
+- 2026年4月29日公表の2025年度年次報告書によると、会長兼総経理のHuang Min氏がGoodWe株の30.77%を直接保有し、従業員持株の仕組みを合わせて33.00%を支配しています。報告書は同氏を支配株主かつ実質支配者としています。
+- 沿革ページによると、GoodWeは2017年に広徳の製造拠点、2018年にドイツの欧州本社、2024年にベトナムの初の海外工場を開設しました。特定のベランダ向け製品をどの拠点で造っているかは、PromptQuorumでは確認できませんでした。
+- GoodWeは、ESA-Athenaシリーズ(0.8 kWインバーター、1.92 kWh、9.6 kWhまで拡張)と、新しいESA Athena S3(0.8 kWまたは3 kW、3~15 kWh)をベランダ向け蓄電池として掲載しています。出典によって呼び名が異なるため、購入前に正確なモデルのデータシートを確認してください。
+- pv magazine(2026年1月5日)によると、Wood Mackenzieは2025年上期のインバーターランキングでGoodWeを6位としました。Saur Energy(2026年6月11日)は2026年版の上位5社に挙げています。GoodWeはS&P Global(2026年)とBloombergNEF(2026年第3四半期)のTier 1掲載も発表しています。これらはインバーター事業全体の評価で、ベランダ向け製品の評価ではありません。
+- GoodWeのESA-AthenaページはTÜV Rheinlandに言及し、VDE-AR-N 4105には触れていません。PVBMのFAQはCEとVDE 4110を挙げています。PromptQuorumは認証書を読んでいません。お住まいの国で必要な系統連系の認証書を販売店に確認してください。
+- 2020年9月3日付の上海証券取引所の上場通知(2026年12月23日に読み取った)によると、当時の江蘇固徳威電源科技(Jiangsu GoodWe Power Supply Technology)の株式は、2020年9月4日にSTAR Marketで銘柄コード688390として取引が始まりました。2025年度年次報告書は社名をGoodWe Technologies Co., Ltd.とし、登記住所を蘇州新区のZijin Road 90としています。同報告書によると、2010年11月から会長兼総経理を務めるHuang Min氏が30.77%を直接保有し、従業員持株の仕組みを含め33.00%を支
+- 年次報告書と取引所の通知(2026年12月23日に読み取った)によると、GoodWeは蘇州に拠点を置くインバーター・蓄電池メーカーで、2010年設立、2020年から上海に上場し、会長が支配株主です。
+- GoodWeは中国の上場企業で、自社の報告書で支配株主を明示しています。PromptQuorumは文書を読んだだけで、製品は試験していません。
+- 以下の日付は、GoodWeの沿革ページ、上海証券取引所の通知、GoodWeのプレスリリース、専門メディア、PVBMのサイトによるもので、すべて2026年12月23日に読み取りました。
+- 2010年:GoodWe設立。Huang Min氏は2010年11月から会長兼総経理(沿革ページ、2025年度年次報告書)。
+- 2017年:広徳に製造拠点(GoodWe沿革ページ)。
+- 2018年:ドイツにGoodWe Europe本社(GoodWe沿革ページ)。
+- 2020年9月4日:上海STAR Marketで取引開始。同年にGoodWe Japanも設立(取引所の通知、沿革ページ)。
+- 2024年:ベトナムに初の海外工場、新しいグローバル本社(GoodWe沿革ページ)。
+- 2026年6月10日:TaiyangNewsが、GoodWeがSNEC 2026でベランダ向け蓄電池ESA Athenaを展示したと報道。
+- 2026年6月26日:PVBMがIntersolar Europe 2026向けにESA Athena S3を発表(PVBMのニュース)。
+- 2026年8月18日と9月1日:GoodWeがS&P GlobalとBloombergNEFのTier 1掲載を発表(GoodWeのプレスリリース)。
+- GoodWeのページは、ESA Athenaの2世代を掲載しています。ESA-Athenaシリーズ(型式GW0.8/1.9-ESA-PS-G10)は、0.8 kWの単相ベランダ向けオールインワンで、1.92 kWhのバッテリー(9.6 kWhまで拡張)、最大2,400 WのPV入力に対応する4系統のMPPT、1,500 Wの自立出力、26 kg、IP65、10年保証と記載されています。ESA Athena S3は「0.8kW/3kW」、3~15 kWh、4系統のMPPT、20 dB未満のファンレス設計、2モードのプラグアンドプレイ設置と記載されています。PVBMのFAQによると、バックアップ出
+- GoodWe自身のページによると、同社は家庭、法人、大規模案件向けのインバーターを造り、ベランダ向け製品(ESA Athena蓄電池、200 Wパネルとマイクロインバーター付きのSuncakeキット)もその中に挙げています。PromptQuorumはGoodWeをインバーター・蓄電池メーカーの側に位置づけます。Anker SOLIX、EcoFlow、Zendureのような販売ブランドは、完成キットを自社名で売っています。PVBMのサイトは、SolarV GmbH、Priwatt、Enerunity GmbH、WEECOOを販売パートナーとして挙げ、priwattはブログでESA Athenaを
+- pv magazineは2026年1月5日に、Wood Mackenzieが2025年上期のインバーターランキングでGoodWeを、Huawei、Sungrow、SMA、Fronius、Ginlong/Solisに次ぐ6位としたと報じました。Wood Mackenzieによると、このランキングは23社を8つの基準で評価しています。Saur Energy(2026年6月11日)は、GoodWeとEnphaseが2026年版の上位5社に入ったと伝えています。GoodWeはまた、S&P Global Energyが2026年報告年度のTier 1 PVインバーターサプライヤーに選んだ(2年連続、20
+- GoodWeのESA-Athenaページは、システムがTÜV Rheinlandの認証を受け、欧州の安全基準を満たすと記載しています。VDE-AR-N 4105には触れていません(2026年12月23日に読み取った)。PVBMのFAQは、Suncakeとマイクロ蓄電ユニットが「CEやVDE 4110など」EUの主要な安全・系統連系規格を満たすとしています。VDE FNNは、VDE-AR-N 4105:2026-03を低圧系統への発電設備の接続に関するドイツの国内規格、VDE-AR-N 4110を中圧系統の技術的な接続規則と説明しています。PromptQuorumはこれらの製品の認証書を読んでい
+- 系統連系、届出、認証のルールは国、地域、電力会社によって異なります。このプロフィールは法律・電気工事の助言ではありません。電力会社または有資格の電気工事士にご確認ください。
+- GoodWeのページと年次報告書(2026年12月23日に読み取った)によると、GoodWeは2010年に中国で設立されたインバーター・蓄電池メーカーで、2020年9月4日から上海のSTAR Marketに上場しています。ベランダ向け製品にはESA Athena蓄電池とSuncakeキットがあります。PromptQuorumは試験していません。
+- GoodWeはどこの国の会社で、どこで造られていますか?
+- GoodWeの沿革ページと年次報告書(2026年12月23日に読み取った)によると、GoodWeは中国の企業で、2010年設立、登記住所は蘇州新区、2020年から上海に上場しています。これらの出典では、出身国は中国です。沿革には広徳の工場(2017年)とベトナムの初の海外工場(2024年)が記載されています。特定のベランダ向け製品をどの拠点で造っているかは、PromptQuorumでは確認できませんでした。
+- 2025年度年次報告書(2026年4月29日公表)によると、GoodWeは上場企業で、会長兼総経理のHuang Min氏が30.77%を直接保有し、従業員持株の仕組みと合わせて33.00%を支配しています。報告書は同氏を支配株主としています。持株比率は変わるため、最新の開示資料をご確認ください。
+- PVBMとは何で、GoodWeとどう関係しますか?
+- PVBMのサイトによると、PVBMはPhotovoltaic Building Materialsの略で、「GoodWe PVBM Solutions」を名乗っています。GoodWeも自社サイトで「PV Building Material」の製品群とSuncakeキットを掲載しています(2026年12月23日に読み取った)。法的な関係は、PromptQuorumは商業登記で確認していません。
+- ESA-AthenaシリーズとESA Athena S3の違いは何ですか?
+- GoodWeは、ESA-Athenaシリーズを0.8 kW・1.92 kWh(9.6 kWhまで拡張)、ESA Athena S3を0.8 kWまたは3 kW・3~15 kWhとして掲載しています。TaiyangNewsは1.92 kWhの数値にS3の名称を使っており、出典によって呼び名が違います。データシートの型式を確認してください。
+- GoodWeはAnker SOLIXのようなベランダキットのブランドですか?
+- GoodWe自身のページによると、同社はインバーターの製品群に加えて、プラグアンドプレイのSuncakeキットとESA Athena蓄電池を販売しています。Anker SOLIX、EcoFlow、Zendureは完成キットを自社ブランドで販売しています。PromptQuorumはこのページで製品ラインや価格を比較していません。
+- 販売店のpriwattはGoodWe製品を扱っていますか?
+- priwattはブログでGoodWe ESA Athenaを紹介し、PVBMのサイトはPriwattを販売パートナーとして挙げています(2026年12月23日に読み取った)。Verbraucherzentrale Niedersachsenとpv magazine DeutschlandはPriwatt GmbHに対する倒産手続きを報じているため、この掲載に頼る前に、注文と保証を誰が扱うかを確認してください。
+- pv magazine(2026年1月5日)は、Wood Mackenzieが2025年上期にGoodWeを6位としたと報じ、Saur Energy(2026年6月11日)は2026年に上位5社に入ったと伝えています。GoodWeはS&P Global(2026年)とBloombergNEF(2026年第3四半期)のTier 1掲載を発表しています。これらはインバーター事業全体の評価で、ベランダ向け製品の評価ではありません。
+- GoodWeのESA-Athenaページ(2026年12月23日に読み取った)はTÜV Rheinlandに言及し、VDE-AR-N 4105には触れていません。PVBMのFAQはCEとVDE 4110を挙げています。PromptQuorumは認証書を読んでいません。お住まいの国で適用される系統連系の認証書を販売店に確認してください。
+- GoodWeの沿革ページによると、同社は2010年に設立されました。上海証券取引所の通知によると、株式は2020年9月4日にSTAR Marketで取引が始まりました。
+- GoodWeの沿革ページと連絡先ページ(2026年12月23日に読み取った)によると、2018年にドイツでGoodWe Europe、2020年にGoodWe Japanが設立され、東京(中央区)とソウル(瑞草区)の拠点が掲載されています。PromptQuorumは訪問していません。
+- https://jp.goodwe.com/company-profile
+- https://jp.goodwe.com/company-history
+- https://jp.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- GoodWe:ESA-Athenaシリーズ(英語)
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe:2025年度年次報告書(PDF、中国語)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 上海証券取引所:GoodWe上場通知、2020年9月3日(PDF、中国語)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe:S&P Global Tier 1のリリース、2026年8月18日(英語)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe:BloombergNEF Tier 1のリリース、2026年9月1日(英語)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine:Wood Mackenzieのインバーターランキング、2026年1月5日(英語)
+- https://www.woodmac.com/ja/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie:2025年上期インバーターランキングのリリース
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy:Wood Mackenzie 2026年ランキング、2026年6月11日(英語)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews:SNEC 2026のGoodWe、2026年6月10日(英語)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN:VDE-AR-N 4105:2026-03(ドイツ語)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN:VDE-AR-N 4110(ドイツ語)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen:Priwatt GmbHの倒産(ドイツ語)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland:Priwatt在庫の売却、2026年11月24日(ドイツ語)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt:GoodWe ESA Athenaのブログ(ドイツ語)
+- GoodWe公司简介:来历、控股股东与阳台储能产品
+- GoodWe公司简介:来历、控股股东与阳台储能产品
+- GoodWe来自哪里、由谁控制、为阳台提供什么产品?苏州总部、上海上市、ESA Athena储能和Suncake套件,并附资料来源和读取日期。
+- 想把GoodWe当作公司和制造商来了解的读者,而不是做购买比较
+- 根据GoodWe自己的页面和2025年年度报告(读取于2026年12月23日),GoodWe是一家2010年成立的中国公司,生产逆变器和电池,也包括阳台产品。本简介说明它来自哪里、由谁控制、ESA Athena型号如何标注,以及排名和认证怎么说。PromptQuorum没有测试任何GoodWe产品。
+- **根据GoodWe页面和2025年年度报告(读取于2026年12月23日),GoodWe成立于2010年,总部位于中国苏州,2020年起在上海上市,提供阳台储能和Suncake套件。PromptQuorum没有测试这些产品。**
+- 根据GoodWe的发展历程页面和上海证券交易所上市公告(读取于2026年12月23日),GoodWe成立于2010年,注册地址在中国苏州高新区,自2020年9月4日起在上海证券交易所科创板上市(股票代码688390)。按这些来源,其来源国是中国。
+- 根据2026年4月29日发布的2025年年度报告,董事长兼总经理黄敏直接持有GoodWe 30.77%的股份,连同员工持股平台共控制33.00%;报告称他是控股股东和实际控制人。
+- 根据发展历程页面,GoodWe于2017年建成广德制造基地,2018年在德国设立欧洲总部,2024年在越南开设首家海外工厂。PromptQuorum没有查到某款阳台产品具体在哪个基地生产。
+- GoodWe将ESA-Athena系列(0.8 kW逆变器,1.92 kWh,可扩展到9.6 kWh)和较新的ESA Athena S3(0.8 kW或3 kW,3–15 kWh)列为阳台储能;不同来源的叫法不一致,购买前请核对具体型号的数据手册。
+- 据pv magazine(2026年1月5日)报道,Wood Mackenzie在2025年上半年逆变器排名中将GoodWe列为第六;Saur Energy(2026年6月11日)称其进入2026年排名前五。GoodWe还公布了S&P Global(2026年)和BloombergNEF(2026年第三季度)的Tier 1名单。这些评价针对其逆变器业务,而非阳台产品。
+- GoodWe的ESA-Athena页面提到TÜV Rheinland,没有提到VDE-AR-N 4105;PVBM的常见问题提到CE和VDE 4110。PromptQuorum没有读取任何证书,请向卖家询问您所在国家适用的并网证书。
+- 根据上海证券交易所2020年9月3日的上市公告(读取于2026年12月23日),当时名为江苏固德威电源科技(Jiangsu GoodWe Power Supply Technology)的公司股票于2020年9月4日在科创板开始交易,股票代码688390。2025年年度报告将公司名称写为固德威技术股份有限公司(GoodWe Technologies Co., Ltd.),注册地址为苏州高新区紫金路90号。报告称,自2010年11月起担任董事长兼总经理的黄敏直接持股30.77%,连同员工持股平台共控制33.00%,并列出了广德(中国)和越南的生产销售子公司,以及一家德国子公司。GoodWe网站设
+- 根据年度报告和交易所公告(读取于2026年12月23日),GoodWe是总部位于苏州的逆变器和电池制造商,2010年成立,2020年起在上海上市,其董事长是控股股东。
+- GoodWe来自中国,是上市公司,并在自己的报告中点明了控股股东;PromptQuorum读取了这些文件,没有测试产品。
+- 以下日期来自GoodWe的发展历程页面、上海证券交易所公告、GoodWe新闻稿、行业媒体和PVBM网站,均读取于2026年12月23日。
+- 2010年:GoodWe成立;黄敏自2010年11月起担任董事长兼总经理(发展历程页面;2025年年度报告)。
+- 2017年:广德制造基地(GoodWe发展历程页面)。
+- 2018年:德国GoodWe Europe欧洲总部(GoodWe发展历程页面)。
+- 2020年9月4日:在上海科创板开始交易;同年成立GoodWe Japan(交易所公告;发展历程页面)。
+- 2024年:越南首家海外工厂和新的全球总部(GoodWe发展历程页面)。
+- 2026年6月10日:TaiyangNews报道GoodWe在SNEC 2026展示ESA Athena阳台储能。
+- 2026年6月26日:PVBM为Intersolar Europe 2026发布ESA Athena S3(PVBM新闻)。
+- 2026年8月18日和9月1日:GoodWe宣布入选S&P Global和BloombergNEF的Tier 1名单(GoodWe新闻稿)。
+- GoodWe页面描述了两代ESA Athena。ESA-Athena系列(型号GW0.8/1.9-ESA-PS-G10)标注为0.8 kW单相阳台一体机,电池1.92 kWh(可扩展到9.6 kWh),四路MPPT输入,光伏输入最高2,400 W,离网输出1,500 W,重26 kg,防护等级IP65,质保10年。ESA Athena S3标注为“0.8kW/3kW”,3–15 kWh,四路MPPT,无风扇设计,噪声低于20 dB,支持两种模式的即插即用安装;据PVBM的常见问题,其备用输出为3,000 W,初代Athena为1,500 W。TaiyangNews(2026年6月10日)用“E
+- 根据自己的页面,GoodWe为家庭、企业和大型项目制造逆变器,并把阳台产品(ESA Athena储能、配200 W组件和微型逆变器的Suncake套件)列在其中。PromptQuorum把它归入逆变器和电池制造商一侧;Anker SOLIX、EcoFlow和Zendure等店铺品牌则以自有品牌销售完整套件。PVBM网站列出SolarV GmbH、Priwatt、Enerunity GmbH和WEECOO为分销伙伴,priwatt在博客中介绍了ESA Athena。Verbraucherzentrale Niedersachsen和pv magazine Deutschland(2026年11月
+- pv magazine在2026年1月5日报道,Wood Mackenzie在2025年上半年逆变器排名中把GoodWe列为第六,排在华为、阳光电源、SMA、Fronius和锦浪科技之后。Wood Mackenzie表示,该排名涵盖23家制造商,依据八项标准评分。Saur Energy(2026年6月11日)称,GoodWe和Enphase位列2026年排名前五。GoodWe还表示,S&P Global Energy将其列为2026报告年度的Tier 1光伏逆变器供应商(连续第二年,2026年8月18日),BloombergNEF将其列入2026年第三季度Tier 1逆变器名单(2026年9月
+- GoodWe的ESA-Athena页面称该系统获得TÜV Rheinland认证并符合欧洲安全标准;页面没有提到VDE-AR-N 4105(读取于2026年12月23日)。PVBM的常见问题称,Suncake和微储能单元符合欧盟主要的安全与并网标准,“如CE和VDE 4110”。VDE FNN将VDE-AR-N 4105:2026-03描述为发电设备接入低压电网的德国国家标准,将VDE-AR-N 4110描述为中压电网的技术接入规则。PromptQuorum没有读取这些产品的任何证书。购买前,请向卖家询问您所在国家适用的并网证书。
+- 并网、登记和认证规则因国家、地区和电网公司而异;本简介不构成法律或电气方面的建议。请咨询您的电网公司或有资质的电工。
+- 根据GoodWe的页面和年度报告(读取于2026年12月23日),GoodWe是2010年在中国成立的逆变器和储能电池制造商,自2020年9月4日起在上海证券交易所科创板上市。其阳台产品包括ESA Athena储能和Suncake套件。PromptQuorum没有测试这些产品。
+- 根据GoodWe的发展历程页面和年度报告(读取于2026年12月23日),GoodWe来自中国:2010年成立,注册地址在苏州高新区,2020年起在上海上市。按这些来源,其来源国是中国。发展历程提到广德工厂(2017年)和越南首家海外工厂(2024年)。PromptQuorum没有查到某款阳台产品具体在哪个基地生产。
+- 根据2025年年度报告(2026年4月29日发布),GoodWe是上市公司,董事长兼总经理黄敏直接持股30.77%,连同员工持股平台共控制33.00%;报告称他是控股股东。持股会变化,请查看最新的交易所披露文件。
+- 根据PVBM网站,PVBM是Photovoltaic Building Materials的缩写,并自称“GoodWe PVBM Solutions”;GoodWe在自己的网站上列有“PV Building Material”产品线和Suncake套件(读取于2026年12月23日)。两者的法律关系,PromptQuorum没有通过商业登记核实。
+- ESA-Athena系列与ESA Athena S3有什么区别?
+- GoodWe把ESA-Athena系列列为0.8 kW、1.92 kWh(可扩展到9.6 kWh),把ESA Athena S3列为0.8 kW或3 kW、3–15 kWh。TaiyangNews用S3的名称描述1.92 kWh的数据,不同来源叫法不一,请核对数据手册上的型号代码。
+- GoodWe是像Anker SOLIX那样的阳台套件品牌吗?
+- 根据自己的页面,GoodWe在逆变器产品之外,还销售即插即用的Suncake套件和ESA Athena储能。Anker SOLIX、EcoFlow和Zendure则以自有品牌销售完整套件。PromptQuorum在本页没有比较产品线或价格。
+- priwatt在博客中介绍了GoodWe ESA Athena,PVBM网站把Priwatt列为分销伙伴(读取于2026年12月23日)。Verbraucherzentrale Niedersachsen和pv magazine Deutschland报道了针对Priwatt GmbH的破产程序;在依赖该商品页面之前,请先弄清楚由谁处理订单和保修。
+- pv magazine(2026年1月5日)报道Wood Mackenzie在2025年上半年将GoodWe列为第六;Saur Energy(2026年6月11日)称其在2026年进入前五。GoodWe公布了S&P Global(2026年)和BloombergNEF(2026年第三季度)的Tier 1名单。这些评价针对其整体逆变器业务,而非阳台产品。
+- GoodWe的ESA-Athena页面(读取于2026年12月23日)提到TÜV Rheinland,没有提到VDE-AR-N 4105;PVBM的常见问题提到CE和VDE 4110。PromptQuorum没有读取任何证书。请向卖家索取您所在国家适用的并网证书。
+- 根据GoodWe的发展历程页面,公司成立于2010年;根据上海证券交易所公告,其股票自2020年9月4日起在科创板交易。
+- 根据GoodWe的发展历程和联系页面(读取于2026年12月23日),2018年在德国成立GoodWe Europe,2020年成立GoodWe Japan,并列出了东京(中央区)和首尔(瑞草区)的办公室。PromptQuorum没有实地走访。
+- https://en.goodwe.com/company-profile
+- https://en.goodwe.com/company-history
+- https://en.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- https://en.goodwe.com/esa-athena-s3
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions(英文)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 上海证券交易所:GoodWe上市公告,2020年9月3日(PDF,中文)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe:S&P Global Tier 1新闻稿,2026年8月18日(英文)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe:BloombergNEF Tier 1新闻稿,2026年9月1日(英文)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine:Wood Mackenzie逆变器排名,2026年1月5日(英文)
+- https://www.woodmac.com/zh/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie:2025年上半年逆变器排名新闻稿
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy:Wood Mackenzie 2026年排名,2026年6月11日(英文)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews:SNEC 2026上的GoodWe,2026年6月10日(英文)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN:VDE-AR-N 4105:2026-03(德文)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN:VDE-AR-N 4110(德文)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen:Priwatt GmbH破产(德文)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland:Priwatt库存出售,2026年11月24日(德文)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt:GoodWe ESA Athena博客(德文)
+- GoodWe: origen, propietario y almacenamiento para balcón
+- GoodWe: origen, propietario y productos solares de balcón
+- De dónde es GoodWe, quién lo controla y qué ofrece para balcones: sede en Suzhou, cotización en Shanghái, almacenamiento ESA Athena y kit Suncake.
+- Lectores que investigan a GoodWe como empresa y fabricante, sin buscar comparar productos para comprar
+- Según las páginas de GoodWe y su informe anual de 2025 (leídos el 23 de diciembre de 2026), GoodWe es una empresa china, fundada en 2010, que fabrica inversores y baterías, también para balcones. Este perfil explica de dónde procede, quién la controla, cómo se describen los modelos ESA Athena y qué 
+- **Según las páginas de GoodWe y su informe anual de 2025 (leídos el 23 de diciembre de 2026), GoodWe procede de China: fundada en 2010, con sede en Suzhou, cotiza en Shanghái desde 2020 y ofrece almacenamiento para balcón y el kit Suncake. PromptQuorum no los probó.**
+- Según la página de historia de GoodWe y el aviso de cotización de la Bolsa de Shanghái (leídos el 23 de diciembre de 2026), GoodWe se fundó en 2010, tiene su domicilio en el Suzhou New District, en China, y cotiza en el STAR Market de Shanghái desde el 4 de septiembre de 2020 (código 688390). El paí
+- Según su informe anual de 2025, publicado el 29 de abril de 2026, el presidente y director general Huang Min posee directamente el 30,77 % de GoodWe y controla el 33,00 % junto con un vehículo de participación de empleados; el informe lo describe como accionista de control y controlador real.
+- Según la página de historia, GoodWe abrió una base de fabricación en Guangde en 2017, una sede europea en Alemania en 2018 y su primera fábrica en el extranjero, en Vietnam, en 2024. PromptQuorum no encontró en qué planta se fabrica un producto concreto para balcón.
+- GoodWe presenta la serie ESA-Athena (inversor de 0,8 kW, 1,92 kWh, ampliable a 9,6 kWh) y el más reciente ESA Athena S3 (0,8 kW o 3 kW, 3–15 kWh) como almacenamiento para balcón; las fuentes los nombran de forma distinta, así que revisa la ficha técnica del modelo exacto.
+- Según pv magazine (5 de enero de 2026), Wood Mackenzie colocó a GoodWe en sexto lugar de su ranking de inversores del primer semestre de 2025; Saur Energy (11 de junio de 2026) lo sitúa entre los cinco primeros del ranking de 2026. GoodWe también comunica listados Tier 1 de S&P Global (2026) y Bloom
+- La página ESA-Athena de GoodWe cita a TÜV Rheinland y no menciona VDE-AR-N 4105; una FAQ de PVBM cita CE y VDE 4110. PromptQuorum no leyó ningún certificado: pregunta al vendedor qué certificado de conexión a red se aplica en tu país.
+- GoodWe: origen y propiedad de un vistazo
+- Según el aviso de cotización de la Bolsa de Shanghái del 3 de septiembre de 2020 (leído el 23 de diciembre de 2026), las acciones de la entonces Jiangsu GoodWe Power Supply Technology empezaron a negociarse en el STAR Market el 4 de septiembre de 2020 con el código 688390. El informe anual de 2025 l
+- Según el informe anual y el aviso bursátil (leídos el 23 de diciembre de 2026), GoodWe es un fabricante de inversores y baterías con sede en Suzhou, fundado en 2010 y cotizado en Shanghái desde 2020, cuyo presidente es el accionista de control.
+- GoodWe procede de China, cotiza en bolsa y nombra en su propio informe a un accionista de control; PromptQuorum leyó los documentos y no probó los productos.
+- Las fechas siguientes proceden de la página de historia de GoodWe, el aviso de la Bolsa de Shanghái, comunicados de GoodWe, prensa especializada y el sitio de PVBM, todos leídos el 23 de diciembre de 2026.
+- 2010: se funda GoodWe; Huang Min es presidente y director general desde noviembre de 2010 (página de historia; informe anual de 2025).
+- 2017: base de fabricación en Guangde (página de historia de GoodWe).
+- 2018: sede europea GoodWe Europe en Alemania (página de historia de GoodWe).
+- 4 de septiembre de 2020: comienza la cotización en el STAR Market de Shanghái; en 2020 también se crea GoodWe Japan (aviso bursátil; página de historia).
+- 2024: primera fábrica en el extranjero, en Vietnam, y nueva sede global (página de historia de GoodWe).
+- 10 de junio de 2026: TaiyangNews informa de que GoodWe presenta su almacenamiento de balcón ESA Athena en SNEC 2026.
+- 26 de junio de 2026: PVBM anuncia el ESA Athena S3 para Intersolar Europe 2026 (noticia de PVBM).
+- 18 de agosto de 2026 y 1 de septiembre de 2026: GoodWe anuncia sus listados Tier 1 de S&P Global y BloombergNEF (comunicados de GoodWe).
+- ESA Athena: modelos y especificaciones
+- Las páginas de GoodWe describen dos generaciones del ESA Athena. La serie ESA-Athena (código de modelo GW0.8/1.9-ESA-PS-G10) figura como un todo en uno monofásico para balcón de 0,8 kW con batería de 1,92 kWh, ampliable a 9,6 kWh, cuatro entradas MPPT para hasta 2.400 W de fotovoltaica, salida aisla
+- Dónde se sitúa GoodWe en el mercado de solar de balcón
+- Según sus propias páginas, GoodWe fabrica inversores para hogares, empresas y grandes proyectos y incluye entre ellos productos de balcón (almacenamiento ESA Athena y el kit Suncake con paneles de 200 W y microinversor). PromptQuorum lo sitúa entre los fabricantes de inversores y baterías; marcas de
+- Rankings y listados Tier 1
+- pv magazine informó el 5 de enero de 2026 de que Wood Mackenzie colocó a GoodWe en sexto lugar de su ranking de inversores del primer semestre de 2025, tras Huawei, Sungrow, SMA, Fronius y Ginlong/Solis. Según Wood Mackenzie, el ranking abarca 23 fabricantes valorados con ocho criterios. Saur Energy
+- La página ESA-Athena de GoodWe indica que el sistema está certificado por TÜV Rheinland y cumple normas europeas de seguridad; no menciona VDE-AR-N 4105 (leído el 23 de diciembre de 2026). Una FAQ de PVBM afirma que Suncake y la unidad de microalmacenamiento cumplen normas clave de seguridad y conex
+- Las reglas de conexión a red, registro y certificación varían según el país, la región y la distribuidora; este perfil no es asesoramiento jurídico ni eléctrico. Consulta con tu distribuidora o con un electricista cualificado.
+- Según las páginas y el informe anual de GoodWe (leídos el 23 de diciembre de 2026), GoodWe es un fabricante de inversores y almacenamiento con baterías, fundado en 2010 en China y cotizado en el STAR Market de Shanghái desde el 4 de septiembre de 2020. Sus productos de balcón incluyen el almacenamie
+- ¿De dónde es GoodWe y dónde se fabrica?
+- Según la página de historia y el informe anual de GoodWe (leídos el 23 de diciembre de 2026), GoodWe procede de China: fundada en 2010, domicilio en el Suzhou New District y cotizada en Shanghái desde 2020. El país de origen es, por tanto, China según estas fuentes. La historia cita una planta en Gu
+- Según su informe anual de 2025 (publicado el 29 de abril de 2026), GoodWe es una empresa cotizada cuyo presidente y director general, Huang Min, posee directamente el 30,77 % y controla el 33,00 % con un vehículo de participación de empleados; el informe lo describe como accionista de control. Las p
+- ¿Qué es PVBM y qué relación tiene con GoodWe?
+- Según el sitio de PVBM, PVBM significa Photovoltaic Building Materials y se presenta como «GoodWe PVBM Solutions»; GoodWe muestra en su propio sitio una línea «PV Building Material» y el kit Suncake (leídos el 23 de diciembre de 2026). PromptQuorum no consultó registros mercantiles sobre la relación
+- ¿Qué diferencia hay entre la serie ESA-Athena y el ESA Athena S3?
+- GoodWe presenta la serie ESA-Athena como un equipo de 0,8 kW con 1,92 kWh, ampliable a 9,6 kWh, y el ESA Athena S3 como un equipo de 0,8 kW o 3 kW con 3–15 kWh. TaiyangNews usa el nombre S3 para las cifras de 1,92 kWh, de modo que los nombres varían según la fuente; revisa el código del modelo en la
+- ¿Es GoodWe una marca de kits de balcón como Anker SOLIX?
+- Según sus propias páginas, GoodWe vende el kit plug-and-play Suncake y el almacenamiento ESA Athena junto a su gama de inversores. Anker SOLIX, EcoFlow y Zendure venden kits completos con su propia marca. PromptQuorum no comparó gamas ni precios en esta página.
+- ¿Vende la tienda priwatt productos de GoodWe?
+- priwatt describe el GoodWe ESA Athena en una entrada de blog, y el sitio de PVBM nombra a Priwatt como socio de distribución (leídos el 23 de diciembre de 2026). Verbraucherzentrale Niedersachsen y pv magazine Deutschland informan de un procedimiento de insolvencia contra Priwatt GmbH; averigua quié
+- ¿Cómo está clasificado GoodWe?
+- pv magazine (5 de enero de 2026) informa de que Wood Mackenzie lo colocó en sexto lugar en el primer semestre de 2025; Saur Energy (11 de junio de 2026) indica un puesto entre los cinco primeros en 2026. GoodWe comunica listados Tier 1 de S&P Global (2026) y BloombergNEF (tercer trimestre de 2026). 
+- ¿Tiene el ESA Athena certificación VDE?
+- La página ESA-Athena de GoodWe (leída el 23 de diciembre de 2026) cita a TÜV Rheinland y no menciona VDE-AR-N 4105; una FAQ de PVBM cita CE y VDE 4110. PromptQuorum no leyó ningún certificado. Pide al vendedor el certificado de conexión a red que se aplique en tu país.
+- Según la página de historia de GoodWe, la empresa se fundó en 2010; según el aviso de la Bolsa de Shanghái, sus acciones empezaron a negociarse en el STAR Market el 4 de septiembre de 2020.
+- ¿Tiene GoodWe oficinas fuera de China?
+- Según las páginas de historia y contacto de GoodWe (leídas el 23 de diciembre de 2026), GoodWe Europe se creó en Alemania en 2018 y GoodWe Japan en 2020; figuran oficinas en Tokio (Chuo-ku) y Seúl (Seocho-gu). PromptQuorum no las visitó.
+- https://es.goodwe.com/company-profile
+- GoodWe: perfil de la empresa
+- https://es.goodwe.com/company-history
+- https://es.goodwe.com/contact-us
+- GoodWe: contacto y oficinas regionales
+- https://es.goodwe.com/esa-athena
+- https://es.goodwe.com/esa-athena-s3
+- https://es.goodwe.com/suncake
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: informe anual de 2025 (PDF, chino)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bolsa de Shanghái: aviso de cotización de GoodWe del 3 de septiembre de 2020 (PDF, chino)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: comunicado sobre el Tier 1 de S&P Global, 18 de agosto de 2026 (inglés)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: comunicado sobre el Tier 1 de BloombergNEF, 1 de septiembre de 2026 (inglés)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: ranking de inversores de Wood Mackenzie, 5 de enero de 2026 (inglés)
+- https://www.woodmac.com/es/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: comunicado del ranking de inversores H1 2025
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: ranking de Wood Mackenzie 2026, 11 de junio de 2026 (inglés)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe en SNEC 2026, 10 de junio de 2026 (inglés)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03 (alemán)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110 (alemán)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: insolvencia de Priwatt GmbH (alemán)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: venta del stock de Priwatt, 24 de noviembre de 2026 (alemán)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog sobre el GoodWe ESA Athena (alemán)
+- GoodWe: origem, proprietário e armazenamento para varanda
+- GoodWe: origem, proprietário e produtos solares de varanda
+- De onde é a GoodWe, quem a controla e o que oferece para varandas: sede em Suzhou, listagem em Xangai, armazenamento ESA Athena e kit Suncake.
+- Leitores que pesquisam a GoodWe como empresa e fabricante, sem buscar comparar produtos para comprar
+- Segundo as páginas da GoodWe e seu relatório anual de 2025 (lidos em 23 de dezembro de 2026), a GoodWe é uma empresa chinesa, fundada em 2010, que fabrica inversores e baterias, inclusive para varandas. Este perfil mostra de onde ela vem, quem a controla, como os modelos ESA Athena são descritos e o
+- **Segundo a GoodWe e seu relatório anual de 2025 (lidos em 23 de dezembro de 2026), a empresa vem da China: fundada em 2010, sediada em Suzhou, listada em Xangai desde 2020, com armazenamento para varanda e o kit Suncake. A PromptQuorum não os testou.**
+- Segundo a página de história da GoodWe e o aviso de listagem da Bolsa de Xangai (lidos em 23 de dezembro de 2026), a GoodWe foi fundada em 2010, tem endereço no Suzhou New District, na China, e é listada no STAR Market de Xangai desde 4 de setembro de 2020 (código 688390). O país de origem é, portan
+- Segundo seu relatório anual de 2025, publicado em 29 de abril de 2026, o presidente e diretor-geral Huang Min detém diretamente 30,77 % da GoodWe e controla 33,00 % junto com um veículo de participação de funcionários; o relatório o descreve como acionista controlador e controlador efetivo.
+- Segundo a página de história, a GoodWe abriu uma base de fabricação em Guangde em 2017, uma sede europeia na Alemanha em 2018 e sua primeira fábrica no exterior, no Vietnã, em 2024. A PromptQuorum não encontrou em qual unidade um produto específico para varanda é fabricado.
+- A GoodWe apresenta a série ESA-Athena (inversor de 0,8 kW, 1,92 kWh, expansível até 9,6 kWh) e o mais novo ESA Athena S3 (0,8 kW ou 3 kW, 3 a 15 kWh) como armazenamento para varanda; as fontes os nomeiam de formas diferentes, por isso confira a ficha técnica do modelo exato.
+- Segundo a pv magazine (5 de janeiro de 2026), a Wood Mackenzie colocou a GoodWe em sexto lugar no ranking de inversores do primeiro semestre de 2025; a Saur Energy (11 de junho de 2026) a situa entre os cinco primeiros do ranking de 2026. A GoodWe também divulga listagens Tier 1 da S&P Global (2026)
+- A página ESA-Athena da GoodWe cita a TÜV Rheinland e não menciona a VDE-AR-N 4105; uma FAQ da PVBM cita CE e VDE 4110. A PromptQuorum não leu nenhum certificado: pergunte ao vendedor qual certificado de conexão à rede vale no seu país.
+- GoodWe: origem e propriedade em resumo
+- Segundo o aviso de listagem da Bolsa de Xangai de 3 de setembro de 2020 (lido em 23 de dezembro de 2026), as ações da então Jiangsu GoodWe Power Supply Technology começaram a ser negociadas no STAR Market em 4 de setembro de 2020 com o código 688390. O relatório anual de 2025 chama a empresa de Good
+- Segundo o relatório anual e o aviso da bolsa (lidos em 23 de dezembro de 2026), a GoodWe é uma fabricante de inversores e baterias sediada em Suzhou, fundada em 2010 e listada em Xangai desde 2020, cujo presidente é o acionista controlador.
+- A GoodWe vem da China, tem capital aberto e nomeia no próprio relatório um acionista controlador; a PromptQuorum leu os documentos e não testou os produtos.
+- As datas abaixo vêm da página de história da GoodWe, do aviso da Bolsa de Xangai, de comunicados da GoodWe, da imprensa especializada e do site da PVBM, todos lidos em 23 de dezembro de 2026.
+- 2010: fundação da GoodWe; Huang Min é presidente e diretor-geral desde novembro de 2010 (página de história; relatório anual de 2025).
+- 2017: base de fabricação em Guangde (página de história da GoodWe).
+- 2018: sede europeia GoodWe Europe na Alemanha (página de história da GoodWe).
+- 4 de setembro de 2020: início da negociação no STAR Market de Xangai; em 2020 também surge a GoodWe Japan (aviso da bolsa; página de história).
+- 2024: primeira fábrica no exterior, no Vietnã, e nova sede global (página de história da GoodWe).
+- 10 de junho de 2026: a TaiyangNews relata que a GoodWe apresenta seu armazenamento para varanda ESA Athena na SNEC 2026.
+- 26 de junho de 2026: a PVBM anuncia o ESA Athena S3 para a Intersolar Europe 2026 (notícia da PVBM).
+- 18 de agosto de 2026 e 1º de setembro de 2026: a GoodWe anuncia as listagens Tier 1 da S&P Global e da BloombergNEF (comunicados da GoodWe).
+- ESA Athena: modelos e especificações
+- As páginas da GoodWe descrevem duas gerações do ESA Athena. A série ESA-Athena (código do modelo GW0.8/1.9-ESA-PS-G10) é listada como um tudo-em-um monofásico para varanda de 0,8 kW com bateria de 1,92 kWh, expansível até 9,6 kWh, quatro entradas MPPT para até 2.400 W de fotovoltaico, saída off-grid
+- Onde a GoodWe se posiciona no mercado de solar de varanda
+- Segundo as próprias páginas, a GoodWe fabrica inversores para residências, empresas e grandes projetos e inclui entre eles produtos para varanda (armazenamento ESA Athena e o kit Suncake com painéis de 200 W e microinversor). A PromptQuorum a coloca entre os fabricantes de inversores e baterias; mar
+- Rankings e listagens Tier 1
+- A pv magazine relatou em 5 de janeiro de 2026 que a Wood Mackenzie colocou a GoodWe em sexto lugar no ranking de inversores do primeiro semestre de 2025, atrás de Huawei, Sungrow, SMA, Fronius e Ginlong/Solis. Segundo a Wood Mackenzie, o ranking abrange 23 fabricantes avaliados por oito critérios. A
+- A página ESA-Athena da GoodWe informa que o sistema é certificado pela TÜV Rheinland e atende a normas europeias de segurança; ela não menciona a VDE-AR-N 4105 (lido em 23 de dezembro de 2026). Uma FAQ da PVBM afirma que o Suncake e a unidade de microarmazenamento atendem a normas centrais de segura
+- As regras de conexão à rede, registro e certificação variam conforme o país, o estado e a distribuidora; este perfil não é aconselhamento jurídico nem elétrico. Consulte sua distribuidora ou um eletricista qualificado.
+- Segundo as páginas e o relatório anual da GoodWe (lidos em 23 de dezembro de 2026), a GoodWe é uma fabricante de inversores e armazenamento com baterias, fundada em 2010 na China e listada no STAR Market de Xangai desde 4 de setembro de 2020. Seus produtos para varanda incluem o armazenamento ESA At
+- De onde é a GoodWe e onde ela fabrica?
+- Segundo a página de história e o relatório anual da GoodWe (lidos em 23 de dezembro de 2026), a GoodWe vem da China: fundada em 2010, endereço no Suzhou New District, listada em Xangai desde 2020. O país de origem é, portanto, a China, segundo essas fontes. A história cita uma fábrica em Guangde (20
+- Segundo o relatório anual de 2025 (publicado em 29 de abril de 2026), a GoodWe é uma empresa de capital aberto cujo presidente e diretor-geral, Huang Min, detém diretamente 30,77 % e controla 33,00 % com um veículo de participação de funcionários; o relatório o descreve como acionista controlador. A
+- O que é a PVBM e qual a relação com a GoodWe?
+- Segundo o site da PVBM, a sigla significa Photovoltaic Building Materials, e ele se apresenta como «GoodWe PVBM Solutions»; a GoodWe mostra no próprio site uma linha «PV Building Material» e o kit Suncake (lidos em 23 de dezembro de 2026). A PromptQuorum não consultou registros empresariais sobre a 
+- Qual a diferença entre a série ESA-Athena e o ESA Athena S3?
+- A GoodWe lista a série ESA-Athena como um equipamento de 0,8 kW com 1,92 kWh, expansível até 9,6 kWh, e o ESA Athena S3 como um equipamento de 0,8 kW ou 3 kW com 3 a 15 kWh. A TaiyangNews usa o nome S3 para os valores de 1,92 kWh, então os nomes variam entre as fontes; confira o código do modelo na 
+- A GoodWe é uma marca de kits para varanda como a Anker SOLIX?
+- Segundo as próprias páginas, a GoodWe vende o kit plug-and-play Suncake e o armazenamento ESA Athena ao lado de sua linha de inversores. Anker SOLIX, EcoFlow e Zendure vendem kits completos com marca própria. A PromptQuorum não comparou linhas nem preços nesta página.
+- A loja priwatt vende produtos da GoodWe?
+- A priwatt descreve o GoodWe ESA Athena em um post de blog, e o site da PVBM cita a Priwatt como parceira de distribuição (lidos em 23 de dezembro de 2026). A Verbraucherzentrale Niedersachsen e a pv magazine Deutschland relatam um processo de insolvência contra a Priwatt GmbH; descubra quem cuida de
+- Como a GoodWe é classificada?
+- A pv magazine (5 de janeiro de 2026) relata que a Wood Mackenzie a colocou em sexto lugar no primeiro semestre de 2025; a Saur Energy (11 de junho de 2026) indica um lugar entre os cinco primeiros em 2026. A GoodWe divulga listagens Tier 1 da S&P Global (2026) e da BloombergNEF (terceiro trimestre d
+- O ESA Athena tem certificação VDE?
+- A página ESA-Athena da GoodWe (lida em 23 de dezembro de 2026) cita a TÜV Rheinland e não menciona a VDE-AR-N 4105; uma FAQ da PVBM cita CE e VDE 4110. A PromptQuorum não leu nenhum certificado. Peça ao vendedor o certificado de conexão à rede que vale no seu país.
+- Quando a GoodWe foi fundada e quando abriu o capital?
+- Segundo a página de história da GoodWe, a empresa foi fundada em 2010; segundo o aviso da Bolsa de Xangai, suas ações começaram a ser negociadas no STAR Market em 4 de setembro de 2020.
+- A GoodWe tem escritórios fora da China?
+- Segundo as páginas de história e contato da GoodWe (lidas em 23 de dezembro de 2026), a GoodWe Europe foi criada na Alemanha em 2018 e a GoodWe Japan em 2020; constam escritórios em Tóquio (Chuo-ku) e Seul (Seocho-gu). A PromptQuorum não os visitou.
+- https://br.goodwe.com/company-profile
+- GoodWe: perfil da empresa
+- https://br.goodwe.com/company-history
+- https://br.goodwe.com/contact-us
+- GoodWe: contato e escritórios regionais
+- https://en.goodwe.com/esa-athena
+- GoodWe: série ESA-Athena (inglês)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe: ESA Athena S3 (inglês)
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions (inglês)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: relatório anual de 2025 (PDF, chinês)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- Bolsa de Xangai: aviso de listagem da GoodWe de 3 de setembro de 2020 (PDF, chinês)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: comunicado sobre o Tier 1 da S&P Global, 18 de agosto de 2026 (inglês)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: comunicado sobre o Tier 1 da BloombergNEF, 1º de setembro de 2026 (inglês)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: ranking de inversores da Wood Mackenzie, 5 de janeiro de 2026 (inglês)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: comunicado do ranking de inversores H1 2025 (inglês)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: ranking da Wood Mackenzie 2026, 11 de junho de 2026 (inglês)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: GoodWe na SNEC 2026, 10 de junho de 2026 (inglês)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03 (alemão)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110 (alemão)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: insolvência da Priwatt GmbH (alemão)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: venda do estoque da Priwatt, 24 de novembro de 2026 (alemão)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: blog sobre o GoodWe ESA Athena (alemão)
+- GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات
+- GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات
+- من أين تأتي GoodWe، ومن يسيطر عليها، وماذا تقدّم للشرفات؟ مقرّ في سوتشو، إدراج في شنغهاي، تخزين ESA Athena وطقم Suncake، مع المصادر المقروءة في 2026.
+- قراء يبحثون عن GoodWe بوصفها شركة ومصنّعًا، لا لمقارنة منتجات قبل الشراء
+- وفق صفحات GoodWe نفسها وتقريرها السنوي لعام 2025 (قُرئ في 23 ديسمبر 2026)، GoodWe شركة صينية تأسست عام 2010 وتصنّع العاكسات والبطاريات، ومنها منتجات للشرفات. يعرض هذا الملف من أين جاءت الشركة، ومن يسيطر عليها، وكيف تُوصف نماذج ESA Athena، وما الذي تقوله التصنيفات والشهادات. لم تختبر PromptQuorum أي 
+- **وفق صفحات GoodWe وتقريرها السنوي لعام 2025 (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe عام 2010 في الصين ومقرها سوتشو، وهي مدرجة في شنغهاي منذ 2020 وتبيع تخزين الشرفات وطقم Suncake. لم تختبرها PromptQuorum.**
+- وفق صفحة تاريخ GoodWe وإشعار الإدراج الصادر عن بورصة شنغهاي (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe عام 2010، وعنوانها المسجّل في منطقة Suzhou New District بالصين، وهي مدرجة في سوق STAR Market بشنغهاي منذ 4 سبتمبر 2020 (رمز السهم 688390). وبحسب هذه المصادر فبلد المنشأ هو الصين.
+- وفق تقريرها السنوي لعام 2025 الصادر في 29 أبريل 2026، يملك رئيس مجلس الإدارة والمدير العام Huang Min مباشرةً 30.77% من GoodWe ويتحكم في 33.00% مع كيان لملكية الموظفين؛ ويصفه التقرير بالمساهم المسيطر والمتحكم الفعلي.
+- وفق صفحة التاريخ، افتتحت GoodWe قاعدة تصنيع في Guangde عام 2017، ومقرًا أوروبيًا في ألمانيا عام 2018، وأول مصنع خارجي في فيتنام عام 2024. لم تجد PromptQuorum أي موقع يُصنَّع فيه منتج معيّن للشرفات.
+- تعرض GoodWe سلسلة ESA-Athena (عاكس 0.8 kW وبطارية 1.92 kWh قابلة للتوسعة حتى 9.6 kWh) والطراز الأحدث ESA Athena S3 (0.8 kW أو 3 kW، من 3 إلى 15 kWh) بوصفها تخزينًا للشرفات؛ وتسمّيهما المصادر بأسماء مختلفة، لذا راجع ورقة البيانات للطراز المحدد.
+- وفق pv magazine (5 يناير 2026)، وضعت Wood Mackenzie شركة GoodWe في المرتبة السادسة في تصنيف العاكسات للنصف الأول من 2025؛ وتذكر Saur Energy (11 يونيو 2026) أنها ضمن الخمس الأوائل في تصنيف 2026. وتعلن GoodWe أيضًا إدراجها في قوائم Tier 1 لدى S&P Global (2026) وBloombergNEF (الربع الثالث 2026). وهي تق
+- تذكر صفحة ESA-Athena لدى GoodWe شهادة TÜV Rheinland ولا تذكر VDE-AR-N 4105؛ وتذكر إحدى أسئلة PVBM الشائعة CE وVDE 4110. لم تقرأ PromptQuorum أي شهادة، فاسأل البائع عن شهادة الربط بالشبكة السارية في بلدك.
+- GoodWe — الأصل والملكية في لمحة
+- وفق إشعار الإدراج الصادر عن بورصة شنغهاي بتاريخ 3 سبتمبر 2020 (قُرئ في 23 ديسمبر 2026)، بدأ تداول أسهم شركة Jiangsu GoodWe Power Supply Technology (اسمها آنذاك) في سوق STAR Market في 4 سبتمبر 2020 برمز 688390. ويسمّي التقرير السنوي لعام 2025 الشركة GoodWe Technologies Co., Ltd. ويذكر عنوانها المسجّل
+- وفق التقرير السنوي وإشعار البورصة (قُرئ في 23 ديسمبر 2026)، GoodWe مصنّع عاكسات وبطاريات مقرّه سوتشو، تأسس عام 2010 ومدرج في شنغهاي منذ 2020، ورئيس مجلس إدارته هو المساهم المسيطر.
+- GoodWe شركة صينية مدرجة في البورصة وتسمّي في تقريرها مساهمًا مسيطرًا؛ قرأت PromptQuorum المستندات ولم تختبر المنتجات.
+- التواريخ التالية مأخوذة من صفحة تاريخ GoodWe وإشعار بورصة شنغهاي وبيانات GoodWe الصحفية والصحافة المتخصصة وموقع PVBM، وقد قُرئت جميعها في 23 ديسمبر 2026.
+- 2010 — تأسيس GoodWe؛ Huang Min رئيس مجلس الإدارة والمدير العام منذ نوفمبر 2010 (صفحة التاريخ؛ التقرير السنوي 2025).
+- 2017 — قاعدة تصنيع في Guangde (صفحة تاريخ GoodWe).
+- 2018 — المقر الأوروبي GoodWe Europe في ألمانيا (صفحة تاريخ GoodWe).
+- 4 سبتمبر 2020 — بدء التداول في سوق STAR Market بشنغهاي؛ وتأسست GoodWe Japan في العام نفسه (إشعار البورصة؛ صفحة التاريخ).
+- 2024 — أول مصنع خارجي في فيتنام ومقر عالمي جديد (صفحة تاريخ GoodWe).
+- 10 يونيو 2026 — تفيد TaiyangNews بأن GoodWe عرضت تخزين الشرفات ESA Athena في SNEC 2026.
+- 26 يونيو 2026 — تعلن PVBM عن ESA Athena S3 لمعرض Intersolar Europe 2026 (خبر PVBM).
+- 18 أغسطس و1 سبتمبر 2026 — تعلن GoodWe إدراجها في قوائم Tier 1 لدى S&P Global وBloombergNEF (بيانات GoodWe الصحفية).
+- ESA Athena — الطرازات والمواصفات
+- تصف صفحات GoodWe جيلين من ESA Athena. تُعرض سلسلة ESA-Athena (الطراز GW0.8/1.9-ESA-PS-G10) بوصفها جهازًا متكاملًا أحادي الطور للشرفات بقدرة 0.8 kW مع بطارية 1.92 kWh قابلة للتوسعة حتى 9.6 kWh، وأربعة مداخل MPPT لقدرة PV تصل إلى 2,400 W، وخرج خارج الشبكة 1,500 W، ووزن 26 kg، ودرجة حماية IP65، وضمان 1
+- موقع GoodWe في سوق الطاقة الشمسية للشرفات
+- وفق صفحاتها الخاصة، تصنّع GoodWe عاكسات للمنازل والشركات والمشاريع الكبيرة وتدرج بينها منتجات للشرفات (تخزين ESA Athena وطقم Suncake بألواح 200 W وعاكس صغير). وتضعها PromptQuorum ضمن مصنّعي العاكسات والبطاريات؛ أما علامات المتاجر مثل Anker SOLIX وEcoFlow وZendure فتبيع أطقمًا كاملة باسمها. ويذكر موق
+- ذكرت pv magazine في 5 يناير 2026 أن Wood Mackenzie وضعت GoodWe في المرتبة السادسة في تصنيف العاكسات للنصف الأول من 2025، بعد Huawei وSungrow وSMA وFronius وGinlong/Solis. وبحسب Wood Mackenzie يشمل التصنيف 23 مصنّعًا يُقيَّمون وفق ثمانية معايير. وتذكر Saur Energy (11 يونيو 2026) أن GoodWe وEnphase ضم
+- تذكر صفحة ESA-Athena لدى GoodWe أن النظام معتمد من TÜV Rheinland ويستوفي معايير السلامة الأوروبية، ولا تذكر VDE-AR-N 4105 (قُرئ في 23 ديسمبر 2026). وتذكر إحدى أسئلة PVBM الشائعة أن Suncake ووحدة التخزين الصغيرة تستوفيان معايير السلامة والربط بالشبكة الرئيسية في الاتحاد الأوروبي، «مثل CE وVDE 4110». 
+- تختلف قواعد الربط بالشبكة والتسجيل والاعتماد بحسب البلد والمنطقة وشركة الكهرباء؛ هذا الملف ليس استشارة قانونية أو كهربائية. راجع شركة الكهرباء أو كهربائيًا مؤهلًا.
+- وفق صفحات GoodWe وتقريرها السنوي (قُرئ في 23 ديسمبر 2026)، GoodWe مصنّع عاكسات وتخزين بالبطاريات تأسس عام 2010 في الصين ومدرج في سوق STAR Market بشنغهاي منذ 4 سبتمبر 2020. وتشمل منتجاتها للشرفات تخزين ESA Athena وطقم Suncake. لم تختبرها PromptQuorum.
+- من أين تأتي GoodWe وأين تُصنَّع منتجاتها؟
+- وفق صفحة تاريخ GoodWe وتقريرها السنوي (قُرئ في 23 ديسمبر 2026)، تأتي GoodWe من الصين: تأسست عام 2010، وعنوانها المسجّل في Suzhou New District، ومدرجة في شنغهاي منذ 2020. وبحسب هذه المصادر فبلد المنشأ هو الصين. وتذكر صفحة التاريخ مصنعًا في Guangde (2017) وأول مصنع خارجي في فيتنام (2024). لم تجد Promp
+- وفق تقريرها السنوي لعام 2025 (صدر في 29 أبريل 2026)، GoodWe شركة مدرجة يملك رئيس مجلس إدارتها ومديرها العام Huang Min مباشرةً 30.77% ويتحكم في 33.00% مع كيان لملكية الموظفين؛ ويصفه التقرير بالمساهم المسيطر. تتغير الحصص، فراجع أحدث إفصاح لدى البورصة.
+- ما هي PVBM وما علاقتها بـ GoodWe؟
+- وفق موقع PVBM، يرمز الاسم إلى Photovoltaic Building Materials، ويقدّم الموقع نفسه باسم «GoodWe PVBM Solutions»؛ وتعرض GoodWe في موقعها خط منتجات «PV Building Material» وطقم Suncake (قُرئ في 23 ديسمبر 2026). لم تتحقق PromptQuorum من العلاقة القانونية في السجلات التجارية.
+- ما الفرق بين سلسلة ESA-Athena وطراز ESA Athena S3؟
+- تعرض GoodWe سلسلة ESA-Athena بقدرة 0.8 kW وسعة 1.92 kWh قابلة للتوسعة حتى 9.6 kWh، وتعرض ESA Athena S3 بقدرة 0.8 kW أو 3 kW وسعة من 3 إلى 15 kWh. وتستخدم TaiyangNews اسم S3 لأرقام 1.92 kWh، فالأسماء تختلف بين المصادر؛ راجع رمز الطراز في ورقة البيانات.
+- هل GoodWe علامة أطقم للشرفات مثل Anker SOLIX؟
+- وفق صفحاتها الخاصة، تبيع GoodWe طقم Suncake الجاهز للتركيب وتخزين ESA Athena إلى جانب عاكساتها. أما Anker SOLIX وEcoFlow وZendure فتبيع أطقمًا كاملة بعلامتها. لم تقارن PromptQuorum الفئات أو الأسعار في هذه الصفحة.
+- هل يبيع متجر priwatt منتجات GoodWe؟
+- تصف priwatt الجهاز GoodWe ESA Athena في تدوينة، ويذكر موقع PVBM شركة Priwatt شريك توزيع (قُرئ في 23 ديسمبر 2026). وأفادت Verbraucherzentrale Niedersachsen وpv magazine Deutschland بإجراءات إعسار ضد Priwatt GmbH؛ فتحقق ممن يعالج الطلبات والضمان قبل الاعتماد على هذا الإدراج.
+- تفيد pv magazine (5 يناير 2026) بأن Wood Mackenzie وضعتها في المرتبة السادسة في النصف الأول من 2025؛ وتذكر Saur Energy (11 يونيو 2026) أنها ضمن الخمس الأوائل في 2026. وتعلن GoodWe إدراجها في قوائم Tier 1 لدى S&P Global (2026) وBloombergNEF (الربع الثالث 2026). وهي تقيّم أعمال العاكسات ككل، لا منتجات
+- هل لدى ESA Athena شهادة VDE؟
+- تذكر صفحة ESA-Athena لدى GoodWe (قُرئ في 23 ديسمبر 2026) شهادة TÜV Rheinland ولا تذكر VDE-AR-N 4105؛ وتذكر إحدى أسئلة PVBM الشائعة CE وVDE 4110. لم تقرأ PromptQuorum أي شهادة. اطلب من البائع شهادة الربط بالشبكة السارية في بلدك.
+- متى تأسست GoodWe ومتى أُدرجت في البورصة؟
+- وفق صفحة تاريخ GoodWe، تأسست الشركة عام 2010؛ ووفق إشعار بورصة شنغهاي بدأ تداول أسهمها في سوق STAR Market في 4 سبتمبر 2020.
+- هل لدى GoodWe مكاتب خارج الصين؟
+- وفق صفحتي التاريخ والاتصال لدى GoodWe (قُرئ في 23 ديسمبر 2026)، تأسست GoodWe Europe في ألمانيا عام 2018 وGoodWe Japan عام 2020، وتُدرج مكاتب في طوكيو (Chuo-ku) وسيول (Seocho-gu). لم تزرها PromptQuorum.
+- https://en.goodwe.com/company-profile
+- GoodWe — نبذة عن الشركة (بالإنجليزية)
+- https://en.goodwe.com/company-history
+- GoodWe — التاريخ (بالإنجليزية)
+- https://en.goodwe.com/contact-us
+- GoodWe — الاتصال والمكاتب الإقليمية (بالإنجليزية)
+- https://en.goodwe.com/esa-athena
+- GoodWe — سلسلة ESA-Athena (بالإنجليزية)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe — ESA Athena S3 (بالإنجليزية)
+- https://en.goodwe.com/suncake
+- GoodWe — Suncake (بالإنجليزية)
+- GoodWe PVBM Solutions (بالإنجليزية)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe — التقرير السنوي 2025 (PDF، بالصينية)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- بورصة شنغهاي — إشعار إدراج GoodWe، 3 سبتمبر 2020 (PDF، بالصينية)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe — بيان Tier 1 لدى S&P Global، 18 أغسطس 2026 (بالإنجليزية)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe — بيان Tier 1 لدى BloombergNEF، 1 سبتمبر 2026 (بالإنجليزية)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine — تصنيف Wood Mackenzie للعاكسات، 5 يناير 2026 (بالإنجليزية)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie — بيان تصنيف العاكسات للنصف الأول 2025 (بالإنجليزية)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy — تصنيف Wood Mackenzie لعام 2026، 11 يونيو 2026 (بالإنجليزية)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews — GoodWe في SNEC 2026، 10 يونيو 2026 (بالإنجليزية)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN — VDE-AR-N 4105:2026-03 (بالألمانية)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN — VDE-AR-N 4110 (بالألمانية)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen — إعسار Priwatt GmbH (بالألمانية)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland — بيع مخزون Priwatt، 24 نوفمبر 2026 (بالألمانية)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt — تدوينة عن GoodWe ESA Athena (بالألمانية)
+- GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리
+- GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리
+- GoodWe는 어느 나라 기업이고 누가 지배하며 발코니용으로 무엇을 내놓는지 정리했습니다. 쑤저우 본사, 상하이 상장, ESA Athena와 Suncake 키트를 출처와 함께 다룹니다.
+- GoodWe를 기업과 제조사로 조사하려는 독자(구매 비교가 목적이 아닌 경우)
+- GoodWe 자체 페이지와 2025년 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면, GoodWe는 2010년에 설립된 중국 기업으로 인버터와 배터리를 만들며 발코니용 제품도 취급합니다. 이 프로필은 출신 국가, 지배 주주, ESA Athena 모델의 표기 사양, 순위와 인증이 말하는 내용을 정리합니다. PromptQuorum은 GoodWe 제품을 시험하지 않았습니다.
+- **GoodWe 페이지와 2025년 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 2010년 설립된 중국 기업으로, 쑤저우에 본사를 두고 2020년부터 상하이에 상장했으며 발코니용 ESS와 Suncake 키트를 판매합니다. PromptQuorum은 시험하지 않았습니다.**
+- GoodWe의 연혁 페이지와 상하이증권거래소 상장 공고(2026년 12월 23일에 읽은 내용)에 따르면, GoodWe는 2010년에 설립되었고 등록 주소는 중국 쑤저우 신구에 있으며 2020년 9월 4일부터 상하이 STAR Market에 상장되어 있습니다(종목 코드 688390). 이 출처들 기준으로 출신 국가는 중국입니다.
+- 2026년 4월 29일 공개된 2025년 연차보고서에 따르면, 회장 겸 총경리 Huang Min이 GoodWe 지분 30.77%를 직접 보유하고 직원 지분 법인을 합쳐 33.00%를 지배합니다. 보고서는 그를 지배 주주이자 실질 지배자로 기재했습니다.
+- 연혁 페이지에 따르면 GoodWe는 2017년 광더 제조 거점, 2018년 독일 유럽 본사, 2024년 베트남 첫 해외 공장을 열었습니다. 특정 발코니용 제품을 어느 거점에서 만드는지는 PromptQuorum이 찾지 못했습니다.
+- GoodWe는 ESA-Athena 시리즈(0.8 kW 인버터, 1.92 kWh, 9.6 kWh까지 확장)와 더 새로운 ESA Athena S3(0.8 kW 또는 3 kW, 3~15 kWh)를 발코니용 저장장치로 소개합니다. 출처마다 명칭이 달라, 구매 전에 정확한 모델의 데이터시트를 확인해야 합니다.
+- pv magazine(2026년 1월 5일)에 따르면 Wood Mackenzie는 2025년 상반기 인버터 순위에서 GoodWe를 6위로 평가했고, Saur Energy(2026년 6월 11일)는 2026년 순위 상위 5개 사에 포함했다고 전합니다. GoodWe는 S&P Global(2026년)과 BloombergNEF(2026년 3분기)의 Tier 1 등재도 발표했습니다. 이는 인버터 사업 전체에 대한 평가이며 발코니용 제품 평가가 아닙니다.
+- GoodWe의 ESA-Athena 페이지는 TÜV Rheinland를 언급하고 VDE-AR-N 4105는 언급하지 않습니다. PVBM의 FAQ는 CE와 VDE 4110을 언급합니다. PromptQuorum은 인증서를 읽지 않았으므로, 거주 국가에서 적용되는 계통 연계 인증서를 판매자에게 문의하십시오.
+- 2020년 9월 3일자 상하이증권거래소 상장 공고(2026년 12월 23일에 읽은 내용)에 따르면, 당시 Jiangsu GoodWe Power Supply Technology의 주식은 2020년 9월 4일 STAR Market에서 종목 코드 688390으로 거래를 시작했습니다. 2025년 연차보고서는 회사명을 GoodWe Technologies Co., Ltd.로 적고 등록 주소를 쑤저우 신구의 Zijin Road 90으로 기재했습니다. 보고서에 따르면 2010년 11월부터 회장 겸 총경리인 Huang Min이 30.77%를 직접 
+- 연차보고서와 거래소 공고(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 쑤저우에 본사를 둔 인버터·배터리 제조사로, 2010년 설립되어 2020년부터 상하이에 상장했으며 회장이 지배 주주입니다.
+- GoodWe는 중국의 상장 기업이며 자체 보고서에 지배 주주를 밝히고 있습니다. PromptQuorum은 문서를 읽었을 뿐 제품을 시험하지 않았습니다.
+- 아래 날짜는 GoodWe 연혁 페이지, 상하이증권거래소 공고, GoodWe 보도자료, 업계 매체, PVBM 사이트에서 가져온 것이며 모두 2026년 12월 23일에 읽었습니다.
+- 2010년: GoodWe 설립. Huang Min은 2010년 11월부터 회장 겸 총경리(연혁 페이지, 2025년 연차보고서).
+- 2017년: 광더 제조 거점(GoodWe 연혁 페이지).
+- 2018년: 독일 GoodWe Europe 본사(GoodWe 연혁 페이지).
+- 2020년 9월 4일: 상하이 STAR Market 거래 시작. 같은 해 GoodWe Japan도 설립(거래소 공고, 연혁 페이지).
+- 2024년: 베트남 첫 해외 공장과 새 글로벌 본사(GoodWe 연혁 페이지).
+- 2026년 6월 10일: TaiyangNews가 GoodWe의 SNEC 2026 ESA Athena 발코니 ESS 전시를 보도.
+- 2026년 6월 26일: PVBM이 Intersolar Europe 2026을 위해 ESA Athena S3를 발표(PVBM 소식).
+- 2026년 8월 18일과 9월 1일: GoodWe가 S&P Global과 BloombergNEF의 Tier 1 등재를 발표(GoodWe 보도자료).
+- GoodWe 페이지는 ESA Athena의 두 세대를 소개합니다. ESA-Athena 시리즈(모델 GW0.8/1.9-ESA-PS-G10)는 0.8 kW 단상 발코니용 올인원으로, 1.92 kWh 배터리(9.6 kWh까지 확장), 최대 2,400 W의 PV 입력을 받는 MPPT 4개, 1,500 W 독립 출력, 26 kg, IP65, 10년 보증으로 표기되어 있습니다. ESA Athena S3는 「0.8kW/3kW」, 3~15 kWh, MPPT 4개, 20 dB 미만의 팬리스 설계, 두 가지 모드의 플러그 앤 플레이 설치로 표기되어 
+- 자체 페이지에 따르면 GoodWe는 가정, 기업, 대규모 프로젝트용 인버터를 만들며 발코니용 제품(ESA Athena 저장장치, 200 W 패널과 마이크로인버터가 포함된 Suncake 키트)을 그 안에 소개합니다. PromptQuorum은 GoodWe를 인버터·배터리 제조사 쪽에 둡니다. Anker SOLIX, EcoFlow, Zendure 같은 판매 브랜드는 완제품 키트를 자사 이름으로 판매합니다. PVBM 사이트는 SolarV GmbH, Priwatt, Enerunity GmbH, WEECOO를 유통 파트너로 소개하고, priw
+- pv magazine은 2026년 1월 5일, Wood Mackenzie가 2025년 상반기 인버터 순위에서 GoodWe를 Huawei, Sungrow, SMA, Fronius, Ginlong/Solis에 이어 6위로 평가했다고 보도했습니다. Wood Mackenzie에 따르면 이 순위는 23개 제조사를 8개 기준으로 평가합니다. Saur Energy(2026년 6월 11일)는 GoodWe와 Enphase가 2026년 순위 상위 5개 사에 들었다고 전합니다. GoodWe는 또한 S&P Global Energy가 2026 보고 연도의
+- GoodWe의 ESA-Athena 페이지는 시스템이 TÜV Rheinland 인증을 받았고 유럽 안전 기준을 충족한다고 밝히며, VDE-AR-N 4105는 언급하지 않습니다(2026년 12월 23일에 읽은 내용). PVBM의 FAQ는 Suncake와 마이크로 저장 장치가 「CE와 VDE 4110 등」 EU의 주요 안전·계통 연계 규격을 충족한다고 밝힙니다. VDE FNN은 VDE-AR-N 4105:2026-03을 저압 계통에 발전 설비를 연결하는 독일 국가 규격으로, VDE-AR-N 4110을 중압 계통의 기술 접속 규칙으로 설명합
+- 계통 연계, 등록, 인증 규칙은 국가, 지역, 전력 회사에 따라 다릅니다. 이 프로필은 법률 또는 전기 공사에 대한 조언이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 확인하십시오.
+- GoodWe의 페이지와 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 2010년 중국에서 설립된 인버터·배터리 저장장치 제조사이며 2020년 9월 4일부터 상하이 STAR Market에 상장되어 있습니다. 발코니용 제품에는 ESA Athena 저장장치와 Suncake 키트가 있습니다. PromptQuorum은 시험하지 않았습니다.
+- GoodWe는 어느 나라 기업이며 어디서 만듭니까?
+- GoodWe의 연혁 페이지와 연차보고서(2026년 12월 23일에 읽은 내용)에 따르면 GoodWe는 중국 기업으로, 2010년 설립되었고 등록 주소는 쑤저우 신구이며 2020년부터 상하이에 상장되어 있습니다. 이 출처들 기준으로 출신 국가는 중국입니다. 연혁에는 광더 공장(2017년)과 베트남 첫 해외 공장(2024년)이 나옵니다. 특정 발코니용 제품을 어느 거점에서 만드는지는 PromptQuorum이 찾지 못했습니다.
+- 2025년 연차보고서(2026년 4월 29일 공개)에 따르면 GoodWe는 상장 기업이며 회장 겸 총경리 Huang Min이 30.77%를 직접 보유하고 직원 지분 법인과 합쳐 33.00%를 지배합니다. 보고서는 그를 지배 주주로 기재했습니다. 지분은 바뀔 수 있으므로 최신 거래소 공시를 확인하십시오.
+- PVBM이란 무엇이며 GoodWe와 어떤 관계입니까?
+- PVBM 사이트에 따르면 PVBM은 Photovoltaic Building Materials의 약자이며 「GoodWe PVBM Solutions」라고 자칭합니다. GoodWe도 자사 사이트에 「PV Building Material」 제품군과 Suncake 키트를 소개합니다(2026년 12월 23일에 읽은 내용). 법적 관계는 PromptQuorum이 상업 등기로 확인하지 않았습니다.
+- ESA-Athena 시리즈와 ESA Athena S3는 무엇이 다릅니까?
+- GoodWe는 ESA-Athena 시리즈를 0.8 kW, 1.92 kWh(9.6 kWh까지 확장), ESA Athena S3를 0.8 kW 또는 3 kW, 3~15 kWh로 소개합니다. TaiyangNews는 1.92 kWh 수치에 S3 이름을 사용하므로 출처마다 명칭이 다릅니다. 데이터시트의 모델 코드를 확인하십시오.
+- GoodWe는 Anker SOLIX 같은 발코니 키트 브랜드입니까?
+- 자체 페이지에 따르면 GoodWe는 인버터 제품군과 함께 플러그 앤 플레이 Suncake 키트와 ESA Athena 저장장치를 판매합니다. Anker SOLIX, EcoFlow, Zendure는 완제품 키트를 자사 브랜드로 판매합니다. PromptQuorum은 이 페이지에서 제품군이나 가격을 비교하지 않았습니다.
+- priwatt 쇼핑몰은 GoodWe 제품을 판매합니까?
+- priwatt는 블로그에서 GoodWe ESA Athena를 설명하고, PVBM 사이트는 Priwatt를 유통 파트너로 소개합니다(2026년 12월 23일에 읽은 내용). Verbraucherzentrale Niedersachsen과 pv magazine Deutschland가 Priwatt GmbH에 대한 도산 절차를 보도했으므로, 이 목록을 믿기 전에 주문과 보증을 누가 처리하는지 확인하십시오.
+- pv magazine(2026년 1월 5일)은 Wood Mackenzie가 2025년 상반기에 GoodWe를 6위로 평가했다고 보도했고, Saur Energy(2026년 6월 11일)는 2026년 상위 5개 사에 들었다고 전합니다. GoodWe는 S&P Global(2026년)과 BloombergNEF(2026년 3분기)의 Tier 1 등재를 발표했습니다. 이는 인버터 사업 전체에 대한 평가이며 발코니용 제품 평가가 아닙니다.
+- ESA Athena에 VDE 인증이 있습니까?
+- GoodWe의 ESA-Athena 페이지(2026년 12월 23일에 읽은 내용)는 TÜV Rheinland를 언급하고 VDE-AR-N 4105는 언급하지 않습니다. PVBM의 FAQ는 CE와 VDE 4110을 언급합니다. PromptQuorum은 인증서를 읽지 않았습니다. 거주 국가에서 적용되는 계통 연계 인증서를 판매자에게 요청하십시오.
+- GoodWe는 언제 설립되었고 언제 상장했습니까?
+- GoodWe의 연혁 페이지에 따르면 회사는 2010년에 설립되었고, 상하이증권거래소 공고에 따르면 주식은 2020년 9월 4일 STAR Market에서 거래를 시작했습니다.
+- GoodWe의 연혁 및 연락처 페이지(2026년 12월 23일에 읽은 내용)에 따르면 2018년 독일에 GoodWe Europe, 2020년 GoodWe Japan이 설립되었고, 도쿄(주오구)와 서울(서초구) 사무실이 기재되어 있습니다. PromptQuorum은 방문하지 않았습니다.
+- https://kr.goodwe.com/company-profile
+- https://kr.goodwe.com/company-history
+- https://kr.goodwe.com/contact-us
+- https://en.goodwe.com/esa-athena
+- GoodWe: ESA-Athena 시리즈(영어)
+- https://en.goodwe.com/esa-athena-s3
+- GoodWe: ESA Athena S3(영어)
+- https://en.goodwe.com/suncake
+- GoodWe PVBM Solutions(영어)
+- https://static.cninfo.com.cn/finalpage/2026-04-29/1225238488.PDF
+- GoodWe: 2025년 연차보고서(PDF, 중국어)
+- https://static.cninfo.com.cn/finalpage/2020-09-03/1208379338.PDF
+- 상하이증권거래소: GoodWe 상장 공고, 2020년 9월 3일(PDF, 중국어)
+- https://en.goodwe.com/goodwe-secures-sp-tier-1-cleantech-status-for-second-consecutive-year-validating-financial-resilience-and-global-scale
+- GoodWe: S&P Global Tier 1 보도자료, 2026년 8월 18일(영어)
+- https://en.goodwe.com/goodwe-included-in-bloombergnef-tier-1-power-inverter-list-for-sixth-consecutive-quarter
+- GoodWe: BloombergNEF Tier 1 보도자료, 2026년 9월 1일(영어)
+- https://www.pv-magazine.com/2026/01/05/huawei-sungrow-lead-wood-mackenzies-solar-inverter-market-ranking/
+- pv magazine: Wood Mackenzie 인버터 순위, 2026년 1월 5일(영어)
+- https://www.woodmac.com/press-releases/solar-inverter-ranking-h1-2025/
+- Wood Mackenzie: 2025년 상반기 인버터 순위 보도자료(영어)
+- https://www.saurenergy.com/solar-energy-news/sungrow-goodwe-hoymiles-and-solis-among-wood-mackenzies-top-10-inverter-brands-12026798
+- Saur Energy: Wood Mackenzie 2026년 순위, 2026년 6월 11일(영어)
+- https://taiyangnews.info/storage/goodwe-snec-2026-esa-balcony-pv-residential-ci
+- TaiyangNews: SNEC 2026의 GoodWe, 2026년 6월 10일(영어)
+- https://www.vde.com/de/fnn/themen/tar/tar-niederspannung/erzeugungsanlagen-am-niederspannungsnetz-vde-ar-n-4105-2026
+- VDE FNN: VDE-AR-N 4105:2026-03(독일어)
+- https://www.vde.com/de/fnn/themen/tar/tar-mittelspannung-vde-ar-n-4110
+- VDE FNN: VDE-AR-N 4110(독일어)
+- https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356
+- Verbraucherzentrale Niedersachsen: Priwatt GmbH 도산(독일어)
+- verbraucherzentrale-niedersachsen.de
+- https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/
+- pv magazine Deutschland: Priwatt 재고 매각, 2026년 11월 24일(독일어)
+- https://priwatt.de/blog/goodwe-speicher-esa-athena-mit-hybrid-wechselrichter/
+- priwatt: GoodWe ESA Athena 블로그(독일어)

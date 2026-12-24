@@ -1,0 +1,799 @@
+
+## 2026-12-23 (vs origin/main)
+- Growatt: Where It Is Made, Ownership and Balcony Range
+- Where Growatt Is Made: Origin and Company Profile
+- Where is Growatt made? Profile from Growatt and press reports: Shenzhen headquarters, Huizhou and Haiphong plants, 2026 IPO filing, balcony storage range.
+- Readers asking where Growatt comes from and who is behind it, distinct from buying-comparison intent
+- According to Growatt\'s history page and press reports, all read on 23 December 2026, Growatt is a solar inverter and energy storage maker founded in 2011, with its headquarters in Shenzhen, China, and factories in Huizhou, China, and Haiphong, Vietnam. It is not listed: KrAsia reports its third Hon
+- **According to Growatt\'s website and KrAsia (read on 23 December 2026), Growatt is a Shenzhen-headquartered inverter maker founded in 2011, with factories in Huizhou and Haiphong. It is not listed; it filed for a Hong Kong IPO on 16 June 2026. PromptQuorum did not test its products.**
+- According to Growatt\'s history page (read on 23 December 2026), Growatt was founded in 2011 and set up its headquarters in Shenzhen, China. KrAsia traces a predecessor company to May 2010, so sources differ on the founding year.
+- KrAsia (7 July 2026) and EnergyTrend (18 June 2026) name Huizhou, Guangdong, as the main production base and a factory in Vietnam as the overseas base. PromptQuorum found no source naming the factory for NOAH, NEXA or AURA units.
+- According to KrAsia, Growatt is not listed: its third Hong Kong IPO filing is dated 16 June 2026. KrAsia also reports IDG-linked holders at about 10.42% after a November 2025 transfer and HongShan (Sequoia China) exiting in January 2021. PromptQuorum did not open the filings.
+- Growatt\'s product pages list NOAH 2000 (2,048 Wh, up to 8,192 Wh), NEXA 2000 (2 kWh, up to 8 kWh) and AURA 5000 (5 kWh) as balcony storage, plus NEO microinverters. PromptQuorum did not test them.
+- Growatt\'s English product pages list download documents for grid rules such as VDE-AR-N 4105 and EN 50549; PromptQuorum did not open them. PromptQuorum found no UL 3700 statement for these products.
+- The community noah-mqtt bridge reads NOAH 2000 data through Growatt\'s cloud APIs and needs Growatt account credentials (per its README); HelioBridge\'s README describes a local MQTT route for NEXA 2000 and NOAH 2000 with stated limits. PromptQuorum tested neither.
+- Founded 2011; headquarters Shenzhen; factories in Huizhou and Haiphong; not listed. Sources: Growatt, KrAsia, PV Tech, read on 23 December 2026.
+- Diagram of Growatt company facts: founded 2011, Shenzhen headquarters, factories in Huizhou and Haiphong, not listed
+- According to Growatt\'s history page (read on 23 December 2026), a group of industry pioneers led by David Ding "came together in 2011 and founded Growatt" and established the headquarters in Shenzhen. KrAsia (7 July 2026) traces a predecessor company to May 2010.
+- Growatt\'s website describes its business as PV inverters, energy storage, EV charging and energy management. KrAsia reports that energy storage systems made up 63.4% and PV inverters 29.8% of 2025 revenue, citing the IPO prospectus.
+- Growatt is not listed. EnergyTrend (18 June 2026) reports that the 16 June 2026 filing is its third Hong Kong attempt after filings on 24 June 2022 and 20 March 2023, neither of which led to a listing. PromptQuorum found no report of a listing by 23 December 2026.
+- According to Growatt and KrAsia, Growatt is a Shenzhen-headquartered inverter maker founded in 2011, with plants in Huizhou and Haiphong and a third Hong Kong IPO filing dated 16 June 2026.
+- According to Growatt\'s history page, Growatt is an inverter and storage company with its headquarters in Shenzhen, China; NEO, NOAH, NEXA and AURA are its balcony products, not its starting point.
+- Where Growatt Is Manufactured
+- According to KrAsia (7 July 2026), Growatt\'s prospectus names two manufacturing bases: Huizhou, Guangdong, China, described as the main base, and an overseas factory in Haiphong, Vietnam, which KrAsia says mainly makes PV inverters. EnergyTrend (18 June 2026) also names a Huizhou base and a factory
+- Growatt\'s history page (read on 23 December 2026) says its advanced manufacturing plant in Huizhou began production in 2021. PV Tech reported on 20 February 2023 that Growatt inaugurated the first phase of the Haiphong plant for solar inverters, storage inverters and batteries, with a planned capac
+- PromptQuorum found no source that names the factory for NOAH 2000, NEXA 2000, AURA 5000 or NEO units. The country marking on a given unit or its packaging shows where it was made; PromptQuorum has not inspected any unit.
+- For buyers in Germany, Growatt\'s German legal notice (read on 23 December 2026) names Growatt New Energy GmbH, Max-Planck-Straße 36, 61381 Friedrichsdorf, registered at the Frankfurt am Main court as HRB 91574. Growatt\'s history page says a subsidiary in the Netherlands, set up in 2018, serves as 
+- NEO, NOAH, NEXA and AURA dates as stated by Growatt and pv magazine, read on 23 December 2026.
+- Timeline of Growatt balcony products from 2011 to 2026: NEO, NOAH, NEXA and AURA
+- Growatt\'s history page (read on 23 December 2026) lists its first microinverter, the NEO 2000M-X, under 2023, the NEXA 2000 "all-in-one balcony solar storage system" under 2024 and the AURA 5000 balcony storage product under 2025. It already lists a residential storage solution in 2015.
+- Press coverage gives different dates. pv magazine reported the NOAH 2000 battery together with the NEO 800TL-X microinverter on 1 April 2024, the NEXA 2000 on 11 March 2025 and the AURA 5000 on 3 February 2026. A Growatt press release of 19 May 2025 presents the NEXA 2000 at Intersolar Europe 2025.
+- Capacities as listed on Growatt\'s English product pages, read on 23 December 2026.
+- Chart of Growatt balcony storage capacities: NOAH 2000, NEXA 2000 and AURA 5000
+- According to Growatt\'s product pages (read on 23 December 2026), the balcony range has three storage systems and a microinverter line. The table shows figures as listed on those pages; PromptQuorum did not test any of the products.
+- Growatt\'s NEO 600-1000M-X page lists two MPP trackers, an IP67 protection degree and "Maximum efficiency 97.3%". Its NOAH 2000 page says the system "uses the NEO microinverter" and is compatible with H4 connectors; pv magazine reported on 1 April 2024 that the launch pairing was the NEO 800TL-X.
+- 2,048 Wh; up to 8,192 Wh (4 units)
+- 5 kWh; 20 kWh with 4 units
+- Home Assistant and Local Control
+- According to its README, the community noah-mqtt project reads NOAH 2000 data through Growatt\'s web and app APIs and needs Growatt account credentials (Apache-2.0 licence). The README also says Growatt "has implemented IP blocking measures that significantly impact access to these App APIs".
+- HelioBridge\'s README describes a local MQTT server for Growatt balcony storage that runs in place of the vendor cloud. Its author says it was developed against a NEXA 2000, that NOAH 2000 support comes from third-party register tables and was never run on hardware, that it is a personal project not
+- Modbus-over-TCP guides for Home Assistant that PromptQuorum found cover other Growatt inverters through RS485 adapters, not the NOAH 2000. PromptQuorum tested none of these projects and does not know whether Growatt supports such use.
+- Grid-rule documents listed on Growatt\'s English product pages; PromptQuorum did not open them. Read on 23 December 2026.
+- Overview of grid-rule documents listed on Growatt product pages for Germany, Spain, Italy and France
+- Growatt\'s website (read on 23 December 2026) states systems installed in "190+" countries. KrAsia reports a 2025 revenue split of 32.4% Europe and 25.6% Americas, of which the US was 15.8%; these figures cover all products, not balcony kits.
+- Growatt\'s NEXA 2000 and AURA 5000 pages list download documents titled for VDE-AR-N 4105 (Germany) and EN 50549, and the AURA 5000 page also for C10 (France). The NEO 600-1000M-X page lists files named for Spanish (UNE 217002, NTS), Italian (CEI 0-21) and French (C10/C11) rules. PromptQuorum did no
+- Korea: kidd.co.kr (9 June 2026) quotes Growatt Korea saying it plans to supply solar and ESS products in stages after certification and regulatory steps, and lists AURA 5000 among residential products shown at SNEC 2026. PromptQuorum found no Korean retail listing for Growatt balcony products.
+- Japan: in a press release carried by pv magazine on 13 March 2024, Growatt says it showed battery-ready inverters, an APX battery, off-grid inverters and portable power stations at Smart Energy Week 2024 in Tokyo; balcony products are not in that list.
+- US: PromptQuorum found no UL 3700 statement for NEO, NOAH, NEXA or AURA on the Growatt pages read.
+- China\'s Ministry of Finance announced on 9 January 2026 that export VAT rebates for PV products end on 1 April 2026, and that the rebate for battery products falls from 9% to 6% from 1 April to 31 December 2026 and ends on 1 January 2027 (as reported by PV Tech). The reports PromptQuorum read do no
+- PromptQuorum\'s grouping of the balcony solar supply chain; Growatt describes itself as a distributed energy solution provider.
+- Diagram of the balcony solar supply chain: panel makers, inverter and battery electronics, kit sellers
+- PromptQuorum splits the balcony solar supply chain into three layers: panel makers, inverter and battery electronics makers, and kit sellers that package both. Growatt\'s website (read on 23 December 2026) describes the company as a "Global Leading Distributed Energy Solution Provider"; its balcony 
+- Hoymiles, Deye, APsystems, Enphase and GoodWe are also often grouped in that layer, while Anker SOLIX, EcoFlow and Zendure sell finished kits under their own brands. This grouping is an editorial simplification, not a finding from the sources below, and several of these companies sell in more than o
+- Growatt\'s own claim (S&P Global, 2024) and the Frost & Sullivan figure in its prospectus coverage (2025) measure different things.
+- Two ranking claims shown separately: S&P Global 2024 residential inverters and Frost & Sullivan 2025 storage inverters
+- According to a Growatt press release of 23 July 2025 (pv magazine, read on 23 December 2026), S&P Global Commodity Insights\' 2024 PV Inverter Market Tracker ranks Growatt as the global No.1 residential PV inverter supplier, top 3 for hybrid inverters and top 5 for commercial PV inverters. EnergyTre
+- According to Growatt\'s history page (read on 23 December 2026), Growatt was founded in 2011 and has its headquarters in Shenzhen, China. Its website lists PV inverters, energy storage, EV charging and energy management; the balcony range is the NEO microinverters and the NOAH, NEXA and AURA storage
+- Which country are Growatt inverters made in?
+- According to KrAsia (7 July 2026), Growatt\'s prospectus names Huizhou, Guangdong, China, as the main production base and a factory in Haiphong, Vietnam. PromptQuorum found no source naming the factory for NOAH, NEXA or AURA units; the marking on a unit shows its country, and PromptQuorum has not in
+- Which country is Growatt from?
+- According to Growatt\'s history page (read on 23 December 2026), the company has its headquarters in Shenzhen, China. In Germany, its legal notice names Growatt New Energy GmbH in Friedrichsdorf, and the history page says a Netherlands subsidiary serves as European headquarters.
+- Who owns Growatt, and is it listed?
+- According to KrAsia (7 July 2026), Growatt is not listed and filed for a Hong Kong IPO for the third time on 16 June 2026. KrAsia also reports IDG-linked holders at about 10.42% after a November 2025 transfer and HongShan (Sequoia China) exiting in January 2021. PromptQuorum read no report of a list
+- According to Growatt\'s history page (read on 23 December 2026), the company was founded in 2011 and lists inverter launches from 2012 and a residential storage solution in 2015; it lists its first microinverter in 2023. On that account the balcony products extend an existing inverter business.
+- What are NEO, NOAH, NEXA and AURA?
+- According to Growatt\'s product pages (read on 23 December 2026), NEO is a microinverter line, NOAH 2000 is DC-coupled storage that uses a NEO microinverter, NEXA 2000 is an all-in-one storage system with four MPPT inputs and AURA 5000 is a plug-in AC-coupled battery. PromptQuorum did not test them.
+- What capacities does Growatt balcony storage list?
+- According to Growatt\'s product pages (read on 23 December 2026), NOAH 2000 has 2,048 Wh and up to 8,192 Wh with four batteries, NEXA 2000 is listed at 2 kWh and up to 8 kWh, and AURA 5000 at 5 kWh. PromptQuorum did not measure any capacity.
+- Which markets does Growatt document?
+- According to Growatt (read on 23 December 2026), systems are installed in 190+ countries. Its English product pages list grid-rule documents such as VDE-AR-N 4105 and EN 50549, which PromptQuorum did not open. Korean trade press (9 June 2026) quotes Growatt Korea planning staged supply after certifi
+- KrAsia reports that the US made up 15.8% of Growatt\'s 2025 revenue across all products. PromptQuorum found no UL 3700 statement for NEO, NOAH, NEXA or AURA on the Growatt pages read on 23 December 2026; that is not evidence either way.
+- According to a Growatt press release of 23 July 2025, S&P Global Commodity Insights\' tracker ranks it the global No.1 residential PV inverter supplier for 2024. EnergyTrend (18 June 2026) reports Frost & Sullivan data in the prospectus placing it third among residential storage inverter suppliers f
+- The NOAH 2000 and NEXA 2000 pages read on 23 December 2026 state no local interface. Community projects exist: noah-mqtt uses Growatt\'s cloud APIs with account credentials (per its README), and HelioBridge describes a local route with stated limits. PromptQuorum tested neither.
+- How does Growatt differ from Anker, EcoFlow and Zendure?
+- PromptQuorum groups Growatt with inverter and battery electronics makers and Anker SOLIX, EcoFlow and Zendure with finished-kit sellers. This is an editorial simplification, and several of these companies sell in more than one layer.
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — founding, headquarters, plants, product dates (read on 23 December 2026)
+- [Growatt: Products](https://en.growatt.com/products) — product list (read on 23 December 2026)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage), [NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage), [AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery), [NEO 600-1000M-X](https://en.growatt.com/products/neo-600-
+- [Growatt Germany: legal notice](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH (read on 23 December 2026)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 7 July 2026
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 18 June 2026
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 20 February 2023
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 1 April 2024
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 11 March 2025
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 3 February 2026
+- [pv magazine: Growatt press release on NEXA 2000 at Intersolar Europe 2025](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 19 May 2025
+- [pv magazine: Growatt press release on the 2024 residential inverter ranking](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 23 July 2025
+- [pv magazine: Growatt press release on Smart Energy Week 2024 in Japan](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 13 March 2024
+- [kidd.co.kr: Growatt at SNEC 2026 (Korean)](https://kidd.co.kr/news/246270) — 9 June 2026
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — announcement of 9 January 2026
+- [noah-mqtt README](https://github.com/mtrossbach/noah-mqtt) and [HelioBridge README](https://github.com/longsleep/heliobridge) — community projects (read on 23 December 2026)
+- Growatt: Herkunft, Produktion, Eigentümer und Balkonprodukte
+- Woher kommt Growatt? Herkunft und Unternehmensprofil
+- Woher kommt Growatt? Profil nach Angaben von Growatt und Presse: Sitz Shenzhen, Werke in Huizhou und Haiphong, Börsenantrag 2026, Balkonspeicher.
+- Leser, die wissen möchten, woher Growatt kommt und wer dahinter steht, unabhängig von Kaufvergleichs-Interesse
+- Nach Growatts Geschichtsseite und Presseberichten, alle gelesen am 23. Dezember 2026, ist Growatt ein 2011 gegründeter Hersteller von Solarwechselrichtern und Energiespeichern mit Hauptsitz in Shenzhen, China, und Werken in Huizhou, China, und Haiphong, Vietnam. Das Unternehmen ist nicht börsennotie
+- **Laut Growatts Website und KrAsia (gelesen am 23. Dezember 2026) ist Growatt ein 2011 gegründeter Wechselrichterhersteller mit Hauptsitz in Shenzhen und Werken in Huizhou und Haiphong. Das Unternehmen ist nicht börsennotiert; am 16. Juni 2026 beantragte es einen Hongkonger Börsengang. PromptQuorum 
+- Laut Growatts Geschichtsseite (gelesen am 23. Dezember 2026) wurde Growatt 2011 gegründet und richtete seinen Hauptsitz in Shenzhen, China, ein. KrAsia führt eine Vorgängergesellschaft auf Mai 2010 zurück; die Quellen nennen also unterschiedliche Gründungsjahre.
+- KrAsia (7. Juli 2026) und EnergyTrend (18. Juni 2026) nennen Huizhou in Guangdong als wichtigsten Produktionsstandort und ein Werk in Vietnam als Auslandsstandort. PromptQuorum fand keine Quelle, die das Werk für NOAH-, NEXA- oder AURA-Geräte nennt.
+- Laut KrAsia ist Growatt nicht börsennotiert: Der dritte Börsenantrag in Hongkong datiert vom 16. Juni 2026. KrAsia nennt außerdem IDG-nahe Anteilseigner mit rund 10,42 % nach einer Übertragung im November 2025 und den Ausstieg von HongShan (Sequoia China) im Januar 2021. PromptQuorum hat die Unterla
+- Growatts Produktseiten führen NOAH 2000 (2.048 Wh, bis 8.192 Wh), NEXA 2000 (2 kWh, bis 8 kWh) und AURA 5000 (5 kWh) als Balkonspeicher sowie NEO-Mikrowechselrichter auf. PromptQuorum hat sie nicht getestet.
+- Growatts englische Produktseiten listen Download-Dokumente zu Netzregeln wie VDE-AR-N 4105 und EN 50549 auf; PromptQuorum hat sie nicht geöffnet. PromptQuorum fand keine UL-3700-Angabe zu diesen Produkten.
+- Die Community-Brücke noah-mqtt liest NOAH-2000-Daten über Growatts Cloud-APIs und benötigt Growatt-Zugangsdaten (laut README); das README von HelioBridge beschreibt einen lokalen MQTT-Weg für NEXA 2000 und NOAH 2000 mit genannten Einschränkungen. PromptQuorum hat keines von beiden getestet.
+- Gegründet 2011; Hauptsitz Shenzhen; Werke in Huizhou und Haiphong; nicht börsennotiert. Quellen: Growatt, KrAsia, PV Tech, gelesen am 23. Dezember 2026.
+- Diagramm zu Growatt: gegründet 2011, Hauptsitz Shenzhen, Werke in Huizhou und Haiphong, nicht börsennotiert
+- Laut Growatts Geschichtsseite (gelesen am 23. Dezember 2026) „kamen“ Branchenpioniere unter Leitung von David Ding „2011 zusammen und gründeten Growatt“ und richteten den Hauptsitz in Shenzhen ein. KrAsia (7. Juli 2026) führt eine Vorgängergesellschaft auf Mai 2010 zurück.
+- Growatts Website beschreibt das Geschäft mit PV-Wechselrichtern, Energiespeichern, E-Auto-Laden und Energiemanagement. Laut KrAsia, das sich auf den Börsenprospekt beruft, machten Energiespeichersysteme 63,4 % und PV-Wechselrichter 29,8 % des Umsatzes 2025 aus.
+- Growatt ist nicht börsennotiert. EnergyTrend (18. Juni 2026) berichtet, der Antrag vom 16. Juni 2026 sei der dritte Anlauf in Hongkong nach Anträgen am 24. Juni 2022 und 20. März 2023, die beide nicht zu einer Notierung führten. PromptQuorum fand bis zum 23. Dezember 2026 keinen Bericht über eine No
+- Laut Growatt und KrAsia ist Growatt ein 2011 gegründeter Wechselrichterhersteller mit Hauptsitz in Shenzhen, Werken in Huizhou und Haiphong und einem dritten Börsenantrag in Hongkong vom 16. Juni 2026.
+- Laut Growatts Geschichtsseite ist Growatt ein Wechselrichter- und Speicherunternehmen mit Hauptsitz in Shenzhen, China; NEO, NOAH, NEXA und AURA sind die Balkonprodukte, nicht der Ausgangspunkt.
+- Laut KrAsia (7. Juli 2026) nennt Growatts Prospekt zwei Fertigungsstandorte: Huizhou in Guangdong, China, als Hauptstandort und ein Auslandswerk in Haiphong, Vietnam, das nach KrAsia vor allem PV-Wechselrichter fertigt. Auch EnergyTrend (18. Juni 2026) nennt einen Standort in Huizhou und ein Werk in
+- Growatts Geschichtsseite (gelesen am 23. Dezember 2026) sagt, das moderne Werk in Huizhou habe 2021 die Produktion aufgenommen. PV Tech berichtete am 20. Februar 2023, Growatt habe die erste Ausbaustufe des Werks in Haiphong für Solarwechselrichter, Speicherwechselrichter und Batterien eröffnet; gep
+- PromptQuorum fand keine Quelle, die das Werk für NOAH 2000, NEXA 2000, AURA 5000 oder NEO-Geräte nennt. Die Herkunftsangabe auf einem Gerät oder seiner Verpackung zeigt, wo es gefertigt wurde; PromptQuorum hat kein Gerät geprüft.
+- Für Käufer in Deutschland nennt Growatts deutsches Impressum (gelesen am 23. Dezember 2026) die Growatt New Energy GmbH, Max-Planck-Straße 36, 61381 Friedrichsdorf, eingetragen beim Amtsgericht Frankfurt am Main unter HRB 91574. Growatts Geschichtsseite sagt, eine 2018 gegründete Tochtergesellschaft
+- Zeitleiste der Balkonprodukte
+- Daten zu NEO, NOAH, NEXA und AURA laut Growatt und pv magazine, gelesen am 23. Dezember 2026.
+- Zeitleiste der Growatt-Balkonprodukte von 2011 bis 2026: NEO, NOAH, NEXA und AURA
+- Growatts Geschichtsseite (gelesen am 23. Dezember 2026) nennt den ersten Mikrowechselrichter, den NEO 2000M-X, unter 2023, das „All-in-one-Balkonspeichersystem“ NEXA 2000 unter 2024 und das Balkonspeicherprodukt AURA 5000 unter 2025. Eine Speicherlösung für Privathaushalte führt sie bereits 2015 auf
+- Die Presse nennt andere Daten. pv magazine berichtete über die NOAH-2000-Batterie zusammen mit dem Mikrowechselrichter NEO 800TL-X am 1. April 2024, über den NEXA 2000 am 11. März 2025 und über den AURA 5000 am 3. Februar 2026. Eine Growatt-Pressemitteilung vom 19. Mai 2025 stellt den NEXA 2000 auf 
+- Balkonspeicher im Überblick
+- Kapazitäten laut Growatts englischen Produktseiten, gelesen am 23. Dezember 2026.
+- Diagramm der Growatt-Balkonspeicher-Kapazitäten: NOAH 2000, NEXA 2000 und AURA 5000
+- Laut Growatts Produktseiten (gelesen am 23. Dezember 2026) umfasst das Balkonangebot drei Speichersysteme und eine Mikrowechselrichter-Linie. Die Tabelle zeigt die Angaben dieser Seiten; PromptQuorum hat keines der Produkte getestet.
+- Growatts Seite zum NEO 600-1000M-X nennt zwei MPP-Tracker, Schutzart IP67 und „Maximum efficiency 97.3%“. Die NOAH-2000-Seite sagt, das System „uses the NEO microinverter“ und sei mit H4-Steckern kompatibel; pv magazine berichtete am 1. April 2024, zum Start sei der NEO 800TL-X als Partner genannt w
+- 2.048 Wh; bis 8.192 Wh (4 Einheiten)
+- 5 kWh; 20 kWh mit 4 Einheiten
+- AC-gekoppelt, 2.300 W Eingang
+- Home Assistant und lokale Steuerung
+- Laut README liest das Community-Projekt noah-mqtt NOAH-2000-Daten über Growatts Web- und App-APIs und benötigt Growatt-Zugangsdaten (Apache-2.0-Lizenz). Das README sagt außerdem, Growatt habe Maßnahmen zur IP-Sperrung eingeführt, die den Zugriff auf diese App-APIs erheblich beeinträchtigen.
+- Das README von HelioBridge beschreibt einen lokalen MQTT-Server für Growatt-Balkonspeicher, der anstelle der Hersteller-Cloud läuft. Der Autor sagt, er sei anhand eines NEXA 2000 entwickelt worden, die NOAH-2000-Unterstützung beruhe auf Registertabellen Dritter und sei nie an Hardware ausgeführt wor
+- Modbus-über-TCP-Anleitungen für Home Assistant, die PromptQuorum fand, betreffen andere Growatt-Wechselrichter über RS485-Adapter, nicht den NOAH 2000. PromptQuorum hat keines dieser Projekte getestet und weiß nicht, ob Growatt eine solche Nutzung unterstützt.
+- Auf Growatts englischen Produktseiten gelistete Dokumente zu Netzregeln; PromptQuorum hat sie nicht geöffnet. Gelesen am 23. Dezember 2026.
+- Übersicht der auf Growatt-Produktseiten gelisteten Netzregel-Dokumente für Deutschland, Spanien, Italien und Frankreich
+- Growatts Website (gelesen am 23. Dezember 2026) nennt Systeme in „190+“ Ländern. KrAsia berichtet für 2025 eine Umsatzverteilung von 32,4 % Europa und 25,6 % Amerika, davon 15,8 % USA; diese Zahlen gelten für alle Produkte, nicht für Balkonsets.
+- Growatts Seiten zu NEXA 2000 und AURA 5000 listen Download-Dokumente mit Titeln zu VDE-AR-N 4105 (Deutschland) und EN 50549, die AURA-5000-Seite zusätzlich zu C10 (Frankreich). Die Seite zum NEO 600-1000M-X listet Dateien mit Namen zu spanischen (UNE 217002, NTS), italienischen (CEI 0-21) und franzö
+- Korea: kidd.co.kr (9. Juni 2026) zitiert Growatt Korea, das Unternehmen wolle Solar- und ESS-Produkte nach Zertifizierung und regulatorischen Schritten schrittweise liefern, und nennt den AURA 5000 unter den auf der SNEC 2026 gezeigten Wohnprodukten. PromptQuorum fand kein koreanisches Händlerangebo
+- Japan: In einer von pv magazine am 13. März 2024 verbreiteten Pressemitteilung sagt Growatt, es habe auf der Smart Energy Week 2024 in Tokio batteriefähige Wechselrichter, eine APX-Batterie, Inselwechselrichter und tragbare Powerstations gezeigt; Balkonprodukte stehen nicht in dieser Liste.
+- USA: PromptQuorum fand auf den gelesenen Growatt-Seiten keine UL-3700-Angabe zu NEO, NOAH, NEXA oder AURA.
+- Chinas Finanzministerium gab am 9. Januar 2026 bekannt, dass die Exportmehrwertsteuer-Erstattung für PV-Produkte am 1. April 2026 endet und die Erstattung für Batterieprodukte vom 1. April bis 31. Dezember 2026 von 9 % auf 6 % sinkt und am 1. Januar 2027 endet (laut PV Tech). Die von PromptQuorum ge
+- PromptQuorums Einteilung der Lieferkette für Balkonkraftwerke; Growatt beschreibt sich selbst als Anbieter dezentraler Energielösungen.
+- Diagramm der Lieferkette für Balkonkraftwerke: Panelhersteller, Wechselrichter- und Batterieelektronik, Set-Anbieter
+- PromptQuorum teilt die Lieferkette für Balkonkraftwerke in drei Ebenen: Panelhersteller, Hersteller von Wechselrichter- und Batterieelektronik und Set-Anbieter, die beides bündeln. Growatts Website (gelesen am 23. Dezember 2026) beschreibt das Unternehmen als „Global Leading Distributed Energy Solut
+- Hoymiles, Deye, APsystems, Enphase und GoodWe werden oft ebenfalls dieser Ebene zugeordnet, während Anker SOLIX, EcoFlow und Zendure fertige Sets unter eigener Marke verkaufen. Diese Einteilung ist eine redaktionelle Vereinfachung und kein Ergebnis der unten genannten Quellen; mehrere dieser Unterne
+- Growatts eigene Angabe (S&P Global, 2024) und die Zahl von Frost & Sullivan aus der Prospekt-Berichterstattung (2025) messen Unterschiedliches.
+- Zwei Ranking-Angaben getrennt dargestellt: S&P Global 2024 Wechselrichter für Privathaushalte und Frost & Sullivan 2025 Speicherwechselrichter
+- Laut einer Growatt-Pressemitteilung vom 23. Juli 2025 (pv magazine, gelesen am 23. Dezember 2026) führt der 2024 PV Inverter Market Tracker von S&P Global Commodity Insights Growatt als weltweit größten Anbieter von PV-Wechselrichtern für Privathaushalte (Platz 1), unter den Top 3 bei Hybridwechselr
+- Laut Growatts Geschichtsseite (gelesen am 23. Dezember 2026) wurde Growatt 2011 gegründet und hat den Hauptsitz in Shenzhen, China. Die Website nennt PV-Wechselrichter, Energiespeicher, E-Auto-Laden und Energiemanagement; die Balkonprodukte sind die NEO-Mikrowechselrichter und die Speichersysteme NO
+- Wo wird Growatt produziert?
+- Laut KrAsia (7. Juli 2026) nennt Growatts Prospekt Huizhou in Guangdong, China, als Hauptproduktionsstandort sowie ein Werk in Haiphong, Vietnam. PromptQuorum fand keine Quelle, die das Werk für NOAH-, NEXA- oder AURA-Geräte nennt; die Herkunftsangabe auf dem Gerät zeigt das Land, und PromptQuorum h
+- Aus welchem Land kommt Growatt?
+- Laut Growatts Geschichtsseite (gelesen am 23. Dezember 2026) hat das Unternehmen seinen Hauptsitz in Shenzhen, China. In Deutschland nennt das Impressum die Growatt New Energy GmbH in Friedrichsdorf, und die Geschichtsseite sagt, eine Tochtergesellschaft in den Niederlanden diene als Europazentrale.
+- Wem gehört Growatt, und ist das Unternehmen börsennotiert?
+- Laut KrAsia (7. Juli 2026) ist Growatt nicht börsennotiert und beantragte am 16. Juni 2026 zum dritten Mal einen Börsengang in Hongkong. KrAsia nennt außerdem IDG-nahe Anteilseigner mit rund 10,42 % nach einer Übertragung im November 2025 und den Ausstieg von HongShan (Sequoia China) im Januar 2021.
+- Laut Growatts Geschichtsseite (gelesen am 23. Dezember 2026) wurde das Unternehmen 2011 gegründet und nennt Wechselrichter-Markteinführungen ab 2012 und eine Speicherlösung für Privathaushalte 2015; den ersten Mikrowechselrichter führt es 2023 auf. Danach erweitern die Balkonprodukte ein bestehendes
+- Was sind NEO, NOAH, NEXA und AURA?
+- Laut Growatts Produktseiten (gelesen am 23. Dezember 2026) ist NEO eine Mikrowechselrichter-Linie, NOAH 2000 ein DC-gekoppelter Speicher mit NEO-Mikrowechselrichter, NEXA 2000 ein All-in-one-Speichersystem mit vier MPPT-Eingängen und AURA 5000 eine AC-gekoppelte Plug-in-Batterie. PromptQuorum hat si
+- Welche Kapazitäten nennt Growatt für Balkonspeicher?
+- Laut Growatts Produktseiten (gelesen am 23. Dezember 2026) hat der NOAH 2000 2.048 Wh und mit vier Batterien bis zu 8.192 Wh, der NEXA 2000 wird mit 2 kWh und bis zu 8 kWh geführt, der AURA 5000 mit 5 kWh. PromptQuorum hat keine Kapazität gemessen.
+- Welche Märkte dokumentiert Growatt?
+- Laut Growatt (gelesen am 23. Dezember 2026) sind Systeme in 190+ Ländern installiert. Die englischen Produktseiten listen Dokumente zu Netzregeln wie VDE-AR-N 4105 und EN 50549, die PromptQuorum nicht geöffnet hat. Die koreanische Fachpresse (9. Juni 2026) zitiert Growatt Korea mit dem Plan einer sc
+- KrAsia berichtet, dass die USA 15,8 % des Growatt-Umsatzes 2025 über alle Produkte ausmachten. PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Growatt-Seiten keine UL-3700-Angabe zu NEO, NOAH, NEXA oder AURA; das ist weder ein Beleg dafür noch dagegen.
+- Wie wird Growatt unter den Wechselrichtermarken für Privathaushalte eingestuft?
+- Laut einer Growatt-Pressemitteilung vom 23. Juli 2025 führt der Tracker von S&P Global Commodity Insights Growatt für 2024 als weltweit größten Anbieter von PV-Wechselrichtern für Privathaushalte. EnergyTrend (18. Juni 2026) berichtet, Daten von Frost & Sullivan im Prospekt sähen Growatt 2025 auf Pl
+- Unterstützt Growatt lokale Steuerung in Home Assistant?
+- Die am 23. Dezember 2026 gelesenen Seiten zu NOAH 2000 und NEXA 2000 nennen keine lokale Schnittstelle. Es gibt Community-Projekte: noah-mqtt nutzt Growatts Cloud-APIs mit Zugangsdaten (laut README), und HelioBridge beschreibt einen lokalen Weg mit genannten Einschränkungen. PromptQuorum hat keines 
+- Wie unterscheidet sich Growatt von Anker, EcoFlow und Zendure?
+- PromptQuorum ordnet Growatt den Herstellern von Wechselrichter- und Batterieelektronik zu und Anker SOLIX, EcoFlow und Zendure den Anbietern fertiger Sets. Das ist eine redaktionelle Vereinfachung; mehrere dieser Unternehmen sind in mehr als einer Ebene tätig.
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — Gründung, Hauptsitz, Werke, Produktdaten (gelesen am 23. Dezember 2026)
+- [Growatt: Products](https://en.growatt.com/products) — Produktliste (gelesen am 23. Dezember 2026)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage), [NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage), [AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery), [NEO 600-1000M-X](https://en.growatt.com/products/neo-600-
+- [Growatt Deutschland: Impressum](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH (gelesen am 23. Dezember 2026)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 7. Juli 2026
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 18. Juni 2026
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 20. Februar 2023
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 1. April 2024
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 11. März 2025
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 3. Februar 2026
+- [pv magazine: Growatt-Pressemitteilung zum NEXA 2000 auf der Intersolar Europe 2025](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 19. Mai 2025
+- [pv magazine: Growatt-Pressemitteilung zum Ranking 2024 bei Wechselrichtern für Privathaushalte](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 23. Juli 2025
+- [pv magazine: Growatt-Pressemitteilung zur Smart Energy Week 2024 in Japan](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 13. März 2024
+- [kidd.co.kr: Growatt auf der SNEC 2026 (koreanisch)](https://kidd.co.kr/news/246270) — 9. Juni 2026
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — Ankündigung vom 9. Januar 2026
+- [noah-mqtt-README](https://github.com/mtrossbach/noah-mqtt) und [HelioBridge-README](https://github.com/longsleep/heliobridge) — Community-Projekte (gelesen am 23. Dezember 2026)
+- Growatt : origine, production, actionnariat et gamme balcon
+- D\'où vient Growatt ? Origine et profil de l\'entreprise
+- D\'où vient Growatt ? Profil d\'après Growatt et la presse : siège à Shenzhen, usines à Huizhou et Haiphong, dépôt boursier 2026, stockage pour balcon.
+- Lecteurs qui cherchent d\'où vient Growatt et qui se trouve derrière, indépendamment d\'une intention d\'achat comparatif
+- D\'après la page d\'histoire de Growatt et la presse, toutes lues le 23 décembre 2026, Growatt est un fabricant d\'onduleurs solaires et de stockage d\'énergie fondé en 2011, dont le siège est à Shenzhen, en Chine, avec des usines à Huizhou, en Chine, et à Haiphong, au Vietnam. L\'entreprise n\'est 
+- **Selon Growatt et KrAsia (lus le 23 décembre 2026), Growatt est un fabricant d\'onduleurs fondé en 2011, basé à Shenzhen, avec des usines à Huizhou et Haiphong. Non cotée, elle a demandé sa cotation à Hong Kong le 16 juin 2026. PromptQuorum n\'a pas testé ses produits.**
+- Growatt : les points clés
+- D\'après la page d\'histoire de Growatt (lue le 23 décembre 2026), Growatt a été fondée en 2011 et a établi son siège à Shenzhen, en Chine. KrAsia fait remonter une société prédécesseure à mai 2010 ; les sources divergent donc sur l\'année de fondation.
+- KrAsia (7 juillet 2026) et EnergyTrend (18 juin 2026) citent Huizhou, dans le Guangdong, comme principal site de production et une usine au Vietnam comme site à l\'étranger. PromptQuorum n\'a trouvé aucune source indiquant l\'usine des appareils NOAH, NEXA ou AURA.
+- D\'après KrAsia, Growatt n\'est pas cotée : son troisième dépôt à Hong Kong date du 16 juin 2026. KrAsia mentionne aussi des détenteurs liés à IDG à environ 10,42 % après un transfert de novembre 2025 et la sortie de HongShan (Sequoia China) en janvier 2021. PromptQuorum n\'a pas ouvert les dossiers
+- Les pages produits de Growatt présentent NOAH 2000 (2 048 Wh, jusqu\'à 8 192 Wh), NEXA 2000 (2 kWh, jusqu\'à 8 kWh) et AURA 5000 (5 kWh) comme stockage pour balcon, ainsi que des micro-onduleurs NEO. PromptQuorum ne les a pas testés.
+- Les pages produits anglaises de Growatt listent des documents à télécharger pour des règles de raccordement comme VDE-AR-N 4105 et EN 50549 ; PromptQuorum ne les a pas ouverts. PromptQuorum n\'a trouvé aucune mention UL 3700 pour ces produits.
+- Le pont communautaire noah-mqtt lit les données du NOAH 2000 via les API cloud de Growatt et exige des identifiants Growatt (d\'après son README) ; le README de HelioBridge décrit une voie MQTT locale pour NEXA 2000 et NOAH 2000, avec des limites indiquées. PromptQuorum n\'a testé ni l\'un ni l\'aut
+- Fondée en 2011 ; siège à Shenzhen ; usines à Huizhou et Haiphong ; non cotée. Sources : Growatt, KrAsia, PV Tech, lues le 23 décembre 2026.
+- Schéma sur Growatt : fondée en 2011, siège à Shenzhen, usines à Huizhou et Haiphong, non cotée
+- D\'après la page d\'histoire de Growatt (lue le 23 décembre 2026), un groupe de pionniers du secteur dirigé par David Ding « s\'est réuni en 2011 et a fondé Growatt » et a établi le siège à Shenzhen. KrAsia (7 juillet 2026) fait remonter une société prédécesseure à mai 2010.
+- Le site de Growatt décrit son activité comme des onduleurs PV, du stockage d\'énergie, de la recharge de véhicules électriques et de la gestion de l\'énergie. KrAsia, qui cite le prospectus d\'introduction, indique que les systèmes de stockage représentaient 63,4 % et les onduleurs PV 29,8 % du chif
+- Growatt n\'est pas cotée. EnergyTrend (18 juin 2026) indique que le dépôt du 16 juin 2026 est sa troisième tentative à Hong Kong, après des dépôts le 24 juin 2022 et le 20 mars 2023, dont aucun n\'a abouti à une cotation. PromptQuorum n\'a trouvé aucun rapport de cotation au 23 décembre 2026.
+- D\'après Growatt et KrAsia, Growatt est un fabricant d\'onduleurs fondé en 2011, dont le siège est à Shenzhen, avec des usines à Huizhou et Haiphong et un troisième dépôt boursier à Hong Kong daté du 16 juin 2026.
+- D\'après la page d\'histoire de Growatt, Growatt est une entreprise d\'onduleurs et de stockage dont le siège est à Shenzhen, en Chine ; NEO, NOAH, NEXA et AURA sont ses produits pour balcon, et non son point de départ.
+- D\'après KrAsia (7 juillet 2026), le prospectus de Growatt cite deux sites de fabrication : Huizhou, dans le Guangdong, en Chine, décrit comme le site principal, et une usine à l\'étranger à Haiphong, au Vietnam, qui produit surtout des onduleurs PV selon KrAsia. EnergyTrend (18 juin 2026) cite auss
+- La page d\'histoire de Growatt (lue le 23 décembre 2026) indique que son usine moderne de Huizhou a commencé la production en 2021. PV Tech a rapporté le 20 février 2023 que Growatt avait inauguré la première phase de l\'usine de Haiphong pour onduleurs solaires, onduleurs de stockage et batteries, 
+- PromptQuorum n\'a trouvé aucune source indiquant l\'usine des appareils NOAH 2000, NEXA 2000, AURA 5000 ou NEO. Le marquage du pays sur un appareil ou son emballage indique où il a été fabriqué ; PromptQuorum n\'a inspecté aucun appareil.
+- Pour les acheteurs en Allemagne, les mentions légales allemandes de Growatt (lues le 23 décembre 2026) citent Growatt New Energy GmbH, Max-Planck-Straße 36, 61381 Friedrichsdorf, inscrite au tribunal de Francfort-sur-le-Main sous le numéro HRB 91574. La page d\'histoire de Growatt indique qu\'une fi
+- Chronologie des produits pour balcon
+- Dates de NEO, NOAH, NEXA et AURA selon Growatt et pv magazine, lues le 23 décembre 2026.
+- Chronologie des produits balcon de Growatt de 2011 à 2026 : NEO, NOAH, NEXA et AURA
+- La page d\'histoire de Growatt (lue le 23 décembre 2026) place son premier micro-onduleur, le NEO 2000M-X, en 2023, le NEXA 2000 « système de stockage solaire tout-en-un pour balcon » en 2024 et le produit de stockage pour balcon AURA 5000 en 2025. Elle mentionne déjà une solution de stockage réside
+- La presse donne d\'autres dates. pv magazine a rapporté la batterie NOAH 2000 avec le micro-onduleur NEO 800TL-X le 1er avril 2024, le NEXA 2000 le 11 mars 2025 et l\'AURA 5000 le 3 février 2026. Un communiqué de Growatt du 19 mai 2025 présente le NEXA 2000 à Intersolar Europe 2025.
+- Gamme de stockage pour balcon
+- Capacités d\'après les pages produits anglaises de Growatt, lues le 23 décembre 2026.
+- Graphique des capacités de stockage balcon de Growatt : NOAH 2000, NEXA 2000 et AURA 5000
+- D\'après les pages produits de Growatt (lues le 23 décembre 2026), la gamme pour balcon comprend trois systèmes de stockage et une ligne de micro-onduleurs. Le tableau reprend les chiffres de ces pages ; PromptQuorum n\'a testé aucun de ces produits.
+- La page du NEO 600-1000M-X indique deux traqueurs MPP, un indice de protection IP67 et « Maximum efficiency 97.3% ». La page du NOAH 2000 précise que le système « uses the NEO microinverter » et qu\'il est compatible avec les connecteurs H4 ; pv magazine a rapporté le 1er avril 2024 que l\'associati
+- 2 048 Wh ; jusqu\'à 8 192 Wh (4 unités)
+- 5 kWh ; 20 kWh avec 4 unités
+- Couplage AC, 2 300 W en entrée
+- Home Assistant et contrôle local
+- D\'après son README, le projet communautaire noah-mqtt lit les données du NOAH 2000 via les API web et application de Growatt et exige des identifiants Growatt (licence Apache-2.0). Le README indique aussi que Growatt a mis en place des mesures de blocage d\'adresses IP qui perturbent fortement l\'a
+- Le README de HelioBridge décrit un serveur MQTT local pour le stockage balcon de Growatt, qui remplace le cloud du fabricant. Son auteur indique l\'avoir développé avec un NEXA 2000, que la prise en charge du NOAH 2000 provient de tables de registres de tiers et n\'a jamais tourné sur du matériel, q
+- Les guides Modbus sur TCP pour Home Assistant trouvés par PromptQuorum concernent d\'autres onduleurs Growatt via des adaptateurs RS485, pas le NOAH 2000. PromptQuorum n\'a testé aucun de ces projets et ignore si Growatt prend en charge un tel usage.
+- Documents sur les règles de raccordement listés sur les pages produits anglaises de Growatt ; PromptQuorum ne les a pas ouverts. Lues le 23 décembre 2026.
+- Aperçu des documents sur les règles de raccordement listés sur les pages produits Growatt pour l\'Allemagne, l\'Espagne, l\'Italie et la France
+- Le site de Growatt (lu le 23 décembre 2026) indique des systèmes installés dans « 190+ » pays. KrAsia rapporte pour 2025 une répartition du chiffre d\'affaires de 32,4 % pour l\'Europe et 25,6 % pour les Amériques, dont 15,8 % pour les États-Unis ; ces chiffres couvrent tous les produits, pas les ki
+- Les pages NEXA 2000 et AURA 5000 de Growatt listent des documents à télécharger intitulés VDE-AR-N 4105 (Allemagne) et EN 50549, et la page AURA 5000 aussi C10 (France). La page du NEO 600-1000M-X liste des fichiers nommés d\'après des règles espagnoles (UNE 217002, NTS), italiennes (CEI 0-21) et fr
+- Corée : kidd.co.kr (9 juin 2026) cite Growatt Korea, qui prévoit de fournir ses produits solaires et ESS par étapes après la certification et les démarches réglementaires, et place l\'AURA 5000 parmi les produits résidentiels présentés au SNEC 2026. PromptQuorum n\'a trouvé aucune offre de détaillan
+- Japon : dans un communiqué relayé par pv magazine le 13 mars 2024, Growatt indique avoir présenté à la Smart Energy Week 2024 de Tokyo des onduleurs compatibles batterie, une batterie APX, des onduleurs hors réseau et des stations d\'énergie portables ; les produits pour balcon ne figurent pas dans 
+- États-Unis : PromptQuorum n\'a trouvé aucune mention UL 3700 pour NEO, NOAH, NEXA ou AURA sur les pages Growatt lues.
+- Le ministère chinois des Finances a annoncé le 9 janvier 2026 que le remboursement de TVA à l\'exportation pour les produits PV prend fin le 1er avril 2026, et que celui des produits de batteries passe de 9 % à 6 % du 1er avril au 31 décembre 2026 puis s\'arrête le 1er janvier 2027 (d\'après PV Tech
+- Les règles de raccordement au réseau, de déclaration et de certification varient selon le pays, l\'État et le gestionnaire de réseau ; ce profil ne constitue pas un conseil juridique ou électrique. Renseignez-vous auprès de votre gestionnaire de réseau ou d\'un électricien qualifié.
+- Répartition de la chaîne d\'approvisionnement du solaire de balcon selon PromptQuorum ; Growatt se décrit comme fournisseur de solutions d\'énergie distribuée.
+- Schéma de la chaîne d\'approvisionnement du solaire de balcon : fabricants de panneaux, électronique d\'onduleurs et de batteries, vendeurs de kits
+- PromptQuorum répartit la chaîne d\'approvisionnement du solaire de balcon en trois couches : fabricants de panneaux, fabricants d\'électronique d\'onduleurs et de batteries, et vendeurs de kits qui assemblent les deux. Le site de Growatt (lu le 23 décembre 2026) décrit l\'entreprise comme « Global L
+- Hoymiles, Deye, APsystems, Enphase et GoodWe sont souvent rangés dans cette même couche, tandis qu\'Anker SOLIX, EcoFlow et Zendure vendent des kits complets sous leur propre marque. Ce regroupement est une simplification éditoriale, pas un constat tiré des sources ci-dessous, et plusieurs de ces en
+- L\'affirmation de Growatt (S&P Global, 2024) et le chiffre de Frost & Sullivan relayé avec le prospectus (2025) mesurent des choses différentes.
+- Deux classements présentés séparément : S&P Global 2024 pour les onduleurs résidentiels et Frost & Sullivan 2025 pour les onduleurs de stockage
+- D\'après un communiqué de Growatt du 23 juillet 2025 (pv magazine, lu le 23 décembre 2026), le 2024 PV Inverter Market Tracker de S&P Global Commodity Insights classe Growatt premier fournisseur mondial d\'onduleurs PV résidentiels, parmi les 3 premiers pour les onduleurs hybrides et parmi les 5 pre
+- D\'après la page d\'histoire de Growatt (lue le 23 décembre 2026), Growatt a été fondée en 2011 et son siège est à Shenzhen, en Chine. Son site cite des onduleurs PV, du stockage d\'énergie, la recharge de véhicules électriques et la gestion de l\'énergie ; la gamme pour balcon comprend les micro-on
+- Où Growatt fabrique-t-elle ?
+- D\'après KrAsia (7 juillet 2026), le prospectus de Growatt cite Huizhou, dans le Guangdong, en Chine, comme principal site de production et une usine à Haiphong, au Vietnam. PromptQuorum n\'a trouvé aucune source indiquant l\'usine des appareils NOAH, NEXA ou AURA ; le marquage sur l\'appareil indiq
+- De quel pays vient Growatt ?
+- D\'après la page d\'histoire de Growatt (lue le 23 décembre 2026), l\'entreprise a son siège à Shenzhen, en Chine. En Allemagne, ses mentions légales citent Growatt New Energy GmbH à Friedrichsdorf, et la page d\'histoire indique qu\'une filiale aux Pays-Bas sert de siège européen.
+- À qui appartient Growatt, et l\'entreprise est-elle cotée ?
+- D\'après KrAsia (7 juillet 2026), Growatt n\'est pas cotée et a déposé pour la troisième fois une demande d\'introduction à Hong Kong le 16 juin 2026. KrAsia mentionne aussi des détenteurs liés à IDG à environ 10,42 % après un transfert de novembre 2025 et la sortie de HongShan (Sequoia China) en ja
+- D\'après la page d\'histoire de Growatt (lue le 23 décembre 2026), l\'entreprise a été fondée en 2011 et mentionne des lancements d\'onduleurs dès 2012 et une solution de stockage résidentiel en 2015 ; elle place son premier micro-onduleur en 2023. Selon ce récit, les produits pour balcon prolongent
+- Que sont NEO, NOAH, NEXA et AURA ?
+- D\'après les pages produits de Growatt (lues le 23 décembre 2026), NEO est une ligne de micro-onduleurs, NOAH 2000 un stockage à couplage DC qui utilise un micro-onduleur NEO, NEXA 2000 un système de stockage tout-en-un à quatre entrées MPPT et AURA 5000 une batterie plug-in à couplage AC. PromptQuo
+- Quelles capacités Growatt indique-t-elle pour le stockage balcon ?
+- D\'après les pages produits de Growatt (lues le 23 décembre 2026), le NOAH 2000 offre 2 048 Wh et jusqu\'à 8 192 Wh avec quatre batteries, le NEXA 2000 est indiqué à 2 kWh et jusqu\'à 8 kWh, et l\'AURA 5000 à 5 kWh. PromptQuorum n\'a mesuré aucune capacité.
+- Quels marchés Growatt documente-t-elle ?
+- D\'après Growatt (lue le 23 décembre 2026), des systèmes sont installés dans 190+ pays. Ses pages produits anglaises listent des documents sur des règles de raccordement comme VDE-AR-N 4105 et EN 50549, que PromptQuorum n\'a pas ouverts. La presse spécialisée coréenne (9 juin 2026) cite Growatt Kore
+- KrAsia rapporte que les États-Unis représentaient 15,8 % du chiffre d\'affaires 2025 de Growatt, tous produits confondus. PromptQuorum n\'a trouvé aucune mention UL 3700 pour NEO, NOAH, NEXA ou AURA sur les pages Growatt lues le 23 décembre 2026 ; ce n\'est une preuve ni dans un sens ni dans l\'autr
+- D\'après un communiqué de Growatt du 23 juillet 2025, le tracker de S&P Global Commodity Insights la classe premier fournisseur mondial d\'onduleurs PV résidentiels pour 2024. EnergyTrend (18 juin 2026) rapporte que des données de Frost & Sullivan citées dans le prospectus la placent troisième parmi
+- Growatt prend-elle en charge le contrôle local avec Home Assistant ?
+- Les pages NOAH 2000 et NEXA 2000 lues le 23 décembre 2026 n\'indiquent aucune interface locale. Des projets communautaires existent : noah-mqtt utilise les API cloud de Growatt avec des identifiants (d\'après son README), et HelioBridge décrit une voie locale avec des limites indiquées. PromptQuorum
+- En quoi Growatt se distingue-t-elle d\'Anker, EcoFlow et Zendure ?
+- PromptQuorum range Growatt parmi les fabricants d\'électronique d\'onduleurs et de batteries, et Anker SOLIX, EcoFlow et Zendure parmi les vendeurs de kits complets. C\'est une simplification éditoriale ; plusieurs de ces entreprises sont actives dans plus d\'une couche.
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — fondation, siège, usines, dates des produits (lue le 23 décembre 2026)
+- [Growatt: Products](https://en.growatt.com/products) — liste des produits (lue le 23 décembre 2026)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage), [NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage), [AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery), [NEO 600-1000M-X](https://en.growatt.com/products/neo-600-
+- [Growatt Allemagne : mentions légales](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH (lues le 23 décembre 2026)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 7 juillet 2026
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 18 juin 2026
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 20 février 2023
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 1er avril 2024
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 11 mars 2025
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 3 février 2026
+- [pv magazine : communiqué de Growatt sur le NEXA 2000 à Intersolar Europe 2025](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 19 mai 2025
+- [pv magazine : communiqué de Growatt sur le classement 2024 des onduleurs résidentiels](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 23 juillet 2025
+- [pv magazine : communiqué de Growatt sur la Smart Energy Week 2024 au Japon](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 13 mars 2024
+- [kidd.co.kr : Growatt au SNEC 2026 (en coréen)](https://kidd.co.kr/news/246270) — 9 juin 2026
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — annonce du 9 janvier 2026
+- [README de noah-mqtt](https://github.com/mtrossbach/noah-mqtt) et [README de HelioBridge](https://github.com/longsleep/heliobridge) — projets communautaires (lus le 23 décembre 2026)
+- Growatt:製造国・本社・所有構造・バルコニー製品
+- Growattはどこの国のメーカー?公式サイトと報道に基づく概要です。本社は深セン、工場は恵州とハイフォン、2026年に香港IPOを申請、バルコニー用蓄電池の製品群を紹介します。
+- Growattがどこの国の会社で、どのような企業なのかを知りたい読者(購入比較とは別の目的)
+- Growattの沿革ページと報道(いずれも2026年12月23日に読み取った)によると、Growattは2011年設立の太陽光インバーター・蓄電システムのメーカーで、本社は中国の深セン、工場は中国の恵州とベトナムのハイフォンにあります。上場はしておらず、KrAsiaは2026年6月16日付の3回目の香港IPO申請を報じています。バルコニー向け製品はNEOマイクロインバーターと、NOAH、NEXA、AURAの蓄電システムです。このページは企業背景のみを扱います。PromptQuorumはGrowattの製品を試験しておらず、購入向けのブランド比較も行いません。
+- **Growattの公式サイトとKrAsia(2026年12月23日に読み取った)によると、Growattは2011年設立で深センに本社を置くインバーターメーカーで、恵州とハイフォンに工場があります。上場はしておらず、2026年6月16日に香港IPOを申請しました。PromptQuorumは製品を試験していません。**
+- Growattの沿革ページ(2026年12月23日に読み取った)によると、Growattは2011年に設立され、本社を中国の深センに置きました。KrAsiaは前身企業を2010年5月としており、設立年は情報源によって異なります。
+- KrAsia(2026年7月7日)とEnergyTrend(2026年6月18日)は、広東省の恵州を主な生産拠点、ベトナムの工場を海外拠点としています。NOAH、NEXA、AURAがどの工場で作られるかを示す情報源は、PromptQuorumには見つかりませんでした。
+- KrAsiaによると、Growattは未上場で、3回目の香港IPO申請は2026年6月16日付です。KrAsiaはまた、IDG関連の株主が2025年11月の持分移転後に約10.42%、HongShan(紅杉中国)が2021年1月に退出したと報じています。PromptQuorumは申請書類を開いていません。
+- Growattの製品ページは、NOAH 2000(2,048 Wh、最大8,192 Wh)、NEXA 2000(2 kWh、最大8 kWh)、AURA 5000(5 kWh)をバルコニー用蓄電として、またNEOマイクロインバーターを掲載しています。PromptQuorumは試験していません。
+- Growattの英語製品ページには、VDE-AR-N 4105やEN 50549などの系統接続規則のダウンロード文書が掲載されていますが、PromptQuorumは開いていません。これらの製品についてUL 3700の記載は見つかりませんでした。
+- コミュニティ製のnoah-mqttブリッジは、Growattのクラウドを通じてNOAH 2000のデータを読み取り、Growattアカウントの認証情報が必要です(READMEによる)。HelioBridgeのREADMEは、NEXA 2000とNOAH 2000向けのローカルMQTT経路を、記載された制約付きで説明しています。PromptQuorumはどちらも試験していません。
+- 2011年設立、本社は深セン、工場は恵州とハイフォン、未上場。出典:Growatt、KrAsia、PV Tech(2026年12月23日に読み取った)。
+- Growattの企業情報の図:2011年設立、本社は深セン、工場は恵州とハイフォン、未上場
+- Growattの沿革ページ(2026年12月23日に読み取った)によると、David Ding氏が率いる業界の先駆者たちが「2011年に集まりGrowattを設立」し、本社を深センに置きました。KrAsia(2026年7月7日)は前身企業を2010年5月としています。
+- Growattの公式サイトは、事業を太陽光インバーター、蓄電、EV充電、エネルギー管理と説明しています。KrAsiaは目論見書を引用し、2025年の売上の63.4%が蓄電システム、29.8%が太陽光インバーターだったと報じています。
+- Growattは未上場です。EnergyTrend(2026年6月18日)によると、2026年6月16日の申請は香港での3回目で、2022年6月24日と2023年3月20日の申請はいずれも上場に至りませんでした。2026年12月23日までに上場の報道は、PromptQuorumには見つかりませんでした。
+- GrowattとKrAsiaによると、Growattは2011年設立で深センに本社を置くインバーターメーカーで、恵州とハイフォンに工場があり、2026年6月16日付で3回目の香港IPOを申請しました。
+- Growattの沿革ページによると、Growattは中国の深センに本社を置くインバーター・蓄電の会社で、NEO、NOAH、NEXA、AURAはバルコニー向けの製品であり、事業の出発点ではありません。
+- KrAsia(2026年7月7日)によると、Growattの目論見書は2つの製造拠点を挙げています。主力拠点は中国広東省の恵州、海外工場はベトナムのハイフォンで、KrAsiaはハイフォンで主に太陽光インバーターを作ると述べています。EnergyTrend(2026年6月18日)も恵州の拠点とベトナムの工場を挙げています。
+- Growattの沿革ページ(2026年12月23日に読み取った)は、恵州の先進製造工場が2021年に生産を始めたと述べています。PV Techは2023年2月20日に、Growattがハイフォン工場の第1期(太陽光インバーター、蓄電用インバーター、電池)を開所し、年間50万台のインバーターと10万台の電池を計画していると報じました。
+- NOAH 2000、NEXA 2000、AURA 5000、NEOの各製品がどの工場で作られるかを示す情報源は、PromptQuorumには見つかりませんでした。個々の製品や梱包の原産国表示が製造国を示します。PromptQuorumは実機を検査していません。
+- ドイツの購入者向けに、Growattのドイツ語の法的表示(2026年12月23日に読み取った)は、Growatt New Energy GmbH(Max-Planck-Straße 36、61381 Friedrichsdorf)を挙げ、フランクフルト・アム・マイン地方裁判所にHRB 91574で登記されていると記しています。Growattの沿革ページは、2018年に設立したオランダの子会社が欧州本社の役割を担うと述べています。
+- NEO、NOAH、NEXA、AURAの日付はGrowattとpv magazineの記載に基づきます(2026年12月23日に読み取った)。
+- Growattのバルコニー製品の年表(2011年から2026年):NEO、NOAH、NEXA、AURA
+- Growattの沿革ページ(2026年12月23日に読み取った)は、最初のマイクロインバーターNEO 2000M-Xを2023年、NEXA 2000の「オールインワン・バルコニー蓄電システム」を2024年、バルコニー蓄電製品AURA 5000を2025年に記載しています。住宅用蓄電ソリューションはすでに2015年に記載されています。
+- 報道の日付は異なります。pv magazineはNOAH 2000蓄電池とNEO 800TL-Xマイクロインバーターを2024年4月1日、NEXA 2000を2025年3月11日、AURA 5000を2026年2月3日に報じました。2025年5月19日のGrowatt発表は、Intersolar Europe 2025でのNEXA 2000の紹介を伝えています。
+- 容量はGrowattの英語製品ページの記載です(2026年12月23日に読み取った)。
+- Growattのバルコニー用蓄電容量のグラフ:NOAH 2000、NEXA 2000、AURA 5000
+- Growattの製品ページ(2026年12月23日に読み取った)によると、バルコニー向けには3つの蓄電システムとマイクロインバーターの系列があります。表は各ページに記載された数値で、PromptQuorumはどの製品も試験していません。
+- GrowattのNEO 600-1000M-Xのページは、MPPトラッカー2系統、保護等級IP67、「最大効率97.3%」を記載しています。NOAH 2000のページは、このシステムが「NEOマイクロインバーターを使用」し、H4コネクターに対応すると述べています。pv magazineは2024年4月1日に、発売時の組み合わせがNEO 800TL-Xだったと報じました。
+- READMEによると、コミュニティ製のnoah-mqttプロジェクトは、GrowattのウェブAPIとアプリAPIを通じてNOAH 2000のデータを読み取り、Growattアカウントの認証情報が必要です(Apache-2.0ライセンス)。READMEはさらに、GrowattがIPブロックの対策を導入し、これらのアプリAPIへのアクセスに大きな影響が出ていると述べています。
+- HelioBridgeのREADMEは、ベンダーのクラウドの代わりに動作する、Growattのバルコニー蓄電向けローカルMQTTサーバーを説明しています。作者は、NEXA 2000で開発したこと、NOAH 2000への対応は第三者のレジスター表に基づき実機では動かしていないこと、Growattとは無関係の個人プロジェクトであること、未文書化のレジスターへの書き込みは安全ではないことを述べています。
+- PromptQuorumが見つけたHome Assistant向けのModbus over TCPの手順は、NOAH 2000ではなく、RS485アダプターを使う他のGrowattインバーター向けでした。PromptQuorumはこれらのプロジェクトをどれも試験しておらず、Growattがこのような使い方を対応しているかは分かりません。
+- Growattの英語製品ページに掲載された系統規則の文書です。PromptQuorumは開いていません(2026年12月23日に読み取った)。
+- Growatt製品ページに掲載されたドイツ、スペイン、イタリア、フランス向け系統規則の文書の概要
+- Growattの公式サイト(2026年12月23日に読み取った)は、設置先を「190以上」の国と記しています。KrAsiaは2025年の売上の地域別内訳を欧州32.4%、米州25.6%(うち米国15.8%)と報じており、これは全製品の数字でバルコニー用キットのものではありません。
+- GrowattのNEXA 2000とAURA 5000のページは、VDE-AR-N 4105(ドイツ)とEN 50549を題名とするダウンロード文書を掲載し、AURA 5000のページはC10(フランス)も掲載しています。NEO 600-1000M-Xのページには、スペイン(UNE 217002、NTS)、イタリア(CEI 0-21)、フランス(C10/C11)の規則名を付けたファイルがあります。PromptQuorumはこれらの文書を開いておらず、特定の国で製品が承認されているかは分かりません。
+- 韓国:kidd.co.kr(2026年6月9日)は、Growatt Koreaが認証と規制手続きの後に太陽光・ESS製品を段階的に供給する計画だと伝え、SNEC 2026で展示された住宅向け製品にAURA 5000を挙げています。Growattのバルコニー製品を扱う韓国の小売掲載は、PromptQuorumには見つかりませんでした。
+- 日本:pv magazineが2024年3月13日に掲載したプレスリリースで、Growattは東京のスマートエナジーウィーク2024で、蓄電池対応インバーター、APX蓄電池、オフグリッドインバーター、ポータブル電源を展示したと述べています。このリストにバルコニー製品は含まれていません。
+- 米国:読み取ったGrowattのページに、NEO、NOAH、NEXA、AURAについてのUL 3700の記載は、PromptQuorumには見つかりませんでした。
+- 中国財政部は2026年1月9日、太陽光製品の輸出増値税還付を2026年4月1日に終了し、電池製品の還付率を2026年4月1日から12月31日まで9%から6%に下げ、2027年1月1日に終了すると発表しました(PV Techによる)。PromptQuorumが読んだ報道は、これらの変更がどのGrowatt製品に及ぶかを述べていません。
+- 系統連系、届出、認証の規則は国、州、電力会社によって異なります。この企業概要は法律や電気工事の助言ではありません。電力会社または有資格の電気技術者にご確認ください。
+- PromptQuorumによるバルコニー太陽光のサプライチェーンの分類です。Growattは自社を分散型エネルギーソリューションの提供者と説明しています。
+- バルコニー太陽光のサプライチェーンの図:パネルメーカー、インバーターと電池の電子部品、キット販売者
+- PromptQuorumは、バルコニー太陽光のサプライチェーンを3つの層に分けます。パネルメーカー、インバーターと電池の電子部品のメーカー、両方をまとめるキット販売者です。Growattの公式サイト(2026年12月23日に読み取った)は自社を「Global Leading Distributed Energy Solution Provider」と説明しており、そのバルコニー製品はインバーターと電池の電子部品なので、第2の層に当たります。
+- Hoymiles、Deye、APsystems、Enphase、GoodWeもこの層にまとめられることが多く、Anker SOLIX、EcoFlow、Zendureは自社ブランドで完成キットを販売します。この分類は編集上の単純化であり、下記の情報源から得た結論ではなく、これらの企業の多くは複数の層で事業を行っています。
+- Growatt自身の主張(S&P Global、2024年)と、目論見書報道のFrost & Sullivanの数値(2025年)は、測っているものが異なります。
+- 2つの順位の主張を別々に示した図:S&P Global 2024年の住宅用インバーターとFrost & Sullivan 2025年の蓄電用インバーター
+- 2025年7月23日付のGrowatt発表(pv magazine、2026年12月23日に読み取った)によると、S&P Global Commodity InsightsのPV Inverter Market Tracker 2024は、Growattを住宅用PVインバーターの世界第1位の供給者、ハイブリッドインバーターで上位3社、商用PVインバーターで上位5社としています。EnergyTrend(2026年6月18日)は、Growattの目論見書が引用するFrost & Sullivanのデータでは、2025年の出荷量で住宅用蓄電インバーター供給者の第3位、米州で第1位だったと報じ、KrA
+- Growattの沿革ページ(2026年12月23日に読み取った)によると、Growattは2011年に設立され、本社は中国の深センにあります。公式サイトは太陽光インバーター、蓄電、EV充電、エネルギー管理を挙げており、バルコニー向けにはNEOマイクロインバーターとNOAH、NEXA、AURAの蓄電システムがあります。
+- KrAsia(2026年7月7日)によると、Growattの目論見書は中国広東省の恵州を主な生産拠点、ベトナムのハイフォンの工場を海外拠点としています。NOAH、NEXA、AURAがどの工場で作られるかを示す情報源は、PromptQuorumには見つかりませんでした。製品の表示が原産国を示しますが、PromptQuorumは実機を検査していません。
+- Growattの沿革ページ(2026年12月23日に読み取った)によると、本社は中国の深センにあります。ドイツでは、法的表示がフリードリヒスドルフのGrowatt New Energy GmbHを挙げており、沿革ページはオランダの子会社が欧州本社の役割を担うと述べています。
+- KrAsia(2026年7月7日)によると、Growattは未上場で、2026年6月16日に3回目の香港IPO申請を行いました。KrAsiaはまた、IDG関連の株主が2025年11月の持分移転後に約10.42%、HongShan(紅杉中国)が2021年1月に退出したと報じています。2026年12月23日までに上場の報道は見つからず、PromptQuorumは申請書類を開いていません。
+- Growattはバルコニー太陽光のスタートアップですか?
+- Growattの沿革ページ(2026年12月23日に読み取った)によると、同社は2011年に設立され、2012年からのインバーター発売と2015年の住宅用蓄電ソリューションを記載し、最初のマイクロインバーターは2023年とされています。この記載に従えば、バルコニー製品は既存のインバーター事業の延長です。
+- NEO、NOAH、NEXA、AURAとは何ですか?
+- Growattの製品ページ(2026年12月23日に読み取った)によると、NEOはマイクロインバーターの系列、NOAH 2000はNEOマイクロインバーターを使うDC結合の蓄電、NEXA 2000はMPPT入力4系統のオールインワン蓄電システム、AURA 5000はプラグイン式のAC結合電池です。PromptQuorumは試験していません。
+- Growattのバルコニー蓄電にはどのような容量が記載されていますか?
+- Growattの製品ページ(2026年12月23日に読み取った)によると、NOAH 2000は2,048 Whで電池4台なら最大8,192 Wh、NEXA 2000は2 kWhで最大8 kWh、AURA 5000は5 kWhと記載されています。PromptQuorumは容量を測定していません。
+- Growatt(2026年12月23日に読み取った)によると、設置先は190以上の国です。英語の製品ページにはVDE-AR-N 4105やEN 50549などの系統規則の文書が掲載されていますが、PromptQuorumは開いていません。韓国の業界紙(2026年6月9日)は、Growatt Koreaが認証後の段階的な供給を計画していると伝えています。
+- KrAsiaは、米国がGrowattの2025年の売上(全製品)の15.8%を占めたと報じています。2026年12月23日に読み取ったGrowattのページに、NEO、NOAH、NEXA、AURAについてのUL 3700の記載は見つかりませんでしたが、それはどちらの証拠にもなりません。
+- 住宅用インバーターのブランドの中でGrowattはどの位置ですか?
+- 2025年7月23日付のGrowatt発表によると、S&P Global Commodity Insightsのトラッカーは、Growattを2024年の住宅用PVインバーターの世界第1位の供給者としています。EnergyTrend(2026年6月18日)は、目論見書のFrost & Sullivanのデータが2025年の住宅用蓄電インバーター供給者で第3位としていると報じています。PromptQuorumは元の報告書を開いていません。
+- GrowattはHome Assistantのローカル制御に対応していますか?
+- 2026年12月23日に読み取ったNOAH 2000とNEXA 2000のページは、ローカルインターフェースを記載していません。コミュニティのプロジェクトはあり、noah-mqttは(READMEによると)認証情報を使ってGrowattのクラウドAPIを利用し、HelioBridgeは制約付きのローカル経路を説明しています。PromptQuorumはどちらも試験していません。
+- GrowattはAnker、EcoFlow、Zendureとどう違いますか?
+- PromptQuorumは、Growattをインバーターと電池の電子部品のメーカーに、Anker SOLIX、EcoFlow、Zendureを完成キットの販売者に分類しています。これは編集上の単純化であり、これらの企業の多くは複数の層で事業を行っています。
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — 設立、本社、工場、製品の日付(2026年12月23日に読み取った)
+- [Growatt: Products](https://en.growatt.com/products) — 製品一覧(2026年12月23日に読み取った)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage)、[NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage)、[AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery)、[NEO 600-1000M-X](https://en.growatt.com/products/neo-600-100
+- [Growattドイツ:法的表示](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH(2026年12月23日に読み取った)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 2026年7月7日
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 2026年6月18日
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 2023年2月20日
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 2024年4月1日
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 2025年3月11日
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 2026年2月3日
+- [pv magazine: Intersolar Europe 2025でのNEXA 2000に関するGrowattのプレスリリース](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 2025年5月19日
+- [pv magazine: 2024年の住宅用インバーター順位に関するGrowattのプレスリリース](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 2025年7月23日
+- [pv magazine: 日本でのスマートエナジーウィーク2024に関するGrowattのプレスリリース](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 2024年3月13日
+- [kidd.co.kr: SNEC 2026のGrowatt(韓国語)](https://kidd.co.kr/news/246270) — 2026年6月9日
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — 2026年1月9日の発表
+- [noah-mqtt README](https://github.com/mtrossbach/noah-mqtt)と[HelioBridge README](https://github.com/longsleep/heliobridge) — コミュニティのプロジェクト(2026年12月23日に読み取った)
+- Growatt是哪国公司?产地、总部、工厂与企业概况
+- Growatt是哪国公司、在哪里生产?本页依据Growatt官网与媒体报道,介绍深圳总部、惠州与海防工厂、2026年港股IPO申请及阳台储能产品线。
+- 想了解Growatt来自哪里、背后是谁的读者(与购买对比需求不同)
+- 根据Growatt发展历程页面和媒体报道(均于2026年12月23日读取),Growatt是一家2011年成立的光伏逆变器与储能制造商,总部在中国深圳,工厂位于中国惠州和越南海防。它尚未上市:KrAsia报道其第三次港股IPO申请的日期是2026年6月16日。其阳台产品线包括NEO微型逆变器以及NOAH、NEXA、AURA储能系统。本页只介绍公司背景。PromptQuorum没有测试任何Growatt产品,也不在此处做购买用途的品牌对比。
+- **根据Growatt官网和KrAsia(2026年12月23日读取),Growatt是2011年成立、总部在深圳的逆变器制造商,工厂位于惠州和海防。它尚未上市,于2026年6月16日提交了香港IPO申请。PromptQuorum没有测试其产品。**
+- 根据Growatt发展历程页面(2026年12月23日读取),Growatt成立于2011年,总部设在中国深圳。KrAsia把前身公司追溯到2010年5月,因此各来源对成立年份的说法不一。
+- KrAsia(2026年7月7日)和EnergyTrend(2026年6月18日)把广东惠州列为主要生产基地,把越南工厂列为海外基地。PromptQuorum没有找到说明NOAH、NEXA或AURA产品由哪家工厂生产的来源。
+- 根据KrAsia,Growatt尚未上市:其第三次港股IPO申请日期为2026年6月16日。KrAsia还报道,与IDG有关的股东在2025年11月转让后持股约10.42%,红杉中国(HongShan)于2021年1月退出。PromptQuorum没有打开这些申请文件。
+- Growatt产品页面把NOAH 2000(2,048 Wh,最高8,192 Wh)、NEXA 2000(2 kWh,最高8 kWh)和AURA 5000(5 kWh)列为阳台储能,另有NEO微型逆变器。PromptQuorum没有测试。
+- Growatt英文产品页面列出了VDE-AR-N 4105、EN 50549等并网规则的下载文件,PromptQuorum没有打开。PromptQuorum没有找到这些产品的UL 3700说明。
+- 社区项目noah-mqtt通过Growatt云端API读取NOAH 2000数据,需要Growatt账户凭据(依据其README);HelioBridge的README介绍了面向NEXA 2000和NOAH 2000的本地MQTT方案,并写明了限制。PromptQuorum两者均未测试。
+- 2011年成立,总部深圳,工厂在惠州和海防,尚未上市。来源:Growatt、KrAsia、PV Tech,2026年12月23日读取。
+- Growatt公司信息示意图:2011年成立,总部深圳,工厂在惠州和海防,尚未上市
+- 根据Growatt发展历程页面(2026年12月23日读取),由David Ding带领的一批行业先行者“于2011年走到一起,创立了Growatt”,并把总部设在深圳。KrAsia(2026年7月7日)把前身公司追溯到2010年5月。
+- Growatt官网把其业务描述为光伏逆变器、储能、电动汽车充电和能源管理。KrAsia引用招股书称,2025年收入中储能系统占63.4%,光伏逆变器占29.8%。
+- Growatt尚未上市。EnergyTrend(2026年6月18日)报道,2026年6月16日的申请是其第三次赴港尝试,此前2022年6月24日和2023年3月20日的申请均未带来上市。截至2026年12月23日,PromptQuorum没有找到上市的报道。
+- 根据Growatt和KrAsia,Growatt是2011年成立、总部在深圳的逆变器制造商,工厂位于惠州和海防,并于2026年6月16日第三次提交香港IPO申请。
+- 根据Growatt发展历程页面,Growatt是总部在中国深圳的逆变器与储能公司;NEO、NOAH、NEXA和AURA是它的阳台产品,而不是公司的起点。
+- 根据KrAsia(2026年7月7日),Growatt的招股书列出两个制造基地:中国广东惠州是主要基地;越南海防是海外工厂,KrAsia称其主要生产光伏逆变器。EnergyTrend(2026年6月18日)同样提到惠州基地和越南工厂。
+- Growatt发展历程页面(2026年12月23日读取)称,其惠州先进制造工厂于2021年投产。PV Tech在2023年2月20日报道,Growatt为太阳能逆变器、储能逆变器和电池启用了海防工厂一期,规划年产能为50万台逆变器和10万套电池。
+- PromptQuorum没有找到说明NOAH 2000、NEXA 2000、AURA 5000或NEO产品由哪家工厂生产的来源。具体产品或包装上的原产国标识会显示其生产地;PromptQuorum没有检查过任何实物。
+- 对德国买家而言,Growatt德国站的法律声明(2026年12月23日读取)写明Growatt New Energy GmbH,地址为Max-Planck-Straße 36, 61381 Friedrichsdorf,在美因河畔法兰克福法院登记,编号HRB 91574。Growatt发展历程页面称,2018年设立的荷兰子公司担任其欧洲总部。
+- NEO、NOAH、NEXA、AURA的日期来自Growatt和pv magazine的表述,2026年12月23日读取。
+- Growatt阳台产品2011年至2026年时间线:NEO、NOAH、NEXA、AURA
+- Growatt发展历程页面(2026年12月23日读取)把首款微型逆变器NEO 2000M-X列在2023年,把NEXA 2000“一体式阳台光伏储能系统”列在2024年,把阳台储能产品AURA 5000列在2025年。页面在2015年已列出户用储能方案。
+- 媒体报道的日期不同。pv magazine于2024年4月1日报道了NOAH 2000电池和NEO 800TL-X微型逆变器,于2025年3月11日报道了NEXA 2000,于2026年2月3日报道了AURA 5000。2025年5月19日的Growatt新闻稿介绍了NEXA 2000在Intersolar Europe 2025上的亮相。
+- 容量依据Growatt英文产品页面的列示,2026年12月23日读取。
+- Growatt阳台储能容量图:NOAH 2000、NEXA 2000、AURA 5000
+- 根据Growatt产品页面(2026年12月23日读取),阳台产品线有三款储能系统和一个微型逆变器系列。表中是这些页面列出的数据;PromptQuorum没有测试任何产品。
+- Growatt的NEO 600-1000M-X页面列出两路MPP跟踪器、IP67防护等级和“最大效率97.3%”。NOAH 2000页面称该系统“使用NEO微型逆变器”,并兼容H4连接器;pv magazine于2024年4月1日报道,发布时搭配的型号是NEO 800TL-X。
+- 根据其README,社区项目noah-mqtt通过Growatt的网页和App API读取NOAH 2000数据,需要Growatt账户凭据(Apache-2.0许可)。README还称,Growatt已采取IP封锁措施,对这些App API的访问影响很大。
+- HelioBridge的README介绍了一个用于Growatt阳台储能的本地MQTT服务器,它取代厂商云端运行。作者称,它是针对NEXA 2000开发的;对NOAH 2000的支持来自第三方寄存器表,从未在实机上运行;它是与Growatt无关的个人项目;向未公开文档的寄存器写入并不安全。
+- PromptQuorum找到的Home Assistant Modbus over TCP指南,针对的是通过RS485适配器连接的其他Growatt逆变器,而不是NOAH 2000。PromptQuorum没有测试这些项目,也不清楚Growatt是否支持这种用法。
+- Growatt英文产品页面列出的并网规则文件;PromptQuorum没有打开。2026年12月23日读取。
+- Growatt产品页面列出的德国、西班牙、意大利、法国并网规则文件概览
+- Growatt官网(2026年12月23日读取)称系统已安装于“190多个”国家。KrAsia报道2025年收入中欧洲占32.4%,美洲占25.6%(其中美国15.8%);这些数字涵盖所有产品,而不是阳台套件。
+- Growatt的NEXA 2000和AURA 5000页面列出了题为VDE-AR-N 4105(德国)和EN 50549的下载文件,AURA 5000页面还列出C10(法国)。NEO 600-1000M-X页面列出以西班牙(UNE 217002、NTS)、意大利(CEI 0-21)和法国(C10/C11)规则命名的文件。PromptQuorum没有打开这些文件,无法说明某款产品在某个国家是否获批。
+- 韩国:kidd.co.kr(2026年6月9日)引述Growatt Korea称,计划在认证和监管流程之后分阶段供应光伏和储能产品,并把AURA 5000列入SNEC 2026展出的户用产品。PromptQuorum没有找到Growatt阳台产品在韩国的零售上架信息。
+- 日本:在pv magazine于2024年3月13日刊发的新闻稿中,Growatt称其在东京的Smart Energy Week 2024上展出了支持电池的逆变器、APX电池、离网逆变器和便携式电源;阳台产品不在这份清单中。
+- 美国:在PromptQuorum读取的Growatt页面上,没有找到NEO、NOAH、NEXA或AURA的UL 3700说明。
+- 中国财政部于2026年1月9日宣布,光伏产品出口增值税退税将于2026年4月1日取消,电池产品退税率自2026年4月1日至12月31日由9%降至6%,2027年1月1日起取消(据PV Tech报道)。PromptQuorum读到的报道没有说明这些变化涵盖哪些Growatt产品。
+- 并网、登记和认证规则因国家、州和电力公司而异;本公司概况不构成法律或电气方面的建议。请咨询您的电力公司或有资质的电工。
+- PromptQuorum对阳台光伏供应链的分层;Growatt自称是分布式能源解决方案提供商。
+- 阳台光伏供应链示意图:组件厂商、逆变器与电池电子部件厂商、套件销售商
+- PromptQuorum把阳台光伏供应链分为三层:组件厂商、逆变器与电池电子部件厂商,以及把两者打包销售的套件销售商。Growatt官网(2026年12月23日读取)把公司描述为“Global Leading Distributed Energy Solution Provider”;其阳台产品属于逆变器和电池电子部件,因此归入第二层。
+- Hoymiles、Deye、APsystems、Enphase和GoodWe也常被归入这一层,而Anker SOLIX、EcoFlow和Zendure以自有品牌销售成品套件。这种分层是编辑上的简化,并非下列来源的结论,其中不少公司在不止一层开展业务。
+- Growatt自己的说法(S&P Global,2024年)与招股书报道中的Frost & Sullivan数据(2025年)衡量的是不同的内容。
+- 分别列出的两项排名说法:S&P Global 2024年户用逆变器与Frost & Sullivan 2025年储能逆变器
+- 根据Growatt 2025年7月23日的新闻稿(pv magazine,2026年12月23日读取),S&P Global Commodity Insights的2024年PV Inverter Market Tracker把Growatt列为全球第一的户用光伏逆变器供应商、混合逆变器前三、商用光伏逆变器前五。EnergyTrend(2026年6月18日)报道,据Growatt招股书引用的Frost & Sullivan数据,Growatt按2025年出货量位列户用储能逆变器供应商第三、美洲第一;KrAsia给出的份额为10.2%和14.7%。这些排名涉及不同类别和年份,PromptQuor
+- 根据Growatt发展历程页面(2026年12月23日读取),Growatt成立于2011年,总部在中国深圳。其官网列出光伏逆变器、储能、电动汽车充电和能源管理;阳台产品线是NEO微型逆变器以及NOAH、NEXA、AURA储能系统。
+- 根据KrAsia(2026年7月7日),Growatt招股书把广东惠州列为主要生产基地,并列出越南海防的一家工厂。PromptQuorum没有找到说明NOAH、NEXA或AURA由哪家工厂生产的来源;产品上的标识会显示原产国,而PromptQuorum没有检查过任何实物。
+- 根据Growatt发展历程页面(2026年12月23日读取),公司总部在中国深圳。在德国,其法律声明写明弗里德里希斯多夫的Growatt New Energy GmbH,发展历程页面称荷兰子公司担任欧洲总部。
+- 根据KrAsia(2026年7月7日),Growatt尚未上市,并于2026年6月16日第三次提交香港IPO申请。KrAsia还报道,与IDG有关的股东在2025年11月转让后持股约10.42%,红杉中国(HongShan)于2021年1月退出。截至2026年12月23日,PromptQuorum没有读到上市报道,也没有打开这些申请文件。
+- 根据Growatt发展历程页面(2026年12月23日读取),公司成立于2011年,列出2012年起的逆变器发布和2015年的户用储能方案,首款微型逆变器列在2023年。按这一说法,阳台产品是现有逆变器业务的延伸。
+- 根据Growatt产品页面(2026年12月23日读取),NEO是微型逆变器系列,NOAH 2000是使用NEO微型逆变器的直流耦合储能,NEXA 2000是带四路MPPT输入的一体式储能系统,AURA 5000是即插即用的交流耦合电池。PromptQuorum没有测试。
+- 根据Growatt产品页面(2026年12月23日读取),NOAH 2000为2,048 Wh,四块电池最高8,192 Wh;NEXA 2000列为2 kWh,最高8 kWh;AURA 5000为5 kWh。PromptQuorum没有测量任何容量。
+- 根据Growatt(2026年12月23日读取),系统已安装在190多个国家。其英文产品页面列出VDE-AR-N 4105、EN 50549等并网规则文件,PromptQuorum没有打开。韩国行业媒体(2026年6月9日)引述Growatt Korea称,计划在认证后分阶段供应。
+- KrAsia报道,美国占Growatt 2025年全部产品收入的15.8%。在2026年12月23日读取的Growatt页面上,PromptQuorum没有找到NEO、NOAH、NEXA或AURA的UL 3700说明;这不能证明任何一种结论。
+- 根据Growatt 2025年7月23日的新闻稿,S&P Global Commodity Insights的跟踪报告把它列为2024年全球第一的户用光伏逆变器供应商。EnergyTrend(2026年6月18日)报道,招股书中的Frost & Sullivan数据把它列为2025年户用储能逆变器供应商第三。PromptQuorum没有打开原始报告。
+- Growatt支持Home Assistant本地控制吗?
+- 2026年12月23日读取的NOAH 2000和NEXA 2000页面没有写明本地接口。社区项目是存在的:noah-mqtt(依据其README)使用账户凭据调用Growatt云端API,HelioBridge介绍了一个写明限制的本地方案。PromptQuorum两者均未测试。
+- Growatt与Anker、EcoFlow、Zendure有什么不同?
+- PromptQuorum把Growatt归入逆变器与电池电子部件厂商,把Anker SOLIX、EcoFlow和Zendure归入成品套件销售商。这是编辑上的简化,其中不少公司在不止一层开展业务。
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — 成立、总部、工厂、产品日期(2026年12月23日读取)
+- [Growatt: Products](https://en.growatt.com/products) — 产品列表(2026年12月23日读取)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage)、[NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage)、[AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery)、[NEO 600-1000M-X](https://en.growatt.com/products/neo-600-100
+- [Growatt德国:法律声明](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH(2026年12月23日读取)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 2026年7月7日
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 2026年6月18日
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 2023年2月20日
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 2024年4月1日
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 2025年3月11日
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 2026年2月3日
+- [pv magazine: Growatt关于NEXA 2000亮相Intersolar Europe 2025的新闻稿](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 2025年5月19日
+- [pv magazine: Growatt关于2024年户用逆变器排名的新闻稿](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 2025年7月23日
+- [pv magazine: Growatt关于日本Smart Energy Week 2024的新闻稿](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 2024年3月13日
+- [kidd.co.kr: SNEC 2026上的Growatt(韩语)](https://kidd.co.kr/news/246270) — 2026年6月9日
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — 2026年1月9日的公告
+- [noah-mqtt README](https://github.com/mtrossbach/noah-mqtt)与[HelioBridge README](https://github.com/longsleep/heliobridge) — 社区项目(2026年12月23日读取)
+- Growatt: origen, producción, propiedad y gama para balcón
+- De dónde es Growatt: origen y perfil de la empresa
+- ¿De dónde es Growatt? Perfil según Growatt y la prensa: sede en Shenzhen, fábricas en Huizhou y Haiphong, solicitud de IPO en 2026 y gama para balcón.
+- Lectores que quieren saber de dónde es Growatt y quién está detrás, al margen de la intención de comparar para comprar
+- Según la página de historia de Growatt y la prensa, todas leídas el 23 de diciembre de 2026, Growatt es un fabricante de inversores solares y almacenamiento de energía fundado en 2011, con sede en Shenzhen, China, y fábricas en Huizhou, China, y Haiphong, Vietnam. No cotiza en bolsa: KrAsia informa 
+- **Según Growatt y KrAsia (leídos el 23 de diciembre de 2026), Growatt es fabricante de inversores fundado en 2011, con sede en Shenzhen y fábricas en Huizhou y Haiphong. No cotiza; solicitó cotizar en Hong Kong el 16 de junio de 2026. PromptQuorum no probó sus productos.**
+- Según la página de historia de Growatt (leída el 23 de diciembre de 2026), Growatt se fundó en 2011 y estableció su sede en Shenzhen, China. KrAsia sitúa una empresa predecesora en mayo de 2010, de modo que las fuentes difieren en el año de fundación.
+- KrAsia (7 de julio de 2026) y EnergyTrend (18 de junio de 2026) citan Huizhou, en Guangdong, como principal base de producción y una fábrica en Vietnam como base en el extranjero. PromptQuorum no encontró una fuente que indique la fábrica de los equipos NOAH, NEXA o AURA.
+- Según KrAsia, Growatt no cotiza: su tercera solicitud en Hong Kong es del 16 de junio de 2026. KrAsia también cita a accionistas vinculados a IDG con cerca del 10,42 % tras una transferencia de noviembre de 2025 y la salida de HongShan (Sequoia China) en enero de 2021. PromptQuorum no abrió los docu
+- Las páginas de producto de Growatt presentan NOAH 2000 (2.048 Wh, hasta 8.192 Wh), NEXA 2000 (2 kWh, hasta 8 kWh) y AURA 5000 (5 kWh) como almacenamiento para balcón, además de microinversores NEO. PromptQuorum no los probó.
+- Las páginas de producto en inglés de Growatt listan documentos descargables sobre normas de conexión como VDE-AR-N 4105 y EN 50549; PromptQuorum no los abrió. PromptQuorum no encontró una mención de UL 3700 para estos productos.
+- El puente comunitario noah-mqtt lee datos del NOAH 2000 mediante las API en la nube de Growatt y requiere credenciales de Growatt (según su README); el README de HelioBridge describe una vía MQTT local para NEXA 2000 y NOAH 2000 con límites indicados. PromptQuorum no probó ninguno de los dos.
+- Growatt: perfil de la empresa
+- Fundada en 2011; sede en Shenzhen; fábricas en Huizhou y Haiphong; sin cotizar. Fuentes: Growatt, KrAsia, PV Tech, leídas el 23 de diciembre de 2026.
+- Diagrama de datos de Growatt: fundada en 2011, sede en Shenzhen, fábricas en Huizhou y Haiphong, sin cotizar
+- Según la página de historia de Growatt (leída el 23 de diciembre de 2026), un grupo de pioneros del sector liderado por David Ding «se reunió en 2011 y fundó Growatt» y estableció la sede en Shenzhen. KrAsia (7 de julio de 2026) sitúa una empresa predecesora en mayo de 2010.
+- El sitio de Growatt describe su negocio como inversores fotovoltaicos, almacenamiento de energía, carga de vehículos eléctricos y gestión de energía. KrAsia, que cita el folleto de salida a bolsa, indica que los sistemas de almacenamiento supusieron el 63,4 % y los inversores fotovoltaicos el 29,8 %
+- Growatt no cotiza. EnergyTrend (18 de junio de 2026) informa de que la solicitud del 16 de junio de 2026 es su tercer intento en Hong Kong, tras solicitudes el 24 de junio de 2022 y el 20 de marzo de 2023 que no llegaron a una cotización. PromptQuorum no encontró un informe de cotización hasta el 23
+- Según Growatt y KrAsia, Growatt es un fabricante de inversores fundado en 2011, con sede en Shenzhen, fábricas en Huizhou y Haiphong y una tercera solicitud de salida a bolsa en Hong Kong del 16 de junio de 2026.
+- Según la página de historia de Growatt, Growatt es una empresa de inversores y almacenamiento con sede en Shenzhen, China; NEO, NOAH, NEXA y AURA son sus productos para balcón, no su punto de partida.
+- Según KrAsia (7 de julio de 2026), el folleto de Growatt cita dos bases de fabricación: Huizhou, en Guangdong, China, descrita como la base principal, y una fábrica en el extranjero en Haiphong, Vietnam, que según KrAsia produce sobre todo inversores fotovoltaicos. EnergyTrend (18 de junio de 2026) 
+- La página de historia de Growatt (leída el 23 de diciembre de 2026) dice que su planta avanzada de Huizhou empezó a producir en 2021. PV Tech informó el 20 de febrero de 2023 de que Growatt inauguró la primera fase de la planta de Haiphong para inversores solares, inversores de almacenamiento y bate
+- PromptQuorum no encontró una fuente que nombre la fábrica de los equipos NOAH 2000, NEXA 2000, AURA 5000 o NEO. El marcado del país en cada equipo o en su embalaje indica dónde se fabricó; PromptQuorum no ha inspeccionado ningún equipo.
+- Para compradores en Alemania, el aviso legal alemán de Growatt (leído el 23 de diciembre de 2026) nombra a Growatt New Energy GmbH, Max-Planck-Straße 36, 61381 Friedrichsdorf, inscrita en el tribunal de Fráncfort del Meno con el número HRB 91574. La página de historia de Growatt dice que una filial 
+- Cronología de productos para balcón
+- Fechas de NEO, NOAH, NEXA y AURA según Growatt y pv magazine, leídas el 23 de diciembre de 2026.
+- Cronología de los productos para balcón de Growatt de 2011 a 2026: NEO, NOAH, NEXA y AURA
+- La página de historia de Growatt (leída el 23 de diciembre de 2026) sitúa su primer microinversor, el NEO 2000M-X, en 2023, el NEXA 2000 «sistema de almacenamiento solar todo en uno para balcón» en 2024 y el producto de almacenamiento para balcón AURA 5000 en 2025. Ya lista una solución de almacenam
+- La prensa da otras fechas. pv magazine informó de la batería NOAH 2000 junto con el microinversor NEO 800TL-X el 1 de abril de 2024, del NEXA 2000 el 11 de marzo de 2025 y del AURA 5000 el 3 de febrero de 2026. Un comunicado de Growatt del 19 de mayo de 2025 presenta el NEXA 2000 en Intersolar Europ
+- Gama de almacenamiento para balcón
+- Capacidades según las páginas de producto en inglés de Growatt, leídas el 23 de diciembre de 2026.
+- Gráfico de capacidades de almacenamiento para balcón de Growatt: NOAH 2000, NEXA 2000 y AURA 5000
+- Según las páginas de producto de Growatt (leídas el 23 de diciembre de 2026), la gama para balcón tiene tres sistemas de almacenamiento y una línea de microinversores. La tabla recoge las cifras de esas páginas; PromptQuorum no probó ninguno de los productos.
+- La página del NEO 600-1000M-X indica dos seguidores MPP, grado de protección IP67 y «Maximum efficiency 97.3%». La página del NOAH 2000 dice que el sistema «uses the NEO microinverter» y es compatible con conectores H4; pv magazine informó el 1 de abril de 2024 de que la pareja anunciada en el lanza
+- 2.048 Wh; hasta 8.192 Wh (4 unidades)
+- 5 kWh; 20 kWh con 4 unidades
+- Acoplado en AC, 2.300 W de entrada
+- Home Assistant y control local
+- Según su README, el proyecto comunitario noah-mqtt lee datos del NOAH 2000 mediante las API web y de aplicación de Growatt y requiere credenciales de Growatt (licencia Apache-2.0). El README añade que Growatt ha aplicado medidas de bloqueo de IP que afectan mucho al acceso a esas API de la aplicació
+- El README de HelioBridge describe un servidor MQTT local para el almacenamiento para balcón de Growatt, que funciona en lugar de la nube del fabricante. Su autor dice que lo desarrolló con un NEXA 2000, que la compatibilidad con NOAH 2000 procede de tablas de registros de terceros y nunca se ejecutó
+- Las guías de Modbus sobre TCP para Home Assistant que PromptQuorum encontró tratan otros inversores de Growatt mediante adaptadores RS485, no el NOAH 2000. PromptQuorum no probó ninguno de estos proyectos y desconoce si Growatt admite ese uso.
+- Documentos sobre normas de conexión listados en las páginas de producto en inglés de Growatt; PromptQuorum no los abrió. Leídas el 23 de diciembre de 2026.
+- Resumen de los documentos sobre normas de conexión listados en las páginas de Growatt para Alemania, España, Italia y Francia
+- El sitio de Growatt (leído el 23 de diciembre de 2026) indica sistemas instalados en «190+» países. KrAsia informa de un reparto de ingresos de 2025 del 32,4 % en Europa y el 25,6 % en América, de los que el 15,8 % corresponde a Estados Unidos; estas cifras abarcan todos los productos, no los kits p
+- Las páginas NEXA 2000 y AURA 5000 de Growatt listan documentos descargables con títulos sobre VDE-AR-N 4105 (Alemania) y EN 50549, y la página AURA 5000 también sobre C10 (Francia). La página del NEO 600-1000M-X lista archivos con nombres de normas españolas (UNE 217002, NTS), italianas (CEI 0-21) y
+- Corea: kidd.co.kr (9 de junio de 2026) cita a Growatt Korea, que prevé suministrar productos solares y ESS por etapas tras la certificación y los trámites regulatorios, y menciona el AURA 5000 entre los productos residenciales mostrados en SNEC 2026. PromptQuorum no encontró una oferta de minoristas
+- Japón: en un comunicado difundido por pv magazine el 13 de marzo de 2024, Growatt dice que mostró en la Smart Energy Week 2024 de Tokio inversores preparados para baterías, una batería APX, inversores aislados de red y estaciones de energía portátiles; los productos para balcón no figuran en esa lis
+- Estados Unidos: PromptQuorum no encontró una mención de UL 3700 para NEO, NOAH, NEXA o AURA en las páginas de Growatt leídas.
+- El Ministerio de Finanzas de China anunció el 9 de enero de 2026 que la devolución del IVA a la exportación de productos fotovoltaicos termina el 1 de abril de 2026 y que la de productos de baterías baja del 9 % al 6 % entre el 1 de abril y el 31 de diciembre de 2026 y termina el 1 de enero de 2027 
+- Las normas de conexión a la red, registro y certificación varían según el país, el estado y la compañía eléctrica; este perfil no es asesoramiento legal ni eléctrico. Consulta con tu compañía eléctrica o con un electricista cualificado.
+- Agrupación de PromptQuorum de la cadena de suministro de la energía solar de balcón; Growatt se describe como proveedor de soluciones de energía distribuida.
+- Diagrama de la cadena de suministro de la energía solar de balcón: fabricantes de paneles, electrónica de inversores y baterías, vendedores de kits
+- PromptQuorum divide la cadena de suministro de la energía solar de balcón en tres capas: fabricantes de paneles, fabricantes de electrónica de inversores y baterías, y vendedores de kits que empaquetan ambos. El sitio de Growatt (leído el 23 de diciembre de 2026) describe a la empresa como «Global L
+- Hoymiles, Deye, APsystems, Enphase y GoodWe suelen agruparse también en esa capa, mientras que Anker SOLIX, EcoFlow y Zendure venden kits completos con su propia marca. Esta agrupación es una simplificación editorial, no un hallazgo de las fuentes de abajo, y varias de estas empresas operan en más d
+- La afirmación de Growatt (S&P Global, 2024) y la cifra de Frost & Sullivan de la cobertura del folleto (2025) miden cosas distintas.
+- Dos clasificaciones mostradas por separado: S&P Global 2024 de inversores residenciales y Frost & Sullivan 2025 de inversores de almacenamiento
+- Según un comunicado de Growatt del 23 de julio de 2025 (pv magazine, leído el 23 de diciembre de 2026), el 2024 PV Inverter Market Tracker de S&P Global Commodity Insights clasifica a Growatt como primer proveedor mundial de inversores fotovoltaicos residenciales, entre los 3 primeros en inversores 
+- Según la página de historia de Growatt (leída el 23 de diciembre de 2026), Growatt se fundó en 2011 y tiene su sede en Shenzhen, China. Su sitio cita inversores fotovoltaicos, almacenamiento de energía, carga de vehículos eléctricos y gestión de energía; la gama para balcón son los microinversores N
+- Según KrAsia (7 de julio de 2026), el folleto de Growatt cita Huizhou, en Guangdong, China, como principal base de producción y una fábrica en Haiphong, Vietnam. PromptQuorum no encontró una fuente que indique la fábrica de los equipos NOAH, NEXA o AURA; el marcado del equipo indica el país, y Promp
+- Según la página de historia de Growatt (leída el 23 de diciembre de 2026), la empresa tiene su sede en Shenzhen, China. En Alemania, su aviso legal nombra a Growatt New Energy GmbH en Friedrichsdorf, y la página de historia dice que una filial en los Países Bajos actúa como sede europea.
+- ¿De quién es Growatt y cotiza en bolsa?
+- Según KrAsia (7 de julio de 2026), Growatt no cotiza y presentó por tercera vez una solicitud de salida a bolsa en Hong Kong el 16 de junio de 2026. KrAsia también cita a accionistas vinculados a IDG con cerca del 10,42 % tras una transferencia de noviembre de 2025 y la salida de HongShan (Sequoia C
+- ¿Es Growatt una startup de energía solar de balcón?
+- Según la página de historia de Growatt (leída el 23 de diciembre de 2026), la empresa se fundó en 2011 y cita lanzamientos de inversores desde 2012 y una solución de almacenamiento residencial en 2015; sitúa su primer microinversor en 2023. Según ese relato, los productos para balcón amplían un nego
+- ¿Qué son NEO, NOAH, NEXA y AURA?
+- Según las páginas de producto de Growatt (leídas el 23 de diciembre de 2026), NEO es una línea de microinversores, NOAH 2000 un almacenamiento acoplado en DC que usa un microinversor NEO, NEXA 2000 un sistema de almacenamiento todo en uno con cuatro entradas MPPT y AURA 5000 una batería plug-in acop
+- ¿Qué capacidades indica Growatt para el almacenamiento de balcón?
+- Según las páginas de producto de Growatt (leídas el 23 de diciembre de 2026), el NOAH 2000 tiene 2.048 Wh y hasta 8.192 Wh con cuatro baterías, el NEXA 2000 figura con 2 kWh y hasta 8 kWh, y el AURA 5000 con 5 kWh. PromptQuorum no midió ninguna capacidad.
+- ¿Qué mercados documenta Growatt?
+- Según Growatt (leído el 23 de diciembre de 2026), hay sistemas instalados en más de 190 países. Sus páginas de producto en inglés listan documentos sobre normas de conexión como VDE-AR-N 4105 y EN 50549, que PromptQuorum no abrió. La prensa especializada coreana (9 de junio de 2026) cita a Growatt K
+- KrAsia informa de que Estados Unidos supuso el 15,8 % de los ingresos de Growatt en 2025, sumando todos los productos. PromptQuorum no encontró una mención de UL 3700 para NEO, NOAH, NEXA o AURA en las páginas de Growatt leídas el 23 de diciembre de 2026; esa ausencia no decide la cuestión.
+- Según un comunicado de Growatt del 23 de julio de 2025, el tracker de S&P Global Commodity Insights la clasifica como primer proveedor mundial de inversores fotovoltaicos residenciales de 2024. EnergyTrend (18 de junio de 2026) informa de que datos de Frost & Sullivan citados en el folleto la sitúan
+- ¿Admite Growatt el control local con Home Assistant?
+- Las páginas de NOAH 2000 y NEXA 2000 leídas el 23 de diciembre de 2026 no indican una interfaz local. Existen proyectos comunitarios: noah-mqtt usa las API en la nube de Growatt con credenciales (según su README) y HelioBridge describe una vía local con límites indicados. PromptQuorum no probó ningu
+- ¿En qué se diferencia Growatt de Anker, EcoFlow y Zendure?
+- PromptQuorum agrupa a Growatt con los fabricantes de electrónica de inversores y baterías, y a Anker SOLIX, EcoFlow y Zendure con los vendedores de kits completos. Es una simplificación editorial; varias de estas empresas operan en más de una capa.
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — fundación, sede, fábricas, fechas de producto (leída el 23 de diciembre de 2026)
+- [Growatt: Products](https://en.growatt.com/products) — lista de productos (leída el 23 de diciembre de 2026)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage), [NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage), [AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery), [NEO 600-1000M-X](https://en.growatt.com/products/neo-600-
+- [Growatt Alemania: aviso legal](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH (leído el 23 de diciembre de 2026)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 7 de julio de 2026
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 18 de junio de 2026
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 20 de febrero de 2023
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 1 de abril de 2024
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 11 de marzo de 2025
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 3 de febrero de 2026
+- [pv magazine: comunicado de Growatt sobre el NEXA 2000 en Intersolar Europe 2025](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 19 de mayo de 2025
+- [pv magazine: comunicado de Growatt sobre la clasificación 2024 de inversores residenciales](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 23 de julio de 2025
+- [pv magazine: comunicado de Growatt sobre la Smart Energy Week 2024 en Japón](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 13 de marzo de 2024
+- [kidd.co.kr: Growatt en SNEC 2026 (en coreano)](https://kidd.co.kr/news/246270) — 9 de junio de 2026
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — anuncio del 9 de enero de 2026
+- [README de noah-mqtt](https://github.com/mtrossbach/noah-mqtt) y [README de HelioBridge](https://github.com/longsleep/heliobridge) — proyectos comunitarios (leídos el 23 de diciembre de 2026)
+- Growatt: origem, produção, acionistas e linha para varanda
+- De onde é a Growatt? Origem, fábricas e perfil da empresa
+- De onde é a Growatt? Perfil segundo a Growatt e a imprensa: sede em Shenzhen, fábricas em Huizhou e Haiphong, pedido de IPO em 2026 e linha para varanda.
+- Leitores que querem saber de onde é a Growatt e quem está por trás dela, à parte da intenção de comparar para comprar
+- Segundo a página de história da Growatt e a imprensa, todas lidas em 23 de dezembro de 2026, a Growatt é uma fabricante de inversores solares e armazenamento de energia fundada em 2011, com sede em Shenzhen, na China, e fábricas em Huizhou, na China, e Haiphong, no Vietnã. Ela não tem capital aberto
+- **Segundo Growatt e KrAsia (lidas em 23 de dezembro de 2026), Growatt é fabricante de inversores fundada em 2011, sediada em Shenzhen, com fábricas em Huizhou e Haiphong. Não listada, pediu IPO em Hong Kong em 16 de junho de 2026. A PromptQuorum não testou seus produtos.**
+- Growatt: pontos principais
+- Segundo a página de história da Growatt (lida em 23 de dezembro de 2026), a Growatt foi fundada em 2011 e tem sede em Shenzhen, na China. A KrAsia remonta uma empresa antecessora a maio de 2010, então as fontes divergem sobre o ano de fundação.
+- A KrAsia (7 de julho de 2026) e a EnergyTrend (18 de junho de 2026) citam Huizhou, em Guangdong, como principal base de produção e uma fábrica no Vietnã como base no exterior. A PromptQuorum não encontrou uma fonte que diga qual fábrica produz os equipamentos NOAH, NEXA ou AURA.
+- Segundo a KrAsia, a Growatt não tem capital aberto: seu terceiro pedido de IPO em Hong Kong é de 16 de junho de 2026. A KrAsia também relata acionistas ligados à IDG com cerca de 10,42% após uma transferência de novembro de 2025 e a saída da HongShan (Sequoia China) em janeiro de 2021. A PromptQuoru
+- As páginas de produto da Growatt listam NOAH 2000 (2.048 Wh, até 8.192 Wh), NEXA 2000 (2 kWh, até 8 kWh) e AURA 5000 (5 kWh) como armazenamento para varanda, além dos microinversores NEO. A PromptQuorum não os testou.
+- As páginas de produto em inglês da Growatt listam documentos para download sobre regras de conexão à rede, como VDE-AR-N 4105 e EN 50549; a PromptQuorum não os abriu. A PromptQuorum não encontrou menção a UL 3700 para esses produtos.
+- A ponte comunitária noah-mqtt lê dados do NOAH 2000 pelas APIs na nuvem da Growatt e exige credenciais de conta da Growatt (segundo seu README); o README do HelioBridge descreve uma rota MQTT local para NEXA 2000 e NOAH 2000, com limites declarados. A PromptQuorum não testou nenhum dos dois.
+- Growatt: perfil da empresa
+- Fundada em 2011; sede em Shenzhen; fábricas em Huizhou e Haiphong; sem capital aberto. Fontes: Growatt, KrAsia, PV Tech, lidas em 23 de dezembro de 2026.
+- Diagrama de dados da Growatt: fundada em 2011, sede em Shenzhen, fábricas em Huizhou e Haiphong, sem capital aberto
+- Segundo a página de história da Growatt (lida em 23 de dezembro de 2026), um grupo de pioneiros do setor liderado por David Ding "se reuniu em 2011 e fundou a Growatt" e estabeleceu a sede em Shenzhen. A KrAsia (7 de julho de 2026) remonta uma empresa antecessora a maio de 2010.
+- O site da Growatt descreve seu negócio como inversores fotovoltaicos, armazenamento de energia, recarga de veículos elétricos e gestão de energia. A KrAsia, citando o prospecto do IPO, relata que sistemas de armazenamento representaram 63,4% e inversores fotovoltaicos 29,8% da receita de 2025.
+- A Growatt não tem capital aberto. A EnergyTrend (18 de junho de 2026) relata que o pedido de 16 de junho de 2026 é a terceira tentativa em Hong Kong, depois de pedidos em 24 de junho de 2022 e 20 de março de 2023 que não resultaram em listagem. A PromptQuorum não encontrou relato de listagem até 23 
+- Segundo a Growatt e a KrAsia, a Growatt é uma fabricante de inversores fundada em 2011, com sede em Shenzhen, fábricas em Huizhou e Haiphong e um terceiro pedido de IPO em Hong Kong datado de 16 de junho de 2026.
+- Segundo a página de história da Growatt, a Growatt é uma empresa de inversores e armazenamento com sede em Shenzhen, na China; NEO, NOAH, NEXA e AURA são seus produtos para varanda, não seu ponto de partida.
+- Segundo a KrAsia (7 de julho de 2026), o prospecto da Growatt cita duas bases de fabricação: Huizhou, em Guangdong, na China, descrita como a base principal, e uma fábrica no exterior em Haiphong, no Vietnã, que a KrAsia diz produzir principalmente inversores fotovoltaicos. A EnergyTrend (18 de junh
+- A página de história da Growatt (lida em 23 de dezembro de 2026) diz que sua fábrica avançada em Huizhou começou a produzir em 2021. A PV Tech relatou em 20 de fevereiro de 2023 que a Growatt inaugurou a primeira fase da fábrica de Haiphong para inversores solares, inversores de armazenamento e bate
+- A PromptQuorum não encontrou uma fonte que nomeie a fábrica dos equipamentos NOAH 2000, NEXA 2000, AURA 5000 ou NEO. A marcação de país em cada equipamento ou na embalagem indica onde ele foi fabricado; a PromptQuorum não inspecionou nenhum equipamento.
+- Para compradores na Alemanha, o aviso legal alemão da Growatt (lido em 23 de dezembro de 2026) cita a Growatt New Energy GmbH, Max-Planck-Straße 36, 61381 Friedrichsdorf, registrada no tribunal de Frankfurt am Main sob o número HRB 91574. A página de história da Growatt diz que uma subsidiária nos P
+- Linha do tempo dos produtos para varanda
+- Datas de NEO, NOAH, NEXA e AURA conforme Growatt e pv magazine, lidas em 23 de dezembro de 2026.
+- Linha do tempo dos produtos para varanda da Growatt de 2011 a 2026: NEO, NOAH, NEXA e AURA
+- A página de história da Growatt (lida em 23 de dezembro de 2026) lista seu primeiro microinversor, o NEO 2000M-X, em 2023, o NEXA 2000, "sistema de armazenamento solar tudo em um para varanda", em 2024 e o produto de armazenamento para varanda AURA 5000 em 2025. Ela já lista uma solução de armazenam
+- A imprensa dá outras datas. A pv magazine relatou a bateria NOAH 2000 junto com o microinversor NEO 800TL-X em 1º de abril de 2024, o NEXA 2000 em 11 de março de 2025 e o AURA 5000 em 3 de fevereiro de 2026. Um comunicado da Growatt de 19 de maio de 2025 apresenta o NEXA 2000 na Intersolar Europe 20
+- Linha de armazenamento para varanda
+- Capacidades conforme as páginas de produto em inglês da Growatt, lidas em 23 de dezembro de 2026.
+- Gráfico das capacidades de armazenamento para varanda da Growatt: NOAH 2000, NEXA 2000 e AURA 5000
+- Segundo as páginas de produto da Growatt (lidas em 23 de dezembro de 2026), a linha para varanda tem três sistemas de armazenamento e uma linha de microinversores. A tabela mostra os números dessas páginas; a PromptQuorum não testou nenhum dos produtos.
+- A página do NEO 600-1000M-X lista dois rastreadores MPP, grau de proteção IP67 e "eficiência máxima de 97,3%". A página do NOAH 2000 diz que o sistema "usa o microinversor NEO" e é compatível com conectores H4; a pv magazine relatou em 1º de abril de 2024 que o par do lançamento era o NEO 800TL-X.
+- 2.048 Wh; até 8.192 Wh (4 unidades)
+- 5 kWh; 20 kWh com 4 unidades
+- Home Assistant e controle local
+- Segundo seu README, o projeto comunitário noah-mqtt lê dados do NOAH 2000 pelas APIs web e de aplicativo da Growatt e exige credenciais de conta da Growatt (licença Apache-2.0). O README acrescenta que a Growatt implementou bloqueios de IP que afetam bastante o acesso a essas APIs do aplicativo.
+- O README do HelioBridge descreve um servidor MQTT local para o armazenamento para varanda da Growatt, que funciona no lugar da nuvem do fabricante. O autor diz que o desenvolveu com um NEXA 2000, que o suporte ao NOAH 2000 vem de tabelas de registradores de terceiros e nunca rodou em hardware, que é
+- Os guias de Modbus sobre TCP para Home Assistant que a PromptQuorum encontrou tratam de outros inversores da Growatt por adaptadores RS485, não do NOAH 2000. A PromptQuorum não testou esses projetos e não sabe se a Growatt oferece suporte a esse uso.
+- Documentos de regras de rede listados nas páginas de produto em inglês da Growatt; a PromptQuorum não os abriu. Lidas em 23 de dezembro de 2026.
+- Visão geral dos documentos de regras de rede listados nas páginas da Growatt para Alemanha, Espanha, Itália e França
+- O site da Growatt (lido em 23 de dezembro de 2026) cita sistemas instalados em "mais de 190" países. A KrAsia relata uma divisão da receita de 2025 de 32,4% na Europa e 25,6% nas Américas, dos quais 15,8% nos EUA; esses números abrangem todos os produtos, não os kits para varanda.
+- As páginas NEXA 2000 e AURA 5000 da Growatt listam documentos para download com títulos sobre VDE-AR-N 4105 (Alemanha) e EN 50549, e a página do AURA 5000 também sobre C10 (França). A página do NEO 600-1000M-X lista arquivos com nomes de regras espanholas (UNE 217002, NTS), italianas (CEI 0-21) e fr
+- Coreia: o kidd.co.kr (9 de junho de 2026) cita a Growatt Korea, que planeja fornecer produtos solares e ESS em etapas após a certificação e os trâmites regulatórios, e lista o AURA 5000 entre os produtos residenciais exibidos na SNEC 2026. A PromptQuorum não encontrou oferta de varejistas coreanos p
+- Japão: em um comunicado divulgado pela pv magazine em 13 de março de 2024, a Growatt diz que mostrou na Smart Energy Week 2024, em Tóquio, inversores preparados para baterias, uma bateria APX, inversores off-grid e estações de energia portáteis; produtos para varanda não constam dessa lista.
+- EUA: a PromptQuorum não encontrou menção a UL 3700 para NEO, NOAH, NEXA ou AURA nas páginas da Growatt lidas.
+- O Ministério das Finanças da China anunciou em 9 de janeiro de 2026 que o reembolso de IVA na exportação de produtos fotovoltaicos termina em 1º de abril de 2026 e que o de produtos de bateria cai de 9% para 6% entre 1º de abril e 31 de dezembro de 2026 e termina em 1º de janeiro de 2027 (segundo a 
+- As regras de conexão à rede, registro e certificação variam por país, estado e concessionária; este perfil não é aconselhamento jurídico nem elétrico. Consulte sua concessionária ou um eletricista qualificado.
+- Onde a Growatt se encaixa
+- Agrupamento da PromptQuorum da cadeia de suprimentos de energia solar para varanda; a Growatt se descreve como fornecedora de soluções de energia distribuída.
+- Diagrama da cadeia de suprimentos de energia solar para varanda: fabricantes de painéis, eletrônica de inversores e baterias, vendedores de kits
+- A PromptQuorum divide a cadeia de suprimentos de energia solar para varanda em três camadas: fabricantes de painéis, fabricantes de eletrônica de inversores e baterias, e vendedores de kits que empacotam os dois. O site da Growatt (lido em 23 de dezembro de 2026) descreve a empresa como "Global Lead
+- Hoymiles, Deye, APsystems, Enphase e GoodWe também costumam ser agrupadas nessa camada, enquanto Anker SOLIX, EcoFlow e Zendure vendem kits prontos com marca própria. Esse agrupamento é uma simplificação editorial, não uma conclusão das fontes abaixo, e várias dessas empresas atuam em mais de uma ca
+- A afirmação da própria Growatt (S&P Global, 2024) e o dado da Frost & Sullivan na cobertura do prospecto (2025) medem coisas diferentes.
+- Duas afirmações de ranking mostradas separadamente: S&P Global 2024 de inversores residenciais e Frost & Sullivan 2025 de inversores de armazenamento
+- Segundo um comunicado da Growatt de 23 de julho de 2025 (pv magazine, lido em 23 de dezembro de 2026), o 2024 PV Inverter Market Tracker da S&P Global Commodity Insights classifica a Growatt como a fornecedora nº 1 do mundo de inversores fotovoltaicos residenciais, entre as 3 primeiras em inversores
+- Segundo a página de história da Growatt (lida em 23 de dezembro de 2026), a Growatt foi fundada em 2011 e tem sede em Shenzhen, na China. Seu site lista inversores fotovoltaicos, armazenamento de energia, recarga de veículos elétricos e gestão de energia; a linha para varanda são os microinversores 
+- Segundo a KrAsia (7 de julho de 2026), o prospecto da Growatt cita Huizhou, em Guangdong, na China, como principal base de produção e uma fábrica em Haiphong, no Vietnã. A PromptQuorum não encontrou fonte que nomeie a fábrica dos equipamentos NOAH, NEXA ou AURA; a marcação no equipamento indica o pa
+- Segundo a página de história da Growatt (lida em 23 de dezembro de 2026), a empresa tem sede em Shenzhen, na China. Na Alemanha, seu aviso legal cita a Growatt New Energy GmbH em Friedrichsdorf, e a página de história diz que uma subsidiária nos Países Baixos atua como sede europeia.
+- Quem é dona da Growatt e ela tem capital aberto?
+- Segundo a KrAsia (7 de julho de 2026), a Growatt não tem capital aberto e pediu um IPO em Hong Kong pela terceira vez em 16 de junho de 2026. A KrAsia também relata acionistas ligados à IDG com cerca de 10,42% após uma transferência de novembro de 2025 e a saída da HongShan (Sequoia China) em janeir
+- A Growatt é uma startup de energia solar para varanda?
+- Segundo a página de história da Growatt (lida em 23 de dezembro de 2026), a empresa foi fundada em 2011 e lista lançamentos de inversores desde 2012 e uma solução de armazenamento residencial em 2015; ela lista seu primeiro microinversor em 2023. Nesse relato, os produtos para varanda ampliam um neg
+- O que são NEO, NOAH, NEXA e AURA?
+- Segundo as páginas de produto da Growatt (lidas em 23 de dezembro de 2026), NEO é uma linha de microinversores, NOAH 2000 é um armazenamento acoplado em CC que usa um microinversor NEO, NEXA 2000 é um sistema de armazenamento tudo em um com quatro entradas MPPT e AURA 5000 é uma bateria plug-in acop
+- Que capacidades a Growatt lista para o armazenamento de varanda?
+- Segundo as páginas de produto da Growatt (lidas em 23 de dezembro de 2026), o NOAH 2000 tem 2.048 Wh e até 8.192 Wh com quatro baterias, o NEXA 2000 é listado com 2 kWh e até 8 kWh, e o AURA 5000 com 5 kWh. A PromptQuorum não mediu nenhuma capacidade.
+- Quais mercados a Growatt documenta?
+- Segundo a Growatt (lida em 23 de dezembro de 2026), há sistemas instalados em mais de 190 países. Suas páginas de produto em inglês listam documentos de regras de rede como VDE-AR-N 4105 e EN 50549, que a PromptQuorum não abriu. A imprensa especializada coreana (9 de junho de 2026) cita a Growatt Ko
+- A Growatt é vendida nos EUA?
+- A KrAsia relata que os EUA representaram 15,8% da receita da Growatt em 2025, somando todos os produtos. A PromptQuorum não encontrou menção a UL 3700 para NEO, NOAH, NEXA ou AURA nas páginas da Growatt lidas em 23 de dezembro de 2026; essa ausência não decide a questão.
+- Como a Growatt está classificada entre as marcas de inversores residenciais?
+- Segundo um comunicado da Growatt de 23 de julho de 2025, o tracker da S&P Global Commodity Insights a classifica como a fornecedora nº 1 do mundo de inversores fotovoltaicos residenciais em 2024. A EnergyTrend (18 de junho de 2026) relata que dados da Frost & Sullivan citados no prospecto a colocam 
+- A Growatt oferece controle local com Home Assistant?
+- As páginas do NOAH 2000 e do NEXA 2000 lidas em 23 de dezembro de 2026 não indicam uma interface local. Existem projetos comunitários: o noah-mqtt usa as APIs na nuvem da Growatt com credenciais (segundo seu README) e o HelioBridge descreve uma rota local com limites declarados. A PromptQuorum não t
+- Em que a Growatt difere de Anker, EcoFlow e Zendure?
+- A PromptQuorum agrupa a Growatt entre os fabricantes de eletrônica de inversores e baterias, e Anker SOLIX, EcoFlow e Zendure entre os vendedores de kits prontos. É uma simplificação editorial, e várias dessas empresas atuam em mais de uma camada.
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — fundação, sede, fábricas, datas de produtos (lida em 23 de dezembro de 2026)
+- [Growatt: Products](https://en.growatt.com/products) — lista de produtos (lida em 23 de dezembro de 2026)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage), [NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage), [AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery), [NEO 600-1000M-X](https://en.growatt.com/products/neo-600-
+- [Growatt Alemanha: aviso legal](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH (lido em 23 de dezembro de 2026)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 7 de julho de 2026
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 18 de junho de 2026
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 20 de fevereiro de 2023
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 1º de abril de 2024
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 11 de março de 2025
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 3 de fevereiro de 2026
+- [pv magazine: comunicado da Growatt sobre o NEXA 2000 na Intersolar Europe 2025](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 19 de maio de 2025
+- [pv magazine: comunicado da Growatt sobre o ranking de inversores residenciais de 2024](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 23 de julho de 2025
+- [pv magazine: comunicado da Growatt sobre a Smart Energy Week 2024 no Japão](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 13 de março de 2024
+- [kidd.co.kr: Growatt na SNEC 2026 (em coreano)](https://kidd.co.kr/news/246270) — 9 de junho de 2026
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — anúncio de 9 de janeiro de 2026
+- [README do noah-mqtt](https://github.com/mtrossbach/noah-mqtt) e [README do HelioBridge](https://github.com/longsleep/heliobridge) — projetos comunitários (lidos em 23 de dezembro de 2026)
+- Growatt: بلد المنشأ والتصنيع والملكية ومنتجات الشرفة
+- من أين شركة Growatt؟ بلد المنشأ ونبذة عن الشركة
+- من أين شركة Growatt؟ نبذة وفق موقع Growatt والصحافة: المقر في شنتشن، ومصنعا هويتشو وهايفونغ، وطلب الإدراج في هونغ كونغ 2026، وتخزين الشرفات.
+- قراء يريدون معرفة من أين جاءت Growatt ومن يقف خلفها، بعيدًا عن غرض المقارنة للشراء
+- وفق صفحة تاريخ Growatt والتقارير الصحفية، وقد قُرئت جميعها في 23 ديسمبر 2026، فإن Growatt شركة لتصنيع العاكسات الشمسية وتخزين الطاقة تأسست عام 2011، ومقرها في شنتشن بالصين، ولها مصنعان في هويتشو بالصين وهايفونغ في فيتنام. الشركة غير مدرجة في البورصة: تفيد KrAsia بأن طلبها الثالث للإدراج في هونغ كونغ
+- **وفق موقع Growatt وKrAsia (قُرئا في 23 ديسمبر 2026)، Growatt شركة عاكسات تأسست عام 2011 ومقرها شنتشن ولها مصنعان في هويتشو وهايفونغ. هي غير مدرجة في البورصة، وقدمت طلب إدراج في هونغ كونغ في 16 يونيو 2026. لم تختبر PromptQuorum منتجاتها.**
+- وفق صفحة تاريخ Growatt (قُرئت في 23 ديسمبر 2026)، تأسست Growatt عام 2011 وجعلت مقرها في شنتشن بالصين. وتعيد KrAsia شركة سابقة لها إلى مايو 2010، لذا تختلف المصادر في سنة التأسيس.
+- تذكر KrAsia (7 يوليو 2026) وEnergyTrend (18 يونيو 2026) هويتشو في قوانغدونغ قاعدةً رئيسية للإنتاج ومصنعًا في فيتنام قاعدةً خارجية. لم تجد PromptQuorum مصدرًا يسمّي المصنع الذي تُنتج فيه وحدات NOAH أو NEXA أو AURA.
+- وفق KrAsia، Growatt غير مدرجة، وطلبها الثالث للإدراج في هونغ كونغ مؤرخ في 16 يونيو 2026. وتفيد KrAsia أيضًا بأن مساهمين مرتبطين بـ IDG يملكون نحو 10.42% بعد تحويل في نوفمبر 2025، وأن HongShan (سيكويا الصين) خرجت في يناير 2021. لم تفتح PromptQuorum وثائق الطلب.
+- تعرض صفحات منتجات Growatt الأنظمة NOAH 2000 (2,048 Wh، حتى 8,192 Wh) وNEXA 2000 (2 kWh، حتى 8 kWh) وAURA 5000 (5 kWh) تخزينًا للشرفات، إضافة إلى عاكسات NEO الدقيقة. لم تختبرها PromptQuorum.
+- تسرد صفحات منتجات Growatt الإنجليزية ملفات للتنزيل عن قواعد ربط الشبكة مثل VDE-AR-N 4105 وEN 50549، ولم تفتحها PromptQuorum. لم تجد PromptQuorum أي ذكر لـ UL 3700 لهذه المنتجات.
+- يقرأ جسر noah-mqtt المجتمعي بيانات NOAH 2000 عبر واجهات Growatt السحابية ويحتاج إلى بيانات حساب Growatt (وفق ملف README الخاص به)؛ ويصف README الخاص بـ HelioBridge مسار MQTT محليًا لـ NEXA 2000 وNOAH 2000 مع قيود معلنة. لم تختبر PromptQuorum أيًّا منهما.
+- تأسست 2011؛ المقر في شنتشن؛ مصنعان في هويتشو وهايفونغ؛ غير مدرجة. المصادر: Growatt وKrAsia وPV Tech، قُرئت في 23 ديسمبر 2026.
+- رسم لبيانات شركة Growatt: تأسست 2011، المقر في شنتشن، مصنعان في هويتشو وهايفونغ، غير مدرجة
+- وفق صفحة تاريخ Growatt (قُرئت في 23 ديسمبر 2026)، «اجتمعت في عام 2011» مجموعة من رواد القطاع بقيادة David Ding «وأسست Growatt» وجعلت المقر في شنتشن. وتعيد KrAsia (7 يوليو 2026) شركة سابقة لها إلى مايو 2010.
+- يصف موقع Growatt نشاطها بأنه عاكسات كهروضوئية وتخزين طاقة وشحن مركبات كهربائية وإدارة طاقة. وتفيد KrAsia، نقلًا عن نشرة الإصدار، بأن أنظمة تخزين الطاقة شكلت 63.4% من إيرادات 2025 والعاكسات الكهروضوئية 29.8%.
+- Growatt غير مدرجة. تفيد EnergyTrend (18 يونيو 2026) بأن طلب 16 يونيو 2026 هو محاولتها الثالثة في هونغ كونغ بعد طلبين في 24 يونيو 2022 و20 مارس 2023 لم يؤديا إلى إدراج. لم تجد PromptQuorum أي تقرير عن إدراج حتى 23 ديسمبر 2026.
+- وفق Growatt وKrAsia، Growatt شركة عاكسات تأسست عام 2011 ومقرها شنتشن ولها مصنعان في هويتشو وهايفونغ، وطلبها الثالث للإدراج في هونغ كونغ مؤرخ في 16 يونيو 2026.
+- وفق صفحة تاريخ Growatt، هي شركة عاكسات وتخزين مقرها شنتشن بالصين؛ وتعد NEO وNOAH وNEXA وAURA منتجاتها للشرفات، لا نقطة بدايتها.
+- وفق KrAsia (7 يوليو 2026)، تذكر نشرة إصدار Growatt قاعدتي تصنيع: هويتشو في قوانغدونغ بالصين وتوصف بأنها القاعدة الرئيسية، ومصنع خارجي في هايفونغ بفيتنام تقول KrAsia إنه ينتج أساسًا العاكسات الكهروضوئية. وتذكر EnergyTrend (18 يونيو 2026) أيضًا قاعدة في هويتشو ومصنعًا في فيتنام.
+- تقول صفحة تاريخ Growatt (قُرئت في 23 ديسمبر 2026) إن مصنعها المتقدم في هويتشو بدأ الإنتاج عام 2021. وأفادت PV Tech في 20 فبراير 2023 بأن Growatt دشنت المرحلة الأولى من مصنع هايفونغ للعاكسات الشمسية وعاكسات التخزين والبطاريات، بطاقة مخططة تبلغ 500,000 عاكس و100,000 بطارية سنويًا.
+- لم تجد PromptQuorum مصدرًا يسمّي المصنع الذي تُنتج فيه وحدات NOAH 2000 أو NEXA 2000 أو AURA 5000 أو NEO. وتبيّن علامة بلد الصنع على كل وحدة أو عبوتها مكان تصنيعها؛ ولم تفحص PromptQuorum أي وحدة.
+- للمشترين في ألمانيا، يذكر الإشعار القانوني الألماني لـ Growatt (قُرئ في 23 ديسمبر 2026) شركة Growatt New Energy GmbH، العنوان Max-Planck-Straße 36, 61381 Friedrichsdorf، المسجلة في محكمة فرانكفورت أم ماين برقم HRB 91574. وتقول صفحة تاريخ Growatt إن فرعًا في هولندا أُنشئ عام 2018 يعمل مقرًا أوروبيًا 
+- الجدول الزمني لمنتجات الشرفة
+- تواريخ NEO وNOAH وNEXA وAURA وفق Growatt وpv magazine، قُرئت في 23 ديسمبر 2026.
+- جدول زمني لمنتجات Growatt للشرفات من 2011 إلى 2026: NEO وNOAH وNEXA وAURA
+- تسرد صفحة تاريخ Growatt (قُرئت في 23 ديسمبر 2026) أول عاكس دقيق لها، NEO 2000M-X، تحت عام 2023، وNEXA 2000 «نظام تخزين شمسي متكامل للشرفات» تحت 2024، ومنتج تخزين الشرفات AURA 5000 تحت 2025. وهي تسرد حلًا لتخزين الطاقة المنزلية منذ 2015.
+- تعطي التغطية الصحفية تواريخ مختلفة. أفادت pv magazine ببطارية NOAH 2000 مع العاكس الدقيق NEO 800TL-X في 1 أبريل 2024، وبـ NEXA 2000 في 11 مارس 2025، وبـ AURA 5000 في 3 فبراير 2026. ويعرض بيان صحفي لـ Growatt بتاريخ 19 مايو 2025 NEXA 2000 في Intersolar Europe 2025.
+- السعات وفق صفحات منتجات Growatt الإنجليزية، قُرئت في 23 ديسمبر 2026.
+- مخطط لسعات تخزين الشرفات من Growatt: NOAH 2000 وNEXA 2000 وAURA 5000
+- وفق صفحات منتجات Growatt (قُرئت في 23 ديسمبر 2026)، تضم مجموعة الشرفات ثلاثة أنظمة تخزين وخط عاكسات دقيقة. يعرض الجدول الأرقام كما وردت في تلك الصفحات؛ ولم تختبر PromptQuorum أيًّا من المنتجات.
+- تسرد صفحة NEO 600-1000M-X من Growatt متتبعين MPP ودرجة حماية IP67 و«أقصى كفاءة 97.3%». وتقول صفحة NOAH 2000 إن النظام «يستخدم العاكس الدقيق NEO» ويتوافق مع موصلات H4؛ وأفادت pv magazine في 1 أبريل 2024 بأن الزوج عند الإطلاق كان NEO 800TL-X.
+- 2,048 Wh؛ حتى 8,192 Wh (4 وحدات)
+- تيار متردد / مدخل 2,300 W
+- Home Assistant والتحكم المحلي
+- وفق ملف README الخاص به، يقرأ مشروع noah-mqtt المجتمعي بيانات NOAH 2000 عبر واجهات Growatt للويب والتطبيق ويحتاج إلى بيانات حساب Growatt (رخصة Apache-2.0). ويضيف README أن Growatt طبقت إجراءات حظر لعناوين IP تؤثر كثيرًا في الوصول إلى واجهات التطبيق هذه.
+- يصف README الخاص بـ HelioBridge خادم MQTT محليًا لتخزين الشرفات من Growatt يعمل بدلًا من سحابة الشركة. ويقول مؤلفه إنه طُوّر على NEXA 2000، وإن دعم NOAH 2000 مأخوذ من جداول سجلات لطرف ثالث ولم يُشغَّل قط على جهاز فعلي، وإنه مشروع شخصي لا صلة له بـ Growatt، وإن الكتابة في سجلات غير موثقة ليست آمنة.
+- أدلة Modbus عبر TCP الخاصة بـ Home Assistant التي وجدتها PromptQuorum تتناول عاكسات Growatt الأخرى عبر محولات RS485، لا NOAH 2000. لم تختبر PromptQuorum أيًّا من هذه المشاريع ولا تعلم هل تدعم Growatt هذا الاستخدام.
+- وثائق قواعد الشبكة المدرجة في صفحات منتجات Growatt الإنجليزية؛ لم تفتحها PromptQuorum. قُرئت في 23 ديسمبر 2026.
+- نظرة عامة على وثائق قواعد الشبكة المدرجة في صفحات Growatt لألمانيا وإسبانيا وإيطاليا وفرنسا
+- يذكر موقع Growatt (قُرئ في 23 ديسمبر 2026) أنظمة مركبة في «أكثر من 190» دولة. وتفيد KrAsia بتوزيع إيرادات 2025 بنسبة 32.4% لأوروبا و25.6% للأمريكتين، منها 15.8% للولايات المتحدة؛ وتشمل هذه الأرقام جميع المنتجات لا مجموعات الشرفات.
+- تسرد صفحتا NEXA 2000 وAURA 5000 من Growatt ملفات للتنزيل بعناوين تخص VDE-AR-N 4105 (ألمانيا) وEN 50549، وتسرد صفحة AURA 5000 أيضًا C10 (فرنسا). وتسرد صفحة NEO 600-1000M-X ملفات بأسماء قواعد إسبانية (UNE 217002 وNTS) وإيطالية (CEI 0-21) وفرنسية (C10/C11). لم تفتح PromptQuorum هذه الوثائق ولا تستطيع ا
+- كوريا: تنقل kidd.co.kr (9 يونيو 2026) عن Growatt Korea أنها تخطط لتوريد منتجات الطاقة الشمسية وتخزين الطاقة على مراحل بعد الاعتماد والإجراءات التنظيمية، وتذكر AURA 5000 بين المنتجات السكنية المعروضة في SNEC 2026. لم تجد PromptQuorum عرضًا لدى تجار التجزئة الكوريين لمنتجات الشرفة من Growatt.
+- اليابان: في بيان صحفي نشرته pv magazine في 13 مارس 2024، تقول Growatt إنها عرضت في Smart Energy Week 2024 في طوكيو عاكسات جاهزة للبطاريات وبطارية APX وعاكسات خارج الشبكة ومحطات طاقة محمولة؛ ولا ترد منتجات الشرفة في تلك القائمة.
+- الولايات المتحدة: لم تجد PromptQuorum أي ذكر لـ UL 3700 لمنتجات NEO أو NOAH أو NEXA أو AURA في صفحات Growatt المقروءة.
+- أعلنت وزارة المالية الصينية في 9 يناير 2026 أن استرداد ضريبة القيمة المضافة على صادرات المنتجات الكهروضوئية ينتهي في 1 أبريل 2026، وأن استرداد منتجات البطاريات ينخفض من 9% إلى 6% بين 1 أبريل و31 ديسمبر 2026 وينتهي في 1 يناير 2027 (وفق PV Tech). ولا تذكر التقارير التي قرأتها PromptQuorum أي منتجات Gr
+- تختلف قواعد ربط الشبكة والتسجيل والاعتماد بحسب البلد والولاية وشركة الكهرباء؛ وهذا التعريف ليس استشارة قانونية أو كهربائية. راجع شركة الكهرباء أو كهربائيًا مؤهلًا.
+- تصنيف PromptQuorum لسلسلة توريد الطاقة الشمسية للشرفات؛ وتصف Growatt نفسها بأنها مزود حلول للطاقة الموزعة.
+- رسم لسلسلة توريد الطاقة الشمسية للشرفات: مصنعو الألواح وإلكترونيات العاكسات والبطاريات وبائعو المجموعات
+- تقسم PromptQuorum سلسلة توريد الطاقة الشمسية للشرفات إلى ثلاث طبقات: مصنعو الألواح، ومصنعو إلكترونيات العاكسات والبطاريات، وبائعو المجموعات الذين يجمعون الاثنين. يصف موقع Growatt (قُرئ في 23 ديسمبر 2026) الشركة بأنها «Global Leading Distributed Energy Solution Provider»؛ ومنتجاتها للشرفات إلكترونيات
+- وكثيرًا ما تُدرج Hoymiles وDeye وAPsystems وEnphase وGoodWe في هذه الطبقة أيضًا، بينما تبيع Anker SOLIX وEcoFlow وZendure مجموعات جاهزة بعلاماتها الخاصة. هذا التجميع تبسيط تحريري وليس استنتاجًا من المصادر أدناه، وتعمل عدة شركات منها في أكثر من طبقة.
+- ادعاء Growatt نفسها (S&P Global، 2024) ورقم Frost & Sullivan في تغطية نشرة الإصدار (2025) يقيسان أمرين مختلفين.
+- ادعاءان للترتيب معروضان منفصلين: S&P Global 2024 للعاكسات السكنية وFrost & Sullivan 2025 لعاكسات التخزين
+- وفق بيان صحفي لـ Growatt بتاريخ 23 يوليو 2025 (pv magazine، قُرئ في 23 ديسمبر 2026)، يصنف PV Inverter Market Tracker لعام 2024 من S&P Global Commodity Insights شركة Growatt في المرتبة الأولى عالميًا بين موردي العاكسات الكهروضوئية السكنية، وضمن أول 3 في العاكسات الهجينة وأول 5 في العاكسات الكهروضوئية
+- وفق صفحة تاريخ Growatt (قُرئت في 23 ديسمبر 2026)، تأسست Growatt عام 2011 ومقرها في شنتشن بالصين. ويسرد موقعها العاكسات الكهروضوئية وتخزين الطاقة وشحن المركبات الكهربائية وإدارة الطاقة؛ وتتألف مجموعة الشرفات من عاكسات NEO الدقيقة وأنظمة التخزين NOAH وNEXA وAURA.
+- وفق KrAsia (7 يوليو 2026)، تذكر نشرة إصدار Growatt هويتشو في قوانغدونغ بالصين قاعدةً رئيسية للإنتاج ومصنعًا في هايفونغ بفيتنام. لم تجد PromptQuorum مصدرًا يسمّي المصنع الذي تُنتج فيه وحدات NOAH أو NEXA أو AURA؛ وتبيّن العلامة على الوحدة بلد الصنع، ولم تفحص PromptQuorum أي وحدة.
+- وفق صفحة تاريخ Growatt (قُرئت في 23 ديسمبر 2026)، مقر الشركة في شنتشن بالصين. وفي ألمانيا يذكر إشعارها القانوني شركة Growatt New Energy GmbH في Friedrichsdorf، وتقول صفحة التاريخ إن فرعًا في هولندا يعمل مقرًا أوروبيًا.
+- من يملك Growatt وهل هي مدرجة؟
+- وفق KrAsia (7 يوليو 2026)، Growatt غير مدرجة وقدمت طلب إدراج في هونغ كونغ للمرة الثالثة في 16 يونيو 2026. وتفيد KrAsia أيضًا بأن مساهمين مرتبطين بـ IDG يملكون نحو 10.42% بعد تحويل في نوفمبر 2025، وأن HongShan (سيكويا الصين) خرجت في يناير 2021. لم تقرأ PromptQuorum أي تقرير عن إدراج حتى 23 ديسمبر 202
+- هل Growatt شركة ناشئة في الطاقة الشمسية للشرفات؟
+- وفق صفحة تاريخ Growatt (قُرئت في 23 ديسمبر 2026)، تأسست الشركة عام 2011 وتسرد إطلاق عاكسات منذ 2012 وحلًا لتخزين الطاقة المنزلية عام 2015؛ وتسرد أول عاكس دقيق لها في 2023. وفق هذا السرد، تمتد منتجات الشرفات من نشاط عاكسات قائم.
+- ما هي NEO وNOAH وNEXA وAURA؟
+- وفق صفحات منتجات Growatt (قُرئت في 23 ديسمبر 2026)، NEO خط عاكسات دقيقة، وNOAH 2000 تخزين بربط تيار مستمر يستخدم عاكسًا دقيقًا من NEO، وNEXA 2000 نظام تخزين متكامل بأربعة مداخل MPPT، وAURA 5000 بطارية قابلة للتوصيل بربط تيار متردد. لم تختبرها PromptQuorum.
+- ما السعات التي تذكرها Growatt لتخزين الشرفات؟
+- وفق صفحات منتجات Growatt (قُرئت في 23 ديسمبر 2026)، تبلغ سعة NOAH 2000 نحو 2,048 Wh وحتى 8,192 Wh مع أربع بطاريات، وتُدرج NEXA 2000 بسعة 2 kWh وحتى 8 kWh، وAURA 5000 بسعة 5 kWh. لم تقس PromptQuorum أي سعة.
+- ما الأسواق التي توثقها Growatt؟
+- وفق Growatt (قُرئت في 23 ديسمبر 2026)، توجد أنظمة مركبة في أكثر من 190 دولة. وتسرد صفحات منتجاتها الإنجليزية وثائق قواعد الشبكة مثل VDE-AR-N 4105 وEN 50549، ولم تفتحها PromptQuorum. وتنقل صحافة القطاع الكورية (9 يونيو 2026) عن Growatt Korea خطة توريد على مراحل بعد الاعتماد.
+- تفيد KrAsia بأن الولايات المتحدة شكلت 15.8% من إيرادات Growatt عام 2025 عبر جميع المنتجات. لم تجد PromptQuorum أي ذكر لـ UL 3700 لمنتجات NEO أو NOAH أو NEXA أو AURA في صفحات Growatt المقروءة في 23 ديسمبر 2026؛ وهذا الغياب لا يحسم المسألة.
+- وفق بيان صحفي لـ Growatt بتاريخ 23 يوليو 2025، يصنفها متتبع S&P Global Commodity Insights أول مورد عالمي للعاكسات الكهروضوئية السكنية عن 2024. وتفيد EnergyTrend (18 يونيو 2026) بأن بيانات Frost & Sullivan في نشرة الإصدار تضعها ثالثة بين موردي عاكسات تخزين الطاقة السكنية عن 2025. لم تفتح PromptQuorum
+- لا تذكر صفحتا NOAH 2000 وNEXA 2000 المقروءتان في 23 ديسمبر 2026 واجهة محلية. توجد مشاريع مجتمعية: يستخدم noah-mqtt واجهات Growatt السحابية ببيانات حساب (وفق README الخاص به)، ويصف HelioBridge مسارًا محليًا بقيود معلنة. لم تختبر PromptQuorum أيًّا منهما.
+- بم تختلف Growatt عن Anker وEcoFlow وZendure؟
+- تصنف PromptQuorum شركة Growatt مع مصنعي إلكترونيات العاكسات والبطاريات، وAnker SOLIX وEcoFlow وZendure مع بائعي المجموعات الجاهزة. هذا تبسيط تحريري، وتعمل عدة شركات منها في أكثر من طبقة.
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — التأسيس والمقر والمصانع وتواريخ المنتجات (قُرئت في 23 ديسمبر 2026)
+- [Growatt: Products](https://en.growatt.com/products) — قائمة المنتجات (قُرئت في 23 ديسمبر 2026)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage) و[NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage) و[AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery) و[NEO 600-1000M-X](https://en.growatt.com/products/neo-600-
+- [Growatt ألمانيا: الإشعار القانوني](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH (قُرئ في 23 ديسمبر 2026)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 7 يوليو 2026
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 18 يونيو 2026
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 20 فبراير 2023
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 1 أبريل 2024
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 11 مارس 2025
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 3 فبراير 2026
+- [pv magazine: بيان Growatt الصحفي عن NEXA 2000 في Intersolar Europe 2025](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 19 مايو 2025
+- [pv magazine: بيان Growatt الصحفي عن ترتيب العاكسات السكنية لعام 2024](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 23 يوليو 2025
+- [pv magazine: بيان Growatt الصحفي عن Smart Energy Week 2024 في اليابان](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 13 مارس 2024
+- [kidd.co.kr: Growatt في SNEC 2026 (بالكورية)](https://kidd.co.kr/news/246270) — 9 يونيو 2026
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — إعلان 9 يناير 2026
+- [README الخاص بـ noah-mqtt](https://github.com/mtrossbach/noah-mqtt) و[README الخاص بـ HelioBridge](https://github.com/longsleep/heliobridge) — مشاريع مجتمعية (قُرئت في 23 ديسمبر 2026)
+- Growatt: 제조국, 본사, 소유 구조와 발코니 제품군
+- Growatt는 어느 나라 회사인가: 제조국과 기업 개요
+- Growatt는 어느 나라 회사일까요? 공식 사이트와 보도 기준으로 본사 선전, 공장 후이저우와 하이퐁, 2026년 홍콩 IPO 신청, 발코니 저장 제품군을 정리했습니다.
+- Growatt가 어느 나라 회사이고 누가 운영하는지 알고 싶은 독자(구매 비교와는 다른 목적)
+- Growatt 연혁 페이지와 보도(모두 2026년 12월 23일에 읽은 자료)에 따르면, Growatt는 2011년에 설립된 태양광 인버터 및 에너지 저장 제조사이며, 본사는 중국 선전에, 공장은 중국 후이저우와 베트남 하이퐁에 있습니다. 상장하지 않았으며, KrAsia는 2026년 6월 16일 세 번째 홍콩 IPO 신청을 보도했습니다. 발코니 제품군은 NEO 마이크로 인버터와 NOAH, NEXA, AURA 저장 시스템입니다. 이 페이지는 기업 배경만 다룹니다. PromptQuorum은 Growatt 제품을 테스트하지 않았으며, 구
+- **Growatt 공식 사이트와 KrAsia(2026년 12월 23일에 읽음)에 따르면, Growatt는 2011년 설립되어 선전에 본사를 둔 인버터 제조사이며 후이저우와 하이퐁에 공장이 있습니다. 상장하지 않았고 2026년 6월 16일 홍콩 IPO를 신청했습니다. PromptQuorum은 제품을 테스트하지 않았습니다.**
+- Growatt 연혁 페이지(2026년 12월 23일에 읽음)에 따르면 Growatt는 2011년에 설립되어 중국 선전에 본사를 두었습니다. KrAsia는 전신 회사를 2010년 5월로 보고 있어, 설립 연도는 출처마다 다릅니다.
+- KrAsia(2026년 7월 7일)와 EnergyTrend(2026년 6월 18일)는 광둥성 후이저우를 주요 생산 기지로, 베트남 공장을 해외 기지로 꼽습니다. NOAH, NEXA, AURA 제품이 어느 공장에서 만들어지는지 밝힌 출처는 PromptQuorum이 찾지 못했습니다.
+- KrAsia에 따르면 Growatt는 상장하지 않았으며, 세 번째 홍콩 IPO 신청은 2026년 6월 16일자입니다. KrAsia는 또한 IDG 계열 주주가 2025년 11월 지분 이전 후 약 10.42%이며 HongShan(홍산중국)이 2021년 1월 투자에서 나갔다고 보도했습니다. PromptQuorum은 신청 서류를 열어 보지 않았습니다.
+- Growatt 제품 페이지는 NOAH 2000(2,048 Wh, 최대 8,192 Wh), NEXA 2000(2 kWh, 최대 8 kWh), AURA 5000(5 kWh)을 발코니 저장 제품으로, NEO 마이크로 인버터와 함께 소개합니다. PromptQuorum은 테스트하지 않았습니다.
+- Growatt 영어 제품 페이지에는 VDE-AR-N 4105, EN 50549 같은 계통 연계 규정 문서가 다운로드 목록으로 올라 있으나 PromptQuorum은 열어 보지 않았습니다. 이 제품들에 대한 UL 3700 언급은 찾지 못했습니다.
+- 커뮤니티 noah-mqtt 브리지는 Growatt 클라우드 API로 NOAH 2000 데이터를 읽으며 Growatt 계정 정보가 필요합니다(README 기준). HelioBridge README는 NEXA 2000과 NOAH 2000용 로컬 MQTT 경로를 명시된 제한과 함께 설명합니다. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- 2011년 설립, 본사 선전, 공장 후이저우와 하이퐁, 비상장. 출처: Growatt, KrAsia, PV Tech(2026년 12월 23일에 읽음).
+- Growatt 기업 정보 도식: 2011년 설립, 본사 선전, 공장 후이저우와 하이퐁, 비상장
+- Growatt 연혁 페이지(2026년 12월 23일에 읽음)에 따르면, David Ding이 이끄는 업계 선구자 그룹이 "2011년에 모여 Growatt를 설립"했고 본사를 선전에 두었습니다. KrAsia(2026년 7월 7일)는 전신 회사를 2010년 5월로 봅니다.
+- Growatt 사이트는 사업을 태양광 인버터, 에너지 저장, 전기차 충전, 에너지 관리로 설명합니다. KrAsia는 투자설명서를 인용해, 2025년 매출의 63.4%가 에너지 저장 시스템, 29.8%가 태양광 인버터였다고 보도합니다.
+- Growatt는 상장하지 않았습니다. EnergyTrend(2026년 6월 18일)에 따르면 2026년 6월 16일 신청은 홍콩에서의 세 번째 시도이며, 2022년 6월 24일과 2023년 3월 20일의 신청은 모두 상장으로 이어지지 않았습니다. 2026년 12월 23일까지 상장 보도는 PromptQuorum이 찾지 못했습니다.
+- Growatt와 KrAsia에 따르면 Growatt는 2011년 설립되어 선전에 본사를 두고 후이저우와 하이퐁에 공장이 있으며, 2026년 6월 16일자로 세 번째 홍콩 IPO를 신청했습니다.
+- Growatt 연혁 페이지에 따르면 Growatt는 중국 선전에 본사를 둔 인버터 및 저장 기업이며, NEO, NOAH, NEXA, AURA는 발코니용 제품일 뿐 사업의 출발점이 아닙니다.
+- KrAsia(2026년 7월 7일)에 따르면 Growatt의 투자설명서는 두 곳의 제조 기지를 꼽습니다. 주력 기지는 중국 광둥성 후이저우이고, 해외 공장은 베트남 하이퐁이며 KrAsia는 이곳에서 주로 태양광 인버터를 만든다고 합니다. EnergyTrend(2026년 6월 18일)도 후이저우 기지와 베트남 공장을 언급합니다.
+- Growatt 연혁 페이지(2026년 12월 23일에 읽음)는 후이저우의 첨단 제조 공장이 2021년에 생산을 시작했다고 밝힙니다. PV Tech는 2023년 2월 20일, Growatt가 태양광 인버터, 저장용 인버터, 배터리를 만드는 하이퐁 공장 1단계를 개소했으며 연간 인버터 50만 대와 배터리 10만 개를 계획한다고 보도했습니다.
+- NOAH 2000, NEXA 2000, AURA 5000, NEO 제품이 어느 공장에서 만들어지는지 밝힌 출처는 PromptQuorum이 찾지 못했습니다. 개별 제품이나 포장의 원산지 표시가 제조국을 알려 줍니다. PromptQuorum은 실물을 검사하지 않았습니다.
+- 독일 구매자를 위해, Growatt 독일어 법적 고지(2026년 12월 23일에 읽음)는 Growatt New Energy GmbH(Max-Planck-Straße 36, 61381 Friedrichsdorf)를 명시하고 프랑크푸르트 암 마인 법원에 HRB 91574로 등록되어 있다고 적습니다. Growatt 연혁 페이지는 2018년에 설립한 네덜란드 자회사가 유럽 본부 역할을 한다고 밝힙니다.
+- NEO, NOAH, NEXA, AURA 날짜는 Growatt와 pv magazine의 기재를 따랐습니다(2026년 12월 23일에 읽음).
+- 2011년부터 2026년까지 Growatt 발코니 제품 연표: NEO, NOAH, NEXA, AURA
+- Growatt 연혁 페이지(2026년 12월 23일에 읽음)는 첫 마이크로 인버터 NEO 2000M-X를 2023년, NEXA 2000 "올인원 발코니 태양광 저장 시스템"을 2024년, 발코니 저장 제품 AURA 5000을 2025년에 올려 두었습니다. 주거용 저장 솔루션은 이미 2015년에 나옵니다.
+- 보도의 날짜는 다릅니다. pv magazine은 NOAH 2000 배터리와 NEO 800TL-X 마이크로 인버터를 2024년 4월 1일, NEXA 2000을 2025년 3월 11일, AURA 5000을 2026년 2월 3일에 보도했습니다. 2025년 5월 19일 Growatt 보도자료는 Intersolar Europe 2025에서의 NEXA 2000 소개를 전합니다.
+- 용량은 Growatt 영어 제품 페이지 기재 기준입니다(2026년 12월 23일에 읽음).
+- Growatt 발코니 저장 용량 차트: NOAH 2000, NEXA 2000, AURA 5000
+- Growatt 제품 페이지(2026년 12월 23일에 읽음)에 따르면 발코니 제품군은 저장 시스템 세 가지와 마이크로 인버터 계열로 이루어져 있습니다. 표는 해당 페이지에 적힌 수치이며, PromptQuorum은 어떤 제품도 테스트하지 않았습니다.
+- Growatt의 NEO 600-1000M-X 페이지는 MPP 트래커 2개, 보호 등급 IP67, "최대 효율 97.3%"를 기재합니다. NOAH 2000 페이지는 이 시스템이 "NEO 마이크로 인버터를 사용"하며 H4 커넥터와 호환된다고 밝힙니다. pv magazine은 2024년 4월 1일, 출시 때의 조합이 NEO 800TL-X였다고 보도했습니다.
+- 2,048 Wh, 최대 8,192 Wh(4대)
+- README에 따르면 커뮤니티 프로젝트 noah-mqtt는 Growatt의 웹 및 앱 API로 NOAH 2000 데이터를 읽으며 Growatt 계정 정보가 필요합니다(Apache-2.0 라이선스). README는 또한 Growatt가 IP 차단 조치를 도입해 이 앱 API 접근에 큰 영향을 준다고 밝힙니다.
+- HelioBridge README는 제조사 클라우드 대신 동작하는, Growatt 발코니 저장용 로컬 MQTT 서버를 설명합니다. 작성자는 NEXA 2000으로 개발했고, NOAH 2000 지원은 제3자 레지스터 표에서 가져왔으며 실제 기기에서는 실행한 적이 없고, Growatt와 무관한 개인 프로젝트이며, 문서화되지 않은 레지스터에 쓰는 것은 안전하지 않다고 밝힙니다.
+- PromptQuorum이 찾은 Home Assistant용 Modbus over TCP 안내는 NOAH 2000이 아니라 RS485 어댑터를 쓰는 다른 Growatt 인버터를 다룹니다. PromptQuorum은 이 프로젝트들을 테스트하지 않았으며, Growatt가 이런 사용을 지원하는지 알지 못합니다.
+- Growatt 영어 제품 페이지에 올라 있는 계통 규정 문서이며 PromptQuorum은 열어 보지 않았습니다(2026년 12월 23일에 읽음).
+- Growatt 제품 페이지에 올라 있는 독일, 스페인, 이탈리아, 프랑스 계통 규정 문서 개요
+- Growatt 사이트(2026년 12월 23일에 읽음)는 "190개 이상" 국가에 설치되었다고 적습니다. KrAsia는 2025년 매출 비중을 유럽 32.4%, 미주 25.6%(그중 미국 15.8%)로 보도하며, 이 수치는 발코니 키트가 아니라 전체 제품 기준입니다.
+- Growatt의 NEXA 2000과 AURA 5000 페이지는 VDE-AR-N 4105(독일), EN 50549라는 제목의 다운로드 문서를 올려 두었고, AURA 5000 페이지에는 C10(프랑스)도 있습니다. NEO 600-1000M-X 페이지에는 스페인(UNE 217002, NTS), 이탈리아(CEI 0-21), 프랑스(C10/C11) 규정 이름이 붙은 파일이 있습니다. PromptQuorum은 이 문서들을 열어 보지 않았으며, 특정 국가에서 제품이 승인되었는지는 말할 수 없습니다.
+- 한국: kidd.co.kr(2026년 6월 9일)은 Growatt Korea가 인증과 규제 절차 이후 태양광 및 ESS 제품을 단계적으로 공급할 계획이라고 전하며, SNEC 2026에서 선보인 주거용 제품 가운데 AURA 5000을 꼽습니다. Growatt 발코니 제품의 한국 소매 판매 목록은 PromptQuorum이 찾지 못했습니다.
+- 일본: pv magazine이 2024년 3월 13일 실은 보도자료에서 Growatt는 도쿄 스마트 에너지 위크 2024에 배터리 대응 인버터, APX 배터리, 오프그리드 인버터, 휴대용 전원 장치를 선보였다고 밝힙니다. 이 목록에 발코니 제품은 없습니다.
+- 미국: PromptQuorum이 읽은 Growatt 페이지에서 NEO, NOAH, NEXA, AURA에 대한 UL 3700 언급은 찾지 못했습니다.
+- 중국 재정부는 2026년 1월 9일, 태양광 제품의 수출 부가세 환급이 2026년 4월 1일에 끝나고 배터리 제품 환급률은 2026년 4월 1일부터 12월 31일까지 9%에서 6%로 낮아졌다가 2027년 1월 1일에 끝난다고 발표했습니다(PV Tech 보도). PromptQuorum이 읽은 보도는 이 변경이 어떤 Growatt 제품에 해당하는지 밝히지 않습니다.
+- 계통 연계, 등록, 인증 규정은 국가, 주, 전력 회사마다 다릅니다. 이 기업 개요는 법률 또는 전기 공사 자문이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 확인하십시오.
+- PromptQuorum이 분류한 발코니 태양광 공급망입니다. Growatt는 스스로를 분산형 에너지 솔루션 공급자로 설명합니다.
+- 발코니 태양광 공급망 도식: 패널 제조사, 인버터 및 배터리 전자 부품, 키트 판매자
+- PromptQuorum은 발코니 태양광 공급망을 세 층으로 나눕니다. 패널 제조사, 인버터와 배터리 전자 부품 제조사, 둘을 묶어 파는 키트 판매자입니다. Growatt 사이트(2026년 12월 23일에 읽음)는 스스로를 "Global Leading Distributed Energy Solution Provider"라고 설명하며, 발코니 제품은 인버터와 배터리 전자 부품이므로 두 번째 층에 속합니다.
+- Hoymiles, Deye, APsystems, Enphase, GoodWe도 흔히 이 층으로 묶이고, Anker SOLIX, EcoFlow, Zendure는 자체 브랜드로 완제품 키트를 판매합니다. 이 분류는 편집상의 단순화이며 아래 출처에서 나온 결론이 아니고, 이 가운데 여러 기업은 둘 이상의 층에서 사업을 합니다.
+- Growatt 자체 주장(S&P Global, 2024년)과 투자설명서 보도의 Frost & Sullivan 수치(2025년)는 서로 다른 것을 측정합니다.
+- 두 가지 순위 주장을 따로 보여 주는 도식: S&P Global 2024년 주거용 인버터와 Frost & Sullivan 2025년 저장용 인버터
+- 2025년 7월 23일자 Growatt 보도자료(pv magazine, 2026년 12월 23일에 읽음)에 따르면 S&P Global Commodity Insights의 2024 PV Inverter Market Tracker는 Growatt를 주거용 PV 인버터 세계 1위 공급자, 하이브리드 인버터 상위 3위, 상업용 PV 인버터 상위 5위로 평가합니다. EnergyTrend(2026년 6월 18일)는 Growatt 투자설명서가 인용한 Frost & Sullivan 데이터에서 Growatt가 2025년 출하량 기준 주거용 저장 인
+- Growatt 연혁 페이지(2026년 12월 23일에 읽음)에 따르면 Growatt는 2011년에 설립되었고 본사는 중국 선전에 있습니다. 사이트는 태양광 인버터, 에너지 저장, 전기차 충전, 에너지 관리를 내세우며, 발코니 제품군은 NEO 마이크로 인버터와 NOAH, NEXA, AURA 저장 시스템입니다.
+- KrAsia(2026년 7월 7일)에 따르면 Growatt 투자설명서는 중국 광둥성 후이저우를 주요 생산 기지로, 베트남 하이퐁의 공장을 해외 기지로 꼽습니다. NOAH, NEXA, AURA가 어느 공장에서 만들어지는지 밝힌 출처는 찾지 못했습니다. 제품의 표시가 원산지를 알려 주며, PromptQuorum은 실물을 검사하지 않았습니다.
+- Growatt 연혁 페이지(2026년 12월 23일에 읽음)에 따르면 본사는 중국 선전에 있습니다. 독일에서는 법적 고지에 프리드리히스도르프의 Growatt New Energy GmbH가 명시되어 있고, 연혁 페이지는 네덜란드 자회사가 유럽 본부 역할을 한다고 밝힙니다.
+- Growatt의 소유주는 누구이며 상장되어 있습니까?
+- KrAsia(2026년 7월 7일)에 따르면 Growatt는 상장하지 않았고 2026년 6월 16일 세 번째로 홍콩 IPO를 신청했습니다. KrAsia는 또한 IDG 계열 주주가 2025년 11월 지분 이전 후 약 10.42%이며 HongShan(홍산중국)이 2021년 1월 투자에서 나갔다고 보도했습니다. 2026년 12월 23일까지 상장 보도는 찾지 못했고 PromptQuorum은 신청 서류를 열어 보지 않았습니다.
+- Growatt는 발코니 태양광 스타트업입니까?
+- Growatt 연혁 페이지(2026년 12월 23일에 읽음)에 따르면 회사는 2011년에 설립되었고 2012년부터의 인버터 출시와 2015년의 주거용 저장 솔루션을 기재하며, 첫 마이크로 인버터는 2023년으로 적습니다. 이 설명에 따르면 발코니 제품은 기존 인버터 사업의 연장입니다.
+- NEO, NOAH, NEXA, AURA는 무엇입니까?
+- Growatt 제품 페이지(2026년 12월 23일에 읽음)에 따르면 NEO는 마이크로 인버터 계열, NOAH 2000은 NEO 마이크로 인버터를 쓰는 DC 결합 저장 장치, NEXA 2000은 MPPT 입력 4개의 올인원 저장 시스템, AURA 5000은 플러그인 AC 결합 배터리입니다. PromptQuorum은 테스트하지 않았습니다.
+- Growatt 발코니 저장 제품에는 어떤 용량이 기재되어 있습니까?
+- Growatt 제품 페이지(2026년 12월 23일에 읽음)에 따르면 NOAH 2000은 2,048 Wh이며 배터리 4개로 최대 8,192 Wh, NEXA 2000은 2 kWh에 최대 8 kWh, AURA 5000은 5 kWh로 적혀 있습니다. PromptQuorum은 용량을 측정하지 않았습니다.
+- Growatt는 어떤 시장을 문서로 제시합니까?
+- Growatt(2026년 12월 23일에 읽음)에 따르면 190개 이상 국가에 설치되어 있습니다. 영어 제품 페이지에는 VDE-AR-N 4105, EN 50549 같은 계통 규정 문서가 올라 있으나 PromptQuorum은 열어 보지 않았습니다. 한국 업계 매체(2026년 6월 9일)는 Growatt Korea가 인증 후 단계적 공급을 계획한다고 전합니다.
+- KrAsia는 미국이 Growatt의 2025년 전체 제품 매출의 15.8%를 차지했다고 보도합니다. 2026년 12월 23일에 읽은 Growatt 페이지에서 NEO, NOAH, NEXA, AURA에 대한 UL 3700 언급은 찾지 못했지만, 이는 어느 쪽의 증거도 아닙니다.
+- 주거용 인버터 브랜드 가운데 Growatt의 순위는 어떻습니까?
+- 2025년 7월 23일자 Growatt 보도자료에 따르면 S&P Global Commodity Insights 트래커는 Growatt를 2024년 주거용 PV 인버터 세계 1위 공급자로 평가합니다. EnergyTrend(2026년 6월 18일)는 투자설명서의 Frost & Sullivan 데이터가 2025년 주거용 저장 인버터 공급자 3위로 제시한다고 보도합니다. PromptQuorum은 원본 보고서를 열어 보지 않았습니다.
+- Growatt는 Home Assistant 로컬 제어를 지원합니까?
+- 2026년 12월 23일에 읽은 NOAH 2000과 NEXA 2000 페이지는 로컬 인터페이스를 기재하지 않습니다. 커뮤니티 프로젝트는 있습니다. noah-mqtt는 (README에 따르면) 계정 정보로 Growatt 클라우드 API를 사용하고, HelioBridge는 명시된 제한이 있는 로컬 경로를 설명합니다. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- Growatt는 Anker, EcoFlow, Zendure와 어떻게 다릅니까?
+- PromptQuorum은 Growatt를 인버터와 배터리 전자 부품 제조사로, Anker SOLIX, EcoFlow, Zendure를 완제품 키트 판매자로 분류합니다. 이는 편집상의 단순화이며, 이 가운데 여러 기업은 둘 이상의 층에서 사업을 합니다.
+- [Growatt: Our story](https://en.growatt.com/about/our-story) — 설립, 본사, 공장, 제품 날짜(2026년 12월 23일에 읽음)
+- [Growatt: Products](https://en.growatt.com/products) — 제품 목록(2026년 12월 23일에 읽음)
+- [Growatt: NOAH 2000](https://en.growatt.com/products/noah-2000-dc-coupled-storage), [NEXA 2000](https://en.growatt.com/products/nexa-2000-all-in-one-storage), [AURA 5000](https://en.growatt.com/products/aura-5000-plug-in-ac-coupled-battery), [NEO 600-1000M-X](https://en.growatt.com/products/neo-600-
+- [Growatt 독일: 법적 고지](https://de.growatt.com/privacy-policy) — Growatt New Energy GmbH(2026년 12월 23일에 읽음)
+- [KrAsia: Growatt\'s energy storage shift drives third bid for Hong Kong IPO](https://kr-asia.com/growatts-energy-storage-shift-drives-third-bid-for-hong-kong-ipo) — 2026년 7월 7일
+- [EnergyTrend: Growatt Hong Kong IPO filing](https://www.energytrend.com/news/20260618-51619.html) — 2026년 6월 18일
+- [PV Tech: Growatt inaugurates first manufacturing plant in Vietnam](https://www.pv-tech.org/industry-updates/growatt-inaugurates-first-manufacturing-plant-in-vietnam) — 2023년 2월 20일
+- [pv magazine: Growatt launches new balcony storage solution](https://www.pv-magazine.com/2024/04/01/growatt-launches-new-balcony-storage-solution/) — 2024년 4월 1일
+- [pv magazine: Growatt releases all-in-one 8 kWh balcony storage system](https://www.pv-magazine.com/2025/03/11/growatt-releases-all-in-one-8-kwh-storage-system/) — 2025년 3월 11일
+- [pv magazine: Growatt launches 5 kWh AC-coupled balcony storage system](https://www.pv-magazine.com/2026/02/03/growatt-launches-5-kwh-ac-coupled-balcony-storage-system/) — 2026년 2월 3일
+- [pv magazine: Intersolar Europe 2025의 NEXA 2000에 관한 Growatt 보도자료](https://www.pv-magazine.com/press-releases/growatt-launches-nexa-2000-and-wins-eupd-top-brand-pv-award-at-intersolar-europe-2025-2/) — 2025년 5월 19일
+- [pv magazine: 2024년 주거용 인버터 순위에 관한 Growatt 보도자료](https://www.pv-magazine.com/press-releases/growatt-achieves-global-no-1-residential-pv-inverter-supplier-in-2024/) — 2025년 7월 23일
+- [pv magazine: 일본 스마트 에너지 위크 2024에 관한 Growatt 보도자료](https://pv-magazine.com/press-releases/growatt-delivers-tailored-solutions-for-japans-energy-requirements-at-smart-energy-week-2024) — 2024년 3월 13일
+- [kidd.co.kr: SNEC 2026의 Growatt(한국어)](https://kidd.co.kr/news/246270) — 2026년 6월 9일
+- [PV Tech: China removes export tax rebates for solar PV products](https://www.pv-tech.org/chinas-ministry-of-finance-to-remove-export-tax-rebates-for-solar-pv-products-in-april-2026/) — 2026년 1월 9일 발표
+- [noah-mqtt README](https://github.com/mtrossbach/noah-mqtt)와 [HelioBridge README](https://github.com/longsleep/heliobridge) — 커뮤니티 프로젝트(2026년 12월 23일에 읽음)
