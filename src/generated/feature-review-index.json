@@ -419,6 +419,11 @@
     "urlSlug": "agent-zero-review",
     "url": "/power-local-llm/agent-zero-review"
   },
+  "frona": {
+    "cluster": "power-local-llm",
+    "urlSlug": "frona-review",
+    "url": "/power-local-llm/frona-review"
+  },
   "gpt-engineer": {
     "cluster": "power-local-llm",
     "urlSlug": "gpt-engineer-review",
@@ -1544,6 +1549,11 @@
     "urlSlug": "atomic-review",
     "url": "/power-local-llm/atomic-review"
   },
+  "kuku": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kuku-review",
+    "url": "/power-local-llm/kuku-review"
+  },
   "reactive-resume": {
     "cluster": "power-local-llm",
     "urlSlug": "reactive-resume-review",
@@ -2154,6 +2164,11 @@
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
   },
+  "unbagrnd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "unbagrnd-review",
+    "url": "/power-local-llm/unbagrnd-review"
+  },
   "alh-pro": {
     "cluster": "power-local-llm",
     "urlSlug": "alh-pro-review",
@@ -2203,6 +2218,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "vibe-transcribe-review",
     "url": "/power-local-llm/vibe-transcribe-review"
+  },
+  "open-wispr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-wispr-review",
+    "url": "/power-local-llm/open-wispr-review"
   },
   "localtext2voice": {
     "cluster": "power-local-llm",
@@ -2429,6 +2449,11 @@
     "urlSlug": "5ire-review",
     "url": "/power-local-llm/5ire-review"
   },
+  "selene": {
+    "cluster": "power-local-llm",
+    "urlSlug": "selene-review",
+    "url": "/power-local-llm/selene-review"
+  },
   "short-video-factory": {
     "cluster": "power-local-llm",
     "urlSlug": "short-video-factory-review",
@@ -2478,6 +2503,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "librephotos-review",
     "url": "/power-local-llm/librephotos-review"
+  },
+  "pictaria-server": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pictaria-server-review",
+    "url": "/power-local-llm/pictaria-server-review"
   },
   "frigate": {
     "cluster": "power-local-llm",
@@ -2698,6 +2728,16 @@
     "cluster": "power-local-llm",
     "urlSlug": "aloe-scribe-review",
     "url": "/power-local-llm/aloe-scribe-review"
+  },
+  "openscribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openscribe-review",
+    "url": "/power-local-llm/openscribe-review"
+  },
+  "note67": {
+    "cluster": "power-local-llm",
+    "urlSlug": "note67-review",
+    "url": "/power-local-llm/note67-review"
   },
   "synfu": {
     "cluster": "power-local-llm",
