@@ -26,7 +26,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'DIY balcony solar buyers comparing micro-inverter brands, especially Home Assistant users',
     primaryTerm: 'balcony solar micro-inverter',
     targetKeywords: ['best balcony solar microinverter', 'hoymiles vs deye vs apsystems', 'apsystems ez1 review', 'balcony solar local api', 'ul 3700 microinverter'],
-    leadAnswerBlock: '**Of the three micro-inverters compared here, the APsystems EZ1 (US model EZ1-LV) is the one sold as a 120 V plug-in unit, and APsystems publishes a Local API manual for its EZ1 family.** The Hoymiles HMS-800-2T-NA sends data to the S-Miles cloud through a DTU gateway, and Deye\'s G4 manual names the SOLARMAN cloud for monitoring. The Hoymiles and Deye US models compared here are 220–240 V units. PromptQuorum has not tested any of them. [Check current price for the EZ1 at APsystems →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**Of the three micro-inverters compared here, the APsystems EZ1 (US model EZ1-LV) is the one sold as a 120 V plug-in unit, and APsystems publishes a Local API manual for its EZ1 family.** PromptQuorum has not tested any of them.',
     quickAnswerTop: {
       en: {
         question: 'Which balcony solar micro-inverter brand has the most clearly documented local control?',
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores DIY de energía solar de balcón que comparan marcas de microinversores, especialmente usuarios de Home Assistant',
     primaryTerm: 'balcony solar micro-inverter',
     targetKeywords: ['mejor microinversor solar de balcón', 'hoymiles vs deye vs apsystems', 'reseña apsystems ez1', 'api local energía solar balcón', 'ul 3700 microinversor'],
-    leadAnswerBlock: '**De los tres microinversores comparados, el APsystems EZ1 (modelo de EE. UU. EZ1-LV) se vende como unidad enchufable de 120 V, y APsystems publica un manual de API local para la familia EZ1.** El Hoymiles HMS-800-2T-NA envía datos a la nube S-Miles mediante un gateway DTU y el manual del G4 de Deye nombra la nube SOLARMAN para el monitoreo. Los modelos estadounidenses de Hoymiles y Deye comparados aquí son de 220–240 V. PromptQuorum no ha probado ninguno. [Consulta el precio actual del EZ1 en APsystems →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**De los tres microinversores comparados, el APsystems EZ1 (modelo de EE. UU. EZ1-LV) se vende como unidad enchufable de 120 V, y APsystems publica un manual de API local para la familia EZ1.** PromptQuorum no ha probado ninguno.',
     quickAnswerTop: {
       es: {
         question: '¿Qué marca de microinversor solar de balcón tiene el control local mejor documentado?',
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores DIY de energia solar de varanda comparando marcas de microinversores, especialmente usuários do Home Assistant',
     primaryTerm: 'balcony solar micro-inverter',
     targetKeywords: ['melhor microinversor solar de varanda', 'hoymiles vs deye vs apsystems', 'análise apsystems ez1', 'api local energia solar varanda', 'ul 3700 microinversor'],
-    leadAnswerBlock: '**Dos três microinversores comparados, o APsystems EZ1 (modelo dos EUA EZ1-LV) é vendido como unidade de tomada em 120 V, e a APsystems publica um manual de API local para a família EZ1.** O Hoymiles HMS-800-2T-NA envia dados à nuvem S-Miles por um gateway DTU, e o manual do G4 da Deye cita a nuvem SOLARMAN para o monitoramento. Os modelos americanos de Hoymiles e Deye comparados aqui são de 220–240 V. A PromptQuorum não testou nenhum deles. [Veja o preço atual do EZ1 na APsystems →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**Dos três microinversores comparados, o APsystems EZ1 (modelo dos EUA EZ1-LV) é vendido como unidade de tomada em 120 V, e a APsystems publica um manual de API local para a família EZ1.** A PromptQuorum não testou nenhum deles.',
     quickAnswerTop: {
       pt: {
         question: 'Qual marca de microinversor solar de varanda tem o controle local mais bem documentado?',
@@ -717,7 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مشترو الطاقة الشمسية للشرفة من هواة DIY الذين يقارنون بين علامات المايكرو إنفرتر، وخصوصًا مستخدمي Home Assistant',
     primaryTerm: 'balcony solar micro-inverter',
     targetKeywords: ['أفضل مايكرو إنفرتر للطاقة الشمسية للشرفة', 'hoymiles مقابل deye مقابل apsystems', 'مراجعة apsystems ez1', 'واجهة برمجة تطبيقات محلية للطاقة الشمسية للشرفة', 'ul 3700 مايكرو إنفرتر'],
-    leadAnswerBlock: '**من بين الطرز الثلاثة المقارنة، يُباع APsystems EZ1 (الطراز الأمريكي EZ1-LV) وحده كوحدة قابسية بجهد 120 فولت، وتنشر APsystems دليل واجهة برمجة التطبيقات المحلية لعائلة منتجات EZ1.** يرسل Hoymiles HMS-800-2T-NA البيانات إلى سحابة S-Miles عبر بوابة DTU، ويذكر دليل Deye للجيل G4 سحابة SOLARMAN للمراقبة. طرازا Hoymiles وDeye الأمريكيان المقارنان هنا يعملان على 220–240 فولت. لم تختبر PromptQuorum أيًا منها. [تحقق من السعر الحالي لـ EZ1 لدى APsystems ←](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**من بين الطرز الثلاثة المقارنة، يُباع APsystems EZ1 (الطراز الأمريكي EZ1-LV) وحده كوحدة قابسية بجهد 120 فولت، وتنشر APsystems دليل واجهة برمجة التطبيقات المحلية لعائلة منتجات EZ1.** لم تختبر PromptQuorum أيًا منها.',
     quickAnswerTop: {
       ar: {
         question: 'ما هي العلامة التجارية لمايكرو إنفرتر الطاقة الشمسية للشرفة الأوضح توثيقًا للتحكم المحلي؟',
@@ -948,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'マイクロインバーターのブランドを比較検討しているDIYバルコニーソーラー購入者、特にHome Assistantユーザー',
     primaryTerm: 'balcony solar micro-inverter',
     targetKeywords: ['バルコニーソーラー マイクロインバーター おすすめ', 'hoymiles vs deye vs apsystems', 'apsystems ez1 レビュー', 'バルコニーソーラー ローカルapi', 'ul 3700 マイクロインバーター'],
-    leadAnswerBlock: '**比較する3機種のうち、APsystems EZ1（米国型番EZ1-LV）は120Vのプラグイン製品として販売され、APsystemsはEZ1シリーズのローカルAPIマニュアルを公開しています。** Hoymiles HMS-800-2T-NAはDTUゲートウェイ経由でS-Milesクラウドへデータを送り、DeyeのG4マニュアルは監視用にSOLARMANクラウドを挙げています。ここで比較するHoymilesとDeyeの米国モデルは220〜240V機です。PromptQuorumはいずれもテストしていません。[APsystemsでEZ1の現在価格を確認する →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**比較する3機種のうち、APsystems EZ1（米国型番EZ1-LV）は120Vのプラグイン製品として販売され、APsystemsはEZ1シリーズのローカルAPIマニュアルを公開しています。**',
     quickAnswerTop: {
       ja: {
         question: 'ローカル制御の文書化が最も明確なバルコニーソーラー用マイクロインバーターのブランドはどれですか?',
@@ -1179,7 +1179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '正在比较微逆变器品牌的DIY阳台光伏买家,尤其是Home Assistant用户',
     primaryTerm: '阳台光伏',
     targetKeywords: ['阳台光伏微逆变器推荐', 'hoymiles vs deye vs apsystems', 'apsystems ez1 评测', '阳台光伏 本地api', 'ul 3700 微逆变器'],
-    leadAnswerBlock: '**在本文比较的三款微型逆变器中，APsystems EZ1（美国型号EZ1-LV）作为120V插电产品销售，APsystems还发布了EZ1系列的本地API手册。** Hoymiles HMS-800-2T-NA通过DTU网关把数据发到S-Miles云，Deye的G4手册列出SOLARMAN云用于监控。本文比较的Hoymiles和Deye美国型号是220–240V设备。PromptQuorum未测试过其中任何一款。[在APsystems查看EZ1当前价格 →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**在本文比较的三款微型逆变器中，APsystems EZ1（美国型号EZ1-LV）作为120V插电产品销售，APsystems还发布了EZ1系列的本地API手册。**',
     quickAnswerTop: {
       zh: {
         question: '哪个阳台光伏微型逆变器品牌的本地控制文档最清晰?',
@@ -1410,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Acheteurs solaires de balcon en DIY comparant les marques de micro-onduleurs, en particulier les utilisateurs de Home Assistant',
     primaryTerm: 'balcony solar micro-inverter',
     targetKeywords: ['meilleur micro-onduleur solaire de balcon', 'hoymiles vs deye vs apsystems', 'avis apsystems ez1', 'api locale solaire de balcon', 'micro-onduleur ul 3700'],
-    leadAnswerBlock: '**Parmi les trois micro-onduleurs comparés, l’APsystems EZ1 (modèle américain EZ1-LV) est vendu comme appareil enfichable 120 V, et APsystems publie un manuel d’API locale pour la gamme EZ1.** Le Hoymiles HMS-800-2T-NA envoie les données au cloud S-Miles via une passerelle DTU, et le manuel du G4 de Deye nomme le cloud SOLARMAN pour le suivi. Les modèles américains Hoymiles et Deye comparés ici fonctionnent en 220–240 V. PromptQuorum n’en a testé aucun. [Voir le prix actuel de l’EZ1 chez APsystems →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**Parmi les trois micro-onduleurs comparés, l’APsystems EZ1 (modèle américain EZ1-LV) est vendu comme appareil enfichable 120 V, et APsystems publie un manuel d’API locale pour la gamme EZ1.** PromptQuorum n’en a testé aucun.',
     quickAnswerTop: {
       fr: {
         question: 'Quelle marque de micro-onduleur de balcon propose le contrôle local le mieux documenté ?',
@@ -1641,7 +1641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '마이크로인버터 브랜드를 비교 중인 DIY 베란다 태양광 구매자, 특히 Home Assistant 사용자',
     primaryTerm: 'balcony solar micro-inverter',
     targetKeywords: ['베란다 태양광 마이크로인버터 추천', 'hoymiles vs deye vs apsystems', 'apsystems ez1 리뷰', '베란다 태양광 로컬 api', 'ul 3700 마이크로인버터'],
-    leadAnswerBlock: '**비교하는 세 마이크로인버터 중 APsystems EZ1(미국 모델 EZ1-LV)은 120V 플러그인 제품으로 판매되며, APsystems는 EZ1 제품군의 로컬 API 설명서를 공개합니다.** Hoymiles HMS-800-2T-NA는 DTU 게이트웨이를 통해 S-Miles 클라우드로 데이터를 보내고, Deye의 G4 설명서는 모니터링용으로 SOLARMAN 클라우드를 명시합니다. 여기서 비교하는 Hoymiles와 Deye의 미국 모델은 220–240V 장비입니다. PromptQuorum은 어느 제품도 테스트하지 않았습니다. [APsystems에서 EZ1 현재 가격 확인 →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**비교하는 세 마이크로인버터 중 APsystems EZ1(미국 모델 EZ1-LV)은 120V 플러그인 제품으로 판매되며, APsystems는 EZ1 제품군의 로컬 API 설명서를 공개합니다.**',
     quickAnswerTop: {
       ko: {
         question: '로컬 제어 문서화가 가장 명확한 베란다 태양광 마이크로인버터 브랜드는 어디입니까?',
@@ -1872,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'DIY-Balkonkraftwerk-Käufer, die Mikrowechselrichter-Marken vergleichen, insbesondere Home-Assistant-Nutzer',
     primaryTerm: 'Balkonkraftwerk Wechselrichter',
     targetKeywords: ['bester Balkonkraftwerk Wechselrichter', 'hoymiles vs deye vs apsystems', 'apsystems ez1 test', 'balkonkraftwerk lokale api', 'ul 3700 mikrowechselrichter'],
-    leadAnswerBlock: '**Von den drei verglichenen Mikrowechselrichtern wird der APsystems EZ1 (US-Modell EZ1-LV) als einziges 120-V-Steckergerät verkauft, und APsystems veröffentlicht ein Handbuch zur lokalen API für die EZ1-Reihe.** Der Hoymiles HMS-800-2T-NA sendet die Daten über ein DTU-Gateway an die S-Miles Cloud, und die G4-Anleitung von Deye nennt die SOLARMAN Cloud für das Monitoring. Die hier verglichenen US-Modelle von Hoymiles und Deye sind 220–240-V-Geräte. PromptQuorum hat keines davon getestet. [Aktuellen Preis des EZ1 bei APsystems ansehen →](https://usa.apsystems.com/product/ez1-microinverter/)',
+    leadAnswerBlock: '**Von den drei verglichenen Mikrowechselrichtern wird der APsystems EZ1 (US-Modell EZ1-LV) als einziges 120-V-Steckergerät verkauft, und APsystems veröffentlicht ein Handbuch zur lokalen API für die EZ1-Reihe.** PromptQuorum hat keines davon getestet.',
     quickAnswerTop: {
       de: {
         question: 'Welche Mikrowechselrichter-Marke bietet beim Balkonkraftwerk die am klarsten dokumentierte lokale Steuerung?',
