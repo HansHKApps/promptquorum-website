@@ -245,6 +245,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'notely-voice': 'notely-voice',
   'voiceink': 'voiceink',
   'superwhisper': 'superwhisper',
+  'yap-dictation': 'yap-dictation',
   'vibe-transcribe': 'vibe-transcribe',
   'macparakeet': 'macparakeet',
   'dicta-actnow': 'dicta-actnow',

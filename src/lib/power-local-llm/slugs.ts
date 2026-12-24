@@ -463,6 +463,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'notely-voice-review': 'notely-voice-review',
   'voiceink-review': 'voiceink-review',
   'superwhisper-review': 'superwhisper-review',
+  'yap-dictation-review': 'yap-dictation-review',
   'vibe-transcribe-review': 'vibe-transcribe-review',
   'macparakeet-review': 'macparakeet-review',
   'dicta-actnow-review': 'dicta-actnow-review',

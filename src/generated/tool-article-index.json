@@ -5648,6 +5648,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "yap-dictation-review",
+        "title": "Yap Review: Free Open-Source Mac Dictation App",
+        "url": "/power-local-llm/yap-dictation-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
@@ -5702,17 +5710,9 @@
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "amuse-review",
-        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
-        "url": "/power-local-llm/amuse-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 277,
+    "totalCount": 278,
     "capped": true
   },
   "Piper TTS": {
@@ -18624,6 +18624,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Yap": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "yap-dictation-review",
+        "title": "Yap Review: Free Open-Source Mac Dictation App",
+        "url": "/power-local-llm/yap-dictation-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,
