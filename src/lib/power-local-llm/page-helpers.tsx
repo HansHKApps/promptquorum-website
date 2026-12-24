@@ -1534,6 +1534,7 @@ const HUB_THEMES: Array<{
       'photoprism-review',
       'photoview-review',
       'librephotos-review',
+      'pictaria-server-review',
       'ente-photos-review',
       'immich-review',
       'photonix-review',
