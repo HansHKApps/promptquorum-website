@@ -5540,7 +5540,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 44,
     "capped": true
   },
   "faster-whisper": {
@@ -5648,6 +5648,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
@@ -5702,17 +5710,9 @@
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "amuse-review",
-        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
-        "url": "/power-local-llm/amuse-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 277,
+    "totalCount": 278,
     "capped": true
   },
   "Piper TTS": {
@@ -11231,6 +11231,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "keeploop-review",
         "title": "Keeploop Review: A Mac App That Connects Your AI Apps to Mail, Messages and Notes",
         "url": "/power-local-llm/keeploop-review",
@@ -11284,17 +11292,9 @@
         "url": "/power-local-llm/superwhisper-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voicestudio-review",
-        "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
-        "url": "/power-local-llm/voicestudio-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "FluidVoice": {
@@ -18713,6 +18713,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "FUTO Voice Input": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "MacParakeet": {
