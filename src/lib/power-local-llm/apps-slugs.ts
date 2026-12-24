@@ -240,7 +240,9 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'keeploop':                                'keeploop',
   'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
+  'guaardvark':                              'guaardvark',
   'upscayl':                                 'upscayl',
+  'alh-pro':                                 'alh-pro',
   'phosphene':                               'phosphene',
   'llm-radar':                               'llm-radar',
   'docsgpt': 'docsgpt',
@@ -248,6 +250,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'voiceink': 'voiceink',
   'superwhisper': 'superwhisper',
   'yap-dictation': 'yap-dictation',
+  'bloks': 'bloks',
   'vibe-transcribe': 'vibe-transcribe',
   'dictate-keyboard': 'dictate-keyboard',
   'speakoflow': 'speakoflow',
@@ -262,6 +265,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'smartsub': 'smartsub',
   'note-companion': 'note-companion',
   'appflowy': 'appflowy',
+  'writeopia': 'writeopia',
   'everywhere': 'everywhere',
   'notegen': 'notegen',
   'airunner': 'airunner',
@@ -465,6 +469,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'witsy':                                  'witsy',
   'aloe-scribe':                            'aloe-scribe',
   'openscribe':                             'openscribe',
+  'note67':                                 'note67',
   'synfu':                                  'synfu',
   'voicely':                            'voicely',
   'vow-ask-your-files': 'vow-ask-your-files',
@@ -528,6 +533,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'chatwoot': 'chatwoot',
   'fastgpt': 'fastgpt',
   'langbot': 'langbot',
+  'localtext2voice': 'localtext2voice',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

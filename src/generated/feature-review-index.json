@@ -2139,10 +2139,20 @@
     "urlSlug": "stability-matrix-review",
     "url": "/power-local-llm/stability-matrix-review"
   },
+  "guaardvark": {
+    "cluster": "power-local-llm",
+    "urlSlug": "guaardvark-review",
+    "url": "/power-local-llm/guaardvark-review"
+  },
   "upscayl": {
     "cluster": "power-local-llm",
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
+  },
+  "alh-pro": {
+    "cluster": "power-local-llm",
+    "urlSlug": "alh-pro-review",
+    "url": "/power-local-llm/alh-pro-review"
   },
   "phosphene": {
     "cluster": "power-local-llm",
@@ -2179,10 +2189,20 @@
     "urlSlug": "yap-dictation-review",
     "url": "/power-local-llm/yap-dictation-review"
   },
+  "bloks": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bloks-review",
+    "url": "/power-local-llm/bloks-review"
+  },
   "vibe-transcribe": {
     "cluster": "power-local-llm",
     "urlSlug": "vibe-transcribe-review",
     "url": "/power-local-llm/vibe-transcribe-review"
+  },
+  "localtext2voice": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localtext2voice-review",
+    "url": "/power-local-llm/localtext2voice-review"
   },
   "dictate-keyboard": {
     "cluster": "power-local-llm",
@@ -2248,6 +2268,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
+  },
+  "writeopia": {
+    "cluster": "power-local-llm",
+    "urlSlug": "writeopia-review",
+    "url": "/power-local-llm/writeopia-review"
   },
   "everywhere": {
     "cluster": "power-local-llm",
@@ -2669,10 +2694,10 @@
     "urlSlug": "aloe-scribe-review",
     "url": "/power-local-llm/aloe-scribe-review"
   },
-  "openscribe": {
+  "note67": {
     "cluster": "power-local-llm",
-    "urlSlug": "openscribe-review",
-    "url": "/power-local-llm/openscribe-review"
+    "urlSlug": "note67-review",
+    "url": "/power-local-llm/note67-review"
   },
   "synfu": {
     "cluster": "power-local-llm",
