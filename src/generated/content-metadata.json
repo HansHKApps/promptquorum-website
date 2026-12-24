@@ -699,7 +699,7 @@
       "images": []
     },
     "local-llms-vs-cloud-apis": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -717,11 +717,11 @@
       "images": [
         {
           "url": "/images/local-llms-vs-cloud-apis-architecture-en.svg",
-          "title": "Local LLM vs cloud API request flow: local inference keeps the prompt, compute, and response entirely on-device, while a cloud API call sends the prompt to the provider's remote server and back."
+          "title": "Request flow: with a local LLM the prompt is processed on your device; with a cloud API the prompt goes to the provider's server and the response comes back."
         },
         {
           "url": "/images/local-llms-vs-cloud-apis-decision-en.svg",
-          "title": "Decision framework for local LLM vs cloud API: choose local for sensitive data, high-volume use, offline access, or learning; choose a cloud API for maximum quality, zero setup, prototyping, or low-volume use."
+          "title": "Decision framework: local for sensitive data, steady high volume, offline use or learning; cloud for top quality, low volume, many users or zero setup."
         }
       ]
     },
@@ -753,7 +753,7 @@
       ]
     },
     "best-local-llm-frontends": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -2400,7 +2400,7 @@
       "images": []
     },
     "cloud-gpu-rental-comparison-2026": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-17",
       "hasSections": true,
@@ -2436,7 +2436,7 @@
       "images": []
     },
     "local-llm-vs-cloud-gpu-cost": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2472,7 +2472,7 @@
       "images": []
     },
     "gpu-vs-ai-subscription-roi": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2945,7 +2945,7 @@
       "images": []
     },
     "local-llm-cost-calculator-build-vs-rent-2026": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -4153,7 +4153,7 @@
       ]
     },
     "open-source-vs-proprietary-llms": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4916,8 +4916,8 @@
       "images": []
     },
     "prompt-version-control": {
-      "dateModified": "2026-11-20",
-      "lastFactChecked": "2026-11-20 — git, semver.org, GitHub Actions, Braintrust, PromptLayer, LangSmith re-checked; model names, statistics and legal absolutes removed",
+      "dateModified": "2026-12-23",
+      "lastFactChecked": "2026-12-23",
       "publishDate": "2026-04-30",
       "hasSections": true,
       "langs": [
@@ -5378,7 +5378,7 @@
       ]
     },
     "best-gpu-buying-guide-local-llm-2026": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -5403,7 +5403,7 @@
           "title": "Four-question decision flow for choosing a local-LLM GPU: largest target model size sets the tier, budget ceiling narrows the pick, NVIDIA-versus-AMD decides the brand, and power-supply headroom confirms the enthusiast-tier choice."
         },
         {
-          "url": "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg",
+          "url": "/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-en.webp",
           "title": "Seven common mistakes when buying a GPU for local LLMs: buying for speed over VRAM, confusing the 6 GB and 12 GB RTX 3060, expecting the 16 GB RTX 4060 Ti to be faster, anchoring on MSRP, ignoring power-supply needs, underbudgeting AMD setup time, and overbuying for 7B models."
         }
       ]
@@ -5798,7 +5798,7 @@
       ]
     },
     "local-ai-on-android-guide": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -5855,7 +5855,7 @@
       ]
     },
     "local-ai-on-iphone-guide": {
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -6204,7 +6204,7 @@
       ]
     },
     "local-llm-code-review-ci-cd": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 581 listed projects."
+          "title": "The 14 categories of the directory, covering 586 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -6535,7 +6535,7 @@
       ]
     },
     "rtx-3090-local-llm-buy-or-rent": {
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-01",
       "hasSections": true,
@@ -6984,7 +6984,7 @@
       ]
     },
     "local-multimodal-pipeline-voice-vision-text": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-14",
       "hasSections": true,
@@ -7002,7 +7002,7 @@
       "images": []
     },
     "voice-ai-writers-cloud-vs-local": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-08-22",
       "hasSections": true,
@@ -7020,7 +7020,7 @@
       "images": []
     },
     "best-affiliate-tools-ai-developers-2026": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -7035,16 +7035,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/affiliate-commission-comparison-en.svg",
-          "title": "Commission rates across 7 programs. NordVPN and Coursera lead for first-sale and recurring rates."
-        },
-        {
-          "url": "/images/affiliate-earnings-calculator-en.svg",
-          "title": "Monthly earnings estimate based on 2% CTR and 3% conversion rate."
-        }
-      ]
+      "images": []
     },
     "apple-mlx-vs-nvidia-cuda-local-llm-2026": {
       "dateModified": "2026-11-27",
@@ -7110,7 +7101,7 @@
       "images": []
     },
     "qwen-local-deployment-complete-guide-2026": {
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -7160,7 +7151,7 @@
       ]
     },
     "best-workstation-build-local-ai-2026": {
-      "dateModified": "2026-11-27",
+      "dateModified": "2026-12-23",
       "lastFactChecked": "2026-11-27",
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -7223,7 +7214,7 @@
       "images": []
     },
     "enterprise-rag-vector-database-deployment-guide-2026": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -7457,7 +7448,7 @@
       "images": []
     },
     "digitalocean-vs-aws-cloud-for-ai-companies": {
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -7493,7 +7484,7 @@
       "images": []
     },
     "gpu-server-hosting-cudo-cherry-database-mart": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-22",
       "hasSections": true,
@@ -7529,7 +7520,7 @@
       "images": []
     },
     "novita-ai-review": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-22",
       "hasSections": true,
@@ -7583,7 +7574,7 @@
       "images": []
     },
     "runpod-review": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-22",
       "hasSections": true,
@@ -7637,7 +7628,7 @@
       "images": []
     },
     "enterprise-llm-inference-servers-vllm-tgi-nim-2026": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8231,7 +8222,7 @@
       "images": []
     },
     "best-ai-hr-software-enterprise-2026": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8249,7 +8240,7 @@
       "images": []
     },
     "best-ai-marketing-software-enterprise-2026": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8429,7 +8420,7 @@
       "images": []
     },
     "openhuman-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -8812,7 +8803,7 @@
       "images": []
     },
     "liquid-apollo-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -9352,7 +9343,7 @@
       "images": []
     },
     "local-llm-knowledge-retrieval-compared": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-20",
       "hasSections": true,
@@ -10090,7 +10081,7 @@
       "images": []
     },
     "sglang-explained": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -11187,6 +11178,60 @@
       ],
       "images": []
     },
+    "amuse-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "stability-matrix-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "upscayl-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "phosphene-review": {
       "dateModified": "2026-12-11",
       "lastFactChecked": null,
@@ -11263,6 +11308,42 @@
       "dateModified": "2026-12-21",
       "lastFactChecked": null,
       "publishDate": "2026-12-21",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "superwhisper-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "vibe-transcribe-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
       "hasSections": true,
       "langs": [
         "en",
@@ -12682,7 +12763,7 @@
       "images": []
     },
     "pixafind-review": {
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-21",
       "hasSections": true,
@@ -13888,7 +13969,7 @@
       "images": []
     },
     "labelme-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -13942,7 +14023,7 @@
       "images": []
     },
     "inbox-zero-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -13978,7 +14059,7 @@
       "images": []
     },
     "browser-use-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-19",
       "hasSections": true,
@@ -13996,7 +14077,7 @@
       "images": []
     },
     "nanobrowser-review": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-20",
       "hasSections": true,
@@ -14176,7 +14257,7 @@
       "images": []
     },
     "papersgpt-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -14266,7 +14347,7 @@
       "images": []
     },
     "rescript-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -14284,7 +14365,7 @@
       "images": []
     },
     "minutes-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -14302,7 +14383,7 @@
       "images": []
     },
     "sokuji-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -14320,7 +14401,7 @@
       "images": []
     },
     "aqbot-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -15958,7 +16039,7 @@
       "images": []
     },
     "self-hosted-ai-starter-kit-review": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -16282,7 +16363,7 @@
       "images": []
     },
     "firecrawl-review": {
-      "dateModified": "2026-11-21",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -16840,7 +16921,7 @@
       "images": []
     },
     "memex-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -16858,7 +16939,7 @@
       "images": []
     },
     "fablecut-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -16894,7 +16975,7 @@
       "images": []
     },
     "lexora-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -16930,7 +17011,7 @@
       "images": []
     },
     "kition-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -16948,7 +17029,7 @@
       "images": []
     },
     "pooled-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -16984,7 +17065,7 @@
       "images": []
     },
     "myagents-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -17002,7 +17083,7 @@
       "images": []
     },
     "libretranslate-review": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-19",
       "hasSections": true,
@@ -17164,7 +17245,7 @@
       "images": []
     },
     "reactive-resume-review": {
-      "dateModified": "2026-11-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
       "hasSections": true,
@@ -18264,7 +18345,7 @@
   },
   "prompt-bites": {
     "howMuchVramForLocalLlm": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -18377,7 +18458,7 @@
       "images": []
     },
     "vramFor70bModel": {
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -19021,7 +19102,7 @@
       "images": []
     },
     "cloudGpuCostPerHour": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -19336,7 +19417,7 @@
       "images": []
     },
     "bestCloudGpuForFineTuningUnder1PerHour": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -19390,7 +19471,7 @@
       "images": []
     },
     "cheapestWayToRun70bModelLocally": {
-      "dateModified": "2026-11-28",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -19705,7 +19786,7 @@
       "images": []
     },
     "fineTuning7bModelLocallyHardware": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -20083,7 +20164,7 @@
       "images": []
     },
     "hybridLocalCloudLlmStrategy": {
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-15",
       "hasSections": true,
@@ -20227,7 +20308,7 @@
       "images": []
     },
     "isBalconySolarLegalUtah": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -20245,7 +20326,7 @@
       "images": []
     },
     "isBalconySolarLegalMaine": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -20569,7 +20650,7 @@
       "images": []
     },
     "localAiTrend2027DataSovereigntyCompliance": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -21721,7 +21802,7 @@
   },
   "balcony-solar": {
     "what-is-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21757,7 +21838,7 @@
       "images": []
     },
     "best-balcony-solar-batteries-2026": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21811,7 +21892,7 @@
       "images": []
     },
     "balcony-vs-rooftop-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21865,7 +21946,7 @@
       "images": []
     },
     "balcony-solar-sizing-yield-payback": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21883,7 +21964,7 @@
       "images": []
     },
     "balcony-solar-mounting-guide": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21901,7 +21982,7 @@
       "images": []
     },
     "is-balcony-solar-legal-country-guide": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21955,7 +22036,7 @@
       "images": []
     },
     "balcony-solar-spain-latam": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -22027,7 +22108,7 @@
       "images": []
     },
     "balcony-solar-south-korea": {
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-23",
       "lastFactChecked": "2026-12-19",
       "publishDate": "2026-10-18",
       "hasSections": true,
@@ -22045,7 +22126,7 @@
       "images": []
     },
     "ecoflow-vs-anker-vs-zendure-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -22063,7 +22144,7 @@
       "images": []
     },
     "do-you-need-a-battery-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -22117,7 +22198,7 @@
       "images": []
     },
     "best-balcony-solar-home-battery-us-2026": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -22153,7 +22234,7 @@
       "images": []
     },
     "connect-balcony-solar-home-assistant-local": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -22279,7 +22360,7 @@
       "images": []
     },
     "balcony-solar-china-2027": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,
@@ -22416,7 +22497,7 @@
         },
         {
           "url": "/images/balcony-solar-global-market-overview-regional-status-en.svg",
-          "title": "Regulatory status verified per region — adoption figures are only reliably available for Germany."
+          "title": "Regulatory status as read per region — adoption figures are only reliably available for Germany."
         },
         {
           "url": "/images/balcony-solar-global-market-overview-germany-detail-en.svg",
@@ -22480,7 +22561,7 @@
       ]
     },
     "ecoflow-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22502,7 +22583,7 @@
         },
         {
           "url": "/images/ecoflow-balcony-solar-timeline-en.svg",
-          "title": "Founding year and product-line names verified; exact launch dates for PowerStream/STREAM were not confirmed on a primary source."
+          "title": "Founding year and product-line names as reported; exact launch dates for PowerStream/STREAM were not confirmed on a primary source."
         },
         {
           "url": "/images/ecoflow-balcony-solar-lineup-en.svg",
@@ -22510,7 +22591,7 @@
         },
         {
           "url": "/images/ecoflow-balcony-solar-markets-en.svg",
-          "title": "US states where EcoFlow lists STREAM as available (EcoFlow's own tracker, June 2026) and states with enacted plug-in-solar legislation."
+          "title": "US states with enacted plug-in-solar legislation where EcoFlow is a named brand; EcoFlow's US page differs on which states allow plug-in installation (read on 23 December 2026)."
         },
         {
           "url": "/images/ecoflow-balcony-solar-position-en.svg",
@@ -22518,12 +22599,12 @@
         },
         {
           "url": "/images/ecoflow-balcony-solar-certification-en.svg",
-          "title": "VDE-AR-N 4105 and TÜV Rheinland are EcoFlow’s own stated claims — not independently re-verified against the certifying bodies in this research pass."
+          "title": "VDE-AR-N 4105 and TÜV Rheinland are EcoFlow’s own stated claims; PromptQuorum did not check them with the certifying bodies."
         }
       ]
     },
     "zendure-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22609,7 +22690,7 @@
       ]
     },
     "hoymiles-microinverter-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22624,32 +22705,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/hoymiles-microinverter-balcony-solar-snapshot-en.svg",
-          "title": "Founded 2012 in Hangzhou, China; listed on the Shanghai Stock Exchange STAR Market since December 2021."
-        },
-        {
-          "url": "/images/hoymiles-microinverter-balcony-solar-timeline-en.svg",
-          "title": "Verified product-line milestones from Hoymiles’ own materials and PV trade press."
-        },
-        {
-          "url": "/images/hoymiles-microinverter-balcony-solar-lineup-en.svg",
-          "title": "Peak AC output as officially listed on Hoymiles’ EU product page."
-        },
-        {
-          "url": "/images/hoymiles-microinverter-balcony-solar-markets-en.svg",
-          "title": "North America and EU/Germany/France/Poland/Netherlands confirmed via Hoymiles’ own regional product pages."
-        },
-        {
-          "url": "/images/hoymiles-microinverter-balcony-solar-position-en.svg",
-          "title": "Hoymiles is a pure microinverter manufacturer — its hardware is the component inside other brands’ balcony kits."
-        },
-        {
-          "url": "/images/hoymiles-microinverter-balcony-solar-certification-en.svg",
-          "title": "Certifications stated on Hoymiles’ own EU product documentation."
-        }
-      ]
+      "images": []
     },
     "deye-microinverter-balcony-solar": {
       "dateModified": "2026-11-20",
@@ -22781,7 +22837,7 @@
       ]
     },
     "enphase-microinverter-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22796,35 +22852,10 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-snapshot-en.svg",
-          "title": "Founded 2006 in Fremont, California; NASDAQ-listed (ENPH). A large rooftop-inverter incumbent, not a dedicated balcony-solar company."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-timeline-en.svg",
-          "title": "Both launch dates confirmed directly via Enphase’s own press releases."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-lineup-en.svg",
-          "title": "Configuration as officially described — base kit plus expansion path."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-markets-en.svg",
-          "title": "Only Germany and Belgium were confirmed in this research — a recent, limited entry, not an established balcony-solar footprint."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-position-en.svg",
-          "title": "Enphase’s core business is rooftop residential microinverters; balcony solar is a small, recent extension into a different market segment."
-        },
-        {
-          "url": "/images/enphase-microinverter-balcony-solar-scale-context-en.svg",
-          "title": "Company-wide shipment figures describe Enphase's rooftop business overall, not a balcony-specific number — shown here for context, not as a balcony-market claim."
-        }
-      ]
+      "images": []
     },
     "yuma-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22842,27 +22873,27 @@
       "images": [
         {
           "url": "/images/yuma-balcony-solar-snapshot-en.svg",
-          "title": "Cologne, Germany; founding year 2020 per a company-profile listing; no external investor round found in the sources checked."
+          "title": "Per Yuma’s press page (read on 23 December 2026): Cologne, founded 2020 by three founders, no investor funding."
         },
         {
           "url": "/images/yuma-balcony-solar-timeline-en.svg",
-          "title": "Founding year from a company-profile listing; Cologne showroom (March 2024) and RheinEnergie cooperation (August 2024) from Solarserver."
+          "title": "Founding year per Yuma; showroom per Solarserver; yuma.fr per pv magazine; TCL partnership per TCL SunPower Global."
         },
         {
           "url": "/images/yuma-balcony-solar-lineup-en.svg",
-          "title": "Yuma sells complete sets built from third-party inverters and batteries, with mounting systems varied by installation surface."
+          "title": "Yuma’s shop sells complete sets under these names; mounting formats vary by installation surface, per yuma.de."
         },
         {
           "url": "/images/yuma-balcony-solar-markets-en.svg",
-          "title": "Germany and Austria confirmed via Yuma's own shipping/support documentation."
+          "title": "Germany, Austria and metropolitan France per Yuma’s shipping pages (read on 23 December 2026)."
         },
         {
           "url": "/images/yuma-balcony-solar-position-en.svg",
-          "title": "Yuma's shop lists components from other companies in this research set (Hoymiles, EcoFlow, Anker SOLIX) rather than offering its own hardware."
+          "title": "Yuma’s shop lists inverters and storage from other brands (Hoymiles, EcoFlow, Anker SOLIX, Jackery) and sells them in sets."
         },
         {
           "url": "/images/yuma-balcony-solar-partners-en.svg",
-          "title": "Named directly on Yuma's own product page — brands whose components Yuma bundles into kits."
+          "title": "Named on yuma.de (read on 23 December 2026); PromptQuorum did not read any supply agreement."
         }
       ]
     },
@@ -23208,7 +23239,7 @@
         },
         {
           "url": "/images/jackery-balcony-solar-timeline-en.svg",
-          "title": "Founding year, 2016 product pivot, and September 2022 IPO date are verified; exact launch dates for individual balcony-solar SKUs vary by market and were not confirmed against a single primary source."
+          "title": "Founding year, 2016 product pivot, and September 2022 IPO date as reported; exact launch dates for individual balcony-solar SKUs vary by market and were not confirmed against a single primary source."
         },
         {
           "url": "/images/jackery-balcony-solar-lineup-en.svg",

@@ -5,7 +5,7 @@
 //   npx playwright test tests/power-mode.spec.ts --project=chromium
 
 import { readFile } from 'node:fs/promises'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './fixtures'
 import { ASK_HANS_CONSENT_TEXT_VERSION } from '../src/lib/askhans/config'
 
 const REPORT = [

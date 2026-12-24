@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './fixtures'
 
 /**
  * Section C (Tools & Interfaces) — Spanish (es) translation verification
