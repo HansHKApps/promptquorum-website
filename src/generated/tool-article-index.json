@@ -17483,6 +17483,20 @@
     "totalCount": 2,
     "capped": false
   },
+  "Luminar Neo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "luminar-neo-review",
+        "title": "Luminar Neo Review: AI Photo Editor and What Needs the Internet, per Skylum",
+        "url": "/power-local-llm/luminar-neo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Tonfotos": {
     "articles": [
       {

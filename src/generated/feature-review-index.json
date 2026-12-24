@@ -1939,6 +1939,11 @@
     "urlSlug": "acdsee-photo-studio-ultimate-review",
     "url": "/power-local-llm/acdsee-photo-studio-ultimate-review"
   },
+  "luminar-neo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "luminar-neo-review",
+    "url": "/power-local-llm/luminar-neo-review"
+  },
   "tonfotos": {
     "cluster": "power-local-llm",
     "urlSlug": "tonfotos-review",
