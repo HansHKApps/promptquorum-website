@@ -152,6 +152,7 @@ import { app as app_acdsee_photo_studio_ultimate } from './apps/acdsee-photo-stu
 import { app as app_photomator } from './apps/photomator'
 import { app as app_luminar_neo } from './apps/luminar-neo'
 import { app as app_aftershoot } from './apps/aftershoot'
+import { app as app_on1_photo_raw } from './apps/on1-photo-raw'
 import { app as app_tonfotos } from './apps/tonfotos'
 import { app as app_ai_file_sorter } from './apps/ai-file-sorter'
 import { app as app_home_gallery } from './apps/home-gallery'
@@ -1025,6 +1026,7 @@ export const localAiApps: ToolRecord[] = [
   app_photomator,
   app_luminar_neo,
   app_aftershoot,
+  app_on1_photo_raw,
   app_tonfotos,
   app_ai_file_sorter,
   app_home_gallery,
