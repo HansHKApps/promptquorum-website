@@ -103,6 +103,7 @@ import { article as a_miosub_review } from './articles/miosub-review'
 import { article as a_smartsub_review } from './articles/smartsub-review'
 import { article as a_note_companion_review } from './articles/note-companion-review'
 import { article as a_appflowy_review } from './articles/appflowy-review'
+import { article as a_writeopia_review } from './articles/writeopia-review'
 import { article as a_everywhere_review } from './articles/everywhere-review'
 import { article as a_notegen_review } from './articles/notegen-review'
 import { article as a_airunner_review } from './articles/airunner-review'
@@ -1069,6 +1070,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'smartsub-review': a_smartsub_review,
   'note-companion-review': a_note_companion_review,
   'appflowy-review': a_appflowy_review,
+  'writeopia-review': a_writeopia_review,
   'everywhere-review': a_everywhere_review,
   'notegen-review': a_notegen_review,
   'airunner-review': a_airunner_review,

@@ -212,6 +212,7 @@ import { app as app_miosub } from './apps/miosub'
 import { app as app_smartsub } from './apps/smartsub'
 import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
+import { app as app_writeopia } from './apps/writeopia'
 import { app as app_everywhere } from './apps/everywhere'
 import { app as app_notegen } from './apps/notegen'
 import { app as app_airunner } from './apps/airunner'
@@ -1054,6 +1055,7 @@ export const localAiApps: ToolRecord[] = [
   app_smartsub,
   app_note_companion,
   app_appflowy,
+  app_writeopia,
   app_everywhere,
   app_notegen,
   app_airunner,

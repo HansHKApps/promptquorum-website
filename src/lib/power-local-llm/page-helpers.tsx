@@ -1399,6 +1399,7 @@ const HUB_THEMES: Array<{
       'smartsub-review',
       'note-companion-review',
       'appflowy-review',
+      'writeopia-review',
       'everywhere-review',
       'notegen-review',
       'airunner-review',
