@@ -14,12 +14,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-en.webp',
     title: 'Strata Review: A 125B-Parameter Open Model on a Gaming PC',
-    seoTitle: 'Strata Review: Run a 125B Open Model on a Gaming PC',
+    seoTitle: 'Strata Review: Run a 125B LLM on a Gaming PC',
     intro:
       'Strata is an MIT-licensed engine, desktop app and Terminal tool that, per its README, runs Qwen3.8-Flash-Next, a 125-billion-parameter open model, on a gaming PC by sharing the work between graphics memory, RAM and the SSD. This review reflects the project\'s README, safety notes and v0.2.2 release page as checked on 23 October 2026.',
     metaDescription:
@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (version 0.2.2, released 21 October 2026) is a free, MIT-licensed app and Terminal tool that, per its README, runs one 125-billion-parameter open model on an ordinary gaming PC and serves it to your other programs through a local API.** Every speed, quality and privacy statement in this review comes from the project; PromptQuorum has not installed or tested it.',
+      '**Strata (version 0.2.2, released 21 October 2026) is a free, MIT-licensed app and Terminal tool; per its README, the Strata LLM engine runs one 125-billion-parameter open model on an ordinary gaming PC and serves it to your other programs through a local API.** Every speed, quality and privacy statement in this review comes from the project; PromptQuorum has not installed or tested it. Is Strata safe? Per the project\'s own safety notes, chats, files and models stay on your PC with no telemetry and no account, but these are the maintainer\'s statements: PromptQuorum has not audited the code or the network traffic, the Windows installer is not code-signed yet, and web search sends your search words off your PC.',
     quickAnswerTop: {
       en: {
         question: 'What do I need to run Strata?',
@@ -379,12 +379,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-de.webp',
     title: 'Strata-Rezension: Ein Open-Modell mit 125B Parametern auf dem Gaming-PC',
-    seoTitle: 'Strata-Rezension: 125B-Open-Modell auf dem Gaming-PC',
+    seoTitle: 'Strata-Rezension: 125B-LLM auf dem Gaming-PC ausführen',
     intro:
       'Strata ist eine unter MIT lizenzierte Engine, Desktop-App und Terminal-Anwendung, die laut README Qwen3.8-Flash-Next, ein offenes Modell mit 125 Milliarden Parametern, auf einem Gaming-PC ausführt, indem sie die Arbeit auf Grafikspeicher, RAM und SSD verteilt. Diese Rezension gibt README, Sicherheitshinweise und die Release-Seite zu v0.2.2 wieder, wie am 23. Oktober 2026 geprüft.',
     metaDescription:
@@ -407,7 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (Version 0.2.2, veröffentlicht am 21. Oktober 2026) ist eine kostenlose App und Terminal-Anwendung unter MIT-Lizenz, die laut README ein einziges offenes Modell mit 125 Milliarden Parametern auf einem gewöhnlichen Gaming-PC ausführt und es Ihren anderen Programmen über eine lokale API bereitstellt.** Jede Aussage zu Geschwindigkeit, Qualität und Datenschutz in dieser Rezension stammt vom Projekt; PromptQuorum hat Strata weder installiert noch getestet.',
+      '**Strata (Version 0.2.2, veröffentlicht am 21. Oktober 2026) ist eine kostenlose App und Terminal-Anwendung unter MIT-Lizenz; laut README führt die Strata LLM Engine ein einziges offenes Modell mit 125 Milliarden Parametern auf einem gewöhnlichen Gaming-PC ausführt und es Ihren anderen Programmen über eine lokale API bereitstellt.** Jede Aussage zu Geschwindigkeit, Qualität und Datenschutz in dieser Rezension stammt vom Projekt; PromptQuorum hat Strata weder installiert noch getestet. Ist Strata sicher? Laut den eigenen Sicherheitshinweisen des Projekts bleiben Chats, Dateien und Modelle auf Ihrem PC, ohne Telemetrie und ohne Konto; das sind jedoch Aussagen des Maintainers: PromptQuorum hat weder den Code noch den Netzwerkverkehr geprüft, der Windows-Installer ist noch nicht code-signiert, und die Websuche sendet Ihre Suchbegriffe von Ihrem PC weg.',
     quickAnswerTop: {
       de: {
         question: 'Was brauche ich, um Strata auszuführen?',
@@ -712,12 +712,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-es.webp',
     title: 'Reseña de Strata: un modelo abierto de 125B en un PC gamer',
-    seoTitle: 'Reseña de Strata: modelo abierto de 125B en un PC gamer',
+    seoTitle: 'Reseña de Strata: ejecuta un LLM de 125B en un PC gamer',
     intro:
       'Strata es un motor, una aplicación de escritorio y una herramienta de Terminal con licencia MIT que, según su README, ejecuta Qwen3.8-Flash-Next, un modelo abierto de 125.000 millones de parámetros, en un PC gamer repartiendo el trabajo entre la memoria gráfica, la RAM y el SSD. Esta reseña refleja el README del proyecto, sus notas de seguridad y la página de la versión 0.2.2, según se comprobaron el 23 de octubre de 2026.',
     metaDescription:
@@ -740,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (versión 0.2.2, publicada el 21 de octubre de 2026) es una aplicación y herramienta de Terminal gratuita, con licencia MIT, que según su README ejecuta un modelo abierto de 125.000 millones de parámetros en un PC gamer corriente y lo ofrece a tus otros programas mediante una API local.** Toda afirmación de velocidad, calidad y privacidad de esta reseña procede del proyecto; PromptQuorum no la ha instalado ni probado.',
+      '**Strata (versión 0.2.2, publicada el 21 de octubre de 2026) es una aplicación y herramienta de Terminal gratuita, con licencia MIT; según su README, el motor Strata LLM ejecuta un modelo abierto de 125.000 millones de parámetros en un PC gamer corriente y lo ofrece a tus otros programas mediante una API local.** Toda afirmación de velocidad, calidad y privacidad de esta reseña procede del proyecto; PromptQuorum no la ha instalado ni probado. ¿Es seguro Strata? Según las notas de seguridad del propio proyecto, los chats, archivos y modelos permanecen en tu PC, sin telemetría ni cuenta; pero son afirmaciones del mantenedor: PromptQuorum no ha auditado el código ni el tráfico de red, el instalador de Windows aún no está firmado y la búsqueda web envía tus términos de búsqueda fuera de tu PC.',
     quickAnswerTop: {
       es: {
         question: '¿Qué necesito para ejecutar Strata?',
@@ -1045,12 +1045,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-fr.webp',
     title: 'Test de Strata : un modèle ouvert de 125B sur un PC de jeu',
-    seoTitle: 'Test de Strata : un modèle ouvert 125B sur un PC de jeu',
+    seoTitle: 'Test de Strata : exécuter un LLM 125B sur un PC de jeu',
     intro:
       'Strata est un moteur, une application de bureau et un outil Terminal sous licence MIT qui, d’après son README, fait tourner Qwen3.8-Flash-Next, un modèle ouvert de 125 milliards de paramètres, sur un PC de jeu en répartissant le travail entre la mémoire graphique, la RAM et le SSD. Ce test reflète le README du projet, ses notes de sécurité et sa page de la version 0.2.2, consultés le 23 octobre 2026.',
     metaDescription:
@@ -1073,7 +1073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (version 0.2.2, publiée le 21 octobre 2026) est une application et un outil Terminal gratuits, sous licence MIT, qui, d’après son README, font tourner un modèle ouvert de 125 milliards de paramètres sur un PC de jeu ordinaire et le mettent à disposition de vos autres programmes via une API locale.** Toutes les affirmations de ce test sur la vitesse, la qualité et la confidentialité viennent du projet ; PromptQuorum n’a ni installé ni testé Strata.',
+      '**Strata (version 0.2.2, publiée le 21 octobre 2026) est une application et un outil Terminal gratuits, sous licence MIT ; d’après son README, le moteur Strata LLM fait tourner un modèle ouvert de 125 milliards de paramètres sur un PC de jeu ordinaire et le mettent à disposition de vos autres programmes via une API locale.** Toutes les affirmations de ce test sur la vitesse, la qualité et la confidentialité viennent du projet ; PromptQuorum n’a ni installé ni testé Strata. Strata est-il sûr ? Selon les notes de sécurité du projet, les discussions, fichiers et modèles restent sur votre PC, sans télémétrie ni compte ; ce sont toutefois des déclarations du mainteneur : PromptQuorum n’a audité ni le code ni le trafic réseau, l’installateur Windows n’est pas encore signé et la recherche web envoie vos mots-clés hors de votre PC.',
     quickAnswerTop: {
       fr: {
         question: 'De quoi ai-je besoin pour faire tourner Strata ?',
@@ -1378,12 +1378,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ja.webp',
     title: 'Strataレビュー：ゲーミングPCで動く125Bパラメータのオープンモデル',
-    seoTitle: 'Strataレビュー：ゲーミングPCで125Bモデルを動かす',
+    seoTitle: 'Strataレビュー：ゲーミングPCで125B LLMを動かす',
     intro:
       'Strataは、READMEによれば、グラフィックスメモリ、RAM、SSDで処理を分担することで、1250億パラメータのオープンモデルQwen3.8-Flash-NextをゲーミングPCで動かす、MITライセンスのエンジン兼デスクトップアプリ兼Terminalツールです。本レビューは、2026年10月23日に確認したプロジェクトのREADME、安全に関する注意書き、v0.2.2のリリースページに基づきます。',
     metaDescription:
@@ -1406,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata（バージョン0.2.2、2026年10月21日公開）は、READMEによれば、1250億パラメータのオープンモデルを一般的なゲーミングPCで動かし、ローカルAPI経由で他のプログラムに提供する、無料のMITライセンスのアプリ兼Terminalツールです。** 本レビューにある速度、品質、プライバシーに関する記述はすべてプロジェクト側のものであり、PromptQuorumはインストールもテストも行っていません。',
+      '**Strata（バージョン0.2.2、2026年10月21日公開）は、無料のMITライセンスのアプリ兼Terminalツールです。READMEによれば、Strata LLMエンジンは1250億パラメータのオープンモデルを一般的なゲーミングPCで動かし、ローカルAPI経由で他のプログラムに提供します。** 本レビューにある速度、品質、プライバシーに関する記述はすべてプロジェクト側のものであり、PromptQuorumはインストールもテストも行っていません。 Strataは安全ですか？プロジェクト自身の安全に関する注意書きによれば、チャット、ファイル、モデルはPC上に残り、テレメトリもアカウントもありませんが、これは開発者の説明です。PromptQuorumはコードもネットワーク通信も監査しておらず、Windowsインストーラーはまだコード署名されておらず、Web検索では検索語がPCの外へ送信されます。',
     quickAnswerTop: {
       ja: {
         question: 'Strataを動かすには何が必要ですか？',
@@ -1711,12 +1711,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-pt.webp',
     title: 'Análise do Strata: um modelo aberto de 125B parâmetros em um PC gamer',
-    seoTitle: 'Análise do Strata: modelo aberto de 125B em um PC gamer',
+    seoTitle: 'Análise do Strata: rode um LLM de 125B em um PC gamer',
     intro:
       'O Strata é um mecanismo, aplicativo de desktop e ferramenta de Terminal com licença MIT que, segundo o README, executa o Qwen3.8-Flash-Next, um modelo aberto de 125 bilhões de parâmetros, em um PC gamer, dividindo o trabalho entre a memória da placa de vídeo, a RAM e o SSD. Esta análise reflete o README, as notas de segurança e a página da versão 0.2.2 do projeto, conforme verificados em 23 de outubro de 2026.',
     metaDescription:
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**O Strata (versão 0.2.2, lançada em 21 de outubro de 2026) é um aplicativo e uma ferramenta de Terminal gratuitos, com licença MIT, que, segundo o README, executam um modelo aberto de 125 bilhões de parâmetros em um PC gamer comum e o disponibilizam aos seus outros programas por uma API local.** Toda afirmação de velocidade, qualidade e privacidade desta análise vem do projeto; a PromptQuorum não instalou nem testou o Strata.',
+      '**O Strata (versão 0.2.2, lançada em 21 de outubro de 2026) é um aplicativo e uma ferramenta de Terminal gratuitos, com licença MIT; segundo o README, o motor Strata LLM executa um modelo aberto de 125 bilhões de parâmetros em um PC gamer comum e o disponibilizam aos seus outros programas por uma API local.** Toda afirmação de velocidade, qualidade e privacidade desta análise vem do projeto; a PromptQuorum não instalou nem testou o Strata. O Strata é seguro? Segundo as notas de segurança do próprio projeto, chats, arquivos e modelos ficam no seu PC, sem telemetria nem conta; mas são afirmações do mantenedor: a PromptQuorum não auditou o código nem o tráfego de rede, o instalador do Windows ainda não tem assinatura de código e a busca na web envia seus termos de pesquisa para fora do seu PC.',
     quickAnswerTop: {
       pt: {
         question: 'O que preciso para executar o Strata?',
@@ -2044,12 +2044,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ar.webp',
     title: 'مراجعة Strata: نموذج مفتوح بـ 125 مليار معامل على حاسوب ألعاب',
-    seoTitle: 'مراجعة Strata: تشغيل نموذج مفتوح بـ 125B على حاسوب ألعاب',
+    seoTitle: 'مراجعة Strata: تشغيل LLM بحجم 125B على حاسوب ألعاب',
     intro:
       'Strata محرك واستدلال وتطبيق سطح مكتب وأداة للطرفية برخصة MIT، يشغّل بحسب ملف README الخاص به نموذج Qwen3.8-Flash-Next المفتوح ذا 125 مليار معامل على حاسوب ألعاب، بتوزيع العمل بين ذاكرة الرسوميات وذاكرة RAM والقرص SSD. تعكس هذه المراجعة ملف README وملاحظات الأمان وصفحة الإصدار v0.2.2 للمشروع كما جرى التحقق منها في 23 أكتوبر 2026.',
     metaDescription:
@@ -2072,7 +2072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata (الإصدار 0.2.2، صدر في 21 أكتوبر 2026) تطبيق وأداة للطرفية مجانيان برخصة MIT، يشغّلان بحسب ملف README الخاص بهما نموذجًا مفتوحًا واحدًا ذا 125 مليار معامل على حاسوب ألعاب عادي ويقدّمانه لبرامجك الأخرى عبر واجهة API محلية.** كل ما يخص السرعة والجودة والخصوصية في هذه المراجعة مصدره المشروع؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره.',
+      '**Strata (الإصدار 0.2.2، صدر في 21 أكتوبر 2026) تطبيق وأداة للطرفية مجانيان برخصة MIT؛ ويشغّل محرك Strata LLM بحسب ملف README الخاص به نموذجًا مفتوحًا واحدًا ذا 125 مليار معامل على حاسوب ألعاب عادي ويقدّمه لبرامجك الأخرى عبر واجهة API محلية.** كل ما يخص السرعة والجودة والخصوصية في هذه المراجعة مصدره المشروع؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره. هل Strata آمن؟ وفق ملاحظات الأمان الخاصة بالمشروع، تبقى المحادثات والملفات والنماذج على حاسوبك دون قياس عن بُعد ودون حساب، لكنها أقوال القائمين على المشروع: لم تدقق PromptQuorum الشيفرة ولا حركة الشبكة، ومثبّت Windows غير موقّع رقميًا بعد، والبحث على الويب يرسل كلمات البحث خارج حاسوبك.',
     quickAnswerTop: {
       ar: {
         question: 'ماذا أحتاج لتشغيل Strata؟',
@@ -2377,12 +2377,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-zh.webp',
     title: 'Strata 评测：在游戏电脑上运行 125B 参数开源模型',
-    seoTitle: 'Strata 评测：在游戏电脑上运行 125B 开源模型',
+    seoTitle: 'Strata 评测：在游戏电脑上运行 125B LLM',
     intro:
       'Strata 是一款采用 MIT 许可的引擎、桌面应用和终端工具，据其 README 介绍，它通过在显存、内存和 SSD 之间分担运算，让游戏电脑运行 1250 亿参数的开源模型 Qwen3.8-Flash-Next。本评测依据 2026 年 10 月 23 日核对的项目 README、安全说明和 v0.2.2 发布页面。',
     metaDescription:
@@ -2405,7 +2405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata（0.2.2 版，2026 年 10 月 21 日发布）是一款免费、采用 MIT 许可的应用和终端工具，据其 README 介绍，它能在普通游戏电脑上运行一个 1250 亿参数的开源模型，并通过本地 API 提供给你的其他程序。** 本评测中所有关于速度、质量和隐私的说法都来自项目方；PromptQuorum 未安装或测试该应用。',
+      '**Strata（0.2.2 版，2026 年 10 月 21 日发布）是一款免费、采用 MIT 许可的应用和终端工具；据其 README 介绍，Strata LLM 引擎能在普通游戏电脑上运行一个 1250 亿参数的开源模型，并通过本地 API 提供给你的其他程序。** 本评测中所有关于速度、质量和隐私的说法都来自项目方；PromptQuorum 未安装或测试该应用。 Strata 安全吗？据项目自己的安全说明，聊天、文件和模型都保留在你的电脑上，没有遥测，也没有账号；但这些是维护者的说法：PromptQuorum 未审计代码或网络流量，Windows 安装程序尚未经过代码签名，网页搜索会把搜索词发送到你的电脑之外。',
     quickAnswerTop: {
       zh: {
         question: '运行 Strata 需要什么？',
@@ -2710,12 +2710,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-23',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-23',
     theme: 'Overview & Reference',
     heroImage: '/images/strata-review-hero-ko.webp',
     title: 'Strata 리뷰: 게이밍 PC에서 125B 파라미터 오픈 모델 실행',
-    seoTitle: 'Strata 리뷰: 게이밍 PC에서 125B 모델 실행',
+    seoTitle: 'Strata 리뷰: 게이밍 PC에서 125B LLM 실행',
     intro:
       'Strata는 MIT 라이선스의 엔진, 데스크톱 앱, Terminal 도구로, README에 따르면 그래픽 메모리, RAM, SSD가 작업을 나누어 맡는 방식으로 1,250억 파라미터 오픈 모델인 Qwen3.8-Flash-Next를 게이밍 PC에서 실행합니다. 이 리뷰는 2026년 10월 23일에 확인한 프로젝트의 README, 안전 안내, v0.2.2 릴리스 페이지를 기준으로 합니다.',
     metaDescription:
@@ -2738,7 +2738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['NVIDIA RTX GPU', 'AMD Radeon GPU', 'Intel Arc GPU', 'Mac with Apple Silicon', 'Ryzen AI Max'],
     leadAnswerBlock:
-      '**Strata(0.2.2 버전, 2026년 10월 21일 출시)는 README에 따르면 1,250억 파라미터 오픈 모델 하나를 일반 게이밍 PC에서 실행하고 로컬 API로 다른 프로그램에 제공하는 무료 MIT 라이선스 앱이자 Terminal 도구입니다.** 이 리뷰의 속도, 품질, 개인정보 보호에 관한 모든 설명은 프로젝트 측에서 나온 것이며, PromptQuorum은 설치하거나 테스트하지 않았습니다.',
+      '**Strata(0.2.2 버전, 2026년 10월 21일 출시)는 무료 MIT 라이선스 앱이자 Terminal 도구입니다. README에 따르면 Strata LLM 엔진은 1,250억 파라미터 오픈 모델 하나를 일반 게이밍 PC에서 실행하고 로컬 API로 다른 프로그램에 제공합니다.** 이 리뷰의 속도, 품질, 개인정보 보호에 관한 모든 설명은 프로젝트 측에서 나온 것이며, PromptQuorum은 설치하거나 테스트하지 않았습니다. Strata는 안전합니까? 프로젝트 자체의 안전 안내에 따르면 채팅, 파일, 모델은 내 PC에 남고 원격 측정과 계정이 없지만, 이는 메인테이너의 설명입니다. PromptQuorum은 코드나 네트워크 트래픽을 감사하지 않았고, Windows 설치 프로그램은 아직 코드 서명이 없으며, 웹 검색은 검색어를 PC 밖으로 보냅니다.',
     quickAnswerTop: {
       ko: {
         question: 'Strata를 실행하려면 무엇이 필요한가요?',
