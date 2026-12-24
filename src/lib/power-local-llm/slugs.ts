@@ -467,6 +467,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'voiceink-review': 'voiceink-review',
   'superwhisper-review': 'superwhisper-review',
   'yap-dictation-review': 'yap-dictation-review',
+  'phorminx-review': 'phorminx-review',
   'bloks-review': 'bloks-review',
   'vibe-transcribe-review': 'vibe-transcribe-review',
   'open-wispr-review': 'open-wispr-review',

@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "phorminx-review",
+        "title": "Phorminx Review: Open-Source Windows Dictation and Meeting Notes",
+        "url": "/power-local-llm/phorminx-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "thunderai-review",
         "title": "ThunderAI Review: A Thunderbird Add-on for AI Email Help with Cloud or Local Models",
         "url": "/power-local-llm/thunderai-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-cpu-only-llm",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 517,
+    "totalCount": 518,
     "capped": true
   },
   "llama.cpp": {
@@ -5734,7 +5734,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 289,
+    "totalCount": 290,
     "capped": true
   },
   "Piper TTS": {
@@ -18800,6 +18800,28 @@
         "slug": "yap-dictation-review",
         "title": "Yap Review: Free Open-Source Mac Dictation App",
         "url": "/power-local-llm/yap-dictation-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Phorminx": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "phorminx-review",
+        "title": "Phorminx Review: Open-Source Windows Dictation and Meeting Notes",
+        "url": "/power-local-llm/phorminx-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },

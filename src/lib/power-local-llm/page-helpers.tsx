@@ -1387,6 +1387,7 @@ const HUB_THEMES: Array<{
       'voiceink-review',
       'superwhisper-review',
       'yap-dictation-review',
+      'phorminx-review',
       'bloks-review',
       'vibe-transcribe-review',
       'open-wispr-review',
