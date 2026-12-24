@@ -2184,6 +2184,11 @@
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
   },
+  "topaz-gigapixel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-gigapixel-review",
+    "url": "/power-local-llm/topaz-gigapixel-review"
+  },
   "unbagrnd": {
     "cluster": "power-local-llm",
     "urlSlug": "unbagrnd-review",
