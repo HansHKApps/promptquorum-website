@@ -1,4 +1,53 @@
 {
   "note": "Pages whose title, description and content must not change until 'until' (inclusive). Enforced by scripts/check-protected-pages.mjs. Only a correction of a wrong fact is allowed: add {\"date\",\"note\"} to the entry's 'corrections'. Entry: {\"path\":\"/<cluster>/<slug>\",\"until\":\"YYYY-MM-DD\",\"reason\":\"...\",\"corrections\":[]}",
-  "pages": []
+  "pages": [
+    {
+      "path": "/power-local-llm/omlx-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    },
+    {
+      "path": "/power-local-llm/secret-ai-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    },
+    {
+      "path": "/power-local-llm/lm-studio-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    },
+    {
+      "path": "/power-local-llm/openshorts-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    },
+    {
+      "path": "/power-local-llm/atomic-chat-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    },
+    {
+      "path": "/power-local-llm/draw-things-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    },
+    {
+      "path": "/power-local-llm/opencode-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    },
+    {
+      "path": "/power-local-llm/cc-switch-review",
+      "until": "2027-02-15",
+      "reason": "CONTROL page of docs/tests/name-search-titles.md",
+      "corrections": []
+    }
+  ]
 }

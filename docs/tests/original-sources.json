@@ -1,0 +1,691 @@
+{
+ "note": "Original source of single-supplier pages that have no app record (PAGE_UPDATER.md Step 0.3). [supplier, url or null = first external link in the article, [names searchers use]]. A content page with no originalSource field, no app record and no entry here is 'none'.",
+ "pages": {
+  "/local-llms/how-to-install-ollama": [
+   "Ollama",
+   "https://ollama.com/download",
+   [
+    "Ollama"
+   ]
+  ],
+  "/local-llms/ollama-command-guide": [
+   "Ollama",
+   "https://docs.ollama.com/cli",
+   [
+    "Ollama"
+   ]
+  ],
+  "/local-llms/how-to-install-lm-studio": [
+   "LM Studio",
+   "https://lmstudio.ai/download",
+   [
+    "LM Studio"
+   ]
+  ],
+  "/local-llms/lm-studio-advanced-features": [
+   "LM Studio",
+   "https://lmstudio.ai/docs",
+   [
+    "LM Studio"
+   ]
+  ],
+  "/local-llms/ollama-on-mac-apple-silicon-setup-2026": [
+   "Ollama",
+   "https://ollama.com/download/mac",
+   [
+    "Ollama"
+   ]
+  ],
+  "/local-llms/glm-5-2-open-weights-frontier-2026": [
+   "Z.ai",
+   "https://z.ai",
+   [
+    "GLM 5.2"
+   ]
+  ],
+  "/local-llms/apple-silicon-m5-local-llm": [
+   "Apple",
+   "https://www.apple.com/mac-studio/",
+   [
+    "M5"
+   ]
+  ],
+  "/local-llms/apple-silicon-local-llm-guide-2026": [
+   "Apple",
+   "https://www.apple.com/mac/",
+   [
+    "Apple Silicon"
+   ]
+  ],
+  "/local-llms/m5-pro-max-llm-benchmarks-2026": [
+   "Apple",
+   "https://www.apple.com/macbook-pro/",
+   [
+    "M5 Max"
+   ]
+  ],
+  "/local-llms/mac-mini-m5-local-ai-server": [
+   "Apple",
+   "https://www.apple.com/mac-mini/",
+   [
+    "Mac mini M5"
+   ]
+  ],
+  "/local-llms/running-70b-models-apple-silicon-m5-max": [
+   "Apple",
+   "https://www.apple.com/macbook-pro/",
+   [
+    "M5 Max"
+   ]
+  ],
+  "/local-llms/galaxy-s26-local-ai-on-device-2026": [
+   "Samsung",
+   "https://www.samsung.com/global/galaxy/",
+   [
+    "Galaxy S26"
+   ]
+  ],
+  "/local-llms/nvidia-dgx-spark-local-ai-workstation": [
+   "NVIDIA",
+   "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+   [
+    "DGX Spark"
+   ]
+  ],
+  "/local-llms/amd-ryzen-ai-halo-local-ai-workstation": [
+   "AMD",
+   "https://www.amd.com",
+   [
+    "Ryzen AI Halo"
+   ]
+  ],
+  "/local-llms/framework-desktop-local-ai-workstation": [
+   "Framework",
+   "https://frame.work/desktop",
+   [
+    "Framework Desktop"
+   ]
+  ],
+  "/local-llms/hp-z2-mini-g1a-local-ai-workstation": [
+   "HP",
+   "https://www.hp.com",
+   [
+    "HP Z2 Mini G1a"
+   ]
+  ],
+  "/local-llms/gmktec-evo-x2-local-ai-workstation": [
+   "GMKtec",
+   "https://www.gmktec.com",
+   [
+    "GMKtec EVO-X2"
+   ]
+  ],
+  "/local-llms/gmktec-evo-x5-pro-local-ai-workstation": [
+   "GMKtec",
+   "https://www.gmktec.com",
+   [
+    "GMKtec EVO-X5 Pro"
+   ]
+  ],
+  "/local-llms/minisforum-ms-s1-max-local-ai-workstation": [
+   "Minisforum",
+   "https://www.minisforum.com",
+   [
+    "Minisforum MS-S1 Max"
+   ]
+  ],
+  "/local-llms/run-qwen-locally-guide-2026": [
+   "Qwen (Alibaba)",
+   "https://github.com/QwenLM",
+   [
+    "Qwen"
+   ]
+  ],
+  "/local-llms/run-qwen-vl-locally-2026": [
+   "Qwen (Alibaba)",
+   "https://github.com/QwenLM",
+   [
+    "Qwen"
+   ]
+  ],
+  "/local-llms/qwen-local-deployment-guide-2026": [
+   "Qwen (Alibaba)",
+   "https://github.com/QwenLM",
+   [
+    "Qwen"
+   ]
+  ],
+  "/local-llms/qwen-local-gdpr-setup-guide-2026": [
+   "Qwen (Alibaba)",
+   "https://github.com/QwenLM",
+   [
+    "Qwen"
+   ]
+  ],
+  "/local-llms/qwen-gdpr-privacy-manifesto-2026": [
+   "Qwen (Alibaba)",
+   "https://github.com/QwenLM",
+   [
+    "Qwen"
+   ]
+  ],
+  "/power-local-llm/hermes-agent-review": [
+   "Nous Research",
+   "https://github.com/NousResearch/hermes-agent",
+   [
+    "Hermes Agent"
+   ]
+  ],
+  "/power-local-llm/msty-go-review": [
+   "Msty",
+   "https://msty.ai",
+   [
+    "Msty Go"
+   ]
+  ],
+  "/power-local-llm/second-me-review": [
+   "Mindverse",
+   "https://github.com/mindverse/Second-Me",
+   [
+    "Second Me"
+   ]
+  ],
+  "/power-local-llm/librechat-review": [
+   "LibreChat",
+   "https://www.librechat.ai",
+   [
+    "LibreChat"
+   ]
+  ],
+  "/power-local-llm/novita-ai-review": [
+   "Novita AI",
+   "https://novita.ai",
+   [
+    "Novita AI"
+   ]
+  ],
+  "/power-local-llm/clore-ai-review": [
+   "Clore.ai",
+   "https://clore.ai",
+   [
+    "Clore AI"
+   ]
+  ],
+  "/power-local-llm/vast-ai-review": [
+   "Vast.ai",
+   "https://vast.ai",
+   [
+    "Vast AI"
+   ]
+  ],
+  "/power-local-llm/runpod-review": [
+   "Runpod",
+   "https://www.runpod.io",
+   [
+    "Runpod"
+   ]
+  ],
+  "/power-local-llm/h2ogpt-review": [
+   "H2O.ai",
+   "https://github.com/h2oai/h2ogpt",
+   [
+    "h2oGPT"
+   ]
+  ],
+  "/power-local-llm/enclave-ai-review": [
+   "Enclave AI",
+   null,
+   [
+    "Enclave AI"
+   ]
+  ],
+  "/power-local-llm/ai-on-device-review": [
+   "AI On Device",
+   null,
+   [
+    "AI On Device"
+   ]
+  ],
+  "/power-local-llm/honey-llm-review": [
+   "Honey LLM",
+   null,
+   [
+    "Honey LLM"
+   ]
+  ],
+  "/power-local-llm/localai-apexcreator-review": [
+   "ApexCreator",
+   null,
+   [
+    "LocalAI"
+   ]
+  ],
+  "/power-local-llm/autogpt-local-review": [
+   "AutoGPT",
+   "https://github.com/Significant-Gravitas/AutoGPT",
+   [
+    "AutoGPT"
+   ]
+  ],
+  "/power-local-llm/bodega-one-code-review": [
+   "Bodega One",
+   null,
+   [
+    "Bodega One"
+   ]
+  ],
+  "/power-local-llm/backyard-ai-review-local-roleplay": [
+   "Backyard AI",
+   "https://backyard.ai",
+   [
+    "Backyard AI"
+   ]
+  ],
+  "/power-local-llm/olares-one-local-ai-review": [
+   "Olares",
+   "https://olares.com",
+   [
+    "Olares One"
+   ]
+  ],
+  "/power-local-llm/asus-mini-pc-local-ai": [
+   "ASUS",
+   "https://www.asus.com",
+   [
+    "ASUS mini PC"
+   ]
+  ],
+  "/power-local-llm/mcp-spec-changes-local-ai": [
+   "Model Context Protocol",
+   "https://modelcontextprotocol.io",
+   [
+    "MCP"
+   ]
+  ],
+  "/prompt-engineering/googles-prompting-guide": [
+   "Google",
+   "https://ai.google.dev/gemini-api/docs/prompting-intro",
+   [
+    "Google prompting guide"
+   ]
+  ],
+  "/prompt-bites/ollama-latest-version": [
+   "Ollama",
+   "https://github.com/ollama/ollama/releases",
+   [
+    "Ollama latest version",
+    "Ollama"
+   ]
+  ],
+  "/prompt-bites/is-qwen-gdpr-compliant": [
+   "Qwen (Alibaba)",
+   "https://github.com/QwenLM",
+   [
+    "Qwen"
+   ]
+  ],
+  "/prompt-bites/is-deepseek-gdpr-safe": [
+   "DeepSeek",
+   "https://www.deepseek.com",
+   [
+    "DeepSeek"
+   ]
+  ],
+  "/prompt-bites/deepseek-v3-local-hardware-requirements": [
+   "DeepSeek",
+   "https://www.deepseek.com",
+   [
+    "DeepSeek"
+   ]
+  ],
+  "/prompt-bites/deepseek-r1-distill-vram-cheatsheet": [
+   "DeepSeek",
+   "https://www.deepseek.com",
+   [
+    "DeepSeek"
+   ]
+  ],
+  "/prompt-bites/mac-mini-m4-local-llm": [
+   "Apple",
+   "https://www.apple.com/mac-mini/",
+   [
+    "Mac mini M4"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-utah": [
+   "State of Utah (law text)",
+   null,
+   [
+    "balcony solar utah"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-maine": [
+   "State of Maine (law text)",
+   null,
+   [
+    "balcony solar maine"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-virginia": [
+   "State of Virginia (law text)",
+   null,
+   [
+    "balcony solar virginia"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-maryland": [
+   "State of Maryland (law text)",
+   null,
+   [
+    "balcony solar maryland"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-colorado": [
+   "State of Colorado (law text)",
+   null,
+   [
+    "balcony solar colorado"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-new-hampshire": [
+   "State of New Hampshire (law text)",
+   null,
+   [
+    "balcony solar new hampshire"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-vermont": [
+   "State of Vermont (law text)",
+   null,
+   [
+    "balcony solar vermont"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-connecticut": [
+   "State of Connecticut (law text)",
+   null,
+   [
+    "balcony solar connecticut"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-new-jersey": [
+   "State of New Jersey (law text)",
+   null,
+   [
+    "balcony solar new jersey"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-california": [
+   "State of California (law text)",
+   null,
+   [
+    "balcony solar california"
+   ]
+  ],
+  "/prompt-bites/is-balcony-solar-legal-new-york": [
+   "State of New York (law text)",
+   null,
+   [
+    "balcony solar new york"
+   ]
+  ],
+  "/smart-home/geekom-a9-max-local-ai-review": [
+   "Geekom",
+   "https://www.geekompc.com",
+   [
+    "Geekom A9 Max"
+   ]
+  ],
+  "/smart-home/beelink-ser8-local-ai-review": [
+   "Beelink",
+   "https://www.bee-link.com",
+   [
+    "Beelink SER8"
+   ]
+  ],
+  "/smart-home/beelink-eq14-local-ai-review": [
+   "Beelink",
+   "https://www.bee-link.com",
+   [
+    "Beelink EQ14"
+   ]
+  ],
+  "/smart-home/gmktec-g3-plus-local-ai-review": [
+   "GMKtec",
+   "https://www.gmktec.com",
+   [
+    "GMKtec G3 Plus"
+   ]
+  ],
+  "/smart-home/minisforum-um890-pro-local-ai-review": [
+   "Minisforum",
+   "https://www.minisforum.com",
+   [
+    "Minisforum UM890 Pro"
+   ]
+  ],
+  "/smart-home/nvidia-jetson-orin-nano-smart-home-review": [
+   "NVIDIA",
+   "https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/",
+   [
+    "Jetson Orin Nano"
+   ]
+  ],
+  "/smart-home/home-assistant-getting-started": [
+   "Home Assistant (Open Home Foundation)",
+   "https://www.home-assistant.io",
+   [
+    "Home Assistant"
+   ]
+  ],
+  "/smart-home/home-assistant-ollama-integration": [
+   "Home Assistant (Open Home Foundation)",
+   "https://www.home-assistant.io",
+   [
+    "Home Assistant"
+   ]
+  ],
+  "/smart-home/home-assistant-energy-dashboard-guide": [
+   "Home Assistant (Open Home Foundation)",
+   "https://www.home-assistant.io",
+   [
+    "Home Assistant"
+   ]
+  ],
+  "/smart-home/frigate-nvr-home-assistant-setup": [
+   "Frigate",
+   "https://frigate.video",
+   [
+    "Frigate"
+   ]
+  ],
+  "/smart-home/matter-local-control-guide": [
+   "Connectivity Standards Alliance",
+   "https://csa-iot.org/all-solutions/matter/",
+   [
+    "Matter"
+   ]
+  ],
+  "/smart-home/matter-1-6-explained": [
+   "Connectivity Standards Alliance",
+   "https://csa-iot.org/all-solutions/matter/",
+   [
+    "Matter"
+   ]
+  ],
+  "/smart-home/thread-14-wifi-7-routers-guide": [
+   "Thread Group",
+   "https://www.threadgroup.org",
+   [
+    "Thread 1.4"
+   ]
+  ],
+  "/smart-home/eu-data-act-smart-home-2027": [
+   "European Union",
+   "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
+   [
+    "EU Data Act"
+   ]
+  ],
+  "/smart-home/ikea-matter-ecosystem-guide-2027": [
+   "IKEA",
+   "https://www.ikea.com",
+   [
+    "IKEA Matter"
+   ]
+  ],
+  "/balcony-solar/anker-solix-balcony-solar": [
+   "Anker SOLIX",
+   "https://www.ankersolix.com",
+   [
+    "Anker SOLIX"
+   ]
+  ],
+  "/balcony-solar/ecoflow-balcony-solar": [
+   "EcoFlow",
+   "https://www.ecoflow.com",
+   [
+    "EcoFlow"
+   ]
+  ],
+  "/balcony-solar/zendure-balcony-solar": [
+   "Zendure",
+   "https://zendure.com",
+   [
+    "Zendure"
+   ]
+  ],
+  "/balcony-solar/growatt-balcony-solar": [
+   "Growatt",
+   "https://www.growatt.com",
+   [
+    "Growatt"
+   ]
+  ],
+  "/balcony-solar/yuma-balcony-solar": [
+   "Yuma",
+   "https://www.yuma.de",
+   [
+    "Yuma"
+   ]
+  ],
+  "/balcony-solar/priwatt-balcony-solar": [
+   "priwatt",
+   "https://priwatt.de",
+   [
+    "priwatt"
+   ]
+  ],
+  "/balcony-solar/kleines-kraftwerk-balcony-solar": [
+   "Kleines Kraftwerk",
+   "https://kleineskraftwerk.de",
+   [
+    "Kleines Kraftwerk"
+   ]
+  ],
+  "/balcony-solar/balkonstrom-balcony-solar": [
+   "Balkonstrom",
+   "https://balkonstrom.de",
+   [
+    "Balkonstrom"
+   ]
+  ],
+  "/balcony-solar/renogy-balcony-solar": [
+   "Renogy",
+   "https://www.renogy.com",
+   [
+    "Renogy"
+   ]
+  ],
+  "/balcony-solar/allpowers-balcony-solar": [
+   "ALLPOWERS",
+   "https://www.allpowers.com",
+   [
+    "ALLPOWERS"
+   ]
+  ],
+  "/balcony-solar/jackery-balcony-solar": [
+   "Jackery",
+   "https://www.jackery.com",
+   [
+    "Jackery"
+   ]
+  ],
+  "/balcony-solar/bluetti-balcony-solar": [
+   "BLUETTI",
+   "https://www.bluettipower.com",
+   [
+    "BLUETTI"
+   ]
+  ],
+  "/balcony-solar/goodwe-balcony-solar": [
+   "GoodWe",
+   "https://www.goodwe.com",
+   [
+    "GoodWe"
+   ]
+  ],
+  "/balcony-solar/hoymiles-microinverter-balcony-solar": [
+   "Hoymiles",
+   "https://www.hoymiles.com",
+   [
+    "Hoymiles"
+   ]
+  ],
+  "/balcony-solar/deye-microinverter-balcony-solar": [
+   "Deye",
+   "https://www.deyeinverter.com",
+   [
+    "Deye"
+   ]
+  ],
+  "/balcony-solar/apsystems-microinverter-balcony-solar": [
+   "APsystems",
+   "https://apsystems.com",
+   [
+    "APsystems"
+   ]
+  ],
+  "/balcony-solar/enphase-microinverter-balcony-solar": [
+   "Enphase",
+   "https://enphase.com",
+   [
+    "Enphase"
+   ]
+  ],
+  "/balcony-solar/green-solar-pluginenergy-balcony-solar": [
+   "Green Solar",
+   null,
+   [
+    "Green Solar"
+   ]
+  ],
+  "/balcony-solar/plug-in-balcony-solar-uk-rules": [
+   "UK Government",
+   "https://www.gov.uk",
+   [
+    "UK plug in solar"
+   ]
+  ],
+  "/balcony-solar/balkonkraftwerk-germany-rules": [
+   "German federal law (Bundesnetzagentur)",
+   "https://www.bundesnetzagentur.de",
+   [
+    "Balkonkraftwerk"
+   ]
+  ]
+ },
+ "aliases": {
+  "/power-local-llm/stableswarmui-review": [
+   "SwarmUI"
+  ],
+  "/power-local-llm/swerve-ai-review": [
+   "Swerve AI",
+   "Swerve"
+  ],
+  "/power-local-llm/stable-diffusion-forge-review": [
+   "SD Forge",
+   "Forge"
+  ]
+ }
+}
