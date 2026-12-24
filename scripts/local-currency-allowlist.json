@@ -245,6 +245,10 @@
       "reason": "All dollar amounts are Topaz Gigapixel plan prices billed by the maker in US dollars (Personal 19 monthly with annual commitment, 29 monthly, 149 yearly; Pro 54 monthly, 499 yearly per its pricing page) plus the 1 million USD revenue limit for commercial use; no hardware or shop prices, and the pricing page shows no local-currency price.",
       "date": "2026-12-24"
     },
+    "src/lib/power-local-llm/articles/enconvo-review.ts": {
+      "reason": "All dollar amounts are vendor-set USD prices from the maker's pricing section (Free, Standard, Premium and Teams licences, Cloud Starter, Plus, Pro and Max); no hardware or retail prices, and the page names no local-currency price.",
+      "date": "2026-12-24"
+    },
     "src/lib/power-local-llm/articles/raycast-review.ts": {
       "reason": "All dollar amounts are vendor-set USD plan prices from the maker's pricing page (Free, Pro, Plus and Max, monthly and yearly); no hardware or retail prices, and the page names no local-currency price.",
       "date": "2026-12-24"

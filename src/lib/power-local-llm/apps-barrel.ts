@@ -199,6 +199,7 @@ import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
 import { app as app_davinci_resolve_studio } from './apps/davinci-resolve-studio'
 import { app as app_raycast } from './apps/raycast'
+import { app as app_enconvo } from './apps/enconvo'
 import { app as app_kerlig } from './apps/kerlig'
 import { app as app_immersive_translate } from './apps/immersive-translate'
 import { app as app_utsuwa } from './apps/utsuwa'
@@ -1079,6 +1080,7 @@ export const localAiApps: ToolRecord[] = [
   app_keeploop,
   app_davinci_resolve_studio,
   app_raycast,
+  app_enconvo,
   app_kerlig,
   app_immersive_translate,
   app_utsuwa,
