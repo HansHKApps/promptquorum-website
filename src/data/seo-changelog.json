@@ -141421,5 +141421,30 @@
       "t14": "2027-01-07",
       "t28": "2027-01-21"
     }
+  },
+  {
+    "id": "fef28ccc-4e15-4c30-9402-63146929a2ab",
+    "slug": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+    "date": "2026-12-24T20:50:05.633Z",
+    "fields": [
+      {
+        "field": "internalLinks",
+        "old": "no link from how-much-vram, best-cpu-only, cost-calculator-build-vs-rent, gpu-vs-ai-subscription-roi, business-writing",
+        "new": "one contextual link from each of those five pages"
+      }
+    ],
+    "reason": "Internal links added from five related local-llms pages, all 9 locales",
+    "queries": [
+      "dgx spark price",
+      "nvidia dgx spark price"
+    ],
+    "baseline": {
+      "position": 8.52,
+      "impressions": 35375,
+      "clicks": 97,
+      "ctr": 0.0027420494699646643,
+      "period": "28d 2026-11-27..2026-12-24 (last days provisional)"
+    },
+    "deployedAt": null
   }
 ]

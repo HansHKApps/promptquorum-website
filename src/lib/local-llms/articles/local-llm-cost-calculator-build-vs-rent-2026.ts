@@ -125,7 +125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: 'Path 3 — Heavy Local AI: GPU Workstation',
-        content: 'Once you need 30B+ models, fine-tuning, or fast multi-user inference, a discrete GPU workstation is the right tier. The metric that matters is VRAM per dollar, not raw benchmark speed — VRAM determines which model sizes you can even load. See the [local LLM workstation build guide](/local-llms/local-llm-workstation-build) and [PromptQuorum\'s GPU workstation build guide](/power-local-llm/best-workstation-build-local-ai-2026) for current parts lists and pricing.',
+        content: 'Once you need 30B+ models, fine-tuning, or fast multi-user inference, a discrete GPU workstation is the right tier. The metric that matters is VRAM per dollar, not raw benchmark speed — VRAM determines which model sizes you can even load. See the [local LLM workstation build guide](/local-llms/local-llm-workstation-build) and [PromptQuorum\'s GPU workstation build guide](/power-local-llm/best-workstation-build-local-ai-2026) for current parts lists and pricing. If you would rather have one compact box with 128 GB of unified memory than a multi-card tower, compare the [NVIDIA DGX Spark price and specifications](/local-llms/nvidia-dgx-spark-local-ai-workstation).',
       },
       whatToBuy: {
         title: '"What Should I Buy?" By Price Tier',
@@ -371,7 +371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: 'Weg 3 — Intensive lokale KI: GPU-Workstation',
-        content: 'Ab 30B+ Modellen, Fine-Tuning oder schneller Multi-User-Inferenz ist eine diskrete GPU-Workstation die richtige Stufe. Entscheidend ist VRAM pro Dollar, nicht die reine Benchmark-Geschwindigkeit — VRAM bestimmt, welche Modellgrößen überhaupt laden. Siehe den [Guide zum Bau einer lokalen LLM-Workstation](/de/local-llms/local-llm-workstation-build) und [PromptQuorums GPU-Workstation-Build-Guide](/de/power-local-llm/best-workstation-build-local-ai-2026).',
+        content: 'Ab 30B+ Modellen, Fine-Tuning oder schneller Multi-User-Inferenz ist eine diskrete GPU-Workstation die richtige Stufe. Entscheidend ist VRAM pro Dollar, nicht die reine Benchmark-Geschwindigkeit — VRAM bestimmt, welche Modellgrößen überhaupt laden. Siehe den [Guide zum Bau einer lokalen LLM-Workstation](/de/local-llms/local-llm-workstation-build) und [PromptQuorums GPU-Workstation-Build-Guide](/de/power-local-llm/best-workstation-build-local-ai-2026). Wenn Ihnen ein kompaktes Gerät mit 128 GB Unified Memory lieber ist als ein Tower mit mehreren Karten, vergleichen Sie [Preis und technische Daten des NVIDIA DGX Spark](/de/local-llms/nvidia-dgx-spark-local-ai-workstation).',
       },
       whatToBuy: {
         title: '"Was soll ich kaufen?" nach Preisklasse',
@@ -617,7 +617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: 'Voie 3 — IA locale intensive : workstation GPU',
-        content: 'Dès que vous avez besoin de modèles 30B+, de fine-tuning ou d\'une inférence multi-utilisateurs rapide, une workstation GPU dédiée est le bon niveau. La métrique qui compte est le VRAM par dollar, pas la vitesse brute — le VRAM détermine quelles tailles de modèle peuvent même se charger. Voir le [guide de construction de workstation LLM locale](/fr/local-llms/local-llm-workstation-build) et le [guide de build workstation GPU de PromptQuorum](/fr/power-local-llm/best-workstation-build-local-ai-2026).',
+        content: 'Dès que vous avez besoin de modèles 30B+, de fine-tuning ou d\'une inférence multi-utilisateurs rapide, une workstation GPU dédiée est le bon niveau. La métrique qui compte est le VRAM par dollar, pas la vitesse brute — le VRAM détermine quelles tailles de modèle peuvent même se charger. Voir le [guide de construction de workstation LLM locale](/fr/local-llms/local-llm-workstation-build) et le [guide de build workstation GPU de PromptQuorum](/fr/power-local-llm/best-workstation-build-local-ai-2026). Si vous préférez un boîtier compact avec 128 GB de mémoire unifiée à une tour multicartes, comparez le [prix et les caractéristiques du NVIDIA DGX Spark](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation).',
       },
       whatToBuy: {
         title: '« Que dois-je acheter ? » par gamme de prix',
@@ -863,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: 'パス3 — 本格的なローカルAI：GPUワークステーション',
-        content: '30B以上のモデル、ファインチューニング、高速なマルチユーザー推論が必要になったら、ディスクリートGPUワークステーションが適切な階層です。重要な指標は生のベンチマーク速度ではなくドル当たりVRAM——VRAMがそもそも読み込めるモデルサイズを決めます。[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)と[PromptQuorumのGPUワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)をご覧ください。',
+        content: '30B以上のモデル、ファインチューニング、高速なマルチユーザー推論が必要になったら、ディスクリートGPUワークステーションが適切な階層です。重要な指標は生のベンチマーク速度ではなくドル当たりVRAM——VRAMがそもそも読み込めるモデルサイズを決めます。[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)と[PromptQuorumのGPUワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)をご覧ください。複数枚のカードを積むタワー型より、128 GBのユニファイドメモリを持つ小型機を選びたい場合は、[NVIDIA DGX Sparkの価格と仕様](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)も比較してください。',
       },
       whatToBuy: {
         title: '「何を買うべきか」価格帯別',
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: 'Camino 3 — IA local intensiva: workstation GPU',
-        content: 'Cuando necesitas modelos de 30B+, fine-tuning o inferencia multiusuario rápida, una workstation GPU discreta es el nivel adecuado. La métrica que importa es VRAM por dólar, no la velocidad de benchmark bruta — el VRAM determina qué tamaños de modelo se pueden cargar. Ve la [guía de construcción de workstation LLM local](/es/local-llms/local-llm-workstation-build) y la [guía de construcción de workstation GPU de PromptQuorum](/es/power-local-llm/best-workstation-build-local-ai-2026).',
+        content: 'Cuando necesitas modelos de 30B+, fine-tuning o inferencia multiusuario rápida, una workstation GPU discreta es el nivel adecuado. La métrica que importa es VRAM por dólar, no la velocidad de benchmark bruta — el VRAM determina qué tamaños de modelo se pueden cargar. Ve la [guía de construcción de workstation LLM local](/es/local-llms/local-llm-workstation-build) y la [guía de construcción de workstation GPU de PromptQuorum](/es/power-local-llm/best-workstation-build-local-ai-2026). Si prefieres un equipo compacto con 128 GB de memoria unificada a una torre con varias tarjetas, compara el [precio y las especificaciones del NVIDIA DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation).',
       },
       whatToBuy: {
         title: '"¿Qué debo comprar?" por rango de precio',
@@ -1355,7 +1355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: 'المسار 3 — ذكاء اصطناعي محلي مكثف: محطة عمل GPU',
-        content: 'عند الحاجة إلى نماذج 30B+ أو الضبط الدقيق أو الاستدلال السريع متعدد المستخدمين، تكون محطة عمل GPU منفصلة الفئة المناسبة. المقياس المهم هو VRAM لكل دولار، لا سرعة المعيار الخام — فـVRAM يحدد أحجام النماذج التي يمكن تحميلها أصلًا. راجع [دليل بناء محطة عمل LLM المحلية](/ar/local-llms/local-llm-workstation-build) و[دليل بناء محطة عمل GPU من PromptQuorum](/ar/power-local-llm/best-workstation-build-local-ai-2026).',
+        content: 'عند الحاجة إلى نماذج 30B+ أو الضبط الدقيق أو الاستدلال السريع متعدد المستخدمين، تكون محطة عمل GPU منفصلة الفئة المناسبة. المقياس المهم هو VRAM لكل دولار، لا سرعة المعيار الخام — فـVRAM يحدد أحجام النماذج التي يمكن تحميلها أصلًا. راجع [دليل بناء محطة عمل LLM المحلية](/ar/local-llms/local-llm-workstation-build) و[دليل بناء محطة عمل GPU من PromptQuorum](/ar/power-local-llm/best-workstation-build-local-ai-2026). إذا كنت تفضّل جهازًا صغيرًا بذاكرة موحّدة سعتها 128 GB على برج متعدد البطاقات، فقارن [سعر NVIDIA DGX Spark ومواصفاته](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation).',
       },
       whatToBuy: {
         title: '"ماذا أشتري؟" حسب فئة السعر',
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: '路径三 — 重度本地AI：GPU工作站',
-        content: '一旦需要30B以上模型、微调或快速多用户推理，独立GPU工作站就是合适的等级。关键指标是每美元VRAM，而非原始跑分速度——VRAM决定了能加载哪些模型大小。请参阅[本地LLM工作站构建指南](/zh/local-llms/local-llm-workstation-build)和[PromptQuorum的GPU工作站构建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)。',
+        content: '一旦需要30B以上模型、微调或快速多用户推理，独立GPU工作站就是合适的等级。关键指标是每美元VRAM，而非原始跑分速度——VRAM决定了能加载哪些模型大小。请参阅[本地LLM工作站构建指南](/zh/local-llms/local-llm-workstation-build)和[PromptQuorum的GPU工作站构建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)。如果相比插多张显卡的塔式机，您更想要一台配备 128 GB 统一内存的小型主机，可以对比[NVIDIA DGX Spark 的价格与规格](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)。',
       },
       whatToBuy: {
         title: '“我该买什么？”按价格档位',
@@ -1847,7 +1847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: 'Caminho 3 — IA local intensa: workstation GPU',
-        content: 'Ao precisar de modelos de 30B+, fine-tuning ou inferência rápida multiusuário, uma workstation GPU dedicada é o nível certo. A métrica que importa é VRAM por dólar, não a velocidade bruta de benchmark — o VRAM determina quais tamanhos de modelo sequer carregam. Veja o [guia de construção de workstation LLM local](/pt/local-llms/local-llm-workstation-build) e o [guia de construção de workstation GPU da PromptQuorum](/pt/power-local-llm/best-workstation-build-local-ai-2026).',
+        content: 'Ao precisar de modelos de 30B+, fine-tuning ou inferência rápida multiusuário, uma workstation GPU dedicada é o nível certo. A métrica que importa é VRAM por dólar, não a velocidade bruta de benchmark — o VRAM determina quais tamanhos de modelo sequer carregam. Veja o [guia de construção de workstation LLM local](/pt/local-llms/local-llm-workstation-build) e o [guia de construção de workstation GPU da PromptQuorum](/pt/power-local-llm/best-workstation-build-local-ai-2026). Se você prefere um equipamento compacto com 128 GB de memória unificada a uma torre com várias placas, compare o [preço e as especificações do NVIDIA DGX Spark](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation).',
       },
       whatToBuy: {
         title: '"O que devo comprar?" por faixa de preço',
@@ -2093,7 +2093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gpuPath: {
         title: '경로 3 — 집중적인 로컬 AI: GPU 워크스테이션',
-        content: '30B 이상 모델, 파인튜닝, 빠른 다중 사용자 추론이 필요하다면 개별 GPU 워크스테이션이 적합한 등급입니다. 중요한 지표는 단순 벤치마크 속도가 아니라 달러당 VRAM입니다 — VRAM이 애초에 어떤 모델 크기를 로드할 수 있는지를 결정합니다. [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build)와 [PromptQuorum의 GPU 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026)를 참고하세요.',
+        content: '30B 이상 모델, 파인튜닝, 빠른 다중 사용자 추론이 필요하다면 개별 GPU 워크스테이션이 적합한 등급입니다. 중요한 지표는 단순 벤치마크 속도가 아니라 달러당 VRAM입니다 — VRAM이 애초에 어떤 모델 크기를 로드할 수 있는지를 결정합니다. [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build)와 [PromptQuorum의 GPU 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026)를 참고하세요. 여러 장의 카드를 꽂은 타워보다 128 GB 통합 메모리를 갖춘 소형 기기를 원한다면 [NVIDIA DGX Spark의 가격과 사양](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation)을 비교해 보세요.',
       },
       whatToBuy: {
         title: '"무엇을 사야 할까?" 가격대별',
