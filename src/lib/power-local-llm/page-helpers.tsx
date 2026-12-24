@@ -1476,6 +1476,7 @@ const HUB_THEMES: Array<{
       'aquavoice-review',
       'meetily-review',
       'aloe-scribe-review',
+      'openscribe-review',
       'voicely-review',
       'applio-review',
       'anarlog-review',

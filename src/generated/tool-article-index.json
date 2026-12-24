@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 512,
+    "totalCount": 513,
     "capped": true
   },
   "llama.cpp": {
@@ -5307,14 +5307,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "nativ-review",
-        "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
-        "url": "/power-local-llm/nativ-review",
-        "dateModified": "2026-12-23",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "OpenHuman": {
@@ -5687,6 +5687,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -5724,17 +5732,9 @@
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-business-writing",
-        "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
-        "url": "/local-llms/best-local-llms-business-writing",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 282,
+    "totalCount": 283,
     "capped": true
   },
   "Piper TTS": {
@@ -21541,6 +21541,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "OpenScribe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Synfu": {

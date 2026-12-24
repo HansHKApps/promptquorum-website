@@ -2669,6 +2669,11 @@
     "urlSlug": "aloe-scribe-review",
     "url": "/power-local-llm/aloe-scribe-review"
   },
+  "openscribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openscribe-review",
+    "url": "/power-local-llm/openscribe-review"
+  },
   "synfu": {
     "cluster": "power-local-llm",
     "urlSlug": "synfu-review",
