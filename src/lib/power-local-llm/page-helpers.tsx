@@ -1551,6 +1551,7 @@ const HUB_THEMES: Array<{
       'real-esrgan-ai-image-upscaler-review',
       'chainner-review',
       'upscayl-review',
+      'unbagrnd-review',
       'alh-pro-review',
       'stable-diffusion-review',
       'stableswarmui-review',
