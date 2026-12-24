@@ -1593,7 +1593,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim,4544,5695,1672,521,36.8,11.5,0,fcdb05c69,30b2c9dac
 2026-12-23,batch6,/power-local-llm/local-llm-knowledge-retrieval-compared,1897,2941,1257,213,66.3,11.2,0,a48e32b82,f052043d8
 2026-12-23,batch6,/power-local-llm/best-affiliate-tools-ai-developers-2026,2598,3528,2542,1612,97.8,62.0,5,891afbf77,46626586f
-2026-12-23,batch6,https://www.promptquorum.com/balcony-solar/what-is-balcony-solar,1953,2701,1487,739,76.1,37.8,5,5e756fc71,b2b56e42b
+2026-12-23,batch6,/balcony-solar/what-is-balcony-solar,1953,2701,1487,739,76.1,37.8,5,5e756fc71,b2b56e42b
 2026-12-23,batch6,/local-llms/gpu-vs-ai-subscription-roi,3538,4659,1443,322,40.8,9.1,3,4253cb049,cdb636c32
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-maine,945,2517,2036,464,215.4,49.1,0,2b6224174,4632bd2da
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-utah,1095,2994,2204,305,201.3,27.9,1,19d0a471d,1c5ee70b1
@@ -1612,3 +1612,6 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/balcony-solar/enphase-microinverter-balcony-solar,1741,1970,1658,1429,95.2,82.1,0,e9e8cf53d,05fbfeca8
 2026-12-23,batch6,/balcony-solar/yuma-balcony-solar,1336,2018,1503,821,112.5,61.5,2,c0f218bb1,48ccba816
 2026-12-24,batch6,/balcony-solar/apsystems-microinverter-balcony-solar,1927,2468,2246,1705,116.6,88.5,0,bac0ad658,dbbd83b77
+2026-12-24,batch6,/balcony-solar/how-balcony-solar-became-legal-in-the-us,4903,5339,942,506,19.2,10.3,0,716566063,3de5009dd
+2026-12-24,batch6,/balcony-solar/balcony-solar-legal-us-states,3073,3237,430,266,14.0,8.7,5,716566063,3de5009dd
+2026-12-24,batch6,/balcony-solar/how-to-install-balcony-solar,1960,1957,69,72,3.5,3.7,0,716566063,3de5009dd
