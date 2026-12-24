@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 590 listed projects."
+          "title": "The 14 categories of the directory, covering 591 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -14602,6 +14602,24 @@
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "feeds-fun-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
