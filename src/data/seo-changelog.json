@@ -141527,5 +141527,32 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "c6532915-213a-43fe-accd-b8c33bbef0d0",
+    "slug": "/power-local-llm/stable-diffusion-forge-review",
+    "date": "2026-12-24T22:29:35.826Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stable Diffusion WebUI Forge: Install & VRAM by GPU",
+        "new": "Before You Install Stable Diffusion Forge: No Updates"
+      }
+    ],
+    "reason": "Title test (pair 4): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "stable diffusion webui forge",
+      "stable diffusion forge",
+      "stable-diffusion-webui-forge"
+    ],
+    "angle": "RTX 50 cards and the bundled PyTorch",
+    "baseline": {
+      "position": 6.9,
+      "impressions": 15015,
+      "clicks": 54,
+      "ctr": 0.0035964035964035964,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]
