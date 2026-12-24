@@ -46,7 +46,7 @@ const SPECS = {
   },
   ko: {
     title: '브라질 발코니 태양광 현황 보고서 2027',
-    highlights: ['MIT TR Brasil: 범주 없음', 'PL 5376/2026 제안', '분산형 합계 53.65 GW'],
+    highlights: ['MIT TR: 간소화 범주 없음', 'PL 5376/2026 제안', '분산형 합계 53.65 GW'],
   },
 }
 
