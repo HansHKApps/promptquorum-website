@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "chatwise-review",
+        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
+        "url": "/power-local-llm/chatwise-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "doodlenote-review",
         "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
         "url": "/power-local-llm/doodlenote-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/immersive-translate-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kerlig-review",
-        "title": "Kerlig Review: Mac Writing and Chat App with Ollama, LM Studio and Apple Foundation Models",
-        "url": "/power-local-llm/kerlig-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 531,
+    "totalCount": 532,
     "capped": true
   },
   "llama.cpp": {
@@ -885,6 +885,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "chatwise-review",
+        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
+        "url": "/power-local-llm/chatwise-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "enconvo-review",
         "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
         "url": "/power-local-llm/enconvo-review",
@@ -938,17 +946,9 @@
         "url": "/local-llms/chatbox-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "page-assist-review",
-        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
-        "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 254,
+    "totalCount": 255,
     "capped": true
   },
   "Atomic Chat": {
@@ -15843,6 +15843,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "chatwise-review",
+        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
+        "url": "/power-local-llm/chatwise-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictate-keyboard-review",
         "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
         "url": "/power-local-llm/dictate-keyboard-review",
@@ -15880,17 +15888,9 @@
         "url": "/power-local-llm/gamestringer-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "immersive-translate-review",
-        "title": "Immersive Translate Review: Browser Translator with Cloud Engines and an Ollama Option",
-        "url": "/power-local-llm/immersive-translate-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 371,
+    "totalCount": 372,
     "capped": true
   },
   "Qdrant": {
@@ -18913,6 +18913,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "ChatWise": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chatwise-review",
+        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
+        "url": "/power-local-llm/chatwise-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Utsuwa": {
