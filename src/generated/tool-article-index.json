@@ -17557,6 +17557,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "Pixelmator Pro": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pixelmator-pro-review",
+        "title": "Pixelmator Pro Review: Apple Image Editor With Machine Learning Tools and Cloud Generative Features",
+        "url": "/power-local-llm/pixelmator-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "photomator-review",
+        "title": "Photomator Review: Photo Editor With ML Tools for Mac, iPhone and iPad",
+        "url": "/power-local-llm/photomator-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "ON1 Photo RAW": {
     "articles": [
       {
