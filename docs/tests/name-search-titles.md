@@ -59,4 +59,4 @@ Success: TEST CTR rises at least 25% more than CONTROL (relative), position diff
 Judge at 28 days; 14 days is only an early look. The holiday period affects the data.
 Also check that Google shows the new title; where it rewrote it, report that.
 
-Deploy date: not yet deployed.
+Deploy date: 25 December 2026. Control pages are frozen until 22 January 2027. Day 14: 8 January 2027; day 28: 22 January 2027.
