@@ -5,7 +5,7 @@
 //   npx next dev --webpack --port 3433
 //   PQ_BASE_URL=http://localhost:3433 npx playwright test -c playwright.directory-funnel.config.ts
 
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './fixtures'
 
 const REVIEW = '/power-local-llm/omlx-review'
 const NON_REVIEW = '/power-local-llm/local-llm-code-review-ci-cd'

@@ -1,0 +1,1031 @@
+
+## 2026-12-23 (vs origin/main)
+- Hoymiles: Balcony Solar Microinverter and Storage Company Profile
+- Hoymiles Profile: Balcony Solar Inverters and Storage
+- Hoymiles company profile for balcony solar: founding, STAR Market listing, microinverter and storage lineup, with sources read on 23 December 2026.
+- Readers researching Hoymiles as a company and manufacturer, distinct from buying-comparison intent
+- According to Hoymiles\' own pages, read on 23 December 2026, the company was founded in 2012 and specialises in module-level inverters and storage systems. This profile sets out what Hoymiles, a CSA Group certificate copy and trade press say about its balcony solar products and their UL 3700 status.
+- **According to Hoymiles (page read 23 December 2026), the company was founded in 2012, is based in Hangzhou, and sells module-level inverters and storage. A CSA Group certificate copy dated 15 July 2026 lists its HiFlow Pro microinverter under UL 3700.**
+- According to Hoymiles\' about page and releases, read on 23 December 2026, Hoymiles was founded in 2012, is based in Hangzhou, China, and specialises in module-level inverters and storage systems.
+- Hoymiles says it debuted on the Shanghai Stock Exchange STAR Market (stock code 688032) on 20 December 2021.
+- Hoymiles\' German product pages, read on 23 December 2026, list the HB-1920-AC-SV plug-in battery (1.92 kWh) next to its microinverters; Bright Saver, a nonprofit, says its balcony kits contain a Hoymiles microinverter.
+- PromptQuorum read a copy of CSA Group certificate 80310016 (issued 15 July 2026, hosted by Bright Saver) that lists HiFlow Pro models HMS-360-1WM-LV to HMS-500-1WM-LV under the UL 3700 Outline of Investigation; PromptQuorum has not opened CSA\'s own certification record.
+- Hoymiles said on 16 December 2026 that a system-level UL 3700 certification passed on 22 October 2026; pv magazine USA reported on 17 December 2026 that the CSA certificate names specific components, and PromptQuorum has not seen that certificate.
+- Hoymiles\' US datasheet says the HiFlow Pro LV works with the S-Miles Home app over Wi-Fi and Bluetooth and meets ETSI EN 303 645; PromptQuorum did not test what data the app or cloud sends.
+- According to Hoymiles\' about page (read on 23 December 2026), Hoymiles is a clean energy solution provider specialising in module-level inverters and storage systems for residential, commercial, industrial and utility-scale use, and its company timeline lists the founding in 2012. Hoymiles\' own re
+- According to Hoymiles (read on 23 December 2026), it is a Hangzhou-based maker of module-level inverters and storage systems, founded in 2012 and listed on the Shanghai STAR Market since 20 December 2021.
+- Hoymiles makes microinverters and home batteries; its own pages and a release give the founding year, the city and the stock listing date. PromptQuorum did not test its products.
+- The dates below come from Hoymiles\' own pages and releases, a CSA Group certificate copy and trade press, all read on 23 December 2026.
+- 2012: Hoymiles founded (Hoymiles company timeline).
+- 20 December 2021: debut on the Shanghai Stock Exchange STAR Market (Hoymiles release).
+- 2023: first balcony solar and storage product, according to Hoymiles\' release of 30 October 2026.
+- 3 April 2026: Hoymiles announced the HiFlow and HiFlow Pro microinverters for Europe (German-language release on PR Newswire); the release says the plug-in line was launched at the end of 2025.
+- 15 July 2026: HiFlow Pro released in the US (Hoymiles); the CSA Group certificate copy carries the same issue date.
+- 15 October 2026: TIME names HiFlow Pro one of its Best Inventions of 2026, per Hoymiles\' release of 30 October.
+- 16 December 2026: Hoymiles announces a system-level UL 3700 certification that it says passed on 22 October 2026.
+- Hoymiles Balcony Microinverters and Output Ratings
+- Hoymiles\' product pages (US datasheet REV1.1 and German product pages, read on 23 December 2026) list the rated outputs below. PromptQuorum did not test these figures.
+- Per its datasheet, the HiFlow Pro LV has 95.5% peak efficiency, 99.8% nominal MPPT efficiency, a 22 V start-up voltage, a NEMA 6 / IP67 enclosure and an operating range of -40 to +65 °C; Hoymiles says up to four units can run in parallel, one per socket, for up to 1,200 W in total.
+- 360 / 391 / 420 / 450 / 500
+- HMS-700 to HMS-1000-2T-NA
+- HiFlow Pro, 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- Europe, 230 V, Wi-Fi and Bluetooth
+- 600 / 700 / 800 / 900 / 1,000
+- Europe, 230 V, Wi-Fi built in
+- HiFlow Pro, 1.6-2 kW (4WB)
+- Europe, 230 V, Wi-Fi and Bluetooth
+- Hoymiles\' German product pages (read on 23 December 2026) list the HB-1920-AC-SV plug-in battery: 1.92 kWh, LiFePO4 cells, at least 6,000 cycles, 800 VA rated output and a Schuko plug. The HiBattery 4020 AC and 4020 X pages list 4.02 kWh units with LFP cells, at least 8,000 cycles at 70% state of h
+- Certification Status: What Was Read
+- UL 3700 is the Outline of Investigation for Interactive Plug-In PV (PIPV) Equipment and Systems. Electrek (20 July 2026) says it was published in December 2025; the certificate copy below cites Issue Number 1, dated 11 December 2025.
+- PromptQuorum read a copy of CSA Group Certificate of Compliance 80310016 (Master Contract 261002), issued to Hoymiles Power Electronics Inc. on 15 July 2026 and hosted by the nonprofit Bright Saver. It lists the PIPV grid-interactive inverter models HMS-360-1WM-LV, HMS-391-1WM-LV, HMS-420-1WM-LV, HM
+- Hoymiles\' US HiFlow Pro LV datasheet (REV1.1) lists compliance with UL 1741, UL 3700 and IEEE 1547. For the HMS-700/800/900/1000-2T-NA family, Hoymiles\' US page states compliance with UL 1741, IEEE 1547 and UL 1741 SB at family level. PromptQuorum did not open certifier listings for these.
+- In a release dated 16 December 2026 (pv magazine USA press releases), Hoymiles says it became the first company to achieve UL 3700 system-level certification for a plug-in PV system in the US; the system, which Hoymiles says passed on 22 October 2026, includes a PV module, AC interconnection cord, p
+- pv magazine USA also reports that APsystems and Mango Power have received UL 3700 certifications for their microinverters, so the word "first" in Hoymiles\' releases is Hoymiles\' own claim. Bright Saver says its Hoymiles inverter earned a UL 3700 subassembly certification in July 2026 and that this
+- Apps, Cloud and Local Data
+- Hoymiles\' HiFlow Pro LV datasheet (REV1.1, read on 23 December 2026) lists 2.4 GHz Wi-Fi plus Bluetooth, the S-Miles Home app, and says the product meets ETSI EN 303 645 cybersecurity standards. Hoymiles\' US page says that, with local data storage and processing, the system stays responsive while 
+- For older HM and HMS systems, Hoymiles\' DTU-Pro page says the gateway collects data from microinverters over 2.4 GHz wireless and sends it to the S-Miles Cloud via Ethernet, Wi-Fi, GPRS or 4G, and that it supports RS485 and Ethernet for peripherals. The page does not mention Modbus TCP.
+- Third-party projects exist. OpenDTU is open-source software for Hoymiles inverters (GPL-2.0; latest release v26.11.11 on 11 November 2026, per GitHub); its documentation calls it an alternative to Hoymiles\' DTUs, which sync to the S-Miles cloud, and says inverters with integrated Wi-Fi, marked by a
+- Regions, Prices and Warranty
+- Hoymiles\' website offers regional sites for Europe (UK, Germany, France, Poland, Netherlands), North America (US, Canada), Asia-Pacific (China, India, Thailand, Australia, Vietnam) and Latin America (Mexico, Brazil); PromptQuorum found no Japan or South Korea site in that list on 23 December 2026. 
+- Hoymiles\' US pages list no price. CSE Solar USA lists the HMS-800-2T-NA at $261.00, in stock (page read 23 December 2026). Bright Saver, a nonprofit, lists balcony kits with a Hoymiles 120 V microinverter: $299 (180 W) or $432 (360 W) for members, who pay $29 a year, and $399 or $599 without member
+- Hoymiles\' HiFlow Pro LV user manual says the current warranty conditions are on [hoymiles.com](https://www.hoymiles.com/); PromptQuorum could not read the warranty text on Hoymiles\' warranty page on 23 December 2026. Bright Saver lists a 12-year warranty for the Hoymiles HiFlow Pro LV in its kit, 
+- Where Hoymiles Fits in the Balcony Solar Chain
+- Hoymiles\' pages describe inverters, gateways, accessories and storage. Complete kits that contain Hoymiles hardware are sold by partners: Bright Saver says its 180 W and 360 W kits include a Hoymiles microinverter, and Hoymiles\' release of 16 December 2026 says it will keep working with distributo
+- According to Hoymiles\' about page (read on 23 December 2026), Hoymiles is a clean energy solution provider specialising in module-level inverters and storage systems, founded in 2012 and based in Hangzhou, China. Its balcony solar products include microinverters and plug-in batteries. PromptQuorum 
+- Is Hoymiles publicly listed?
+- According to Hoymiles\' own release (read on 23 December 2026), Hoymiles debuted on the Shanghai Stock Exchange STAR Market on 20 December 2021 under stock code 688032. PromptQuorum did not read a shareholder list and makes no statement about who holds the shares.
+- Does Hoymiles only make microinverters?
+- No, according to Hoymiles\' pages read on 23 December 2026. Its about page names module-level inverters and storage systems, and its German product pages list plug-in batteries such as the HB-1920-AC-SV (1.92 kWh) and the HiBattery 4020 series (4.02 kWh) next to microinverters and gateways.
+- Which Hoymiles microinverters are made for balcony solar?
+- Hoymiles\' pages list the HiFlow Pro LV (360 to 500 VA, 120 V, North America) and, for Europe, HiFlow Pro units of 300 to 500 VA and 1,600 to 2,000 VA plus HMS-W units of 600 to 1,000 VA at 230 V (read on 23 December 2026). PromptQuorum did not test these figures.
+- A CSA Group certificate copy that PromptQuorum read (certificate 80310016, issued 15 July 2026) lists HiFlow Pro models HMS-360-1WM-LV to HMS-500-1WM-LV under UL 3700, Issue 1, and Hoymiles\' release of 16 December 2026 refers to that certification. PromptQuorum has not opened CSA\'s own record; the
+- What does Hoymiles\' system-level UL 3700 claim cover?
+- Per Hoymiles\' release of 16 December 2026, a system with a PV module, AC cord, proprietary connector, bidirectional GFCI and BCOC function passed on 22 October 2026. pv magazine USA says the CSA certificate names specific components and that some installations need work inside the main panel. Promp
+- Where can Hoymiles products be bought?
+- Hoymiles\' release of 16 December 2026 says it works with distributors, retailers, e-commerce platforms and complete-kit integrators, and its partner overview page (read on 23 December 2026) describes a partner programme with training and incentives and names partnerships with Amara NZero, Solipac a
+- Can Hoymiles balcony microinverters run without the cloud?
+- Hoymiles\' default path is the S-Miles app and cloud. According to OpenDTU\'s documentation (read on 23 December 2026), OpenDTU is an open-source alternative to Hoymiles\' DTUs, but it does not support inverters with integrated Wi-Fi, such as HMS-xxxW. PromptQuorum did not test any local-control set
+- What warranty does Hoymiles give?
+- Hoymiles\' HiFlow Pro LV manual points to warranty conditions on [hoymiles.com](https://www.hoymiles.com/), which PromptQuorum could not read on 23 December 2026. Bright Saver lists 12 years for the HiFlow Pro LV in its kit, and TEPTO states a 12-year standard warranty for many Hoymiles microinverte
+- How much do Hoymiles balcony products cost?
+- Hoymiles\' US pages list no price. CSE Solar USA lists the HMS-800-2T-NA at $261.00, and Bright Saver lists kits with a Hoymiles microinverter from $299 for members (plus $29 a year) or $399 without membership (read on 23 December 2026). Prices in your country can differ.
+- https://www.hoymiles.com/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles: STAR Market debut release
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles US: HiFlow Pro release, July 2026
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles US: HiFlow Pro and TIME release, October 2026
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles US: HiFlow Pro page
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles US: HiFlow Pro LV datasheet REV1.1 (PDF)
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles US: HiFlow Pro LV user manual REV1.1 (PDF)
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles US: HMS-700/800/900/1000-2T-NA
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- https://www.hoymiles.com/us/diy-solutions.html
+- Hoymiles US: DIY solutions
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles US: privacy policy
+- https://www.hoymiles.com/de/products.html
+- Hoymiles Germany: product overview
+- https://www.hoymiles.com/overview-partners.html
+- Hoymiles: partner overview
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles Germany: HB-1920-AC-SV
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles: HiFlow and HiFlow Pro for Europe, PR Newswire, 3 April 2026 (German)
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- CSA Group certificate 80310016, copy hosted by Bright Saver (PDF)
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA: Hoymiles system-level UL 3700, 17 December 2026
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USA press releases: Hoymiles release, 16 December 2026
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles HiFlow Pro, 20 July 2026
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver: balcony solar kits
+- https://csesolarusa.com/shop/brand/hoymiles/
+- https://www.tepto.de/Marken/Hoymiles/
+- https://www.opendtu.solar/
+- https://github.com/tbnobody/OpenDTU
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub: buchulator/hoymiles-dtu-pro-addon
+- Hoymiles: Firmenprofil mit Mikrowechselrichtern und Speichern
+- Hoymiles: Hersteller, Speicher und Mikrowechselrichter
+- Hoymiles-Profil: Hersteller, Mikrowechselrichter, Speicher, Partner und Großhändler für Balkonkraftwerke; Quellen gelesen am 23. Dezember 2026.
+- Leser, die Hoymiles als Unternehmen und Hersteller recherchieren, unabhängig von einer Kaufentscheidung
+- Laut den eigenen Seiten von Hoymiles (gelesen am 23. Dezember 2026) wurde das Unternehmen 2012 gegründet und ist auf Wechselrichter auf Modulebene und Speichersysteme spezialisiert. Dieses Profil stellt dar, was Hoymiles, die Kopie eines CSA-Group-Zertifikats und die Fachpresse zu den Balkonkraftwer
+- **Laut Hoymiles (Seite gelesen am 23. Dezember 2026) ist das 2012 gegründete Unternehmen mit Sitz in Hangzhou Hersteller von Modulwechselrichtern und Speichern. Eine Kopie eines CSA-Group-Zertifikats vom 15. Juli 2026 führt den Mikrowechselrichter HiFlow Pro unter UL 3700.**
+- Laut der Über-uns-Seite und den Meldungen von Hoymiles (gelesen am 23. Dezember 2026) wurde Hoymiles 2012 gegründet, hat seinen Sitz in Hangzhou, China, und ist auf Wechselrichter auf Modulebene und Speichersysteme spezialisiert.
+- Hoymiles gibt an, am 20. Dezember 2021 am STAR Market der Shanghaier Börse (Aktienkürzel 688032) gestartet zu sein.
+- Die deutschen Produktseiten von Hoymiles (gelesen am 23. Dezember 2026) führen neben den Mikrowechselrichtern den Steckdosenspeicher HB-1920-AC-SV (1,92 kWh); die gemeinnützige Organisation Bright Saver gibt an, dass ihre Balkon-Sets einen Hoymiles-Mikrowechselrichter enthalten.
+- PromptQuorum hat eine Kopie des CSA-Group-Zertifikats 80310016 gelesen (ausgestellt am 15. Juli 2026, bereitgestellt von Bright Saver), die die HiFlow-Pro-Modelle HMS-360-1WM-LV bis HMS-500-1WM-LV unter dem UL-3700-Outline-of-Investigation führt; den eigenen Zertifizierungseintrag von CSA hat Prompt
+- Hoymiles gab am 16. Dezember 2026 an, dass eine UL-3700-Zertifizierung auf Systemebene am 22. Oktober 2026 bestanden wurde; pv magazine USA berichtete am 17. Dezember 2026, dass das CSA-Zertifikat bestimmte Komponenten nennt, und PromptQuorum hat dieses Zertifikat nicht gesehen.
+- Laut dem US-Datenblatt von Hoymiles arbeitet der HiFlow Pro LV über WLAN und Bluetooth mit der App S-Miles Home und erfüllt ETSI EN 303 645; PromptQuorum hat nicht getestet, welche Daten App oder Cloud senden.
+- Hoymiles: Hersteller und Unternehmen im Überblick
+- Laut der Über-uns-Seite von Hoymiles (gelesen am 23. Dezember 2026) ist Hoymiles ein Anbieter von Lösungen für saubere Energie, spezialisiert auf Wechselrichter auf Modulebene und Speichersysteme für Privathaushalte, Gewerbe, Industrie und Versorger; die Firmenchronik nennt 2012 als Gründungsjahr. E
+- Laut Hoymiles (gelesen am 23. Dezember 2026) ist es ein Hersteller von Modulwechselrichtern und Speichersystemen aus Hangzhou, 2012 gegründet und seit dem 20. Dezember 2021 am Shanghaier STAR Market notiert.
+- Hoymiles stellt Mikrowechselrichter und Heimspeicher her; die eigenen Seiten und eine Meldung nennen Gründungsjahr, Stadt und Börsendatum. PromptQuorum hat die Produkte nicht getestet.
+- Die folgenden Daten stammen von den eigenen Seiten und Meldungen von Hoymiles, der Kopie eines CSA-Group-Zertifikats und der Fachpresse, alle gelesen am 23. Dezember 2026.
+- 2012: Gründung von Hoymiles (Firmenchronik von Hoymiles).
+- 20. Dezember 2021: Börsendebüt am STAR Market der Shanghaier Börse (Meldung von Hoymiles).
+- 2023: erstes Balkonkraftwerk- und Speicherprodukt, laut der Hoymiles-Meldung vom 30. Oktober 2026.
+- 3. April 2026: Hoymiles kündigte die Mikrowechselrichter HiFlow und HiFlow Pro für Europa an (deutschsprachige Meldung bei PR Newswire); laut Meldung startete die Plug-in-Reihe Ende 2025.
+- 15. Juli 2026: HiFlow Pro in den USA veröffentlicht (Hoymiles); die Kopie des CSA-Group-Zertifikats trägt dasselbe Ausstellungsdatum.
+- 15. Oktober 2026: TIME nennt den HiFlow Pro eine der Best Inventions 2026, laut der Hoymiles-Meldung vom 30. Oktober.
+- 16. Dezember 2026: Hoymiles kündigt eine UL-3700-Zertifizierung auf Systemebene an, die nach eigener Angabe am 22. Oktober 2026 bestanden wurde.
+- Hoymiles-Mikrowechselrichter und ihre Nennleistung
+- Die Produktseiten von Hoymiles (US-Datenblatt REV1.1 und deutsche Produktseiten, gelesen am 23. Dezember 2026) nennen die unten stehenden Nennleistungen. PromptQuorum hat diese Werte nicht getestet.
+- Laut Datenblatt hat der HiFlow Pro LV einen Spitzenwirkungsgrad von 95,5 %, einen nominalen MPPT-Wirkungsgrad von 99,8 %, eine Startspannung von 22 V, ein Gehäuse nach NEMA 6 / IP67 und einen Betriebsbereich von -40 bis +65 °C; Hoymiles gibt an, dass bis zu vier Geräte parallel laufen können, je ein
+- 360 / 391 / 420 / 450 / 500
+- HMS-700 bis HMS-1000-2T-NA
+- HiFlow Pro, 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- Europa, 230 V, WLAN und Bluetooth
+- HMS-600W bis HMS-1000W-2T
+- 600 / 700 / 800 / 900 / 1.000
+- Europa, 230 V, WLAN integriert
+- HiFlow Pro, 1,6-2 kW (4WB)
+- Europa, 230 V, WLAN und Bluetooth
+- Hoymiles-Speicher für Balkonkraftwerke
+- Die deutschen Produktseiten von Hoymiles (gelesen am 23. Dezember 2026) führen den Steckdosenspeicher HB-1920-AC-SV: 1,92 kWh, LiFePO4-Zellen, mindestens 6.000 Zyklen, 800 VA Nennleistung und ein Schuko-Stecker. Die Seiten zu HiBattery 4020 AC und 4020 X nennen Geräte mit 4,02 kWh, LFP-Zellen, minde
+- Zertifizierungsstatus: Was gelesen wurde
+- UL 3700 ist das Outline of Investigation für Interactive Plug-In PV (PIPV) Equipment and Systems. Electrek (20. Juli 2026) schreibt, es sei im Dezember 2025 veröffentlicht worden; die unten genannte Zertifikatskopie nennt Issue Number 1 vom 11. Dezember 2025.
+- PromptQuorum hat eine Kopie des CSA Group Certificate of Compliance 80310016 (Master Contract 261002) gelesen, das am 15. Juli 2026 an Hoymiles Power Electronics Inc. ausgestellt und von der gemeinnützigen Organisation Bright Saver bereitgestellt wurde. Es führt die netzgekoppelten PIPV-Wechselricht
+- Das US-Datenblatt des HiFlow Pro LV (REV1.1) nennt die Konformität mit UL 1741, UL 3700 und IEEE 1547. Für die Familie HMS-700/800/900/1000-2T-NA gibt Hoymiles auf der US-Seite die Konformität mit UL 1741, IEEE 1547 und UL 1741 SB auf Familienebene an. PromptQuorum hat die Einträge der Zertifizierer
+- In einer Meldung vom 16. Dezember 2026 (Pressemitteilungen bei pv magazine USA) gibt Hoymiles an, als erstes Unternehmen in den USA eine UL-3700-Zertifizierung auf Systemebene für ein Plug-in-PV-System erreicht zu haben; das System, das laut Hoymiles am 22. Oktober 2026 bestand, umfasst ein PV-Modul
+- pv magazine USA berichtet außerdem, dass APsystems und Mango Power UL-3700-Zertifizierungen für ihre Mikrowechselrichter erhalten haben; das Wort „erstes“ in den Hoymiles-Meldungen ist daher eine Angabe von Hoymiles selbst. Bright Saver gibt an, dass sein Hoymiles-Wechselrichter im Juli 2026 eine UL
+- Regeln für Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesstaat und Netzbetreiber; dieses Profil ist keine Rechts- oder Elektroberatung. Fragen Sie Ihren Netzbetreiber oder eine Elektrofachkraft.
+- Apps, Cloud und lokale Daten
+- Das Datenblatt des HiFlow Pro LV (REV1.1, gelesen am 23. Dezember 2026) nennt 2,4-GHz-WLAN plus Bluetooth sowie die App S-Miles Home und gibt an, das Produkt erfülle die Cybersicherheitsnorm ETSI EN 303 645. Die US-Seite von Hoymiles sagt, dass das System bei lokaler Datenspeicherung und -verarbeitu
+- Für ältere HM- und HMS-Systeme sagt die DTU-Pro-Seite von Hoymiles, dass das Gateway Daten der Mikrowechselrichter per 2,4-GHz-Funk sammelt und über Ethernet, WLAN, GPRS oder 4G an die S-Miles Cloud sendet und dass es RS485 und Ethernet für Peripheriegeräte unterstützt. Modbus TCP erwähnt die Seite 
+- Es gibt Projekte von Drittanbietern. OpenDTU ist Open-Source-Software für Hoymiles-Wechselrichter (GPL-2.0; neueste Version v26.11.11 vom 11. November 2026, laut GitHub); die Dokumentation nennt es eine Alternative zu den DTUs von Hoymiles, die mit der S-Miles-Cloud synchronisieren, und sagt, dass W
+- Regionen, Preise und Garantie
+- Die Website von Hoymiles bietet regionale Seiten für Europa (Großbritannien, Deutschland, Frankreich, Polen, Niederlande), Nordamerika (USA, Kanada), Asien-Pazifik (China, Indien, Thailand, Australien, Vietnam) und Lateinamerika (Mexiko, Brasilien); eine Seite für Japan oder Südkorea fand PromptQuor
+- Die US-Seiten von Hoymiles nennen keinen Preis. CSE Solar USA führt den HMS-800-2T-NA zu 261,00 US-Dollar, auf Lager (Seite gelesen am 23. Dezember 2026). Die gemeinnützige Organisation Bright Saver führt Balkon-Sets mit einem Hoymiles-120-V-Mikrowechselrichter: 299 US-Dollar (180 W) oder 432 US-Dol
+- Laut Benutzerhandbuch des HiFlow Pro LV stehen die aktuellen Garantiebedingungen auf [hoymiles.com](https://www.hoymiles.com/de/); den Garantietext auf der Garantieseite von Hoymiles konnte PromptQuorum am 23. Dezember 2026 nicht lesen. Bright Saver nennt für den HiFlow Pro LV in seinem Set 12 Jahre
+- Hoymiles-Partner und Großhändler in der Kette der Balkonkraftwerke
+- Die Seiten von Hoymiles beschreiben Wechselrichter, Gateways, Zubehör und Speicher. Komplette Sets mit Hoymiles-Hardware verkaufen Partner: Bright Saver gibt an, dass seine 180-W- und 360-W-Sets einen Hoymiles-Mikrowechselrichter enthalten, und laut der Hoymiles-Meldung vom 16. Dezember 2026 will da
+- Laut der Über-uns-Seite von Hoymiles (gelesen am 23. Dezember 2026) ist Hoymiles ein Anbieter von Lösungen für saubere Energie, spezialisiert auf Wechselrichter auf Modulebene und Speichersysteme, 2012 gegründet und mit Sitz in Hangzhou, China. Zu den Balkonkraftwerk-Produkten zählen Mikrowechselric
+- Ist Hoymiles börsennotiert?
+- Laut einer eigenen Meldung von Hoymiles (gelesen am 23. Dezember 2026) debütierte Hoymiles am 20. Dezember 2021 unter dem Aktienkürzel 688032 am STAR Market der Shanghaier Börse. PromptQuorum hat keine Aktionärsliste gelesen und trifft keine Aussage dazu, wer die Aktien hält.
+- Stellt Hoymiles nur Mikrowechselrichter her?
+- Nein, laut den Seiten von Hoymiles, gelesen am 23. Dezember 2026. Die Über-uns-Seite nennt Wechselrichter auf Modulebene und Speichersysteme, und die deutschen Produktseiten führen neben Mikrowechselrichtern und Gateways auch Steckdosenspeicher wie den HB-1920-AC-SV (1,92 kWh) und die Serie HiBatter
+- Welche Hoymiles-Mikrowechselrichter gibt es für Balkonkraftwerke?
+- Die Seiten von Hoymiles führen den HiFlow Pro LV (360 bis 500 VA, 120 V, Nordamerika) und für Europa HiFlow-Pro-Geräte mit 300 bis 500 VA und 1.600 bis 2.000 VA sowie HMS-W-Geräte mit 600 bis 1.000 VA bei 230 V (gelesen am 23. Dezember 2026). PromptQuorum hat diese Werte nicht getestet.
+- Hat Hoymiles eine UL-3700-Zertifizierung?
+- Eine Kopie eines CSA-Group-Zertifikats, die PromptQuorum gelesen hat (Zertifikat 80310016, ausgestellt am 15. Juli 2026), führt die HiFlow-Pro-Modelle HMS-360-1WM-LV bis HMS-500-1WM-LV unter UL 3700, Issue 1, und die Hoymiles-Meldung vom 16. Dezember 2026 bezieht sich auf diese Zertifizierung. Promp
+- Was umfasst die UL-3700-Angabe von Hoymiles auf Systemebene?
+- Laut der Hoymiles-Meldung vom 16. Dezember 2026 bestand am 22. Oktober 2026 ein System aus PV-Modul, AC-Kabel, proprietärem Steckverbinder, bidirektionalem GFCI und BCOC-Funktion. pv magazine USA schreibt, das CSA-Zertifikat nenne bestimmte Komponenten und manche Installationen erforderten Arbeiten 
+- Wo gibt es Hoymiles-Produkte, Großhändler und Partner?
+- Laut der Hoymiles-Meldung vom 16. Dezember 2026 arbeitet das Unternehmen mit Distributoren, Händlern, E-Commerce-Plattformen und Anbietern kompletter Sets zusammen; die Partnerübersicht von Hoymiles (gelesen am 23. Dezember 2026) beschreibt ein Partnerprogramm mit Schulungen und Anreizen und nennt P
+- Können Hoymiles-Mikrowechselrichter ohne Cloud laufen?
+- Der Standardweg von Hoymiles ist die App S-Miles mit Cloud. Laut der Dokumentation von OpenDTU (gelesen am 23. Dezember 2026) ist OpenDTU eine Open-Source-Alternative zu den DTUs von Hoymiles, unterstützt aber keine Wechselrichter mit integriertem WLAN wie HMS-xxxW. PromptQuorum hat keine Lösung zur
+- Welche Garantie gibt Hoymiles?
+- Das Handbuch des HiFlow Pro LV verweist auf Garantiebedingungen auf [hoymiles.com](https://www.hoymiles.com/de/), die PromptQuorum am 23. Dezember 2026 nicht lesen konnte. Bright Saver nennt 12 Jahre für den HiFlow Pro LV in seinem Set, und TEPTO gibt für viele Hoymiles-Mikrowechselrichter 12 Jahre 
+- Was kosten Hoymiles-Produkte für Balkonkraftwerke?
+- Die US-Seiten von Hoymiles nennen keinen Preis. CSE Solar USA führt den HMS-800-2T-NA zu 261,00 US-Dollar, und Bright Saver führt Sets mit einem Hoymiles-Mikrowechselrichter ab 299 US-Dollar für Mitglieder (zuzüglich 29 US-Dollar im Jahr) oder 399 US-Dollar ohne Mitgliedschaft (gelesen am 23. Dezemb
+- https://www.hoymiles.com/de/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles: Meldung zum Börsendebüt am STAR Market (englisch)
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles USA: Meldung zum HiFlow Pro, Juli 2026 (englisch)
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles USA: Meldung zu HiFlow Pro und TIME, Oktober 2026 (englisch)
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles USA: Seite zum HiFlow Pro (englisch)
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles USA: Datenblatt HiFlow Pro LV REV1.1 (PDF, englisch)
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles USA: Benutzerhandbuch HiFlow Pro LV REV1.1 (PDF, englisch)
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles USA: HMS-700/800/900/1000-2T-NA (englisch)
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- Hoymiles USA: DTU-Pro (englisch)
+- https://www.hoymiles.com/us/diy-solutions.html
+- Hoymiles USA: DIY-Lösungen (englisch)
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles USA: Datenschutzerklärung (englisch)
+- https://www.hoymiles.com/de/products.html
+- Hoymiles Deutschland: Produktübersicht
+- https://www.hoymiles.com/de/overview-partners.html
+- Hoymiles: Partnerübersicht
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles Deutschland: HB-1920-AC-SV
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles: HiFlow und HiFlow Pro für Europa, PR Newswire, 3. April 2026
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- CSA-Group-Zertifikat 80310016, Kopie von Bright Saver (PDF, englisch)
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA: Hoymiles, UL 3700 auf Systemebene, 17. Dezember 2026 (englisch)
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USA, Pressemitteilungen: Meldung von Hoymiles, 16. Dezember 2026 (englisch)
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles HiFlow Pro, 20. Juli 2026 (englisch)
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver: Balkon-Sets (englisch)
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA: Hoymiles (englisch)
+- https://www.tepto.de/Marken/Hoymiles/
+- https://www.opendtu.solar/
+- OpenDTU-Dokumentation (englisch)
+- https://github.com/tbnobody/OpenDTU
+- OpenDTU auf GitHub (englisch)
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub: buchulator/hoymiles-dtu-pro-addon (englisch)
+- Hoymiles : profil de l\'entreprise, micro-onduleurs et stockage
+- Hoymiles : fabricant de micro-onduleurs et de stockage
+- Profil de Hoymiles pour le solaire de balcon : fondation, cotation au STAR Market, micro-onduleurs et stockage, avec des sources lues le 23 décembre 2026.
+- Lecteurs qui se renseignent sur Hoymiles comme entreprise et fabricant, sans intention de comparaison d\'achat
+- D\'après les pages de Hoymiles (lues le 23 décembre 2026), l\'entreprise a été fondée en 2012 et se spécialise dans les onduleurs au niveau du module et les systèmes de stockage. Ce profil expose ce que disent Hoymiles, la copie d\'un certificat de CSA Group et la presse spécialisée sur ses produits
+- **D\'après Hoymiles (page lue le 23 décembre 2026), l\'entreprise, fondée en 2012 et basée à Hangzhou, vend des onduleurs au niveau du module et du stockage. Un certificat de CSA Group (copie du 15 juillet 2026) range son micro-onduleur HiFlow Pro sous UL 3700.**
+- Hoymiles : les faits essentiels
+- D\'après la page « À propos » et les communiqués de Hoymiles (lus le 23 décembre 2026), Hoymiles a été fondée en 2012, est basée à Hangzhou, en Chine, et se spécialise dans les onduleurs au niveau du module et les systèmes de stockage.
+- Hoymiles indique avoir fait ses débuts au STAR Market de la Bourse de Shanghai (code 688032) le 20 décembre 2021.
+- Les pages produits allemandes de Hoymiles (lues le 23 décembre 2026) présentent la batterie enfichable HB-1920-AC-SV (1,92 kWh) à côté des micro-onduleurs ; l\'organisation à but non lucratif Bright Saver indique que ses kits de balcon contiennent un micro-onduleur Hoymiles.
+- PromptQuorum a lu la copie du certificat 80310016 de CSA Group (émis le 15 juillet 2026, hébergé par Bright Saver), qui range les modèles HiFlow Pro HMS-360-1WM-LV à HMS-500-1WM-LV sous l\'Outline of Investigation UL 3700 ; PromptQuorum n\'a pas ouvert le registre de certification de CSA.
+- Hoymiles a déclaré le 16 décembre 2026 qu\'une certification UL 3700 au niveau du système a été obtenue le 22 octobre 2026 ; pv magazine USA a rapporté le 17 décembre 2026 que le certificat de CSA cite des composants précis, et PromptQuorum n\'a pas vu ce certificat.
+- D\'après la fiche technique américaine de Hoymiles, le HiFlow Pro LV fonctionne avec l\'application S-Miles Home par Wi-Fi et Bluetooth et respecte ETSI EN 303 645 ; PromptQuorum n\'a pas testé quelles données l\'application ou le cloud envoient.
+- Hoymiles : l\'entreprise en bref
+- D\'après la page « À propos » de Hoymiles (lue le 23 décembre 2026), Hoymiles est un fournisseur de solutions d\'énergie propre spécialisé dans les onduleurs au niveau du module et les systèmes de stockage pour le résidentiel, le commercial, l\'industrie et les centrales ; sa chronologie indique une
+- D\'après Hoymiles (lue le 23 décembre 2026), il s\'agit d\'un fabricant d\'onduleurs au niveau du module et de systèmes de stockage basé à Hangzhou, fondé en 2012 et coté au STAR Market de Shanghai depuis le 20 décembre 2021.
+- Hoymiles fabrique des micro-onduleurs et des batteries domestiques ; ses pages et un communiqué donnent l\'année de fondation, la ville et la date de cotation. PromptQuorum n\'a pas testé ses produits.
+- Les dates ci-dessous proviennent des pages et communiqués de Hoymiles, de la copie d\'un certificat de CSA Group et de la presse spécialisée, tous lus le 23 décembre 2026.
+- 2012 : fondation de Hoymiles (chronologie de l\'entreprise sur le site de Hoymiles).
+- 20 décembre 2021 : début de la cotation au STAR Market de la Bourse de Shanghai (communiqué de Hoymiles).
+- 2023 : premier produit de solaire de balcon et de stockage, d\'après le communiqué de Hoymiles du 30 octobre 2026.
+- 3 avril 2026 : Hoymiles a annoncé les micro-onduleurs HiFlow et HiFlow Pro pour l\'Europe (communiqué en allemand sur PR Newswire) ; le communiqué indique que la gamme enfichable a été lancée fin 2025.
+- 15 juillet 2026 : sortie du HiFlow Pro aux États-Unis (Hoymiles) ; la copie du certificat de CSA Group porte la même date d\'émission.
+- 15 octobre 2026 : TIME range le HiFlow Pro parmi ses Best Inventions de 2026, selon le communiqué de Hoymiles du 30 octobre.
+- 16 décembre 2026 : Hoymiles annonce une certification UL 3700 au niveau du système qui, selon elle, a été obtenue le 22 octobre 2026.
+- Micro-onduleurs Hoymiles et puissances nominales
+- Les pages produits de Hoymiles (fiche technique américaine REV1.1 et pages produits allemandes, lues le 23 décembre 2026) indiquent les puissances nominales ci-dessous. PromptQuorum n\'a pas testé ces valeurs.
+- D\'après sa fiche technique, le HiFlow Pro LV affiche un rendement maximal de 95,5 %, un rendement MPPT nominal de 99,8 %, une tension de démarrage de 22 V, un boîtier NEMA 6 / IP67 et une plage de fonctionnement de -40 à +65 °C ; Hoymiles indique que jusqu\'à quatre appareils peuvent fonctionner en
+- 360 / 391 / 420 / 450 / 500
+- HiFlow Pro, 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- Europe, 230 V, Wi-Fi et Bluetooth
+- 600 / 700 / 800 / 900 / 1 000
+- Europe, 230 V, Wi-Fi intégré
+- HiFlow Pro, 1,6-2 kW (4WB)
+- Europe, 230 V, Wi-Fi et Bluetooth
+- Stockage Hoymiles pour le solaire de balcon
+- Les pages produits allemandes de Hoymiles (lues le 23 décembre 2026) présentent la batterie enfichable HB-1920-AC-SV : 1,92 kWh, cellules LiFePO4, au moins 6 000 cycles, 800 VA de puissance nominale et une fiche Schuko. Les pages HiBattery 4020 AC et 4020 X indiquent des appareils de 4,02 kWh, à cel
+- Statut de certification : ce qui a été lu
+- UL 3700 est l\'Outline of Investigation pour les équipements et systèmes photovoltaïques enfichables interactifs (PIPV). Electrek (20 juillet 2026) indique qu\'il a été publié en décembre 2025 ; la copie du certificat citée ci-dessous mentionne l\'Issue Number 1 du 11 décembre 2025.
+- PromptQuorum a lu la copie du Certificate of Compliance 80310016 de CSA Group (Master Contract 261002), émis le 15 juillet 2026 à Hoymiles Power Electronics Inc. et hébergé par l\'organisation à but non lucratif Bright Saver. Il range les onduleurs PIPV connectés au réseau HMS-360-1WM-LV, HMS-391-1W
+- La fiche technique américaine du HiFlow Pro LV (REV1.1) indique une conformité à UL 1741, UL 3700 et IEEE 1547. Pour la famille HMS-700/800/900/1000-2T-NA, la page américaine de Hoymiles indique, au niveau de la famille, une conformité à UL 1741, IEEE 1547 et UL 1741 SB. PromptQuorum n\'a pas ouvert
+- Dans un communiqué daté du 16 décembre 2026 (communiqués de presse de pv magazine USA), Hoymiles déclare être la première entreprise à obtenir aux États-Unis une certification UL 3700 au niveau du système pour un système PV enfichable ; le système, qui selon Hoymiles a été obtenu le 22 octobre 2026,
+- pv magazine USA rapporte aussi qu\'APsystems et Mango Power ont obtenu des certifications UL 3700 pour leurs micro-onduleurs ; le mot « première » dans les communiqués de Hoymiles est donc une affirmation de Hoymiles elle-même. Bright Saver indique que son onduleur Hoymiles a obtenu en juillet 2026 
+- Les règles de raccordement au réseau, de déclaration et de certification varient selon le pays, l\'État et le gestionnaire de réseau ; ce profil ne constitue ni un conseil juridique ni un conseil électrique. Renseignez-vous auprès de votre gestionnaire de réseau ou d\'un électricien qualifié.
+- Applications, cloud et données locales
+- La fiche technique du HiFlow Pro LV (REV1.1, lue le 23 décembre 2026) indique le Wi-Fi 2,4 GHz et le Bluetooth, l\'application S-Miles Home, et précise que le produit respecte la norme de cybersécurité ETSI EN 303 645. La page américaine de Hoymiles indique que, grâce au stockage et au traitement lo
+- Pour les anciens systèmes HM et HMS, la page DTU-Pro de Hoymiles indique que la passerelle collecte les données des micro-onduleurs par liaison sans fil 2,4 GHz et les envoie au S-Miles Cloud par Ethernet, Wi-Fi, GPRS ou 4G, et qu\'elle prend en charge RS485 et Ethernet pour les périphériques. La pa
+- Des projets tiers existent. OpenDTU est un logiciel open source pour onduleurs Hoymiles (GPL-2.0 ; dernière version v26.11.11 du 11 novembre 2026, selon GitHub) ; sa documentation le présente comme une alternative aux DTU de Hoymiles, qui se synchronisent avec le cloud S-Miles, et précise que les on
+- Régions, prix et garantie
+- Le site de Hoymiles propose des sites régionaux pour l\'Europe (Royaume-Uni, Allemagne, France, Pologne, Pays-Bas), l\'Amérique du Nord (États-Unis, Canada), l\'Asie-Pacifique (Chine, Inde, Thaïlande, Australie, Vietnam) et l\'Amérique latine (Mexique, Brésil) ; PromptQuorum n\'a trouvé aucun site p
+- Les pages américaines de Hoymiles n\'indiquent aucun prix. CSE Solar USA affiche le HMS-800-2T-NA à 261,00 $, en stock (page lue le 23 décembre 2026). Bright Saver, organisation à but non lucratif, affiche des kits de balcon avec un micro-onduleur Hoymiles 120 V : 299 $ (180 W) ou 432 $ (360 W) pour
+- Le mode d\'emploi du HiFlow Pro LV indique que les conditions de garantie actuelles figurent sur [hoymiles.com](https://www.hoymiles.com/fr/) ; PromptQuorum n\'a pas pu lire le texte de garantie sur la page de garantie de Hoymiles le 23 décembre 2026. Bright Saver indique une garantie de 12 ans pour
+- Place de Hoymiles dans la chaîne du solaire de balcon
+- Les pages de Hoymiles décrivent des onduleurs, des passerelles, des accessoires et du stockage. Les kits complets contenant du matériel Hoymiles sont vendus par des partenaires : Bright Saver indique que ses kits de 180 W et de 360 W comprennent un micro-onduleur Hoymiles, et le communiqué de Hoymil
+- D\'après la page « À propos » de Hoymiles (lue le 23 décembre 2026), Hoymiles est un fournisseur de solutions d\'énergie propre spécialisé dans les onduleurs au niveau du module et les systèmes de stockage, fondé en 2012 et basé à Hangzhou, en Chine. Ses produits de solaire de balcon comprennent des
+- Hoymiles est-elle cotée en Bourse ?
+- D\'après un communiqué de Hoymiles (lu le 23 décembre 2026), Hoymiles a fait ses débuts au STAR Market de la Bourse de Shanghai le 20 décembre 2021 sous le code 688032. PromptQuorum n\'a lu aucune liste d\'actionnaires et ne dit rien sur l\'identité des détenteurs des actions.
+- Hoymiles fabrique-t-elle seulement des micro-onduleurs ?
+- Non, d\'après les pages de Hoymiles lues le 23 décembre 2026. Sa page « À propos » cite des onduleurs au niveau du module et des systèmes de stockage, et ses pages produits allemandes présentent des batteries enfichables comme le HB-1920-AC-SV (1,92 kWh) et la série HiBattery 4020 (4,02 kWh) à côté 
+- Quels micro-onduleurs Hoymiles sont conçus pour le solaire de balcon ?
+- Les pages de Hoymiles présentent le HiFlow Pro LV (360 à 500 VA, 120 V, Amérique du Nord) et, pour l\'Europe, des HiFlow Pro de 300 à 500 VA et de 1 600 à 2 000 VA ainsi que des HMS-W de 600 à 1 000 VA en 230 V (lues le 23 décembre 2026). PromptQuorum n\'a pas testé ces valeurs.
+- Hoymiles dispose-t-elle d\'une certification UL 3700 ?
+- La copie d\'un certificat de CSA Group lue par PromptQuorum (certificat 80310016, émis le 15 juillet 2026) range les modèles HiFlow Pro HMS-360-1WM-LV à HMS-500-1WM-LV sous UL 3700, Issue 1, et le communiqué de Hoymiles du 16 décembre 2026 renvoie à cette certification. PromptQuorum n\'a pas ouvert 
+- Que couvre l\'affirmation UL 3700 de Hoymiles au niveau du système ?
+- D\'après le communiqué de Hoymiles du 16 décembre 2026, un système comprenant un module PV, un cordon CA, un connecteur propriétaire, un GFCI bidirectionnel et une fonction BCOC a été certifié le 22 octobre 2026. pv magazine USA indique que le certificat de CSA cite des composants précis et que cert
+- Où trouver les produits, grossistes et partenaires de Hoymiles ?
+- D\'après le communiqué de Hoymiles du 16 décembre 2026, l\'entreprise travaille avec des distributeurs, des revendeurs, des plateformes de commerce en ligne et des intégrateurs de kits complets ; sa page de présentation des partenaires (lue le 23 décembre 2026) décrit un programme de partenariat ave
+- Les micro-onduleurs Hoymiles peuvent-ils fonctionner sans cloud ?
+- Le chemin par défaut de Hoymiles passe par l\'application S-Miles et le cloud. D\'après la documentation d\'OpenDTU (lue le 23 décembre 2026), OpenDTU est une alternative open source aux DTU de Hoymiles, mais elle ne prend pas en charge les onduleurs à Wi-Fi intégré comme HMS-xxxW. PromptQuorum n\'a
+- Quelle garantie Hoymiles donne-t-elle ?
+- Le mode d\'emploi du HiFlow Pro LV renvoie à des conditions de garantie sur [hoymiles.com](https://www.hoymiles.com/fr/), que PromptQuorum n\'a pas pu lire le 23 décembre 2026. Bright Saver indique 12 ans pour le HiFlow Pro LV de son kit, et TEPTO indique une garantie standard de 12 ans pour de nomb
+- Combien coûtent les produits Hoymiles pour le solaire de balcon ?
+- Les pages américaines de Hoymiles n\'indiquent aucun prix. CSE Solar USA affiche le HMS-800-2T-NA à 261,00 $, et Bright Saver affiche des kits avec un micro-onduleur Hoymiles à partir de 299 $ pour les membres (plus 29 $ par an) ou de 399 $ sans adhésion (lus le 23 décembre 2026). Prix en dollars US
+- https://www.hoymiles.com/fr/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles : communiqué sur les débuts au STAR Market (en anglais)
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles États-Unis : communiqué sur le HiFlow Pro, juillet 2026 (en anglais)
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles États-Unis : communiqué HiFlow Pro et TIME, octobre 2026 (en anglais)
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles États-Unis : page du HiFlow Pro (en anglais)
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles États-Unis : fiche technique HiFlow Pro LV REV1.1 (PDF, en anglais)
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles États-Unis : mode d\'emploi HiFlow Pro LV REV1.1 (PDF, en anglais)
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles États-Unis : HMS-700/800/900/1000-2T-NA (en anglais)
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- Hoymiles États-Unis : DTU-Pro (en anglais)
+- https://www.hoymiles.com/us/diy-solutions.html
+- Hoymiles États-Unis : solutions DIY (en anglais)
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles États-Unis : politique de confidentialité (en anglais)
+- https://www.hoymiles.com/fr/products.html
+- Hoymiles France : aperçu des produits
+- https://www.hoymiles.com/fr/overview-partners.html
+- Hoymiles : présentation des partenaires
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles Allemagne : HB-1920-AC-SV (en allemand)
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles : HiFlow et HiFlow Pro pour l\'Europe, PR Newswire, 3 avril 2026 (en allemand)
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- Certificat 80310016 de CSA Group, copie de Bright Saver (PDF, en anglais)
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA : Hoymiles, UL 3700 au niveau du système, 17 décembre 2026 (en anglais)
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USA, communiqués : communiqué de Hoymiles, 16 décembre 2026 (en anglais)
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek : Hoymiles HiFlow Pro, 20 juillet 2026 (en anglais)
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver : kits de solaire de balcon (en anglais)
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA : Hoymiles (en anglais)
+- https://www.tepto.de/Marken/Hoymiles/
+- TEPTO : Hoymiles (en allemand)
+- https://www.opendtu.solar/
+- Documentation d\'OpenDTU (en anglais)
+- https://github.com/tbnobody/OpenDTU
+- OpenDTU sur GitHub (en anglais)
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub : buchulator/hoymiles-dtu-pro-addon (en anglais)
+- Hoymiles：マイクロインバーターと蓄電池の会社概要
+- Hoymiles会社概要：マイクロインバーターと蓄電池
+- ベランダ太陽光向けHoymilesの会社概要です。設立、STAR市場への上場、マイクロインバーターと蓄電池の製品群を、2026年12月23日に読み取った情報源で整理します。
+- 購入比較ではなく、企業・メーカーとしてのHoymilesを調べている読者向け
+- 2026年12月23日に読み取ったHoymiles自身のページによると、同社は2012年に設立され、モジュールレベルのインバーターと蓄電システムを専門としています。本記事では、Hoymiles、CSA Groupの証明書の写し、専門メディアが同社のベランダ太陽光向け製品とUL 3700の状況について述べている内容を整理します。PromptQuorumはHoymilesの製品をテストしていません。
+- **Hoymilesの公式ページ（2026年12月23日に読み取り）によると、同社は2012年に設立され、杭州に拠点を置き、モジュールレベルのインバーターと蓄電システムを販売しています。2026年7月15日付のCSA Groupの証明書の写しには、マイクロインバーターHiFlow ProがUL 3700の対象として記載されています。**
+- 2026年12月23日に読み取ったHoymilesの会社概要ページとプレスリリースによると、Hoymilesは2012年に設立され、中国・杭州に拠点を置き、モジュールレベルのインバーターと蓄電システムを専門としています。
+- Hoymilesは、2021年12月20日に上海証券取引所のSTAR市場（銘柄コード688032）に上場したと述べています。
+- 2026年12月23日に読み取ったHoymilesのドイツ語の製品ページには、マイクロインバーターと並んでプラグイン式蓄電池HB-1920-AC-SV(1.92 kWh)が掲載されています。非営利団体のBright Saverは、同団体のベランダ用キットにHoymilesのマイクロインバーターが含まれていると述べています。
+- PromptQuorumは、CSA Groupの証明書80310016の写し（2026年7月15日発行、Bright Saverが掲載）を読み取りました。この写しには、HiFlow ProのモデルHMS-360-1WM-LVからHMS-500-1WM-LVまでがUL 3700のOutline of Investigationの対象として記載されています。PromptQuorumはCSA自身の認証記録は開いていません。
+- Hoymilesは2026年12月16日、システムレベルのUL 3700認証に2026年10月22日に合格したと発表しました。pv magazine USAは2026年12月17日に、CSAの証明書が特定の部品を挙げていると報じていますが、PromptQuorumはその証明書を見ていません。
+- Hoymilesの米国向けデータシートによると、HiFlow Pro LVはWi-FiとBluetoothでS-Miles Homeアプリと連携し、ETSI EN 303 645を満たしています。アプリやクラウドがどのデータを送信するかは、PromptQuorumはテストしていません。
+- 2026年12月23日に読み取ったHoymilesの会社概要ページによると、Hoymilesは住宅、商業、産業、公益事業向けに、モジュールレベルのインバーターと蓄電システムを専門とするクリーンエネルギーソリューションの提供企業で、会社の沿革には2012年の設立が記載されています。Hoymilesのプレスリリースは、杭州に拠点を置く同社が1,000万株を557.8人民元で発行し、2021年12月20日に上海証券取引所のSTAR市場（銘柄コード688032）に上場したと説明しています。PromptQuorumが読み取ったCSA Groupの証明書の写しには、会社の住所としてNo.18 Kangji
+- Hoymilesによると（2026年12月23日に読み取り）、同社は杭州に拠点を置くモジュールレベルのインバーターと蓄電システムのメーカーで、2012年に設立され、2021年12月20日から上海のSTAR市場に上場しています。
+- Hoymilesはマイクロインバーターと家庭用蓄電池を製造しています。設立年、都市、上場日は同社のページとプレスリリースに記載されています。PromptQuorumは製品をテストしていません。
+- 以下の日付は、Hoymilesの公式ページとプレスリリース、CSA Groupの証明書の写し、専門メディアから得たもので、すべて2026年12月23日に読み取りました。
+- 2012年：Hoymiles設立（Hoymilesの会社沿革）。
+- 2021年12月20日：上海証券取引所のSTAR市場に上場（Hoymilesのプレスリリース）。
+- 2023年：初のベランダ太陽光・蓄電向け製品（2026年10月30日付のHoymilesのプレスリリースによる）。
+- 2026年4月3日：Hoymilesが欧州向けのマイクロインバーターHiFlowとHiFlow Proを発表（PR Newswireのドイツ語プレスリリース）。同リリースによると、プラグイン式ラインは2025年末に開始されました。
+- 2026年7月15日：HiFlow Proが米国で発売（Hoymiles）。CSA Groupの証明書の写しも同じ発行日です。
+- 2026年10月15日：TIMEがHiFlow Proを2026年のBest Inventionsの1つに選出（Hoymilesの10月30日付プレスリリースによる）。
+- 2026年12月16日：Hoymilesが、2026年10月22日に合格したとするシステムレベルのUL 3700認証を発表。
+- Hoymilesの製品ページ（米国向けデータシートREV1.1とドイツ語の製品ページ、2026年12月23日に読み取り）には、下表の定格出力が記載されています。PromptQuorumはこれらの数値をテストしていません。
+- データシートによると、HiFlow Pro LVのピーク効率は95.5%、公称MPPT効率は99.8%、始動電圧は22 V、筐体はNEMA 6 / IP67、動作温度範囲は-40〜+65 °Cです。Hoymilesは、コンセントごとに1台、最大4台を並列運転でき、合計で最大1,200 Wになると述べています。
+- 360 / 391 / 420 / 450 / 500
+- HiFlow Pro 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- 600 / 700 / 800 / 900 / 1,000
+- HiFlow Pro 1.6-2 kW (4WB)
+- 2026年12月23日に読み取ったHoymilesのドイツ語の製品ページには、プラグイン式蓄電池HB-1920-AC-SVが掲載されています。容量1.92 kWh、LiFePO4セル、サイクル数6,000回以上、定格出力800 VA、シューコ（Schuko）プラグです。HiBattery 4020 ACと4020 Xのページには、容量4.02 kWh、LFPセル、健全度70%で8,000サイクル以上、定格出力800 Wまたは2,500 Wのバリエーションが記載されています。HoymilesのDIYソリューションの米国向けページでは、蓄電システムMS-A2が紹介されています。2026年4月3日の
+- UL 3700は、双方向接続型プラグインPV機器・システム（PIPV）向けのOutline of Investigationです。Electrek（2026年7月20日）は2025年12月に公開されたと伝えており、後述の証明書の写しには2025年12月11日付のIssue Number 1と記載されています。
+- PromptQuorumは、2026年7月15日にHoymiles Power Electronics Inc.に発行され、非営利団体のBright Saverが掲載しているCSA Groupの適合証明書80310016(Master Contract 261002)の写しを読み取りました。系統連系型PIPVインバーターのモデルHMS-360-1WM-LV、HMS-391-1WM-LV、HMS-420-1WM-LV、HMS-450-1WM-LV、HMS-500-1WM-LVがUL 3700の対象として記載されています。受入条件には、記載モデルはバッテリー入力のない系統連系型PVマイクロインバー
+- HiFlow Pro LVの米国向けデータシート（REV1.1）には、UL 1741、UL 3700、IEEE 1547への適合が記載されています。HMS-700/800/900/1000-2T-NAシリーズについては、Hoymilesの米国向けページがシリーズ単位でUL 1741、IEEE 1547、UL 1741 SBへの適合を述べています。PromptQuorumは、これらについて認証機関の登録情報を調べていません。
+- 2026年12月16日付のプレスリリース（pv magazine USAのプレスリリース欄）で、Hoymilesは、米国でプラグイン式PVシステムとして初めてシステムレベルのUL 3700認証を取得したと述べています。同社によると2026年10月22日に合格したそのシステムには、PVモジュール、AC接続コード、専用コネクター、クラスA双方向GFCI、分岐回路過電流保護（BCOC）機能が含まれます。pv magazine USA（2026年12月17日）は、CSAの証明書がHiFlow Proの360〜500 Wのモデルと、Sungoldの200 W柔軟モジュール、KeduのインラインGFCI、
+- pv magazine USAは、APsystemsとMango PowerもマイクロインバーターについてUL 3700認証を取得したと報じており、Hoymilesのリリースにある「初」という表現はHoymiles自身の主張です。Bright Saverは、同団体のHoymilesインバーターが2026年7月にUL 3700のサブアセンブリー認証を取得したこと、それがシステム全体の認証ではないことを述べています（Bright SaverのFAQ、2026年12月23日に読み取り）。
+- 系統連系、登録、認証に関するルールは国、州、電力会社によって異なります。本記事は法律・電気に関する助言ではありません。電力会社または有資格の電気技術者にご相談ください。
+- HiFlow Pro LVのデータシート（REV1.1、2026年12月23日に読み取り）には、2.4 GHz Wi-FiとBluetooth、S-Miles Homeアプリが記載され、製品がサイバーセキュリティ規格ETSI EN 303 645を満たすと書かれています。Hoymilesの米国向けページは、ローカルでのデータ保存と処理により、システムの応答性が保たれ、所有者の情報は所有者の管理下にとどまると述べています。これらはHoymilesの記述であり、アプリやクラウドが何を送信するかをPromptQuorumはテストしていません。Hoymilesのウェブサイトのプライバシーポリシー（20
+- 旧型のHMおよびHMSシステムについて、HoymilesのDTU-Proのページは、ゲートウェイが2.4 GHz無線でマイクロインバーターのデータを収集し、Ethernet、Wi-Fi、GPRS、4Gを介してS-Miles Cloudに送信すること、周辺機器向けにRS485とEthernetに対応することを述べています。このページはModbus TCPには触れていません。
+- サードパーティのプロジェクトもあります。OpenDTUはHoymilesインバーター向けのオープンソースソフトウェアです（GPL-2.0、最新版はGitHubによると2026年11月11日のv26.11.11）。そのドキュメントは、S-Milesクラウドと同期するHoymilesのDTUの代替と位置づけ、名前にWが付くWi-Fi内蔵のインバーター（HMS-xxxWなど）は非対応としています。GitHubのプロジェクトbuchulator/hoymiles-dtu-pro-addonは、Hoymiles DTU ProをModbusで読み取りMQTTで公開すると説明しています（最終プッシュは20
+- Hoymilesのウェブサイトには、欧州（英国、ドイツ、フランス、ポーランド、オランダ）、北米（米国、カナダ）、アジア太平洋（中国、インド、タイ、オーストラリア、ベトナム）、中南米（メキシコ、ブラジル）の地域サイトがあります。PromptQuorumは、2026年12月23日時点のその一覧に日本や韓国のサイトを見つけられませんでした。この一覧が示すのはサイトであり、どこで何が販売されているかではありません。HiFlow Pro LVのデータシートには「Region: North America」と記載され、2026年4月3日のHoymilesのリリースは、HiFlowとHiFlow Proが欧
+- Hoymilesの米国向けページに価格の記載はありません。CSE Solar USAはHMS-800-2T-NAを$261.00、在庫ありとしています（ページを2026年12月23日に読み取り）。非営利団体のBright Saverは、Hoymilesの120 Vマイクロインバーター付きのベランダ用キットを、会員（年会費$29）は$299(180 W)または$432(360 W)、非会員は$399または$599としています（ページを2026年12月23日に読み取り）。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。これらの米国向けモデルが他の地域でも販売されているとは限りま
+- HiFlow Pro LVの取扱説明書は、現行の保証条件は[hoymiles.com](https://www.hoymiles.com/)にあると述べていますが、PromptQuorumは2026年12月23日にHoymilesの保証ページで保証内容を読み取れませんでした。Bright Saverは、キットに含まれるHiFlow Pro LVに12年保証があるとし、ドイツの販売店TEPTOは、多くのHoymilesマイクロインバーターに標準12年保証があり、対象モデルでは最大25年まで延長できるとしています（いずれも2026年12月23日に読み取り）。条件は製品や地域によって異なるため、購入
+- ベランダ太陽光のサプライチェーンにおけるHoymilesの位置
+- Hoymilesのページは、インバーター、ゲートウェイ、アクセサリー、蓄電池を紹介しています。Hoymilesのハードウェアを含む完成キットはパートナーが販売しています。Bright Saverは、同団体の180 Wと360 WのキットにはいずれもHoymilesのマイクロインバーターが含まれると述べており、2026年12月16日付のHoymilesのリリースは、今後も販売代理店、小売業者、ECプラットフォーム、完成キットのインテグレーターと協力すると述べています。2026年4月3日付のHoymilesのリリースは、同社のマイクロインバーターが2022年にはすでにベランダ太陽光で使われていたと
+- 2026年12月23日に読み取ったHoymilesの会社概要ページによると、Hoymilesはモジュールレベルのインバーターと蓄電システムを専門とするクリーンエネルギーソリューションの提供企業で、2012年に設立され、中国・杭州に拠点を置いています。ベランダ太陽光向けの製品には、マイクロインバーターとプラグイン式蓄電池があります。PromptQuorumはどれもテストしていません。
+- Hoymiles自身のプレスリリース（2026年12月23日に読み取り）によると、Hoymilesは2021年12月20日に銘柄コード688032で上海証券取引所のSTAR市場に上場しました。PromptQuorumは株主名簿を読み取っておらず、誰が株式を保有しているかについては何も述べません。
+- Hoymilesはマイクロインバーターだけを作っていますか?
+- いいえ。2026年12月23日に読み取ったHoymilesのページによると、会社概要ページにはモジュールレベルのインバーターと蓄電システムが挙げられ、ドイツ語の製品ページにはマイクロインバーターやゲートウェイと並んで、HB-1920-AC-SV(1.92 kWh)やHiBattery 4020シリーズ（4.02 kWh）などのプラグイン式蓄電池が掲載されています。
+- ベランダ太陽光向けのHoymilesマイクロインバーターはどれですか?
+- Hoymilesのページ（2026年12月23日に読み取り）には、HiFlow Pro LV（360〜500 VA、120 V、北米向け）と、欧州向けの300〜500 VAおよび1,600〜2,000 VAのHiFlow Pro、230 Vで600〜1,000 VAのHMS-Wが掲載されています。PromptQuorumはこれらの数値をテストしていません。
+- PromptQuorumが読み取ったCSA Groupの証明書の写し（証明書80310016、2026年7月15日発行）には、HiFlow ProのモデルHMS-360-1WM-LVからHMS-500-1WM-LVまでがUL 3700のIssue 1の対象として記載されており、Hoymilesの2026年12月16日付のリリースもこの認証に言及しています。PromptQuorumはCSAの記録を開いていません。この写しはマイクロインバーター単体レベルの掲載であり、条件には完成したシステムを評価する必要があると書かれています。
+- HoymilesのシステムレベルのUL 3700の主張は何を対象としていますか?
+- Hoymilesの2026年12月16日付のリリースによると、PVモジュール、ACコード、専用コネクター、双方向GFCI、BCOC機能を備えたシステムが2026年10月22日に合格しました。pv magazine USAは、CSAの証明書が特定の部品を挙げていること、設置によっては主分電盤内の作業が必要になることを伝えています。PromptQuorumはその証明書を見ていません。
+- Hoymilesの製品、卸売業者、パートナーはどこで見つかりますか?
+- Hoymilesの2026年12月16日付のリリースによると、同社は販売代理店、小売業者、ECプラットフォーム、完成キットのインテグレーターと協力しています。パートナー概要のページ（2026年12月23日に読み取り）には、研修やインセンティブを含むパートナープログラムが説明され、Amara NZero、Solipac、VDH Solarとの提携が挙げられています。PromptQuorumは卸売業者の一覧を読み取っていません。米国ではBright SaverとCSE Solar USAがHoymilesの製品を掲載し、ドイツでは販売店のTEPTOも掲載しています（2026年12月23日に読み取り
+- Hoymilesのマイクロインバーターはクラウドなしで動かせますか?
+- Hoymilesの標準経路はS-Milesアプリとクラウドです。OpenDTUのドキュメント（2026年12月23日に読み取り）によると、OpenDTUはHoymilesのDTUに代わるオープンソースの選択肢ですが、HMS-xxxWのようなWi-Fi内蔵のインバーターには対応していません。PromptQuorumは、ローカル制御の構成をテストしていません。
+- HiFlow Pro LVの取扱説明書は[hoymiles.com](https://www.hoymiles.com/)にある保証条件を案内していますが、PromptQuorumは2026年12月23日にその内容を読み取れませんでした。Bright Saverはキットに含まれるHiFlow Pro LVに12年、TEPTOは多くのHoymilesマイクロインバーターに標準12年保証があり、対象モデルでは25年まで延長できると述べています。
+- Hoymilesのベランダ向け製品の価格はどのくらいですか?
+- Hoymilesの米国向けページに価格の記載はありません。CSE Solar USAはHMS-800-2T-NAを$261.00とし、Bright SaverはHoymilesのマイクロインバーター付きキットを、会員は$299から（年会費$29）、非会員は$399としています（2026年12月23日に読み取り）。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- https://www.hoymiles.com/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles:STAR市場上場のプレスリリース（英語）
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles米国：HiFlow Proのプレスリリース、2026年7月（英語）
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles米国：HiFlow ProとTIMEのプレスリリース、2026年10月（英語）
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles米国：HiFlow Proのページ（英語）
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles米国：HiFlow Pro LVデータシートREV1.1（PDF、英語）
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles米国：HiFlow Pro LV取扱説明書REV1.1（PDF、英語）
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles米国：HMS-700/800/900/1000-2T-NA（英語）
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- https://www.hoymiles.com/us/diy-solutions.html
+- Hoymiles米国：DIYソリューション（英語）
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles米国：プライバシーポリシー（英語）
+- https://www.hoymiles.com/de/products.html
+- https://www.hoymiles.com/overview-partners.html
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymilesドイツ：HB-1920-AC-SV（ドイツ語）
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles：欧州向けHiFlowとHiFlow Pro、PR Newswire、2026年4月3日（ドイツ語）
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- CSA Groupの証明書80310016、Bright Saver掲載の写し（PDF、英語）
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA:HoymilesのシステムレベルUL 3700、2026年12月17日（英語）
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USAプレスリリース：Hoymilesのリリース、2026年12月16日（英語）
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek:Hoymiles HiFlow Pro、2026年7月20日（英語）
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver：ベランダ用キット（英語）
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA:Hoymiles（英語）
+- https://www.tepto.de/Marken/Hoymiles/
+- https://www.opendtu.solar/
+- https://github.com/tbnobody/OpenDTU
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub:buchulator/hoymiles-dtu-pro-addon（英語）
+- Hoymiles简介：微型逆变器、储能系统与认证状态
+- 阳台光伏方向的Hoymiles公司简介：成立时间、科创板上市、微型逆变器与储能产品线、UL 3700认证状态，资料均读取于2026年12月23日并注明来源。
+- 想了解Hoymiles公司及制造商背景、而非比较选购的读者
+- 根据Hoymiles自身页面（读取于2026年12月23日），该公司成立于2012年，专注于组件级逆变器和储能系统。本文梳理Hoymiles、一份CSA Group证书副本和行业媒体对其阳台光伏产品及UL 3700状态的说法。PromptQuorum没有测试任何Hoymiles产品。
+- **据Hoymiles官网（页面读取于2026年12月23日），该公司成立于2012年，总部位于杭州，销售组件级逆变器和储能系统。一份日期为2026年7月15日的CSA Group证书副本将其HiFlow Pro微型逆变器列入UL 3700。**
+- 据Hoymiles的公司简介页面和新闻稿（读取于2026年12月23日），Hoymiles成立于2012年，总部位于中国杭州，专注于组件级逆变器和储能系统。
+- Hoymiles称其已于2021年12月20日在上海证券交易所科创板（股票代码688032）上市。
+- Hoymiles的德语产品页面（读取于2026年12月23日）在微型逆变器之外还列出了插电式电池HB-1920-AC-SV(1.92 kWh)；非营利组织Bright Saver称其阳台套件包含Hoymiles微型逆变器。
+- PromptQuorum读取了CSA Group证书80310016的副本（2026年7月15日签发，由Bright Saver托管），其中将HiFlow Pro型号HMS-360-1WM-LV至HMS-500-1WM-LV列入UL 3700 Outline of Investigation；PromptQuorum没有打开CSA自己的认证记录。
+- Hoymiles在2026年12月16日表示，系统级UL 3700认证已于2026年10月22日通过；pv magazine USA在2026年12月17日报道称CSA证书列出了特定部件，而PromptQuorum没有看到该证书。
+- 据Hoymiles的美国数据表，HiFlow Pro LV通过Wi-Fi和蓝牙与S-Miles Home应用配合使用，并符合ETSI EN 303 645；应用或云端发送哪些数据，PromptQuorum没有测试。
+- 据Hoymiles公司简介页面（读取于2026年12月23日），Hoymiles是一家清洁能源解决方案提供商，专注于面向户用、商用、工业和公用事业场景的组件级逆变器和储能系统，公司发展历程列出的成立时间为2012年。Hoymiles自己的新闻稿称，这家总部位于杭州的公司以每股557.8元人民币发行1000万股，并于2021年12月20日在上海证券交易所科创板上市（股票代码688032）。PromptQuorum读取的CSA Group证书副本给出的公司地址是No.18 Kangjing Road, Hangzhou, Zhejiang。PromptQuorum没有读取股东名单，因此本文不对谁持
+- 据Hoymiles（读取于2026年12月23日），这是一家总部位于杭州的组件级逆变器和储能系统制造商，成立于2012年，自2021年12月20日起在上海科创板上市。
+- Hoymiles生产微型逆变器和家用电池；其页面和一份新闻稿给出了成立年份、所在城市和上市日期。PromptQuorum没有测试其产品。
+- 以下日期来自Hoymiles自己的页面和新闻稿、一份CSA Group证书副本以及行业媒体，均读取于2026年12月23日。
+- 2012年：Hoymiles成立（Hoymiles公司发展历程）。
+- 2021年12月20日：在上海证券交易所科创板上市（Hoymiles新闻稿）。
+- 2023年：首款阳台光伏与储能产品，据Hoymiles 2026年10月30日的新闻稿。
+- 2026年4月3日：Hoymiles宣布面向欧洲推出HiFlow和HiFlow Pro微型逆变器（PR Newswire上的德语新闻稿）；新闻稿称插电式产品线于2025年底推出。
+- 2026年7月15日：HiFlow Pro在美国发布（Hoymiles）；CSA Group证书副本的签发日期相同。
+- 2026年10月15日：TIME将HiFlow Pro评为2026年度最佳发明之一，据Hoymiles 10月30日的新闻稿。
+- 2026年12月16日：Hoymiles宣布系统级UL 3700认证，称该认证已于2026年10月22日通过。
+- Hoymiles的产品页面（美国数据表REV1.1和德语产品页面，读取于2026年12月23日）列出了下表中的额定输出。PromptQuorum没有测试这些数据。
+- 据其数据表，HiFlow Pro LV的峰值效率为95.5%，标称MPPT效率为99.8%，启动电压为22 V，外壳为NEMA 6 / IP67,工作温度范围为-40至+65 °C；Hoymiles称最多可并联四台，每个插座一台，总功率最高1,200 W。
+- 360 / 391 / 420 / 450 / 500
+- HiFlow Pro 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- 600 / 700 / 800 / 900 / 1,000
+- HiFlow Pro 1.6-2 kW (4WB)
+- Hoymiles的德语产品页面（读取于2026年12月23日）列出了插电式电池HB-1920-AC-SV:1.92 kWh，磷酸铁锂（LiFePO4）电芯，至少6,000次循环，额定输出800 VA，配Schuko插头。HiBattery 4020 AC和4020 X页面列出了4.02 kWh的产品，采用磷酸铁锂（LFP）电芯，健康状态70%时至少8,000次循环，另有额定输出800 W或2,500 W的版本。Hoymiles美国DIY方案页面介绍了储能系统MS-A2。在2026年4月3日的新闻稿中，Hoymiles称MS-A2和HiBattery 1920 AC是其交流耦合插电式储能的前两代
+- UL 3700是交互式插电光伏（PIPV）设备和系统的Outline of Investigation。Electrek（2026年7月20日）称其发布于2025年12月；下文所引证书副本注明的是2025年12月11日的Issue Number 1。
+- PromptQuorum读取了CSA Group合规证书80310016(Master Contract 261002)的副本，该证书于2026年7月15日签发给Hoymiles Power Electronics Inc.，由非营利组织Bright Saver托管。其中将并网PIPV逆变器型号HMS-360-1WM-LV、HMS-391-1WM-LV、HMS-420-1WM-LV、HMS-450-1WM-LV和HMS-500-1WM-LV按UL 3700列出。其可接受条件写明：所列型号为无电池输入的并网光伏微型逆变器，必须配备经列名的A类双向GFCI，并且在组成完整PIPV系统时还需评估其他
+- HiFlow Pro LV的美国数据表（REV1.1）列出符合UL 1741、UL 3700和IEEE 1547。对于HMS-700/800/900/1000-2T-NA系列，Hoymiles美国页面在系列层面表示符合UL 1741、IEEE 1547和UL 1741 SB。PromptQuorum没有查询认证机构对这些产品的登记信息。
+- 在2026年12月16日的新闻稿中（pv magazine USA新闻稿栏目），Hoymiles称自己是美国首家获得插电式光伏系统系统级UL 3700认证的公司；据Hoymiles称该系统于2026年10月22日通过，包含光伏组件、交流互连线缆、专有连接器、A类双向GFCI和分支回路过流保护（BCOC）功能。pv magazine USA（2026年12月17日）报道称，CSA证书涵盖360至500 W的HiFlow Pro型号，搭配Sungold的200 W柔性组件、Kedu的在线GFCI，以及在没有专用分支回路时使用的Eastron BCOC装置，并称专用回路或BCOC装置需要在主配电箱内
+- pv magazine USA还报道称，APsystems和Mango Power的微型逆变器也获得了UL 3700认证，因此Hoymiles新闻稿中的“首家”是Hoymiles自己的说法。Bright Saver称，其Hoymiles逆变器于2026年7月获得UL 3700子组件认证，这不是整个系统的认证（Bright Saver常见问题，读取于2026年12月23日）。
+- 并网、登记和认证规则因国家、州和电力公司而异；本文不构成法律或电气方面的建议。请咨询您的电力公司或有资质的电工。
+- HiFlow Pro LV的数据表（REV1.1,读取于2026年12月23日）列出2.4 GHz Wi-Fi加蓝牙和S-Miles Home应用，并称产品符合网络安全标准ETSI EN 303 645。Hoymiles美国页面称，在本地存储和处理数据的情况下，系统保持响应，用户的信息仍在其控制之下。这些是Hoymiles的说法；应用或云端发送什么数据，PromptQuorum没有测试。Hoymiles网站的隐私政策（读取于2026年12月23日）适用于[hoymiles.com](https://www.hoymiles.com/zh/)；PromptQuorum在其中没有找到关于S-Mil
+- 对于较早的HM和HMS系统，Hoymiles的DTU-Pro页面称，网关通过2.4 GHz无线收集微型逆变器的数据，并经由以太网、Wi-Fi、GPRS或4G发送到S-Miles Cloud，同时支持RS485和以太网连接外设。该页面没有提到Modbus TCP。
+- 也有第三方项目。OpenDTU是面向Hoymiles逆变器的开源软件（GPL-2.0；据GitHub，最新版本v26.11.11发布于2026年11月11日）；其文档称它是与S-Miles云端同步的Hoymiles DTU的替代方案，并称名称中带W的内置Wi-Fi逆变器（如HMS-xxxW）不受支持。GitHub项目buchulator/hoymiles-dtu-pro-addon自述为通过Modbus读取Hoymiles DTU Pro并通过MQTT发布（最后一次推送为2026年3月26日）。PromptQuorum没有测试这些项目。
+- Hoymiles网站提供欧洲（英国、德国、法国、波兰、荷兰）、北美（美国、加拿大）、亚太（中国、印度、泰国、澳大利亚、越南）和拉丁美洲（墨西哥、巴西）的地区站点；PromptQuorum在2026年12月23日的该列表中没有找到日本或韩国站点。该列表显示的是站点，不代表各地销售什么。HiFlow Pro LV数据表标注“Region: North America”，Hoymiles在2026年4月3日的新闻稿称HiFlow和HiFlow Pro已在欧洲上市，各型号将按国家陆续到货。
+- Hoymiles美国页面没有列出价格。CSE Solar USA将HMS-800-2T-NA标价$261.00,有现货（页面读取于2026年12月23日）。非营利组织Bright Saver列出配Hoymiles 120 V微型逆变器的阳台套件：会员（年费$29）为$299(180 W)或$432(360 W)，非会员为$399或$599（页面读取于2026年12月23日）。价格以美元计；您所在地的价格可能不同，这些美国型号也不一定在其他地区销售。
+- HiFlow Pro LV用户手册称现行质保条款见[hoymiles.com](https://www.hoymiles.com/zh/)；PromptQuorum在2026年12月23日未能读取Hoymiles质保页面上的质保文本。Bright Saver称其套件中的HiFlow Pro LV有12年质保，德国零售商TEPTO称许多Hoymiles微型逆变器标准质保为12年，符合条件的型号最长可延长至25年（均读取于2026年12月23日）。条款因产品和地区而异；请阅读您所购型号的条款。
+- Hoymiles的页面介绍的是逆变器、网关、配件和储能。包含Hoymiles硬件的完整套件由合作伙伴销售：Bright Saver称其180 W和360 W套件包含Hoymiles微型逆变器，Hoymiles在2026年12月16日的新闻稿中称将继续与经销商、零售商、电商平台和完整套件集成商合作。Hoymiles在2026年4月3日的新闻稿中称，其微型逆变器2022年已用于阳台光伏。如需并列比较，请参阅[最佳阳台光伏微型逆变器](/zh/balcony-solar/best-balcony-solar-microinverters)。
+- 据Hoymiles公司简介页面（读取于2026年12月23日），Hoymiles是一家清洁能源解决方案提供商，专注于组件级逆变器和储能系统，成立于2012年，总部位于中国杭州。其阳台光伏产品包括微型逆变器和插电式电池。PromptQuorum没有测试其中任何一款。
+- 据Hoymiles自己的新闻稿（读取于2026年12月23日），Hoymiles于2021年12月20日以股票代码688032在上海证券交易所科创板上市。PromptQuorum没有读取股东名单，不对谁持有股份作任何陈述。
+- 不是，据Hoymiles页面（读取于2026年12月23日）。其公司简介页面列出的是组件级逆变器和储能系统，德语产品页面在微型逆变器和网关之外还列出了插电式电池，如HB-1920-AC-SV(1.92 kWh)和HiBattery 4020系列（4.02 kWh）。
+- Hoymiles的页面（读取于2026年12月23日）列出了HiFlow Pro LV（360至500 VA,120 V，北美），以及面向欧洲的300至500 VA和1,600至2,000 VA的HiFlow Pro，还有230 V下600至1,000 VA的HMS-W。PromptQuorum没有测试这些数据。
+- PromptQuorum读取的一份CSA Group证书副本（证书80310016,2026年7月15日签发）将HiFlow Pro型号HMS-360-1WM-LV至HMS-500-1WM-LV列入UL 3700 Issue 1,Hoymiles 2026年12月16日的新闻稿提到了该认证。PromptQuorum没有打开CSA的记录；该副本是微型逆变器层面的列名，其条件规定需要评估完整系统。
+- Hoymiles的系统级UL 3700说法涵盖什么?
+- 据Hoymiles 2026年12月16日的新闻稿，一套包含光伏组件、交流线缆、专有连接器、双向GFCI和BCOC功能的系统于2026年10月22日通过。pv magazine USA称CSA证书列出了特定部件，有些安装需要在主配电箱内施工。PromptQuorum没有看到该证书。
+- 在哪里可以找到Hoymiles产品、批发商和合作伙伴?
+- 据Hoymiles 2026年12月16日的新闻稿，该公司与经销商、零售商、电商平台和完整套件集成商合作；其合作伙伴概览页面（读取于2026年12月23日）介绍了包含培训和激励的合作伙伴计划，并列出了与Amara NZero、Solipac和VDH Solar的合作。PromptQuorum没有读取任何批发商名单。在美国，Bright Saver和CSE Solar USA列出了Hoymiles产品；在德国，零售商TEPTO也有列出（读取于2026年12月23日）。
+- Hoymiles的默认路径是S-Miles应用和云端。据OpenDTU文档（读取于2026年12月23日），OpenDTU是Hoymiles DTU的开源替代方案，但不支持HMS-xxxW这类内置Wi-Fi的逆变器。PromptQuorum没有测试任何本地控制方案。
+- HiFlow Pro LV手册指向[hoymiles.com](https://www.hoymiles.com/zh/)上的质保条款，PromptQuorum在2026年12月23日未能读取。Bright Saver称其套件中的HiFlow Pro LV有12年质保，TEPTO称许多Hoymiles微型逆变器标准质保为12年，符合条件的型号可延长至25年。
+- Hoymiles美国页面没有列出价格。CSE Solar USA将HMS-800-2T-NA标价$261.00,Bright Saver列出配Hoymiles微型逆变器的套件，会员价起价$299（另加每年$29），非会员为$399（读取于2026年12月23日）。价格以美元计；您所在地的价格可能不同。
+- https://www.hoymiles.com/zh/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles美国：HiFlow Pro新闻稿,2026年7月（英文）
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles美国：HiFlow Pro与TIME新闻稿,2026年10月（英文）
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles美国：HiFlow Pro页面（英文）
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles美国：HiFlow Pro LV数据表REV1.1（PDF，英文）
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles美国：HiFlow Pro LV用户手册REV1.1（PDF，英文）
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles美国：HMS-700/800/900/1000-2T-NA（英文）
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- https://www.hoymiles.com/us/diy-solutions.html
+- https://www.hoymiles.com/us/privacy.html
+- https://www.hoymiles.com/zh/products.html
+- https://www.hoymiles.com/zh/overview-partners.html
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles德国：HB-1920-AC-SV（德文）
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles：面向欧洲的HiFlow和HiFlow Pro，PR Newswire,2026年4月3日（德文）
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- CSA Group证书80310016,Bright Saver托管的副本（PDF，英文）
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA:Hoymiles系统级UL 3700,2026年12月17日（英文）
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USA新闻稿：Hoymiles发布,2026年12月16日（英文）
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek:Hoymiles HiFlow Pro,2026年7月20日（英文）
+- https://brightsaver.org/balcony-solar-kits
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA:Hoymiles（英文）
+- https://www.tepto.de/Marken/Hoymiles/
+- https://www.opendtu.solar/
+- https://github.com/tbnobody/OpenDTU
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub:buchulator/hoymiles-dtu-pro-addon（英文）
+- Hoymiles: perfil de la empresa, microinversores y almacenamiento
+- Hoymiles: fabricante de microinversores y baterías
+- Perfil de Hoymiles para energía solar de balcón: fundación, cotización, microinversores y almacenamiento, con fuentes leídas el 23 de diciembre de 2026.
+- Lectores que investigan Hoymiles como empresa y fabricante, sin intención de comparar para comprar
+- Según las propias páginas de Hoymiles (leídas el 23 de diciembre de 2026), la empresa se fundó en 2012 y se especializa en inversores a nivel de módulo y sistemas de almacenamiento. Este perfil recoge lo que dicen Hoymiles, la copia de un certificado de CSA Group y la prensa especializada sobre sus 
+- **Según Hoymiles (página leída el 23 de diciembre de 2026), la empresa se fundó en 2012, tiene sede en Hangzhou y vende inversores y almacenamiento. Una copia de certificado de CSA Group del 15 de julio de 2026 incluye su microinversor HiFlow Pro bajo UL 3700.**
+- Según la página «Sobre nosotros» y los comunicados de Hoymiles (leídos el 23 de diciembre de 2026), Hoymiles se fundó en 2012, tiene su sede en Hangzhou, China, y se especializa en inversores a nivel de módulo y sistemas de almacenamiento.
+- Hoymiles indica que debutó en el STAR Market de la Bolsa de Shanghái (código bursátil 688032) el 20 de diciembre de 2021.
+- Las páginas de producto alemanas de Hoymiles (leídas el 23 de diciembre de 2026) muestran la batería enchufable HB-1920-AC-SV (1,92 kWh) junto a los microinversores; Bright Saver, una organización sin ánimo de lucro, indica que sus kits de balcón incluyen un microinversor de Hoymiles.
+- PromptQuorum leyó una copia del certificado 80310016 de CSA Group (emitido el 15 de julio de 2026 y alojado por Bright Saver) que incluye los modelos HiFlow Pro HMS-360-1WM-LV a HMS-500-1WM-LV bajo el Outline of Investigation UL 3700; PromptQuorum no abrió el registro de certificación del propio CSA
+- Hoymiles dijo el 16 de diciembre de 2026 que una certificación UL 3700 a nivel de sistema se superó el 22 de octubre de 2026; pv magazine USA informó el 17 de diciembre de 2026 de que el certificado de CSA nombra componentes concretos, y PromptQuorum no ha visto ese certificado.
+- Según la hoja de datos estadounidense de Hoymiles, el HiFlow Pro LV funciona con la aplicación S-Miles Home por Wi-Fi y Bluetooth y cumple ETSI EN 303 645; PromptQuorum no probó qué datos envían la aplicación o la nube.
+- Hoymiles: la empresa de un vistazo
+- Según la página «Sobre nosotros» de Hoymiles (leída el 23 de diciembre de 2026), Hoymiles es un proveedor de soluciones de energía limpia especializado en inversores a nivel de módulo y sistemas de almacenamiento para uso residencial, comercial, industrial y de gran escala; su cronología indica la f
+- Según Hoymiles (leído el 23 de diciembre de 2026), es un fabricante de inversores a nivel de módulo y sistemas de almacenamiento con sede en Hangzhou, fundado en 2012 y cotizado en el STAR Market de Shanghái desde el 20 de diciembre de 2021.
+- Hoymiles fabrica microinversores y baterías domésticas; sus páginas y un comunicado indican el año de fundación, la ciudad y la fecha de cotización. PromptQuorum no probó sus productos.
+- Las fechas siguientes proceden de las páginas y los comunicados de Hoymiles, de la copia de un certificado de CSA Group y de la prensa especializada, todo leído el 23 de diciembre de 2026.
+- 2012: fundación de Hoymiles (cronología de la empresa en el sitio de Hoymiles).
+- 20 de diciembre de 2021: debut en el STAR Market de la Bolsa de Shanghái (comunicado de Hoymiles).
+- 2023: primer producto de energía solar de balcón y almacenamiento, según el comunicado de Hoymiles del 30 de octubre de 2026.
+- 3 de abril de 2026: Hoymiles anunció los microinversores HiFlow y HiFlow Pro para Europa (comunicado en alemán en PR Newswire); el comunicado indica que la línea enchufable se lanzó a finales de 2025.
+- 15 de julio de 2026: el HiFlow Pro sale en EE. UU. (Hoymiles); la copia del certificado de CSA Group lleva la misma fecha de emisión.
+- 15 de octubre de 2026: TIME incluye el HiFlow Pro entre sus Best Inventions de 2026, según el comunicado de Hoymiles del 30 de octubre.
+- 16 de diciembre de 2026: Hoymiles anuncia una certificación UL 3700 a nivel de sistema que, según la empresa, se superó el 22 de octubre de 2026.
+- Microinversores de Hoymiles y potencias nominales
+- Las páginas de producto de Hoymiles (hoja de datos estadounidense REV1.1 y páginas de producto alemanas, leídas el 23 de diciembre de 2026) indican las potencias nominales siguientes. PromptQuorum no probó estas cifras.
+- Según su hoja de datos, el HiFlow Pro LV tiene una eficiencia máxima del 95,5 %, una eficiencia MPPT nominal del 99,8 %, una tensión de arranque de 22 V, una carcasa NEMA 6 / IP67 y un rango de funcionamiento de -40 a +65 °C; Hoymiles indica que hasta cuatro unidades pueden funcionar en paralelo, un
+- 360 / 391 / 420 / 450 / 500
+- HiFlow Pro, 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- Europa, 230 V, Wi-Fi y Bluetooth
+- 600 / 700 / 800 / 900 / 1.000
+- Europa, 230 V, Wi-Fi integrado
+- HiFlow Pro, 1,6-2 kW (4WB)
+- Europa, 230 V, Wi-Fi y Bluetooth
+- Almacenamiento de Hoymiles para balcón
+- Las páginas de producto alemanas de Hoymiles (leídas el 23 de diciembre de 2026) muestran la batería enchufable HB-1920-AC-SV: 1,92 kWh, celdas LiFePO4, al menos 6.000 ciclos, 800 VA de potencia nominal y enchufe Schuko. Las páginas de HiBattery 4020 AC y 4020 X indican unidades de 4,02 kWh con celd
+- Estado de la certificación: lo que se leyó
+- UL 3700 es el Outline of Investigation para equipos y sistemas fotovoltaicos enchufables interactivos (PIPV). Electrek (20 de julio de 2026) indica que se publicó en diciembre de 2025; la copia del certificado citada abajo menciona el Issue Number 1 del 11 de diciembre de 2025.
+- PromptQuorum leyó una copia del Certificate of Compliance 80310016 de CSA Group (Master Contract 261002), emitido el 15 de julio de 2026 a Hoymiles Power Electronics Inc. y alojado por la organización sin ánimo de lucro Bright Saver. Incluye los modelos de inversor PIPV conectado a la red HMS-360-1W
+- La hoja de datos estadounidense del HiFlow Pro LV (REV1.1) indica conformidad con UL 1741, UL 3700 e IEEE 1547. Para la familia HMS-700/800/900/1000-2T-NA, la página estadounidense de Hoymiles indica conformidad con UL 1741, IEEE 1547 y UL 1741 SB a nivel de familia. PromptQuorum no abrió los regist
+- En un comunicado con fecha del 16 de diciembre de 2026 (comunicados de prensa de pv magazine USA), Hoymiles afirma ser la primera empresa en lograr en EE. UU. una certificación UL 3700 a nivel de sistema para un sistema fotovoltaico enchufable; el sistema, que según Hoymiles se superó el 22 de octub
+- pv magazine USA también informa de que APsystems y Mango Power han recibido certificaciones UL 3700 para sus microinversores, así que la palabra «primera» en los comunicados de Hoymiles es una afirmación de la propia Hoymiles. Bright Saver indica que su inversor de Hoymiles obtuvo en julio de 2026 u
+- Las normas de conexión a la red, registro y certificación varían según el país, el estado y la compañía eléctrica; este perfil no es asesoramiento legal ni eléctrico. Consulta con tu compañía eléctrica o con un electricista cualificado.
+- Aplicaciones, nube y datos locales
+- La hoja de datos del HiFlow Pro LV (REV1.1, leída el 23 de diciembre de 2026) indica Wi-Fi de 2,4 GHz más Bluetooth, la aplicación S-Miles Home, y señala que el producto cumple la norma de ciberseguridad ETSI EN 303 645. La página estadounidense de Hoymiles dice que, con almacenamiento y procesamien
+- Para los sistemas HM y HMS más antiguos, la página del DTU-Pro de Hoymiles dice que la pasarela recoge datos de los microinversores por radio de 2,4 GHz y los envía a la nube S-Miles por Ethernet, Wi-Fi, GPRS o 4G, y que admite RS485 y Ethernet para periféricos. La página no menciona Modbus TCP.
+- Existen proyectos de terceros. OpenDTU es software de código abierto para inversores de Hoymiles (GPL-2.0; última versión v26.11.11, del 11 de noviembre de 2026, según GitHub); su documentación lo presenta como alternativa a los DTU de Hoymiles, que se sincronizan con la nube S-Miles, y dice que los
+- Regiones, precios y garantía
+- El sitio web de Hoymiles ofrece sitios regionales para Europa (Reino Unido, Alemania, Francia, Polonia, Países Bajos), Norteamérica (EE. UU., Canadá), Asia-Pacífico (China, India, Tailandia, Australia, Vietnam) y Latinoamérica (México, Brasil); PromptQuorum no encontró ningún sitio para Japón ni Cor
+- Las páginas estadounidenses de Hoymiles no indican ningún precio. CSE Solar USA ofrece el HMS-800-2T-NA a 261,00 US$, en stock (página leída el 23 de diciembre de 2026). Bright Saver, una organización sin ánimo de lucro, ofrece kits de balcón con un microinversor de Hoymiles de 120 V: 299 US$ (180 W
+- El manual de usuario del HiFlow Pro LV indica que las condiciones de garantía vigentes están en [hoymiles.com](https://www.hoymiles.com/es/); PromptQuorum no pudo leer el texto de la garantía en la página de garantía de Hoymiles el 23 de diciembre de 2026. Bright Saver indica una garantía de 12 años
+- Dónde encaja Hoymiles en la cadena de la energía solar de balcón
+- Las páginas de Hoymiles describen inversores, pasarelas, accesorios y almacenamiento. Los kits completos con hardware de Hoymiles los venden socios: Bright Saver indica que sus kits de 180 W y 360 W incluyen un microinversor de Hoymiles, y el comunicado de Hoymiles del 16 de diciembre de 2026 dice q
+- Según la página «Sobre nosotros» de Hoymiles (leída el 23 de diciembre de 2026), Hoymiles es un proveedor de soluciones de energía limpia especializado en inversores a nivel de módulo y sistemas de almacenamiento, fundado en 2012 y con sede en Hangzhou, China. Sus productos de energía solar de balcó
+- ¿Cotiza Hoymiles en bolsa?
+- Según un comunicado de la propia Hoymiles (leído el 23 de diciembre de 2026), Hoymiles debutó en el STAR Market de la Bolsa de Shanghái el 20 de diciembre de 2021 con el código bursátil 688032. PromptQuorum no leyó ninguna lista de accionistas y no afirma nada sobre quién posee las acciones.
+- ¿Hoymiles solo fabrica microinversores?
+- No, según las páginas de Hoymiles leídas el 23 de diciembre de 2026. Su página «Sobre nosotros» cita inversores a nivel de módulo y sistemas de almacenamiento, y sus páginas de producto alemanas muestran baterías enchufables como la HB-1920-AC-SV (1,92 kWh) y la serie HiBattery 4020 (4,02 kWh) junto
+- ¿Qué microinversores de Hoymiles están pensados para energía solar de balcón?
+- Las páginas de Hoymiles muestran el HiFlow Pro LV (360 a 500 VA, 120 V, Norteamérica) y, para Europa, unidades HiFlow Pro de 300 a 500 VA y de 1.600 a 2.000 VA, además de unidades HMS-W de 600 a 1.000 VA a 230 V (leído el 23 de diciembre de 2026). PromptQuorum no probó estas cifras.
+- ¿Tiene Hoymiles certificación UL 3700?
+- La copia de un certificado de CSA Group que leyó PromptQuorum (certificado 80310016, emitido el 15 de julio de 2026) incluye los modelos HiFlow Pro HMS-360-1WM-LV a HMS-500-1WM-LV bajo UL 3700, Issue 1, y el comunicado de Hoymiles del 16 de diciembre de 2026 se refiere a esa certificación. PromptQuo
+- ¿Qué cubre la afirmación de Hoymiles de UL 3700 a nivel de sistema?
+- Según el comunicado de Hoymiles del 16 de diciembre de 2026, un sistema con módulo fotovoltaico, cable de CA, conector propietario, GFCI bidireccional y función BCOC superó la certificación el 22 de octubre de 2026. pv magazine USA indica que el certificado de CSA nombra componentes concretos y que 
+- ¿Dónde se pueden conseguir los productos, mayoristas y socios de Hoymiles?
+- Según el comunicado de Hoymiles del 16 de diciembre de 2026, trabaja con distribuidores, minoristas, plataformas de comercio electrónico e integradores de kits completos; su página de resumen de socios (leída el 23 de diciembre de 2026) describe un programa de socios con formación e incentivos y cit
+- ¿Pueden los microinversores de Hoymiles funcionar sin la nube?
+- El camino predeterminado de Hoymiles es la aplicación S-Miles y la nube. Según la documentación de OpenDTU (leída el 23 de diciembre de 2026), OpenDTU es una alternativa de código abierto a los DTU de Hoymiles, pero no admite inversores con Wi-Fi integrado, como HMS-xxxW. PromptQuorum no probó ningu
+- ¿Qué garantía da Hoymiles?
+- El manual del HiFlow Pro LV remite a condiciones de garantía en [hoymiles.com](https://www.hoymiles.com/es/), que PromptQuorum no pudo leer el 23 de diciembre de 2026. Bright Saver indica 12 años para el HiFlow Pro LV de su kit, y TEPTO indica una garantía estándar de 12 años para muchos microinvers
+- ¿Cuánto cuestan los productos de Hoymiles para balcón?
+- Las páginas estadounidenses de Hoymiles no indican ningún precio. CSE Solar USA ofrece el HMS-800-2T-NA a 261,00 US$, y Bright Saver ofrece kits con un microinversor de Hoymiles desde 299 US$ para socios (más 29 US$ al año) o 399 US$ sin afiliación (leído el 23 de diciembre de 2026). Los precios en 
+- https://www.hoymiles.com/es/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles: comunicado del debut en el STAR Market (en inglés)
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles EE. UU.: comunicado del HiFlow Pro, julio de 2026 (en inglés)
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles EE. UU.: comunicado de HiFlow Pro y TIME, octubre de 2026 (en inglés)
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles EE. UU.: página del HiFlow Pro (en inglés)
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles EE. UU.: hoja de datos HiFlow Pro LV REV1.1 (PDF, en inglés)
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles EE. UU.: manual de usuario HiFlow Pro LV REV1.1 (PDF, en inglés)
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles EE. UU.: HMS-700/800/900/1000-2T-NA (en inglés)
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- Hoymiles EE. UU.: DTU-Pro (en inglés)
+- https://www.hoymiles.com/us/diy-solutions.html
+- Hoymiles EE. UU.: soluciones DIY (en inglés)
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles EE. UU.: política de privacidad (en inglés)
+- https://www.hoymiles.com/es/products.html
+- Hoymiles México: resumen de productos
+- https://www.hoymiles.com/es/overview-partners.html
+- Hoymiles: resumen de socios
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles Alemania: HB-1920-AC-SV (en alemán)
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles: HiFlow y HiFlow Pro para Europa, PR Newswire, 3 de abril de 2026 (en alemán)
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- Certificado 80310016 de CSA Group, copia de Bright Saver (PDF, en inglés)
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA: Hoymiles, UL 3700 a nivel de sistema, 17 de diciembre de 2026 (en inglés)
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USA, comunicados de prensa: comunicado de Hoymiles, 16 de diciembre de 2026 (en inglés)
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles HiFlow Pro, 20 de julio de 2026 (en inglés)
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver: kits de energía solar de balcón (en inglés)
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA: Hoymiles (en inglés)
+- https://www.tepto.de/Marken/Hoymiles/
+- TEPTO: Hoymiles (en alemán)
+- https://www.opendtu.solar/
+- Documentación de OpenDTU (en inglés)
+- https://github.com/tbnobody/OpenDTU
+- OpenDTU en GitHub (en inglés)
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub: buchulator/hoymiles-dtu-pro-addon (en inglés)
+- Hoymiles: perfil da empresa, microinversores e armazenamento
+- Hoymiles: fabricante de microinversores e baterias
+- Perfil da Hoymiles para energia solar de varanda: fundação, listagem, microinversores e armazenamento, com fontes lidas em 23 de dezembro de 2026.
+- Leitores que pesquisam a Hoymiles como empresa e fabricante, sem intenção de comparar para comprar
+- Segundo as páginas da própria Hoymiles (lidas em 23 de dezembro de 2026), a empresa foi fundada em 2012 e é especializada em inversores em nível de módulo e sistemas de armazenamento. Este perfil mostra o que a Hoymiles, a cópia de um certificado do CSA Group e a imprensa especializada dizem sobre s
+- **Segundo a Hoymiles (página lida em 23 de dezembro de 2026), a empresa foi fundada em 2012, fica em Hangzhou e vende inversores e armazenamento. Uma cópia de certificado do CSA Group de 15 de julho de 2026 lista o microinversor HiFlow Pro sob a UL 3700.**
+- Hoymiles: fatos principais
+- Segundo a página institucional e os comunicados da Hoymiles (lidos em 23 de dezembro de 2026), a Hoymiles foi fundada em 2012, fica em Hangzhou, na China, e é especializada em inversores em nível de módulo e sistemas de armazenamento.
+- A Hoymiles informa que estreou no STAR Market da Bolsa de Xangai (código 688032) em 20 de dezembro de 2021.
+- As páginas de produtos alemãs da Hoymiles (lidas em 23 de dezembro de 2026) listam a bateria plug-in HB-1920-AC-SV (1,92 kWh) ao lado dos microinversores; a Bright Saver, uma organização sem fins lucrativos, informa que seus kits de varanda contêm um microinversor da Hoymiles.
+- A PromptQuorum leu a cópia do certificado 80310016 do CSA Group (emitido em 15 de julho de 2026 e hospedado pela Bright Saver), que lista os modelos HiFlow Pro HMS-360-1WM-LV a HMS-500-1WM-LV sob o Outline of Investigation UL 3700; a PromptQuorum não abriu o registro de certificação do próprio CSA.
+- A Hoymiles disse em 16 de dezembro de 2026 que uma certificação UL 3700 em nível de sistema foi aprovada em 22 de outubro de 2026; a pv magazine USA informou em 17 de dezembro de 2026 que o certificado do CSA cita componentes específicos, e a PromptQuorum não viu esse certificado.
+- Segundo a folha de dados americana da Hoymiles, o HiFlow Pro LV funciona com o aplicativo S-Miles Home por Wi-Fi e Bluetooth e atende à ETSI EN 303 645; a PromptQuorum não testou quais dados o aplicativo ou a nuvem enviam.
+- Hoymiles: a empresa em resumo
+- Segundo a página institucional da Hoymiles (lida em 23 de dezembro de 2026), a Hoymiles é uma fornecedora de soluções de energia limpa especializada em inversores em nível de módulo e sistemas de armazenamento para uso residencial, comercial, industrial e de grande porte; a cronologia da empresa ind
+- Segundo a Hoymiles (lido em 23 de dezembro de 2026), é uma fabricante de inversores em nível de módulo e sistemas de armazenamento sediada em Hangzhou, fundada em 2012 e listada no STAR Market de Xangai desde 20 de dezembro de 2021.
+- A Hoymiles fabrica microinversores e baterias residenciais; suas páginas e um comunicado informam o ano de fundação, a cidade e a data da listagem. A PromptQuorum não testou seus produtos.
+- As datas abaixo vêm das páginas e dos comunicados da Hoymiles, da cópia de um certificado do CSA Group e da imprensa especializada, tudo lido em 23 de dezembro de 2026.
+- 2012: fundação da Hoymiles (cronologia da empresa no site da Hoymiles).
+- 20 de dezembro de 2021: estreia no STAR Market da Bolsa de Xangai (comunicado da Hoymiles).
+- 2023: primeiro produto de energia solar de varanda e armazenamento, segundo o comunicado da Hoymiles de 30 de outubro de 2026.
+- 3 de abril de 2026: a Hoymiles anunciou os microinversores HiFlow e HiFlow Pro para a Europa (comunicado em alemão na PR Newswire); o comunicado diz que a linha plug-in foi lançada no fim de 2025.
+- 15 de julho de 2026: o HiFlow Pro é lançado nos EUA (Hoymiles); a cópia do certificado do CSA Group tem a mesma data de emissão.
+- 15 de outubro de 2026: a TIME inclui o HiFlow Pro entre suas Best Inventions de 2026, segundo o comunicado da Hoymiles de 30 de outubro.
+- 16 de dezembro de 2026: a Hoymiles anuncia uma certificação UL 3700 em nível de sistema que, segundo a empresa, foi aprovada em 22 de outubro de 2026.
+- Microinversores da Hoymiles e potências nominais
+- As páginas de produtos da Hoymiles (folha de dados americana REV1.1 e páginas de produtos alemãs, lidas em 23 de dezembro de 2026) listam as potências nominais abaixo. A PromptQuorum não testou esses valores.
+- Segundo a folha de dados, o HiFlow Pro LV tem eficiência de pico de 95,5%, eficiência MPPT nominal de 99,8%, tensão de partida de 22 V, caixa NEMA 6 / IP67 e faixa de operação de -40 a +65 °C; a Hoymiles informa que até quatro unidades podem funcionar em paralelo, uma por tomada, com até 1.200 W no 
+- 360 / 391 / 420 / 450 / 500
+- HiFlow Pro, 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- Europa, 230 V, Wi-Fi e Bluetooth
+- 600 / 700 / 800 / 900 / 1.000
+- Europa, 230 V, Wi-Fi integrado
+- HiFlow Pro, 1,6-2 kW (4WB)
+- Europa, 230 V, Wi-Fi e Bluetooth
+- Armazenamento da Hoymiles para varanda
+- As páginas de produtos alemãs da Hoymiles (lidas em 23 de dezembro de 2026) listam a bateria plug-in HB-1920-AC-SV: 1,92 kWh, células LiFePO4, pelo menos 6.000 ciclos, 800 VA de potência nominal e plugue Schuko. As páginas do HiBattery 4020 AC e do 4020 X listam unidades de 4,02 kWh com células LFP,
+- Status da certificação: o que foi lido
+- A UL 3700 é o Outline of Investigation para equipamentos e sistemas fotovoltaicos plug-in interativos (PIPV). A Electrek (20 de julho de 2026) diz que ela foi publicada em dezembro de 2025; a cópia do certificado citada abaixo menciona o Issue Number 1, de 11 de dezembro de 2025.
+- A PromptQuorum leu a cópia do Certificate of Compliance 80310016 do CSA Group (Master Contract 261002), emitido em 15 de julho de 2026 para a Hoymiles Power Electronics Inc. e hospedado pela organização sem fins lucrativos Bright Saver. Ele lista os modelos de inversor PIPV conectado à rede HMS-360-
+- A folha de dados americana do HiFlow Pro LV (REV1.1) indica conformidade com UL 1741, UL 3700 e IEEE 1547. Para a família HMS-700/800/900/1000-2T-NA, a página americana da Hoymiles indica conformidade com UL 1741, IEEE 1547 e UL 1741 SB em nível de família. A PromptQuorum não abriu os registros dos 
+- Em um comunicado de 16 de dezembro de 2026 (comunicados de imprensa da pv magazine USA), a Hoymiles afirma ter sido a primeira empresa a obter nos EUA uma certificação UL 3700 em nível de sistema para um sistema fotovoltaico plug-in; o sistema, que segundo a Hoymiles foi aprovado em 22 de outubro de
+- A pv magazine USA também informa que a APsystems e a Mango Power receberam certificações UL 3700 para seus microinversores, portanto a palavra «primeira» nos comunicados da Hoymiles é uma afirmação da própria Hoymiles. A Bright Saver informa que seu inversor da Hoymiles obteve em julho de 2026 uma c
+- As regras de conexão à rede, registro e certificação variam conforme o país, o estado e a distribuidora de energia; este perfil não é aconselhamento jurídico nem elétrico. Consulte sua distribuidora ou um eletricista qualificado.
+- Aplicativos, nuvem e dados locais
+- A folha de dados do HiFlow Pro LV (REV1.1, lida em 23 de dezembro de 2026) lista Wi-Fi de 2,4 GHz mais Bluetooth, o aplicativo S-Miles Home, e diz que o produto atende ao padrão de cibersegurança ETSI EN 303 645. A página americana da Hoymiles diz que, com armazenamento e processamento local de dado
+- Para sistemas HM e HMS mais antigos, a página do DTU-Pro da Hoymiles diz que o gateway coleta dados dos microinversores por rádio de 2,4 GHz e os envia à nuvem S-Miles por Ethernet, Wi-Fi, GPRS ou 4G, e que oferece RS485 e Ethernet para periféricos. A página não menciona Modbus TCP.
+- Existem projetos de terceiros. O OpenDTU é um software de código aberto para inversores da Hoymiles (GPL-2.0; versão mais recente v26.11.11, de 11 de novembro de 2026, segundo o GitHub); sua documentação o apresenta como alternativa aos DTUs da Hoymiles, que sincronizam com a nuvem S-Miles, e diz qu
+- Regiões, preços e garantia
+- O site da Hoymiles oferece sites regionais para a Europa (Reino Unido, Alemanha, França, Polônia, Países Baixos), a América do Norte (EUA, Canadá), a Ásia-Pacífico (China, Índia, Tailândia, Austrália, Vietnã) e a América Latina (México, Brasil); a PromptQuorum encontrou nessa lista um site para o Br
+- As páginas americanas da Hoymiles não informam preço. A CSE Solar USA lista o HMS-800-2T-NA a US$ 261,00, em estoque (página lida em 23 de dezembro de 2026). A Bright Saver, organização sem fins lucrativos, lista kits de varanda com um microinversor da Hoymiles de 120 V: US$ 299 (180 W) ou US$ 432 (
+- O manual do usuário do HiFlow Pro LV diz que as condições de garantia atuais estão em [hoymiles.com](https://www.hoymiles.com/br/); a PromptQuorum não conseguiu ler o texto da garantia na página de garantia da Hoymiles em 23 de dezembro de 2026. A Bright Saver informa garantia de 12 anos para o HiFl
+- Onde a Hoymiles se encaixa na cadeia da energia solar de varanda
+- As páginas da Hoymiles descrevem inversores, gateways, acessórios e armazenamento. Kits completos com hardware da Hoymiles são vendidos por parceiros: a Bright Saver informa que seus kits de 180 W e 360 W incluem um microinversor da Hoymiles, e o comunicado da Hoymiles de 16 de dezembro de 2026 diz 
+- Segundo a página institucional da Hoymiles (lida em 23 de dezembro de 2026), a Hoymiles é uma fornecedora de soluções de energia limpa especializada em inversores em nível de módulo e sistemas de armazenamento, fundada em 2012 e sediada em Hangzhou, na China. Seus produtos de energia solar de varand
+- A Hoymiles tem capital aberto?
+- Segundo um comunicado da própria Hoymiles (lido em 23 de dezembro de 2026), a Hoymiles estreou no STAR Market da Bolsa de Xangai em 20 de dezembro de 2021 com o código 688032. A PromptQuorum não leu nenhuma lista de acionistas e não afirma nada sobre quem detém as ações.
+- A Hoymiles fabrica só microinversores?
+- Não, segundo as páginas da Hoymiles lidas em 23 de dezembro de 2026. A página institucional cita inversores em nível de módulo e sistemas de armazenamento, e as páginas de produtos alemãs listam baterias plug-in como a HB-1920-AC-SV (1,92 kWh) e a série HiBattery 4020 (4,02 kWh) ao lado de microinve
+- Quais microinversores da Hoymiles são feitos para energia solar de varanda?
+- As páginas da Hoymiles listam o HiFlow Pro LV (360 a 500 VA, 120 V, América do Norte) e, para a Europa, unidades HiFlow Pro de 300 a 500 VA e de 1.600 a 2.000 VA, além de unidades HMS-W de 600 a 1.000 VA em 230 V (lidas em 23 de dezembro de 2026). A PromptQuorum não testou esses valores.
+- A cópia de um certificado do CSA Group lida pela PromptQuorum (certificado 80310016, emitido em 15 de julho de 2026) lista os modelos HiFlow Pro HMS-360-1WM-LV a HMS-500-1WM-LV sob a UL 3700, Issue 1, e o comunicado da Hoymiles de 16 de dezembro de 2026 se refere a essa certificação. A PromptQuorum 
+- O que a afirmação de UL 3700 em nível de sistema da Hoymiles cobre?
+- Segundo o comunicado da Hoymiles de 16 de dezembro de 2026, um sistema com módulo fotovoltaico, cabo CA, conector proprietário, GFCI bidirecional e função BCOC foi aprovado em 22 de outubro de 2026. A pv magazine USA diz que o certificado do CSA cita componentes específicos e que algumas instalações
+- Onde encontrar produtos, atacadistas e parceiros da Hoymiles?
+- Segundo o comunicado da Hoymiles de 16 de dezembro de 2026, a empresa trabalha com distribuidores, varejistas, plataformas de comércio eletrônico e integradores de kits completos; a página de visão geral de parceiros (lida em 23 de dezembro de 2026) descreve um programa de parceiros com treinamento 
+- Os microinversores da Hoymiles funcionam sem a nuvem?
+- O caminho padrão da Hoymiles é o aplicativo S-Miles e a nuvem. Segundo a documentação do OpenDTU (lida em 23 de dezembro de 2026), o OpenDTU é uma alternativa de código aberto aos DTUs da Hoymiles, mas não é compatível com inversores com Wi-Fi integrado, como HMS-xxxW. A PromptQuorum não testou nenh
+- Que garantia a Hoymiles oferece?
+- O manual do HiFlow Pro LV remete a condições de garantia em [hoymiles.com](https://www.hoymiles.com/br/), que a PromptQuorum não conseguiu ler em 23 de dezembro de 2026. A Bright Saver informa 12 anos para o HiFlow Pro LV de seu kit, e a TEPTO informa garantia padrão de 12 anos para muitos microinve
+- Quanto custam os produtos da Hoymiles para varanda?
+- As páginas americanas da Hoymiles não informam preço. A CSE Solar USA lista o HMS-800-2T-NA a US$ 261,00, e a Bright Saver lista kits com um microinversor da Hoymiles a partir de US$ 299 para associados (mais US$ 29 por ano) ou US$ 399 sem associação (lido em 23 de dezembro de 2026). Os preços no Br
+- https://www.hoymiles.com/br/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles: comunicado da estreia no STAR Market (em inglês)
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles EUA: comunicado do HiFlow Pro, julho de 2026 (em inglês)
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles EUA: comunicado do HiFlow Pro e da TIME, outubro de 2026 (em inglês)
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles EUA: página do HiFlow Pro (em inglês)
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles EUA: folha de dados HiFlow Pro LV REV1.1 (PDF, em inglês)
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles EUA: manual do usuário HiFlow Pro LV REV1.1 (PDF, em inglês)
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles EUA: HMS-700/800/900/1000-2T-NA (em inglês)
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- Hoymiles EUA: DTU-Pro (em inglês)
+- https://www.hoymiles.com/us/diy-solutions.html
+- Hoymiles EUA: soluções DIY (em inglês)
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles EUA: política de privacidade (em inglês)
+- https://www.hoymiles.com/br/products.html
+- Hoymiles Brasil: visão geral dos produtos
+- https://www.hoymiles.com/br/overview-partners.html
+- Hoymiles: visão geral de parceiros
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles Alemanha: HB-1920-AC-SV (em alemão)
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles: HiFlow e HiFlow Pro para a Europa, PR Newswire, 3 de abril de 2026 (em alemão)
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- Certificado 80310016 do CSA Group, cópia da Bright Saver (PDF, em inglês)
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA: Hoymiles, UL 3700 em nível de sistema, 17 de dezembro de 2026 (em inglês)
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USA, comunicados de imprensa: comunicado da Hoymiles, 16 de dezembro de 2026 (em inglês)
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles HiFlow Pro, 20 de julho de 2026 (em inglês)
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver: kits de energia solar de varanda (em inglês)
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA: Hoymiles (em inglês)
+- https://www.tepto.de/Marken/Hoymiles/
+- TEPTO: Hoymiles (em alemão)
+- https://www.opendtu.solar/
+- Documentação do OpenDTU (em inglês)
+- https://github.com/tbnobody/OpenDTU
+- OpenDTU no GitHub (em inglês)
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub: buchulator/hoymiles-dtu-pro-addon (em inglês)
+- Hoymiles: نبذة عن الشركة والمحولات الدقيقة والتخزين
+- نبذة عن Hoymiles: محولات دقيقة وتخزين للطاقة
+- نبذة عن شركة Hoymiles للطاقة الشمسية على الشرفات: سنة التأسيس والإدراج في STAR Market والمحولات الدقيقة والتخزين، بمصادر قُرئت في 23 ديسمبر 2026.
+- قراء يبحثون عن Hoymiles كشركة ومصنّع، بعيدًا عن مقارنات الشراء
+- بحسب صفحات Hoymiles نفسها (قُرئ في 23 ديسمبر 2026)، تأسست الشركة عام 2012 وتتخصص في المحولات على مستوى الوحدة الشمسية وأنظمة التخزين. تعرض هذه النبذة ما تقوله Hoymiles ونسخة من شهادة CSA Group والصحافة المتخصصة عن منتجاتها للطاقة الشمسية على الشرفات ووضعها بالنسبة إلى UL 3700. لم تختبر PromptQuorum 
+- **بحسب Hoymiles (صفحة قُرئ في 23 ديسمبر 2026)، تأسست الشركة عام 2012 ومقرها في هانغتشو، وتبيع محولات على مستوى الوحدة الشمسية وأنظمة تخزين. وتُدرج نسخة من شهادة CSA Group مؤرخة في 15 يوليو 2026 محولها الدقيق HiFlow Pro ضمن UL 3700.**
+- بحسب صفحة التعريف بالشركة وبيانات Hoymiles الصحفية (قُرئ في 23 ديسمبر 2026)، تأسست Hoymiles عام 2012 ومقرها في هانغتشو بالصين، وتتخصص في المحولات على مستوى الوحدة الشمسية وأنظمة التخزين.
+- تذكر Hoymiles أنها أدرجت أسهمها في سوق STAR التابعة لبورصة شنغهاي (رمز السهم 688032) في 20 ديسمبر 2021.
+- تعرض صفحات المنتجات الألمانية لدى Hoymiles (قُرئ في 23 ديسمبر 2026) بطارية الإدخال المباشر HB-1920-AC-SV (1.92 كيلوواط ساعة) إلى جانب المحولات الدقيقة؛ وتذكر Bright Saver، وهي منظمة غير ربحية، أن مجموعات الشرفات لديها تتضمن محولًا دقيقًا من Hoymiles.
+- قرأت PromptQuorum نسخة من الشهادة 80310016 الصادرة عن CSA Group (صدرت في 15 يوليو 2026 وتستضيفها Bright Saver)، وهي تُدرج طرازات HiFlow Pro من HMS-360-1WM-LV إلى HMS-500-1WM-LV ضمن UL 3700 Outline of Investigation؛ ولم تفتح PromptQuorum سجل الاعتماد الخاص بـ CSA نفسها.
+- ذكرت Hoymiles في 16 ديسمبر 2026 أن اعتماد UL 3700 على مستوى النظام اجتيز في 22 أكتوبر 2026؛ وأفادت pv magazine USA في 17 ديسمبر 2026 بأن شهادة CSA تسمّي مكونات محددة، ولم ترَ PromptQuorum تلك الشهادة.
+- بحسب ورقة البيانات الأمريكية لدى Hoymiles، يعمل HiFlow Pro LV مع تطبيق S-Miles Home عبر Wi-Fi وبلوتوث ويستوفي ETSI EN 303 645؛ ولم تختبر PromptQuorum البيانات التي يرسلها التطبيق أو السحابة.
+- بحسب صفحة التعريف بشركة Hoymiles (قُرئ في 23 ديسمبر 2026)، فإن Hoymiles مزوّد حلول طاقة نظيفة متخصص في المحولات على مستوى الوحدة الشمسية وأنظمة التخزين للاستخدام السكني والتجاري والصناعي وعلى نطاق المرافق، ويذكر الجدول الزمني للشركة التأسيس عام 2012. ويصف بيان صحفي من Hoymiles شركة مقرها هانغتشو أصد
+- بحسب Hoymiles (قُرئ في 23 ديسمبر 2026)، هي شركة مقرها هانغتشو تصنّع محولات على مستوى الوحدة الشمسية وأنظمة تخزين، تأسست عام 2012 ومدرجة في سوق STAR بشنغهاي منذ 20 ديسمبر 2021.
+- تصنع Hoymiles محولات دقيقة وبطاريات منزلية؛ وتذكر صفحاتها وبيان صحفي سنة التأسيس والمدينة وتاريخ الإدراج. لم تختبر PromptQuorum منتجاتها.
+- الجدول الزمني لشركة Hoymiles
+- التواريخ أدناه مأخوذة من صفحات Hoymiles وبياناتها الصحفية ونسخة من شهادة CSA Group والصحافة المتخصصة، وكلها قُرئت في 23 ديسمبر 2026.
+- 2012: تأسيس Hoymiles (الجدول الزمني للشركة لدى Hoymiles).
+- 20 ديسمبر 2021: بدء التداول في سوق STAR التابعة لبورصة شنغهاي (بيان Hoymiles الصحفي).
+- 2023: أول منتج للطاقة الشمسية على الشرفات والتخزين، بحسب بيان Hoymiles الصحفي في 30 أكتوبر 2026.
+- 3 أبريل 2026: أعلنت Hoymiles عن المحولين الدقيقين HiFlow وHiFlow Pro لأوروبا (بيان صحفي بالألمانية على PR Newswire)؛ ويذكر البيان أن خط الإدخال المباشر أُطلق في نهاية 2025.
+- 15 يوليو 2026: صدور HiFlow Pro في الولايات المتحدة (Hoymiles)؛ وتحمل نسخة شهادة CSA Group تاريخ الإصدار نفسه.
+- 15 أكتوبر 2026: تدرج مجلة TIME جهاز HiFlow Pro ضمن أفضل اختراعات 2026، بحسب بيان Hoymiles الصحفي في 30 أكتوبر.
+- 16 ديسمبر 2026: تعلن Hoymiles عن اعتماد UL 3700 على مستوى النظام، وتقول إنه اجتيز في 22 أكتوبر 2026.
+- المحولات الدقيقة من Hoymiles وقدراتها المقننة
+- تذكر صفحات منتجات Hoymiles (ورقة البيانات الأمريكية REV1.1 وصفحات المنتجات الألمانية، قُرئ في 23 ديسمبر 2026) القدرات المقننة أدناه. لم تختبر PromptQuorum هذه القيم.
+- بحسب ورقة البيانات، يبلغ الكفاءة القصوى لـ HiFlow Pro LV نسبة 95.5%، وكفاءة MPPT الاسمية 99.8%، وجهد البدء 22 فولت، وغلافه NEMA 6 / IP67، ونطاق التشغيل من -40 إلى +65 °م؛ وتذكر Hoymiles أنه يمكن تشغيل حتى أربع وحدات على التوازي، وحدة لكل مقبس، بإجمالي يصل إلى 1,200 واط.
+- 360 / 391 / 420 / 450 / 500
+- أمريكا الشمالية، 120 فولت
+- HMS-700 إلى HMS-1000-2T-NA
+- الولايات المتحدة، 240 / 208 فولت
+- HiFlow Pro 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- أوروبا، 230 فولت، Wi-Fi وبلوتوث
+- HMS-600W إلى HMS-1000W-2T
+- 600 / 700 / 800 / 900 / 1,000
+- أوروبا، 230 فولت، Wi-Fi مدمج
+- HiFlow Pro 1.6-2 kW (4WB)
+- أوروبا، 230 فولت، Wi-Fi وبلوتوث
+- تعرض صفحات المنتجات الألمانية لدى Hoymiles (قُرئ في 23 ديسمبر 2026) بطارية الإدخال المباشر HB-1920-AC-SV: سعة 1.92 كيلوواط ساعة، وخلايا LiFePO4، و6,000 دورة على الأقل، وقدرة مقننة 800 VA، وقابس Schuko. وتذكر صفحتا HiBattery 4020 AC وHiBattery 4020 X وحدات بسعة 4.02 كيلوواط ساعة بخلايا LFP، و8,000 دو
+- UL 3700 هو Outline of Investigation الخاص بمعدات وأنظمة الطاقة الشمسية التفاعلية بالإدخال المباشر (PIPV). تذكر Electrek (20 يوليو 2026) أنه نُشر في ديسمبر 2025؛ وتشير نسخة الشهادة أدناه إلى Issue Number 1 المؤرخ في 11 ديسمبر 2025.
+- قرأت PromptQuorum نسخة من شهادة المطابقة 80310016 الصادرة عن CSA Group (Master Contract 261002)، التي صدرت في 15 يوليو 2026 إلى Hoymiles Power Electronics Inc. وتستضيفها المنظمة غير الربحية Bright Saver. وهي تُدرج طرازات المحولات المتصلة بالشبكة من نوع PIPV وهي HMS-360-1WM-LV وHMS-391-1WM-LV وHMS-42
+- تذكر ورقة البيانات الأمريكية لـ HiFlow Pro LV (REV1.1) الامتثال لـ UL 1741 وUL 3700 وIEEE 1547. وبالنسبة إلى عائلة HMS-700/800/900/1000-2T-NA، تذكر صفحة Hoymiles الأمريكية الامتثال لـ UL 1741 وIEEE 1547 وUL 1741 SB على مستوى العائلة. لم تراجع PromptQuorum سجلات جهات الاعتماد بشأن ذلك.
+- في بيان مؤرخ في 16 ديسمبر 2026 (البيانات الصحفية في pv magazine USA) تقول Hoymiles إنها أول شركة تحصل في الولايات المتحدة على اعتماد UL 3700 على مستوى النظام لنظام كهروضوئي بالإدخال المباشر؛ ويضم النظام، الذي تقول Hoymiles إنه اجتاز الاعتماد في 22 أكتوبر 2026، وحدة كهروضوئية وسلك ربط للتيار المتردد 
+- وتفيد pv magazine USA أيضًا بأن APsystems وMango Power حصلتا على اعتمادات UL 3700 لمحولاتهما الدقيقة، لذا فإن كلمة «أول» في بيانات Hoymiles هي ادعاء من Hoymiles نفسها. وتذكر Bright Saver أن محول Hoymiles لديها حصل في يوليو 2026 على اعتماد UL 3700 لمجموعة فرعية، وأن ذلك ليس اعتمادًا للنظام الكامل (ال
+- تختلف قواعد التوصيل بالشبكة والتسجيل والاعتماد بحسب البلد والولاية وشركة الكهرباء؛ وهذه النبذة ليست استشارة قانونية أو كهربائية. استشر شركة الكهرباء لديك أو كهربائيًا مؤهلًا.
+- التطبيقات والسحابة والبيانات المحلية
+- تذكر ورقة بيانات HiFlow Pro LV (REV1.1، قُرئ في 23 ديسمبر 2026) شبكة Wi-Fi بتردد 2.4 جيجاهرتز مع بلوتوث وتطبيق S-Miles Home، وتقول إن المنتج يستوفي معيار الأمن السيبراني ETSI EN 303 645. وتقول صفحة Hoymiles الأمريكية إنه مع التخزين والمعالجة المحليين للبيانات يبقى النظام سريع الاستجابة وتظل معلومات 
+- بالنسبة إلى أنظمة HM وHMS الأقدم، تقول صفحة DTU-Pro لدى Hoymiles إن البوابة تجمع بيانات المحولات الدقيقة عبر اتصال لاسلكي بتردد 2.4 جيجاهرتز وترسلها إلى S-Miles Cloud عبر Ethernet أو Wi-Fi أو GPRS أو 4G، وإنها تدعم RS485 وEthernet للأجهزة الطرفية. ولا تذكر الصفحة Modbus TCP.
+- توجد مشاريع من جهات خارجية. OpenDTU برنامج مفتوح المصدر لمحولات Hoymiles (GPL-2.0؛ أحدث إصدار v26.11.11 في 11 نوفمبر 2026 بحسب GitHub)؛ وتصفه وثائقه بأنه بديل لأجهزة DTU من Hoymiles التي تتزامن مع سحابة S-Miles، وتقول إن المحولات ذات Wi-Fi المدمج، التي يدل عليها حرف W في الاسم مثل HMS-xxxW، غير مدعو
+- يقدم موقع Hoymiles مواقع إقليمية لأوروبا (المملكة المتحدة وألمانيا وفرنسا وبولندا وهولندا) وأمريكا الشمالية (الولايات المتحدة وكندا) وآسيا والمحيط الهادئ (الصين والهند وتايلاند وأستراليا وفيتنام) وأمريكا اللاتينية (المكسيك والبرازيل)؛ ولم تجد PromptQuorum في تلك القائمة موقعًا لليابان أو كوريا الجنو
+- لا تذكر صفحات Hoymiles الأمريكية أي سعر. تعرض CSE Solar USA الطراز HMS-800-2T-NA بسعر 261.00 دولارًا، متوفر في المخزون (صفحة قُرئ في 23 ديسمبر 2026). وتعرض Bright Saver، وهي منظمة غير ربحية، مجموعات شرفات بمحول دقيق من Hoymiles بجهد 120 فولت: 299 دولارًا (180 واط) أو 432 دولارًا (360 واط) للأعضاء ال
+- يقول دليل مستخدم HiFlow Pro LV إن شروط الضمان الحالية موجودة على [hoymiles.com](https://www.hoymiles.com/)؛ ولم تتمكن PromptQuorum من قراءة نص الضمان في صفحة الضمان لدى Hoymiles في 23 ديسمبر 2026. وتذكر Bright Saver ضمانًا لمدة 12 عامًا لـ HiFlow Pro LV في مجموعتها، ويذكر البائع الألماني TEPTO ضمانً
+- موقع Hoymiles في سلسلة الطاقة الشمسية للشرفات
+- تصف صفحات Hoymiles محولات وبوابات وملحقات وتخزينًا. أما المجموعات الكاملة التي تتضمن أجهزة Hoymiles فيبيعها شركاء: تذكر Bright Saver أن مجموعتيها بقدرة 180 واط و360 واط تتضمنان محولًا دقيقًا من Hoymiles، ويقول بيان Hoymiles الصحفي في 16 ديسمبر 2026 إنها ستواصل العمل مع الموزعين وتجار التجزئة ومنصات 
+- بحسب صفحة التعريف بشركة Hoymiles (قُرئ في 23 ديسمبر 2026)، فإن Hoymiles مزوّد حلول طاقة نظيفة متخصص في المحولات على مستوى الوحدة الشمسية وأنظمة التخزين، تأسس عام 2012 ومقره في هانغتشو بالصين. وتشمل منتجاتها للطاقة الشمسية على الشرفات محولات دقيقة وبطاريات بالإدخال المباشر. لم تختبر PromptQuorum أيًّ
+- هل Hoymiles مدرجة في البورصة؟
+- بحسب بيان صحفي من Hoymiles نفسها (قُرئ في 23 ديسمبر 2026)، بدأت Hoymiles التداول في سوق STAR التابعة لبورصة شنغهاي في 20 ديسمبر 2021 تحت رمز السهم 688032. لم تقرأ PromptQuorum قائمة بالمساهمين ولا تقول شيئًا عمّن يملك الأسهم.
+- هل تصنع Hoymiles محولات دقيقة فقط؟
+- لا، بحسب صفحات Hoymiles التي قُرئت في 23 ديسمبر 2026. فصفحة التعريف بالشركة تذكر المحولات على مستوى الوحدة الشمسية وأنظمة التخزين، وتعرض صفحات المنتجات الألمانية بطاريات بالإدخال المباشر مثل HB-1920-AC-SV (1.92 كيلوواط ساعة) وسلسلة HiBattery 4020 (4.02 كيلوواط ساعة) إلى جانب المحولات الدقيقة والبواب
+- ما المحولات الدقيقة من Hoymiles المخصصة للطاقة الشمسية على الشرفات؟
+- تعرض صفحات Hoymiles الطراز HiFlow Pro LV (من 360 إلى 500 VA، 120 فولت، أمريكا الشمالية)، ولأوروبا وحدات HiFlow Pro من 300 إلى 500 VA ومن 1,600 إلى 2,000 VA إضافة إلى وحدات HMS-W من 600 إلى 1,000 VA بجهد 230 فولت (قُرئ في 23 ديسمبر 2026). لم تختبر PromptQuorum هذه القيم.
+- هل لدى Hoymiles اعتماد UL 3700؟
+- تُدرج نسخة شهادة من CSA Group قرأتها PromptQuorum (الشهادة 80310016، صدرت في 15 يوليو 2026) طرازات HiFlow Pro من HMS-360-1WM-LV إلى HMS-500-1WM-LV ضمن UL 3700، Issue 1، ويشير بيان Hoymiles الصحفي في 16 ديسمبر 2026 إلى ذلك الاعتماد. لم تفتح PromptQuorum سجل CSA؛ فالنسخة إدراج على مستوى المحول الدقيق،
+- ماذا يغطي ادعاء Hoymiles بشأن UL 3700 على مستوى النظام؟
+- بحسب بيان Hoymiles الصحفي في 16 ديسمبر 2026، اجتاز نظام يضم وحدة كهروضوئية وسلك تيار متردد وموصلًا خاصًا وGFCI ثنائي الاتجاه ووظيفة BCOC الاعتماد في 22 أكتوبر 2026. وتقول pv magazine USA إن شهادة CSA تسمّي مكونات محددة وإن بعض التركيبات تتطلب أعمالًا داخل اللوحة الرئيسية. لم ترَ PromptQuorum تلك الش
+- أين يمكن العثور على منتجات Hoymiles وتجار الجملة والشركاء؟
+- بحسب بيان Hoymiles الصحفي في 16 ديسمبر 2026، تعمل الشركة مع الموزعين وتجار التجزئة ومنصات التجارة الإلكترونية ومكاملي المجموعات الكاملة؛ وتصف صفحة نظرة عامة على الشركاء (قُرئ في 23 ديسمبر 2026) برنامج شركاء يتضمن تدريبًا وحوافز وتذكر شراكات مع Amara NZero وSolipac وVDH Solar. لم تقرأ PromptQuorum قا
+- هل تعمل المحولات الدقيقة من Hoymiles دون السحابة؟
+- المسار الافتراضي لدى Hoymiles هو تطبيق S-Miles والسحابة. وبحسب وثائق OpenDTU (قُرئ في 23 ديسمبر 2026)، فإن OpenDTU بديل مفتوح المصدر لأجهزة DTU من Hoymiles، لكنه لا يدعم المحولات ذات Wi-Fi المدمج مثل HMS-xxxW. لم تختبر PromptQuorum أي إعداد للتحكم المحلي.
+- ما الضمان الذي تقدمه Hoymiles؟
+- يحيل دليل HiFlow Pro LV إلى شروط الضمان على [hoymiles.com](https://www.hoymiles.com/)، وهي شروط لم تتمكن PromptQuorum من قراءتها في 23 ديسمبر 2026. وتذكر Bright Saver 12 عامًا لـ HiFlow Pro LV في مجموعتها، ويذكر TEPTO ضمانًا قياسيًا لمدة 12 عامًا لكثير من المحولات الدقيقة من Hoymiles، قابلًا للتمديد
+- كم تكلف منتجات Hoymiles للشرفات؟
+- لا تذكر صفحات Hoymiles الأمريكية أي سعر. تعرض CSE Solar USA الطراز HMS-800-2T-NA بسعر 261.00 دولارًا، وتعرض Bright Saver مجموعات بمحول دقيق من Hoymiles بدءًا من 299 دولارًا للأعضاء (إضافة إلى 29 دولارًا سنويًا) أو 399 دولارًا لغير الأعضاء (قُرئ في 23 ديسمبر 2026). وقد تختلف الأسعار في بلدك.
+- https://www.hoymiles.com/about-us.html
+- Hoymiles: من نحن (بالإنجليزية)
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles: بيان بدء التداول في سوق STAR (بالإنجليزية)
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles الولايات المتحدة: بيان HiFlow Pro، يوليو 2026 (بالإنجليزية)
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles الولايات المتحدة: بيان HiFlow Pro وTIME، أكتوبر 2026 (بالإنجليزية)
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles الولايات المتحدة: صفحة HiFlow Pro (بالإنجليزية)
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles الولايات المتحدة: ورقة بيانات HiFlow Pro LV REV1.1 (PDF، بالإنجليزية)
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles الولايات المتحدة: دليل مستخدم HiFlow Pro LV REV1.1 (PDF، بالإنجليزية)
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles الولايات المتحدة: HMS-700/800/900/1000-2T-NA (بالإنجليزية)
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- Hoymiles الولايات المتحدة: DTU-Pro (بالإنجليزية)
+- https://www.hoymiles.com/us/diy-solutions.html
+- Hoymiles الولايات المتحدة: الحلول الذاتية (بالإنجليزية)
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles الولايات المتحدة: سياسة الخصوصية (بالإنجليزية)
+- https://www.hoymiles.com/de/products.html
+- Hoymiles ألمانيا: نظرة عامة على المنتجات (بالألمانية)
+- https://www.hoymiles.com/overview-partners.html
+- Hoymiles: نظرة عامة على الشركاء (بالإنجليزية)
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles ألمانيا: HB-1920-AC-SV (بالألمانية)
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles: HiFlow وHiFlow Pro لأوروبا، PR Newswire، 3 أبريل 2026 (بالألمانية)
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- شهادة CSA Group رقم 80310016، نسخة تستضيفها Bright Saver (PDF، بالإنجليزية)
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA: UL 3700 على مستوى النظام لدى Hoymiles، 17 ديسمبر 2026 (بالإنجليزية)
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- البيانات الصحفية في pv magazine USA: بيان Hoymiles، 16 ديسمبر 2026 (بالإنجليزية)
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles HiFlow Pro، 20 يوليو 2026 (بالإنجليزية)
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver: مجموعات الطاقة الشمسية للشرفات (بالإنجليزية)
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA: Hoymiles (بالإنجليزية)
+- https://www.tepto.de/Marken/Hoymiles/
+- TEPTO: Hoymiles (بالألمانية)
+- https://www.opendtu.solar/
+- وثائق OpenDTU (بالإنجليزية)
+- https://github.com/tbnobody/OpenDTU
+- OpenDTU على GitHub (بالإنجليزية)
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub: buchulator/hoymiles-dtu-pro-addon (بالإنجليزية)
+- Hoymiles: 마이크로인버터와 저장장치 기업 소개
+- Hoymiles 기업 소개: 마이크로인버터와 저장장치
+- 베란다 태양광용 Hoymiles 기업 소개입니다. 설립, STAR 시장 상장, 마이크로인버터와 저장장치 제품군을 2026년 12월 23일에 읽은 출처로 정리했습니다.
+- 구매 비교가 아니라 기업과 제조사로서의 Hoymiles를 조사하는 독자
+- 2026년 12월 23일에 읽은 Hoymiles 자체 페이지에 따르면, 이 회사는 2012년에 설립되었으며 모듈 단위 인버터와 저장 시스템을 전문으로 합니다. 이 글은 Hoymiles, CSA Group 인증서 사본, 업계 매체가 베란다 태양광 제품과 UL 3700 상태에 대해 말하는 내용을 정리합니다. PromptQuorum은 Hoymiles 제품을 테스트하지 않았습니다.
+- **Hoymiles 공식 페이지(2026년 12월 23일에 읽음)에 따르면 이 회사는 2012년에 설립되었고 항저우에 본사를 두고 있으며, 모듈 단위 인버터와 저장 시스템을 판매합니다. 2026년 7월 15일자 CSA Group 인증서 사본은 마이크로인버터 HiFlow Pro를 UL 3700 대상으로 기재하고 있습니다.**
+- 2026년 12월 23일에 읽은 Hoymiles 회사 소개 페이지와 보도자료에 따르면, Hoymiles는 2012년에 설립되었고 중국 항저우에 본사를 두고 있으며 모듈 단위 인버터와 저장 시스템을 전문으로 합니다.
+- Hoymiles는 2021년 12월 20일 상하이 증권거래소 STAR 시장(종목 코드 688032)에 상장했다고 밝힙니다.
+- 2026년 12월 23일에 읽은 Hoymiles 독일어 제품 페이지에는 마이크로인버터와 함께 플러그인 배터리 HB-1920-AC-SV(1.92 kWh)가 올라 있습니다. 비영리 단체 Bright Saver는 자사 베란다 키트에 Hoymiles 마이크로인버터가 들어 있다고 밝힙니다.
+- PromptQuorum은 CSA Group 인증서 80310016의 사본(2026년 7월 15일 발급, Bright Saver 게시)을 읽었습니다. 이 사본은 HiFlow Pro 모델 HMS-360-1WM-LV부터 HMS-500-1WM-LV까지를 UL 3700 Outline of Investigation 대상으로 기재합니다. PromptQuorum은 CSA 자체의 인증 기록은 열어 보지 않았습니다.
+- Hoymiles는 2026년 12월 16일에 시스템 단위 UL 3700 인증을 2026년 10월 22일에 통과했다고 밝혔습니다. pv magazine USA는 2026년 12월 17일에 CSA 인증서가 특정 부품을 명시한다고 보도했으며, PromptQuorum은 그 인증서를 보지 못했습니다.
+- Hoymiles의 미국용 데이터시트에 따르면 HiFlow Pro LV는 Wi-Fi와 블루투스로 S-Miles Home 앱과 연동되고 ETSI EN 303 645를 충족합니다. 앱이나 클라우드가 어떤 데이터를 보내는지는 PromptQuorum이 테스트하지 않았습니다.
+- 2026년 12월 23일에 읽은 Hoymiles 회사 소개 페이지에 따르면, Hoymiles는 주거, 상업, 산업, 유틸리티 규모를 위한 모듈 단위 인버터와 저장 시스템을 전문으로 하는 청정에너지 솔루션 기업이며, 회사 연혁에는 2012년 설립이 기재되어 있습니다. Hoymiles 보도자료는 항저우에 본사를 둔 이 회사가 주식 1,000만 주를 557.8위안에 발행해 2021년 12월 20일 상하이 증권거래소 STAR 시장(종목 코드 688032)에 상장했다고 설명합니다. PromptQuorum이 읽은 CSA Group 인증서 사본
+- Hoymiles(2026년 12월 23일에 읽음)에 따르면, 이 회사는 항저우에 본사를 둔 모듈 단위 인버터와 저장 시스템 제조사로, 2012년에 설립되어 2021년 12월 20일부터 상하이 STAR 시장에 상장되어 있습니다.
+- Hoymiles는 마이크로인버터와 가정용 배터리를 만듭니다. 설립 연도, 도시, 상장일은 회사 페이지와 보도자료에 나와 있습니다. PromptQuorum은 제품을 테스트하지 않았습니다.
+- 아래 날짜는 Hoymiles의 자체 페이지와 보도자료, CSA Group 인증서 사본, 업계 매체에서 가져왔으며 모두 2026년 12월 23일에 읽었습니다.
+- 2012년: Hoymiles 설립(Hoymiles 회사 연혁).
+- 2021년 12월 20일: 상하이 증권거래소 STAR 시장 상장(Hoymiles 보도자료).
+- 2023년: 첫 베란다 태양광 및 저장 제품(2026년 10월 30일자 Hoymiles 보도자료 기준).
+- 2026년 4월 3일: Hoymiles가 유럽용 마이크로인버터 HiFlow와 HiFlow Pro를 발표(PR Newswire의 독일어 보도자료). 보도자료는 플러그인 제품군이 2025년 말에 출시되었다고 밝힙니다.
+- 2026년 7월 15일: HiFlow Pro가 미국에서 출시됨(Hoymiles). CSA Group 인증서 사본도 같은 발급일입니다.
+- 2026년 10월 15일: TIME이 HiFlow Pro를 2026년 최고의 발명품 중 하나로 선정(10월 30일자 Hoymiles 보도자료 기준).
+- 2026년 12월 16일: Hoymiles가 2026년 10월 22일에 통과했다고 밝힌 시스템 단위 UL 3700 인증을 발표.
+- Hoymiles 제품 페이지(미국용 데이터시트 REV1.1과 독일어 제품 페이지, 2026년 12월 23일에 읽음)에는 아래 정격 출력이 나와 있습니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- 데이터시트에 따르면 HiFlow Pro LV의 최대 효율은 95.5%, 공칭 MPPT 효율은 99.8%, 시동 전압은 22 V이며, 케이스는 NEMA 6 / IP67, 동작 온도 범위는 -40~+65 °C입니다. Hoymiles는 콘센트마다 한 대씩 최대 네 대를 병렬로 연결해 합계 최대 1,200 W까지 쓸 수 있다고 밝힙니다.
+- 360 / 391 / 420 / 450 / 500
+- HiFlow Pro 300-500 W (1WB)
+- 300 / 350 / 400 / 450 / 500
+- 600 / 700 / 800 / 900 / 1,000
+- HiFlow Pro 1.6-2 kW (4WB)
+- 2026년 12월 23일에 읽은 Hoymiles 독일어 제품 페이지에는 플러그인 배터리 HB-1920-AC-SV가 올라 있습니다. 용량 1.92 kWh, LiFePO4 셀, 6,000사이클 이상, 정격 출력 800 VA, 슈코(Schuko) 플러그입니다. HiBattery 4020 AC와 4020 X 페이지에는 용량 4.02 kWh, LFP 셀, 건강 상태 70%에서 8,000사이클 이상, 정격 출력 800 W 또는 2,500 W 변형이 기재되어 있습니다. Hoymiles의 DIY 솔루션 미국 페이지는 저장 시스템 MS-A2를 소개
+- UL 3700은 상호작용형 플러그인 PV(PIPV) 장비 및 시스템을 위한 Outline of Investigation입니다. Electrek(2026년 7월 20일)은 2025년 12월에 발표되었다고 전하며, 아래 인증서 사본에는 2025년 12월 11일자 Issue Number 1이 기재되어 있습니다.
+- PromptQuorum은 2026년 7월 15일 Hoymiles Power Electronics Inc.에 발급되었고 비영리 단체 Bright Saver가 게시한 CSA Group 적합성 인증서 80310016(Master Contract 261002)의 사본을 읽었습니다. 계통 연계형 PIPV 인버터 모델 HMS-360-1WM-LV, HMS-391-1WM-LV, HMS-420-1WM-LV, HMS-450-1WM-LV, HMS-500-1WM-LV가 UL 3700 대상으로 기재되어 있습니다. 수용 조건에는 기재된 모델이 배터리 입력이
+- HiFlow Pro LV의 미국용 데이터시트(REV1.1)에는 UL 1741, UL 3700, IEEE 1547 적합이 기재되어 있습니다. HMS-700/800/900/1000-2T-NA 제품군에 대해서는 Hoymiles 미국 페이지가 제품군 단위로 UL 1741, IEEE 1547, UL 1741 SB 적합을 밝힙니다. PromptQuorum은 이에 대한 인증 기관의 등재 정보를 열어 보지 않았습니다.
+- 2026년 12월 16일자 보도자료(pv magazine USA 보도자료 코너)에서 Hoymiles는 미국에서 플러그인 PV 시스템으로는 처음으로 시스템 단위 UL 3700 인증을 받았다고 밝힙니다. Hoymiles에 따르면 2026년 10월 22일에 통과한 이 시스템은 PV 모듈, AC 연결 코드, 전용 커넥터, A등급 양방향 GFCI, 분기 회로 과전류 보호(BCOC) 기능을 포함합니다. pv magazine USA(2026년 12월 17일)는 CSA 인증서가 360~500 W HiFlow Pro 모델과 Sungold의 200 
+- pv magazine USA는 APsystems와 Mango Power도 마이크로인버터로 UL 3700 인증을 받았다고 보도하므로, Hoymiles 보도자료의 \'최초\'라는 표현은 Hoymiles 자신의 주장입니다. Bright Saver는 자사의 Hoymiles 인버터가 2026년 7월에 UL 3700 하위 조립품 인증을 받았으며 이는 시스템 전체 인증이 아니라고 밝힙니다(Bright Saver FAQ, 2026년 12월 23일에 읽음).
+- 계통 연결, 등록, 인증 규정은 국가, 주, 전력 회사마다 다릅니다. 이 글은 법률이나 전기 관련 조언이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 문의하십시오.
+- HiFlow Pro LV 데이터시트(REV1.1, 2026년 12월 23일에 읽음)에는 2.4 GHz Wi-Fi와 블루투스, S-Miles Home 앱이 기재되어 있고 제품이 사이버 보안 표준 ETSI EN 303 645를 충족한다고 적혀 있습니다. Hoymiles 미국 페이지는 로컬 데이터 저장과 처리 덕분에 시스템이 응답성을 유지하고 소유자의 정보는 소유자의 통제 아래 남는다고 밝힙니다. 이는 Hoymiles의 설명이며, 앱이나 클라우드가 무엇을 보내는지는 PromptQuorum이 테스트하지 않았습니다. Hoymiles 웹사이트
+- 구형 HM 및 HMS 시스템에 대해 Hoymiles DTU-Pro 페이지는 게이트웨이가 2.4 GHz 무선으로 마이크로인버터의 데이터를 수집해 이더넷, Wi-Fi, GPRS 또는 4G를 통해 S-Miles Cloud로 보내며, 주변기기용 RS485와 이더넷을 지원한다고 밝힙니다. 이 페이지는 Modbus TCP를 언급하지 않습니다.
+- 서드파티 프로젝트도 있습니다. OpenDTU는 Hoymiles 인버터용 오픈소스 소프트웨어입니다(GPL-2.0, GitHub 기준 최신 버전은 2026년 11월 11일의 v26.11.11). 문서는 S-Miles 클라우드와 동기화하는 Hoymiles DTU의 대안이라고 설명하며, 이름에 W가 붙은 Wi-Fi 내장 인버터(HMS-xxxW 등)는 지원하지 않는다고 밝힙니다. GitHub 프로젝트 buchulator/hoymiles-dtu-pro-addon은 Hoymiles DTU Pro를 Modbus로 읽어 MQTT로 게시한다고 스스로
+- Hoymiles 웹사이트에는 유럽(영국, 독일, 프랑스, 폴란드, 네덜란드), 북미(미국, 캐나다), 아시아 태평양(중국, 인도, 태국, 호주, 베트남), 중남미(멕시코, 브라질)의 지역 사이트가 있습니다. PromptQuorum은 2026년 12월 23일 기준 그 목록에서 일본이나 한국 사이트를 찾지 못했습니다. 이 목록이 보여 주는 것은 사이트이며, 어디에서 무엇을 판매하는지는 아닙니다. HiFlow Pro LV 데이터시트에는 \'Region: North America\'라고 적혀 있고, 2026년 4월 3일자 Hoymiles 
+- Hoymiles 미국 페이지에는 가격이 없습니다. CSE Solar USA는 HMS-800-2T-NA를 $261.00, 재고 있음으로 표시합니다(페이지를 2026년 12월 23일에 읽음). 비영리 단체 Bright Saver는 Hoymiles 120 V 마이크로인버터가 들어간 베란다 키트를 회원(연회비 $29)은 $299(180 W) 또는 $432(360 W), 비회원은 $399 또는 $599로 표시합니다(페이지를 2026년 12월 23일에 읽음). 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니
+- HiFlow Pro LV 사용자 설명서는 현행 보증 조건이 [hoymiles.com](https://www.hoymiles.com/)에 있다고 안내하지만, PromptQuorum은 2026년 12월 23일에 Hoymiles 보증 페이지에서 보증 내용을 읽지 못했습니다. Bright Saver는 키트에 포함된 HiFlow Pro LV에 12년 보증이 있다고 밝히고, 독일 판매점 TEPTO는 많은 Hoymiles 마이크로인버터에 표준 12년 보증이 있으며 해당 모델은 최대 25년까지 연장할 수 있다고 밝힙니다(모두 2026년 12월 2
+- 베란다 태양광 공급망에서 Hoymiles의 위치
+- Hoymiles 페이지는 인버터, 게이트웨이, 액세서리, 저장장치를 소개합니다. Hoymiles 하드웨어가 들어간 완성 키트는 파트너가 판매합니다. Bright Saver는 자사의 180 W와 360 W 키트에 Hoymiles 마이크로인버터가 들어 있다고 밝히며, 2026년 12월 16일자 Hoymiles 보도자료는 앞으로도 유통업체, 소매업체, 전자상거래 플랫폼, 완성 키트 통합업체와 협력하겠다고 밝힙니다. 2026년 4월 3일자 Hoymiles 보도자료는 자사 마이크로인버터가 2022년에 이미 베란다 태양광에 쓰였다고 밝힙니다.
+- 2026년 12월 23일에 읽은 Hoymiles 회사 소개 페이지에 따르면, Hoymiles는 모듈 단위 인버터와 저장 시스템을 전문으로 하는 청정에너지 솔루션 기업으로, 2012년에 설립되었고 중국 항저우에 본사를 두고 있습니다. 베란다 태양광 제품에는 마이크로인버터와 플러그인 배터리가 있습니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- Hoymiles 자체 보도자료(2026년 12월 23일에 읽음)에 따르면, Hoymiles는 2021년 12월 20일 종목 코드 688032로 상하이 증권거래소 STAR 시장에 상장했습니다. PromptQuorum은 주주 명부를 읽지 않았으며 누가 주식을 보유하는지에 대해 아무 말도 하지 않습니다.
+- 아닙니다. 2026년 12월 23일에 읽은 Hoymiles 페이지에 따르면 회사 소개 페이지에는 모듈 단위 인버터와 저장 시스템이 나와 있고, 독일어 제품 페이지에는 마이크로인버터와 게이트웨이와 함께 HB-1920-AC-SV(1.92 kWh), HiBattery 4020 시리즈(4.02 kWh) 같은 플러그인 배터리가 올라 있습니다.
+- 베란다 태양광용 Hoymiles 마이크로인버터에는 어떤 것이 있습니까?
+- Hoymiles 페이지(2026년 12월 23일에 읽음)에는 HiFlow Pro LV(360~500 VA, 120 V, 북미)와, 유럽용으로 300~500 VA 및 1,600~2,000 VA의 HiFlow Pro, 230 V에서 600~1,000 VA의 HMS-W가 나와 있습니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- Hoymiles는 UL 3700 인증을 받았습니까?
+- PromptQuorum이 읽은 CSA Group 인증서 사본(인증서 80310016, 2026년 7월 15일 발급)은 HiFlow Pro 모델 HMS-360-1WM-LV부터 HMS-500-1WM-LV까지를 UL 3700 Issue 1 대상으로 기재하며, 2026년 12월 16일자 Hoymiles 보도자료도 이 인증을 언급합니다. PromptQuorum은 CSA의 기록을 열어 보지 않았습니다. 이 사본은 마이크로인버터 단위의 등재이며, 조건에는 완성된 시스템을 평가해야 한다고 적혀 있습니다.
+- Hoymiles의 시스템 단위 UL 3700 주장은 무엇을 포함합니까?
+- 2026년 12월 16일자 Hoymiles 보도자료에 따르면, PV 모듈, AC 코드, 전용 커넥터, 양방향 GFCI, BCOC 기능을 갖춘 시스템이 2026년 10월 22일에 통과했습니다. pv magazine USA는 CSA 인증서가 특정 부품을 명시하며 일부 설치에는 주 분전반 내부 작업이 필요하다고 전합니다. PromptQuorum은 그 인증서를 보지 못했습니다.
+- Hoymiles 제품, 도매업체, 파트너는 어디에서 찾을 수 있습니까?
+- 2026년 12월 16일자 Hoymiles 보도자료에 따르면 이 회사는 유통업체, 소매업체, 전자상거래 플랫폼, 완성 키트 통합업체와 협력합니다. 파트너 개요 페이지(2026년 12월 23일에 읽음)는 교육과 인센티브가 포함된 파트너 프로그램을 설명하며 Amara NZero, Solipac, VDH Solar와의 제휴를 언급합니다. PromptQuorum은 도매업체 목록을 읽지 않았습니다. 미국에서는 Bright Saver와 CSE Solar USA가, 독일에서는 판매점 TEPTO도 Hoymiles 제품을 취급합니다(2026년 12
+- Hoymiles 마이크로인버터는 클라우드 없이 쓸 수 있습니까?
+- Hoymiles의 기본 경로는 S-Miles 앱과 클라우드입니다. OpenDTU 문서(2026년 12월 23일에 읽음)에 따르면 OpenDTU는 Hoymiles DTU의 오픈소스 대안이지만 HMS-xxxW처럼 Wi-Fi가 내장된 인버터는 지원하지 않습니다. PromptQuorum은 로컬 제어 구성을 테스트하지 않았습니다.
+- HiFlow Pro LV 설명서는 [hoymiles.com](https://www.hoymiles.com/)의 보증 조건을 안내하지만 PromptQuorum은 2026년 12월 23일에 이를 읽지 못했습니다. Bright Saver는 키트에 포함된 HiFlow Pro LV에 12년을, TEPTO는 많은 Hoymiles 마이크로인버터에 표준 12년 보증이 있으며 해당 모델은 25년까지 연장할 수 있다고 밝힙니다.
+- Hoymiles 베란다 제품은 가격이 얼마입니까?
+- Hoymiles 미국 페이지에는 가격이 없습니다. CSE Solar USA는 HMS-800-2T-NA를 $261.00으로, Bright Saver는 Hoymiles 마이크로인버터가 들어간 키트를 회원은 $299부터(연회비 $29 별도), 비회원은 $399로 표시합니다(2026년 12월 23일에 읽음). 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- https://www.hoymiles.com/about-us.html
+- https://www.hoymiles.com/company-event/microinverter-manufacturer-hoymiles-debuts-on-shanghai-stock-exchange-star-market.html
+- Hoymiles: STAR 시장 상장 보도자료(영어)
+- https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html
+- Hoymiles 미국: HiFlow Pro 보도자료, 2026년 7월(영어)
+- https://www.hoymiles.com/us/company-event/hoymiles-hiflow-pro-time-best-inventions-2026-plugin-solar.html
+- Hoymiles 미국: HiFlow Pro와 TIME 보도자료, 2026년 10월(영어)
+- https://www.hoymiles.com/us/hiflowpro.html
+- Hoymiles 미국: HiFlow Pro 페이지(영어)
+- https://www.hoymiles.com/uploadfile/1/202607/76ba93c782.pdf
+- Hoymiles 미국: HiFlow Pro LV 데이터시트 REV1.1(PDF, 영어)
+- https://www.hoymiles.com/uploadfile/1/202607/b4a49b26c0.pdf
+- Hoymiles 미국: HiFlow Pro LV 사용자 설명서 REV1.1(PDF, 영어)
+- https://www.hoymiles.com/us/products/hms-700-800-900-1000-2t-na.html
+- Hoymiles 미국: HMS-700/800/900/1000-2T-NA(영어)
+- https://www.hoymiles.com/us/products/dtu-pro.html
+- https://www.hoymiles.com/us/diy-solutions.html
+- https://www.hoymiles.com/us/privacy.html
+- Hoymiles 미국: 개인정보 처리방침(영어)
+- https://www.hoymiles.com/de/products.html
+- https://www.hoymiles.com/overview-partners.html
+- https://www.hoymiles.com/de/products/hb-1920-ac-sv.html
+- Hoymiles 독일: HB-1920-AC-SV(독일어)
+- https://www.prnewswire.com/de/pressemitteilungen/hoymiles-starkt-europaischen-plug-in-solar--und-speichermarkt-mit-hiflow--und-hiflow-pro-mikrowechselrichtern-302733788.html
+- Hoymiles: 유럽용 HiFlow와 HiFlow Pro, PR Newswire, 2026년 4월 3일(독일어)
+- https://www.brightsaver.org/_files/ugd/312bc5_522c0e005d324e42a8fe650871027aab.pdf?index=true
+- CSA Group 인증서 80310016, Bright Saver 게시 사본(PDF, 영어)
+- https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/
+- pv magazine USA: Hoymiles 시스템 단위 UL 3700, 2026년 12월 17일(영어)
+- https://pv-magazine-usa.com/press-releases/hoymiles-achieves-first-ul-3700-system-level-certification-for-plug-in-solar-in-the-us/
+- pv magazine USA 보도자료: Hoymiles 발표, 2026년 12월 16일(영어)
+- https://electrek.co/2026/07/20/us-first-ul-3700-balcony-solar-microinverter-hoymiles/
+- Electrek: Hoymiles HiFlow Pro, 2026년 7월 20일(영어)
+- https://brightsaver.org/balcony-solar-kits
+- Bright Saver: 베란다 태양광 키트(영어)
+- https://csesolarusa.com/shop/brand/hoymiles/
+- CSE Solar USA: Hoymiles(영어)
+- https://www.tepto.de/Marken/Hoymiles/
+- https://www.opendtu.solar/
+- https://github.com/tbnobody/OpenDTU
+- https://github.com/buchulator/hoymiles-dtu-pro-addon
+- GitHub: buchulator/hoymiles-dtu-pro-addon(영어)
