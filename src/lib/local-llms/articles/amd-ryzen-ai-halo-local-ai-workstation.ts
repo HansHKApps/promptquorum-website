@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -54,6 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Key Takeaways', anchor: 'tldr' },
+      { label: 'Price at a Glance', anchor: 'price-glance' },
       { label: 'What the AMD Ryzen AI Halo Is', anchor: 'overview' },
       { label: 'AMD Ryzen AI Halo Specs', anchor: 'specs' },
       { label: 'AMD Ryzen AI Halo Price and Availability', anchor: 'pricing' },
@@ -78,6 +79,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'StorageReview measured the DGX Spark ahead in all 18 vLLM serving scenarios; HotHardware described the two as roughly on par in many models.',
           'Connectivity is one 10GbE port; reviewers flag the lack of a fast fabric for clustering as the main limit.',
           'We found no independent test of the 192 GB version.',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'AMD Ryzen AI Halo Price: 128 GB and 192 GB',
+        columns: ['Configuration', 'US price', 'Seller', 'Source date'],
+        rows: [
+          { 'Configuration': '128 GB (Ryzen AI Max+ 395)', 'US price': '$3,999.99', 'Seller': 'Micro Center (US)', 'Source date': '2026-06-13 (HotHardware)' },
+          { 'Configuration': '192 GB (Ryzen AI Max+ PRO 495)', 'US price': '$7,299.99', 'Seller': 'Micro Center (US), in stores only', 'Source date': '2026-10-14 (BornCity)' },
         ],
       },
       overview: {
@@ -206,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'AMD Ryzen AI Halo Price and Specs for Local AI',
       'description': 'AMD Ryzen AI Halo price: reported US prices $3,999 (128 GB, Ryzen AI Max+ 395) and $7,299.99 (192 GB, PRO 495) at Micro Center. Specs, review results.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -228,7 +238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -276,6 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Zusammenfassung', anchor: 'tldr' },
+      { label: 'Preis im Überblick', anchor: 'price-glance' },
       { label: 'Was der AMD Ryzen AI Halo ist', anchor: 'overview' },
       { label: 'AMD Ryzen AI Halo Spezifikationen', anchor: 'specs' },
       { label: 'AMD Ryzen AI Halo Preis und Verfügbarkeit', anchor: 'pricing' },
@@ -300,6 +311,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'StorageReview maß die DGX Spark in allen 18 vLLM-Serving-Szenarien vorn; HotHardware beschrieb die beiden bei vielen Modellen als ungefähr gleichauf.',
           'Als Anschluss gibt es einen 10GbE-Port; Tester nennen das Fehlen einer schnellen Fabric für Clustering als wichtigste Grenze.',
           'Einen unabhängigen Test der Version mit 192 GB haben wir nicht gefunden.',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'AMD Ryzen AI Halo Preis: 128 GB und 192 GB',
+        columns: ['Konfiguration', 'US-Preis', 'Verkäufer', 'Quelldatum'],
+        rows: [
+          { 'Konfiguration': '128 GB (Ryzen AI Max+ 395)', 'US-Preis': '3.999,99 $', 'Verkäufer': 'Micro Center (USA)', 'Quelldatum': '2026-06-13 (HotHardware)' },
+          { 'Konfiguration': '192 GB (Ryzen AI Max+ PRO 495)', 'US-Preis': '7.299,99 $', 'Verkäufer': 'Micro Center (USA), nur im Laden', 'Quelldatum': '2026-10-14 (BornCity)' },
         ],
       },
       overview: {
@@ -428,7 +448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'AMD Ryzen AI Halo Preis und Spezifikationen für lokale KI',
       'description': 'AMD Ryzen AI Halo Preis: gemeldete US-Preise 3.999 $ (128 GB, Ryzen AI Max+ 395) und 7.299,99 $ (192 GB, PRO 495) bei Micro Center. Specs und Tests.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -450,7 +470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -498,6 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Points clés', anchor: 'tldr' },
+      { label: 'Prix en bref', anchor: 'price-glance' },
       { label: "Ce qu'est l'AMD Ryzen AI Halo", anchor: 'overview' },
       { label: 'Caractéristiques techniques de l\'AMD Ryzen AI Halo', anchor: 'specs' },
       { label: 'Prix de l\'AMD Ryzen AI Halo et disponibilité', anchor: 'pricing' },
@@ -522,6 +543,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "StorageReview a mesuré le DGX Spark devant dans les 18 scénarios de service vLLM ; HotHardware a décrit les deux machines comme à peu près équivalentes sur de nombreux modèles.",
           "La connectivité se limite à un port 10GbE ; les testeurs soulignent l'absence d'interconnexion rapide pour le clustering comme principale limite.",
           "Nous n'avons trouvé aucun test indépendant de la version 192 Go.",
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'Prix de l\'AMD Ryzen AI Halo : 128 GB et 192 GB',
+        columns: ['Configuration', 'Prix US', 'Vendeur', 'Date de la source'],
+        rows: [
+          { 'Configuration': '128 Go (Ryzen AI Max+ 395)', 'Prix US': '$3,999.99', 'Vendeur': 'Micro Center (États-Unis)', 'Date de la source': '2026-06-13 (HotHardware)' },
+          { 'Configuration': '192 Go (Ryzen AI Max+ PRO 495)', 'Prix US': '$7,299.99', 'Vendeur': 'Micro Center (États-Unis), en magasin uniquement', 'Date de la source': '2026-10-14 (BornCity)' },
         ],
       },
       overview: {
@@ -650,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'AMD Ryzen AI Halo : prix et caractéristiques pour l\'IA locale',
       'description': 'AMD Ryzen AI Halo : prix US rapportés $3,999 (128 Go, Ryzen AI Max+ 395) et $7,299.99 (192 Go, PRO 495) chez Micro Center. Specs et résultats des tests.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -672,7 +702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -720,6 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '重要ポイント', anchor: 'tldr' },
+      { label: '価格の目安', anchor: 'price-glance' },
       { label: 'AMD Ryzen AI Haloとは', anchor: 'overview' },
       { label: 'AMD Ryzen AI Haloの仕様', anchor: 'specs' },
       { label: 'AMD Ryzen AI Haloの価格と入手性', anchor: 'pricing' },
@@ -744,6 +775,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'StorageReviewはvLLMサービングの18シナリオすべてでDGX Sparkが上回ると測定しましたが、HotHardwareは多くのモデルで両者はほぼ同等だと評しました。',
           '接続性は10GbEポート1つ。レビュアーは、クラスタリング用の高速ファブリックがないことを主な制約として指摘しています。',
           '192GB版の独立テストは見つかりませんでした。',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'AMD Ryzen AI Haloの価格：128GBと192GB',
+        columns: ['構成', '米国価格', '販売元', '情報源の日付'],
+        rows: [
+          { '構成': '128GB（Ryzen AI Max+ 395）', '米国価格': '$3,999.99', '販売元': 'Micro Center（米国）', '情報源の日付': '2026-06-13（HotHardware）' },
+          { '構成': '192GB（Ryzen AI Max+ PRO 495）', '米国価格': '$7,299.99', '販売元': 'Micro Center（米国）、実店舗のみ', '情報源の日付': '2026-10-14（BornCity）' },
         ],
       },
       overview: {
@@ -872,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'ローカルAI向けAMD Ryzen AI Haloの価格と仕様',
       'description': 'AMD Ryzen AI Haloの価格：報じられた米国価格は128GB版が$3,999、192GB版（PRO 495）が$7,299.99で、いずれもMicro Center。仕様とレビュー結果を整理しました。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -893,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -941,6 +981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '核心要点', anchor: 'tldr' },
+      { label: '价格速览', anchor: 'price-glance' },
       { label: 'AMD Ryzen AI Halo是什么', anchor: 'overview' },
       { label: 'AMD Ryzen AI Halo规格', anchor: 'specs' },
       { label: 'AMD Ryzen AI Halo价格与供货', anchor: 'pricing' },
@@ -965,6 +1006,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'StorageReview测得DGX Spark在全部18个vLLM服务场景中领先；HotHardware则称两者在许多模型上大致相当。',
           '连接方面只有一个10GbE端口；评测者指出缺少用于集群的高速互联是主要限制。',
           '我们没有找到对192 GB版本的独立测试。',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'AMD Ryzen AI Halo价格：128 GB与192 GB',
+        columns: ['配置', '美国价格', '销售方', '来源日期'],
+        rows: [
+          { '配置': '128 GB（Ryzen AI Max+ 395）', '美国价格': '$3,999.99', '销售方': 'Micro Center（美国）', '来源日期': '2026-06-13（HotHardware）' },
+          { '配置': '192 GB（Ryzen AI Max+ PRO 495）', '美国价格': '$7,299.99', '销售方': 'Micro Center（美国），仅限门店', '来源日期': '2026-10-14（BornCity）' },
         ],
       },
       overview: {
@@ -1093,7 +1143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': '本地AI用AMD Ryzen AI Halo的价格与规格',
       'description': 'AMD Ryzen AI Halo价格：据报道，美国Micro Center售价为128 GB版$3,999、192 GB版（PRO 495）$7,299.99。含规格与独立评测结果。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1114,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1162,6 +1212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Puntos clave', anchor: 'tldr' },
+      { label: 'Precio de un vistazo', anchor: 'price-glance' },
       { label: 'Qué es el AMD Ryzen AI Halo', anchor: 'overview' },
       { label: 'Especificaciones del AMD Ryzen AI Halo', anchor: 'specs' },
       { label: 'Precio del AMD Ryzen AI Halo y disponibilidad', anchor: 'pricing' },
@@ -1186,6 +1237,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'StorageReview midió la DGX Spark por delante en los 18 escenarios de servicio con vLLM; HotHardware describió las dos como más o menos equivalentes en muchos modelos.',
           'La conectividad es un único puerto 10GbE; los revisores señalan la falta de una red rápida para clustering como el límite principal.',
           'No encontramos ninguna prueba independiente de la versión de 192 GB.',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'Precio del AMD Ryzen AI Halo: 128 GB y 192 GB',
+        columns: ['Configuración', 'Precio en EE. UU.', 'Vendedor', 'Fecha de la fuente'],
+        rows: [
+          { 'Configuración': '128 GB (Ryzen AI Max+ 395)', 'Precio en EE. UU.': '$3,999.99', 'Vendedor': 'Micro Center (EE. UU.)', 'Fecha de la fuente': '2026-06-13 (HotHardware)' },
+          { 'Configuración': '192 GB (Ryzen AI Max+ PRO 495)', 'Precio en EE. UU.': '$7,299.99', 'Vendedor': 'Micro Center (EE. UU.), solo en tiendas', 'Fecha de la fuente': '2026-10-14 (BornCity)' },
         ],
       },
       overview: {
@@ -1314,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'AMD Ryzen AI Halo: precio y especificaciones para IA local',
       'description': 'AMD Ryzen AI Halo precio: precios en EE. UU. informados de $3,999 (128 GB, Ryzen AI Max+ 395) y $7,299.99 (192 GB, PRO 495) en Micro Center. Specs.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1336,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1384,6 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Pontos principais', anchor: 'tldr' },
+      { label: 'Preço em resumo', anchor: 'price-glance' },
       { label: 'O que é o AMD Ryzen AI Halo', anchor: 'overview' },
       { label: 'Especificações do AMD Ryzen AI Halo', anchor: 'specs' },
       { label: 'Preço do AMD Ryzen AI Halo e disponibilidade', anchor: 'pricing' },
@@ -1408,6 +1469,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A StorageReview mediu o DGX Spark à frente nos 18 cenários de serving com vLLM; a HotHardware descreveu os dois como aproximadamente equivalentes em muitos modelos.',
           'A conectividade é uma porta 10GbE; os revisores apontam a falta de uma malha rápida para clustering como o principal limite.',
           'Não encontramos nenhum teste independente da versão de 192 GB.',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'Preço do AMD Ryzen AI Halo: 128 GB e 192 GB',
+        columns: ['Configuração', 'Preço nos EUA', 'Vendedor', 'Data da fonte'],
+        rows: [
+          { 'Configuração': '128 GB (Ryzen AI Max+ 395)', 'Preço nos EUA': '$3,999.99', 'Vendedor': 'Micro Center (EUA)', 'Data da fonte': '2026-06-13 (HotHardware)' },
+          { 'Configuração': '192 GB (Ryzen AI Max+ PRO 495)', 'Preço nos EUA': '$7,299.99', 'Vendedor': 'Micro Center (EUA), só em lojas físicas', 'Data da fonte': '2026-10-14 (BornCity)' },
         ],
       },
       overview: {
@@ -1536,7 +1606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'AMD Ryzen AI Halo: preço e especificações para IA local',
       'description': 'AMD Ryzen AI Halo preço: preços nos EUA reportados de $3,999 (128 GB, Ryzen AI Max+ 395) e $7,299.99 (192 GB, PRO 495) na Micro Center. Specs e análises.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1558,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1606,6 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'النقاط الرئيسية', anchor: 'tldr' },
+      { label: 'السعر في لمحة', anchor: 'price-glance' },
       { label: 'ما هو AMD Ryzen AI Halo', anchor: 'overview' },
       { label: 'مواصفات AMD Ryzen AI Halo', anchor: 'specs' },
       { label: 'سعر AMD Ryzen AI Halo وتوفره', anchor: 'pricing' },
@@ -1630,6 +1701,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'قاست StorageReview تقدم DGX Spark في جميع سيناريوهات خدمة vLLM الـ18؛ ووصفت HotHardware الجهازين بأنهما متقاربان تقريبًا في كثير من النماذج.',
           'الاتصال عبر منفذ 10GbE واحد؛ ويشير المراجعون إلى غياب نسيج سريع للربط كأهم قيد.',
           'لم نجد أي اختبار مستقل لنسخة 192 GB.',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'سعر AMD Ryzen AI Halo: 128 GB و192 GB',
+        columns: ['الإعداد', 'السعر في أمريكا', 'البائع', 'تاريخ المصدر'],
+        rows: [
+          { 'الإعداد': '128 GB (Ryzen AI Max+ 395)', 'السعر في أمريكا': '$3,999.99', 'البائع': 'Micro Center (الولايات المتحدة)', 'تاريخ المصدر': '2026-06-13 (HotHardware)' },
+          { 'الإعداد': '192 GB (Ryzen AI Max+ PRO 495)', 'السعر في أمريكا': '$7,299.99', 'البائع': 'Micro Center (الولايات المتحدة)، في المتاجر فقط', 'تاريخ المصدر': '2026-10-14 (BornCity)' },
         ],
       },
       overview: {
@@ -1758,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': 'AMD Ryzen AI Halo للذكاء الاصطناعي المحلي: السعر والمواصفات',
       'description': 'سعر AMD Ryzen AI Halo: بحسب التقارير $3,999 لنسخة 128 GB بشريحة 395، و$7,299.99 لنسخة 192 GB بشريحة PRO 495، في Micro Center. المواصفات والمراجعات.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1779,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'AMD Ryzen AI Halo',
@@ -1827,6 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '핵심 내용', anchor: 'tldr' },
+      { label: '가격 한눈에 보기', anchor: 'price-glance' },
       { label: 'AMD Ryzen AI Halo란', anchor: 'overview' },
       { label: 'AMD Ryzen AI Halo 사양', anchor: 'specs' },
       { label: 'AMD Ryzen AI Halo 가격 및 구매 가능 여부', anchor: 'pricing' },
@@ -1851,6 +1932,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'StorageReview는 vLLM 서빙 시나리오 18개 모두에서 DGX Spark가 앞선다고 측정했으며, HotHardware는 두 기기가 여러 모델에서 대체로 비슷하다고 평가했습니다.',
           '연결 단자는 10GbE 포트 하나이며, 리뷰어들은 클러스터링용 고속 패브릭이 없는 점을 주된 한계로 지적합니다.',
           '192GB 버전에 대한 독립 테스트는 찾지 못했습니다.',
+        ],
+      },
+      priceGlance: {
+        id: 'price-glance',
+        title: 'AMD Ryzen AI Halo 가격: 128GB와 192GB',
+        columns: ['구성', '미국 가격', '판매처', '출처 날짜'],
+        rows: [
+          { '구성': '128GB (Ryzen AI Max+ 395)', '미국 가격': '$3,999.99', '판매처': 'Micro Center(미국)', '출처 날짜': '2026-06-13 (HotHardware)' },
+          { '구성': '192GB (Ryzen AI Max+ PRO 495)', '미국 가격': '$7,299.99', '판매처': 'Micro Center(미국), 오프라인 매장 전용', '출처 날짜': '2026-10-14 (BornCity)' },
         ],
       },
       overview: {
@@ -1979,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'headline': '로컬 AI용 AMD Ryzen AI Halo 가격과 사양',
       'description': 'AMD Ryzen AI Halo 가격: 보도된 미국 가격은 128GB $3,999, 192GB(PRO 495) $7,299.99, 모두 Micro Center 판매. 사양과 리뷰 결과.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
