@@ -916,6 +916,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'keeploop-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',
+  // Guaardvark review (Images & Video, free MIT self-hosted AI studio with local chat and RAG, agents and video, image, music and voice generation) — 2026-12-24
+  'guaardvark-review',
   // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
   'upscayl-review',
   'phosphene-review',

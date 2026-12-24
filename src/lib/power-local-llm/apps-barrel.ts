@@ -190,6 +190,7 @@ import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
 import { app as app_stability_matrix } from './apps/stability-matrix'
+import { app as app_guaardvark } from './apps/guaardvark'
 import { app as app_upscayl } from './apps/upscayl'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_llm_radar } from './apps/llm-radar'
@@ -1028,6 +1029,7 @@ export const localAiApps: ToolRecord[] = [
   app_amuse,
   app_keeploop,
   app_stability_matrix,
+  app_guaardvark,
   app_upscayl,
   app_phosphene,
   app_llm_radar,

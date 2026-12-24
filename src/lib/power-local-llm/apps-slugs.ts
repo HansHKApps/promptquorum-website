@@ -238,6 +238,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'amuse':                                   'amuse',
   'keeploop':                                'keeploop',
   'stability-matrix':                        'stability-matrix',
+  'guaardvark':                              'guaardvark',
   'upscayl':                                 'upscayl',
   'phosphene':                               'phosphene',
   'llm-radar':                               'llm-radar',

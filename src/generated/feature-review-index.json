@@ -2124,6 +2124,11 @@
     "urlSlug": "stability-matrix-review",
     "url": "/power-local-llm/stability-matrix-review"
   },
+  "guaardvark": {
+    "cluster": "power-local-llm",
+    "urlSlug": "guaardvark-review",
+    "url": "/power-local-llm/guaardvark-review"
+  },
   "upscayl": {
     "cluster": "power-local-llm",
     "urlSlug": "upscayl-review",
