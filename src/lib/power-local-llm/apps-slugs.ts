@@ -463,6 +463,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'videolingo':                             'videolingo',
   'witsy':                                  'witsy',
   'aloe-scribe':                            'aloe-scribe',
+  'note67':                                 'note67',
   'synfu':                                  'synfu',
   'voicely':                            'voicely',
   'vow-ask-your-files': 'vow-ask-your-files',
