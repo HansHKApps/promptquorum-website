@@ -5671,6 +5671,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
@@ -5724,17 +5732,9 @@
         "url": "/local-llms/best-local-llms-business-writing",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-reasoning-model-deepseek-r1",
-        "title": "Best Local Reasoning Model 2026: DeepSeek-R1 Ranked by VRAM Fit",
-        "url": "/local-llms/best-local-reasoning-model-deepseek-r1",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 281,
+    "totalCount": 282,
     "capped": true
   },
   "Piper TTS": {
@@ -11253,6 +11253,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
@@ -11306,17 +11314,9 @@
         "url": "/power-local-llm/minutes-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "subwave-review",
-        "title": "SUB/WAVE Review: Personal Radio With an AI DJ",
-        "url": "/power-local-llm/subwave-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "FluidVoice": {
@@ -15637,6 +15637,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "feeds-fun-review",
         "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
         "url": "/power-local-llm/feeds-fun-review",
@@ -15698,17 +15706,9 @@
         "url": "/local-llms/page-assist-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "activepieces-review",
-        "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
-        "url": "/power-local-llm/activepieces-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 357,
+    "totalCount": 358,
     "capped": true
   },
   "Qdrant": {
@@ -18779,6 +18779,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "Dictate Keyboard": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "SpeakoFlow": {

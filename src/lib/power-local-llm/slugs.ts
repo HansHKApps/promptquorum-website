@@ -465,6 +465,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'superwhisper-review': 'superwhisper-review',
   'yap-dictation-review': 'yap-dictation-review',
   'vibe-transcribe-review': 'vibe-transcribe-review',
+  'dictate-keyboard-review': 'dictate-keyboard-review',
   'speakoflow-review': 'speakoflow-review',
   'futo-voice-input-review': 'futo-voice-input-review',
   'macparakeet-review': 'macparakeet-review',

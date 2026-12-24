@@ -2179,6 +2179,11 @@
     "urlSlug": "vibe-transcribe-review",
     "url": "/power-local-llm/vibe-transcribe-review"
   },
+  "dictate-keyboard": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dictate-keyboard-review",
+    "url": "/power-local-llm/dictate-keyboard-review"
+  },
   "speakoflow": {
     "cluster": "power-local-llm",
     "urlSlug": "speakoflow-review",

@@ -91,6 +91,7 @@ import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_superwhisper_review } from './articles/superwhisper-review'
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
 import { article as a_vibe_transcribe_review } from './articles/vibe-transcribe-review'
+import { article as a_dictate_keyboard_review } from './articles/dictate-keyboard-review'
 import { article as a_speakoflow_review } from './articles/speakoflow-review'
 import { article as a_futo_voice_input_review } from './articles/futo-voice-input-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
@@ -1057,6 +1058,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'superwhisper-review': a_superwhisper_review,
   'yap-dictation-review': a_yap_dictation_review,
   'vibe-transcribe-review': a_vibe_transcribe_review,
+  'dictate-keyboard-review': a_dictate_keyboard_review,
   'speakoflow-review': a_speakoflow_review,
   'futo-voice-input-review': a_futo_voice_input_review,
   'macparakeet-review': a_macparakeet_review,
