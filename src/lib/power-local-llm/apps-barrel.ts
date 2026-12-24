@@ -253,6 +253,7 @@ import { app as app_qownnotes } from './apps/qownnotes'
 import { app as app_kelivo } from './apps/kelivo'
 import { app as app_applio } from './apps/applio'
 import { app as app_chainner } from './apps/chainner'
+import { app as app_topaz_video } from './apps/topaz-video'
 import { app as app_5ire } from './apps/5ire'
 import { app as app_selene } from './apps/selene'
 import { app as app_short_video_factory } from './apps/short-video-factory'
@@ -1118,6 +1119,7 @@ export const localAiApps: ToolRecord[] = [
   app_kelivo,
   app_applio,
   app_chainner,
+  app_topaz_video,
   app_5ire,
   app_selene,
   app_short_video_factory,

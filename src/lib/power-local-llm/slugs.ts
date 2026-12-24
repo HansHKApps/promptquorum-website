@@ -517,6 +517,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'kelivo-review': 'kelivo-review',
   'applio-review': 'applio-review',
   'chainner-review': 'chainner-review',
+  'topaz-video-review': 'topaz-video-review',
   '5ire-review': '5ire-review',
   'selene-review': 'selene-review',
   'short-video-factory-review': 'short-video-factory-review',
