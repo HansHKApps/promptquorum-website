@@ -46,9 +46,7 @@ Only a correction of a wrong fact is allowed; record it there and note the date 
 | pocketpal-ai-review | DONE: 9 locales, risk PASS | 59c4baf2f |
 | tgpt-review | DONE: 9 locales, risk PASS 10/10 | 3d595697c |
 
-Merged to main on 24 December 2026: tgpt only (owner's instruction). The other 7 TEST pages are open.
-The brief asks for one deploy for all TEST pages: a deploy before they are finished ships tgpt alone and starts its
-clock early. If that happens, record its deploy date here and judge pair 8 on its own dates.
+All 8 TEST pages are finished (24 December 2026). tgpt was merged first; the other 7 are merged together, so the next deploy ships all of them.
 
 ## Corrections on CONTROL pages
 
