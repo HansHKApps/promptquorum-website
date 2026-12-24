@@ -73,6 +73,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'khoj':                                    'khoj',
   'dify':                                    'dify',
   'flowise':                                 'flowise',
+  'feeds-fun':                               'feeds-fun',
   'langflow':                                'langflow',
   'llamaindex':                              'llamaindex',
   'haystack':                                'haystack',

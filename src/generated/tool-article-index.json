@@ -876,6 +876,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/liquid-apollo-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-with-mcp",
-        "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
-        "url": "/power-local-llm/local-ai-agents-with-mcp",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 245,
+    "totalCount": 246,
     "capped": true
   },
   "Atomic Chat": {
@@ -4039,6 +4039,28 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "Feeds Fun": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Langflow": {
@@ -15615,6 +15637,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tero-subtitler-review",
         "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
         "url": "/power-local-llm/tero-subtitler-review",
@@ -15676,17 +15706,9 @@
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-cloud-gpu-providers",
-        "title": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More",
-        "url": "/power-local-llm/best-cloud-gpu-providers",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 355,
+    "totalCount": 356,
     "capped": true
   },
   "Qdrant": {
