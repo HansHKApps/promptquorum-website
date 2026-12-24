@@ -241,6 +241,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'amuse':                                   'amuse',
   'keeploop':                                'keeploop',
   'raycast':                                'raycast',
+  'immersive-translate':                    'immersive-translate',
   'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
   'guaardvark':                              'guaardvark',

@@ -1344,6 +1344,7 @@ const HUB_THEMES: Array<{
       'surf-review',
       'translate-books-with-llms-review',
       'argos-translate-review',
+      'immersive-translate-review',
       'libretranslate-review',
       'gamestringer-review',
       'lingarr-review',

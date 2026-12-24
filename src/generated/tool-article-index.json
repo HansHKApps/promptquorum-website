@@ -51,6 +51,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "immersive-translate-review",
+        "title": "Immersive Translate Review: Browser Translator with Cloud Engines and an Ollama Option",
+        "url": "/power-local-llm/immersive-translate-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "libre-webui-review",
         "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
         "url": "/power-local-llm/libre-webui-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/phorminx-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "raycast-review",
-        "title": "Raycast Review: AI Chat, AI Commands and Ollama Models in a Mac Launcher",
-        "url": "/power-local-llm/raycast-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 525,
+    "totalCount": 526,
     "capped": true
   },
   "llama.cpp": {
@@ -15813,6 +15813,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "immersive-translate-review",
+        "title": "Immersive Translate Review: Browser Translator with Cloud Engines and an Ollama Option",
+        "url": "/power-local-llm/immersive-translate-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kuku-review",
         "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
         "url": "/power-local-llm/kuku-review",
@@ -15826,17 +15834,9 @@
         "url": "/power-local-llm/raycast-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 366,
+    "totalCount": 367,
     "capped": true
   },
   "Qdrant": {
@@ -18699,6 +18699,20 @@
       }
     ],
     "totalCount": 5,
+    "capped": false
+  },
+  "Immersive Translate": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "immersive-translate-review",
+        "title": "Immersive Translate Review: Browser Translator with Cloud Engines and an Ollama Option",
+        "url": "/power-local-llm/immersive-translate-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Utsuwa": {
