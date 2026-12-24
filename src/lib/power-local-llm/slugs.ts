@@ -213,6 +213,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
 
   // Agent frameworks series — Agent Zero review (article 9 of 14) — 2026-09-11
   'agent-zero-review': 'agent-zero-review',
+  'frona-review': 'frona-review',
   // Agent frameworks series — TaskWeaver review (article 10 of 14) — 2026-09-11
   'taskweaver-review': 'taskweaver-review',
   // Agent frameworks series — DSPy review (article 11 of 14) — 2026-09-11
@@ -457,6 +458,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'keeploop-review':                        'keeploop-review',
   'thunderai-review':                       'thunderai-review',
   'stability-matrix-review':                'stability-matrix-review',
+  'guaardvark-review':                      'guaardvark-review',
   'upscayl-review':                         'upscayl-review',
   'alh-pro-review':                         'alh-pro-review',
   'phosphene-review':                       'phosphene-review',
@@ -468,6 +470,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'yap-dictation-review': 'yap-dictation-review',
   'bloks-review': 'bloks-review',
   'vibe-transcribe-review': 'vibe-transcribe-review',
+  'open-wispr-review': 'open-wispr-review',
   'localtext2voice-review': 'localtext2voice-review',
   'dictate-keyboard-review': 'dictate-keyboard-review',
   'speakoflow-review': 'speakoflow-review',
@@ -482,6 +485,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'smartsub-review': 'smartsub-review',
   'note-companion-review': 'note-companion-review',
   'appflowy-review': 'appflowy-review',
+  'writeopia-review': 'writeopia-review',
   'everywhere-review': 'everywhere-review',
   'notegen-review': 'notegen-review',
   'airunner-review': 'airunner-review',
@@ -524,6 +528,8 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'videolingo-review': 'videolingo-review',
   'witsy-review': 'witsy-review',
   'aloe-scribe-review': 'aloe-scribe-review',
+  'openscribe-review': 'openscribe-review',
+  'note67-review': 'note67-review',
   'synfu-review': 'synfu-review',
   'voicely-review': 'voicely-review',
   'vow-ask-your-files-review': 'vow-ask-your-files-review',
@@ -777,6 +783,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'anarlog-review':                           'anarlog-review',
   'searxng-review':                           'searxng-review',
   'linkwarden-review':                        'linkwarden-review',
+  'kuku-review':                              'kuku-review',
   'feeds-fun-review':                         'feeds-fun-review',
   'tolaria-review':                           'tolaria-review',
   'subtitle-edit-review':                     'subtitle-edit-review',

@@ -83,6 +83,7 @@ import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
+import { article as a_guaardvark_review } from './articles/guaardvark-review'
 import { article as a_upscayl_review } from './articles/upscayl-review'
 import { article as a_alh_pro_review } from './articles/alh-pro-review'
 import { article as a_phosphene_review } from './articles/phosphene-review'
@@ -94,6 +95,7 @@ import { article as a_superwhisper_review } from './articles/superwhisper-review
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
 import { article as a_bloks_review } from './articles/bloks-review'
 import { article as a_vibe_transcribe_review } from './articles/vibe-transcribe-review'
+import { article as a_open_wispr_review } from './articles/open-wispr-review'
 import { article as a_localtext2voice_review } from './articles/localtext2voice-review'
 import { article as a_dictate_keyboard_review } from './articles/dictate-keyboard-review'
 import { article as a_speakoflow_review } from './articles/speakoflow-review'
@@ -108,6 +110,7 @@ import { article as a_miosub_review } from './articles/miosub-review'
 import { article as a_smartsub_review } from './articles/smartsub-review'
 import { article as a_note_companion_review } from './articles/note-companion-review'
 import { article as a_appflowy_review } from './articles/appflowy-review'
+import { article as a_writeopia_review } from './articles/writeopia-review'
 import { article as a_everywhere_review } from './articles/everywhere-review'
 import { article as a_notegen_review } from './articles/notegen-review'
 import { article as a_airunner_review } from './articles/airunner-review'
@@ -150,6 +153,8 @@ import { article as a_kotaemon_review } from './articles/kotaemon-review'
 import { article as a_videolingo_review } from './articles/videolingo-review'
 import { article as a_witsy_review } from './articles/witsy-review'
 import { article as a_aloe_scribe_review } from './articles/aloe-scribe-review'
+import { article as a_openscribe_review } from './articles/openscribe-review'
+import { article as a_note67_review } from './articles/note67-review'
 import { article as a_synfu_review } from './articles/synfu-review'
 import { article as a_voicely_review } from './articles/voicely-review'
 import { article as a_vow_ask_your_files_review } from './articles/vow-ask-your-files-review'
@@ -277,6 +282,7 @@ import { article as a_logseq_review } from './articles/logseq-review'
 import { article as a_anarlog_review } from './articles/anarlog-review'
 import { article as a_searxng_review } from './articles/searxng-review'
 import { article as a_linkwarden_review } from './articles/linkwarden-review'
+import { article as a_kuku_review } from './articles/kuku-review'
 import { article as a_feeds_fun_review } from './articles/feeds-fun-review'
 import { article as a_handy_review } from './articles/handy-review'
 import { article as a_fluidvoice_review } from './articles/fluidvoice-review'
@@ -492,6 +498,7 @@ import { article as a_semantic_kernel_review } from './articles/semantic-kernel-
 import { article as a_letta_review } from './articles/letta-review'
 import { article as a_leon_ai_review } from './articles/leon-ai-review'
 import { article as a_agent_zero_review } from './articles/agent-zero-review'
+import { article as a_frona_review } from './articles/frona-review'
 import { article as a_nanobot_review } from './articles/nanobot-review'
 import { article as a_taskweaver_review } from './articles/taskweaver-review'
 import { article as a_dspy_review } from './articles/dspy-review'
@@ -836,6 +843,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'letta-review':                                      a_letta_review,
   'leon-ai-review':                                    a_leon_ai_review,
   'agent-zero-review':                                 a_agent_zero_review,
+  'frona-review': a_frona_review,
   'nanobot-review':                                    a_nanobot_review,
   'taskweaver-review':                                 a_taskweaver_review,
   'dspy-review':                                        a_dspy_review,
@@ -1055,6 +1063,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'keeploop-review':                               a_keeploop_review,
   'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
+  'guaardvark-review':                             a_guaardvark_review,
   'upscayl-review':                                a_upscayl_review,
   'alh-pro-review':                                a_alh_pro_review,
   'phosphene-review':                              a_phosphene_review,
@@ -1066,6 +1075,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'yap-dictation-review': a_yap_dictation_review,
   'bloks-review': a_bloks_review,
   'vibe-transcribe-review': a_vibe_transcribe_review,
+  'open-wispr-review': a_open_wispr_review,
   'localtext2voice-review': a_localtext2voice_review,
   'dictate-keyboard-review': a_dictate_keyboard_review,
   'speakoflow-review': a_speakoflow_review,
@@ -1080,6 +1090,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'smartsub-review': a_smartsub_review,
   'note-companion-review': a_note_companion_review,
   'appflowy-review': a_appflowy_review,
+  'writeopia-review': a_writeopia_review,
   'everywhere-review': a_everywhere_review,
   'notegen-review': a_notegen_review,
   'airunner-review': a_airunner_review,
@@ -1122,6 +1133,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'videolingo-review': a_videolingo_review,
   'witsy-review': a_witsy_review,
   'aloe-scribe-review': a_aloe_scribe_review,
+  'openscribe-review': a_openscribe_review,
+  'note67-review': a_note67_review,
   'synfu-review': a_synfu_review,
   'voicely-review': a_voicely_review,
   'vow-ask-your-files-review': a_vow_ask_your_files_review,
@@ -1249,6 +1262,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'anarlog-review':                                a_anarlog_review,
   'searxng-review':                                a_searxng_review,
   'linkwarden-review':                             a_linkwarden_review,
+  'kuku-review':                                   a_kuku_review,
   'feeds-fun-review':                              a_feeds_fun_review,
   'handy-review':                                  a_handy_review,
   'fluidvoice-review':                             a_fluidvoice_review,

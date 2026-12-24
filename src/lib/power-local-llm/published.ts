@@ -216,6 +216,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'leon-ai-review',
   // Agent frameworks series — Agent Zero review (article 9 of 14) — 2026-09-11
   'agent-zero-review',
+  // Frona review (Overview & Reference, self-hosted BSL 1.1 personal AI assistant platform with sandboxed agents; hybrid) — 2026-12-24
+  'frona-review',
   // Agent frameworks series — TaskWeaver review (article 10 of 14) — 2026-09-11
   'taskweaver-review',
   // Agent frameworks series — DSPy review (article 11 of 14) — 2026-09-11
@@ -707,6 +709,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'searxng-review',
   // Linkwarden review (Productivity & Knowledge Tools, self-hosted bookmark manager) — 2026-10-24
   'linkwarden-review',
+  // Kuku review (Productivity & Knowledge Tools, Mac Markdown notes with Gemini AI chat and on-device meeting notes) — 2026-12-24
+  'kuku-review',
   // Feeds Fun review (Productivity & Knowledge Tools, self-hosted news reader with LLM tagging) — 2026-12-24
   'feeds-fun-review',
   // Tolaria review (Productivity & Knowledge Tools, Markdown notes with Git and AI agents) — 2026-10-24
@@ -874,6 +878,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'videolingo-review',
   'witsy-review',
   'aloe-scribe-review',
+  'openscribe-review',
+  'note67-review',
   'synfu-review',
   'voicely-review',
   'vow-ask-your-files-review',
@@ -920,6 +926,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'keeploop-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',
+  // Guaardvark review (Images & Video, free MIT self-hosted AI studio with local chat and RAG, agents and video, image, music and voice generation) — 2026-12-24
+  'guaardvark-review',
   // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
   'upscayl-review',
   // ALH Pro review (Overview & Reference, free GPL-3.0 local AI video/image upscaler and frame interpolator for Windows and Android) — 2026-12-24
@@ -939,6 +947,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'bloks-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
+  // open-wispr review (Overview & Reference, free MIT push-to-talk dictation for Mac on Apple Silicon, whisper.cpp) — 2026-12-24
+  'open-wispr-review',
   // LocalText2Voice review (Overview & Reference, free MIT Windows app for long-form text-to-speech with local engines and optional cloud APIs) — 2026-12-24
   'localtext2voice-review',
   // Dictate Keyboard review (Overview & Reference, open-source Android voice keyboard, on-device models or own provider/server) — 2026-12-24
@@ -958,6 +968,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'smartsub-review',
   'note-companion-review',
   'appflowy-review',
+  'writeopia-review',
   'everywhere-review',
   'notegen-review',
   'airunner-review',

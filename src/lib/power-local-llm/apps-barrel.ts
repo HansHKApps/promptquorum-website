@@ -94,6 +94,7 @@ import { app as app_pydantic_ai } from './apps/pydantic-ai'
 import { app as app_superagi } from './apps/superagi'
 import { app as app_leon_ai } from './apps/leon-ai'
 import { app as app_agent_zero } from './apps/agent-zero'
+import { app as app_frona } from './apps/frona'
 import { app as app_gpt_engineer } from './apps/gpt-engineer'
 import { app as app_camel } from './apps/camel'
 import { app as app_taskweaver } from './apps/taskweaver'
@@ -192,6 +193,7 @@ import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
+import { app as app_guaardvark } from './apps/guaardvark'
 import { app as app_upscayl } from './apps/upscayl'
 import { app as app_alh_pro } from './apps/alh-pro'
 import { app as app_phosphene } from './apps/phosphene'
@@ -203,6 +205,7 @@ import { app as app_superwhisper } from './apps/superwhisper'
 import { app as app_yap_dictation } from './apps/yap-dictation'
 import { app as app_bloks } from './apps/bloks'
 import { app as app_vibe_transcribe } from './apps/vibe-transcribe'
+import { app as app_open_wispr } from './apps/open-wispr'
 import { app as app_localtext2voice } from './apps/localtext2voice'
 import { app as app_dictate_keyboard } from './apps/dictate-keyboard'
 import { app as app_speakoflow } from './apps/speakoflow'
@@ -217,6 +220,7 @@ import { app as app_miosub } from './apps/miosub'
 import { app as app_smartsub } from './apps/smartsub'
 import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
+import { app as app_writeopia } from './apps/writeopia'
 import { app as app_everywhere } from './apps/everywhere'
 import { app as app_notegen } from './apps/notegen'
 import { app as app_airunner } from './apps/airunner'
@@ -493,6 +497,7 @@ import { app as app_webbrain } from './apps/webbrain'
 import { app as app_nativemind } from './apps/nativemind'
 import { app as app_audiosmith } from './apps/audiosmith'
 import { app as app_atomic } from './apps/atomic'
+import { app as app_kuku } from './apps/kuku'
 import { app as app_reactive_resume } from './apps/reactive-resume'
 import { app as app_t3_code } from './apps/t3-code'
 import { app as app_paperclip } from './apps/paperclip'
@@ -553,6 +558,8 @@ import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
 import { app as app_aloe_scribe } from './apps/aloe-scribe'
+import { app as app_openscribe } from './apps/openscribe'
+import { app as app_note67 } from './apps/note67'
 import { app as app_synfu } from './apps/synfu'
 import { app as app_voicely } from './apps/voicely'
 import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
@@ -696,6 +703,7 @@ export const localAiApps: ToolRecord[] = [
   app_superagi,
   app_leon_ai,
   app_agent_zero,
+  app_frona,
   app_gpt_engineer,
   app_camel,
   app_taskweaver,
@@ -920,6 +928,7 @@ export const localAiApps: ToolRecord[] = [
   app_nativemind,
   app_audiosmith,
   app_atomic,
+  app_kuku,
   app_reactive_resume,
   app_t3_code,
   app_paperclip,
@@ -1040,6 +1049,7 @@ export const localAiApps: ToolRecord[] = [
   app_keeploop,
   app_thunderai,
   app_stability_matrix,
+  app_guaardvark,
   app_upscayl,
   app_alh_pro,
   app_phosphene,
@@ -1051,6 +1061,7 @@ export const localAiApps: ToolRecord[] = [
   app_yap_dictation,
   app_bloks,
   app_vibe_transcribe,
+  app_open_wispr,
   app_localtext2voice,
   app_dictate_keyboard,
   app_speakoflow,
@@ -1065,6 +1076,7 @@ export const localAiApps: ToolRecord[] = [
   app_smartsub,
   app_note_companion,
   app_appflowy,
+  app_writeopia,
   app_everywhere,
   app_notegen,
   app_airunner,
@@ -1153,6 +1165,8 @@ export const localAiApps: ToolRecord[] = [
   app_videolingo,
   app_witsy,
   app_aloe_scribe,
+  app_openscribe,
+  app_note67,
   app_synfu,
   app_voicely,
   app_vow_ask_your_files,
