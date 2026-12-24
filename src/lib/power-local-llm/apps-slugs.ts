@@ -216,6 +216,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'excire-foto':                             'excire-foto',
   'mylio-photos':                            'mylio-photos',
   'acdsee-photo-studio-ultimate':            'acdsee-photo-studio-ultimate',
+  'aftershoot':                              'aftershoot',
   'tonfotos':                                'tonfotos',
   'ai-file-sorter':                          'ai-file-sorter',
   'home-gallery':                            'home-gallery',

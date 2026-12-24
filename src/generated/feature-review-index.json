@@ -1939,6 +1939,11 @@
     "urlSlug": "acdsee-photo-studio-ultimate-review",
     "url": "/power-local-llm/acdsee-photo-studio-ultimate-review"
   },
+  "aftershoot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aftershoot-review",
+    "url": "/power-local-llm/aftershoot-review"
+  },
   "tonfotos": {
     "cluster": "power-local-llm",
     "urlSlug": "tonfotos-review",
