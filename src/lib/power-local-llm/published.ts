@@ -216,6 +216,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'leon-ai-review',
   // Agent frameworks series — Agent Zero review (article 9 of 14) — 2026-09-11
   'agent-zero-review',
+  // Frona review (Overview & Reference, self-hosted BSL 1.1 personal AI assistant platform with sandboxed agents; hybrid) — 2026-12-24
+  'frona-review',
   // Agent frameworks series — TaskWeaver review (article 10 of 14) — 2026-09-11
   'taskweaver-review',
   // Agent frameworks series — DSPy review (article 11 of 14) — 2026-09-11
@@ -693,6 +695,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'oleafly-review',
   'rescript-review',
   'minutes-review',
+  'doodlenote-review',
   'sokuji-review',
   'aqbot-review',
   // Lyonesse review (Voice, Speech & Multimodal, iPhone/iPad/Mac transcription) — 2026-10-26
@@ -709,6 +712,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'searxng-review',
   // Linkwarden review (Productivity & Knowledge Tools, self-hosted bookmark manager) — 2026-10-24
   'linkwarden-review',
+  // Kuku review (Productivity & Knowledge Tools, Mac Markdown notes with Gemini AI chat and on-device meeting notes) — 2026-12-24
+  'kuku-review',
   // Feeds Fun review (Productivity & Knowledge Tools, self-hosted news reader with LLM tagging) — 2026-12-24
   'feeds-fun-review',
   // Tolaria review (Productivity & Knowledge Tools, Markdown notes with Git and AI agents) — 2026-10-24
@@ -928,6 +933,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'guaardvark-review',
   // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
   'upscayl-review',
+  'unbagrnd-review',
   // ALH Pro review (Overview & Reference, free GPL-3.0 local AI video/image upscaler and frame interpolator for Windows and Android) — 2026-12-24
   'alh-pro-review',
   // ThunderAI review (Productivity & Knowledge Tools, free GPL-3.0 Thunderbird add-on for email replies, summaries, translation and tagging with ChatGPT, Gemini, Claude, Ollama or an OpenAI-compatible server; hybrid) — 2026-12-24
@@ -945,6 +951,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'bloks-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
+  // open-wispr review (Overview & Reference, free MIT push-to-talk dictation for Mac on Apple Silicon, whisper.cpp) — 2026-12-24
+  'open-wispr-review',
   // LocalText2Voice review (Overview & Reference, free MIT Windows app for long-form text-to-speech with local engines and optional cloud APIs) — 2026-12-24
   'localtext2voice-review',
   // Dictate Keyboard review (Overview & Reference, open-source Android voice keyboard, on-device models or own provider/server) — 2026-12-24
@@ -995,6 +1003,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'applio-review',
   'chainner-review',
   '5ire-review',
+  'selene-review',
   'short-video-factory-review',
   'kangaroo-review',
   'codepilot-review',
@@ -1005,6 +1014,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'open-notebook-review',
   'kotaemon-review',
   'librephotos-review',
+  'pictaria-server-review',
   'frigate-review',
   'gpt-researcher-review',
   'fish-speech-review',
