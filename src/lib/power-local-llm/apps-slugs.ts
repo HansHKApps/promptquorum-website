@@ -476,6 +476,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'fabric':                                 'fabric',
   'bolt-diy':                               'bolt-diy',
   'librephotos':                            'librephotos',
+  'pictaria-server':                        'pictaria-server',
   'thunai-edge':                            'thunai-edge',
   'loyal-ai':                               'loyal-ai',
   'snapotter': 'snapotter',

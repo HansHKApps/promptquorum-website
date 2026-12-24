@@ -160,6 +160,7 @@ import { article as a_openqodex_review } from './articles/openqodex-review'
 import { article as a_fabric_review } from './articles/fabric-review'
 import { article as a_bolt_diy_review } from './articles/bolt-diy-review'
 import { article as a_librephotos_review } from './articles/librephotos-review'
+import { article as a_pictaria_server_review } from './articles/pictaria-server-review'
 import { article as a_frigate_review } from './articles/frigate-review'
 import { article as a_gpt_researcher_review } from './articles/gpt-researcher-review'
 import { article as a_fish_speech_review } from './articles/fish-speech-review'
@@ -1131,6 +1132,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'fabric-review': a_fabric_review,
   'bolt-diy-review': a_bolt_diy_review,
   'librephotos-review': a_librephotos_review,
+  'pictaria-server-review': a_pictaria_server_review,
   'frigate-review': a_frigate_review,
   'gpt-researcher-review': a_gpt_researcher_review,
   'fish-speech-review': a_fish_speech_review,

@@ -5703,6 +5703,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pictaria-server-review",
+        "title": "Pictaria Server Review: Self-Hosted Photo Tools for Immich with Optional Local AI",
+        "url": "/power-local-llm/pictaria-server-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -5724,17 +5732,9 @@
         "url": "/power-local-llm/yap-dictation-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "apple-silicon-whisper-metal-benchmark",
-        "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
-        "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 284,
+    "totalCount": 285,
     "capped": true
   },
   "Piper TTS": {
@@ -17203,6 +17203,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pictaria-server-review",
+        "title": "Pictaria Server Review: Self-Hosted Photo Tools for Immich with Optional Local AI",
+        "url": "/power-local-llm/pictaria-server-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -17250,7 +17258,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "EverShelf": {
@@ -20281,6 +20289,28 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Pictaria Server": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pictaria-server-review",
+        "title": "Pictaria Server Review: Self-Hosted Photo Tools for Immich with Optional Local AI",
+        "url": "/power-local-llm/pictaria-server-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Frigate": {

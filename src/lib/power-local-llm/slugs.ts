@@ -534,6 +534,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'fabric-review': 'fabric-review',
   'bolt-diy-review': 'bolt-diy-review',
   'librephotos-review': 'librephotos-review',
+  'pictaria-server-review': 'pictaria-server-review',
   'frigate-review': 'frigate-review',
   'gpt-researcher-review': 'gpt-researcher-review',
   'fish-speech-review': 'fish-speech-review',

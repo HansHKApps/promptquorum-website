@@ -2464,6 +2464,11 @@
     "urlSlug": "librephotos-review",
     "url": "/power-local-llm/librephotos-review"
   },
+  "pictaria-server": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pictaria-server-review",
+    "url": "/power-local-llm/pictaria-server-review"
+  },
   "frigate": {
     "cluster": "power-local-llm",
     "urlSlug": "frigate-review",
