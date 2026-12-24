@@ -141446,5 +141446,32 @@
       "period": "28d 2026-11-27..2026-12-24 (last days provisional)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "a092e56a-f870-414b-b7db-6ee8bdb9ec24",
+    "slug": "/power-local-llm/tgpt-review",
+    "date": "2026-12-24T22:04:46.787Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "tgpt Review 2026: Free Terminal AI, No API Key",
+        "new": "Before You Install tgpt: Where Keyless Prompts Go"
+      }
+    ],
+    "reason": "Title test (pair 8): new title and description, new 'Before you install' section in 9 languages",
+    "queries": [
+      "tgpt",
+      "tgpt github",
+      "github tgpt"
+    ],
+    "angle": "where your keyless prompts go",
+    "baseline": {
+      "position": 7.4,
+      "impressions": 9974,
+      "clicks": 7,
+      "ctr": 0.0007018247443352717,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]

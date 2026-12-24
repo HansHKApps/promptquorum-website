@@ -39,6 +39,10 @@ Only a correction of a wrong fact is allowed; record it there and note the date 
 |---|---|---|
 | tgpt-review | DONE: 9 locales, risk PASS 10/10 | 3d595697c |
 
+Merged to main on 24 December 2026: tgpt only (owner's instruction). The other 7 TEST pages are open.
+The brief asks for one deploy for all TEST pages: a deploy before they are finished ships tgpt alone and starts its
+clock early. If that happens, record its deploy date here and judge pair 8 on its own dates.
+
 ## Corrections on CONTROL pages
 
 None.
