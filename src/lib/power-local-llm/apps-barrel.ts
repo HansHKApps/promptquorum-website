@@ -94,6 +94,7 @@ import { app as app_pydantic_ai } from './apps/pydantic-ai'
 import { app as app_superagi } from './apps/superagi'
 import { app as app_leon_ai } from './apps/leon-ai'
 import { app as app_agent_zero } from './apps/agent-zero'
+import { app as app_frona } from './apps/frona'
 import { app as app_gpt_engineer } from './apps/gpt-engineer'
 import { app as app_camel } from './apps/camel'
 import { app as app_taskweaver } from './apps/taskweaver'
@@ -694,6 +695,7 @@ export const localAiApps: ToolRecord[] = [
   app_superagi,
   app_leon_ai,
   app_agent_zero,
+  app_frona,
   app_gpt_engineer,
   app_camel,
   app_taskweaver,

@@ -90,6 +90,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'superagi':                                'superagi',
   'leon-ai':                                 'leon-ai',
   'agent-zero':                              'agent-zero',
+  'frona': 'frona',
   'gpt-engineer':                            'gpt-engineer',
   'camel':                                   'camel',
   'taskweaver':                              'taskweaver',

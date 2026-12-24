@@ -1381,6 +1381,7 @@ const HUB_THEMES: Array<{
       'home-assistant-assist-review',
       'llm-vision-review',
       'frigate-review',
+      'frona-review',
       'docsgpt-review',
       'notely-voice-review',
       'voiceink-review',

@@ -213,6 +213,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
 
   // Agent frameworks series — Agent Zero review (article 9 of 14) — 2026-09-11
   'agent-zero-review': 'agent-zero-review',
+  'frona-review': 'frona-review',
   // Agent frameworks series — TaskWeaver review (article 10 of 14) — 2026-09-11
   'taskweaver-review': 'taskweaver-review',
   // Agent frameworks series — DSPy review (article 11 of 14) — 2026-09-11

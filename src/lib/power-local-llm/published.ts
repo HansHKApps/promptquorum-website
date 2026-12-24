@@ -216,6 +216,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'leon-ai-review',
   // Agent frameworks series — Agent Zero review (article 9 of 14) — 2026-09-11
   'agent-zero-review',
+  // Frona review (Overview & Reference, self-hosted BSL 1.1 personal AI assistant platform with sandboxed agents; hybrid) — 2026-12-24
+  'frona-review',
   // Agent frameworks series — TaskWeaver review (article 10 of 14) — 2026-09-11
   'taskweaver-review',
   // Agent frameworks series — DSPy review (article 11 of 14) — 2026-09-11
