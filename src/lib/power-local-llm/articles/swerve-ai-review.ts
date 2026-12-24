@@ -13,21 +13,23 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
+    originalSource: "https://www.getswerve.com",
+    nugget: {"angle":"ad-network sharing and the store age ratings","fact":"The privacy notice says identifiers and internet activity were sold or shared with ad networks in the past 12 months, and the Google Play listing showed a Teen rating while the terms require users to be 18.","sourceUrl":"https://www.getswerve.com/privacy","readDate":"2026-12-24"},
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-en.webp',
-    title: 'Swerve Review: AI Story and Character Chat for iPhone',
-    seoTitle: 'Swerve AI Review: Privacy, Price, 18+ Rating and Android',
+    title: "Swerve Review: AI Story and Character Chat for iPhone and Android",
+    seoTitle: "Before You Install Swerve AI: Privacy and Age Limits",
     intro:
-      'Swerve: AI Chat & Stories is an iPhone app from MSPW Labs, Inc. where you talk to AI characters and play branching stories. This review covers what its App Store listing, website, privacy notice and terms document, what they leave unsaid, and how it compares with roleplay apps that run on a computer you control.',
+      'Swerve: AI Chat & Stories is an iPhone and Android app from MSPW Labs, Inc. where you talk to AI characters and play branching stories. This review covers what its App Store listing, website, privacy notice and terms document, what they leave unsaid, and how it compares with roleplay apps that run on a computer you control.',
     metaDescription:
-      'Swerve AI privacy and age limits: what its privacy notice says about chats, the 18+ rating, free download, in-app purchases and the Android waitlist.',
+      "Swerve AI says it shared identifiers with ad networks, and it names no AI provider. Ratings, price, the official Android app and local alternatives.",
     twitterDescription:
-      'Swerve AI review: freemium iPhone roleplay app. Price, 18+ rating, what the privacy notice says about chats, and why Android and web are waitlists.',
+      "Swerve AI says it shared identifiers with ad networks, and it names no AI provider. Ratings, price, the official Android app and local alternatives.",
     audience:
       'iPhone owners weighing an AI roleplay and story app — covers features, pricing, privacy, age rating, limits, and alternatives that run locally.',
     readTime: '6 min read',
@@ -49,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories is an iPhone app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.35.0, updated December 11, 2026, from public sources only, without hands-on testing.',
+      '**Swerve: AI Chat & Stories is an iPhone and Android app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.36.0, updated December 24, 2026, from public sources only, without hands-on testing.',
     quickAnswerTop: {
       en: {
         question: 'Is Swerve worth installing for AI character chat and stories on an iPhone?',
@@ -60,13 +62,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Story controls: multi-character scenes, personas, pinned memory, swipe, edit and branch from any message.',
           'Free download; a Pro tier and gem packs are in-app purchases.',
           'The privacy notice says identifiers and internet activity were sold or shared with ad networks in the past 12 months.',
-          'Android and web versions are waitlist-only.',
+          "An Android app is on Google Play; the web version is waitlist-only.",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: 'Quick Answer', anchor: 'quick-answer' },
+      { label: 'Quick Answer', anchor: 'quick-answer' }, { label: "Before You Install Swerve", anchor: 'before-you-install' },
       { label: 'Get Swerve', anchor: 'get-it' },
       { label: 'Swerve at a Glance', anchor: 'at-a-glance' },
       { label: 'What Swerve Is', anchor: 'what-is-swerve' },
@@ -90,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Swerve, by MSPW Labs, Inc., is a freemium iPhone app built around story-driven chats with AI characters.',
+            text: 'Swerve, by MSPW Labs, Inc., is a freemium iPhone and Android app built around story-driven chats with AI characters.',
           },
           {
             type: 'plain-terms',
@@ -98,18 +100,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Version reviewed: 1.35.0, as shown on the [App Store listing](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).',
+          'Version reviewed: 1.36.0, as shown on the [App Store listing](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).',
           'Where it runs: the listing, website and notice name no AI model or host, and no on-device mode is documented.',
           'Age: rated 18+ on the App Store, with frequent sexual content or nudity listed in the age-rating details.',
           'Language: the listing is English only.',
           'Openness: no public repository was found.',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Before You Install Swerve","content":"**Swerve is an online service for adults, and its own privacy notice reports sharing data with ad networks.**","items":["What the headline does not say: the [privacy notice](https://www.getswerve.com/privacy) says identifiers and internet activity were sold or shared with ad networks in the past 12 months. It names no AI provider.","Age: the terms require users to be at least 18 and the App Store rates it 18+, but the [Google Play listing](https://play.google.com/store/apps/details?id=com.mspwl.swerve) showed a Teen rating and ads when read.","Be careful: the developer's [support page](https://www.getswerve.com/support) says Google Play is the only Android source and warns of lookalike apps and sites. The [content guidelines](https://www.getswerve.com/content-guidelines) do not allow explicit content.","Alternatives that run on your own setup: [RisuAI](/power-local-llm/risuai-review) and [Agnai](/power-local-llm/agnai-review), both open source.","What this page adds: the price of each purchase type, the data notice in plain words and a feature comparison, checked against public sources."],"note":"Read on 24 December 2026 in the US stores; PromptQuorum has not installed or tested Swerve."},
       getItSwerve: {
         id: 'get-it',
         title: 'Get Swerve',
         content: [
-          '**Swerve is distributed through the Apple App Store as an iPhone-only app.** The download is 126.6 MB and free, with in-app purchases.',
+          "**Swerve is distributed through the Apple App Store and Google Play.** The iPhone download is 127.5 MB; both apps are free with in-app purchases.",
         ],
         columns: ['Channel', 'Get It'],
         rows: [
@@ -130,21 +133,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Get It': '[Swerve terms and conditions](https://www.getswerve.com/terms)',
           },
         ],
-        note: 'The website offers Android only as a [waitlist](https://www.getswerve.com/android), and the web version is a waitlist too. No public source repository was found.',
+        note: "The Android app is on [Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve); the web version is still a [waitlist](https://www.getswerve.com/android). No public source repository was found.",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve at a Glance',
         columns: ['Attribute', 'Swerve'],
         rows: [
-          { 'Attribute': 'Platform', 'Swerve': 'iPhone, iOS 18.0+' },
+          { 'Attribute': 'Platform', 'Swerve': 'iPhone (iOS 18.0+), Android' },
           { 'Attribute': 'Price', 'Swerve': 'Free, in-app purchases' },
           { 'Attribute': 'License', 'Swerve': 'No public repository found' },
           { 'Attribute': 'Runs offline', 'Swerve': 'No on-device mode documented' },
           { 'Attribute': 'Group chats', 'Swerve': 'Yes, several characters per story' },
           { 'Attribute': 'Lorebooks / world info', 'Swerve': 'Not stated in the listing' },
           { 'Attribute': 'Age rating', 'Swerve': '18+' },
-          { 'Attribute': 'Version / last update', 'Swerve': '1.35.0 / December 11, 2026' },
+          { 'Attribute': 'Version / last update', 'Swerve': '1.36.0 / December 24, 2026' },
           { 'Attribute': 'Store rating', 'Swerve': '4.7 of 5, tens of thousands of ratings (US App Store)' },
           { 'Attribute': 'Interface language', 'Swerve': 'English' },
         ],
@@ -178,10 +181,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pricing, Privacy and Data',
         content: [
           '**Swerve is free to download, with in-app purchases for a Pro tier, gem packs and, on some storefronts, a Swerve Lite tier.** On the US storefront Pro costs $12.49 and gem packs start at $2.49. The listing does not say what Pro or the gems unlock, so check the paywall in the app first.',
-          '**The privacy notice, last updated November 23, 2026, says Swerve collects names, email addresses and usernames, plus IP address, device and app IDs, app activity and crash reports.** Payments run through Apple and RevenueCat, and signing in with Facebook or X can share profile details such as name, email, friends list and picture.',
+          '**The privacy notice, last updated December 16, 2026, says Swerve collects names, email addresses and usernames, plus IP address, device and app IDs, app activity and crash reports.** Payments run through Apple and RevenueCat, and signing in with Facebook or X can share profile details such as name, email, friends list and picture.',
           '**The notice also says identifiers and internet activity were sold or shared with ad networks in the past 12 months, and the App Store label lists identifiers used to track you across other companies\' apps and websites.** It names no AI provider, lists "AI platforms" only as a category of recipient, and does not say whether chats are used to train models. These are the developer\'s own statements; this review did not inspect network traffic.',
-          '**The November 23, 2026 version of the notice also lists geolocation data and audio, electronic, visual or similar information among the categories of personal information the company says it disclosed to third parties for business purposes in the preceding twelve months.** The notice does not say whether the app collects precise location or recordings, so ask [support@getswerve.com](mailto:support@getswerve.com) if this matters to you; this review did not inspect network traffic.',
-          '**The developer\'s Safety Center page, last updated May 25, 2026, says Swerve uses AI-based classification to detect self-harm content in messages in real time, blocks the character\'s reply to a flagged message and shows crisis resources.** That is the developer\'s own description; this review did not test how the app behaves.',
+          '**The December 16, 2026 version of the notice also lists geolocation data and audio, electronic, visual or similar information among the categories of personal information the company says it disclosed to third parties for business purposes in the preceding twelve months.** The notice does not say whether the app collects precise location or recordings, so ask [support@getswerve.com](mailto:support@getswerve.com) if this matters to you; this review did not inspect network traffic.',
+          '**The developer\'s Safety Center page, last updated December 12, 2026, says Swerve uses AI-based classification to detect self-harm content in messages in real time, blocks the character\'s reply to a flagged message and shows crisis resources.** That is the developer\'s own description; this review did not test how the app behaves.',
         ],
       },
       ageContent: {
@@ -232,10 +235,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Swerve',
-            'Platforms': 'iPhone',
+            'Platforms': 'iPhone, Android',
             'Price and license': 'Freemium, no public repository found',
             'Where it runs': 'Developer\'s cloud service',
-            'Key difference': 'Ready-made community characters; no desktop or Android build yet',
+            'Key difference': "Ready-made community characters; no desktop build",
           },
           {
             'App': '[Agnai](/power-local-llm/agnai-review)',
@@ -275,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should Not Use Swerve',
         items: [
           "**Anyone who needs offline or on-device chat.** [Backyard AI](/power-local-llm/backyard-ai-review-local-roleplay) used to run characters on your own computer but has shut down; see [RisuAI](/power-local-llm/risuai-review) for open-source options.",
-          '**Android, Mac or Windows users.** Only an iPhone build exists; [RisuAI](/power-local-llm/risuai-review) covers web, desktop and mobile.',
+          "**Mac or Windows users.** Only iPhone and Android apps exist; [RisuAI](/power-local-llm/risuai-review) covers web, desktop and mobile.",
           '**Anyone who needs open source or a strict privacy posture.** No public repository was found; read the notice under Pricing, Privacy and Data first.',
           '**Anyone under 18.** The app is rated and intended for adults.',
         ],
@@ -290,7 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Swerve Pro a subscription?',
-            a: 'The listing does not say. The terms state that subscriptions renew monthly through Apple, can be cancelled in Apple subscription settings, and that all sales are final.',
+            a: "The listing does not say. The terms state that subscriptions bill monthly, are cancelled through the store where you subscribed (Apple or Google Play), and that all sales are final.",
           },
           {
             q: 'Can I delete my Swerve account and data?',
@@ -309,8 +312,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'The download is free, and the App Store lists in-app purchases: Pro, Swerve Lite and gem packs. The listing does not say which features need a purchase, and this review did not test the free tier.',
           },
           {
-            q: 'When is Swerve AI coming to Android and the web?',
-            a: 'The developer gives no date. Its support page says both are "coming soon", that no official Android app, APK or web version exists yet, and that other "Swerve AI" apps and sites are not from the company.',
+            q: "Is Swerve AI on Android and the web?",
+            a: "Android, yes: the developer links its [Google Play listing](https://play.google.com/store/apps/details?id=com.mspwl.swerve) as the only official Android download and distributes no APK files. There is no official web version yet, and the developer says sites offering Swerve chat in a browser are not affiliated with it.",
           },
           {
             q: 'Why are my Swerve chats missing?',
@@ -318,11 +321,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the latest version of Swerve and when was it updated?',
-            a: 'The iTunes lookup data for the App Store listing showed version 1.35.0, released on December 11, 2026, with the release note "Bug fixes and performance improvements." That was read on December 12, 2026, and it is the version this review covers. The last upstream update is under a month old, so the app is actively maintained.',
+            a: 'The iTunes lookup data for the App Store listing showed version 1.36.0, released on December 24, 2026, with the release note "Bug fixes and performance improvements." That was read on December 24, 2026, and it is the version this review covers. The last upstream update is under a month old, so the app is actively maintained.',
           },
           {
             q: 'Has the Swerve privacy notice changed recently?',
-            a: 'Yes. The privacy notice on getswerve.com now shows November 23, 2026 as its last-updated date, newer than the June 19, 2026 version this review first covered. It still lists ad networks and AI platforms among the third parties that receive personal information and still names no AI provider. The Safety Center page still shows May 25, 2026.',
+            a: 'Yes. The privacy notice on getswerve.com now shows December 16, 2026 as its last-updated date, newer than the June 19, 2026 version this review first covered. It still lists ad networks and AI platforms among the third parties that receive personal information and still names no AI provider. The Safety Center page still shows December 12, 2026.',
           },
           {
             q: 'Does Swerve AI allow NSFW content or have a filter?',
@@ -372,18 +375,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-de.webp',
-    title: 'Swerve Rezension: KI-Story- und Charakter-Chat für das iPhone',
-    seoTitle: 'Swerve Rezension: KI-Story- und Charakter-Chat fürs iPhone',
+    title: "Swerve Rezension: KI-Story- und Charakter-Chat für iPhone und Android",
+    seoTitle: "Vor der Installation von Swerve AI: Daten & Alter",
     intro:
-      'Swerve: AI Chat & Stories ist eine iPhone-App von MSPW Labs, Inc., mit der man mit KI-Charakteren chattet und verzweigte Geschichten spielt. Diese Rezension beschreibt, was App-Store-Eintrag, Website, Datenschutzhinweis und Nutzungsbedingungen dokumentieren, was sie offenlassen und wie die App im Vergleich zu Rollenspiel-Apps abschneidet, die auf eigener Hardware laufen.',
+      'Swerve: AI Chat & Stories ist eine App für iPhone und Android von MSPW Labs, Inc., mit der man mit KI-Charakteren chattet und verzweigte Geschichten spielt. Diese Rezension beschreibt, was App-Store-Eintrag, Website, Datenschutzhinweis und Nutzungsbedingungen dokumentieren, was sie offenlassen und wie die App im Vergleich zu Rollenspiel-Apps abschneidet, die auf eigener Hardware laufen.',
     metaDescription:
-      'Swerve Rezension: kostenlose iPhone-App für KI-Charakter-Chat und verzweigte Geschichten. In-App-Käufe, 18+, Cloud, Datenschutz, lokale Alternativen.',
+      "Swerve AI teilte laut eigenem Hinweis Kennungen mit Werbenetzwerken und nennt keinen KI-Anbieter. Alter, Preise, Android-App und lokale Alternativen.",
     twitterDescription:
-      'Swerve Rezension: eine Freemium-iPhone-App für KI-Charakter-Chat und verzweigte Geschichten. Preise, Altersfreigabe 18+, Datenschutzhinweis, Grenzen und lokale Rollenspiel-Alternativen.',
+      "Swerve AI teilte laut eigenem Hinweis Kennungen mit Werbenetzwerken und nennt keinen KI-Anbieter. Alter, Preise, Android-App und lokale Alternativen.",
     audience:
       'iPhone-Nutzer, die eine KI-Rollenspiel- und Story-App abwägen — behandelt Funktionen, Preise, Datenschutz, Altersfreigabe, Grenzen und lokal laufende Alternativen.',
     readTime: '6 Min. Lesezeit',
@@ -402,7 +405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories ist eine iPhone-App für KI-Charakter-Chats und verzweigte Geschichten, kostenlos ladbar mit In-App-Käufen und ohne gefundenes öffentliches Repository; sie läuft als Online-Dienst statt als lokale KI.** Geprüfte Version: 1.35.0, aktualisiert am 11. Dezember 2026, nur aus öffentlichen Quellen, ohne praktische Tests.',
+      '**Swerve: AI Chat & Stories ist eine App für iPhone und Android für KI-Charakter-Chats und verzweigte Geschichten, kostenlos ladbar mit In-App-Käufen und ohne gefundenes öffentliches Repository; sie läuft als Online-Dienst statt als lokale KI.** Geprüfte Version: 1.36.0, aktualisiert am 24. Dezember 2026, nur aus öffentlichen Quellen, ohne praktische Tests.',
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich Swerve für KI-Charakter-Chat und Geschichten auf dem iPhone?',
@@ -413,13 +416,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Story-Steuerung: Szenen mit mehreren Charakteren, Personas, fixiertes Gedächtnis, Wischen, Bearbeiten und Verzweigen ab jeder Nachricht.',
           'Kostenloser Download; ein Pro-Tarif und Gem-Pakete sind In-App-Käufe.',
           'Laut Datenschutzhinweis wurden Kennungen und Internetaktivität in den letzten 12 Monaten an Werbenetzwerke verkauft oder weitergegeben.',
-          'Android- und Web-Version gibt es nur als Warteliste.',
+          "Eine Android-App gibt es bei Google Play; die Web-Version nur als Warteliste.",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: 'Kurzantwort', anchor: 'quick-answer' },
+      { label: 'Kurzantwort', anchor: 'quick-answer' }, { label: "Bevor Sie Swerve installieren", anchor: 'before-you-install' },
       { label: 'Swerve herunterladen', anchor: 'get-it' },
       { label: 'Swerve im Überblick', anchor: 'at-a-glance' },
       { label: 'Was Swerve ist', anchor: 'what-is-swerve' },
@@ -443,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Swerve von MSPW Labs, Inc. ist eine Freemium-iPhone-App, mit der man mit KI-Charakteren chattet und verzweigte Geschichten spielt.',
+            text: 'Swerve von MSPW Labs, Inc. ist eine Freemium-App für iPhone und Android, mit der man mit KI-Charakteren chattet und verzweigte Geschichten spielt.',
           },
           {
             type: 'plain-terms',
@@ -451,18 +454,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Geprüfte Version: 1.35.0, wie im [App-Store-Eintrag](https://apps.apple.com/de/app/swerve-ai-chat-stories/id6754301136) angezeigt.',
+          'Geprüfte Version: 1.36.0, wie im [App-Store-Eintrag](https://apps.apple.com/de/app/swerve-ai-chat-stories/id6754301136) angezeigt.',
           'Wo sie läuft: Eintrag, Website und Hinweis nennen kein KI-Modell und keinen Host; ein On-Device-Modus ist nicht dokumentiert.',
           'Alter: im App Store ab 18 Jahren eingestuft; die Altersdetails nennen häufige sexuelle Inhalte oder Nacktheit.',
           'Sprache: Der Eintrag ist nur auf Englisch.',
           'Offenheit: kein öffentlicher Quellcode bekannt; ein öffentliches Repository wurde nicht gefunden.',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie Swerve installieren","content":"**Swerve ist ein Online-Dienst für Erwachsene, und der eigene Datenschutzhinweis berichtet von Datenweitergabe an Werbenetzwerke.**","items":["Was die Kurzbeschreibung nicht sagt: Laut [Datenschutzhinweis](https://www.getswerve.com/privacy) wurden Kennungen und Internetaktivität in den letzten 12 Monaten an Werbenetzwerke verkauft oder weitergegeben. Ein KI-Anbieter wird nicht genannt.","Alter: Die Bedingungen verlangen mindestens 18 Jahre und der App Store stuft die App ab 18 ein, doch der [Eintrag bei Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) zeigte beim Abruf die Einstufung „Teen“ und Werbung.","Vorsicht: Laut [Support-Seite](https://www.getswerve.com/support) des Entwicklers ist Google Play die einzige Android-Quelle; er warnt vor nachgeahmten Apps und Seiten. Die [Inhaltsregeln](https://www.getswerve.com/content-guidelines) verbieten explizite Inhalte.","Alternativen auf eigener Umgebung: [RisuAI](/de/power-local-llm/risuai-review) und [Agnai](/de/power-local-llm/agnai-review), beide quelloffen.","Was diese Seite ergänzt: die Preise je Kaufart, den Datenhinweis in einfachen Worten und einen Funktionsvergleich, geprüft an öffentlichen Quellen."],"note":"Abgerufen am 24. Dezember 2026 in den US-Stores; PromptQuorum hat Swerve weder installiert noch getestet."},
       getItSwerve: {
         id: 'get-it',
         title: 'Swerve herunterladen',
         content: [
-          '**Swerve wird über den Apple App Store als reine iPhone-App vertrieben.** Der Download ist 126,6 MB groß und kostenlos, mit In-App-Käufen.',
+          "**Swerve wird über den Apple App Store und Google Play vertrieben.** Der iPhone-Download ist 127,5 MB groß; beide Apps sind kostenlos, mit In-App-Käufen.",
         ],
         columns: ['Kanal', 'Bezugsquelle'],
         rows: [
@@ -483,21 +487,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bezugsquelle': '[Nutzungsbedingungen von Swerve](https://www.getswerve.com/terms)',
           },
         ],
-        note: 'Die Website bietet Android nur als [Warteliste](https://www.getswerve.com/android) an, die Web-Version ebenfalls. Ein öffentliches Quell-Repository wurde nicht gefunden.',
+        note: "Die Android-App gibt es bei [Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve); die Web-Version ist weiterhin nur eine [Warteliste](https://www.getswerve.com/android). Ein öffentliches Quell-Repository wurde nicht gefunden.",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve im Überblick',
         columns: ['Merkmal', 'Swerve'],
         rows: [
-          { 'Merkmal': 'Plattform', 'Swerve': 'iPhone, iOS 18.0+' },
+          { 'Merkmal': 'Plattform', 'Swerve': 'iPhone (iOS 18.0+), Android' },
           { 'Merkmal': 'Preis', 'Swerve': 'Kostenlos, In-App-Käufe' },
           { 'Merkmal': 'Lizenz', 'Swerve': 'Kein öffentliches Repository gefunden' },
           { 'Merkmal': 'Läuft offline', 'Swerve': 'Kein On-Device-Modus dokumentiert' },
           { 'Merkmal': 'Gruppenchats', 'Swerve': 'Ja, mehrere Charaktere pro Story' },
           { 'Merkmal': 'Lorebooks / World Info', 'Swerve': 'Im Eintrag nicht genannt' },
           { 'Merkmal': 'Altersfreigabe', 'Swerve': '18+' },
-          { 'Merkmal': 'Version / letztes Update', 'Swerve': '1.35.0 / 11. Dezember 2026' },
+          { 'Merkmal': 'Version / letztes Update', 'Swerve': '1.36.0 / 24. Dezember 2026' },
           { 'Merkmal': 'App-Store-Bewertung', 'Swerve': '4,7 von 5, zehntausende Bewertungen (US-App-Store)' },
           { 'Merkmal': 'Sprache der Oberfläche', 'Swerve': 'Englisch' },
         ],
@@ -531,10 +535,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preise, Datenschutz und Daten',
         content: [
           '**Swerve ist kostenlos herunterladbar, mit In-App-Käufen für einen Pro-Tarif, Gem-Pakete und in manchen Stores einen Tarif Swerve Lite.** Im deutschen Store kostet Pro 14,99 €, Gem-Pakete beginnen bei 2,99 €. Der Eintrag sagt nicht, was Pro oder die Gems freischalten; prüfen Sie daher zuerst die Bezahlseite in der App.',
-          '**Laut Datenschutzhinweis (zuletzt aktualisiert am 23. November 2026) erhebt Swerve Namen, E-Mail-Adressen und Benutzernamen sowie IP-Adresse, Geräte- und App-Kennungen, App-Aktivität und Absturzberichte.** Zahlungen laufen über Apple und RevenueCat; bei der Anmeldung mit Facebook oder X können Profildaten wie Name, E-Mail, Freundesliste und Bild übermittelt werden.',
+          '**Laut Datenschutzhinweis (zuletzt aktualisiert am 16. Dezember 2026) erhebt Swerve Namen, E-Mail-Adressen und Benutzernamen sowie IP-Adresse, Geräte- und App-Kennungen, App-Aktivität und Absturzberichte.** Zahlungen laufen über Apple und RevenueCat; bei der Anmeldung mit Facebook oder X können Profildaten wie Name, E-Mail, Freundesliste und Bild übermittelt werden.',
           '**Der Hinweis nennt außerdem, dass Kennungen und Internetaktivität in den letzten 12 Monaten an Werbenetzwerke verkauft oder weitergegeben wurden; das App-Store-Label führt Kennungen auf, die zum Tracking über Apps und Websites anderer Unternehmen dienen.** Er nennt keinen KI-Anbieter, führt „KI-Plattformen“ nur als Empfängerkategorie auf und sagt nicht, ob Chats zum Training von Modellen verwendet werden. Dies sind Angaben des Entwicklers; diese Rezension hat den Netzwerkverkehr nicht geprüft.',
-          '**Die Fassung des Datenschutzhinweises vom 23. November 2026 nennt außerdem Standortdaten sowie Audio-, elektronische, visuelle oder ähnliche Informationen unter den Kategorien personenbezogener Daten, die das Unternehmen nach eigener Angabe in den vorangegangenen zwölf Monaten für geschäftliche Zwecke an Dritte weitergegeben hat.** Der Hinweis sagt nicht, ob die App genaue Standorte oder Aufnahmen erfasst; fragen Sie bei [support@getswerve.com](mailto:support@getswerve.com) nach, wenn Ihnen das wichtig ist. Diese Rezension hat den Netzwerkverkehr nicht untersucht.',
-          '**Die Safety-Center-Seite des Entwicklers, zuletzt aktualisiert am 25. Mai 2026, besagt, dass Swerve Nachrichten per KI-Klassifizierung in Echtzeit auf Selbstverletzungsinhalte prüft, die Antwort des Charakters auf eine markierte Nachricht blockiert und Krisenhilfen einblendet.** Das ist die eigene Beschreibung des Entwicklers; diese Rezension hat nicht getestet, wie sich die App tatsächlich verhält.',
+          '**Die Fassung des Datenschutzhinweises vom 16. Dezember 2026 nennt außerdem Standortdaten sowie Audio-, elektronische, visuelle oder ähnliche Informationen unter den Kategorien personenbezogener Daten, die das Unternehmen nach eigener Angabe in den vorangegangenen zwölf Monaten für geschäftliche Zwecke an Dritte weitergegeben hat.** Der Hinweis sagt nicht, ob die App genaue Standorte oder Aufnahmen erfasst; fragen Sie bei [support@getswerve.com](mailto:support@getswerve.com) nach, wenn Ihnen das wichtig ist. Diese Rezension hat den Netzwerkverkehr nicht untersucht.',
+          '**Die Safety-Center-Seite des Entwicklers, zuletzt aktualisiert am 12. Dezember 2026, besagt, dass Swerve Nachrichten per KI-Klassifizierung in Echtzeit auf Selbstverletzungsinhalte prüft, die Antwort des Charakters auf eine markierte Nachricht blockiert und Krisenhilfen einblendet.** Das ist die eigene Beschreibung des Entwicklers; diese Rezension hat nicht getestet, wie sich die App tatsächlich verhält.',
         ],
       },
       ageContent: {
@@ -585,10 +589,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Swerve',
-            'Plattformen': 'iPhone',
+            'Plattformen': 'iPhone, Android',
             'Preis und Lizenz': 'Freemium, kein öffentliches Repository gefunden',
             'Wo sie läuft': 'Cloud-Dienst des Entwicklers',
-            'Wichtigster Unterschied': 'Fertige Community-Charaktere; noch kein Desktop- oder Android-Build',
+            'Wichtigster Unterschied': "Fertige Community-Charaktere; kein Desktop-Build",
           },
           {
             'App': '[Agnai](/de/power-local-llm/agnai-review)',
@@ -628,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen Swerve nicht geeignet ist',
         items: [
           "**Alle, die Offline- oder On-Device-Chat brauchen.** [Backyard AI](/de/power-local-llm/backyard-ai-review-local-roleplay) ließ Charaktere früher auf dem eigenen Rechner laufen, wurde aber eingestellt; Open-Source-Optionen finden Sie unter [RisuAI](/de/power-local-llm/risuai-review).",
-          '**Android-, Mac- oder Windows-Nutzer.** Es gibt nur einen iPhone-Build; [RisuAI](/de/power-local-llm/risuai-review) deckt Web, Desktop und Mobil ab.',
+          "**Mac- oder Windows-Nutzer.** Es gibt nur Apps für iPhone und Android; [RisuAI](/de/power-local-llm/risuai-review) deckt Web, Desktop und Mobil ab.",
           '**Alle, die Open Source oder strengen Datenschutz brauchen.** Es wurde kein öffentliches Repository gefunden; lesen Sie zuerst den Hinweis unter „Preise, Datenschutz und Daten“.',
           '**Alle unter 18.** Die App ist für Erwachsene eingestuft und gedacht.',
         ],
@@ -643,7 +647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Swerve Pro ein Abonnement?',
-            a: 'Der Eintrag sagt es nicht. Die Bedingungen besagen, dass Abonnements monatlich über Apple verlängert werden, in den Apple-Abo-Einstellungen gekündigt werden können und alle Verkäufe endgültig sind.',
+            a: "Der Eintrag sagt es nicht. Laut den Bedingungen wird monatlich abgerechnet, gekündigt wird im Store des Abschlusses (Apple oder Google Play), und alle Verkäufe sind endgültig.",
           },
           {
             q: 'Kann ich mein Swerve-Konto und meine Daten löschen?',
@@ -662,8 +666,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Der Download ist kostenlos, und der App Store nennt In-App-Käufe: Pro, Swerve Lite und Gem-Pakete. Der Eintrag sagt nicht, welche Funktionen einen Kauf voraussetzen, und diese Rezension hat die kostenlose Stufe nicht getestet.',
           },
           {
-            q: 'Wann kommt Swerve AI für Android und das Web?',
-            a: 'Der Entwickler nennt kein Datum. Seine Support-Seite sagt, beide Versionen kämen „bald“, es gebe bisher keine offizielle Android-App, kein APK und keine Web-Version, und andere „Swerve AI“-Apps und -Seiten stammten nicht vom Unternehmen.',
+            q: "Gibt es Swerve AI für Android und das Web?",
+            a: "Für Android ja: Der Entwickler verlinkt seinen [Eintrag bei Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) als einzigen offiziellen Android-Download und verteilt keine APK-Dateien. Eine offizielle Web-Version gibt es noch nicht; laut Entwickler gehören Seiten, die Swerve-Chats im Browser anbieten, nicht zu ihm.",
           },
           {
             q: 'Warum fehlen meine Swerve-Chats?',
@@ -671,11 +675,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist die neueste Version von Swerve und wann wurde sie aktualisiert?',
-            a: 'Die iTunes-Lookup-Daten zum App-Store-Eintrag zeigten Version 1.35.0, veröffentlicht am 11. Dezember 2026, mit der Versionsnotiz „Bug fixes and performance improvements“. Das wurde am 12. Dezember 2026 abgerufen; diese Rezension bezieht sich auf diese Version. Das letzte Update des Herstellers ist weniger als einen Monat alt, die App wird also aktiv gepflegt.',
+            a: 'Die iTunes-Lookup-Daten zum App-Store-Eintrag zeigten Version 1.36.0, veröffentlicht am 24. Dezember 2026, mit der Versionsnotiz „Bug fixes and performance improvements“. Das wurde am 24. Dezember 2026 abgerufen; diese Rezension bezieht sich auf diese Version. Das letzte Update des Herstellers ist weniger als einen Monat alt, die App wird also aktiv gepflegt.',
           },
           {
             q: 'Hat sich der Datenschutzhinweis von Swerve kürzlich geändert?',
-            a: 'Ja. Der Datenschutzhinweis auf getswerve.com nennt jetzt den 23. November 2026 als Datum der letzten Aktualisierung, neuer als die Fassung vom 19. Juni 2026, auf der diese Rezension zuerst beruhte. Er nennt weiterhin Werbenetzwerke und KI-Plattformen unter den Dritten, die personenbezogene Daten erhalten, und nennt weiterhin keinen KI-Anbieter. Die Seite des Safety Centers zeigt weiterhin den 25. Mai 2026.',
+            a: 'Ja. Der Datenschutzhinweis auf getswerve.com nennt jetzt den 16. Dezember 2026 als Datum der letzten Aktualisierung, neuer als die Fassung vom 19. Juni 2026, auf der diese Rezension zuerst beruhte. Er nennt weiterhin Werbenetzwerke und KI-Plattformen unter den Dritten, die personenbezogene Daten erhalten, und nennt weiterhin keinen KI-Anbieter. Die Seite des Safety Centers zeigt weiterhin den 12. Dezember 2026.',
           },
           {
             q: 'Erlaubt Swerve AI NSFW-Inhalte oder hat es einen Filter?',
@@ -725,18 +729,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-fr.webp',
-    title: 'Test de Swerve : chat d’histoires et de personnages IA sur iPhone',
-    seoTitle: 'Test de Swerve AI : prix, 18+, vie privée et Android',
+    title: "Test de Swerve : chat d’histoires et de personnages IA sur iPhone et Android",
+    seoTitle: "Avant d’installer Swerve AI : vie privée et âge requis",
     intro:
-      'Swerve: AI Chat & Stories est une application iPhone de MSPW Labs, Inc. pour discuter avec des personnages IA et jouer des histoires à embranchements. Ce test présente ce que documentent sa fiche App Store, son site, son avis de confidentialité et ses conditions, ce qu’ils laissent de côté, et comment l’application se compare aux applications de jeu de rôle qui tournent sur votre propre matériel.',
+      'Swerve: AI Chat & Stories est une application iPhone et Android de MSPW Labs, Inc. pour discuter avec des personnages IA et jouer des histoires à embranchements. Ce test présente ce que documentent sa fiche App Store, son site, son avis de confidentialité et ses conditions, ce qu’ils laissent de côté, et comment l’application se compare aux applications de jeu de rôle qui tournent sur votre propre matériel.',
     metaDescription:
-      'Test de Swerve AI sur iPhone : appli gratuite avec achats intégrés, classement 18+, ce que dit l’avis de confidentialité et statut d’Android et du web.',
+      "Swerve AI dit avoir partagé des identifiants avec des régies publicitaires et ne nomme aucun fournisseur d’IA. Âge, prix, Android et alternatives.",
     twitterDescription:
-      'Test de Swerve AI : prix, classement 18+, ce que dit l’avis de confidentialité sur les conversations, et pourquoi Android et le web sont en liste d’attente.',
+      "Swerve AI dit avoir partagé des identifiants avec des régies publicitaires et ne nomme aucun fournisseur d’IA. Âge, prix, Android et alternatives.",
     audience:
       'Propriétaires d’iPhone qui comparent une application de jeu de rôle et d’histoires IA — fonctions, prix, confidentialité, classement par âge, limites et alternatives locales.',
     readTime: '6 min de lecture',
@@ -758,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories est une appli iPhone de chat avec personnages IA et d’histoires à embranchements, gratuite à télécharger avec achats intégrés, sans dépôt public trouvé, en service en ligne et non en IA locale.** Version 1.35.0 (11 décembre 2026), sources publiques, sans essais pratiques.',
+      '**Swerve: AI Chat & Stories est une appli iPhone et Android de chat avec personnages IA et d’histoires à embranchements, gratuite à télécharger avec achats intégrés, sans dépôt public trouvé, en service en ligne et non en IA locale.** Version 1.36.0 (24 décembre 2026), sources publiques, sans essais pratiques.',
     quickAnswerTop: {
       fr: {
         question: 'Swerve vaut-il l’installation pour le chat avec personnages IA et les histoires sur iPhone ?',
@@ -769,13 +773,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Commandes d’histoire : scènes multi-personnages, personas, mémoire épinglée, balayage, modification et embranchement depuis n’importe quel message.',
           'Téléchargement gratuit ; une offre Pro et des packs de gems sont des achats intégrés.',
           'L’avis de confidentialité indique que des identifiants et de l’activité Internet ont été vendus ou partagés avec des réseaux publicitaires au cours des 12 derniers mois.',
-          'Les versions Android et web n’existent que sous forme de liste d’attente.',
+          "Une application Android est sur Google Play ; la version web n’existe que sur liste d’attente.",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: 'Réponse rapide', anchor: 'quick-answer' },
+      { label: 'Réponse rapide', anchor: 'quick-answer' }, { label: "Avant d’installer Swerve", anchor: 'before-you-install' },
       { label: 'Obtenir Swerve', anchor: 'get-it' },
       { label: 'Swerve en un coup d’œil', anchor: 'at-a-glance' },
       { label: 'Ce qu’est Swerve', anchor: 'what-is-swerve' },
@@ -799,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Swerve, de MSPW Labs, Inc., est une application iPhone freemium pour discuter avec des personnages IA et jouer des histoires à embranchements.',
+            text: 'Swerve, de MSPW Labs, Inc., est une application freemium pour iPhone et Android pour discuter avec des personnages IA et jouer des histoires à embranchements.',
           },
           {
             type: 'plain-terms',
@@ -807,18 +811,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Version examinée : 1.35.0, telle qu’affichée sur la [fiche App Store](https://apps.apple.com/fr/app/swerve-ai-chat-stories/id6754301136).',
+          'Version examinée : 1.36.0, telle qu’affichée sur la [fiche App Store](https://apps.apple.com/fr/app/swerve-ai-chat-stories/id6754301136).',
           'Où elle tourne : la fiche, le site et l’avis ne citent ni modèle d’IA ni hébergeur, et aucun mode sur l’appareil n’est documenté.',
           'Âge : classée 18+ sur l’App Store, avec des contenus sexuels ou de nudité fréquents indiqués dans les détails de classement.',
           'Langue : la fiche est uniquement en anglais.',
           'Ouverture : pas de code public connu ; aucun dépôt public n’a été trouvé.',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Avant d’installer Swerve","content":"**Swerve est un service en ligne pour adultes, et son propre avis de confidentialité signale un partage de données avec des réseaux publicitaires.**","items":["Ce que l’accroche ne dit pas : l’[avis de confidentialité](https://www.getswerve.com/privacy) indique que des identifiants et l’activité internet ont été vendus ou partagés avec des réseaux publicitaires au cours des 12 derniers mois. Aucun fournisseur d’IA n’est nommé.","Âge : les conditions exigent au moins 18 ans et l’App Store classe l’appli 18+, mais la [fiche Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) affichait une classification « Teen » et des publicités lors de la consultation.","Prudence : selon la [page d’assistance](https://www.getswerve.com/support), Google Play est la seule source Android ; le développeur met en garde contre les copies. Les [règles de contenu](https://www.getswerve.com/content-guidelines) interdisent le contenu explicite.","Alternatives sur votre propre installation : [RisuAI](/fr/power-local-llm/risuai-review) et [Agnai](/fr/power-local-llm/agnai-review), tous deux open source.","Ce que cette page ajoute : le prix de chaque type d’achat, l’avis sur les données en clair et une comparaison de fonctions, vérifiés dans des sources publiques."],"note":"Consulté le 24 décembre 2026 sur les boutiques américaines ; PromptQuorum n’a ni installé ni testé Swerve."},
       getItSwerve: {
         id: 'get-it',
         title: 'Obtenir Swerve',
         content: [
-          '**Swerve est distribuée via l’Apple App Store, uniquement pour iPhone.** Le téléchargement pèse 126,6 Mo et il est gratuit, avec des achats intégrés.',
+          "**Swerve est distribuée via l’Apple App Store et Google Play.** Le téléchargement sur iPhone pèse 127,5 Mo ; les deux applications sont gratuites, avec des achats intégrés.",
         ],
         columns: ['Canal', 'Où l’obtenir'],
         rows: [
@@ -839,21 +844,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où l’obtenir': '[Conditions générales de Swerve](https://www.getswerve.com/terms)',
           },
         ],
-        note: 'Le site ne propose Android que sous forme de [liste d’attente](https://www.getswerve.com/android), et la version web aussi. Aucun dépôt public du code source n’a été trouvé.',
+        note: "L’application Android est sur [Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) ; la version web reste une [liste d’attente](https://www.getswerve.com/android). Aucun dépôt public du code source n’a été trouvé.",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve en un coup d’œil',
         columns: ['Critère', 'Swerve'],
         rows: [
-          { 'Critère': 'Plateforme', 'Swerve': 'iPhone, iOS 18.0+' },
+          { 'Critère': 'Plateforme', 'Swerve': 'iPhone (iOS 18.0+), Android' },
           { 'Critère': 'Prix', 'Swerve': 'Gratuit, achats intégrés' },
           { 'Critère': 'Licence', 'Swerve': 'Aucun dépôt public trouvé' },
           { 'Critère': 'Fonctionne hors ligne', 'Swerve': 'Aucun mode local documenté' },
           { 'Critère': 'Chats de groupe', 'Swerve': 'Oui, plusieurs personnages par histoire' },
           { 'Critère': 'Lorebooks / world info', 'Swerve': 'Non mentionné dans la fiche' },
           { 'Critère': 'Classement par âge', 'Swerve': '18+' },
-          { 'Critère': 'Version / dernière MAJ', 'Swerve': '1.35.0 / 11 décembre 2026' },
+          { 'Critère': 'Version / dernière MAJ', 'Swerve': '1.36.0 / 24 décembre 2026' },
           { 'Critère': 'Note App Store', 'Swerve': '4.7 sur 5, des dizaines de milliers de notes (App Store US)' },
           { 'Critère': 'Langue de l’interface', 'Swerve': 'Anglais' },
         ],
@@ -887,10 +892,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Prix, confidentialité et données',
         content: [
           '**Swerve se télécharge gratuitement, avec des achats intégrés pour une offre Pro, des packs de gems et, sur certains stores, une offre Swerve Lite.** Sur le store français, Pro coûte 14,99 € et les packs de gems commencent à 2,99 €. La fiche ne dit pas ce que Pro ou les gems débloquent ; vérifiez donc d’abord l’écran de paiement dans l’application.',
-          '**Selon l’avis de confidentialité, mis à jour pour la dernière fois le 23 novembre 2026, Swerve collecte noms, adresses e-mail et noms d’utilisateur, ainsi que l’adresse IP, les identifiants d’appareil et d’application, l’activité dans l’application et les rapports de plantage.** Les paiements passent par Apple et RevenueCat, et la connexion via Facebook ou X peut transmettre des informations de profil comme le nom, l’e-mail, la liste d’amis et la photo.',
+          '**Selon l’avis de confidentialité, mis à jour pour la dernière fois le 16 décembre 2026, Swerve collecte noms, adresses e-mail et noms d’utilisateur, ainsi que l’adresse IP, les identifiants d’appareil et d’application, l’activité dans l’application et les rapports de plantage.** Les paiements passent par Apple et RevenueCat, et la connexion via Facebook ou X peut transmettre des informations de profil comme le nom, l’e-mail, la liste d’amis et la photo.',
           '**L’avis indique aussi que des identifiants et de l’activité Internet ont été vendus ou partagés avec des réseaux publicitaires au cours des 12 derniers mois, et l’étiquette App Store liste des identifiants servant à vous suivre sur les applications et sites d’autres entreprises.** Il ne cite aucun fournisseur d’IA, ne mentionne les « plateformes d’IA » que comme catégorie de destinataires, et ne précise pas si les conversations servent à entraîner des modèles. Ce sont des déclarations du développeur ; ce test n’a pas inspecté le trafic réseau.',
-          '**La version de l’avis du 23 novembre 2026 cite aussi les données de géolocalisation et les informations audio, électroniques, visuelles ou similaires parmi les catégories de données personnelles que la société dit avoir communiquées à des tiers à des fins commerciales au cours des douze derniers mois.** L’avis ne précise pas si l’appli collecte la position exacte ou des enregistrements ; écrivez à [support@getswerve.com](mailto:support@getswerve.com) si cela compte pour vous. Ce test n’a pas inspecté le trafic réseau.',
-          '**La page Safety Center du développeur, mise à jour le 25 mai 2026, indique que Swerve utilise une classification par IA pour détecter en temps réel les contenus d’automutilation dans les messages, bloque la réponse du personnage à un message signalé et affiche des ressources d’aide en cas de crise.** C’est la description du développeur lui-même ; ce test n’a pas vérifié le comportement réel de l’application.',
+          '**La version de l’avis du 16 décembre 2026 cite aussi les données de géolocalisation et les informations audio, électroniques, visuelles ou similaires parmi les catégories de données personnelles que la société dit avoir communiquées à des tiers à des fins commerciales au cours des douze derniers mois.** L’avis ne précise pas si l’appli collecte la position exacte ou des enregistrements ; écrivez à [support@getswerve.com](mailto:support@getswerve.com) si cela compte pour vous. Ce test n’a pas inspecté le trafic réseau.',
+          '**La page Safety Center du développeur, mise à jour le 12 décembre 2026, indique que Swerve utilise une classification par IA pour détecter en temps réel les contenus d’automutilation dans les messages, bloque la réponse du personnage à un message signalé et affiche des ressources d’aide en cas de crise.** C’est la description du développeur lui-même ; ce test n’a pas vérifié le comportement réel de l’application.',
         ],
       },
       ageContent: {
@@ -941,10 +946,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Application': 'Swerve',
-            'Plateformes': 'iPhone',
+            'Plateformes': 'iPhone, Android',
             'Prix et licence': 'Freemium, aucun dépôt public trouvé',
             'Où elle tourne': 'Service cloud du développeur',
-            'Différence principale': 'Personnages communautaires prêts à l’emploi ; pas encore de version bureau ni Android',
+            'Différence principale': "Personnages communautaires prêts à l’emploi ; pas de version bureau",
           },
           {
             'Application': '[Agnai](/fr/power-local-llm/agnai-review)',
@@ -984,7 +989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pour qui Swerve n’est pas adapté',
         items: [
           "**Toute personne qui a besoin d’un chat hors ligne ou sur l’appareil.** [Backyard AI](/fr/power-local-llm/backyard-ai-review-local-roleplay) faisait tourner des personnages sur votre ordinateur mais a fermé ; voyez [RisuAI](/fr/power-local-llm/risuai-review) pour des options open source.",
-          '**Les utilisateurs d’Android, de Mac ou de Windows.** Seule une version iPhone existe ; [RisuAI](/fr/power-local-llm/risuai-review) couvre web, bureau et mobile.',
+          "**Les utilisateurs de Mac ou de Windows.** Seules des applications iPhone et Android existent ; [RisuAI](/fr/power-local-llm/risuai-review) couvre web, bureau et mobile.",
           '**Ceux qui exigent l’open source ou une confidentialité stricte.** Aucun dépôt public n’a été trouvé ; lisez d’abord l’avis sous « Prix, confidentialité et données ».',
           '**Les moins de 18 ans.** L’application est classée et destinée aux adultes.',
         ],
@@ -999,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve Pro est-il un abonnement ?',
-            a: 'La fiche ne le dit pas. Les conditions indiquent que les abonnements se renouvellent chaque mois via Apple, peuvent être résiliés dans les réglages d’abonnement Apple, et que toutes les ventes sont définitives.',
+            a: "La fiche ne le dit pas. Les conditions indiquent une facturation mensuelle, une résiliation via la boutique de souscription (Apple ou Google Play) et des ventes définitives.",
           },
           {
             q: 'Puis-je supprimer mon compte Swerve et mes données ?',
@@ -1018,8 +1023,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Le téléchargement est gratuit et l’App Store indique des achats intégrés : Pro, Swerve Lite et packs de gems. La fiche ne précise pas quelles fonctions exigent un achat, et ce test n’a pas essayé la version gratuite.',
           },
           {
-            q: 'Quand Swerve AI arrive-t-elle sur Android et sur le web ?',
-            a: 'Le développeur ne donne aucune date. Sa page d’assistance indique que les deux arrivent « bientôt », qu’il n’existe pas encore d’application Android officielle, d’APK ni de version web, et que les autres applications et sites « Swerve AI » ne viennent pas de l’entreprise.',
+            q: "Swerve AI existe-t-elle sur Android et sur le web ?",
+            a: "Sur Android, oui : le développeur renvoie vers sa [fiche Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) comme seul téléchargement Android officiel et ne distribue aucun APK. Il n’existe pas encore de version web officielle, et selon lui les sites proposant Swerve dans un navigateur ne lui sont pas affiliés.",
           },
           {
             q: 'Pourquoi mes conversations Swerve ont-elles disparu ?',
@@ -1027,11 +1032,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle est la dernière version de Swerve et quand a-t-elle été mise à jour ?',
-            a: 'Les données de recherche iTunes de la fiche App Store indiquaient la version 1.35.0, publiée le 11 décembre 2026, avec la note de version « Bug fixes and performance improvements ». Elles ont été lues le 12 décembre 2026, et c’est la version couverte par ce test. La dernière mise à jour de l’éditeur date de moins d’un mois : l’appli est donc activement maintenue.',
+            a: 'Les données de recherche iTunes de la fiche App Store indiquaient la version 1.36.0, publiée le 24 décembre 2026, avec la note de version « Bug fixes and performance improvements ». Elles ont été lues le 24 décembre 2026, et c’est la version couverte par ce test. La dernière mise à jour de l’éditeur date de moins d’un mois : l’appli est donc activement maintenue.',
           },
           {
             q: 'L’avis de confidentialité de Swerve a-t-il changé récemment ?',
-            a: 'Oui. L’avis de confidentialité de getswerve.com affiche désormais le 23 novembre 2026 comme date de dernière mise à jour, plus récente que la version du 19 juin 2026 sur laquelle ce test s’appuyait d’abord. Il cite toujours les régies publicitaires et les plateformes d’IA parmi les tiers qui reçoivent des données personnelles, et ne nomme toujours aucun fournisseur d’IA. La page du Centre de sécurité affiche toujours le 25 mai 2026.',
+            a: 'Oui. L’avis de confidentialité de getswerve.com affiche désormais le 16 décembre 2026 comme date de dernière mise à jour, plus récente que la version du 19 juin 2026 sur laquelle ce test s’appuyait d’abord. Il cite toujours les régies publicitaires et les plateformes d’IA parmi les tiers qui reçoivent des données personnelles, et ne nomme toujours aucun fournisseur d’IA. La page du Centre de sécurité affiche toujours le 12 décembre 2026.',
           },
           {
             q: 'Swerve AI autorise-t-elle les contenus NSFW ou dispose-t-elle d’un filtre ?',
@@ -1081,18 +1086,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-ja.webp',
-    title: 'Swerveレビュー：iPhone向けAIストーリー＆キャラクターチャット',
-    seoTitle: 'Swerveレビュー：iPhone向けAIキャラチャット',
+    title: "Swerveレビュー：iPhone・Android向けAIストーリー＆キャラクターチャット",
+    seoTitle: "Swerve AI導入前に：個人情報と年齢制限の確認",
     intro:
-      'Swerve: AI Chat & Stories は、MSPW Labs, Inc.が提供する、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhoneアプリです。このレビューでは、App Storeの掲載情報、公式サイト、プライバシー通知、利用規約が記載している内容と記載していない点、そして自分のハードウェアで動くロールプレイアプリとの違いを整理します。',
+      'Swerve: AI Chat & Stories は、MSPW Labs, Inc.が提供する、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhone・Android向けアプリです。このレビューでは、App Storeの掲載情報、公式サイト、プライバシー通知、利用規約が記載している内容と記載していない点、そして自分のハードウェアで動くロールプレイアプリとの違いを整理します。',
     metaDescription:
-      'Swerveのレビュー。AIキャラクターとのチャットとインタラクティブなストーリーを楽しめる無料のiPhoneアプリ。アプリ内課金、18+、クラウド、プライバシー、ローカルの代替も紹介。',
+      "Swerve AIは識別子を広告ネットワークと共有したと通知に記載し、AI提供元は示していません。年齢制限、料金、Android版、代替ツールを紹介します。",
     twitterDescription:
-      'Swerveのレビュー：AIキャラクターチャットと分岐ストーリーのフリーミアムiPhoneアプリ。料金、18+、プライバシー通知、制約、ローカルの代替を解説します。',
+      "Swerve AIは識別子を広告ネットワークと共有したと通知に記載し、AI提供元は示していません。年齢制限、料金、Android版、代替ツールを紹介します。",
     audience:
       'AIロールプレイ・ストーリーアプリを検討中のiPhoneユーザー向け。機能、料金、プライバシー、年齢区分、制約、ローカルで動く代替を扱います。',
     readTime: '6分で読める',
@@ -1111,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories は、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhoneアプリで、ダウンロードは無料でアプリ内課金があり、公開リポジトリは見つかっていません。ローカルAIアプリではなく、オンラインサービスです。** App Storeの掲載情報によると、iOS 18.0以降が必要です。このレビューはバージョン1.35.0（最終更新日：2026年12月11日）が対象で、公開されている掲載情報、公式サイト、プライバシー通知、利用規約に基づいており、実機での検証は行っていません。',
+      '**Swerve: AI Chat & Stories は、AIキャラクターとチャットし、分岐するストーリーを遊べるiPhone・Android向けアプリで、ダウンロードは無料でアプリ内課金があり、公開リポジトリは見つかっていません。ローカルAIアプリではなく、オンラインサービスです。** App Storeの掲載情報によると、iOS 18.0以降が必要です。このレビューはバージョン1.36.0（最終更新日：2026年12月24日）が対象で、公開されている掲載情報、公式サイト、プライバシー通知、利用規約に基づいており、実機での検証は行っていません。',
     quickAnswerTop: {
       ja: {
         question: 'iPhoneでAIキャラクターチャットやストーリーを楽しむなら、Swerveは入れる価値がありますか？',
@@ -1122,13 +1127,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ストーリー操作：複数キャラクターの場面、ペルソナ、固定メモリ、スワイプ、編集、任意のメッセージからの分岐。',
           'ダウンロードは無料。Proプランとジェムパックはアプリ内課金です。',
           'プライバシー通知には、識別子とインターネット活動を過去12か月に広告ネットワークへ販売または共有したと記載されています。',
-          'Android版とWeb版はウェイトリストのみです。',
+          "Android版はGoogle Playで配信中です。Web版はウェイトリストのみです。",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: 'クイックアンサー', anchor: 'quick-answer' },
+      { label: 'クイックアンサー', anchor: 'quick-answer' }, { label: "Swerveをインストールする前に", anchor: 'before-you-install' },
       { label: 'Swerveの入手方法', anchor: 'get-it' },
       { label: 'Swerveの概要', anchor: 'at-a-glance' },
       { label: 'Swerveとは', anchor: 'what-is-swerve' },
@@ -1152,7 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MSPW Labs, Inc.のSwerveは、AIキャラクターとチャットし、分岐するストーリーを遊べるフリーミアムのiPhoneアプリです。',
+            text: 'MSPW Labs, Inc.のSwerveは、AIキャラクターとチャットし、分岐するストーリーを遊べるフリーミアムのiPhone・Android向けアプリです。',
           },
           {
             type: 'plain-terms',
@@ -1160,18 +1165,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'レビュー対象バージョン：1.35.0（[App Storeの掲載情報](https://apps.apple.com/jp/app/swerve-ai-chat-stories/id6754301136)に表示）。',
+          'レビュー対象バージョン：1.36.0（[App Storeの掲載情報](https://apps.apple.com/jp/app/swerve-ai-chat-stories/id6754301136)に表示）。',
           '動作場所：掲載情報、公式サイト、通知のいずれもAIモデルやホストを明示しておらず、オンデバイスモードの記載もありません。',
           '年齢：App Storeでは18+。年齢区分の詳細には、性的な内容やヌードが頻繁に含まれると記載されています。',
           '言語：掲載情報は英語のみです。',
           'オープン性：公開コードは確認できていません。公開リポジトリは見つかりませんでした。',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Swerveをインストールする前に","content":"**Swerveは成人向けのオンラインサービスで、自社のプライバシー通知に広告ネットワークとのデータ共有が記載されています。**","items":["見出しに出ない点：[プライバシー通知](https://www.getswerve.com/privacy)には、過去12か月に識別子とインターネット上の活動を広告ネットワークへ販売または共有したとあります。AI提供元は示されていません。","年齢：規約は18歳以上を条件とし、App Storeの区分は18+ですが、[Google Playのページ](https://play.google.com/store/apps/details?id=com.mspwl.swerve)は確認時に「Teen」区分と広告ありの表示でした。","注意：[サポートページ](https://www.getswerve.com/support)によるとAndroid版の入手先はGoogle Playだけで、開発元は偽アプリや偽サイトに注意を促しています。[コンテンツ規定](https://www.getswerve.com/content-guidelines)は露骨な内容を認めていません。","自分の環境で動かす代替：オープンソースの[RisuAI](/ja/power-local-llm/risuai-review)と[Agnai](/ja/power-local-llm/agnai-review)です。","このページで追加している内容：課金の種類ごとの価格、データ通知の平易な説明、機能比較を公開情報で確認しています。"],"note":"2026年12月24日に米国ストアで確認。PromptQuorumはSwerveをインストールもテストもしていません。"},
       getItSwerve: {
         id: 'get-it',
         title: 'Swerveの入手方法',
         content: [
-          '**SwerveはApple App Store経由で配布されるiPhone専用アプリです。** ダウンロードサイズは126.6 MBで、無料（アプリ内課金あり）です。',
+          "**SwerveはApple App StoreとGoogle Playで配布されています。** iPhone版のダウンロードサイズは127.5 MBで、どちらも無料（アプリ内課金あり）です。",
         ],
         columns: ['入手経路', '入手先'],
         rows: [
@@ -1192,21 +1198,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[Swerveの利用規約](https://www.getswerve.com/terms)',
           },
         ],
-        note: '公式サイトではAndroid版は[ウェイトリスト](https://www.getswerve.com/android)のみで、Web版もウェイトリストです。公開されているソースリポジトリは見つかりませんでした。',
+        note: "Android版は[Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve)にあり、Web版は引き続き[ウェイトリスト](https://www.getswerve.com/android)です。公開されているソースリポジトリは見つかりませんでした。",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerveの概要',
         columns: ['項目', 'Swerve'],
         rows: [
-          { '項目': 'プラットフォーム', 'Swerve': 'iPhone、iOS 18.0以降' },
+          { '項目': 'プラットフォーム', 'Swerve': 'iPhone（iOS 18.0以降）、Android' },
           { '項目': '価格', 'Swerve': '無料（アプリ内課金あり）' },
           { '項目': 'ライセンス', 'Swerve': '公開リポジトリは見つかっていません' },
           { '項目': 'オフライン動作', 'Swerve': 'オンデバイスモードの記載なし' },
           { '項目': 'グループチャット', 'Swerve': '可（1つのストーリーに複数キャラ）' },
           { '項目': 'ロアブック／ワールド情報', 'Swerve': '掲載情報に記載なし' },
           { '項目': '年齢区分', 'Swerve': '18+' },
-          { '項目': 'バージョン／最終更新', 'Swerve': '1.35.0／2026年12月11日' },
+          { '項目': 'バージョン／最終更新', 'Swerve': '1.36.0／2026年12月24日' },
           { '項目': 'App Storeの評価', 'Swerve': '5段階中4.7、数万件の評価（米国App Store）' },
           { '項目': 'UI言語', 'Swerve': '英語' },
         ],
@@ -1240,10 +1246,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '料金・プライバシー・データ',
         content: [
           '**Swerveは無料でダウンロードでき、Proプラン、ジェムパック、一部のストアではSwerve Liteプランがアプリ内課金で用意されています。** 日本のストアではProが¥2,000、ジェムパックは¥400からです。掲載情報にはProやジェムで何が使えるようになるか記載がないため、まずアプリ内の購入画面を確認してください。',
-          '**プライバシー通知（最終更新日：2026年11月23日）によると、Swerveは氏名、メールアドレス、ユーザー名のほか、IPアドレス、デバイスID・アプリID、アプリの利用状況、クラッシュレポートを収集します。** 決済はAppleとRevenueCat経由で処理され、FacebookやXでログインすると、氏名、メール、友達リスト、写真などのプロフィール情報が共有される場合があります。',
+          '**プライバシー通知（最終更新日：2026年12月16日）によると、Swerveは氏名、メールアドレス、ユーザー名のほか、IPアドレス、デバイスID・アプリID、アプリの利用状況、クラッシュレポートを収集します。** 決済はAppleとRevenueCat経由で処理され、FacebookやXでログインすると、氏名、メール、友達リスト、写真などのプロフィール情報が共有される場合があります。',
           '**通知には、識別子とインターネット活動を過去12か月に広告ネットワークへ販売または共有したとも記載されており、App Storeのラベルには、他社のアプリやWebサイトをまたいでユーザーを追跡するために使われる識別子が挙げられています。** AIプロバイダーは明記されず、「AIプラットフォーム」は受領者のカテゴリとして挙げられているだけで、チャットがモデルの学習に使われるかどうかも書かれていません。これらは開発元自身の記述であり、このレビューではネットワーク通信の検査は行っていません。',
-          '**2026年11月23日付のプライバシー通知は、過去12か月間に事業目的で第三者に開示したと同社が述べる個人情報のカテゴリーに、位置情報と、音声・電子・視覚などに関する情報も挙げています。** 通知には、アプリが正確な位置情報や録音を収集するかどうかは書かれていません。気になる場合は[support@getswerve.com](mailto:support@getswerve.com)に問い合わせてください。このレビューではネットワーク通信は調べていません。',
-          '**開発元のSafety Centerページ（最終更新2026年5月25日）によると、SwerveはAIによる分類でメッセージ内の自傷に関する内容をリアルタイムに検出し、該当メッセージへのキャラクターの返信を止めて、危機時の相談先を表示します。** これは開発元自身の説明であり、このレビューではアプリの実際の挙動を試していません。',
+          '**2026年12月16日付のプライバシー通知は、過去12か月間に事業目的で第三者に開示したと同社が述べる個人情報のカテゴリーに、位置情報と、音声・電子・視覚などに関する情報も挙げています。** 通知には、アプリが正確な位置情報や録音を収集するかどうかは書かれていません。気になる場合は[support@getswerve.com](mailto:support@getswerve.com)に問い合わせてください。このレビューではネットワーク通信は調べていません。',
+          '**開発元のSafety Centerページ（最終更新2026年12月12日）によると、SwerveはAIによる分類でメッセージ内の自傷に関する内容をリアルタイムに検出し、該当メッセージへのキャラクターの返信を止めて、危機時の相談先を表示します。** これは開発元自身の説明であり、このレビューではアプリの実際の挙動を試していません。',
         ],
       },
       ageContent: {
@@ -1294,10 +1300,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'アプリ': 'Swerve',
-            '対応プラットフォーム': 'iPhone',
+            '対応プラットフォーム': 'iPhone, Android',
             '価格とライセンス': 'フリーミアム、公開リポジトリは見つかっていません',
             '動作場所': '開発元のクラウドサービス',
-            '主な違い': '用意済みのコミュニティキャラクター。デスクトップ版・Android版はまだなし',
+            '主な違い': "用意済みのコミュニティキャラクター。デスクトップ版はなし",
           },
           {
             'アプリ': '[Agnai](/ja/power-local-llm/agnai-review)',
@@ -1337,7 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Swerveが向いていない人',
         items: [
           "**オフラインやオンデバイスのチャットが必要な人。** [Backyard AI](/ja/power-local-llm/backyard-ai-review-local-roleplay)はキャラクターを自分のPCで動かせましたが、サービスを終了しました。オープンソースの選択肢は[RisuAI](/ja/power-local-llm/risuai-review)を参照してください。",
-          '**Android、Mac、Windowsのユーザー。** iPhone版しかありません。[RisuAI](/ja/power-local-llm/risuai-review)はWeb、デスクトップ、モバイルに対応しています。',
+          "**Mac、Windowsのユーザー。** iPhone版とAndroid版しかありません。[RisuAI](/ja/power-local-llm/risuai-review)はWeb、デスクトップ、モバイルに対応しています。",
           '**オープンソースや厳格なプライバシーが必要な人。** 公開リポジトリは見つかっていません。まず「料金・プライバシー・データ」の通知の内容を確認してください。',
           '**18歳未満の人。** このアプリは成人向けの区分・想定です。',
         ],
@@ -1352,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve Proはサブスクリプションですか？',
-            a: '掲載情報には記載がありません。規約には、サブスクリプションはApple経由で毎月更新され、Appleのサブスクリプション設定で解約でき、すべての販売は最終であると記載されています。',
+            a: "掲載情報には記載がありません。規約によると月単位の請求で、解約は登録したストア（AppleまたはGoogle Play）で行い、すべての販売は最終です。",
           },
           {
             q: 'Swerveのアカウントとデータは削除できますか？',
@@ -1371,8 +1377,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'ダウンロードは無料で、App Storeにはアプリ内課金（Pro、Swerve Lite、ジェムパック）が表示されています。掲載情報には、どの機能に購入が必要かは書かれておらず、このレビューでは無料プランを試していません。',
           },
           {
-            q: 'Swerve AIはいつAndroidとウェブに対応しますか？',
-            a: '開発元は日付を示していません。サポートページには、どちらも「近日公開」とあり、公式のAndroidアプリ、APK、ウェブ版はまだ存在せず、「Swerve AI」を名乗る他のアプリやサイトは同社のものではないと記されています。',
+            q: "Swerve AIはAndroidとウェブで使えますか？",
+            a: "Androidは対応しています。開発元は[Google Playのページ](https://play.google.com/store/apps/details?id=com.mspwl.swerve)を唯一の公式Androidダウンロード先とし、APKファイルは配布していません。公式のウェブ版はまだなく、ブラウザーでSwerveのチャットを提供するサイトは無関係だと開発元は述べています。",
           },
           {
             q: 'Swerveのチャットが消えたのはなぜですか？',
@@ -1380,11 +1386,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerveの最新バージョンはいつ更新されましたか？',
-            a: 'App Store掲載情報のiTunes検索データでは、バージョン1.35.0が2026年12月11日にリリースされており、リリースノートは「Bug fixes and performance improvements」でした。2026年12月12日に確認したもので、このレビューが対象とするバージョンです。開発元の最終更新から1か月たっていないため、アプリは活発に保守されています。',
+            a: 'App Store掲載情報のiTunes検索データでは、バージョン1.36.0が2026年12月24日にリリースされており、リリースノートは「Bug fixes and performance improvements」でした。2026年12月24日に確認したもので、このレビューが対象とするバージョンです。開発元の最終更新から1か月たっていないため、アプリは活発に保守されています。',
           },
           {
             q: 'Swerveのプライバシー通知は最近変わりましたか？',
-            a: 'はい。getswerve.comのプライバシー通知の最終更新日は2026年11月23日となっており、このレビューが最初に対象とした2026年6月19日版より新しくなっています。個人情報を受け取る第三者として広告ネットワークとAIプラットフォームが引き続き挙げられており、AIプロバイダー名は引き続き示されていません。セーフティセンターのページは引き続き2026年5月25日付です。',
+            a: 'はい。getswerve.comのプライバシー通知の最終更新日は2026年12月16日となっており、このレビューが最初に対象とした2026年6月19日版より新しくなっています。個人情報を受け取る第三者として広告ネットワークとAIプラットフォームが引き続き挙げられており、AIプロバイダー名は引き続き示されていません。セーフティセンターのページは引き続き2026年12月12日付です。',
           },
           {
             q: 'Swerve AIはNSFWコンテンツを許可していますか？フィルターはありますか？',
@@ -1434,18 +1440,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-zh.webp',
-    title: 'Swerve评测：面向iPhone的AI故事与角色聊天应用',
-    seoTitle: 'Swerve评测：iPhone上的AI角色聊天与故事应用',
+    title: "Swerve评测：面向iPhone和Android的AI故事与角色聊天应用",
+    seoTitle: "安装 Swerve AI 之前：隐私与年龄限制须知",
     intro:
-      'Swerve: AI Chat & Stories 是MSPW Labs, Inc.推出的iPhone应用，可与AI角色聊天并游玩分支故事。本评测梳理其App Store页面、官网、隐私声明和条款中记载的内容、未说明的部分，以及它与可在自有硬件上运行的角色扮演应用相比如何。',
+      'Swerve: AI Chat & Stories 是MSPW Labs, Inc.推出的iPhone和Android应用，可与AI角色聊天并游玩分支故事。本评测梳理其App Store页面、官网、隐私声明和条款中记载的内容、未说明的部分，以及它与可在自有硬件上运行的角色扮演应用相比如何。',
     metaDescription:
-      'Swerve评测：免费的iPhone应用，支持AI角色聊天与互动故事。含应用内购买、18+分级、云端服务、隐私声明、局限性，以及可本地运行的角色扮演替代品。',
+      "Swerve AI 的隐私声明称曾向广告网络共享标识符，且未说明 AI 提供方。本页说明年龄分级、价格、官方 Android 应用以及本地替代方案。",
     twitterDescription:
-      'Swerve评测：免费增值的iPhone应用，支持AI角色聊天与分支故事。价格、18+分级、隐私声明、局限性及本地角色扮演替代品。',
+      "Swerve AI 的隐私声明称曾向广告网络共享标识符，且未说明 AI 提供方。本页说明年龄分级、价格、官方 Android 应用以及本地替代方案。",
     audience:
       '正在考虑AI角色扮演与故事应用的iPhone用户——涵盖功能、价格、隐私、年龄分级、局限性以及可本地运行的替代品。',
     readTime: '阅读约6分钟',
@@ -1464,7 +1470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories 是一款用于与AI角色聊天并游玩分支故事的iPhone应用，可免费下载并含应用内购买，未找到公开代码仓库；它是在线服务，而非本地AI应用。** 根据App Store页面，它需要iOS 18.0或更高版本。本评测针对1.35.0版本（最后更新于2026年12月11日），依据公开的页面、官网、隐私声明和条款，并非实际上手测试。',
+      '**Swerve: AI Chat & Stories 是一款用于与AI角色聊天并游玩分支故事的iPhone和Android应用，可免费下载并含应用内购买，未找到公开代码仓库；它是在线服务，而非本地AI应用。** 根据App Store页面，它需要iOS 18.0或更高版本。本评测针对1.36.0版本（最后更新于2026年12月24日），依据公开的页面、官网、隐私声明和条款，并非实际上手测试。',
     quickAnswerTop: {
       zh: {
         question: '想在iPhone上玩AI角色聊天和故事，Swerve值得安装吗？',
@@ -1475,13 +1481,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '故事控制：多角色场景、人设、固定记忆、滑动换回复、编辑，并可从任意消息开启新分支。',
           '免费下载；Pro档位和宝石包为应用内购买。',
           '隐私声明称，过去12个月内标识符和互联网活动数据曾被出售或共享给广告网络。',
-          'Android版和网页版目前仅开放候补名单。',
+          "Android版已上架Google Play；网页版仅开放候补名单。",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: '快速回答', anchor: 'quick-answer' },
+      { label: '快速回答', anchor: 'quick-answer' }, { label: "安装 Swerve 之前", anchor: 'before-you-install' },
       { label: '获取Swerve', anchor: 'get-it' },
       { label: 'Swerve概览', anchor: 'at-a-glance' },
       { label: 'Swerve是什么', anchor: 'what-is-swerve' },
@@ -1505,7 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MSPW Labs, Inc.的Swerve是一款免费增值的iPhone应用，可与AI角色聊天并游玩分支故事。',
+            text: 'MSPW Labs, Inc.的Swerve是一款免费增值的iPhone和Android应用，可与AI角色聊天并游玩分支故事。',
           },
           {
             type: 'plain-terms',
@@ -1513,18 +1519,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '评测版本：1.35.0，见[App Store页面](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)。',
+          '评测版本：1.36.0，见[App Store页面](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)。',
           '运行位置：页面、官网和声明均未说明所用AI模型或托管方，也没有记载设备端模式。',
           '年龄：App Store分级为18+，年龄分级详情列出频繁出现的性内容或裸露。',
           '语言：页面仅提供英文。',
           '开放性：未找到公开代码仓库。',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"安装 Swerve 之前","content":"**Swerve 是面向成年人的在线服务，其自身的隐私声明提到与广告网络共享数据。**","items":["标题没说的部分：[隐私声明](https://www.getswerve.com/privacy) 称，过去 12 个月内标识符和网络活动曾出售或共享给广告网络；声明未说明 AI 提供方。","年龄：条款要求年满 18 岁，App Store 分级为 18+，但读取时 [Google Play 页面](https://play.google.com/store/apps/details?id=com.mspwl.swerve) 显示的是 “Teen” 分级并含广告。","注意：[支持页面](https://www.getswerve.com/support) 称 Google Play 是唯一的 Android 下载来源，开发者提醒提防仿冒应用和网站。[内容准则](https://www.getswerve.com/content-guidelines) 不允许露骨内容。","可在自己环境运行的替代方案：开源的 [RisuAI](/zh/power-local-llm/risuai-review) 和 [Agnai](/zh/power-local-llm/agnai-review)。","本页补充的内容：各类内购的价格、用平实语言解读数据声明，以及功能对比，均依据公开来源核实。"],"note":"2026 年 12 月 24 日读取美国区商店页面；PromptQuorum 未安装或测试 Swerve。"},
       getItSwerve: {
         id: 'get-it',
         title: '获取Swerve',
         content: [
-          '**Swerve通过Apple App Store分发，仅支持iPhone。** 下载大小为126.6 MB，免费下载，含应用内购买。',
+          "**Swerve通过Apple App Store和Google Play分发。** iPhone版下载大小为127.5 MB；两个版本均免费下载，含应用内购买。",
         ],
         columns: ['渠道', '获取方式'],
         rows: [
@@ -1545,21 +1552,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[Swerve条款与条件](https://www.getswerve.com/terms)',
           },
         ],
-        note: '官网上Android版仅提供[候补名单](https://www.getswerve.com/android)，网页版同样是候补名单。未找到公开的源代码仓库。',
+        note: "Android版已上架[Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve)；网页版仍是[候补名单](https://www.getswerve.com/android)。未找到公开的源代码仓库。",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve概览',
         columns: ['属性', 'Swerve'],
         rows: [
-          { '属性': '平台', 'Swerve': 'iPhone，iOS 18.0+' },
+          { '属性': '平台', 'Swerve': 'iPhone（iOS 18.0+）、Android' },
           { '属性': '价格', 'Swerve': '免费，含应用内购买' },
           { '属性': '许可证', 'Swerve': '未找到公开代码仓库' },
           { '属性': '可离线运行', 'Swerve': '未记载设备端模式' },
           { '属性': '群聊', 'Swerve': '支持，一个故事可有多个角色' },
           { '属性': '设定集 / 世界信息', 'Swerve': '页面未说明' },
           { '属性': '年龄分级', 'Swerve': '18+' },
-          { '属性': '版本 / 最近更新', 'Swerve': '1.35.0 / 2026年12月11日' },
+          { '属性': '版本 / 最近更新', 'Swerve': '1.36.0 / 2026年12月24日' },
           { '属性': 'App Store评分', 'Swerve': '4.7 / 5，数万个评分（美国App Store）' },
           { '属性': '界面语言', 'Swerve': '英语' },
         ],
@@ -1593,10 +1600,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '价格、隐私与数据',
         content: [
           '**Swerve可免费下载，应用内购买包括Pro档位、宝石包，部分商店还有Swerve Lite档位。** 在美国商店，Pro售价为$12.49，宝石包起价$2.49。页面没有说明Pro或宝石解锁什么，请先查看应用内的付费页面。',
-          '**隐私声明（最后更新于2026年11月23日）称，Swerve会收集姓名、电子邮件地址和用户名，以及IP地址、设备与应用标识符、应用活动和崩溃报告。** 付款通过Apple和RevenueCat处理；使用Facebook或X登录时，可能会共享姓名、邮箱、好友列表和头像等资料。',
+          '**隐私声明（最后更新于2026年12月16日）称，Swerve会收集姓名、电子邮件地址和用户名，以及IP地址、设备与应用标识符、应用活动和崩溃报告。** 付款通过Apple和RevenueCat处理；使用Facebook或X登录时，可能会共享姓名、邮箱、好友列表和头像等资料。',
           '**声明还称，过去12个月内标识符和互联网活动数据曾被出售或共享给广告网络，App Store隐私标签也列出了用于跨其他公司应用和网站追踪你的标识符。** 声明没有点名任何AI提供方，仅把“AI平台”列为接收方类别，也没有说明聊天内容是否用于训练模型。以上均为开发者自己的说法，本评测未检查网络流量。',
-          '**2026年11月23日版隐私声明还把地理位置数据，以及音频、电子、视觉或类似信息，列入公司称在过去十二个月内出于业务目的向第三方披露的个人信息类别。** 声明没有说明应用是否收集精确位置或录音；如果你在意，请联系[support@getswerve.com](mailto:support@getswerve.com)。本评测未检查网络流量。',
-          '**开发者的Safety Center页面（最后更新于2026年5月25日）称，Swerve使用基于AI的分类实时检测消息中的自残内容，对被标记的消息阻止角色回复，并显示危机求助资源。** 这是开发者自己的说明；本评测没有测试该应用的实际表现。',
+          '**2026年12月16日版隐私声明还把地理位置数据，以及音频、电子、视觉或类似信息，列入公司称在过去十二个月内出于业务目的向第三方披露的个人信息类别。** 声明没有说明应用是否收集精确位置或录音；如果你在意，请联系[support@getswerve.com](mailto:support@getswerve.com)。本评测未检查网络流量。',
+          '**开发者的Safety Center页面（最后更新于2026年12月12日）称，Swerve使用基于AI的分类实时检测消息中的自残内容，对被标记的消息阻止角色回复，并显示危机求助资源。** 这是开发者自己的说明；本评测没有测试该应用的实际表现。',
         ],
       },
       ageContent: {
@@ -1647,10 +1654,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '应用': 'Swerve',
-            '平台': 'iPhone',
+            '平台': 'iPhone, Android',
             '价格与许可证': '免费增值，未找到公开代码仓库',
             '运行位置': '开发者的云端服务',
-            '主要区别': '现成的社区角色；暂无桌面版或Android版',
+            '主要区别': "现成的社区角色；暂无桌面版",
           },
           {
             '应用': '[Agnai](/zh/power-local-llm/agnai-review)',
@@ -1690,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '不适合使用Swerve的人',
         items: [
           "**需要离线或设备端聊天的人。** [Backyard AI](/zh/power-local-llm/backyard-ai-review-local-roleplay) 曾让角色在你自己的电脑上运行，但已停止服务；开源方案请参阅 [RisuAI](/zh/power-local-llm/risuai-review)。",
-          '**Android、Mac或Windows用户。** 目前只有iPhone版；[RisuAI](/zh/power-local-llm/risuai-review)覆盖网页、桌面和移动端。',
+          "**Mac或Windows用户。** 目前只有iPhone和Android应用；[RisuAI](/zh/power-local-llm/risuai-review)覆盖网页、桌面和移动端。",
           '**需要开源或严格隐私保障的人。** 未找到公开代码仓库；请先阅读“价格、隐私与数据”中的声明。',
           '**18岁以下的人。** 该应用按成年人分级，也面向成年人。',
         ],
@@ -1705,7 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve Pro是订阅吗？',
-            a: '页面没有说明。条款称订阅通过Apple按月续订，可在Apple订阅设置中取消，且所有销售均为最终销售。',
+            a: "页面没有说明。条款称按月计费，需在订阅时使用的商店（Apple或Google Play）取消，且所有销售均为最终销售。",
           },
           {
             q: '我能删除Swerve账号和数据吗？',
@@ -1724,8 +1731,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '下载免费，App Store列出了应用内购买：Pro、Swerve Lite和宝石包。页面没有说明哪些功能需要付费，本评测也没有测试免费档。',
           },
           {
-            q: 'Swerve AI什么时候支持Android和网页版？',
-            a: '开发者没有给出日期。其支持页面称两者“即将推出”，目前没有官方Android应用、APK或网页版，并称其他名为“Swerve AI”的应用和网站并非来自该公司。',
+            q: "Swerve AI支持Android和网页版吗？",
+            a: "Android版已经提供：开发者把其[Google Play页面](https://play.google.com/store/apps/details?id=com.mspwl.swerve)列为唯一官方Android下载渠道，不分发APK文件。目前还没有官方网页版，开发者表示在浏览器中提供Swerve聊天的网站与其无关。",
           },
           {
             q: '我的Swerve聊天记录为什么不见了？',
@@ -1733,11 +1740,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve的最新版本是什么，何时更新的？',
-            a: 'App Store页面的iTunes查询数据显示版本为1.35.0，发布于2026年12月11日，更新说明为“Bug fixes and performance improvements”。该数据读取于2026年12月12日，也是本评测对应的版本。开发者最近一次更新距今不到一个月，说明应用仍在积极维护。',
+            a: 'App Store页面的iTunes查询数据显示版本为1.36.0，发布于2026年12月24日，更新说明为“Bug fixes and performance improvements”。该数据读取于2026年12月24日，也是本评测对应的版本。开发者最近一次更新距今不到一个月，说明应用仍在积极维护。',
           },
           {
             q: 'Swerve的隐私声明最近有变化吗？',
-            a: '有。getswerve.com上的隐私声明现在显示最后更新于2026年11月23日，比本评测最初依据的2026年6月19日版本更新。它仍把广告网络和AI平台列为接收个人信息的第三方，仍未说明AI提供方。安全中心页面仍显示2026年5月25日。',
+            a: '有。getswerve.com上的隐私声明现在显示最后更新于2026年12月16日，比本评测最初依据的2026年6月19日版本更新。它仍把广告网络和AI平台列为接收个人信息的第三方，仍未说明AI提供方。安全中心页面仍显示2026年12月12日。',
           },
           {
             q: 'Swerve AI允许NSFW内容吗？有过滤器吗？',
@@ -1787,18 +1794,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-es.webp',
-    title: 'Reseña de Swerve: chat de historias y personajes con IA para iPhone',
-    seoTitle: 'Swerve AI: qué es, precio, privacidad y Android (reseña)',
+    title: "Reseña de Swerve: chat de historias y personajes con IA para iPhone y Android",
+    seoTitle: "Antes de instalar Swerve AI: privacidad y límite de edad",
     intro:
-      'Swerve: AI Chat & Stories es una app para iPhone de MSPW Labs, Inc. para chatear con personajes de IA y jugar historias con ramificaciones. Esta reseña recoge lo que documentan su ficha de la App Store, su sitio web, su aviso de privacidad y sus términos, lo que dejan sin decir y cómo se compara con apps de rol que puedes ejecutar en tu propio hardware.',
+      'Swerve: AI Chat & Stories es una app para iPhone y Android de MSPW Labs, Inc. para chatear con personajes de IA y jugar historias con ramificaciones. Esta reseña recoge lo que documentan su ficha de la App Store, su sitio web, su aviso de privacidad y sus términos, lo que dejan sin decir y cómo se compara con apps de rol que puedes ejecutar en tu propio hardware.',
     metaDescription:
-      'Reseña de Swerve AI para iPhone: qué es, descarga gratis con compras en la app, clasificación 18+, qué dice su aviso de privacidad y si hay Android.',
+      "Swerve AI dice que compartió identificadores con redes de anuncios y no nombra proveedor de IA. Edad, precios, app de Android y alternativas locales.",
     twitterDescription:
-      'Reseña de Swerve AI: qué es, precio, clasificación 18+, qué dice el aviso de privacidad sobre los chats y por qué Android y web siguen en lista de espera.',
+      "Swerve AI dice que compartió identificadores con redes de anuncios y no nombra proveedor de IA. Edad, precios, app de Android y alternativas locales.",
     audience:
       'Usuarios de iPhone que valoran una app de rol e historias con IA — cubre funciones, precios, privacidad, clasificación por edad, límites y alternativas que se ejecutan en local.',
     readTime: '6 min de lectura',
@@ -1820,7 +1827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories es una app para iPhone de chat con personajes de IA e historias ramificadas, de descarga gratuita con compras en la app, sin repositorio público encontrado, servicio en línea, no IA local.** Versión 1.35.0 (11 de diciembre de 2026), fuentes públicas, sin pruebas prácticas.',
+      '**Swerve: AI Chat & Stories es una app para iPhone y Android de chat con personajes de IA e historias ramificadas, de descarga gratuita con compras en la app, sin repositorio público encontrado, servicio en línea, no IA local.** Versión 1.36.0 (24 de diciembre de 2026), fuentes públicas, sin pruebas prácticas.',
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena instalar Swerve para chatear con personajes de IA y jugar historias en el iPhone?',
@@ -1831,13 +1838,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Controles de historia: escenas con varios personajes, personas, memoria fijada, deslizar, editar y ramificar desde cualquier mensaje.',
           'Descarga gratuita; un nivel Pro y paquetes de gemas son compras dentro de la app.',
           'El aviso de privacidad dice que identificadores y actividad en internet se vendieron o compartieron con redes publicitarias en los últimos 12 meses.',
-          'Las versiones para Android y web son solo lista de espera.',
+          "Hay una app para Android en Google Play; la versión web es solo lista de espera.",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: 'Respuesta rápida', anchor: 'quick-answer' },
+      { label: 'Respuesta rápida', anchor: 'quick-answer' }, { label: "Antes de instalar Swerve", anchor: 'before-you-install' },
       { label: 'Conseguir Swerve', anchor: 'get-it' },
       { label: 'Swerve de un vistazo', anchor: 'at-a-glance' },
       { label: 'Qué es Swerve', anchor: 'what-is-swerve' },
@@ -1861,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Swerve, de MSPW Labs, Inc., es una app freemium para iPhone con la que chatear con personajes de IA y jugar historias con ramificaciones.',
+            text: 'Swerve, de MSPW Labs, Inc., es una app freemium para iPhone y Android con la que chatear con personajes de IA y jugar historias con ramificaciones.',
           },
           {
             type: 'plain-terms',
@@ -1869,18 +1876,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Versión analizada: 1.35.0, tal como aparece en la [ficha de la App Store](https://apps.apple.com/es/app/swerve-ai-chat-stories/id6754301136).',
+          'Versión analizada: 1.36.0, tal como aparece en la [ficha de la App Store](https://apps.apple.com/es/app/swerve-ai-chat-stories/id6754301136).',
           'Dónde se ejecuta: la ficha, el sitio y el aviso no nombran ningún modelo de IA ni proveedor de alojamiento, y no se documenta un modo en el dispositivo.',
           'Edad: clasificada 18+ en la App Store, con contenido sexual o desnudez frecuentes en los detalles de clasificación.',
           'Idioma: la ficha está solo en inglés.',
           'Apertura: sin código público conocido; no se encontró un repositorio público.',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar Swerve","content":"**Swerve es un servicio en línea para adultos, y su propio aviso de privacidad informa de datos compartidos con redes publicitarias.**","items":["Lo que el titular no dice: el [aviso de privacidad](https://www.getswerve.com/privacy) indica que identificadores y actividad en internet se vendieron o compartieron con redes publicitarias en los últimos 12 meses. No nombra ningún proveedor de IA.","Edad: los términos exigen 18 años o más y la App Store la clasifica 18+, pero la [ficha de Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) mostraba la clasificación «Teen» y anuncios al consultarla.","Precaución: según la [página de soporte](https://www.getswerve.com/support), Google Play es la única fuente para Android y el desarrollador avisa de copias. Las [normas de contenido](https://www.getswerve.com/content-guidelines) no permiten contenido explícito.","Alternativas en tu propio equipo: [RisuAI](/es/power-local-llm/risuai-review) y [Agnai](/es/power-local-llm/agnai-review), ambas de código abierto.","Lo que añade esta página: el precio de cada tipo de compra, el aviso de datos en palabras claras y una comparación de funciones, comprobados en fuentes públicas."],"note":"Leído el 24 de diciembre de 2026 en las tiendas de EE. UU.; PromptQuorum no ha instalado ni probado Swerve."},
       getItSwerve: {
         id: 'get-it',
         title: 'Conseguir Swerve',
         content: [
-          '**Swerve se distribuye a través de la App Store de Apple como app solo para iPhone.** La descarga pesa 126,6 MB y es gratuita, con compras dentro de la app.',
+          "**Swerve se distribuye a través de la App Store de Apple y de Google Play.** La descarga para iPhone pesa 127,5 MB; ambas apps son gratuitas, con compras dentro de la app.",
         ],
         columns: ['Canal', 'Dónde conseguirla'],
         rows: [
@@ -1901,21 +1909,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde conseguirla': '[Términos y condiciones de Swerve](https://www.getswerve.com/terms)',
           },
         ],
-        note: 'El sitio ofrece Android solo como [lista de espera](https://www.getswerve.com/android), y la versión web también. No se encontró un repositorio público del código fuente.',
+        note: "La app para Android está en [Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve); la versión web sigue siendo una [lista de espera](https://www.getswerve.com/android). No se encontró un repositorio público del código fuente.",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve de un vistazo',
         columns: ['Atributo', 'Swerve'],
         rows: [
-          { 'Atributo': 'Plataforma', 'Swerve': 'iPhone, iOS 18.0+' },
+          { 'Atributo': 'Plataforma', 'Swerve': 'iPhone (iOS 18.0+), Android' },
           { 'Atributo': 'Precio', 'Swerve': 'Gratis, compras en la app' },
           { 'Atributo': 'Licencia', 'Swerve': 'No se encontró un repositorio público' },
           { 'Atributo': 'Funciona sin conexión', 'Swerve': 'Sin modo local documentado' },
           { 'Atributo': 'Chats grupales', 'Swerve': 'Sí, varios personajes por historia' },
           { 'Atributo': 'Lorebooks / world info', 'Swerve': 'No se menciona en la ficha' },
           { 'Atributo': 'Clasificación por edad', 'Swerve': '18+' },
-          { 'Atributo': 'Versión / última act.', 'Swerve': '1.35.0 / 11 de diciembre de 2026' },
+          { 'Atributo': 'Versión / última act.', 'Swerve': '1.36.0 / 24 de diciembre de 2026' },
           { 'Atributo': 'Valoración en la tienda', 'Swerve': '4.7 de 5, decenas de miles de valoraciones (App Store de EE. UU.)' },
           { 'Atributo': 'Idioma de la interfaz', 'Swerve': 'Inglés' },
         ],
@@ -1949,10 +1957,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Precios, privacidad y datos',
         content: [
           '**Swerve se descarga gratis, con compras dentro de la app para un nivel Pro, paquetes de gemas y, en algunas tiendas, un nivel Swerve Lite.** En la tienda española, Pro cuesta 14,99 € y los paquetes de gemas empiezan en 2,99 €. La ficha no dice qué desbloquean Pro ni las gemas, así que revisa primero la pantalla de pago en la app.',
-          '**Según el aviso de privacidad, actualizado por última vez el 23 de noviembre de 2026, Swerve recopila nombres, direcciones de correo y nombres de usuario, además de dirección IP, identificadores de dispositivo y de app, actividad en la app e informes de fallos.** Los pagos pasan por Apple y RevenueCat, e iniciar sesión con Facebook o X puede compartir datos de perfil como nombre, correo, lista de amigos y foto.',
+          '**Según el aviso de privacidad, actualizado por última vez el 16 de diciembre de 2026, Swerve recopila nombres, direcciones de correo y nombres de usuario, además de dirección IP, identificadores de dispositivo y de app, actividad en la app e informes de fallos.** Los pagos pasan por Apple y RevenueCat, e iniciar sesión con Facebook o X puede compartir datos de perfil como nombre, correo, lista de amigos y foto.',
           '**El aviso también dice que identificadores y actividad en internet se vendieron o compartieron con redes publicitarias en los últimos 12 meses, y la etiqueta de la App Store enumera identificadores usados para rastrearte entre apps y sitios web de otras empresas.** No nombra ningún proveedor de IA, menciona las «plataformas de IA» solo como categoría de destinatarios y no aclara si los chats se usan para entrenar modelos. Son declaraciones del propio desarrollador; esta reseña no inspeccionó el tráfico de red.',
-          '**La versión del aviso del 23 de noviembre de 2026 también incluye los datos de geolocalización y la información de audio, electrónica, visual o similar entre las categorías de datos personales que la empresa dice haber comunicado a terceros con fines comerciales en los doce meses anteriores.** El aviso no aclara si la app recopila la ubicación exacta o grabaciones; escribe a [support@getswerve.com](mailto:support@getswerve.com) si te importa. Esta reseña no inspeccionó el tráfico de red.',
-          '**La página Safety Center del desarrollador, actualizada por última vez el 25 de mayo de 2026, dice que Swerve usa una clasificación basada en IA para detectar en tiempo real contenido de autolesiones en los mensajes, bloquea la respuesta del personaje a un mensaje marcado y muestra recursos de ayuda en crisis.** Es la descripción del propio desarrollador; esta reseña no probó cómo se comporta la app.',
+          '**La versión del aviso del 16 de diciembre de 2026 también incluye los datos de geolocalización y la información de audio, electrónica, visual o similar entre las categorías de datos personales que la empresa dice haber comunicado a terceros con fines comerciales en los doce meses anteriores.** El aviso no aclara si la app recopila la ubicación exacta o grabaciones; escribe a [support@getswerve.com](mailto:support@getswerve.com) si te importa. Esta reseña no inspeccionó el tráfico de red.',
+          '**La página Safety Center del desarrollador, actualizada por última vez el 12 de diciembre de 2026, dice que Swerve usa una clasificación basada en IA para detectar en tiempo real contenido de autolesiones en los mensajes, bloquea la respuesta del personaje a un mensaje marcado y muestra recursos de ayuda en crisis.** Es la descripción del propio desarrollador; esta reseña no probó cómo se comporta la app.',
         ],
       },
       ageContent: {
@@ -2003,10 +2011,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Swerve',
-            'Plataformas': 'iPhone',
+            'Plataformas': 'iPhone, Android',
             'Precio y licencia': 'Freemium, no se encontró un repositorio público',
             'Dónde se ejecuta': 'Servicio en la nube del desarrollador',
-            'Diferencia clave': 'Personajes de la comunidad ya hechos; aún sin versión de escritorio ni Android',
+            'Diferencia clave': "Personajes de la comunidad ya hechos; sin versión de escritorio",
           },
           {
             'App': '[Agnai](/es/power-local-llm/agnai-review)',
@@ -2046,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quién no es Swerve',
         items: [
           "**Cualquiera que necesite chat sin conexión o en el dispositivo.** [Backyard AI](/es/power-local-llm/backyard-ai-review-local-roleplay) ejecutaba personajes en tu propio equipo, pero ha cerrado; mira [RisuAI](/es/power-local-llm/risuai-review) para opciones de código abierto.",
-          '**Usuarios de Android, Mac o Windows.** Solo existe una versión para iPhone; [RisuAI](/es/power-local-llm/risuai-review) cubre web, escritorio y móvil.',
+          "**Usuarios de Mac o Windows.** Solo existen apps para iPhone y Android; [RisuAI](/es/power-local-llm/risuai-review) cubre web, escritorio y móvil.",
           '**Quien necesite código abierto o una privacidad estricta.** No se encontró un repositorio público; lee primero el aviso en «Precios, privacidad y datos».',
           '**Menores de 18 años.** La app está clasificada y pensada para adultos.',
         ],
@@ -2061,7 +2069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Swerve Pro es una suscripción?',
-            a: 'La ficha no lo dice. Los términos indican que las suscripciones se renuevan cada mes a través de Apple, se pueden cancelar en los ajustes de suscripciones de Apple y que todas las ventas son definitivas.',
+            a: "La ficha no lo dice. Los términos indican facturación mensual, cancelación en la tienda donde te suscribiste (Apple o Google Play) y que todas las ventas son definitivas.",
           },
           {
             q: '¿Puedo eliminar mi cuenta de Swerve y mis datos?',
@@ -2080,8 +2088,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'La descarga es gratuita y la App Store muestra compras dentro de la app: Pro, Swerve Lite y paquetes de gemas. La ficha no dice qué funciones exigen una compra, y esta reseña no probó el nivel gratuito.',
           },
           {
-            q: '¿Cuándo sale Swerve AI en Android y en la web?',
-            a: 'El desarrollador no da ninguna fecha. Su página de soporte dice que ambas llegarán «pronto», que todavía no existe una app oficial para Android, ni un APK, ni una versión web, y que otras apps y sitios llamados «Swerve AI» no son de la empresa.',
+            q: "¿Está Swerve AI en Android y en la web?",
+            a: "En Android, sí: el desarrollador enlaza su [ficha de Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) como única descarga oficial para Android y no distribuye archivos APK. Todavía no hay versión web oficial, y según el desarrollador los sitios que ofrecen Swerve en el navegador no están afiliados.",
           },
           {
             q: '¿Por qué faltan mis chats de Swerve?',
@@ -2089,11 +2097,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la última versión de Swerve y cuándo se actualizó?',
-            a: 'Los datos de consulta de iTunes de la ficha de la App Store mostraban la versión 1.35.0, publicada el 11 de diciembre de 2026, con la nota de versión «Bug fixes and performance improvements». Se leyeron el 12 de diciembre de 2026 y es la versión que cubre esta reseña. La última actualización del desarrollador tiene menos de un mes, así que la app se mantiene activamente.',
+            a: 'Los datos de consulta de iTunes de la ficha de la App Store mostraban la versión 1.36.0, publicada el 24 de diciembre de 2026, con la nota de versión «Bug fixes and performance improvements». Se leyeron el 24 de diciembre de 2026 y es la versión que cubre esta reseña. La última actualización del desarrollador tiene menos de un mes, así que la app se mantiene activamente.',
           },
           {
             q: '¿Ha cambiado el aviso de privacidad de Swerve recientemente?',
-            a: 'Sí. El aviso de privacidad de getswerve.com muestra ahora el 23 de noviembre de 2026 como fecha de última actualización, más reciente que la versión del 19 de junio de 2026 en la que se basó esta reseña al principio. Sigue citando a las redes publicitarias y a las plataformas de IA entre los terceros que reciben datos personales y sigue sin nombrar a ningún proveedor de IA. La página del Centro de seguridad sigue mostrando el 25 de mayo de 2026.',
+            a: 'Sí. El aviso de privacidad de getswerve.com muestra ahora el 16 de diciembre de 2026 como fecha de última actualización, más reciente que la versión del 19 de junio de 2026 en la que se basó esta reseña al principio. Sigue citando a las redes publicitarias y a las plataformas de IA entre los terceros que reciben datos personales y sigue sin nombrar a ningún proveedor de IA. La página del Centro de seguridad sigue mostrando el 12 de diciembre de 2026.',
           },
           {
             q: '¿Swerve AI permite contenido NSFW o tiene filtro?',
@@ -2143,18 +2151,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-pt.webp',
-    title: 'Análise do Swerve: chat de histórias e personagens com IA para iPhone',
-    seoTitle: 'Análise do Swerve: chat de histórias e personagens com IA',
+    title: "Análise do Swerve: chat de histórias e personagens com IA para iPhone e Android",
+    seoTitle: "Antes de instalar o Swerve AI: dados e limite de idade",
     intro:
-      'Swerve: AI Chat & Stories é um app para iPhone da MSPW Labs, Inc. para conversar com personagens de IA e jogar histórias com ramificações. Esta análise mostra o que a página da App Store, o site, o aviso de privacidade e os termos documentam, o que deixam sem dizer e como o app se compara a apps de roleplay que você pode rodar no seu próprio hardware.',
+      'Swerve: AI Chat & Stories é um app para iPhone e Android da MSPW Labs, Inc. para conversar com personagens de IA e jogar histórias com ramificações. Esta análise mostra o que a página da App Store, o site, o aviso de privacidade e os termos documentam, o que deixam sem dizer e como o app se compara a apps de roleplay que você pode rodar no seu próprio hardware.',
     metaDescription:
-      'Análise do Swerve: app gratuito para iPhone de chat com personagens de IA e histórias ramificadas. Compras no app, 18+, nuvem, privacidade, alternativas.',
+      "O Swerve AI diz ter compartilhado identificadores com redes de anúncios e não cita provedor de IA. Idade, preços, app Android e alternativas locais.",
     twitterDescription:
-      'Análise do Swerve: um app freemium para iPhone de chat com personagens de IA e histórias com ramificações. Preços, classificação 18+, aviso de privacidade, limites e alternativas locais.',
+      "O Swerve AI diz ter compartilhado identificadores com redes de anúncios e não cita provedor de IA. Idade, preços, app Android e alternativas locais.",
     audience:
       'Usuários de iPhone que avaliam um app de roleplay e histórias com IA — cobre recursos, preços, privacidade, classificação etária, limites e alternativas que rodam localmente.',
     readTime: '6 min de leitura',
@@ -2173,7 +2181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories é um app para iPhone de chat com personagens de IA e histórias ramificadas, de download gratuito com compras no app, sem repositório público encontrado, como serviço online e não IA local.** Versão 1.35.0 (11 de dezembro de 2026), fontes públicas, sem testes práticos.',
+      '**Swerve: AI Chat & Stories é um app para iPhone e Android de chat com personagens de IA e histórias ramificadas, de download gratuito com compras no app, sem repositório público encontrado, como serviço online e não IA local.** Versão 1.36.0 (24 de dezembro de 2026), fontes públicas, sem testes práticos.',
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena instalar o Swerve para chat com personagens de IA e histórias no iPhone?',
@@ -2184,13 +2192,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Controles de história: cenas com vários personagens, personas, memória fixada, deslizar, editar e ramificar a partir de qualquer mensagem.',
           'Download gratuito; um nível Pro e pacotes de gemas são compras no app.',
           'O aviso de privacidade diz que identificadores e atividade na internet foram vendidos ou compartilhados com redes de anúncios nos últimos 12 meses.',
-          'As versões para Android e web são apenas lista de espera.',
+          "Há um app Android no Google Play; a versão web é apenas lista de espera.",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: 'Resposta rápida', anchor: 'quick-answer' },
+      { label: 'Resposta rápida', anchor: 'quick-answer' }, { label: "Antes de instalar o Swerve", anchor: 'before-you-install' },
       { label: 'Baixar o Swerve', anchor: 'get-it' },
       { label: 'Swerve em resumo', anchor: 'at-a-glance' },
       { label: 'O que é o Swerve', anchor: 'what-is-swerve' },
@@ -2214,7 +2222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O Swerve, da MSPW Labs, Inc., é um app freemium para iPhone para conversar com personagens de IA e jogar histórias com ramificações.',
+            text: 'O Swerve, da MSPW Labs, Inc., é um app freemium para iPhone e Android para conversar com personagens de IA e jogar histórias com ramificações.',
           },
           {
             type: 'plain-terms',
@@ -2222,18 +2230,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Versão analisada: 1.35.0, como exibida na [página da App Store](https://apps.apple.com/br/app/swerve-ai-chat-stories/id6754301136).',
+          'Versão analisada: 1.36.0, como exibida na [página da App Store](https://apps.apple.com/br/app/swerve-ai-chat-stories/id6754301136).',
           'Onde roda: a página, o site e o aviso não citam nenhum modelo de IA nem provedor de hospedagem, e não há modo no dispositivo documentado.',
           'Idade: classificado 18+ na App Store, com conteúdo sexual ou nudez frequentes nos detalhes da classificação.',
           'Idioma: a página está apenas em inglês.',
           'Abertura: sem código público conhecido; nenhum repositório público foi encontrado.',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar o Swerve","content":"**O Swerve é um serviço online para adultos, e o próprio aviso de privacidade relata compartilhamento de dados com redes de anúncios.**","items":["O que a chamada não diz: o [aviso de privacidade](https://www.getswerve.com/privacy) informa que identificadores e atividade na internet foram vendidos ou compartilhados com redes de anúncios nos últimos 12 meses. Nenhum provedor de IA é citado.","Idade: os termos exigem pelo menos 18 anos e a App Store classifica o app como 18+, mas a [página no Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) mostrava a classificação “Teen” e anúncios quando consultada.","Cuidado: segundo a [página de suporte](https://www.getswerve.com/support), o Google Play é a única fonte para Android e o desenvolvedor alerta para cópias. As [regras de conteúdo](https://www.getswerve.com/content-guidelines) não permitem conteúdo explícito.","Alternativas no seu próprio ambiente: [RisuAI](/pt/power-local-llm/risuai-review) e [Agnai](/pt/power-local-llm/agnai-review), ambos de código aberto.","O que esta página acrescenta: o preço de cada tipo de compra, o aviso de dados em palavras simples e uma comparação de recursos, conferidos em fontes públicas."],"note":"Lido em 24 de dezembro de 2026 nas lojas dos EUA; a PromptQuorum não instalou nem testou o Swerve."},
       getItSwerve: {
         id: 'get-it',
         title: 'Baixar o Swerve',
         content: [
-          '**O Swerve é distribuído pela App Store da Apple como um app só para iPhone.** O download tem 126,6 MB e é gratuito, com compras no app.',
+          "**O Swerve é distribuído pela App Store da Apple e pelo Google Play.** O download no iPhone tem 127,5 MB; os dois apps são gratuitos, com compras no app.",
         ],
         columns: ['Canal', 'Onde obter'],
         rows: [
@@ -2254,21 +2263,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[Termos e condições do Swerve](https://www.getswerve.com/terms)',
           },
         ],
-        note: 'O site oferece o Android apenas como [lista de espera](https://www.getswerve.com/android), e a versão web também. Nenhum repositório público do código-fonte foi encontrado.',
+        note: "O app Android está no [Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve); a versão web continua como [lista de espera](https://www.getswerve.com/android). Nenhum repositório público do código-fonte foi encontrado.",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve em resumo',
         columns: ['Atributo', 'Swerve'],
         rows: [
-          { 'Atributo': 'Plataforma', 'Swerve': 'iPhone, iOS 18.0+' },
+          { 'Atributo': 'Plataforma', 'Swerve': 'iPhone (iOS 18.0+), Android' },
           { 'Atributo': 'Preço', 'Swerve': 'Grátis, compras no app' },
           { 'Atributo': 'Licença', 'Swerve': 'Nenhum repositório público encontrado' },
           { 'Atributo': 'Funciona offline', 'Swerve': 'Sem modo local documentado' },
           { 'Atributo': 'Chats em grupo', 'Swerve': 'Sim, vários personagens por história' },
           { 'Atributo': 'Lorebooks / world info', 'Swerve': 'Não citado na página' },
           { 'Atributo': 'Classificação etária', 'Swerve': '18+' },
-          { 'Atributo': 'Versão / última atualização', 'Swerve': '1.35.0 / 11 de dezembro de 2026' },
+          { 'Atributo': 'Versão / última atualização', 'Swerve': '1.36.0 / 24 de dezembro de 2026' },
           { 'Atributo': 'Avaliação na loja', 'Swerve': '4,7 de 5, dezenas de milhares de avaliações (App Store dos EUA)' },
           { 'Atributo': 'Idioma da interface', 'Swerve': 'Inglês' },
         ],
@@ -2302,10 +2311,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preços, privacidade e dados',
         content: [
           '**O Swerve é gratuito para baixar, com compras no app para um nível Pro, pacotes de gemas e, em algumas lojas, um nível Swerve Lite.** Na loja brasileira, o Pro custa R$ 79,90 e os pacotes de gemas começam em R$ 14,90. A página não diz o que o Pro ou as gemas liberam, então confira primeiro a tela de pagamento no app.',
-          '**Segundo o aviso de privacidade, atualizado pela última vez em 23 de novembro de 2026, o Swerve coleta nomes, endereços de e-mail e nomes de usuário, além de endereço IP, identificadores de dispositivo e de app, atividade no app e relatórios de falhas.** Os pagamentos passam pela Apple e pela RevenueCat, e entrar com Facebook ou X pode compartilhar dados de perfil como nome, e-mail, lista de amigos e foto.',
+          '**Segundo o aviso de privacidade, atualizado pela última vez em 16 de dezembro de 2026, o Swerve coleta nomes, endereços de e-mail e nomes de usuário, além de endereço IP, identificadores de dispositivo e de app, atividade no app e relatórios de falhas.** Os pagamentos passam pela Apple e pela RevenueCat, e entrar com Facebook ou X pode compartilhar dados de perfil como nome, e-mail, lista de amigos e foto.',
           '**O aviso também diz que identificadores e atividade na internet foram vendidos ou compartilhados com redes de anúncios nos últimos 12 meses, e o rótulo da App Store lista identificadores usados para rastrear você em apps e sites de outras empresas.** Ele não cita nenhum provedor de IA, menciona as «plataformas de IA» apenas como categoria de destinatários e não diz se os chats são usados para treinar modelos. São declarações do próprio desenvolvedor; esta análise não inspecionou o tráfego de rede.',
-          '**A versão do aviso de 23 de novembro de 2026 também inclui dados de geolocalização e informações de áudio, eletrônicas, visuais ou semelhantes entre as categorias de dados pessoais que a empresa diz ter divulgado a terceiros para fins comerciais nos doze meses anteriores.** O aviso não esclarece se o app coleta a localização exata ou gravações; escreva para [support@getswerve.com](mailto:support@getswerve.com) se isso for importante para você. Esta análise não inspecionou o tráfego de rede.',
-          '**A página Safety Center do desenvolvedor, atualizada pela última vez em 25 de maio de 2026, diz que o Swerve usa classificação baseada em IA para detectar em tempo real conteúdo de automutilação nas mensagens, bloqueia a resposta do personagem a uma mensagem sinalizada e exibe recursos de ajuda em crise.** É a descrição do próprio desenvolvedor; esta análise não testou como o app se comporta.',
+          '**A versão do aviso de 16 de dezembro de 2026 também inclui dados de geolocalização e informações de áudio, eletrônicas, visuais ou semelhantes entre as categorias de dados pessoais que a empresa diz ter divulgado a terceiros para fins comerciais nos doze meses anteriores.** O aviso não esclarece se o app coleta a localização exata ou gravações; escreva para [support@getswerve.com](mailto:support@getswerve.com) se isso for importante para você. Esta análise não inspecionou o tráfego de rede.',
+          '**A página Safety Center do desenvolvedor, atualizada pela última vez em 12 de dezembro de 2026, diz que o Swerve usa classificação baseada em IA para detectar em tempo real conteúdo de automutilação nas mensagens, bloqueia a resposta do personagem a uma mensagem sinalizada e exibe recursos de ajuda em crise.** É a descrição do próprio desenvolvedor; esta análise não testou como o app se comporta.',
         ],
       },
       ageContent: {
@@ -2356,10 +2365,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'App': 'Swerve',
-            'Plataformas': 'iPhone',
+            'Plataformas': 'iPhone, Android',
             'Preço e licença': 'Freemium, nenhum repositório público encontrado',
             'Onde roda': 'Serviço na nuvem do desenvolvedor',
-            'Diferença principal': 'Personagens da comunidade prontos; ainda sem versão desktop ou Android',
+            'Diferença principal': "Personagens da comunidade prontos; sem versão desktop",
           },
           {
             'App': '[Agnai](/pt/power-local-llm/agnai-review)',
@@ -2399,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem o Swerve não serve',
         items: [
           "**Qualquer pessoa que precise de chat offline ou no dispositivo.** O [Backyard AI](/pt/power-local-llm/backyard-ai-review-local-roleplay) executava personagens no seu próprio computador, mas foi encerrado; veja [RisuAI](/pt/power-local-llm/risuai-review) para opções open source.",
-          '**Usuários de Android, Mac ou Windows.** Só existe uma versão para iPhone; o [RisuAI](/pt/power-local-llm/risuai-review) cobre web, desktop e celular.',
+          "**Usuários de Mac ou Windows.** Só existem apps para iPhone e Android; o [RisuAI](/pt/power-local-llm/risuai-review) cobre web, desktop e celular.",
           '**Quem precisa de código aberto ou de privacidade rigorosa.** Nenhum repositório público foi encontrado; leia primeiro o aviso em «Preços, privacidade e dados».',
           '**Menores de 18 anos.** O app é classificado e destinado a adultos.',
         ],
@@ -2414,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Swerve Pro é uma assinatura?',
-            a: 'A página não diz. Os termos afirmam que as assinaturas são renovadas mensalmente pela Apple, podem ser canceladas nos ajustes de assinaturas da Apple e que todas as vendas são finais.',
+            a: "A página não diz. Os termos informam cobrança mensal, cancelamento pela loja onde você assinou (Apple ou Google Play) e que todas as vendas são finais.",
           },
           {
             q: 'Posso excluir minha conta do Swerve e meus dados?',
@@ -2433,8 +2442,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'O download é gratuito e a App Store lista compras no app: Pro, Swerve Lite e pacotes de gemas. A página não diz quais recursos exigem compra, e esta análise não testou o nível gratuito.',
           },
           {
-            q: 'Quando o Swerve AI chega ao Android e à web?',
-            a: 'O desenvolvedor não informa data. A página de suporte diz que ambos chegam «em breve», que ainda não existe app oficial para Android, APK nem versão web, e que outros apps e sites chamados «Swerve AI» não são da empresa.',
+            q: "O Swerve AI está no Android e na web?",
+            a: "No Android, sim: o desenvolvedor aponta sua [página no Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) como o único download oficial para Android e não distribui arquivos APK. Ainda não há versão web oficial e, segundo o desenvolvedor, sites que oferecem o Swerve no navegador não são afiliados.",
           },
           {
             q: 'Por que meus chats do Swerve sumiram?',
@@ -2442,11 +2451,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a versão mais recente do Swerve e quando foi atualizada?',
-            a: 'Os dados de consulta do iTunes da página da App Store mostravam a versão 1.35.0, lançada em 11 de dezembro de 2026, com a nota de versão "Bug fixes and performance improvements". Foram lidos em 12 de dezembro de 2026 e é a versão coberta por esta análise. A última atualização do desenvolvedor tem menos de um mês, então o app é mantido ativamente.',
+            a: 'Os dados de consulta do iTunes da página da App Store mostravam a versão 1.36.0, lançada em 24 de dezembro de 2026, com a nota de versão "Bug fixes and performance improvements". Foram lidos em 24 de dezembro de 2026 e é a versão coberta por esta análise. A última atualização do desenvolvedor tem menos de um mês, então o app é mantido ativamente.',
           },
           {
             q: 'O aviso de privacidade do Swerve mudou recentemente?',
-            a: 'Sim. O aviso de privacidade em getswerve.com mostra agora 23 de novembro de 2026 como data da última atualização, mais recente que a versão de 19 de junho de 2026 em que esta análise se baseou no início. Ele continua citando redes de anúncios e plataformas de IA entre os terceiros que recebem dados pessoais e continua sem nomear um provedor de IA. A página da Central de Segurança continua mostrando 25 de maio de 2026.',
+            a: 'Sim. O aviso de privacidade em getswerve.com mostra agora 16 de dezembro de 2026 como data da última atualização, mais recente que a versão de 19 de junho de 2026 em que esta análise se baseou no início. Ele continua citando redes de anúncios e plataformas de IA entre os terceiros que recebem dados pessoais e continua sem nomear um provedor de IA. A página da Central de Segurança continua mostrando 12 de dezembro de 2026.',
           },
           {
             q: 'O Swerve AI permite conteúdo NSFW ou tem filtro?',
@@ -2496,18 +2505,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-ar.webp',
-    title: 'مراجعة Swerve: دردشة قصص وشخصيات بالذكاء الاصطناعي على iPhone',
-    seoTitle: 'مراجعة Swerve: دردشة الشخصيات والقصص بالذكاء الاصطناعي',
+    title: "مراجعة Swerve: دردشة قصص وشخصيات بالذكاء الاصطناعي على iPhone وAndroid",
+    seoTitle: "قبل تثبيت Swerve AI: الخصوصية والحد العمري",
     intro:
-      'Swerve: AI Chat & Stories تطبيق iPhone من MSPW Labs, Inc. للدردشة مع شخصيات الذكاء الاصطناعي ولعب قصص متفرعة. تعرض هذه المراجعة ما توثّقه صفحة App Store والموقع الرسمي وإشعار الخصوصية والشروط، وما تتركه دون ذكر، وكيف يقارن التطبيق بتطبيقات لعب الأدوار التي يمكن تشغيلها على جهازك.',
+      'Swerve: AI Chat & Stories تطبيق لأجهزة iPhone وAndroid من MSPW Labs, Inc. للدردشة مع شخصيات الذكاء الاصطناعي ولعب قصص متفرعة. تعرض هذه المراجعة ما توثّقه صفحة App Store والموقع الرسمي وإشعار الخصوصية والشروط، وما تتركه دون ذكر، وكيف يقارن التطبيق بتطبيقات لعب الأدوار التي يمكن تشغيلها على جهازك.',
     metaDescription:
-      'مراجعة Swerve: تطبيق iPhone مجاني للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة. مشتريات داخل التطبيق وتصنيف +18 وخدمة سحابية وخصوصية وبدائل محلية.',
+      "يذكر Swerve AI أنه شارك معرّفات مع شبكات إعلانية، ولا يسمّي مزوّدًا للذكاء الاصطناعي. العمر والأسعار وتطبيق أندرويد وبدائل محلية.",
     twitterDescription:
-      'مراجعة Swerve: تطبيق iPhone بنموذج فريميوم للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة. الأسعار وتصنيف +18 وإشعار الخصوصية والحدود وبدائل محلية.',
+      "يذكر Swerve AI أنه شارك معرّفات مع شبكات إعلانية، ولا يسمّي مزوّدًا للذكاء الاصطناعي. العمر والأسعار وتطبيق أندرويد وبدائل محلية.",
     audience:
       'مستخدمو iPhone الذين يقيّمون تطبيقًا للعب الأدوار والقصص بالذكاء الاصطناعي — يغطي الميزات والأسعار والخصوصية والتصنيف العمري والحدود والبدائل التي تعمل محليًا.',
     readTime: '6 دقائق للقراءة',
@@ -2526,7 +2535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories تطبيق iPhone للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة، مجاني التنزيل مع عمليات شراء داخل التطبيق، دون مستودع عام معروف، وهو خدمة إنترنت لا ذكاء اصطناعيًا محليًا.** الإصدار 1.35.0 (11 ديسمبر 2026)، من مصادر عامة ودون اختبار عملي.',
+      '**Swerve: AI Chat & Stories تطبيق لأجهزة iPhone وAndroid للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة، مجاني التنزيل مع عمليات شراء داخل التطبيق، دون مستودع عام معروف، وهو خدمة إنترنت لا ذكاء اصطناعيًا محليًا.** الإصدار 1.36.0 (24 ديسمبر 2026)، من مصادر عامة ودون اختبار عملي.',
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق Swerve التثبيت للدردشة مع شخصيات الذكاء الاصطناعي ولعب القصص على iPhone؟',
@@ -2537,13 +2546,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'أدوات التحكم في القصة: مشاهد متعددة الشخصيات وشخصيات مستخدم وذاكرة مثبّتة والسحب للتبديل والتعديل والتفرّع من أي رسالة.',
           'التنزيل مجاني؛ أما مستوى Pro وحزم الجواهر فهي مشتريات داخل التطبيق.',
           'يقول إشعار الخصوصية إن المعرّفات والنشاط على الإنترنت بيعت أو شوركت مع شبكات الإعلانات خلال آخر 12 شهرًا.',
-          'نسختا Android والويب متاحتان عبر قائمة الانتظار فقط.',
+          "يتوفّر تطبيق Android على Google Play، أما نسخة الويب فعبر قائمة انتظار فقط.",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: 'إجابة سريعة', anchor: 'quick-answer' },
+      { label: 'إجابة سريعة', anchor: 'quick-answer' }, { label: "قبل أن تثبّت Swerve", anchor: 'before-you-install' },
       { label: 'الحصول على Swerve', anchor: 'get-it' },
       { label: 'Swerve في لمحة', anchor: 'at-a-glance' },
       { label: 'ما هو Swerve', anchor: 'what-is-swerve' },
@@ -2567,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Swerve من MSPW Labs, Inc. تطبيق iPhone بنموذج فريميوم للدردشة مع شخصيات الذكاء الاصطناعي ولعب قصص متفرعة.',
+            text: 'Swerve من MSPW Labs, Inc. تطبيق لأجهزة iPhone وAndroid بنموذج فريميوم للدردشة مع شخصيات الذكاء الاصطناعي ولعب قصص متفرعة.',
           },
           {
             type: 'plain-terms',
@@ -2575,18 +2584,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الإصدار الذي تغطيه المراجعة: 1.35.0 كما يظهر في [صفحة App Store](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).',
+          'الإصدار الذي تغطيه المراجعة: 1.36.0 كما يظهر في [صفحة App Store](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136).',
           'مكان التشغيل: لا تذكر الصفحة ولا الموقع ولا الإشعار أي نموذج ذكاء اصطناعي أو مضيفًا، ولا يوجد وضع على الجهاز موثّق.',
           'العمر: مصنّف +18 في App Store، وتذكر تفاصيل التصنيف محتوى جنسيًا أو عريًا متكررًا.',
           'اللغة: الصفحة متوفرة بالإنجليزية فقط.',
           'الانفتاح: لا يوجد شيفرة عامة معروفة؛ ولم يُعثر على مستودع عام.',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"قبل أن تثبّت Swerve","content":"**Swerve خدمة عبر الإنترنت للبالغين، ويذكر إشعار الخصوصية الخاص به مشاركة بيانات مع شبكات إعلانية.**","items":["ما لا يقوله العنوان: يذكر [إشعار الخصوصية](https://www.getswerve.com/privacy) أن المعرّفات ونشاط الإنترنت بيعت أو شوركت مع شبكات إعلانية خلال الأشهر الاثني عشر الماضية، ولا يسمّي أي مزوّد للذكاء الاصطناعي.","العمر: تشترط الشروط 18 عامًا على الأقل ويصنّفه App Store بـ18+، لكن [صفحة Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) أظهرت عند قراءتها تصنيف Teen وإعلانات.","احذر: تذكر [صفحة الدعم](https://www.getswerve.com/support) أن Google Play هو المصدر الوحيد لنسخة أندرويد، ويحذّر المطوّر من التطبيقات المقلّدة. ولا تسمح [إرشادات المحتوى](https://www.getswerve.com/content-guidelines) بالمحتوى الصريح.","بدائل تعمل على إعدادك الخاص: [RisuAI](/ar/power-local-llm/risuai-review) و[Agnai](/ar/power-local-llm/agnai-review)، وكلاهما مفتوح المصدر.","ما تضيفه هذه الصفحة: سعر كل نوع شراء، وإشعار البيانات بلغة واضحة، ومقارنة الميزات، بعد مراجعتها في مصادر عامة."],"note":"قُرئ في 24 ديسمبر 2026 في المتاجر الأمريكية؛ لم تثبّت PromptQuorum تطبيق Swerve ولم تختبره."},
       getItSwerve: {
         id: 'get-it',
         title: 'الحصول على Swerve',
         content: [
-          '**يُوزَّع Swerve عبر متجر Apple App Store كتطبيق لجهاز iPhone فقط.** حجم التنزيل 126.6 MB وهو مجاني مع مشتريات داخل التطبيق.',
+          "**يُوزَّع Swerve عبر متجر Apple App Store وGoogle Play.** حجم التنزيل على iPhone 127.5 MB، والتطبيقان مجانيان مع مشتريات داخل التطبيق.",
         ],
         columns: ['القناة', 'الحصول عليه'],
         rows: [
@@ -2607,21 +2617,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الحصول عليه': '[شروط Swerve وأحكامه](https://www.getswerve.com/terms)',
           },
         ],
-        note: 'يقدّم الموقع نسخة Android عبر [قائمة انتظار](https://www.getswerve.com/android) فقط، ونسخة الويب كذلك. لم يُعثر على مستودع عام للشيفرة المصدرية.',
+        note: "تطبيق Android متاح على [Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve)، ولا تزال نسخة الويب [قائمة انتظار](https://www.getswerve.com/android). لم يُعثر على مستودع عام للشيفرة المصدرية.",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve في لمحة',
         columns: ['الخاصية', 'Swerve'],
         rows: [
-          { 'الخاصية': 'المنصة', 'Swerve': 'iPhone، iOS 18.0+' },
+          { 'الخاصية': 'المنصة', 'Swerve': 'iPhone (iOS 18.0+)، Android' },
           { 'الخاصية': 'السعر', 'Swerve': 'مجاني مع مشتريات داخل التطبيق' },
           { 'الخاصية': 'الترخيص', 'Swerve': 'لم يُعثر على مستودع عام' },
           { 'الخاصية': 'يعمل دون إنترنت', 'Swerve': 'لا يوجد وضع على الجهاز موثّق' },
           { 'الخاصية': 'دردشات جماعية', 'Swerve': 'نعم، عدة شخصيات في القصة' },
           { 'الخاصية': 'كتب المعلومات / world info', 'Swerve': 'غير مذكورة في الصفحة' },
           { 'الخاصية': 'التصنيف العمري', 'Swerve': '+18' },
-          { 'الخاصية': 'الإصدار / آخر تحديث', 'Swerve': '1.35.0 / 11 ديسمبر 2026' },
+          { 'الخاصية': 'الإصدار / آخر تحديث', 'Swerve': '1.36.0 / 24 ديسمبر 2026' },
           { 'الخاصية': 'تقييم المتجر', 'Swerve': '4.7 من 5، عشرات الآلاف من التقييمات (App Store الأمريكي)' },
           { 'الخاصية': 'لغة الواجهة', 'Swerve': 'الإنجليزية' },
         ],
@@ -2655,10 +2665,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسعار والخصوصية والبيانات',
         content: [
           '**تنزيل Swerve مجاني مع مشتريات داخل التطبيق لمستوى Pro وحزم الجواهر، ولمستوى Swerve Lite في بعض المتاجر.** في متجر الولايات المتحدة يبلغ سعر Pro ‏$12.49 وتبدأ حزم الجواهر من $2.49. لا توضح الصفحة ما الذي يفتحه Pro أو الجواهر، لذا راجع شاشة الدفع في التطبيق أولًا.',
-          '**وفق إشعار الخصوصية الذي حُدّث آخر مرة في 23 نوفمبر 2026، يجمع Swerve الأسماء وعناوين البريد الإلكتروني وأسماء المستخدمين، إضافة إلى عنوان IP ومعرّفات الجهاز والتطبيق ونشاط التطبيق وتقارير الأعطال.** تمر المدفوعات عبر Apple وRevenueCat، وقد يؤدي تسجيل الدخول عبر Facebook أو X إلى مشاركة بيانات الملف الشخصي مثل الاسم والبريد وقائمة الأصدقاء والصورة.',
+          '**وفق إشعار الخصوصية الذي حُدّث آخر مرة في 16 ديسمبر 2026، يجمع Swerve الأسماء وعناوين البريد الإلكتروني وأسماء المستخدمين، إضافة إلى عنوان IP ومعرّفات الجهاز والتطبيق ونشاط التطبيق وتقارير الأعطال.** تمر المدفوعات عبر Apple وRevenueCat، وقد يؤدي تسجيل الدخول عبر Facebook أو X إلى مشاركة بيانات الملف الشخصي مثل الاسم والبريد وقائمة الأصدقاء والصورة.',
           '**ويقول الإشعار أيضًا إن المعرّفات والنشاط على الإنترنت بيعت أو شوركت مع شبكات الإعلانات خلال آخر 12 شهرًا، وتدرج بطاقة App Store معرّفات تُستخدم لتتبعك عبر تطبيقات ومواقع شركات أخرى.** لا يسمّي الإشعار أي مزوّد للذكاء الاصطناعي، ويذكر «منصات الذكاء الاصطناعي» فقط كفئة من المستلمين، ولا يوضح هل تُستخدم المحادثات لتدريب النماذج. هذه تصريحات المطوّر نفسه، ولم تفحص هذه المراجعة حركة الشبكة.',
-          '**تُدرج نسخة الإشعار المؤرخة 23 نوفمبر 2026 أيضًا بيانات الموقع الجغرافي والمعلومات الصوتية والإلكترونية والمرئية أو المشابهة ضمن فئات البيانات الشخصية التي تقول الشركة إنها كشفت عنها لأطراف ثالثة لأغراض تجارية خلال الاثني عشر شهرًا السابقة.** لا يوضح الإشعار ما إذا كان التطبيق يجمع الموقع الدقيق أو تسجيلات؛ راسل [support@getswerve.com](mailto:support@getswerve.com) إذا كان هذا يهمك. لم تفحص هذه المراجعة حركة الشبكة.',
-          '**تقول صفحة Safety Center لدى المطوّر، وآخر تحديث لها 25 مايو 2026، إن Swerve تستخدم تصنيفًا قائمًا على الذكاء الاصطناعي لاكتشاف محتوى إيذاء النفس في الرسائل لحظيًا، وتمنع رد الشخصية على الرسالة المُعلَّمة، وتعرض موارد المساعدة في الأزمات.** هذا وصف المطوّر نفسه، ولم تختبر هذه المراجعة سلوك التطبيق فعليًا.',
+          '**تُدرج نسخة الإشعار المؤرخة 16 ديسمبر 2026 أيضًا بيانات الموقع الجغرافي والمعلومات الصوتية والإلكترونية والمرئية أو المشابهة ضمن فئات البيانات الشخصية التي تقول الشركة إنها كشفت عنها لأطراف ثالثة لأغراض تجارية خلال الاثني عشر شهرًا السابقة.** لا يوضح الإشعار ما إذا كان التطبيق يجمع الموقع الدقيق أو تسجيلات؛ راسل [support@getswerve.com](mailto:support@getswerve.com) إذا كان هذا يهمك. لم تفحص هذه المراجعة حركة الشبكة.',
+          '**تقول صفحة Safety Center لدى المطوّر، وآخر تحديث لها 12 ديسمبر 2026، إن Swerve تستخدم تصنيفًا قائمًا على الذكاء الاصطناعي لاكتشاف محتوى إيذاء النفس في الرسائل لحظيًا، وتمنع رد الشخصية على الرسالة المُعلَّمة، وتعرض موارد المساعدة في الأزمات.** هذا وصف المطوّر نفسه، ولم تختبر هذه المراجعة سلوك التطبيق فعليًا.',
         ],
       },
       ageContent: {
@@ -2709,10 +2719,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'التطبيق': 'Swerve',
-            'المنصات': 'iPhone',
+            'المنصات': 'iPhone, Android',
             'السعر والترخيص': 'فريميوم، لم يُعثر على مستودع عام',
             'مكان التشغيل': 'خدمة سحابية للمطوّر',
-            'الفرق الأساسي': 'شخصيات مجتمع جاهزة؛ لا توجد نسخة سطح مكتب أو Android بعد',
+            'الفرق الأساسي': "شخصيات مجتمع جاهزة؛ لا توجد نسخة سطح مكتب",
           },
           {
             'التطبيق': '[Agnai](/ar/power-local-llm/agnai-review)',
@@ -2752,7 +2762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن لا يناسب Swerve',
         items: [
           "**أي شخص يحتاج إلى دردشة دون اتصال أو على الجهاز.** كان [Backyard AI](/ar/power-local-llm/backyard-ai-review-local-roleplay) يشغّل الشخصيات على حاسوبك لكنه توقف؛ راجع [RisuAI](/ar/power-local-llm/risuai-review) لخيارات مفتوحة المصدر.",
-          '**مستخدمو Android أو Mac أو Windows.** توجد نسخة iPhone فقط؛ ويغطي [RisuAI](/ar/power-local-llm/risuai-review) الويب وسطح المكتب والجوال.',
+          "**مستخدمو Mac أو Windows.** لا توجد سوى تطبيقي iPhone وAndroid؛ ويغطي [RisuAI](/ar/power-local-llm/risuai-review) الويب وسطح المكتب والجوال.",
           '**من يحتاج إلى مصدر مفتوح أو خصوصية صارمة.** لم يُعثر على مستودع عام؛ اقرأ أولًا الإشعار تحت «الأسعار والخصوصية والبيانات».',
           '**من هم دون 18 عامًا.** التطبيق مصنّف للبالغين وموجّه لهم.',
         ],
@@ -2767,7 +2777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Swerve Pro اشتراك؟',
-            a: 'لا تذكر الصفحة ذلك. تنص الشروط على أن الاشتراكات تتجدد شهريًا عبر Apple ويمكن إلغاؤها من إعدادات الاشتراكات في Apple، وأن جميع المبيعات نهائية.',
+            a: "لا تذكر الصفحة ذلك. تنص الشروط على فوترة شهرية، والإلغاء من المتجر الذي اشتركت عبره (Apple أو Google Play)، وأن جميع المبيعات نهائية.",
           },
           {
             q: 'هل يمكنني حذف حسابي وبياناتي في Swerve؟',
@@ -2786,8 +2796,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'التنزيل مجاني، ويعرض App Store مشتريات داخل التطبيق: Pro وSwerve Lite وحزم الجواهر. لا تذكر الصفحة أي الميزات تتطلب شراءً، ولم تختبر هذه المراجعة المستوى المجاني.',
           },
           {
-            q: 'متى يصل Swerve AI إلى أندرويد والويب؟',
-            a: 'لا يذكر المطوّر تاريخًا. تقول صفحة الدعم إن النسختين «قريبًا»، وإنه لا يوجد بعد تطبيق أندرويد رسمي ولا ملف APK ولا نسخة ويب، وإن التطبيقات والمواقع الأخرى باسم «Swerve AI» ليست من الشركة.',
+            q: "هل يتوفّر Swerve AI على أندرويد والويب؟",
+            a: "على أندرويد، نعم: يربط المطوّر [صفحته على Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve) بوصفها التنزيل الرسمي الوحيد لأندرويد ولا يوزّع ملفات APK. لا توجد بعد نسخة ويب رسمية، ويقول المطوّر إن المواقع التي تعرض Swerve في المتصفح لا صلة لها به.",
           },
           {
             q: 'لماذا اختفت محادثاتي في Swerve؟',
@@ -2795,11 +2805,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أحدث إصدار من Swerve ومتى جرى تحديثه؟',
-            a: 'أظهرت بيانات بحث iTunes الخاصة بصفحة App Store الإصدار 1.35.0 الذي صدر في 11 ديسمبر 2026، مع ملاحظة الإصدار "Bug fixes and performance improvements". قُرئت هذه البيانات في 12 ديسمبر 2026، وهذا هو الإصدار الذي تغطيه المراجعة. آخر تحديث من المطوّر عمره أقل من شهر، أي أن التطبيق يُصان بنشاط.',
+            a: 'أظهرت بيانات بحث iTunes الخاصة بصفحة App Store الإصدار 1.36.0 الذي صدر في 24 ديسمبر 2026، مع ملاحظة الإصدار "Bug fixes and performance improvements". قُرئت هذه البيانات في 24 ديسمبر 2026، وهذا هو الإصدار الذي تغطيه المراجعة. آخر تحديث من المطوّر عمره أقل من شهر، أي أن التطبيق يُصان بنشاط.',
           },
           {
             q: 'هل تغيّر إشعار الخصوصية في Swerve مؤخرًا؟',
-            a: 'نعم. يعرض إشعار الخصوصية في getswerve.com الآن تاريخ آخر تحديث هو 23 نوفمبر 2026، وهو أحدث من نسخة 19 يونيو 2026 التي استندت إليها هذه المراجعة في البداية. ما زال يذكر شبكات الإعلانات ومنصات الذكاء الاصطناعي ضمن الأطراف الثالثة التي تتلقى البيانات الشخصية، وما زال لا يسمّي أي مزوّد للذكاء الاصطناعي. وما زالت صفحة مركز الأمان تعرض 25 مايو 2026.',
+            a: 'نعم. يعرض إشعار الخصوصية في getswerve.com الآن تاريخ آخر تحديث هو 16 ديسمبر 2026، وهو أحدث من نسخة 19 يونيو 2026 التي استندت إليها هذه المراجعة في البداية. ما زال يذكر شبكات الإعلانات ومنصات الذكاء الاصطناعي ضمن الأطراف الثالثة التي تتلقى البيانات الشخصية، وما زال لا يسمّي أي مزوّد للذكاء الاصطناعي. وما زالت صفحة مركز الأمان تعرض 12 ديسمبر 2026.',
           },
           {
             q: 'هل يسمح Swerve AI بمحتوى NSFW أو لديه مرشّح؟',
@@ -2849,18 +2859,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-17',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-02',
     theme: 'Creative & Roleplay',
     heroImage: '/images/swerve-ai-review-hero-ko.webp',
-    title: 'Swerve 리뷰: iPhone용 AI 스토리·캐릭터 채팅 앱',
-    seoTitle: 'Swerve 리뷰: iPhone AI 캐릭터 채팅과 스토리',
+    title: "Swerve 리뷰: iPhone·Android용 AI 스토리·캐릭터 채팅 앱",
+    seoTitle: "Swerve AI 설치 전 확인: 개인정보와 연령 제한",
     intro:
-      'Swerve: AI Chat & Stories는 MSPW Labs, Inc.가 만든 iPhone 앱으로, AI 캐릭터와 채팅하고 분기형 스토리를 즐길 수 있습니다. 이 리뷰는 App Store 페이지, 공식 웹사이트, 개인정보 고지, 약관이 밝히는 내용과 밝히지 않는 내용, 그리고 자신의 하드웨어에서 실행할 수 있는 롤플레이 앱과의 비교를 다룹니다.',
+      'Swerve: AI Chat & Stories는 MSPW Labs, Inc.가 만든 iPhone·Android 앱으로, AI 캐릭터와 채팅하고 분기형 스토리를 즐길 수 있습니다. 이 리뷰는 App Store 페이지, 공식 웹사이트, 개인정보 고지, 약관이 밝히는 내용과 밝히지 않는 내용, 그리고 자신의 하드웨어에서 실행할 수 있는 롤플레이 앱과의 비교를 다룹니다.',
     metaDescription:
-      'Swerve 리뷰: AI 캐릭터 채팅과 인터랙티브 스토리를 제공하는 무료 iPhone 앱. 인앱 결제, 18+ 등급, 클라우드 서비스, 개인정보 고지, 한계, 로컬 대안을 정리했습니다.',
+      "Swerve AI는 식별자를 광고 네트워크와 공유했다고 고지하며 AI 제공업체는 밝히지 않습니다. 연령 등급, 가격, Android 앱, 대안을 안내합니다.",
     twitterDescription:
-      'Swerve 리뷰: AI 캐릭터 채팅과 분기형 스토리를 제공하는 부분 유료 iPhone 앱. 가격, 18+ 등급, 개인정보 고지, 한계, 로컬 롤플레이 대안.',
+      "Swerve AI는 식별자를 광고 네트워크와 공유했다고 고지하며 AI 제공업체는 밝히지 않습니다. 연령 등급, 가격, Android 앱, 대안을 안내합니다.",
     audience:
       'AI 롤플레이·스토리 앱을 고민하는 iPhone 사용자를 위한 글입니다. 기능, 가격, 개인정보, 연령 등급, 한계, 로컬에서 실행되는 대안을 다룹니다.',
     readTime: '6분 읽기',
@@ -2879,7 +2889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_hardware_mentioned: ['iPhone'],
     leadAnswerBlock:
-      '**Swerve: AI Chat & Stories는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는 iPhone 앱으로, 무료로 내려받을 수 있고 앱 내 구매가 있으며 공개 저장소는 찾지 못했습니다. 로컬 AI 앱이 아니라 온라인 서비스입니다.** iOS 18.0 이상이 필요하며, 이 리뷰는 버전 1.35.0(2026년 12월 11일 업데이트)을 공개 자료만으로 다루고 직접 사용해 본 결과는 아닙니다.',
+      '**Swerve: AI Chat & Stories는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는 iPhone·Android 앱으로, 무료로 내려받을 수 있고 앱 내 구매가 있으며 공개 저장소는 찾지 못했습니다. 로컬 AI 앱이 아니라 온라인 서비스입니다.** iOS 18.0 이상이 필요하며, 이 리뷰는 버전 1.36.0(2026년 12월 24일 업데이트)을 공개 자료만으로 다루고 직접 사용해 본 결과는 아닙니다.',
     quickAnswerTop: {
       ko: {
         question: 'iPhone에서 AI 캐릭터 채팅과 스토리를 즐기려면 Swerve를 설치할 만한가요?',
@@ -2890,13 +2900,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '스토리 제어: 다중 캐릭터 장면, 페르소나, 고정 메모리, 스와이프, 편집, 임의 메시지에서 분기.',
           '다운로드는 무료이며 Pro 등급과 젬 패키지는 인앱 결제입니다.',
           '개인정보 고지에 따르면 식별자와 인터넷 활동이 지난 12개월 동안 광고 네트워크에 판매되거나 공유되었습니다.',
-          'Android 및 웹 버전은 대기자 명단만 운영합니다.',
+          "Android 앱은 Google Play에 있고, 웹 버전은 대기자 명단만 운영합니다.",
         ],
-        updatedDate: '2026-12-12',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
-      { label: '빠른 답변', anchor: 'quick-answer' },
+      { label: '빠른 답변', anchor: 'quick-answer' }, { label: "Swerve를 설치하기 전에", anchor: 'before-you-install' },
       { label: 'Swerve 받기', anchor: 'get-it' },
       { label: 'Swerve 한눈에 보기', anchor: 'at-a-glance' },
       { label: 'Swerve란', anchor: 'what-is-swerve' },
@@ -2920,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'MSPW Labs, Inc.의 Swerve는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는, 무료로 내려받아 인앱 결제로 확장하는(부분 유료) iPhone 앱입니다.',
+            text: 'MSPW Labs, Inc.의 Swerve는 AI 캐릭터와 채팅하고 분기형 스토리를 즐기는, 무료로 내려받아 인앱 결제로 확장하는(부분 유료) iPhone·Android 앱입니다.',
           },
           {
             type: 'plain-terms',
@@ -2928,18 +2938,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '리뷰 대상 버전: 1.35.0이며 [App Store 페이지](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)에 표시된 버전입니다.',
+          '리뷰 대상 버전: 1.36.0이며 [App Store 페이지](https://apps.apple.com/us/app/swerve-ai-chat/id6754301136)에 표시된 버전입니다.',
           '실행 위치: 페이지, 웹사이트, 고지 어디에도 AI 모델이나 호스트가 명시되어 있지 않으며 온디바이스 모드도 문서화되어 있지 않습니다.',
           '연령: App Store에서 18+로 분류되며, 연령 등급 상세에 빈번한 성적 콘텐츠 또는 노출이 명시되어 있습니다.',
           '언어: 페이지는 영어로만 제공됩니다.',
           '공개성: 공개된 소스 코드는 확인되지 않았으며 공개 저장소는 찾지 못했습니다.',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Swerve를 설치하기 전에","content":"**Swerve는 성인용 온라인 서비스이며, 자체 개인정보 고지에 광고 네트워크와의 데이터 공유가 적혀 있습니다.**","items":["제목에 드러나지 않는 점: [개인정보 고지](https://www.getswerve.com/privacy)에 따르면 지난 12개월 동안 식별자와 인터넷 활동이 광고 네트워크에 판매되거나 공유되었습니다. AI 제공업체는 밝히지 않습니다.","연령: 약관은 만 18세 이상을 요구하고 App Store는 18+로 분류하지만, 확인 당시 [Google Play 페이지](https://play.google.com/store/apps/details?id=com.mspwl.swerve)에는 ‘Teen’ 등급과 광고 포함이 표시되었습니다.","주의: [지원 페이지](https://www.getswerve.com/support)에 따르면 Android는 Google Play가 유일한 공식 경로이며, 개발사는 유사 앱과 사이트를 경고합니다. [콘텐츠 가이드라인](https://www.getswerve.com/content-guidelines)은 노골적인 콘텐츠를 허용하지 않습니다.","직접 구성해 쓰는 대안: 오픈소스인 [RisuAI](/ko/power-local-llm/risuai-review)와 [Agnai](/ko/power-local-llm/agnai-review)입니다.","이 페이지가 더하는 것: 결제 유형별 가격, 데이터 고지의 쉬운 설명, 기능 비교를 공개 자료로 확인했습니다."],"note":"2026년 12월 24일 미국 스토어에서 확인. PromptQuorum은 Swerve를 설치하거나 테스트하지 않았습니다."},
       getItSwerve: {
         id: 'get-it',
         title: 'Swerve 받기',
         content: [
-          '**Swerve는 Apple App Store를 통해 배포되는 iPhone 전용 앱입니다.** 다운로드 크기는 126.6 MB이며 무료이고 인앱 결제가 있습니다.',
+          "**Swerve는 Apple App Store와 Google Play를 통해 배포됩니다.** iPhone 다운로드 크기는 127.5 MB이며, 두 앱 모두 무료이고 인앱 결제가 있습니다.",
         ],
         columns: ['채널', '받는 곳'],
         rows: [
@@ -2960,21 +2971,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[Swerve 이용 약관](https://www.getswerve.com/terms)',
           },
         ],
-        note: '웹사이트는 Android를 [대기자 명단](https://www.getswerve.com/android)으로만 제공하며 웹 버전도 대기자 명단입니다. 공개 소스 저장소는 찾지 못했습니다.',
+        note: "Android 앱은 [Google Play](https://play.google.com/store/apps/details?id=com.mspwl.swerve)에 있으며, 웹 버전은 여전히 [대기자 명단](https://www.getswerve.com/android)입니다. 공개 소스 저장소는 찾지 못했습니다.",
       },
       atAGlance: {
         id: 'at-a-glance',
         title: 'Swerve 한눈에 보기',
         columns: ['항목', 'Swerve'],
         rows: [
-          { '항목': '플랫폼', 'Swerve': 'iPhone, iOS 18.0 이상' },
+          { '항목': '플랫폼', 'Swerve': 'iPhone (iOS 18.0+), Android' },
           { '항목': '가격', 'Swerve': '무료, 인앱 결제' },
           { '항목': '라이선스', 'Swerve': '공개 저장소 없음(확인 기준)' },
           { '항목': '오프라인 실행', 'Swerve': '온디바이스 모드 문서 없음' },
           { '항목': '그룹 채팅', 'Swerve': '예, 한 스토리에 여러 캐릭터' },
           { '항목': '로어북 / 월드 정보', 'Swerve': '페이지에 명시 없음' },
           { '항목': '연령 등급', 'Swerve': '18+' },
-          { '항목': '버전 / 마지막 업데이트', 'Swerve': '1.35.0 / 2026년 12월 11일' },
+          { '항목': '버전 / 마지막 업데이트', 'Swerve': '1.36.0 / 2026년 12월 24일' },
           { '항목': '스토어 평점', 'Swerve': '5점 만점에 4.7점, 수만 건의 평가(미국 App Store)' },
           { '항목': '인터페이스 언어', 'Swerve': '영어' },
         ],
@@ -3008,10 +3019,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '가격, 개인정보 및 데이터',
         content: [
           '**Swerve는 무료로 다운로드할 수 있으며 Pro 등급, 젬 패키지, 일부 스토어에서는 Swerve Lite 등급이 인앱 결제로 제공됩니다.** 미국 스토어에서 Pro는 $12.49이고 젬 패키지는 $2.49부터 시작합니다. 페이지에는 Pro나 젬으로 무엇이 열리는지 나와 있지 않으므로 먼저 앱 안의 결제 화면을 확인하십시오.',
-          '**개인정보 고지(2026년 11월 23일 마지막 업데이트)에 따르면 Swerve는 이름, 이메일 주소, 사용자 이름과 함께 IP 주소, 기기 및 앱 식별자, 앱 활동, 충돌 보고서를 수집합니다.** 결제는 Apple과 RevenueCat을 통해 처리되며, Facebook 또는 X로 로그인하면 이름, 이메일, 친구 목록, 사진 같은 프로필 정보가 공유될 수 있습니다.',
+          '**개인정보 고지(2026년 12월 16일 마지막 업데이트)에 따르면 Swerve는 이름, 이메일 주소, 사용자 이름과 함께 IP 주소, 기기 및 앱 식별자, 앱 활동, 충돌 보고서를 수집합니다.** 결제는 Apple과 RevenueCat을 통해 처리되며, Facebook 또는 X로 로그인하면 이름, 이메일, 친구 목록, 사진 같은 프로필 정보가 공유될 수 있습니다.',
           '**고지에는 지난 12개월 동안 식별자와 인터넷 활동이 광고 네트워크에 판매되거나 공유되었다는 내용도 있으며, App Store 라벨에는 다른 회사의 앱과 웹사이트 전반에서 사용자를 추적하는 데 쓰이는 식별자가 표시되어 있습니다.** AI 제공업체는 명시되지 않으며 "AI 플랫폼"은 수신자 범주로만 언급되고, 채팅이 모델 학습에 쓰이는지도 밝히지 않습니다. 이는 개발사 자신의 진술이며, 이 리뷰는 네트워크 트래픽을 점검하지 않았습니다.',
-          '**2026년 11월 23일자 고지는 위치 데이터와 오디오·전자·시각 등 유사한 정보도, 회사가 지난 12개월 동안 사업 목적으로 제3자에게 공개했다고 밝힌 개인정보 범주에 올려 두었습니다.** 고지에는 앱이 정확한 위치나 녹음을 수집하는지 나와 있지 않으므로, 중요하다면 [support@getswerve.com](mailto:support@getswerve.com)에 문의하십시오. 이 리뷰는 네트워크 트래픽을 점검하지 않았습니다.',
-          '**개발사의 Safety Center 페이지(최종 업데이트 2026년 5월 25일)에 따르면 Swerve는 AI 기반 분류로 메시지 속 자해 콘텐츠를 실시간으로 감지하고, 표시된 메시지에 대한 캐릭터의 답변을 막으며 위기 지원 자료를 보여 줍니다.** 이는 개발사 자신의 설명이며, 이 리뷰는 앱의 실제 동작을 테스트하지 않았습니다.',
+          '**2026년 12월 16일자 고지는 위치 데이터와 오디오·전자·시각 등 유사한 정보도, 회사가 지난 12개월 동안 사업 목적으로 제3자에게 공개했다고 밝힌 개인정보 범주에 올려 두었습니다.** 고지에는 앱이 정확한 위치나 녹음을 수집하는지 나와 있지 않으므로, 중요하다면 [support@getswerve.com](mailto:support@getswerve.com)에 문의하십시오. 이 리뷰는 네트워크 트래픽을 점검하지 않았습니다.',
+          '**개발사의 Safety Center 페이지(최종 업데이트 2026년 12월 12일)에 따르면 Swerve는 AI 기반 분류로 메시지 속 자해 콘텐츠를 실시간으로 감지하고, 표시된 메시지에 대한 캐릭터의 답변을 막으며 위기 지원 자료를 보여 줍니다.** 이는 개발사 자신의 설명이며, 이 리뷰는 앱의 실제 동작을 테스트하지 않았습니다.',
         ],
       },
       ageContent: {
@@ -3062,10 +3073,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '앱': 'Swerve',
-            '플랫폼': 'iPhone',
+            '플랫폼': 'iPhone, Android',
             '가격 및 라이선스': '부분 유료(프리미엄 모델), 공개 저장소 없음(확인 기준)',
             '실행 위치': '개발사의 클라우드 서비스',
-            '핵심 차이': '준비된 커뮤니티 캐릭터. 데스크톱·Android 빌드는 아직 없음',
+            '핵심 차이': "준비된 커뮤니티 캐릭터. 데스크톱 빌드는 없음",
           },
           {
             '앱': '[Agnai](/ko/power-local-llm/agnai-review)',
@@ -3105,7 +3116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Swerve가 적합하지 않은 사용자',
         items: [
           "**오프라인 또는 온디바이스 채팅이 필요한 사람.** [Backyard AI](/ko/power-local-llm/backyard-ai-review-local-roleplay)는 캐릭터를 내 컴퓨터에서 실행했지만 서비스를 종료했습니다. 오픈소스 선택지는 [RisuAI](/ko/power-local-llm/risuai-review)를 참고하세요.",
-          '**Android, Mac, Windows 사용자.** iPhone 빌드만 있으며, [RisuAI](/ko/power-local-llm/risuai-review)는 웹, 데스크톱, 모바일을 지원합니다.',
+          "**Mac, Windows 사용자.** iPhone과 Android 앱만 있으며, [RisuAI](/ko/power-local-llm/risuai-review)는 웹, 데스크톱, 모바일을 지원합니다.",
           '**오픈 소스나 엄격한 개인정보 보호가 필요한 사용자.** 공개 저장소는 찾지 못했으므로 먼저 "가격, 개인정보 및 데이터"의 고지를 읽으십시오.',
           '**만 18세 미만.** 이 앱은 성인 등급이며 성인을 대상으로 합니다.',
         ],
@@ -3120,7 +3131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve Pro는 구독인가요?',
-            a: '페이지에는 나와 있지 않습니다. 약관에는 구독이 Apple을 통해 매월 갱신되고 Apple 구독 설정에서 취소할 수 있으며 모든 판매는 최종이라고 명시되어 있습니다.',
+            a: "페이지에는 나와 있지 않습니다. 약관에는 매월 청구되고, 구독한 스토어(Apple 또는 Google Play)에서 취소하며, 모든 판매는 최종이라고 명시되어 있습니다.",
           },
           {
             q: 'Swerve 계정과 데이터를 삭제할 수 있나요?',
@@ -3139,8 +3150,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: '다운로드는 무료이며, App Store에는 인앱 결제(Pro, Swerve Lite, 젬 패키지)가 표시되어 있습니다. 어떤 기능에 결제가 필요한지는 페이지에 나와 있지 않으며, 이 리뷰는 무료 이용 범위를 직접 사용해 보지 않았습니다.',
           },
           {
-            q: 'Swerve AI는 언제 Android와 웹에서 출시되나요?',
-            a: '개발사는 날짜를 밝히지 않았습니다. 지원 페이지에는 두 버전 모두 "곧 출시"라고 되어 있고, 공식 Android 앱, APK, 웹 버전은 아직 없으며 "Swerve AI"라는 이름의 다른 앱과 사이트는 해당 회사의 것이 아니라고 적혀 있습니다.',
+            q: "Swerve AI는 Android와 웹에서 쓸 수 있나요?",
+            a: "Android는 가능합니다. 개발사는 [Google Play 페이지](https://play.google.com/store/apps/details?id=com.mspwl.swerve)를 유일한 공식 Android 다운로드로 안내하며 APK 파일은 배포하지 않습니다. 공식 웹 버전은 아직 없으며, 브라우저에서 Swerve 채팅을 제공하는 사이트는 무관하다고 개발사는 밝힙니다.",
           },
           {
             q: 'Swerve 채팅이 사라진 이유는 무엇인가요?',
@@ -3148,11 +3159,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Swerve의 최신 버전은 무엇이며 언제 업데이트되었습니까?',
-            a: 'App Store 페이지의 iTunes 조회 데이터에는 2026년 12월 11일에 출시된 버전 1.35.0이 표시되었고, 릴리스 노트는 "Bug fixes and performance improvements"였습니다. 2026년 12월 12일에 확인한 값이며 이 리뷰가 다루는 버전입니다. 개발사의 마지막 업데이트가 한 달이 지나지 않았으므로 앱은 활발히 관리되고 있습니다.',
+            a: 'App Store 페이지의 iTunes 조회 데이터에는 2026년 12월 24일에 출시된 버전 1.36.0이 표시되었고, 릴리스 노트는 "Bug fixes and performance improvements"였습니다. 2026년 12월 24일에 확인한 값이며 이 리뷰가 다루는 버전입니다. 개발사의 마지막 업데이트가 한 달이 지나지 않았으므로 앱은 활발히 관리되고 있습니다.',
           },
           {
             q: 'Swerve의 개인정보 고지가 최근 바뀌었습니까?',
-            a: '예. getswerve.com의 개인정보 고지는 이제 마지막 업데이트 날짜를 2026년 11월 23일로 표시하며, 이 리뷰가 처음 다룬 2026년 6월 19일 버전보다 새롭습니다. 개인정보를 받는 제3자로 광고 네트워크와 AI 플랫폼을 계속 나열하고 있으며, AI 제공업체 이름은 여전히 밝히지 않습니다. 안전 센터 페이지는 여전히 2026년 5월 25일로 표시됩니다.',
+            a: '예. getswerve.com의 개인정보 고지는 이제 마지막 업데이트 날짜를 2026년 12월 16일로 표시하며, 이 리뷰가 처음 다룬 2026년 6월 19일 버전보다 새롭습니다. 개인정보를 받는 제3자로 광고 네트워크와 AI 플랫폼을 계속 나열하고 있으며, AI 제공업체 이름은 여전히 밝히지 않습니다. 안전 센터 페이지는 여전히 2026년 12월 12일로 표시됩니다.',
           },
           {
             q: 'Swerve AI는 NSFW 콘텐츠를 허용하며 필터가 있습니까?',

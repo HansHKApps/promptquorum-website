@@ -141581,5 +141581,32 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "e309cbd2-c65d-4ced-8055-bfe7984afbd6",
+    "slug": "/power-local-llm/swerve-ai-review",
+    "date": "2026-12-24T22:36:27.484Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Swerve AI Review: Privacy, Price, 18+ Rating and Android",
+        "new": "Before You Install Swerve AI: Privacy and Age Limits"
+      }
+    ],
+    "reason": "Title test (pair 2): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "swerve ai",
+      "swerve",
+      "swerve app"
+    ],
+    "angle": "ad-network sharing and the store age ratings",
+    "baseline": {
+      "position": 7.1,
+      "impressions": 18013,
+      "clicks": 63,
+      "ctr": 0.0034974740465219564,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]
