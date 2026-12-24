@@ -1,8 +1,9 @@
 // AudioSmith Review: free open-source Mac voice studio (ActNow, hehehai) for text to speech, voice cloning, dubbing, transcription and music; models run on Apple silicon through MLX; stale-project warning OFF
 // Slug: audiosmith-review
 // Companion to: voicebox-review, voicestudio-review, mlx-audio-review, univocal-review
-// Facts read 2026-12-22 from actnow.dev/audiosmith (home, changelog, download page, legal/privacy updated 2026-12-18, legal/terms, legal/refunds), the GitHub repository hehehai/AudioSmith (README, GitHub API: licence AGPL-3.0, last push 2026-12-20, Releases list = prereleases) .
-// Not hands-on tested, no network capture. Last upstream update 2026-12-20 (maker changelog 0.5.4 and last push) => under 90 days: no stale warning.
+// 2026-12-24: maker reply (York, ActNow) applied: stable status, word-level timestamps + subtitle export, Spanish UI; fromTheMaker added; founder-reviewed (owner instruction).
+// Facts read 2026-12-22 from actnow.dev/audiosmith (home, changelog, download page, legal/privacy updated 2026-12-18, legal/terms, legal/refunds), the GitHub repository hehehai/AudioSmith (README, GitHub API: licence AGPL-3.0, last push 2026-12-20, Releases list at that date = prereleases; v0.5.4 stable entry dated 2026-12-23 read 2026-12-24) .
+// Not hands-on tested, no network capture. Last upstream update 2026-12-23 (GitHub release entry and last push) => under 90 days: no stale warning.
 // HQ flag NOT set: terms and refund policy name ActionNow, LLC but no page gives an address, country or governing law.
 // Price: free, so no local-currency prices apply (currency n/a in all locales). No star counts typed in the text. Voice cloning consent note and attributed safety-control statements in all 9 locales.
 
@@ -14,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-en.webp",
@@ -47,9 +48,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "It needs macOS 15 or later on an Apple silicon Mac (M1 or later); the maker names 8 GB of RAM for the lightest model pack and 24 GB for the Quality pack.",
           "It is free and open source under AGPL-3.0; some model weights carry their own licences, one of them non-commercial.",
-          "Version 0.5.4 was released on 20 December 2026."
+          "Version 0.5.4 (stable) is dated 20 December 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -98,6 +99,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "From the Maker",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -135,7 +140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voice cloning needs the consent of the person whose voice is cloned (this is not legal advice).",
           "Models: most listed weights are Apache-2.0 or MIT, but OmniVoice is CC BY-NC 4.0 (non-commercial) and a few others add conditions of use.",
           "Code and price: AGPL-3.0 and free, according to the maker’s site; Apple silicon Macs with macOS 15 or later only.",
-          "Maintenance: version 0.5.4 of 20 December 2026; the README still calls the project a beta, so expect changes."
+          "Maintenance: version 0.5.4 of 20 December 2026 is stable; the first stable release, 0.5.0, dates from 16 December 2026."
         ]
       },
       "getIt": {
@@ -170,7 +175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[ActNow privacy policy](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "The ActNow download page asks for a free ActNow account. The README says the installer (a DMG) can also be taken from [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) without an account; the releases listed there are marked as prereleases, the newest being 0.5.0-beta.7, while the maker’s site lists 0.5.4 as the stable version. The README says releases are signed with a Developer ID and notarized by Apple. Requirements named by the maker: macOS 15 or later on Apple silicon (M1 or later), 8 GB of RAM for the Fast pack, 16 GB recommended, 24 GB for the Quality pack, and 1.3 to 17 GB of disk space for models."
+        "note": "The ActNow download page asks for a free ActNow account. The README says the installer (a DMG) can also be taken from [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) without an account; the newest release there is 0.5.4, not marked as a prerelease, with an Apple silicon DMG attached. The README says releases are signed with a Developer ID and notarized by Apple. Requirements named by the maker: macOS 15 or later on Apple silicon (M1 or later), 8 GB of RAM for the Fast pack, 16 GB recommended, 24 GB for the Quality pack, and 1.3 to 17 GB of disk space for models."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -186,7 +191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribute": "Last upstream update",
-            "AudioSmith": "20 December 2026"
+            "AudioSmith": "23 December 2026"
           },
           {
             "Attribute": "Type",
@@ -229,7 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Voice cloning from a short recording, and voice design from a text description in English or Chinese.",
           "Stories with several characters, and audiobooks from EPUB, TXT, Markdown or DOCX files, exported as M4B.",
           "Dubbing of a video into another language with cloned voices, a timeline editor and MP4 export.",
-          "Transcription with speaker labels, dictation into any app with ⌘⇧Space, and a voice isolator that separates voices from music.",
+          "Transcription with speaker labels, dictation into any app with ⌘⇧Space, and a voice isolator that separates voices from music. Word-level timestamps and subtitle export (SRT, VTT, ASS) are included.",
           "Music generation of vocal songs and instrumentals with ACE-Step 1.5, plus an optional ACE Music V1 Flash model.",
           "A local MCP server with 58 tools and an OpenAI-compatible API on 127.0.0.1 port 3901 for scripts and AI agents."
         ]
@@ -340,12 +345,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "Limits and Open Points",
         "content": [
-          "**The project is young, and its sources do not agree on its maturity.** The maker’s site lists version 0.5.4 as stable, while the README still calls the project a beta and says to expect rough edges; GitHub Releases lists only prereleases. Treat it as early software and keep your own backups.",
+          "**The stable line is very new.** 0.5.0, the first stable release, is dated 16 December 2026, and 0.5.4 followed within days; everything before it was beta. Keep your own backups.",
           "These are the points we would check before relying on it:"
         ],
         "items": [
           "Apple silicon and macOS 15 or later only; no Windows, Linux or Intel Mac build is listed.",
-          "The interface comes in English, Simplified Chinese and Japanese, according to the README; no other interface language is listed.",
+          "The interface comes in English, Simplified Chinese, Japanese and Spanish, according to the README; no other interface language is listed.",
           "The dialogue models are evaluated for Chinese and English only, and voices cover different languages, so test your own language first.",
           "According to the README, the AGPL-3.0 licence requires offering the source of a modified version to users who reach it over a network, such as through its local API; some model weights are non-commercial.",
           "The privacy policy, terms and refund policy name ActionNow, LLC but give no company address or country."
@@ -406,6 +411,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Details on the other tools come from our directory entries and can change; check each project."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "From the Maker",
+        "content": [
+          "York of ActNow replied to this review with corrections on the release status, features and interface languages; they are applied. The note below is the maker’s own words, not PromptQuorum’s independent assessment.",
+          "“I built AudioSmith because I wanted voice work to run on my own Mac, without uploading recordings or paying per character. It is for podcasters, audiobook authors and video makers, and for developers who need speech on localhost. What it does best is take a whole job from start to finish: a book becomes an M4B with chapters, or a video is dubbed in each speaker's own cloned voice. It is free and open source, and I keep working on speed and on more natural voices.”"
+        ],
+        "note": "— York (ActNow), maker of AudioSmith"
+      },
       "faq": {
         "id": "faq",
         "title": "Frequently Asked Questions",
@@ -428,11 +442,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which languages does AudioSmith support?",
-            "a": "That depends on the model. According to the README, Qwen3-ASR transcribes 30 languages, OmniVoice covers 600+ languages and the dialogue models are evaluated for Chinese and English only. The app’s own interface is in English, Simplified Chinese and Japanese."
+            "a": "That depends on the model. According to the README, Qwen3-ASR transcribes 30 languages, OmniVoice covers 600+ languages and the dialogue models are evaluated for Chinese and English only. The app’s own interface is in English, Simplified Chinese, Japanese and Spanish."
           },
           {
             "q": "Is AudioSmith still maintained?",
-            "a": "The maker’s changelog lists version 0.5.4 on 20 December 2026, and the repository’s last push is the same day, so no stale-project warning applies. The README still calls the project a beta, so expect changes between versions."
+            "a": "The maker’s changelog dates version 0.5.4, a stable release, to 20 December 2026, and the last upstream activity we found is its GitHub release entry of 23 December 2026, so no stale-project warning applies."
           }
         ]
       },
@@ -440,7 +454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "AudioSmith is worth testing if you have an Apple silicon Mac and want one local app for speech, voice cloning, dubbing and transcription, and you accept that it is young: the maker’s site says version 0.5.4 is stable, while the README still says beta. The maker says everything runs on your Mac; treat that as its statement, not something we tested, and check the model licences, because one of them is non-commercial.",
+          "AudioSmith is worth testing if you have an Apple silicon Mac and want one local app for speech, voice cloning, dubbing and transcription, and you accept that it is young: the first stable release dates from 16 December 2026. The maker says everything runs on your Mac; treat that as its statement, not something we tested, and check the model licences, because one of them is non-commercial.",
           "Clone only voices you have consent for. If you need Windows or Linux, compare [Voicebox](/power-local-llm/voicebox-review) or [VoiceStudio](/power-local-llm/voicestudio-review); for a developer toolkit on a Mac, see [MLX-Audio](/power-local-llm/mlx-audio-review)."
         ]
       },
@@ -451,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith on actnow.dev](https://actnow.dev/audiosmith) — product page, version, price, licence.",
           "[AudioSmith changelog](https://actnow.dev/audiosmith/changelog) — version 0.5.4 and its date.",
           "[AudioSmith on GitHub](https://github.com/hehehai/AudioSmith) — README, models table, privacy section, licence.",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — installer files and prerelease status.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — installer files and release history.",
           "[ActNow download page](https://actnow.dev/download/audiosmith) — download and account requirement.",
           "[ActNow privacy policy](https://actnow.dev/legal/privacy) — data handling, update checks, last updated 18 December 2026.",
           "[ActNow terms of service](https://actnow.dev/legal/terms) — company name, open-source apps.",
@@ -475,7 +489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-de.webp",
@@ -508,9 +522,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Es braucht macOS 15 oder neuer auf einem Mac mit Apple Silicon (M1 oder neuer); der Entwickler nennt 8 GB RAM für das kleinste Modellpaket und 24 GB für das Quality-Paket.",
           "Es ist kostenlos und quelloffen unter AGPL-3.0; einige Modellgewichte haben eigene Lizenzen, eine davon nichtkommerziell.",
-          "Version 0.5.4 erschien am 20. Dezember 2026."
+          "Version 0.5.4 (stabil) ist vom 20. Dezember 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -559,6 +573,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Vom Entwickler",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -596,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Das Klonen einer Stimme erfordert die Einwilligung der Person, deren Stimme geklont wird (keine Rechtsberatung).",
           "Modelle: Die meisten genannten Gewichte stehen unter Apache-2.0 oder MIT, doch OmniVoice steht unter CC BY-NC 4.0 (nichtkommerziell), und einige weitere haben Nutzungsbedingungen.",
           "Code und Preis: laut Website des Entwicklers AGPL-3.0 und kostenlos; nur Macs mit Apple Silicon und macOS 15 oder neuer.",
-          "Pflege: Version 0.5.4 vom 20. Dezember 2026; die README nennt das Projekt weiterhin Beta, rechnen Sie daher mit Änderungen."
+          "Pflege: Version 0.5.4 vom 20. Dezember 2026 ist stabil; die erste stabile Version, 0.5.0, ist vom 16. Dezember 2026."
         ]
       },
       "getIt": {
@@ -631,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "Die ActNow-Downloadseite verlangt ein kostenloses ActNow-Konto. Laut README lässt sich das Installationsabbild (DMG) auch ohne Konto von [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) laden; die dort gelisteten Versionen sind als Vorabversionen gekennzeichnet, die neueste ist 0.5.0-beta.7, während die Website des Entwicklers 0.5.4 als stabile Version nennt. Laut README sind Releases mit einer Developer ID signiert und von Apple notarisiert. Anforderungen laut Entwickler: macOS 15 oder neuer auf Apple Silicon (M1 oder neuer), 8 GB RAM für das Fast-Paket, 16 GB empfohlen, 24 GB für das Quality-Paket und 1,3 bis 17 GB Speicherplatz für Modelle."
+        "note": "Die ActNow-Downloadseite verlangt ein kostenloses ActNow-Konto. Laut README lässt sich das Installationsabbild (DMG) auch ohne Konto von [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) laden; die neueste dort ist 0.5.4, nicht als Vorabversion gekennzeichnet, mit einem DMG für Apple Silicon. Laut README sind Releases mit einer Developer ID signiert und von Apple notarisiert. Anforderungen laut Entwickler: macOS 15 oder neuer auf Apple Silicon (M1 oder neuer), 8 GB RAM für das Fast-Paket, 16 GB empfohlen, 24 GB für das Quality-Paket und 1,3 bis 17 GB Speicherplatz für Modelle."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -647,7 +665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Merkmal": "Letztes Upstream-Update",
-            "AudioSmith": "20. Dezember 2026"
+            "AudioSmith": "23. Dezember 2026"
           },
           {
             "Merkmal": "Typ",
@@ -690,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Stimmklonen aus einer kurzen Aufnahme sowie Stimmdesign aus einer Textbeschreibung auf Englisch oder Chinesisch.",
           "Geschichten mit mehreren Figuren und Hörbücher aus EPUB-, TXT-, Markdown- oder DOCX-Dateien, Export als M4B.",
           "Synchronisation eines Videos in eine andere Sprache mit geklonten Stimmen, Timeline-Editor und MP4-Export.",
-          "Transkription mit Sprecherzuordnung, Diktat in jede App mit ⌘⇧Leertaste und ein Stimmisolator, der Stimmen von Musik trennt.",
+          "Transkription mit Sprecherzuordnung, Diktat in jede App mit ⌘⇧Leertaste und ein Stimmisolator, der Stimmen von Musik trennt. Zeitstempel auf Wortebene und Untertitelexport (SRT, VTT, ASS) sind enthalten.",
           "Musikgenerierung von Gesangsstücken und Instrumentals mit ACE-Step 1.5 sowie ein optionales Modell ACE Music V1 Flash.",
           "Ein lokaler MCP-Server mit 58 Werkzeugen und eine OpenAI-kompatible API auf 127.0.0.1 Port 3901 für Skripte und KI-Agenten."
         ]
@@ -801,12 +819,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "Grenzen und offene Punkte",
         "content": [
-          "**Das Projekt ist jung, und seine Quellen sind sich über den Reifegrad nicht einig.** Die Website des Entwicklers nennt Version 0.5.4 stabil, während die README das Projekt weiterhin Beta nennt und mit Ecken und Kanten rechnet; GitHub Releases listet nur Vorabversionen. Behandeln Sie es als frühe Software und führen Sie eigene Backups.",
+          "**Die stabile Reihe ist sehr neu.** 0.5.0, die erste stabile Version, ist vom 16. Dezember 2026, und 0.5.4 folgte innerhalb weniger Tage; alles davor war Beta. Führen Sie eigene Backups.",
           "Diese Punkte würden wir prüfen, bevor Sie sich darauf verlassen:"
         ],
         "items": [
           "Nur Apple Silicon und macOS 15 oder neuer; ein Build für Windows, Linux oder Intel-Macs ist nicht aufgeführt.",
-          "Die Oberfläche gibt es laut README auf Englisch, in vereinfachtem Chinesisch und auf Japanisch; weitere Oberflächensprachen sind nicht aufgeführt.",
+          "Die Oberfläche gibt es laut README auf Englisch, in vereinfachtem Chinesisch, auf Japanisch und auf Spanisch; weitere Oberflächensprachen sind nicht aufgeführt.",
           "Die Dialogmodelle sind nur für Chinesisch und Englisch evaluiert, und die Stimmen decken unterschiedliche Sprachen ab; testen Sie daher zuerst Ihre eigene Sprache.",
           "Laut README verlangt die AGPL-3.0, den Quellcode einer geänderten Version Nutzern anzubieten, die sie über ein Netzwerk erreichen, etwa über die lokale API; einige Modellgewichte sind nichtkommerziell.",
           "Datenschutzerklärung, Nutzungsbedingungen und Rückerstattungsrichtlinie nennen ActionNow, LLC, geben aber weder Firmenadresse noch Land an."
@@ -867,6 +885,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Angaben zu den anderen Tools stammen aus unseren Verzeichniseinträgen und können sich ändern; prüfen Sie jedes Projekt selbst."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Vom Entwickler",
+        "content": [
+          "York von ActNow hat auf diese Übersicht mit Korrekturen zum Release-Stand, zu Funktionen und zu den Oberflächensprachen geantwortet; sie sind eingearbeitet. Die folgende Notiz gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.",
+          "„Ich habe AudioSmith gebaut, weil ich wollte, dass Sprachproduktion auf meinem eigenen Mac läuft, ohne Aufnahmen hochzuladen oder pro Zeichen zu bezahlen. Es ist für Podcaster, Hörbuchautoren und Videomacher gedacht und für Entwickler, die Sprachfunktionen auf localhost brauchen. Am besten ist es darin, eine ganze Aufgabe von Anfang bis Ende zu erledigen: Aus einem Buch wird ein M4B mit Kapiteln, oder ein Video wird mit der geklonten Stimme jeder sprechenden Person synchronisiert. Es ist kostenlos und quelloffen, und ich arbeite weiter an der Geschwindigkeit und an natürlicheren Stimmen.“"
+        ],
+        "note": "— York (ActNow), Entwickler von AudioSmith"
+      },
       "faq": {
         "id": "faq",
         "title": "Häufig gestellte Fragen",
@@ -889,11 +916,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Sprachen unterstützt AudioSmith?",
-            "a": "Das hängt vom Modell ab. Laut README transkribiert Qwen3-ASR 30 Sprachen, OmniVoice deckt über 600 Sprachen ab, und die Dialogmodelle sind nur für Chinesisch und Englisch evaluiert. Die Oberfläche der App gibt es auf Englisch, in vereinfachtem Chinesisch und auf Japanisch, nicht auf Deutsch."
+            "a": "Das hängt vom Modell ab. Laut README transkribiert Qwen3-ASR 30 Sprachen, OmniVoice deckt über 600 Sprachen ab, und die Dialogmodelle sind nur für Chinesisch und Englisch evaluiert. Die Oberfläche der App gibt es auf Englisch, in vereinfachtem Chinesisch, auf Japanisch und auf Spanisch, nicht auf Deutsch."
           },
           {
             "q": "Wird AudioSmith noch gepflegt?",
-            "a": "Der Changelog des Entwicklers nennt Version 0.5.4 vom 20. Dezember 2026, und der letzte Push des Repositorys fällt auf denselben Tag; eine Warnung vor einem ruhenden Projekt entfällt daher. Die README nennt das Projekt weiterhin Beta, rechnen Sie also mit Änderungen zwischen Versionen."
+            "a": "Der Changelog des Entwicklers datiert die stabile Version 0.5.4 auf den 20. Dezember 2026, und die letzte Aktivität, die wir gefunden haben, ist ihr Release-Eintrag auf GitHub vom 23. Dezember 2026; eine Warnung vor einem ruhenden Projekt entfällt daher."
           }
         ]
       },
@@ -901,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Fazit",
         "content": [
-          "AudioSmith lohnt einen Test, wenn Sie einen Mac mit Apple Silicon haben und eine lokale App für Sprachausgabe, Stimmklonen, Synchronisation und Transkription wollen und akzeptieren, dass es jung ist: Die Website des Entwicklers nennt Version 0.5.4 stabil, während die README noch Beta sagt. Der Entwickler sagt, dass alles auf Ihrem Mac läuft; sehen Sie das als dessen Aussage, nicht als von uns Getestetes, und prüfen Sie die Modelllizenzen, denn eine davon ist nichtkommerziell.",
+          "AudioSmith lohnt einen Test, wenn Sie einen Mac mit Apple Silicon haben und eine lokale App für Sprachausgabe, Stimmklonen, Synchronisation und Transkription wollen und akzeptieren, dass es jung ist: Die erste stabile Version ist vom 16. Dezember 2026. Der Entwickler sagt, dass alles auf Ihrem Mac läuft; sehen Sie das als dessen Aussage, nicht als von uns Getestetes, und prüfen Sie die Modelllizenzen, denn eine davon ist nichtkommerziell.",
           "Klonen Sie nur Stimmen, für die Sie eine Einwilligung haben. Brauchen Sie Windows oder Linux, vergleichen Sie [Voicebox](/de/power-local-llm/voicebox-review) oder [VoiceStudio](/de/power-local-llm/voicestudio-review); für ein Entwickler-Toolkit auf dem Mac siehe [MLX-Audio](/de/power-local-llm/mlx-audio-review)."
         ]
       },
@@ -912,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith auf actnow.dev](https://actnow.dev/audiosmith) — Produktseite, Version, Preis, Lizenz.",
           "[AudioSmith-Changelog](https://actnow.dev/audiosmith/changelog) — Version 0.5.4 und ihr Datum.",
           "[AudioSmith auf GitHub](https://github.com/hehehai/AudioSmith) — README, Modelltabelle, Datenschutzabschnitt, Lizenz.",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — Installationsdateien und Status als Vorabversion.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — Installationsdateien und Versionsverlauf.",
           "[ActNow-Downloadseite](https://actnow.dev/download/audiosmith) — Download und Kontopflicht.",
           "[ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) — Datenverarbeitung, Update-Prüfungen, zuletzt aktualisiert am 18. Dezember 2026.",
           "[ActNow-Nutzungsbedingungen](https://actnow.dev/legal/terms) — Firmenname, Open-Source-Apps.",
@@ -936,7 +963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-es.webp",
@@ -969,9 +996,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Necesita macOS 15 o posterior en un Mac con Apple silicon (M1 o posterior); el desarrollador indica 8 GB de RAM para el paquete de modelos más ligero y 24 GB para el paquete Quality.",
           "Es gratuito y de código abierto con licencia AGPL-3.0; algunos pesos de modelo tienen licencias propias, una de ellas no comercial.",
-          "La versión 0.5.4 se publicó el 20 de diciembre de 2026."
+          "La versión 0.5.4 (estable) es del 20 de diciembre de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -1020,6 +1047,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Del desarrollador",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "Preguntas frecuentes",
         "anchor": "faq"
       },
@@ -1057,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Clonar una voz requiere el consentimiento de la persona cuya voz se clona (esto no es asesoramiento legal).",
           "Modelos: la mayoría de los pesos listados son Apache-2.0 o MIT, pero OmniVoice es CC BY-NC 4.0 (no comercial) y algunos más añaden condiciones de uso.",
           "Código y precio: AGPL-3.0 y gratuito, según el sitio del desarrollador; solo Mac con Apple silicon y macOS 15 o posterior.",
-          "Mantenimiento: versión 0.5.4 del 20 de diciembre de 2026; el README aún llama al proyecto beta, así que espera cambios."
+          "Mantenimiento: la versión 0.5.4 del 20 de diciembre de 2026 es estable; la primera versión estable, la 0.5.0, es del 16 de diciembre de 2026."
         ]
       },
       "getIt": {
@@ -1092,7 +1123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[Política de privacidad de ActNow](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "La página de descarga de ActNow pide una cuenta gratuita de ActNow. Según el README, el instalador (un DMG) también se puede descargar sin cuenta desde [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); las versiones que aparecen allí están marcadas como preliminares, la más reciente es la 0.5.0-beta.7, mientras que el sitio del desarrollador indica la 0.5.4 como versión estable. El README dice que las versiones están firmadas con un Developer ID y notarizadas por Apple. Requisitos indicados por el desarrollador: macOS 15 o posterior en Apple silicon (M1 o posterior), 8 GB de RAM para el paquete Fast, 16 GB recomendados, 24 GB para el paquete Quality y de 1.3 a 17 GB de disco para los modelos."
+        "note": "La página de descarga de ActNow pide una cuenta gratuita de ActNow. Según el README, el instalador (un DMG) también se puede descargar sin cuenta desde [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); la más reciente allí es la 0.5.4, no marcada como preliminar, con un DMG para Apple silicon. El README dice que las versiones están firmadas con un Developer ID y notarizadas por Apple. Requisitos indicados por el desarrollador: macOS 15 o posterior en Apple silicon (M1 o posterior), 8 GB de RAM para el paquete Fast, 16 GB recomendados, 24 GB para el paquete Quality y de 1.3 a 17 GB de disco para los modelos."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1108,7 +1139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última actualización upstream",
-            "AudioSmith": "20 de diciembre de 2026"
+            "AudioSmith": "23 de diciembre de 2026"
           },
           {
             "Atributo": "Tipo",
@@ -1151,7 +1182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Clonación de voz a partir de una grabación corta y diseño de voz a partir de una descripción en inglés o chino.",
           "Historias con varios personajes y audiolibros a partir de archivos EPUB, TXT, Markdown o DOCX, exportados como M4B.",
           "Doblaje de un vídeo a otro idioma con voces clonadas, editor de línea de tiempo y exportación a MP4.",
-          "Transcripción con etiquetas de hablante, dictado en cualquier app con ⌘⇧Espacio y un aislador de voz que separa las voces de la música.",
+          "Transcripción con etiquetas de hablante, dictado en cualquier app con ⌘⇧Espacio y un aislador de voz que separa las voces de la música. Incluye marcas de tiempo por palabra y exportación de subtítulos (SRT, VTT, ASS).",
           "Generación de música con canciones con voz e instrumentales mediante ACE-Step 1.5, más un modelo opcional ACE Music V1 Flash.",
           "Un servidor MCP local con 58 herramientas y una API compatible con OpenAI en 127.0.0.1, puerto 3901, para scripts y agentes de IA."
         ]
@@ -1262,12 +1293,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "Límites y puntos abiertos",
         "content": [
-          "**El proyecto es joven y sus fuentes no coinciden sobre su madurez.** El sitio del desarrollador indica la versión 0.5.4 como estable, mientras que el README aún llama beta al proyecto y avisa de que habrá asperezas; GitHub Releases solo lista versiones preliminares. Trátalo como software temprano y haz tus propias copias de seguridad.",
+          "**La línea estable es muy reciente.** La 0.5.0, primera versión estable, es del 16 de diciembre de 2026, y la 0.5.4 llegó a los pocos días; todo lo anterior era beta. Haz tus propias copias de seguridad.",
           "Estos son los puntos que revisaríamos antes de depender de él:"
         ],
         "items": [
           "Solo Apple silicon y macOS 15 o posterior; no se lista ninguna versión para Windows, Linux ni Mac Intel.",
-          "La interfaz está en inglés, chino simplificado y japonés, según el README; no se lista ningún otro idioma de interfaz.",
+          "La interfaz está en inglés, chino simplificado, japonés y español, según el README; no se lista ningún otro idioma de interfaz.",
           "Los modelos de diálogo se evalúan solo para chino e inglés y las voces cubren idiomas distintos, así que prueba primero tu propio idioma.",
           "Según el README, la licencia AGPL-3.0 exige ofrecer el código fuente de una versión modificada a los usuarios que accedan a ella por red, por ejemplo a través de su API local; algunos pesos de modelo no son comerciales.",
           "La política de privacidad, los términos y la política de reembolso nombran a ActionNow, LLC, pero no indican dirección ni país de la empresa."
@@ -1328,6 +1359,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Los datos de las otras herramientas proceden de nuestras entradas del directorio y pueden cambiar; consulta cada proyecto."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Del desarrollador",
+        "content": [
+          "York, de ActNow, respondió a esta reseña con correcciones sobre el estado de las versiones, las funciones y los idiomas de la interfaz; ya están aplicadas. La nota siguiente son las palabras del desarrollador, no una valoración independiente de PromptQuorum.",
+          "“Creé AudioSmith porque quería que el trabajo de voz se ejecutara en mi propio Mac, sin subir grabaciones ni pagar por carácter. Es para podcasters, autores de audiolibros y creadores de vídeo, y para desarrolladores que necesitan voz en localhost. Lo que mejor hace es completar un trabajo de principio a fin: un libro se convierte en un M4B con capítulos, o un vídeo se dobla con la voz clonada de cada hablante. Es gratuito y de código abierto, y sigo trabajando en la velocidad y en voces más naturales.”"
+        ],
+        "note": "— York (ActNow), desarrollador de AudioSmith"
+      },
       "faq": {
         "id": "faq",
         "title": "Preguntas frecuentes",
@@ -1350,11 +1390,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué idiomas admite AudioSmith?",
-            "a": "Depende del modelo. Según el README, Qwen3-ASR transcribe 30 idiomas, OmniVoice abarca más de 600 idiomas y los modelos de diálogo se evalúan solo para chino e inglés. La interfaz de la app está en inglés, chino simplificado y japonés, no en español."
+            "a": "Depende del modelo. Según el README, Qwen3-ASR transcribe 30 idiomas, OmniVoice abarca más de 600 idiomas y los modelos de diálogo se evalúan solo para chino e inglés. La interfaz de la app está en inglés, chino simplificado, japonés y español."
           },
           {
             "q": "¿AudioSmith sigue recibiendo mantenimiento?",
-            "a": "El registro de cambios del desarrollador indica la versión 0.5.4 del 20 de diciembre de 2026 y el último push del repositorio es del mismo día, por lo que no se aplica ninguna advertencia de proyecto inactivo. El README aún llama beta al proyecto, así que espera cambios entre versiones."
+            "a": "El registro de cambios del desarrollador fecha la versión estable 0.5.4 el 20 de diciembre de 2026, y la última actividad que encontramos es su publicación en GitHub del 23 de diciembre de 2026, por lo que no se aplica ninguna advertencia de proyecto inactivo."
           }
         ]
       },
@@ -1362,7 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredicto",
         "content": [
-          "AudioSmith merece una prueba si tienes un Mac con Apple silicon y quieres una sola app local para síntesis de voz, clonación, doblaje y transcripción, y aceptas que es joven: el sitio del desarrollador dice que la versión 0.5.4 es estable, mientras que el README aún dice beta. El desarrollador dice que todo se ejecuta en tu Mac; tómalo como su afirmación, no como algo que probamos, y revisa las licencias de los modelos, porque una de ellas no es comercial.",
+          "AudioSmith merece una prueba si tienes un Mac con Apple silicon y quieres una sola app local para síntesis de voz, clonación, doblaje y transcripción, y aceptas que es joven: la primera versión estable es del 16 de diciembre de 2026. El desarrollador dice que todo se ejecuta en tu Mac; tómalo como su afirmación, no como algo que probamos, y revisa las licencias de los modelos, porque una de ellas no es comercial.",
           "Clona solo voces para las que tengas consentimiento. Si necesitas Windows o Linux, compara [Voicebox](/es/power-local-llm/voicebox-review) o [VoiceStudio](/es/power-local-llm/voicestudio-review); para un kit de desarrollo en Mac, consulta [MLX-Audio](/es/power-local-llm/mlx-audio-review)."
         ]
       },
@@ -1373,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith en actnow.dev](https://actnow.dev/audiosmith) — página del producto, versión, precio, licencia.",
           "[Registro de cambios de AudioSmith](https://actnow.dev/audiosmith/changelog) — versión 0.5.4 y su fecha.",
           "[AudioSmith en GitHub](https://github.com/hehehai/AudioSmith) — README, tabla de modelos, sección de privacidad, licencia.",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — archivos de instalación y estado de versión preliminar.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — archivos de instalación e historial de versiones.",
           "[Página de descarga de ActNow](https://actnow.dev/download/audiosmith) — descarga y requisito de cuenta.",
           "[Política de privacidad de ActNow](https://actnow.dev/legal/privacy) — tratamiento de datos, comprobaciones de actualización, última actualización el 18 de diciembre de 2026.",
           "[Términos de servicio de ActNow](https://actnow.dev/legal/terms) — nombre de la empresa, apps de código abierto.",
@@ -1397,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-fr.webp",
@@ -1430,9 +1470,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Il faut macOS 15 ou plus récent sur un Mac Apple silicon (M1 ou plus récent) ; l’éditeur indique 8 Go de RAM pour le pack de modèles le plus léger et 24 Go pour le pack Quality.",
           "Il est gratuit et open source sous licence AGPL-3.0 ; certains poids de modèles ont leur propre licence, dont une non commerciale.",
-          "La version 0.5.4 est parue le 20 décembre 2026."
+          "La version 0.5.4 (stable) date du 20 décembre 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -1481,6 +1521,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Le mot du développeur",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "FAQ",
         "anchor": "faq"
       },
@@ -1518,7 +1562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Cloner une voix exige le consentement de la personne dont la voix est clonée (ceci n’est pas un conseil juridique).",
           "Modèles : la plupart des poids listés sont sous Apache-2.0 ou MIT, mais OmniVoice est sous CC BY-NC 4.0 (non commercial) et quelques autres ajoutent des conditions d’usage.",
           "Code et prix : AGPL-3.0 et gratuit, selon le site de l’éditeur ; uniquement les Mac Apple silicon sous macOS 15 ou plus récent.",
-          "Maintenance : version 0.5.4 du 20 décembre 2026 ; le README parle toujours de bêta, attendez-vous donc à des changements."
+          "Maintenance : la version 0.5.4 du 20 décembre 2026 est stable ; la première version stable, la 0.5.0, date du 16 décembre 2026."
         ]
       },
       "getIt": {
@@ -1553,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[Politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "La page de téléchargement d’ActNow demande un compte ActNow gratuit. Selon le README, l’installeur (un DMG) peut aussi être récupéré sans compte sur [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) ; les versions qui y figurent sont marquées comme préversions, la plus récente étant la 0.5.0-beta.7, alors que le site de l’éditeur indique la 0.5.4 comme version stable. Le README précise que les versions sont signées avec un Developer ID et notarisées par Apple. Prérequis indiqués par l’éditeur : macOS 15 ou plus récent sur Apple silicon (M1 ou plus récent), 8 Go de RAM pour le pack Fast, 16 Go recommandés, 24 Go pour le pack Quality, et de 1.3 à 17 Go d’espace disque pour les modèles."
+        "note": "La page de téléchargement d’ActNow demande un compte ActNow gratuit. Selon le README, l’installeur (un DMG) peut aussi être récupéré sans compte sur [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) ; la plus récente y est la 0.5.4, non marquée comme préversion, avec un DMG pour Apple silicon. Le README précise que les versions sont signées avec un Developer ID et notarisées par Apple. Prérequis indiqués par l’éditeur : macOS 15 ou plus récent sur Apple silicon (M1 ou plus récent), 8 Go de RAM pour le pack Fast, 16 Go recommandés, 24 Go pour le pack Quality, et de 1.3 à 17 Go d’espace disque pour les modèles."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1569,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Attribut": "Dernière mise à jour amont",
-            "AudioSmith": "20 décembre 2026"
+            "AudioSmith": "23 décembre 2026"
           },
           {
             "Attribut": "Type",
@@ -1612,7 +1656,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le clonage de voix à partir d’un court enregistrement, et la conception de voix à partir d’une description en anglais ou en chinois.",
           "Des histoires à plusieurs personnages et des livres audio à partir de fichiers EPUB, TXT, Markdown ou DOCX, exportés en M4B.",
           "Le doublage d’une vidéo dans une autre langue avec des voix clonées, un éditeur de timeline et un export MP4.",
-          "La transcription avec identification des locuteurs, la dictée dans n’importe quelle appli avec ⌘⇧Espace et un isolateur de voix qui sépare les voix de la musique.",
+          "La transcription avec identification des locuteurs, la dictée dans n’importe quelle appli avec ⌘⇧Espace et un isolateur de voix qui sépare les voix de la musique. Les horodatages mot par mot et l’export de sous-titres (SRT, VTT, ASS) sont inclus.",
           "La génération de musique, chansons avec voix et instrumentaux, avec ACE-Step 1.5, plus un modèle facultatif ACE Music V1 Flash.",
           "Un serveur MCP local de 58 outils et une API compatible OpenAI sur 127.0.0.1, port 3901, pour les scripts et les agents d’IA."
         ]
@@ -1723,12 +1767,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "Limites et points ouverts",
         "content": [
-          "**Le projet est jeune et ses sources ne s’accordent pas sur sa maturité.** Le site de l’éditeur indique la version 0.5.4 comme stable, alors que le README parle encore de bêta et prévient d’aspérités ; GitHub Releases ne liste que des préversions. Traitez-le comme un logiciel précoce et faites vos propres sauvegardes.",
+          "**La branche stable est toute récente.** La 0.5.0, première version stable, date du 16 décembre 2026, et la 0.5.4 a suivi en quelques jours ; tout ce qui précède était en bêta. Faites vos propres sauvegardes.",
           "Voici les points que nous vérifierions avant de vous y fier :"
         ],
         "items": [
           "Uniquement Apple silicon et macOS 15 ou plus récent ; aucune version pour Windows, Linux ou Mac Intel n’est listée.",
-          "L’interface existe en anglais, en chinois simplifié et en japonais, selon le README ; aucune autre langue d’interface n’est listée.",
+          "L’interface existe en anglais, en chinois simplifié, en japonais et en espagnol, selon le README ; aucune autre langue d’interface n’est listée.",
           "Les modèles de dialogue ne sont évalués que pour le chinois et l’anglais, et les voix couvrent des langues différentes ; testez donc d’abord votre propre langue.",
           "Selon le README, la licence AGPL-3.0 impose d’offrir le code source d’une version modifiée aux utilisateurs qui y accèdent par le réseau, par exemple via son API locale ; certains poids de modèles sont non commerciaux.",
           "La politique de confidentialité, les conditions et la politique de remboursement nomment ActionNow, LLC, mais n’indiquent ni adresse ni pays de la société."
@@ -1789,6 +1833,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Les informations sur les autres outils proviennent de nos fiches du répertoire et peuvent changer ; vérifiez chaque projet."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Le mot du développeur",
+        "content": [
+          "York, d’ActNow, a répondu à cet avis avec des corrections sur l’état des versions, les fonctions et les langues de l’interface ; elles sont intégrées. La note ci-dessous reprend les mots du développeur, et non une évaluation indépendante de PromptQuorum.",
+          "“J’ai créé AudioSmith parce que je voulais que le travail vocal s’exécute sur mon propre Mac, sans envoyer d’enregistrements ni payer au caractère. Il s’adresse aux podcasteurs, aux auteurs de livres audio et aux vidéastes, ainsi qu’aux développeurs qui ont besoin de la voix sur localhost. Ce qu’il fait le mieux, c’est mener un travail complet du début à la fin : un livre devient un M4B avec chapitres, ou une vidéo est doublée avec la voix clonée de chaque intervenant. Il est gratuit et open source, et je continue à travailler sur la vitesse et sur des voix plus naturelles.”"
+        ],
+        "note": "— York (ActNow), développeur d’AudioSmith"
+      },
       "faq": {
         "id": "faq",
         "title": "Questions fréquentes",
@@ -1811,11 +1864,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles langues AudioSmith prend-il en charge ?",
-            "a": "Cela dépend du modèle. Selon le README, Qwen3-ASR transcrit 30 langues, OmniVoice couvre plus de 600 langues et les modèles de dialogue ne sont évalués que pour le chinois et l’anglais. L’interface de l’appli existe en anglais, en chinois simplifié et en japonais, pas en français."
+            "a": "Cela dépend du modèle. Selon le README, Qwen3-ASR transcrit 30 langues, OmniVoice couvre plus de 600 langues et les modèles de dialogue ne sont évalués que pour le chinois et l’anglais. L’interface de l’appli existe en anglais, en chinois simplifié, en japonais et en espagnol, pas en français."
           },
           {
             "q": "AudioSmith est-il toujours maintenu ?",
-            "a": "Le journal des modifications de l’éditeur indique la version 0.5.4 du 20 décembre 2026, et le dernier push du dépôt date du même jour ; aucun avertissement de projet à l’arrêt ne s’applique donc. Le README parle toujours de bêta, attendez-vous à des changements entre les versions."
+            "a": "Le journal des modifications de l’éditeur date la version stable 0.5.4 du 20 décembre 2026, et la dernière activité trouvée est sa publication sur GitHub du 23 décembre 2026 ; aucun avertissement de projet à l’arrêt ne s’applique donc."
           }
         ]
       },
@@ -1823,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Verdict",
         "content": [
-          "AudioSmith mérite un essai si vous avez un Mac Apple silicon et voulez une appli locale unique pour la synthèse vocale, le clonage de voix, le doublage et la transcription, et si vous acceptez qu’elle soit jeune : le site de l’éditeur indique que la version 0.5.4 est stable, alors que le README parle encore de bêta. L’éditeur affirme que tout s’exécute sur votre Mac ; voyez-y sa déclaration, pas quelque chose que nous avons testé, et vérifiez les licences des modèles, car l’une d’elles est non commerciale.",
+          "AudioSmith mérite un essai si vous avez un Mac Apple silicon et voulez une appli locale unique pour la synthèse vocale, le clonage de voix, le doublage et la transcription, et si vous acceptez qu’elle soit jeune : la première version stable date du 16 décembre 2026. L’éditeur affirme que tout s’exécute sur votre Mac ; voyez-y sa déclaration, pas quelque chose que nous avons testé, et vérifiez les licences des modèles, car l’une d’elles est non commerciale.",
           "Ne clonez que des voix pour lesquelles vous avez un consentement. Si vous avez besoin de Windows ou de Linux, comparez [Voicebox](/fr/power-local-llm/voicebox-review) ou [VoiceStudio](/fr/power-local-llm/voicestudio-review) ; pour une boîte à outils de développeur sur Mac, voyez [MLX-Audio](/fr/power-local-llm/mlx-audio-review)."
         ]
       },
@@ -1834,7 +1887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith sur actnow.dev](https://actnow.dev/audiosmith) — page produit, version, prix, licence.",
           "[Journal des modifications d’AudioSmith](https://actnow.dev/audiosmith/changelog) — version 0.5.4 et sa date.",
           "[AudioSmith sur GitHub](https://github.com/hehehai/AudioSmith) — README, tableau des modèles, section confidentialité, licence.",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — fichiers d’installation et statut de préversion.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — fichiers d’installation et historique des versions.",
           "[Page de téléchargement d’ActNow](https://actnow.dev/download/audiosmith) — téléchargement et exigence de compte.",
           "[Politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) — traitement des données, vérifications de mise à jour, dernière mise à jour le 18 décembre 2026.",
           "[Conditions d’utilisation d’ActNow](https://actnow.dev/legal/terms) — nom de la société, applis open source.",
@@ -1858,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-ja.webp",
@@ -1891,9 +1944,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Apple silicon（M1以降）搭載のmacOS 15以降が必要です。開発元は、最も軽いモデルパックで8 GB、Qualityパックで24 GBのRAMを挙げています。",
           "無料のオープンソース（AGPL-3.0）です。一部のモデルの重みには独自のライセンスがあり、そのうち1つは非商用です。",
-          "バージョン0.5.4は2026年12月20日に公開されました。"
+          "バージョン0.5.4（安定版）は2026年12月20日付です。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -1942,6 +1995,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "開発者から",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "よくある質問",
         "anchor": "faq"
       },
@@ -1979,7 +2036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "声のクローンには、その声の持ち主の同意が必要です（法的助言ではありません）。",
           "モデル：記載されている重みの大半はApache-2.0またはMITですが、OmniVoiceはCC BY-NC 4.0（非商用）で、他にも利用条件が付くものがあります。",
           "コードと価格：開発元のサイトによると、AGPL-3.0で無料です。対象はApple silicon搭載でmacOS 15以降のMacのみです。",
-          "メンテナンス：バージョン0.5.4は2026年12月20日付です。READMEは今もベータとしているため、変更があり得ます。"
+          "メンテナンス：2026年12月20日付のバージョン0.5.4は安定版です。最初の安定版0.5.0は2026年12月16日付です。"
         ]
       },
       "getIt": {
@@ -2014,7 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "ActNowのダウンロードページでは無料のActNowアカウントが求められます。READMEによると、インストーラー（DMG）は[GitHub Releases](https://github.com/hehehai/AudioSmith/releases)からアカウントなしでも入手できます。ただし、そこに並ぶリリースはプレリリース扱いで、最新は0.5.0-beta.7です。一方、開発元のサイトは0.5.4を安定版としています。READMEによると、リリースはDeveloper IDで署名され、Appleの公証を受けています。開発元が示す要件は、Apple silicon（M1以降）搭載のmacOS 15以降、RAMはFastパックで8 GB、16 GB推奨、Qualityパックで24 GB、モデル用のディスク容量は1.3〜17 GBです。"
+        "note": "ActNowのダウンロードページでは無料のActNowアカウントが求められます。READMEによると、インストーラー（DMG）は[GitHub Releases](https://github.com/hehehai/AudioSmith/releases)からアカウントなしでも入手できます。そこでの最新は0.5.4で、プレリリース扱いではなく、Apple silicon向けのDMGが添付されています。READMEによると、リリースはDeveloper IDで署名され、Appleの公証を受けています。開発元が示す要件は、Apple silicon（M1以降）搭載のmacOS 15以降、RAMはFastパックで8 GB、16 GB推奨、Qualityパックで24 GB、モデル用のディスク容量は1.3〜17 GBです。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2030,7 +2087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "最終アップストリーム更新",
-            "AudioSmith": "2026年12月20日"
+            "AudioSmith": "2026年12月23日"
           },
           {
             "項目": "種類",
@@ -2073,7 +2130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "短い録音からの声のクローンと、英語または中国語の説明文からの声のデザイン。",
           "複数の登場人物によるストーリーと、EPUB、TXT、Markdown、DOCXからのオーディオブック（M4Bで書き出し）。",
           "クローンした声で動画を別の言語に吹き替える機能（タイムラインエディタとMP4書き出し付き）。",
-          "話者を区別する文字起こし、⌘⇧スペースで任意のアプリに入力する音声入力、音楽から声を分離するボイスアイソレーター。",
+          "話者を区別する文字起こし、⌘⇧スペースで任意のアプリに入力する音声入力、音楽から声を分離するボイスアイソレーター。単語単位のタイムスタンプと字幕の書き出し（SRT、VTT、ASS）にも対応します。",
           "ACE-Step 1.5による歌入りの曲やインストゥルメンタルの音楽生成。任意でACE Music V1 Flashモデルも使えます。",
           "スクリプトやAIエージェント向けの、58個のツールを持つローカルMCPサーバーと、127.0.0.1のポート3901で動くOpenAI互換API。"
         ]
@@ -2184,12 +2241,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "制限と未確認の点",
         "content": [
-          "**このプロジェクトは新しく、情報源によって成熟度の見方が異なります。** 開発元のサイトはバージョン0.5.4を安定版としていますが、READMEは今もベータとして不具合の可能性に触れており、GitHub Releasesにはプレリリースしかありません。初期段階のソフトウェアとして扱い、ご自身でバックアップを取ってください。",
+          "**安定版はまだ出たばかりです。** 最初の安定版0.5.0は2026年12月16日付で、数日のうちに0.5.4が続きました。それ以前はすべてベータ版でした。ご自身でバックアップを取ってください。",
           "頼る前に、次の点を確認することをおすすめします。"
         ],
         "items": [
           "Apple siliconとmacOS 15以降のみ。Windows、Linux、Intel Mac向けのビルドは記載されていません。",
-          "READMEによると、インターフェースは英語、簡体字中国語、日本語で、それ以外のインターフェース言語は記載されていません。",
+          "READMEによると、インターフェースは英語、簡体字中国語、日本語、スペイン語で、それ以外のインターフェース言語は記載されていません。",
           "対話モデルは中国語と英語でのみ評価されており、声の対応言語もまちまちです。まず自分の言語で試してください。",
           "READMEによると、AGPL-3.0では、改変版をネットワーク経由（ローカルAPIなど）で利用するユーザーにソースコードを提供する必要があります。一部のモデルの重みは非商用です。",
           "プライバシーポリシー、利用規約、返金ポリシーにはActionNow, LLCの名前がありますが、会社の住所や国は記載されていません。"
@@ -2250,6 +2307,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "他のツールの情報は当サイトのディレクトリのエントリーに基づいており、変わる可能性があります。各プロジェクトでご確認ください。"
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "開発者から",
+        "content": [
+          "ActNowのYork氏から、このレビューに対してリリース状況、機能、インターフェース言語の修正が寄せられ、反映しました。以下は開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。",
+          "“AudioSmithを作ったのは、録音をアップロードしたり文字数ごとに料金を払ったりせずに、音声の作業を自分のMacで実行したかったからです。ポッドキャスター、オーディオブックの著者、動画制作者、そしてlocalhostで音声機能を必要とする開発者に向けたアプリです。いちばん得意なのは、ひとつの仕事を最初から最後まで仕上げることです。本は章付きのM4Bになり、動画は話者それぞれのクローン音声で吹き替えられます。無料のオープンソースで、速度の向上とより自然な声のための開発を続けています。”"
+        ],
+        "note": "— York氏（ActNow）、AudioSmith開発者"
+      },
       "faq": {
         "id": "faq",
         "title": "よくある質問",
@@ -2272,11 +2338,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AudioSmithは日本語に対応していますか？",
-            "a": "モデルによります。READMEによると、Qwen3-ASRは30言語を文字起こしし、OmniVoiceは600以上の言語に対応し、対話モデルは中国語と英語でのみ評価されています。日本語向けには、漢字、数字、名前をよく読むとされるIrodori-TTS v4.1 Small（MIT）があり、日本語のキャラクター音声用にVOICEVOXやAivisSpeechを別途インストールして使えます。アプリのインターフェースも日本語に対応しています。"
+            "a": "モデルによります。READMEによると、Qwen3-ASRは30言語を文字起こしし、OmniVoiceは600以上の言語に対応し、対話モデルは中国語と英語でのみ評価されています。日本語向けには、漢字、数字、名前をよく読むとされるIrodori-TTS v4.1 Small（MIT）があり、日本語のキャラクター音声用にVOICEVOXやAivisSpeechを別途インストールして使えます。アプリのインターフェースは英語、簡体字中国語、日本語、スペイン語です。"
           },
           {
             "q": "AudioSmithは今もメンテナンスされていますか？",
-            "a": "開発元の変更履歴には2026年12月20日のバージョン0.5.4があり、リポジトリの最後のプッシュも同じ日なので、更新停止の警告は当てはまりません。READMEは今もベータとしているため、バージョン間で変更があり得ます。"
+            "a": "開発元の変更履歴では安定版の0.5.4は2026年12月20日付で、確認できた直近の動きは2026年12月23日のGitHubリリース登録です。そのため、更新停止の警告は当てはまりません。"
           }
         ]
       },
@@ -2284,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "総評",
         "content": [
-          "Apple silicon搭載Macをお持ちで、音声合成、声のクローン、吹き替え、文字起こしを1つのローカルアプリで済ませたい方は、試す価値があります。ただし新しいプロジェクトである点は理解してください。開発元のサイトはバージョン0.5.4を安定版としていますが、READMEはまだベータです。開発元はすべてMac上で動くと述べていますが、これは開発元の主張であり、私たちが検証したものではありません。モデルのライセンスのうち1つは非商用なので、確認してください。",
+          "Apple silicon搭載Macをお持ちで、音声合成、声のクローン、吹き替え、文字起こしを1つのローカルアプリで済ませたい方は、試す価値があります。ただし、最初の安定版が2026年12月16日という新しいプロジェクトである点は理解してください。開発元はすべてMac上で動くと述べていますが、これは開発元の主張であり、私たちが検証したものではありません。モデルのライセンスのうち1つは非商用なので、確認してください。",
           "同意を得ている声だけをクローンしてください。WindowsやLinuxが必要なら、[Voicebox](/ja/power-local-llm/voicebox-review)や[VoiceStudio](/ja/power-local-llm/voicestudio-review)を比較してください。Mac上の開発者向けツールキットなら[MLX-Audio](/ja/power-local-llm/mlx-audio-review)をご覧ください。"
         ]
       },
@@ -2295,7 +2361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[actnow.devのAudioSmith](https://actnow.dev/audiosmith) — 製品ページ、バージョン、価格、ライセンス。",
           "[AudioSmithの変更履歴](https://actnow.dev/audiosmith/changelog) — バージョン0.5.4とその日付。",
           "[GitHubのAudioSmith](https://github.com/hehehai/AudioSmith) — README、モデル表、プライバシーの項、ライセンス。",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — インストーラーとプレリリースの扱い。",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — インストーラーとリリース履歴。",
           "[ActNowのダウンロードページ](https://actnow.dev/download/audiosmith) — ダウンロードとアカウントの要件。",
           "[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy) — データの扱い、更新確認、2026年12月18日更新。",
           "[ActNowの利用規約](https://actnow.dev/legal/terms) — 会社名、オープンソースアプリ。",
@@ -2319,7 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-zh.webp",
@@ -2352,9 +2418,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "需要 Apple silicon（M1 或更新）Mac 和 macOS 15 或更高版本；开发者给出的内存要求是最轻量的模型包 8 GB、Quality 包 24 GB。",
           "免费开源，采用 AGPL-3.0；部分模型权重有各自的许可证，其中一个为非商业许可。",
-          "0.5.4 版发布于 2026 年 12 月 20 日。"
+          "0.5.4 版（稳定版）发布于 2026 年 12 月 20 日。"
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -2403,6 +2469,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "开发者的话",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "常见问题",
         "anchor": "faq"
       },
@@ -2440,7 +2510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "克隆声音需要声音所有者本人的同意（这不是法律意见）。",
           "模型：所列权重大多为 Apache-2.0 或 MIT，但 OmniVoice 为 CC BY-NC 4.0（非商业），另有几个模型附带使用条件。",
           "代码与价格：据开发者网站，AGPL-3.0 且免费；仅支持 Apple silicon 且 macOS 15 或更高版本的 Mac。",
-          "维护：0.5.4 版发布于 2026 年 12 月 20 日；README 仍称项目为测试版，请预期会有变动。"
+          "维护：2026 年 12 月 20 日的 0.5.4 版为稳定版；首个稳定版 0.5.0 发布于 2026 年 12 月 16 日。"
         ]
       },
       "getIt": {
@@ -2475,7 +2545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[ActNow 隐私政策](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "ActNow 下载页要求注册免费的 ActNow 账号。根据 README，安装包（DMG）也可无需账号从 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) 获取；那里列出的版本都标为预发布版，最新为 0.5.0-beta.7，而开发者网站把 0.5.4 列为稳定版。README 称发布版经 Developer ID 签名并通过 Apple 公证。开发者列出的要求：Apple silicon（M1 或更新）上的 macOS 15 或更高版本；Fast 包需 8 GB 内存，推荐 16 GB，Quality 包需 24 GB；模型占用 1.3 至 17 GB 磁盘空间。"
+        "note": "ActNow 下载页要求注册免费的 ActNow 账号。根据 README，安装包（DMG）也可无需账号从 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) 获取；那里的最新版本是 0.5.4，未标为预发布版，并附有适用于 Apple silicon 的 DMG。README 称发布版经 Developer ID 签名并通过 Apple 公证。开发者列出的要求：Apple silicon（M1 或更新）上的 macOS 15 或更高版本；Fast 包需 8 GB 内存，推荐 16 GB，Quality 包需 24 GB；模型占用 1.3 至 17 GB 磁盘空间。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2491,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "属性": "上游最近更新",
-            "AudioSmith": "2026 年 12 月 20 日"
+            "AudioSmith": "2026 年 12 月 23 日"
           },
           {
             "属性": "类型",
@@ -2534,7 +2604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "用一段短录音克隆声音，以及用英文或中文描述设计声音。",
           "多角色故事，以及由 EPUB、TXT、Markdown 或 DOCX 文件生成的有声书，导出为 M4B。",
           "用克隆的声音把视频配音成另一种语言，带时间线编辑器并可导出 MP4。",
-          "区分说话人的转写、用 ⌘⇧空格向任意应用听写，以及把人声与音乐分离的人声隔离器。",
+          "区分说话人的转写、用 ⌘⇧空格向任意应用听写，以及把人声与音乐分离的人声隔离器。支持逐词时间戳和字幕导出（SRT、VTT、ASS）。",
           "用 ACE-Step 1.5 生成带人声的歌曲和纯音乐，另有可选的 ACE Music V1 Flash 模型。",
           "一个含 58 个工具的本地 MCP 服务器，以及监听 127.0.0.1 端口 3901 的 OpenAI 兼容 API，供脚本和 AI 代理使用。"
         ]
@@ -2645,12 +2715,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "限制与待确认事项",
         "content": [
-          "**项目还很年轻，各来源对其成熟度的说法不一致。** 开发者网站把 0.5.4 版列为稳定版，但 README 仍称项目为测试版，并提醒可能有不完善之处；GitHub Releases 只列出预发布版。请把它当作早期软件，并自行做好备份。",
+          "**稳定版本线还很新。** 首个稳定版 0.5.0 发布于 2026 年 12 月 16 日，0.5.4 在几天内随后发布；此前的版本都是测试版。请自行做好备份。",
           "依赖它之前，我们建议先确认以下几点："
         ],
         "items": [
           "仅支持 Apple silicon 和 macOS 15 或更高版本；未列出 Windows、Linux 或 Intel Mac 版本。",
-          "据 README，界面提供英文、简体中文和日文；未列出其他界面语言。",
+          "据 README，界面提供英文、简体中文、日文和西班牙文；未列出其他界面语言。",
           "对话模型只针对中文和英文评估，各声音覆盖的语言也不同，请先用你自己的语言测试。",
           "据 README，AGPL-3.0 要求向通过网络使用修改版的用户（例如通过其本地 API）提供该版本的源代码；部分模型权重为非商业许可。",
           "隐私政策、条款和退款政策都提到 ActionNow, LLC，但没有给出公司地址或所在国家。"
@@ -2711,6 +2781,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "其他工具的信息来自我们的目录条目，可能变化；请自行核实各项目。"
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "开发者的话",
+        "content": [
+          "ActNow 的 York 就本评测发来了关于版本状态、功能和界面语言的更正，均已采纳。以下是开发者本人的话，并非 PromptQuorum 的独立评价。",
+          "“我开发 AudioSmith，是因为我希望语音工作能在自己的 Mac 上完成，不用上传录音，也不用按字符付费。它面向播客创作者、有声书作者和视频制作者，也面向需要在 localhost 上使用语音功能的开发者。它最擅长的是把一整项工作从头做到尾：一本书变成带章节的 M4B，或者一段视频用每位说话人自己的克隆声音完成配音。它免费且开源，我也在持续改进速度，让声音更自然。”"
+        ],
+        "note": "— York（ActNow），AudioSmith 开发者"
+      },
       "faq": {
         "id": "faq",
         "title": "常见问题",
@@ -2733,11 +2812,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AudioSmith 支持哪些语言？",
-            "a": "取决于模型。据 README，Qwen3-ASR 可转写 30 种语言，OmniVoice 覆盖 600 多种语言，对话模型只针对中文和英文评估。应用界面提供英文、简体中文和日文。"
+            "a": "取决于模型。据 README，Qwen3-ASR 可转写 30 种语言，OmniVoice 覆盖 600 多种语言，对话模型只针对中文和英文评估。应用界面提供英文、简体中文、日文和西班牙文。"
           },
           {
             "q": "AudioSmith 还在维护吗？",
-            "a": "开发者的更新日志列出 2026 年 12 月 20 日的 0.5.4 版，仓库最后一次推送也在同一天，因此不适用项目停更警告。README 仍称项目为测试版，请预期各版本之间会有变动。"
+            "a": "开发者的更新日志把稳定版 0.5.4 的日期记为 2026 年 12 月 20 日，我们查到的最近动态是它在 GitHub 上 2026 年 12 月 23 日的发布记录，因此不适用项目停更警告。"
           }
         ]
       },
@@ -2745,7 +2824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "结论",
         "content": [
-          "如果你有 Apple silicon Mac，想用一个本地应用完成语音合成、声音克隆、配音和转写，并接受它还很年轻，那么 AudioSmith 值得试用：开发者网站称 0.5.4 版是稳定版，而 README 仍称测试版。开发者称一切都在你的 Mac 上运行；请把它当作开发者的说法，而不是我们测试过的结论，并留意模型许可证，因为其中一个是非商业的。",
+          "如果你有 Apple silicon Mac，想用一个本地应用完成语音合成、声音克隆、配音和转写，并接受它还很年轻（首个稳定版发布于 2026 年 12 月 16 日），那么 AudioSmith 值得试用。开发者称一切都在你的 Mac 上运行；请把它当作开发者的说法，而不是我们测试过的结论，并留意模型许可证，因为其中一个是非商业的。",
           "只克隆你已获得同意的声音。如果你需要 Windows 或 Linux，可对比 [Voicebox](/zh/power-local-llm/voicebox-review) 或 [VoiceStudio](/zh/power-local-llm/voicestudio-review)；若要 Mac 上的开发者工具包，请看 [MLX-Audio](/zh/power-local-llm/mlx-audio-review)。"
         ]
       },
@@ -2756,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[actnow.dev 上的 AudioSmith](https://actnow.dev/audiosmith) — 产品页、版本、价格、许可证。",
           "[AudioSmith 更新日志](https://actnow.dev/audiosmith/changelog) — 0.5.4 版及其日期。",
           "[GitHub 上的 AudioSmith](https://github.com/hehehai/AudioSmith) — README、模型表、隐私部分、许可证。",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 安装文件和预发布状态。",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 安装文件和版本历史。",
           "[ActNow 下载页](https://actnow.dev/download/audiosmith) — 下载和账号要求。",
           "[ActNow 隐私政策](https://actnow.dev/legal/privacy) — 数据处理、更新检查，最后更新于 2026 年 12 月 18 日。",
           "[ActNow 服务条款](https://actnow.dev/legal/terms) — 公司名称、开源应用。",
@@ -2780,7 +2859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-pt.webp",
@@ -2813,9 +2892,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ele exige macOS 15 ou posterior em um Mac com Apple silicon (M1 ou posterior); o desenvolvedor indica 8 GB de RAM para o pacote de modelos mais leve e 24 GB para o pacote Quality.",
           "É gratuito e de código aberto sob a licença AGPL-3.0; alguns pesos de modelos têm licenças próprias, uma delas não comercial.",
-          "A versão 0.5.4 foi lançada em 20 de dezembro de 2026."
+          "A versão 0.5.4 (estável) é de 20 de dezembro de 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -2864,6 +2943,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "Do desenvolvedor",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "Perguntas frequentes",
         "anchor": "faq"
       },
@@ -2901,7 +2984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Clonar uma voz exige o consentimento da pessoa cuja voz é clonada (isto não é aconselhamento jurídico).",
           "Modelos: a maioria dos pesos listados é Apache-2.0 ou MIT, mas o OmniVoice é CC BY-NC 4.0 (não comercial) e alguns outros acrescentam condições de uso.",
           "Código e preço: AGPL-3.0 e gratuito, segundo o site do desenvolvedor; apenas Macs com Apple silicon e macOS 15 ou posterior.",
-          "Manutenção: versão 0.5.4 de 20 de dezembro de 2026; o README ainda chama o projeto de beta, então espere mudanças."
+          "Manutenção: a versão 0.5.4 de 20 de dezembro de 2026 é estável; a primeira versão estável, a 0.5.0, é de 16 de dezembro de 2026."
         ]
       },
       "getIt": {
@@ -2936,7 +3019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[Política de privacidade da ActNow](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "A página de download da ActNow pede uma conta ActNow gratuita. Segundo o README, o instalador (um DMG) também pode ser baixado sem conta em [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); as versões listadas ali estão marcadas como pré-lançamentos, a mais recente sendo a 0.5.0-beta.7, enquanto o site do desenvolvedor indica a 0.5.4 como versão estável. O README diz que as versões são assinadas com um Developer ID e notarizadas pela Apple. Requisitos indicados pelo desenvolvedor: macOS 15 ou posterior em Apple silicon (M1 ou posterior), 8 GB de RAM para o pacote Fast, 16 GB recomendados, 24 GB para o pacote Quality e de 1.3 a 17 GB de disco para os modelos."
+        "note": "A página de download da ActNow pede uma conta ActNow gratuita. Segundo o README, o instalador (um DMG) também pode ser baixado sem conta em [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); a mais recente ali é a 0.5.4, sem marcação de pré-lançamento, com um DMG para Apple silicon. O README diz que as versões são assinadas com um Developer ID e notarizadas pela Apple. Requisitos indicados pelo desenvolvedor: macOS 15 ou posterior em Apple silicon (M1 ou posterior), 8 GB de RAM para o pacote Fast, 16 GB recomendados, 24 GB para o pacote Quality e de 1.3 a 17 GB de disco para os modelos."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2952,7 +3035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "Última atualização upstream",
-            "AudioSmith": "20 de dezembro de 2026"
+            "AudioSmith": "23 de dezembro de 2026"
           },
           {
             "Atributo": "Tipo",
@@ -2995,7 +3078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Clonagem de voz a partir de uma gravação curta e criação de voz a partir de uma descrição em inglês ou chinês.",
           "Histórias com vários personagens e audiolivros a partir de arquivos EPUB, TXT, Markdown ou DOCX, exportados como M4B.",
           "Dublagem de um vídeo em outro idioma com vozes clonadas, editor de linha do tempo e exportação para MP4.",
-          "Transcrição com identificação de falantes, ditado em qualquer app com ⌘⇧Espaço e um isolador de voz que separa as vozes da música.",
+          "Transcrição com identificação de falantes, ditado em qualquer app com ⌘⇧Espaço e um isolador de voz que separa as vozes da música. Inclui marcações de tempo por palavra e exportação de legendas (SRT, VTT, ASS).",
           "Geração de música com canções com voz e instrumentais usando o ACE-Step 1.5, além de um modelo opcional ACE Music V1 Flash.",
           "Um servidor MCP local com 58 ferramentas e uma API compatível com a OpenAI em 127.0.0.1, porta 3901, para scripts e agentes de IA."
         ]
@@ -3106,12 +3189,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "Limites e pontos em aberto",
         "content": [
-          "**O projeto é jovem e suas fontes não concordam sobre a maturidade dele.** O site do desenvolvedor indica a versão 0.5.4 como estável, enquanto o README ainda chama o projeto de beta e avisa de arestas; o GitHub Releases lista apenas pré-lançamentos. Trate-o como software em estágio inicial e faça seus próprios backups.",
+          "**A linha estável é muito recente.** A 0.5.0, primeira versão estável, é de 16 de dezembro de 2026, e a 0.5.4 veio poucos dias depois; tudo antes dela era beta. Faça seus próprios backups.",
           "Estes são os pontos que verificaríamos antes de depender dele:"
         ],
         "items": [
           "Apenas Apple silicon e macOS 15 ou posterior; nenhuma versão para Windows, Linux ou Mac Intel está listada.",
-          "A interface vem em inglês, chinês simplificado e japonês, segundo o README; nenhum outro idioma de interface é listado.",
+          "A interface vem em inglês, chinês simplificado, japonês e espanhol, segundo o README; nenhum outro idioma de interface é listado.",
           "Os modelos de diálogo são avaliados apenas para chinês e inglês, e as vozes cobrem idiomas diferentes; teste primeiro o seu próprio idioma.",
           "Segundo o README, a licença AGPL-3.0 exige oferecer o código-fonte de uma versão modificada aos usuários que a acessam por uma rede, por exemplo pela API local; alguns pesos de modelos são não comerciais.",
           "A política de privacidade, os termos e a política de reembolso citam a ActionNow, LLC, mas não informam endereço nem país da empresa."
@@ -3172,6 +3255,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "Os detalhes das outras ferramentas vêm das nossas entradas do diretório e podem mudar; confira cada projeto."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Do desenvolvedor",
+        "content": [
+          "York, da ActNow, respondeu a esta análise com correções sobre o status das versões, as funções e os idiomas da interface; elas foram aplicadas. A nota abaixo são as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.",
+          "“Criei o AudioSmith porque queria que o trabalho de voz rodasse no meu próprio Mac, sem enviar gravações nem pagar por caractere. Ele é para podcasters, autores de audiolivros e criadores de vídeo, e para desenvolvedores que precisam de voz em localhost. O que ele faz melhor é levar um trabalho inteiro do começo ao fim: um livro vira um M4B com capítulos, ou um vídeo é dublado com a voz clonada de cada falante. É gratuito e de código aberto, e continuo trabalhando na velocidade e em vozes mais naturais.”"
+        ],
+        "note": "— York (ActNow), desenvolvedor do AudioSmith"
+      },
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
@@ -3194,11 +3286,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais idiomas o AudioSmith suporta?",
-            "a": "Depende do modelo. Segundo o README, o Qwen3-ASR transcreve 30 idiomas, o OmniVoice cobre mais de 600 idiomas e os modelos de diálogo são avaliados apenas para chinês e inglês. A interface do app vem em inglês, chinês simplificado e japonês, não em português."
+            "a": "Depende do modelo. Segundo o README, o Qwen3-ASR transcreve 30 idiomas, o OmniVoice cobre mais de 600 idiomas e os modelos de diálogo são avaliados apenas para chinês e inglês. A interface do app vem em inglês, chinês simplificado, japonês e espanhol, não em português."
           },
           {
             "q": "O AudioSmith ainda recebe manutenção?",
-            "a": "O registro de alterações do desenvolvedor indica a versão 0.5.4 de 20 de dezembro de 2026, e o último push do repositório é do mesmo dia, então nenhum aviso de projeto parado se aplica. O README ainda chama o projeto de beta, então espere mudanças entre as versões."
+            "a": "O registro de alterações do desenvolvedor data a versão estável 0.5.4 de 20 de dezembro de 2026, e a atividade mais recente que encontramos é o lançamento dela no GitHub em 23 de dezembro de 2026, então nenhum aviso de projeto parado se aplica."
           }
         ]
       },
@@ -3206,7 +3298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "Veredito",
         "content": [
-          "O AudioSmith vale um teste se você tem um Mac com Apple silicon e quer um único app local para texto para voz, clonagem de voz, dublagem e transcrição, e aceita que ele é jovem: o site do desenvolvedor diz que a versão 0.5.4 é estável, enquanto o README ainda diz beta. O desenvolvedor diz que tudo roda no seu Mac; trate isso como declaração dele, não como algo que testamos, e confira as licenças dos modelos, porque uma delas é não comercial.",
+          "O AudioSmith vale um teste se você tem um Mac com Apple silicon e quer um único app local para texto para voz, clonagem de voz, dublagem e transcrição, e aceita que ele é jovem: a primeira versão estável é de 16 de dezembro de 2026. O desenvolvedor diz que tudo roda no seu Mac; trate isso como declaração dele, não como algo que testamos, e confira as licenças dos modelos, porque uma delas é não comercial.",
           "Clone apenas vozes para as quais você tem consentimento. Se precisa de Windows ou Linux, compare o [Voicebox](/pt/power-local-llm/voicebox-review) ou o [VoiceStudio](/pt/power-local-llm/voicestudio-review); para um kit de desenvolvedor no Mac, veja o [MLX-Audio](/pt/power-local-llm/mlx-audio-review)."
         ]
       },
@@ -3217,7 +3309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith em actnow.dev](https://actnow.dev/audiosmith) — página do produto, versão, preço, licença.",
           "[Registro de alterações do AudioSmith](https://actnow.dev/audiosmith/changelog) — versão 0.5.4 e sua data.",
           "[AudioSmith no GitHub](https://github.com/hehehai/AudioSmith) — README, tabela de modelos, seção de privacidade, licença.",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — arquivos de instalação e status de pré-lançamento.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — arquivos de instalação e histórico de versões.",
           "[Página de download da ActNow](https://actnow.dev/download/audiosmith) — download e exigência de conta.",
           "[Política de privacidade da ActNow](https://actnow.dev/legal/privacy) — tratamento de dados, verificações de atualização, última atualização em 18 de dezembro de 2026.",
           "[Termos de serviço da ActNow](https://actnow.dev/legal/terms) — nome da empresa, apps de código aberto.",
@@ -3241,7 +3333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-ar.webp",
@@ -3274,9 +3366,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "يحتاج إلى macOS 15 أو أحدث على جهاز Mac بمعالج Apple silicon (M1 أو أحدث)؛ ويذكر المطوّر ذاكرة 8 GB لأخف حزمة نماذج و24 GB لحزمة Quality.",
           "التطبيق مجاني ومفتوح المصدر بترخيص AGPL-3.0؛ وبعض أوزان النماذج لها تراخيص خاصة بها، أحدها غير تجاري.",
-          "صدر الإصدار 0.5.4 في 20 ديسمبر 2026."
+          "الإصدار 0.5.4 (المستقر) بتاريخ 20 ديسمبر 2026."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -3325,6 +3417,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "من المطوّر",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "الأسئلة الشائعة",
         "anchor": "faq"
       },
@@ -3362,7 +3458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "استنساخ الصوت يتطلب موافقة صاحب الصوت (هذه ليست استشارة قانونية).",
           "النماذج: معظم الأوزان المذكورة بترخيص Apache-2.0 أو MIT، لكن OmniVoice بترخيص CC BY-NC 4.0 (غير تجاري) وتضيف نماذج أخرى شروط استخدام.",
           "الشيفرة والسعر: AGPL-3.0 ومجاني بحسب موقع المطوّر؛ لأجهزة Mac بمعالج Apple silicon وmacOS 15 أو أحدث فقط.",
-          "الصيانة: الإصدار 0.5.4 بتاريخ 20 ديسمبر 2026؛ ما زال README يصف المشروع بأنه تجريبي، فتوقّع تغييرات."
+          "الصيانة: الإصدار 0.5.4 بتاريخ 20 ديسمبر 2026 مستقر؛ وأول إصدار مستقر، 0.5.0، بتاريخ 16 ديسمبر 2026."
         ]
       },
       "getIt": {
@@ -3397,7 +3493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[سياسة خصوصية ActNow](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "تطلب صفحة تنزيل ActNow حساب ActNow مجانيًا. يقول README إن ملف التثبيت (DMG) متاح أيضًا بلا حساب من [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)؛ والإصدارات المدرجة هناك موسومة كإصدارات تمهيدية وأحدثها 0.5.0-beta.7، بينما يذكر موقع المطوّر الإصدار 0.5.4 بوصفه الإصدار المستقر. ويقول README إن الإصدارات موقّعة بمعرّف مطوّر (Developer ID) ومصدّق عليها من Apple. المتطلبات التي يذكرها المطوّر: macOS 15 أو أحدث على Apple silicon (M1 أو أحدث)، وذاكرة 8 GB لحزمة Fast و16 GB موصى بها و24 GB لحزمة Quality، ومساحة قرص من 1.3 إلى 17 GB للنماذج."
+        "note": "تطلب صفحة تنزيل ActNow حساب ActNow مجانيًا. يقول README إن ملف التثبيت (DMG) متاح أيضًا بلا حساب من [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)؛ وأحدثها هناك 0.5.4، غير موسوم كإصدار تمهيدي، ومرفق به ملف DMG لمعالجات Apple silicon. ويقول README إن الإصدارات موقّعة بمعرّف مطوّر (Developer ID) ومصدّق عليها من Apple. المتطلبات التي يذكرها المطوّر: macOS 15 أو أحدث على Apple silicon (M1 أو أحدث)، وذاكرة 8 GB لحزمة Fast و16 GB موصى بها و24 GB لحزمة Quality، ومساحة قرص من 1.3 إلى 17 GB للنماذج."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3413,7 +3509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "السمة": "آخر تحديث من المصدر",
-            "AudioSmith": "20 ديسمبر 2026"
+            "AudioSmith": "23 ديسمبر 2026"
           },
           {
             "السمة": "النوع",
@@ -3456,7 +3552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "استنساخ الصوت من تسجيل قصير، وتصميم صوت من وصف نصي بالإنجليزية أو الصينية.",
           "قصص بعدة شخصيات وكتب صوتية من ملفات EPUB أو TXT أو Markdown أو DOCX بتصدير M4B.",
           "دبلجة فيديو إلى لغة أخرى بأصوات مستنسخة مع محرر خط زمني وتصدير MP4.",
-          "تفريغ نصي مع تمييز المتحدثين، وإملاء في أي تطبيق بالاختصار ⌘⇧Space، ومعزِل للأصوات يفصل الأصوات عن الموسيقى.",
+          "تفريغ نصي مع تمييز المتحدثين، وإملاء في أي تطبيق بالاختصار ⌘⇧Space، ومعزِل للأصوات يفصل الأصوات عن الموسيقى. ويشمل ذلك طوابع زمنية على مستوى الكلمة وتصدير الترجمة (SRT وVTT وASS).",
           "توليد موسيقى من أغانٍ بأصوات ومقطوعات آلية عبر ACE-Step 1.5، مع نموذج اختياري هو ACE Music V1 Flash.",
           "خادم MCP محلي بـ 58 أداة وواجهة API متوافقة مع OpenAI على العنوان 127.0.0.1 والمنفذ 3901 للنصوص البرمجية ووكلاء الذكاء الاصطناعي."
         ]
@@ -3567,12 +3663,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "الحدود والنقاط المفتوحة",
         "content": [
-          "**المشروع حديث، ومصادره لا تتفق على مدى نضجه.** يذكر موقع المطوّر الإصدار 0.5.4 مستقرًا، بينما ما زال README يصف المشروع بأنه تجريبي ويتوقع بعض العيوب؛ ولا يسرد GitHub Releases سوى إصدارات تمهيدية. تعامل معه كبرنامج في مرحلة مبكرة واحتفظ بنسخك الاحتياطية.",
+          "**خط الإصدارات المستقرة حديث جدًا.** أول إصدار مستقر، 0.5.0، بتاريخ 16 ديسمبر 2026، وتبعه 0.5.4 خلال أيام؛ وكل ما قبله كان تجريبيًا. احتفظ بنسخك الاحتياطية.",
           "هذه النقاط ننصح بالتحقق منها قبل الاعتماد عليه:"
         ],
         "items": [
           "Apple silicon وmacOS 15 أو أحدث فقط؛ ولا يُذكر إصدار لـ Windows أو Linux أو أجهزة Mac بمعالج Intel.",
-          "تتوفر الواجهة بالإنجليزية والصينية المبسّطة واليابانية بحسب README، ولا تُذكر لغات واجهة أخرى.",
+          "تتوفر الواجهة بالإنجليزية والصينية المبسّطة واليابانية والإسبانية بحسب README، ولا تُذكر لغات واجهة أخرى.",
           "نماذج الحوار مقيَّمة للصينية والإنجليزية فقط، وتغطي الأصوات لغات مختلفة، فاختبر لغتك أولًا.",
           "وفق README، يشترط ترخيص AGPL-3.0 عرض الشيفرة المصدرية لنسخة معدَّلة على المستخدمين الذين يصلون إليها عبر شبكة، كما عبر واجهة API المحلية؛ وبعض أوزان النماذج غير تجارية.",
           "تذكر سياسة الخصوصية والشروط وسياسة الاسترداد الشركة ActionNow, LLC لكنها لا تعطي عنوان الشركة ولا بلدها."
@@ -3633,6 +3729,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "تفاصيل الأدوات الأخرى مأخوذة من إدخالات دليلنا وقد تتغير؛ تحقق من كل مشروع."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "من المطوّر",
+        "content": [
+          "ردّ York من ActNow على هذه المراجعة بتصحيحات حول حالة الإصدارات والميزات ولغات الواجهة، وقد طُبّقت. الملاحظة التالية هي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.",
+          "“بنيتُ AudioSmith لأنني أردت أن يعمل الإنتاج الصوتي على جهاز Mac الخاص بي، دون رفع التسجيلات أو الدفع مقابل كل حرف. وهو موجّه لصانعي البودكاست ومؤلفي الكتب الصوتية ومنتجي الفيديو، وللمطورين الذين يحتاجون إلى خدمات الكلام على localhost. وأفضل ما يفعله هو إنجاز المهمة كاملة من البداية إلى النهاية: يتحول الكتاب إلى ملف M4B بفصول، أو يُدبلَج الفيديو بالصوت المستنسخ لكل متحدث. وهو مجاني ومفتوح المصدر، وأواصل العمل على السرعة وعلى أصوات أكثر طبيعية.”"
+        ],
+        "note": "— York (ActNow)، مطوّر AudioSmith"
+      },
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
@@ -3655,11 +3760,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما اللغات التي يدعمها AudioSmith؟",
-            "a": "يعتمد ذلك على النموذج. بحسب README، يفرّغ Qwen3-ASR نصوصًا بـ 30 لغة، ويغطي OmniVoice أكثر من 600 لغة، وتُقيَّم نماذج الحوار للصينية والإنجليزية فقط. وواجهة التطبيق بالإنجليزية والصينية المبسّطة واليابانية، وليست بالعربية."
+            "a": "يعتمد ذلك على النموذج. بحسب README، يفرّغ Qwen3-ASR نصوصًا بـ 30 لغة، ويغطي OmniVoice أكثر من 600 لغة، وتُقيَّم نماذج الحوار للصينية والإنجليزية فقط. وواجهة التطبيق بالإنجليزية والصينية المبسّطة واليابانية والإسبانية، وليست بالعربية."
           },
           {
             "q": "هل ما زال AudioSmith يُصان؟",
-            "a": "يذكر سجل تغييرات المطوّر الإصدار 0.5.4 بتاريخ 20 ديسمبر 2026، وآخر دفعة (push) في المستودع في اليوم نفسه، فلا ينطبق تحذير المشروع المتوقف. ما زال README يصف المشروع بأنه تجريبي، فتوقّع تغييرات بين الإصدارات."
+            "a": "يؤرّخ سجل تغييرات المطوّر الإصدار المستقر 0.5.4 بيوم 20 ديسمبر 2026، وأحدث نشاط وجدناه هو تسجيل إصداره على GitHub بتاريخ 23 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف."
           }
         ]
       },
@@ -3667,7 +3772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "الخلاصة",
         "content": [
-          "يستحق AudioSmith التجربة إذا كان لديك جهاز Mac بمعالج Apple silicon وتريد تطبيقًا محليًا واحدًا لتحويل النص إلى كلام واستنساخ الصوت والدبلجة والتفريغ النصي، وتقبل أنه مشروع حديث: يذكر موقع المطوّر أن الإصدار 0.5.4 مستقر بينما ما زال README يقول تجريبي. ويقول المطوّر إن كل شيء يعمل على جهازك؛ تعامل مع ذلك على أنه قوله هو لا أمرًا اختبرناه، وراجع تراخيص النماذج لأن أحدها غير تجاري.",
+          "يستحق AudioSmith التجربة إذا كان لديك جهاز Mac بمعالج Apple silicon وتريد تطبيقًا محليًا واحدًا لتحويل النص إلى كلام واستنساخ الصوت والدبلجة والتفريغ النصي، وتقبل أنه مشروع حديث: أول إصدار مستقر بتاريخ 16 ديسمبر 2026. ويقول المطوّر إن كل شيء يعمل على جهازك؛ تعامل مع ذلك على أنه قوله هو لا أمرًا اختبرناه، وراجع تراخيص النماذج لأن أحدها غير تجاري.",
           "استنسخ فقط الأصوات التي لديك موافقة عليها. وإذا كنت تحتاج إلى Windows أو Linux فقارن بين [Voicebox](/ar/power-local-llm/voicebox-review) و[VoiceStudio](/ar/power-local-llm/voicestudio-review)؛ وللحصول على أدوات للمطورين على Mac راجع [MLX-Audio](/ar/power-local-llm/mlx-audio-review)."
         ]
       },
@@ -3678,7 +3783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[AudioSmith على actnow.dev](https://actnow.dev/audiosmith) — صفحة المنتج والإصدار والسعر والترخيص.",
           "[سجل تغييرات AudioSmith](https://actnow.dev/audiosmith/changelog) — الإصدار 0.5.4 وتاريخه.",
           "[AudioSmith على GitHub](https://github.com/hehehai/AudioSmith) — README وجدول النماذج وقسم الخصوصية والترخيص.",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — ملفات التثبيت وحالة الإصدار التمهيدي.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — ملفات التثبيت وسجل الإصدارات.",
           "[صفحة تنزيل ActNow](https://actnow.dev/download/audiosmith) — التنزيل وشرط الحساب.",
           "[سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) — معالجة البيانات وفحوص التحديث، آخر تحديث في 18 ديسمبر 2026.",
           "[شروط خدمة ActNow](https://actnow.dev/legal/terms) — اسم الشركة والتطبيقات مفتوحة المصدر.",
@@ -3702,7 +3807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-22",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-22",
     "theme": "Overview & Reference",
     "heroImage": "/images/audiosmith-review-hero-ko.webp",
@@ -3735,9 +3840,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Apple silicon(M1 이상) Mac과 macOS 15 이상이 필요합니다. 개발자는 가장 가벼운 모델 팩에 RAM 8 GB, Quality 팩에 24 GB를 제시합니다.",
           "무료 오픈소스(AGPL-3.0)입니다. 일부 모델 가중치에는 자체 라이선스가 있고, 그중 하나는 비상업용입니다.",
-          "버전 0.5.4는 2026년 12월 20일에 공개되었습니다."
+          "버전 0.5.4(안정 버전)는 2026년 12월 20일자입니다."
         ],
-        "updatedDate": "2026-12-22"
+        "updatedDate": "2026-12-24"
       }
     },
     "toc": [
@@ -3786,6 +3891,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "anchor": "vs-alternatives"
       },
       {
+        "label": "개발자의 말",
+        "anchor": "from-the-maker"
+      },
+      {
         "label": "자주 묻는 질문",
         "anchor": "faq"
       },
@@ -3823,7 +3932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "음성 복제에는 목소리 주인의 동의가 필요합니다(법률 자문이 아닙니다).",
           "모델: 나열된 가중치는 대부분 Apache-2.0 또는 MIT이지만 OmniVoice는 CC BY-NC 4.0(비상업용)이며, 일부 모델에는 사용 조건이 더 붙습니다.",
           "코드와 가격: 개발자 사이트에 따르면 AGPL-3.0이며 무료입니다. Apple silicon에 macOS 15 이상인 Mac만 지원합니다.",
-          "유지 관리: 버전 0.5.4가 2026년 12월 20일자입니다. README는 여전히 베타라고 하므로 변경을 예상해야 합니다."
+          "유지 관리: 2026년 12월 20일자 버전 0.5.4는 안정 버전이며, 첫 안정 버전 0.5.0은 2026년 12월 16일자입니다."
         ]
       },
       "getIt": {
@@ -3858,7 +3967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy)"
           }
         ],
-        "note": "ActNow 다운로드 페이지는 무료 ActNow 계정을 요구합니다. README에 따르면 설치 파일(DMG)은 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)에서 계정 없이도 받을 수 있습니다. 다만 그곳의 릴리스는 사전 릴리스로 표시되어 있고 가장 최신은 0.5.0-beta.7이며, 개발자 사이트는 0.5.4를 안정 버전으로 표기합니다. README는 릴리스가 Developer ID로 서명되고 Apple의 공증을 받았다고 밝힙니다. 개발자가 제시한 요구 사항은 Apple silicon(M1 이상)에서 macOS 15 이상, RAM은 Fast 팩 8 GB, 16 GB 권장, Quality 팩 24 GB, 모델용 디스크 공간 1.3~17 GB입니다."
+        "note": "ActNow 다운로드 페이지는 무료 ActNow 계정을 요구합니다. README에 따르면 설치 파일(DMG)은 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)에서 계정 없이도 받을 수 있습니다. 그곳의 최신 릴리스는 0.5.4이며, 사전 릴리스 표시가 없고 Apple silicon용 DMG가 첨부되어 있습니다. README는 릴리스가 Developer ID로 서명되고 Apple의 공증을 받았다고 밝힙니다. 개발자가 제시한 요구 사항은 Apple silicon(M1 이상)에서 macOS 15 이상, RAM은 Fast 팩 8 GB, 16 GB 권장, Quality 팩 24 GB, 모델용 디스크 공간 1.3~17 GB입니다."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -3874,7 +3983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "마지막 업스트림 업데이트",
-            "AudioSmith": "2026년 12월 20일"
+            "AudioSmith": "2026년 12월 23일"
           },
           {
             "항목": "유형",
@@ -3917,7 +4026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "짧은 녹음으로 하는 음성 복제와, 영어 또는 중국어 설명으로 하는 음성 설계.",
           "여러 등장인물이 나오는 스토리와, EPUB, TXT, Markdown, DOCX 파일로 만드는 오디오북(M4B로 내보내기).",
           "복제한 목소리로 영상을 다른 언어로 더빙하는 기능(타임라인 편집기와 MP4 내보내기 포함).",
-          "화자를 구분하는 받아쓰기, ⌘⇧Space로 모든 앱에 입력하는 음성 받아쓰기, 음악에서 목소리를 분리하는 보이스 아이솔레이터.",
+          "화자를 구분하는 받아쓰기, ⌘⇧Space로 모든 앱에 입력하는 음성 받아쓰기, 음악에서 목소리를 분리하는 보이스 아이솔레이터. 단어 단위 타임스탬프와 자막 내보내기(SRT, VTT, ASS)를 지원합니다.",
           "ACE-Step 1.5로 보컬이 있는 곡과 연주곡을 생성하는 음악 생성, 그리고 선택 모델인 ACE Music V1 Flash.",
           "스크립트와 AI 에이전트를 위한 도구 58개의 로컬 MCP 서버와 127.0.0.1 포트 3901의 OpenAI 호환 API."
         ]
@@ -4028,12 +4137,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "limits",
         "title": "한계와 확인할 점",
         "content": [
-          "**프로젝트가 아직 젊고, 자료마다 성숙도에 대한 설명이 다릅니다.** 개발자 사이트는 버전 0.5.4를 안정 버전으로 표기하지만 README는 여전히 베타라며 거친 부분이 있을 수 있다고 안내하고, GitHub Releases에는 사전 릴리스만 나열되어 있습니다. 초기 단계 소프트웨어로 보시고 직접 백업을 해 두십시오.",
+          "**안정 버전 라인은 아주 최근에 시작되었습니다.** 첫 안정 버전 0.5.0은 2026년 12월 16일자이고 며칠 안에 0.5.4가 뒤따랐으며, 그 이전은 모두 베타였습니다. 직접 백업을 해 두십시오.",
           "의존하기 전에 다음 점을 확인하시길 권합니다."
         ],
         "items": [
           "Apple silicon과 macOS 15 이상만 지원하며, Windows, Linux, Intel Mac용 빌드는 나열되어 있지 않습니다.",
-          "README에 따르면 인터페이스는 영어, 중국어 간체, 일본어로 제공되며 다른 인터페이스 언어는 나열되어 있지 않습니다.",
+          "README에 따르면 인터페이스는 영어, 중국어 간체, 일본어, 스페인어로 제공되며 다른 인터페이스 언어는 나열되어 있지 않습니다.",
           "대화 모델은 중국어와 영어에 대해서만 평가되었고 음성마다 지원 언어가 다르므로, 먼저 본인의 언어로 시험해 보십시오.",
           "README에 따르면 AGPL-3.0은 수정한 버전에 네트워크(예: 로컬 API)로 접근하는 사용자에게 그 소스 코드를 제공하도록 요구합니다. 일부 모델 가중치는 비상업용입니다.",
           "개인정보 처리방침, 이용 약관, 환불 정책은 ActionNow, LLC를 명시하지만 회사 주소나 국가는 밝히지 않습니다."
@@ -4094,6 +4203,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "note": "다른 도구에 관한 내용은 저희 디렉터리 항목에서 가져온 것이며 바뀔 수 있으니 각 프로젝트를 직접 확인하십시오."
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "개발자의 말",
+        "content": [
+          "ActNow의 York가 이 리뷰에 대해 출시 상태, 기능, 인터페이스 언어에 관한 정정을 보내 와 반영했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.",
+          "“AudioSmith를 만든 이유는 녹음을 업로드하거나 글자 수만큼 비용을 내지 않고 제 Mac에서 음성 작업을 하고 싶었기 때문입니다. 팟캐스터, 오디오북 저자, 영상 제작자, 그리고 localhost에서 음성 기능이 필요한 개발자를 위한 앱입니다. 가장 잘하는 일은 작업 하나를 처음부터 끝까지 마치는 것입니다. 책은 챕터가 있는 M4B가 되고, 영상은 화자마다 복제한 본인의 목소리로 더빙됩니다. 무료 오픈소스이며, 속도와 더 자연스러운 목소리를 위해 계속 작업하고 있습니다.”"
+        ],
+        "note": "— York(ActNow), AudioSmith 개발자"
+      },
       "faq": {
         "id": "faq",
         "title": "자주 묻는 질문",
@@ -4116,11 +4234,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "AudioSmith는 한국어를 지원합니까?",
-            "a": "모델에 따라 다릅니다. README에 따르면 Qwen3-ASR은 30개 언어를 받아쓰고, OmniVoice는 600개 이상의 언어를 다루며, 대화 모델은 중국어와 영어에 대해서만 평가되었습니다. README는 한국어를 따로 언급하지 않으므로 먼저 직접 시험해 보십시오. 앱 인터페이스는 영어, 중국어 간체, 일본어로 제공되며 한국어는 없습니다."
+            "a": "모델에 따라 다릅니다. README에 따르면 Qwen3-ASR은 30개 언어를 받아쓰고, OmniVoice는 600개 이상의 언어를 다루며, 대화 모델은 중국어와 영어에 대해서만 평가되었습니다. README는 한국어를 따로 언급하지 않으므로 먼저 직접 시험해 보십시오. 앱 인터페이스는 영어, 중국어 간체, 일본어, 스페인어로 제공되며 한국어는 없습니다."
           },
           {
             "q": "AudioSmith는 지금도 유지 관리되고 있습니까?",
-            "a": "개발자의 변경 내역에는 2026년 12월 20일자 버전 0.5.4가 있고 저장소의 마지막 푸시도 같은 날이므로, 활동 중단 프로젝트 경고는 해당되지 않습니다. README는 여전히 베타라고 하므로 버전 사이의 변경을 예상하십시오."
+            "a": "개발자의 변경 내역은 안정 버전 0.5.4의 날짜를 2026년 12월 20일로 표기하며, 확인된 가장 최근 활동은 2026년 12월 23일의 GitHub 릴리스 등록이므로 활동 중단 프로젝트 경고는 해당되지 않습니다."
           }
         ]
       },
@@ -4128,7 +4246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "verdict",
         "title": "총평",
         "content": [
-          "Apple silicon Mac이 있고 음성 합성, 음성 복제, 더빙, 받아쓰기를 로컬 앱 하나로 해결하고 싶으며 아직 젊은 프로젝트라는 점을 받아들일 수 있다면 AudioSmith는 시험해 볼 만합니다. 개발자 사이트는 버전 0.5.4를 안정 버전으로 표기하지만 README는 아직 베타입니다. 개발자는 모든 것이 Mac에서 실행된다고 밝히지만, 이는 개발자의 설명이지 저희가 테스트한 결과가 아니며, 모델 라이선스 중 하나가 비상업용이므로 반드시 확인하십시오.",
+          "Apple silicon Mac이 있고 음성 합성, 음성 복제, 더빙, 받아쓰기를 로컬 앱 하나로 해결하고 싶으며 첫 안정 버전이 2026년 12월 16일에 나온 젊은 프로젝트라는 점을 받아들일 수 있다면 AudioSmith는 시험해 볼 만합니다. 개발자는 모든 것이 Mac에서 실행된다고 밝히지만, 이는 개발자의 설명이지 저희가 테스트한 결과가 아니며, 모델 라이선스 중 하나가 비상업용이므로 반드시 확인하십시오.",
           "동의를 받은 목소리만 복제하십시오. Windows나 Linux가 필요하다면 [Voicebox](/ko/power-local-llm/voicebox-review)나 [VoiceStudio](/ko/power-local-llm/voicestudio-review)를 비교해 보십시오. Mac에서 쓸 개발자용 툴킷은 [MLX-Audio](/ko/power-local-llm/mlx-audio-review)를 참고하십시오."
         ]
       },
@@ -4139,7 +4257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[actnow.dev의 AudioSmith](https://actnow.dev/audiosmith) — 제품 페이지, 버전, 가격, 라이선스.",
           "[AudioSmith 변경 내역](https://actnow.dev/audiosmith/changelog) — 버전 0.5.4와 그 날짜.",
           "[GitHub의 AudioSmith](https://github.com/hehehai/AudioSmith) — README, 모델 표, 개인정보 항목, 라이선스.",
-          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 설치 파일과 사전 릴리스 표시.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 설치 파일과 릴리스 기록.",
           "[ActNow 다운로드 페이지](https://actnow.dev/download/audiosmith) — 다운로드와 계정 요구 사항.",
           "[ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy) — 데이터 처리, 업데이트 확인, 2026년 12월 18일 최종 업데이트.",
           "[ActNow 이용 약관](https://actnow.dev/legal/terms) — 회사명, 오픈소스 앱.",
