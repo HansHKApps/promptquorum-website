@@ -2279,6 +2279,11 @@
     "urlSlug": "superwhisper-review",
     "url": "/power-local-llm/superwhisper-review"
   },
+  "typingmind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typingmind-review",
+    "url": "/power-local-llm/typingmind-review"
+  },
   "brainsoup": {
     "cluster": "power-local-llm",
     "urlSlug": "brainsoup-review",

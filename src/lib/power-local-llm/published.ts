@@ -963,6 +963,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voiceink-review',
   // Superwhisper review (Overview & Reference, dictation for Mac/Windows/Linux/iOS/Android, local + cloud models) — 2026-12-23
   'superwhisper-review',
+  'typingmind-review',
   'brainsoup-review',
   // Yap review (Overview & Reference, free MIT Mac dictation app, Apple on-device Speech framework) — 2026-12-24
   'yap-dictation-review',

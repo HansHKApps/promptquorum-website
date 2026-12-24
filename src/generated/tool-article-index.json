@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 530,
+    "totalCount": 531,
     "capped": true
   },
   "llama.cpp": {
@@ -340,7 +340,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 253,
+    "totalCount": 254,
     "capped": true
   },
   "Atomic Chat": {
@@ -5802,7 +5802,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 297,
+    "totalCount": 298,
     "capped": true
   },
   "Piper TTS": {
@@ -19255,6 +19255,28 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "TypingMind": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "typingmind-review",
+        "title": "TypingMind Review: Chat Front End for Your Own API Keys and Model Servers",
+        "url": "/power-local-llm/typingmind-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],

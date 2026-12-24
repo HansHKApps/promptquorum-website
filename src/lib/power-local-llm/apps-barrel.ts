@@ -217,6 +217,7 @@ import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_superwhisper } from './apps/superwhisper'
+import { app as app_typingmind } from './apps/typingmind'
 import { app as app_brainsoup } from './apps/brainsoup'
 import { app as app_yap_dictation } from './apps/yap-dictation'
 import { app as app_phorminx } from './apps/phorminx'
@@ -1097,6 +1098,7 @@ export const localAiApps: ToolRecord[] = [
   app_notely_voice,
   app_voiceink,
   app_superwhisper,
+  app_typingmind,
   app_brainsoup,
   app_yap_dictation,
   app_phorminx,

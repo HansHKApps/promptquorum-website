@@ -903,6 +903,7 @@ const HUB_THEMES: Array<{
       'atomic-chat-review',
       'bobe-review',
       'boltai-review',
+      'typingmind-review',
       'recursechat-review',
       'chapper-review',
       'ekorbia-review',
