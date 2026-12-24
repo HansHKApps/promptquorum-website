@@ -149,6 +149,7 @@ import { app as app_facet } from './apps/facet'
 import { app as app_excire_foto } from './apps/excire-foto'
 import { app as app_mylio_photos } from './apps/mylio-photos'
 import { app as app_acdsee_photo_studio_ultimate } from './apps/acdsee-photo-studio-ultimate'
+import { app as app_aftershoot } from './apps/aftershoot'
 import { app as app_tonfotos } from './apps/tonfotos'
 import { app as app_ai_file_sorter } from './apps/ai-file-sorter'
 import { app as app_home_gallery } from './apps/home-gallery'
@@ -254,6 +255,7 @@ import { app as app_qownnotes } from './apps/qownnotes'
 import { app as app_kelivo } from './apps/kelivo'
 import { app as app_applio } from './apps/applio'
 import { app as app_chainner } from './apps/chainner'
+import { app as app_topaz_video } from './apps/topaz-video'
 import { app as app_5ire } from './apps/5ire'
 import { app as app_selene } from './apps/selene'
 import { app as app_short_video_factory } from './apps/short-video-factory'
@@ -1015,6 +1017,7 @@ export const localAiApps: ToolRecord[] = [
   app_excire_foto,
   app_mylio_photos,
   app_acdsee_photo_studio_ultimate,
+  app_aftershoot,
   app_tonfotos,
   app_ai_file_sorter,
   app_home_gallery,
@@ -1120,6 +1123,7 @@ export const localAiApps: ToolRecord[] = [
   app_kelivo,
   app_applio,
   app_chainner,
+  app_topaz_video,
   app_5ire,
   app_selene,
   app_short_video_factory,

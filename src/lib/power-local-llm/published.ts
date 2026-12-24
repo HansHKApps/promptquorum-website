@@ -814,6 +814,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'excire-foto-review',
   'mylio-photos-review',
   'acdsee-photo-studio-ultimate-review',
+  'aftershoot-review',
   'tonfotos-review',
   'ai-file-sorter-review',
   'home-gallery-review',
@@ -1007,6 +1008,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'kelivo-review',
   'applio-review',
   'chainner-review',
+  // Topaz Video review (Overview & Reference, video enhancement for Windows and Mac, local GPU rendering + cloud rendering) — 2026-12-24
+  'topaz-video-review',
   '5ire-review',
   'selene-review',
   'short-video-factory-review',
