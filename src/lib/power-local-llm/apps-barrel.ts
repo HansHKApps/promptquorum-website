@@ -554,6 +554,7 @@ import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
 import { app as app_aloe_scribe } from './apps/aloe-scribe'
+import { app as app_openscribe } from './apps/openscribe'
 import { app as app_note67 } from './apps/note67'
 import { app as app_synfu } from './apps/synfu'
 import { app as app_voicely } from './apps/voicely'
@@ -1156,6 +1157,7 @@ export const localAiApps: ToolRecord[] = [
   app_videolingo,
   app_witsy,
   app_aloe_scribe,
+  app_openscribe,
   app_note67,
   app_synfu,
   app_voicely,

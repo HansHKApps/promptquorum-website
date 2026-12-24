@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 516,
+    "totalCount": 517,
     "capped": true
   },
   "llama.cpp": {
@@ -5307,14 +5307,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "nativ-review",
-        "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
-        "url": "/power-local-llm/nativ-review",
-        "dateModified": "2026-12-23",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 27,
     "capped": true
   },
   "OpenHuman": {
@@ -5719,22 +5719,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "tero-subtitler-review",
-        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
-        "url": "/power-local-llm/tero-subtitler-review",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 286,
+    "totalCount": 287,
     "capped": true
   },
   "Piper TTS": {
@@ -21699,6 +21699,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "OpenScribe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Note67": {
