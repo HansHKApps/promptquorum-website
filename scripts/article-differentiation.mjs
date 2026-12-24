@@ -18,7 +18,7 @@ const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/
 const LOCALE_PREFIX = /^\/(de|fr|ja|zh|es|pt|ar|ko)(?=\/)/
 
 /** Text of the `{…}` that starts at `open`, skipping braces inside string literals. */
-function braceBlock(src, open) {
+export function braceBlock(src, open) {
   let depth = 0
   let quote = null
   for (let i = open; i < src.length; i++) {

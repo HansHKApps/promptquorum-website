@@ -3,12 +3,14 @@
 // is missing `designSkin: 'hub'`, or has it in only some locales.
 // Also fails a refreshed article (any of the six clusters) that lacks the Step 0.3 / 0.4 fields:
 // originalSource, and, when there is an original, nugget with sourceUrl and readDate.
+// And one whose existing statements were not all re-checked (Step 0.6, scripts/claim-recheck.mjs).
 // Usage: node scripts/check-page-updater-complete.mjs [--days 3] [--all] [--required-from YYYY-MM-DD] [--root <dir>]
 //   default  : articles whose dateModified is within the last N days
 //   --all    : full sweep (run every 3rd page-updater run): every article in a supported cluster
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { CLUSTERS, REQUIRED_FROM, differentiationProblems, latestDateModified, parseDifferentiation } from './article-differentiation.mjs'
+import { claimProblems } from './claim-recheck.mjs'
 
 const SKIN_CLUSTERS = ['local-llms', 'power-local-llm', 'prompt-engineering'] // renderers that implement article-skin
 const LOCALES = ['en', 'de', 'fr', 'es', 'pt', 'ar', 'ja', 'zh', 'ko']
@@ -48,6 +50,7 @@ for (const cluster of CLUSTERS) {
     if (!latest || latest < requiredFrom || (!all && latest < cutoff)) continue
     differentiated++
     for (const p of differentiationProblems(parseDifferentiation(src))) problems.push(`${cluster}/${f}: refreshed ${latest}, ${p}`)
+    for (const p of claimProblems(`src/lib/${cluster}/articles/${f}`, root)) problems.push(`${cluster}/${f}: refreshed ${latest}, ${p}`)
   }
 }
 if (problems.length) {
