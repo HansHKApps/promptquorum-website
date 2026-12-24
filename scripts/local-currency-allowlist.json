@@ -236,6 +236,10 @@
     "src/lib/power-local-llm/articles/keeploop-review.ts": {
       "reason": "All dollar amounts are vendor-set USD prices from the maker's pricing page: the Pro one-time price (launch price, later price and the listed regular price) and the free tier; stated in US dollars with tax added at checkout, no hardware or retail prices, and no local-currency price is published.",
       "date": "2026-12-24"
+    },
+    "src/lib/power-local-llm/articles/futo-voice-input-review.ts": {
+      "reason": "The only dollar amount is the optional one-time licence for FUTO Keyboard and FUTO Voice Input, listed as $7 on FUTO Pay (pay2.futo.org) by the maker, FUTO Holdings, Inc.; a vendor-listed software licence price, no hardware or retail prices.",
+      "date": "2026-12-24"
     }
   }
 }
