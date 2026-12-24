@@ -200,6 +200,7 @@ import { app as app_utsuwa } from './apps/utsuwa'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
 import { app as app_guaardvark } from './apps/guaardvark'
+import { app as app_topaz_photo } from './apps/topaz-photo'
 import { app as app_upscayl } from './apps/upscayl'
 import { app as app_topaz_gigapixel } from './apps/topaz-gigapixel'
 import { app as app_unbagrnd } from './apps/unbagrnd'
@@ -1072,6 +1073,7 @@ export const localAiApps: ToolRecord[] = [
   app_thunderai,
   app_stability_matrix,
   app_guaardvark,
+  app_topaz_photo,
   app_upscayl,
   app_topaz_gigapixel,
   app_unbagrnd,

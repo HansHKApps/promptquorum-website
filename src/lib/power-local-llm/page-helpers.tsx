@@ -1566,6 +1566,7 @@ const HUB_THEMES: Array<{
       'open-generative-ai-review',
       'real-esrgan-ai-image-upscaler-review',
       'chainner-review',
+      'topaz-photo-review',
       'topaz-video-review',
       'upscayl-review',
       'topaz-gigapixel-review',

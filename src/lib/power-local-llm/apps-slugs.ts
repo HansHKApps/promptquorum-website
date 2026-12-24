@@ -247,6 +247,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
   'guaardvark':                              'guaardvark',
+  'topaz-photo':                             'topaz-photo',
   'upscayl':                                 'upscayl',
   'topaz-gigapixel':                         'topaz-gigapixel',
   'unbagrnd':                                'unbagrnd',
