@@ -90,6 +90,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'superagi':                                'superagi',
   'leon-ai':                                 'leon-ai',
   'agent-zero':                              'agent-zero',
+  'frona': 'frona',
   'gpt-engineer':                            'gpt-engineer',
   'camel':                                   'camel',
   'taskweaver':                              'taskweaver',
@@ -242,6 +243,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'stability-matrix':                        'stability-matrix',
   'guaardvark':                              'guaardvark',
   'upscayl':                                 'upscayl',
+  'unbagrnd':                                'unbagrnd',
   'alh-pro':                                 'alh-pro',
   'phosphene':                               'phosphene',
   'llm-radar':                               'llm-radar',
@@ -298,6 +300,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'applio': 'applio',
   'chainner': 'chainner',
   '5ire': '5ire',
+  'selene': 'selene',
   'short-video-factory': 'short-video-factory',
   'kangaroo': 'kangaroo',
   'codepilot': 'codepilot',
@@ -431,6 +434,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'rescript':                               'rescript',
   'lexora':                                 'lexora',
   'minutes':                                'minutes',
+  'doodlenote':                             'doodlenote',
   'alpaca':                                 'alpaca',
   'kition':                                 'kition',
   'sokuji':                                 'sokuji',
@@ -483,6 +487,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'fabric':                                 'fabric',
   'bolt-diy':                               'bolt-diy',
   'librephotos':                            'librephotos',
+  'pictaria-server':                        'pictaria-server',
   'thunai-edge':                            'thunai-edge',
   'loyal-ai':                               'loyal-ai',
   'snapotter': 'snapotter',
@@ -537,6 +542,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'fastgpt': 'fastgpt',
   'langbot': 'langbot',
   'localtext2voice': 'localtext2voice',
+  'utsuwa': 'utsuwa',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

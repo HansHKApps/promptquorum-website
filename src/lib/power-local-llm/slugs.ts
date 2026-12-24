@@ -213,6 +213,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
 
   // Agent frameworks series — Agent Zero review (article 9 of 14) — 2026-09-11
   'agent-zero-review': 'agent-zero-review',
+  'frona-review': 'frona-review',
   // Agent frameworks series — TaskWeaver review (article 10 of 14) — 2026-09-11
   'taskweaver-review': 'taskweaver-review',
   // Agent frameworks series — DSPy review (article 11 of 14) — 2026-09-11
@@ -459,6 +460,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'stability-matrix-review':                'stability-matrix-review',
   'guaardvark-review':                      'guaardvark-review',
   'upscayl-review':                         'upscayl-review',
+  'unbagrnd-review':                        'unbagrnd-review',
   'alh-pro-review':                         'alh-pro-review',
   'phosphene-review':                       'phosphene-review',
   'llm-radar-review':                       'llm-radar-review',
@@ -516,6 +518,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'applio-review': 'applio-review',
   'chainner-review': 'chainner-review',
   '5ire-review': '5ire-review',
+  'selene-review': 'selene-review',
   'short-video-factory-review': 'short-video-factory-review',
   'kangaroo-review': 'kangaroo-review',
   'codepilot-review': 'codepilot-review',
@@ -540,6 +543,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'fabric-review': 'fabric-review',
   'bolt-diy-review': 'bolt-diy-review',
   'librephotos-review': 'librephotos-review',
+  'pictaria-server-review': 'pictaria-server-review',
   'frigate-review': 'frigate-review',
   'gpt-researcher-review': 'gpt-researcher-review',
   'fish-speech-review': 'fish-speech-review',
@@ -772,6 +776,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'oleafly-review':                           'oleafly-review',
   'rescript-review':                          'rescript-review',
   'minutes-review':                           'minutes-review',
+  'doodlenote-review':                        'doodlenote-review',
   'sokuji-review':                            'sokuji-review',
   'aqbot-review':                             'aqbot-review',
   'lyonesse-review':                          'lyonesse-review',
@@ -891,4 +896,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'chatwoot-review': 'chatwoot-review',
   'fastgpt-review': 'fastgpt-review',
   'langbot-review': 'langbot-review',
+  'utsuwa-review': 'utsuwa-review',
 }

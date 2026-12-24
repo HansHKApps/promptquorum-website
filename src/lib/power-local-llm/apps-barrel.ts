@@ -94,6 +94,7 @@ import { app as app_pydantic_ai } from './apps/pydantic-ai'
 import { app as app_superagi } from './apps/superagi'
 import { app as app_leon_ai } from './apps/leon-ai'
 import { app as app_agent_zero } from './apps/agent-zero'
+import { app as app_frona } from './apps/frona'
 import { app as app_gpt_engineer } from './apps/gpt-engineer'
 import { app as app_camel } from './apps/camel'
 import { app as app_taskweaver } from './apps/taskweaver'
@@ -190,10 +191,12 @@ import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
+import { app as app_utsuwa } from './apps/utsuwa'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
 import { app as app_guaardvark } from './apps/guaardvark'
 import { app as app_upscayl } from './apps/upscayl'
+import { app as app_unbagrnd } from './apps/unbagrnd'
 import { app as app_alh_pro } from './apps/alh-pro'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_llm_radar } from './apps/llm-radar'
@@ -251,6 +254,7 @@ import { app as app_kelivo } from './apps/kelivo'
 import { app as app_applio } from './apps/applio'
 import { app as app_chainner } from './apps/chainner'
 import { app as app_5ire } from './apps/5ire'
+import { app as app_selene } from './apps/selene'
 import { app as app_short_video_factory } from './apps/short-video-factory'
 import { app as app_kangaroo } from './apps/kangaroo'
 import { app as app_codepilot } from './apps/codepilot'
@@ -261,6 +265,7 @@ import { app as app_deepchat } from './apps/deepchat'
 import { app as app_open_notebook } from './apps/open-notebook'
 import { app as app_kotaemon } from './apps/kotaemon'
 import { app as app_librephotos } from './apps/librephotos'
+import { app as app_pictaria_server } from './apps/pictaria-server'
 import { app as app_frigate } from './apps/frigate'
 import { app as app_gpt_researcher } from './apps/gpt-researcher'
 import { app as app_fish_speech } from './apps/fish-speech'
@@ -442,6 +447,7 @@ import { app as app_newelle } from './apps/newelle'
 import { app as app_oleafly } from './apps/oleafly'
 import { app as app_rescript } from './apps/rescript'
 import { app as app_minutes } from './apps/minutes'
+import { app as app_doodlenote } from './apps/doodlenote'
 import { app as app_sokuji } from './apps/sokuji'
 import { app as app_aqbot } from './apps/aqbot'
 import { app as app_lyonesse } from './apps/lyonesse'
@@ -702,6 +708,7 @@ export const localAiApps: ToolRecord[] = [
   app_superagi,
   app_leon_ai,
   app_agent_zero,
+  app_frona,
   app_gpt_engineer,
   app_camel,
   app_taskweaver,
@@ -873,6 +880,7 @@ export const localAiApps: ToolRecord[] = [
   app_oleafly,
   app_rescript,
   app_minutes,
+  app_doodlenote,
   app_sokuji,
   app_aqbot,
   app_lyonesse,
@@ -1045,10 +1053,12 @@ export const localAiApps: ToolRecord[] = [
   app_diffusionbear,
   app_amuse,
   app_keeploop,
+  app_utsuwa,
   app_thunderai,
   app_stability_matrix,
   app_guaardvark,
   app_upscayl,
+  app_unbagrnd,
   app_alh_pro,
   app_phosphene,
   app_llm_radar,
@@ -1106,6 +1116,7 @@ export const localAiApps: ToolRecord[] = [
   app_applio,
   app_chainner,
   app_5ire,
+  app_selene,
   app_short_video_factory,
   app_kangaroo,
   app_codepilot,
@@ -1116,6 +1127,7 @@ export const localAiApps: ToolRecord[] = [
   app_open_notebook,
   app_kotaemon,
   app_librephotos,
+  app_pictaria_server,
   app_frigate,
   app_gpt_researcher,
   app_fish_speech,
