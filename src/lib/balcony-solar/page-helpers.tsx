@@ -278,7 +278,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
           mainEntity: allFaqEntries.map((f) => ({
             '@type': 'Question',
             name: f.q,
-            acceptedAnswer: { '@type': 'Answer', text: f.a },
+            acceptedAnswer: { '@type': 'Answer', text: stripInlineMarkdown(f.a) },
           })),
         }
       : null)
