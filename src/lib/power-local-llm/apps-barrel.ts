@@ -205,6 +205,7 @@ import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_superwhisper } from './apps/superwhisper'
 import { app as app_yap_dictation } from './apps/yap-dictation'
+import { app as app_phorminx } from './apps/phorminx'
 import { app as app_bloks } from './apps/bloks'
 import { app as app_vibe_transcribe } from './apps/vibe-transcribe'
 import { app as app_open_wispr } from './apps/open-wispr'
@@ -1066,6 +1067,7 @@ export const localAiApps: ToolRecord[] = [
   app_voiceink,
   app_superwhisper,
   app_yap_dictation,
+  app_phorminx,
   app_bloks,
   app_vibe_transcribe,
   app_open_wispr,
