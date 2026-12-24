@@ -1387,6 +1387,7 @@ const HUB_THEMES: Array<{
       'superwhisper-review',
       'yap-dictation-review',
       'vibe-transcribe-review',
+      'open-wispr-review',
       'localtext2voice-review',
       'dictate-keyboard-review',
       'speakoflow-review',

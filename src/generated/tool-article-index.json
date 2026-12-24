@@ -5491,6 +5491,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tero-subtitler-review",
         "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
         "url": "/power-local-llm/tero-subtitler-review",
@@ -5552,17 +5560,9 @@
         "url": "/power-local-llm/build-local-voice-assistant-2026",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "faster-whisper-review",
-        "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
-        "url": "/power-local-llm/faster-whisper-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 45,
+    "totalCount": 46,
     "capped": true
   },
   "faster-whisper": {
@@ -5695,6 +5695,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -5724,17 +5732,9 @@
         "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 283,
+    "totalCount": 284,
     "capped": true
   },
   "Piper TTS": {
@@ -18803,6 +18803,20 @@
     "totalCount": 10,
     "capped": false
   },
+  "open-wispr": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "LocalText2Voice": {
     "articles": [
       {
@@ -18812,9 +18826,17 @@
         "url": "/power-local-llm/localtext2voice-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Dictate Keyboard": {
