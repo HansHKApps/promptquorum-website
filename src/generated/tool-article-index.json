@@ -5657,6 +5657,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tero-subtitler-review",
         "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
         "url": "/power-local-llm/tero-subtitler-review",
@@ -5702,17 +5710,9 @@
         "url": "/local-llms/best-local-reasoning-model-deepseek-r1",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "chatbox-review",
-        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
-        "url": "/local-llms/chatbox-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 280,
+    "totalCount": 281,
     "capped": true
   },
   "Piper TTS": {
@@ -11246,6 +11246,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "chatbox-review",
         "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
@@ -11284,17 +11292,9 @@
         "url": "/power-local-llm/subwave-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "superwhisper-review",
-        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
-        "url": "/power-local-llm/superwhisper-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 54,
+    "totalCount": 55,
     "capped": true
   },
   "FluidVoice": {
@@ -15615,6 +15615,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tero-subtitler-review",
         "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
         "url": "/power-local-llm/tero-subtitler-review",
@@ -15676,17 +15684,9 @@
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-cloud-gpu-providers",
-        "title": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More",
-        "url": "/power-local-llm/best-cloud-gpu-providers",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 355,
+    "totalCount": 356,
     "capped": true
   },
   "Qdrant": {
@@ -18757,6 +18757,28 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "SpeakoFlow": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "FUTO Voice Input": {
