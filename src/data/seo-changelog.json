@@ -140630,5 +140630,63 @@
       "period": "2026-11-27..2026-12-24"
     },
     "deployedAt": null
+  },
+  {
+    "id": "c0186ee5-b996-46a3-ab36-dd194fbebda9",
+    "slug": "how-balcony-solar-became-legal-in-the-us",
+    "date": "2026-12-24T07:33:20.645Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Is balcony solar legal in Florida or Texas? Neither has a law. How Utah and nine other states legalized plug-in solar, plus UL 3700 and New York.",
+        "new": "Is balcony solar legal in Florida or Texas? No law found in either. How Utah and nine other states legalized plug-in solar, UL 3700 and New York."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Ist ein Balkonkraftwerk in Florida oder Texas legal? Beide haben kein Gesetz. Wie Utah und neun Staaten Plug-in-Solar legalisierten, plus UL 3700.",
+        "new": "Ist ein Balkonkraftwerk in Florida oder Texas legal? Kein Gesetz gefunden. Wie Utah und neun Staaten Plug-in-Solar legalisierten, plus UL 3700."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Es legal el balcony solar en Florida o Texas? Ninguno tiene ley. Cómo Utah y nueve estados lo legalizaron, qué es UL 3700 y qué pasa en Nueva York.",
+        "new": "¿Es legal el balcony solar en Florida o Texas? No se halló ninguna ley. Cómo Utah y nueve estados lo legalizaron, qué es UL 3700 y qué pasa en Nueva York."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Le solaire de balcon est-il légal en Floride ou au Texas ? Aucune loi. Comment l'Utah et neuf États l'ont légalisé, et ce que signifie UL 3700.",
+        "new": "Le solaire de balcon est-il légal en Floride ou au Texas ? Aucune loi trouvée. Comment l'Utah et neuf États l'ont légalisé, et ce que signifie UL 3700."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda é legal na Flórida ou no Texas? Nenhum tem lei. Como Utah e nove estados a legalizaram, o que é UL 3700 e o caso de Nova York.",
+        "new": "A energia solar de varanda é legal na Flórida ou no Texas? Nenhuma lei encontrada. Como Utah e nove estados a legalizaram e o que é UL 3700."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل الطاقة الشمسية للشرفات قانونية في فلوريدا أو تكساس؟ لا قانون فيهما. كيف أجازتها يوتا وتسع ولايات، وماذا يعني UL 3700.",
+        "new": "هل الطاقة الشمسية للشرفات قانونية في فلوريدا أو تكساس؟ لم يُعثر على قانون في أيٍّ منهما. كيف أجازتها يوتا وتسع ولايات، وماذا يعني UL 3700."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "フロリダ州・テキサス州でバルコニーソーラーは合法？どちらも法律はありません。ユタ州と他の9州が合法化した経緯、UL 3700の意味、ニューヨーク州の状況を解説します。",
+        "new": "フロリダ州・テキサス州でバルコニーソーラーは合法？どちらも法律は見つかっていません。ユタ州と他の9州が合法化した経緯、UL 3700の意味、ニューヨーク州の状況を解説します。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "佛罗里达州和得克萨斯州的阳台光伏合法吗？两州均无专门立法。本文解析犹他州及另外9个州如何使其合法化、UL 3700的意义，以及纽约州的最新进展。",
+        "new": "佛罗里达州和得克萨斯州的阳台光伏合法吗？两州均未发现专门立法。本文解析犹他州及另外9个州如何使其合法化、UL 3700的意义，以及纽约州的最新进展。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "플로리다·텍사스에서 발코니 태양광은 합법일까요? 두 주 모두 법이 없습니다. 유타와 9개 주의 합법화 경위와 UL 3700의 의미.",
+        "new": "플로리다·텍사스에서 발코니 태양광은 합법일까요? 두 주 모두 법을 찾지 못했습니다. 유타와 9개 주의 합법화 경위와 UL 3700의 의미."
+      }
+    ],
+    "reason": "Florida/Texas meta wording hedged to sources read (risk fix); no ranking intent",
+    "queries": [
+      "balcony solar law us"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
