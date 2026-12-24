@@ -11394,6 +11394,24 @@
       ],
       "images": []
     },
+    "futo-voice-input-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "macparakeet-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,

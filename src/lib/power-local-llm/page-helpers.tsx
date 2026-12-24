@@ -1384,6 +1384,7 @@ const HUB_THEMES: Array<{
       'superwhisper-review',
       'yap-dictation-review',
       'vibe-transcribe-review',
+      'futo-voice-input-review',
       'macparakeet-review',
       'dicta-actnow-review',
       'murmure-review',

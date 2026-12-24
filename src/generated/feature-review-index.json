@@ -2169,6 +2169,11 @@
     "urlSlug": "vibe-transcribe-review",
     "url": "/power-local-llm/vibe-transcribe-review"
   },
+  "futo-voice-input": {
+    "cluster": "power-local-llm",
+    "urlSlug": "futo-voice-input-review",
+    "url": "/power-local-llm/futo-voice-input-review"
+  },
   "macparakeet": {
     "cluster": "power-local-llm",
     "urlSlug": "macparakeet-review",

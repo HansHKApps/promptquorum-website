@@ -5540,7 +5540,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 44,
     "capped": true
   },
   "faster-whisper": {
@@ -5649,9 +5649,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "yap-dictation-review",
-        "title": "Yap Review: Free Open-Source Mac Dictation App",
-        "url": "/power-local-llm/yap-dictation-review",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -11231,6 +11231,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "keeploop-review",
         "title": "Keeploop Review: A Mac App That Connects Your AI Apps to Mail, Messages and Notes",
         "url": "/power-local-llm/keeploop-review",
@@ -11284,17 +11292,9 @@
         "url": "/power-local-llm/superwhisper-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voicestudio-review",
-        "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
-        "url": "/power-local-llm/voicestudio-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "FluidVoice": {
@@ -18629,28 +18629,6 @@
     "totalCount": 2,
     "capped": false
   },
-  "Yap": {
-    "articles": [
-      {
-        "cluster": "power-local-llm",
-        "slug": "yap-dictation-review",
-        "title": "Yap Review: Free Open-Source Mac Dictation App",
-        "url": "/power-local-llm/yap-dictation-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      }
-    ],
-    "totalCount": 2,
-    "capped": false
-  },
   "Vibe": {
     "articles": [
       {
@@ -18735,6 +18713,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "FUTO Voice Input": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "MacParakeet": {

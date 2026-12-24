@@ -929,6 +929,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'yap-dictation-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
+  // FUTO Voice Input review (Overview & Reference, Android speech-to-text app, on-device per the maker, FUTO Source First License) — 2026-12-24
+  'futo-voice-input-review',
   'macparakeet-review',
   'dicta-actnow-review',
   'murmure-review',

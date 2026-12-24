@@ -44875,6 +44875,87 @@
   },
   {
     "lang": "en",
+    "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+    "excerpt": "FUTO Voice Input is an Android speech-to-text app that, per its maker, works offline on the phone. Licence, price, supported keyboards and limits checked.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "FUTO Voice Input im Test: Android-App für Spracheingabe",
+    "excerpt": "FUTO Voice Input ist eine Android-App für Spracheingabe, die laut Hersteller offline auf dem Handy läuft. Lizenz, Preis, Tastaturen und Grenzen geprüft.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/de/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de FUTO Voice Input : appli de saisie vocale Android",
+    "excerpt": "FUTO Voice Input est une appli de saisie vocale Android qui, selon son éditeur, fonctionne hors ligne. Licence, prix, claviers et limites vérifiés.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/fr/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "FUTO Voice Inputレビュー：Android向け音声入力アプリ",
+    "excerpt": "FUTO Voice Inputは、開発元によると端末上でオフライン動作するAndroid用の音声入力アプリです。ライセンス、価格、対応キーボード、限界を確認しました。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ja/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "FUTO Voice Input 评测：Android 语音输入应用",
+    "excerpt": "FUTO Voice Input 是一款 Android 语音输入应用，据开发方称可在手机上离线运行。本文核对了许可、价格、支持的键盘和限制，来源均已检查。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/zh/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de FUTO Voice Input: app de dictado para Android",
+    "excerpt": "FUTO Voice Input es una app de voz a texto para Android que, según su fabricante, funciona sin conexión. Licencia, precio, teclados y límites.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/es/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do FUTO Voice Input: app de voz para texto no Android",
+    "excerpt": "O FUTO Voice Input é um app de voz para texto no Android que, segundo o fabricante, funciona offline. Licença, preço, teclados e limites conferidos.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/pt/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة FUTO Voice Input: تطبيق إدخال صوتي لأندرويد",
+    "excerpt": "FUTO Voice Input تطبيق إدخال صوتي لأندرويد يعمل، بحسب مطوّره، دون إنترنت على الهاتف. تم التحقق من الترخيص والسعر ولوحات المفاتيح المدعومة والحدود.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ar/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "FUTO Voice Input 리뷰: Android 음성 입력 앱",
+    "excerpt": "FUTO Voice Input은 개발사에 따르면 휴대폰에서 오프라인으로 작동하는 Android 음성 입력 앱입니다. 라이선스, 가격, 지원 키보드, 한계를 확인했습니다.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ko/power-local-llm/futo-voice-input-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "MacParakeet Review: Free Mac Dictation and Meeting Recorder",
     "excerpt": "MacParakeet is a free GPL-3.0 Mac app for dictation, file transcription and meeting recording with local speech models on Apple Silicon. Sources checked.",
     "publishDate": "2026-12-22",
