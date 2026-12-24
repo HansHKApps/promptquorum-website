@@ -8,45 +8,45 @@ import fs from 'node:fs'
 import path from 'node:path'
 import sharp from 'sharp'
 
-const BASE = process.env.HERO_BASE || 'http://localhost:3952'
+const BASE = process.env.HERO_BASE || 'http://localhost:3953'
 const IMAGES_DIR = path.join(process.cwd(), 'public', 'images')
 
 const SPECS = {
   en: {
     title: 'Balcony Solar in Brazil: Status Report 2027',
-    highlights: ['No simplified plug-in category yet', 'Bill PL 5376/2026 proposes one', 'Distributed solar: 53.65 GW overall'],
+    highlights: ['MIT TR Brasil: no simplified category yet', 'Bill PL 5376/2026 proposes one', 'Distributed solar: 53.65 GW overall'],
   },
   de: {
     title: 'Balkonkraftwerke in Brasilien: Statusbericht 2027',
-    highlights: ['Noch keine vereinfachte Steckerkategorie', 'Gesetzentwurf PL 5376/2026 schlägt eine vor', 'Verteilte Solarleistung: 53,65 GW gesamt'],
+    highlights: ['MIT TR Brasil: noch keine Steckerkategorie', 'Gesetzentwurf PL 5376/2026 schlägt eine vor', 'Verteilte Solarleistung: 53,65 GW gesamt'],
   },
   fr: {
     title: 'Le solaire de balcon au Brésil : rapport de situation 2027',
-    highlights: ['Pas encore de catégorie simplifiée', 'Le projet PL 5376/2026 en propose une', 'Solaire réparti : 53,65 GW au total'],
+    highlights: ['MIT TR Brasil : pas de catégorie simplifiée', 'Le projet PL 5376/2026 en propose une', 'Solaire réparti : 53,65 GW au total'],
   },
   es: {
     title: 'Energía solar de balcón en Brasil: informe de estado 2027',
-    highlights: ['Aún sin categoría simplificada', 'El proyecto PL 5376/2026 propone una', 'Solar distribuida: 53,65 GW en total'],
+    highlights: ['MIT TR Brasil: sin categoría simplificada', 'El proyecto PL 5376/2026 propone una', 'Solar distribuida: 53,65 GW en total'],
   },
   pt: {
     title: 'Energia solar de varanda no Brasil: relatório de status 2027',
-    highlights: ['Ainda sem categoria simplificada', 'O PL 5376/2026 propõe uma', 'Solar distribuída: 53,65 GW no total'],
+    highlights: ['MIT TR Brasil: sem categoria simplificada', 'O PL 5376/2026 propõe uma', 'Solar distribuída: 53,65 GW no total'],
   },
   ar: {
     title: 'الطاقة الشمسية للشرفات في البرازيل — تقرير الحالة 2027',
-    highlights: ['لا فئة مبسطة للمقبس حتى الآن', 'مشروع PL 5376/2026 يقترح فئة', 'الطاقة الموزعة 53.65 GW إجمالًا'],
+    highlights: ['بحسب MIT TR Brasil: لا فئة مبسطة', 'مشروع PL 5376/2026 يقترح فئة', 'الطاقة الموزعة 53.65 GW إجمالًا'],
   },
   ja: {
     title: 'ブラジルのバルコニーソーラー：2027年現状レポート',
-    highlights: ['簡易区分はまだありません', '法案PL 5376/2026が提案', '分散型は計53.65GW'],
+    highlights: ['MIT TR Brasil：簡易区分なし', '法案PL 5376/2026が提案', '分散型は計53.65GW'],
   },
   zh: {
     title: '巴西阳台光伏现状报告2027',
-    highlights: ['尚无简化类别', '法案PL 5376/2026提议', '分布式光伏总计53.65 GW'],
+    highlights: ['MIT TR Brasil：尚无简化类别', '法案PL 5376/2026提议', '分布式光伏总计53.65 GW'],
   },
   ko: {
     title: '브라질 발코니 태양광 현황 보고서 2027',
-    highlights: ['간소화 범주 아직 없음', 'PL 5376/2026 제안', '분산형 합계 53.65 GW'],
+    highlights: ['MIT TR Brasil: 범주 없음', 'PL 5376/2026 제안', '분산형 합계 53.65 GW'],
   },
 }
 
