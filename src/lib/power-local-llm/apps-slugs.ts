@@ -240,6 +240,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'keeploop':                                'keeploop',
   'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
+  'guaardvark':                              'guaardvark',
   'upscayl':                                 'upscayl',
   'alh-pro':                                 'alh-pro',
   'phosphene':                               'phosphene',
