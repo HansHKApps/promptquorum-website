@@ -45766,6 +45766,87 @@
   },
   {
     "lang": "en",
+    "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+    "excerpt": "BrainSoup review: Windows app for AI agent chat rooms. Cloud models and Ollama per the maker; from $5 a month; last release 2025. Not hands-on tested.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "BrainSoup im Test: Windows-App für Multi-Agenten-KI-Chat",
+    "excerpt": "BrainSoup im Test: Windows-App für KI-Agenten-Chaträume. Laut Hersteller Cloud und Ollama; ab 5 $ im Monat; letzte Version 2025. Nicht getestet.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/de/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de BrainSoup : une appli Windows pour le chat IA multi-agents",
+    "excerpt": "Test de BrainSoup : appli Windows de salons d’agents IA. Cloud et Ollama selon l’éditeur ; dès 5 $ par mois ; dernière version 2025. Non testé.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/fr/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "BrainSoupレビュー：マルチエージェントAIチャットのWindowsアプリ",
+    "excerpt": "BrainSoupレビュー：AIエージェントチャットのWindowsアプリ。開発元によるとクラウドモデルとOllama・OpenAI互換サーバーに対応、月5ドルから、最終リリースは2025年。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ja/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "BrainSoup 评测：Windows 多智能体 AI 聊天应用",
+    "excerpt": "BrainSoup 评测：Windows 智能体聊天室应用。据开发者称支持云端模型及 Ollama、兼容 OpenAI 的服务器；每月 $5 起；最新版本为 2025 年。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/zh/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de BrainSoup: app de Windows para chat de IA multiagente",
+    "excerpt": "Reseña de BrainSoup: app de Windows para agentes IA. Nube y Ollama según el desarrollador; desde 5 $ al mes; última versión 2025. No probada.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/es/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do BrainSoup: app de Windows para chat de IA multiagente",
+    "excerpt": "Análise do BrainSoup: app de Windows para agentes IA. Nuvem e Ollama segundo o desenvolvedor; de US$ 5 por mês; última versão 2025. Não testado.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/pt/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة BrainSoup: تطبيق Windows لدردشة الذكاء الاصطناعي متعددة الوكلاء",
+    "excerpt": "مراجعة BrainSoup: تطبيق Windows لوكلاء الذكاء الاصطناعي. سحابة وOllama بحسب المطوّر؛ من 5 دولارات شهريًا؛ آخر إصدار 2025.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ar/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "BrainSoup 리뷰: 멀티 에이전트 AI 채팅 Windows 앱",
+    "excerpt": "BrainSoup 리뷰: AI 에이전트 채팅방 Windows 앱. 개발사에 따르면 클라우드 모델과 Ollama·OpenAI 호환 서버 지원, 월 5달러부터, 마지막 릴리스 2025년.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ko/power-local-llm/brainsoup-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Yap Review: Free Open-Source Mac Dictation App",
     "excerpt": "Yap is a free MIT-licensed Mac dictation app that, according to the maker, transcribes on the device with Apple’s Speech framework. Limits and sources.",
     "publishDate": "2026-12-24",
