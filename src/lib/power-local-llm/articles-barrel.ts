@@ -83,6 +83,7 @@ import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
 import { article as a_davinci_resolve_studio_review } from './articles/davinci-resolve-studio-review'
 import { article as a_raycast_review } from './articles/raycast-review'
+import { article as a_immersive_translate_review } from './articles/immersive-translate-review'
 import { article as a_utsuwa_review } from './articles/utsuwa-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
@@ -223,6 +224,7 @@ import { article as a_photomator_review } from './articles/photomator-review'
 import { article as a_luminar_neo_review } from './articles/luminar-neo-review'
 import { article as a_aftershoot_review } from './articles/aftershoot-review'
 import { article as a_pixelmator_pro_review } from './articles/pixelmator-pro-review'
+import { article as a_on1_photo_raw_review } from './articles/on1-photo-raw-review'
 import { article as a_tonfotos_review } from './articles/tonfotos-review'
 import { article as a_ai_file_sorter_review } from './articles/ai-file-sorter-review'
 import { article as a_home_gallery_review } from './articles/home-gallery-review'
@@ -1079,6 +1081,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'keeploop-review':                               a_keeploop_review,
   'davinci-resolve-studio-review':                 a_davinci_resolve_studio_review,
   'raycast-review':                                a_raycast_review,
+  'immersive-translate-review':                    a_immersive_translate_review,
   'utsuwa-review':                                 a_utsuwa_review,
   'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
@@ -1219,6 +1222,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'luminar-neo-review':                            a_luminar_neo_review,
   'aftershoot-review':                             a_aftershoot_review,
   'pixelmator-pro-review':                         a_pixelmator_pro_review,
+  'on1-photo-raw-review':                          a_on1_photo_raw_review,
   'tonfotos-review':                               a_tonfotos_review,
   'ai-file-sorter-review':                         a_ai_file_sorter_review,
   'home-gallery-review':                           a_home_gallery_review,

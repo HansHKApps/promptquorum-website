@@ -153,6 +153,7 @@ import { app as app_photomator } from './apps/photomator'
 import { app as app_luminar_neo } from './apps/luminar-neo'
 import { app as app_aftershoot } from './apps/aftershoot'
 import { app as app_pixelmator_pro } from './apps/pixelmator-pro'
+import { app as app_on1_photo_raw } from './apps/on1-photo-raw'
 import { app as app_tonfotos } from './apps/tonfotos'
 import { app as app_ai_file_sorter } from './apps/ai-file-sorter'
 import { app as app_home_gallery } from './apps/home-gallery'
@@ -197,6 +198,7 @@ import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
 import { app as app_davinci_resolve_studio } from './apps/davinci-resolve-studio'
 import { app as app_raycast } from './apps/raycast'
+import { app as app_immersive_translate } from './apps/immersive-translate'
 import { app as app_utsuwa } from './apps/utsuwa'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
@@ -1027,6 +1029,7 @@ export const localAiApps: ToolRecord[] = [
   app_luminar_neo,
   app_aftershoot,
   app_pixelmator_pro,
+  app_on1_photo_raw,
   app_tonfotos,
   app_ai_file_sorter,
   app_home_gallery,
@@ -1071,6 +1074,7 @@ export const localAiApps: ToolRecord[] = [
   app_keeploop,
   app_davinci_resolve_studio,
   app_raycast,
+  app_immersive_translate,
   app_utsuwa,
   app_thunderai,
   app_stability_matrix,
