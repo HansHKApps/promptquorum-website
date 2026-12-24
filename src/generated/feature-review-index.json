@@ -1944,6 +1944,11 @@
     "urlSlug": "aftershoot-review",
     "url": "/power-local-llm/aftershoot-review"
   },
+  "on1-photo-raw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "on1-photo-raw-review",
+    "url": "/power-local-llm/on1-photo-raw-review"
+  },
   "tonfotos": {
     "cluster": "power-local-llm",
     "urlSlug": "tonfotos-review",

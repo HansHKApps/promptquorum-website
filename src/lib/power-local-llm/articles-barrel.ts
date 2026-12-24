@@ -217,6 +217,7 @@ import { article as a_excire_foto_review } from './articles/excire-foto-review'
 import { article as a_mylio_photos_review } from './articles/mylio-photos-review'
 import { article as a_acdsee_photo_studio_ultimate_review } from './articles/acdsee-photo-studio-ultimate-review'
 import { article as a_aftershoot_review } from './articles/aftershoot-review'
+import { article as a_on1_photo_raw_review } from './articles/on1-photo-raw-review'
 import { article as a_tonfotos_review } from './articles/tonfotos-review'
 import { article as a_ai_file_sorter_review } from './articles/ai-file-sorter-review'
 import { article as a_home_gallery_review } from './articles/home-gallery-review'
@@ -1207,6 +1208,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'mylio-photos-review':                           a_mylio_photos_review,
   'acdsee-photo-studio-ultimate-review':           a_acdsee_photo_studio_ultimate_review,
   'aftershoot-review':                             a_aftershoot_review,
+  'on1-photo-raw-review':                          a_on1_photo_raw_review,
   'tonfotos-review':                               a_tonfotos_review,
   'ai-file-sorter-review':                         a_ai_file_sorter_review,
   'home-gallery-review':                           a_home_gallery_review,

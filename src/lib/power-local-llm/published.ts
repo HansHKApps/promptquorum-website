@@ -815,6 +815,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'mylio-photos-review',
   'acdsee-photo-studio-ultimate-review',
   'aftershoot-review',
+  'on1-photo-raw-review',
   'tonfotos-review',
   'ai-file-sorter-review',
   'home-gallery-review',

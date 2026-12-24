@@ -1553,6 +1553,7 @@ const HUB_THEMES: Array<{
       'mylio-photos-review',
       'acdsee-photo-studio-ultimate-review',
       'aftershoot-review',
+      'on1-photo-raw-review',
       'tonfotos-review',
       'controlnet-review',
       'draw-things-review',

@@ -434,6 +434,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'mylio-photos-review':                     'mylio-photos-review',
   'acdsee-photo-studio-ultimate-review':     'acdsee-photo-studio-ultimate-review',
   'aftershoot-review':                       'aftershoot-review',
+  'on1-photo-raw-review':                    'on1-photo-raw-review',
   'tonfotos-review':                         'tonfotos-review',
   'ai-file-sorter-review':                   'ai-file-sorter-review',
   'home-gallery-review':                     'home-gallery-review',
