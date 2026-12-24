@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "guaardvark-review",
         "title": "Guaardvark Review: Self-Hosted AI Studio for Chat, Agents and Local Media Generation",
         "url": "/power-local-llm/guaardvark-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-cpu-only-llm",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 517,
+    "totalCount": 518,
     "capped": true
   },
   "llama.cpp": {
@@ -884,6 +884,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/laya-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "liquid-apollo-review",
-        "title": "Liquid Apollo Review: On-Device Liquid AI Models, Plus Optional Cloud",
-        "url": "/power-local-llm/liquid-apollo-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 247,
+    "totalCount": 248,
     "capped": true
   },
   "Atomic Chat": {
@@ -14337,6 +14337,20 @@
     "totalCount": 4,
     "capped": false
   },
+  "GameStringer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Humla": {
     "articles": [
       {
@@ -15693,6 +15707,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "gamestringer-review",
+        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
+        "url": "/power-local-llm/gamestringer-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -15722,17 +15744,9 @@
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "chatbox-review",
-        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
-        "url": "/local-llms/chatbox-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 361,
+    "totalCount": 362,
     "capped": true
   },
   "Qdrant": {

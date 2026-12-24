@@ -820,6 +820,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'askimo-review':                            'askimo-review',
   'myagents-review':                          'myagents-review',
   'libretranslate-review':                    'libretranslate-review',
+  'gamestringer-review':                      'gamestringer-review',
   'humla-review':                             'humla-review',
   'llmfit-review':                            'llmfit-review',
   'orca-review':                              'orca-review',

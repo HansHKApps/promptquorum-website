@@ -437,6 +437,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'askimo':                                 'askimo',
   'myagents':                               'myagents',
   'libretranslate':                         'libretranslate',
+  'gamestringer':                           'gamestringer',
   'humla':                                  'humla',
   'llmfit':                                 'llmfit',
   'orca':                                   'orca',

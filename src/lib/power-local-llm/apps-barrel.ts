@@ -487,6 +487,7 @@ import { app as app_pooled } from './apps/pooled'
 import { app as app_askimo } from './apps/askimo'
 import { app as app_myagents } from './apps/myagents'
 import { app as app_libretranslate } from './apps/libretranslate'
+import { app as app_gamestringer } from './apps/gamestringer'
 import { app as app_humla } from './apps/humla'
 import { app as app_llmfit } from './apps/llmfit'
 import { app as app_orca } from './apps/orca'
@@ -916,6 +917,7 @@ export const localAiApps: ToolRecord[] = [
   app_askimo,
   app_myagents,
   app_libretranslate,
+  app_gamestringer,
   app_humla,
   app_llmfit,
   app_orca,
