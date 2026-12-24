@@ -34,6 +34,7 @@ import { app as app_h2ogpt } from './apps/h2ogpt'
 import { app as app_open_interpreter } from './apps/open-interpreter'
 import { app as app_locally_uncensored } from './apps/locally-uncensored'
 import { app as app_boltai } from './apps/boltai'
+import { app as app_recursechat } from './apps/recursechat'
 import { app as app_draw_things } from './apps/draw-things'
 import { app as app_ekorbia } from './apps/ekorbia'
 import { app as app_hanoki } from './apps/hanoki'
@@ -198,6 +199,7 @@ import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
 import { app as app_davinci_resolve_studio } from './apps/davinci-resolve-studio'
 import { app as app_raycast } from './apps/raycast'
+import { app as app_kerlig } from './apps/kerlig'
 import { app as app_immersive_translate } from './apps/immersive-translate'
 import { app as app_chatwise } from './apps/chatwise'
 import { app as app_utsuwa } from './apps/utsuwa'
@@ -215,6 +217,7 @@ import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_superwhisper } from './apps/superwhisper'
+import { app as app_brainsoup } from './apps/brainsoup'
 import { app as app_yap_dictation } from './apps/yap-dictation'
 import { app as app_phorminx } from './apps/phorminx'
 import { app as app_bloks } from './apps/bloks'
@@ -662,6 +665,7 @@ export const localAiApps: ToolRecord[] = [
   app_open_interpreter,
   app_locally_uncensored,
   app_boltai,
+  app_recursechat,
   app_draw_things,
   app_ekorbia,
   app_hanoki,
@@ -1075,6 +1079,7 @@ export const localAiApps: ToolRecord[] = [
   app_keeploop,
   app_davinci_resolve_studio,
   app_raycast,
+  app_kerlig,
   app_immersive_translate,
   app_chatwise,
   app_utsuwa,
@@ -1092,6 +1097,7 @@ export const localAiApps: ToolRecord[] = [
   app_notely_voice,
   app_voiceink,
   app_superwhisper,
+  app_brainsoup,
   app_yap_dictation,
   app_phorminx,
   app_bloks,
