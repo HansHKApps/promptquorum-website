@@ -17227,7 +17227,7 @@
       "images": []
     },
     "audiosmith-review": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -22744,7 +22744,7 @@
       "images": []
     },
     "apsystems-microinverter-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22759,32 +22759,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-snapshot-en.svg",
-          "title": "Founded 2010 in Jiaxing, China; listed on the Shanghai STAR Market in 2022."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-timeline-en.svg",
-          "title": "Founding and listing year per APsystems' own release; some secondary sources give different origin details that APsystems' release does not confirm."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-lineup-en.svg",
-          "title": "Rated output per officially listed EZ1 variant; the 799W option is sized to fit Germany's 800W cap."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-markets-en.svg",
-          "title": "Countries with dedicated localized EZ1 marketing pages on APsystems' EMEA site."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-position-en.svg",
-          "title": "EZ1 is a distinct DIY plug-in line, separate from APsystems' commercial-scale DS3/QT2 microinverters."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-position-note-en.svg",
-          "title": "Sinovoltaics' 2025 report is a financial-stability ranking (Altman Z-score); APsystems publicized its top placing in a September 2025 press release."
-        }
-      ]
+      "images": []
     },
     "goodwe-balcony-solar": {
       "dateModified": "2026-12-23",

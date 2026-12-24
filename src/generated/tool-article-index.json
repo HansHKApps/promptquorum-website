@@ -5640,6 +5640,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
@@ -5700,14 +5708,6 @@
         "slug": "amuse-review",
         "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
         "url": "/power-local-llm/amuse-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "askimo-review",
-        "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
-        "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
@@ -11174,7 +11174,7 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
@@ -11364,7 +11364,7 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
@@ -12488,7 +12488,7 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
@@ -14480,7 +14480,7 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
-        "dateModified": "2026-12-22",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
