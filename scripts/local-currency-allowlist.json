@@ -229,6 +229,10 @@
       "reason": "Remaining dollar amounts are vendor-billed USD terms (Runpod 10 dollar minimum load, Cursor 250 dollar referral cap); the page quotes no retail prices.",
       "date": "2026-12-23"
     },
+    "src/lib/power-local-llm/articles/aftershoot-review.ts": {
+      "reason": "All dollar amounts are Aftershoot plan prices billed by the maker in US dollars (Culling from 10 monthly, Editing from 30, Retouching from 20, all three from 45 per month billed annually, per its home page and culling page); no hardware or shop prices.",
+      "date": "2026-12-24"
+    },
     "src/lib/power-local-llm/articles/superwhisper-review.ts": {
       "reason": "All dollar amounts are Superwhisper plan prices billed by the maker in US dollars (Pro 8.49 monthly, 84.99 yearly, 249.99 lifetime per its price markup); no hardware or shop prices.",
       "date": "2026-12-23"
