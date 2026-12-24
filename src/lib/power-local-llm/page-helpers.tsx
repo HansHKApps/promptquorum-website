@@ -1352,6 +1352,7 @@ const HUB_THEMES: Array<{
       'labelme-review',
       'next-ai-draw-io-review',
       'inbox-zero-review',
+      'thunderai-review',
       'inboxly-review',
       'pocketbot-review',
       'docspell-review',

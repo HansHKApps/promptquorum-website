@@ -2129,6 +2129,11 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "thunderai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "thunderai-review",
+    "url": "/power-local-llm/thunderai-review"
+  },
   "stability-matrix": {
     "cluster": "power-local-llm",
     "urlSlug": "stability-matrix-review",

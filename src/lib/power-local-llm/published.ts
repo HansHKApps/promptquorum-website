@@ -922,6 +922,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'stability-matrix-review',
   // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
   'upscayl-review',
+  // ThunderAI review (Productivity & Knowledge Tools, free GPL-3.0 Thunderbird add-on for email replies, summaries, translation and tagging with ChatGPT, Gemini, Claude, Ollama or an OpenAI-compatible server; hybrid) — 2026-12-24
+  'thunderai-review',
   'phosphene-review',
   'llm-radar-review',
   'docsgpt-review',
