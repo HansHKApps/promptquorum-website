@@ -11,7 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-en.webp",
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "App": "[Swerve](/power-local-llm/swerve-ai-review)",
-            "Platforms": "iPhone",
+            "Platforms": "iPhone, Android",
             "Price and license": "Freemium, no public repository found",
             "Where the model runs": "Developer's cloud service",
             "Key difference": "Large catalog of community characters"
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-de.webp",
@@ -560,7 +560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "App": "[Swerve](/de/power-local-llm/swerve-ai-review)",
-            "Plattformen": "iPhone",
+            "Plattformen": "iPhone, Android",
             "Preis und Lizenz": "Freemium, kein öffentliches Repository gefunden",
             "Wo das Modell läuft": "Cloud-Dienst des Entwicklers",
             "Hauptunterschied": "Großer Katalog an Community-Charakteren"
@@ -625,7 +625,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-fr.webp",
@@ -867,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Application": "[Swerve](/fr/power-local-llm/swerve-ai-review)",
-            "Plateformes": "iPhone",
+            "Plateformes": "iPhone, Android",
             "Prix et licence": "Freemium, aucun dépôt public trouvé",
             "Où tourne le modèle": "Service cloud de l’éditeur",
             "Différence principale": "Grand catalogue de personnages communautaires"
@@ -932,7 +932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-ja.webp",
@@ -1174,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "アプリ": "[Swerve](/ja/power-local-llm/swerve-ai-review)",
-            "対応環境": "iPhone",
+            "対応環境": "iPhone、Android",
             "料金とライセンス": "フリーミアム。公開リポジトリは未確認",
             "モデルの実行場所": "開発元のクラウド",
             "主な違い": "コミュニティ製キャラクターが豊富"
@@ -1239,7 +1239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-zh.webp",
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "应用": "[Swerve](/zh/power-local-llm/swerve-ai-review)",
-            "平台": "iPhone",
+            "平台": "iPhone、Android",
             "价格与许可": "免费增值，未找到公开仓库",
             "模型运行位置": "开发者的云服务",
             "主要区别": "社区角色数量多"
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-es.webp",
@@ -1788,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Aplicación": "[Swerve](/es/power-local-llm/swerve-ai-review)",
-            "Plataformas": "iPhone",
+            "Plataformas": "iPhone, Android",
             "Precio y licencia": "Freemium, sin repositorio público",
             "Dónde corre el modelo": "Servicio en la nube del desarrollador",
             "Diferencia principal": "Gran catálogo de personajes de la comunidad"
@@ -1853,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-pt.webp",
@@ -2095,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "App": "[Swerve](/pt/power-local-llm/swerve-ai-review)",
-            "Plataformas": "iPhone",
+            "Plataformas": "iPhone, Android",
             "Preço e licença": "Freemium, sem repositório público",
             "Onde o modelo roda": "Serviço em nuvem do desenvolvedor",
             "Principal diferença": "Grande catálogo de personagens da comunidade"
@@ -2160,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-ar.webp",
@@ -2402,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "التطبيق": "[Swerve](/ar/power-local-llm/swerve-ai-review)",
-            "المنصات": "iPhone",
+            "المنصات": "iPhone، Android",
             "السعر والترخيص": "مجاني مع مزايا مدفوعة، بلا مستودع عام",
             "مكان تشغيل النموذج": "سحابة المطوّر",
             "الفرق الأساسي": "فهرس كبير من شخصيات المجتمع"
@@ -2467,7 +2467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "next_refresh_due": "2027-06-16",
     "theme": "Creative & Roleplay",
     "heroImage": "/images/rakugo-review-hero-ko.webp",
@@ -2709,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "앱": "[Swerve](/ko/power-local-llm/swerve-ai-review)",
-            "플랫폼": "iPhone",
+            "플랫폼": "iPhone, Android",
             "가격과 라이선스": "부분 유료, 공개 저장소 없음",
             "모델 실행 위치": "개발사 클라우드",
             "주요 차이": "커뮤니티 캐릭터가 많음"
