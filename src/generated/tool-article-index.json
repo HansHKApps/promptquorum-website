@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "libre-webui-review",
+        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
+        "url": "/power-local-llm/libre-webui-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "note67-review",
         "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
         "url": "/power-local-llm/note67-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-cpu-only-llm",
-        "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
-        "url": "/local-llms/best-cpu-only-llm",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 518,
+    "totalCount": 519,
     "capped": true
   },
   "llama.cpp": {
@@ -5749,6 +5749,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "libre-webui-review",
+        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
+        "url": "/power-local-llm/libre-webui-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "localtext2voice-review",
         "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
         "url": "/power-local-llm/localtext2voice-review",
@@ -5762,17 +5770,9 @@
         "url": "/power-local-llm/note67-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-wispr-review",
-        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
-        "url": "/power-local-llm/open-wispr-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 289,
+    "totalCount": 290,
     "capped": true
   },
   "Piper TTS": {
@@ -13320,23 +13320,23 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "libre-webui-review",
+        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
+        "url": "/power-local-llm/libre-webui-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "page-assist-review",
         "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
         "url": "/local-llms/page-assist-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "askimo-review",
-        "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
-        "url": "/power-local-llm/askimo-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 23,
     "capped": true
   },
   "Linkwarden": {
@@ -23057,6 +23057,28 @@
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Libre WebUI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "libre-webui-review",
+        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
+        "url": "/power-local-llm/libre-webui-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
