@@ -240,6 +240,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'diffusionbear':                           'diffusionbear',
   'amuse':                                   'amuse',
   'keeploop':                                'keeploop',
+  'davinci-resolve-studio':                  'davinci-resolve-studio',
   'raycast':                                'raycast',
   'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
