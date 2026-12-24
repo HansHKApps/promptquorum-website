@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "doodlenote-review",
         "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
         "url": "/power-local-llm/doodlenote-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/note67-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "phorminx-review",
-        "title": "Phorminx Review: Open-Source Windows Dictation and Meeting Notes",
-        "url": "/power-local-llm/phorminx-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 527,
+    "totalCount": 528,
     "capped": true
   },
   "llama.cpp": {
@@ -877,6 +877,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "feeds-fun-review",
         "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
         "url": "/power-local-llm/feeds-fun-review",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-models-tool-calling",
-        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
-        "url": "/power-local-llm/best-local-models-tool-calling",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 250,
+    "totalCount": 251,
     "capped": true
   },
   "Atomic Chat": {
@@ -1024,6 +1024,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -1086,17 +1094,9 @@
         "url": "/power-local-llm/best-local-llm-apps-mac",
         "dateModified": "2026-12-17",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-ai-app-low-end-pc",
-        "title": "Best Local AI Apps for Low-End PCs in 2026 (8GB RAM, No GPU)",
-        "url": "/power-local-llm/best-local-ai-app-low-end-pc",
-        "dateModified": "2026-12-16",
-        "tier": "about"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "GPT4All": {
@@ -1268,7 +1268,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 51,
+    "totalCount": 52,
     "capped": true
   },
   "Msty": {
@@ -1339,22 +1339,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alpaca-review",
         "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openclient-review",
-        "title": "OpenClient Review: Free Open-Source Chat App for iPhone and Mac",
-        "url": "/power-local-llm/openclient-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 23,
     "capped": true
   },
   "Cherry Studio": {
@@ -4815,6 +4815,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agent-zero-review",
         "title": "Agent Zero Review: Features, Install, Alternatives",
         "url": "/power-local-llm/agent-zero-review",
@@ -4846,7 +4854,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "LangGraph": {
@@ -14379,6 +14387,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "paperclip-review",
         "title": "Paperclip Review: Open-Source Control Plane for AI Agent Teams",
         "url": "/power-local-llm/paperclip-review",
@@ -14394,7 +14410,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "LibreTranslate": {
@@ -15811,6 +15827,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictate-keyboard-review",
         "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
         "url": "/power-local-llm/dictate-keyboard-review",
@@ -15856,17 +15880,9 @@
         "url": "/power-local-llm/kuku-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "raycast-review",
-        "title": "Raycast Review: AI Chat, AI Commands and Ollama Models in a Mac Launcher",
-        "url": "/power-local-llm/raycast-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 369,
+    "totalCount": 370,
     "capped": true
   },
   "Qdrant": {
@@ -19187,6 +19203,28 @@
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "BrainSoup": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "brainsoup-review",
+        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
+        "url": "/power-local-llm/brainsoup-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],

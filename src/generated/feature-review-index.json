@@ -2269,6 +2269,11 @@
     "urlSlug": "superwhisper-review",
     "url": "/power-local-llm/superwhisper-review"
   },
+  "brainsoup": {
+    "cluster": "power-local-llm",
+    "urlSlug": "brainsoup-review",
+    "url": "/power-local-llm/brainsoup-review"
+  },
   "yap-dictation": {
     "cluster": "power-local-llm",
     "urlSlug": "yap-dictation-review",

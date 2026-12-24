@@ -1119,6 +1119,7 @@ const HUB_THEMES: Array<{
       'obscurify-review',
       'hermes-agent-review',
       'msty-go-review',
+      'brainsoup-review',
       'zeno-review',
       'multica-review',
       'openmausbot-review',

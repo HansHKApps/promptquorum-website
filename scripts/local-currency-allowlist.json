@@ -276,6 +276,10 @@
     "src/lib/power-local-llm/articles/on1-photo-raw-review.ts": {
       "reason": "All dollar amounts are ON1 Photo RAW prices billed by the maker in US dollars (Photo RAW 2027 one-time 99.99, Photo RAW MAX 2027 one-time 169.99, MAX yearly 89.99, ON1 Photo Studio yearly 179.99, per on1.com press release and buy page); no hardware or shop prices.",
       "date": "2026-12-24"
+    },
+    "src/lib/power-local-llm/articles/brainsoup-review.ts": {
+      "reason": "All dollar amounts are the BrainSoup subscription starting price billed by the maker in US dollars (from 5 per month per its product page and cost article); no hardware or shop prices, and the maker names no local-currency price.",
+      "date": "2026-12-24"
     }
   }
 }
