@@ -2264,6 +2264,11 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
+  "writeopia": {
+    "cluster": "power-local-llm",
+    "urlSlug": "writeopia-review",
+    "url": "/power-local-llm/writeopia-review"
+  },
   "everywhere": {
     "cluster": "power-local-llm",
     "urlSlug": "everywhere-review",
