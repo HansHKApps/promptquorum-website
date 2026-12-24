@@ -37,6 +37,7 @@ Only a correction of a wrong fact is allowed; record it there and note the date 
 
 | Page | Status | Commit |
 |---|---|---|
+| strata-review | DONE: 9 locales, risk PASS | caa71c1f8 |
 | vast-ai-review | DONE: 9 locales, risk PASS | 3321d7fe9 |
 | swerve-ai-review | DONE: 9 locales, risk PASS | 824dc63c4 |
 | stableswarmui-review | DONE: 9 locales, risk PASS | ca04e22b4 |
