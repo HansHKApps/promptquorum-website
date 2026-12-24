@@ -5648,6 +5648,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
@@ -5702,17 +5710,9 @@
         "url": "/power-local-llm/alpaca-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "amuse-review",
-        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
-        "url": "/power-local-llm/amuse-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 277,
+    "totalCount": 278,
     "capped": true
   },
   "Piper TTS": {
@@ -11231,6 +11231,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "keeploop-review",
         "title": "Keeploop Review: A Mac App That Connects Your AI Apps to Mail, Messages and Notes",
         "url": "/power-local-llm/keeploop-review",
@@ -11284,17 +11292,9 @@
         "url": "/power-local-llm/superwhisper-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voicestudio-review",
-        "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
-        "url": "/power-local-llm/voicestudio-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "FluidVoice": {
@@ -15592,6 +15592,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -15654,17 +15662,9 @@
         "url": "/power-local-llm/best-cloud-gpu-providers",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-models-tool-calling",
-        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
-        "url": "/power-local-llm/best-local-models-tool-calling",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 354,
+    "totalCount": 355,
     "capped": true
   },
   "Qdrant": {
@@ -18713,6 +18713,28 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "Dictate Keyboard": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "MacParakeet": {
