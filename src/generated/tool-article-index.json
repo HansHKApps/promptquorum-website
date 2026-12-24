@@ -876,6 +876,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/liquid-apollo-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-with-mcp",
-        "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
-        "url": "/power-local-llm/local-ai-agents-with-mcp",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 245,
+    "totalCount": 246,
     "capped": true
   },
   "Atomic Chat": {
@@ -4041,6 +4041,28 @@
     "totalCount": 10,
     "capped": false
   },
+  "Feeds Fun": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Langflow": {
     "articles": [
       {
@@ -5657,14 +5679,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "tero-subtitler-review",
         "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
         "url": "/power-local-llm/tero-subtitler-review",
@@ -5710,9 +5724,17 @@
         "url": "/local-llms/best-local-reasoning-model-deepseek-r1",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "chatbox-review",
+        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
+        "url": "/local-llms/chatbox-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 281,
+    "totalCount": 280,
     "capped": true
   },
   "Piper TTS": {
@@ -11246,14 +11268,6 @@
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
         "cluster": "local-llms",
         "slug": "chatbox-review",
         "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
@@ -11292,9 +11306,17 @@
         "url": "/power-local-llm/subwave-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "superwhisper-review",
+        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
+        "url": "/power-local-llm/superwhisper-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 54,
     "capped": true
   },
   "FluidVoice": {
@@ -15615,9 +15637,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -18757,28 +18779,6 @@
       }
     ],
     "totalCount": 10,
-    "capped": false
-  },
-  "SpeakoFlow": {
-    "articles": [
-      {
-        "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      }
-    ],
-    "totalCount": 2,
     "capped": false
   },
   "FUTO Voice Input": {

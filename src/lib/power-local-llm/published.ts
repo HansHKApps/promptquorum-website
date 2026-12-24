@@ -707,6 +707,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'searxng-review',
   // Linkwarden review (Productivity & Knowledge Tools, self-hosted bookmark manager) — 2026-10-24
   'linkwarden-review',
+  // Feeds Fun review (Productivity & Knowledge Tools, self-hosted news reader with LLM tagging) — 2026-12-24
+  'feeds-fun-review',
   // Tolaria review (Productivity & Knowledge Tools, Markdown notes with Git and AI agents) — 2026-10-24
   'tolaria-review',
   // Subtitle Edit review (Voice, Speech & Multimodal, subtitle editor with local Whisper and auto-translate) — 2026-10-24

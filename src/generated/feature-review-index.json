@@ -334,6 +334,11 @@
     "urlSlug": "flowise-ai-visual-workflow-builder-review",
     "url": "/power-local-llm/flowise-ai-visual-workflow-builder-review"
   },
+  "feeds-fun": {
+    "cluster": "power-local-llm",
+    "urlSlug": "feeds-fun-review",
+    "url": "/power-local-llm/feeds-fun-review"
+  },
   "langflow": {
     "cluster": "power-local-llm",
     "urlSlug": "langflow-visual-ai-orchestration-review",
