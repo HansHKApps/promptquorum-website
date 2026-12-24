@@ -19,35 +19,35 @@ const SPECS = {
   },
   de: {
     title: 'GoodWe: Herkunft, Eigentümer und Balkonspeicher im Profil',
-    highlights: ['Laut GoodWe: 2010 in China gegründet', 'Vorsitzender kontrolliert 33,00 %', 'ESA Athena: 1,92 bis 15 kWh'],
+    highlights: ['Laut GoodWe: 2010 in China gegründet', 'Jahresbericht: Vorsitzender 33,00 %', 'ESA Athena: 1,92 bis 15 kWh'],
   },
   fr: {
     title: 'GoodWe : origine, propriétaire et stockage pour balcon',
-    highlights: ['Selon GoodWe : fondée en 2010, Chine', 'Président : 33,00 % de contrôle', 'ESA Athena : 1,92 à 15 kWh'],
+    highlights: ['Selon GoodWe : fondée en 2010, Chine', 'Rapport annuel : président 33,00 %', 'ESA Athena : 1,92 à 15 kWh'],
   },
   ja: {
     title: 'GoodWe:出身国と蓄電池の会社概要',
-    highlights: ['2010年設立(同社発表)', '会長が33.00%を支配', 'ESA Athena蓄電池'],
+    highlights: ['2010年設立(同社発表)', '年次報告書:会長が33.00%を支配', 'ESA Athena蓄電池'],
   },
   zh: {
     title: 'GoodWe公司简介',
-    highlights: ['据GoodWe:2010年成立', '董事长控制33.00%股份', 'ESA Athena储能'],
+    highlights: ['据GoodWe:2010年成立', '年报:董事长控制33.00%股份', 'ESA Athena储能'],
   },
   es: {
     title: 'GoodWe: origen, propietario y almacenamiento para balcón',
-    highlights: ['Según GoodWe: fundada en 2010', 'Presidente controla el 33,00 %', 'ESA Athena: 1,92 a 15 kWh'],
+    highlights: ['Según GoodWe: fundada en 2010', 'Informe anual: presidente 33,00 %', 'ESA Athena: 1,92 a 15 kWh'],
   },
   pt: {
     title: 'GoodWe: origem, proprietário e armazenamento para varanda',
-    highlights: ['Segundo a GoodWe: fundada em 2010', 'Presidente controla 33,00 %', 'ESA Athena: 1,92 a 15 kWh'],
+    highlights: ['Segundo a GoodWe: fundada em 2010', 'Relatório anual: presidente 33,00 %', 'ESA Athena: 1,92 a 15 kWh'],
   },
   ar: {
     title: 'GoodWe — نبذة عن الشركة',
-    highlights: ['بحسب GoodWe — تأسست 2010', 'رئيس المجلس يتحكم في 33.00 بالمئة', 'تخزين ESA Athena للشرفات'],
+    highlights: ['بحسب GoodWe — تأسست 2010', 'التقرير السنوي — رئيس المجلس 33.00%', 'تخزين ESA Athena للشرفات'],
   },
   ko: {
     title: 'GoodWe 기업 소개',
-    highlights: ['2010년 설립(자사 발표)', '회장이 33.00% 지배', 'ESA Athena 저장장치'],
+    highlights: ['2010년 설립(자사 발표)', '연차보고서: 회장이 33.00% 지배', 'ESA Athena 저장장치'],
   },
 }
 
