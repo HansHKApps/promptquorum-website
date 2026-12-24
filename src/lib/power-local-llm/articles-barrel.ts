@@ -143,6 +143,7 @@ import { article as a_qownnotes_review } from './articles/qownnotes-review'
 import { article as a_kelivo_review } from './articles/kelivo-review'
 import { article as a_applio_review } from './articles/applio-review'
 import { article as a_chainner_review } from './articles/chainner-review'
+import { article as a_topaz_video_review } from './articles/topaz-video-review'
 import { article as a_5ire_review } from './articles/5ire-review'
 import { article as a_selene_review } from './articles/selene-review'
 import { article as a_short_video_factory_review } from './articles/short-video-factory-review'
@@ -1130,6 +1131,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'kelivo-review': a_kelivo_review,
   'applio-review': a_applio_review,
   'chainner-review': a_chainner_review,
+  'topaz-video-review': a_topaz_video_review,
   '5ire-review': a_5ire_review,
   'selene-review': a_selene_review,
   'short-video-factory-review': a_short_video_factory_review,

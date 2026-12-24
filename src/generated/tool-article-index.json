@@ -19895,6 +19895,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "topaz-video-review",
+        "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
+        "url": "/power-local-llm/topaz-video-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "upscayl-review",
         "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
         "url": "/power-local-llm/upscayl-review",
@@ -19902,7 +19910,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Mercury CLI": {
@@ -20235,6 +20243,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Topaz Video": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-video-review",
+        "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
+        "url": "/power-local-llm/topaz-video-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "5ire": {
