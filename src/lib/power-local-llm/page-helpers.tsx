@@ -1350,6 +1350,7 @@ const HUB_THEMES: Array<{
       'translate-books-with-llms-review',
       'argos-translate-review',
       'immersive-translate-review',
+      'chatwise-review',
       'libretranslate-review',
       'gamestringer-review',
       'lingarr-review',

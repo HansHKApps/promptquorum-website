@@ -250,6 +250,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'enconvo':                                'enconvo',
   'kerlig':                                 'kerlig',
   'immersive-translate':                    'immersive-translate',
+  'chatwise':                               'chatwise',
   'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
   'guaardvark':                              'guaardvark',

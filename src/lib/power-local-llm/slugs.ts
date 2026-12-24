@@ -467,6 +467,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'enconvo-review':                         'enconvo-review',
   'kerlig-review':                          'kerlig-review',
   'immersive-translate-review':             'immersive-translate-review',
+  'chatwise-review':                        'chatwise-review',
   'thunderai-review':                       'thunderai-review',
   'stability-matrix-review':                'stability-matrix-review',
   'guaardvark-review':                      'guaardvark-review',

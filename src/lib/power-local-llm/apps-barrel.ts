@@ -202,6 +202,7 @@ import { app as app_raycast } from './apps/raycast'
 import { app as app_enconvo } from './apps/enconvo'
 import { app as app_kerlig } from './apps/kerlig'
 import { app as app_immersive_translate } from './apps/immersive-translate'
+import { app as app_chatwise } from './apps/chatwise'
 import { app as app_utsuwa } from './apps/utsuwa'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
@@ -1083,6 +1084,7 @@ export const localAiApps: ToolRecord[] = [
   app_enconvo,
   app_kerlig,
   app_immersive_translate,
+  app_chatwise,
   app_utsuwa,
   app_thunderai,
   app_stability_matrix,

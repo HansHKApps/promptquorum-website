@@ -940,6 +940,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Kerlig review (Overview & Reference, Mac writing and chat app with own API keys and Ollama, LM Studio and Apple Foundation Models as local options per the maker; hybrid) — 2026-12-24
   'kerlig-review',
   'immersive-translate-review',
+  'chatwise-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',
   // DaVinci Resolve Studio review (Image & Video Generation, paid closed-source video suite; DaVinci Neural Engine AI tools, hybrid) — 2026-12-24
