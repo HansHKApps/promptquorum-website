@@ -1440,6 +1440,7 @@ const HUB_THEMES: Array<{
       'pygpt-review',
       'kelivo-review',
       '5ire-review',
+      'selene-review',
       'kangaroo-review',
       'codepilot-review',
       'row-bot-review',

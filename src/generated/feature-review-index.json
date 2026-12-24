@@ -2444,6 +2444,11 @@
     "urlSlug": "5ire-review",
     "url": "/power-local-llm/5ire-review"
   },
+  "selene": {
+    "cluster": "power-local-llm",
+    "urlSlug": "selene-review",
+    "url": "/power-local-llm/selene-review"
+  },
   "short-video-factory": {
     "cluster": "power-local-llm",
     "urlSlug": "short-video-factory-review",

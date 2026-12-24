@@ -142,6 +142,7 @@ import { article as a_kelivo_review } from './articles/kelivo-review'
 import { article as a_applio_review } from './articles/applio-review'
 import { article as a_chainner_review } from './articles/chainner-review'
 import { article as a_5ire_review } from './articles/5ire-review'
+import { article as a_selene_review } from './articles/selene-review'
 import { article as a_short_video_factory_review } from './articles/short-video-factory-review'
 import { article as a_kangaroo_review } from './articles/kangaroo-review'
 import { article as a_codepilot_review } from './articles/codepilot-review'
@@ -1123,6 +1124,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'applio-review': a_applio_review,
   'chainner-review': a_chainner_review,
   '5ire-review': a_5ire_review,
+  'selene-review': a_selene_review,
   'short-video-factory-review': a_short_video_factory_review,
   'kangaroo-review': a_kangaroo_review,
   'codepilot-review': a_codepilot_review,
