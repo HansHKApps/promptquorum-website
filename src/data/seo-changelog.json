@@ -141608,5 +141608,32 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "99b72f28-28a9-493c-b2d6-758031e47626",
+    "slug": "/power-local-llm/vast-ai-review",
+    "date": "2026-12-24T22:37:56.157Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Vast.ai Review 2026: Marketplace Prices vs Reliability",
+        "new": "Before You Rent on Vast.ai: Who Can Access Your Files"
+      }
+    ],
+    "reason": "Title test (pair 3): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "vast ai",
+      "vast.ai",
+      "vast ai review"
+    ],
+    "angle": "hosts can technically access files",
+    "baseline": {
+      "position": 6.8,
+      "impressions": 16314,
+      "clicks": 9,
+      "ctr": 0.0005516734093416697,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]
