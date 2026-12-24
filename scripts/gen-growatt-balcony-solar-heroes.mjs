@@ -15,7 +15,7 @@ const IMAGES_DIR = path.join(process.cwd(), 'public', 'images')
 const SPECS = {
   en: {
     title: "Growatt: Where It Is Made, Ownership and Balcony Range",
-    highlights: ["Headquarters in Shenzhen", "Factories: Huizhou, Haiphong", "Not listed; IPO filed 2026"],
+    highlights: ["Headquarters in Shenzhen", "Factories: Huizhou, Haiphong", "IPO filed 2026"],
   },
   de: {
     title: "Growatt: Herkunft, Produktion, Eigentümer und Balkonprodukte",
@@ -23,31 +23,31 @@ const SPECS = {
   },
   fr: {
     title: "Growatt : origine, production, actionnariat et gamme balcon",
-    highlights: ["Siège à Shenzhen", "Usines à Huizhou, Haiphong", "Non cotée, IPO demandée"],
+    highlights: ["Siège à Shenzhen", "Usines à Huizhou, Haiphong", "IPO demandée en 2026"],
   },
   es: {
     title: "Growatt: origen, producción, propiedad y gama para balcón",
-    highlights: ["Sede en Shenzhen", "Fábricas en Huizhou, Haiphong", "Sin cotizar; IPO solicitada"],
+    highlights: ["Sede en Shenzhen", "Fábricas en Huizhou, Haiphong", "IPO solicitada en 2026"],
   },
   pt: {
     title: "Growatt: origem, produção, acionistas e linha para varanda",
-    highlights: ["Sede em Shenzhen", "Fábricas em Huizhou, Haiphong", "Não listada, IPO pedido"],
+    highlights: ["Sede em Shenzhen", "Fábricas em Huizhou, Haiphong", "Pedido de IPO em 2026"],
   },
   ar: {
     title: "من أين شركة Growatt؟ بلد المنشأ",
-    highlights: ["المقر في شنتشن", "غير مدرجة في البورصة", "تأسست عام 2011"],
+    highlights: ["المقر في شنتشن", "طلب إدراج في 2026", "تأسست عام 2011"],
   },
   ja: {
     title: "Growatt:製造国・本社・所有構造・バルコニー製品",
-    highlights: ["本社は中国の深セン", "工場は恵州とハイフォン", "未上場、IPO申請済み"],
+    highlights: ["本社は中国の深セン", "工場は恵州とハイフォン", "2026年にIPO申請"],
   },
   zh: {
     title: "Growatt:产地、总部、股权结构与阳台产品线",
-    highlights: ["总部在深圳", "工厂在惠州和海防", "未上市,已申请IPO"],
+    highlights: ["总部在深圳", "工厂在惠州和海防", "2026年申请IPO"],
   },
   ko: {
     title: "Growatt: 제조국, 본사, 소유 구조와 발코니 제품군",
-    highlights: ["본사는 중국 선전", "공장은 후이저우·하이퐁", "비상장, IPO 신청"],
+    highlights: ["본사는 중국 선전", "공장은 후이저우·하이퐁", "2026년 IPO 신청"],
   },
 }
 
