@@ -67,22 +67,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "libre-webui-review",
-        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
-        "url": "/power-local-llm/libre-webui-review",
+        "slug": "kerlig-review",
+        "title": "Kerlig Review: Mac Writing and Chat App with Ollama, LM Studio and Apple Foundation Models",
+        "url": "/power-local-llm/kerlig-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "note67-review",
-        "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
-        "url": "/power-local-llm/note67-review",
+        "slug": "libre-webui-review",
+        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
+        "url": "/power-local-llm/libre-webui-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       }
     ],
-    "totalCount": 528,
+    "totalCount": 529,
     "capped": true
   },
   "llama.cpp": {
@@ -901,6 +901,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kerlig-review",
+        "title": "Kerlig Review: Mac Writing and Chat App with Ollama, LM Studio and Apple Foundation Models",
+        "url": "/power-local-llm/kerlig-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "utsuwa-review",
         "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
         "url": "/power-local-llm/utsuwa-review",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/agenvoy-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "askimo-review",
-        "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
-        "url": "/power-local-llm/askimo-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 251,
+    "totalCount": 252,
     "capped": true
   },
   "Atomic Chat": {
@@ -18847,6 +18847,28 @@
       }
     ],
     "totalCount": 5,
+    "capped": false
+  },
+  "Kerlig": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kerlig-review",
+        "title": "Kerlig Review: Mac Writing and Chat App with Ollama, LM Studio and Apple Foundation Models",
+        "url": "/power-local-llm/kerlig-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Immersive Translate": {
