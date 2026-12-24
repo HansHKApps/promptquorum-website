@@ -49168,6 +49168,87 @@
   },
   {
     "lang": "en",
+    "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
+    "excerpt": "Topaz Video is a Windows and Mac video enhancement app with GPU and cloud rendering. Subscriptions from $299 a year, per the maker. Sources checked.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Topaz Video Test: KI-Videoverbesserung für Windows und Mac",
+    "excerpt": "Topaz Video: Videoverbesserung für Windows und Mac mit GPU- und Cloud-Rendering. Abos ab 299 $ im Jahr laut Hersteller. Quellen geprüft, nicht getestet.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/de/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Topaz Video : amélioration vidéo par IA pour Windows et Mac",
+    "excerpt": "Topaz Video : amélioration vidéo pour Windows et Mac, rendu GPU et cloud. Abonnements dès 299 $ par an, selon l’éditeur. Sources vérifiées, non testé.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/fr/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Topaz Videoレビュー：Windows・Mac向けAI動画高画質化アプリ",
+    "excerpt": "Topaz VideoはGPUとクラウドでレンダリングするWindows・Mac向け動画高画質化アプリ。メーカー情報では年299ドルから。出典確認済み。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ja/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Topaz Video 评测：适用于 Windows 和 Mac 的 AI 视频增强",
+    "excerpt": "Topaz Video 是适用于 Windows 和 Mac 的视频增强应用，支持 GPU 与云端渲染。据厂商介绍，订阅每年 $299 起。已核对来源。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/zh/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Topaz Video: mejora de vídeo con IA para Windows y Mac",
+    "excerpt": "Topaz Video: app de mejora de vídeo para Windows y Mac con renderizado en GPU y en la nube. Suscripciones desde 299 $ al año, según el fabricante.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/es/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Topaz Video: melhoria de vídeo com IA para Windows e Mac",
+    "excerpt": "Topaz Video: app de melhoria de vídeo para Windows e Mac com renderização em GPU e na nuvem. Assinaturas a partir de US$ 299 por ano, segundo o fabricante.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/pt/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Topaz Video: تحسين الفيديو بالذكاء الاصطناعي لنظامي Windows وMac",
+    "excerpt": "Topaz Video تطبيق لتحسين الفيديو على Windows وMac بعرض عبر GPU والسحابة. اشتراكات من 299 دولارًا سنويًا بحسب الشركة. المصادر موثّقة.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ar/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Topaz Video 리뷰: Windows·Mac용 AI 영상 화질 개선 앱",
+    "excerpt": "Topaz Video는 GPU와 클라우드로 렌더링하는 Windows·Mac용 영상 화질 개선 앱. 제조사에 따르면 구독 연 $299부터. 출처 확인 완료.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ko/power-local-llm/topaz-video-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "5ire Review: Desktop AI Assistant and MCP Client With a Local Knowledge Base",
     "excerpt": "5ire is a free desktop AI assistant and MCP client for macOS, Windows and Linux, with Ollama support and a local bge-m3 knowledge base. Modified Apache 2.0. Sources checked.",
     "publishDate": "2026-12-22",

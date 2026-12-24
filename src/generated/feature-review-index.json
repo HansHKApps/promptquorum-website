@@ -2464,6 +2464,11 @@
     "urlSlug": "chainner-review",
     "url": "/power-local-llm/chainner-review"
   },
+  "topaz-video": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-video-review",
+    "url": "/power-local-llm/topaz-video-review"
+  },
   "5ire": {
     "cluster": "power-local-llm",
     "urlSlug": "5ire-review",

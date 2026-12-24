@@ -300,6 +300,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'kelivo': 'kelivo',
   'applio': 'applio',
   'chainner': 'chainner',
+  'topaz-video': 'topaz-video',
   '5ire': '5ire',
   'selene': 'selene',
   'short-video-factory': 'short-video-factory',

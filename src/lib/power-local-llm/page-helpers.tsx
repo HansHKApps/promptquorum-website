@@ -1563,6 +1563,7 @@ const HUB_THEMES: Array<{
       'open-generative-ai-review',
       'real-esrgan-ai-image-upscaler-review',
       'chainner-review',
+      'topaz-video-review',
       'upscayl-review',
       'unbagrnd-review',
       'alh-pro-review',
