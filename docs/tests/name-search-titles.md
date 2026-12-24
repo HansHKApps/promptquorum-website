@@ -37,6 +37,7 @@ Only a correction of a wrong fact is allowed; record it there and note the date 
 
 | Page | Status | Commit |
 |---|---|---|
+| stableswarmui-review | DONE: 9 locales, risk PASS | ca04e22b4 |
 | stable-diffusion-forge-review | DONE: 9 locales, risk PASS | 4565a01a4 |
 | koboldcpp-review | DONE: 9 locales, risk PASS | a4b15a973 |
 | pocketpal-ai-review | DONE: 9 locales, risk PASS | 59c4baf2f |
