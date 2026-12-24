@@ -219,6 +219,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'photomator':                              'photomator',
   'luminar-neo':                             'luminar-neo',
   'aftershoot':                              'aftershoot',
+  'pixelmator-pro':                          'pixelmator-pro',
   'tonfotos':                                'tonfotos',
   'ai-file-sorter':                          'ai-file-sorter',
   'home-gallery':                            'home-gallery',

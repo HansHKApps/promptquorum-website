@@ -817,6 +817,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'photomator-review',
   'luminar-neo-review',
   'aftershoot-review',
+  'pixelmator-pro-review',
   'tonfotos-review',
   'ai-file-sorter-review',
   'home-gallery-review',

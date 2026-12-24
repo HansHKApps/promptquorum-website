@@ -1555,6 +1555,7 @@ const HUB_THEMES: Array<{
       'photomator-review',
       'luminar-neo-review',
       'aftershoot-review',
+      'pixelmator-pro-review',
       'tonfotos-review',
       'controlnet-review',
       'draw-things-review',

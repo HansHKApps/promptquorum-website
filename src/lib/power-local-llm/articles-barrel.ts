@@ -222,6 +222,7 @@ import { article as a_acdsee_photo_studio_ultimate_review } from './articles/acd
 import { article as a_photomator_review } from './articles/photomator-review'
 import { article as a_luminar_neo_review } from './articles/luminar-neo-review'
 import { article as a_aftershoot_review } from './articles/aftershoot-review'
+import { article as a_pixelmator_pro_review } from './articles/pixelmator-pro-review'
 import { article as a_tonfotos_review } from './articles/tonfotos-review'
 import { article as a_ai_file_sorter_review } from './articles/ai-file-sorter-review'
 import { article as a_home_gallery_review } from './articles/home-gallery-review'
@@ -1217,6 +1218,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'photomator-review':                             a_photomator_review,
   'luminar-neo-review':                            a_luminar_neo_review,
   'aftershoot-review':                             a_aftershoot_review,
+  'pixelmator-pro-review':                         a_pixelmator_pro_review,
   'tonfotos-review':                               a_tonfotos_review,
   'ai-file-sorter-review':                         a_ai_file_sorter_review,
   'home-gallery-review':                           a_home_gallery_review,
