@@ -1,4 +1,4 @@
-date,batch,page,words_before,words_after,words_added,words_removed,added_pct,removed_pct,clicks_28d_before,base_commit,end_commit
+date,batch,page,words_before,words_after,words_added,words_removed,added_pct,removed_pct,clicks_28d_before,base_commit,end_commit,gap_status,gap_queries,gap_items,gap_note
 2026-12-19,batch1,/power-local-llm/best-laptop-for-local-llm,5628,7154,1572,46,27.9,0.8,297,d826ec96c,91f880b64
 2026-12-19,batch1,/local-llms/best-local-llms-for-creative-writing,3723,5170,1720,273,46.2,7.3,264,d826ec96c,91f880b64
 2026-12-19,batch1,/local-llms/local-llm-security-privacy-checklist,4938,6560,1845,223,37.4,4.5,233,d826ec96c,91f880b64
