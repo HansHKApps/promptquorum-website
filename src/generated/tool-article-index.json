@@ -43,6 +43,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "utsuwa-review",
+        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
+        "url": "/power-local-llm/utsuwa-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "writeopia-review",
         "title": "Writeopia Review: Open-Source Notes Editor and Its Local AI Setup",
         "url": "/power-local-llm/writeopia-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-cpu-only-llm",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 517,
+    "totalCount": 518,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 145,
+    "totalCount": 146,
     "capped": true
   },
   "LocalAI": {
@@ -884,6 +884,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "utsuwa-review",
+        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
+        "url": "/power-local-llm/utsuwa-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/laya-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "liquid-apollo-review",
-        "title": "Liquid Apollo Review: On-Device Liquid AI Models, Plus Optional Cloud",
-        "url": "/power-local-llm/liquid-apollo-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 247,
+    "totalCount": 248,
     "capped": true
   },
   "Atomic Chat": {
@@ -5562,7 +5562,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 45,
+    "totalCount": 46,
     "capped": true
   },
   "faster-whisper": {
@@ -5641,14 +5641,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-multimodal-pipeline-voice-vision-text",
-        "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision and Text Offline",
-        "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
-        "dateModified": "2026-12-23",
+        "slug": "utsuwa-review",
+        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
+        "url": "/power-local-llm/utsuwa-review",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 23,
+    "totalCount": 24,
     "capped": true
   },
   "Voz": {
@@ -5734,7 +5734,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 287,
+    "totalCount": 288,
     "capped": true
   },
   "Piper TTS": {
@@ -13274,6 +13274,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "utsuwa-review",
+        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
+        "url": "/power-local-llm/utsuwa-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "page-assist-review",
         "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
@@ -13288,17 +13296,9 @@
         "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-knowledge-retrieval-compared",
-        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Linkwarden": {
@@ -15716,23 +15716,23 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "utsuwa-review",
+        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
+        "url": "/power-local-llm/utsuwa-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "chatbox-review",
-        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
-        "url": "/local-llms/chatbox-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 361,
+    "totalCount": 362,
     "capped": true
   },
   "Qdrant": {
@@ -18519,6 +18519,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Utsuwa": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "utsuwa-review",
+        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
+        "url": "/power-local-llm/utsuwa-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "ThunderAI": {
@@ -23082,6 +23096,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "utsuwa-review",
+        "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
+        "url": "/power-local-llm/utsuwa-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-cpu-only-llm",
         "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
@@ -23136,17 +23158,9 @@
         "url": "/power-local-llm/tabpilot-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voice-ai-writers-cloud-vs-local",
-        "title": "AI Writing Tools for Writers in 2026: Grammarly vs. Jasper vs. Local AI, Cost, Privacy and Dictation",
-        "url": "/power-local-llm/voice-ai-writers-cloud-vs-local",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 95,
+    "totalCount": 96,
     "capped": true
   },
   "Chatwoot": {

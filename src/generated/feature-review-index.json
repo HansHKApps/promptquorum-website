@@ -2129,6 +2129,11 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "utsuwa": {
+    "cluster": "power-local-llm",
+    "urlSlug": "utsuwa-review",
+    "url": "/power-local-llm/utsuwa-review"
+  },
   "thunderai": {
     "cluster": "power-local-llm",
     "urlSlug": "thunderai-review",

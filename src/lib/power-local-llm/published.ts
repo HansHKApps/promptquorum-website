@@ -672,6 +672,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'labelme-review',
   'openwork-review',
   'airi-review',
+  // Utsuwa review (Roleplay & companions, open-source AGPL-3.0 AI companion with 3D VRM avatar for browser, Windows, macOS and Linux; hybrid) — 2026-12-24
+  'utsuwa-review',
   'inbox-zero-review',
   'inboxly-review',
   'browser-use-review',
