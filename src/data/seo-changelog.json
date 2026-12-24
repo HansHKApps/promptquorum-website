@@ -139956,5 +139956,162 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "52d67048-21ff-4c3f-a16e-1c154e7fce08",
+    "slug": "balcony-solar/balkonstrom-balcony-solar",
+    "date": "2026-12-23T21:41:28.302Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "balkonstrom.com: Balcony Solar Company Profile",
+        "new": "Balkonstrom GmbH (balkonstrom.com): Company Profile"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "balkonstrom.com Balcony Solar Company Profile",
+        "new": "Balkonstrom GmbH: balkonstrom.com Company Profile"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for balkonstrom.com: register entry, ownership, suppliers, delivery countries and product range in the balcony solar market.",
+        "new": "Balkonstrom GmbH profile: Uettingen register entry, delivery to Germany and Austria, storage brands and shop terms, from sources read on 23 December 2026."
+      },
+      {
+        "field": "de.title",
+        "old": "balkonstrom.com: Firmenprofil Balkonsolar-Anbieter",
+        "new": "Balkonstrom GmbH (balkonstrom.com): Firmenprofil"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "balkonstrom.com Firmenprofil Balkonsolar-Anbieter",
+        "new": "Balkonstrom GmbH: Firmenprofil zu balkonstrom.com"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Firmenprofil zu balkonstrom.com: Registereintrag, Geschäftsführung, Lieferanten, Lieferländer und Produktpalette im Markt für Balkonkraftwerke.",
+        "new": "Firmenprofil Balkonstrom GmbH: Sitz Uettingen, Lieferung nach Deutschland und Österreich, Speichermarken, Shop-Bedingungen, gelesen am 23. Dezember 2026."
+      },
+      {
+        "field": "fr.title",
+        "old": "balkonstrom.com : profil d\\'entreprise solaire de balcon",
+        "new": "Balkonstrom GmbH (balkonstrom.com) : profil de l\\'entreprise"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "balkonstrom.com : profil de l\\'entreprise solaire balcon",
+        "new": "Balkonstrom GmbH : profil de l\\'entreprise balkonstrom.com"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil de balkonstrom.com : inscription au registre, direction, fournisseurs, pays de livraison et gamme de produits dans le solaire de balcon.",
+        "new": "Profil de Balkonstrom GmbH : siège à Uettingen, livraison Allemagne et Autriche, marques de stockage et conditions de la boutique, lu le 23 décembre 2026."
+      },
+      {
+        "field": "ja.title",
+        "old": "balkonstrom.com:バルコニー太陽光発電会社プロファイル",
+        "new": "Balkonstrom GmbH（balkonstrom.com）の会社概要"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "balkonstrom.com バルコニー太陽光発電 企業プロファイル",
+        "new": "Balkonstrom GmbH会社概要とショップ条件"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "balkonstrom.comの企業プロフィール:登記、代表者、供給元、配送対象国、バルコニー太陽光市場での製品ラインアップを紹介します。",
+        "new": "Balkonstrom GmbHの会社概要です。ウエッティンゲンの登記、ドイツとオーストリアへの配送、蓄電池ブランド、販売条件を、2026年12月23日に読み取った情報源で整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "balkonstrom.com:阳台太阳能公司概况",
+        "new": "Balkonstrom GmbH（balkonstrom.com）公司简介"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "balkonstrom.com 阳台太阳能公司概况",
+        "new": "Balkonstrom GmbH公司简介与店铺条款"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "balkonstrom.com公司简介:登记信息、负责人、供应商、配送国家以及在阳台太阳能市场的产品系列。",
+        "new": "Balkonstrom GmbH公司简介：乌廷根的登记信息、德国与奥地利配送、储能品牌及店铺条款，资料均读取于2026年12月23日并注明来源。"
+      },
+      {
+        "field": "es.title",
+        "old": "balkonstrom.com: perfil de la empresa de energía solar de balcón",
+        "new": "Balkonstrom GmbH (balkonstrom.com): perfil de la empresa"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "balkonstrom.com: perfil de empresa solar de balcón",
+        "new": "Balkonstrom GmbH: perfil de la empresa balkonstrom.com"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de balkonstrom.com: inscripción registral, administración, proveedores, países de entrega y gama de productos en el mercado de energía solar de balcón.",
+        "new": "Perfil de Balkonstrom GmbH: sede en Uettingen, envíos a Alemania y Austria, marcas de baterías y condiciones de tienda, leído el 23 de diciembre de 2026."
+      },
+      {
+        "field": "pt.title",
+        "old": "balkonstrom.com: perfil da empresa de energia solar de varanda",
+        "new": "Balkonstrom GmbH (balkonstrom.com): perfil da empresa"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "balkonstrom.com: perfil de empresa solar de varanda",
+        "new": "Balkonstrom GmbH: perfil da empresa balkonstrom.com"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da balkonstrom.com: registro comercial, direção, fornecedores, países de entrega e linha de produtos no mercado de energia solar de varanda.",
+        "new": "Perfil da Balkonstrom GmbH: sede em Uettingen, entrega na Alemanha e Áustria, marcas de armazenamento e condições da loja, lido em 23 de dezembro de 2026."
+      },
+      {
+        "field": "ar.title",
+        "old": "balkonstrom.com: الملف التعريفي لشركة الطاقة الشمسية للشرفات",
+        "new": "Balkonstrom GmbH (balkonstrom.com): ملف الشركة"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "balkonstrom.com: ملف شركة الطاقة الشمسية للشرفات",
+        "new": "Balkonstrom GmbH: ملف شركة balkonstrom.com"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف شركة balkonstrom.com: القيد التجاري والإدارة والموردون ودول التوصيل ومجموعة المنتجات في سوق الطاقة الشمسية للشرفات.",
+        "new": "ملف شركة Balkonstrom GmbH: السجل في Uettingen، والتوصيل إلى ألمانيا والنمسا، وعلامات التخزين وشروط المتجر، من مصادر قُرئت في 23 ديسمبر 2026."
+      },
+      {
+        "field": "ko.title",
+        "old": "balkonstrom.com: 발코니 태양광 기업 프로필",
+        "new": "Balkonstrom GmbH(balkonstrom.com): 회사 프로필"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "balkonstrom.com 발코니 태양광 기업 프로필",
+        "new": "Balkonstrom GmbH 회사 프로필과 쇼핑몰 조건"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "balkonstrom.com 기업 프로필: 등기, 대표, 공급사, 배송 대상국, 발코니 태양광 시장 내 제품 라인업을 소개합니다.",
+        "new": "Balkonstrom GmbH의 등기, 독일·오스트리아 배송, 저장 장치 브랜드와 쇼핑몰 조건을 2026년 12월 23일에 읽은 출처로 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: sourced company profile (Impressum, delivery, terms, reviews), 9-question FAQ, sources, new title/meta for brand queries, 9 new heroes",
+    "queries": [
+      "balkonstrom",
+      "balkonstrom gmbh",
+      "balkonstrom.com",
+      "balkonstrom uettingen"
+    ],
+    "baseline": {
+      "position": 6.65,
+      "impressions": 91,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
