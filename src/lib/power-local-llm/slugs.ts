@@ -454,6 +454,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'vanta-client-review':                    'vanta-client-review',
   'diffusionbear-review':                   'diffusionbear-review',
   'amuse-review':                           'amuse-review',
+  'keeploop-review':                        'keeploop-review',
   'stability-matrix-review':                'stability-matrix-review',
   'upscayl-review':                         'upscayl-review',
   'phosphene-review':                       'phosphene-review',
