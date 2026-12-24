@@ -1199,6 +1199,7 @@ const HUB_THEMES: Array<{
       'open-llm-vtuber-review',
       'asiden-review',
       'airi-review',
+      'utsuwa-review',
     ],
   },
   {

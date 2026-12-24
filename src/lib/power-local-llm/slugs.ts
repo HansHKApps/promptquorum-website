@@ -895,4 +895,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'chatwoot-review': 'chatwoot-review',
   'fastgpt-review': 'fastgpt-review',
   'langbot-review': 'langbot-review',
+  'utsuwa-review': 'utsuwa-review',
 }
