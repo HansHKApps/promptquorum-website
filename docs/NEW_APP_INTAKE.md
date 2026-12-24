@@ -108,6 +108,8 @@ Four mandatory checks: Get It/Download CTA (or Install block), directory backlin
 section linking 2–4 same-sub-segment reviews, and version stated via `pqReview.version` on
 the `ToolRecord` (never hand-typed — `validate-app-versions.mjs` enforces the match).
 
+**Original source and nugget (owner rule 2026-12-24, mandatory for every new page).** Run `docs/PAGE_UPDATER.md` Steps 0.3 and 0.4 while writing: set `originalSource` (the app's official page) and `nugget` (what that page does not lead with, or `'none-found'`) in the EN block. With a nugget, the title is the app name plus the nugget, the description gives a second fact, and the first screen answers it. Without one, never invent one.
+
 File: `src/lib/power-local-llm/articles/<slug>.ts` (EN block only at this stage).
 Register in `src/lib/power-local-llm/slugs.ts` + `articles-barrel.ts`.
 

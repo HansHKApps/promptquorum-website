@@ -7,7 +7,10 @@
  *     --queries "target query one|target query two" \
  *     --field seoTitle --old "..." --new "..." \
  *     [--position 6.2 --impressions 2300 --clicks 12 --period "28d to 2026-10-17"] \
- *     [--deployed 2026-10-24]
+ *     [--deployed 2026-10-24] [--angle "who should not use it"]
+ *
+ *   --angle     the differentiating angle of the new title (PAGE_UPDATER.md Step 0.4), so we can
+ *               learn which angles raise CTR. Defaults to nugget.angle of the article.
  *
  *   --queries   the GSC queries this change targets (pipe-separated). Stored so a later
  *               re-pull can check those queries specifically (scripts/seo-measure.mjs).
@@ -28,6 +31,7 @@ import fs from 'fs'
 import path from 'path'
 import crypto from 'crypto'
 import { fileURLToPath } from 'url'
+import { findArticleFile, parseDifferentiation } from './article-differentiation.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const CHANGELOG_PATH = path.join(__dirname, '..', 'src/data/seo-changelog.json')
@@ -59,6 +63,7 @@ function parseArgs() {
       case '--new':           result.news.push(val);                 i += 2; break
       case '--queries':       result.queries = val.split('|').map((s) => s.trim()).filter(Boolean); i += 2; break
       case '--deployed':      result.deployed = val;                 i += 2; break
+      case '--angle':         result.angle = val;                    i += 2; break
       case '--date':          result.date = val;                     i += 2; break
       case '--mark-deployed': result.markDeployed = true;            i += 1; break
       case '--all-pending':   result.allPending = true;             i += 1; break
@@ -137,6 +142,10 @@ function main() {
       }
     : null
 
+  const root = path.join(__dirname, '..')
+  const file = findArticleFile(args.slug, root)
+  const angle = args.angle ?? (file ? parseDifferentiation(fs.readFileSync(path.join(root, file), 'utf-8')).nugget?.angle : null)
+
   const entry = {
     id: crypto.randomUUID(),
     slug: args.slug,
@@ -144,6 +153,7 @@ function main() {
     fields: fieldChanges,
     ...(args.reason ? { reason: args.reason } : {}),
     ...(args.queries?.length ? { queries: args.queries } : {}),
+    ...(angle ? { angle } : {}),
     baseline,
     deployedAt: args.deployed ?? null,
     ...(args.deployed ? { measure: dueDates(args.deployed) } : {}),
