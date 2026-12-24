@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'The NVIDIA DGX Spark is a 1.2 kg desktop computer built around the GB10 Grace Blackwell Superchip, with 128 GB of unified memory and a 200 Gbps ConnectX-7 network adapter for linking boxes. It targets developers who want CUDA and NVIDIA\'s AI software stack on a desk. Its price has risen since launch, so the price table below names a source for each line.',
     metaDescription:
-      'NVIDIA DGX Spark price: $4,699 list (2026-02-25), $6,950 reported for 128 GB (2026-10-03), $4,999 for 64 GB. Specs: GB10, 273 GB/s, 1.2 kg. Who it suits.',
+      'NVIDIA DGX Spark price: 128 GB Founders Edition $4,699 list, $6,950 reported in 2026; 64 GB from $4,999. Specs (GB10, 273 GB/s, 1.2 kg) and who it suits.',
     twitterDescription:
       'NVIDIA DGX Spark for local AI: sourced GB10 specs and US prices, independent test results and who it suits. Based on vendor data and third-party reports.',
     readTime: '8 min read',
@@ -53,9 +53,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Key Takeaways', anchor: 'tldr' },
+      { label: 'NVIDIA DGX Spark Price and Availability', anchor: 'pricing' },
       { label: 'What the NVIDIA DGX Spark Is', anchor: 'overview' },
       { label: 'NVIDIA DGX Spark Specs', anchor: 'specs' },
-      { label: 'NVIDIA DGX Spark Price and Availability', anchor: 'pricing' },
       { label: 'What Independent Reports Show', anchor: 'evidence' },
       { label: 'Who It Suits and Who Should Skip It', anchor: 'fit' },
       { label: 'Alternatives in the Same Class', anchor: 'alternatives' },
@@ -78,6 +78,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Clustering: two 200 Gbps ConnectX-7 ports link boxes; NVIDIA states 700B parameters across four systems.',
           'Software: NVIDIA lists DGX OS (Ubuntu-based) as the operating system. Buyers who need Windows should look at the alternatives below.',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'NVIDIA DGX Spark Price and Availability',
+        itemHeadings: true,
+        content:
+          '**US prices have risen since launch because of memory supply, and they differ by seller, so check the live listing.** All figures are US dollars from the stated source.',
+        columns: ['Configuration', 'US price', 'Source and date', 'Status'],
+        rows: [
+          { 'Configuration': 'Launch price, 128 GB', 'US price': '$3,999', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'Replaced by the price below' },
+          { 'Configuration': 'Founders Edition, 128 GB', 'US price': '$4,699', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'MSRP set by NVIDIA; OEM systems not covered' },
+          { 'Configuration': '128 GB / 4 TB', 'US price': '$6,950', 'Source and date': 'ServeTheHome, 2026-10-03', 'Status': 'Reported; OEM prices vary' },
+          { 'Configuration': '64 GB (OEM only)', 'US price': 'From $4,999', 'Source and date': 'NVIDIA blog, 2026-10-02', 'Status': 'Available from 2026-10-23 via six OEMs' },
+        ],
+        note: 'NVIDIA\'s product page shows no price and sends buyers to the NVIDIA Marketplace and retail partners. StorageReview\'s review, published 2026-07-06, put the Founders Edition at $4,699 and noted that some OEM systems still sold near $4,000. Our sources conflict on what a 128 GB unit costs today, which is why each line is dated.',
       },
       overview: {
         id: 'overview',
@@ -108,21 +123,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Spec': 'NVIDIA model-size claims', 'Detail': 'Inference up to 200B (128 GB) or 100B (64 GB); fine-tuning up to 70B; 400B across two 128 GB boxes; 700B across four' },
         ],
         note: 'All rows come from [NVIDIA\'s DGX Spark product page](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA states that clusters of two or three systems can use a direct QSFP cable and that four need an external 200 GbE switch. The page does not state a CUDA core count.',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'NVIDIA DGX Spark Price and Availability',
-        itemHeadings: true,
-        content:
-          '**US prices have risen since launch because of memory supply, and they differ by seller, so check the live listing.** All figures are US dollars from the stated source.',
-        columns: ['Configuration', 'US price', 'Source and date', 'Status'],
-        rows: [
-          { 'Configuration': 'Launch price, 128 GB', 'US price': '$3,999', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'Replaced by the price below' },
-          { 'Configuration': 'Founders Edition, 128 GB', 'US price': '$4,699', 'Source and date': 'NVIDIA developer forum, 2026-02-25', 'Status': 'MSRP set by NVIDIA; OEM systems not covered' },
-          { 'Configuration': '128 GB / 4 TB', 'US price': '$6,950', 'Source and date': 'ServeTheHome, 2026-10-03', 'Status': 'Reported; OEM prices vary' },
-          { 'Configuration': '64 GB (OEM only)', 'US price': 'From $4,999', 'Source and date': 'NVIDIA blog, 2026-10-02', 'Status': 'Available from 2026-10-23 via six OEMs' },
-        ],
-        note: 'NVIDIA\'s product page shows no price and sends buyers to the NVIDIA Marketplace and retail partners. StorageReview\'s review, published 2026-07-06, put the Founders Edition at $4,699 and noted that some OEM systems still sold near $4,000. Our sources conflict on what a 128 GB unit costs today, which is why each line is dated.',
       },
       evidence: {
         id: 'evidence',
@@ -201,9 +201,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark Price and Specs for Local AI',
-      'description': 'NVIDIA DGX Spark price: $4,699 list (2026-02-25), $6,950 reported for 128 GB (2026-10-03), $4,999 for 64 GB. Specs: GB10, 273 GB/s, 1.2 kg. Who it suits.',
+      'description': 'NVIDIA DGX Spark price: 128 GB Founders Edition $4,699 list, $6,950 reported in 2026; 64 GB from $4,999. Specs (GB10, 273 GB/s, 1.2 kg) and who it suits.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -240,7 +240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Die NVIDIA DGX Spark ist ein 1,2 kg schwerer Desktop-Computer auf Basis des GB10 Grace Blackwell Superchip, mit 128 GB Unified Memory und einem ConnectX-7-Netzwerkadapter (200 Gbit/s) zum Koppeln mehrerer Geräte. Sie richtet sich an Entwickler, die CUDA und NVIDIAs KI-Software-Stack auf dem Schreibtisch nutzen wollen. Der Preis ist seit dem Marktstart gestiegen, daher nennt die Preistabelle unten für jede Zeile eine Quelle.',
     metaDescription:
-      'NVIDIA DGX Spark Preis: 4.699 $ Listenpreis (2026-02-25), 6.950 $ für 128 GB gemeldet (2026-10-03), 64 GB ab 4.999 $. Specs: GB10, 273 GB/s.',
+      'NVIDIA DGX Spark Preis: 128 GB Founders Edition 4.699 $ Liste, 6.950 $ laut Berichten 2026; 64 GB ab 4.999 $. Specs (GB10, 273 GB/s) und für wen er passt.',
     twitterDescription:
       'NVIDIA DGX Spark für lokale KI: belegte GB10-Daten und US-Preise, Ergebnisse unabhängiger Tests und für wen sie geeignet ist. Auf Basis von Herstellerangaben und Berichten Dritter.',
     readTime: '8 Min. Lesezeit',
@@ -272,9 +272,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Zusammenfassung', anchor: 'tldr' },
+      { label: 'NVIDIA DGX Spark Preis und Verfügbarkeit', anchor: 'pricing' },
       { label: 'Was die NVIDIA DGX Spark ist', anchor: 'overview' },
       { label: 'NVIDIA DGX Spark Spezifikationen', anchor: 'specs' },
-      { label: 'NVIDIA DGX Spark Preis und Verfügbarkeit', anchor: 'pricing' },
       { label: 'Was unabhängige Berichte zeigen', anchor: 'evidence' },
       { label: 'Für wen sie geeignet ist und wer verzichten sollte', anchor: 'fit' },
       { label: 'Alternativen in derselben Klasse', anchor: 'alternatives' },
@@ -297,6 +297,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Clustering: Zwei ConnectX-7-Anschlüsse mit je 200 Gbit/s koppeln Geräte; NVIDIA gibt 700B Parameter über vier Systeme an.',
           'Software: NVIDIA nennt DGX OS (Ubuntu-basiert) als Betriebssystem. Käufer, die Windows brauchen, sollten sich die Alternativen unten ansehen.',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'NVIDIA DGX Spark Preis und Verfügbarkeit',
+        itemHeadings: true,
+        content:
+          '**Die US-Preise sind seit dem Marktstart wegen der Speicherversorgung gestiegen und unterscheiden sich je nach Anbieter, prüfen Sie daher das aktuelle Angebot.** Alle Angaben sind US-Dollar aus der genannten Quelle.',
+        columns: ['Konfiguration', 'US-Preis (gesehen)', 'Quelle und Datum', 'Status'],
+        rows: [
+          { 'Konfiguration': 'Marktstartpreis, 128 GB', 'US-Preis (gesehen)': '3.999 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'Durch den folgenden Preis ersetzt' },
+          { 'Konfiguration': 'Founders Edition, 128 GB', 'US-Preis (gesehen)': '4.699 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'UVP von NVIDIA; OEM-Systeme nicht erfasst' },
+          { 'Konfiguration': '128 GB / 4 TB', 'US-Preis (gesehen)': '6.950 $', 'Quelle und Datum': 'ServeTheHome, 2026-10-03', 'Status': 'Gemeldet; OEM-Preise variieren' },
+          { 'Konfiguration': '64 GB (nur OEM)', 'US-Preis (gesehen)': 'Ab 4.999 $', 'Quelle und Datum': 'NVIDIA-Blog, 2026-10-02', 'Status': 'Ab 2026-10-23 über sechs OEMs erhältlich' },
+        ],
+        note: 'Die Produktseite von NVIDIA nennt keinen Preis und verweist Käufer auf den NVIDIA Marketplace und Handelspartner. Der am 2026-07-06 veröffentlichte Test von StorageReview nannte für die Founders Edition 4.699 $ und vermerkte, dass einige OEM-Systeme noch für rund 4.000 $ verkauft wurden. Unsere Quellen widersprechen sich dazu, was ein Gerät mit 128 GB heute kostet; deshalb ist jede Zeile datiert.',
       },
       overview: {
         id: 'overview',
@@ -327,21 +342,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Spezifikation': 'Modellgrößen laut NVIDIA', 'Detail': 'Inferenz bis 200B (128 GB) bzw. 100B (64 GB); Fine-Tuning bis 70B; 400B über zwei Geräte mit 128 GB; 700B über vier' },
         ],
         note: 'Alle Zeilen stammen von der [Produktseite der NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA gibt an, dass Cluster aus zwei oder drei Systemen ein direktes QSFP-Kabel nutzen können und vier Systeme einen externen 200-GbE-Switch brauchen. Die Seite nennt keine Anzahl der CUDA-Kerne.',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'NVIDIA DGX Spark Preis und Verfügbarkeit',
-        itemHeadings: true,
-        content:
-          '**Die US-Preise sind seit dem Marktstart wegen der Speicherversorgung gestiegen und unterscheiden sich je nach Anbieter, prüfen Sie daher das aktuelle Angebot.** Alle Angaben sind US-Dollar aus der genannten Quelle.',
-        columns: ['Konfiguration', 'US-Preis (gesehen)', 'Quelle und Datum', 'Status'],
-        rows: [
-          { 'Konfiguration': 'Marktstartpreis, 128 GB', 'US-Preis (gesehen)': '3.999 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'Durch den folgenden Preis ersetzt' },
-          { 'Konfiguration': 'Founders Edition, 128 GB', 'US-Preis (gesehen)': '4.699 $', 'Quelle und Datum': 'NVIDIA-Entwicklerforum, 2026-02-25', 'Status': 'UVP von NVIDIA; OEM-Systeme nicht erfasst' },
-          { 'Konfiguration': '128 GB / 4 TB', 'US-Preis (gesehen)': '6.950 $', 'Quelle und Datum': 'ServeTheHome, 2026-10-03', 'Status': 'Gemeldet; OEM-Preise variieren' },
-          { 'Konfiguration': '64 GB (nur OEM)', 'US-Preis (gesehen)': 'Ab 4.999 $', 'Quelle und Datum': 'NVIDIA-Blog, 2026-10-02', 'Status': 'Ab 2026-10-23 über sechs OEMs erhältlich' },
-        ],
-        note: 'Die Produktseite von NVIDIA nennt keinen Preis und verweist Käufer auf den NVIDIA Marketplace und Handelspartner. Der am 2026-07-06 veröffentlichte Test von StorageReview nannte für die Founders Edition 4.699 $ und vermerkte, dass einige OEM-Systeme noch für rund 4.000 $ verkauft wurden. Unsere Quellen widersprechen sich dazu, was ein Gerät mit 128 GB heute kostet; deshalb ist jede Zeile datiert.',
       },
       evidence: {
         id: 'evidence',
@@ -420,9 +420,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark Preis und Spezifikationen für lokale KI',
-      'description': 'NVIDIA DGX Spark Preis: 4.699 $ Listenpreis (2026-02-25), 6.950 $ für 128 GB gemeldet (2026-10-03), 64 GB ab 4.999 $. Specs: GB10, 273 GB/s.',
+      'description': 'NVIDIA DGX Spark Preis: 128 GB Founders Edition 4.699 $ Liste, 6.950 $ laut Berichten 2026; 64 GB ab 4.999 $. Specs (GB10, 273 GB/s) und für wen er passt.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -444,7 +444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -459,7 +459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       "Le NVIDIA DGX Spark est un ordinateur de bureau de 1.2 kg construit autour du GB10 Grace Blackwell Superchip, avec 128 Go de mémoire unifiée et un adaptateur réseau ConnectX-7 de 200 Gbit/s pour relier plusieurs machines. Il s'adresse aux développeurs qui veulent CUDA et la pile logicielle IA de NVIDIA sur leur bureau. Son prix a augmenté depuis le lancement : le tableau des prix ci-dessous indique donc une source pour chaque ligne.",
     metaDescription:
-      'NVIDIA DGX Spark : prix de liste $4,699 (2026-02-25), $6,950 signalé pour 128 Go (2026-10-03), 64 Go dès $4,999. Specs GB10, 273 Go/s, 1,2 kg.',
+      'NVIDIA DGX Spark prix : 128 Go Founders Edition $4,699 de liste, $6,950 signalé en 2026 ; 64 Go dès $4,999. Specs (GB10, 273 Go/s) et à qui il convient.',
     twitterDescription:
       "NVIDIA DGX Spark pour l'IA locale : specs GB10 et prix US sourcés, résultats de tests indépendants et public visé. Fondé sur les données du constructeur et des rapports tiers.",
     readTime: '8 min de lecture',
@@ -491,9 +491,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Points clés', anchor: 'tldr' },
+      { label: 'Prix du NVIDIA DGX Spark et disponibilité', anchor: 'pricing' },
       { label: 'Ce qu\'est le NVIDIA DGX Spark', anchor: 'overview' },
       { label: 'Caractéristiques techniques du NVIDIA DGX Spark', anchor: 'specs' },
-      { label: 'Prix du NVIDIA DGX Spark et disponibilité', anchor: 'pricing' },
       { label: 'Ce que montrent les tests indépendants', anchor: 'evidence' },
       { label: 'À qui il convient, et qui devrait s\'abstenir', anchor: 'fit' },
       { label: 'Alternatives de la même classe', anchor: 'alternatives' },
@@ -516,6 +516,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Clustering : deux ports ConnectX-7 de 200 Gbit/s relient les machines ; NVIDIA indique 700B de paramètres sur quatre systèmes.",
           "Logiciel : NVIDIA indique DGX OS (basé sur Ubuntu) comme système d'exploitation. Les acheteurs qui ont besoin de Windows peuvent regarder les alternatives ci-dessous.",
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'Prix du NVIDIA DGX Spark et disponibilité',
+        itemHeadings: true,
+        content:
+          "**Les prix américains ont augmenté depuis le lancement à cause de l'approvisionnement en mémoire, et ils diffèrent selon le vendeur : consultez l'annonce en direct.** Tous les chiffres sont en dollars américains, tirés de la source indiquée.",
+        columns: ['Configuration', 'Prix US relevé', 'Source et date', 'Statut'],
+        rows: [
+          { 'Configuration': 'Prix de lancement, 128 Go', 'Prix US relevé': '$3,999', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Remplacé par le prix ci-dessous' },
+          { 'Configuration': 'Founders Edition, 128 Go', 'Prix US relevé': '$4,699', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Prix public conseillé fixé par NVIDIA ; systèmes OEM non couverts' },
+          { 'Configuration': '128 Go / 4 To', 'Prix US relevé': '$6,950', 'Source et date': 'ServeTheHome, 2026-10-03', 'Statut': 'Signalé ; les prix OEM varient' },
+          { 'Configuration': '64 Go (OEM uniquement)', 'Prix US relevé': 'À partir de $4,999', 'Source et date': 'Blog NVIDIA, 2026-10-02', 'Statut': "Disponible à partir du 2026-10-23 via six OEM" },
+        ],
+        note: "La page produit de NVIDIA n'affiche aucun prix et renvoie les acheteurs vers le NVIDIA Marketplace et ses revendeurs partenaires. Le test de StorageReview, publié le 2026-07-06, situait la Founders Edition à $4,699 et notait que certains systèmes OEM se vendaient encore autour de $4,000. Nos sources se contredisent sur le prix actuel d'une machine de 128 Go, c'est pourquoi chaque ligne est datée.",
       },
       overview: {
         id: 'overview',
@@ -546,21 +561,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Caractéristique': 'Taille de modèles annoncée par NVIDIA', 'Détail': "Inférence jusqu'à 200B (128 Go) ou 100B (64 Go) ; fine-tuning jusqu'à 70B ; 400B sur deux machines de 128 Go ; 700B sur quatre" },
         ],
         note: "Toutes les lignes proviennent de [la page produit du DGX Spark de NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA indique que des grappes de deux ou trois systèmes peuvent utiliser un câble QSFP direct et que quatre systèmes nécessitent un commutateur 200 GbE externe. La page n'indique pas de nombre de cœurs CUDA.",
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'Prix du NVIDIA DGX Spark et disponibilité',
-        itemHeadings: true,
-        content:
-          "**Les prix américains ont augmenté depuis le lancement à cause de l'approvisionnement en mémoire, et ils diffèrent selon le vendeur : consultez l'annonce en direct.** Tous les chiffres sont en dollars américains, tirés de la source indiquée.",
-        columns: ['Configuration', 'Prix US relevé', 'Source et date', 'Statut'],
-        rows: [
-          { 'Configuration': 'Prix de lancement, 128 Go', 'Prix US relevé': '$3,999', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Remplacé par le prix ci-dessous' },
-          { 'Configuration': 'Founders Edition, 128 Go', 'Prix US relevé': '$4,699', 'Source et date': 'Forum développeurs NVIDIA, 2026-02-25', 'Statut': 'Prix public conseillé fixé par NVIDIA ; systèmes OEM non couverts' },
-          { 'Configuration': '128 Go / 4 To', 'Prix US relevé': '$6,950', 'Source et date': 'ServeTheHome, 2026-10-03', 'Statut': 'Signalé ; les prix OEM varient' },
-          { 'Configuration': '64 Go (OEM uniquement)', 'Prix US relevé': 'À partir de $4,999', 'Source et date': 'Blog NVIDIA, 2026-10-02', 'Statut': "Disponible à partir du 2026-10-23 via six OEM" },
-        ],
-        note: "La page produit de NVIDIA n'affiche aucun prix et renvoie les acheteurs vers le NVIDIA Marketplace et ses revendeurs partenaires. Le test de StorageReview, publié le 2026-07-06, situait la Founders Edition à $4,699 et notait que certains systèmes OEM se vendaient encore autour de $4,000. Nos sources se contredisent sur le prix actuel d'une machine de 128 Go, c'est pourquoi chaque ligne est datée.",
       },
       evidence: {
         id: 'evidence',
@@ -639,9 +639,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark : prix et caractéristiques pour l\'IA locale',
-      'description': 'NVIDIA DGX Spark : prix de liste $4,699 (2026-02-25), $6,950 signalé pour 128 Go (2026-10-03), 64 Go dès $4,999. Specs GB10, 273 Go/s, 1,2 kg.',
+      'description': 'NVIDIA DGX Spark prix : 128 Go Founders Edition $4,699 de liste, $6,950 signalé en 2026 ; 64 Go dès $4,999. Specs (GB10, 273 Go/s) et à qui il convient.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -678,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'NVIDIA DGX Sparkは、GB10 Grace Blackwell Superchipを中核とする重さ1.2kgのデスクトップコンピュータで、128GBのユニファイドメモリと、複数台を接続するための200Gbps ConnectX-7ネットワークアダプタを備えています。机の上でCUDAとNVIDIAのAIソフトウェアスタックを使いたい開発者向けの製品です。発売後に価格が上昇しているため、下の価格表では各行に情報源を明記しています。',
     metaDescription:
-      'NVIDIA DGX Sparkの価格：Founders Editionは$4,699（2026-02-25）、128GB版は$6,950と報道（2026-10-03）、64GB版は$4,999から。',
+      'NVIDIA DGX Sparkの価格：128GB版は定価$4,699、2026年に$6,950と報道、64GB版は$4,999から。GB10の仕様と向いている人を解説。',
     twitterDescription:
       'ローカルAI向けNVIDIA DGX Spark: GB10の仕様、出典付きの米国価格、独立テストの結果、向いている人。ベンダー情報とサードパーティの報道に基づきます。',
     readTime: '8分で読める',
@@ -710,9 +710,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '重要ポイント', anchor: 'tldr' },
+      { label: 'NVIDIA DGX Sparkの価格と入手性', anchor: 'pricing' },
       { label: 'NVIDIA DGX Sparkとは', anchor: 'overview' },
       { label: 'NVIDIA DGX Sparkの仕様', anchor: 'specs' },
-      { label: 'NVIDIA DGX Sparkの価格と入手性', anchor: 'pricing' },
       { label: '独立した報道が示すこと', anchor: 'evidence' },
       { label: '向いている人と見送るべき人', anchor: 'fit' },
       { label: '同じクラスの代替機', anchor: 'alternatives' },
@@ -735,6 +735,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'クラスタリング: 200GbpsのConnectX-7ポート2つで機器を接続できます。NVIDIAは4台で700Bパラメータに対応すると述べています。',
           'ソフトウェア: NVIDIAはOSとしてDGX OS（Ubuntuベース）を挙げています。Windowsが必要な人は、下の代替機を検討してください。',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'NVIDIA DGX Sparkの価格と入手性',
+        itemHeadings: true,
+        content:
+          '**米国価格はメモリ供給の影響で発売後に上昇しており、販売店によっても異なるため、最新の掲載内容を確認してください。** 記載の数値はすべて、示した情報源に基づく米ドルです。',
+        columns: ['構成', '米国価格', '情報源と日付', '状況'],
+        rows: [
+          { '構成': '発売時価格、128GB', '米国価格': '$3,999', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': '下記の価格に置き換えられた' },
+          { '構成': 'Founders Edition、128GB', '米国価格': '$4,699', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': 'NVIDIA設定のMSRP。OEM機は対象外' },
+          { '構成': '128GB / 4TB', '米国価格': '$6,950', '情報源と日付': 'ServeTheHome、2026-10-03', '状況': '報道ベース。OEM価格は異なる' },
+          { '構成': '64GB（OEMのみ）', '米国価格': '$4,999から', '情報源と日付': 'NVIDIAブログ、2026-10-02', '状況': 'OEM 6社経由で2026-10-23から入手可能' },
+        ],
+        note: 'NVIDIAの製品ページには価格が載っておらず、NVIDIA Marketplaceと小売パートナーへ案内しています。2026-07-06公開のStorageReviewのレビューは、Founders Editionを$4,699とし、一部のOEM機は当時もなお$4,000前後で販売されていたと記しています。128GB機の現在の価格については情報源の間で食い違いがあるため、各行に日付を付けています。',
       },
       overview: {
         id: 'overview',
@@ -765,21 +780,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'NVIDIAが示すモデルサイズ', '詳細': '推論は最大200B（128GB）または100B（64GB）、ファインチューニングは最大70B、128GB機2台で400B、4台で700B' },
         ],
         note: 'すべての行は[NVIDIAのDGX Spark製品ページ](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)に基づいています。NVIDIAは、2台または3台のクラスタは直接QSFPケーブルで接続でき、4台には外部の200GbEスイッチが必要だと述べています。同ページにCUDAコア数の記載はありません。',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'NVIDIA DGX Sparkの価格と入手性',
-        itemHeadings: true,
-        content:
-          '**米国価格はメモリ供給の影響で発売後に上昇しており、販売店によっても異なるため、最新の掲載内容を確認してください。** 記載の数値はすべて、示した情報源に基づく米ドルです。',
-        columns: ['構成', '米国価格', '情報源と日付', '状況'],
-        rows: [
-          { '構成': '発売時価格、128GB', '米国価格': '$3,999', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': '下記の価格に置き換えられた' },
-          { '構成': 'Founders Edition、128GB', '米国価格': '$4,699', '情報源と日付': 'NVIDIA開発者フォーラム、2026-02-25', '状況': 'NVIDIA設定のMSRP。OEM機は対象外' },
-          { '構成': '128GB / 4TB', '米国価格': '$6,950', '情報源と日付': 'ServeTheHome、2026-10-03', '状況': '報道ベース。OEM価格は異なる' },
-          { '構成': '64GB（OEMのみ）', '米国価格': '$4,999から', '情報源と日付': 'NVIDIAブログ、2026-10-02', '状況': 'OEM 6社経由で2026-10-23から入手可能' },
-        ],
-        note: 'NVIDIAの製品ページには価格が載っておらず、NVIDIA Marketplaceと小売パートナーへ案内しています。2026-07-06公開のStorageReviewのレビューは、Founders Editionを$4,699とし、一部のOEM機は当時もなお$4,000前後で販売されていたと記しています。128GB機の現在の価格については情報源の間で食い違いがあるため、各行に日付を付けています。',
       },
       evidence: {
         id: 'evidence',
@@ -858,9 +858,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'ローカルAI向けNVIDIA DGX Sparkの価格と仕様',
-      'description': 'NVIDIA DGX Sparkの価格：Founders Editionは$4,699（2026-02-25）、128GB版は$6,950と報道（2026-10-03）、64GB版は$4,999から。',
+      'description': 'NVIDIA DGX Sparkの価格：128GB版は定価$4,699、2026年に$6,950と報道、64GB版は$4,999から。GB10の仕様と向いている人を解説。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -881,7 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -896,7 +896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'NVIDIA DGX Spark是一台重1.2 kg的桌面电脑，搭载GB10 Grace Blackwell Superchip，配有128 GB统一内存和一块200 Gbps的ConnectX-7网络适配器，可用于多台机器互联。它面向希望在桌面上使用CUDA和NVIDIA AI软件栈的开发者。自发布以来其价格已经上涨，因此下方价格表为每一行都标注了来源。',
     metaDescription:
-      'NVIDIA DGX Spark价格：Founders Edition标价$4,699（2026-02-25），128 GB版据报道$6,950（2026-10-03），64 GB版$4,999起。含GB10规格。',
+      'NVIDIA DGX Spark价格：128 GB版标价$4,699，2026年据报道$6,950；64 GB版$4,999起。含GB10规格及适合人群。',
     twitterDescription:
       'NVIDIA DGX Spark本地AI指南：有来源的GB10规格和美国价格、独立测试结果以及适合人群。基于厂商数据和第三方报道。',
     readTime: '阅读约8分钟',
@@ -928,9 +928,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '核心要点', anchor: 'tldr' },
+      { label: 'NVIDIA DGX Spark价格与供货', anchor: 'pricing' },
       { label: 'NVIDIA DGX Spark是什么', anchor: 'overview' },
       { label: 'NVIDIA DGX Spark规格', anchor: 'specs' },
-      { label: 'NVIDIA DGX Spark价格与供货', anchor: 'pricing' },
       { label: '独立报道显示了什么', anchor: 'evidence' },
       { label: '适合谁，谁该跳过', anchor: 'fit' },
       { label: '同级别的替代品', anchor: 'alternatives' },
@@ -953,6 +953,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '互联：两个200 Gbps的ConnectX-7端口可连接多台机器；NVIDIA声明四台系统可支持700B参数。',
           '软件：NVIDIA将DGX OS（基于Ubuntu）列为操作系统。需要Windows的买家应查看下方的替代品。',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'NVIDIA DGX Spark价格与供货',
+        itemHeadings: true,
+        content:
+          '**自发布以来，美国价格因内存供应而上涨，且因卖家而异，因此请查看实时报价。** 所有数字均为来自所述来源的美元价格。',
+        columns: ['配置', '美国价格', '来源与日期', '状态'],
+        rows: [
+          { '配置': '发布价，128 GB', '美国价格': '$3,999', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': '已被下方价格取代' },
+          { '配置': 'Founders Edition，128 GB', '美国价格': '$4,699', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': 'NVIDIA设定的建议零售价；不涵盖OEM系统' },
+          { '配置': '128 GB / 4 TB', '美国价格': '$6,950', '来源与日期': 'ServeTheHome，2026-10-03', '状态': '据报道；OEM价格各异' },
+          { '配置': '64 GB（仅限OEM）', '美国价格': '$4,999起', '来源与日期': 'NVIDIA博客，2026-10-02', '状态': '2026-10-23起通过六家OEM供货' },
+        ],
+        note: 'NVIDIA的产品页面没有标价，而是引导买家前往NVIDIA Marketplace和零售合作伙伴。StorageReview于2026-07-06发布的评测将Founders Edition定价为$4,699，并指出部分OEM系统仍以接近$4,000的价格销售。我们的来源对如今128 GB机型的价格说法不一，这正是每一行都标注日期的原因。',
       },
       overview: {
         id: 'overview',
@@ -983,21 +998,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '规格': 'NVIDIA的模型规模声明', '详情': '推理最高200B（128 GB）或100B（64 GB）；微调最高70B；两台128 GB机器可达400B；四台可达700B' },
         ],
         note: '所有行均来自[NVIDIA的DGX Spark产品页面](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)。NVIDIA声明，两台或三台系统组成的集群可使用直连QSFP线缆，四台则需要外置200 GbE交换机。该页面没有给出CUDA核心数量。',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'NVIDIA DGX Spark价格与供货',
-        itemHeadings: true,
-        content:
-          '**自发布以来，美国价格因内存供应而上涨，且因卖家而异，因此请查看实时报价。** 所有数字均为来自所述来源的美元价格。',
-        columns: ['配置', '美国价格', '来源与日期', '状态'],
-        rows: [
-          { '配置': '发布价，128 GB', '美国价格': '$3,999', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': '已被下方价格取代' },
-          { '配置': 'Founders Edition，128 GB', '美国价格': '$4,699', '来源与日期': 'NVIDIA开发者论坛，2026-02-25', '状态': 'NVIDIA设定的建议零售价；不涵盖OEM系统' },
-          { '配置': '128 GB / 4 TB', '美国价格': '$6,950', '来源与日期': 'ServeTheHome，2026-10-03', '状态': '据报道；OEM价格各异' },
-          { '配置': '64 GB（仅限OEM）', '美国价格': '$4,999起', '来源与日期': 'NVIDIA博客，2026-10-02', '状态': '2026-10-23起通过六家OEM供货' },
-        ],
-        note: 'NVIDIA的产品页面没有标价，而是引导买家前往NVIDIA Marketplace和零售合作伙伴。StorageReview于2026-07-06发布的评测将Founders Edition定价为$4,699，并指出部分OEM系统仍以接近$4,000的价格销售。我们的来源对如今128 GB机型的价格说法不一，这正是每一行都标注日期的原因。',
       },
       evidence: {
         id: 'evidence',
@@ -1076,9 +1076,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': '用于本地AI的NVIDIA DGX Spark价格与规格',
-      'description': 'NVIDIA DGX Spark价格：Founders Edition标价$4,699（2026-02-25），128 GB版据报道$6,950（2026-10-03），64 GB版$4,999起。含GB10规格。',
+      'description': 'NVIDIA DGX Spark价格：128 GB版标价$4,699，2026年据报道$6,950；64 GB版$4,999起。含GB10规格及适合人群。',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1099,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1114,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'La NVIDIA DGX Spark es un ordenador de sobremesa de 1.2 kg construido en torno al GB10 Grace Blackwell Superchip, con 128 GB de memoria unificada y un adaptador de red ConnectX-7 de 200 Gbps para enlazar equipos. Está dirigida a desarrolladores que quieren CUDA y el software de IA de NVIDIA en su escritorio. Su precio ha subido desde el lanzamiento, así que la tabla de precios de abajo cita una fuente para cada línea.',
     metaDescription:
-      'NVIDIA DGX Spark precio: $4,699 de lista (2026-02-25), $6,950 informado para 128 GB (2026-10-03) y 64 GB desde $4,999. Specs del GB10, 273 GB/s.',
+      'NVIDIA DGX Spark precio: 128 GB Founders Edition $4,699 de lista, $6,950 informado en 2026; 64 GB desde $4,999. Specs (GB10, 273 GB/s) y para quién es.',
     twitterDescription:
       'NVIDIA DGX Spark para IA local: specs del GB10 y precios en EE. UU. con fuentes, resultados de pruebas independientes y para quién es. Basado en datos del fabricante e informes de terceros.',
     readTime: '8 min de lectura',
@@ -1146,9 +1146,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Puntos clave', anchor: 'tldr' },
+      { label: 'Precio de la NVIDIA DGX Spark y disponibilidad', anchor: 'pricing' },
       { label: 'Qué es la NVIDIA DGX Spark', anchor: 'overview' },
       { label: 'Especificaciones de la NVIDIA DGX Spark', anchor: 'specs' },
-      { label: 'Precio de la NVIDIA DGX Spark y disponibilidad', anchor: 'pricing' },
       { label: 'Qué muestran los informes independientes', anchor: 'evidence' },
       { label: 'Para quién es y quién debe descartarla', anchor: 'fit' },
       { label: 'Alternativas de la misma clase', anchor: 'alternatives' },
@@ -1171,6 +1171,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Clustering: dos puertos ConnectX-7 de 200 Gbps enlazan equipos; NVIDIA indica 700B parámetros con cuatro sistemas.',
           'Software: NVIDIA indica DGX OS (basado en Ubuntu) como sistema operativo. Quien necesite Windows debería mirar las alternativas de abajo.',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'Precio de la NVIDIA DGX Spark y disponibilidad',
+        itemHeadings: true,
+        content:
+          '**Los precios en EE. UU. han subido desde el lanzamiento por el suministro de memoria y difieren según el vendedor, así que consulta el anuncio en vivo.** Todas las cifras son dólares estadounidenses de la fuente indicada.',
+        columns: ['Configuración', 'Precio en EE. UU.', 'Fuente y fecha', 'Estado'],
+        rows: [
+          { 'Configuración': 'Precio de lanzamiento, 128 GB', 'Precio en EE. UU.': '$3,999', 'Fuente y fecha': 'Foro de desarrolladores de NVIDIA, 2026-02-25', 'Estado': 'Sustituido por el precio de abajo' },
+          { 'Configuración': 'Founders Edition, 128 GB', 'Precio en EE. UU.': '$4,699', 'Fuente y fecha': 'Foro de desarrolladores de NVIDIA, 2026-02-25', 'Estado': 'MSRP fijado por NVIDIA; no incluye sistemas OEM' },
+          { 'Configuración': '128 GB / 4 TB', 'Precio en EE. UU.': '$6,950', 'Fuente y fecha': 'ServeTheHome, 2026-10-03', 'Estado': 'Informado; los precios OEM varían' },
+          { 'Configuración': '64 GB (solo OEM)', 'Precio en EE. UU.': 'Desde $4,999', 'Fuente y fecha': 'Blog de NVIDIA, 2026-10-02', 'Estado': 'Disponible desde el 2026-10-23 con seis OEM' },
+        ],
+        note: 'La página de producto de NVIDIA no muestra precio y remite a los compradores al NVIDIA Marketplace y a socios minoristas. La reseña de StorageReview, publicada el 2026-07-06, situó la Founders Edition en $4,699 y señaló que algunos sistemas OEM aún se vendían cerca de $4,000. Nuestras fuentes se contradicen sobre cuánto cuesta hoy una unidad de 128 GB, por eso cada línea lleva fecha.',
       },
       overview: {
         id: 'overview',
@@ -1201,21 +1216,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Especificación': 'Tamaños de modelo según NVIDIA', 'Detalle': 'Inferencia hasta 200B (128 GB) o 100B (64 GB); fine-tuning hasta 70B; 400B con dos cajas de 128 GB; 700B con cuatro' },
         ],
         note: 'Todas las filas proceden de la [página de producto de la DGX Spark de NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). NVIDIA indica que los clústeres de dos o tres sistemas pueden usar un cable QSFP directo y que cuatro necesitan un switch externo de 200 GbE. La página no indica el número de núcleos CUDA.',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'Precio de la NVIDIA DGX Spark y disponibilidad',
-        itemHeadings: true,
-        content:
-          '**Los precios en EE. UU. han subido desde el lanzamiento por el suministro de memoria y difieren según el vendedor, así que consulta el anuncio en vivo.** Todas las cifras son dólares estadounidenses de la fuente indicada.',
-        columns: ['Configuración', 'Precio en EE. UU.', 'Fuente y fecha', 'Estado'],
-        rows: [
-          { 'Configuración': 'Precio de lanzamiento, 128 GB', 'Precio en EE. UU.': '$3,999', 'Fuente y fecha': 'Foro de desarrolladores de NVIDIA, 2026-02-25', 'Estado': 'Sustituido por el precio de abajo' },
-          { 'Configuración': 'Founders Edition, 128 GB', 'Precio en EE. UU.': '$4,699', 'Fuente y fecha': 'Foro de desarrolladores de NVIDIA, 2026-02-25', 'Estado': 'MSRP fijado por NVIDIA; no incluye sistemas OEM' },
-          { 'Configuración': '128 GB / 4 TB', 'Precio en EE. UU.': '$6,950', 'Fuente y fecha': 'ServeTheHome, 2026-10-03', 'Estado': 'Informado; los precios OEM varían' },
-          { 'Configuración': '64 GB (solo OEM)', 'Precio en EE. UU.': 'Desde $4,999', 'Fuente y fecha': 'Blog de NVIDIA, 2026-10-02', 'Estado': 'Disponible desde el 2026-10-23 con seis OEM' },
-        ],
-        note: 'La página de producto de NVIDIA no muestra precio y remite a los compradores al NVIDIA Marketplace y a socios minoristas. La reseña de StorageReview, publicada el 2026-07-06, situó la Founders Edition en $4,699 y señaló que algunos sistemas OEM aún se vendían cerca de $4,000. Nuestras fuentes se contradicen sobre cuánto cuesta hoy una unidad de 128 GB, por eso cada línea lleva fecha.',
       },
       evidence: {
         id: 'evidence',
@@ -1294,9 +1294,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark: precio y especificaciones para IA local',
-      'description': 'NVIDIA DGX Spark precio: $4,699 de lista (2026-02-25), $6,950 informado para 128 GB (2026-10-03) y 64 GB desde $4,999. Specs del GB10, 273 GB/s.',
+      'description': 'NVIDIA DGX Spark precio: 128 GB Founders Edition $4,699 de lista, $6,950 informado en 2026; 64 GB desde $4,999. Specs (GB10, 273 GB/s) y para quién es.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1333,7 +1333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'O NVIDIA DGX Spark é um computador de mesa de 1.2 kg construído em torno do GB10 Grace Blackwell Superchip, com 128 GB de memória unificada e um adaptador de rede ConnectX-7 de 200 Gbps para ligar caixas entre si. Ele se destina a desenvolvedores que querem CUDA e a pilha de software de IA da NVIDIA em cima da mesa. O preço subiu desde o lançamento, por isso a tabela de preços abaixo indica a fonte de cada linha.',
     metaDescription:
-      'NVIDIA DGX Spark preço: $4,699 de lista (2026-02-25), $6,950 reportado para 128 GB (2026-10-03) e 64 GB a partir de $4,999. Specs do GB10, 273 GB/s.',
+      'NVIDIA DGX Spark preço: 128 GB $4,699 de lista, $6,950 reportado em 2026; 64 GB a partir de $4,999. Specs (GB10, 273 GB/s) e para quem serve.',
     twitterDescription:
       'NVIDIA DGX Spark para IA local: specs do GB10 e preços nos EUA com fonte, resultados de testes independentes e para quem serve. Baseado em dados do fabricante e relatos de terceiros.',
     readTime: '8 min de leitura',
@@ -1365,9 +1365,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Pontos principais', anchor: 'tldr' },
+      { label: 'Preço do NVIDIA DGX Spark e disponibilidade', anchor: 'pricing' },
       { label: 'O que é o NVIDIA DGX Spark', anchor: 'overview' },
       { label: 'Especificações do NVIDIA DGX Spark', anchor: 'specs' },
-      { label: 'Preço do NVIDIA DGX Spark e disponibilidade', anchor: 'pricing' },
       { label: 'O que mostram os relatos independentes', anchor: 'evidence' },
       { label: 'Para quem serve e quem deve evitar', anchor: 'fit' },
       { label: 'Alternativas na mesma classe', anchor: 'alternatives' },
@@ -1390,6 +1390,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Clustering: duas portas ConnectX-7 de 200 Gbps ligam caixas entre si; a NVIDIA indica 700B parâmetros com quatro sistemas.',
           'Software: a NVIDIA lista o DGX OS (baseado em Ubuntu) como sistema operacional. Quem precisa de Windows deve olhar as alternativas abaixo.',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'Preço do NVIDIA DGX Spark e disponibilidade',
+        itemHeadings: true,
+        content:
+          '**Os preços nos EUA subiram desde o lançamento por causa da oferta de memória e variam conforme o vendedor, então confira o anúncio ao vivo.** Todos os valores são em dólares americanos, da fonte indicada. Os preços no Brasil podem variar bastante devido a impostos de importação.',
+        columns: ['Configuração', 'Preço nos EUA', 'Fonte e data', 'Status'],
+        rows: [
+          { 'Configuração': 'Preço de lançamento, 128 GB', 'Preço nos EUA': '$3,999', 'Fonte e data': 'Fórum de desenvolvedores da NVIDIA, 2026-02-25', 'Status': 'Substituído pelo preço abaixo' },
+          { 'Configuração': 'Founders Edition, 128 GB', 'Preço nos EUA': '$4,699', 'Fonte e data': 'Fórum de desenvolvedores da NVIDIA, 2026-02-25', 'Status': 'MSRP definido pela NVIDIA; sistemas OEM não incluídos' },
+          { 'Configuração': '128 GB / 4 TB', 'Preço nos EUA': '$6,950', 'Fonte e data': 'ServeTheHome, 2026-10-03', 'Status': 'Reportado; preços OEM variam' },
+          { 'Configuração': '64 GB (apenas OEM)', 'Preço nos EUA': 'A partir de $4,999', 'Fonte e data': 'Blog da NVIDIA, 2026-10-02', 'Status': 'Disponível a partir de 2026-10-23 por seis OEMs' },
+        ],
+        note: 'A página de produto da NVIDIA não mostra preço e encaminha os compradores ao NVIDIA Marketplace e a parceiros de varejo. A análise da StorageReview, publicada em 2026-07-06, colocou a Founders Edition a $4,699 e observou que alguns sistemas OEM ainda eram vendidos perto de $4,000. Nossas fontes divergem sobre quanto custa hoje uma unidade de 128 GB, e é por isso que cada linha tem data.',
       },
       overview: {
         id: 'overview',
@@ -1420,21 +1435,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Especificação': 'Afirmações da NVIDIA sobre tamanho de modelo', 'Detalhe': 'Inferência até 200B (128 GB) ou 100B (64 GB); fine-tuning até 70B; 400B com duas caixas de 128 GB; 700B com quatro' },
         ],
         note: 'Todas as linhas vêm da [página de produto do DGX Spark da NVIDIA](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). A NVIDIA indica que clusters de dois ou três sistemas podem usar um cabo QSFP direto e que quatro precisam de um switch externo de 200 GbE. A página não informa a quantidade de núcleos CUDA.',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'Preço do NVIDIA DGX Spark e disponibilidade',
-        itemHeadings: true,
-        content:
-          '**Os preços nos EUA subiram desde o lançamento por causa da oferta de memória e variam conforme o vendedor, então confira o anúncio ao vivo.** Todos os valores são em dólares americanos, da fonte indicada. Os preços no Brasil podem variar bastante devido a impostos de importação.',
-        columns: ['Configuração', 'Preço nos EUA', 'Fonte e data', 'Status'],
-        rows: [
-          { 'Configuração': 'Preço de lançamento, 128 GB', 'Preço nos EUA': '$3,999', 'Fonte e data': 'Fórum de desenvolvedores da NVIDIA, 2026-02-25', 'Status': 'Substituído pelo preço abaixo' },
-          { 'Configuração': 'Founders Edition, 128 GB', 'Preço nos EUA': '$4,699', 'Fonte e data': 'Fórum de desenvolvedores da NVIDIA, 2026-02-25', 'Status': 'MSRP definido pela NVIDIA; sistemas OEM não incluídos' },
-          { 'Configuração': '128 GB / 4 TB', 'Preço nos EUA': '$6,950', 'Fonte e data': 'ServeTheHome, 2026-10-03', 'Status': 'Reportado; preços OEM variam' },
-          { 'Configuração': '64 GB (apenas OEM)', 'Preço nos EUA': 'A partir de $4,999', 'Fonte e data': 'Blog da NVIDIA, 2026-10-02', 'Status': 'Disponível a partir de 2026-10-23 por seis OEMs' },
-        ],
-        note: 'A página de produto da NVIDIA não mostra preço e encaminha os compradores ao NVIDIA Marketplace e a parceiros de varejo. A análise da StorageReview, publicada em 2026-07-06, colocou a Founders Edition a $4,699 e observou que alguns sistemas OEM ainda eram vendidos perto de $4,000. Nossas fontes divergem sobre quanto custa hoje uma unidade de 128 GB, e é por isso que cada linha tem data.',
       },
       evidence: {
         id: 'evidence',
@@ -1513,9 +1513,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'NVIDIA DGX Spark: preço e especificações para IA local',
-      'description': 'NVIDIA DGX Spark preço: $4,699 de lista (2026-02-25), $6,950 reportado para 128 GB (2026-10-03) e 64 GB a partir de $4,999. Specs do GB10, 273 GB/s.',
+      'description': 'NVIDIA DGX Spark preço: 128 GB $4,699 de lista, $6,950 reportado em 2026; 64 GB a partir de $4,999. Specs (GB10, 273 GB/s) e para quem serve.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Person',
         'name': 'Hans Kuepper',
@@ -1537,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1552,7 +1552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'NVIDIA DGX Spark حاسوب مكتبي بوزن 1.2 كغ مبني حول شريحة GB10 Grace Blackwell Superchip، بذاكرة موحدة سعتها 128 GB ومحوّل شبكة ConnectX-7 بسرعة 200 Gbps لربط الأجهزة ببعضها. يستهدف المطورين الذين يريدون CUDA وحزمة برمجيات NVIDIA للذكاء الاصطناعي على مكتبهم. وقد ارتفع سعره منذ الإطلاق، لذلك يذكر جدول الأسعار أدناه مصدرًا لكل سطر.',
     metaDescription:
-      'سعر NVIDIA DGX Spark: $4,699 لنسخة Founders Edition (2026-02-25)، وأُفيد بـ$6,950 لطراز 128 GB (2026-10-03)، و$4,999 لطراز 64 GB. مواصفات GB10.',
+      'سعر NVIDIA DGX Spark: طراز 128 GB بسعر قائمة $4,699 وأُفيد بـ$6,950 في 2026، وطراز 64 GB يبدأ من $4,999. المواصفات ولمن يناسب.',
     twitterDescription:
       'NVIDIA DGX Spark للذكاء الاصطناعي المحلي: مواصفات GB10 وأسعار أمريكية بمصادرها ونتائج اختبارات مستقلة ولمن يناسب. مبني على بيانات المصنّع وتقارير أطراف ثالثة.',
     readTime: '8 دقائق للقراءة',
@@ -1584,9 +1584,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'النقاط الرئيسية', anchor: 'tldr' },
+      { label: 'سعر NVIDIA DGX Spark وتوفره', anchor: 'pricing' },
       { label: 'ما هو NVIDIA DGX Spark', anchor: 'overview' },
       { label: 'مواصفات NVIDIA DGX Spark', anchor: 'specs' },
-      { label: 'سعر NVIDIA DGX Spark وتوفره', anchor: 'pricing' },
       { label: 'ما الذي تُظهره التقارير المستقلة', anchor: 'evidence' },
       { label: 'لمن يناسب ولمن لا يناسب', anchor: 'fit' },
       { label: 'بدائل من الفئة نفسها', anchor: 'alternatives' },
@@ -1609,6 +1609,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الربط: يربط منفذا ConnectX-7 بسرعة 200 Gbps الأجهزة ببعضها؛ وتذكر NVIDIA نماذج بحجم 700B معامل عبر أربعة أنظمة.',
           'البرمجيات: تذكر NVIDIA نظام DGX OS (القائم على Ubuntu) كنظام تشغيل. على من يحتاج ويندوز أن ينظر في البدائل أدناه.',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'سعر NVIDIA DGX Spark وتوفره',
+        itemHeadings: true,
+        content:
+          '**ارتفعت الأسعار الأمريكية منذ الإطلاق بسبب إمدادات الذاكرة، وتختلف من بائع إلى آخر، لذا تحقق من العرض الحي.** جميع الأرقام بالدولار الأمريكي من المصدر المذكور.',
+        columns: ['الإعداد', 'السعر الأمريكي', 'المصدر والتاريخ', 'الحالة'],
+        rows: [
+          { 'الإعداد': 'سعر الإطلاق، 128 GB', 'السعر الأمريكي': '$3,999', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'حل محله السعر التالي' },
+          { 'الإعداد': 'Founders Edition، 128 GB', 'السعر الأمريكي': '$4,699', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'سعر MSRP تحدده NVIDIA؛ أنظمة OEM غير مشمولة' },
+          { 'الإعداد': '128 GB / 4 TB', 'السعر الأمريكي': '$6,950', 'المصدر والتاريخ': 'ServeTheHome، 2026-10-03', 'الحالة': 'مُبلَّغ عنه؛ أسعار OEM تختلف' },
+          { 'الإعداد': '64 GB (OEM فقط)', 'السعر الأمريكي': 'من $4,999', 'المصدر والتاريخ': 'مدونة NVIDIA، 2026-10-02', 'الحالة': 'متاح من 2026-10-23 عبر ست شركات OEM' },
+        ],
+        note: 'لا تعرض صفحة منتج NVIDIA سعرًا، وتحيل المشترين إلى NVIDIA Marketplace وشركاء التجزئة. وضعت مراجعة StorageReview، المنشورة في 2026-07-06، سعر Founders Edition عند $4,699، ولاحظت أن بعض أنظمة OEM ما زالت تُباع بنحو $4,000. تتعارض مصادرنا في تكلفة وحدة 128 GB اليوم، ولهذا يحمل كل سطر تاريخًا.',
       },
       overview: {
         id: 'overview',
@@ -1639,21 +1654,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المواصفة': 'ادعاءات NVIDIA لحجم النماذج', 'التفاصيل': 'استدلال حتى 200B (128 GB) أو 100B (64 GB)؛ ضبط دقيق حتى 70B؛ 400B عبر جهازين بذاكرة 128 GB؛ 700B عبر أربعة' },
         ],
         note: 'جميع الصفوف مأخوذة من [صفحة منتج NVIDIA DGX Spark](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). تذكر NVIDIA أن مجموعات من جهازين أو ثلاثة يمكن ربطها بكابل QSFP مباشر، وأن أربعة أجهزة تحتاج إلى مبدّل 200 GbE خارجي. ولا تذكر الصفحة عدد أنوية CUDA.',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'سعر NVIDIA DGX Spark وتوفره',
-        itemHeadings: true,
-        content:
-          '**ارتفعت الأسعار الأمريكية منذ الإطلاق بسبب إمدادات الذاكرة، وتختلف من بائع إلى آخر، لذا تحقق من العرض الحي.** جميع الأرقام بالدولار الأمريكي من المصدر المذكور.',
-        columns: ['الإعداد', 'السعر الأمريكي', 'المصدر والتاريخ', 'الحالة'],
-        rows: [
-          { 'الإعداد': 'سعر الإطلاق، 128 GB', 'السعر الأمريكي': '$3,999', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'حل محله السعر التالي' },
-          { 'الإعداد': 'Founders Edition، 128 GB', 'السعر الأمريكي': '$4,699', 'المصدر والتاريخ': 'منتدى مطوري NVIDIA، 2026-02-25', 'الحالة': 'سعر MSRP تحدده NVIDIA؛ أنظمة OEM غير مشمولة' },
-          { 'الإعداد': '128 GB / 4 TB', 'السعر الأمريكي': '$6,950', 'المصدر والتاريخ': 'ServeTheHome، 2026-10-03', 'الحالة': 'مُبلَّغ عنه؛ أسعار OEM تختلف' },
-          { 'الإعداد': '64 GB (OEM فقط)', 'السعر الأمريكي': 'من $4,999', 'المصدر والتاريخ': 'مدونة NVIDIA، 2026-10-02', 'الحالة': 'متاح من 2026-10-23 عبر ست شركات OEM' },
-        ],
-        note: 'لا تعرض صفحة منتج NVIDIA سعرًا، وتحيل المشترين إلى NVIDIA Marketplace وشركاء التجزئة. وضعت مراجعة StorageReview، المنشورة في 2026-07-06، سعر Founders Edition عند $4,699، ولاحظت أن بعض أنظمة OEM ما زالت تُباع بنحو $4,000. تتعارض مصادرنا في تكلفة وحدة 128 GB اليوم، ولهذا يحمل كل سطر تاريخًا.',
       },
       evidence: {
         id: 'evidence',
@@ -1732,9 +1732,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': 'سعر NVIDIA DGX Spark ومواصفاته للذكاء الاصطناعي المحلي',
-      'description': 'سعر NVIDIA DGX Spark: $4,699 لنسخة Founders Edition (2026-02-25)، وأُفيد بـ$6,950 لطراز 128 GB (2026-10-03)، و$4,999 لطراز 64 GB. مواصفات GB10.',
+      'description': 'سعر NVIDIA DGX Spark: طراز 128 GB بسعر قائمة $4,699 وأُفيد بـ$6,950 في 2026، وطراز 64 GB يبدأ من $4,999. المواصفات ولمن يناسب.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
@@ -1755,7 +1755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-31',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-05-01',
     current_hardware_mentioned: [
       'NVIDIA DGX Spark',
@@ -1770,7 +1770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'NVIDIA DGX Spark는 GB10 Grace Blackwell Superchip을 중심으로 만든 1.2kg의 데스크톱 컴퓨터로, 128GB 통합 메모리와 기기 간 연결용 200Gbps ConnectX-7 네트워크 어댑터를 갖추었습니다. 책상 위에서 CUDA와 NVIDIA의 AI 소프트웨어 스택을 쓰고자 하는 개발자를 대상으로 합니다. 출시 이후 가격이 올랐으므로, 아래 가격표에는 각 항목마다 출처를 표기했습니다.',
     metaDescription:
-      'NVIDIA DGX Spark 가격: Founders Edition $4,699(2026-02-25), 128GB $6,950 보도(2026-10-03), 64GB $4,999부터. GB10 사양.',
+      'NVIDIA DGX Spark 가격: 128GB 정가 $4,699, 2026년 $6,950 보도, 64GB는 $4,999부터. GB10 사양과 적합한 사용자.',
     twitterDescription:
       '로컬 AI용 NVIDIA DGX Spark: 출처 표기 GB10 사양과 미국 가격, 독립 테스트 결과, 적합한 사용자. 벤더 자료와 제3자 보고서를 바탕으로 합니다.',
     readTime: '8분 읽기',
@@ -1802,9 +1802,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '핵심 내용', anchor: 'tldr' },
+      { label: 'NVIDIA DGX Spark 가격 및 구매 가능 여부', anchor: 'pricing' },
       { label: 'NVIDIA DGX Spark란', anchor: 'overview' },
       { label: 'NVIDIA DGX Spark 사양', anchor: 'specs' },
-      { label: 'NVIDIA DGX Spark 가격 및 구매 가능 여부', anchor: 'pricing' },
       { label: '독립 보고서가 보여 주는 것', anchor: 'evidence' },
       { label: '적합한 경우와 피해야 할 경우', anchor: 'fit' },
       { label: '같은 범주의 대안', anchor: 'alternatives' },
@@ -1827,6 +1827,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '클러스터링: 200Gbps ConnectX-7 포트 두 개로 기기를 연결하며, NVIDIA는 시스템 네 대로 700B 파라미터를 지원한다고 밝히고 있습니다.',
           '소프트웨어: NVIDIA는 운영체제로 DGX OS(Ubuntu 기반)를 명시합니다. Windows가 필요한 구매자는 아래 대안을 확인하십시오.',
         ],
+      },
+      pricing: {
+        id: 'pricing',
+        title: 'NVIDIA DGX Spark 가격 및 구매 가능 여부',
+        itemHeadings: true,
+        content:
+          '**미국 가격은 메모리 공급 문제로 출시 이후 올랐고 판매처마다 다르므로, 실시간 판매 페이지를 확인하십시오.** 모든 수치는 명시된 출처의 미국 달러 가격입니다.',
+        columns: ['구성', '미국 가격', '출처 및 날짜', '상태'],
+        rows: [
+          { '구성': '출시가, 128GB', '미국 가격': '$3,999', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': '아래 가격으로 대체됨' },
+          { '구성': 'Founders Edition, 128GB', '미국 가격': '$4,699', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': 'NVIDIA가 정한 권장 소비자 가격, OEM 시스템은 해당 없음' },
+          { '구성': '128GB / 4TB', '미국 가격': '$6,950', '출처 및 날짜': 'ServeTheHome, 2026-10-03', '상태': '보도된 가격, OEM 가격은 다양함' },
+          { '구성': '64GB(OEM 전용)', '미국 가격': '$4,999부터', '출처 및 날짜': 'NVIDIA 블로그, 2026-10-02', '상태': 'OEM 여섯 곳을 통해 2026-10-23부터 구매 가능' },
+        ],
+        note: 'NVIDIA 제품 페이지에는 가격이 없으며 구매자를 NVIDIA 마켓플레이스와 리테일 파트너로 안내합니다. 2026-07-06에 게시된 StorageReview 리뷰는 Founders Edition을 $4,699로 기재했고, 일부 OEM 시스템은 여전히 $4,000 안팎에 판매된다고 언급했습니다. 현재 128GB 모델의 가격에 대해서는 저희가 확인한 출처들이 서로 상충하며, 그래서 항목마다 날짜를 표기했습니다.',
       },
       overview: {
         id: 'overview',
@@ -1857,21 +1872,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '사양': 'NVIDIA의 모델 크기 주장', '세부 내용': '추론 최대 200B(128GB) 또는 100B(64GB), 파인튜닝 최대 70B, 128GB 기기 2대로 400B, 4대로 700B' },
         ],
         note: '모든 행은 [NVIDIA DGX Spark 제품 페이지](https://www.nvidia.com/en-us/products/workstations/dgx-spark/)에서 가져왔습니다. NVIDIA는 시스템 두세 대의 클러스터는 QSFP 케이블로 직접 연결할 수 있고, 네 대는 외부 200GbE 스위치가 필요하다고 밝히고 있습니다. 이 페이지에는 CUDA 코어 수가 명시되어 있지 않습니다.',
-      },
-      pricing: {
-        id: 'pricing',
-        title: 'NVIDIA DGX Spark 가격 및 구매 가능 여부',
-        itemHeadings: true,
-        content:
-          '**미국 가격은 메모리 공급 문제로 출시 이후 올랐고 판매처마다 다르므로, 실시간 판매 페이지를 확인하십시오.** 모든 수치는 명시된 출처의 미국 달러 가격입니다.',
-        columns: ['구성', '미국 가격', '출처 및 날짜', '상태'],
-        rows: [
-          { '구성': '출시가, 128GB', '미국 가격': '$3,999', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': '아래 가격으로 대체됨' },
-          { '구성': 'Founders Edition, 128GB', '미국 가격': '$4,699', '출처 및 날짜': 'NVIDIA 개발자 포럼, 2026-02-25', '상태': 'NVIDIA가 정한 권장 소비자 가격, OEM 시스템은 해당 없음' },
-          { '구성': '128GB / 4TB', '미국 가격': '$6,950', '출처 및 날짜': 'ServeTheHome, 2026-10-03', '상태': '보도된 가격, OEM 가격은 다양함' },
-          { '구성': '64GB(OEM 전용)', '미국 가격': '$4,999부터', '출처 및 날짜': 'NVIDIA 블로그, 2026-10-02', '상태': 'OEM 여섯 곳을 통해 2026-10-23부터 구매 가능' },
-        ],
-        note: 'NVIDIA 제품 페이지에는 가격이 없으며 구매자를 NVIDIA 마켓플레이스와 리테일 파트너로 안내합니다. 2026-07-06에 게시된 StorageReview 리뷰는 Founders Edition을 $4,699로 기재했고, 일부 OEM 시스템은 여전히 $4,000 안팎에 판매된다고 언급했습니다. 현재 128GB 모델의 가격에 대해서는 저희가 확인한 출처들이 서로 상충하며, 그래서 항목마다 날짜를 표기했습니다.',
       },
       evidence: {
         id: 'evidence',
@@ -1950,9 +1950,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       'headline': '로컬 AI용 NVIDIA DGX Spark 가격과 사양',
-      'description': 'NVIDIA DGX Spark 가격: Founders Edition $4,699(2026-02-25), 128GB $6,950 보도(2026-10-03), 64GB $4,999부터. GB10 사양.',
+      'description': 'NVIDIA DGX Spark 가격: 128GB 정가 $4,699, 2026년 $6,950 보도, 64GB는 $4,999부터. GB10 사양과 적합한 사용자.',
       'datePublished': '2026-10-31',
-      'dateModified': '2026-11-14',
+      'dateModified': '2026-12-24',
       'author': {
         '@type': 'Organization',
         'name': 'PromptQuorum',
