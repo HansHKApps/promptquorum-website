@@ -141473,5 +141473,32 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "c83ab28b-226c-4835-9131-7895dc5db32a",
+    "slug": "/power-local-llm/pocketpal-ai-review",
+    "date": "2026-12-24T22:22:10.898Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PocketPal AI Review: Open-Source Local Chat App",
+        "new": "Before You Install PocketPal AI: What Costs Money"
+      }
+    ],
+    "reason": "Title test (pair 5): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "pocketpal",
+      "pocketpal ai",
+      "pocket pal"
+    ],
+    "angle": "what costs money and what leaves the phone",
+    "baseline": {
+      "position": 7.1,
+      "impressions": 11723,
+      "clicks": 63,
+      "ctr": 0.005374051010833405,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]
