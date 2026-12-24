@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'Where balkonstrom.com Sits in the Balcony Solar Chain',
-          content: '[balkonstrom.com](https://www.balkonstrom.com/) sells sets that combine modules, inverters and storage from other makers; its homepage names Hoymiles inverters and the storage brands above. The story page says its cables are made in Germany by a German partner, and Jurchen Technology\'s partner article names Jurchen as the cable maker. The company\'s B2B page offers supply to resellers, trades, energy advisers and projects. A page of the utility SWK Stadtwerke Kaiserslautern presents the Balkonstrom brand and links its buy buttons to balkonstrom.com. PromptQuorum read no supply contract and no distributor list.',
+          content: '[balkonstrom.com](https://www.balkonstrom.com/) sells sets that combine modules, inverters and storage from other makers; its homepage names Hoymiles inverters and the storage brands above. The story page says its cables are made in Germany by a German partner, and Jurchen Technology\'s partner article names Jurchen as the cable maker. The company\'s B2B page offers supply to resellers, trades, energy advisers and projects. A page of the utility SWK Stadtwerke Kaiserslautern presents the Balkonstrom brand and links its buy buttons to [balkonstrom.com](https://www.balkonstrom.com/). PromptQuorum read no supply contract and no distributor list.',
         },
         markets: {
           title: 'Countries and Showrooms',
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'Wo balkonstrom.com in der Balkonkraftwerk-Kette steht',
-          content: '[balkonstrom.com](https://www.balkonstrom.com/) verkauft Sets, die Module, Wechselrichter und Speicher anderer Hersteller kombinieren; die Startseite nennt Hoymiles-Wechselrichter und die oben genannten Speichermarken. Die Story-Seite sagt, die Kabel würden von einem deutschen Partner in Deutschland hergestellt, und der Partnerartikel von Jurchen Technology nennt Jurchen als Kabelhersteller. Die B2B-Seite des Unternehmens bietet Belieferung für Wiederverkäufer, Handwerksbetriebe, Energieberater und Projekte an. Eine Seite der Stadtwerke Kaiserslautern (SWK) stellt die Marke Balkonstrom vor und verlinkt ihre Kaufen-Schaltflächen auf balkonstrom.com. PromptQuorum hat keinen Liefervertrag und keine Händlerliste gelesen.',
+          content: '[balkonstrom.com](https://www.balkonstrom.com/) verkauft Sets, die Module, Wechselrichter und Speicher anderer Hersteller kombinieren; die Startseite nennt Hoymiles-Wechselrichter und die oben genannten Speichermarken. Die Story-Seite sagt, die Kabel würden von einem deutschen Partner in Deutschland hergestellt, und der Partnerartikel von Jurchen Technology nennt Jurchen als Kabelhersteller. Die B2B-Seite des Unternehmens bietet Belieferung für Wiederverkäufer, Handwerksbetriebe, Energieberater und Projekte an. Eine Seite der Stadtwerke Kaiserslautern (SWK) stellt die Marke Balkonstrom vor und verlinkt ihre Kaufen-Schaltflächen auf [balkonstrom.com](https://www.balkonstrom.com/). PromptQuorum hat keinen Liefervertrag und keine Händlerliste gelesen.',
         },
         markets: {
           title: 'Länder und Showrooms',
@@ -384,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'Place de balkonstrom.com dans la chaîne du solaire de balcon',
-          content: '[balkonstrom.com](https://www.balkonstrom.com/) vend des kits qui combinent modules, onduleurs et stockage d\'autres fabricants ; sa page d\'accueil cite des onduleurs Hoymiles et les marques de stockage ci-dessus. La page « histoire » dit que ses câbles sont fabriqués en Allemagne par un partenaire allemand, et l\'article partenaire de Jurchen Technology désigne Jurchen comme fabricant de câbles. La page B2B de l\'entreprise propose l\'approvisionnement de revendeurs, d\'artisans, de conseillers en énergie et de projets. Une page du fournisseur d\'énergie SWK Stadtwerke Kaiserslautern présente la marque Balkonstrom et renvoie ses boutons d\'achat vers balkonstrom.com. PromptQuorum n\'a lu aucun contrat d\'approvisionnement ni liste de distributeurs.',
+          content: '[balkonstrom.com](https://www.balkonstrom.com/) vend des kits qui combinent modules, onduleurs et stockage d\'autres fabricants ; sa page d\'accueil cite des onduleurs Hoymiles et les marques de stockage ci-dessus. La page « histoire » dit que ses câbles sont fabriqués en Allemagne par un partenaire allemand, et l\'article partenaire de Jurchen Technology désigne Jurchen comme fabricant de câbles. La page B2B de l\'entreprise propose l\'approvisionnement de revendeurs, d\'artisans, de conseillers en énergie et de projets. Une page du fournisseur d\'énergie SWK Stadtwerke Kaiserslautern présente la marque Balkonstrom et renvoie ses boutons d\'achat vers [balkonstrom.com](https://www.balkonstrom.com/). PromptQuorum n\'a lu aucun contrat d\'approvisionnement ni liste de distributeurs.',
         },
         markets: {
           title: 'Pays et showrooms',
@@ -526,7 +526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'バルコニーソーラーの流通でのbalkonstrom.comの位置',
-          content: '[balkonstrom.com](https://www.balkonstrom.com/)は、他社のモジュール、インバーター、蓄電池を組み合わせたセットを販売しており、トップページにはHoymilesのインバーターと上記の蓄電池ブランドが挙がっています。ストーリーページはケーブルをドイツのパートナーがドイツ国内で製造していると述べ、Jurchen Technologyのパートナー記事はJurchenをケーブルメーカーとして挙げています。同社のB2Bページは、再販業者、工事業者、エネルギーアドバイザー、プロジェクト向けの供給を案内しています。公益事業者SWK Stadtwerke Kaiserslauternのページは、Balkonstromブランドを紹介し、購入ボタンをbalkonstrom.comにリンクしています。PromptQuorumは供給契約も販売店リストも読み取っていません。',
+          content: '[balkonstrom.com](https://www.balkonstrom.com/)は、他社のモジュール、インバーター、蓄電池を組み合わせたセットを販売しており、トップページにはHoymilesのインバーターと上記の蓄電池ブランドが挙がっています。ストーリーページはケーブルをドイツのパートナーがドイツ国内で製造していると述べ、Jurchen Technologyのパートナー記事はJurchenをケーブルメーカーとして挙げています。同社のB2Bページは、再販業者、工事業者、エネルギーアドバイザー、プロジェクト向けの供給を案内しています。公益事業者SWK Stadtwerke Kaiserslauternのページは、Balkonstromブランドを紹介し、購入ボタンを[balkonstrom.com](https://www.balkonstrom.com/)にリンクしています。PromptQuorumは供給契約も販売店リストも読み取っていません。',
         },
         markets: {
           title: '対応国とショールーム',
@@ -668,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'balkonstrom.com在阳台光伏链条中的位置',
-          content: '[balkonstrom.com](https://www.balkonstrom.com/)销售由其他厂商的组件、逆变器和储能组合而成的套装；首页列出Hoymiles逆变器和上述储能品牌。故事页面称其线缆由德国合作伙伴在德国制造，Jurchen Technology的合作文章将Jurchen列为线缆制造商。公司的B2B页面提供面向经销商、施工企业、能源顾问和项目的供货。公用事业公司SWK Stadtwerke Kaiserslautern的一个页面介绍了Balkonstrom品牌，并将购买按钮链接到balkonstrom.com。PromptQuorum没有读取任何供货合同或经销商名单。',
+          content: '[balkonstrom.com](https://www.balkonstrom.com/)销售由其他厂商的组件、逆变器和储能组合而成的套装；首页列出Hoymiles逆变器和上述储能品牌。故事页面称其线缆由德国合作伙伴在德国制造，Jurchen Technology的合作文章将Jurchen列为线缆制造商。公司的B2B页面提供面向经销商、施工企业、能源顾问和项目的供货。公用事业公司SWK Stadtwerke Kaiserslautern的一个页面介绍了Balkonstrom品牌，并将购买按钮链接到[balkonstrom.com](https://www.balkonstrom.com/)。PromptQuorum没有读取任何供货合同或经销商名单。',
         },
         markets: {
           title: '国家与展厅',
@@ -810,7 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'Dónde encaja balkonstrom.com en la cadena del solar de balcón',
-          content: '[balkonstrom.com](https://www.balkonstrom.com/) vende kits que combinan módulos, inversores y almacenamiento de otros fabricantes; su página de inicio cita inversores Hoymiles y las marcas de almacenamiento anteriores. La página de historia dice que sus cables los fabrica en Alemania un socio alemán, y el artículo de socio de Jurchen Technology nombra a Jurchen como fabricante de cables. La página B2B de la empresa ofrece suministro a revendedores, instaladores, asesores energéticos y proyectos. Una página de la empresa de servicios SWK Stadtwerke Kaiserslautern presenta la marca Balkonstrom y enlaza sus botones de compra a balkonstrom.com. PromptQuorum no leyó ningún contrato de suministro ni lista de distribuidores.',
+          content: '[balkonstrom.com](https://www.balkonstrom.com/) vende kits que combinan módulos, inversores y almacenamiento de otros fabricantes; su página de inicio cita inversores Hoymiles y las marcas de almacenamiento anteriores. La página de historia dice que sus cables los fabrica en Alemania un socio alemán, y el artículo de socio de Jurchen Technology nombra a Jurchen como fabricante de cables. La página B2B de la empresa ofrece suministro a revendedores, instaladores, asesores energéticos y proyectos. Una página de la empresa de servicios SWK Stadtwerke Kaiserslautern presenta la marca Balkonstrom y enlaza sus botones de compra a [balkonstrom.com](https://www.balkonstrom.com/). PromptQuorum no leyó ningún contrato de suministro ni lista de distribuidores.',
         },
         markets: {
           title: 'Países y showrooms',
@@ -952,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'Onde o balkonstrom.com se encaixa na cadeia da energia solar de varanda',
-          content: 'O [balkonstrom.com](https://www.balkonstrom.com/) vende kits que combinam módulos, inversores e armazenamento de outros fabricantes; a página inicial cita inversores Hoymiles e as marcas de armazenamento acima. A página de história diz que os cabos são fabricados na Alemanha por um parceiro alemão, e o artigo de parceiro da Jurchen Technology cita a Jurchen como fabricante de cabos. A página B2B da empresa oferece fornecimento a revendedores, instaladores, consultores de energia e projetos. Uma página da concessionária SWK Stadtwerke Kaiserslautern apresenta a marca Balkonstrom e liga seus botões de compra ao balkonstrom.com. A PromptQuorum não leu nenhum contrato de fornecimento nem lista de distribuidores.',
+          content: 'O [balkonstrom.com](https://www.balkonstrom.com/) vende kits que combinam módulos, inversores e armazenamento de outros fabricantes; a página inicial cita inversores Hoymiles e as marcas de armazenamento acima. A página de história diz que os cabos são fabricados na Alemanha por um parceiro alemão, e o artigo de parceiro da Jurchen Technology cita a Jurchen como fabricante de cabos. A página B2B da empresa oferece fornecimento a revendedores, instaladores, consultores de energia e projetos. Uma página da concessionária SWK Stadtwerke Kaiserslautern apresenta a marca Balkonstrom e liga seus botões de compra ao [balkonstrom.com](https://www.balkonstrom.com/). A PromptQuorum não leu nenhum contrato de fornecimento nem lista de distribuidores.',
         },
         markets: {
           title: 'Países e showrooms',
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         position: {
           title: 'موقع balkonstrom.com في سلسلة الطاقة الشمسية للشرفات',
-          content: 'يبيع [balkonstrom.com](https://www.balkonstrom.com/) حزمًا تجمع ألواحًا وعاكسات وتخزينًا من مصنّعين آخرين؛ وتذكر الصفحة الرئيسية عاكسات Hoymiles وعلامات التخزين المذكورة أعلاه. وتقول صفحة القصة إن الكابلات تُصنع في ألمانيا لدى شريك ألماني، وتذكر مقالة الشريك من Jurchen Technology أن Jurchen هي مصنّعة الكابلات. وتعرض صفحة B2B للشركة التوريد للموزعين والمركّبين ومستشاري الطاقة والمشاريع. وتعرض صفحة لشركة المرافق SWK Stadtwerke Kaiserslautern علامة Balkonstrom وتربط أزرار الشراء فيها بـ balkonstrom.com. لم تقرأ PromptQuorum أي عقد توريد ولا قائمة موزعين.',
+          content: 'يبيع [balkonstrom.com](https://www.balkonstrom.com/) حزمًا تجمع ألواحًا وعاكسات وتخزينًا من مصنّعين آخرين؛ وتذكر الصفحة الرئيسية عاكسات Hoymiles وعلامات التخزين المذكورة أعلاه. وتقول صفحة القصة إن الكابلات تُصنع في ألمانيا لدى شريك ألماني، وتذكر مقالة الشريك من Jurchen Technology أن Jurchen هي مصنّعة الكابلات. وتعرض صفحة B2B للشركة التوريد للموزعين والمركّبين ومستشاري الطاقة والمشاريع. وتعرض صفحة لشركة المرافق SWK Stadtwerke Kaiserslautern علامة Balkonstrom وتربط أزرار الشراء فيها بـ [balkonstrom.com](https://www.balkonstrom.com/). لم تقرأ PromptQuorum أي عقد توريد ولا قائمة موزعين.',
         },
         markets: {
           title: 'الدول وصالات العرض',
@@ -1230,13 +1230,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             'Trusted Shops(2026년 12월 23일에 읽은 페이지)는 [balkonstrom.com](https://www.balkonstrom.com/)에 총 1,222건의 리뷰에서 평점 4.91을 표시하고 별 다섯 개가 91%이며, 2024년 4월 25일부터 인증된 쇼핑몰로 올립니다. Trusted Shops에 따르면 사용자 리뷰를 바탕으로 AI 시스템이 만든 프로필 요약은 빠른 배송, 친절한 응대, 공정한 가격을 언급하고 일부 고객은 설치 정보를 더 원했다고 합니다.',
             'PromptQuorum은 2026년 12월 23일에 Trustpilot 페이지가 자동 접근을 차단해서 읽지 못했고, Google 리뷰도 읽지 않았습니다.',
-            '제휴 수수료를 공개하는 독일 리뷰 사이트 Smart Home Fox는 2025년 12월 6일에 마지막으로 갱신된 페이지에서 900 W 키트를 주문해 5일 만에 받았다고 썼습니다. Trusted Shops에 관한 요약은 비판점으로 \'Speditionsprobleme\'(화물 운송 문제)와 가끔 누락되거나 잘못된 부품을 올리고, Trustpilot에 관한 요약은 \'Lieferprobleme in Österreich\'(오스트리아 배송 문제)를 올리며, 둘 다 건수는 없습니다. PromptQuorum은 두 목록을 각 포털 자체와 대조하지 않았고 Trustpilot는 읽지 못했습니다. PromptQuorum은 어떤 키트도 시험하지 않았습니다.',
+            '제휴 수수료를 공개하는 독일 리뷰 사이트 Smart Home Fox는 2025년 12월 6일에 마지막으로 갱신된 페이지에서 900 W 키트를 주문해 5일 만에 받았다고 썼습니다. Trusted Shops에 관한 요약은 비판점으로 \'Speditionsprobleme\'(화물 운송 문제)와 가끔 누락되거나 잘못된 부품을 올리고, Trustpilot에 관한 요약은 \'Lieferprobleme in Österreich\'(오스트리아 배송 문제)를 올리며, 둘 다 건수는 없습니다. PromptQuorum은 두 목록을 각 포털 자체와 대조하지 않았고 Trustpilot를 읽지 못했습니다. PromptQuorum은 어떤 키트도 시험하지 않았습니다.',
             '[balkonstrom.com](https://www.balkonstrom.com/pages/testsieger)의 \'Testsieger\' 페이지에 따르면 [energie-solar-erfahrungen.de](https://www.energie-solar-erfahrungen.de/)가 2025년 11월 비교에서 최고 공급업체로 꼽았고 [Energiemagazin.com](https://www.energiemagazin.com/)은 \'Sehr gut\'(2025년 3월)을 주었으며, PromptQuorum은 그 리뷰들을 열지 않았습니다. 같은 페이지는 TÜV SÜD 마크가 CMS Standard 80, 제품 EE01을 가리킨다고 하는데, PromptQuorum은 TÜV SÜD 인증서를 읽지 않았고 마크를 특정 제품과 연결할 수 없습니다.',
           ],
         },
         position: {
           title: 'balkonstrom.com이 베란다 태양광 공급망에서 차지하는 위치',
-          content: '[balkonstrom.com](https://www.balkonstrom.com/)은 다른 제조사의 모듈, 인버터, 저장 장치를 묶은 키트를 판매하며, 홈페이지는 Hoymiles 인버터와 위의 저장 장치 브랜드를 언급합니다. 회사 소개 페이지는 케이블을 독일의 파트너가 독일에서 제조한다고 하고, Jurchen Technology의 파트너 기사는 Jurchen을 케이블 제조사로 꼽습니다. 회사의 B2B 페이지는 재판매업체, 설치업체, 에너지 컨설턴트, 프로젝트에 대한 공급을 제안합니다. 지역 공익기업 SWK Stadtwerke Kaiserslautern의 페이지는 Balkonstrom 브랜드를 소개하며 구매 버튼을 balkonstrom.com으로 연결합니다. PromptQuorum은 공급 계약이나 유통업체 목록을 읽지 않았습니다.',
+          content: '[balkonstrom.com](https://www.balkonstrom.com/)은 다른 제조사의 모듈, 인버터, 저장 장치를 묶은 키트를 판매하며, 홈페이지는 Hoymiles 인버터와 위의 저장 장치 브랜드를 언급합니다. 회사 소개 페이지는 케이블을 독일의 파트너가 독일에서 제조한다고 하고, Jurchen Technology의 파트너 기사는 Jurchen을 케이블 제조사로 꼽습니다. 회사의 B2B 페이지는 재판매업체, 설치업체, 에너지 컨설턴트, 프로젝트에 대한 공급을 제안합니다. 지역 공익기업 SWK Stadtwerke Kaiserslautern의 페이지는 Balkonstrom 브랜드를 소개하며 구매 버튼을 [balkonstrom.com](https://www.balkonstrom.com/)으로 연결합니다. PromptQuorum은 공급 계약이나 유통업체 목록을 읽지 않았습니다.',
         },
         markets: {
           title: '국가와 쇼룸',
