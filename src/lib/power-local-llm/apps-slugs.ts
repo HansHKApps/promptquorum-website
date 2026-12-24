@@ -247,6 +247,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'davinci-resolve-studio':                  'davinci-resolve-studio',
   'raycast':                                'raycast',
   'immersive-translate':                    'immersive-translate',
+  'chatwise':                               'chatwise',
   'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
   'guaardvark':                              'guaardvark',

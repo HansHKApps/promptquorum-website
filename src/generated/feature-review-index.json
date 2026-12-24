@@ -2189,6 +2189,11 @@
     "urlSlug": "immersive-translate-review",
     "url": "/power-local-llm/immersive-translate-review"
   },
+  "chatwise": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chatwise-review",
+    "url": "/power-local-llm/chatwise-review"
+  },
   "utsuwa": {
     "cluster": "power-local-llm",
     "urlSlug": "utsuwa-review",
