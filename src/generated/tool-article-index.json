@@ -17522,9 +17522,17 @@
         "url": "/power-local-llm/luminar-neo-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "on1-photo-raw-review",
+        "title": "ON1 Photo RAW Review: AI RAW Editor for Mac and Windows",
+        "url": "/power-local-llm/on1-photo-raw-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Aftershoot": {
