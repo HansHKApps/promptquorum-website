@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -138793,6 +138793,163 @@
       "impressions": 32,
       "clicks": 1,
       "ctr": 0.03125,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4dc4e7d6-bf7f-406a-90e2-b290b1141e42",
+    "slug": "balcony-solar/green-solar-pluginenergy-balcony-solar",
+    "date": "2026-12-24T05:33:53.881Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Green Solar and PluginEnergy: Balcony Solar Reseller Profile",
+        "new": "Green Solar and PluginEnergy: Balkonkraftwerk Shop Profile"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Green Solar and PluginEnergy Balcony Solar Profile",
+        "new": "Green Solar and PluginEnergy Balkonkraftwerk Profile"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Combined profile of Green Solar and PluginEnergy: smaller balcony solar resellers, test result, product range, and what is verified.",
+        "new": "Green Solar (Austria) and PluginEnergy (Germany): imprints, prices, a 2025 Stiftung Warentest result, returns and reviews. Sources read 23 December 2026."
+      },
+      {
+        "field": "de.title",
+        "old": "Green Solar und PluginEnergy: Balkonsolar-Händlerprofil",
+        "new": "Green Solar und PluginEnergy: Balkonkraftwerk-Shops im Profil"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Green Solar und PluginEnergy: Balkonsolar-Profil",
+        "new": "Green Solar und PluginEnergy: Balkonkraftwerk-Profil"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Gemeinsames Profil von Green Solar und PluginEnergy: kleinere Balkonsolar-Händler, Testergebnis, Produktpalette und was geprüft ist.",
+        "new": "Green Solar (Österreich) und PluginEnergy (Deutschland): Impressum, Preise, Stiftung-Warentest-Ergebnis 2025 und Bewertungen. Gelesen am 23. Dezember 2026."
+      },
+      {
+        "field": "fr.title",
+        "old": "Green Solar et PluginEnergy : profil des revendeurs de solaire de balcon",
+        "new": "Green Solar et PluginEnergy : profil des boutiques Balkonkraftwerk"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Green Solar et PluginEnergy : profil solaire balcon",
+        "new": "Green Solar et PluginEnergy : profil Balkonkraftwerk"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil commun de Green Solar et PluginEnergy : petits revendeurs de solaire de balcon, résultat de test, gamme et faits vérifiés.",
+        "new": "Green Solar (Autriche) et PluginEnergy (Allemagne) : mentions légales, prix, résultat Stiftung Warentest 2025 et avis. Lu le 23 décembre 2026."
+      },
+      {
+        "field": "ja.title",
+        "old": "Green SolarとPluginEnergy:ベランダ太陽光発電の販売代理店プロフィール",
+        "new": "Green SolarとPluginEnergy：Balkonkraftwerkショップ紹介"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Green SolarとPluginEnergyのベランダ太陽光販売店",
+        "new": "Green SolarとPluginEnergyのショップ紹介"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Green SolarとPluginEnergyの共同プロフィール:小規模なバルコニー太陽光の再販業者、テスト結果、製品ラインアップ、確認済みの事項。",
+        "new": "Green SolarとPluginEnergyの運営者情報、価格、2025年のStiftung Warentest結果、返品条件、口コミ。2026年12月23日に読み取った内容です。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Green Solar与PluginEnergy:阳台太阳能经销商简介",
+        "new": "Green Solar与PluginEnergy：Balkonkraftwerk商店简介"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Green Solar与PluginEnergy阳台太阳能简介",
+        "new": "Green Solar与PluginEnergy商店简介"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Green Solar与PluginEnergy联合简介:小型阳台太阳能经销商、测试结果、产品系列及已核实的信息。",
+        "new": "Green Solar（奥地利）与PluginEnergy（德国）：法律声明、价格、Stiftung Warentest 2025年测试结果、退货条款与用户评价，资料读取于2026年12月23日。"
+      },
+      {
+        "field": "es.title",
+        "old": "Green Solar y PluginEnergy: perfil de revendedores de solar de balcón",
+        "new": "Green Solar y PluginEnergy: perfil de las tiendas Balkonkraftwerk"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Green Solar y PluginEnergy: perfil solar de balcón",
+        "new": "Green Solar y PluginEnergy: perfil Balkonkraftwerk"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil conjunto de Green Solar y PluginEnergy: pequeños revendedores de energía solar de balcón, resultado de prueba, gama y datos verificados.",
+        "new": "Green Solar (Austria) y PluginEnergy (Alemania): aviso legal, precios, resultado de Stiftung Warentest 2025 y reseñas. Leído el 23 de diciembre de 2026."
+      },
+      {
+        "field": "pt.title",
+        "old": "Green Solar e PluginEnergy: perfil de revendedores de solar de varanda",
+        "new": "Green Solar e PluginEnergy: perfil das lojas de Balkonkraftwerk"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Green Solar e PluginEnergy: perfil solar de varanda",
+        "new": "Green Solar e PluginEnergy: perfil Balkonkraftwerk"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil conjunto da Green Solar e PluginEnergy: pequenos revendedores de energia solar de varanda, resultado de teste, linha e dados verificados.",
+        "new": "Green Solar (Áustria) e PluginEnergy (Alemanha): dados legais, preços, resultado da Stiftung Warentest 2025 e avaliações. Lido em 23 de dezembro de 2026."
+      },
+      {
+        "field": "ar.title",
+        "old": "Green Solar وPluginEnergy: ملف تعريفي لموزعي الطاقة الشمسية للشرفات",
+        "new": "Green Solar وPluginEnergy: ملف تعريفي بمتجرَي Balkonkraftwerk"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Green Solar وPluginEnergy: ملف موزعي الشرفات",
+        "new": "Green Solar وPluginEnergy: ملف Balkonkraftwerk التعريفي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف مشترك لـ Green Solar وPluginEnergy: بائعان صغيران للطاقة الشمسية للشرفات، ونتيجة اختبار، ومجموعة المنتجات، وما تم التحقق منه.",
+        "new": "Green Solar (النمسا) وPluginEnergy (ألمانيا): الإفصاح القانوني والأسعار ونتيجة Stiftung Warentest 2025 والإرجاع والتقييمات. قُرئت في 23 ديسمبر 2026."
+      },
+      {
+        "field": "ko.title",
+        "old": "Green Solar와 PluginEnergy: 베란다 태양광 판매업체 프로필",
+        "new": "Green Solar와 PluginEnergy: Balkonkraftwerk 쇼핑몰 소개"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Green Solar·PluginEnergy 베란다 태양광 프로필",
+        "new": "Green Solar와 PluginEnergy 쇼핑몰 소개"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Green Solar와 PluginEnergy 공동 프로필: 소규모 발코니 태양광 재판매업체, 테스트 결과, 제품 라인업, 확인된 사항.",
+        "new": "Green Solar와 PluginEnergy의 사업자 정보, 가격, 2025년 Stiftung Warentest 결과, 반품 조건, 후기. 2026년 12월 23일에 읽은 내용입니다."
+      }
+    ],
+    "reason": "Full refresh: new title and meta in all 9 locales; attributed shop profile (imprints, prices, Stiftung Warentest 2025, returns, reviews); data-free meta review because GSC was below thresholds",
+    "queries": [
+      "green solar balkonkraftwerk",
+      "pluginenergy",
+      "pluginenergy gmbh",
+      "balkonsolar"
+    ],
+    "baseline": {
+      "position": 10.09,
+      "impressions": 84,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
