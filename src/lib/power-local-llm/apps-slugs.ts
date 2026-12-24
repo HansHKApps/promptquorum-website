@@ -243,6 +243,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'stability-matrix':                        'stability-matrix',
   'guaardvark':                              'guaardvark',
   'upscayl':                                 'upscayl',
+  'topaz-gigapixel':                         'topaz-gigapixel',
   'unbagrnd':                                'unbagrnd',
   'alh-pro':                                 'alh-pro',
   'phosphene':                               'phosphene',

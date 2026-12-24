@@ -7965,6 +7965,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Image Upscaling With Local and Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -7980,7 +7988,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "AnimateDiff": {
@@ -15836,7 +15844,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 365,
+    "totalCount": 366,
     "capped": true
   },
   "Qdrant": {
@@ -18754,9 +18762,31 @@
         "url": "/power-local-llm/alh-pro-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Image Upscaling With Local and Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
+    "capped": false
+  },
+  "Topaz Gigapixel": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Image Upscaling With Local and Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "unbagrnd": {
@@ -18782,9 +18812,17 @@
         "url": "/power-local-llm/alh-pro-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Image Upscaling With Local and Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Phosphene": {

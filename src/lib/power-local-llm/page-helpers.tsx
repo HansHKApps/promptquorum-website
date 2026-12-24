@@ -1563,6 +1563,7 @@ const HUB_THEMES: Array<{
       'real-esrgan-ai-image-upscaler-review',
       'chainner-review',
       'upscayl-review',
+      'topaz-gigapixel-review',
       'unbagrnd-review',
       'alh-pro-review',
       'stable-diffusion-review',

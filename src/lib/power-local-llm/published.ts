@@ -934,6 +934,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'guaardvark-review',
   // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
   'upscayl-review',
+  // Topaz Gigapixel review (Image & Video Generation, paid Mac and Windows desktop AI image upscaler with local rendering and optional cloud rendering, per the maker) — 2026-12-24
+  'topaz-gigapixel-review',
   'unbagrnd-review',
   // ALH Pro review (Overview & Reference, free GPL-3.0 local AI video/image upscaler and frame interpolator for Windows and Android) — 2026-12-24
   'alh-pro-review',
