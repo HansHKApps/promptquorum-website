@@ -27,6 +27,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "note67-review",
+        "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
+        "url": "/power-local-llm/note67-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "thunderai-review",
         "title": "ThunderAI Review: A Thunderbird Add-on for AI Email Help with Cloud or Local Models",
         "url": "/power-local-llm/thunderai-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-business-writing",
-        "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
-        "url": "/local-llms/best-local-llms-business-writing",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 515,
+    "totalCount": 516,
     "capped": true
   },
   "llama.cpp": {
@@ -5711,6 +5711,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "note67-review",
+        "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
+        "url": "/power-local-llm/note67-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -5724,17 +5732,9 @@
         "url": "/power-local-llm/tero-subtitler-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "yap-dictation-review",
-        "title": "Yap Review: Free Open-Source Mac Dictation App",
-        "url": "/power-local-llm/yap-dictation-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 285,
+    "totalCount": 286,
     "capped": true
   },
   "Piper TTS": {
@@ -21696,6 +21696,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Note67": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "note67-review",
+        "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
+        "url": "/power-local-llm/note67-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,
