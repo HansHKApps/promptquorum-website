@@ -81,6 +81,7 @@ import { article as a_vanta_client_review } from './articles/vanta-client-review
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
 import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
+import { article as a_raycast_review } from './articles/raycast-review'
 import { article as a_utsuwa_review } from './articles/utsuwa-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
@@ -1068,6 +1069,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'diffusionbear-review':                          a_diffusionbear_review,
   'amuse-review':                                  a_amuse_review,
   'keeploop-review':                               a_keeploop_review,
+  'raycast-review':                                a_raycast_review,
   'utsuwa-review':                                 a_utsuwa_review,
   'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
