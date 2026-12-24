@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 605 listed projects."
+          "title": "The 14 categories of the directory, covering 611 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11232,6 +11232,24 @@
       ],
       "images": []
     },
+    "utsuwa-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "thunderai-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
@@ -11287,6 +11305,24 @@
       "images": []
     },
     "upscayl-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "unbagrnd-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",
@@ -11431,6 +11467,24 @@
       "images": []
     },
     "yap-dictation-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "phorminx-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",
@@ -12312,6 +12366,24 @@
       ],
       "images": []
     },
+    "selene-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "short-video-factory-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
@@ -12730,6 +12802,24 @@
       "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-12-20",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "pictaria-server-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
@@ -14638,6 +14728,24 @@
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-11-18",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "doodlenote-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
@@ -17424,6 +17532,24 @@
       ],
       "images": []
     },
+    "gamestringer-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "humla-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
@@ -18652,24 +18778,6 @@
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
-      "hasSections": true,
-      "langs": [
-        "en",
-        "de",
-        "fr",
-        "ja",
-        "zh",
-        "es",
-        "pt",
-        "ar",
-        "ko"
-      ],
-      "images": []
-    },
-    "libre-webui-review": {
-      "dateModified": "2026-12-24",
-      "lastFactChecked": null,
-      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
