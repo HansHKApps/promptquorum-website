@@ -2179,6 +2179,11 @@
     "urlSlug": "raycast-review",
     "url": "/power-local-llm/raycast-review"
   },
+  "immersive-translate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "immersive-translate-review",
+    "url": "/power-local-llm/immersive-translate-review"
+  },
   "utsuwa": {
     "cluster": "power-local-llm",
     "urlSlug": "utsuwa-review",

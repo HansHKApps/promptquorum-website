@@ -269,6 +269,8 @@
       "reason": "All dollar amounts are Topaz Video subscription prices billed by the maker in US dollars (Personal 59 monthly, 39 monthly with annual commitment, 299 yearly; Pro 74 monthly with annual commitment, 699 yearly, per topazlabs.com/pricing) plus the 1 million dollar revenue threshold in the maker's licence terms; no hardware or shop prices.",
       "date": "2026-12-24"
     },
+    "src/lib/power-local-llm/articles/immersive-translate-review.ts": {
+      "reason": "All dollar amounts are vendor-set USD in-app purchase prices (Pro and Max, monthly and yearly) from the maker's US App Store listing; no hardware or retail prices, and the maker's website pricing page shows the visitor's currency, which the review tells readers to check there.",
     "src/lib/power-local-llm/articles/on1-photo-raw-review.ts": {
       "reason": "All dollar amounts are ON1 Photo RAW prices billed by the maker in US dollars (Photo RAW 2027 one-time 99.99, Photo RAW MAX 2027 one-time 169.99, MAX yearly 89.99, ON1 Photo Studio yearly 179.99, per on1.com press release and buy page); no hardware or shop prices.",
       "date": "2026-12-24"

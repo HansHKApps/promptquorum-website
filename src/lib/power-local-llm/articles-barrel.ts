@@ -83,6 +83,7 @@ import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
 import { article as a_davinci_resolve_studio_review } from './articles/davinci-resolve-studio-review'
 import { article as a_raycast_review } from './articles/raycast-review'
+import { article as a_immersive_translate_review } from './articles/immersive-translate-review'
 import { article as a_utsuwa_review } from './articles/utsuwa-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
@@ -1079,6 +1080,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'keeploop-review':                               a_keeploop_review,
   'davinci-resolve-studio-review':                 a_davinci_resolve_studio_review,
   'raycast-review':                                a_raycast_review,
+  'immersive-translate-review':                    a_immersive_translate_review,
   'utsuwa-review':                                 a_utsuwa_review,
   'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
