@@ -140659,5 +140659,124 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4173023d-5d98-4088-a7cc-5c68badaa0ff",
+    "slug": "/balcony-solar/best-balcony-solar-microinverters",
+    "date": "2026-12-24T06:35:15.787Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Hoymiles, Deye, and APsystems balcony solar micro-inverters compared on price, monitoring, and local control — including which maker publishes a Local API manual.",
+        "new": "Hoymiles, Deye and APsystems balcony micro-inverters compared on price, monitoring and local control, including which maker publishes a Local API manual."
+      },
+      {
+        "field": "en.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 8 new or reworded"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Mejores microinversores solares de balcón 2026: local vs. nube",
+        "new": "Microinversores solares de balcón 2026: local vs. nube"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Hoymiles, Deye y APsystems: microinversores solares de balcón comparados en precio, monitoreo y control local — y qué fabricante publica un manual de API local.",
+        "new": "Hoymiles, Deye y APsystems: microinversores solares de balcón comparados en precio, monitoreo y control local, y quién publica un manual de API local."
+      },
+      {
+        "field": "es.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 9 new or reworded"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Melhores microinversores solares de varanda 2026: local vs. nuvem",
+        "new": "Microinversores solares de varanda 2026: local vs. nuvem"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Hoymiles, Deye e APsystems: microinversores solares de varanda comparados em preço, monitoramento e controle local — e qual fabricante publica um manual de API local.",
+        "new": "Microinversores solares de varanda Hoymiles, Deye e APsystems comparados em preço, monitoramento e controle local, e qual publica manual de API local."
+      },
+      {
+        "field": "pt.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 9 new or reworded"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أفضل مايكرو إنفرتر للطاقة الشمسية للشرفة 2026: محلي مقابل سحابي",
+        "new": "أفضل مايكرو إنفرتر شمسي للشرفة 2026: محلي مقابل سحابي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة بين مايكرو إنفرتر Hoymiles وDeye وAPsystems للطاقة الشمسية للشرفة من حيث السعر والمراقبة والتحكم المحلي — وأي الشركات تنشر دليلاً لواجهة برمجة التطبيقات المحلية.",
+        "new": "مقارنة مايكرو إنفرتر Hoymiles وDeye وAPsystems للطاقة الشمسية للشرفة من حيث السعر والمراقبة والتحكم المحلي، وأي شركة تنشر دليل واجهة برمجة محلية."
+      },
+      {
+        "field": "ar.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 9 new or reworded"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー用マイクロインバーター2026年版: ローカル vs. クラウド",
+        "new": "バルコニーソーラーマイクロインバータ2026：ローカル/クラウド"
+      },
+      {
+        "field": "ja.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      },
+      {
+        "field": "zh.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Meilleurs micro-onduleurs solaires de balcon 2026 : local vs. cloud",
+        "new": "Micro-onduleurs solaires de balcon 2026 : local vs. cloud"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Comparatif des micro-onduleurs solaires de balcon Hoymiles, Deye et APsystems sur le prix, le suivi et le contrôle local — et quel fabricant publie un manuel d'API locale.",
+        "new": "Micro-onduleurs solaires de balcon Hoymiles, Deye, APsystems comparés : prix, suivi, contrôle local, et quel fabricant publie un manuel d'API locale."
+      },
+      {
+        "field": "fr.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      },
+      {
+        "field": "ko.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 9 new or reworded"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Hoymiles, Deye und APsystems: Balkonkraftwerk-Wechselrichter verglichen nach Preis, Monitoring und lokalem Zugriff — und welcher Hersteller ein Handbuch zur lokalen API veröffentlicht.",
+        "new": "Hoymiles, Deye und APsystems: Balkon-Mikrowechselrichter nach Preis, Monitoring und lokalem Zugriff; welcher Hersteller ein lokales API-Handbuch bietet."
+      },
+      {
+        "field": "de.faqs",
+        "old": "12 FAQ item(s)",
+        "new": "12 FAQ item(s), 10 new or reworded"
+      }
+    ],
+    "reason": "Meta length brought within locale budgets (seoTitle/metaDescription shortened, same meaning) during sibling-contradiction fix",
+    "queries": [
+      "balcony solar microinverter, balcony microinverter"
+    ],
+    "baseline": {
+      "position": 9.01,
+      "impressions": 688,
+      "clicks": 5,
+      "ctr": 0.007267441860465116,
+      "period": "2026-11-27..2026-12-24"
+    },
+    "deployedAt": null
   }
 ]
