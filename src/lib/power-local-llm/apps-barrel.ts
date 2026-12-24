@@ -195,6 +195,7 @@ import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
 import { app as app_guaardvark } from './apps/guaardvark'
 import { app as app_upscayl } from './apps/upscayl'
+import { app as app_unbagrnd } from './apps/unbagrnd'
 import { app as app_alh_pro } from './apps/alh-pro'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_llm_radar } from './apps/llm-radar'
@@ -1051,6 +1052,7 @@ export const localAiApps: ToolRecord[] = [
   app_stability_matrix,
   app_guaardvark,
   app_upscayl,
+  app_unbagrnd,
   app_alh_pro,
   app_phosphene,
   app_llm_radar,

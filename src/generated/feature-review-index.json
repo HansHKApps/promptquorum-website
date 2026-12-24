@@ -2159,6 +2159,11 @@
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
   },
+  "unbagrnd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "unbagrnd-review",
+    "url": "/power-local-llm/unbagrnd-review"
+  },
   "alh-pro": {
     "cluster": "power-local-llm",
     "urlSlug": "alh-pro-review",
