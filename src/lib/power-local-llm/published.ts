@@ -933,6 +933,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'superwhisper-review',
   // Yap review (Overview & Reference, free MIT Mac dictation app, Apple on-device Speech framework) — 2026-12-24
   'yap-dictation-review',
+  // Bloks review (Overview & Reference, free FSL-1.1-MIT desktop app that runs a team of AI agents on the user's computer) — 2026-12-24
+  'bloks-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
   // LocalText2Voice review (Overview & Reference, free MIT Windows app for long-form text-to-speech with local engines and optional cloud APIs) — 2026-12-24

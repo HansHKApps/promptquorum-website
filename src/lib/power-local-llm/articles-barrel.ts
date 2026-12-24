@@ -91,6 +91,7 @@ import { article as a_notely_voice_review } from './articles/notely-voice-review
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_superwhisper_review } from './articles/superwhisper-review'
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
+import { article as a_bloks_review } from './articles/bloks-review'
 import { article as a_vibe_transcribe_review } from './articles/vibe-transcribe-review'
 import { article as a_localtext2voice_review } from './articles/localtext2voice-review'
 import { article as a_dictate_keyboard_review } from './articles/dictate-keyboard-review'
@@ -1060,6 +1061,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voiceink-review': a_voiceink_review,
   'superwhisper-review': a_superwhisper_review,
   'yap-dictation-review': a_yap_dictation_review,
+  'bloks-review': a_bloks_review,
   'vibe-transcribe-review': a_vibe_transcribe_review,
   'localtext2voice-review': a_localtext2voice_review,
   'dictate-keyboard-review': a_dictate_keyboard_review,
