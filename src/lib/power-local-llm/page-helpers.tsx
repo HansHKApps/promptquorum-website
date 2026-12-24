@@ -1142,6 +1142,7 @@ const HUB_THEMES: Array<{
       'tabpilot-review',
       'pagegrok-review',
       'localmcp-review',
+      'keeploop-review',
       'self-hosted-ai-starter-kit-review',
       'local-deep-research-review',
       'open-science-desktop-review',

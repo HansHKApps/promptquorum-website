@@ -41,18 +41,18 @@ export const PROFILE_META: Record<string, ProfileMeta> = {
   'anker-solix-balcony-solar': meta('kit', 'Mutterfirma seit 2020 börsennotiert (Shenzhen)'),
   'ecoflow-balcony-solar': meta('kit', 'Gegründet 2017 in Shenzhen, privat finanziert'),
   'zendure-balcony-solar': meta('kit', 'Lokale HTTP/MQTT-API ohne Internetverbindung'),
-  'yuma-balcony-solar': meta('kit', 'Köln — baut nur die Halterung selbst, Technik von Hoymiles & Co.'),
-  'priwatt-balcony-solar': meta('kit', 'Leipzig — jedes Set mit Wechselrichtern von GoodWe'),
+  'yuma-balcony-solar': meta('kit', 'Köln — Online-Händler für Stecker-Sets, Technik von Dritten'),
+  'priwatt-balcony-solar': meta('kit', 'Leipzig — Sets mit GoodWe-Athena-Speicher gelistet'),
   'kleines-kraftwerk-balcony-solar': meta('kit', 'Achim — gestartet 2022 in einer Garage'),
-  'balkonstrom-balcony-solar': meta('kit', 'Uettingen, Bayern — eigens gefertigte DC-Kabel'),
+  'balkonstrom-balcony-solar': meta('kit', 'Uettingen, Bayern — Kabel laut Shop von deutschem Partner'),
 
   // Microinverter/battery-maker layer — component manufacturers, not packaged-kit sellers.
   'growatt-balcony-solar': meta('inverter', '15 Jahre altes Wechselrichter-Unternehmen (seit 2011)'),
-  'hoymiles-microinverter-balcony-solar': meta('inverter', 'Reiner Mikrowechselrichter-Hersteller, börsennotiert seit 2021'),
-  'deye-microinverter-balcony-solar': meta('inverter', 'Offener lokaler Modbus-TCP-Port (8899) auf dem Logger Stick'),
-  'apsystems-microinverter-balcony-solar': meta('inverter', 'EZ1-Serie mit herstellereigener lokaler API, keine Cloud nötig'),
-  'goodwe-balcony-solar': meta('inverter', 'Verkauft Balkon-Hardware unter der Zweitmarke PVBM'),
-  'enphase-microinverter-balcony-solar': meta('inverter', 'NASDAQ-notiert (ENPH), erst seit kurzem im Balkon-Markt'),
+  'hoymiles-microinverter-balcony-solar': meta('inverter', 'Mikrowechselrichter-Hersteller, börsennotiert seit 2021'),
+  'deye-microinverter-balcony-solar': meta('inverter', 'Lokaler Modbus-TCP-Port (8899) laut Community-Tools, firmwareabhängig'),
+  'apsystems-microinverter-balcony-solar': meta('inverter', 'EZ1-Serie mit lokaler API laut Hersteller'),
+  'goodwe-balcony-solar': meta('inverter', 'Webseite PVBM gehört laut eigener Angabe zur GoodWe-Gruppe'),
+  'enphase-microinverter-balcony-solar': meta('inverter', 'NASDAQ-notiert (ENPH), Balkon-Angebot bisher in kleinem Umfang'),
 
   // Portable-power-station / battery brands — not part of the "kit-reseller layer" grouping above.
   'allpowers-balcony-solar': meta('storage', 'Guangzhou — Powerstationen und Balkonspeicher BS PRO'),
@@ -61,8 +61,8 @@ export const PROFILE_META: Record<string, ProfileMeta> = {
   'renogy-balcony-solar': meta('storage', 'Stecker-Sets in Deutschland und UK, in den USA Inseltechnik'),
 
   // Pure reseller.
-  'green-solar-pluginenergy-balcony-solar': meta('reseller', 'Österreich/Deutschland — reiner Wiederverkauf, keine Eigenfertigung'),
+  'green-solar-pluginenergy-balcony-solar': meta('reseller', 'Österreich/Deutschland — Shop-Händler; Eigenfertigung nicht belegt'),
 
   // Panel makers — doesn't fit the 4 agreed categories, see file header.
-  'meyer-burger-solarwatt-heckert-balcony-solar': meta('module', 'Meyer Burger: Insolvenzverfahren seit 2025'),
+  'meyer-burger-solarwatt-heckert-balcony-solar': meta('module', 'Meyer Burger: deutsche Töchter haben 2025 Insolvenz beantragt'),
 }

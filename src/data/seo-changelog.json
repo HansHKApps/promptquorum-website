@@ -140270,5 +140270,277 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "653e8ed3-1846-4ff5-8b21-7dfa62d922bf",
+    "slug": "balcony-solar/growatt-balcony-solar",
+    "date": "2026-12-23T21:29:40.504Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Growatt: Balcony Solar Company Profile",
+        "new": "Growatt: Where It Is Made, Ownership and Balcony Range"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Growatt Balcony Solar Company Profile",
+        "new": "Where Growatt Is Made: Origin and Company Profile"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for Growatt: history, ownership, and product range in the balcony solar market.",
+        "new": "Where is Growatt made? Profile from Growatt and press reports: Shenzhen headquarters, Huizhou and Haiphong plants, 2026 IPO filing, balcony storage range."
+      },
+      {
+        "field": "de.title",
+        "old": "Growatt: Unternehmensprofil Balkonkraftwerke",
+        "new": "Growatt: Herkunft, Produktion, Eigentümer und Balkonprodukte"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Growatt Balkonkraftwerk: Unternehmensprofil",
+        "new": "Woher kommt Growatt? Herkunft und Unternehmensprofil"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Unternehmensprofil zu Growatt: Gründung 2011, Eigentümerstruktur, Hongkong-Börsenprospekt 2026 und Produktpalette im Markt für Balkonkraftwerke.",
+        "new": "Woher kommt Growatt? Profil nach Angaben von Growatt und Presse: Sitz Shenzhen, Werke in Huizhou und Haiphong, Börsenantrag 2026, Balkonspeicher."
+      },
+      {
+        "field": "fr.title",
+        "old": "Growatt : profil d\\'entreprise solaire balcon",
+        "new": "Growatt : origine, production, actionnariat et gamme balcon"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Growatt : profil entreprise solaire balcon",
+        "new": "D\\'où vient Growatt ? Origine et profil de l\\'entreprise"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil de Growatt : fondation en 2011, actionnariat, prospectus d\\'introduction à Hong Kong en 2026 et gamme de produits pour le solaire de balcon.",
+        "new": "D\\'où vient Growatt ? Profil d\\'après Growatt et la presse : siège à Shenzhen, usines à Huizhou et Haiphong, dépôt boursier 2026, stockage pour balcon."
+      },
+      {
+        "field": "ja.title",
+        "old": "Growatt:バルコニーソーラー企業プロファイル",
+        "new": "Growatt:製造国・本社・所有構造・バルコニー製品"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Growattバルコニーソーラー企業プロファイル",
+        "new": "Growattはどこの国の会社?製造国と企業概要"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Growattの企業プロファイルです。バルコニーソーラー市場における沿革、株主構成、製品ラインナップを紹介します。",
+        "new": "Growattはどこの国のメーカー?公式サイトと報道に基づく概要です。本社は深セン、工場は恵州とハイフォン、2026年に香港IPOを申請、バルコニー用蓄電池の製品群を紹介します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Growatt:阳台光伏企业档案",
+        "new": "Growatt:产地、总部、股权结构与阳台产品线"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Growatt阳台光伏企业档案",
+        "new": "Growatt是哪国公司?产地、总部、工厂与企业概况"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Growatt企业档案:阳台光伏市场中的发展历程、股权结构与产品线介绍。",
+        "new": "Growatt是哪国公司、在哪里生产?本页依据Growatt官网与媒体报道,介绍深圳总部、惠州与海防工厂、2026年港股IPO申请及阳台储能产品线。"
+      },
+      {
+        "field": "es.title",
+        "old": "Growatt: perfil de empresa de solar de balcón",
+        "new": "Growatt: origen, producción, propiedad y gama para balcón"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Growatt: perfil de empresa solar de balcón",
+        "new": "De dónde es Growatt: origen y perfil de la empresa"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de empresa de Growatt: fundación en 2011, propiedad, folleto de salida a bolsa en Hong Kong de 2026 y gama de productos de solar de balcón.",
+        "new": "¿De dónde es Growatt? Perfil según Growatt y la prensa: sede en Shenzhen, fábricas en Huizhou y Haiphong, solicitud de IPO en 2026 y gama para balcón."
+      },
+      {
+        "field": "pt.title",
+        "old": "Growatt: perfil da empresa de energia solar de varanda",
+        "new": "Growatt: origem, produção, acionistas e linha para varanda"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Growatt: perfil da empresa solar de varanda",
+        "new": "De onde é a Growatt? Origem, fábricas e perfil da empresa"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa Growatt: fundação em 2011, estrutura societária, prospecto de IPO em Hong Kong em 2026 e linha de produtos de energia solar de varanda.",
+        "new": "De onde é a Growatt? Perfil segundo a Growatt e a imprensa: sede em Shenzhen, fábricas em Huizhou e Haiphong, pedido de IPO em 2026 e linha para varanda."
+      },
+      {
+        "field": "ar.title",
+        "old": "Growatt: ملف الشركة للطاقة الشمسية للشرفات",
+        "new": "Growatt: بلد المنشأ والتصنيع والملكية ومنتجات الشرفة"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Growatt: ملف شركة الطاقة الشمسية للشرفات",
+        "new": "من أين شركة Growatt؟ بلد المنشأ ونبذة عن الشركة"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف شركة Growatt: التاريخ والملكية ومجموعة المنتجات في سوق الطاقة الشمسية للشرفات.",
+        "new": "من أين شركة Growatt؟ نبذة وفق موقع Growatt والصحافة: المقر في شنتشن، ومصنعا هويتشو وهايفونغ، وطلب الإدراج في هونغ كونغ 2026، وتخزين الشرفات."
+      },
+      {
+        "field": "ko.title",
+        "old": "Growatt: 발코니 태양광 기업 프로필",
+        "new": "Growatt: 제조국, 본사, 소유 구조와 발코니 제품군"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Growatt 발코니 태양광 기업 프로필",
+        "new": "Growatt는 어느 나라 회사인가: 제조국과 기업 개요"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Growatt 기업 프로필입니다. 발코니 태양광 시장에서의 연혁, 소유 구조, 제품 라인업을 소개합니다.",
+        "new": "Growatt는 어느 나라 회사일까요? 공식 사이트와 보도 기준으로 본사 선전, 공장 후이저우와 하이퐁, 2026년 홍콩 IPO 신청, 발코니 저장 제품군을 정리했습니다."
+      }
+    ],
+    "reason": "Origin/factory/ownership refresh: new title, meta and FAQ for where-is-Growatt-made queries",
+    "queries": [
+      "growatt inverter made in which country",
+      "growatt made in which country",
+      "growatt company origin",
+      "where is growatt manufactured",
+      "growatt herkunft",
+      "woher kommt growatt",
+      "growatt hersteller"
+    ],
+    "baseline": {
+      "position": 10.6,
+      "impressions": 225,
+      "clicks": 1,
+      "ctr": 0.0044444444444444444,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "599bf183-c3b9-4f82-9089-6a8b07e52e2b",
+    "slug": "balcony-solar/apsystems-microinverter-balcony-solar",
+    "date": "2026-12-24T05:56:42.882Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "APsystems Balcony Solar Microinverter Profile",
+        "new": "APsystems Profile: Origin, STAR Listing and EZ1 Facts"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for APsystems: history, ownership, and microinverter product range for balcony solar.",
+        "new": "APsystems profile for balcony solar: Jiaxing and Silicon Valley origin statements, STAR Market listing, EZ1 facts and alternatives, read 24 December 2026."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "APsystems Mikrowechselrichter für Balkonkraftwerke",
+        "new": "APsystems Profil: Herkunft, STAR-Börsengang, EZ1"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Unternehmensprofil zu APsystems: Firmengeschichte, Eigentümerstruktur und die Mikrowechselrichter-Produktpalette für Balkonkraftwerke.",
+        "new": "APsystems-Profil für Balkonkraftwerke: Herkunft Jiaxing und Silicon Valley, STAR-Börsengang, EZ1-Fakten und Alternativen, gelesen am 24. Dezember 2026."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "APsystems : profil du fabricant de micro-onduleurs",
+        "new": "APsystems : profil, origine, cotation STAR et EZ1"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil d'entreprise d'APsystems : historique, structure de propriété et gamme complète de micro-onduleurs pour le solaire de balcon.",
+        "new": "Profil d'APsystems pour le solaire de balcon : origines Jiaxing et Silicon Valley, cotation STAR Market, EZ1 et alternatives, lu le 24 décembre 2026."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "APsystemsのマイクロインバーター企業プロフィール",
+        "new": "APsystems企業情報:起源・上場・EZ1の事実"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "APsystemsの企業プロフィールです。バルコニーソーラー向けマイクロインバーターの沿革、株主構成、製品ラインアップを解説します。",
+        "new": "APsystemsの企業プロフィールです。嘉興とシリコンバレーの起源の記述、STAR市場上場、EZ1の事実と代替品を、2026年12月24日に読み取った同社ページに基づいて紹介します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "APsystems公司简介：阳台光伏微型逆变器制造商",
+        "new": "APsystems简介：起源、STAR上市与EZ1要点"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "APsystems公司简介：介绍其发展历史、股权结构，以及面向阳台光伏系统的微型逆变器产品线，帮助读者全面了解这家企业。",
+        "new": "APsystems阳台光伏公司简介：嘉兴与硅谷两种起源说法、科创板上市、EZ1要点与替代品，依据2026年12月24日读取的该公司页面整理。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Perfil de APsystems: microinversores solares de balcón",
+        "new": "Perfil de APsystems: origen, cotización STAR y EZ1"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de la empresa APsystems: historia, estructura de propiedad y gama completa de microinversores para energía solar de balcón.",
+        "new": "Perfil de APsystems para solar de balcón: orígenes Jiaxing y Silicon Valley, cotización STAR, datos del EZ1 y alternativas, según páginas leídas en 2026."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Perfil da APsystems: microinversores solares de varanda",
+        "new": "Perfil da APsystems: origem, listagem STAR e EZ1"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa APsystems: histórico, estrutura societária e linha de microinversores para energia solar de varanda.",
+        "new": "Perfil da APsystems para solar de varanda: origens Jiaxing e Vale do Silício, listagem STAR, dados do EZ1 e alternativas, segundo páginas lidas em 2026."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "نبذة عن APsystems: عاكسات الطاقة الشمسية للشرفة",
+        "new": "نبذة عن APsystems: المنشأ والإدراج وحقائق EZ1"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "نبذة عن شركة APsystems: التاريخ والملكية ومجموعة منتجات العاكسات الصغيرة للطاقة الشمسية على الشرفة.",
+        "new": "نبذة عن APsystems للطاقة الشمسية على الشرفة: روايتا جياشينغ ووادي السيليكون، والإدراج في STAR Market، وحقائق EZ1 والبدائل، قُرئت في 24 ديسمبر 2026."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "APsystems 마이크로인버터 기업 프로필",
+        "new": "APsystems 기업 프로필: 설립 기록과 EZ1 요점"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "APsystems의 기업 프로필입니다. 발코니 태양광 발전용 마이크로인버터의 연혁, 소유 구조, 제품 라인업을 소개합니다.",
+        "new": "APsystems 발코니 태양광 기업 프로필: 자싱과 실리콘밸리 두 설립 기록, STAR 상장, EZ1 요점과 대안을 2026년 12월 24일에 읽은 회사 페이지로 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: both origin statements, EZ1 US/EMEA facts, local API caveats, attributed rankings, FAQ on alternatives and good brand; meta rewritten to match alternatives query",
+    "queries": [
+      "apsystems emea alternatives",
+      "is apsystems a good microinverter brand",
+      "apsystems balcony solar",
+      "ap systems"
+    ],
+    "baseline": {
+      "position": 6.6,
+      "impressions": 192,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
