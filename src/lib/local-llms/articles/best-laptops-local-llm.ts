@@ -35,7 +35,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       theme: 'Hardware Setups',
       next_refresh_due: '2027-06-13',
       title: 'Best Laptops for Running Local LLMs (2026)',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       seoTitle: 'Best Laptop for Local LLMs 2026: MacBook M5 Pro vs RTX 5080 Compared',
       intro: '**For local LLMs in 2026, our top laptop pick is the MacBook Pro M5 Pro ($2,499): quiet, 24 GB unified memory, and 45–60 tok/s on 14B models at Q4.** On the Windows side, the RTX 5080 laptop (~$2,990, 16 GB GDDR7) runs 7B–14B models at 60–80 tok/s but gets loud and hot under sustained load. Budget pick: the RTX 5070 laptop (~$1,600, 8 GB VRAM version) for 7B models only. The newer RTX 50-series laptops are faster than 2023-era RTX 4070 machines.',
       metaDescription: 'MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at 45–60 tok/s and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600).',
@@ -61,6 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: 'TLDR', anchor: '#key-takeaways' },
+        { label: 'Quick Picks', anchor: '#quick-picks' },
         { label: 'What GPU Do You Need in a Laptop?', anchor: '#gpu-specs' },
         { label: 'Best Laptops for Local LLMs (2026)', anchor: '#best-models' },
         { label: 'Other Options: M6, RTX 5090, Ryzen AI Max+, RTX Spark', anchor: '#other-options' },
@@ -88,6 +89,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RTX 4070 laptops (2023, 8 GB VRAM): still usable for 7B models at Q4, but slower than the RTX 5080.',
             'Heat: Windows gaming laptops can lose speed during long inference sessions compared with desktop cards.',
             'Battery: MacBook M5 Pro runs LLM inference for 3–4 hours on battery; Windows laptops 1–2 hours under GPU load.',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: 'Best Laptops for Running Local AI Models: Quick Picks',
+          columns: ['Pick', 'Laptop', 'Memory', 'Runs', 'Price'],
+          rows: [
+            { 'Pick': 'Best overall, quiet', 'Laptop': 'MacBook Pro M5 Pro', 'Memory': '24 GB unified', 'Runs': 'Qwen3 14B, 45–60 tok/s', 'Price': '$2,499' },
+            { 'Pick': 'Best Windows', 'Laptop': 'RTX 5080 laptop', 'Memory': '16 GB VRAM', 'Runs': '7B models, ~70 tok/s', 'Price': '~$2,990' },
+            { 'Pick': 'Mid-range Windows', 'Laptop': 'RTX 5070 Ti laptop', 'Memory': '12 GB VRAM', 'Runs': '7B–13B models, ~50 tok/s', 'Price': '~$1,999' },
+            { 'Pick': 'Budget', 'Laptop': 'RTX 5070 laptop', 'Memory': '8 GB VRAM', 'Runs': '7B models only', 'Price': '~$1,600' },
           ],
         },
         'gpu-specs': {
@@ -265,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       designSkin: 'hub',
       theme: 'Hardware Setups',
       next_refresh_due: '2027-06-13',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       title: 'Mejores Laptops para LLMs Locales (2026)',
       seoTitle: 'Mejores laptops para LLMs locales 2026: MacBook M5 Pro vs RTX 5080',
       intro: '**La MacBook Pro M5 Pro ($2,499) es, a nuestro juicio, la mejor laptop para LLMs locales en 2026: silenciosa en uso normal, con 24 GB de memoria unificada y 45–60 tok/s en modelos de 14B en Q4.** Del lado de Windows, la laptop con RTX 5080 (~$2,990, 16 GB GDDR7) ejecuta modelos de 7B–14B a 60–80 tok/s, pero hace ruido y se calienta bajo carga sostenida. Opción económica: la laptop RTX 5070 (~$1,600, versión de 8 GB) para modelos de 7B. Las laptops RTX serie 50 son más rápidas que las RTX 4070 de 2023. Los precios son de EE. UU. y pueden variar según tu país.',
@@ -292,6 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: 'Puntos clave', anchor: '#key-takeaways' },
+        { label: 'Selección rápida', anchor: '#quick-picks' },
         { label: '¿Qué GPU necesitas en una laptop?', anchor: '#gpu-specs' },
         { label: 'Mejores laptops para LLMs locales (2026)', anchor: '#best-models' },
         { label: 'Otras opciones: M6, RTX 5090, Ryzen AI Max+, RTX Spark', anchor: '#other-options' },
@@ -319,6 +332,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Laptops RTX 4070 (2023, 8 GB de VRAM): todavía sirven para modelos de 7B en Q4, pero son más lentas que la RTX 5080.',
             'Calor: las laptops gaming Windows pueden perder velocidad en sesiones largas frente a las tarjetas de escritorio.',
             'Batería: la MacBook M5 Pro ejecuta inferencia LLM durante 3–4 horas con batería; las laptops Windows, 1–2 horas bajo carga de GPU.',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: 'Mejores laptops para ejecutar modelos de IA local: selección rápida',
+          columns: ['Elección', 'Laptop', 'Memoria', 'Ejecuta', 'Precio'],
+          rows: [
+            { 'Elección': 'Mejor opción general, silenciosa', 'Laptop': 'MacBook Pro M5 Pro', 'Memoria': '24 GB de memoria unificada', 'Ejecuta': 'Qwen3 14B, 45–60 tok/s', 'Precio': '$2,499' },
+            { 'Elección': 'Mejor Windows', 'Laptop': 'Laptop RTX 5080', 'Memoria': '16 GB de VRAM', 'Ejecuta': 'Modelos de 7B, ~70 tok/s', 'Precio': '~$2,990' },
+            { 'Elección': 'Windows gama media', 'Laptop': 'Laptop RTX 5070 Ti', 'Memoria': '12 GB de VRAM', 'Ejecuta': 'Modelos de 7B–13B, ~50 tok/s', 'Precio': '~$1,999' },
+            { 'Elección': 'Económica', 'Laptop': 'Laptop RTX 5070', 'Memoria': '8 GB de VRAM', 'Ejecuta': 'Solo modelos de 7B', 'Precio': '~$1,600' },
           ],
         },
         'gpu-specs': {
@@ -495,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       freshness_tier: 'semi_annual',
       next_refresh_due: '2027-06-13',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       designSkin: 'hub',
       theme: 'Hardware Setups',
       title: 'أفضل أجهزة اللابتوب الهادئة لنماذج ⁨LLM⁩ المحلية ⁨2026⁩',
@@ -524,6 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
+        { label: 'اختيارات سريعة', anchor: '#quick-picks' },
         { label: 'ما GPU التي تحتاجها في اللابتوب؟', anchor: '#gpu-specs' },
         { label: 'أفضل أجهزة لابتوب لنماذج LLM المحلية (2026)', anchor: '#best-models' },
         { label: 'خيارات أخرى: M6 وRTX 5090 وRyzen AI Max+ وRTX Spark', anchor: '#other-options' },
@@ -551,6 +576,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'أجهزة RTX 4070 (2023، ‏8 GB VRAM): لا تزال تصلح لنماذج 7B بتكميم Q4 لكنها أبطأ من RTX 5080.',
             'الحرارة: قد تفقد أجهزة ألعاب Windows المحمولة سرعتها في الجلسات الطويلة مقارنةً ببطاقات سطح المكتب.',
             'البطارية: يشغّل MacBook M5 Pro استدلال LLM لمدة 3–4 ساعات على البطارية؛ وأجهزة لابتوب Windows 1–2 ساعة تحت حمل GPU.',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: 'أفضل أجهزة اللابتوب لتشغيل نماذج الذكاء الاصطناعي المحلية: اختيارات سريعة',
+          columns: ['الاختيار', 'اللابتوب', 'الذاكرة', 'يشغّل', 'السعر'],
+          rows: [
+            { 'الاختيار': 'الأفضل إجمالًا وهادئ', 'اللابتوب': 'MacBook Pro M5 Pro', 'الذاكرة': '24 GB ذاكرة موحدة', 'يشغّل': 'Qwen3 14B، 45–60 tok/s', 'السعر': '$2,499' },
+            { 'الاختيار': 'أفضل خيار Windows', 'اللابتوب': 'لابتوب RTX 5080', 'الذاكرة': '16 GB VRAM', 'يشغّل': 'نماذج 7B، ~70 tok/s', 'السعر': '~$2,990' },
+            { 'الاختيار': 'Windows متوسط الفئة', 'اللابتوب': 'لابتوب RTX 5070 Ti', 'الذاكرة': '12 GB VRAM', 'يشغّل': 'نماذج 7B–13B، ~50 tok/s', 'السعر': '~$1,999' },
+            { 'الاختيار': 'الخيار الاقتصادي', 'اللابتوب': 'لابتوب RTX 5070', 'الذاكرة': '8 GB VRAM', 'يشغّل': 'نماذج 7B فقط', 'السعر': '~$1,600' },
           ],
         },
         'gpu-specs': {
@@ -728,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       freshness_tier: 'semi_annual',
       next_refresh_due: '2027-06-13',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       designSkin: 'hub',
       theme: 'Hardware Setups',
       title: 'Melhores Notebooks Silenciosos para LLMs Locais (2026)',
@@ -757,6 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: 'Pontos principais', anchor: '#key-takeaways' },
+        { label: 'Seleção rápida', anchor: '#quick-picks' },
         { label: 'Qual GPU você precisa em um notebook?', anchor: '#gpu-specs' },
         { label: 'Melhores notebooks para LLMs locais (2026)', anchor: '#best-models' },
         { label: 'Outras opções: M6, RTX 5090, Ryzen AI Max+, RTX Spark', anchor: '#other-options' },
@@ -784,6 +821,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Notebooks RTX 4070 (2023, 8 GB de VRAM): ainda servem para modelos 7B em Q4, mas são mais lentos que a RTX 5080.',
             'Calor: notebooks gamer Windows podem perder velocidade em sessões longas em comparação com placas de desktop.',
             'Bateria: o MacBook M5 Pro roda inferência de LLM por 3–4 horas na bateria; notebooks Windows duram 1–2 horas sob carga de GPU.',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: 'Melhores notebooks para executar modelos de IA local: seleção rápida',
+          columns: ['Escolha', 'Notebook', 'Memória', 'Executa', 'Preço'],
+          rows: [
+            { 'Escolha': 'Melhor geral, silencioso', 'Notebook': 'MacBook Pro M5 Pro', 'Memória': '24 GB de memória unificada', 'Executa': 'Qwen3 14B, 45–60 tok/s', 'Preço': 'US$ 2,499' },
+            { 'Escolha': 'Melhor Windows', 'Notebook': 'Notebook RTX 5080', 'Memória': '16 GB de VRAM', 'Executa': 'Modelos 7B, ~70 tok/s', 'Preço': '~US$ 2,990' },
+            { 'Escolha': 'Windows intermediário', 'Notebook': 'Notebook RTX 5070 Ti', 'Memória': '12 GB de VRAM', 'Executa': 'Modelos 7B–13B, ~50 tok/s', 'Preço': '~US$ 1,999' },
+            { 'Escolha': 'Mais barato', 'Notebook': 'Notebook RTX 5070', 'Memória': '8 GB de VRAM', 'Executa': 'Só modelos 7B', 'Preço': '~US$ 1,600' },
           ],
         },
         'gpu-specs': {
@@ -960,7 +1008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       freshness_tier: 'semi_annual',
       next_refresh_due: '2027-06-13',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       designSkin: 'hub',
       theme: 'Hardware Setups',
       title: 'Beste leise Laptops für lokale LLMs (2026)',
@@ -989,6 +1037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: 'Zusammenfassung', anchor: '#key-takeaways' },
+        { label: 'Schnellauswahl', anchor: '#quick-picks' },
         { label: 'Welche GPU benötigen Sie in einem Laptop?', anchor: '#gpu-specs' },
         { label: 'Beste Laptops für lokale LLMs (2026)', anchor: '#best-models' },
         { label: 'Weitere Optionen: M6, RTX 5090, Ryzen AI Max+, RTX Spark', anchor: '#other-options' },
@@ -1016,6 +1065,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RTX-4070-Laptops (2023, 8 GB VRAM): für 7B-Modelle in Q4 noch nutzbar, aber langsamer als der RTX 5080.',
             'Hitze: Windows-Gaming-Laptops können bei langer Inferenz gegenüber Desktop-Karten an Tempo verlieren.',
             'Akku: MacBook M5 Pro führt LLM-Inferenz 3–4 Stunden im Akkubetrieb aus; Windows-Laptops 1–2 Stunden unter GPU-Last.',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: 'Beste Laptops zum Ausführen lokaler KI-Modelle: Schnellauswahl',
+          columns: ['Auswahl', 'Laptop', 'Speicher', 'Läuft', 'Preis'],
+          rows: [
+            { 'Auswahl': 'Beste Wahl insgesamt, leise', 'Laptop': 'MacBook Pro M5 Pro', 'Speicher': '24 GB Unified Memory', 'Läuft': 'Qwen3 14B, 45–60 tok/s', 'Preis': '$2.499' },
+            { 'Auswahl': 'Beste Windows-Wahl', 'Laptop': 'RTX 5080 Laptop', 'Speicher': '16 GB VRAM', 'Läuft': '7B-Modelle, ~70 tok/s', 'Preis': '~$2.990' },
+            { 'Auswahl': 'Windows-Mittelklasse', 'Laptop': 'RTX 5070 Ti Laptop', 'Speicher': '12 GB VRAM', 'Läuft': '7B–13B-Modelle, ~50 tok/s', 'Preis': '~$1.999' },
+            { 'Auswahl': 'Günstig', 'Laptop': 'RTX 5070 Laptop', 'Speicher': '8 GB VRAM', 'Läuft': 'Nur 7B-Modelle', 'Preis': '~$1.600' },
           ],
         },
         'gpu-specs': {
@@ -1192,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       freshness_tier: 'semi_annual',
       next_refresh_due: '2027-06-13',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       designSkin: 'hub',
       theme: 'Hardware Setups',
       title: 'Meilleurs Ordinateurs Portables Silencieux pour LLM Locaux (2026)',
@@ -1221,6 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: 'Résumé', anchor: '#key-takeaways' },
+        { label: 'Sélection rapide', anchor: '#quick-picks' },
         { label: 'Quel GPU Avez-Vous Besoin dans un Ordinateur Portable?', anchor: '#gpu-specs' },
         { label: 'Meilleurs Ordinateurs Portables pour LLM Locaux (2026)', anchor: '#best-models' },
         { label: 'Autres options : M6, RTX 5090, Ryzen AI Max+, RTX Spark', anchor: '#other-options' },
@@ -1248,6 +1309,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Portables RTX 4070 (2023, 8 Go de VRAM) : encore utilisables pour les modèles 7B en Q4, mais plus lents que le RTX 5080.',
             'Chaleur : les portables gaming Windows peuvent ralentir pendant de longues sessions par rapport aux cartes de bureau.',
             'Autonomie : le MacBook M5 Pro exécute l\'inférence LLM pendant 3–4 heures sur batterie ; les ordinateurs portables Windows 1–2 heures sous charge GPU.',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: 'Meilleurs ordinateurs portables pour faire tourner des modèles d\'IA locaux : sélection rapide',
+          columns: ['Choix', 'Ordinateur', 'Mémoire', 'Exécute', 'Prix'],
+          rows: [
+            { 'Choix': 'Meilleur choix global, silencieux', 'Ordinateur': 'MacBook Pro M5 Pro', 'Mémoire': '24 GB de mémoire unifiée', 'Exécute': 'Qwen3 14B, 45–60 tok/s', 'Prix': '$2 499' },
+            { 'Choix': 'Meilleur Windows', 'Ordinateur': 'Portable RTX 5080', 'Mémoire': '16 GB VRAM', 'Exécute': 'Modèles 7B, ~70 tok/s', 'Prix': '~$2 990' },
+            { 'Choix': 'Windows milieu de gamme', 'Ordinateur': 'Portable RTX 5070 Ti', 'Mémoire': '12 GB VRAM', 'Exécute': 'Modèles 7B–13B, ~50 tok/s', 'Prix': '~$1 999' },
+            { 'Choix': 'Petit budget', 'Ordinateur': 'Portable RTX 5070', 'Mémoire': '8 GB VRAM', 'Exécute': 'Modèles 7B uniquement', 'Prix': '~$1 600' },
           ],
         },
         'gpu-specs': {
@@ -1424,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       freshness_tier: 'semi_annual',
       next_refresh_due: '2027-06-13',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       designSkin: 'hub',
       theme: 'Hardware Setups',
       title: 'ローカルLLM向け静音ベストノートパソコン(2026年)',
@@ -1453,6 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: 'まとめ', anchor: '#key-takeaways' },
+        { label: 'クイックピック', anchor: '#quick-picks' },
         { label: 'ノートパソコンに必要なGPUは?', anchor: '#gpu-specs' },
         { label: 'ローカルLLM向けベストノートパソコン(2026年)', anchor: '#best-models' },
         { label: 'その他の選択肢: M6、RTX 5090、Ryzen AI Max+、RTX Spark', anchor: '#other-options' },
@@ -1480,6 +1553,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RTX 4070ノート(2023年、VRAM 8 GB): Q4の7Bモデルにはまだ使えますが、RTX 5080より低速です。',
             '発熱: Windowsゲーミングノートは長時間の推論で、デスクトップ用カードより速度が落ちることがあります。',
             'バッテリー: MacBook M5 Proはバッテリー駆動でLLM推論3～4時間。WindowsノートはGPU負荷下で1～2時間。',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: 'ローカルAIモデルを動かすのに最適なノートパソコン：クイックピック',
+          columns: ['選び方', 'ノートPC', 'メモリ', '動作目安', '価格'],
+          rows: [
+            { '選び方': '総合最良・静音', 'ノートPC': 'MacBook Pro M5 Pro', 'メモリ': '24 GB統合メモリ', '動作目安': 'Qwen3 14B、45～60 tok/s', '価格': '$2,499' },
+            { '選び方': 'Windows最適解', 'ノートPC': 'RTX 5080ノート', 'メモリ': '16 GB VRAM', '動作目安': '7Bモデル、～70 tok/s', '価格': '～$2,990' },
+            { '選び方': 'Windowsミドルレンジ', 'ノートPC': 'RTX 5070 Tiノート', 'メモリ': '12 GB VRAM', '動作目安': '7B～13Bモデル、～50 tok/s', '価格': '～$1,999' },
+            { '選び方': '低予算', 'ノートPC': 'RTX 5070ノート', 'メモリ': '8 GB VRAM', '動作目安': '7Bモデルのみ', '価格': '～$1,600' },
           ],
         },
         'gpu-specs': {
@@ -1656,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ],
       freshness_tier: 'semi_annual',
       next_refresh_due: '2027-06-13',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-24',
       designSkin: 'hub',
       theme: 'Hardware Setups',
       title: '本地LLM最佳静音笔记本电脑(2026年)',
@@ -1685,6 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       toc: [
         { label: '总结', anchor: '#key-takeaways' },
+        { label: '快速推荐', anchor: '#quick-picks' },
         { label: '笔记本电脑需要什么GPU?', anchor: '#gpu-specs' },
         { label: '本地LLM最佳笔记本电脑(2026年)', anchor: '#best-models' },
         { label: '其他选择: M6、RTX 5090、Ryzen AI Max+、RTX Spark', anchor: '#other-options' },
@@ -1712,6 +1797,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'RTX 4070笔记本(2023，8 GB VRAM): 仍可用于Q4的7B模型，但比RTX 5080慢。',
             '发热: 长时间推理时，Windows游戏笔记本可能比台式机显卡慢。',
             '电池: MacBook M5 Pro可用电池运行LLM推理3–4小时；Windows笔记本在GPU负荷下仅1–2小时。',
+          ],
+        },
+        quickPicks: {
+          id: 'quick-picks',
+          title: '运行本地AI模型的最佳笔记本电脑：快速推荐',
+          columns: ['推荐', '笔记本', '内存', '可运行', '价格'],
+          rows: [
+            { '推荐': '综合最佳，静音', '笔记本': 'MacBook Pro M5 Pro', '内存': '24 GB统一内存', '可运行': 'Qwen3 14B，45–60 tok/s', '价格': '$2,499' },
+            { '推荐': '最佳Windows', '笔记本': 'RTX 5080笔记本', '内存': '16 GB VRAM', '可运行': '7B模型，~70 tok/s', '价格': '~$2,990' },
+            { '推荐': 'Windows中端', '笔记本': 'RTX 5070 Ti笔记本', '内存': '12 GB VRAM', '可运行': '7B–13B模型，~50 tok/s', '价格': '~$1,999' },
+            { '推荐': '预算之选', '笔记本': 'RTX 5070笔记本', '内存': '8 GB VRAM', '可运行': '仅限7B模型', '价格': '~$1,600' },
           ],
         },
         'gpu-specs': {
@@ -1888,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
   freshness_tier: 'semi_annual',
   next_refresh_due: '2027-06-13',
-  dateModified: '2026-12-13',
+  dateModified: '2026-12-24',
   designSkin: 'hub',
   theme: '하드웨어 설정',
   title: '로컬 LLM을 위한 최고의 저소음 노트북 (2026년)',
@@ -1917,6 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   toc: [
     { label: '요약', anchor: '#key-takeaways' },
+    { label: '빠른 추천', anchor: '#quick-picks' },
     { label: '노트북에 필요한 GPU는?', anchor: '#gpu-specs' },
     { label: '로컬 LLM 최고 노트북 (2026년)', anchor: '#best-models' },
     { label: '기타 선택지: M6, RTX 5090, Ryzen AI Max+, RTX Spark', anchor: '#other-options' },
@@ -1944,6 +2041,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'RTX 4070 노트북 (2023, VRAM 8 GB): Q4의 7B 모델에는 아직 쓸 수 있지만 RTX 5080보다 느립니다.',
         '발열: Windows 게이밍 노트북은 긴 추론 작업에서 데스크톱 카드보다 느려질 수 있습니다.',
         '배터리: MacBook M5 Pro는 배터리로 LLM 추론을 3~4시간 실행. Windows 노트북은 GPU 부하 시 1~2시간.',
+      ],
+    },
+    quickPicks: {
+      id: 'quick-picks',
+      title: '로컬 AI 모델 실행에 가장 좋은 노트북: 빠른 추천',
+      columns: ['추천', '노트북', '메모리', '실행 가능', '가격'],
+      rows: [
+        { '추천': '종합 최고, 저소음', '노트북': 'MacBook Pro M5 Pro', '메모리': '24 GB 통합 메모리', '실행 가능': 'Qwen3 14B, 45~60 tok/s', '가격': '$2,499' },
+        { '추천': '최고의 Windows', '노트북': 'RTX 5080 노트북', '메모리': '16 GB VRAM', '실행 가능': '7B 모델, ~70 tok/s', '가격': '~$2,990' },
+        { '추천': 'Windows 중급형', '노트북': 'RTX 5070 Ti 노트북', '메모리': '12 GB VRAM', '실행 가능': '7B~13B 모델, ~50 tok/s', '가격': '~$1,999' },
+        { '추천': '예산형', '노트북': 'RTX 5070 노트북', '메모리': '8 GB VRAM', '실행 가능': '7B 모델 전용', '가격': '~$1,600' },
       ],
     },
     'gpu-specs': {
