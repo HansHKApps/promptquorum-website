@@ -60022,6 +60022,87 @@
   },
   {
     "lang": "en",
+    "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+    "excerpt": "Tero Subtitler is a free subtitle editor for Windows, Mac and Linux with optional Whisper audio-to-text. Features, data flow, limits. Sources checked.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Tero Subtitler im Test: Kostenloser Untertiteleditor mit Whisper",
+    "excerpt": "Tero Subtitler ist ein kostenloser Untertiteleditor für Windows, Mac und Linux mit optionaler Whisper-Texterkennung. Funktionen, Datenfluss, Grenzen.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/de/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Tero Subtitler : éditeur de sous-titres gratuit avec Whisper",
+    "excerpt": "Tero Subtitler est un éditeur de sous-titres gratuit pour Windows, Mac et Linux, avec audio vers texte Whisper facultatif. Fonctions, données, limites.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/fr/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Tero Subtitlerレビュー：Whisper搭載の無料字幕エディタ",
+    "excerpt": "Tero SubtitlerはWindows・Mac・Linux向けの無料字幕エディタで、Whisperによる音声のテキスト化を任意で使えます。機能とデータの流れ、限界、情報源を確認済み。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ja/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Tero Subtitler 评测：内置 Whisper 的免费字幕编辑器",
+    "excerpt": "Tero Subtitler 是适用于 Windows、Mac 和 Linux 的免费字幕编辑器，可选用 Whisper 语音转文字。功能、数据流向与限制，来源已核对。",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/zh/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Tero Subtitler: editor de subtítulos gratuito con Whisper",
+    "excerpt": "Tero Subtitler es un editor de subtítulos gratuito para Windows, Mac y Linux con audio a texto Whisper opcional. Funciones, datos y límites.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/es/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Tero Subtitler: editor de legendas gratuito com Whisper",
+    "excerpt": "O Tero Subtitler é um editor de legendas gratuito para Windows, Mac e Linux com áudio para texto Whisper opcional. Recursos, dados e limites.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/pt/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Tero Subtitler: محرّر ترجمات مجاني مع Whisper",
+    "excerpt": "Tero Subtitler محرّر ترجمات مجاني لويندوز وماك ولينكس مع تحويل صوت إلى نص بـ Whisper اختياريًا. الميزات ومسار البيانات والحدود، والمصادر مراجَعة.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ar/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Tero Subtitler 리뷰: Whisper를 쓰는 무료 자막 편집기",
+    "excerpt": "Tero Subtitler는 Windows·Mac·Linux용 무료 자막 편집기로 Whisper 음성-텍스트를 선택해 쓸 수 있습니다. 기능과 데이터 흐름, 한계. 출처를 확인했습니다.",
+    "publishDate": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "url": "/ko/power-local-llm/tero-subtitler-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Home Assistant Assist Review: Local Voice Control and LLM Agents",
     "excerpt": "Home Assistant Assist review: the built-in voice assistant runs locally with Whisper and Piper and can use Ollama LLM agents. Based on the docs, untested.",
     "publishDate": "2026-10-24",

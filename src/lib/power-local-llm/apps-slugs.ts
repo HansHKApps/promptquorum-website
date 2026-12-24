@@ -382,6 +382,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'linkwarden':                              'linkwarden',
   'tolaria':                                 'tolaria',
   'subtitle-edit':                           'subtitle-edit',
+  'tero-subtitler':                          'tero-subtitler',
   'home-assistant-assist':                   'home-assistant-assist',
   'home-generative-agent':                   'home-generative-agent',
   'ente-photos':                             'ente-photos',

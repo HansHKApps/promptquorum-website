@@ -446,6 +446,7 @@ import { app as app_searxng } from './apps/searxng'
 import { app as app_linkwarden } from './apps/linkwarden'
 import { app as app_tolaria } from './apps/tolaria'
 import { app as app_subtitle_edit } from './apps/subtitle-edit'
+import { app as app_tero_subtitler } from './apps/tero-subtitler'
 import { app as app_home_assistant_assist } from './apps/home-assistant-assist'
 import { app as app_home_generative_agent } from './apps/home-generative-agent'
 import { app as app_ente_photos } from './apps/ente-photos'
@@ -872,6 +873,7 @@ export const localAiApps: ToolRecord[] = [
   app_linkwarden,
   app_tolaria,
   app_subtitle_edit,
+  app_tero_subtitler,
   app_home_assistant_assist,
   app_home_generative_agent,
   app_ente_photos,

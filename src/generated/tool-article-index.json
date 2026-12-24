@@ -5468,6 +5468,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
@@ -5530,17 +5538,9 @@
         "url": "/power-local-llm/faster-whisper-review",
         "dateModified": "2026-12-12",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-whisper-stt-comparison",
-        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
-        "url": "/power-local-llm/local-whisper-stt-comparison",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 44,
+    "totalCount": 45,
     "capped": true
   },
   "faster-whisper": {
@@ -5551,6 +5551,14 @@
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -5616,17 +5624,9 @@
         "url": "/power-local-llm/pyvideotrans-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "smartsub-review",
-        "title": "SmartSub Review: Subtitles, Translation and Dubbing",
-        "url": "/power-local-llm/smartsub-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Voz": {
@@ -5657,9 +5657,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -11246,14 +11246,6 @@
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
         "cluster": "local-llms",
         "slug": "chatbox-review",
         "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
@@ -11292,9 +11284,17 @@
         "url": "/power-local-llm/subwave-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "superwhisper-review",
+        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
+        "url": "/power-local-llm/superwhisper-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 54,
     "capped": true
   },
   "FluidVoice": {
@@ -13359,6 +13359,28 @@
       }
     ],
     "totalCount": 4,
+    "capped": false
+  },
+  "Tero Subtitler": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Home Assistant Assist": {
@@ -15593,9 +15615,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -18735,20 +18757,6 @@
       }
     ],
     "totalCount": 10,
-    "capped": false
-  },
-  "SpeakoFlow": {
-    "articles": [
-      {
-        "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
-      }
-    ],
-    "totalCount": 1,
     "capped": false
   },
   "FUTO Voice Input": {
