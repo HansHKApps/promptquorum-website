@@ -95,6 +95,7 @@ import { article as a_superwhisper_review } from './articles/superwhisper-review
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
 import { article as a_bloks_review } from './articles/bloks-review'
 import { article as a_vibe_transcribe_review } from './articles/vibe-transcribe-review'
+import { article as a_open_wispr_review } from './articles/open-wispr-review'
 import { article as a_localtext2voice_review } from './articles/localtext2voice-review'
 import { article as a_dictate_keyboard_review } from './articles/dictate-keyboard-review'
 import { article as a_speakoflow_review } from './articles/speakoflow-review'
@@ -1070,6 +1071,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'yap-dictation-review': a_yap_dictation_review,
   'bloks-review': a_bloks_review,
   'vibe-transcribe-review': a_vibe_transcribe_review,
+  'open-wispr-review': a_open_wispr_review,
   'localtext2voice-review': a_localtext2voice_review,
   'dictate-keyboard-review': a_dictate_keyboard_review,
   'speakoflow-review': a_speakoflow_review,

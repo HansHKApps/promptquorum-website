@@ -252,6 +252,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'yap-dictation': 'yap-dictation',
   'bloks': 'bloks',
   'vibe-transcribe': 'vibe-transcribe',
+  'open-wispr': 'open-wispr',
   'dictate-keyboard': 'dictate-keyboard',
   'speakoflow': 'speakoflow',
   'futo-voice-input': 'futo-voice-input',

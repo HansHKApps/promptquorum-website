@@ -5491,6 +5491,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tero-subtitler-review",
         "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
         "url": "/power-local-llm/tero-subtitler-review",
@@ -5552,17 +5560,9 @@
         "url": "/power-local-llm/build-local-voice-assistant-2026",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "faster-whisper-review",
-        "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
-        "url": "/power-local-llm/faster-whisper-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 45,
+    "totalCount": 46,
     "capped": true
   },
   "faster-whisper": {
@@ -5719,22 +5719,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "openscribe-review",
-        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
-        "url": "/power-local-llm/openscribe-review",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 287,
+    "totalCount": 288,
     "capped": true
   },
   "Piper TTS": {
@@ -18907,6 +18907,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "open-wispr": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "LocalText2Voice": {
