@@ -1339,6 +1339,11 @@
     "urlSlug": "subtitle-edit-review",
     "url": "/power-local-llm/subtitle-edit-review"
   },
+  "tero-subtitler": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tero-subtitler-review",
+    "url": "/power-local-llm/tero-subtitler-review"
+  },
   "home-assistant-assist": {
     "cluster": "power-local-llm",
     "urlSlug": "home-assistant-assist-review",

@@ -772,6 +772,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'linkwarden-review':                        'linkwarden-review',
   'tolaria-review':                           'tolaria-review',
   'subtitle-edit-review':                     'subtitle-edit-review',
+  'tero-subtitler-review':                    'tero-subtitler-review',
   'home-assistant-assist-review':             'home-assistant-assist-review',
   'home-generative-agent-review':             'home-generative-agent-review',
   'ente-photos-review':                       'ente-photos-review',
