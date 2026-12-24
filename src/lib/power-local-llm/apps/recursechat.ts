@@ -28,7 +28,7 @@ export const app: ToolRecord = {
   stars: null, // no public repository
   addedDate: '2026-12-24',
   status: 'listed',
-  uses: ['chat', 'rag'],
+  uses: ['chat', 'docs'],
   url: 'recurse.chat',
   storeLinks: {
     web: 'https://recurse.chat',
