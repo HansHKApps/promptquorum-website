@@ -4,9 +4,11 @@ import { authorPerson } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
+    originalSource: "https://vast.ai",
+    nugget: {"angle":"hosts can technically access files","fact":"The instance management docs say hosts can technically access files on their machines and advise verified datacenters and encryption for sensitive data.","sourceUrl":"https://docs.vast.ai/documentation/instances/managing-instances","readDate":"2026-12-24"},
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -17,13 +19,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     title: 'Vast.ai Review (2026): Marketplace Prices vs Reliability',
-    seoTitle: 'Vast.ai Review 2026: Marketplace Prices vs Reliability',
+    seoTitle: "Before You Rent on Vast.ai: Who Can Access Your Files",
     intro:
       'Vast.ai is a GPU marketplace: independent hosts and vetted datacenters list machines, and you rent them by the second. This review is one entry in our overview of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), and it covers how the marketplace works, what Vast.ai itself documents about pricing, host tiers and data handling, and where the trade-off sits between low marketplace prices and uneven host quality. Every price and security statement below comes from Vast.ai\'s own pages (read on 23 December 2026), except the dated third-party items labelled as such; where a figure could not be verified, the page says so.',
     metaDescription:
-      'Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 statement and refund rules.',
+      "Vast.ai says hosts can technically access files on their machines, and spent credits are not refunded. Storage fees, host tiers and alternatives.",
     twitterDescription:
-      'Vast.ai review (2026): per-second GPU marketplace, on-demand vs interruptible, Secure Cloud vs verified hosts, and what its own docs say about data. Facts from official pages.',
+      "Vast.ai says hosts can technically access files on their machines, and spent credits are not refunded. Storage fees, host tiers and alternatives.",
     readTime: '9 min read',
     educationalLevel: 'Intermediate',
     audience: 'Developers and teams renting cloud GPUs for local-model inference, fine-tuning or experiments',
@@ -57,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Buy If / Skip If', anchor: 'buy-skip-if' },
+      { label: 'Buy If / Skip If', anchor: 'buy-skip-if' }, { label: "Before You Rent on Vast.ai", anchor: 'before-you-install' },
       { label: 'Scorecard', anchor: 'scorecard' },
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'Verdict', anchor: 'verdict' },
@@ -131,6 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Per-GPU hourly prices are live marketplace values and were not verified in this review',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Before You Rent on Vast.ai","content":"**On Vast.ai you rent someone else’s machine, so decide what data goes on it before you add credits.**","items":["What the headline price does not say: the [instance docs](https://docs.vast.ai/documentation/instances/managing-instances) state that hosts can technically access files on their machines, and advise verified datacenters and encryption for sensitive data.","Money traps: the [billing docs](https://docs.vast.ai/documentation/reference/billing) rule out refunds for spent credits, storage is billed while an instance is stopped, and an empty balance without a saved card destroys instances and data.","Be careful: the [security FAQ](https://docs.vast.ai/guides/reference/faq/security) says individual hosts may have less formal security measures. Do not store credentials in an instance.","Alternatives: [Runpod](/power-local-llm/runpod-review) for managed pods, [Clore.ai](/power-local-llm/clore-ai-review) as another marketplace, or our [cloud GPU provider overview](/power-local-llm/best-cloud-gpu-providers).","What this page adds: the billing rules in one place, a VRAM guide for models and a scorecard, checked against Vast.ai’s own pages."],"note":"Read on 24 December 2026; PromptQuorum has not rented or tested a Vast.ai machine."},
       verdict: {
         id: 'verdict',
         title: 'Verdict: Who Should Rent Here',
@@ -342,7 +345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.ai is a per-second GPU rental marketplace with on-demand, interruptible and reserved pricing, a Secure Cloud tier and verified hosts. It states an independent SOC 2 Type II examination, while its docs note that hosts run by individuals may follow looser security practices. PromptQuorum assessment: 7.6/10 overall, based on Vast.ai\'s own pages read on 23 December 2026, not a hands-on test.',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -363,7 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -373,13 +376,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-de.webp',
     affiliateDisclosure: true,
     title: 'Vast.ai Review (2026): Marktplatzpreise vs. Zuverlässigkeit',
-    seoTitle: 'Vast.ai Review 2026: Marktplatzpreise vs. Zuverlässigkeit',
+    seoTitle: "Vor dem Mieten bei Vast.ai: Wer sieht Ihre Dateien?",
     intro:
       'Vast.ai ist ein GPU-Marktplatz: Unabhängige Hosts und geprüfte Rechenzentren listen Maschinen, die Sie sekundengenau mieten. Diese Rezension ist ein Eintrag in unserem Überblick über die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers). Sie behandelt, wie der Marktplatz funktioniert, was Vast.ai selbst zu Preisen, Host-Stufen und Datenumgang dokumentiert und wo der Zielkonflikt zwischen niedrigen Marktplatzpreisen und ungleichmäßiger Host-Qualität liegt. Jeder Preis und jede Sicherheitsangabe unten stammt von Vast.ai-eigenen Seiten (gelesen am 23. Dezember 2026), mit Ausnahme der als solche gekennzeichneten, datierten Angaben Dritter; wo sich eine Zahl nicht verifizieren ließ, steht das auf der Seite.',
     metaDescription:
-      'Vast.ai Review 2026: GPU-Marktplatz, On-Demand vs. unterbrechbar, Secure Cloud vs. verifizierte Hosts, SOC-2-Angabe und für wen es nichts ist.',
+      "Laut Vast.ai können Hosts technisch auf Dateien zugreifen, verbrauchtes Guthaben wird nicht erstattet. Speicherkosten, Host-Stufen und Alternativen.",
     twitterDescription:
-      'Vast.ai Review (2026): GPU-Marktplatz mit Abrechnung pro Sekunde, On-Demand vs. unterbrechbar, Secure Cloud vs. verifizierte Hosts und was die eigene Doku zu Daten sagt. Fakten von offiziellen Seiten.',
+      "Laut Vast.ai können Hosts technisch auf Dateien zugreifen, verbrauchtes Guthaben wird nicht erstattet. Speicherkosten, Host-Stufen und Alternativen.",
     readTime: '9 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler und Teams, die Cloud-GPUs für lokale Modellinferenz, Fine-Tuning oder Experimente mieten',
@@ -411,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Kaufen wenn / Überspringen wenn', anchor: 'buy-skip-if' },
+      { label: 'Kaufen wenn / Überspringen wenn', anchor: 'buy-skip-if' }, { label: "Bevor Sie bei Vast.ai mieten", anchor: 'before-you-install' },
       { label: 'Scorecard', anchor: 'scorecard' },
       { label: 'Zusammenfassung', anchor: 'tldr' },
       { label: 'Fazit', anchor: 'verdict' },
@@ -485,6 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stundenpreise pro GPU sind Live-Marktplatzwerte und wurden in dieser Rezension nicht verifiziert',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie bei Vast.ai mieten","content":"**Bei Vast.ai mieten Sie die Maschine eines anderen. Entscheiden Sie vor dem Aufladen, welche Daten darauf liegen dürfen.**","items":["Was der Preis nicht verrät: Laut den [Instanz-Dokumenten](https://docs.vast.ai/documentation/instances/managing-instances) können Hosts technisch auf Dateien auf ihren Maschinen zugreifen; für sensible Daten werden geprüfte Rechenzentren und Verschlüsselung empfohlen.","Kostenfallen: Laut [Abrechnungs-Dokumentation](https://docs.vast.ai/documentation/reference/billing) gibt es für verbrauchtes Guthaben keine Erstattung, Speicher wird auch bei gestoppter Instanz berechnet, und bei leerem Konto ohne Karte werden Instanzen und Daten gelöscht.","Vorsicht: Die [Sicherheits-FAQ](https://docs.vast.ai/guides/reference/faq/security) sagt, dass einzelne Hosts weniger formale Schutzmaßnahmen haben können. Speichern Sie keine Zugangsdaten in einer Instanz.","Alternativen: [Runpod](/de/power-local-llm/runpod-review) für verwaltete Pods, [Clore.ai](/de/power-local-llm/clore-ai-review) als weiterer Marktplatz oder unsere [Übersicht zu Cloud-GPU-Anbietern](/de/power-local-llm/best-cloud-gpu-providers).","Was diese Seite ergänzt: die Abrechnungsregeln an einer Stelle, eine VRAM-Hilfe für Modelle und eine Bewertung, geprüft an den Seiten von Vast.ai."],"note":"Gelesen am 24. Dezember 2026; PromptQuorum hat keine Vast.ai-Maschine gemietet oder getestet."},
       verdict: {
         id: 'verdict',
         title: 'Fazit: Für wen sich die Miete hier eignet',
@@ -696,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde, mit On-Demand-, unterbrechbaren und reservierten Preisen, einer Secure-Cloud-Stufe und verifizierten Hosts. Er gibt eine unabhängige SOC-2-Type-II-Prüfung an, während seine Doku vermerkt, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können. Einschätzung von PromptQuorum: 7,6/10 insgesamt, auf Basis von Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026, kein praktischer Test.',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -717,7 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -727,13 +731,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-fr.webp',
     affiliateDisclosure: true,
     title: 'Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité',
-    seoTitle: 'Avis Vast.ai 2026 : prix de la place de marché, fiabilité',
+    seoTitle: "Avant de louer sur Vast.ai : qui voit vos fichiers ?",
     intro:
       'Vast.ai est une place de marché de GPU : des hôtes indépendants et des centres de données sélectionnés y listent des machines, que vous louez à la seconde. Cet avis est l\'une des entrées de notre vue d\'ensemble des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) ; il explique le fonctionnement de la place de marché, ce que Vast.ai documente lui-même sur les tarifs, les niveaux d\'hôtes et le traitement des données, et où se situe l\'arbitrage entre prix bas et qualité d\'hôte inégale. Chaque prix et chaque déclaration de sécurité ci-dessous provient des pages de Vast.ai (lues le 23 décembre 2026), à l\'exception des éléments datés de tiers signalés comme tels ; lorsqu\'un chiffre n\'a pas pu être vérifié, la page le signale.',
     metaDescription:
-      'Avis Vast.ai 2026 : place de marché GPU, tarifs à la demande vs interruptibles, Secure Cloud vs hôtes vérifiés, SOC 2 et pour qui il ne convient pas.',
+      "Vast.ai indique que les hôtes peuvent techniquement accéder aux fichiers et que les crédits dépensés ne sont pas remboursés. Frais et alternatives.",
     twitterDescription:
-      'Avis Vast.ai (2026) : place de marché GPU à la seconde, à la demande vs interruptible, Secure Cloud vs hôtes vérifiés, et ce que sa documentation dit des données. Faits tirés des pages officielles.',
+      "Vast.ai indique que les hôtes peuvent techniquement accéder aux fichiers et que les crédits dépensés ne sont pas remboursés. Frais et alternatives.",
     readTime: '9 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs et équipes qui louent des GPU cloud pour l\'inférence de modèles locaux, le fine-tuning ou des expériences',
@@ -765,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Acheter ou éviter', anchor: 'buy-skip-if' },
+      { label: 'Acheter ou éviter', anchor: 'buy-skip-if' }, { label: "Avant de louer sur Vast.ai", anchor: 'before-you-install' },
       { label: 'Notation', anchor: 'scorecard' },
       { label: 'Points clés', anchor: 'tldr' },
       { label: 'Verdict', anchor: 'verdict' },
@@ -839,6 +843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Les prix horaires par GPU sont des valeurs de marché en direct et n\'ont pas été relevés dans cet avis',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Avant de louer sur Vast.ai","content":"**Sur Vast.ai, vous louez la machine d’un tiers : décidez quelles données y placer avant d’ajouter des crédits.**","items":["Ce que le prix ne dit pas : la [documentation des instances](https://docs.vast.ai/documentation/instances/managing-instances) indique que les hôtes peuvent techniquement accéder aux fichiers de leurs machines et conseille des centres vérifiés et le chiffrement pour les données sensibles.","Pièges financiers : la [documentation de facturation](https://docs.vast.ai/documentation/reference/billing) exclut tout remboursement des crédits dépensés, le stockage est facturé même à l’arrêt, et un solde vide sans carte détruit instances et données.","Prudence : la [FAQ sécurité](https://docs.vast.ai/guides/reference/faq/security) précise que certains hôtes individuels peuvent avoir des mesures moins formelles. N’enregistrez pas d’identifiants dans une instance.","Alternatives : [Runpod](/fr/power-local-llm/runpod-review) pour des pods gérés, [Clore.ai](/fr/power-local-llm/clore-ai-review) comme autre place de marché, ou notre [panorama des fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers).","Ce que cette page ajoute : les règles de facturation au même endroit, un guide VRAM et une notation, vérifiés sur les pages de Vast.ai."],"note":"Consulté le 24 décembre 2026 ; PromptQuorum n’a ni loué ni testé de machine Vast.ai."},
       verdict: {
         id: 'verdict',
         title: 'Verdict : qui devrait louer ici',
@@ -1050,7 +1055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.ai est une place de marché de location de GPU facturée à la seconde, avec des tarifs à la demande, interruptibles et réservés, un niveau Secure Cloud et des hôtes vérifiés. Elle indique avoir achevé un examen SOC 2 Type II indépendant, tandis que sa documentation précise que les hôtes individuels peuvent avoir des mesures de sécurité moins formelles. Évaluation de PromptQuorum : 7,6/10 au global, d\'après les pages de Vast.ai lues le 23 décembre 2026, et non d\'après un test pratique.',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -1071,7 +1076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -1081,13 +1086,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-es.webp',
     affiliateDisclosure: true,
     title: 'Análisis de Vast.ai (2026): precios del marketplace vs fiabilidad',
-    seoTitle: 'Análisis Vast.ai 2026: precio de marketplace y fiabilidad',
+    seoTitle: "Antes de alquilar en Vast.ai: quién ve tus archivos",
     intro:
       'Vast.ai es un marketplace de GPUs: hosts independientes y centros de datos verificados listan máquinas y tú las alquilas por segundos. Este análisis es una entrada de nuestra guía de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y cubre cómo funciona el marketplace, qué documenta la propia Vast.ai sobre precios, niveles de host y tratamiento de datos, y dónde está el equilibrio entre los precios bajos del marketplace y la calidad desigual de los hosts. Cada precio y cada declaración de seguridad de abajo proceden de las páginas de Vast.ai (leídas el 23 de diciembre de 2026), salvo los elementos fechados de terceros señalados como tales; cuando una cifra no se pudo verificar, la página lo indica.',
     metaDescription:
-      'Análisis de Vast.ai 2026: marketplace de GPUs, on-demand vs interrumpible, Secure Cloud vs hosts verificados, SOC 2 y a quién no le conviene.',
+      "Vast.ai indica que los anfitriones pueden acceder técnicamente a los archivos y no devuelve el crédito gastado. Costes, niveles de host y alternativas.",
     twitterDescription:
-      'Análisis de Vast.ai (2026): marketplace de GPUs por segundo, on-demand vs interrumpible, Secure Cloud vs hosts verificados y qué dicen sus docs sobre los datos. Hechos de páginas oficiales.',
+      "Vast.ai indica que los anfitriones pueden acceder técnicamente a los archivos y no devuelve el crédito gastado. Costes, niveles de host y alternativas.",
     readTime: '9 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores y equipos que alquilan GPUs en la nube para inferencia de modelos locales, fine-tuning o experimentos',
@@ -1119,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Compra si / Evítalo si', anchor: 'buy-skip-if' },
+      { label: 'Compra si / Evítalo si', anchor: 'buy-skip-if' }, { label: "Antes de alquilar en Vast.ai", anchor: 'before-you-install' },
       { label: 'Puntuación', anchor: 'scorecard' },
       { label: 'Puntos clave', anchor: 'tldr' },
       { label: 'Veredicto', anchor: 'verdict' },
@@ -1193,6 +1198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los precios por hora de cada GPU son valores de marketplace en vivo y no se verificaron en este análisis',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de alquilar en Vast.ai","content":"**En Vast.ai alquilas la máquina de otra persona, así que decide qué datos pondrás antes de añadir crédito.**","items":["Lo que el precio no dice: la [documentación de instancias](https://docs.vast.ai/documentation/instances/managing-instances) indica que los anfitriones pueden acceder técnicamente a los archivos de sus máquinas y aconseja centros verificados y cifrado para datos sensibles.","Trampas de coste: la [documentación de facturación](https://docs.vast.ai/documentation/reference/billing) descarta reembolsos del crédito gastado, el almacenamiento se cobra con la instancia parada y un saldo vacío sin tarjeta destruye instancias y datos.","Precaución: la [FAQ de seguridad](https://docs.vast.ai/guides/reference/faq/security) dice que los anfitriones individuales pueden tener medidas menos formales. No guardes credenciales en una instancia.","Alternativas: [Runpod](/es/power-local-llm/runpod-review) para pods gestionados, [Clore.ai](/es/power-local-llm/clore-ai-review) como otro mercado o nuestro [panorama de proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers).","Lo que añade esta página: las reglas de facturación juntas, una guía de VRAM y una puntuación, comprobadas en las páginas de Vast.ai."],"note":"Leído el 24 de diciembre de 2026; PromptQuorum no ha alquilado ni probado una máquina de Vast.ai."},
       verdict: {
         id: 'verdict',
         title: 'Veredicto: quién debería alquilar aquí',
@@ -1404,7 +1410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.ai es un marketplace de alquiler de GPUs por segundo con precios on-demand, interrumpible y reservado, un nivel Secure Cloud y hosts verificados. Afirma haber completado un examen SOC 2 Type II independiente, mientras que sus docs señalan que los hosts individuales pueden tener medidas de seguridad menos formales. Valoración de PromptQuorum: 7,6/10 en conjunto, basada en las páginas de Vast.ai leídas el 23 de diciembre de 2026, no en una prueba práctica.',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -1425,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -1435,13 +1441,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-ja.webp',
     affiliateDisclosure: true,
     title: 'Vast.aiレビュー（2026）：マーケットプレイスの価格と信頼性のトレードオフ',
-    seoTitle: 'Vast.aiレビュー2026：価格と信頼性の違い',
+    seoTitle: "Vast.aiで借りる前に：ファイルは誰が見られる？",
     intro:
       'Vast.aiはGPUマーケットプレイスです。独立したホストや審査済みのデータセンターがマシンを出品し、利用者は秒単位で借ります。このレビューは、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)の比較記事に属する1本で、マーケットプレイスの仕組み、Vast.ai自身が公開している料金、ホスト階層、データの扱い、そして低価格とホスト品質のばらつきとのトレードオフを解説します。以下の価格とセキュリティに関する記述はすべてVast.aiの公式ページ（2026年12月23日に読み取り）によるもので（出所を明記した日付付きの第三者の情報を除く）、確認できなかった数値は、その旨を記載しています。',
     metaDescription:
-      'Vast.aiレビュー2026：GPUマーケットプレイスの仕組み、オンデマンドと中断可能の課金、Secure Cloudと検証済みホストの違い、SOC 2の記載、向かない人を解説。',
+      "Vast.aiは、ホストが技術的にファイルへアクセスでき、使用済みクレジットは返金されないと説明しています。保存料金、ホストの区分、代替を紹介します。",
     twitterDescription:
-      'Vast.aiレビュー（2026）：秒単位のGPUマーケットプレイス、オンデマンドと中断可能、Secure Cloudと検証済みホスト、公式ドキュメントが述べるデータの扱い。公式ページに基づく事実を紹介。',
+      "Vast.aiは、ホストが技術的にファイルへアクセスでき、使用済みクレジットは返金されないと説明しています。保存料金、ホストの区分、代替を紹介します。",
     readTime: '9分で読める',
     educationalLevel: 'Intermediate',
     audience: 'ローカル型モデルの推論、ファインチューニング、実験のためにクラウドGPUを借りる開発者とチーム',
@@ -1473,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: '借りる場合／見送る場合', anchor: 'buy-skip-if' },
+      { label: '借りる場合／見送る場合', anchor: 'buy-skip-if' }, { label: "Vast.aiで借りる前に", anchor: 'before-you-install' },
       { label: 'スコアカード', anchor: 'scorecard' },
       { label: '重要ポイント', anchor: 'tldr' },
       { label: '総合評価', anchor: 'verdict' },
@@ -1547,6 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GPUごとの時間単価はリアルタイムのマーケットプレイス価格で、このレビューでは確認していません',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Vast.aiで借りる前に","content":"**Vast.aiで借りるのは他者のマシンです。クレジットを追加する前に、置くデータを決めてください。**","items":["価格からは分からない点：[インスタンスの資料](https://docs.vast.ai/documentation/instances/managing-instances)には、ホストは自分のマシン上のファイルに技術的にアクセスできるとあり、機密データには検証済みデータセンターと暗号化を勧めています。","料金の落とし穴：[課金の資料](https://docs.vast.ai/documentation/reference/billing)では使用済みクレジットの返金はなく、停止中も保存料がかかり、残高がなくカード未登録だとインスタンスとデータは削除されます。","注意：[セキュリティFAQ](https://docs.vast.ai/guides/reference/faq/security)は、個人ホストは対策が簡易な場合があるとしています。認証情報をインスタンスに保存しないでください。","代替：管理型のPodなら[Runpod](/ja/power-local-llm/runpod-review)、別のマーケットなら[Clore.ai](/ja/power-local-llm/clore-ai-review)、または[クラウドGPU事業者の一覧](/ja/power-local-llm/best-cloud-gpu-providers)です。","このページで追加している内容：課金ルールの整理、モデル別のVRAM目安、評価をVast.aiの資料で確認しています。"],"note":"2026年12月24日に確認。PromptQuorumはVast.aiのマシンを借りてもテストしてもいません。"},
       verdict: {
         id: 'verdict',
         title: '総合評価：どんな人が借りるべきか',
@@ -1759,7 +1766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.aiは、オンデマンド、中断可能、リザーブドの料金、Secure Cloud階層、検証済みホストを備えた、秒単位のGPUレンタルマーケットプレイスです。独立したSOC 2 Type II検証の完了を述べる一方、個々のホストはセキュリティ対策が形式的でない場合があるとドキュメントに記載しています。PromptQuorumの評価：総合7.6/10。Vast.aiの公式ページ（2026年12月23日に読み取り）に基づくもので、実機テストではありません。',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -1780,7 +1787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -1790,13 +1797,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-zh.webp',
     affiliateDisclosure: true,
     title: 'Vast.ai 评测（2026）：市场价格与可靠性的取舍',
-    seoTitle: 'Vast.ai评测2026：GPU市场的价格与可靠性取舍',
+    seoTitle: "在 Vast.ai 租用之前：谁能访问你的文件？",
     intro:
       'Vast.ai 是一个 GPU 市场：独立主机方和经审核的数据中心挂出机器，你按秒租用。本评测是我们[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)总览中的一篇，涵盖市场的运作方式、Vast.ai 自己对价格、主机层级和数据处理的说明，以及低廉的市场价格与参差不齐的主机质量之间的取舍。下文的每个价格和安全声明都来自 Vast.ai 自己的页面（读取于 2026年12月23日），但已标明的带日期第三方信息除外；无法核实的数字，页面中会明确说明。',
     metaDescription:
-      'Vast.ai 评测 2026：GPU 市场如何运作、按需与可中断计费、Secure Cloud 与已验证主机、SOC 2 声明，以及哪些人应该跳过它。',
+      "Vast.ai 称主机方在技术上可以访问其机器上的文件，已经消费的充值额度不予退款。本页说明存储费用的计算方式、主机层级以及可选的替代平台。",
     twitterDescription:
-      'Vast.ai 评测（2026）：按秒计费的 GPU 市场，按需与可中断，Secure Cloud 与已验证主机，以及官方文档对数据的说明。事实均来自官方页面。',
+      "Vast.ai 称主机方在技术上可以访问其机器上的文件，已经消费的充值额度不予退款。本页说明存储费用的计算方式、主机层级以及可选的替代平台。",
     readTime: '阅读约9分钟',
     educationalLevel: 'Intermediate',
     audience: '租用云 GPU 来做本地模型推理、微调或实验的开发者和团队',
@@ -1828,7 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: '适合购买 / 建议跳过', anchor: 'buy-skip-if' },
+      { label: '适合购买 / 建议跳过', anchor: 'buy-skip-if' }, { label: "在 Vast.ai 租用之前", anchor: 'before-you-install' },
       { label: '评分卡', anchor: 'scorecard' },
       { label: '核心要点', anchor: 'tldr' },
       { label: '结论', anchor: 'verdict' },
@@ -1902,6 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '各 GPU 的每小时价格是市场实时数值，本评测未核实',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"在 Vast.ai 租用之前","content":"**在 Vast.ai 上租的是别人的机器，充值之前先想清楚哪些数据可以放上去。**","items":["价格背后没说的：[实例文档](https://docs.vast.ai/documentation/instances/managing-instances) 称主机方在技术上可以访问其机器上的文件，并建议敏感数据使用经过验证的数据中心和加密。","费用陷阱：[计费文档](https://docs.vast.ai/documentation/reference/billing) 明确已消费额度不退款；实例停止时仍计存储费；余额为零且未绑定银行卡时，实例和数据会被销毁。","注意：[安全常见问题](https://docs.vast.ai/guides/reference/faq/security) 称个人主机的安全措施可能不够正式。不要在实例中保存凭据。","替代方案：托管 Pod 可看 [Runpod](/zh/power-local-llm/runpod-review)，另一个市场是 [Clore.ai](/zh/power-local-llm/clore-ai-review)，也可参考[云 GPU 提供商总览](/zh/power-local-llm/best-cloud-gpu-providers)。","本页补充的内容：集中整理计费规则、模型所需显存参考和评分，均对照 Vast.ai 官方页面核实。"],"note":"2026 年 12 月 24 日读取；PromptQuorum 未租用或测试过 Vast.ai 机器。"},
       verdict: {
         id: 'verdict',
         title: '结论：谁应该在这里租用',
@@ -2113,7 +2121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.ai 是按秒计费的 GPU 租用市场，提供按需、可中断和预留定价，以及 Secure Cloud 层级和已验证主机。它声明已完成独立的 SOC 2 Type II 审查，而其文档也指出个别主机的安全措施可能不够正式。PromptQuorum 评估：综合 7.6/10，依据 Vast.ai 自己的页面（读取于 2026年12月23日），并非实机测试。',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -2134,7 +2142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -2144,13 +2152,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-ko.webp',
     affiliateDisclosure: true,
     title: 'Vast.ai 리뷰 (2026): 마켓플레이스 가격과 안정성 비교',
-    seoTitle: 'Vast.ai 리뷰 2026: 마켓플레이스 가격과 안정성',
+    seoTitle: "Vast.ai 대여 전 확인: 파일은 누가 볼 수 있나",
     intro:
       'Vast.ai는 GPU 마켓플레이스입니다. 독립 호스트와 검증된 데이터 센터가 머신을 등록하고, 사용자는 이를 초 단위로 대여합니다. 이 리뷰는 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) 개요에 포함된 항목 중 하나로, 마켓플레이스의 작동 방식, Vast.ai가 가격·호스트 등급·데이터 처리에 대해 직접 문서화한 내용, 그리고 낮은 마켓플레이스 가격과 고르지 않은 호스트 품질 사이의 절충점을 다룹니다. 아래의 모든 가격과 보안 관련 설명은 Vast.ai의 공식 페이지(2026년 12월 23일 읽음)에서 가져왔으며(출처를 밝힌 날짜 있는 제3자 항목은 제외), 확인하지 못한 수치는 본문에 그렇게 표시했습니다.',
     metaDescription:
-      'Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다.',
+      "Vast.ai는 호스트가 기술적으로 파일에 접근할 수 있고 사용한 크레딧은 환불되지 않는다고 안내합니다. 저장 비용, 호스트 등급, 대안을 정리했습니다.",
     twitterDescription:
-      'Vast.ai 리뷰(2026): 초 단위 GPU 마켓플레이스, 온디맨드와 인터럽터블, Secure Cloud와 검증 호스트, 데이터에 관한 공식 문서 내용. 모든 사실은 공식 페이지 기준입니다.',
+      "Vast.ai는 호스트가 기술적으로 파일에 접근할 수 있고 사용한 크레딧은 환불되지 않는다고 안내합니다. 저장 비용, 호스트 등급, 대안을 정리했습니다.",
     readTime: '9분 읽기',
     educationalLevel: 'Intermediate',
     audience: '로컬 모델 추론, 파인튜닝, 실험을 위해 클라우드 GPU를 대여하는 개발자와 팀',
@@ -2183,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: '구매/건너뛰기 가이드', anchor: 'buy-skip-if' },
+      { label: '구매/건너뛰기 가이드', anchor: 'buy-skip-if' }, { label: "Vast.ai에서 대여하기 전에", anchor: 'before-you-install' },
       { label: '평가 점수표', anchor: 'scorecard' },
       { label: '핵심 요약', anchor: 'tldr' },
       { label: '결론', anchor: 'verdict' },
@@ -2257,6 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'GPU별 시간당 가격은 실시간 마켓플레이스 값이므로 이 리뷰에서 확인하지 않았습니다',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Vast.ai에서 대여하기 전에","content":"**Vast.ai에서는 다른 사람의 장비를 빌리므로, 크레딧을 충전하기 전에 어떤 데이터를 올릴지 정하십시오.**","items":["가격에 드러나지 않는 점: [인스턴스 문서](https://docs.vast.ai/documentation/instances/managing-instances)는 호스트가 자신의 장비에 있는 파일에 기술적으로 접근할 수 있다고 밝히며, 민감한 데이터에는 검증된 데이터센터와 암호화를 권장합니다.","비용 함정: [결제 문서](https://docs.vast.ai/documentation/reference/billing)에 따르면 사용한 크레딧은 환불되지 않고, 인스턴스를 멈춰도 저장 비용이 청구되며, 카드 없이 잔액이 소진되면 인스턴스와 데이터가 삭제됩니다.","주의: [보안 FAQ](https://docs.vast.ai/guides/reference/faq/security)는 개인 호스트의 보안 조치가 덜 체계적일 수 있다고 설명합니다. 인스턴스에 인증 정보를 저장하지 마십시오.","대안: 관리형 Pod는 [Runpod](/ko/power-local-llm/runpod-review), 다른 마켓은 [Clore.ai](/ko/power-local-llm/clore-ai-review), 또는 [클라우드 GPU 제공업체 개요](/ko/power-local-llm/best-cloud-gpu-providers)를 참고하십시오.","이 페이지가 더하는 것: 결제 규칙 정리, 모델별 VRAM 안내, 평가를 Vast.ai 자체 페이지로 확인했습니다."],"note":"2026년 12월 24일 확인. PromptQuorum은 Vast.ai 장비를 대여하거나 테스트하지 않았습니다."},
       verdict: {
         id: 'verdict',
         title: '결론: 여기서 대여해야 하는 사람',
@@ -2469,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.ai는 온디맨드, 인터럽터블, 예약 가격과 Secure Cloud 등급, 검증 호스트를 갖춘 초 단위 GPU 대여 마켓플레이스입니다. 독립 SOC 2 Type II 심사를 밝히는 한편, 문서에서는 개별 호스트의 보안 조치가 덜 공식적일 수 있다고 설명합니다. PromptQuorum 평가: 직접 테스트가 아닌 2026년 12월 23일에 읽은 Vast.ai 자체 페이지를 근거로 종합 7.6/10점입니다.',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -2490,7 +2499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -2500,13 +2509,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-pt.webp',
     affiliateDisclosure: true,
     title: 'Análise da Vast.ai (2026): Preços de Marketplace vs Confiabilidade',
-    seoTitle: 'Análise Vast.ai 2026: Preço de Marketplace vs Confiança',
+    seoTitle: "Antes de alugar na Vast.ai: quem vê seus arquivos",
     intro:
       'A Vast.ai é um marketplace de GPUs: hosts independentes e data centers selecionados listam máquinas, e você as aluga por segundo. Esta análise é uma das entradas do nosso panorama dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e cobre como o marketplace funciona, o que a própria Vast.ai documenta sobre preços, níveis de host e tratamento de dados, e onde fica o equilíbrio entre os preços baixos do marketplace e a qualidade irregular dos hosts. Todo preço e toda declaração de segurança abaixo vêm das páginas da própria Vast.ai (lidas em 23 de dezembro de 2026), exceto os itens datados de terceiros identificados como tais; quando um valor não pôde ser verificado, a página diz isso.',
     metaDescription:
-      'Análise Vast.ai 2026: como funciona o marketplace de GPUs, cobrança sob demanda vs interruptível, Secure Cloud vs hosts verificados, SOC 2 e riscos.',
+      "A Vast.ai informa que os hosts podem tecnicamente acessar arquivos e não devolve crédito gasto. Custos de armazenamento, níveis de host e opções.",
     twitterDescription:
-      'Análise da Vast.ai (2026): marketplace de GPU cobrado por segundo, sob demanda vs interruptível, Secure Cloud vs hosts verificados e o que a documentação diz sobre dados. Fatos de páginas oficiais.',
+      "A Vast.ai informa que os hosts podem tecnicamente acessar arquivos e não devolve crédito gasto. Custos de armazenamento, níveis de host e opções.",
     readTime: '9 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores e equipes que alugam GPUs na nuvem para inferência de modelos locais, fine-tuning ou experimentos',
@@ -2538,7 +2547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Compre se / Evite se', anchor: 'buy-skip-if' },
+      { label: 'Compre se / Evite se', anchor: 'buy-skip-if' }, { label: "Antes de alugar na Vast.ai", anchor: 'before-you-install' },
       { label: 'Scorecard', anchor: 'scorecard' },
       { label: 'Pontos principais', anchor: 'tldr' },
       { label: 'Veredito', anchor: 'verdict' },
@@ -2612,6 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Os preços por hora de cada GPU são valores ao vivo do marketplace e não foram verificados nesta análise',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de alugar na Vast.ai","content":"**Na Vast.ai você aluga a máquina de outra pessoa, então decida quais dados vão para ela antes de adicionar créditos.**","items":["O que o preço não diz: a [documentação de instâncias](https://docs.vast.ai/documentation/instances/managing-instances) informa que os hosts podem tecnicamente acessar arquivos nas máquinas deles e recomenda datacenters verificados e criptografia para dados sensíveis.","Armadilhas de custo: a [documentação de cobrança](https://docs.vast.ai/documentation/reference/billing) descarta reembolso de crédito gasto, o armazenamento é cobrado com a instância parada e saldo zerado sem cartão apaga instâncias e dados.","Cuidado: o [FAQ de segurança](https://docs.vast.ai/guides/reference/faq/security) diz que hosts individuais podem ter medidas menos formais. Não guarde credenciais em uma instância.","Alternativas: [Runpod](/pt/power-local-llm/runpod-review) para pods gerenciados, [Clore.ai](/pt/power-local-llm/clore-ai-review) como outro mercado ou nosso [panorama de provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers).","O que esta página acrescenta: as regras de cobrança em um só lugar, um guia de VRAM e uma nota, conferidos nas páginas da Vast.ai."],"note":"Lido em 24 de dezembro de 2026; a PromptQuorum não alugou nem testou uma máquina da Vast.ai."},
       verdict: {
         id: 'verdict',
         title: 'Veredito: Quem Deve Alugar Aqui',
@@ -2823,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'A Vast.ai é um marketplace de aluguel de GPUs cobrado por segundo, com preços sob demanda, interruptível e reservado, um nível Secure Cloud e hosts verificados. Declara ter concluído um exame SOC 2 Type II independente, enquanto sua documentação observa que hosts individuais podem ter medidas de segurança menos formais. Avaliação do PromptQuorum: 7,6/10 no geral, com base nas páginas da própria Vast.ai lidas em 23 de dezembro de 2026, e não em um teste prático.',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',
@@ -2844,7 +2854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'monthly',
     publishDate: '2026-11-22',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-04-01',
     last_full_refresh: '2026-12-23',
     next_seo_review_due: '2027-04-01',
@@ -2854,13 +2864,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/vast-ai-review-overview-hero-ar.webp',
     affiliateDisclosure: true,
     title: 'مراجعة Vast.ai (2026): أسعار السوق مقابل الموثوقية',
-    seoTitle: 'مراجعة Vast.ai 2026: أسعار السوق مقابل الموثوقية',
+    seoTitle: "قبل الاستئجار من Vast.ai: من يصل إلى ملفاتك؟",
     intro:
       'Vast.ai سوق لتأجير وحدات GPU: يعرض مضيفون مستقلون ومراكز بيانات موثوقة أجهزتهم، وتستأجرها بالثانية. هذه المراجعة إحدى المواد ضمن نظرتنا العامة إلى [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، وتشرح كيف يعمل السوق، وما توثّقه Vast.ai نفسها عن الأسعار ومستويات المضيفين والتعامل مع البيانات، وأين تقع المفاضلة بين أسعار السوق المنخفضة وتفاوت جودة المضيفين. كل سعر وبيان أمني أدناه مأخوذ من صفحات Vast.ai نفسها (قُرئت في 23 ديسمبر 2026)، باستثناء البنود المؤرخة من أطراف ثالثة المشار إليها بوصفها كذلك؛ وحيث تعذّر التحقق من رقم ما، تذكر الصفحة ذلك.',
     metaDescription:
-      'مراجعة Vast.ai 2026: كيف يعمل سوق GPU، والفوترة عند الطلب مقابل القابلة للمقاطعة، وSecure Cloud مقابل المضيفين الموثقين، وبيان SOC 2، ولمن لا تناسب.',
+      "تذكر Vast.ai أن المضيفين يمكنهم تقنيًا الوصول إلى الملفات، وأن الرصيد المصروف لا يُسترد. رسوم التخزين ومستويات المضيفين والبدائل.",
     twitterDescription:
-      'مراجعة Vast.ai (2026): سوق GPU بفوترة بالثانية، وعند الطلب مقابل القابل للمقاطعة، وSecure Cloud مقابل المضيفين الموثقين، وما تقوله وثائقها عن البيانات. حقائق من الصفحات الرسمية.',
+      "تذكر Vast.ai أن المضيفين يمكنهم تقنيًا الوصول إلى الملفات، وأن الرصيد المصروف لا يُسترد. رسوم التخزين ومستويات المضيفين والبدائل.",
     readTime: '9 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'المطورون والفرق التي تستأجر GPU سحابية لاستدلال النماذج المحلية أو ضبطها أو التجارب',
@@ -2892,7 +2902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'اشترِ إذا / تخطَّ إذا', anchor: 'buy-skip-if' },
+      { label: 'اشترِ إذا / تخطَّ إذا', anchor: 'buy-skip-if' }, { label: "قبل أن تستأجر من Vast.ai", anchor: 'before-you-install' },
       { label: 'بطاقة التقييم', anchor: 'scorecard' },
       { label: 'الخلاصة', anchor: 'tldr' },
       { label: 'الحكم', anchor: 'verdict' },
@@ -2966,6 +2976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'أسعار الساعة لكل GPU قيم حية في السوق ولم يُتحقق منها في هذه المراجعة',
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"قبل أن تستأجر من Vast.ai","content":"**في Vast.ai تستأجر جهاز طرف آخر، فقرّر أي بيانات ستضعها عليه قبل إضافة الرصيد.**","items":["ما لا يقوله السعر: تذكر [وثائق المثيلات](https://docs.vast.ai/documentation/instances/managing-instances) أن المضيفين يمكنهم تقنيًا الوصول إلى الملفات على أجهزتهم، وتنصح بمراكز بيانات موثّقة والتشفير للبيانات الحساسة.","فخاخ مالية: تستبعد [وثائق الفوترة](https://docs.vast.ai/documentation/reference/billing) استرداد الرصيد المصروف، ويُحتسب التخزين حتى والمثيل متوقف، ونفاد الرصيد دون بطاقة محفوظة يُتلف المثيلات والبيانات.","احذر: تذكر [الأسئلة الأمنية](https://docs.vast.ai/guides/reference/faq/security) أن المضيفين الأفراد قد تكون إجراءاتهم أقل رسمية. لا تحفظ بيانات الدخول داخل المثيل.","البدائل: [Runpod](/ar/power-local-llm/runpod-review) للحاويات المُدارة، و[Clore.ai](/ar/power-local-llm/clore-ai-review) كسوق أخرى، أو [نظرتنا العامة على مزوّدي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers).","ما تضيفه هذه الصفحة: قواعد الفوترة في مكان واحد، ودليل VRAM للنماذج، وتقييم، بعد مراجعتها في صفحات Vast.ai."],"note":"قُرئ في 24 ديسمبر 2026؛ لم تستأجر PromptQuorum أي جهاز من Vast.ai ولم تختبره."},
       verdict: {
         id: 'verdict',
         title: 'الحكم: لمن يناسب الاستئجار هنا',
@@ -3177,7 +3188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       reviewBody:
         'Vast.ai سوق لتأجير GPU بالثانية بتسعير عند الطلب وقابل للمقاطعة ومحجوز، ومستوى Secure Cloud ومضيفين موثقين. تذكر إتمامها فحص SOC 2 Type II مستقلًا، بينما تشير وثائقها إلى أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. تقييم PromptQuorum: 7.6/10 إجمالًا، بناءً على صفحات Vast.ai نفسها التي قُرئت في 23 ديسمبر 2026، وليس اختبارًا عمليًا.',
       datePublished: '2026-11-22',
-      dateModified: '2026-12-23',
+      dateModified: '2026-12-24',
       author: authorPerson(),
       publisher: {
         '@type': 'Organization',

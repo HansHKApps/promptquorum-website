@@ -44,6 +44,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { voice: true, offline: true, importModels: true, modelDownloads: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-10', // latest main-branch commit (newer than release v1.25.1 of 2026-12-02), read 2026-12-12
+  lastUpstreamUpdate: '2026-12-22', // latest main-branch commit (newer than release v1.25.1 of 2026-12-02), read 2026-12-24
   lastUpstreamUpdateSource: 'https://github.com/a-ghorbani/pocketpal-ai',
 }

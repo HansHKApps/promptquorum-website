@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { videoGeneration: true, nodeWorkflow: true, extensions: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-12-11', // last commit on the maintained mcmonkeyprojects/SwarmUI repo (old Stability-AI repo: last push 2026-10-15), read 2026-12-12
+  lastUpstreamUpdate: '2026-12-24', // last commit on the maintained mcmonkeyprojects/SwarmUI repo, read 2026-12-24; old Stability-AI repo: migration notice 2024-06-21, not archived
   lastUpstreamUpdateSource: 'https://github.com/mcmonkeyprojects/SwarmUI/commits/master',
 }

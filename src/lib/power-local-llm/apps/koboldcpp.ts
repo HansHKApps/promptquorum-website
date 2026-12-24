@@ -43,6 +43,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-11-02 (README re-read for v1.126.2 on 2026-12-15; unchanged); a missing key = not stated there, never false.
   compare: { dockerDeploy: true, mcp: true, fileChat: true, openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true, cpuInference: true },
   lastVerifiedDate: '2026-12-15',
-  lastUpstreamUpdate: '2026-12-06', // GitHub API: latest release v1.126.2 on 2026-12-04; last commit on default branch concedo 2026-12-06 (bc74893e), read 2026-12-15
+  lastUpstreamUpdate: '2026-12-23', // GitHub API: latest release v1.127.1 on 2026-12-21; repository pushed 2026-12-23, read 2026-12-24n 2026-12-04; last commit on default branch concedo 2026-12-06 (bc74893e), read 2026-12-15
   lastUpstreamUpdateSource: 'https://github.com/LostRuins/koboldcpp',
 }

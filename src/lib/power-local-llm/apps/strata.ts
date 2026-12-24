@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   engine: 'builtin',
   license: 'MIT', // README + GitHub API license field (spdx MIT), read 2026-10-23; model files carry their own licences
   price: 'free',
-  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // README: "at least 32 GB of RAM and graphics memory (VRAM) together", plus about 80 GB free disk; a CUDA, HIP or SYCL engine needs a graphics card to start, the Mac engine can run without one — read 2026-10-23
+  hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs/INSTALL.md: memory and disk depend on the model; a supported GPU or Apple Silicon Mac is listed — read 2026-12-24
   stars: 30740, // github.com/Niko1221/Strata via GitHub API, read 2026-10-23
   addedDate: '2026-10-23',
   status: 'listed',
@@ -28,17 +28,17 @@ export const app: ToolRecord = {
     web: 'https://github.com/Niko1221/Strata/releases/latest',
   },
   installEffort: 'installer', // see InstallEffortKey in ./types.ts
-  installEvidence: 'GitHub Releases v0.2.2 ships Strata-0.2.2-windows-cuda13.exe / -cuda12.exe / -hip.exe / -hip-rdna3.exe, Strata-0.2.2-linux-nvidia-cuda13.AppImage / -cuda12 / -amd-rx9070 / -amd-rx7900 / -amd-strixhalo and Strata-0.2.2-mac.dmg; README says the Windows installer is not code-signed yet, Linux needs FUSE 2, the Mac build needs Apple Silicon and macOS 15+. A one-line install.sh / install.ps1 Terminal path also exists. checked 2026-10-23',
+  installEvidence: 'GitHub Releases v0.2.42 ships one app installer per system (Strata-0.2.42-windows-x64-setup.exe, -linux-x86_64.AppImage, -macos-arm64.dmg) plus install.sh / install.ps1 for the Terminal; the Windows installer is not code-signed; the Mac build needs Apple Silicon and macOS 15+. checked 2026-12-24',
   tagline: {
-    en: 'Runs a 125-billion-parameter open model on a gaming PC, with an OpenAI- and Anthropic-compatible local API',
-    de: 'Betreibt ein offenes Modell mit 125 Milliarden Parametern auf einem Gaming-PC, mit lokaler OpenAI- und Anthropic-kompatibler API',
-    fr: 'Fait tourner un modèle ouvert de 125 milliards de paramètres sur un PC de jeu, avec une API locale compatible OpenAI et Anthropic',
-    ja: '1,250億パラメータのオープンモデルをゲーミングPCで動かす、OpenAI・Anthropic互換のローカルAPI付きアプリ',
-    zh: '在游戏电脑上运行1250亿参数开源模型，并提供兼容OpenAI与Anthropic的本地API',
-    es: 'Ejecuta un modelo abierto de 125 000 millones de parámetros en un PC gaming, con API local compatible con OpenAI y Anthropic',
-    pt: 'Executa um modelo aberto de 125 bilhões de parâmetros em um PC gamer, com API local compatível com OpenAI e Anthropic',
-    ar: 'يشغّل نموذجًا مفتوحًا بـ 125 مليار معلمة على حاسوب ألعاب، مع واجهة API محلية متوافقة مع OpenAI وAnthropic',
-    ko: '1,250억 파라미터 오픈 모델을 게이밍 PC에서 실행하며 OpenAI·Anthropic 호환 로컬 API를 제공합니다',
+    en: 'Runs large open models on your own computer, with OpenAI- and Anthropic-compatible local APIs',
+    de: 'Führt große offene Modelle auf dem eigenen Rechner aus, mit lokalen OpenAI- und Anthropic-kompatiblen APIs',
+    fr: 'Fait tourner de grands modèles ouverts sur votre ordinateur, avec des API locales compatibles OpenAI et Anthropic',
+    ja: '大規模なオープンモデルを自分のコンピュータで動かす、OpenAI・Anthropic互換のローカルAPI付きアプリ',
+    zh: '在自己的电脑上运行大型开源模型，并提供兼容OpenAI与Anthropic的本地API',
+    es: 'Ejecuta grandes modelos abiertos en tu ordenador, con API locales compatibles con OpenAI y Anthropic',
+    pt: 'Executa grandes modelos abertos no seu computador, com APIs locais compatíveis com OpenAI e Anthropic',
+    ar: 'يشغّل نماذج مفتوحة كبيرة على حاسوبك، مع واجهات API محلية متوافقة مع OpenAI وAnthropic',
+    ko: '대형 오픈 모델을 내 컴퓨터에서 실행하며 OpenAI·Anthropic 호환 로컬 API를 제공합니다',
   },
   mcpSupport: true, // README: "AI tools can also install, start and stop Strata through its MCP server" (docs/MCP_SERVER.md)
   reviewSlug: 'strata-review',
@@ -46,12 +46,12 @@ export const app: ToolRecord = {
   // cpuInference is not stated as a supported mode (a graphics card is required except on the Mac), so it stays unset (not stated, never false).
   compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, amdGpu: true, distributed: true },
   pqReview: {
-    date: '2026-10-23',
-    version: '0.2.2',
-    versionSourceUrl: 'https://github.com/Niko1221/Strata/releases/tag/v0.2.2',
+    date: '2026-12-24',
+    version: '0.2.42',
+    versionSourceUrl: 'https://github.com/Niko1221/Strata/releases/tag/v0.2.42',
   },
-  verdict: 'Best for people with a gaming PC (32 GB of RAM plus graphics memory) who want one very large open model behind a local OpenAI- and Anthropic-compatible API; limited by a single supported model family, an 80 GB disk need, a project that is only a month old and unverified privacy and speed claims.',
-  lastVerifiedDate: '2026-10-23',
-  lastUpstreamUpdate: '2026-12-09', // GitHub release/last commit, read 2026-12-11
-  lastUpstreamUpdateSource: 'https://github.com/Niko1221/Strata/commits',
+  verdict: 'Best for people who want large open models on their own PC or Mac behind local OpenAI- and Anthropic-compatible APIs; limited by an unsigned Windows installer, support that differs by graphics card, a project that is three months old and unverified privacy and speed claims.',
+  lastVerifiedDate: '2026-12-24',
+  lastUpstreamUpdate: '2026-12-24', // v0.2.42 release, read 2026-12-24
+  lastUpstreamUpdateSource: 'https://github.com/Niko1221/Strata/releases',
 }

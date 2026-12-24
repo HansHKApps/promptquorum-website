@@ -141473,5 +141473,194 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "c83ab28b-226c-4835-9131-7895dc5db32a",
+    "slug": "/power-local-llm/pocketpal-ai-review",
+    "date": "2026-12-24T22:22:10.898Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PocketPal AI Review: Open-Source Local Chat App",
+        "new": "Before You Install PocketPal AI: What Costs Money"
+      }
+    ],
+    "reason": "Title test (pair 5): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "pocketpal",
+      "pocketpal ai",
+      "pocket pal"
+    ],
+    "angle": "what costs money and what leaves the phone",
+    "baseline": {
+      "position": 7.1,
+      "impressions": 11723,
+      "clicks": 63,
+      "ctr": 0.005374051010833405,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4ab7a3e5-3f48-478b-9b0e-e75b243bdcc4",
+    "slug": "/power-local-llm/koboldcpp-review",
+    "date": "2026-12-24T22:26:35.194Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "KoboldCpp: Download, System Requirements, Models per VRAM",
+        "new": "Before You Install KoboldCpp: Watch for Fake Sites"
+      }
+    ],
+    "reason": "Title test (pair 7): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "koboldcpp",
+      "kobold cpp",
+      "koboldcpp download"
+    ],
+    "angle": "the fake download sites",
+    "baseline": {
+      "position": 8.6,
+      "impressions": 9677,
+      "clicks": 19,
+      "ctr": 0.0019634184147979744,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c6532915-213a-43fe-accd-b8c33bbef0d0",
+    "slug": "/power-local-llm/stable-diffusion-forge-review",
+    "date": "2026-12-24T22:29:35.826Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stable Diffusion WebUI Forge: Install & VRAM by GPU",
+        "new": "Before You Install Stable Diffusion Forge: No Updates"
+      }
+    ],
+    "reason": "Title test (pair 4): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "stable diffusion webui forge",
+      "stable diffusion forge",
+      "stable-diffusion-webui-forge"
+    ],
+    "angle": "RTX 50 cards and the bundled PyTorch",
+    "baseline": {
+      "position": 6.9,
+      "impressions": 15015,
+      "clicks": 54,
+      "ctr": 0.0035964035964035964,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "01c4820b-e53c-42e5-b057-bd906f572067",
+    "slug": "/power-local-llm/stableswarmui-review",
+    "date": "2026-12-24T22:32:10.412Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SwarmUI Review 2026: Multi-GPU Web UI vs ComfyUI",
+        "new": "Before You Install SwarmUI: Check Before Sharing"
+      }
+    ],
+    "reason": "Title test (pair 6): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "swarmui",
+      "swarm ui",
+      "stableswarmui"
+    ],
+    "angle": "sharing is validated for trusted people only",
+    "baseline": {
+      "position": 7.9,
+      "impressions": 11416,
+      "clicks": 22,
+      "ctr": 0.0019271198318149966,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e309cbd2-c65d-4ced-8055-bfe7984afbd6",
+    "slug": "/power-local-llm/swerve-ai-review",
+    "date": "2026-12-24T22:36:27.484Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Swerve AI Review: Privacy, Price, 18+ Rating and Android",
+        "new": "Before You Install Swerve AI: Privacy and Age Limits"
+      }
+    ],
+    "reason": "Title test (pair 2): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "swerve ai",
+      "swerve",
+      "swerve app"
+    ],
+    "angle": "ad-network sharing and the store age ratings",
+    "baseline": {
+      "position": 7.1,
+      "impressions": 18013,
+      "clicks": 63,
+      "ctr": 0.0034974740465219564,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "99b72f28-28a9-493c-b2d6-758031e47626",
+    "slug": "/power-local-llm/vast-ai-review",
+    "date": "2026-12-24T22:37:56.157Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Vast.ai Review 2026: Marketplace Prices vs Reliability",
+        "new": "Before You Rent on Vast.ai: Who Can Access Your Files"
+      }
+    ],
+    "reason": "Title test (pair 3): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "vast ai",
+      "vast.ai",
+      "vast ai review"
+    ],
+    "angle": "hosts can technically access files",
+    "baseline": {
+      "position": 6.8,
+      "impressions": 16314,
+      "clicks": 9,
+      "ctr": 0.0005516734093416697,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2585ece9-6070-4faa-93fb-ffeb94b1a5e7",
+    "slug": "/power-local-llm/strata-review",
+    "date": "2026-12-24T22:45:25.777Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Strata Review: Run a 125B Open Model on a Gaming PC",
+        "new": "Before You Install Strata: the Windows App Is Unsigned"
+      }
+    ],
+    "reason": "Title test (pair 1): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "strata llm",
+      "strata",
+      "strata desktop"
+    ],
+    "angle": "the chat agent reads files without asking",
+    "baseline": {
+      "position": 7.7,
+      "impressions": 31493,
+      "clicks": 99,
+      "ctr": 0.0031435557107928748,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]
