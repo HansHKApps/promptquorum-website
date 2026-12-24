@@ -35,6 +35,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "selene-review",
+        "title": "Selene Review: Desktop AI Agent App With Ollama Support and MIT Licence",
+        "url": "/power-local-llm/selene-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "thunderai-review",
         "title": "ThunderAI Review: A Thunderbird Add-on for AI Email Help with Cloud or Local Models",
         "url": "/power-local-llm/thunderai-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-cpu-only-llm",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 517,
+    "totalCount": 518,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 145,
+    "totalCount": 146,
     "capped": true
   },
   "LocalAI": {
@@ -5727,14 +5727,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "selene-review",
+        "title": "Selene Review: Desktop AI Agent App With Ollama Support and MIT Licence",
+        "url": "/power-local-llm/selene-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 287,
+    "totalCount": 288,
     "capped": true
   },
   "Piper TTS": {
@@ -20069,6 +20069,28 @@
         "title": "5ire Review: Desktop AI Assistant and MCP Client With a Local Knowledge Base",
         "url": "/power-local-llm/5ire-review",
         "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Selene": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "selene-review",
+        "title": "Selene Review: Desktop AI Agent App With Ollama Support and MIT Licence",
+        "url": "/power-local-llm/selene-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
