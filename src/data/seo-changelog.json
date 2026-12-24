@@ -141554,5 +141554,32 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "01c4820b-e53c-42e5-b057-bd906f572067",
+    "slug": "/power-local-llm/stableswarmui-review",
+    "date": "2026-12-24T22:32:10.412Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SwarmUI Review 2026: Multi-GPU Web UI vs ComfyUI",
+        "new": "Before You Install SwarmUI: Check Before Sharing"
+      }
+    ],
+    "reason": "Title test (pair 6): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "swarmui",
+      "swarm ui",
+      "stableswarmui"
+    ],
+    "angle": "sharing is validated for trusted people only",
+    "baseline": {
+      "position": 7.9,
+      "impressions": 11416,
+      "clicks": 22,
+      "ctr": 0.0019271198318149966,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]
