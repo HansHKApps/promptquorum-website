@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 590 listed projects."
+          "title": "The 14 categories of the directory, covering 598 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11214,6 +11214,24 @@
       ],
       "images": []
     },
+    "thunderai-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "stability-matrix-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
@@ -11232,7 +11250,7 @@
       ],
       "images": []
     },
-    "guaardvark-review": {
+    "upscayl-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",
@@ -11250,7 +11268,7 @@
       ],
       "images": []
     },
-    "upscayl-review": {
+    "alh-pro-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",
@@ -11394,10 +11412,82 @@
       ],
       "images": []
     },
+    "bloks-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "vibe-transcribe-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "localtext2voice-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "dictate-keyboard-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "speakoflow-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
@@ -11596,6 +11686,24 @@
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "writeopia-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
@@ -14634,6 +14742,24 @@
       ],
       "images": []
     },
+    "feeds-fun-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "handy-review": {
       "dateModified": "2026-12-12",
       "lastFactChecked": null,
@@ -14746,6 +14872,24 @@
       "dateModified": "2026-12-11",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "tero-subtitler-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
