@@ -281,6 +281,7 @@ import { article as a_logseq_review } from './articles/logseq-review'
 import { article as a_anarlog_review } from './articles/anarlog-review'
 import { article as a_searxng_review } from './articles/searxng-review'
 import { article as a_linkwarden_review } from './articles/linkwarden-review'
+import { article as a_kuku_review } from './articles/kuku-review'
 import { article as a_feeds_fun_review } from './articles/feeds-fun-review'
 import { article as a_handy_review } from './articles/handy-review'
 import { article as a_fluidvoice_review } from './articles/fluidvoice-review'
@@ -1257,6 +1258,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'anarlog-review':                                a_anarlog_review,
   'searxng-review':                                a_searxng_review,
   'linkwarden-review':                             a_linkwarden_review,
+  'kuku-review':                                   a_kuku_review,
   'feeds-fun-review':                              a_feeds_fun_review,
   'handy-review':                                  a_handy_review,
   'fluidvoice-review':                             a_fluidvoice_review,

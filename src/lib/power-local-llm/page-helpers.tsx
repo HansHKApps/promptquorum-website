@@ -1332,6 +1332,7 @@ const HUB_THEMES: Array<{
       'refto-review',
       'vostlinx-review',
       'linkwarden-review',
+      'kuku-review',
       'feeds-fun-review',
       'blinko-review',
       'tolaria-review',

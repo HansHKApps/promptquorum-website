@@ -781,6 +781,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'anarlog-review':                           'anarlog-review',
   'searxng-review':                           'searxng-review',
   'linkwarden-review':                        'linkwarden-review',
+  'kuku-review':                              'kuku-review',
   'feeds-fun-review':                         'feeds-fun-review',
   'tolaria-review':                           'tolaria-review',
   'subtitle-edit-review':                     'subtitle-edit-review',

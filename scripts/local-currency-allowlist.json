@@ -240,6 +240,10 @@
     "src/lib/power-local-llm/articles/futo-voice-input-review.ts": {
       "reason": "The only dollar amount is the optional one-time licence for FUTO Keyboard and FUTO Voice Input, listed as $7 on FUTO Pay (pay2.futo.org) by the maker, FUTO Holdings, Inc.; a vendor-listed software licence price, no hardware or retail prices.",
       "date": "2026-12-24"
+    },
+    "src/lib/power-local-llm/articles/kuku-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices from kuku.mom: the Pro plan per month, the Team plan per seat per month and the free plan price, stated in US dollars on its pricing page; the Gemini key costs are billed by Google. No hardware or retail prices.",
+      "date": "2026-12-24"
     }
   }
 }

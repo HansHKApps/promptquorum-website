@@ -707,6 +707,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'searxng-review',
   // Linkwarden review (Productivity & Knowledge Tools, self-hosted bookmark manager) — 2026-10-24
   'linkwarden-review',
+  // Kuku review (Productivity & Knowledge Tools, Mac Markdown notes with Gemini AI chat and on-device meeting notes) — 2026-12-24
+  'kuku-review',
   // Feeds Fun review (Productivity & Knowledge Tools, self-hosted news reader with LLM tagging) — 2026-12-24
   'feeds-fun-review',
   // Tolaria review (Productivity & Knowledge Tools, Markdown notes with Git and AI agents) — 2026-10-24
