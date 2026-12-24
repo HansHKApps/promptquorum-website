@@ -1383,6 +1383,7 @@ const HUB_THEMES: Array<{
       'voiceink-review',
       'superwhisper-review',
       'yap-dictation-review',
+      'bloks-review',
       'vibe-transcribe-review',
       'futo-voice-input-review',
       'macparakeet-review',

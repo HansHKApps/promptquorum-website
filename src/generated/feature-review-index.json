@@ -2164,6 +2164,11 @@
     "urlSlug": "yap-dictation-review",
     "url": "/power-local-llm/yap-dictation-review"
   },
+  "bloks": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bloks-review",
+    "url": "/power-local-llm/bloks-review"
+  },
   "vibe-transcribe": {
     "cluster": "power-local-llm",
     "urlSlug": "vibe-transcribe-review",

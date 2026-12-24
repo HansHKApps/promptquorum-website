@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "alibaba-cloud-vs-tencent-cloud-gpu-ai",
         "title": "AutoDL Pricing 2026: A100 80 GB vs Alibaba Cloud & Tencent GPU",
@@ -72,17 +80,9 @@
         "url": "/local-llms/fastest-local-llms-low-end-pcs",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-cost-calculator-build-vs-rent-2026",
-        "title": "Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026",
-        "url": "/local-llms/local-llm-cost-calculator-build-vs-rent-2026",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 511,
+    "totalCount": 512,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 144,
+    "totalCount": 145,
     "capped": true
   },
   "LocalAI": {
@@ -3038,7 +3038,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "Atlarix": {
@@ -8796,7 +8796,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Zed": {
@@ -9132,7 +9132,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 44,
+    "totalCount": 45,
     "capped": true
   },
   "MaxKB": {
@@ -10436,7 +10436,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "multica": {
@@ -10451,6 +10451,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agentic-inbox-review",
         "title": "Agentic Inbox Review: A Self-Hosted Email Client With an AI Agent",
         "url": "/power-local-llm/agentic-inbox-review",
@@ -10458,7 +10466,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "nanobot": {
@@ -14213,6 +14221,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "paperclip-review",
         "title": "Paperclip Review: Open-Source Control Plane for AI Agent Teams",
         "url": "/power-local-llm/paperclip-review",
@@ -14228,7 +14244,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "LibreTranslate": {
@@ -15592,6 +15608,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -15654,17 +15678,9 @@
         "url": "/power-local-llm/best-cloud-gpu-providers",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-models-tool-calling",
-        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
-        "url": "/power-local-llm/best-local-models-tool-calling",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 354,
+    "totalCount": 355,
     "capped": true
   },
   "Qdrant": {
@@ -18649,6 +18665,36 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Bloks": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "bloks-review",
+        "title": "Bloks Review: Desktop App for a Team of AI Agents",
+        "url": "/power-local-llm/bloks-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Vibe": {
