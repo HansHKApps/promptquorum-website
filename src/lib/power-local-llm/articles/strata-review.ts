@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Posten': 'Modelldateien', 'Kosten (USD)': 'Kein Preis genannt; eigene Lizenzen gelten' },
           { 'Posten': 'Das Projekt unterstützen', 'Kosten (USD)': 'Optional, über [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Aus der README gelesen am 23. Oktober 2026. Sie lädt außerdem Sponsoren ein, über das [GitHub-Profil](https://github.com/Niko1221) des Maintainers Kontakt aufzunehmen. Die eigentlichen Kosten verursacht der Modell-Download: laut README etwa 40 bis 70 GB.',
+        note: 'Aus der README gelesen am 23. Oktober 2026. Sie lädt außerdem Sponsoren ein, über das [GitHub-Profil](https://github.com/Niko1221) des Maintainers Kontakt aufzunehmen. Die eigentlichen Kosten verursacht der Modell-Download: laut README etwa 40 bis 70 GB. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -864,7 +864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Elemento': 'Archivos de modelo', 'Coste (USD)': 'Sin precio indicado; rigen sus licencias' },
           { 'Elemento': 'Apoyar el proyecto', 'Coste (USD)': 'Opcional, vía [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Leído en el README el 23 de octubre de 2026. También invita a los patrocinadores a ponerse en contacto a través del [perfil de GitHub](https://github.com/Niko1221) del responsable. El coste real es la descarga del modelo: de unos 40 a 70 GB según el README.',
+        note: 'Leído en el README el 23 de octubre de 2026. También invita a los patrocinadores a ponerse en contacto a través del [perfil de GitHub](https://github.com/Niko1221) del responsable. El coste real es la descarga del modelo: de unos 40 a 70 GB según el README. Los precios en tu país pueden variar según impuestos locales.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Fichiers de modèle', 'Coût (USD)': 'Aucun prix indiqué ; licences propres' },
           { 'Élément': 'Soutenir le projet', 'Coût (USD)': 'Facultatif, via [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Relevé dans le README le 23 octobre 2026. Il invite aussi les sponsors à prendre contact via le [profil GitHub](https://github.com/Niko1221) du mainteneur. Le vrai coût est le téléchargement du modèle : environ 40 à 70 GB selon le README.',
+        note: 'Relevé dans le README le 23 octobre 2026. Il invite aussi les sponsors à prendre contact via le [profil GitHub](https://github.com/Niko1221) du mainteneur. Le vrai coût est le téléchargement du modèle : environ 40 à 70 GB selon le README. Prix en dollars US ; les prix en France peuvent varier.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1530,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'モデルファイル', '費用（USD）': '価格の記載なし。個別のライセンスが適用' },
           { '項目': 'プロジェクトを支援する', '費用（USD）': '任意。[Buy Me a Coffee](https://buymeacoffee.com/strataengine)から' },
         ],
-        note: '2026年10月23日にREADMEで確認しました。READMEはスポンサーに対し、メンテナーの[GitHubプロフィール](https://github.com/Niko1221)から連絡するよう案内もしています。実質的な負担はモデルのダウンロードで、READMEによれば約40〜70 GBです。',
+        note: '2026年10月23日にREADMEで確認しました。READMEはスポンサーに対し、メンテナーの[GitHubプロフィール](https://github.com/Niko1221)から連絡するよう案内もしています。実質的な負担はモデルのダウンロードで、READMEによれば約40〜70 GBです。 価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1863,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Arquivos de modelo', 'Custo (USD)': 'Sem preço listado; valem licenças próprias' },
           { 'Item': 'Apoiar o projeto', 'Custo (USD)': 'Opcional, via [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: 'Lido no README em 23 de outubro de 2026. Ele também convida patrocinadores a entrar em contato pelo [perfil no GitHub](https://github.com/Niko1221) do mantenedor. O custo real é o download do modelo: cerca de 40 a 70 GB, segundo o README.',
+        note: 'Lido no README em 23 de outubro de 2026. Ele também convida patrocinadores a entrar em contato pelo [perfil no GitHub](https://github.com/Niko1221) do mantenedor. O custo real é o download do modelo: cerca de 40 a 70 GB, segundo o README. Os preços no Brasil podem variar bastante devido a impostos de importação.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2862,7 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '모델 파일', '비용(USD)': '표기된 가격 없음, 자체 라이선스 적용' },
           { '항목': '프로젝트 후원', '비용(USD)': '선택 사항, [Buy Me a Coffee](https://buymeacoffee.com/strataengine)' },
         ],
-        note: '2026년 10월 23일에 README에서 확인한 내용입니다. 스폰서는 관리자의 [GitHub 프로필](https://github.com/Niko1221)을 통해 연락해 달라고 안내합니다. 실제 비용은 모델 다운로드이며, README 기준 약 40~70 GB입니다.',
+        note: '2026년 10월 23일에 README에서 확인한 내용입니다. 스폰서는 관리자의 [GitHub 프로필](https://github.com/Niko1221)을 통해 연락해 달라고 안내합니다. 실제 비용은 모델 다운로드이며, README 기준 약 40~70 GB입니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       gettingStarted: {
         id: 'getting-started',

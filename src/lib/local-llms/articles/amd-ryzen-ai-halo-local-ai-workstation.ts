@@ -321,6 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Konfiguration': '128 GB (Ryzen AI Max+ 395)', 'US-Preis': '3.999,99 $', 'Verkäufer': 'Micro Center (USA)', 'Quelldatum': '2026-06-13 (HotHardware)' },
           { 'Konfiguration': '192 GB (Ryzen AI Max+ PRO 495)', 'US-Preis': '7.299,99 $', 'Verkäufer': 'Micro Center (USA), nur im Laden', 'Quelldatum': '2026-10-14 (BornCity)' },
         ],
+        note: 'Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       overview: {
         id: 'overview',
@@ -553,6 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuration': '128 Go (Ryzen AI Max+ 395)', 'Prix US': '$3,999.99', 'Vendeur': 'Micro Center (États-Unis)', 'Date de la source': '2026-06-13 (HotHardware)' },
           { 'Configuration': '192 Go (Ryzen AI Max+ PRO 495)', 'Prix US': '$7,299.99', 'Vendeur': 'Micro Center (États-Unis), en magasin uniquement', 'Date de la source': '2026-10-14 (BornCity)' },
         ],
+        note: 'Prix en dollars US ; les prix en France peuvent varier.',
       },
       overview: {
         id: 'overview',
@@ -785,6 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '構成': '128GB（Ryzen AI Max+ 395）', '米国価格': '$3,999.99', '販売元': 'Micro Center（米国）', '情報源の日付': '2026-06-13（HotHardware）' },
           { '構成': '192GB（Ryzen AI Max+ PRO 495）', '米国価格': '$7,299.99', '販売元': 'Micro Center（米国）、実店舗のみ', '情報源の日付': '2026-10-14（BornCity）' },
         ],
+        note: '価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
       },
       overview: {
         id: 'overview',
@@ -1247,6 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuración': '128 GB (Ryzen AI Max+ 395)', 'Precio en EE. UU.': '$3,999.99', 'Vendedor': 'Micro Center (EE. UU.)', 'Fecha de la fuente': '2026-06-13 (HotHardware)' },
           { 'Configuración': '192 GB (Ryzen AI Max+ PRO 495)', 'Precio en EE. UU.': '$7,299.99', 'Vendedor': 'Micro Center (EE. UU.), solo en tiendas', 'Fecha de la fuente': '2026-10-14 (BornCity)' },
         ],
+        note: 'Los precios en tu país pueden variar según impuestos locales.',
       },
       overview: {
         id: 'overview',
@@ -1942,6 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성': '128GB (Ryzen AI Max+ 395)', '미국 가격': '$3,999.99', '판매처': 'Micro Center(미국)', '출처 날짜': '2026-06-13 (HotHardware)' },
           { '구성': '192GB (Ryzen AI Max+ PRO 495)', '미국 가격': '$7,299.99', '판매처': 'Micro Center(미국), 오프라인 매장 전용', '출처 날짜': '2026-10-14 (BornCity)' },
         ],
+        note: '가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       overview: {
         id: 'overview',

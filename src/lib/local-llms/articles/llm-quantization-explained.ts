@@ -1172,6 +1172,7 @@ schema: {
             { 'Configuración': 'Mac Studio M5 Ultra (96 GB+)', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidad': 'Aún no evaluado', 'Complejidad': 'Baja (plug & play)' },
           ],
           columns: ['Configuración', 'Modelo', 'Velocidad', 'Complejidad'],
+          note: 'Los precios en tu país pueden variar según impuestos locales.',
         },
         regionalContext: {
           id: 'regional-context',
@@ -2752,6 +2753,7 @@ schema: {
             { 'Setup': 'Mac Studio M5 Ultra (96 GB+)', 'Modelo': 'Llama 3.3 70B Q4', 'Velocidade': 'Ainda não avaliado', 'Complexidade': 'Baixa (plug & play)' },
           ],
           columns: ['Setup', 'Modelo', 'Velocidade', 'Complexidade'],
+          note: 'Os preços no Brasil podem variar bastante devido a impostos de importação.',
         },
         regionalContext: {
           id: 'regional-context',
@@ -6331,6 +6333,7 @@ schema: {
             { '구성': 'Mac Studio M5 Ultra (96 GB~)', '모델': 'Llama 3.3 70B Q4', '속도': '아직 미측정', '복잡도': '낮음 (플러그 앤 플레이)' },
           ],
           columns: ['구성', '모델', '속도', '복잡도'],
+          note: '가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
         },
         regionalContext: {
           id: 'regional-context',

@@ -344,6 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Elección': 'Windows gama media', 'Laptop': 'Laptop RTX 5070 Ti', 'Memoria': '12 GB de VRAM', 'Ejecuta': 'Modelos de 7B–13B, ~50 tok/s', 'Precio': '~$1,999' },
             { 'Elección': 'Económica', 'Laptop': 'Laptop RTX 5070', 'Memoria': '8 GB de VRAM', 'Ejecuta': 'Solo modelos de 7B', 'Precio': '~$1,600' },
           ],
+          note: 'Los precios en tu país pueden variar según impuestos locales.',
         },
         'gpu-specs': {
           id: 'gpu-specs',
@@ -833,6 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Escolha': 'Windows intermediário', 'Notebook': 'Notebook RTX 5070 Ti', 'Memória': '12 GB de VRAM', 'Executa': 'Modelos 7B–13B, ~50 tok/s', 'Preço': '~US$ 1,999' },
             { 'Escolha': 'Mais barato', 'Notebook': 'Notebook RTX 5070', 'Memória': '8 GB de VRAM', 'Executa': 'Só modelos 7B', 'Preço': '~US$ 1,600' },
           ],
+          note: 'Os preços no Brasil podem variar bastante devido a impostos de importação.',
         },
         'gpu-specs': {
           id: 'gpu-specs',
@@ -1077,6 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Auswahl': 'Windows-Mittelklasse', 'Laptop': 'RTX 5070 Ti Laptop', 'Speicher': '12 GB VRAM', 'Läuft': '7B–13B-Modelle, ~50 tok/s', 'Preis': '~$1.999' },
             { 'Auswahl': 'Günstig', 'Laptop': 'RTX 5070 Laptop', 'Speicher': '8 GB VRAM', 'Läuft': 'Nur 7B-Modelle', 'Preis': '~$1.600' },
           ],
+          note: 'Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         },
         'gpu-specs': {
           id: 'gpu-specs',
@@ -1321,6 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Choix': 'Windows milieu de gamme', 'Ordinateur': 'Portable RTX 5070 Ti', 'Mémoire': '12 GB VRAM', 'Exécute': 'Modèles 7B–13B, ~50 tok/s', 'Prix': '~$1 999' },
             { 'Choix': 'Petit budget', 'Ordinateur': 'Portable RTX 5070', 'Mémoire': '8 GB VRAM', 'Exécute': 'Modèles 7B uniquement', 'Prix': '~$1 600' },
           ],
+          note: 'Prix en dollars US ; les prix en France peuvent varier.',
         },
         'gpu-specs': {
           id: 'gpu-specs',
@@ -1565,6 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { '選び方': 'Windowsミドルレンジ', 'ノートPC': 'RTX 5070 Tiノート', 'メモリ': '12 GB VRAM', '動作目安': '7B～13Bモデル、～50 tok/s', '価格': '～$1,999' },
             { '選び方': '低予算', 'ノートPC': 'RTX 5070ノート', 'メモリ': '8 GB VRAM', '動作目安': '7Bモデルのみ', '価格': '～$1,600' },
           ],
+          note: '価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
         },
         'gpu-specs': {
           id: 'gpu-specs',
@@ -2053,6 +2058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '추천': 'Windows 중급형', '노트북': 'RTX 5070 Ti 노트북', '메모리': '12 GB VRAM', '실행 가능': '7B~13B 모델, ~50 tok/s', '가격': '~$1,999' },
         { '추천': '예산형', '노트북': 'RTX 5070 노트북', '메모리': '8 GB VRAM', '실행 가능': '7B 모델 전용', '가격': '~$1,600' },
       ],
+      note: '가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
     },
     'gpu-specs': {
       id: 'gpu-specs',

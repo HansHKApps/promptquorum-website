@@ -1745,6 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ThreadのUSBドングルはどれ?',
         content:
           '**ThreadのUSBドングルには、Zigbeeも同時に使う必要がなければ、Home Assistant Connect ZBT-2($49/€45)を選びましょう。** ZBT-2はThreadとZigbeeのどちらか一方だけを動かします。1本のドングルでThreadとZigbeeを同時に使うなら、SONOFF Dongle Plus MG24(約$35.50)です。SONOFF ZBDongle-E(約$20〜27)はZigbee専用で、ConBee IIIは別途書き込むOpenThreadファームウェアが必要で、こちらも同時には1つのモードだけです。すでにお持ちのスマートスピーカーやハブがThreadボーダールーターの場合もあるため、購入前に確認してください。',
+        note: '価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
       },
       topPicks: {
         id: 'top-picks',
@@ -2561,6 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qual dongle USB Thread escolher?',
         content:
           '**Compre o Home Assistant Connect ZBT-2 ($49/€45) como dongle USB Thread, a menos que você também precise de Zigbee ao mesmo tempo.** O ZBT-2 executa Thread ou Zigbee, um de cada vez. Para Thread e Zigbee juntos em um único dongle, escolha o SONOFF Dongle Plus MG24 (~$35,50). O SONOFF ZBDongle-E (~$20–27) é só Zigbee, e o ConBee III exige um firmware OpenThread gravado separadamente, também com um modo por vez. Uma caixa de som inteligente ou um hub que você já tem pode ser um roteador de borda Thread: confira antes de comprar.',
+        note: 'Os preços no Brasil podem variar bastante devido a impostos de importação.',
       },
       topPicks: {
         id: 'top-picks',
@@ -3377,6 +3379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Thread USB 동글, 어떤 것을 살까요?',
         content:
           '**Zigbee를 동시에 쓸 필요가 없다면 Thread USB 동글로 Home Assistant Connect ZBT-2($49/€45)를 선택하세요.** ZBT-2는 Thread와 Zigbee 중 한 번에 하나만 실행합니다. 동글 하나로 Thread와 Zigbee를 함께 쓰려면 SONOFF Dongle Plus MG24(약 $35.50)를 선택하세요. SONOFF ZBDongle-E(약 $20~27)는 Zigbee 전용이고, ConBee III는 별도로 플래시하는 OpenThread 펌웨어가 필요하며 역시 한 번에 한 모드만 쓸 수 있습니다. 이미 가지고 있는 스마트 스피커나 허브가 Thread 보더 라우터일 수 있으니 구매 전에 확인하세요.',
+        note: '가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       topPicks: {
         id: 'top-picks',

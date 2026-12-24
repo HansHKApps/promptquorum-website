@@ -311,7 +311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Konfiguration': '128 GB / 4 TB', 'US-Preis (gesehen)': '6.950 $', 'Quelle und Datum': 'ServeTheHome, 2026-10-03', 'Status': 'Gemeldet; OEM-Preise variieren' },
           { 'Konfiguration': '64 GB (nur OEM)', 'US-Preis (gesehen)': 'Ab 4.999 $', 'Quelle und Datum': 'NVIDIA-Blog, 2026-10-02', 'Status': 'Ab 2026-10-23 über sechs OEMs erhältlich' },
         ],
-        note: 'Die Produktseite von NVIDIA nennt keinen Preis und verweist Käufer auf den NVIDIA Marketplace und Handelspartner. Der am 2026-07-06 veröffentlichte Test von StorageReview nannte für die Founders Edition 4.699 $ und vermerkte, dass einige OEM-Systeme noch für rund 4.000 $ verkauft wurden. Unsere Quellen widersprechen sich dazu, was ein Gerät mit 128 GB heute kostet; deshalb ist jede Zeile datiert.',
+        note: 'Die Produktseite von NVIDIA nennt keinen Preis und verweist Käufer auf den NVIDIA Marketplace und Handelspartner. Der am 2026-07-06 veröffentlichte Test von StorageReview nannte für die Founders Edition 4.699 $ und vermerkte, dass einige OEM-Systeme noch für rund 4.000 $ verkauft wurden. Unsere Quellen widersprechen sich dazu, was ein Gerät mit 128 GB heute kostet; deshalb ist jede Zeile datiert. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       overview: {
         id: 'overview',
@@ -530,7 +530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuration': '128 Go / 4 To', 'Prix US relevé': '$6,950', 'Source et date': 'ServeTheHome, 2026-10-03', 'Statut': 'Signalé ; les prix OEM varient' },
           { 'Configuration': '64 Go (OEM uniquement)', 'Prix US relevé': 'À partir de $4,999', 'Source et date': 'Blog NVIDIA, 2026-10-02', 'Statut': "Disponible à partir du 2026-10-23 via six OEM" },
         ],
-        note: "La page produit de NVIDIA n'affiche aucun prix et renvoie les acheteurs vers le NVIDIA Marketplace et ses revendeurs partenaires. Le test de StorageReview, publié le 2026-07-06, situait la Founders Edition à $4,699 et notait que certains systèmes OEM se vendaient encore autour de $4,000. Nos sources se contredisent sur le prix actuel d'une machine de 128 Go, c'est pourquoi chaque ligne est datée.",
+        note: "La page produit de NVIDIA n'affiche aucun prix et renvoie les acheteurs vers le NVIDIA Marketplace et ses revendeurs partenaires. Le test de StorageReview, publié le 2026-07-06, situait la Founders Edition à $4,699 et notait que certains systèmes OEM se vendaient encore autour de $4,000. Nos sources se contredisent sur le prix actuel d'une machine de 128 Go, c'est pourquoi chaque ligne est datée. Prix en dollars US ; les prix en France peuvent varier.",
       },
       overview: {
         id: 'overview',
@@ -749,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '構成': '128GB / 4TB', '米国価格': '$6,950', '情報源と日付': 'ServeTheHome、2026-10-03', '状況': '報道ベース。OEM価格は異なる' },
           { '構成': '64GB（OEMのみ）', '米国価格': '$4,999から', '情報源と日付': 'NVIDIAブログ、2026-10-02', '状況': 'OEM 6社経由で2026-10-23から入手可能' },
         ],
-        note: 'NVIDIAの製品ページには価格が載っておらず、NVIDIA Marketplaceと小売パートナーへ案内しています。2026-07-06公開のStorageReviewのレビューは、Founders Editionを$4,699とし、一部のOEM機は当時もなお$4,000前後で販売されていたと記しています。128GB機の現在の価格については情報源の間で食い違いがあるため、各行に日付を付けています。',
+        note: 'NVIDIAの製品ページには価格が載っておらず、NVIDIA Marketplaceと小売パートナーへ案内しています。2026-07-06公開のStorageReviewのレビューは、Founders Editionを$4,699とし、一部のOEM機は当時もなお$4,000前後で販売されていたと記しています。128GB機の現在の価格については情報源の間で食い違いがあるため、各行に日付を付けています。 価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
       },
       overview: {
         id: 'overview',
@@ -1185,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuración': '128 GB / 4 TB', 'Precio en EE. UU.': '$6,950', 'Fuente y fecha': 'ServeTheHome, 2026-10-03', 'Estado': 'Informado; los precios OEM varían' },
           { 'Configuración': '64 GB (solo OEM)', 'Precio en EE. UU.': 'Desde $4,999', 'Fuente y fecha': 'Blog de NVIDIA, 2026-10-02', 'Estado': 'Disponible desde el 2026-10-23 con seis OEM' },
         ],
-        note: 'La página de producto de NVIDIA no muestra precio y remite a los compradores al NVIDIA Marketplace y a socios minoristas. La reseña de StorageReview, publicada el 2026-07-06, situó la Founders Edition en $4,699 y señaló que algunos sistemas OEM aún se vendían cerca de $4,000. Nuestras fuentes se contradicen sobre cuánto cuesta hoy una unidad de 128 GB, por eso cada línea lleva fecha.',
+        note: 'La página de producto de NVIDIA no muestra precio y remite a los compradores al NVIDIA Marketplace y a socios minoristas. La reseña de StorageReview, publicada el 2026-07-06, situó la Founders Edition en $4,699 y señaló que algunos sistemas OEM aún se vendían cerca de $4,000. Nuestras fuentes se contradicen sobre cuánto cuesta hoy una unidad de 128 GB, por eso cada línea lleva fecha. Los precios en tu país pueden variar según impuestos locales.',
       },
       overview: {
         id: 'overview',
@@ -1841,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성': '128GB / 4TB', '미국 가격': '$6,950', '출처 및 날짜': 'ServeTheHome, 2026-10-03', '상태': '보도된 가격, OEM 가격은 다양함' },
           { '구성': '64GB(OEM 전용)', '미국 가격': '$4,999부터', '출처 및 날짜': 'NVIDIA 블로그, 2026-10-02', '상태': 'OEM 여섯 곳을 통해 2026-10-23부터 구매 가능' },
         ],
-        note: 'NVIDIA 제품 페이지에는 가격이 없으며 구매자를 NVIDIA 마켓플레이스와 리테일 파트너로 안내합니다. 2026-07-06에 게시된 StorageReview 리뷰는 Founders Edition을 $4,699로 기재했고, 일부 OEM 시스템은 여전히 $4,000 안팎에 판매된다고 언급했습니다. 현재 128GB 모델의 가격에 대해서는 저희가 확인한 출처들이 서로 상충하며, 그래서 항목마다 날짜를 표기했습니다.',
+        note: 'NVIDIA 제품 페이지에는 가격이 없으며 구매자를 NVIDIA 마켓플레이스와 리테일 파트너로 안내합니다. 2026-07-06에 게시된 StorageReview 리뷰는 Founders Edition을 $4,699로 기재했고, 일부 OEM 시스템은 여전히 $4,000 안팎에 판매된다고 언급했습니다. 현재 128GB 모델의 가격에 대해서는 저희가 확인한 출처들이 서로 상충하며, 그래서 항목마다 날짜를 표기했습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       overview: {
         id: 'overview',
