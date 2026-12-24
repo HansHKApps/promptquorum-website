@@ -6222,7 +6222,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 586 listed projects."
+          "title": "The 14 categories of the directory, covering 587 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11182,6 +11182,24 @@
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "keeploop-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
@@ -17209,7 +17227,7 @@
       "images": []
     },
     "audiosmith-review": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
       "hasSections": true,
@@ -21820,7 +21838,7 @@
       "images": []
     },
     "best-balcony-solar-kits-2026": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -22647,7 +22665,7 @@
       ]
     },
     "growatt-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22665,27 +22683,27 @@
       "images": [
         {
           "url": "/images/growatt-balcony-solar-snapshot-en.svg",
-          "title": "Founded 2011 in Shenzhen; a 15-year inverter manufacturer, not a balcony-solar startup. Not listed; third Hong Kong IPO filing in June 2026."
+          "title": "Founded 2011; headquarters Shenzhen; factories in Huizhou and Haiphong; no listing reported. Sources: Growatt, KrAsia, EnergyTrend, PV Tech, read on 23 December 2026."
         },
         {
           "url": "/images/growatt-balcony-solar-timeline-en.svg",
-          "title": "NEO microinverter and NOAH battery launches, per press coverage (pv magazine, April 2024)."
+          "title": "NEO, NOAH, NEXA and AURA dates as stated by Growatt and pv magazine, read on 23 December 2026."
         },
         {
           "url": "/images/growatt-balcony-solar-lineup-en.svg",
-          "title": "Base and maximum expandable capacity as officially listed."
+          "title": "Capacities as listed on Growatt's English product pages, read on 23 December 2026."
         },
         {
           "url": "/images/growatt-balcony-solar-markets-en.svg",
-          "title": "Germany is the only country where we found Growatt's own balcony-product pages and retailer listings; certificates were not verified."
+          "title": "Grid-rule documents listed on Growatt's English product pages; PromptQuorum did not open them. Read on 23 December 2026."
         },
         {
           "url": "/images/growatt-balcony-solar-position-en.svg",
-          "title": "Growatt is primarily an inverter manufacturer whose NEO line extends into the balcony/microinverter niche."
+          "title": "PromptQuorum's grouping of the balcony solar supply chain; Growatt describes itself as a distributed energy solution provider."
         },
         {
           "url": "/images/growatt-balcony-solar-position-note-en.svg",
-          "title": "Growatt's own claim (S&P Global, residential PV inverters, 2024) and the Frost & Sullivan figure cited in its 2026 prospectus coverage (residential energy-storage inverters, 2025) measure different categories and years, shown separately here."
+          "title": "Growatt's own claim (S&P Global, 2024) and the Frost & Sullivan figure in its prospectus coverage (2025) measure different things."
         }
       ]
     },
@@ -22708,7 +22726,7 @@
       "images": []
     },
     "deye-microinverter-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22723,35 +22741,10 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/deye-microinverter-balcony-solar-snapshot-en.svg",
-          "title": "Ningbo, China; restructured with new capital in 2007, listed on the Shanghai Stock Exchange since April 2021."
-        },
-        {
-          "url": "/images/deye-microinverter-balcony-solar-timeline-en.svg",
-          "title": "G4 microinverter series and battery-storage BK series launch dates per PV trade press."
-        },
-        {
-          "url": "/images/deye-microinverter-balcony-solar-lineup-en.svg",
-          "title": "AC output as officially listed across the G4 microinverter line."
-        },
-        {
-          "url": "/images/deye-microinverter-balcony-solar-markets-en.svg",
-          "title": "Country-specific grid-code certifications listed directly on Deye's product pages."
-        },
-        {
-          "url": "/images/deye-microinverter-balcony-solar-position-en.svg",
-          "title": "Deye's balcony-relevant microinverter line is a distinct product category from its larger hybrid/string inverter business."
-        },
-        {
-          "url": "/images/deye-microinverter-balcony-solar-certification-en.svg",
-          "title": "Certifications stated per country on Deye's own product pages."
-        }
-      ]
+      "images": []
     },
     "apsystems-microinverter-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22766,35 +22759,10 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-snapshot-en.svg",
-          "title": "Founded 2010 in Jiaxing, China; listed on the Shanghai STAR Market in 2022."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-timeline-en.svg",
-          "title": "Founding and listing year per APsystems' own release; some secondary sources give different origin details that APsystems' release does not confirm."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-lineup-en.svg",
-          "title": "Rated output per officially listed EZ1 variant; the 799W option is sized to fit Germany's 800W cap."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-markets-en.svg",
-          "title": "Countries with dedicated localized EZ1 marketing pages on APsystems' EMEA site."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-position-en.svg",
-          "title": "EZ1 is a distinct DIY plug-in line, separate from APsystems' commercial-scale DS3/QT2 microinverters."
-        },
-        {
-          "url": "/images/apsystems-microinverter-balcony-solar-position-note-en.svg",
-          "title": "Sinovoltaics' 2025 report is a financial-stability ranking (Altman Z-score); APsystems publicized its top placing in a September 2025 press release."
-        }
-      ]
+      "images": []
     },
     "goodwe-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22809,32 +22777,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/goodwe-balcony-solar-snapshot-en.svg",
-          "title": "Founded 5 November 2010 in Suzhou, China; listed on the Shanghai STAR Market since 4 September 2020."
-        },
-        {
-          "url": "/images/goodwe-balcony-solar-timeline-en.svg",
-          "title": "Founding and listing dates from the SSE company profile; ranking details from trade press."
-        },
-        {
-          "url": "/images/goodwe-balcony-solar-lineup-en.svg",
-          "title": "Capacity and output as listed by GoodWe and TaiyangNews (June 2026)."
-        },
-        {
-          "url": "/images/goodwe-balcony-solar-position-en.svg",
-          "title": "GoodWe is a large inverter manufacturer whose ESA Athena and Suncake products serve the balcony-consumer niche."
-        },
-        {
-          "url": "/images/goodwe-balcony-solar-ranking-en.svg",
-          "title": "Wood Mackenzie H1 2025 top 10 as reported by trade press; BloombergNEF and S&P Global Tier 1 listings per company press releases."
-        },
-        {
-          "url": "/images/goodwe-balcony-solar-certification-en.svg",
-          "title": "GoodWe's ESA Athena page cited TÜV Rheinland and did not mention VDE-AR-N 4105 at the last refresh; a \"VDE 4110\" reference in some marketing material could not be verified."
-        }
-      ]
+      "images": []
     },
     "enphase-microinverter-balcony-solar": {
       "dateModified": "2026-12-23",
@@ -22959,7 +22902,7 @@
       ]
     },
     "balkonstrom-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22974,35 +22917,10 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/balkonstrom-balcony-solar-snapshot-en.svg",
-          "title": "Uettingen near Würzburg, Bavaria; GmbH entered in the commercial register on 3 August 2023 (HRB 16881, Amtsgericht Würzburg); managing director Markus Hemrich per the Impressum."
-        },
-        {
-          "url": "/images/balkonstrom-balcony-solar-timeline-en.svg",
-          "title": "The 2023 register entry is the only registry-confirmed date; the company's own pages say 2020 and a December 2023 partner article says 2021."
-        },
-        {
-          "url": "/images/balkonstrom-balcony-solar-lineup-en.svg",
-          "title": "System output per bundle, as officially listed, paired with named battery hardware."
-        },
-        {
-          "url": "/images/balkonstrom-balcony-solar-markets-en.svg",
-          "title": "Germany and Austria are the delivery countries stated in balkonstrom.com's FAQ; a showroom at the Uettingen address is open by appointment."
-        },
-        {
-          "url": "/images/balkonstrom-balcony-solar-position-en.svg",
-          "title": "Sells third-party storage (Anker, Hoymiles, Zendure and EcoFlow named); a December 2023 partner article names Jurchen Technology as supplier of its DC extension cables."
-        },
-        {
-          "url": "/images/balkonstrom-balcony-solar-partners-en.svg",
-          "title": "Named directly on balkonstrom.com’s own product listings."
-        }
-      ]
+      "images": []
     },
     "green-solar-pluginenergy-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -23017,35 +22935,10 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/green-solar-pluginenergy-balcony-solar-snapshot-en.svg",
-          "title": "Two separate, smaller resellers in the German-speaking market: Green Solar (Carinthia, Austria) and PluginEnergy (Glatten, Germany)."
-        },
-        {
-          "url": "/images/green-solar-pluginenergy-balcony-solar-timeline-en.svg",
-          "title": "Both are young GmbHs; exact registration dates from earlier research were not re-verified in this refresh."
-        },
-        {
-          "url": "/images/green-solar-pluginenergy-balcony-solar-lineup-en.svg",
-          "title": "Output range as officially listed; PluginEnergy sources modules from named third-party manufacturers."
-        },
-        {
-          "url": "/images/green-solar-pluginenergy-balcony-solar-markets-en.svg",
-          "title": "Green Solar sells in Austria and Germany; PluginEnergy's storefront lists Germany, Austria, the Benelux countries, Italy and Switzerland. OBI retail sales for Green Solar were not re-confirmed."
-        },
-        {
-          "url": "/images/green-solar-pluginenergy-balcony-solar-position-en.svg",
-          "title": "Neither company manufactures cells, modules, or inverters — both are kit assemblers sourcing from named third-party brands."
-        },
-        {
-          "url": "/images/green-solar-pluginenergy-balcony-solar-partners-en.svg",
-          "title": "FoxESS and Marstek are named on PluginEnergy's storefront; JA Solar and Trina come from earlier research and were not re-confirmed; Green Solar's suppliers differ by set."
-        }
-      ]
+      "images": []
     },
     "meyer-burger-solarwatt-heckert-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -23063,19 +22956,19 @@
       "images": [
         {
           "url": "/images/meyer-burger-solarwatt-heckert-balcony-solar-snapshot-en.svg",
-          "title": "Meyer Burger's German subsidiaries are in insolvency and the group has been wound down; Solarwatt (Dresden) and Heckert Solar (Chemnitz) are private companies."
+          "title": "Meyer Burger's German subsidiaries applied for insolvency in 2025 and, according to cleanthinking.de, ended production at its German sites in September 2025; Solarwatt (Dresden) and Heckert Solar (Chemnitz) are described as privately held."
         },
         {
           "url": "/images/meyer-burger-solarwatt-heckert-balcony-solar-timeline-en.svg",
-          "title": "Dates from solarserver.de, pv magazine and court-docket aggregators; sources are listed in the status note below."
+          "title": "Dates from solarserver.de, pv magazine, Electrek and court-docket aggregators; sources are listed in the status note below."
         },
         {
           "url": "/images/meyer-burger-solarwatt-heckert-balcony-solar-lineup-en.svg",
-          "title": "Only Heckert Solar's balcony set is confirmed with named modules; no Solarwatt balcony kit was found; Meyer Burger's kit was sold from 2024, current deliverability is unconfirmed."
+          "title": "Heckert Solar's site lists balcony sets with named modules; PromptQuorum found no Solarwatt balcony kit; Meyer Burger's kit was sold from April 2024 and its inverter supplier Solarnative was ceasing operations in 2024 (pv magazine), so current deliverability is unconfirmed."
         },
         {
           "url": "/images/meyer-burger-solarwatt-heckert-balcony-solar-markets-en.svg",
-          "title": "All three are established, long-running German-speaking-market manufacturers — not startups."
+          "title": "All three are long-established companies, not start-ups: Meyer Burger dates to 1953 (eeNews Europe), Solarwatt to 1993 (solarwatt.de) and Heckert Solar to 2001 (42watt.de)."
         },
         {
           "url": "/images/meyer-burger-solarwatt-heckert-balcony-solar-position-en.svg",
@@ -23083,7 +22976,7 @@
         },
         {
           "url": "/images/meyer-burger-solarwatt-heckert-balcony-solar-status-note-en.svg",
-          "title": "Meyer Burger's German subsidiaries applied for insolvency in 2025 and key assets were sold in 2026; confirm deliverability and warranty with the seller before any buying recommendation."
+          "title": "Meyer Burger's German subsidiaries applied for insolvency in 2025 and key assets were sold in 2026; ask the seller about deliverability and warranty before buying."
         }
       ]
     },

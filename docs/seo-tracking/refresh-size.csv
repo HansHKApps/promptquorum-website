@@ -1,4 +1,4 @@
-date,batch,page,words_before,words_after,words_added,words_removed,added_pct,removed_pct,clicks_28d_before,base_commit,end_commit
+date,batch,page,words_before,words_after,words_added,words_removed,added_pct,removed_pct,clicks_28d_before,base_commit,end_commit,gap_status,gap_queries,gap_items,gap_note
 2026-12-19,batch1,/power-local-llm/best-laptop-for-local-llm,5628,7154,1572,46,27.9,0.8,297,d826ec96c,91f880b64
 2026-12-19,batch1,/local-llms/best-local-llms-for-creative-writing,3723,5170,1720,273,46.2,7.3,264,d826ec96c,91f880b64
 2026-12-19,batch1,/local-llms/local-llm-security-privacy-checklist,4938,6560,1845,223,37.4,4.5,233,d826ec96c,91f880b64
@@ -1599,9 +1599,9 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-utah,1095,2994,2204,305,201.3,27.9,1,19d0a471d,1c5ee70b1
 2026-12-23,batch6,/balcony-solar/do-you-need-a-battery-balcony-solar,1590,3731,3201,1060,201.3,66.7,2,9aebfb8f2,36993dee8
 2026-12-23,batch6,/balcony-solar/balcony-solar-mounting-guide,1617,3505,2924,1036,180.8,64.1,1,b1c631566,d22d54d93
-2026-12-23,batch6,/balcony-solar/hoymiles-microinverter-balcony-solar,1937,2779,2545,1703,131.4,87.9,2,9aebfb8f2,eacf01a9e
 2026-12-23,batch6,/balcony-solar/balcony-solar-sizing-yield-payback,1762,3248,2247,761,127.5,43.2,1,d9163fdc4,37910d508
 2026-12-23,batch6,/balcony-solar/balcony-vs-rooftop-solar,1651,3629,3117,1139,188.8,69.0,0,c2a5c9037,3cd59f30a
+2026-12-23,batch6,/balcony-solar/growatt-balcony-solar,1856,2915,2377,1318,128.1,71.0,1,e9e8cf53d,caac3491a
 2026-12-24,batch6,/balcony-solar/green-solar-pluginenergy-balcony-solar,536,2446,2279,369,425.2,68.8,0,e9e8cf53d,be4ecaf7e
 2026-12-23,batch6,/balcony-solar/balkonstrom-balcony-solar,482,2147,2042,377,423.7,78.2,0,e5bb684f0,e9b7da733
 2026-12-23,batch6,/balcony-solar/deye-microinverter-balcony-solar,2207,3146,2844,1905,128.9,86.3,0,e5bb684f0,ece4fe545
@@ -1611,3 +1611,6 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/balcony-solar/enphase-microinverter-balcony-solar,1741,1970,1658,1429,95.2,82.1,0,e9e8cf53d,05fbfeca8
 2026-12-23,batch6,/balcony-solar/yuma-balcony-solar,1336,2018,1503,821,112.5,61.5,2,c0f218bb1,48ccba816
 2026-12-24,batch6,/balcony-solar/balcony-solar-brazil-status-2027,1849,2845,2255,1259,122.0,68.1,1,1e2adb7ac,35a40e49d
+2026-12-24,batch6,/balcony-solar/apsystems-microinverter-balcony-solar,1927,2468,2246,1705,116.6,88.5,0,bac0ad658,dbbd83b77
+2026-12-24,batch6,/balcony-solar/connect-balcony-solar-home-assistant-local,3089,3376,451,164,14.6,5.3,2,716566063,e7dfb5d21
+2026-12-24,batch6,/balcony-solar/hoymiles-microinverter-balcony-solar,2838,2874,37,1,1.3,0.0,2,1cf38dbcf,b9123bb07,not_run,0,0,sibling consistency fix

@@ -2924,16 +2924,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/apsystems-microinverter-balcony-solar-lineup-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/apsystems-microinverter-balcony-solar-markets-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
   "/images/apsystems-microinverter-balcony-solar-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -2978,26 +2968,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/apsystems-microinverter-balcony-solar-position-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/apsystems-microinverter-balcony-solar-position-note-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/apsystems-microinverter-balcony-solar-snapshot-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/apsystems-microinverter-balcony-solar-timeline-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
   },
   "/images/aqbot-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -29640,6 +29610,51 @@
     "height": 675
   },
   "/images/kangaroo-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/keeploop-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675

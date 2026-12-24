@@ -1,0 +1,119 @@
+
+## 2026-12-24 (vs HEAD)
+- Version 0.5.4 (stable) is dated 20 December 2026.
+- Maintenance: version 0.5.4 of 20 December 2026 is stable; the first stable release, 0.5.0, dates from 16 December 2026.
+- The ActNow download page asks for a free ActNow account. The README says the installer (a DMG) can also be taken from [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) without an account; the newest release there is 0.5.4, not marked as a prerelease, with an Apple silicon DMG attache
+- Transcription with speaker labels, dictation into any app with ⌘⇧Space, and a voice isolator that separates voices from music. Word-level timestamps and subtitle export (SRT, VTT, ASS) are included.
+- **The stable line is very new.** 0.5.0, the first stable release, is dated 16 December 2026, and 0.5.4 followed within days; everything before it was beta. Keep your own backups.
+- The interface comes in English, Simplified Chinese, Japanese and Spanish, according to the README; no other interface language is listed.
+- York of ActNow replied to this review with corrections on the release status, features and interface languages; they are applied. The note below is the maker’s own words, not PromptQuorum’s independent assessment.
+- “I built AudioSmith because I wanted voice work to run on my own Mac, without uploading recordings or paying per character. It is for podcasters, audiobook authors and video makers, and for developers who need speech on localhost. What it does best is take a whole job from start to finish: a book be
+- — York (ActNow), maker of AudioSmith
+- That depends on the model. According to the README, Qwen3-ASR transcribes 30 languages, OmniVoice covers 600+ languages and the dialogue models are evaluated for Chinese and English only. The app’s own interface is in English, Simplified Chinese, Japanese and Spanish.
+- The maker’s changelog dates version 0.5.4, a stable release, to 20 December 2026, and the last upstream activity we found is its GitHub release entry of 23 December 2026, so no stale-project warning applies.
+- AudioSmith is worth testing if you have an Apple silicon Mac and want one local app for speech, voice cloning, dubbing and transcription, and you accept that it is young: the first stable release dates from 16 December 2026. The maker says everything runs on your Mac; treat that as its statement, no
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — installer files and release history.
+- Version 0.5.4 (stabil) ist vom 20. Dezember 2026.
+- Pflege: Version 0.5.4 vom 20. Dezember 2026 ist stabil; die erste stabile Version, 0.5.0, ist vom 16. Dezember 2026.
+- Die ActNow-Downloadseite verlangt ein kostenloses ActNow-Konto. Laut README lässt sich das Installationsabbild (DMG) auch ohne Konto von [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) laden; die neueste dort ist 0.5.4, nicht als Vorabversion gekennzeichnet, mit einem DMG für Apple
+- Transkription mit Sprecherzuordnung, Diktat in jede App mit ⌘⇧Leertaste und ein Stimmisolator, der Stimmen von Musik trennt. Zeitstempel auf Wortebene und Untertitelexport (SRT, VTT, ASS) sind enthalten.
+- **Die stabile Reihe ist sehr neu.** 0.5.0, die erste stabile Version, ist vom 16. Dezember 2026, und 0.5.4 folgte innerhalb weniger Tage; alles davor war Beta. Führen Sie eigene Backups.
+- Die Oberfläche gibt es laut README auf Englisch, in vereinfachtem Chinesisch, auf Japanisch und auf Spanisch; weitere Oberflächensprachen sind nicht aufgeführt.
+- York von ActNow hat auf diese Übersicht mit Korrekturen zum Release-Stand, zu Funktionen und zu den Oberflächensprachen geantwortet; sie sind eingearbeitet. Die folgende Notiz gibt die Worte des Entwicklers wieder, keine unabhängige Bewertung von PromptQuorum.
+- „Ich habe AudioSmith gebaut, weil ich wollte, dass Sprachproduktion auf meinem eigenen Mac läuft, ohne Aufnahmen hochzuladen oder pro Zeichen zu bezahlen. Es ist für Podcaster, Hörbuchautoren und Videomacher gedacht und für Entwickler, die Sprachfunktionen auf localhost brauchen. Am besten ist es da
+- — York (ActNow), Entwickler von AudioSmith
+- Das hängt vom Modell ab. Laut README transkribiert Qwen3-ASR 30 Sprachen, OmniVoice deckt über 600 Sprachen ab, und die Dialogmodelle sind nur für Chinesisch und Englisch evaluiert. Die Oberfläche der App gibt es auf Englisch, in vereinfachtem Chinesisch, auf Japanisch und auf Spanisch, nicht auf De
+- Der Changelog des Entwicklers datiert die stabile Version 0.5.4 auf den 20. Dezember 2026, und die letzte Aktivität, die wir gefunden haben, ist ihr Release-Eintrag auf GitHub vom 23. Dezember 2026; eine Warnung vor einem ruhenden Projekt entfällt daher.
+- AudioSmith lohnt einen Test, wenn Sie einen Mac mit Apple Silicon haben und eine lokale App für Sprachausgabe, Stimmklonen, Synchronisation und Transkription wollen und akzeptieren, dass es jung ist: Die erste stabile Version ist vom 16. Dezember 2026. Der Entwickler sagt, dass alles auf Ihrem Mac l
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — Installationsdateien und Versionsverlauf.
+- La versión 0.5.4 (estable) es del 20 de diciembre de 2026.
+- Mantenimiento: la versión 0.5.4 del 20 de diciembre de 2026 es estable; la primera versión estable, la 0.5.0, es del 16 de diciembre de 2026.
+- La página de descarga de ActNow pide una cuenta gratuita de ActNow. Según el README, el instalador (un DMG) también se puede descargar sin cuenta desde [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); la más reciente allí es la 0.5.4, no marcada como preliminar, con un DMG para App
+- Transcripción con etiquetas de hablante, dictado en cualquier app con ⌘⇧Espacio y un aislador de voz que separa las voces de la música. Incluye marcas de tiempo por palabra y exportación de subtítulos (SRT, VTT, ASS).
+- **La línea estable es muy reciente.** La 0.5.0, primera versión estable, es del 16 de diciembre de 2026, y la 0.5.4 llegó a los pocos días; todo lo anterior era beta. Haz tus propias copias de seguridad.
+- La interfaz está en inglés, chino simplificado, japonés y español, según el README; no se lista ningún otro idioma de interfaz.
+- York, de ActNow, respondió a esta reseña con correcciones sobre el estado de las versiones, las funciones y los idiomas de la interfaz; ya están aplicadas. La nota siguiente son las palabras del desarrollador, no una valoración independiente de PromptQuorum.
+- “Creé AudioSmith porque quería que el trabajo de voz se ejecutara en mi propio Mac, sin subir grabaciones ni pagar por carácter. Es para podcasters, autores de audiolibros y creadores de vídeo, y para desarrolladores que necesitan voz en localhost. Lo que mejor hace es completar un trabajo de princi
+- — York (ActNow), desarrollador de AudioSmith
+- Depende del modelo. Según el README, Qwen3-ASR transcribe 30 idiomas, OmniVoice abarca más de 600 idiomas y los modelos de diálogo se evalúan solo para chino e inglés. La interfaz de la app está en inglés, chino simplificado, japonés y español.
+- El registro de cambios del desarrollador fecha la versión estable 0.5.4 el 20 de diciembre de 2026, y la última actividad que encontramos es su publicación en GitHub del 23 de diciembre de 2026, por lo que no se aplica ninguna advertencia de proyecto inactivo.
+- AudioSmith merece una prueba si tienes un Mac con Apple silicon y quieres una sola app local para síntesis de voz, clonación, doblaje y transcripción, y aceptas que es joven: la primera versión estable es del 16 de diciembre de 2026. El desarrollador dice que todo se ejecuta en tu Mac; tómalo como s
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — archivos de instalación e historial de versiones.
+- La version 0.5.4 (stable) date du 20 décembre 2026.
+- Maintenance : la version 0.5.4 du 20 décembre 2026 est stable ; la première version stable, la 0.5.0, date du 16 décembre 2026.
+- La page de téléchargement d’ActNow demande un compte ActNow gratuit. Selon le README, l’installeur (un DMG) peut aussi être récupéré sans compte sur [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) ; la plus récente y est la 0.5.4, non marquée comme préversion, avec un DMG pour Appl
+- La transcription avec identification des locuteurs, la dictée dans n’importe quelle appli avec ⌘⇧Espace et un isolateur de voix qui sépare les voix de la musique. Les horodatages mot par mot et l’export de sous-titres (SRT, VTT, ASS) sont inclus.
+- **La branche stable est toute récente.** La 0.5.0, première version stable, date du 16 décembre 2026, et la 0.5.4 a suivi en quelques jours ; tout ce qui précède était en bêta. Faites vos propres sauvegardes.
+- L’interface existe en anglais, en chinois simplifié, en japonais et en espagnol, selon le README ; aucune autre langue d’interface n’est listée.
+- York, d’ActNow, a répondu à cet avis avec des corrections sur l’état des versions, les fonctions et les langues de l’interface ; elles sont intégrées. La note ci-dessous reprend les mots du développeur, et non une évaluation indépendante de PromptQuorum.
+- “J’ai créé AudioSmith parce que je voulais que le travail vocal s’exécute sur mon propre Mac, sans envoyer d’enregistrements ni payer au caractère. Il s’adresse aux podcasteurs, aux auteurs de livres audio et aux vidéastes, ainsi qu’aux développeurs qui ont besoin de la voix sur localhost. Ce qu’il 
+- — York (ActNow), développeur d’AudioSmith
+- Cela dépend du modèle. Selon le README, Qwen3-ASR transcrit 30 langues, OmniVoice couvre plus de 600 langues et les modèles de dialogue ne sont évalués que pour le chinois et l’anglais. L’interface de l’appli existe en anglais, en chinois simplifié, en japonais et en espagnol, pas en français.
+- Le journal des modifications de l’éditeur date la version stable 0.5.4 du 20 décembre 2026, et la dernière activité trouvée est sa publication sur GitHub du 23 décembre 2026 ; aucun avertissement de projet à l’arrêt ne s’applique donc.
+- AudioSmith mérite un essai si vous avez un Mac Apple silicon et voulez une appli locale unique pour la synthèse vocale, le clonage de voix, le doublage et la transcription, et si vous acceptez qu’elle soit jeune : la première version stable date du 16 décembre 2026. L’éditeur affirme que tout s’exéc
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — fichiers d’installation et historique des versions.
+- バージョン0.5.4（安定版）は2026年12月20日付です。
+- メンテナンス：2026年12月20日付のバージョン0.5.4は安定版です。最初の安定版0.5.0は2026年12月16日付です。
+- ActNowのダウンロードページでは無料のActNowアカウントが求められます。READMEによると、インストーラー（DMG）は[GitHub Releases](https://github.com/hehehai/AudioSmith/releases)からアカウントなしでも入手できます。そこでの最新は0.5.4で、プレリリース扱いではなく、Apple silicon向けのDMGが添付されています。READMEによると、リリースはDeveloper IDで署名され、Appleの公証を受けています。開発元が示す要件は、Apple silicon（M1以降）搭載のmacOS 15以降、RAMは
+- 話者を区別する文字起こし、⌘⇧スペースで任意のアプリに入力する音声入力、音楽から声を分離するボイスアイソレーター。単語単位のタイムスタンプと字幕の書き出し（SRT、VTT、ASS）にも対応します。
+- **安定版はまだ出たばかりです。** 最初の安定版0.5.0は2026年12月16日付で、数日のうちに0.5.4が続きました。それ以前はすべてベータ版でした。ご自身でバックアップを取ってください。
+- READMEによると、インターフェースは英語、簡体字中国語、日本語、スペイン語で、それ以外のインターフェース言語は記載されていません。
+- ActNowのYork氏から、このレビューに対してリリース状況、機能、インターフェース言語の修正が寄せられ、反映しました。以下は開発者本人の言葉であり、PromptQuorumによる独立した評価ではありません。
+- “AudioSmithを作ったのは、録音をアップロードしたり文字数ごとに料金を払ったりせずに、音声の作業を自分のMacで実行したかったからです。ポッドキャスター、オーディオブックの著者、動画制作者、そしてlocalhostで音声機能を必要とする開発者に向けたアプリです。いちばん得意なのは、ひとつの仕事を最初から最後まで仕上げることです。本は章付きのM4Bになり、動画は話者それぞれのクローン音声で吹き替えられます。無料のオープンソースで、速度の向上とより自然な声のための開発を続けています。”
+- — York氏（ActNow）、AudioSmith開発者
+- モデルによります。READMEによると、Qwen3-ASRは30言語を文字起こしし、OmniVoiceは600以上の言語に対応し、対話モデルは中国語と英語でのみ評価されています。日本語向けには、漢字、数字、名前をよく読むとされるIrodori-TTS v4.1 Small（MIT）があり、日本語のキャラクター音声用にVOICEVOXやAivisSpeechを別途インストールして使えます。アプリのインターフェースは英語、簡体字中国語、日本語、スペイン語です。
+- 開発元の変更履歴では安定版の0.5.4は2026年12月20日付で、確認できた直近の動きは2026年12月23日のGitHubリリース登録です。そのため、更新停止の警告は当てはまりません。
+- Apple silicon搭載Macをお持ちで、音声合成、声のクローン、吹き替え、文字起こしを1つのローカルアプリで済ませたい方は、試す価値があります。ただし、最初の安定版が2026年12月16日という新しいプロジェクトである点は理解してください。開発元はすべてMac上で動くと述べていますが、これは開発元の主張であり、私たちが検証したものではありません。モデルのライセンスのうち1つは非商用なので、確認してください。
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — インストーラーとリリース履歴。
+- 0.5.4 版（稳定版）发布于 2026 年 12 月 20 日。
+- 维护：2026 年 12 月 20 日的 0.5.4 版为稳定版；首个稳定版 0.5.0 发布于 2026 年 12 月 16 日。
+- ActNow 下载页要求注册免费的 ActNow 账号。根据 README，安装包（DMG）也可无需账号从 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) 获取；那里的最新版本是 0.5.4，未标为预发布版，并附有适用于 Apple silicon 的 DMG。README 称发布版经 Developer ID 签名并通过 Apple 公证。开发者列出的要求：Apple silicon（M1 或更新）上的 macOS 15 或更高版本；Fast 包需 8 GB 内存，推荐 16 GB，Quality 包需 24
+- 区分说话人的转写、用 ⌘⇧空格向任意应用听写，以及把人声与音乐分离的人声隔离器。支持逐词时间戳和字幕导出（SRT、VTT、ASS）。
+- **稳定版本线还很新。** 首个稳定版 0.5.0 发布于 2026 年 12 月 16 日，0.5.4 在几天内随后发布；此前的版本都是测试版。请自行做好备份。
+- 据 README，界面提供英文、简体中文、日文和西班牙文；未列出其他界面语言。
+- ActNow 的 York 就本评测发来了关于版本状态、功能和界面语言的更正，均已采纳。以下是开发者本人的话，并非 PromptQuorum 的独立评价。
+- “我开发 AudioSmith，是因为我希望语音工作能在自己的 Mac 上完成，不用上传录音，也不用按字符付费。它面向播客创作者、有声书作者和视频制作者，也面向需要在 localhost 上使用语音功能的开发者。它最擅长的是把一整项工作从头做到尾：一本书变成带章节的 M4B，或者一段视频用每位说话人自己的克隆声音完成配音。它免费且开源，我也在持续改进速度，让声音更自然。”
+- — York（ActNow），AudioSmith 开发者
+- 取决于模型。据 README，Qwen3-ASR 可转写 30 种语言，OmniVoice 覆盖 600 多种语言，对话模型只针对中文和英文评估。应用界面提供英文、简体中文、日文和西班牙文。
+- 开发者的更新日志把稳定版 0.5.4 的日期记为 2026 年 12 月 20 日，我们查到的最近动态是它在 GitHub 上 2026 年 12 月 23 日的发布记录，因此不适用项目停更警告。
+- 如果你有 Apple silicon Mac，想用一个本地应用完成语音合成、声音克隆、配音和转写，并接受它还很年轻（首个稳定版发布于 2026 年 12 月 16 日），那么 AudioSmith 值得试用。开发者称一切都在你的 Mac 上运行；请把它当作开发者的说法，而不是我们测试过的结论，并留意模型许可证，因为其中一个是非商业的。
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 安装文件和版本历史。
+- A versão 0.5.4 (estável) é de 20 de dezembro de 2026.
+- Manutenção: a versão 0.5.4 de 20 de dezembro de 2026 é estável; a primeira versão estável, a 0.5.0, é de 16 de dezembro de 2026.
+- A página de download da ActNow pede uma conta ActNow gratuita. Segundo o README, o instalador (um DMG) também pode ser baixado sem conta em [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); a mais recente ali é a 0.5.4, sem marcação de pré-lançamento, com um DMG para Apple silicon. 
+- Transcrição com identificação de falantes, ditado em qualquer app com ⌘⇧Espaço e um isolador de voz que separa as vozes da música. Inclui marcações de tempo por palavra e exportação de legendas (SRT, VTT, ASS).
+- **A linha estável é muito recente.** A 0.5.0, primeira versão estável, é de 16 de dezembro de 2026, e a 0.5.4 veio poucos dias depois; tudo antes dela era beta. Faça seus próprios backups.
+- A interface vem em inglês, chinês simplificado, japonês e espanhol, segundo o README; nenhum outro idioma de interface é listado.
+- York, da ActNow, respondeu a esta análise com correções sobre o status das versões, as funções e os idiomas da interface; elas foram aplicadas. A nota abaixo são as palavras do desenvolvedor, não uma avaliação independente do PromptQuorum.
+- “Criei o AudioSmith porque queria que o trabalho de voz rodasse no meu próprio Mac, sem enviar gravações nem pagar por caractere. Ele é para podcasters, autores de audiolivros e criadores de vídeo, e para desenvolvedores que precisam de voz em localhost. O que ele faz melhor é levar um trabalho inte
+- — York (ActNow), desenvolvedor do AudioSmith
+- Depende do modelo. Segundo o README, o Qwen3-ASR transcreve 30 idiomas, o OmniVoice cobre mais de 600 idiomas e os modelos de diálogo são avaliados apenas para chinês e inglês. A interface do app vem em inglês, chinês simplificado, japonês e espanhol, não em português.
+- O registro de alterações do desenvolvedor data a versão estável 0.5.4 de 20 de dezembro de 2026, e a atividade mais recente que encontramos é o lançamento dela no GitHub em 23 de dezembro de 2026, então nenhum aviso de projeto parado se aplica.
+- O AudioSmith vale um teste se você tem um Mac com Apple silicon e quer um único app local para texto para voz, clonagem de voz, dublagem e transcrição, e aceita que ele é jovem: a primeira versão estável é de 16 de dezembro de 2026. O desenvolvedor diz que tudo roda no seu Mac; trate isso como decla
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — arquivos de instalação e histórico de versões.
+- الإصدار 0.5.4 (المستقر) بتاريخ 20 ديسمبر 2026.
+- الصيانة: الإصدار 0.5.4 بتاريخ 20 ديسمبر 2026 مستقر؛ وأول إصدار مستقر، 0.5.0، بتاريخ 16 ديسمبر 2026.
+- تطلب صفحة تنزيل ActNow حساب ActNow مجانيًا. يقول README إن ملف التثبيت (DMG) متاح أيضًا بلا حساب من [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)؛ وأحدثها هناك 0.5.4، غير موسوم كإصدار تمهيدي، ومرفق به ملف DMG لمعالجات Apple silicon. ويقول README إن الإصدارات موقّعة بمعرّف مطوّر (
+- تفريغ نصي مع تمييز المتحدثين، وإملاء في أي تطبيق بالاختصار ⌘⇧Space، ومعزِل للأصوات يفصل الأصوات عن الموسيقى. ويشمل ذلك طوابع زمنية على مستوى الكلمة وتصدير الترجمة (SRT وVTT وASS).
+- **خط الإصدارات المستقرة حديث جدًا.** أول إصدار مستقر، 0.5.0، بتاريخ 16 ديسمبر 2026، وتبعه 0.5.4 خلال أيام؛ وكل ما قبله كان تجريبيًا. احتفظ بنسخك الاحتياطية.
+- تتوفر الواجهة بالإنجليزية والصينية المبسّطة واليابانية والإسبانية بحسب README، ولا تُذكر لغات واجهة أخرى.
+- ردّ York من ActNow على هذه المراجعة بتصحيحات حول حالة الإصدارات والميزات ولغات الواجهة، وقد طُبّقت. الملاحظة التالية هي كلمات المطوّر نفسه، لا تقييم مستقل من PromptQuorum.
+- “بنيتُ AudioSmith لأنني أردت أن يعمل الإنتاج الصوتي على جهاز Mac الخاص بي، دون رفع التسجيلات أو الدفع مقابل كل حرف. وهو موجّه لصانعي البودكاست ومؤلفي الكتب الصوتية ومنتجي الفيديو، وللمطورين الذين يحتاجون إلى خدمات الكلام على localhost. وأفضل ما يفعله هو إنجاز المهمة كاملة من البداية إلى النهاية: يتح
+- — York (ActNow)، مطوّر AudioSmith
+- يعتمد ذلك على النموذج. بحسب README، يفرّغ Qwen3-ASR نصوصًا بـ 30 لغة، ويغطي OmniVoice أكثر من 600 لغة، وتُقيَّم نماذج الحوار للصينية والإنجليزية فقط. وواجهة التطبيق بالإنجليزية والصينية المبسّطة واليابانية والإسبانية، وليست بالعربية.
+- يؤرّخ سجل تغييرات المطوّر الإصدار المستقر 0.5.4 بيوم 20 ديسمبر 2026، وأحدث نشاط وجدناه هو تسجيل إصداره على GitHub بتاريخ 23 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- يستحق AudioSmith التجربة إذا كان لديك جهاز Mac بمعالج Apple silicon وتريد تطبيقًا محليًا واحدًا لتحويل النص إلى كلام واستنساخ الصوت والدبلجة والتفريغ النصي، وتقبل أنه مشروع حديث: أول إصدار مستقر بتاريخ 16 ديسمبر 2026. ويقول المطوّر إن كل شيء يعمل على جهازك؛ تعامل مع ذلك على أنه قوله هو لا أمرًا اختب
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — ملفات التثبيت وسجل الإصدارات.
+- 버전 0.5.4(안정 버전)는 2026년 12월 20일자입니다.
+- 유지 관리: 2026년 12월 20일자 버전 0.5.4는 안정 버전이며, 첫 안정 버전 0.5.0은 2026년 12월 16일자입니다.
+- ActNow 다운로드 페이지는 무료 ActNow 계정을 요구합니다. README에 따르면 설치 파일(DMG)은 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)에서 계정 없이도 받을 수 있습니다. 그곳의 최신 릴리스는 0.5.4이며, 사전 릴리스 표시가 없고 Apple silicon용 DMG가 첨부되어 있습니다. README는 릴리스가 Developer ID로 서명되고 Apple의 공증을 받았다고 밝힙니다. 개발자가 제시한 요구 사항은 Apple silicon(M1
+- 화자를 구분하는 받아쓰기, ⌘⇧Space로 모든 앱에 입력하는 음성 받아쓰기, 음악에서 목소리를 분리하는 보이스 아이솔레이터. 단어 단위 타임스탬프와 자막 내보내기(SRT, VTT, ASS)를 지원합니다.
+- **안정 버전 라인은 아주 최근에 시작되었습니다.** 첫 안정 버전 0.5.0은 2026년 12월 16일자이고 며칠 안에 0.5.4가 뒤따랐으며, 그 이전은 모두 베타였습니다. 직접 백업을 해 두십시오.
+- README에 따르면 인터페이스는 영어, 중국어 간체, 일본어, 스페인어로 제공되며 다른 인터페이스 언어는 나열되어 있지 않습니다.
+- ActNow의 York가 이 리뷰에 대해 출시 상태, 기능, 인터페이스 언어에 관한 정정을 보내 와 반영했습니다. 아래 글은 개발자 본인의 말이며 PromptQuorum의 독립적인 평가가 아닙니다.
+- “AudioSmith를 만든 이유는 녹음을 업로드하거나 글자 수만큼 비용을 내지 않고 제 Mac에서 음성 작업을 하고 싶었기 때문입니다. 팟캐스터, 오디오북 저자, 영상 제작자, 그리고 localhost에서 음성 기능이 필요한 개발자를 위한 앱입니다. 가장 잘하는 일은 작업 하나를 처음부터 끝까지 마치는 것입니다. 책은 챕터가 있는 M4B가 되고, 영상은 화자마다 복제한 본인의 목소리로 더빙됩니다. 무료 오픈소스이며, 속도와 더 자연스러운 목소리를 위해 계속 작업하고 있습니다.”
+- — York(ActNow), AudioSmith 개발자
+- 모델에 따라 다릅니다. README에 따르면 Qwen3-ASR은 30개 언어를 받아쓰고, OmniVoice는 600개 이상의 언어를 다루며, 대화 모델은 중국어와 영어에 대해서만 평가되었습니다. README는 한국어를 따로 언급하지 않으므로 먼저 직접 시험해 보십시오. 앱 인터페이스는 영어, 중국어 간체, 일본어, 스페인어로 제공되며 한국어는 없습니다.
+- 개발자의 변경 내역은 안정 버전 0.5.4의 날짜를 2026년 12월 20일로 표기하며, 확인된 가장 최근 활동은 2026년 12월 23일의 GitHub 릴리스 등록이므로 활동 중단 프로젝트 경고는 해당되지 않습니다.
+- Apple silicon Mac이 있고 음성 합성, 음성 복제, 더빙, 받아쓰기를 로컬 앱 하나로 해결하고 싶으며 첫 안정 버전이 2026년 12월 16일에 나온 젊은 프로젝트라는 점을 받아들일 수 있다면 AudioSmith는 시험해 볼 만합니다. 개발자는 모든 것이 Mac에서 실행된다고 밝히지만, 이는 개발자의 설명이지 저희가 테스트한 결과가 아니며, 모델 라이선스 중 하나가 비상업용이므로 반드시 확인하십시오.
+- [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 설치 파일과 릴리스 기록.

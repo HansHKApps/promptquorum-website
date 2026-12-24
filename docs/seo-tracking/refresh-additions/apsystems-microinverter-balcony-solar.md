@@ -1,0 +1,447 @@
+
+## 2026-12-24 (vs origin/main)
+- APsystems Profile: Origin, STAR Listing and EZ1 Facts
+- APsystems profile for balcony solar: Jiaxing and Silicon Valley origin statements, STAR Market listing, EZ1 facts and alternatives, read 24 December 2026.
+- According to APsystems' own pages, read on 24 December 2026, the company was founded in 2010 and debuted on the Shanghai STAR Market in 2022; its pages name both Jiaxing, China and Silicon Valley as the origin. PromptQuorum did not test the EZ1 or verify ownership.
+- **According to APsystems' own pages (read 24 December 2026), the company was founded in 2010 and debuted on the Shanghai STAR Market in 2022; one release names Jiaxing, China, others name Silicon Valley. PromptQuorum did not test the EZ1 or verify ownership.**
+- APsystems' [15th-anniversary release](https://apsystems.com/?p=10192) (23 March 2025, read on 24 December 2026) says the company was founded on 24 March 2010 in Jiaxing, Zhejiang, by Dr. Zhimin Ling and Dr. Yuhao Luo, and debuted on the STAR Market in 2022; its [Canada company page](https://canada.a
+- The EMEA About page says the company "went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022"; a [September 2025 company release](https://kyodonewsprwire.jp/release/202509014422) (Japanese reprint) gives the code SSE: 688348.SS. PromptQuorum did not read an exchange filing or s
+- According to APsystems' [US EZ1 page](https://usa.apsystems.com/product/ez1-microinverter/) (read on 24 December 2026), the EZ1 costs $325 with free shipping to the lower 48 states, shows a "12 Year Warranty", "CSA Certified to UL3700 standards" and "Max output power reaching 900VA"; the optional AP
+- APsystems' [EMEA EZ1 page](https://emea.apsystems.com/diy/ez1/) lists "Max output power reaching 600/799 or 960VA" and built-in Wi-Fi and Bluetooth; the page says the EZ1 is not suitable for rooftop applications because of limited communication capability over Wi-Fi.
+- The Home Assistant [APsystems integration](https://www.home-assistant.io/integrations/apsystems/) page (read on 24 December 2026) lists the IoT class "Local Polling" and says Local Mode is enabled over Bluetooth; Smartzone's German test (20 December 2024) could not enable the local API on a Zendure-
+- PromptQuorum did not test an EZ1. APsystems states the EZ1 is CSA certified to UL 3700, and [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 December 2026) wrote that APsystems and M
+- According to APsystems' [15th-anniversary release](https://apsystems.com/?p=10192) (23 March 2025, read on 24 December 2026), the company was founded on 24 March 2010 in Jiaxing, Zhejiang, by Dr. Zhimin Ling and Dr. Yuhao Luo, has subsidiaries in Australia, the United States, France, the Netherlands
+- According to APsystems' own pages (read on 24 December 2026), APsystems is a microinverter maker founded in 2010, with Jiaxing, Zhejiang and Silicon Valley both given as the origin, that debuted on the Shanghai STAR Market in 2022.
+- APsystems makes microinverters and energy storage and sells a plug-in microinverter, the EZ1, with product pages for the US and for Europe, the Middle East and Africa; PromptQuorum did not test it and did not verify who owns the company.
+- The dates below come from APsystems' own releases and pages and from the news reports named, read on 24 December 2026. Where two APsystems pages differ, both are shown.
+- 24 March 2010: founding in Jiaxing, Zhejiang, according to the 15th-anniversary release; the EMEA About page's company history lists 2010 as "APsystems founded in Silicon Valley, USA" and "Manufacturing facility opens in Jiaxing".
+- 2022: debut on the Shanghai STAR Market (15th-anniversary release); the EMEA About page gives June 2022.
+- End of 2024: more than 6 GW of cumulative MLPE shipments to 156 countries and regions (15th-anniversary release).
+- 1 September 2025: APsystems releases that Sinovoltaics' 2025 inverter ranking placed it first for financial health (see below).
+- 10 February 2026: APsystems' US release announces its official online store, from which homeowners can buy the EZ1 directly in the US.
+- 10 June 2026: APsystems announces that Wood Mackenzie named it a Grade A PV inverter manufacturer for the first half of 2026 (Korean reprint).
+- 17 July 2026: pv magazine USA reports APsystems' introduction of the EZ1-LV plug-in microinverter for US balcony and DIY solar.
+- 17 December 2026: [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) writes that APsystems and Mango Power have received UL 3700 certifications for their microinverters.
+- EZ1 Output, Price and Local API
+- APsystems' [US EZ1 page](https://usa.apsystems.com/product/ez1-microinverter/) (read on 24 December 2026) lists the EZ1 at $325 with free shipping to the lower 48 states, a "12 Year Warranty", two inputs with independent MPPT ("1 microinverter connects to 2 modules"), "Max output power reaching 900V
+- APsystems' [EMEA EZ1 page](https://emea.apsystems.com/diy/ez1/) (read on 24 December 2026) lists "Max output power reaching 600/799 or 960VA" and built-in Wi-Fi and Bluetooth, without saying which model has which rating. It states that the EZ1 is not suitable for rooftop applications because of limi
+- The Home Assistant [APsystems integration](https://www.home-assistant.io/integrations/apsystems/) page (read on 24 December 2026) lists the APsystems EZ1 microinverter and the IoT class "Local Polling". It says Local Mode is enabled through the Bluetooth connection in the app and that a device that 
+- Where APsystems Sells the EZ1
+- On 24 December 2026 PromptQuorum read APsystems' [homepage](https://apsystems.com/), which links regional sites for China, EMEA, Asia Pacific, Australia and New Zealand, the USA, Canada and Latin America and none for Japan or Korea. APsystems' [US release](https://usa.apsystems.com/apsystems-officia
+- According to APsystems' September 2025 release (read on 24 December 2026), its range includes the DS3 dual-module microinverter series, the QT2 commercial three-phase platform, the EZ1 plug-and-play unit and APstorage energy storage; this profile covers the EZ1, which APsystems' EMEA page describes 
+- Third-Party Rankings, as APsystems Reports Them
+- APsystems' [release of 1 September 2025](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/) (read on 24 December 2026) says Sinovoltaics' 2025 Inverter Manufacturer Ranking Report placed it first; the release says the report uses the Altman Z-score, a fi
+- According to its own pages (read on 24 December 2026), APsystems makes microinverters, energy storage and rapid-shutdown devices, was founded in 2010 and debuted on the Shanghai STAR Market in 2022. Its EZ1 is the plug-in line this profile covers; PromptQuorum did not test it.
+- Where was APsystems founded?
+- APsystems' 15th-anniversary release (23 March 2025) says it was founded on 24 March 2010 in Jiaxing, Zhejiang, by Dr. Zhimin Ling and Dr. Yuhao Luo. Its Canada company page, EMEA About page and US release boilerplate say "Founded in Silicon Valley in 2010". PromptQuorum read both statements (24 Dece
+- PromptQuorum could not verify this. It did not read an exchange filing or shareholder list on 24 December 2026, so it gives no ownership breakdown. APsystems' own pages describe a company listed on the Shanghai STAR Market.
+- Is APsystems listed on a stock exchange?
+- APsystems' 15th-anniversary release says it debuted on the Shanghai Stock Exchange's STAR Market in 2022, its EMEA About page gives June 2022, and a [September 2025 company release](https://kyodonewsprwire.jp/release/202509014422) (Japanese reprint) gives the code SSE: 688348.SS (all read on 24 Dece
+- How much does the APsystems EZ1 cost in the US?
+- According to APsystems' US EZ1 page (read on 24 December 2026), the EZ1 costs $325 with free shipping to the lower 48 states and the optional APmeter is $90. Prices in US dollars; prices in your country may differ. PromptQuorum did not compare other sellers.
+- How much power does the EZ1 deliver, and can it go on a roof?
+- APsystems' EMEA page (read on 24 December 2026) lists 600/799 or 960 VA and says the EZ1 is not suitable for rooftop applications because of limited communication capability over Wi-Fi; its US page lists up to 900 VA.
+- How long is the EZ1 warranty?
+- APsystems' US page lists a 12-year warranty. Its EMEA EZ1 page names no length but says the system must be registered online in AP EasyPower for warranty eligibility; a heise sponsored article says twelve years and solaranlage-tipps.de lists 10 years (all read on 24 December 2026).
+- Can the EZ1 be read locally in Home Assistant?
+- According to the Home Assistant integration page (read on 24 December 2026), the integration uses "Local Polling" and Local Mode is enabled over Bluetooth; a device without Local Mode is "probably still connected to the APsystems cloud". Smartzone's German test (20 December 2024) could not activate 
+- APsystems' US page states the EZ1 is "CSA Certified to UL3700 standards", and [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 December 2026) wrote that APsystems and Mango Power "ha
+- Is APsystems a good microinverter brand, and what are the alternatives?
+- PromptQuorum has not tested an EZ1 and does not rate the brand here. Pages read on 24 December 2026 differ: [EnergySage](https://www.energysage.com/supplier/20767/apsystems/) lists APsystems at 2.6 from 41 reviews, says it is not in its network and has not been screened, and shows rooftop models suc
+- According to APsystems' release of 1 September 2025 (read on 24 December 2026), Sinovoltaics' 2025 ranking placed it first using the Altman Z-score, a financial-stability model. It measures financial health, not product quality, and PromptQuorum did not read the report.
+- APsystems Profil: Herkunft, STAR-Börsengang, EZ1
+- APsystems-Profil für Balkonkraftwerke: Herkunft Jiaxing und Silicon Valley, STAR-Börsengang, EZ1-Fakten und Alternativen, gelesen am 24. Dezember 2026.
+- Laut den eigenen Seiten von APsystems, gelesen am 24. Dezember 2026, wurde das Unternehmen 2010 gegründet und gab 2022 sein Debüt am Shanghaier STAR Market; die Seiten nennen sowohl Jiaxing als auch Silicon Valley als Ursprung. PromptQuorum hat den EZ1 nicht getestet und die Eigentümer nicht geprüft
+- **Laut APsystems-Seiten (gelesen am 24. Dezember 2026) wurde das Unternehmen 2010 gegründet und debütierte 2022 am STAR Market; sie nennen Jiaxing und Silicon Valley. PromptQuorum hat den EZ1 nicht getestet und die Eigentümer nicht geprüft.**
+- Laut der [Mitteilung zum 15-jährigen Bestehen](https://apsystems.com/?p=10192) (23. März 2025, gelesen am 24. Dezember 2026) gründeten Dr. Zhimin Ling und Dr. Yuhao Luo APsystems am 24. März 2010 in Jiaxing; die [kanadische Seite](https://canada.apsystems.com/company/) und die [EMEA-Seite „About“](h
+- Die EMEA-Seite „About“ sagt, das Unternehmen sei „went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022“ (im Juni 2022 an die Börse Shanghai gegangen); eine [Unternehmensmitteilung vom September 2025](https://kyodonewsprwire.jp/release/202509014422) (japanischer Nachdruck) nen
+- Laut der [US-Seite zum EZ1](https://usa.apsystems.com/product/ez1-microinverter/) von APsystems (gelesen am 24. Dezember 2026) kostet der EZ1 $325 mit kostenlosem Versand in die 48 zusammenhängenden US-Staaten und zeigt „12 Year Warranty“, „CSA Certified to UL3700 standards“ und „Max output power re
+- Die [EMEA-Seite zum EZ1](https://emea.apsystems.com/diy/ez1/) von APsystems nennt „Max output power reaching 600/799 or 960VA“ sowie integriertes WLAN und Bluetooth; laut der Seite ist der EZ1 wegen der begrenzten Kommunikationsmöglichkeiten über WLAN nicht für Dachanwendungen geeignet.
+- Die Seite zur [APsystems-Integration](https://www.home-assistant.io/integrations/apsystems/) von Home Assistant (gelesen am 24. Dezember 2026) nennt die IoT-Klasse „Local Polling“ und sagt, dass der Local Mode über Bluetooth aktiviert wird; der deutsche Test von Smartzone (20. Dezember 2024) konnte 
+- PromptQuorum hat keinen EZ1 getestet. APsystems gibt an, der EZ1 sei von der CSA nach UL 3700 zertifiziert, und [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) schrieb am 17. Dezember 2
+- APsystems: Unternehmensüberblick
+- Laut der [Mitteilung zum 15-jährigen Bestehen](https://apsystems.com/?p=10192) von APsystems (23. März 2025, gelesen am 24. Dezember 2026) wurde das Unternehmen am 24. März 2010 in Jiaxing, Zhejiang, von Dr. Zhimin Ling und Dr. Yuhao Luo gegründet, hat Tochtergesellschaften in Australien, den USA, F
+- Laut den eigenen Seiten von APsystems (gelesen am 24. Dezember 2026) ist APsystems ein 2010 gegründeter Hersteller von Mikrowechselrichtern, für den Jiaxing in Zhejiang und Silicon Valley als Ursprung genannt werden und der 2022 am Shanghaier STAR Market debütierte.
+- APsystems stellt Mikrowechselrichter und Energiespeicher her und verkauft mit dem EZ1 einen Steckermikrowechselrichter, für den es Produktseiten für die USA sowie für Europa, den Nahen Osten und Afrika gibt; PromptQuorum hat ihn nicht getestet und nicht geprüft, wem das Unternehmen gehört.
+- Die folgenden Daten stammen aus den eigenen Mitteilungen und Seiten von APsystems und aus den genannten Medienberichten, gelesen am 24. Dezember 2026. Wo sich zwei Seiten von APsystems unterscheiden, werden beide genannt.
+- 24. März 2010: Gründung in Jiaxing, Zhejiang, laut der Mitteilung zum 15-jährigen Bestehen; die Firmenchronik auf der EMEA-Seite „About“ nennt für 2010 „APsystems founded in Silicon Valley, USA“ und „Manufacturing facility opens in Jiaxing“ (Produktionsstätte in Jiaxing eröffnet).
+- 2022: Debüt am Shanghaier STAR Market (Mitteilung zum 15-jährigen Bestehen); die EMEA-Seite „About“ nennt Juni 2022.
+- Ende 2024: mehr als 6 GW an kumulierten MLPE-Auslieferungen in 156 Länder und Regionen (Mitteilung zum 15-jährigen Bestehen).
+- 1. September 2025: APsystems teilt mit, dass das Inverter-Ranking 2025 von Sinovoltaics es bei der finanziellen Stabilität auf Platz 1 gesetzt hat (siehe unten).
+- 10. Februar 2026: Die US-Mitteilung von APsystems kündigt den offiziellen Onlineshop an, in dem Hausbesitzer in den USA den EZ1 direkt kaufen können.
+- 10. Juni 2026: APsystems teilt mit, Wood Mackenzie habe es für das erste Halbjahr 2026 als Grade-A-Hersteller von PV-Wechselrichtern eingestuft (koreanischer Nachdruck).
+- 17. Juli 2026: pv magazine USA berichtet über die Einführung des Steckermikrowechselrichters EZ1-LV für Balkon- und Heimwerker-Solar in den USA.
+- 17. Dezember 2026: [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) schreibt, APsystems und Mango Power hätten UL-3700-Zertifizierungen für ihre Mikrowechselrichter erhalten.
+- EZ1: Leistung, Preis und lokale API
+- Die [US-Seite zum EZ1](https://usa.apsystems.com/product/ez1-microinverter/) von APsystems (gelesen am 24. Dezember 2026) nennt den EZ1 für $325 mit kostenlosem Versand in die 48 zusammenhängenden US-Staaten, „12 Year Warranty“, zwei Eingänge mit unabhängigem MPPT („1 microinverter connects to 2 mod
+- Die [EMEA-Seite zum EZ1](https://emea.apsystems.com/diy/ez1/) von APsystems (gelesen am 24. Dezember 2026) nennt „Max output power reaching 600/799 or 960VA“ sowie integriertes WLAN und Bluetooth, ohne zu sagen, welches Modell welche Leistung hat. Sie gibt an, dass der EZ1 wegen der begrenzten Kommu
+- Die Seite zur [APsystems-Integration](https://www.home-assistant.io/integrations/apsystems/) von Home Assistant (gelesen am 24. Dezember 2026) führt den Mikrowechselrichter APsystems EZ1 und die IoT-Klasse „Local Polling“ auf. Sie sagt, dass der Local Mode über die Bluetooth-Verbindung in der App ak
+- Wo APsystems den EZ1 verkauft
+- Am 24. Dezember 2026 hat PromptQuorum die [Startseite](https://apsystems.com/) von APsystems gelesen; sie verlinkt regionale Seiten für China, EMEA, Asien-Pazifik, Australien und Neuseeland, die USA, Kanada und Lateinamerika, aber keine für Japan oder Korea. Die [US-Mitteilung](https://usa.apsystems
+- Regeln zu Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesstaat und Netzbetreiber; dieses Profil ist keine Rechts- oder Elektroberatung. Fragen Sie Ihren Netzbetreiber oder eine qualifizierte Elektrofachkraft.
+- Laut der Mitteilung von APsystems vom September 2025 (gelesen am 24. Dezember 2026) umfasst das Sortiment die Zweimodul-Mikrowechselrichterserie DS3, die gewerbliche Dreiphasenplattform QT2, die Plug-and-play-Einheit EZ1 und die Energiespeicher APstorage; dieses Profil behandelt den EZ1, den die EME
+- Rankings Dritter, wie APsystems sie meldet
+- Die [Mitteilung von APsystems vom 1. September 2025](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/) (gelesen am 24. Dezember 2026) sagt, der Inverter Manufacturer Ranking Report 2025 von Sinovoltaics habe das Unternehmen auf Platz 1 gesetzt; laut Mit
+- Laut den eigenen Seiten (gelesen am 24. Dezember 2026) stellt APsystems Mikrowechselrichter, Energiespeicher und Schnellabschaltgeräte her, wurde 2010 gegründet und debütierte 2022 am Shanghaier STAR Market. Der EZ1 ist die Steckerlinie, die dieses Profil behandelt; PromptQuorum hat ihn nicht getest
+- Wo wurde APsystems gegründet?
+- Die Mitteilung von APsystems zum 15-jährigen Bestehen (23. März 2025) sagt, das Unternehmen sei am 24. März 2010 in Jiaxing, Zhejiang, von Dr. Zhimin Ling und Dr. Yuhao Luo gegründet worden. Die kanadische Unternehmensseite, die EMEA-Seite „About“ und der Firmenhinweis der US-Mitteilung sagen „Found
+- PromptQuorum konnte das nicht prüfen. Am 24. Dezember 2026 wurden weder eine Börsenmeldung noch eine Aktionärsliste gelesen, daher gibt es keine Aufschlüsselung der Eigentümer. Die eigenen Seiten von APsystems beschreiben ein am Shanghaier STAR Market notiertes Unternehmen.
+- Ist APsystems an der Börse notiert?
+- Die Mitteilung von APsystems zum 15-jährigen Bestehen sagt, das Unternehmen habe 2022 sein Debüt am STAR Market der Shanghaier Börse gegeben, die EMEA-Seite „About“ nennt Juni 2022, und eine [Unternehmensmitteilung vom September 2025](https://kyodonewsprwire.jp/release/202509014422) (japanischer Nac
+- Was kostet der APsystems EZ1 in den USA?
+- Laut der US-Seite zum EZ1 von APsystems (gelesen am 24. Dezember 2026) kostet der EZ1 $325 mit kostenlosem Versand in die 48 zusammenhängenden US-Staaten, der optionale APmeter $90. Preise in US-Dollar; die Preise in Deutschland können abweichen. PromptQuorum hat keine anderen Händler verglichen.
+- Welche Leistung hat der EZ1, und darf er aufs Dach?
+- Die EMEA-Seite von APsystems (gelesen am 24. Dezember 2026) nennt 600/799 oder 960 VA und sagt, der EZ1 sei wegen der begrenzten Kommunikationsmöglichkeiten über WLAN nicht für Dachanwendungen geeignet; die US-Seite nennt bis zu 900 VA.
+- Wie lang ist die Garantie des EZ1?
+- Die US-Seite von APsystems nennt 12 Jahre Garantie. Die EMEA-Seite zum EZ1 nennt keine Dauer, sagt aber, das System müsse für den Garantieanspruch online in AP EasyPower registriert werden; ein gesponserter heise-Beitrag nennt zwölf Jahre, solaranlage-tipps.de nennt 10 Jahre (alles gelesen am 24. De
+- Lässt sich der EZ1 in Home Assistant lokal auslesen?
+- Laut der Integrationsseite von Home Assistant (gelesen am 24. Dezember 2026) nutzt die Integration „Local Polling“, und der Local Mode wird über Bluetooth aktiviert; ein Gerät ohne Local Mode ist „probably still connected to the APsystems cloud“. Der deutsche Test von Smartzone (20. Dezember 2024) k
+- Hat APsystems eine UL-3700-Zertifizierung?
+- Die US-Seite von APsystems gibt an, der EZ1 sei „CSA Certified to UL3700 standards“, und [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) schrieb am 17. Dezember 2026, APsystems und Mang
+- Ist APsystems eine gute Mikrowechselrichter-Marke, und welche Alternativen gibt es?
+- PromptQuorum hat keinen EZ1 getestet und bewertet die Marke hier nicht. Am 24. Dezember 2026 gelesene Seiten fallen unterschiedlich aus: [EnergySage](https://www.energysage.com/supplier/20767/apsystems/) führt APsystems mit 2,6 aus 41 Bewertungen, sagt, das Unternehmen sei nicht in seinem Netzwerk u
+- Laut der Mitteilung von APsystems vom 1. September 2025 (gelesen am 24. Dezember 2026) hat das Ranking 2025 von Sinovoltaics das Unternehmen mit dem Altman-Z-Score, einem Modell zur finanziellen Stabilität, auf Platz 1 gesetzt. Es misst die finanzielle Gesundheit, nicht die Produktqualität, und Prom
+- APsystems : profil, origine, cotation STAR et EZ1
+- Profil d'APsystems pour le solaire de balcon : origines Jiaxing et Silicon Valley, cotation STAR Market, EZ1 et alternatives, lu le 24 décembre 2026.
+- D'après les pages d'APsystems, lues le 24 décembre 2026, l'entreprise a été fondée en 2010 et a débuté au STAR Market de Shanghai en 2022 ; ses pages citent Jiaxing et la Silicon Valley. PromptQuorum n'a pas testé l'EZ1 et n'a pas vérifié l'actionnariat.
+- **D'après les pages d'APsystems (lues le 24 décembre 2026), l'entreprise a été fondée en 2010 et a débuté au STAR Market en 2022 ; elles citent Jiaxing et la Silicon Valley. PromptQuorum n'a pas testé l'EZ1 et n'a pas vérifié l'actionnariat.**
+- APsystems : les faits essentiels
+- Selon le [communiqué des 15 ans](https://apsystems.com/?p=10192) (23 mars 2025, lu le 24 décembre 2026), le Dr Zhimin Ling et le Dr Yuhao Luo ont fondé APsystems le 24 mars 2010 à Jiaxing ; sa [page canadienne](https://canada.apsystems.com/company/) et la [page « About » EMEA](https://emea.apsystems
+- La page « About » EMEA dit que l'entreprise « went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022 » (introduite à la Bourse de Shanghai en juin 2022) ; un [communiqué de l'entreprise de septembre 2025](https://kyodonewsprwire.jp/release/202509014422) (reprise en japonais) do
+- Selon la [page américaine de l'EZ1](https://usa.apsystems.com/product/ez1-microinverter/) d'APsystems (lue le 24 décembre 2026), l'EZ1 coûte $325 avec livraison gratuite dans les 48 États contigus et affiche « 12 Year Warranty », « CSA Certified to UL3700 standards » et « Max output power reaching 9
+- La [page EMEA de l'EZ1](https://emea.apsystems.com/diy/ez1/) d'APsystems indique « Max output power reaching 600/799 or 960VA » ainsi que le Wi-Fi et le Bluetooth intégrés ; la page précise que l'EZ1 ne convient pas aux applications en toiture, en raison de capacités de communication limitées par Wi
+- La page de l'[intégration APsystems](https://www.home-assistant.io/integrations/apsystems/) de Home Assistant (lue le 24 décembre 2026) indique la classe IoT « Local Polling » et précise que le Local Mode s'active par Bluetooth ; le test allemand de Smartzone (20 décembre 2024) n'a pas pu activer l'
+- PromptQuorum n'a pas testé d'EZ1. APsystems indique que l'EZ1 est certifié CSA selon UL 3700, et [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) a écrit le 17 décembre 2026 qu'APsystems
+- Selon le [communiqué des 15 ans](https://apsystems.com/?p=10192) d'APsystems (23 mars 2025, lu le 24 décembre 2026), l'entreprise a été fondée le 24 mars 2010 à Jiaxing (Zhejiang) par le Dr Zhimin Ling et le Dr Yuhao Luo, compte des filiales en Australie, aux États-Unis, en France, aux Pays-Bas, au 
+- D'après les pages d'APsystems (lues le 24 décembre 2026), APsystems est un fabricant de micro-onduleurs fondé en 2010, dont l'origine est donnée à la fois à Jiaxing (Zhejiang) et dans la Silicon Valley, et qui a fait ses débuts au STAR Market de Shanghai en 2022.
+- APsystems fabrique des micro-onduleurs et des solutions de stockage d'énergie et vend l'EZ1, un micro-onduleur enfichable, avec des pages produit pour les États-Unis et pour l'Europe, le Moyen-Orient et l'Afrique ; PromptQuorum ne l'a pas testé et n'a pas vérifié qui détient l'entreprise.
+- Les dates ci-dessous proviennent des communiqués et pages d'APsystems et des articles de presse cités, lus le 24 décembre 2026. Lorsque deux pages d'APsystems diffèrent, les deux sont indiquées.
+- 24 mars 2010 : fondation à Jiaxing (Zhejiang) selon le communiqué des 15 ans ; l'historique de la page « About » EMEA indique pour 2010 « APsystems founded in Silicon Valley, USA » et « Manufacturing facility opens in Jiaxing » (ouverture d'une usine à Jiaxing).
+- 2022 : débuts au STAR Market de Shanghai (communiqué des 15 ans) ; la page « About » EMEA indique juin 2022.
+- Fin 2024 : plus de 6 GW d'expéditions MLPE cumulées vers 156 pays et régions (communiqué des 15 ans).
+- 1er septembre 2025 : APsystems annonce que le classement 2025 des onduleurs de Sinovoltaics l'a placée première pour la santé financière (voir plus bas).
+- 10 février 2026 : le communiqué américain d'APsystems annonce sa boutique en ligne officielle, où les particuliers américains peuvent acheter l'EZ1 directement.
+- 10 juin 2026 : APsystems annonce que Wood Mackenzie l'a classée fabricant d'onduleurs PV de grade A pour le premier semestre 2026 (reprise coréenne).
+- 17 juillet 2026 : pv magazine USA rapporte le lancement du micro-onduleur enfichable EZ1-LV pour le solaire de balcon et le bricolage aux États-Unis.
+- 17 décembre 2026 : [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) écrit qu'APsystems et Mango Power ont reçu des certifications UL 3700 pour leurs micro-onduleurs.
+- EZ1 : puissance, prix et API locale
+- La [page américaine de l'EZ1](https://usa.apsystems.com/product/ez1-microinverter/) d'APsystems (lue le 24 décembre 2026) indique l'EZ1 à $325 avec livraison gratuite dans les 48 États contigus, « 12 Year Warranty », deux entrées avec MPPT indépendant (« 1 microinverter connects to 2 modules »), « M
+- La [page EMEA de l'EZ1](https://emea.apsystems.com/diy/ez1/) d'APsystems (lue le 24 décembre 2026) indique « Max output power reaching 600/799 or 960VA » ainsi que le Wi-Fi et le Bluetooth intégrés, sans préciser quel modèle a quelle puissance. Elle précise que l'EZ1 ne convient pas aux applications
+- La page de l'[intégration APsystems](https://www.home-assistant.io/integrations/apsystems/) de Home Assistant (lue le 24 décembre 2026) cite le micro-onduleur APsystems EZ1 et la classe IoT « Local Polling ». Elle précise que le Local Mode s'active via la connexion Bluetooth dans l'application et qu
+- Le 24 décembre 2026, PromptQuorum a lu la [page d'accueil](https://apsystems.com/) d'APsystems, qui renvoie vers des sites régionaux pour la Chine, l'EMEA, l'Asie-Pacifique, l'Australie et la Nouvelle-Zélande, les États-Unis, le Canada et l'Amérique latine, mais pas vers un site pour le Japon ou la 
+- Les règles de raccordement au réseau, d'enregistrement et de certification varient selon le pays, l'État et le gestionnaire de réseau ; ce profil ne constitue pas un conseil juridique ou électrique. Renseignez-vous auprès de votre gestionnaire de réseau ou d'un électricien qualifié.
+- Selon le communiqué d'APsystems de septembre 2025 (lu le 24 décembre 2026), sa gamme comprend la série de micro-onduleurs à deux modules DS3, la plateforme triphasée commerciale QT2, l'unité prête à brancher EZ1 et le stockage d'énergie APstorage ; ce profil traite de l'EZ1, que la page EMEA d'APsys
+- Classements de tiers, tels que les rapporte APsystems
+- Le [communiqué d'APsystems du 1er septembre 2025](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/) (lu le 24 décembre 2026) indique que le Sinovoltaics Inverter Manufacturer Ranking Report 2025 l'a placée première ; selon le communiqué, le rapport util
+- Selon ses pages (lues le 24 décembre 2026), APsystems fabrique des micro-onduleurs, des solutions de stockage d'énergie et des dispositifs d'arrêt rapide, a été fondée en 2010 et a fait ses débuts au STAR Market de Shanghai en 2022. L'EZ1 est la gamme enfichable que ce profil présente ; PromptQuorum
+- Où APsystems a-t-elle été fondée ?
+- Le communiqué des 15 ans d'APsystems (23 mars 2025) indique que l'entreprise a été fondée le 24 mars 2010 à Jiaxing (Zhejiang) par le Dr Zhimin Ling et le Dr Yuhao Luo. Sa page d'entreprise canadienne, sa page « About » EMEA et le texte de présentation du communiqué américain disent « Founded in Sil
+- PromptQuorum n'a pas pu le vérifier. PromptQuorum n'a pas lu de dépôt boursier ou de liste d'actionnaires le 24 décembre 2026 ; il n'y a donc pas de répartition de l'actionnariat. Les pages d'APsystems décrivent une entreprise cotée au STAR Market de Shanghai.
+- APsystems est-elle cotée en Bourse ?
+- Le communiqué des 15 ans d'APsystems dit que l'entreprise a fait ses débuts au STAR Market de la Bourse de Shanghai en 2022, la page « About » EMEA indique juin 2022, et un [communiqué de septembre 2025](https://kyodonewsprwire.jp/release/202509014422) (reprise en japonais) donne le code SSE : 68834
+- Combien coûte l'APsystems EZ1 aux États-Unis ?
+- Selon la page américaine de l'EZ1 d'APsystems (lue le 24 décembre 2026), l'EZ1 coûte $325 avec livraison gratuite dans les 48 États contigus, et l'APmeter optionnel $90. Prix en dollars US ; les prix en France peuvent varier. PromptQuorum n'a pas comparé d'autres vendeurs.
+- Quelle puissance délivre l'EZ1, et peut-il aller sur un toit ?
+- La page EMEA d'APsystems (lue le 24 décembre 2026) indique 600/799 ou 960 VA et précise que l'EZ1 ne convient pas aux applications en toiture, en raison de capacités de communication limitées par Wi-Fi ; sa page américaine indique jusqu'à 900 VA.
+- Quelle est la durée de la garantie de l'EZ1 ?
+- La page américaine d'APsystems indique 12 ans de garantie. Sa page EMEA de l'EZ1 n'indique pas de durée mais précise que le système doit être enregistré en ligne dans AP EasyPower pour ouvrir droit à la garantie ; un article sponsorisé de heise indique douze ans et solaranlage-tipps.de indique 10 an
+- L'EZ1 peut-il être lu en local dans Home Assistant ?
+- Selon la page d'intégration de Home Assistant (lue le 24 décembre 2026), l'intégration utilise « Local Polling » et le Local Mode s'active par Bluetooth ; un appareil sans Local Mode est « probably still connected to the APsystems cloud ». Le test allemand de Smartzone (20 décembre 2024) n'a pas pu 
+- APsystems a-t-elle une certification UL 3700 ?
+- La page américaine d'APsystems indique que l'EZ1 est « CSA Certified to UL3700 standards », et [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) a écrit le 17 décembre 2026 qu'APsystems e
+- APsystems est-elle une bonne marque de micro-onduleurs, et quelles sont les alternatives ?
+- PromptQuorum n'a pas testé d'EZ1 et ne note pas la marque ici. Les pages lues le 24 décembre 2026 divergent : [EnergySage](https://www.energysage.com/supplier/20767/apsystems/) affiche APsystems à 2,6 sur 41 avis, indique qu'elle ne fait pas partie de son réseau et n'a pas été contrôlée, et présente
+- Quel est le classement Sinovoltaics reçu par APsystems ?
+- Selon le communiqué d'APsystems du 1er septembre 2025 (lu le 24 décembre 2026), le classement 2025 de Sinovoltaics l'a placée première selon le score Z d'Altman, un modèle de stabilité financière. Il mesure la santé financière, pas la qualité des produits, et PromptQuorum n'a pas lu le rapport.
+- APsystems企業情報:起源・上場・EZ1の事実
+- APsystemsの企業プロフィールです。嘉興とシリコンバレーの起源の記述、STAR市場上場、EZ1の事実と代替品を、2026年12月24日に読み取った同社ページに基づいて紹介します。
+- 2026年12月24日に読み取ったAPsystems自身のページによると、同社は2010年に設立され、2022年に上海のSTAR市場にデビューしました。ページは起源として嘉興とシリコンバレーの両方を挙げています。PromptQuorumはEZ1をテストしておらず、所有者も確認していません。
+- **2026年12月24日に読み取ったAPsystems自身のページによると、同社は2010年に設立され、2022年に上海のSTAR市場にデビューしました。あるリリースは嘉興、他のページはシリコンバレーを挙げています。PromptQuorumはEZ1をテストしておらず、所有者も確認していません。**
+- APsystemsの[創業15周年リリース](https://apsystems.com/?p=10192)(2025年3月23日、2026年12月24日に読み取った)によると、同社は2010年3月24日に浙江省嘉興市でZhimin Ling博士とYuhao Luo博士により設立され、2022年にSTAR市場にデビューしました。一方、[カナダの会社ページ](https://canada.apsystems.com/company/)と[EMEAのAboutページ](https://emea.apsystems.com/about/)は「Founded in Silicon Valley in 
+- EMEAのAboutページは、同社が「went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022」(2022年6月に上海証券取引所に上場)と述べています。[2025年9月の同社リリース](https://kyodonewsprwire.jp/release/202509014422)(日本語転載)はコードをSSE:688348.SSとしています。PromptQuorumは取引所の開示資料も株主名簿も読み取っておらず、APsystemsの所有者について何も述べません。
+- APsystemsの[米国EZ1ページ](https://usa.apsystems.com/product/ez1-microinverter/)(2026年12月24日に読み取った)によると、EZ1は米国本土48州への送料無料で$325、表示は「12 Year Warranty」「CSA Certified to UL3700 standards」「Max output power reaching 900VA」です。任意のゼロエクスポート機器APmeterは$90です。PromptQuorumは他の販売店を比較していません。
+- APsystemsの[EMEA向けEZ1ページ](https://emea.apsystems.com/diy/ez1/)は「Max output power reaching 600/799 or 960VA」とWi-Fi・Bluetooth内蔵を挙げ、Wi-Fi経由の通信機能に限りがあるため、EZ1は屋根設置用途には適さないと述べています。
+- Home Assistantの[APsystemsインテグレーション](https://www.home-assistant.io/integrations/apsystems/)のページ(2026年12月24日に読み取った)はIoTクラスを「Local Polling」とし、Local ModeはBluetoothで有効にすると述べています。Smartzoneのドイツ語テスト(2024年12月20日)では、Zendureが提供した機器でローカルAPIを有効にできませんでした。
+- PromptQuorumはEZ1をテストしていません。APsystemsはEZ1がUL 3700に対するCSA認証を受けていると述べ、[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)は2026年12月17日に、APsystemsとMango Powerが「have received UL 3700 certificatio
+- APsystemsの[創業15周年リリース](https://apsystems.com/?p=10192)(2025年3月23日、2026年12月24日に読み取った)によると、同社は2010年3月24日に浙江省嘉興市でZhimin Ling博士とYuhao Luo博士により設立され、オーストラリア、米国、フランス、オランダ、メキシコ、ブラジルに子会社を置き、2024年末までに6GWを超えるモジュールレベルパワーエレクトロニクス(MLPE)製品を156の国と地域に出荷しました。[2026年6月10日付のAPsystemsリリース](https://www.theteams.kr/news/de
+- 2026年12月24日に読み取ったAPsystems自身のページによると、APsystemsは2010年に設立されたマイクロインバーターメーカーで、起源として浙江省嘉興市とシリコンバレーの両方が挙げられ、2022年に上海のSTAR市場にデビューしました。
+- APsystemsはマイクロインバーターとエネルギー貯蔵を製造し、プラグイン式マイクロインバーターEZ1を販売しています。米国向けとEMEA向けの製品ページがあり、PromptQuorumはテストも所有者の確認もしていません。
+- 以下の日付は、APsystems自身のリリースとページ、および挙げた報道から取っており、2026年12月24日に読み取りました。APsystemsの2つのページが異なる場合は、両方を示します。
+- 2010年3月24日:創業15周年リリースによると嘉興市(浙江省)で設立。EMEAのAboutページの沿革は2010年に「APsystems founded in Silicon Valley, USA」と「Manufacturing facility opens in Jiaxing」(嘉興で製造施設が稼働)を挙げています。
+- 2022年:上海のSTAR市場にデビュー(創業15周年リリース)。EMEAのAboutページは2022年6月としています。
+- 2024年末:MLPE製品の累計出荷が6GW超、156の国と地域(創業15周年リリース)。
+- 2025年9月1日:APsystemsは、Sinovoltaicsの2025年インバーターランキングで財務健全性の1位になったとリリースしました(後述)。
+- 2026年2月10日:APsystemsの米国リリースが公式オンラインストアを発表。米国の住宅所有者はそこでEZ1を直接購入できます。
+- 2026年6月10日:APsystemsは、Wood Mackenzieから2026年上半期のグレードA太陽光インバーターメーカーに選ばれたと発表しました(韓国語転載)。
+- 2026年7月17日:pv magazine USAが、米国のバルコニー・DIY向けソーラー用プラグイン式マイクロインバーターEZ1-LVの発表を報じました。
+- 2026年12月17日:[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)が、APsystemsとMango PowerがマイクロインバーターでUL 3700認証を取得したと書きました。
+- APsystemsの[米国EZ1ページ](https://usa.apsystems.com/product/ez1-microinverter/)(2026年12月24日に読み取った)は、EZ1を米国本土48州への送料無料で$325、「12 Year Warranty」、独立MPPT付きの2入力(「1 microinverter connects to 2 modules」)、「Max output power reaching 900VA」、注文上限5台、任意のゼロエクスポート機器APmeter $90と記載しています。[pv magazine USA](https://pv-magazi
+- APsystemsの[EMEA向けEZ1ページ](https://emea.apsystems.com/diy/ez1/)(2026年12月24日に読み取った)は「Max output power reaching 600/799 or 960VA」とWi-Fi・Bluetooth内蔵を挙げていますが、どのモデルがどの出力かは述べていません。Wi-Fi経由の通信機能に限りがあるためEZ1は屋根設置用途には適さないこと、屋根に設置すると製品保証が無効になること、保証の対象になるにはAP EasyPowerでWi-Fi経由のオンライン登録が必要なことを述べていますが、保証期間は記載していません。読
+- Home Assistantの[APsystemsインテグレーション](https://www.home-assistant.io/integrations/apsystems/)のページ(2026年12月24日に読み取った)は、APsystems EZ1マイクロインバーターとIoTクラス「Local Polling」を挙げています。Local Modeはアプリ内のBluetooth接続で有効にすること、Local Modeが表示されない機器は「probably still connected to the APsystems cloud」(おそらくまだAPsystemsのクラウドに接続してい
+- 2026年12月24日にPromptQuorumはAPsystemsの[ホームページ](https://apsystems.com/)を読み取りました。中国、EMEA、アジア太平洋、オーストラリアとニュージーランド、米国、カナダ、中南米の地域サイトへのリンクはありますが、日本と韓国のサイトへのリンクはありません。APsystemsの[米国リリース](https://usa.apsystems.com/apsystems-officially-launches-ez1-plug-in-microinverter/)(2026年2月10日)は、住宅所有者が米国で初めて、公式オンラインストア(EZ1
+- 系統連系、届出、認証に関する規則は国・州・電力会社によって異なります。本プロフィールは法的助言でも電気工事の助言でもありません。電力会社または有資格の電気技術者にご確認ください。
+- 2025年9月のAPsystemsリリース(2026年12月24日に読み取った)によると、同社の製品には、2モジュール用マイクロインバーターDS3シリーズ、商用三相プラットフォームQT2、プラグアンドプレイ機器EZ1、エネルギー貯蔵APstorageが含まれます。本プロフィールはEZ1を扱い、APsystemsのEMEAページはEZ1を屋根設置に適さないと説明しています。[Solar Power World](https://www.solarpowerworldonline.com/2026/10/microinverter-manufacturers-anticipate-a-growin
+- 第三者ランキング(APsystemsの発表による)
+- [2025年9月1日付のAPsystemsリリース](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/)(2026年12月24日に読み取った)は、Sinovoltaicsの2025年版インバーターメーカーランキングレポートで1位になったと述べています。リリースによれば、レポートは2022年から2025年の3年間について、財務安定性のモデルであるAltman Zスコアを使っています。これは財務の健全性の指標であり製品品質の指標ではなく、PromptQuor
+- 2026年12月24日に読み取った同社のページによると、APsystemsはマイクロインバーター、エネルギー貯蔵、ラピッドシャットダウン機器を製造し、2010年に設立され、2022年に上海のSTAR市場にデビューしました。本プロフィールが扱うプラグイン製品がEZ1で、PromptQuorumはテストしていません。
+- APsystemsの創業15周年リリース(2025年3月23日)は、2010年3月24日に浙江省嘉興市でZhimin Ling博士とYuhao Luo博士により設立されたと述べています。カナダの会社ページ、EMEAのAboutページ、米国リリースの会社概要は「Founded in Silicon Valley in 2010」と述べています。PromptQuorumは両方の記述を読み取り(2026年12月24日)、どちらかを選びません。
+- PromptQuorumは確認できませんでした。2026年12月24日に取引所の開示資料や株主名簿を読み取っていないため、所有構造は示しません。APsystemsのページは、上海のSTAR市場に上場する企業と説明しています。
+- APsystemsは証券取引所に上場していますか?
+- APsystemsの創業15周年リリースは2022年に上海証券取引所のSTAR市場にデビューしたと述べ、EMEAのAboutページは2022年6月とし、[2025年9月の同社リリース](https://kyodonewsprwire.jp/release/202509014422)(日本語転載)はコードをSSE:688348.SSとしています(いずれも2026年12月24日に読み取った)。
+- 米国でのAPsystems EZ1の価格はいくらですか?
+- APsystemsの米国EZ1ページ(2026年12月24日に読み取った)によると、EZ1は米国本土48州への送料無料で$325、任意のAPmeterは$90です。価格は米ドル表記です。お住まいの国での価格は異なる場合があります。PromptQuorumは他の販売店を比較していません。
+- EZ1の出力はどのくらいで、屋根に設置できますか?
+- APsystemsのEMEAページ(2026年12月24日に読み取った)は600/799または960 VAを挙げ、Wi-Fi経由の通信機能に限りがあるためEZ1は屋根設置用途には適さないと述べています。米国ページは最大900 VAとしています。
+- APsystemsの米国ページは12年保証としています。EMEAのEZ1ページは期間を記載せず、保証の対象になるにはAP EasyPowerでのオンライン登録が必要としています。heiseのスポンサー記事は12年、solaranlage-tipps.deは10年としています(いずれも2026年12月24日に読み取った)。
+- EZ1はHome Assistantでローカルに読み取れますか?
+- Home Assistantのインテグレーションページ(2026年12月24日に読み取った)によると、インテグレーションは「Local Polling」を使い、Local ModeはBluetoothで有効にします。Local Modeがない機器は「probably still connected to the APsystems cloud」とされています。Smartzoneのドイツ語テスト(2024年12月20日)では、Zendureが提供した特別なファームウェアの機器でローカルAPIを有効にできませんでした。
+- APsystemsの米国ページはEZ1を「CSA Certified to UL3700 standards」と記載し、[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)は2026年12月17日に、APsystemsとMango Powerが「have received UL 3700 certifications for 
+- APsystemsは良いマイクロインバーターのブランドですか?代替品は何ですか?
+- PromptQuorumはEZ1をテストしておらず、ここでブランドを評価しません。2026年12月24日に読み取ったページの内容は分かれています。[EnergySage](https://www.energysage.com/supplier/20767/apsystems/)は41件のレビューで2.6とし、ネットワークに属さず審査されていないと述べ、EZ1ではなくYC500AやQS1などの屋根設置用モデルを掲載しています。Smartzone(ドイツ語テスト、2024年12月。機器はZendure提供、ページにはAmazonパートナーのリンクあり)は「ein ausgezeichneter W
+- 2026年12月24日に読み取った2025年9月1日付のAPsystemsリリースによると、Sinovoltaicsの2025年ランキングは財務安定性のモデルであるAltman Zスコアで同社を1位としました。これは財務の健全性の指標であり製品品質の指標ではなく、PromptQuorumはレポートを読み取っていません。
+- APsystems简介：起源、STAR上市与EZ1要点
+- APsystems阳台光伏公司简介：嘉兴与硅谷两种起源说法、科创板上市、EZ1要点与替代品，依据2026年12月24日读取的该公司页面整理。
+- 据2026年12月24日读取的APsystems自家页面，该公司成立于2010年，2022年在上海科创板（STAR Market）亮相；其页面把嘉兴和硅谷都列为起源。PromptQuorum没有测试EZ1，也没有核实所有权。
+- **据2026年12月24日读取的APsystems自家页面，该公司成立于2010年，2022年在上海科创板（STAR Market）亮相；一份发布稿写嘉兴，其他页面写硅谷。PromptQuorum没有测试EZ1，也没有核实所有权。**
+- 据APsystems的[成立15周年发布稿](https://apsystems.com/?p=10192)（2025年3月23日，2026年12月24日读取），公司于2010年3月24日在浙江嘉兴由Zhimin Ling博士和Yuhao Luo博士创立，2022年在科创板亮相；其[加拿大公司页面](https://canada.apsystems.com/company/)和[EMEA About页面](https://emea.apsystems.com/about/)则写“Founded in Silicon Valley in 2010”（2010年在硅谷创立）。PromptQuoru
+- EMEA About页面称公司“went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022”（2022年6月在上海证券交易所上市）；该公司[2025年9月的发布稿](https://kyodonewsprwire.jp/release/202509014422)（日文转载）给出代码SSE: 688348.SS。PromptQuorum没有读取交易所公告或股东名单，也不对APsystems的所有者作任何说明。
+- 据APsystems的[美国EZ1页面](https://usa.apsystems.com/product/ez1-microinverter/)（2026年12月24日读取），EZ1售价$325，免费配送至美国本土48州，页面显示“12 Year Warranty”“CSA Certified to UL3700 standards”和“Max output power reaching 900VA”；可选的零输出控制设备APmeter为$90。PromptQuorum没有比较其他卖家。
+- APsystems的[EMEA版EZ1页面](https://emea.apsystems.com/diy/ez1/)列出“Max output power reaching 600/799 or 960VA”以及内置Wi-Fi和蓝牙；页面称由于通过Wi-Fi的通信能力有限，EZ1不适合屋顶应用。
+- Home Assistant的[APsystems集成](https://www.home-assistant.io/integrations/apsystems/)页面（2026年12月24日读取）列出IoT类别“Local Polling”，并称Local Mode通过蓝牙启用；Smartzone的德语测试（2024年12月20日）未能在Zendure提供的设备上启用本地API。
+- PromptQuorum没有测试过EZ1。APsystems称EZ1已获CSA按UL 3700认证，[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)于2026年12月17日写道APsystems和Mango Power“have received UL 3700 certifications for their micro
+- 据APsystems的[成立15周年发布稿](https://apsystems.com/?p=10192)（2025年3月23日，2026年12月24日读取），公司于2010年3月24日在浙江嘉兴由Zhimin Ling博士和Yuhao Luo博士创立，在澳大利亚、美国、法国、荷兰、墨西哥和巴西设有子公司，截至2024年底已向156个国家和地区出货超过6 GW的组件级电力电子（MLPE）产品。[APsystems 2026年6月10日发布稿](https://www.theteams.kr/news/detail/6841)的韩文转载列出的子公司还包括新加坡、英国和日本，并给出向160多个国
+- 据2026年12月24日读取的APsystems自家页面，APsystems是一家2010年成立的微型逆变器制造商，页面把浙江嘉兴和硅谷都列为起源，并于2022年在上海科创板亮相。
+- APsystems生产微型逆变器和储能产品，并销售插电式微型逆变器EZ1，设有面向美国以及欧洲、中东和非洲的产品页面；PromptQuorum没有测试它，也没有核实公司的所有者。
+- 以下日期来自APsystems自己的发布稿和页面以及所列新闻报道，于2026年12月24日读取。APsystems的两个页面不一致时，两种说法都列出。
+- 2010年3月24日：据成立15周年发布稿，公司在浙江嘉兴创立；EMEA About页面的公司历史在2010年条目下写“APsystems founded in Silicon Valley, USA”和“Manufacturing facility opens in Jiaxing”（嘉兴制造工厂启用）。
+- 2022年：在上海科创板亮相（成立15周年发布稿）；EMEA About页面写作2022年6月。
+- 2024年底：MLPE产品累计出货超过6 GW，覆盖156个国家和地区（成立15周年发布稿）。
+- 2025年9月1日：APsystems发布消息称，Sinovoltaics的2025年逆变器排名把它列为财务健康度第一（见下文）。
+- 2026年2月10日：APsystems美国发布稿宣布官方网店，美国住户可在其中直接购买EZ1。
+- 2026年6月10日：APsystems宣布Wood Mackenzie将其评为2026年上半年A级光伏逆变器制造商（韩文转载）。
+- 2026年7月17日：pv magazine USA报道APsystems面向美国阳台和DIY光伏推出插电式微型逆变器EZ1-LV。
+- 2026年12月17日：[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)写道APsystems和Mango Power已就其微型逆变器获得UL 3700认证。
+- APsystems的[美国EZ1页面](https://usa.apsystems.com/product/ez1-microinverter/)（2026年12月24日读取）列出EZ1售价$325，免费配送至美国本土48州，“12 Year Warranty”，两路独立MPPT输入（“1 microinverter connects to 2 modules”），“Max output power reaching 900VA”，每单限购5台，以及可选的零输出控制设备APmeter $90。[pv magazine USA](https://pv-magazine-usa.com/2026/
+- APsystems的[EMEA版EZ1页面](https://emea.apsystems.com/diy/ez1/)（2026年12月24日读取）列出“Max output power reaching 600/799 or 960VA”以及内置Wi-Fi和蓝牙，但没有说明哪个型号对应哪个功率。页面称由于通过Wi-Fi的通信能力有限，EZ1不适合屋顶应用；安装在屋顶上产品质保将失效；系统须在AP EasyPower中通过Wi-Fi在线注册才有资格获得产品质保；页面没有给出质保年限。读取的其他页面在欧盟质保上说法不一：被heise列为赞助内容的[heise文章](https://www.hei
+- Home Assistant的[APsystems集成](https://www.home-assistant.io/integrations/apsystems/)页面（2026年12月24日读取）列出APsystems EZ1微型逆变器和IoT类别“Local Polling”。页面称Local Mode通过应用中的蓝牙连接启用，不显示Local Mode的设备“probably still connected to the APsystems cloud”（很可能仍连接着APsystems云）；并补充说本地API须设为“Continuously”，较旧的逆变器更新间隔最多每300秒一次，
+- 2026年12月24日，PromptQuorum读取了APsystems的[首页](https://apsystems.com/)，其中链接了中国、EMEA、亚太、澳大利亚和新西兰、美国、加拿大和拉丁美洲的区域网站，没有日本或韩国的网站。APsystems 2026年2月10日的[美国发布稿](https://usa.apsystems.com/apsystems-officially-launches-ez1-plug-in-microinverter/)称，美国住户首次可以通过官方网店（EZ1页面称之为APshop）以及未点名的“certified kitting distributors
+- 据APsystems 2025年9月的发布稿（2026年12月24日读取），其产品包括双组件微型逆变器DS3系列、商用三相平台QT2、即插即用的EZ1以及储能产品APstorage；本档案介绍EZ1，APsystems的EMEA页面称其不适合屋顶。[Solar Power World](https://www.solarpowerworldonline.com/2026/10/microinverter-manufacturers-anticipate-a-growing-balcony-solar-market/)（2026年10月）报道，APsystems和Hoymiles在阳台光伏进入美
+- [APsystems 2025年9月1日的发布稿](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/)（2026年12月24日读取）称，Sinovoltaics的2025年逆变器制造商排名报告把它列为第一；据发布稿，该报告使用Altman Z-score（一种财务稳定性模型），观察期为2022年至2025年共三年。这衡量的是财务健康度而非产品质量，PromptQuorum读取的是发布稿而不是报告。[APsystems 2026年6月10日发布稿](htt
+- 据其自家页面（2026年12月24日读取），APsystems生产微型逆变器、储能产品和快速关断设备，成立于2010年，2022年在上海科创板亮相。EZ1是本档案介绍的插电式产品线；PromptQuorum没有测试过。
+- APsystems的成立15周年发布稿（2025年3月23日）称，公司于2010年3月24日在浙江嘉兴由Zhimin Ling博士和Yuhao Luo博士创立。其加拿大公司页面、EMEA About页面和美国发布稿的公司简介都写“Founded in Silicon Valley in 2010”。PromptQuorum读取了两种说法（2026年12月24日），不在其间做选择。
+- PromptQuorum无法核实。2026年12月24日没有读取交易所公告或股东名单，因此不提供所有权构成。APsystems的页面把它描述为在上海科创板上市的公司。
+- APsystems的成立15周年发布稿称其于2022年在上海证券交易所科创板亮相，EMEA About页面写作2022年6月，该公司[2025年9月的发布稿](https://kyodonewsprwire.jp/release/202509014422)（日文转载）给出代码SSE: 688348.SS（均于2026年12月24日读取）。
+- 据APsystems美国EZ1页面（2026年12月24日读取），EZ1售价$325，免费配送至美国本土48州，可选的APmeter为$90。价格为美元；您所在国家的价格可能不同。PromptQuorum没有比较其他卖家。
+- APsystems的EMEA页面（2026年12月24日读取）列出600/799或960 VA，并称由于通过Wi-Fi的通信能力有限，EZ1不适合屋顶应用；其美国页面列出最高900 VA。
+- APsystems美国页面列出12年质保。其EMEA版EZ1页面没有给出年限，但称系统须在AP EasyPower中在线注册才有资格获得质保；heise的赞助文章写12年，solaranlage-tipps.de写10年（均于2026年12月24日读取）。
+- EZ1能在Home Assistant中本地读取吗？
+- 据Home Assistant集成页面（2026年12月24日读取），该集成使用“Local Polling”，Local Mode通过蓝牙启用；不显示Local Mode的设备“probably still connected to the APsystems cloud”。Smartzone的德语测试（2024年12月20日）未能在Zendure提供的、运行特殊固件的设备上启用本地API。
+- APsystems美国页面称EZ1“CSA Certified to UL3700 standards”，[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)于2026年12月17日写道APsystems和Mango Power“have received UL 3700 certifications for their mi
+- APsystems是好的微型逆变器品牌吗，有哪些替代品？
+- PromptQuorum没有测试过EZ1，也不在此对品牌打分。2026年12月24日读取的页面说法不一：[EnergySage](https://www.energysage.com/supplier/20767/apsystems/)给出41条评价的2.6分，称其不在EnergySage网络内、未经审核，并列出YC500A、QS1等屋顶型号而非EZ1；Smartzone（德语测试，2024年12月；设备由Zendure提供，页面含亚马逊合作伙伴链接）写道“ein ausgezeichneter Wechselrichter, der im Test kaum Schwächen zeigt”
+- 据APsystems 2025年9月1日的发布稿（2026年12月24日读取），Sinovoltaics的2025年排名使用Altman Z-score（一种财务稳定性模型）把它列为第一。它衡量的是财务健康度而非产品质量，PromptQuorum没有读取该报告。
+- Perfil de APsystems: origen, cotización STAR y EZ1
+- Perfil de APsystems para solar de balcón: orígenes Jiaxing y Silicon Valley, cotización STAR, datos del EZ1 y alternativas, según páginas leídas en 2026.
+- Según las páginas de APsystems, leídas el 24 de diciembre de 2026, la empresa se fundó en 2010 y debutó en el STAR Market de Shanghái en 2022; sus páginas citan Jiaxing y Silicon Valley como origen. PromptQuorum no probó el EZ1 y no verificó la propiedad.
+- **Según las páginas de APsystems (leídas el 24 de diciembre de 2026), la empresa se fundó en 2010 y debutó en el STAR Market de Shanghái en 2022; un comunicado cita Jiaxing y otros Silicon Valley. PromptQuorum no probó el EZ1 y no verificó la propiedad.**
+- Según el [comunicado del 15.º aniversario](https://apsystems.com/?p=10192) (23 de marzo de 2025, leído el 24 de diciembre de 2026), el Dr. Zhimin Ling y el Dr. Yuhao Luo fundaron APsystems el 24 de marzo de 2010 en Jiaxing; su [página de Canadá](https://canada.apsystems.com/company/) y la [página «A
+- La página «About» de EMEA dice que la empresa «went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022» (salió a bolsa en la Bolsa de Shanghái en junio de 2022); un [comunicado de la empresa de septiembre de 2025](https://kyodonewsprwire.jp/release/202509014422) (reproducción en
+- Según la [página estadounidense del EZ1](https://usa.apsystems.com/product/ez1-microinverter/) de APsystems (leída el 24 de diciembre de 2026), el EZ1 cuesta $325 con envío gratuito a los 48 estados contiguos y muestra «12 Year Warranty», «CSA Certified to UL3700 standards» y «Max output power reach
+- La [página de EMEA del EZ1](https://emea.apsystems.com/diy/ez1/) de APsystems indica «Max output power reaching 600/799 or 960VA» y Wi-Fi y Bluetooth integrados; la página señala que el EZ1 no es adecuado para aplicaciones en tejados por la capacidad de comunicación limitada a través de Wi-Fi.
+- La página de la [integración APsystems](https://www.home-assistant.io/integrations/apsystems/) de Home Assistant (leída el 24 de diciembre de 2026) indica la clase IoT «Local Polling» y dice que el Local Mode se activa por Bluetooth; la prueba alemana de Smartzone (20 de diciembre de 2024) no pudo a
+- PromptQuorum no probó ningún EZ1. APsystems afirma que el EZ1 está certificado por CSA según UL 3700, y [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) escribió el 17 de diciembre de 20
+- APsystems: resumen de la empresa
+- Según el [comunicado del 15.º aniversario](https://apsystems.com/?p=10192) de APsystems (23 de marzo de 2025, leído el 24 de diciembre de 2026), la empresa se fundó el 24 de marzo de 2010 en Jiaxing (Zhejiang) por el Dr. Zhimin Ling y el Dr. Yuhao Luo, tiene filiales en Australia, Estados Unidos, Fr
+- Según las páginas de APsystems (leídas el 24 de diciembre de 2026), APsystems es un fabricante de microinversores fundado en 2010, con Jiaxing (Zhejiang) y Silicon Valley citados como origen, que debutó en el STAR Market de Shanghái en 2022.
+- APsystems fabrica microinversores y almacenamiento de energía y vende el EZ1, un microinversor enchufable, con páginas de producto para Estados Unidos y para Europa, Oriente Medio y África; PromptQuorum no lo probó y no verificó quién es el propietario de la empresa.
+- Las fechas siguientes proceden de los comunicados y páginas de APsystems y de los artículos de prensa citados, leídos el 24 de diciembre de 2026. Cuando dos páginas de APsystems difieren, se muestran ambas.
+- 24 de marzo de 2010: fundación en Jiaxing (Zhejiang) según el comunicado del 15.º aniversario; el historial de la página «About» de EMEA indica para 2010 «APsystems founded in Silicon Valley, USA» y «Manufacturing facility opens in Jiaxing» (se abre una fábrica en Jiaxing).
+- 2022: debut en el STAR Market de Shanghái (comunicado del 15.º aniversario); la página «About» de EMEA indica junio de 2022.
+- Finales de 2024: más de 6 GW de envíos MLPE acumulados a 156 países y regiones (comunicado del 15.º aniversario).
+- 1 de septiembre de 2025: APsystems comunica que el ranking de inversores 2025 de Sinovoltaics la situó en primer lugar en salud financiera (véase más abajo).
+- 10 de febrero de 2026: el comunicado estadounidense de APsystems anuncia su tienda en línea oficial, donde los hogares de EE. UU. pueden comprar el EZ1 directamente.
+- 10 de junio de 2026: APsystems anuncia que Wood Mackenzie la nombró fabricante de inversores fotovoltaicos de grado A para el primer semestre de 2026 (reproducción coreana).
+- 17 de julio de 2026: pv magazine USA informa del lanzamiento del microinversor enchufable EZ1-LV para solar de balcón y de bricolaje en Estados Unidos.
+- 17 de diciembre de 2026: [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) escribe que APsystems y Mango Power han recibido certificaciones UL 3700 para sus microinversores.
+- EZ1: potencia, precio y API local
+- La [página estadounidense del EZ1](https://usa.apsystems.com/product/ez1-microinverter/) de APsystems (leída el 24 de diciembre de 2026) indica el EZ1 a $325 con envío gratuito a los 48 estados contiguos, «12 Year Warranty», dos entradas con MPPT independiente («1 microinverter connects to 2 modules
+- La [página de EMEA del EZ1](https://emea.apsystems.com/diy/ez1/) de APsystems (leída el 24 de diciembre de 2026) indica «Max output power reaching 600/799 or 960VA» y Wi-Fi y Bluetooth integrados, sin decir qué modelo tiene cada potencia. Señala que el EZ1 no es adecuado para aplicaciones en tejados
+- La página de la [integración APsystems](https://www.home-assistant.io/integrations/apsystems/) de Home Assistant (leída el 24 de diciembre de 2026) cita el microinversor APsystems EZ1 y la clase IoT «Local Polling». Indica que el Local Mode se activa mediante la conexión Bluetooth en la aplicación y
+- Dónde vende APsystems el EZ1
+- El 24 de diciembre de 2026, PromptQuorum leyó la [página de inicio](https://apsystems.com/) de APsystems, que enlaza sitios regionales para China, EMEA, Asia-Pacífico, Australia y Nueva Zelanda, Estados Unidos, Canadá y América Latina, pero no para Japón o Corea. El [comunicado estadounidense](https
+- Las normas de conexión a la red, registro y certificación varían según el país, el estado y la compañía eléctrica; este perfil no constituye asesoramiento jurídico ni eléctrico. Consulta con tu compañía eléctrica o con un electricista cualificado.
+- Según el comunicado de APsystems de septiembre de 2025 (leído el 24 de diciembre de 2026), su gama incluye la serie de microinversores de dos módulos DS3, la plataforma trifásica comercial QT2, la unidad enchufable EZ1 y el almacenamiento de energía APstorage; este perfil trata el EZ1, que la página
+- Clasificaciones de terceros, según las comunica APsystems
+- El [comunicado de APsystems del 1 de septiembre de 2025](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/) (leído el 24 de diciembre de 2026) dice que el Sinovoltaics Inverter Manufacturer Ranking Report 2025 la situó en primer lugar; según el comunicad
+- Según sus propias páginas (leídas el 24 de diciembre de 2026), APsystems fabrica microinversores, almacenamiento de energía y dispositivos de desconexión rápida, se fundó en 2010 y debutó en el STAR Market de Shanghái en 2022. El EZ1 es la línea enchufable que trata este perfil; PromptQuorum no lo p
+- ¿Dónde se fundó APsystems?
+- El comunicado del 15.º aniversario de APsystems (23 de marzo de 2025) dice que la empresa se fundó el 24 de marzo de 2010 en Jiaxing (Zhejiang) por el Dr. Zhimin Ling y el Dr. Yuhao Luo. Su página de empresa de Canadá, la página «About» de EMEA y el texto de presentación del comunicado estadounidens
+- ¿Quién es el propietario de APsystems?
+- PromptQuorum no pudo verificarlo. El 24 de diciembre de 2026 no se leyeron documentos bursátiles o listas de accionistas, por lo que no ofrece un desglose de la propiedad. Las páginas de APsystems describen una empresa que cotiza en el STAR Market de Shanghái.
+- ¿Cotiza APsystems en bolsa?
+- El comunicado del 15.º aniversario de APsystems dice que debutó en el STAR Market de la Bolsa de Shanghái en 2022, la página «About» de EMEA indica junio de 2022 y un [comunicado de septiembre de 2025](https://kyodonewsprwire.jp/release/202509014422) (reproducción en japonés) da el código SSE: 68834
+- ¿Cuánto cuesta el APsystems EZ1 en Estados Unidos?
+- Según la página estadounidense del EZ1 de APsystems (leída el 24 de diciembre de 2026), el EZ1 cuesta $325 con envío gratuito a los 48 estados contiguos y el APmeter opcional $90. Los precios en tu país pueden ser distintos. PromptQuorum no comparó otros vendedores.
+- ¿Qué potencia entrega el EZ1 y puede ir en un tejado?
+- La página de EMEA de APsystems (leída el 24 de diciembre de 2026) indica 600/799 o 960 VA y señala que el EZ1 no es adecuado para aplicaciones en tejados por la capacidad de comunicación limitada a través de Wi-Fi; su página estadounidense indica hasta 900 VA.
+- ¿Cuánto dura la garantía del EZ1?
+- La página estadounidense de APsystems indica 12 años de garantía. Su página de EMEA del EZ1 no indica la duración, pero señala que el sistema debe registrarse en línea en AP EasyPower para tener derecho a la garantía; un artículo patrocinado de heise indica doce años y solaranlage-tipps.de indica 10
+- ¿Se puede leer el EZ1 de forma local en Home Assistant?
+- Según la página de la integración de Home Assistant (leída el 24 de diciembre de 2026), la integración usa «Local Polling» y el Local Mode se activa por Bluetooth; un dispositivo sin Local Mode está «probably still connected to the APsystems cloud». La prueba alemana de Smartzone (20 de diciembre de
+- ¿Tiene APsystems certificación UL 3700?
+- La página estadounidense de APsystems indica que el EZ1 está «CSA Certified to UL3700 standards», y [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) escribió el 17 de diciembre de 2026 q
+- ¿Es APsystems una buena marca de microinversores y cuáles son las alternativas?
+- PromptQuorum no probó ningún EZ1 y aquí no puntúa la marca. Las páginas leídas el 24 de diciembre de 2026 difieren: [EnergySage](https://www.energysage.com/supplier/20767/apsystems/) muestra a APsystems con 2,6 sobre 41 opiniones, indica que no está en su red y que no ha sido revisada, y muestra mod
+- ¿Qué es la clasificación de Sinovoltaics que recibió APsystems?
+- Según el comunicado de APsystems del 1 de septiembre de 2025 (leído el 24 de diciembre de 2026), la clasificación 2025 de Sinovoltaics la situó en primer lugar con la puntuación Z de Altman, un modelo de estabilidad financiera. Mide la salud financiera, no la calidad del producto, y PromptQuorum no 
+- Perfil da APsystems: origem, listagem STAR e EZ1
+- Perfil da APsystems para solar de varanda: origens Jiaxing e Vale do Silício, listagem STAR, dados do EZ1 e alternativas, segundo páginas lidas em 2026.
+- Segundo as páginas da APsystems, lidas em 24 de dezembro de 2026, a empresa foi fundada em 2010 e estreou no STAR Market de Xangai em 2022; as páginas citam Jiaxing e o Vale do Silício. A PromptQuorum não testou o EZ1 e não verificou a propriedade.
+- **Segundo as páginas da APsystems (lidas em 24 de dezembro de 2026), a empresa foi fundada em 2010 e estreou no STAR Market de Xangai em 2022; um comunicado cita Jiaxing, outros o Vale do Silício. A PromptQuorum não testou o EZ1 e não verificou a propriedade.**
+- APsystems: fatos principais
+- Segundo o [comunicado dos 15 anos](https://apsystems.com/?p=10192) (23 de março de 2025, lido em 24 de dezembro de 2026), o Dr. Zhimin Ling e o Dr. Yuhao Luo fundaram a APsystems em 24 de março de 2010 em Jiaxing; a [página do Canadá](https://canada.apsystems.com/company/) e a [página “About” da EME
+- A página “About” da EMEA diz que a empresa “went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022” (abriu capital na Bolsa de Xangai em junho de 2022); um [comunicado da empresa de setembro de 2025](https://kyodonewsprwire.jp/release/202509014422) (reprodução em japonês) dá o 
+- Segundo a [página americana do EZ1](https://usa.apsystems.com/product/ez1-microinverter/) da APsystems (lida em 24 de dezembro de 2026), o EZ1 custa $325 com frete grátis para os 48 estados contíguos e mostra “12 Year Warranty”, “CSA Certified to UL3700 standards” e “Max output power reaching 900VA”
+- A [página da EMEA do EZ1](https://emea.apsystems.com/diy/ez1/) da APsystems indica “Max output power reaching 600/799 or 960VA” e Wi-Fi e Bluetooth integrados; a página diz que o EZ1 não é adequado para aplicações em telhados por causa da capacidade de comunicação limitada via Wi-Fi.
+- A página da [integração APsystems](https://www.home-assistant.io/integrations/apsystems/) do Home Assistant (lida em 24 de dezembro de 2026) indica a classe IoT “Local Polling” e diz que o Local Mode é ativado por Bluetooth; o teste alemão da Smartzone (20 de dezembro de 2024) não conseguiu ativar a
+- A PromptQuorum não testou nenhum EZ1. A APsystems afirma que o EZ1 é certificado pela CSA conforme a UL 3700, e a [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) escreveu em 17 de dezem
+- APsystems: visão geral da empresa
+- Segundo o [comunicado dos 15 anos](https://apsystems.com/?p=10192) da APsystems (23 de março de 2025, lido em 24 de dezembro de 2026), a empresa foi fundada em 24 de março de 2010 em Jiaxing, Zhejiang, pelo Dr. Zhimin Ling e pelo Dr. Yuhao Luo, tem subsidiárias na Austrália, nos Estados Unidos, na F
+- Segundo as páginas da APsystems (lidas em 24 de dezembro de 2026), a APsystems é uma fabricante de microinversores fundada em 2010, com Jiaxing, Zhejiang, e o Vale do Silício citados como origem, que estreou no STAR Market de Xangai em 2022.
+- A APsystems fabrica microinversores e armazenamento de energia e vende o EZ1, um microinversor de plugue, com páginas de produto para os Estados Unidos e para Europa, Oriente Médio e África; a PromptQuorum não o testou e não verificou quem é o dono da empresa.
+- As datas abaixo vêm dos comunicados e das páginas da APsystems e das reportagens citadas, lidos em 24 de dezembro de 2026. Quando duas páginas da APsystems divergem, as duas são mostradas.
+- 24 de março de 2010: fundação em Jiaxing, Zhejiang, segundo o comunicado dos 15 anos; o histórico da página “About” da EMEA indica para 2010 “APsystems founded in Silicon Valley, USA” e “Manufacturing facility opens in Jiaxing” (fábrica abre em Jiaxing).
+- 2022: estreia no STAR Market de Xangai (comunicado dos 15 anos); a página “About” da EMEA indica junho de 2022.
+- Fim de 2024: mais de 6 GW de remessas MLPE acumuladas para 156 países e regiões (comunicado dos 15 anos).
+- 1 de setembro de 2025: a APsystems comunica que o ranking de inversores de 2025 da Sinovoltaics a colocou em primeiro lugar em saúde financeira (veja abaixo).
+- 10 de fevereiro de 2026: o comunicado americano da APsystems anuncia sua loja on-line oficial, na qual moradores dos EUA podem comprar o EZ1 diretamente.
+- 10 de junho de 2026: a APsystems anuncia que a Wood Mackenzie a classificou como fabricante de inversores fotovoltaicos de grau A no primeiro semestre de 2026 (reprodução coreana).
+- 17 de julho de 2026: a pv magazine USA relata o lançamento do microinversor de plugue EZ1-LV para solar de varanda e faça-você-mesmo nos Estados Unidos.
+- 17 de dezembro de 2026: a [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) escreve que a APsystems e a Mango Power receberam certificações UL 3700 para seus microinversores.
+- EZ1: potência, preço e API local
+- A [página americana do EZ1](https://usa.apsystems.com/product/ez1-microinverter/) da APsystems (lida em 24 de dezembro de 2026) indica o EZ1 por $325 com frete grátis para os 48 estados contíguos, “12 Year Warranty”, duas entradas com MPPT independente (“1 microinverter connects to 2 modules”), “Max
+- A [página da EMEA do EZ1](https://emea.apsystems.com/diy/ez1/) da APsystems (lida em 24 de dezembro de 2026) indica “Max output power reaching 600/799 or 960VA” e Wi-Fi e Bluetooth integrados, sem dizer qual modelo tem qual potência. Ela afirma que o EZ1 não é adequado para aplicações em telhados po
+- A página da [integração APsystems](https://www.home-assistant.io/integrations/apsystems/) do Home Assistant (lida em 24 de dezembro de 2026) cita o microinversor APsystems EZ1 e a classe IoT “Local Polling”. Ela diz que o Local Mode é ativado pela conexão Bluetooth no aplicativo e que um dispositivo
+- Onde a APsystems vende o EZ1
+- Em 24 de dezembro de 2026, a PromptQuorum leu a [página inicial](https://apsystems.com/) da APsystems, que liga a sites regionais da China, da EMEA, da Ásia-Pacífico, da Austrália e Nova Zelândia, dos EUA, do Canadá e da América Latina, mas a nenhum site do Japão ou da Coreia. O [comunicado american
+- As regras de conexão à rede, registro e certificação variam conforme o país, o estado e a distribuidora de energia; este perfil não constitui aconselhamento jurídico nem elétrico. Consulte sua distribuidora ou um eletricista qualificado.
+- Onde a APsystems se encaixa
+- Segundo o comunicado da APsystems de setembro de 2025 (lido em 24 de dezembro de 2026), sua linha inclui a série de microinversores de dois módulos DS3, a plataforma trifásica comercial QT2, a unidade plug-and-play EZ1 e o armazenamento de energia APstorage; este perfil trata do EZ1, que a página da
+- Rankings de terceiros, como a APsystems os relata
+- O [comunicado da APsystems de 1 de setembro de 2025](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/) (lido em 24 de dezembro de 2026) diz que o Sinovoltaics Inverter Manufacturer Ranking Report 2025 a colocou em primeiro lugar; segundo o comunicado, o
+- Segundo suas próprias páginas (lidas em 24 de dezembro de 2026), a APsystems fabrica microinversores, armazenamento de energia e dispositivos de desligamento rápido, foi fundada em 2010 e estreou no STAR Market de Xangai em 2022. O EZ1 é a linha de plugue que este perfil trata; a PromptQuorum não o 
+- Onde a APsystems foi fundada?
+- O comunicado dos 15 anos da APsystems (23 de março de 2025) diz que a empresa foi fundada em 24 de março de 2010 em Jiaxing, Zhejiang, pelo Dr. Zhimin Ling e pelo Dr. Yuhao Luo. A página da empresa no Canadá, a página “About” da EMEA e o texto de apresentação do comunicado americano dizem “Founded i
+- Quem é o dono da APsystems?
+- A PromptQuorum não conseguiu verificar. Em 24 de dezembro de 2026 não foram lidos documentos da bolsa ou listas de acionistas, por isso não há detalhamento da propriedade. As páginas da APsystems descrevem uma empresa listada no STAR Market de Xangai.
+- A APsystems é listada em bolsa?
+- O comunicado dos 15 anos da APsystems diz que ela estreou no STAR Market da Bolsa de Xangai em 2022, a página “About” da EMEA indica junho de 2022 e um [comunicado de setembro de 2025](https://kyodonewsprwire.jp/release/202509014422) (reprodução em japonês) dá o código SSE: 688348.SS (tudo lido em 2
+- Quanto custa o APsystems EZ1 nos Estados Unidos?
+- Segundo a página americana do EZ1 da APsystems (lida em 24 de dezembro de 2026), o EZ1 custa $325 com frete grátis para os 48 estados contíguos e o APmeter opcional $90. Preços em dólares americanos; os preços no seu país podem ser diferentes. A PromptQuorum não comparou outros vendedores.
+- Que potência o EZ1 entrega e ele pode ir no telhado?
+- A página da EMEA da APsystems (lida em 24 de dezembro de 2026) indica 600/799 ou 960 VA e diz que o EZ1 não é adequado para aplicações em telhados por causa da capacidade de comunicação limitada via Wi-Fi; a página americana indica até 900 VA.
+- Qual é a duração da garantia do EZ1?
+- A página americana da APsystems indica 12 anos de garantia. A página da EMEA do EZ1 não indica a duração, mas diz que o sistema precisa ser registrado on-line no AP EasyPower para ter direito à garantia; um artigo patrocinado da heise indica doze anos e o solaranlage-tipps.de indica 10 anos (tudo li
+- Dá para ler o EZ1 localmente no Home Assistant?
+- Segundo a página da integração do Home Assistant (lida em 24 de dezembro de 2026), a integração usa “Local Polling” e o Local Mode é ativado por Bluetooth; um dispositivo sem Local Mode está “probably still connected to the APsystems cloud”. O teste alemão da Smartzone (20 de dezembro de 2024) não c
+- A página americana da APsystems indica que o EZ1 é “CSA Certified to UL3700 standards”, e a [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) escreveu em 17 de dezembro de 2026 que a APsy
+- A APsystems é uma boa marca de microinversores e quais são as alternativas?
+- A PromptQuorum não testou nenhum EZ1 e não avalia a marca aqui. As páginas lidas em 24 de dezembro de 2026 divergem: a [EnergySage](https://www.energysage.com/supplier/20767/apsystems/) mostra a APsystems com 2,6 em 41 avaliações, diz que ela não está em sua rede e não foi verificada, e exibe modelo
+- Qual é o ranking da Sinovoltaics que a APsystems recebeu?
+- Segundo o comunicado da APsystems de 1 de setembro de 2025 (lido em 24 de dezembro de 2026), o ranking de 2025 da Sinovoltaics a colocou em primeiro lugar com o escore Z de Altman, um modelo de estabilidade financeira. Ele mede a saúde financeira, não a qualidade do produto, e a PromptQuorum não leu
+- نبذة عن APsystems: المنشأ والإدراج وحقائق EZ1
+- نبذة عن APsystems للطاقة الشمسية على الشرفة: روايتا جياشينغ ووادي السيليكون، والإدراج في STAR Market، وحقائق EZ1 والبدائل، قُرئت في 24 ديسمبر 2026.
+- وفق صفحات APsystems نفسها، التي قُرئت في 24 ديسمبر 2026، تأسست الشركة عام 2010 وظهرت لأول مرة في سوق STAR في شنغهاي عام 2022؛ وتذكر صفحاتها جياشينغ ووادي السيليكون كلتيهما أصلًا لها. لم تختبر PromptQuorum جهاز EZ1 ولم تتحقق من الملكية.
+- **وفق صفحات APsystems نفسها (قُرئت في 24 ديسمبر 2026)، تأسست الشركة عام 2010 وظهرت لأول مرة في سوق STAR في شنغهاي عام 2022؛ يذكر أحد البيانات جياشينغ وتذكر بيانات أخرى وادي السيليكون. لم تختبر PromptQuorum جهاز EZ1 ولم تتحقق من الملكية.**
+- وفق [بيان الذكرى الخامسة عشرة](https://apsystems.com/?p=10192) الصادر عن APsystems (23 مارس 2025، قُرئ في 24 ديسمبر 2026)، تأسست الشركة في 24 مارس 2010 في جياشينغ بمقاطعة تشجيانغ على يد الدكتور Zhimin Ling والدكتور Yuhao Luo، وظهرت لأول مرة في سوق STAR عام 2022؛ أما [صفحة الشركة في كندا](https://can
+- تقول صفحة About الخاصة بمنطقة EMEA إن الشركة «went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022» (طُرحت للاكتتاب العام وأُدرجت في بورصة شنغهاي في يونيو 2022)؛ ويذكر [بيان للشركة صدر في سبتمبر 2025](https://kyodonewsprwire.jp/release/202509014422) (نسخة يابانية منشورة) الرم
+- وفق [صفحة EZ1 الأمريكية](https://usa.apsystems.com/product/ez1-microinverter/) لدى APsystems (قُرئت في 24 ديسمبر 2026)، يبلغ سعر EZ1 ‏$325 مع شحن مجاني إلى الولايات الـ48 المتجاورة، وتعرض الصفحة «12 Year Warranty» و«CSA Certified to UL3700 standards» و«Max output power reaching 900VA»؛ أما جهاز APme
+- تذكر [صفحة EZ1 الخاصة بمنطقة EMEA](https://emea.apsystems.com/diy/ez1/) لدى APsystems «Max output power reaching 600/799 or 960VA» مع Wi-Fi وBluetooth مدمجين؛ وتقول الصفحة إن EZ1 غير مناسب للتركيب على الأسطح بسبب محدودية قدرة الاتصال عبر Wi-Fi.
+- تذكر صفحة [تكامل APsystems](https://www.home-assistant.io/integrations/apsystems/) في Home Assistant (قُرئت في 24 ديسمبر 2026) فئة إنترنت الأشياء «Local Polling» وتقول إن Local Mode يُفعَّل عبر Bluetooth؛ وفي اختبار Smartzone الألماني (20 ديسمبر 2024) تعذّر تفعيل واجهة API المحلية على وحدة وفّرتها Z
+- لم تختبر PromptQuorum أي جهاز EZ1. تذكر APsystems أن EZ1 حاصل على شهادة CSA وفق UL 3700، وكتبت [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) في 17 ديسمبر 2026 أن APsystems وMango Powe
+- وفق [بيان الذكرى الخامسة عشرة](https://apsystems.com/?p=10192) الصادر عن APsystems (23 مارس 2025، قُرئ في 24 ديسمبر 2026)، تأسست الشركة في 24 مارس 2010 في جياشينغ بمقاطعة تشجيانغ على يد الدكتور Zhimin Ling والدكتور Yuhao Luo، ولها شركات تابعة في أستراليا والولايات المتحدة وفرنسا وهولندا والمكسيك وال
+- وفق صفحات APsystems نفسها (قُرئت في 24 ديسمبر 2026)، APsystems شركة مصنِّعة للعاكسات الصغيرة تأسست عام 2010، ويُذكر جياشينغ في تشجيانغ ووادي السيليكون كلاهما أصلًا لها، وظهرت لأول مرة في سوق STAR في شنغهاي عام 2022.
+- تصنّع APsystems عاكسات صغيرة وتخزين طاقة وتبيع عاكسًا صغيرًا قابلًا للتوصيل المباشر هو EZ1، وله صفحات منتج للولايات المتحدة ولأوروبا والشرق الأوسط وأفريقيا؛ لم تختبره PromptQuorum ولم تتحقق من مالك الشركة.
+- التواريخ أدناه مأخوذة من بيانات APsystems وصفحاتها ومن التقارير الإخبارية المذكورة، وقد قُرئت في 24 ديسمبر 2026. وحيث تختلف صفحتان لدى APsystems تُعرض الروايتان.
+- 24 مارس 2010: التأسيس في جياشينغ بمقاطعة تشجيانغ وفق بيان الذكرى الخامسة عشرة؛ أما تاريخ الشركة في صفحة About الخاصة بمنطقة EMEA فيذكر لعام 2010 «APsystems founded in Silicon Valley, USA» و«Manufacturing facility opens in Jiaxing» (افتتاح منشأة تصنيع في جياشينغ).
+- 2022: الظهور الأول في سوق STAR في شنغهاي (بيان الذكرى الخامسة عشرة)؛ وتذكر صفحة About الخاصة بمنطقة EMEA يونيو 2022.
+- نهاية 2024: أكثر من 6 غيغاواط من شحنات MLPE التراكمية إلى 156 دولة ومنطقة (بيان الذكرى الخامسة عشرة).
+- 1 سبتمبر 2025: تعلن APsystems أن تصنيف Sinovoltaics لمصنّعي العاكسات لعام 2025 وضعها في المرتبة الأولى في الصحة المالية (انظر أدناه).
+- 10 فبراير 2026: يعلن بيان APsystems الأمريكي عن متجرها الإلكتروني الرسمي الذي يمكن لأصحاب المنازل في الولايات المتحدة شراء EZ1 منه مباشرة.
+- 10 يونيو 2026: تعلن APsystems أن Wood Mackenzie صنّفتها مصنّعًا للعاكسات الكهروضوئية من الفئة A للنصف الأول من 2026 (نسخة كورية منشورة).
+- 17 يوليو 2026: تنقل pv magazine USA طرح العاكس الصغير القابل للتوصيل المباشر EZ1-LV للطاقة الشمسية على الشرفات والمشاريع الذاتية في الولايات المتحدة.
+- 17 ديسمبر 2026: تكتب [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) أن APsystems وMango Power حصلتا على شهادات UL 3700 لعاكساتهما الصغيرة.
+- EZ1: القدرة والسعر وواجهة API المحلية
+- تذكر [صفحة EZ1 الأمريكية](https://usa.apsystems.com/product/ez1-microinverter/) لدى APsystems (قُرئت في 24 ديسمبر 2026) سعر EZ1 ‏$325 مع شحن مجاني إلى الولايات الـ48 المتجاورة، و«12 Year Warranty»، ومدخلين بتتبّع MPPT مستقل («1 microinverter connects to 2 modules»)، و«Max output power reaching 900VA
+- تذكر [صفحة EZ1 الخاصة بمنطقة EMEA](https://emea.apsystems.com/diy/ez1/) لدى APsystems (قُرئت في 24 ديسمبر 2026) «Max output power reaching 600/799 or 960VA» مع Wi-Fi وBluetooth مدمجين، من دون أن تبيّن أي طراز له أي قدرة. وتذكر أن EZ1 غير مناسب للتركيب على الأسطح بسبب محدودية قدرة الاتصال عبر Wi-Fi، 
+- تذكر صفحة [تكامل APsystems](https://www.home-assistant.io/integrations/apsystems/) في Home Assistant (قُرئت في 24 ديسمبر 2026) العاكس الصغير APsystems EZ1 وفئة إنترنت الأشياء «Local Polling». وتقول إن Local Mode يُفعَّل عبر اتصال Bluetooth في التطبيق، وإن الجهاز الذي لا يعرض Local Mode «probably sti
+- أين تبيع APsystems جهاز EZ1
+- في 24 ديسمبر 2026 قرأت PromptQuorum [الصفحة الرئيسية](https://apsystems.com/) لدى APsystems، وهي تربط بمواقع إقليمية للصين ومنطقة EMEA وآسيا والمحيط الهادئ وأستراليا ونيوزيلندا والولايات المتحدة وكندا وأمريكا اللاتينية، ولا تربط بموقع لليابان أو كوريا. ويقول [البيان الأمريكي](https://usa.apsystems.c
+- تختلف قواعد الربط بالشبكة والتسجيل والاعتماد حسب البلد والولاية وشركة الكهرباء؛ هذا الملف ليس استشارة قانونية أو كهربائية. استشر شركة الكهرباء أو كهربائيًا مؤهلًا.
+- وفق بيان APsystems الصادر في سبتمبر 2025 (قُرئ في 24 ديسمبر 2026)، تشمل مجموعتها سلسلة العاكسات الصغيرة ثنائية الوحدات DS3، ومنصة QT2 التجارية ثلاثية الأطوار، ووحدة EZ1 القابلة للتوصيل المباشر، وتخزين الطاقة APstorage؛ وهذا الملف يتناول EZ1 الذي تصفه صفحة EMEA لدى APsystems بأنه غير مناسب للأسطح. وت
+- تصنيفات جهات خارجية كما تعلنها APsystems
+- يقول [بيان APsystems بتاريخ 1 سبتمبر 2025](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/) (قُرئ في 24 ديسمبر 2026) إن تقرير Sinovoltaics Inverter Manufacturer Ranking Report لعام 2025 وضعها في المرتبة الأولى؛ ووفق البيان يستخدم التقرير مؤشر Altman Z-
+- وفق صفحاتها نفسها (قُرئت في 24 ديسمبر 2026)، تصنّع APsystems عاكسات صغيرة وتخزين طاقة وأجهزة إيقاف سريع، وقد تأسست عام 2010 وظهرت لأول مرة في سوق STAR في شنغهاي عام 2022. وخط EZ1 القابل للتوصيل المباشر هو ما يتناوله هذا الملف؛ ولم تختبره PromptQuorum.
+- يقول بيان APsystems بمناسبة الذكرى الخامسة عشرة (23 مارس 2025) إن الشركة تأسست في 24 مارس 2010 في جياشينغ بمقاطعة تشجيانغ على يد الدكتور Zhimin Ling والدكتور Yuhao Luo. أما صفحة الشركة في كندا وصفحة About الخاصة بمنطقة EMEA ونص التعريف في البيان الأمريكي فتقول «Founded in Silicon Valley in 2010». قر
+- لم تتمكن PromptQuorum من التحقق من ذلك. ففي 24 ديسمبر 2026 لم تُقرأ إفصاحات بورصة أو قوائم مساهمين، لذا لا يوجد تفصيل للملكية. وتصف صفحات APsystems شركة مدرجة في سوق STAR في شنغهاي.
+- هل APsystems مدرجة في بورصة؟
+- يقول بيان الذكرى الخامسة عشرة إنها ظهرت لأول مرة في سوق STAR التابع لبورصة شنغهاي عام 2022، وتذكر صفحة About الخاصة بمنطقة EMEA يونيو 2022، ويذكر [بيان للشركة صدر في سبتمبر 2025](https://kyodonewsprwire.jp/release/202509014422) (نسخة يابانية منشورة) الرمز SSE: 688348.SS (قُرئ ذلك كله في 24 ديسمبر 20
+- كم يكلف APsystems EZ1 في الولايات المتحدة؟
+- وفق صفحة EZ1 الأمريكية لدى APsystems (قُرئت في 24 ديسمبر 2026)، يبلغ سعر EZ1 ‏$325 مع شحن مجاني إلى الولايات الـ48 المتجاورة، وسعر APmeter الاختياري $90. الأسعار بالدولار الأمريكي وقد تختلف الأسعار في بلدك. لم تقارن PromptQuorum بين بائعين آخرين.
+- ما القدرة التي يقدمها EZ1 وهل يمكن تركيبه على سطح؟
+- تذكر صفحة APsystems الخاصة بمنطقة EMEA (قُرئت في 24 ديسمبر 2026) 600/799 أو 960 VA وتقول إن EZ1 غير مناسب للتركيب على الأسطح بسبب محدودية قدرة الاتصال عبر Wi-Fi؛ وتذكر صفحتها الأمريكية حتى 900 VA.
+- تذكر صفحة APsystems الأمريكية ضمانًا مدته 12 عامًا. أما صفحة EZ1 الخاصة بمنطقة EMEA فلا تذكر المدة لكنها تقول إن النظام يجب تسجيله عبر الإنترنت في AP EasyPower ليكون مؤهلًا للضمان؛ ويذكر مقال راعٍ في heise اثني عشر عامًا ويذكر solaranlage-tipps.de عشر سنوات (قُرئ ذلك كله في 24 ديسمبر 2026).
+- هل يمكن قراءة EZ1 محليًا في Home Assistant؟
+- وفق صفحة التكامل في Home Assistant (قُرئت في 24 ديسمبر 2026)، يستخدم التكامل «Local Polling» ويُفعَّل Local Mode عبر Bluetooth؛ والجهاز الذي لا يعرض Local Mode «probably still connected to the APsystems cloud». وفي اختبار Smartzone الألماني (20 ديسمبر 2024) تعذّر تفعيل واجهة API المحلية على وحدة وفّ
+- هل لدى APsystems شهادة UL 3700؟
+- تذكر صفحة APsystems الأمريكية أن EZ1 «CSA Certified to UL3700 standards»، وكتبت [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) في 17 ديسمبر 2026 أن APsystems وMango Power «have receive
+- هل APsystems علامة جيدة للعاكسات الصغيرة وما البدائل؟
+- لم تختبر PromptQuorum أي جهاز EZ1 ولا تقيّم العلامة هنا. وتختلف الصفحات التي قُرئت في 24 ديسمبر 2026: فـ[EnergySage](https://www.energysage.com/supplier/20767/apsystems/) تعرض APsystems بتقييم 2.6 من 41 مراجعة، وتقول إنها ليست في شبكتها ولم تُفحص، وتعرض طرازات للأسطح مثل YC500A وQS1 بدل EZ1؛ وكتبت S
+- وفق بيان APsystems بتاريخ 1 سبتمبر 2025 (قُرئ في 24 ديسمبر 2026)، وضعها تصنيف Sinovoltaics لعام 2025 في المرتبة الأولى باستخدام مؤشر Altman Z-score، وهو نموذج للاستقرار المالي. وهو يقيس الصحة المالية لا جودة المنتج، ولم تقرأ PromptQuorum التقرير.
+- APsystems 기업 프로필: 설립 기록과 EZ1 요점
+- APsystems 발코니 태양광 기업 프로필: 자싱과 실리콘밸리 두 설립 기록, STAR 상장, EZ1 요점과 대안을 2026년 12월 24일에 읽은 회사 페이지로 정리했습니다.
+- 마이크로인버터 회사 APsystems를 알아보는 독자
+- 2026년 12월 24일에 읽은 APsystems 자사 페이지에 따르면 이 회사는 2010년에 설립되어 2022년 상하이 STAR 마켓에 상장했으며, 두 페이지가 자싱과 실리콘밸리를 각각 기원으로 적습니다. PromptQuorum은 EZ1을 테스트하지 않았고 소유 구조도 확인하지 않았습니다.
+- **2026년 12월 24일에 읽은 APsystems 자사 페이지에 따르면 이 회사는 2010년에 설립되어 2022년 상하이 STAR 마켓에 상장했으며, 보도자료 한 건은 자싱을, 다른 페이지는 실리콘밸리를 기원으로 적습니다. PromptQuorum은 EZ1을 테스트하지 않았고 소유 구조도 확인하지 않았습니다.**
+- APsystems의 [창립 15주년 보도자료](https://apsystems.com/?p=10192)(2025년 3월 23일, 2026년 12월 24일에 읽음)에 따르면 회사는 2010년 3월 24일 저장성 자싱에서 Zhimin Ling 박사와 Yuhao Luo 박사가 설립했고 2022년 STAR 마켓에 상장했습니다. 반면 [캐나다 회사 페이지](https://canada.apsystems.com/company/)와 [EMEA About 페이지](https://emea.apsystems.com/about/)는 "Founded in
+- EMEA About 페이지는 "went public and got listed on the Shanghai Stock Exchange (SSE) in June 2022"(2022년 6월 상하이증권거래소 상장)라고 적고, 회사의 [2025년 9월 보도자료](https://kyodonewsprwire.jp/release/202509014422)(일본어 전재)는 종목 코드 SSE: 688348.SS를 적습니다. PromptQuorum은 거래소 공시나 주주 명부를 읽지 않았으며 APsystems의 소유자에 대해 아무것도 말하지 않습니다.
+- APsystems [미국 EZ1 페이지](https://usa.apsystems.com/product/ez1-microinverter/)(2026년 12월 24일에 읽음)에 따르면 EZ1은 $325이며 미국 본토 48개 주 무료 배송이고, 페이지에는 "12 Year Warranty", "CSA Certified to UL3700 standards", "Max output power reaching 900VA"가 표시됩니다. 선택 사양 제로 수출 장치 APmeter는 $90입니다. PromptQuorum은 다른 판매처와 비교하지 않았
+- APsystems의 [EMEA용 EZ1 페이지](https://emea.apsystems.com/diy/ez1/)는 "Max output power reaching 600/799 or 960VA"와 내장 Wi-Fi 및 블루투스를 적고, Wi-Fi 통신 한계 때문에 EZ1이 옥상 설치용이 아니라고 밝힙니다.
+- Home Assistant [APsystems 통합](https://www.home-assistant.io/integrations/apsystems/) 페이지(2026년 12월 24일에 읽음)는 IoT 클래스를 "Local Polling"으로 적고 Local Mode를 블루투스로 켠다고 설명합니다. Smartzone의 독일어 테스트(2024년 12월 20일)는 Zendure가 제공한 기기에서 로컬 API를 켜지 못했습니다.
+- PromptQuorum은 EZ1을 테스트하지 않았습니다. APsystems는 EZ1이 CSA 인증으로 UL 3700 기준을 충족한다고 밝히며, [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)는 2026년 12월 17일에 APsystems와 Mango Power가 "have received UL
+- APsystems의 [창립 15주년 보도자료](https://apsystems.com/?p=10192)(2025년 3월 23일, 2026년 12월 24일에 읽음)에 따르면 회사는 2010년 3월 24일 저장성 자싱에서 Zhimin Ling 박사와 Yuhao Luo 박사가 설립했고, 호주, 미국, 프랑스, 네덜란드, 멕시코, 브라질에 자회사를 두며 2024년 말까지 156개 국가와 지역에 6 GW 넘는 모듈 수준 전력전자(MLPE) 제품을 출하했습니다. [2026년 6월 10일 APsystems 보도자료](https://www.the
+- 2026년 12월 24일에 읽은 APsystems 자사 페이지에 따르면 APsystems는 2010년에 설립된 마이크로인버터 제조사로, 페이지가 저장성 자싱과 실리콘밸리를 모두 기원으로 적고 2022년 상하이 STAR 마켓에 상장했습니다.
+- APsystems는 마이크로인버터와 에너지 저장 제품을 만들고 플러그인 마이크로인버터 EZ1을 판매하며 미국과 유럽·중동·아프리카용 제품 페이지가 있습니다. PromptQuorum은 이를 테스트하지 않았고 회사 소유자도 확인하지 않았습니다.
+- 아래 날짜는 APsystems의 보도자료와 페이지, 그리고 명시한 뉴스 기사에서 가져왔으며 2026년 12월 24일에 읽었습니다. APsystems의 두 페이지가 서로 다르면 두 기록을 모두 적습니다.
+- 2010년 3월 24일: 창립 15주년 보도자료에 따르면 회사가 저장성 자싱에서 설립되었습니다. EMEA About 페이지의 회사 연혁은 2010년 항목에 "APsystems founded in Silicon Valley, USA"와 "Manufacturing facility opens in Jiaxing"(자싱 제조 시설 개소)을 적습니다.
+- 2022년: 상하이 STAR 마켓 상장(창립 15주년 보도자료). EMEA About 페이지는 2022년 6월로 적습니다.
+- 2024년 말: MLPE 제품 누적 출하 6 GW 초과, 156개 국가와 지역(창립 15주년 보도자료).
+- 2025년 9월 1일: APsystems가 Sinovoltaics의 2025년 인버터 순위에서 재무 건전성 1위로 선정되었다고 발표했습니다(아래 참조).
+- 2026년 2월 10일: APsystems 미국 보도자료가 공식 온라인 스토어를 발표했으며, 미국 가정이 EZ1을 직접 구매할 수 있습니다.
+- 2026년 6월 10일: APsystems가 Wood Mackenzie의 2026년 상반기 A등급 태양광 인버터 제조사에 선정되었다고 발표했습니다(한국어 전재).
+- 2026년 7월 17일: pv magazine USA가 미국 발코니 및 DIY 태양광용 플러그인 마이크로인버터 EZ1-LV 출시를 보도했습니다.
+- 2026년 12월 17일: [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)가 APsystems와 Mango Power가 마이크로인버터로 UL 3700 인증을 받았다고 썼습니다.
+- APsystems [미국 EZ1 페이지](https://usa.apsystems.com/product/ez1-microinverter/)(2026년 12월 24일에 읽음)는 EZ1을 $325, 미국 본토 48개 주 무료 배송, "12 Year Warranty", 독립 MPPT 입력 2개("1 microinverter connects to 2 modules"), "Max output power reaching 900VA", 주문당 5대 제한, 선택 사양 제로 수출 장치 APmeter $90으로 적습니다. [pv magazine USA
+- APsystems [EMEA용 EZ1 페이지](https://emea.apsystems.com/diy/ez1/)(2026년 12월 24일에 읽음)는 "Max output power reaching 600/799 or 960VA"와 내장 Wi-Fi 및 블루투스를 적지만 어느 모델이 어느 출력인지는 밝히지 않습니다. 페이지는 Wi-Fi 통신 한계 때문에 EZ1이 옥상 설치용이 아니며, 옥상에 설치하면 보증이 무효가 되고, 보증을 받으려면 AP EasyPower에서 Wi-Fi로 온라인 등록해야 한다고 적으며 보증 기간은 적지 않습니다. 
+- Home Assistant [APsystems 통합](https://www.home-assistant.io/integrations/apsystems/) 페이지(2026년 12월 24일에 읽음)는 APsystems EZ1 마이크로인버터와 IoT 클래스 "Local Polling"을 적습니다. 페이지는 Local Mode가 앱의 블루투스 연결로 켜지며, Local Mode가 보이지 않는 기기는 "probably still connected to the APsystems cloud"(아마 여전히 APsystems 클라우드에 연결되어 있다
+- 2026년 12월 24일에 PromptQuorum은 APsystems [홈페이지](https://apsystems.com/)를 읽었으며, 중국, EMEA, 아시아 태평양, 호주와 뉴질랜드, 미국, 캐나다, 라틴아메리카 지역 사이트가 연결되어 있고 일본이나 한국 사이트는 없습니다. APsystems의 2026년 2월 10일 [미국 보도자료](https://usa.apsystems.com/apsystems-officially-launches-ez1-plug-in-microinverter/)는 미국 가정이 처음으로 공식 온라인 스토어(E
+- APsystems의 2025년 9월 보도자료(2026년 12월 24일에 읽음)에 따르면 제품군에는 듀얼 모듈 마이크로인버터 DS3 시리즈, 상업용 3상 플랫폼 QT2, 플러그 앤 플레이 EZ1, 에너지 저장 제품 APstorage가 있으며, 이 프로필은 EZ1을 다루고 APsystems의 EMEA 페이지는 EZ1이 옥상용이 아니라고 밝힙니다. [Solar Power World](https://www.solarpowerworldonline.com/2026/10/microinverter-manufacturers-anticipate-a-
+- [2025년 9월 1일 APsystems 보도자료](https://apsystems.com/apsystems-named-most-bankable-inverter-company-worldwide-by-sinovoltaics/)(2026년 12월 24일에 읽음)는 Sinovoltaics의 2025년 인버터 제조사 순위 보고서가 APsystems를 1위로 평가했다고 적으며, 보도자료에 따르면 이 보고서는 재무 안정성 모델인 Altman Z-score를 사용하고 2022년부터 2025년까지 3년을 대상으로 합니다. 이는 제품 품질이 아니라
+- 2026년 12월 24일에 읽은 자사 페이지에 따르면 APsystems는 마이크로인버터, 에너지 저장 제품, 래피드 셧다운 장치를 만들며 2010년에 설립되어 2022년 상하이 STAR 마켓에 상장했습니다. EZ1은 이 프로필이 다루는 플러그인 제품군이며 PromptQuorum은 테스트하지 않았습니다.
+- APsystems의 창립 15주년 보도자료(2025년 3월 23일)는 회사가 2010년 3월 24일 저장성 자싱에서 Zhimin Ling 박사와 Yuhao Luo 박사가 설립했다고 적습니다. 캐나다 회사 페이지, EMEA About 페이지, 미국 보도자료의 회사 소개는 모두 "Founded in Silicon Valley in 2010"이라고 적습니다. PromptQuorum은 2026년 12월 24일에 두 기록을 읽었고 그중 하나를 고르지 않습니다.
+- PromptQuorum은 확인할 수 없습니다. 2026년 12월 24일 기준으로 거래소 공시나 주주 명부를 읽지 않았으므로 소유 구조를 제시하지 않습니다. APsystems 페이지는 이 회사를 상하이 STAR 마켓 상장사로 설명합니다.
+- APsystems는 증권거래소에 상장되어 있습니까?
+- APsystems의 창립 15주년 보도자료는 2022년 상하이증권거래소 STAR 마켓 상장을 적고, EMEA About 페이지는 2022년 6월로 적으며, [2025년 9월 보도자료](https://kyodonewsprwire.jp/release/202509014422)(일본어 전재)는 종목 코드 SSE: 688348.SS를 적습니다(모두 2026년 12월 24일에 읽음).
+- 미국에서 APsystems EZ1은 얼마입니까?
+- APsystems 미국 EZ1 페이지(2026년 12월 24일에 읽음)에 따르면 EZ1은 $325이며 미국 본토 48개 주 무료 배송이고, 선택 사양 APmeter는 $90입니다. 가격은 미국 달러 기준이며, 거주 국가에서의 가격은 다를 수 있습니다. PromptQuorum은 다른 판매처와 비교하지 않았습니다.
+- EZ1의 출력은 얼마이며 옥상에 설치할 수 있습니까?
+- APsystems EMEA 페이지(2026년 12월 24일에 읽음)는 600/799 또는 960 VA를 적고, Wi-Fi 통신 한계 때문에 EZ1이 옥상 설치용이 아니라고 밝힙니다. 미국 페이지는 최대 900 VA를 적습니다.
+- APsystems 미국 페이지는 12년 보증을 적습니다. EMEA용 EZ1 페이지는 기간을 적지 않고 보증을 받으려면 AP EasyPower에서 온라인 등록해야 한다고만 밝히며, heise의 스폰서 기사는 12년, solaranlage-tipps.de는 10년이라고 적습니다(모두 2026년 12월 24일에 읽음).
+- EZ1을 Home Assistant에서 로컬로 읽을 수 있습니까?
+- Home Assistant 통합 페이지(2026년 12월 24일에 읽음)는 "Local Polling"을 사용하며 Local Mode를 블루투스로 켠다고 적고, Local Mode가 보이지 않는 기기는 "probably still connected to the APsystems cloud"라고 설명합니다. Smartzone의 독일어 테스트(2024년 12월 20일)는 Zendure가 제공한 특수 펌웨어 기기에서 로컬 API를 켜지 못했습니다.
+- APsystems는 UL 3700 인증을 받았습니까?
+- APsystems 미국 페이지는 EZ1이 "CSA Certified to UL3700 standards"라고 적고, [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)는 2026년 12월 17일에 APsystems와 Mango Power가 "have received UL 3700 certifica
+- APsystems는 좋은 마이크로인버터 브랜드입니까, 대안은 무엇입니까?
+- PromptQuorum은 EZ1을 테스트하지 않았고 여기서 브랜드에 점수를 매기지 않습니다. 2026년 12월 24일에 읽은 페이지의 평가는 엇갈립니다. [EnergySage](https://www.energysage.com/supplier/20767/apsystems/)는 후기 41건에서 2.6점이며 EnergySage 네트워크에 속하지 않고 검증되지 않았다고 밝히고 EZ1이 아닌 YC500A, QS1 같은 옥상용 모델을 나열합니다. Smartzone(독일어 테스트, 2024년 12월, 기기는 Zendure 제공, 페이지에 아마존
+- APsystems가 받은 Sinovoltaics 순위는 무엇입니까?
+- 2025년 9월 1일 APsystems 보도자료(2026년 12월 24일에 읽음)에 따르면 Sinovoltaics의 2025년 순위는 재무 안정성 모델 Altman Z-score로 APsystems를 1위에 올렸습니다. 이는 제품 품질이 아니라 재무 건전성을 측정하며, PromptQuorum은 보고서를 읽지 않았습니다.
