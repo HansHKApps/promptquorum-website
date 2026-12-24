@@ -1939,6 +1939,11 @@
     "urlSlug": "acdsee-photo-studio-ultimate-review",
     "url": "/power-local-llm/acdsee-photo-studio-ultimate-review"
   },
+  "photomator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "photomator-review",
+    "url": "/power-local-llm/photomator-review"
+  },
   "luminar-neo": {
     "cluster": "power-local-llm",
     "urlSlug": "luminar-neo-review",
