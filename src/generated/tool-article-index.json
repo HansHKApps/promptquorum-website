@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "guaardvark-review",
         "title": "Guaardvark Review: Self-Hosted AI Studio for Chat, Agents and Local Media Generation",
         "url": "/power-local-llm/guaardvark-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-cpu-only-llm",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 517,
+    "totalCount": 518,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 242,
+    "totalCount": 243,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 145,
+    "totalCount": 146,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 247,
+    "totalCount": 248,
     "capped": true
   },
   "Atomic Chat": {
@@ -5077,6 +5077,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kruvo-review",
         "title": "Kruvo Review: A Desktop AI Coworker That Asks Before It Acts",
         "url": "/power-local-llm/kruvo-review",
@@ -5124,7 +5132,37 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
+    "capped": false
+  },
+  "Frona": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "GPT Engineer": {
@@ -5243,6 +5281,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "paperclip-review",
         "title": "Paperclip Review: Open-Source Control Plane for AI Agent Teams",
         "url": "/power-local-llm/paperclip-review",
@@ -5304,17 +5350,9 @@
         "url": "/power-local-llm/omlx-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openscribe-review",
-        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
-        "url": "/power-local-llm/openscribe-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 27,
+    "totalCount": 28,
     "capped": true
   },
   "OpenHuman": {
@@ -5355,6 +5393,14 @@
         "title": "Hermes Agent Review: Self-Hosted AI Agent",
         "url": "/power-local-llm/hermes-agent-review",
         "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -5420,17 +5466,9 @@
         "url": "/power-local-llm/skales-review",
         "dateModified": "2026-12-19",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tolaria-review",
-        "title": "Tolaria Review: Open-Source Markdown Notes with Git and AI Agents",
-        "url": "/power-local-llm/tolaria-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Msty Go": {
@@ -13227,6 +13265,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "morphic-review",
         "title": "Morphic Review: Open-Source AI Answer Engine You Can Self-Host with Ollama and SearXNG",
         "url": "/power-local-llm/morphic-review",
@@ -13288,17 +13334,9 @@
         "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-knowledge-retrieval-compared",
-        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Linkwarden": {
@@ -15715,6 +15753,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kuku-review",
         "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
         "url": "/power-local-llm/kuku-review",
@@ -15744,17 +15790,9 @@
         "url": "/power-local-llm/thunderai-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 362,
+    "totalCount": 363,
     "capped": true
   },
   "Qdrant": {
