@@ -2694,6 +2694,11 @@
     "urlSlug": "aloe-scribe-review",
     "url": "/power-local-llm/aloe-scribe-review"
   },
+  "note67": {
+    "cluster": "power-local-llm",
+    "urlSlug": "note67-review",
+    "url": "/power-local-llm/note67-review"
+  },
   "synfu": {
     "cluster": "power-local-llm",
     "urlSlug": "synfu-review",
