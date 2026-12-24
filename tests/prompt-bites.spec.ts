@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './fixtures'
 
 test.describe('Prompt Bites hub', () => {
   test('hub page renders with article cards', async ({ page }) => {
