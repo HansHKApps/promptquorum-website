@@ -1597,5 +1597,12 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/local-llms/gpu-vs-ai-subscription-roi,3538,4659,1443,322,40.8,9.1,3,4253cb049,cdb636c32
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-maine,945,2517,2036,464,215.4,49.1,0,2b6224174,4632bd2da
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-utah,1095,2994,2204,305,201.3,27.9,1,19d0a471d,1c5ee70b1
+2026-12-23,batch6,/balcony-solar/do-you-need-a-battery-balcony-solar,1590,3731,3201,1060,201.3,66.7,2,9aebfb8f2,36993dee8
+2026-12-23,batch6,/balcony-solar/balcony-solar-mounting-guide,1617,3505,2924,1036,180.8,64.1,1,b1c631566,d22d54d93
+2026-12-23,batch6,/balcony-solar/hoymiles-microinverter-balcony-solar,1937,2779,2545,1703,131.4,87.9,2,9aebfb8f2,eacf01a9e
+2026-12-23,batch6,/balcony-solar/balcony-solar-sizing-yield-payback,1762,3248,2247,761,127.5,43.2,1,d9163fdc4,37910d508
 2026-12-23,batch6,/balcony-solar/balcony-vs-rooftop-solar,1651,3629,3117,1139,188.8,69.0,0,c2a5c9037,3cd59f30a
 2026-12-23,batch6,/balcony-solar/priwatt-balcony-solar,595,2765,2569,399,431.8,67.1,5,c0f218bb1,606e7a6c6
+2026-12-23,batch6,/balcony-solar/meyer-burger-solarwatt-heckert-balcony-solar,683,1649,1139,173,166.8,25.3,1,e9e8cf53d,c2c6e3c6d
+2026-12-23,batch6,/balcony-solar/enphase-microinverter-balcony-solar,1741,1970,1658,1429,95.2,82.1,0,e9e8cf53d,05fbfeca8
+2026-12-23,batch6,/balcony-solar/yuma-balcony-solar,1336,2018,1503,821,112.5,61.5,2,c0f218bb1,48ccba816

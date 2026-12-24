@@ -1,4 +1,4 @@
-import { test, expect, devices } from '@playwright/test'
+import { test, expect, devices } from './fixtures'
 
 test.describe('Interactive Pipeline - 4 Steps', () => {
   test.beforeEach(async ({ page }) => {

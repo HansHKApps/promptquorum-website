@@ -1,4 +1,4 @@
-import { test, expect } from '@playwright/test'
+import { test, expect } from './fixtures'
 
 test.describe('Language Switching', () => {
   test('should switch language on home page', async ({ page }) => {

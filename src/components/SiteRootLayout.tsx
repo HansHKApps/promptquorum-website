@@ -278,6 +278,7 @@ export function SiteRootLayout({
             src="/lib/s/script.js"
             data-website-id="1a0d1160-11ea-4882-a110-90fd9e5ebb75"
             data-host-url="/lib/s"
+            data-domains="www.promptquorum.com,promptquorum.com"
           />
           <ClarityLoader />
           <ConsentEnforcer />

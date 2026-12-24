@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -138641,6 +138641,848 @@
       "impressions": 5041,
       "clicks": 113,
       "ctr": 0.02241618726443166,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9d0da01e-9c72-48c3-bf19-f553fb11aa5f",
+    "slug": "balcony-solar/balcony-solar-sizing-yield-payback",
+    "date": "2026-12-23T20:05:11.355Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar Sizing & Payback Calculator (2026)",
+        "new": "Balcony Solar Sizing, Yield & Payback by Country (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar sizing, yield and payback by country: panel vs. inverter limits, PVGIS-based yield examples and dated kit prices by market.",
+        "new": "Balcony solar sizing, yield and payback: yield examples (PVGIS, Tokyo study), kit prices read on 23 December 2026 and payback examples for DE, JP, KR."
+      },
+      {
+        "field": "es.title",
+        "old": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón: qué esperar según el país",
+        "new": "Energía solar de balcón: tamaño, rendimiento y amortización por país"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Calculadora de amortización solar de balcón (2026)",
+        "new": "Solar de balcón: amortización y rendimiento por país"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón por país: límites de panel e inversor, ejemplos con PVGIS y precios fechados.",
+        "new": "Amortización solar de balcón: rendimientos con fuente (PVGIS, Tokio), precios de kits leídos el 23 de diciembre de 2026 y ejemplos de Alemania y Japón."
+      },
+      {
+        "field": "pt.title",
+        "old": "Dimensionamento, rendimento e retorno do investimento em energia solar de varanda: o que esperar por país",
+        "new": "Energia solar de varanda: tamanho, rendimento e retorno por país"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Calculadora de retorno de energia solar de varanda (2026)",
+        "new": "Solar de varanda: retorno e rendimento por país (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Dimensionamento, rendimento e retorno da energia solar de varanda por país: limites de painel e inversor, exemplos de rendimento do PVGIS e preços datados.",
+        "new": "Retorno do solar de varanda: rendimentos com fonte (PVGIS, Tóquio), preços de kits lidos em 23 de dezembro de 2026 e exemplos da Alemanha e do Japão."
+      },
+      {
+        "field": "ar.title",
+        "old": "تحديد حجم الطاقة الشمسية للشرفة، والإنتاجية، ومدة استرداد التكلفة: ما يمكن توقعه حسب الدولة",
+        "new": "الطاقة الشمسية للشرفات: الحجم والإنتاج ومدة الاسترداد حسب البلد"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "حاسبة استرداد تكلفة الطاقة الشمسية للشرفة (2026)",
+        "new": "الطاقة الشمسية للشرفات: الإنتاج ومدة الاسترداد"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "تحديد الحجم والإنتاجية والاسترداد للطاقة الشمسية للشرفة حسب الدولة: حدود اللوح والعاكس، أمثلة إنتاجية من PVGIS، وأسعار مؤرَّخة.",
+        "new": "حجم الطاقة الشمسية للشرفات وإنتاجها واستردادها: أمثلة من PVGIS ودراسة طوكيو، وأسعار مجموعات قُرئت في 23 ديسمبر 2026، وأمثلة لألمانيا واليابان وكوريا."
+      },
+      {
+        "field": "ja.title",
+        "old": "バルコニーソーラーのサイジング・発電量・回収期間：国別に見る目安",
+        "new": "バルコニーソーラーの容量・発電量・回収期間を国別に解説"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー サイジング＆回収期間計算（2026年）",
+        "new": "バルコニーソーラーの発電量と回収期間を国別に解説"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "国別のバルコニーソーラーのサイジング・発電量・回収期間:パネルとインバーターの上限、PVGISに基づく発電量の例、日付付きの価格。",
+        "new": "バルコニーソーラーの容量・発電量・回収期間を整理。PVGISと東京都の調査による発電量、2026年12月23日に読み取ったキット価格、日本・ドイツ・韓国の試算例を掲載します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "阳台光伏的容量选择、发电量与回本周期：各国预期一览",
+        "new": "阳台光伏的容量、发电量与回本周期:各国对比"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏容量与回本计算器（2026）",
+        "new": "阳台光伏发电量与回本周期:各国数据对比与算例解读"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "按国家划分的阳台光伏容量、发电量与回本周期估算:面板与逆变器上限、基于PVGIS的发电量示例及标注日期的价格。",
+        "new": "阳台光伏的容量、发电量与回本周期:PVGIS和东京都研究的发电量数据、读取于2026年12月23日的套件价格,以及德国、日本、韩国的回本算例。"
+      },
+      {
+        "field": "fr.title",
+        "old": "Dimensionnement, rendement et amortissement du solaire de balcon : à quoi s\\'attendre selon le pays",
+        "new": "Panneau solaire de balcon : taille, rendement et amortissement par pays"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Calculateur d\\'amortissement solaire de balcon (2026)",
+        "new": "Panneau solaire de balcon : amortissement et rendement"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Dimensionnement, rendement et amortissement du solaire de balcon par pays : limites panneau et onduleur, exemples de rendement PVGIS et prix datés.",
+        "new": "Amortissement panneau solaire de balcon : rendements sourcés (PVGIS, Tokyo), prix de kits lus le 23 décembre 2026 et exemples (Allemagne, Japon)."
+      },
+      {
+        "field": "ko.title",
+        "old": "발코니 태양광 용량 산정, 발전량, 투자회수 기간: 국가별 예상치",
+        "new": "베란다 태양광의 용량·발전량·투자회수 기간: 국가별 비교"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 용량 및 투자회수 계산 (2026년)",
+        "new": "베란다 태양광 발전량과 투자회수 기간, 국가별 비교"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "국가별 발코니 태양광 용량 산정, 발전량, 투자회수 기간: 패널·인버터 한도, PVGIS 기반 발전량 예시, 날짜 표기 가격.",
+        "new": "베란다 태양광의 용량, 발전량, 투자회수 기간을 정리했습니다. PVGIS와 도쿄도 연구의 발전량, 2026년 12월 23일에 읽은 키트 가격, 한국·독일·일본 계산 예시를 담았습니다."
+      },
+      {
+        "field": "de.title",
+        "old": "Balkonkraftwerk: Dimensionierung, Ertrag und Amortisation im Länderüberblick",
+        "new": "Balkonkraftwerk: Größe, Ertrag und Amortisation je Land"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk-Rechner für Ertrag und Amortisation (2026)",
+        "new": "Balkonkraftwerk Amortisation, Ertrag und Größe (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Dimensionierung, Ertrag und Amortisation von Balkonkraftwerken nach Land: Modul- und Wechselrichtergrenzen, PVGIS-Ertragsbeispiele und datierte Kit-Preise.",
+        "new": "Balkonkraftwerk Größe, Ertrag, Amortisation: Ertragswerte aus PVGIS und Tokio-Studie, Kitpreise (gelesen am 23. Dezember 2026) und Beispiele für DE und JP."
+      }
+    ],
+    "reason": "Refresh: sourced yield, price and payback tables, new meta in 9 locales (FR amortissement terms first)",
+    "queries": [
+      "balkonkraftwerk amortisation",
+      "amortissement panneau solaire",
+      "amortissement panneaux solaires",
+      "panneau solaire amortissement"
+    ],
+    "baseline": {
+      "position": 10.1,
+      "impressions": 32,
+      "clicks": 1,
+      "ctr": 0.03125,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "80868fc8-be48-4c08-a040-2877b51fe9e0",
+    "slug": "balcony-solar/hoymiles-microinverter-balcony-solar",
+    "date": "2026-12-23T20:29:20.150Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Hoymiles: Balcony Solar Microinverter Company Profile",
+        "new": "Hoymiles: Balcony Solar Microinverter and Storage Company Profile"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Hoymiles Balcony Solar Microinverter Profile",
+        "new": "Hoymiles Profile: Balcony Solar Inverters and Storage"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for Hoymiles: history, ownership, and microinverter product range for balcony solar.",
+        "new": "Hoymiles company profile for balcony solar: founding, STAR Market listing, microinverter and storage lineup, with sources read on 23 December 2026."
+      },
+      {
+        "field": "de.title",
+        "old": "Hoymiles: Firmenprofil zum Mikrowechselrichter für Balkonkraftwerke",
+        "new": "Hoymiles: Firmenprofil mit Mikrowechselrichtern und Speichern"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Hoymiles: Mikrowechselrichter-Profil für Balkonkraftwerke",
+        "new": "Hoymiles: Hersteller, Speicher und Mikrowechselrichter"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Firmenprofil zu Hoymiles: Unternehmensgeschichte, Eigentümerstruktur und die Mikrowechselrichter-Produktpalette für Balkonkraftwerke im Überblick.",
+        "new": "Hoymiles-Profil: Hersteller, Mikrowechselrichter, Speicher und Partner für Balkonkraftwerke; Quellen gelesen am 23. Dezember 2026, ohne Händlerliste."
+      },
+      {
+        "field": "fr.title",
+        "old": "Hoymiles : profil d\\'entreprise du fabricant de micro-onduleurs solaires pour balcon",
+        "new": "Hoymiles : profil de l\\'entreprise, micro-onduleurs et stockage"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Profil Hoymiles : micro-onduleur solaire pour balcon",
+        "new": "Hoymiles : fabricant de micro-onduleurs et de stockage"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil d\\'entreprise Hoymiles : historique, actionnariat et gamme complète de micro-onduleurs solaires pour installations solaires de balcon.",
+        "new": "Profil de Hoymiles pour le solaire de balcon : fondation, cotation au STAR Market, micro-onduleurs et stockage, avec des sources lues le 23 décembre 2026."
+      },
+      {
+        "field": "ja.title",
+        "old": "Hoymiles(ホイマイルズ):ベランダ太陽光発電用マイクロインバーター企業プロファイル",
+        "new": "Hoymiles：マイクロインバーターと蓄電池の会社概要"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Hoymilesベランダ太陽光マイクロインバーター企業紹介",
+        "new": "Hoymiles会社概要：マイクロインバーターと蓄電池"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Hoymilesの企業プロファイルです。設立の経緯、株主構成、そしてベランダ太陽光発電向けマイクロインバーター製品ラインアップを詳しく解説します。",
+        "new": "ベランダ太陽光向けHoymilesの会社概要です。設立、STAR市場への上場、マイクロインバーターと蓄電池の製品群を、2026年12月23日に読み取った情報源で整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Hoymiles:阳台光伏微型逆变器企业简介",
+        "new": "Hoymiles：微型逆变器与储能公司简介"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Hoymiles阳台光伏微型逆变器公司简介",
+        "new": "Hoymiles简介：微型逆变器、储能系统与认证状态"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Hoymiles公司简介:成立历史、股权结构,以及面向阳台光伏发电的微型逆变器产品系列详细介绍,帮助读者全面了解这家逆变器制造商。",
+        "new": "阳台光伏方向的Hoymiles公司简介：成立时间、科创板上市、微型逆变器与储能产品线、UL 3700认证状态，资料均读取于2026年12月23日并注明来源。"
+      },
+      {
+        "field": "es.title",
+        "old": "Hoymiles: perfil de empresa del microinversor solar de balcón",
+        "new": "Hoymiles: perfil de la empresa, microinversores y almacenamiento"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Perfil de Hoymiles: microinversor solar de balcón",
+        "new": "Hoymiles: fabricante de microinversores y baterías"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de empresa de Hoymiles: historia, estructura de propiedad y la gama completa de microinversores para energía solar de balcón.",
+        "new": "Perfil de Hoymiles para energía solar de balcón: fundación, cotización, microinversores y almacenamiento, con fuentes leídas el 23 de diciembre de 2026."
+      },
+      {
+        "field": "pt.title",
+        "old": "Hoymiles: perfil da empresa de microinversores para energia solar de varanda",
+        "new": "Hoymiles: perfil da empresa, microinversores e armazenamento"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Perfil da Hoymiles: microinversor solar de varanda",
+        "new": "Hoymiles: fabricante de microinversores e baterias"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa Hoymiles: histórico, estrutura societária e a linha completa de microinversores para sistemas de energia solar de varanda.",
+        "new": "Perfil da Hoymiles para energia solar de varanda: fundação, listagem, microinversores e armazenamento, com fontes lidas em 23 de dezembro de 2026."
+      },
+      {
+        "field": "ar.title",
+        "old": "Hoymiles: ملف الشركة المصنّعة لعاكسات الطاقة الشمسية الصغيرة للشرفات",
+        "new": "Hoymiles: نبذة عن الشركة والمحولات الدقيقة والتخزين"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "ملف شركة Hoymiles لعاكسات الطاقة الشمسية للشرفات",
+        "new": "نبذة عن Hoymiles: محولات دقيقة وتخزين للطاقة"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف تعريفي بشركة Hoymiles: التاريخ، الملكية، ومجموعة منتجات عاكسات الطاقة الشمسية الصغيرة (Microinverter) للشرفات.",
+        "new": "نبذة عن شركة Hoymiles للطاقة الشمسية على الشرفات: سنة التأسيس والإدراج في STAR Market والمحولات الدقيقة والتخزين، بمصادر قُرئت في 23 ديسمبر 2026."
+      },
+      {
+        "field": "ko.title",
+        "old": "Hoymiles: 발코니 태양광용 마이크로인버터 기업 프로필",
+        "new": "Hoymiles: 마이크로인버터와 저장장치 기업 소개"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Hoymiles 발코니 태양광 마이크로인버터 기업 프로필",
+        "new": "Hoymiles 기업 소개: 마이크로인버터와 저장장치"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Hoymiles의 기업 프로필입니다. 설립 연혁, 소유 구조, 그리고 발코니 태양광 발전용 마이크로인버터 제품 라인업을 자세히 정리했습니다.",
+        "new": "베란다 태양광용 Hoymiles 기업 소개입니다. 설립, STAR 시장 상장, 마이크로인버터와 저장장치 제품군을 2026년 12월 23일에 읽은 출처로 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh from primary sources: pure-microinverter claim removed, storage and UL 3700 CSA certificate copy added, DE meta adapted to hersteller/speicher/grosshaendler/partner",
+    "queries": [
+      "hoymiles",
+      "hoymiles hersteller",
+      "hoymiles großhändler",
+      "hoymiles speicher",
+      "hoymiles partner"
+    ],
+    "baseline": {
+      "position": 7.66,
+      "impressions": 256,
+      "clicks": 2,
+      "ctr": 0.0078125,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ef1ab739-0466-4d2b-8791-d33ff120f462",
+    "slug": "balcony-solar/balcony-solar-mounting-guide",
+    "date": "2026-12-23T20:31:28.910Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar Mounting Guide: 4 Surface Types",
+        "new": "Balcony Solar Mounting Guide: 4 Surface Types Compared"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Railing, wall, ground or flat roof? Compare the 4 balcony solar mounting methods: drilling needs, tilt-angle limits and wind-load safety for each.",
+        "new": "Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026)."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Barandilla, pared, suelo o techo plano? Compara los 4 métodos de montaje de solar de balcón: taladrado, ángulo de inclinación y seguridad ante el viento.",
+        "new": "¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026)."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Grade, parede, solo ou telhado plano? Compare os 4 métodos de fixação de energia solar de varanda: furos, ângulo de inclinação e segurança contra vento.",
+        "new": "Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026)."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "درابزين أم حائط أم أرض أم سطح مستوٍ؟ قارن بين 4 طرق لتركيب الطاقة الشمسية على الشرفة: الحفر وزاوية الميل والسلامة من الرياح لكل نوع من الأسطح.",
+        "new": "درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026)."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Geländer, Wand, Boden oder Flachdach? Die 4 Montagearten fürs Balkonkraftwerk im Vergleich: Bohren, Neigungswinkel und Windsicherheit je Fläche.",
+        "new": "Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026)."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー取り付けガイド：4種類の設置面を比較",
+        "new": "バルコニーソーラーの取り付け：4つの設置面を比較"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "手すり・壁・地面・陸屋根のどれに付ける？バルコニーソーラーの4つの取り付け方法を、穴あけの要否・傾斜角・耐風安全性で比較します。",
+        "new": "手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に閲覧）。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏安装指南：栏杆、墙面、地面与平屋顶4种方式",
+        "new": "阳台光伏怎么安装：栏杆、墙面、地面、平屋顶四种方式对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "栏杆、墙面、地面还是平屋顶？对比阳台光伏的4种安装方式：是否需要打孔、倾角限制与抗风安全性，帮你选对安装面。",
+        "new": "栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（阅读于 2026 年 12 月 23 日）。"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Rambarde, mur, sol ou toit plat ? Comparez les 4 méthodes de fixation du solaire de balcon : perçage, inclinaison et sécurité face au vent pour chaque surface.",
+        "new": "Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026)."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 설치 가이드: 4가지 설치면 비교",
+        "new": "발코니 태양광 설치 방법: 난간, 벽면, 지면, 평지붕 4가지 비교"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "난간, 벽면, 지면, 평지붕 중 어디에? 발코니 태양광 4가지 설치 방법을 타공 여부, 경사각 한계, 바람 안전성으로 비교합니다.",
+        "new": "난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음)."
+      }
+    ],
+    "reason": "Batch 6 refresh: primary-source rewrite (wind load, fastening, consent), seoTitle/meta changed, new FAQ for top query, new heroes",
+    "queries": [
+      "how can i securely mount a small solar panel on a balcony railing or wall?",
+      "balcony solar mounting system",
+      "balcony solar mounting"
+    ],
+    "baseline": {
+      "position": 10.96,
+      "impressions": 114,
+      "clicks": 1,
+      "ctr": 0.008771929824561403,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ef63530e-3b04-4df0-97b3-5270b0eaeb46",
+    "slug": "balcony-solar/do-you-need-a-battery-balcony-solar",
+    "date": "2026-12-23T20:36:26.613Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Do you need a battery for balcony solar? Usually not — the honest answer depends on one number: the gap between your utility\\'s export credit and import rate.",
+        "new": "A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Necesitas una batería para energía solar de balcón? Generalmente no — la respuesta honesta depende de un número: la diferencia entre el crédito de exportación de tu compañía eléctrica y su tarifa de importación.",
+        "new": "La batería para solar de balcón es opcional. Costes, tamaño, seguridad y registro según organismos alemanes, más un ejemplo de amortización. Sin pruebas."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Você precisa de uma bateria para energia solar de varanda? Geralmente não — a resposta honesta depende de um número: a diferença entre o crédito de exportação da sua concessionária e sua tarifa de importação.",
+        "new": "A bateria para solar de varanda é opcional. Custos, tamanho, segurança e registro segundo órgãos alemães, mais um exemplo de retorno. Sem testes."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟ عادةً لا — تعتمد الإجابة الصادقة على رقم واحد: الفجوة بين رصيد التصدير لدى شركة الكهرباء الخاصة بك وتعرفة الاستيراد.",
+        "new": "بطارية الطاقة الشمسية للشرفة اختيارية. التكلفة والسعة والسلامة والتسجيل كما تذكرها جهات ألمانية لحماية المستهلك، مع مثال استرداد. دون اختبار."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー用バッテリー：本当に必要？",
+        "new": "バルコニーソーラーのバッテリーは必要？費用・安全・規則"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニーソーラーにバッテリーは必要？通常は不要 — 正直な答えは1つの数字次第：電力会社の輸出クレジットと輸入料金の差。",
+        "new": "バルコニーソーラーのバッテリーは任意です。ドイツの消費者団体などが述べる費用・容量・安全・登録と、元が取れるかの試算例をまとめました。試験はしていません。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏电池：真的需要吗？",
+        "new": "阳台光伏需要电池吗？成本、安全、登记规则与回本估算对照"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏需要电池吗？通常不需要——诚实的答案取决于一个数字：你所在电力公司的并网补偿与购电价格之间的差距。",
+        "new": "阳台光伏的电池是可选的。汇总德国消费者机构、消防和标准组织对成本、容量、安全与登记的说法，并附回本估算示例。PromptQuorum未做实测。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Batterie solaire de balcon : en avez-vous vraiment besoin ?",
+        "new": "Batterie solaire de balcon : en avez-vous besoin ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avez-vous besoin d\\'une batterie pour le solaire de balcon ? Généralement pas — la réponse honnête dépend d\\'un chiffre : l\\'écart entre le crédit d\\'exportation de votre fournisseur et son tarif d\\'importation.",
+        "new": "La batterie pour solaire de balcon est facultative. Coûts, taille, sécurité et déclaration selon des associations allemandes, avec un exemple. Non testé."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 배터리: 정말 필요한가요?",
+        "new": "발코니 태양광 배터리, 정말 필요한가요? 비용·안전·등록 정리"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "발코니 태양광에 배터리가 필요한가요? 대개 필요하지 않습니다 — 솔직한 답은 한 가지 수치에 달려 있습니다: 전력회사의 수출 크레딧과 수입 요금 간의 차이.",
+        "new": "발코니 태양광 배터리는 선택 사항입니다. 독일 소비자 단체 등이 밝힌 비용·용량·안전·등록과 투자 회수 예시를 정리했습니다. 시험은 하지 않았습니다."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Brauchen Sie einen Speicher für Balkonsolar? Meist nicht — die ehrliche Antwort hängt von einer Zahl ab: der Differenz zwischen der Einspeisevergütung Ihres Versorgers und dem Strombezugspreis.",
+        "new": "Ein Balkonsolar-Speicher ist optional. Kosten, Größe, Sicherheit und Anmeldung laut deutschen Verbraucherstellen, dazu ein Rechenbeispiel. Nicht getestet."
+      }
+    ],
+    "reason": "Meta descriptions rewritten as a sourced, not-tested summary in all locales; ja/zh/ko titles lengthened and fr title shortened to meet locale budgets",
+    "queries": [
+      "balcony solar battery storage",
+      "solar balcony battery",
+      "battery for balcony solar",
+      "balkonsolar speicher",
+      "bateria de balcon"
+    ],
+    "baseline": {
+      "position": 7.6,
+      "impressions": 35,
+      "clicks": 2,
+      "ctr": 0.05714285714285714,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c3c5c7ed-23d2-4f02-8bca-1f2f8becbfd0",
+    "slug": "balcony-solar/yuma-balcony-solar",
+    "date": "2026-12-23T21:06:59.522Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Yuma Balcony Solar Company Profile",
+        "new": "Yuma GmbH Cologne: Balcony Solar Company Profile"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for Yuma: history, ownership, and product range in the balcony solar market.",
+        "new": "Yuma GmbH profile: founded 2020, based in Cologne, managing directors, store, shipping to Germany, Austria and France, shop brands, per Yuma’s own pages."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Yuma Balkonkraftwerke: Unternehmensprofil und Historie",
+        "new": "Yuma GmbH Köln: Unternehmensprofil Balkonkraftwerke"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Unternehmensprofil zu Yuma: Gründungsgeschichte, Eigentümerstruktur, Standort und Produktangebot des Anbieters im Markt für Balkonkraftwerke.",
+        "new": "Yuma GmbH aus Köln: Gründung 2020, Geschäftsführung, Store in Köln-Ehrenfeld, Versand nach Deutschland, Österreich und Frankreich – laut Yumas Seiten."
+      },
+      {
+        "field": "fr.title",
+        "old": "Yuma : profil de l\\'entreprise Balcony Solar",
+        "new": "Yuma : profil de l’entreprise de solaire de balcon"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Yuma : profil de l\\'entreprise solaire balcon",
+        "new": "Yuma GmbH Cologne : profil de l’entreprise solaire"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil de l\\'entreprise Yuma : historique, structure de propriété, implantation et gamme de produits sur le marché du solaire de balcon.",
+        "new": "Profil de Yuma GmbH, à Cologne : fondation en 2020, direction, magasin, livraison en Allemagne, en Autriche et en France, selon les pages de Yuma."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Yumaのベランダ太陽光企業プロフィール",
+        "new": "Yuma GmbH(ケルン)のベランダ太陽光企業の概要"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Yumaの企業プロフィールです。設立の経緯や所有構造、ベランダ太陽光発電市場における製品ラインナップについて解説します。",
+        "new": "ケルンのYuma GmbHの企業概要です。2020年設立、経営陣、ケルンの店舗、ドイツ・オーストリア・フランスへの配送を、Yuma自身の公開ページに基づいて解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Yuma阳台太阳能公司简介",
+        "new": "Yuma GmbH科隆阳台太阳能公司简介:成立与门店"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Yuma公司简介:介绍其发展历程、所有权结构、总部所在地以及在阳台太阳能市场的产品线概况。",
+        "new": "Yuma GmbH公司简介:总部科隆,2020年成立,介绍管理层、科隆门店,以及发货至德国、奥地利和法国的情况,均据Yuma自身页面整理,供了解该公司背景时参考。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Yuma: perfil de la empresa de solar de balcón",
+        "new": "Yuma GmbH Colonia: perfil de empresa solar de balcón"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de la empresa Yuma: historia, estructura de propiedad, sede y gama de productos en el mercado de la energía solar de balcón.",
+        "new": "Perfil de Yuma GmbH, de Colonia: fundación en 2020, dirección, tienda y envíos a Alemania, Austria y Francia, según las propias páginas de Yuma."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Yuma: perfil da empresa de solar de varanda",
+        "new": "Yuma GmbH Colônia: perfil da empresa solar de varanda"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa Yuma: histórico, estrutura societária, sede e linha de produtos no mercado de energia solar de varanda.",
+        "new": "Perfil da Yuma GmbH, de Colônia: fundação em 2020, direção, loja e envio para Alemanha, Áustria e França, segundo as páginas da própria Yuma."
+      },
+      {
+        "field": "ar.title",
+        "old": "Yuma: الملف التعريفي لشركة الطاقة الشمسية للشرفات",
+        "new": "Yuma: ملف تعريفي لشركة الطاقة الشمسية للشرفات"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Yuma: ملف الشركة للطاقة الشمسية للشرفات",
+        "new": "Yuma GmbH كولونيا: ملف تعريفي لشركة الطاقة الشمسية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف تعريفي لشركة Yuma: التاريخ، وهيكل الملكية، ومجموعة المنتجات في سوق الطاقة الشمسية للشرفات.",
+        "new": "ملف تعريفي لشركة Yuma GmbH في كولونيا: تأسست عام 2020، الإدارة، المتجر، الشحن إلى ألمانيا والنمسا وفرنسا، والعلامات في متجرها، بحسب صفحات Yuma نفسها."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Yuma 발코니 태양광 기업 프로필",
+        "new": "Yuma GmbH 쾰른: 발코니 태양광 기업 프로필"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Yuma의 기업 프로필입니다. 연혁, 소유 구조, 발코니 태양광 시장에서의 제품 라인업을 다룹니다.",
+        "new": "Yuma GmbH 프로필: 2020년 설립, 쾰른 본사, 경영진, 매장, 독일·오스트리아·프랑스 배송, 쇼핑몰의 브랜드를 Yuma 자체 페이지 기준으로 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: primary-source company profile (legal notice, press page, shipping, store), attributed claims, 11 FAQs, sources list, DE meta aligned to köln/solar/gmbh/store queries",
+    "queries": [
+      "yuma köln",
+      "yuma solar",
+      "yuma gmbh",
+      "yuma store köln",
+      "yuma balkonkraftwerke"
+    ],
+    "baseline": {
+      "position": 11.7,
+      "impressions": 177,
+      "clicks": 2,
+      "ctr": 0.011299435028248588,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "749b8a56-02d2-47ca-bea0-67395df223cc",
+    "slug": "balcony-solar/enphase-microinverter-balcony-solar",
+    "date": "2026-12-23T21:31:31.145Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Enphase Balcony Solar Microinverter Profile",
+        "new": "Enphase Profile: IQ Balcony Plug-In Solar Kit Pages"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for Enphase: history, ownership, and microinverter product range for balcony solar.",
+        "new": "Enphase profile for balcony solar: Nasdaq listing, Fremont base and the IQ Balcony System, with Enphase country pages and releases read 23 December 2026."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Enphase Balkonkraftwerk-Mikrowechselrichter im Profil",
+        "new": "Enphase im Profil: IQ Balcony Balkonkraftwerk-Seiten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Firmenprofil zu Enphase: Unternehmensgeschichte, Eigentümerstruktur und die Mikrowechselrichter-Produktpalette für Balkonkraftwerke im Überblick.",
+        "new": "Enphase-Profil zum Balkonkraftwerk: Nasdaq-Notierung, Sitz Fremont, IQ Balcony System; Länderseiten und Mitteilungen von Enphase, gelesen am 23.12.2026."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Enphase : profil de l\\'entreprise micro-onduleur balcon",
+        "new": "Enphase : profil du kit solaire de balcon IQ Balcony"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil d\\'entreprise Enphase : historique, actionnariat et gamme complète de micro-onduleurs pour le solaire de balcon, avec repères clés.",
+        "new": "Profil d\\'Enphase pour le solaire de balcon : Nasdaq, siège à Fremont et IQ Balcony System, avec pages pays et communiqués d\\'Enphase lus le 23.12.2026."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Enphase: perfil de microinversores solares de balcón",
+        "new": "Enphase: perfil del kit solar de balcón IQ Balcony"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de empresa de Enphase: historia, estructura de propiedad y gama completa de productos microinversores para energía solar de balcón.",
+        "new": "Perfil de Enphase para solar de balcón: cotiza en Nasdaq, sede en Fremont e IQ Balcony System, con páginas por país y notas de Enphase leídas 23.12.2026."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Enphase: perfil de microinversores solares de varanda",
+        "new": "Enphase: perfil do kit solar de varanda IQ Balcony"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa Enphase: histórico, estrutura de propriedade e linha de produtos de microinversores para energia solar de varanda.",
+        "new": "Perfil da Enphase para solar de varanda: Nasdaq, sede em Fremont e IQ Balcony System, com páginas por país e comunicados da Enphase lidos em 23.12.2026."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Enphaseのバルコニー太陽光マイクロインバーター企業情報",
+        "new": "Enphase企業情報：IQ Balconyの国別ページ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Enphaseの企業プロフィールです。バルコニー太陽光発電用マイクロインバーターの沿革、所有構造、製品ラインナップを解説します。",
+        "new": "Enphaseの企業プロフィールです。Nasdaq上場、本社所在地、IQ Balcony Systemを、2026年12月23日に読み取った同社の国別ページとリリースに基づいて紹介します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Enphase企业概况：阳台光伏微型逆变器解析",
+        "new": "Enphase概况：IQ Balcony阳台光伏套件"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Enphase企业概况：详细介绍公司历史沿革、股权结构，以及专为阳台光伏发电设计的微型逆变器产品阵容，帮助读者全面了解该公司。",
+        "new": "Enphase企业概况：纳斯达克上市、总部位于弗里蒙特，以及IQ Balcony系统，依据2026年12月23日读取的Enphase各国页面与新闻稿整理，未做实测。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Enphase: ملف شركة الميكرو إنفرتر للشرفات الشمسية",
+        "new": "Enphase: ملف شركة ومجموعة IQ Balcony للشرفات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف تعريفي بشركة Enphase: التاريخ، الملكية، ومجموعة منتجات الميكرو إنفرتر للطاقة الشمسية للشرفات.",
+        "new": "ملف شركة Enphase للطاقة الشمسية للشرفات: ناسداك ومقر فريمونت ونظام IQ Balcony، من صفحات الدول والبيانات التي قُرئت في 23 ديسمبر 2026."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Enphase 발코니 태양광 마이크로인버터 프로필",
+        "new": "Enphase 프로필: IQ Balcony 발코니 태양광 키트"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Enphase의 기업 프로필입니다. 연혁, 소유 구조, 발코니 태양광용 마이크로인버터 제품 라인업을 소개합니다.",
+        "new": "Enphase의 발코니 태양광 프로필입니다. 나스닥 상장, 프리몬트 본사, IQ Balcony System을 2026년 12월 23일에 읽은 국가별 페이지와 보도자료로 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh from primary sources, attributed facts, new metas and heroes in 9 locales",
+    "queries": [
+      "enphase balcony solar",
+      "iq balcony"
+    ],
+    "baseline": {
+      "position": 12.3,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-23 (28d: 9 impr, 0 clicks)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "94a4e515-19eb-4f7b-b71c-4ca6efc832de",
+    "slug": "/balcony-solar/best-balcony-solar-kits-2026",
+    "date": "2026-12-23T21:45:37.853Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "8 FAQ item(s)",
+        "new": "9 FAQ item(s)"
+      }
+    ],
+    "reason": "Added Bright Saver 180 W / 360 W kits (nonprofit, at cost per vendor) to the comparison in all 9 locales; budget claim updated, 1 new FAQ",
+    "queries": [
+      "cheap balcony solar kit",
+      "plug in solar kit cost",
+      "bright saver balcony solar kit",
+      "balcony solar kit renters"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f24cd54d-e6bd-4852-9565-692e3b03f193",
+    "slug": "balcony-solar/meyer-burger-solarwatt-heckert-balcony-solar",
+    "date": "2026-12-23T21:27:31.084Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Meyer Burger, Solarwatt, Heckert Solar Profile",
+        "new": "Meyer Burger, Solarwatt, Heckert Solar: Company Profile"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Meyer Burger, Solarwatt and Heckert Solar profile: Meyer Burger\\'s insolvency and asset sale, which balcony kits exist, and what is confirmed for each.",
+        "new": "Meyer Burger, Solarwatt and Heckert Solar profile: Meyer Burger\\'s insolvency and asset sale, which balcony kits exist and where panels are made."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Meyer Burger, Solarwatt und Heckert Solar im Profil: Insolvenz und Asset-Verkauf bei Meyer Burger, welche Balkonsets es gibt und was bestätigt ist.",
+        "new": "Meyer Burger, Solarwatt und Heckert Solar im Profil: Insolvenz und Asset-Verkauf bei Meyer Burger, welche Balkonsets es gibt und wo Module entstehen."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Meyer Burger, Solarwatt, Heckert Solar : profil",
+        "new": "Meyer Burger, Solarwatt et Heckert Solar : profil"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil de Meyer Burger, Solarwatt et Heckert Solar : insolvabilité et cession d\\'actifs de Meyer Burger, kits balcon existants et faits confirmés.",
+        "new": "Profil de Meyer Burger, Solarwatt et Heckert Solar : insolvabilité et cession d\\'actifs de Meyer Burger, kits balcon existants et lieux de fabrication."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "マイヤーブルガー、ソーラーワット、ヘッケルトソーラー比較",
+        "new": "マイヤーブルガー、ソーラーワット、ヘッケルトソーラー紹介"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Meyer Burger・Solarwatt・Heckert Solarのプロフィール:Meyer Burgerの倒産と資産売却、バルコニー用キットの有無、確認済みの事実。",
+        "new": "Meyer Burger・Solarwatt・Heckert Solarのプロフィール:Meyer Burgerの倒産と資産売却、バルコニー用キットの有無、パネルの製造地。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Meyer Burger、Solarwatt、Heckert Solar简介",
+        "new": "Meyer Burger、Solarwatt、Heckert简介"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Meyer Burger、Solarwatt与Heckert Solar简介:Meyer Burger的破产与资产出售、现有阳台套件,以及各家已确认的信息。",
+        "new": "Meyer Burger、Solarwatt与Heckert Solar简介:Meyer Burger的破产与资产出售、现有阳台套件,以及组件的生产地。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Meyer Burger, Solarwatt y Heckert Solar: perfil",
+        "new": "Meyer Burger, Solarwatt y Heckert Solar: su perfil"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de Meyer Burger, Solarwatt y Heckert Solar: insolvencia y venta de activos de Meyer Burger, kits de balcón existentes y lo confirmado.",
+        "new": "Perfil de Meyer Burger, Solarwatt y Heckert Solar: insolvencia y venta de activos de Meyer Burger, kits de balcón y dónde se fabrican los paneles."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Meyer Burger, Solarwatt e Heckert Solar: perfil",
+        "new": "Meyer Burger, Solarwatt e Heckert Solar: o perfil"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil de Meyer Burger, Solarwatt e Heckert Solar: insolvência e venda de ativos da Meyer Burger, kits de varanda existentes e o que está confirmado.",
+        "new": "Perfil de Meyer Burger, Solarwatt e Heckert Solar: insolvência e venda de ativos da Meyer Burger, kits de varanda e onde os painéis são fabricados."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف Meyer Burger وSolarwatt وHeckert Solar: إعسار Meyer Burger وبيع أصولها، وأطقم الشرفات الموجودة، وما هو مؤكد لكل شركة.",
+        "new": "ملف Meyer Burger وSolarwatt وHeckert Solar: إعسار Meyer Burger وبيع أصولها، وأطقم الشرفات الموجودة، وأماكن تصنيع الألواح."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Meyer Burger·Solarwatt·Heckert Solar 프로필",
+        "new": "Meyer Burger·Solarwatt·Heckert 소개"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Meyer Burger·Solarwatt·Heckert Solar 프로필: Meyer Burger의 도산과 자산 매각, 발코니 키트 유무, 각 사의 확인된 사실.",
+        "new": "Meyer Burger·Solarwatt·Heckert Solar 프로필: Meyer Burger의 도산과 자산 매각, 발코니 키트 유무, 패널 생산지."
+      }
+    ],
+    "reason": "Data-free meta review (too few queries per locale): new metas and seoTitles, new lead, key-facts section and 5-FAQ section, attributed facts, 9 new heroes",
+    "queries": [
+      "german solar panels",
+      "deutsche solarmodule",
+      "meyer burger balkonkraftwerk",
+      "heckert solar",
+      "swift solar germany gmbh",
+      "solarhersteller"
+    ],
+    "baseline": {
+      "position": 5.78,
+      "impressions": 49,
+      "clicks": 1,
+      "ctr": 0.02040816326530612,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
