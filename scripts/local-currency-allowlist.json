@@ -229,9 +229,21 @@
       "reason": "Remaining dollar amounts are vendor-billed USD terms (Runpod 10 dollar minimum load, Cursor 250 dollar referral cap); the page quotes no retail prices.",
       "date": "2026-12-23"
     },
+    "src/lib/power-local-llm/articles/aftershoot-review.ts": {
+      "reason": "All dollar amounts are Aftershoot plan prices billed by the maker in US dollars (Culling from 10 monthly, Editing from 30, Retouching from 20, all three from 45 per month billed annually, per its home page and culling page); no hardware or shop prices.",
+      "date": "2026-12-24"
+    },
     "src/lib/power-local-llm/articles/superwhisper-review.ts": {
       "reason": "All dollar amounts are Superwhisper plan prices billed by the maker in US dollars (Pro 8.49 monthly, 84.99 yearly, 249.99 lifetime per its price markup); no hardware or shop prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/topaz-gigapixel-review.ts": {
+      "reason": "All dollar amounts are Topaz Gigapixel plan prices billed by the maker in US dollars (Personal 19 monthly with annual commitment, 29 monthly, 149 yearly; Pro 54 monthly, 499 yearly per its pricing page) plus the 1 million USD revenue limit for commercial use; no hardware or shop prices, and the pricing page shows no local-currency price.",
+      "date": "2026-12-24"
+    },
+    "src/lib/power-local-llm/articles/raycast-review.ts": {
+      "reason": "All dollar amounts are vendor-set USD plan prices from the maker's pricing page (Free, Pro, Plus and Max, monthly and yearly); no hardware or retail prices, and the page names no local-currency price.",
+      "date": "2026-12-24"
     },
     "src/lib/power-local-llm/articles/keeploop-review.ts": {
       "reason": "All dollar amounts are vendor-set USD prices from the maker's pricing page: the Pro one-time price (launch price, later price and the listed regular price) and the free tier; stated in US dollars with tax added at checkout, no hardware or retail prices, and no local-currency price is published.",
@@ -251,6 +263,8 @@
     },
     "src/lib/power-local-llm/articles/topaz-photo-review.ts": {
       "reason": "All dollar amounts are Topaz Labs subscription prices (Personal, Pro, Topaz Studio) billed by the maker in US dollars only, per its currency page (\"Our prices are in USD, and all purchases are processed in USD\") and stated in USD on its product page; no hardware or retail prices.",
+    "src/lib/power-local-llm/articles/topaz-video-review.ts": {
+      "reason": "All dollar amounts are Topaz Video subscription prices billed by the maker in US dollars (Personal 59 monthly, 39 monthly with annual commitment, 299 yearly; Pro 74 monthly with annual commitment, 699 yearly, per topazlabs.com/pricing) plus the 1 million dollar revenue threshold in the maker's licence terms; no hardware or shop prices.",
       "date": "2026-12-24"
     }
   }
