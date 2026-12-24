@@ -2109,6 +2109,21 @@
     "urlSlug": "diffusionbear-review",
     "url": "/power-local-llm/diffusionbear-review"
   },
+  "amuse": {
+    "cluster": "power-local-llm",
+    "urlSlug": "amuse-review",
+    "url": "/power-local-llm/amuse-review"
+  },
+  "stability-matrix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "stability-matrix-review",
+    "url": "/power-local-llm/stability-matrix-review"
+  },
+  "upscayl": {
+    "cluster": "power-local-llm",
+    "urlSlug": "upscayl-review",
+    "url": "/power-local-llm/upscayl-review"
+  },
   "phosphene": {
     "cluster": "power-local-llm",
     "urlSlug": "phosphene-review",
@@ -2133,6 +2148,16 @@
     "cluster": "power-local-llm",
     "urlSlug": "voiceink-review",
     "url": "/power-local-llm/voiceink-review"
+  },
+  "superwhisper": {
+    "cluster": "power-local-llm",
+    "urlSlug": "superwhisper-review",
+    "url": "/power-local-llm/superwhisper-review"
+  },
+  "vibe-transcribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vibe-transcribe-review",
+    "url": "/power-local-llm/vibe-transcribe-review"
   },
   "macparakeet": {
     "cluster": "power-local-llm",

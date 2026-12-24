@@ -910,11 +910,21 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'vanta-client-review',
   // DiffusionBear review (Image & Video Generation, free MIT image studio for Apple silicon Macs on MLX) — 2026-12-07
   'diffusionbear-review',
+  // Amuse review (Image & Video Generation, free Windows studio for local image, video, audio and text generation on NVIDIA/AMD/Intel GPUs and Ryzen AI NPUs) — 2026-12-23
+  'amuse-review',
+  // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
+  'stability-matrix-review',
+  // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
+  'upscayl-review',
   'phosphene-review',
   'llm-radar-review',
   'docsgpt-review',
   'notely-voice-review',
   'voiceink-review',
+  // Superwhisper review (Overview & Reference, dictation for Mac/Windows/Linux/iOS/Android, local + cloud models) — 2026-12-23
+  'superwhisper-review',
+  // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
+  'vibe-transcribe-review',
   'macparakeet-review',
   'dicta-actnow-review',
   'murmure-review',

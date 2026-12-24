@@ -1,4 +1,4 @@
-import { test, expect, type Page } from '@playwright/test'
+import { test, expect, type Page } from '../tests/fixtures'
 
 // Tests A, B, D from the verification matrix for path-prefix language routing
 // on the /power-local-llm cluster. Runs against live production.

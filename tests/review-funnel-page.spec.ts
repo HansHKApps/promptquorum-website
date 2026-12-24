@@ -1,7 +1,7 @@
 // Review-page funnel behaviours that need a real rendered page.
 //   PQ_BASE_URL=http://localhost:3433 npx playwright test -c playwright.directory-funnel.config.ts review-funnel-page
 
-import { expect, test } from '@playwright/test'
+import { expect, test } from './fixtures'
 
 const REVIEW = '/power-local-llm/return-editor-review'
 
