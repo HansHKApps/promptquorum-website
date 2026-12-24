@@ -2154,6 +2154,11 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "raycast": {
+    "cluster": "power-local-llm",
+    "urlSlug": "raycast-review",
+    "url": "/power-local-llm/raycast-review"
+  },
   "utsuwa": {
     "cluster": "power-local-llm",
     "urlSlug": "utsuwa-review",

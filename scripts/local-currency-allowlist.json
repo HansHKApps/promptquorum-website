@@ -237,6 +237,10 @@
       "reason": "All dollar amounts are Superwhisper plan prices billed by the maker in US dollars (Pro 8.49 monthly, 84.99 yearly, 249.99 lifetime per its price markup); no hardware or shop prices.",
       "date": "2026-12-23"
     },
+    "src/lib/power-local-llm/articles/raycast-review.ts": {
+      "reason": "All dollar amounts are vendor-set USD plan prices from the maker's pricing page (Free, Pro, Plus and Max, monthly and yearly); no hardware or retail prices, and the page names no local-currency price.",
+      "date": "2026-12-24"
+    },
     "src/lib/power-local-llm/articles/keeploop-review.ts": {
       "reason": "All dollar amounts are vendor-set USD prices from the maker's pricing page: the Pro one-time price (launch price, later price and the listed regular price) and the free tier; stated in US dollars with tax added at checkout, no hardware or retail prices, and no local-currency price is published.",
       "date": "2026-12-24"
