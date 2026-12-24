@@ -1704,6 +1704,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/amuse-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/amuse-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/anarlog-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -19879,21 +19924,6 @@
     "width": 800,
     "height": 350
   },
-  "/images/deye-microinverter-balcony-solar-certification-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/deye-microinverter-balcony-solar-lineup-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/deye-microinverter-balcony-solar-markets-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
   "/images/deye-microinverter-balcony-solar-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -19938,21 +19968,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/deye-microinverter-balcony-solar-position-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/deye-microinverter-balcony-solar-snapshot-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/deye-microinverter-balcony-solar-timeline-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
   },
   "/images/dicta-actnow-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -21699,16 +21714,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/enphase-microinverter-balcony-solar-lineup-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/enphase-microinverter-balcony-solar-markets-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
   "/images/enphase-microinverter-balcony-solar-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -21753,26 +21758,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/enphase-microinverter-balcony-solar-position-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/enphase-microinverter-balcony-solar-scale-context-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/enphase-microinverter-balcony-solar-snapshot-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/enphase-microinverter-balcony-solar-timeline-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
   },
   "/images/ensu-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -24624,16 +24609,6 @@
     "width": 800,
     "height": 400
   },
-  "/images/goodwe-balcony-solar-certification-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/goodwe-balcony-solar-lineup-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
   "/images/goodwe-balcony-solar-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -24678,26 +24653,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/goodwe-balcony-solar-position-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/goodwe-balcony-solar-ranking-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/goodwe-balcony-solar-snapshot-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/goodwe-balcony-solar-timeline-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
   },
   "/images/google-ai-edge-gallery-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -50719,16 +50674,6 @@
     "width": 1200,
     "height": 675
   },
-  "/images/priwatt-balcony-solar-lineup-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/priwatt-balcony-solar-markets-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
   "/images/priwatt-balcony-solar-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -50773,26 +50718,6 @@
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
-  },
-  "/images/priwatt-balcony-solar-partners-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/priwatt-balcony-solar-position-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/priwatt-balcony-solar-snapshot-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
-  },
-  "/images/priwatt-balcony-solar-timeline-en.svg": {
-    "encodingFormat": "image/svg+xml",
-    "width": 800,
-    "height": 450
   },
   "/images/prompt-audit-regression-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -59344,6 +59269,51 @@
     "width": 912,
     "height": 420
   },
+  "/images/stability-matrix-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/stability-matrix-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/stable-diffusion-forge-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -60040,6 +60010,51 @@
     "height": 675
   },
   "/images/superagi-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/superwhisper-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -62764,6 +62779,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/upscayl-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/upscayl-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/used-gpus-for-local-llms-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -63030,6 +63090,51 @@
     "height": 675
   },
   "/images/vegaflow-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-transcribe-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675

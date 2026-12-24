@@ -1,0 +1,1086 @@
+
+## 2026-12-23 (vs origin/main)
+- Deye Profile: Balcony Solar Microinverters and Storage
+- Deye profile for balcony solar: Shanghai listing, microinverter lineup, the 2023 German relay case and local data access; sources read 23 December 2026.
+- Readers researching Deye as a company and manufacturer, distinct from buying-comparison intent
+- According to Deye\'s own pages, read on 23 December 2026, Ningbo Deye Technology has had shares on the Shanghai Stock Exchange since April 2021 and makes microinverters, hybrid inverters and storage. This profile sets out what Deye, a German regulator and trade press say about its balcony products, 
+- **According to Deye (pages read 23 December 2026), the Ningbo-based maker has been listed in Shanghai since April 2021 and lists 600 to 1,000 W balcony microinverters. A 2023 Bundesnetzagentur notice on a relay case named its G3 models. PromptQuorum did not test any Deye product.**
+- According to Deye\'s about pages (read on 23 December 2026), Ningbo Deye Technology has been listed on the Shanghai Stock Exchange (stock code 605117.SH) since April 2021; one page says it was founded in 2000, another says 2007, and the pages give different country counts.
+- EnergyTrend reported on 30 July 2026 that Deye first applied for a Hong Kong H-share listing on 27 January 2026 and filed a revised application on 28 July 2026; PromptQuorum found no report of a completed listing.
+- Deye\'s datasheet for the SUN-M60/80/100G4-EU-Q0 (version dated 30 November 2026 in its URL) lists 600, 800 and 1,000 W AC output, two MPP trackers, Wi-Fi, IP67 and a 10-year warranty. PromptQuorum did not test these figures.
+- In 2023 trade press and the Bundesnetzagentur reported that Deye\'s G3 microinverters lacked a protection relay required by VDE-AR-N 4105; on 30 August 2023 the agency said it considered Deye\'s adjustments, including an upstream relay, sufficient.
+- Deye\'s G4 manual names the SOLARMAN web portals and apps for monitoring. The Hypfer README (August 2024) says newer logger firmware blocks Modbus TCP access, which community tools read on port 8899.
+- PromptQuorum found no Deye microinverter named under UL 3700 in Deye pages or trade press on 23 December 2026; Deye\'s G3 datasheets list UL 1741.
+- According to Deye\'s about page (read on 23 December 2026), Ningbo Deye Technology Co., Ltd. is a technology manufacturing company that was listed on the Shanghai Stock Exchange (stock code 605117.SH) in April 2021 and is active in PV inverters, energy storage and environmental appliances such as de
+- According to Deye (read on 23 December 2026), Ningbo Deye Technology has been listed on the Shanghai Stock Exchange since April 2021 and makes inverters, storage and environmental appliances; its own pages give two founding years.
+- Deye builds microinverters, hybrid inverters and storage, and its own pages say 2000 in one place and 2007 in another for the founding. PromptQuorum did not test its products.
+- The dates below come from Deye\'s own pages and releases, a German regulator, trade press and a GitHub README, all read on 23 December 2026.
+- 1990 and 2003: precision mold manufacturing, then a home appliance subsidiary (Deye milestone page).
+- 2007: entry into inverter electronics research, per Deye\'s milestone page; Deye\'s "in numbers" block gives 2007 as the founding year.
+- 2017: first-generation hybrid inverter (Deye "in numbers").
+- April 2021: listing on the Shanghai Stock Exchange main board (Deye about pages).
+- 17 July 2023: pv magazine Germany reports that the SUN600G3 lacks the relay required by VDE-AR-N 4105.
+- 30 August 2023: Bundesnetzagentur notice on Deye balcony inverters.
+- November 2024: Deye release on the SUN-BK60/80/100SG01 storage microinverters, carried by pv magazine and ESS News.
+- 28 December 2024: heise reports an automatic logger firmware update that stopped feed-in at some systems.
+- 27 January 2026: first Hong Kong H-share application; 28 July 2026: revised application (EnergyTrend, 30 July 2026).
+- 22 May 2026: pv magazine reports the 2.56 kWh Micro Hybrid ESS; a Deye release of 2 July 2026 adds a 5.12 kWh model.
+- 8 December 2026: Saur Energy reports the SUN-E110G4-EU-Q0 microinverter (1,100 W).
+- Deye Balcony Microinverters and Output Ratings
+- Deye\'s datasheets and manuals (read on 23 December 2026) list the rated outputs below. They are Deye\'s figures; PromptQuorum did not test them.
+- Per the SUN-M60/80/100G4-EU-Q0 datasheet, all three models have a 96.5% maximum efficiency, 96.0% European efficiency, more than 99% MPPT efficiency, IP67, a weight of 3 kg and a 10-year warranty with a 25-year design lifetime; Deye lists up to 8, 6 and 5 units per branch. Deye\'s microinverter page
+- Deye datasheets, 2021 and 2023
+- SUN-BK60/80/100SG01 (storage)
+- Deye Storage Products Aimed at Balcony Use
+- Deye\'s release of November 2024, carried by pv magazine and ESS News, describes the SUN-BK60/80/100SG01 as storage microinverters "specifically designed for balcony solar scenarios": a base module works as a standard microinverter and an upgrade module adds battery storage. pv magazine (11 November
+- Standards and Certification Status: What Was Read
+- Deye\'s SUN-M60/80/100G4-EU-Q0 datasheet (version dated 30 November 2026 in its URL) lists these grid regulations: IEC 61727, IEC 62116, CEI 0-21, EN 50549, NRS 097, RD 140, UNE 217002, OVE-Richtlinie R25, G98 and VDE-AR-N 4105, plus IEC/EN 62109-1/-2 and IEC/EN 61000-6-1/2/3/4. It also lists rapid 
+- For the US, Deye\'s datasheet for the SUN600/800/1000G3-US-220/EU-230 family lists UL 1741 among its safety standards; the version dated 2021 in its URL also names IEEE 1547 in its grid list, the version dated 2023 does not. UL 3700 is the standard for plug-in PV systems in the US; PromptQuorum foun
+- Germany: The 2023 Protection Relay Case
+- pv magazine Germany reported on 17 July 2023 that Deye\'s SUN600G3 microinverters lacked the mechanical coupling switch (relay) that VDE-AR-N 4105 requires; Notebookcheck (13 July 2023) names the YouTuber Holger Laudeley as the person who showed it. A Bundesnetzagentur spokesperson told pv magazine 
+- On 30 August 2023 the Bundesnetzagentur published a notice on Deye balcony inverters (series SUN-M60G3-EU-Q0, SUN-M80G3-EU-Q0 and SUN-M100G3-EU-Q0). It says it considers the adjustments Deye announced sufficient and that there is no obstacle to selling the inverters provided those changes are made, 
+- heise reported on 28 December 2024 that an automatic logger firmware update (MW3_16U_5408_5.0C-S) stopped feed-in at some Deye systems, particularly those without an external relay box; the heise page PromptQuorum read contains no statement from Deye.
+- Deye\'s current SUN-M G4 datasheet lists an "External relay design" and VDE-AR-N 4105 among its grid regulations. Smartzone (test of the SUN-M80G4, 20 March 2025) writes that with generation four the external protection relay moves into the inverter, and Netzwelt (December 2026) writes that the cert
+- Apps, Cloud and Local Data
+- Deye\'s SUN-M G4 manual (version 1.7, file dated 1 December 2026) says the microinverter has built-in Wi-Fi and is monitored through SOLARMAN. It names the web portals [pro.solarmanpv.com](https://pro.solarmanpv.com) and [home.solarmanpv.com](https://home.solarmanpv.com) and the apps "SOLARMAN Smart
+- Community tools read the Wi-Fi logger locally. The pysolarmanv5 README (MIT licence) says it talks to Solarman (IGEN-Tech) v5 data loggers "on port tcp/8899". The Hypfer deye-microinverter-cloud-free README lists the SUN600G3-EU-230, SUN-M80G3-EU-Q0 and SUN-M80G4-EU-Q0 and says: "Deye has started ro
+- A Home Assistant Community thread started on 21 March 2026 about a Deye 8K hybrid inverter says the newer logger blocks port 8899; on 9 October 2026 a poster there wrote that Deye support remotely upgraded the logger from firmware 1.6.2 to 1.7.2, after which Modbus TCP could be enabled on port 502. 
+- Regions, Markets and Warranty
+- Deye\'s about page (read on 23 December 2026) links regional sites for China, Brazil, the Netherlands, Italy, Germany, Spain, France, Vietnam, Poland, Australia and Japan, besides the global site; PromptQuorum found no South Korea site in that list. The list shows sites, not what is sold where. The 
+- Japan: a Deye release published by pv magazine on 22 April 2026 says Deye\'s residential energy storage system received JET system certification and ECHONET Lite certification, and names split-type -JP- models with a battery; PromptQuorum read no Deye microinverter named in that release. For the leg
+- Warranty: the SUN-M G4 datasheet dated 30 November 2026 in its URL states a 10-year warranty. The version dated 9 October 2023 also says 10 years and adds the note "15 Years Warranty (Only Installed in Germany and Austria)"; Notebookcheck (2023) reported that the standard warranty was raised from 10
+- Where Deye Fits in the Balcony Solar Chain
+- Deye\'s about page lists string inverters of 1 to 136 kW, energy storage inverters of 3 to 80 kW and microinverters of 300 W to 2.2 kW, plus residential all-in-one storage, commercial and utility storage and dehumidifiers, so microinverters are one of several product lines. Deye\'s microinverter pag
+- According to Deye\'s about page (read on 23 December 2026), Ningbo Deye Technology Co., Ltd. is a technology manufacturing company in Ningbo, China, active in PV inverters, energy storage and environmental appliances. Its balcony products include microinverters of 600 to 1,000 W and storage. PromptQ
+- According to Deye\'s about page (read on 23 December 2026), Deye has been listed on the Shanghai Stock Exchange (stock code 605117.SH) since April 2021. EnergyTrend reported on 30 July 2026 that Deye filed an updated Hong Kong H-share application on 28 July 2026 that still needs approvals; PromptQuo
+- Deye\'s own pages differ. Its company text says "Founded in 2000", its "Deye in numbers" block says "Founded in 2007 with registered capital of 300 million RMB", and its milestone page lists 1990, 2003 and, for 2007, entry into inverter electronics research (read on 23 December 2026). PromptQuorum d
+- Does Deye sell its own balcony solar kit?
+- PromptQuorum read no page on [deyeinverter.com](https://www.deyeinverter.com/) or [deye.com](https://deye.com/) on 23 December 2026 that offers a Deye-branded kit with panels; the microinverter pages list individual inverters. Retailers and installers may sell their own kits with Deye inverters, whi
+- Which Deye microinverters are made for balcony solar?
+- Deye\'s datasheet lists the SUN-M60/80/100G4-EU-Q0 at 600, 800 and 1,000 W with two MPP trackers, and Saur Energy reported the SUN-E110G4-EU-Q0 (1,100 W) on 8 December 2026. The SUN-BK60/80/100SG01 series adds battery storage. These are Deye\'s figures; PromptQuorum did not test them.
+- What was the 2023 Deye relay case in Germany?
+- pv magazine Germany reported on 17 July 2023 that Deye\'s SUN600G3 lacked a relay required by VDE-AR-N 4105. On 30 August 2023 the Bundesnetzagentur said it considered Deye\'s announced adjustments, including a retrofit with an upstream relay, sufficient, and that new inverters may be sold only once
+- PromptQuorum found no Deye page and no trade-press report naming a Deye microinverter under UL 3700 (searches on 23 December 2026). Deye\'s G3 datasheets list UL 1741, which is an older US standard. PromptQuorum did not read certifier listings.
+- Can Deye microinverters run without the cloud?
+- Deye\'s G4 manual describes monitoring through SOLARMAN. Community tools such as pysolarmanv5 and deye-inverter-mqtt read the logger on port 8899, but the Hypfer README (August 2024) says newer logger firmware blocks Modbus TCP access. PromptQuorum did not test any local-access setup.
+- What warranty does Deye give?
+- Deye\'s SUN-M G4 datasheet dated 30 November 2026 in its URL states a 10-year warranty; a version dated 9 October 2023 adds a note that 15 years applies only to installations in Germany and Austria. Read the warranty terms for the model and country.
+- Does Deye list sites for Japan or South Korea?
+- Deye\'s about page (read on 23 December 2026) links a Japan site but PromptQuorum found no South Korea site in its list. A Deye release of 22 April 2026 names JET certification for a residential storage system with -JP- model names; the SUN-M G4-EU datasheet lists 220/230 V output.
+- https://www.deyeinverter.com/about/
+- Deye: About us (company text and "in numbers")
+- Deye: About Deye (milestones)
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye: SUN-M60/80/100G4-EU-Q0 datasheet, version dated 30 November 2026 (PDF)
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye: SUN-M60/80/100G4-EU-Q0 datasheet, version dated 9 October 2023 (PDF)
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye: SUN-M G4 installation and user manual, file dated 1 December 2026 (PDF)
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye: SUN600/800/1000G3 datasheet, version dated 2021 (PDF)
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye: SUN600/800/1000G3 datasheet, version dated 2023 (PDF)
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye Japan: microinverter category page (Japanese)
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend: Deye Hong Kong application, 30 July 2026
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine Germany: Deye relay, 17 July 2023 (German)
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck: Deye relay, 13 July 2023 (German)
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- Bundesnetzagentur: notice on Deye balcony inverters, 30 August 2023 (German)
+- https://heise.de/-10220411
+- heise: Deye firmware update, 28 December 2024 (German)
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone: Deye SUN-M80G4 test, 20 March 2025 (German)
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt: Deye SUN-M80G4-EU-Q0, December 2026 (German)
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine: Deye BK series release, November 2024
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine: Deye debuts new microinverter series, 11 November 2024
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News: Deye BK series, 8 November 2024
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine: Deye 2.56 kWh hybrid battery, 22 May 2026
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine: Deye at Intersolar Europe 2026, release of 2 July 2026
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy: Deye SUN-E110G4-EU-Q0, 8 December 2026
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine: Deye JET and ECHONET Lite release, 22 April 2026
+- https://www.solarmanpv.com/
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub: Hypfer/deye-microinverter-cloud-free
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub: jmccrohan/pysolarmanv5
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub: kbialek/deye-inverter-mqtt
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community: Connecting to the new Deye logger
+- community.home-assistant.io
+- Deye Balkonkraftwerk: Firmenprofil und Mikrowechselrichter
+- Deye Balkonkraftwerk: Hersteller, Wechselrichter, Speicher
+- Deye-Profil für Balkonkraftwerke: Börsennotierung, Mikrowechselrichter, Relais-Fall 2023 und lokaler Datenzugriff; Quellen gelesen am 23. Dezember 2026.
+- Leser, die Deye als Unternehmen und Hersteller recherchieren, unabhängig von einer Kaufentscheidung
+- Laut den eigenen Seiten von Deye (gelesen am 23. Dezember 2026) ist Ningbo Deye Technology seit April 2021 an der Börse Shanghai notiert und stellt Mikrowechselrichter, Hybridwechselrichter und Speicher her. Dieses Profil stellt dar, was Deye, die Bundesnetzagentur und die Fachpresse zu den Balkonkr
+- **Laut Deye (Seiten gelesen am 23. Dezember 2026) ist der Hersteller aus Ningbo seit April 2021 in Shanghai börsennotiert und führt Balkonkraftwerk-Mikrowechselrichter mit 600 bis 1.000 W. Eine Mitteilung der Bundesnetzagentur von 2023 zu einem Relais-Fall nannte seine G3-Modelle. PromptQuorum hat k
+- Laut Deye (Seiten gelesen am 23. Dezember 2026) ist Ningbo Deye Technology seit April 2021 in Shanghai börsennotiert (605117.SH); die Seiten nennen als Gründung 2000 und 2007.
+- EnergyTrend berichtete am 30. Juli 2026, dass Deye am 27. Januar 2026 erstmals einen Antrag auf eine H-Aktien-Notierung in Hongkong gestellt und am 28. Juli 2026 einen aktualisierten Antrag eingereicht hat; PromptQuorum fand keinen Bericht über eine abgeschlossene Notierung.
+- Das Datenblatt von Deye für den SUN-M60/80/100G4-EU-Q0 (laut URL Version vom 30. November 2026) nennt 600, 800 und 1.000 W AC-Leistung, zwei MPP-Tracker, WLAN, IP67 und 10 Jahre Garantie. PromptQuorum hat diese Angaben nicht getestet.
+- 2023 berichteten Fachpresse und Bundesnetzagentur, dass den G3-Mikrowechselrichtern von Deye ein nach VDE-AR-N 4105 gefordertes Schutzrelais fehlte; am 30. August 2023 erklärte die Behörde, sie halte die Anpassungen von Deye, darunter ein vorgeschaltetes Relais, für ausreichend.
+- Das G4-Handbuch von Deye nennt die SOLARMAN-Webportale und -Apps zur Überwachung. Die README von Hypfer (August 2024) sagt, neuere Logger-Firmware blockiere den Modbus-TCP-Zugriff, den Community-Tools auf Port 8899 lesen.
+- PromptQuorum fand am 23. Dezember 2026 weder auf Deye-Seiten noch in der Fachpresse einen Deye-Mikrowechselrichter, der unter UL 3700 genannt wird; die G3-Datenblätter von Deye führen UL 1741.
+- Laut der Über-uns-Seite von Deye (gelesen am 23. Dezember 2026) ist Ningbo Deye Technology Co., Ltd. ein technologisch orientiertes Fertigungsunternehmen, das im April 2021 an der Shanghai Stock Exchange (Aktienkürzel 605117.SH) notiert wurde und bei PV-Wechselrichtern, Energiespeichern und Haushalt
+- Laut Deye (gelesen am 23. Dezember 2026) ist Ningbo Deye Technology seit April 2021 an der Shanghai Stock Exchange notiert und stellt Wechselrichter, Speicher und Haushaltsgeräte her; die eigenen Seiten nennen zwei Gründungsjahre.
+- Deye baut Mikrowechselrichter, Hybridwechselrichter und Speicher; die eigenen Seiten sagen an einer Stelle 2000 und an anderer 2007 als Gründung. PromptQuorum hat die Produkte nicht getestet.
+- Die folgenden Daten stammen von den eigenen Seiten und Mitteilungen von Deye, einer deutschen Behörde, der Fachpresse und einer GitHub-README, alle gelesen am 23. Dezember 2026.
+- 1990 und 2003: Präzisionsformenbau, danach eine Tochtergesellschaft für Haushaltsgeräte (Meilensteinseite von Deye).
+- 2007: Einstieg in die Forschung an Wechselrichter-Elektronik laut Meilensteinseite von Deye; der Block „in numbers“ nennt 2007 als Gründungsjahr.
+- 2017: erster Hybridwechselrichter der ersten Generation (Deye „in numbers“).
+- April 2021: Notierung am Hauptmarkt der Shanghai Stock Exchange (Über-uns-Seiten von Deye).
+- 17. Juli 2023: pv magazine Deutschland berichtet, dass dem SUN600G3 das nach VDE-AR-N 4105 geforderte Relais fehlt.
+- 30. August 2023: Mitteilung der Bundesnetzagentur zu Balkonkraftwerk-Wechselrichtern von Deye.
+- November 2024: Mitteilung von Deye zu den Speicher-Mikrowechselrichtern SUN-BK60/80/100SG01, von pv magazine und ESS News übernommen.
+- 28. Dezember 2024: heise berichtet über ein automatisches Logger-Firmware-Update, das bei einigen Anlagen die Einspeisung stoppte.
+- 27. Januar 2026: erster Antrag auf H-Aktien-Notierung in Hongkong; 28. Juli 2026: aktualisierter Antrag (EnergyTrend, 30. Juli 2026).
+- 22. Mai 2026: pv magazine berichtet über das 2,56-kWh-Micro-Hybrid-ESS; eine Mitteilung von Deye vom 2. Juli 2026 ergänzt ein 5,12-kWh-Modell.
+- 8. Dezember 2026: Saur Energy berichtet über den Mikrowechselrichter SUN-E110G4-EU-Q0 (1.100 W).
+- Deye: Mikrowechselrichter für Balkonkraftwerke und Nennleistungen
+- Datenblätter und Handbücher von Deye (gelesen am 23. Dezember 2026) nennen die folgenden Nennleistungen. Es sind Angaben von Deye; PromptQuorum hat sie nicht getestet.
+- Laut dem Datenblatt des SUN-M60/80/100G4-EU-Q0 haben alle drei Modelle einen maximalen Wirkungsgrad von 96,5 %, einen europäischen Wirkungsgrad von 96,0 %, einen MPPT-Wirkungsgrad über 99 %, IP67, ein Gewicht von 3 kg sowie 10 Jahre Garantie bei 25 Jahren Auslegungslebensdauer; Deye nennt bis zu 8, 
+- Deye-Datenblatt, Nov. 2026
+- Saur Energy, 8. Dez. 2026
+- Deye-Datenblätter, 2021 und 2023
+- SUN-BK60/80/100SG01 (Speicher)
+- pv magazine, 11. Nov. 2024
+- Deye: Speicher für den Balkoneinsatz
+- Die Mitteilung von Deye vom November 2024, die pv magazine und ESS News übernommen haben, beschreibt den SUN-BK60/80/100SG01 als Speicher-Mikrowechselrichter, „specifically designed for balcony solar scenarios“: Ein Basismodul arbeitet als normaler Mikrowechselrichter, ein Erweiterungsmodul ergänzt 
+- Normen und Zertifizierungsstatus: Was gelesen wurde
+- Das Datenblatt des SUN-M60/80/100G4-EU-Q0 von Deye (laut URL Version vom 30. November 2026) führt diese Netzvorschriften auf: IEC 61727, IEC 62116, CEI 0-21, EN 50549, NRS 097, RD 140, UNE 217002, OVE-Richtlinie R25, G98 und VDE-AR-N 4105 sowie IEC/EN 62109-1/-2 und IEC/EN 61000-6-1/2/3/4. Es nennt 
+- Für die USA führt das Datenblatt der Familie SUN600/800/1000G3-US-220/EU-230 von Deye UL 1741 unter den Sicherheitsnormen auf; die laut URL 2021 datierte Fassung nennt in der Netzliste auch IEEE 1547, die Fassung von 2023 nicht. UL 3700 ist der Standard für Plug-in-PV-Systeme in den USA; PromptQuoru
+- Regeln für Netzanschluss, Anmeldung und Zertifizierung unterscheiden sich je nach Land, Bundesstaat und Netzbetreiber; dieses Profil ist keine Rechts- oder Elektroberatung. Fragen Sie Ihren Netzbetreiber oder eine Elektrofachkraft.
+- Deutschland: Der Relais-Fall von 2023
+- pv magazine Deutschland berichtete am 17. Juli 2023, den Mikrowechselrichtern SUN600G3 von Deye fehle der mechanische Kuppelschalter (Relais), den VDE-AR-N 4105 verlangt; Notebookcheck (13. Juli 2023) nennt den YouTuber Holger Laudeley als denjenigen, der dies gezeigt habe. Ein Sprecher der Bundesne
+- Am 30. August 2023 veröffentlichte die Bundesnetzagentur eine Mitteilung zu Balkonkraftwerk-Wechselrichtern von Deye (Serien SUN-M60G3-EU-Q0, SUN-M80G3-EU-Q0 und SUN-M100G3-EU-Q0). Sie schreibt, sie halte die von Deye angekündigten Anpassungen für ausreichend und es bestehe kein Hindernis für den Ve
+- heise berichtete am 28. Dezember 2024, ein automatisches Logger-Firmware-Update (MW3_16U_5408_5.0C-S) habe bei einigen Deye-Anlagen die Einspeisung gestoppt, besonders bei solchen ohne externe Relaisbox; die von PromptQuorum gelesene heise-Seite enthält keine Stellungnahme von Deye.
+- Das aktuelle Datenblatt der SUN-M G4 von Deye nennt ein „External relay design“ und VDE-AR-N 4105 unter den Netzvorschriften. Smartzone (Test des SUN-M80G4, 20. März 2025) schreibt, mit der vierten Generation wandere das externe Schutzrelais in den Wechselrichter, und Netzwelt (Dezember 2026) schrei
+- Apps, Cloud und lokale Daten
+- Das Handbuch der SUN-M G4 von Deye (Version 1.7, Datei vom 1. Dezember 2026) sagt, der Mikrowechselrichter habe WLAN eingebaut und werde über SOLARMAN überwacht. Es nennt die Webportale [pro.solarmanpv.com](https://pro.solarmanpv.com) und [home.solarmanpv.com](https://home.solarmanpv.com) sowie die 
+- Community-Tools lesen den WLAN-Logger lokal aus. Die README von pysolarmanv5 (MIT-Lizenz) sagt, sie spreche mit Solarman-(IGEN-Tech-)v5-Datenloggern „on port tcp/8899“. Die README von Hypfer/deye-microinverter-cloud-free nennt SUN600G3-EU-230, SUN-M80G3-EU-Q0 und SUN-M80G4-EU-Q0 und sagt: „Deye has 
+- Ein Thema der Home Assistant Community vom 21. März 2026 zu einem Deye-8K-Hybridwechselrichter sagt, der neuere Logger blockiere Port 8899; am 9. Oktober 2026 schrieb dort ein Nutzer, der Deye-Support habe den Logger aus der Ferne von Firmware 1.6.2 auf 1.7.2 aktualisiert, danach habe sich Modbus TC
+- Regionen, Märkte und Garantie
+- Die Über-uns-Seite von Deye (gelesen am 23. Dezember 2026) verlinkt neben der globalen Seite regionale Seiten für China, Brasilien, die Niederlande, Italien, Deutschland, Spanien, Frankreich, Vietnam, Polen, Australien und Japan; PromptQuorum fand in dieser Liste keine Seite für Südkorea. Die Liste 
+- Japan: Eine Mitteilung von Deye, die pv magazine am 22. April 2026 veröffentlichte, sagt, das Heimspeichersystem von Deye habe die JET-Systemzertifizierung und die ECHONET-Lite-Zertifizierung erhalten, und nennt Split-Modelle mit -JP- im Namen samt Batterie; einen Deye-Mikrowechselrichter fand Promp
+- Garantie: Das Datenblatt der SUN-M G4 (laut URL vom 30. November 2026) nennt 10 Jahre Garantie. Die Fassung vom 9. Oktober 2023 nennt ebenfalls 10 Jahre und ergänzt den Hinweis „15 Years Warranty (Only Installed in Germany and Austria)“; Notebookcheck (2023) berichtete, die Standardgarantie sei im Z
+- Wo Deye in der Balkonkraftwerk-Kette steht
+- Die Über-uns-Seite von Deye führt String-Wechselrichter von 1 bis 136 kW, Speicher-Wechselrichter von 3 bis 80 kW und Mikrowechselrichter von 300 W bis 2,2 kW auf, dazu Heimspeicher als Komplettsystem, Gewerbe- und Großspeicher sowie Entfeuchter; Mikrowechselrichter sind also eine von mehreren Produ
+- Laut der Über-uns-Seite von Deye (gelesen am 23. Dezember 2026) ist Ningbo Deye Technology Co., Ltd. ein technologisch orientiertes Fertigungsunternehmen in Ningbo, China, das bei PV-Wechselrichtern, Energiespeichern und Haushaltsgeräten aktiv ist. Zu den Balkonkraftwerk-Produkten zählen Mikrowechse
+- Laut der Über-uns-Seite von Deye (gelesen am 23. Dezember 2026) ist Deye seit April 2021 an der Shanghai Stock Exchange notiert (Aktienkürzel 605117.SH). EnergyTrend berichtete am 30. Juli 2026, Deye habe am 28. Juli 2026 einen aktualisierten Antrag auf eine H-Aktien-Notierung in Hongkong eingereich
+- Wann wurde Deye gegründet?
+- Die eigenen Seiten von Deye widersprechen sich. Der Firmentext sagt „Founded in 2000“, der Block „Deye in numbers“ sagt „Founded in 2007 with registered capital of 300 million RMB“, und die Meilensteinseite nennt 1990, 2003 und für 2007 den Einstieg in die Forschung an Wechselrichter-Elektronik (gel
+- Verkauft Deye ein eigenes Balkonkraftwerk-Set?
+- PromptQuorum las am 23. Dezember 2026 auf [deyeinverter.com](https://www.deyeinverter.com/) und [deye.com](https://deye.com/) keine Seite, die ein Deye-Set mit Modulen anbietet; die Mikrowechselrichter-Seiten führen einzelne Wechselrichter. Händler und Installateure können eigene Sets mit Deye-Wechs
+- Welche Deye-Mikrowechselrichter sind für Balkonkraftwerke gedacht?
+- Das Datenblatt von Deye führt den SUN-M60/80/100G4-EU-Q0 mit 600, 800 und 1.000 W und zwei MPP-Trackern, und Saur Energy berichtete am 8. Dezember 2026 über den SUN-E110G4-EU-Q0 (1.100 W). Die Serie SUN-BK60/80/100SG01 ergänzt Batteriespeicher. Das sind Angaben von Deye; PromptQuorum hat sie nicht g
+- Was war der Deye-Relais-Fall von 2023 in Deutschland?
+- pv magazine Deutschland berichtete am 17. Juli 2023, dem SUN600G3 von Deye fehle ein nach VDE-AR-N 4105 gefordertes Relais. Am 30. August 2023 erklärte die Bundesnetzagentur, sie halte die angekündigten Anpassungen von Deye, darunter eine Nachrüstung mit vorgeschaltetem Relais, für ausreichend, und 
+- Hat Deye eine UL-3700-Zertifizierung?
+- PromptQuorum fand weder auf einer Deye-Seite noch in der Fachpresse einen Deye-Mikrowechselrichter, der unter UL 3700 genannt wird (Suchen am 23. Dezember 2026). Die G3-Datenblätter von Deye führen UL 1741, einen älteren US-Standard. PromptQuorum hat keine Listen von Zertifizierern gelesen.
+- Laufen Deye-Mikrowechselrichter ohne Cloud?
+- Das G4-Handbuch von Deye beschreibt die Überwachung über SOLARMAN. Community-Tools wie pysolarmanv5 und deye-inverter-mqtt lesen den Logger über Port 8899, doch die README von Hypfer (August 2024) sagt, neuere Logger-Firmware blockiere den Modbus-TCP-Zugriff. PromptQuorum hat keinen Aufbau für lokal
+- Welche Garantie gibt Deye?
+- Das Datenblatt der SUN-M G4 von Deye (laut URL vom 30. November 2026) nennt 10 Jahre Garantie; eine Fassung vom 9. Oktober 2023 ergänzt den Hinweis, 15 Jahre gälten nur für Installationen in Deutschland und Österreich. Lesen Sie die Garantiebedingungen für Modell und Land.
+- Hat Deye Seiten für Japan oder Südkorea?
+- Die Über-uns-Seite von Deye (gelesen am 23. Dezember 2026) verlinkt eine Japan-Seite, aber PromptQuorum fand in der Liste keine Seite für Südkorea. Eine Mitteilung von Deye vom 22. April 2026 nennt die JET-Zertifizierung für ein Heimspeichersystem mit -JP-Modellnamen; das Datenblatt der SUN-M G4-EU 
+- https://www.deyeinverter.com/about/
+- Deye: Über uns (Firmentext und „in numbers“) (englisch)
+- Deye: About Deye, Meilensteine (englisch)
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye: Datenblatt SUN-M60/80/100G4-EU-Q0, Version vom 30. November 2026 (PDF, englisch)
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye: Datenblatt SUN-M60/80/100G4-EU-Q0, Version vom 9. Oktober 2023 (PDF, englisch)
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye: Installations- und Benutzerhandbuch SUN-M G4, Datei vom 1. Dezember 2026 (PDF, englisch)
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye: Datenblatt SUN600/800/1000G3, Version von 2021 (PDF, englisch)
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye: Datenblatt SUN600/800/1000G3, Version von 2023 (PDF, englisch)
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye Japan: Kategorieseite Mikrowechselrichter (japanisch)
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend: Antrag von Deye in Hongkong, 30. Juli 2026 (englisch)
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine Deutschland: Deye-Relais, 17. Juli 2023
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck: Deye-Relais, 13. Juli 2023
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- Bundesnetzagentur: Mitteilung zu Deye-Wechselrichtern, 30. August 2023
+- https://heise.de/-10220411
+- heise: Deye-Firmware-Update, 28. Dezember 2024
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone: Test Deye SUN-M80G4, 20. März 2025
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt: Deye SUN-M80G4-EU-Q0, Dezember 2026
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine: Mitteilung zur Deye-BK-Serie, November 2024 (englisch)
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine: Deye stellt neue Mikrowechselrichter-Serie vor, 11. November 2024 (englisch)
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News: Deye-BK-Serie, 8. November 2024 (englisch)
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine: Deye-Hybridbatterie mit 2,56 kWh, 22. Mai 2026 (englisch)
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine: Deye auf der Intersolar Europe 2026, Mitteilung vom 2. Juli 2026 (englisch)
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy: Deye SUN-E110G4-EU-Q0, 8. Dezember 2026 (englisch)
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine: Mitteilung zu Deye, JET und ECHONET Lite, 22. April 2026 (englisch)
+- https://www.solarmanpv.com/
+- SOLARMAN: Startseite (englisch)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub: Hypfer/deye-microinverter-cloud-free (englisch)
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub: jmccrohan/pysolarmanv5 (englisch)
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub: kbialek/deye-inverter-mqtt (englisch)
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community: Verbindung zum neuen Deye-Logger (englisch)
+- community.home-assistant.io
+- Deye : profil du fabricant de micro-onduleurs et de stockage
+- Micro-onduleur Deye : profil, gamme et stockage balcon
+- Profil Deye pour le solaire de balcon : cotation à Shanghai, micro-onduleurs, cas du relais de 2023 et accès local ; sources lues le 23 décembre 2026.
+- Lecteurs qui se renseignent sur Deye comme entreprise et fabricant, indépendamment d\'une décision d\'achat
+- Selon les pages de Deye (lues le 23 décembre 2026), Ningbo Deye Technology est cotée à la Bourse de Shanghai depuis avril 2021 et fabrique des micro-onduleurs, des onduleurs hybrides et du stockage. Ce profil présente ce que Deye, un régulateur allemand et la presse spécialisée disent de ses produit
+- **Selon Deye (pages lues le 23 décembre 2026), le fabricant est coté à Shanghai depuis avril 2021 et propose des micro-onduleurs de 600 à 1 000 W. Un avis allemand de 2023 sur un relais visait ses modèles G3. PromptQuorum n\'a testé aucun produit Deye.**
+- Deye : les faits essentiels
+- Selon les pages de présentation de Deye (lues le 23 décembre 2026), Ningbo Deye Technology est cotée à la Bourse de Shanghai (code 605117.SH) depuis avril 2021 ; une page indique une fondation en 2000, une autre en 2007, et les pages donnent des nombres de pays différents.
+- EnergyTrend a rapporté le 30 juillet 2026 que Deye avait déposé une première demande de cotation d\'actions H à Hong Kong le 27 janvier 2026, puis une demande mise à jour le 28 juillet 2026 ; PromptQuorum n\'a trouvé aucun article sur une cotation achevée.
+- La fiche technique de Deye pour le SUN-M60/80/100G4-EU-Q0 (version datée du 30 novembre 2026 dans son URL) indique 600, 800 et 1 000 W en sortie CA, deux suiveurs MPP, le Wi-Fi, l\'indice IP67 et 10 ans de garantie. PromptQuorum n\'a pas testé ces valeurs.
+- En 2023, la presse spécialisée et la Bundesnetzagentur ont rapporté que les micro-onduleurs G3 de Deye n\'avaient pas le relais de protection exigé par la VDE-AR-N 4105 ; le 30 août 2023, l\'agence a indiqué juger suffisantes les adaptations de Deye, dont un relais en amont.
+- Le manuel G4 de Deye cite les portails web et les applications SOLARMAN pour la surveillance. Le README de Hypfer (août 2024) indique qu\'un firmware récent du logger bloque l\'accès Modbus TCP, que des outils communautaires lisent sur le port 8899.
+- PromptQuorum n\'a trouvé, le 23 décembre 2026, aucun micro-onduleur Deye cité sous UL 3700 dans les pages de Deye ou la presse spécialisée ; les fiches techniques G3 de Deye indiquent UL 1741.
+- Selon la page de présentation de Deye (lue le 23 décembre 2026), Ningbo Deye Technology Co., Ltd. est une entreprise de fabrication technologique cotée à la Bourse de Shanghai (code 605117.SH) depuis avril 2021, active dans les onduleurs photovoltaïques, le stockage d\'énergie et des appareils domes
+- Selon Deye (lu le 23 décembre 2026), Ningbo Deye Technology est cotée à la Bourse de Shanghai depuis avril 2021 et fabrique des onduleurs, du stockage et des appareils domestiques ; ses propres pages donnent deux années de fondation.
+- Deye fabrique des micro-onduleurs, des onduleurs hybrides et du stockage ; ses pages indiquent 2000 à un endroit et 2007 à un autre pour la fondation. PromptQuorum n\'a pas testé ses produits.
+- Les dates ci-dessous proviennent des pages et communiqués de Deye, d\'une autorité allemande, de la presse spécialisée et d\'un README GitHub, tous lus le 23 décembre 2026.
+- 1990 et 2003 : fabrication de moules de précision, puis une filiale d\'appareils domestiques (page des jalons de Deye).
+- 2007 : entrée dans la recherche sur l\'électronique des onduleurs, selon la page des jalons de Deye ; le bloc « in numbers » donne 2007 comme année de fondation.
+- 2017 : premier onduleur hybride de première génération (Deye « in numbers »).
+- Avril 2021 : cotation sur le marché principal de la Bourse de Shanghai (pages de présentation de Deye).
+- 17 juillet 2023 : pv magazine Allemagne rapporte que le SUN600G3 n\'a pas le relais exigé par la VDE-AR-N 4105.
+- 30 août 2023 : avis de la Bundesnetzagentur sur les onduleurs de balcon de Deye.
+- Novembre 2024 : communiqué de Deye sur les micro-onduleurs de stockage SUN-BK60/80/100SG01, repris par pv magazine et ESS News.
+- 28 décembre 2024 : heise rapporte une mise à jour automatique du firmware du logger qui a interrompu l\'injection sur certaines installations.
+- 27 janvier 2026 : première demande de cotation d\'actions H à Hong Kong ; 28 juillet 2026 : demande mise à jour (EnergyTrend, 30 juillet 2026).
+- 22 mai 2026 : pv magazine présente le Micro Hybrid ESS de 2,56 kWh ; un communiqué de Deye du 2 juillet 2026 ajoute un modèle de 5,12 kWh.
+- 8 décembre 2026 : Saur Energy rapporte le micro-onduleur SUN-E110G4-EU-Q0 (1 100 W).
+- Micro-onduleurs de balcon Deye et puissances nominales
+- Les fiches techniques et manuels de Deye (lus le 23 décembre 2026) indiquent les puissances nominales ci-dessous. Ce sont des valeurs de Deye ; PromptQuorum ne les a pas testées.
+- Selon la fiche technique du SUN-M60/80/100G4-EU-Q0, les trois modèles ont un rendement maximal de 96,5 %, un rendement européen de 96,0 %, un rendement MPPT supérieur à 99 %, l\'indice IP67, un poids de 3 kg et 10 ans de garantie pour une durée de vie de conception de 25 ans ; Deye indique jusqu\'à 
+- Fiches Deye, 2021 et 2023
+- SUN-BK60/80/100SG01 (stockage)
+- pv magazine, 11 nov. 2024
+- Produits de stockage Deye pour le balcon
+- Le communiqué de Deye de novembre 2024, repris par pv magazine et ESS News, décrit le SUN-BK60/80/100SG01 comme un micro-onduleur de stockage « specifically designed for balcony solar scenarios » : un module de base fonctionne comme un micro-onduleur classique et un module d\'extension ajoute le sto
+- Normes et statut de certification : ce qui a été lu
+- La fiche technique du SUN-M60/80/100G4-EU-Q0 de Deye (version datée du 30 novembre 2026 dans son URL) liste ces règles de raccordement : IEC 61727, IEC 62116, CEI 0-21, EN 50549, NRS 097, RD 140, UNE 217002, OVE-Richtlinie R25, G98 et VDE-AR-N 4105, ainsi que IEC/EN 62109-1/-2 et IEC/EN 61000-6-1/2/
+- Pour les États-Unis, la fiche technique de la famille SUN600/800/1000G3-US-220/EU-230 de Deye cite UL 1741 parmi ses normes de sécurité ; la version datée de 2021 dans son URL nomme aussi IEEE 1547 dans sa liste de raccordement, pas celle de 2023. UL 3700 est la norme des systèmes photovoltaïques en
+- Les règles de raccordement au réseau, de déclaration et de certification varient selon le pays, l\'État et le gestionnaire de réseau ; ce profil ne constitue ni un conseil juridique ni un conseil électrique. Renseignez-vous auprès de votre gestionnaire de réseau ou d\'un électricien qualifié.
+- Allemagne : le cas du relais de protection de 2023
+- pv magazine Allemagne a rapporté le 17 juillet 2023 que les micro-onduleurs SUN600G3 de Deye n\'avaient pas le relais de couplage mécanique exigé par la VDE-AR-N 4105 ; Notebookcheck (13 juillet 2023) cite le YouTubeur Holger Laudeley comme celui qui l\'a montré. Un porte-parole de la Bundesnetzagen
+- Le 30 août 2023, la Bundesnetzagentur a publié un avis sur les onduleurs de balcon de Deye (séries SUN-M60G3-EU-Q0, SUN-M80G3-EU-Q0 et SUN-M100G3-EU-Q0). Elle indique juger suffisantes les adaptations annoncées par Deye et qu\'aucun obstacle ne s\'oppose à la vente des onduleurs si ces modifications
+- heise a rapporté le 28 décembre 2024 qu\'une mise à jour automatique du firmware du logger (MW3_16U_5408_5.0C-S) avait interrompu l\'injection sur certaines installations Deye, surtout celles sans boîtier de relais externe ; la page heise lue par PromptQuorum ne contient aucune déclaration de Deye.
+- La fiche technique actuelle des SUN-M G4 de Deye mentionne un « External relay design » et la VDE-AR-N 4105 parmi ses règles de raccordement. Smartzone (test du SUN-M80G4, 20 mars 2025) écrit qu\'avec la quatrième génération le relais de protection externe passe dans l\'onduleur, et Netzwelt (décemb
+- Applications, cloud et données locales
+- Le manuel des SUN-M G4 de Deye (version 1.7, fichier du 1er décembre 2026) indique que le micro-onduleur a le Wi-Fi intégré et qu\'il est surveillé via SOLARMAN. Il cite les portails web [pro.solarmanpv.com](https://pro.solarmanpv.com) et [home.solarmanpv.com](https://home.solarmanpv.com) et les app
+- Des outils communautaires lisent le logger Wi-Fi en local. Le README de pysolarmanv5 (licence MIT) indique qu\'il communique avec les loggers Solarman (IGEN-Tech) v5 « on port tcp/8899 ». Le README de Hypfer/deye-microinverter-cloud-free liste les SUN600G3-EU-230, SUN-M80G3-EU-Q0 et SUN-M80G4-EU-Q0 
+- Un fil de la Home Assistant Community ouvert le 21 mars 2026 à propos d\'un onduleur hybride Deye 8K indique que le logger récent bloque le port 8899 ; le 9 octobre 2026, un participant y a écrit que le support de Deye avait mis à jour le logger à distance du firmware 1.6.2 au 1.7.2, après quoi le M
+- Régions, marchés et garantie
+- La page de présentation de Deye (lue le 23 décembre 2026) renvoie, outre le site mondial, vers des sites régionaux pour la Chine, le Brésil, les Pays-Bas, l\'Italie, l\'Allemagne, l\'Espagne, la France, le Vietnam, la Pologne, l\'Australie et le Japon ; PromptQuorum n\'a trouvé aucun site pour la Co
+- Japon : un communiqué de Deye publié par pv magazine le 22 avril 2026 indique que le système de stockage résidentiel de Deye a reçu la certification système JET et la certification ECHONET Lite, et cite des modèles split à nom -JP- avec batterie ; PromptQuorum n\'y a lu aucun micro-onduleur Deye. Po
+- Garantie : la fiche technique des SUN-M G4 datée du 30 novembre 2026 dans son URL indique 10 ans de garantie. La version du 9 octobre 2023 indique aussi 10 ans et ajoute la note « 15 Years Warranty (Only Installed in Germany and Austria) » ; Notebookcheck (2023) a rapporté que la garantie standard é
+- Place de Deye dans la chaîne du solaire de balcon
+- La page de présentation de Deye liste des onduleurs string de 1 à 136 kW, des onduleurs de stockage de 3 à 80 kW et des micro-onduleurs de 300 W à 2,2 kW, ainsi que du stockage résidentiel tout-en-un, du stockage commercial et à grande échelle et des déshumidificateurs : les micro-onduleurs sont don
+- Selon la page de présentation de Deye (lue le 23 décembre 2026), Ningbo Deye Technology Co., Ltd. est une entreprise de fabrication technologique de Ningbo, en Chine, active dans les onduleurs photovoltaïques, le stockage d\'énergie et des appareils domestiques. Ses produits pour balcon comprennent 
+- Deye est-elle cotée en Bourse ?
+- Selon la page de présentation de Deye (lue le 23 décembre 2026), Deye est cotée à la Bourse de Shanghai (code 605117.SH) depuis avril 2021. EnergyTrend a rapporté le 30 juillet 2026 que Deye avait déposé le 28 juillet 2026 une demande mise à jour de cotation d\'actions H à Hong Kong, qui doit encore
+- Quand Deye a-t-elle été fondée ?
+- Les pages de Deye ne concordent pas. Son texte de présentation indique « Founded in 2000 », son bloc « Deye in numbers » indique « Founded in 2007 with registered capital of 300 million RMB », et sa page des jalons cite 1990, 2003 et, pour 2007, l\'entrée dans la recherche sur l\'électronique des on
+- Deye vend-elle son propre kit solaire de balcon ?
+- PromptQuorum n\'a lu, le 23 décembre 2026, aucune page de [deyeinverter.com](https://www.deyeinverter.com/) ou de [deye.com](https://deye.com/) proposant un kit de marque Deye avec panneaux ; les pages de micro-onduleurs listent des onduleurs séparés. Des revendeurs et installateurs peuvent vendre l
+- Quels micro-onduleurs Deye sont conçus pour le solaire de balcon ?
+- La fiche technique de Deye liste le SUN-M60/80/100G4-EU-Q0 à 600, 800 et 1 000 W avec deux suiveurs MPP, et Saur Energy a rapporté le SUN-E110G4-EU-Q0 (1 100 W) le 8 décembre 2026. La série SUN-BK60/80/100SG01 ajoute le stockage sur batterie. Ce sont des valeurs de Deye ; PromptQuorum ne les a pas t
+- Quel était le cas du relais Deye de 2023 en Allemagne ?
+- pv magazine Allemagne a rapporté le 17 juillet 2023 que le SUN600G3 de Deye n\'avait pas le relais exigé par la VDE-AR-N 4105. Le 30 août 2023, la Bundesnetzagentur a indiqué juger suffisantes les adaptations annoncées par Deye, dont une mise à niveau avec un relais en amont, et que les nouveaux ond
+- Deye a-t-elle une certification UL 3700 ?
+- PromptQuorum n\'a trouvé ni page de Deye ni article de presse citant un micro-onduleur Deye sous UL 3700 (recherches du 23 décembre 2026). Les fiches techniques G3 de Deye indiquent UL 1741, une norme américaine plus ancienne. PromptQuorum n\'a lu aucune liste d\'organisme de certification.
+- Les micro-onduleurs Deye fonctionnent-ils sans cloud ?
+- Le manuel G4 de Deye décrit la surveillance via SOLARMAN. Des outils communautaires comme pysolarmanv5 et deye-inverter-mqtt lisent le logger sur le port 8899, mais le README de Hypfer (août 2024) indique qu\'un firmware récent du logger bloque l\'accès Modbus TCP. PromptQuorum n\'a testé aucune con
+- Quelle garantie Deye accorde-t-elle ?
+- La fiche technique des SUN-M G4 de Deye datée du 30 novembre 2026 dans son URL indique 10 ans de garantie ; une version du 9 octobre 2023 ajoute une note précisant que 15 ans ne valent que pour les installations en Allemagne et en Autriche. Lisez les conditions de garantie pour le modèle et le pays.
+- Deye a-t-elle des sites pour le Japon ou la Corée du Sud ?
+- La page de présentation de Deye (lue le 23 décembre 2026) renvoie vers un site japonais, mais PromptQuorum n\'a trouvé aucun site pour la Corée du Sud dans sa liste. Un communiqué de Deye du 22 avril 2026 cite la certification JET d\'un système de stockage résidentiel aux noms de modèles -JP- ; la f
+- https://www.deyeinverter.com/about/
+- Deye : à propos (texte de présentation et « in numbers ») (anglais)
+- Deye : About Deye, jalons (anglais)
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye : fiche technique SUN-M60/80/100G4-EU-Q0, version du 30 novembre 2026 (PDF, anglais)
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye : fiche technique SUN-M60/80/100G4-EU-Q0, version du 9 octobre 2023 (PDF, anglais)
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye : manuel d\'installation et d\'utilisation SUN-M G4, fichier du 1er décembre 2026 (PDF, anglais)
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye : fiche technique SUN600/800/1000G3, version de 2021 (PDF, anglais)
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye : fiche technique SUN600/800/1000G3, version de 2023 (PDF, anglais)
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye Japon : page de catégorie des micro-onduleurs (japonais)
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend : demande de Deye à Hong Kong, 30 juillet 2026 (anglais)
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine Allemagne : relais Deye, 17 juillet 2023 (allemand)
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck : relais Deye, 13 juillet 2023 (allemand)
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- Bundesnetzagentur : communiqué sur les onduleurs Deye, 30 août 2023 (allemand)
+- https://heise.de/-10220411
+- heise : mise à jour du firmware Deye, 28 décembre 2024 (allemand)
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone : test du Deye SUN-M80G4, 20 mars 2025 (allemand)
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt : Deye SUN-M80G4-EU-Q0, décembre 2026 (allemand)
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine : communiqué sur la série Deye BK, novembre 2024 (anglais)
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine : Deye présente une nouvelle série de micro-onduleurs, 11 novembre 2024 (anglais)
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News : série Deye BK, 8 novembre 2024 (anglais)
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine : batterie hybride Deye de 2,56 kWh, 22 mai 2026 (anglais)
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine : Deye à Intersolar Europe 2026, communiqué du 2 juillet 2026 (anglais)
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy : Deye SUN-E110G4-EU-Q0, 8 décembre 2026 (anglais)
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine : communiqué Deye sur JET et ECHONET Lite, 22 avril 2026 (anglais)
+- https://www.solarmanpv.com/
+- SOLARMAN : page d\'accueil (anglais)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub : Hypfer/deye-microinverter-cloud-free (anglais)
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub : jmccrohan/pysolarmanv5 (anglais)
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub : kbialek/deye-inverter-mqtt (anglais)
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community : connexion au nouveau logger Deye (anglais)
+- community.home-assistant.io
+- Deye：マイクロインバーターと蓄電システムの企業プロフィール
+- Deye企業プロフィール：マイクロインバーターと蓄電
+- ベランダソーラー向けDeyeの企業プロフィールです。上海上場、マイクロインバーターの製品群、2023年のドイツのリレー問題、ローカルデータ接続を2026年12月23日に読み取った出典で整理しました。
+- 購入比較ではなく、企業・メーカーとしてのDeyeを調べる読者
+- 2026年12月23日に読み取ったDeye自身のページによると、Ningbo Deye Technologyは2021年4月から上海証券取引所に上場しており、マイクロインバーター、ハイブリッドインバーター、蓄電システムを製造しています。この記事は、Deye、ドイツの規制当局、業界メディアがベランダ向け製品、2023年のリレー問題、ローカルでのデータ取得について述べている内容を整理します。PromptQuorumはDeye製品をテストしていません。
+- **Deyeの公式ページ（2026年12月23日に読み取った）によると、寧波拠点の同社は2021年4月から上海に上場し、600〜1,000 Wのベランダ向けマイクロインバーターを掲載しています。2023年のドイツ連邦ネットワーク庁の通知はG3モデルを対象としました。PromptQuorumはDeye製品をテストしていません。**
+- 2026年12月23日に読み取ったDeyeの会社概要ページによると、Ningbo Deye Technologyは2021年4月から上海証券取引所（銘柄コード605117.SH）に上場しています。設立は、あるページでは2000年、別のページでは2007年とされ、国の数もページごとに異なります。
+- EnergyTrendは2026年7月30日に、Deyeが2026年1月27日に香港取引所へのH株上場を初めて申請し、2026年7月28日に更新申請を出したと報じました。PromptQuorumは上場完了の報道を見つけられませんでした。
+- DeyeのSUN-M60/80/100G4-EU-Q0のデータシート（URL上の日付は2026年11月30日版）は、AC出力600・800・1,000 W、MPPT 2系統、Wi-Fi、IP67、保証10年を記載しています。PromptQuorumはこれらの数値をテストしていません。
+- 2023年に業界メディアとドイツ連邦ネットワーク庁は、DeyeのG3マイクロインバーターにVDE-AR-N 4105が求める保護リレーがなかったと報じました。同庁は2023年8月30日に、前段リレーを含むDeyeの対応を十分と考えると述べました。
+- DeyeのG4マニュアルは、監視用にSOLARMANのWebポータルとアプリを挙げています。HypferのREADME（2024年8月）は、新しいロガーのファームウェアがModbus TCPアクセスを遮断すると述べており、コミュニティのツールはそのアクセスにポート8899を使います。
+- PromptQuorumは2026年12月23日時点で、Deyeのページにも業界メディアにも、UL 3700の対象として挙げられたDeyeのマイクロインバーターを見つけられませんでした。DeyeのG3データシートはUL 1741を記載しています。
+- Deyeの会社概要ページ（2026年12月23日に読み取った）によると、Ningbo Deye Technology Co., Ltd.は2021年4月に上海証券取引所（銘柄コード605117.SH）に上場した製造企業で、太陽光インバーター、エネルギー貯蔵、除湿機や空調などの家電分野で事業を行っています。Deyeのデータシートは、製造者として浙江省寧波市北侖区大碶のNingbo Deye Inverter Technology Co., Ltd.を挙げています。Deye自身のページは互いに一致しません。会社紹介文は「Founded in 2000」、「Deye in numbers」の欄は「F
+- Deyeのページ（2026年12月23日に読み取った）によると、Ningbo Deye Technologyは2021年4月から上海証券取引所に上場し、インバーター、蓄電、家電を製造していますが、設立年は2通り記載されています。
+- Deyeはマイクロインバーター、ハイブリッドインバーター、蓄電システムを作る会社で、自社ページには設立が2000年と2007年の2通りあります。PromptQuorumは製品をテストしていません。
+- 以下の日付は、Deye自身のページと発表、ドイツの当局、業界メディア、GitHubのREADMEから得たもので、すべて2026年12月23日に読み取りました。
+- 1990年と2003年：精密金型の製造、その後に家電の子会社を設立（Deyeの沿革ページ）。
+- 2007年：Deyeの沿革ページによるとインバーター電子技術の研究に参入。「in numbers」の欄は2007年を設立年としています。
+- 2017年：第1世代のハイブリッドインバーター（Deyeの「in numbers」）。
+- 2021年4月：上海証券取引所のメインボードに上場（Deyeの会社概要ページ）。
+- 2023年7月17日：pv magazineドイツが、SUN600G3にVDE-AR-N 4105が求めるリレーがないと報道。
+- 2023年8月30日：ドイツ連邦ネットワーク庁がDeyeのベランダ用インバーターについて通知を公表。
+- 2024年11月：DeyeがSUN-BK60/80/100SG01の蓄電マイクロインバーターを発表。pv magazineとESS Newsが掲載。
+- 2024年12月28日：heiseが、ロガーの自動ファームウェア更新で一部のシステムの系統への出力が止まったと報道。
+- 2026年1月27日：香港でのH株上場を初申請。2026年7月28日：更新申請（EnergyTrend、2026年7月30日）。
+- 2026年5月22日：pv magazineが2.56 kWhのMicro Hybrid ESSを報道。Deyeの2026年7月2日の発表で5.12 kWhモデルが加わりました。
+- 2026年12月8日：Saur EnergyがマイクロインバーターSUN-E110G4-EU-Q0（1,100 W）を報道。
+- Deyeのベランダ向けマイクロインバーターと定格出力
+- Deyeのデータシートとマニュアル（2026年12月23日に読み取った）に記載された定格出力を下表に示します。数値はDeyeのもので、PromptQuorumはテストしていません。
+- SUN-M60/80/100G4-EU-Q0のデータシートによると、3モデルとも最大効率96.5%、欧州効率96.0%、MPPT効率99%超、IP67、重量3 kgで、保証10年、設計寿命25年です。Deyeは1ブランチあたり最大8台・6台・5台としています。Deyeのマイクロインバーターのページには、Deyeが4系統のMPPTを持つとするSUN-M130〜SUN-M220 G4と、SUN-M30/40/50G4-EU-Q0-Iも掲載されていますが、PromptQuorumはそれらの定格出力を読み取っていません。
+- pv magazineとESS Newsが掲載した2024年11月のDeyeの発表は、SUN-BK60/80/100SG01を「specifically designed for balcony solar scenarios」の蓄電マイクロインバーターと説明しています。基本モジュールは通常のマイクロインバーターとして働き、拡張モジュールがバッテリー蓄電を加えます。pv magazine（2024年11月11日）は、PV入力1,320・1,760・2,200 W、AC出力600・800・1,000 Wと記載しています。pv magazineは2026年5月22日に、LiFePO4バッテリー、モ
+- DeyeのSUN-M60/80/100G4-EU-Q0データシート（URL上の日付は2026年11月30日版）は、IEC 61727、IEC 62116、CEI 0-21、EN 50549、NRS 097、RD 140、UNE 217002、OVE-Richtlinie R25、G98、VDE-AR-N 4105の系統規格と、IEC/EN 62109-1/-2、IEC/EN 61000-6-1/2/3/4を挙げています。急速遮断と、100 ms未満のAC急速放電（「compliant with DIN VDE 0126-95 (<200ms)」）も記載しています。これらはDeyeの記述で、Pr
+- 米国向けでは、DeyeのSUN600/800/1000G3-US-220/EU-230ファミリーのデータシートが安全規格にUL 1741を挙げています。URL上の日付が2021年の版は系統の一覧にIEEE 1547も挙げていますが、2023年の版にはありません。UL 3700は米国のプラグイン式太陽光システムの規格で、PromptQuorumはUL 3700の対象として挙げられたDeyeのマイクロインバーターを、Deyeのページにも業界メディアにも見つけられませんでした（2026年12月23日の検索）。
+- 系統連系、登録、認証に関するルールは国、州、電力会社によって異なります。本記事は法律・電気に関する助言ではありません。電力会社または有資格の電気技術者にご相談ください。
+- pv magazineドイツは2023年7月17日に、DeyeのSUN600G3マイクロインバーターには、VDE-AR-N 4105が求める機械式の連系スイッチ（リレー）がないと報じました。Notebookcheck（2023年7月13日）は、これを示したのはYouTuberのHolger Laudeley氏だとしています。ドイツ連邦ネットワーク庁の広報担当者はpv magazineに対し、VDE-AR-N 4105の有効な認証がない機器は配電網で運用できないと述べました。両メディアは、Deyeが外付けリレーを提供し、インバーター内蔵のリレーは高温で寿命が短くなると説明したと報じています。
+- ドイツ連邦ネットワーク庁は2023年8月30日に、Deyeのベランダ用インバーター（SUN-M60G3-EU-Q0、SUN-M80G3-EU-Q0、SUN-M100G3-EU-Q0シリーズ）に関する通知を公表しました。同庁は、Deyeが発表した対応を十分と考え、表示、取扱説明書、警告、EU適合宣言書の修正を含む変更が行われれば販売に支障はないとしています。設置済みの機器はDeyeが提供するキットで改修でき、同庁はこれを推奨するとし、店頭の新品インバーターは改修後にのみ売買できるとしています。
+- heiseは2024年12月28日に、ロガーの自動ファームウェア更新（MW3_16U_5408_5.0C-S）により、特に外付けリレーボックスのないDeyeの一部のシステムで系統への出力が止まったと報じました。PromptQuorumが読み取ったheiseのページにDeyeのコメントはありません。
+- Deyeの現行SUN-M G4データシートは、系統規格の中に「External relay design」とVDE-AR-N 4105を記載しています。Smartzone（SUN-M80G4のテスト、2025年3月20日）は、第4世代では外付けの保護リレーがインバーター内に移ったと書き、Netzwelt（2026年12月）は、SUN-M80G4-EU-Q0の証明書は存在し販売店から取り寄せられると書いています。PromptQuorumは証明書もVDEの掲載情報も読み取っておらず、どのDeye製品がVDE-AR-N 4105を満たすかについては述べません。ドイツの現行ルールは[ドイツのBalko
+- DeyeのSUN-M G4マニュアル（バージョン1.7、2026年12月1日付ファイル）は、このマイクロインバーターがWi-Fiを内蔵し、SOLARMAN経由で監視されると述べています。Webポータルとして[pro.solarmanpv.com](https://pro.solarmanpv.com)と[home.solarmanpv.com](https://home.solarmanpv.com)、アプリとして「SOLARMAN Smart」（設備の所有者向け）と「SOLARMAN Business」（販売店・施工業者向け）を挙げています。SOLARMANのサイト[solarmanpv.c
+- コミュニティのツールは、Wi-Fiロガーをローカルで読み取ります。pysolarmanv5のREADME（MITライセンス）は、Solarman（IGEN-Tech）v5データロガーと「on port tcp/8899」で通信すると述べています。Hypfer/deye-microinverter-cloud-freeのREADMEは、SUN600G3-EU-230、SUN-M80G3-EU-Q0、SUN-M80G4-EU-Q0を挙げ、「Deye has started rolling out firmware updates for the logger that block both Mod
+- 2026年3月21日に始まったDeye 8Kハイブリッドインバーターに関するHome Assistant Communityのスレッドは、新しいロガーがポート8899を遮断すると述べています。2026年10月9日には、Deyeのサポートがロガーをファームウェア1.6.2から1.7.2へ遠隔更新し、その後ポート502でModbus TCPを有効にできたという投稿があります。これらはハイブリッドインバーターのロガーに関する報告で、マイクロインバーターのロガーには当てはまらない可能性があります。PromptQuorumが読み取ったDeyeのマニュアルとデータシートにポート8899の記載はなく、Pro
+- 日本：pv magazineが2026年4月22日に掲載したDeyeの発表は、同社の住宅用蓄電システムがJETのシステム認証とECHONET Liteの認証を取得したと述べ、-JP-の付く分割型モデルとバッテリーを挙げています。PromptQuorumはこの発表の中にDeyeのマイクロインバーターを見つけられませんでした。なお、G4マイクロインバーターのEUデータシートは出力を220/230 Vと記載しています。日本の法的な扱いは[日本でバルコニーソーラーは合法?2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status-2027)
+- 地域サイト：Deyeの会社概要ページ（2026年12月23日に読み取った）は、グローバルサイトのほか、中国、ブラジル、オランダ、イタリア、ドイツ、スペイン、フランス、ベトナム、ポーランド、オーストラリア、日本の地域サイトにリンクしています。PromptQuorumはこの一覧に韓国向けサイトを見つけられませんでした。一覧が示すのはサイトであり、どこで何が販売されているかではありません。データシートの周波数範囲には50 Hzと60 Hzが含まれます。韓国については[韓国のバルコニーソーラー2026：政府計画、自治体補助金、未解明の系統ルール](/ja/balcony-solar/balcony-s
+- 保証：SUN-M G4データシート（URL上の日付は2026年11月30日版）は保証10年と記載しています。2023年10月9日版も10年で、「15 Years Warranty (Only Installed in Germany and Austria)」という注記が付いています。Notebookcheck（2023年）は、リレー問題に関連して標準保証が10年から15年に延長されたと報じました。読み取ったG3データシートは10年と記載しています。条件はモデルや国によって異なるため、購入するモデルの条件をご確認ください。
+- Deyeの会社概要ページは、1〜136 kWのストリングインバーター、3〜80 kWの蓄電用インバーター、300 W〜2.2 kWのマイクロインバーターのほか、住宅用オールインワン蓄電、商業・大規模向け蓄電、除湿機を挙げています。マイクロインバーターは複数の製品ラインの1つです。Deyeのマイクロインバーターのページはインバーターを単体製品として掲載しており、PromptQuorumはパネル付きのDeyeブランドのキットを提供するページを読み取っていません。並べて比較するには[バルコニーソーラー用マイクロインバーター比較(2026年): Hoymiles vs. Deye vs. APsyst
+- Deyeの会社概要ページ（2026年12月23日に読み取った）によると、Ningbo Deye Technology Co., Ltd.は中国・寧波の製造企業で、太陽光インバーター、エネルギー貯蔵、家電分野で事業を行っています。ベランダ向け製品には600〜1,000 Wのマイクロインバーターと蓄電があります。PromptQuorumはいずれもテストしていません。
+- Deyeの会社概要ページ（2026年12月23日に読み取った）によると、Deyeは2021年4月から上海証券取引所（銘柄コード605117.SH）に上場しています。EnergyTrendは2026年7月30日に、Deyeが2026年7月28日に香港のH株上場の更新申請を出し、まだ承認が必要だと報じました。PromptQuorumは香港での上場完了の報道を見つけておらず、株主名簿も読み取っていません。
+- Deye自身のページは一致しません。会社紹介文は「Founded in 2000」、「Deye in numbers」の欄は「Founded in 2007 with registered capital of 300 million RMB」、沿革ページは1990年、2003年、2007年のインバーター電子技術の研究開始を挙げています（2026年12月23日に読み取った）。PromptQuorumはどちらかの年に決めていません。
+- Deyeは自社ブランドのベランダソーラーキットを販売していますか？
+- PromptQuorumは2026年12月23日に、[deyeinverter.com](https://www.deyeinverter.com/)と[deye.com](https://deye.com/)の中で、パネル付きのDeyeブランドのキットを提供するページを読み取っていません。マイクロインバーターのページはインバーター単体を掲載しています。販売店や施工業者がDeyeのインバーターを使った独自キットを販売している場合がありますが、PromptQuorumは読み取っていません。
+- ベランダソーラー向けのDeyeのマイクロインバーターはどれですか？
+- Deyeのデータシートは、MPPT 2系統で600・800・1,000 WのSUN-M60/80/100G4-EU-Q0を掲載し、Saur Energyは2026年12月8日にSUN-E110G4-EU-Q0（1,100 W）を報じました。SUN-BK60/80/100SG01シリーズはバッテリー蓄電を加えます。これらはDeyeの数値で、PromptQuorumはテストしていません。
+- 2023年のドイツでのDeyeのリレー問題とは何でしたか？
+- pv magazineドイツは2023年7月17日に、DeyeのSUN600G3にVDE-AR-N 4105が求めるリレーがないと報じました。ドイツ連邦ネットワーク庁は2023年8月30日に、前段リレーによる改修を含むDeyeの発表した対応を十分と考えると述べ、新品のインバーターは改修後にのみ販売できるとしました。この件はG3モデルが対象で、PromptQuorumはG4の適合性については述べません。
+- PromptQuorumは、UL 3700の対象として挙げられたDeyeのマイクロインバーターを、Deyeのページにも業界メディアにも見つけられませんでした（2026年12月23日の検索）。DeyeのG3データシートは、より古い米国規格のUL 1741を記載しています。PromptQuorumは認証機関の一覧を読み取っていません。
+- Deyeのマイクロインバーターはクラウドなしで使えますか？
+- DeyeのG4マニュアルはSOLARMAN経由の監視を説明しています。pysolarmanv5やdeye-inverter-mqttなどのコミュニティツールはポート8899でロガーを読み取りますが、HypferのREADME（2024年8月）は、新しいロガーのファームウェアがModbus TCPアクセスを遮断すると述べています。PromptQuorumはローカル接続の構成をテストしていません。
+- DeyeのSUN-M G4データシート（URL上の日付は2026年11月30日版）は保証10年と記載し、2023年10月9日版には15年はドイツとオーストリアでの設置のみという注記があります。モデルと国ごとの保証条件をご確認ください。
+- Deyeの会社概要ページ（2026年12月23日に読み取った）は日本向けサイトにリンクしていますが、PromptQuorumはその一覧に韓国向けサイトを見つけられませんでした。2026年4月22日のDeyeの発表は、-JP-モデル名の住宅用蓄電システムのJET認証に触れており、SUN-M G4-EUのデータシートは出力220/230 Vと記載しています。
+- https://www.deyeinverter.com/about/
+- Deye：会社概要（企業紹介と「in numbers」）（英語）
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye：SUN-M60/80/100G4-EU-Q0データシート、URL上の日付2026年11月30日版（PDF、英語）
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye：SUN-M60/80/100G4-EU-Q0データシート、URL上の日付2023年10月9日版（PDF、英語）
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye：SUN-M G4設置・取扱説明書、2026年12月1日付ファイル（PDF、英語）
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye：SUN600/800/1000G3データシート、URL上の日付2021年版（PDF、英語）
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye：SUN600/800/1000G3データシート、URL上の日付2023年版（PDF、英語）
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye Japan：マイクロインバーターのカテゴリーページ（日本語）
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend：Deyeの香港申請、2026年7月30日（英語）
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine ドイツ：Deyeのリレー、2023年7月17日（ドイツ語）
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck：Deyeのリレー、2023年7月13日（ドイツ語）
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- 連邦ネットワーク庁：Deyeインバーターに関する通知、2023年8月30日（ドイツ語）
+- https://heise.de/-10220411
+- heise：Deyeのファームウェア更新、2024年12月28日（ドイツ語）
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone：Deye SUN-M80G4のテスト、2025年3月20日（ドイツ語）
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt：Deye SUN-M80G4-EU-Q0、2026年12月（ドイツ語）
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine：DeyeのBKシリーズ発表、2024年11月（英語）
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine：Deyeが新マイクロインバーターシリーズを発表、2024年11月11日（英語）
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News：DeyeのBKシリーズ、2024年11月8日（英語）
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine：Deyeの2.56 kWhハイブリッド蓄電池、2026年5月22日（英語）
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine：Intersolar Europe 2026のDeye、2026年7月2日の発表（英語）
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy：Deye SUN-E110G4-EU-Q0、2026年12月8日（英語）
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine：DeyeのJETとECHONET Lite認証に関する発表、2026年4月22日（英語）
+- https://www.solarmanpv.com/
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub：Hypfer/deye-microinverter-cloud-free（英語）
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub：jmccrohan/pysolarmanv5（英語）
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub：kbialek/deye-inverter-mqtt（英語）
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community：新しいDeyeロガーへの接続（英語）
+- community.home-assistant.io
+- Deye企业概况：阳台光伏微型逆变器、储能与德国继电器事件
+- Deye阳台光伏企业概况：上海上市情况、微型逆变器产品线、2023年德国继电器事件、本地数据访问与质保，资料均读取于2026年12月23日。
+- 希望了解Deye作为企业和制造商、而非比较购买的读者
+- 据Deye自家页面（读取于2026年12月23日），Ningbo Deye Technology自2021年4月起在上海证券交易所上市，生产微型逆变器、混合逆变器和储能产品。本文整理Deye、德国监管机构和行业媒体对其阳台产品、2023年继电器事件以及本地数据访问的说法。PromptQuorum未测试任何Deye产品。
+- **据Deye页面（读取于2026年12月23日），这家宁波制造商自2021年4月起在上海上市，列出600至1,000 W的阳台微型逆变器。德国联邦网络局2023年就继电器事件发布的通告点名了其G3型号。PromptQuorum未测试任何Deye产品。**
+- 据Deye的公司介绍页面（读取于2026年12月23日），Ningbo Deye Technology自2021年4月起在上海证券交易所上市（股票代码605117.SH）；一个页面称成立于2000年，另一个称2007年，各页面给出的国家数量也不同。
+- EnergyTrend于2026年7月30日报道，Deye于2026年1月27日首次申请在香港联交所发行H股，并于2026年7月28日提交更新申请；PromptQuorum未找到关于上市完成的报道。
+- Deye的SUN-M60/80/100G4-EU-Q0数据表（URL标注日期为2026年11月30日的版本）列出600、800、1,000 W交流输出、两路MPP跟踪器、Wi-Fi、IP67和10年质保。PromptQuorum未测试这些数据。
+- 2023年，行业媒体和德国联邦网络局报道称，Deye的G3微型逆变器缺少VDE-AR-N 4105要求的保护继电器；该机构于2023年8月30日表示，认为Deye的调整（包括前置继电器）已足够。
+- Deye的G4手册提到用SOLARMAN网页门户和应用进行监控。Hypfer的README（2024年8月）称，较新的采集器固件会阻止Modbus TCP访问，而社区工具通过8899端口读取该访问。
+- PromptQuorum在2026年12月23日未在Deye页面或行业媒体中找到被列入UL 3700的Deye微型逆变器；Deye的G3数据表列出的是UL 1741。
+- 据Deye的公司介绍页面（读取于2026年12月23日），Ningbo Deye Technology Co., Ltd.是一家制造企业，2021年4月在上海证券交易所上市（股票代码605117.SH），业务涉及光伏逆变器、储能以及除湿机、暖通等家电。Deye的数据表将浙江省宁波市北仑区大碶的Ningbo Deye Inverter Technology Co., Ltd.列为制造商。Deye自家页面之间并不一致：公司简介写“Founded in 2000”，“Deye in numbers”栏写“Founded in 2007 with registered capital of 300 m
+- 据Deye页面（读取于2026年12月23日），Ningbo Deye Technology自2021年4月起在上海证券交易所上市，生产逆变器、储能和家电；其自家页面给出了两个成立年份。
+- Deye生产微型逆变器、混合逆变器和储能；自家页面一处写2000年，另一处写2007年为成立年份。PromptQuorum未测试其产品。
+- 以下日期来自Deye自家页面和发布、德国监管机构、行业媒体和GitHub的README，均读取于2026年12月23日。
+- 1990年和2003年：精密模具制造，随后设立家电子公司（Deye大事记页面）。
+- 2007年：据Deye大事记页面，进入逆变器电子技术研发；“in numbers”栏以2007年为成立年份。
+- 2017年：第一代混合逆变器（Deye“in numbers”）。
+- 2021年4月：在上海证券交易所主板上市（Deye公司介绍页面）。
+- 2023年7月17日：pv magazine德国报道，SUN600G3缺少VDE-AR-N 4105要求的继电器。
+- 2023年8月30日：德国联邦网络局发布关于Deye阳台逆变器的通告。
+- 2024年11月：Deye发布SUN-BK60/80/100SG01储能微型逆变器，pv magazine和ESS News转载。
+- 2024年12月28日：heise报道，采集器自动固件更新使部分系统停止并网输出。
+- 2026年1月27日：首次申请香港H股上市；2026年7月28日：更新申请（EnergyTrend，2026年7月30日）。
+- 2026年5月22日：pv magazine报道2.56 kWh Micro Hybrid ESS；Deye于2026年7月2日的发布又增加了5.12 kWh型号。
+- 2026年12月8日：Saur Energy报道微型逆变器SUN-E110G4-EU-Q0（1,100 W）。
+- Deye的数据表和手册（读取于2026年12月23日）列出以下额定输出。这些是Deye的数据；PromptQuorum未测试。
+- 据SUN-M60/80/100G4-EU-Q0数据表，三款型号的最大效率均为96.5%，欧洲效率96.0%，MPPT效率超过99%，防护等级IP67，重量3 kg，质保10年，设计寿命25年；Deye列出每个支路最多8台、6台和5台。Deye的微型逆变器页面还列出SUN-M130至SUN-M220 G4（Deye称其有四路MPP跟踪器）以及SUN-M30/40/50G4-EU-Q0-I；PromptQuorum未读取它们的额定输出。
+- pv magazine和ESS News转载的Deye 2024年11月发布，将SUN-BK60/80/100SG01描述为“specifically designed for balcony solar scenarios”的储能微型逆变器：基础模块相当于普通微型逆变器，升级模块增加电池储能。pv magazine（2024年11月11日）列出光伏输入1,320、1,760、2,200 W，交流输出600、800、1,000 W。pv magazine于2026年5月22日报道了一款2.56 kWh的Micro Hybrid ESS，采用磷酸铁锂电池，交流输出随型号为800 W至2.5 kW
+- Deye的SUN-M60/80/100G4-EU-Q0数据表（URL标注日期为2026年11月30日的版本）列出这些并网规范：IEC 61727、IEC 62116、CEI 0-21、EN 50549、NRS 097、RD 140、UNE 217002、OVE-Richtlinie R25、G98和VDE-AR-N 4105，以及IEC/EN 62109-1/-2和IEC/EN 61000-6-1/2/3/4。它还列出快速关断和小于100 ms的交流快速放电，“compliant with DIN VDE 0126-95 (<200ms)”。这些是Deye的陈述；PromptQuorum未读取
+- 在美国方面，Deye的SUN600/800/1000G3-US-220/EU-230系列数据表在安全标准中列出UL 1741；URL标注日期为2021年的版本在并网列表中还列出IEEE 1547，2023年版本则没有。UL 3700是美国插电式光伏系统的标准；PromptQuorum在Deye页面和行业媒体中均未找到被列入UL 3700的Deye微型逆变器（2026年12月23日检索）。
+- 并网、登记和认证规则因国家、州和电力公司而异；本文不构成法律或电气方面的建议。请咨询您的电力公司或有资质的电工。
+- pv magazine德国于2023年7月17日报道，Deye的SUN600G3微型逆变器缺少VDE-AR-N 4105要求的机械式耦合开关（继电器）；Notebookcheck（2023年7月13日）称是YouTuber Holger Laudeley展示了这一点。德国联邦网络局的一名发言人对pv magazine表示，没有有效VDE-AR-N 4105认证的设备不得在配电网上运行。两家媒体均报道，Deye提供外置继电器，并称逆变器内部的继电器在高温下寿命较短。
+- 2023年8月30日，德国联邦网络局发布了关于Deye阳台逆变器（SUN-M60G3-EU-Q0、SUN-M80G3-EU-Q0和SUN-M100G3-EU-Q0系列）的通告。该机构表示，认为Deye宣布的调整已足够，只要落实这些改动（包括更正标签、手册、警告和欧盟符合性声明），销售就没有障碍。它称已安装的设备可用Deye提供的套件改装并推荐这样做，而零售中的新逆变器只有改装后才可买卖。
+- heise于2024年12月28日报道，一次采集器自动固件更新（MW3_16U_5408_5.0C-S）使部分Deye系统停止并网输出，尤其是没有外置继电器盒的系统；PromptQuorum读取的heise页面没有Deye的回应。
+- Deye现行的SUN-M G4数据表在并网规范中列出“External relay design”和VDE-AR-N 4105。Smartzone（SUN-M80G4测试，2025年3月20日）写道，第四代将外置保护继电器移入逆变器；Netzwelt（2026年12月）写道，SUN-M80G4-EU-Q0的证书已有，可向经销商索取。PromptQuorum未读取证书或VDE名录，也不就任何Deye型号是否符合VDE-AR-N 4105作出陈述。德国现行规定见[德国Balkonkraftwerk规定：2026年完整指南](/zh/balcony-solar/balkonkraftwerk-ger
+- Deye的SUN-M G4手册（版本1.7，2026年12月1日的文件）称该微型逆变器内置Wi-Fi，并通过SOLARMAN监控。手册列出网页门户[pro.solarmanpv.com](https://pro.solarmanpv.com)和[home.solarmanpv.com](https://home.solarmanpv.com)，以及应用“SOLARMAN Smart”（电站业主）和“SOLARMAN Business”（经销商和安装商）。SOLARMAN网站[solarmanpv.com](https://www.solarmanpv.com/)称IGEN Tech Co., 
+- 社区工具可在本地读取Wi-Fi采集器。pysolarmanv5的README（MIT许可证）称其通过“on port tcp/8899”与Solarman（IGEN-Tech）v5数据采集器通信。Hypfer/deye-microinverter-cloud-free的README列出SUN600G3-EU-230、SUN-M80G3-EU-Q0和SUN-M80G4-EU-Q0，并写道：“Deye has started rolling out firmware updates for the logger that block both ModbusTCP access and preven
+- Home Assistant Community上一个始于2026年3月21日、关于Deye 8K混合逆变器的帖子称，较新的采集器会阻止8899端口；2026年10月9日，一位发帖者写道，Deye客服远程将采集器固件从1.6.2升级到1.7.2，之后可在502端口启用Modbus TCP。这些反馈涉及混合逆变器的采集器，未必适用于微型逆变器的采集器。PromptQuorum在读取的Deye手册和数据表中未发现8899端口的说明，也未测试任何本地访问工具。按品牌的设置方法见[阳台光伏接入Home Assistant本地控制：品牌逐一指南](/zh/balcony-solar/connect-ba
+- Deye的公司介绍页面（读取于2026年12月23日）除全球站点外，还链接了中国、巴西、荷兰、意大利、德国、西班牙、法国、越南、波兰、澳大利亚和日本的地区站点；PromptQuorum在该列表中未找到韩国站点。该列表显示的是站点，而非各地销售什么。SUN-M G4-EU数据表列出220/230 V额定输出以及50 Hz和60 Hz的频率范围。
+- 日本：pv magazine于2026年4月22日刊登的Deye发布称，其户用储能系统获得JET系统认证和ECHONET Lite认证，并列出名称含-JP-的分体式型号及电池；PromptQuorum未在该发布中读取到Deye微型逆变器。法律情况见[日本的阳台光伏合法吗？2027年现状报告与REI路线图](/zh/balcony-solar/balcony-solar-japan-status-2027)。韩国：数据表的频率范围包含韩国电网使用的60 Hz，但其并网规范列表中没有韩国标准；见[韩国阳台光伏2026：政府计划、地方补贴与尚无答案的并网规则](/zh/balcony-solar/b
+- 质保：SUN-M G4数据表（URL标注日期为2026年11月30日的版本）写明质保10年。2023年10月9日版本同样是10年，并加注“15 Years Warranty (Only Installed in Germany and Austria)”；Notebookcheck（2023年）报道，标准质保因继电器事件由10年延长至15年。所读取的G3数据表写明10年。条款因型号和国家而异，请阅读所购型号的条款。
+- Deye的公司介绍页面列出1至136 kW的组串逆变器、3至80 kW的储能逆变器和300 W至2.2 kW的微型逆变器，另有户用一体化储能、工商业和大型储能以及除湿机，因此微型逆变器只是多条产品线之一。Deye的微型逆变器页面将逆变器作为单独产品列出；PromptQuorum未读取到提供带光伏板的Deye品牌套件的页面。并排比较见[2026年阳台光伏微逆变器推荐:Hoymiles vs. Deye vs. APsystems](/zh/balcony-solar/best-balcony-solar-microinverters)。
+- 据Deye的公司介绍页面（读取于2026年12月23日），Ningbo Deye Technology Co., Ltd.是中国宁波的一家制造企业，业务涉及光伏逆变器、储能和家电。其阳台产品包括600至1,000 W的微型逆变器和储能。PromptQuorum均未测试。
+- 据Deye的公司介绍页面（读取于2026年12月23日），Deye自2021年4月起在上海证券交易所上市（股票代码605117.SH）。EnergyTrend于2026年7月30日报道，Deye已于2026年7月28日提交更新的香港H股上市申请，仍需获得批准；PromptQuorum未找到香港上市完成的报道，也未读取股东名单。
+- Deye自家页面并不一致。公司简介写“Founded in 2000”，“Deye in numbers”栏写“Founded in 2007 with registered capital of 300 million RMB”，大事记页面列出1990年、2003年，以及2007年进入逆变器电子技术研发（读取于2026年12月23日）。PromptQuorum不选定某一年。
+- PromptQuorum在2026年12月23日未在[deyeinverter.com](https://www.deyeinverter.com/)或[deye.com](https://deye.com/)上读取到提供带光伏板的Deye品牌套件的页面；微型逆变器页面列出的是单独的逆变器。经销商和安装商可能出售搭配Deye逆变器的自有套件，PromptQuorum未审阅。
+- Deye的数据表列出SUN-M60/80/100G4-EU-Q0，输出600、800、1,000 W，两路MPP跟踪器；Saur Energy于2026年12月8日报道了SUN-E110G4-EU-Q0（1,100 W）。SUN-BK60/80/100SG01系列增加电池储能。这些是Deye的数据；PromptQuorum未测试。
+- pv magazine德国于2023年7月17日报道，Deye的SUN600G3缺少VDE-AR-N 4105要求的继电器。2023年8月30日，德国联邦网络局表示，认为Deye宣布的调整（包括加装前置继电器的改装）已足够，且新逆变器只有改装后才可销售。该事件涉及G3型号；PromptQuorum不就G4的合规性作任何陈述。
+- PromptQuorum在Deye页面和行业媒体中均未找到被列入UL 3700的Deye微型逆变器（2026年12月23日检索）。Deye的G3数据表列出的是较早的美国标准UL 1741。PromptQuorum未读取认证机构的名录。
+- Deye的G4手册介绍了通过SOLARMAN监控。pysolarmanv5和deye-inverter-mqtt等社区工具通过8899端口读取采集器，但Hypfer的README（2024年8月）称较新的采集器固件会阻止Modbus TCP访问。PromptQuorum未测试任何本地访问方案。
+- Deye的SUN-M G4数据表（URL标注日期为2026年11月30日的版本）写明质保10年；2023年10月9日版本加注，15年仅适用于在德国和奥地利安装。请阅读所购型号和所在国家的质保条款。
+- Deye的公司介绍页面（读取于2026年12月23日）链接了日本站点，但PromptQuorum在该列表中未找到韩国站点。Deye 2026年4月22日的发布提到名称含-JP-的户用储能系统获得JET认证；SUN-M G4-EU数据表列出220/230 V输出。
+- https://www.deyeinverter.com/about/
+- Deye：关于我们（公司介绍与“in numbers”）（英文）
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye：SUN-M60/80/100G4-EU-Q0数据表，URL日期为2026年11月30日的版本（PDF，英文）
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye：SUN-M60/80/100G4-EU-Q0数据表，URL日期为2023年10月9日的版本（PDF，英文）
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye：SUN-M G4安装与用户手册，2026年12月1日的文件（PDF，英文）
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye：SUN600/800/1000G3数据表，URL日期为2021年的版本（PDF，英文）
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye：SUN600/800/1000G3数据表，URL日期为2023年的版本（PDF，英文）
+- https://deye.com/ja/product-category/inverter/microinverter/
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend：Deye的香港申请，2026年7月30日（英文）
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine德国：Deye继电器，2023年7月17日（德文）
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck：Deye继电器，2023年7月13日（德文）
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- 联邦网络局：关于Deye逆变器的通告，2023年8月30日（德文）
+- https://heise.de/-10220411
+- heise：Deye固件更新，2024年12月28日（德文）
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone：Deye SUN-M80G4测试，2025年3月20日（德文）
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt：Deye SUN-M80G4-EU-Q0，2026年12月（德文）
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine：Deye BK系列发布，2024年11月（英文）
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine：Deye推出新微型逆变器系列，2024年11月11日（英文）
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News：Deye BK系列，2024年11月8日（英文）
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine：Deye 2.56 kWh混合电池，2026年5月22日（英文）
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine：Intersolar Europe 2026上的Deye，2026年7月2日的发布（英文）
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy：Deye SUN-E110G4-EU-Q0，2026年12月8日（英文）
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine：Deye的JET与ECHONET Lite认证发布，2026年4月22日（英文）
+- https://www.solarmanpv.com/
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub：Hypfer/deye-microinverter-cloud-free（英文）
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub：jmccrohan/pysolarmanv5（英文）
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub：kbialek/deye-inverter-mqtt（英文）
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community：连接新的Deye采集器（英文）
+- community.home-assistant.io
+- Deye: perfil del fabricante de microinversores y almacenamiento
+- Perfil de Deye: microinversores y almacenamiento
+- Perfil de Deye para solar de balcón: cotización en Shanghái, microinversores, relé de 2023 y acceso local; fuentes leídas el 23 de diciembre de 2026.
+- Lectores que investigan Deye como empresa y fabricante, al margen de una decisión de compra
+- Según las propias páginas de Deye (leídas el 23 de diciembre de 2026), Ningbo Deye Technology cotiza en la Bolsa de Shanghái desde abril de 2021 y fabrica microinversores, inversores híbridos y almacenamiento. Este perfil expone lo que Deye, un regulador alemán y la prensa especializada dicen sobre 
+- **Según Deye (páginas leídas el 23 de diciembre de 2026), el fabricante cotiza en Shanghái desde abril de 2021 y lista microinversores de 600 a 1000 W. Un aviso alemán de 2023 sobre un relé citó sus modelos G3. PromptQuorum no ha probado productos de Deye.**
+- Según las páginas de presentación de Deye (leídas el 23 de diciembre de 2026), Ningbo Deye Technology cotiza en la Bolsa de Shanghái (código 605117.SH) desde abril de 2021; una página indica que se fundó en 2000, otra en 2007, y las páginas dan cifras distintas de países.
+- EnergyTrend informó el 30 de julio de 2026 de que Deye presentó su primera solicitud de cotización de acciones H en Hong Kong el 27 de enero de 2026 y una solicitud actualizada el 28 de julio de 2026; PromptQuorum no encontró noticias de una cotización completada.
+- La ficha técnica de Deye del SUN-M60/80/100G4-EU-Q0 (versión con fecha del 30 de noviembre de 2026 en su URL) indica 600, 800 y 1000 W de salida CA, dos seguidores MPP, Wi-Fi, IP67 y 10 años de garantía. PromptQuorum no probó estas cifras.
+- En 2023, la prensa especializada y la Bundesnetzagentur informaron de que los microinversores G3 de Deye carecían del relé de protección que exige la VDE-AR-N 4105; el 30 de agosto de 2023 la agencia dijo considerar suficientes los ajustes de Deye, entre ellos un relé aguas arriba.
+- El manual G4 de Deye menciona los portales web y las apps de SOLARMAN para la monitorización. El README de Hypfer (agosto de 2024) dice que el firmware reciente del logger bloquea el acceso Modbus TCP, que las herramientas de la comunidad leen por el puerto 8899.
+- El 23 de diciembre de 2026 PromptQuorum no encontró en las páginas de Deye ni en la prensa especializada un microinversor de Deye citado bajo UL 3700; las fichas G3 de Deye indican UL 1741.
+- Deye: resumen de la empresa
+- Según la página de presentación de Deye (leída el 23 de diciembre de 2026), Ningbo Deye Technology Co., Ltd. es una empresa de fabricación tecnológica que cotiza en la Bolsa de Shanghái (código 605117.SH) desde abril de 2021 y trabaja en inversores fotovoltaicos, almacenamiento de energía y electrod
+- Según Deye (leído el 23 de diciembre de 2026), Ningbo Deye Technology cotiza en la Bolsa de Shanghái desde abril de 2021 y fabrica inversores, almacenamiento y electrodomésticos; sus propias páginas dan dos años de fundación.
+- Deye fabrica microinversores, inversores híbridos y almacenamiento; sus páginas dicen 2000 en un sitio y 2007 en otro para la fundación. PromptQuorum no probó sus productos.
+- Las fechas siguientes proceden de las páginas y comunicados de Deye, de un regulador alemán, de la prensa especializada y de un README de GitHub, todos leídos el 23 de diciembre de 2026.
+- 1990 y 2003: fabricación de moldes de precisión y, después, una filial de electrodomésticos (página de hitos de Deye).
+- 2007: entrada en la investigación de electrónica de inversores, según la página de hitos de Deye; el bloque «in numbers» da 2007 como año de fundación.
+- 2017: primer inversor híbrido de primera generación (Deye «in numbers»).
+- Abril de 2021: cotización en el mercado principal de la Bolsa de Shanghái (páginas de presentación de Deye).
+- 17 de julio de 2023: pv magazine Alemania informa de que el SUN600G3 carece del relé que exige la VDE-AR-N 4105.
+- 30 de agosto de 2023: aviso de la Bundesnetzagentur sobre los inversores de balcón de Deye.
+- Noviembre de 2024: comunicado de Deye sobre los microinversores con almacenamiento SUN-BK60/80/100SG01, recogido por pv magazine y ESS News.
+- 28 de diciembre de 2024: heise informa de una actualización automática del firmware del logger que detuvo la inyección en algunas instalaciones.
+- 27 de enero de 2026: primera solicitud de cotización de acciones H en Hong Kong; 28 de julio de 2026: solicitud actualizada (EnergyTrend, 30 de julio de 2026).
+- 22 de mayo de 2026: pv magazine informa del Micro Hybrid ESS de 2,56 kWh; un comunicado de Deye del 2 de julio de 2026 añade un modelo de 5,12 kWh.
+- 8 de diciembre de 2026: Saur Energy informa del microinversor SUN-E110G4-EU-Q0 (1100 W).
+- Microinversores de balcón de Deye y potencias nominales
+- Las fichas técnicas y los manuales de Deye (leídos el 23 de diciembre de 2026) indican las potencias nominales siguientes. Son cifras de Deye; PromptQuorum no las probó.
+- Según la ficha del SUN-M60/80/100G4-EU-Q0, los tres modelos tienen una eficiencia máxima del 96,5 %, eficiencia europea del 96,0 %, eficiencia MPPT superior al 99 %, IP67, un peso de 3 kg y 10 años de garantía con una vida útil de diseño de 25 años; Deye indica hasta 8, 6 y 5 unidades por ramal. La 
+- Ficha de Deye, nov. de 2026
+- Fichas de Deye, 2021 y 2023
+- SUN-BK60/80/100SG01 (almacén.)
+- pv magazine, 11 nov. 2024
+- Productos de almacenamiento de Deye para uso en balcón
+- El comunicado de Deye de noviembre de 2024, recogido por pv magazine y ESS News, describe el SUN-BK60/80/100SG01 como microinversor con almacenamiento «specifically designed for balcony solar scenarios»: un módulo base funciona como microinversor normal y un módulo de ampliación añade almacenamiento
+- Normas y estado de certificación: lo que se leyó
+- La ficha técnica del SUN-M60/80/100G4-EU-Q0 de Deye (versión con fecha del 30 de noviembre de 2026 en su URL) enumera estas normas de red: IEC 61727, IEC 62116, CEI 0-21, EN 50549, NRS 097, RD 140, UNE 217002, OVE-Richtlinie R25, G98 y VDE-AR-N 4105, además de IEC/EN 62109-1/-2 e IEC/EN 61000-6-1/2/
+- Para Estados Unidos, la ficha de la familia SUN600/800/1000G3-US-220/EU-230 de Deye cita UL 1741 entre sus normas de seguridad; la versión con fecha de 2021 en su URL nombra además IEEE 1547 en su lista de red, y la de 2023 no. UL 3700 es la norma para sistemas fotovoltaicos enchufables en Estados U
+- Las normas de conexión a la red, registro y certificación varían según el país, el estado y la compañía eléctrica; este perfil no es asesoramiento legal ni eléctrico. Consulta con tu compañía eléctrica o con un electricista cualificado.
+- Alemania: el caso del relé de protección de 2023
+- pv magazine Alemania informó el 17 de julio de 2023 de que los microinversores SUN600G3 de Deye carecían del interruptor de acoplamiento mecánico (relé) que exige la VDE-AR-N 4105; Notebookcheck (13 de julio de 2023) nombra al youtuber Holger Laudeley como quien lo mostró. Un portavoz de la Bundesne
+- El 30 de agosto de 2023 la Bundesnetzagentur publicó un aviso sobre los inversores de balcón de Deye (series SUN-M60G3-EU-Q0, SUN-M80G3-EU-Q0 y SUN-M100G3-EU-Q0). Dice considerar suficientes los ajustes que Deye anunció y que no hay obstáculo para vender los inversores si se realizan esos cambios, e
+- heise informó el 28 de diciembre de 2024 de que una actualización automática del firmware del logger (MW3_16U_5408_5.0C-S) detuvo la inyección en algunos sistemas de Deye, sobre todo en los que carecían de caja de relé externa; la página de heise que PromptQuorum leyó no contiene una declaración de 
+- La ficha técnica actual de los SUN-M G4 de Deye menciona un «External relay design» y la VDE-AR-N 4105 entre sus normas de red. Smartzone (prueba del SUN-M80G4, 20 de marzo de 2025) escribe que con la cuarta generación el relé de protección externo pasa al inversor, y Netzwelt (diciembre de 2026) es
+- Apps, nube y datos locales
+- El manual de los SUN-M G4 de Deye (versión 1.7, archivo del 1 de diciembre de 2026) dice que el microinversor tiene Wi-Fi integrado y se monitoriza mediante SOLARMAN. Cita los portales web [pro.solarmanpv.com](https://pro.solarmanpv.com) y [home.solarmanpv.com](https://home.solarmanpv.com) y las app
+- Herramientas de la comunidad leen el logger Wi-Fi en local. El README de pysolarmanv5 (licencia MIT) dice que habla con los registradores Solarman (IGEN-Tech) v5 «on port tcp/8899». El README de Hypfer/deye-microinverter-cloud-free lista los SUN600G3-EU-230, SUN-M80G3-EU-Q0 y SUN-M80G4-EU-Q0 y dice:
+- Un hilo de la Home Assistant Community iniciado el 21 de marzo de 2026 sobre un inversor híbrido Deye 8K dice que el logger reciente bloquea el puerto 8899; el 9 de octubre de 2026 un participante escribió que el soporte de Deye actualizó el logger de forma remota del firmware 1.6.2 al 1.7.2, tras l
+- Regiones, mercados y garantía
+- La página de presentación de Deye (leída el 23 de diciembre de 2026) enlaza, además del sitio global, sitios regionales de China, Brasil, Países Bajos, Italia, Alemania, España, Francia, Vietnam, Polonia, Australia y Japón; PromptQuorum no encontró un sitio de Corea del Sur en esa lista. La lista mu
+- Japón: un comunicado de Deye publicado por pv magazine el 22 de abril de 2026 dice que el sistema de almacenamiento residencial de Deye recibió la certificación de sistema JET y la certificación ECHONET Lite, y nombra modelos split con -JP- en el nombre y batería; PromptQuorum no leyó ningún microin
+- Garantía: la ficha de los SUN-M G4 con fecha del 30 de noviembre de 2026 en su URL indica 10 años de garantía. La versión del 9 de octubre de 2023 también indica 10 años y añade la nota «15 Years Warranty (Only Installed in Germany and Austria)»; Notebookcheck (2023) informó de que la garantía están
+- Dónde encaja Deye en la cadena de la energía solar de balcón
+- La página de presentación de Deye lista inversores string de 1 a 136 kW, inversores de almacenamiento de 3 a 80 kW y microinversores de 300 W a 2,2 kW, además de almacenamiento residencial todo en uno, almacenamiento comercial y a gran escala y deshumidificadores, así que los microinversores son una
+- Según la página de presentación de Deye (leída el 23 de diciembre de 2026), Ningbo Deye Technology Co., Ltd. es una empresa de fabricación tecnológica de Ningbo, China, que trabaja en inversores fotovoltaicos, almacenamiento de energía y electrodomésticos. Sus productos para balcón incluyen microinv
+- Según la página de presentación de Deye (leída el 23 de diciembre de 2026), Deye cotiza en la Bolsa de Shanghái (código 605117.SH) desde abril de 2021. EnergyTrend informó el 30 de julio de 2026 de que Deye presentó el 28 de julio de 2026 una solicitud actualizada de cotización de acciones H en Hong
+- Las páginas de Deye no coinciden. Su texto de presentación dice «Founded in 2000», su bloque «Deye in numbers» dice «Founded in 2007 with registered capital of 300 million RMB», y su página de hitos cita 1990, 2003 y, para 2007, la entrada en la investigación de electrónica de inversores (leídas el 
+- ¿Vende Deye su propio kit solar de balcón?
+- El 23 de diciembre de 2026 PromptQuorum no leyó en [deyeinverter.com](https://www.deyeinverter.com/) ni en [deye.com](https://deye.com/) una página que ofrezca un kit de marca Deye con paneles; las páginas de microinversores listan inversores sueltos. Tiendas e instaladores pueden vender sus propios
+- ¿Qué microinversores de Deye están pensados para la energía solar de balcón?
+- La ficha de Deye lista el SUN-M60/80/100G4-EU-Q0 con 600, 800 y 1000 W y dos seguidores MPP, y Saur Energy informó del SUN-E110G4-EU-Q0 (1100 W) el 8 de diciembre de 2026. La serie SUN-BK60/80/100SG01 añade almacenamiento en batería. Son cifras de Deye; PromptQuorum no las probó.
+- ¿Qué fue el caso del relé de Deye en Alemania en 2023?
+- pv magazine Alemania informó el 17 de julio de 2023 de que el SUN600G3 de Deye carecía de un relé exigido por la VDE-AR-N 4105. El 30 de agosto de 2023 la Bundesnetzagentur dijo considerar suficientes los ajustes anunciados por Deye, entre ellos una adaptación con relé aguas arriba, y que los invers
+- ¿Tiene Deye certificación UL 3700?
+- PromptQuorum no encontró una página de Deye ni una noticia de prensa que cite un microinversor de Deye bajo UL 3700 (búsquedas del 23 de diciembre de 2026). Las fichas G3 de Deye indican UL 1741, una norma estadounidense más antigua. PromptQuorum no leyó listados de certificadores.
+- ¿Pueden funcionar los microinversores de Deye sin la nube?
+- El manual G4 de Deye describe la monitorización mediante SOLARMAN. Herramientas de la comunidad como pysolarmanv5 y deye-inverter-mqtt leen el logger por el puerto 8899, pero el README de Hypfer (agosto de 2024) dice que el firmware reciente del logger bloquea el acceso Modbus TCP. PromptQuorum no p
+- ¿Qué garantía ofrece Deye?
+- La ficha de los SUN-M G4 de Deye con fecha del 30 de noviembre de 2026 en su URL indica 10 años de garantía; una versión del 9 de octubre de 2023 añade una nota según la cual los 15 años solo valen para instalaciones en Alemania y Austria. Lee las condiciones de garantía del modelo y del país.
+- ¿Tiene Deye sitios para Japón o Corea del Sur?
+- La página de presentación de Deye (leída el 23 de diciembre de 2026) enlaza un sitio de Japón, pero PromptQuorum no encontró un sitio de Corea del Sur en su lista. Un comunicado de Deye del 22 de abril de 2026 nombra la certificación JET de un sistema de almacenamiento residencial con nombres de mod
+- https://www.deyeinverter.com/about/
+- Deye: acerca de la empresa (texto corporativo y «in numbers») (inglés)
+- Deye: About Deye, hitos (inglés)
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye: ficha técnica SUN-M60/80/100G4-EU-Q0, versión del 30 de noviembre de 2026 (PDF, inglés)
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye: ficha técnica SUN-M60/80/100G4-EU-Q0, versión del 9 de octubre de 2023 (PDF, inglés)
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye: manual de instalación y de usuario SUN-M G4, archivo del 1 de diciembre de 2026 (PDF, inglés)
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye: ficha técnica SUN600/800/1000G3, versión de 2021 (PDF, inglés)
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye: ficha técnica SUN600/800/1000G3, versión de 2023 (PDF, inglés)
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye Japón: página de categoría de microinversores (japonés)
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend: solicitud de Deye en Hong Kong, 30 de julio de 2026 (inglés)
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine Alemania: relé de Deye, 17 de julio de 2023 (alemán)
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck: relé de Deye, 13 de julio de 2023 (alemán)
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- Bundesnetzagentur: comunicado sobre los inversores de Deye, 30 de agosto de 2023 (alemán)
+- https://heise.de/-10220411
+- heise: actualización de firmware de Deye, 28 de diciembre de 2024 (alemán)
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone: prueba del Deye SUN-M80G4, 20 de marzo de 2025 (alemán)
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt: Deye SUN-M80G4-EU-Q0, diciembre de 2026 (alemán)
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine: comunicado sobre la serie Deye BK, noviembre de 2024 (inglés)
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine: Deye presenta una nueva serie de microinversores, 11 de noviembre de 2024 (inglés)
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News: serie Deye BK, 8 de noviembre de 2024 (inglés)
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine: batería híbrida Deye de 2,56 kWh, 22 de mayo de 2026 (inglés)
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine: Deye en Intersolar Europe 2026, comunicado del 2 de julio de 2026 (inglés)
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy: Deye SUN-E110G4-EU-Q0, 8 de diciembre de 2026 (inglés)
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine: comunicado de Deye sobre JET y ECHONET Lite, 22 de abril de 2026 (inglés)
+- https://www.solarmanpv.com/
+- SOLARMAN: página de inicio (inglés)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub: Hypfer/deye-microinverter-cloud-free (inglés)
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub: jmccrohan/pysolarmanv5 (inglés)
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub: kbialek/deye-inverter-mqtt (inglés)
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community: conexión al nuevo logger de Deye (inglés)
+- community.home-assistant.io
+- Deye: perfil do fabricante de microinversores e armazenamento
+- Perfil da Deye: microinversores e armazenamento solar
+- Perfil da Deye para solar de varanda: listagem em Xangai, microinversores, o caso do relé de 2023 e acesso local; fontes lidas em 23 de dezembro de 2026.
+- Leitores que pesquisam a Deye como empresa e fabricante, independentemente de uma decisão de compra
+- Segundo as próprias páginas da Deye (lidas em 23 de dezembro de 2026), a Ningbo Deye Technology está listada na Bolsa de Xangai desde abril de 2021 e fabrica microinversores, inversores híbridos e armazenamento. Este perfil mostra o que a Deye, um órgão regulador alemão e a imprensa especializada di
+- **Segundo a Deye (páginas lidas em 23 de dezembro de 2026), a fabricante, listada em Xangai desde abril de 2021, oferece microinversores de 600 a 1.000 W. Um aviso alemão de 2023 sobre um relé citou seus modelos G3. A PromptQuorum não testou nenhum produto Deye.**
+- Segundo as páginas institucionais da Deye (lidas em 23 de dezembro de 2026), a Ningbo Deye Technology está listada na Bolsa de Xangai (código 605117.SH) desde abril de 2021; uma página indica fundação em 2000, outra em 2007, e as páginas dão números diferentes de países.
+- A EnergyTrend informou em 30 de julho de 2026 que a Deye apresentou em 27 de janeiro de 2026 o primeiro pedido de listagem de ações H em Hong Kong e um pedido atualizado em 28 de julho de 2026; a PromptQuorum não encontrou notícia de listagem concluída.
+- A ficha técnica da Deye do SUN-M60/80/100G4-EU-Q0 (versão datada de 30 de novembro de 2026 na URL) indica saída CA de 600, 800 e 1.000 W, dois rastreadores MPP, Wi-Fi, IP67 e 10 anos de garantia. A PromptQuorum não testou esses valores.
+- Em 2023, a imprensa especializada e a Bundesnetzagentur informaram que os microinversores G3 da Deye não tinham o relé de proteção exigido pela VDE-AR-N 4105; em 30 de agosto de 2023, a agência disse considerar suficientes os ajustes da Deye, entre eles um relé a montante.
+- O manual G4 da Deye cita os portais web e os aplicativos da SOLARMAN para monitoramento. O README do Hypfer (agosto de 2024) diz que o firmware mais recente do logger bloqueia o acesso Modbus TCP, que ferramentas da comunidade leem pela porta 8899.
+- Em 23 de dezembro de 2026, a PromptQuorum não encontrou, nas páginas da Deye nem na imprensa especializada, um microinversor da Deye citado sob a UL 3700; as fichas G3 da Deye indicam UL 1741.
+- Segundo a página institucional da Deye (lida em 23 de dezembro de 2026), a Ningbo Deye Technology Co., Ltd. é uma empresa de manufatura tecnológica listada na Bolsa de Xangai (código 605117.SH) desde abril de 2021, que atua em inversores fotovoltaicos, armazenamento de energia e eletrodomésticos com
+- Segundo a Deye (lido em 23 de dezembro de 2026), a Ningbo Deye Technology está listada na Bolsa de Xangai desde abril de 2021 e fabrica inversores, armazenamento e eletrodomésticos; suas páginas dão dois anos de fundação.
+- A Deye fabrica microinversores, inversores híbridos e armazenamento; suas páginas dizem 2000 em um lugar e 2007 em outro para a fundação. A PromptQuorum não testou seus produtos.
+- As datas abaixo vêm das páginas e dos comunicados da Deye, de um órgão regulador alemão, da imprensa especializada e de um README do GitHub, todos lidos em 23 de dezembro de 2026.
+- 1990 e 2003: fabricação de moldes de precisão e, depois, uma subsidiária de eletrodomésticos (página de marcos da Deye).
+- 2007: entrada em pesquisa de eletrônica de inversores, segundo a página de marcos da Deye; o bloco «in numbers» indica 2007 como ano de fundação.
+- 2017: primeiro inversor híbrido de primeira geração (Deye «in numbers»).
+- Abril de 2021: listagem no mercado principal da Bolsa de Xangai (páginas institucionais da Deye).
+- 17 de julho de 2023: a pv magazine Alemanha informa que o SUN600G3 não tem o relé exigido pela VDE-AR-N 4105.
+- 30 de agosto de 2023: aviso da Bundesnetzagentur sobre os inversores de varanda da Deye.
+- Novembro de 2024: comunicado da Deye sobre os microinversores com armazenamento SUN-BK60/80/100SG01, publicado pela pv magazine e pela ESS News.
+- 28 de dezembro de 2024: a heise informa sobre uma atualização automática do firmware do logger que interrompeu a injeção em alguns sistemas.
+- 27 de janeiro de 2026: primeiro pedido de listagem de ações H em Hong Kong; 28 de julho de 2026: pedido atualizado (EnergyTrend, 30 de julho de 2026).
+- 22 de maio de 2026: a pv magazine informa sobre o Micro Hybrid ESS de 2,56 kWh; um comunicado da Deye de 2 de julho de 2026 acrescenta um modelo de 5,12 kWh.
+- 8 de dezembro de 2026: a Saur Energy informa sobre o microinversor SUN-E110G4-EU-Q0 (1.100 W).
+- Microinversores de varanda da Deye e potências nominais
+- As fichas técnicas e os manuais da Deye (lidos em 23 de dezembro de 2026) indicam as potências nominais abaixo. São valores da Deye; a PromptQuorum não os testou.
+- Segundo a ficha do SUN-M60/80/100G4-EU-Q0, os três modelos têm eficiência máxima de 96,5%, eficiência europeia de 96,0%, eficiência MPPT acima de 99%, IP67, peso de 3 kg e 10 anos de garantia com vida útil de projeto de 25 anos; a Deye indica até 8, 6 e 5 unidades por ramal. A página de microinverso
+- Fichas da Deye, 2021 e 2023
+- SUN-BK60/80/100SG01 (armazen.)
+- pv magazine, 11 nov. 2024
+- Produtos de armazenamento da Deye para uso em varanda
+- O comunicado da Deye de novembro de 2024, publicado pela pv magazine e pela ESS News, descreve o SUN-BK60/80/100SG01 como microinversor com armazenamento «specifically designed for balcony solar scenarios»: um módulo base funciona como microinversor comum e um módulo de expansão acrescenta armazenam
+- Normas e status de certificação: o que foi lido
+- A ficha técnica do SUN-M60/80/100G4-EU-Q0 da Deye (versão datada de 30 de novembro de 2026 na URL) lista estas normas de rede: IEC 61727, IEC 62116, CEI 0-21, EN 50549, NRS 097, RD 140, UNE 217002, OVE-Richtlinie R25, G98 e VDE-AR-N 4105, além de IEC/EN 62109-1/-2 e IEC/EN 61000-6-1/2/3/4. Também me
+- Para os Estados Unidos, a ficha da família SUN600/800/1000G3-US-220/EU-230 da Deye cita a UL 1741 entre as normas de segurança; a versão datada de 2021 na URL também nomeia a IEEE 1547 na lista de rede, e a de 2023 não. A UL 3700 é a norma para sistemas fotovoltaicos plug-in nos Estados Unidos; a Pr
+- As regras de conexão à rede, registro e certificação variam conforme o país, o estado e a distribuidora de energia; este perfil não é aconselhamento jurídico nem elétrico. Consulte sua distribuidora ou um eletricista qualificado.
+- Alemanha: o caso do relé de proteção de 2023
+- A pv magazine Alemanha informou em 17 de julho de 2023 que os microinversores SUN600G3 da Deye não tinham a chave de acoplamento mecânica (relé) exigida pela VDE-AR-N 4105; o Notebookcheck (13 de julho de 2023) cita o youtuber Holger Laudeley como quem mostrou isso. Um porta-voz da Bundesnetzagentur
+- Em 30 de agosto de 2023, a Bundesnetzagentur publicou um aviso sobre os inversores de varanda da Deye (séries SUN-M60G3-EU-Q0, SUN-M80G3-EU-Q0 e SUN-M100G3-EU-Q0). Ela diz considerar suficientes os ajustes anunciados pela Deye e que não há obstáculo à venda dos inversores se essas mudanças forem fei
+- A heise informou em 28 de dezembro de 2024 que uma atualização automática do firmware do logger (MW3_16U_5408_5.0C-S) interrompeu a injeção em alguns sistemas da Deye, especialmente nos sem caixa de relé externa; a página da heise lida pela PromptQuorum não traz declaração da Deye.
+- A ficha técnica atual dos SUN-M G4 da Deye menciona um «External relay design» e a VDE-AR-N 4105 entre as normas de rede. A Smartzone (teste do SUN-M80G4, 20 de março de 2025) escreve que, com a quarta geração, o relé de proteção externo passa para dentro do inversor, e a Netzwelt (dezembro de 2026)
+- Aplicativos, nuvem e dados locais
+- O manual dos SUN-M G4 da Deye (versão 1.7, arquivo de 1º de dezembro de 2026) diz que o microinversor tem Wi-Fi integrado e é monitorado pela SOLARMAN. Ele cita os portais web [pro.solarmanpv.com](https://pro.solarmanpv.com) e [home.solarmanpv.com](https://home.solarmanpv.com) e os aplicativos «SOLA
+- Ferramentas da comunidade leem o logger Wi-Fi localmente. O README do pysolarmanv5 (licença MIT) diz que ele se comunica com os registradores Solarman (IGEN-Tech) v5 «on port tcp/8899». O README do Hypfer/deye-microinverter-cloud-free lista os SUN600G3-EU-230, SUN-M80G3-EU-Q0 e SUN-M80G4-EU-Q0 e diz
+- Um tópico da Home Assistant Community iniciado em 21 de março de 2026 sobre um inversor híbrido Deye 8K diz que o logger mais novo bloqueia a porta 8899; em 9 de outubro de 2026, um participante escreveu que o suporte da Deye atualizou o logger remotamente do firmware 1.6.2 para o 1.7.2, depois do q
+- Regiões, mercados e garantia
+- A página institucional da Deye (lida em 23 de dezembro de 2026) aponta, além do site global, sites regionais para China, Brasil, Países Baixos, Itália, Alemanha, Espanha, França, Vietnã, Polônia, Austrália e Japão; a PromptQuorum não encontrou site da Coreia do Sul nessa lista. A lista mostra sites,
+- Japão: um comunicado da Deye publicado pela pv magazine em 22 de abril de 2026 diz que o sistema de armazenamento residencial da Deye recebeu a certificação de sistema JET e a certificação ECHONET Lite, e cita modelos split com -JP- no nome e bateria; a PromptQuorum não leu nenhum microinversor da D
+- Garantia: a ficha dos SUN-M G4 datada de 30 de novembro de 2026 na URL indica 10 anos de garantia. A versão de 9 de outubro de 2023 também indica 10 anos e acrescenta a nota «15 Years Warranty (Only Installed in Germany and Austria)»; o Notebookcheck (2023) informou que a garantia padrão passou de 1
+- Onde a Deye se encaixa na cadeia da energia solar de varanda
+- A página institucional da Deye lista inversores string de 1 a 136 kW, inversores de armazenamento de 3 a 80 kW e microinversores de 300 W a 2,2 kW, além de armazenamento residencial tudo em um, armazenamento comercial e de grande porte e desumidificadores; os microinversores são, portanto, uma de vá
+- Segundo a página institucional da Deye (lida em 23 de dezembro de 2026), a Ningbo Deye Technology Co., Ltd. é uma empresa de manufatura tecnológica de Ningbo, na China, que atua em inversores fotovoltaicos, armazenamento de energia e eletrodomésticos. Seus produtos para varanda incluem microinversor
+- A Deye é uma empresa de capital aberto?
+- Segundo a página institucional da Deye (lida em 23 de dezembro de 2026), a Deye está listada na Bolsa de Xangai (código 605117.SH) desde abril de 2021. A EnergyTrend informou em 30 de julho de 2026 que a Deye apresentou em 28 de julho de 2026 um pedido atualizado de listagem de ações H em Hong Kong 
+- Quando a Deye foi fundada?
+- As páginas da Deye não coincidem. O texto institucional diz «Founded in 2000», o bloco «Deye in numbers» diz «Founded in 2007 with registered capital of 300 million RMB», e a página de marcos cita 1990, 2003 e, para 2007, a entrada em pesquisa de eletrônica de inversores (lidas em 23 de dezembro de 
+- A Deye vende um kit solar de varanda próprio?
+- Em 23 de dezembro de 2026, a PromptQuorum não leu em [deyeinverter.com](https://www.deyeinverter.com/) nem em [deye.com](https://deye.com/) página que ofereça um kit da marca Deye com painéis; as páginas de microinversores listam inversores avulsos. Lojistas e instaladores podem vender kits próprios
+- Quais microinversores da Deye são feitos para energia solar de varanda?
+- A ficha da Deye lista o SUN-M60/80/100G4-EU-Q0 com 600, 800 e 1.000 W e dois rastreadores MPP, e a Saur Energy informou sobre o SUN-E110G4-EU-Q0 (1.100 W) em 8 de dezembro de 2026. A série SUN-BK60/80/100SG01 acrescenta armazenamento em bateria. São valores da Deye; a PromptQuorum não os testou.
+- O que foi o caso do relé da Deye na Alemanha em 2023?
+- A pv magazine Alemanha informou em 17 de julho de 2023 que o SUN600G3 da Deye não tinha um relé exigido pela VDE-AR-N 4105. Em 30 de agosto de 2023, a Bundesnetzagentur disse considerar suficientes os ajustes anunciados pela Deye, entre eles uma adaptação com relé a montante, e que os inversores nov
+- A PromptQuorum não encontrou página da Deye nem reportagem que cite um microinversor da Deye sob a UL 3700 (buscas de 23 de dezembro de 2026). As fichas G3 da Deye indicam UL 1741, uma norma americana mais antiga. A PromptQuorum não leu listas de certificadores.
+- Os microinversores da Deye funcionam sem a nuvem?
+- O manual G4 da Deye descreve o monitoramento pela SOLARMAN. Ferramentas da comunidade como pysolarmanv5 e deye-inverter-mqtt leem o logger pela porta 8899, mas o README do Hypfer (agosto de 2024) diz que o firmware mais recente do logger bloqueia o acesso Modbus TCP. A PromptQuorum não testou nenhum
+- Qual garantia a Deye oferece?
+- A ficha dos SUN-M G4 da Deye datada de 30 de novembro de 2026 na URL indica 10 anos de garantia; uma versão de 9 de outubro de 2023 acrescenta uma nota de que os 15 anos valem só para instalações na Alemanha e na Áustria. Leia as condições de garantia do modelo e do país.
+- A Deye tem sites para o Japão ou a Coreia do Sul?
+- A página institucional da Deye (lida em 23 de dezembro de 2026) aponta um site do Japão, mas a PromptQuorum não encontrou site da Coreia do Sul na lista. Um comunicado da Deye de 22 de abril de 2026 cita a certificação JET de um sistema de armazenamento residencial com nomes de modelo -JP-; a ficha 
+- https://www.deyeinverter.com/about/
+- Deye: sobre a empresa (texto institucional e «in numbers») (inglês)
+- Deye: About Deye, marcos (inglês)
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye: ficha técnica SUN-M60/80/100G4-EU-Q0, versão de 30 de novembro de 2026 (PDF, inglês)
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye: ficha técnica SUN-M60/80/100G4-EU-Q0, versão de 9 de outubro de 2023 (PDF, inglês)
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye: manual de instalação e do usuário SUN-M G4, arquivo de 1º de dezembro de 2026 (PDF, inglês)
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye: ficha técnica SUN600/800/1000G3, versão de 2021 (PDF, inglês)
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye: ficha técnica SUN600/800/1000G3, versão de 2023 (PDF, inglês)
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye Japão: página de categoria de microinversores (japonês)
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend: pedido da Deye em Hong Kong, 30 de julho de 2026 (inglês)
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine Alemanha: relé da Deye, 17 de julho de 2023 (alemão)
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck: relé da Deye, 13 de julho de 2023 (alemão)
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- Bundesnetzagentur: comunicado sobre os inversores da Deye, 30 de agosto de 2023 (alemão)
+- https://heise.de/-10220411
+- heise: atualização de firmware da Deye, 28 de dezembro de 2024 (alemão)
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone: teste do Deye SUN-M80G4, 20 de março de 2025 (alemão)
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt: Deye SUN-M80G4-EU-Q0, dezembro de 2026 (alemão)
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine: comunicado sobre a série Deye BK, novembro de 2024 (inglês)
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine: Deye apresenta nova série de microinversores, 11 de novembro de 2024 (inglês)
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News: série Deye BK, 8 de novembro de 2024 (inglês)
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine: bateria híbrida Deye de 2,56 kWh, 22 de maio de 2026 (inglês)
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine: Deye na Intersolar Europe 2026, comunicado de 2 de julho de 2026 (inglês)
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy: Deye SUN-E110G4-EU-Q0, 8 de dezembro de 2026 (inglês)
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine: comunicado da Deye sobre JET e ECHONET Lite, 22 de abril de 2026 (inglês)
+- https://www.solarmanpv.com/
+- SOLARMAN: página inicial (inglês)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub: Hypfer/deye-microinverter-cloud-free (inglês)
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub: jmccrohan/pysolarmanv5 (inglês)
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub: kbialek/deye-inverter-mqtt (inglês)
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community: conexão ao novo logger da Deye (inglês)
+- community.home-assistant.io
+- Deye: نبذة عن الشركة والمحولات الدقيقة والتخزين
+- نبذة عن Deye: محولات دقيقة وتخزين للشرفات
+- نبذة عن Deye للطاقة الشمسية على الشرفات: الإدراج في شنغهاي والمحولات الدقيقة وقضية المرحّل عام 2023 والوصول المحلي، بمصادر قُرئت في 23 ديسمبر 2026.
+- قراء يبحثون عن Deye كشركة ومصنّع، بعيدًا عن مقارنات الشراء
+- بحسب صفحات Deye نفسها (قُرئ في 23 ديسمبر 2026)، أُدرجت Ningbo Deye Technology في بورصة شنغهاي منذ أبريل 2021 وتصنّع محولات دقيقة ومحولات هجينة وأنظمة تخزين. تعرض هذه النبذة ما تقوله Deye وجهة تنظيمية ألمانية والصحافة المتخصصة عن منتجاتها للشرفات وقضية المرحّل عام 2023 والوصول المحلي إلى البيانات. لم
+- **بحسب Deye (صفحات قُرئت في 23 ديسمبر 2026)، الشركة المصنّعة ومقرها نينغبو مدرجة في شنغهاي منذ أبريل 2021 وتعرض محولات دقيقة للشرفات بقدرة 600 إلى 1,000 واط. وذكر إشعار لـ Bundesnetzagentur عام 2023 عن قضية مرحّل طرازاتها G3. لم تختبر PromptQuorum أي منتج من Deye.**
+- بحسب صفحات التعريف بشركة Deye (قُرئ في 23 ديسمبر 2026)، أُدرجت Ningbo Deye Technology في بورصة شنغهاي (رمز السهم 605117.SH) منذ أبريل 2021؛ وتذكر إحدى الصفحات أنها تأسست عام 2000 وأخرى عام 2007، وتعطي الصفحات أعدادًا مختلفة من الدول.
+- أفادت EnergyTrend في 30 يوليو 2026 بأن Deye قدّمت طلبها الأول لإدراج أسهم H في هونغ كونغ في 27 يناير 2026 وطلبًا محدّثًا في 28 يوليو 2026؛ ولم تجد PromptQuorum تقريرًا عن إدراج مكتمل.
+- تذكر ورقة بيانات Deye للطراز SUN-M60/80/100G4-EU-Q0 (نسخة مؤرخة في 30 نوفمبر 2026 بحسب الرابط) خرج تيار متردد بقدرة 600 و800 و1,000 واط ومتتبعَي MPP وWi-Fi وحماية IP67 وضمانًا لمدة 10 سنوات. لم تختبر PromptQuorum هذه القيم.
+- في عام 2023 أفادت الصحافة المتخصصة وBundesnetzagentur بأن المحولات الدقيقة G3 من Deye تفتقر إلى مرحّل الحماية الذي تشترطه VDE-AR-N 4105؛ وفي 30 أغسطس 2023 قالت الجهة إنها ترى تعديلات Deye، ومنها مرحّل سابق للمحول، كافية.
+- يذكر دليل G4 من Deye بوابات الويب وتطبيقات SOLARMAN للمراقبة. ويقول ملف README لدى Hypfer (أغسطس 2024) إن البرنامج الثابت الأحدث للمسجّل يمنع الوصول عبر Modbus TCP الذي تقرؤه أدوات المجتمع على المنفذ 8899.
+- لم تجد PromptQuorum في 23 ديسمبر 2026 في صفحات Deye أو الصحافة المتخصصة محولًا دقيقًا من Deye مذكورًا ضمن UL 3700؛ وتذكر أوراق بيانات G3 لدى Deye الشهادة UL 1741.
+- بحسب صفحة التعريف بشركة Deye (قُرئ في 23 ديسمبر 2026)، فإن Ningbo Deye Technology Co., Ltd. شركة تصنيع تقني أُدرجت في بورصة شنغهاي (رمز السهم 605117.SH) في أبريل 2021 وتعمل في محولات الطاقة الشمسية وتخزين الطاقة والأجهزة المنزلية مثل مزيلات الرطوبة وأجهزة التكييف. وتذكر أوراق بيانات Deye الشركة Ning
+- بحسب Deye (قُرئ في 23 ديسمبر 2026)، أُدرجت Ningbo Deye Technology في بورصة شنغهاي منذ أبريل 2021 وتصنّع محولات وأنظمة تخزين وأجهزة منزلية؛ وتذكر صفحاتها سنتي تأسيس مختلفتين.
+- تصنّع Deye محولات دقيقة ومحولات هجينة وأنظمة تخزين؛ وتقول صفحاتها 2000 في موضع و2007 في آخر عن التأسيس. لم تختبر PromptQuorum منتجاتها.
+- التواريخ أدناه من صفحات Deye وبياناتها ومن جهة تنظيمية ألمانية والصحافة المتخصصة وملف README على GitHub، وكلها قُرئت في 23 ديسمبر 2026.
+- 1990 و2003: صناعة القوالب الدقيقة ثم شركة تابعة للأجهزة المنزلية (صفحة المحطات الرئيسية لدى Deye).
+- 2007: دخول البحث والتطوير في إلكترونيات المحولات بحسب صفحة المحطات الرئيسية لدى Deye؛ ويذكر قسم «in numbers» عام 2007 سنةً للتأسيس.
+- 2017: أول محول هجين من الجيل الأول (Deye «in numbers»).
+- أبريل 2021: الإدراج في السوق الرئيسية لبورصة شنغهاي (صفحات التعريف بشركة Deye).
+- 17 يوليو 2023: تفيد pv magazine ألمانيا بأن SUN600G3 يفتقر إلى المرحّل الذي تشترطه VDE-AR-N 4105.
+- 30 أغسطس 2023: إشعار Bundesnetzagentur بشأن محولات Deye للشرفات.
+- نوفمبر 2024: بيان من Deye عن المحولات الدقيقة المزودة بالتخزين SUN-BK60/80/100SG01، نشرته pv magazine وESS News.
+- 28 ديسمبر 2024: تفيد heise بأن تحديثًا تلقائيًا للبرنامج الثابت للمسجّل أوقف ضخ الطاقة في بعض الأنظمة.
+- 27 يناير 2026: أول طلب لإدراج أسهم H في هونغ كونغ؛ 28 يوليو 2026: طلب محدّث (EnergyTrend، 30 يوليو 2026).
+- 22 مايو 2026: تفيد pv magazine بنظام Micro Hybrid ESS بسعة 2.56 كيلوواط ساعة؛ ويضيف بيان من Deye في 2 يوليو 2026 طرازًا بسعة 5.12 كيلوواط ساعة.
+- 8 ديسمبر 2026: تفيد Saur Energy بالمحول الدقيق SUN-E110G4-EU-Q0 (1,100 واط).
+- المحولات الدقيقة من Deye للشرفات وقدراتها المقننة
+- تذكر أوراق بيانات Deye وأدلتها (قُرئت في 23 ديسمبر 2026) القدرات المقننة أدناه. وهي قيم من Deye؛ ولم تختبرها PromptQuorum.
+- بحسب ورقة بيانات SUN-M60/80/100G4-EU-Q0، تبلغ الكفاءة القصوى للطرازات الثلاثة 96.5% والكفاءة الأوروبية 96.0% وكفاءة MPPT أكثر من 99% مع حماية IP67 ووزن 3 كغ وضمان 10 سنوات وعمر تصميمي 25 عامًا؛ وتذكر Deye حتى 8 و6 و5 وحدات لكل فرع. وتدرج صفحة المحولات الدقيقة لدى Deye أيضًا الطرازات SUN-M130 إلى SUN
+- ورقة بيانات Deye، نوفمبر 2026
+- Saur Energy، 8 ديسمبر 2026
+- أوراق بيانات Deye، 2021 و2023
+- SUN-BK60/80/100SG01 (تخزين)
+- pv magazine، 11 نوفمبر 2024
+- منتجات التخزين من Deye لاستخدام الشرفات
+- يصف بيان Deye الصادر في نوفمبر 2024، الذي نشرته pv magazine وESS News، الطراز SUN-BK60/80/100SG01 بأنه محول دقيق مزوّد بالتخزين «specifically designed for balcony solar scenarios»: وحدة أساسية تعمل كمحول دقيق عادي ووحدة ترقية تضيف تخزينًا بالبطارية. وتذكر pv magazine (11 نوفمبر 2024) دخلًا كهروضوئيً
+- المعايير وحالة الاعتماد: ما قُرئ
+- تدرج ورقة بيانات Deye للطراز SUN-M60/80/100G4-EU-Q0 (نسخة مؤرخة في 30 نوفمبر 2026 بحسب الرابط) لوائح الربط بالشبكة التالية: IEC 61727 وIEC 62116 وCEI 0-21 وEN 50549 وNRS 097 وRD 140 وUNE 217002 وOVE-Richtlinie R25 وG98 وVDE-AR-N 4105، إضافة إلى IEC/EN 62109-1/-2 وIEC/EN 61000-6-1/2/3/4. وتذكر أيضًا 
+- بالنسبة إلى الولايات المتحدة، تذكر ورقة بيانات عائلة SUN600/800/1000G3-US-220/EU-230 لدى Deye الشهادة UL 1741 ضمن معايير السلامة؛ وتذكر النسخة المؤرخة في 2021 بحسب الرابط أيضًا IEEE 1547 في قائمة الشبكة، أما نسخة 2023 فلا تذكرها. وUL 3700 هو معيار أنظمة الطاقة الشمسية القابلة للتوصيل المباشر في الول
+- تختلف قواعد التوصيل بالشبكة والتسجيل والاعتماد بحسب البلد والولاية وشركة الكهرباء؛ وهذه النبذة ليست استشارة قانونية أو كهربائية. استشر شركة الكهرباء لديك أو كهربائيًا مؤهلًا.
+- ألمانيا: قضية مرحّل الحماية عام 2023
+- أفادت pv magazine ألمانيا في 17 يوليو 2023 بأن المحولات الدقيقة SUN600G3 من Deye تفتقر إلى مفتاح الربط الميكانيكي (المرحّل) الذي تشترطه VDE-AR-N 4105؛ وتذكر Notebookcheck (13 يوليو 2023) أن صانع المحتوى Holger Laudeley هو من أظهر ذلك. وقال متحدث باسم Bundesnetzagentur لـ pv magazine إن الأجهزة التي 
+- في 30 أغسطس 2023 نشرت Bundesnetzagentur إشعارًا بشأن محولات Deye للشرفات (السلاسل SUN-M60G3-EU-Q0 وSUN-M80G3-EU-Q0 وSUN-M100G3-EU-Q0). وتقول إنها ترى التعديلات التي أعلنتها Deye كافية وإنه لا مانع من بيع المحولات إذا أُجريت هذه التغييرات، ومنها تصحيح الملصقات والدليل والتحذيرات وإعلان المطابقة الأور
+- أفادت heise في 28 ديسمبر 2024 بأن تحديثًا تلقائيًا للبرنامج الثابت للمسجّل (MW3_16U_5408_5.0C-S) أوقف ضخ الطاقة في بعض أنظمة Deye، خصوصًا التي لا تملك صندوق مرحّل خارجيًا؛ ولا تتضمن صفحة heise التي قرأتها PromptQuorum أي تصريح من Deye.
+- تذكر ورقة بيانات SUN-M G4 الحالية من Deye «External relay design» وVDE-AR-N 4105 ضمن لوائح الشبكة. وتكتب Smartzone (اختبار SUN-M80G4، 20 مارس 2025) أنه مع الجيل الرابع ينتقل مرحّل الحماية الخارجي إلى داخل المحول، وتكتب Netzwelt (ديسمبر 2026) أن شهادات SUN-M80G4-EU-Q0 موجودة ويمكن طلبها من البائع. لم
+- التطبيقات والسحابة والبيانات المحلية
+- يذكر دليل SUN-M G4 من Deye (الإصدار 1.7، ملف مؤرخ في 1 ديسمبر 2026) أن المحول الدقيق يضم Wi-Fi مدمجًا ويُراقَب عبر SOLARMAN. ويذكر بوابتَي الويب [pro.solarmanpv.com](https://pro.solarmanpv.com) و[home.solarmanpv.com](https://home.solarmanpv.com) وتطبيقَي «SOLARMAN Smart» (مالك المحطة) و«SOLARMAN Bus
+- تقرأ أدوات المجتمع مسجّل Wi-Fi محليًا. يقول ملف README لمشروع pysolarmanv5 (ترخيص MIT) إنه يتصل بمسجّلات بيانات Solarman (IGEN-Tech) الإصدار 5 «on port tcp/8899». ويذكر ملف README لمشروع Hypfer/deye-microinverter-cloud-free الطرازات SUN600G3-EU-230 وSUN-M80G3-EU-Q0 وSUN-M80G4-EU-Q0 ويقول: «Deye has 
+- يقول موضوع في Home Assistant Community بدأ في 21 مارس 2026 عن محول هجين Deye 8K إن المسجّل الأحدث يمنع المنفذ 8899؛ وفي 9 أكتوبر 2026 كتب مشارك هناك أن دعم Deye حدّث المسجّل عن بُعد من البرنامج الثابت 1.6.2 إلى 1.7.2، وبعدها أمكن تفعيل Modbus TCP على المنفذ 502. وتخص هذه التقارير مسجّلات المحولات ال
+- تربط صفحة التعريف بشركة Deye (قُرئ في 23 ديسمبر 2026) إلى جانب الموقع العالمي بمواقع إقليمية للصين والبرازيل وهولندا وإيطاليا وألمانيا وإسبانيا وفرنسا وفيتنام وبولندا وأستراليا واليابان؛ ولم تجد PromptQuorum موقعًا لكوريا الجنوبية في تلك القائمة. وتعرض القائمة مواقع لا ما يُباع في كل مكان. وتذكر ورق
+- اليابان: يقول بيان من Deye نشرته pv magazine في 22 أبريل 2026 إن نظام التخزين السكني لدى Deye حصل على اعتماد النظام JET واعتماد ECHONET Lite، ويذكر طرازات منفصلة تحمل -JP- في اسمها مع بطارية؛ ولم تقرأ PromptQuorum أي محول دقيق من Deye في ذلك البيان. وللاطلاع على الوضع القانوني انظر [هل الطاقة الشمسي
+- الضمان: تذكر ورقة بيانات SUN-M G4 المؤرخة في 30 نوفمبر 2026 بحسب الرابط ضمانًا لمدة 10 سنوات. وتذكر نسخة 9 أكتوبر 2023 أيضًا 10 سنوات وتضيف الملاحظة «15 Years Warranty (Only Installed in Germany and Austria)»؛ وأفادت Notebookcheck (2023) بأن الضمان القياسي رُفع من 10 إلى 15 سنة على خلفية قضية المرحّ
+- موقع Deye في سلسلة الطاقة الشمسية للشرفات
+- تذكر صفحة التعريف بشركة Deye محولات سلاسل بقدرة من 1 إلى 136 كيلوواط ومحولات تخزين من 3 إلى 80 كيلوواط ومحولات دقيقة من 300 واط إلى 2.2 كيلوواط، إضافة إلى تخزين سكني متكامل وتخزين تجاري وعلى نطاق المرافق ومزيلات رطوبة؛ فالمحولات الدقيقة إذن خط واحد من عدة خطوط منتجات. وتعرض صفحات المحولات الدقيقة لد
+- بحسب صفحة التعريف بشركة Deye (قُرئ في 23 ديسمبر 2026)، فإن Ningbo Deye Technology Co., Ltd. شركة تصنيع تقني في نينغبو بالصين تعمل في محولات الطاقة الشمسية وتخزين الطاقة والأجهزة المنزلية. وتشمل منتجاتها للشرفات محولات دقيقة بقدرة 600 إلى 1,000 واط وأنظمة تخزين. لم تختبر PromptQuorum أيًا منها.
+- هل Deye شركة مدرجة في البورصة؟
+- بحسب صفحة التعريف بشركة Deye (قُرئ في 23 ديسمبر 2026)، أُدرجت Deye في بورصة شنغهاي (رمز السهم 605117.SH) منذ أبريل 2021. وأفادت EnergyTrend في 30 يوليو 2026 بأن Deye قدّمت في 28 يوليو 2026 طلبًا محدّثًا لإدراج أسهم H في هونغ كونغ ما زال يحتاج إلى موافقات؛ ولم تجد PromptQuorum تقريرًا عن إدراج مكتمل 
+- تختلف صفحات Deye فيما بينها. فنص الشركة يقول «Founded in 2000»، وقسم «Deye in numbers» يقول «Founded in 2007 with registered capital of 300 million RMB»، وصفحة المحطات الرئيسية تذكر 1990 و2003 ودخول البحث والتطوير في إلكترونيات المحولات عام 2007 (قُرئت في 23 ديسمبر 2026). لا تختار PromptQuorum سنة و
+- هل تبيع Deye مجموعة طاقة شمسية للشرفات خاصة بها؟
+- لم تقرأ PromptQuorum في 23 ديسمبر 2026 على [deyeinverter.com](https://www.deyeinverter.com/) أو [deye.com](https://deye.com/) صفحة تعرض مجموعة تحمل علامة Deye مع ألواح؛ وتدرج صفحات المحولات الدقيقة محولات منفردة. وقد يبيع تجار ومركّبون مجموعاتهم الخاصة مع محولات Deye، ولم تراجعها PromptQuorum.
+- أي المحولات الدقيقة من Deye مخصصة للطاقة الشمسية على الشرفات؟
+- تدرج ورقة بيانات Deye الطراز SUN-M60/80/100G4-EU-Q0 بقدرة 600 و800 و1,000 واط ومتتبعَي MPP، وأفادت Saur Energy بالطراز SUN-E110G4-EU-Q0 (1,100 واط) في 8 ديسمبر 2026. وتضيف السلسلة SUN-BK60/80/100SG01 التخزين بالبطارية. وهذه قيم من Deye؛ ولم تختبرها PromptQuorum.
+- ما قضية مرحّل Deye في ألمانيا عام 2023؟
+- أفادت pv magazine ألمانيا في 17 يوليو 2023 بأن SUN600G3 من Deye يفتقر إلى مرحّل تشترطه VDE-AR-N 4105. وفي 30 أغسطس 2023 قالت Bundesnetzagentur إنها ترى التعديلات التي أعلنتها Deye، ومنها التحديث بمرحّل سابق للمحول، كافية، وإن المحولات الجديدة لا يجوز بيعها إلا بعد التحديث. وتعلقت القضية بطرازات G3؛ 
+- هل لدى Deye اعتماد UL 3700؟
+- لم تجد PromptQuorum صفحة لدى Deye ولا تقريرًا في الصحافة المتخصصة يذكر محولًا دقيقًا من Deye ضمن UL 3700 (عمليات بحث في 23 ديسمبر 2026). وتذكر أوراق بيانات G3 لدى Deye الشهادة UL 1741، وهي معيار أمريكي أقدم. ولم تقرأ PromptQuorum قوائم جهات الاعتماد.
+- هل تعمل المحولات الدقيقة من Deye دون السحابة؟
+- يصف دليل G4 من Deye المراقبة عبر SOLARMAN. وتقرأ أدوات المجتمع مثل pysolarmanv5 وdeye-inverter-mqtt المسجّل على المنفذ 8899، لكن README لدى Hypfer (أغسطس 2024) يقول إن البرنامج الثابت الأحدث للمسجّل يمنع الوصول عبر Modbus TCP. لم تختبر PromptQuorum أي إعداد للوصول المحلي.
+- ما الضمان الذي تقدمه Deye؟
+- تذكر ورقة بيانات SUN-M G4 من Deye المؤرخة في 30 نوفمبر 2026 بحسب الرابط ضمانًا لمدة 10 سنوات؛ وتضيف نسخة 9 أكتوبر 2023 ملاحظة بأن 15 سنة تسري على التركيبات في ألمانيا والنمسا فقط. اقرأ شروط الضمان للطراز والبلد.
+- هل لدى Deye مواقع لليابان أو كوريا الجنوبية؟
+- تربط صفحة التعريف بشركة Deye (قُرئ في 23 ديسمبر 2026) بموقع لليابان، لكن PromptQuorum لم تجد موقعًا لكوريا الجنوبية في قائمتها. ويذكر بيان من Deye في 22 أبريل 2026 اعتماد JET لنظام تخزين سكني بأسماء طرازات تحمل -JP-؛ وتذكر ورقة بيانات SUN-M G4-EU خرجًا بجهد 220/230 فولت.
+- https://www.deyeinverter.com/about/
+- Deye: نبذة عن الشركة (نص الشركة و"in numbers") (بالإنجليزية)
+- Deye: About Deye، المحطات الرئيسية (بالإنجليزية)
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye: ورقة بيانات SUN-M60/80/100G4-EU-Q0، نسخة 30 نوفمبر 2026 بحسب الرابط (PDF، بالإنجليزية)
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye: ورقة بيانات SUN-M60/80/100G4-EU-Q0، نسخة 9 أكتوبر 2023 بحسب الرابط (PDF، بالإنجليزية)
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye: دليل التركيب والمستخدم SUN-M G4، ملف 1 ديسمبر 2026 (PDF، بالإنجليزية)
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye: ورقة بيانات SUN600/800/1000G3، نسخة 2021 بحسب الرابط (PDF، بالإنجليزية)
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye: ورقة بيانات SUN600/800/1000G3، نسخة 2023 بحسب الرابط (PDF، بالإنجليزية)
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye اليابان: صفحة فئة عاكسات مايكرو إنفرتر (باليابانية)
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend: طلب Deye في هونغ كونغ، 30 يوليو 2026 (بالإنجليزية)
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine ألمانيا: مرحّل Deye، 17 يوليو 2023 (بالألمانية)
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck: مرحّل Deye، 13 يوليو 2023 (بالألمانية)
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- Bundesnetzagentur: إشعار بشأن عاكسات Deye، 30 أغسطس 2023 (بالألمانية)
+- https://heise.de/-10220411
+- heise: تحديث البرنامج الثابت من Deye، 28 ديسمبر 2024 (بالألمانية)
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone: اختبار Deye SUN-M80G4، 20 مارس 2025 (بالألمانية)
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt: Deye SUN-M80G4-EU-Q0، ديسمبر 2026 (بالألمانية)
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine: بيان Deye عن سلسلة BK، نوفمبر 2024 (بالإنجليزية)
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine: Deye تطلق سلسلة جديدة من عاكسات مايكرو إنفرتر، 11 نوفمبر 2024 (بالإنجليزية)
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News: سلسلة Deye BK، 8 نوفمبر 2024 (بالإنجليزية)
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine: بطارية Deye الهجينة بسعة 2.56 كيلوواط ساعة، 22 مايو 2026 (بالإنجليزية)
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine: Deye في Intersolar Europe 2026، بيان 2 يوليو 2026 (بالإنجليزية)
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy: Deye SUN-E110G4-EU-Q0، 8 ديسمبر 2026 (بالإنجليزية)
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine: بيان Deye عن شهادتي JET وECHONET Lite، 22 أبريل 2026 (بالإنجليزية)
+- https://www.solarmanpv.com/
+- SOLARMAN: الصفحة الرئيسية (بالإنجليزية)
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub: Hypfer/deye-microinverter-cloud-free (بالإنجليزية)
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub: jmccrohan/pysolarmanv5 (بالإنجليزية)
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub: kbialek/deye-inverter-mqtt (بالإنجليزية)
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community: الاتصال بمسجّل Deye الجديد (بالإنجليزية)
+- community.home-assistant.io
+- Deye: 마이크로인버터와 저장장치 기업 소개
+- Deye 기업 소개: 베란다 마이크로인버터와 저장장치
+- 베란다 태양광용 Deye 기업 소개입니다. 상하이 상장, 마이크로인버터 제품군, 2023년 독일 릴레이 사례, 로컬 데이터 접근을 2026년 12월 23일에 읽은 출처로 정리했습니다.
+- 구매 비교가 아니라 기업과 제조사로서의 Deye를 조사하는 독자
+- 2026년 12월 23일에 읽은 Deye 자체 페이지에 따르면, Ningbo Deye Technology는 2021년 4월부터 상하이 증권거래소에 상장되어 있으며 마이크로인버터, 하이브리드 인버터, 저장장치를 생산합니다. 이 글은 Deye, 독일 규제 기관, 업계 매체가 베란다 제품, 2023년 릴레이 사례, 로컬 데이터 접근에 대해 말하는 내용을 정리합니다. PromptQuorum은 Deye 제품을 테스트하지 않았습니다.
+- **Deye 공식 페이지(2026년 12월 23일에 읽음)에 따르면 닝보에 본사를 둔 이 제조사는 2021년 4월부터 상하이에 상장되어 있고 600~1,000 W 베란다용 마이크로인버터를 게시합니다. 2023년 독일 연방네트워크청의 릴레이 사례 공지는 G3 모델을 거론했습니다. PromptQuorum은 Deye 제품을 테스트하지 않았습니다.**
+- 2026년 12월 23일에 읽은 Deye 회사 소개 페이지에 따르면, Ningbo Deye Technology는 2021년 4월부터 상하이 증권거래소(종목 코드 605117.SH)에 상장되어 있습니다. 한 페이지는 설립을 2000년, 다른 페이지는 2007년이라고 하며, 국가 수도 페이지마다 다릅니다.
+- EnergyTrend는 2026년 7월 30일에 Deye가 2026년 1월 27일 홍콩 H주 상장을 처음 신청했고 2026년 7월 28일 갱신 신청을 냈다고 보도했습니다. PromptQuorum은 상장이 완료되었다는 보도를 찾지 못했습니다.
+- Deye의 SUN-M60/80/100G4-EU-Q0 데이터시트(URL상 2026년 11월 30일자 버전)는 AC 출력 600·800·1,000 W, MPP 트래커 2개, Wi-Fi, IP67, 보증 10년을 기재합니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- 2023년에 업계 매체와 독일 연방네트워크청은 Deye의 G3 마이크로인버터에 VDE-AR-N 4105가 요구하는 보호 릴레이가 없다고 보도했습니다. 이 기관은 2023년 8월 30일에 전단 릴레이를 포함한 Deye의 조치를 충분하다고 본다고 밝혔습니다.
+- Deye의 G4 설명서는 모니터링용으로 SOLARMAN 웹 포털과 앱을 언급합니다. Hypfer의 README(2024년 8월)는 최신 로거 펌웨어가 Modbus TCP 접근을 차단한다고 하며, 커뮤니티 도구는 그 접근에 8899 포트를 사용합니다.
+- PromptQuorum은 2026년 12월 23일 기준으로 Deye 페이지와 업계 매체 어디에서도 UL 3700 대상으로 거론된 Deye 마이크로인버터를 찾지 못했습니다. Deye의 G3 데이터시트는 UL 1741을 기재합니다.
+- Deye의 회사 소개 페이지(2026년 12월 23일에 읽음)에 따르면, Ningbo Deye Technology Co., Ltd.는 2021년 4월 상하이 증권거래소(종목 코드 605117.SH)에 상장된 제조 기업으로 태양광 인버터, 에너지 저장, 제습기와 공조 같은 가전 분야에서 사업을 합니다. Deye의 데이터시트는 제조사로 저장성 닝보시 베이룬구 다치의 Ningbo Deye Inverter Technology Co., Ltd.를 기재합니다. Deye 자체 페이지는 서로 일치하지 않습니다. 회사 소개문은 "Founded in
+- Deye 페이지(2026년 12월 23일에 읽음)에 따르면 Ningbo Deye Technology는 2021년 4월부터 상하이 증권거래소에 상장되어 인버터, 저장장치, 가전을 생산하며, 설립 연도는 두 가지로 적혀 있습니다.
+- Deye는 마이크로인버터, 하이브리드 인버터, 저장장치를 만드는 회사이며, 자체 페이지에는 설립이 2000년과 2007년으로 달리 적혀 있습니다. PromptQuorum은 제품을 테스트하지 않았습니다.
+- 아래 날짜는 Deye 자체 페이지와 발표, 독일 기관, 업계 매체, GitHub README에서 가져온 것이며 모두 2026년 12월 23일에 읽었습니다.
+- 1990년과 2003년: 정밀 금형 제조, 이후 가전 자회사 설립(Deye 연혁 페이지).
+- 2007년: Deye 연혁 페이지에 따르면 인버터 전자 기술 연구에 진입. "in numbers" 항목은 2007년을 설립 연도로 적습니다.
+- 2017년: 1세대 하이브리드 인버터(Deye "in numbers").
+- 2021년 4월: 상하이 증권거래소 메인보드 상장(Deye 회사 소개 페이지).
+- 2023년 7월 17일: pv magazine 독일이 SUN600G3에 VDE-AR-N 4105가 요구하는 릴레이가 없다고 보도.
+- 2023년 8월 30일: 독일 연방네트워크청이 Deye 베란다용 인버터에 대한 공지를 게시.
+- 2024년 11월: Deye가 저장형 마이크로인버터 SUN-BK60/80/100SG01 발표. pv magazine과 ESS News가 게재.
+- 2024년 12월 28일: heise가 로거 자동 펌웨어 업데이트로 일부 시스템의 계통 출력이 멈췄다고 보도.
+- 2026년 1월 27일: 홍콩 H주 상장 최초 신청. 2026년 7월 28일: 갱신 신청(EnergyTrend, 2026년 7월 30일).
+- 2026년 5월 22일: pv magazine이 2.56 kWh Micro Hybrid ESS를 보도. Deye의 2026년 7월 2일 발표에서 5.12 kWh 모델이 추가되었습니다.
+- 2026년 12월 8일: Saur Energy가 마이크로인버터 SUN-E110G4-EU-Q0(1,100 W)를 보도.
+- Deye의 데이터시트와 설명서(2026년 12월 23일에 읽음)에 기재된 정격 출력은 아래와 같습니다. 수치는 Deye의 것이며 PromptQuorum은 테스트하지 않았습니다.
+- SUN-M60/80/100G4-EU-Q0 데이터시트에 따르면 세 모델 모두 최대 효율 96.5%, 유럽 효율 96.0%, MPPT 효율 99% 초과, IP67, 무게 3 kg이며 보증 10년, 설계 수명 25년입니다. Deye는 브랜치당 최대 8대, 6대, 5대로 기재합니다. Deye의 마이크로인버터 페이지에는 Deye가 MPP 트래커 4개라고 하는 SUN-M130~SUN-M220 G4와 SUN-M30/40/50G4-EU-Q0-I도 올라 있으나, PromptQuorum은 이들의 정격 출력을 읽지 않았습니다.
+- Saur Energy, 2026년 12월 8일
+- pv magazine, 2024년 11월 11일
+- pv magazine과 ESS News가 게재한 2024년 11월 Deye 발표는 SUN-BK60/80/100SG01을 "specifically designed for balcony solar scenarios"인 저장형 마이크로인버터로 설명합니다. 기본 모듈은 일반 마이크로인버터로 작동하고 확장 모듈이 배터리 저장을 더합니다. pv magazine(2024년 11월 11일)은 PV 입력 1,320·1,760·2,200 W, AC 출력 600·800·1,000 W를 기재합니다. pv magazine은 2026년 5월 22일에 LiF
+- Deye의 SUN-M60/80/100G4-EU-Q0 데이터시트(URL상 2026년 11월 30일자 버전)는 IEC 61727, IEC 62116, CEI 0-21, EN 50549, NRS 097, RD 140, UNE 217002, OVE-Richtlinie R25, G98, VDE-AR-N 4105 등의 계통 규격과 IEC/EN 62109-1/-2, IEC/EN 61000-6-1/2/3/4를 기재합니다. 급속 차단과 100 ms 미만의 AC 급속 방전("compliant with DIN VDE 0126-95 (<200ms)")도
+- 미국 관련으로는 Deye의 SUN600/800/1000G3-US-220/EU-230 제품군 데이터시트가 안전 규격에 UL 1741을 기재합니다. URL상 2021년 버전은 계통 목록에 IEEE 1547도 올렸으나 2023년 버전에는 없습니다. UL 3700은 미국 플러그인 태양광 시스템의 규격이며, PromptQuorum은 UL 3700 대상으로 거론된 Deye 마이크로인버터를 Deye 페이지와 업계 매체 어디에서도 찾지 못했습니다(2026년 12월 23일 검색).
+- 계통 연결, 등록, 인증 규정은 국가, 주, 전력 회사마다 다릅니다. 이 글은 법률이나 전기 관련 조언이 아닙니다. 전력 회사나 자격을 갖춘 전기 기술자에게 문의하십시오.
+- pv magazine 독일은 2023년 7월 17일에 Deye의 SUN600G3 마이크로인버터에 VDE-AR-N 4105가 요구하는 기계식 연계 스위치(릴레이)가 없다고 보도했습니다. Notebookcheck(2023년 7월 13일)는 이를 보여 준 사람이 유튜버 Holger Laudeley라고 밝힙니다. 독일 연방네트워크청 대변인은 pv magazine에 유효한 VDE-AR-N 4105 인증이 없는 기기는 배전망에서 운용할 수 없다고 말했습니다. 두 매체는 Deye가 외장 릴레이를 제공했고, 인버터 내부 릴레이는 고온에서 수명이 
+- 독일 연방네트워크청은 2023년 8월 30일에 Deye 베란다용 인버터(SUN-M60G3-EU-Q0, SUN-M80G3-EU-Q0, SUN-M100G3-EU-Q0 시리즈)에 대한 공지를 게시했습니다. 이 기관은 Deye가 발표한 조치를 충분하다고 보며, 표기, 설명서, 경고, EU 적합성 선언서 수정을 포함한 변경이 이뤄지면 판매에 장애가 없다고 밝혔습니다. 설치된 기기는 Deye가 제공하는 키트로 개조할 수 있으며 이를 권장하고, 매장의 신품 인버터는 개조 후에만 사고팔 수 있다고 했습니다.
+- heise는 2024년 12월 28일에 로거 자동 펌웨어 업데이트(MW3_16U_5408_5.0C-S)로 일부 Deye 시스템, 특히 외장 릴레이 박스가 없는 시스템의 계통 출력이 멈췄다고 보도했습니다. PromptQuorum이 읽은 heise 페이지에는 Deye의 입장이 없습니다.
+- Deye의 현행 SUN-M G4 데이터시트는 계통 규격 중에 "External relay design"과 VDE-AR-N 4105를 기재합니다. Smartzone(SUN-M80G4 테스트, 2025년 3월 20일)은 4세대에서는 외장 보호 릴레이가 인버터 안으로 들어왔다고 쓰고, Netzwelt(2026년 12월)는 SUN-M80G4-EU-Q0의 증명서가 있으며 판매점에 요청할 수 있다고 씁니다. PromptQuorum은 증명서나 VDE 목록을 읽지 않았으며 어떤 Deye 모델이 VDE-AR-N 4105를 충족하는지에 대해서는 말하
+- Deye의 SUN-M G4 설명서(버전 1.7, 2026년 12월 1일자 파일)는 이 마이크로인버터가 Wi-Fi를 내장하고 SOLARMAN으로 모니터링된다고 설명합니다. 웹 포털 [pro.solarmanpv.com](https://pro.solarmanpv.com)과 [home.solarmanpv.com](https://home.solarmanpv.com), 앱 "SOLARMAN Smart"(발전소 소유자용)와 "SOLARMAN Business"(유통업체·설치업체용)를 언급합니다. SOLARMAN 사이트 [solarmanpv.com
+- 커뮤니티 도구는 Wi-Fi 로거를 로컬에서 읽습니다. pysolarmanv5 README(MIT 라이선스)는 Solarman(IGEN-Tech) v5 데이터 로거와 "on port tcp/8899"로 통신한다고 설명합니다. Hypfer/deye-microinverter-cloud-free README는 SUN600G3-EU-230, SUN-M80G3-EU-Q0, SUN-M80G4-EU-Q0를 기재하며 "Deye has started rolling out firmware updates for the logger that block b
+- 2026년 3월 21일에 시작된 Deye 8K 하이브리드 인버터 관련 Home Assistant Community 글타래는 새 로거가 8899 포트를 차단한다고 말합니다. 2026년 10월 9일에는 Deye 지원팀이 로거를 펌웨어 1.6.2에서 1.7.2로 원격 업데이트했고 그 뒤 502 포트에서 Modbus TCP를 켤 수 있었다는 글이 올라왔습니다. 이는 하이브리드 인버터 로거에 대한 보고이며 마이크로인버터 로거에는 해당하지 않을 수 있습니다. PromptQuorum이 읽은 Deye 설명서와 데이터시트에는 8899 포트 언급이 
+- 한국: Deye의 회사 소개 페이지(2026년 12월 23일에 읽음)가 연결하는 지역 사이트 목록에는 한국 사이트가 없었습니다. 데이터시트의 주파수 범위에는 한국 전력망이 쓰는 60 Hz가 들어 있지만, 계통 규격 목록에는 한국 규격이 없습니다. PromptQuorum이 2026년 12월 23일에 한 한국어 검색에서는 Deye를 소개하는 독립 한국어 매체 페이지가 나오지 않았고, 판매업체의 한국어 페이지만 나왔습니다. 한국의 관리 동의와 보조금 절차는 [베란다 태양광 보조금 2026: 국가 지원, 지자체 신청, 관리 동의와 한전 신
+- 지역 사이트: Deye 회사 소개 페이지는 글로벌 사이트 외에 중국, 브라질, 네덜란드, 이탈리아, 독일, 스페인, 프랑스, 베트남, 폴란드, 호주, 일본 지역 사이트를 연결합니다. 이 목록이 보여 주는 것은 사이트이며 어디서 무엇을 판매하는지가 아닙니다. SUN-M G4-EU 데이터시트는 정격 출력 전압 220/230 V를 기재합니다. 일본: pv magazine이 2026년 4월 22일 게재한 Deye 발표는 주거용 에너지 저장 시스템이 JET 시스템 인증과 ECHONET Lite 인증을 받았다고 하며 -JP-가 붙은 분리형 모
+- 보증: SUN-M G4 데이터시트(URL상 2026년 11월 30일자 버전)는 보증 10년을 기재합니다. 2023년 10월 9일자 버전도 10년이며 "15 Years Warranty (Only Installed in Germany and Austria)"라는 주석이 붙어 있습니다. Notebookcheck(2023년)는 릴레이 사례와 관련해 표준 보증이 10년에서 15년으로 늘었다고 보도했습니다. 읽은 G3 데이터시트는 10년을 기재합니다. 조건은 모델과 국가에 따라 다르므로 구매하는 모델의 조건을 읽어 보십시오.
+- Deye의 회사 소개 페이지는 1~136 kW 스트링 인버터, 3~80 kW 저장용 인버터, 300 W~2.2 kW 마이크로인버터와 함께 주거용 올인원 저장, 상업용·대규모 저장, 제습기를 기재합니다. 마이크로인버터는 여러 제품군 중 하나입니다. Deye의 마이크로인버터 페이지는 인버터를 단품으로 올리고 있으며, PromptQuorum은 패널이 포함된 Deye 브랜드 키트를 제공하는 페이지를 읽지 못했습니다. 나란히 비교하려면 [2026년 최고의 베란다형 태양광 마이크로인버터: Hoymiles vs. Deye vs. APsystem
+- Deye 회사 소개 페이지(2026년 12월 23일에 읽음)에 따르면 Ningbo Deye Technology Co., Ltd.는 중국 닝보의 제조 기업으로 태양광 인버터, 에너지 저장, 가전 분야에서 사업을 합니다. 베란다 제품에는 600~1,000 W 마이크로인버터와 저장장치가 있습니다. PromptQuorum은 어느 것도 테스트하지 않았습니다.
+- Deye 회사 소개 페이지(2026년 12월 23일에 읽음)에 따르면 Deye는 2021년 4월부터 상하이 증권거래소(종목 코드 605117.SH)에 상장되어 있습니다. EnergyTrend는 2026년 7월 30일에 Deye가 2026년 7월 28일 홍콩 H주 상장 갱신 신청을 냈고 아직 승인이 필요하다고 보도했습니다. PromptQuorum은 홍콩 상장이 완료되었다는 보도를 찾지 못했고 주주 명단도 읽지 않았습니다.
+- Deye 자체 페이지는 일치하지 않습니다. 회사 소개문은 "Founded in 2000", "Deye in numbers" 항목은 "Founded in 2007 with registered capital of 300 million RMB"라고 하고, 연혁 페이지는 1990년, 2003년, 그리고 2007년 인버터 전자 기술 연구 진입을 기재합니다(2026년 12월 23일에 읽음). PromptQuorum은 연도를 하나로 정하지 않았습니다.
+- Deye는 자체 베란다 태양광 키트를 판매합니까?
+- PromptQuorum은 2026년 12월 23일에 [deyeinverter.com](https://www.deyeinverter.com/)과 [deye.com](https://deye.com/)에서 패널이 포함된 Deye 브랜드 키트를 제공하는 페이지를 읽지 못했습니다. 마이크로인버터 페이지는 단품 인버터를 올려 둡니다. 판매점과 설치업체가 Deye 인버터로 자체 키트를 판매할 수 있으나 PromptQuorum은 살펴보지 않았습니다.
+- 베란다 태양광용 Deye 마이크로인버터는 무엇입니까?
+- Deye의 데이터시트는 MPP 트래커 2개에 600·800·1,000 W인 SUN-M60/80/100G4-EU-Q0를 기재하고, Saur Energy는 2026년 12월 8일에 SUN-E110G4-EU-Q0(1,100 W)를 보도했습니다. SUN-BK60/80/100SG01 시리즈는 배터리 저장을 더합니다. 이는 Deye의 수치이며 PromptQuorum은 테스트하지 않았습니다.
+- 2023년 독일의 Deye 릴레이 사례는 무엇이었습니까?
+- pv magazine 독일은 2023년 7월 17일에 Deye의 SUN600G3에 VDE-AR-N 4105가 요구하는 릴레이가 없다고 보도했습니다. 독일 연방네트워크청은 2023년 8월 30일에 전단 릴레이 개조를 포함한 Deye의 발표된 조치를 충분하다고 보며, 신품 인버터는 개조 후에만 판매할 수 있다고 밝혔습니다. 이 사례는 G3 모델에 관한 것이며 PromptQuorum은 G4의 적합성에 대해서는 말하지 않습니다.
+- PromptQuorum은 UL 3700 대상으로 거론된 Deye 마이크로인버터를 Deye 페이지와 업계 매체 어디에서도 찾지 못했습니다(2026년 12월 23일 검색). Deye의 G3 데이터시트는 더 오래된 미국 규격인 UL 1741을 기재합니다. PromptQuorum은 인증 기관 목록을 읽지 않았습니다.
+- Deye 마이크로인버터는 클라우드 없이 작동합니까?
+- Deye의 G4 설명서는 SOLARMAN을 통한 모니터링을 설명합니다. pysolarmanv5와 deye-inverter-mqtt 같은 커뮤니티 도구는 8899 포트로 로거를 읽지만, Hypfer의 README(2024년 8월)는 최신 로거 펌웨어가 Modbus TCP 접근을 차단한다고 말합니다. PromptQuorum은 로컬 접근 구성을 테스트하지 않았습니다.
+- Deye의 SUN-M G4 데이터시트(URL상 2026년 11월 30일자 버전)는 보증 10년을 기재하며, 2023년 10월 9일자 버전에는 15년은 독일과 오스트리아에 설치한 경우에만 해당한다는 주석이 있습니다. 모델과 국가별 보증 조건을 읽어 보십시오.
+- Deye의 회사 소개 페이지(2026년 12월 23일에 읽음)는 일본 사이트를 연결하지만 PromptQuorum은 그 목록에서 한국 사이트를 찾지 못했습니다. Deye의 2026년 4월 22일 발표는 -JP- 모델명의 주거용 저장 시스템의 JET 인증을 언급하며, SUN-M G4-EU 데이터시트는 출력 220/230 V를 기재합니다.
+- https://www.deyeinverter.com/about/
+- Deye: 회사 소개(회사 소개문과 "in numbers")(영어)
+- Deye: About Deye, 주요 이력(영어)
+- https://www.deyeinverter.com/deyeinverter/2026/11/30/BDatasheetSUN-M60-100G4-EU-Q03024010220146720261130en-1E6f.pdf
+- Deye: SUN-M60/80/100G4-EU-Q0 데이터시트, URL상 2026년 11월 30일자 버전(PDF, 영어)
+- https://es.deyeinverter.com/deyeinverter/2023/10/09/datasheet_ssun-m60-80-100g4-eu-q0_231009_en.pdf
+- Deye: SUN-M60/80/100G4-EU-Q0 데이터시트, URL상 2023년 10월 9일자 버전(PDF, 영어)
+- https://www.deyeinverter.com/deyeinverter/2026/12/01/B-Manual-SUN-M-60-110-G4-EU-Q0-20261201-en-e1ME.pdf
+- Deye: SUN-M G4 설치 및 사용자 설명서, 2026년 12월 1일자 파일(PDF, 영어)
+- https://pl.deyeinverter.com/deyeinverter/2021/12/29/%E3%80%90b%E3%80%9130240303000042%E6%9C%8D%E5%8A%A1%E6%8C%87%E5%8D%97%E5%BE%AE%E9%80%86%E5%8D%95%E7%9B%B8-sun-(600-1000)g3deye%E5%BD%A9%E5%8D%B0157g%E9%93%9C%E7%89%88%E7%BA%B8%E8%8B%B1%E6%96%87%E5%8D%95%E9%A1%B5.pdf
+- Deye: SUN600/800/1000G3 데이터시트, URL상 2021년 버전(PDF, 영어)
+- https://www.deyeinverter.com/deyeinverter/2023/04/01/rand/1944/%E3%80%90B%E3%80%9130240102200959_%E5%8D%95%E9%A1%B5%20SUN-(600-1000)G3%20%E5%BE%B7%E4%B8%9A%E8%8B%B1%E6%96%87%20157g%20%E9%93%9C%E7%89%88%E7%BA%B8%20A4%20%E5%BD%A9%E8%89%B2%E5%8D%B0%E5%88%B7(1).pdf
+- Deye: SUN600/800/1000G3 데이터시트, URL상 2023년 버전(PDF, 영어)
+- https://deye.com/ja/product-category/inverter/microinverter/
+- Deye 일본: 마이크로인버터 카테고리 페이지(일본어)
+- https://www.energytrend.com/news/20260730-51846.html
+- EnergyTrend: Deye의 홍콩 신청, 2026년 7월 30일(영어)
+- https://www.pv-magazine.de/2023/07/17/normenverstoss-bei-balkonsolar-mikrowechselrichtern-von-deye-fehlt-schutz-relais/
+- pv magazine 독일: Deye 릴레이, 2023년 7월 17일(독일어)
+- https://www.notebookcheck.com/Deye-Wechselrichter-fuer-Balkonkraftwerke-entspricht-der-nicht-VDE-Nord-Nutzungsuntersagung-moeglich-Hersteller-verspricht-Nachbesserung.734065.0.html
+- Notebookcheck: Deye 릴레이, 2023년 7월 13일(독일어)
+- https://www.bundesnetzagentur.de/DE/Vportal/Meldungen/230830_wechselrichter.html
+- 연방네트워크청: Deye 인버터 관련 공지, 2023년 8월 30일(독일어)
+- https://heise.de/-10220411
+- heise: Deye 펌웨어 업데이트, 2024년 12월 28일(독일어)
+- https://www.smartzone.de/deye-sun-m80g4-im-test-die-vierte-generation-der-800w-wechselrichter
+- Smartzone: Deye SUN-M80G4 테스트, 2025년 3월 20일(독일어)
+- https://www.netzwelt.de/schnaeppchen/259824-balkonkraftwerk-erweitern-80-euro-deye-wechselrichter-2-mppt-bringt.html
+- Netzwelt: Deye SUN-M80G4-EU-Q0, 2026년 12월(독일어)
+- https://www.pv-magazine.com/press-releases/deye-bk-series-energy-storage-microinverter-your-balcony-solar-solutions-just-got-smarter-2/
+- pv magazine: Deye BK 시리즈 발표, 2024년 11월(영어)
+- https://www.pv-magazine.com/2024/11/11/deye-debuts-new-microinverter-series/
+- pv magazine: Deye, 새 마이크로인버터 시리즈 공개, 2024년 11월 11일(영어)
+- https://www.ess-news.com/2024/11/08/deye-bk-series-energy-storage-microinverter-for-balcony-storage-released/
+- ESS News: Deye BK 시리즈, 2024년 11월 8일(영어)
+- https://www.pv-magazine.com/2026/05/22/deye-unveils-2-56-kwh-hybrid-battery-for-balcony-residential-pv/
+- pv magazine: Deye 2.56 kWh 하이브리드 배터리, 2026년 5월 22일(영어)
+- https://www.pv-magazine.com/press-releases/deye-at-intersolar-europe-2026-ai-driven-energy-storage-portfolio-for-a-smarter-energy-future/
+- pv magazine: Intersolar Europe 2026의 Deye, 2026년 7월 2일 발표(영어)
+- https://www.saurenergy.com/solar-energy-news/deye-introduces-1100-w-microinverter-for-residential-solar-applications-12876208
+- Saur Energy: Deye SUN-E110G4-EU-Q0, 2026년 12월 8일(영어)
+- https://www.pv-magazine.com/press-releases/deye-residential-ess-secures-key-jet-and-echonet-lite-certifications-powering-japan-market-expansion/
+- pv magazine: Deye의 JET 및 ECHONET Lite 인증 발표, 2026년 4월 22일(영어)
+- https://www.solarmanpv.com/
+- https://github.com/Hypfer/deye-microinverter-cloud-free
+- GitHub: Hypfer/deye-microinverter-cloud-free(영어)
+- https://github.com/jmccrohan/pysolarmanv5
+- GitHub: jmccrohan/pysolarmanv5(영어)
+- https://github.com/kbialek/deye-inverter-mqtt
+- GitHub: kbialek/deye-inverter-mqtt(영어)
+- https://community.home-assistant.io/t/connecting-to-the-new-deye-logger-to-home-assistant-using-esphome/997672
+- Home Assistant Community: 새 Deye 로거 연결(영어)
+- community.home-assistant.io

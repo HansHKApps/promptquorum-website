@@ -1,0 +1,2012 @@
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar Mounting Guide: 4 Surface Types Compared
+- Not every balcony solar setup hangs on a railing: walls, floors and flat roofs are used too, and each puts different loads on the building. On 23 December 2026 PromptQuorum read a structural engineer\'s article, consumer-advice and building-institute pages, a standards announcement and two bracket m
+- Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026).
+- balcony solar mounting system
+- **According to sources PromptQuorum read on 23 December 2026, the surface decides the mount, and wind load rather than weight is the main force on a railing, wall or roof mount.** Follow the bracket maker\'s manual and ask a structural engineer when unsure. Not engineering advice.
+- The sources PromptQuorum read on 23 December 2026 describe four mounts: railing clamps or hooks, wall brackets that need drilling, free-standing floor or ground stands, and ballasted flat-roof stands. According to a structural engineer writing for the German property-managers\' association VDIV (14 
+- Railing: VDIV says railings are load-bearing fall protection and that modules add wind load
+- Wall: the Technaxx manual (04/2023) says to ask a structural engineer, because every wall is different
+- Flat roof or terrace: the same manual gives ballast slab counts for wind zones 1 and 2 only
+- Ground or floor: the Universal bracket manual recommends expansion bolts instead of ballast in windy areas
+- Wind and snow limits are set per product, so compare the manual with your site before you buy
+- PromptQuorum read sources on 23 December 2026 that describe four mounts: railing, wall, floor or ground stand, and ballasted flat-roof stand. The surface and its structure decide which one fits.
+- A structural engineer writing for VDIV (14 April 2026) says balcony railings are load-bearing fall protection and that wind, not the roughly 25 kg of module and bracket, is the decisive load.
+- According to the German building institute DIBt (27 October 2023), modules of plug-in devices are not construction products, but the building parts that hold them must be suitable, for example to take wind loads.
+- The Verbraucherzentrale Energieberatung (29 January 2026) says the product standard DIN VDE V 0126-95 makes manufacturers state which areas their mounting systems suit, and the system must be designed for the loads at the installation site.
+- Manuals set limits per product: the Technaxx TX-230 mount is statically tested to wind zone 2 and snow zone 2, and the Universal bracket manual limits ballast mounting to low-wind areas.
+- In Germany, the Verbraucherzentrale says fixing outside the apartment needs the landlord\'s or the other owners\' consent, and § 554 BGB and § 20 WEG give tenants and owners a claim to it within limits; elsewhere the lease, association rules and state law decide.
+- Inspect the fastening: the Universal manual calls for periodic inspection at intervals of not more than one year, and the Technaxx manual warns that loose screws can let a module fall.
+- **On a railing, check the railing before the bracket: a structural engineer writing for the German property-managers\' association VDIV says balcony railings are load-bearing fall protection, and a module can turn an open bar or grille railing into a closed surface that catches wind.** According to 
+- The manual for the Technaxx TX-227/TX-230 balcony mount (dated 04/2023, read on 23 December 2026) tells buyers to check in advance that the railing, roof, wall or floor can carry the extra load, to fix the bracket at the top and at the bottom of the balcony so it can withstand stormy weather, to lif
+- In October 2023 the German building institute DIBt stated that the modules of plug-in solar devices are not construction products because they are not permanently built into the structure, while the building parts that carry them must be suitable, for example to take wind loads; modules that themsel
+- According to a structural engineer writing for VDIV, wind rather than weight is the main load that a railing-mounted balcony solar module adds.
+- A module on an open railing can act like a sail, so the railing, the bracket and the fixing points all need checking before you hang it.
+- **Wall mounting means drilling, so the wall, the anchors and the permission all need checking first.** The Technaxx manual (04/2023) says a facade mount needs a structural engineer, because every wall is different and has to carry the mount (given as up to 8.6 kg) plus the module. The anchor maker f
+- In Germany, the Verbraucherzentrale FAQ (dated 30 November 2026, read on 23 December 2026) says tenants must obtain the landlord\'s consent for plug-in solar and owners\' communities that of the other owners, and that refusal is allowed only where the installation would be unreasonable; refusal with
+- In the US, the New Jersey governor\'s press release of 1 September 2026 says the Garden State Balcony Solar Act (S2368/A4836) prevents landlords, homeowner associations and similar entities from broadly prohibiting qualifying plug-in devices of up to 1,200 W. PromptQuorum could not open the enacted 
+- This is general information, not legal or electrical advice. Confirm the rules that apply to you with your landlord, your owners\' association, the grid operator or a qualified professional.
+- **Ballast mounting avoids drilling, but the ballast figures in manuals belong to one product and one set of site assumptions.** In the Technaxx manual (04/2023), a free-standing mount on a bitumen flat roof or terrace is weighted with concrete slabs of 9 kg each: 5 at the front and 6 at the rear in 
+- The manual of the Universal Easy Solar Bracket Lite V2.0 from Xiamen Kseng (hosted by the retailer 123elec, read on 23 December 2026) describes bricks or other heavy objects as ballast, says the weight must be adjusted to the wind load and is only suitable for areas with low wind loads, and recommen
+- **Ground or floor mounting depends on the base, because there is no railing to carry the load: the manuals PromptQuorum read give either ballast or anchoring, and both depend on the product and the site.** The Technaxx manual says to place the module at ground level or centred on a flat roof and giv
+- **Tilt changes yield and wind load at the same time.** The Technaxx manual says the mounting angle (30°, 35° or 40° on its brackets), the orientation and the geographic location influence the yield, and the Universal bracket has an adjustable leg for the angle. According to the VDIV article, vertica
+- **The sources PromptQuorum read put wind load, not weight, first.** The VDIV article estimates that about three square metres of module area can produce wind forces of roughly three to five kN depending on wind zone and building height, which it equates to roughly 300 to 500 kg as pressure or suctio
+- The Verbraucherzentrale Energieberatung says in a press release of 29 January 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), read on 23 December 2026) that under the product standard DIN VDE V 0126-95, in force sin
+- Ratings differ widely by product. The Technaxx manual says its mount is statically tested for wind zone 2 and snow zone 2 (maximum 25 m/s and 158 kg/m²) and that higher loads have not been tested and may damage the product or the mounting location. A Seoul city government page last modified on 14 Ja
+- After installation, the Universal manual says purchasers should carry out periodic inspections and maintenance at intervals not exceeding one year, and the Technaxx manual says to use a torque wrench because loose screws can let the module fall and create a dangerous situation under the balcony. The
+- Under the German product standard DIN VDE V 0126-95, the Verbraucherzentrale says, the mounting system must be designed for the loads at the installation site.
+- Buy a mount whose manual names the wind and snow zones it was designed for, and compare them with your address and floor height.
+- A module that comes loose can hurt people or damage property below: the Technaxx manual warns that loose screws can let the module fall and create a dangerous situation under the balcony. Treat a manual\'s wind and snow limits as limits, not targets. General information, not engineering advice.
+- None of the sources PromptQuorum read on 23 December 2026 ranks methods by speed. The fischer press release (19 February 2026) says many systems attach to railings with brackets, while wall or floor mounting needs drilling, doweling and screwing.
+- Not for every method. According to fischer, railing brackets need no drilling, wall and floor mounting does, and the Technaxx and Universal manuals describe ballast mounting for flat roofs and floors without drilling.
+- The manuals PromptQuorum read describe adjustable angles on floor and flat-roof stands: the Technaxx brackets offer 30°, 35° and 40°, and the Universal bracket has an adjustable leg. A steeper tilt also enlarges the wind-exposed area, according to the VDIV article. The PVGIS tool can calculate the o
+- Yes, according to the manuals: the Technaxx manual lists railing, flat roof or terrace and wall mounting, and the Universal manual lists railing, wall and floor fixing.
+- How do I know if a mounting bracket is rated for enough wind load?
+- Read the manual for the wind and snow zones the maker names, for example wind zone 2 in the Technaxx manual, and compare them with your location and floor height. Under DIN VDE V 0126-95, the Verbraucherzentrale says, manufacturers must state which areas their mounting systems suit. For open railing
+- The manuals PromptQuorum read do not compare the two. The Universal manual says ballast is only suitable for areas with low wind loads and recommends expansion bolts in windy areas, and the Technaxx manual gives slab counts for wind zones 1 and 2 only.
+- Usually yes where the wall or railing is not yours: the Verbraucherzentrale says tenants need the landlord\'s consent and owners the consent of the other owners. Confirm permission before drilling, and check your lease or association rules.
+- Indirectly: the Technaxx manual says the mounting angle, the orientation and the geographic location influence the yield. See the sizing, yield and payback page for estimates.
+- In Germany, § 554 BGB gives a tenant a claim to permission unless the change cannot reasonably be expected of the landlord, and the Verbraucherzentrale says refusal without a reason or only for visual reasons is no longer allowed. In New Jersey, the governor\'s press release of 1 September 2026 says
+- The Verbraucherzentrale says plastic modules, which are smaller and lighter than standard glass modules, can suit a high balcony, while still recommending that you consider standard modules. The bracket\'s wind rating and the railing\'s own capacity still apply, so ask both makers.
+- Who pays if a module falls?
+- ADAC says in a guide of 24 March 2026 that damage to other people\'s property falls under private liability insurance and that damage from falling modules can usually be included at no extra charge. It advises reporting a new unit to your liability and household insurers. Check your own policy wordi
+- How often should I check the fastening?
+- The Universal manual says periodic inspections at intervals not exceeding one year, and priwatt advises checking after assembly and regularly. The Technaxx manual asks for a torque wrench at installation.
+- [How to install balcony solar](/balcony-solar/how-to-install-balcony-solar) — the installation steps beyond mounting
+- [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — registration, plug and consent rules in Germany
+- [Balcony solar sizing, yield and payback](/balcony-solar/balcony-solar-sizing-yield-payback) — how tilt and orientation affect output
+- [Balcony vs rooftop solar](/balcony-solar/balcony-vs-rooftop-solar) — when a roof system fits better
+- [What is balcony solar?](/balcony-solar/what-is-balcony-solar) — the basics
+- [Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — management consent for railing mounts in Korean apartments
+- [Balcony solar legal status in the US states](/balcony-solar/balcony-solar-legal-us-states) — state laws and landlord rules
+- Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026).
+- Railing, wall, floor or ground, or flat roof: this decides which methods can fit.
+- Check the structure and the manual limits
+- Ask whether the railing, wall or roof can carry the load, and compare the maker\'s wind and snow limits with your location.
+- Ask the landlord or owners\' association for consent before fixing to a railing or facade, and keep the reply in writing.
+- Fix it as the manual says and inspect it
+- Use the maker\'s fixings and torque values, then inspect the fastening at regular intervals.
+- No todas las instalaciones solares de balcón cuelgan de una barandilla: también se usan paredes, suelos y techos planos, y cada superficie añade cargas distintas al edificio. El 23 de diciembre de 2026 PromptQuorum leyó el artículo de un ingeniero de estructuras, páginas de una organización de consu
+- ¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026).
+- soporte para solar de balcón
+- **Según las fuentes que PromptQuorum leyó el 23 de diciembre de 2026, la superficie decide el montaje, y la carga de viento, más que el peso, es la fuerza principal en un soporte de barandilla, pared o techo.** Sigue el manual del fabricante y consulta a un ingeniero de estructuras si dudas. No es a
+- Las fuentes que PromptQuorum leyó el 23 de diciembre de 2026 describen cuatro montajes: pinzas o ganchos en la barandilla, soportes de pared que requieren taladrar, soportes independientes de suelo o jardín y soportes con lastre para techo plano. Según un ingeniero de estructuras que escribe para la
+- Barandilla: VDIV indica que las barandillas son protección contra caídas que soporta carga y que los módulos añaden carga de viento
+- Pared: el manual de Technaxx (04/2023) indica consultar a un ingeniero de estructuras, porque cada pared es distinta
+- Techo plano o terraza: el mismo manual da el número de losas de lastre solo para las zonas de viento 1 y 2
+- Suelo: el manual del soporte Universal recomienda pernos de expansión en lugar de lastre en zonas ventosas
+- Los límites de viento y nieve se fijan por producto: compara el manual con tu ubicación antes de comprar
+- Ángulo de inclinación y superficie al viento
+- PromptQuorum leyó el 23 de diciembre de 2026 fuentes que describen cuatro montajes: barandilla, pared, soporte de suelo o jardín y soporte con lastre para techo plano. La superficie y su estructura deciden cuál encaja.
+- Un ingeniero de estructuras que escribe para VDIV (14 de abril de 2026) indica que las barandillas de balcón son protección contra caídas que soporta carga y que el viento, no los unos 25 kg de módulo y soporte, es la carga decisiva.
+- Según el instituto alemán de técnica de la construcción DIBt (27 de octubre de 2023), los módulos de los dispositivos solares enchufables no son productos de construcción, pero los elementos del edificio que los sujetan deben ser adecuados, por ejemplo para absorber cargas de viento.
+- La Verbraucherzentrale Energieberatung (29 de enero de 2026) indica que la norma de producto DIN VDE V 0126-95 obliga a los fabricantes a declarar para qué zonas sirven sus sistemas de montaje, y que el sistema debe estar diseñado para las cargas del lugar de instalación.
+- Los manuales fijan límites por producto: el soporte Technaxx TX-230 está probado estáticamente para la zona de viento 2 y la zona de nieve 2, y el manual del soporte Universal limita el montaje con lastre a zonas de poco viento.
+- En Alemania, la Verbraucherzentrale indica que fijar algo fuera de la vivienda requiere el consentimiento del arrendador o de los demás propietarios, y el § 554 BGB y el § 20 WEG dan a inquilinos y propietarios un derecho a obtenerlo dentro de ciertos límites; en otros lugares deciden el contrato, l
+- Revisa la fijación: el manual Universal pide inspecciones periódicas a intervalos de no más de un año, y el manual de Technaxx advierte de que unos tornillos flojos pueden hacer caer un módulo.
+- **En una barandilla, revisa la barandilla antes que el soporte: un ingeniero de estructuras que escribe para la asociación alemana de administradores de fincas VDIV indica que las barandillas de balcón son protección contra caídas que soporta carga, y que un módulo puede convertir una barandilla abi
+- El manual del soporte de balcón Technaxx TX-227/TX-230 (fechado 04/2023, leído el 23 de diciembre de 2026) indica comprobar de antemano que la barandilla, el techo, la pared o el suelo pueden soportar la carga adicional, fijar el soporte arriba y abajo del balcón para que resista el mal tiempo, leva
+- En octubre de 2023 el instituto alemán de técnica de la construcción DIBt declaró que los módulos de los dispositivos solares enchufables no son productos de construcción porque no se integran de forma permanente en la estructura, mientras que los elementos del edificio que los soportan deben ser ad
+- Según un ingeniero de estructuras que escribe para VDIV, el viento, más que el peso, es la carga principal que añade un módulo solar de balcón montado en barandilla.
+- Un módulo en una barandilla abierta puede actuar como una vela, así que conviene revisar la barandilla, el soporte y los puntos de fijación antes de colgarlo.
+- **Montar en pared implica taladrar, así que primero hay que revisar la pared, los anclajes y el permiso.** El manual de Technaxx (04/2023) indica que un montaje en fachada requiere un ingeniero de estructuras, porque cada pared es distinta y debe soportar el soporte (indicado en hasta 8,6 kg) más el
+- En Alemania, las preguntas frecuentes de la Verbraucherzentrale (fechadas el 30 de noviembre de 2026, leídas el 23 de diciembre de 2026) indican que los inquilinos deben obtener el consentimiento del arrendador para la energía solar enchufable, y las comunidades de propietarios el de los demás propi
+- En EE. UU., el comunicado de prensa del gobernador de Nueva Jersey del 1 de septiembre de 2026 indica que la Garden State Balcony Solar Act (S2368/A4836) impide que arrendadores, asociaciones de propietarios y entidades similares prohíban de forma generalizada los dispositivos enchufables que cumpla
+- Esto es información general, no asesoramiento legal ni eléctrico. Confirma las normas que te afectan con tu arrendador, tu comunidad de propietarios, el operador de red o un profesional cualificado.
+- **El montaje con lastre evita taladrar, pero las cifras de lastre de los manuales corresponden a un producto y a unas hipótesis concretas del lugar.** En el manual de Technaxx (04/2023), un soporte independiente sobre un techo plano bituminoso o una terraza se carga con losas de hormigón de 9 kg cad
+- El manual del Universal Easy Solar Bracket Lite V2.0 de Xiamen Kseng (alojado por el minorista 123elec, leído el 23 de diciembre de 2026) describe ladrillos u otros objetos pesados como lastre, indica que el peso debe ajustarse a la carga de viento y que solo es adecuado para zonas con poca carga de
+- **El montaje en suelo o jardín depende de la base, porque no hay barandilla que soporte la carga: los manuales que PromptQuorum leyó dan lastre o anclaje, y ambos dependen del producto y del lugar.** El manual de Technaxx indica colocar el módulo a nivel del suelo o centrado en un techo plano y da u
+- Ángulo de inclinación y superficie al viento
+- **La inclinación cambia a la vez el rendimiento y la carga de viento.** El manual de Technaxx indica que el ángulo de montaje (30°, 35° o 40° en sus soportes), la orientación y la ubicación geográfica influyen en el rendimiento, y el soporte Universal tiene una pata regulable para el ángulo. Según e
+- **Las fuentes que PromptQuorum leyó ponen la carga de viento, no el peso, en primer lugar.** El artículo de VDIV estima que unos tres metros cuadrados de módulo pueden generar fuerzas de viento de aproximadamente tres a cinco kN según la zona de viento y la altura del edificio, lo que equipara a uno
+- La Verbraucherzentrale Energieberatung indica en un comunicado del 29 de enero de 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), leído el 23 de diciembre de 2026) que, según la norma de producto DIN VDE V 0126-95, 
+- Las clasificaciones varían mucho según el producto. El manual de Technaxx indica que su soporte está probado estáticamente para la zona de viento 2 y la zona de nieve 2 (máximo 25 m/s y 158 kg/m²) y que no se han probado cargas mayores, que podrían dañar el producto o el lugar de montaje. Una página
+- Tras la instalación, el manual Universal indica que los compradores deben realizar inspecciones y mantenimiento periódicos a intervalos no superiores a un año, y el manual de Technaxx indica usar una llave dinamométrica porque unos tornillos flojos pueden hacer caer el módulo y crear una situación p
+- Según la Verbraucherzentrale, con la norma alemana DIN VDE V 0126-95 el sistema de montaje debe estar diseñado para las cargas del lugar de instalación.
+- Elige un soporte cuyo manual nombre las zonas de viento y nieve para las que fue diseñado, y compáralas con tu dirección y la altura de tu planta.
+- Un módulo suelto puede herir a personas o dañar propiedades de abajo: el manual de Technaxx advierte de que unos tornillos flojos pueden hacer caer el módulo y crear una situación peligrosa bajo el balcón. Trata los límites de viento y nieve de un manual como límites, no como objetivos. Información 
+- Ninguna de las fuentes que PromptQuorum leyó el 23 de diciembre de 2026 clasifica los métodos por rapidez. El comunicado de fischer (19 de febrero de 2026) indica que muchos sistemas se fijan a barandillas con soportes, mientras que el montaje en pared o suelo requiere taladrar, colocar tacos y ator
+- No en todos los métodos. Según fischer, los soportes de barandilla no requieren taladrar y el montaje en pared y suelo sí; los manuales de Technaxx y Universal describen el montaje con lastre para techos planos y suelos sin taladrar.
+- Los manuales que PromptQuorum leyó describen ángulos regulables en soportes de suelo y techo plano: los soportes de Technaxx ofrecen 30°, 35° y 40°, y el soporte Universal tiene una pata regulable. Según el artículo de VDIV, una mayor inclinación también aumenta la superficie expuesta al viento. La 
+- Sí, según los manuales: el manual de Technaxx enumera montaje en barandilla, en techo plano o terraza y en pared, y el manual Universal enumera fijación en barandilla, pared y suelo.
+- ¿Cómo sé si mi soporte está clasificado para suficiente carga de viento?
+- Lee en el manual las zonas de viento y nieve que indica el fabricante, por ejemplo la zona de viento 2 en el manual de Technaxx, y compáralas con tu ubicación y la altura de tu planta. Según la Verbraucherzentrale, con DIN VDE V 0126-95 los fabricantes deben declarar para qué zonas sirven sus sistem
+- Los manuales que PromptQuorum leyó no comparan ambos. El manual Universal indica que el lastre solo es adecuado para zonas con poca carga de viento y recomienda pernos de expansión en zonas ventosas, y el manual de Technaxx da el número de losas solo para las zonas de viento 1 y 2.
+- Normalmente sí cuando la pared o la barandilla no es tuya: según la Verbraucherzentrale, los inquilinos necesitan el consentimiento del arrendador y los propietarios el de los demás propietarios. Confirma el permiso antes de taladrar y revisa tu contrato o las normas de la comunidad.
+- De forma indirecta: el manual de Technaxx indica que el ángulo de montaje, la orientación y la ubicación geográfica influyen en el rendimiento. Consulta la página de dimensionado, rendimiento y amortización para ver estimaciones.
+- En Alemania, el § 554 BGB da al inquilino derecho a exigir permiso salvo que no se pueda exigir razonablemente al arrendador, y la Verbraucherzentrale indica que ya no se permite rechazar sin motivo ni solo por razones estéticas. En Nueva Jersey, el comunicado del gobernador del 1 de septiembre de 2
+- La Verbraucherzentrale indica que los módulos de plástico, más pequeños y ligeros que los módulos estándar de vidrio, pueden servir para un balcón alto, aunque sigue recomendando valorar módulos estándar. La clasificación de viento del soporte y la capacidad de la propia barandilla siguen aplicándos
+- ¿Quién paga si se cae un módulo?
+- ADAC indica en una guía del 24 de marzo de 2026 que los daños a la propiedad de otras personas entran en el seguro de responsabilidad civil privada y que los daños por caída de módulos suelen poder incluirse sin coste adicional. Aconseja comunicar una unidad nueva a los seguros de responsabilidad ci
+- ¿Con qué frecuencia debo revisar la fijación?
+- El manual Universal indica inspecciones periódicas a intervalos no superiores a un año, y priwatt aconseja revisar tras el montaje y de forma periódica. El manual de Technaxx pide una llave dinamométrica en la instalación.
+- [Cómo instalar solar de balcón](/es/balcony-solar/how-to-install-balcony-solar) — los pasos de instalación más allá del montaje
+- [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro, enchufe y consentimiento en Alemania
+- [Dimensionado, rendimiento y amortización del solar de balcón](/es/balcony-solar/balcony-solar-sizing-yield-payback) — cómo afectan la inclinación y la orientación a la producción
+- [Solar de balcón frente a solar en tejado](/es/balcony-solar/balcony-vs-rooftop-solar) — cuándo encaja mejor un sistema de tejado
+- [Qué es el solar de balcón](/es/balcony-solar/what-is-balcony-solar) — lo básico
+- [Solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — consentimiento de la administración para soportes de barandilla en apartamentos coreanos
+- [Situación legal del solar de balcón en los estados de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — leyes estatales y normas para arrendadores
+- ¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026).
+- Barandilla, pared, suelo o jardín, o techo plano: esto decide qué métodos pueden encajar.
+- Revisa la estructura y los límites del manual
+- Pregunta si la barandilla, la pared o el techo pueden soportar la carga y compara los límites de viento y nieve del fabricante con tu ubicación.
+- Pide el consentimiento del arrendador o de la comunidad de propietarios antes de fijar algo a una barandilla o fachada y conserva la respuesta por escrito.
+- Fija según el manual e inspecciona
+- Usa los elementos de fijación y los pares de apriete del fabricante y luego inspecciona la fijación a intervalos regulares.
+- Nem toda instalação de energia solar de varanda fica pendurada em uma grade: paredes, pisos e telhados planos também são usados, e cada superfície impõe cargas diferentes ao edifício. Em 23 de dezembro de 2026, a PromptQuorum leu o artigo de um engenheiro de estruturas, páginas de uma entidade de de
+- Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026).
+- Compradores de energia solar de varanda que escolhem um método de fixação para a sua superfície específica
+- suporte para solar de varanda
+- **Segundo as fontes que a PromptQuorum leu em 23 de dezembro de 2026, a superfície define a fixação, e a carga de vento, mais do que o peso, é a principal força em um suporte de grade, parede ou telhado.** Siga o manual do fabricante e consulte um engenheiro de estruturas em caso de dúvida. Não é or
+- Quais são as minhas opções de fixação para energia solar de varanda?
+- As fontes que a PromptQuorum leu em 23 de dezembro de 2026 descrevem quatro tipos de fixação: braçadeiras ou ganchos na grade, suportes de parede que exigem furação, suportes independentes de piso ou solo e suportes com lastro para telhado plano. Segundo um engenheiro de estruturas que escreve para 
+- Grade: a VDIV afirma que as grades são proteção contra quedas que suporta carga e que os módulos acrescentam carga de vento
+- Parede: o manual da Technaxx (04/2023) manda consultar um engenheiro de estruturas, porque cada parede é diferente
+- Telhado plano ou terraço: o mesmo manual traz o número de placas de lastro apenas para as zonas de vento 1 e 2
+- Solo ou piso: o manual do suporte Universal recomenda parafusos de expansão em vez de lastro em áreas ventosas
+- Os limites de vento e neve são definidos por produto: compare o manual com o seu local antes de comprar
+- Ângulo de inclinação e área exposta ao vento
+- Em 23 de dezembro de 2026, a PromptQuorum leu fontes que descrevem quatro tipos de fixação: grade, parede, suporte de solo ou piso e suporte com lastro para telhado plano. A superfície e a sua estrutura definem qual serve.
+- Um engenheiro de estruturas que escreve para a VDIV (14 de abril de 2026) afirma que as grades de varanda são proteção contra quedas que suporta carga e que o vento, e não os cerca de 25 kg de módulo e suporte, é a carga decisiva.
+- Segundo o instituto alemão de tecnologia da construção DIBt (27 de outubro de 2023), os módulos dos dispositivos solares de tomada não são produtos de construção, mas os elementos do edifício que os sustentam precisam ser adequados, por exemplo para suportar cargas de vento.
+- A Verbraucherzentrale Energieberatung (29 de janeiro de 2026) afirma que a norma de produto DIN VDE V 0126-95 obriga os fabricantes a informar para quais áreas os seus sistemas de fixação servem, e que o sistema deve ser dimensionado para as cargas do local de instalação.
+- Os manuais definem limites por produto: o suporte Technaxx TX-230 foi testado estaticamente para a zona de vento 2 e a zona de neve 2, e o manual do suporte Universal limita a fixação com lastro a áreas de pouco vento.
+- Na Alemanha, a Verbraucherzentrale afirma que fixar algo fora do apartamento exige o consentimento do locador ou dos demais proprietários, e o § 554 BGB e o § 20 WEG dão a inquilinos e proprietários um direito a obtê-lo dentro de certos limites; em outros lugares, decidem o contrato, as regras do co
+- Inspecione a fixação: o manual Universal pede inspeções periódicas em intervalos de no máximo um ano, e o manual da Technaxx alerta que parafusos soltos podem fazer um módulo cair.
+- **Em uma grade, confira a grade antes do suporte: um engenheiro de estruturas que escreve para a associação alemã de administradores de condomínios VDIV afirma que as grades de varanda são proteção contra quedas que suporta carga, e que um módulo pode transformar uma grade aberta de barras ou treliç
+- O manual do suporte de varanda Technaxx TX-227/TX-230 (datado de 04/2023, lido em 23 de dezembro de 2026) manda conferir antes se a grade, o telhado, a parede ou o piso suportam a carga adicional, fixar o suporte em cima e embaixo da varanda para que resista a tempestades, levantar o módulo com pelo
+- Em outubro de 2023, o instituto alemão de tecnologia da construção DIBt declarou que os módulos de dispositivos solares de tomada não são produtos de construção porque não são embutidos de forma permanente na estrutura, enquanto os elementos do edifício que os sustentam precisam ser adequados, por e
+- Segundo um engenheiro de estruturas que escreve para a VDIV, o vento, mais do que o peso, é a principal carga que um módulo solar de varanda fixado na grade acrescenta.
+- Um módulo em uma grade aberta pode agir como uma vela, por isso a grade, o suporte e os pontos de fixação precisam ser conferidos antes de pendurá-lo.
+- **Fixar na parede exige furar, então a parede, as buchas e a autorização precisam ser conferidas primeiro.** O manual da Technaxx (04/2023) diz que uma fixação em fachada exige um engenheiro de estruturas, porque cada parede é diferente e precisa suportar o suporte (informado como até 8,6 kg) mais o
+- Na Alemanha, as perguntas frequentes da Verbraucherzentrale (datadas de 30 de novembro de 2026, lidas em 23 de dezembro de 2026) afirmam que inquilinos devem obter o consentimento do locador para a energia solar de tomada, e comunidades de proprietários o dos demais proprietários, e que a recusa só 
+- Nos EUA, o comunicado de imprensa do governador de Nova Jersey de 1.º de setembro de 2026 afirma que a Garden State Balcony Solar Act (S2368/A4836) impede que locadores, associações de proprietários e entidades semelhantes proíbam de forma ampla dispositivos de tomada que atendam aos requisitos, de 
+- Esta é uma informação geral, não é orientação jurídica nem elétrica. Confirme as regras que se aplicam a você com o seu locador, o seu condomínio, a distribuidora de energia ou um profissional qualificado.
+- **A fixação com lastro evita furar, mas os valores de lastro dos manuais pertencem a um produto e a premissas específicas do local.** No manual da Technaxx (04/2023), um suporte independente sobre um telhado plano betuminoso ou terraço recebe placas de concreto de 9 kg cada: 5 na frente e 6 atrás na
+- O manual do Universal Easy Solar Bracket Lite V2.0, da Xiamen Kseng (hospedado pela loja 123elec, lido em 23 de dezembro de 2026), descreve tijolos ou outros objetos pesados como lastro, diz que o peso deve ser ajustado à carga de vento e que só serve para áreas com pouca carga de vento, e recomenda
+- **A fixação no solo ou no piso depende da base, porque não há grade para suportar a carga: os manuais que a PromptQuorum leu trazem lastro ou ancoragem, e ambos dependem do produto e do local.** O manual da Technaxx manda posicionar o módulo ao nível do chão ou centralizado em um telhado plano e inf
+- Ângulo de inclinação e área exposta ao vento
+- **A inclinação muda ao mesmo tempo o rendimento e a carga de vento.** O manual da Technaxx diz que o ângulo de montagem (30°, 35° ou 40° nos seus suportes), a orientação e a localização geográfica influenciam o rendimento, e o suporte Universal tem uma perna ajustável para o ângulo. Segundo o artigo
+- **As fontes que a PromptQuorum leu colocam a carga de vento, e não o peso, em primeiro lugar.** O artigo da VDIV estima que cerca de três metros quadrados de módulo podem gerar forças de vento de aproximadamente três a cinco kN, conforme a zona de vento e a altura do edifício, o que ele equipara a c
+- A Verbraucherzentrale Energieberatung afirma em um comunicado de 29 de janeiro de 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), lido em 23 de dezembro de 2026) que, pela norma de produto DIN VDE V 0126-95, em vigo
+- As classificações variam muito conforme o produto. O manual da Technaxx diz que o seu suporte foi testado estaticamente para a zona de vento 2 e a zona de neve 2 (máximo de 25 m/s e 158 kg/m²) e que cargas maiores não foram testadas e podem danificar o produto ou o local de fixação. Uma página do go
+- Após a instalação, o manual Universal diz que os compradores devem realizar inspeções e manutenção periódicas em intervalos de no máximo um ano, e o manual da Technaxx manda usar um torquímetro porque parafusos soltos podem fazer o módulo cair e criar uma situação perigosa sob a varanda. O fabricant
+- Segundo a Verbraucherzentrale, pela norma alemã DIN VDE V 0126-95 o sistema de fixação deve ser dimensionado para as cargas do local de instalação.
+- Escolha um suporte cujo manual cite as zonas de vento e neve para as quais foi projetado e compare-as com o seu endereço e a altura do seu andar.
+- Um módulo solto pode ferir pessoas ou danificar bens abaixo: o manual da Technaxx alerta que parafusos soltos podem fazer o módulo cair e criar uma situação perigosa sob a varanda. Trate os limites de vento e neve de um manual como limites, não como metas. Informação geral, não é orientação de engen
+- Qual método de fixação é o mais rápido de instalar?
+- Nenhuma das fontes que a PromptQuorum leu em 23 de dezembro de 2026 classifica os métodos por rapidez. O comunicado da fischer (19 de fevereiro de 2026) diz que muitos sistemas se prendem a grades com suportes, enquanto a fixação em parede ou piso exige furar, colocar buchas e parafusar.
+- Preciso furar para fixar a energia solar de varanda?
+- Não em todos os métodos. Segundo a fischer, os suportes de grade dispensam furação e a fixação em parede e piso exige; os manuais da Technaxx e da Universal descrevem fixação com lastro em telhados planos e pisos sem furar.
+- Qual método de fixação dá o melhor ângulo de inclinação?
+- Os manuais que a PromptQuorum leu descrevem ângulos ajustáveis em suportes de piso e telhado plano: os suportes da Technaxx oferecem 30°, 35° e 40°, e o suporte Universal tem uma perna ajustável. Segundo o artigo da VDIV, uma inclinação maior também aumenta a área exposta ao vento. A ferramenta PVGI
+- Sim, segundo os manuais: o manual da Technaxx lista fixação em grade, em telhado plano ou terraço e em parede, e o manual Universal lista fixação em grade, parede e piso.
+- Como sei se o meu suporte tem classificação de vento suficiente?
+- Leia no manual as zonas de vento e neve que o fabricante indica, por exemplo a zona de vento 2 no manual da Technaxx, e compare-as com o seu local e a altura do seu andar. Segundo a Verbraucherzentrale, pela DIN VDE V 0126-95 os fabricantes devem informar para quais áreas os seus sistemas de fixação
+- A fixação com lastro é tão segura quanto a fixação com furos?
+- Os manuais que a PromptQuorum leu não comparam as duas. O manual Universal diz que o lastro só serve para áreas com pouca carga de vento e recomenda parafusos de expansão em áreas ventosas, e o manual da Technaxx traz o número de placas apenas para as zonas de vento 1 e 2.
+- Preciso de autorização do proprietário ou do condomínio para fixar na parede?
+- Em geral sim, quando a parede ou a grade não é sua: segundo a Verbraucherzentrale, inquilinos precisam do consentimento do locador e proprietários do consentimento dos demais proprietários. Confirme a autorização antes de furar e confira o seu contrato ou as regras do condomínio.
+- O método de fixação afeta quanto o meu painel produz?
+- De forma indireta: o manual da Technaxx diz que o ângulo de montagem, a orientação e a localização geográfica influenciam o rendimento. Veja a página de dimensionamento, rendimento e retorno para estimativas.
+- O meu locador pode proibir um painel na grade?
+- Na Alemanha, o § 554 BGB dá ao inquilino um direito à autorização, salvo se não for razoável exigir isso do locador, e a Verbraucherzentrale afirma que recusar sem motivo ou apenas por razões visuais deixou de ser permitido. Em Nova Jersey, o comunicado do governador de 1.º de setembro de 2026 afirm
+- Painéis de plástico leves podem ser usados em uma varanda alta?
+- A Verbraucherzentrale afirma que módulos de plástico, menores e mais leves que os módulos padrão de vidro, podem servir para uma varanda alta, mas continua recomendando avaliar módulos padrão. A classificação de vento do suporte e a capacidade da própria grade continuam valendo: consulte os dois fab
+- Quem paga se um módulo cair?
+- A ADAC afirma em um guia de 24 de março de 2026 que danos à propriedade de outras pessoas entram no seguro de responsabilidade civil privada e que danos por queda de módulos geralmente podem ser incluídos sem custo adicional. Ela recomenda comunicar uma unidade nova aos seguros de responsabilidade c
+- Com que frequência devo conferir a fixação?
+- O manual Universal diz inspeções periódicas em intervalos de no máximo um ano, e a priwatt recomenda conferir após a montagem e regularmente. O manual da Technaxx pede um torquímetro na instalação.
+- [Como instalar energia solar de varanda](/pt/balcony-solar/how-to-install-balcony-solar) — as etapas de instalação além da fixação
+- [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro, tomada e consentimento na Alemanha
+- [Dimensionamento, rendimento e retorno da energia solar de varanda](/pt/balcony-solar/balcony-solar-sizing-yield-payback) — como inclinação e orientação afetam a produção
+- [Solar de varanda ou solar no telhado](/pt/balcony-solar/balcony-vs-rooftop-solar) — quando um sistema de telhado serve melhor
+- [O que é energia solar de varanda](/pt/balcony-solar/what-is-balcony-solar) — o básico
+- [Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — consentimento da administração para suportes de grade em apartamentos coreanos
+- [Situação legal da energia solar de varanda nos estados dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — leis estaduais e regras para locadores
+- Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026).
+- Compradores de energia solar de varanda que escolhem um método de fixação para a sua superfície específica
+- Identifique a superfície de fixação disponível
+- Grade, parede, piso ou solo, ou telhado plano: isso define quais métodos podem servir.
+- Confira a estrutura e os limites do manual
+- Pergunte se a grade, a parede ou o telhado suportam a carga e compare os limites de vento e neve do fabricante com o seu local.
+- Peça o consentimento do locador ou do condomínio antes de fixar algo em uma grade ou fachada e guarde a resposta por escrito.
+- Fixe conforme o manual e inspecione
+- Use as fixações e os torques indicados pelo fabricante e depois inspecione a fixação em intervalos regulares.
+- لا تُثبَّت الطاقة الشمسية على الشرفة في الدرابزين فقط، فالجدران والأرض والأسطح المستوية تُستخدم أيضًا، ولكل سطح تأثير مختلف في المبنى. قرأت PromptQuorum في 23 ديسمبر 2026 مقالة لمهندس إنشائي وصفحات لجمعية مستهلكين ولمعهد ألماني لتقنيات البناء وإعلانًا عن معيار ودليلَي تركيب لحاملين، لتلخيص ما يجب فح
+- درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026).
+- مشترو الطاقة الشمسية للشرفات الذين يختارون طريقة تركيب تناسب موقعهم
+- حامل ألواح شمسية للدرابزين
+- تثبيت لوح شمسي على الحائط
+- حمل الرياح على الألواح الشمسية
+- **وفق المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026، يحدد السطح طريقة التركيب، ويكون حمل الرياح لا الوزن القوة الرئيسية على حامل الدرابزين أو الحائط أو السطح.** اتبع دليل مُصنّع الحامل واسأل مهندسًا إنشائيًا عند الشك. ليست استشارة هندسية.
+- ما طرق تركيب الطاقة الشمسية على الشرفة؟
+- تصف المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026 أربع طرق: مشابك أو خطاطيف على الدرابزين، وحوامل حائطية تتطلب الثقب، وحوامل مستقلة للأرض أو الحديقة، وحوامل للسطح المستوي تُثقَّل بأوزان. وبحسب مهندس إنشائي يكتب لاتحاد مديري العقارات الألماني VDIV (14 أبريل 2026)، فإن الأهم في تركيب الدرابزين هو
+- الدرابزين: يصفه VDIV بأنه حاجز سقوط يتحمل أحمالًا وينبّه إلى حمل الرياح الذي تضيفه الألواح
+- الحائط: يوصي دليل Technaxx (أبريل 2023) باستشارة مهندس إنشائي لأن كل حائط مختلف
+- السطح المستوي أو التراس: يذكر الدليل نفسه عدد ألواح التثقيل لمنطقتَي الرياح 1 و2 فقط
+- الأرض: يوصي دليل حامل Universal بمسامير توسّع بدل التثقيل في المناطق كثيرة الرياح
+- تختلف حدود حمل الرياح والثلوج بحسب المنتج: قارن الدليل بموقعك قبل الشراء
+- التركيب على الأرض أو في الحديقة
+- زاوية الميل ومساحة التعرض للرياح
+- قرأت PromptQuorum في 23 ديسمبر 2026 مصادر تصف أربع طرق تركيب: الدرابزين والحائط وحامل الأرض أو الحديقة وحامل السطح المستوي المُثقَّل. يعتمد الاختيار على السطح وبنيته.
+- يصف مهندس إنشائي يكتب لـ VDIV (14 أبريل 2026) درابزين الشرفات بأنه حاجز سقوط يتحمل أحمالًا، ويقول إن الحاسم ليس وزن اللوح والحامل البالغ نحو 25 كغ بل الرياح.
+- وفق المعهد الألماني لتقنيات البناء (DIBt، 27 أكتوبر 2023)، ألواح الأجهزة الشمسية القابلة للتوصيل ليست منتجات بناء، لكن أجزاء المبنى التي تحملها يجب أن تكون مناسبة، مثلًا لتحمل أحمال الرياح.
+- توضح استشارات الطاقة لدى مراكز المستهلكين (29 يناير 2026) أن المعيار DIN VDE V 0126-95 يُلزم المُصنّع ببيان المناطق التي يناسبها نظام التثبيت المرفق، وأن النظام يجب أن يُصمَّم للأحمال المتوقعة في موقع التركيب.
+- تضع الأدلة حدودًا لكل منتج: يُقال إن حامل Technaxx TX-230 اختُبر ساكنيًا لمنطقة الرياح 2 ومنطقة الثلوج 2، ويقصر دليل حامل Universal التثقيل على المناطق قليلة الرياح.
+- في ألمانيا، بحسب مركز المستهلكين، يتطلب التثبيت خارج الوحدة السكنية موافقة المؤجر أو باقي الملاك؛ وتمنح المادة 554 من القانون المدني والمادة 20 من قانون ملكية الشقق المستأجرين والملاك حق الطلب ضمن حدود. وفي أماكن أخرى يحسم الأمر عقد الإيجار ولوائح المبنى والقانون المحلي.
+- افحص التثبيت بعد التركيب: يطلب دليل Universal فحصًا دوريًا بفاصل لا يتجاوز عامًا، ويحذّر دليل Technaxx من أن البراغي المرتخية قد تُسقط اللوح.
+- **عند التركيب على الدرابزين افحص الدرابزين أولًا ثم الحامل: يصف مهندس إنشائي يكتب لاتحاد مديري العقارات الألماني VDIV درابزين الشرفات بأنه حاجز سقوط يتحمل أحمالًا، وقد يحوّل اللوح الدرابزين المفتوح ذا القضبان أو الشبكة إلى سطح مغلق يلتقط الرياح.** وبحسب المقالة ([VDIV، 14 أبريل 2026](https://vdiv.de
+- يطلب دليل حامل الطاقة الشمسية للشرفات Technaxx TX-227/TX-230 (إصدار أبريل 2023، قُرئ في 23 ديسمبر 2026) التحقق قبل التركيب من أن الدرابزين أو السقف أو الحائط أو الأرض يتحمل الحمل الإضافي، وتثبيت الحامل في أعلى الشرفة وأسفلها ليقاوم الطقس العاصف، ورفع اللوح بشخصين على الأقل، وشدّ براغي M8 بمفتاح عزم 
+- في أكتوبر 2023 ذكر المعهد الألماني لتقنيات البناء (DIBt) أن ألواح الأجهزة الشمسية القابلة للتوصيل ليست منتجات بناء لأنها لا تُدمج في المبنى بصورة دائمة، بينما يجب أن تكون أجزاء المبنى التي تحملها مناسبة، مثلًا لتحمل أحمال الرياح؛ أما الألواح التي لها وظيفة للمبنى، مثل الحماية من السقوط، فهي منتجات ب
+- بحسب مهندس إنشائي يكتب لـ VDIV، فإن الأهم في الطاقة الشمسية المثبتة على درابزين الشرفة هو حمل الرياح الإضافي لا الوزن.
+- قد يعمل اللوح على درابزين مفتوح كشراع، لذا يجب فحص الدرابزين والحامل ونقاط التثبيت قبل التعليق.
+- **التركيب على الحائط يعني الثقب، لذا افحص الحائط والمسامير والإذن أولًا.** يقول دليل Technaxx (أبريل 2023) إن التركيب على الواجهة يتطلب سؤال مهندس إنشائي لأن كل حائط مختلف، وإن على الحائط أن يتحمل الحامل (المذكور بوزن يصل إلى 8.6 كغ) واللوح. وتكتب شركة fischer المصنّعة للمسامير في بيان صحفي بتاريخ 1
+- في ألمانيا، توضح الأسئلة الشائعة لدى مركز المستهلكين (نسخة 30 نوفمبر 2026، قُرئت في 23 ديسمبر 2026) أن المستأجرين يحتاجون إلى موافقة المؤجر للأجهزة الشمسية القابلة للتوصيل وأن مجتمعات الملاك تحتاج إلى موافقة باقي الملاك، وأن الرفض جائز فقط إذا كان التركيب غير مقبول، وأن الرفض بلا سبب أو لأسباب جمالي
+- في الولايات المتحدة، يذكر بيان صحفي لحاكم نيو جيرسي بتاريخ 1 سبتمبر 2026 أن قانون Garden State Balcony Solar Act (S2368/A4836) يمنع المؤجرين وجمعيات الملاك ونحوها من الحظر الشامل للأجهزة القابلة للتوصيل المؤهلة حتى 1,200 W. لم تتمكن PromptQuorum من فتح نص القانون المُقَرّ على موقع المجلس التشريعي (ل
+- هذه معلومات عامة وليست استشارة قانونية أو كهربائية. تحقق من القواعد المنطبقة عليك مع المؤجر أو مجتمع الملاك أو مشغّل الشبكة أو مختص.
+- **يتجنب التثقيل الثقب، لكن أرقام الأثقال في الأدلة تخص منتجًا بعينه وافتراضات محددة عن الموقع.** يصف دليل Technaxx (أبريل 2023) لحامل مستقل على سطح مستوٍ مغطى بالقار أو تراس تثقيلًا بألواح خرسانية وزن كل منها 9 كغ: 5 في الأمام و6 في الخلف في منطقة الرياح 1، و5 في الأمام و7 في الخلف في منطقة الرياح 2
+- يذكر دليل «Universal Easy Solar Bracket Lite V2.0» من Xiamen Kseng (تستضيفه شركة البيع 123elec، قُرئ في 23 ديسمبر 2026) الطوب أو أشياء ثقيلة أخرى للتثقيل، ويقول إن الوزن يجب أن يطابق حمل الرياح، وإن الطريقة تناسب فقط المناطق ذات أحمال الرياح المنخفضة، ويوصي بمسامير توسّع في المناطق كثيرة الرياح.
+- التركيب على الأرض أو في الحديقة
+- **على الأرض أو في الحديقة لا يوجد درابزين يحمل الحمل، لذا تهم الركيزة: تذكر الأدلة التي قرأتها PromptQuorum التثقيل أو التثبيت بالمسامير، وكلاهما يتوقف على المنتج والموقع.** يقول دليل Technaxx إن اللوح يوضع على مستوى الأرض أو في وسط سطح مستوٍ، ويذكر ميلًا أقصى للأرض قدره 5°. ويسمح دليل حامل Universa
+- زاوية الميل ومساحة التعرض للرياح
+- **يغيّر الميل الإنتاج وحمل الرياح معًا.** يقول دليل Technaxx إن زاوية التركيب (30° أو 35° أو 40° في حواملها) والاتجاه والموقع الجغرافي تؤثر في الإنتاج، ولدى حامل Universal ساق قابلة للضبط للزاوية. وبحسب مقالة VDIV، تقلل الألواح الرأسية مساحة التعرض للرياح، بينما يزيد الميل إلى نحو 20 إلى 35 درجة الم
+- **تضع المصادر التي قرأتها PromptQuorum حمل الرياح قبل الوزن.** تقدّر مقالة VDIV أن نحو ثلاثة أمتار مربعة من الألواح قد تولّد قوى رياح تقارب 3 إلى 5 kN بحسب منطقة الرياح وارتفاع المبنى، وتعادل ذلك بنحو 300 إلى 500 كغ من الضغط أو الشفط، وتحيل إلى DIN EN 1991-1-4/NA للحساب. وتصف الشرفات المفتوحة في الط
+- توضح استشارات الطاقة لدى مراكز المستهلكين في بيان صحفي بتاريخ 29 يناير 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)، قُرئ في 23 ديسمبر 2026) أنه بموجب معيار المنتج DIN VDE V 0126-95، المطبّق منذ 1 ديسمبر 2025 على 
+- تختلف الفئات كثيرًا بين المنتجات. يقول دليل Technaxx إن الحامل اختُبر ساكنيًا لمنطقة الرياح 2 ومنطقة الثلوج 2 (حتى 25 m/s و158 kg/m²)، وإن الأحمال الأعلى لم تُختبر وقد تتلف المنتج أو موضع التركيب. وتوضح صفحة لإدارة مدينة سيول، عُدّلت آخر مرة في 14 يناير 2020، أن موردي أجهزة الشرفات المدعومة كان عليه
+- بعد التركيب، يطلب دليل Universal من المشترين فحصًا وصيانة دوريين بفاصل لا يتجاوز عامًا، ويطلب دليل Technaxx استخدام مفتاح عزم لأن البراغي المرتخية قد تُسقط اللوح وتخلق موقفًا خطرًا أسفل الشرفة. وتنصح شركة priwatt في دليل حُدّث في 27 يوليو 2026 بفحص إحكام جميع البراغي والمشابك بعد التركيب ثم بانتظام.
+- بحسب مركز المستهلكين، يشترط معيار المنتج الألماني DIN VDE V 0126-95 أن يُصمَّم نظام التثبيت للأحمال المتوقعة في موقع التركيب.
+- اختر حاملًا يذكر دليله مناطق الرياح والثلوج التي صُمّم لها، وقارنها بعنوانك وطابقك.
+- قد يؤذي اللوح المنفصل الناس أو يتلف ما تحته: يحذّر دليل Technaxx من أن البراغي المرتخية قد تُسقط اللوح وتخلق موقفًا خطرًا أسفل الشرفة. تعامل مع حدود الرياح والثلوج في الدليل على أنها حدود قصوى لا أهداف. معلومات عامة وليست استشارة هندسية.
+- أي طريقة تركيب هي الأسرع؟
+- لا يرتّب أي من المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026 الطرق بحسب السرعة. يذكر بيان fischer (19 فبراير 2026) أن كثيرًا من الأنظمة يمكن تثبيتها بحوامل على الدرابزين، بينما يتطلب التركيب على الحائط أو الأرض الثقب والتثبيت بالمسامير والبراغي.
+- هل يجب أن أثقب لتركيب الطاقة الشمسية على الشرفة؟
+- ليس في كل الطرق. بحسب fischer لا تتطلب حوامل الدرابزين ثقبًا، أما التركيب على الحائط والأرض فيتطلبه؛ ويصف دليلا Technaxx وUniversal التثقيل بلا ثقب للأسطح المستوية والأرض.
+- أي طريقة تركيب تتيح أفضل زاوية ميل؟
+- تصف الأدلة التي قرأتها PromptQuorum زوايا قابلة للضبط في حوامل الأرض والسطح المستوي: حوامل Technaxx بزوايا 30° و35° و40°، وحامل Universal بساق قابلة للضبط. وبحسب مقالة VDIV يزيد الميل الأكبر أيضًا مساحة التعرض للرياح. وتستطيع أداة PVGIS حساب زاوية الميل المثلى لعنوانك.
+- هل يمكن التركيب بلا شرفة؟
+- نعم بحسب الأدلة: يذكر دليل Technaxx التركيب على الدرابزين أو السطح المستوي أو التراس أو الحائط، ويذكر دليل Universal التثبيت على الدرابزين والحائط والأرض.
+- كيف أعرف أن حاملي مصمم لحمل رياح كافٍ؟
+- اقرأ في الدليل مناطق الرياح والثلوج التي يذكرها المُصنّع، مثل منطقة الرياح 2 في دليل Technaxx، وقارنها بموقعك وطابقك. وبحسب مركز المستهلكين، يوجب DIN VDE V 0126-95 على المُصنّع بيان المناطق التي تناسبها أنظمة التثبيت. وللدرابزين المفتوح في الطوابق العليا يوصي VDIV بتقييم إنشائي.
+- هل التثقيل آمن مثل التركيب بالثقب؟
+- لا تقارن الأدلة التي قرأتها PromptQuorum بينهما. يقول دليل Universal إن التثقيل يناسب فقط المناطق ذات أحمال الرياح المنخفضة ويوصي بمسامير توسّع في المناطق كثيرة الرياح؛ ويذكر دليل Technaxx عدد الألواح لمنطقتَي الرياح 1 و2 فقط.
+- هل أحتاج إلى إذن المؤجر أو مجتمع الملاك للتركيب على الحائط؟
+- غالبًا نعم إذا لم يكن الحائط أو الدرابزين ملكك: بحسب مركز المستهلكين يحتاج المستأجرون إلى موافقة المؤجر ويحتاج الملاك إلى موافقة باقي الملاك. اطلب الإذن قبل الثقب وراجع عقد الإيجار أو لوائح المبنى.
+- هل تؤثر طريقة التركيب في إنتاج اللوح؟
+- بصورة غير مباشرة: يقول دليل Technaxx إن زاوية التركيب والاتجاه والموقع الجغرافي تؤثر في الإنتاج. وللتقديرات راجع صفحة الحجم والإنتاج والاسترداد.
+- هل يستطيع مؤجري منع اللوح على الدرابزين؟
+- في ألمانيا تمنح المادة 554 من القانون المدني المستأجر حق طلب الإذن ما لم يكن من غير المقبول طلبه من المؤجر، وبحسب مركز المستهلكين لم يعد الرفض بلا سبب أو لأسباب جمالية فقط مسموحًا. وفي نيو جيرسي يذكر بيان الحاكم بتاريخ 1 سبتمبر 2026 أن القانون الجديد يمنع المؤجرين من الحظر الشامل للأجهزة المؤهلة. وف
+- يقول مركز المستهلكين إن الألواح البلاستيكية الأصغر والأخف من الألواح القياسية الزجاجية مناسبة لشرفة مرتفعة، مع مواصلة التوصية بالنظر في الألواح القياسية. ويبقى تصنيف حمل الرياح للحامل وقدرة الدرابزين على التحمل ذا صلة: اسأل المُصنّعَين.
+- توضح ADAC في دليل بتاريخ 24 مارس 2026 أن الأضرار بممتلكات الغير تندرج تحت تأمين المسؤولية الخاصة وأن الأضرار الناتجة عن سقوط لوح يمكن عادة تضمينها دون رسوم إضافية. وتنصح بإبلاغ شركات تأمين المسؤولية والمحتويات المنزلية بالجهاز الجديد. راجع صياغة وثيقتك أنت.
+- كم مرة يجب أن أفحص التثبيت؟
+- يذكر دليل Universal فحصًا دوريًا بفاصل لا يتجاوز عامًا، وتنصح priwatt بالفحص بعد التركيب ثم بانتظام. ويطلب دليل Technaxx مفتاح عزم عند التركيب.
+- [كيفية تركيب الطاقة الشمسية على الشرفة](/ar/balcony-solar/how-to-install-balcony-solar) — خطوات التركيب بعد التثبيت
+- [قواعد الطاقة الشمسية للشرفات في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والقابس والموافقة في ألمانيا
+- [حجم الطاقة الشمسية للشرفة وإنتاجها واسترداد تكلفتها](/ar/balcony-solar/balcony-solar-sizing-yield-payback) — كيف يؤثر الميل والاتجاه في الإنتاج
+- [الطاقة الشمسية للشرفة مقابل السطح](/ar/balcony-solar/balcony-vs-rooftop-solar) — متى يناسب نظام السطح أكثر
+- [ما هي الطاقة الشمسية للشرفات؟](/ar/balcony-solar/what-is-balcony-solar) — الأساسيات
+- [الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — موافقة الإدارة على حوامل الدرابزين في المجمعات الكورية
+- [قوانين الطاقة الشمسية للشرفات في الولايات الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) — قوانين الولايات وقواعد المؤجرين
+- درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026).
+- مشترو الطاقة الشمسية للشرفات الذين يختارون طريقة تركيب تناسب موقعهم
+- كيف تختار طريقة تركيب الطاقة الشمسية على الشرفة
+- الدرابزين أم الحائط أم الأرض أم السطح المستوي: هذا يحدد الطرق الممكنة.
+- تحقق من أن الدرابزين أو الحائط أو السطح يتحمل الحمل، وقارن حدود الرياح والثلوج لدى المُصنّع بموقعك.
+- اطلب موافقة المؤجر أو مجتمع الملاك قبل التثبيت في الدرابزين أو الواجهة، واحصل على الرد كتابةً.
+- استخدم المثبتات وعزوم الشد التي يحددها المُصنّع، ثم افحص التثبيت على فترات منتظمة.
+- Nicht jedes Balkonkraftwerk hängt am Geländer: Auch Wände, Böden und Flachdächer werden genutzt, und jede Fläche belastet das Gebäude anders. PromptQuorum hat am 23. Dezember 2026 den Artikel eines Statikers, Seiten einer Verbraucherzentrale und eines Bautechnik-Instituts, eine Normmitteilung und zw
+- Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026).
+- Käufer von Balkonkraftwerken, die eine Montageart für ihre konkrete Fläche wählen
+- Balkonkraftwerk Befestigung
+- **Nach den Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, entscheidet die Fläche über die Montage, und die Windlast ist die Hauptkraft bei Geländer-, Wand- und Dachmontage, nicht das Gewicht.** Folgen Sie der Anleitung des Halterungsherstellers und fragen Sie im Zweifel einen Statiker. 
+- Welche Montagemöglichkeiten gibt es für ein Balkonkraftwerk?
+- Die Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, beschreiben vier Montagearten: Klemmen oder Haken am Geländer, Wandhalterungen mit Bohren, freistehende Boden- oder Gartenständer und beschwerte Flachdach-Ständer. Laut einem Statiker, der für den Verband der Immobilienverwalter VDIV sc
+- Geländer: VDIV nennt Geländer tragende Absturzsicherungen und weist auf die zusätzliche Windlast durch Module hin
+- Wand: Die Technaxx-Anleitung (04/2023) rät zu einem Statiker, weil jede Wand anders ist
+- Flachdach oder Terrasse: Dieselbe Anleitung nennt Ballastplatten nur für die Windzonen 1 und 2
+- Boden: Die Anleitung der Universal-Halterung empfiehlt in windigen Gebieten Expansionsdübel statt Ballast
+- Wind- und Schneelastgrenzen gelten je Produkt: Vergleichen Sie die Anleitung vor dem Kauf mit Ihrem Standort
+- Neigungswinkel und Windangriffsfläche
+- PromptQuorum hat am 23. Dezember 2026 Quellen gelesen, die vier Montagearten beschreiben: Geländer, Wand, Boden- oder Gartenständer und beschwerter Flachdach-Ständer. Die Fläche und ihre Konstruktion entscheiden, welche passt.
+- Ein Statiker, der für den VDIV schreibt (14. April 2026), nennt Balkongeländer tragende Absturzsicherungen und sagt, dass nicht die rund 25 kg von Modul und Halterung, sondern der Wind die entscheidende Last ist.
+- Laut dem Deutschen Institut für Bautechnik (DIBt, 27. Oktober 2023) sind die Module von Steckersolar-Geräten keine Bauprodukte, doch die Bauteile, an denen sie befestigt werden, müssen geeignet sein, zum Beispiel zur Aufnahme von Windlasten.
+- Die Energieberatung der Verbraucherzentrale (29. Januar 2026) erklärt, dass die Produktnorm DIN VDE V 0126-95 Hersteller verpflichtet, anzugeben, für welche Bereiche ihre Montagesysteme geeignet sind, und dass das System für die am Installationsort zu erwartenden Belastungen ausgelegt sein muss.
+- Die Anleitungen setzen Grenzen je Produkt: Die Technaxx-Halterung TX-230 ist statisch für Windlastzone 2 und Schneelastzone 2 geprüft, und die Anleitung der Universal-Halterung beschränkt die Ballastmontage auf windarme Gebiete.
+- In Deutschland braucht eine Befestigung außerhalb der Wohnung laut Verbraucherzentrale die Zustimmung der Vermietenden oder der anderen Eigentümer; § 554 BGB und § 20 WEG geben Mietern und Eigentümern darauf innerhalb von Grenzen einen Anspruch. Anderswo entscheiden Mietvertrag, Hausregeln und Lande
+- Prüfen Sie die Befestigung: Die Universal-Anleitung verlangt regelmäßige Kontrollen in Abständen von höchstens einem Jahr, und die Technaxx-Anleitung warnt, dass lockere Schrauben ein Modul herabfallen lassen können.
+- **Prüfen Sie am Geländer zuerst das Geländer, dann die Halterung: Ein Statiker, der für den Verband der Immobilienverwalter VDIV schreibt, nennt Balkongeländer tragende Absturzsicherungen, und ein Modul kann ein offenes Stab- oder Gittergeländer in eine geschlossene Fläche verwandeln, die Wind fängt
+- Die Anleitung der Balkonkraftwerk-Halterung Technaxx TX-227/TX-230 (Stand 04/2023, gelesen am 23. Dezember 2026) verlangt, vorab zu prüfen, ob Geländer, Dach, Wand oder Boden die zusätzliche Last tragen, die Halterung oben und unten am Balkon zu befestigen, damit sie stürmischem Wetter standhält, da
+- Im Oktober 2023 teilte das Deutsche Institut für Bautechnik (DIBt) mit, dass die Module von Steckersolar-Geräten keine Bauprodukte sind, weil sie nicht dauerhaft in die bauliche Anlage eingebaut werden, während die Bauteile, die sie tragen, geeignet sein müssen, zum Beispiel zur Aufnahme von Windlas
+- Laut einem Statiker, der für den VDIV schreibt, ist bei einem Balkonkraftwerk am Geländer vor allem die zusätzliche Windlast entscheidend, nicht das Gewicht.
+- Ein Modul an einem offenen Geländer kann wie ein Segel wirken, deshalb müssen Geländer, Halterung und Befestigungspunkte vor dem Einhängen geprüft werden.
+- **Wandmontage heißt bohren, deshalb müssen Wand, Dübel und Erlaubnis zuerst geprüft werden.** Die Technaxx-Anleitung (04/2023) sagt, dass für die Montage an der Fassade ein Statiker zu fragen ist, weil jede Wand anders ist und die Halterung (mit bis zu 8,6 kg angegeben) plus das Modul tragen muss. D
+- In Deutschland erklärt die FAQ der Verbraucherzentrale (Stand 30. November 2026, gelesen am 23. Dezember 2026), dass Mieter die Zustimmung der Vermietenden für Steckersolar einholen müssen und Eigentümergemeinschaften die der anderen Eigentümer und dass eine Ablehnung nur zulässig ist, wenn die Inst
+- In den USA erklärt die Pressemitteilung des Gouverneurs von New Jersey vom 1. September 2026, dass der Garden State Balcony Solar Act (S2368/A4836) Vermieter, Eigentümergemeinschaften und ähnliche Stellen daran hindert, qualifizierende Steckergeräte bis 1.200 W pauschal zu verbieten. PromptQuorum ko
+- Das ist eine allgemeine Information, keine Rechts- oder Elektroberatung. Klären Sie die für Sie geltenden Regeln mit Ihrem Vermieter, Ihrer Eigentümergemeinschaft, dem Netzbetreiber oder einer Fachperson.
+- **Ballastmontage vermeidet das Bohren, doch die Ballastangaben in Anleitungen gehören zu einem Produkt und zu bestimmten Annahmen für den Standort.** In der Technaxx-Anleitung (04/2023) wird ein freistehender Ständer auf einem Bitumen-Flachdach oder einer Terrasse mit Betonplatten zu je 9 kg beschwe
+- Die Anleitung der Universal Easy Solar Bracket Lite V2.0 von Xiamen Kseng (vom Händler 123elec bereitgestellt, gelesen am 23. Dezember 2026) beschreibt Ziegel oder andere schwere Gegenstände als Ballast, sagt, dass das Gewicht an die Windlast anzupassen ist und nur für Gebiete mit geringen Windlaste
+- **Bei der Boden- oder Gartenmontage kommt es auf den Untergrund an, weil kein Geländer die Last trägt: Die Anleitungen, die PromptQuorum gelesen hat, nennen Ballast oder Verankerung, und beides hängt vom Produkt und vom Standort ab.** Die Technaxx-Anleitung sagt, das Modul sei auf Bodenhöhe oder mit
+- Neigungswinkel und Windangriffsfläche
+- **Die Neigung verändert Ertrag und Windlast zugleich.** Die Technaxx-Anleitung sagt, dass der Montagewinkel (30°, 35° oder 40° an ihren Halterungen), die Ausrichtung und der geografische Standort den Ertrag beeinflussen, und die Universal-Halterung hat ein verstellbares Bein für den Winkel. Laut dem
+- **Die Quellen, die PromptQuorum gelesen hat, stellen die Windlast an die erste Stelle, nicht das Gewicht.** Der VDIV-Artikel schätzt, dass etwa drei Quadratmeter Modulfläche je nach Windzone und Gebäudehöhe Windkräfte von etwa drei bis fünf kN erzeugen können, was er mit etwa 300 bis 500 kg als Druc
+- Die Energieberatung der Verbraucherzentrale erklärt in einer Pressemitteilung vom 29. Januar 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), gelesen am 23. Dezember 2026), dass Hersteller nach der Produktnorm DIN VD
+- Die Einstufungen unterscheiden sich stark je Produkt. Die Technaxx-Anleitung sagt, die Halterung sei statisch für Windlastzone 2 und Schneelastzone 2 geprüft (maximal 25 m/s und 158 kg/m²), höhere Lasten seien nicht getestet und könnten das Produkt oder den Montageort beschädigen. Eine Seite der Sta
+- Nach der Installation sagt die Universal-Anleitung, Käufer sollten regelmäßige Kontrollen und Wartungen in Abständen von höchstens einem Jahr durchführen, und die Technaxx-Anleitung verlangt einen Drehmomentschlüssel, weil lockere Schrauben das Modul herabfallen lassen und eine gefährliche Situation
+- Nach der Verbraucherzentrale muss das Montagesystem nach der deutschen Produktnorm DIN VDE V 0126-95 für die am Installationsort zu erwartenden Belastungen ausgelegt sein.
+- Wählen Sie eine Halterung, deren Anleitung die Wind- und Schneelastzonen nennt, für die sie ausgelegt ist, und vergleichen Sie diese mit Ihrer Adresse und Ihrer Etage.
+- Ein gelöstes Modul kann Menschen verletzen oder Sachen darunter beschädigen: Die Technaxx-Anleitung warnt, dass lockere Schrauben das Modul herabfallen lassen und eine gefährliche Situation unter dem Balkon schaffen können. Behandeln Sie die Wind- und Schneelastgrenzen einer Anleitung als Grenzen, n
+- Welche Montageart ist am schnellsten zu installieren?
+- Keine der Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, reiht die Methoden nach Geschwindigkeit. Die fischer-Pressemitteilung (19. Februar 2026) sagt, viele Systeme ließen sich mit Halterungen am Geländer befestigen, während Wand- oder Bodenmontage Bohren, Dübeln und Schrauben erforder
+- Muss ich für die Montage eines Balkonkraftwerks bohren?
+- Nicht bei jeder Methode. Laut fischer brauchen Geländerhalterungen kein Bohren, Wand- und Bodenmontage schon; die Technaxx- und Universal-Anleitungen beschreiben die Ballastmontage für Flachdächer und Böden ohne Bohren.
+- Welche Montageart ermöglicht den besten Neigungswinkel?
+- Die Anleitungen, die PromptQuorum gelesen hat, beschreiben verstellbare Winkel bei Boden- und Flachdach-Ständern: Die Technaxx-Halterungen bieten 30°, 35° und 40°, die Universal-Halterung hat ein verstellbares Bein. Eine stärkere Neigung vergrößert laut VDIV-Artikel auch die Windangriffsfläche. Das 
+- Kann ich ein Balkonkraftwerk auch ohne Balkon montieren?
+- Ja, laut den Anleitungen: Die Technaxx-Anleitung nennt Geländer-, Flachdach- oder Terrassen- und Wandmontage, die Universal-Anleitung Geländer-, Wand- und Bodenbefestigung.
+- Woran erkenne ich, ob meine Halterung für genug Windlast ausgelegt ist?
+- Lesen Sie in der Anleitung die Wind- und Schneelastzonen, die der Hersteller nennt, zum Beispiel Windlastzone 2 in der Technaxx-Anleitung, und vergleichen Sie sie mit Ihrem Standort und Ihrer Etage. Laut Verbraucherzentrale müssen Hersteller nach DIN VDE V 0126-95 angeben, für welche Bereiche ihre M
+- Ist die Ballastmontage so sicher wie die gebohrte Montage?
+- Die Anleitungen, die PromptQuorum gelesen hat, vergleichen beides nicht. Die Universal-Anleitung sagt, Ballast sei nur für Gebiete mit geringen Windlasten geeignet, und empfiehlt in windigen Gebieten Expansionsdübel; die Technaxx-Anleitung nennt Plattenzahlen nur für die Windzonen 1 und 2.
+- Brauche ich für die Wandmontage die Erlaubnis von Vermieter oder Eigentümergemeinschaft?
+- Meist ja, wenn Wand oder Geländer nicht Ihnen gehören: Laut Verbraucherzentrale brauchen Mieter die Zustimmung der Vermietenden und Eigentümer die der anderen Eigentümer. Klären Sie die Erlaubnis vor dem Bohren und prüfen Sie Ihren Mietvertrag oder die Hausregeln.
+- Beeinflusst die Montageart, wie viel Strom mein Modul erzeugt?
+- Indirekt: Die Technaxx-Anleitung sagt, dass Montagewinkel, Ausrichtung und geografischer Standort den Ertrag beeinflussen. Schätzungen finden Sie auf der Seite zu Dimensionierung, Ertrag und Amortisation.
+- In Deutschland gibt § 554 BGB Mietern einen Anspruch auf Erlaubnis, es sei denn, die Änderung ist dem Vermieter nicht zuzumuten, und laut Verbraucherzentrale ist eine Ablehnung ohne Begründung oder nur aus optischen Gründen nicht mehr zulässig. In New Jersey erklärt die Pressemitteilung des Gouverne
+- Kann ich leichte Kunststoffmodule an einem hohen Balkon verwenden?
+- Die Verbraucherzentrale nennt Kunststoffmodule, die kleiner und leichter als glashaltige Standardmodule sind, für einen hohen Balkon geeignet, empfiehlt aber weiterhin, Standardmodule zu prüfen. Die Windlasteinstufung der Halterung und die Tragfähigkeit des Geländers gelten weiterhin: Fragen Sie bei
+- Wer zahlt, wenn ein Modul herabfällt?
+- Der ADAC erklärt in einem Ratgeber vom 24. März 2026, dass Schäden an fremdem Eigentum unter die private Haftpflichtversicherung fallen und Schäden durch herunterfallende Module meist ohne Aufpreis eingeschlossen werden können. Er rät, ein neues Gerät der Haftpflicht- und der Hausratversicherung zu 
+- Wie oft sollte ich die Befestigung prüfen?
+- Die Universal-Anleitung nennt regelmäßige Kontrollen in Abständen von höchstens einem Jahr, und priwatt rät, nach dem Aufbau und danach regelmäßig zu prüfen. Die Technaxx-Anleitung verlangt bei der Montage einen Drehmomentschlüssel.
+- [Balkonkraftwerk installieren](/de/balcony-solar/how-to-install-balcony-solar) — die Installationsschritte über die Montage hinaus
+- [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung, Stecker und Zustimmung in Deutschland
+- [Balkonkraftwerk: Dimensionierung, Ertrag und Amortisation](/de/balcony-solar/balcony-solar-sizing-yield-payback) — wie Neigung und Ausrichtung den Ertrag beeinflussen
+- [Balkonkraftwerk oder Dachanlage](/de/balcony-solar/balcony-vs-rooftop-solar) — wann eine Dachanlage besser passt
+- [Was ist ein Balkonkraftwerk?](/de/balcony-solar/what-is-balcony-solar) — die Grundlagen
+- [Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — Zustimmung der Verwaltung für Geländerhalterungen in koreanischen Wohnanlagen
+- [Balkonkraftwerk in den US-Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Landesgesetze und Regeln für Vermieter
+- Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026).
+- Käufer von Balkonkraftwerken, die eine Montageart für ihre konkrete Fläche wählen
+- So wählen Sie die Montageart für ein Balkonkraftwerk
+- Verfügbare Montagefläche bestimmen
+- Geländer, Wand, Boden oder Flachdach: Das entscheidet, welche Methoden infrage kommen.
+- Konstruktion und Anleitungsgrenzen prüfen
+- Klären Sie, ob Geländer, Wand oder Dach die Last tragen, und vergleichen Sie die Wind- und Schneelastgrenzen des Herstellers mit Ihrem Standort.
+- Bitten Sie Vermieter oder Eigentümergemeinschaft um Zustimmung, bevor Sie etwas an Geländer oder Fassade befestigen, und lassen Sie sich die Antwort schriftlich geben.
+- Nach Anleitung befestigen und kontrollieren
+- Verwenden Sie die Befestigungsmittel und Anzugsmomente des Herstellers und prüfen Sie die Befestigung danach in regelmäßigen Abständen.
+- バルコニーソーラーは手すりだけでなく、壁・地面・陸屋根にも設置され、設置面ごとに建物にかかる負荷が異なります。PromptQuorumは2026年12月23日に、構造技術者の記事、消費者団体と建築技術機関のページ、規格に関する発表、取付金具2種の取扱説明書を読み、設置面ごとの確認点をまとめました。PromptQuorumは取付金具をテストしていません。一般的な情報であり、工学・電気・法律の助言ではありません。
+- 手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に読み取り）。
+- 設置場所に合う取り付け方法を選びたいバルコニーソーラーの購入検討者
+- **PromptQuorumが2026年12月23日に読み取った資料によると、取り付け方法は設置面で決まり、手すり・壁・屋根の取り付けで主にかかる力は重量ではなく風荷重です。** 金具メーカーの説明書に従い、迷うときは構造技術者に相談してください。工学的な助言ではありません。
+- バルコニーソーラーの取り付け方法にはどんなものがありますか？
+- PromptQuorumが2026年12月23日に読み取った資料は、4つの取り付け方法を挙げています。手すりへのクランプやフック、穴あけを伴う壁面金具、自立式の地面・庭用スタンド、重りを載せる陸屋根用スタンドです。ドイツの不動産管理者協会VDIVに寄稿する構造技術者の記事（2026年4月14日）によると、手すり取り付けで決め手になるのは重量ではなく風荷重です。各取扱説明書は製品ごとの風荷重・積雪荷重の上限を示しています。設置場所と照らし合わせ、共用の手すりや外壁に取り付ける前に管理者の同意を得てください。
+- 手すり：VDIVは手すりを荷重を受ける転落防止部材とし、モジュールが加える風荷重に注意を促しています
+- 壁：Technaxxの説明書（2023年4月）は、壁ごとに条件が異なるため構造技術者に相談するよう勧めています
+- 陸屋根・テラス：同じ説明書は、重り用の板を風区分1と2の場合に限って示しています
+- 地面：Universal取付金具の説明書は、風の強い地域では重りではなくアンカーボルトを勧めています
+- 風荷重・積雪荷重の上限は製品ごとに異なります。購入前に説明書を設置場所と照らし合わせてください
+- PromptQuorumは2026年12月23日に、手すり・壁・地面や庭のスタンド・重りを載せる陸屋根スタンドの4つの取り付け方法を述べる資料を読み取りました。どれが合うかは、設置面とその構造で決まります。
+- VDIVに寄稿する構造技術者（2026年4月14日）は、バルコニーの手すりを荷重を受ける転落防止部材とし、決め手になるのはモジュールと金具の約25kgではなく風だと述べています。
+- ドイツ建築技術研究所（DIBt、2023年10月27日）によると、プラグイン式ソーラー機器のモジュールは建築製品ではありませんが、取り付け先の建物部分は風荷重を受けるなどの点で適している必要があります。
+- 消費者センターのエネルギー相談（2026年1月29日）は、製品規格DIN VDE V 0126-95により、メーカーは付属の取付システムが適する範囲を示す必要があり、システムは設置場所で想定される負荷に対応していなければならないと説明しています。
+- 説明書は製品ごとに上限を設けています。Technaxx TX-230金具は風区分2・積雪区分2で静的に試験されたとされ、Universal取付金具の説明書は重り式を風の弱い地域に限っています。
+- ドイツでは、住戸の外への固定について、消費者センターは賃貸人または他の区分所有者の同意が必要だとし、民法第554条と区分所有法第20条が一定の範囲でその請求権を認めています。他の国では、賃貸契約、管理規約、各国・地域の法律によります。
+- 取り付け後の確認：Universal説明書は1年以内の間隔での定期点検を求め、Technaxx説明書はネジが緩むとモジュールが落下するおそれがあると警告しています。
+- **手すりに取り付けるときは、金具より先に手すりを確認します。ドイツの不動産管理者協会VDIVに寄稿する構造技術者は、バルコニーの手すりを荷重を受ける転落防止部材とし、モジュールは格子や縦桟の開いた手すりを風を受ける閉じた面に変えうると述べています。** 記事（[VDIV、2026年4月14日](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte)、構造技術者Volker Link、2026年12月23日に読み取り）によると、モジュールと金具の重さは約25kgで、住宅のバルコニーは通常約4kN/m²で設計され
+- バルコニー用ソーラー金具Technaxx TX-227/TX-230の説明書（2023年4月版、2026年12月23日に読み取り）は、設置前に手すり・屋根・壁・地面が追加荷重に耐えるか確認すること、強風に耐えるよう金具をバルコニーの上と下の両方で固定すること、持ち上げるときは2人以上で行うこと、M8ネジをトルクレンチで11±1N·mで締めることを求めています。手すり用金具は、下に人の往来がない場合に、モジュール上端が4mまでの高さに適すると説明されています。この説明書は後述のDIBtの発表より前のもので、PromptQuorumは金具をテストしておらず、メーカーが説明書を改訂したかも確認してい
+- 2023年10月、ドイツ建築技術研究所（DIBt）は、プラグイン式ソーラー機器のモジュールは建物に恒久的に組み込まれないため建築製品ではない一方、それを支える建物部分は、風荷重を受けるなどの点で適している必要があると発表しました。転落防止など建物に対する機能を持つモジュールは建築製品に当たります（[DIBt、2023年10月27日](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten-fuer-p
+- VDIVに寄稿する構造技術者によると、手すりに付けるバルコニーソーラーで決め手になるのは、重量ではなく追加の風荷重です。
+- 開いた手すりに付けたモジュールは帆のように風を受けるおそれがあるため、掛ける前に手すり・金具・固定点を確認する必要があります。
+- **壁面取り付けは穴あけを伴うため、壁・アンカー・許可を先に確認します。** Technaxxの説明書（2023年4月）は、外壁への取り付けは壁ごとに条件が異なるため構造技術者に相談するよう述べ、金具（最大8.6kgと記載）とモジュールの重さを支える必要があるとしています。アンカーメーカーのfischerは、2026年2月19日付のプレスリリース（2026年12月23日に読み取り）で、固定具は下地（コンクリート、ソリッドれんが、穴あきれんが、気泡コンクリート、耐力のある木材など）、システムメーカーの指定、重量とサイズ、設置場所、風荷重と積雪荷重に応じて選ぶこと、屋外のネジや鋼部品はステンレス製
+- ドイツでは、消費者センターのFAQ（2026年11月30日付、2026年12月23日に読み取り）が、賃借人はプラグインソーラーについて賃貸人の同意が、区分所有者は他の区分所有者の同意が必要だとし、拒否できるのは設置が受け入れ難い場合に限られ、理由のない拒否や見た目だけを理由とする拒否は認められないと説明しています。法律の条文も要点は同じです。[民法第554条](https://www.gesetze-im-internet.de/bgb/__554.html)は、プラグインソーラー機器による発電のための建築的変更の許可を賃借人が求められるとし、賃借人の利益を考慮しても賃貸人に受け入れ難い場合は
+- 米国では、ニュージャージー州知事の2026年9月1日付プレスリリースが、Garden State Balcony Solar Act（S2368/A4836）により、家主や分譲住宅の管理組合などが、1,200W以下の要件を満たすプラグイン機器を一律に禁止することはできなくなると述べています。PromptQuorumは成立した法律の本文を州議会のサイトで開けず（応答なし）、他の州の法律も読んでいません。お住まいの州と賃貸契約を確認してください。他の国でも管理規約が関わります。日本の国土交通省のマンション標準管理規約（令和7年改正、単棟型、2026年12月23日に読み取り）は、バルコニーの所定の場
+- これは一般的な情報であり、法律・電気の助言ではありません。適用される規則は、賃貸人、管理組合、電力会社、または専門家に確認してください。
+- **重り式は穴あけを避けられますが、説明書の重りの数値は特定の製品と設置場所の前提に基づくものです。** Technaxxの説明書（2023年4月）は、アスファルト防水の陸屋根やテラスに置く自立式スタンドについて、9kgのコンクリート板を、風区分1では前5枚・後6枚、風区分2では前5枚・後7枚載せるとしています。説明書によると、計算は地表面粗度区分IV（市街地）を前提としており、高さや地形が異なれば変わりうること、屋根の構造は顧客が確認する必要があること、アスファルト防水層ではネジは防水を損なうおそれがあるため勧められないこと、設置場所の適合性についてメーカーは責任を負わないことが記されていま
+- Xiamen Ksengの「Universal Easy Solar Bracket Lite V2.0」の説明書（販売店123elecが掲載、2026年12月23日に読み取り）は、重りとしてれんがなどの重い物を使うこと、重量は風荷重に合わせること、風の弱い地域にのみ適すること、風の強い地域ではアンカーボルトを使うことを述べています。
+- **地面や庭に置く場合は、荷重を受ける手すりがないため下地が重要です。PromptQuorumが読み取った説明書は重りまたはアンカーによる固定を挙げており、どちらも製品と設置場所によります。** Technaxxの説明書は、モジュールを地面の高さまたは陸屋根の中央に置くよう述べ、地面の傾斜は最大5°としています。Universal取付金具の説明書は、地面への固定にアンカーボルトを使うか、風の弱い地域に限って重りを使うとしています。fischerのプレスリリース（2026年2月19日）は、地面用アンカーは下地、システムの重量とサイズ、風荷重と積雪荷重に合わせるべきだとしています。風の当たる庭やテ
+- **傾斜は発電量と風荷重の両方を変えます。** Technaxxの説明書は、取り付け角度（金具では30°、35°、40°）、向き、地理的な場所が発電量に影響するとし、Universal取付金具は角度調整用の可動脚を備えています。VDIVの記事によると、垂直に付けたモジュールは風を受ける面積を減らし、約20〜35度に傾けると、とくに開いた手すりや角・端の位置で、面積とてこの腕が増えます。お住まいの場所の最適な角度については、欧州委員会の[PVGISツール](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-i
+- **PromptQuorumが読み取った資料は、重量よりも風荷重を先に挙げています。** VDIVの記事は、約3平方メートルのモジュール面積が、風区分と建物の高さによって約3〜5kNの風の力を生みうると見積もり、これを約300〜500kgの圧力または吸引力に相当するとして、計算にはDIN EN 1991-1-4/NAを参照しています。上階の開いたバルコニーはとくに注意が必要で、閉じたバルコニーはたいてい問題が少ないとしています。
+- 消費者センターのエネルギー相談は、2026年1月29日のプレスリリース（[PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)、2026年12月23日に読み取り）で、2025年12月1日から蓄電なしの機器に適用される製品規格DIN VDE V 0126-95により、メーカーは付属の取付システムが適する範囲を示す必要があり、取付システムは設置場所で想定される負荷に対応していなければならないと説明していま
+- 等級は製品ごとに大きく異なります。Technaxxの説明書は、金具は風区分2・積雪区分2（最大25m/s、158kg/m²）で静的に試験され、それより高い荷重は試験しておらず、製品や取り付け場所を損なうおそれがあるとしています。ソウル市の2020年1月14日最終更新のページは、補助対象のバルコニー機器の供給業者に、50m/sを基準とする風圧試験報告書の提出が求められ、固定具はすべてステンレス製でなければならなかったと説明しています。PromptQuorumはこれらの要件が現在も有効か確認できませんでした。米国では、UL Solutionsが2026年1月8日に、プラグイン式ソーラー機器の評価概
+- 設置後について、Universal説明書は購入者に1年以内の間隔での定期点検と保守を求め、Technaxx説明書はネジが緩むとモジュールが落下してバルコニーの下に危険な状況を生むおそれがあるとして、トルクレンチの使用を求めています。メーカーのpriwattは、2026年7月27日更新のガイドで、組み立て後とその後も定期的にネジとクランプが締まっているか確認するよう勧めています。
+- 消費者センターによると、ドイツの製品規格DIN VDE V 0126-95では、取付システムが設置場所で想定される負荷に対応していなければなりません。
+- 取扱説明書が設計対象の風区分・積雪区分を示している金具を選び、お住まいの住所と階数と照らし合わせてください。
+- 外れたモジュールは、下にいる人を傷つけたり物を壊したりするおそれがあります。Technaxx説明書は、ネジが緩むとモジュールが落下し、バルコニーの下に危険な状況を生むおそれがあると警告しています。説明書の風荷重・積雪荷重の上限は目標ではなく限界として扱ってください。一般的な情報であり、工学的な助言ではありません。
+- PromptQuorumが2026年12月23日に読み取った資料に、速さで方法を順位づけしたものはありません。fischerのプレスリリース（2026年2月19日）は、多くのシステムは手すりへの金具で固定でき、壁や地面への設置には穴あけ・アンカー・ネジ締めが必要だと述べています。
+- 方法によります。fischerによると手すり用金具は穴あけ不要で、壁と地面への設置は穴あけが必要です。TechnaxxとUniversalの説明書は、陸屋根や地面での穴あけ不要の重り式を説明しています。
+- PromptQuorumが読み取った説明書は、地面用・陸屋根用スタンドで角度を調整できると述べています。Technaxx金具は30°・35°・40°、Universal金具は可動脚です。VDIVの記事によると、傾斜を強くすると風を受ける面積も増えます。PVGISツールで住所に合う最適傾斜角を計算できます。
+- 説明書によればできます。Technaxxの説明書は手すり・陸屋根またはテラス・壁面への取り付けを、Universalの説明書は手すり・壁・地面への固定を挙げています。
+- 金具が十分な風荷重に対応しているかどうやって分かりますか？
+- 説明書に書かれたメーカー指定の風区分・積雪区分（Technaxx説明書の風区分2など）を確認し、設置場所と階数と照らし合わせてください。消費者センターによると、DIN VDE V 0126-95によりメーカーは取付システムが適する範囲を示す必要があります。上階の開いた手すりについては、VDIVが構造評価を勧めています。
+- PromptQuorumが読み取った説明書は両者を比較していません。Universal説明書は、重り式は風の弱い地域にのみ適するとし、風の強い地域ではアンカーボルトを勧めています。Technaxx説明書は、板の枚数を風区分1と2についてのみ示しています。
+- 壁や手すりが自分のものでない場合は、必要なことが多いです。消費者センターによると、賃借人は賃貸人の同意が、区分所有者は他の区分所有者の同意が必要です。穴あけ前に許可を確認し、賃貸契約や管理規約を見てください。
+- 間接的に変わります。Technaxx説明書は、取り付け角度・向き・地理的な場所が発電量に影響するとしています。目安はサイズ・発電量・回収期間のページをご覧ください。
+- ドイツでは、民法第554条が、賃貸人に受け入れ難い場合を除き賃借人に許可を求める権利を認め、消費者センターは理由のない拒否や見た目だけを理由とする拒否は認められないとしています。ニュージャージー州では、知事の2026年9月1日付プレスリリースが、新法により家主が要件を満たす機器を一律に禁止できなくなると述べています。他の地域では、賃貸契約と各州・地域の法律によります。
+- 軽いプラスチック製モジュールを高いバルコニーに使えますか？
+- 消費者センターは、ガラス入りの標準モジュールより小さく軽いプラスチック製モジュールが高いバルコニーに適するとしつつ、標準モジュールの使用も確認するよう勧めています。金具の風荷重等級と手すりの耐荷重は引き続き関係するため、両方のメーカーに確認してください。
+- ADACは2026年3月24日のガイドで、他人の物への損害は個人賠償責任保険の対象となり、落下したモジュールによる損害は通常、追加料金なしで含められると説明しています。新しい機器は賠償責任保険と家財保険の保険会社に知らせるよう勧めています。ご自身の保険証券の文言を確認してください。
+- Universal説明書は1年以内の間隔での定期点検を挙げ、priwattは組み立て後とその後も定期的な確認を勧めています。Technaxx説明書は取り付け時にトルクレンチの使用を求めています。
+- [バルコニーソーラーの設置方法](/ja/balcony-solar/how-to-install-balcony-solar) — 取り付け以外の設置手順
+- [ドイツのバルコニー発電のルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — ドイツでの届出・コンセント・同意
+- [バルコニーソーラーのサイズ・発電量・回収期間](/ja/balcony-solar/balcony-solar-sizing-yield-payback) — 傾斜と向きが発電量に与える影響
+- [バルコニーと屋根のソーラー比較](/ja/balcony-solar/balcony-vs-rooftop-solar) — 屋根設置が合う場合
+- [バルコニーソーラーとは](/ja/balcony-solar/what-is-balcony-solar) — 基本の解説
+- [韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 韓国の集合住宅における手すり金具と管理側の同意
+- [米国の州別バルコニーソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) — 州法と家主向けの規則
+- 手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に読み取り）。
+- 設置場所に合う取り付け方法を選びたいバルコニーソーラーの購入検討者
+- 手すり・壁・地面・陸屋根のどれかによって、候補の方法が決まります。
+- 手すり・壁・屋根が荷重に耐えるか確認し、メーカーの風荷重・積雪荷重の上限を設置場所と照らし合わせます。
+- 手すりや外壁に固定する前に賃貸人または管理組合に同意を求め、回答は書面でもらいます。
+- メーカー指定の固定具と締め付けトルクを使い、その後は定期的に固定状態を確認します。
+- 阳台光伏怎么安装：栏杆、墙面、地面、平屋顶四种方式对比
+- 阳台光伏不只装在栏杆上，墙面、地面和平屋顶也都有人使用，每种安装面给建筑带来的负荷不同。PromptQuorum 于 2026 年 12 月 23 日读取了一位结构工程师的文章、一家消费者机构和一家建筑技术机构的页面、一份标准相关通告以及两份支架安装说明书，整理出每种安装面需要检查的内容。PromptQuorum 没有测试任何支架。本文为一般信息，不构成工程、电气或法律建议。
+- 栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（读取于 2026 年 12 月 23 日）。
+- **根据 PromptQuorum 于 2026 年 12 月 23 日读取的资料，安装方式由安装面决定，栏杆、墙面和屋顶支架承受的主要力是风荷载而不是重量。** 请遵循支架制造商的说明书，没有把握时咨询结构工程师。非工程建议。
+- PromptQuorum 于 2026 年 12 月 23 日读取的资料描述了四种安装方式：栏杆上的夹具或挂钩、需要打孔的墙面支架、自立式地面或庭院支架，以及压重式平屋顶支架。为德国物业管理协会 VDIV 撰稿的结构工程师（2026 年 4 月 14 日）指出，栏杆安装的关键是风荷载而不是重量。各说明书给出了每种产品的风荷载和雪荷载上限；请与您所在位置对照，并在安装到共用栏杆或外墙之前征得同意。
+- 栏杆：VDIV 称栏杆是承受荷载的防坠部件，并提醒组件会增加风荷载
+- 墙面：Technaxx 说明书（2023 年 4 月）建议咨询结构工程师，因为每面墙的情况不同
+- 平屋顶或露台：同一份说明书仅为风区 1 和 2 给出压重板数量
+- 地面：Universal 支架说明书建议多风地区用膨胀螺栓而不是压重
+- 风荷载和雪荷载上限因产品而异：购买前请将说明书与您的位置对照
+- PromptQuorum 于 2026 年 12 月 23 日读取了描述四种安装方式的资料：栏杆、墙面、地面或庭院支架，以及压重式平屋顶支架。哪种合适取决于安装面及其结构。
+- 为 VDIV 撰稿的结构工程师（2026 年 4 月 14 日）称阳台栏杆是承受荷载的防坠部件，并指出起决定作用的不是组件与支架约 25 公斤的重量，而是风。
+- 据德国建筑技术研究所（DIBt，2023 年 10 月 27 日），插电式光伏设备的组件不属于建筑产品，但承载它们的建筑部件必须适用，例如能承受风荷载。
+- 消费者中心能源咨询（2026 年 1 月 29 日）说明，按产品标准 DIN VDE V 0126-95，制造商必须说明所附安装系统适用的范围，且安装系统须针对安装地点预期的荷载来设计。
+- 说明书对每种产品设有上限：Technaxx TX-230 支架据称按风区 2 和雪区 2 做过静力测试，Universal 支架说明书则把压重式限于风小的地区。
+- 在德国，据消费者中心，在住宅之外固定设备需要出租人或其他业主的同意；民法典第 554 条和住宅所有权法第 20 条在一定范围内赋予租户和业主这项请求权。其他地方则取决于租赁合同、物业规约和当地法律。
+- 安装之后要检查：Universal 说明书要求间隔不超过一年定期检查，Technaxx 说明书警告螺栓松动可能导致组件坠落。
+- **安装在栏杆上时，先检查栏杆，再看支架：为德国物业管理协会 VDIV 撰稿的结构工程师称阳台栏杆是承受荷载的防坠部件，并指出组件可能把开放的栏杆或格栅变成挡风的封闭面。** 据该文（[VDIV，2026 年 4 月 14 日](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte)，结构工程师 Volker Link，读取于 2026 年 12 月 23 日），组件加支架约重 25 公斤，住宅阳台一般按约 4 kN/m² 设计，所以增加的重量通常不是限制因素。他对住宅栏杆按水平线荷载 0.5 kN/m 考虑，
+- Technaxx TX-227/TX-230 阳台光伏支架的说明书（2023 年 4 月版，读取于 2026 年 12 月 23 日）要求先确认栏杆、屋顶、墙面或地面能否承受额外荷载，在阳台的上部和下部都固定支架以抵御大风，由至少两人抬起组件，并用扭矩扳手把 M8 螺栓拧到 11 ± 1 N·m。其栏杆支架被描述为适用于组件上缘不超过 4 米的高度，前提是下方无公共通行。该说明书早于下文的 DIBt 通告，PromptQuorum 没有测试该支架，也没有核实制造商是否修订过说明书：请遵循您所购支架的说明书。
+- 2023 年 10 月，德国建筑技术研究所（DIBt）表示，插电式光伏设备的组件因未永久嵌入建筑而不属于建筑产品，而承载它们的建筑部件必须适用，例如能承受风荷载；对建筑具有功能的组件，例如用作防坠，则属于建筑产品（[DIBt，2023 年 10 月 27 日](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten-fuer-photovoltaik-module-pv-module)，读取于 202
+- 据为 VDIV 撰稿的结构工程师，装在栏杆上的阳台光伏，关键在于额外的风荷载，而不是重量。
+- 开放栏杆上的组件可能像帆一样受风，所以挂上之前必须检查栏杆、支架和固定点。
+- **墙面安装意味着打孔，所以要先确认墙体、锚栓和许可。** Technaxx 说明书（2023 年 4 月）说，安装在外墙上应咨询结构工程师，因为每面墙的情况不同，墙面要能承受支架（标称最重 8.6 公斤）加组件的重量。锚栓制造商 fischer 在 2026 年 2 月 19 日的新闻稿（读取于 2026 年 12 月 23 日）中说，紧固件应根据基材（混凝土、实心砖、多孔砖、加气混凝土、承重木材等）、系统制造商的规定、重量和尺寸、安装位置以及风荷载和雪荷载来选择，户外的螺栓和钢件应为不锈钢。PromptQuorum 没有测试这些产品。
+- 在德国，消费者中心的常见问题页（2026 年 11 月 30 日，读取于 2026 年 12 月 23 日）说明，租户安装插电式光伏需要出租人同意，业主社区则需要其他业主同意，只有安装令人无法承受时才可拒绝，没有理由或仅出于外观理由的拒绝不再被允许。法律条文大意相同：[民法典第 554 条](https://www.gesetze-im-internet.de/bgb/__554.html)允许租户请求为插电式光伏设备发电而作的建筑改动，除非即使考虑租户的利益也无法要求出租人容忍；[住宅所有权法第 20 条](https://www.gesetze-im-internet.de/woeigg/
+- 在美国，新泽西州州长 2026 年 9 月 1 日的新闻稿称，Garden State Balcony Solar Act（S2368/A4836）使房东、业主协会等不能一概禁止功率不超过 1,200 W 的合规插电式设备。PromptQuorum 无法在州议会网站打开已通过的法案文本（无响应），也没有读取其他州的法律：请核对您所在的州和租赁合同。其他地方的物业规约也有影响：日本国土交通省的公寓标准管理规约（令和 7 年修订版，单栋型，读取于 2026 年 12 月 23 日）把在阳台指定位置之外固定物品列为须经理事会批准的工程，检查要点包括是否妨碍避难、是否影响防水层或排水、是否向结构体打入
+- 这是一般信息，不构成法律或电气建议。请向房东、业主社区、电网运营商或专业人士确认适用于您的规定。
+- **压重安装可以避免打孔，但说明书中的压重数据只对应特定产品和特定的安装地点假设。** Technaxx 说明书（2023 年 4 月）对沥青平屋顶或露台上的自立支架，要求用每块 9 公斤的混凝土板压重：风区 1 前 5 块、后 6 块，风区 2 前 5 块、后 7 块。说明书称计算以地面粗糙度类别 IV（城市区域）为前提，其他高度或地形可能不同，屋顶结构须由客户自行核实，沥青屋面不建议用螺钉以免损坏防水层，且制造商对安装地点的适用性不承担责任。PromptQuorum 没有测试该产品。
+- Xiamen Kseng 的「Universal Easy Solar Bracket Lite V2.0」说明书（由经销商 123elec 提供，读取于 2026 年 12 月 23 日）说，可用砖块或其他重物压重，重量应与风荷载匹配，仅适用于风荷载小的地区，多风地区则建议改用膨胀螺栓。
+- **地面或庭院安装没有栏杆来承重，所以要看地基：PromptQuorum 读取的说明书提到压重或锚固，两者都取决于产品和安装地点。** Technaxx 说明书说，组件应放在地面高度或平屋顶中央，并给出地面最大坡度 5°。Universal 支架说明书允许用膨胀螺栓固定在地面，或仅在风小的地区用压重。fischer 新闻稿（2026 年 2 月 19 日）说，地面锚栓应与基材、系统的重量和尺寸以及风荷载和雪荷载相匹配。对于风口位置的庭院或露台，选择压重前请先问支架制造商它按哪个风区设计。
+- **倾斜会同时改变发电量和风荷载。** Technaxx 说明书说，安装角度（其支架为 30°、35° 或 40°）、朝向和地理位置会影响发电量，Universal 支架则带有用于调节角度的可调支腿。据 VDIV 文章，垂直安装的组件减少受风面积，而倾斜到约 20 至 35 度会增加面积和力臂，在开放栏杆和角部、边缘位置尤其如此。要找您所在地址的最佳角度，欧盟委员会的 [PVGIS 工具](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-s
+- **PromptQuorum 读取的资料把风荷载放在重量之前。** VDIV 文章估算，约三平方米的组件面积，视风区和建筑高度，可能产生约 3 至 5 kN 的风力，他将其折合为约 300 至 500 公斤的压力或吸力，计算参照 DIN EN 1991-1-4/NA。他称高层的开放阳台尤其需要注意，封闭阳台通常问题不大。
+- 消费者中心能源咨询在 2026 年 1 月 29 日的新闻稿（[PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)，读取于 2026 年 12 月 23 日）中说明，按自 2025 年 12 月 1 日起适用于无储能设备的产品标准 DIN VDE V 0126-95，制造商必须说明所附安装系统适用的范围，安装系统须针对安装地点预期的荷载来设计。该机构还称设备必须牢固安装，并充分防止坠落以及风荷载和雪
+- 各产品的等级差别很大。Technaxx 说明书称其支架按风区 2 和雪区 2（最大 25 m/s 和 158 kg/m²）做过静力测试，更高的荷载未经测试，可能损坏产品或安装位置。首尔市政府一个最后修改于 2020 年 1 月 14 日的页面说明，受补贴的阳台设备供应商须提交以 50 m/s 为基准的风压试验报告，且所有紧固件须为不锈钢；PromptQuorum 无法核实这些要求目前是否仍然有效。在美国，UL Solutions 于 2026 年 1 月 8 日宣布了基于 UL 3700 的认证项目，UL 3700 是插电式光伏设备的评估大纲；该公告没有提及安装要求，PromptQuorum 
+- 安装之后，Universal 说明书要求购买者间隔不超过一年进行定期检查和维护，Technaxx 说明书要求使用扭矩扳手，因为松动的螺栓可能使组件坠落，在阳台下方造成危险。制造商 priwatt 在 2026 年 7 月 27 日更新的指南中建议，组装后以及之后定期检查所有螺栓和夹具是否牢固。
+- 据消费者中心，按德国产品标准 DIN VDE V 0126-95，安装系统须针对安装地点预期的荷载来设计。
+- 请选择说明书写明了设计所依据的风区和雪区的支架，并与您的地址和楼层对照。
+- 脱落的组件可能伤人或损坏下方的物品：Technaxx 说明书警告，螺栓松动可能使组件坠落，在阳台下方造成危险。请把说明书中的风荷载和雪荷载上限视为极限，而不是目标值。一般信息，非工程建议。
+- PromptQuorum 于 2026 年 12 月 23 日读取的资料中，没有按速度给各方式排序的。fischer 新闻稿（2026 年 2 月 19 日）说，许多系统可以用栏杆支架固定，而墙面或地面安装需要打孔、装锚栓和拧螺钉。
+- 不是所有方式都要。据 fischer，栏杆支架不需要打孔，墙面和地面安装需要；Technaxx 和 Universal 的说明书描述了平屋顶和地面上无需打孔的压重安装。
+- PromptQuorum 读取的说明书描述地面和平屋顶支架的角度可调：Technaxx 支架有 30°、35°、40°，Universal 支架有可调支腿。据 VDIV 文章，倾斜越大迎风面积也越大。PVGIS 工具可以计算您所在地址的最佳倾角。
+- 据说明书可以：Technaxx 说明书列出栏杆、平屋顶或露台、墙面安装，Universal 说明书列出栏杆、墙面和地面固定。
+- 查看说明书中制造商给出的风区和雪区，例如 Technaxx 说明书中的风区 2，并与您的位置和楼层对照。据消费者中心，按 DIN VDE V 0126-95，制造商必须说明其安装系统适用的范围。对于高层的开放栏杆，VDIV 建议做结构评估。
+- PromptQuorum 读取的说明书没有比较两者。Universal 说明书称压重式仅适用于风荷载小的地区，并建议多风地区用膨胀螺栓；Technaxx 说明书只为风区 1 和 2 给出板的数量。
+- 如果墙面或栏杆不归您所有，通常需要：据消费者中心，租户需要出租人同意，业主需要其他业主同意。打孔之前请先确认许可，并查看租赁合同或物业规约。
+- 会间接影响：Technaxx 说明书说，安装角度、朝向和地理位置会影响发电量。估算见容量、发电量与回本页面。
+- 在德国，民法典第 554 条赋予租户请求许可的权利，除非无法要求出租人容忍，据消费者中心，没有理由或仅出于外观理由的拒绝不再被允许。在新泽西州，州长 2026 年 9 月 1 日的新闻稿称新法使房东不能一概禁止合规设备。其他地方取决于租赁合同和您所在州或地区的法律。
+- 消费者中心称，较小较轻的塑料组件适合高层阳台，但仍建议确认是否使用标准组件。支架的风荷载等级和栏杆的承载能力依然相关：请向两家制造商询问。
+- ADAC 在 2026 年 3 月 24 日的指南中说明，对他人财物的损害属于个人责任险范围，组件坠落造成的损害通常可以不加收费用地纳入。它建议把新设备告知责任险和家财险的保险公司。请核对您自己保单的措辞。
+- Universal 说明书要求间隔不超过一年定期检查，priwatt 建议组装后以及之后定期检查。Technaxx 说明书要求安装时使用扭矩扳手。
+- [如何安装阳台光伏](/zh/balcony-solar/how-to-install-balcony-solar) — 安装支架之外的安装步骤
+- [德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 德国的登记、插头与同意
+- [阳台光伏容量、发电量与回本](/zh/balcony-solar/balcony-solar-sizing-yield-payback) — 倾角和朝向如何影响发电量
+- [阳台光伏与屋顶光伏](/zh/balcony-solar/balcony-vs-rooftop-solar) — 何时屋顶光伏更合适
+- [什么是阳台光伏](/zh/balcony-solar/what-is-balcony-solar) — 基础知识
+- [韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 韩国集合住宅中栏杆支架与物业同意
+- [美国各州阳台光伏法律](/zh/balcony-solar/balcony-solar-legal-us-states) — 州法律与房东规则
+- 栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（读取于 2026 年 12 月 23 日）。
+- 确认栏杆、墙面或屋顶能否承重，并把制造商的风荷载和雪荷载上限与您的位置对照。
+- 在固定到栏杆或外墙之前，向房东或业主社区征求同意，并要求书面答复。
+- 使用制造商指定的紧固件和拧紧扭矩，之后定期检查固定情况。
+- Le solaire de balcon ne se fixe pas seulement à une rambarde : murs, sols et toits plats sont aussi utilisés, et chaque surface sollicite le bâtiment différemment. PromptQuorum a lu le 23 décembre 2026 l’article d’un ingénieur en structures, des pages d’une association de consommateurs et d’un insti
+- Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026).
+- Acheteurs de solaire de balcon qui choisissent un mode de fixation adapté à leur surface
+- support panneau solaire rambarde
+- fixation murale panneau solaire balcon
+- inclinaison panneau solaire balcon
+- charge de vent solaire balcon
+- installer panneau solaire balcon
+- **D’après les sources lues par PromptQuorum le 23 décembre 2026, la surface détermine la fixation, et la charge de vent, plutôt que le poids, est la force principale sur une fixation de rambarde, de mur ou de toit.** Suivez la notice du fabricant du support et consultez un ingénieur en structures en
+- Quels modes de fixation existent pour le solaire de balcon ?
+- Les sources lues par PromptQuorum le 23 décembre 2026 décrivent quatre modes de fixation : des pinces ou crochets sur la rambarde, des supports muraux avec perçage, des supports autoportants au sol ou au jardin, et des supports lestés pour toit plat. Selon un ingénieur en structures qui écrit pour l
+- Rambarde : le VDIV décrit la rambarde comme un garde-corps porteur et signale la charge de vent ajoutée par les modules
+- Mur : la notice Technaxx (avril 2023) conseille de consulter un ingénieur en structures, car chaque mur est différent
+- Toit plat ou terrasse : la même notice ne donne le nombre de dalles de lestage que pour les zones de vent 1 et 2
+- Sol : la notice du support Universal recommande des chevilles d’expansion plutôt que du lest dans les régions ventées
+- Les limites de vent et de neige varient selon le produit : comparez la notice à votre site avant d’acheter
+- Toit plat et fixation lestée
+- Installation au sol ou au jardin
+- Inclinaison et surface exposée au vent
+- PromptQuorum a lu le 23 décembre 2026 des sources qui décrivent quatre modes de fixation : rambarde, mur, support au sol ou au jardin et support lesté pour toit plat. Le choix dépend de la surface et de sa structure.
+- Un ingénieur en structures qui écrit pour le VDIV (14 avril 2026) décrit les rambardes de balcon comme des garde-corps porteurs et indique que ce n’est pas le poids d’environ 25 kg du module et du support qui compte, mais le vent.
+- Selon l’institut allemand des techniques de construction (DIBt, 27 octobre 2023), les modules des appareils solaires enfichables ne sont pas des produits de construction, mais les éléments du bâtiment qui les portent doivent convenir, par exemple pour supporter les charges de vent.
+- Le conseil énergie des centres de consommateurs allemands (29 janvier 2026) explique que, selon la norme produit DIN VDE V 0126-95, le fabricant doit indiquer les zones adaptées à son système de fixation, et que ce système doit être conçu pour les charges attendues sur le lieu d’installation.
+- Les notices fixent des limites par produit : le support Technaxx TX-230 aurait été testé en statique pour la zone de vent 2 et la zone de neige 2, et la notice du support Universal limite le lestage aux régions peu ventées.
+- En Allemagne, selon les centres de consommateurs, une fixation à l’extérieur du logement exige l’accord du bailleur ou des autres copropriétaires ; l’article 554 du Code civil allemand (BGB) et l’article 20 de la loi sur la copropriété (WEG) donnent aux locataires et aux copropriétaires un droit de 
+- Contrôlez la fixation après l’installation : la notice Universal demande des contrôles réguliers à un an d’intervalle au plus, et la notice Technaxx avertit qu’une vis desserrée peut faire tomber un module.
+- **Sur une rambarde, vérifiez d’abord la rambarde, puis le support : un ingénieur en structures qui écrit pour l’association allemande des gestionnaires immobiliers VDIV décrit les rambardes de balcon comme des garde-corps porteurs, et un module peut transformer une rambarde ouverte, à barreaux ou à 
+- La notice du support de solaire de balcon Technaxx TX-227/TX-230 (version d’avril 2023, lue le 23 décembre 2026) demande de vérifier avant la pose que la rambarde, le toit, le mur ou le sol supporte la charge supplémentaire, de fixer le support en haut et en bas du balcon pour résister au mauvais te
+- En octobre 2023, l’institut allemand des techniques de construction (DIBt) a indiqué que les modules des appareils solaires enfichables ne sont pas des produits de construction, puisqu’ils ne sont pas intégrés durablement à l’ouvrage, tandis que les éléments du bâtiment qui les portent doivent conve
+- Selon un ingénieur en structures qui écrit pour le VDIV, pour un solaire de balcon fixé à la rambarde, c’est la charge de vent supplémentaire qui compte, plutôt que le poids.
+- Un module sur une rambarde ouverte peut se comporter comme une voile : vérifiez la rambarde, le support et les points de fixation avant de l’accrocher.
+- **La fixation murale suppose de percer : vérifiez d’abord le mur, les chevilles et l’autorisation.** La notice Technaxx (avril 2023) indique de consulter un ingénieur en structures pour une fixation en façade, car chaque mur est différent, et que le mur doit supporter le support (indiqué jusqu’à 8,6
+- En Allemagne, la FAQ du centre de consommateurs (version du 30 novembre 2026, lue le 23 décembre 2026) explique que les locataires ont besoin de l’accord du bailleur pour le solaire enfichable et les copropriétaires de celui des autres copropriétaires, qu’un refus n’est possible que si l’installatio
+- Aux États-Unis, le communiqué du gouverneur du New Jersey du 1er septembre 2026 indique que le Garden State Balcony Solar Act (S2368/A4836) empêche les bailleurs, les associations de copropriétaires et organismes similaires d’interdire de façon générale les appareils enfichables conformes jusqu’à 1 
+- Ces informations sont générales et ne constituent pas un conseil juridique ou électrique. Vérifiez les règles qui s’appliquent à vous auprès de votre bailleur, de votre copropriété, de votre gestionnaire de réseau ou d’un professionnel.
+- Toit plat et fixation lestée
+- **Le lestage évite de percer, mais les valeurs de lest des notices correspondent à un produit et à des hypothèses précises sur le site.** La notice Technaxx (avril 2023) décrit, pour un support autoportant sur un toit plat bitumé ou une terrasse, un lestage avec des dalles de béton de 9 kg : 5 à l’a
+- La notice du « Universal Easy Solar Bracket Lite V2.0 » de Xiamen Kseng (hébergée par le revendeur 123elec, lue le 23 décembre 2026) cite des briques ou d’autres objets lourds comme lest, indique que le poids doit correspondre à la charge de vent, que le procédé ne convient qu’aux régions peu ventée
+- Installation au sol ou au jardin
+- **Au sol ou au jardin, aucune rambarde ne porte la charge, donc le support compte : les notices lues par PromptQuorum mentionnent du lest ou un ancrage, et les deux dépendent du produit et du site.** La notice Technaxx indique de placer le module au niveau du sol ou au centre d’un toit plat et donne
+- Inclinaison et surface exposée au vent
+- **L’inclinaison modifie à la fois la production et la charge de vent.** La notice Technaxx indique que l’angle de montage (30°, 35° ou 40° sur ses supports), l’orientation et la situation géographique influencent la production, et le support Universal a un pied réglable pour l’angle. Selon l’article
+- **Les sources lues par PromptQuorum placent la charge de vent avant le poids.** L’article du VDIV estime qu’environ trois mètres carrés de modules peuvent produire des forces de vent d’environ 3 à 5 kN selon la zone de vent et la hauteur du bâtiment, ce qu’il met en équivalence avec environ 300 à 50
+- Le conseil énergie des centres de consommateurs explique dans un communiqué du 29 janvier 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), lu le 23 décembre 2026) que, selon la norme produit DIN VDE V 0126-95, applic
+- Les niveaux varient beaucoup d’un produit à l’autre. La notice Technaxx indique que le support a été testé en statique pour la zone de vent 2 et la zone de neige 2 (25 m/s et 158 kg/m² au maximum), que des charges supérieures n’ont pas été testées et peuvent endommager le produit ou le lieu de monta
+- Après l’installation, la notice Universal demande aux acheteurs des contrôles et un entretien réguliers à un an d’intervalle au plus, et la notice Technaxx demande une clé dynamométrique, car une vis desserrée peut faire tomber le module et créer une situation dangereuse sous le balcon. Le fabricant
+- Selon le centre de consommateurs, la norme produit allemande DIN VDE V 0126-95 exige que le système de fixation soit conçu pour les charges attendues sur le lieu d’installation.
+- Choisissez un support dont la notice indique les zones de vent et de neige pour lesquelles il est conçu, et comparez-les à votre adresse et à votre étage.
+- Un module qui se détache peut blesser des personnes ou endommager des biens en dessous : la notice Technaxx avertit qu’une vis desserrée peut faire tomber le module et créer une situation dangereuse sous le balcon. Considérez les limites de vent et de neige d’une notice comme des plafonds, pas comme
+- Quel mode de fixation est le plus rapide à installer ?
+- Aucune des sources lues par PromptQuorum le 23 décembre 2026 ne classe les modes de fixation par rapidité. Le communiqué de fischer (19 février 2026) indique que de nombreux systèmes se fixent avec des supports sur la rambarde, tandis qu’une fixation au mur ou au sol demande de percer, de cheviller 
+- Faut-il percer pour fixer un solaire de balcon ?
+- Pas pour tous les modes. Selon fischer, les supports de rambarde ne demandent pas de perçage, contrairement aux fixations au mur et au sol ; les notices Technaxx et Universal décrivent un lestage sans perçage pour les toits plats et le sol.
+- Quel mode de fixation permet le meilleur angle d’inclinaison ?
+- Les notices lues par PromptQuorum décrivent des angles réglables pour les supports au sol et de toit plat : les supports Technaxx offrent 30°, 35° et 40°, le support Universal a un pied réglable. Selon l’article du VDIV, plus d’inclinaison augmente aussi la surface exposée au vent. L’outil PVGIS peu
+- Peut-on fixer un solaire de balcon sans balcon ?
+- Oui, d’après les notices : la notice Technaxx cite la fixation sur rambarde, sur toit plat ou terrasse et au mur ; la notice Universal cite la rambarde, le mur et le sol.
+- Comment savoir si mon support résiste à une charge de vent suffisante ?
+- Lisez dans la notice les zones de vent et de neige indiquées par le fabricant, par exemple la zone de vent 2 dans la notice Technaxx, et comparez-les à votre site et à votre étage. Selon le centre de consommateurs, la norme DIN VDE V 0126-95 oblige le fabricant à indiquer les zones adaptées à ses sy
+- Le lestage est-il aussi sûr qu’une fixation percée ?
+- Les notices lues par PromptQuorum ne comparent pas les deux. La notice Universal indique que le lestage ne convient qu’aux régions à faible charge de vent et recommande des chevilles d’expansion dans les régions ventées ; la notice Technaxx ne donne le nombre de dalles que pour les zones de vent 1 e
+- Faut-il l’accord du bailleur ou de la copropriété pour une fixation murale ?
+- Souvent, si le mur ou la rambarde ne vous appartient pas : selon le centre de consommateurs, les locataires ont besoin de l’accord du bailleur et les copropriétaires de celui des autres copropriétaires. Demandez l’autorisation avant de percer et consultez votre bail ou le règlement d’immeuble.
+- Le mode de fixation change-t-il la production du module ?
+- Indirectement : la notice Technaxx indique que l’angle de montage, l’orientation et la situation géographique influencent la production. Pour des estimations, consultez la page sur le dimensionnement, la production et l’amortissement.
+- Mon bailleur peut-il m’interdire un module sur la rambarde ?
+- En Allemagne, l’article 554 du BGB donne au locataire un droit de demander l’autorisation, sauf si on ne peut l’exiger du bailleur, et selon le centre de consommateurs, un refus sans motif ou pour de seules raisons d’esthétique n’est plus admis. Dans le New Jersey, le communiqué du gouverneur du 1er
+- Peut-on utiliser des modules légers en plastique sur un balcon élevé ?
+- Le centre de consommateurs indique que les modules en plastique, plus petits et plus légers que les modules standard avec verre, conviennent à un balcon élevé, tout en recommandant toujours d’envisager des modules standard. La classe de charge de vent du support et la résistance de la rambarde reste
+- Qui paie si un module tombe ?
+- L’ADAC explique dans un guide du 24 mars 2026 que les dommages aux biens d’autrui relèvent de l’assurance responsabilité civile privée et que les dommages causés par un module qui tombe peuvent en général y être inclus sans supplément. Il conseille de déclarer un nouvel appareil aux assureurs respon
+- À quelle fréquence faut-il contrôler la fixation ?
+- La notice Universal demande des contrôles réguliers à un an d’intervalle au plus, et priwatt conseille de contrôler après le montage puis régulièrement. La notice Technaxx demande une clé dynamométrique lors de la pose.
+- [Comment installer un solaire de balcon](/fr/balcony-solar/how-to-install-balcony-solar) — les étapes d’installation au-delà de la fixation
+- [Règles du solaire de balcon en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — déclaration, prise et accord en Allemagne
+- [Solaire de balcon : dimensionnement, production et amortissement](/fr/balcony-solar/balcony-solar-sizing-yield-payback) — comment l’inclinaison et l’orientation influencent la production
+- [Solaire de balcon ou solaire en toiture](/fr/balcony-solar/balcony-vs-rooftop-solar) — quand une installation en toiture convient mieux
+- [Qu’est-ce que le solaire de balcon ?](/fr/balcony-solar/what-is-balcony-solar) — les bases
+- [Solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — accord de la gestion pour les supports de rambarde dans les immeubles coréens
+- [Solaire de balcon dans les États américains](/fr/balcony-solar/balcony-solar-legal-us-states) — lois des États et règles pour les bailleurs
+- Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026).
+- Acheteurs de solaire de balcon qui choisissent un mode de fixation adapté à leur surface
+- Comment choisir le mode de fixation d’un solaire de balcon
+- Identifier la surface disponible
+- Rambarde, mur, sol ou toit plat : cela détermine les modes de fixation possibles.
+- Vérifier la structure et les limites de la notice
+- Contrôlez que la rambarde, le mur ou le toit supporte la charge et comparez les limites de vent et de neige du fabricant à votre site.
+- Demandez l’accord du bailleur ou de la copropriété avant de fixer quoi que ce soit à la rambarde ou à la façade, et obtenez la réponse par écrit.
+- Fixer selon la notice puis contrôler
+- Utilisez les fixations et les couples de serrage du fabricant, puis contrôlez la fixation à intervalles réguliers.
+- 발코니 태양광 설치 방법: 난간, 벽면, 지면, 평지붕 4가지 비교
+- 발코니 태양광은 난간뿐 아니라 벽면, 지면, 평지붕에도 설치되며, 설치면마다 건물에 걸리는 하중이 다릅니다. PromptQuorum은 2026년 12월 23일에 구조 기술자의 기사, 소비자 단체와 건축기술 기관의 페이지, 규격 관련 발표, 거치대 설명서 두 건을 읽고 설치면별로 확인할 사항을 정리했습니다. PromptQuorum은 거치대를 테스트하지 않았습니다. 일반 정보이며 공학, 전기, 법률 자문이 아닙니다.
+- 난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음).
+- 설치 장소에 맞는 설치 방식을 고르려는 발코니 태양광 구매자
+- **PromptQuorum이 2026년 12월 23일에 읽은 자료에 따르면 설치 방식은 설치면이 정하며, 난간, 벽면, 지붕 거치대에 걸리는 주된 힘은 무게가 아니라 풍하중입니다.** 거치대 제조사의 설명서를 따르고, 확신이 없으면 구조 기술자에게 문의하십시오. 공학 자문이 아닙니다.
+- 발코니 태양광에는 어떤 설치 방식이 있습니까?
+- PromptQuorum이 2026년 12월 23일에 읽은 자료는 네 가지 설치 방식을 설명합니다. 난간에 거는 클램프나 고리, 구멍을 뚫는 벽면 거치대, 독립형 지면·정원 거치대, 하중을 얹는 평지붕 거치대입니다. 독일 부동산관리자협회 VDIV에 기고하는 구조 기술자(2026년 4월 14일)에 따르면 난간 설치에서 중요한 것은 무게가 아니라 풍하중입니다. 각 설명서는 제품별 풍하중과 적설하중 한도를 제시합니다. 설치 장소와 비교해 보고, 공용 난간이나 외벽에 부착하기 전에 동의를 받으십시오.
+- 난간: VDIV는 난간을 하중을 받는 추락 방지 부재로 설명하며 모듈이 더하는 풍하중을 짚습니다
+- 벽면: Technaxx 설명서(2023년 4월)는 벽마다 조건이 다르므로 구조 기술자에게 문의하라고 권합니다
+- 평지붕·테라스: 같은 설명서는 바람 구역 1과 2에 한해 하중판 개수를 제시합니다
+- 지면: Universal 거치대 설명서는 바람이 센 지역에서는 하중 대신 확장 앵커를 권합니다
+- 풍하중·적설하중 한도는 제품마다 다릅니다. 구매 전에 설명서를 설치 장소와 비교하십시오
+- PromptQuorum은 2026년 12월 23일에 난간, 벽면, 지면·정원 거치대, 하중을 얹는 평지붕 거치대의 네 가지 설치 방식을 설명하는 자료를 읽었습니다. 어느 방식이 맞는지는 설치면과 그 구조에 따라 달라집니다.
+- VDIV에 기고하는 구조 기술자(2026년 4월 14일)는 발코니 난간을 하중을 받는 추락 방지 부재로 설명하며, 결정적인 것은 모듈과 거치대의 약 25kg이 아니라 바람이라고 말합니다.
+- 독일 건축기술연구소(DIBt, 2023년 10월 27일)에 따르면 플러그인 태양광 장치의 모듈은 건축 제품이 아니지만, 모듈을 지지하는 건물 부분은 풍하중을 견디는 등 적합해야 합니다.
+- 소비자센터 에너지 상담(2026년 1월 29일)은 제품 규격 DIN VDE V 0126-95에 따라 제조사가 부속 거치 시스템이 적합한 범위를 밝혀야 하며 시스템은 설치 장소에서 예상되는 하중에 맞게 설계되어야 한다고 설명합니다.
+- 설명서는 제품별 한도를 둡니다. Technaxx TX-230 거치대는 바람 구역 2와 적설 구역 2로 정적 시험을 했다고 하며, Universal 거치대 설명서는 하중 방식을 바람이 약한 지역으로 한정합니다.
+- 독일에서는 소비자센터에 따르면 주거 공간 밖에 고정하려면 임대인 또는 다른 소유자의 동의가 필요하며, 민법 제554조와 주택소유법 제20조가 일정한 범위에서 세입자와 소유자에게 그 청구권을 부여합니다. 다른 곳에서는 임대차 계약, 관리 규약, 현지 법률에 따릅니다.
+- 설치 후 점검: Universal 설명서는 1년 이내 간격의 정기 점검을 요구하고, Technaxx 설명서는 나사가 풀리면 모듈이 떨어질 수 있다고 경고합니다.
+- **난간에 설치할 때는 거치대보다 먼저 난간을 확인하십시오. 독일 부동산관리자협회 VDIV에 기고하는 구조 기술자는 발코니 난간을 하중을 받는 추락 방지 부재로 설명하며, 모듈이 살대나 격자가 열린 난간을 바람을 받는 닫힌 면으로 바꿀 수 있다고 말합니다.** 기사([VDIV, 2026년 4월 14일](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte), 구조 기술자 Volker Link, 2026년 12월 23일 읽음)에 따르면 모듈과 거치대는 약 25kg이
+- 발코니 태양광 거치대 Technaxx TX-227/TX-230의 설명서(2023년 4월판, 2026년 12월 23일 읽음)는 설치 전에 난간, 지붕, 벽, 지면이 추가 하중을 견디는지 확인하고, 악천후를 견디도록 거치대를 발코니 위와 아래 모두에 고정하며, 모듈은 두 명 이상이 들고, M8 나사는 토크 렌치로 11 ± 1N·m로 조이라고 요구합니다. 난간 거치대는 아래에 공공 통행이 없을 때 모듈 윗단 기준 4m까지의 높이에 적합하다고 설명됩니다. 이 설명서는 아래 DIBt 발표보다 앞선 것이며, PromptQuorum은 이 거치대
+- 2023년 10월 독일 건축기술연구소(DIBt)는 플러그인 태양광 장치의 모듈이 건물에 영구적으로 설치되지 않으므로 건축 제품이 아니며, 이를 지지하는 건물 부분은 풍하중을 견디는 등 적합해야 한다고 밝혔습니다. 추락 방지처럼 건축물에 기능을 가지는 모듈은 건축 제품입니다([DIBt, 2023년 10월 27일](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten
+- VDIV에 기고하는 구조 기술자에 따르면 난간에 설치하는 발코니 태양광에서 중요한 것은 무게가 아니라 추가되는 풍하중입니다.
+- 열린 난간에 단 모듈은 돛처럼 바람을 받을 수 있으므로 걸기 전에 난간, 거치대, 고정 지점을 확인해야 합니다.
+- **벽면 설치는 구멍을 뚫는 일이므로 벽, 앵커, 허락을 먼저 확인하십시오.** Technaxx 설명서(2023년 4월)는 외벽 설치 시 벽마다 조건이 다르므로 구조 기술자에게 문의하라고 하며, 벽이 거치대(최대 8.6kg으로 표기)와 모듈을 지탱해야 한다고 말합니다. 앵커 제조사 fischer는 2026년 2월 19일 보도자료(2026년 12월 23일 읽음)에서 고정 부품이 하지(콘크리트, 속찬 벽돌, 구멍 벽돌, 기포 콘크리트, 하중을 받는 목재 등), 시스템 제조사의 사양, 무게와 크기, 설치 위치, 풍하중과 적설하중에 따라 
+- 독일에서는 소비자센터의 FAQ(2026년 11월 30일자, 2026년 12월 23일 읽음)가 세입자는 플러그인 태양광에 임대인의 동의가, 소유자 공동체는 다른 소유자의 동의가 필요하며 설치를 받아들이기 어려운 경우에만 거부할 수 있고, 이유 없는 거부나 외관만을 이유로 한 거부는 더 이상 허용되지 않는다고 설명합니다. 법 조문도 요지는 같습니다. [민법 제554조](https://www.gesetze-im-internet.de/bgb/__554.html)는 세입자가 플러그인 태양광 장치로 전기를 생산하기 위한 건축적 변경의 허락을 
+- 미국에서는 뉴저지 주지사의 2026년 9월 1일자 보도자료가 Garden State Balcony Solar Act(S2368/A4836)로 임대인과 입주자 단체 등이 1,200W 이하의 요건을 충족하는 플러그인 장치를 일괄적으로 금지할 수 없게 된다고 밝힙니다. PromptQuorum은 통과된 법안 본문을 주의회 사이트에서 열 수 없었고(응답 없음) 다른 주의 법도 읽지 않았습니다. 거주하는 주와 임대차 계약을 확인하십시오. 관리 규약은 다른 곳에서도 중요합니다. 일본 국토교통성의 맨션 표준관리규약(2025년 개정, 단동형, 20
+- 한국 아파트의 관리 측 동의에 대해서는 [한국 발코니 태양광 글](/ko/balcony-solar/balcony-solar-south-korea)을 참고하십시오. 서울시의 2020년 시험 성적서·스테인리스 요건은 아래 바람과 안전 섹션에 있습니다.
+- 일반 정보이며 법률이나 전기 자문이 아닙니다. 적용되는 규칙은 임대인, 입주자 대표회의, 전력망 사업자 또는 전문가에게 확인하십시오.
+- **하중 설치는 구멍 뚫기를 피하게 해 주지만, 설명서의 하중 수치는 특정 제품과 설치 장소에 대한 가정에 따른 값입니다.** Technaxx 설명서(2023년 4월)는 아스팔트 방수 평지붕이나 테라스에 놓는 독립형 거치대에 9kg짜리 콘크리트판을 얹는 방식을 설명하며, 바람 구역 1은 앞 5장 뒤 6장, 바람 구역 2는 앞 5장 뒤 7장입니다. 설명서에 따르면 계산은 지표면 조도 구분 IV(도시 지역)를 전제로 하며 다른 높이나 지형에서는 달라질 수 있고, 지붕 구조는 고객이 확인해야 하며, 아스팔트 지붕에는 방수층을 해칠 수 있
+- Xiamen Kseng의 「Universal Easy Solar Bracket Lite V2.0」 설명서(판매업체 123elec이 게시, 2026년 12월 23일 읽음)는 벽돌 등 무거운 물건을 하중으로 쓰고, 무게는 풍하중에 맞추어야 하며, 풍하중이 낮은 지역에만 적합하고, 바람이 센 지역에서는 확장 앵커를 쓰라고 합니다.
+- **지면이나 정원에 놓을 때는 하중을 받쳐 주는 난간이 없으므로 바닥이 중요합니다. PromptQuorum이 읽은 설명서는 하중 또는 앵커 고정을 제시하며 둘 다 제품과 설치 장소에 따라 달라집니다.** Technaxx 설명서는 모듈을 지면 높이나 평지붕 중앙에 두라고 하며 지면 경사는 최대 5°로 제시합니다. Universal 거치대 설명서는 확장 앵커로 지면에 고정하거나 바람이 약한 지역에 한해 하중을 쓰는 것을 허용합니다. fischer 보도자료(2026년 2월 19일)는 지면 앵커가 하지, 시스템의 무게와 크기, 풍하중과 적
+- **경사는 발전량과 풍하중을 동시에 바꿉니다.** Technaxx 설명서는 설치 각도(거치대에서 30°, 35°, 40°), 방향, 지리적 위치가 발전량에 영향을 준다고 하며, Universal 거치대에는 각도 조절용 가변 다리가 있습니다. VDIV 기사에 따르면 수직으로 단 모듈은 바람 받는 면적을 줄이고, 약 20~35도로 기울이면 열린 난간과 모서리·가장자리에서 특히 면적과 지렛대 팔이 커집니다. 거주지 주소에 맞는 최적 각도는 유럽연합 집행위원회의 [PVGIS 도구](https://joint-research-centre.ec
+- **PromptQuorum이 읽은 자료는 무게보다 풍하중을 앞에 둡니다.** VDIV 기사는 약 3제곱미터의 모듈 면적이 바람 구역과 건물 높이에 따라 약 3~5kN의 바람 힘을 만들 수 있다고 추정하며, 이를 약 300~500kg의 압력 또는 흡인력에 해당한다고 하고 계산은 DIN EN 1991-1-4/NA를 참조합니다. 높은 층의 열린 발코니는 특히 위험하고 닫힌 발코니는 대체로 문제가 적다고 합니다.
+- 소비자센터 에너지 상담은 2026년 1월 29일 보도자료([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), 2026년 12월 23일 읽음)에서 2025년 12월 1일부터 저장장치 없는 기기에 적용되는 제품 규격 DIN VDE V 0126-95에 따라 제조사가 부속 거치 시스템이 적합한 범위를 밝혀야 하며 거치 시스템은 설치 장소에서 예상되는 하중에 맞게 설계
+- 등급은 제품마다 크게 다릅니다. Technaxx 설명서는 거치대가 바람 구역 2와 적설 구역 2(최대 25m/s와 158kg/m²)로 정적 시험을 거쳤으며 더 높은 하중은 시험하지 않았고 제품이나 설치 장소를 손상시킬 수 있다고 말합니다. 서울시 페이지(2020년 1월 14일 마지막 수정)는 보조 대상 발코니 장치의 공급업체가 50m/s 기준 풍압 시험 성적서를 제출해야 했고 모든 고정 부품이 스테인리스여야 했다고 설명하며, PromptQuorum은 이 요건이 지금도 유효한지 확인하지 못했습니다. 미국에서는 UL Solutions가
+- 설치 후에는 Universal 설명서가 구매자에게 1년 이내 간격의 정기 점검과 유지보수를 요구하고, Technaxx 설명서는 나사가 풀리면 모듈이 떨어져 발코니 아래에 위험한 상황이 생길 수 있으므로 토크 렌치를 쓰라고 합니다. 제조사 priwatt는 2026년 7월 27일에 갱신한 안내서에서 조립 후와 그 이후에도 정기적으로 모든 나사와 클램프가 단단한지 확인하라고 권합니다.
+- 소비자센터에 따르면 독일 제품 규격 DIN VDE V 0126-95는 거치 시스템이 설치 장소에서 예상되는 하중에 맞게 설계될 것을 요구합니다.
+- 설명서에 설계 기준이 되는 바람 구역과 적설 구역이 적힌 거치대를 고르고, 거주지 주소와 층수에 비교하십시오.
+- 떨어져 나간 모듈은 사람을 다치게 하거나 아래의 물건을 손상시킬 수 있습니다. Technaxx 설명서는 나사가 풀리면 모듈이 떨어져 발코니 아래에 위험한 상황이 생길 수 있다고 경고합니다. 설명서의 풍하중·적설하중 한도는 목표치가 아니라 한계로 다루십시오. 일반 정보이며 공학 자문이 아닙니다.
+- PromptQuorum이 2026년 12월 23일에 읽은 자료 중 속도로 방식의 순위를 매긴 것은 없습니다. fischer 보도자료(2026년 2월 19일)는 많은 시스템을 난간 거치대로 고정할 수 있으며, 벽면이나 지면 설치에는 구멍 뚫기, 앵커 박기, 나사 조이기가 필요하다고 말합니다.
+- 발코니 태양광을 설치하려면 구멍을 뚫어야 합니까?
+- 모든 방식에 필요하지는 않습니다. fischer에 따르면 난간 거치대는 구멍이 필요 없고 벽면과 지면 설치는 필요합니다. Technaxx와 Universal 설명서는 평지붕과 지면에서 구멍을 뚫지 않는 하중 설치를 설명합니다.
+- 어떤 설치 방식이 최적의 경사각에 가장 유리합니까?
+- PromptQuorum이 읽은 설명서는 지면용과 평지붕용 거치대에서 각도를 조절할 수 있다고 설명합니다. Technaxx 거치대는 30°, 35°, 40°를, Universal 거치대는 가변 다리를 갖춥니다. VDIV 기사에 따르면 경사가 클수록 바람 받는 면적도 커집니다. PVGIS 도구로 주소에 맞는 최적 경사각을 계산할 수 있습니다.
+- 설명서에 따르면 가능합니다. Technaxx 설명서는 난간, 평지붕 또는 테라스, 벽면 설치를, Universal 설명서는 난간, 벽면, 지면 고정을 들고 있습니다.
+- 내 거치대가 충분한 풍하중을 견디는지 어떻게 알 수 있습니까?
+- 설명서에서 제조사가 밝힌 바람 구역과 적설 구역(예: Technaxx 설명서의 바람 구역 2)을 확인하고 설치 장소와 층수에 비교하십시오. 소비자센터에 따르면 DIN VDE V 0126-95에 따라 제조사는 거치 시스템이 적합한 범위를 밝혀야 합니다. 높은 층의 열린 난간에는 VDIV가 구조 평가를 권합니다.
+- 하중 설치는 구멍을 뚫는 설치만큼 안전합니까?
+- PromptQuorum이 읽은 설명서는 둘을 비교하지 않습니다. Universal 설명서는 하중 방식이 풍하중이 낮은 지역에만 적합하다고 하며 바람이 센 지역에는 확장 앵커를 권합니다. Technaxx 설명서는 판 개수를 바람 구역 1과 2에 대해서만 제시합니다.
+- 벽면 설치에 임대인이나 입주자 대표회의의 허락이 필요합니까?
+- 벽이나 난간이 본인 소유가 아니라면 대개 필요합니다. 소비자센터에 따르면 세입자는 임대인의, 소유자는 다른 소유자의 동의가 필요합니다. 구멍을 뚫기 전에 허락을 확인하고 임대차 계약이나 관리 규약을 확인하십시오.
+- 간접적으로 줍니다. Technaxx 설명서는 설치 각도, 방향, 지리적 위치가 발전량에 영향을 준다고 말합니다. 추정치는 용량·발전량·회수 기간 페이지를 참고하십시오.
+- 독일에서는 민법 제554조가 임대인에게 요구할 수 없는 경우가 아니면 세입자에게 허락을 요구할 권리를 주며, 소비자센터에 따르면 이유 없는 거부나 외관만을 이유로 한 거부는 더 이상 허용되지 않습니다. 뉴저지에서는 주지사의 2026년 9월 1일자 보도자료가 새 법으로 임대인이 요건을 충족하는 장치를 일괄 금지할 수 없다고 밝힙니다. 다른 곳에서는 임대차 계약과 해당 주나 지역의 법에 따릅니다.
+- 가벼운 플라스틱 모듈을 높은 발코니에 쓸 수 있습니까?
+- 소비자센터는 유리가 들어간 표준 모듈보다 작고 가벼운 플라스틱 모듈이 높은 발코니에 적합하다고 하면서도 표준 모듈 사용을 확인하라고 계속 권합니다. 거치대의 풍하중 등급과 난간의 하중 지지력은 여전히 관련이 있으므로 두 제조사에 문의하십시오.
+- ADAC는 2026년 3월 24일 안내서에서 타인의 재산에 대한 손해는 개인 배상책임보험의 대상이며 떨어진 모듈로 인한 손해는 대개 추가 비용 없이 포함할 수 있다고 설명합니다. 새 기기는 배상책임보험과 가재보험 회사에 알리라고 권합니다. 본인 보험 증권의 문구를 확인하십시오.
+- Universal 설명서는 1년 이내 간격의 정기 점검을 들고, priwatt는 조립 후와 그 이후 정기적인 점검을 권합니다. Technaxx 설명서는 설치 시 토크 렌치를 요구합니다.
+- [발코니 태양광 설치 방법](/ko/balcony-solar/how-to-install-balcony-solar) — 거치 이후의 설치 단계
+- [독일 발코니 발전 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 독일의 등록, 플러그, 동의
+- [발코니 태양광 용량·발전량·회수 기간](/ko/balcony-solar/balcony-solar-sizing-yield-payback) — 경사와 방향이 발전량에 미치는 영향
+- [발코니 태양광과 지붕 태양광 비교](/ko/balcony-solar/balcony-vs-rooftop-solar) — 지붕 설치가 더 맞는 경우
+- [발코니 태양광이란](/ko/balcony-solar/what-is-balcony-solar) — 기본 개념
+- [한국의 발코니 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 한국 공동주택의 난간 거치대와 관리 측 동의
+- [미국 주별 발코니 태양광 법률](/ko/balcony-solar/balcony-solar-legal-us-states) — 주 법률과 임대인 규칙
+- 난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음).
+- 설치 장소에 맞는 설치 방식을 고르려는 발코니 태양광 구매자
+- 난간, 벽면, 지면, 평지붕 중 무엇인지에 따라 가능한 방식이 정해집니다.
+- 난간, 벽, 지붕이 하중을 견디는지 확인하고 제조사의 풍하중·적설하중 한도를 설치 장소와 비교합니다.
+- 난간이나 외벽에 고정하기 전에 임대인이나 입주자 대표회의에 동의를 구하고 답변을 서면으로 받으십시오.
+- 제조사가 지정한 고정 부품과 조임 토크를 사용하고 이후 정기적으로 고정 상태를 점검합니다.
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar Mounting Guide: 4 Surface Types Compared
+- Not every balcony solar setup hangs on a railing: walls, floors and flat roofs are used too, and each puts different loads on the building. On 23 December 2026 PromptQuorum read a structural engineer\'s article, consumer-advice and building-institute pages, a standards announcement and two bracket m
+- Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026).
+- balcony solar mounting system
+- **According to sources PromptQuorum read on 23 December 2026, the surface decides the mount, and wind load rather than weight is the main force on a railing, wall or roof mount.** Follow the bracket maker\'s manual and ask a structural engineer when unsure. Not engineering advice.
+- The sources PromptQuorum read on 23 December 2026 describe four mounts: railing clamps or hooks, wall brackets that need drilling, free-standing floor or ground stands, and ballasted flat-roof stands. According to a structural engineer writing for the German property-managers\' association VDIV (14 
+- Railing: VDIV says railings are load-bearing fall protection and that modules add wind load
+- Wall: the Technaxx manual (04/2023) says to ask a structural engineer, because every wall is different
+- Flat roof or terrace: the same manual gives ballast slab counts for wind zones 1 and 2 only
+- Ground or floor: the Universal bracket manual recommends expansion bolts instead of ballast in windy areas
+- Wind and snow limits are set per product, so compare the manual with your site before you buy
+- PromptQuorum read sources on 23 December 2026 that describe four mounts: railing, wall, floor or ground stand, and ballasted flat-roof stand. The surface and its structure decide which one fits.
+- A structural engineer writing for VDIV (14 April 2026) says balcony railings are load-bearing fall protection and that wind, not the roughly 25 kg of module and bracket, is the decisive load.
+- According to the German building institute DIBt (27 October 2023), modules of plug-in devices are not construction products, but the building parts that hold them must be suitable, for example to take wind loads.
+- The Verbraucherzentrale Energieberatung (29 January 2026) says the product standard DIN VDE V 0126-95 makes manufacturers state which areas their mounting systems suit, and the system must be designed for the loads at the installation site.
+- Manuals set limits per product: the Technaxx TX-230 mount is statically tested to wind zone 2 and snow zone 2, and the Universal bracket manual limits ballast mounting to low-wind areas.
+- In Germany, the Verbraucherzentrale says fixing outside the apartment needs the landlord\'s or the other owners\' consent, and § 554 BGB and § 20 WEG give tenants and owners a claim to it within limits; elsewhere the lease, association rules and state law decide.
+- Inspect the fastening: the Universal manual calls for periodic inspection at intervals of not more than one year, and the Technaxx manual warns that loose screws can let a module fall.
+- **On a railing, check the railing before the bracket: a structural engineer writing for the German property-managers\' association VDIV says balcony railings are load-bearing fall protection, and a module can turn an open bar or grille railing into a closed surface that catches wind.** According to 
+- The manual for the Technaxx TX-227/TX-230 balcony mount (dated 04/2023, read on 23 December 2026) tells buyers to check in advance that the railing, roof, wall or floor can carry the extra load, to fix the bracket at the top and at the bottom of the balcony so it can withstand stormy weather, to lif
+- In October 2023 the German building institute DIBt stated that the modules of plug-in solar devices are not construction products because they are not permanently built into the structure, while the building parts that carry them must be suitable, for example to take wind loads; modules that themsel
+- According to a structural engineer writing for VDIV, wind rather than weight is the main load that a railing-mounted balcony solar module adds.
+- A module on an open railing can act like a sail, so the railing, the bracket and the fixing points all need checking before you hang it.
+- **Wall mounting means drilling, so the wall, the anchors and the permission all need checking first.** The Technaxx manual (04/2023) says a facade mount needs a structural engineer, because every wall is different and has to carry the mount (given as up to 8.6 kg) plus the module. The anchor maker f
+- In Germany, the Verbraucherzentrale FAQ (dated 30 November 2026, read on 23 December 2026) says tenants must obtain the landlord\'s consent for plug-in solar and owners\' communities that of the other owners, and that refusal is allowed only where the installation would be unreasonable; refusal with
+- In the US, the New Jersey governor\'s press release of 1 September 2026 says the Garden State Balcony Solar Act (S2368/A4836) prevents landlords, homeowner associations and similar entities from broadly prohibiting qualifying plug-in devices of up to 1,200 W. PromptQuorum could not open the enacted 
+- This is general information, not legal or electrical advice. Confirm the rules that apply to you with your landlord, your owners\' association, the grid operator or a qualified professional.
+- **Ballast mounting avoids drilling, but the ballast figures in manuals belong to one product and one set of site assumptions.** In the Technaxx manual (04/2023), a free-standing mount on a bitumen flat roof or terrace is weighted with concrete slabs of 9 kg each: 5 at the front and 6 at the rear in 
+- The manual of the Universal Easy Solar Bracket Lite V2.0 from Xiamen Kseng (hosted by the retailer 123elec, read on 23 December 2026) describes bricks or other heavy objects as ballast, says the weight must be adjusted to the wind load and is only suitable for areas with low wind loads, and recommen
+- **Ground or floor mounting depends on the base, because there is no railing to carry the load: the manuals PromptQuorum read give either ballast or anchoring, and both depend on the product and the site.** The Technaxx manual says to place the module at ground level or centred on a flat roof and giv
+- **Tilt changes yield and wind load at the same time.** The Technaxx manual says the mounting angle (30°, 35° or 40° on its brackets), the orientation and the geographic location influence the yield, and the Universal bracket has an adjustable leg for the angle. According to the VDIV article, vertica
+- **The sources PromptQuorum read put wind load, not weight, first.** The VDIV article estimates that about three square metres of module area can produce wind forces of roughly three to five kN depending on wind zone and building height, which it equates to roughly 300 to 500 kg as pressure or suctio
+- The Verbraucherzentrale Energieberatung says in a press release of 29 January 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), read on 23 December 2026) that under the product standard DIN VDE V 0126-95, in force sin
+- Ratings differ widely by product. The Technaxx manual says its mount is statically tested for wind zone 2 and snow zone 2 (maximum 25 m/s and 158 kg/m²) and that higher loads have not been tested and may damage the product or the mounting location. A Seoul city government page last modified on 14 Ja
+- After installation, the Universal manual says purchasers should carry out periodic inspections and maintenance at intervals not exceeding one year, and the Technaxx manual says to use a torque wrench because loose screws can let the module fall and create a dangerous situation under the balcony. The
+- Under the German product standard DIN VDE V 0126-95, the Verbraucherzentrale says, the mounting system must be designed for the loads at the installation site.
+- Buy a mount whose manual names the wind and snow zones it was designed for, and compare them with your address and floor height.
+- A module that comes loose can hurt people or damage property below: the Technaxx manual warns that loose screws can let the module fall and create a dangerous situation under the balcony. Treat a manual\'s wind and snow limits as limits, not targets. General information, not engineering advice.
+- None of the sources PromptQuorum read on 23 December 2026 ranks methods by speed. The fischer press release (19 February 2026) says many systems attach to railings with brackets, while wall or floor mounting needs drilling, doweling and screwing.
+- Not for every method. According to fischer, railing brackets need no drilling, wall and floor mounting does, and the Technaxx and Universal manuals describe ballast mounting for flat roofs and floors without drilling.
+- The manuals PromptQuorum read describe adjustable angles on floor and flat-roof stands: the Technaxx brackets offer 30°, 35° and 40°, and the Universal bracket has an adjustable leg. A steeper tilt also enlarges the wind-exposed area, according to the VDIV article. The PVGIS tool can calculate the o
+- Yes, according to the manuals: the Technaxx manual lists railing, flat roof or terrace and wall mounting, and the Universal manual lists railing, wall and floor fixing.
+- How do I know if a mounting bracket is rated for enough wind load?
+- Read the manual for the wind and snow zones the maker names, for example wind zone 2 in the Technaxx manual, and compare them with your location and floor height. Under DIN VDE V 0126-95, the Verbraucherzentrale says, manufacturers must state which areas their mounting systems suit. For open railing
+- The manuals PromptQuorum read do not compare the two. The Universal manual says ballast is only suitable for areas with low wind loads and recommends expansion bolts in windy areas, and the Technaxx manual gives slab counts for wind zones 1 and 2 only.
+- Usually yes where the wall or railing is not yours: the Verbraucherzentrale says tenants need the landlord\'s consent and owners the consent of the other owners. Confirm permission before drilling, and check your lease or association rules.
+- Indirectly: the Technaxx manual says the mounting angle, the orientation and the geographic location influence the yield. See the sizing, yield and payback page for estimates.
+- In Germany, § 554 BGB gives a tenant a claim to permission unless the change cannot reasonably be expected of the landlord, and the Verbraucherzentrale says refusal without a reason or only for visual reasons is no longer allowed. In New Jersey, the governor\'s press release of 1 September 2026 says
+- The Verbraucherzentrale says plastic modules, which are smaller and lighter than standard glass modules, can suit a high balcony, while still recommending that you consider standard modules. The bracket\'s wind rating and the railing\'s own capacity still apply, so ask both makers.
+- Who pays if a module falls?
+- ADAC says in a guide of 24 March 2026 that damage to other people\'s property falls under private liability insurance and that damage from falling modules can usually be included at no extra charge. It advises reporting a new unit to your liability and household insurers. Check your own policy wordi
+- How often should I check the fastening?
+- The Universal manual says periodic inspections at intervals not exceeding one year, and priwatt advises checking after assembly and regularly. The Technaxx manual asks for a torque wrench at installation.
+- [How to install balcony solar](/balcony-solar/how-to-install-balcony-solar) — the installation steps beyond mounting
+- [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — registration, plug and consent rules in Germany
+- [Balcony solar sizing, yield and payback](/balcony-solar/balcony-solar-sizing-yield-payback) — how tilt and orientation affect output
+- [Balcony vs rooftop solar](/balcony-solar/balcony-vs-rooftop-solar) — when a roof system fits better
+- [What is balcony solar?](/balcony-solar/what-is-balcony-solar) — the basics
+- [Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — management consent for railing mounts in Korean apartments
+- [Balcony solar legal status in the US states](/balcony-solar/balcony-solar-legal-us-states) — state laws and landlord rules
+- Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026).
+- Railing, wall, floor or ground, or flat roof: this decides which methods can fit.
+- Check the structure and the manual limits
+- Ask whether the railing, wall or roof can carry the load, and compare the maker\'s wind and snow limits with your location.
+- Ask the landlord or owners\' association for consent before fixing to a railing or facade, and keep the reply in writing.
+- Fix it as the manual says and inspect it
+- Use the maker\'s fixings and torque values, then inspect the fastening at regular intervals.
+- No todas las instalaciones solares de balcón cuelgan de una barandilla: también se usan paredes, suelos y techos planos, y cada superficie añade cargas distintas al edificio. El 23 de diciembre de 2026 PromptQuorum leyó el artículo de un ingeniero de estructuras, páginas de una organización de consu
+- ¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026).
+- soporte para solar de balcón
+- **Según las fuentes que PromptQuorum leyó el 23 de diciembre de 2026, la superficie decide el montaje, y la carga de viento, más que el peso, es la fuerza principal en un soporte de barandilla, pared o techo.** Sigue el manual del fabricante y consulta a un ingeniero de estructuras si dudas. No es a
+- Las fuentes que PromptQuorum leyó el 23 de diciembre de 2026 describen cuatro montajes: pinzas o ganchos en la barandilla, soportes de pared que requieren taladrar, soportes independientes de suelo o jardín y soportes con lastre para techo plano. Según un ingeniero de estructuras que escribe para la
+- Barandilla: VDIV indica que las barandillas son protección contra caídas que soporta carga y que los módulos añaden carga de viento
+- Pared: el manual de Technaxx (04/2023) indica consultar a un ingeniero de estructuras, porque cada pared es distinta
+- Techo plano o terraza: el mismo manual da el número de losas de lastre solo para las zonas de viento 1 y 2
+- Suelo: el manual del soporte Universal recomienda pernos de expansión en lugar de lastre en zonas ventosas
+- Los límites de viento y nieve se fijan por producto: compara el manual con tu ubicación antes de comprar
+- Ángulo de inclinación y superficie al viento
+- PromptQuorum leyó el 23 de diciembre de 2026 fuentes que describen cuatro montajes: barandilla, pared, soporte de suelo o jardín y soporte con lastre para techo plano. La superficie y su estructura deciden cuál encaja.
+- Un ingeniero de estructuras que escribe para VDIV (14 de abril de 2026) indica que las barandillas de balcón son protección contra caídas que soporta carga y que el viento, no los unos 25 kg de módulo y soporte, es la carga decisiva.
+- Según el instituto alemán de técnica de la construcción DIBt (27 de octubre de 2023), los módulos de los dispositivos solares enchufables no son productos de construcción, pero los elementos del edificio que los sujetan deben ser adecuados, por ejemplo para absorber cargas de viento.
+- La Verbraucherzentrale Energieberatung (29 de enero de 2026) indica que la norma de producto DIN VDE V 0126-95 obliga a los fabricantes a declarar para qué zonas sirven sus sistemas de montaje, y que el sistema debe estar diseñado para las cargas del lugar de instalación.
+- Los manuales fijan límites por producto: el soporte Technaxx TX-230 está probado estáticamente para la zona de viento 2 y la zona de nieve 2, y el manual del soporte Universal limita el montaje con lastre a zonas de poco viento.
+- En Alemania, la Verbraucherzentrale indica que fijar algo fuera de la vivienda requiere el consentimiento del arrendador o de los demás propietarios, y el § 554 BGB y el § 20 WEG dan a inquilinos y propietarios un derecho a obtenerlo dentro de ciertos límites; en otros lugares deciden el contrato, l
+- Revisa la fijación: el manual Universal pide inspecciones periódicas a intervalos de no más de un año, y el manual de Technaxx advierte de que unos tornillos flojos pueden hacer caer un módulo.
+- **En una barandilla, revisa la barandilla antes que el soporte: un ingeniero de estructuras que escribe para la asociación alemana de administradores de fincas VDIV indica que las barandillas de balcón son protección contra caídas que soporta carga, y que un módulo puede convertir una barandilla abi
+- El manual del soporte de balcón Technaxx TX-227/TX-230 (fechado 04/2023, leído el 23 de diciembre de 2026) indica comprobar de antemano que la barandilla, el techo, la pared o el suelo pueden soportar la carga adicional, fijar el soporte arriba y abajo del balcón para que resista el mal tiempo, leva
+- En octubre de 2023 el instituto alemán de técnica de la construcción DIBt declaró que los módulos de los dispositivos solares enchufables no son productos de construcción porque no se integran de forma permanente en la estructura, mientras que los elementos del edificio que los soportan deben ser ad
+- Según un ingeniero de estructuras que escribe para VDIV, el viento, más que el peso, es la carga principal que añade un módulo solar de balcón montado en barandilla.
+- Un módulo en una barandilla abierta puede actuar como una vela, así que conviene revisar la barandilla, el soporte y los puntos de fijación antes de colgarlo.
+- **Montar en pared implica taladrar, así que primero hay que revisar la pared, los anclajes y el permiso.** El manual de Technaxx (04/2023) indica que un montaje en fachada requiere un ingeniero de estructuras, porque cada pared es distinta y debe soportar el soporte (indicado en hasta 8,6 kg) más el
+- En Alemania, las preguntas frecuentes de la Verbraucherzentrale (fechadas el 30 de noviembre de 2026, leídas el 23 de diciembre de 2026) indican que los inquilinos deben obtener el consentimiento del arrendador para la energía solar enchufable, y las comunidades de propietarios el de los demás propi
+- En EE. UU., el comunicado de prensa del gobernador de Nueva Jersey del 1 de septiembre de 2026 indica que la Garden State Balcony Solar Act (S2368/A4836) impide que arrendadores, asociaciones de propietarios y entidades similares prohíban de forma generalizada los dispositivos enchufables que cumpla
+- Esto es información general, no asesoramiento legal ni eléctrico. Confirma las normas que te afectan con tu arrendador, tu comunidad de propietarios, el operador de red o un profesional cualificado.
+- **El montaje con lastre evita taladrar, pero las cifras de lastre de los manuales corresponden a un producto y a unas hipótesis concretas del lugar.** En el manual de Technaxx (04/2023), un soporte independiente sobre un techo plano bituminoso o una terraza se carga con losas de hormigón de 9 kg cad
+- El manual del Universal Easy Solar Bracket Lite V2.0 de Xiamen Kseng (alojado por el minorista 123elec, leído el 23 de diciembre de 2026) describe ladrillos u otros objetos pesados como lastre, indica que el peso debe ajustarse a la carga de viento y que solo es adecuado para zonas con poca carga de
+- **El montaje en suelo o jardín depende de la base, porque no hay barandilla que soporte la carga: los manuales que PromptQuorum leyó dan lastre o anclaje, y ambos dependen del producto y del lugar.** El manual de Technaxx indica colocar el módulo a nivel del suelo o centrado en un techo plano y da u
+- Ángulo de inclinación y superficie al viento
+- **La inclinación cambia a la vez el rendimiento y la carga de viento.** El manual de Technaxx indica que el ángulo de montaje (30°, 35° o 40° en sus soportes), la orientación y la ubicación geográfica influyen en el rendimiento, y el soporte Universal tiene una pata regulable para el ángulo. Según e
+- **Las fuentes que PromptQuorum leyó ponen la carga de viento, no el peso, en primer lugar.** El artículo de VDIV estima que unos tres metros cuadrados de módulo pueden generar fuerzas de viento de aproximadamente tres a cinco kN según la zona de viento y la altura del edificio, lo que equipara a uno
+- La Verbraucherzentrale Energieberatung indica en un comunicado del 29 de enero de 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), leído el 23 de diciembre de 2026) que, según la norma de producto DIN VDE V 0126-95, 
+- Las clasificaciones varían mucho según el producto. El manual de Technaxx indica que su soporte está probado estáticamente para la zona de viento 2 y la zona de nieve 2 (máximo 25 m/s y 158 kg/m²) y que no se han probado cargas mayores, que podrían dañar el producto o el lugar de montaje. Una página
+- Tras la instalación, el manual Universal indica que los compradores deben realizar inspecciones y mantenimiento periódicos a intervalos no superiores a un año, y el manual de Technaxx indica usar una llave dinamométrica porque unos tornillos flojos pueden hacer caer el módulo y crear una situación p
+- Según la Verbraucherzentrale, con la norma alemana DIN VDE V 0126-95 el sistema de montaje debe estar diseñado para las cargas del lugar de instalación.
+- Elige un soporte cuyo manual nombre las zonas de viento y nieve para las que fue diseñado, y compáralas con tu dirección y la altura de tu planta.
+- Un módulo suelto puede herir a personas o dañar propiedades de abajo: el manual de Technaxx advierte de que unos tornillos flojos pueden hacer caer el módulo y crear una situación peligrosa bajo el balcón. Trata los límites de viento y nieve de un manual como límites, no como objetivos. Información 
+- Ninguna de las fuentes que PromptQuorum leyó el 23 de diciembre de 2026 clasifica los métodos por rapidez. El comunicado de fischer (19 de febrero de 2026) indica que muchos sistemas se fijan a barandillas con soportes, mientras que el montaje en pared o suelo requiere taladrar, colocar tacos y ator
+- No en todos los métodos. Según fischer, los soportes de barandilla no requieren taladrar y el montaje en pared y suelo sí; los manuales de Technaxx y Universal describen el montaje con lastre para techos planos y suelos sin taladrar.
+- Los manuales que PromptQuorum leyó describen ángulos regulables en soportes de suelo y techo plano: los soportes de Technaxx ofrecen 30°, 35° y 40°, y el soporte Universal tiene una pata regulable. Según el artículo de VDIV, una mayor inclinación también aumenta la superficie expuesta al viento. La 
+- Sí, según los manuales: el manual de Technaxx enumera montaje en barandilla, en techo plano o terraza y en pared, y el manual Universal enumera fijación en barandilla, pared y suelo.
+- ¿Cómo sé si mi soporte está clasificado para suficiente carga de viento?
+- Lee en el manual las zonas de viento y nieve que indica el fabricante, por ejemplo la zona de viento 2 en el manual de Technaxx, y compáralas con tu ubicación y la altura de tu planta. Según la Verbraucherzentrale, con DIN VDE V 0126-95 los fabricantes deben declarar para qué zonas sirven sus sistem
+- Los manuales que PromptQuorum leyó no comparan ambos. El manual Universal indica que el lastre solo es adecuado para zonas con poca carga de viento y recomienda pernos de expansión en zonas ventosas, y el manual de Technaxx da el número de losas solo para las zonas de viento 1 y 2.
+- Normalmente sí cuando la pared o la barandilla no es tuya: según la Verbraucherzentrale, los inquilinos necesitan el consentimiento del arrendador y los propietarios el de los demás propietarios. Confirma el permiso antes de taladrar y revisa tu contrato o las normas de la comunidad.
+- De forma indirecta: el manual de Technaxx indica que el ángulo de montaje, la orientación y la ubicación geográfica influyen en el rendimiento. Consulta la página de dimensionado, rendimiento y amortización para ver estimaciones.
+- En Alemania, el § 554 BGB da al inquilino derecho a exigir permiso salvo que no se pueda exigir razonablemente al arrendador, y la Verbraucherzentrale indica que ya no se permite rechazar sin motivo ni solo por razones estéticas. En Nueva Jersey, el comunicado del gobernador del 1 de septiembre de 2
+- La Verbraucherzentrale indica que los módulos de plástico, más pequeños y ligeros que los módulos estándar de vidrio, pueden servir para un balcón alto, aunque sigue recomendando valorar módulos estándar. La clasificación de viento del soporte y la capacidad de la propia barandilla siguen aplicándos
+- ¿Quién paga si se cae un módulo?
+- ADAC indica en una guía del 24 de marzo de 2026 que los daños a la propiedad de otras personas entran en el seguro de responsabilidad civil privada y que los daños por caída de módulos suelen poder incluirse sin coste adicional. Aconseja comunicar una unidad nueva a los seguros de responsabilidad ci
+- ¿Con qué frecuencia debo revisar la fijación?
+- El manual Universal indica inspecciones periódicas a intervalos no superiores a un año, y priwatt aconseja revisar tras el montaje y de forma periódica. El manual de Technaxx pide una llave dinamométrica en la instalación.
+- [Cómo instalar solar de balcón](/es/balcony-solar/how-to-install-balcony-solar) — los pasos de instalación más allá del montaje
+- [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro, enchufe y consentimiento en Alemania
+- [Dimensionado, rendimiento y amortización del solar de balcón](/es/balcony-solar/balcony-solar-sizing-yield-payback) — cómo afectan la inclinación y la orientación a la producción
+- [Solar de balcón frente a solar en tejado](/es/balcony-solar/balcony-vs-rooftop-solar) — cuándo encaja mejor un sistema de tejado
+- [Qué es el solar de balcón](/es/balcony-solar/what-is-balcony-solar) — lo básico
+- [Solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — consentimiento de la administración para soportes de barandilla en apartamentos coreanos
+- [Situación legal del solar de balcón en los estados de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — leyes estatales y normas para arrendadores
+- ¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026).
+- Barandilla, pared, suelo o jardín, o techo plano: esto decide qué métodos pueden encajar.
+- Revisa la estructura y los límites del manual
+- Pregunta si la barandilla, la pared o el techo pueden soportar la carga y compara los límites de viento y nieve del fabricante con tu ubicación.
+- Pide el consentimiento del arrendador o de la comunidad de propietarios antes de fijar algo a una barandilla o fachada y conserva la respuesta por escrito.
+- Fija según el manual e inspecciona
+- Usa los elementos de fijación y los pares de apriete del fabricante y luego inspecciona la fijación a intervalos regulares.
+- Nem toda instalação de energia solar de varanda fica pendurada em uma grade: paredes, pisos e telhados planos também são usados, e cada superfície impõe cargas diferentes ao edifício. Em 23 de dezembro de 2026, a PromptQuorum leu o artigo de um engenheiro de estruturas, páginas de uma entidade de de
+- Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026).
+- Compradores de energia solar de varanda que escolhem um método de fixação para a sua superfície específica
+- suporte para solar de varanda
+- **Segundo as fontes que a PromptQuorum leu em 23 de dezembro de 2026, a superfície define a fixação, e a carga de vento, mais do que o peso, é a principal força em um suporte de grade, parede ou telhado.** Siga o manual do fabricante e consulte um engenheiro de estruturas em caso de dúvida. Não é or
+- Quais são as minhas opções de fixação para energia solar de varanda?
+- As fontes que a PromptQuorum leu em 23 de dezembro de 2026 descrevem quatro tipos de fixação: braçadeiras ou ganchos na grade, suportes de parede que exigem furação, suportes independentes de piso ou solo e suportes com lastro para telhado plano. Segundo um engenheiro de estruturas que escreve para 
+- Grade: a VDIV afirma que as grades são proteção contra quedas que suporta carga e que os módulos acrescentam carga de vento
+- Parede: o manual da Technaxx (04/2023) manda consultar um engenheiro de estruturas, porque cada parede é diferente
+- Telhado plano ou terraço: o mesmo manual traz o número de placas de lastro apenas para as zonas de vento 1 e 2
+- Solo ou piso: o manual do suporte Universal recomenda parafusos de expansão em vez de lastro em áreas ventosas
+- Os limites de vento e neve são definidos por produto: compare o manual com o seu local antes de comprar
+- Ângulo de inclinação e área exposta ao vento
+- Em 23 de dezembro de 2026, a PromptQuorum leu fontes que descrevem quatro tipos de fixação: grade, parede, suporte de solo ou piso e suporte com lastro para telhado plano. A superfície e a sua estrutura definem qual serve.
+- Um engenheiro de estruturas que escreve para a VDIV (14 de abril de 2026) afirma que as grades de varanda são proteção contra quedas que suporta carga e que o vento, e não os cerca de 25 kg de módulo e suporte, é a carga decisiva.
+- Segundo o instituto alemão de tecnologia da construção DIBt (27 de outubro de 2023), os módulos dos dispositivos solares de tomada não são produtos de construção, mas os elementos do edifício que os sustentam precisam ser adequados, por exemplo para suportar cargas de vento.
+- A Verbraucherzentrale Energieberatung (29 de janeiro de 2026) afirma que a norma de produto DIN VDE V 0126-95 obriga os fabricantes a informar para quais áreas os seus sistemas de fixação servem, e que o sistema deve ser dimensionado para as cargas do local de instalação.
+- Os manuais definem limites por produto: o suporte Technaxx TX-230 foi testado estaticamente para a zona de vento 2 e a zona de neve 2, e o manual do suporte Universal limita a fixação com lastro a áreas de pouco vento.
+- Na Alemanha, a Verbraucherzentrale afirma que fixar algo fora do apartamento exige o consentimento do locador ou dos demais proprietários, e o § 554 BGB e o § 20 WEG dão a inquilinos e proprietários um direito a obtê-lo dentro de certos limites; em outros lugares, decidem o contrato, as regras do co
+- Inspecione a fixação: o manual Universal pede inspeções periódicas em intervalos de no máximo um ano, e o manual da Technaxx alerta que parafusos soltos podem fazer um módulo cair.
+- **Em uma grade, confira a grade antes do suporte: um engenheiro de estruturas que escreve para a associação alemã de administradores de condomínios VDIV afirma que as grades de varanda são proteção contra quedas que suporta carga, e que um módulo pode transformar uma grade aberta de barras ou treliç
+- O manual do suporte de varanda Technaxx TX-227/TX-230 (datado de 04/2023, lido em 23 de dezembro de 2026) manda conferir antes se a grade, o telhado, a parede ou o piso suportam a carga adicional, fixar o suporte em cima e embaixo da varanda para que resista a tempestades, levantar o módulo com pelo
+- Em outubro de 2023, o instituto alemão de tecnologia da construção DIBt declarou que os módulos de dispositivos solares de tomada não são produtos de construção porque não são embutidos de forma permanente na estrutura, enquanto os elementos do edifício que os sustentam precisam ser adequados, por e
+- Segundo um engenheiro de estruturas que escreve para a VDIV, o vento, mais do que o peso, é a principal carga que um módulo solar de varanda fixado na grade acrescenta.
+- Um módulo em uma grade aberta pode agir como uma vela, por isso a grade, o suporte e os pontos de fixação precisam ser conferidos antes de pendurá-lo.
+- **Fixar na parede exige furar, então a parede, as buchas e a autorização precisam ser conferidas primeiro.** O manual da Technaxx (04/2023) diz que uma fixação em fachada exige um engenheiro de estruturas, porque cada parede é diferente e precisa suportar o suporte (informado como até 8,6 kg) mais o
+- Na Alemanha, as perguntas frequentes da Verbraucherzentrale (datadas de 30 de novembro de 2026, lidas em 23 de dezembro de 2026) afirmam que inquilinos devem obter o consentimento do locador para a energia solar de tomada, e comunidades de proprietários o dos demais proprietários, e que a recusa só 
+- Nos EUA, o comunicado de imprensa do governador de Nova Jersey de 1.º de setembro de 2026 afirma que a Garden State Balcony Solar Act (S2368/A4836) impede que locadores, associações de proprietários e entidades semelhantes proíbam de forma ampla dispositivos de tomada que atendam aos requisitos, de 
+- Esta é uma informação geral, não é orientação jurídica nem elétrica. Confirme as regras que se aplicam a você com o seu locador, o seu condomínio, a distribuidora de energia ou um profissional qualificado.
+- **A fixação com lastro evita furar, mas os valores de lastro dos manuais pertencem a um produto e a premissas específicas do local.** No manual da Technaxx (04/2023), um suporte independente sobre um telhado plano betuminoso ou terraço recebe placas de concreto de 9 kg cada: 5 na frente e 6 atrás na
+- O manual do Universal Easy Solar Bracket Lite V2.0, da Xiamen Kseng (hospedado pela loja 123elec, lido em 23 de dezembro de 2026), descreve tijolos ou outros objetos pesados como lastro, diz que o peso deve ser ajustado à carga de vento e que só serve para áreas com pouca carga de vento, e recomenda
+- **A fixação no solo ou no piso depende da base, porque não há grade para suportar a carga: os manuais que a PromptQuorum leu trazem lastro ou ancoragem, e ambos dependem do produto e do local.** O manual da Technaxx manda posicionar o módulo ao nível do chão ou centralizado em um telhado plano e inf
+- Ângulo de inclinação e área exposta ao vento
+- **A inclinação muda ao mesmo tempo o rendimento e a carga de vento.** O manual da Technaxx diz que o ângulo de montagem (30°, 35° ou 40° nos seus suportes), a orientação e a localização geográfica influenciam o rendimento, e o suporte Universal tem uma perna ajustável para o ângulo. Segundo o artigo
+- **As fontes que a PromptQuorum leu colocam a carga de vento, e não o peso, em primeiro lugar.** O artigo da VDIV estima que cerca de três metros quadrados de módulo podem gerar forças de vento de aproximadamente três a cinco kN, conforme a zona de vento e a altura do edifício, o que ele equipara a c
+- A Verbraucherzentrale Energieberatung afirma em um comunicado de 29 de janeiro de 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), lido em 23 de dezembro de 2026) que, pela norma de produto DIN VDE V 0126-95, em vigo
+- As classificações variam muito conforme o produto. O manual da Technaxx diz que o seu suporte foi testado estaticamente para a zona de vento 2 e a zona de neve 2 (máximo de 25 m/s e 158 kg/m²) e que cargas maiores não foram testadas e podem danificar o produto ou o local de fixação. Uma página do go
+- Após a instalação, o manual Universal diz que os compradores devem realizar inspeções e manutenção periódicas em intervalos de no máximo um ano, e o manual da Technaxx manda usar um torquímetro porque parafusos soltos podem fazer o módulo cair e criar uma situação perigosa sob a varanda. O fabricant
+- Segundo a Verbraucherzentrale, pela norma alemã DIN VDE V 0126-95 o sistema de fixação deve ser dimensionado para as cargas do local de instalação.
+- Escolha um suporte cujo manual cite as zonas de vento e neve para as quais foi projetado e compare-as com o seu endereço e a altura do seu andar.
+- Um módulo solto pode ferir pessoas ou danificar bens abaixo: o manual da Technaxx alerta que parafusos soltos podem fazer o módulo cair e criar uma situação perigosa sob a varanda. Trate os limites de vento e neve de um manual como limites, não como metas. Informação geral, não é orientação de engen
+- Qual método de fixação é o mais rápido de instalar?
+- Nenhuma das fontes que a PromptQuorum leu em 23 de dezembro de 2026 classifica os métodos por rapidez. O comunicado da fischer (19 de fevereiro de 2026) diz que muitos sistemas se prendem a grades com suportes, enquanto a fixação em parede ou piso exige furar, colocar buchas e parafusar.
+- Preciso furar para fixar a energia solar de varanda?
+- Não em todos os métodos. Segundo a fischer, os suportes de grade dispensam furação e a fixação em parede e piso exige; os manuais da Technaxx e da Universal descrevem fixação com lastro em telhados planos e pisos sem furar.
+- Qual método de fixação dá o melhor ângulo de inclinação?
+- Os manuais que a PromptQuorum leu descrevem ângulos ajustáveis em suportes de piso e telhado plano: os suportes da Technaxx oferecem 30°, 35° e 40°, e o suporte Universal tem uma perna ajustável. Segundo o artigo da VDIV, uma inclinação maior também aumenta a área exposta ao vento. A ferramenta PVGI
+- Sim, segundo os manuais: o manual da Technaxx lista fixação em grade, em telhado plano ou terraço e em parede, e o manual Universal lista fixação em grade, parede e piso.
+- Como sei se o meu suporte tem classificação de vento suficiente?
+- Leia no manual as zonas de vento e neve que o fabricante indica, por exemplo a zona de vento 2 no manual da Technaxx, e compare-as com o seu local e a altura do seu andar. Segundo a Verbraucherzentrale, pela DIN VDE V 0126-95 os fabricantes devem informar para quais áreas os seus sistemas de fixação
+- A fixação com lastro é tão segura quanto a fixação com furos?
+- Os manuais que a PromptQuorum leu não comparam as duas. O manual Universal diz que o lastro só serve para áreas com pouca carga de vento e recomenda parafusos de expansão em áreas ventosas, e o manual da Technaxx traz o número de placas apenas para as zonas de vento 1 e 2.
+- Preciso de autorização do proprietário ou do condomínio para fixar na parede?
+- Em geral sim, quando a parede ou a grade não é sua: segundo a Verbraucherzentrale, inquilinos precisam do consentimento do locador e proprietários do consentimento dos demais proprietários. Confirme a autorização antes de furar e confira o seu contrato ou as regras do condomínio.
+- O método de fixação afeta quanto o meu painel produz?
+- De forma indireta: o manual da Technaxx diz que o ângulo de montagem, a orientação e a localização geográfica influenciam o rendimento. Veja a página de dimensionamento, rendimento e retorno para estimativas.
+- O meu locador pode proibir um painel na grade?
+- Na Alemanha, o § 554 BGB dá ao inquilino um direito à autorização, salvo se não for razoável exigir isso do locador, e a Verbraucherzentrale afirma que recusar sem motivo ou apenas por razões visuais deixou de ser permitido. Em Nova Jersey, o comunicado do governador de 1.º de setembro de 2026 afirm
+- Painéis de plástico leves podem ser usados em uma varanda alta?
+- A Verbraucherzentrale afirma que módulos de plástico, menores e mais leves que os módulos padrão de vidro, podem servir para uma varanda alta, mas continua recomendando avaliar módulos padrão. A classificação de vento do suporte e a capacidade da própria grade continuam valendo: consulte os dois fab
+- Quem paga se um módulo cair?
+- A ADAC afirma em um guia de 24 de março de 2026 que danos à propriedade de outras pessoas entram no seguro de responsabilidade civil privada e que danos por queda de módulos geralmente podem ser incluídos sem custo adicional. Ela recomenda comunicar uma unidade nova aos seguros de responsabilidade c
+- Com que frequência devo conferir a fixação?
+- O manual Universal diz inspeções periódicas em intervalos de no máximo um ano, e a priwatt recomenda conferir após a montagem e regularmente. O manual da Technaxx pede um torquímetro na instalação.
+- [Como instalar energia solar de varanda](/pt/balcony-solar/how-to-install-balcony-solar) — as etapas de instalação além da fixação
+- [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro, tomada e consentimento na Alemanha
+- [Dimensionamento, rendimento e retorno da energia solar de varanda](/pt/balcony-solar/balcony-solar-sizing-yield-payback) — como inclinação e orientação afetam a produção
+- [Solar de varanda ou solar no telhado](/pt/balcony-solar/balcony-vs-rooftop-solar) — quando um sistema de telhado serve melhor
+- [O que é energia solar de varanda](/pt/balcony-solar/what-is-balcony-solar) — o básico
+- [Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — consentimento da administração para suportes de grade em apartamentos coreanos
+- [Situação legal da energia solar de varanda nos estados dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — leis estaduais e regras para locadores
+- Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026).
+- Compradores de energia solar de varanda que escolhem um método de fixação para a sua superfície específica
+- Identifique a superfície de fixação disponível
+- Grade, parede, piso ou solo, ou telhado plano: isso define quais métodos podem servir.
+- Confira a estrutura e os limites do manual
+- Pergunte se a grade, a parede ou o telhado suportam a carga e compare os limites de vento e neve do fabricante com o seu local.
+- Peça o consentimento do locador ou do condomínio antes de fixar algo em uma grade ou fachada e guarde a resposta por escrito.
+- Fixe conforme o manual e inspecione
+- Use as fixações e os torques indicados pelo fabricante e depois inspecione a fixação em intervalos regulares.
+- لا تُثبَّت الطاقة الشمسية على الشرفة في الدرابزين فقط، فالجدران والأرض والأسطح المستوية تُستخدم أيضًا، ولكل سطح تأثير مختلف في المبنى. قرأت PromptQuorum في 23 ديسمبر 2026 مقالة لمهندس إنشائي وصفحات لجمعية مستهلكين ولمعهد ألماني لتقنيات البناء وإعلانًا عن معيار ودليلَي تركيب لحاملين، لتلخيص ما يجب فح
+- درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026).
+- مشترو الطاقة الشمسية للشرفات الذين يختارون طريقة تركيب تناسب موقعهم
+- حامل ألواح شمسية للدرابزين
+- تثبيت لوح شمسي على الحائط
+- حمل الرياح على الألواح الشمسية
+- **وفق المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026، يحدد السطح طريقة التركيب، ويكون حمل الرياح لا الوزن القوة الرئيسية على حامل الدرابزين أو الحائط أو السطح.** اتبع دليل مُصنّع الحامل واسأل مهندسًا إنشائيًا عند الشك. ليست استشارة هندسية.
+- ما طرق تركيب الطاقة الشمسية على الشرفة؟
+- تصف المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026 أربع طرق: مشابك أو خطاطيف على الدرابزين، وحوامل حائطية تتطلب الثقب، وحوامل مستقلة للأرض أو الحديقة، وحوامل للسطح المستوي تُثقَّل بأوزان. وبحسب مهندس إنشائي يكتب لاتحاد مديري العقارات الألماني VDIV (14 أبريل 2026)، فإن الأهم في تركيب الدرابزين هو
+- الدرابزين: يصفه VDIV بأنه حاجز سقوط يتحمل أحمالًا وينبّه إلى حمل الرياح الذي تضيفه الألواح
+- الحائط: يوصي دليل Technaxx (أبريل 2023) باستشارة مهندس إنشائي لأن كل حائط مختلف
+- السطح المستوي أو التراس: يذكر الدليل نفسه عدد ألواح التثقيل لمنطقتَي الرياح 1 و2 فقط
+- الأرض: يوصي دليل حامل Universal بمسامير توسّع بدل التثقيل في المناطق كثيرة الرياح
+- تختلف حدود حمل الرياح والثلوج بحسب المنتج: قارن الدليل بموقعك قبل الشراء
+- التركيب على الأرض أو في الحديقة
+- زاوية الميل ومساحة التعرض للرياح
+- قرأت PromptQuorum في 23 ديسمبر 2026 مصادر تصف أربع طرق تركيب: الدرابزين والحائط وحامل الأرض أو الحديقة وحامل السطح المستوي المُثقَّل. يعتمد الاختيار على السطح وبنيته.
+- يصف مهندس إنشائي يكتب لـ VDIV (14 أبريل 2026) درابزين الشرفات بأنه حاجز سقوط يتحمل أحمالًا، ويقول إن الحاسم ليس وزن اللوح والحامل البالغ نحو 25 كغ بل الرياح.
+- وفق المعهد الألماني لتقنيات البناء (DIBt، 27 أكتوبر 2023)، ألواح الأجهزة الشمسية القابلة للتوصيل ليست منتجات بناء، لكن أجزاء المبنى التي تحملها يجب أن تكون مناسبة، مثلًا لتحمل أحمال الرياح.
+- توضح استشارات الطاقة لدى مراكز المستهلكين (29 يناير 2026) أن المعيار DIN VDE V 0126-95 يُلزم المُصنّع ببيان المناطق التي يناسبها نظام التثبيت المرفق، وأن النظام يجب أن يُصمَّم للأحمال المتوقعة في موقع التركيب.
+- تضع الأدلة حدودًا لكل منتج: يُقال إن حامل Technaxx TX-230 اختُبر ساكنيًا لمنطقة الرياح 2 ومنطقة الثلوج 2، ويقصر دليل حامل Universal التثقيل على المناطق قليلة الرياح.
+- في ألمانيا، بحسب مركز المستهلكين، يتطلب التثبيت خارج الوحدة السكنية موافقة المؤجر أو باقي الملاك؛ وتمنح المادة 554 من القانون المدني والمادة 20 من قانون ملكية الشقق المستأجرين والملاك حق الطلب ضمن حدود. وفي أماكن أخرى يحسم الأمر عقد الإيجار ولوائح المبنى والقانون المحلي.
+- افحص التثبيت بعد التركيب: يطلب دليل Universal فحصًا دوريًا بفاصل لا يتجاوز عامًا، ويحذّر دليل Technaxx من أن البراغي المرتخية قد تُسقط اللوح.
+- **عند التركيب على الدرابزين افحص الدرابزين أولًا ثم الحامل: يصف مهندس إنشائي يكتب لاتحاد مديري العقارات الألماني VDIV درابزين الشرفات بأنه حاجز سقوط يتحمل أحمالًا، وقد يحوّل اللوح الدرابزين المفتوح ذا القضبان أو الشبكة إلى سطح مغلق يلتقط الرياح.** وبحسب المقالة ([VDIV، 14 أبريل 2026](https://vdiv.de
+- يطلب دليل حامل الطاقة الشمسية للشرفات Technaxx TX-227/TX-230 (إصدار أبريل 2023، قُرئ في 23 ديسمبر 2026) التحقق قبل التركيب من أن الدرابزين أو السقف أو الحائط أو الأرض يتحمل الحمل الإضافي، وتثبيت الحامل في أعلى الشرفة وأسفلها ليقاوم الطقس العاصف، ورفع اللوح بشخصين على الأقل، وشدّ براغي M8 بمفتاح عزم 
+- في أكتوبر 2023 ذكر المعهد الألماني لتقنيات البناء (DIBt) أن ألواح الأجهزة الشمسية القابلة للتوصيل ليست منتجات بناء لأنها لا تُدمج في المبنى بصورة دائمة، بينما يجب أن تكون أجزاء المبنى التي تحملها مناسبة، مثلًا لتحمل أحمال الرياح؛ أما الألواح التي لها وظيفة للمبنى، مثل الحماية من السقوط، فهي منتجات ب
+- بحسب مهندس إنشائي يكتب لـ VDIV، فإن الأهم في الطاقة الشمسية المثبتة على درابزين الشرفة هو حمل الرياح الإضافي لا الوزن.
+- قد يعمل اللوح على درابزين مفتوح كشراع، لذا يجب فحص الدرابزين والحامل ونقاط التثبيت قبل التعليق.
+- **التركيب على الحائط يعني الثقب، لذا افحص الحائط والمسامير والإذن أولًا.** يقول دليل Technaxx (أبريل 2023) إن التركيب على الواجهة يتطلب سؤال مهندس إنشائي لأن كل حائط مختلف، وإن على الحائط أن يتحمل الحامل (المذكور بوزن يصل إلى 8.6 كغ) واللوح. وتكتب شركة fischer المصنّعة للمسامير في بيان صحفي بتاريخ 1
+- في ألمانيا، توضح الأسئلة الشائعة لدى مركز المستهلكين (نسخة 30 نوفمبر 2026، قُرئت في 23 ديسمبر 2026) أن المستأجرين يحتاجون إلى موافقة المؤجر للأجهزة الشمسية القابلة للتوصيل وأن مجتمعات الملاك تحتاج إلى موافقة باقي الملاك، وأن الرفض جائز فقط إذا كان التركيب غير مقبول، وأن الرفض بلا سبب أو لأسباب جمالي
+- في الولايات المتحدة، يذكر بيان صحفي لحاكم نيو جيرسي بتاريخ 1 سبتمبر 2026 أن قانون Garden State Balcony Solar Act (S2368/A4836) يمنع المؤجرين وجمعيات الملاك ونحوها من الحظر الشامل للأجهزة القابلة للتوصيل المؤهلة حتى 1,200 W. لم تتمكن PromptQuorum من فتح نص القانون المُقَرّ على موقع المجلس التشريعي (ل
+- هذه معلومات عامة وليست استشارة قانونية أو كهربائية. تحقق من القواعد المنطبقة عليك مع المؤجر أو مجتمع الملاك أو مشغّل الشبكة أو مختص.
+- **يتجنب التثقيل الثقب، لكن أرقام الأثقال في الأدلة تخص منتجًا بعينه وافتراضات محددة عن الموقع.** يصف دليل Technaxx (أبريل 2023) لحامل مستقل على سطح مستوٍ مغطى بالقار أو تراس تثقيلًا بألواح خرسانية وزن كل منها 9 كغ: 5 في الأمام و6 في الخلف في منطقة الرياح 1، و5 في الأمام و7 في الخلف في منطقة الرياح 2
+- يذكر دليل «Universal Easy Solar Bracket Lite V2.0» من Xiamen Kseng (تستضيفه شركة البيع 123elec، قُرئ في 23 ديسمبر 2026) الطوب أو أشياء ثقيلة أخرى للتثقيل، ويقول إن الوزن يجب أن يطابق حمل الرياح، وإن الطريقة تناسب فقط المناطق ذات أحمال الرياح المنخفضة، ويوصي بمسامير توسّع في المناطق كثيرة الرياح.
+- التركيب على الأرض أو في الحديقة
+- **على الأرض أو في الحديقة لا يوجد درابزين يحمل الحمل، لذا تهم الركيزة: تذكر الأدلة التي قرأتها PromptQuorum التثقيل أو التثبيت بالمسامير، وكلاهما يتوقف على المنتج والموقع.** يقول دليل Technaxx إن اللوح يوضع على مستوى الأرض أو في وسط سطح مستوٍ، ويذكر ميلًا أقصى للأرض قدره 5°. ويسمح دليل حامل Universa
+- زاوية الميل ومساحة التعرض للرياح
+- **يغيّر الميل الإنتاج وحمل الرياح معًا.** يقول دليل Technaxx إن زاوية التركيب (30° أو 35° أو 40° في حواملها) والاتجاه والموقع الجغرافي تؤثر في الإنتاج، ولدى حامل Universal ساق قابلة للضبط للزاوية. وبحسب مقالة VDIV، تقلل الألواح الرأسية مساحة التعرض للرياح، بينما يزيد الميل إلى نحو 20 إلى 35 درجة الم
+- **تضع المصادر التي قرأتها PromptQuorum حمل الرياح قبل الوزن.** تقدّر مقالة VDIV أن نحو ثلاثة أمتار مربعة من الألواح قد تولّد قوى رياح تقارب 3 إلى 5 kN بحسب منطقة الرياح وارتفاع المبنى، وتعادل ذلك بنحو 300 إلى 500 كغ من الضغط أو الشفط، وتحيل إلى DIN EN 1991-1-4/NA للحساب. وتصف الشرفات المفتوحة في الط
+- توضح استشارات الطاقة لدى مراكز المستهلكين في بيان صحفي بتاريخ 29 يناير 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)، قُرئ في 23 ديسمبر 2026) أنه بموجب معيار المنتج DIN VDE V 0126-95، المطبّق منذ 1 ديسمبر 2025 على 
+- تختلف الفئات كثيرًا بين المنتجات. يقول دليل Technaxx إن الحامل اختُبر ساكنيًا لمنطقة الرياح 2 ومنطقة الثلوج 2 (حتى 25 m/s و158 kg/m²)، وإن الأحمال الأعلى لم تُختبر وقد تتلف المنتج أو موضع التركيب. وتوضح صفحة لإدارة مدينة سيول، عُدّلت آخر مرة في 14 يناير 2020، أن موردي أجهزة الشرفات المدعومة كان عليه
+- بعد التركيب، يطلب دليل Universal من المشترين فحصًا وصيانة دوريين بفاصل لا يتجاوز عامًا، ويطلب دليل Technaxx استخدام مفتاح عزم لأن البراغي المرتخية قد تُسقط اللوح وتخلق موقفًا خطرًا أسفل الشرفة. وتنصح شركة priwatt في دليل حُدّث في 27 يوليو 2026 بفحص إحكام جميع البراغي والمشابك بعد التركيب ثم بانتظام.
+- بحسب مركز المستهلكين، يشترط معيار المنتج الألماني DIN VDE V 0126-95 أن يُصمَّم نظام التثبيت للأحمال المتوقعة في موقع التركيب.
+- اختر حاملًا يذكر دليله مناطق الرياح والثلوج التي صُمّم لها، وقارنها بعنوانك وطابقك.
+- قد يؤذي اللوح المنفصل الناس أو يتلف ما تحته: يحذّر دليل Technaxx من أن البراغي المرتخية قد تُسقط اللوح وتخلق موقفًا خطرًا أسفل الشرفة. تعامل مع حدود الرياح والثلوج في الدليل على أنها حدود قصوى لا أهداف. معلومات عامة وليست استشارة هندسية.
+- أي طريقة تركيب هي الأسرع؟
+- لا يرتّب أي من المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026 الطرق بحسب السرعة. يذكر بيان fischer (19 فبراير 2026) أن كثيرًا من الأنظمة يمكن تثبيتها بحوامل على الدرابزين، بينما يتطلب التركيب على الحائط أو الأرض الثقب والتثبيت بالمسامير والبراغي.
+- هل يجب أن أثقب لتركيب الطاقة الشمسية على الشرفة؟
+- ليس في كل الطرق. بحسب fischer لا تتطلب حوامل الدرابزين ثقبًا، أما التركيب على الحائط والأرض فيتطلبه؛ ويصف دليلا Technaxx وUniversal التثقيل بلا ثقب للأسطح المستوية والأرض.
+- أي طريقة تركيب تتيح أفضل زاوية ميل؟
+- تصف الأدلة التي قرأتها PromptQuorum زوايا قابلة للضبط في حوامل الأرض والسطح المستوي: حوامل Technaxx بزوايا 30° و35° و40°، وحامل Universal بساق قابلة للضبط. وبحسب مقالة VDIV يزيد الميل الأكبر أيضًا مساحة التعرض للرياح. وتستطيع أداة PVGIS حساب زاوية الميل المثلى لعنوانك.
+- هل يمكن التركيب بلا شرفة؟
+- نعم بحسب الأدلة: يذكر دليل Technaxx التركيب على الدرابزين أو السطح المستوي أو التراس أو الحائط، ويذكر دليل Universal التثبيت على الدرابزين والحائط والأرض.
+- كيف أعرف أن حاملي مصمم لحمل رياح كافٍ؟
+- اقرأ في الدليل مناطق الرياح والثلوج التي يذكرها المُصنّع، مثل منطقة الرياح 2 في دليل Technaxx، وقارنها بموقعك وطابقك. وبحسب مركز المستهلكين، يوجب DIN VDE V 0126-95 على المُصنّع بيان المناطق التي تناسبها أنظمة التثبيت. وللدرابزين المفتوح في الطوابق العليا يوصي VDIV بتقييم إنشائي.
+- هل التثقيل آمن مثل التركيب بالثقب؟
+- لا تقارن الأدلة التي قرأتها PromptQuorum بينهما. يقول دليل Universal إن التثقيل يناسب فقط المناطق ذات أحمال الرياح المنخفضة ويوصي بمسامير توسّع في المناطق كثيرة الرياح؛ ويذكر دليل Technaxx عدد الألواح لمنطقتَي الرياح 1 و2 فقط.
+- هل أحتاج إلى إذن المؤجر أو مجتمع الملاك للتركيب على الحائط؟
+- غالبًا نعم إذا لم يكن الحائط أو الدرابزين ملكك: بحسب مركز المستهلكين يحتاج المستأجرون إلى موافقة المؤجر ويحتاج الملاك إلى موافقة باقي الملاك. اطلب الإذن قبل الثقب وراجع عقد الإيجار أو لوائح المبنى.
+- هل تؤثر طريقة التركيب في إنتاج اللوح؟
+- بصورة غير مباشرة: يقول دليل Technaxx إن زاوية التركيب والاتجاه والموقع الجغرافي تؤثر في الإنتاج. وللتقديرات راجع صفحة الحجم والإنتاج والاسترداد.
+- هل يستطيع مؤجري منع اللوح على الدرابزين؟
+- في ألمانيا تمنح المادة 554 من القانون المدني المستأجر حق طلب الإذن ما لم يكن من غير المقبول طلبه من المؤجر، وبحسب مركز المستهلكين لم يعد الرفض بلا سبب أو لأسباب جمالية فقط مسموحًا. وفي نيو جيرسي يذكر بيان الحاكم بتاريخ 1 سبتمبر 2026 أن القانون الجديد يمنع المؤجرين من الحظر الشامل للأجهزة المؤهلة. وف
+- يقول مركز المستهلكين إن الألواح البلاستيكية الأصغر والأخف من الألواح القياسية الزجاجية مناسبة لشرفة مرتفعة، مع مواصلة التوصية بالنظر في الألواح القياسية. ويبقى تصنيف حمل الرياح للحامل وقدرة الدرابزين على التحمل ذا صلة: اسأل المُصنّعَين.
+- توضح ADAC في دليل بتاريخ 24 مارس 2026 أن الأضرار بممتلكات الغير تندرج تحت تأمين المسؤولية الخاصة وأن الأضرار الناتجة عن سقوط لوح يمكن عادة تضمينها دون رسوم إضافية. وتنصح بإبلاغ شركات تأمين المسؤولية والمحتويات المنزلية بالجهاز الجديد. راجع صياغة وثيقتك أنت.
+- كم مرة يجب أن أفحص التثبيت؟
+- يذكر دليل Universal فحصًا دوريًا بفاصل لا يتجاوز عامًا، وتنصح priwatt بالفحص بعد التركيب ثم بانتظام. ويطلب دليل Technaxx مفتاح عزم عند التركيب.
+- [كيفية تركيب الطاقة الشمسية على الشرفة](/ar/balcony-solar/how-to-install-balcony-solar) — خطوات التركيب بعد التثبيت
+- [قواعد الطاقة الشمسية للشرفات في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والقابس والموافقة في ألمانيا
+- [حجم الطاقة الشمسية للشرفة وإنتاجها واسترداد تكلفتها](/ar/balcony-solar/balcony-solar-sizing-yield-payback) — كيف يؤثر الميل والاتجاه في الإنتاج
+- [الطاقة الشمسية للشرفة مقابل السطح](/ar/balcony-solar/balcony-vs-rooftop-solar) — متى يناسب نظام السطح أكثر
+- [ما هي الطاقة الشمسية للشرفات؟](/ar/balcony-solar/what-is-balcony-solar) — الأساسيات
+- [الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — موافقة الإدارة على حوامل الدرابزين في المجمعات الكورية
+- [قوانين الطاقة الشمسية للشرفات في الولايات الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) — قوانين الولايات وقواعد المؤجرين
+- درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026).
+- مشترو الطاقة الشمسية للشرفات الذين يختارون طريقة تركيب تناسب موقعهم
+- كيف تختار طريقة تركيب الطاقة الشمسية على الشرفة
+- الدرابزين أم الحائط أم الأرض أم السطح المستوي: هذا يحدد الطرق الممكنة.
+- تحقق من أن الدرابزين أو الحائط أو السطح يتحمل الحمل، وقارن حدود الرياح والثلوج لدى المُصنّع بموقعك.
+- اطلب موافقة المؤجر أو مجتمع الملاك قبل التثبيت في الدرابزين أو الواجهة، واحصل على الرد كتابةً.
+- استخدم المثبتات وعزوم الشد التي يحددها المُصنّع، ثم افحص التثبيت على فترات منتظمة.
+- Nicht jedes Balkonkraftwerk hängt am Geländer: Auch Wände, Böden und Flachdächer werden genutzt, und jede Fläche belastet das Gebäude anders. PromptQuorum hat am 23. Dezember 2026 den Artikel eines Statikers, Seiten einer Verbraucherzentrale und eines Bautechnik-Instituts, eine Normmitteilung und zw
+- Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026).
+- Käufer von Balkonkraftwerken, die eine Montageart für ihre konkrete Fläche wählen
+- Balkonkraftwerk Befestigung
+- **Nach den Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, entscheidet die Fläche über die Montage, und die Windlast ist die Hauptkraft bei Geländer-, Wand- und Dachmontage, nicht das Gewicht.** Folgen Sie der Anleitung des Halterungsherstellers und fragen Sie im Zweifel einen Statiker. 
+- Welche Montagemöglichkeiten gibt es für ein Balkonkraftwerk?
+- Die Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, beschreiben vier Montagearten: Klemmen oder Haken am Geländer, Wandhalterungen mit Bohren, freistehende Boden- oder Gartenständer und beschwerte Flachdach-Ständer. Laut einem Statiker, der für den Verband der Immobilienverwalter VDIV sc
+- Geländer: VDIV nennt Geländer tragende Absturzsicherungen und weist auf die zusätzliche Windlast durch Module hin
+- Wand: Die Technaxx-Anleitung (04/2023) rät zu einem Statiker, weil jede Wand anders ist
+- Flachdach oder Terrasse: Dieselbe Anleitung nennt Ballastplatten nur für die Windzonen 1 und 2
+- Boden: Die Anleitung der Universal-Halterung empfiehlt in windigen Gebieten Expansionsdübel statt Ballast
+- Wind- und Schneelastgrenzen gelten je Produkt: Vergleichen Sie die Anleitung vor dem Kauf mit Ihrem Standort
+- Neigungswinkel und Windangriffsfläche
+- PromptQuorum hat am 23. Dezember 2026 Quellen gelesen, die vier Montagearten beschreiben: Geländer, Wand, Boden- oder Gartenständer und beschwerter Flachdach-Ständer. Die Fläche und ihre Konstruktion entscheiden, welche passt.
+- Ein Statiker, der für den VDIV schreibt (14. April 2026), nennt Balkongeländer tragende Absturzsicherungen und sagt, dass nicht die rund 25 kg von Modul und Halterung, sondern der Wind die entscheidende Last ist.
+- Laut dem Deutschen Institut für Bautechnik (DIBt, 27. Oktober 2023) sind die Module von Steckersolar-Geräten keine Bauprodukte, doch die Bauteile, an denen sie befestigt werden, müssen geeignet sein, zum Beispiel zur Aufnahme von Windlasten.
+- Die Energieberatung der Verbraucherzentrale (29. Januar 2026) erklärt, dass die Produktnorm DIN VDE V 0126-95 Hersteller verpflichtet, anzugeben, für welche Bereiche ihre Montagesysteme geeignet sind, und dass das System für die am Installationsort zu erwartenden Belastungen ausgelegt sein muss.
+- Die Anleitungen setzen Grenzen je Produkt: Die Technaxx-Halterung TX-230 ist statisch für Windlastzone 2 und Schneelastzone 2 geprüft, und die Anleitung der Universal-Halterung beschränkt die Ballastmontage auf windarme Gebiete.
+- In Deutschland braucht eine Befestigung außerhalb der Wohnung laut Verbraucherzentrale die Zustimmung der Vermietenden oder der anderen Eigentümer; § 554 BGB und § 20 WEG geben Mietern und Eigentümern darauf innerhalb von Grenzen einen Anspruch. Anderswo entscheiden Mietvertrag, Hausregeln und Lande
+- Prüfen Sie die Befestigung: Die Universal-Anleitung verlangt regelmäßige Kontrollen in Abständen von höchstens einem Jahr, und die Technaxx-Anleitung warnt, dass lockere Schrauben ein Modul herabfallen lassen können.
+- **Prüfen Sie am Geländer zuerst das Geländer, dann die Halterung: Ein Statiker, der für den Verband der Immobilienverwalter VDIV schreibt, nennt Balkongeländer tragende Absturzsicherungen, und ein Modul kann ein offenes Stab- oder Gittergeländer in eine geschlossene Fläche verwandeln, die Wind fängt
+- Die Anleitung der Balkonkraftwerk-Halterung Technaxx TX-227/TX-230 (Stand 04/2023, gelesen am 23. Dezember 2026) verlangt, vorab zu prüfen, ob Geländer, Dach, Wand oder Boden die zusätzliche Last tragen, die Halterung oben und unten am Balkon zu befestigen, damit sie stürmischem Wetter standhält, da
+- Im Oktober 2023 teilte das Deutsche Institut für Bautechnik (DIBt) mit, dass die Module von Steckersolar-Geräten keine Bauprodukte sind, weil sie nicht dauerhaft in die bauliche Anlage eingebaut werden, während die Bauteile, die sie tragen, geeignet sein müssen, zum Beispiel zur Aufnahme von Windlas
+- Laut einem Statiker, der für den VDIV schreibt, ist bei einem Balkonkraftwerk am Geländer vor allem die zusätzliche Windlast entscheidend, nicht das Gewicht.
+- Ein Modul an einem offenen Geländer kann wie ein Segel wirken, deshalb müssen Geländer, Halterung und Befestigungspunkte vor dem Einhängen geprüft werden.
+- **Wandmontage heißt bohren, deshalb müssen Wand, Dübel und Erlaubnis zuerst geprüft werden.** Die Technaxx-Anleitung (04/2023) sagt, dass für die Montage an der Fassade ein Statiker zu fragen ist, weil jede Wand anders ist und die Halterung (mit bis zu 8,6 kg angegeben) plus das Modul tragen muss. D
+- In Deutschland erklärt die FAQ der Verbraucherzentrale (Stand 30. November 2026, gelesen am 23. Dezember 2026), dass Mieter die Zustimmung der Vermietenden für Steckersolar einholen müssen und Eigentümergemeinschaften die der anderen Eigentümer und dass eine Ablehnung nur zulässig ist, wenn die Inst
+- In den USA erklärt die Pressemitteilung des Gouverneurs von New Jersey vom 1. September 2026, dass der Garden State Balcony Solar Act (S2368/A4836) Vermieter, Eigentümergemeinschaften und ähnliche Stellen daran hindert, qualifizierende Steckergeräte bis 1.200 W pauschal zu verbieten. PromptQuorum ko
+- Das ist eine allgemeine Information, keine Rechts- oder Elektroberatung. Klären Sie die für Sie geltenden Regeln mit Ihrem Vermieter, Ihrer Eigentümergemeinschaft, dem Netzbetreiber oder einer Fachperson.
+- **Ballastmontage vermeidet das Bohren, doch die Ballastangaben in Anleitungen gehören zu einem Produkt und zu bestimmten Annahmen für den Standort.** In der Technaxx-Anleitung (04/2023) wird ein freistehender Ständer auf einem Bitumen-Flachdach oder einer Terrasse mit Betonplatten zu je 9 kg beschwe
+- Die Anleitung der Universal Easy Solar Bracket Lite V2.0 von Xiamen Kseng (vom Händler 123elec bereitgestellt, gelesen am 23. Dezember 2026) beschreibt Ziegel oder andere schwere Gegenstände als Ballast, sagt, dass das Gewicht an die Windlast anzupassen ist und nur für Gebiete mit geringen Windlaste
+- **Bei der Boden- oder Gartenmontage kommt es auf den Untergrund an, weil kein Geländer die Last trägt: Die Anleitungen, die PromptQuorum gelesen hat, nennen Ballast oder Verankerung, und beides hängt vom Produkt und vom Standort ab.** Die Technaxx-Anleitung sagt, das Modul sei auf Bodenhöhe oder mit
+- Neigungswinkel und Windangriffsfläche
+- **Die Neigung verändert Ertrag und Windlast zugleich.** Die Technaxx-Anleitung sagt, dass der Montagewinkel (30°, 35° oder 40° an ihren Halterungen), die Ausrichtung und der geografische Standort den Ertrag beeinflussen, und die Universal-Halterung hat ein verstellbares Bein für den Winkel. Laut dem
+- **Die Quellen, die PromptQuorum gelesen hat, stellen die Windlast an die erste Stelle, nicht das Gewicht.** Der VDIV-Artikel schätzt, dass etwa drei Quadratmeter Modulfläche je nach Windzone und Gebäudehöhe Windkräfte von etwa drei bis fünf kN erzeugen können, was er mit etwa 300 bis 500 kg als Druc
+- Die Energieberatung der Verbraucherzentrale erklärt in einer Pressemitteilung vom 29. Januar 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), gelesen am 23. Dezember 2026), dass Hersteller nach der Produktnorm DIN VD
+- Die Einstufungen unterscheiden sich stark je Produkt. Die Technaxx-Anleitung sagt, die Halterung sei statisch für Windlastzone 2 und Schneelastzone 2 geprüft (maximal 25 m/s und 158 kg/m²), höhere Lasten seien nicht getestet und könnten das Produkt oder den Montageort beschädigen. Eine Seite der Sta
+- Nach der Installation sagt die Universal-Anleitung, Käufer sollten regelmäßige Kontrollen und Wartungen in Abständen von höchstens einem Jahr durchführen, und die Technaxx-Anleitung verlangt einen Drehmomentschlüssel, weil lockere Schrauben das Modul herabfallen lassen und eine gefährliche Situation
+- Nach der Verbraucherzentrale muss das Montagesystem nach der deutschen Produktnorm DIN VDE V 0126-95 für die am Installationsort zu erwartenden Belastungen ausgelegt sein.
+- Wählen Sie eine Halterung, deren Anleitung die Wind- und Schneelastzonen nennt, für die sie ausgelegt ist, und vergleichen Sie diese mit Ihrer Adresse und Ihrer Etage.
+- Ein gelöstes Modul kann Menschen verletzen oder Sachen darunter beschädigen: Die Technaxx-Anleitung warnt, dass lockere Schrauben das Modul herabfallen lassen und eine gefährliche Situation unter dem Balkon schaffen können. Behandeln Sie die Wind- und Schneelastgrenzen einer Anleitung als Grenzen, n
+- Welche Montageart ist am schnellsten zu installieren?
+- Keine der Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, reiht die Methoden nach Geschwindigkeit. Die fischer-Pressemitteilung (19. Februar 2026) sagt, viele Systeme ließen sich mit Halterungen am Geländer befestigen, während Wand- oder Bodenmontage Bohren, Dübeln und Schrauben erforder
+- Muss ich für die Montage eines Balkonkraftwerks bohren?
+- Nicht bei jeder Methode. Laut fischer brauchen Geländerhalterungen kein Bohren, Wand- und Bodenmontage schon; die Technaxx- und Universal-Anleitungen beschreiben die Ballastmontage für Flachdächer und Böden ohne Bohren.
+- Welche Montageart ermöglicht den besten Neigungswinkel?
+- Die Anleitungen, die PromptQuorum gelesen hat, beschreiben verstellbare Winkel bei Boden- und Flachdach-Ständern: Die Technaxx-Halterungen bieten 30°, 35° und 40°, die Universal-Halterung hat ein verstellbares Bein. Eine stärkere Neigung vergrößert laut VDIV-Artikel auch die Windangriffsfläche. Das 
+- Kann ich ein Balkonkraftwerk auch ohne Balkon montieren?
+- Ja, laut den Anleitungen: Die Technaxx-Anleitung nennt Geländer-, Flachdach- oder Terrassen- und Wandmontage, die Universal-Anleitung Geländer-, Wand- und Bodenbefestigung.
+- Woran erkenne ich, ob meine Halterung für genug Windlast ausgelegt ist?
+- Lesen Sie in der Anleitung die Wind- und Schneelastzonen, die der Hersteller nennt, zum Beispiel Windlastzone 2 in der Technaxx-Anleitung, und vergleichen Sie sie mit Ihrem Standort und Ihrer Etage. Laut Verbraucherzentrale müssen Hersteller nach DIN VDE V 0126-95 angeben, für welche Bereiche ihre M
+- Ist die Ballastmontage so sicher wie die gebohrte Montage?
+- Die Anleitungen, die PromptQuorum gelesen hat, vergleichen beides nicht. Die Universal-Anleitung sagt, Ballast sei nur für Gebiete mit geringen Windlasten geeignet, und empfiehlt in windigen Gebieten Expansionsdübel; die Technaxx-Anleitung nennt Plattenzahlen nur für die Windzonen 1 und 2.
+- Brauche ich für die Wandmontage die Erlaubnis von Vermieter oder Eigentümergemeinschaft?
+- Meist ja, wenn Wand oder Geländer nicht Ihnen gehören: Laut Verbraucherzentrale brauchen Mieter die Zustimmung der Vermietenden und Eigentümer die der anderen Eigentümer. Klären Sie die Erlaubnis vor dem Bohren und prüfen Sie Ihren Mietvertrag oder die Hausregeln.
+- Beeinflusst die Montageart, wie viel Strom mein Modul erzeugt?
+- Indirekt: Die Technaxx-Anleitung sagt, dass Montagewinkel, Ausrichtung und geografischer Standort den Ertrag beeinflussen. Schätzungen finden Sie auf der Seite zu Dimensionierung, Ertrag und Amortisation.
+- In Deutschland gibt § 554 BGB Mietern einen Anspruch auf Erlaubnis, es sei denn, die Änderung ist dem Vermieter nicht zuzumuten, und laut Verbraucherzentrale ist eine Ablehnung ohne Begründung oder nur aus optischen Gründen nicht mehr zulässig. In New Jersey erklärt die Pressemitteilung des Gouverne
+- Kann ich leichte Kunststoffmodule an einem hohen Balkon verwenden?
+- Die Verbraucherzentrale nennt Kunststoffmodule, die kleiner und leichter als glashaltige Standardmodule sind, für einen hohen Balkon geeignet, empfiehlt aber weiterhin, Standardmodule zu prüfen. Die Windlasteinstufung der Halterung und die Tragfähigkeit des Geländers gelten weiterhin: Fragen Sie bei
+- Wer zahlt, wenn ein Modul herabfällt?
+- Der ADAC erklärt in einem Ratgeber vom 24. März 2026, dass Schäden an fremdem Eigentum unter die private Haftpflichtversicherung fallen und Schäden durch herunterfallende Module meist ohne Aufpreis eingeschlossen werden können. Er rät, ein neues Gerät der Haftpflicht- und der Hausratversicherung zu 
+- Wie oft sollte ich die Befestigung prüfen?
+- Die Universal-Anleitung nennt regelmäßige Kontrollen in Abständen von höchstens einem Jahr, und priwatt rät, nach dem Aufbau und danach regelmäßig zu prüfen. Die Technaxx-Anleitung verlangt bei der Montage einen Drehmomentschlüssel.
+- [Balkonkraftwerk installieren](/de/balcony-solar/how-to-install-balcony-solar) — die Installationsschritte über die Montage hinaus
+- [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung, Stecker und Zustimmung in Deutschland
+- [Balkonkraftwerk: Dimensionierung, Ertrag und Amortisation](/de/balcony-solar/balcony-solar-sizing-yield-payback) — wie Neigung und Ausrichtung den Ertrag beeinflussen
+- [Balkonkraftwerk oder Dachanlage](/de/balcony-solar/balcony-vs-rooftop-solar) — wann eine Dachanlage besser passt
+- [Was ist ein Balkonkraftwerk?](/de/balcony-solar/what-is-balcony-solar) — die Grundlagen
+- [Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — Zustimmung der Verwaltung für Geländerhalterungen in koreanischen Wohnanlagen
+- [Balkonkraftwerk in den US-Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Landesgesetze und Regeln für Vermieter
+- Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026).
+- Käufer von Balkonkraftwerken, die eine Montageart für ihre konkrete Fläche wählen
+- So wählen Sie die Montageart für ein Balkonkraftwerk
+- Verfügbare Montagefläche bestimmen
+- Geländer, Wand, Boden oder Flachdach: Das entscheidet, welche Methoden infrage kommen.
+- Konstruktion und Anleitungsgrenzen prüfen
+- Klären Sie, ob Geländer, Wand oder Dach die Last tragen, und vergleichen Sie die Wind- und Schneelastgrenzen des Herstellers mit Ihrem Standort.
+- Bitten Sie Vermieter oder Eigentümergemeinschaft um Zustimmung, bevor Sie etwas an Geländer oder Fassade befestigen, und lassen Sie sich die Antwort schriftlich geben.
+- Nach Anleitung befestigen und kontrollieren
+- Verwenden Sie die Befestigungsmittel und Anzugsmomente des Herstellers und prüfen Sie die Befestigung danach in regelmäßigen Abständen.
+- バルコニーソーラーは手すりだけでなく、壁・地面・陸屋根にも設置され、設置面ごとに建物にかかる負荷が異なります。PromptQuorumは2026年12月23日に、構造技術者の記事、消費者団体と建築技術機関のページ、規格に関する発表、取付金具2種の取扱説明書を読み、設置面ごとの確認点をまとめました。PromptQuorumは取付金具をテストしていません。一般的な情報であり、工学・電気・法律の助言ではありません。
+- 手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に読み取り）。
+- 設置場所に合う取り付け方法を選びたいバルコニーソーラーの購入検討者
+- **PromptQuorumが2026年12月23日に読み取った資料によると、取り付け方法は設置面で決まり、手すり・壁・屋根の取り付けで主にかかる力は重量ではなく風荷重です。** 金具メーカーの説明書に従い、迷うときは構造技術者に相談してください。工学的な助言ではありません。
+- バルコニーソーラーの取り付け方法にはどんなものがありますか？
+- PromptQuorumが2026年12月23日に読み取った資料は、4つの取り付け方法を挙げています。手すりへのクランプやフック、穴あけを伴う壁面金具、自立式の地面・庭用スタンド、重りを載せる陸屋根用スタンドです。ドイツの不動産管理者協会VDIVに寄稿する構造技術者の記事（2026年4月14日）によると、手すり取り付けで決め手になるのは重量ではなく風荷重です。各取扱説明書は製品ごとの風荷重・積雪荷重の上限を示しています。設置場所と照らし合わせ、共用の手すりや外壁に取り付ける前に管理者の同意を得てください。
+- 手すり：VDIVは手すりを荷重を受ける転落防止部材とし、モジュールが加える風荷重に注意を促しています
+- 壁：Technaxxの説明書（2023年4月）は、壁ごとに条件が異なるため構造技術者に相談するよう勧めています
+- 陸屋根・テラス：同じ説明書は、重り用の板を風区分1と2の場合に限って示しています
+- 地面：Universal取付金具の説明書は、風の強い地域では重りではなくアンカーボルトを勧めています
+- 風荷重・積雪荷重の上限は製品ごとに異なります。購入前に説明書を設置場所と照らし合わせてください
+- PromptQuorumは2026年12月23日に、手すり・壁・地面や庭のスタンド・重りを載せる陸屋根スタンドの4つの取り付け方法を述べる資料を読み取りました。どれが合うかは、設置面とその構造で決まります。
+- VDIVに寄稿する構造技術者（2026年4月14日）は、バルコニーの手すりを荷重を受ける転落防止部材とし、決め手になるのはモジュールと金具の約25kgではなく風だと述べています。
+- ドイツ建築技術研究所（DIBt、2023年10月27日）によると、プラグイン式ソーラー機器のモジュールは建築製品ではありませんが、取り付け先の建物部分は風荷重を受けるなどの点で適している必要があります。
+- 消費者センターのエネルギー相談（2026年1月29日）は、製品規格DIN VDE V 0126-95により、メーカーは付属の取付システムが適する範囲を示す必要があり、システムは設置場所で想定される負荷に対応していなければならないと説明しています。
+- 説明書は製品ごとに上限を設けています。Technaxx TX-230金具は風区分2・積雪区分2で静的に試験されたとされ、Universal取付金具の説明書は重り式を風の弱い地域に限っています。
+- ドイツでは、住戸の外への固定について、消費者センターは賃貸人または他の区分所有者の同意が必要だとし、民法第554条と区分所有法第20条が一定の範囲でその請求権を認めています。他の国では、賃貸契約、管理規約、各国・地域の法律によります。
+- 取り付け後の確認：Universal説明書は1年以内の間隔での定期点検を求め、Technaxx説明書はネジが緩むとモジュールが落下するおそれがあると警告しています。
+- **手すりに取り付けるときは、金具より先に手すりを確認します。ドイツの不動産管理者協会VDIVに寄稿する構造技術者は、バルコニーの手すりを荷重を受ける転落防止部材とし、モジュールは格子や縦桟の開いた手すりを風を受ける閉じた面に変えうると述べています。** 記事（[VDIV、2026年4月14日](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte)、構造技術者Volker Link、2026年12月23日に読み取り）によると、モジュールと金具の重さは約25kgで、住宅のバルコニーは通常約4kN/m²で設計され
+- バルコニー用ソーラー金具Technaxx TX-227/TX-230の説明書（2023年4月版、2026年12月23日に読み取り）は、設置前に手すり・屋根・壁・地面が追加荷重に耐えるか確認すること、強風に耐えるよう金具をバルコニーの上と下の両方で固定すること、持ち上げるときは2人以上で行うこと、M8ネジをトルクレンチで11±1N·mで締めることを求めています。手すり用金具は、下に人の往来がない場合に、モジュール上端が4mまでの高さに適すると説明されています。この説明書は後述のDIBtの発表より前のもので、PromptQuorumは金具をテストしておらず、メーカーが説明書を改訂したかも確認してい
+- 2023年10月、ドイツ建築技術研究所（DIBt）は、プラグイン式ソーラー機器のモジュールは建物に恒久的に組み込まれないため建築製品ではない一方、それを支える建物部分は、風荷重を受けるなどの点で適している必要があると発表しました。転落防止など建物に対する機能を持つモジュールは建築製品に当たります（[DIBt、2023年10月27日](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten-fuer-p
+- VDIVに寄稿する構造技術者によると、手すりに付けるバルコニーソーラーで決め手になるのは、重量ではなく追加の風荷重です。
+- 開いた手すりに付けたモジュールは帆のように風を受けるおそれがあるため、掛ける前に手すり・金具・固定点を確認する必要があります。
+- **壁面取り付けは穴あけを伴うため、壁・アンカー・許可を先に確認します。** Technaxxの説明書（2023年4月）は、外壁への取り付けは壁ごとに条件が異なるため構造技術者に相談するよう述べ、金具（最大8.6kgと記載）とモジュールの重さを支える必要があるとしています。アンカーメーカーのfischerは、2026年2月19日付のプレスリリース（2026年12月23日に読み取り）で、固定具は下地（コンクリート、ソリッドれんが、穴あきれんが、気泡コンクリート、耐力のある木材など）、システムメーカーの指定、重量とサイズ、設置場所、風荷重と積雪荷重に応じて選ぶこと、屋外のネジや鋼部品はステンレス製
+- ドイツでは、消費者センターのFAQ（2026年11月30日付、2026年12月23日に読み取り）が、賃借人はプラグインソーラーについて賃貸人の同意が、区分所有者は他の区分所有者の同意が必要だとし、拒否できるのは設置が受け入れ難い場合に限られ、理由のない拒否や見た目だけを理由とする拒否は認められないと説明しています。法律の条文も要点は同じです。[民法第554条](https://www.gesetze-im-internet.de/bgb/__554.html)は、プラグインソーラー機器による発電のための建築的変更の許可を賃借人が求められるとし、賃借人の利益を考慮しても賃貸人に受け入れ難い場合は
+- 米国では、ニュージャージー州知事の2026年9月1日付プレスリリースが、Garden State Balcony Solar Act（S2368/A4836）により、家主や分譲住宅の管理組合などが、1,200W以下の要件を満たすプラグイン機器を一律に禁止することはできなくなると述べています。PromptQuorumは成立した法律の本文を州議会のサイトで開けず（応答なし）、他の州の法律も読んでいません。お住まいの州と賃貸契約を確認してください。他の国でも管理規約が関わります。日本の国土交通省のマンション標準管理規約（令和7年改正、単棟型、2026年12月23日に読み取り）は、バルコニーの所定の場
+- これは一般的な情報であり、法律・電気の助言ではありません。適用される規則は、賃貸人、管理組合、電力会社、または専門家に確認してください。
+- **重り式は穴あけを避けられますが、説明書の重りの数値は特定の製品と設置場所の前提に基づくものです。** Technaxxの説明書（2023年4月）は、アスファルト防水の陸屋根やテラスに置く自立式スタンドについて、9kgのコンクリート板を、風区分1では前5枚・後6枚、風区分2では前5枚・後7枚載せるとしています。説明書によると、計算は地表面粗度区分IV（市街地）を前提としており、高さや地形が異なれば変わりうること、屋根の構造は顧客が確認する必要があること、アスファルト防水層ではネジは防水を損なうおそれがあるため勧められないこと、設置場所の適合性についてメーカーは責任を負わないことが記されていま
+- Xiamen Ksengの「Universal Easy Solar Bracket Lite V2.0」の説明書（販売店123elecが掲載、2026年12月23日に読み取り）は、重りとしてれんがなどの重い物を使うこと、重量は風荷重に合わせること、風の弱い地域にのみ適すること、風の強い地域ではアンカーボルトを使うことを述べています。
+- **地面や庭に置く場合は、荷重を受ける手すりがないため下地が重要です。PromptQuorumが読み取った説明書は重りまたはアンカーによる固定を挙げており、どちらも製品と設置場所によります。** Technaxxの説明書は、モジュールを地面の高さまたは陸屋根の中央に置くよう述べ、地面の傾斜は最大5°としています。Universal取付金具の説明書は、地面への固定にアンカーボルトを使うか、風の弱い地域に限って重りを使うとしています。fischerのプレスリリース（2026年2月19日）は、地面用アンカーは下地、システムの重量とサイズ、風荷重と積雪荷重に合わせるべきだとしています。風の当たる庭やテ
+- **傾斜は発電量と風荷重の両方を変えます。** Technaxxの説明書は、取り付け角度（金具では30°、35°、40°）、向き、地理的な場所が発電量に影響するとし、Universal取付金具は角度調整用の可動脚を備えています。VDIVの記事によると、垂直に付けたモジュールは風を受ける面積を減らし、約20〜35度に傾けると、とくに開いた手すりや角・端の位置で、面積とてこの腕が増えます。お住まいの場所の最適な角度については、欧州委員会の[PVGISツール](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-i
+- **PromptQuorumが読み取った資料は、重量よりも風荷重を先に挙げています。** VDIVの記事は、約3平方メートルのモジュール面積が、風区分と建物の高さによって約3〜5kNの風の力を生みうると見積もり、これを約300〜500kgの圧力または吸引力に相当するとして、計算にはDIN EN 1991-1-4/NAを参照しています。上階の開いたバルコニーはとくに注意が必要で、閉じたバルコニーはたいてい問題が少ないとしています。
+- 消費者センターのエネルギー相談は、2026年1月29日のプレスリリース（[PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)、2026年12月23日に読み取り）で、2025年12月1日から蓄電なしの機器に適用される製品規格DIN VDE V 0126-95により、メーカーは付属の取付システムが適する範囲を示す必要があり、取付システムは設置場所で想定される負荷に対応していなければならないと説明していま
+- 等級は製品ごとに大きく異なります。Technaxxの説明書は、金具は風区分2・積雪区分2（最大25m/s、158kg/m²）で静的に試験され、それより高い荷重は試験しておらず、製品や取り付け場所を損なうおそれがあるとしています。ソウル市の2020年1月14日最終更新のページは、補助対象のバルコニー機器の供給業者に、50m/sを基準とする風圧試験報告書の提出が求められ、固定具はすべてステンレス製でなければならなかったと説明しています。PromptQuorumはこれらの要件が現在も有効か確認できませんでした。米国では、UL Solutionsが2026年1月8日に、プラグイン式ソーラー機器の評価概
+- 設置後について、Universal説明書は購入者に1年以内の間隔での定期点検と保守を求め、Technaxx説明書はネジが緩むとモジュールが落下してバルコニーの下に危険な状況を生むおそれがあるとして、トルクレンチの使用を求めています。メーカーのpriwattは、2026年7月27日更新のガイドで、組み立て後とその後も定期的にネジとクランプが締まっているか確認するよう勧めています。
+- 消費者センターによると、ドイツの製品規格DIN VDE V 0126-95では、取付システムが設置場所で想定される負荷に対応していなければなりません。
+- 取扱説明書が設計対象の風区分・積雪区分を示している金具を選び、お住まいの住所と階数と照らし合わせてください。
+- 外れたモジュールは、下にいる人を傷つけたり物を壊したりするおそれがあります。Technaxx説明書は、ネジが緩むとモジュールが落下し、バルコニーの下に危険な状況を生むおそれがあると警告しています。説明書の風荷重・積雪荷重の上限は目標ではなく限界として扱ってください。一般的な情報であり、工学的な助言ではありません。
+- PromptQuorumが2026年12月23日に読み取った資料に、速さで方法を順位づけしたものはありません。fischerのプレスリリース（2026年2月19日）は、多くのシステムは手すりへの金具で固定でき、壁や地面への設置には穴あけ・アンカー・ネジ締めが必要だと述べています。
+- 方法によります。fischerによると手すり用金具は穴あけ不要で、壁と地面への設置は穴あけが必要です。TechnaxxとUniversalの説明書は、陸屋根や地面での穴あけ不要の重り式を説明しています。
+- PromptQuorumが読み取った説明書は、地面用・陸屋根用スタンドで角度を調整できると述べています。Technaxx金具は30°・35°・40°、Universal金具は可動脚です。VDIVの記事によると、傾斜を強くすると風を受ける面積も増えます。PVGISツールで住所に合う最適傾斜角を計算できます。
+- 説明書によればできます。Technaxxの説明書は手すり・陸屋根またはテラス・壁面への取り付けを、Universalの説明書は手すり・壁・地面への固定を挙げています。
+- 金具が十分な風荷重に対応しているかどうやって分かりますか？
+- 説明書に書かれたメーカー指定の風区分・積雪区分（Technaxx説明書の風区分2など）を確認し、設置場所と階数と照らし合わせてください。消費者センターによると、DIN VDE V 0126-95によりメーカーは取付システムが適する範囲を示す必要があります。上階の開いた手すりについては、VDIVが構造評価を勧めています。
+- PromptQuorumが読み取った説明書は両者を比較していません。Universal説明書は、重り式は風の弱い地域にのみ適するとし、風の強い地域ではアンカーボルトを勧めています。Technaxx説明書は、板の枚数を風区分1と2についてのみ示しています。
+- 壁や手すりが自分のものでない場合は、必要なことが多いです。消費者センターによると、賃借人は賃貸人の同意が、区分所有者は他の区分所有者の同意が必要です。穴あけ前に許可を確認し、賃貸契約や管理規約を見てください。
+- 間接的に変わります。Technaxx説明書は、取り付け角度・向き・地理的な場所が発電量に影響するとしています。目安はサイズ・発電量・回収期間のページをご覧ください。
+- ドイツでは、民法第554条が、賃貸人に受け入れ難い場合を除き賃借人に許可を求める権利を認め、消費者センターは理由のない拒否や見た目だけを理由とする拒否は認められないとしています。ニュージャージー州では、知事の2026年9月1日付プレスリリースが、新法により家主が要件を満たす機器を一律に禁止できなくなると述べています。他の地域では、賃貸契約と各州・地域の法律によります。
+- 軽いプラスチック製モジュールを高いバルコニーに使えますか？
+- 消費者センターは、ガラス入りの標準モジュールより小さく軽いプラスチック製モジュールが高いバルコニーに適するとしつつ、標準モジュールの使用も確認するよう勧めています。金具の風荷重等級と手すりの耐荷重は引き続き関係するため、両方のメーカーに確認してください。
+- ADACは2026年3月24日のガイドで、他人の物への損害は個人賠償責任保険の対象となり、落下したモジュールによる損害は通常、追加料金なしで含められると説明しています。新しい機器は賠償責任保険と家財保険の保険会社に知らせるよう勧めています。ご自身の保険証券の文言を確認してください。
+- Universal説明書は1年以内の間隔での定期点検を挙げ、priwattは組み立て後とその後も定期的な確認を勧めています。Technaxx説明書は取り付け時にトルクレンチの使用を求めています。
+- [バルコニーソーラーの設置方法](/ja/balcony-solar/how-to-install-balcony-solar) — 取り付け以外の設置手順
+- [ドイツのバルコニー発電のルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — ドイツでの届出・コンセント・同意
+- [バルコニーソーラーのサイズ・発電量・回収期間](/ja/balcony-solar/balcony-solar-sizing-yield-payback) — 傾斜と向きが発電量に与える影響
+- [バルコニーと屋根のソーラー比較](/ja/balcony-solar/balcony-vs-rooftop-solar) — 屋根設置が合う場合
+- [バルコニーソーラーとは](/ja/balcony-solar/what-is-balcony-solar) — 基本の解説
+- [韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 韓国の集合住宅における手すり金具と管理側の同意
+- [米国の州別バルコニーソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) — 州法と家主向けの規則
+- 手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に読み取り）。
+- 設置場所に合う取り付け方法を選びたいバルコニーソーラーの購入検討者
+- 手すり・壁・地面・陸屋根のどれかによって、候補の方法が決まります。
+- 手すり・壁・屋根が荷重に耐えるか確認し、メーカーの風荷重・積雪荷重の上限を設置場所と照らし合わせます。
+- 手すりや外壁に固定する前に賃貸人または管理組合に同意を求め、回答は書面でもらいます。
+- メーカー指定の固定具と締め付けトルクを使い、その後は定期的に固定状態を確認します。
+- 阳台光伏怎么安装：栏杆、墙面、地面、平屋顶四种方式对比
+- 阳台光伏不只装在栏杆上，墙面、地面和平屋顶也都有人使用，每种安装面给建筑带来的负荷不同。PromptQuorum 于 2026 年 12 月 23 日读取了一位结构工程师的文章、一家消费者机构和一家建筑技术机构的页面、一份标准相关通告以及两份支架安装说明书，整理出每种安装面需要检查的内容。PromptQuorum 没有测试任何支架。本文为一般信息，不构成工程、电气或法律建议。
+- 栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（读取于 2026 年 12 月 23 日）。
+- **根据 PromptQuorum 于 2026 年 12 月 23 日读取的资料，安装方式由安装面决定，栏杆、墙面和屋顶支架承受的主要力是风荷载而不是重量。** 请遵循支架制造商的说明书，没有把握时咨询结构工程师。非工程建议。
+- PromptQuorum 于 2026 年 12 月 23 日读取的资料描述了四种安装方式：栏杆上的夹具或挂钩、需要打孔的墙面支架、自立式地面或庭院支架，以及压重式平屋顶支架。为德国物业管理协会 VDIV 撰稿的结构工程师（2026 年 4 月 14 日）指出，栏杆安装的关键是风荷载而不是重量。各说明书给出了每种产品的风荷载和雪荷载上限；请与您所在位置对照，并在安装到共用栏杆或外墙之前征得同意。
+- 栏杆：VDIV 称栏杆是承受荷载的防坠部件，并提醒组件会增加风荷载
+- 墙面：Technaxx 说明书（2023 年 4 月）建议咨询结构工程师，因为每面墙的情况不同
+- 平屋顶或露台：同一份说明书仅为风区 1 和 2 给出压重板数量
+- 地面：Universal 支架说明书建议多风地区用膨胀螺栓而不是压重
+- 风荷载和雪荷载上限因产品而异：购买前请将说明书与您的位置对照
+- PromptQuorum 于 2026 年 12 月 23 日读取了描述四种安装方式的资料：栏杆、墙面、地面或庭院支架，以及压重式平屋顶支架。哪种合适取决于安装面及其结构。
+- 为 VDIV 撰稿的结构工程师（2026 年 4 月 14 日）称阳台栏杆是承受荷载的防坠部件，并指出起决定作用的不是组件与支架约 25 公斤的重量，而是风。
+- 据德国建筑技术研究所（DIBt，2023 年 10 月 27 日），插电式光伏设备的组件不属于建筑产品，但承载它们的建筑部件必须适用，例如能承受风荷载。
+- 消费者中心能源咨询（2026 年 1 月 29 日）说明，按产品标准 DIN VDE V 0126-95，制造商必须说明所附安装系统适用的范围，且安装系统须针对安装地点预期的荷载来设计。
+- 说明书对每种产品设有上限：Technaxx TX-230 支架据称按风区 2 和雪区 2 做过静力测试，Universal 支架说明书则把压重式限于风小的地区。
+- 在德国，据消费者中心，在住宅之外固定设备需要出租人或其他业主的同意；民法典第 554 条和住宅所有权法第 20 条在一定范围内赋予租户和业主这项请求权。其他地方则取决于租赁合同、物业规约和当地法律。
+- 安装之后要检查：Universal 说明书要求间隔不超过一年定期检查，Technaxx 说明书警告螺栓松动可能导致组件坠落。
+- **安装在栏杆上时，先检查栏杆，再看支架：为德国物业管理协会 VDIV 撰稿的结构工程师称阳台栏杆是承受荷载的防坠部件，并指出组件可能把开放的栏杆或格栅变成挡风的封闭面。** 据该文（[VDIV，2026 年 4 月 14 日](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte)，结构工程师 Volker Link，读取于 2026 年 12 月 23 日），组件加支架约重 25 公斤，住宅阳台一般按约 4 kN/m² 设计，所以增加的重量通常不是限制因素。他对住宅栏杆按水平线荷载 0.5 kN/m 考虑，
+- Technaxx TX-227/TX-230 阳台光伏支架的说明书（2023 年 4 月版，读取于 2026 年 12 月 23 日）要求先确认栏杆、屋顶、墙面或地面能否承受额外荷载，在阳台的上部和下部都固定支架以抵御大风，由至少两人抬起组件，并用扭矩扳手把 M8 螺栓拧到 11 ± 1 N·m。其栏杆支架被描述为适用于组件上缘不超过 4 米的高度，前提是下方无公共通行。该说明书早于下文的 DIBt 通告，PromptQuorum 没有测试该支架，也没有核实制造商是否修订过说明书：请遵循您所购支架的说明书。
+- 2023 年 10 月，德国建筑技术研究所（DIBt）表示，插电式光伏设备的组件因未永久嵌入建筑而不属于建筑产品，而承载它们的建筑部件必须适用，例如能承受风荷载；对建筑具有功能的组件，例如用作防坠，则属于建筑产品（[DIBt，2023 年 10 月 27 日](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten-fuer-photovoltaik-module-pv-module)，读取于 202
+- 据为 VDIV 撰稿的结构工程师，装在栏杆上的阳台光伏，关键在于额外的风荷载，而不是重量。
+- 开放栏杆上的组件可能像帆一样受风，所以挂上之前必须检查栏杆、支架和固定点。
+- **墙面安装意味着打孔，所以要先确认墙体、锚栓和许可。** Technaxx 说明书（2023 年 4 月）说，安装在外墙上应咨询结构工程师，因为每面墙的情况不同，墙面要能承受支架（标称最重 8.6 公斤）加组件的重量。锚栓制造商 fischer 在 2026 年 2 月 19 日的新闻稿（读取于 2026 年 12 月 23 日）中说，紧固件应根据基材（混凝土、实心砖、多孔砖、加气混凝土、承重木材等）、系统制造商的规定、重量和尺寸、安装位置以及风荷载和雪荷载来选择，户外的螺栓和钢件应为不锈钢。PromptQuorum 没有测试这些产品。
+- 在德国，消费者中心的常见问题页（2026 年 11 月 30 日，读取于 2026 年 12 月 23 日）说明，租户安装插电式光伏需要出租人同意，业主社区则需要其他业主同意，只有安装令人无法承受时才可拒绝，没有理由或仅出于外观理由的拒绝不再被允许。法律条文大意相同：[民法典第 554 条](https://www.gesetze-im-internet.de/bgb/__554.html)允许租户请求为插电式光伏设备发电而作的建筑改动，除非即使考虑租户的利益也无法要求出租人容忍；[住宅所有权法第 20 条](https://www.gesetze-im-internet.de/woeigg/
+- 在美国，新泽西州州长 2026 年 9 月 1 日的新闻稿称，Garden State Balcony Solar Act（S2368/A4836）使房东、业主协会等不能一概禁止功率不超过 1,200 W 的合规插电式设备。PromptQuorum 无法在州议会网站打开已通过的法案文本（无响应），也没有读取其他州的法律：请核对您所在的州和租赁合同。其他地方的物业规约也有影响：日本国土交通省的公寓标准管理规约（令和 7 年修订版，单栋型，读取于 2026 年 12 月 23 日）把在阳台指定位置之外固定物品列为须经理事会批准的工程，检查要点包括是否妨碍避难、是否影响防水层或排水、是否向结构体打入
+- 这是一般信息，不构成法律或电气建议。请向房东、业主社区、电网运营商或专业人士确认适用于您的规定。
+- **压重安装可以避免打孔，但说明书中的压重数据只对应特定产品和特定的安装地点假设。** Technaxx 说明书（2023 年 4 月）对沥青平屋顶或露台上的自立支架，要求用每块 9 公斤的混凝土板压重：风区 1 前 5 块、后 6 块，风区 2 前 5 块、后 7 块。说明书称计算以地面粗糙度类别 IV（城市区域）为前提，其他高度或地形可能不同，屋顶结构须由客户自行核实，沥青屋面不建议用螺钉以免损坏防水层，且制造商对安装地点的适用性不承担责任。PromptQuorum 没有测试该产品。
+- Xiamen Kseng 的「Universal Easy Solar Bracket Lite V2.0」说明书（由经销商 123elec 提供，读取于 2026 年 12 月 23 日）说，可用砖块或其他重物压重，重量应与风荷载匹配，仅适用于风荷载小的地区，多风地区则建议改用膨胀螺栓。
+- **地面或庭院安装没有栏杆来承重，所以要看地基：PromptQuorum 读取的说明书提到压重或锚固，两者都取决于产品和安装地点。** Technaxx 说明书说，组件应放在地面高度或平屋顶中央，并给出地面最大坡度 5°。Universal 支架说明书允许用膨胀螺栓固定在地面，或仅在风小的地区用压重。fischer 新闻稿（2026 年 2 月 19 日）说，地面锚栓应与基材、系统的重量和尺寸以及风荷载和雪荷载相匹配。对于风口位置的庭院或露台，选择压重前请先问支架制造商它按哪个风区设计。
+- **倾斜会同时改变发电量和风荷载。** Technaxx 说明书说，安装角度（其支架为 30°、35° 或 40°）、朝向和地理位置会影响发电量，Universal 支架则带有用于调节角度的可调支腿。据 VDIV 文章，垂直安装的组件减少受风面积，而倾斜到约 20 至 35 度会增加面积和力臂，在开放栏杆和角部、边缘位置尤其如此。要找您所在地址的最佳角度，欧盟委员会的 [PVGIS 工具](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-s
+- **PromptQuorum 读取的资料把风荷载放在重量之前。** VDIV 文章估算，约三平方米的组件面积，视风区和建筑高度，可能产生约 3 至 5 kN 的风力，他将其折合为约 300 至 500 公斤的压力或吸力，计算参照 DIN EN 1991-1-4/NA。他称高层的开放阳台尤其需要注意，封闭阳台通常问题不大。
+- 消费者中心能源咨询在 2026 年 1 月 29 日的新闻稿（[PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)，读取于 2026 年 12 月 23 日）中说明，按自 2025 年 12 月 1 日起适用于无储能设备的产品标准 DIN VDE V 0126-95，制造商必须说明所附安装系统适用的范围，安装系统须针对安装地点预期的荷载来设计。该机构还称设备必须牢固安装，并充分防止坠落以及风荷载和雪
+- 各产品的等级差别很大。Technaxx 说明书称其支架按风区 2 和雪区 2（最大 25 m/s 和 158 kg/m²）做过静力测试，更高的荷载未经测试，可能损坏产品或安装位置。首尔市政府一个最后修改于 2020 年 1 月 14 日的页面说明，受补贴的阳台设备供应商须提交以 50 m/s 为基准的风压试验报告，且所有紧固件须为不锈钢；PromptQuorum 无法核实这些要求目前是否仍然有效。在美国，UL Solutions 于 2026 年 1 月 8 日宣布了基于 UL 3700 的认证项目，UL 3700 是插电式光伏设备的评估大纲；该公告没有提及安装要求，PromptQuorum 
+- 安装之后，Universal 说明书要求购买者间隔不超过一年进行定期检查和维护，Technaxx 说明书要求使用扭矩扳手，因为松动的螺栓可能使组件坠落，在阳台下方造成危险。制造商 priwatt 在 2026 年 7 月 27 日更新的指南中建议，组装后以及之后定期检查所有螺栓和夹具是否牢固。
+- 据消费者中心，按德国产品标准 DIN VDE V 0126-95，安装系统须针对安装地点预期的荷载来设计。
+- 请选择说明书写明了设计所依据的风区和雪区的支架，并与您的地址和楼层对照。
+- 脱落的组件可能伤人或损坏下方的物品：Technaxx 说明书警告，螺栓松动可能使组件坠落，在阳台下方造成危险。请把说明书中的风荷载和雪荷载上限视为极限，而不是目标值。一般信息，非工程建议。
+- PromptQuorum 于 2026 年 12 月 23 日读取的资料中，没有按速度给各方式排序的。fischer 新闻稿（2026 年 2 月 19 日）说，许多系统可以用栏杆支架固定，而墙面或地面安装需要打孔、装锚栓和拧螺钉。
+- 不是所有方式都要。据 fischer，栏杆支架不需要打孔，墙面和地面安装需要；Technaxx 和 Universal 的说明书描述了平屋顶和地面上无需打孔的压重安装。
+- PromptQuorum 读取的说明书描述地面和平屋顶支架的角度可调：Technaxx 支架有 30°、35°、40°，Universal 支架有可调支腿。据 VDIV 文章，倾斜越大迎风面积也越大。PVGIS 工具可以计算您所在地址的最佳倾角。
+- 据说明书可以：Technaxx 说明书列出栏杆、平屋顶或露台、墙面安装，Universal 说明书列出栏杆、墙面和地面固定。
+- 查看说明书中制造商给出的风区和雪区，例如 Technaxx 说明书中的风区 2，并与您的位置和楼层对照。据消费者中心，按 DIN VDE V 0126-95，制造商必须说明其安装系统适用的范围。对于高层的开放栏杆，VDIV 建议做结构评估。
+- PromptQuorum 读取的说明书没有比较两者。Universal 说明书称压重式仅适用于风荷载小的地区，并建议多风地区用膨胀螺栓；Technaxx 说明书只为风区 1 和 2 给出板的数量。
+- 如果墙面或栏杆不归您所有，通常需要：据消费者中心，租户需要出租人同意，业主需要其他业主同意。打孔之前请先确认许可，并查看租赁合同或物业规约。
+- 会间接影响：Technaxx 说明书说，安装角度、朝向和地理位置会影响发电量。估算见容量、发电量与回本页面。
+- 在德国，民法典第 554 条赋予租户请求许可的权利，除非无法要求出租人容忍，据消费者中心，没有理由或仅出于外观理由的拒绝不再被允许。在新泽西州，州长 2026 年 9 月 1 日的新闻稿称新法使房东不能一概禁止合规设备。其他地方取决于租赁合同和您所在州或地区的法律。
+- 消费者中心称，较小较轻的塑料组件适合高层阳台，但仍建议确认是否使用标准组件。支架的风荷载等级和栏杆的承载能力依然相关：请向两家制造商询问。
+- ADAC 在 2026 年 3 月 24 日的指南中说明，对他人财物的损害属于个人责任险范围，组件坠落造成的损害通常可以不加收费用地纳入。它建议把新设备告知责任险和家财险的保险公司。请核对您自己保单的措辞。
+- Universal 说明书要求间隔不超过一年定期检查，priwatt 建议组装后以及之后定期检查。Technaxx 说明书要求安装时使用扭矩扳手。
+- [如何安装阳台光伏](/zh/balcony-solar/how-to-install-balcony-solar) — 安装支架之外的安装步骤
+- [德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 德国的登记、插头与同意
+- [阳台光伏容量、发电量与回本](/zh/balcony-solar/balcony-solar-sizing-yield-payback) — 倾角和朝向如何影响发电量
+- [阳台光伏与屋顶光伏](/zh/balcony-solar/balcony-vs-rooftop-solar) — 何时屋顶光伏更合适
+- [什么是阳台光伏](/zh/balcony-solar/what-is-balcony-solar) — 基础知识
+- [韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 韩国集合住宅中栏杆支架与物业同意
+- [美国各州阳台光伏法律](/zh/balcony-solar/balcony-solar-legal-us-states) — 州法律与房东规则
+- 栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（读取于 2026 年 12 月 23 日）。
+- 确认栏杆、墙面或屋顶能否承重，并把制造商的风荷载和雪荷载上限与您的位置对照。
+- 在固定到栏杆或外墙之前，向房东或业主社区征求同意，并要求书面答复。
+- 使用制造商指定的紧固件和拧紧扭矩，之后定期检查固定情况。
+- Le solaire de balcon ne se fixe pas seulement à une rambarde : murs, sols et toits plats sont aussi utilisés, et chaque surface sollicite le bâtiment différemment. PromptQuorum a lu le 23 décembre 2026 l’article d’un ingénieur en structures, des pages d’une association de consommateurs et d’un insti
+- Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026).
+- Acheteurs de solaire de balcon qui choisissent un mode de fixation adapté à leur surface
+- support panneau solaire rambarde
+- fixation murale panneau solaire balcon
+- inclinaison panneau solaire balcon
+- charge de vent solaire balcon
+- installer panneau solaire balcon
+- **D’après les sources lues par PromptQuorum le 23 décembre 2026, la surface détermine la fixation, et la charge de vent, plutôt que le poids, est la force principale sur une fixation de rambarde, de mur ou de toit.** Suivez la notice du fabricant du support et consultez un ingénieur en structures en
+- Quels modes de fixation existent pour le solaire de balcon ?
+- Les sources lues par PromptQuorum le 23 décembre 2026 décrivent quatre modes de fixation : des pinces ou crochets sur la rambarde, des supports muraux avec perçage, des supports autoportants au sol ou au jardin, et des supports lestés pour toit plat. Selon un ingénieur en structures qui écrit pour l
+- Rambarde : le VDIV décrit la rambarde comme un garde-corps porteur et signale la charge de vent ajoutée par les modules
+- Mur : la notice Technaxx (avril 2023) conseille de consulter un ingénieur en structures, car chaque mur est différent
+- Toit plat ou terrasse : la même notice ne donne le nombre de dalles de lestage que pour les zones de vent 1 et 2
+- Sol : la notice du support Universal recommande des chevilles d’expansion plutôt que du lest dans les régions ventées
+- Les limites de vent et de neige varient selon le produit : comparez la notice à votre site avant d’acheter
+- Toit plat et fixation lestée
+- Installation au sol ou au jardin
+- Inclinaison et surface exposée au vent
+- PromptQuorum a lu le 23 décembre 2026 des sources qui décrivent quatre modes de fixation : rambarde, mur, support au sol ou au jardin et support lesté pour toit plat. Le choix dépend de la surface et de sa structure.
+- Un ingénieur en structures qui écrit pour le VDIV (14 avril 2026) décrit les rambardes de balcon comme des garde-corps porteurs et indique que ce n’est pas le poids d’environ 25 kg du module et du support qui compte, mais le vent.
+- Selon l’institut allemand des techniques de construction (DIBt, 27 octobre 2023), les modules des appareils solaires enfichables ne sont pas des produits de construction, mais les éléments du bâtiment qui les portent doivent convenir, par exemple pour supporter les charges de vent.
+- Le conseil énergie des centres de consommateurs allemands (29 janvier 2026) explique que, selon la norme produit DIN VDE V 0126-95, le fabricant doit indiquer les zones adaptées à son système de fixation, et que ce système doit être conçu pour les charges attendues sur le lieu d’installation.
+- Les notices fixent des limites par produit : le support Technaxx TX-230 aurait été testé en statique pour la zone de vent 2 et la zone de neige 2, et la notice du support Universal limite le lestage aux régions peu ventées.
+- En Allemagne, selon les centres de consommateurs, une fixation à l’extérieur du logement exige l’accord du bailleur ou des autres copropriétaires ; l’article 554 du Code civil allemand (BGB) et l’article 20 de la loi sur la copropriété (WEG) donnent aux locataires et aux copropriétaires un droit de 
+- Contrôlez la fixation après l’installation : la notice Universal demande des contrôles réguliers à un an d’intervalle au plus, et la notice Technaxx avertit qu’une vis desserrée peut faire tomber un module.
+- **Sur une rambarde, vérifiez d’abord la rambarde, puis le support : un ingénieur en structures qui écrit pour l’association allemande des gestionnaires immobiliers VDIV décrit les rambardes de balcon comme des garde-corps porteurs, et un module peut transformer une rambarde ouverte, à barreaux ou à 
+- La notice du support de solaire de balcon Technaxx TX-227/TX-230 (version d’avril 2023, lue le 23 décembre 2026) demande de vérifier avant la pose que la rambarde, le toit, le mur ou le sol supporte la charge supplémentaire, de fixer le support en haut et en bas du balcon pour résister au mauvais te
+- En octobre 2023, l’institut allemand des techniques de construction (DIBt) a indiqué que les modules des appareils solaires enfichables ne sont pas des produits de construction, puisqu’ils ne sont pas intégrés durablement à l’ouvrage, tandis que les éléments du bâtiment qui les portent doivent conve
+- Selon un ingénieur en structures qui écrit pour le VDIV, pour un solaire de balcon fixé à la rambarde, c’est la charge de vent supplémentaire qui compte, plutôt que le poids.
+- Un module sur une rambarde ouverte peut se comporter comme une voile : vérifiez la rambarde, le support et les points de fixation avant de l’accrocher.
+- **La fixation murale suppose de percer : vérifiez d’abord le mur, les chevilles et l’autorisation.** La notice Technaxx (avril 2023) indique de consulter un ingénieur en structures pour une fixation en façade, car chaque mur est différent, et que le mur doit supporter le support (indiqué jusqu’à 8,6
+- En Allemagne, la FAQ du centre de consommateurs (version du 30 novembre 2026, lue le 23 décembre 2026) explique que les locataires ont besoin de l’accord du bailleur pour le solaire enfichable et les copropriétaires de celui des autres copropriétaires, qu’un refus n’est possible que si l’installatio
+- Aux États-Unis, le communiqué du gouverneur du New Jersey du 1er septembre 2026 indique que le Garden State Balcony Solar Act (S2368/A4836) empêche les bailleurs, les associations de copropriétaires et organismes similaires d’interdire de façon générale les appareils enfichables conformes jusqu’à 1 
+- Ces informations sont générales et ne constituent pas un conseil juridique ou électrique. Vérifiez les règles qui s’appliquent à vous auprès de votre bailleur, de votre copropriété, de votre gestionnaire de réseau ou d’un professionnel.
+- Toit plat et fixation lestée
+- **Le lestage évite de percer, mais les valeurs de lest des notices correspondent à un produit et à des hypothèses précises sur le site.** La notice Technaxx (avril 2023) décrit, pour un support autoportant sur un toit plat bitumé ou une terrasse, un lestage avec des dalles de béton de 9 kg : 5 à l’a
+- La notice du « Universal Easy Solar Bracket Lite V2.0 » de Xiamen Kseng (hébergée par le revendeur 123elec, lue le 23 décembre 2026) cite des briques ou d’autres objets lourds comme lest, indique que le poids doit correspondre à la charge de vent, que le procédé ne convient qu’aux régions peu ventée
+- Installation au sol ou au jardin
+- **Au sol ou au jardin, aucune rambarde ne porte la charge, donc le support compte : les notices lues par PromptQuorum mentionnent du lest ou un ancrage, et les deux dépendent du produit et du site.** La notice Technaxx indique de placer le module au niveau du sol ou au centre d’un toit plat et donne
+- Inclinaison et surface exposée au vent
+- **L’inclinaison modifie à la fois la production et la charge de vent.** La notice Technaxx indique que l’angle de montage (30°, 35° ou 40° sur ses supports), l’orientation et la situation géographique influencent la production, et le support Universal a un pied réglable pour l’angle. Selon l’article
+- **Les sources lues par PromptQuorum placent la charge de vent avant le poids.** L’article du VDIV estime qu’environ trois mètres carrés de modules peuvent produire des forces de vent d’environ 3 à 5 kN selon la zone de vent et la hauteur du bâtiment, ce qu’il met en équivalence avec environ 300 à 50
+- Le conseil énergie des centres de consommateurs explique dans un communiqué du 29 janvier 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), lu le 23 décembre 2026) que, selon la norme produit DIN VDE V 0126-95, applic
+- Les niveaux varient beaucoup d’un produit à l’autre. La notice Technaxx indique que le support a été testé en statique pour la zone de vent 2 et la zone de neige 2 (25 m/s et 158 kg/m² au maximum), que des charges supérieures n’ont pas été testées et peuvent endommager le produit ou le lieu de monta
+- Après l’installation, la notice Universal demande aux acheteurs des contrôles et un entretien réguliers à un an d’intervalle au plus, et la notice Technaxx demande une clé dynamométrique, car une vis desserrée peut faire tomber le module et créer une situation dangereuse sous le balcon. Le fabricant
+- Selon le centre de consommateurs, la norme produit allemande DIN VDE V 0126-95 exige que le système de fixation soit conçu pour les charges attendues sur le lieu d’installation.
+- Choisissez un support dont la notice indique les zones de vent et de neige pour lesquelles il est conçu, et comparez-les à votre adresse et à votre étage.
+- Un module qui se détache peut blesser des personnes ou endommager des biens en dessous : la notice Technaxx avertit qu’une vis desserrée peut faire tomber le module et créer une situation dangereuse sous le balcon. Considérez les limites de vent et de neige d’une notice comme des plafonds, pas comme
+- Quel mode de fixation est le plus rapide à installer ?
+- Aucune des sources lues par PromptQuorum le 23 décembre 2026 ne classe les modes de fixation par rapidité. Le communiqué de fischer (19 février 2026) indique que de nombreux systèmes se fixent avec des supports sur la rambarde, tandis qu’une fixation au mur ou au sol demande de percer, de cheviller 
+- Faut-il percer pour fixer un solaire de balcon ?
+- Pas pour tous les modes. Selon fischer, les supports de rambarde ne demandent pas de perçage, contrairement aux fixations au mur et au sol ; les notices Technaxx et Universal décrivent un lestage sans perçage pour les toits plats et le sol.
+- Quel mode de fixation permet le meilleur angle d’inclinaison ?
+- Les notices lues par PromptQuorum décrivent des angles réglables pour les supports au sol et de toit plat : les supports Technaxx offrent 30°, 35° et 40°, le support Universal a un pied réglable. Selon l’article du VDIV, plus d’inclinaison augmente aussi la surface exposée au vent. L’outil PVGIS peu
+- Peut-on fixer un solaire de balcon sans balcon ?
+- Oui, d’après les notices : la notice Technaxx cite la fixation sur rambarde, sur toit plat ou terrasse et au mur ; la notice Universal cite la rambarde, le mur et le sol.
+- Comment savoir si mon support résiste à une charge de vent suffisante ?
+- Lisez dans la notice les zones de vent et de neige indiquées par le fabricant, par exemple la zone de vent 2 dans la notice Technaxx, et comparez-les à votre site et à votre étage. Selon le centre de consommateurs, la norme DIN VDE V 0126-95 oblige le fabricant à indiquer les zones adaptées à ses sy
+- Le lestage est-il aussi sûr qu’une fixation percée ?
+- Les notices lues par PromptQuorum ne comparent pas les deux. La notice Universal indique que le lestage ne convient qu’aux régions à faible charge de vent et recommande des chevilles d’expansion dans les régions ventées ; la notice Technaxx ne donne le nombre de dalles que pour les zones de vent 1 e
+- Faut-il l’accord du bailleur ou de la copropriété pour une fixation murale ?
+- Souvent, si le mur ou la rambarde ne vous appartient pas : selon le centre de consommateurs, les locataires ont besoin de l’accord du bailleur et les copropriétaires de celui des autres copropriétaires. Demandez l’autorisation avant de percer et consultez votre bail ou le règlement d’immeuble.
+- Le mode de fixation change-t-il la production du module ?
+- Indirectement : la notice Technaxx indique que l’angle de montage, l’orientation et la situation géographique influencent la production. Pour des estimations, consultez la page sur le dimensionnement, la production et l’amortissement.
+- Mon bailleur peut-il m’interdire un module sur la rambarde ?
+- En Allemagne, l’article 554 du BGB donne au locataire un droit de demander l’autorisation, sauf si on ne peut l’exiger du bailleur, et selon le centre de consommateurs, un refus sans motif ou pour de seules raisons d’esthétique n’est plus admis. Dans le New Jersey, le communiqué du gouverneur du 1er
+- Peut-on utiliser des modules légers en plastique sur un balcon élevé ?
+- Le centre de consommateurs indique que les modules en plastique, plus petits et plus légers que les modules standard avec verre, conviennent à un balcon élevé, tout en recommandant toujours d’envisager des modules standard. La classe de charge de vent du support et la résistance de la rambarde reste
+- Qui paie si un module tombe ?
+- L’ADAC explique dans un guide du 24 mars 2026 que les dommages aux biens d’autrui relèvent de l’assurance responsabilité civile privée et que les dommages causés par un module qui tombe peuvent en général y être inclus sans supplément. Il conseille de déclarer un nouvel appareil aux assureurs respon
+- À quelle fréquence faut-il contrôler la fixation ?
+- La notice Universal demande des contrôles réguliers à un an d’intervalle au plus, et priwatt conseille de contrôler après le montage puis régulièrement. La notice Technaxx demande une clé dynamométrique lors de la pose.
+- [Comment installer un solaire de balcon](/fr/balcony-solar/how-to-install-balcony-solar) — les étapes d’installation au-delà de la fixation
+- [Règles du solaire de balcon en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — déclaration, prise et accord en Allemagne
+- [Solaire de balcon : dimensionnement, production et amortissement](/fr/balcony-solar/balcony-solar-sizing-yield-payback) — comment l’inclinaison et l’orientation influencent la production
+- [Solaire de balcon ou solaire en toiture](/fr/balcony-solar/balcony-vs-rooftop-solar) — quand une installation en toiture convient mieux
+- [Qu’est-ce que le solaire de balcon ?](/fr/balcony-solar/what-is-balcony-solar) — les bases
+- [Solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — accord de la gestion pour les supports de rambarde dans les immeubles coréens
+- [Solaire de balcon dans les États américains](/fr/balcony-solar/balcony-solar-legal-us-states) — lois des États et règles pour les bailleurs
+- Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026).
+- Acheteurs de solaire de balcon qui choisissent un mode de fixation adapté à leur surface
+- Comment choisir le mode de fixation d’un solaire de balcon
+- Identifier la surface disponible
+- Rambarde, mur, sol ou toit plat : cela détermine les modes de fixation possibles.
+- Vérifier la structure et les limites de la notice
+- Contrôlez que la rambarde, le mur ou le toit supporte la charge et comparez les limites de vent et de neige du fabricant à votre site.
+- Demandez l’accord du bailleur ou de la copropriété avant de fixer quoi que ce soit à la rambarde ou à la façade, et obtenez la réponse par écrit.
+- Fixer selon la notice puis contrôler
+- Utilisez les fixations et les couples de serrage du fabricant, puis contrôlez la fixation à intervalles réguliers.
+- 발코니 태양광 설치 방법: 난간, 벽면, 지면, 평지붕 4가지 비교
+- 발코니 태양광은 난간뿐 아니라 벽면, 지면, 평지붕에도 설치되며, 설치면마다 건물에 걸리는 하중이 다릅니다. PromptQuorum은 2026년 12월 23일에 구조 기술자의 기사, 소비자 단체와 건축기술 기관의 페이지, 규격 관련 발표, 거치대 설명서 두 건을 읽고 설치면별로 확인할 사항을 정리했습니다. PromptQuorum은 거치대를 테스트하지 않았습니다. 일반 정보이며 공학, 전기, 법률 자문이 아닙니다.
+- 난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음).
+- 설치 장소에 맞는 설치 방식을 고르려는 발코니 태양광 구매자
+- **PromptQuorum이 2026년 12월 23일에 읽은 자료에 따르면 설치 방식은 설치면이 정하며, 난간, 벽면, 지붕 거치대에 걸리는 주된 힘은 무게가 아니라 풍하중입니다.** 거치대 제조사의 설명서를 따르고, 확신이 없으면 구조 기술자에게 문의하십시오. 공학 자문이 아닙니다.
+- 발코니 태양광에는 어떤 설치 방식이 있습니까?
+- PromptQuorum이 2026년 12월 23일에 읽은 자료는 네 가지 설치 방식을 설명합니다. 난간에 거는 클램프나 고리, 구멍을 뚫는 벽면 거치대, 독립형 지면·정원 거치대, 하중을 얹는 평지붕 거치대입니다. 독일 부동산관리자협회 VDIV에 기고하는 구조 기술자(2026년 4월 14일)에 따르면 난간 설치에서 중요한 것은 무게가 아니라 풍하중입니다. 각 설명서는 제품별 풍하중과 적설하중 한도를 제시합니다. 설치 장소와 비교해 보고, 공용 난간이나 외벽에 부착하기 전에 동의를 받으십시오.
+- 난간: VDIV는 난간을 하중을 받는 추락 방지 부재로 설명하며 모듈이 더하는 풍하중을 짚습니다
+- 벽면: Technaxx 설명서(2023년 4월)는 벽마다 조건이 다르므로 구조 기술자에게 문의하라고 권합니다
+- 평지붕·테라스: 같은 설명서는 바람 구역 1과 2에 한해 하중판 개수를 제시합니다
+- 지면: Universal 거치대 설명서는 바람이 센 지역에서는 하중 대신 확장 앵커를 권합니다
+- 풍하중·적설하중 한도는 제품마다 다릅니다. 구매 전에 설명서를 설치 장소와 비교하십시오
+- PromptQuorum은 2026년 12월 23일에 난간, 벽면, 지면·정원 거치대, 하중을 얹는 평지붕 거치대의 네 가지 설치 방식을 설명하는 자료를 읽었습니다. 어느 방식이 맞는지는 설치면과 그 구조에 따라 달라집니다.
+- VDIV에 기고하는 구조 기술자(2026년 4월 14일)는 발코니 난간을 하중을 받는 추락 방지 부재로 설명하며, 결정적인 것은 모듈과 거치대의 약 25kg이 아니라 바람이라고 말합니다.
+- 독일 건축기술연구소(DIBt, 2023년 10월 27일)에 따르면 플러그인 태양광 장치의 모듈은 건축 제품이 아니지만, 모듈을 지지하는 건물 부분은 풍하중을 견디는 등 적합해야 합니다.
+- 소비자센터 에너지 상담(2026년 1월 29일)은 제품 규격 DIN VDE V 0126-95에 따라 제조사가 부속 거치 시스템이 적합한 범위를 밝혀야 하며 시스템은 설치 장소에서 예상되는 하중에 맞게 설계되어야 한다고 설명합니다.
+- 설명서는 제품별 한도를 둡니다. Technaxx TX-230 거치대는 바람 구역 2와 적설 구역 2로 정적 시험을 했다고 하며, Universal 거치대 설명서는 하중 방식을 바람이 약한 지역으로 한정합니다.
+- 독일에서는 소비자센터에 따르면 주거 공간 밖에 고정하려면 임대인 또는 다른 소유자의 동의가 필요하며, 민법 제554조와 주택소유법 제20조가 일정한 범위에서 세입자와 소유자에게 그 청구권을 부여합니다. 다른 곳에서는 임대차 계약, 관리 규약, 현지 법률에 따릅니다.
+- 설치 후 점검: Universal 설명서는 1년 이내 간격의 정기 점검을 요구하고, Technaxx 설명서는 나사가 풀리면 모듈이 떨어질 수 있다고 경고합니다.
+- **난간에 설치할 때는 거치대보다 먼저 난간을 확인하십시오. 독일 부동산관리자협회 VDIV에 기고하는 구조 기술자는 발코니 난간을 하중을 받는 추락 방지 부재로 설명하며, 모듈이 살대나 격자가 열린 난간을 바람을 받는 닫힌 면으로 바꿀 수 있다고 말합니다.** 기사([VDIV, 2026년 4월 14일](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte), 구조 기술자 Volker Link, 2026년 12월 23일 읽음)에 따르면 모듈과 거치대는 약 25kg이
+- 발코니 태양광 거치대 Technaxx TX-227/TX-230의 설명서(2023년 4월판, 2026년 12월 23일 읽음)는 설치 전에 난간, 지붕, 벽, 지면이 추가 하중을 견디는지 확인하고, 악천후를 견디도록 거치대를 발코니 위와 아래 모두에 고정하며, 모듈은 두 명 이상이 들고, M8 나사는 토크 렌치로 11 ± 1N·m로 조이라고 요구합니다. 난간 거치대는 아래에 공공 통행이 없을 때 모듈 윗단 기준 4m까지의 높이에 적합하다고 설명됩니다. 이 설명서는 아래 DIBt 발표보다 앞선 것이며, PromptQuorum은 이 거치대
+- 2023년 10월 독일 건축기술연구소(DIBt)는 플러그인 태양광 장치의 모듈이 건물에 영구적으로 설치되지 않으므로 건축 제품이 아니며, 이를 지지하는 건물 부분은 풍하중을 견디는 등 적합해야 한다고 밝혔습니다. 추락 방지처럼 건축물에 기능을 가지는 모듈은 건축 제품입니다([DIBt, 2023년 10월 27일](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten
+- VDIV에 기고하는 구조 기술자에 따르면 난간에 설치하는 발코니 태양광에서 중요한 것은 무게가 아니라 추가되는 풍하중입니다.
+- 열린 난간에 단 모듈은 돛처럼 바람을 받을 수 있으므로 걸기 전에 난간, 거치대, 고정 지점을 확인해야 합니다.
+- **벽면 설치는 구멍을 뚫는 일이므로 벽, 앵커, 허락을 먼저 확인하십시오.** Technaxx 설명서(2023년 4월)는 외벽 설치 시 벽마다 조건이 다르므로 구조 기술자에게 문의하라고 하며, 벽이 거치대(최대 8.6kg으로 표기)와 모듈을 지탱해야 한다고 말합니다. 앵커 제조사 fischer는 2026년 2월 19일 보도자료(2026년 12월 23일 읽음)에서 고정 부품이 하지(콘크리트, 속찬 벽돌, 구멍 벽돌, 기포 콘크리트, 하중을 받는 목재 등), 시스템 제조사의 사양, 무게와 크기, 설치 위치, 풍하중과 적설하중에 따라 
+- 독일에서는 소비자센터의 FAQ(2026년 11월 30일자, 2026년 12월 23일 읽음)가 세입자는 플러그인 태양광에 임대인의 동의가, 소유자 공동체는 다른 소유자의 동의가 필요하며 설치를 받아들이기 어려운 경우에만 거부할 수 있고, 이유 없는 거부나 외관만을 이유로 한 거부는 더 이상 허용되지 않는다고 설명합니다. 법 조문도 요지는 같습니다. [민법 제554조](https://www.gesetze-im-internet.de/bgb/__554.html)는 세입자가 플러그인 태양광 장치로 전기를 생산하기 위한 건축적 변경의 허락을 
+- 미국에서는 뉴저지 주지사의 2026년 9월 1일자 보도자료가 Garden State Balcony Solar Act(S2368/A4836)로 임대인과 입주자 단체 등이 1,200W 이하의 요건을 충족하는 플러그인 장치를 일괄적으로 금지할 수 없게 된다고 밝힙니다. PromptQuorum은 통과된 법안 본문을 주의회 사이트에서 열 수 없었고(응답 없음) 다른 주의 법도 읽지 않았습니다. 거주하는 주와 임대차 계약을 확인하십시오. 관리 규약은 다른 곳에서도 중요합니다. 일본 국토교통성의 맨션 표준관리규약(2025년 개정, 단동형, 20
+- 한국 아파트의 관리 측 동의에 대해서는 [한국 발코니 태양광 글](/ko/balcony-solar/balcony-solar-south-korea)을 참고하십시오. 서울시의 2020년 시험 성적서·스테인리스 요건은 아래 바람과 안전 섹션에 있습니다.
+- 일반 정보이며 법률이나 전기 자문이 아닙니다. 적용되는 규칙은 임대인, 입주자 대표회의, 전력망 사업자 또는 전문가에게 확인하십시오.
+- **하중 설치는 구멍 뚫기를 피하게 해 주지만, 설명서의 하중 수치는 특정 제품과 설치 장소에 대한 가정에 따른 값입니다.** Technaxx 설명서(2023년 4월)는 아스팔트 방수 평지붕이나 테라스에 놓는 독립형 거치대에 9kg짜리 콘크리트판을 얹는 방식을 설명하며, 바람 구역 1은 앞 5장 뒤 6장, 바람 구역 2는 앞 5장 뒤 7장입니다. 설명서에 따르면 계산은 지표면 조도 구분 IV(도시 지역)를 전제로 하며 다른 높이나 지형에서는 달라질 수 있고, 지붕 구조는 고객이 확인해야 하며, 아스팔트 지붕에는 방수층을 해칠 수 있
+- Xiamen Kseng의 「Universal Easy Solar Bracket Lite V2.0」 설명서(판매업체 123elec이 게시, 2026년 12월 23일 읽음)는 벽돌 등 무거운 물건을 하중으로 쓰고, 무게는 풍하중에 맞추어야 하며, 풍하중이 낮은 지역에만 적합하고, 바람이 센 지역에서는 확장 앵커를 쓰라고 합니다.
+- **지면이나 정원에 놓을 때는 하중을 받쳐 주는 난간이 없으므로 바닥이 중요합니다. PromptQuorum이 읽은 설명서는 하중 또는 앵커 고정을 제시하며 둘 다 제품과 설치 장소에 따라 달라집니다.** Technaxx 설명서는 모듈을 지면 높이나 평지붕 중앙에 두라고 하며 지면 경사는 최대 5°로 제시합니다. Universal 거치대 설명서는 확장 앵커로 지면에 고정하거나 바람이 약한 지역에 한해 하중을 쓰는 것을 허용합니다. fischer 보도자료(2026년 2월 19일)는 지면 앵커가 하지, 시스템의 무게와 크기, 풍하중과 적
+- **경사는 발전량과 풍하중을 동시에 바꿉니다.** Technaxx 설명서는 설치 각도(거치대에서 30°, 35°, 40°), 방향, 지리적 위치가 발전량에 영향을 준다고 하며, Universal 거치대에는 각도 조절용 가변 다리가 있습니다. VDIV 기사에 따르면 수직으로 단 모듈은 바람 받는 면적을 줄이고, 약 20~35도로 기울이면 열린 난간과 모서리·가장자리에서 특히 면적과 지렛대 팔이 커집니다. 거주지 주소에 맞는 최적 각도는 유럽연합 집행위원회의 [PVGIS 도구](https://joint-research-centre.ec
+- **PromptQuorum이 읽은 자료는 무게보다 풍하중을 앞에 둡니다.** VDIV 기사는 약 3제곱미터의 모듈 면적이 바람 구역과 건물 높이에 따라 약 3~5kN의 바람 힘을 만들 수 있다고 추정하며, 이를 약 300~500kg의 압력 또는 흡인력에 해당한다고 하고 계산은 DIN EN 1991-1-4/NA를 참조합니다. 높은 층의 열린 발코니는 특히 위험하고 닫힌 발코니는 대체로 문제가 적다고 합니다.
+- 소비자센터 에너지 상담은 2026년 1월 29일 보도자료([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), 2026년 12월 23일 읽음)에서 2025년 12월 1일부터 저장장치 없는 기기에 적용되는 제품 규격 DIN VDE V 0126-95에 따라 제조사가 부속 거치 시스템이 적합한 범위를 밝혀야 하며 거치 시스템은 설치 장소에서 예상되는 하중에 맞게 설계
+- 등급은 제품마다 크게 다릅니다. Technaxx 설명서는 거치대가 바람 구역 2와 적설 구역 2(최대 25m/s와 158kg/m²)로 정적 시험을 거쳤으며 더 높은 하중은 시험하지 않았고 제품이나 설치 장소를 손상시킬 수 있다고 말합니다. 서울시 페이지(2020년 1월 14일 마지막 수정)는 보조 대상 발코니 장치의 공급업체가 50m/s 기준 풍압 시험 성적서를 제출해야 했고 모든 고정 부품이 스테인리스여야 했다고 설명하며, PromptQuorum은 이 요건이 지금도 유효한지 확인하지 못했습니다. 미국에서는 UL Solutions가
+- 설치 후에는 Universal 설명서가 구매자에게 1년 이내 간격의 정기 점검과 유지보수를 요구하고, Technaxx 설명서는 나사가 풀리면 모듈이 떨어져 발코니 아래에 위험한 상황이 생길 수 있으므로 토크 렌치를 쓰라고 합니다. 제조사 priwatt는 2026년 7월 27일에 갱신한 안내서에서 조립 후와 그 이후에도 정기적으로 모든 나사와 클램프가 단단한지 확인하라고 권합니다.
+- 소비자센터에 따르면 독일 제품 규격 DIN VDE V 0126-95는 거치 시스템이 설치 장소에서 예상되는 하중에 맞게 설계될 것을 요구합니다.
+- 설명서에 설계 기준이 되는 바람 구역과 적설 구역이 적힌 거치대를 고르고, 거주지 주소와 층수에 비교하십시오.
+- 떨어져 나간 모듈은 사람을 다치게 하거나 아래의 물건을 손상시킬 수 있습니다. Technaxx 설명서는 나사가 풀리면 모듈이 떨어져 발코니 아래에 위험한 상황이 생길 수 있다고 경고합니다. 설명서의 풍하중·적설하중 한도는 목표치가 아니라 한계로 다루십시오. 일반 정보이며 공학 자문이 아닙니다.
+- PromptQuorum이 2026년 12월 23일에 읽은 자료 중 속도로 방식의 순위를 매긴 것은 없습니다. fischer 보도자료(2026년 2월 19일)는 많은 시스템을 난간 거치대로 고정할 수 있으며, 벽면이나 지면 설치에는 구멍 뚫기, 앵커 박기, 나사 조이기가 필요하다고 말합니다.
+- 발코니 태양광을 설치하려면 구멍을 뚫어야 합니까?
+- 모든 방식에 필요하지는 않습니다. fischer에 따르면 난간 거치대는 구멍이 필요 없고 벽면과 지면 설치는 필요합니다. Technaxx와 Universal 설명서는 평지붕과 지면에서 구멍을 뚫지 않는 하중 설치를 설명합니다.
+- 어떤 설치 방식이 최적의 경사각에 가장 유리합니까?
+- PromptQuorum이 읽은 설명서는 지면용과 평지붕용 거치대에서 각도를 조절할 수 있다고 설명합니다. Technaxx 거치대는 30°, 35°, 40°를, Universal 거치대는 가변 다리를 갖춥니다. VDIV 기사에 따르면 경사가 클수록 바람 받는 면적도 커집니다. PVGIS 도구로 주소에 맞는 최적 경사각을 계산할 수 있습니다.
+- 설명서에 따르면 가능합니다. Technaxx 설명서는 난간, 평지붕 또는 테라스, 벽면 설치를, Universal 설명서는 난간, 벽면, 지면 고정을 들고 있습니다.
+- 내 거치대가 충분한 풍하중을 견디는지 어떻게 알 수 있습니까?
+- 설명서에서 제조사가 밝힌 바람 구역과 적설 구역(예: Technaxx 설명서의 바람 구역 2)을 확인하고 설치 장소와 층수에 비교하십시오. 소비자센터에 따르면 DIN VDE V 0126-95에 따라 제조사는 거치 시스템이 적합한 범위를 밝혀야 합니다. 높은 층의 열린 난간에는 VDIV가 구조 평가를 권합니다.
+- 하중 설치는 구멍을 뚫는 설치만큼 안전합니까?
+- PromptQuorum이 읽은 설명서는 둘을 비교하지 않습니다. Universal 설명서는 하중 방식이 풍하중이 낮은 지역에만 적합하다고 하며 바람이 센 지역에는 확장 앵커를 권합니다. Technaxx 설명서는 판 개수를 바람 구역 1과 2에 대해서만 제시합니다.
+- 벽면 설치에 임대인이나 입주자 대표회의의 허락이 필요합니까?
+- 벽이나 난간이 본인 소유가 아니라면 대개 필요합니다. 소비자센터에 따르면 세입자는 임대인의, 소유자는 다른 소유자의 동의가 필요합니다. 구멍을 뚫기 전에 허락을 확인하고 임대차 계약이나 관리 규약을 확인하십시오.
+- 간접적으로 줍니다. Technaxx 설명서는 설치 각도, 방향, 지리적 위치가 발전량에 영향을 준다고 말합니다. 추정치는 용량·발전량·회수 기간 페이지를 참고하십시오.
+- 독일에서는 민법 제554조가 임대인에게 요구할 수 없는 경우가 아니면 세입자에게 허락을 요구할 권리를 주며, 소비자센터에 따르면 이유 없는 거부나 외관만을 이유로 한 거부는 더 이상 허용되지 않습니다. 뉴저지에서는 주지사의 2026년 9월 1일자 보도자료가 새 법으로 임대인이 요건을 충족하는 장치를 일괄 금지할 수 없다고 밝힙니다. 다른 곳에서는 임대차 계약과 해당 주나 지역의 법에 따릅니다.
+- 가벼운 플라스틱 모듈을 높은 발코니에 쓸 수 있습니까?
+- 소비자센터는 유리가 들어간 표준 모듈보다 작고 가벼운 플라스틱 모듈이 높은 발코니에 적합하다고 하면서도 표준 모듈 사용을 확인하라고 계속 권합니다. 거치대의 풍하중 등급과 난간의 하중 지지력은 여전히 관련이 있으므로 두 제조사에 문의하십시오.
+- ADAC는 2026년 3월 24일 안내서에서 타인의 재산에 대한 손해는 개인 배상책임보험의 대상이며 떨어진 모듈로 인한 손해는 대개 추가 비용 없이 포함할 수 있다고 설명합니다. 새 기기는 배상책임보험과 가재보험 회사에 알리라고 권합니다. 본인 보험 증권의 문구를 확인하십시오.
+- Universal 설명서는 1년 이내 간격의 정기 점검을 들고, priwatt는 조립 후와 그 이후 정기적인 점검을 권합니다. Technaxx 설명서는 설치 시 토크 렌치를 요구합니다.
+- [발코니 태양광 설치 방법](/ko/balcony-solar/how-to-install-balcony-solar) — 거치 이후의 설치 단계
+- [독일 발코니 발전 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 독일의 등록, 플러그, 동의
+- [발코니 태양광 용량·발전량·회수 기간](/ko/balcony-solar/balcony-solar-sizing-yield-payback) — 경사와 방향이 발전량에 미치는 영향
+- [발코니 태양광과 지붕 태양광 비교](/ko/balcony-solar/balcony-vs-rooftop-solar) — 지붕 설치가 더 맞는 경우
+- [발코니 태양광이란](/ko/balcony-solar/what-is-balcony-solar) — 기본 개념
+- [한국의 발코니 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 한국 공동주택의 난간 거치대와 관리 측 동의
+- [미국 주별 발코니 태양광 법률](/ko/balcony-solar/balcony-solar-legal-us-states) — 주 법률과 임대인 규칙
+- 난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음).
+- 설치 장소에 맞는 설치 방식을 고르려는 발코니 태양광 구매자
+- 난간, 벽면, 지면, 평지붕 중 무엇인지에 따라 가능한 방식이 정해집니다.
+- 난간, 벽, 지붕이 하중을 견디는지 확인하고 제조사의 풍하중·적설하중 한도를 설치 장소와 비교합니다.
+- 난간이나 외벽에 고정하기 전에 임대인이나 입주자 대표회의에 동의를 구하고 답변을 서면으로 받으십시오.
+- 제조사가 지정한 고정 부품과 조임 토크를 사용하고 이후 정기적으로 고정 상태를 점검합니다.
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar Mounting Guide: 4 Surface Types Compared
+- Not every balcony solar setup hangs on a railing: walls, floors and flat roofs are used too, and each puts different loads on the building. On 23 December 2026 PromptQuorum read a structural engineer\'s article, consumer-advice and building-institute pages, a standards announcement and two bracket m
+- Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026).
+- balcony solar mounting system
+- **According to sources PromptQuorum read on 23 December 2026, the surface decides the mount, and wind load rather than weight is the main force on a railing, wall or roof mount.** Follow the bracket maker\'s manual and ask a structural engineer when unsure. Not engineering advice.
+- The sources PromptQuorum read on 23 December 2026 describe four mounts: railing clamps or hooks, wall brackets that need drilling, free-standing floor or ground stands, and ballasted flat-roof stands. According to a structural engineer writing for the German property-managers\' association VDIV (14 
+- Railing: VDIV says railings are load-bearing fall protection and that modules add wind load
+- Wall: the Technaxx manual (04/2023) says to ask a structural engineer, because every wall is different
+- Flat roof or terrace: the same manual gives ballast slab counts for wind zones 1 and 2 only
+- Ground or floor: the Universal bracket manual recommends expansion bolts instead of ballast in windy areas
+- Wind and snow limits are set per product, so compare the manual with your site before you buy
+- PromptQuorum read sources on 23 December 2026 that describe four mounts: railing, wall, floor or ground stand, and ballasted flat-roof stand. The surface and its structure decide which one fits.
+- A structural engineer writing for VDIV (14 April 2026) says balcony railings are load-bearing fall protection and that wind, not the roughly 25 kg of module and bracket, is the decisive load.
+- According to the German building institute DIBt (27 October 2023), modules of plug-in devices are not construction products, but the building parts that hold them must be suitable, for example to take wind loads.
+- The Verbraucherzentrale Energieberatung (29 January 2026) says the product standard DIN VDE V 0126-95 makes manufacturers state which areas their mounting systems suit, and the system must be designed for the loads at the installation site.
+- Manuals set limits per product: the Technaxx TX-230 mount is statically tested to wind zone 2 and snow zone 2, and the Universal bracket manual limits ballast mounting to low-wind areas.
+- In Germany, the Verbraucherzentrale says fixing outside the apartment needs the landlord\'s or the other owners\' consent, and § 554 BGB and § 20 WEG give tenants and owners a claim to it within limits; elsewhere the lease, association rules and state law decide.
+- Inspect the fastening: the Universal manual calls for periodic inspection at intervals of not more than one year, and the Technaxx manual warns that loose screws can let a module fall.
+- **On a railing, check the railing before the bracket: a structural engineer writing for the German property-managers\' association VDIV says balcony railings are load-bearing fall protection, and a module can turn an open bar or grille railing into a closed surface that catches wind.** According to 
+- The manual for the Technaxx TX-227/TX-230 balcony mount (dated 04/2023, read on 23 December 2026) tells buyers to check in advance that the railing, roof, wall or floor can carry the extra load, to fix the bracket at the top and at the bottom of the balcony so it can withstand stormy weather, to lif
+- In October 2023 the German building institute DIBt stated that the modules of plug-in solar devices are not construction products because they are not permanently built into the structure, while the building parts that carry them must be suitable, for example to take wind loads; modules that themsel
+- According to a structural engineer writing for VDIV, wind rather than weight is the main load that a railing-mounted balcony solar module adds.
+- A module on an open railing can act like a sail, so the railing, the bracket and the fixing points all need checking before you hang it.
+- **Wall mounting means drilling, so the wall, the anchors and the permission all need checking first.** The Technaxx manual (04/2023) says a facade mount needs a structural engineer, because every wall is different and has to carry the mount (given as up to 8.6 kg) plus the module. The anchor maker f
+- In Germany, the Verbraucherzentrale FAQ (dated 30 November 2026, read on 23 December 2026) says tenants must obtain the landlord\'s consent for plug-in solar and owners\' communities that of the other owners, and that refusal is allowed only where the installation would be unreasonable; refusal with
+- In the US, the New Jersey governor\'s press release of 1 September 2026 says the Garden State Balcony Solar Act (S2368/A4836) prevents landlords, homeowner associations and similar entities from broadly prohibiting qualifying plug-in devices of up to 1,200 W. PromptQuorum could not open the enacted 
+- This is general information, not legal or electrical advice. Confirm the rules that apply to you with your landlord, your owners\' association, the grid operator or a qualified professional.
+- **Ballast mounting avoids drilling, but the ballast figures in manuals belong to one product and one set of site assumptions.** In the Technaxx manual (04/2023), a free-standing mount on a bitumen flat roof or terrace is weighted with concrete slabs of 9 kg each: 5 at the front and 6 at the rear in 
+- The manual of the Universal Easy Solar Bracket Lite V2.0 from Xiamen Kseng (hosted by the retailer 123elec, read on 23 December 2026) describes bricks or other heavy objects as ballast, says the weight must be adjusted to the wind load and is only suitable for areas with low wind loads, and recommen
+- **Ground or floor mounting depends on the base, because there is no railing to carry the load: the manuals PromptQuorum read give either ballast or anchoring, and both depend on the product and the site.** The Technaxx manual says to place the module at ground level or centred on a flat roof and giv
+- **Tilt changes yield and wind load at the same time.** The Technaxx manual says the mounting angle (30°, 35° or 40° on its brackets), the orientation and the geographic location influence the yield, and the Universal bracket has an adjustable leg for the angle. According to the VDIV article, vertica
+- **The sources PromptQuorum read put wind load, not weight, first.** The VDIV article estimates that about three square metres of module area can produce wind forces of roughly three to five kN depending on wind zone and building height, which it equates to roughly 300 to 500 kg as pressure or suctio
+- The Verbraucherzentrale Energieberatung says in a press release of 29 January 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), read on 23 December 2026) that under the product standard DIN VDE V 0126-95, in force sin
+- Ratings differ widely by product. The Technaxx manual says its mount is statically tested for wind zone 2 and snow zone 2 (maximum 25 m/s and 158 kg/m²) and that higher loads have not been tested and may damage the product or the mounting location. A Seoul city government page last modified on 14 Ja
+- After installation, the Universal manual says purchasers should carry out periodic inspections and maintenance at intervals not exceeding one year, and the Technaxx manual says to use a torque wrench because loose screws can let the module fall and create a dangerous situation under the balcony. The
+- Under the German product standard DIN VDE V 0126-95, the Verbraucherzentrale says, the mounting system must be designed for the loads at the installation site.
+- Buy a mount whose manual names the wind and snow zones it was designed for, and compare them with your address and floor height.
+- A module that comes loose can hurt people or damage property below: the Technaxx manual warns that loose screws can let the module fall and create a dangerous situation under the balcony. Treat a manual\'s wind and snow limits as limits, not targets. General information, not engineering advice.
+- How can I securely mount a small solar panel on a balcony railing or wall?
+- According to the sources PromptQuorum read on 23 December 2026, check the railing or wall first, then follow the bracket maker\'s manual: its wind and snow limits, fixing at top and bottom, a torque wrench for the bolts, and anchors matched to the wall material. Ask the landlord or owners first. Not
+- None of the sources PromptQuorum read on 23 December 2026 ranks methods by speed. The fischer press release (19 February 2026) says many systems attach to railings with brackets, while wall or floor mounting needs drilling, doweling and screwing.
+- Not for every method. According to fischer, railing brackets need no drilling, wall and floor mounting does, and the Technaxx and Universal manuals describe ballast mounting for flat roofs and floors without drilling.
+- The manuals PromptQuorum read describe adjustable angles on floor and flat-roof stands: the Technaxx brackets offer 30°, 35° and 40°, and the Universal bracket has an adjustable leg. A steeper tilt also enlarges the wind-exposed area, according to the VDIV article. The PVGIS tool can calculate the o
+- Yes, according to the manuals: the Technaxx manual lists railing, flat roof or terrace and wall mounting, and the Universal manual lists railing, wall and floor fixing.
+- How do I know if a mounting bracket is rated for enough wind load?
+- Read the manual for the wind and snow zones the maker names, for example wind zone 2 in the Technaxx manual, and compare them with your location and floor height. Under DIN VDE V 0126-95, the Verbraucherzentrale says, manufacturers must state which areas their mounting systems suit. For open railing
+- The manuals PromptQuorum read do not compare the two. The Universal manual says ballast is only suitable for areas with low wind loads and recommends expansion bolts in windy areas, and the Technaxx manual gives slab counts for wind zones 1 and 2 only.
+- Usually yes where the wall or railing is not yours: the Verbraucherzentrale says tenants need the landlord\'s consent and owners the consent of the other owners. Confirm permission before drilling, and check your lease or association rules.
+- Indirectly: the Technaxx manual says the mounting angle, the orientation and the geographic location influence the yield. See the sizing, yield and payback page for estimates.
+- In Germany, § 554 BGB gives a tenant a claim to permission unless the change cannot reasonably be expected of the landlord, and the Verbraucherzentrale says refusal without a reason or only for visual reasons is no longer allowed. In New Jersey, the governor\'s press release of 1 September 2026 says
+- The Verbraucherzentrale says plastic modules, which are smaller and lighter than standard glass modules, can suit a high balcony, while still recommending that you consider standard modules. The bracket\'s wind rating and the railing\'s own capacity still apply, so ask both makers.
+- Who pays if a module falls?
+- ADAC says in a guide of 24 March 2026 that damage to other people\'s property falls under private liability insurance and that damage from falling modules can usually be included at no extra charge. It advises reporting a new unit to your liability and household insurers. Check your own policy wordi
+- How often should I check the fastening?
+- The Universal manual says periodic inspections at intervals not exceeding one year, and priwatt advises checking after assembly and regularly. The Technaxx manual asks for a torque wrench at installation.
+- [How to install balcony solar](/balcony-solar/how-to-install-balcony-solar) — the installation steps beyond mounting
+- [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — registration, plug and consent rules in Germany
+- [Balcony solar sizing, yield and payback](/balcony-solar/balcony-solar-sizing-yield-payback) — how tilt and orientation affect output
+- [Balcony vs rooftop solar](/balcony-solar/balcony-vs-rooftop-solar) — when a roof system fits better
+- [What is balcony solar?](/balcony-solar/what-is-balcony-solar) — the basics
+- [Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — management consent for railing mounts in Korean apartments
+- [Balcony solar legal status in the US states](/balcony-solar/balcony-solar-legal-us-states) — state laws and landlord rules
+- Railing, wall, ground or flat roof? What an engineer, a consumer body and bracket manuals say on wind load, fastening and consent (read 23 December 2026).
+- Railing, wall, floor or ground, or flat roof: this decides which methods can fit.
+- Check the structure and the manual limits
+- Ask whether the railing, wall or roof can carry the load, and compare the maker\'s wind and snow limits with your location.
+- Ask the landlord or owners\' association for consent before fixing to a railing or facade, and keep the reply in writing.
+- Fix it as the manual says and inspect it
+- Use the maker\'s fixings and torque values, then inspect the fastening at regular intervals.
+- No todas las instalaciones solares de balcón cuelgan de una barandilla: también se usan paredes, suelos y techos planos, y cada superficie añade cargas distintas al edificio. El 23 de diciembre de 2026 PromptQuorum leyó el artículo de un ingeniero de estructuras, páginas de una organización de consu
+- ¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026).
+- soporte para solar de balcón
+- **Según las fuentes que PromptQuorum leyó el 23 de diciembre de 2026, la superficie decide el montaje y el viento, más que el peso, es la fuerza principal en barandillas, paredes y techos.** Sigue el manual; ante dudas, consulta a un ingeniero. No es asesoramiento técnico.
+- Las fuentes que PromptQuorum leyó el 23 de diciembre de 2026 describen cuatro montajes: pinzas o ganchos en la barandilla, soportes de pared que requieren taladrar, soportes independientes de suelo o jardín y soportes con lastre para techo plano. Según un ingeniero de estructuras que escribe para la
+- Barandilla: VDIV indica que las barandillas son protección contra caídas que soporta carga y que los módulos añaden carga de viento
+- Pared: el manual de Technaxx (04/2023) indica consultar a un ingeniero de estructuras, porque cada pared es distinta
+- Techo plano o terraza: el mismo manual da el número de losas de lastre solo para las zonas de viento 1 y 2
+- Suelo: el manual del soporte Universal recomienda pernos de expansión en lugar de lastre en zonas ventosas
+- Los límites de viento y nieve se fijan por producto: compara el manual con tu ubicación antes de comprar
+- Ángulo de inclinación y superficie al viento
+- PromptQuorum leyó el 23 de diciembre de 2026 fuentes que describen cuatro montajes: barandilla, pared, soporte de suelo o jardín y soporte con lastre para techo plano. La superficie y su estructura deciden cuál encaja.
+- Un ingeniero de estructuras que escribe para VDIV (14 de abril de 2026) indica que las barandillas de balcón son protección contra caídas que soporta carga y que el viento, no los unos 25 kg de módulo y soporte, es la carga decisiva.
+- Según el instituto alemán de técnica de la construcción DIBt (27 de octubre de 2023), los módulos de los dispositivos solares enchufables no son productos de construcción, pero los elementos del edificio que los sujetan deben ser adecuados, por ejemplo para absorber cargas de viento.
+- La Verbraucherzentrale Energieberatung (29 de enero de 2026) indica que la norma de producto DIN VDE V 0126-95 obliga a los fabricantes a declarar para qué zonas sirven sus sistemas de montaje, y que el sistema debe estar diseñado para las cargas del lugar de instalación.
+- Los manuales fijan límites por producto: el soporte Technaxx TX-230 está probado estáticamente para la zona de viento 2 y la zona de nieve 2, y el manual del soporte Universal limita el montaje con lastre a zonas de poco viento.
+- En Alemania, la Verbraucherzentrale indica que fijar algo fuera de la vivienda requiere el consentimiento del arrendador o de los demás propietarios, y el § 554 BGB y el § 20 WEG dan a inquilinos y propietarios un derecho a obtenerlo dentro de ciertos límites; en otros lugares deciden el contrato, l
+- Revisa la fijación: el manual Universal pide inspecciones periódicas a intervalos de no más de un año, y el manual de Technaxx advierte de que unos tornillos flojos pueden hacer caer un módulo.
+- **En una barandilla, revisa la barandilla antes que el soporte: un ingeniero de estructuras que escribe para la asociación alemana de administradores de fincas VDIV indica que las barandillas de balcón son protección contra caídas que soporta carga, y que un módulo puede convertir una barandilla abi
+- El manual del soporte de balcón Technaxx TX-227/TX-230 (fechado 04/2023, leído el 23 de diciembre de 2026) indica comprobar de antemano que la barandilla, el techo, la pared o el suelo pueden soportar la carga adicional, fijar el soporte arriba y abajo del balcón para que resista el mal tiempo, leva
+- En octubre de 2023 el instituto alemán de técnica de la construcción DIBt declaró que los módulos de los dispositivos solares enchufables no son productos de construcción porque no se integran de forma permanente en la estructura, mientras que los elementos del edificio que los soportan deben ser ad
+- Según un ingeniero de estructuras que escribe para VDIV, el viento, más que el peso, es la carga principal que añade un módulo solar de balcón montado en barandilla.
+- Un módulo en una barandilla abierta puede actuar como una vela, así que conviene revisar la barandilla, el soporte y los puntos de fijación antes de colgarlo.
+- **Montar en pared implica taladrar, así que primero hay que revisar la pared, los anclajes y el permiso.** El manual de Technaxx (04/2023) indica que un montaje en fachada requiere un ingeniero de estructuras, porque cada pared es distinta y debe soportar el soporte (indicado en hasta 8,6 kg) más el
+- En Alemania, las preguntas frecuentes de la Verbraucherzentrale (fechadas el 30 de noviembre de 2026, leídas el 23 de diciembre de 2026) indican que los inquilinos deben obtener el consentimiento del arrendador para la energía solar enchufable, y las comunidades de propietarios el de los demás propi
+- En EE. UU., el comunicado de prensa del gobernador de Nueva Jersey del 1 de septiembre de 2026 indica que la Garden State Balcony Solar Act (S2368/A4836) impide que arrendadores, asociaciones de propietarios y entidades similares prohíban de forma generalizada los dispositivos enchufables que cumpla
+- Esto es información general, no asesoramiento legal ni eléctrico. Confirma las normas que te afectan con tu arrendador, tu comunidad de propietarios, el operador de red o un profesional cualificado.
+- **El montaje con lastre evita taladrar, pero las cifras de lastre de los manuales corresponden a un producto y a unas hipótesis concretas del lugar.** En el manual de Technaxx (04/2023), un soporte independiente sobre un techo plano bituminoso o una terraza se carga con losas de hormigón de 9 kg cad
+- El manual del Universal Easy Solar Bracket Lite V2.0 de Xiamen Kseng (alojado por el minorista 123elec, leído el 23 de diciembre de 2026) describe ladrillos u otros objetos pesados como lastre, indica que el peso debe ajustarse a la carga de viento y que solo es adecuado para zonas con poca carga de
+- **El montaje en suelo o jardín depende de la base, porque no hay barandilla que soporte la carga: los manuales que PromptQuorum leyó dan lastre o anclaje, y ambos dependen del producto y del lugar.** El manual de Technaxx indica colocar el módulo a nivel del suelo o centrado en un techo plano y da u
+- Ángulo de inclinación y superficie al viento
+- **La inclinación cambia a la vez el rendimiento y la carga de viento.** El manual de Technaxx indica que el ángulo de montaje (30°, 35° o 40° en sus soportes), la orientación y la ubicación geográfica influyen en el rendimiento, y el soporte Universal tiene una pata regulable para el ángulo. Según e
+- **Las fuentes que PromptQuorum leyó ponen la carga de viento, no el peso, en primer lugar.** El artículo de VDIV estima que unos tres metros cuadrados de módulo pueden generar fuerzas de viento de aproximadamente tres a cinco kN según la zona de viento y la altura del edificio, lo que equipara a uno
+- La Verbraucherzentrale Energieberatung indica en un comunicado del 29 de enero de 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), leído el 23 de diciembre de 2026) que, según la norma de producto DIN VDE V 0126-95, 
+- Las clasificaciones varían mucho según el producto. El manual de Technaxx indica que su soporte está probado estáticamente para la zona de viento 2 y la zona de nieve 2 (máximo 25 m/s y 158 kg/m²) y que no se han probado cargas mayores, que podrían dañar el producto o el lugar de montaje. Una página
+- Tras la instalación, el manual Universal indica que los compradores deben realizar inspecciones y mantenimiento periódicos a intervalos no superiores a un año, y el manual de Technaxx indica usar una llave dinamométrica porque unos tornillos flojos pueden hacer caer el módulo y crear una situación p
+- Según la Verbraucherzentrale, con la norma alemana DIN VDE V 0126-95 el sistema de montaje debe estar diseñado para las cargas del lugar de instalación.
+- Elige un soporte cuyo manual nombre las zonas de viento y nieve para las que fue diseñado, y compáralas con tu dirección y la altura de tu planta.
+- Un módulo suelto puede herir a personas o dañar propiedades de abajo: el manual de Technaxx advierte de que unos tornillos flojos pueden hacer caer el módulo y crear una situación peligrosa bajo el balcón. Trata los límites de viento y nieve de un manual como límites, no como objetivos. Información 
+- ¿Cómo puedo montar con seguridad un panel solar pequeño en una barandilla o pared del balcón?
+- Según las fuentes que PromptQuorum leyó el 23 de diciembre de 2026, revisa primero la barandilla o la pared y sigue después el manual del fabricante del soporte: sus límites de viento y nieve, la fijación arriba y abajo, una llave dinamométrica para los tornillos y anclajes adecuados al material de 
+- Ninguna de las fuentes que PromptQuorum leyó el 23 de diciembre de 2026 clasifica los métodos por rapidez. El comunicado de fischer (19 de febrero de 2026) indica que muchos sistemas se fijan a barandillas con soportes, mientras que el montaje en pared o suelo requiere taladrar, colocar tacos y ator
+- No en todos los métodos. Según fischer, los soportes de barandilla no requieren taladrar y el montaje en pared y suelo sí; los manuales de Technaxx y Universal describen el montaje con lastre para techos planos y suelos sin taladrar.
+- Los manuales que PromptQuorum leyó describen ángulos regulables en soportes de suelo y techo plano: los soportes de Technaxx ofrecen 30°, 35° y 40°, y el soporte Universal tiene una pata regulable. Según el artículo de VDIV, una mayor inclinación también aumenta la superficie expuesta al viento. La 
+- Sí, según los manuales: el manual de Technaxx enumera montaje en barandilla, en techo plano o terraza y en pared, y el manual Universal enumera fijación en barandilla, pared y suelo.
+- ¿Cómo sé si mi soporte está clasificado para suficiente carga de viento?
+- Lee en el manual las zonas de viento y nieve que indica el fabricante, por ejemplo la zona de viento 2 en el manual de Technaxx, y compáralas con tu ubicación y la altura de tu planta. Según la Verbraucherzentrale, con DIN VDE V 0126-95 los fabricantes deben declarar para qué zonas sirven sus sistem
+- Los manuales que PromptQuorum leyó no comparan ambos. El manual Universal indica que el lastre solo es adecuado para zonas con poca carga de viento y recomienda pernos de expansión en zonas ventosas, y el manual de Technaxx da el número de losas solo para las zonas de viento 1 y 2.
+- Normalmente sí cuando la pared o la barandilla no es tuya: según la Verbraucherzentrale, los inquilinos necesitan el consentimiento del arrendador y los propietarios el de los demás propietarios. Confirma el permiso antes de taladrar y revisa tu contrato o las normas de la comunidad.
+- De forma indirecta: el manual de Technaxx indica que el ángulo de montaje, la orientación y la ubicación geográfica influyen en el rendimiento. Consulta la página de dimensionado, rendimiento y amortización para ver estimaciones.
+- En Alemania, el § 554 BGB da al inquilino derecho a exigir permiso salvo que no se pueda exigir razonablemente al arrendador, y la Verbraucherzentrale indica que ya no se permite rechazar sin motivo ni solo por razones estéticas. En Nueva Jersey, el comunicado del gobernador del 1 de septiembre de 2
+- La Verbraucherzentrale indica que los módulos de plástico, más pequeños y ligeros que los módulos estándar de vidrio, pueden servir para un balcón alto, aunque sigue recomendando valorar módulos estándar. La clasificación de viento del soporte y la capacidad de la propia barandilla siguen aplicándos
+- ¿Quién paga si se cae un módulo?
+- ADAC indica en una guía del 24 de marzo de 2026 que los daños a la propiedad de otras personas entran en el seguro de responsabilidad civil privada y que los daños por caída de módulos suelen poder incluirse sin coste adicional. Aconseja comunicar una unidad nueva a los seguros de responsabilidad ci
+- ¿Con qué frecuencia debo revisar la fijación?
+- El manual Universal indica inspecciones periódicas a intervalos no superiores a un año, y priwatt aconseja revisar tras el montaje y de forma periódica. El manual de Technaxx pide una llave dinamométrica en la instalación.
+- [Cómo instalar solar de balcón](/es/balcony-solar/how-to-install-balcony-solar) — los pasos de instalación más allá del montaje
+- [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro, enchufe y consentimiento en Alemania
+- [Dimensionado, rendimiento y amortización del solar de balcón](/es/balcony-solar/balcony-solar-sizing-yield-payback) — cómo afectan la inclinación y la orientación a la producción
+- [Solar de balcón frente a solar en tejado](/es/balcony-solar/balcony-vs-rooftop-solar) — cuándo encaja mejor un sistema de tejado
+- [Qué es el solar de balcón](/es/balcony-solar/what-is-balcony-solar) — lo básico
+- [Solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — consentimiento de la administración para soportes de barandilla en apartamentos coreanos
+- [Situación legal del solar de balcón en los estados de EE. UU.](/es/balcony-solar/balcony-solar-legal-us-states) — leyes estatales y normas para arrendadores
+- ¿Barandilla, pared, suelo o techo plano? Lo que dicen un ingeniero, consumidores y manuales sobre viento y fijación (leído el 23 de diciembre de 2026).
+- Barandilla, pared, suelo o jardín, o techo plano: esto decide qué métodos pueden encajar.
+- Revisa la estructura y los límites del manual
+- Pregunta si la barandilla, la pared o el techo pueden soportar la carga y compara los límites de viento y nieve del fabricante con tu ubicación.
+- Pide el consentimiento del arrendador o de la comunidad de propietarios antes de fijar algo a una barandilla o fachada y conserva la respuesta por escrito.
+- Fija según el manual e inspecciona
+- Usa los elementos de fijación y los pares de apriete del fabricante y luego inspecciona la fijación a intervalos regulares.
+- Nem toda instalação de energia solar de varanda fica pendurada em uma grade: paredes, pisos e telhados planos também são usados, e cada superfície impõe cargas diferentes ao edifício. Em 23 de dezembro de 2026, a PromptQuorum leu o artigo de um engenheiro de estruturas, páginas de uma entidade de de
+- Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026).
+- Compradores de energia solar de varanda que escolhem um método de fixação para a sua superfície específica
+- suporte para solar de varanda
+- **Segundo as fontes que a PromptQuorum leu em 23 de dezembro de 2026, a superfície define a fixação e o vento, mais que o peso, é a principal força em grades, paredes e telhados.** Siga o manual; em dúvida, consulte um engenheiro. Não é orientação técnica.
+- Quais são as minhas opções de fixação para energia solar de varanda?
+- As fontes que a PromptQuorum leu em 23 de dezembro de 2026 descrevem quatro tipos de fixação: braçadeiras ou ganchos na grade, suportes de parede que exigem furação, suportes independentes de piso ou solo e suportes com lastro para telhado plano. Segundo um engenheiro de estruturas que escreve para 
+- Grade: a VDIV afirma que as grades são proteção contra quedas que suporta carga e que os módulos acrescentam carga de vento
+- Parede: o manual da Technaxx (04/2023) manda consultar um engenheiro de estruturas, porque cada parede é diferente
+- Telhado plano ou terraço: o mesmo manual traz o número de placas de lastro apenas para as zonas de vento 1 e 2
+- Solo ou piso: o manual do suporte Universal recomenda parafusos de expansão em vez de lastro em áreas ventosas
+- Os limites de vento e neve são definidos por produto: compare o manual com o seu local antes de comprar
+- Ângulo de inclinação e área exposta ao vento
+- Em 23 de dezembro de 2026, a PromptQuorum leu fontes que descrevem quatro tipos de fixação: grade, parede, suporte de solo ou piso e suporte com lastro para telhado plano. A superfície e a sua estrutura definem qual serve.
+- Um engenheiro de estruturas que escreve para a VDIV (14 de abril de 2026) afirma que as grades de varanda são proteção contra quedas que suporta carga e que o vento, e não os cerca de 25 kg de módulo e suporte, é a carga decisiva.
+- Segundo o instituto alemão de tecnologia da construção DIBt (27 de outubro de 2023), os módulos dos dispositivos solares de tomada não são produtos de construção, mas os elementos do edifício que os sustentam precisam ser adequados, por exemplo para suportar cargas de vento.
+- A Verbraucherzentrale Energieberatung (29 de janeiro de 2026) afirma que a norma de produto DIN VDE V 0126-95 obriga os fabricantes a informar para quais áreas os seus sistemas de fixação servem, e que o sistema deve ser dimensionado para as cargas do local de instalação.
+- Os manuais definem limites por produto: o suporte Technaxx TX-230 foi testado estaticamente para a zona de vento 2 e a zona de neve 2, e o manual do suporte Universal limita a fixação com lastro a áreas de pouco vento.
+- Na Alemanha, a Verbraucherzentrale afirma que fixar algo fora do apartamento exige o consentimento do locador ou dos demais proprietários, e o § 554 BGB e o § 20 WEG dão a inquilinos e proprietários um direito a obtê-lo dentro de certos limites; em outros lugares, decidem o contrato, as regras do co
+- Inspecione a fixação: o manual Universal pede inspeções periódicas em intervalos de no máximo um ano, e o manual da Technaxx alerta que parafusos soltos podem fazer um módulo cair.
+- **Em uma grade, confira a grade antes do suporte: um engenheiro de estruturas que escreve para a associação alemã de administradores de condomínios VDIV afirma que as grades de varanda são proteção contra quedas que suporta carga, e que um módulo pode transformar uma grade aberta de barras ou treliç
+- O manual do suporte de varanda Technaxx TX-227/TX-230 (datado de 04/2023, lido em 23 de dezembro de 2026) manda conferir antes se a grade, o telhado, a parede ou o piso suportam a carga adicional, fixar o suporte em cima e embaixo da varanda para que resista a tempestades, levantar o módulo com pelo
+- Em outubro de 2023, o instituto alemão de tecnologia da construção DIBt declarou que os módulos de dispositivos solares de tomada não são produtos de construção porque não são embutidos de forma permanente na estrutura, enquanto os elementos do edifício que os sustentam precisam ser adequados, por e
+- Segundo um engenheiro de estruturas que escreve para a VDIV, o vento, mais do que o peso, é a principal carga que um módulo solar de varanda fixado na grade acrescenta.
+- Um módulo em uma grade aberta pode agir como uma vela, por isso a grade, o suporte e os pontos de fixação precisam ser conferidos antes de pendurá-lo.
+- **Fixar na parede exige furar, então a parede, as buchas e a autorização precisam ser conferidas primeiro.** O manual da Technaxx (04/2023) diz que uma fixação em fachada exige um engenheiro de estruturas, porque cada parede é diferente e precisa suportar o suporte (informado como até 8,6 kg) mais o
+- Na Alemanha, as perguntas frequentes da Verbraucherzentrale (datadas de 30 de novembro de 2026, lidas em 23 de dezembro de 2026) afirmam que inquilinos devem obter o consentimento do locador para a energia solar de tomada, e comunidades de proprietários o dos demais proprietários, e que a recusa só 
+- Nos EUA, o comunicado de imprensa do governador de Nova Jersey de 1.º de setembro de 2026 afirma que a Garden State Balcony Solar Act (S2368/A4836) impede que locadores, associações de proprietários e entidades semelhantes proíbam de forma ampla dispositivos de tomada que atendam aos requisitos, de 
+- Esta é uma informação geral, não é orientação jurídica nem elétrica. Confirme as regras que se aplicam a você com o seu locador, o seu condomínio, a distribuidora de energia ou um profissional qualificado.
+- **A fixação com lastro evita furar, mas os valores de lastro dos manuais pertencem a um produto e a premissas específicas do local.** No manual da Technaxx (04/2023), um suporte independente sobre um telhado plano betuminoso ou terraço recebe placas de concreto de 9 kg cada: 5 na frente e 6 atrás na
+- O manual do Universal Easy Solar Bracket Lite V2.0, da Xiamen Kseng (hospedado pela loja 123elec, lido em 23 de dezembro de 2026), descreve tijolos ou outros objetos pesados como lastro, diz que o peso deve ser ajustado à carga de vento e que só serve para áreas com pouca carga de vento, e recomenda
+- **A fixação no solo ou no piso depende da base, porque não há grade para suportar a carga: os manuais que a PromptQuorum leu trazem lastro ou ancoragem, e ambos dependem do produto e do local.** O manual da Technaxx manda posicionar o módulo ao nível do chão ou centralizado em um telhado plano e inf
+- Ângulo de inclinação e área exposta ao vento
+- **A inclinação muda ao mesmo tempo o rendimento e a carga de vento.** O manual da Technaxx diz que o ângulo de montagem (30°, 35° ou 40° nos seus suportes), a orientação e a localização geográfica influenciam o rendimento, e o suporte Universal tem uma perna ajustável para o ângulo. Segundo o artigo
+- **As fontes que a PromptQuorum leu colocam a carga de vento, e não o peso, em primeiro lugar.** O artigo da VDIV estima que cerca de três metros quadrados de módulo podem gerar forças de vento de aproximadamente três a cinco kN, conforme a zona de vento e a altura do edifício, o que ele equipara a c
+- A Verbraucherzentrale Energieberatung afirma em um comunicado de 29 de janeiro de 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), lido em 23 de dezembro de 2026) que, pela norma de produto DIN VDE V 0126-95, em vigo
+- As classificações variam muito conforme o produto. O manual da Technaxx diz que o seu suporte foi testado estaticamente para a zona de vento 2 e a zona de neve 2 (máximo de 25 m/s e 158 kg/m²) e que cargas maiores não foram testadas e podem danificar o produto ou o local de fixação. Uma página do go
+- Após a instalação, o manual Universal diz que os compradores devem realizar inspeções e manutenção periódicas em intervalos de no máximo um ano, e o manual da Technaxx manda usar um torquímetro porque parafusos soltos podem fazer o módulo cair e criar uma situação perigosa sob a varanda. O fabricant
+- Segundo a Verbraucherzentrale, pela norma alemã DIN VDE V 0126-95 o sistema de fixação deve ser dimensionado para as cargas do local de instalação.
+- Escolha um suporte cujo manual cite as zonas de vento e neve para as quais foi projetado e compare-as com o seu endereço e a altura do seu andar.
+- Um módulo solto pode ferir pessoas ou danificar bens abaixo: o manual da Technaxx alerta que parafusos soltos podem fazer o módulo cair e criar uma situação perigosa sob a varanda. Trate os limites de vento e neve de um manual como limites, não como metas. Informação geral, não é orientação de engen
+- Como posso montar com segurança um painel solar pequeno no guarda-corpo ou na parede da varanda?
+- Segundo as fontes que a PromptQuorum leu em 23 de dezembro de 2026, verifique primeiro o guarda-corpo ou a parede e siga depois o manual do fabricante do suporte: seus limites de vento e neve, a fixação em cima e embaixo, uma chave de torque para os parafusos e buchas adequadas ao material da parede
+- Qual método de fixação é o mais rápido de instalar?
+- Nenhuma das fontes que a PromptQuorum leu em 23 de dezembro de 2026 classifica os métodos por rapidez. O comunicado da fischer (19 de fevereiro de 2026) diz que muitos sistemas se prendem a grades com suportes, enquanto a fixação em parede ou piso exige furar, colocar buchas e parafusar.
+- Preciso furar para fixar a energia solar de varanda?
+- Não em todos os métodos. Segundo a fischer, os suportes de grade dispensam furação e a fixação em parede e piso exige; os manuais da Technaxx e da Universal descrevem fixação com lastro em telhados planos e pisos sem furar.
+- Qual método de fixação dá o melhor ângulo de inclinação?
+- Os manuais que a PromptQuorum leu descrevem ângulos ajustáveis em suportes de piso e telhado plano: os suportes da Technaxx oferecem 30°, 35° e 40°, e o suporte Universal tem uma perna ajustável. Segundo o artigo da VDIV, uma inclinação maior também aumenta a área exposta ao vento. A ferramenta PVGI
+- Sim, segundo os manuais: o manual da Technaxx lista fixação em grade, em telhado plano ou terraço e em parede, e o manual Universal lista fixação em grade, parede e piso.
+- Como sei se o meu suporte tem classificação de vento suficiente?
+- Leia no manual as zonas de vento e neve que o fabricante indica, por exemplo a zona de vento 2 no manual da Technaxx, e compare-as com o seu local e a altura do seu andar. Segundo a Verbraucherzentrale, pela DIN VDE V 0126-95 os fabricantes devem informar para quais áreas os seus sistemas de fixação
+- A fixação com lastro é tão segura quanto a fixação com furos?
+- Os manuais que a PromptQuorum leu não comparam as duas. O manual Universal diz que o lastro só serve para áreas com pouca carga de vento e recomenda parafusos de expansão em áreas ventosas, e o manual da Technaxx traz o número de placas apenas para as zonas de vento 1 e 2.
+- Preciso de autorização do proprietário ou do condomínio para fixar na parede?
+- Em geral sim, quando a parede ou a grade não é sua: segundo a Verbraucherzentrale, inquilinos precisam do consentimento do locador e proprietários do consentimento dos demais proprietários. Confirme a autorização antes de furar e confira o seu contrato ou as regras do condomínio.
+- O método de fixação afeta quanto o meu painel produz?
+- De forma indireta: o manual da Technaxx diz que o ângulo de montagem, a orientação e a localização geográfica influenciam o rendimento. Veja a página de dimensionamento, rendimento e retorno para estimativas.
+- O meu locador pode proibir um painel na grade?
+- Na Alemanha, o § 554 BGB dá ao inquilino um direito à autorização, salvo se não for razoável exigir isso do locador, e a Verbraucherzentrale afirma que recusar sem motivo ou apenas por razões visuais deixou de ser permitido. Em Nova Jersey, o comunicado do governador de 1.º de setembro de 2026 afirm
+- Painéis de plástico leves podem ser usados em uma varanda alta?
+- A Verbraucherzentrale afirma que módulos de plástico, menores e mais leves que os módulos padrão de vidro, podem servir para uma varanda alta, mas continua recomendando avaliar módulos padrão. A classificação de vento do suporte e a capacidade da própria grade continuam valendo: consulte os dois fab
+- Quem paga se um módulo cair?
+- A ADAC afirma em um guia de 24 de março de 2026 que danos à propriedade de outras pessoas entram no seguro de responsabilidade civil privada e que danos por queda de módulos geralmente podem ser incluídos sem custo adicional. Ela recomenda comunicar uma unidade nova aos seguros de responsabilidade c
+- Com que frequência devo conferir a fixação?
+- O manual Universal diz inspeções periódicas em intervalos de no máximo um ano, e a priwatt recomenda conferir após a montagem e regularmente. O manual da Technaxx pede um torquímetro na instalação.
+- [Como instalar energia solar de varanda](/pt/balcony-solar/how-to-install-balcony-solar) — as etapas de instalação além da fixação
+- [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro, tomada e consentimento na Alemanha
+- [Dimensionamento, rendimento e retorno da energia solar de varanda](/pt/balcony-solar/balcony-solar-sizing-yield-payback) — como inclinação e orientação afetam a produção
+- [Solar de varanda ou solar no telhado](/pt/balcony-solar/balcony-vs-rooftop-solar) — quando um sistema de telhado serve melhor
+- [O que é energia solar de varanda](/pt/balcony-solar/what-is-balcony-solar) — o básico
+- [Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — consentimento da administração para suportes de grade em apartamentos coreanos
+- [Situação legal da energia solar de varanda nos estados dos EUA](/pt/balcony-solar/balcony-solar-legal-us-states) — leis estaduais e regras para locadores
+- Grade, parede, solo ou telhado plano? O que dizem um engenheiro, consumidores e manuais sobre vento e fixação (lido em 23 de dezembro de 2026).
+- Compradores de energia solar de varanda que escolhem um método de fixação para a sua superfície específica
+- Identifique a superfície de fixação disponível
+- Grade, parede, piso ou solo, ou telhado plano: isso define quais métodos podem servir.
+- Confira a estrutura e os limites do manual
+- Pergunte se a grade, a parede ou o telhado suportam a carga e compare os limites de vento e neve do fabricante com o seu local.
+- Peça o consentimento do locador ou do condomínio antes de fixar algo em uma grade ou fachada e guarde a resposta por escrito.
+- Fixe conforme o manual e inspecione
+- Use as fixações e os torques indicados pelo fabricante e depois inspecione a fixação em intervalos regulares.
+- لا تُثبَّت الطاقة الشمسية على الشرفة في الدرابزين فقط، فالجدران والأرض والأسطح المستوية تُستخدم أيضًا، ولكل سطح تأثير مختلف في المبنى. قرأت PromptQuorum في 23 ديسمبر 2026 مقالة لمهندس إنشائي وصفحات لجمعية مستهلكين ولمعهد ألماني لتقنيات البناء وإعلانًا عن معيار ودليلَي تركيب لحاملين، لتلخيص ما يجب فح
+- درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026).
+- مشترو الطاقة الشمسية للشرفات الذين يختارون طريقة تركيب تناسب موقعهم
+- حامل ألواح شمسية للدرابزين
+- تثبيت لوح شمسي على الحائط
+- حمل الرياح على الألواح الشمسية
+- **وفق المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026، يحدد السطح طريقة التركيب، ويكون حمل الرياح لا الوزن القوة الرئيسية على حامل الدرابزين أو الحائط أو السطح.** اتبع دليل مُصنّع الحامل واسأل مهندسًا إنشائيًا عند الشك. ليست استشارة هندسية.
+- ما طرق تركيب الطاقة الشمسية على الشرفة؟
+- تصف المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026 أربع طرق: مشابك أو خطاطيف على الدرابزين، وحوامل حائطية تتطلب الثقب، وحوامل مستقلة للأرض أو الحديقة، وحوامل للسطح المستوي تُثقَّل بأوزان. وبحسب مهندس إنشائي يكتب لاتحاد مديري العقارات الألماني VDIV (14 أبريل 2026)، فإن الأهم في تركيب الدرابزين هو
+- الدرابزين: يصفه VDIV بأنه حاجز سقوط يتحمل أحمالًا وينبّه إلى حمل الرياح الذي تضيفه الألواح
+- الحائط: يوصي دليل Technaxx (أبريل 2023) باستشارة مهندس إنشائي لأن كل حائط مختلف
+- السطح المستوي أو التراس: يذكر الدليل نفسه عدد ألواح التثقيل لمنطقتَي الرياح 1 و2 فقط
+- الأرض: يوصي دليل حامل Universal بمسامير توسّع بدل التثقيل في المناطق كثيرة الرياح
+- تختلف حدود حمل الرياح والثلوج بحسب المنتج: قارن الدليل بموقعك قبل الشراء
+- التركيب على الأرض أو في الحديقة
+- زاوية الميل ومساحة التعرض للرياح
+- قرأت PromptQuorum في 23 ديسمبر 2026 مصادر تصف أربع طرق تركيب: الدرابزين والحائط وحامل الأرض أو الحديقة وحامل السطح المستوي المُثقَّل. يعتمد الاختيار على السطح وبنيته.
+- يصف مهندس إنشائي يكتب لـ VDIV (14 أبريل 2026) درابزين الشرفات بأنه حاجز سقوط يتحمل أحمالًا، ويقول إن الحاسم ليس وزن اللوح والحامل البالغ نحو 25 كغ بل الرياح.
+- وفق المعهد الألماني لتقنيات البناء (DIBt، 27 أكتوبر 2023)، ألواح الأجهزة الشمسية القابلة للتوصيل ليست منتجات بناء، لكن أجزاء المبنى التي تحملها يجب أن تكون مناسبة، مثلًا لتحمل أحمال الرياح.
+- توضح استشارات الطاقة لدى مراكز المستهلكين (29 يناير 2026) أن المعيار DIN VDE V 0126-95 يُلزم المُصنّع ببيان المناطق التي يناسبها نظام التثبيت المرفق، وأن النظام يجب أن يُصمَّم للأحمال المتوقعة في موقع التركيب.
+- تضع الأدلة حدودًا لكل منتج: يُقال إن حامل Technaxx TX-230 اختُبر ساكنيًا لمنطقة الرياح 2 ومنطقة الثلوج 2، ويقصر دليل حامل Universal التثقيل على المناطق قليلة الرياح.
+- في ألمانيا، بحسب مركز المستهلكين، يتطلب التثبيت خارج الوحدة السكنية موافقة المؤجر أو باقي الملاك؛ وتمنح المادة 554 من القانون المدني والمادة 20 من قانون ملكية الشقق المستأجرين والملاك حق الطلب ضمن حدود. وفي أماكن أخرى يحسم الأمر عقد الإيجار ولوائح المبنى والقانون المحلي.
+- افحص التثبيت بعد التركيب: يطلب دليل Universal فحصًا دوريًا بفاصل لا يتجاوز عامًا، ويحذّر دليل Technaxx من أن البراغي المرتخية قد تُسقط اللوح.
+- **عند التركيب على الدرابزين افحص الدرابزين أولًا ثم الحامل: يصف مهندس إنشائي يكتب لاتحاد مديري العقارات الألماني VDIV درابزين الشرفات بأنه حاجز سقوط يتحمل أحمالًا، وقد يحوّل اللوح الدرابزين المفتوح ذا القضبان أو الشبكة إلى سطح مغلق يلتقط الرياح.** وبحسب المقالة ([VDIV، 14 أبريل 2026](https://vdiv.de
+- يطلب دليل حامل الطاقة الشمسية للشرفات Technaxx TX-227/TX-230 (إصدار أبريل 2023، قُرئ في 23 ديسمبر 2026) التحقق قبل التركيب من أن الدرابزين أو السقف أو الحائط أو الأرض يتحمل الحمل الإضافي، وتثبيت الحامل في أعلى الشرفة وأسفلها ليقاوم الطقس العاصف، ورفع اللوح بشخصين على الأقل، وشدّ براغي M8 بمفتاح عزم 
+- في أكتوبر 2023 ذكر المعهد الألماني لتقنيات البناء (DIBt) أن ألواح الأجهزة الشمسية القابلة للتوصيل ليست منتجات بناء لأنها لا تُدمج في المبنى بصورة دائمة، بينما يجب أن تكون أجزاء المبنى التي تحملها مناسبة، مثلًا لتحمل أحمال الرياح؛ أما الألواح التي لها وظيفة للمبنى، مثل الحماية من السقوط، فهي منتجات ب
+- بحسب مهندس إنشائي يكتب لـ VDIV، فإن الأهم في الطاقة الشمسية المثبتة على درابزين الشرفة هو حمل الرياح الإضافي لا الوزن.
+- قد يعمل اللوح على درابزين مفتوح كشراع، لذا يجب فحص الدرابزين والحامل ونقاط التثبيت قبل التعليق.
+- **التركيب على الحائط يعني الثقب، لذا افحص الحائط والمسامير والإذن أولًا.** يقول دليل Technaxx (أبريل 2023) إن التركيب على الواجهة يتطلب سؤال مهندس إنشائي لأن كل حائط مختلف، وإن على الحائط أن يتحمل الحامل (المذكور بوزن يصل إلى 8.6 كغ) واللوح. وتكتب شركة fischer المصنّعة للمسامير في بيان صحفي بتاريخ 1
+- في ألمانيا، توضح الأسئلة الشائعة لدى مركز المستهلكين (نسخة 30 نوفمبر 2026، قُرئت في 23 ديسمبر 2026) أن المستأجرين يحتاجون إلى موافقة المؤجر للأجهزة الشمسية القابلة للتوصيل وأن مجتمعات الملاك تحتاج إلى موافقة باقي الملاك، وأن الرفض جائز فقط إذا كان التركيب غير مقبول، وأن الرفض بلا سبب أو لأسباب جمالي
+- في الولايات المتحدة، يذكر بيان صحفي لحاكم نيو جيرسي بتاريخ 1 سبتمبر 2026 أن قانون Garden State Balcony Solar Act (S2368/A4836) يمنع المؤجرين وجمعيات الملاك ونحوها من الحظر الشامل للأجهزة القابلة للتوصيل المؤهلة حتى 1,200 W. لم تتمكن PromptQuorum من فتح نص القانون المُقَرّ على موقع المجلس التشريعي (ل
+- هذه معلومات عامة وليست استشارة قانونية أو كهربائية. تحقق من القواعد المنطبقة عليك مع المؤجر أو مجتمع الملاك أو مشغّل الشبكة أو مختص.
+- **يتجنب التثقيل الثقب، لكن أرقام الأثقال في الأدلة تخص منتجًا بعينه وافتراضات محددة عن الموقع.** يصف دليل Technaxx (أبريل 2023) لحامل مستقل على سطح مستوٍ مغطى بالقار أو تراس تثقيلًا بألواح خرسانية وزن كل منها 9 كغ: 5 في الأمام و6 في الخلف في منطقة الرياح 1، و5 في الأمام و7 في الخلف في منطقة الرياح 2
+- يذكر دليل «Universal Easy Solar Bracket Lite V2.0» من Xiamen Kseng (تستضيفه شركة البيع 123elec، قُرئ في 23 ديسمبر 2026) الطوب أو أشياء ثقيلة أخرى للتثقيل، ويقول إن الوزن يجب أن يطابق حمل الرياح، وإن الطريقة تناسب فقط المناطق ذات أحمال الرياح المنخفضة، ويوصي بمسامير توسّع في المناطق كثيرة الرياح.
+- التركيب على الأرض أو في الحديقة
+- **على الأرض أو في الحديقة لا يوجد درابزين يحمل الحمل، لذا تهم الركيزة: تذكر الأدلة التي قرأتها PromptQuorum التثقيل أو التثبيت بالمسامير، وكلاهما يتوقف على المنتج والموقع.** يقول دليل Technaxx إن اللوح يوضع على مستوى الأرض أو في وسط سطح مستوٍ، ويذكر ميلًا أقصى للأرض قدره 5°. ويسمح دليل حامل Universa
+- زاوية الميل ومساحة التعرض للرياح
+- **يغيّر الميل الإنتاج وحمل الرياح معًا.** يقول دليل Technaxx إن زاوية التركيب (30° أو 35° أو 40° في حواملها) والاتجاه والموقع الجغرافي تؤثر في الإنتاج، ولدى حامل Universal ساق قابلة للضبط للزاوية. وبحسب مقالة VDIV، تقلل الألواح الرأسية مساحة التعرض للرياح، بينما يزيد الميل إلى نحو 20 إلى 35 درجة الم
+- **تضع المصادر التي قرأتها PromptQuorum حمل الرياح قبل الوزن.** تقدّر مقالة VDIV أن نحو ثلاثة أمتار مربعة من الألواح قد تولّد قوى رياح تقارب 3 إلى 5 kN بحسب منطقة الرياح وارتفاع المبنى، وتعادل ذلك بنحو 300 إلى 500 كغ من الضغط أو الشفط، وتحيل إلى DIN EN 1991-1-4/NA للحساب. وتصف الشرفات المفتوحة في الط
+- توضح استشارات الطاقة لدى مراكز المستهلكين في بيان صحفي بتاريخ 29 يناير 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)، قُرئ في 23 ديسمبر 2026) أنه بموجب معيار المنتج DIN VDE V 0126-95، المطبّق منذ 1 ديسمبر 2025 على 
+- تختلف الفئات كثيرًا بين المنتجات. يقول دليل Technaxx إن الحامل اختُبر ساكنيًا لمنطقة الرياح 2 ومنطقة الثلوج 2 (حتى 25 m/s و158 kg/m²)، وإن الأحمال الأعلى لم تُختبر وقد تتلف المنتج أو موضع التركيب. وتوضح صفحة لإدارة مدينة سيول، عُدّلت آخر مرة في 14 يناير 2020، أن موردي أجهزة الشرفات المدعومة كان عليه
+- بعد التركيب، يطلب دليل Universal من المشترين فحصًا وصيانة دوريين بفاصل لا يتجاوز عامًا، ويطلب دليل Technaxx استخدام مفتاح عزم لأن البراغي المرتخية قد تُسقط اللوح وتخلق موقفًا خطرًا أسفل الشرفة. وتنصح شركة priwatt في دليل حُدّث في 27 يوليو 2026 بفحص إحكام جميع البراغي والمشابك بعد التركيب ثم بانتظام.
+- بحسب مركز المستهلكين، يشترط معيار المنتج الألماني DIN VDE V 0126-95 أن يُصمَّم نظام التثبيت للأحمال المتوقعة في موقع التركيب.
+- اختر حاملًا يذكر دليله مناطق الرياح والثلوج التي صُمّم لها، وقارنها بعنوانك وطابقك.
+- قد يؤذي اللوح المنفصل الناس أو يتلف ما تحته: يحذّر دليل Technaxx من أن البراغي المرتخية قد تُسقط اللوح وتخلق موقفًا خطرًا أسفل الشرفة. تعامل مع حدود الرياح والثلوج في الدليل على أنها حدود قصوى لا أهداف. معلومات عامة وليست استشارة هندسية.
+- كيف أثبّت لوحًا شمسيًا صغيرًا بأمان على درابزين الشرفة أو حائطها؟
+- وفق المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026، افحص الدرابزين أو الحائط أولًا ثم اتبع دليل مُصنّع الحامل: حدود الرياح والثلوج لديه، والتثبيت في الأعلى والأسفل، ومفتاح عزم للبراغي، ومسامير مناسبة لمادة الحائط. اطلب موافقة المؤجر أو الملاك أولًا. ليست استشارة هندسية.
+- أي طريقة تركيب هي الأسرع؟
+- لا يرتّب أي من المصادر التي قرأتها PromptQuorum في 23 ديسمبر 2026 الطرق بحسب السرعة. يذكر بيان fischer (19 فبراير 2026) أن كثيرًا من الأنظمة يمكن تثبيتها بحوامل على الدرابزين، بينما يتطلب التركيب على الحائط أو الأرض الثقب والتثبيت بالمسامير والبراغي.
+- هل يجب أن أثقب لتركيب الطاقة الشمسية على الشرفة؟
+- ليس في كل الطرق. بحسب fischer لا تتطلب حوامل الدرابزين ثقبًا، أما التركيب على الحائط والأرض فيتطلبه؛ ويصف دليلا Technaxx وUniversal التثقيل بلا ثقب للأسطح المستوية والأرض.
+- أي طريقة تركيب تتيح أفضل زاوية ميل؟
+- تصف الأدلة التي قرأتها PromptQuorum زوايا قابلة للضبط في حوامل الأرض والسطح المستوي: حوامل Technaxx بزوايا 30° و35° و40°، وحامل Universal بساق قابلة للضبط. وبحسب مقالة VDIV يزيد الميل الأكبر أيضًا مساحة التعرض للرياح. وتستطيع أداة PVGIS حساب زاوية الميل المثلى لعنوانك.
+- هل يمكن التركيب بلا شرفة؟
+- نعم بحسب الأدلة: يذكر دليل Technaxx التركيب على الدرابزين أو السطح المستوي أو التراس أو الحائط، ويذكر دليل Universal التثبيت على الدرابزين والحائط والأرض.
+- كيف أعرف أن حاملي مصمم لحمل رياح كافٍ؟
+- اقرأ في الدليل مناطق الرياح والثلوج التي يذكرها المُصنّع، مثل منطقة الرياح 2 في دليل Technaxx، وقارنها بموقعك وطابقك. وبحسب مركز المستهلكين، يوجب DIN VDE V 0126-95 على المُصنّع بيان المناطق التي تناسبها أنظمة التثبيت. وللدرابزين المفتوح في الطوابق العليا يوصي VDIV بتقييم إنشائي.
+- هل التثقيل آمن مثل التركيب بالثقب؟
+- لا تقارن الأدلة التي قرأتها PromptQuorum بينهما. يقول دليل Universal إن التثقيل يناسب فقط المناطق ذات أحمال الرياح المنخفضة ويوصي بمسامير توسّع في المناطق كثيرة الرياح؛ ويذكر دليل Technaxx عدد الألواح لمنطقتَي الرياح 1 و2 فقط.
+- هل أحتاج إلى إذن المؤجر أو مجتمع الملاك للتركيب على الحائط؟
+- غالبًا نعم إذا لم يكن الحائط أو الدرابزين ملكك: بحسب مركز المستهلكين يحتاج المستأجرون إلى موافقة المؤجر ويحتاج الملاك إلى موافقة باقي الملاك. اطلب الإذن قبل الثقب وراجع عقد الإيجار أو لوائح المبنى.
+- هل تؤثر طريقة التركيب في إنتاج اللوح؟
+- بصورة غير مباشرة: يقول دليل Technaxx إن زاوية التركيب والاتجاه والموقع الجغرافي تؤثر في الإنتاج. وللتقديرات راجع صفحة الحجم والإنتاج والاسترداد.
+- هل يستطيع مؤجري منع اللوح على الدرابزين؟
+- في ألمانيا تمنح المادة 554 من القانون المدني المستأجر حق طلب الإذن ما لم يكن من غير المقبول طلبه من المؤجر، وبحسب مركز المستهلكين لم يعد الرفض بلا سبب أو لأسباب جمالية فقط مسموحًا. وفي نيو جيرسي يذكر بيان الحاكم بتاريخ 1 سبتمبر 2026 أن القانون الجديد يمنع المؤجرين من الحظر الشامل للأجهزة المؤهلة. وف
+- يقول مركز المستهلكين إن الألواح البلاستيكية الأصغر والأخف من الألواح القياسية الزجاجية مناسبة لشرفة مرتفعة، مع مواصلة التوصية بالنظر في الألواح القياسية. ويبقى تصنيف حمل الرياح للحامل وقدرة الدرابزين على التحمل ذا صلة: اسأل المُصنّعَين.
+- توضح ADAC في دليل بتاريخ 24 مارس 2026 أن الأضرار بممتلكات الغير تندرج تحت تأمين المسؤولية الخاصة وأن الأضرار الناتجة عن سقوط لوح يمكن عادة تضمينها دون رسوم إضافية. وتنصح بإبلاغ شركات تأمين المسؤولية والمحتويات المنزلية بالجهاز الجديد. راجع صياغة وثيقتك أنت.
+- كم مرة يجب أن أفحص التثبيت؟
+- يذكر دليل Universal فحصًا دوريًا بفاصل لا يتجاوز عامًا، وتنصح priwatt بالفحص بعد التركيب ثم بانتظام. ويطلب دليل Technaxx مفتاح عزم عند التركيب.
+- [كيفية تركيب الطاقة الشمسية على الشرفة](/ar/balcony-solar/how-to-install-balcony-solar) — خطوات التركيب بعد التثبيت
+- [قواعد الطاقة الشمسية للشرفات في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والقابس والموافقة في ألمانيا
+- [حجم الطاقة الشمسية للشرفة وإنتاجها واسترداد تكلفتها](/ar/balcony-solar/balcony-solar-sizing-yield-payback) — كيف يؤثر الميل والاتجاه في الإنتاج
+- [الطاقة الشمسية للشرفة مقابل السطح](/ar/balcony-solar/balcony-vs-rooftop-solar) — متى يناسب نظام السطح أكثر
+- [ما هي الطاقة الشمسية للشرفات؟](/ar/balcony-solar/what-is-balcony-solar) — الأساسيات
+- [الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — موافقة الإدارة على حوامل الدرابزين في المجمعات الكورية
+- [قوانين الطاقة الشمسية للشرفات في الولايات الأمريكية](/ar/balcony-solar/balcony-solar-legal-us-states) — قوانين الولايات وقواعد المؤجرين
+- درابزين أم حائط أم أرض أم سطح مستوٍ؟ ما يقوله مهندس وجمعية مستهلكين وأدلة الحوامل عن حمل الرياح والتثبيت والموافقة (قُرئت في 23 ديسمبر 2026).
+- مشترو الطاقة الشمسية للشرفات الذين يختارون طريقة تركيب تناسب موقعهم
+- كيف تختار طريقة تركيب الطاقة الشمسية على الشرفة
+- الدرابزين أم الحائط أم الأرض أم السطح المستوي: هذا يحدد الطرق الممكنة.
+- تحقق من أن الدرابزين أو الحائط أو السطح يتحمل الحمل، وقارن حدود الرياح والثلوج لدى المُصنّع بموقعك.
+- اطلب موافقة المؤجر أو مجتمع الملاك قبل التثبيت في الدرابزين أو الواجهة، واحصل على الرد كتابةً.
+- استخدم المثبتات وعزوم الشد التي يحددها المُصنّع، ثم افحص التثبيت على فترات منتظمة.
+- Nicht jedes Balkonkraftwerk hängt am Geländer: Auch Wände, Böden und Flachdächer werden genutzt, und jede Fläche belastet das Gebäude anders. PromptQuorum hat am 23. Dezember 2026 den Artikel eines Statikers, Seiten einer Verbraucherzentrale und eines Bautechnik-Instituts, eine Normmitteilung und zw
+- Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026).
+- Käufer von Balkonkraftwerken, die eine Montageart für ihre konkrete Fläche wählen
+- Balkonkraftwerk Befestigung
+- **Nach den Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, entscheidet die Fläche über die Montage, und die Windlast ist die Hauptkraft bei Geländer-, Wand- und Dachmontage, nicht das Gewicht.** Folgen Sie der Anleitung des Halterungsherstellers und fragen Sie im Zweifel einen Statiker. 
+- Welche Montagemöglichkeiten gibt es für ein Balkonkraftwerk?
+- Die Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, beschreiben vier Montagearten: Klemmen oder Haken am Geländer, Wandhalterungen mit Bohren, freistehende Boden- oder Gartenständer und beschwerte Flachdach-Ständer. Laut einem Statiker, der für den Verband der Immobilienverwalter VDIV sc
+- Geländer: VDIV nennt Geländer tragende Absturzsicherungen und weist auf die zusätzliche Windlast durch Module hin
+- Wand: Die Technaxx-Anleitung (04/2023) rät zu einem Statiker, weil jede Wand anders ist
+- Flachdach oder Terrasse: Dieselbe Anleitung nennt Ballastplatten nur für die Windzonen 1 und 2
+- Boden: Die Anleitung der Universal-Halterung empfiehlt in windigen Gebieten Expansionsdübel statt Ballast
+- Wind- und Schneelastgrenzen gelten je Produkt: Vergleichen Sie die Anleitung vor dem Kauf mit Ihrem Standort
+- Neigungswinkel und Windangriffsfläche
+- PromptQuorum hat am 23. Dezember 2026 Quellen gelesen, die vier Montagearten beschreiben: Geländer, Wand, Boden- oder Gartenständer und beschwerter Flachdach-Ständer. Die Fläche und ihre Konstruktion entscheiden, welche passt.
+- Ein Statiker, der für den VDIV schreibt (14. April 2026), nennt Balkongeländer tragende Absturzsicherungen und sagt, dass nicht die rund 25 kg von Modul und Halterung, sondern der Wind die entscheidende Last ist.
+- Laut dem Deutschen Institut für Bautechnik (DIBt, 27. Oktober 2023) sind die Module von Steckersolar-Geräten keine Bauprodukte, doch die Bauteile, an denen sie befestigt werden, müssen geeignet sein, zum Beispiel zur Aufnahme von Windlasten.
+- Die Energieberatung der Verbraucherzentrale (29. Januar 2026) erklärt, dass die Produktnorm DIN VDE V 0126-95 Hersteller verpflichtet, anzugeben, für welche Bereiche ihre Montagesysteme geeignet sind, und dass das System für die am Installationsort zu erwartenden Belastungen ausgelegt sein muss.
+- Die Anleitungen setzen Grenzen je Produkt: Die Technaxx-Halterung TX-230 ist statisch für Windlastzone 2 und Schneelastzone 2 geprüft, und die Anleitung der Universal-Halterung beschränkt die Ballastmontage auf windarme Gebiete.
+- In Deutschland braucht eine Befestigung außerhalb der Wohnung laut Verbraucherzentrale die Zustimmung der Vermietenden oder der anderen Eigentümer; § 554 BGB und § 20 WEG geben Mietern und Eigentümern darauf innerhalb von Grenzen einen Anspruch. Anderswo entscheiden Mietvertrag, Hausregeln und Lande
+- Prüfen Sie die Befestigung: Die Universal-Anleitung verlangt regelmäßige Kontrollen in Abständen von höchstens einem Jahr, und die Technaxx-Anleitung warnt, dass lockere Schrauben ein Modul herabfallen lassen können.
+- **Prüfen Sie am Geländer zuerst das Geländer, dann die Halterung: Ein Statiker, der für den Verband der Immobilienverwalter VDIV schreibt, nennt Balkongeländer tragende Absturzsicherungen, und ein Modul kann ein offenes Stab- oder Gittergeländer in eine geschlossene Fläche verwandeln, die Wind fängt
+- Die Anleitung der Balkonkraftwerk-Halterung Technaxx TX-227/TX-230 (Stand 04/2023, gelesen am 23. Dezember 2026) verlangt, vorab zu prüfen, ob Geländer, Dach, Wand oder Boden die zusätzliche Last tragen, die Halterung oben und unten am Balkon zu befestigen, damit sie stürmischem Wetter standhält, da
+- Im Oktober 2023 teilte das Deutsche Institut für Bautechnik (DIBt) mit, dass die Module von Steckersolar-Geräten keine Bauprodukte sind, weil sie nicht dauerhaft in die bauliche Anlage eingebaut werden, während die Bauteile, die sie tragen, geeignet sein müssen, zum Beispiel zur Aufnahme von Windlas
+- Laut einem Statiker, der für den VDIV schreibt, ist bei einem Balkonkraftwerk am Geländer vor allem die zusätzliche Windlast entscheidend, nicht das Gewicht.
+- Ein Modul an einem offenen Geländer kann wie ein Segel wirken, deshalb müssen Geländer, Halterung und Befestigungspunkte vor dem Einhängen geprüft werden.
+- **Wandmontage heißt bohren, deshalb müssen Wand, Dübel und Erlaubnis zuerst geprüft werden.** Die Technaxx-Anleitung (04/2023) sagt, dass für die Montage an der Fassade ein Statiker zu fragen ist, weil jede Wand anders ist und die Halterung (mit bis zu 8,6 kg angegeben) plus das Modul tragen muss. D
+- In Deutschland erklärt die FAQ der Verbraucherzentrale (Stand 30. November 2026, gelesen am 23. Dezember 2026), dass Mieter die Zustimmung der Vermietenden für Steckersolar einholen müssen und Eigentümergemeinschaften die der anderen Eigentümer und dass eine Ablehnung nur zulässig ist, wenn die Inst
+- In den USA erklärt die Pressemitteilung des Gouverneurs von New Jersey vom 1. September 2026, dass der Garden State Balcony Solar Act (S2368/A4836) Vermieter, Eigentümergemeinschaften und ähnliche Stellen daran hindert, qualifizierende Steckergeräte bis 1.200 W pauschal zu verbieten. PromptQuorum ko
+- Das ist eine allgemeine Information, keine Rechts- oder Elektroberatung. Klären Sie die für Sie geltenden Regeln mit Ihrem Vermieter, Ihrer Eigentümergemeinschaft, dem Netzbetreiber oder einer Fachperson.
+- **Ballastmontage vermeidet das Bohren, doch die Ballastangaben in Anleitungen gehören zu einem Produkt und zu bestimmten Annahmen für den Standort.** In der Technaxx-Anleitung (04/2023) wird ein freistehender Ständer auf einem Bitumen-Flachdach oder einer Terrasse mit Betonplatten zu je 9 kg beschwe
+- Die Anleitung der Universal Easy Solar Bracket Lite V2.0 von Xiamen Kseng (vom Händler 123elec bereitgestellt, gelesen am 23. Dezember 2026) beschreibt Ziegel oder andere schwere Gegenstände als Ballast, sagt, dass das Gewicht an die Windlast anzupassen ist und nur für Gebiete mit geringen Windlaste
+- **Bei der Boden- oder Gartenmontage kommt es auf den Untergrund an, weil kein Geländer die Last trägt: Die Anleitungen, die PromptQuorum gelesen hat, nennen Ballast oder Verankerung, und beides hängt vom Produkt und vom Standort ab.** Die Technaxx-Anleitung sagt, das Modul sei auf Bodenhöhe oder mit
+- Neigungswinkel und Windangriffsfläche
+- **Die Neigung verändert Ertrag und Windlast zugleich.** Die Technaxx-Anleitung sagt, dass der Montagewinkel (30°, 35° oder 40° an ihren Halterungen), die Ausrichtung und der geografische Standort den Ertrag beeinflussen, und die Universal-Halterung hat ein verstellbares Bein für den Winkel. Laut dem
+- **Die Quellen, die PromptQuorum gelesen hat, stellen die Windlast an die erste Stelle, nicht das Gewicht.** Der VDIV-Artikel schätzt, dass etwa drei Quadratmeter Modulfläche je nach Windzone und Gebäudehöhe Windkräfte von etwa drei bis fünf kN erzeugen können, was er mit etwa 300 bis 500 kg als Druc
+- Die Energieberatung der Verbraucherzentrale erklärt in einer Pressemitteilung vom 29. Januar 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), gelesen am 23. Dezember 2026), dass Hersteller nach der Produktnorm DIN VD
+- Die Einstufungen unterscheiden sich stark je Produkt. Die Technaxx-Anleitung sagt, die Halterung sei statisch für Windlastzone 2 und Schneelastzone 2 geprüft (maximal 25 m/s und 158 kg/m²), höhere Lasten seien nicht getestet und könnten das Produkt oder den Montageort beschädigen. Eine Seite der Sta
+- Nach der Installation sagt die Universal-Anleitung, Käufer sollten regelmäßige Kontrollen und Wartungen in Abständen von höchstens einem Jahr durchführen, und die Technaxx-Anleitung verlangt einen Drehmomentschlüssel, weil lockere Schrauben das Modul herabfallen lassen und eine gefährliche Situation
+- Nach der Verbraucherzentrale muss das Montagesystem nach der deutschen Produktnorm DIN VDE V 0126-95 für die am Installationsort zu erwartenden Belastungen ausgelegt sein.
+- Wählen Sie eine Halterung, deren Anleitung die Wind- und Schneelastzonen nennt, für die sie ausgelegt ist, und vergleichen Sie diese mit Ihrer Adresse und Ihrer Etage.
+- Ein gelöstes Modul kann Menschen verletzen oder Sachen darunter beschädigen: Die Technaxx-Anleitung warnt, dass lockere Schrauben das Modul herabfallen lassen und eine gefährliche Situation unter dem Balkon schaffen können. Behandeln Sie die Wind- und Schneelastgrenzen einer Anleitung als Grenzen, n
+- Wie befestige ich ein kleines Solarmodul sicher an Balkongeländer oder Wand?
+- Nach den Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, prüfen Sie zuerst Geländer oder Wand und folgen dann der Anleitung des Halterungsherstellers: seinen Wind- und Schneelastgrenzen, der Befestigung oben und unten, einem Drehmomentschlüssel für die Schrauben und zum Wandmaterial pass
+- Welche Montageart ist am schnellsten zu installieren?
+- Keine der Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, reiht die Methoden nach Geschwindigkeit. Die fischer-Pressemitteilung (19. Februar 2026) sagt, viele Systeme ließen sich mit Halterungen am Geländer befestigen, während Wand- oder Bodenmontage Bohren, Dübeln und Schrauben erforder
+- Muss ich für die Montage eines Balkonkraftwerks bohren?
+- Nicht bei jeder Methode. Laut fischer brauchen Geländerhalterungen kein Bohren, Wand- und Bodenmontage schon; die Technaxx- und Universal-Anleitungen beschreiben die Ballastmontage für Flachdächer und Böden ohne Bohren.
+- Welche Montageart ermöglicht den besten Neigungswinkel?
+- Die Anleitungen, die PromptQuorum gelesen hat, beschreiben verstellbare Winkel bei Boden- und Flachdach-Ständern: Die Technaxx-Halterungen bieten 30°, 35° und 40°, die Universal-Halterung hat ein verstellbares Bein. Eine stärkere Neigung vergrößert laut VDIV-Artikel auch die Windangriffsfläche. Das 
+- Kann ich ein Balkonkraftwerk auch ohne Balkon montieren?
+- Ja, laut den Anleitungen: Die Technaxx-Anleitung nennt Geländer-, Flachdach- oder Terrassen- und Wandmontage, die Universal-Anleitung Geländer-, Wand- und Bodenbefestigung.
+- Woran erkenne ich, ob meine Halterung für genug Windlast ausgelegt ist?
+- Lesen Sie in der Anleitung die Wind- und Schneelastzonen, die der Hersteller nennt, zum Beispiel Windlastzone 2 in der Technaxx-Anleitung, und vergleichen Sie sie mit Ihrem Standort und Ihrer Etage. Laut Verbraucherzentrale müssen Hersteller nach DIN VDE V 0126-95 angeben, für welche Bereiche ihre M
+- Ist die Ballastmontage so sicher wie die gebohrte Montage?
+- Die Anleitungen, die PromptQuorum gelesen hat, vergleichen beides nicht. Die Universal-Anleitung sagt, Ballast sei nur für Gebiete mit geringen Windlasten geeignet, und empfiehlt in windigen Gebieten Expansionsdübel; die Technaxx-Anleitung nennt Plattenzahlen nur für die Windzonen 1 und 2.
+- Brauche ich für die Wandmontage die Erlaubnis von Vermieter oder Eigentümergemeinschaft?
+- Meist ja, wenn Wand oder Geländer nicht Ihnen gehören: Laut Verbraucherzentrale brauchen Mieter die Zustimmung der Vermietenden und Eigentümer die der anderen Eigentümer. Klären Sie die Erlaubnis vor dem Bohren und prüfen Sie Ihren Mietvertrag oder die Hausregeln.
+- Beeinflusst die Montageart, wie viel Strom mein Modul erzeugt?
+- Indirekt: Die Technaxx-Anleitung sagt, dass Montagewinkel, Ausrichtung und geografischer Standort den Ertrag beeinflussen. Schätzungen finden Sie auf der Seite zu Dimensionierung, Ertrag und Amortisation.
+- In Deutschland gibt § 554 BGB Mietern einen Anspruch auf Erlaubnis, es sei denn, die Änderung ist dem Vermieter nicht zuzumuten, und laut Verbraucherzentrale ist eine Ablehnung ohne Begründung oder nur aus optischen Gründen nicht mehr zulässig. In New Jersey erklärt die Pressemitteilung des Gouverne
+- Kann ich leichte Kunststoffmodule an einem hohen Balkon verwenden?
+- Die Verbraucherzentrale nennt Kunststoffmodule, die kleiner und leichter als glashaltige Standardmodule sind, für einen hohen Balkon geeignet, empfiehlt aber weiterhin, Standardmodule zu prüfen. Die Windlasteinstufung der Halterung und die Tragfähigkeit des Geländers gelten weiterhin: Fragen Sie bei
+- Wer zahlt, wenn ein Modul herabfällt?
+- Der ADAC erklärt in einem Ratgeber vom 24. März 2026, dass Schäden an fremdem Eigentum unter die private Haftpflichtversicherung fallen und Schäden durch herunterfallende Module meist ohne Aufpreis eingeschlossen werden können. Er rät, ein neues Gerät der Haftpflicht- und der Hausratversicherung zu 
+- Wie oft sollte ich die Befestigung prüfen?
+- Die Universal-Anleitung nennt regelmäßige Kontrollen in Abständen von höchstens einem Jahr, und priwatt rät, nach dem Aufbau und danach regelmäßig zu prüfen. Die Technaxx-Anleitung verlangt bei der Montage einen Drehmomentschlüssel.
+- [Balkonkraftwerk installieren](/de/balcony-solar/how-to-install-balcony-solar) — die Installationsschritte über die Montage hinaus
+- [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung, Stecker und Zustimmung in Deutschland
+- [Balkonkraftwerk: Dimensionierung, Ertrag und Amortisation](/de/balcony-solar/balcony-solar-sizing-yield-payback) — wie Neigung und Ausrichtung den Ertrag beeinflussen
+- [Balkonkraftwerk oder Dachanlage](/de/balcony-solar/balcony-vs-rooftop-solar) — wann eine Dachanlage besser passt
+- [Was ist ein Balkonkraftwerk?](/de/balcony-solar/what-is-balcony-solar) — die Grundlagen
+- [Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — Zustimmung der Verwaltung für Geländerhalterungen in koreanischen Wohnanlagen
+- [Balkonkraftwerk in den US-Bundesstaaten](/de/balcony-solar/balcony-solar-legal-us-states) — Landesgesetze und Regeln für Vermieter
+- Geländer, Wand, Boden oder Flachdach? Was Statiker, Verbraucherzentrale und Anleitungen zu Wind und Befestigung sagen (gelesen am 23. Dezember 2026).
+- Käufer von Balkonkraftwerken, die eine Montageart für ihre konkrete Fläche wählen
+- So wählen Sie die Montageart für ein Balkonkraftwerk
+- Verfügbare Montagefläche bestimmen
+- Geländer, Wand, Boden oder Flachdach: Das entscheidet, welche Methoden infrage kommen.
+- Konstruktion und Anleitungsgrenzen prüfen
+- Klären Sie, ob Geländer, Wand oder Dach die Last tragen, und vergleichen Sie die Wind- und Schneelastgrenzen des Herstellers mit Ihrem Standort.
+- Bitten Sie Vermieter oder Eigentümergemeinschaft um Zustimmung, bevor Sie etwas an Geländer oder Fassade befestigen, und lassen Sie sich die Antwort schriftlich geben.
+- Nach Anleitung befestigen und kontrollieren
+- Verwenden Sie die Befestigungsmittel und Anzugsmomente des Herstellers und prüfen Sie die Befestigung danach in regelmäßigen Abständen.
+- バルコニーソーラーは手すりだけでなく、壁・地面・陸屋根にも設置され、設置面ごとに建物にかかる負荷が異なります。PromptQuorumは2026年12月23日に、構造技術者の記事、消費者団体と建築技術機関のページ、規格に関する発表、取付金具2種の取扱説明書を読み、設置面ごとの確認点をまとめました。PromptQuorumは取付金具をテストしていません。一般的な情報であり、工学・電気・法律の助言ではありません。
+- 手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に読み取り）。
+- 設置場所に合う取り付け方法を選びたいバルコニーソーラーの購入検討者
+- **PromptQuorumが2026年12月23日に読み取った資料によると、取り付け方法は設置面で決まり、手すり・壁・屋根の取り付けで主にかかる力は重量ではなく風荷重です。** 金具メーカーの説明書に従い、迷うときは構造技術者に相談してください。工学的な助言ではありません。
+- バルコニーソーラーの取り付け方法にはどんなものがありますか？
+- PromptQuorumが2026年12月23日に読み取った資料は、4つの取り付け方法を挙げています。手すりへのクランプやフック、穴あけを伴う壁面金具、自立式の地面・庭用スタンド、重りを載せる陸屋根用スタンドです。ドイツの不動産管理者協会VDIVに寄稿する構造技術者の記事（2026年4月14日）によると、手すり取り付けで決め手になるのは重量ではなく風荷重です。各取扱説明書は製品ごとの風荷重・積雪荷重の上限を示しています。設置場所と照らし合わせ、共用の手すりや外壁に取り付ける前に管理者の同意を得てください。
+- 手すり：VDIVは手すりを荷重を受ける転落防止部材とし、モジュールが加える風荷重に注意を促しています
+- 壁：Technaxxの説明書（2023年4月）は、壁ごとに条件が異なるため構造技術者に相談するよう勧めています
+- 陸屋根・テラス：同じ説明書は、重り用の板を風区分1と2の場合に限って示しています
+- 地面：Universal取付金具の説明書は、風の強い地域では重りではなくアンカーボルトを勧めています
+- 風荷重・積雪荷重の上限は製品ごとに異なります。購入前に説明書を設置場所と照らし合わせてください
+- PromptQuorumは2026年12月23日に、手すり・壁・地面や庭のスタンド・重りを載せる陸屋根スタンドの4つの取り付け方法を述べる資料を読み取りました。どれが合うかは、設置面とその構造で決まります。
+- VDIVに寄稿する構造技術者（2026年4月14日）は、バルコニーの手すりを荷重を受ける転落防止部材とし、決め手になるのはモジュールと金具の約25kgではなく風だと述べています。
+- ドイツ建築技術研究所（DIBt、2023年10月27日）によると、プラグイン式ソーラー機器のモジュールは建築製品ではありませんが、取り付け先の建物部分は風荷重を受けるなどの点で適している必要があります。
+- 消費者センターのエネルギー相談（2026年1月29日）は、製品規格DIN VDE V 0126-95により、メーカーは付属の取付システムが適する範囲を示す必要があり、システムは設置場所で想定される負荷に対応していなければならないと説明しています。
+- 説明書は製品ごとに上限を設けています。Technaxx TX-230金具は風区分2・積雪区分2で静的に試験されたとされ、Universal取付金具の説明書は重り式を風の弱い地域に限っています。
+- ドイツでは、住戸の外への固定について、消費者センターは賃貸人または他の区分所有者の同意が必要だとし、民法第554条と区分所有法第20条が一定の範囲でその請求権を認めています。他の国では、賃貸契約、管理規約、各国・地域の法律によります。
+- 取り付け後の確認：Universal説明書は1年以内の間隔での定期点検を求め、Technaxx説明書はネジが緩むとモジュールが落下するおそれがあると警告しています。
+- **手すりに取り付けるときは、金具より先に手すりを確認します。ドイツの不動産管理者協会VDIVに寄稿する構造技術者は、バルコニーの手すりを荷重を受ける転落防止部材とし、モジュールは格子や縦桟の開いた手すりを風を受ける閉じた面に変えうると述べています。** 記事（[VDIV、2026年4月14日](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte)、構造技術者Volker Link、2026年12月23日に読み取り）によると、モジュールと金具の重さは約25kgで、住宅のバルコニーは通常約4kN/m²で設計され
+- バルコニー用ソーラー金具Technaxx TX-227/TX-230の説明書（2023年4月版、2026年12月23日に読み取り）は、設置前に手すり・屋根・壁・地面が追加荷重に耐えるか確認すること、強風に耐えるよう金具をバルコニーの上と下の両方で固定すること、持ち上げるときは2人以上で行うこと、M8ネジをトルクレンチで11±1N·mで締めることを求めています。手すり用金具は、下に人の往来がない場合に、モジュール上端が4mまでの高さに適すると説明されています。この説明書は後述のDIBtの発表より前のもので、PromptQuorumは金具をテストしておらず、メーカーが説明書を改訂したかも確認してい
+- 2023年10月、ドイツ建築技術研究所（DIBt）は、プラグイン式ソーラー機器のモジュールは建物に恒久的に組み込まれないため建築製品ではない一方、それを支える建物部分は、風荷重を受けるなどの点で適している必要があると発表しました。転落防止など建物に対する機能を持つモジュールは建築製品に当たります（[DIBt、2023年10月27日](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten-fuer-p
+- VDIVに寄稿する構造技術者によると、手すりに付けるバルコニーソーラーで決め手になるのは、重量ではなく追加の風荷重です。
+- 開いた手すりに付けたモジュールは帆のように風を受けるおそれがあるため、掛ける前に手すり・金具・固定点を確認する必要があります。
+- **壁面取り付けは穴あけを伴うため、壁・アンカー・許可を先に確認します。** Technaxxの説明書（2023年4月）は、外壁への取り付けは壁ごとに条件が異なるため構造技術者に相談するよう述べ、金具（最大8.6kgと記載）とモジュールの重さを支える必要があるとしています。アンカーメーカーのfischerは、2026年2月19日付のプレスリリース（2026年12月23日に読み取り）で、固定具は下地（コンクリート、ソリッドれんが、穴あきれんが、気泡コンクリート、耐力のある木材など）、システムメーカーの指定、重量とサイズ、設置場所、風荷重と積雪荷重に応じて選ぶこと、屋外のネジや鋼部品はステンレス製
+- ドイツでは、消費者センターのFAQ（2026年11月30日付、2026年12月23日に読み取り）が、賃借人はプラグインソーラーについて賃貸人の同意が、区分所有者は他の区分所有者の同意が必要だとし、拒否できるのは設置が受け入れ難い場合に限られ、理由のない拒否や見た目だけを理由とする拒否は認められないと説明しています。法律の条文も要点は同じです。[民法第554条](https://www.gesetze-im-internet.de/bgb/__554.html)は、プラグインソーラー機器による発電のための建築的変更の許可を賃借人が求められるとし、賃借人の利益を考慮しても賃貸人に受け入れ難い場合は
+- 米国では、ニュージャージー州知事の2026年9月1日付プレスリリースが、Garden State Balcony Solar Act（S2368/A4836）により、家主や分譲住宅の管理組合などが、1,200W以下の要件を満たすプラグイン機器を一律に禁止することはできなくなると述べています。PromptQuorumは成立した法律の本文を州議会のサイトで開けず（応答なし）、他の州の法律も読んでいません。お住まいの州と賃貸契約を確認してください。他の国でも管理規約が関わります。日本の国土交通省のマンション標準管理規約（令和7年改正、単棟型、2026年12月23日に読み取り）は、バルコニーの所定の場
+- これは一般的な情報であり、法律・電気の助言ではありません。適用される規則は、賃貸人、管理組合、電力会社、または専門家に確認してください。
+- **重り式は穴あけを避けられますが、説明書の重りの数値は特定の製品と設置場所の前提に基づくものです。** Technaxxの説明書（2023年4月）は、アスファルト防水の陸屋根やテラスに置く自立式スタンドについて、9kgのコンクリート板を、風区分1では前5枚・後6枚、風区分2では前5枚・後7枚載せるとしています。説明書によると、計算は地表面粗度区分IV（市街地）を前提としており、高さや地形が異なれば変わりうること、屋根の構造は顧客が確認する必要があること、アスファルト防水層ではネジは防水を損なうおそれがあるため勧められないこと、設置場所の適合性についてメーカーは責任を負わないことが記されていま
+- Xiamen Ksengの「Universal Easy Solar Bracket Lite V2.0」の説明書（販売店123elecが掲載、2026年12月23日に読み取り）は、重りとしてれんがなどの重い物を使うこと、重量は風荷重に合わせること、風の弱い地域にのみ適すること、風の強い地域ではアンカーボルトを使うことを述べています。
+- **地面や庭に置く場合は、荷重を受ける手すりがないため下地が重要です。PromptQuorumが読み取った説明書は重りまたはアンカーによる固定を挙げており、どちらも製品と設置場所によります。** Technaxxの説明書は、モジュールを地面の高さまたは陸屋根の中央に置くよう述べ、地面の傾斜は最大5°としています。Universal取付金具の説明書は、地面への固定にアンカーボルトを使うか、風の弱い地域に限って重りを使うとしています。fischerのプレスリリース（2026年2月19日）は、地面用アンカーは下地、システムの重量とサイズ、風荷重と積雪荷重に合わせるべきだとしています。風の当たる庭やテ
+- **傾斜は発電量と風荷重の両方を変えます。** Technaxxの説明書は、取り付け角度（金具では30°、35°、40°）、向き、地理的な場所が発電量に影響するとし、Universal取付金具は角度調整用の可動脚を備えています。VDIVの記事によると、垂直に付けたモジュールは風を受ける面積を減らし、約20〜35度に傾けると、とくに開いた手すりや角・端の位置で、面積とてこの腕が増えます。お住まいの場所の最適な角度については、欧州委員会の[PVGISツール](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-i
+- **PromptQuorumが読み取った資料は、重量よりも風荷重を先に挙げています。** VDIVの記事は、約3平方メートルのモジュール面積が、風区分と建物の高さによって約3〜5kNの風の力を生みうると見積もり、これを約300〜500kgの圧力または吸引力に相当するとして、計算にはDIN EN 1991-1-4/NAを参照しています。上階の開いたバルコニーはとくに注意が必要で、閉じたバルコニーはたいてい問題が少ないとしています。
+- 消費者センターのエネルギー相談は、2026年1月29日のプレスリリース（[PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)、2026年12月23日に読み取り）で、2025年12月1日から蓄電なしの機器に適用される製品規格DIN VDE V 0126-95により、メーカーは付属の取付システムが適する範囲を示す必要があり、取付システムは設置場所で想定される負荷に対応していなければならないと説明していま
+- 等級は製品ごとに大きく異なります。Technaxxの説明書は、金具は風区分2・積雪区分2（最大25m/s、158kg/m²）で静的に試験され、それより高い荷重は試験しておらず、製品や取り付け場所を損なうおそれがあるとしています。ソウル市の2020年1月14日最終更新のページは、補助対象のバルコニー機器の供給業者に、50m/sを基準とする風圧試験報告書の提出が求められ、固定具はすべてステンレス製でなければならなかったと説明しています。PromptQuorumはこれらの要件が現在も有効か確認できませんでした。米国では、UL Solutionsが2026年1月8日に、プラグイン式ソーラー機器の評価概
+- 設置後について、Universal説明書は購入者に1年以内の間隔での定期点検と保守を求め、Technaxx説明書はネジが緩むとモジュールが落下してバルコニーの下に危険な状況を生むおそれがあるとして、トルクレンチの使用を求めています。メーカーのpriwattは、2026年7月27日更新のガイドで、組み立て後とその後も定期的にネジとクランプが締まっているか確認するよう勧めています。
+- 消費者センターによると、ドイツの製品規格DIN VDE V 0126-95では、取付システムが設置場所で想定される負荷に対応していなければなりません。
+- 取扱説明書が設計対象の風区分・積雪区分を示している金具を選び、お住まいの住所と階数と照らし合わせてください。
+- 外れたモジュールは、下にいる人を傷つけたり物を壊したりするおそれがあります。Technaxx説明書は、ネジが緩むとモジュールが落下し、バルコニーの下に危険な状況を生むおそれがあると警告しています。説明書の風荷重・積雪荷重の上限は目標ではなく限界として扱ってください。一般的な情報であり、工学的な助言ではありません。
+- 小型のソーラーパネルをバルコニーの手すりや壁に安全に取り付けるには？
+- PromptQuorumが2026年12月23日に読み取った資料によると、まず手すりや壁を確認し、金具メーカーの説明書に従います。風と積雪の上限、上下2か所での固定、ネジ用のトルクレンチ、壁の材質に合ったアンカーが挙げられています。事前に賃貸人や所有者の同意を得てください。工学的な助言ではありません。
+- PromptQuorumが2026年12月23日に読み取った資料に、速さで方法を順位づけしたものはありません。fischerのプレスリリース（2026年2月19日）は、多くのシステムは手すりへの金具で固定でき、壁や地面への設置には穴あけ・アンカー・ネジ締めが必要だと述べています。
+- 方法によります。fischerによると手すり用金具は穴あけ不要で、壁と地面への設置は穴あけが必要です。TechnaxxとUniversalの説明書は、陸屋根や地面での穴あけ不要の重り式を説明しています。
+- PromptQuorumが読み取った説明書は、地面用・陸屋根用スタンドで角度を調整できると述べています。Technaxx金具は30°・35°・40°、Universal金具は可動脚です。VDIVの記事によると、傾斜を強くすると風を受ける面積も増えます。PVGISツールで住所に合う最適傾斜角を計算できます。
+- 説明書によればできます。Technaxxの説明書は手すり・陸屋根またはテラス・壁面への取り付けを、Universalの説明書は手すり・壁・地面への固定を挙げています。
+- 金具が十分な風荷重に対応しているかどうやって分かりますか？
+- 説明書に書かれたメーカー指定の風区分・積雪区分（Technaxx説明書の風区分2など）を確認し、設置場所と階数と照らし合わせてください。消費者センターによると、DIN VDE V 0126-95によりメーカーは取付システムが適する範囲を示す必要があります。上階の開いた手すりについては、VDIVが構造評価を勧めています。
+- PromptQuorumが読み取った説明書は両者を比較していません。Universal説明書は、重り式は風の弱い地域にのみ適するとし、風の強い地域ではアンカーボルトを勧めています。Technaxx説明書は、板の枚数を風区分1と2についてのみ示しています。
+- 壁や手すりが自分のものでない場合は、必要なことが多いです。消費者センターによると、賃借人は賃貸人の同意が、区分所有者は他の区分所有者の同意が必要です。穴あけ前に許可を確認し、賃貸契約や管理規約を見てください。
+- 間接的に変わります。Technaxx説明書は、取り付け角度・向き・地理的な場所が発電量に影響するとしています。目安はサイズ・発電量・回収期間のページをご覧ください。
+- ドイツでは、民法第554条が、賃貸人に受け入れ難い場合を除き賃借人に許可を求める権利を認め、消費者センターは理由のない拒否や見た目だけを理由とする拒否は認められないとしています。ニュージャージー州では、知事の2026年9月1日付プレスリリースが、新法により家主が要件を満たす機器を一律に禁止できなくなると述べています。他の地域では、賃貸契約と各州・地域の法律によります。
+- 軽いプラスチック製モジュールを高いバルコニーに使えますか？
+- 消費者センターは、ガラス入りの標準モジュールより小さく軽いプラスチック製モジュールが高いバルコニーに適するとしつつ、標準モジュールの使用も確認するよう勧めています。金具の風荷重等級と手すりの耐荷重は引き続き関係するため、両方のメーカーに確認してください。
+- ADACは2026年3月24日のガイドで、他人の物への損害は個人賠償責任保険の対象となり、落下したモジュールによる損害は通常、追加料金なしで含められると説明しています。新しい機器は賠償責任保険と家財保険の保険会社に知らせるよう勧めています。ご自身の保険証券の文言を確認してください。
+- Universal説明書は1年以内の間隔での定期点検を挙げ、priwattは組み立て後とその後も定期的な確認を勧めています。Technaxx説明書は取り付け時にトルクレンチの使用を求めています。
+- [バルコニーソーラーの設置方法](/ja/balcony-solar/how-to-install-balcony-solar) — 取り付け以外の設置手順
+- [ドイツのバルコニー発電のルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — ドイツでの届出・コンセント・同意
+- [バルコニーソーラーのサイズ・発電量・回収期間](/ja/balcony-solar/balcony-solar-sizing-yield-payback) — 傾斜と向きが発電量に与える影響
+- [バルコニーと屋根のソーラー比較](/ja/balcony-solar/balcony-vs-rooftop-solar) — 屋根設置が合う場合
+- [バルコニーソーラーとは](/ja/balcony-solar/what-is-balcony-solar) — 基本の解説
+- [韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 韓国の集合住宅における手すり金具と管理側の同意
+- [米国の州別バルコニーソーラー法](/ja/balcony-solar/balcony-solar-legal-us-states) — 州法と家主向けの規則
+- 手すり・壁・地面・陸屋根のどれに付ける？構造技術者、消費者団体、金具の説明書が風荷重・固定・同意について述べていること（2026年12月23日に読み取り）。
+- 設置場所に合う取り付け方法を選びたいバルコニーソーラーの購入検討者
+- 手すり・壁・地面・陸屋根のどれかによって、候補の方法が決まります。
+- 手すり・壁・屋根が荷重に耐えるか確認し、メーカーの風荷重・積雪荷重の上限を設置場所と照らし合わせます。
+- 手すりや外壁に固定する前に賃貸人または管理組合に同意を求め、回答は書面でもらいます。
+- メーカー指定の固定具と締め付けトルクを使い、その後は定期的に固定状態を確認します。
+- 阳台光伏怎么安装：栏杆、墙面、地面、平屋顶四种方式对比
+- 阳台光伏不只装在栏杆上，墙面、地面和平屋顶也都有人使用，每种安装面给建筑带来的负荷不同。PromptQuorum 于 2026 年 12 月 23 日读取了一位结构工程师的文章、一家消费者机构和一家建筑技术机构的页面、一份标准相关通告以及两份支架安装说明书，整理出每种安装面需要检查的内容。PromptQuorum 没有测试任何支架。本文为一般信息，不构成工程、电气或法律建议。
+- 栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（读取于 2026 年 12 月 23 日）。
+- **根据 PromptQuorum 于 2026 年 12 月 23 日读取的资料，安装方式由安装面决定，栏杆、墙面和屋顶支架承受的主要力是风荷载而不是重量。** 请遵循支架制造商的说明书，没有把握时咨询结构工程师。非工程建议。
+- PromptQuorum 于 2026 年 12 月 23 日读取的资料描述了四种安装方式：栏杆上的夹具或挂钩、需要打孔的墙面支架、自立式地面或庭院支架，以及压重式平屋顶支架。为德国物业管理协会 VDIV 撰稿的结构工程师（2026 年 4 月 14 日）指出，栏杆安装的关键是风荷载而不是重量。各说明书给出了每种产品的风荷载和雪荷载上限；请与您所在位置对照，并在安装到共用栏杆或外墙之前征得同意。
+- 栏杆：VDIV 称栏杆是承受荷载的防坠部件，并提醒组件会增加风荷载
+- 墙面：Technaxx 说明书（2023 年 4 月）建议咨询结构工程师，因为每面墙的情况不同
+- 平屋顶或露台：同一份说明书仅为风区 1 和 2 给出压重板数量
+- 地面：Universal 支架说明书建议多风地区用膨胀螺栓而不是压重
+- 风荷载和雪荷载上限因产品而异：购买前请将说明书与您的位置对照
+- PromptQuorum 于 2026 年 12 月 23 日读取了描述四种安装方式的资料：栏杆、墙面、地面或庭院支架，以及压重式平屋顶支架。哪种合适取决于安装面及其结构。
+- 为 VDIV 撰稿的结构工程师（2026 年 4 月 14 日）称阳台栏杆是承受荷载的防坠部件，并指出起决定作用的不是组件与支架约 25 公斤的重量，而是风。
+- 据德国建筑技术研究所（DIBt，2023 年 10 月 27 日），插电式光伏设备的组件不属于建筑产品，但承载它们的建筑部件必须适用，例如能承受风荷载。
+- 消费者中心能源咨询（2026 年 1 月 29 日）说明，按产品标准 DIN VDE V 0126-95，制造商必须说明所附安装系统适用的范围，且安装系统须针对安装地点预期的荷载来设计。
+- 说明书对每种产品设有上限：Technaxx TX-230 支架据称按风区 2 和雪区 2 做过静力测试，Universal 支架说明书则把压重式限于风小的地区。
+- 在德国，据消费者中心，在住宅之外固定设备需要出租人或其他业主的同意；民法典第 554 条和住宅所有权法第 20 条在一定范围内赋予租户和业主这项请求权。其他地方则取决于租赁合同、物业规约和当地法律。
+- 安装之后要检查：Universal 说明书要求间隔不超过一年定期检查，Technaxx 说明书警告螺栓松动可能导致组件坠落。
+- **安装在栏杆上时，先检查栏杆，再看支架：为德国物业管理协会 VDIV 撰稿的结构工程师称阳台栏杆是承受荷载的防坠部件，并指出组件可能把开放的栏杆或格栅变成挡风的封闭面。** 据该文（[VDIV，2026 年 4 月 14 日](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte)，结构工程师 Volker Link，读取于 2026 年 12 月 23 日），组件加支架约重 25 公斤，住宅阳台一般按约 4 kN/m² 设计，所以增加的重量通常不是限制因素。他对住宅栏杆按水平线荷载 0.5 kN/m 考虑，
+- Technaxx TX-227/TX-230 阳台光伏支架的说明书（2023 年 4 月版，读取于 2026 年 12 月 23 日）要求先确认栏杆、屋顶、墙面或地面能否承受额外荷载，在阳台的上部和下部都固定支架以抵御大风，由至少两人抬起组件，并用扭矩扳手把 M8 螺栓拧到 11 ± 1 N·m。其栏杆支架被描述为适用于组件上缘不超过 4 米的高度，前提是下方无公共通行。该说明书早于下文的 DIBt 通告，PromptQuorum 没有测试该支架，也没有核实制造商是否修订过说明书：请遵循您所购支架的说明书。
+- 2023 年 10 月，德国建筑技术研究所（DIBt）表示，插电式光伏设备的组件因未永久嵌入建筑而不属于建筑产品，而承载它们的建筑部件必须适用，例如能承受风荷载；对建筑具有功能的组件，例如用作防坠，则属于建筑产品（[DIBt，2023 年 10 月 27 日](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten-fuer-photovoltaik-module-pv-module)，读取于 202
+- 据为 VDIV 撰稿的结构工程师，装在栏杆上的阳台光伏，关键在于额外的风荷载，而不是重量。
+- 开放栏杆上的组件可能像帆一样受风，所以挂上之前必须检查栏杆、支架和固定点。
+- **墙面安装意味着打孔，所以要先确认墙体、锚栓和许可。** Technaxx 说明书（2023 年 4 月）说，安装在外墙上应咨询结构工程师，因为每面墙的情况不同，墙面要能承受支架（标称最重 8.6 公斤）加组件的重量。锚栓制造商 fischer 在 2026 年 2 月 19 日的新闻稿（读取于 2026 年 12 月 23 日）中说，紧固件应根据基材（混凝土、实心砖、多孔砖、加气混凝土、承重木材等）、系统制造商的规定、重量和尺寸、安装位置以及风荷载和雪荷载来选择，户外的螺栓和钢件应为不锈钢。PromptQuorum 没有测试这些产品。
+- 在德国，消费者中心的常见问题页（2026 年 11 月 30 日，读取于 2026 年 12 月 23 日）说明，租户安装插电式光伏需要出租人同意，业主社区则需要其他业主同意，只有安装令人无法承受时才可拒绝，没有理由或仅出于外观理由的拒绝不再被允许。法律条文大意相同：[民法典第 554 条](https://www.gesetze-im-internet.de/bgb/__554.html)允许租户请求为插电式光伏设备发电而作的建筑改动，除非即使考虑租户的利益也无法要求出租人容忍；[住宅所有权法第 20 条](https://www.gesetze-im-internet.de/woeigg/
+- 在美国，新泽西州州长 2026 年 9 月 1 日的新闻稿称，Garden State Balcony Solar Act（S2368/A4836）使房东、业主协会等不能一概禁止功率不超过 1,200 W 的合规插电式设备。PromptQuorum 无法在州议会网站打开已通过的法案文本（无响应），也没有读取其他州的法律：请核对您所在的州和租赁合同。其他地方的物业规约也有影响：日本国土交通省的公寓标准管理规约（令和 7 年修订版，单栋型，读取于 2026 年 12 月 23 日）把在阳台指定位置之外固定物品列为须经理事会批准的工程，检查要点包括是否妨碍避难、是否影响防水层或排水、是否向结构体打入
+- 这是一般信息，不构成法律或电气建议。请向房东、业主社区、电网运营商或专业人士确认适用于您的规定。
+- **压重安装可以避免打孔，但说明书中的压重数据只对应特定产品和特定的安装地点假设。** Technaxx 说明书（2023 年 4 月）对沥青平屋顶或露台上的自立支架，要求用每块 9 公斤的混凝土板压重：风区 1 前 5 块、后 6 块，风区 2 前 5 块、后 7 块。说明书称计算以地面粗糙度类别 IV（城市区域）为前提，其他高度或地形可能不同，屋顶结构须由客户自行核实，沥青屋面不建议用螺钉以免损坏防水层，且制造商对安装地点的适用性不承担责任。PromptQuorum 没有测试该产品。
+- Xiamen Kseng 的「Universal Easy Solar Bracket Lite V2.0」说明书（由经销商 123elec 提供，读取于 2026 年 12 月 23 日）说，可用砖块或其他重物压重，重量应与风荷载匹配，仅适用于风荷载小的地区，多风地区则建议改用膨胀螺栓。
+- **地面或庭院安装没有栏杆来承重，所以要看地基：PromptQuorum 读取的说明书提到压重或锚固，两者都取决于产品和安装地点。** Technaxx 说明书说，组件应放在地面高度或平屋顶中央，并给出地面最大坡度 5°。Universal 支架说明书允许用膨胀螺栓固定在地面，或仅在风小的地区用压重。fischer 新闻稿（2026 年 2 月 19 日）说，地面锚栓应与基材、系统的重量和尺寸以及风荷载和雪荷载相匹配。对于风口位置的庭院或露台，选择压重前请先问支架制造商它按哪个风区设计。
+- **倾斜会同时改变发电量和风荷载。** Technaxx 说明书说，安装角度（其支架为 30°、35° 或 40°）、朝向和地理位置会影响发电量，Universal 支架则带有用于调节角度的可调支腿。据 VDIV 文章，垂直安装的组件减少受风面积，而倾斜到约 20 至 35 度会增加面积和力臂，在开放栏杆和角部、边缘位置尤其如此。要找您所在地址的最佳角度，欧盟委员会的 [PVGIS 工具](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/getting-s
+- **PromptQuorum 读取的资料把风荷载放在重量之前。** VDIV 文章估算，约三平方米的组件面积，视风区和建筑高度，可能产生约 3 至 5 kN 的风力，他将其折合为约 300 至 500 公斤的压力或吸力，计算参照 DIN EN 1991-1-4/NA。他称高层的开放阳台尤其需要注意，封闭阳台通常问题不大。
+- 消费者中心能源咨询在 2026 年 1 月 29 日的新闻稿（[PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf)，读取于 2026 年 12 月 23 日）中说明，按自 2025 年 12 月 1 日起适用于无储能设备的产品标准 DIN VDE V 0126-95，制造商必须说明所附安装系统适用的范围，安装系统须针对安装地点预期的荷载来设计。该机构还称设备必须牢固安装，并充分防止坠落以及风荷载和雪
+- 各产品的等级差别很大。Technaxx 说明书称其支架按风区 2 和雪区 2（最大 25 m/s 和 158 kg/m²）做过静力测试，更高的荷载未经测试，可能损坏产品或安装位置。首尔市政府一个最后修改于 2020 年 1 月 14 日的页面说明，受补贴的阳台设备供应商须提交以 50 m/s 为基准的风压试验报告，且所有紧固件须为不锈钢；PromptQuorum 无法核实这些要求目前是否仍然有效。在美国，UL Solutions 于 2026 年 1 月 8 日宣布了基于 UL 3700 的认证项目，UL 3700 是插电式光伏设备的评估大纲；该公告没有提及安装要求，PromptQuorum 
+- 安装之后，Universal 说明书要求购买者间隔不超过一年进行定期检查和维护，Technaxx 说明书要求使用扭矩扳手，因为松动的螺栓可能使组件坠落，在阳台下方造成危险。制造商 priwatt 在 2026 年 7 月 27 日更新的指南中建议，组装后以及之后定期检查所有螺栓和夹具是否牢固。
+- 据消费者中心，按德国产品标准 DIN VDE V 0126-95，安装系统须针对安装地点预期的荷载来设计。
+- 请选择说明书写明了设计所依据的风区和雪区的支架，并与您的地址和楼层对照。
+- 脱落的组件可能伤人或损坏下方的物品：Technaxx 说明书警告，螺栓松动可能使组件坠落，在阳台下方造成危险。请把说明书中的风荷载和雪荷载上限视为极限，而不是目标值。一般信息，非工程建议。
+- 根据 PromptQuorum 于 2026 年 12 月 23 日读取的资料，先检查栏杆或墙面，再遵循支架制造商的说明书：其风荷载和雪荷载上限、上下两处固定、用扭矩扳手拧紧螺栓，以及与墙体材料匹配的锚栓。请先征得房东或业主同意。非工程建议。
+- PromptQuorum 于 2026 年 12 月 23 日读取的资料中，没有按速度给各方式排序的。fischer 新闻稿（2026 年 2 月 19 日）说，许多系统可以用栏杆支架固定，而墙面或地面安装需要打孔、装锚栓和拧螺钉。
+- 不是所有方式都要。据 fischer，栏杆支架不需要打孔，墙面和地面安装需要；Technaxx 和 Universal 的说明书描述了平屋顶和地面上无需打孔的压重安装。
+- PromptQuorum 读取的说明书描述地面和平屋顶支架的角度可调：Technaxx 支架有 30°、35°、40°，Universal 支架有可调支腿。据 VDIV 文章，倾斜越大迎风面积也越大。PVGIS 工具可以计算您所在地址的最佳倾角。
+- 据说明书可以：Technaxx 说明书列出栏杆、平屋顶或露台、墙面安装，Universal 说明书列出栏杆、墙面和地面固定。
+- 查看说明书中制造商给出的风区和雪区，例如 Technaxx 说明书中的风区 2，并与您的位置和楼层对照。据消费者中心，按 DIN VDE V 0126-95，制造商必须说明其安装系统适用的范围。对于高层的开放栏杆，VDIV 建议做结构评估。
+- PromptQuorum 读取的说明书没有比较两者。Universal 说明书称压重式仅适用于风荷载小的地区，并建议多风地区用膨胀螺栓；Technaxx 说明书只为风区 1 和 2 给出板的数量。
+- 如果墙面或栏杆不归您所有，通常需要：据消费者中心，租户需要出租人同意，业主需要其他业主同意。打孔之前请先确认许可，并查看租赁合同或物业规约。
+- 会间接影响：Technaxx 说明书说，安装角度、朝向和地理位置会影响发电量。估算见容量、发电量与回本页面。
+- 在德国，民法典第 554 条赋予租户请求许可的权利，除非无法要求出租人容忍，据消费者中心，没有理由或仅出于外观理由的拒绝不再被允许。在新泽西州，州长 2026 年 9 月 1 日的新闻稿称新法使房东不能一概禁止合规设备。其他地方取决于租赁合同和您所在州或地区的法律。
+- 消费者中心称，较小较轻的塑料组件适合高层阳台，但仍建议确认是否使用标准组件。支架的风荷载等级和栏杆的承载能力依然相关：请向两家制造商询问。
+- ADAC 在 2026 年 3 月 24 日的指南中说明，对他人财物的损害属于个人责任险范围，组件坠落造成的损害通常可以不加收费用地纳入。它建议把新设备告知责任险和家财险的保险公司。请核对您自己保单的措辞。
+- Universal 说明书要求间隔不超过一年定期检查，priwatt 建议组装后以及之后定期检查。Technaxx 说明书要求安装时使用扭矩扳手。
+- [如何安装阳台光伏](/zh/balcony-solar/how-to-install-balcony-solar) — 安装支架之外的安装步骤
+- [德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 德国的登记、插头与同意
+- [阳台光伏容量、发电量与回本](/zh/balcony-solar/balcony-solar-sizing-yield-payback) — 倾角和朝向如何影响发电量
+- [阳台光伏与屋顶光伏](/zh/balcony-solar/balcony-vs-rooftop-solar) — 何时屋顶光伏更合适
+- [什么是阳台光伏](/zh/balcony-solar/what-is-balcony-solar) — 基础知识
+- [韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 韩国集合住宅中栏杆支架与物业同意
+- [美国各州阳台光伏法律](/zh/balcony-solar/balcony-solar-legal-us-states) — 州法律与房东规则
+- 栏杆、墙面、地面还是平屋顶？结构工程师、消费者机构和支架说明书对风荷载、固定与物业或房东同意的说法（读取于 2026 年 12 月 23 日）。
+- 确认栏杆、墙面或屋顶能否承重，并把制造商的风荷载和雪荷载上限与您的位置对照。
+- 在固定到栏杆或外墙之前，向房东或业主社区征求同意，并要求书面答复。
+- 使用制造商指定的紧固件和拧紧扭矩，之后定期检查固定情况。
+- Le solaire de balcon ne se fixe pas seulement à une rambarde : murs, sols et toits plats sont aussi utilisés, et chaque surface sollicite le bâtiment différemment. PromptQuorum a lu le 23 décembre 2026 l’article d’un ingénieur en structures, des pages d’une association de consommateurs et d’un insti
+- Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026).
+- Acheteurs de solaire de balcon qui choisissent un mode de fixation adapté à leur surface
+- support panneau solaire rambarde
+- fixation murale panneau solaire balcon
+- inclinaison panneau solaire balcon
+- charge de vent solaire balcon
+- installer panneau solaire balcon
+- **D’après les sources lues par PromptQuorum le 23 décembre 2026, la surface détermine la fixation et le vent, plus que le poids, est la force principale sur rambardes, murs et toits.** Suivez la notice ; en cas de doute, consultez un ingénieur. Pas un conseil technique.
+- Quels modes de fixation existent pour le solaire de balcon ?
+- Les sources lues par PromptQuorum le 23 décembre 2026 décrivent quatre modes de fixation : des pinces ou crochets sur la rambarde, des supports muraux avec perçage, des supports autoportants au sol ou au jardin, et des supports lestés pour toit plat. Selon un ingénieur en structures qui écrit pour l
+- Rambarde : le VDIV décrit la rambarde comme un garde-corps porteur et signale la charge de vent ajoutée par les modules
+- Mur : la notice Technaxx (avril 2023) conseille de consulter un ingénieur en structures, car chaque mur est différent
+- Toit plat ou terrasse : la même notice ne donne le nombre de dalles de lestage que pour les zones de vent 1 et 2
+- Sol : la notice du support Universal recommande des chevilles d’expansion plutôt que du lest dans les régions ventées
+- Les limites de vent et de neige varient selon le produit : comparez la notice à votre site avant d’acheter
+- Toit plat et fixation lestée
+- Installation au sol ou au jardin
+- Inclinaison et surface exposée au vent
+- PromptQuorum a lu le 23 décembre 2026 des sources qui décrivent quatre modes de fixation : rambarde, mur, support au sol ou au jardin et support lesté pour toit plat. Le choix dépend de la surface et de sa structure.
+- Un ingénieur en structures qui écrit pour le VDIV (14 avril 2026) décrit les rambardes de balcon comme des garde-corps porteurs et indique que ce n’est pas le poids d’environ 25 kg du module et du support qui compte, mais le vent.
+- Selon l’institut allemand des techniques de construction (DIBt, 27 octobre 2023), les modules des appareils solaires enfichables ne sont pas des produits de construction, mais les éléments du bâtiment qui les portent doivent convenir, par exemple pour supporter les charges de vent.
+- Le conseil énergie des centres de consommateurs allemands (29 janvier 2026) explique que, selon la norme produit DIN VDE V 0126-95, le fabricant doit indiquer les zones adaptées à son système de fixation, et que ce système doit être conçu pour les charges attendues sur le lieu d’installation.
+- Les notices fixent des limites par produit : le support Technaxx TX-230 aurait été testé en statique pour la zone de vent 2 et la zone de neige 2, et la notice du support Universal limite le lestage aux régions peu ventées.
+- En Allemagne, selon les centres de consommateurs, une fixation à l’extérieur du logement exige l’accord du bailleur ou des autres copropriétaires ; l’article 554 du Code civil allemand (BGB) et l’article 20 de la loi sur la copropriété (WEG) donnent aux locataires et aux copropriétaires un droit de 
+- Contrôlez la fixation après l’installation : la notice Universal demande des contrôles réguliers à un an d’intervalle au plus, et la notice Technaxx avertit qu’une vis desserrée peut faire tomber un module.
+- **Sur une rambarde, vérifiez d’abord la rambarde, puis le support : un ingénieur en structures qui écrit pour l’association allemande des gestionnaires immobiliers VDIV décrit les rambardes de balcon comme des garde-corps porteurs, et un module peut transformer une rambarde ouverte, à barreaux ou à 
+- La notice du support de solaire de balcon Technaxx TX-227/TX-230 (version d’avril 2023, lue le 23 décembre 2026) demande de vérifier avant la pose que la rambarde, le toit, le mur ou le sol supporte la charge supplémentaire, de fixer le support en haut et en bas du balcon pour résister au mauvais te
+- En octobre 2023, l’institut allemand des techniques de construction (DIBt) a indiqué que les modules des appareils solaires enfichables ne sont pas des produits de construction, puisqu’ils ne sont pas intégrés durablement à l’ouvrage, tandis que les éléments du bâtiment qui les portent doivent conve
+- Selon un ingénieur en structures qui écrit pour le VDIV, pour un solaire de balcon fixé à la rambarde, c’est la charge de vent supplémentaire qui compte, plutôt que le poids.
+- Un module sur une rambarde ouverte peut se comporter comme une voile : vérifiez la rambarde, le support et les points de fixation avant de l’accrocher.
+- **La fixation murale suppose de percer : vérifiez d’abord le mur, les chevilles et l’autorisation.** La notice Technaxx (avril 2023) indique de consulter un ingénieur en structures pour une fixation en façade, car chaque mur est différent, et que le mur doit supporter le support (indiqué jusqu’à 8,6
+- En Allemagne, la FAQ du centre de consommateurs (version du 30 novembre 2026, lue le 23 décembre 2026) explique que les locataires ont besoin de l’accord du bailleur pour le solaire enfichable et les copropriétaires de celui des autres copropriétaires, qu’un refus n’est possible que si l’installatio
+- Aux États-Unis, le communiqué du gouverneur du New Jersey du 1er septembre 2026 indique que le Garden State Balcony Solar Act (S2368/A4836) empêche les bailleurs, les associations de copropriétaires et organismes similaires d’interdire de façon générale les appareils enfichables conformes jusqu’à 1 
+- Ces informations sont générales et ne constituent pas un conseil juridique ou électrique. Vérifiez les règles qui s’appliquent à vous auprès de votre bailleur, de votre copropriété, de votre gestionnaire de réseau ou d’un professionnel.
+- Toit plat et fixation lestée
+- **Le lestage évite de percer, mais les valeurs de lest des notices correspondent à un produit et à des hypothèses précises sur le site.** La notice Technaxx (avril 2023) décrit, pour un support autoportant sur un toit plat bitumé ou une terrasse, un lestage avec des dalles de béton de 9 kg : 5 à l’a
+- La notice du « Universal Easy Solar Bracket Lite V2.0 » de Xiamen Kseng (hébergée par le revendeur 123elec, lue le 23 décembre 2026) cite des briques ou d’autres objets lourds comme lest, indique que le poids doit correspondre à la charge de vent, que le procédé ne convient qu’aux régions peu ventée
+- Installation au sol ou au jardin
+- **Au sol ou au jardin, aucune rambarde ne porte la charge, donc le support compte : les notices lues par PromptQuorum mentionnent du lest ou un ancrage, et les deux dépendent du produit et du site.** La notice Technaxx indique de placer le module au niveau du sol ou au centre d’un toit plat et donne
+- Inclinaison et surface exposée au vent
+- **L’inclinaison modifie à la fois la production et la charge de vent.** La notice Technaxx indique que l’angle de montage (30°, 35° ou 40° sur ses supports), l’orientation et la situation géographique influencent la production, et le support Universal a un pied réglable pour l’angle. Selon l’article
+- **Les sources lues par PromptQuorum placent la charge de vent avant le poids.** L’article du VDIV estime qu’environ trois mètres carrés de modules peuvent produire des forces de vent d’environ 3 à 5 kN selon la zone de vent et la hauteur du bâtiment, ce qu’il met en équivalence avec environ 300 à 50
+- Le conseil énergie des centres de consommateurs explique dans un communiqué du 29 janvier 2026 ([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), lu le 23 décembre 2026) que, selon la norme produit DIN VDE V 0126-95, applic
+- Les niveaux varient beaucoup d’un produit à l’autre. La notice Technaxx indique que le support a été testé en statique pour la zone de vent 2 et la zone de neige 2 (25 m/s et 158 kg/m² au maximum), que des charges supérieures n’ont pas été testées et peuvent endommager le produit ou le lieu de monta
+- Après l’installation, la notice Universal demande aux acheteurs des contrôles et un entretien réguliers à un an d’intervalle au plus, et la notice Technaxx demande une clé dynamométrique, car une vis desserrée peut faire tomber le module et créer une situation dangereuse sous le balcon. Le fabricant
+- Selon le centre de consommateurs, la norme produit allemande DIN VDE V 0126-95 exige que le système de fixation soit conçu pour les charges attendues sur le lieu d’installation.
+- Choisissez un support dont la notice indique les zones de vent et de neige pour lesquelles il est conçu, et comparez-les à votre adresse et à votre étage.
+- Un module qui se détache peut blesser des personnes ou endommager des biens en dessous : la notice Technaxx avertit qu’une vis desserrée peut faire tomber le module et créer une situation dangereuse sous le balcon. Considérez les limites de vent et de neige d’une notice comme des plafonds, pas comme
+- Comment fixer en sécurité un petit panneau solaire sur la rambarde ou le mur d’un balcon ?
+- D’après les sources lues par PromptQuorum le 23 décembre 2026, vérifiez d’abord la rambarde ou le mur, puis suivez la notice du fabricant du support : ses limites de vent et de neige, la fixation en haut et en bas, une clé dynamométrique pour les vis et des chevilles adaptées au matériau du mur. Dem
+- Quel mode de fixation est le plus rapide à installer ?
+- Aucune des sources lues par PromptQuorum le 23 décembre 2026 ne classe les modes de fixation par rapidité. Le communiqué de fischer (19 février 2026) indique que de nombreux systèmes se fixent avec des supports sur la rambarde, tandis qu’une fixation au mur ou au sol demande de percer, de cheviller 
+- Faut-il percer pour fixer un solaire de balcon ?
+- Pas pour tous les modes. Selon fischer, les supports de rambarde ne demandent pas de perçage, contrairement aux fixations au mur et au sol ; les notices Technaxx et Universal décrivent un lestage sans perçage pour les toits plats et le sol.
+- Quel mode de fixation permet le meilleur angle d’inclinaison ?
+- Les notices lues par PromptQuorum décrivent des angles réglables pour les supports au sol et de toit plat : les supports Technaxx offrent 30°, 35° et 40°, le support Universal a un pied réglable. Selon l’article du VDIV, plus d’inclinaison augmente aussi la surface exposée au vent. L’outil PVGIS peu
+- Peut-on fixer un solaire de balcon sans balcon ?
+- Oui, d’après les notices : la notice Technaxx cite la fixation sur rambarde, sur toit plat ou terrasse et au mur ; la notice Universal cite la rambarde, le mur et le sol.
+- Comment savoir si mon support résiste à une charge de vent suffisante ?
+- Lisez dans la notice les zones de vent et de neige indiquées par le fabricant, par exemple la zone de vent 2 dans la notice Technaxx, et comparez-les à votre site et à votre étage. Selon le centre de consommateurs, la norme DIN VDE V 0126-95 oblige le fabricant à indiquer les zones adaptées à ses sy
+- Le lestage est-il aussi sûr qu’une fixation percée ?
+- Les notices lues par PromptQuorum ne comparent pas les deux. La notice Universal indique que le lestage ne convient qu’aux régions à faible charge de vent et recommande des chevilles d’expansion dans les régions ventées ; la notice Technaxx ne donne le nombre de dalles que pour les zones de vent 1 e
+- Faut-il l’accord du bailleur ou de la copropriété pour une fixation murale ?
+- Souvent, si le mur ou la rambarde ne vous appartient pas : selon le centre de consommateurs, les locataires ont besoin de l’accord du bailleur et les copropriétaires de celui des autres copropriétaires. Demandez l’autorisation avant de percer et consultez votre bail ou le règlement d’immeuble.
+- Le mode de fixation change-t-il la production du module ?
+- Indirectement : la notice Technaxx indique que l’angle de montage, l’orientation et la situation géographique influencent la production. Pour des estimations, consultez la page sur le dimensionnement, la production et l’amortissement.
+- Mon bailleur peut-il m’interdire un module sur la rambarde ?
+- En Allemagne, l’article 554 du BGB donne au locataire un droit de demander l’autorisation, sauf si on ne peut l’exiger du bailleur, et selon le centre de consommateurs, un refus sans motif ou pour de seules raisons d’esthétique n’est plus admis. Dans le New Jersey, le communiqué du gouverneur du 1er
+- Peut-on utiliser des modules légers en plastique sur un balcon élevé ?
+- Le centre de consommateurs indique que les modules en plastique, plus petits et plus légers que les modules standard avec verre, conviennent à un balcon élevé, tout en recommandant toujours d’envisager des modules standard. La classe de charge de vent du support et la résistance de la rambarde reste
+- Qui paie si un module tombe ?
+- L’ADAC explique dans un guide du 24 mars 2026 que les dommages aux biens d’autrui relèvent de l’assurance responsabilité civile privée et que les dommages causés par un module qui tombe peuvent en général y être inclus sans supplément. Il conseille de déclarer un nouvel appareil aux assureurs respon
+- À quelle fréquence faut-il contrôler la fixation ?
+- La notice Universal demande des contrôles réguliers à un an d’intervalle au plus, et priwatt conseille de contrôler après le montage puis régulièrement. La notice Technaxx demande une clé dynamométrique lors de la pose.
+- [Comment installer un solaire de balcon](/fr/balcony-solar/how-to-install-balcony-solar) — les étapes d’installation au-delà de la fixation
+- [Règles du solaire de balcon en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — déclaration, prise et accord en Allemagne
+- [Solaire de balcon : dimensionnement, production et amortissement](/fr/balcony-solar/balcony-solar-sizing-yield-payback) — comment l’inclinaison et l’orientation influencent la production
+- [Solaire de balcon ou solaire en toiture](/fr/balcony-solar/balcony-vs-rooftop-solar) — quand une installation en toiture convient mieux
+- [Qu’est-ce que le solaire de balcon ?](/fr/balcony-solar/what-is-balcony-solar) — les bases
+- [Solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — accord de la gestion pour les supports de rambarde dans les immeubles coréens
+- [Solaire de balcon dans les États américains](/fr/balcony-solar/balcony-solar-legal-us-states) — lois des États et règles pour les bailleurs
+- Rambarde, mur, sol ou toit plat ? Ce que disent un ingénieur, des consommateurs et des notices sur le vent et la fixation (lu le 23 décembre 2026).
+- Acheteurs de solaire de balcon qui choisissent un mode de fixation adapté à leur surface
+- Comment choisir le mode de fixation d’un solaire de balcon
+- Identifier la surface disponible
+- Rambarde, mur, sol ou toit plat : cela détermine les modes de fixation possibles.
+- Vérifier la structure et les limites de la notice
+- Contrôlez que la rambarde, le mur ou le toit supporte la charge et comparez les limites de vent et de neige du fabricant à votre site.
+- Demandez l’accord du bailleur ou de la copropriété avant de fixer quoi que ce soit à la rambarde ou à la façade, et obtenez la réponse par écrit.
+- Fixer selon la notice puis contrôler
+- Utilisez les fixations et les couples de serrage du fabricant, puis contrôlez la fixation à intervalles réguliers.
+- 발코니 태양광 설치 방법: 난간, 벽면, 지면, 평지붕 4가지 비교
+- 발코니 태양광은 난간뿐 아니라 벽면, 지면, 평지붕에도 설치되며, 설치면마다 건물에 걸리는 하중이 다릅니다. PromptQuorum은 2026년 12월 23일에 구조 기술자의 기사, 소비자 단체와 건축기술 기관의 페이지, 규격 관련 발표, 거치대 설명서 두 건을 읽고 설치면별로 확인할 사항을 정리했습니다. PromptQuorum은 거치대를 테스트하지 않았습니다. 일반 정보이며 공학, 전기, 법률 자문이 아닙니다.
+- 난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음).
+- 설치 장소에 맞는 설치 방식을 고르려는 발코니 태양광 구매자
+- **PromptQuorum이 2026년 12월 23일에 읽은 자료에 따르면 설치 방식은 설치면이 정하며, 난간, 벽면, 지붕 거치대에 걸리는 주된 힘은 무게가 아니라 풍하중입니다.** 거치대 제조사의 설명서를 따르고, 확신이 없으면 구조 기술자에게 문의하십시오. 공학 자문이 아닙니다.
+- 발코니 태양광에는 어떤 설치 방식이 있습니까?
+- PromptQuorum이 2026년 12월 23일에 읽은 자료는 네 가지 설치 방식을 설명합니다. 난간에 거는 클램프나 고리, 구멍을 뚫는 벽면 거치대, 독립형 지면·정원 거치대, 하중을 얹는 평지붕 거치대입니다. 독일 부동산관리자협회 VDIV에 기고하는 구조 기술자(2026년 4월 14일)에 따르면 난간 설치에서 중요한 것은 무게가 아니라 풍하중입니다. 각 설명서는 제품별 풍하중과 적설하중 한도를 제시합니다. 설치 장소와 비교해 보고, 공용 난간이나 외벽에 부착하기 전에 동의를 받으십시오.
+- 난간: VDIV는 난간을 하중을 받는 추락 방지 부재로 설명하며 모듈이 더하는 풍하중을 짚습니다
+- 벽면: Technaxx 설명서(2023년 4월)는 벽마다 조건이 다르므로 구조 기술자에게 문의하라고 권합니다
+- 평지붕·테라스: 같은 설명서는 바람 구역 1과 2에 한해 하중판 개수를 제시합니다
+- 지면: Universal 거치대 설명서는 바람이 센 지역에서는 하중 대신 확장 앵커를 권합니다
+- 풍하중·적설하중 한도는 제품마다 다릅니다. 구매 전에 설명서를 설치 장소와 비교하십시오
+- PromptQuorum은 2026년 12월 23일에 난간, 벽면, 지면·정원 거치대, 하중을 얹는 평지붕 거치대의 네 가지 설치 방식을 설명하는 자료를 읽었습니다. 어느 방식이 맞는지는 설치면과 그 구조에 따라 달라집니다.
+- VDIV에 기고하는 구조 기술자(2026년 4월 14일)는 발코니 난간을 하중을 받는 추락 방지 부재로 설명하며, 결정적인 것은 모듈과 거치대의 약 25kg이 아니라 바람이라고 말합니다.
+- 독일 건축기술연구소(DIBt, 2023년 10월 27일)에 따르면 플러그인 태양광 장치의 모듈은 건축 제품이 아니지만, 모듈을 지지하는 건물 부분은 풍하중을 견디는 등 적합해야 합니다.
+- 소비자센터 에너지 상담(2026년 1월 29일)은 제품 규격 DIN VDE V 0126-95에 따라 제조사가 부속 거치 시스템이 적합한 범위를 밝혀야 하며 시스템은 설치 장소에서 예상되는 하중에 맞게 설계되어야 한다고 설명합니다.
+- 설명서는 제품별 한도를 둡니다. Technaxx TX-230 거치대는 바람 구역 2와 적설 구역 2로 정적 시험을 했다고 하며, Universal 거치대 설명서는 하중 방식을 바람이 약한 지역으로 한정합니다.
+- 독일에서는 소비자센터에 따르면 주거 공간 밖에 고정하려면 임대인 또는 다른 소유자의 동의가 필요하며, 민법 제554조와 주택소유법 제20조가 일정한 범위에서 세입자와 소유자에게 그 청구권을 부여합니다. 다른 곳에서는 임대차 계약, 관리 규약, 현지 법률에 따릅니다.
+- 설치 후 점검: Universal 설명서는 1년 이내 간격의 정기 점검을 요구하고, Technaxx 설명서는 나사가 풀리면 모듈이 떨어질 수 있다고 경고합니다.
+- **난간에 설치할 때는 거치대보다 먼저 난간을 확인하십시오. 독일 부동산관리자협회 VDIV에 기고하는 구조 기술자는 발코니 난간을 하중을 받는 추락 방지 부재로 설명하며, 모듈이 살대나 격자가 열린 난간을 바람을 받는 닫힌 면으로 바꿀 수 있다고 말합니다.** 기사([VDIV, 2026년 4월 14일](https://vdiv.de/publikationen/magazine/detail/unterschaetzte-kraefte), 구조 기술자 Volker Link, 2026년 12월 23일 읽음)에 따르면 모듈과 거치대는 약 25kg이
+- 발코니 태양광 거치대 Technaxx TX-227/TX-230의 설명서(2023년 4월판, 2026년 12월 23일 읽음)는 설치 전에 난간, 지붕, 벽, 지면이 추가 하중을 견디는지 확인하고, 악천후를 견디도록 거치대를 발코니 위와 아래 모두에 고정하며, 모듈은 두 명 이상이 들고, M8 나사는 토크 렌치로 11 ± 1N·m로 조이라고 요구합니다. 난간 거치대는 아래에 공공 통행이 없을 때 모듈 윗단 기준 4m까지의 높이에 적합하다고 설명됩니다. 이 설명서는 아래 DIBt 발표보다 앞선 것이며, PromptQuorum은 이 거치대
+- 2023년 10월 독일 건축기술연구소(DIBt)는 플러그인 태양광 장치의 모듈이 건물에 영구적으로 설치되지 않으므로 건축 제품이 아니며, 이를 지지하는 건물 부분은 풍하중을 견디는 등 적합해야 한다고 밝혔습니다. 추락 방지처럼 건축물에 기능을 가지는 모듈은 건축 제품입니다([DIBt, 2023년 10월 27일](https://www.dibt.de/de/aktuelles/meldungen/nachricht-detail/meldung/aktualisiert-welche-bauaufsichtlichen-bestimmungen-gelten
+- VDIV에 기고하는 구조 기술자에 따르면 난간에 설치하는 발코니 태양광에서 중요한 것은 무게가 아니라 추가되는 풍하중입니다.
+- 열린 난간에 단 모듈은 돛처럼 바람을 받을 수 있으므로 걸기 전에 난간, 거치대, 고정 지점을 확인해야 합니다.
+- **벽면 설치는 구멍을 뚫는 일이므로 벽, 앵커, 허락을 먼저 확인하십시오.** Technaxx 설명서(2023년 4월)는 외벽 설치 시 벽마다 조건이 다르므로 구조 기술자에게 문의하라고 하며, 벽이 거치대(최대 8.6kg으로 표기)와 모듈을 지탱해야 한다고 말합니다. 앵커 제조사 fischer는 2026년 2월 19일 보도자료(2026년 12월 23일 읽음)에서 고정 부품이 하지(콘크리트, 속찬 벽돌, 구멍 벽돌, 기포 콘크리트, 하중을 받는 목재 등), 시스템 제조사의 사양, 무게와 크기, 설치 위치, 풍하중과 적설하중에 따라 
+- 독일에서는 소비자센터의 FAQ(2026년 11월 30일자, 2026년 12월 23일 읽음)가 세입자는 플러그인 태양광에 임대인의 동의가, 소유자 공동체는 다른 소유자의 동의가 필요하며 설치를 받아들이기 어려운 경우에만 거부할 수 있고, 이유 없는 거부나 외관만을 이유로 한 거부는 더 이상 허용되지 않는다고 설명합니다. 법 조문도 요지는 같습니다. [민법 제554조](https://www.gesetze-im-internet.de/bgb/__554.html)는 세입자가 플러그인 태양광 장치로 전기를 생산하기 위한 건축적 변경의 허락을 
+- 미국에서는 뉴저지 주지사의 2026년 9월 1일자 보도자료가 Garden State Balcony Solar Act(S2368/A4836)로 임대인과 입주자 단체 등이 1,200W 이하의 요건을 충족하는 플러그인 장치를 일괄적으로 금지할 수 없게 된다고 밝힙니다. PromptQuorum은 통과된 법안 본문을 주의회 사이트에서 열 수 없었고(응답 없음) 다른 주의 법도 읽지 않았습니다. 거주하는 주와 임대차 계약을 확인하십시오. 관리 규약은 다른 곳에서도 중요합니다. 일본 국토교통성의 맨션 표준관리규약(2025년 개정, 단동형, 20
+- 한국 아파트의 관리 측 동의에 대해서는 [한국 발코니 태양광 글](/ko/balcony-solar/balcony-solar-south-korea)을 참고하십시오. 서울시의 2020년 시험 성적서·스테인리스 요건은 아래 바람과 안전 섹션에 있습니다.
+- 일반 정보이며 법률이나 전기 자문이 아닙니다. 적용되는 규칙은 임대인, 입주자 대표회의, 전력망 사업자 또는 전문가에게 확인하십시오.
+- **하중 설치는 구멍 뚫기를 피하게 해 주지만, 설명서의 하중 수치는 특정 제품과 설치 장소에 대한 가정에 따른 값입니다.** Technaxx 설명서(2023년 4월)는 아스팔트 방수 평지붕이나 테라스에 놓는 독립형 거치대에 9kg짜리 콘크리트판을 얹는 방식을 설명하며, 바람 구역 1은 앞 5장 뒤 6장, 바람 구역 2는 앞 5장 뒤 7장입니다. 설명서에 따르면 계산은 지표면 조도 구분 IV(도시 지역)를 전제로 하며 다른 높이나 지형에서는 달라질 수 있고, 지붕 구조는 고객이 확인해야 하며, 아스팔트 지붕에는 방수층을 해칠 수 있
+- Xiamen Kseng의 「Universal Easy Solar Bracket Lite V2.0」 설명서(판매업체 123elec이 게시, 2026년 12월 23일 읽음)는 벽돌 등 무거운 물건을 하중으로 쓰고, 무게는 풍하중에 맞추어야 하며, 풍하중이 낮은 지역에만 적합하고, 바람이 센 지역에서는 확장 앵커를 쓰라고 합니다.
+- **지면이나 정원에 놓을 때는 하중을 받쳐 주는 난간이 없으므로 바닥이 중요합니다. PromptQuorum이 읽은 설명서는 하중 또는 앵커 고정을 제시하며 둘 다 제품과 설치 장소에 따라 달라집니다.** Technaxx 설명서는 모듈을 지면 높이나 평지붕 중앙에 두라고 하며 지면 경사는 최대 5°로 제시합니다. Universal 거치대 설명서는 확장 앵커로 지면에 고정하거나 바람이 약한 지역에 한해 하중을 쓰는 것을 허용합니다. fischer 보도자료(2026년 2월 19일)는 지면 앵커가 하지, 시스템의 무게와 크기, 풍하중과 적
+- **경사는 발전량과 풍하중을 동시에 바꿉니다.** Technaxx 설명서는 설치 각도(거치대에서 30°, 35°, 40°), 방향, 지리적 위치가 발전량에 영향을 준다고 하며, Universal 거치대에는 각도 조절용 가변 다리가 있습니다. VDIV 기사에 따르면 수직으로 단 모듈은 바람 받는 면적을 줄이고, 약 20~35도로 기울이면 열린 난간과 모서리·가장자리에서 특히 면적과 지렛대 팔이 커집니다. 거주지 주소에 맞는 최적 각도는 유럽연합 집행위원회의 [PVGIS 도구](https://joint-research-centre.ec
+- **PromptQuorum이 읽은 자료는 무게보다 풍하중을 앞에 둡니다.** VDIV 기사는 약 3제곱미터의 모듈 면적이 바람 구역과 건물 높이에 따라 약 3~5kN의 바람 힘을 만들 수 있다고 추정하며, 이를 약 300~500kg의 압력 또는 흡인력에 해당한다고 하고 계산은 DIN EN 1991-1-4/NA를 참조합니다. 높은 층의 열린 발코니는 특히 위험하고 닫힌 발코니는 대체로 문제가 적다고 합니다.
+- 소비자센터 에너지 상담은 2026년 1월 29일 보도자료([PDF](https://verbraucherzentrale-energieberatung.de/wp-content/uploads/2019/02/2026-01-29_PM-Energieberatung_Stecker-PV.pdf), 2026년 12월 23일 읽음)에서 2025년 12월 1일부터 저장장치 없는 기기에 적용되는 제품 규격 DIN VDE V 0126-95에 따라 제조사가 부속 거치 시스템이 적합한 범위를 밝혀야 하며 거치 시스템은 설치 장소에서 예상되는 하중에 맞게 설계
+- 등급은 제품마다 크게 다릅니다. Technaxx 설명서는 거치대가 바람 구역 2와 적설 구역 2(최대 25m/s와 158kg/m²)로 정적 시험을 거쳤으며 더 높은 하중은 시험하지 않았고 제품이나 설치 장소를 손상시킬 수 있다고 말합니다. 서울시 페이지(2020년 1월 14일 마지막 수정)는 보조 대상 발코니 장치의 공급업체가 50m/s 기준 풍압 시험 성적서를 제출해야 했고 모든 고정 부품이 스테인리스여야 했다고 설명하며, PromptQuorum은 이 요건이 지금도 유효한지 확인하지 못했습니다. 미국에서는 UL Solutions가
+- 설치 후에는 Universal 설명서가 구매자에게 1년 이내 간격의 정기 점검과 유지보수를 요구하고, Technaxx 설명서는 나사가 풀리면 모듈이 떨어져 발코니 아래에 위험한 상황이 생길 수 있으므로 토크 렌치를 쓰라고 합니다. 제조사 priwatt는 2026년 7월 27일에 갱신한 안내서에서 조립 후와 그 이후에도 정기적으로 모든 나사와 클램프가 단단한지 확인하라고 권합니다.
+- 소비자센터에 따르면 독일 제품 규격 DIN VDE V 0126-95는 거치 시스템이 설치 장소에서 예상되는 하중에 맞게 설계될 것을 요구합니다.
+- 설명서에 설계 기준이 되는 바람 구역과 적설 구역이 적힌 거치대를 고르고, 거주지 주소와 층수에 비교하십시오.
+- 떨어져 나간 모듈은 사람을 다치게 하거나 아래의 물건을 손상시킬 수 있습니다. Technaxx 설명서는 나사가 풀리면 모듈이 떨어져 발코니 아래에 위험한 상황이 생길 수 있다고 경고합니다. 설명서의 풍하중·적설하중 한도는 목표치가 아니라 한계로 다루십시오. 일반 정보이며 공학 자문이 아닙니다.
+- 작은 태양광 패널을 발코니 난간이나 벽에 안전하게 설치하려면 어떻게 합니까?
+- PromptQuorum이 2026년 12월 23일에 읽은 자료에 따르면 먼저 난간이나 벽을 확인하고 거치대 제조사의 설명서를 따릅니다. 풍하중·적설하중 한도, 위와 아래 두 곳 고정, 나사용 토크 렌치, 벽 재질에 맞는 앵커가 언급됩니다. 먼저 임대인이나 소유자의 동의를 받으십시오. 공학 자문이 아닙니다.
+- PromptQuorum이 2026년 12월 23일에 읽은 자료 중 속도로 방식의 순위를 매긴 것은 없습니다. fischer 보도자료(2026년 2월 19일)는 많은 시스템을 난간 거치대로 고정할 수 있으며, 벽면이나 지면 설치에는 구멍 뚫기, 앵커 박기, 나사 조이기가 필요하다고 말합니다.
+- 발코니 태양광을 설치하려면 구멍을 뚫어야 합니까?
+- 모든 방식에 필요하지는 않습니다. fischer에 따르면 난간 거치대는 구멍이 필요 없고 벽면과 지면 설치는 필요합니다. Technaxx와 Universal 설명서는 평지붕과 지면에서 구멍을 뚫지 않는 하중 설치를 설명합니다.
+- 어떤 설치 방식이 최적의 경사각에 가장 유리합니까?
+- PromptQuorum이 읽은 설명서는 지면용과 평지붕용 거치대에서 각도를 조절할 수 있다고 설명합니다. Technaxx 거치대는 30°, 35°, 40°를, Universal 거치대는 가변 다리를 갖춥니다. VDIV 기사에 따르면 경사가 클수록 바람 받는 면적도 커집니다. PVGIS 도구로 주소에 맞는 최적 경사각을 계산할 수 있습니다.
+- 설명서에 따르면 가능합니다. Technaxx 설명서는 난간, 평지붕 또는 테라스, 벽면 설치를, Universal 설명서는 난간, 벽면, 지면 고정을 들고 있습니다.
+- 내 거치대가 충분한 풍하중을 견디는지 어떻게 알 수 있습니까?
+- 설명서에서 제조사가 밝힌 바람 구역과 적설 구역(예: Technaxx 설명서의 바람 구역 2)을 확인하고 설치 장소와 층수에 비교하십시오. 소비자센터에 따르면 DIN VDE V 0126-95에 따라 제조사는 거치 시스템이 적합한 범위를 밝혀야 합니다. 높은 층의 열린 난간에는 VDIV가 구조 평가를 권합니다.
+- 하중 설치는 구멍을 뚫는 설치만큼 안전합니까?
+- PromptQuorum이 읽은 설명서는 둘을 비교하지 않습니다. Universal 설명서는 하중 방식이 풍하중이 낮은 지역에만 적합하다고 하며 바람이 센 지역에는 확장 앵커를 권합니다. Technaxx 설명서는 판 개수를 바람 구역 1과 2에 대해서만 제시합니다.
+- 벽면 설치에 임대인이나 입주자 대표회의의 허락이 필요합니까?
+- 벽이나 난간이 본인 소유가 아니라면 대개 필요합니다. 소비자센터에 따르면 세입자는 임대인의, 소유자는 다른 소유자의 동의가 필요합니다. 구멍을 뚫기 전에 허락을 확인하고 임대차 계약이나 관리 규약을 확인하십시오.
+- 간접적으로 줍니다. Technaxx 설명서는 설치 각도, 방향, 지리적 위치가 발전량에 영향을 준다고 말합니다. 추정치는 용량·발전량·회수 기간 페이지를 참고하십시오.
+- 독일에서는 민법 제554조가 임대인에게 요구할 수 없는 경우가 아니면 세입자에게 허락을 요구할 권리를 주며, 소비자센터에 따르면 이유 없는 거부나 외관만을 이유로 한 거부는 더 이상 허용되지 않습니다. 뉴저지에서는 주지사의 2026년 9월 1일자 보도자료가 새 법으로 임대인이 요건을 충족하는 장치를 일괄 금지할 수 없다고 밝힙니다. 다른 곳에서는 임대차 계약과 해당 주나 지역의 법에 따릅니다.
+- 가벼운 플라스틱 모듈을 높은 발코니에 쓸 수 있습니까?
+- 소비자센터는 유리가 들어간 표준 모듈보다 작고 가벼운 플라스틱 모듈이 높은 발코니에 적합하다고 하면서도 표준 모듈 사용을 확인하라고 계속 권합니다. 거치대의 풍하중 등급과 난간의 하중 지지력은 여전히 관련이 있으므로 두 제조사에 문의하십시오.
+- ADAC는 2026년 3월 24일 안내서에서 타인의 재산에 대한 손해는 개인 배상책임보험의 대상이며 떨어진 모듈로 인한 손해는 대개 추가 비용 없이 포함할 수 있다고 설명합니다. 새 기기는 배상책임보험과 가재보험 회사에 알리라고 권합니다. 본인 보험 증권의 문구를 확인하십시오.
+- Universal 설명서는 1년 이내 간격의 정기 점검을 들고, priwatt는 조립 후와 그 이후 정기적인 점검을 권합니다. Technaxx 설명서는 설치 시 토크 렌치를 요구합니다.
+- [발코니 태양광 설치 방법](/ko/balcony-solar/how-to-install-balcony-solar) — 거치 이후의 설치 단계
+- [독일 발코니 발전 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 독일의 등록, 플러그, 동의
+- [발코니 태양광 용량·발전량·회수 기간](/ko/balcony-solar/balcony-solar-sizing-yield-payback) — 경사와 방향이 발전량에 미치는 영향
+- [발코니 태양광과 지붕 태양광 비교](/ko/balcony-solar/balcony-vs-rooftop-solar) — 지붕 설치가 더 맞는 경우
+- [발코니 태양광이란](/ko/balcony-solar/what-is-balcony-solar) — 기본 개념
+- [한국의 발코니 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 한국 공동주택의 난간 거치대와 관리 측 동의
+- [미국 주별 발코니 태양광 법률](/ko/balcony-solar/balcony-solar-legal-us-states) — 주 법률과 임대인 규칙
+- 난간, 벽면, 지면, 평지붕 중 어디에? 구조 기술자, 소비자 단체, 거치대 설명서가 풍하중, 고정, 동의에 대해 말하는 내용 (2026년 12월 23일 읽음).
+- 설치 장소에 맞는 설치 방식을 고르려는 발코니 태양광 구매자
+- 난간, 벽면, 지면, 평지붕 중 무엇인지에 따라 가능한 방식이 정해집니다.
+- 난간, 벽, 지붕이 하중을 견디는지 확인하고 제조사의 풍하중·적설하중 한도를 설치 장소와 비교합니다.
+- 난간이나 외벽에 고정하기 전에 임대인이나 입주자 대표회의에 동의를 구하고 답변을 서면으로 받으십시오.
+- 제조사가 지정한 고정 부품과 조임 토크를 사용하고 이후 정기적으로 고정 상태를 점검합니다.

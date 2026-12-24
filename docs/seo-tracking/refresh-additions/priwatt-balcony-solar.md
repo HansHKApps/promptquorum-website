@@ -1,0 +1,681 @@
+
+## 2026-12-23 (vs origin/main)
+- priwatt Company Profile: Insolvency Status and Shop Operator
+- priwatt Profile: Insolvency Status, Shop Operator
+- priwatt profile: reports say the Amtsgericht Leipzig opened insolvency proceedings over Priwatt GmbH in 2026; the priwatt shop names a separate seller.
+- Readers researching priwatt as a company before ordering or with an open order
+- priwatt is a German seller of plug-in solar kits; its About page says the idea was born in Leipzig in August 2020. According to pv magazine and Solarserver (24 November 2026), the Amtsgericht Leipzig opened insolvency proceedings over Priwatt GmbH at the end of October 2026, while the shop priwatt.d
+- **According to pv magazine (24 November 2026), the Amtsgericht Leipzig opened insolvency proceedings over Priwatt GmbH at the end of October 2026. The shop names a separate company, Priwatt Energiesysteme GmbH, as seller (terms read on 23 December 2026). This page summarises public reports, not lega
+- According to [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) and [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (both 24 November 2026), the Amtsgericht Leipzig opened insolvency 
+- Reports differ on the earlier preliminary phase: the [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) and [pv magazine (4 May 2026)](htt
+- The legal notice and terms of [priwatt.de](https://priwatt.de/impressum), read on 23 December 2026, name Priwatt Energiesysteme GmbH (Bad Oeynhausen, HRB 21133) as the company behind the shop; according to the administrator, relayed by pv magazine on 4 May 2026, it is not insolvent.
+- [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 August 2026) describes customers\' rights against Priwatt Energiesysteme GmbH as legally unresolved and sees a residual risk for new orders.
+- According to pv magazine and Solarserver (24 November 2026), Mission Zero GmbH, another company of the Priwatt group, has been in preliminary insolvency proceedings since 9 November 2026; the shop\'s home page, read on 23 December 2026, names Mission Zero as its installation partner.
+- The shop\'s kit page lists kits from €189 (one module, no storage) to €949 (four modules with GoodWe Athena storage), read on 23 December 2026; PromptQuorum did not order or test anything.
+- Status in the reports read on 23 December 2026: [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) and [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (both 24 November 2026) report t
+- The start of the preliminary phase is reported differently. The [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (page dated 12 August 2
+- According to [pv magazine (4 May 2026)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/), the administrator says, relaying a statement by the managing director, that the shop priwatt.de has been used since 1 April 2026 by Priwatt Energiesysteme GmbH, which he descr
+- PromptQuorum found no report after 24 November 2026 and did not test priwatt. This page summarises public reports and is not legal advice.
+- Three companies appear in the reports. The name on an invoice and in the shop terms shows which one is the contracting party.
+- Priwatt GmbH (now Prileads Marketing GmbH)
+- Earlier seller of priwatt kits
+- Proceedings opened end Oct 2026 (pv magazine)
+- Priwatt Energiesysteme GmbH
+- Seller named in the shop terms
+- Not insolvent per administrator (pv magazine)
+- Group company; shop names it as install partner
+- Preliminary since 9 Nov 2026 (pv magazine)
+- Seat and register data for Priwatt Energiesysteme GmbH come from the [legal notice of priwatt.de](https://priwatt.de/impressum), read on 23 December 2026. PromptQuorum did not read the commercial register entries of the other two companies.
+- On its [About page](https://priwatt.de/ueber-uns), read on 23 December 2026, priwatt says the idea was born in Leipzig in August 2020 and that its products are now stored on more than 4,000 m². The About page and the [home page](https://priwatt.de/) also give undated, self-reported figures: more tha
+- priwatt is a German plug-in solar kit brand whose earlier seller, Priwatt GmbH of Leipzig, is in insolvency proceedings according to pv magazine (24 November 2026).
+- Two companies carry the name: the Leipzig company in proceedings and the Bad Oeynhausen company that the shop terms name as seller.
+- August 2020: priwatt\'s About page says the idea for the company was born in Leipzig.
+- 16 June 2025: a company release carried by [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/) presents the Avocado Orbit M storage, developed with Fox ESS.
+- 26 August 2025: a company release carried by [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/) presents a kit with AIKO modules, on sale from 1 September 2025.
+- 1 April 2026: according to the administrator, relaying the managing director, Priwatt Energiesysteme GmbH starts using the shop priwatt.de.
+- 7 April 2026: the Verbraucherzentrale Niedersachsen and pv magazine (4 May 2026) give this date for the Amtsgericht Leipzig order in the preliminary proceedings over Priwatt GmbH.
+- May 2026: according to the administrator, business operations of Priwatt GmbH stop (pv magazine, 24 November 2026).
+- End of October 2026: the Amtsgericht Leipzig opens insolvency proceedings over Priwatt GmbH (pv magazine and Solarserver, 24 November 2026).
+- 9 November 2026: Mission Zero GmbH enters preliminary insolvency proceedings (pv magazine and Solarserver).
+- 24 November 2026: the administrator offers the remaining stock of Priwatt GmbH as one package.
+- Kit Lineup and Listed Prices
+- The shop\'s [kit page](https://priwatt.de/balkonkraftwerke/), read on 23 December 2026, lists these kits. "Ab" prices are the lowest listed prices in euros; the page also shows a higher second price per kit without a label, which PromptQuorum does not use.
+- 2, up to 1,000 W, railing mount
+- priBasic Duo with storage
+- priBalcony Duo with storage
+- 2, up to 1,000 W, railing mount
+- priBasic Quattro with storage
+- Every kit is listed with an inverter of up to 800 W; the page names no inverter model. The home page also shows sets with 3.84 kWh storage without a price. According to the [product page](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1), the shop gives 30 years of linea
+- Markets and Delivery Countries
+- The kit page, read on 23 December 2026, describes priwatt as a provider in the DACH region and shows carrier logos (DHL, Rhenus, GO Express, DPD), but PromptQuorum found no page on 23 December 2026 that lists the countries it delivers to. The [FAQ page](https://priwatt.de/faq) lists a question about
+- On the pages read on 23 December 2026, priwatt sells complete kits under its own product names: priBasic, priBalcony, priFlat (flat roof and garden), priWall (facade) and priRoof (pitched roof), each with modules, an inverter of up to 800 W and optional storage. PromptQuorum found no page on which p
+- Named Storage and Installation Partners
+- The shop pages read on 23 December 2026 name GoodWe as the brand of the Athena storage (see the [GoodWe profile](/balcony-solar/goodwe-balcony-solar)). Company releases carried by pv magazine in 2025 name Fox ESS as development partner of the Avocado Orbit M storage and AIKO as module partner of a k
+- What the Verbraucherzentrale Advises
+- The [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (page dated 12 August 2026) says Priwatt GmbH can no longer handle deliveries, comp
+- For missing parts, it advises listing them in writing and setting a deadline, usually 14 days; after the deadline, customers can generally withdraw from the contract and demand a refund.
+- It also advises checking exactly which components a seller offers, reading other customers\' experiences, never paying the full amount in advance and checking deliveries immediately for completeness and damage.
+- It names a 14-day right of withdrawal for contracts concluded at home, online or by phone; the [terms](https://priwatt.de/agb) of priwatt.de (§ 4, read on 23 December 2026) state an extended withdrawal right of 30 days from delivery.
+- The terms of priwatt.de name Priwatt Energiesysteme GmbH as seller; the invoice shows which company is the contracting party.
+- This summarises public sources and is not legal advice.
+- Independent Tests and Complaints
+- According to the [Stiftung Warentest press release](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/) for issue 6/2025, two of eight tested balcony kits were rated good overall and five were rated mangelhaft (poo
+- Before the proceedings, the [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) reported complaints about incomplete deliveries and unanswe
+- PromptQuorum could not read the Trustpilot profile (access refused) and gives no customer rating.
+- Frequently Asked Questions
+- According to [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) and [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (24 November 2026), the Amtsgericht Leipzig opened insolvency proce
+- Who runs the priwatt shop now?
+- The [legal notice](https://priwatt.de/impressum) and [terms](https://priwatt.de/agb) of priwatt.de, read on 23 December 2026, name Priwatt Energiesysteme GmbH, Bad Oeynhausen, HRB 21133 (Amtsgericht Bad Oeynhausen), with Kay Theuer as managing director. According to the administrator, the company ha
+- Who founded priwatt, and who are Lukas and Niklas Hoffmeier?
+- priwatt\'s [About page](https://priwatt.de/ueber-uns) says the idea was born in Leipzig in August 2020 and carries a press teaser naming Lukas Hoffmeier, his brother Niklas and Kay Theuer in connection with the start-up. PromptQuorum read the page on 23 December 2026 and did not read the commercial 
+- Can I still order from priwatt?
+- The shop was online on 23 December 2026, and PromptQuorum did not place an order. [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 August 2026) sees a residual risk for new orders because buyers\' rights against Priwatt Energiesysteme GmbH are legally unresolved; the Ve
+- I ordered from Priwatt GmbH earlier. What can I do?
+- According to the [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356), Priwatt GmbH can no longer handle deliveries, complaints or refunds; 
+- Mission Zero GmbH is described by [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) as another company of the Priwatt group that sold heat pumps and tenant-electricity systems to commercial customers and has about 15 employees; it has been in 
+- Does priwatt ship to Austria, Switzerland or other countries?
+- PromptQuorum found no page on 23 December 2026 that lists delivery countries. The [FAQ page](https://priwatt.de/faq) lists questions about ordering to Austria and Switzerland without showing the answers in the text read, and the kit page describes priwatt as a provider in the DACH region. Ask the sh
+- What do priwatt kits cost?
+- On the [kit page](https://priwatt.de/balkonkraftwerke/), read on 23 December 2026, listed prices start at €189 for one module without storage and reach €949 for four modules with 1.92 kWh GoodWe Athena storage. The page also shows a higher second price per kit without a label. Confirm the price in t
+- Has priwatt been tested independently?
+- Stiftung Warentest included the Priwatt priFlat Duo among eight balcony kits in issue 6/2025 ([press release](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)). PromptQuorum could not read this model\'s grade be
+- Is priwatt based in Leipzig?
+- priwatt\'s About page names Leipzig as its origin, and pv magazine describes Priwatt GmbH as a Leipzig company. The shop\'s legal notice, read on 23 December 2026, gives Priwatt Energiesysteme GmbH a seat in Bad Oeynhausen.
+- priwatt im Firmenprofil: Insolvenzstatus und Shop-Betreiber
+- priwatt im Profil: Insolvenzstatus und Shop-Betreiber
+- priwatt-Profil: Laut Berichten eröffnete das Amtsgericht Leipzig 2026 das Insolvenzverfahren über die Priwatt GmbH; der Shop nennt einen anderen Verkäufer.
+- Leserinnen und Leser, die priwatt vor einer Bestellung oder mit offener Bestellung als Unternehmen recherchieren
+- priwatt ist ein deutscher Anbieter von Steckersolar-Sets; laut Über-uns-Seite entstand die Idee im August 2020 in Leipzig. Laut pv magazine und Solarserver (24. November 2026) hat das Amtsgericht Leipzig Ende Oktober 2026 das Insolvenzverfahren über die Priwatt GmbH eröffnet, während den Shop priwat
+- **Laut pv magazine (24. November 2026) hat das Amtsgericht Leipzig Ende Oktober 2026 das Insolvenzverfahren über die Priwatt GmbH eröffnet. Als Verkäufer nennt der Shop eine andere Gesellschaft, die Priwatt Energiesysteme GmbH (AGB gelesen am 23. Dezember 2026). Die Seite fasst öffentliche Berichte 
+- priwatt: Die wichtigsten Fakten
+- Laut [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) und [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (beide 24. November 2026) eröffnete das Amtsgericht Leipzig Ende Oktober 20
+- Zur vorherigen vorläufigen Phase gibt es abweichende Angaben: Die [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) und [pv magazine (4. 
+- Impressum und AGB von [priwatt.de](https://priwatt.de/impressum), gelesen am 23. Dezember 2026, nennen die Priwatt Energiesysteme GmbH (Bad Oeynhausen, HRB 21133) als Gesellschaft hinter dem Shop; laut Insolvenzverwalter, wiedergegeben von pv magazine am 4. Mai 2026, ist sie nicht insolvent.
+- [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9. August 2026) beschreibt die Rechte von Kundinnen und Kunden gegenüber der Priwatt Energiesysteme GmbH als rechtlich ungeklärt und sieht bei Neubestellungen ein Restrisiko.
+- Laut pv magazine und Solarserver (24. November 2026) befindet sich die Mission Zero GmbH, eine weitere Gesellschaft der Priwatt-Gruppe, seit dem 9. November 2026 im vorläufigen Insolvenzverfahren; die Startseite des Shops nennt Mission Zero (gelesen am 23. Dezember 2026) als Partner für die Installa
+- Die Set-Seite des Shops führt Sets ab 189 € (ein Modul, ohne Speicher) bis 949 € (vier Module mit GoodWe-Athena-Speicher), gelesen am 23. Dezember 2026; PromptQuorum hat nichts bestellt oder getestet.
+- Insolvenz der Priwatt GmbH und Shop-Betreiber
+- Lage laut den am 23. Dezember 2026 gelesenen Berichten: [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) und [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (beide 24. November 2026
+- Der Beginn der vorläufigen Phase wird unterschiedlich angegeben. Die [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (Seite vom 12. Aug
+- Laut [pv magazine (4. Mai 2026)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/) sagt der Insolvenzverwalter unter Wiedergabe einer Auskunft des Geschäftsführers, dass die Priwatt Energiesysteme GmbH den Shop priwatt.de ab dem 1. April 2026 nutzt; er bezeichnet si
+- PromptQuorum hat keinen Bericht nach dem 24. November 2026 gefunden und priwatt nicht getestet. Diese Seite fasst öffentliche Berichte zusammen und ist keine Rechtsberatung.
+- Welche Gesellschaft ist welche
+- In den Berichten kommen drei Gesellschaften vor. Der Name auf der Rechnung und in den Shop-AGB zeigt, wer Vertragspartner ist.
+- Priwatt GmbH (jetzt Prileads Marketing GmbH)
+- Früherer Verkäufer von priwatt-Sets
+- Verfahren Ende Okt. 2026 eröffnet (pv magazine)
+- Priwatt Energiesysteme GmbH
+- In den Shop-AGB genannter Verkäufer
+- Laut Verwalter nicht insolvent (pv magazine)
+- Gruppengesellschaft; Shop nennt sie Installationspartner
+- Vorläufig seit 9. Nov. 2026 (pv magazine)
+- Sitz und Registerdaten der Priwatt Energiesysteme GmbH stammen aus dem [Impressum von priwatt.de](https://priwatt.de/impressum), gelesen am 23. Dezember 2026. PromptQuorum hat die Handelsregistereinträge der beiden anderen Gesellschaften nicht gelesen.
+- priwatt: Balkonkraftwerk-Anbieter im Überblick
+- Auf der [Über-uns-Seite](https://priwatt.de/ueber-uns), gelesen am 23. Dezember 2026, schreibt priwatt, die Idee sei im August 2020 in Leipzig entstanden, und die Produkte lagerten inzwischen auf mehr als 4.000 m². Die Über-uns-Seite und die [Startseite](https://priwatt.de/) nennen außerdem undatier
+- priwatt ist eine deutsche Marke für Steckersolar-Sets, deren früherer Verkäufer, die Priwatt GmbH aus Leipzig, laut pv magazine (24. November 2026) im Insolvenzverfahren ist.
+- Zwei Gesellschaften tragen den Namen: die Leipziger Gesellschaft im Verfahren und die Gesellschaft in Bad Oeynhausen, die die Shop-AGB als Verkäufer nennen.
+- August 2020: Laut Über-uns-Seite von priwatt entsteht die Idee für das Unternehmen in Leipzig.
+- 16. Juni 2025: Eine Unternehmensmeldung, veröffentlicht bei [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/), stellt den mit Fox ESS entwickelten Speicher Avocado Orbi
+- 26. August 2025: Eine Unternehmensmeldung, veröffentlicht bei [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/), stellt ein Set mit AIKO-Modulen vor, im Verkauf ab 1. September 2025.
+- 1. April 2026: Laut Insolvenzverwalter, der den Geschäftsführer wiedergibt, nutzt die Priwatt Energiesysteme GmbH den Shop priwatt.de.
+- 7. April 2026: Die Verbraucherzentrale Niedersachsen und pv magazine (4. Mai 2026) nennen dieses Datum für den Beschluss des Amtsgerichts Leipzig im vorläufigen Verfahren über die Priwatt GmbH.
+- Mai 2026: Laut Insolvenzverwalter wird der Geschäftsbetrieb der Priwatt GmbH eingestellt (pv magazine, 24. November 2026).
+- Ende Oktober 2026: Das Amtsgericht Leipzig eröffnet das Insolvenzverfahren über die Priwatt GmbH (pv magazine und Solarserver, 24. November 2026).
+- 9. November 2026: Die Mission Zero GmbH gerät in das vorläufige Insolvenzverfahren (pv magazine und Solarserver).
+- 24. November 2026: Der Insolvenzverwalter bietet die Restbestände der Priwatt GmbH als Paket an.
+- Set-Sortiment und gelistete Preise
+- Die [Set-Seite](https://priwatt.de/balkonkraftwerke/) des Shops, gelesen am 23. Dezember 2026, listet diese Sets. „Ab“-Preise sind die niedrigsten gelisteten Preise in Euro; die Seite zeigt je Set zusätzlich einen höheren zweiten Preis ohne Bezeichnung, den PromptQuorum nicht verwendet.
+- 2, bis 1.000 W, Geländerhalter
+- priBasic Duo mit Speicher
+- priBalcony Duo mit Speicher
+- 2, bis 1.000 W, Geländerhalter
+- priBasic Quattro mit Speicher
+- Jedes Set ist mit einem Wechselrichter bis 800 W gelistet; die Seite nennt kein Wechselrichter-Modell. Die Startseite zeigt außerdem Sets mit 3,84-kWh-Speicher ohne Preis. Laut [Produktseite](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1) gibt der Shop zusätzlich zur 
+- Die Set-Seite, gelesen am 23. Dezember 2026, beschreibt priwatt als Anbieter in der DACH-Region und zeigt Logos von Versanddienstleistern (DHL, Rhenus, GO Express, DPD), aber PromptQuorum fand am 23. Dezember 2026 keine Seite, die die Lieferländer aufzählt. Die [FAQ-Seite](https://priwatt.de/faq) fü
+- Wo priwatt einzuordnen ist
+- Auf den am 23. Dezember 2026 gelesenen Seiten verkauft priwatt komplette Sets unter eigenen Produktnamen: priBasic, priBalcony, priFlat (Flachdach und Garten), priWall (Fassade) und priRoof (Schrägdach), jeweils mit Modulen, einem Wechselrichter bis 800 W und optionalem Speicher. PromptQuorum fand k
+- Genannte Speicher- und Installationspartner
+- Die am 23. Dezember 2026 gelesenen Shop-Seiten nennen GoodWe als Marke des Athena-Speichers (siehe das [GoodWe-Profil](/de/balcony-solar/goodwe-balcony-solar)). Unternehmensmeldungen, die pv magazine 2025 veröffentlichte, nennen Fox ESS als Entwicklungspartner des Speichers Avocado Orbit M und AIKO 
+- Was die Verbraucherzentrale rät
+- Die [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (Seite vom 12. August 2026) schreibt, die Priwatt GmbH könne Lieferungen, Reklamati
+- Bei fehlenden Teilen rät sie, diese schriftlich aufzulisten und eine Frist zu setzen, üblich seien 14 Tage; nach Fristablauf könne man in der Regel vom Vertrag zurücktreten und das Geld zurückfordern.
+- Außerdem rät sie, genau zu prüfen, welche Komponenten ein Anbieter verkauft, Erfahrungen anderer Kunden zu recherchieren, keinesfalls den gesamten Betrag vorab zu zahlen und Lieferungen sofort auf Vollständigkeit und Schäden zu prüfen.
+- Sie nennt ein Widerrufsrecht von 14 Tagen bei Verträgen, die zu Hause, online oder telefonisch geschlossen wurden; die [AGB](https://priwatt.de/agb) von priwatt.de (§ 4, gelesen am 23. Dezember 2026) nennen ein verlängertes Widerrufsrecht von 30 Tagen ab Lieferung.
+- Die AGB von priwatt.de nennen die Priwatt Energiesysteme GmbH als Verkäufer; die Rechnung zeigt, welche Gesellschaft Vertragspartner ist.
+- Dies fasst öffentliche Quellen zusammen und ist keine Rechtsberatung.
+- Unabhängige Tests und Beschwerden
+- Laut [Pressemitteilung der Stiftung Warentest](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/) zu Heft 6/2025 erhielten zwei von acht getesteten Balkonkraftwerken ein gutes Gesamturteil, fünf wurden mangelhaft,
+- Vor dem Verfahren berichtete die [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) von Beschwerden über unvollständige Lieferungen und un
+- PromptQuorum konnte das Trustpilot-Profil nicht lesen (Zugriff verweigert) und nennt keine Kundenbewertung.
+- Laut [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) und [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (24. November 2026) hat das Amtsgericht Leipzig Ende Oktober 2026 das Insol
+- Wer betreibt den priwatt-Shop heute?
+- [Impressum](https://priwatt.de/impressum) und [AGB](https://priwatt.de/agb) von priwatt.de, gelesen am 23. Dezember 2026, nennen die Priwatt Energiesysteme GmbH, Bad Oeynhausen, HRB 21133 (Amtsgericht Bad Oeynhausen), Geschäftsführer Kay Theuer. Laut Insolvenzverwalter nutzt die Gesellschaft den Sho
+- Wer hat priwatt gegründet, und wer sind Lukas und Niklas Hoffmeier?
+- Die [Über-uns-Seite](https://priwatt.de/ueber-uns) von priwatt schreibt, die Idee sei im August 2020 in Leipzig entstanden, und enthält einen Presse-Teaser, der Lukas Hoffmeier, seinen Bruder Niklas und Kay Theuer im Zusammenhang mit dem Start-up nennt. PromptQuorum hat die Seite am 23. Dezember 202
+- Kann ich bei priwatt noch bestellen?
+- Der Shop war am 23. Dezember 2026 online; PromptQuorum hat nichts bestellt. [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9. August 2026) sieht bei Neubestellungen ein Restrisiko, weil die Rechte von Käufern gegenüber der Priwatt Energiesysteme GmbH rechtlich ungeklärt
+- Ich habe früher bei der Priwatt GmbH bestellt. Was kann ich tun?
+- Laut [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) kann die Priwatt GmbH Lieferungen, Reklamationen und Erstattungen nicht mehr bearb
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) beschreibt die Mission Zero GmbH als weitere Gesellschaft der Priwatt-Gruppe, die Wärmepumpen und Mieterstromanlagen an Gewerbekunden verkaufte und etwa 15 Mitarbeiter beschäftigt; sie befindet
+- Liefert priwatt nach Österreich, in die Schweiz oder in andere Länder?
+- PromptQuorum fand am 23. Dezember 2026 keine Seite, die Lieferländer aufzählt. Die [FAQ-Seite](https://priwatt.de/faq) führt Fragen zur Bestellung nach Österreich und in die Schweiz auf, ohne dass die Antworten im gelesenen Text standen, und die Set-Seite beschreibt priwatt als Anbieter in der DACH-
+- Auf der [Set-Seite](https://priwatt.de/balkonkraftwerke/), gelesen am 23. Dezember 2026, beginnen die gelisteten Preise bei 189 € für ein Modul ohne Speicher und reichen bis 949 € für vier Module mit 1,92-kWh-Speicher GoodWe Athena. Die Seite zeigt je Set außerdem einen höheren zweiten Preis ohne Be
+- Welche Tests und Erfahrungen gibt es zu priwatt?
+- Die Stiftung Warentest nahm das Priwatt priFlat Duo in Heft 6/2025 unter acht Balkonkraftwerken auf ([Pressemitteilung](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)); die Note dieses Modells liegt hinter der
+- Sitzt priwatt in Leipzig?
+- Die Über-uns-Seite von priwatt nennt Leipzig als Ursprung, und pv magazine beschreibt die Priwatt GmbH als Leipziger Gesellschaft. Das Impressum des Shops, gelesen am 23. Dezember 2026, nennt für die Priwatt Energiesysteme GmbH einen Sitz in Bad Oeynhausen.
+- Profil de priwatt : procédure d\'insolvabilité et exploitant de la boutique
+- Profil de priwatt : insolvabilité et exploitant du shop
+- Profil priwatt : selon la presse, l\'Amtsgericht Leipzig a ouvert en 2026 la procédure d\'insolvabilité de Priwatt GmbH ; la boutique cite un autre vendeur.
+- Lecteurs qui se renseignent sur priwatt avant de commander ou avec une commande en cours
+- priwatt est un vendeur allemand de kits solaires enfichables ; sa page « À propos » indique que l\'idée est née à Leipzig en août 2020. Selon pv magazine et Solarserver (24 novembre 2026), l\'Amtsgericht Leipzig a ouvert fin octobre 2026 la procédure d\'insolvabilité de Priwatt GmbH, tandis que la b
+- **Selon pv magazine (24 novembre 2026), l\'Amtsgericht Leipzig a ouvert fin octobre 2026 la procédure d\'insolvabilité de Priwatt GmbH. La boutique cite comme vendeur une autre société, Priwatt Energiesysteme GmbH (conditions lues le 23 décembre 2026). Cette page résume des articles publics, pas un 
+- Selon [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) et [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (tous deux du 24 novembre 2026), l\'Amtsgericht Leipzig a ouvert fin octobr
+- Les dates de la phase préliminaire divergent : la [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) et [pv magazine (4 mai 2026)](https:/
+- Les mentions légales et les conditions de [priwatt.de](https://priwatt.de/impressum), lues le 23 décembre 2026, désignent Priwatt Energiesysteme GmbH (Bad Oeynhausen, HRB 21133) comme la société derrière la boutique ; selon l\'administrateur, cité par pv magazine le 4 mai 2026, elle n\'est pas insol
+- [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 août 2026) décrit les droits des clients face à Priwatt Energiesysteme GmbH comme juridiquement non réglés et voit un risque résiduel pour les nouvelles commandes.
+- Selon pv magazine et Solarserver (24 novembre 2026), Mission Zero GmbH, une autre société du groupe Priwatt, est en procédure d\'insolvabilité préliminaire depuis le 9 novembre 2026 ; la page d\'accueil de la boutique, lue le 23 décembre 2026, cite Mission Zero comme partenaire d\'installation.
+- La page des kits de la boutique, lue le 23 décembre 2026, liste des kits de 189 € (un module, sans stockage) à 949 € (quatre modules avec stockage GoodWe Athena) ; PromptQuorum n\'a rien commandé ni testé.
+- Procédure d\'insolvabilité et exploitant de la boutique
+- Situation d\'après les articles lus le 23 décembre 2026 : [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) et [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (tous deux du 24 novemb
+- Le début de la phase préliminaire est indiqué de façon différente. La [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (page datée du 12
+- Selon [pv magazine (4 mai 2026)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/), l\'administrateur indique, en relayant une déclaration du gérant, que la boutique priwatt.de est utilisée depuis le 1er avril 2026 par Priwatt Energiesysteme GmbH, qu\'il décrit comm
+- PromptQuorum n\'a trouvé aucun article postérieur au 24 novembre 2026 et n\'a pas testé priwatt. Cette page résume des articles publics et ne constitue pas un conseil juridique.
+- Qui est qui parmi les sociétés
+- Trois sociétés apparaissent dans les articles. Le nom sur la facture et dans les conditions de la boutique indique quelle société est le cocontractant.
+- Statut selon les articles
+- Priwatt GmbH (désormais Prileads Marketing GmbH)
+- Ancien vendeur des kits priwatt
+- Statut selon les articles
+- Procédure ouverte fin oct. 2026 (pv magazine)
+- Priwatt Energiesysteme GmbH
+- Vendeur cité dans les conditions de la boutique
+- Statut selon les articles
+- Non insolvable selon l\'administrateur (pv magazine)
+- Société du groupe ; partenaire d\'installation cité
+- Statut selon les articles
+- Préliminaire depuis le 9 nov. 2026 (pv magazine)
+- Le siège et les données du registre de Priwatt Energiesysteme GmbH proviennent des [mentions légales de priwatt.de](https://priwatt.de/impressum), lues le 23 décembre 2026. PromptQuorum n\'a pas lu les inscriptions au registre du commerce des deux autres sociétés.
+- Sur sa [page « À propos »](https://priwatt.de/ueber-uns), lue le 23 décembre 2026, priwatt indique que l\'idée est née à Leipzig en août 2020 et que ses produits sont désormais stockés sur plus de 4 000 m². La page « À propos » et la [page d\'accueil](https://priwatt.de/) donnent aussi des chiffres 
+- priwatt est une marque allemande de kits solaires enfichables dont l\'ancien vendeur, Priwatt GmbH de Leipzig, est en procédure d\'insolvabilité selon pv magazine (24 novembre 2026).
+- Deux sociétés portent le nom : celle de Leipzig, en procédure, et celle de Bad Oeynhausen, que les conditions de la boutique désignent comme vendeur.
+- Août 2020 : la page « À propos » de priwatt indique que l\'idée de l\'entreprise est née à Leipzig.
+- 16 juin 2025 : un communiqué d\'entreprise repris par [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/) présente le stockage Avocado Orbit M, développé avec Fox ESS.
+- 26 août 2025 : un communiqué d\'entreprise repris par [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/) présente un kit avec des modules AIKO, en vente à partir du 1er septembre 2025.
+- 1er avril 2026 : selon l\'administrateur, qui relaie le gérant, Priwatt Energiesysteme GmbH commence à utiliser la boutique priwatt.de.
+- 7 avril 2026 : la Verbraucherzentrale Niedersachsen et pv magazine (4 mai 2026) donnent cette date pour la décision de l\'Amtsgericht Leipzig dans la procédure préliminaire visant Priwatt GmbH.
+- Mai 2026 : selon l\'administrateur, l\'activité de Priwatt GmbH s\'arrête (pv magazine, 24 novembre 2026).
+- Fin octobre 2026 : l\'Amtsgericht Leipzig ouvre la procédure d\'insolvabilité de Priwatt GmbH (pv magazine et Solarserver, 24 novembre 2026).
+- 9 novembre 2026 : Mission Zero GmbH entre en procédure d\'insolvabilité préliminaire (pv magazine et Solarserver).
+- 24 novembre 2026 : l\'administrateur propose le stock restant de Priwatt GmbH en un seul lot.
+- Gamme de kits et prix listés
+- La [page des kits](https://priwatt.de/balkonkraftwerke/) de la boutique, lue le 23 décembre 2026, liste ces kits. Les prix « ab » (à partir de) sont les prix les plus bas listés, en euros ; la page affiche aussi pour chaque kit un second prix plus élevé sans libellé, que PromptQuorum n\'utilise pas.
+- 2, jusqu\'à 1 000 W, support garde-corps
+- priBasic Duo avec stockage
+- priBalcony Duo avec stockage
+- 2, jusqu\'à 1 000 W, support garde-corps
+- priBasic Quattro avec stockage
+- Chaque kit est listé avec un onduleur jusqu\'à 800 W ; la page ne cite aucun modèle d\'onduleur. La page d\'accueil montre aussi des kits avec stockage de 3,84 kWh, sans prix. Selon la [fiche produit](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1), la boutique accorde
+- Marchés et pays de livraison
+- La page des kits, lue le 23 décembre 2026, décrit priwatt comme un fournisseur de la région DACH et affiche des logos de transporteurs (DHL, Rhenus, GO Express, DPD), mais PromptQuorum n\'a trouvé le 23 décembre 2026 aucune page qui énumère les pays de livraison. La [page FAQ](https://priwatt.de/faq
+- Sur les pages lues le 23 décembre 2026, priwatt vend des kits complets sous ses propres noms de produits : priBasic, priBalcony, priFlat (toit plat et jardin), priWall (façade) et priRoof (toit en pente), chacun avec des modules, un onduleur jusqu\'à 800 W et un stockage en option. PromptQuorum n\'a
+- Partenaires de stockage et d\'installation cités
+- Les pages de la boutique lues le 23 décembre 2026 citent GoodWe comme marque du stockage Athena (voir le [profil GoodWe](/fr/balcony-solar/goodwe-balcony-solar)). Des communiqués d\'entreprise repris par pv magazine en 2025 citent Fox ESS comme partenaire de développement du stockage Avocado Orbit M
+- Ce que conseille la Verbraucherzentrale
+- La [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (page datée du 12 août 2026) indique que Priwatt GmbH ne peut plus traiter les livra
+- Pour les pièces manquantes, elle conseille de les lister par écrit et de fixer un délai, en général 14 jours ; passé ce délai, le client peut en principe se rétracter du contrat et exiger un remboursement.
+- Elle conseille aussi de vérifier précisément les composants vendus, de lire les expériences d\'autres clients, de ne jamais payer la totalité à l\'avance et de contrôler aussitôt la livraison (complétude, dommages).
+- Elle cite un droit de rétractation de 14 jours pour les contrats conclus à domicile, en ligne ou par téléphone ; les [conditions](https://priwatt.de/agb) de priwatt.de (§ 4, lues le 23 décembre 2026) prévoient un droit de rétractation prolongé de 30 jours à compter de la livraison.
+- Les conditions de priwatt.de désignent Priwatt Energiesysteme GmbH comme vendeur ; la facture indique quelle société est le cocontractant.
+- Ceci résume des sources publiques et ne constitue pas un conseil juridique.
+- Tests indépendants et réclamations
+- Selon le [communiqué de la Stiftung Warentest](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/) pour le numéro 6/2025, deux des huit kits de balcon testés ont obtenu un bon résultat global et cinq ont été jugés 
+- Avant la procédure, la [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) a signalé des plaintes pour livraisons incomplètes et demandes r
+- PromptQuorum n\'a pas pu lire le profil Trustpilot (accès refusé) et n\'indique aucune note de clients.
+- priwatt est-elle insolvable ?
+- Selon [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) et [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (24 novembre 2026), l\'Amtsgericht Leipzig a ouvert fin octobre 2026 la pro
+- Qui exploite la boutique priwatt aujourd\'hui ?
+- Les [mentions légales](https://priwatt.de/impressum) et les [conditions](https://priwatt.de/agb) de priwatt.de, lues le 23 décembre 2026, désignent Priwatt Energiesysteme GmbH, Bad Oeynhausen, HRB 21133 (Amtsgericht Bad Oeynhausen), gérant Kay Theuer. Selon l\'administrateur, la société utilise la b
+- Qui a fondé priwatt, et qui sont Lukas et Niklas Hoffmeier ?
+- La [page « À propos »](https://priwatt.de/ueber-uns) de priwatt indique que l\'idée est née à Leipzig en août 2020 et contient un teaser de presse qui cite Lukas Hoffmeier, son frère Niklas et Kay Theuer en lien avec la start-up. PromptQuorum a lu la page le 23 décembre 2026, mais pas le registre du
+- Puis-je encore commander chez priwatt ?
+- La boutique était en ligne le 23 décembre 2026 ; PromptQuorum n\'a rien commandé. [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 août 2026) voit un risque résiduel pour les nouvelles commandes, car les droits des acheteurs face à Priwatt Energiesysteme GmbH sont jurid
+- J\'ai commandé chez Priwatt GmbH auparavant. Que faire ?
+- Selon la [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356), Priwatt GmbH ne peut plus traiter livraisons, réclamations ni remboursements 
+- Qu\'est-ce que Mission Zero ?
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) décrit Mission Zero GmbH comme une autre société du groupe Priwatt, qui vendait des pompes à chaleur et des installations d\'autoconsommation collective à des clients professionnels et compte e
+- priwatt livre-t-elle en Autriche, en Suisse ou dans d\'autres pays ?
+- PromptQuorum n\'a trouvé le 23 décembre 2026 aucune page qui énumère les pays de livraison. La [page FAQ](https://priwatt.de/faq) liste des questions sur la commande vers l\'Autriche et la Suisse, sans que les réponses figurent dans le texte lu, et la page des kits décrit priwatt comme un fournisseu
+- Combien coûtent les kits priwatt ?
+- Sur la [page des kits](https://priwatt.de/balkonkraftwerke/), lue le 23 décembre 2026, les prix listés commencent à 189 € pour un module sans stockage et montent à 949 € pour quatre modules avec stockage GoodWe Athena de 1,92 kWh. La page affiche aussi pour chaque kit un second prix plus élevé sans 
+- priwatt a-t-elle été testée de façon indépendante ?
+- La Stiftung Warentest a inclus le Priwatt priFlat Duo parmi huit kits de balcon dans le numéro 6/2025 ([communiqué](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)). PromptQuorum n\'a pas pu lire la note de ce 
+- priwatt est-elle basée à Leipzig ?
+- La page « À propos » de priwatt cite Leipzig comme origine, et pv magazine décrit Priwatt GmbH comme une société de Leipzig. Les mentions légales de la boutique, lues le 23 décembre 2026, indiquent pour Priwatt Energiesysteme GmbH un siège à Bad Oeynhausen.
+- priwatt企業プロフィール:倒産手続きの状況とショップ運営会社
+- priwattの企業プロフィール:倒産手続きとショップ運営会社
+- priwattの企業プロフィール:報道によると2026年にライプツィヒ区裁判所がPriwatt GmbHの倒産手続きを開始。ショップは別会社を販売者として記載しています。
+- 注文前、または未完了の注文があり、priwattという企業について調べている読者
+- priwattはプラグイン式ソーラーキットを販売するドイツの会社で、会社概要ページによると、構想は2020年8月にライプツィヒで生まれました。pv magazineとSolarserver(2026年11月24日)によると、ライプツィヒ区裁判所(Amtsgericht Leipzig)は2026年10月末にPriwatt GmbHの倒産手続きを開始しました。一方、ショップpriwatt.deは別会社のPriwatt Energiesysteme GmbHが利用しており、管財人は同社を支払不能ではないと説明しています。PromptQuorumは2026年12月23日にこれらの情報源を読み取りまし
+- **pv magazine(2026年11月24日)によると、ライプツィヒ区裁判所はPriwatt GmbHの倒産手続きを2026年10月末に開始しました。ショップは販売者として別会社のPriwatt Energiesysteme GmbHを記載しています(利用規約は2026年12月23日に読み取った)。本ページは公開報道の要約であり、法的助言ではありません。**
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)と[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)(いずれも2026年11月24日)によると、ライプツィヒ区裁判所は2026年10月末にPriwatt GmbHの倒産手続きを開始しました。pv magazineは、同社が
+- それ以前の保全段階の日付は報道で異なります。[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)と[pv magazine(2026年5月4日)](https://www.pv-magazine.de/2026/05/04/pr
+- [priwatt.de](https://priwatt.de/impressum)の法的表示と利用規約(2026年12月23日に読み取った)は、ショップの運営会社としてPriwatt Energiesysteme GmbH(Bad Oeynhausen、HRB 21133)を記載しています。2026年5月4日にpv magazineが伝えた管財人の説明によると、同社は支払不能ではありません。
+- [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)(2026年8月9日)は、Priwatt Energiesysteme GmbHに対する購入者の権利は法的に未解決とし、新規注文には残存リスクがあるとしています。
+- pv magazineとSolarserver(2026年11月24日)によると、Priwattグループの別会社Mission Zero GmbHは2026年11月9日から暫定的な倒産手続き中です。ショップのトップページ(2026年12月23日に読み取った)は、Mission Zeroを設置のパートナーとして挙げています。
+- ショップのキット一覧ページ(2026年12月23日に読み取った)には、189 €(モジュール1枚、蓄電なし)から949 €(モジュール4枚、GoodWe Athena蓄電付き)までのキットが載っています。PromptQuorumは注文もテストもしていません。
+- 2026年12月23日に読み取った報道の内容です。[pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)と[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)(いずれも2026年11月24日)は、ライプツィヒ区裁判所がPriwatt GmbHの財産について2026年10月末に倒
+- 保全段階の開始時期は報道で異なります。[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)(2026年8月12日付のページ)と[pv magazine(2026年5月4日)](https://www.pv-magazine.de
+- [pv magazine(2026年5月4日)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/)によると、管財人は代表者の説明を伝える形で、ショップpriwatt.deは2026年4月1日からPriwatt Energiesysteme GmbHが利用しており、同社は支払不能ではないと述べています。priwatt.deの[法的表示](https://priwatt.de/impressum)と[利用規約](https://priwatt.de/agb)(2026年12月23日
+- PromptQuorumは2026年11月24日より後の報道を見つけておらず、priwattのテストも行っていません。本ページは公開報道の要約であり、法的助言ではありません。
+- 報道には3つの会社が登場します。請求書とショップの利用規約に書かれた社名が、契約の相手方を示します。
+- Priwatt GmbH(現Prileads Marketing GmbH)
+- 2026年10月末に手続き開始(pv magazine)
+- Priwatt Energiesysteme GmbH
+- 管財人は支払不能でないと説明(pv magazine)
+- 2026年11月9日から暫定手続き(pv magazine)
+- Priwatt Energiesysteme GmbHの所在地と登記情報は、[priwatt.deの法的表示](https://priwatt.de/impressum)(2026年12月23日に読み取った)によります。PromptQuorumは、他の2社の商業登記は読んでいません。
+- [会社概要ページ](https://priwatt.de/ueber-uns)(2026年12月23日に読み取った)で、priwattは構想が2020年8月にライプツィヒで生まれたこと、現在は4,000 m²超の倉庫に製品を保管していることを述べています。このページと[トップページ](https://priwatt.de/)には、日付のない自社申告の数字もあり、報道で取り上げられた回数は640回超、顧客は80,000人超とされています。PromptQuorumはこれらの数字を独立して確認できていません。会社概要ページのプレスのティーザーは、Lukas Hoffmeier氏、その弟のNiklas
+- priwattはプラグイン式ソーラーキットのドイツのブランドで、以前の販売者であるライプツィヒのPriwatt GmbHは、pv magazine(2026年11月24日)によると倒産手続き中です。
+- この名前を持つ会社は2つあります。手続き中のライプツィヒの会社と、ショップ規約が販売者として記載するBad Oeynhausenの会社です。
+- 2020年8月:priwattの会社概要ページによると、会社の構想がライプツィヒで生まれました。
+- 2025年6月16日:[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/)が掲載した企業リリースが、Fox ESSと共同開発した蓄電池Avocado Orbit Mを発表しました。
+- 2025年8月26日:[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/)が掲載した企業リリースが、AIKO製モジュールのキットを発表しました。販売開始は2025年9月1日です。
+- 2026年4月1日:管財人が代表者の説明として伝えるところでは、Priwatt Energiesysteme GmbHがショップpriwatt.deの利用を開始しました。
+- 2026年4月7日:Verbraucherzentrale Niedersachsenとpv magazine(2026年5月4日)が、Priwatt GmbHの保全手続きにおけるライプツィヒ区裁判所の決定の日付としています。
+- 2026年5月:管財人によると、Priwatt GmbHの事業が停止しました(pv magazine、2026年11月24日)。
+- 2026年10月末:ライプツィヒ区裁判所がPriwatt GmbHの倒産手続きを開始しました(pv magazineとSolarserver、2026年11月24日)。
+- 2026年11月9日:Mission Zero GmbHが暫定的な倒産手続きに入りました(pv magazineとSolarserver)。
+- 2026年11月24日:管財人がPriwatt GmbHの残り在庫を一括で売りに出しました。
+- ショップの[キット一覧ページ](https://priwatt.de/balkonkraftwerke/)(2026年12月23日に読み取った)には、次のキットが載っています。「ab」(〜から)の価格は掲載されている最低価格(ユーロ)です。ページには各キットに、表示のない高い方の2つ目の価格も出ていますが、PromptQuorumは使っていません。
+- どのキットも最大800 Wのインバーター付きで掲載されていますが、インバーターの型番は書かれていません。トップページには、価格の載っていない3.84 kWh蓄電付きのセットもあります。[商品ページ](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1)によると、ショップは通常のメーカー保証に加え、モジュールに30年のリニア出力保証と30日間の撤回権を付けています。[利用規約](https://priwatt.de/agb)(第12条)は法定の瑕疵担保責任に触れています。PromptQuoru
+- キット一覧ページ(2026年12月23日に読み取った)は、priwattをDACH地域の事業者として紹介し、配送会社のロゴ(DHL、Rhenus、GO Express、DPD)を表示していますが、PromptQuorumは2026年12月23日に配送先の国を列挙したページを見つけられませんでした。[FAQページ](https://priwatt.de/faq)にはオーストリアへの注文とスイス在住の場合の質問が載っていますが、読み取ったテキストに回答は含まれていませんでした。[利用規約](https://priwatt.de/agb)(第6条)は、EU加盟国への配送にだけ触れ、国名は挙げていませ
+- 2026年12月23日に読み取ったページでは、priwattはpriBasic、priBalcony、priFlat(陸屋根と庭)、priWall(ファサード)、priRoof(勾配屋根)という独自の商品名で完成キットを販売しており、各キットにはモジュール、最大800 Wのインバーター、任意の蓄電が付きます。priwattがモジュールやインバーターを自社で製造していると述べているページは、PromptQuorumには見つかりませんでした。
+- 2026年12月23日に読み取ったショップのページは、Athena蓄電池のブランドとしてGoodWeを挙げています([GoodWeのプロフィール](/ja/balcony-solar/goodwe-balcony-solar)を参照)。2025年にpv magazineが掲載した企業リリースは、蓄電池Avocado Orbit Mの開発パートナーとしてFox ESSを、2025年9月1日から販売されるキットのモジュールパートナーとしてAIKOを挙げています。2026年12月23日に読み取ったトップページとpriBasicの商品ページには、どちらも載っていません。トップページは太陽光とヒートポン
+- [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)(2026年8月12日付のページ)は、Priwatt GmbHが注文の配送、クレーム、返金の対応をできなくなったと述べ、顧客にできるだけ早く請求内容をメールで保全管財人へ送るよ
+- 不足している部品については、書面で一覧にして期限(通常は14日)を設定するよう助言しています。期限を過ぎれば、一般に契約を撤回して返金を求められるとしています。
+- また、販売者がどの部品を売っているかを正確に見ること、他の顧客の体験を調べること、全額の前払いをしないこと、届いたらすぐに欠品や破損がないか確かめることも助言しています。
+- 自宅、オンライン、電話で結んだ契約には14日間の撤回権があるとしています。priwatt.deの[利用規約](https://priwatt.de/agb)(第4条、2026年12月23日に読み取った)は、納品から30日間に延長した撤回権を定めています。
+- priwatt.deの利用規約は販売者としてPriwatt Energiesysteme GmbHを挙げており、どの会社が契約の相手方かは請求書に示されます。
+- これは公開情報の要約であり、法的助言ではありません。
+- [Stiftung Warentestのプレスリリース](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)(6/2025号)によると、テストした8台のベランダ用キットのうち2台が総合評価「良い」、5台は強風で架台が曲がったり折れたりするおそれがあるとして「mangelhaft」(不十分)でした。[test.deのページ](https://www.test.de/Balko
+- 手続きの前に、[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)は、配送が不完全であることや問い合わせに返答がないことへの苦情を報告しています。例として、2025年2月に注文して前払いした増設セットが挙げられています。
+- PromptQuorumはTrustpilotのプロフィールを読めず(アクセス拒否)、顧客評価は載せていません。
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)と[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)(2026年11月24日)によると、ライプツィヒ区裁判所は2026年10月末にPriwatt GmbHの倒産手続きを開始しました。pv magazineは、同社が現在Pr
+- 現在priwattのショップを運営しているのはどの会社ですか?
+- priwatt.deの[法的表示](https://priwatt.de/impressum)と[利用規約](https://priwatt.de/agb)(2026年12月23日に読み取った)は、Priwatt Energiesysteme GmbH(Bad Oeynhausen、Amtsgericht Bad Oeynhausen HRB 21133、業務執行者Kay Theuer氏)を挙げています。管財人によると、同社は2026年4月1日からショップを利用しています。
+- priwattは誰が創業し、Lukas HoffmeierとNiklas Hoffmeierとは誰ですか?
+- priwattの[会社概要ページ](https://priwatt.de/ueber-uns)は、構想が2020年8月にライプツィヒで生まれたと述べ、Lukas Hoffmeier氏、その弟のNiklas氏、Kay Theuer氏をスタートアップに関連して挙げるプレスのティーザーを載せています。PromptQuorumはこのページを2026年12月23日に読み取りましたが、商業登記は読んでいません。
+- 2026年12月23日に読み取った際、ショップはオンラインで開いていました。PromptQuorumは注文していません。[cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)(2026年8月9日)は、Priwatt Energiesysteme GmbHに対する購入者の権利が法的に未解決であるため、新規注文には残存リスクがあるとしています。Verbraucherzentrale Niedersachsenは全額の前払いをしないよう助言しています。PromptQuorumは購入を勧めることも控えること
+- 以前Priwatt GmbHに注文しました。どうすればよいですか?
+- [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)によると、Priwatt GmbHは配送、クレーム、返金の対応をできなくなっています。請求内容をメールで管財人に送ること、部品が不足している場合は書面で期限(通常14日)を設定
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)は、Mission Zero GmbHをPriwattグループの別会社で、法人顧客にヒートポンプやテナント向け電力システムを販売し、従業員は約15人と説明しています。同社は2026年11月9日から暫定的な倒産手続き中で、法律事務所は当初の調査結果として経営陣内の意見の相違を背景に挙げています。priwattのトップページ(2026年12月23日に読み取った)は、Mission Zero
+- priwattはオーストリア、スイス、日本などへ配送しますか?
+- PromptQuorumは2026年12月23日に、日本を含め配送先の国を列挙したページを見つけられませんでした。[FAQページ](https://priwatt.de/faq)にはオーストリアとスイスへの注文に関する質問が載っていますが、読み取ったテキストに回答はなく、キット一覧ページはpriwattをDACH地域の事業者と紹介しています。ドイツ国外から注文する前に、ショップへお問い合わせください。
+- [キット一覧ページ](https://priwatt.de/balkonkraftwerke/)(2026年12月23日に読み取った)の掲載価格は、蓄電なしのモジュール1枚で189 €から、GoodWe Athena 1.92 kWh蓄電付きのモジュール4枚で949 €までです。ページには各キットに表示のない高い方の2つ目の価格も出ています。カートの価格をご覧ください。
+- Stiftung Warentestは6/2025号で、Priwatt priFlat Duoをベランダ用キット8台の中に含めました([プレスリリース](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/))。PromptQuorumは有料部分にあるこのモデルの評価を読めておらず、priwattのテストも行っていません。
+- priwattの会社概要ページはライプツィヒを発祥の地としており、pv magazineはPriwatt GmbHをライプツィヒの会社と説明しています。ショップの法的表示(2026年12月23日に読み取った)は、Priwatt Energiesysteme GmbHの所在地をBad Oeynhausenとしています。
+- priwatt公司简介：据报道，莱比锡地方法院于2026年开启Priwatt GmbH的破产程序，而商店在条款中注明由另一家公司销售，本页汇总公开报道。
+- 下单前或有未完成订单、想了解priwatt这家公司的读者
+- priwatt是一家德国插拔式光伏套装销售商，其“关于我们”页面称，这一想法于2020年8月诞生于莱比锡。据pv magazine和Solarserver（2026年11月24日）报道，莱比锡地方法院（Amtsgericht Leipzig）于2026年10月底开启了Priwatt GmbH的破产程序，而商店priwatt.de由另一家公司Priwatt Energiesysteme GmbH使用，破产管理人称该公司并未破产。PromptQuorum于2026年12月23日读取了这些来源，并未测试priwatt。
+- **据pv magazine（2026年11月24日）报道，莱比锡地方法院于2026年10月底开启了Priwatt GmbH的破产程序。商店注明的销售方是另一家公司Priwatt Energiesysteme GmbH（条款读取于2026年12月23日）。本页汇总公开报道，不构成法律意见。**
+- 据[pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)和[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)（均为2026年11月24日）报道，莱比锡地方法院于2026年10月底开启了Priwatt GmbH的破产程序；pv magazine称该公司现以Prileads Ma
+- 此前预备阶段的日期各报道不一：[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)和[pv magazine（2026年5月4日）](https://www.pv-magazine.de/2026/05/04/priwatt-m
+- [priwatt.de](https://priwatt.de/impressum)的法律声明和条款（读取于2026年12月23日）将Priwatt Energiesysteme GmbH（Bad Oeynhausen，HRB 21133）列为商店背后的公司；据pv magazine于2026年5月4日转述的破产管理人说法，该公司并未破产。
+- [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)（2026年8月9日）称，买家对Priwatt Energiesysteme GmbH的权利在法律上尚未明确，新订单存在剩余风险。
+- 据pv magazine和Solarserver（2026年11月24日）报道，Priwatt集团的另一家公司Mission Zero GmbH自2026年11月9日起处于预备破产程序；商店首页（读取于2026年12月23日）将Mission Zero列为安装合作伙伴。
+- 商店的套装页面（读取于2026年12月23日）列出的套装从189 €（1块组件，无储能）到949 €（4块组件，含GoodWe Athena储能）；PromptQuorum没有下单，也没有测试任何产品。
+- 以下为2026年12月23日读取的报道内容：[pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)和[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)（均为2026年11月24日）报道，莱比锡地方法院于2026年10月底就Priwatt GmbH的财产开启了破产程序。据pv 
+- 预备阶段的开始时间各报道不同。[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)（页面日期为2026年8月12日）和[pv magazine（2026年5月4日）](https://www.pv-magazine.de/202
+- 据[pv magazine（2026年5月4日）](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/)报道，破产管理人转述公司负责人的说法称，商店priwatt.de自2026年4月1日起由Priwatt Energiesysteme GmbH使用，并称该公司并未破产。priwatt.de的[法律声明](https://priwatt.de/impressum)和[条款](https://priwatt.de/agb)（读取于2026年12月23日）列出Priwatt Energ
+- PromptQuorum没有找到2026年11月24日之后的报道，也没有测试priwatt。本页汇总公开报道，不构成法律意见。
+- 报道中出现三家公司。发票和商店条款上的公司名称显示合同相对方是谁。
+- Priwatt GmbH（现Prileads Marketing GmbH）
+- 2026年10月底开启程序（pv magazine）
+- Priwatt Energiesysteme GmbH
+- 自2026年11月9日预备程序（pv magazine）
+- Priwatt Energiesysteme GmbH的所在地和登记信息来自[priwatt.de的法律声明](https://priwatt.de/impressum)（读取于2026年12月23日）。PromptQuorum未读取另外两家公司的商业登记。
+- 在[“关于我们”页面](https://priwatt.de/ueber-uns)（读取于2026年12月23日）上，priwatt称这一想法于2020年8月诞生于莱比锡，产品现存放在4,000 m²以上的仓储空间中。该页面和[首页](https://priwatt.de/)还给出了未注明日期的自报数据：超过640次媒体报道、超过80,000名客户。PromptQuorum无法独立证实这些数字。“关于我们”页面上的一则媒体预告提到Lukas Hoffmeier、其弟弟Niklas和Kay Theuer与这家初创公司的关联；法律声明将Kay Theuer列为Priwatt Energiesyst
+- priwatt是德国的插拔式光伏套装品牌，其原销售方莱比锡的Priwatt GmbH据pv magazine（2026年11月24日）报道正处于破产程序中。
+- 有两家公司使用这个名称：处于程序中的莱比锡公司，以及商店条款列为销售方的Bad Oeynhausen公司。
+- 2020年8月：priwatt的“关于我们”页面称，公司的想法诞生于莱比锡。
+- 2025年6月16日：[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/)刊载的公司新闻稿介绍了与Fox ESS共同开发的储能产品Avocado Orbit M。
+- 2025年8月26日：[pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/)刊载的公司新闻稿介绍了采用AIKO组件的套装，自2025年9月1日起销售。
+- 2026年4月1日：据破产管理人转述负责人的说法，Priwatt Energiesysteme GmbH开始使用商店priwatt.de。
+- 2026年4月7日：Verbraucherzentrale Niedersachsen和pv magazine（2026年5月4日）给出的莱比锡地方法院就Priwatt GmbH预备程序作出裁定的日期。
+- 2026年5月：据破产管理人称，Priwatt GmbH的业务停止（pv magazine，2026年11月24日）。
+- 2026年10月底：莱比锡地方法院开启Priwatt GmbH的破产程序（pv magazine和Solarserver，2026年11月24日）。
+- 2026年11月9日：Mission Zero GmbH进入预备破产程序（pv magazine和Solarserver）。
+- 2026年11月24日：破产管理人将Priwatt GmbH的剩余库存作为整体出售。
+- 商店的[套装页面](https://priwatt.de/balkonkraftwerke/)（读取于2026年12月23日）列出以下套装。“ab”价格是列出的最低价格（欧元）；页面还为每个套装显示一个未加标注的较高价格，PromptQuorum未采用。
+- 每个套装均列有最高800 W的逆变器，页面未注明逆变器型号。首页还展示了3.84 kWh储能套装，但未标价。据[产品页面](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1)，商店在常规制造商质保之外，为组件提供30年线性功率保证和30天撤回权；[条款](https://priwatt.de/agb)（第12条）提到法定的瑕疵责任。PromptQuorum没有测试这些套装或保证。
+- 套装页面（读取于2026年12月23日）将priwatt描述为DACH地区的供应商，并显示物流公司标志（DHL、Rhenus、GO Express、DPD），但PromptQuorum在2026年12月23日没有找到列出配送国家的页面。[FAQ页面](https://priwatt.de/faq)列有一个关于向奥地利下单的问题和一个关于居住在瑞士的问题，读取的文本中不含答案。[条款](https://priwatt.de/agb)（第6条）只提到向欧盟成员国的配送，未列出具体国家。读取到的所有价格均以欧元计。
+- 在2026年12月23日读取的页面上，priwatt以自有产品名销售完整套装：priBasic、priBalcony、priFlat（平屋顶和花园）、priWall（立面）和priRoof（斜屋顶），每个套装都含组件、最高800 W的逆变器和可选储能。PromptQuorum没有找到priwatt称自己制造组件或逆变器的页面。
+- 2026年12月23日读取的商店页面将GoodWe列为Athena储能的品牌（参见[GoodWe简介](/zh/balcony-solar/goodwe-balcony-solar)）。pv magazine在2025年刊载的公司新闻稿将Fox ESS列为储能产品Avocado Orbit M的开发合作方，并将AIKO列为自2025年9月1日起销售的套装的组件合作方；2026年12月23日读取的首页和priBasic产品页面均未提及二者。首页将Mission Zero列为光伏和热泵安装的合作伙伴；pv magazine和Solarserver报道称，Mission Zero GmbH自2026
+- [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)（页面日期为2026年8月12日）称，Priwatt GmbH已无法处理订单的发货、投诉和退款，并请客户尽快通过电子邮件向临时破产管理人提交债权主张。
+- 对于缺少的部件，它建议以书面形式列明并设定期限，通常为14天；期限届满后，客户一般可以撤销合同并要求退款。
+- 它还建议准确了解卖方出售的具体部件、查看其他客户的经历、切勿提前支付全款，并在收货后立即检查是否齐全、有无损坏。
+- 它提到，在家中、在线或通过电话订立的合同享有14天撤回权；priwatt.de的[条款](https://priwatt.de/agb)（第4条，读取于2026年12月23日）规定了自交付起30天的延长撤回权。
+- priwatt.de的条款将Priwatt Energiesysteme GmbH列为销售方；发票显示哪家公司是合同相对方。
+- 据[Stiftung Warentest的新闻稿](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)（6/2025期），受测的8套阳台光伏套装中，2套总体评价为良好，5套被评为“mangelhaft”（不合格），原因是其支架在强风下可能弯曲或断裂。[test.de页面](https://www.test.de/Balkonkraftwerke-im-Test-550170
+- 在程序开始之前，[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)报告了关于发货不完整和咨询无人回复的投诉；其示例是2025年2月预付款订购的一套扩展件。
+- PromptQuorum无法读取Trustpilot页面（访问被拒绝），因此不提供客户评分。
+- 据[pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)和[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)（2026年11月24日）报道，莱比锡地方法院于2026年10月底开启了Priwatt GmbH的破产程序；pv magazine称该公司现以Prileads Mark
+- priwatt.de的[法律声明](https://priwatt.de/impressum)和[条款](https://priwatt.de/agb)（读取于2026年12月23日）列出Priwatt Energiesysteme GmbH，Bad Oeynhausen，HRB 21133（Amtsgericht Bad Oeynhausen），负责人Kay Theuer。据破产管理人称，该公司自2026年4月1日起使用该商店。
+- 谁创办了priwatt？Lukas Hoffmeier和Niklas Hoffmeier是谁？
+- priwatt的[“关于我们”页面](https://priwatt.de/ueber-uns)称这一想法于2020年8月诞生于莱比锡，并载有一则媒体预告，提到Lukas Hoffmeier、其弟弟Niklas和Kay Theuer与这家初创公司的关联。PromptQuorum于2026年12月23日读取了该页面，但没有读取商业登记。
+- 读取时（2026年12月23日），商店在线开放；PromptQuorum没有下单。[cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)（2026年8月9日）称，买家对Priwatt Energiesysteme GmbH的权利在法律上尚未明确，因此新订单存在剩余风险；Verbraucherzentrale Niedersachsen建议切勿提前支付全款。PromptQuorum不提供购买建议。
+- 我之前在Priwatt GmbH下过单，该怎么办？
+- 据[Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)称，Priwatt GmbH已无法处理发货、投诉和退款；它建议通过电子邮件向破产管理人提交债权主张，若缺少部件，则先以书面形式设定期限（通常14天）再撤销合同。以上不构成法律
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)将Mission Zero GmbH描述为Priwatt集团的另一家公司，曾向商业客户销售热泵和租户电力系统，约有15名员工；它自2026年11月9日起处于预备破产程序，律师事务所根据初步调查认为这与管理层内部的分歧有关。priwatt首页（读取于2026年12月23日）将Mission Zero列为安装合作伙伴。
+- PromptQuorum在2026年12月23日没有找到列出配送国家的页面。[FAQ页面](https://priwatt.de/faq)列有关于向奥地利和瑞士下单的问题，但读取的文本中不含答案，套装页面则将priwatt描述为DACH地区的供应商。从德国以外下单前，请先向商店询问。
+- 在[套装页面](https://priwatt.de/balkonkraftwerke/)（读取于2026年12月23日）上，标价从1块组件、无储能的189 €起，到4块组件、含1.92 kWh GoodWe Athena储能的949 €。页面还为每个套装显示一个未加标注的较高价格。请以购物车中的价格为准。
+- Stiftung Warentest在6/2025期把Priwatt priFlat Duo列入8套阳台光伏套装之中（[新闻稿](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)）。该型号的评分在付费墙之后，PromptQuorum无法读取，也没有测试priwatt。
+- priwatt的“关于我们”页面将莱比锡列为起源地，pv magazine将Priwatt GmbH描述为莱比锡公司。商店的法律声明（读取于2026年12月23日）给出Priwatt Energiesysteme GmbH的所在地为Bad Oeynhausen。
+- Perfil de priwatt: situación concursal y operador de la tienda
+- Perfil de priwatt: concurso y operador de la tienda
+- Perfil de priwatt: según la prensa, el Amtsgericht Leipzig abrió en 2026 el concurso de Priwatt GmbH; la tienda indica otra sociedad vendedora.
+- Lectores que investigan priwatt antes de comprar o con un pedido pendiente
+- priwatt es un vendedor alemán de kits solares enchufables; su página «Sobre nosotros» indica que la idea nació en Leipzig en agosto de 2020. Según pv magazine y Solarserver (24 de noviembre de 2026), el Amtsgericht Leipzig abrió a finales de octubre de 2026 el procedimiento de insolvencia de Priwatt
+- **Según pv magazine (24 de noviembre de 2026), el Amtsgericht Leipzig abrió a finales de octubre de 2026 el concurso de Priwatt GmbH. La tienda indica otra vendedora, Priwatt Energiesysteme GmbH (condiciones leídas el 23 de diciembre de 2026). Resumen de informes públicos, no asesoramiento jurídico.
+- Según [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) y [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (ambos del 24 de noviembre de 2026), el Amtsgericht Leipzig abrió a finales 
+- Las fechas de la fase preliminar difieren: la [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) y [pv magazine (4 de mayo de 2026)](https
+- El aviso legal y las condiciones de [priwatt.de](https://priwatt.de/impressum), leídos el 23 de diciembre de 2026, nombran a Priwatt Energiesysteme GmbH (Bad Oeynhausen, HRB 21133) como la sociedad detrás de la tienda; según el administrador concursal, citado por pv magazine el 4 de mayo de 2026, no
+- [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 de agosto de 2026) describe los derechos de los clientes frente a Priwatt Energiesysteme GmbH como jurídicamente sin aclarar y ve un riesgo residual en los pedidos nuevos.
+- Según pv magazine y Solarserver (24 de noviembre de 2026), Mission Zero GmbH, otra sociedad del grupo Priwatt, está en procedimiento de insolvencia preliminar desde el 9 de noviembre de 2026; la página de inicio de la tienda, leída el 23 de diciembre de 2026, nombra a Mission Zero como socio de inst
+- La página de kits de la tienda, leída el 23 de diciembre de 2026, lista kits desde 189 € (un módulo, sin almacenamiento) hasta 949 € (cuatro módulos con almacenamiento GoodWe Athena); PromptQuorum no pidió ni probó nada.
+- Situación concursal y operador de la tienda
+- Situación según los informes leídos el 23 de diciembre de 2026: [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) y [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (ambos del 24 de n
+- El inicio de la fase preliminar se indica de forma distinta. La [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (página fechada el 12 d
+- Según [pv magazine (4 de mayo de 2026)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/), el administrador afirma, en nombre del gerente, que la tienda priwatt.de la usa desde el 1 de abril de 2026 Priwatt Energiesysteme GmbH, a la que describe como no insolvente. 
+- PromptQuorum no encontró ningún informe posterior al 24 de noviembre de 2026 y no probó priwatt. Esta página resume informes públicos y no es asesoramiento jurídico.
+- En los informes aparecen tres sociedades. El nombre de la factura y de las condiciones de la tienda indica quién es la parte contratante.
+- Priwatt GmbH (ahora Prileads Marketing GmbH)
+- Anterior vendedora de kits priwatt
+- Procedimiento abierto a fin de oct. 2026 (pv magazine)
+- Priwatt Energiesysteme GmbH
+- Vendedora nombrada en las condiciones de la tienda
+- No insolvente según el administrador (pv magazine)
+- Sociedad del grupo; la tienda la nombra para instalar
+- Preliminar desde el 9 nov. 2026 (pv magazine)
+- La sede y los datos de registro de Priwatt Energiesysteme GmbH proceden del [aviso legal de priwatt.de](https://priwatt.de/impressum), leído el 23 de diciembre de 2026. PromptQuorum no leyó las inscripciones en el registro mercantil de las otras dos sociedades.
+- priwatt: resumen de la empresa
+- En su [página «Sobre nosotros»](https://priwatt.de/ueber-uns), leída el 23 de diciembre de 2026, priwatt indica que la idea nació en Leipzig en agosto de 2020 y que sus productos se almacenan ahora en más de 4000 m². Esa página y la [página de inicio](https://priwatt.de/) dan además cifras propias s
+- priwatt es una marca alemana de kits solares enchufables cuya anterior vendedora, Priwatt GmbH de Leipzig, está en procedimiento de insolvencia según pv magazine (24 de noviembre de 2026).
+- Dos sociedades llevan el nombre: la de Leipzig, en procedimiento, y la de Bad Oeynhausen, que las condiciones de la tienda nombran como vendedora.
+- Agosto de 2020: la página «Sobre nosotros» de priwatt indica que la idea de la empresa nació en Leipzig.
+- 16 de junio de 2025: un comunicado de empresa publicado por [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/) presenta el almacenamiento Avocado Orbit M, desarrollado c
+- 26 de agosto de 2025: un comunicado de empresa publicado por [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/) presenta un kit con módulos AIKO, a la venta desde el 1 de septiembre de 2025.
+- 1 de abril de 2026: según el administrador, que transmite lo dicho por el gerente, Priwatt Energiesysteme GmbH empieza a usar la tienda priwatt.de.
+- 7 de abril de 2026: la Verbraucherzentrale Niedersachsen y pv magazine (4 de mayo de 2026) dan esta fecha para la resolución del Amtsgericht Leipzig en el procedimiento preliminar de Priwatt GmbH.
+- Mayo de 2026: según el administrador, cesa la actividad de Priwatt GmbH (pv magazine, 24 de noviembre de 2026).
+- Finales de octubre de 2026: el Amtsgericht Leipzig abre el procedimiento de insolvencia de Priwatt GmbH (pv magazine y Solarserver, 24 de noviembre de 2026).
+- 9 de noviembre de 2026: Mission Zero GmbH entra en procedimiento de insolvencia preliminar (pv magazine y Solarserver).
+- 24 de noviembre de 2026: el administrador ofrece las existencias restantes de Priwatt GmbH como un solo lote.
+- Gama de kits y precios listados
+- La [página de kits](https://priwatt.de/balkonkraftwerke/) de la tienda, leída el 23 de diciembre de 2026, lista estos kits. Los precios «ab» (desde) son los precios más bajos listados, en euros; la página muestra además para cada kit un segundo precio más alto sin etiqueta, que PromptQuorum no usa.
+- 2, hasta 1000 W, soporte de barandilla
+- priBasic con almacenamiento
+- priBasic Duo con almacenamiento
+- priBalcony Duo con almacenamiento
+- 2, hasta 1000 W, soporte de barandilla
+- priBasic Quattro con almacenamiento
+- Cada kit figura con un inversor de hasta 800 W; la página no nombra ningún modelo de inversor. La página de inicio muestra además kits con almacenamiento de 3,84 kWh sin precio. Según la [ficha de producto](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1), la tienda ofr
+- Mercados y países de entrega
+- La página de kits, leída el 23 de diciembre de 2026, describe a priwatt como proveedor de la región DACH y muestra logotipos de transportistas (DHL, Rhenus, GO Express, DPD), pero PromptQuorum no encontró el 23 de diciembre de 2026 ninguna página que enumere los países de entrega. La [página de preg
+- En las páginas leídas el 23 de diciembre de 2026, priwatt vende kits completos con nombres de producto propios: priBasic, priBalcony, priFlat (tejado plano y jardín), priWall (fachada) y priRoof (tejado inclinado), cada uno con módulos, un inversor de hasta 800 W y almacenamiento opcional. PromptQuo
+- Socios de almacenamiento y de instalación nombrados
+- Las páginas de la tienda leídas el 23 de diciembre de 2026 nombran a GoodWe como marca del almacenamiento Athena (véase el [perfil de GoodWe](/es/balcony-solar/goodwe-balcony-solar)). Comunicados de empresa publicados por pv magazine en 2025 nombran a Fox ESS como socio de desarrollo del almacenamie
+- Qué aconseja la Verbraucherzentrale
+- La [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (página fechada el 12 de agosto de 2026) indica que Priwatt GmbH ya no puede tramita
+- Para las piezas que faltan, aconseja enumerarlas por escrito y fijar un plazo, normalmente de 14 días; pasado el plazo, el cliente puede por lo general desistir del contrato y reclamar el reembolso.
+- También aconseja comprobar con exactitud qué componentes vende un proveedor, leer las experiencias de otros clientes, no pagar nunca el importe completo por adelantado y revisar de inmediato que la entrega esté completa y sin daños.
+- Cita un derecho de desistimiento de 14 días para contratos celebrados en casa, en línea o por teléfono; las [condiciones](https://priwatt.de/agb) de priwatt.de (§ 4, leídas el 23 de diciembre de 2026) prevén un derecho de desistimiento ampliado de 30 días desde la entrega.
+- Las condiciones de priwatt.de nombran a Priwatt Energiesysteme GmbH como vendedora; la factura indica qué sociedad es la parte contratante.
+- Esto resume fuentes públicas y no es asesoramiento jurídico.
+- Pruebas independientes y reclamaciones
+- Según el [comunicado de la Stiftung Warentest](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/) del número 6/2025, dos de los ocho kits de balcón probados obtuvieron una buena valoración global y cinco recibiero
+- Antes del procedimiento, la [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) comunicó quejas por entregas incompletas y consultas sin re
+- PromptQuorum no pudo leer el perfil de Trustpilot (acceso denegado) y no indica ninguna valoración de clientes.
+- ¿Está priwatt en insolvencia?
+- Según [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) y [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (24 de noviembre de 2026), el Amtsgericht Leipzig abrió a finales de octubre
+- ¿Quién gestiona hoy la tienda priwatt?
+- El [aviso legal](https://priwatt.de/impressum) y las [condiciones](https://priwatt.de/agb) de priwatt.de, leídos el 23 de diciembre de 2026, nombran a Priwatt Energiesysteme GmbH, Bad Oeynhausen, HRB 21133 (Amtsgericht Bad Oeynhausen), gerente Kay Theuer. Según el administrador, la sociedad usa la t
+- ¿Quién fundó priwatt y quiénes son Lukas y Niklas Hoffmeier?
+- La [página «Sobre nosotros»](https://priwatt.de/ueber-uns) de priwatt indica que la idea nació en Leipzig en agosto de 2020 e incluye un avance de prensa que nombra a Lukas Hoffmeier, a su hermano Niklas y a Kay Theuer en relación con la start-up. PromptQuorum leyó la página el 23 de diciembre de 20
+- ¿Puedo seguir pidiendo en priwatt?
+- La tienda estaba en línea el 23 de diciembre de 2026; PromptQuorum no hizo ningún pedido. [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 de agosto de 2026) ve un riesgo residual en los pedidos nuevos, porque los derechos de los compradores frente a Priwatt Energiesyst
+- Pedí antes a Priwatt GmbH. ¿Qué puedo hacer?
+- Según la [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356), Priwatt GmbH ya no puede tramitar entregas, reclamaciones ni reembolsos; acon
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) describe a Mission Zero GmbH como otra sociedad del grupo Priwatt, que vendía bombas de calor y sistemas de autoconsumo para inquilinos a clientes comerciales y tiene unos 15 empleados; está en
+- ¿Envía priwatt a Austria, Suiza u otros países?
+- PromptQuorum no encontró el 23 de diciembre de 2026 ninguna página que enumere los países de entrega. La [página de preguntas frecuentes](https://priwatt.de/faq) lista preguntas sobre pedir a Austria y a Suiza sin que las respuestas estuvieran en el texto leído, y la página de kits describe a priwat
+- ¿Cuánto cuestan los kits de priwatt?
+- En la [página de kits](https://priwatt.de/balkonkraftwerke/), leída el 23 de diciembre de 2026, los precios listados empiezan en 189 € por un módulo sin almacenamiento y llegan a 949 € por cuatro módulos con almacenamiento GoodWe Athena de 1,92 kWh. La página muestra además para cada kit un segundo 
+- ¿Se ha probado priwatt de forma independiente?
+- La Stiftung Warentest incluyó el Priwatt priFlat Duo entre ocho kits de balcón en el número 6/2025 ([comunicado](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)). PromptQuorum no pudo leer la nota de ese modelo
+- ¿Tiene priwatt su sede en Leipzig?
+- La página «Sobre nosotros» de priwatt nombra Leipzig como origen, y pv magazine describe a Priwatt GmbH como una sociedad de Leipzig. El aviso legal de la tienda, leído el 23 de diciembre de 2026, indica para Priwatt Energiesysteme GmbH una sede en Bad Oeynhausen.
+- Perfil da priwatt: situação de insolvência e operadora da loja
+- Perfil da priwatt: insolvência e operadora da loja
+- Perfil da priwatt: segundo a imprensa, o Amtsgericht Leipzig abriu em 2026 a insolvência da Priwatt GmbH; os termos indicam outra empresa vendedora.
+- Leitores que pesquisam a priwatt antes de comprar ou com um pedido em aberto
+- A priwatt é uma vendedora alemã de kits solares plug-in; a página «Sobre nós» diz que a ideia surgiu em Leipzig em agosto de 2020. Segundo a pv magazine e o Solarserver (24 de novembro de 2026), o Amtsgericht Leipzig abriu no fim de outubro de 2026 o processo de insolvência da Priwatt GmbH, enquanto
+- **Segundo a pv magazine (24 de novembro de 2026), o Amtsgericht Leipzig abriu no fim de outubro de 2026 a insolvência da Priwatt GmbH. A loja indica outra vendedora, Priwatt Energiesysteme GmbH (termos lidos em 23 de dezembro de 2026). Resumo de relatos públicos, sem aconselhamento jurídico.**
+- priwatt: fatos principais
+- Segundo a [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) e o [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (ambos de 24 de novembro de 2026), o Amtsgericht Leipzig abriu no fim 
+- As datas da fase preliminar divergem: a [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) e a [pv magazine (4 de maio de 2026)](https://w
+- O aviso legal e os termos de [priwatt.de](https://priwatt.de/impressum), lidos em 23 de dezembro de 2026, citam a Priwatt Energiesysteme GmbH (Bad Oeynhausen, HRB 21133) como a empresa por trás da loja; segundo o administrador, citado pela pv magazine em 4 de maio de 2026, ela não é insolvente.
+- O [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 de agosto de 2026) descreve os direitos dos clientes diante da Priwatt Energiesysteme GmbH como juridicamente indefinidos e vê um risco residual em pedidos novos.
+- Segundo a pv magazine e o Solarserver (24 de novembro de 2026), a Mission Zero GmbH, outra empresa do grupo Priwatt, está em processo de insolvência preliminar desde 9 de novembro de 2026; a página inicial da loja, lida em 23 de dezembro de 2026, cita a Mission Zero como parceira de instalação.
+- A página de kits da loja, lida em 23 de dezembro de 2026, lista kits de € 189 (um módulo, sem armazenamento) a € 949 (quatro módulos com armazenamento GoodWe Athena); a PromptQuorum não pediu nem testou nada.
+- Situação de insolvência e operadora da loja
+- Situação conforme os relatos lidos em 23 de dezembro de 2026: a [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) e o [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (ambos de 24 de 
+- O início da fase preliminar é informado de modo diferente. A [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (página de 12 de agosto de
+- Segundo a [pv magazine (4 de maio de 2026)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/), o administrador afirma, repassando uma declaração do diretor, que a loja priwatt.de é usada desde 1º de abril de 2026 pela Priwatt Energiesysteme GmbH, que ele descreve co
+- A PromptQuorum não encontrou nenhum relato posterior a 24 de novembro de 2026 e não testou a priwatt. Esta página resume relatos públicos e não é aconselhamento jurídico.
+- Três empresas aparecem nos relatos. O nome na nota fiscal e nos termos da loja mostra quem é a parte contratante.
+- Priwatt GmbH (agora Prileads Marketing GmbH)
+- Antiga vendedora de kits priwatt
+- Processo aberto no fim de out. 2026 (pv magazine)
+- Priwatt Energiesysteme GmbH
+- Vendedora citada nos termos da loja
+- Não insolvente, segundo o administrador (pv magazine)
+- Empresa do grupo; loja a cita para instalação
+- Preliminar desde 9 nov. 2026 (pv magazine)
+- A sede e os dados de registro da Priwatt Energiesysteme GmbH vêm do [aviso legal de priwatt.de](https://priwatt.de/impressum), lido em 23 de dezembro de 2026. A PromptQuorum não leu os registros comerciais das outras duas empresas.
+- Na [página «Sobre nós»](https://priwatt.de/ueber-uns), lida em 23 de dezembro de 2026, a priwatt diz que a ideia surgiu em Leipzig em agosto de 2020 e que seus produtos agora ficam armazenados em mais de 4.000 m². Essa página e a [página inicial](https://priwatt.de/) trazem também números próprios s
+- A priwatt é uma marca alemã de kits solares plug-in cuja antiga vendedora, a Priwatt GmbH de Leipzig, está em processo de insolvência segundo a pv magazine (24 de novembro de 2026).
+- Duas empresas levam o nome: a de Leipzig, em processo, e a de Bad Oeynhausen, que os termos da loja citam como vendedora.
+- Agosto de 2020: a página «Sobre nós» da priwatt diz que a ideia da empresa surgiu em Leipzig.
+- 16 de junho de 2025: um comunicado da empresa publicado pela [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/) apresenta o armazenamento Avocado Orbit M, desenvolvido c
+- 26 de agosto de 2025: um comunicado da empresa publicado pela [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/) apresenta um kit com módulos AIKO, à venda a partir de 1º de setembro de 2025.
+- 1º de abril de 2026: segundo o administrador, que repassa o que disse o diretor, a Priwatt Energiesysteme GmbH passa a usar a loja priwatt.de.
+- 7 de abril de 2026: a Verbraucherzentrale Niedersachsen e a pv magazine (4 de maio de 2026) indicam essa data para a decisão do Amtsgericht Leipzig no processo preliminar da Priwatt GmbH.
+- Maio de 2026: segundo o administrador, as operações da Priwatt GmbH são encerradas (pv magazine, 24 de novembro de 2026).
+- Fim de outubro de 2026: o Amtsgericht Leipzig abre o processo de insolvência da Priwatt GmbH (pv magazine e Solarserver, 24 de novembro de 2026).
+- 9 de novembro de 2026: a Mission Zero GmbH entra em processo de insolvência preliminar (pv magazine e Solarserver).
+- 24 de novembro de 2026: o administrador oferece o estoque restante da Priwatt GmbH como um único lote.
+- Linha de kits e preços listados
+- A [página de kits](https://priwatt.de/balkonkraftwerke/) da loja, lida em 23 de dezembro de 2026, lista estes kits. Os preços «ab» (a partir de) são os menores preços listados, em euros; a página mostra ainda, para cada kit, um segundo preço mais alto sem rótulo, que a PromptQuorum não usa.
+- 2, até 1.000 W, suporte de guarda-corpo
+- priBasic com armazenamento
+- priBasic Duo com armazenamento
+- priBalcony Duo com armazenamento
+- 2, até 1.000 W, suporte de guarda-corpo
+- priBasic Quattro com armazenamento
+- Cada kit é listado com um inversor de até 800 W; a página não cita nenhum modelo de inversor. A página inicial mostra ainda kits com armazenamento de 3,84 kWh, sem preço. Segundo a [página do produto](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1), a loja oferece, alé
+- Mercados e países de entrega
+- A página de kits, lida em 23 de dezembro de 2026, descreve a priwatt como fornecedora da região DACH e mostra logotipos de transportadoras (DHL, Rhenus, GO Express, DPD), mas a PromptQuorum não encontrou em 23 de dezembro de 2026 nenhuma página que liste os países de entrega. A [página de perguntas 
+- Nas páginas lidas em 23 de dezembro de 2026, a priwatt vende kits completos com nomes de produto próprios: priBasic, priBalcony, priFlat (telhado plano e jardim), priWall (fachada) e priRoof (telhado inclinado), cada um com módulos, um inversor de até 800 W e armazenamento opcional. A PromptQuorum n
+- Parceiros de armazenamento e instalação citados
+- As páginas da loja lidas em 23 de dezembro de 2026 citam a GoodWe como marca do armazenamento Athena (veja o [perfil da GoodWe](/pt/balcony-solar/goodwe-balcony-solar)). Comunicados da empresa publicados pela pv magazine em 2025 citam a Fox ESS como parceira de desenvolvimento do armazenamento Avoca
+- O que a Verbraucherzentrale aconselha
+- A [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (página de 12 de agosto de 2026) diz que a Priwatt GmbH não consegue mais tratar entr
+- Para peças faltantes, aconselha listá-las por escrito e fixar um prazo, normalmente de 14 dias; depois do prazo, o cliente em geral pode se desvincular do contrato e exigir o reembolso.
+- Aconselha também verificar exatamente quais componentes um vendedor oferece, ler as experiências de outros clientes, nunca pagar o valor total adiantado e conferir imediatamente se a entrega está completa e sem danos.
+- Cita um direito de arrependimento de 14 dias para contratos fechados em casa, on-line ou por telefone; os [termos](https://priwatt.de/agb) de priwatt.de (§ 4, lidos em 23 de dezembro de 2026) preveem um direito de arrependimento ampliado de 30 dias a partir da entrega.
+- Os termos de priwatt.de citam a Priwatt Energiesysteme GmbH como vendedora; a nota fiscal mostra qual empresa é a parte contratante.
+- Isto resume fontes públicas e não é aconselhamento jurídico.
+- Testes independentes e reclamações
+- Segundo o [comunicado da Stiftung Warentest](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/) sobre a edição 6/2025, dois de oito kits de varanda testados receberam avaliação geral boa e cinco receberam «mangelh
+- Antes do processo, a [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) relatou reclamações sobre entregas incompletas e consultas sem res
+- A PromptQuorum não conseguiu ler o perfil no Trustpilot (acesso recusado) e não informa nenhuma avaliação de clientes.
+- A priwatt está insolvente?
+- Segundo a [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) e o [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (24 de novembro de 2026), o Amtsgericht Leipzig abriu no fim de outubr
+- Quem opera a loja priwatt hoje?
+- O [aviso legal](https://priwatt.de/impressum) e os [termos](https://priwatt.de/agb) de priwatt.de, lidos em 23 de dezembro de 2026, citam a Priwatt Energiesysteme GmbH, Bad Oeynhausen, HRB 21133 (Amtsgericht Bad Oeynhausen), diretor Kay Theuer. Segundo o administrador, a empresa usa a loja desde 1º 
+- Quem fundou a priwatt e quem são Lukas e Niklas Hoffmeier?
+- A [página «Sobre nós»](https://priwatt.de/ueber-uns) da priwatt diz que a ideia surgiu em Leipzig em agosto de 2020 e traz um teaser de imprensa que cita Lukas Hoffmeier, seu irmão Niklas e Kay Theuer em ligação com a start-up. A PromptQuorum leu a página em 23 de dezembro de 2026, mas não o registr
+- Ainda posso comprar na priwatt?
+- A loja estava no ar em 23 de dezembro de 2026; a PromptQuorum não fez nenhum pedido. O [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 de agosto de 2026) vê um risco residual em pedidos novos, porque os direitos dos compradores diante da Priwatt Energiesysteme GmbH est
+- Fiz um pedido à Priwatt GmbH antes. O que posso fazer?
+- Segundo a [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356), a Priwatt GmbH não consegue mais tratar entregas, reclamações nem reembolsos
+- A [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) descreve a Mission Zero GmbH como outra empresa do grupo Priwatt, que vendia bombas de calor e sistemas de energia para inquilinos a clientes comerciais e tem cerca de 15 funcionários; está e
+- A priwatt entrega na Áustria, na Suíça ou em outros países?
+- A PromptQuorum não encontrou em 23 de dezembro de 2026 nenhuma página que liste países de entrega. A [página de perguntas frequentes](https://priwatt.de/faq) lista perguntas sobre pedir para a Áustria e a Suíça sem que as respostas estivessem no texto lido, e a página de kits descreve a priwatt como
+- Quanto custam os kits da priwatt?
+- Na [página de kits](https://priwatt.de/balkonkraftwerke/), lida em 23 de dezembro de 2026, os preços listados começam em € 189 por um módulo sem armazenamento e chegam a € 949 por quatro módulos com armazenamento GoodWe Athena de 1,92 kWh. A página mostra ainda, para cada kit, um segundo preço mais 
+- A priwatt foi testada de forma independente?
+- A Stiftung Warentest incluiu o Priwatt priFlat Duo entre oito kits de varanda na edição 6/2025 ([comunicado](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)). A PromptQuorum não conseguiu ler a nota desse model
+- A priwatt tem sede em Leipzig?
+- A página «Sobre nós» da priwatt cita Leipzig como origem, e a pv magazine descreve a Priwatt GmbH como uma empresa de Leipzig. O aviso legal da loja, lido em 23 de dezembro de 2026, indica para a Priwatt Energiesysteme GmbH uma sede em Bad Oeynhausen.
+- ملف شركة priwatt: وضع الإعسار ومشغّل المتجر
+- ملف شركة priwatt: وضع الإعسار ومشغّل المتجر
+- ملف priwatt: وفق التقارير فتحت المحكمة المحلية في لايبزيغ عام 2026 إجراءات إعسار Priwatt GmbH، بينما يذكر المتجر شركة أخرى بائعةً.
+- قرّاء يبحثون عن شركة priwatt قبل الشراء أو لديهم طلب مفتوح
+- priwatt بائع ألماني لمجموعات الطاقة الشمسية القابلة للتوصيل بالمقبس، وتذكر صفحة «من نحن» أن الفكرة نشأت في لايبزيغ في أغسطس 2020. ووفق pv magazine وSolarserver (24 نوفمبر 2026)، فتحت المحكمة المحلية في لايبزيغ (Amtsgericht Leipzig) في نهاية أكتوبر 2026 إجراءات إعسار Priwatt GmbH، بينما يستخدم المتجر
+- **وفق pv magazine (24 نوفمبر 2026)، فتحت المحكمة المحلية في لايبزيغ في نهاية أكتوبر 2026 إجراءات إعسار Priwatt GmbH. ويذكر المتجر شركة أخرى بائعةً هي Priwatt Energiesysteme GmbH (قُرئت الشروط في 23 ديسمبر 2026). تلخّص هذه الصفحة تقارير علنية وليست استشارة قانونية.**
+- وفق [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) و[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (كلاهما 24 نوفمبر 2026)، فتحت المحكمة المحلية في لايبزيغ في نهاية أكتوبر 2026 إ
+- تختلف التقارير في تاريخ المرحلة التمهيدية السابقة: تذكر [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) و[pv magazine (4 مايو 2026)](ht
+- يذكر البيان القانوني وشروط [priwatt.de](https://priwatt.de/impressum)، اللذان قُرئا في 23 ديسمبر 2026، شركة Priwatt Energiesysteme GmbH (Bad Oeynhausen، HRB 21133) بوصفها الشركة التي تقف وراء المتجر؛ ووفق المدير المكلَّف بالإعسار، كما نقلته pv magazine في 4 مايو 2026، فهي غير معسرة.
+- تصف [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 أغسطس 2026) حقوق المشترين تجاه Priwatt Energiesysteme GmbH بأنها غير محسومة قانونيًا، وترى مخاطرة متبقية في الطلبات الجديدة.
+- وفق pv magazine وSolarserver (24 نوفمبر 2026)، فإن Mission Zero GmbH، وهي شركة أخرى في مجموعة Priwatt، في إجراءات إعسار تمهيدية منذ 9 نوفمبر 2026؛ وتذكر الصفحة الرئيسية للمتجر، التي قُرئت في 23 ديسمبر 2026، Mission Zero شريكًا للتركيب.
+- تسرد صفحة المجموعات في المتجر، التي قُرئت في 23 ديسمبر 2026، مجموعات من 189 يورو (وحدة واحدة بلا تخزين) إلى 949 يورو (أربع وحدات مع تخزين GoodWe Athena)؛ ولم تطلب PromptQuorum شيئًا ولم تختبر شيئًا.
+- وضع الإعسار ومشغّل المتجر
+- الوضع وفق التقارير التي قُرئت في 23 ديسمبر 2026: تفيد [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) و[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (كلاهما 24 نوفمبر 2026) بأن ا
+- يُذكر بدء المرحلة التمهيدية بتواريخ مختلفة. تذكر [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (صفحة بتاريخ 12 أغسطس 2026) و[pv magaz
+- وفق [pv magazine (4 مايو 2026)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/)، يقول المدير المكلَّف بالإعسار، ناقلًا إفادة المدير العام، إن المتجر priwatt.de تستخدمه Priwatt Energiesysteme GmbH منذ 1 أبريل 2026، ويصفها بأنها غير معسرة. ويذكر [البيان القانوني](ht
+- لم تجد PromptQuorum أي تقرير بعد 24 نوفمبر 2026 ولم تختبر priwatt. تلخّص هذه الصفحة تقارير علنية وليست استشارة قانونية.
+- تظهر في التقارير ثلاث شركات. يبيّن الاسم المكتوب على الفاتورة وفي شروط المتجر من هو الطرف المتعاقد.
+- Priwatt GmbH (الآن Prileads Marketing GmbH)
+- البائع السابق لمجموعات priwatt
+- فُتحت الإجراءات نهاية أكتوبر 2026 (pv magazine)
+- Priwatt Energiesysteme GmbH
+- البائع المذكور في شروط المتجر
+- غير معسرة وفق المدير (pv magazine)
+- شركة في المجموعة؛ المتجر يذكرها للتركيب
+- تمهيدي منذ 9 نوفمبر 2026 (pv magazine)
+- مقر Priwatt Energiesysteme GmbH وبيانات سجلها مأخوذة من [البيان القانوني لـ priwatt.de](https://priwatt.de/impressum)، الذي قُرئ في 23 ديسمبر 2026. لم تقرأ PromptQuorum قيود السجل التجاري للشركتين الأخريين.
+- تذكر priwatt في [صفحة «من نحن»](https://priwatt.de/ueber-uns)، التي قُرئت في 23 ديسمبر 2026، أن الفكرة نشأت في لايبزيغ في أغسطس 2020 وأن منتجاتها تُخزَّن الآن في أكثر من 4,000 م². وتقدّم هذه الصفحة و[الصفحة الرئيسية](https://priwatt.de/) أيضًا أرقامًا ذاتية بلا تاريخ: أكثر من 640 ذكرًا في الصحافة وأ
+- priwatt علامة ألمانية لمجموعات الطاقة الشمسية القابلة للتوصيل بالمقبس، وبائعها السابق Priwatt GmbH في لايبزيغ في إجراءات إعسار وفق pv magazine (24 نوفمبر 2026).
+- تحمل شركتان الاسم: شركة لايبزيغ التي في الإجراءات، وشركة Bad Oeynhausen التي تذكرها شروط المتجر بائعةً.
+- أغسطس 2020: تذكر صفحة «من نحن» في priwatt أن فكرة الشركة نشأت في لايبزيغ.
+- 16 يونيو 2025: بيان صحفي للشركة نشرته [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/) يقدّم وحدة التخزين Avocado Orbit M التي طُوّرت مع Fox ESS.
+- 26 أغسطس 2025: بيان صحفي للشركة نشرته [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/) يقدّم مجموعة بألواح AIKO، تُباع ابتداءً من 1 سبتمبر 2025.
+- 1 أبريل 2026: وفق المدير المكلَّف بالإعسار، ناقلًا إفادة المدير العام، تبدأ Priwatt Energiesysteme GmbH استخدام المتجر priwatt.de.
+- 7 أبريل 2026: تاريخ تذكره Verbraucherzentrale Niedersachsen وpv magazine (4 مايو 2026) لقرار المحكمة المحلية في لايبزيغ في الإجراءات التمهيدية بشأن Priwatt GmbH.
+- مايو 2026: وفق المدير المكلَّف بالإعسار، يتوقف نشاط Priwatt GmbH (pv magazine، 24 نوفمبر 2026).
+- نهاية أكتوبر 2026: تفتح المحكمة المحلية في لايبزيغ إجراءات إعسار Priwatt GmbH (pv magazine وSolarserver، 24 نوفمبر 2026).
+- 9 نوفمبر 2026: تدخل Mission Zero GmbH في إجراءات إعسار تمهيدية (pv magazine وSolarserver).
+- 24 نوفمبر 2026: يعرض المدير المكلَّف بالإعسار المخزون المتبقي لـ Priwatt GmbH في صفقة واحدة.
+- تشكيلة المجموعات والأسعار المدرجة
+- تسرد [صفحة المجموعات](https://priwatt.de/balkonkraftwerke/) في المتجر، التي قُرئت في 23 ديسمبر 2026، هذه المجموعات. أسعار «ab» (ابتداءً من) هي أدنى الأسعار المدرجة باليورو؛ وتعرض الصفحة أيضًا لكل مجموعة سعرًا ثانيًا أعلى بلا تسمية، لا تستخدمه PromptQuorum.
+- priBasic Quattro مع تخزين
+- تُدرج كل مجموعة مع محوّل حتى 800 W؛ ولا تذكر الصفحة طراز المحوّل. وتعرض الصفحة الرئيسية أيضًا مجموعات بتخزين 3.84 kWh بلا سعر. ووفق [صفحة المنتج](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1)، يمنح المتجر، إضافة إلى ضمان المصنّع المعتاد، 30 عامًا من ضمان الأداء الخطي
+- تصف صفحة المجموعات، التي قُرئت في 23 ديسمبر 2026، priwatt بأنها مزوّد في منطقة DACH وتعرض شعارات شركات الشحن (DHL وRhenus وGO Express وDPD)، لكن PromptQuorum لم تجد في 23 ديسمبر 2026 صفحة تسرد بلدان التوصيل. وتسرد [صفحة الأسئلة الشائعة](https://priwatt.de/faq) سؤالًا عن الطلب إلى النمسا وسؤالًا عن ا
+- في الصفحات التي قُرئت في 23 ديسمبر 2026، تبيع priwatt مجموعات كاملة بأسماء منتجاتها الخاصة: priBasic وpriBalcony وpriFlat (سطح مستوٍ وحديقة) وpriWall (واجهة) وpriRoof (سطح مائل)، وتضم كل مجموعة ألواحًا ومحوّلًا حتى 800 W وتخزينًا اختياريًا. لم تجد PromptQuorum صفحة تذكر فيها priwatt أنها تصنّع الألو
+- شركاء التخزين والتركيب المذكورون
+- تذكر صفحات المتجر التي قُرئت في 23 ديسمبر 2026 GoodWe علامةً لوحدة التخزين Athena (انظر [ملف GoodWe](/ar/balcony-solar/goodwe-balcony-solar)). وتذكر بيانات صحفية للشركة نشرتها pv magazine في 2025 شركة Fox ESS شريكًا في تطوير وحدة التخزين Avocado Orbit M وشركة AIKO شريكًا في الألواح لمجموعة تُباع ابت
+- ما تنصح به جمعية حماية المستهلك
+- تذكر [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) (صفحة بتاريخ 12 أغسطس 2026) أن Priwatt GmbH لم تعد قادرة على معالجة تسليم الطلبات 
+- وبشأن القطع الناقصة، تنصح بإدراجها كتابةً وتحديد مهلة، عادةً 14 يومًا؛ وبعد انقضاء المهلة يستطيع العميل عمومًا العدول عن العقد وطلب استرداد المبلغ.
+- وتنصح أيضًا بالتحقق بدقة من المكوّنات التي يبيعها المزوّد، وقراءة تجارب العملاء الآخرين، وعدم دفع المبلغ كاملًا مقدمًا، وفحص الشحنة فورًا للتأكد من اكتمالها وسلامتها.
+- وتذكر حق عدول مدته 14 يومًا للعقود المبرمة في المنزل أو عبر الإنترنت أو الهاتف؛ وتنص [شروط](https://priwatt.de/agb) priwatt.de (§ 4، قُرئت في 23 ديسمبر 2026) على حق عدول ممتد مدته 30 يومًا من التسليم.
+- وتذكر شروط priwatt.de شركة Priwatt Energiesysteme GmbH بائعةً؛ وتبيّن الفاتورة أي شركة هي الطرف المتعاقد.
+- هذا تلخيص لمصادر علنية وليس استشارة قانونية.
+- وفق [بيان Stiftung Warentest الصحفي](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/) للعدد 6/2025، نالت مجموعتان من ثماني مجموعات شرفات مختبرة تقييمًا عامًا جيدًا، ونالت خمس تقييم «mangelhaft» (غير كافٍ) لأن حو
+- قبل الإجراءات، أوردت [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356) شكاوى عن تسليم ناقص واستفسارات بلا ردّ؛ ومثالها توسعة طُلبت ودُفع 
+- لم تستطع PromptQuorum قراءة ملف Trustpilot (رُفض الوصول) ولا تذكر تقييمًا للعملاء.
+- وفق [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) و[Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/) (24 نوفمبر 2026)، فتحت المحكمة المحلية في لايبزيغ في نهاية أكتوبر 2026 إجراءات 
+- من يشغّل متجر priwatt الآن؟
+- يذكر [البيان القانوني](https://priwatt.de/impressum) و[الشروط](https://priwatt.de/agb) في priwatt.de، اللذان قُرئا في 23 ديسمبر 2026، شركة Priwatt Energiesysteme GmbH، Bad Oeynhausen، HRB 21133 (Amtsgericht Bad Oeynhausen)، والمدير العام Kay Theuer. ووفق المدير المكلَّف بالإعسار، تستخدم الشركة المتج
+- من أسّس priwatt، ومن هما Lukas وNiklas Hoffmeier؟
+- تذكر [صفحة «من نحن»](https://priwatt.de/ueber-uns) في priwatt أن الفكرة نشأت في لايبزيغ في أغسطس 2020، وفيها مقدمة صحفية تذكر Lukas Hoffmeier وأخاه Niklas وKay Theuer في سياق الشركة الناشئة. قرأت PromptQuorum الصفحة في 23 ديسمبر 2026 ولم تقرأ السجل التجاري.
+- هل ما زال بإمكاني الطلب من priwatt؟
+- كان المتجر متاحًا على الإنترنت عند قراءته في 23 ديسمبر 2026، ولم تقدّم PromptQuorum أي طلب. ترى [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) (9 أغسطس 2026) مخاطرة متبقية في الطلبات الجديدة لأن حقوق المشترين تجاه Priwatt Energiesysteme GmbH غير محسومة قانونيًا؛ وتنصح Ve
+- طلبت سابقًا من Priwatt GmbH. ماذا أفعل؟
+- وفق [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)، لم تعد Priwatt GmbH قادرة على معالجة التسليم والشكاوى والاسترداد؛ وتنصح بإرسال الم
+- تصف [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/) شركة Mission Zero GmbH بأنها شركة أخرى في مجموعة Priwatt كانت تبيع مضخات حرارية وأنظمة كهرباء للمستأجرين لعملاء تجاريين ولديها نحو 15 موظفًا؛ وهي في إجراءات إعسار تمهيدية منذ 9 نوفمبر 2026،
+- هل تشحن priwatt إلى النمسا أو سويسرا أو بلدان أخرى؟
+- لم تجد PromptQuorum في 23 ديسمبر 2026 صفحة تسرد بلدان التوصيل. وتسرد [صفحة الأسئلة الشائعة](https://priwatt.de/faq) أسئلة عن الطلب إلى النمسا وسويسرا دون أن تكون الإجابات ضمن النص المقروء، وتصف صفحة المجموعات priwatt بأنها مزوّد في منطقة DACH. اسأل المتجر قبل الطلب من خارج ألمانيا.
+- كم تكلّف مجموعات priwatt؟
+- في [صفحة المجموعات](https://priwatt.de/balkonkraftwerke/)، التي قُرئت في 23 ديسمبر 2026، تبدأ الأسعار المدرجة من 189 يورو لوحدة واحدة بلا تخزين وتصل إلى 949 يورو لأربع وحدات مع تخزين GoodWe Athena بسعة 1.92 kWh. وتعرض الصفحة أيضًا لكل مجموعة سعرًا ثانيًا أعلى بلا تسمية. راجع السعر في سلة الشراء.
+- هل اختُبرت priwatt اختبارًا مستقلًا؟
+- أدرجت Stiftung Warentest المجموعة Priwatt priFlat Duo بين ثماني مجموعات شرفات في العدد 6/2025 ([البيان الصحفي](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)). ولم تستطع PromptQuorum قراءة تقييم هذا الطراز خلف
+- هل مقر priwatt في لايبزيغ؟
+- تذكر صفحة «من نحن» في priwatt لايبزيغ منشأً لها، وتصف pv magazine شركة Priwatt GmbH بأنها شركة في لايبزيغ. ويذكر البيان القانوني للمتجر، الذي قُرئ في 23 ديسمبر 2026، أن مقر Priwatt Energiesysteme GmbH في Bad Oeynhausen.
+- priwatt 회사 프로필: 파산 절차와 쇼핑몰 운영사
+- priwatt 프로필: 파산 절차와 쇼핑몰 운영 회사
+- priwatt 프로필: 보도에 따르면 라이프치히 지방법원이 2026년 Priwatt GmbH의 도산 절차를 개시했고, 쇼핑몰은 별도 회사를 판매자로 명시합니다.
+- 주문 전이나 주문 진행 중에 priwatt 회사 정보를 확인하려는 독자
+- priwatt는 플러그인 태양광 키트를 판매하는 독일 업체이며, 소개 페이지에는 2020년 8월 라이프치히에서 아이디어가 시작되었다고 적혀 있습니다. pv magazine과 Solarserver(2026년 11월 24일)에 따르면 라이프치히 지방법원(Amtsgericht Leipzig)은 2026년 10월 말 Priwatt GmbH의 도산 절차를 개시했으며, 쇼핑몰 priwatt.de는 별도 회사인 Priwatt Energiesysteme GmbH가 사용합니다. 관재인은 이 회사를 지급불능 상태가 아니라고 설명합니다. PromptQ
+- **pv magazine(2026년 11월 24일)에 따르면 라이프치히 지방법원(Amtsgericht Leipzig)은 2026년 10월 말 Priwatt GmbH의 도산 절차를 개시했습니다. 쇼핑몰은 별도 회사인 Priwatt Energiesysteme GmbH를 판매자로 명시합니다(2026년 12월 23일에 읽은 약관). 이 페이지는 공개 보도를 요약한 것이며 법률 자문이 아닙니다.**
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)과 [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)(둘 다 2026년 11월 24일)에 따르면 라이프치히 지방법원은 2026년 10월 말 Priwatt GmbH의 도산 절차를 개시했습니다. pv mag
+- 앞선 예비 절차의 시작일은 보도마다 다릅니다. [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)과 [pv magazine(2026년 5월 4일)](https://www.pv-magazine.de/2026/0
+- 2026년 12월 23일에 읽은 [priwatt.de](https://priwatt.de/impressum)의 법적 고지와 약관은 쇼핑몰 배후 회사로 Priwatt Energiesysteme GmbH(Bad Oeynhausen, HRB 21133)를 명시합니다. pv magazine(2026년 5월 4일)이 전한 관재인의 설명에 따르면 이 회사는 지급불능 상태가 아닙니다.
+- [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)(2026년 8월 9일)는 Priwatt Energiesysteme GmbH에 대한 구매자의 권리가 법적으로 정리되지 않았다고 설명하며 신규 주문에는 잔여 위험이 있다고 봅니다.
+- pv magazine과 Solarserver(2026년 11월 24일)에 따르면 Priwatt 그룹의 또 다른 회사인 Mission Zero GmbH는 2026년 11월 9일부터 예비 도산 절차를 밟고 있습니다. 2026년 12월 23일에 읽은 쇼핑몰 홈페이지는 Mission Zero를 설치 파트너로 명시합니다.
+- 2026년 12월 23일에 읽은 쇼핑몰 키트 페이지에는 189유로(모듈 1개, 저장장치 없음)부터 949유로(모듈 4개, GoodWe Athena 저장장치 포함)까지의 키트가 올라와 있습니다. PromptQuorum은 주문하거나 테스트한 것이 없습니다.
+- 2026년 12월 23일에 읽은 보도에 나타난 현황입니다. [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)과 [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)(둘 다 2026년 11월 24일)는 라이프치히 지방법원이 2026년 10월 말 Priwat
+- 예비 절차의 시작일은 보도마다 다릅니다. [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)(2026년 8월 12일자 페이지)과 [pv magazine(2026년 5월 4일)](https://www.pv-ma
+- [pv magazine(2026년 5월 4일)](https://www.pv-magazine.de/2026/05/04/priwatt-muss-vorlaeufige-insolvenz-anmelden/)에 따르면 관재인은 대표이사의 진술을 전하며, 쇼핑몰 priwatt.de를 2026년 4월 1일부터 Priwatt Energiesysteme GmbH가 사용하고 있고 이 회사는 지급불능 상태가 아니라고 설명합니다. 2026년 12월 23일에 읽은 priwatt.de의 [법적 고지](https://priwatt.de/impressum)와 [
+- PromptQuorum은 2026년 11월 24일 이후의 보도를 찾지 못했고 priwatt를 테스트하지 않았습니다. 이 페이지는 공개 보도를 요약한 것이며 법률 자문이 아닙니다.
+- 보도에는 세 회사가 등장합니다. 송장과 쇼핑몰 약관에 적힌 회사명이 계약 상대방을 보여 줍니다.
+- Priwatt GmbH (현 Prileads Marketing GmbH)
+- 2026년 10월 말 절차 개시 (pv magazine)
+- Priwatt Energiesysteme GmbH
+- 관재인: 지급불능 아님 (pv magazine)
+- 2026년 11월 9일부터 예비 (pv magazine)
+- Priwatt Energiesysteme GmbH의 소재지와 등기 정보는 2026년 12월 23일에 읽은 [priwatt.de 법적 고지](https://priwatt.de/impressum)에서 가져왔습니다. PromptQuorum은 나머지 두 회사의 상업등기 기록을 읽지 않았습니다.
+- 2026년 12월 23일에 읽은 [소개 페이지](https://priwatt.de/ueber-uns)에서 priwatt는 2020년 8월 라이프치히에서 아이디어가 시작되었고 현재 제품을 4,000 m² 이상의 공간에 보관한다고 밝힙니다. 소개 페이지와 [홈페이지](https://priwatt.de/)에는 날짜가 없는 자체 보고 수치도 있습니다. 언론 보도 640건 이상, 고객 80,000명 이상입니다. PromptQuorum은 이 수치를 독립적으로 확인하지 못했습니다. 소개 페이지의 언론 티저는 창업과 관련해 Lukas Hoffme
+- priwatt는 독일의 플러그인 태양광 키트 브랜드이며, pv magazine(2026년 11월 24일)에 따르면 이전 판매자인 라이프치히의 Priwatt GmbH는 도산 절차 중입니다.
+- 두 회사가 이 이름을 씁니다. 절차 중인 라이프치히 회사와, 쇼핑몰 약관이 판매자로 명시하는 Bad Oeynhausen 회사입니다.
+- 2020년 8월: priwatt 소개 페이지에 따르면 회사 아이디어가 라이프치히에서 시작되었습니다.
+- 2025년 6월 16일: [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/neue-massstaebe-fuer-balkonkraftwerk-speicher-priwatt-macht-spitzentechnologie-erschwinglich-mit-dem-avocado-orbit-m/)이 전한 회사 보도자료가 Fox ESS와 개발한 저장장치 Avocado Orbit M을 소개합니다.
+- 2025년 8월 26일: [pv magazine](https://www.pv-magazine.de/unternehmensmeldungen/technologie-premiere-priwatt-praesentiert-das-erste-balkonkraftwerk-mit-abc-zelltechnologie/)이 전한 회사 보도자료가 2025년 9월 1일부터 판매되는 AIKO 모듈 키트를 소개합니다.
+- 2026년 4월 1일: 대표이사의 진술을 전한 관재인에 따르면 Priwatt Energiesysteme GmbH가 쇼핑몰 priwatt.de를 사용하기 시작합니다.
+- 2026년 4월 7일: Verbraucherzentrale Niedersachsen과 pv magazine(2026년 5월 4일)이 Priwatt GmbH에 대한 라이프치히 지방법원의 예비 절차 결정일로 제시한 날짜입니다.
+- 2026년 5월: 관재인에 따르면 Priwatt GmbH의 영업이 중단됩니다(pv magazine, 2026년 11월 24일).
+- 2026년 10월 말: 라이프치히 지방법원이 Priwatt GmbH의 도산 절차를 개시합니다(pv magazine과 Solarserver, 2026년 11월 24일).
+- 2026년 11월 9일: Mission Zero GmbH가 예비 도산 절차에 들어갑니다(pv magazine과 Solarserver).
+- 2026년 11월 24일: 관재인이 Priwatt GmbH의 잔여 재고를 하나의 패키지로 내놓습니다.
+- 2026년 12월 23일에 읽은 쇼핑몰의 [키트 페이지](https://priwatt.de/balkonkraftwerke/)에는 다음 키트가 올라와 있습니다. "ab"(부터) 가격은 유로로 표시된 최저 가격이며, 이 페이지는 키트마다 표시 없는 더 높은 두 번째 가격도 보여 주지만 PromptQuorum은 사용하지 않습니다.
+- 모든 키트는 최대 800 W 인버터와 함께 표시되며, 페이지에는 인버터 모델명이 없습니다. 홈페이지에는 가격 없이 3.84 kWh 저장장치 세트도 나옵니다. [제품 페이지](https://priwatt.de/stecker-solaranlagen/ohne-halterung/pribasic-duo/SW11150.1)에 따르면 쇼핑몰은 통상의 제조사 보증 외에 모듈에 대해 30년 선형 출력 보증과 30일 철회권을 제공하며, [약관](https://priwatt.de/agb)(제12조)은 법정 하자 책임을 언급합니다. PromptQuoru
+- 2026년 12월 23일에 읽은 키트 페이지는 priwatt를 DACH 지역 공급업체로 소개하고 운송사 로고(DHL, Rhenus, GO Express, DPD)를 보여 주지만, PromptQuorum은 2026년 12월 23일에 배송 국가를 나열한 페이지를 찾지 못했습니다. [FAQ 페이지](https://priwatt.de/faq)에는 오스트리아 주문에 관한 질문과 스위스 거주에 관한 질문이 있으나 답변은 읽은 텍스트에 포함되어 있지 않았습니다. [약관](https://priwatt.de/agb)(제6조)은 국가명 없이 EU 회
+- 2026년 12월 23일에 읽은 페이지에서 priwatt는 자체 제품명으로 완제품 키트를 판매합니다. priBasic, priBalcony, priFlat(평지붕과 정원), priWall(외벽), priRoof(경사 지붕)이며, 각 키트는 모듈, 최대 800 W 인버터, 선택 저장장치로 구성됩니다. PromptQuorum은 priwatt가 모듈이나 인버터를 직접 제조한다고 밝힌 페이지를 찾지 못했습니다.
+- 2026년 12월 23일에 읽은 쇼핑몰 페이지는 GoodWe를 Athena 저장장치의 브랜드로 명시합니다([GoodWe 프로필](/ko/balcony-solar/goodwe-balcony-solar) 참조). 2025년에 pv magazine이 전한 회사 보도자료는 Fox ESS를 Avocado Orbit M 저장장치의 개발 파트너로, AIKO를 2025년 9월 1일부터 판매된 키트의 모듈 파트너로 명시하지만, 2026년 12월 23일에 읽은 홈페이지와 priBasic 제품 페이지에는 둘 다 나오지 않습니다. 홈페이지는 Missio
+- [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)(2026년 8월 12일자 페이지)은 Priwatt GmbH가 더 이상 주문의 배송, 불만 처리, 환불을 처리할 수 없다고 밝히며, 고객이 가능한 한 빨리 예
+- 누락된 부품은 서면으로 목록을 작성해 기한(보통 14일)을 정할 것을 권하며, 기한이 지나면 고객은 일반적으로 계약을 철회하고 환불을 요구할 수 있다고 설명합니다.
+- 또한 판매자가 제공하는 구성품을 정확히 확인하고, 다른 고객의 경험을 읽고, 전액을 선불로 내지 말고, 배송을 받으면 곧바로 누락과 파손을 확인하라고 권합니다.
+- 자택, 온라인, 전화로 체결한 계약에 14일 철회권이 있다고 설명하며, 2026년 12월 23일에 읽은 priwatt.de [약관](https://priwatt.de/agb)(제4조)은 배송일부터 30일의 연장된 철회권을 명시합니다.
+- priwatt.de 약관은 Priwatt Energiesysteme GmbH를 판매자로 명시하며, 어느 회사가 계약 상대방인지는 송장에 나옵니다.
+- 이 내용은 공개 자료를 요약한 것이며 법률 자문이 아닙니다.
+- [Stiftung Warentest 보도자료](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)(2025년 6호)에 따르면 테스트한 발코니 키트 8개 중 2개는 종합 "양호", 5개는 강풍에 거치대가 휘거나 부러질 수 있어 mangelhaft(불량)로 평가되었습니다. [test.de 페이지](https://www.test.de/Balkon
+- 절차 이전에 [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)은 불완전한 배송과 답변 없는 문의에 대한 불만을 보고했으며, 사례로 2025년 2월에 선불로 주문한 확장 세트를 듭니다.
+- PromptQuorum은 Trustpilot 프로필을 읽지 못했고(접근 거부) 고객 평점을 제시하지 않습니다.
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)과 [Solarserver](https://www.solarserver.de/2026/11/24/priwatt-insolvenz-lagerbestand-wird-zum-kauf-angeboten/)(2026년 11월 24일)에 따르면 라이프치히 지방법원은 2026년 10월 말 Priwatt GmbH의 도산 절차를 개시했습니다. pv magazin
+- 지금 priwatt 쇼핑몰은 누가 운영합니까?
+- 2026년 12월 23일에 읽은 priwatt.de의 [법적 고지](https://priwatt.de/impressum)와 [약관](https://priwatt.de/agb)은 Priwatt Energiesysteme GmbH, Bad Oeynhausen, HRB 21133(Amtsgericht Bad Oeynhausen)을 명시하며 대표이사는 Kay Theuer입니다. 관재인에 따르면 이 회사는 2026년 4월 1일부터 쇼핑몰을 사용하고 있습니다.
+- priwatt는 누가 설립했으며 Lukas Hoffmeier와 Niklas Hoffmeier는 누구입니까?
+- priwatt [소개 페이지](https://priwatt.de/ueber-uns)는 2020년 8월 라이프치히에서 아이디어가 시작되었다고 밝히며, 창업과 관련해 Lukas Hoffmeier, 그의 형제 Niklas, Kay Theuer를 언급하는 언론 티저를 싣고 있습니다. PromptQuorum은 이 페이지를 2026년 12월 23일에 읽었으며 상업등기는 읽지 않았습니다.
+- 지금도 priwatt에서 주문할 수 있습니까?
+- 쇼핑몰은 2026년 12월 23일에 온라인 상태였고, PromptQuorum은 주문하지 않았습니다. [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)(2026년 8월 9일)는 Priwatt Energiesysteme GmbH에 대한 구매자의 권리가 법적으로 정리되지 않았기 때문에 신규 주문에 잔여 위험이 있다고 보며, Verbraucherzentrale Niedersachsen은 전액을 선불로 내지 말라고 권합니다. PromptQuorum은 구매를
+- 이전에 Priwatt GmbH에 주문했습니다. 어떻게 해야 합니까?
+- [Verbraucherzentrale Niedersachsen](https://www.verbraucherzentrale-niedersachsen.de/wissen/vertraege-reklamation/kundenrechte/photovoltaikanlagen-anbieter-priwatt-gmbh-muss-vorlaeufige-insolvenz-anmelden-120356)에 따르면 Priwatt GmbH는 더 이상 배송, 불만 처리, 환불을 처리할 수 없습니다. 청구권을 관재인에게 이메일로 보내고, 부품이 누락되었다면 철회하기
+- [pv magazine](https://www.pv-magazine.de/2026/11/24/insolvenzverwalter-verkauft-lagerbestand-von-priwatt/)은 Mission Zero GmbH를 Priwatt 그룹의 또 다른 회사로, 상업 고객에게 히트펌프와 세입자 전력 시스템을 판매했고 직원이 약 15명이라고 설명합니다. 이 회사는 2026년 11월 9일부터 예비 도산 절차 중이며, 법무법인의 초기 조사 결과에 따르면 경영진 내부의 의견 차이와 관련이 있습니다. 2026년 12월 23일에 읽은 pr
+- priwatt는 오스트리아, 스위스, 한국 등 다른 나라로 배송합니까?
+- PromptQuorum은 2026년 12월 23일에 배송 국가를 나열한 페이지를 찾지 못했으며, 일본이나 한국으로의 배송을 다루는 페이지도 찾지 못했습니다. [FAQ 페이지](https://priwatt.de/faq)에는 오스트리아와 스위스 주문에 관한 질문이 있으나 답변은 읽은 텍스트에 없고, 키트 페이지는 priwatt를 DACH 지역 공급업체로 소개합니다. 독일 밖에서 주문하기 전에 쇼핑몰에 문의하십시오.
+- 2026년 12월 23일에 읽은 [키트 페이지](https://priwatt.de/balkonkraftwerke/)의 표시 가격은 저장장치 없는 모듈 1개 키트 189유로부터, 1.92 kWh GoodWe Athena 저장장치를 포함한 모듈 4개 키트 949유로까지입니다. 이 페이지는 키트마다 표시 없는 더 높은 두 번째 가격도 보여 줍니다. 가격은 장바구니에서 확인하십시오.
+- Stiftung Warentest는 2025년 6호에서 발코니 키트 8개 중에 Priwatt priFlat Duo를 포함했습니다([보도자료](https://www.test.de/presse/pressemitteilungen/Energiewende-auf-dem-Balkon-Mehrere-Balkonkraftwerke-versagen-im-Belastungstest-6221562-0/)). PromptQuorum은 유료 구간에 있는 이 모델의 등급을 읽지 못했고 priwatt를 테스트하지 않았습니다.
+- priwatt 소개 페이지는 라이프치히를 출발지로 밝히고, pv magazine은 Priwatt GmbH를 라이프치히 회사로 설명합니다. 2026년 12월 23일에 읽은 쇼핑몰 법적 고지는 Priwatt Energiesysteme GmbH의 소재지를 Bad Oeynhausen으로 명시합니다.
