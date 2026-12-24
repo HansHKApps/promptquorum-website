@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -140539,6 +140539,119 @@
       "impressions": 192,
       "clicks": 0,
       "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "07b3024c-fefa-4edf-911a-599ac58fa935",
+    "slug": "balcony-solar/balcony-solar-portugal-brazil",
+    "date": "2026-12-24T06:37:55.043Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar Legal: Portugal vs. Brazil (2026)",
+        "new": "Plug-In Balcony Solar: Portugal vs. Brazil (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar in Portugal (explicitly legal, 800W exemption) vs. Brazil (no dedicated framework, informal gray zone) — verified against primary sources.",
+        "new": "Portugal exempts kits up to 800 W with no grid injection from prior control, per law firms. Brazil has no plug-in category; bill PL 5376/2026 is pending."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Energía solar de balcón legal: Portugal vs. Brasil (2026)",
+        "new": "Energía solar de balcón: Portugal y Brasil (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Energía solar de balcón en Portugal (legal explícitamente, exención de 800W) vs. Brasil (sin marco dedicado, zona gris informal) — verificado con fuentes primarias.",
+        "new": "Portugal exime del control previo los kits de hasta 800 W sin inyección, según despachos. Brasil carece de categoría enchufable; PL 5376/2026 pendiente."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia solar de varanda legal: Portugal vs. Brasil (2026)",
+        "new": "Energia solar de varanda: Portugal e Brasil (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Energia solar de varanda em Portugal (legal explicitamente, isenção de 800W) vs. Brasil (sem marco dedicado, zona cinzenta informal) — verificado com fontes primárias.",
+        "new": "Portugal dispensa do controle prévio kits de até 800 W sem injeção, segundo escritórios. O Brasil não tem categoria plug-in; o PL 5376/2026 está pendente."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "الطاقة الشمسية للشرفة قانونية: البرتغال مقابل البرازيل (2026)",
+        "new": "الطاقة الشمسية للشرفات: البرتغال والبرازيل (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة في البرتغال (قانونية صراحةً، إعفاء 800 واط) مقابل البرازيل (لا يوجد إطار مخصص، منطقة رمادية غير رسمية) — تم التحقق منها من مصادر أولية.",
+        "new": "تعفي البرتغال أنظمة حتى 800 واط دون ضخّ من الرقابة المسبقة بحسب مكاتب محاماة؛ ولا فئة للتوصيل المباشر في البرازيل والمشروع PL 5376/2026 معلّق."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラーの合法性：ポルトガル vs. ブラジル（2026年）",
+        "new": "ブラジルとポルトガルのバルコニーソーラー規制（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ポルトガルのバルコニーソーラー（明示的に合法、800W免除）とブラジル（専用の枠組みなし、非公式なグレーゾーン）を一次資料で検証。",
+        "new": "ポルトガルは逆潮流なしの800Wまでの設備を事前審査の対象外としています（法律事務所の資料による）。ブラジルにプラグイン専用区分はなく、PL 5376/2026は審議待ちです。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏是否合法：葡萄牙 vs. 巴西（2026年）",
+        "new": "葡萄牙与巴西的阳台光伏规则对比（2026年法律现状）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "葡萄牙阳台光伏（明确合法，800瓦豁免）对比巴西（无专门框架，非正式灰色地带）——依据一手资料。",
+        "new": "据律所资料，葡萄牙对不向电网倒送电的800W以内设备免除事前监管；巴西没有插电式专门类别，法案PL 5376/2026尚未表决，仍在等待指定报告人。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Solaire de balcon légal : Portugal vs. Brésil (2026)",
+        "new": "Solaire de balcon : Portugal et Brésil, règles 2026"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Solaire de balcon au Portugal (explicitement légal, exemption de 800 W) vs. Brésil (aucun cadre dédié, zone grise informelle) — vérifié auprès de sources primaires.",
+        "new": "Le Portugal dispense les kits jusqu\\'à 800 W sans injection de contrôle préalable (cabinets). Brésil : pas de catégorie enfichable, PL 5376/2026 en attente."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk Portugal rechtlich: Portugal vs. Brasilien (2026)",
+        "new": "Balkonkraftwerk Portugal & Brasilien: Regeln (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk in Portugal (ausdrücklich legal, 800-W-Ausnahme) vs. Brasilien (kein dedizierter Rahmen, informelle Grauzone) – anhand von Primärquellen verifiziert.",
+        "new": "Portugal befreit Anlagen bis 800 W ohne Einspeisung von der Vorabkontrolle (laut Kanzleien). Brasilien: keine Steckersolar-Kategorie, PL 5376/2026 offen."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "베란다 태양광 합법성: 포르투갈 vs. 브라질 (2026년)",
+        "new": "포르투갈·브라질 베란다 태양광 규정 비교 (2026년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "포르투갈 베란다 태양광(명시적으로 합법, 800W 면제) vs. 브라질(전용 체계 없음, 비공식 회색지대) — 1차 자료로 검증.",
+        "new": "포르투갈은 역송 없는 800 W 이하 설비를 사전 심사에서 면제합니다(법률사무소 자료 기준). 브라질에는 플러그인 전용 구분이 없고 PL 5376/2026은 계류 중입니다."
+      }
+    ],
+    "reason": "Full refresh: Portugal 800 W exemption (DL 130/2026) sourced to EY/Pérez-Llorca/DECO, Brazil status aligned with sibling page, PL 5376/2026 section, condominium/surplus/Madeira section, feed-in FAQs, heroes regenerated",
+    "queries": [
+      "plug in solar portugal",
+      "balkonkraftwerk portugal",
+      "einspeisevergütung portugal",
+      "einspeisevergütung brasilien",
+      "ブラジル バルコニー"
+    ],
+    "baseline": {
+      "position": 8.55,
+      "impressions": 272,
+      "clicks": 4,
+      "ctr": 0.014705882352941176,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
