@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'According to law-firm notes on Decreto-Lei n.º 130/2026 (read on 23 December 2026), Portugal exempts self-consumption units up to 800 W of installed capacity with no grid injection from prior control. In Brazil, PromptQuorum found no text that names plug-in kits; bill PL 5376/2026 would create a category for them.',
     metaDescription: 'Portugal exempts kits up to 800 W with no grid injection from prior control, per law firms. Brazil has no plug-in category; bill PL 5376/2026 is pending.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'Balcony solar buyers in Portugal and Brazil researching legal status',
@@ -34,7 +34,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Brazil: Lei 14.300/2022 defines micro-generation as up to 75 kW AC and names no plug-in category; ANEEL\'s page (read 23 December 2026) names none either',
           'Brazil: bill PL 5376/2026 (filed 15 September 2026) proposes an 800 VA plug-in category; it was awaiting a rapporteur on 23 December 2026',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -79,7 +79,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**According to DECO PROteste (17 August 2026), installing a kit can need condominium approval if the balcony is part of the common parts, and a rented home may need the landlord\'s consent.** MLGTS (23 June 2026) and Doutor Finanças (17 August 2026) report that since 1 July 2026 a UPAC in a building with at least two units needs only a simple majority of the owners. DECO also names possible heritage or municipal restrictions, for example in historic centres.',
           'Surplus: according to Doutor Finanças, surplus from a UPAC can be sold under a contract with an authorised buyer or injected without payment. The no-prior-control tier requires that no surplus is injected, so the sources read describe no feed-in payment for a kit under that exemption.',
-          'Madeira: DLR n.º 9/2026/M (11 May 2026) sets a regional regime. Its article 5 says a UPAC of 700 W or less is not subject to prior control and one above 700 W up to 30 kW needs prior notification. PromptQuorum read no rules for the Azores. Its article 2(dd) defines installed power of solar plants as the inverter\'s nominal output; this is a Madeira definition, and PromptQuorum read no such definition for the mainland.',
+          'Madeira: [DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf) (11 May 2026) sets a regional regime. Its article 5 says a UPAC of 700 W or less is not subject to prior control and one above 700 W up to 30 kW needs prior notification. PromptQuorum read no rules for the Azores. Its article 2(dd) defines installed power of solar plants as the inverter\'s nominal output; this is a Madeira definition, and PromptQuorum read no such definition for the mainland.',
         ],
       },
       brazil: {
@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**According to the consolidated text of Lei 14.300/2022 (Câmara dos Deputados, read on 23 December 2026), micro-generation is a plant of up to 75 kW installed capacity in alternating current, and the law names no plug-in category and no small-system exemption.** Distributors must handle access requests, and ANEEL sets a standard form that is filed with the distributor (article 2 and its paragraph 3).',
           'ANEEL\'s page on micro and mini distributed generation (modified 9 June 2026) says REN 1.059/2023 adapted ANEEL\'s rules to Lei 14.300/2022 and consolidated them in REN 1.000/2021; the page does not mention plug-in kits. It also says splitting a plant into smaller units to fit the micro-generation limit is forbidden (article 11, paragraph 2 of the law; article 655-E of REN 1.000/2021).',
-          'A copy of the law on the Planalto site ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) also shows an article 16, paragraph 2 for micro-generators of up to 1,200 W installed capacity that offset at the same site (minimum billable value reduced by up to 50%), but the Câmara\'s consolidated text shows that paragraph in the version amended by Lei 14.620/2023 for CadÚnico participants, so PromptQuorum could not confirm that the 1,200 W wording is current. Either way it is a billing rule, not a plug-in category.',
+          'A copy of the law on the Planalto site ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) also shows an article 16, paragraph 2 for micro-generators of up to 1,200 W installed capacity that offset at the same site (minimum billable value reduced by up to 50%), but the [Câmara\'s record of the law](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html), read on 24 December 2026, lists Lei 14.620/2023 as amending article 16 (caput and paragraph 2), so PromptQuorum could not confirm that the 1,200 W wording is current. Either way it is a billing rule, not a plug-in category.',
           '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 May 2026) writes that no simplified category equivalent to the European plug-and-play model has emerged for balcony panels connected directly to a household socket. PromptQuorum found no Brazilian text that bans these kits and no ANEEL text about them.',
           'Olhar Digital (19 October 2026) writes that a generator needs an access opinion (parecer de acesso) and the distributor\'s approval before it is connected, and that connecting directly to a standard socket is not authorised without it; it also names an adaptation of the electrical panel and homologation as conditions, but cites no regulation text. Portaria Inmetro 140/2022, as reproduced on [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), lists inverters up to 75 kW for photovoltaic use, microinverter types included, in its scope; PromptQuorum did not read the current consolidated version.',
         ],
@@ -155,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Según notas de despachos de abogados sobre el Decreto-Lei n.º 130/2026 (leídas el 23 de diciembre de 2026), Portugal exime del control previo las unidades de autoconsumo de hasta 800 W de potencia instalada sin inyección a la red. En Brasil, PromptQuorum no encontró ningún texto que nombre los kits enchufables; el proyecto PL 5376/2026 crearía una categoría.',
     metaDescription: 'Portugal exime del control previo los kits de hasta 800 W sin inyección, según despachos. Brasil carece de categoría enchufable; PL 5376/2026 pendiente.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores de energía solar de balcón en Portugal y Brasil que investigan el estatus legal',
@@ -173,7 +173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Brasil: la Lei 14.300/2022 define la microgeneración hasta 75 kW de corriente alterna y no nombra ninguna categoría enchufable; la página de ANEEL (leída el 23 de diciembre de 2026) tampoco',
           'Brasil: el proyecto PL 5376/2026 (presentado el 15 de septiembre de 2026) propone una categoría enchufable de 800 VA; el 23 de diciembre de 2026 esperaba la designación de ponente',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -218,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según DECO PROteste (17 de agosto de 2026), instalar un kit puede requerir la aprobación de la comunidad de propietarios si el balcón es elemento común, y una vivienda alquilada puede requerir el consentimiento del propietario.** MLGTS (23 de junio de 2026) y Doutor Finanças (17 de agosto de 2026) indican que desde el 1 de julio de 2026 una UPAC en un edificio con al menos dos unidades solo necesita la mayoría simple de los propietarios. DECO menciona también posibles restricciones patrimoniales o municipales, por ejemplo en centros históricos.',
           'Excedentes: según Doutor Finanças, el excedente de una UPAC puede venderse mediante un contrato con un comprador autorizado o inyectarse sin remuneración. El nivel sin control previo exige que no se inyecte ningún excedente, así que las fuentes leídas no describen ninguna remuneración por inyección para un kit con esa exención.',
-          'Madeira: el DLR n.º 9/2026/M (11 de mayo de 2026) establece un régimen regional. Su artículo 5 dice que una UPAC de 700 W o menos no está sujeta a control previo y que una de más de 700 W y hasta 30 kW requiere comunicación previa. PromptQuorum no leyó normas de las Azores. Su artículo 2(dd) define la potencia instalada de las centrales solares como la potencia nominal del inversor; es una definición de Madeira y PromptQuorum no leyó ninguna definición así para el territorio continental.',
+          'Madeira: el [DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf) (11 de mayo de 2026) establece un régimen regional. Su artículo 5 dice que una UPAC de 700 W o menos no está sujeta a control previo y que una de más de 700 W y hasta 30 kW requiere comunicación previa. PromptQuorum no leyó normas de las Azores. Su artículo 2(dd) define la potencia instalada de las centrales solares como la potencia nominal del inversor; es una definición de Madeira y PromptQuorum no leyó ninguna definición así para el territorio continental.',
         ],
       },
       brazil: {
@@ -227,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según el texto consolidado de la Lei 14.300/2022 (Câmara dos Deputados, leído el 23 de diciembre de 2026), la microgeneración es una central de hasta 75 kW de potencia instalada en corriente alterna, y la ley no nombra ninguna categoría enchufable ni ninguna exención para sistemas pequeños.** Las distribuidoras deben tramitar las solicitudes de acceso, y ANEEL fija un formulario estándar que se presenta ante la distribuidora (artículo 2 y su apartado 3).',
           'La página de ANEEL sobre micro y minigeneración distribuida (modificada el 9 de junio de 2026) dice que la REN 1.059/2023 adaptó las normas de ANEEL a la Lei 14.300/2022 y las consolidó en la REN 1.000/2021; la página no menciona los kits enchufables. También dice que está prohibido dividir una central en unidades menores para ajustarse al límite de microgeneración (artículo 11, apartado 2 de la ley; artículo 655-E de la REN 1.000/2021).',
-          'Una copia de la ley en el sitio del Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) muestra además un art. 16 § 2 para microgeneradores de hasta 1.200 W de potencia instalada con compensación en el mismo lugar (valor mínimo facturable reducido hasta un 50 %); el texto consolidado de la Câmara muestra en cambio ese párrafo en la versión modificada por la Lei 14.620/2023 para inscritos en el CadÚnico, por lo que PromptQuorum no pudo confirmar que la redacción de 1.200 W esté vigente. En cualquier caso es una regla de facturación, no una categoría para kits enchufables.',
+          'Una copia de la ley en el sitio del Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) muestra además un art. 16 § 2 para microgeneradores de hasta 1.200 W de potencia instalada con compensación en el mismo lugar (valor mínimo facturable reducido hasta un 50 %); el [registro de la ley en la Câmara](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html), leído el 24 de diciembre de 2026, indica en cambio que la Lei 14.620/2023 modificó el art. 16 (caput y § 2), por lo que PromptQuorum no pudo confirmar que la redacción de 1.200 W esté vigente. En cualquier caso es una regla de facturación, no una categoría para kits enchufables.',
           '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 de mayo de 2026) escribe que no ha surgido una categoría simplificada equivalente al modelo europeo plug-and-play para paneles de balcón conectados directamente a un enchufe doméstico. PromptQuorum no encontró ningún texto brasileño que prohíba estos kits ni ningún texto de ANEEL sobre ellos.',
           'Olhar Digital (19 de octubre de 2026) escribe que un generador necesita un dictamen de acceso (parecer de acesso) y la aprobación de la distribuidora antes de conectarse, y que la conexión directa a un enchufe común no está autorizada sin ellos; también menciona como condiciones la adecuación del cuadro eléctrico y la homologación, pero no cita ningún texto normativo. La Portaria Inmetro 140/2022, tal como la reproduce [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), incluye en su ámbito los inversores de hasta 75 kW para uso fotovoltaico, microinversores incluidos; PromptQuorum no leyó la versión consolidada vigente.',
         ],
@@ -294,7 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Segundo notas de escritórios de advocacia sobre o Decreto-Lei n.º 130/2026 (lidas em 23 de dezembro de 2026), Portugal dispensa do controle prévio as unidades de autoconsumo de até 800 W de potência instalada sem injeção na rede. No Brasil, a PromptQuorum não encontrou texto que cite kits plug-in; o projeto PL 5376/2026 criaria uma categoria.',
     metaDescription: 'Portugal dispensa do controle prévio kits de até 800 W sem injeção, segundo escritórios. O Brasil não tem categoria plug-in; o PL 5376/2026 está pendente.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '10 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Compradores de energia solar de varanda em Portugal e no Brasil que pesquisam o status legal',
@@ -312,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Brasil: a Lei 14.300/2022 define a microgeração até 75 kW em corrente alternada e não cita categoria plug-in; a página da ANEEL (lida em 23 de dezembro de 2026) também não',
           'Brasil: o projeto PL 5376/2026 (apresentado em 15 de setembro de 2026) propõe uma categoria plug-in de 800 VA; em 23 de dezembro de 2026 aguardava a designação de relator',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -345,7 +345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Segundo o alerta jurídico da EY de 30 de junho de 2026 sobre o Decreto-Lei n.º 130/2026, as unidades de autoconsumo (UPAC) que não injetam excedente na rede pública e têm potência instalada de até 800 W estão dispensadas de controle prévio (artigo 11, números 4 e 5 do DL n.º 15/2022 alterado).** A EY indica que o limite anterior era de 700 W. O decreto-lei foi publicado em 29 de junho de 2026 e vale para os procedimentos de controle prévio iniciados após sua entrada em vigor: 28 de agosto de 2026 segundo o Pérez-Llorca e o Doutor Finanças, 27 de agosto segundo a EY.',
           'O comunicado do governo português de 24 de junho de 2026 diz que instalações muito pequenas ficam dispensadas de autorização prévia até 800 watts (“até aos 800 watts”), acima dos 700 watts atuais, e não menciona injeção na rede. A PromptQuorum não conseguiu ler o texto do Diário da República em 23 de dezembro de 2026 (a página não carregou sem JavaScript); os números vêm, portanto, dessas fontes secundárias.',
           'Segundo o Doutor Finanças (17 de agosto de 2026), uma UPAC acima de 800 W e até 30 kW precisa de comunicação prévia, acima de 30 kW e até 1 MW de registro prévio e certificado de exploração, e acima de 1 MW de licenças de produção e exploração. O mesmo artigo diz que a dispensa não significa que uma instalação possa ser montada sem outras verificações.',
-          'A DECO PROteste (17 de agosto de 2026) aplica a regra de 800 W a kits plug-in: sistemas acima de 800 W devem ser instalados por técnicos qualificados e comunicados à DGEG, e em kits abaixo desse limite toda a eletricidade produzida deve ser consumida em casa. As fontes lidas dizem “potência instalada” (potência instalada) e não esclarecem se ela é medida nos painéis ou no inversor.',
+          'A DECO PROteste (17 de agosto de 2026) aplica a regra de 800 W a kits plug-in: sistemas acima de 800 W devem ser instalados por técnicos qualificados e comunicados à DGEG, e em kits abaixo desse limite toda a eletricidade produzida deve ser consumida em casa. As fontes lidas dizem “potência instalada” e não esclarecem se ela é medida nos painéis ou no inversor.',
         ],
         callouts: [
           { type: 'info', text: 'Informações gerais, não aconselhamento jurídico. As regras mudam e os detalhes locais variam; confirme com a autoridade competente, a operadora da rede ou um profissional qualificado antes de comprar ou conectar um sistema.' },
@@ -357,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo a DECO PROteste (17 de agosto de 2026), instalar um kit pode exigir aprovação do condomínio se a varanda for parte comum, e um imóvel alugado pode exigir o consentimento do proprietário.** O MLGTS (23 de junho de 2026) e o Doutor Finanças (17 de agosto de 2026) informam que, desde 1.º de julho de 2026, uma UPAC em um edifício com pelo menos duas frações precisa apenas da maioria simples dos proprietários. A DECO cita ainda possíveis restrições patrimoniais ou municipais, por exemplo em centros históricos.',
           'Excedente: segundo o Doutor Finanças, o excedente de uma UPAC pode ser vendido por contrato com um comprador autorizado ou injetado sem pagamento. A faixa sem controle prévio exige que nenhum excedente seja injetado, por isso as fontes lidas não descrevem pagamento pela injeção para um kit sob essa dispensa.',
-          'Madeira: o DLR n.º 9/2026/M (11 de maio de 2026) estabelece um regime regional. Seu artigo 5 diz que uma UPAC de até 700 W não está sujeita a controle prévio e que uma acima de 700 W e até 30 kW precisa de comunicação prévia. A PromptQuorum não leu regras dos Açores. Seu artigo 2(dd) define a potência instalada das centrais solares como a potência nominal do inversor; é uma definição da Madeira, e a PromptQuorum não leu definição assim para o território continental.',
+          'Madeira: o [DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf) (11 de maio de 2026) estabelece um regime regional. Seu artigo 5 diz que uma UPAC de até 700 W não está sujeita a controle prévio e que uma acima de 700 W e até 30 kW precisa de comunicação prévia. A PromptQuorum não leu regras dos Açores. Seu artigo 2(dd) define a potência instalada das centrais solares como a potência nominal do inversor; é uma definição da Madeira, e a PromptQuorum não leu definição assim para o território continental.',
         ],
       },
       brazil: {
@@ -366,7 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo o texto consolidado da Lei 14.300/2022 (Câmara dos Deputados, lido em 23 de dezembro de 2026), microgeração é uma central de até 75 kW de potência instalada em corrente alternada, e a lei não cita categoria plug-in nem isenção para sistemas pequenos.** As distribuidoras devem tratar as solicitações de acesso, e a ANEEL define um formulário padrão apresentado à distribuidora (artigo 2 e seu § 3º).',
           'A página da ANEEL sobre micro e minigeração distribuída (modificada em 9 de junho de 2026) diz que a REN 1.059/2023 adaptou as regras da ANEEL à Lei 14.300/2022 e as consolidou na REN 1.000/2021; a página não menciona kits plug-in. Diz também que é proibido dividir uma central em unidades menores para caber no limite da microgeração (artigo 11, § 2º da lei; artigo 655-E da REN 1.000/2021).',
-          'Uma cópia da lei no site do Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) mostra também um art. 16 § 2 para microgeradores de até 1.200 W de potência instalada com compensação no mesmo local (valor mínimo faturável reduzido em até 50%); o texto consolidado da Câmara mostra porém esse parágrafo na redação dada pela Lei 14.620/2023 para inscritos no CadÚnico, de modo que a PromptQuorum não pôde confirmar que a redação de 1.200 W esteja vigente. De todo modo, é uma regra de faturamento, não uma categoria para kits plug-in.',
+          'Uma cópia da lei no site do Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) mostra também um art. 16 § 2 para microgeradores de até 1.200 W de potência instalada com compensação no mesmo local (valor mínimo faturável reduzido em até 50%); o [registro da lei na Câmara](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html), lido em 24 de dezembro de 2026, indica porém que a Lei 14.620/2023 alterou o art. 16 (caput e § 2), de modo que a PromptQuorum não pôde confirmar que a redação de 1.200 W esteja vigente. De todo modo, é uma regra de faturamento, não uma categoria para kits plug-in.',
           'A [MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 de maio de 2026) escreve que não surgiu categoria simplificada equivalente ao modelo europeu plug-and-play para painéis de varanda ligados diretamente à tomada residencial. A PromptQuorum não encontrou texto brasileiro que proíba esses kits nem texto da ANEEL sobre eles.',
           'O Olhar Digital (19 de outubro de 2026) escreve que um gerador precisa de parecer de acesso e da aprovação da distribuidora antes de ser conectado, e que a ligação direta a uma tomada comum não é autorizada sem eles; também menciona como condições a adequação do quadro elétrico e a homologação, mas não cita texto normativo. A Portaria Inmetro 140/2022, como reproduzida em [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), inclui em seu escopo inversores de até 75 kW para uso fotovoltaico, tipos de microinversor incluídos; a PromptQuorum não leu a versão consolidada vigente.',
         ],
@@ -433,7 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'بحسب مذكرات مكاتب محاماة عن المرسوم بقانون Decreto-Lei n.º 130/2026 (قُرئت في 23 ديسمبر 2026)، تعفي البرتغال من الرقابة المسبقة وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة دون ضخّ في الشبكة. وفي البرازيل لم تجد PromptQuorum نصًّا يذكر الأطقم القابلة للتوصيل؛ ويقترح مشروع القانون PL 5376/2026 (غير مُصوَّت عليه) إنشاء فئة لها.',
     metaDescription: 'تعفي البرتغال أنظمة حتى 800 واط دون ضخّ من الرقابة المسبقة بحسب مكاتب محاماة؛ ولا فئة للتوصيل المباشر في البرازيل والمشروع PL 5376/2026 معلّق.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '10 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'مشترو أنظمة الطاقة الشمسية للشرفات في البرتغال والبرازيل الذين يبحثون في الوضع القانوني',
@@ -451,7 +451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'البرازيل: يعرّف القانون Lei 14.300/2022 التوليد الصغير بأنه حتى 75 كيلوواط تيارًا متناوبًا ولا يذكر فئة للتوصيل المباشر؛ وصفحة ANEEL (قُرئت في 23 ديسمبر 2026) لا تذكرها أيضًا',
           'البرازيل: يقترح مشروع PL 5376/2026 (قُدّم في 15 سبتمبر 2026) فئة بقدرة 800 VA؛ وكان في 23 ديسمبر 2026 ينتظر تعيين مقرّر',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب DECO PROteste (17 أغسطس 2026)، قد يتطلب تركيب طقم موافقة اتحاد الملّاك إذا كانت الشرفة جزءًا مشتركًا، وقد يتطلب السكن المستأجر موافقة المالك.** وتفيد MLGTS (23 يونيو 2026) وDoutor Finanças (17 أغسطس 2026) بأنه منذ 1 يوليو 2026 تكفي الأغلبية البسيطة للملّاك لتركيب UPAC في مبنى فيه وحدتان على الأقل. وتذكر DECO أيضًا قيودًا محتملة تتعلق بالتراث أو البلدية، مثل المراكز التاريخية.',
           'الفائض: بحسب Doutor Finanças، يمكن بيع فائض UPAC بعقد مع مشترٍ مرخّص أو ضخّه دون مقابل. تشترط الشريحة المعفاة من الرقابة المسبقة ألّا يُضخّ أي فائض، ولذلك لا تصف المصادر المقروءة أي مقابل ضخّ لطقم مشمول بهذا الإعفاء.',
-          'ماديرا: يضع DLR n.º 9/2026/M (11 مايو 2026) نظامًا إقليميًا. تقول مادته 5 إن UPAC بقدرة 700 واط أو أقل لا تخضع للرقابة المسبقة، وإن ما يزيد على 700 واط وحتى 30 كيلوواط يحتاج إلى إخطار مسبق. لم تقرأ PromptQuorum قواعد جزر الأزور. وتعرّف مادته 2(dd) القدرة المركّبة للمحطات الشمسية بأنها القدرة الاسمية للعاكس؛ وهذا تعريف خاص بماديرا، ولم تقرأ PromptQuorum تعريفًا كهذا للبر الرئيسي.',
+          'ماديرا: يضع [DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf) (11 مايو 2026) نظامًا إقليميًا. تقول مادته 5 إن UPAC بقدرة 700 واط أو أقل لا تخضع للرقابة المسبقة، وإن ما يزيد على 700 واط وحتى 30 كيلوواط يحتاج إلى إخطار مسبق. لم تقرأ PromptQuorum قواعد جزر الأزور. وتعرّف مادته 2(dd) القدرة المركّبة للمحطات الشمسية بأنها القدرة الاسمية للعاكس؛ وهذا تعريف خاص بماديرا، ولم تقرأ PromptQuorum تعريفًا كهذا للبر الرئيسي.',
         ],
       },
       brazil: {
@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب النص الموحّد للقانون Lei 14.300/2022 (مجلس النواب Câmara dos Deputados، قُرئ في 23 ديسمبر 2026)، التوليد الصغير محطة قدرتها المركّبة حتى 75 كيلوواط تيارًا متناوبًا، ولا يذكر القانون فئة للتوصيل المباشر ولا إعفاءً للأنظمة الصغيرة.** على شركات التوزيع معالجة طلبات الوصول، وتحدّد ANEEL استمارة موحّدة تُقدَّم إلى شركة التوزيع (المادة 2 وفقرتها 3).',
           'تقول صفحة ANEEL عن التوليد الموزَّع الصغير والمتوسط (عُدّلت في 9 يونيو 2026) إن REN 1.059/2023 كيّفت قواعد ANEEL مع Lei 14.300/2022 ووحّدتها في REN 1.000/2021؛ ولا تذكر الصفحة الأطقم القابلة للتوصيل. وتقول أيضًا إن تقسيم محطة إلى وحدات أصغر لتلائم حد التوليد الصغير محظور (المادة 11 الفقرة 2 من القانون؛ المادة 655-E من REN 1.000/2021).',
-          'وتعرض نسخة من القانون على موقع Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) أيضًا المادة 16 § 2 للمولّدات الصغيرة بقدرة مركّبة حتى 1,200 واط مع تعويض في الموقع نفسه (تخفيض القيمة الدنيا القابلة للفوترة بنسبة تصل إلى 50%)؛ أما النص الموحّد لدى Câmara فيعرض هذه الفقرة بصيغتها المعدّلة بموجب Lei 14.620/2023 للمسجّلين في CadÚnico، ولذلك لم تتمكن PromptQuorum من تأكيد أن صيغة 1,200 واط سارية. وفي الحالتين هي قاعدة فوترة وليست فئة للأطقم القابلة للتوصيل.',
+          'وتعرض نسخة من القانون على موقع Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) أيضًا المادة 16 § 2 للمولّدات الصغيرة بقدرة مركّبة حتى 1,200 واط مع تعويض في الموقع نفسه (تخفيض القيمة الدنيا القابلة للفوترة بنسبة تصل إلى 50%)؛ أما [سجل القانون لدى Câmara](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html) الذي قُرئ في 24 ديسمبر 2026 فيذكر أن Lei 14.620/2023 عدّلت المادة 16 (الفقرة الرئيسية و§ 2)، ولذلك لم تتمكن PromptQuorum من تأكيد أن صيغة 1,200 واط سارية. وفي الحالتين هي قاعدة فوترة وليست فئة للأطقم القابلة للتوصيل.',
           'تكتب [MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 مايو 2026) أن فئة مبسّطة مماثلة لنموذج plug-and-play الأوروبي لم تظهر لألواح الشرفات الموصولة مباشرة بمقبس منزلي. ولم تجد PromptQuorum نصًّا برازيليًا يحظر هذه الأطقم ولا نصًّا من ANEEL عنها.',
           'تكتب Olhar Digital (19 أكتوبر 2026) أن المولّد يحتاج إلى رأي وصول (parecer de acesso) وموافقة شركة التوزيع قبل توصيله، وأن التوصيل المباشر بمقبس عادي غير مسموح دونهما؛ وتذكر أيضًا تكييف اللوحة الكهربائية والاعتماد (homologação) شرطين، لكنها لا تستشهد بنص تنظيمي. وتُدرج Portaria Inmetro 140/2022، كما تعيد نشرها [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)، في نطاقها العاكسات حتى 75 كيلوواط للاستخدام الكهروضوئي بما فيها أنواع العاكسات الدقيقة؛ ولم تقرأ PromptQuorum النسخة الموحّدة السارية.',
         ],
@@ -572,7 +572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '法律事務所のDecreto-Lei n.º 130/2026に関する解説（2026年12月23日に読み取り）によると、ポルトガルは系統へ逆潮流しない800Wまでの自家消費設備を事前審査の対象外としています。ブラジルについては、プラグイン式キットを挙げる文書をPromptQuorumは見つけられず、法案PL 5376/2026が区分を新設する内容です。',
     metaDescription: 'ポルトガルは逆潮流なしの800Wまでの設備を事前審査の対象外としています（法律事務所の資料による）。ブラジルにプラグイン専用区分はなく、PL 5376/2026は審議待ちです。',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '約10分',
     educationalLevel: 'Intermediate',
     audience: 'ポルトガルとブラジルでバルコニーソーラーの法的状況を調べている購入検討者',
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ブラジル：Lei 14.300/2022は小規模発電（マイクロジェネレーション）を交流75kWまでと定め、プラグイン区分は挙げていません。ANEELのページ（2026年12月23日に読み取り）も挙げていません',
           'ブラジル：法案PL 5376/2026（2026年9月15日提出）は800 VAのプラグイン区分を提案。2026年12月23日時点では報告者の指名待ちでした',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DECO PROteste（2026年8月17日）によると、バルコニーが共用部分の場合はキットの設置に管理組合の承認が必要になることがあり、賃貸住宅では貸主の同意が必要になることがあります。** MLGTS（2026年6月23日）とDoutor Finanças（2026年8月17日）は、2026年7月1日から、2戸以上の建物でUPACを設置するには所有者の単純過半数で足りると伝えています。DECOは、歴史的中心部など、文化財や自治体による制限の可能性にも触れています。',
           '余剰電力：Doutor Finançasによると、UPACの余剰は認可された買い手との契約で売却するか、無償で逆潮流できます。事前審査なしの区分では余剰を逆潮流しないことが条件のため、読み取った情報源には、この免除の対象となるキットへの買取支払いの記述はありません。',
-          'マデイラ：DLR n.º 9/2026/M（2026年5月11日）は地域独自の制度を定めています。第5条は、700W以下のUPACは事前審査の対象外、700W超30kWまでは事前届出が必要と書いています。PromptQuorumはアソーレス諸島の規則は読み取っていません。また第2条(dd)は、太陽光発電設備の設備容量をインバーターの定格出力と定義しています。これはマデイラの定義で、PromptQuorumは本土についてこのような定義を読み取っていません。',
+          'マデイラ：[DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf)（2026年5月11日）は地域独自の制度を定めています。第5条は、700W以下のUPACは事前審査の対象外、700W超30kWまでは事前届出が必要と書いています。PromptQuorumはアソーレス諸島の規則は読み取っていません。また第2条(dd)は、太陽光発電設備の設備容量をインバーターの定格出力と定義しています。これはマデイラの定義で、PromptQuorumは本土についてこのような定義を読み取っていません。',
         ],
       },
       brazil: {
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Lei 14.300/2022の統合条文（Câmara dos Deputados、2026年12月23日に読み取り）によると、小規模発電（micro-generação）は設備容量が交流75kW以下の発電所で、法律はプラグイン区分も小規模システム向けの免除も挙げていません。** 配電事業者は接続申請を処理する必要があり、ANEELは配電事業者に提出する標準様式を定めています（第2条とその第3項）。',
           'ANEELの分散型小規模・中規模発電のページ（2026年6月9日に修正）は、REN 1.059/2023がANEELの規則をLei 14.300/2022に合わせて改め、REN 1.000/2021に統合したと書いており、プラグイン式キットには触れていません。また、小規模発電の上限に収めるために発電所を小さな単位に分割することは禁止されていると書いています（同法第11条第2項、REN 1.000/2021第655-E条）。',
-          'Planaltoのサイトにある法律の写し（[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)）には、同一の場所で補償を受ける設置容量1,200Wまでのマイクロ発電者向けのArt. 16 § 2（最低請求額を最大50%減額）も表示されますが、下院の統合版テキストでは、この項はLei 14.620/2023で改正されたCadÚnico登録者向けの条文になっているため、PromptQuorumは1,200Wの文言が現行かどうかを確認できませんでした。いずれにしても、これは料金請求の規則であり、プラグイン式キットの区分ではありません。',
+          'Planaltoのサイトにある法律の写し（[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)）には、同一の場所で補償を受ける設置容量1,200Wまでのマイクロ発電者向けのArt. 16 § 2（最低請求額を最大50%減額）も表示されますが、2026年12月24日に読んだ[下院の法令記録](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html)には、Lei 14.620/2023がArt. 16（本文と§ 2）を改正したと記載されているため、PromptQuorumは1,200Wの文言が現行かどうかを確認できませんでした。いずれにしても、これは料金請求の規則であり、プラグイン式キットの区分ではありません。',
           '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/)（2026年5月15日）は、家庭のコンセントに直接つなぐバルコニー用パネルについて、ヨーロッパのプラグアンドプレイ方式に相当する簡易区分は生まれていないと書いています。PromptQuorumは、これらのキットを禁止するブラジルの文書も、ANEELの関連文書も見つけられませんでした。',
           'Olhar Digital（2026年10月19日）は、発電機は接続前にアクセス意見書（parecer de acesso）と配電事業者の承認が必要で、これなしに通常のコンセントへ直接接続することは認められないと書いています。記事は配電盤の適合化と認証（homologação）も条件に挙げていますが、規制本文は挙げていません。Portaria Inmetro 140/2022は、[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)の転載によると、マイクロインバーター型を含む75kWまでの太陽光用インバーターを対象範囲に挙げています。PromptQuorumは現行の統合版を読み取っていません。',
         ],
@@ -681,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ポルトガルでバルコニーソーラーを登録する必要はありますか？', a: 'EYとPérez-LlorcaによるDecreto-Lei n.º 130/2026の解説（2026年12月23日に読み取り）によると、余剰を系統へ逆潮流しない設備容量800W以下の自家消費設備は、2026年8月27日または28日（情報源により異なる）から事前審査の対象外です（以前は700W）。800W超30kWまでは、Doutor Finançasが事前届出を挙げています。PromptQuorumは政令の本文自体は読み取っていません。' },
           { q: 'ブラジルではバルコニーソーラーは違法ですか？', a: 'PromptQuorumは、プラグイン式キットを禁止するブラジルの文書も、簡易区分を設ける文書も見つけられませんでした。MIT Technology Review Brasil（2026年5月15日）はそのような区分は生まれていないと書いており、Lei 14.300/2022もANEELのページも区分を挙げていません。これはキットが合法だという主張ではありません。' },
           { q: 'ブラジルではどの認証が適用されますか？', a: 'Portaria Inmetro 140/2022は、[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)の転載（2026年12月23日に読み取り）によると、マイクロインバーター型を含む75kWまでの太陽光用インバーターを対象範囲に挙げています。PromptQuorumは現行の統合版を読み取っていません。Lei 14.300/2022はInmetroに触れていないため、配電事業者にどの書類が必要か確認してください。' },
-          { q: 'ポルトガルとブラジルでは、どちらが守りやすいですか？', a: '読み取った情報源では、ポルトガルは小規模設備のしきい値（800W、系統への逆潮流なし）を示し、ブラジルはプラグイン式キット向けのしきい値を示していません。どちらの国でも、運用面の取り締まりに関する情報源は読み取っていません。日本については、[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)（2026年12月9日更新、2026年12月24日に読み取り）が、自然エネルギー財団の指摘として、家庭のコンセントに発電した電気を流すことは系統連系にあたり、電力会社の許可なく逆潮流させることは認められていないと説明しています。詳しくは[日本でバルコニーソーラーは合法?2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status-2027)を参照してください。' },
+          { q: 'ポルトガルとブラジルでは、どちらが守りやすいですか？', a: '読み取った情報源では、ポルトガルは小規模設備のしきい値（800W、系統への逆潮流なし）を示し、ブラジルはプラグイン式キット向けのしきい値を示していません。どちらの国でも、運用面の取り締まりに関する情報源は読み取っていません。日本については、[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)（2026年12月9日更新、2026年12月24日に読み取り）が、家庭のコンセントに発電した電気を流すことは電力会社の配電網につなぐこと（系統連系）にあたり、電力会社の許可なく逆潮流させることは認められていないと説明しています。自然エネルギー財団が挙げる課題として、逆電力リレーの設置、電気工事士による施工、接続申請、800W級向けの簡易な区分がないことも紹介されています。詳しくは[日本でバルコニーソーラーは合法?2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status-2027)を参照してください。' },
           { q: 'ブラジルには小規模システム向けのワット数のしきい値がありますか？', a: '読み取った情報源にはありません。Lei 14.300/2022は小規模発電を交流75kWまでと定め、それより下の段階はありません。法案PL 5376/2026は、可決されればプラグイン式システムのインバーター出力を800 VAとする内容です。2026年12月23日時点では報告者の指名待ちでした。' },
           { q: 'ポルトガルの免除でいう「系統への逆潮流なし」とは何ですか？', a: 'EYの要約は、免除は公共系統への余剰の逆潮流を除外するプロジェクトが対象だと書いています。DECO PROtesteは、冷蔵庫やルーターなどの常時負荷により、電力が現地で消費されるよう消費者が確保する必要があると書いています。キットがそれをどう実現すべきかという規則はPromptQuorumは読み取っていません。施工者またはE-REDESに確認してください。' },
           { q: 'ポルトガルで余剰電力を売ったり、買取支払いを受けたりできますか？', a: 'Doutor Finanças（2026年8月17日）によると、UPACの余剰は認可された買い手との契約で売却するか、無償で逆潮流できます。事前審査なしの区分では余剰を逆潮流しないことが条件のため、読み取った情報源には、そのようなキットへの買取支払いの記述はありません。' },
@@ -711,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '据律师事务所对Decreto-Lei n.º 130/2026的解读（读取于2026年12月23日），葡萄牙对不向电网倒送电的800W以内自发自用设备免除事前监管。在巴西，PromptQuorum没有找到提及插电式套件的文本；法案PL 5376/2026（尚未表决）拟为其新设类别。',
     metaDescription: '据律所资料，葡萄牙对不向电网倒送电的800W以内设备免除事前监管；巴西没有插电式专门类别，法案PL 5376/2026尚未表决，仍在等待指定报告人。',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '阅读约10分钟',
     educationalLevel: 'Intermediate',
     audience: '正在了解葡萄牙和巴西阳台光伏法律状况的购买者',
@@ -729,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '巴西：Lei 14.300/2022将微型发电定义为交流75kW以内，没有提及插电式类别；ANEEL页面（读取于2026年12月23日）同样没有提及',
           '巴西：法案PL 5376/2026（2026年9月15日提交）提议设立800 VA的插电式类别；截至2026年12月23日仍在等待指定报告人',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -774,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**据DECO PROteste（2026年8月17日），如果阳台属于共有部分，安装套件可能需要业主管理机构批准；租住的住房可能需要房东同意。** MLGTS（2026年6月23日）和Doutor Finanças（2026年8月17日）称，自2026年7月1日起，在至少有两个单元的楼宇中安装UPAC只需业主简单多数同意。DECO还提到可能存在历史保护或市政方面的限制，例如在历史城区。',
           '余电：据Doutor Finanças，UPAC的余电可通过合同卖给获许可的买方，或无偿倒送。免除事前监管的档位要求不得倒送余电，因此所读来源没有为适用该免除的套件描述上网电价支付。',
-          '马德拉：DLR n.º 9/2026/M（2026年5月11日）设立了地区性制度。其第5条称，700W以内的UPAC不受事前监管，超过700W至30kW需要事前申报。PromptQuorum没有读取亚速尔群岛的规则。其第2条(dd)将光伏电站的装机容量定义为逆变器的额定功率；这是马德拉的定义，PromptQuorum没有读取到本土的此类定义。',
+          '马德拉：[DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf)（2026年5月11日）设立了地区性制度。其第5条称，700W以内的UPAC不受事前监管，超过700W至30kW需要事前申报。PromptQuorum没有读取亚速尔群岛的规则。其第2条(dd)将光伏电站的装机容量定义为逆变器的额定功率；这是马德拉的定义，PromptQuorum没有读取到本土的此类定义。',
         ],
       },
       brazil: {
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**据Lei 14.300/2022的合并文本（Câmara dos Deputados，读取于2026年12月23日），微型发电是装机容量不超过交流75kW的电站，该法没有提及插电式类别，也没有为小型系统设立豁免。** 配电公司须处理接入申请，ANEEL规定向配电公司提交的标准表格（第2条及其第3款）。',
           'ANEEL关于分布式微型和小型发电的页面（2026年6月9日修改）称，REN 1.059/2023使ANEEL规则与Lei 14.300/2022一致，并合并入REN 1.000/2021；该页面没有提及插电式套件。页面还称，为符合微型发电上限而把电站拆分成更小单元是被禁止的（该法第11条第2款；REN 1.000/2021第655-E条）。',
-          'Planalto网站上的法律文本（[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)）还显示了第16条第2款，针对在同一地点补偿、装机容量不超过1,200W的微型发电者（最低计费额最多减免50%）；但众议院（Câmara）的合并文本中，该款是经Lei 14.620/2023修订、针对CadÚnico登记者的版本，因此PromptQuorum无法确认1,200W的表述是否现行。无论如何，这是计费规则，不是插电式套件的类别。',
+          'Planalto网站上的法律文本（[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)）还显示了第16条第2款，针对在同一地点补偿、装机容量不超过1,200W的微型发电者（最低计费额最多减免50%）；但PromptQuorum于2026年12月24日读取的[众议院法令记录](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html)显示，Lei 14.620/2023修订了第16条（正文和第2款），因此PromptQuorum无法确认1,200W的表述是否现行。无论如何，这是计费规则，不是插电式套件的类别。',
           '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/)（2026年5月15日）写道，对于直接插在家用插座上的阳台组件，尚未出现相当于欧洲即插即用模式的简化类别。PromptQuorum没有找到巴西禁止这类套件的文本，也没有找到ANEEL的相关文本。',
           'Olhar Digital（2026年10月19日）写道，发电装置在接入前需要接入意见（parecer de acesso）和配电公司批准，没有这些就不得直接接入普通插座；该文章还把配电箱的适配和认证（homologação）列为条件，但没有引用监管文本。据[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)转载，Portaria Inmetro 140/2022的适用范围包括含微型逆变器类型在内的75kW以内光伏逆变器；PromptQuorum没有读取现行合并版本。',
         ],
@@ -850,7 +850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Selon des notes de cabinets d\'avocats sur le Decreto-Lei n.º 130/2026 (lues le 23 décembre 2026), le Portugal dispense de contrôle préalable les unités d\'autoconsommation jusqu\'à 800 W de puissance installée sans injection sur le réseau. Au Brésil, PromptQuorum n\'a trouvé aucun texte citant les kits enfichables ; le projet PL 5376/2026 créerait une catégorie.',
     metaDescription: 'Le Portugal dispense les kits jusqu\'à 800 W sans injection de contrôle préalable (cabinets). Brésil : pas de catégorie enfichable, PL 5376/2026 en attente.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '10 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Acheteurs de solaire de balcon au Portugal et au Brésil qui se renseignent sur le statut légal',
@@ -868,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Brésil : la Lei 14.300/2022 définit la microgénération jusqu\'à 75 kW en courant alternatif et ne cite aucune catégorie enfichable ; la page de l\'ANEEL (lue le 23 décembre 2026) non plus',
           'Brésil : le projet PL 5376/2026 (déposé le 15 septembre 2026) propose une catégorie enfichable de 800 VA ; le 23 décembre 2026, il attendait la désignation d\'un rapporteur',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -913,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon DECO PROteste (17 août 2026), l\'installation d\'un kit peut nécessiter l\'accord de la copropriété si le balcon est une partie commune, et un logement loué peut nécessiter l\'accord du propriétaire.** MLGTS (23 juin 2026) et Doutor Finanças (17 août 2026) indiquent que, depuis le 1er juillet 2026, une UPAC dans un immeuble d\'au moins deux lots ne demande que la majorité simple des propriétaires. DECO cite aussi d\'éventuelles restrictions patrimoniales ou communales, par exemple dans les centres historiques.',
           'Surplus : selon Doutor Finanças, le surplus d\'une UPAC peut être vendu par contrat à un acheteur autorisé ou injecté sans rémunération. Le palier sans contrôle préalable exige qu\'aucun surplus ne soit injecté ; les sources lues ne décrivent donc aucune rémunération de l\'injection pour un kit sous cette dispense.',
-          'Madère : le DLR n.º 9/2026/M (11 mai 2026) fixe un régime régional. Son article 5 dit qu\'une UPAC de 700 W ou moins n\'est pas soumise à contrôle préalable et qu\'une UPAC de plus de 700 W et jusqu\'à 30 kW exige une déclaration préalable. PromptQuorum n\'a lu aucune règle pour les Açores. Son article 2(dd) définit la puissance installée des centrales solaires comme la puissance nominale de l\'onduleur ; c\'est une définition propre à Madère, et PromptQuorum n\'en a lu aucune équivalente pour le Portugal continental.',
+          'Madère : le [DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf) (11 mai 2026) fixe un régime régional. Son article 5 dit qu\'une UPAC de 700 W ou moins n\'est pas soumise à contrôle préalable et qu\'une UPAC de plus de 700 W et jusqu\'à 30 kW exige une déclaration préalable. PromptQuorum n\'a lu aucune règle pour les Açores. Son article 2(dd) définit la puissance installée des centrales solaires comme la puissance nominale de l\'onduleur ; c\'est une définition propre à Madère, et PromptQuorum n\'en a lu aucune équivalente pour le Portugal continental.',
         ],
       },
       brazil: {
@@ -922,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon le texte consolidé de la Lei 14.300/2022 (Câmara dos Deputados, lu le 23 décembre 2026), la microgénération est une centrale d\'une puissance installée de 75 kW au plus en courant alternatif, et la loi ne cite ni catégorie enfichable ni exemption pour les petits systèmes.** Les distributeurs doivent traiter les demandes d\'accès, et l\'ANEEL fixe un formulaire type déposé auprès du distributeur (article 2 et son paragraphe 3).',
           'La page de l\'ANEEL sur la micro et la mini-génération distribuée (modifiée le 9 juin 2026) dit que la REN 1.059/2023 a adapté les règles de l\'ANEEL à la Lei 14.300/2022 et les a consolidées dans la REN 1.000/2021 ; la page ne mentionne pas les kits enfichables. Elle dit aussi qu\'il est interdit de fractionner une centrale en unités plus petites pour respecter le plafond de microgénération (article 11, paragraphe 2 de la loi ; article 655-E de la REN 1.000/2021).',
-          'Une copie de la loi sur le site du Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) affiche aussi un art. 16 § 2 pour les microproducteurs de 1 200 W de puissance installée au plus avec compensation sur le même site (valeur minimale facturable réduite jusqu\'à 50 %) ; le texte consolidé de la Câmara présente en revanche ce paragraphe dans la version modifiée par la Lei 14.620/2023 pour les inscrits au CadÚnico, de sorte que PromptQuorum n\'a pas pu confirmer que la formulation de 1 200 W est en vigueur. Dans les deux cas, il s\'agit d\'une règle de facturation, non d\'une catégorie de kits enfichables.',
+          'Une copie de la loi sur le site du Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) affiche aussi un art. 16 § 2 pour les microproducteurs de 1 200 W de puissance installée au plus avec compensation sur le même site (valeur minimale facturable réduite jusqu\'à 50 %) ; la [fiche de la loi à la Câmara](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html), lue le 24 décembre 2026, indique en revanche que la Lei 14.620/2023 a modifié l\'art. 16 (caput et § 2), de sorte que PromptQuorum n\'a pas pu confirmer que la formulation de 1 200 W est en vigueur. Dans les deux cas, il s\'agit d\'une règle de facturation, non d\'une catégorie de kits enfichables.',
           '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 mai 2026) écrit qu\'aucune catégorie simplifiée équivalente au modèle européen plug-and-play n\'est apparue pour les panneaux de balcon branchés directement sur une prise domestique. PromptQuorum n\'a trouvé aucun texte brésilien qui interdise ces kits, ni aucun texte de l\'ANEEL à leur sujet.',
           'Olhar Digital (19 octobre 2026) écrit qu\'un générateur a besoin d\'un avis d\'accès (parecer de acesso) et de l\'accord du distributeur avant d\'être raccordé, et que le branchement direct sur une prise ordinaire n\'est pas autorisé sans eux ; il cite aussi comme conditions l\'adaptation du tableau électrique et l\'homologation, mais aucun texte réglementaire. La Portaria Inmetro 140/2022, telle que reproduite sur [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), inclut dans son champ les onduleurs jusqu\'à 75 kW pour le photovoltaïque, micro-onduleurs compris ; PromptQuorum n\'a pas lu la version consolidée en vigueur.',
         ],
@@ -989,7 +989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: 'Laut Kanzleinotizen zum Decreto-Lei n.º 130/2026 (gelesen am 23. Dezember 2026) befreit Portugal Anlagen bis 800 W ohne Netzeinspeisung von der Vorabkontrolle. In Brasilien fand PromptQuorum keinen Text zu Steckersolargeräten; der Entwurf PL 5376/2026 würde eine Kategorie schaffen.',
     metaDescription: 'Portugal befreit Anlagen bis 800 W ohne Einspeisung von der Vorabkontrolle (laut Kanzleien). Brasilien: keine Steckersolar-Kategorie, PL 5376/2026 offen.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '10 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Käufer von Balkonkraftwerken in Portugal und Brasilien, die die Rechtslage recherchieren – einschließlich deutschsprachiger Auswanderer in Portugal',
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Brasilien: Das Gesetz Lei 14.300/2022 definiert Mikroerzeugung bis 75 kW Wechselstrom und nennt keine Steckersolar-Kategorie; die ANEEL-Seite (gelesen am 23. Dezember 2026) nennt ebenfalls keine',
           'Brasilien: Der Entwurf PL 5376/2026 (eingereicht am 15. September 2026) schlägt eine Steckersolar-Kategorie mit 800 VA vor; am 23. Dezember 2026 wartete er auf die Benennung eines Berichterstatters',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -1052,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut DECO PROteste (17. August 2026) kann für ein Set die Zustimmung der Eigentümergemeinschaft nötig sein, wenn der Balkon zum Gemeinschaftseigentum gehört, und bei einer Mietwohnung die Zustimmung des Vermieters.** MLGTS (23. Juni 2026) und Doutor Finanças (17. August 2026) berichten, dass seit dem 1. Juli 2026 für eine UPAC in einem Gebäude mit mindestens zwei Einheiten die einfache Mehrheit der Eigentümer genügt. DECO nennt außerdem mögliche Denkmal- oder kommunale Beschränkungen, etwa in historischen Stadtzentren.',
           'Überschuss (Einspeisevergütung): Laut Doutor Finanças kann der Überschuss einer UPAC über einen Vertrag mit einem zugelassenen Abnehmer verkauft oder ohne Vergütung eingespeist werden. Die Stufe ohne Vorabkontrolle setzt voraus, dass kein Überschuss eingespeist wird; die gelesenen Quellen beschreiben deshalb für ein Set unter dieser Befreiung keine Einspeisevergütung.',
-          'Madeira: Das DLR n.º 9/2026/M (11. Mai 2026) legt ein regionales Regime fest. Nach seinem Artikel 5 unterliegt eine UPAC bis 700 W nicht der Vorabkontrolle, und eine UPAC über 700 W bis 30 kW braucht eine vorherige Anzeige. Regeln für die Azoren hat PromptQuorum nicht gelesen. Sein Artikel 2(dd) definiert die installierte Leistung von Solaranlagen als Nennleistung des Wechselrichters; das ist eine Madeira-Definition, und für das Festland hat PromptQuorum keine solche Definition gelesen.',
+          'Madeira: Das [DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf) (11. Mai 2026) legt ein regionales Regime fest. Nach seinem Artikel 5 unterliegt eine UPAC bis 700 W nicht der Vorabkontrolle, und eine UPAC über 700 W bis 30 kW braucht eine vorherige Anzeige. Regeln für die Azoren hat PromptQuorum nicht gelesen. Sein Artikel 2(dd) definiert die installierte Leistung von Solaranlagen als Nennleistung des Wechselrichters; das ist eine Madeira-Definition, und für das Festland hat PromptQuorum keine solche Definition gelesen.',
         ],
       },
       brazil: {
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut dem konsolidierten Text des Lei 14.300/2022 (Câmara dos Deputados, gelesen am 23. Dezember 2026) ist Mikroerzeugung eine Anlage mit bis zu 75 kW installierter Leistung in Wechselstrom; das Gesetz nennt weder eine Steckersolar-Kategorie noch eine Ausnahme für Kleinstanlagen.** Netzbetreiber müssen Zugangsanträge bearbeiten, und die ANEEL legt ein Standardformular fest, das beim Netzbetreiber eingereicht wird (Artikel 2 und dessen Absatz 3).',
           'Die ANEEL-Seite zur Mikro- und Minierzeugung (geändert am 9. Juni 2026) schreibt, die REN 1.059/2023 habe die ANEEL-Regeln an das Gesetz Lei 14.300/2022 angepasst und in der REN 1.000/2021 zusammengeführt; Steckersolar-Sets erwähnt die Seite nicht. Sie nennt außerdem das Verbot, eine Anlage in kleinere Einheiten aufzuteilen, um die Mikroerzeugungsgrenze einzuhalten (Artikel 11 Absatz 2 des Gesetzes; Artikel 655-E der REN 1.000/2021).',
-          'Eine Kopie des Gesetzes auf der Planalto-Seite ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) zeigt außerdem einen Art. 16 § 2 für Mikroerzeuger bis 1.200 W installierter Leistung mit Kompensation am selben Ort (Mindestabrechnungswert um bis zu 50 % gesenkt); der konsolidierte Text der Câmara zeigt diesen Absatz dagegen in der Fassung der Lei 14.620/2023 für CadÚnico-Teilnehmer, sodass PromptQuorum nicht bestätigen konnte, dass die 1.200-W-Formulierung aktuell ist. In beiden Fällen ist es eine Abrechnungsregel, keine Kategorie für Steckersolar-Sets.',
+          'Eine Kopie des Gesetzes auf der Planalto-Seite ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) zeigt außerdem einen Art. 16 § 2 für Mikroerzeuger bis 1.200 W installierter Leistung mit Kompensation am selben Ort (Mindestabrechnungswert um bis zu 50 % gesenkt); der am 24. Dezember 2026 gelesene [Eintrag der Câmara zum Gesetz](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html) führt dagegen die Lei 14.620/2023 als Änderung von Art. 16 (caput und § 2) auf, sodass PromptQuorum nicht bestätigen konnte, dass die 1.200-W-Formulierung aktuell ist. In beiden Fällen ist es eine Abrechnungsregel, keine Kategorie für Steckersolar-Sets.',
           '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15. Mai 2026) schreibt, für direkt an eine Haushaltssteckdose angeschlossene Balkonmodule sei keine vereinfachte Kategorie nach dem Vorbild des europäischen Plug-and-play-Modells entstanden. PromptQuorum fand keinen brasilianischen Text, der diese Sets verbietet, und keinen ANEEL-Text dazu.',
           'Olhar Digital (19. Oktober 2026) schreibt, ein Erzeuger brauche vor dem Anschluss ein Zugangsgutachten (parecer de acesso) und die Zustimmung des Netzbetreibers, und der direkte Anschluss an eine normale Steckdose sei ohne beides nicht zulässig; als weitere Bedingungen nennt er die Anpassung des Stromverteilers und die Homologation, aber keinen Verordnungstext. Die Portaria Inmetro 140/2022 führt in der Wiedergabe auf [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) Wechselrichter bis 75 kW für Photovoltaik, einschließlich Mikrowechselrichter-Typen, in ihrem Anwendungsbereich; die aktuelle konsolidierte Fassung hat PromptQuorum nicht gelesen.',
         ],
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was bedeutet „keine Netzeinspeisung“ in Portugals Befreiung?', a: 'Laut der Zusammenfassung von EY gilt die Befreiung für Projekte, die eine Einspeisung von Überschuss ins öffentliche Netz ausschließen. DECO PROteste schreibt, der Verbraucher müsse sicherstellen, dass der Strom vor Ort verbraucht wird, etwa durch Dauerverbraucher wie Kühlschränke oder Router. Eine Regel dazu, wie ein Set das erreichen muss, hat PromptQuorum nicht gelesen; fragen Sie den Installateur oder E-REDES.' },
           { q: 'Gibt es in Portugal eine Einspeisevergütung für Überschuss?', a: 'Laut Doutor Finanças (17. August 2026) kann der Überschuss einer UPAC über einen Vertrag mit einem zugelassenen Abnehmer verkauft oder ohne Vergütung eingespeist werden. Die Stufe ohne Vorabkontrolle setzt voraus, dass kein Überschuss eingespeist wird; die gelesenen Quellen beschreiben für ein solches Set daher keine Einspeisevergütung.' },
           { q: 'Brauche ich in Portugal die Zustimmung der Eigentümergemeinschaft?', a: 'DECO PROteste (17. August 2026) schreibt, sie könne nötig sein, wenn der Balkon zum Gemeinschaftseigentum gehört; MLGTS (23. Juni 2026) berichtet, dass seit dem 1. Juli 2026 für eine UPAC in einem Gebäude mit mindestens zwei Einheiten die einfache Mehrheit der Eigentümer genügt. Mieter brauchen unter Umständen auch die Zustimmung des Vermieters.' },
-          { q: 'Hat sich Portugals Grenze 2026 geändert?', a: 'Ja. Laut EY hebt das Decreto-Lei n.º 130/2026 (veröffentlicht am 29. Juni 2026) die Befreiungsgrenze von 700 W auf 800 W an; Pérez-Llorca und Doutor Finanças nennen den 28. August 2026 als Geltungsbeginn, EY den 27. August. Pérez-Llorca merkt zudem an, dass das Decreto-Lei vier Artikel neu fasst, die das Gesetz Lei n.º 29/2026 (veröffentlicht am 23. Juni 2026) kurz zuvor geändert hatte; fragen Sie DGEG oder einen Anwalt, welche Fassung gilt.' },
+          { q: 'Hat sich Portugals Grenze 2026 geändert?', a: 'Ja. Laut EY hebt das Decreto-Lei n.º 130/2026 (veröffentlicht am 29. Juni 2026) die Befreiungsgrenze von 700 W auf 800 W an; Pérez-Llorca und Doutor Finanças nennen den 28. August 2026 als Geltungsbeginn, EY den 27. August. Pérez-Llorca merkt zudem an, dass das Decreto-Lei vier Artikel neu fasst, die das Gesetz Lei n.º 29/2026 kurz zuvor geändert hatte; fragen Sie DGEG oder einen Anwalt, welche Fassung gilt.' },
           { q: 'Was ist der Gesetzentwurf PL 5376/2026?', a: 'Ein Entwurf, den der Abgeordnete José Medeiros am 15. September 2026 in der Câmara dos Deputados eingereicht hat. Nach seinem Text, gelesen am 23. Dezember 2026, würde er eine Microgeração Solar Residencial Simplificada mit höchstens 800 VA Wechselrichterleistung, zertifizierten Geräten und elektronischer Registrierung schaffen. Er war nicht abgestimmt und wartete auf einen Berichterstatter.' },
           { q: 'Gibt es in Brasilien eine Einspeisevergütung für Überschussstrom?', a: 'Das Gesetz Lei 14.300/2022 definiert das sistema de compensação de energia (SCEE): Energie, die eine Mikro- oder Minierzeugungseinheit einspeist, wird dem örtlichen Netzbetreiber unentgeltlich geliehen und später mit dem Verbrauch verrechnet oder als Guthaben verbucht. Der Entwurf PL 5376/2026 (Art. 11, gelesen am 23. Dezember 2026) würde die neue Kategorie soweit passend in das SCEE einbeziehen und Überschüsse nach den Regeln der Mikroerzeugung behandeln; er ist kein Gesetz.' },
         ],
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro: '법률사무소의 Decreto-Lei n.º 130/2026 해설(2026년 12월 23일에 읽음)에 따르면 포르투갈은 계통으로 역송하지 않는 800 W 이하 자가소비 설비를 사전 심사에서 면제합니다. 브라질에서는 플러그인 키트를 언급한 문서를 PromptQuorum이 찾지 못했고, 법안 PL 5376/2026이 해당 구분을 신설하는 내용입니다.',
     metaDescription: '포르투갈은 역송 없는 800 W 이하 설비를 사전 심사에서 면제합니다(법률사무소 자료 기준). 브라질에는 플러그인 전용 구분이 없고 PL 5376/2026은 계류 중입니다.',
     publishDate: '2026-07-02',
-    dateModified: '2026-12-23',
+    dateModified: '2026-12-24',
     readTime: '10분 읽기',
     educationalLevel: 'Intermediate',
     audience: '포르투갈과 브라질에서 베란다 태양광의 법적 지위를 알아보는 구매 검토자',
@@ -1146,7 +1146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '브라질: Lei 14.300/2022는 소규모 발전(마이크로제너레이션)을 교류 75 kW 이하로 정의하며 플러그인 구분을 언급하지 않습니다. ANEEL 페이지(2026년 12월 23일에 읽음)도 마찬가지입니다',
           '브라질: 법안 PL 5376/2026(2026년 9월 15일 제출)은 800 VA 플러그인 구분을 제안하며, 2026년 12월 23일 기준 보고 위원 지정을 기다리고 있었습니다',
         ],
-        updatedDate: '2026-12-23',
+        updatedDate: '2026-12-24',
       },
     },
     toc: [
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DECO PROteste(2026년 8월 17일)에 따르면 베란다가 공용 부분이면 키트 설치에 관리단 승인이 필요할 수 있고, 임대 주택은 집주인의 동의가 필요할 수 있습니다.** MLGTS(2026년 6월 23일)와 Doutor Finanças(2026년 8월 17일)는 2026년 7월 1일부터 둘 이상의 세대가 있는 건물에서 UPAC을 설치하려면 소유자의 단순 과반수면 된다고 전합니다. DECO는 역사 도심 등에서 문화재 또는 지자체 제한이 있을 수 있다고도 언급합니다.',
           '잉여 전력: Doutor Finanças에 따르면 UPAC의 잉여 전력은 인가된 구매자와의 계약으로 팔거나 대가 없이 역송할 수 있습니다. 사전 심사가 없는 단계는 잉여 전력을 역송하지 않을 것을 조건으로 하므로, 읽은 자료에는 이 면제를 받는 키트에 대한 역송 대가가 나와 있지 않습니다.',
-          '마데이라: DLR n.º 9/2026/M(2026년 5월 11일)은 지역 제도를 정합니다. 제5조는 700 W 이하 UPAC은 사전 심사 대상이 아니고, 700 W 초과 30 kW 이하는 사전 신고가 필요하다고 씁니다. PromptQuorum은 아조레스 제도의 규정은 읽지 않았습니다. 제2조(dd)는 태양광 발전소의 설비 용량을 인버터 정격 출력으로 정의합니다. 이는 마데이라의 정의이며, PromptQuorum은 본토에 대해 이런 정의를 읽지 않았습니다.',
+          '마데이라: [DLR n.º 9/2026/M](https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202026/ISerie-083-2026-05-11.pdf)(2026년 5월 11일)은 지역 제도를 정합니다. 제5조는 700 W 이하 UPAC은 사전 심사 대상이 아니고, 700 W 초과 30 kW 이하는 사전 신고가 필요하다고 씁니다. PromptQuorum은 아조레스 제도의 규정은 읽지 않았습니다. 제2조(dd)는 태양광 발전소의 설비 용량을 인버터 정격 출력으로 정의합니다. 이는 마데이라의 정의이며, PromptQuorum은 본토에 대해 이런 정의를 읽지 않았습니다.',
         ],
       },
       brazil: {
@@ -1200,7 +1200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Lei 14.300/2022 통합 조문(Câmara dos Deputados, 2026년 12월 23일에 읽음)에 따르면 소규모 발전(마이크로제너레이션)은 설비 용량이 교류 75 kW 이하인 발전소이며, 이 법은 플러그인 구분도 소형 시스템 면제도 언급하지 않습니다.** 배전 사업자는 접속 신청을 처리해야 하고, ANEEL은 배전 사업자에게 제출하는 표준 서식을 정합니다(제2조와 그 제3항).',
           'ANEEL의 분산형 소규모·중규모 발전 페이지(2026년 6월 9일 수정)는 REN 1.059/2023이 ANEEL 규정을 Lei 14.300/2022에 맞게 고치고 REN 1.000/2021로 통합했다고 쓰며, 플러그인 키트는 언급하지 않습니다. 또한 소규모 발전 상한에 맞추려고 발전소를 더 작은 단위로 쪼개는 것은 금지된다고 씁니다(같은 법 제11조 제2항, REN 1.000/2021 제655-E조).',
-          'Planalto 사이트의 법률 사본([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm))에는 같은 장소에서 보상받는 설치 용량 1,200 W 이하 마이크로 발전자를 위한 Art. 16 § 2(최소 청구 금액 최대 50% 감면)도 나오지만, 하원의 통합 텍스트에서는 이 항이 Lei 14.620/2023으로 개정된 CadÚnico 등록자 대상 조문으로 나와 있어, PromptQuorum은 1,200 W 문구가 현행인지 확인하지 못했습니다. 어느 쪽이든 이는 요금 청구 규칙이며 플러그인 키트 구분이 아닙니다.',
+          'Planalto 사이트의 법률 사본([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm))에는 같은 장소에서 보상받는 설치 용량 1,200 W 이하 마이크로 발전자를 위한 Art. 16 § 2(최소 청구 금액 최대 50% 감면)도 나오지만, 2026년 12월 24일에 읽은 [하원의 법령 기록](https://www2.camara.leg.br/legin/fed/lei/2022/lei-14300-6-janeiro-2022-792217-norma-pl.html)에는 Lei 14.620/2023이 Art. 16(본문과 § 2)을 개정한 것으로 기재되어 있어, PromptQuorum은 1,200 W 문구가 현행인지 확인하지 못했습니다. 어느 쪽이든 이는 요금 청구 규칙이며 플러그인 키트 구분이 아닙니다.',
           '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/)(2026년 5월 15일)은 가정용 콘센트에 바로 꽂는 베란다 패널에 대해 유럽의 플러그 앤 플레이 방식에 해당하는 간소화 구분이 생기지 않았다고 씁니다. PromptQuorum은 이런 키트를 금지하는 브라질 문서도, 이에 관한 ANEEL 문서도 찾지 못했습니다.',
           'Olhar Digital(2026년 10월 19일)은 발전 장치가 연결 전에 접속 의견서(parecer de acesso)와 배전 사업자의 승인을 받아야 하며, 이것 없이 일반 콘센트에 직접 연결하는 것은 허용되지 않는다고 씁니다. 이 기사는 배전반 정비와 인증(homologação)도 조건으로 들지만 규정 원문은 인용하지 않습니다. [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)에 실린 Portaria Inmetro 140/2022는 마이크로인버터 유형을 포함한 75 kW 이하 태양광 인버터를 적용 범위에 둡니다. PromptQuorum은 현행 통합본을 읽지 않았습니다.',
         ],
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '포르투갈에서 베란다 태양광을 등록해야 하나요?', a: 'EY와 Pérez-Llorca의 Decreto-Lei n.º 130/2026 해설(2026년 12월 23일에 읽음)에 따르면, 잉여 전력을 계통으로 역송하지 않는 설비 용량 800 W 이하 자가소비 설비는 2026년 8월 27일 또는 28일(출처에 따라 다름)부터 사전 심사가 면제됩니다(이전에는 700 W). 800 W 초과 30 kW 이하는 Doutor Finanças가 사전 신고를 제시합니다. PromptQuorum은 법령 원문은 읽지 않았습니다.' },
           { q: '브라질에서 베란다 태양광은 불법인가요?', a: 'PromptQuorum은 플러그인 키트를 금지하는 브라질 문서도, 이를 위한 간소화 구분을 만드는 문서도 찾지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일)은 그런 구분이 생기지 않았다고 쓰며, Lei 14.300/2022와 ANEEL 페이지도 구분을 언급하지 않습니다. 이는 키트가 합법이라는 주장이 아닙니다.' },
           { q: '브라질에서는 어떤 인증이 적용되나요?', a: '[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)에 실린 Portaria Inmetro 140/2022(2026년 12월 23일에 읽음)는 마이크로인버터 유형을 포함한 75 kW 이하 태양광 인버터를 적용 범위에 둡니다. PromptQuorum은 현행 통합본을 읽지 않았습니다. Lei 14.300/2022는 Inmetro를 언급하지 않으므로 배전 사업자에게 어떤 서류가 필요한지 확인하십시오.' },
-          { q: '포르투갈과 브라질 중 어느 쪽이 지키기 쉬운가요?', a: '읽은 자료에서 포르투갈은 소형 설비의 기준(800 W, 계통 역송 없음)을 제시하고, 브라질은 플러그인 키트용 기준을 제시하지 않습니다. PromptQuorum은 어느 나라에서도 단속에 관한 자료를 읽지 않았습니다. 관리단이 있는 건물의 베란다는 포르투갈(DECO PROteste)에서도, Olhar Digital에 따르면 브라질에서도 별도의 승인 문제를 일으킵니다. 한국의 경우 [서울신문](https://m.go.seoul.co.kr/news/2026/09/01/20260901500047)(2026년 9월 1일 기사, 2026년 12월 23일에 읽음)은 서울시 베란다 미니태양광 보급이 2014~2021년 125,763가구에 이르렀고 시의원이 보증 종료 후 사후관리와 안전 문제를 제기했다고 보도했습니다.' },
+          { q: '포르투갈과 브라질 중 어느 쪽이 지키기 쉬운가요?', a: '읽은 자료에서 포르투갈은 소형 설비의 기준(800 W, 계통 역송 없음)을 제시하고, 브라질은 플러그인 키트용 기준을 제시하지 않습니다. PromptQuorum은 어느 나라에서도 단속에 관한 자료를 읽지 않았습니다. 관리단이 있는 건물의 베란다는 포르투갈(DECO PROteste)에서도, Olhar Digital에 따르면 브라질에서도 별도의 승인 문제를 일으킵니다. 한국의 경우 [서울신문](https://m.go.seoul.co.kr/news/2026/09/01/20260901500047)(2026년 9월 1일 기사, 2026년 12월 23일에 읽음)은 서울시 베란다 미니태양광 보급이 2014~2021년 125,763가구에 이르렀고 시의원이 보증 종료를 앞두고 사후관리와 안전 공백 문제를 제기했다고 보도했습니다.' },
           { q: '브라질에 소형 시스템용 와트 기준이 있나요?', a: '읽은 자료에는 없습니다. Lei 14.300/2022는 소규모 발전을 교류 75 kW 이하로 정의하며 그 아래 단계는 없습니다. 법안 PL 5376/2026은 통과될 경우 플러그인 시스템의 인버터 출력을 800 VA로 정하는 내용이며, 2026년 12월 23일 기준 보고 위원 지정을 기다리고 있었습니다.' },
           { q: '포르투갈 면제에서 \'계통 역송 없음\'은 무슨 뜻인가요?', a: 'EY의 요약은 면제가 공공 계통으로의 잉여 전력 역송을 배제하는 프로젝트에 적용된다고 씁니다. DECO PROteste는 냉장고나 공유기 같은 상시 부하로 전력이 현장에서 소비되도록 소비자가 확인해야 한다고 씁니다. 키트가 이를 어떻게 달성해야 하는지에 관한 규칙은 PromptQuorum이 읽지 않았으므로 설치 기사나 E-REDES에 문의하십시오.' },
           { q: '포르투갈에서 잉여 전력을 팔거나 역송 대가를 받을 수 있나요?', a: 'Doutor Finanças(2026년 8월 17일)에 따르면 UPAC의 잉여 전력은 인가된 구매자와의 계약으로 팔거나 대가 없이 역송할 수 있습니다. 사전 심사가 없는 단계는 잉여 전력을 역송하지 않을 것을 조건으로 하므로, 읽은 자료에는 그런 키트에 대한 역송 대가가 나와 있지 않습니다.' },
