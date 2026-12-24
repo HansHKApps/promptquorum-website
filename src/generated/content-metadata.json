@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 587 listed projects."
+          "title": "The 14 categories of the directory, covering 588 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11362,6 +11362,24 @@
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "futo-voice-input-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
       "hasSections": true,
       "langs": [
         "en",
@@ -21874,7 +21892,7 @@
       "images": []
     },
     "best-balcony-solar-microinverters": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21928,7 +21946,7 @@
       "images": []
     },
     "how-to-install-balcony-solar": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -21946,7 +21964,7 @@
       "images": []
     },
     "how-to-register-balcony-solar": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -22018,7 +22036,7 @@
       "images": []
     },
     "balcony-solar-legal-us-states": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -22072,7 +22090,7 @@
       "images": []
     },
     "balcony-solar-portugal-brazil": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -22252,7 +22270,7 @@
       "images": []
     },
     "connect-balcony-solar-home-assistant-local": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -22270,7 +22288,7 @@
       "images": []
     },
     "how-balcony-solar-became-legal-in-the-us": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -22396,7 +22414,7 @@
       "images": []
     },
     "balcony-solar-brazil-status-2027": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,
@@ -22708,7 +22726,7 @@
       ]
     },
     "hoymiles-microinverter-balcony-solar": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22726,7 +22744,7 @@
       "images": []
     },
     "deye-microinverter-balcony-solar": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
