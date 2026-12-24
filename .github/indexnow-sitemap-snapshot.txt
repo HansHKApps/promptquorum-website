@@ -264,6 +264,7 @@ https://www.promptquorum.com/power-local-llm/aloe-scribe-review
 https://www.promptquorum.com/power-local-llm/alpaca-review
 https://www.promptquorum.com/power-local-llm/amd-gaia-review
 https://www.promptquorum.com/power-local-llm/amical-review
+https://www.promptquorum.com/power-local-llm/amuse-review
 https://www.promptquorum.com/power-local-llm/anarlog-review
 https://www.promptquorum.com/power-local-llm/animatediff-video-generation-guide
 https://www.promptquorum.com/power-local-llm/anyllm-review
@@ -838,6 +839,7 @@ https://www.promptquorum.com/power-local-llm/spiritbox-ultimate-review
 https://www.promptquorum.com/power-local-llm/splash-review
 https://www.promptquorum.com/power-local-llm/sprich-hands-on-test
 https://www.promptquorum.com/power-local-llm/sprich-review
+https://www.promptquorum.com/power-local-llm/stability-matrix-review
 https://www.promptquorum.com/power-local-llm/stable-diffusion-forge-review
 https://www.promptquorum.com/power-local-llm/stable-diffusion-review
 https://www.promptquorum.com/power-local-llm/stableswarmui-review
@@ -850,6 +852,7 @@ https://www.promptquorum.com/power-local-llm/subtitle-edit-review
 https://www.promptquorum.com/power-local-llm/subwave-review
 https://www.promptquorum.com/power-local-llm/super-agent-party-review
 https://www.promptquorum.com/power-local-llm/superagi-review
+https://www.promptquorum.com/power-local-llm/superwhisper-review
 https://www.promptquorum.com/power-local-llm/surf-review
 https://www.promptquorum.com/power-local-llm/surfsense-review
 https://www.promptquorum.com/power-local-llm/swerve-ai-review
@@ -890,12 +893,14 @@ https://www.promptquorum.com/power-local-llm/unsloth-hands-on-test
 https://www.promptquorum.com/power-local-llm/unsloth-review
 https://www.promptquorum.com/power-local-llm/unstract-review
 https://www.promptquorum.com/power-local-llm/unstructured-review
+https://www.promptquorum.com/power-local-llm/upscayl-review
 https://www.promptquorum.com/power-local-llm/us-state-ai-employment-laws-compliance
 https://www.promptquorum.com/power-local-llm/valo-review
 https://www.promptquorum.com/power-local-llm/vane-review
 https://www.promptquorum.com/power-local-llm/vanta-client-review
 https://www.promptquorum.com/power-local-llm/vast-ai-review
 https://www.promptquorum.com/power-local-llm/vegaflow-review
+https://www.promptquorum.com/power-local-llm/vibe-transcribe-review
 https://www.promptquorum.com/power-local-llm/videolingo-review
 https://www.promptquorum.com/power-local-llm/vla-models-robots-local-inference
 https://www.promptquorum.com/power-local-llm/vllm-explained
