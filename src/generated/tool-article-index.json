@@ -876,6 +876,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/liquid-apollo-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-with-mcp",
-        "title": "Ollama MCP Setup 2026: Connect Local Models to Files, Databases and APIs",
-        "url": "/power-local-llm/local-ai-agents-with-mcp",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 245,
+    "totalCount": 246,
     "capped": true
   },
   "Atomic Chat": {
@@ -4041,6 +4041,28 @@
     "totalCount": 10,
     "capped": false
   },
+  "Feeds Fun": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Langflow": {
     "articles": [
       {
@@ -5468,6 +5490,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "apple-silicon-whisper-metal-benchmark",
         "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
@@ -5530,17 +5560,9 @@
         "url": "/power-local-llm/faster-whisper-review",
         "dateModified": "2026-12-12",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-whisper-stt-comparison",
-        "title": "Whisper.cpp vs faster-whisper 2026: Local STT Benchmarks, Setup & GPU Acceleration",
-        "url": "/power-local-llm/local-whisper-stt-comparison",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 45,
     "capped": true
   },
   "faster-whisper": {
@@ -5551,6 +5573,14 @@
         "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
         "url": "/power-local-llm/faster-whisper-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -5616,17 +5646,9 @@
         "url": "/power-local-llm/pyvideotrans-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "smartsub-review",
-        "title": "SmartSub Review: Subtitles, Translation and Dubbing",
-        "url": "/power-local-llm/smartsub-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Voz": {
@@ -5644,6 +5666,46 @@
         "slug": "audiosmith-review",
         "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
         "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "yap-dictation-review",
+        "title": "Yap Review: Free Open-Source Mac Dictation App",
+        "url": "/power-local-llm/yap-dictation-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -5670,49 +5732,9 @@
         "url": "/local-llms/best-local-llms-business-writing",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-reasoning-model-deepseek-r1",
-        "title": "Best Local Reasoning Model 2026: DeepSeek-R1 Ranked by VRAM Fit",
-        "url": "/local-llms/best-local-reasoning-model-deepseek-r1",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "chatbox-review",
-        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
-        "url": "/local-llms/chatbox-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agenvoy-review",
-        "title": "Agenvoy Review: Local AI Agent in One Go Binary with MCP and Ollama",
-        "url": "/power-local-llm/agenvoy-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "alpaca-review",
-        "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
-        "url": "/power-local-llm/alpaca-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "amuse-review",
-        "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
-        "url": "/power-local-llm/amuse-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 277,
+    "totalCount": 282,
     "capped": true
   },
   "Piper TTS": {
@@ -11231,9 +11253,33 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "keeploop-review",
         "title": "Keeploop Review: A Mac App That Connects Your AI Apps to Mail, Messages and Notes",
         "url": "/power-local-llm/keeploop-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -11268,33 +11314,9 @@
         "url": "/power-local-llm/minutes-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "subwave-review",
-        "title": "SUB/WAVE Review: Personal Radio With an AI DJ",
-        "url": "/power-local-llm/subwave-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "superwhisper-review",
-        "title": "Superwhisper Review: Dictation With Local and Cloud Models",
-        "url": "/power-local-llm/superwhisper-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voicestudio-review",
-        "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
-        "url": "/power-local-llm/voicestudio-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 56,
     "capped": true
   },
   "FluidVoice": {
@@ -13359,6 +13381,28 @@
       }
     ],
     "totalCount": 4,
+    "capped": false
+  },
+  "Tero Subtitler": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "Home Assistant Assist": {
@@ -15592,6 +15636,38 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "feeds-fun-review",
+        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
+        "url": "/power-local-llm/feeds-fun-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tero-subtitler-review",
+        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
+        "url": "/power-local-llm/tero-subtitler-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -15630,41 +15706,9 @@
         "url": "/local-llms/page-assist-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "activepieces-review",
-        "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
-        "url": "/power-local-llm/activepieces-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "alpaca-review",
-        "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
-        "url": "/power-local-llm/alpaca-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-cloud-gpu-providers",
-        "title": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More",
-        "url": "/power-local-llm/best-cloud-gpu-providers",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-models-tool-calling",
-        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
-        "url": "/power-local-llm/best-local-models-tool-calling",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 354,
+    "totalCount": 358,
     "capped": true
   },
   "Qdrant": {
@@ -18629,6 +18673,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "Yap": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "yap-dictation-review",
+        "title": "Yap Review: Free Open-Source Mac Dictation App",
+        "url": "/power-local-llm/yap-dictation-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Vibe": {
     "articles": [
       {
@@ -18713,6 +18779,56 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "Dictate Keyboard": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictate-keyboard-review",
+        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
+        "url": "/power-local-llm/dictate-keyboard-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SpeakoFlow": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "speakoflow-review",
+        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
+        "url": "/power-local-llm/speakoflow-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "FUTO Voice Input": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "MacParakeet": {
