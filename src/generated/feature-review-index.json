@@ -419,6 +419,11 @@
     "urlSlug": "agent-zero-review",
     "url": "/power-local-llm/agent-zero-review"
   },
+  "frona": {
+    "cluster": "power-local-llm",
+    "urlSlug": "frona-review",
+    "url": "/power-local-llm/frona-review"
+  },
   "gpt-engineer": {
     "cluster": "power-local-llm",
     "urlSlug": "gpt-engineer-review",
@@ -1274,6 +1279,11 @@
     "urlSlug": "minutes-review",
     "url": "/power-local-llm/minutes-review"
   },
+  "doodlenote": {
+    "cluster": "power-local-llm",
+    "urlSlug": "doodlenote-review",
+    "url": "/power-local-llm/doodlenote-review"
+  },
   "sokuji": {
     "cluster": "power-local-llm",
     "urlSlug": "sokuji-review",
@@ -1543,6 +1553,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "atomic-review",
     "url": "/power-local-llm/atomic-review"
+  },
+  "kuku": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kuku-review",
+    "url": "/power-local-llm/kuku-review"
   },
   "reactive-resume": {
     "cluster": "power-local-llm",
@@ -2134,6 +2149,11 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "utsuwa": {
+    "cluster": "power-local-llm",
+    "urlSlug": "utsuwa-review",
+    "url": "/power-local-llm/utsuwa-review"
+  },
   "thunderai": {
     "cluster": "power-local-llm",
     "urlSlug": "thunderai-review",
@@ -2153,6 +2173,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
+  },
+  "unbagrnd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "unbagrnd-review",
+    "url": "/power-local-llm/unbagrnd-review"
   },
   "alh-pro": {
     "cluster": "power-local-llm",
@@ -2193,6 +2218,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "yap-dictation-review",
     "url": "/power-local-llm/yap-dictation-review"
+  },
+  "phorminx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "phorminx-review",
+    "url": "/power-local-llm/phorminx-review"
   },
   "bloks": {
     "cluster": "power-local-llm",
@@ -2434,6 +2464,11 @@
     "urlSlug": "5ire-review",
     "url": "/power-local-llm/5ire-review"
   },
+  "selene": {
+    "cluster": "power-local-llm",
+    "urlSlug": "selene-review",
+    "url": "/power-local-llm/selene-review"
+  },
   "short-video-factory": {
     "cluster": "power-local-llm",
     "urlSlug": "short-video-factory-review",
@@ -2483,6 +2518,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "librephotos-review",
     "url": "/power-local-llm/librephotos-review"
+  },
+  "pictaria-server": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pictaria-server-review",
+    "url": "/power-local-llm/pictaria-server-review"
   },
   "frigate": {
     "cluster": "power-local-llm",
