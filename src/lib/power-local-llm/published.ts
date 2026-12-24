@@ -935,6 +935,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'keeploop-review',
   // Raycast review (Overview & Reference, Mac and Windows launcher whose Raycast AI uses cloud models and, on the Pro plan, local models through Ollama; hybrid) — 2026-12-24
   'raycast-review',
+  'enconvo-review',
   'immersive-translate-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',

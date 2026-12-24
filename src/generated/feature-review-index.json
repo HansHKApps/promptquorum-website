@@ -2184,6 +2184,11 @@
     "urlSlug": "raycast-review",
     "url": "/power-local-llm/raycast-review"
   },
+  "enconvo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "enconvo-review",
+    "url": "/power-local-llm/enconvo-review"
+  },
   "immersive-translate": {
     "cluster": "power-local-llm",
     "urlSlug": "immersive-translate-review",

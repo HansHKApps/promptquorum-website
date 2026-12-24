@@ -463,6 +463,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'keeploop-review':                        'keeploop-review',
   'davinci-resolve-studio-review':          'davinci-resolve-studio-review',
   'raycast-review':                         'raycast-review',
+  'enconvo-review':                         'enconvo-review',
   'immersive-translate-review':             'immersive-translate-review',
   'thunderai-review':                       'thunderai-review',
   'stability-matrix-review':                'stability-matrix-review',

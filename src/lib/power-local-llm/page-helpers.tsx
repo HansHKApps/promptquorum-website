@@ -1145,6 +1145,7 @@ const HUB_THEMES: Array<{
       'localmcp-review',
       'keeploop-review',
       'raycast-review',
+      'enconvo-review',
       'self-hosted-ai-starter-kit-review',
       'local-deep-research-review',
       'open-science-desktop-review',
