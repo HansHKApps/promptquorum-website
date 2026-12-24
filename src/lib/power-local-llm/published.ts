@@ -935,6 +935,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'yap-dictation-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
+  // LocalText2Voice review (Overview & Reference, free MIT Windows app for long-form text-to-speech with local engines and optional cloud APIs) — 2026-12-24
+  'localtext2voice-review',
   // Dictate Keyboard review (Overview & Reference, open-source Android voice keyboard, on-device models or own provider/server) — 2026-12-24
   'dictate-keyboard-review',
   // SpeakoFlow review (Overview & Reference, free MIT dictation + voice assistant + meeting notes for Windows/macOS/Linux, local by default, optional cloud on own key) — 2026-12-24

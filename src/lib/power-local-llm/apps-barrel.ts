@@ -201,6 +201,7 @@ import { app as app_voiceink } from './apps/voiceink'
 import { app as app_superwhisper } from './apps/superwhisper'
 import { app as app_yap_dictation } from './apps/yap-dictation'
 import { app as app_vibe_transcribe } from './apps/vibe-transcribe'
+import { app as app_localtext2voice } from './apps/localtext2voice'
 import { app as app_dictate_keyboard } from './apps/dictate-keyboard'
 import { app as app_speakoflow } from './apps/speakoflow'
 import { app as app_futo_voice_input } from './apps/futo-voice-input'
@@ -1045,6 +1046,7 @@ export const localAiApps: ToolRecord[] = [
   app_superwhisper,
   app_yap_dictation,
   app_vibe_transcribe,
+  app_localtext2voice,
   app_dictate_keyboard,
   app_speakoflow,
   app_futo_voice_input,

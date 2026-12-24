@@ -5633,22 +5633,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localtext2voice-review",
+        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
+        "url": "/power-local-llm/localtext2voice-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-multimodal-pipeline-voice-vision-text",
         "title": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision and Text Offline",
         "url": "/power-local-llm/local-multimodal-pipeline-voice-vision-text",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pyvideotrans-review",
-        "title": "pyVideoTrans Review: Free Video Translation and AI Dubbing",
-        "url": "/power-local-llm/pyvideotrans-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 23,
     "capped": true
   },
   "Voz": {
@@ -5682,6 +5682,14 @@
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "localtext2voice-review",
+        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
+        "url": "/power-local-llm/localtext2voice-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -5724,17 +5732,9 @@
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-business-writing",
-        "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
-        "url": "/local-llms/best-local-llms-business-writing",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 282,
+    "totalCount": 283,
     "capped": true
   },
   "Piper TTS": {
@@ -7602,7 +7602,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -18801,6 +18801,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "LocalText2Voice": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "localtext2voice-review",
+        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
+        "url": "/power-local-llm/localtext2voice-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Dictate Keyboard": {
