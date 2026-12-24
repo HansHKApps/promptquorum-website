@@ -308,6 +308,8 @@ Every NEW directory app gets `hqCountry` (uppercase ISO alpha-2) + `hqCountrySou
 
 ## "Add an app" means the whole intake (owner rule 2026-12-05, HARD)
 
+**Freshness gate first (owner rule 2026-12-24, HARD):** never add an app with no dated update in the last 3 months. Check before any other work; if it fails, stop and report the date and source. Details: `docs/NEW_APP_INTAKE.md` step 0.
+
 When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review, 9 localized heroes, category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
 
 ## Task control protocol (owner rule 2026-12-05, HARD)

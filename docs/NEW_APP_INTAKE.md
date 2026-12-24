@@ -32,6 +32,16 @@ the only one.
 Identify its category/sub-segment in `src/lib/power-local-llm/apps/compare-schema.ts`
 (`COMPARE_SEGMENTS`) — this determines which comparison table it lands in later.
 
+## Step 0 — Freshness gate: never add a stale app (owner rule 2026-12-24, HARD)
+
+**Check this before any other work.** Do not add an app whose last update is more than 3 months before today. It is most likely dead, and its pages only bring useless traffic to the site. No tile, no review, no comparison row, no roundup section.
+
+- **What counts as an update:** the newer of the latest release and the last substantive commit (not a CI, README or dependency bump), or the store listing's version date, from a primary source.
+- **No dated proof of an update in the last 3 months = do not add.** A version number without a date does not count.
+- **Applies to every source of new apps:** maker emails, the owner's lists and queued batches, including apps queued before this rule.
+- **When rejected:** stop the intake and report the app, its last update date and the source URL.
+- Apps already listed are not removed by this rule; they keep the stale warning below.
+
 ## App Maintenance Recency — last upstream update + 3-month stale warning (MANDATORY, owner rule 2026-10-16)
 
 Whenever you work on the App Directory — a tile, a FeatureAppPost review, a category comparison, the post writer, or a `/updater` run on any of them — establish **when the app itself last received an update** (latest release/tag, or last substantive commit, from the official site, GitHub Releases or store listing) and record it. This shows readers whether the project is still being developed.
