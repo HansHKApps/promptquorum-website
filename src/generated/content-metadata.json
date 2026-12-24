@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 616 listed projects."
+          "title": "The 14 categories of the directory, covering 621 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11232,7 +11232,7 @@
       ],
       "images": []
     },
-    "raycast-review": {
+    "davinci-resolve-studio-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",
@@ -11250,7 +11250,7 @@
       ],
       "images": []
     },
-    "immersive-translate-review": {
+    "raycast-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",
@@ -11340,7 +11340,43 @@
       ],
       "images": []
     },
+    "topaz-photo-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "upscayl-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "topaz-gigapixel-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",
@@ -13680,7 +13716,61 @@
       ],
       "images": []
     },
+    "photomator-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "luminar-neo-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "aftershoot-review": {
+      "dateModified": "2026-12-24",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-24",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "on1-photo-raw-review": {
       "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-24",

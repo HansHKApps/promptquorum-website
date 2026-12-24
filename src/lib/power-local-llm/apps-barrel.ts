@@ -149,7 +149,10 @@ import { app as app_facet } from './apps/facet'
 import { app as app_excire_foto } from './apps/excire-foto'
 import { app as app_mylio_photos } from './apps/mylio-photos'
 import { app as app_acdsee_photo_studio_ultimate } from './apps/acdsee-photo-studio-ultimate'
+import { app as app_photomator } from './apps/photomator'
+import { app as app_luminar_neo } from './apps/luminar-neo'
 import { app as app_aftershoot } from './apps/aftershoot'
+import { app as app_on1_photo_raw } from './apps/on1-photo-raw'
 import { app as app_tonfotos } from './apps/tonfotos'
 import { app as app_ai_file_sorter } from './apps/ai-file-sorter'
 import { app as app_home_gallery } from './apps/home-gallery'
@@ -192,13 +195,16 @@ import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
+import { app as app_davinci_resolve_studio } from './apps/davinci-resolve-studio'
 import { app as app_raycast } from './apps/raycast'
 import { app as app_immersive_translate } from './apps/immersive-translate'
 import { app as app_utsuwa } from './apps/utsuwa'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
 import { app as app_guaardvark } from './apps/guaardvark'
+import { app as app_topaz_photo } from './apps/topaz-photo'
 import { app as app_upscayl } from './apps/upscayl'
+import { app as app_topaz_gigapixel } from './apps/topaz-gigapixel'
 import { app as app_unbagrnd } from './apps/unbagrnd'
 import { app as app_alh_pro } from './apps/alh-pro'
 import { app as app_phosphene } from './apps/phosphene'
@@ -1018,7 +1024,10 @@ export const localAiApps: ToolRecord[] = [
   app_excire_foto,
   app_mylio_photos,
   app_acdsee_photo_studio_ultimate,
+  app_photomator,
+  app_luminar_neo,
   app_aftershoot,
+  app_on1_photo_raw,
   app_tonfotos,
   app_ai_file_sorter,
   app_home_gallery,
@@ -1061,13 +1070,16 @@ export const localAiApps: ToolRecord[] = [
   app_diffusionbear,
   app_amuse,
   app_keeploop,
+  app_davinci_resolve_studio,
   app_raycast,
   app_immersive_translate,
   app_utsuwa,
   app_thunderai,
   app_stability_matrix,
   app_guaardvark,
+  app_topaz_photo,
   app_upscayl,
+  app_topaz_gigapixel,
   app_unbagrnd,
   app_alh_pro,
   app_phosphene,
