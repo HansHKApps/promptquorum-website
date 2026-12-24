@@ -83,6 +83,7 @@ import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
 import { article as a_davinci_resolve_studio_review } from './articles/davinci-resolve-studio-review'
 import { article as a_raycast_review } from './articles/raycast-review'
+import { article as a_kerlig_review } from './articles/kerlig-review'
 import { article as a_immersive_translate_review } from './articles/immersive-translate-review'
 import { article as a_utsuwa_review } from './articles/utsuwa-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
@@ -100,6 +101,7 @@ import { article as a_notely_voice_review } from './articles/notely-voice-review
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_superwhisper_review } from './articles/superwhisper-review'
 import { article as a_typingmind_review } from './articles/typingmind-review'
+import { article as a_brainsoup_review } from './articles/brainsoup-review'
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
 import { article as a_phorminx_review } from './articles/phorminx-review'
 import { article as a_bloks_review } from './articles/bloks-review'
@@ -548,6 +550,7 @@ import { article as a_msty_go_review_2026 } from './articles/msty-go-review-2026
 import { article as a_msty_review } from './articles/msty-review'
 import { article as a_enchanted_review } from './articles/enchanted-review'
 import { article as a_boltai_review } from './articles/boltai-review'
+import { article as a_recursechat_review } from './articles/recursechat-review'
 import { article as a_jan_review } from './articles/jan-review'
 import { article as a_gpt4all_review } from './articles/gpt4all-review'
 import { article as a_locally_uncensored_review } from './articles/locally-uncensored-review'
@@ -911,6 +914,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'msty-review':                                       a_msty_review,
   'enchanted-review':                                  a_enchanted_review,
   'boltai-review':                                     a_boltai_review,
+  'recursechat-review':                                a_recursechat_review,
   'jan-review':                                        a_jan_review,
   'gpt4all-review':                                    a_gpt4all_review,
   'locally-uncensored-review':                         a_locally_uncensored_review,
@@ -1082,6 +1086,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'keeploop-review':                               a_keeploop_review,
   'davinci-resolve-studio-review':                 a_davinci_resolve_studio_review,
   'raycast-review':                                a_raycast_review,
+  'kerlig-review':                                 a_kerlig_review,
   'immersive-translate-review':                    a_immersive_translate_review,
   'utsuwa-review':                                 a_utsuwa_review,
   'thunderai-review':                              a_thunderai_review,
@@ -1099,6 +1104,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voiceink-review': a_voiceink_review,
   'superwhisper-review': a_superwhisper_review,
   'typingmind-review': a_typingmind_review,
+  'brainsoup-review': a_brainsoup_review,
   'yap-dictation-review': a_yap_dictation_review,
   'phorminx-review': a_phorminx_review,
   'bloks-review': a_bloks_review,
