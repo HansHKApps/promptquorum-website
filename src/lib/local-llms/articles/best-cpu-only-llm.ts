@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: 'When Should You Use CPU Instead of GPU?',
-          content: '',
+          content: 'If you outgrow CPU inference, a graphics card is not the only next step: a unified-memory desktop such as the NVIDIA DGX Spark is another route ([what the DGX Spark offers and costs](/local-llms/nvidia-dgx-spark-local-ai-workstation)).',
           rows: [
             { 'Use Case': 'Real-time chat (sub-1-sec latency)', 'CPU': '⚠️ Usable at 15+ tok/s (est.); slower on 1 channel', 'GPU': '✅ Typically 5–10× faster' },
             { 'Use Case': 'Batch processing (documents, logs)', 'CPU': '✅ Fine (speed matters less)', 'GPU': '⚠️ Overkill' },
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: '¿Cuándo conviene usar CPU en lugar de GPU?',
-          content: '',
+          content: 'Si la inferencia en CPU se te queda corta, una tarjeta gráfica no es el único paso siguiente: un equipo de memoria unificada como el NVIDIA DGX Spark es otra vía ([qué ofrece y cuánto cuesta el DGX Spark](/es/local-llms/nvidia-dgx-spark-local-ai-workstation)).',
           rows: [
             { 'Caso de uso': 'Chat en tiempo real (latencia < 1 s)', 'CPU': '⚠️ Usable a 15+ tok/s (est.); más lento con 1 canal', 'GPU': '✅ Típicamente 5–10× más rápida' },
             { 'Caso de uso': 'Procesamiento por lotes (documentos, logs)', 'CPU': '✅ Bien (la velocidad importa menos)', 'GPU': '⚠️ Excesivo' },
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: 'متى تستخدم CPU بدل GPU؟',
-          content: '',
+          content: 'إذا لم يعد الاستدلال على المعالج كافيًا، فبطاقة الرسوميات ليست الخطوة التالية الوحيدة: فالحاسوب المكتبي ذو الذاكرة الموحّدة مثل NVIDIA DGX Spark مسار آخر ([ما يقدمه DGX Spark وكم يكلّف](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation)).',
           rows: [
             { 'حالة الاستخدام': 'دردشة فورية (زمن استجابة أقل من ثانية)', 'CPU': '⚠️ مقبول عند 15+ tok/s (تقدير)؛ أبطأ بقناة واحدة', 'GPU': '✅ عادةً أسرع بمقدار 5–10×' },
             { 'حالة الاستخدام': 'معالجة دفعية (مستندات، سجلات)', 'CPU': '✅ جيد (السرعة أقل أهمية)', 'GPU': '⚠️ مبالغ فيه' },
@@ -1581,7 +1581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: 'Quando Usar CPU em Vez de GPU?',
-          content: '',
+          content: 'Se a inferência em CPU já não bastar, uma placa de vídeo não é o único próximo passo: um desktop de memória unificada como o NVIDIA DGX Spark é outro caminho ([o que o DGX Spark oferece e quanto custa](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation)).',
           rows: [
             { 'Caso de uso': 'Chat em tempo real (latência abaixo de 1 s)', 'CPU': '⚠️ Usável com 15+ tok/s (est.); mais lento em 1 canal', 'GPU': '✅ Em geral 5–10× mais rápida' },
             { 'Caso de uso': 'Processamento em lote (documentos, logs)', 'CPU': '✅ Tranquilo (velocidade importa menos)', 'GPU': '⚠️ Exagero' },
@@ -2016,7 +2016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: 'Wann sollten Sie die CPU statt der GPU nutzen?',
-          content: '',
+          content: 'Wenn Ihnen die CPU-Inferenz nicht mehr reicht, ist eine Grafikkarte nicht der einzige nächste Schritt: Ein Desktop mit Unified Memory wie der NVIDIA DGX Spark ist ein weiterer Weg ([was der DGX Spark bietet und kostet](/de/local-llms/nvidia-dgx-spark-local-ai-workstation)).',
           rows: [
             { 'Einsatzfall': 'Echtzeit-Chat (Latenz unter 1 s)', 'CPU': '⚠️ Brauchbar ab 15+ Tok/s (geschätzt); langsamer bei 1 Kanal', 'GPU': '✅ Typisch 5–10× schneller' },
             { 'Einsatzfall': 'Stapelverarbeitung (Dokumente, Logs)', 'CPU': '✅ Gut geeignet (Tempo weniger wichtig)', 'GPU': '⚠️ Überdimensioniert' },
@@ -2451,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: 'Quand choisir le CPU plutôt que le GPU ?',
-          content: '',
+          content: 'Si l\'inférence sur CPU ne vous suffit plus, la carte graphique n\'est pas la seule étape suivante : un ordinateur à mémoire unifiée comme le NVIDIA DGX Spark est une autre voie ([ce que propose le DGX Spark et à quel prix](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation)).',
           rows: [
             { 'Cas d\'usage': 'Chat en temps réel (latence < 1 s)', 'CPU': '⚠️ Utilisable à 15+ tok/s (est.) ; plus lent en simple canal', 'GPU': '✅ Généralement 5–10× plus rapide' },
             { 'Cas d\'usage': 'Traitement par lots (documents, logs)', 'CPU': '✅ Convient (la vitesse compte moins)', 'GPU': '⚠️ Surdimensionné' },
@@ -2886,7 +2886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: 'GPU ではなく CPU を使うのはどんなときですか？',
-          content: '',
+          content: 'CPU推論では足りなくなった場合、次の選択肢はグラフィックカードだけではありません。NVIDIA DGX Sparkのようなユニファイドメモリ搭載デスクトップもあります（[DGX Sparkでできることと価格](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)）。',
           rows: [
             { 'ユースケース': 'リアルタイムチャット（遅延 1 秒未満）', 'CPU': '⚠️ 推定 15 トークン/秒以上なら実用的、1 チャネルでは遅い', 'GPU': '✅ 通常 5～10 倍高速' },
             { 'ユースケース': 'バッチ処理（文書、ログ）', 'CPU': '✅ 問題なし（速度は重要でない）', 'GPU': '⚠️ 過剰' },
@@ -3323,7 +3323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: '什么时候该用 CPU 而不是 GPU？',
-          content: '',
+          content: '如果 CPU 推理已经不够用，下一步并非只有显卡一种选择：NVIDIA DGX Spark 这类统一内存台式机是另一条路线（[DGX Spark 能做什么、要花多少钱](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)）。',
           rows: [
             { '使用场景': '实时聊天（延迟低于 1 秒）', 'CPU': '⚠️ 15+ tok/s（估算）时可用；单通道更慢', 'GPU': '✅ 通常快 5–10 倍' },
             { '使用场景': '批处理（文档、日志）', 'CPU': '✅ 没问题（对速度要求低）', 'GPU': '⚠️ 大材小用' },
@@ -3772,7 +3772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         whenToUse: {
           id: 'when-to-use',
           title: 'GPU 대신 CPU를 사용해야 하는 경우는 언제입니까?',
-          content: '',
+          content: 'CPU 추론으로 부족해졌다면 다음 단계가 그래픽 카드만은 아닙니다. NVIDIA DGX Spark 같은 통합 메모리 데스크톱도 방법입니다([DGX Spark의 기능과 비용](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation)).',
           rows: [
             { '사용 사례': '실시간 채팅(1초 미만 지연)', 'CPU': '⚠️ 15+ tok/s(추정)면 사용 가능, 단일 채널은 더 느림', 'GPU': '✅ 보통 5–10배 빠름' },
             { '사용 사례': '배치 처리(문서, 로그)', 'CPU': '✅ 적합(속도는 덜 중요)', 'GPU': '⚠️ 과한 사양' },
