@@ -89,7 +89,9 @@ import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_notely_voice_review } from './articles/notely-voice-review'
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_superwhisper_review } from './articles/superwhisper-review'
+import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
 import { article as a_vibe_transcribe_review } from './articles/vibe-transcribe-review'
+import { article as a_futo_voice_input_review } from './articles/futo-voice-input-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
 import { article as a_dicta_actnow_review } from './articles/dicta-actnow-review'
 import { article as a_murmure_review } from './articles/murmure-review'
@@ -276,6 +278,7 @@ import { article as a_voicebox_review } from './articles/voicebox-review'
 import { article as a_krita_ai_diffusion_review } from './articles/krita-ai-diffusion-review'
 import { article as a_tolaria_review } from './articles/tolaria-review'
 import { article as a_subtitle_edit_review } from './articles/subtitle-edit-review'
+import { article as a_tero_subtitler_review } from './articles/tero-subtitler-review'
 import { article as a_home_assistant_assist_review } from './articles/home-assistant-assist-review'
 import { article as a_home_generative_agent_review } from './articles/home-generative-agent-review'
 import { article as a_ente_photos_review } from './articles/ente-photos-review'
@@ -1051,7 +1054,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'notely-voice-review': a_notely_voice_review,
   'voiceink-review': a_voiceink_review,
   'superwhisper-review': a_superwhisper_review,
+  'yap-dictation-review': a_yap_dictation_review,
   'vibe-transcribe-review': a_vibe_transcribe_review,
+  'futo-voice-input-review': a_futo_voice_input_review,
   'macparakeet-review': a_macparakeet_review,
   'dicta-actnow-review': a_dicta_actnow_review,
   'murmure-review': a_murmure_review,
@@ -1238,6 +1243,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'krita-ai-diffusion-review':                     a_krita_ai_diffusion_review,
   'tolaria-review':                                a_tolaria_review,
   'subtitle-edit-review':                          a_subtitle_edit_review,
+  'tero-subtitler-review':                         a_tero_subtitler_review,
   'home-assistant-assist-review':                  a_home_assistant_assist_review,
   'home-generative-agent-review':                  a_home_generative_agent_review,
   'ente-photos-review':                            a_ente_photos_review,
