@@ -238,8 +238,10 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'diffusionbear':                           'diffusionbear',
   'amuse':                                   'amuse',
   'keeploop':                                'keeploop',
+  'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
   'upscayl':                                 'upscayl',
+  'alh-pro':                                 'alh-pro',
   'phosphene':                               'phosphene',
   'llm-radar':                               'llm-radar',
   'docsgpt': 'docsgpt',
@@ -247,7 +249,9 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'voiceink': 'voiceink',
   'superwhisper': 'superwhisper',
   'yap-dictation': 'yap-dictation',
+  'bloks': 'bloks',
   'vibe-transcribe': 'vibe-transcribe',
+  'dictate-keyboard': 'dictate-keyboard',
   'speakoflow': 'speakoflow',
   'futo-voice-input': 'futo-voice-input',
   'macparakeet': 'macparakeet',
@@ -526,6 +530,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'chatwoot': 'chatwoot',
   'fastgpt': 'fastgpt',
   'langbot': 'langbot',
+  'localtext2voice': 'localtext2voice',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
