@@ -1,0 +1,219 @@
+
+## 2026-12-23 (vs origin/main)
+- Meyer Burger, Solarwatt, Heckert Solar: Company Profile
+- Meyer Burger, Solarwatt and Heckert Solar profile: Meyer Burger\'s insolvency and asset sale, which balcony kits exist and where panels are made.
+- Meyer Burger\'s German subsidiaries applied for insolvency proceedings in 2025, and Swift Solar bought its German cell line and intellectual property in March 2026 (pv magazine) — the fact that should govern any purchase decision involving its balcony kit. Heckert Solar\'s site lists balcony sets wi
+- **Sources read on 23 December 2026 say Meyer Burger\'s German subsidiaries applied for insolvency in 2025 and Swift Solar bought their cell line and IP in 2026. Heckert Solar\'s site lists balcony sets; PromptQuorum found no Solarwatt kit.** Ask sellers about warranty; not legal or purchasing advice
+- Meyer Burger, Solarwatt, Heckert Solar: Key Facts
+- Meyer Burger: according to solarserver.de and pv magazine (read on 23 December 2026), its German subsidiaries applied for insolvency in 2025, and Swift Solar bought the German cell line and intellectual property in March 2026.
+- Heckert Solar: its configurator (read on 23 December 2026) lists balcony sets with four modules and storage from Anker, EcoFlow or Marstek.
+- Solarwatt: according to heise (7 November 2024), module production in Dresden has ended; PromptQuorum found no Solarwatt balcony kit.
+- PromptQuorum did not test any of these products; ask the seller about deliverability and warranty before buying.
+- Meyer Burger\'s German subsidiaries are in insolvency and, according to cleanthinking.de, ended production at its German sites in September 2025; Solarwatt (Dresden) and Heckert Solar (Chemnitz) are described as privately held.
+- Dates from solarserver.de, pv magazine, Electrek and court-docket aggregators; sources are listed in the status note below.
+- Heckert Solar\'s site lists balcony sets with named modules; PromptQuorum found no Solarwatt balcony kit; Meyer Burger\'s kit was sold from April 2024 and its inverter supplier Solarnative ceased operations in 2024 (pv magazine), so current deliverability is unconfirmed.
+- All three are long-established companies, not start-ups: Meyer Burger dates to 1953 (eeNews Europe), Solarwatt to 1993 (solarwatt.de) and Heckert Solar to 2001 (42watt.de).
+- Meyer Burger\'s German subsidiaries applied for insolvency in 2025 and key assets were sold in 2026; ask the seller about deliverability and warranty before buying.
+- Per [solarserver.de (2 June 2025)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/), the German subsidiaries Meyer Burger (Industries) GmbH and Meyer Burger (Germany) GmbH applied for insolvency proceedings around the turn of May to June 2025. Acc
+- Frequently Asked Questions
+- Is Meyer Burger still making solar panels in Germany?
+- PromptQuorum found no report of German production in the sources it read on 23 December 2026. According to [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/), operations at the German sites ended in September 2025, and [pv magazine (12 March 2026)](https://www.pv-magazine.de
+- Who covers the warranty on a Meyer Burger balcony kit?
+- PromptQuorum found no source that says. [techzeitgeist.de (12 March 2026)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/) states that warranty obligations stay with the original manufacturer unless they are expressly transferred, and [cleanthinking
+- Does Solarwatt still make panels in Dresden?
+- According to [heise (7 November 2024)](https://heise.de/-10009032), Dresden module production has ended and Solarwatt has modules, storage and inverters made by contract manufacturers in Asia under its own name. PromptQuorum found no statement on [solarwatt.de](https://www.solarwatt.de), read on 23 
+- Is Heckert Solar insolvent?
+- [42watt.de](https://42watt.de/magazin/heckert-solar) (page dated 22 December 2026) says no insolvency proceedings were pending in August 2026; 42watt.de sells PV systems. PromptQuorum found no insolvency report in the sources it read but cannot see court registers.
+- Which of the three companies lists a balcony kit?
+- Heckert Solar\'s [configurator](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/), read on 23 December 2026, lists balcony sets with four modules and storage from Anker, EcoFlow or Marstek. Meyer Burger sold a kit from April 2024, and PromptQuorum could not confirm that it is sti
+- Meyer Burger, Solarwatt und Heckert Solar im Profil: Insolvenz und Asset-Verkauf bei Meyer Burger, welche Balkonsets es gibt und wo Module entstehen.
+- Die deutschen Tochtergesellschaften von Meyer Burger haben 2025 Insolvenzverfahren beantragt, und Swift Solar hat die deutsche Zelllinie samt geistigem Eigentum im März 2026 gekauft (pv magazine) – die Tatsache, die jede Kaufentscheidung zu seinem Balkonkraftwerk-Set bestimmen sollte. Auf der Websit
+- **Laut Quellen vom 23. Dezember 2026 beantragten die deutschen Meyer-Burger-Töchter 2025 Insolvenz, und Swift Solar kaufte 2026 ihre Zelllinie und das geistige Eigentum. Heckert Solar listet Balkonsets; ein Solarwatt-Set fand PromptQuorum nicht.** Fragen Sie Verkäufer nach der Garantie; keine Rechts
+- Meyer Burger, Solarwatt, Heckert Solar: Die wichtigsten Fakten
+- Meyer Burger: Laut solarserver.de und pv magazine (gelesen am 23. Dezember 2026) beantragten die deutschen Töchter 2025 Insolvenz, und Swift Solar kaufte im März 2026 die deutsche Zelllinie samt geistigem Eigentum.
+- Heckert Solar: Der Konfigurator (gelesen am 23. Dezember 2026) listet Balkonsets mit vier Modulen und Speichern von Anker, EcoFlow oder Marstek.
+- Solarwatt: Laut heise (7. November 2024) ist die Modulproduktion in Dresden beendet; ein Solarwatt-Balkonset fand PromptQuorum nicht.
+- PromptQuorum hat keines dieser Produkte getestet; fragen Sie vor dem Kauf den Verkäufer nach Lieferbarkeit und Garantie.
+- Die deutschen Meyer-Burger-Töchter befinden sich in der Insolvenz und haben laut cleanthinking.de die Produktion an den deutschen Standorten im September 2025 beendet; Solarwatt (Dresden) und Heckert Solar (Chemnitz) werden als privat geführt beschrieben.
+- Daten aus solarserver.de, pv magazine, Electrek und Insolvenzportalen; die Quellen stehen im Statushinweis unten.
+- Auf der Website von Heckert Solar stehen Balkonsets mit benannten Modulen; ein Solarwatt-Balkonset hat PromptQuorum nicht gefunden; das Meyer-Burger-Set wurde ab April 2024 verkauft, und sein Wechselrichter-Lieferant Solarnative hat laut pv magazine 2024 den Betrieb eingestellt, die aktuelle Lieferb
+- Alle drei sind seit Langem bestehende Unternehmen, keine Start-ups: Meyer Burger gibt es seit 1953 (eeNews Europe), Solarwatt seit 1993 (solarwatt.de) und Heckert Solar seit 2001 (42watt.de).
+- Die deutschen Meyer-Burger-Töchter haben 2025 Insolvenz beantragt, wesentliche Assets wurden 2026 verkauft; fragen Sie vor dem Kauf den Verkäufer nach Lieferbarkeit und Garantie.
+- Laut [solarserver.de (2. Juni 2025)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/) beantragten die deutschen Tochtergesellschaften Meyer Burger (Industries) GmbH und Meyer Burger (Germany) GmbH um den Übergang von Mai zu Juni 2025 Insolvenzverf
+- Stellt Meyer Burger noch Solarmodule in Deutschland her?
+- In den Quellen, die PromptQuorum am 23. Dezember 2026 gelesen hat, fand sich keine Meldung über eine Produktion in Deutschland. Laut [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) endete der Betrieb an den deutschen Standorten im September 2025, und [pv magazine (12. Mär
+- Wer übernimmt die Garantie auf ein Meyer-Burger-Balkonset?
+- PromptQuorum hat keine Quelle gefunden, die das klärt. [techzeitgeist.de (12. März 2026)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/) schreibt, dass Garantieverpflichtungen beim ursprünglichen Hersteller bleiben, sofern sie nicht ausdrücklich üb
+- Fertigt Solarwatt noch Module in Dresden?
+- Laut [heise (7. November 2024)](https://heise.de/-10009032) ist die Modulfertigung in Dresden beendet, und Solarwatt lässt Module, Speicher und Wechselrichter von Auftragsfertigern in Asien unter eigenem Namen herstellen. Auf [solarwatt.de](https://www.solarwatt.de) hat PromptQuorum am 23. Dezember 
+- Ist Heckert Solar insolvent?
+- [42watt.de](https://42watt.de/magazin/heckert-solar) (Seite vom 22. Dezember 2026) schreibt, im August 2026 sei kein Insolvenzverfahren anhängig gewesen; 42watt.de verkauft PV-Anlagen. In den gelesenen Quellen hat PromptQuorum keine Insolvenzmeldung gefunden, kann aber keine Gerichtsregister einsehe
+- Welches der drei Unternehmen listet ein Balkonset?
+- Der [Konfigurator](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/) von Heckert Solar, gelesen am 23. Dezember 2026, listet Balkonsets mit vier Modulen und Speicher von Anker, EcoFlow oder Marstek. Meyer Burger verkaufte ab April 2024 ein Set, und PromptQuorum konnte nicht bestä
+- Meyer Burger, Solarwatt et Heckert Solar : profil
+- Profil de Meyer Burger, Solarwatt et Heckert Solar : insolvabilité et cession d\'actifs de Meyer Burger, kits balcon existants et lieux de fabrication.
+- Les filiales allemandes de Meyer Burger ont demandé l\'ouverture de procédures d\'insolvabilité en 2025, et Swift Solar a racheté sa ligne de cellules allemande et sa propriété intellectuelle en mars 2026 (pv magazine) — le fait qui doit guider toute décision d\'achat concernant son kit solaire de b
+- **Selon des sources lues le 23 décembre 2026, les filiales allemandes de Meyer Burger ont demandé l\'insolvabilité en 2025 et Swift Solar a racheté leur ligne de cellules en 2026. Heckert Solar présente des kits balcon ; PromptQuorum n\'a trouvé aucun kit Solarwatt.** Ni conseil juridique ni d\'acha
+- Meyer Burger, Solarwatt, Heckert Solar : l\'essentiel
+- Meyer Burger : selon solarserver.de et pv magazine (lus le 23 décembre 2026), les filiales allemandes ont demandé l\'insolvabilité en 2025, et Swift Solar a racheté en mars 2026 la ligne de cellules allemande et la propriété intellectuelle.
+- Heckert Solar : son configurateur (lu le 23 décembre 2026) présente des kits balcon avec quatre modules et un stockage Anker, EcoFlow ou Marstek.
+- Solarwatt : selon heise (7 novembre 2024), la production de modules à Dresde est terminée ; PromptQuorum n\'a trouvé aucun kit balcon Solarwatt.
+- PromptQuorum n\'a testé aucun de ces produits ; demandez au vendeur la disponibilité et la garantie avant d\'acheter.
+- Les filiales allemandes de Meyer Burger sont en insolvabilité et, selon cleanthinking.de, ont mis fin à la production sur leurs sites allemands en septembre 2025 ; Solarwatt (Dresde) et Heckert Solar (Chemnitz) sont décrites comme des sociétés privées.
+- Dates issues de solarserver.de, pv magazine, Electrek et d\'agrégateurs de dossiers judiciaires ; les sources figurent dans la note de statut ci-dessous.
+- Le site de Heckert Solar présente des kits balcon avec des modules nommés ; PromptQuorum n\'a trouvé aucun kit balcon Solarwatt ; le kit Meyer Burger a été vendu dès avril 2024 et son fournisseur d\'onduleurs Solarnative a cessé son activité en 2024 (pv magazine), sa disponibilité actuelle n\'est do
+- Les trois sont des entreprises établies de longue date, pas des start-up : Meyer Burger remonte à 1953 (eeNews Europe), Solarwatt à 1993 (solarwatt.de) et Heckert Solar à 2001 (42watt.de).
+- Les filiales allemandes de Meyer Burger ont demandé l\'insolvabilité en 2025 et des actifs clés ont été vendus en 2026 ; interrogez le vendeur sur la livraison et la garantie avant d\'acheter.
+- Selon [solarserver.de (2 juin 2025)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/), les filiales allemandes Meyer Burger (Industries) GmbH et Meyer Burger (Germany) GmbH ont demandé l\'ouverture de procédures d\'insolvabilité à la charnière ent
+- Questions fréquemment posées
+- Meyer Burger fabrique-t-il encore des panneaux solaires en Allemagne ?
+- Dans les sources lues le 23 décembre 2026, PromptQuorum n\'a trouvé aucun signalement de production en Allemagne. Selon [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/), l\'activité des sites allemands a pris fin en septembre 2025, et [pv magazine (12 mars 2026)](https://w
+- Qui assure la garantie d\'un kit balcon Meyer Burger ?
+- PromptQuorum n\'a trouvé aucune source qui le précise. [techzeitgeist.de (12 mars 2026)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/) écrit que les obligations de garantie restent chez le fabricant d\'origine sauf transfert exprès, et [cleanthink
+- Solarwatt fabrique-t-il encore des panneaux à Dresde ?
+- Selon [heise (7 novembre 2024)](https://heise.de/-10009032), la production de modules à Dresde a pris fin et Solarwatt fait fabriquer modules, stockage et onduleurs par des sous-traitants en Asie, sous son propre nom. PromptQuorum n\'a trouvé sur [solarwatt.de](https://www.solarwatt.de), lu le 23 dé
+- Heckert Solar est-il en insolvabilité ?
+- [42watt.de](https://42watt.de/magazin/heckert-solar) (page datée du 22 décembre 2026) indique qu\'aucune procédure d\'insolvabilité n\'était en cours en août 2026 ; 42watt.de vend des installations photovoltaïques. PromptQuorum n\'a trouvé aucun signalement d\'insolvabilité dans les sources lues, ma
+- Lequel des trois présente un kit balcon ?
+- Le [configurateur](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/) de Heckert Solar, lu le 23 décembre 2026, présente des kits balcon avec quatre modules et un stockage Anker, EcoFlow ou Marstek. Meyer Burger a vendu un kit à partir d\'avril 2024, et PromptQuorum n\'a pas pu co
+- Meyer Burger・Solarwatt・Heckert Solarのプロフィール:Meyer Burgerの倒産と資産売却、バルコニー用キットの有無、パネルの製造地。
+- Meyer Burgerのドイツ子会社は2025年に倒産手続を申請し、ドイツのセルラインと知的財産は2026年3月にSwift Solarが買収しました(pv magazine)。これは同社のバルコニー用キットに関するあらゆる購入判断の前提とすべき事実です。Heckert Solarのサイトには、Zeusモジュールを名指ししたバルコニー用セットが掲載されています。一方、heiseによるとSolarwattは2024年にドレスデンでのモジュール生産を終了しており、Solarwattのバルコニー用キットは本調査では見つかりませんでした。3社とも創業間もない企業ではなく長い歴史を持つ企業ですが、状況
+- **2026年12月23日に読み取った情報源によると、Meyer Burgerのドイツ子会社は2025年に倒産を申請し、ドイツのセルラインと知的財産は2026年にSwift Solarが買収しました。Heckert Solarのサイトにはバルコニー用セットが掲載されていますが、Solarwattのキットは見つかりませんでした。** 保証は販売元に確認してください。法的助言・購入助言ではありません。
+- Meyer Burger・Solarwatt・Heckert Solar:要点
+- Meyer Burger:solarserver.deとpv magazine(2026年12月23日に読み取り)によると、ドイツ子会社は2025年に倒産を申請し、Swift Solarが2026年3月にドイツのセルラインと知的財産を買収しました。
+- Heckert Solar:コンフィギュレーター(2026年12月23日に読み取り)には、モジュール4枚とAnker、EcoFlow、Marstekの蓄電池を組み合わせたバルコニー用セットが掲載されています。
+- Solarwatt:heise(2024年11月7日)によると、ドレスデンでのモジュール生産は終了しています。PromptQuorumはSolarwattのバルコニー用キットを見つけられませんでした。
+- PromptQuorumはこれらの製品をテストしていません。購入前に、入手可否と保証を販売元に確認してください。
+- Meyer Burgerのドイツ子会社は倒産手続中で、cleanthinking.deによるとドイツ拠点での生産を2025年9月に終えています。Solarwatt(ドレスデン)とHeckert Solar(ケムニッツ)は非上場の民間企業と説明されています。
+- 日付はsolarserver.de、pv magazine、Electrek、裁判記録集約サイトによるものです。出典は下のステータス欄に記載しています。
+- Heckert Solarのサイトにはモジュール名つきのバルコニー用セットが掲載されています。Solarwattのバルコニー用キットは見つかりませんでした。Meyer Burgerのキットは2024年4月から販売されましたが、インバーター供給元のSolarnativeは2024年に事業を停止しており(pv magazine)、現在の入手可否は未確認です。
+- 3社とも新興企業ではなく、長い歴史を持つ企業です。Meyer Burgerは1953年(eeNews Europe)、Solarwattは1993年(solarwatt.de)、Heckert Solarは2001年(42watt.de)にさかのぼります。
+- Meyer Burgerのドイツ子会社は2025年に倒産を申請し、主要資産は2026年に売却されました。購入前に、入手可否と保証を販売元に確認してください。
+- [solarserver.de(2025年6月2日)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/)によると、ドイツ子会社のMeyer Burger (Industries) GmbHとMeyer Burger (Germany) GmbHは2025年5月から6月にかけて倒産手続を申請しました。[pv magazine(2025年9月17日)](https://www.pv-magazine.de/2025/09/17/meyer-bur
+- Meyer Burgerは今もドイツでソーラーパネルを製造していますか?
+- 2026年12月23日に読み取った情報源では、ドイツでの生産を伝える報道は見つかりませんでした。[cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)によると、ドイツ拠点の操業は2025年9月に終了しました。[pv magazine(2026年3月12日)](https://www.pv-magazine.de/2026/03/12/swift-solar-uebernimmt-meyer-burger-produktionsanlagen-zwei-gigawatt-zellfertigung-g
+- Meyer Burgerのバルコニー用キットの保証は誰が負いますか?
+- これを明らかにしている情報源は見つかりませんでした。[techzeitgeist.de(2026年3月12日)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/)は、保証義務は明示的に移転されない限り元のメーカーに残ると書き、[cleanthinking.de(2026年8月9日)](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)は、完成セットの保証は販売元の存続に左右されると述べて
+- Solarwattは今もドレスデンでパネルを製造していますか?
+- [heise(2024年11月7日)](https://heise.de/-10009032)によれば、ドレスデンのモジュール生産は終了し、Solarwattはモジュール、蓄電池、インバーターをアジアの受託メーカーに製造させ、自社名で販売しています。2026年12月23日に読み取った[solarwatt.de](https://www.solarwatt.de)では、モジュールの製造地に関する記載は見つかりませんでした。
+- [42watt.de](https://42watt.de/magazin/heckert-solar)(2026年12月22日付のページ)は、2026年8月時点で倒産手続は係属していないと述べています。42watt.deはPVシステムを販売しています。読み取った情報源では倒産の報告は見つかりませんでしたが、PromptQuorumは裁判所の登記簿を閲覧できません。
+- 3社のうち、バルコニー用キットを掲載しているのはどこですか?
+- 2026年12月23日に読み取ったHeckert Solarの[コンフィギュレーター](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/)には、モジュール4枚とAnker、EcoFlow、Marstekの蓄電池を組み合わせたバルコニー用セットが掲載されています。Meyer Burgerは2024年4月からキットを販売しましたが、PromptQuorumは現在も納品可能かどうか確認できませんでした。[solarwatt.de](https://www.solarwatt.de)では、バルコニー用キットは見つか
+- Meyer Burger、Solarwatt、Heckert简介
+- Meyer Burger、Solarwatt与Heckert Solar简介:Meyer Burger的破产与资产出售、现有阳台套件,以及组件的生产地。
+- Meyer Burger的德国子公司于2025年申请破产程序,Swift Solar于2026年3月收购了其德国电池片生产线和知识产权(pv magazine)——这是涉及其阳台套件的任何购买决定都应优先考虑的事实。Heckert Solar的网站列有搭载具名Zeus组件的阳台套件;据heise报道,Solarwatt已于2024年终止德累斯顿的组件生产,而PromptQuorum未发现Solarwatt的阳台套件。三家都是历史悠久的企业,并非初创公司,但处境差异很大:Meyer Burger总部在瑞士,据cleanthinking.de报道,其德国工厂已于2025年9月结束生产;Solarw
+- **据2026年12月23日读取的来源,Meyer Burger的德国子公司于2025年申请破产,Swift Solar于2026年收购了其德国电池片生产线和知识产权。Heckert Solar的网站列有阳台套件;PromptQuorum未发现Solarwatt的套件。** 请向卖家询问质保;本页不构成法律或购买建议。
+- Meyer Burger、Solarwatt、Heckert Solar:要点
+- Meyer Burger:据solarserver.de和pv magazine(2026年12月23日读取),其德国子公司于2025年申请破产,Swift Solar于2026年3月收购了德国电池片生产线和知识产权。
+- Heckert Solar:其配置器(2026年12月23日读取)列出了配备四块组件以及Anker、EcoFlow或Marstek储能的阳台套件。
+- Solarwatt:据heise(2024年11月7日)报道,德累斯顿的组件生产已经结束;PromptQuorum未发现Solarwatt的阳台套件。
+- PromptQuorum没有测试过这些产品;购买前请向卖家询问供货情况和质保。
+- Meyer Burger的德国子公司处于破产程序中,据cleanthinking.de报道,其德国工厂已于2025年9月结束生产;Solarwatt(德累斯顿)和Heckert Solar(开姆尼茨)被描述为私营企业。
+- 日期来自solarserver.de、pv magazine、Electrek和法院案卷聚合网站;来源列于下方状态说明。
+- Heckert Solar的网站列有搭载具名组件的阳台套件;PromptQuorum未发现Solarwatt的阳台套件;Meyer Burger的套件自2024年4月起销售,其逆变器供应商Solarnative已于2024年停止运营(pv magazine),因此当前能否供货尚未确认。
+- 三家都是历史悠久的企业,并非初创公司:Meyer Burger可追溯到1953年(eeNews Europe),Solarwatt到1993年(solarwatt.de),Heckert Solar到2001年(42watt.de)。
+- Meyer Burger的德国子公司于2025年申请破产,主要资产于2026年出售;购买前请向卖家询问能否供货及质保情况。
+- 据[solarserver.de(2025年6月2日)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/)报道,德国子公司Meyer Burger (Industries) GmbH和Meyer Burger (Germany) GmbH于2025年5月至6月之交申请破产程序。据[pv magazine(2025年9月17日)](https://www.pv-magazine.de/2025/09/17/meyer-burger-erklae
+- 在2026年12月23日读取的来源中,PromptQuorum未发现关于德国生产的报道。据[cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)报道,德国工厂的运营已于2025年9月结束;[pv magazine(2026年3月12日)](https://www.pv-magazine.de/2026/03/12/swift-solar-uebernimmt-meyer-burger-produktionsanlagen-zwei-gigawatt-zellfertigung-gehen-in-di
+- PromptQuorum未发现说明此事的来源。[techzeitgeist.de(2026年3月12日)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/)写道,除非明确转让,质保义务仍由原制造商承担;[cleanthinking.de(2026年8月9日)](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)称,整套产品的质保取决于卖家是否继续存续。据[solarserver.de](
+- 据[heise(2024年11月7日)](https://heise.de/-10009032)报道,德累斯顿的组件生产已经结束,Solarwatt委托亚洲的代工厂生产组件、储能和逆变器,并以自有品牌销售。在2026年12月23日读取的[solarwatt.de](https://www.solarwatt.de)上,PromptQuorum未发现关于其组件产地的说明。
+- [42watt.de](https://42watt.de/magazin/heckert-solar)(页面日期为2026年12月22日)称,2026年8月时没有待决的破产程序;42watt.de销售光伏系统。在所读取的来源中,PromptQuorum未发现破产报道,但无法查阅法院登记簿。
+- 2026年12月23日读取的Heckert Solar[配置器](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/)列有由四块组件与Anker、EcoFlow或Marstek储能组成的阳台套件。Meyer Burger自2024年4月起销售过一款套件,PromptQuorum未能确认其是否仍可供货。PromptQuorum在[solarwatt.de](https://www.solarwatt.de)上未发现阳台套件。
+- Meyer Burger, Solarwatt y Heckert Solar: su perfil
+- Perfil de Meyer Burger, Solarwatt y Heckert Solar: insolvencia y venta de activos de Meyer Burger, kits de balcón y dónde se fabrican los paneles.
+- Las filiales alemanas de Meyer Burger solicitaron procedimientos de insolvencia en 2025, y Swift Solar compró su línea de células alemana y su propiedad intelectual en marzo de 2026 (pv magazine), el hecho que debe regir cualquier decisión de compra de su kit de balcón. El sitio de Heckert Solar mue
+- **Según fuentes leídas el 23 de diciembre de 2026, las filiales alemanas de Meyer Burger solicitaron la insolvencia en 2025 y Swift Solar compró su línea de células en 2026. Heckert Solar muestra kits de balcón; PromptQuorum no encontró ninguno de Solarwatt.** Ni asesoramiento jurídico ni de compra.
+- Meyer Burger, Solarwatt, Heckert Solar: datos clave
+- Meyer Burger: según solarserver.de y pv magazine (leídos el 23 de diciembre de 2026), sus filiales alemanas solicitaron la insolvencia en 2025, y Swift Solar compró en marzo de 2026 la línea alemana de células y la propiedad intelectual.
+- Heckert Solar: su configurador (leído el 23 de diciembre de 2026) muestra kits de balcón con cuatro módulos y almacenamiento de Anker, EcoFlow o Marstek.
+- Solarwatt: según heise (7 de noviembre de 2024), la producción de módulos en Dresde terminó; PromptQuorum no encontró ningún kit de balcón de Solarwatt.
+- PromptQuorum no probó ninguno de estos productos; pregunta al vendedor por la disponibilidad y la garantía antes de comprar.
+- Las filiales alemanas de Meyer Burger están en insolvencia y, según cleanthinking.de, terminaron la producción en sus plantas alemanas en septiembre de 2025; Solarwatt (Dresde) y Heckert Solar (Chemnitz) se describen como empresas privadas.
+- Fechas de solarserver.de, pv magazine, Electrek y agregadores de expedientes judiciales; las fuentes figuran en la nota de estado de abajo.
+- El sitio de Heckert Solar muestra kits de balcón con módulos identificados; PromptQuorum no encontró ningún kit de balcón de Solarwatt; el kit de Meyer Burger se vendió desde abril de 2024 y su proveedor de inversores Solarnative cesó su actividad en 2024 (pv magazine), por lo que su disponibilidad 
+- Las tres son empresas consolidadas desde hace tiempo, no start-ups: Meyer Burger se remonta a 1953 (eeNews Europe), Solarwatt a 1993 (solarwatt.de) y Heckert Solar a 2001 (42watt.de).
+- Las filiales alemanas de Meyer Burger solicitaron la insolvencia en 2025 y activos clave se vendieron en 2026; pregunta al vendedor por la entrega y la garantía antes de comprar.
+- Según [solarserver.de (2 de junio de 2025)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/), las filiales alemanas Meyer Burger (Industries) GmbH y Meyer Burger (Germany) GmbH solicitaron procedimientos de insolvencia a caballo entre mayo y junio
+- ¿Sigue Meyer Burger fabricando paneles solares en Alemania?
+- En las fuentes leídas el 23 de diciembre de 2026, PromptQuorum no encontró ningún informe de producción en Alemania. Según [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/), la actividad en las plantas alemanas terminó en septiembre de 2025, y [pv magazine (12 de marzo de 2
+- ¿Quién cubre la garantía de un kit de balcón de Meyer Burger?
+- PromptQuorum no encontró ninguna fuente que lo aclare. [techzeitgeist.de (12 de marzo de 2026)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/) escribe que las obligaciones de garantía siguen en manos del fabricante original salvo que se transfieran
+- ¿Sigue Solarwatt fabricando paneles en Dresde?
+- Según [heise (7 de noviembre de 2024)](https://heise.de/-10009032), la producción de módulos en Dresde ha terminado y Solarwatt hace fabricar módulos, almacenamiento e inversores a fabricantes por contrato en Asia, con su propio nombre. En [solarwatt.de](https://www.solarwatt.de), leído el 23 de dic
+- ¿Está Heckert Solar en insolvencia?
+- [42watt.de](https://42watt.de/magazin/heckert-solar) (página del 22 de diciembre de 2026) indica que en agosto de 2026 no había ningún procedimiento de insolvencia en curso; 42watt.de vende instalaciones fotovoltaicas. PromptQuorum no encontró ningún informe de insolvencia en las fuentes leídas, per
+- ¿Cuál de las tres empresas muestra un kit de balcón?
+- El [configurador](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/) de Heckert Solar, leído el 23 de diciembre de 2026, muestra kits de balcón con cuatro módulos y almacenamiento de Anker, EcoFlow o Marstek. Meyer Burger vendió un kit desde abril de 2024, y PromptQuorum no pudo c
+- Meyer Burger, Solarwatt e Heckert Solar: o perfil
+- Perfil de Meyer Burger, Solarwatt e Heckert Solar: insolvência e venda de ativos da Meyer Burger, kits de varanda e onde os painéis são fabricados.
+- As subsidiárias alemãs da Meyer Burger pediram processos de insolvência em 2025, e a Swift Solar comprou sua linha de células alemã e sua propriedade intelectual em março de 2026 (pv magazine), o fato que deve orientar qualquer decisão de compra de seu kit de varanda. O site da Heckert Solar mostra 
+- **Segundo fontes lidas em 23 de dezembro de 2026, as subsidiárias alemãs da Meyer Burger pediram insolvência em 2025 e a Swift Solar comprou sua linha de células em 2026. A Heckert Solar mostra kits de varanda; a PromptQuorum não achou nenhum da Solarwatt.** Sem aconselhamento jurídico ou de compra.
+- Meyer Burger, Solarwatt, Heckert Solar: fatos principais
+- Meyer Burger: segundo solarserver.de e pv magazine (lidos em 23 de dezembro de 2026), as subsidiárias alemãs pediram insolvência em 2025, e a Swift Solar comprou em março de 2026 a linha alemã de células e a propriedade intelectual.
+- Heckert Solar: o configurador (lido em 23 de dezembro de 2026) lista kits de varanda com quatro módulos e armazenamento da Anker, EcoFlow ou Marstek.
+- Solarwatt: segundo a heise (7 de novembro de 2024), a produção de módulos em Dresden terminou; a PromptQuorum não achou nenhum kit de varanda da Solarwatt.
+- A PromptQuorum não testou nenhum desses produtos; pergunte ao vendedor sobre disponibilidade e garantia antes de comprar.
+- As subsidiárias alemãs da Meyer Burger estão em insolvência e, segundo o cleanthinking.de, encerraram a produção em suas unidades alemãs em setembro de 2025; Solarwatt (Dresden) e Heckert Solar (Chemnitz) são descritas como empresas privadas.
+- Datas do solarserver.de, da pv magazine, da Electrek e de agregadores de processos judiciais; as fontes estão na nota de status abaixo.
+- O site da Heckert Solar mostra kits de varanda com módulos identificados; a PromptQuorum não encontrou nenhum kit de varanda da Solarwatt; o kit da Meyer Burger foi vendido desde abril de 2024 e seu fornecedor de inversores Solarnative encerrou as atividades em 2024 (pv magazine), por isso a disponi
+- As três são empresas estabelecidas há muito tempo, não startups: a Meyer Burger remonta a 1953 (eeNews Europe), a Solarwatt a 1993 (solarwatt.de) e a Heckert Solar a 2001 (42watt.de).
+- As subsidiárias alemãs da Meyer Burger pediram insolvência em 2025 e ativos-chave foram vendidos em 2026; pergunte ao vendedor sobre entrega e garantia antes de comprar.
+- Segundo o [solarserver.de (2 de junho de 2025)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/), as subsidiárias alemãs Meyer Burger (Industries) GmbH e Meyer Burger (Germany) GmbH pediram processos de insolvência na virada de maio para junho de 
+- A Meyer Burger ainda fabrica painéis solares na Alemanha?
+- Nas fontes lidas em 23 de dezembro de 2026, a PromptQuorum não encontrou nenhum relato de produção na Alemanha. Segundo o [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/), as operações nas unidades alemãs terminaram em setembro de 2025, e a [pv magazine (12 de março de 202
+- Quem cobre a garantia de um kit de varanda da Meyer Burger?
+- A PromptQuorum não encontrou nenhuma fonte que esclareça isso. O [techzeitgeist.de (12 de março de 2026)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/) escreve que as obrigações de garantia permanecem com o fabricante original, salvo transferência
+- A Solarwatt ainda fabrica painéis em Dresden?
+- Segundo a [heise (7 de novembro de 2024)](https://heise.de/-10009032), a produção de módulos em Dresden terminou e a Solarwatt manda fabricar módulos, armazenamento e inversores por fabricantes contratados na Ásia, com seu próprio nome. Em [solarwatt.de](https://www.solarwatt.de), lido em 23 de deze
+- A Heckert Solar está em insolvência?
+- O [42watt.de](https://42watt.de/magazin/heckert-solar) (página de 22 de dezembro de 2026) informa que, em agosto de 2026, nenhum processo de insolvência estava em andamento; o 42watt.de vende sistemas fotovoltaicos. A PromptQuorum não encontrou nenhum relato de insolvência nas fontes lidas, mas não 
+- Qual das três empresas mostra um kit de varanda?
+- O [configurador](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/) da Heckert Solar, lido em 23 de dezembro de 2026, mostra kits de varanda com quatro módulos e armazenamento da Anker, EcoFlow ou Marstek. A Meyer Burger vendeu um kit desde abril de 2024, e a PromptQuorum não cons
+- ملف Meyer Burger وSolarwatt وHeckert Solar: إعسار Meyer Burger وبيع أصولها، وأطقم الشرفات الموجودة، وأماكن تصنيع الألواح.
+- تقدمت الشركات التابعة لـ Meyer Burger في ألمانيا بطلبات إعسار في عام 2025، واشترت Swift Solar خط الخلايا الألماني والملكية الفكرية في مارس 2026 (pv magazine)، وهي الحقيقة التي ينبغي أن تحكم أي قرار شراء يتعلق بطقم الشرفات الخاص بها. ويعرض موقع Heckert Solar أطقم شرفات بألواح Zeus محددة الاسم؛ أما So
+- **وفق مصادر قُرئت في 23 ديسمبر 2026، تقدمت الشركات التابعة لـ Meyer Burger في ألمانيا بطلبات إعسار في 2025، واشترت Swift Solar خط خلاياها وملكيتها الفكرية في 2026. يعرض موقع Heckert Solar أطقم شرفات؛ ولم يجد PromptQuorum طقماً من Solarwatt.** اسأل عن الضمان؛ ليست استشارة قانونية أو نصيحة شراء.
+- Meyer Burger وSolarwatt وHeckert Solar: أبرز الحقائق
+- Meyer Burger: وفق solarserver.de وpv magazine (قُرئا في 23 ديسمبر 2026)، تقدمت فروعها الألمانية بطلب إعسار في 2025، واشترت Swift Solar في مارس 2026 خط الخلايا الألماني والملكية الفكرية.
+- Heckert Solar: يُدرج موقعها (قُرئ في 23 ديسمبر 2026) أطقم شرفة بأربع وحدات وتخزين من Anker أو EcoFlow أو Marstek.
+- Solarwatt: وفق heise (7 نوفمبر 2024)، انتهى إنتاج الوحدات في دريسدن؛ ولم يجد PromptQuorum طقم شرفة من Solarwatt.
+- لم يختبر PromptQuorum أياً من هذه المنتجات؛ اسأل البائع عن التوفر والضمان قبل الشراء.
+- الشركات التابعة لـ Meyer Burger في ألمانيا في إجراءات إعسار، وقد أنهت وفق cleanthinking.de الإنتاج في مواقعها الألمانية في سبتمبر 2025؛ أما Solarwatt (دريسدن) وHeckert Solar (كيمنيتس) فتوصفان بأنهما شركتان خاصتان.
+- التواريخ من solarserver.de وpv magazine وElectrek ومواقع تجميع ملفات المحاكم؛ المصادر مذكورة في ملاحظة الحالة أدناه.
+- يعرض موقع Heckert Solar أطقم شرفات بألواح محددة الاسم؛ ولم يجد PromptQuorum طقم شرفات من Solarwatt؛ وطقم Meyer Burger بيع منذ أبريل 2024 وتوقف مورّد عاكساته Solarnative عن العمل في 2024 (pv magazine)، لذا فإمكانية تسليمه حالياً غير مؤكدة.
+- الشركات الثلاث راسخة منذ زمن طويل وليست ناشئة: يعود تاريخ Meyer Burger إلى 1953 (eeNews Europe)، وSolarwatt إلى 1993 (solarwatt.de)، وHeckert Solar إلى 2001 (42watt.de).
+- تقدمت الشركات التابعة لـ Meyer Burger في ألمانيا بطلبات إعسار في 2025 وبيعت أصول رئيسية في 2026؛ اسأل البائع عن إمكانية التسليم والضمان قبل الشراء.
+- وفقاً لموقع [solarserver.de (2 يونيو 2025)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/)، تقدمت الشركتان الألمانيتان التابعتان Meyer Burger (Industries) GmbH وMeyer Burger (Germany) GmbH بطلبات إعسار عند مطلع يونيو 2025 تقريباً. وبحسب [pv maga
+- هل لا تزال Meyer Burger تصنّع الألواح الشمسية في ألمانيا؟
+- في المصادر التي قرأها PromptQuorum في 23 ديسمبر 2026 لم يجد تقريراً عن إنتاج في ألمانيا. ووفق [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/) انتهى التشغيل في المواقع الألمانية في سبتمبر 2025، وتفيد [pv magazine (12 مارس 2026)](https://www.pv-magazine.de/2026/03/12/swift-
+- من يغطي ضمان طقم الشرفات من Meyer Burger؟
+- لم يجد PromptQuorum مصدراً يحدد ذلك. يكتب [techzeitgeist.de (12 مارس 2026)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/) أن التزامات الضمان تبقى لدى المصنّع الأصلي ما لم تُنقل صراحةً، ويقول [cleanthinking.de (9 أغسطس 2026)](https://www.cleanthink
+- هل لا تزال Solarwatt تصنّع الألواح في دريسدن؟
+- ووفق [heise (7 نوفمبر 2024)](https://heise.de/-10009032) انتهى إنتاج الألواح في دريسدن، وتوكل Solarwatt تصنيع الألواح والتخزين والعاكسات إلى مصنّعين متعاقدين في آسيا وتبيعها باسمها. ولم يجد PromptQuorum على [solarwatt.de](https://www.solarwatt.de)، المقروء في 23 ديسمبر 2026، أي بيان عن مكان تصنيع أل
+- هل Heckert Solar في حالة إعسار؟
+- يقول [42watt.de](https://42watt.de/magazin/heckert-solar) (صفحة بتاريخ 22 ديسمبر 2026) إنه لم تكن هناك إجراءات إعسار قائمة في أغسطس 2026؛ وموقع 42watt.de يبيع أنظمة طاقة شمسية. ولم يجد PromptQuorum تقريراً عن إعسار في المصادر التي قرأها، لكنه لا يستطيع الاطلاع على سجلات المحاكم.
+- أي الشركات الثلاث تعرض طقم شرفات؟
+- يعرض [مُهيّئ](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/) Heckert Solar، المقروء في 23 ديسمبر 2026، أطقم شرفات من أربعة ألواح مع تخزين من Anker أو EcoFlow أو Marstek. وباعت Meyer Burger طقماً منذ أبريل 2024، ولم يتمكن PromptQuorum من تأكيد أنه لا يزال قابلاً للتسليم. ولم يج
+- Meyer Burger·Solarwatt·Heckert 소개
+- Meyer Burger·Solarwatt·Heckert Solar 프로필: Meyer Burger의 도산과 자산 매각, 발코니 키트 유무, 패널 생산지.
+- Meyer Burger의 독일 자회사들은 2025년에 도산 절차를 신청했고, 독일 셀 생산라인과 지식재산은 2026년 3월 Swift Solar가 인수했습니다(pv magazine). 이는 이 회사의 발코니 키트와 관련한 모든 구매 결정에서 기준이 되어야 할 사실입니다. Heckert Solar 사이트에는 Zeus 모듈 이름이 표시된 발코니 세트가 올라와 있습니다. 반면 heise에 따르면 Solarwatt는 2024년 드레스덴의 모듈 생산을 종료했고, Solarwatt의 발코니 키트는 이번 조사에서 찾지 못했습니다. 세 회사 모두
+- **2026년 12월 23일에 읽은 출처에 따르면 Meyer Burger의 독일 자회사들은 2025년에 도산을 신청했고 독일 셀 생산라인과 지식재산은 2026년 Swift Solar가 인수했습니다. Heckert Solar 사이트에는 발코니 세트가 있으며, Solarwatt 키트는 찾지 못했습니다.** 보증은 판매자에게 문의하시기 바랍니다. 법률·구매 자문이 아닙니다.
+- Meyer Burger, Solarwatt, Heckert Solar: 핵심 정리
+- Meyer Burger: 2026년 12월 23일에 읽은 solarserver.de와 pv magazine에 따르면 독일 자회사들은 2025년에 도산을 신청했고, Swift Solar가 2026년 3월에 독일 셀 생산라인과 지식재산을 인수했습니다.
+- Heckert Solar: 2026년 12월 23일에 읽은 구성 도구 페이지에는 모듈 4장과 Anker, EcoFlow 또는 Marstek 저장장치를 갖춘 발코니 세트가 올라와 있습니다.
+- Solarwatt: heise(2024년 11월 7일)에 따르면 드레스덴의 모듈 생산은 종료되었으며, Solarwatt의 발코니 키트는 찾지 못했습니다.
+- PromptQuorum은 이 제품들을 테스트하지 않았습니다. 구매 전에 판매자에게 입수 가능 여부와 보증을 문의하시기 바랍니다.
+- Meyer Burger의 독일 자회사들은 도산 절차 중이며 cleanthinking.de에 따르면 독일 사업장의 생산을 2025년 9월에 마쳤습니다. Solarwatt(드레스덴)와 Heckert Solar(켐니츠)는 비상장 민간 기업으로 설명됩니다.
+- 날짜는 solarserver.de, pv magazine, Electrek, 법원 기록 취합 사이트에서 가져왔으며 출처는 아래 현황 안내에 있습니다.
+- Heckert Solar 사이트에는 모듈 이름이 표시된 발코니 세트가 있고, Solarwatt의 발코니 키트는 찾지 못했습니다. Meyer Burger 키트는 2024년 4월부터 판매되었으나 인버터 공급사 Solarnative가 2024년에 사업을 중단했고(pv magazine), 현재 인도 가능 여부는 확인되지 않았습니다.
+- 세 회사 모두 신생 기업이 아니라 오래된 기업입니다. Meyer Burger는 1953년(eeNews Europe), Solarwatt는 1993년(solarwatt.de), Heckert Solar는 2001년(42watt.de)까지 거슬러 올라갑니다.
+- Meyer Burger의 독일 자회사들은 2025년에 도산을 신청했고 주요 자산은 2026년에 매각되었습니다. 구매 전에 판매자에게 인도 가능 여부와 보증을 문의하십시오.
+- [solarserver.de(2025년 6월 2일)](https://www.solarserver.de/2025/06/02/meyer-burger-beantragt-insolvenz-fuer-deutsche-gesellschaften/)에 따르면 독일 자회사 Meyer Burger (Industries) GmbH와 Meyer Burger (Germany) GmbH는 2025년 5월에서 6월로 넘어가는 시기에 도산 절차를 신청했습니다. [pv magazine(2025년 9월 17일)](https://www.pv-magazine.de/2
+- Meyer Burger는 지금도 독일에서 태양광 패널을 생산합니까?
+- 2026년 12월 23일에 읽은 출처에서 PromptQuorum은 독일 생산을 전하는 보도를 찾지 못했습니다. [cleanthinking.de](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)에 따르면 독일 사업장의 가동은 2025년 9월에 끝났고, [pv magazine(2026년 3월 12일)](https://www.pv-magazine.de/2026/03/12/swift-solar-uebernimmt-meyer-burger-produktionsanlagen-zwei-giga
+- Meyer Burger 발코니 키트의 보증은 누가 책임집니까?
+- 이를 밝히는 출처는 PromptQuorum이 찾지 못했습니다. [techzeitgeist.de(2026년 3월 12일)](https://www.techzeitgeist.de/meyer-burger-uebernahme-was-jetzt-mit-garantie-und-service-passiert/)는 보증 의무가 명시적으로 이전되지 않는 한 원래 제조사에 남는다고 쓰고, [cleanthinking.de(2026년 8월 9일)](https://www.cleanthinking.de/balkonkraftwerk-insolvenz/)는 완제
+- Solarwatt는 지금도 드레스덴에서 패널을 생산합니까?
+- [heise(2024년 11월 7일)](https://heise.de/-10009032)에 따르면 드레스덴의 모듈 생산은 끝났고 Solarwatt는 모듈, 저장장치, 인버터를 아시아의 위탁 제조사에서 만들어 자사 이름으로 판매합니다. 2026년 12월 23일에 읽은 [solarwatt.de](https://www.solarwatt.de)에서는 모듈 생산지에 대한 설명을 찾지 못했습니다.
+- [42watt.de](https://42watt.de/magazin/heckert-solar)(2026년 12월 22일자 페이지)는 2026년 8월 현재 진행 중인 도산 절차가 없다고 밝힙니다. 42watt.de는 태양광 시스템을 판매합니다. 읽은 출처에서 PromptQuorum은 도산 보고를 찾지 못했지만 법원 등기부는 볼 수 없습니다.
+- 세 회사 중 발코니 키트를 올려 둔 곳은 어디입니까?
+- 2026년 12월 23일에 읽은 Heckert Solar의 [구성 도구](https://www.heckertsolar.com/produkte/balkonkraftwerke/konfigurator/)에는 모듈 4장과 Anker, EcoFlow, Marstek 저장장치를 조합한 발코니 세트가 올라와 있습니다. Meyer Burger는 2024년 4월부터 키트를 판매했으나 현재 인도 가능한지는 PromptQuorum이 확인하지 못했습니다. [solarwatt.de](https://www.solarwatt.de)에서는 발코니 키트를 찾지 
