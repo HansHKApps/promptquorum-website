@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -139381,6 +139381,110 @@
       "balcony solar kit renters"
     ],
     "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "f24cd54d-e6bd-4852-9565-692e3b03f193",
+    "slug": "balcony-solar/meyer-burger-solarwatt-heckert-balcony-solar",
+    "date": "2026-12-23T21:27:31.084Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Meyer Burger, Solarwatt, Heckert Solar Profile",
+        "new": "Meyer Burger, Solarwatt, Heckert Solar: Company Profile"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Meyer Burger, Solarwatt and Heckert Solar profile: Meyer Burger\\'s insolvency and asset sale, which balcony kits exist, and what is confirmed for each.",
+        "new": "Meyer Burger, Solarwatt and Heckert Solar profile: Meyer Burger\\'s insolvency and asset sale, which balcony kits exist and where panels are made."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Meyer Burger, Solarwatt und Heckert Solar im Profil: Insolvenz und Asset-Verkauf bei Meyer Burger, welche Balkonsets es gibt und was bestätigt ist.",
+        "new": "Meyer Burger, Solarwatt und Heckert Solar im Profil: Insolvenz und Asset-Verkauf bei Meyer Burger, welche Balkonsets es gibt und wo Module entstehen."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Meyer Burger, Solarwatt, Heckert Solar : profil",
+        "new": "Meyer Burger, Solarwatt et Heckert Solar : profil"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil de Meyer Burger, Solarwatt et Heckert Solar : insolvabilité et cession d\\'actifs de Meyer Burger, kits balcon existants et faits confirmés.",
+        "new": "Profil de Meyer Burger, Solarwatt et Heckert Solar : insolvabilité et cession d\\'actifs de Meyer Burger, kits balcon existants et lieux de fabrication."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "マイヤーブルガー、ソーラーワット、ヘッケルトソーラー比較",
+        "new": "マイヤーブルガー、ソーラーワット、ヘッケルトソーラー紹介"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Meyer Burger・Solarwatt・Heckert Solarのプロフィール:Meyer Burgerの倒産と資産売却、バルコニー用キットの有無、確認済みの事実。",
+        "new": "Meyer Burger・Solarwatt・Heckert Solarのプロフィール:Meyer Burgerの倒産と資産売却、バルコニー用キットの有無、パネルの製造地。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Meyer Burger、Solarwatt、Heckert Solar简介",
+        "new": "Meyer Burger、Solarwatt、Heckert简介"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Meyer Burger、Solarwatt与Heckert Solar简介:Meyer Burger的破产与资产出售、现有阳台套件,以及各家已确认的信息。",
+        "new": "Meyer Burger、Solarwatt与Heckert Solar简介:Meyer Burger的破产与资产出售、现有阳台套件,以及组件的生产地。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Meyer Burger, Solarwatt y Heckert Solar: perfil",
+        "new": "Meyer Burger, Solarwatt y Heckert Solar: su perfil"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de Meyer Burger, Solarwatt y Heckert Solar: insolvencia y venta de activos de Meyer Burger, kits de balcón existentes y lo confirmado.",
+        "new": "Perfil de Meyer Burger, Solarwatt y Heckert Solar: insolvencia y venta de activos de Meyer Burger, kits de balcón y dónde se fabrican los paneles."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Meyer Burger, Solarwatt e Heckert Solar: perfil",
+        "new": "Meyer Burger, Solarwatt e Heckert Solar: o perfil"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil de Meyer Burger, Solarwatt e Heckert Solar: insolvência e venda de ativos da Meyer Burger, kits de varanda existentes e o que está confirmado.",
+        "new": "Perfil de Meyer Burger, Solarwatt e Heckert Solar: insolvência e venda de ativos da Meyer Burger, kits de varanda e onde os painéis são fabricados."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف Meyer Burger وSolarwatt وHeckert Solar: إعسار Meyer Burger وبيع أصولها، وأطقم الشرفات الموجودة، وما هو مؤكد لكل شركة.",
+        "new": "ملف Meyer Burger وSolarwatt وHeckert Solar: إعسار Meyer Burger وبيع أصولها، وأطقم الشرفات الموجودة، وأماكن تصنيع الألواح."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Meyer Burger·Solarwatt·Heckert Solar 프로필",
+        "new": "Meyer Burger·Solarwatt·Heckert 소개"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Meyer Burger·Solarwatt·Heckert Solar 프로필: Meyer Burger의 도산과 자산 매각, 발코니 키트 유무, 각 사의 확인된 사실.",
+        "new": "Meyer Burger·Solarwatt·Heckert Solar 프로필: Meyer Burger의 도산과 자산 매각, 발코니 키트 유무, 패널 생산지."
+      }
+    ],
+    "reason": "Data-free meta review (too few queries per locale): new metas and seoTitles, new lead, key-facts section and 5-FAQ section, attributed facts, 9 new heroes",
+    "queries": [
+      "german solar panels",
+      "deutsche solarmodule",
+      "meyer burger balkonkraftwerk",
+      "heckert solar",
+      "swift solar germany gmbh",
+      "solarhersteller"
+    ],
+    "baseline": {
+      "position": 5.78,
+      "impressions": 49,
+      "clicks": 1,
+      "ctr": 0.02040816326530612,
+      "period": "28d to 2026-12-23"
+    },
     "deployedAt": null
   }
 ]
