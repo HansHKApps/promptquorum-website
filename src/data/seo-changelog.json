@@ -140551,12 +140551,12 @@
       {
         "field": "en.seoTitle",
         "old": "Which States Allow Plug-In Solar? Balcony Solar Guide (2026)",
-        "new": "Which States Allow Plug-In Solar? Balcony Guide (2026)"
+        "new": "Which States Allow Plug-In Solar? Balcony Solar (2026)"
       },
       {
         "field": "en.metaDescription",
-        "old": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York\\'s was vetoed; Texas and Florida have none. Bills, caps, dates.",
-        "new": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York\\'s was vetoed; Texas and Florida have none. Bills, caps, dates by state."
+        "old": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York's was vetoed; Texas and Florida have none. Bills, caps, dates.",
+        "new": "Which states allow plug-in (balcony) solar? 10 have signed laws, New York's was vetoed; Texas and Florida have none. Bills, caps, dates by state."
       },
       {
         "field": "de.seoTitle",
@@ -140584,7 +140584,7 @@
         "new": "Solaire de balcon légal dans votre État ? 10 États américains ont signé des lois ; veto à New York. Numéros de projets, plafonds et dates par État."
       }
     ],
-    "reason": "Meta length fix to locale budgets (en/de/ar titles over, en/fr/zh descriptions under); no wording change",
+    "reason": "Meta length fix to locale budgets (en/de/ar titles over, en/fr/zh descriptions under); small wording changes",
     "queries": [
       "balcony solar; balcony solar legislation; balcony solar states"
     ],

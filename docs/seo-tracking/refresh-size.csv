@@ -1616,3 +1616,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-24,batch6,/balcony-solar/how-balcony-solar-became-legal-in-the-us,4903,5339,942,506,19.2,10.3,0,716566063,3de5009dd,not_run,0,0,sibling consistency fix; no query at pos 4-15 with 50+ impr
 2026-12-24,batch6,/balcony-solar/balcony-solar-legal-us-states,3073,3237,430,266,14.0,8.7,5,716566063,3de5009dd,not_run,0,0,sibling consistency fix; no query at pos 4-15 with 50+ impr
 2026-12-24,batch6,/balcony-solar/how-to-install-balcony-solar,1960,1957,69,72,3.5,3.7,0,716566063,3de5009dd,not_run,0,0,sibling consistency fix; no query at pos 4-15 with 50+ impr
+2026-12-24,batch6-s4,/balcony-solar/how-balcony-solar-became-legal-in-the-us,5339,5516,215,38,4.0,0.7,0,52f4a7cc1,6e6ee97b6,not_run,,,sibling consistency fix; no query at pos 4-15 with 50+ impr
+2026-12-24,batch6-s4,/balcony-solar/balcony-solar-legal-us-states,3237,3320,136,53,4.2,1.6,0,52f4a7cc1,6e6ee97b6,not_run,,,sibling consistency fix; no query at pos 4-15 with 50+ impr
+2026-12-24,batch6-s4,/balcony-solar/how-to-install-balcony-solar,1957,1960,3,0,0.2,0.0,0,52f4a7cc1,6e6ee97b6,not_run,,,sibling consistency fix; no query at pos 4-15 with 50+ impr
+2026-12-24,batch6-s4,/balcony-solar/how-to-register-balcony-solar,1941,1968,43,16,2.2,0.8,0,52f4a7cc1,6e6ee97b6,not_run,,,sibling consistency fix; no query at pos 4-15 with 50+ impr
