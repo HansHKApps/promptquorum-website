@@ -49,6 +49,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'msty-review':                             'msty-review',
   'enchanted-review':                        'enchanted-review',
   'boltai-review':                           'boltai-review',
+  'recursechat-review':                      'recursechat-review',
   'jan-review':                              'jan-review',
   'locally-uncensored-review':                'locally-uncensored-review',
   'gpt4all-review':                          'gpt4all-review',

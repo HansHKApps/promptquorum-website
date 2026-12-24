@@ -30,6 +30,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'open-interpreter':                        'open-interpreter',
   'locally-uncensored':                      'locally-uncensored',
   'boltai':                                  'boltai',
+  'recursechat':                             'recursechat',
   'draw-things':                             'draw-things',
   'ekorbia':                                 'ekorbia',
   'hanoki':                                  'hanoki',
