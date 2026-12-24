@@ -334,6 +334,11 @@
     "urlSlug": "flowise-ai-visual-workflow-builder-review",
     "url": "/power-local-llm/flowise-ai-visual-workflow-builder-review"
   },
+  "feeds-fun": {
+    "cluster": "power-local-llm",
+    "urlSlug": "feeds-fun-review",
+    "url": "/power-local-llm/feeds-fun-review"
+  },
   "langflow": {
     "cluster": "power-local-llm",
     "urlSlug": "langflow-visual-ai-orchestration-review",
@@ -2124,6 +2129,11 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "thunderai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "thunderai-review",
+    "url": "/power-local-llm/thunderai-review"
+  },
   "stability-matrix": {
     "cluster": "power-local-llm",
     "urlSlug": "stability-matrix-review",
@@ -2174,10 +2184,30 @@
     "urlSlug": "yap-dictation-review",
     "url": "/power-local-llm/yap-dictation-review"
   },
+  "bloks": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bloks-review",
+    "url": "/power-local-llm/bloks-review"
+  },
   "vibe-transcribe": {
     "cluster": "power-local-llm",
     "urlSlug": "vibe-transcribe-review",
     "url": "/power-local-llm/vibe-transcribe-review"
+  },
+  "localtext2voice": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localtext2voice-review",
+    "url": "/power-local-llm/localtext2voice-review"
+  },
+  "dictate-keyboard": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dictate-keyboard-review",
+    "url": "/power-local-llm/dictate-keyboard-review"
+  },
+  "speakoflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "speakoflow-review",
+    "url": "/power-local-llm/speakoflow-review"
   },
   "futo-voice-input": {
     "cluster": "power-local-llm",

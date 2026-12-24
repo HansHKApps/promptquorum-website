@@ -707,6 +707,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'searxng-review',
   // Linkwarden review (Productivity & Knowledge Tools, self-hosted bookmark manager) — 2026-10-24
   'linkwarden-review',
+  // Feeds Fun review (Productivity & Knowledge Tools, self-hosted news reader with LLM tagging) — 2026-12-24
+  'feeds-fun-review',
   // Tolaria review (Productivity & Knowledge Tools, Markdown notes with Git and AI agents) — 2026-10-24
   'tolaria-review',
   // Subtitle Edit review (Voice, Speech & Multimodal, subtitle editor with local Whisper and auto-translate) — 2026-10-24
@@ -922,6 +924,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'upscayl-review',
   // ALH Pro review (Overview & Reference, free GPL-3.0 local AI video/image upscaler and frame interpolator for Windows and Android) — 2026-12-24
   'alh-pro-review',
+  // ThunderAI review (Productivity & Knowledge Tools, free GPL-3.0 Thunderbird add-on for email replies, summaries, translation and tagging with ChatGPT, Gemini, Claude, Ollama or an OpenAI-compatible server; hybrid) — 2026-12-24
+  'thunderai-review',
   'phosphene-review',
   'llm-radar-review',
   'docsgpt-review',
@@ -931,8 +935,16 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'superwhisper-review',
   // Yap review (Overview & Reference, free MIT Mac dictation app, Apple on-device Speech framework) — 2026-12-24
   'yap-dictation-review',
+  // Bloks review (Overview & Reference, free FSL-1.1-MIT desktop app that runs a team of AI agents on the user's computer) — 2026-12-24
+  'bloks-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
+  // LocalText2Voice review (Overview & Reference, free MIT Windows app for long-form text-to-speech with local engines and optional cloud APIs) — 2026-12-24
+  'localtext2voice-review',
+  // Dictate Keyboard review (Overview & Reference, open-source Android voice keyboard, on-device models or own provider/server) — 2026-12-24
+  'dictate-keyboard-review',
+  // SpeakoFlow review (Overview & Reference, free MIT dictation + voice assistant + meeting notes for Windows/macOS/Linux, local by default, optional cloud on own key) — 2026-12-24
+  'speakoflow-review',
   // FUTO Voice Input review (Overview & Reference, Android speech-to-text app, on-device per the maker, FUTO Source First License) — 2026-12-24
   'futo-voice-input-review',
   'macparakeet-review',

@@ -81,6 +81,7 @@ import { article as a_vanta_client_review } from './articles/vanta-client-review
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
 import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
+import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
 import { article as a_upscayl_review } from './articles/upscayl-review'
 import { article as a_alh_pro_review } from './articles/alh-pro-review'
@@ -91,7 +92,11 @@ import { article as a_notely_voice_review } from './articles/notely-voice-review
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_superwhisper_review } from './articles/superwhisper-review'
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
+import { article as a_bloks_review } from './articles/bloks-review'
 import { article as a_vibe_transcribe_review } from './articles/vibe-transcribe-review'
+import { article as a_localtext2voice_review } from './articles/localtext2voice-review'
+import { article as a_dictate_keyboard_review } from './articles/dictate-keyboard-review'
+import { article as a_speakoflow_review } from './articles/speakoflow-review'
 import { article as a_futo_voice_input_review } from './articles/futo-voice-input-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
 import { article as a_dicta_actnow_review } from './articles/dicta-actnow-review'
@@ -271,6 +276,7 @@ import { article as a_logseq_review } from './articles/logseq-review'
 import { article as a_anarlog_review } from './articles/anarlog-review'
 import { article as a_searxng_review } from './articles/searxng-review'
 import { article as a_linkwarden_review } from './articles/linkwarden-review'
+import { article as a_feeds_fun_review } from './articles/feeds-fun-review'
 import { article as a_handy_review } from './articles/handy-review'
 import { article as a_fluidvoice_review } from './articles/fluidvoice-review'
 import { article as a_openwhispr_review } from './articles/openwhispr-review'
@@ -1046,6 +1052,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'diffusionbear-review':                          a_diffusionbear_review,
   'amuse-review':                                  a_amuse_review,
   'keeploop-review':                               a_keeploop_review,
+  'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
   'upscayl-review':                                a_upscayl_review,
   'alh-pro-review':                                a_alh_pro_review,
@@ -1056,7 +1063,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voiceink-review': a_voiceink_review,
   'superwhisper-review': a_superwhisper_review,
   'yap-dictation-review': a_yap_dictation_review,
+  'bloks-review': a_bloks_review,
   'vibe-transcribe-review': a_vibe_transcribe_review,
+  'localtext2voice-review': a_localtext2voice_review,
+  'dictate-keyboard-review': a_dictate_keyboard_review,
+  'speakoflow-review': a_speakoflow_review,
   'futo-voice-input-review': a_futo_voice_input_review,
   'macparakeet-review': a_macparakeet_review,
   'dicta-actnow-review': a_dicta_actnow_review,
@@ -1236,6 +1247,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'anarlog-review':                                a_anarlog_review,
   'searxng-review':                                a_searxng_review,
   'linkwarden-review':                             a_linkwarden_review,
+  'feeds-fun-review':                              a_feeds_fun_review,
   'handy-review':                                  a_handy_review,
   'fluidvoice-review':                             a_fluidvoice_review,
   'openwhispr-review':                             a_openwhispr_review,
