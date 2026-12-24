@@ -436,6 +436,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'photomator-review':                       'photomator-review',
   'luminar-neo-review':                      'luminar-neo-review',
   'aftershoot-review':                       'aftershoot-review',
+  'pixelmator-pro-review':                   'pixelmator-pro-review',
   'on1-photo-raw-review':                    'on1-photo-raw-review',
   'tonfotos-review':                         'tonfotos-review',
   'ai-file-sorter-review':                   'ai-file-sorter-review',

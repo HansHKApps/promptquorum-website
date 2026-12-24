@@ -1954,6 +1954,11 @@
     "urlSlug": "aftershoot-review",
     "url": "/power-local-llm/aftershoot-review"
   },
+  "pixelmator-pro": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pixelmator-pro-review",
+    "url": "/power-local-llm/pixelmator-pro-review"
+  },
   "on1-photo-raw": {
     "cluster": "power-local-llm",
     "urlSlug": "on1-photo-raw-review",
