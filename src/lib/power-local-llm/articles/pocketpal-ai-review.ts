@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -27,7 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AI is a free, MIT-licensed, open-source app for iPhone, iPad, and Android that runs GGUF language models directly on the device, with no server round-trip and no account required to chat. It was built by Asghar Ghorbani, a developer who started it as a personal project before open-sourcing the code on [GitHub](https://github.com/a-ghorbani/pocketpal-ai). This review covers what the app does today, which models it ships with, its real hardware requirements, its actual pricing (the base app is free; an optional community marketplace called PalsHub sells premium presets, and PocketPal Plus is an optional one-time purchase in the store builds for hands-free voice and the local API server), and who should — and should not — use it instead of a commercial alternative.',
     metaDescription:
-      'PocketPal AI review: a free, MIT-licensed, open-source app that runs GGUF models locally on iPhone and Android. Models, RAM needs, pricing, and who it fits.',
+      'PocketPal AI review: free, open-source (MIT) app running GGUF models locally on iPhone and Android. Is it safe? Public code, unaudited by us. RAM, pricing.',
     twitterDescription:
       'PocketPal AI review 2026: the free, open-source app that runs GGUF models on-device for iPhone and Android. What it supports, what it costs, and who should skip it.',
     audience:
@@ -77,6 +77,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Who Should Use PocketPal AI', anchor: 'who-should-use' },
       { label: 'Who Should Not Use PocketPal AI', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI vs. Alternatives', anchor: 'vs-alternatives' },
+      { label: 'Is PocketPal AI safe?', anchor: 'is-pocketpal-ai-safe' },
       { label: 'Frequently Asked Questions', anchor: 'faq' },
       { label: 'Verdict', anchor: 'verdict' },
       { label: 'Sources', anchor: 'sources' },
@@ -344,6 +345,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'LLM Farm, a formerly popular open-source iOS GGUF chat app, was delisted from the App Store and marked "temporarily unavailable" on its own GitHub repository at review time — it is omitted from active recommendations above for that reason. Layla, another on-device assistant app, reportedly had its free "Layla Lite" tier removed from Google Play; check [layla-network.ai](https://www.layla-network.ai) directly for current availability before assuming it is installable.',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'Is PocketPal AI safe?',
+        content: [
+          '**PocketPal AI is MIT-licensed and its source code is public, so anyone can inspect what the app does.**',
+          'According to the project README, chats and documents leave the device only through features you turn on, such as web search and page reading, a remote server, or a system voice that the phone runs online; model and voice downloads, PalsHub and purchases, device-compatibility rules and the opt-in benchmark leaderboard use the network but do not attach your chats. PromptQuorum has not audited the app or tested these statements; install it only from its App Store or Google Play listing and read the privacy note in the [README](https://github.com/a-ghorbani/pocketpal-ai).',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'Frequently Asked Questions',
@@ -462,7 +471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -472,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AI ist eine kostenlose, unter der MIT-Lizenz quelloffene App für iPhone, iPad und Android, die GGUF-Sprachmodelle direkt auf dem Gerät ausführt — ohne Serverumweg und ohne Konto für den Chat. Entwickelt hat sie Asghar Ghorbani, der die App zunächst als privates Projekt startete, bevor er den Code auf [GitHub](https://github.com/a-ghorbani/pocketpal-ai) veröffentlichte. Diese Rezension beschreibt, was die App heute leistet, welche Modelle sie mitbringt, welche Hardware wirklich nötig ist, wie das Preismodell tatsächlich aussieht (die Basis-App ist kostenlos; ein optionaler Community-Marktplatz namens PalsHub verkauft Premium-Presets, und PocketPal Plus ist ein optionaler Einmalkauf in den Store-Versionen für Hands-free-Sprache und den lokalen API-Server) und für wen sie sich eignet — und für wen nicht.',
     metaDescription:
-      'PocketPal-AI-Rezension: eine kostenlose, MIT-lizenzierte Open-Source-App, die GGUF-Modelle lokal auf iPhone und Android ausführt. Modelle, RAM-Bedarf, Preise und Zielgruppe.',
+      'PocketPal-AI-Rezension: freie MIT-Open-Source-App für lokale GGUF-Modelle auf iPhone/Android. Sicher? Code offen, von uns nicht auditiert. RAM, Preise.',
     twitterDescription:
       'PocketPal-AI-Rezension 2026: die kostenlose Open-Source-App, die GGUF-Modelle auf dem Gerät für iPhone und Android ausführt. Funktionsumfang, Kosten und für wen sich der Umstieg lohnt.',
     audience:
@@ -522,6 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Für wen sich PocketPal AI eignet', anchor: 'who-should-use' },
       { label: 'Für wen sich PocketPal AI nicht eignet', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI im Vergleich zu Alternativen', anchor: 'vs-alternatives' },
+      { label: 'Ist PocketPal AI sicher?', anchor: 'is-pocketpal-ai-safe' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
       { label: 'Fazit', anchor: 'verdict' },
       { label: 'Quellen', anchor: 'sources' },
@@ -789,6 +799,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'LLM Farm, eine früher populäre quelloffene iOS-GGUF-Chat-App, wurde aus dem App Store entfernt und ist im eigenen GitHub-Repository als „vorübergehend nicht verfügbar" markiert — sie ist deshalb oben von den aktiven Empfehlungen ausgenommen. Layla, eine weitere KI-Assistenten-App für das Gerät, soll ihre kostenlose Stufe „Layla Lite" bei Google Play verloren haben; prüfen Sie die aktuelle Verfügbarkeit direkt auf [layla-network.ai](https://www.layla-network.ai), bevor Sie von einer Installierbarkeit ausgehen.',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'Ist PocketPal AI sicher?',
+        content: [
+          '**PocketPal AI steht unter der MIT-Lizenz, und der Quellcode ist öffentlich, sodass jeder prüfen kann, was die App tut.**',
+          'Laut README des Projekts verlassen Chats und Dokumente das Gerät nur über Funktionen, die Sie selbst aktivieren, etwa Websuche und Seitenlesen, einen Remote-Server oder eine Systemstimme, die das Telefon online ausführt; Modell- und Stimmen-Downloads, PalsHub und Käufe, Regeln zur Gerätekompatibilität und die optionale Benchmark-Bestenliste nutzen das Netz, hängen aber keine Chats an. PromptQuorum hat die App nicht auditiert und diese Angaben nicht getestet; installieren Sie sie nur über den Eintrag im App Store oder bei Google Play und lesen Sie den Datenschutzhinweis im [README](https://github.com/a-ghorbani/pocketpal-ai).',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
@@ -907,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -917,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AI est une application gratuite, open source sous licence MIT, pour iPhone, iPad et Android, qui exécute des modèles de langage GGUF directement sur l\'appareil, sans aller-retour serveur ni compte requis pour discuter. Elle a été créée par Asghar Ghorbani, un développeur qui l\'a d\'abord conçue comme projet personnel avant d\'en publier le code sur [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Ce test couvre ce que l\'application fait aujourd\'hui, les modèles qu\'elle embarque, ses besoins matériels réels, son prix réel (l\'application de base est gratuite ; une place de marché communautaire optionnelle, PalsHub, vend des préréglages premium, et PocketPal Plus est un achat unique optionnel dans les versions des boutiques pour la voix mains libres et le serveur API local) et pour qui elle convient — ou non.',
     metaDescription:
-      'Test de PocketPal AI : une application gratuite, open source sous licence MIT, qui exécute des modèles GGUF localement sur iPhone et Android. Modèles, RAM requise, prix et public visé.',
+      'Test de PocketPal AI : app gratuite open source (MIT), modèles GGUF locaux sur iPhone et Android. Sûre ? Code public, non audité par nous. RAM, prix.',
     twitterDescription:
       'PocketPal AI, test 2026 : l\'application gratuite et open source qui exécute des modèles GGUF sur l\'appareil, pour iPhone et Android. Ce qu\'elle propose, son coût, et pour qui elle convient.',
     audience:
@@ -967,6 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Pour qui PocketPal AI convient', anchor: 'who-should-use' },
       { label: 'Pour qui PocketPal AI ne convient pas', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI face aux alternatives', anchor: 'vs-alternatives' },
+      { label: 'PocketPal AI est-il sûr ?', anchor: 'is-pocketpal-ai-safe' },
       { label: 'Questions fréquentes', anchor: 'faq' },
       { label: 'Verdict', anchor: 'verdict' },
       { label: 'Sources', anchor: 'sources' },
@@ -1234,6 +1253,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'LLM Farm, une application de chat GGUF open source pour iOS autrefois populaire, a été retirée de l\'App Store et marquée « temporairement indisponible » sur son propre dépôt GitHub au moment de ce test — elle est donc exclue des recommandations actives ci-dessus. Layla, une autre application d\'assistant sur l\'appareil, aurait vu son palier gratuit « Layla Lite » retiré de Google Play ; vérifiez la disponibilité actuelle directement sur [layla-network.ai](https://www.layla-network.ai) avant de présumer qu\'elle est installable.',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'PocketPal AI est-il sûr ?',
+        content: [
+          '**PocketPal AI est sous licence MIT et son code source est public : chacun peut vérifier ce que fait l\'application.**',
+          'Selon le README du projet, les discussions et documents ne quittent l\'appareil que par les fonctions que vous activez, comme la recherche web et la lecture de pages, un serveur distant ou une voix système que le téléphone exécute en ligne ; les téléchargements de modèles et de voix, PalsHub et les achats, les règles de compatibilité des appareils et le classement de benchmarks optionnel utilisent le réseau mais n\'y joignent pas vos discussions. PromptQuorum n\'a pas audité l\'application ni testé ces déclarations ; installez-la uniquement depuis sa fiche App Store ou Google Play et lisez la note de confidentialité du [README](https://github.com/a-ghorbani/pocketpal-ai).',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'Questions fréquentes',
@@ -1352,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1362,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AI es una aplicación gratuita y de código abierto bajo licencia MIT para iPhone, iPad y Android que ejecuta modelos de lenguaje GGUF directamente en el dispositivo, sin ida y vuelta a un servidor ni cuenta necesaria para chatear. La creó Asghar Ghorbani, un desarrollador que empezó el proyecto como algo personal antes de publicar el código en [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Esta reseña cubre qué hace la app hoy, qué modelos incluye, los requisitos reales de hardware, su precio real (la app base es gratis; un mercado comunitario opcional llamado PalsHub vende ajustes preestablecidos premium, y PocketPal Plus es una compra única opcional en las versiones de las tiendas para la voz manos libres y el servidor API local) y para quién es —y para quién no.',
     metaDescription:
-      'Reseña de PocketPal AI: una app gratuita y de código abierto (MIT) que ejecuta modelos GGUF localmente en iPhone y Android. Modelos, RAM necesaria, precio y a quién le conviene.',
+      'Reseña de PocketPal AI: app gratuita open source (MIT) con modelos GGUF en iPhone y Android. ¿Segura? Código público, sin auditoría nuestra. RAM y precio.',
     twitterDescription:
       'PocketPal AI, reseña 2026: la app gratuita y de código abierto que ejecuta modelos GGUF en el dispositivo, para iPhone y Android. Qué ofrece, cuánto cuesta y para quién es.',
     audience:
@@ -1412,6 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'A quién le conviene PocketPal AI', anchor: 'who-should-use' },
       { label: 'A quién no le conviene PocketPal AI', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI frente a alternativas', anchor: 'vs-alternatives' },
+      { label: '¿Es seguro PocketPal AI?', anchor: 'is-pocketpal-ai-safe' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
       { label: 'Veredicto', anchor: 'verdict' },
       { label: 'Fuentes', anchor: 'sources' },
@@ -1679,6 +1707,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'LLM Farm, una app de chat GGUF de código abierto para iOS antes popular, fue retirada de la App Store y marcada como "temporalmente no disponible" en su propio repositorio de GitHub al momento de esta reseña — por eso se omite de las recomendaciones activas anteriores. Layla, otra app de asistente en el dispositivo, según reportes perdió su nivel gratuito "Layla Lite" en Google Play; comprueba la disponibilidad actual directamente en [layla-network.ai](https://www.layla-network.ai) antes de asumir que es instalable.',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: '¿Es seguro PocketPal AI?',
+        content: [
+          '**PocketPal AI usa la licencia MIT y su código fuente es público, así que cualquiera puede revisar lo que hace la app.**',
+          'Según el README del proyecto, los chats y documentos solo salen del dispositivo mediante funciones que tú activas, como la búsqueda web y la lectura de páginas, un servidor remoto o una voz del sistema que el teléfono ejecuta en línea; las descargas de modelos y voces, PalsHub y las compras, las reglas de compatibilidad de dispositivos y la clasificación de benchmarks opcional usan la red, pero no adjuntan tus chats. PromptQuorum no ha auditado la app ni probado estas afirmaciones; instálala solo desde su ficha de App Store o Google Play y lee la nota de privacidad del [README](https://github.com/a-ghorbani/pocketpal-ai).',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'Preguntas frecuentes',
@@ -1797,7 +1833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -1807,7 +1843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AIは、iPhone・iPad・Android向けの無料・MITライセンスのオープンソースアプリで、GGUF形式の言語モデルを端末上で直接実行します。サーバーとの通信もチャット時のアカウント登録も不要です。開発者はAsghar Ghorbani氏で、個人プロジェクトとして始めた後、コードを[GitHub](https://github.com/a-ghorbani/pocketpal-ai)で公開しました。本レビューでは、現在のアプリの機能、同梱モデル、実際に必要なハードウェア、実際の料金体系（本体は無料。PalsHubというコミュニティマーケットプレイスがプレミアムプリセットを有料販売。ストア版ではハンズフリー音声とローカルAPIサーバー向けに、任意の買い切り型PocketPal Plusもあります）、そして誰に向いていて誰に向いていないかを解説します。',
     metaDescription:
-      'PocketPal AIレビュー：MITライセンスの無料オープンソースアプリで、iPhoneとAndroidでGGUFモデルをローカル実行。モデル、必要RAM、料金、向いている人を解説。',
+      'PocketPal AIレビュー：MIT・無料OSSでGGUFモデルをiPhone/Androidでローカル実行。安全性はコード公開だが当サイトは未監査。RAM・料金も解説。',
     twitterDescription:
       'PocketPal AI 2026レビュー：iPhoneとAndroidでGGUFモデルを端末上で実行する無料オープンソースアプリ。機能、費用、向いている人をまとめました。',
     audience:
@@ -1857,6 +1893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'PocketPal AIが向いている人', anchor: 'who-should-use' },
       { label: 'PocketPal AIが向いていない人', anchor: 'who-should-not-use' },
       { label: 'PocketPal AIと代替アプリの比較', anchor: 'vs-alternatives' },
+      { label: 'PocketPal AIは安全ですか？', anchor: 'is-pocketpal-ai-safe' },
       { label: 'よくある質問', anchor: 'faq' },
       { label: '結論', anchor: 'verdict' },
       { label: '出典', anchor: 'sources' },
@@ -2124,6 +2161,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'かつて人気だったオープンソースのiOS向けGGUFチャットアプリLLM Farmは、本レビュー時点でApp Storeから削除され、自身のGitHubリポジトリでも「一時的に利用不可」と表示されているため、上記の現行の推奨からは除外しています。同じく端末上のAIアシスタントアプリであるLaylaは、無料版の「Layla Lite」がGoogle Playから削除されたとの情報があるため、インストール可能と決めつける前に[layla-network.ai](https://www.layla-network.ai)で最新の提供状況を直接確認してください。',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'PocketPal AIは安全ですか？',
+        content: [
+          '**PocketPal AIはMITライセンスで、ソースコードが公開されているため、誰でもアプリの動作を確認できます。**',
+          'プロジェクトのREADMEによると、チャットやドキュメントが端末の外に出るのは、ウェブ検索やページ読み取り、リモートサーバー、端末がオンラインで実行するシステム音声など、ユーザーがオンにした機能を使う場合に限られます。モデルや音声のダウンロード、PalsHubと購入、端末の互換性ルール、任意のベンチマークリーダーボードはネットワークを使いますが、チャットは添付されません。PromptQuorumはこのアプリの監査も、これらの記述のテストも行っていません。App StoreまたはGoogle Playの公式ページからインストールし、[README](https://github.com/a-ghorbani/pocketpal-ai)のプライバシーに関する注記をご確認ください。',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'よくある質問',
@@ -2243,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2253,7 +2298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'O PocketPal AI é um aplicativo gratuito e de código aberto sob licença MIT para iPhone, iPad e Android que executa modelos de linguagem GGUF diretamente no dispositivo, sem ida e volta a um servidor nem conta necessária para conversar. Foi criado por Asghar Ghorbani, um desenvolvedor que começou o projeto como algo pessoal antes de publicar o código no [GitHub](https://github.com/a-ghorbani/pocketpal-ai). Esta análise aborda o que o app faz hoje, quais modelos ele traz, os requisitos reais de hardware, seu preço real (o app base é gratuito; um marketplace comunitário opcional chamado PalsHub vende predefinições premium, e o PocketPal Plus é uma compra única opcional nas versões das lojas para voz viva-voz e o servidor de API local) e para quem ele serve — e para quem não serve.',
     metaDescription:
-      'Análise do PocketPal AI: um app gratuito e de código aberto (MIT) que executa modelos GGUF localmente no iPhone e Android. Modelos, RAM necessária, preço e para quem é indicado.',
+      'Análise do PocketPal AI: app gratuito open source (MIT) com modelos GGUF no iPhone e Android. Seguro? Código público, não auditado por nós. RAM e preço.',
     twitterDescription:
       'PocketPal AI, análise 2026: o app gratuito e de código aberto que executa modelos GGUF no dispositivo, para iPhone e Android. O que ele oferece, quanto custa e para quem serve.',
     audience:
@@ -2303,6 +2348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Para quem o PocketPal AI é indicado', anchor: 'who-should-use' },
       { label: 'Para quem o PocketPal AI não é indicado', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI comparado a alternativas', anchor: 'vs-alternatives' },
+      { label: 'O PocketPal AI é seguro?', anchor: 'is-pocketpal-ai-safe' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
       { label: 'Veredicto', anchor: 'verdict' },
       { label: 'Fontes', anchor: 'sources' },
@@ -2570,6 +2616,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'O LLM Farm, um app de chat GGUF de código aberto para iOS antes popular, foi removido da App Store e marcado como "temporariamente indisponível" no próprio repositório do GitHub no momento desta análise — por isso está fora das recomendações ativas acima. O Layla, outro app de assistente no dispositivo, teria perdido o nível gratuito "Layla Lite" no Google Play, segundo relatos; confira a disponibilidade atual diretamente em [layla-network.ai](https://www.layla-network.ai) antes de presumir que ele pode ser instalado.',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'O PocketPal AI é seguro?',
+        content: [
+          '**O PocketPal AI usa a licença MIT e seu código-fonte é público, então qualquer pessoa pode verificar o que o app faz.**',
+          'Segundo o README do projeto, chats e documentos só saem do dispositivo por recursos que você ativa, como busca na web e leitura de páginas, um servidor remoto ou uma voz do sistema que o celular executa online; downloads de modelos e vozes, PalsHub e compras, regras de compatibilidade de dispositivos e o ranking de benchmarks opcional usam a rede, mas não anexam seus chats. A PromptQuorum não auditou o app nem testou essas afirmações; instale-o apenas pela página da App Store ou do Google Play e leia a nota de privacidade no [README](https://github.com/a-ghorbani/pocketpal-ai).',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'Perguntas frequentes',
@@ -2688,7 +2742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -2698,7 +2752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AI تطبيق مجاني ومفتوح المصدر بترخيص MIT لأجهزة iPhone وiPad وAndroid، يشغّل نماذج لغوية بصيغة GGUF مباشرة على الجهاز، دون أي اتصال بخادم أو حساب مطلوب للمحادثة. طوّره Asghar Ghorbani، وهو مطوّر بدأ المشروع كمشروع شخصي قبل أن ينشر الكود على [GitHub](https://github.com/a-ghorbani/pocketpal-ai). تتناول هذه المراجعة ما يقدّمه التطبيق اليوم، والنماذج المرفقة معه، ومتطلبات الأجهزة الفعلية، وسعره الحقيقي (التطبيق الأساسي مجاني؛ ويبيع سوق مجتمعي اختياري باسم PalsHub إعدادات مسبقة مدفوعة، كما أن PocketPal Plus شراء لمرة واحدة اختياري في إصدارات المتاجر للمحادثة الصوتية دون استخدام اليدين ولخادم API المحلي)، ولمن يناسب — ولمن لا يناسب.',
     metaDescription:
-      'مراجعة PocketPal AI: تطبيق مجاني ومفتوح المصدر (MIT) يشغّل نماذج GGUF محليًا على iPhone وAndroid. النماذج، ذاكرة الوصول العشوائي المطلوبة، السعر، والفئة المناسبة.',
+      'مراجعة PocketPal AI: تطبيق مجاني مفتوح المصدر (MIT) يشغّل نماذج GGUF محليًا على iPhone وAndroid. هل هو آمن؟ الشيفرة عامة ولم ندققها. الذاكرة والسعر.',
     twitterDescription:
       'مراجعة PocketPal AI لعام 2026: التطبيق المجاني ومفتوح المصدر الذي يشغّل نماذج GGUF على الجهاز، لأجهزة iPhone وAndroid. ما يقدّمه، تكلفته، ولمن يناسب.',
     audience:
@@ -2748,6 +2802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'لمن يناسب PocketPal AI', anchor: 'who-should-use' },
       { label: 'لمن لا يناسب PocketPal AI', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI مقابل البدائل', anchor: 'vs-alternatives' },
+      { label: 'هل PocketPal AI آمن؟', anchor: 'is-pocketpal-ai-safe' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
       { label: 'الحكم النهائي', anchor: 'verdict' },
       { label: 'المصادر', anchor: 'sources' },
@@ -3015,6 +3070,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: 'أُزيل LLM Farm، وهو تطبيق محادثة GGUF مفتوح المصدر لنظام iOS كان شائعًا سابقًا، من App Store وصُنّف بأنه "غير متاح مؤقتًا" على مستودعه على GitHub وقت إعداد هذه المراجعة — لذا استُبعد من التوصيات النشطة أعلاه. أما Layla، وهو تطبيق مساعد آخر على الجهاز، فقد أُفيد بأن مستواه المجاني "Layla Lite" أُزيل من Google Play؛ تحقّق من التوفر الحالي مباشرة عبر [layla-network.ai](https://www.layla-network.ai) قبل افتراض أنه قابل للتثبيت.',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'هل PocketPal AI آمن؟',
+        content: [
+          '**يعمل PocketPal AI بترخيص MIT وشيفرته المصدرية متاحة للعموم، لذا يمكن لأي شخص فحص ما يفعله التطبيق.**',
+          'وبحسب README المشروع، لا تغادر المحادثات والمستندات الجهاز إلا عبر ميزات تفعّلها بنفسك، مثل البحث في الويب وقراءة الصفحات أو خادم بعيد أو صوت نظام يشغّله الهاتف عبر الإنترنت؛ أما تنزيل النماذج والأصوات وPalsHub والمشتريات وقواعد توافق الأجهزة ولوحة المتصدرين الاختيارية للاختبارات فتستخدم الشبكة دون إرفاق محادثاتك. لم تُجرِ PromptQuorum تدقيقًا للتطبيق ولم تختبر هذه الإفادات؛ ثبّته من صفحته في App Store أو Google Play فقط، واقرأ ملاحظة الخصوصية في [README](https://github.com/a-ghorbani/pocketpal-ai).',
+        ],
+      },
       faq: {
         id: 'faq',
         title: 'الأسئلة الشائعة',
@@ -3133,7 +3196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3143,7 +3206,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AI 是一款面向 iPhone、iPad 和 Android 的免费、MIT 许可证开源应用，可直接在设备上运行 GGUF 格式的语言模型，聊天时无需服务器往返，也无需账号。开发者 Asghar Ghorbani 最初将其作为个人项目启动，随后将代码发布在 [GitHub](https://github.com/a-ghorbani/pocketpal-ai) 上开源。本测评介绍该应用目前的功能、内置的模型、真实的硬件需求、真实的价格（基础应用免费；一个名为 PalsHub 的可选社区市场出售高级预设；商店版本中还有可选的一次性购买项 PocketPal Plus，用于免提语音和本地 API 服务器），以及它适合谁——不适合谁。',
     metaDescription:
-      'PocketPal AI 测评：一款免费的 MIT 开源应用，可在 iPhone 和 Android 上本地运行 GGUF 模型。模型、所需内存、价格及适用人群一览。',
+      'PocketPal AI 测评：免费 MIT 开源应用，在 iPhone 和 Android 上本地运行 GGUF 模型。安全吗？代码公开，但我们未做审计。含内存、价格。',
     twitterDescription:
       'PocketPal AI 2026测评：在设备上本地运行 GGUF 模型的免费开源应用，支持 iPhone 和 Android。功能、费用与适用人群。',
     audience:
@@ -3193,6 +3256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'PocketPal AI 适合谁', anchor: 'who-should-use' },
       { label: 'PocketPal AI 不适合谁', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI 与其他替代方案对比', anchor: 'vs-alternatives' },
+      { label: 'PocketPal AI 安全吗？', anchor: 'is-pocketpal-ai-safe' },
       { label: '常见问题', anchor: 'faq' },
       { label: '结论', anchor: 'verdict' },
       { label: '资料来源', anchor: 'sources' },
@@ -3460,6 +3524,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         note: '曾经颇受欢迎的开源 iOS GGUF 聊天应用 LLM Farm，截至本测评时已从 App Store 下架，并在其自身的 GitHub 仓库中被标记为“暂时不可用”——因此上文的现行推荐中未包含该应用。另一款设备端 AI 助手应用 Layla，据报道其免费版“Layla Lite”已从 Google Play 下架；在假设其可安装之前，请直接前往 [layla-network.ai](https://www.layla-network.ai) 确认当前的可用情况。',
       },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'PocketPal AI 安全吗？',
+        content: [
+          '**PocketPal AI 采用 MIT 许可证，源代码公开，任何人都可以检查应用的行为。**',
+          '根据项目 README，聊天和文档只会通过你主动开启的功能离开设备，例如网页搜索和页面读取、远程服务器，或手机在线运行的系统语音；模型和语音下载、PalsHub 与购买、设备兼容性规则以及可选的基准测试排行榜会使用网络，但不会附带你的聊天内容。PromptQuorum 未对该应用进行审计，也未测试这些说法；请仅通过 App Store 或 Google Play 的官方页面安装，并阅读 [README](https://github.com/a-ghorbani/pocketpal-ai) 中的隐私说明。',
+        ],
+      },
       faq: {
         id: 'faq',
         title: '常见问题',
@@ -3579,7 +3651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-05',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-24',
     next_refresh_due: '2027-06-12',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
@@ -3589,7 +3661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'PocketPal AI는 iPhone, iPad, Android용 무료 MIT 라이선스 오픈소스 앱으로, GGUF 언어 모델을 서버 왕복이나 채팅용 계정 없이 기기에서 직접 실행합니다. 개발자는 Asghar Ghorbani이며, 개인 프로젝트로 시작한 뒤 [GitHub](https://github.com/a-ghorbani/pocketpal-ai)에 코드를 공개했습니다. 이 리뷰에서는 현재 앱이 제공하는 기능, 기본 탑재 모델, 실제 하드웨어 요구사항, 실제 가격 정책(기본 앱은 무료이며, PalsHub라는 선택적 커뮤니티 마켓플레이스가 프리미엄 프리셋을 판매하며, 스토어 버전에는 핸즈프리 음성과 로컬 API 서버를 위한 선택적 일회성 구매 PocketPal Plus도 있습니다), 그리고 누구에게 적합하고 누구에게는 적합하지 않은지를 다룹니다.',
     metaDescription:
-      'PocketPal AI 리뷰: iPhone과 Android에서 GGUF 모델을 로컬로 실행하는 무료 MIT 오픈소스 앱. 지원 모델, 필요 RAM, 가격, 적합한 사용자를 정리했습니다.',
+      'PocketPal AI 리뷰: iPhone·Android에서 GGUF 모델을 로컬 실행하는 무료 MIT 오픈소스 앱. 안전성은 코드 공개, 자체 감사는 없음. RAM·가격 정리.',
     twitterDescription:
       'PocketPal AI 2026 리뷰: iPhone과 Android에서 기기 내 GGUF 모델을 실행하는 무료 오픈소스 앱. 제공 기능, 비용, 적합한 사용자를 정리했습니다.',
     audience:
@@ -3639,6 +3711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'PocketPal AI에 적합한 사용자', anchor: 'who-should-use' },
       { label: 'PocketPal AI에 적합하지 않은 사용자', anchor: 'who-should-not-use' },
       { label: 'PocketPal AI와 대안 비교', anchor: 'vs-alternatives' },
+      { label: 'PocketPal AI는 안전한가요?', anchor: 'is-pocketpal-ai-safe' },
       { label: '자주 묻는 질문', anchor: 'faq' },
       { label: '결론', anchor: 'verdict' },
       { label: '출처', anchor: 'sources' },
@@ -3905,6 +3978,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         note: '한때 인기 있던 오픈소스 iOS GGUF 채팅 앱인 LLM Farm은 이 리뷰 시점 기준 App Store에서 삭제되었으며 자체 GitHub 저장소에서도 "일시적으로 사용 불가"로 표시되어 있어, 위의 현재 추천 목록에서 제외했습니다. 또 다른 기기 내 AI 어시스턴트 앱인 Layla는 무료 등급인 "Layla Lite"가 Google Play에서 삭제되었다는 보도가 있으므로, 설치 가능하다고 가정하기 전에 [layla-network.ai](https://www.layla-network.ai)에서 최신 이용 가능 여부를 직접 확인하세요.',
+      },
+      safety: {
+        id: 'is-pocketpal-ai-safe',
+        title: 'PocketPal AI는 안전한가요?',
+        content: [
+          '**PocketPal AI는 MIT 라이선스이며 소스 코드가 공개되어 있어 누구나 앱의 동작을 확인할 수 있습니다.**',
+          '프로젝트 README에 따르면 채팅과 문서는 웹 검색과 페이지 읽기, 원격 서버, 휴대폰이 온라인으로 실행하는 시스템 음성처럼 사용자가 직접 켠 기능을 통해서만 기기를 벗어납니다. 모델과 음성 다운로드, PalsHub와 구매, 기기 호환성 규칙, 선택적 벤치마크 리더보드는 네트워크를 사용하지만 채팅을 첨부하지 않습니다. PromptQuorum은 이 앱을 감사하지 않았고 이러한 설명을 테스트하지도 않았습니다. App Store 또는 Google Play의 공식 페이지에서 설치하시고 [README](https://github.com/a-ghorbani/pocketpal-ai)의 개인정보 관련 안내를 읽어 보시기 바랍니다.',
+        ],
       },
       faq: {
         id: 'faq',
