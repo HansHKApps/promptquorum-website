@@ -19,6 +19,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "guaardvark-review",
+        "title": "Guaardvark Review: Self-Hosted AI Studio for Chat, Agents and Local Media Generation",
+        "url": "/power-local-llm/guaardvark-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "note67-review",
+        "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
+        "url": "/power-local-llm/note67-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "thunderai-review",
         "title": "ThunderAI Review: A Thunderbird Add-on for AI Email Help with Cloud or Local Models",
         "url": "/power-local-llm/thunderai-review",
@@ -56,33 +80,9 @@
         "url": "/local-llms/best-cpu-only-llm",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-business-writing",
-        "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
-        "url": "/local-llms/best-local-llms-business-writing",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-reasoning-model-deepseek-r1",
-        "title": "Best Local Reasoning Model 2026: DeepSeek-R1 Ranked by VRAM Fit",
-        "url": "/local-llms/best-local-reasoning-model-deepseek-r1",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 514,
+    "totalCount": 518,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 242,
+    "totalCount": 243,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 145,
+    "totalCount": 146,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 247,
+    "totalCount": 248,
     "capped": true
   },
   "Atomic Chat": {
@@ -5077,6 +5077,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kruvo-review",
         "title": "Kruvo Review: A Desktop AI Coworker That Asks Before It Acts",
         "url": "/power-local-llm/kruvo-review",
@@ -5124,7 +5132,37 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
+    "capped": false
+  },
+  "Frona": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "GPT Engineer": {
@@ -5243,6 +5281,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "paperclip-review",
         "title": "Paperclip Review: Open-Source Control Plane for AI Agent Teams",
         "url": "/power-local-llm/paperclip-review",
@@ -5304,17 +5350,9 @@
         "url": "/power-local-llm/omlx-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nativ-review",
-        "title": "Nativ Review: Free Open-Source Local AI App for Mac with MLX",
-        "url": "/power-local-llm/nativ-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 28,
     "capped": true
   },
   "OpenHuman": {
@@ -5355,6 +5393,14 @@
         "title": "Hermes Agent Review: Self-Hosted AI Agent",
         "url": "/power-local-llm/hermes-agent-review",
         "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -5420,17 +5466,9 @@
         "url": "/power-local-llm/skales-review",
         "dateModified": "2026-12-19",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tolaria-review",
-        "title": "Tolaria Review: Open-Source Markdown Notes with Git and AI Agents",
-        "url": "/power-local-llm/tolaria-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Msty Go": {
@@ -5487,6 +5525,14 @@
         "title": "Whisper.cpp Review: Local Speech-to-Text in Pure C/C++",
         "url": "/power-local-llm/whisper-cpp-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -5552,17 +5598,9 @@
         "url": "/power-local-llm/build-local-voice-assistant-2026",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "faster-whisper-review",
-        "title": "faster-whisper Review: CTranslate2-Accelerated Local Speech-to-Text",
-        "url": "/power-local-llm/faster-whisper-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 45,
+    "totalCount": 46,
     "capped": true
   },
   "faster-whisper": {
@@ -5695,6 +5733,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "guaardvark-review",
+        "title": "Guaardvark Review: Self-Hosted AI Studio for Chat, Agents and Local Media Generation",
+        "url": "/power-local-llm/guaardvark-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kuku-review",
+        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
+        "url": "/power-local-llm/kuku-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "localtext2voice-review",
         "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
         "url": "/power-local-llm/localtext2voice-review",
@@ -5703,38 +5757,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "note67-review",
+        "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
+        "url": "/power-local-llm/note67-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "tero-subtitler-review",
-        "title": "Tero Subtitler Review: Free Subtitle Editor with Whisper",
-        "url": "/power-local-llm/tero-subtitler-review",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
         "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "yap-dictation-review",
-        "title": "Yap Review: Free Open-Source Mac Dictation App",
-        "url": "/power-local-llm/yap-dictation-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "apple-silicon-whisper-metal-benchmark",
-        "title": "Whisper on Apple Silicon 2026: Metal Benchmarks, Core ML Setup, M1–M5 Speed Guide",
-        "url": "/local-llms/apple-silicon-whisper-metal-benchmark",
-        "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 284,
+    "totalCount": 290,
     "capped": true
   },
   "Piper TTS": {
@@ -7602,7 +7640,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 32,
+    "totalCount": 33,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -13227,6 +13265,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "morphic-review",
         "title": "Morphic Review: Open-Source AI Answer Engine You Can Self-Host with Ollama and SearXNG",
         "url": "/power-local-llm/morphic-review",
@@ -13288,17 +13334,9 @@
         "url": "/power-local-llm/askimo-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-knowledge-retrieval-compared",
-        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
-        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Linkwarden": {
@@ -14649,6 +14687,28 @@
     "totalCount": 11,
     "capped": true
   },
+  "Kuku": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kuku-review",
+        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
+        "url": "/power-local-llm/kuku-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Reactive Resume": {
     "articles": [
       {
@@ -15693,6 +15753,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "frona-review",
+        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
+        "url": "/power-local-llm/frona-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kuku-review",
+        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
+        "url": "/power-local-llm/kuku-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
@@ -15714,25 +15790,9 @@
         "url": "/power-local-llm/thunderai-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-frontends",
-        "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
-        "url": "/local-llms/best-local-llm-frontends",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "chatbox-review",
-        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
-        "url": "/local-llms/chatbox-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 361,
+    "totalCount": 363,
     "capped": true
   },
   "Qdrant": {
@@ -17203,6 +17263,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pictaria-server-review",
+        "title": "Pictaria Server Review: Self-Hosted Photo Tools for Immich with Optional Local AI",
+        "url": "/power-local-llm/pictaria-server-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -17250,7 +17318,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "EverShelf": {
@@ -18573,6 +18641,36 @@
     "totalCount": 3,
     "capped": false
   },
+  "Guaardvark": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "guaardvark-review",
+        "title": "Guaardvark Review: Self-Hosted AI Studio for Chat, Agents and Local Media Generation",
+        "url": "/power-local-llm/guaardvark-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
   "Upscayl": {
     "articles": [
       {
@@ -18891,6 +18989,20 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "open-wispr": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-wispr-review",
+        "title": "open-wispr Review: Free Push-to-Talk Dictation for Mac",
+        "url": "/power-local-llm/open-wispr-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "LocalText2Voice": {
@@ -20319,6 +20431,28 @@
     "totalCount": 3,
     "capped": false
   },
+  "Pictaria Server": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pictaria-server-review",
+        "title": "Pictaria Server Review: Self-Hosted Photo Tools for Immich with Optional Local AI",
+        "url": "/power-local-llm/pictaria-server-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Frigate": {
     "articles": [
       {
@@ -21680,6 +21814,42 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OpenScribe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openscribe-review",
+        "title": "OpenScribe Review: Open-Source AI Medical Scribe",
+        "url": "/power-local-llm/openscribe-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Note67": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "note67-review",
+        "title": "Note67 Review: Open-Source Meeting Notes with Whisper and Ollama",
+        "url": "/power-local-llm/note67-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,
