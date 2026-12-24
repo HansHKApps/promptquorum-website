@@ -192,7 +192,9 @@ import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
+import { app as app_guaardvark } from './apps/guaardvark'
 import { app as app_upscayl } from './apps/upscayl'
+import { app as app_alh_pro } from './apps/alh-pro'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_docsgpt } from './apps/docsgpt'
@@ -200,6 +202,7 @@ import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_superwhisper } from './apps/superwhisper'
 import { app as app_yap_dictation } from './apps/yap-dictation'
+import { app as app_bloks } from './apps/bloks'
 import { app as app_vibe_transcribe } from './apps/vibe-transcribe'
 import { app as app_open_wispr } from './apps/open-wispr'
 import { app as app_localtext2voice } from './apps/localtext2voice'
@@ -216,6 +219,7 @@ import { app as app_miosub } from './apps/miosub'
 import { app as app_smartsub } from './apps/smartsub'
 import { app as app_note_companion } from './apps/note-companion'
 import { app as app_appflowy } from './apps/appflowy'
+import { app as app_writeopia } from './apps/writeopia'
 import { app as app_everywhere } from './apps/everywhere'
 import { app as app_notegen } from './apps/notegen'
 import { app as app_airunner } from './apps/airunner'
@@ -551,6 +555,8 @@ import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
 import { app as app_aloe_scribe } from './apps/aloe-scribe'
+import { app as app_openscribe } from './apps/openscribe'
+import { app as app_note67 } from './apps/note67'
 import { app as app_synfu } from './apps/synfu'
 import { app as app_voicely } from './apps/voicely'
 import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
@@ -1038,7 +1044,9 @@ export const localAiApps: ToolRecord[] = [
   app_keeploop,
   app_thunderai,
   app_stability_matrix,
+  app_guaardvark,
   app_upscayl,
+  app_alh_pro,
   app_phosphene,
   app_llm_radar,
   app_docsgpt,
@@ -1046,6 +1054,7 @@ export const localAiApps: ToolRecord[] = [
   app_voiceink,
   app_superwhisper,
   app_yap_dictation,
+  app_bloks,
   app_vibe_transcribe,
   app_open_wispr,
   app_localtext2voice,
@@ -1062,6 +1071,7 @@ export const localAiApps: ToolRecord[] = [
   app_smartsub,
   app_note_companion,
   app_appflowy,
+  app_writeopia,
   app_everywhere,
   app_notegen,
   app_airunner,
@@ -1149,6 +1159,8 @@ export const localAiApps: ToolRecord[] = [
   app_videolingo,
   app_witsy,
   app_aloe_scribe,
+  app_openscribe,
+  app_note67,
   app_synfu,
   app_voicely,
   app_vow_ask_your_files,

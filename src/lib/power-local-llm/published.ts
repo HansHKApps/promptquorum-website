@@ -874,6 +874,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'videolingo-review',
   'witsy-review',
   'aloe-scribe-review',
+  'openscribe-review',
+  'note67-review',
   'synfu-review',
   'voicely-review',
   'vow-ask-your-files-review',
@@ -920,8 +922,12 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'keeploop-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',
+  // Guaardvark review (Images & Video, free MIT self-hosted AI studio with local chat and RAG, agents and video, image, music and voice generation) — 2026-12-24
+  'guaardvark-review',
   // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
   'upscayl-review',
+  // ALH Pro review (Overview & Reference, free GPL-3.0 local AI video/image upscaler and frame interpolator for Windows and Android) — 2026-12-24
+  'alh-pro-review',
   // ThunderAI review (Productivity & Knowledge Tools, free GPL-3.0 Thunderbird add-on for email replies, summaries, translation and tagging with ChatGPT, Gemini, Claude, Ollama or an OpenAI-compatible server; hybrid) — 2026-12-24
   'thunderai-review',
   'phosphene-review',
@@ -933,6 +939,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'superwhisper-review',
   // Yap review (Overview & Reference, free MIT Mac dictation app, Apple on-device Speech framework) — 2026-12-24
   'yap-dictation-review',
+  // Bloks review (Overview & Reference, free FSL-1.1-MIT desktop app that runs a team of AI agents on the user's computer) — 2026-12-24
+  'bloks-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
   // open-wispr review (Overview & Reference, free MIT push-to-talk dictation for Mac on Apple Silicon, whisper.cpp) — 2026-12-24
@@ -956,6 +964,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'smartsub-review',
   'note-companion-review',
   'appflowy-review',
+  'writeopia-review',
   'everywhere-review',
   'notegen-review',
   'airunner-review',
