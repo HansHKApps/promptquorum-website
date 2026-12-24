@@ -1939,6 +1939,16 @@
     "urlSlug": "acdsee-photo-studio-ultimate-review",
     "url": "/power-local-llm/acdsee-photo-studio-ultimate-review"
   },
+  "photomator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "photomator-review",
+    "url": "/power-local-llm/photomator-review"
+  },
+  "luminar-neo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "luminar-neo-review",
+    "url": "/power-local-llm/luminar-neo-review"
+  },
   "aftershoot": {
     "cluster": "power-local-llm",
     "urlSlug": "aftershoot-review",
@@ -2159,6 +2169,11 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "davinci-resolve-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "davinci-resolve-studio-review",
+    "url": "/power-local-llm/davinci-resolve-studio-review"
+  },
   "raycast": {
     "cluster": "power-local-llm",
     "urlSlug": "raycast-review",
@@ -2184,10 +2199,20 @@
     "urlSlug": "guaardvark-review",
     "url": "/power-local-llm/guaardvark-review"
   },
+  "topaz-photo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-photo-review",
+    "url": "/power-local-llm/topaz-photo-review"
+  },
   "upscayl": {
     "cluster": "power-local-llm",
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
+  },
+  "topaz-gigapixel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-gigapixel-review",
+    "url": "/power-local-llm/topaz-gigapixel-review"
   },
   "unbagrnd": {
     "cluster": "power-local-llm",

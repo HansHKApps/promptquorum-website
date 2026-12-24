@@ -7965,6 +7965,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -7980,7 +7988,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "AnimateDiff": {
@@ -15836,7 +15844,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 366,
+    "totalCount": 367,
     "capped": true
   },
   "Qdrant": {
@@ -17483,6 +17491,42 @@
     "totalCount": 2,
     "capped": false
   },
+  "Photomator": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "photomator-review",
+        "title": "Photomator Review: Photo Editor With ML Tools for Mac, iPhone and iPad",
+        "url": "/power-local-llm/photomator-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Luminar Neo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "luminar-neo-review",
+        "title": "Luminar Neo Review: AI Photo Editor and What Needs the Internet, per Skylum",
+        "url": "/power-local-llm/luminar-neo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Aftershoot": {
     "articles": [
       {
@@ -18677,6 +18721,20 @@
     "totalCount": 3,
     "capped": false
   },
+  "DaVinci Resolve Studio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "davinci-resolve-studio-review",
+        "title": "DaVinci Resolve Studio Review: The AI Tools of Blackmagic Design's Paid Video Editor",
+        "url": "/power-local-llm/davinci-resolve-studio-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Raycast": {
     "articles": [
       {
@@ -18819,6 +18877,28 @@
     "totalCount": 3,
     "capped": false
   },
+  "Topaz Photo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-photo-review",
+        "title": "Topaz Photo Review: AI Photo Enhancer for Mac and Windows",
+        "url": "/power-local-llm/topaz-photo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-video-review",
+        "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
+        "url": "/power-local-llm/topaz-video-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Upscayl": {
     "articles": [
       {
@@ -18842,6 +18922,44 @@
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
+  "Topaz Gigapixel": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-photo-review",
+        "title": "Topaz Photo Review: AI Photo Enhancer for Mac and Windows",
+        "url": "/power-local-llm/topaz-photo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-video-review",
+        "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
+        "url": "/power-local-llm/topaz-video-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
@@ -18872,9 +18990,17 @@
         "url": "/power-local-llm/alh-pro-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-gigapixel-review",
+        "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
+        "url": "/power-local-llm/topaz-gigapixel-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Phosphene": {
@@ -20344,9 +20470,17 @@
         "url": "/power-local-llm/topaz-video-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "topaz-photo-review",
+        "title": "Topaz Photo Review: AI Photo Enhancer for Mac and Windows",
+        "url": "/power-local-llm/topaz-photo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "5ire": {

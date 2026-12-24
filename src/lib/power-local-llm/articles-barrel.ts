@@ -81,12 +81,15 @@ import { article as a_vanta_client_review } from './articles/vanta-client-review
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
 import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
+import { article as a_davinci_resolve_studio_review } from './articles/davinci-resolve-studio-review'
 import { article as a_raycast_review } from './articles/raycast-review'
 import { article as a_utsuwa_review } from './articles/utsuwa-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
 import { article as a_guaardvark_review } from './articles/guaardvark-review'
+import { article as a_topaz_photo_review } from './articles/topaz-photo-review'
 import { article as a_upscayl_review } from './articles/upscayl-review'
+import { article as a_topaz_gigapixel_review } from './articles/topaz-gigapixel-review'
 import { article as a_unbagrnd_review } from './articles/unbagrnd-review'
 import { article as a_alh_pro_review } from './articles/alh-pro-review'
 import { article as a_phosphene_review } from './articles/phosphene-review'
@@ -216,6 +219,8 @@ import { article as a_facet_review } from './articles/facet-review'
 import { article as a_excire_foto_review } from './articles/excire-foto-review'
 import { article as a_mylio_photos_review } from './articles/mylio-photos-review'
 import { article as a_acdsee_photo_studio_ultimate_review } from './articles/acdsee-photo-studio-ultimate-review'
+import { article as a_photomator_review } from './articles/photomator-review'
+import { article as a_luminar_neo_review } from './articles/luminar-neo-review'
 import { article as a_aftershoot_review } from './articles/aftershoot-review'
 import { article as a_on1_photo_raw_review } from './articles/on1-photo-raw-review'
 import { article as a_tonfotos_review } from './articles/tonfotos-review'
@@ -1072,12 +1077,15 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'diffusionbear-review':                          a_diffusionbear_review,
   'amuse-review':                                  a_amuse_review,
   'keeploop-review':                               a_keeploop_review,
+  'davinci-resolve-studio-review':                 a_davinci_resolve_studio_review,
   'raycast-review':                                a_raycast_review,
   'utsuwa-review':                                 a_utsuwa_review,
   'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
   'guaardvark-review':                             a_guaardvark_review,
+  'topaz-photo-review':                            a_topaz_photo_review,
   'upscayl-review':                                a_upscayl_review,
+  'topaz-gigapixel-review':                        a_topaz_gigapixel_review,
   'unbagrnd-review':                               a_unbagrnd_review,
   'alh-pro-review':                                a_alh_pro_review,
   'phosphene-review':                              a_phosphene_review,
@@ -1207,6 +1215,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'excire-foto-review':                            a_excire_foto_review,
   'mylio-photos-review':                           a_mylio_photos_review,
   'acdsee-photo-studio-ultimate-review':           a_acdsee_photo_studio_ultimate_review,
+  'photomator-review':                             a_photomator_review,
+  'luminar-neo-review':                            a_luminar_neo_review,
   'aftershoot-review':                             a_aftershoot_review,
   'on1-photo-raw-review':                          a_on1_photo_raw_review,
   'tonfotos-review':                               a_tonfotos_review,
