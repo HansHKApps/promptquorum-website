@@ -925,6 +925,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voiceink-review',
   // Superwhisper review (Overview & Reference, dictation for Mac/Windows/Linux/iOS/Android, local + cloud models) — 2026-12-23
   'superwhisper-review',
+  // Yap review (Overview & Reference, free MIT Mac dictation app, Apple on-device Speech framework) — 2026-12-24
+  'yap-dictation-review',
   // Vibe review (Overview & Reference, free MIT transcription app for audio and video on Windows/macOS/Linux, local speech models) — 2026-12-23
   'vibe-transcribe-review',
   // FUTO Voice Input review (Overview & Reference, Android speech-to-text app, on-device per the maker, FUTO Source First License) — 2026-12-24
