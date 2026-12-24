@@ -419,6 +419,11 @@
     "urlSlug": "agent-zero-review",
     "url": "/power-local-llm/agent-zero-review"
   },
+  "frona": {
+    "cluster": "power-local-llm",
+    "urlSlug": "frona-review",
+    "url": "/power-local-llm/frona-review"
+  },
   "gpt-engineer": {
     "cluster": "power-local-llm",
     "urlSlug": "gpt-engineer-review",
