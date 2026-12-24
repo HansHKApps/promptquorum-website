@@ -22,13 +22,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Balcony solar buyers in Portugal and Brazil researching legal status',
     primaryTerm: 'balcony solar Portugal Brazil',
     targetKeywords: ['plug in solar portugal', 'balcony solar legal portugal', 'balcony solar brazil legal', 'energia solar de varanda legal portugal'],
-    leadAnswerBlock: '**According to EY and Pérez-Llorca (read on 23 December 2026), Portugal exempts self-consumption units up to 800 W with no grid injection from prior control since 28 August 2026. PromptQuorum found no Brazilian text naming plug-in kits; bill PL 5376/2026 would add a category.**',
+    leadAnswerBlock: '**According to EY and Pérez-Llorca (read on 23 December 2026), Portugal exempts self-consumption units up to 800 W with no grid injection from prior control since 27/28 August 2026 (sources differ). PromptQuorum found no Brazilian text naming plug-in kits; bill PL 5376/2026 would add a category.**',
     quickAnswerTop: {
       en: {
         question: 'Is balcony solar legal in Portugal and Brazil?',
-        answer: 'Portugal: according to EY (30 June 2026) and Pérez-Llorca, read on 23 December 2026, self-consumption units up to 800 W of installed capacity that inject no surplus into the public grid are exempt from prior control from 28 August 2026, and DECO PROteste applies this to balcony kits. Brazil: PromptQuorum found no text that bans plug-in kits or creates a simplified category for them; MIT Technology Review Brasil (15 May 2026) says none has emerged, and bill PL 5376/2026 (filed 15 September 2026, not voted) would create one.',
+        answer: 'Portugal: according to EY (30 June 2026) and Pérez-Llorca, read on 23 December 2026, self-consumption units up to 800 W of installed capacity that inject no surplus into the public grid are exempt from prior control from 27/28 August 2026 (sources differ), and DECO PROteste applies this to balcony kits. Brazil: PromptQuorum found no text that bans plug-in kits or creates a simplified category for them; MIT Technology Review Brasil (15 May 2026) says none has emerged, and bill PL 5376/2026 (filed 15 September 2026, not voted) would create one.',
         bullets: [
-          'Portugal: units up to 800 W installed capacity with no grid injection are exempt from prior control from 28 August 2026 (700 W before), per EY and Pérez-Llorca on Decreto-Lei n.º 130/2026',
+          'Portugal: units up to 800 W installed capacity with no grid injection are exempt from prior control from 27/28 August 2026 (sources differ; 700 W before), per EY and Pérez-Llorca on Decreto-Lei n.º 130/2026',
           'Portugal: above 800 W and up to 30 kW, prior notification (comunicação prévia) applies, per Doutor Finanças (17 August 2026)',
           'Portugal: DECO PROteste (17 August 2026) says a kit under the exemption must use all its output in the home',
           'Brazil: Lei 14.300/2022 defines micro-generation as up to 75 kW AC and names no plug-in category; ANEEL\'s page (read 23 December 2026) names none either',
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Portugal: according to EY (30 June 2026) and Pérez-Llorca, Decreto-Lei n.º 130/2026 exempts self-consumption units up to 800 W of installed capacity from prior control if they inject no surplus into the grid; the limit was 700 W before 28 August 2026.',
+          'Portugal: according to EY (30 June 2026) and Pérez-Llorca, Decreto-Lei n.º 130/2026 exempts self-consumption units up to 800 W of installed capacity from prior control if they inject no surplus into the grid; the limit was 700 W before 27/28 August 2026 (sources differ).',
           'Portugal: above 800 W and up to 30 kW, Doutor Finanças (17 August 2026) reports prior notification (comunicação prévia); DECO PROteste (17 August 2026) says larger systems need qualified installers and a report to DGEG.',
           'Portugal: the sources read say "installed capacity" and do not say whether it is counted at the panels or at the inverter, so a kit with panels above its inverter rating needs a question to DGEG or E-REDES.',
           'Brazil: the consolidated text of Lei 14.300/2022, read on 23 December 2026, defines micro-generation as up to 75 kW AC and contains no plug-in category and no small-system tier.',
@@ -79,7 +79,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**According to DECO PROteste (17 August 2026), installing a kit can need condominium approval if the balcony is part of the common parts, and a rented home may need the landlord\'s consent.** MLGTS (23 June 2026) and Doutor Finanças (17 August 2026) report that since 1 July 2026 a UPAC in a building with at least two units needs only a simple majority of the owners. DECO also names possible heritage or municipal restrictions, for example in historic centres.',
           'Surplus: according to Doutor Finanças, surplus from a UPAC can be sold under a contract with an authorised buyer or injected without payment. The no-prior-control tier requires that no surplus is injected, so the sources read describe no feed-in payment for a kit under that exemption.',
-          'Madeira: DLR n.º 9/2026/M (11 May 2026) sets a regional regime. Its article 5 says a UPAC of 700 W or less is not subject to prior control and one above 700 W up to 30 kW needs prior notification. PromptQuorum read no rules for the Azores.',
+          'Madeira: DLR n.º 9/2026/M (11 May 2026) sets a regional regime. Its article 5 says a UPAC of 700 W or less is not subject to prior control and one above 700 W up to 30 kW needs prior notification. PromptQuorum read no rules for the Azores. Its article 2(dd) defines installed power of solar plants as the inverter\'s nominal output; this is a Madeira definition, and PromptQuorum read no such definition for the mainland.',
         ],
       },
       brazil: {
@@ -88,8 +88,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**According to the consolidated text of Lei 14.300/2022 (Câmara dos Deputados, read on 23 December 2026), micro-generation is a plant of up to 75 kW installed capacity in alternating current, and the law names no plug-in category and no small-system exemption.** Distributors must handle access requests, and ANEEL sets a standard form that is filed with the distributor (article 2 and its paragraph 3).',
           'ANEEL\'s page on micro and mini distributed generation (modified 9 June 2026) says REN 1.059/2023 adapted ANEEL\'s rules to Lei 14.300/2022 and consolidated them in REN 1.000/2021; the page does not mention plug-in kits. It also says splitting a plant into smaller units to fit the micro-generation limit is forbidden (article 11, paragraph 2 of the law; article 655-E of REN 1.000/2021).',
-          'MIT Technology Review Brasil (15 May 2026) writes that no simplified category equivalent to the European plug-and-play model has emerged for balcony panels connected directly to a household socket. PromptQuorum found no Brazilian text that bans these kits and no ANEEL text about them.',
-          'Olhar Digital (19 October 2026) writes that a generator needs an access opinion (parecer de acesso) and the distributor\'s approval before it is connected, and that connecting directly to a standard socket is not authorised without it; the article cites no regulation text. Portaria Inmetro 140/2022, as reproduced on normasbrasil.com.br, lists inverters up to 75 kW for photovoltaic use, microinverter types included, in its scope; PromptQuorum did not read the current consolidated version.',
+          'A copy of the law on the Planalto site ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) also shows an article 16, paragraph 2 for micro-generators of up to 1,200 W installed capacity that offset at the same site (minimum billable value reduced by up to 50%), but the Câmara\'s consolidated text shows that paragraph in the version amended by Lei 14.620/2023 for CadÚnico participants, so PromptQuorum could not confirm that the 1,200 W wording is current. Either way it is a billing rule, not a plug-in category.',
+          '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 May 2026) writes that no simplified category equivalent to the European plug-and-play model has emerged for balcony panels connected directly to a household socket. PromptQuorum found no Brazilian text that bans these kits and no ANEEL text about them.',
+          'Olhar Digital (19 October 2026) writes that a generator needs an access opinion (parecer de acesso) and the distributor\'s approval before it is connected, and that connecting directly to a standard socket is not authorised without it; it also names an adaptation of the electrical panel and homologation as conditions, but cites no regulation text. Portaria Inmetro 140/2022, as reproduced on [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), lists inverters up to 75 kW for photovoltaic use, microinverter types included, in its scope; PromptQuorum did not read the current consolidated version.',
         ],
         callouts: [
           { type: 'warning', text: 'This page does not call Brazil\'s situation legal or illegal: PromptQuorum read no text that decides it. Ask the local distributor before connecting a generator to the household circuit.' },
@@ -99,9 +100,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: 'Brazil: Bill PL 5376/2026',
         content: [
-          '**Bill PL 5376/2026, filed on 15 September 2026 by deputy José Medeiros, would create a "Microgeração Solar Residencial Simplificada" for plug-in photovoltaic systems; the Câmara dos Deputados showed it awaiting a rapporteur on 23 December 2026, so it is a proposal, not law.**',
-          'PromptQuorum read the bill text on 23 December 2026. Article 3 sets 800 VA as the maximum inverter or microinverter output per consumer unit, article 4 requires equipment that meets Inmetro and ANEEL requirements, and article 6 lets consumers install certified systems themselves under conditions. Article 8 provides electronic communication and registration without an individual electrical project when the installation is not altered, and article 10 gives ANEEL 180 days to regulate.',
-          'Article 9 lists what distributors could no longer require for compliant systems, among them a complete electrical project, a grid impact study, a connection budget, an on-site inspection and extra metering. Article 12 says condominiums may not ban such systems generically in a resident\'s exclusive-use area but may set reasonable installation rules.',
+          '**Bill [PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458), filed on 15 September 2026 by deputy José Medeiros, would create a "Microgeração Solar Residencial Simplificada" for plug-in photovoltaic systems; the Câmara dos Deputados showed it awaiting a rapporteur on 23 December 2026, so it is a proposal, not law.**',
+          'PromptQuorum read the [bill text](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406) on 23 December 2026. Article 3 sets 800 VA as the maximum inverter or microinverter output per consumer unit, article 4 requires equipment that meets Inmetro and ANEEL requirements, and article 6 lets consumers install certified systems themselves under conditions. Article 8 provides electronic communication and registration without an individual electrical project when the installation is not altered, and article 10 gives ANEEL 180 days to regulate.',
+          'Article 9 lists what distributors could no longer require for compliant systems, among them a complete electrical project, a grid impact study, a connection budget, an on-site inspection and extra metering. Article 12 says condominiums may not ban such systems generically in a resident\'s exclusive-use area as long as safety, technical norms, the structure and facade, and the common areas are not affected, but may set reasonable installation rules.',
         ],
       },
       comparison: {
@@ -121,9 +122,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Do I need to register balcony solar in Portugal?', a: 'According to EY and Pérez-Llorca on Decreto-Lei n.º 130/2026, read on 23 December 2026, a self-consumption unit of 800 W installed capacity or less that injects no surplus into the grid is exempt from prior control from 28 August 2026 (700 W before). Above 800 W and up to 30 kW, Doutor Finanças reports prior notification. PromptQuorum did not read the decree-law text itself.' },
+          { q: 'Do I need to register balcony solar in Portugal?', a: 'According to EY and Pérez-Llorca on Decreto-Lei n.º 130/2026, read on 23 December 2026, a self-consumption unit of 800 W installed capacity or less that injects no surplus into the grid is exempt from prior control from 27/28 August 2026 (sources differ; 700 W before). Above 800 W and up to 30 kW, Doutor Finanças reports prior notification. PromptQuorum did not read the decree-law text itself.' },
           { q: 'Is balcony solar illegal in Brazil?', a: 'PromptQuorum found no Brazilian text that bans plug-in kits and none that creates a simplified category for them. MIT Technology Review Brasil (15 May 2026) says no such category has emerged, and neither Lei 14.300/2022 nor ANEEL\'s page names one. This is not a statement that the kits are legal.' },
-          { q: 'What certification applies in Brazil?', a: 'Portaria Inmetro 140/2022, as reproduced on normasbrasil.com.br (read 23 December 2026), lists inverters up to 75 kW for photovoltaic use, microinverter types included, in its scope; PromptQuorum did not read the current consolidated version. Lei 14.300/2022 does not mention Inmetro, so ask the distributor which documents it asks for.' },
+          { q: 'What certification applies in Brazil?', a: 'Portaria Inmetro 140/2022, as reproduced on [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) (read 23 December 2026), lists inverters up to 75 kW for photovoltaic use, microinverter types included, in its scope; PromptQuorum did not read the current consolidated version. Lei 14.300/2022 does not mention Inmetro, so ask the distributor which documents it asks for.' },
           { q: 'Which is easier to follow, Portugal or Brazil?', a: 'In the sources read, Portugal states a threshold for small units (800 W, no grid injection) and Brazil states none for plug-in kits. PromptQuorum read no source on enforcement in either country. A balcony in a condominium raises separate approval questions in Portugal (DECO PROteste) and, according to Olhar Digital, in Brazil.' },
           { q: 'Is there a wattage threshold for small systems in Brazil?', a: 'Not in the sources read: Lei 14.300/2022 defines micro-generation as up to 75 kW AC without a lower tier. Bill PL 5376/2026 would set 800 VA of inverter output for plug-in systems if it is passed; it was awaiting a rapporteur on 23 December 2026.' },
           { q: 'What does no grid injection mean in Portugal\'s exemption?', a: 'EY\'s summary says the exemption covers projects that exclude injection of surplus into the public grid. DECO PROteste says the consumer must ensure the electricity is consumed on site, for example by constant loads such as fridges or routers. PromptQuorum read no rule on how a kit must achieve this, so ask the installer or E-REDES.' },
@@ -131,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Do I need condominium approval in Portugal?', a: 'DECO PROteste (17 August 2026) says it can be needed if the balcony is a common part, and MLGTS (23 June 2026) reports that since 1 July 2026 a UPAC in a building with at least two units needs only a simple majority of the owners. A tenant may also need the landlord\'s consent.' },
           { q: 'Did Portugal\'s limit change in 2026?', a: 'Yes. EY reports that Decreto-Lei n.º 130/2026 (published 29 June 2026) raises the exempt limit from 700 W to 800 W; Pérez-Llorca and Doutor Finanças give 28 August 2026 as the date it applies, EY 27 August. Pérez-Llorca also notes that the decree-law rewrites four articles that Lei n.º 29/2026 had changed six days earlier, so ask DGEG or a lawyer which wording applies.' },
           { q: 'What is bill PL 5376/2026?', a: 'A bill filed on 15 September 2026 by deputy José Medeiros at the Câmara dos Deputados. According to its text, read on 23 December 2026, it would create a Microgeração Solar Residencial Simplificada with 800 VA of maximum inverter output, certified equipment and electronic registration. It had not been voted and was awaiting a rapporteur.' },
-          { q: 'Does Brazil pay for surplus electricity?', a: 'Lei 14.300/2022 defines the sistema de compensação de energia (SCEE): energy injected by a micro- or mini-generation unit is lent free of charge to the local distributor and later offset against consumption or booked as credit. PromptQuorum read nothing on how this would apply to a plug-in kit.' },
+          { q: 'Does Brazil pay for surplus electricity?', a: 'Lei 14.300/2022 defines the sistema de compensação de energia (SCEE): energy injected by a micro- or mini-generation unit is lent free of charge to the local distributor and later offset against consumption or booked as credit. Bill PL 5376/2026 (article 11, read on 23 December 2026) would integrate the new category into the SCEE where applicable and treat surplus under the micro-generation rules; it is not law.' },
         ],
       },
       relatedReading: {
@@ -160,13 +161,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores de energía solar de balcón en Portugal y Brasil que investigan el estatus legal',
     primaryTerm: 'energía solar de balcón',
     targetKeywords: ['energía solar de balcón Portugal', 'energía solar de balcón Brasil legal', 'kit solar enchufable Portugal 800 W', 'energia solar de varanda legal portugal'],
-    leadAnswerBlock: '**Según EY y Pérez-Llorca (leídos el 23 de diciembre de 2026), Portugal exime del control previo desde el 28 de agosto de 2026 el autoconsumo de hasta 800 W sin inyección. PromptQuorum no halló texto brasileño sobre kits enchufables; el PL 5376/2026 crearía una categoría.**',
+    leadAnswerBlock: '**Según EY y Pérez-Llorca (leídos el 23 de diciembre de 2026), Portugal exime del control previo desde el 27/28 de agosto de 2026 (fuentes dispares) el autoconsumo de hasta 800 W sin inyección. PromptQuorum no halló texto brasileño sobre kits enchufables; el PL 5376/2026 crearía una categoría.**',
     quickAnswerTop: {
       es: {
         question: '¿Es legal la energía solar de balcón en Portugal y Brasil?',
-        answer: 'Portugal: según EY (30 de junio de 2026) y Pérez-Llorca, leídos el 23 de diciembre de 2026, las unidades de autoconsumo de hasta 800 W de potencia instalada que no inyectan excedentes en la red pública quedan exentas de control previo desde el 28 de agosto de 2026; DECO PROteste aplica esta regla a los kits de balcón. Brasil: PromptQuorum no encontró ningún texto que prohíba los kits enchufables ni que cree una categoría simplificada; MIT Technology Review Brasil (15 de mayo de 2026) escribe que esa categoría no ha surgido, y el proyecto PL 5376/2026 (presentado el 15 de septiembre de 2026, sin votar) la crearía.',
+        answer: 'Portugal: según EY (30 de junio de 2026) y Pérez-Llorca, leídos el 23 de diciembre de 2026, las unidades de autoconsumo de hasta 800 W de potencia instalada que no inyectan excedentes en la red pública quedan exentas de control previo desde el 27/28 de agosto de 2026 (las fuentes difieren); DECO PROteste aplica esta regla a los kits de balcón. Brasil: PromptQuorum no encontró ningún texto que prohíba los kits enchufables ni que cree una categoría simplificada; MIT Technology Review Brasil (15 de mayo de 2026) escribe que esa categoría no ha surgido, y el proyecto PL 5376/2026 (presentado el 15 de septiembre de 2026, sin votar) la crearía.',
         bullets: [
-          'Portugal: las unidades de hasta 800 W de potencia instalada sin inyección a la red están exentas de control previo desde el 28 de agosto de 2026 (antes 700 W), según EY y Pérez-Llorca sobre el Decreto-Lei n.º 130/2026',
+          'Portugal: las unidades de hasta 800 W de potencia instalada sin inyección a la red están exentas de control previo desde el 27/28 de agosto de 2026 (las fuentes difieren; antes 700 W), según EY y Pérez-Llorca sobre el Decreto-Lei n.º 130/2026',
           'Portugal: por encima de 800 W y hasta 30 kW rige una comunicación previa (comunicação prévia), según Doutor Finanças (17 de agosto de 2026)',
           'Portugal: DECO PROteste (17 de agosto de 2026) escribe que un kit amparado por la exención debe consumir toda su producción en la vivienda',
           'Brasil: la Lei 14.300/2022 define la microgeneración hasta 75 kW de corriente alterna y no nombra ninguna categoría enchufable; la página de ANEEL (leída el 23 de diciembre de 2026) tampoco',
@@ -190,7 +191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Portugal: según EY (30 de junio de 2026) y Pérez-Llorca, el Decreto-Lei n.º 130/2026 exime del control previo las unidades de autoconsumo de hasta 800 W de potencia instalada si no inyectan excedentes en la red; antes del 28 de agosto de 2026 el límite era de 700 W.',
+          'Portugal: según EY (30 de junio de 2026) y Pérez-Llorca, el Decreto-Lei n.º 130/2026 exime del control previo las unidades de autoconsumo de hasta 800 W de potencia instalada si no inyectan excedentes en la red; antes del 27/28 de agosto de 2026 (las fuentes difieren) el límite era de 700 W.',
           'Portugal: por encima de 800 W y hasta 30 kW, Doutor Finanças (17 de agosto de 2026) indica una comunicación previa (comunicação prévia); DECO PROteste (17 de agosto de 2026) dice que los sistemas mayores requieren instaladores cualificados y un aviso a la DGEG.',
           'Portugal: las fuentes leídas hablan de «potencia instalada» y no aclaran si se mide en los paneles o en el inversor; si los paneles superan la potencia del inversor, conviene preguntar a la DGEG o a E-REDES.',
           'Brasil: el texto consolidado de la Lei 14.300/2022, leído el 23 de diciembre de 2026, define la microgeneración hasta 75 kW de corriente alterna y no contiene ninguna categoría enchufable ni un nivel para sistemas pequeños.',
@@ -217,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según DECO PROteste (17 de agosto de 2026), instalar un kit puede requerir la aprobación de la comunidad de propietarios si el balcón es elemento común, y una vivienda alquilada puede requerir el consentimiento del propietario.** MLGTS (23 de junio de 2026) y Doutor Finanças (17 de agosto de 2026) indican que desde el 1 de julio de 2026 una UPAC en un edificio con al menos dos unidades solo necesita la mayoría simple de los propietarios. DECO menciona también posibles restricciones patrimoniales o municipales, por ejemplo en centros históricos.',
           'Excedentes: según Doutor Finanças, el excedente de una UPAC puede venderse mediante un contrato con un comprador autorizado o inyectarse sin remuneración. El nivel sin control previo exige que no se inyecte ningún excedente, así que las fuentes leídas no describen ninguna remuneración por inyección para un kit con esa exención.',
-          'Madeira: el DLR n.º 9/2026/M (11 de mayo de 2026) establece un régimen regional. Su artículo 5 dice que una UPAC de 700 W o menos no está sujeta a control previo y que una de más de 700 W y hasta 30 kW requiere comunicación previa. PromptQuorum no leyó normas de las Azores.',
+          'Madeira: el DLR n.º 9/2026/M (11 de mayo de 2026) establece un régimen regional. Su artículo 5 dice que una UPAC de 700 W o menos no está sujeta a control previo y que una de más de 700 W y hasta 30 kW requiere comunicación previa. PromptQuorum no leyó normas de las Azores. Su artículo 2(dd) define la potencia instalada de las centrales solares como la potencia nominal del inversor; es una definición de Madeira y PromptQuorum no leyó ninguna definición así para el territorio continental.',
         ],
       },
       brazil: {
@@ -226,8 +227,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según el texto consolidado de la Lei 14.300/2022 (Câmara dos Deputados, leído el 23 de diciembre de 2026), la microgeneración es una central de hasta 75 kW de potencia instalada en corriente alterna, y la ley no nombra ninguna categoría enchufable ni ninguna exención para sistemas pequeños.** Las distribuidoras deben tramitar las solicitudes de acceso, y ANEEL fija un formulario estándar que se presenta ante la distribuidora (artículo 2 y su apartado 3).',
           'La página de ANEEL sobre micro y minigeneración distribuida (modificada el 9 de junio de 2026) dice que la REN 1.059/2023 adaptó las normas de ANEEL a la Lei 14.300/2022 y las consolidó en la REN 1.000/2021; la página no menciona los kits enchufables. También dice que está prohibido dividir una central en unidades menores para ajustarse al límite de microgeneración (artículo 11, apartado 2 de la ley; artículo 655-E de la REN 1.000/2021).',
-          'MIT Technology Review Brasil (15 de mayo de 2026) escribe que no ha surgido una categoría simplificada equivalente al modelo europeo plug-and-play para paneles de balcón conectados directamente a un enchufe doméstico. PromptQuorum no encontró ningún texto brasileño que prohíba estos kits ni ningún texto de ANEEL sobre ellos.',
-          'Olhar Digital (19 de octubre de 2026) escribe que un generador necesita un dictamen de acceso (parecer de acesso) y la aprobación de la distribuidora antes de conectarse, y que la conexión directa a un enchufe común no está autorizada sin ellos; el artículo no cita ningún texto normativo. La Portaria Inmetro 140/2022, tal como la reproduce normasbrasil.com.br, incluye en su ámbito los inversores de hasta 75 kW para uso fotovoltaico, microinversores incluidos; PromptQuorum no leyó la versión consolidada vigente.',
+          'Una copia de la ley en el sitio del Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) muestra además un art. 16 § 2 para microgeneradores de hasta 1.200 W de potencia instalada con compensación en el mismo lugar (valor mínimo facturable reducido hasta un 50 %); el texto consolidado de la Câmara muestra en cambio ese párrafo en la versión modificada por la Lei 14.620/2023 para inscritos en el CadÚnico, por lo que PromptQuorum no pudo confirmar que la redacción de 1.200 W esté vigente. En cualquier caso es una regla de facturación, no una categoría para kits enchufables.',
+          '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 de mayo de 2026) escribe que no ha surgido una categoría simplificada equivalente al modelo europeo plug-and-play para paneles de balcón conectados directamente a un enchufe doméstico. PromptQuorum no encontró ningún texto brasileño que prohíba estos kits ni ningún texto de ANEEL sobre ellos.',
+          'Olhar Digital (19 de octubre de 2026) escribe que un generador necesita un dictamen de acceso (parecer de acesso) y la aprobación de la distribuidora antes de conectarse, y que la conexión directa a un enchufe común no está autorizada sin ellos; también menciona como condiciones la adecuación del cuadro eléctrico y la homologación, pero no cita ningún texto normativo. La Portaria Inmetro 140/2022, tal como la reproduce [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), incluye en su ámbito los inversores de hasta 75 kW para uso fotovoltaico, microinversores incluidos; PromptQuorum no leyó la versión consolidada vigente.',
         ],
         callouts: [
           { type: 'warning', text: 'Esta página no califica la situación de Brasil como legal ni como ilegal: PromptQuorum no leyó ningún texto que lo decida. Pregunta a la distribuidora local antes de conectar un generador al circuito de la vivienda.' },
@@ -237,9 +239,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: 'Brasil: el proyecto PL 5376/2026',
         content: [
-          '**El proyecto PL 5376/2026, presentado el 15 de septiembre de 2026 por el diputado José Medeiros, crearía una «Microgeração Solar Residencial Simplificada» para sistemas fotovoltaicos enchufables; la Câmara dos Deputados lo mostraba el 23 de diciembre de 2026 a la espera de ponente, por lo que es una propuesta, no una ley.**',
-          'PromptQuorum leyó el texto del proyecto el 23 de diciembre de 2026. El artículo 3 fija 800 VA como potencia máxima del inversor o microinversor por unidad consumidora, el artículo 4 exige equipos que cumplan los requisitos de Inmetro y ANEEL, y el artículo 6 permite a los consumidores instalar por sí mismos sistemas certificados bajo ciertas condiciones. El artículo 8 prevé la comunicación y el registro electrónicos sin proyecto eléctrico individual cuando no se altera la instalación, y el artículo 10 da a ANEEL 180 días para regularlo.',
-          'El artículo 9 enumera lo que las distribuidoras ya no podrían exigir a los sistemas conformes, entre otras cosas un proyecto eléctrico completo, un estudio de impacto en la red, un presupuesto de conexión, una inspección in situ y medición adicional. El artículo 12 dice que las comunidades de propietarios no podrían prohibir de forma genérica estos sistemas en el área de uso exclusivo de un residente, pero sí fijar reglas razonables de instalación.',
+          '**El proyecto [PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458), presentado el 15 de septiembre de 2026 por el diputado José Medeiros, crearía una «Microgeração Solar Residencial Simplificada» para sistemas fotovoltaicos enchufables; la Câmara dos Deputados lo mostraba el 23 de diciembre de 2026 a la espera de ponente, por lo que es una propuesta, no una ley.**',
+          'PromptQuorum leyó el [texto del proyecto](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406) el 23 de diciembre de 2026. El artículo 3 fija 800 VA como potencia máxima del inversor o microinversor por unidad consumidora, el artículo 4 exige equipos que cumplan los requisitos de Inmetro y ANEEL, y el artículo 6 permite a los consumidores instalar por sí mismos sistemas certificados bajo ciertas condiciones. El artículo 8 prevé la comunicación y el registro electrónicos sin proyecto eléctrico individual cuando no se altera la instalación, y el artículo 10 da a ANEEL 180 días para regularlo.',
+          'El artículo 9 enumera lo que las distribuidoras ya no podrían exigir a los sistemas conformes, entre otras cosas un proyecto eléctrico completo, un estudio de impacto en la red, un presupuesto de conexión, una inspección in situ y medición adicional. El artículo 12 dice que las comunidades de propietarios no podrían prohibir de forma genérica estos sistemas en el área de uso exclusivo de un residente mientras no se afecten la seguridad, las normas técnicas, la estructura y la fachada ni las áreas comunes, pero sí fijar reglas razonables de instalación.',
         ],
       },
       comparison: {
@@ -259,9 +261,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Tengo que registrar la energía solar de balcón en Portugal?', a: 'Según EY y Pérez-Llorca sobre el Decreto-Lei n.º 130/2026, leídos el 23 de diciembre de 2026, una unidad de autoconsumo de 800 W de potencia instalada o menos que no inyecta excedentes en la red está exenta de control previo desde el 28 de agosto de 2026 (antes 700 W). Por encima de 800 W y hasta 30 kW, Doutor Finanças indica una comunicación previa. PromptQuorum no leyó el texto del decreto-ley.' },
+          { q: '¿Tengo que registrar la energía solar de balcón en Portugal?', a: 'Según EY y Pérez-Llorca sobre el Decreto-Lei n.º 130/2026, leídos el 23 de diciembre de 2026, una unidad de autoconsumo de 800 W de potencia instalada o menos que no inyecta excedentes en la red está exenta de control previo desde el 27/28 de agosto de 2026 (las fuentes difieren; antes 700 W). Por encima de 800 W y hasta 30 kW, Doutor Finanças indica una comunicación previa. PromptQuorum no leyó el texto del decreto-ley.' },
           { q: '¿Es ilegal la energía solar de balcón en Brasil?', a: 'PromptQuorum no encontró ningún texto brasileño que prohíba los kits enchufables ni ninguno que cree una categoría simplificada para ellos. MIT Technology Review Brasil (15 de mayo de 2026) dice que esa categoría no ha surgido, y ni la Lei 14.300/2022 ni la página de ANEEL nombran ninguna. Esto no es una afirmación de que los kits sean legales.' },
-          { q: '¿Qué certificación se aplica en Brasil?', a: 'La Portaria Inmetro 140/2022, tal como la reproduce normasbrasil.com.br (leída el 23 de diciembre de 2026), incluye en su ámbito los inversores de hasta 75 kW para uso fotovoltaico, microinversores incluidos; PromptQuorum no leyó la versión consolidada vigente. La Lei 14.300/2022 no menciona Inmetro, así que pregunta a la distribuidora qué documentos pide.' },
+          { q: '¿Qué certificación se aplica en Brasil?', a: 'La Portaria Inmetro 140/2022, tal como la reproduce [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) (leída el 23 de diciembre de 2026), incluye en su ámbito los inversores de hasta 75 kW para uso fotovoltaico, microinversores incluidos; PromptQuorum no leyó la versión consolidada vigente. La Lei 14.300/2022 no menciona Inmetro, así que pregunta a la distribuidora qué documentos pide.' },
           { q: '¿Cuál es más fácil de cumplir, Portugal o Brasil?', a: 'En las fuentes leídas, Portugal indica un umbral para unidades pequeñas (800 W, sin inyección a la red) y Brasil no indica ninguno para kits enchufables. PromptQuorum no leyó ninguna fuente sobre la aplicación efectiva de las normas en ninguno de los dos países. Un balcón en una comunidad de propietarios plantea cuestiones de aprobación propias en Portugal (DECO PROteste) y, según Olhar Digital, en Brasil.' },
           { q: '¿Hay un umbral de potencia para sistemas pequeños en Brasil?', a: 'En las fuentes leídas, no: la Lei 14.300/2022 define la microgeneración hasta 75 kW de corriente alterna sin un nivel inferior. El proyecto PL 5376/2026 fijaría 800 VA de potencia del inversor para sistemas enchufables si se aprueba; el 23 de diciembre de 2026 esperaba la designación de ponente.' },
           { q: '¿Qué significa «sin inyección a la red» en la exención de Portugal?', a: 'El resumen de EY dice que la exención abarca los proyectos que excluyen la inyección de excedentes en la red pública. DECO PROteste dice que el consumidor debe asegurarse de que la electricidad se consuma in situ, por ejemplo con cargas constantes como frigoríficos o routers. PromptQuorum no leyó ninguna regla sobre cómo debe lograrlo un kit; pregunta al instalador o a E-REDES.' },
@@ -269,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Necesito la aprobación de la comunidad de propietarios en Portugal?', a: 'DECO PROteste (17 de agosto de 2026) dice que puede hacer falta si el balcón es elemento común, y MLGTS (23 de junio de 2026) indica que desde el 1 de julio de 2026 una UPAC en un edificio con al menos dos unidades solo necesita la mayoría simple de los propietarios. Un inquilino puede necesitar también el consentimiento del propietario.' },
           { q: '¿Cambió el límite de Portugal en 2026?', a: 'Sí. Según EY, el Decreto-Lei n.º 130/2026 (publicado el 29 de junio de 2026) eleva el límite exento de 700 W a 800 W; Pérez-Llorca y Doutor Finanças dan el 28 de agosto de 2026 como fecha de aplicación, y EY el 27 de agosto. Pérez-Llorca señala además que el decreto-ley reescribe cuatro artículos que la Lei n.º 29/2026 había cambiado seis días antes, así que pregunta a la DGEG o a un abogado qué redacción se aplica.' },
           { q: '¿Qué es el proyecto PL 5376/2026?', a: 'Un proyecto presentado el 15 de septiembre de 2026 por el diputado José Medeiros en la Câmara dos Deputados. Según su texto, leído el 23 de diciembre de 2026, crearía una Microgeração Solar Residencial Simplificada con 800 VA de potencia máxima del inversor, equipos certificados y registro electrónico. No se había votado y esperaba la designación de ponente.' },
-          { q: '¿Paga Brasil por la electricidad excedente?', a: 'La Lei 14.300/2022 define el sistema de compensação de energia (SCEE): la energía que inyecta una unidad de micro o minigeneración se cede gratuitamente a la distribuidora local y luego se compensa con el consumo o se registra como crédito. PromptQuorum no leyó nada sobre cómo se aplicaría a un kit enchufable.' },
+          { q: '¿Paga Brasil por la electricidad excedente?', a: 'La Lei 14.300/2022 define el sistema de compensação de energia (SCEE): la energía que inyecta una unidad de micro o minigeneración se cede gratuitamente a la distribuidora local y luego se compensa con el consumo o se registra como crédito. El proyecto PL 5376/2026 (art. 11, leído el 23 de diciembre de 2026) integraría la nueva categoría en el SCEE en lo que corresponda y trataría el excedente según las reglas de microgeneración; no es ley.' },
         ],
       },
       relatedReading: {
@@ -298,14 +300,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores de energia solar de varanda em Portugal e no Brasil que pesquisam o status legal',
     primaryTerm: 'energia solar de varanda',
     targetKeywords: ['energia solar de varanda legal portugal', 'energia solar de varanda legal brasil', 'kit solar plug-in Portugal 800 W', 'energia solar de tomada brasil'],
-    leadAnswerBlock: '**Segundo EY e Pérez-Llorca (lidos em 23 de dezembro de 2026), Portugal dispensa do controle prévio, desde 28 de agosto de 2026, o autoconsumo de até 800 W sem injeção. A PromptQuorum não achou texto brasileiro sobre kits plug-in; o PL 5376/2026 criaria uma categoria.**',
+    leadAnswerBlock: '**Segundo EY e Pérez-Llorca (lidos em 23 de dezembro de 2026), Portugal dispensa do controle prévio, desde 27/28 de agosto de 2026 (fontes divergem), o autoconsumo de até 800 W sem injeção. A PromptQuorum não achou texto brasileiro sobre kits plug-in; o PL 5376/2026 criaria uma categoria.**',
     quickAnswerTop: {
       pt: {
         question: 'A energia solar de varanda é legal em Portugal e no Brasil?',
-        answer: 'Portugal: segundo a EY (30 de junho de 2026) e o Pérez-Llorca, lidos em 23 de dezembro de 2026, as unidades de autoconsumo de até 800 W de potência instalada que não injetam excedente na rede pública ficam dispensadas de controle prévio desde 28 de agosto de 2026; a DECO PROteste aplica essa regra a kits de varanda. Brasil: a PromptQuorum não encontrou texto que proíba kits plug-in nem que crie uma categoria simplificada para eles; a MIT Technology Review Brasil (15 de maio de 2026) escreve que essa categoria não surgiu, e o projeto PL 5376/2026 (apresentado em 15 de setembro de 2026, sem votação) a criaria.',
+        answer: 'Portugal: segundo a EY (30 de junho de 2026) e o Pérez-Llorca, lidos em 23 de dezembro de 2026, as unidades de autoconsumo de até 800 W de potência instalada que não injetam excedente na rede pública ficam dispensadas de controle prévio desde 27/28 de agosto de 2026 (as fontes divergem); a DECO PROteste aplica essa regra a kits de varanda. Brasil: a PromptQuorum não encontrou texto que proíba kits plug-in nem que crie uma categoria simplificada para eles; a MIT Technology Review Brasil (15 de maio de 2026) escreve que essa categoria não surgiu, e o projeto PL 5376/2026 (apresentado em 15 de setembro de 2026, sem votação) a criaria.',
         bullets: [
-          'Portugal: unidades de até 800 W de potência instalada sem injeção na rede estão dispensadas de controle prévio desde 28 de agosto de 2026 (antes 700 W), segundo a EY e o Pérez-Llorca sobre o Decreto-Lei n.º 130/2026',
-          'Portugal: acima de 800 W e até 30 kW vale uma comunicação prévia (comunicação prévia), segundo o Doutor Finanças (17 de agosto de 2026)',
+          'Portugal: unidades de até 800 W de potência instalada sem injeção na rede estão dispensadas de controle prévio desde 27/28 de agosto de 2026 (as fontes divergem; antes 700 W), segundo a EY e o Pérez-Llorca sobre o Decreto-Lei n.º 130/2026',
+          'Portugal: acima de 800 W e até 30 kW vale uma comunicação prévia, segundo o Doutor Finanças (17 de agosto de 2026)',
           'Portugal: a DECO PROteste (17 de agosto de 2026) escreve que um kit sob a dispensa deve consumir toda a sua produção dentro de casa',
           'Brasil: a Lei 14.300/2022 define a microgeração até 75 kW em corrente alternada e não cita categoria plug-in; a página da ANEEL (lida em 23 de dezembro de 2026) também não',
           'Brasil: o projeto PL 5376/2026 (apresentado em 15 de setembro de 2026) propõe uma categoria plug-in de 800 VA; em 23 de dezembro de 2026 aguardava a designação de relator',
@@ -328,7 +330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Portugal: segundo a EY (30 de junho de 2026) e o Pérez-Llorca, o Decreto-Lei n.º 130/2026 dispensa do controle prévio as unidades de autoconsumo de até 800 W de potência instalada que não injetam excedente na rede; antes de 28 de agosto de 2026 o limite era de 700 W.',
+          'Portugal: segundo a EY (30 de junho de 2026) e o Pérez-Llorca, o Decreto-Lei n.º 130/2026 dispensa do controle prévio as unidades de autoconsumo de até 800 W de potência instalada que não injetam excedente na rede; antes de 27/28 de agosto de 2026 (as fontes divergem) o limite era de 700 W.',
           'Portugal: acima de 800 W e até 30 kW, o Doutor Finanças (17 de agosto de 2026) indica uma comunicação prévia; a DECO PROteste (17 de agosto de 2026) diz que sistemas maiores exigem instaladores qualificados e um aviso à DGEG.',
           'Portugal: as fontes lidas falam em “potência instalada” e não esclarecem se ela é medida nos painéis ou no inversor; se os painéis superam a potência do inversor, vale perguntar à DGEG ou à E-REDES.',
           'Brasil: o texto consolidado da Lei 14.300/2022, lido em 23 de dezembro de 2026, define a microgeração até 75 kW em corrente alternada e não traz categoria plug-in nem faixa para sistemas pequenos.',
@@ -355,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo a DECO PROteste (17 de agosto de 2026), instalar um kit pode exigir aprovação do condomínio se a varanda for parte comum, e um imóvel alugado pode exigir o consentimento do proprietário.** O MLGTS (23 de junho de 2026) e o Doutor Finanças (17 de agosto de 2026) informam que, desde 1.º de julho de 2026, uma UPAC em um edifício com pelo menos duas frações precisa apenas da maioria simples dos proprietários. A DECO cita ainda possíveis restrições patrimoniais ou municipais, por exemplo em centros históricos.',
           'Excedente: segundo o Doutor Finanças, o excedente de uma UPAC pode ser vendido por contrato com um comprador autorizado ou injetado sem pagamento. A faixa sem controle prévio exige que nenhum excedente seja injetado, por isso as fontes lidas não descrevem pagamento pela injeção para um kit sob essa dispensa.',
-          'Madeira: o DLR n.º 9/2026/M (11 de maio de 2026) estabelece um regime regional. Seu artigo 5 diz que uma UPAC de até 700 W não está sujeita a controle prévio e que uma acima de 700 W e até 30 kW precisa de comunicação prévia. A PromptQuorum não leu regras dos Açores.',
+          'Madeira: o DLR n.º 9/2026/M (11 de maio de 2026) estabelece um regime regional. Seu artigo 5 diz que uma UPAC de até 700 W não está sujeita a controle prévio e que uma acima de 700 W e até 30 kW precisa de comunicação prévia. A PromptQuorum não leu regras dos Açores. Seu artigo 2(dd) define a potência instalada das centrais solares como a potência nominal do inversor; é uma definição da Madeira, e a PromptQuorum não leu definição assim para o território continental.',
         ],
       },
       brazil: {
@@ -364,8 +366,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo o texto consolidado da Lei 14.300/2022 (Câmara dos Deputados, lido em 23 de dezembro de 2026), microgeração é uma central de até 75 kW de potência instalada em corrente alternada, e a lei não cita categoria plug-in nem isenção para sistemas pequenos.** As distribuidoras devem tratar as solicitações de acesso, e a ANEEL define um formulário padrão apresentado à distribuidora (artigo 2 e seu § 3º).',
           'A página da ANEEL sobre micro e minigeração distribuída (modificada em 9 de junho de 2026) diz que a REN 1.059/2023 adaptou as regras da ANEEL à Lei 14.300/2022 e as consolidou na REN 1.000/2021; a página não menciona kits plug-in. Diz também que é proibido dividir uma central em unidades menores para caber no limite da microgeração (artigo 11, § 2º da lei; artigo 655-E da REN 1.000/2021).',
-          'A MIT Technology Review Brasil (15 de maio de 2026) escreve que não surgiu categoria simplificada equivalente ao modelo europeu plug-and-play para painéis de varanda ligados diretamente à tomada residencial. A PromptQuorum não encontrou texto brasileiro que proíba esses kits nem texto da ANEEL sobre eles.',
-          'O Olhar Digital (19 de outubro de 2026) escreve que um gerador precisa de parecer de acesso e da aprovação da distribuidora antes de ser conectado, e que a ligação direta a uma tomada comum não é autorizada sem eles; a matéria não cita texto normativo. A Portaria Inmetro 140/2022, como reproduzida em normasbrasil.com.br, inclui em seu escopo inversores de até 75 kW para uso fotovoltaico, tipos de microinversor incluídos; a PromptQuorum não leu a versão consolidada vigente.',
+          'Uma cópia da lei no site do Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) mostra também um art. 16 § 2 para microgeradores de até 1.200 W de potência instalada com compensação no mesmo local (valor mínimo faturável reduzido em até 50%); o texto consolidado da Câmara mostra porém esse parágrafo na redação dada pela Lei 14.620/2023 para inscritos no CadÚnico, de modo que a PromptQuorum não pôde confirmar que a redação de 1.200 W esteja vigente. De todo modo, é uma regra de faturamento, não uma categoria para kits plug-in.',
+          'A [MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 de maio de 2026) escreve que não surgiu categoria simplificada equivalente ao modelo europeu plug-and-play para painéis de varanda ligados diretamente à tomada residencial. A PromptQuorum não encontrou texto brasileiro que proíba esses kits nem texto da ANEEL sobre eles.',
+          'O Olhar Digital (19 de outubro de 2026) escreve que um gerador precisa de parecer de acesso e da aprovação da distribuidora antes de ser conectado, e que a ligação direta a uma tomada comum não é autorizada sem eles; também menciona como condições a adequação do quadro elétrico e a homologação, mas não cita texto normativo. A Portaria Inmetro 140/2022, como reproduzida em [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), inclui em seu escopo inversores de até 75 kW para uso fotovoltaico, tipos de microinversor incluídos; a PromptQuorum não leu a versão consolidada vigente.',
         ],
         callouts: [
           { type: 'warning', text: 'Esta página não chama a situação do Brasil de legal nem de ilegal: a PromptQuorum não leu texto que a defina. Pergunte à distribuidora local antes de ligar um gerador ao circuito da casa.' },
@@ -375,9 +378,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: 'Brasil: o projeto PL 5376/2026',
         content: [
-          '**O projeto PL 5376/2026, apresentado em 15 de setembro de 2026 pelo deputado José Medeiros, criaria uma “Microgeração Solar Residencial Simplificada” para sistemas fotovoltaicos plug-in; a Câmara dos Deputados o exibia em 23 de dezembro de 2026 aguardando relator, portanto é uma proposta, não uma lei.**',
-          'A PromptQuorum leu o texto do projeto em 23 de dezembro de 2026. O artigo 3 fixa 800 VA como potência máxima do inversor ou microinversor por unidade consumidora, o artigo 4 exige equipamentos que atendam aos requisitos do Inmetro e da ANEEL, e o artigo 6 permite que consumidores instalem sistemas certificados por conta própria sob certas condições. O artigo 8 prevê comunicação e registro eletrônicos sem projeto elétrico individual quando a instalação não é alterada, e o artigo 10 dá à ANEEL 180 dias para regulamentar.',
-          'O artigo 9 lista o que as distribuidoras não poderiam mais exigir de sistemas conformes, entre elas projeto elétrico completo, estudo de impacto na rede, orçamento de conexão, vistoria no local e medição adicional. O artigo 12 diz que condomínios não poderiam proibir de forma genérica esses sistemas na área de uso exclusivo de um morador, mas poderiam fixar regras razoáveis de instalação.',
+          '**O projeto [PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458), apresentado em 15 de setembro de 2026 pelo deputado José Medeiros, criaria uma “Microgeração Solar Residencial Simplificada” para sistemas fotovoltaicos plug-in; a Câmara dos Deputados o exibia em 23 de dezembro de 2026 aguardando relator, portanto é uma proposta, não uma lei.**',
+          'A PromptQuorum leu o [texto do projeto](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406) em 23 de dezembro de 2026. O artigo 3 fixa 800 VA como potência máxima do inversor ou microinversor por unidade consumidora, o artigo 4 exige equipamentos que atendam aos requisitos do Inmetro e da ANEEL, e o artigo 6 permite que consumidores instalem sistemas certificados por conta própria sob certas condições. O artigo 8 prevê comunicação e registro eletrônicos sem projeto elétrico individual quando a instalação não é alterada, e o artigo 10 dá à ANEEL 180 dias para regulamentar.',
+          'O artigo 9 lista o que as distribuidoras não poderiam mais exigir de sistemas conformes, entre elas projeto elétrico completo, estudo de impacto na rede, orçamento de conexão, vistoria no local e medição adicional. O artigo 12 diz que condomínios não poderiam proibir de forma genérica esses sistemas na área de uso exclusivo de um morador enquanto não forem afetadas a segurança, as normas técnicas, a estrutura e a fachada nem as áreas comuns, mas poderiam fixar regras razoáveis de instalação.',
         ],
       },
       comparison: {
@@ -397,9 +400,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'Preciso registrar a energia solar de varanda em Portugal?', a: 'Segundo a EY e o Pérez-Llorca sobre o Decreto-Lei n.º 130/2026, lidos em 23 de dezembro de 2026, uma unidade de autoconsumo de até 800 W de potência instalada que não injeta excedente na rede está dispensada de controle prévio desde 28 de agosto de 2026 (antes 700 W). Acima de 800 W e até 30 kW, o Doutor Finanças indica comunicação prévia. A PromptQuorum não leu o texto do decreto-lei.' },
+          { q: 'Preciso registrar a energia solar de varanda em Portugal?', a: 'Segundo a EY e o Pérez-Llorca sobre o Decreto-Lei n.º 130/2026, lidos em 23 de dezembro de 2026, uma unidade de autoconsumo de até 800 W de potência instalada que não injeta excedente na rede está dispensada de controle prévio desde 27/28 de agosto de 2026 (as fontes divergem; antes 700 W). Acima de 800 W e até 30 kW, o Doutor Finanças indica comunicação prévia. A PromptQuorum não leu o texto do decreto-lei.' },
           { q: 'A energia solar de varanda é ilegal no Brasil?', a: 'A PromptQuorum não encontrou texto brasileiro que proíba kits plug-in nem texto que crie uma categoria simplificada para eles. A MIT Technology Review Brasil (15 de maio de 2026) diz que essa categoria não surgiu, e nem a Lei 14.300/2022 nem a página da ANEEL citam uma. Isso não é uma afirmação de que os kits sejam legais.' },
-          { q: 'Que certificação vale no Brasil?', a: 'A Portaria Inmetro 140/2022, como reproduzida em normasbrasil.com.br (lida em 23 de dezembro de 2026), inclui em seu escopo inversores de até 75 kW para uso fotovoltaico, tipos de microinversor incluídos; a PromptQuorum não leu a versão consolidada vigente. A Lei 14.300/2022 não menciona o Inmetro, então pergunte à distribuidora quais documentos ela pede.' },
+          { q: 'Que certificação vale no Brasil?', a: 'A Portaria Inmetro 140/2022, como reproduzida em [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) (lida em 23 de dezembro de 2026), inclui em seu escopo inversores de até 75 kW para uso fotovoltaico, tipos de microinversor incluídos; a PromptQuorum não leu a versão consolidada vigente. A Lei 14.300/2022 não menciona o Inmetro, então pergunte à distribuidora quais documentos ela pede.' },
           { q: 'Qual é mais fácil de cumprir, Portugal ou Brasil?', a: 'Nas fontes lidas, Portugal indica um limite para unidades pequenas (800 W, sem injeção na rede) e o Brasil não indica nenhum para kits plug-in. A PromptQuorum não leu fonte sobre fiscalização em nenhum dos dois países. Uma varanda em condomínio levanta questões próprias de aprovação em Portugal (DECO PROteste) e, segundo o Olhar Digital, no Brasil.' },
           { q: 'Existe um limite de potência para sistemas pequenos no Brasil?', a: 'Nas fontes lidas, não: a Lei 14.300/2022 define microgeração até 75 kW em corrente alternada sem faixa inferior. O projeto PL 5376/2026 fixaria 800 VA de potência do inversor para sistemas plug-in se for aprovado; em 23 de dezembro de 2026 aguardava a designação de relator.' },
           { q: 'O que significa “sem injeção na rede” na dispensa de Portugal?', a: 'O resumo da EY diz que a dispensa vale para projetos que excluem a injeção de excedente na rede pública. A DECO PROteste diz que o consumidor deve garantir que a eletricidade seja consumida no local, por exemplo por cargas constantes como geladeiras ou roteadores. A PromptQuorum não leu regra sobre como um kit deve conseguir isso; pergunte ao instalador ou à E-REDES.' },
@@ -407,7 +410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Preciso da aprovação do condomínio em Portugal?', a: 'A DECO PROteste (17 de agosto de 2026) diz que ela pode ser necessária se a varanda for parte comum, e o MLGTS (23 de junho de 2026) informa que, desde 1.º de julho de 2026, uma UPAC em um edifício com pelo menos duas frações precisa apenas da maioria simples dos proprietários. Um inquilino pode precisar também do consentimento do proprietário.' },
           { q: 'O limite de Portugal mudou em 2026?', a: 'Sim. Segundo a EY, o Decreto-Lei n.º 130/2026 (publicado em 29 de junho de 2026) eleva o limite dispensado de 700 W para 800 W; o Pérez-Llorca e o Doutor Finanças dão 28 de agosto de 2026 como data de aplicação, e a EY 27 de agosto. O Pérez-Llorca observa ainda que o decreto-lei reescreve quatro artigos que a Lei n.º 29/2026 havia alterado seis dias antes, então pergunte à DGEG ou a um advogado qual redação vale.' },
           { q: 'O que é o projeto PL 5376/2026?', a: 'Um projeto apresentado em 15 de setembro de 2026 pelo deputado José Medeiros na Câmara dos Deputados. Segundo seu texto, lido em 23 de dezembro de 2026, criaria uma Microgeração Solar Residencial Simplificada com 800 VA de potência máxima do inversor, equipamentos certificados e registro eletrônico. Não tinha sido votado e aguardava relator.' },
-          { q: 'O Brasil paga pela eletricidade excedente?', a: 'A Lei 14.300/2022 define o sistema de compensação de energia (SCEE): a energia injetada por uma unidade de micro ou minigeração é cedida gratuitamente à distribuidora local e depois compensada com o consumo ou lançada como crédito. A PromptQuorum não leu nada sobre como isso se aplicaria a um kit plug-in.' },
+          { q: 'O Brasil paga pela eletricidade excedente?', a: 'A Lei 14.300/2022 define o sistema de compensação de energia (SCEE): a energia injetada por uma unidade de micro ou minigeração é cedida gratuitamente à distribuidora local e depois compensada com o consumo ou lançada como crédito. O projeto PL 5376/2026 (art. 11, lido em 23 de dezembro de 2026) integraria a nova categoria ao SCEE no que couber e trataria o excedente pelas regras de microgeração; não é lei.' },
         ],
       },
       relatedReading: {
@@ -427,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/balcony-solar-portugal-brazil-overview-hero-ar.webp',
     title: 'الطاقة الشمسية للشرفات في البرتغال والبرازيل: مقارنة الوضع القانوني',
     seoTitle: 'الطاقة الشمسية للشرفات: البرتغال والبرازيل (2026)',
-    intro: 'بحسب مذكرات مكاتب محاماة عن المرسوم بقانون Decreto-Lei n.º 130/2026 (قُرئت في 23 ديسمبر 2026)، تعفي البرتغال من الرقابة المسبقة وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة دون ضخّ في الشبكة. وفي البرازيل لم تجد PromptQuorum نصًّا يذكر الأطقم القابلة للتوصيل؛ ومشروع القانون PL 5376/2026 سينشئ فئة لها.',
+    intro: 'بحسب مذكرات مكاتب محاماة عن المرسوم بقانون Decreto-Lei n.º 130/2026 (قُرئت في 23 ديسمبر 2026)، تعفي البرتغال من الرقابة المسبقة وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة دون ضخّ في الشبكة. وفي البرازيل لم تجد PromptQuorum نصًّا يذكر الأطقم القابلة للتوصيل؛ ويقترح مشروع القانون PL 5376/2026 (غير مُصوَّت عليه) إنشاء فئة لها.',
     metaDescription: 'تعفي البرتغال أنظمة حتى 800 واط دون ضخّ من الرقابة المسبقة بحسب مكاتب محاماة؛ ولا فئة للتوصيل المباشر في البرازيل والمشروع PL 5376/2026 معلّق.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-23',
@@ -436,13 +439,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مشترو أنظمة الطاقة الشمسية للشرفات في البرتغال والبرازيل الذين يبحثون في الوضع القانوني',
     primaryTerm: 'الطاقة الشمسية للشرفات',
     targetKeywords: ['الطاقة الشمسية للشرفات البرتغال', 'الطاقة الشمسية للشرفات البرازيل قانونية', 'ألواح شمسية قابلة للتوصيل البرتغال 800 واط', 'energia solar de varanda legal portugal'],
-    leadAnswerBlock: '**بحسب EY وPérez-Llorca (قُرئتا في 23 ديسمبر 2026)، تعفي البرتغال من الرقابة المسبقة منذ 28 أغسطس 2026 الاستهلاك الذاتي حتى 800 واط دون ضخّ في الشبكة. لم تجد PromptQuorum نصًّا برازيليًا عن الأطقم القابلة للتوصيل؛ ومشروع PL 5376/2026 سينشئ فئة لها.**',
+    leadAnswerBlock: '**بحسب EY وPérez-Llorca (قُرئتا في 23 ديسمبر 2026)، تعفي البرتغال من الرقابة المسبقة منذ 27/28 أغسطس 2026 (تختلف المصادر) الاستهلاك الذاتي حتى 800 واط دون ضخّ في الشبكة. لم تجد PromptQuorum نصًّا برازيليًا عن الأطقم القابلة للتوصيل؛ ويقترح مشروع PL 5376/2026 (غير مُصوَّت عليه) إنشاء فئة لها.**',
     quickAnswerTop: {
       ar: {
         question: 'هل الطاقة الشمسية للشرفات قانونية في البرتغال والبرازيل؟',
-        answer: 'البرتغال: بحسب EY (30 يونيو 2026) وPérez-Llorca، وقد قُرئتا في 23 ديسمبر 2026، تُعفى من الرقابة المسبقة منذ 28 أغسطس 2026 وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة التي لا تضخّ فائضًا في الشبكة العامة، وتطبّق DECO PROteste هذه القاعدة على أطقم الشرفات. البرازيل: لم تجد PromptQuorum نصًّا يحظر الأطقم القابلة للتوصيل ولا نصًّا ينشئ فئة مبسّطة لها؛ وتكتب MIT Technology Review Brasil (15 مايو 2026) أن هذه الفئة لم تظهر، ومشروع PL 5376/2026 (قُدّم في 15 سبتمبر 2026 ولم يُصوَّت عليه) سينشئها.',
+        answer: 'البرتغال: بحسب EY (30 يونيو 2026) وPérez-Llorca، وقد قُرئتا في 23 ديسمبر 2026، تُعفى من الرقابة المسبقة منذ 27/28 أغسطس 2026 (تختلف المصادر) وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة التي لا تضخّ فائضًا في الشبكة العامة، وتطبّق DECO PROteste هذه القاعدة على أطقم الشرفات. البرازيل: لم تجد PromptQuorum نصًّا يحظر الأطقم القابلة للتوصيل ولا نصًّا ينشئ فئة مبسّطة لها؛ وتكتب MIT Technology Review Brasil (15 مايو 2026) أن هذه الفئة لم تظهر، ومشروع PL 5376/2026 (قُدّم في 15 سبتمبر 2026 ولم يُصوَّت عليه) يقترح إنشاءها.',
         bullets: [
-          'البرتغال: الوحدات حتى 800 واط من القدرة المركّبة دون ضخّ في الشبكة معفاة من الرقابة المسبقة منذ 28 أغسطس 2026 (كان الحد 700 واط)، بحسب EY وPérez-Llorca عن Decreto-Lei n.º 130/2026',
+          'البرتغال: الوحدات حتى 800 واط من القدرة المركّبة دون ضخّ في الشبكة معفاة من الرقابة المسبقة منذ 27/28 أغسطس 2026 (تختلف المصادر؛ كان الحد 700 واط)، بحسب EY وPérez-Llorca عن Decreto-Lei n.º 130/2026',
           'البرتغال: فوق 800 واط وحتى 30 كيلوواط يُطبَّق إخطار مسبق (comunicação prévia)، بحسب Doutor Finanças (17 أغسطس 2026)',
           'البرتغال: تكتب DECO PROteste (17 أغسطس 2026) أن الطقم المشمول بالإعفاء يجب أن يستهلك كل إنتاجه داخل المنزل',
           'البرازيل: يعرّف القانون Lei 14.300/2022 التوليد الصغير بأنه حتى 75 كيلوواط تيارًا متناوبًا ولا يذكر فئة للتوصيل المباشر؛ وصفحة ANEEL (قُرئت في 23 ديسمبر 2026) لا تذكرها أيضًا',
@@ -466,12 +469,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'البرتغال: بحسب EY (30 يونيو 2026) وPérez-Llorca، يعفي Decreto-Lei n.º 130/2026 من الرقابة المسبقة وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة إذا لم تضخّ فائضًا في الشبكة؛ وقبل 28 أغسطس 2026 كان الحد 700 واط.',
+          'البرتغال: بحسب EY (30 يونيو 2026) وPérez-Llorca، يعفي Decreto-Lei n.º 130/2026 من الرقابة المسبقة وحدات الاستهلاك الذاتي حتى 800 واط من القدرة المركّبة إذا لم تضخّ فائضًا في الشبكة؛ وقبل 27/28 أغسطس 2026 (تختلف المصادر) كان الحد 700 واط.',
           'البرتغال: فوق 800 واط وحتى 30 كيلوواط تذكر Doutor Finanças (17 أغسطس 2026) إخطارًا مسبقًا (comunicação prévia)، وتقول DECO PROteste (17 أغسطس 2026) إن الأنظمة الأكبر تحتاج إلى فنيين مؤهلين وإبلاغ DGEG.',
           'البرتغال: تقول المصادر المقروءة «القدرة المركّبة» ولا توضح هل تُحسب عند الألواح أم عند العاكس؛ وإذا زادت قدرة الألواح على قدرة العاكس فيُنصح بسؤال DGEG أو E-REDES.',
           'البرازيل: النص الموحّد للقانون Lei 14.300/2022، المقروء في 23 ديسمبر 2026، يعرّف التوليد الصغير حتى 75 كيلوواط تيارًا متناوبًا ولا يتضمن فئة للتوصيل المباشر ولا شريحة للأنظمة الصغيرة.',
           'البرازيل: تكتب MIT Technology Review Brasil (15 مايو 2026) أن فئة مبسّطة لألواح الشرفات الموصولة بمقبس لم تظهر؛ ولم تجد PromptQuorum نصًّا برازيليًا يحظرها.',
-          'البرازيل: سيحدّد مشروع PL 5376/2026 قدرة 800 VA للعاكس وتسجيلًا إلكترونيًا للأنظمة القابلة للتوصيل؛ وهو اقتراح لم يُصوَّت عليه وليس قانونًا.',
+          'البرازيل: يقترح مشروع PL 5376/2026 تحديد قدرة 800 VA للعاكس وتسجيلًا إلكترونيًا للأنظمة القابلة للتوصيل؛ وهو اقتراح لم يُصوَّت عليه وليس قانونًا.',
         ],
       },
       portugal: {
@@ -493,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب DECO PROteste (17 أغسطس 2026)، قد يتطلب تركيب طقم موافقة اتحاد الملّاك إذا كانت الشرفة جزءًا مشتركًا، وقد يتطلب السكن المستأجر موافقة المالك.** وتفيد MLGTS (23 يونيو 2026) وDoutor Finanças (17 أغسطس 2026) بأنه منذ 1 يوليو 2026 تكفي الأغلبية البسيطة للملّاك لتركيب UPAC في مبنى فيه وحدتان على الأقل. وتذكر DECO أيضًا قيودًا محتملة تتعلق بالتراث أو البلدية، مثل المراكز التاريخية.',
           'الفائض: بحسب Doutor Finanças، يمكن بيع فائض UPAC بعقد مع مشترٍ مرخّص أو ضخّه دون مقابل. تشترط الشريحة المعفاة من الرقابة المسبقة ألّا يُضخّ أي فائض، ولذلك لا تصف المصادر المقروءة أي مقابل ضخّ لطقم مشمول بهذا الإعفاء.',
-          'ماديرا: يضع DLR n.º 9/2026/M (11 مايو 2026) نظامًا إقليميًا. تقول مادته 5 إن UPAC بقدرة 700 واط أو أقل لا تخضع للرقابة المسبقة، وإن ما يزيد على 700 واط وحتى 30 كيلوواط يحتاج إلى إخطار مسبق. لم تقرأ PromptQuorum قواعد جزر الأزور.',
+          'ماديرا: يضع DLR n.º 9/2026/M (11 مايو 2026) نظامًا إقليميًا. تقول مادته 5 إن UPAC بقدرة 700 واط أو أقل لا تخضع للرقابة المسبقة، وإن ما يزيد على 700 واط وحتى 30 كيلوواط يحتاج إلى إخطار مسبق. لم تقرأ PromptQuorum قواعد جزر الأزور. وتعرّف مادته 2(dd) القدرة المركّبة للمحطات الشمسية بأنها القدرة الاسمية للعاكس؛ وهذا تعريف خاص بماديرا، ولم تقرأ PromptQuorum تعريفًا كهذا للبر الرئيسي.',
         ],
       },
       brazil: {
@@ -502,8 +505,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب النص الموحّد للقانون Lei 14.300/2022 (مجلس النواب Câmara dos Deputados، قُرئ في 23 ديسمبر 2026)، التوليد الصغير محطة قدرتها المركّبة حتى 75 كيلوواط تيارًا متناوبًا، ولا يذكر القانون فئة للتوصيل المباشر ولا إعفاءً للأنظمة الصغيرة.** على شركات التوزيع معالجة طلبات الوصول، وتحدّد ANEEL استمارة موحّدة تُقدَّم إلى شركة التوزيع (المادة 2 وفقرتها 3).',
           'تقول صفحة ANEEL عن التوليد الموزَّع الصغير والمتوسط (عُدّلت في 9 يونيو 2026) إن REN 1.059/2023 كيّفت قواعد ANEEL مع Lei 14.300/2022 ووحّدتها في REN 1.000/2021؛ ولا تذكر الصفحة الأطقم القابلة للتوصيل. وتقول أيضًا إن تقسيم محطة إلى وحدات أصغر لتلائم حد التوليد الصغير محظور (المادة 11 الفقرة 2 من القانون؛ المادة 655-E من REN 1.000/2021).',
-          'تكتب MIT Technology Review Brasil (15 مايو 2026) أن فئة مبسّطة مماثلة لنموذج plug-and-play الأوروبي لم تظهر لألواح الشرفات الموصولة مباشرة بمقبس منزلي. ولم تجد PromptQuorum نصًّا برازيليًا يحظر هذه الأطقم ولا نصًّا من ANEEL عنها.',
-          'تكتب Olhar Digital (19 أكتوبر 2026) أن المولّد يحتاج إلى رأي وصول (parecer de acesso) وموافقة شركة التوزيع قبل توصيله، وأن التوصيل المباشر بمقبس عادي غير مسموح دونهما؛ ولا تستشهد المقالة بنص تنظيمي. وتُدرج Portaria Inmetro 140/2022، كما تعيد نشرها normasbrasil.com.br، في نطاقها العاكسات حتى 75 كيلوواط للاستخدام الكهروضوئي بما فيها أنواع العاكسات الدقيقة؛ ولم تقرأ PromptQuorum النسخة الموحّدة السارية.',
+          'وتعرض نسخة من القانون على موقع Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) أيضًا المادة 16 § 2 للمولّدات الصغيرة بقدرة مركّبة حتى 1,200 واط مع تعويض في الموقع نفسه (تخفيض القيمة الدنيا القابلة للفوترة بنسبة تصل إلى 50%)؛ أما النص الموحّد لدى Câmara فيعرض هذه الفقرة بصيغتها المعدّلة بموجب Lei 14.620/2023 للمسجّلين في CadÚnico، ولذلك لم تتمكن PromptQuorum من تأكيد أن صيغة 1,200 واط سارية. وفي الحالتين هي قاعدة فوترة وليست فئة للأطقم القابلة للتوصيل.',
+          'تكتب [MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 مايو 2026) أن فئة مبسّطة مماثلة لنموذج plug-and-play الأوروبي لم تظهر لألواح الشرفات الموصولة مباشرة بمقبس منزلي. ولم تجد PromptQuorum نصًّا برازيليًا يحظر هذه الأطقم ولا نصًّا من ANEEL عنها.',
+          'تكتب Olhar Digital (19 أكتوبر 2026) أن المولّد يحتاج إلى رأي وصول (parecer de acesso) وموافقة شركة التوزيع قبل توصيله، وأن التوصيل المباشر بمقبس عادي غير مسموح دونهما؛ وتذكر أيضًا تكييف اللوحة الكهربائية والاعتماد (homologação) شرطين، لكنها لا تستشهد بنص تنظيمي. وتُدرج Portaria Inmetro 140/2022، كما تعيد نشرها [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)، في نطاقها العاكسات حتى 75 كيلوواط للاستخدام الكهروضوئي بما فيها أنواع العاكسات الدقيقة؛ ولم تقرأ PromptQuorum النسخة الموحّدة السارية.',
         ],
         callouts: [
           { type: 'warning', text: 'لا تصف هذه الصفحة وضع البرازيل بأنه قانوني ولا غير قانوني: لم تقرأ PromptQuorum نصًّا يحسم ذلك. اسأل شركة التوزيع المحلية قبل توصيل مولّد بدارة المنزل.' },
@@ -513,9 +517,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: 'البرازيل: مشروع القانون PL 5376/2026',
         content: [
-          '**مشروع القانون PL 5376/2026، الذي قدّمه النائب José Medeiros في 15 سبتمبر 2026، سينشئ «Microgeração Solar Residencial Simplificada» للأنظمة الكهروضوئية القابلة للتوصيل؛ وعرضه مجلس النواب Câmara dos Deputados في 23 ديسمبر 2026 بانتظار تعيين مقرّر، فهو اقتراح وليس قانونًا.**',
-          'قرأت PromptQuorum نص المشروع في 23 ديسمبر 2026. تحدد المادة 3 القدرة القصوى للعاكس أو العاكس الدقيق بـ 800 VA لكل وحدة مستهلكة، وتشترط المادة 4 معدات تستوفي متطلبات Inmetro وANEEL، وتتيح المادة 6 للمستهلكين تركيب أنظمة معتمدة بأنفسهم بشروط. وتنص المادة 8 على إخطار وتسجيل إلكترونيين دون مشروع كهربائي فردي عند عدم تعديل التركيبات، وتمنح المادة 10 ANEEL مهلة 180 يومًا للتنظيم.',
-          'تعدّد المادة 9 ما لن يكون لشركات التوزيع طلبه من الأنظمة المطابقة، ومنه مشروع كهربائي كامل ودراسة أثر على الشبكة وعرض توصيل ومعاينة في الموقع وقياس إضافي. وتقول المادة 12 إنه لا يجوز لاتحادات الملّاك منع هذه الأنظمة منعًا عامًا في المنطقة المخصصة لاستخدام أحد السكان وحده، لكن يجوز لها وضع قواعد تركيب معقولة.',
+          '**مشروع القانون [PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458)، الذي قدّمه النائب José Medeiros في 15 سبتمبر 2026، يقترح إنشاء «Microgeração Solar Residencial Simplificada» للأنظمة الكهروضوئية القابلة للتوصيل؛ وعرضه مجلس النواب Câmara dos Deputados في 23 ديسمبر 2026 بانتظار تعيين مقرّر، فهو اقتراح وليس قانونًا.**',
+          'قرأت PromptQuorum [نص المشروع](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406) في 23 ديسمبر 2026. تحدد المادة 3 القدرة القصوى للعاكس أو العاكس الدقيق بـ 800 VA لكل وحدة مستهلكة، وتشترط المادة 4 معدات تستوفي متطلبات Inmetro وANEEL، وتتيح المادة 6 للمستهلكين تركيب أنظمة معتمدة بأنفسهم بشروط. وتنص المادة 8 على إخطار وتسجيل إلكترونيين دون مشروع كهربائي فردي عند عدم تعديل التركيبات، وتمنح المادة 10 ANEEL مهلة 180 يومًا للتنظيم.',
+          'تعدّد المادة 9 ما لن يكون لشركات التوزيع طلبه من الأنظمة المطابقة، ومنه مشروع كهربائي كامل ودراسة أثر على الشبكة وعرض توصيل ومعاينة في الموقع وقياس إضافي. وتقول المادة 12 إنه لا يجوز لاتحادات الملّاك منع هذه الأنظمة منعًا عامًا في المنطقة المخصصة لاستخدام أحد السكان وحده ما دامت السلامة والمعايير الفنية والهيكل والواجهة والمناطق المشتركة غير متأثرة، لكن يجوز لها وضع قواعد تركيب معقولة.',
         ],
       },
       comparison: {
@@ -523,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'مقارنة جنبًا إلى جنب',
         rows: [
           { 'الموضوع': 'الأساس القانوني', 'البرتغال': 'Decreto-Lei 15/2022 المعدّل بـ DL 130/2026', 'البرازيل': 'Lei 14.300/2022 وANEEL REN 1.000/2021 و1.059/2023' },
-          { 'الموضوع': 'ذكر الأطقم القابلة للتوصيل', 'البرتغال': 'غير مذكورة؛ DECO تطبّق قاعدة 800 واط', 'البرازيل': 'لا؛ PL 5376/2026 سيضيفها' },
+          { 'الموضوع': 'ذكر الأطقم القابلة للتوصيل', 'البرتغال': 'غير مذكورة؛ DECO تطبّق قاعدة 800 واط', 'البرازيل': 'لا؛ PL 5376/2026 يقترح إضافتها' },
           { 'الموضوع': 'قاعدة الأنظمة الصغيرة', 'البرتغال': '≤800 واط دون ضخّ: لا رقابة مسبقة', 'البرازيل': 'توليد صغير ≤75 كيلوواط؛ لا شريحة صغيرة' },
           { 'الموضوع': 'فوق ذلك', 'البرتغال': '800 واط–30 كيلوواط: إخطار مسبق', 'البرازيل': 'طلب وصول إلى شركة التوزيع' },
           { 'الموضوع': 'الفائض', 'البرتغال': 'إعفاء دون ضخّ (DECO: استهلاك منزلي)', 'البرازيل': 'أرصدة SCEE (Lei 14.300) للتوليد الصغير' },
@@ -535,17 +539,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'هل يجب تسجيل الطاقة الشمسية للشرفات في البرتغال؟', a: 'بحسب EY وPérez-Llorca عن Decreto-Lei n.º 130/2026، المقروءين في 23 ديسمبر 2026، تُعفى وحدة استهلاك ذاتي قدرتها المركّبة 800 واط أو أقل ولا تضخّ فائضًا في الشبكة من الرقابة المسبقة منذ 28 أغسطس 2026 (كان الحد 700 واط). وفوق 800 واط وحتى 30 كيلوواط تذكر Doutor Finanças إخطارًا مسبقًا. ولم تقرأ PromptQuorum نص المرسوم بقانون نفسه.' },
+          { q: 'هل يجب تسجيل الطاقة الشمسية للشرفات في البرتغال؟', a: 'بحسب EY وPérez-Llorca عن Decreto-Lei n.º 130/2026، المقروءين في 23 ديسمبر 2026، تُعفى وحدة استهلاك ذاتي قدرتها المركّبة 800 واط أو أقل ولا تضخّ فائضًا في الشبكة من الرقابة المسبقة منذ 27/28 أغسطس 2026 (تختلف المصادر؛ كان الحد 700 واط). وفوق 800 واط وحتى 30 كيلوواط تذكر Doutor Finanças إخطارًا مسبقًا. ولم تقرأ PromptQuorum نص المرسوم بقانون نفسه.' },
           { q: 'هل الطاقة الشمسية للشرفات غير قانونية في البرازيل؟', a: 'لم تجد PromptQuorum نصًّا برازيليًا يحظر الأطقم القابلة للتوصيل ولا نصًّا ينشئ فئة مبسّطة لها. وتقول MIT Technology Review Brasil (15 مايو 2026) إن هذه الفئة لم تظهر، ولا يذكر Lei 14.300/2022 ولا صفحة ANEEL فئة كهذه. وهذا ليس تقريرًا بأن الأطقم قانونية.' },
-          { q: 'ما الاعتماد المطلوب في البرازيل؟', a: 'تُدرج Portaria Inmetro 140/2022، كما تعيد نشرها normasbrasil.com.br (قُرئت في 23 ديسمبر 2026)، في نطاقها العاكسات حتى 75 كيلوواط للاستخدام الكهروضوئي بما فيها أنواع العاكسات الدقيقة؛ ولم تقرأ PromptQuorum النسخة الموحّدة السارية. ولا يذكر Lei 14.300/2022 هيئة Inmetro، فاسأل شركة التوزيع عن المستندات التي تطلبها.' },
+          { q: 'ما الاعتماد المطلوب في البرازيل؟', a: 'تُدرج Portaria Inmetro 140/2022، كما تعيد نشرها [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) (قُرئت في 23 ديسمبر 2026)، في نطاقها العاكسات حتى 75 كيلوواط للاستخدام الكهروضوئي بما فيها أنواع العاكسات الدقيقة؛ ولم تقرأ PromptQuorum النسخة الموحّدة السارية. ولا يذكر Lei 14.300/2022 هيئة Inmetro، فاسأل شركة التوزيع عن المستندات التي تطلبها.' },
           { q: 'أيهما أسهل في الالتزام: البرتغال أم البرازيل؟', a: 'في المصادر المقروءة تذكر البرتغال حدًّا للوحدات الصغيرة (800 واط دون ضخّ في الشبكة) ولا تذكر البرازيل حدًّا للأطقم القابلة للتوصيل. ولم تقرأ PromptQuorum مصدرًا عن الإنفاذ في أي من البلدين. وتثير الشرفة في اتحاد ملّاك أسئلة موافقة خاصة في البرتغال (DECO PROteste) وفي البرازيل بحسب Olhar Digital.' },
           { q: 'هل يوجد حد للقدرة للأنظمة الصغيرة في البرازيل؟', a: 'ليس في المصادر المقروءة: يعرّف Lei 14.300/2022 التوليد الصغير حتى 75 كيلوواط تيارًا متناوبًا دون شريحة أدنى. وسيحدّد مشروع PL 5376/2026 قدرة 800 VA للعاكس للأنظمة القابلة للتوصيل إذا أُقرّ؛ وكان في 23 ديسمبر 2026 ينتظر تعيين مقرّر.' },
           { q: 'ماذا يعني «دون ضخّ في الشبكة» في الإعفاء البرتغالي؟', a: 'يقول ملخص EY إن الإعفاء يشمل المشاريع التي تستبعد ضخّ الفائض في الشبكة العامة. وتقول DECO PROteste إن على المستهلك ضمان استهلاك الكهرباء في الموقع، مثلًا عبر أحمال ثابتة كالثلاجات والموجّهات. ولم تقرأ PromptQuorum قاعدة عن كيفية تحقيق الطقم لذلك؛ اسأل الفني أو E-REDES.' },
           { q: 'هل يمكنني بيع الفائض أو الحصول على مقابل ضخّ في البرتغال؟', a: 'بحسب Doutor Finanças (17 أغسطس 2026)، يمكن بيع فائض UPAC بعقد مع مشترٍ مرخّص أو ضخّه دون مقابل. وتشترط الشريحة المعفاة من الرقابة المسبقة ألّا يُضخّ فائض، ولذلك لا تصف المصادر المقروءة مقابل ضخّ لطقم كهذا.' },
           { q: 'هل أحتاج إلى موافقة اتحاد الملّاك في البرتغال؟', a: 'تقول DECO PROteste (17 أغسطس 2026) إنها قد تلزم إذا كانت الشرفة جزءًا مشتركًا، وتفيد MLGTS (23 يونيو 2026) بأنه منذ 1 يوليو 2026 تكفي الأغلبية البسيطة للملّاك لتركيب UPAC في مبنى فيه وحدتان على الأقل. وقد يحتاج المستأجر أيضًا إلى موافقة المالك.' },
           { q: 'هل تغيّر حد البرتغال في 2026؟', a: 'نعم. بحسب EY، يرفع Decreto-Lei n.º 130/2026 (نُشر في 29 يونيو 2026) حد الإعفاء من 700 إلى 800 واط؛ وتذكر Pérez-Llorca وDoutor Finanças تاريخ 28 أغسطس 2026 لبدء السريان وتذكر EY 27 أغسطس. وتلاحظ Pérez-Llorca أن المرسوم بقانون يعيد صياغة أربع مواد كان Lei n.º 29/2026 قد غيّرها قبل ستة أيام، فاسأل DGEG أو محاميًا عن الصياغة السارية.' },
-          { q: 'ما مشروع القانون PL 5376/2026؟', a: 'مشروع قدّمه النائب José Medeiros في 15 سبتمبر 2026 إلى Câmara dos Deputados. وبحسب نصه، المقروء في 23 ديسمبر 2026، سينشئ Microgeração Solar Residencial Simplificada بقدرة قصوى للعاكس 800 VA ومعدات معتمدة وتسجيلًا إلكترونيًا. ولم يُصوَّت عليه وكان ينتظر مقرّرًا.' },
-          { q: 'هل تدفع البرازيل مقابل الكهرباء الفائضة؟', a: 'يعرّف Lei 14.300/2022 نظام تعويض الطاقة الكهربائية (SCEE): الطاقة التي تضخّها وحدة توليد صغيرة أو متوسطة تُعار مجانًا لشركة التوزيع المحلية ثم تُقاصّ مع الاستهلاك أو تُسجَّل رصيدًا. ولم تقرأ PromptQuorum شيئًا عن كيفية تطبيق ذلك على طقم قابل للتوصيل.' },
+          { q: 'ما مشروع القانون PL 5376/2026؟', a: 'مشروع قدّمه النائب José Medeiros في 15 سبتمبر 2026 إلى Câmara dos Deputados. وبحسب نصه، المقروء في 23 ديسمبر 2026، يقترح إنشاء Microgeração Solar Residencial Simplificada بقدرة قصوى للعاكس 800 VA ومعدات معتمدة وتسجيلًا إلكترونيًا. ولم يُصوَّت عليه وكان ينتظر مقرّرًا.' },
+          { q: 'هل تدفع البرازيل مقابل الكهرباء الفائضة؟', a: 'يعرّف Lei 14.300/2022 نظام تعويض الطاقة الكهربائية (SCEE): الطاقة التي تضخّها وحدة توليد صغيرة أو متوسطة تُعار مجانًا لشركة التوزيع المحلية ثم تُقاصّ مع الاستهلاك أو تُسجَّل رصيدًا. ويقترح مشروع PL 5376/2026 (المادة 11 من نصه المقروء في 23 ديسمبر 2026) دمج الفئة الجديدة في SCEE بالقدر المناسب ومعالجة الفائض وفق قواعد التوليد الصغير؛ وهو ليس قانونًا.' },
         ],
       },
       relatedReading: {
@@ -574,13 +578,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'ポルトガルとブラジルでバルコニーソーラーの法的状況を調べている購入検討者',
     primaryTerm: 'バルコニーソーラー',
     targetKeywords: ['ブラジル バルコニー ソーラー', 'ポルトガル バルコニーソーラー 800W', 'ブラジル プラグインソーラー 規制', 'energia solar de varanda legal portugal'],
-    leadAnswerBlock: '**EYとPérez-Llorca（2026年12月23日に読み取り）によると、ポルトガルは2026年8月28日から、逆潮流しない800Wまでの自家消費設備を事前審査の対象外としています。ブラジルでプラグイン式キットを挙げる文書は見つからず、法案PL 5376/2026が区分を新設する内容です。**',
+    leadAnswerBlock: '**EYとPérez-Llorca（2026年12月23日に読み取り）によると、ポルトガルは2026年8月27日または28日（情報源により異なる）から、逆潮流しない800Wまでの自家消費設備を事前審査の対象外としています。ブラジルでプラグイン式キットを挙げる文書は見つからず、法案PL 5376/2026が区分を新設する内容です。**',
     quickAnswerTop: {
       ja: {
         question: 'ポルトガルとブラジルでバルコニーソーラーは合法ですか？',
-        answer: 'ポルトガル：EY（2026年6月30日）とPérez-Llorcaによると（2026年12月23日に読み取り）、公共系統へ余剰を逆潮流しない設備容量800W以下の自家消費設備は、2026年8月28日から事前審査の対象外です。DECO PROtesteはこの規則をバルコニー用キットに当てはめています。ブラジル：PromptQuorumは、プラグイン式キットを禁止する文書も簡易区分を設ける文書も見つけられませんでした。MIT Technology Review Brasil（2026年5月15日）はそのような区分は生まれていないと書き、法案PL 5376/2026（2026年9月15日提出、未採決）は区分を新設する内容です。',
+        answer: 'ポルトガル：EY（2026年6月30日）とPérez-Llorcaによると（2026年12月23日に読み取り）、公共系統へ余剰を逆潮流しない設備容量800W以下の自家消費設備は、2026年8月27日または28日（情報源により異なる）から事前審査の対象外です。DECO PROtesteはこの規則をバルコニー用キットに当てはめています。ブラジル：PromptQuorumは、プラグイン式キットを禁止する文書も簡易区分を設ける文書も見つけられませんでした。MIT Technology Review Brasil（2026年5月15日）はそのような区分は生まれていないと書き、法案PL 5376/2026（2026年9月15日提出、未採決）は区分を新設する内容です。',
         bullets: [
-          'ポルトガル：逆潮流しない設備容量800W以下の設備は、2026年8月28日から事前審査の対象外（以前は700W）。EYとPérez-LlorcaによるDecreto-Lei n.º 130/2026の解説による',
+          'ポルトガル：逆潮流しない設備容量800W以下の設備は、2026年8月27日または28日（情報源により異なる）から事前審査の対象外（以前は700W）。EYとPérez-LlorcaによるDecreto-Lei n.º 130/2026の解説による',
           'ポルトガル：800W超30kWまでは事前届出（comunicação prévia）の対象。Doutor Finanças（2026年8月17日）による',
           'ポルトガル：DECO PROteste（2026年8月17日）は、この免除の対象となるキットは発電量をすべて自宅で使う必要があると書いています',
           'ブラジル：Lei 14.300/2022は小規模発電（マイクロジェネレーション）を交流75kWまでと定め、プラグイン区分は挙げていません。ANEELのページ（2026年12月23日に読み取り）も挙げていません',
@@ -604,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'ポルトガル：EY（2026年6月30日）とPérez-Llorcaによると、Decreto-Lei n.º 130/2026は、余剰を系統へ逆潮流しない設備容量800W以下の自家消費設備を事前審査の対象外としています。2026年8月28日より前の上限は700Wでした。',
+          'ポルトガル：EY（2026年6月30日）とPérez-Llorcaによると、Decreto-Lei n.º 130/2026は、余剰を系統へ逆潮流しない設備容量800W以下の自家消費設備を事前審査の対象外としています。2026年8月27日または28日（情報源により異なる）より前の上限は700Wでした。',
           'ポルトガル：800W超30kWまでは、Doutor Finanças（2026年8月17日）が事前届出（comunicação prévia）を挙げています。DECO PROteste（2026年8月17日）は、それより大きな設備には有資格の施工者とDGEGへの通知が必要と書いています。',
           'ポルトガル：読み取った情報源は「設備容量」と書くだけで、パネル側かインバーター側かは示していません。パネルがインバーター出力を上回るキットは、DGEGまたはE-REDESに確認するのが無難です。',
           'ブラジル：Lei 14.300/2022の統合条文（2026年12月23日に読み取り）は、小規模発電を交流75kWまでと定め、プラグイン区分も小規模システム向けの段階も含んでいません。',
@@ -631,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DECO PROteste（2026年8月17日）によると、バルコニーが共用部分の場合はキットの設置に管理組合の承認が必要になることがあり、賃貸住宅では貸主の同意が必要になることがあります。** MLGTS（2026年6月23日）とDoutor Finanças（2026年8月17日）は、2026年7月1日から、2戸以上の建物でUPACを設置するには所有者の単純過半数で足りると伝えています。DECOは、歴史的中心部など、文化財や自治体による制限の可能性にも触れています。',
           '余剰電力：Doutor Finançasによると、UPACの余剰は認可された買い手との契約で売却するか、無償で逆潮流できます。事前審査なしの区分では余剰を逆潮流しないことが条件のため、読み取った情報源には、この免除の対象となるキットへの買取支払いの記述はありません。',
-          'マデイラ：DLR n.º 9/2026/M（2026年5月11日）は地域独自の制度を定めています。第5条は、700W以下のUPACは事前審査の対象外、700W超30kWまでは事前届出が必要と書いています。PromptQuorumはアソーレス諸島の規則は読み取っていません。',
+          'マデイラ：DLR n.º 9/2026/M（2026年5月11日）は地域独自の制度を定めています。第5条は、700W以下のUPACは事前審査の対象外、700W超30kWまでは事前届出が必要と書いています。PromptQuorumはアソーレス諸島の規則は読み取っていません。また第2条(dd)は、太陽光発電設備の設備容量をインバーターの定格出力と定義しています。これはマデイラの定義で、PromptQuorumは本土についてこのような定義を読み取っていません。',
         ],
       },
       brazil: {
@@ -640,8 +644,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Lei 14.300/2022の統合条文（Câmara dos Deputados、2026年12月23日に読み取り）によると、小規模発電（micro-generação）は設備容量が交流75kW以下の発電所で、法律はプラグイン区分も小規模システム向けの免除も挙げていません。** 配電事業者は接続申請を処理する必要があり、ANEELは配電事業者に提出する標準様式を定めています（第2条とその第3項）。',
           'ANEELの分散型小規模・中規模発電のページ（2026年6月9日に修正）は、REN 1.059/2023がANEELの規則をLei 14.300/2022に合わせて改め、REN 1.000/2021に統合したと書いており、プラグイン式キットには触れていません。また、小規模発電の上限に収めるために発電所を小さな単位に分割することは禁止されていると書いています（同法第11条第2項、REN 1.000/2021第655-E条）。',
-          'MIT Technology Review Brasil（2026年5月15日）は、家庭のコンセントに直接つなぐバルコニー用パネルについて、ヨーロッパのプラグアンドプレイ方式に相当する簡易区分は生まれていないと書いています。PromptQuorumは、これらのキットを禁止するブラジルの文書も、ANEELの関連文書も見つけられませんでした。',
-          'Olhar Digital（2026年10月19日）は、発電機は接続前にアクセス意見書（parecer de acesso）と配電事業者の承認が必要で、これなしに通常のコンセントへ直接接続することは認められないと書いています。記事は規制本文を挙げていません。Portaria Inmetro 140/2022は、normasbrasil.com.brの転載によると、マイクロインバーター型を含む75kWまでの太陽光用インバーターを対象範囲に挙げています。PromptQuorumは現行の統合版を読み取っていません。',
+          'Planaltoのサイトにある法律の写し（[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)）には、同一の場所で補償を受ける設置容量1,200Wまでのマイクロ発電者向けのArt. 16 § 2（最低請求額を最大50%減額）も表示されますが、下院の統合版テキストでは、この項はLei 14.620/2023で改正されたCadÚnico登録者向けの条文になっているため、PromptQuorumは1,200Wの文言が現行かどうかを確認できませんでした。いずれにしても、これは料金請求の規則であり、プラグイン式キットの区分ではありません。',
+          '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/)（2026年5月15日）は、家庭のコンセントに直接つなぐバルコニー用パネルについて、ヨーロッパのプラグアンドプレイ方式に相当する簡易区分は生まれていないと書いています。PromptQuorumは、これらのキットを禁止するブラジルの文書も、ANEELの関連文書も見つけられませんでした。',
+          'Olhar Digital（2026年10月19日）は、発電機は接続前にアクセス意見書（parecer de acesso）と配電事業者の承認が必要で、これなしに通常のコンセントへ直接接続することは認められないと書いています。記事は配電盤の適合化と認証（homologação）も条件に挙げていますが、規制本文は挙げていません。Portaria Inmetro 140/2022は、[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)の転載によると、マイクロインバーター型を含む75kWまでの太陽光用インバーターを対象範囲に挙げています。PromptQuorumは現行の統合版を読み取っていません。',
         ],
         callouts: [
           { type: 'warning', text: 'このページは、ブラジルの状況を合法とも違法とも呼びません。PromptQuorumは、それを決める文書を読み取っていません。発電機を家庭の回路につなぐ前に、地元の配電事業者に確認してください。' },
@@ -651,9 +656,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: 'ブラジル：法案PL 5376/2026',
         content: [
-          '**法案PL 5376/2026は、José Medeiros議員が2026年9月15日に提出したもので、プラグイン式太陽光システム向けの「Microgeração Solar Residencial Simplificada」を新設する内容です。Câmara dos Deputadosでは2026年12月23日時点で報告者の指名待ちと表示されており、法律ではなく提案です。**',
-          'PromptQuorumは2026年12月23日に法案本文を読み取りました。第3条は需要家1件あたりのインバーターまたはマイクロインバーターの最大出力を800 VAとし、第4条はInmetroとANEELの要件を満たす機器を求め、第6条は条件付きで消費者が認証済みシステムを自分で設置することを認めています。第8条は、設備を改変しない場合に個別の電気設計図なしで電子的な通知と登録を行うことを定め、第10条はANEELに規則化のための180日を与えています。',
-          '第9条は、適合するシステムについて配電事業者がもう求められなくなる事項を挙げています。完全な電気設計図、系統影響調査、接続見積り、現地検査、追加の計量などです。第12条は、管理組合が居住者の専用使用部分での設置を一律に禁止することはできないが、合理的な設置ルールは定められると書いています。',
+          '**法案[PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458)は、José Medeiros議員が2026年9月15日に提出したもので、プラグイン式太陽光システム向けの「Microgeração Solar Residencial Simplificada」を新設する内容です。Câmara dos Deputadosでは2026年12月23日時点で報告者の指名待ちと表示されており、法律ではなく提案です。**',
+          'PromptQuorumは2026年12月23日に[法案本文](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406)を読み取りました。第3条は需要家1件あたりのインバーターまたはマイクロインバーターの最大出力を800 VAとし、第4条はInmetroとANEELの要件を満たす機器を求め、第6条は条件付きで消費者が認証済みシステムを自分で設置することを認めています。第8条は、設備を改変しない場合に個別の電気設計図なしで電子的な通知と登録を行うことを定め、第10条はANEELに規則化のための180日を与えています。',
+          '第9条は、適合するシステムについて配電事業者がもう求められなくなる事項を挙げています。完全な電気設計図、系統影響調査、接続見積り、現地検査、追加の計量などです。第12条は、管理組合が居住者の専用使用部分での設置を、安全性、技術基準、構造と外壁、共用部分に影響がない限り一律に禁止することはできないが、合理的な設置ルールは定められると書いています。',
         ],
       },
       comparison: {
@@ -673,17 +678,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'ポルトガルでバルコニーソーラーを登録する必要はありますか？', a: 'EYとPérez-LlorcaによるDecreto-Lei n.º 130/2026の解説（2026年12月23日に読み取り）によると、余剰を系統へ逆潮流しない設備容量800W以下の自家消費設備は、2026年8月28日から事前審査の対象外です（以前は700W）。800W超30kWまでは、Doutor Finançasが事前届出を挙げています。PromptQuorumは政令の本文自体は読み取っていません。' },
+          { q: 'ポルトガルでバルコニーソーラーを登録する必要はありますか？', a: 'EYとPérez-LlorcaによるDecreto-Lei n.º 130/2026の解説（2026年12月23日に読み取り）によると、余剰を系統へ逆潮流しない設備容量800W以下の自家消費設備は、2026年8月27日または28日（情報源により異なる）から事前審査の対象外です（以前は700W）。800W超30kWまでは、Doutor Finançasが事前届出を挙げています。PromptQuorumは政令の本文自体は読み取っていません。' },
           { q: 'ブラジルではバルコニーソーラーは違法ですか？', a: 'PromptQuorumは、プラグイン式キットを禁止するブラジルの文書も、簡易区分を設ける文書も見つけられませんでした。MIT Technology Review Brasil（2026年5月15日）はそのような区分は生まれていないと書いており、Lei 14.300/2022もANEELのページも区分を挙げていません。これはキットが合法だという主張ではありません。' },
-          { q: 'ブラジルではどの認証が適用されますか？', a: 'Portaria Inmetro 140/2022は、normasbrasil.com.brの転載（2026年12月23日に読み取り）によると、マイクロインバーター型を含む75kWまでの太陽光用インバーターを対象範囲に挙げています。PromptQuorumは現行の統合版を読み取っていません。Lei 14.300/2022はInmetroに触れていないため、配電事業者にどの書類が必要か確認してください。' },
-          { q: 'ポルトガルとブラジルでは、どちらが守りやすいですか？', a: '読み取った情報源では、ポルトガルは小規模設備のしきい値（800W、系統への逆潮流なし）を示し、ブラジルはプラグイン式キット向けのしきい値を示していません。どちらの国でも、運用面の取り締まりに関する情報源は読み取っていません。日本については、自然エネルギー財団のロードマップ（2026年6月、2026年12月23日に読み取り）が、家庭用コンセントへの直接接続は制度上想定されていないと書いています。詳しくは[日本の現状レポート](/ja/balcony-solar/balcony-solar-japan-status-2027)を参照してください。' },
+          { q: 'ブラジルではどの認証が適用されますか？', a: 'Portaria Inmetro 140/2022は、[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)の転載（2026年12月23日に読み取り）によると、マイクロインバーター型を含む75kWまでの太陽光用インバーターを対象範囲に挙げています。PromptQuorumは現行の統合版を読み取っていません。Lei 14.300/2022はInmetroに触れていないため、配電事業者にどの書類が必要か確認してください。' },
+          { q: 'ポルトガルとブラジルでは、どちらが守りやすいですか？', a: '読み取った情報源では、ポルトガルは小規模設備のしきい値（800W、系統への逆潮流なし）を示し、ブラジルはプラグイン式キット向けのしきい値を示していません。どちらの国でも、運用面の取り締まりに関する情報源は読み取っていません。日本については、[Selectra Japan](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving)（2026年12月9日更新、2026年12月24日に読み取り）が、自然エネルギー財団の指摘として、家庭のコンセントに発電した電気を流すことは系統連系にあたり、電力会社の許可なく逆潮流させることは認められていないと説明しています。詳しくは[日本でバルコニーソーラーは合法?2027年ステータスレポート](/ja/balcony-solar/balcony-solar-japan-status-2027)を参照してください。' },
           { q: 'ブラジルには小規模システム向けのワット数のしきい値がありますか？', a: '読み取った情報源にはありません。Lei 14.300/2022は小規模発電を交流75kWまでと定め、それより下の段階はありません。法案PL 5376/2026は、可決されればプラグイン式システムのインバーター出力を800 VAとする内容です。2026年12月23日時点では報告者の指名待ちでした。' },
           { q: 'ポルトガルの免除でいう「系統への逆潮流なし」とは何ですか？', a: 'EYの要約は、免除は公共系統への余剰の逆潮流を除外するプロジェクトが対象だと書いています。DECO PROtesteは、冷蔵庫やルーターなどの常時負荷により、電力が現地で消費されるよう消費者が確保する必要があると書いています。キットがそれをどう実現すべきかという規則はPromptQuorumは読み取っていません。施工者またはE-REDESに確認してください。' },
           { q: 'ポルトガルで余剰電力を売ったり、買取支払いを受けたりできますか？', a: 'Doutor Finanças（2026年8月17日）によると、UPACの余剰は認可された買い手との契約で売却するか、無償で逆潮流できます。事前審査なしの区分では余剰を逆潮流しないことが条件のため、読み取った情報源には、そのようなキットへの買取支払いの記述はありません。' },
           { q: 'ポルトガルでは管理組合の承認が必要ですか？', a: 'DECO PROteste（2026年8月17日）は、バルコニーが共用部分の場合は必要になることがあると書いています。MLGTS（2026年6月23日）は、2026年7月1日から、2戸以上の建物でUPACを設置するには所有者の単純過半数で足りると伝えています。借主は貸主の同意も必要になることがあります。' },
           { q: 'ポルトガルの上限は2026年に変わりましたか？', a: 'はい。EYによると、Decreto-Lei n.º 130/2026（2026年6月29日公布）は免除の上限を700Wから800Wに引き上げます。適用日は、Pérez-LlorcaとDoutor Finançasでは2026年8月28日、EYでは8月27日です。Pérez-Llorcaは、この政令がLei n.º 29/2026の6日前の改正対象だった4つの条文を書き換えているとも書いています。どの文言が適用されるかはDGEGか弁護士に確認してください。' },
           { q: '法案PL 5376/2026とは何ですか？', a: 'José Medeiros議員が2026年9月15日にCâmara dos Deputadosへ提出した法案です。本文（2026年12月23日に読み取り）によると、インバーター最大出力800 VA、認証済み機器、電子登録を備えたMicrogeração Solar Residencial Simplificadaを新設する内容です。未採決で、報告者の指名待ちでした。' },
-          { q: 'ブラジルは余剰電力に対価を支払いますか？', a: 'Lei 14.300/2022は電力補償システム（SCEE）を定めています。小規模・中規模発電設備が逆潮流した電力は、地元の配電事業者に無償で貸し出され、後で消費量と相殺されるか、クレジットとして計上されます。これがプラグイン式キットにどう適用されるかについては、PromptQuorumは何も読み取っていません。' },
+          { q: 'ブラジルは余剰電力に対価を支払いますか？', a: 'Lei 14.300/2022は電力補償システム（SCEE）を定めています。小規模・中規模発電設備が逆潮流した電力は、地元の配電事業者に無償で貸し出され、後で消費量と相殺されるか、クレジットとして計上されます。法案PL 5376/2026（第11条、2026年12月23日に読み取り）は、新しい区分を必要な範囲でSCEEに組み込み、余剰電力を小規模発電の規則に従って扱うとする内容で、法律ではありません。' },
         ],
       },
       relatedReading: {
@@ -703,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/balcony-solar-portugal-brazil-overview-hero-zh.webp',
     title: '葡萄牙与巴西的阳台光伏：法律状况对比',
     seoTitle: '葡萄牙与巴西的阳台光伏规则对比（2026年法律现状）',
-    intro: '据律师事务所对Decreto-Lei n.º 130/2026的解读（读取于2026年12月23日），葡萄牙对不向电网倒送电的800W以内自发自用设备免除事前监管。在巴西，PromptQuorum没有找到提及插电式套件的文本；法案PL 5376/2026将为其新设类别。',
+    intro: '据律师事务所对Decreto-Lei n.º 130/2026的解读（读取于2026年12月23日），葡萄牙对不向电网倒送电的800W以内自发自用设备免除事前监管。在巴西，PromptQuorum没有找到提及插电式套件的文本；法案PL 5376/2026（尚未表决）拟为其新设类别。',
     metaDescription: '据律所资料，葡萄牙对不向电网倒送电的800W以内设备免除事前监管；巴西没有插电式专门类别，法案PL 5376/2026尚未表决，仍在等待指定报告人。',
     publishDate: '2026-07-02',
     dateModified: '2026-12-23',
@@ -712,13 +717,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '正在了解葡萄牙和巴西阳台光伏法律状况的购买者',
     primaryTerm: '阳台光伏',
     targetKeywords: ['葡萄牙阳台光伏', '巴西阳台光伏合法吗', '葡萄牙 800W 插电式光伏', 'energia solar de varanda legal portugal'],
-    leadAnswerBlock: '**据EY和Pérez-Llorca（读取于2026年12月23日），葡萄牙自2026年8月28日起，对不向电网倒送电的800W以内自发自用设备免除事前监管。PromptQuorum没有找到巴西提及插电式套件的文本；法案PL 5376/2026将新设一个类别。**',
+    leadAnswerBlock: '**据EY和Pérez-Llorca（读取于2026年12月23日），葡萄牙自2026年8月27/28日（来源说法不一）起，对不向电网倒送电的800W以内自发自用设备免除事前监管。PromptQuorum没有找到巴西提及插电式套件的文本；法案PL 5376/2026（尚未表决）拟新设一个类别。**',
     quickAnswerTop: {
       zh: {
         question: '阳台光伏在葡萄牙和巴西合法吗？',
-        answer: '葡萄牙：据EY（2026年6月30日）和Pérez-Llorca（读取于2026年12月23日），装机容量800W以内且不向公共电网倒送余电的自发自用设备，自2026年8月28日起免除事前监管；DECO PROteste将这一规则用于阳台套件。巴西：PromptQuorum没有找到禁止插电式套件的文本，也没有找到为其设立简化类别的文本；MIT Technology Review Brasil（2026年5月15日）写道这类简化类别尚未出现，法案PL 5376/2026（2026年9月15日提交，尚未表决）将设立该类别。',
+        answer: '葡萄牙：据EY（2026年6月30日）和Pérez-Llorca（读取于2026年12月23日），装机容量800W以内且不向公共电网倒送余电的自发自用设备，自2026年8月27/28日（来源说法不一）起免除事前监管；DECO PROteste将这一规则用于阳台套件。巴西：PromptQuorum没有找到禁止插电式套件的文本，也没有找到为其设立简化类别的文本；MIT Technology Review Brasil（2026年5月15日）写道这类简化类别尚未出现，法案PL 5376/2026（2026年9月15日提交，尚未表决）拟设立该类别。',
         bullets: [
-          '葡萄牙：装机容量800W以内且不向电网倒送电的设备，自2026年8月28日起免除事前监管（此前为700W），依据EY和Pérez-Llorca对Decreto-Lei n.º 130/2026的解读',
+          '葡萄牙：装机容量800W以内且不向电网倒送电的设备，自2026年8月27/28日（来源说法不一）起免除事前监管（此前为700W），依据EY和Pérez-Llorca对Decreto-Lei n.º 130/2026的解读',
           '葡萄牙：超过800W至30kW适用事前申报（comunicação prévia），据Doutor Finanças（2026年8月17日）',
           '葡萄牙：DECO PROteste（2026年8月17日）写道，适用该免除的套件必须在家中用完全部发电量',
           '巴西：Lei 14.300/2022将微型发电定义为交流75kW以内，没有提及插电式类别；ANEEL页面（读取于2026年12月23日）同样没有提及',
@@ -742,12 +747,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '葡萄牙：据EY（2026年6月30日）和Pérez-Llorca，Decreto-Lei n.º 130/2026对不向电网倒送余电的800W以内自发自用设备免除事前监管；2026年8月28日之前上限为700W。',
+          '葡萄牙：据EY（2026年6月30日）和Pérez-Llorca，Decreto-Lei n.º 130/2026对不向电网倒送余电的800W以内自发自用设备免除事前监管；2026年8月27/28日（来源说法不一）之前上限为700W。',
           '葡萄牙：超过800W至30kW，Doutor Finanças（2026年8月17日）提到事前申报（comunicação prévia）；DECO PROteste（2026年8月17日）称更大的系统需要合格安装人员并向DGEG报告。',
           '葡萄牙：所读来源只写“装机容量”，没有说明按组件还是按逆变器计算；若组件功率高于逆变器额定功率，建议向DGEG或E-REDES询问。',
           '巴西：Lei 14.300/2022的合并文本（读取于2026年12月23日）将微型发电定义为交流75kW以内，不含插电式类别，也没有小型系统的单独档位。',
           '巴西：MIT Technology Review Brasil（2026年5月15日）写道，插在插座上的阳台组件尚未出现简化类别；PromptQuorum没有找到巴西禁止它们的文本。',
-          '巴西：法案PL 5376/2026将为插电式系统设定800 VA逆变器功率和电子登记；它是尚未表决的提案，不是法律。',
+          '巴西：法案PL 5376/2026拟为插电式系统设定800 VA逆变器功率和电子登记；它是尚未表决的提案，不是法律。',
         ],
       },
       portugal: {
@@ -769,7 +774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**据DECO PROteste（2026年8月17日），如果阳台属于共有部分，安装套件可能需要业主管理机构批准；租住的住房可能需要房东同意。** MLGTS（2026年6月23日）和Doutor Finanças（2026年8月17日）称，自2026年7月1日起，在至少有两个单元的楼宇中安装UPAC只需业主简单多数同意。DECO还提到可能存在历史保护或市政方面的限制，例如在历史城区。',
           '余电：据Doutor Finanças，UPAC的余电可通过合同卖给获许可的买方，或无偿倒送。免除事前监管的档位要求不得倒送余电，因此所读来源没有为适用该免除的套件描述上网电价支付。',
-          '马德拉：DLR n.º 9/2026/M（2026年5月11日）设立了地区性制度。其第5条称，700W以内的UPAC不受事前监管，超过700W至30kW需要事前申报。PromptQuorum没有读取亚速尔群岛的规则。',
+          '马德拉：DLR n.º 9/2026/M（2026年5月11日）设立了地区性制度。其第5条称，700W以内的UPAC不受事前监管，超过700W至30kW需要事前申报。PromptQuorum没有读取亚速尔群岛的规则。其第2条(dd)将光伏电站的装机容量定义为逆变器的额定功率；这是马德拉的定义，PromptQuorum没有读取到本土的此类定义。',
         ],
       },
       brazil: {
@@ -778,8 +783,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**据Lei 14.300/2022的合并文本（Câmara dos Deputados，读取于2026年12月23日），微型发电是装机容量不超过交流75kW的电站，该法没有提及插电式类别，也没有为小型系统设立豁免。** 配电公司须处理接入申请，ANEEL规定向配电公司提交的标准表格（第2条及其第3款）。',
           'ANEEL关于分布式微型和小型发电的页面（2026年6月9日修改）称，REN 1.059/2023使ANEEL规则与Lei 14.300/2022一致，并合并入REN 1.000/2021；该页面没有提及插电式套件。页面还称，为符合微型发电上限而把电站拆分成更小单元是被禁止的（该法第11条第2款；REN 1.000/2021第655-E条）。',
-          'MIT Technology Review Brasil（2026年5月15日）写道，对于直接插在家用插座上的阳台组件，尚未出现相当于欧洲即插即用模式的简化类别。PromptQuorum没有找到巴西禁止这类套件的文本，也没有找到ANEEL的相关文本。',
-          'Olhar Digital（2026年10月19日）写道，发电装置在接入前需要接入意见（parecer de acesso）和配电公司批准，没有这些就不得直接接入普通插座；该文章没有引用监管文本。据normasbrasil.com.br转载，Portaria Inmetro 140/2022的适用范围包括含微型逆变器类型在内的75kW以内光伏逆变器；PromptQuorum没有读取现行合并版本。',
+          'Planalto网站上的法律文本（[Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)）还显示了第16条第2款，针对在同一地点补偿、装机容量不超过1,200W的微型发电者（最低计费额最多减免50%）；但众议院（Câmara）的合并文本中，该款是经Lei 14.620/2023修订、针对CadÚnico登记者的版本，因此PromptQuorum无法确认1,200W的表述是否现行。无论如何，这是计费规则，不是插电式套件的类别。',
+          '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/)（2026年5月15日）写道，对于直接插在家用插座上的阳台组件，尚未出现相当于欧洲即插即用模式的简化类别。PromptQuorum没有找到巴西禁止这类套件的文本，也没有找到ANEEL的相关文本。',
+          'Olhar Digital（2026年10月19日）写道，发电装置在接入前需要接入意见（parecer de acesso）和配电公司批准，没有这些就不得直接接入普通插座；该文章还把配电箱的适配和认证（homologação）列为条件，但没有引用监管文本。据[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)转载，Portaria Inmetro 140/2022的适用范围包括含微型逆变器类型在内的75kW以内光伏逆变器；PromptQuorum没有读取现行合并版本。',
         ],
         callouts: [
           { type: 'warning', text: '本页不把巴西的情况称为合法或非法：PromptQuorum没有读取能够裁定此事的文本。把发电装置接入家庭线路之前，请先询问当地配电公司。' },
@@ -789,9 +795,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: '巴西：法案PL 5376/2026',
         content: [
-          '**法案PL 5376/2026由议员José Medeiros于2026年9月15日提交，将为插电式光伏系统设立“Microgeração Solar Residencial Simplificada”；Câmara dos Deputados在2026年12月23日显示其正在等待指定报告人，因此它是提案，不是法律。**',
-          'PromptQuorum于2026年12月23日读取了法案文本。第3条把每个用电单元的逆变器或微型逆变器最大功率定为800 VA，第4条要求设备满足Inmetro和ANEEL的要求，第6条允许消费者在一定条件下自行安装经认证的系统。第8条规定，在不改动设施的情况下，无需单独的电气设计即可进行电子通知和登记；第10条给ANEEL 180天制定规则。',
-          '第9条列出了配电公司对合规系统将不能再要求的事项，包括完整的电气设计、电网影响研究、接入报价、现场检查和额外计量。第12条称，业主管理机构不得一概禁止住户专用区域内的此类系统，但可以制定合理的安装规则。',
+          '**法案[PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458)由议员José Medeiros于2026年9月15日提交，拟为插电式光伏系统设立“Microgeração Solar Residencial Simplificada”；Câmara dos Deputados在2026年12月23日显示其正在等待指定报告人，因此它是提案，不是法律。**',
+          'PromptQuorum于2026年12月23日读取了[法案文本](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406)。第3条把每个用电单元的逆变器或微型逆变器最大功率定为800 VA，第4条要求设备满足Inmetro和ANEEL的要求，第6条允许消费者在一定条件下自行安装经认证的系统。第8条拟规定，在不改动设施的情况下，无需单独的电气设计即可进行电子通知和登记；第10条给ANEEL 180天制定规则。',
+          '第9条列出了配电公司对合规系统拟不得再要求的事项，包括完整的电气设计、电网影响研究、接入报价、现场检查和额外计量。第12条称，只要不影响安全、技术规范、结构与外立面和公共区域，业主管理机构不得一概禁止住户专用区域内的此类系统，但可以制定合理的安装规则。',
         ],
       },
       comparison: {
@@ -799,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '对比一览',
         rows: [
           { '项目': '法律依据', '葡萄牙': 'Decreto-Lei 15/2022（经DL 130/2026修订）', '巴西': 'Lei 14.300/2022；ANEEL REN 1.000/2021、1.059/2023' },
-          { '项目': '是否提及插电式套件', '葡萄牙': '未提及；DECO适用800W规则', '巴西': '否；PL 5376/2026将新增' },
+          { '项目': '是否提及插电式套件', '葡萄牙': '未提及；DECO适用800W规则', '巴西': '否；PL 5376/2026拟新增' },
           { '项目': '小型系统规则', '葡萄牙': '≤800W且不倒送：免除事前监管', '巴西': '微型发电≤75kW（交流）；无小型档' },
           { '项目': '超出后', '葡萄牙': '800W–30kW：事前申报', '巴西': '向配电公司提出接入申请' },
           { '项目': '余电', '葡萄牙': '不倒送即可免除（DECO：家中使用）', '巴西': 'SCEE抵扣额度（Lei 14.300）' },
@@ -811,17 +817,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '在葡萄牙需要登记阳台光伏吗？', a: '据EY和Pérez-Llorca对Decreto-Lei n.º 130/2026的解读（读取于2026年12月23日），装机容量800W以内且不向电网倒送余电的自发自用设备，自2026年8月28日起免除事前监管（此前为700W）。超过800W至30kW，Doutor Finanças提到事前申报。PromptQuorum没有读取该法令的原文。' },
+          { q: '在葡萄牙需要登记阳台光伏吗？', a: '据EY和Pérez-Llorca对Decreto-Lei n.º 130/2026的解读（读取于2026年12月23日），装机容量800W以内且不向电网倒送余电的自发自用设备，自2026年8月27/28日（来源说法不一）起免除事前监管（此前为700W）。超过800W至30kW，Doutor Finanças提到事前申报。PromptQuorum没有读取该法令的原文。' },
           { q: '阳台光伏在巴西违法吗？', a: 'PromptQuorum没有找到巴西禁止插电式套件的文本，也没有找到为其设立简化类别的文本。MIT Technology Review Brasil（2026年5月15日）称这类简化类别尚未出现，Lei 14.300/2022和ANEEL页面都没有提及。这并不是说这些套件合法。' },
-          { q: '在巴西适用哪种认证？', a: '据normasbrasil.com.br转载（读取于2026年12月23日），Portaria Inmetro 140/2022的适用范围包括含微型逆变器类型在内的75kW以内光伏逆变器；PromptQuorum没有读取现行合并版本。Lei 14.300/2022没有提到Inmetro，请向配电公司询问需要哪些文件。' },
+          { q: '在巴西适用哪种认证？', a: '据[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)转载（读取于2026年12月23日），Portaria Inmetro 140/2022的适用范围包括含微型逆变器类型在内的75kW以内光伏逆变器；PromptQuorum没有读取现行合并版本。Lei 14.300/2022没有提到Inmetro，请向配电公司询问需要哪些文件。' },
           { q: '葡萄牙和巴西，哪个更容易合规？', a: '在所读来源中，葡萄牙给出了小型设备的门槛（800W、不向电网倒送），巴西没有给出针对插电式套件的门槛。PromptQuorum没有读取任何一国关于执法情况的来源。位于业主管理机构下的阳台，在葡萄牙（DECO PROteste）以及据Olhar Digital在巴西，都会引出单独的批准问题。' },
           { q: '巴西对小型系统有功率门槛吗？', a: '所读来源中没有：Lei 14.300/2022将微型发电定义为交流75kW以内，没有更低的档位。法案PL 5376/2026若获通过，将为插电式系统设定800 VA的逆变器功率；截至2026年12月23日仍在等待指定报告人。' },
           { q: '葡萄牙免除中的“不向电网倒送”是什么意思？', a: 'EY的摘要称，免除适用于排除向公共电网倒送余电的项目。DECO PROteste称，用户必须确保电力在现场消费，例如冰箱或路由器这类持续负载。PromptQuorum没有读取关于套件应如何做到这一点的规则；请询问安装人员或E-REDES。' },
           { q: '在葡萄牙可以出售余电或获得上网电价支付吗？', a: '据Doutor Finanças（2026年8月17日），UPAC的余电可通过合同卖给获许可的买方，或无偿倒送。免除事前监管的档位要求不得倒送余电，因此所读来源没有为这类套件描述上网电价支付。' },
           { q: '在葡萄牙需要业主管理机构批准吗？', a: 'DECO PROteste（2026年8月17日）称，若阳台属于共有部分，可能需要；MLGTS（2026年6月23日）称，自2026年7月1日起，在至少有两个单元的楼宇中安装UPAC只需业主简单多数同意。租户还可能需要房东同意。' },
           { q: '葡萄牙的上限在2026年变了吗？', a: '是的。据EY，Decreto-Lei n.º 130/2026（2026年6月29日公布）把免除上限从700W提高到800W；Pérez-Llorca和Doutor Finanças给出的适用日期是2026年8月28日，EY为8月27日。Pérez-Llorca还指出，该法令改写了Lei n.º 29/2026六天前刚修改过的四个条款，因此请向DGEG或律师询问适用哪一版措辞。' },
-          { q: '法案PL 5376/2026是什么？', a: '议员José Medeiros于2026年9月15日向Câmara dos Deputados提交的法案。据其文本（读取于2026年12月23日），将设立Microgeração Solar Residencial Simplificada，逆变器最大功率800 VA，要求经认证的设备和电子登记。它尚未表决，正在等待指定报告人。' },
-          { q: '巴西会为余电付费吗？', a: 'Lei 14.300/2022规定了电力补偿系统（SCEE）：微型或小型发电单元倒送的电能无偿借给当地配电公司，之后与用电量抵扣或记为额度。PromptQuorum没有读取任何关于其如何适用于插电式套件的内容。' },
+          { q: '法案PL 5376/2026是什么？', a: '议员José Medeiros于2026年9月15日向Câmara dos Deputados提交的法案。据其文本（读取于2026年12月23日），拟设立Microgeração Solar Residencial Simplificada，逆变器最大功率800 VA，要求经认证的设备和电子登记。它尚未表决，正在等待指定报告人。' },
+          { q: '巴西会为余电付费吗？', a: 'Lei 14.300/2022规定了电力补偿系统（SCEE）：微型或小型发电单元倒送的电能无偿借给当地配电公司，之后与用电量抵扣或记为额度。法案PL 5376/2026（第11条，读取于2026年12月23日）拟将新类别在适用范围内纳入SCEE，并按微型发电的规则处理余电；它不是法律。' },
         ],
       },
       relatedReading: {
@@ -850,13 +856,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Acheteurs de solaire de balcon au Portugal et au Brésil qui se renseignent sur le statut légal',
     primaryTerm: 'solaire de balcon',
     targetKeywords: ['solaire de balcon Portugal', 'solaire de balcon Brésil légal', 'kit solaire prise Portugal 800 W', 'energia solar de varanda legal portugal'],
-    leadAnswerBlock: '**Selon EY et Pérez-Llorca (lus le 23 décembre 2026), le Portugal dispense de contrôle préalable, depuis le 28 août 2026, l\'autoconsommation jusqu\'à 800 W sans injection sur le réseau. PromptQuorum n\'a trouvé aucun texte brésilien sur les kits enfichables ; le projet PL 5376/2026 créerait une catégorie.**',
+    leadAnswerBlock: '**Selon EY et Pérez-Llorca (lus le 23 décembre 2026), le Portugal dispense de contrôle préalable, depuis le 27/28 août 2026 (sources divergentes), l\'autoconsommation jusqu\'à 800 W sans injection. PromptQuorum n\'a trouvé aucun texte brésilien sur les kits enfichables ; le projet PL 5376/2026 créerait une catégorie.**',
     quickAnswerTop: {
       fr: {
         question: 'Le solaire de balcon est-il légal au Portugal et au Brésil ?',
-        answer: 'Portugal : selon EY (30 juin 2026) et Pérez-Llorca, lus le 23 décembre 2026, les unités d\'autoconsommation jusqu\'à 800 W de puissance installée qui n\'injectent aucun surplus dans le réseau public sont dispensées de contrôle préalable depuis le 28 août 2026 ; DECO PROteste applique cette règle aux kits de balcon. Brésil : PromptQuorum n\'a trouvé aucun texte qui interdise les kits enfichables ni qui crée une catégorie simplifiée pour eux ; MIT Technology Review Brasil (15 mai 2026) écrit que cette catégorie n\'a pas vu le jour, et le projet PL 5376/2026 (déposé le 15 septembre 2026, non voté) la créerait.',
+        answer: 'Portugal : selon EY (30 juin 2026) et Pérez-Llorca, lus le 23 décembre 2026, les unités d\'autoconsommation jusqu\'à 800 W de puissance installée qui n\'injectent aucun surplus dans le réseau public sont dispensées de contrôle préalable depuis le 27/28 août 2026 (les sources divergent) ; DECO PROteste applique cette règle aux kits de balcon. Brésil : PromptQuorum n\'a trouvé aucun texte qui interdise les kits enfichables ni qui crée une catégorie simplifiée pour eux ; MIT Technology Review Brasil (15 mai 2026) écrit que cette catégorie n\'a pas vu le jour, et le projet PL 5376/2026 (déposé le 15 septembre 2026, non voté) la créerait.',
         bullets: [
-          'Portugal : les unités jusqu\'à 800 W de puissance installée sans injection sur le réseau sont dispensées de contrôle préalable depuis le 28 août 2026 (700 W auparavant), selon EY et Pérez-Llorca sur le Decreto-Lei n.º 130/2026',
+          'Portugal : les unités jusqu\'à 800 W de puissance installée sans injection sur le réseau sont dispensées de contrôle préalable depuis le 27/28 août 2026 (les sources divergent ; 700 W auparavant), selon EY et Pérez-Llorca sur le Decreto-Lei n.º 130/2026',
           'Portugal : au-dessus de 800 W et jusqu\'à 30 kW, une déclaration préalable (comunicação prévia) s\'applique, selon Doutor Finanças (17 août 2026)',
           'Portugal : DECO PROteste (17 août 2026) écrit qu\'un kit sous cette dispense doit consommer toute sa production dans le logement',
           'Brésil : la Lei 14.300/2022 définit la microgénération jusqu\'à 75 kW en courant alternatif et ne cite aucune catégorie enfichable ; la page de l\'ANEEL (lue le 23 décembre 2026) non plus',
@@ -880,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Portugal : selon EY (30 juin 2026) et Pérez-Llorca, le Decreto-Lei n.º 130/2026 dispense de contrôle préalable les unités d\'autoconsommation jusqu\'à 800 W de puissance installée si elles n\'injectent aucun surplus dans le réseau ; avant le 28 août 2026, la limite était de 700 W.',
+          'Portugal : selon EY (30 juin 2026) et Pérez-Llorca, le Decreto-Lei n.º 130/2026 dispense de contrôle préalable les unités d\'autoconsommation jusqu\'à 800 W de puissance installée si elles n\'injectent aucun surplus dans le réseau ; avant le 27/28 août 2026 (les sources divergent), la limite était de 700 W.',
           'Portugal : au-dessus de 800 W et jusqu\'à 30 kW, Doutor Finanças (17 août 2026) indique une déclaration préalable (comunicação prévia) ; DECO PROteste (17 août 2026) dit que les systèmes plus grands exigent des installateurs qualifiés et une déclaration à la DGEG.',
           'Portugal : les sources lues parlent de « puissance installée » sans préciser si elle se mesure aux panneaux ou à l\'onduleur ; si les panneaux dépassent la puissance de l\'onduleur, une question à la DGEG ou à E-REDES s\'impose.',
           'Brésil : le texte consolidé de la Lei 14.300/2022, lu le 23 décembre 2026, définit la microgénération jusqu\'à 75 kW en courant alternatif et ne contient ni catégorie enfichable ni palier pour les petits systèmes.',
@@ -907,7 +913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon DECO PROteste (17 août 2026), l\'installation d\'un kit peut nécessiter l\'accord de la copropriété si le balcon est une partie commune, et un logement loué peut nécessiter l\'accord du propriétaire.** MLGTS (23 juin 2026) et Doutor Finanças (17 août 2026) indiquent que, depuis le 1er juillet 2026, une UPAC dans un immeuble d\'au moins deux lots ne demande que la majorité simple des propriétaires. DECO cite aussi d\'éventuelles restrictions patrimoniales ou communales, par exemple dans les centres historiques.',
           'Surplus : selon Doutor Finanças, le surplus d\'une UPAC peut être vendu par contrat à un acheteur autorisé ou injecté sans rémunération. Le palier sans contrôle préalable exige qu\'aucun surplus ne soit injecté ; les sources lues ne décrivent donc aucune rémunération de l\'injection pour un kit sous cette dispense.',
-          'Madère : le DLR n.º 9/2026/M (11 mai 2026) fixe un régime régional. Son article 5 dit qu\'une UPAC de 700 W ou moins n\'est pas soumise à contrôle préalable et qu\'une UPAC de plus de 700 W et jusqu\'à 30 kW exige une déclaration préalable. PromptQuorum n\'a lu aucune règle pour les Açores.',
+          'Madère : le DLR n.º 9/2026/M (11 mai 2026) fixe un régime régional. Son article 5 dit qu\'une UPAC de 700 W ou moins n\'est pas soumise à contrôle préalable et qu\'une UPAC de plus de 700 W et jusqu\'à 30 kW exige une déclaration préalable. PromptQuorum n\'a lu aucune règle pour les Açores. Son article 2(dd) définit la puissance installée des centrales solaires comme la puissance nominale de l\'onduleur ; c\'est une définition propre à Madère, et PromptQuorum n\'en a lu aucune équivalente pour le Portugal continental.',
         ],
       },
       brazil: {
@@ -916,8 +922,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon le texte consolidé de la Lei 14.300/2022 (Câmara dos Deputados, lu le 23 décembre 2026), la microgénération est une centrale d\'une puissance installée de 75 kW au plus en courant alternatif, et la loi ne cite ni catégorie enfichable ni exemption pour les petits systèmes.** Les distributeurs doivent traiter les demandes d\'accès, et l\'ANEEL fixe un formulaire type déposé auprès du distributeur (article 2 et son paragraphe 3).',
           'La page de l\'ANEEL sur la micro et la mini-génération distribuée (modifiée le 9 juin 2026) dit que la REN 1.059/2023 a adapté les règles de l\'ANEEL à la Lei 14.300/2022 et les a consolidées dans la REN 1.000/2021 ; la page ne mentionne pas les kits enfichables. Elle dit aussi qu\'il est interdit de fractionner une centrale en unités plus petites pour respecter le plafond de microgénération (article 11, paragraphe 2 de la loi ; article 655-E de la REN 1.000/2021).',
-          'MIT Technology Review Brasil (15 mai 2026) écrit qu\'aucune catégorie simplifiée équivalente au modèle européen plug-and-play n\'est apparue pour les panneaux de balcon branchés directement sur une prise domestique. PromptQuorum n\'a trouvé aucun texte brésilien qui interdise ces kits, ni aucun texte de l\'ANEEL à leur sujet.',
-          'Olhar Digital (19 octobre 2026) écrit qu\'un générateur a besoin d\'un avis d\'accès (parecer de acesso) et de l\'accord du distributeur avant d\'être raccordé, et que le branchement direct sur une prise ordinaire n\'est pas autorisé sans eux ; l\'article ne cite aucun texte réglementaire. La Portaria Inmetro 140/2022, telle que reproduite sur normasbrasil.com.br, inclut dans son champ les onduleurs jusqu\'à 75 kW pour le photovoltaïque, micro-onduleurs compris ; PromptQuorum n\'a pas lu la version consolidée en vigueur.',
+          'Une copie de la loi sur le site du Planalto ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) affiche aussi un art. 16 § 2 pour les microproducteurs de 1 200 W de puissance installée au plus avec compensation sur le même site (valeur minimale facturable réduite jusqu\'à 50 %) ; le texte consolidé de la Câmara présente en revanche ce paragraphe dans la version modifiée par la Lei 14.620/2023 pour les inscrits au CadÚnico, de sorte que PromptQuorum n\'a pas pu confirmer que la formulation de 1 200 W est en vigueur. Dans les deux cas, il s\'agit d\'une règle de facturation, non d\'une catégorie de kits enfichables.',
+          '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15 mai 2026) écrit qu\'aucune catégorie simplifiée équivalente au modèle européen plug-and-play n\'est apparue pour les panneaux de balcon branchés directement sur une prise domestique. PromptQuorum n\'a trouvé aucun texte brésilien qui interdise ces kits, ni aucun texte de l\'ANEEL à leur sujet.',
+          'Olhar Digital (19 octobre 2026) écrit qu\'un générateur a besoin d\'un avis d\'accès (parecer de acesso) et de l\'accord du distributeur avant d\'être raccordé, et que le branchement direct sur une prise ordinaire n\'est pas autorisé sans eux ; il cite aussi comme conditions l\'adaptation du tableau électrique et l\'homologation, mais aucun texte réglementaire. La Portaria Inmetro 140/2022, telle que reproduite sur [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html), inclut dans son champ les onduleurs jusqu\'à 75 kW pour le photovoltaïque, micro-onduleurs compris ; PromptQuorum n\'a pas lu la version consolidée en vigueur.',
         ],
         callouts: [
           { type: 'warning', text: 'Cette page ne qualifie la situation du Brésil ni de légale ni d\'illégale : PromptQuorum n\'a lu aucun texte qui la tranche. Interrogez le distributeur local avant de brancher un générateur sur le circuit du logement.' },
@@ -927,9 +934,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: 'Brésil : le projet PL 5376/2026',
         content: [
-          '**Le projet PL 5376/2026, déposé le 15 septembre 2026 par le député José Medeiros, créerait une « Microgeração Solar Residencial Simplificada » pour les systèmes photovoltaïques enfichables ; la Câmara dos Deputados l\'affichait le 23 décembre 2026 en attente de rapporteur, c\'est donc une proposition, pas une loi.**',
-          'PromptQuorum a lu le texte du projet le 23 décembre 2026. L\'article 3 fixe 800 VA comme puissance maximale de l\'onduleur ou du micro-onduleur par unité de consommation, l\'article 4 exige des équipements conformes aux exigences de l\'Inmetro et de l\'ANEEL, et l\'article 6 permet aux consommateurs d\'installer eux-mêmes des systèmes certifiés sous conditions. L\'article 8 prévoit une communication et un enregistrement électroniques sans projet électrique individuel lorsque l\'installation n\'est pas modifiée, et l\'article 10 donne 180 jours à l\'ANEEL pour réglementer.',
-          'L\'article 9 énumère ce que les distributeurs ne pourraient plus exiger des systèmes conformes, notamment un projet électrique complet, une étude d\'impact sur le réseau, un devis de raccordement, une inspection sur place et un comptage supplémentaire. L\'article 12 dit que les copropriétés ne pourraient pas interdire de façon générale ces systèmes dans la partie privative d\'un résident, mais pourraient fixer des règles d\'installation raisonnables.',
+          '**Le projet [PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458), déposé le 15 septembre 2026 par le député José Medeiros, créerait une « Microgeração Solar Residencial Simplificada » pour les systèmes photovoltaïques enfichables ; la Câmara dos Deputados l\'affichait le 23 décembre 2026 en attente de rapporteur, c\'est donc une proposition, pas une loi.**',
+          'PromptQuorum a lu le [texte du projet](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406) le 23 décembre 2026. L\'article 3 fixe 800 VA comme puissance maximale de l\'onduleur ou du micro-onduleur par unité de consommation, l\'article 4 exige des équipements conformes aux exigences de l\'Inmetro et de l\'ANEEL, et l\'article 6 permet aux consommateurs d\'installer eux-mêmes des systèmes certifiés sous conditions. L\'article 8 prévoit une communication et un enregistrement électroniques sans projet électrique individuel lorsque l\'installation n\'est pas modifiée, et l\'article 10 donne 180 jours à l\'ANEEL pour réglementer.',
+          'L\'article 9 énumère ce que les distributeurs ne pourraient plus exiger des systèmes conformes, notamment un projet électrique complet, une étude d\'impact sur le réseau, un devis de raccordement, une inspection sur place et un comptage supplémentaire. L\'article 12 dit que les copropriétés ne pourraient pas interdire de façon générale ces systèmes dans la partie privative d\'un résident tant que la sécurité, les normes techniques, la structure et la façade ainsi que les parties communes ne sont pas affectées, mais pourraient fixer des règles d\'installation raisonnables.',
         ],
       },
       comparison: {
@@ -949,9 +956,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Foire aux questions',
         faqs: [
-          { q: 'Dois-je déclarer un solaire de balcon au Portugal ?', a: 'Selon EY et Pérez-Llorca sur le Decreto-Lei n.º 130/2026, lus le 23 décembre 2026, une unité d\'autoconsommation de 800 W de puissance installée ou moins qui n\'injecte aucun surplus dans le réseau est dispensée de contrôle préalable depuis le 28 août 2026 (700 W auparavant). Au-dessus de 800 W et jusqu\'à 30 kW, Doutor Finanças indique une déclaration préalable. PromptQuorum n\'a pas lu le texte du décret-loi lui-même.' },
+          { q: 'Dois-je déclarer un solaire de balcon au Portugal ?', a: 'Selon EY et Pérez-Llorca sur le Decreto-Lei n.º 130/2026, lus le 23 décembre 2026, une unité d\'autoconsommation de 800 W de puissance installée ou moins qui n\'injecte aucun surplus dans le réseau est dispensée de contrôle préalable depuis le 27/28 août 2026 (les sources divergent ; 700 W auparavant). Au-dessus de 800 W et jusqu\'à 30 kW, Doutor Finanças indique une déclaration préalable. PromptQuorum n\'a pas lu le texte du décret-loi lui-même.' },
           { q: 'Le solaire de balcon est-il illégal au Brésil ?', a: 'PromptQuorum n\'a trouvé aucun texte brésilien qui interdise les kits enfichables ni aucun qui crée une catégorie simplifiée pour eux. MIT Technology Review Brasil (15 mai 2026) dit que cette catégorie n\'est pas apparue, et ni la Lei 14.300/2022 ni la page de l\'ANEEL n\'en citent une. Ce n\'est pas une affirmation que les kits sont légaux.' },
-          { q: 'Quelle certification s\'applique au Brésil ?', a: 'La Portaria Inmetro 140/2022, telle que reproduite sur normasbrasil.com.br (lue le 23 décembre 2026), inclut dans son champ les onduleurs jusqu\'à 75 kW pour le photovoltaïque, micro-onduleurs compris ; PromptQuorum n\'a pas lu la version consolidée en vigueur. La Lei 14.300/2022 ne mentionne pas l\'Inmetro : demandez au distributeur quels documents il exige.' },
+          { q: 'Quelle certification s\'applique au Brésil ?', a: 'La Portaria Inmetro 140/2022, telle que reproduite sur [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) (lue le 23 décembre 2026), inclut dans son champ les onduleurs jusqu\'à 75 kW pour le photovoltaïque, micro-onduleurs compris ; PromptQuorum n\'a pas lu la version consolidée en vigueur. La Lei 14.300/2022 ne mentionne pas l\'Inmetro : demandez au distributeur quels documents il exige.' },
           { q: 'Lequel est le plus simple à respecter, le Portugal ou le Brésil ?', a: 'Dans les sources lues, le Portugal indique un seuil pour les petites unités (800 W, sans injection sur le réseau) et le Brésil n\'en indique aucun pour les kits enfichables. PromptQuorum n\'a lu aucune source sur le contrôle de l\'application dans l\'un ou l\'autre pays. Un balcon en copropriété soulève des questions d\'accord propres au Portugal (DECO PROteste) et, selon Olhar Digital, au Brésil.' },
           { q: 'Existe-t-il un seuil de puissance pour les petits systèmes au Brésil ?', a: 'Pas dans les sources lues : la Lei 14.300/2022 définit la microgénération jusqu\'à 75 kW en courant alternatif sans palier inférieur. Le projet PL 5376/2026 fixerait 800 VA de puissance d\'onduleur pour les systèmes enfichables s\'il est adopté ; le 23 décembre 2026, il attendait la désignation d\'un rapporteur.' },
           { q: 'Que signifie « sans injection sur le réseau » dans la dispense portugaise ?', a: 'Le résumé d\'EY dit que la dispense couvre les projets qui excluent l\'injection de surplus dans le réseau public. DECO PROteste dit que le consommateur doit veiller à ce que l\'électricité soit consommée sur place, par exemple par des charges constantes comme un réfrigérateur ou un routeur. PromptQuorum n\'a lu aucune règle sur la façon dont un kit doit y parvenir ; interrogez l\'installateur ou E-REDES.' },
@@ -959,14 +966,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Faut-il l\'accord de la copropriété au Portugal ?', a: 'DECO PROteste (17 août 2026) dit qu\'il peut être nécessaire si le balcon est une partie commune, et MLGTS (23 juin 2026) indique que, depuis le 1er juillet 2026, une UPAC dans un immeuble d\'au moins deux lots ne demande que la majorité simple des propriétaires. Un locataire peut aussi avoir besoin de l\'accord du propriétaire.' },
           { q: 'La limite du Portugal a-t-elle changé en 2026 ?', a: 'Oui. Selon EY, le Decreto-Lei n.º 130/2026 (publié le 29 juin 2026) relève la limite de dispense de 700 W à 800 W ; Pérez-Llorca et Doutor Finanças donnent le 28 août 2026 comme date d\'application, EY le 27 août. Pérez-Llorca note aussi que le décret-loi réécrit quatre articles que la Lei n.º 29/2026 avait modifiés six jours plus tôt ; demandez à la DGEG ou à un avocat quelle rédaction s\'applique.' },
           { q: 'Qu\'est-ce que le projet PL 5376/2026 ?', a: 'Un projet déposé le 15 septembre 2026 par le député José Medeiros à la Câmara dos Deputados. Selon son texte, lu le 23 décembre 2026, il créerait une Microgeração Solar Residencial Simplificada avec 800 VA de puissance maximale d\'onduleur, des équipements certifiés et un enregistrement électronique. Il n\'avait pas été voté et attendait un rapporteur.' },
-          { q: 'Le Brésil rémunère-t-il l\'électricité excédentaire ?', a: 'La Lei 14.300/2022 définit le sistema de compensação de energia (SCEE) : l\'énergie injectée par une unité de micro ou mini-génération est prêtée gratuitement au distributeur local, puis compensée avec la consommation ou inscrite comme crédit. PromptQuorum n\'a rien lu sur la façon dont cela s\'appliquerait à un kit enfichable.' },
+          { q: 'Le Brésil rémunère-t-il l\'électricité excédentaire ?', a: 'La Lei 14.300/2022 définit le sistema de compensação de energia (SCEE) : l\'énergie injectée par une unité de micro ou mini-génération est prêtée gratuitement au distributeur local, puis compensée avec la consommation ou inscrite comme crédit. Le projet PL 5376/2026 (art. 11, lu le 23 décembre 2026) intégrerait la nouvelle catégorie au SCEE dans la mesure applicable et traiterait le surplus selon les règles de la microgénération ; il n\'est pas une loi.' },
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[L\'énergie solaire de balcon au Brésil : rapport de situation 2027](/fr/balcony-solar/balcony-solar-brazil-status-2027) — un dossier consacré au Brésil : la filiation réglementaire et le marché général de la production distribuée',
+          '[Le solaire de balcon au Brésil : rapport de situation 2027](/fr/balcony-solar/balcony-solar-brazil-status-2027) — un dossier consacré au Brésil : la filiation réglementaire et le marché général de la production distribuée',
           '[L\'énergie solaire de balcon est-elle légale ? Guide du statut pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial',
           '[La norme des 800 W pour le solaire de balcon : l\'harmonisation européenne expliquée (2027)](/fr/balcony-solar/eu-800w-balcony-solar-standard-2027) — le seuil de 800 W dans les pays européens',
           '[Comment enregistrer un kit solaire de balcon : les exigences pays par pays](/fr/balcony-solar/how-to-register-balcony-solar) — démarches d\'enregistrement par pays',
@@ -988,13 +995,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Käufer von Balkonkraftwerken in Portugal und Brasilien, die die Rechtslage recherchieren – einschließlich deutschsprachiger Auswanderer in Portugal',
     primaryTerm: 'Balkonkraftwerk Portugal',
     targetKeywords: ['Balkonkraftwerk Portugal', 'Balkonkraftwerk Brasilien Regelung', 'Einspeisevergütung Portugal Balkonkraftwerk', 'Steckersolar Portugal 800 Watt'],
-    leadAnswerBlock: '**Laut EY und Pérez-Llorca (gelesen am 23. Dezember 2026) befreit Portugal Eigenverbrauchsanlagen bis 800 W ohne Netzeinspeisung seit dem 28. August 2026 von der Vorabkontrolle. PromptQuorum fand keinen brasilianischen Text zu Steckersolargeräten; der Entwurf PL 5376/2026 würde eine Kategorie schaffen.**',
+    leadAnswerBlock: '**Laut EY und Pérez-Llorca (gelesen am 23. Dezember 2026) befreit Portugal Eigenverbrauchsanlagen bis 800 W ohne Netzeinspeisung seit dem 27./28. August 2026 (die Quellen weichen ab) von der Vorabkontrolle. PromptQuorum fand keinen brasilianischen Text zu Steckersolargeräten; der Entwurf PL 5376/2026 würde eine Kategorie schaffen.**',
     quickAnswerTop: {
       de: {
         question: 'Ist ein Balkonkraftwerk in Portugal und Brasilien legal?',
-        answer: 'Portugal: Laut EY (30. Juni 2026) und Pérez-Llorca, gelesen am 23. Dezember 2026, sind Eigenverbrauchsanlagen bis 800 W installierter Leistung, die keinen Überschuss ins öffentliche Netz einspeisen, ab dem 28. August 2026 von der Vorabkontrolle befreit; DECO PROteste wendet das auf Balkon-Sets an. Brasilien: PromptQuorum fand keinen Text, der Steckersolargeräte verbietet oder eine vereinfachte Kategorie dafür schafft; MIT Technology Review Brasil (15. Mai 2026) schreibt, eine solche Kategorie sei nicht entstanden, und der Gesetzentwurf PL 5376/2026 (eingereicht am 15. September 2026, nicht abgestimmt) würde eine schaffen.',
+        answer: 'Portugal: Laut EY (30. Juni 2026) und Pérez-Llorca, gelesen am 23. Dezember 2026, sind Eigenverbrauchsanlagen bis 800 W installierter Leistung, die keinen Überschuss ins öffentliche Netz einspeisen, ab dem 27./28. August 2026 (die Quellen weichen ab) von der Vorabkontrolle befreit; DECO PROteste wendet das auf Balkon-Sets an. Brasilien: PromptQuorum fand keinen Text, der Steckersolargeräte verbietet oder eine vereinfachte Kategorie dafür schafft; MIT Technology Review Brasil (15. Mai 2026) schreibt, eine solche Kategorie sei nicht entstanden, und der Gesetzentwurf PL 5376/2026 (eingereicht am 15. September 2026, nicht abgestimmt) würde eine schaffen.',
         bullets: [
-          'Portugal: Anlagen bis 800 W installierter Leistung ohne Netzeinspeisung sind ab dem 28. August 2026 von der Vorabkontrolle befreit (zuvor 700 W), laut EY und Pérez-Llorca zum Decreto-Lei n.º 130/2026',
+          'Portugal: Anlagen bis 800 W installierter Leistung ohne Netzeinspeisung sind ab dem 27./28. August 2026 (die Quellen weichen ab) von der Vorabkontrolle befreit (zuvor 700 W), laut EY und Pérez-Llorca zum Decreto-Lei n.º 130/2026',
           'Portugal: Über 800 W und bis 30 kW gilt eine vorherige Anzeige (comunicação prévia), laut Doutor Finanças (17. August 2026)',
           'Portugal: DECO PROteste (17. August 2026) schreibt, dass ein Set unter der Befreiung seine gesamte Erzeugung im Haushalt verbrauchen muss',
           'Brasilien: Das Gesetz Lei 14.300/2022 definiert Mikroerzeugung bis 75 kW Wechselstrom und nennt keine Steckersolar-Kategorie; die ANEEL-Seite (gelesen am 23. Dezember 2026) nennt ebenfalls keine',
@@ -1045,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut DECO PROteste (17. August 2026) kann für ein Set die Zustimmung der Eigentümergemeinschaft nötig sein, wenn der Balkon zum Gemeinschaftseigentum gehört, und bei einer Mietwohnung die Zustimmung des Vermieters.** MLGTS (23. Juni 2026) und Doutor Finanças (17. August 2026) berichten, dass seit dem 1. Juli 2026 für eine UPAC in einem Gebäude mit mindestens zwei Einheiten die einfache Mehrheit der Eigentümer genügt. DECO nennt außerdem mögliche Denkmal- oder kommunale Beschränkungen, etwa in historischen Stadtzentren.',
           'Überschuss (Einspeisevergütung): Laut Doutor Finanças kann der Überschuss einer UPAC über einen Vertrag mit einem zugelassenen Abnehmer verkauft oder ohne Vergütung eingespeist werden. Die Stufe ohne Vorabkontrolle setzt voraus, dass kein Überschuss eingespeist wird; die gelesenen Quellen beschreiben deshalb für ein Set unter dieser Befreiung keine Einspeisevergütung.',
-          'Madeira: Das DLR n.º 9/2026/M (11. Mai 2026) legt ein regionales Regime fest. Nach seinem Artikel 5 unterliegt eine UPAC bis 700 W nicht der Vorabkontrolle, und eine UPAC über 700 W bis 30 kW braucht eine vorherige Anzeige. Regeln für die Azoren hat PromptQuorum nicht gelesen.',
+          'Madeira: Das DLR n.º 9/2026/M (11. Mai 2026) legt ein regionales Regime fest. Nach seinem Artikel 5 unterliegt eine UPAC bis 700 W nicht der Vorabkontrolle, und eine UPAC über 700 W bis 30 kW braucht eine vorherige Anzeige. Regeln für die Azoren hat PromptQuorum nicht gelesen. Sein Artikel 2(dd) definiert die installierte Leistung von Solaranlagen als Nennleistung des Wechselrichters; das ist eine Madeira-Definition, und für das Festland hat PromptQuorum keine solche Definition gelesen.',
         ],
       },
       brazil: {
@@ -1054,8 +1061,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut dem konsolidierten Text des Lei 14.300/2022 (Câmara dos Deputados, gelesen am 23. Dezember 2026) ist Mikroerzeugung eine Anlage mit bis zu 75 kW installierter Leistung in Wechselstrom; das Gesetz nennt weder eine Steckersolar-Kategorie noch eine Ausnahme für Kleinstanlagen.** Netzbetreiber müssen Zugangsanträge bearbeiten, und die ANEEL legt ein Standardformular fest, das beim Netzbetreiber eingereicht wird (Artikel 2 und dessen Absatz 3).',
           'Die ANEEL-Seite zur Mikro- und Minierzeugung (geändert am 9. Juni 2026) schreibt, die REN 1.059/2023 habe die ANEEL-Regeln an das Gesetz Lei 14.300/2022 angepasst und in der REN 1.000/2021 zusammengeführt; Steckersolar-Sets erwähnt die Seite nicht. Sie nennt außerdem das Verbot, eine Anlage in kleinere Einheiten aufzuteilen, um die Mikroerzeugungsgrenze einzuhalten (Artikel 11 Absatz 2 des Gesetzes; Artikel 655-E der REN 1.000/2021).',
-          'MIT Technology Review Brasil (15. Mai 2026) schreibt, für direkt an eine Haushaltssteckdose angeschlossene Balkonmodule sei keine vereinfachte Kategorie nach dem Vorbild des europäischen Plug-and-play-Modells entstanden. PromptQuorum fand keinen brasilianischen Text, der diese Sets verbietet, und keinen ANEEL-Text dazu.',
-          'Olhar Digital (19. Oktober 2026) schreibt, ein Erzeuger brauche vor dem Anschluss ein Zugangsgutachten (parecer de acesso) und die Zustimmung des Netzbetreibers, und der direkte Anschluss an eine normale Steckdose sei ohne beides nicht zulässig; der Artikel nennt keinen Verordnungstext. Die Portaria Inmetro 140/2022 führt in der Wiedergabe auf normasbrasil.com.br Wechselrichter bis 75 kW für Photovoltaik, einschließlich Mikrowechselrichter-Typen, in ihrem Anwendungsbereich; die aktuelle konsolidierte Fassung hat PromptQuorum nicht gelesen.',
+          'Eine Kopie des Gesetzes auf der Planalto-Seite ([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm)) zeigt außerdem einen Art. 16 § 2 für Mikroerzeuger bis 1.200 W installierter Leistung mit Kompensation am selben Ort (Mindestabrechnungswert um bis zu 50 % gesenkt); der konsolidierte Text der Câmara zeigt diesen Absatz dagegen in der Fassung der Lei 14.620/2023 für CadÚnico-Teilnehmer, sodass PromptQuorum nicht bestätigen konnte, dass die 1.200-W-Formulierung aktuell ist. In beiden Fällen ist es eine Abrechnungsregel, keine Kategorie für Steckersolar-Sets.',
+          '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/) (15. Mai 2026) schreibt, für direkt an eine Haushaltssteckdose angeschlossene Balkonmodule sei keine vereinfachte Kategorie nach dem Vorbild des europäischen Plug-and-play-Modells entstanden. PromptQuorum fand keinen brasilianischen Text, der diese Sets verbietet, und keinen ANEEL-Text dazu.',
+          'Olhar Digital (19. Oktober 2026) schreibt, ein Erzeuger brauche vor dem Anschluss ein Zugangsgutachten (parecer de acesso) und die Zustimmung des Netzbetreibers, und der direkte Anschluss an eine normale Steckdose sei ohne beides nicht zulässig; als weitere Bedingungen nennt er die Anpassung des Stromverteilers und die Homologation, aber keinen Verordnungstext. Die Portaria Inmetro 140/2022 führt in der Wiedergabe auf [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) Wechselrichter bis 75 kW für Photovoltaik, einschließlich Mikrowechselrichter-Typen, in ihrem Anwendungsbereich; die aktuelle konsolidierte Fassung hat PromptQuorum nicht gelesen.',
         ],
         callouts: [
           { type: 'warning', text: 'Diese Seite bezeichnet die Lage in Brasilien weder als legal noch als illegal: PromptQuorum hat keinen Text gelesen, der das entscheidet. Fragen Sie den örtlichen Netzbetreiber, bevor Sie einen Erzeuger an den Hausstromkreis anschließen.' },
@@ -1065,9 +1073,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: 'Brasilien: Gesetzentwurf PL 5376/2026',
         content: [
-          '**Der Gesetzentwurf PL 5376/2026, am 15. September 2026 vom Abgeordneten José Medeiros eingereicht, würde eine „Microgeração Solar Residencial Simplificada“ für Steckersolaranlagen schaffen; die Câmara dos Deputados zeigte ihn am 23. Dezember 2026 als wartend auf einen Berichterstatter, er ist also ein Vorschlag, kein Gesetz.**',
-          'PromptQuorum hat den Entwurfstext am 23. Dezember 2026 gelesen. Artikel 3 legt 800 VA als maximale Leistung von Wechselrichter oder Mikrowechselrichter je Verbrauchseinheit fest, Artikel 4 verlangt Geräte, die die Anforderungen von Inmetro und ANEEL erfüllen, und Artikel 6 erlaubt Verbrauchern unter Bedingungen die Selbstinstallation zertifizierter Systeme. Artikel 8 sieht eine elektronische Mitteilung und Registrierung ohne individuelles Elektroprojekt vor, wenn die Installation nicht verändert wird, und Artikel 10 gibt der ANEEL 180 Tage für die Regulierung.',
-          'Artikel 9 nennt, was Netzbetreiber bei konformen Systemen nicht mehr verlangen dürften, darunter ein vollständiges Elektroprojekt, eine Netzauswirkungsstudie, ein Anschlussangebot, eine Vor-Ort-Besichtigung und zusätzliche Messtechnik. Artikel 12 sieht vor, dass Eigentümergemeinschaften solche Systeme im Sondernutzungsbereich eines Bewohners nicht pauschal verbieten dürfen, solange Sicherheit und Fassade nicht beeinträchtigt sind, aber angemessene Installationsregeln festlegen dürfen.',
+          '**Der Gesetzentwurf [PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458), am 15. September 2026 vom Abgeordneten José Medeiros eingereicht, würde eine „Microgeração Solar Residencial Simplificada“ für Steckersolaranlagen schaffen; die Câmara dos Deputados zeigte ihn am 23. Dezember 2026 als wartend auf einen Berichterstatter, er ist also ein Vorschlag, kein Gesetz.**',
+          'PromptQuorum hat den [Entwurfstext](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406) am 23. Dezember 2026 gelesen. Artikel 3 legt 800 VA als maximale Leistung von Wechselrichter oder Mikrowechselrichter je Verbrauchseinheit fest, Artikel 4 verlangt Geräte, die die Anforderungen von Inmetro und ANEEL erfüllen, und Artikel 6 erlaubt Verbrauchern unter Bedingungen die Selbstinstallation zertifizierter Systeme. Artikel 8 sieht eine elektronische Mitteilung und Registrierung ohne individuelles Elektroprojekt vor, wenn die Installation nicht verändert wird, und Artikel 10 gibt der ANEEL 180 Tage für die Regulierung.',
+          'Artikel 9 nennt, was Netzbetreiber bei konformen Systemen nicht mehr verlangen dürften, darunter ein vollständiges Elektroprojekt, eine Netzauswirkungsstudie, ein Anschlussangebot, eine Vor-Ort-Besichtigung und zusätzliche Messtechnik. Artikel 12 sieht vor, dass Eigentümergemeinschaften solche Systeme im Sondernutzungsbereich eines Bewohners nicht pauschal verbieten dürfen, solange Sicherheit, technische Normen, Struktur und Fassade sowie Gemeinschaftsflächen nicht beeinträchtigt sind, aber angemessene Installationsregeln festlegen dürfen.',
         ],
       },
       comparison: {
@@ -1087,9 +1095,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufige Fragen',
         faqs: [
-          { q: 'Muss ich ein Balkonkraftwerk in Portugal anmelden?', a: 'Laut EY und Pérez-Llorca zum Decreto-Lei n.º 130/2026, gelesen am 23. Dezember 2026, ist eine Eigenverbrauchsanlage mit höchstens 800 W installierter Leistung ohne Überschusseinspeisung ab dem 28. August 2026 von der Vorabkontrolle befreit (zuvor 700 W). Über 800 W und bis 30 kW nennt Doutor Finanças eine vorherige Anzeige. PromptQuorum hat den Text des Decreto-Lei selbst nicht gelesen.' },
+          { q: 'Muss ich ein Balkonkraftwerk in Portugal anmelden?', a: 'Laut EY und Pérez-Llorca zum Decreto-Lei n.º 130/2026, gelesen am 23. Dezember 2026, ist eine Eigenverbrauchsanlage mit höchstens 800 W installierter Leistung ohne Überschusseinspeisung ab dem 27./28. August 2026 (die Quellen weichen ab) von der Vorabkontrolle befreit (zuvor 700 W). Über 800 W und bis 30 kW nennt Doutor Finanças eine vorherige Anzeige. PromptQuorum hat den Text des Decreto-Lei selbst nicht gelesen.' },
           { q: 'Ist ein Balkonkraftwerk in Brasilien illegal?', a: 'PromptQuorum fand keinen brasilianischen Text, der Steckersolar-Sets verbietet, und keinen, der eine vereinfachte Kategorie dafür schafft. MIT Technology Review Brasil (15. Mai 2026) schreibt, eine solche Kategorie sei nicht entstanden, und weder das Gesetz Lei 14.300/2022 noch die ANEEL-Seite nennt eine. Das ist keine Aussage, dass die Sets legal sind.' },
-          { q: 'Welche Zertifizierung gilt in Brasilien?', a: 'Die Portaria Inmetro 140/2022 führt in der Wiedergabe auf normasbrasil.com.br (gelesen am 23. Dezember 2026) Wechselrichter bis 75 kW für Photovoltaik, einschließlich Mikrowechselrichter-Typen, in ihrem Anwendungsbereich; die aktuelle konsolidierte Fassung hat PromptQuorum nicht gelesen. Das Gesetz Lei 14.300/2022 erwähnt Inmetro nicht; fragen Sie den Netzbetreiber, welche Unterlagen er verlangt.' },
+          { q: 'Welche Zertifizierung gilt in Brasilien?', a: 'Die Portaria Inmetro 140/2022 führt in der Wiedergabe auf [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html) (gelesen am 23. Dezember 2026) Wechselrichter bis 75 kW für Photovoltaik, einschließlich Mikrowechselrichter-Typen, in ihrem Anwendungsbereich; die aktuelle konsolidierte Fassung hat PromptQuorum nicht gelesen. Das Gesetz Lei 14.300/2022 erwähnt Inmetro nicht; fragen Sie den Netzbetreiber, welche Unterlagen er verlangt.' },
           { q: 'Was ist leichter einzuhalten: Portugal oder Brasilien?', a: 'In den gelesenen Quellen nennt Portugal eine Schwelle für Kleinanlagen (800 W, keine Netzeinspeisung), Brasilien keine für Steckersolar-Sets. Zur Durchsetzung hat PromptQuorum für keines der Länder eine Quelle gelesen. Ein Balkon in einer Eigentümergemeinschaft wirft in Portugal (DECO PROteste) und laut Olhar Digital auch in Brasilien eigene Genehmigungsfragen auf.' },
           { q: 'Gibt es in Brasilien eine Wattgrenze für Kleinstanlagen?', a: 'In den gelesenen Quellen nicht: Das Gesetz Lei 14.300/2022 definiert Mikroerzeugung bis 75 kW Wechselstrom ohne untere Stufe. Der Entwurf PL 5376/2026 würde 800 VA Wechselrichterleistung für Steckersolaranlagen festlegen, falls er verabschiedet wird; am 23. Dezember 2026 wartete er auf die Benennung eines Berichterstatters.' },
           { q: 'Was bedeutet „keine Netzeinspeisung“ in Portugals Befreiung?', a: 'Laut der Zusammenfassung von EY gilt die Befreiung für Projekte, die eine Einspeisung von Überschuss ins öffentliche Netz ausschließen. DECO PROteste schreibt, der Verbraucher müsse sicherstellen, dass der Strom vor Ort verbraucht wird, etwa durch Dauerverbraucher wie Kühlschränke oder Router. Eine Regel dazu, wie ein Set das erreichen muss, hat PromptQuorum nicht gelesen; fragen Sie den Installateur oder E-REDES.' },
@@ -1097,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Brauche ich in Portugal die Zustimmung der Eigentümergemeinschaft?', a: 'DECO PROteste (17. August 2026) schreibt, sie könne nötig sein, wenn der Balkon zum Gemeinschaftseigentum gehört; MLGTS (23. Juni 2026) berichtet, dass seit dem 1. Juli 2026 für eine UPAC in einem Gebäude mit mindestens zwei Einheiten die einfache Mehrheit der Eigentümer genügt. Mieter brauchen unter Umständen auch die Zustimmung des Vermieters.' },
           { q: 'Hat sich Portugals Grenze 2026 geändert?', a: 'Ja. Laut EY hebt das Decreto-Lei n.º 130/2026 (veröffentlicht am 29. Juni 2026) die Befreiungsgrenze von 700 W auf 800 W an; Pérez-Llorca und Doutor Finanças nennen den 28. August 2026 als Geltungsbeginn, EY den 27. August. Pérez-Llorca merkt zudem an, dass das Decreto-Lei vier Artikel neu fasst, die das Gesetz Lei n.º 29/2026 (veröffentlicht am 23. Juni 2026) kurz zuvor geändert hatte; fragen Sie DGEG oder einen Anwalt, welche Fassung gilt.' },
           { q: 'Was ist der Gesetzentwurf PL 5376/2026?', a: 'Ein Entwurf, den der Abgeordnete José Medeiros am 15. September 2026 in der Câmara dos Deputados eingereicht hat. Nach seinem Text, gelesen am 23. Dezember 2026, würde er eine Microgeração Solar Residencial Simplificada mit höchstens 800 VA Wechselrichterleistung, zertifizierten Geräten und elektronischer Registrierung schaffen. Er war nicht abgestimmt und wartete auf einen Berichterstatter.' },
-          { q: 'Gibt es in Brasilien eine Einspeisevergütung für Überschussstrom?', a: 'Das Gesetz Lei 14.300/2022 definiert das sistema de compensação de energia (SCEE): Energie, die eine Mikro- oder Minierzeugungseinheit einspeist, wird dem örtlichen Netzbetreiber unentgeltlich geliehen und später mit dem Verbrauch verrechnet oder als Guthaben verbucht. Wie das für ein Steckersolar-Set gelten würde, hat PromptQuorum nirgends gelesen.' },
+          { q: 'Gibt es in Brasilien eine Einspeisevergütung für Überschussstrom?', a: 'Das Gesetz Lei 14.300/2022 definiert das sistema de compensação de energia (SCEE): Energie, die eine Mikro- oder Minierzeugungseinheit einspeist, wird dem örtlichen Netzbetreiber unentgeltlich geliehen und später mit dem Verbrauch verrechnet oder als Guthaben verbucht. Der Entwurf PL 5376/2026 (Art. 11, gelesen am 23. Dezember 2026) würde die neue Kategorie soweit passend in das SCEE einbeziehen und Überschüsse nach den Regeln der Mikroerzeugung behandeln; er ist kein Gesetz.' },
         ],
       },
       relatedReading: {
@@ -1126,13 +1134,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '포르투갈과 브라질에서 베란다 태양광의 법적 지위를 알아보는 구매 검토자',
     primaryTerm: '베란다 태양광',
     targetKeywords: ['포르투갈 베란다 태양광', '브라질 베란다 태양광 합법', '포르투갈 플러그인 태양광 800W', 'energia solar de varanda legal portugal'],
-    leadAnswerBlock: '**EY와 Pérez-Llorca(2026년 12월 23일에 읽음)에 따르면 포르투갈은 2026년 8월 28일부터 역송하지 않는 800 W 이하 자가소비 설비를 사전 심사에서 면제합니다. 브라질에서 플러그인 키트를 언급한 문서는 찾지 못했고, 법안 PL 5376/2026이 구분을 신설합니다.**',
+    leadAnswerBlock: '**EY와 Pérez-Llorca(2026년 12월 23일에 읽음)에 따르면 포르투갈은 2026년 8월 27일 또는 28일(출처에 따라 다름)부터 역송하지 않는 800 W 이하 자가소비 설비를 사전 심사에서 면제합니다. 브라질에서 플러그인 키트를 언급한 문서는 찾지 못했고, 법안 PL 5376/2026(미표결)은 이 구분을 신설하자고 제안합니다.**',
     quickAnswerTop: {
       ko: {
         question: '포르투갈과 브라질에서 베란다 태양광은 합법인가요?',
-        answer: '포르투갈: EY(2026년 6월 30일)와 Pérez-Llorca에 따르면(2026년 12월 23일에 읽음), 공공 계통으로 잉여 전력을 역송하지 않는 설비 용량 800 W 이하 자가소비 설비는 2026년 8월 28일부터 사전 심사가 면제됩니다. DECO PROteste는 이 규칙을 베란다 키트에 적용합니다. 브라질: PromptQuorum은 플러그인 키트를 금지하는 문서도, 간소화 구분을 만드는 문서도 찾지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일)은 그런 구분이 생기지 않았다고 쓰며, 법안 PL 5376/2026(2026년 9월 15일 제출, 미표결)이 이를 신설합니다.',
+        answer: '포르투갈: EY(2026년 6월 30일)와 Pérez-Llorca에 따르면(2026년 12월 23일에 읽음), 공공 계통으로 잉여 전력을 역송하지 않는 설비 용량 800 W 이하 자가소비 설비는 2026년 8월 27일 또는 28일(출처에 따라 다름)부터 사전 심사가 면제됩니다. DECO PROteste는 이 규칙을 베란다 키트에 적용합니다. 브라질: PromptQuorum은 플러그인 키트를 금지하는 문서도, 간소화 구분을 만드는 문서도 찾지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일)은 그런 구분이 생기지 않았다고 쓰며, 법안 PL 5376/2026(2026년 9월 15일 제출, 미표결)은 이를 신설하자고 제안합니다.',
         bullets: [
-          '포르투갈: 역송하지 않는 설비 용량 800 W 이하 설비는 2026년 8월 28일부터 사전 심사 면제(이전에는 700 W). EY와 Pérez-Llorca의 Decreto-Lei n.º 130/2026 해설 기준',
+          '포르투갈: 역송하지 않는 설비 용량 800 W 이하 설비는 2026년 8월 27일 또는 28일(출처에 따라 다름)부터 사전 심사 면제(이전에는 700 W). EY와 Pérez-Llorca의 Decreto-Lei n.º 130/2026 해설 기준',
           '포르투갈: 800 W 초과 30 kW 이하는 사전 신고(comunicação prévia) 대상입니다. Doutor Finanças(2026년 8월 17일) 기준',
           '포르투갈: DECO PROteste(2026년 8월 17일)는 이 면제를 받는 키트가 생산한 전력을 집 안에서 모두 써야 한다고 씁니다',
           '브라질: Lei 14.300/2022는 소규모 발전(마이크로제너레이션)을 교류 75 kW 이하로 정의하며 플러그인 구분을 언급하지 않습니다. ANEEL 페이지(2026년 12월 23일에 읽음)도 마찬가지입니다',
@@ -1156,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '포르투갈: EY(2026년 6월 30일)와 Pérez-Llorca에 따르면 Decreto-Lei n.º 130/2026은 잉여 전력을 계통으로 역송하지 않는 설비 용량 800 W 이하 자가소비 설비를 사전 심사에서 면제합니다. 2026년 8월 28일 이전의 상한은 700 W였습니다.',
+          '포르투갈: EY(2026년 6월 30일)와 Pérez-Llorca에 따르면 Decreto-Lei n.º 130/2026은 잉여 전력을 계통으로 역송하지 않는 설비 용량 800 W 이하 자가소비 설비를 사전 심사에서 면제합니다. 2026년 8월 27일 또는 28일(출처에 따라 다름) 이전의 상한은 700 W였습니다.',
           '포르투갈: 800 W 초과 30 kW 이하는 Doutor Finanças(2026년 8월 17일)가 사전 신고(comunicação prévia)를 제시합니다. DECO PROteste(2026년 8월 17일)는 더 큰 시스템에 자격을 갖춘 설치 기사와 DGEG 통보가 필요하다고 씁니다.',
           '포르투갈: 읽은 자료는 \'설비 용량\'이라고만 쓰고 패널 기준인지 인버터 기준인지는 밝히지 않습니다. 패널 출력이 인버터 정격을 넘는 키트는 DGEG나 E-REDES에 문의하는 편이 좋습니다.',
           '브라질: Lei 14.300/2022 통합 조문(2026년 12월 23일에 읽음)은 소규모 발전을 교류 75 kW 이하로 정의하며 플러그인 구분이나 소형 시스템 단계를 담고 있지 않습니다.',
@@ -1183,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**DECO PROteste(2026년 8월 17일)에 따르면 베란다가 공용 부분이면 키트 설치에 관리단 승인이 필요할 수 있고, 임대 주택은 집주인의 동의가 필요할 수 있습니다.** MLGTS(2026년 6월 23일)와 Doutor Finanças(2026년 8월 17일)는 2026년 7월 1일부터 둘 이상의 세대가 있는 건물에서 UPAC을 설치하려면 소유자의 단순 과반수면 된다고 전합니다. DECO는 역사 도심 등에서 문화재 또는 지자체 제한이 있을 수 있다고도 언급합니다.',
           '잉여 전력: Doutor Finanças에 따르면 UPAC의 잉여 전력은 인가된 구매자와의 계약으로 팔거나 대가 없이 역송할 수 있습니다. 사전 심사가 없는 단계는 잉여 전력을 역송하지 않을 것을 조건으로 하므로, 읽은 자료에는 이 면제를 받는 키트에 대한 역송 대가가 나와 있지 않습니다.',
-          '마데이라: DLR n.º 9/2026/M(2026년 5월 11일)은 지역 제도를 정합니다. 제5조는 700 W 이하 UPAC은 사전 심사 대상이 아니고, 700 W 초과 30 kW 이하는 사전 신고가 필요하다고 씁니다. PromptQuorum은 아조레스 제도의 규정은 읽지 않았습니다.',
+          '마데이라: DLR n.º 9/2026/M(2026년 5월 11일)은 지역 제도를 정합니다. 제5조는 700 W 이하 UPAC은 사전 심사 대상이 아니고, 700 W 초과 30 kW 이하는 사전 신고가 필요하다고 씁니다. PromptQuorum은 아조레스 제도의 규정은 읽지 않았습니다. 제2조(dd)는 태양광 발전소의 설비 용량을 인버터 정격 출력으로 정의합니다. 이는 마데이라의 정의이며, PromptQuorum은 본토에 대해 이런 정의를 읽지 않았습니다.',
         ],
       },
       brazil: {
@@ -1192,8 +1200,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Lei 14.300/2022 통합 조문(Câmara dos Deputados, 2026년 12월 23일에 읽음)에 따르면 소규모 발전(마이크로제너레이션)은 설비 용량이 교류 75 kW 이하인 발전소이며, 이 법은 플러그인 구분도 소형 시스템 면제도 언급하지 않습니다.** 배전 사업자는 접속 신청을 처리해야 하고, ANEEL은 배전 사업자에게 제출하는 표준 서식을 정합니다(제2조와 그 제3항).',
           'ANEEL의 분산형 소규모·중규모 발전 페이지(2026년 6월 9일 수정)는 REN 1.059/2023이 ANEEL 규정을 Lei 14.300/2022에 맞게 고치고 REN 1.000/2021로 통합했다고 쓰며, 플러그인 키트는 언급하지 않습니다. 또한 소규모 발전 상한에 맞추려고 발전소를 더 작은 단위로 쪼개는 것은 금지된다고 씁니다(같은 법 제11조 제2항, REN 1.000/2021 제655-E조).',
-          'MIT Technology Review Brasil(2026년 5월 15일)은 가정용 콘센트에 바로 꽂는 베란다 패널에 대해 유럽의 플러그 앤 플레이 방식에 해당하는 간소화 구분이 생기지 않았다고 씁니다. PromptQuorum은 이런 키트를 금지하는 브라질 문서도, 이에 관한 ANEEL 문서도 찾지 못했습니다.',
-          'Olhar Digital(2026년 10월 19일)은 발전 장치가 연결 전에 접속 의견서(parecer de acesso)와 배전 사업자의 승인을 받아야 하며, 이것 없이 일반 콘센트에 직접 연결하는 것은 허용되지 않는다고 씁니다. 이 기사는 규정 원문을 인용하지 않습니다. normasbrasil.com.br에 실린 Portaria Inmetro 140/2022는 마이크로인버터 유형을 포함한 75 kW 이하 태양광 인버터를 적용 범위에 둡니다. PromptQuorum은 현행 통합본을 읽지 않았습니다.',
+          'Planalto 사이트의 법률 사본([Lei 14.300/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14300.htm))에는 같은 장소에서 보상받는 설치 용량 1,200 W 이하 마이크로 발전자를 위한 Art. 16 § 2(최소 청구 금액 최대 50% 감면)도 나오지만, 하원의 통합 텍스트에서는 이 항이 Lei 14.620/2023으로 개정된 CadÚnico 등록자 대상 조문으로 나와 있어, PromptQuorum은 1,200 W 문구가 현행인지 확인하지 못했습니다. 어느 쪽이든 이는 요금 청구 규칙이며 플러그인 키트 구분이 아닙니다.',
+          '[MIT Technology Review Brasil](https://mittechreview.com.br/solar-varanda-eua/)(2026년 5월 15일)은 가정용 콘센트에 바로 꽂는 베란다 패널에 대해 유럽의 플러그 앤 플레이 방식에 해당하는 간소화 구분이 생기지 않았다고 씁니다. PromptQuorum은 이런 키트를 금지하는 브라질 문서도, 이에 관한 ANEEL 문서도 찾지 못했습니다.',
+          'Olhar Digital(2026년 10월 19일)은 발전 장치가 연결 전에 접속 의견서(parecer de acesso)와 배전 사업자의 승인을 받아야 하며, 이것 없이 일반 콘센트에 직접 연결하는 것은 허용되지 않는다고 씁니다. 이 기사는 배전반 정비와 인증(homologação)도 조건으로 들지만 규정 원문은 인용하지 않습니다. [Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)에 실린 Portaria Inmetro 140/2022는 마이크로인버터 유형을 포함한 75 kW 이하 태양광 인버터를 적용 범위에 둡니다. PromptQuorum은 현행 통합본을 읽지 않았습니다.',
         ],
         callouts: [
           { type: 'warning', text: '이 페이지는 브라질의 상황을 합법이라고도 불법이라고도 부르지 않습니다. PromptQuorum은 이를 판단할 문서를 읽지 못했습니다. 발전 장치를 가정 회로에 연결하기 전에 지역 배전 사업자에게 문의하십시오.' },
@@ -1203,9 +1212,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'brazil-bill',
         title: '브라질: 법안 PL 5376/2026',
         content: [
-          '**법안 PL 5376/2026은 José Medeiros 의원이 2026년 9월 15일 제출했으며, 플러그인 태양광 시스템을 위한 \'Microgeração Solar Residencial Simplificada\'를 신설하는 내용입니다. Câmara dos Deputados는 2026년 12월 23일 이를 보고 위원 지정 대기로 표시했으므로 법이 아니라 제안입니다.**',
-          'PromptQuorum은 2026년 12월 23일 법안 본문을 읽었습니다. 제3조는 수용가당 인버터 또는 마이크로인버터 최대 출력을 800 VA로 정하고, 제4조는 Inmetro와 ANEEL 요건을 충족하는 장비를 요구하며, 제6조는 소비자가 조건에 따라 인증된 시스템을 직접 설치하도록 허용합니다. 제8조는 설비를 바꾸지 않는 경우 개별 전기 설계도 없이 전자 통지와 등록을 하도록 하고, 제10조는 ANEEL에 규정 마련을 위한 180일을 줍니다.',
-          '제9조는 적합한 시스템에 대해 배전 사업자가 더는 요구할 수 없는 사항을 열거합니다. 완전한 전기 설계도, 계통 영향 검토, 접속 견적, 현장 점검, 추가 계량 등입니다. 제12조는 관리단이 거주자 전용 구역의 이런 시스템을 일률적으로 금지할 수는 없지만 합리적인 설치 규칙은 정할 수 있다고 씁니다.',
+          '**법안 [PL 5376/2026](https://www.camara.leg.br/propostas-legislativas/2646458)은 José Medeiros 의원이 2026년 9월 15일 제출했으며, 플러그인 태양광 시스템을 위한 \'Microgeração Solar Residencial Simplificada\'를 신설하는 내용입니다. Câmara dos Deputados는 2026년 12월 23일 이를 보고 위원 지정 대기로 표시했으므로 법이 아니라 제안입니다.**',
+          'PromptQuorum은 2026년 12월 23일 [법안 본문](https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406)을 읽었습니다. 제3조는 수용가당 인버터 또는 마이크로인버터 최대 출력을 800 VA로 정하고, 제4조는 Inmetro와 ANEEL 요건을 충족하는 장비를 요구하며, 제6조는 소비자가 조건에 따라 인증된 시스템을 직접 설치하도록 허용합니다. 제8조는 설비를 바꾸지 않는 경우 개별 전기 설계도 없이 전자 통지와 등록을 하도록 하고, 제10조는 ANEEL에 규정 마련을 위한 180일을 줍니다.',
+          '제9조는 적합한 시스템에 대해 배전 사업자가 더는 요구할 수 없는 사항을 열거합니다. 완전한 전기 설계도, 계통 영향 검토, 접속 견적, 현장 점검, 추가 계량 등입니다. 제12조는 관리단이 거주자 전용 구역의 이런 시스템을 안전, 기술 기준, 구조와 외벽, 공용 부분에 영향이 없는 한 일률적으로 금지할 수는 없지만 합리적인 설치 규칙은 정할 수 있다고 씁니다.',
         ],
       },
       comparison: {
@@ -1213,7 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '나란히 비교',
         rows: [
           { '항목': '법적 근거', '포르투갈': 'Decreto-Lei 15/2022(DL 130/2026으로 개정)', '브라질': 'Lei 14.300/2022, ANEEL REN 1.000/2021·1.059/2023' },
-          { '항목': '플러그인 키트 언급', '포르투갈': '언급 없음(DECO가 800 W 규칙 적용)', '브라질': '없음(PL 5376/2026이 추가 예정)' },
+          { '항목': '플러그인 키트 언급', '포르투갈': '언급 없음(DECO가 800 W 규칙 적용)', '브라질': '없음(PL 5376/2026이 추가를 제안)' },
           { '항목': '소형 시스템 규칙', '포르투갈': '800 W 이하·역송 없음: 사전 심사 면제', '브라질': '소규모 발전 75 kW 이하(교류), 소형 단계 없음' },
           { '항목': '그 이상', '포르투갈': '800 W~30 kW: 사전 신고', '브라질': '배전 사업자에 접속 신청' },
           { '항목': '잉여 전력', '포르투갈': '역송 없음 조건으로 면제(DECO: 집에서 사용)', '브라질': 'SCEE 크레딧(Lei 14.300)' },
@@ -1225,17 +1234,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '포르투갈에서 베란다 태양광을 등록해야 하나요?', a: 'EY와 Pérez-Llorca의 Decreto-Lei n.º 130/2026 해설(2026년 12월 23일에 읽음)에 따르면, 잉여 전력을 계통으로 역송하지 않는 설비 용량 800 W 이하 자가소비 설비는 2026년 8월 28일부터 사전 심사가 면제됩니다(이전에는 700 W). 800 W 초과 30 kW 이하는 Doutor Finanças가 사전 신고를 제시합니다. PromptQuorum은 법령 원문은 읽지 않았습니다.' },
+          { q: '포르투갈에서 베란다 태양광을 등록해야 하나요?', a: 'EY와 Pérez-Llorca의 Decreto-Lei n.º 130/2026 해설(2026년 12월 23일에 읽음)에 따르면, 잉여 전력을 계통으로 역송하지 않는 설비 용량 800 W 이하 자가소비 설비는 2026년 8월 27일 또는 28일(출처에 따라 다름)부터 사전 심사가 면제됩니다(이전에는 700 W). 800 W 초과 30 kW 이하는 Doutor Finanças가 사전 신고를 제시합니다. PromptQuorum은 법령 원문은 읽지 않았습니다.' },
           { q: '브라질에서 베란다 태양광은 불법인가요?', a: 'PromptQuorum은 플러그인 키트를 금지하는 브라질 문서도, 이를 위한 간소화 구분을 만드는 문서도 찾지 못했습니다. MIT Technology Review Brasil(2026년 5월 15일)은 그런 구분이 생기지 않았다고 쓰며, Lei 14.300/2022와 ANEEL 페이지도 구분을 언급하지 않습니다. 이는 키트가 합법이라는 주장이 아닙니다.' },
-          { q: '브라질에서는 어떤 인증이 적용되나요?', a: 'normasbrasil.com.br에 실린 Portaria Inmetro 140/2022(2026년 12월 23일에 읽음)는 마이크로인버터 유형을 포함한 75 kW 이하 태양광 인버터를 적용 범위에 둡니다. PromptQuorum은 현행 통합본을 읽지 않았습니다. Lei 14.300/2022는 Inmetro를 언급하지 않으므로 배전 사업자에게 어떤 서류가 필요한지 확인하십시오. 국내 사례로, 서울신문(2026년 9월 1일 기사, 2026년 12월 23일에 읽음)은 서울시 베란다 미니태양광 보급이 2014~2021년 125,763가구에 이르렀고 시의원이 보증 종료 후 사후관리와 안전 문제를 제기했다고 보도했습니다.' },
-          { q: '포르투갈과 브라질 중 어느 쪽이 지키기 쉬운가요?', a: '읽은 자료에서 포르투갈은 소형 설비의 기준(800 W, 계통 역송 없음)을 제시하고, 브라질은 플러그인 키트용 기준을 제시하지 않습니다. PromptQuorum은 어느 나라에서도 단속에 관한 자료를 읽지 않았습니다. 관리단이 있는 건물의 베란다는 포르투갈(DECO PROteste)에서도, Olhar Digital에 따르면 브라질에서도 별도의 승인 문제를 일으킵니다.' },
+          { q: '브라질에서는 어떤 인증이 적용되나요?', a: '[Normas Brasil](https://www.normasbrasil.com.br/norma/portaria-140-2022_468088.html)에 실린 Portaria Inmetro 140/2022(2026년 12월 23일에 읽음)는 마이크로인버터 유형을 포함한 75 kW 이하 태양광 인버터를 적용 범위에 둡니다. PromptQuorum은 현행 통합본을 읽지 않았습니다. Lei 14.300/2022는 Inmetro를 언급하지 않으므로 배전 사업자에게 어떤 서류가 필요한지 확인하십시오.' },
+          { q: '포르투갈과 브라질 중 어느 쪽이 지키기 쉬운가요?', a: '읽은 자료에서 포르투갈은 소형 설비의 기준(800 W, 계통 역송 없음)을 제시하고, 브라질은 플러그인 키트용 기준을 제시하지 않습니다. PromptQuorum은 어느 나라에서도 단속에 관한 자료를 읽지 않았습니다. 관리단이 있는 건물의 베란다는 포르투갈(DECO PROteste)에서도, Olhar Digital에 따르면 브라질에서도 별도의 승인 문제를 일으킵니다. 한국의 경우 [서울신문](https://m.go.seoul.co.kr/news/2026/09/01/20260901500047)(2026년 9월 1일 기사, 2026년 12월 23일에 읽음)은 서울시 베란다 미니태양광 보급이 2014~2021년 125,763가구에 이르렀고 시의원이 보증 종료 후 사후관리와 안전 문제를 제기했다고 보도했습니다.' },
           { q: '브라질에 소형 시스템용 와트 기준이 있나요?', a: '읽은 자료에는 없습니다. Lei 14.300/2022는 소규모 발전을 교류 75 kW 이하로 정의하며 그 아래 단계는 없습니다. 법안 PL 5376/2026은 통과될 경우 플러그인 시스템의 인버터 출력을 800 VA로 정하는 내용이며, 2026년 12월 23일 기준 보고 위원 지정을 기다리고 있었습니다.' },
           { q: '포르투갈 면제에서 \'계통 역송 없음\'은 무슨 뜻인가요?', a: 'EY의 요약은 면제가 공공 계통으로의 잉여 전력 역송을 배제하는 프로젝트에 적용된다고 씁니다. DECO PROteste는 냉장고나 공유기 같은 상시 부하로 전력이 현장에서 소비되도록 소비자가 확인해야 한다고 씁니다. 키트가 이를 어떻게 달성해야 하는지에 관한 규칙은 PromptQuorum이 읽지 않았으므로 설치 기사나 E-REDES에 문의하십시오.' },
           { q: '포르투갈에서 잉여 전력을 팔거나 역송 대가를 받을 수 있나요?', a: 'Doutor Finanças(2026년 8월 17일)에 따르면 UPAC의 잉여 전력은 인가된 구매자와의 계약으로 팔거나 대가 없이 역송할 수 있습니다. 사전 심사가 없는 단계는 잉여 전력을 역송하지 않을 것을 조건으로 하므로, 읽은 자료에는 그런 키트에 대한 역송 대가가 나와 있지 않습니다.' },
           { q: '포르투갈에서 관리단의 승인이 필요한가요?', a: 'DECO PROteste(2026년 8월 17일)는 베란다가 공용 부분이면 필요할 수 있다고 쓰고, MLGTS(2026년 6월 23일)는 2026년 7월 1일부터 둘 이상의 세대가 있는 건물에서 UPAC을 설치하려면 소유자의 단순 과반수면 된다고 전합니다. 세입자는 집주인의 동의도 필요할 수 있습니다.' },
           { q: '포르투갈의 상한이 2026년에 바뀌었나요?', a: '네. EY에 따르면 Decreto-Lei n.º 130/2026(2026년 6월 29일 공포)은 면제 상한을 700 W에서 800 W로 올립니다. 적용일은 Pérez-Llorca와 Doutor Finanças가 2026년 8월 28일, EY가 8월 27일로 적었습니다. Pérez-Llorca는 이 법령이 엿새 전 Lei n.º 29/2026이 바꾼 네 개 조문을 다시 쓴다고도 지적하므로, 어떤 문구가 적용되는지는 DGEG나 변호사에게 확인하십시오.' },
           { q: '법안 PL 5376/2026은 무엇인가요?', a: 'José Medeiros 의원이 2026년 9월 15일 Câmara dos Deputados에 제출한 법안입니다. 본문(2026년 12월 23일에 읽음)에 따르면 인버터 최대 출력 800 VA, 인증 장비, 전자 등록을 갖춘 Microgeração Solar Residencial Simplificada를 신설하는 내용입니다. 표결되지 않았고 보고 위원 지정을 기다리고 있었습니다.' },
-          { q: '브라질은 잉여 전력에 대가를 지급하나요?', a: 'Lei 14.300/2022는 전력 보상 시스템(SCEE)을 정의합니다. 소규모·중규모 발전 설비가 역송한 에너지는 지역 배전 사업자에게 무상으로 빌려주었다가 나중에 소비량과 상계하거나 크레딧으로 기록됩니다. 이것이 플러그인 키트에 어떻게 적용될지에 대해서는 PromptQuorum이 읽은 내용이 없습니다.' },
+          { q: '브라질은 잉여 전력에 대가를 지급하나요?', a: 'Lei 14.300/2022는 전력 보상 시스템(SCEE)을 정의합니다. 소규모·중규모 발전 설비가 역송한 에너지는 지역 배전 사업자에게 무상으로 빌려주었다가 나중에 소비량과 상계하거나 크레딧으로 기록됩니다. 법안 PL 5376/2026(제11조, 2026년 12월 23일에 읽음)은 새 구분을 해당되는 범위에서 SCEE에 편입하고 잉여 전력을 소규모 발전 규칙에 따라 처리하자고 제안합니다. 법이 아닙니다.' },
         ],
       },
       relatedReading: {
