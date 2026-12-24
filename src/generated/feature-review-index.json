@@ -1939,6 +1939,11 @@
     "urlSlug": "acdsee-photo-studio-ultimate-review",
     "url": "/power-local-llm/acdsee-photo-studio-ultimate-review"
   },
+  "aftershoot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aftershoot-review",
+    "url": "/power-local-llm/aftershoot-review"
+  },
   "tonfotos": {
     "cluster": "power-local-llm",
     "urlSlug": "tonfotos-review",
@@ -2153,6 +2158,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "davinci-resolve-studio-review",
     "url": "/power-local-llm/davinci-resolve-studio-review"
+  },
+  "raycast": {
+    "cluster": "power-local-llm",
+    "urlSlug": "raycast-review",
+    "url": "/power-local-llm/raycast-review"
   },
   "utsuwa": {
     "cluster": "power-local-llm",
@@ -2463,6 +2473,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "chainner-review",
     "url": "/power-local-llm/chainner-review"
+  },
+  "topaz-video": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-video-review",
+    "url": "/power-local-llm/topaz-video-review"
   },
   "5ire": {
     "cluster": "power-local-llm",
