@@ -445,6 +445,7 @@ import { app as app_newelle } from './apps/newelle'
 import { app as app_oleafly } from './apps/oleafly'
 import { app as app_rescript } from './apps/rescript'
 import { app as app_minutes } from './apps/minutes'
+import { app as app_doodlenote } from './apps/doodlenote'
 import { app as app_sokuji } from './apps/sokuji'
 import { app as app_aqbot } from './apps/aqbot'
 import { app as app_lyonesse } from './apps/lyonesse'
@@ -877,6 +878,7 @@ export const localAiApps: ToolRecord[] = [
   app_oleafly,
   app_rescript,
   app_minutes,
+  app_doodlenote,
   app_sokuji,
   app_aqbot,
   app_lyonesse,

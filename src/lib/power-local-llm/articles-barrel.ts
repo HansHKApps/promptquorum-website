@@ -274,6 +274,7 @@ import { article as a_newelle_review } from './articles/newelle-review'
 import { article as a_oleafly_review } from './articles/oleafly-review'
 import { article as a_rescript_review } from './articles/rescript-review'
 import { article as a_minutes_review } from './articles/minutes-review'
+import { article as a_doodlenote_review } from './articles/doodlenote-review'
 import { article as a_sokuji_review } from './articles/sokuji-review'
 import { article as a_aqbot_review } from './articles/aqbot-review'
 import { article as a_lyonesse_review } from './articles/lyonesse-review'
@@ -1256,6 +1257,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'oleafly-review':                               a_oleafly_review,
   'rescript-review':                              a_rescript_review,
   'minutes-review':                               a_minutes_review,
+  'doodlenote-review':                            a_doodlenote_review,
   'sokuji-review':                                a_sokuji_review,
   'aqbot-review':                                 a_aqbot_review,
   'lyonesse-review':                               a_lyonesse_review,

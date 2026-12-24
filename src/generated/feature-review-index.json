@@ -1279,6 +1279,11 @@
     "urlSlug": "minutes-review",
     "url": "/power-local-llm/minutes-review"
   },
+  "doodlenote": {
+    "cluster": "power-local-llm",
+    "urlSlug": "doodlenote-review",
+    "url": "/power-local-llm/doodlenote-review"
+  },
   "sokuji": {
     "cluster": "power-local-llm",
     "urlSlug": "sokuji-review",

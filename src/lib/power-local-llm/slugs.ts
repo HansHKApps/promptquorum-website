@@ -775,6 +775,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'oleafly-review':                           'oleafly-review',
   'rescript-review':                          'rescript-review',
   'minutes-review':                           'minutes-review',
+  'doodlenote-review':                        'doodlenote-review',
   'sokuji-review':                            'sokuji-review',
   'aqbot-review':                             'aqbot-review',
   'lyonesse-review':                          'lyonesse-review',

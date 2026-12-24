@@ -433,6 +433,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'rescript':                               'rescript',
   'lexora':                                 'lexora',
   'minutes':                                'minutes',
+  'doodlenote':                             'doodlenote',
   'alpaca':                                 'alpaca',
   'kition':                                 'kition',
   'sokuji':                                 'sokuji',
