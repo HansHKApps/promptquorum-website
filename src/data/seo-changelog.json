@@ -141500,5 +141500,32 @@
       "period": "26 Nov to 22 Dec 2026"
     },
     "deployedAt": null
+  },
+  {
+    "id": "4ab7a3e5-3f48-478b-9b0e-e75b243bdcc4",
+    "slug": "/power-local-llm/koboldcpp-review",
+    "date": "2026-12-24T22:26:35.194Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "KoboldCpp: Download, System Requirements, Models per VRAM",
+        "new": "Before You Install KoboldCpp: Watch for Fake Sites"
+      }
+    ],
+    "reason": "Title test (pair 7): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "koboldcpp",
+      "kobold cpp",
+      "koboldcpp download"
+    ],
+    "angle": "the fake download sites",
+    "baseline": {
+      "position": 8.6,
+      "impressions": 9677,
+      "clicks": 19,
+      "ctr": 0.0019634184147979744,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": null
   }
 ]

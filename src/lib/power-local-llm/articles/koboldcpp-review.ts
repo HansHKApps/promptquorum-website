@@ -3,20 +3,22 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
+    originalSource: "https://github.com/LostRuins/koboldcpp",
+    nugget: {"angle":"the fake download sites","fact":"The README warns that koboldcpp.com and koboldcpp.cc are malicious sites not affiliated with the project.","sourceUrl":"https://github.com/LostRuins/koboldcpp#readme","readDate":"2026-12-24"},
     designSkin: 'hub',
     theme: 'Overview & Reference',
     heroImage: '/images/koboldcpp-review-hero-en.webp',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: 'Roleplay and story-writing users who want a zero-install local LLM app with a bundled editor, and anyone comparing single-file inference engines to Ollama, LM Studio, or raw llama.cpp',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp Review: One File, No Install, Built for Roleplay',
-    seoTitle: 'KoboldCpp: Download, System Requirements, Models per VRAM',
+    seoTitle: "Before You Install KoboldCpp: Watch for Fake Sites",
     intro: 'KoboldCpp is a single executable file that runs GGUF language models with no installer, no Python environment, and no Docker — and it ships with a story-writing and roleplay-focused editor built in, rather than a plain chat box.',
-    metaDescription: 'KoboldCpp (also Kobold CPP, koboldcpp.exe) is a free one-file local LLM app. Download links, system requirements and which GGUF models fit 4-48 GB VRAM.',
+    metaDescription: "The project warns that koboldcpp.com and koboldcpp.cc are fake sites. Where to download KoboldCpp safely, which build to pick and the alternatives.",
     readTime: '9 min read',
     targetKeywords: [
       'KoboldCpp review',
@@ -30,7 +32,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Is KoboldCpp still maintained, and what does it actually add over llama.cpp?',
-        answer: 'Yes — KoboldCpp ships frequent releases (latest: v1.126.2, released 4 December 2026; last upstream update: 6 December 2026) from its GitHub repository. It adds a bundled KoboldAI Lite web UI with story-editing and roleplay tools, a single-file zero-install distribution, and built-in image generation and speech-to-text, none of which bare llama.cpp provides on its own.',
+        answer: 'Yes — KoboldCpp ships frequent releases (latest: v1.127.1, released 21 December 2026; last upstream update: 23 December 2026) from its GitHub repository. It adds a bundled KoboldAI Lite web UI with story-editing and roleplay tools, a single-file zero-install distribution, and built-in image generation and speech-to-text, none of which bare llama.cpp provides on its own.',
         bullets: [
           'Single executable file — no installer, no Python, no Docker',
           'License: AGPL 3.0 (copyleft); built on llama.cpp (MIT) underneath',
@@ -42,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'TL;DR', anchor: 'tldr' },
+      { label: 'TL;DR', anchor: 'tldr' }, { label: "Before You Install KoboldCpp", anchor: 'before-you-install' },
       { label: 'Get KoboldCpp', anchor: 'get-koboldcpp' },
       { label: 'What Are KoboldCpp\'s System Requirements?', anchor: 'koboldcpp-system-requirements' },
       { label: 'What Is KoboldCpp?', anchor: 'what-is-koboldcpp' },
@@ -80,6 +82,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'The KoboldCpp README says to trust only the official release binaries on its GitHub Releases page. A file with the same name hosted elsewhere cannot be verified as the genuine build.' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Before You Install KoboldCpp","content":"**KoboldCpp is one file with no installer, so where you download that file is the main thing to check.**","items":["What the headline does not say: the [README](https://github.com/LostRuins/koboldcpp#readme) warns that koboldcpp.com and koboldcpp.cc are malicious sites not affiliated with the project. Use [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) or koboldcpp.net.","Known hurdles: an older PC may need the oldpc build, macOS may block the first launch, and Intel Macs need a build from source.","Be careful: the bundled agent can run shell commands. The [v1.127.1 notes](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) say auto mode always asks before shell, web fetch and MCP tools.","Alternatives: [Ollama](/power-local-llm/ollama-review) for a simple setup, [LM Studio](/power-local-llm/lm-studio-review) for a desktop interface, [llama.cpp](/power-local-llm/llama-cpp-explained) for direct control.","What this page adds: the build to pick, what fits your VRAM and what the AGPL licence asks, checked against the project files."],"note":"Read on 24 December 2026; PromptQuorum has not scanned the binaries or audited the code."},
       getIt: {
         id: 'get-koboldcpp',
         title: 'Where Do You Get KoboldCpp?',
@@ -118,7 +121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**KoboldCpp is a free, single-file program that runs GGUF-format language models locally, built on top of the llama.cpp inference engine and maintained by a pseudonymous developer known as LostRuins.** It descends from the original KoboldAI project's interface conventions, adapted to run on llama.cpp's backend instead of a Python-based inference stack.",
           'The project is hosted at [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) and released under the GNU Affero General Public License version 3 (AGPL 3.0) — a copyleft license, distinct from the permissive MIT license llama.cpp itself uses underneath. Releases ship frequently.',
-          'The latest release is [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), published on 4 December 2026, and the repository\'s last upstream update was on 6 December 2026. According to the release notes, v1.126.2 adds upstream support for new text models, a full backup and restore function for the web interface, and a security rule that MCP configuration files can only be loaded from disk, not from a remote URL. Earlier releases, including v1.125.1 (215 December 2026) and v1.124.2 (31 October 2026), are listed on the [Releases page](https://github.com/LostRuins/koboldcpp/releases). The name is often typed as Kobold CPP, kobold.cpp or koboldccp — all of these refer to the same project.',
+          'The latest release is [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1), published on 21 December 2026, and the repository\'s last upstream update was on 23 December 2026. According to the release notes, v1.127.1 adds support for new text models, optional SRT subtitle output for transcriptions, new speech and music models, and saves GGUF downloads as temporary files until they finish. Earlier releases, including v1.125.1 (22 November 2026) and v1.124.2 (31 October 2026), are listed on the [Releases page](https://github.com/LostRuins/koboldcpp/releases). The name is often typed as Kobold CPP, kobold.cpp or koboldccp — all of these refer to the same project.',
         ],
         items: [
           'Distributed as one executable per platform — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -316,14 +319,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: 'Rollenspiel- und Story-Schreiber, die eine installationsfreie lokale LLM-App mit integriertem Editor suchen, sowie alle, die Single-File-Inferenz-Engines mit Ollama, LM Studio oder rohem llama.cpp vergleichen',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp-Rezension: Eine Datei, keine Installation, für Rollenspiel gebaut',
-    seoTitle: 'KoboldCpp Download: Systemanforderungen, Modelle pro VRAM',
+    seoTitle: "KoboldCpp installieren? Vorsicht vor Fake-Seiten",
     intro: 'KoboldCpp ist eine einzelne ausführbare Datei, die GGUF-Sprachmodelle ohne Installer, ohne Python-Umgebung und ohne Docker ausführt — und bringt einen auf Story-Schreiben und Rollenspiel ausgelegten Editor gleich mit, statt nur einer schlichten Chatbox.',
-    metaDescription: 'KoboldCpp (auch Kobold CPP, koboldcpp.exe): kostenlose Ein-Datei-App für lokale LLMs. Download-Links, Systemanforderungen, passende GGUF-Modelle je VRAM.',
+    metaDescription: "Laut Projekt sind koboldcpp.com und koboldcpp.cc gefälschte Seiten. Wo Sie KoboldCpp sicher laden, welcher Build passt und was die Alternativen sind.",
     readTime: '9 Min. Lesezeit',
     targetKeywords: [
       'KoboldCpp Test',
@@ -337,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Wird KoboldCpp noch gepflegt, und was bringt es gegenüber llama.cpp zusätzlich?',
-        answer: 'Ja — KoboldCpp veröffentlicht regelmäßig Releases (aktuell v1.126.2, veröffentlicht am 4. Dezember 2026; letztes Upstream-Update: 6. Dezember 2026) im GitHub-Repository. Es bringt eine gebündelte KoboldAI-Lite-Weboberfläche mit Story- und Rollenspiel-Editier-Tools, eine installationsfreie Single-File-Distribution sowie eingebaute Bildgenerierung und Sprache-zu-Text mit — nichts davon bietet reines llama.cpp von sich aus.',
+        answer: 'Ja — KoboldCpp veröffentlicht regelmäßig Releases (aktuell v1.127.1, veröffentlicht am 21. Dezember 2026; letztes Upstream-Update: 23. Dezember 2026) im GitHub-Repository. Es bringt eine gebündelte KoboldAI-Lite-Weboberfläche mit Story- und Rollenspiel-Editier-Tools, eine installationsfreie Single-File-Distribution sowie eingebaute Bildgenerierung und Sprache-zu-Text mit — nichts davon bietet reines llama.cpp von sich aus.',
         bullets: [
           'Einzelne ausführbare Datei — kein Installer, kein Python, kein Docker',
           'Lizenz: AGPL 3.0 (Copyleft); baut im Hintergrund auf llama.cpp (MIT) auf',
@@ -349,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Zusammenfassung', anchor: 'tldr' },
+      { label: 'Zusammenfassung', anchor: 'tldr' }, { label: "Bevor Sie KoboldCpp installieren", anchor: 'before-you-install' },
       { label: 'KoboldCpp herunterladen', anchor: 'get-koboldcpp' },
       { label: 'Welche Systemanforderungen hat KoboldCpp?', anchor: 'koboldcpp-system-requirements' },
       { label: 'Was ist KoboldCpp?', anchor: 'what-is-koboldcpp' },
@@ -387,6 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'Laut KoboldCpp-README sind nur die offiziellen Release-Binaries auf der GitHub-Releases-Seite vertrauenswürdig. Eine gleichnamige Datei auf einer anderen Seite lässt sich nicht als echter Build verifizieren.' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Bevor Sie KoboldCpp installieren","content":"**KoboldCpp ist eine einzige Datei ohne Installer – entscheidend ist deshalb, woher Sie diese Datei laden.**","items":["Was die Kurzbeschreibung nicht sagt: Die [README](https://github.com/LostRuins/koboldcpp#readme) warnt, dass koboldcpp.com und koboldcpp.cc schädliche Seiten ohne Verbindung zum Projekt sind. Nutzen Sie die [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) oder koboldcpp.net.","Bekannte Hürden: Ältere PCs brauchen eventuell den oldpc-Build, macOS kann den ersten Start blockieren, und Intel-Macs benötigen einen Build aus dem Quellcode.","Vorsicht: Der mitgelieferte Agent kann Shell-Befehle ausführen. Laut den [Notes zu v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) fragt der Auto-Modus vor Shell, Web-Abruf und MCP-Werkzeugen immer nach.","Alternativen: [Ollama](/de/power-local-llm/ollama-review) für einen einfachen Einstieg, [LM Studio](/de/power-local-llm/lm-studio-review) für eine Desktop-Oberfläche, [llama.cpp](/de/power-local-llm/llama-cpp-explained) für direkte Kontrolle.","Was diese Seite ergänzt: welcher Build passt, was in Ihren VRAM passt und was die AGPL verlangt, geprüft an den Projektdateien."],"note":"Gelesen am 24. Dezember 2026; PromptQuorum hat die Programmdateien nicht gescannt und den Code nicht geprüft."},
       getIt: {
         id: 'get-koboldcpp',
         title: 'Wo bekommt man KoboldCpp?',
@@ -425,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp ist ein kostenloses Ein-Datei-Programm, das GGUF-Sprachmodelle lokal ausführt, aufgebaut auf der llama.cpp-Inferenz-Engine und gepflegt von einem pseudonymen Entwickler namens LostRuins.** Es stammt von den Oberflächen-Konventionen des ursprünglichen KoboldAI-Projekts ab, angepasst für den Betrieb auf llama.cpps Backend statt eines Python-basierten Inferenz-Stacks.',
           'Das Projekt liegt unter [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) und steht unter der GNU Affero General Public License Version 3 (AGPL 3.0) — einer Copyleft-Lizenz, die sich von der freizügigen MIT-Lizenz unterscheidet, die llama.cpp selbst im Hintergrund verwendet. Releases erscheinen häufig.',
-          'Die aktuelle Version ist [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2) vom 4. Dezember 2026; das letzte Upstream-Update des Repositorys erfolgte am 6. Dezember 2026. Laut Release Notes ergänzt v1.126.2 Upstream-Unterstützung für neue Textmodelle, eine vollständige Sicherung und Wiederherstellung der Weboberfläche sowie eine Sicherheitsregel, nach der MCP-Konfigurationsdateien nur von der Festplatte, nicht von einer entfernten URL geladen werden. Frühere Releases, darunter v1.125.1 (215. Dezember 2026) und v1.124.2 (31. Oktober 2026), stehen auf der [Releases-Seite](https://github.com/LostRuins/koboldcpp/releases). Der Name wird oft als Kobold CPP, kobold.cpp oder koboldccp geschrieben — gemeint ist stets dasselbe Projekt.',
+          'Die aktuelle Version ist [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) vom 21. Dezember 2026; das letzte Upstream-Update des Repositorys erfolgte am 23. Dezember 2026. Laut Release Notes ergänzt v1.127.1 neue Textmodelle, eine optionale SRT-Untertitelausgabe bei Transkriptionen und neue Sprach- und Musikmodelle; GGUF-Downloads bleiben bis zum Abschluss temporäre Dateien. Frühere Releases, darunter v1.125.1 (22. November 2026) und v1.124.2 (31. Oktober 2026), stehen auf der [Releases-Seite](https://github.com/LostRuins/koboldcpp/releases). Der Name wird oft als Kobold CPP, kobold.cpp oder koboldccp geschrieben — gemeint ist stets dasselbe Projekt.',
         ],
         items: [
           'Als eine ausführbare Datei je Plattform verteilt — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -623,14 +627,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: 'Utilisateurs de jeu de rôle et d\'écriture narrative cherchant une application LLM locale sans installation avec éditeur intégré, et toute personne comparant les moteurs d\'inférence monofichiers à Ollama, LM Studio ou llama.cpp brut',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp: un seul fichier, aucune installation, pensé pour le jeu de rôle',
-    seoTitle: 'KoboldCpp : téléchargement, prérequis, modèles par VRAM',
+    seoTitle: "Avant d’installer KoboldCpp : gare aux faux sites",
     intro: 'KoboldCpp est un exécutable unique qui fait tourner des modèles GGUF sans installateur, sans environnement Python et sans Docker — avec un éditeur d\'écriture narrative et de jeu de rôle intégré, plutôt qu\'une simple fenêtre de chat.',
-    metaDescription: 'KoboldCpp (ou Kobold CPP, koboldcpp.exe) : appli LLM locale gratuite en un fichier. Téléchargement, prérequis et modèles GGUF adaptés à votre VRAM.',
+    metaDescription: "Le projet signale que koboldcpp.com et koboldcpp.cc sont de faux sites. Où télécharger KoboldCpp sans risque, quelle version choisir et les alternatives.",
     readTime: '8 min de lecture',
     targetKeywords: [
       'KoboldCpp avis',
@@ -644,7 +648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'KoboldCpp est-il toujours maintenu, et qu\'apporte-t-il vraiment de plus que llama.cpp ?',
-        answer: 'Oui — KoboldCpp publie des versions fréquentes (dernière : v1.126.2, publiée le 4 décembre 2026 ; dernière mise à jour du projet : 6 décembre 2026) sur son dépôt GitHub. Il ajoute une interface web KoboldAI Lite intégrée avec des outils d\'écriture et de jeu de rôle, une distribution monofichier sans installation, ainsi que la génération d\'images et la transcription vocale intégrées — rien de tout cela n\'existe dans llama.cpp seul.',
+        answer: 'Oui — KoboldCpp publie des versions fréquentes (dernière : v1.127.1, publiée le 21 décembre 2026 ; dernière mise à jour du projet : 23 décembre 2026) sur son dépôt GitHub. Il ajoute une interface web KoboldAI Lite intégrée avec des outils d\'écriture et de jeu de rôle, une distribution monofichier sans installation, ainsi que la génération d\'images et la transcription vocale intégrées — rien de tout cela n\'existe dans llama.cpp seul.',
         bullets: [
           'Un seul exécutable — pas d\'installateur, pas de Python, pas de Docker',
           'Licence : AGPL 3.0 (copyleft) ; construit sur llama.cpp (MIT) en arrière-plan',
@@ -656,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Résumé', anchor: 'tldr' },
+      { label: 'Résumé', anchor: 'tldr' }, { label: "Avant d’installer KoboldCpp", anchor: 'before-you-install' },
       { label: 'Télécharger KoboldCpp', anchor: 'get-koboldcpp' },
       { label: 'Quelle configuration requise pour KoboldCpp ?', anchor: 'koboldcpp-system-requirements' },
       { label: 'Qu\'est-ce que KoboldCpp ?', anchor: 'what-is-koboldcpp' },
@@ -694,6 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'Le README de KoboldCpp indique de ne faire confiance qu\'aux binaires officiels de la page GitHub Releases. Un fichier portant le même nom hébergé ailleurs ne peut pas être vérifié comme le build authentique.' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Avant d’installer KoboldCpp","content":"**KoboldCpp est un fichier unique sans installateur : l’essentiel est donc de savoir d’où vous le téléchargez.**","items":["Ce que l’accroche ne dit pas : le [README](https://github.com/LostRuins/koboldcpp#readme) avertit que koboldcpp.com et koboldcpp.cc sont des sites malveillants sans lien avec le projet. Utilisez les [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) ou koboldcpp.net.","Obstacles connus : un ancien PC peut nécessiter la version oldpc, macOS peut bloquer le premier lancement et les Mac Intel demandent une compilation depuis les sources.","Prudence : l’agent intégré peut exécuter des commandes shell. Les [notes de la v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) indiquent que le mode auto demande toujours confirmation pour le shell, la récupération web et les outils MCP.","Alternatives : [Ollama](/fr/power-local-llm/ollama-review) pour la simplicité, [LM Studio](/fr/power-local-llm/lm-studio-review) pour une interface de bureau, [llama.cpp](/fr/power-local-llm/llama-cpp-explained) pour un contrôle direct.","Ce que cette page ajoute : la version à choisir, ce qui tient dans votre VRAM et ce qu’exige l’AGPL, vérifié dans les fichiers du projet."],"note":"Consulté le 24 décembre 2026 ; PromptQuorum n’a ni analysé les binaires ni audité le code."},
       getIt: {
         id: 'get-koboldcpp',
         title: 'Où obtenir KoboldCpp ?',
@@ -732,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp est un programme gratuit en un seul fichier qui fait tourner localement des modèles de langage au format GGUF, construit sur le moteur d\'inférence llama.cpp et maintenu par un développeur pseudonyme connu sous le nom de LostRuins.** Il hérite des conventions d\'interface du projet KoboldAI original, adaptées pour fonctionner sur le backend de llama.cpp plutôt que sur une pile d\'inférence Python.',
           'Le projet est hébergé sur [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) et publié sous licence GNU Affero General Public License version 3 (AGPL 3.0) — une licence copyleft, distincte de la licence MIT permissive utilisée par llama.cpp lui-même en arrière-plan. Les versions sortent fréquemment.',
-          'La dernière version est la [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), publiée le 4 décembre 2026 ; la dernière mise à jour du dépôt date du 6 décembre 2026. D\'après les notes de version, la v1.126.2 ajoute la prise en charge amont de nouveaux modèles de texte, une sauvegarde et une restauration complètes de l\'interface web, ainsi qu\'une règle de sécurité : les fichiers de configuration MCP ne peuvent être chargés que depuis le disque, pas depuis une URL distante. Les versions précédentes, dont la v1.125.1 (215 décembre 2026) et la v1.124.2 (31 octobre 2026), figurent sur la [page Releases](https://github.com/LostRuins/koboldcpp/releases). Le nom est souvent écrit Kobold CPP, kobold.cpp ou koboldccp — il s\'agit toujours du même projet.',
+          'La dernière version est la [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1), publiée le 21 décembre 2026 ; la dernière mise à jour du dépôt date du 23 décembre 2026. D’après les notes de version, la v1.127.1 ajoute de nouveaux modèles de texte, une sortie de sous-titres SRT en option pour la transcription et de nouveaux modèles de voix et de musique, et garde les téléchargements GGUF en fichiers temporaires jusqu’à leur fin. Les versions précédentes, dont la v1.125.1 (22 novembre 2026) et la v1.124.2 (31 octobre 2026), figurent sur la [page Releases](https://github.com/LostRuins/koboldcpp/releases). Le nom est souvent écrit Kobold CPP, kobold.cpp ou koboldccp — il s\'agit toujours du même projet.',
         ],
         items: [
           'Distribué comme un exécutable par plateforme — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -930,14 +935,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: 'Usuarios de rol y escritura narrativa que buscan una app de LLM local sin instalación con editor integrado, y cualquiera que compare motores de inferencia de un solo archivo con Ollama, LM Studio o llama.cpp puro',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp: un solo archivo, sin instalación, pensado para el rol',
-    seoTitle: 'KoboldCpp: descarga, requisitos y modelos según tu VRAM',
+    seoTitle: "Antes de instalar KoboldCpp: ojo con webs falsas",
     intro: 'KoboldCpp es un único ejecutable que corre modelos GGUF sin instalador, sin entorno Python y sin Docker, e incluye un editor pensado para escritura narrativa y rol en lugar de un simple cuadro de chat.',
-    metaDescription: 'KoboldCpp (o Kobold CPP, koboldcpp.exe): app de LLM local gratuita de un archivo. Enlaces de descarga, requisitos y qué modelos GGUF caben según tu VRAM.',
+    metaDescription: "El proyecto avisa de que koboldcpp.com y koboldcpp.cc son webs falsas. Dónde descargar KoboldCpp con seguridad, qué versión elegir y las alternativas.",
     readTime: '8 min de lectura',
     targetKeywords: [
       'KoboldCpp reseña',
@@ -951,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Sigue manteniéndose KoboldCpp, y qué aporta realmente frente a llama.cpp?',
-        answer: 'Sí — KoboldCpp publica versiones con frecuencia (última: v1.126.2, publicada el 4 de diciembre de 2026; última actualización del proyecto: 6 de diciembre de 2026) en su repositorio de GitHub. Añade una interfaz web KoboldAI Lite integrada con herramientas de escritura y rol, distribución de un solo archivo sin instalación, y generación de imágenes y transcripción de voz incorporadas, nada de lo cual ofrece llama.cpp por sí solo.',
+        answer: 'Sí — KoboldCpp publica versiones con frecuencia (última: v1.127.1, publicada el 21 de diciembre de 2026; última actualización del proyecto: 23 de diciembre de 2026) en su repositorio de GitHub. Añade una interfaz web KoboldAI Lite integrada con herramientas de escritura y rol, distribución de un solo archivo sin instalación, y generación de imágenes y transcripción de voz incorporadas, nada de lo cual ofrece llama.cpp por sí solo.',
         bullets: [
           'Un solo ejecutable — sin instalador, sin Python, sin Docker',
           'Licencia: AGPL 3.0 (copyleft); construido sobre llama.cpp (MIT) por debajo',
@@ -963,7 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Resumen', anchor: 'tldr' },
+      { label: 'Resumen', anchor: 'tldr' }, { label: "Antes de instalar KoboldCpp", anchor: 'before-you-install' },
       { label: 'Descargar KoboldCpp', anchor: 'get-koboldcpp' },
       { label: '¿Qué requisitos de sistema tiene KoboldCpp?', anchor: 'koboldcpp-system-requirements' },
       { label: '¿Qué es KoboldCpp?', anchor: 'what-is-koboldcpp' },
@@ -1001,6 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'El README de KoboldCpp indica confiar solo en los binarios oficiales de la página de GitHub Releases. Un archivo con el mismo nombre alojado en otro sitio no se puede verificar como el build auténtico.' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar KoboldCpp","content":"**KoboldCpp es un solo archivo sin instalador, así que lo principal es saber de dónde lo descargas.**","items":["Lo que el titular no dice: el [README](https://github.com/LostRuins/koboldcpp#readme) advierte que koboldcpp.com y koboldcpp.cc son sitios maliciosos sin relación con el proyecto. Usa las [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) o koboldcpp.net.","Obstáculos conocidos: un PC antiguo puede necesitar la versión oldpc, macOS puede bloquear el primer arranque y los Mac Intel requieren compilar desde el código.","Precaución: el agente incluido puede ejecutar comandos de shell. Las [notas de la v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) indican que el modo auto siempre pide confirmación para shell, descargas web y herramientas MCP.","Alternativas: [Ollama](/es/power-local-llm/ollama-review) para empezar fácil, [LM Studio](/es/power-local-llm/lm-studio-review) para una interfaz de escritorio y [llama.cpp](/es/power-local-llm/llama-cpp-explained) para control directo.","Lo que añade esta página: qué versión elegir, qué cabe en tu VRAM y qué exige la AGPL, comprobado en los archivos del proyecto."],"note":"Leído el 24 de diciembre de 2026; PromptQuorum no ha escaneado los binarios ni auditado el código."},
       getIt: {
         id: 'get-koboldcpp',
         title: '¿Dónde se consigue KoboldCpp?',
@@ -1039,7 +1045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp es un programa gratuito de un solo archivo que ejecuta modelos de lenguaje en formato GGUF localmente, construido sobre el motor de inferencia llama.cpp y mantenido por un desarrollador seudónimo conocido como LostRuins.** Hereda las convenciones de interfaz del proyecto original KoboldAI, adaptadas para funcionar sobre el backend de llama.cpp en lugar de una pila de inferencia basada en Python.',
           'El proyecto se aloja en [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) y se publica bajo la GNU Affero General Public License versión 3 (AGPL 3.0), una licencia copyleft, distinta de la licencia MIT permisiva que usa llama.cpp por debajo. Las versiones se publican con frecuencia.',
-          'La versión más reciente es la [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), publicada el 4 de diciembre de 2026; la última actualización del repositorio fue el 6 de diciembre de 2026. Según las notas de la versión, la v1.126.2 añade compatibilidad (desde upstream) con nuevos modelos de texto, copia de seguridad y restauración completas de la interfaz web y una regla de seguridad: los archivos de configuración MCP solo se pueden cargar desde el disco, no desde una URL remota. Las anteriores, incluidas la v1.125.1 (215 de diciembre de 2026) y la v1.124.2 (31 de octubre de 2026), están en la [página de Releases](https://github.com/LostRuins/koboldcpp/releases). El nombre suele escribirse Kobold CPP, kobold.cpp o koboldccp: todos se refieren al mismo proyecto.',
+          'La versión más reciente es la [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1), publicada el 21 de diciembre de 2026; la última actualización del repositorio fue el 23 de diciembre de 2026. Según las notas de la versión, la v1.127.1 añade nuevos modelos de texto, salida opcional de subtítulos SRT en las transcripciones y nuevos modelos de voz y música, y guarda las descargas GGUF como archivos temporales hasta que terminan. Las anteriores, incluidas la v1.125.1 (22 de noviembre de 2026) y la v1.124.2 (31 de octubre de 2026), están en la [página de Releases](https://github.com/LostRuins/koboldcpp/releases). El nombre suele escribirse Kobold CPP, kobold.cpp o koboldccp: todos se refieren al mismo proyecto.',
         ],
         items: [
           'Se distribuye como un ejecutable por plataforma — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -1237,14 +1243,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: 'インストール不要でエディタ内蔵のローカルLLMアプリを求めるロールプレイ・小説執筆ユーザー、およびOllama、LM Studio、素のllama.cppと単一ファイル型推論エンジンを比較したい人',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp レビュー：単一ファイル、インストール不要、ロールプレイ特化',
-    seoTitle: 'KoboldCppとは？ダウンロードと動作要件、VRAM別モデル',
+    seoTitle: "KoboldCppを入れる前に確認：偽サイトに注意",
     intro: 'KoboldCppはインストーラーもPython環境もDockerも不要で、GGUF形式のモデルを実行できる単一の実行ファイルです。単なるチャット画面ではなく、小説執筆・ロールプレイ向けのエディタを標準搭載しています。',
-    metaDescription: 'KoboldCpp(koboldcpp.exe)はllama.cpp系の無料・単一ファイルLLMアプリです。ダウンロード先、動作要件、VRAM容量別に動かせるGGUFモデルの目安を解説します。',
+    metaDescription: "プロジェクトはkoboldcpp.comとkoboldcpp.ccが偽サイトだと警告しています。KoboldCppの安全な入手先、選ぶべきビルド、代替ツールをまとめて紹介します。",
     readTime: '9分で読める',
     targetKeywords: [
       'KoboldCpp レビュー',
@@ -1258,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'KoboldCppは今も保守されているか、llama.cppに対して具体的に何が優れているか？',
-        answer: 'はい。KoboldCppはGitHubリポジトリで頻繁にリリースを重ねています（最新はv1.126.2、2026年12月4日公開、プロジェクトの最終更新は2026年12月6日）。ストーリー編集・ロールプレイ用ツールを備えたKoboldAI Lite Web UI、インストール不要の単一ファイル配布、画像生成と音声認識の内蔵機能を追加しており、これらは素のllama.cppには存在しません。',
+        answer: 'はい。KoboldCppはGitHubリポジトリで頻繁にリリースを重ねています（最新はv1.127.1、2026年12月21日公開、プロジェクトの最終更新は2026年12月23日）。ストーリー編集・ロールプレイ用ツールを備えたKoboldAI Lite Web UI、インストール不要の単一ファイル配布、画像生成と音声認識の内蔵機能を追加しており、これらは素のllama.cppには存在しません。',
         bullets: [
           '実行ファイル1つ — インストーラー、Python、Dockerいずれも不要',
           'ライセンス：AGPL 3.0（コピーレフト）。内部ではllama.cpp（MIT）を利用',
@@ -1270,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: '要約', anchor: 'tldr' },
+      { label: '要約', anchor: 'tldr' }, { label: "KoboldCppをインストールする前に", anchor: 'before-you-install' },
       { label: 'KoboldCppの入手方法', anchor: 'get-koboldcpp' },
       { label: 'KoboldCppの動作要件は？', anchor: 'koboldcpp-system-requirements' },
       { label: 'KoboldCppとは何か', anchor: 'what-is-koboldcpp' },
@@ -1308,6 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'KoboldCppのREADMEは、GitHub Releasesページにある公式リリースのバイナリのみを信頼するよう案内している。他サイトにある同名ファイルは、正規ビルドかどうか検証できない。' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"KoboldCppをインストールする前に","content":"**KoboldCppはインストーラーのない単一ファイルなので、どこから入手するかが最も重要な確認点です。**","items":["見出しに出ない点：[README](https://github.com/LostRuins/koboldcpp#readme)は、koboldcpp.comとkoboldcpp.ccがプロジェクトと無関係の悪意あるサイトだと警告しています。[GitHub Releases](https://github.com/LostRuins/koboldcpp/releases)かkoboldcpp.netを使ってください。","知られている注意点：古いPCではoldpcビルドが必要な場合があり、macOSは初回起動をブロックすることがあります。Intel Macはソースからのビルドが必要です。","注意：同梱のエージェントはシェルコマンドを実行できます。[v1.127.1のリリースノート](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1)によると、autoモードでもシェル、Web取得、MCPツールは必ず確認を求めます。","代替：手軽さなら[Ollama](/ja/power-local-llm/ollama-review)、デスクトップ画面なら[LM Studio](/ja/power-local-llm/lm-studio-review)、直接制御なら[llama.cpp](/ja/power-local-llm/llama-cpp-explained)です。","このページで追加している内容：選ぶビルド、VRAMに収まるモデル、AGPLの条件をプロジェクトの資料で確認しています。"],"note":"2026年12月24日に確認。PromptQuorumは実行ファイルのスキャンやコード監査を行っていません。"},
       getIt: {
         id: 'get-koboldcpp',
         title: 'KoboldCppはどこで入手できますか？',
@@ -1346,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCppは、llama.cpp推論エンジンを基盤に構築され、LostRuinsという匿名の開発者が保守する、GGUF形式の言語モデルをローカルで実行する無料の単一ファイルプログラムである。** 元のKoboldAIプロジェクトのUI設計思想を受け継ぎつつ、Pythonベースの推論スタックではなくllama.cppのバックエンド上で動作するよう改変されている。',
           'プロジェクトは[github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp)でホストされ、GNU Affero General Public License version 3（AGPL 3.0）というコピーレフトライセンスで公開されている。これはllama.cpp自体が内部で使用している寛容なMITライセンスとは異なる。リリースは頻繁に行われている。',
-          '最新版は[v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2)（2026年12月4日公開）で、リポジトリの最終更新は2026年12月6日です。リリースノートによると、v1.126.2ではアップストリーム経由の新しいテキストモデルへの対応、Web UIの完全なバックアップと復元、そしてMCP設定ファイルをリモートURLからは読み込めずディスクからのみ読み込めるというセキュリティ上の変更が加わりました。v1.125.1（2026年11月22日）やv1.124.2（2026年10月31日）など過去のリリースは[Releasesページ](https://github.com/LostRuins/koboldcpp/releases)で確認できます。名前は「Kobold CPP」「kobold.cpp」「koboldccp」と表記されることもありますが、いずれも同じプロジェクトです。',
+          '最新版は[v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1)（2026年12月21日公開）で、リポジトリの最終更新は2026年12月23日です。リリースノートによると、v1.127.1では新しいテキストモデルへの対応、文字起こしでの任意のSRT字幕出力、新しい音声・音楽モデルが追加され、GGUFのダウンロードは完了まで一時ファイルとして保存されます。v1.125.1（2026年11月22日）やv1.124.2（2026年10月31日）など過去のリリースは[Releasesページ](https://github.com/LostRuins/koboldcpp/releases)で確認できます。名前は「Kobold CPP」「kobold.cpp」「koboldccp」と表記されることもありますが、いずれも同じプロジェクトです。',
         ],
         items: [
           'プラットフォームごとに実行ファイル1つとして配布 — koboldcpp.exe（Windows）、koboldcpp-linux-x64（Linux）、koboldcpp-mac-arm64（macOS Apple Silicon）',
@@ -1544,14 +1551,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: '希望获得零安装、内置编辑器的本地 LLM 应用的角色扮演与故事写作用户,以及正在比较 Ollama、LM Studio 或原生 llama.cpp 等单文件推理引擎的人',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp 评测:单文件、免安装,专为角色扮演打造',
-    seoTitle: 'KoboldCpp下载、系统要求与各显存可用模型',
+    seoTitle: "安装 KoboldCpp 之前：当心假冒下载网站",
     intro: 'KoboldCpp 是一个单一可执行文件,无需安装程序、Python 环境或 Docker 即可运行 GGUF 格式模型,并内置了面向故事写作和角色扮演的编辑器,而非一个简单的聊天框。',
-    metaDescription: 'KoboldCpp（koboldcpp.exe）是免费的单文件本地LLM应用。介绍下载方式、系统要求，以及不同显存容量可运行的GGUF模型大小。',
+    metaDescription: "项目方警告 koboldcpp.com 和 koboldcpp.cc 是假冒网站。本页说明从哪里安全下载 KoboldCpp、该选哪个版本，以及有哪些替代工具。",
     readTime: '阅读约 8 分钟',
     targetKeywords: [
       'KoboldCpp 评测',
@@ -1565,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'KoboldCpp 是否仍在维护?相比 llama.cpp 它实际增加了什么?',
-        answer: '是的——KoboldCpp 在其 GitHub 仓库上频繁发布新版本(最新版 v1.126.2,2026 年 12 月 4 日发布;项目最近更新:2026 年 12 月 6 日)。它增加了内置 KoboldAI Lite 网页界面(含故事编辑和角色扮演工具)、免安装单文件分发,以及内置的图像生成和语音转文字功能,这些都是原生 llama.cpp 所不具备的。',
+        answer: '是的——KoboldCpp 在其 GitHub 仓库上频繁发布新版本(最新版 v1.127.1,2026 年 12 月 21 日发布;项目最近更新:2026 年 12 月 23 日)。它增加了内置 KoboldAI Lite 网页界面(含故事编辑和角色扮演工具)、免安装单文件分发,以及内置的图像生成和语音转文字功能,这些都是原生 llama.cpp 所不具备的。',
         bullets: [
           '单一可执行文件——无需安装程序、Python 或 Docker',
           '许可证:AGPL 3.0(著佐权/copyleft);底层基于 llama.cpp(MIT)',
@@ -1577,7 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: '摘要', anchor: 'tldr' },
+      { label: '摘要', anchor: 'tldr' }, { label: "安装 KoboldCpp 之前", anchor: 'before-you-install' },
       { label: '获取 KoboldCpp', anchor: 'get-koboldcpp' },
       { label: 'KoboldCpp 的系统要求是什么？', anchor: 'koboldcpp-system-requirements' },
       { label: 'KoboldCpp 是什么', anchor: 'what-is-koboldcpp' },
@@ -1615,6 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'KoboldCpp 的 README 要求只信任 GitHub Releases 页面上的官方发布二进制文件。其他网站上同名文件无法验证是否为正版构建。' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"安装 KoboldCpp 之前","content":"**KoboldCpp 是一个没有安装程序的单文件，因此最需要确认的是从哪里下载它。**","items":["标题没说的部分：[README](https://github.com/LostRuins/koboldcpp#readme) 警告 koboldcpp.com 和 koboldcpp.cc 是与项目无关的恶意网站。请使用 [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) 或 koboldcpp.net。","已知的坎：老电脑可能需要 oldpc 版本，macOS 可能拦截首次启动，Intel Mac 需要从源码编译。","注意：内置的智能体可以执行 shell 命令。[v1.127.1 发布说明](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1)称，auto 模式下 shell、网页抓取和 MCP 工具始终需要确认。","替代方案：想简单就用 [Ollama](/zh/power-local-llm/ollama-review)，想要桌面界面用 [LM Studio](/zh/power-local-llm/lm-studio-review)，想直接控制用 [llama.cpp](/zh/power-local-llm/llama-cpp-explained)。","本页补充的内容：该选哪个版本、你的显存能装下什么，以及 AGPL 的要求，均对照项目文件核实。"],"note":"2026 年 12 月 24 日读取；PromptQuorum 未扫描这些程序文件，也未审计代码。"},
       getIt: {
         id: 'get-koboldcpp',
         title: '在哪里获取 KoboldCpp?',
@@ -1653,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp 是一款免费的单文件程序,基于 llama.cpp 推理引擎构建,在本地运行 GGUF 格式的语言模型,由化名为 LostRuins 的开发者维护。** 它继承了原始 KoboldAI 项目的界面设计理念,并改为运行在 llama.cpp 后端之上,而非基于 Python 的推理栈。',
           '该项目托管在 [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp),以 GNU Affero 通用公共许可证第 3 版(AGPL 3.0)发布——这是一种著佐权许可证,不同于 llama.cpp 自身底层使用的宽松 MIT 许可证。版本更新频繁。',
-          '最新版本为 [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2)（2026 年 12 月 4 日发布），仓库最近一次更新在 2026 年 12 月 6 日。据发布说明，v1.126.2 增加了来自上游的新文本模型支持、网页界面的完整备份与恢复，以及一项安全规则：MCP 配置文件只能从本地磁盘加载，不能从远程 URL 加载。包括 v1.125.1（2026 年 11 月 22 日）和 v1.124.2（2026 年 10 月 31 日）在内的历史版本见 [Releases 页面](https://github.com/LostRuins/koboldcpp/releases)。该名称常被写作 Kobold CPP、kobold.cpp 或 koboldccp,指的都是同一个项目。',
+          '最新版本为 [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1)（2026 年 12 月 21 日发布），仓库最近一次更新在 2026 年 12 月 23 日。据发布说明，v1.127.1 增加了新的文本模型支持、转录时可选的 SRT 字幕输出以及新的语音和音乐模型，并且 GGUF 下载在完成前以临时文件保存。包括 v1.125.1（2026 年 11 月 22 日）和 v1.124.2（2026 年 10 月 31 日）在内的历史版本见 [Releases 页面](https://github.com/LostRuins/koboldcpp/releases)。该名称常被写作 Kobold CPP、kobold.cpp 或 koboldccp,指的都是同一个项目。',
         ],
         items: [
           '按平台分发为单一可执行文件——koboldcpp.exe(Windows)、koboldcpp-linux-x64(Linux)、koboldcpp-mac-arm64(macOS Apple Silicon)',
@@ -1851,14 +1859,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: 'Usuários de roleplay e escrita de histórias que querem um app de LLM local sem instalação e com editor embutido, e qualquer pessoa comparando motores de inferência de arquivo único com Ollama, LM Studio ou llama.cpp puro',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp: um arquivo só, sem instalação, feito para roleplay',
-    seoTitle: 'KoboldCpp: download, requisitos e modelos por VRAM',
+    seoTitle: "Antes de instalar o KoboldCpp: atenção a sites falsos",
     intro: 'O KoboldCpp é um único executável que roda modelos GGUF sem instalador, sem ambiente Python e sem Docker — e já vem com um editor voltado para escrita de histórias e roleplay, em vez de uma simples caixa de chat.',
-    metaDescription: 'KoboldCpp (ou Kobold CPP, koboldcpp.exe): app de LLM local gratuito de arquivo único. Links de download, requisitos e quais modelos GGUF cabem na sua VRAM.',
+    metaDescription: "O projeto avisa que koboldcpp.com e koboldcpp.cc são sites falsos. Onde baixar o KoboldCpp com segurança, qual versão escolher e quais as alternativas.",
     readTime: '8 min de leitura',
     targetKeywords: [
       'KoboldCpp análise',
@@ -1872,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'O KoboldCpp ainda é mantido, e o que ele realmente acrescenta em relação ao llama.cpp?',
-        answer: 'Sim — o KoboldCpp lança versões com frequência (mais recente: v1.126.2, publicada em 4 de dezembro de 2026; última atualização do projeto: 6 de dezembro de 2026) no seu repositório GitHub. Ele adiciona uma interface web KoboldAI Lite embutida com ferramentas de escrita e roleplay, distribuição em arquivo único sem instalação, além de geração de imagens e transcrição de voz integradas — nada disso o llama.cpp puro oferece sozinho.',
+        answer: 'Sim — o KoboldCpp lança versões com frequência (mais recente: v1.127.1, publicada em 21 de dezembro de 2026; última atualização do projeto: 23 de dezembro de 2026) no seu repositório GitHub. Ele adiciona uma interface web KoboldAI Lite embutida com ferramentas de escrita e roleplay, distribuição em arquivo único sem instalação, além de geração de imagens e transcrição de voz integradas — nada disso o llama.cpp puro oferece sozinho.',
         bullets: [
           'Um único executável — sem instalador, sem Python, sem Docker',
           'Licença: AGPL 3.0 (copyleft); construído sobre o llama.cpp (MIT) por baixo',
@@ -1884,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'Resumo', anchor: 'tldr' },
+      { label: 'Resumo', anchor: 'tldr' }, { label: "Antes de instalar o KoboldCpp", anchor: 'before-you-install' },
       { label: 'Baixar o KoboldCpp', anchor: 'get-koboldcpp' },
       { label: 'Quais são os requisitos de sistema do KoboldCpp?', anchor: 'koboldcpp-system-requirements' },
       { label: 'O que é o KoboldCpp?', anchor: 'what-is-koboldcpp' },
@@ -1922,6 +1930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'O README do KoboldCpp orienta a confiar apenas nos binários oficiais da página de GitHub Releases. Um arquivo com o mesmo nome hospedado em outro site não pode ser verificado como o build genuíno.' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"Antes de instalar o KoboldCpp","content":"**O KoboldCpp é um único arquivo sem instalador, por isso o principal é saber de onde baixá-lo.**","items":["O que a chamada não diz: o [README](https://github.com/LostRuins/koboldcpp#readme) avisa que koboldcpp.com e koboldcpp.cc são sites maliciosos sem ligação com o projeto. Use as [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) ou koboldcpp.net.","Obstáculos conhecidos: um PC antigo pode precisar da versão oldpc, o macOS pode bloquear a primeira execução e os Macs Intel exigem compilar do código-fonte.","Cuidado: o agente incluído pode executar comandos de shell. As [notas da v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) dizem que o modo auto sempre pede confirmação para shell, busca na web e ferramentas MCP.","Alternativas: [Ollama](/pt/power-local-llm/ollama-review) para começar fácil, [LM Studio](/pt/power-local-llm/lm-studio-review) para uma interface de desktop e [llama.cpp](/pt/power-local-llm/llama-cpp-explained) para controle direto.","O que esta página acrescenta: qual versão escolher, o que cabe na sua VRAM e o que a AGPL exige, conferido nos arquivos do projeto."],"note":"Lido em 24 de dezembro de 2026; a PromptQuorum não verificou os binários nem auditou o código."},
       getIt: {
         id: 'get-koboldcpp',
         title: 'Onde baixar o KoboldCpp?',
@@ -1960,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O KoboldCpp é um programa gratuito de arquivo único que roda modelos de linguagem em formato GGUF localmente, construído sobre o motor de inferência llama.cpp e mantido por um desenvolvedor pseudônimo conhecido como LostRuins.** Ele herda as convenções de interface do projeto KoboldAI original, adaptadas para rodar sobre o backend do llama.cpp em vez de uma stack de inferência baseada em Python.',
           'O projeto está hospedado em [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) e é publicado sob a GNU Affero General Public License versão 3 (AGPL 3.0) — uma licença copyleft, diferente da licença MIT permissiva que o próprio llama.cpp usa por baixo. As versões saem com frequência.',
-          'A versão mais recente é a [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2), publicada em 4 de dezembro de 2026; a última atualização do repositório foi em 6 de dezembro de 2026. Segundo as notas da versão, a v1.126.2 adiciona suporte (vindo do upstream) a novos modelos de texto, backup e restauração completos da interface web e uma regra de segurança: arquivos de configuração MCP só podem ser carregados do disco, não de uma URL remota. As anteriores, incluindo a v1.125.1 (215 de dezembro de 2026) e a v1.124.2 (31 de outubro de 2026), estão na [página de Releases](https://github.com/LostRuins/koboldcpp/releases). O nome costuma ser escrito Kobold CPP, kobold.cpp ou koboldccp — todos se referem ao mesmo projeto.',
+          'A versão mais recente é a [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1), publicada em 21 de dezembro de 2026; a última atualização do repositório foi em 23 de dezembro de 2026. Segundo as notas da versão, a v1.127.1 adiciona novos modelos de texto, saída opcional de legendas SRT nas transcrições e novos modelos de voz e música, e mantém os downloads GGUF como arquivos temporários até terminarem. As anteriores, incluindo a v1.125.1 (22 de novembro de 2026) e a v1.124.2 (31 de outubro de 2026), estão na [página de Releases](https://github.com/LostRuins/koboldcpp/releases). O nome costuma ser escrito Kobold CPP, kobold.cpp ou koboldccp — todos se referem ao mesmo projeto.',
         ],
         items: [
           'Distribuído como um executável por plataforma — koboldcpp.exe (Windows), koboldcpp-linux-x64 (Linux), koboldcpp-mac-arm64 (macOS Apple Silicon)',
@@ -2158,14 +2167,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: 'مستخدمو لعب الأدوار وكتابة القصص الباحثون عن تطبيق نماذج لغوية محلي بلا تثبيت مع محرر مدمج، وأي شخص يقارن محركات الاستدلال ذات الملف الواحد مع Ollama أو LM Studio أو llama.cpp الأصلي',
     primaryTerm: 'KoboldCpp',
     title: 'مراجعة KoboldCpp: ملف واحد، بلا تثبيت، مصمم للعب الأدوار',
-    seoTitle: 'KoboldCpp: التحميل ومتطلبات التشغيل ونماذج حسب VRAM',
+    seoTitle: "قبل تثبيت KoboldCpp: احذر المواقع المزيفة",
     intro: 'KoboldCpp هو ملف تنفيذي واحد يشغّل نماذج بصيغة GGUF دون الحاجة إلى مثبّت أو بيئة Python أو Docker، ويأتي مزودًا بمحرر مخصص لكتابة القصص ولعب الأدوار بدلاً من مجرد نافذة محادثة بسيطة.',
-    metaDescription: 'KoboldCpp (وkoboldcpp.exe): تطبيق مجاني بملف واحد لتشغيل نماذج LLM محليًا. روابط التحميل ومتطلبات التشغيل والنماذج المناسبة لكل حجم VRAM.',
+    metaDescription: "يحذّر المشروع من أن koboldcpp.com وkoboldcpp.cc موقعان مزيفان. من أين تنزّل KoboldCpp بأمان، وأي نسخة تختار، وما البدائل المتاحة لك.",
     readTime: '٨ دقائق للقراءة',
     targetKeywords: [
       'مراجعة KoboldCpp',
@@ -2179,7 +2188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل ما زال KoboldCpp يُصان، وماذا يضيف فعليًا مقارنة بـ llama.cpp؟',
-        answer: 'نعم — يصدر KoboldCpp إصدارات متكررة (الأحدث: v1.126.2، صدر في 4 ديسمبر 2026؛ آخر تحديث للمشروع: 6 ديسمبر 2026) على مستودعه في GitHub. يضيف واجهة ويب KoboldAI Lite مدمجة بأدوات تحرير قصصي ولعب أدوار، وتوزيعًا بملف واحد بلا تثبيت، وتوليد صور ونسخ صوتي مدمجَين — لا شيء من هذا يوفره llama.cpp الأصلي وحده.',
+        answer: 'نعم — يصدر KoboldCpp إصدارات متكررة (الأحدث: v1.127.1، صدر في 21 ديسمبر 2026؛ آخر تحديث للمشروع: 23 ديسمبر 2026) على مستودعه في GitHub. يضيف واجهة ويب KoboldAI Lite مدمجة بأدوات تحرير قصصي ولعب أدوار، وتوزيعًا بملف واحد بلا تثبيت، وتوليد صور ونسخ صوتي مدمجَين — لا شيء من هذا يوفره llama.cpp الأصلي وحده.',
         bullets: [
           'ملف تنفيذي واحد — بلا مثبّت وبلا Python وبلا Docker',
           'الرخصة: AGPL 3.0 (نسخة متروكة/copyleft)؛ مبني في الخلفية على llama.cpp (رخصة MIT)',
@@ -2191,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: 'الخلاصة', anchor: 'tldr' },
+      { label: 'الخلاصة', anchor: 'tldr' }, { label: "قبل أن تثبّت KoboldCpp", anchor: 'before-you-install' },
       { label: 'تحميل KoboldCpp', anchor: 'get-koboldcpp' },
       { label: 'ما متطلبات تشغيل KoboldCpp؟', anchor: 'koboldcpp-system-requirements' },
       { label: 'ما هو KoboldCpp؟', anchor: 'what-is-koboldcpp' },
@@ -2229,6 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'يوصي README الخاص بـ KoboldCpp بالوثوق فقط بالملفات التنفيذية الرسمية في صفحة GitHub Releases. أي ملف يحمل الاسم نفسه على موقع آخر لا يمكن التحقق من كونه النسخة الأصلية.' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"قبل أن تثبّت KoboldCpp","content":"**KoboldCpp ملف واحد دون مثبّت، لذا فالأهم هو معرفة المصدر الذي تنزّله منه.**","items":["ما لا يقوله العنوان: يحذّر ملف [README](https://github.com/LostRuins/koboldcpp#readme) من أن koboldcpp.com وkoboldcpp.cc موقعان خبيثان لا صلة لهما بالمشروع. استخدم [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) أو koboldcpp.net.","عقبات معروفة: قد يحتاج الحاسوب القديم إلى نسخة oldpc، وقد يمنع macOS التشغيل الأول، وأجهزة Mac بمعالج Intel تحتاج إلى البناء من المصدر.","احذر: الوكيل المدمج يمكنه تنفيذ أوامر الطرفية. وتذكر [ملاحظات v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) أن الوضع التلقائي يطلب التأكيد دائمًا قبل أوامر الطرفية وجلب الويب وأدوات MCP.","البدائل: [Ollama](/ar/power-local-llm/ollama-review) لإعداد بسيط، و[LM Studio](/ar/power-local-llm/lm-studio-review) لواجهة سطح مكتب، و[llama.cpp](/ar/power-local-llm/llama-cpp-explained) للتحكم المباشر.","ما تضيفه هذه الصفحة: النسخة المناسبة، وما تتسع له ذاكرة VRAM، وما يشترطه ترخيص AGPL، بعد مراجعتها في ملفات المشروع."],"note":"قُرئ في 24 ديسمبر 2026؛ لم تفحص PromptQuorum الملفات التنفيذية ولم تدقق الشيفرة."},
       getIt: {
         id: 'get-koboldcpp',
         title: 'من أين يمكن الحصول على KoboldCpp؟',
@@ -2267,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp برنامج مجاني بملف واحد يشغّل نماذج لغوية بصيغة GGUF محليًا، مبني على محرك استدلال llama.cpp ويصونه مطور مجهول الهوية يُعرف باسم LostRuins.** يرث اصطلاحات واجهة مشروع KoboldAI الأصلي، مع تكييفها للعمل فوق خلفية llama.cpp بدلاً من مكدس استدلال قائم على Python.',
           'يستضاف المشروع على [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp) ويُنشر بموجب رخصة GNU Affero العمومية العامة الإصدار 3 (AGPL 3.0) — وهي رخصة نسخة متروكة، تختلف عن رخصة MIT المتساهلة التي يستخدمها llama.cpp نفسه في الخلفية. تصدر الإصدارات بشكل متكرر.',
-          'أحدث إصدار هو [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2) الصادر في 4 ديسمبر 2026؛ وكان آخر تحديث للمستودع في 6 ديسمبر 2026. وبحسب ملاحظات الإصدار، يضيف v1.126.2 دعمًا قادمًا من المصدر الأصلي لنماذج نصية جديدة، ونسخًا احتياطيًا واستعادة كاملين لواجهة الويب، وقاعدة أمان تقضي بأن ملفات إعداد MCP لا تُحمَّل إلا من القرص لا من رابط بعيد. وتجد الإصدارات السابقة، ومنها v1.125.1 (215 ديسمبر 2026) وv1.124.2 (31 أكتوبر 2026)، في [صفحة Releases](https://github.com/LostRuins/koboldcpp/releases). يُكتب الاسم أحيانًا Kobold CPP أو kobold.cpp أو koboldccp، وكلها تشير إلى المشروع نفسه.',
+          'أحدث إصدار هو [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1) الصادر في 21 ديسمبر 2026؛ وكان آخر تحديث للمستودع في 23 ديسمبر 2026. وبحسب ملاحظات الإصدار، يضيف v1.127.1 دعم نماذج نصية جديدة وإخراج ترجمة SRT اختياريًا عند التفريغ النصي ونماذج صوت وموسيقى جديدة، ويحفظ تنزيلات GGUF كملفات مؤقتة حتى تكتمل. وتجد الإصدارات السابقة، ومنها v1.125.1 (22 نوفمبر 2026) وv1.124.2 (31 أكتوبر 2026)، في [صفحة Releases](https://github.com/LostRuins/koboldcpp/releases). يُكتب الاسم أحيانًا Kobold CPP أو kobold.cpp أو koboldccp، وكلها تشير إلى المشروع نفسه.',
         ],
         items: [
           'يُوزَّع كملف تنفيذي واحد لكل منصة — koboldcpp.exe (ويندوز)، koboldcpp-linux-x64 (لينكس)، koboldcpp-mac-arm64 (ماك أو إس Apple Silicon)',
@@ -2465,14 +2475,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-15',
     publishDate: '2026-09-06',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-24',
     educationalLevel: 'Beginner',
     audience: '설치 없이 편집기가 내장된 로컬 LLM 앱을 찾는 롤플레이 및 소설 창작 사용자, 그리고 Ollama, LM Studio, 순정 llama.cpp와 단일 파일형 추론 엔진을 비교하려는 사람',
     primaryTerm: 'KoboldCpp',
     title: 'KoboldCpp 리뷰: 파일 하나, 설치 불필요, 롤플레이 특화',
-    seoTitle: 'KoboldCpp 다운로드·요구 사양·VRAM별 모델',
+    seoTitle: "KoboldCpp 설치 전 확인: 가짜 사이트 주의",
     intro: 'KoboldCpp는 설치 프로그램이나 Python 환경, Docker 없이 GGUF 모델을 실행하는 단일 실행 파일이며, 단순한 채팅창이 아니라 소설 창작과 롤플레이에 특화된 편집기를 기본으로 제공합니다.',
-    metaDescription: 'KoboldCpp(koboldcpp.exe)는 무료 단일 파일 로컬 LLM 앱입니다. 다운로드 링크, 시스템 요구 사양, VRAM 용량별로 맞는 GGUF 모델 크기를 안내합니다.',
+    metaDescription: "프로젝트는 koboldcpp.com과 koboldcpp.cc가 가짜 사이트라고 경고합니다. KoboldCpp를 안전하게 받는 곳, 선택할 빌드, 대안 도구를 안내합니다.",
     readTime: '9분 읽기',
     targetKeywords: [
       'KoboldCpp 리뷰',
@@ -2486,7 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'KoboldCpp는 여전히 유지 관리되고 있으며, llama.cpp 대비 실제로 무엇을 추가로 제공합니까?',
-        answer: '그렇습니다. KoboldCpp는 GitHub 저장소에서 자주 새 버전을 출시합니다(최신 v1.126.2, 2026년 12월 4일 출시, 마지막 업스트림 업데이트 2026년 12월 6일). 스토리 편집·롤플레이 도구를 갖춘 내장 KoboldAI Lite 웹 UI, 설치가 필요 없는 단일 파일 배포, 그리고 내장된 이미지 생성과 음성 인식 기능을 추가로 제공하며, 이는 순정 llama.cpp만으로는 제공되지 않습니다.',
+        answer: '그렇습니다. KoboldCpp는 GitHub 저장소에서 자주 새 버전을 출시합니다(최신 v1.127.1, 2026년 12월 21일 출시, 마지막 업스트림 업데이트 2026년 12월 23일). 스토리 편집·롤플레이 도구를 갖춘 내장 KoboldAI Lite 웹 UI, 설치가 필요 없는 단일 파일 배포, 그리고 내장된 이미지 생성과 음성 인식 기능을 추가로 제공하며, 이는 순정 llama.cpp만으로는 제공되지 않습니다.',
         bullets: [
           '실행 파일 하나 — 설치 프로그램, Python, Docker 모두 불필요',
           '라이선스: AGPL 3.0(카피레프트); 내부적으로 llama.cpp(MIT)를 기반으로 함',
@@ -2498,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
     },
     toc: [
-      { label: '요약', anchor: 'tldr' },
+      { label: '요약', anchor: 'tldr' }, { label: "KoboldCpp를 설치하기 전에", anchor: 'before-you-install' },
       { label: 'KoboldCpp 받기', anchor: 'get-koboldcpp' },
       { label: 'KoboldCpp의 시스템 요구 사양은 무엇인가요?', anchor: 'koboldcpp-system-requirements' },
       { label: 'KoboldCpp란 무엇인가', anchor: 'what-is-koboldcpp' },
@@ -2536,6 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'note', text: 'KoboldCpp README는 GitHub Releases 페이지의 공식 릴리스 바이너리만 신뢰하도록 안내한다. 다른 사이트에 같은 이름으로 올라온 파일은 정품 빌드인지 확인할 수 없다.' },
         ],
       },
+      beforeYouInstall: {"id":"before-you-install","title":"KoboldCpp를 설치하기 전에","content":"**KoboldCpp는 설치 프로그램이 없는 단일 파일이므로 어디서 내려받는지가 가장 중요한 확인 사항입니다.**","items":["제목에 드러나지 않는 점: [README](https://github.com/LostRuins/koboldcpp#readme)는 koboldcpp.com과 koboldcpp.cc가 프로젝트와 무관한 악성 사이트라고 경고합니다. [GitHub Releases](https://github.com/LostRuins/koboldcpp/releases) 또는 koboldcpp.net을 사용하십시오.","알려진 걸림돌: 오래된 PC는 oldpc 빌드가 필요할 수 있고, macOS가 첫 실행을 차단할 수 있으며, Intel Mac은 소스에서 빌드해야 합니다.","주의: 내장 에이전트는 셸 명령을 실행할 수 있습니다. [v1.127.1 릴리스 노트](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1)에 따르면 auto 모드에서도 셸, 웹 가져오기, MCP 도구는 항상 확인을 요청합니다.","대안: 간단한 설정은 [Ollama](/ko/power-local-llm/ollama-review), 데스크톱 화면은 [LM Studio](/ko/power-local-llm/lm-studio-review), 직접 제어는 [llama.cpp](/ko/power-local-llm/llama-cpp-explained)입니다.","이 페이지가 더하는 것: 선택할 빌드, VRAM에 맞는 모델, AGPL의 조건을 프로젝트 파일로 확인했습니다."],"note":"2026년 12월 24일 확인. PromptQuorum은 실행 파일을 검사하거나 코드를 감사하지 않았습니다."},
       getIt: {
         id: 'get-koboldcpp',
         title: 'KoboldCpp는 어디서 받나요?',
@@ -2574,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**KoboldCpp는 llama.cpp 추론 엔진을 기반으로 구축되어 GGUF 형식의 언어 모델을 로컬에서 실행하는 무료 단일 파일 프로그램이며, LostRuins라는 익명 개발자가 유지 관리한다.** 원조 KoboldAI 프로젝트의 인터페이스 관례를 계승하되, Python 기반 추론 스택이 아닌 llama.cpp 백엔드 위에서 동작하도록 개조되었다.',
           '이 프로젝트는 [github.com/LostRuins/koboldcpp](https://github.com/LostRuins/koboldcpp)에서 호스팅되며 GNU Affero General Public License 버전 3(AGPL 3.0) — 즉 카피레프트 라이선스로 공개된다. 이는 llama.cpp 자체가 내부에서 사용하는 관대한 MIT 라이선스와는 다르다. 버전은 자주 출시된다.',
-          '최신 버전은 [v1.126.2](https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2)(2026년 12월 4일 출시)이며, 저장소의 마지막 업데이트는 2026년 12월 6일입니다. 릴리스 노트에 따르면 v1.126.2에는 업스트림에서 가져온 새 텍스트 모델 지원, 웹 UI의 전체 백업 및 복원, 그리고 MCP 설정 파일을 원격 URL이 아닌 디스크에서만 불러올 수 있게 하는 보안 규칙이 추가되었습니다. v1.125.1(2026년 11월 22일), v1.124.2(2026년 10월 31일) 등 이전 릴리스는 [Releases 페이지](https://github.com/LostRuins/koboldcpp/releases)에서 볼 수 있습니다. 이름은 Kobold CPP, kobold.cpp, koboldccp 등으로도 표기되지만 모두 같은 프로젝트를 가리킵니다.',
+          '최신 버전은 [v1.127.1](https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1)(2026년 12월 21일 출시)이며, 저장소의 마지막 업데이트는 2026년 12월 23일입니다. 릴리스 노트에 따르면 v1.127.1은 새 텍스트 모델 지원, 음성 전사 시 선택적 SRT 자막 출력, 새 음성·음악 모델을 추가하며, GGUF 다운로드는 완료될 때까지 임시 파일로 저장합니다. v1.125.1(2026년 11월 22일), v1.124.2(2026년 10월 31일) 등 이전 릴리스는 [Releases 페이지](https://github.com/LostRuins/koboldcpp/releases)에서 볼 수 있습니다. 이름은 Kobold CPP, kobold.cpp, koboldccp 등으로도 표기되지만 모두 같은 프로젝트를 가리킵니다.',
         ],
         items: [
           '플랫폼별로 실행 파일 하나로 배포 — koboldcpp.exe(Windows), koboldcpp-linux-x64(Linux), koboldcpp-mac-arm64(macOS Apple Silicon)',
