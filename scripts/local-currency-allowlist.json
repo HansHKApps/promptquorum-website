@@ -263,6 +263,8 @@
     },
     "src/lib/power-local-llm/articles/topaz-photo-review.ts": {
       "reason": "All dollar amounts are Topaz Labs subscription prices (Personal, Pro, Topaz Studio) billed by the maker in US dollars only, per its currency page (\"Our prices are in USD, and all purchases are processed in USD\") and stated in USD on its product page; no hardware or retail prices.",
+      "date": "2026-12-24"
+    },
     "src/lib/power-local-llm/articles/topaz-video-review.ts": {
       "reason": "All dollar amounts are Topaz Video subscription prices billed by the maker in US dollars (Personal 59 monthly, 39 monthly with annual commitment, 299 yearly; Pro 74 monthly with annual commitment, 699 yearly, per topazlabs.com/pricing) plus the 1 million dollar revenue threshold in the maker's licence terms; no hardware or shop prices.",
       "date": "2026-12-24"
