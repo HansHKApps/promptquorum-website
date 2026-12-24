@@ -77,9 +77,9 @@ export interface USStateEntry {
 
 export const US_FEDERAL_CERTIFICATION: CertificationInfo = {
   standard: 'UL 3700',
-  available: false,
+  available: true,
   note:
-    'Standard published Dec 2025; certification program launched Jan 8 2026. As of 2026-11-20 the picture is mixed: Hoymiles HiFlow Pro (announced 2026-07-15) is marketed as UL 3700-compliant but InsideEVs/pv magazine USA report it is not UL-Solutions-certified, while APsystems states on its US page that the EZ1 is "CSA certified to UL 3700 standards" (vendor claim, not checked against a certification database). Attribute any "UL 3700-certified" statement to its source; do not state it as independently verified.',
+    'Standard published Dec 2025 (per Electrek and the ANSI webstore listing); certification program announced Jan 8 2026. Per pv magazine USA (2026-12-17), APsystems and Mango Power have received UL 3700 certifications for their microinverters, and Hoymiles says it holds the first system-level certification (vendor claim; certificate not seen). A CSA Group certificate copy dated 2026-07-15 lists the Hoymiles HiFlow Pro microinverter under UL 3700 (copy read, not CSA\'s own record). The number of kits on the market with a listing has not been counted. Attribute any "UL 3700-certified" statement to its source; do not state it as independently verified.',
 };
 
 export const CHINA_PV_EXPORT_POLICY = {
@@ -217,8 +217,8 @@ export const US_STATES: USStateEntry[] = [
     signedDate: '2026-09-01',
     effectiveDate: '2027-03-01',
     powerLimitW: 1200,
-    powerLimitNote: 'Devices of 400W or less get a lighter installation/certification exemption tier. Explicitly preempts HOA/landlord bans (2nd state after Colorado) — "reasonable restrictions" on size/placement allowed with 14 days\' written notice + safety docs.',
-    sourceUrls: ['https://pv-magazine-usa.com/2026/09/01/new-jersey-legalizes-plug-in-solar-up-to-1200-w/', 'https://www.nj.gov/governor/news/2026/approved/20260901a.shtml'],
+    powerLimitNote: 'Reported (pv magazine, 2026-09-02): devices of 400W or less are exempt from the UL listing requirement and from NEC/state building-code compliance; larger systems up to 1,200W must be listed or certified under UL 3700. Electrek (2026-09-01) describes the certification requirement without a 400W carve-out and mentions 400W relief only for building and wiring code, so the reports differ; the chapter text was not opened and the Governor\'s release states neither. Landlord/HOA bans: pv magazine says landlords and HOAs are restricted from prohibiting; per Electrek a landlord is barred only if the tenant pays the unit\'s electric bill.',
+    sourceUrls: ['https://www.pv-magazine.com/2026/09/02/new-jersey-legalizes-plug-in-solar-up-to-1200-w/', 'https://electrek.co/2026/09/01/new-jersey-just-made-plug-in-solar-panels-legal/', 'https://www.nj.gov/governor/news/2026/approved/20260901a.shtml'],
   },
 ];
 

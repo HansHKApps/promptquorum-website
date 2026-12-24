@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Is Plug-In (Balcony) Solar Legal in My State? US State Guide',
     seoTitle: 'Which States Allow Plug-In Solar? Balcony Solar (2026)',
     intro: 'In the sources PromptQuorum read on 2026-12-24, 10 US states have signed plug-in solar (balcony solar) laws — Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey and, since September 30, California — while New York\'s bill, which passed its legislature, was vetoed by Governor Hochul on December 19, 2026. There is no federal framework; legality is determined state by state, and most states have not addressed balcony solar specifically yet.',
-    metaDescription: 'Which states allow plug-in (balcony) solar? 10 have signed laws, New York\'s was vetoed; Texas and Florida have none. Bills, caps, dates by state.',
+    metaDescription: 'Which states allow plug-in (balcony) solar? 10 have signed laws, New York\'s was vetoed; none found in Texas or Florida. Bills, caps, dates by state.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-24',
     readTime: '9 min read',
@@ -84,14 +84,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'federal-picture',
         title: 'Federal Picture',
         content: [
-          '**There is no federal balcony solar law — legality is determined entirely at the state level.** The one development relevant to plug-in solar outside the states is UL 3700, UL Solutions\' safety Outline of Investigation (not a legalization framework): its ANSI webstore listing ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) gives December 11, 2025 as the publication date, and UL Solutions announced its certification program on January 8, 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), read 2026-12-24).',
+          '**There is no federal balcony solar law — legality is determined entirely at the state level.** One development relevant to plug-in solar outside the states is UL 3700, UL Solutions\' safety Outline of Investigation (not a legalization framework): its ANSI webstore listing ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) gives December 11, 2025 as the publication date, and UL Solutions announced its certification program on January 8, 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), read 2026-12-24).',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'UL 3700 Certification Status',
         content: [
-          '**UL 3700 is UL Solutions\' safety Outline of Investigation for plug-in solar devices; UL Solutions announced its testing and certification program on January 8, 2026. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 December 2026) reports UL 3700 certifications for the microinverters of APsystems and Mango Power and says Hoymiles claims the first system-level certification — a vendor claim PromptQuorum has not seen documented — while Environment America said in July that no whole-system kit had been certified.** Check current listings: a product marketed as "UL 3700 compliant" or similar has not necessarily completed certification — verify the specific claim before relying on it.',
+          '**UL 3700 is UL Solutions\' safety Outline of Investigation for plug-in solar devices; UL Solutions announced its testing and certification program on January 8, 2026. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 December 2026) reports UL 3700 certifications for the microinverters of APsystems and Mango Power and says Hoymiles claims the first system-level certification — a vendor claim PromptQuorum has not seen documented.** Check current listings: a product marketed as "UL 3700 compliant" or similar has not necessarily completed certification — verify the specific claim before relying on it.',
         ],
       },
       stateTable: {
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'virginia',
         title: 'Virginia',
         content: [
-          '**Virginia signed HB 395/SB 250 on April 22, 2026. pv magazine USA, Bright Saver and other trackers give January 1, 2027 as the effective date of the core provisions, so the law is signed but, on that reading, not yet in effect.** The cap is 1,200W per premises, utilities may not charge fees or require interconnection approval, and a customer notification step applies. Some earlier reports gave July 1, 2026, which the sources PromptQuorum read on 2026-12-24 do not support; PromptQuorum could not open the Virginia LIS bill record, so confirm the date with the State Corporation Commission or LIS.',
+          '**Virginia signed HB 395/SB 250 on April 22, 2026. pv magazine USA, Bright Saver and other trackers give January 1, 2027 as the effective date of the core provisions, so the law is signed but, on that reading, not yet in effect.** Per the trackers, the cap is 1,200W per premises, utilities may not charge fees or require interconnection approval, and a customer notification step applies. Some earlier reports gave July 1, 2026, which the sources PromptQuorum read on 2026-12-24 do not support; PromptQuorum could not open the Virginia LIS bill record, so confirm the date with the State Corporation Commission or LIS.',
         ],
       },
       california: {
@@ -143,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: 'Is Balcony Solar Legal in Texas, Florida or Washington?',
         content: [
-          '**In the sources PromptQuorum read on 2026-11-27, Texas, Florida and Washington have no signed balcony solar law, so none of them is explicitly legal, and PromptQuorum found no state-level ban in any of them.** Their status is undetermined, not "illegal": check the utility, association or lease that applies to you before installing.',
+          '**In the sources PromptQuorum read on 2026-12-24 (Texas, Florida) and 2026-11-27 (Washington), Texas, Florida and Washington have no signed balcony solar law, so none of them is explicitly legal, and PromptQuorum found no state-level ban in any of them.** Their status is undetermined, not "illegal": check the utility, association or lease that applies to you before installing.',
           '**Texas:** no enacted law and no statewide ban or exemption in the sources PromptQuorum read; whether a plug-in panel is tolerated depends on the retail electric provider or municipal utility serving your address. **Florida:** no enacted law, and F.S. 163.04(4) excludes patio railings in condominiums, cooperatives and apartments from the state\'s solar-rights protection, so that statute gives a railing-mounted panel no backing. **Washington:** plug-in solar bills were introduced in the 2026 session; PromptQuorum found no signed law.',
           'More background: [Texas](/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [Florida](/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida).',
         ],
@@ -186,8 +186,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Does Vermont require anything beyond the wattage cap?', a: 'Yes — according to Vermont\'s S.202/H.598, which PromptQuorum could not read in final form on 2026-12-24, the device must comply with UL 3700 or an equivalent certification, and net metering is excluded. Maine\'s Chapter 644 (read in full) also names UL 3700, as one of three routes; Utah\'s enrolled text names UL or an equivalent laboratory instead.' },
           { q: 'Is balcony solar legal in California now?', a: 'Signed, but not yet in effect. Governor Newsom signed SB 868 on September 30, 2026, and it takes effect January 1, 2027 (standard date, per trackers). Until then, connecting a balcony panel without a utility interconnection agreement still falls under existing CPUC rules. As signed, the utility-interconnection exemptions expire on January 1, 2030.' },
           { q: 'Which signed laws are already in effect?', a: 'Utah, Maine, Maryland, Colorado (since August 12, 2026), Vermont and Connecticut (since October 1, 2026). Virginia, California and New Hampshire are signed but take effect January 1, 2027 (Virginia on the date most sources give), and New Jersey on March 1, 2027. Maryland\'s exact effective day differs between sources; Maine\'s is July 29, 2026 (Maine Legislature).' },
-          { q: 'Is balcony solar legal in Texas?', a: 'Texas has no balcony solar law and PromptQuorum found no statewide ban in the sources it read, so the status is undetermined: it depends on the retail electric provider or municipal utility that serves your address. Check its interconnection or tariff rules, or ask it directly, before connecting a plug-in panel to your home wiring.' },
-          { q: 'Is balcony solar legal in Florida?', a: 'Florida has no balcony solar law. Its solar-rights statute, F.S. 163.04, also excludes patio railings in condominiums, cooperatives and apartments (subsection 4), so it does not protect a railing-mounted panel. Check your association rules and your utility before buying.' },
+          { q: 'Is balcony solar legal in Texas?', a: 'In the sources PromptQuorum read, Texas has no balcony solar law and no statewide ban turned up, so the status is undetermined: it depends on the retail electric provider or municipal utility that serves your address. Check its interconnection or tariff rules, or ask it directly, before connecting a plug-in panel to your home wiring.' },
+          { q: 'Is balcony solar legal in Florida?', a: 'In the sources PromptQuorum read, Florida has no balcony solar law. Its solar-rights statute, F.S. 163.04, also excludes patio railings in condominiums, cooperatives and apartments (subsection 4), so it does not protect a railing-mounted panel. Check your association rules and your utility before buying.' },
           { q: 'Is balcony solar legal in Washington state?', a: 'PromptQuorum found no signed balcony solar law in Washington. Plug-in solar bills were introduced in its 2026 session; check the legislature\'s records for the current status and ask your utility before installing.' },
           { q: 'Will balcony solar become legal in states other than Utah?', a: 'It already has: nine more states have signed laws (the list is in the lead answer above), while New York\'s bill was vetoed by its governor on December 19, 2026. One tracker lists about 20 further states whose bills were deferred to 2027 sessions, but a deferred bill is not a law.' },
         ],
@@ -268,14 +268,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'federal-picture',
         title: 'Bundesebene',
         content: [
-          '**Es gibt kein bundesweites Balkonkraftwerk-Gesetz — die Legalität wird vollständig auf Bundesstaatenebene bestimmt.** Die einzige Entwicklung außerhalb der Bundesstaaten, die für Balkonkraftwerke relevant ist, ist UL 3700, die Sicherheits-Outline-of-Investigation von UL Solutions (kein Legalisierungsrahmen): Laut ihrem ANSI-Webstore-Eintrag ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) wurde sie am 11. Dezember 2025 veröffentlicht, und UL Solutions kündigte sein Zertifizierungsprogramm am 8. Januar 2026 an ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), gelesen am 24.12.2026).',
+          '**Es gibt kein bundesweites Balkonkraftwerk-Gesetz — die Legalität wird vollständig auf Bundesstaatenebene bestimmt.** Eine für Balkonkraftwerke relevante Entwicklung außerhalb der Bundesstaaten ist UL 3700, die Sicherheits-Outline-of-Investigation von UL Solutions (kein Legalisierungsrahmen): Laut ihrem ANSI-Webstore-Eintrag ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) wurde sie am 11. Dezember 2025 veröffentlicht, und UL Solutions kündigte sein Zertifizierungsprogramm am 8. Januar 2026 an ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), gelesen am 24.12.2026).',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'UL 3700 Zertifizierungsstatus',
         content: [
-          '**UL 3700 ist die Sicherheits-Outline-of-Investigation von UL Solutions für Steckersolar-Geräte; UL Solutions hat sein Test- und Zertifizierungsprogramm am 8. Januar 2026 angekündigt. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17. Dezember 2026) berichtet von UL-3700-Zertifizierungen für die Mikrowechselrichter von APsystems und Mango Power und schreibt, Hoymiles beanspruche die erste Zertifizierung auf Systemebene — eine Herstellerangabe, die PromptQuorum nicht dokumentiert gesehen hat —, während Environment America im Juli sagte, noch kein Gesamtsystem sei zertifiziert.** Prüfen Sie die aktuellen Listen: Ein Produkt, das als „UL-3700-konform" o. Ä. beworben wird, hat die Zertifizierung nicht zwingend abgeschlossen — verifizieren Sie die konkrete Angabe, bevor Sie sich darauf verlassen.',
+          '**UL 3700 ist die Sicherheits-Outline-of-Investigation von UL Solutions für Steckersolar-Geräte; UL Solutions hat sein Test- und Zertifizierungsprogramm am 8. Januar 2026 angekündigt. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17. Dezember 2026) berichtet von UL-3700-Zertifizierungen für die Mikrowechselrichter von APsystems und Mango Power und schreibt, Hoymiles beanspruche die erste Zertifizierung auf Systemebene — eine Herstellerangabe, die PromptQuorum nicht dokumentiert gesehen hat.** Prüfen Sie die aktuellen Listen: Ein Produkt, das als „UL-3700-konform" o. Ä. beworben wird, hat die Zertifizierung nicht zwingend abgeschlossen — verifizieren Sie die konkrete Angabe, bevor Sie sich darauf verlassen.',
         ],
       },
       stateTable: {
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'virginia',
         title: 'Virginia',
         content: [
-          '**Virginia hat HB 395/SB 250 am 22. April 2026 unterzeichnet. pv magazine USA, Bright Saver und andere Tracker nennen den 1. Januar 2027 als Inkrafttreten der Kernbestimmungen; demnach ist das Gesetz unterzeichnet, aber noch nicht in Kraft.** Die Grenze liegt bei 1.200 W pro Anschluss, Versorger dürfen keine Gebühren erheben oder Netzanschlussgenehmigungen verlangen, und es gilt ein Meldeschritt für Kunden. Einige frühere Berichte nannten den 1. Juli 2026; die Quellen, die PromptQuorum am 24.12.2026 gelesen hat, stützen dieses Datum nicht, und PromptQuorum konnte den Eintrag im Virginia-LIS nicht öffnen; bestätigen Sie das Datum daher bei der State Corporation Commission oder im LIS.',
+          '**Virginia hat HB 395/SB 250 am 22. April 2026 unterzeichnet. pv magazine USA, Bright Saver und andere Tracker nennen den 1. Januar 2027 als Inkrafttreten der Kernbestimmungen; demnach ist das Gesetz unterzeichnet, aber noch nicht in Kraft.** Laut den Trackern liegt die Grenze bei 1.200 W pro Anschluss, Versorger dürfen keine Gebühren erheben oder Netzanschlussgenehmigungen verlangen, und es gilt ein Meldeschritt für Kunden. Einige frühere Berichte nannten den 1. Juli 2026; die Quellen, die PromptQuorum am 24.12.2026 gelesen hat, stützen dieses Datum nicht, und PromptQuorum konnte den Eintrag im Virginia-LIS nicht öffnen; bestätigen Sie das Datum daher bei der State Corporation Commission oder im LIS.',
         ],
       },
       california: {
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: 'Ist Balkonkraftwerk in Texas, Florida oder Washington legal?',
         content: [
-          '**In den von PromptQuorum am 27.11.2026 gelesenen Quellen haben Texas, Florida und Washington kein unterzeichnetes Balkonkraftwerk-Gesetz; keiner der drei Bundesstaaten ist daher ausdrücklich legal — und PromptQuorum hat in keinem ein Verbot auf Landesebene gefunden.** Der Status ist ungeklärt, nicht „illegal“: Prüfen Sie vor der Installation den für Sie geltenden Netzbetreiber, die Eigentümergemeinschaft oder den Mietvertrag.',
+          '**In den von PromptQuorum am 24.12.2026 (Texas, Florida) und am 27.11.2026 (Washington) gelesenen Quellen haben Texas, Florida und Washington kein unterzeichnetes Balkonkraftwerk-Gesetz; keiner der drei Bundesstaaten ist daher ausdrücklich legal — und PromptQuorum hat in keinem ein Verbot auf Landesebene gefunden.** Der Status ist ungeklärt, nicht „illegal“: Prüfen Sie vor der Installation den für Sie geltenden Netzbetreiber, die Eigentümergemeinschaft oder den Mietvertrag.',
           '**Texas:** kein verabschiedetes Gesetz, und in den von PromptQuorum gelesenen Quellen fand sich weder ein landesweites Verbot noch eine Ausnahme; ob ein Steckermodul geduldet wird, hängt vom Stromanbieter (Retail Electric Provider) oder kommunalen Versorger an Ihrer Adresse ab. **Florida:** kein verabschiedetes Gesetz, und F.S. 163.04(4) nimmt Balkongeländer („patio railings“) von Eigentumswohnungen, Genossenschaften und Mietwohnungen vom Solarrechtsschutz des Bundesstaats aus — das Gesetz stärkt einem am Geländer montierten Modul also nicht den Rücken. **Washington:** 2026 wurden Gesetzentwürfe zu Steckersolar eingebracht; PromptQuorum hat kein unterzeichnetes Gesetz gefunden.',
           'Mehr Hintergrund: [Texas](/de/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [Florida](/de/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida).',
         ],
@@ -368,8 +368,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Verlangt Vermont mehr als nur die Wattgrenze?', a: 'Ja — laut Vermonts S.202/H.598, das PromptQuorum am 24.12.2026 nicht in der Endfassung lesen konnte, muss das Gerät UL 3700 oder eine gleichwertige Zertifizierung erfüllen, und Net Metering ist ausgeschlossen. Auch Maines Chapter 644 (vollständig gelesen) nennt UL 3700, als einen von drei Wegen; Utahs verabschiedeter Text nennt stattdessen UL oder ein gleichwertiges Prüflabor.' },
           { q: 'Ist ein Balkonkraftwerk in Kalifornien jetzt legal?', a: 'Unterzeichnet, aber noch nicht in Kraft. Gouverneur Newsom unterzeichnete SB 868 am 30. September 2026, und es tritt am 1. Januar 2027 in Kraft (Standarddatum laut Trackern). Bis dahin fällt der Anschluss eines Balkonpanels ohne Netzanschlussvereinbarung weiterhin unter die bestehenden CPUC-Regeln. Wie unterzeichnet, laufen die Ausnahmen von den Netzanschlussvorschriften am 1. Januar 2030 aus.' },
           { q: 'Welche unterzeichneten Gesetze sind bereits in Kraft?', a: 'Utah, Maine, Maryland, Colorado (seit 12. August 2026), Vermont und Connecticut (seit 1. Oktober 2026). Virginia, Kalifornien und New Hampshire sind unterzeichnet, treten aber am 1. Januar 2027 in Kraft (Virginia an dem Datum, das die meisten Quellen nennen), New Jersey am 1. März 2027. Der genaue Inkrafttretenstag von Maryland unterscheidet sich je nach Quelle; der von Maine ist der 29. Juli 2026 (Maine Legislature).' },
-          { q: 'Ist ein Balkonkraftwerk in Texas legal?', a: 'Texas hat kein Balkonkraftwerk-Gesetz und PromptQuorum fand in den gelesenen Quellen kein landesweites Verbot, der Status ist daher ungeklärt: Er hängt vom Stromanbieter (Retail Electric Provider) oder kommunalen Versorger an Ihrer Adresse ab. Prüfen Sie dessen Anschluss- bzw. Tarifregeln oder fragen Sie direkt nach, bevor Sie ein Steckermodul an die Hausinstallation anschließen.' },
-          { q: 'Ist ein Balkonkraftwerk in Florida legal?', a: 'Florida hat kein Balkonkraftwerk-Gesetz. Das Solarrechtsgesetz F.S. 163.04 nimmt zudem Balkongeländer in Eigentumswohnungen, Genossenschaften und Mietwohnungen aus (Absatz 4) und schützt ein am Geländer montiertes Modul daher nicht. Prüfen Sie vor dem Kauf die Regeln Ihrer Eigentümergemeinschaft und Ihres Netzbetreibers.' },
+          { q: 'Ist ein Balkonkraftwerk in Texas legal?', a: 'In den von PromptQuorum gelesenen Quellen hat Texas kein Balkonkraftwerk-Gesetz und es fand sich kein landesweites Verbot, der Status ist daher ungeklärt: Er hängt vom Stromanbieter (Retail Electric Provider) oder kommunalen Versorger an Ihrer Adresse ab. Prüfen Sie dessen Anschluss- bzw. Tarifregeln oder fragen Sie direkt nach, bevor Sie ein Steckermodul an die Hausinstallation anschließen.' },
+          { q: 'Ist ein Balkonkraftwerk in Florida legal?', a: 'In den von PromptQuorum gelesenen Quellen hat Florida kein Balkonkraftwerk-Gesetz. Das Solarrechtsgesetz F.S. 163.04 nimmt zudem Balkongeländer in Eigentumswohnungen, Genossenschaften und Mietwohnungen aus (Absatz 4) und schützt ein am Geländer montiertes Modul daher nicht. Prüfen Sie vor dem Kauf die Regeln Ihrer Eigentümergemeinschaft und Ihres Netzbetreibers.' },
           { q: 'Ist ein Balkonkraftwerk im Bundesstaat Washington legal?', a: 'PromptQuorum hat in Washington kein unterzeichnetes Balkonkraftwerk-Gesetz gefunden. 2026 wurden Gesetzentwürfe zu Steckersolar eingebracht; den aktuellen Stand finden Sie in den Unterlagen des Parlaments. Fragen Sie vor der Installation Ihren Netzbetreiber.' },
           { q: 'Wird Balkonkraftwerk auch in anderen Bundesstaaten als Utah legal?', a: 'Das ist bereits geschehen: Neun weitere Bundesstaaten haben Gesetze unterzeichnet (die Liste steht in der Kurzantwort oben), während die Gouverneurin von New York den dortigen Entwurf am 19. Dezember 2026 per Veto stoppte. Ein Tracker nennt rund 20 weitere Bundesstaaten, deren Entwürfe auf die Sitzungen 2027 verschoben wurden — ein verschobener Entwurf ist aber noch kein Gesetz.' },
         ],
@@ -451,14 +451,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'federal-picture',
         title: 'Panorama federal',
         content: [
-          '**No existe una ley federal de balcony solar: la legalidad se determina completamente a nivel estatal.** El único desarrollo fuera de los estados relevante para el balcony solar es UL 3700, el Outline of Investigation de seguridad de UL Solutions (no un marco de legalización): según su ficha en la tienda de ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) se publicó el 11 de diciembre de 2025, y UL Solutions anunció su programa de certificación el 8 de enero de 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), leído el 24/12/2026).',
+          '**No existe una ley federal de balcony solar: la legalidad se determina completamente a nivel estatal.** Un desarrollo fuera de los estados relevante para el balcony solar es UL 3700, el Outline of Investigation de seguridad de UL Solutions (no un marco de legalización): según su ficha en la tienda de ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) se publicó el 11 de diciembre de 2025, y UL Solutions anunció su programa de certificación el 8 de enero de 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), leído el 24/12/2026).',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'Estado de la certificación UL 3700',
         content: [
-          '**UL 3700 es el Outline of Investigation de seguridad de UL Solutions para dispositivos solares enchufables; UL Solutions anunció su programa de pruebas y certificación el 8 de enero de 2026. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 de diciembre de 2026) informa de certificaciones UL 3700 para los microinversores de APsystems y Mango Power y señala que Hoymiles afirma tener la primera certificación a nivel de sistema — una afirmación del fabricante que PromptQuorum no ha visto documentada —, mientras que Environment America dijo en julio que ningún kit de sistema completo estaba certificado.** Consulta los listados actuales: un producto comercializado como «compatible con UL 3700» o similar no ha completado necesariamente la certificación — verifica la afirmación concreta antes de fiarte de ella.',
+          '**UL 3700 es el Outline of Investigation de seguridad de UL Solutions para dispositivos solares enchufables; UL Solutions anunció su programa de pruebas y certificación el 8 de enero de 2026. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 de diciembre de 2026) informa de certificaciones UL 3700 para los microinversores de APsystems y Mango Power y señala que Hoymiles afirma tener la primera certificación a nivel de sistema — una afirmación del fabricante que PromptQuorum no ha visto documentada.** Consulta los listados actuales: un producto comercializado como «compatible con UL 3700» o similar no ha completado necesariamente la certificación — verifica la afirmación concreta antes de fiarte de ella.',
         ],
       },
       stateTable: {
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'virginia',
         title: 'Virginia',
         content: [
-          '**Virginia firmó HB 395/SB 250 el 22 de abril de 2026. pv magazine USA, Bright Saver y otros rastreadores dan el 1 de enero de 2027 como fecha de entrada en vigor de las disposiciones principales, de modo que la ley está firmada pero, según esa lectura, aún no en vigor.** El límite es de 1.200 W por inmueble, las distribuidoras no pueden cobrar tarifas ni exigir aprobación de interconexión y se aplica un paso de notificación del cliente. Algunos informes anteriores indicaban el 1 de julio de 2026, algo que las fuentes que PromptQuorum leyó el 24/12/2026 no respaldan; PromptQuorum no pudo abrir el registro del proyecto en el LIS de Virginia, así que confirma la fecha con la State Corporation Commission o el LIS.',
+          '**Virginia firmó HB 395/SB 250 el 22 de abril de 2026. pv magazine USA, Bright Saver y otros rastreadores dan el 1 de enero de 2027 como fecha de entrada en vigor de las disposiciones principales, de modo que la ley está firmada pero, según esa lectura, aún no en vigor.** Según los rastreadores, el límite es de 1.200 W por inmueble, las distribuidoras no pueden cobrar tarifas ni exigir aprobación de interconexión y se aplica un paso de notificación del cliente. Algunos informes anteriores indicaban el 1 de julio de 2026, algo que las fuentes que PromptQuorum leyó el 24/12/2026 no respaldan; PromptQuorum no pudo abrir el registro del proyecto en el LIS de Virginia, así que confirma la fecha con la State Corporation Commission o el LIS.',
         ],
       },
       california: {
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: '¿Es legal el balcony solar en Texas, Florida o Washington?',
         content: [
-          '**En las fuentes que PromptQuorum leyó el 27/11/2026, Texas, Florida y Washington no tienen ninguna ley firmada sobre balcony solar, así que ninguno es legal de forma explícita — y PromptQuorum no encontró una prohibición estatal en ninguno.** Su estado es indeterminado, no "ilegal": consulta a tu compañía eléctrica, a tu comunidad de propietarios o tu contrato de alquiler antes de instalar.',
+          '**En las fuentes que PromptQuorum leyó el 24/12/2026 (Texas, Florida) y el 27/11/2026 (Washington), Texas, Florida y Washington no tienen ninguna ley firmada sobre balcony solar, así que ninguno es legal de forma explícita — y PromptQuorum no encontró una prohibición estatal en ninguno.** Su estado es indeterminado, no "ilegal": consulta a tu compañía eléctrica, a tu comunidad de propietarios o tu contrato de alquiler antes de instalar.',
           '**Texas:** sin ley aprobada y sin prohibición ni exención estatal en las fuentes que PromptQuorum leyó; que se tolere un panel enchufable depende del proveedor minorista de electricidad (retail electric provider) o de la compañía municipal que atiende tu dirección. **Florida:** sin ley aprobada, y F.S. 163.04(4) excluye las barandillas de patio de condominios, cooperativas y apartamentos de la protección estatal de derechos solares, por lo que esa norma no respalda un panel en la barandilla. **Washington:** en la sesión de 2026 se presentaron proyectos sobre solar enchufable; PromptQuorum no ha encontrado ninguna ley firmada.',
           'Más contexto: [Texas](/es/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [Florida](/es/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida).',
         ],
@@ -551,8 +551,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Vermont exige algo más además del límite de potencia?', a: 'Sí — según la S.202/H.598 de Vermont, que PromptQuorum no pudo leer en su versión final el 24/12/2026, el dispositivo debe cumplir UL 3700 o una certificación equivalente, y el net metering queda excluido. El Chapter 644 de Maine (leído completo) también nombra UL 3700, como una de tres vías; el texto promulgado de Utah nombra en su lugar a UL o a un laboratorio equivalente.' },
           { q: '¿Es legal el balcony solar en California ahora?', a: 'Firmado, pero aún no en vigor. El gobernador Newsom firmó la SB 868 el 30 de septiembre de 2026 y entra en vigor el 1 de enero de 2027 (fecha estándar, según rastreadores). Hasta entonces, conectar un panel de balcón sin un acuerdo de interconexión con la distribuidora sigue sujeto a las normas vigentes de la CPUC. Tal como se firmó, las exenciones de interconexión con la red vencen el 1 de enero de 2030.' },
           { q: '¿Qué leyes firmadas ya están en vigor?', a: 'Utah, Maine, Maryland, Colorado (desde el 12 de agosto de 2026), Vermont y Connecticut (desde el 1 de octubre de 2026). Virginia, California y New Hampshire están firmadas pero entran en vigor el 1 de enero de 2027 (Virginia en la fecha que dan la mayoría de las fuentes), y Nueva Jersey el 1 de marzo de 2027. El día exacto de entrada en vigor de Maryland difiere según la fuente; el de Maine es el 29 de julio de 2026 (Legislatura de Maine).' },
-          { q: '¿Es legal el balcony solar en Texas?', a: 'Texas no tiene una ley de balcony solar y PromptQuorum no encontró una prohibición estatal en las fuentes leídas, así que el estado es indeterminado: depende del proveedor minorista de electricidad o de la compañía municipal que atienda tu dirección. Revisa sus normas de interconexión o tarifas, o pregúntales, antes de conectar un panel enchufable a la instalación de tu casa.' },
-          { q: '¿Es legal el balcony solar en Florida?', a: 'Florida no tiene una ley de balcony solar. Además, su ley de derechos solares (F.S. 163.04) excluye las barandillas de patio de condominios, cooperativas y apartamentos (apartado 4), por lo que no protege un panel montado en la barandilla. Revisa las normas de tu comunidad y de tu compañía eléctrica antes de comprar.' },
+          { q: '¿Es legal el balcony solar en Texas?', a: 'En las fuentes que PromptQuorum leyó, Texas no tiene una ley de balcony solar y no apareció ninguna prohibición estatal, así que el estado es indeterminado: depende del proveedor minorista de electricidad o de la compañía municipal que atienda tu dirección. Revisa sus normas de interconexión o tarifas, o pregúntales, antes de conectar un panel enchufable a la instalación de tu casa.' },
+          { q: '¿Es legal el balcony solar en Florida?', a: 'En las fuentes que PromptQuorum leyó, Florida no tiene una ley de balcony solar. Además, su ley de derechos solares (F.S. 163.04) excluye las barandillas de patio de condominios, cooperativas y apartamentos (apartado 4), por lo que no protege un panel montado en la barandilla. Revisa las normas de tu comunidad y de tu compañía eléctrica antes de comprar.' },
           { q: '¿Es legal el balcony solar en el estado de Washington?', a: 'PromptQuorum no ha encontrado ninguna ley firmada sobre balcony solar en Washington. En la sesión de 2026 se presentaron proyectos sobre solar enchufable; consulta los registros de la legislatura para ver el estado actual y pregunta a tu compañía eléctrica antes de instalar.' },
           { q: '¿Será legal el balcony solar en otros estados además de Utah?', a: 'Ya lo es: otros nueve estados han firmado leyes (la lista está en la respuesta inicial de arriba) y el proyecto de Nueva York fue vetado por su gobernadora el 19 de diciembre de 2026. Un rastreador cita unos 20 estados más cuyos proyectos pasaron a las sesiones de 2027, pero un proyecto aplazado no es una ley.' },
         ],
@@ -634,14 +634,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'federal-picture',
         title: 'Panorama federal',
         content: [
-          '**Não existe uma lei federal de energia solar de varanda — a legalidade é determinada inteiramente em nível estadual.** O único desenvolvimento fora dos estados relevante para a energia solar de varanda é a UL 3700, o Outline of Investigation de segurança da UL Solutions (não uma estrutura de legalização): segundo a listagem na loja da ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)), foi publicado em 11 de dezembro de 2025, e a UL Solutions anunciou seu programa de certificação em 8 de janeiro de 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), lido em 24/12/2026).',
+          '**Não existe uma lei federal de energia solar de varanda — a legalidade é determinada inteiramente em nível estadual.** Um desenvolvimento fora dos estados relevante para a energia solar de varanda é a UL 3700, o Outline of Investigation de segurança da UL Solutions (não uma estrutura de legalização): segundo a listagem na loja da ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)), foi publicado em 11 de dezembro de 2025, e a UL Solutions anunciou seu programa de certificação em 8 de janeiro de 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), lido em 24/12/2026).',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'Status da certificação UL 3700',
         content: [
-          '**A UL 3700 é o Outline of Investigation de segurança da UL Solutions para dispositivos solares plug-in; a UL Solutions anunciou seu programa de testes e certificação em 8 de janeiro de 2026. A [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 de dezembro de 2026) relata certificações UL 3700 para os microinversores da APsystems e da Mango Power e diz que a Hoymiles afirma ter a primeira certificação em nível de sistema — uma afirmação do fabricante que a PromptQuorum não viu documentada —, enquanto a Environment America disse em julho que nenhum kit de sistema completo estava certificado.** Consulte as listas atuais: um produto anunciado como «compatível com UL 3700» ou similar não necessariamente concluiu a certificação — verifique a afirmação específica antes de confiar nela.',
+          '**A UL 3700 é o Outline of Investigation de segurança da UL Solutions para dispositivos solares plug-in; a UL Solutions anunciou seu programa de testes e certificação em 8 de janeiro de 2026. A [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 de dezembro de 2026) relata certificações UL 3700 para os microinversores da APsystems e da Mango Power e diz que a Hoymiles afirma ter a primeira certificação em nível de sistema — uma afirmação do fabricante que a PromptQuorum não viu documentada.** Consulte as listas atuais: um produto anunciado como «compatível com UL 3700» ou similar não necessariamente concluiu a certificação — verifique a afirmação específica antes de confiar nela.',
         ],
       },
       stateTable: {
@@ -679,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'virginia',
         title: 'Virginia',
         content: [
-          '**A Virgínia assinou a HB 395/SB 250 em 22 de abril de 2026. A pv magazine USA, a Bright Saver e outros rastreadores dão 1º de janeiro de 2027 como data de entrada em vigor das disposições principais; assim, a lei está assinada, mas, por essa leitura, ainda não em vigor.** O limite é de 1.200 W por imóvel, as distribuidoras não podem cobrar taxas nem exigir aprovação de interconexão, e há uma etapa de notificação do cliente. Alguns relatos anteriores davam 1º de julho de 2026, o que as fontes que a PromptQuorum leu em 24/12/2026 não sustentam; a PromptQuorum não conseguiu abrir o registro do projeto no LIS da Virgínia, então confirme a data com a State Corporation Commission ou o LIS.',
+          '**A Virgínia assinou a HB 395/SB 250 em 22 de abril de 2026. A pv magazine USA, a Bright Saver e outros rastreadores dão 1º de janeiro de 2027 como data de entrada em vigor das disposições principais; assim, a lei está assinada, mas, por essa leitura, ainda não em vigor.** Segundo os rastreadores, o limite é de 1.200 W por imóvel, as distribuidoras não podem cobrar taxas nem exigir aprovação de interconexão, e há uma etapa de notificação do cliente. Alguns relatos anteriores davam 1º de julho de 2026, o que as fontes que a PromptQuorum leu em 24/12/2026 não sustentam; a PromptQuorum não conseguiu abrir o registro do projeto no LIS da Virgínia, então confirme a data com a State Corporation Commission ou o LIS.',
         ],
       },
       california: {
@@ -693,7 +693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: 'A energia solar de varanda é legal no Texas, na Flórida ou em Washington?',
         content: [
-          '**Nas fontes que a PromptQuorum leu em 27/11/2026, Texas, Flórida e Washington não têm nenhuma lei assinada sobre energia solar de varanda, então nenhum deles é explicitamente legal — e a PromptQuorum não encontrou proibição em nível estadual em nenhum deles.** A situação é indefinida, não "ilegal": consulte a concessionária, o condomínio ou o contrato de aluguel que se aplica a você antes de instalar.',
+          '**Nas fontes que a PromptQuorum leu em 24/12/2026 (Texas, Flórida) e em 27/11/2026 (Washington), Texas, Flórida e Washington não têm nenhuma lei assinada sobre energia solar de varanda, então nenhum deles é explicitamente legal — e a PromptQuorum não encontrou proibição em nível estadual em nenhum deles.** A situação é indefinida, não "ilegal": consulte a concessionária, o condomínio ou o contrato de aluguel que se aplica a você antes de instalar.',
           '**Texas:** sem lei aprovada e sem proibição ou isenção estadual nas fontes que a PromptQuorum leu; se um painel plug-in é tolerado depende da fornecedora varejista de eletricidade (retail electric provider) ou da concessionária municipal do seu endereço. **Flórida:** sem lei aprovada, e a F.S. 163.04(4) exclui os guarda-corpos de pátio de condomínios, cooperativas e apartamentos da proteção estadual aos direitos solares, então essa norma não ampara um painel preso ao guarda-corpo. **Washington:** projetos sobre solar plug-in foram apresentados na sessão de 2026; a PromptQuorum não encontrou nenhuma lei assinada.',
           'Mais contexto: [Texas](/pt/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [Flórida](/pt/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida).',
         ],
@@ -734,8 +734,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Vermont exige algo além do limite de potência?', a: 'Sim — segundo a S.202/H.598 de Vermont, que a PromptQuorum não conseguiu ler na versão final em 24/12/2026, o dispositivo deve cumprir a UL 3700 ou uma certificação equivalente, e o net metering é excluído. O Chapter 644 de Maine (lido por inteiro) também cita a UL 3700, como uma de três vias; o texto promulgado de Utah cita, em vez disso, a UL ou um laboratório equivalente.' },
           { q: 'A energia solar de varanda já é legal na Califórnia?', a: 'Assinada, mas ainda não em vigor. O governador Newsom assinou a SB 868 em 30 de setembro de 2026, e ela entra em vigor em 1º de janeiro de 2027 (data padrão, segundo rastreadores). Até lá, ligar um painel de varanda sem acordo de interconexão com a distribuidora continua sujeito às regras vigentes da CPUC. Como assinada, as isenções de interconexão com a rede expiram em 1º de janeiro de 2030.' },
           { q: 'Quais leis assinadas já estão em vigor?', a: 'Utah, Maine, Maryland, Colorado (desde 12 de agosto de 2026), Vermont e Connecticut (desde 1º de outubro de 2026). Virgínia, Califórnia e New Hampshire estão assinadas, mas entram em vigor em 1º de janeiro de 2027 (a Virgínia na data que a maioria das fontes indica), e Nova Jersey em 1º de março de 2027. O dia exato de entrada em vigor de Maryland difere conforme a fonte; o de Maine é 29 de julho de 2026 (Legislatura de Maine).' },
-          { q: 'A energia solar de varanda é legal no Texas?', a: 'O Texas não tem lei sobre energia solar de varanda e a PromptQuorum não encontrou proibição estadual nas fontes lidas, então a situação é indefinida: depende da fornecedora varejista de eletricidade ou da concessionária municipal do seu endereço. Consulte as regras de interconexão ou de tarifa dela, ou pergunte diretamente, antes de ligar um painel plug-in à instalação da sua casa.' },
-          { q: 'A energia solar de varanda é legal na Flórida?', a: 'A Flórida não tem lei sobre energia solar de varanda. Além disso, a lei de direitos solares (F.S. 163.04) exclui os guarda-corpos de pátio de condomínios, cooperativas e apartamentos (item 4), portanto não protege um painel preso ao guarda-corpo. Confira as regras do seu condomínio e da concessionária antes de comprar.' },
+          { q: 'A energia solar de varanda é legal no Texas?', a: 'Nas fontes que a PromptQuorum leu, o Texas não tem lei sobre energia solar de varanda e não apareceu proibição estadual, então a situação é indefinida: depende da fornecedora varejista de eletricidade ou da concessionária municipal do seu endereço. Consulte as regras de interconexão ou de tarifa dela, ou pergunte diretamente, antes de ligar um painel plug-in à instalação da sua casa.' },
+          { q: 'A energia solar de varanda é legal na Flórida?', a: 'Nas fontes que a PromptQuorum leu, a Flórida não tem lei sobre energia solar de varanda. Além disso, a lei de direitos solares (F.S. 163.04) exclui os guarda-corpos de pátio de condomínios, cooperativas e apartamentos (item 4), portanto não protege um painel preso ao guarda-corpo. Confira as regras do seu condomínio e da concessionária antes de comprar.' },
           { q: 'A energia solar de varanda é legal no estado de Washington?', a: 'A PromptQuorum não encontrou nenhuma lei assinada sobre energia solar de varanda em Washington. Projetos sobre solar plug-in foram apresentados na sessão de 2026; consulte os registros do legislativo para ver a situação atual e pergunte à sua concessionária antes de instalar.' },
           { q: 'A energia solar de varanda vai ser legal em outros estados além de Utah?', a: 'Já é: outros nove estados assinaram leis (a lista está na resposta inicial acima) e o projeto de Nova York foi vetado pela governadora em 19 de dezembro de 2026. Um rastreador cita cerca de 20 outros estados cujos projetos foram adiados para as sessões de 2027, mas um projeto adiado não é lei.' },
         ],
@@ -817,14 +817,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'federal-picture',
         title: 'الصورة الفيدرالية',
         content: [
-          '**لا يوجد قانون فيدرالي للطاقة الشمسية للشرفات — تُحدَّد القانونية بالكامل على مستوى الولاية.** التطور الوحيد خارج الولايات المتعلق بالطاقة الشمسية للشرفات هو UL 3700، وهو Outline of Investigation للسلامة من UL Solutions (وليس إطار عمل للتقنين): تفيد قائمته في متجر ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) بأنه نُشر في 11 ديسمبر 2025، وأعلنت UL Solutions برنامج اعتمادها في 8 يناير 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)، قُرئ في 24/12/2026).',
+          '**لا يوجد قانون فيدرالي للطاقة الشمسية للشرفات — تُحدَّد القانونية بالكامل على مستوى الولاية.** أحد التطورات خارج الولايات المتعلقة بالطاقة الشمسية للشرفات هو UL 3700، وهو Outline of Investigation للسلامة من UL Solutions (وليس إطار عمل للتقنين): تفيد قائمته في متجر ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)) بأنه نُشر في 11 ديسمبر 2025، وأعلنت UL Solutions برنامج اعتمادها في 8 يناير 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)، قُرئ في 24/12/2026).',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'حالة اعتماد UL 3700',
         content: [
-          '**UL 3700 هو Outline of Investigation للسلامة من UL Solutions للأجهزة الشمسية القابلة للتوصيل؛ وقد أعلنت UL Solutions برنامج الاختبار والاعتماد في 8 يناير 2026. وتفيد [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 ديسمبر 2026) بوجود شهادات UL 3700 للمحوّلات الصغرى من APsystems وMango Power، وتقول إن Hoymiles تزعم أنها حصلت على أول شهادة على مستوى النظام — وهو ادعاء من الشركة المصنّعة لم تره PromptQuorum موثّقًا — بينما قالت Environment America في يوليو إن أي طقم نظام كامل لم يكن معتمدًا.** راجع القوائم الحالية: فالمنتج المسوَّق بأنه «متوافق مع UL 3700» أو ما شابه لم يُنهِ الاعتماد بالضرورة — تحقّق من الادعاء المحدد قبل الاعتماد عليه.',
+          '**UL 3700 هو Outline of Investigation للسلامة من UL Solutions للأجهزة الشمسية القابلة للتوصيل؛ وقد أعلنت UL Solutions برنامج الاختبار والاعتماد في 8 يناير 2026. وتفيد [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 ديسمبر 2026) بوجود شهادات UL 3700 للمحوّلات الصغرى من APsystems وMango Power، وتقول إن Hoymiles تزعم أنها حصلت على أول شهادة على مستوى النظام — وهو ادعاء من الشركة المصنّعة لم تره PromptQuorum موثّقًا.** راجع القوائم الحالية: فالمنتج المسوَّق بأنه «متوافق مع UL 3700» أو ما شابه لم يُنهِ الاعتماد بالضرورة — تحقّق من الادعاء المحدد قبل الاعتماد عليه.',
         ],
       },
       stateTable: {
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'virginia',
         title: 'فيرجينيا',
         content: [
-          '**وقّعت فرجينيا HB 395/SB 250 في 22 أبريل 2026. وتذكر pv magazine USA وBright Saver ومتتبّعات أخرى 1 يناير 2027 تاريخًا لنفاذ الأحكام الأساسية؛ فالقانون موقَّع لكنه، وفق هذه القراءة، غير نافذ بعد.** والحد 1,200 واط لكل عقار، ولا يجوز لشركات الكهرباء فرض رسوم أو اشتراط موافقة على الربط، وتنطبق خطوة إخطار للعميل. وذكرت بعض التقارير السابقة 1 يوليو 2026، وهو ما لا تدعمه المصادر التي قرأتها PromptQuorum في 24/12/2026؛ ولم تتمكن PromptQuorum من فتح سجل المشروع في LIS بفرجينيا، فأكّد التاريخ لدى State Corporation Commission أو LIS.',
+          '**وقّعت فرجينيا HB 395/SB 250 في 22 أبريل 2026. وتذكر pv magazine USA وBright Saver ومتتبّعات أخرى 1 يناير 2027 تاريخًا لنفاذ الأحكام الأساسية؛ فالقانون موقَّع لكنه، وفق هذه القراءة، غير نافذ بعد.** وبحسب المتتبّعات فإن الحد 1,200 واط لكل عقار، ولا يجوز لشركات الكهرباء فرض رسوم أو اشتراط موافقة على الربط، وتنطبق خطوة إخطار للعميل. وذكرت بعض التقارير السابقة 1 يوليو 2026، وهو ما لا تدعمه المصادر التي قرأتها PromptQuorum في 24/12/2026؛ ولم تتمكن PromptQuorum من فتح سجل المشروع في LIS بفرجينيا، فأكّد التاريخ لدى State Corporation Commission أو LIS.',
         ],
       },
       california: {
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: 'هل الطاقة الشمسية للشرفات قانونية في تكساس أو فلوريدا أو واشنطن؟',
         content: [
-          '**في المصادر التي قرأتها PromptQuorum بتاريخ 27/11/2026، لا يوجد في تكساس وفلوريدا وواشنطن قانون موقّع للطاقة الشمسية للشرفات، فلا تُعدّ أيٌّ منها قانونية صراحةً — ولم تعثر PromptQuorum على حظر على مستوى الولاية في أيٍّ منها.** وضعها غير محسوم وليس "غير قانوني": راجع شركة الكهرباء أو اتحاد الملاك أو عقد الإيجار الذي ينطبق عليك قبل التركيب.',
+          '**في المصادر التي قرأتها PromptQuorum بتاريخ 24/12/2026 (تكساس وفلوريدا) وبتاريخ 27/11/2026 (واشنطن)، لا يوجد في تكساس وفلوريدا وواشنطن قانون موقّع للطاقة الشمسية للشرفات، فلا تُعدّ أيٌّ منها قانونية صراحةً — ولم تعثر PromptQuorum على حظر على مستوى الولاية في أيٍّ منها.** وضعها غير محسوم وليس "غير قانوني": راجع شركة الكهرباء أو اتحاد الملاك أو عقد الإيجار الذي ينطبق عليك قبل التركيب.',
           '**تكساس:** لا قانون مُقرّ ولا حظر أو استثناء على مستوى الولاية في المصادر التي قرأتها PromptQuorum؛ وقبول لوح قابل للتوصيل بالمقبس يتوقف على مزوّد الكهرباء بالتجزئة (retail electric provider) أو شركة الكهرباء البلدية التي تخدم عنوانك. **فلوريدا:** لا قانون مُقرّ، والبند F.S. 163.04(4) يستثني أسوار الشرفات (patio railings) في الشقق المملوكة والتعاونيات والشقق المؤجّرة من حماية حقوق الطاقة الشمسية في الولاية، فلا يحمي هذا القانون لوحًا مثبّتًا على السور. **واشنطن:** قُدّمت مشاريع قوانين للطاقة الشمسية القابلة للتوصيل في دورة 2026؛ ولم تعثر PromptQuorum على قانون موقّع.',
           'مزيد من الخلفية: [تكساس](/ar/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [فلوريدا](/ar/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida).',
         ],
@@ -917,8 +917,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل تشترط فيرمونت أكثر من مجرد حد القدرة؟', a: 'نعم — وفق S.202/H.598 في فيرمونت، الذي لم تستطع PromptQuorum قراءة صيغته النهائية في 24/12/2026، يجب أن يستوفي الجهاز UL 3700 أو اعتمادًا معادلًا، ويُستبعد نظام Net Metering. ويذكر Chapter 644 في مين (قُرئ كاملًا) UL 3700 أيضًا بوصفه أحد ثلاثة مسارات؛ أما النص المُقَرّ في يوتا فيذكر بدلًا من ذلك UL أو مختبرًا معادلًا.' },
           { q: 'هل الطاقة الشمسية للشرفات قانونية في كاليفورنيا الآن؟', a: 'موقَّع لكنه غير نافذ بعد. وقّع الحاكم نيوسوم SB 868 في 30 سبتمبر 2026، ويدخل حيز النفاذ في 1 يناير 2027 (التاريخ المعتاد، بحسب المتتبّعين). وحتى ذلك الحين يظل توصيل لوح شرفة دون اتفاقية ربط مع شركة الكهرباء خاضعًا لقواعد CPUC القائمة. وكما وُقّع، تنتهي الإعفاءات من متطلبات الربط بالشبكة في 1 يناير 2030.' },
           { q: 'أي القوانين الموقَّعة نافذة بالفعل؟', a: 'يوتا ومين وماريلاند وكولورادو (منذ 12 أغسطس 2026) وفيرمونت وكونيتيكت (منذ 1 أكتوبر 2026). أما فرجينيا وكاليفورنيا ونيوهامبشاير فموقَّعة لكنها تنفذ في 1 يناير 2027 (فرجينيا في التاريخ الذي تذكره معظم المصادر)، ونيوجيرسي في 1 مارس 2027. ويختلف اليوم الدقيق لنفاذ ماريلاند بحسب المصدر؛ أما نفاذ مين فهو 29 يوليو 2026 (الهيئة التشريعية في مين).' },
-          { q: 'هل الطاقة الشمسية للشرفات قانونية في تكساس؟', a: 'ليس في تكساس قانون للطاقة الشمسية للشرفات ولم تجد PromptQuorum حظرًا على مستوى الولاية في المصادر المقروءة، فالوضع غير محسوم: يتوقف على مزوّد الكهرباء بالتجزئة أو شركة الكهرباء البلدية التي تخدم عنوانك. راجع قواعد الربط أو التعرفة لديه أو اسأله مباشرةً قبل توصيل لوح قابل للتوصيل بالمقبس بتمديدات منزلك.' },
-          { q: 'هل الطاقة الشمسية للشرفات قانونية في فلوريدا؟', a: 'ليس في فلوريدا قانون للطاقة الشمسية للشرفات. كما أن قانون حقوق الطاقة الشمسية (F.S. 163.04) يستثني أسوار الشرفات في الشقق المملوكة والتعاونيات والشقق المؤجّرة (البند 4)، فلا يحمي لوحًا مثبّتًا على السور. راجع قواعد اتحاد الملاك وشركة الكهرباء قبل الشراء.' },
+          { q: 'هل الطاقة الشمسية للشرفات قانونية في تكساس؟', a: 'في المصادر التي قرأتها PromptQuorum ليس في تكساس قانون للطاقة الشمسية للشرفات ولم يظهر حظر على مستوى الولاية، فالوضع غير محسوم: يتوقف على مزوّد الكهرباء بالتجزئة أو شركة الكهرباء البلدية التي تخدم عنوانك. راجع قواعد الربط أو التعرفة لديه أو اسأله مباشرةً قبل توصيل لوح قابل للتوصيل بالمقبس بتمديدات منزلك.' },
+          { q: 'هل الطاقة الشمسية للشرفات قانونية في فلوريدا؟', a: 'في المصادر التي قرأتها PromptQuorum ليس في فلوريدا قانون للطاقة الشمسية للشرفات. كما أن قانون حقوق الطاقة الشمسية (F.S. 163.04) يستثني أسوار الشرفات في الشقق المملوكة والتعاونيات والشقق المؤجّرة (البند 4)، فلا يحمي لوحًا مثبّتًا على السور. راجع قواعد اتحاد الملاك وشركة الكهرباء قبل الشراء.' },
           { q: 'هل الطاقة الشمسية للشرفات قانونية في ولاية واشنطن؟', a: 'لم تعثر PromptQuorum على قانون موقّع للطاقة الشمسية للشرفات في ولاية واشنطن. قُدّمت مشاريع قوانين للطاقة الشمسية القابلة للتوصيل في دورة 2026؛ راجع سجلات الهيئة التشريعية لمعرفة الوضع الحالي، واسأل شركة الكهرباء قبل التركيب.' },
           { q: 'هل ستصبح الطاقة الشمسية للشرفات قانونية في ولايات غير يوتا؟', a: 'لقد حدث ذلك بالفعل: وقّعت تسع ولايات أخرى قوانين (القائمة في الإجابة الافتتاحية أعلاه)، أما مشروع نيويورك فقد نقضته الحاكمة في 19 ديسمبر 2026. ويذكر أحد المتتبعين نحو 20 ولاية أخرى أُجّلت مشاريعها إلى دورات 2027، لكن المشروع المؤجّل ليس قانونًا.' },
         ],
@@ -991,30 +991,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'PromptQuorumが2026年12月24日に読み取った情報源では、10州がバルコニーソーラーの法律に署名しています。ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、ニューハンプシャー、バーモント、ニュージャージー、カリフォルニア（SB 868、2026年9月30日署名）です。',
           '施行済み：ユタ、メイン、メリーランド、コロラド（2026年8月12日）、バーモント、コネチカット（2026年10月1日）。署名済みで未施行：バージニア、カリフォルニア、ニューハンプシャー（大半の規定）が2027年1月1日、ニュージャージーが2027年3月1日です。',
           'ニューヨークのSUNNY Actは2026年5月28〜29日に両院を通過しましたが、ホークル知事が2026年12月19日、未解決の火災安全上の懸念を理由に拒否権を行使しました。知事室は2027年にこの課題を前進させる方法を探すとしています。',
-          'コロラドは州として確認された最高の出力上限1,920Wで、他のほとんどの州は交流1,200Wです。メインの条文は420Wまでを認め、420Wを超え1,200Wまでの場合はメイン州で免許を持つ電気工事士による設置を求めています。',
+          'コロラドは州として確認された最高の出力上限1,920Wで、他のほとんどの州は交流1,200Wです。メイン州の条文は420Wまでを認め、420Wを超え1,200Wまでの場合はメイン州で免許を持つ電気工事士による設置を求めています。',
           'バルコニーソーラーに関する連邦の枠組みはなく、各州の扱いは完全に独立しており、ほとんどの州はまだこのテーマに取り組んでいません。',
-          '署名日と施行日は、入手できる場合は州議会のページまたは成立した法律本文（コロラド、メリーランド、コネチカット、メイン）に基づき、それ以外は部分的に食い違う追跡サイト（特にバージニア）に基づきます。メリーランド、コネチカット、コロラド、メインの出力上限は成立した法律本文で確認しましたが、バージニア、カリフォルニア、ニュージャージーの施行日は成立法本文では確認していません（ニュージャージーの2027年3月1日はpv magazineの2026年9月2日付の報道によります）。頼る前に、正確な日付と上限を州に確認してください。',
+          '署名日と施行日は、入手できる場合は州議会のページまたは成立した法律本文（コロラド、メリーランド、コネチカット、メイン）に基づき、それ以外は部分的に食い違う追跡サイト（特にバージニア）に基づきます。メリーランド、コネチカット、コロラド、メイン州の出力上限は成立した法律本文で確認しましたが、バージニア、カリフォルニア、ニュージャージーの施行日は成立法本文では確認していません（ニュージャージーの2027年3月1日はpv magazineの2026年9月2日付の報道によります）。頼る前に、正確な日付と上限を州に確認してください。',
         ],
       },
       federalPicture: {
         id: 'federal-picture',
         title: '連邦レベルの状況',
         content: [
-          '**バルコニーソーラーに関する連邦法は存在しない — 合法性は完全に州レベルで決まる。** 州法以外でバルコニーソーラーに関連する唯一の動きはUL 3700で、これはUL Solutionsの安全Outline of Investigationであり(合法化の枠組みではない)、ANSIストアの掲載情報（[ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)）では2025年12月11日に公開され、UL Solutionsは2026年1月8日に認証プログラムを発表した([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)、2026年12月24日に読み取った)。',
+          '**バルコニーソーラーに関する連邦法は存在しない — 合法性は完全に州レベルで決まる。** 州法以外でバルコニーソーラーに関連する動きの一つはUL 3700で、これはUL Solutionsの安全Outline of Investigationであり(合法化の枠組みではない)、ANSIストアの掲載情報（[ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)）では2025年12月11日に公開され、UL Solutionsは2026年1月8日に認証プログラムを発表した([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states)、2026年12月24日に読み取った)。',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'UL 3700認証の現状',
         content: [
-          '**UL 3700は、プラグイン式太陽光機器に関するUL Solutionsの安全Outline of Investigationで、UL Solutionsは2026年1月8日に試験・認証プログラムを発表しました。[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)（2026年12月17日）は、APsystemsとMango PowerのマイクロインバーターについてのUL 3700認証を報じ、Hoymilesがシステムレベルで最初の認証を取得したと主張していると伝えています。これはメーカーの主張で、PromptQuorumは裏付け文書を確認していません。一方、Environment Americaは7月に、完全なシステムキットで認証を受けたものはまだないと述べていました。** 最新の掲載リストをご確認ください。「UL 3700準拠」などとうたう製品が、認証を完了しているとは限りません。頼る前に、その具体的な主張を確認してください。',
+          '**UL 3700は、プラグイン式太陽光機器に関するUL Solutionsの安全Outline of Investigationで、UL Solutionsは2026年1月8日に試験・認証プログラムを発表しました。[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)（2026年12月17日）は、APsystemsとMango PowerのマイクロインバーターについてのUL 3700認証を報じ、Hoymilesがシステムレベルで最初の認証を取得したと主張していると伝えています。これはメーカーの主張で、PromptQuorumは裏付け文書を確認していません。** 最新の掲載リストをご確認ください。「UL 3700準拠」などとうたう製品が、認証を完了しているとは限りません。頼る前に、その具体的な主張を確認してください。',
         ],
       },
       stateTable: {
         id: 'state-table',
         title: '州別一覧表',
         content: [
-          '**この州の数は速く変わります。カリフォルニアが2026年9月30日に署名済みの10番目の州になりました。そのため本ページは、標準の6か月サイクルではなく60日ごとに見直しています。** PromptQuorumは、コロラドとメリーランドの署名日と施行日を州議会の法案ページと照合し、メリーランド、コネチカット（Public Act 26-127）、コロラド（署名済みHB26-1007）の本文で出力上限と施行日を確認しました。コネチカットの署名日はEnvironment AmericaとBright Saverに基づきます。メインの成立法本文（Chapter 644）は2026年12月24日に読み取りました。バージニアの施行日は追跡サイトによって異なり、バージニア、カリフォルニア、ニュージャージーの施行日は成立法本文では確認していません（ニュージャージーの2027年3月1日はpv magazineの2026年9月2日付の報道によります）。時間的に重要な用途で頼る前に、州の公式記録で正確な日付をご確認ください。',
+          '**この州の数は速く変わります。カリフォルニアが2026年9月30日に署名済みの10番目の州になりました。そのため本ページは、標準の6か月サイクルではなく60日ごとに見直しています。** PromptQuorumは、コロラドとメリーランドの署名日と施行日を州議会の法案ページと照合し、メリーランド、コネチカット（Public Act 26-127）、コロラド（署名済みHB26-1007）の本文で出力上限と施行日を確認しました。コネチカットの署名日はEnvironment AmericaとBright Saverに基づきます。メイン州の成立法本文（Chapter 644）は2026年12月24日に読み取りました。バージニアの施行日は追跡サイトによって異なり、バージニア、カリフォルニア、ニュージャージーの施行日は成立法本文では確認していません（ニュージャージーの2027年3月1日はpv magazineの2026年9月2日付の報道によります）。時間的に重要な用途で頼る前に、州の公式記録で正確な日付をご確認ください。',
           '**特定の州の詳細なルール、節約額の見積もり、製品の選択肢については、専用ガイドを参照してほしい:** [ユタ州](/ja/prompt-bites/is-balcony-solar-legal-utah) · [メイン州](/ja/prompt-bites/is-balcony-solar-legal-maine) · [バージニア州](/ja/prompt-bites/is-balcony-solar-legal-virginia) · [メリーランド州](/ja/prompt-bites/is-balcony-solar-legal-maryland) · [コロラド州](/ja/prompt-bites/is-balcony-solar-legal-colorado) · [ニューハンプシャー州](/ja/prompt-bites/is-balcony-solar-legal-new-hampshire) · [バーモント州](/ja/prompt-bites/is-balcony-solar-legal-vermont) · [コネチカット州](/ja/prompt-bites/is-balcony-solar-legal-connecticut) · [ニュージャージー州](/ja/prompt-bites/is-balcony-solar-legal-new-jersey) · [ニューヨーク州](/ja/prompt-bites/is-balcony-solar-legal-new-york) · [カリフォルニア州](/ja/prompt-bites/is-balcony-solar-legal-california)',
         ],
         rows: stateRows,
@@ -1038,14 +1038,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'maine',
         title: 'メイン州',
         content: [
-          '**メインは2026年4月6日にLD 1730（Public Law Chapter 644）に署名し、法律は2026年7月29日に施行されました。** PromptQuorumが2026年12月24日に読み取った[法律本文](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)には緊急条項がなく、[メイン州議会の会期概要](https://legislature.maine.gov/doc/12558)は、緊急でない第2会期の法律の施行日を2026年7月29日としています（同日付のメイン州上院の発表も同じ内容です）。以前の報道や追跡サイトは7月15日としていたため、古い出典とは食い違います。顧客は、インバーター出力の合計が420Wまでのシステムを設置できます。420Wを超え1,200Wまでの場合は、メイン州で免許を持つ電気工事士が、コンセントが1つだけの専用回路に設置し、30日以内に電力会社へ通知する必要があります。対象となるシステムは、UL 3700、同等の全国的に認められた試験機関の規格による掲載または認証を受けているか、National Electrical Codeに従って構成されている必要があります。',
+          '**メイン州は2026年4月6日にLD 1730（Public Law Chapter 644）に署名し、法律は2026年7月29日に施行されました。** PromptQuorumが2026年12月24日に読み取った[法律本文](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)には緊急条項がなく、[メイン州議会の会期概要](https://legislature.maine.gov/doc/12558)は、緊急でない第2会期の法律の施行日を2026年7月29日としています（同日付のメイン州上院の発表も同じ内容です）。以前の報道や追跡サイトは7月15日としていたため、古い出典とは食い違います。顧客は、インバーター出力の合計が420Wまでのシステムを設置できます。420Wを超え1,200Wまでの場合は、メイン州で免許を持つ電気工事士が、コンセントが1つだけの専用回路に設置し、30日以内に電力会社へ通知する必要があります。対象となるシステムは、UL 3700、同等の全国的に認められた試験機関の規格による掲載または認証を受けているか、National Electrical Codeに従って構成されている必要があります。',
         ],
       },
       virginia: {
         id: 'virginia',
         title: 'バージニア州',
         content: [
-          '**バージニアは2026年4月22日にHB 395/SB 250に署名しました。pv magazine USA、Bright Saverなどの追跡サイトは、中核規定の施行日を2027年1月1日としており、その読み方では、法律は署名済みですが未施行です。** 上限は1施設あたり1,200Wで、電力会社は手数料を課したり系統連系の承認を求めたりできず、利用者への通知手続きがあります。以前の一部の報道は2026年7月1日としていましたが、PromptQuorumが2026年12月24日に読み取った出典はこれを裏づけていません。バージニアのLISの法案記録は開けなかったため、State Corporation CommissionまたはLISで日付をご確認ください。',
+          '**バージニアは2026年4月22日にHB 395/SB 250に署名しました。pv magazine USA、Bright Saverなどの追跡サイトは、中核規定の施行日を2027年1月1日としており、その読み方では、法律は署名済みですが未施行です。** 追跡サイトによれば、上限は1施設あたり1,200Wで、電力会社は手数料を課したり系統連系の承認を求めたりできず、利用者への通知手続きがあります。以前の一部の報道は2026年7月1日としていましたが、PromptQuorumが2026年12月24日に読み取った出典はこれを裏づけていません。バージニアのLISの法案記録は開けなかったため、State Corporation CommissionまたはLISで日付をご確認ください。',
         ],
       },
       california: {
@@ -1059,7 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: 'テキサス・フロリダ・ワシントンでバルコニーソーラーは合法?',
         content: [
-          '**2026年11月27日にPromptQuorumが読み取った情報では、テキサス、フロリダ、ワシントンには署名済みのバルコニーソーラー法がなく、明示的に合法とされている州はありません。州レベルの禁止も確認できていません。** 状況は「違法」ではなく「未確定」です。設置前に、該当する電力会社、管理組合、賃貸契約を確認してください。',
+          '**PromptQuorumが2026年12月24日（テキサス、フロリダ）と2026年11月27日（ワシントン）に読み取った情報では、テキサス、フロリダ、ワシントンには署名済みのバルコニーソーラー法がなく、明示的に合法とされている州はありません。州レベルの禁止も確認できていません。** 状況は「違法」ではなく「未確定」です。設置前に、該当する電力会社、管理組合、賃貸契約を確認してください。',
           '**テキサス:** 成立した法律も、確認できた限り州全体の禁止や例外もなく、プラグイン式パネルが許容されるかは、住所を担当する小売電力事業者（retail electric provider）または市営電力会社次第です。**フロリダ:** 成立した法律はなく、F.S. 163.04(4)はコンドミニアム、協同組合住宅、アパートのパティオの手すりを州の太陽光権利保護の対象外としているため、手すりに取り付けるパネルはこの法律で守られません。**ワシントン:** 2026年の会期にプラグイン式ソーラーの法案が提出されましたが、署名済みの法律は確認できていません。',
           '詳しい背景: [テキサス](/ja/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [フロリダ](/ja/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida)',
         ],
@@ -1092,16 +1092,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'どの州の出力上限が最も高い?', a: 'コロラド州で1,920W — 確認できた米国のバルコニーソーラー州法の中で最も高い上限だ。' },
           { q: 'バルコニーソーラーに関する連邦法はある?', a: 'ない。連邦レベルの合法化の枠組みは存在せず、あるのはUL 3700というUL Solutionsの安全Outline of Investigationだけだ。これは州レベルの合法化とは別物であり、それ自体がどこかでバルコニーソーラーを合法にするわけではない。' },
           { q: 'この州の件数はどのくらいの頻度で変わる?', a: 'このガイドの他の部分で使われている標準の6か月周期ではなく、このページが60日ごとに更新されるほどの頻度で変わる — この話題に関する米国の州法制定は、追跡している他のほとんどの事実より速く動いている。' },
-          { q: '署名日と施行日は完全に確認されていますか？', a: '一部です。PromptQuorumは、コロラドとメリーランドの署名日と施行日を州議会の法案ページまたは成立した法律本文と、コネチカットの2026年10月1日の施行日をPublic Act 26-127と、6月4日の署名をEnvironment AmericaとBright Saverと照合しました。バージニアの施行日は追跡サイトによって異なり、メインの施行日はメイン州議会の2026年7月29日付の会期概要に基づき（法律本文に独自の日付条項はありません）、バージニア、カリフォルニア、ニュージャージーの施行日は成立法本文では確認していません（ニュージャージーの2027年3月1日はpv magazineの2026年9月2日付の報道によります）。時間的に重要な用途で頼る前に、州の公式記録で正確な日付をご確認ください。' },
+          { q: '署名日と施行日は完全に確認されていますか？', a: '一部です。PromptQuorumは、コロラドとメリーランドの署名日と施行日を州議会の法案ページまたは成立した法律本文と、コネチカットの2026年10月1日の施行日をPublic Act 26-127と、6月4日の署名をEnvironment AmericaとBright Saverと照合しました。バージニアの施行日は追跡サイトによって異なり、メイン州の施行日はメイン州議会の2026年7月29日付の会期概要に基づき（法律本文に独自の日付条項はありません）、バージニア、カリフォルニア、ニュージャージーの施行日は成立法本文では確認していません（ニュージャージーの2027年3月1日はpv magazineの2026年9月2日付の報道によります）。時間的に重要な用途で頼る前に、州の公式記録で正確な日付をご確認ください。' },
           { q: '自分の州が法律を制定する前にバルコニーソーラーのハードウェアを購入できる?', a: '一部のハードウェアは州の法制化状況にかかわらず全国で購入可能だが、蓄電機能を含む複数のキットはメーカーによって特定の州に明示的に販売制限されている — 購入前に法的状況だけでなく製品の入手可否も確認すること。' },
           { q: '知事が署名しなかった場合、審議中の法案はどうなる?', a: 'これは州ごとの具体的な立法プロセスと期限のルールによって異なる — 適用される期間内に署名されなかった法案は将来の会期で再提出する必要がある場合があるが、正確な仕組みは州によって異なる。' },
-          { q: '署名済みの州は同じ出力上限ですか？', a: 'ほぼそうです。バージニア、ニューハンプシャー、バーモント、ニュージャージー、カリフォルニアは交流出力1,200Wを上限とし、各州の立法が独立して定めています。成立した法律本文でもメリーランド（Chapter 353）とコネチカット（Public Act 26-127）は1,200Wです（メリーランドのChapterには391Wという数値も含まれます。下記参照）。コロラドは署名済みの法律で1,920Wと定められ、署名済みの州で最高で、メインは2段階（420Wまで、および420Wを超え1,200Wまではメイン州で免許を持つ電気工事士による設置）です。' },
+          { q: '署名済みの州は同じ出力上限ですか？', a: 'ほぼそうです。バージニア、ニューハンプシャー、バーモント、ニュージャージー、カリフォルニアは交流出力1,200Wを上限とし、各州の立法が独立して定めています。成立した法律本文でもメリーランド（Chapter 353）とコネチカット（Public Act 26-127）は1,200Wです（メリーランドのChapterには391Wという数値も含まれます。下記参照）。コロラドは署名済みの法律で1,920Wと定められ、署名済みの州で最高で、メイン州は2段階（420Wまで、および420Wを超え1,200Wまではメイン州で免許を持つ電気工事士による設置）です。' },
           { q: 'メリーランドとコネチカットの出力上限はどのくらい信頼できますか？', a: 'どちらも成立した法律本文で確認しました。コネチカットのPublic Act 26-127（第9条、2026年10月1日施行）は1,200W、メーター1台につき1台、系統連系契約の適用除外を定めています。メリーランドのChapter 353は、ポータブル太陽光発電システムを1,200W、メーター1台につき1台、住宅用のみ、UL認証または同等の認証済みと定義し、建物の配線変更を要するUL掲載規定については391Wまでのシステムを適用除外としています。同Chapter内の同じ条項の並行版は391Wを上限としており、これは整理できませんでした。検討中の機器にとって特定の出力上限が決定的な場合は、上限を頼る前にMaryland General AssemblyまたはPublic Service Commissionに確認してください。' },
-          { q: 'バーモント州はワット数上限以外に何か要求していますか?', a: 'はい。バーモント州のS.202/H.598によれば（PromptQuorumは2026年12月24日に最終版を読み取れませんでした）、機器はUL 3700または同等の認証に適合する必要があり、ネットメータリングは除外されます。メインのChapter 644（全文を読み取りました）もUL 3700を3つの方法の1つとして挙げており、ユタの成立した法律本文は代わりにULまたは同等の試験機関を挙げています。' },
+          { q: 'バーモント州はワット数上限以外に何か要求していますか?', a: 'はい。バーモント州のS.202/H.598によれば（PromptQuorumは2026年12月24日に最終版を読み取れませんでした）、機器はUL 3700または同等の認証に適合する必要があり、ネットメータリングは除外されます。メイン州のChapter 644（全文を読み取りました）もUL 3700を3つの方法の1つとして挙げており、ユタの成立した法律本文は代わりにULまたは同等の試験機関を挙げています。' },
           { q: 'カリフォルニアでバルコニーソーラーは今、合法ですか？', a: '署名済みですが、まだ施行されていません。ニューサム知事は2026年9月30日にSB 868に署名し、施行は2027年1月1日です（追跡サイトによる標準日）。それまでは、電力会社との系統連系契約なしにバルコニーのパネルを接続することは、引き続き既存のCPUC規則の対象です。署名された内容では、系統連系要件の適用除外は2030年1月1日に失効します。' },
-          { q: '署名済みの法律のうち、すでに施行されているのはどれですか？', a: 'ユタ、メイン、メリーランド、コロラド（2026年8月12日から）、バーモント、コネチカット（2026年10月1日から）です。バージニア、カリフォルニア、ニューハンプシャーは署名済みですが施行は2027年1月1日（バージニアは多くの出典が示す日付）、ニュージャージーは2027年3月1日です。メリーランドの正確な施行日は出典によって異なり、メインは2026年7月29日です（メイン州議会）。' },
-          { q: 'テキサスでバルコニーソーラーは合法ですか？', a: 'テキサスにはバルコニーソーラー法がなく、州全体の禁止も確認できていないため、状況は未確定です。住所を担当する小売電力事業者または市営電力会社の対応次第です。プラグイン式パネルを自宅の配線につなぐ前に、その連系規則や料金規定を確認するか、直接問い合わせてください。' },
-          { q: 'フロリダでバルコニーソーラーは合法ですか？', a: 'フロリダにはバルコニーソーラー法がありません。さらに、太陽光権利法（F.S. 163.04）の第4項は、コンドミニアム、協同組合住宅、アパートのパティオの手すりを対象外としており、手すりに取り付けたパネルは保護されません。購入前に管理組合の規則と電力会社を確認してください。' },
+          { q: '署名済みの法律のうち、すでに施行されているのはどれですか？', a: 'ユタ、メイン、メリーランド、コロラド（2026年8月12日から）、バーモント、コネチカット（2026年10月1日から）です。バージニア、カリフォルニア、ニューハンプシャーは署名済みですが施行は2027年1月1日（バージニアは多くの出典が示す日付）、ニュージャージーは2027年3月1日です。メリーランドの正確な施行日は出典によって異なり、メイン州は2026年7月29日です（メイン州議会）。' },
+          { q: 'テキサスでバルコニーソーラーは合法ですか？', a: 'PromptQuorumが読み取った資料の範囲では、テキサスにバルコニーソーラー法はなく、州全体の禁止も確認できていないため、状況は未確定です。住所を担当する小売電力事業者または市営電力会社の対応次第です。プラグイン式パネルを自宅の配線につなぐ前に、その連系規則や料金規定を確認するか、直接問い合わせてください。' },
+          { q: 'フロリダでバルコニーソーラーは合法ですか？', a: 'PromptQuorumが読み取った資料の範囲では、フロリダにバルコニーソーラー法はありません。さらに、太陽光権利法（F.S. 163.04）の第4項は、コンドミニアム、協同組合住宅、アパートのパティオの手すりを対象外としており、手すりに取り付けたパネルは保護されません。購入前に管理組合の規則と電力会社を確認してください。' },
           { q: 'ワシントン州でバルコニーソーラーは合法ですか？', a: 'ワシントン州に署名済みのバルコニーソーラー法は確認できていません。2026年の会期にプラグイン式ソーラーの法案が提出されています。最新状況は州議会の記録で確認し、設置前に電力会社へ問い合わせてください。' },
           { q: 'ユタ以外の州でもバルコニーソーラーは合法になりますか？', a: 'すでに合法化が進んでいます。ユタ以外にも9州が法律に署名しており（一覧は冒頭の回答に記載）、ニューヨークの法案は2026年12月19日に知事が拒否権を行使しました。あるトラッカーは、法案が2027年の会期に持ち越された州を約20州挙げていますが、持ち越された法案は法律ではありません。' },
         ],
@@ -1174,30 +1174,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '在PromptQuorum于2026年12月24日读取的来源中，有10个州签署了阳台光伏法律：犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、新罕布什尔、佛蒙特、新泽西和加利福尼亚（SB 868，2026年9月30日签署）。',
           '已生效：犹他、缅因、马里兰、科罗拉多（2026年8月12日）、佛蒙特和康涅狄格（2026年10月1日）。已签署但尚未生效：弗吉尼亚、加利福尼亚和新罕布什尔（大部分条款）为2027年1月1日，新泽西为2027年3月1日。',
           '纽约的SUNNY Act于2026年5月28—29日通过两院，但霍楚尔州长于2026年12月19日以消防安全问题尚未解决为由予以否决；其办公室表示，她将在2027年寻找推进这一议题的途径。',
-          '科罗拉多的州级功率上限为已确认的最高值1,920瓦；大多数其他州使用1,200瓦交流，缅因的条文允许最高420瓦，超过420瓦至1,200瓦则要求由缅因州持牌电工安装。',
+          '科罗拉多的州级功率上限为已确认的最高值1,920瓦；大多数其他州使用1,200瓦交流，缅因州的条文允许最高420瓦，超过420瓦至1,200瓦则要求由缅因州持牌电工安装。',
           '目前没有联邦层面的阳台光伏框架——各州状态完全独立，大多数州尚未涉及这一主题。',
-          '签署和生效日期在可获得时来自州议会页面或已颁布的法律文本（科罗拉多、马里兰、康涅狄格、缅因），否则来自在某些地方互有出入的追踪网站——尤其是弗吉尼亚；马里兰、康涅狄格、科罗拉多和缅因的功率上限已在已颁布的文本中核对，而弗吉尼亚、加利福尼亚和新泽西的生效日期尚未对照法案正文核实（新泽西的2027年3月1日来自pv magazine于2026年9月2日的报道）。在依赖之前，请向州政府确认确切日期和上限。',
+          '签署和生效日期在可获得时来自州议会页面或已颁布的法律文本（科罗拉多、马里兰、康涅狄格、缅因），否则来自在某些地方互有出入的追踪网站——尤其是弗吉尼亚；马里兰、康涅狄格、科罗拉多和缅因州的功率上限已在已颁布的文本中核对，而弗吉尼亚、加利福尼亚和新泽西的生效日期尚未对照法案正文核实（新泽西的2027年3月1日来自pv magazine于2026年9月2日的报道）。在依赖之前，请向州政府确认确切日期和上限。',
         ],
       },
       federalPicture: {
         id: 'federal-picture',
         title: '联邦层面的情况',
         content: [
-          '**目前不存在联邦层面的阳台光伏法律——合法性完全由州一级决定。** 州法之外与阳台光伏相关的唯一进展是UL 3700,这是UL Solutions的安全Outline of Investigation(而非合法化框架),据ANSI商店的列表([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025))于2025年12月11日发布,UL Solutions于2026年1月8日宣布其认证项目([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states),读取于2026年12月24日)。',
+          '**目前不存在联邦层面的阳台光伏法律——合法性完全由州一级决定。** 州法之外与阳台光伏相关的进展之一是UL 3700,这是UL Solutions的安全Outline of Investigation(而非合法化框架),据ANSI商店的列表([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025))于2025年12月11日发布,UL Solutions于2026年1月8日宣布其认证项目([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states),读取于2026年12月24日)。',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'UL 3700认证现状',
         content: [
-          '**UL 3700是UL Solutions针对插电式太阳能设备的安全Outline of Investigation；UL Solutions于2026年1月8日宣布其测试和认证项目。[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)（2026年12月17日）报道了APsystems和Mango Power微型逆变器的UL 3700认证，并称Hoymiles声称获得了首个系统级认证——这是厂商的说法，PromptQuorum未见到相关文件——而Environment America在7月表示，当时尚无完整的整套系统获得认证。** 请查看最新的列表：标榜“符合UL 3700”等说法的产品不一定已完成认证——在依赖之前，请核实具体说法。',
+          '**UL 3700是UL Solutions针对插电式太阳能设备的安全Outline of Investigation；UL Solutions于2026年1月8日宣布其测试和认证项目。[pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)（2026年12月17日）报道了APsystems和Mango Power微型逆变器的UL 3700认证，并称Hoymiles声称获得了首个系统级认证——这是厂商的说法，PromptQuorum未见到相关文件。** 请查看最新的列表：标榜“符合UL 3700”等说法的产品不一定已完成认证——在依赖之前，请核实具体说法。',
         ],
       },
       stateTable: {
         id: 'state-table',
         title: '各州状态一览表',
         content: [
-          '**各州的数量变化很快——加利福尼亚于2026年9月30日成为第10个签署法律的州——因此本页每60天复核一次，而不是采用标准的6个月周期。** PromptQuorum将科罗拉多和马里兰的签署与生效日期与州议会法案页面进行了比对，马里兰、康涅狄格（Public Act 26-127）和科罗拉多（已签署的HB26-1007）的功率上限与生效日期已对照法律文本核实；康涅狄格的签署日期来自Environment America和Bright Saver；缅因已颁布的法律文本（Chapter 644）读取于2026年12月24日，弗吉尼亚的生效日期在不同追踪网站之间不一致，弗吉尼亚、加利福尼亚和新泽西的生效日期尚未对照法案正文核实（新泽西的2027年3月1日来自pv magazine于2026年9月2日的报道）——在将其用于任何对时间敏感的事项之前，请对照州政府官方记录确认确切日期。',
+          '**各州的数量变化很快——加利福尼亚于2026年9月30日成为第10个签署法律的州——因此本页每60天复核一次，而不是采用标准的6个月周期。** PromptQuorum将科罗拉多和马里兰的签署与生效日期与州议会法案页面进行了比对，马里兰、康涅狄格（Public Act 26-127）和科罗拉多（已签署的HB26-1007）的功率上限与生效日期已对照法律文本核实；康涅狄格的签署日期来自Environment America和Bright Saver；缅因州已颁布的法律文本（Chapter 644）读取于2026年12月24日，弗吉尼亚的生效日期在不同追踪网站之间不一致，弗吉尼亚、加利福尼亚和新泽西的生效日期尚未对照法案正文核实（新泽西的2027年3月1日来自pv magazine于2026年9月2日的报道）——在将其用于任何对时间敏感的事项之前，请对照州政府官方记录确认确切日期。',
           '**特定州的完整规则、预估节省金额和产品选项,请参阅专门指南:** [犹他州](/zh/prompt-bites/is-balcony-solar-legal-utah) · [缅因州](/zh/prompt-bites/is-balcony-solar-legal-maine) · [弗吉尼亚州](/zh/prompt-bites/is-balcony-solar-legal-virginia) · [马里兰州](/zh/prompt-bites/is-balcony-solar-legal-maryland) · [科罗拉多州](/zh/prompt-bites/is-balcony-solar-legal-colorado) · [新罕布什尔州](/zh/prompt-bites/is-balcony-solar-legal-new-hampshire) · [佛蒙特州](/zh/prompt-bites/is-balcony-solar-legal-vermont) · [康涅狄格州](/zh/prompt-bites/is-balcony-solar-legal-connecticut) · [新泽西州](/zh/prompt-bites/is-balcony-solar-legal-new-jersey) · [纽约州](/zh/prompt-bites/is-balcony-solar-legal-new-york) · [加利福尼亚州](/zh/prompt-bites/is-balcony-solar-legal-california)',
         ],
         rows: stateRows,
@@ -1221,14 +1221,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'maine',
         title: '缅因州',
         content: [
-          '**缅因于2026年4月6日签署了LD 1730（Public Law Chapter 644）；该法律于2026年7月29日生效。** PromptQuorum于2026年12月24日读取的[法律文本](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)不含紧急条款，[缅因州议会的会期摘要](https://legislature.maine.gov/doc/12558)给出第二会期非紧急法律的生效日期为2026年7月29日（缅因州参议院当日的新闻稿也这样表述）；早先的媒体报道和追踪网站给出的是7月15日，因此较早的来源与此不一致。客户可安装逆变器合计输出最高420瓦的系统；超过420瓦至1,200瓦的，每套系统必须由缅因州持牌电工安装在只有一个插座的专用回路上，并在30天内通知电力公司。符合条件的系统必须依据UL 3700、同等的全国认可检测实验室标准列名或认证，或按National Electrical Code配置。',
+          '**缅因州于2026年4月6日签署了LD 1730（Public Law Chapter 644）；该法律于2026年7月29日生效。** PromptQuorum于2026年12月24日读取的[法律文本](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)不含紧急条款，[缅因州议会的会期摘要](https://legislature.maine.gov/doc/12558)给出第二会期非紧急法律的生效日期为2026年7月29日（缅因州参议院当日的新闻稿也这样表述）；早先的媒体报道和追踪网站给出的是7月15日，因此较早的来源与此不一致。客户可安装逆变器合计输出最高420瓦的系统；超过420瓦至1,200瓦的，每套系统必须由缅因州持牌电工安装在只有一个插座的专用回路上，并在30天内通知电力公司。符合条件的系统必须依据UL 3700、同等的全国认可检测实验室标准列名或认证，或按National Electrical Code配置。',
         ],
       },
       virginia: {
         id: 'virginia',
         title: '弗吉尼亚州',
         content: [
-          '**弗吉尼亚于2026年4月22日签署了HB 395/SB 250。pv magazine USA、Bright Saver等追踪网站给出核心条款的生效日期为2027年1月1日，因此按此理解，该法律已签署但尚未生效。** 上限为每处物业1,200瓦，电力公司不得收取费用或要求并网批准，并设有用户通知步骤。早先的一些报道曾写为2026年7月1日，PromptQuorum于2026年12月24日读取的来源并不支持；PromptQuorum无法打开弗吉尼亚LIS的法案记录，因此请向State Corporation Commission或LIS确认日期。',
+          '**弗吉尼亚于2026年4月22日签署了HB 395/SB 250。pv magazine USA、Bright Saver等追踪网站给出核心条款的生效日期为2027年1月1日，因此按此理解，该法律已签署但尚未生效。** 据追踪网站，上限为每处物业1,200瓦，电力公司不得收取费用或要求并网批准，并设有用户通知步骤。早先的一些报道曾写为2026年7月1日，PromptQuorum于2026年12月24日读取的来源并不支持；PromptQuorum无法打开弗吉尼亚LIS的法案记录，因此请向State Corporation Commission或LIS确认日期。',
         ],
       },
       california: {
@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: '德克萨斯、佛罗里达、华盛顿的阳台光伏合法吗？',
         content: [
-          '**据PromptQuorum于2026年11月27日读取的来源，德克萨斯、佛罗里达和华盛顿都没有已签署的阳台光伏法律，因此三州都不是明确合法——PromptQuorum在其中任何一州也没有发现州一级的禁令。** 这些州的状态是“未确定”，而不是“非法”：安装前请核实适用于你的电力公司、业主委员会或租约规定。',
+          '**据PromptQuorum于2026年12月24日（德克萨斯、佛罗里达）和2026年11月27日（华盛顿）读取的来源，德克萨斯、佛罗里达和华盛顿都没有已签署的阳台光伏法律，因此三州都不是明确合法——PromptQuorum在其中任何一州也没有发现州一级的禁令。** 这些州的状态是“未确定”，而不是“非法”：安装前请核实适用于你的电力公司、业主委员会或租约规定。',
           '**德克萨斯：**没有已颁布的法律，在PromptQuorum读取的来源中也没有发现全州禁令或豁免；插电式光伏板是否被容许，取决于你所在地址的零售电力供应商（retail electric provider）或市政电力公司。**佛罗里达：**没有已颁布的法律，且 F.S. 163.04(4) 把公寓楼、合作住宅和出租公寓的露台栏杆排除在州太阳能权利保护之外，因此该法律不保护安装在栏杆上的光伏板。**华盛顿：**2026年会期提出了插电式光伏法案；PromptQuorum没有找到已签署的法律。',
           '更多背景：[德克萨斯](/zh/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [佛罗里达](/zh/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida)',
         ],
@@ -1275,16 +1275,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '哪个州的功率上限最高?', a: '科罗拉多州,上限为1920W——是目前已发现的美国各州阳台光伏法律中已确认的最高上限。' },
           { q: '是否存在联邦层面的阳台光伏法律?', a: '没有。目前不存在联邦层面的合法化框架——只有UL 3700这一UL Solutions的安全Outline of Investigation,它与州级合法化是两回事,本身并不能使阳台光伏在任何地方自动合法。' },
           { q: '这份州数量统计多久变化一次?', a: '变化频率高到足以让本页每60天更新一次,而不是本指南其他部分使用的标准6个月周期——美国各州在这一议题上的立法进展快于大多数其他被追踪的事实。' },
-          { q: '签署和生效日期已完全确认吗？', a: '部分确认。PromptQuorum将科罗拉多和马里兰的签署日期与生效日期与州议会法案页面或法律文本进行了比对，康涅狄格2026年10月1日的生效日期对照了Public Act 26-127，6月4日的签署对照了Environment America和Bright Saver。弗吉尼亚的生效日期在不同追踪网站之间不一致，缅因的生效日期来自缅因州议会2026年7月29日的会期摘要（其法律文本没有单独的日期条款），弗吉尼亚、加利福尼亚和新泽西的生效日期尚未对照法案正文核实（新泽西的2027年3月1日来自pv magazine于2026年9月2日的报道）——在将其用于任何对时间敏感的事项之前，请对照州政府官方记录确认确切日期。' },
+          { q: '签署和生效日期已完全确认吗？', a: '部分确认。PromptQuorum将科罗拉多和马里兰的签署日期与生效日期与州议会法案页面或法律文本进行了比对，康涅狄格2026年10月1日的生效日期对照了Public Act 26-127，6月4日的签署对照了Environment America和Bright Saver。弗吉尼亚的生效日期在不同追踪网站之间不一致，缅因州的生效日期来自缅因州议会2026年7月29日的会期摘要（其法律文本没有单独的日期条款），弗吉尼亚、加利福尼亚和新泽西的生效日期尚未对照法案正文核实（新泽西的2027年3月1日来自pv magazine于2026年9月2日的报道）——在将其用于任何对时间敏感的事项之前，请对照州政府官方记录确认确切日期。' },
           { q: '在所在州通过立法之前,能否提前购买阳台光伏硬件?', a: '部分硬件不受州立法状态影响,可在全国范围内购买,但多款含储能功能的套件被厂商明确限制只能销往特定州——购买前请核实产品的实际可购性,而不仅仅是法律状态。' },
           { q: '如果州长不签署,审议中的法案会怎样?', a: '这取决于各州具体的立法流程和时限规则——如果法案未能在适用的期限内获得签署,可能需要在未来某个会期重新提出,但具体机制因州而异。' },
-          { q: '已签署的各州功率上限相同吗？', a: '大体相同。弗吉尼亚、新罕布什尔、佛蒙特、新泽西和加利福尼亚把阳台光伏限制在1,200瓦交流输出，由各州立法独立设定，马里兰（Chapter 353）和康涅狄格（Public Act 26-127）的法律文本同样设定为1,200瓦（马里兰的Chapter中还含有391瓦的数值，见下文）。科罗拉多已签署的法案设定为1,920瓦，是已签署各州中的最高上限，缅因则分两档：最高420瓦，以及超过420瓦至1,200瓦时由缅因州持牌电工安装。' },
+          { q: '已签署的各州功率上限相同吗？', a: '大体相同。弗吉尼亚、新罕布什尔、佛蒙特、新泽西和加利福尼亚把阳台光伏限制在1,200瓦交流输出，由各州立法独立设定，马里兰（Chapter 353）和康涅狄格（Public Act 26-127）的法律文本同样设定为1,200瓦（马里兰的Chapter中还含有391瓦的数值，见下文）。科罗拉多已签署的法案设定为1,920瓦，是已签署各州中的最高上限，缅因州则分两档：最高420瓦，以及超过420瓦至1,200瓦时由缅因州持牌电工安装。' },
           { q: '马里兰和康涅狄格的功率上限有多可靠？', a: '两者都已在法律文本中核对。康涅狄格的Public Act 26-127（第9条，自2026年10月1日起生效）规定1,200瓦、每个电表一台设备，并豁免并网协议。马里兰的Chapter 353将便携式太阳能系统定义为1,200瓦、每个电表一台、仅限住宅、经UL或同等机构认证，并豁免391瓦以下系统中需要改动建筑布线的UL列名规定；同一Chapter中该条款的并行版本把391瓦作为上限，PromptQuorum无法厘清。如果某个具体功率上限对你考虑的设备至关重要，请在依赖该上限之前向Maryland General Assembly或Public Service Commission确认。' },
-          { q: '佛蒙特州除功率上限外还有其他要求吗?', a: '有——据佛蒙特州S.202/H.598（PromptQuorum于2026年12月24日未能读取其最终文本），设备须符合UL 3700或同等认证，且排除净计量(net metering)。缅因的Chapter 644（已读取全文）同样点名UL 3700，作为三种途径之一；犹他已颁布的文本则改为点名UL或同等的检测实验室。' },
+          { q: '佛蒙特州除功率上限外还有其他要求吗?', a: '有——据佛蒙特州S.202/H.598（PromptQuorum于2026年12月24日未能读取其最终文本），设备须符合UL 3700或同等认证，且排除净计量(net metering)。缅因州的Chapter 644（已读取全文）同样点名UL 3700，作为三种途径之一；犹他已颁布的文本则改为点名UL或同等的检测实验室。' },
           { q: '加利福尼亚的阳台光伏现在合法吗？', a: '已签署，但尚未生效。纽森州长于2026年9月30日签署了SB 868，该法于2027年1月1日生效（追踪网站给出的标准日期）。在此之前，未经电力公司并网协议就接入阳台光伏板，仍受现行CPUC规则约束。按签署的文本，免于并网要求的豁免将于2030年1月1日到期。' },
           { q: '哪些已签署的法律已经生效？', a: '犹他、缅因、马里兰、科罗拉多（自2026年8月12日起）、佛蒙特和康涅狄格（自2026年10月1日起）。弗吉尼亚、加利福尼亚和新罕布什尔已签署，但于2027年1月1日生效（弗吉尼亚按多数来源给出的日期），新泽西为2027年3月1日。马里兰的确切生效日因来源而异；缅因为2026年7月29日（缅因州议会）。' },
-          { q: '德克萨斯的阳台光伏合法吗？', a: '德克萨斯没有阳台光伏法律，PromptQuorum在读取的来源中也没有发现全州禁令，因此状态未确定：取决于服务你所在地址的零售电力供应商或市政电力公司。把插电式光伏板接入家中线路之前，请查阅其并网规则或电价条款，或直接询问。' },
-          { q: '佛罗里达的阳台光伏合法吗？', a: '佛罗里达没有阳台光伏法律。此外，其太阳能权利法（F.S. 163.04）第4款把公寓楼、合作住宅和出租公寓的露台栏杆排除在外，所以装在栏杆上的光伏板得不到保护。购买前请核实业主委员会规定和电力公司要求。' },
+          { q: '德克萨斯的阳台光伏合法吗？', a: '在PromptQuorum读取的来源中，德克萨斯没有阳台光伏法律，也没有发现全州禁令，因此状态未确定：取决于服务你所在地址的零售电力供应商或市政电力公司。把插电式光伏板接入家中线路之前，请查阅其并网规则或电价条款，或直接询问。' },
+          { q: '佛罗里达的阳台光伏合法吗？', a: '在PromptQuorum读取的来源中，佛罗里达没有阳台光伏法律。此外，其太阳能权利法（F.S. 163.04）第4款把公寓楼、合作住宅和出租公寓的露台栏杆排除在外，所以装在栏杆上的光伏板得不到保护。购买前请核实业主委员会规定和电力公司要求。' },
           { q: '华盛顿州的阳台光伏合法吗？', a: 'PromptQuorum没有找到华盛顿州已签署的阳台光伏法律。2026年会期提出了插电式光伏法案；最新状态请查阅州议会记录，安装前先询问电力公司。' },
           { q: '除犹他州外，其他州的阳台光伏会合法化吗？', a: '已经有了：除犹他州外，另有九个州签署了法律（名单见上方的开头回答），纽约的法案则于2026年12月19日遭州长否决。一家追踪机构列出约20个州的法案推迟到2027年会期，但推迟的法案不是法律。' },
         ],
@@ -1366,14 +1366,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'federal-picture',
         title: 'Situation fédérale',
         content: [
-          '**Il n\'existe aucune loi fédérale sur le solaire de balcon — la légalité est déterminée entièrement au niveau de l\'État.** Le seul développement hors des États pertinent pour le solaire de balcon est l\'UL 3700, l\'Outline of Investigation de sécurité d\'UL Solutions (et non un cadre de légalisation) : selon sa fiche sur la boutique ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)), il a été publié le 11 décembre 2025, et UL Solutions a annoncé son programme de certification le 8 janvier 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), lu le 24/12/2026).',
+          '**Il n\'existe aucune loi fédérale sur le solaire de balcon — la légalité est déterminée entièrement au niveau de l\'État.** Un développement hors des États pertinent pour le solaire de balcon est l\'UL 3700, l\'Outline of Investigation de sécurité d\'UL Solutions (et non un cadre de légalisation) : selon sa fiche sur la boutique ANSI ([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025)), il a été publié le 11 décembre 2025, et UL Solutions a annoncé son programme de certification le 8 janvier 2026 ([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), lu le 24/12/2026).',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'Statut de la certification UL 3700',
         content: [
-          '**L\'UL 3700 est l\'Outline of Investigation de sécurité d\'UL Solutions pour les appareils solaires enfichables ; UL Solutions a annoncé son programme d\'essais et de certification le 8 janvier 2026. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 décembre 2026) fait état de certifications UL 3700 pour les micro-onduleurs d\'APsystems et de Mango Power et indique que Hoymiles revendique la première certification au niveau du système — une affirmation du fabricant que PromptQuorum n\'a pas vue documentée —, tandis qu\'Environment America a dit en juillet qu\'aucun kit de système complet n\'était certifié.** Consultez les listes actuelles : un produit présenté comme « conforme UL 3700 » ou similaire n\'a pas nécessairement terminé la certification — vérifiez l\'affirmation précise avant de vous y fier.',
+          '**L\'UL 3700 est l\'Outline of Investigation de sécurité d\'UL Solutions pour les appareils solaires enfichables ; UL Solutions a annoncé son programme d\'essais et de certification le 8 janvier 2026. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) (17 décembre 2026) fait état de certifications UL 3700 pour les micro-onduleurs d\'APsystems et de Mango Power et indique que Hoymiles revendique la première certification au niveau du système — une affirmation du fabricant que PromptQuorum n\'a pas vue documentée.** Consultez les listes actuelles : un produit présenté comme « conforme UL 3700 » ou similaire n\'a pas nécessairement terminé la certification — vérifiez l\'affirmation précise avant de vous y fier.',
         ],
       },
       stateTable: {
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'virginia',
         title: 'Virginie',
         content: [
-          '**La Virginie a signé HB 395/SB 250 le 22 avril 2026. pv magazine USA, Bright Saver et d\'autres sites de suivi donnent le 1er janvier 2027 comme date d\'entrée en vigueur des dispositions principales ; la loi est donc signée mais, selon cette lecture, pas encore en vigueur.** Le plafond est de 1 200 W par site, les fournisseurs ne peuvent ni facturer de frais ni exiger d\'approbation d\'interconnexion, et une étape de notification du client s\'applique. Certains articles antérieurs indiquaient le 1er juillet 2026, ce que les sources lues par PromptQuorum le 24/12/2026 ne confirment pas ; PromptQuorum n\'a pas pu ouvrir la fiche du projet dans le LIS de Virginie, confirmez donc la date auprès de la State Corporation Commission ou du LIS.',
+          '**La Virginie a signé HB 395/SB 250 le 22 avril 2026. pv magazine USA, Bright Saver et d\'autres sites de suivi donnent le 1er janvier 2027 comme date d\'entrée en vigueur des dispositions principales ; la loi est donc signée mais, selon cette lecture, pas encore en vigueur.** Selon les sites de suivi, le plafond est de 1 200 W par site, les fournisseurs ne peuvent ni facturer de frais ni exiger d\'approbation d\'interconnexion, et une étape de notification du client s\'applique. Certains articles antérieurs indiquaient le 1er juillet 2026, ce que les sources lues par PromptQuorum le 24/12/2026 ne confirment pas ; PromptQuorum n\'a pas pu ouvrir la fiche du projet dans le LIS de Virginie, confirmez donc la date auprès de la State Corporation Commission ou du LIS.',
         ],
       },
       california: {
@@ -1425,7 +1425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: 'Le solaire de balcon est-il légal au Texas, en Floride ou à Washington ?',
         content: [
-          '**Dans les sources lues par PromptQuorum le 27/11/2026, le Texas, la Floride et Washington n\'ont aucune loi signée sur le solaire de balcon : aucun n\'est donc explicitement légal, et PromptQuorum n\'a trouvé d\'interdiction au niveau de l\'État dans aucun d\'eux.** Le statut est indéterminé, pas « illégal » : vérifiez le fournisseur d\'électricité, la copropriété ou le bail qui vous concerne avant d\'installer.',
+          '**Dans les sources lues par PromptQuorum le 24/12/2026 (Texas, Floride) et le 27/11/2026 (Washington), le Texas, la Floride et Washington n\'ont aucune loi signée sur le solaire de balcon : aucun n\'est donc explicitement légal, et PromptQuorum n\'a trouvé d\'interdiction au niveau de l\'État dans aucun d\'eux.** Le statut est indéterminé, pas « illégal » : vérifiez le fournisseur d\'électricité, la copropriété ou le bail qui vous concerne avant d\'installer.',
           '**Texas :** aucune loi adoptée, et PromptQuorum n\'a trouvé ni interdiction ni exemption à l\'échelle de l\'État dans les sources lues ; la tolérance d\'un panneau enfichable dépend du fournisseur d\'électricité de détail (retail electric provider) ou du distributeur municipal de votre adresse. **Floride :** aucune loi adoptée, et la F.S. 163.04(4) exclut les garde-corps de patio des copropriétés, coopératives et appartements de la protection des droits solaires de l\'État ; cette loi ne protège donc pas un panneau fixé au garde-corps. **Washington :** des projets de loi sur le solaire enfichable ont été déposés pendant la session 2026 ; PromptQuorum n\'a trouvé aucune loi signée.',
           'Plus de contexte : [Texas](/fr/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [Floride](/fr/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida).',
         ],
@@ -1466,8 +1466,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Le Vermont exige-t-il autre chose que le plafond de puissance ?', a: 'Oui — selon la S.202/H.598 du Vermont, que PromptQuorum n\'a pas pu lire dans sa version finale le 24/12/2026, l\'appareil doit respecter l\'UL 3700 ou une certification équivalente, et le net metering est exclu. Le Chapter 644 du Maine (lu en entier) nomme aussi l\'UL 3700, comme l\'une de trois voies ; le texte promulgué de l\'Utah nomme plutôt UL ou un laboratoire d\'essai équivalent.' },
           { q: 'Le solaire de balcon est-il légal en Californie maintenant ?', a: 'Signé, mais pas encore en vigueur. Le gouverneur Newsom a signé la SB 868 le 30 septembre 2026, et elle entre en vigueur le 1er janvier 2027 (date standard, selon les sites de suivi). D\'ici là, brancher un panneau de balcon sans accord d\'interconnexion avec le fournisseur relève toujours des règles existantes de la CPUC. Telle que signée, les exemptions d\'interconnexion expirent le 1er janvier 2030.' },
           { q: 'Quelles lois signées sont déjà en vigueur ?', a: 'Utah, Maine, Maryland, Colorado (depuis le 12 août 2026), Vermont et Connecticut (depuis le 1er octobre 2026). La Virginie, la Californie et le New Hampshire sont signés mais entrent en vigueur le 1er janvier 2027 (la Virginie à la date que donnent la plupart des sources), et le New Jersey le 1er mars 2027. Le jour exact d\'entrée en vigueur du Maryland diffère selon les sources ; celui du Maine est le 29 juillet 2026 (Législature du Maine).' },
-          { q: 'Le solaire de balcon est-il légal au Texas ?', a: 'Le Texas n\'a pas de loi sur le solaire de balcon et PromptQuorum n\'a pas trouvé d\'interdiction à l\'échelle de l\'État dans les sources lues : le statut est donc indéterminé et dépend du fournisseur d\'électricité de détail ou du distributeur municipal de votre adresse. Consultez ses règles de raccordement ou de tarif, ou interrogez-le, avant de brancher un panneau enfichable sur l\'installation de votre logement.' },
-          { q: 'Le solaire de balcon est-il légal en Floride ?', a: 'La Floride n\'a pas de loi sur le solaire de balcon. Sa loi sur les droits solaires (F.S. 163.04) exclut en outre les garde-corps de patio des copropriétés, coopératives et appartements (alinéa 4) : un panneau fixé au garde-corps n\'est donc pas protégé. Vérifiez le règlement de votre copropriété et votre fournisseur d\'électricité avant d\'acheter.' },
+          { q: 'Le solaire de balcon est-il légal au Texas ?', a: 'Dans les sources lues par PromptQuorum, le Texas n\'a pas de loi sur le solaire de balcon et aucune interdiction à l\'échelle de l\'État n\'est apparue : le statut est donc indéterminé et dépend du fournisseur d\'électricité de détail ou du distributeur municipal de votre adresse. Consultez ses règles de raccordement ou de tarif, ou interrogez-le, avant de brancher un panneau enfichable sur l\'installation de votre logement.' },
+          { q: 'Le solaire de balcon est-il légal en Floride ?', a: 'Dans les sources lues par PromptQuorum, la Floride n\'a pas de loi sur le solaire de balcon. Sa loi sur les droits solaires (F.S. 163.04) exclut en outre les garde-corps de patio des copropriétés, coopératives et appartements (alinéa 4) : un panneau fixé au garde-corps n\'est donc pas protégé. Vérifiez le règlement de votre copropriété et votre fournisseur d\'électricité avant d\'acheter.' },
           { q: 'Le solaire de balcon est-il légal dans l\'État de Washington ?', a: 'PromptQuorum n\'a trouvé aucune loi signée sur le solaire de balcon dans l\'État de Washington. Des projets de loi sur le solaire enfichable ont été déposés pendant la session 2026 ; consultez les registres de la législature pour connaître l\'état actuel et interrogez votre fournisseur d\'électricité avant d\'installer.' },
           { q: 'Le solaire de balcon deviendra-t-il légal dans d\'autres États que l\'Utah ?', a: 'C\'est déjà le cas : neuf autres États ont signé des lois (la liste figure dans la réponse en tête de page), tandis que la gouverneure de New York a opposé son veto au texte de cet État le 19 décembre 2026. Un suivi recense environ 20 autres États dont les projets ont été reportés aux sessions 2027, mais un projet reporté n\'est pas une loi.' },
         ],
@@ -1540,30 +1540,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'PromptQuorum이 2026년 12월 24일에 읽은 출처에서는 10개 주가 발코니 태양광 법에 서명했습니다. 유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 뉴햄프셔, 버몬트, 뉴저지, 캘리포니아(SB 868, 2026년 9월 30일 서명)입니다.',
           '시행 중: 유타, 메인, 메릴랜드, 콜로라도(2026년 8월 12일), 버몬트, 코네티컷(2026년 10월 1일). 서명되었으나 시행 전: 버지니아, 캘리포니아, 뉴햄프셔(대부분의 조항)는 2027년 1월 1일, 뉴저지는 2027년 3월 1일입니다.',
           '뉴욕의 SUNNY Act는 2026년 5월 28~29일 양원을 통과했지만, 호컬 주지사가 해결되지 않은 화재 안전 우려를 이유로 2026년 12월 19일 거부권을 행사했습니다. 주지사실은 2027년에 이 사안을 진전시킬 방법을 찾겠다고 밝혔습니다.',
-          '콜로라도가 주 차원에서 확인된 가장 높은 출력 한도 1,920W이고, 다른 대부분의 주는 교류 1,200W이며, 메인의 조문은 420W까지를 허용하고, 420W를 넘어 1,200W까지는 메인주 면허를 가진 전기 기술자의 설치를 요구합니다.',
+          '콜로라도가 주 차원에서 확인된 가장 높은 출력 한도 1,920W이고, 다른 대부분의 주는 교류 1,200W이며, 메인주의 조문은 420W까지를 허용하고, 420W를 넘어 1,200W까지는 메인주 면허를 가진 전기 기술자의 설치를 요구합니다.',
           '발코니 태양광에 관한 연방 차원의 틀은 없으며, 각 주의 지위는 완전히 독립적이고 대부분의 주는 아직 이 주제를 다루지 않았습니다.',
-          '서명일과 시행일은 가능한 경우 주 의회 페이지 또는 제정된 법률 원문(콜로라도, 메릴랜드, 코네티컷, 메인)에 근거하고, 그 밖에는 일부 서로 다른 추적 사이트(특히 버지니아)에 근거합니다. 메릴랜드, 코네티컷, 콜로라도, 메인의 출력 한도는 제정된 법률 원문에서 확인했으며, 버지니아, 캘리포니아, 뉴저지의 시행일은 제정된 원문으로 확인하지 않았습니다(뉴저지의 2027년 3월 1일은 pv magazine의 2026년 9월 2일 보도에 근거합니다). 의존하기 전에 정확한 날짜와 한도를 해당 주에 확인하십시오.',
+          '서명일과 시행일은 가능한 경우 주 의회 페이지 또는 제정된 법률 원문(콜로라도, 메릴랜드, 코네티컷, 메인)에 근거하고, 그 밖에는 일부 서로 다른 추적 사이트(특히 버지니아)에 근거합니다. 메릴랜드, 코네티컷, 콜로라도, 메인주의 출력 한도는 제정된 법률 원문에서 확인했으며, 버지니아, 캘리포니아, 뉴저지의 시행일은 제정된 원문으로 확인하지 않았습니다(뉴저지의 2027년 3월 1일은 pv magazine의 2026년 9월 2일 보도에 근거합니다). 의존하기 전에 정확한 날짜와 한도를 해당 주에 확인하십시오.',
         ],
       },
       federalPicture: {
         id: 'federal-picture',
         title: '연방 차원의 현황',
         content: [
-          '**발코니 태양광에 관한 연방법은 존재하지 않으며, 합법 여부는 전적으로 주 단위에서 결정된다.** 주법 외에 발코니 태양광과 관련된 유일한 움직임은 UL 3700으로, 이는 합법화 프레임워크가 아니라 UL Solutions의 안전 Outline of Investigation이며, ANSI 스토어 목록([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025))에 따르면 2025년 12월 11일에 공개되었고 UL Solutions는 2026년 1월 8일 인증 프로그램을 발표했다([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), 2026년 12월 24일에 읽음).',
+          '**발코니 태양광에 관한 연방법은 존재하지 않으며, 합법 여부는 전적으로 주 단위에서 결정된다.** 주법 외에 발코니 태양광과 관련된 움직임 중 하나는 UL 3700으로, 이는 합법화 프레임워크가 아니라 UL Solutions의 안전 Outline of Investigation이며, ANSI 스토어 목록([ANSI](https://webstore.ansi.org/standards/ul/ul3700ed2025))에 따르면 2025년 12월 11일에 공개되었고 UL Solutions는 2026년 1월 8일 인증 프로그램을 발표했다([ul.com](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states), 2026년 12월 24일에 읽음).',
         ],
       },
       federalStandard: {
         id: 'federal-standard',
         title: 'UL 3700 인증 현황',
         content: [
-          '**UL 3700은 플러그인 태양광 기기에 대한 UL Solutions의 안전 Outline of Investigation이며, UL Solutions는 2026년 1월 8일 시험 및 인증 프로그램을 발표했습니다. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)(2026년 12월 17일)는 APsystems와 Mango Power의 마이크로인버터에 대한 UL 3700 인증을 보도하며, Hoymiles가 시스템 수준 최초 인증을 받았다고 주장한다고 전합니다. 이는 제조사의 주장이며 PromptQuorum은 이를 뒷받침하는 문서를 보지 못했습니다. 한편 Environment America는 7월에 완전한 시스템 키트로 인증을 받은 제품은 아직 없다고 밝혔습니다.** 현재 목록을 확인하십시오. 「UL 3700 준수」 등으로 홍보되는 제품이 반드시 인증을 마친 것은 아닙니다. 의존하기 전에 해당 주장을 직접 확인하십시오.',
+          '**UL 3700은 플러그인 태양광 기기에 대한 UL Solutions의 안전 Outline of Investigation이며, UL Solutions는 2026년 1월 8일 시험 및 인증 프로그램을 발표했습니다. [pv magazine USA](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/)(2026년 12월 17일)는 APsystems와 Mango Power의 마이크로인버터에 대한 UL 3700 인증을 보도하며, Hoymiles가 시스템 수준 최초 인증을 받았다고 주장한다고 전합니다. 이는 제조사의 주장이며 PromptQuorum은 이를 뒷받침하는 문서를 보지 못했습니다.** 현재 목록을 확인하십시오. 「UL 3700 준수」 등으로 홍보되는 제품이 반드시 인증을 마친 것은 아닙니다. 의존하기 전에 해당 주장을 직접 확인하십시오.',
         ],
       },
       stateTable: {
         id: 'state-table',
         title: '주별 현황표',
         content: [
-          '**이 주의 수는 빠르게 바뀝니다. 캘리포니아가 2026년 9월 30일에 서명한 열 번째 주가 되었으며, 그래서 이 글은 표준 6개월 주기가 아니라 60일마다 점검합니다.** PromptQuorum은 콜로라도와 메릴랜드의 서명일과 시행일을 주 의회 법안 페이지와 대조했고, 메릴랜드, 코네티컷(Public Act 26-127), 콜로라도(서명된 HB26-1007)의 출력 한도와 시행일은 법률 원문에서 확인했으며, 코네티컷의 서명일은 Environment America와 Bright Saver에 근거합니다. 메인의 제정된 법률 원문(Chapter 644)은 2026년 12월 24일에 읽었습니다. 버지니아의 시행일은 추적 사이트마다 다르고, 버지니아, 캘리포니아, 뉴저지의 시행일은 제정된 원문으로 확인하지 않았으므로(뉴저지의 2027년 3월 1일은 pv magazine의 2026년 9월 2일 보도에 근거합니다), 시간에 민감한 용도로 의존하기 전에 주의 공식 기록으로 정확한 날짜를 확인하십시오.',
+          '**이 주의 수는 빠르게 바뀝니다. 캘리포니아가 2026년 9월 30일에 서명한 열 번째 주가 되었으며, 그래서 이 글은 표준 6개월 주기가 아니라 60일마다 점검합니다.** PromptQuorum은 콜로라도와 메릴랜드의 서명일과 시행일을 주 의회 법안 페이지와 대조했고, 메릴랜드, 코네티컷(Public Act 26-127), 콜로라도(서명된 HB26-1007)의 출력 한도와 시행일은 법률 원문에서 확인했으며, 코네티컷의 서명일은 Environment America와 Bright Saver에 근거합니다. 메인주의 제정된 법률 원문(Chapter 644)은 2026년 12월 24일에 읽었습니다. 버지니아의 시행일은 추적 사이트마다 다르고, 버지니아, 캘리포니아, 뉴저지의 시행일은 제정된 원문으로 확인하지 않았으므로(뉴저지의 2027년 3월 1일은 pv magazine의 2026년 9월 2일 보도에 근거합니다), 시간에 민감한 용도로 의존하기 전에 주의 공식 기록으로 정확한 날짜를 확인하십시오.',
           '**특정 주의 전체 규정, 절감액 추정치, 제품 옵션은 전용 가이드에서 확인할 수 있다:** [유타주](/ko/prompt-bites/is-balcony-solar-legal-utah) · [메인주](/ko/prompt-bites/is-balcony-solar-legal-maine) · [버지니아주](/ko/prompt-bites/is-balcony-solar-legal-virginia) · [메릴랜드주](/ko/prompt-bites/is-balcony-solar-legal-maryland) · [콜로라도주](/ko/prompt-bites/is-balcony-solar-legal-colorado) · [뉴햄프셔주](/ko/prompt-bites/is-balcony-solar-legal-new-hampshire) · [버몬트주](/ko/prompt-bites/is-balcony-solar-legal-vermont) · [코네티컷주](/ko/prompt-bites/is-balcony-solar-legal-connecticut) · [뉴저지주](/ko/prompt-bites/is-balcony-solar-legal-new-jersey) · [뉴욕주](/ko/prompt-bites/is-balcony-solar-legal-new-york) · [캘리포니아주](/ko/prompt-bites/is-balcony-solar-legal-california)',
         ],
         rows: stateRows,
@@ -1587,14 +1587,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'maine',
         title: '메인주',
         content: [
-          '**메인은 2026년 4월 6일 LD 1730(Public Law Chapter 644)에 서명했고, 법은 2026년 7월 29일에 시행되었습니다.** PromptQuorum이 2026년 12월 24일에 읽은 [법률 원문](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)에는 긴급 조항이 없으며, [메인주 의회의 회기 요약](https://legislature.maine.gov/doc/12558)은 비긴급 제2회기 법률의 시행일을 2026년 7월 29일로 제시하며, 같은 날짜의 메인주 상원 발표도 같은 내용입니다. 이전 보도와 추적 사이트는 7월 15일로 표기했으므로 오래된 출처와는 다릅니다. 고객은 인버터 출력 합계 420W까지의 시스템을 설치할 수 있습니다. 420W를 넘어 1,200W까지는 메인주 면허를 가진 전기 기술자가 콘센트 하나뿐인 전용 회로에 설치해야 하며, 30일 이내에 전력회사에 통지해야 합니다. 대상 시스템은 UL 3700, 동등한 전국적으로 인정된 시험기관 규격에 따른 등재 또는 인증을 받았거나, National Electrical Code에 맞게 구성되어야 합니다.',
+          '**메인주은 2026년 4월 6일 LD 1730(Public Law Chapter 644)에 서명했고, 법은 2026년 7월 29일에 시행되었습니다.** PromptQuorum이 2026년 12월 24일에 읽은 [법률 원문](https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0676&item=5&snum=132)에는 긴급 조항이 없으며, [메인주 의회의 회기 요약](https://legislature.maine.gov/doc/12558)은 비긴급 제2회기 법률의 시행일을 2026년 7월 29일로 제시하며, 같은 날짜의 메인주 상원 발표도 같은 내용입니다. 이전 보도와 추적 사이트는 7월 15일로 표기했으므로 오래된 출처와는 다릅니다. 고객은 인버터 출력 합계 420W까지의 시스템을 설치할 수 있습니다. 420W를 넘어 1,200W까지는 메인주 면허를 가진 전기 기술자가 콘센트 하나뿐인 전용 회로에 설치해야 하며, 30일 이내에 전력회사에 통지해야 합니다. 대상 시스템은 UL 3700, 동등한 전국적으로 인정된 시험기관 규격에 따른 등재 또는 인증을 받았거나, National Electrical Code에 맞게 구성되어야 합니다.',
         ],
       },
       virginia: {
         id: 'virginia',
         title: '버지니아주',
         content: [
-          '**버지니아는 2026년 4월 22일 HB 395/SB 250에 서명했습니다. pv magazine USA, Bright Saver 등 추적 사이트는 핵심 조항의 시행일을 2027년 1월 1일로 제시하며, 이 해석에 따르면 법은 서명되었지만 아직 시행 전입니다.** 한도는 사업장당 1,200W이고, 전력회사는 수수료를 부과하거나 계통 연계 승인을 요구할 수 없으며, 고객 통지 절차가 적용됩니다. 이전의 일부 보도는 2026년 7월 1일로 적었으나 PromptQuorum이 2026년 12월 24일에 읽은 출처는 이를 뒷받침하지 않습니다. 버지니아 LIS의 법안 기록은 열 수 없었으므로 State Corporation Commission 또는 LIS에서 날짜를 확인하십시오.',
+          '**버지니아는 2026년 4월 22일 HB 395/SB 250에 서명했습니다. pv magazine USA, Bright Saver 등 추적 사이트는 핵심 조항의 시행일을 2027년 1월 1일로 제시하며, 이 해석에 따르면 법은 서명되었지만 아직 시행 전입니다.** 추적 사이트에 따르면 한도는 사업장당 1,200W이고, 전력회사는 수수료를 부과하거나 계통 연계 승인을 요구할 수 없으며, 고객 통지 절차가 적용됩니다. 이전의 일부 보도는 2026년 7월 1일로 적었으나 PromptQuorum이 2026년 12월 24일에 읽은 출처는 이를 뒷받침하지 않습니다. 버지니아 LIS의 법안 기록은 열 수 없었으므로 State Corporation Commission 또는 LIS에서 날짜를 확인하십시오.',
         ],
       },
       california: {
@@ -1608,7 +1608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'unlisted-states',
         title: '텍사스·플로리다·워싱턴에서 발코니 태양광은 합법인가요?',
         content: [
-          '**2026년 11월 27일 PromptQuorum이 읽은 내용 기준으로 텍사스, 플로리다, 워싱턴에는 서명된 발코니 태양광 법이 없어 명시적으로 합법인 곳은 없으며, 주 차원의 금지도 확인하지 못했습니다.** 상태는 "불법"이 아니라 "미확정"입니다. 설치 전에 해당 전력회사, 관리 규약 또는 임대 계약을 확인하십시오.',
+          '**PromptQuorum이 2026년 12월 24일(텍사스, 플로리다)과 2026년 11월 27일(워싱턴)에 읽은 내용 기준으로 텍사스, 플로리다, 워싱턴에는 서명된 발코니 태양광 법이 없어 명시적으로 합법인 곳은 없으며, 주 차원의 금지도 확인하지 못했습니다.** 상태는 "불법"이 아니라 "미확정"입니다. 설치 전에 해당 전력회사, 관리 규약 또는 임대 계약을 확인하십시오.',
           '**텍사스:** 제정된 법이 없고 확인된 주 전체의 금지나 예외도 없습니다. 플러그인 패널이 허용되는지는 해당 주소를 담당하는 소매 전력 공급업체(retail electric provider) 또는 시 전력회사에 달려 있습니다. **플로리다:** 제정된 법이 없으며, F.S. 163.04(4)는 콘도, 협동조합, 아파트의 파티오 난간을 주의 태양광 권리 보호에서 제외하므로 난간에 설치한 패널은 이 법의 보호를 받지 못합니다. **워싱턴:** 2026년 회기에 플러그인 태양광 법안이 발의되었으며, 서명된 법은 확인하지 못했습니다.',
           '자세한 배경: [텍사스](/ko/balcony-solar/how-balcony-solar-became-legal-in-the-us#texas) · [플로리다](/ko/balcony-solar/how-balcony-solar-became-legal-in-the-us#florida)',
         ],
@@ -1641,16 +1641,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '어느 주의 출력 상한이 가장 높나요?', a: '콜로라도주로, 1,920W다 — 확인된 미국 발코니 태양광 주법 중 가장 높은 상한이다.' },
           { q: '발코니 태양광에 관한 연방법이 있나요?', a: '없다. 연방 차원의 합법화 프레임워크는 존재하지 않으며, UL Solutions의 안전 Outline of Investigation인 UL 3700만 있을 뿐이다. 이는 주 차원의 합법화와는 별개이며, 그 자체로 발코니 태양광을 어느 곳에서든 합법으로 만들지는 않는다.' },
           { q: '이 주 건수는 얼마나 자주 바뀌나요?', a: '이 가이드의 다른 부분에서 사용하는 표준 6개월 주기 대신 이 페이지가 60일마다 업데이트될 만큼 자주 바뀐다 — 이 주제에 관한 미국 주 입법은 추적 중인 대부분의 다른 사실보다 빠르게 움직이고 있다.' },
-          { q: '서명일과 시행일은 완전히 확인되었나요?', a: '부분적으로만 확인되었습니다. PromptQuorum은 콜로라도와 메릴랜드의 서명일과 시행일을 주 의회 법안 페이지 또는 제정된 법률 원문과, 코네티컷의 2026년 10월 1일 시행일을 Public Act 26-127과, 6월 4일 서명을 Environment America 및 Bright Saver와 대조했습니다. 버지니아의 시행일은 추적 사이트마다 다르고, 메인의 시행일은 메인주 의회의 2026년 7월 29일 회기 요약에 근거하며(법률 원문에는 별도의 날짜 조항이 없습니다), 버지니아, 캘리포니아, 뉴저지의 시행일은 제정된 원문으로 확인하지 않았습니다(뉴저지의 2027년 3월 1일은 pv magazine의 2026년 9월 2일 보도에 근거합니다). 시간에 민감한 용도로 의존하기 전에 주의 공식 기록으로 정확한 날짜를 확인하십시오.' },
+          { q: '서명일과 시행일은 완전히 확인되었나요?', a: '부분적으로만 확인되었습니다. PromptQuorum은 콜로라도와 메릴랜드의 서명일과 시행일을 주 의회 법안 페이지 또는 제정된 법률 원문과, 코네티컷의 2026년 10월 1일 시행일을 Public Act 26-127과, 6월 4일 서명을 Environment America 및 Bright Saver와 대조했습니다. 버지니아의 시행일은 추적 사이트마다 다르고, 메인주의 시행일은 메인주 의회의 2026년 7월 29일 회기 요약에 근거하며(법률 원문에는 별도의 날짜 조항이 없습니다), 버지니아, 캘리포니아, 뉴저지의 시행일은 제정된 원문으로 확인하지 않았습니다(뉴저지의 2027년 3월 1일은 pv magazine의 2026년 9월 2일 보도에 근거합니다). 시간에 민감한 용도로 의존하기 전에 주의 공식 기록으로 정확한 날짜를 확인하십시오.' },
           { q: '내 주가 법안을 통과시키기 전에 발코니 태양광 하드웨어를 구매할 수 있나요?', a: '일부 하드웨어는 주 입법 상태와 관계없이 전국에서 구매 가능하지만, 저장장치가 포함된 여러 키트는 제조사에 의해 특정 주로만 판매가 명시적으로 제한되어 있다 — 구매 전 법적 상태뿐 아니라 제품 구매 가능 여부도 확인해야 한다.' },
           { q: '주지사가 서명하지 않으면 심의 중인 법안은 어떻게 되나요?', a: '이는 각 주의 구체적인 입법 절차와 기한 규정에 따라 다르다 — 적용 기한 내에 서명되지 않은 법안은 향후 회기에 재상정해야 할 수도 있지만, 정확한 절차는 주마다 다르다.' },
-          { q: '서명한 주들은 같은 출력 한도를 쓰나요?', a: '대부분 그렇습니다. 버지니아, 뉴햄프셔, 버몬트, 뉴저지, 캘리포니아는 발코니 태양광을 교류 출력 1,200W로 제한하며 각 주의 입법으로 독립적으로 정해졌고, 제정된 법률 원문에서도 메릴랜드(Chapter 353)와 코네티컷(Public Act 26-127)은 1,200W입니다(메릴랜드 Chapter에는 391W라는 수치도 있으며, 아래 참조). 콜로라도는 서명된 법률에서 1,920W로 정해 서명한 주 중 가장 높은 한도이며, 메인은 두 단계(420W까지, 그리고 420W를 넘어 1,200W까지는 메인주 면허를 가진 전기 기술자가 설치하는 경우)를 둡니다.' },
+          { q: '서명한 주들은 같은 출력 한도를 쓰나요?', a: '대부분 그렇습니다. 버지니아, 뉴햄프셔, 버몬트, 뉴저지, 캘리포니아는 발코니 태양광을 교류 출력 1,200W로 제한하며 각 주의 입법으로 독립적으로 정해졌고, 제정된 법률 원문에서도 메릴랜드(Chapter 353)와 코네티컷(Public Act 26-127)은 1,200W입니다(메릴랜드 Chapter에는 391W라는 수치도 있으며, 아래 참조). 콜로라도는 서명된 법률에서 1,920W로 정해 서명한 주 중 가장 높은 한도이며, 메인주은 두 단계(420W까지, 그리고 420W를 넘어 1,200W까지는 메인주 면허를 가진 전기 기술자가 설치하는 경우)를 둡니다.' },
           { q: '메릴랜드와 코네티컷의 출력 한도는 얼마나 신뢰할 수 있나요?', a: '두 곳 모두 제정된 법률 원문에서 확인했습니다. 코네티컷의 Public Act 26-127(제9조, 2026년 10월 1일 시행)은 1,200W, 계량기당 1대, 계통연계 계약 면제를 규정합니다. 메릴랜드의 Chapter 353은 휴대용 태양광 시스템을 1,200W, 계량기당 1대, 주거용 한정, UL 또는 동등 인증으로 정의하고, 건물 배선 변경을 요구하는 UL 등재 조항은 391W 이하 시스템에 대해 면제합니다. 같은 Chapter 안에는 391W를 상한으로 쓰는 병렬 조문도 있으며, 이를 조정하지 못했습니다. 검토 중인 장비에 특정 출력 한도가 결정적이라면 한도에 의존하기 전에 Maryland General Assembly 또는 Public Service Commission에 확인하십시오.' },
-          { q: '버몬트주는 와트 상한선 외에 추가로 요구하는 사항이 있습니까?', a: '예. 버몬트주의 S.202/H.598에 따르면(PromptQuorum은 2026년 12월 24일에 최종본을 읽지 못했습니다) 기기는 UL 3700 또는 동등한 인증을 충족해야 하며 순 계량제(net metering)는 제외됩니다. 메인의 Chapter 644(전문을 읽음)도 UL 3700을 세 가지 방법 중 하나로 명시하며, 유타의 제정된 법률 원문은 대신 UL 또는 동등한 시험기관을 명시합니다.' },
+          { q: '버몬트주는 와트 상한선 외에 추가로 요구하는 사항이 있습니까?', a: '예. 버몬트주의 S.202/H.598에 따르면(PromptQuorum은 2026년 12월 24일에 최종본을 읽지 못했습니다) 기기는 UL 3700 또는 동등한 인증을 충족해야 하며 순 계량제(net metering)는 제외됩니다. 메인주의 Chapter 644(전문을 읽음)도 UL 3700을 세 가지 방법 중 하나로 명시하며, 유타의 제정된 법률 원문은 대신 UL 또는 동등한 시험기관을 명시합니다.' },
           { q: '캘리포니아에서 발코니 태양광은 지금 합법인가요?', a: '서명되었지만 아직 시행 전입니다. 뉴섬 주지사는 2026년 9월 30일 SB 868에 서명했고, 시행일은 2027년 1월 1일입니다(추적 사이트 기준 표준 날짜). 그때까지는 전력회사와의 계통 연계 계약 없이 발코니 패널을 연결하는 것이 기존 CPUC 규칙의 적용을 받습니다. 서명된 내용에서 계통 연계 요건 면제는 2030년 1월 1일에 만료됩니다.' },
-          { q: '서명된 법 중 이미 시행 중인 것은 무엇인가요?', a: '유타, 메인, 메릴랜드, 콜로라도(2026년 8월 12일부터), 버몬트, 코네티컷(2026년 10월 1일부터)입니다. 버지니아, 캘리포니아, 뉴햄프셔는 서명되었지만 시행은 2027년 1월 1일이고(버지니아는 대부분의 출처가 제시하는 날짜), 뉴저지는 2027년 3월 1일입니다. 메릴랜드의 정확한 시행일은 출처마다 다르며, 메인의 시행일은 2026년 7월 29일입니다(메인주 의회).' },
-          { q: '텍사스에서 발코니 태양광은 합법인가요?', a: '텍사스에는 발코니 태양광 법이 없고 주 전체 금지도 확인하지 못해 상태가 미확정입니다. 해당 주소를 담당하는 소매 전력 공급업체 또는 시 전력회사에 따라 달라집니다. 플러그인 패널을 집 배선에 연결하기 전에 해당 업체의 계통 연계 규정이나 요금 규정을 확인하거나 직접 문의하십시오.' },
-          { q: '플로리다에서 발코니 태양광은 합법인가요?', a: '플로리다에는 발코니 태양광 법이 없습니다. 또한 태양광 권리법(F.S. 163.04) 제4항은 콘도, 협동조합, 아파트의 파티오 난간을 제외하므로 난간에 설치한 패널은 보호받지 못합니다. 구매 전에 관리 규약과 전력회사 규정을 확인하십시오.' },
+          { q: '서명된 법 중 이미 시행 중인 것은 무엇인가요?', a: '유타, 메인, 메릴랜드, 콜로라도(2026년 8월 12일부터), 버몬트, 코네티컷(2026년 10월 1일부터)입니다. 버지니아, 캘리포니아, 뉴햄프셔는 서명되었지만 시행은 2027년 1월 1일이고(버지니아는 대부분의 출처가 제시하는 날짜), 뉴저지는 2027년 3월 1일입니다. 메릴랜드의 정확한 시행일은 출처마다 다르며, 메인주의 시행일은 2026년 7월 29일입니다(메인주 의회).' },
+          { q: '텍사스에서 발코니 태양광은 합법인가요?', a: 'PromptQuorum이 읽은 자료에서는 텍사스에 발코니 태양광 법이 없고 주 전체 금지도 확인하지 못해 상태가 미확정입니다. 해당 주소를 담당하는 소매 전력 공급업체 또는 시 전력회사에 따라 달라집니다. 플러그인 패널을 집 배선에 연결하기 전에 해당 업체의 계통 연계 규정이나 요금 규정을 확인하거나 직접 문의하십시오.' },
+          { q: '플로리다에서 발코니 태양광은 합법인가요?', a: 'PromptQuorum이 읽은 자료에서는 플로리다에 발코니 태양광 법이 없습니다. 또한 태양광 권리법(F.S. 163.04) 제4항은 콘도, 협동조합, 아파트의 파티오 난간을 제외하므로 난간에 설치한 패널은 보호받지 못합니다. 구매 전에 관리 규약과 전력회사 규정을 확인하십시오.' },
           { q: '워싱턴주에서 발코니 태양광은 합법인가요?', a: '워싱턴주에서 서명된 발코니 태양광 법은 확인하지 못했습니다. 2026년 회기에 플러그인 태양광 법안이 발의되었으며, 현재 상태는 주 의회 기록에서 확인하고 설치 전에 전력회사에 문의하십시오.' },
           { q: '유타 외의 주에서도 발코니 태양광이 합법화될까요?', a: '이미 그렇게 되었습니다. 유타 외에 9개 주가 법에 서명했으며(목록은 위의 첫 답변 참조), 뉴욕의 법안은 2026년 12월 19일 주지사가 거부권을 행사했습니다. 한 추적 사이트는 법안이 2027년 회기로 미뤄진 주를 약 20곳 꼽지만, 미뤄진 법안은 법이 아닙니다.' },
         ],
