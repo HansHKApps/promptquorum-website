@@ -1602,6 +1602,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/balcony-solar/hoymiles-microinverter-balcony-solar,1937,2779,2545,1703,131.4,87.9,2,9aebfb8f2,eacf01a9e
 2026-12-23,batch6,/balcony-solar/balcony-solar-sizing-yield-payback,1762,3248,2247,761,127.5,43.2,1,d9163fdc4,37910d508
 2026-12-23,batch6,/balcony-solar/balcony-vs-rooftop-solar,1651,3629,3117,1139,188.8,69.0,0,c2a5c9037,3cd59f30a
+2026-12-24,batch6,/balcony-solar/green-solar-pluginenergy-balcony-solar,536,2446,2279,369,425.2,68.8,0,e9e8cf53d,be4ecaf7e
 2026-12-23,batch6,/balcony-solar/balkonstrom-balcony-solar,482,2147,2042,377,423.7,78.2,0,e5bb684f0,e9b7da733
 2026-12-23,batch6,/balcony-solar/deye-microinverter-balcony-solar,2207,3146,2844,1905,128.9,86.3,0,e5bb684f0,ece4fe545
 2026-12-23,batch6,/balcony-solar/goodwe-balcony-solar,1821,2120,1686,1387,92.6,76.2,0,e9e8cf53d,3c7e4917f
