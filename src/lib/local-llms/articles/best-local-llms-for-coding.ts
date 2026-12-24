@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       metaDescription: 'Qwen3.8 27B is the best local coding LLM for a 24 GB GPU (18 GB, 61.7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 and Qwen3 8B by VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-en.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**The best local LLM for coding in 2026 is Qwen3.8 27B (Alibaba, Apache 2.0, dense 27B): Qwen reports 61.7 on SWE-bench Pro, and it runs in 18 GB with a 256K context window via `ollama run qwen3.8`. Devstral Small 2 (24B, 15 GB) is the best agentic-coding model for 16 GB machines, Laguna XS 2.1 (Poolside, 20 GB) targets long-horizon agentic sessions, Codestral 22B remains the FIM pick for IDE autocomplete, and Qwen3 8B is the pick for 8 GB RAM.** Kimi K2.6 and Kimi K2.7 Code are the largest open coders, but at 1T parameters they are cloud-only on Ollama and need roughly 300 GB or more of memory to run locally. SWE-bench Pro and SWE-bench Verified are the primary benchmarks; scores are vendor-reported on different harnesses, so read them as directional.',
       quickAnswerTop: {
         en: {
@@ -103,6 +103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       primaryTerm: 'local LLM for coding',
       toc: [
         { label: 'Key Takeaways', anchor: '#key-takeaways' },
+        { label: 'Coding LLM by VRAM', anchor: '#vram-quick-table' },
         { label: 'Best Coding LLMs for 8 GB VRAM', anchor: '#coding-llm-8gb-vram' },
         { label: 'Best Coding LLMs for 16 GB VRAM', anchor: '#coding-llm-16gb-vram' },
         { label: 'Best Coding LLMs for 6 GB VRAM', anchor: '#coding-llm-6gb-vram' },
@@ -141,6 +142,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Kimi K2.6 and K2.7 Code are not a consumer-hardware pick**: both are 1T-parameter models that Ollama lists only as cloud tags; local runs need roughly 300 GB or more of memory.',
             '**SWE-bench Pro and Verified replace HumanEval as the primary benchmarks** — they test real GitHub issue resolution, not single-function Python generation. Vendor-reported scores use different harnesses and are directional, not head-to-head.',
             'For AI coding assistant workflows (VS Code, Cursor), see [Local LLMs for Coding Workflows](/local-llms/local-llms-for-coding-workflows).',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: 'Which Local Coding LLM Fits 8, 16 and 24 GB of VRAM?',
+          columns: ['VRAM', 'Model', 'Model size', 'Best for'],
+          rows: [
+            { 'VRAM': '8 GB', 'Model': 'Qwen3 8B', 'Model size': '5 GB', 'Best for': 'FIM autocomplete in VS Code' },
+            { 'VRAM': '16 GB', 'Model': 'Devstral Small 2', 'Model size': '15 GB', 'Best for': 'Agentic coding, multi-file edits' },
+            { 'VRAM': '24 GB', 'Model': 'Qwen3.8 27B', 'Model size': '18 GB', 'Best for': 'Best overall coding model' },
           ],
         },
         quickFacts: {
@@ -539,7 +550,7 @@ schema: {
         'headline': 'Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna',
         'description': 'Qwen3.8 27B (18 GB, 61.7 SWE-bench Pro as reported by Qwen) is the best local coding LLM for a 24 GB GPU. Compare Devstral Small 2, Laguna XS 2.1, Codestral 22B and Qwen3 8B by VRAM.',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-24',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -725,7 +736,7 @@ schema: {
       metaDescription: '¿Qué IA local usar para programar? Qwen3.8 27B en una GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compara Devstral Small 2, Laguna XS 2.1 y Qwen3 8B.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-es.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**El mejor LLM local para programar en 2026 es Qwen3.8 27B (Alibaba, Apache 2.0, modelo denso de 27B): Qwen informa 61,7 en SWE-bench Pro y funciona con 18 GB y una ventana de contexto de 256K mediante `ollama run qwen3.8`. Devstral Small 2 (24B, 15 GB) es el mejor modelo de programación agéntica para equipos de 16 GB, Laguna XS 2.1 (Poolside, 20 GB) apunta a sesiones agénticas largas, Codestral 22B sigue siendo la opción FIM para autocompletado en el IDE y Qwen3 8B es la opción para 8 GB de RAM.** Kimi K2.6 y Kimi K2.7 Code son los mayores modelos de código abiertos, pero con 1T de parámetros solo están en la nube en Ollama y requieren unos 300 GB de memoria o más en local. SWE-bench Pro y SWE-bench Verified son los benchmarks principales; las puntuaciones las informan los fabricantes con arneses distintos, así que son orientativas.',
       quickAnswerTop: {
         es: {
@@ -749,6 +760,7 @@ schema: {
       primaryTerm: 'LLM local para programación',
       toc: [
         { label: 'Puntos clave', anchor: '#key-takeaways' },
+        { label: 'LLM de código según la VRAM', anchor: '#vram-quick-table' },
         { label: 'Mejores LLMs de programación para 8 GB VRAM', anchor: '#coding-llm-8gb-vram' },
         { label: 'Mejores LLMs de programación para 16 GB VRAM', anchor: '#coding-llm-16gb-vram' },
         { label: 'Mejores LLMs de programación para 6 GB VRAM', anchor: '#coding-llm-6gb-vram' },
@@ -787,6 +799,16 @@ schema: {
             '**Kimi K2.6 y K2.7 Code no son una opción para hardware doméstico**: ambos tienen 1T de parámetros y Ollama los lista solo como etiquetas en la nube; en local requieren unos 300 GB de memoria o más.',
             '**SWE-bench Pro y Verified sustituyen a HumanEval como benchmarks principales** — prueban la resolución de incidencias reales de GitHub, no la generación de funciones Python aisladas. Las puntuaciones de los fabricantes usan arneses distintos y son orientativas, no una comparación directa.',
             'Para flujos de trabajo con asistentes de código con IA (VS Code, Cursor), consulta [LLMs locales para flujos de programación](/es/local-llms/local-llms-for-coding-workflows).',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: '¿Qué LLM local de programación encaja con 8, 16 y 24 GB de VRAM?',
+          columns: ['VRAM', 'Modelo', 'Tamaño del modelo', 'Ideal para'],
+          rows: [
+            { 'VRAM': '8 GB', 'Modelo': 'Qwen3 8B', 'Tamaño del modelo': '5 GB', 'Ideal para': 'Autocompletado FIM en VS Code' },
+            { 'VRAM': '16 GB', 'Modelo': 'Devstral Small 2', 'Tamaño del modelo': '15 GB', 'Ideal para': 'Programación agéntica, ediciones en varios archivos' },
+            { 'VRAM': '24 GB', 'Modelo': 'Qwen3.8 27B', 'Tamaño del modelo': '18 GB', 'Ideal para': 'Mejor modelo de programación en general' },
           ],
         },
         quickFacts: {
@@ -1184,7 +1206,7 @@ schema: {
         'headline': 'Mejores LLMs locales para programar 2026: Qwen3.8 27B, Devstral, Laguna',
         'description': 'Qwen3.8 27B (18 GB, 61,7 SWE-bench Pro según Qwen) es el mejor LLM local para programar en una GPU de 24 GB. Comparación con Devstral Small 2, Laguna XS 2.1, Codestral 22B y Qwen3 8B por VRAM.',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-24',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -1368,7 +1390,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B هو أفضل LLM محلي للبرمجة على GPU بسعة 24 GB (18 GB، و61.7 في SWE-bench Pro). قارن Devstral Small 2 وLaguna XS 2.1 وQwen3 8B حسب VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-ar.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**أفضل LLM محلي للبرمجة في 2026 هو Qwen3.8 27B (من Alibaba، بترخيص Apache 2.0، نموذج كثيف بحجم 27B): تعلن Qwen نتيجة 61.7 في SWE-bench Pro، ويعمل بذاكرة 18 GB ونافذة سياق 256K عبر `ollama run qwen3.8`. ويُعدّ Devstral Small 2 (بحجم 24B و15 GB) أفضل نموذج للبرمجة الوكيلية على أجهزة 16 GB، ويستهدف Laguna XS 2.1 (من Poolside، 20 GB) الجلسات الوكيلية الطويلة، ويبقى Codestral 22B خيار FIM للإكمال التلقائي في IDE، ويناسب Qwen3 8B ذاكرة 8 GB من RAM.** أما Kimi K2.6 وKimi K2.7 Code فهما أكبر نماذج البرمجة المفتوحة، لكنهما بحجم 1T معامل سحابيان فقط في Ollama ويحتاجان نحو 300 GB من الذاكرة أو أكثر للتشغيل المحلي. المعياران الرئيسيان هما SWE-bench Pro وSWE-bench Verified؛ والنتائج معلنة من الشركات المطوّرة بأطر اختبار مختلفة، لذا تُقرأ كمؤشرات تقريبية لا كمقارنة مباشرة.',
       quickAnswerTop: {
         ar: {
@@ -1392,6 +1414,7 @@ schema: {
       primaryTerm: 'LLM محلي للبرمجة',
       toc: [
         { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
+        { label: 'نموذج البرمجة حسب VRAM', anchor: '#vram-quick-table' },
         { label: 'أفضل نماذج LLM للبرمجة لـ 8 GB VRAM', anchor: '#coding-llm-8gb-vram' },
         { label: 'أفضل نماذج LLM للبرمجة لـ 16 GB VRAM', anchor: '#coding-llm-16gb-vram' },
         { label: 'أفضل نماذج LLM للبرمجة لـ 6 GB VRAM', anchor: '#coding-llm-6gb-vram' },
@@ -1430,6 +1453,16 @@ schema: {
             '**Kimi K2.6 وK2.7 Code ليسا خياراً للأجهزة الاستهلاكية**: كلاهما بحجم 1T معامل وتُدرجهما Ollama كوسوم سحابية فقط؛ ويتطلب التشغيل المحلي نحو 300 GB من الذاكرة أو أكثر.',
             '**يحل SWE-bench Pro وVerified محل HumanEval كمعيارين رئيسيين** — فهما يختبران حل مشكلات GitHub الحقيقية لا توليد دوال Python منفردة. النتائج المعلنة من الشركات تستخدم أطر اختبار مختلفة وهي مؤشرات تقريبية لا مقارنة مباشرة.',
             'لسير عمل مساعدي البرمجة بالذكاء الاصطناعي (VS Code وCursor)، راجع [نماذج LLM المحلية لسير عمل البرمجة](/ar/local-llms/local-llms-for-coding-workflows).',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: 'أي نموذج LLM محلي للبرمجة يناسب 8 و16 و24 GB من VRAM؟',
+          columns: ['VRAM', 'النموذج', 'حجم النموذج', 'الأفضل لـ'],
+          rows: [
+            { 'VRAM': '8 GB', 'النموذج': 'Qwen3 8B', 'حجم النموذج': '5 GB', 'الأفضل لـ': 'إكمال FIM في VS Code' },
+            { 'VRAM': '16 GB', 'النموذج': 'Devstral Small 2', 'حجم النموذج': '15 GB', 'الأفضل لـ': 'البرمجة الوكيلية وتعديل ملفات متعددة' },
+            { 'VRAM': '24 GB', 'النموذج': 'Qwen3.8 27B', 'حجم النموذج': '18 GB', 'الأفضل لـ': 'أفضل نموذج برمجة بشكل عام' },
           ],
         },
         quickFacts: {
@@ -1827,7 +1860,7 @@ schema: {
         'headline': 'أفضل نماذج LLM المحلية للبرمجة 2026: Qwen3.8 27B وDevstral وLaguna',
         'description': 'Qwen3.8 27B (حجم 18 GB، و61.7 في SWE-bench Pro بحسب Qwen) هو أفضل LLM محلي للبرمجة على GPU بسعة 24 GB. مقارنة مع Devstral Small 2 وLaguna XS 2.1 وCodestral 22B وQwen3 8B حسب VRAM.',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-24',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -2011,7 +2044,7 @@ schema: {
       metaDescription: 'O Qwen3.8 27B é o melhor LLM local para programar em uma GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 e Qwen3 8B por VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-pt.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**O melhor LLM local para programar em 2026 é o Qwen3.8 27B (Alibaba, Apache 2.0, modelo denso de 27B): a Qwen informa 61,7 no SWE-bench Pro, e ele roda com 18 GB e janela de contexto de 256K via `ollama run qwen3.8`. O Devstral Small 2 (24B, 15 GB) é o melhor modelo de programação agêntica para máquinas de 16 GB, o Laguna XS 2.1 (Poolside, 20 GB) mira sessões agênticas longas, o Codestral 22B continua sendo a opção FIM para autocompletar no IDE e o Qwen3 8B é a escolha para 8 GB de RAM.** Kimi K2.6 e Kimi K2.7 Code são os maiores modelos de código abertos, mas com 1T de parâmetros estão disponíveis apenas na nuvem no Ollama e exigem cerca de 300 GB de memória ou mais para rodar localmente. SWE-bench Pro e SWE-bench Verified são os benchmarks principais; as pontuações são informadas pelos fabricantes com protocolos diferentes e servem como referência, não como comparação direta.',
       quickAnswerTop: {
         pt: {
@@ -2031,6 +2064,7 @@ schema: {
       },
       toc: [
         { label: 'Pontos-chave', anchor: '#key-takeaways' },
+        { label: 'LLM de código por VRAM', anchor: '#vram-quick-table' },
         { label: 'De onde vêm os números', anchor: '#how-we-tested' },
         { label: 'Fatos rápidos', anchor: '#quick-facts' },
         { label: 'Escolhas rápidas', anchor: '#best-models-quick-picks' },
@@ -2070,6 +2104,16 @@ schema: {
             '**Kimi K2.6 e K2.7 Code não são uma escolha para hardware doméstico**: ambos têm 1T de parâmetros e o Ollama os lista apenas como tags na nuvem; rodar localmente exige cerca de 300 GB de memória ou mais.',
             '**SWE-bench Pro e Verified substituem o HumanEval como benchmarks principais** — testam a resolução de issues reais do GitHub, não a geração de funções Python isoladas. As pontuações dos fabricantes usam protocolos diferentes e são referências, não comparações diretas.',
             'Para fluxos de trabalho com assistentes de código com IA (VS Code, Cursor), veja [LLMs locais para fluxos de programação](/pt/local-llms/local-llms-for-coding-workflows).',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: 'Qual LLM local de código serve para 8, 16 e 24 GB de VRAM?',
+          columns: ['VRAM', 'Modelo', 'Tamanho do modelo', 'Ideal para'],
+          rows: [
+            { 'VRAM': '8 GB', 'Modelo': 'Qwen3 8B', 'Tamanho do modelo': '5 GB', 'Ideal para': 'Autocompletar FIM no VS Code' },
+            { 'VRAM': '16 GB', 'Modelo': 'Devstral Small 2', 'Tamanho do modelo': '15 GB', 'Ideal para': 'Programação agêntica, edições em vários arquivos' },
+            { 'VRAM': '24 GB', 'Modelo': 'Qwen3.8 27B', 'Tamanho do modelo': '18 GB', 'Ideal para': 'Melhor modelo de código geral' },
           ],
         },
         howWeRanked: {
@@ -2488,7 +2532,7 @@ schema: {
       metaDescription: 'Welches lokale LLM für Coding? Qwen3.8 27B für 24-GB-GPUs (18 GB, 61,7 SWE-bench Pro). Lokale KI-Modelle zum Programmieren nach VRAM im Vergleich.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-de.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**Das beste lokale LLM für Programmierung 2026 ist Qwen3.8 27B (Alibaba, Apache 2.0, dichtes 27B-Modell): Qwen gibt 61,7 auf SWE-bench Pro an, es läuft mit 18 GB und 256K Kontextfenster über `ollama run qwen3.8`. Devstral Small 2 (24B, 15 GB) ist das beste agentische Coding-Modell für 16-GB-Rechner, Laguna XS 2.1 (Poolside, 20 GB) zielt auf lange agentische Sitzungen, Codestral 22B bleibt die FIM-Wahl für IDE-Autovervollständigung, und Qwen3 8B ist die Wahl für 8 GB RAM.** Kimi K2.6 und Kimi K2.7 Code sind die größten offenen Coding-Modelle, bei Ollama aber mit 1T Parametern nur als Cloud-Tag verfügbar und lokal erst ab etwa 300 GB Speicher nutzbar. SWE-bench Pro und SWE-bench Verified sind die Hauptbenchmarks; die Werte stammen von den Herstellern und nutzen unterschiedliche Testumgebungen, sie sind daher nur als Richtwerte zu lesen.',
       audience: 'Anfänger, die ihr erstes lokales LLM auf Consumer-Hardware ausführen',
       readTime: '9 Min. Lesezeit',
@@ -2496,6 +2540,7 @@ schema: {
       primaryTerm: 'lokales LLM für Programmierung',
       toc: [
         { label: 'Hauptergebnisse', anchor: '#key-takeaways' },
+        { label: 'Programmier-LLM nach VRAM', anchor: '#vram-quick-table' },
         { label: 'Beste Programmier-LLMs für 8 GB VRAM', anchor: '#coding-llm-8gb-vram' },
         { label: 'Beste Programmier-LLMs für 16 GB VRAM', anchor: '#coding-llm-16gb-vram' },
         { label: 'Beste Programmier-LLMs für 6 GB VRAM', anchor: '#coding-llm-6gb-vram' },
@@ -2531,6 +2576,16 @@ schema: {
             '**Kimi K2.6 und K2.7 Code sind keine Wahl für Consumer-Hardware**: beide haben 1T Parameter und werden von Ollama nur als Cloud-Tags geführt; lokal brauchen sie etwa 300 GB Speicher oder mehr.',
             '**SWE-bench Pro und Verified ersetzen HumanEval als Hauptbenchmarks** — sie testen die Lösung echter GitHub-Issues, nicht die Generierung einzelner Python-Funktionen. Herstellerangaben nutzen unterschiedliche Testumgebungen und sind Richtwerte, kein direkter Vergleich.',
             'Für KI-Coding-Assistenten-Workflows (VS Code, Cursor) siehe [Lokale LLMs für Programmier-Workflows](/de/local-llms/local-llms-for-coding-workflows).',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: 'Welches lokale Programmier-LLM passt zu 8, 16 und 24 GB VRAM?',
+          columns: ['VRAM', 'Modell', 'Modellgröße', 'Am besten für'],
+          rows: [
+            { 'VRAM': '8 GB', 'Modell': 'Qwen3 8B', 'Modellgröße': '5 GB', 'Am besten für': 'FIM-Autovervollständigung in VS Code' },
+            { 'VRAM': '16 GB', 'Modell': 'Devstral Small 2', 'Modellgröße': '15 GB', 'Am besten für': 'Agentisches Coding, Mehrdatei-Änderungen' },
+            { 'VRAM': '24 GB', 'Modell': 'Qwen3.8 27B', 'Modellgröße': '18 GB', 'Am besten für': 'Bestes Programmiermodell insgesamt' },
           ],
         },
         quickFacts: {
@@ -2927,7 +2982,7 @@ schema: {
         'headline': 'Beste lokale LLMs für Programmierung 2026: Qwen3.8 27B, Devstral, Laguna',
         'description': 'Qwen3.8 27B (18 GB, 61,7 SWE-bench Pro laut Qwen) ist das beste lokale Coding-LLM für eine 24-GB-GPU. Vergleich mit Devstral Small 2, Laguna XS 2.1, Codestral 22B und Qwen3 8B nach VRAM.',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-24',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -3111,7 +3166,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B est le meilleur LLM local pour coder sur un GPU de 24 Go (18 Go, 61,7 SWE-bench Pro). Comparez Devstral Small 2, Laguna XS 2.1 et Qwen3 8B par VRAM.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-fr.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**Le meilleur LLM local pour coder en 2026 est Qwen3.8 27B (Alibaba, Apache 2.0, modèle dense de 27B) : Qwen annonce 61,7 sur SWE-bench Pro, et il tourne avec 18 Go et une fenêtre de contexte de 256K via `ollama run qwen3.8`. Devstral Small 2 (24B, 15 Go) est le meilleur modèle de codage agentique pour les machines de 16 Go, Laguna XS 2.1 (Poolside, 20 Go) vise les longues sessions agentiques, Codestral 22B reste le choix FIM pour l\'autocomplétion en IDE, et Qwen3 8B convient aux machines de 8 Go de RAM.** Kimi K2.6 et Kimi K2.7 Code sont les plus grands modèles de code ouverts, mais avec 1T de paramètres ils ne sont disponibles qu\'en cloud sur Ollama et demandent environ 300 Go de mémoire ou plus en local. SWE-bench Pro et SWE-bench Verified sont les benchmarks principaux ; les scores sont annoncés par les éditeurs avec des protocoles différents et sont à lire comme des ordres de grandeur.',
       audience: 'Débutants exécutant leur premier LLM local sur du matériel grand public',
       readTime: '9 min de lecture',
@@ -3119,6 +3174,7 @@ schema: {
       primaryTerm: 'LLM local pour la programmation',
       toc: [
         { label: 'Points clés', anchor: '#key-takeaways' },
+        { label: 'LLM de code selon la VRAM', anchor: '#vram-quick-table' },
         { label: 'Meilleurs LLMs de programmation pour 8 GB VRAM', anchor: '#coding-llm-8gb-vram' },
         { label: 'Meilleurs LLMs de programmation pour 16 GB VRAM', anchor: '#coding-llm-16gb-vram' },
         { label: 'Meilleurs LLMs de programmation pour 6 GB VRAM', anchor: '#coding-llm-6gb-vram' },
@@ -3154,6 +3210,16 @@ schema: {
             '**Kimi K2.6 et K2.7 Code ne conviennent pas au matériel grand public** : ce sont deux modèles de 1T de paramètres qu\'Ollama ne liste qu\'en tags cloud ; l\'exécution locale demande environ 300 Go de mémoire ou plus.',
             '**SWE-bench Pro et Verified remplacent HumanEval comme benchmarks principaux** — ils testent la résolution de vrais tickets GitHub, pas la génération de fonctions Python isolées. Les scores annoncés par les éditeurs utilisent des protocoles différents : ce sont des indications, pas une comparaison directe.',
             'Pour les workflows d\'assistant de code IA (VS Code, Cursor), voir [LLM locaux pour les workflows de programmation](/fr/local-llms/local-llms-for-coding-workflows).',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: 'Quel LLM de programmation local pour 8, 16 et 24 GB de VRAM ?',
+          columns: ['VRAM', 'Modèle', 'Taille du modèle', 'Idéal pour'],
+          rows: [
+            { 'VRAM': '8 GB', 'Modèle': 'Qwen3 8B', 'Taille du modèle': '5 GB', 'Idéal pour': 'Complétion FIM dans VS Code' },
+            { 'VRAM': '16 GB', 'Modèle': 'Devstral Small 2', 'Taille du modèle': '15 GB', 'Idéal pour': 'Codage agentique, modifications multi-fichiers' },
+            { 'VRAM': '24 GB', 'Modèle': 'Qwen3.8 27B', 'Taille du modèle': '18 GB', 'Idéal pour': 'Meilleur modèle de code global' },
           ],
         },
         quickFacts: {
@@ -3546,7 +3612,7 @@ schema: {
         'headline': 'Meilleurs LLM locaux pour coder en 2026 : Qwen3.8 27B, Devstral, Laguna',
         'description': 'Qwen3.8 27B (18 Go, 61,7 SWE-bench Pro selon Qwen) est le meilleur LLM local pour coder sur un GPU de 24 Go. Comparaison avec Devstral Small 2, Laguna XS 2.1, Codestral 22B et Qwen3 8B par VRAM.',
         'datePublished': '2026-04-04',
-        'dateModified': '2026-12-12',
+        'dateModified': '2026-12-24',
         'author': { '@type': 'Person', 'name': 'Hans Kuepper', 'sameAs': 'https://www.linkedin.com/in/hanskuepper/' },
         'publisher': { '@type': 'Organization', 'name': 'PromptQuorum', 'url': 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -3730,7 +3796,7 @@ schema: {
       metaDescription: 'Qwen3.8 27Bは24GB GPU向けの最高のローカルコーディングLLM（18GB、SWE-bench Pro 61.7）。Devstral Small 2、Laguna XS 2.1、Qwen3 8BをVRAM別に比較。',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-ja.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**2026年コーディング向け最高のローカルLLMはQwen3.8 27B（Alibaba、Apache 2.0、27B密集モデル）です。Qwenの公表値でSWE-bench Pro 61.7、`ollama run qwen3.8`で18GB・256Kコンテキストで動作します。Devstral Small 2（24B、15GB）は16GBマシン向けの最高のエージェントコーディングモデル、Laguna XS 2.1（Poolside、20GB）は長時間のエージェントセッション向け、Codestral 22BはIDEオートコンプリート向けFIMの定番、Qwen3 8Bは8GB RAM向けです。** Kimi K2.6とKimi K2.7 Codeは最大級のオープンなコーディングモデルですが、1TパラメータでOllamaではクラウド専用、ローカル実行には約300GB以上のメモリが必要です。主要ベンチマークはSWE-bench ProとSWE-bench Verifiedです。スコアは各社の公表値で評価環境が異なるため、目安として読んでください。',
       audience: 'コンシューマハードウェア上で初めてのローカルLLMを実行している初心者',
       readTime: '9分で読める',
@@ -3738,6 +3804,7 @@ schema: {
       primaryTerm: 'コーディング用ローカルLLM',
       toc: [
         { label: '重要ポイント', anchor: '#key-takeaways' },
+        { label: 'VRAM別のコーディングLLM', anchor: '#vram-quick-table' },
         { label: 'クイックファクト', anchor: '#quick-facts' },
         { label: '8 GB VRAMに最適なコーディングLLM', anchor: '#coding-llm-8gb-vram' },
         { label: '16 GB VRAMに最適なコーディングLLM', anchor: '#coding-llm-16gb-vram' },
@@ -3775,6 +3842,16 @@ schema: {
             '**Kimi K2.6とK2.7 Codeは一般向けハードウェアには不向き**：どちらも1TパラメータでOllamaではクラウドタグのみ。ローカル実行には約300GB以上のメモリが必要です。',
             '**SWE-bench ProとVerifiedがHumanEvalに代わる主要ベンチマーク** — 単一関数のPython生成ではなく、実際のGitHub issue解決を測定します。各社の公表値は評価環境が異なるため、直接比較ではなく目安です。',
             'AIコーディングアシスタントのワークフロー（VS Code、Cursor）は[コーディングワークフロー向けローカルLLM](/ja/local-llms/local-llms-for-coding-workflows)を参照してください。',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: '8・16・24 GB VRAMに合うローカルのコーディングLLMはどれ？',
+          columns: ['VRAM', 'モデル', 'モデルサイズ', '向いている用途'],
+          rows: [
+            { 'VRAM': '8 GB', 'モデル': 'Qwen3 8B', 'モデルサイズ': '5 GB', '向いている用途': 'VS CodeでのFIM補完' },
+            { 'VRAM': '16 GB', 'モデル': 'Devstral Small 2', 'モデルサイズ': '15 GB', '向いている用途': 'エージェントコーディング、マルチファイル編集' },
+            { 'VRAM': '24 GB', 'モデル': 'Qwen3.8 27B', 'モデルサイズ': '18 GB', '向いている用途': '総合的に最適なコーディングモデル' },
           ],
         },
         starcoder2_15b: {
@@ -4361,7 +4438,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B是24GB显卡上最佳的本地编程LLM（18GB，SWE-bench Pro 61.7）。按显存对比Devstral Small 2、Laguna XS 2.1与Qwen3 8B。',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-zh.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**2026年最佳本地编程LLM是Qwen3.8 27B（Alibaba，Apache 2.0，27B密集模型）：Qwen公布SWE-bench Pro为61.7，通过`ollama run qwen3.8`以18GB内存和256K上下文窗口运行。Devstral Small 2（24B，15GB）是16GB设备上最佳的代理编码模型，Laguna XS 2.1（Poolside，20GB）面向长时间代理会话，Codestral 22B仍是IDE自动补全的FIM首选，Qwen3 8B适合8GB内存。** Kimi K2.6和Kimi K2.7 Code是最大的开源编程模型，但拥有1T参数，在Ollama上仅提供云端版本，本地运行需要约300GB或更多内存。主要基准是SWE-bench Pro和SWE-bench Verified；分数均由厂商公布且评测框架不同，仅供参考，不能直接比较。',
       audience: '在消费级硬件上运行首个本地LLM的初学者',
       readTime: '阅读约9分钟',
@@ -4369,6 +4446,7 @@ schema: {
       primaryTerm: '本地编码LLM',
       toc: [
         { label: '核心要点', anchor: '#key-takeaways' },
+        { label: '按显存选编程LLM', anchor: '#vram-quick-table' },
         { label: '速览', anchor: '#quick-facts' },
         { label: '8 GB显存最佳编程LLM', anchor: '#coding-llm-8gb-vram' },
         { label: '16 GB显存最佳编程LLM', anchor: '#coding-llm-16gb-vram' },
@@ -4406,6 +4484,16 @@ schema: {
             '**Kimi K2.6和K2.7 Code不适合消费级硬件**：两者都是1T参数模型，Ollama仅提供云端标签；本地运行需要约300GB或更多内存。',
             '**SWE-bench Pro和Verified取代HumanEval成为主要基准** — 它们测试真实GitHub问题的解决，而不是单函数Python生成。厂商公布的分数评测框架各不相同，仅供参考，并非直接对比。',
             '关于AI编程助手工作流（VS Code、Cursor），请参阅[用于编程工作流的本地LLM](/zh/local-llms/local-llms-for-coding-workflows)。',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: '8、16、24 GB显存分别适合哪款本地编程LLM？',
+          columns: ['显存', '模型', '模型大小', '适用场景'],
+          rows: [
+            { '显存': '8 GB', '模型': 'Qwen3 8B', '模型大小': '5 GB', '适用场景': 'VS Code中的FIM补全' },
+            { '显存': '16 GB', '模型': 'Devstral Small 2', '模型大小': '15 GB', '适用场景': '代理编码、多文件编辑' },
+            { '显存': '24 GB', '模型': 'Qwen3.8 27B', '模型大小': '18 GB', '适用场景': '综合最佳编程模型' },
           ],
         },
         starcoder2_15b: {
@@ -4996,7 +5084,7 @@ schema: {
       metaDescription: 'Qwen3.8 27B는 24GB GPU용 최고의 로컬 코딩 LLM입니다(18GB, SWE-bench Pro 61.7). Devstral Small 2, Laguna XS 2.1, Qwen3 8B를 VRAM별로 비교하세요.',
       heroImage: '/images/best-local-llms-for-coding-benchmark-comparison-hero-ko.webp',
       publishDate: '2026-04-04',
-      dateModified: '2026-12-12',
+      dateModified: '2026-12-24',
       leadAnswerBlock: '**2026년 코딩용 최고의 로컬 LLM은 Qwen3.8 27B(Alibaba, Apache 2.0, 27B 밀집 모델)입니다. Qwen은 SWE-bench Pro 61.7을 발표했으며, `ollama run qwen3.8`로 18GB 메모리와 256K 컨텍스트 창에서 실행됩니다. Devstral Small 2(24B, 15GB)는 16GB 기기에서 가장 좋은 에이전트 코딩 모델이고, Laguna XS 2.1(Poolside, 20GB)은 장시간 에이전트 세션을 겨냥하며, Codestral 22B는 IDE 자동 완성용 FIM의 표준으로 남아 있고, Qwen3 8B는 8GB RAM에 적합합니다.** Kimi K2.6과 Kimi K2.7 Code는 가장 큰 오픈 코딩 모델이지만 1T 파라미터이므로 Ollama에서는 클라우드 전용이며 로컬 실행에는 약 300GB 이상의 메모리가 필요합니다. 주요 벤치마크는 SWE-bench Pro와 SWE-bench Verified이며, 점수는 각 개발사가 서로 다른 평가 환경에서 발표한 값이므로 직접 비교가 아닌 참고용으로 읽어야 합니다.',
       quickAnswerTop: {
         ko: {
@@ -5020,6 +5108,7 @@ schema: {
       primaryTerm: '코딩용 로컬 LLM',
       toc: [
         { label: '핵심 요약', anchor: '#key-takeaways' },
+        { label: 'VRAM별 코딩 LLM', anchor: '#vram-quick-table' },
         { label: '8 GB VRAM 최고 코딩 LLM', anchor: '#coding-llm-8gb-vram' },
         { label: '16 GB VRAM 최고 코딩 LLM', anchor: '#coding-llm-16gb-vram' },
         { label: '6 GB VRAM 최고 코딩 LLM', anchor: '#coding-llm-6gb-vram' },
@@ -5058,6 +5147,16 @@ schema: {
             '**Kimi K2.6과 K2.7 Code는 일반 소비자 하드웨어용이 아님**: 둘 다 1T 파라미터이며 Ollama에서는 클라우드 태그로만 제공됩니다. 로컬 실행에는 약 300GB 이상의 메모리가 필요합니다.',
             '**SWE-bench Pro와 Verified가 HumanEval을 대체하는 주요 벤치마크** — 단일 함수 Python 생성이 아니라 실제 GitHub 이슈 해결을 측정합니다. 개발사 발표 점수는 평가 환경이 달라 직접 비교가 아닌 참고용입니다.',
             'AI 코딩 어시스턴트 워크플로(VS Code, Cursor)는 [코딩 워크플로용 로컬 LLM](/ko/local-llms/local-llms-for-coding-workflows)을 참고하세요.',
+          ],
+        },
+        vramQuickTable: {
+          id: 'vram-quick-table',
+          title: '8, 16, 24 GB VRAM에는 어떤 로컬 코딩 LLM이 적합합니까?',
+          columns: ['VRAM', '모델', '모델 크기', '적합한 용도'],
+          rows: [
+            { 'VRAM': '8 GB', '모델': 'Qwen3 8B', '모델 크기': '5 GB', '적합한 용도': 'VS Code의 FIM 자동 완성' },
+            { 'VRAM': '16 GB', '모델': 'Devstral Small 2', '모델 크기': '15 GB', '적합한 용도': '에이전트 코딩, 다중 파일 편집' },
+            { 'VRAM': '24 GB', '모델': 'Qwen3.8 27B', '모델 크기': '18 GB', '적합한 용도': '종합 최고의 코딩 모델' },
           ],
         },
         quickFacts: {
