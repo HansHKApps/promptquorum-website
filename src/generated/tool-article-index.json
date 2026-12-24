@@ -5540,7 +5540,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 43,
+    "totalCount": 44,
     "capped": true
   },
   "faster-whisper": {
@@ -5649,9 +5649,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "yap-dictation-review",
+        "title": "Yap Review: Free Open-Source Mac Dictation App",
+        "url": "/power-local-llm/yap-dictation-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -5702,17 +5710,9 @@
         "url": "/power-local-llm/agenvoy-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "alpaca-review",
-        "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
-        "url": "/power-local-llm/alpaca-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 278,
+    "totalCount": 279,
     "capped": true
   },
   "Piper TTS": {
@@ -11231,17 +11231,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "keeploop-review",
-        "title": "Keeploop Review: A Mac App That Connects Your AI Apps to Mail, Messages and Notes",
-        "url": "/power-local-llm/keeploop-review",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "keeploop-review",
+        "title": "Keeploop Review: A Mac App That Connects Your AI Apps to Mail, Messages and Notes",
+        "url": "/power-local-llm/keeploop-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
@@ -15592,14 +15592,6 @@
         "tier": "about"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
         "cluster": "local-llms",
         "slug": "best-local-llm-frontends",
         "title": "Best Local LLM Frontends & Chat UIs in 2026: Open WebUI, Enchanted UI, and More",
@@ -15662,9 +15654,17 @@
         "url": "/power-local-llm/best-cloud-gpu-providers",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-models-tool-calling",
+        "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
+        "url": "/power-local-llm/best-local-models-tool-calling",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 355,
+    "totalCount": 354,
     "capped": true
   },
   "Qdrant": {
@@ -18629,6 +18629,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "Yap": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "yap-dictation-review",
+        "title": "Yap Review: Free Open-Source Mac Dictation App",
+        "url": "/power-local-llm/yap-dictation-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Vibe": {
     "articles": [
       {
@@ -18715,26 +18737,18 @@
     "totalCount": 10,
     "capped": false
   },
-  "SpeakoFlow": {
+  "FUTO Voice Input": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "speakoflow-review",
-        "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
-        "url": "/power-local-llm/speakoflow-review",
+        "slug": "futo-voice-input-review",
+        "title": "FUTO Voice Input Review: Android Speech-to-Text App",
+        "url": "/power-local-llm/futo-voice-input-review",
         "dateModified": "2026-12-24",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-voice-audio-compared",
-        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
-        "url": "/power-local-llm/local-llm-voice-audio-compared",
-        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 1,
     "capped": false
   },
   "MacParakeet": {
