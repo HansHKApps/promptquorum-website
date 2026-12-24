@@ -1551,6 +1551,7 @@ const HUB_THEMES: Array<{
       'excire-foto-review',
       'mylio-photos-review',
       'acdsee-photo-studio-ultimate-review',
+      'photomator-review',
       'tonfotos-review',
       'controlnet-review',
       'draw-things-review',

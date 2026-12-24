@@ -149,6 +149,7 @@ import { app as app_facet } from './apps/facet'
 import { app as app_excire_foto } from './apps/excire-foto'
 import { app as app_mylio_photos } from './apps/mylio-photos'
 import { app as app_acdsee_photo_studio_ultimate } from './apps/acdsee-photo-studio-ultimate'
+import { app as app_photomator } from './apps/photomator'
 import { app as app_tonfotos } from './apps/tonfotos'
 import { app as app_ai_file_sorter } from './apps/ai-file-sorter'
 import { app as app_home_gallery } from './apps/home-gallery'
@@ -1014,6 +1015,7 @@ export const localAiApps: ToolRecord[] = [
   app_excire_foto,
   app_mylio_photos,
   app_acdsee_photo_studio_ultimate,
+  app_photomator,
   app_tonfotos,
   app_ai_file_sorter,
   app_home_gallery,
