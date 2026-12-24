@@ -433,6 +433,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'excire-foto-review':                      'excire-foto-review',
   'mylio-photos-review':                     'mylio-photos-review',
   'acdsee-photo-studio-ultimate-review':     'acdsee-photo-studio-ultimate-review',
+  'photomator-review':                       'photomator-review',
   'luminar-neo-review':                      'luminar-neo-review',
   'aftershoot-review':                       'aftershoot-review',
   'tonfotos-review':                         'tonfotos-review',

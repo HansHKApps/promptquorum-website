@@ -17491,6 +17491,20 @@
     "totalCount": 2,
     "capped": false
   },
+  "Photomator": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "photomator-review",
+        "title": "Photomator Review: Photo Editor With ML Tools for Mac, iPhone and iPad",
+        "url": "/power-local-llm/photomator-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Luminar Neo": {
     "articles": [
       {
