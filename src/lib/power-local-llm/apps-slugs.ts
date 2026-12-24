@@ -73,6 +73,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'khoj':                                    'khoj',
   'dify':                                    'dify',
   'flowise':                                 'flowise',
+  'feeds-fun':                               'feeds-fun',
   'langflow':                                'langflow',
   'llamaindex':                              'llamaindex',
   'haystack':                                'haystack',
@@ -237,6 +238,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'diffusionbear':                           'diffusionbear',
   'amuse':                                   'amuse',
   'keeploop':                                'keeploop',
+  'thunderai':                               'thunderai',
   'stability-matrix':                        'stability-matrix',
   'upscayl':                                 'upscayl',
   'phosphene':                               'phosphene',
@@ -248,6 +250,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'yap-dictation': 'yap-dictation',
   'bloks': 'bloks',
   'vibe-transcribe': 'vibe-transcribe',
+  'dictate-keyboard': 'dictate-keyboard',
+  'speakoflow': 'speakoflow',
   'futo-voice-input': 'futo-voice-input',
   'macparakeet': 'macparakeet',
   'dicta-actnow': 'dicta-actnow',
@@ -382,6 +386,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'linkwarden':                              'linkwarden',
   'tolaria':                                 'tolaria',
   'subtitle-edit':                           'subtitle-edit',
+  'tero-subtitler':                          'tero-subtitler',
   'home-assistant-assist':                   'home-assistant-assist',
   'home-generative-agent':                   'home-generative-agent',
   'ente-photos':                             'ente-photos',
@@ -523,6 +528,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'chatwoot': 'chatwoot',
   'fastgpt': 'fastgpt',
   'langbot': 'langbot',
+  'localtext2voice': 'localtext2voice',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

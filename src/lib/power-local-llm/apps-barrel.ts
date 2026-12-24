@@ -77,6 +77,7 @@ import { app as app_quivr } from './apps/quivr'
 import { app as app_khoj } from './apps/khoj'
 import { app as app_dify } from './apps/dify'
 import { app as app_flowise } from './apps/flowise'
+import { app as app_feeds_fun } from './apps/feeds-fun'
 import { app as app_langflow } from './apps/langflow'
 import { app as app_llamaindex } from './apps/llamaindex'
 import { app as app_haystack } from './apps/haystack'
@@ -189,6 +190,7 @@ import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
+import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
 import { app as app_upscayl } from './apps/upscayl'
 import { app as app_phosphene } from './apps/phosphene'
@@ -200,6 +202,9 @@ import { app as app_superwhisper } from './apps/superwhisper'
 import { app as app_yap_dictation } from './apps/yap-dictation'
 import { app as app_bloks } from './apps/bloks'
 import { app as app_vibe_transcribe } from './apps/vibe-transcribe'
+import { app as app_localtext2voice } from './apps/localtext2voice'
+import { app as app_dictate_keyboard } from './apps/dictate-keyboard'
+import { app as app_speakoflow } from './apps/speakoflow'
 import { app as app_futo_voice_input } from './apps/futo-voice-input'
 import { app as app_macparakeet } from './apps/macparakeet'
 import { app as app_dicta_actnow } from './apps/dicta-actnow'
@@ -446,6 +451,7 @@ import { app as app_searxng } from './apps/searxng'
 import { app as app_linkwarden } from './apps/linkwarden'
 import { app as app_tolaria } from './apps/tolaria'
 import { app as app_subtitle_edit } from './apps/subtitle-edit'
+import { app as app_tero_subtitler } from './apps/tero-subtitler'
 import { app as app_home_assistant_assist } from './apps/home-assistant-assist'
 import { app as app_home_generative_agent } from './apps/home-generative-agent'
 import { app as app_ente_photos } from './apps/ente-photos'
@@ -671,6 +677,7 @@ export const localAiApps: ToolRecord[] = [
   app_khoj,
   app_dify,
   app_flowise,
+  app_feeds_fun,
   app_langflow,
   app_llamaindex,
   app_haystack,
@@ -872,6 +879,7 @@ export const localAiApps: ToolRecord[] = [
   app_linkwarden,
   app_tolaria,
   app_subtitle_edit,
+  app_tero_subtitler,
   app_home_assistant_assist,
   app_home_generative_agent,
   app_ente_photos,
@@ -1028,6 +1036,7 @@ export const localAiApps: ToolRecord[] = [
   app_diffusionbear,
   app_amuse,
   app_keeploop,
+  app_thunderai,
   app_stability_matrix,
   app_upscayl,
   app_phosphene,
@@ -1039,6 +1048,9 @@ export const localAiApps: ToolRecord[] = [
   app_yap_dictation,
   app_bloks,
   app_vibe_transcribe,
+  app_localtext2voice,
+  app_dictate_keyboard,
+  app_speakoflow,
   app_futo_voice_input,
   app_macparakeet,
   app_dicta_actnow,
