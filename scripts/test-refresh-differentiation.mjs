@@ -23,6 +23,7 @@ const article = (fields) => `export const article = {
   en: {
     designSkin: 'hub',
     title: 'Demo',
+    publishDate: '2027-01-10', // first publication: the Step 0.6 gate has its own test
     dateModified: '2027-01-10',
 ${fields}
   },

@@ -146,6 +146,11 @@ cmd_finish() {
     (cd "$dir" && node scripts/check-protected-pages.mjs --base=origin/main) \
       || die "protected page changed in $slug - revert it (or record a fact correction), commit, then retry"
   fi
+  # Block a merge of a refreshed article whose existing statements were not re-checked (Step 0.6).
+  if [ -f "$dir/scripts/claim-recheck.mjs" ]; then
+    (cd "$dir" && node scripts/claim-recheck.mjs check --changed=origin/main) \
+      || die "statements not re-checked in $slug - complete docs/seo-tracking/claim-checks/, commit, then retry"
+  fi
   # Merge in a throwaway worktree so no session's checkout is touched.
   local tmp="/tmp/pq-finish-$slug"
   rm -rf "$tmp"

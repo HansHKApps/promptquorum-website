@@ -297,6 +297,23 @@ Later runs, by any skill, **keep a nugget title unless its fact changed.** Never
 
 `docs/tests/protected-pages.json` lists pages with an end date. Until then, do not change their title, description or content, not even in a refresh run. `scripts/check-protected-pages.mjs` enforces it (`npm run check:page-updater`, and `scripts/session.sh finish` refuses the merge). Only a correction of a wrong fact is allowed: record `{ "date", "note" }` under the entry's `corrections`, and report it.
 
+### Step 0.6: Re-check every statement already on the page (MANDATORY on every run; owner decision 2026-12-24)
+
+A refresh that only adds what is new leaves old errors standing under a new date. This happened on `pocketpal-ai-review`: "not a funded company", written on 2026-09-05 from an outdated setup guide, survived the 2026-12-12 refresh although the App Store seller is a company.
+
+1. `npm run check:claims -- init <article>` writes `docs/seo-tracking/claim-checks/<cluster>--<slug>.md` with every checkable sentence and table cell of the EN block. Do not delete lines by hand.
+2. Read a primary source in this run for each line and record its URL and the result: `confirmed`, `changed` (the line holds the new text), `removed`, or `opinion` (our own judgement; the script refuses it for lines with numbers, prices, licences, publishers, accounts or data handling).
+3. A date already on the page, an earlier report or an earlier claim file is not evidence.
+4. A statement that something is *not* so ("no account", "not a company") needs a source that says so, not the absence of one.
+5. A document that calls itself outdated or unfinished is not a source. For who publishes an app, read the store seller field, the privacy policy and the imprint.
+6. Review pages also need a `Publisher: <name> | <url>` line.
+7. A changed or removed statement is changed or removed in all 9 locales, and in the directory tile if the tile says the same.
+8. Fill in `Checked: <today>` last. A run that only changed figures may write `Mode: number-only` instead (no table); the script refuses it if words changed.
+
+This applies to updates of any article, new or old. The first publication (dateModified = publishDate) is not an update and needs no claim file; the article's first update does.
+
+`npm run check:page-updater`, the build and `scripts/session.sh finish` fail while a refreshed article (dateModified from 2026-12-25) has an open line. **If you do not re-check the statements, do not move `dateModified`.**
+
 ### Step 0.5: Competitor Gap Check (MANDATORY when GSC data exists; owner decision 2026-12-11)
 
 **Why:** a same-query test on 28 refreshed pages against 84 untouched pages (desktop, 4 Sep-8 Oct vs 13 Nov-10 Dec 2026) showed no proven position gain: refreshed pages stayed flat, untouched pages slipped. Step 0 widens query coverage (more impressions); nothing in the protocol looked at who ranks above the page. This step does.
