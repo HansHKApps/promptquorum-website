@@ -81,8 +81,11 @@ import { article as a_vanta_client_review } from './articles/vanta-client-review
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
 import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
+import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
+import { article as a_guaardvark_review } from './articles/guaardvark-review'
 import { article as a_upscayl_review } from './articles/upscayl-review'
+import { article as a_alh_pro_review } from './articles/alh-pro-review'
 import { article as a_phosphene_review } from './articles/phosphene-review'
 import { article as a_llm_radar_review } from './articles/llm-radar-review'
 import { article as a_docsgpt_review } from './articles/docsgpt-review'
@@ -90,7 +93,9 @@ import { article as a_notely_voice_review } from './articles/notely-voice-review
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_superwhisper_review } from './articles/superwhisper-review'
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
+import { article as a_bloks_review } from './articles/bloks-review'
 import { article as a_vibe_transcribe_review } from './articles/vibe-transcribe-review'
+import { article as a_localtext2voice_review } from './articles/localtext2voice-review'
 import { article as a_dictate_keyboard_review } from './articles/dictate-keyboard-review'
 import { article as a_speakoflow_review } from './articles/speakoflow-review'
 import { article as a_futo_voice_input_review } from './articles/futo-voice-input-review'
@@ -104,6 +109,7 @@ import { article as a_miosub_review } from './articles/miosub-review'
 import { article as a_smartsub_review } from './articles/smartsub-review'
 import { article as a_note_companion_review } from './articles/note-companion-review'
 import { article as a_appflowy_review } from './articles/appflowy-review'
+import { article as a_writeopia_review } from './articles/writeopia-review'
 import { article as a_everywhere_review } from './articles/everywhere-review'
 import { article as a_notegen_review } from './articles/notegen-review'
 import { article as a_airunner_review } from './articles/airunner-review'
@@ -1049,8 +1055,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'diffusionbear-review':                          a_diffusionbear_review,
   'amuse-review':                                  a_amuse_review,
   'keeploop-review':                               a_keeploop_review,
+  'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
+  'guaardvark-review':                             a_guaardvark_review,
   'upscayl-review':                                a_upscayl_review,
+  'alh-pro-review':                                a_alh_pro_review,
   'phosphene-review':                              a_phosphene_review,
   'llm-radar-review':                              a_llm_radar_review,
   'docsgpt-review': a_docsgpt_review,
@@ -1058,7 +1067,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voiceink-review': a_voiceink_review,
   'superwhisper-review': a_superwhisper_review,
   'yap-dictation-review': a_yap_dictation_review,
+  'bloks-review': a_bloks_review,
   'vibe-transcribe-review': a_vibe_transcribe_review,
+  'localtext2voice-review': a_localtext2voice_review,
   'dictate-keyboard-review': a_dictate_keyboard_review,
   'speakoflow-review': a_speakoflow_review,
   'futo-voice-input-review': a_futo_voice_input_review,
@@ -1072,6 +1083,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'smartsub-review': a_smartsub_review,
   'note-companion-review': a_note_companion_review,
   'appflowy-review': a_appflowy_review,
+  'writeopia-review': a_writeopia_review,
   'everywhere-review': a_everywhere_review,
   'notegen-review': a_notegen_review,
   'airunner-review': a_airunner_review,
