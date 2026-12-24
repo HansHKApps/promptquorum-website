@@ -22898,7 +22898,7 @@
       ]
     },
     "priwatt-balcony-solar": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-07-19",
       "hasSections": true,
@@ -22913,32 +22913,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/priwatt-balcony-solar-snapshot-en.svg",
-          "title": "Leipzig, Germany; founded 2020 by three co-founders (Lukas Hoffmeier, Niklas Hoffmeier, Kay Theuer)."
-        },
-        {
-          "url": "/images/priwatt-balcony-solar-timeline-en.svg",
-          "title": "Founding date and growth confirmed via priwatt’s own About page and a founder interview."
-        },
-        {
-          "url": "/images/priwatt-balcony-solar-lineup-en.svg",
-          "title": "Panel configuration per kit, as officially listed; all paired with GoodWe inverter/storage hardware."
-        },
-        {
-          "url": "/images/priwatt-balcony-solar-markets-en.svg",
-          "title": "Germany is primary; Austria and Switzerland confirmed as shipping destinations via priwatt’s own FAQ."
-        },
-        {
-          "url": "/images/priwatt-balcony-solar-position-en.svg",
-          "title": "Confirmed directly by the founder: priwatt sources modules and inverters externally and assembles/sells DIY kits."
-        },
-        {
-          "url": "/images/priwatt-balcony-solar-partners-en.svg",
-          "title": "GoodWe is the inverter/battery brand named consistently across priwatt’s current product listings."
-        }
-      ]
+      "images": []
     },
     "kleines-kraftwerk-balcony-solar": {
       "dateModified": "2026-12-13",

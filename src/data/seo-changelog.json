@@ -139486,5 +139486,163 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "6a855547-8873-4b45-ae39-0cebed97290c",
+    "slug": "balcony-solar/priwatt-balcony-solar",
+    "date": "2026-12-23T21:22:50.050Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "priwatt: Balcony Solar Company Profile",
+        "new": "priwatt Company Profile: Insolvency Status and Shop Operator"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "priwatt Balcony Solar Company Profile",
+        "new": "priwatt Profile: Insolvency Status, Shop Operator"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "priwatt company profile: Leipzig kit seller founded 2020, in preliminary insolvency proceedings in 2026, with its shop run by a separate company.",
+        "new": "priwatt profile: reports say the Amtsgericht Leipzig opened insolvency proceedings over Priwatt GmbH in 2026; the priwatt shop names a separate seller."
+      },
+      {
+        "field": "de.title",
+        "old": "priwatt: Firmenprofil für Balkonkraftwerke",
+        "new": "priwatt im Firmenprofil: Insolvenzstatus und Shop-Betreiber"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "priwatt: Firmenprofil im Balkonkraftwerk-Markt",
+        "new": "priwatt im Profil: Insolvenzstatus und Shop-Betreiber"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "priwatt im Firmenprofil: Leipziger Set-Anbieter, 2020 gegründet, 2026 im vorläufigen Insolvenzverfahren, Shop über eine separate Gesellschaft betrieben.",
+        "new": "priwatt-Profil: Laut Berichten eröffnete das Amtsgericht Leipzig 2026 das Insolvenzverfahren über die Priwatt GmbH; der Shop nennt einen anderen Verkäufer."
+      },
+      {
+        "field": "fr.title",
+        "old": "priwatt : profil d\\'entreprise solaire de balcon",
+        "new": "Profil de priwatt : procédure d\\'insolvabilité et exploitant de la boutique"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "priwatt : profil d\\'entreprise solaire balcon",
+        "new": "Profil de priwatt : insolvabilité et exploitant du shop"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil de priwatt : vendeur de kits de Leipzig fondé en 2020, en procédure d\\'insolvabilité provisoire en 2026, boutique exploitée par une société distincte.",
+        "new": "Profil priwatt : selon la presse, l\\'Amtsgericht Leipzig a ouvert en 2026 la procédure d\\'insolvabilité de Priwatt GmbH ; la boutique cite un autre vendeur."
+      },
+      {
+        "field": "ja.title",
+        "old": "priwatt:バルコニー太陽光発電の企業プロフィール",
+        "new": "priwatt企業プロフィール:倒産手続きの状況とショップ運営会社"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "priwattバルコニー太陽光企業プロフィール",
+        "new": "priwattの企業プロフィール:倒産手続きとショップ運営会社"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "priwatt企業プロフィール:2020年創業のライプツィヒのキット販売会社。2026年に暫定倒産手続へ。ショップは別会社が運営。",
+        "new": "priwattの企業プロフィール:報道によると2026年にライプツィヒ区裁判所がPriwatt GmbHの倒産手続きを開始。ショップは別会社を販売者として記載しています。"
+      },
+      {
+        "field": "zh.title",
+        "old": "priwatt:阳台太阳能公司简介",
+        "new": "priwatt公司简介：破产程序状态与商店运营方"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "priwatt阳台太阳能发电公司简介",
+        "new": "priwatt公司简介：破产程序状态与商店运营方"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "priwatt公司简介:2020年成立的莱比锡套件销售商,2026年进入临时破产程序,商店由另一家公司运营。",
+        "new": "priwatt公司简介：据报道，莱比锡地方法院于2026年开启Priwatt GmbH的破产程序，而商店在条款中注明由另一家公司销售，本页汇总公开报道。"
+      },
+      {
+        "field": "es.title",
+        "old": "priwatt: perfil de empresa de energía solar de balcón",
+        "new": "Perfil de priwatt: situación concursal y operador de la tienda"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "priwatt: perfil de empresa solar de balcón",
+        "new": "Perfil de priwatt: concurso y operador de la tienda"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de priwatt: vendedor de kits de Leipzig fundado en 2020, en insolvencia provisional en 2026, con la tienda gestionada por otra sociedad.",
+        "new": "Perfil de priwatt: según la prensa, el Amtsgericht Leipzig abrió en 2026 el concurso de Priwatt GmbH; la tienda indica otra sociedad vendedora."
+      },
+      {
+        "field": "pt.title",
+        "old": "priwatt: perfil da empresa de energia solar de varanda",
+        "new": "Perfil da priwatt: situação de insolvência e operadora da loja"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "priwatt: perfil de energia solar de varanda",
+        "new": "Perfil da priwatt: insolvência e operadora da loja"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da priwatt: vendedora de kits de Leipzig fundada em 2020, em insolvência provisória em 2026, com a loja operada por outra empresa.",
+        "new": "Perfil da priwatt: segundo a imprensa, o Amtsgericht Leipzig abriu em 2026 a insolvência da Priwatt GmbH; os termos indicam outra empresa vendedora."
+      },
+      {
+        "field": "ar.title",
+        "old": "priwatt: الملف التعريفي لشركة الطاقة الشمسية للشرفات",
+        "new": "ملف شركة priwatt: وضع الإعسار ومشغّل المتجر"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "priwatt: ملف شركة الطاقة الشمسية للشرفات",
+        "new": "ملف شركة priwatt: وضع الإعسار ومشغّل المتجر"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف priwatt: بائعة أطقم في لايبزيغ تأسست 2020، في إجراءات إعسار مؤقتة عام 2026، ومتجرها تديره شركة منفصلة.",
+        "new": "ملف priwatt: وفق التقارير فتحت المحكمة المحلية في لايبزيغ عام 2026 إجراءات إعسار Priwatt GmbH، بينما يذكر المتجر شركة أخرى بائعةً."
+      },
+      {
+        "field": "ko.title",
+        "old": "priwatt: 발코니 태양광 기업 프로필",
+        "new": "priwatt 회사 프로필: 도산 절차와 쇼핑몰 운영사"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "priwatt 발코니 태양광 기업 프로필",
+        "new": "priwatt 프로필: 도산 절차와 쇼핑몰 운영 회사"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "priwatt 기업 프로필: 2020년 설립된 라이프치히 키트 판매사, 2026년 임시 도산 절차 진행, 쇼핑몰은 별도 회사가 운영.",
+        "new": "priwatt 프로필: 보도에 따르면 라이프치히 지방법원이 2026년 Priwatt GmbH의 도산 절차를 개시했고, 쇼핑몰은 별도 회사를 판매자로 명시합니다."
+      }
+    ],
+    "reason": "Company profile rewritten from insolvency reports and shop terms; metas, FAQ, 9 heroes",
+    "queries": [
+      "priwatt",
+      "priwatt insolvent",
+      "priwatt gmbh",
+      "priwatt leipzig",
+      "niklas hoffmeier"
+    ],
+    "baseline": {
+      "position": 8,
+      "impressions": 298,
+      "clicks": 5,
+      "ctr": 0.016778523489932886,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
