@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "doodlenote-review",
+        "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
+        "url": "/power-local-llm/doodlenote-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "guaardvark-review",
         "title": "Guaardvark Review: Self-Hosted AI Studio for Chat, Agents and Local Media Generation",
         "url": "/power-local-llm/guaardvark-review",
@@ -72,17 +80,9 @@
         "url": "/local-llms/best-local-llm-frontends",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-business-writing",
-        "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
-        "url": "/local-llms/best-local-llms-business-writing",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 515,
+    "totalCount": 516,
     "capped": true
   },
   "llama.cpp": {
@@ -5687,6 +5687,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "doodlenote-review",
+        "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
+        "url": "/power-local-llm/doodlenote-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "futo-voice-input-review",
         "title": "FUTO Voice Input Review: Android Speech-to-Text App",
         "url": "/power-local-llm/futo-voice-input-review",
@@ -5724,17 +5732,9 @@
         "url": "/power-local-llm/tero-subtitler-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "yap-dictation-review",
-        "title": "Yap Review: Free Open-Source Mac Dictation App",
-        "url": "/power-local-llm/yap-dictation-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 285,
+    "totalCount": 286,
     "capped": true
   },
   "Piper TTS": {
@@ -6029,6 +6029,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "doodlenote-review",
+        "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
+        "url": "/power-local-llm/doodlenote-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "loyal-ai-review",
         "title": "Loyal Review (Formerly Underdog): Invite-Only Personal AI for Mac, Local by the Maker's Account",
         "url": "/power-local-llm/loyal-ai-review",
@@ -6090,17 +6098,9 @@
         "url": "/power-local-llm/willow-inference-server-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "coqui-tts-review",
-        "title": "Coqui TTS Review: The Community-Maintained Voice-Cloning Toolkit",
-        "url": "/power-local-llm/coqui-tts-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "StyleTTS 2": {
@@ -9575,6 +9575,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "doodlenote-review",
+        "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
+        "url": "/power-local-llm/doodlenote-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "farfalle-review",
         "title": "Farfalle Review: A Self-Hosted, Open-Source AI Search Engine",
         "url": "/power-local-llm/farfalle-review",
@@ -9614,7 +9622,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "PhoneClaw": {
@@ -12906,6 +12914,28 @@
     ],
     "totalCount": 124,
     "capped": true
+  },
+  "DoodleNote": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "doodlenote-review",
+        "title": "DoodleNote Review: Local-First Meeting Notes and Bark Dictation for Mac and Windows",
+        "url": "/power-local-llm/doodlenote-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
   },
   "Sokuji": {
     "articles": [

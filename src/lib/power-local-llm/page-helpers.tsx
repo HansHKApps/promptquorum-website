@@ -1494,6 +1494,7 @@ const HUB_THEMES: Array<{
       'aiko-review',
       'rescript-review',
       'minutes-review',
+      'doodlenote-review',
       'sokuji-review',
       'amical-review',
       'univocal-review',
