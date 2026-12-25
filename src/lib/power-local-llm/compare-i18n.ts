@@ -4,7 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 
-export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips", "segTranslation", "colLocalEngine", "colWebPages", "colDocuments", "colSubtitles", "colGames", "segBrowserAi", "colFullBrowser", "colPageChat", "segChatData", "colNaturalQuery", "colDatabases", "colDataFiles", "colCharts", "segWriting", "colDocumentEditor", "colEmailTools", "colResumeBuilder", "colSummarize"] as const
+export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips", "segTranslation", "colLocalEngine", "colWebPages", "colDocuments", "colSubtitles", "colGames", "segBrowserAi", "colFullBrowser", "colPageChat", "segChatData", "colNaturalQuery", "colDatabases", "colDataFiles", "colCharts", "segWriting", "colDocumentEditor", "colEmailTools", "colResumeBuilder", "colSummarize", "segCameras", "colObjectDetection", "colRecording", "colAiSummaries", "colHomeAssistant", "colHomeKit"] as const
 export type CompareUiKey = (typeof COMPARE_UI_KEYS)[number]
 export type CompareStrings = Record<CompareUiKey, string>
 
@@ -188,7 +188,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "Edits office documents",
     "colEmailTools": "Email assistance",
     "colResumeBuilder": "Resumes and cover letters",
-    "colSummarize": "Summaries"
+    "colSummarize": "Summaries",
+    "segCameras": "Cameras and smart home",
+    "colObjectDetection": "Built-in object detection",
+    "colRecording": "Video recording (NVR)",
+    "colAiSummaries": "AI event descriptions",
+    "colHomeAssistant": "Home Assistant integration",
+    "colHomeKit": "Apple HomeKit support"
   },
   "de": {
     "tool": "Werkzeug",
@@ -369,7 +375,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "Bearbeitet Office-Dokumente",
     "colEmailTools": "E-Mail-Hilfe",
     "colResumeBuilder": "Lebenslauf und Anschreiben",
-    "colSummarize": "Zusammenfassungen"
+    "colSummarize": "Zusammenfassungen",
+    "segCameras": "Kameras und Smart Home",
+    "colObjectDetection": "Eigene Objekterkennung",
+    "colRecording": "Videoaufzeichnung (NVR)",
+    "colAiSummaries": "KI-Ereignisbeschreibungen",
+    "colHomeAssistant": "Home-Assistant-Anbindung",
+    "colHomeKit": "Apple-HomeKit-Unterstützung"
   },
   "fr": {
     "tool": "Outil",
@@ -550,7 +562,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "Édite des documents bureautiques",
     "colEmailTools": "Aide aux e-mails",
     "colResumeBuilder": "CV et lettres de motivation",
-    "colSummarize": "Résumés"
+    "colSummarize": "Résumés",
+    "segCameras": "Caméras et maison connectée",
+    "colObjectDetection": "Détection d’objets intégrée",
+    "colRecording": "Enregistrement vidéo (NVR)",
+    "colAiSummaries": "Descriptions d’événements par IA",
+    "colHomeAssistant": "Intégration Home Assistant",
+    "colHomeKit": "Compatibilité Apple HomeKit"
   },
   "es": {
     "tool": "Herramienta",
@@ -731,7 +749,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "编辑办公文档",
     "colEmailTools": "邮件辅助",
     "colResumeBuilder": "简历与求职信",
-    "colSummarize": "摘要"
+    "colSummarize": "摘要",
+    "segCameras": "摄像头与智能家居",
+    "colObjectDetection": "内置目标检测",
+    "colRecording": "录像（NVR）",
+    "colAiSummaries": "AI 事件描述",
+    "colHomeAssistant": "支持 Home Assistant",
+    "colHomeKit": "支持 Apple HomeKit"
   },
   "ja": {
     "tool": "ツール",
@@ -912,7 +936,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "Edita documentos ofimáticos",
     "colEmailTools": "Ayuda con el correo",
     "colResumeBuilder": "Currículums y cartas",
-    "colSummarize": "Resúmenes"
+    "colSummarize": "Resúmenes",
+    "segCameras": "Cámaras y hogar inteligente",
+    "colObjectDetection": "Detección de objetos integrada",
+    "colRecording": "Grabación de vídeo (NVR)",
+    "colAiSummaries": "Descripciones de eventos con IA",
+    "colHomeAssistant": "Integración con Home Assistant",
+    "colHomeKit": "Compatible con Apple HomeKit"
   },
   "zh": {
     "tool": "工具",
@@ -1093,7 +1123,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "Office文書を編集",
     "colEmailTools": "メール支援",
     "colResumeBuilder": "履歴書・職務経歴書",
-    "colSummarize": "要約"
+    "colSummarize": "要約",
+    "segCameras": "カメラとスマートホーム",
+    "colObjectDetection": "物体検出を内蔵",
+    "colRecording": "録画（NVR）",
+    "colAiSummaries": "AIによる出来事の説明",
+    "colHomeAssistant": "Home Assistant連携",
+    "colHomeKit": "Apple HomeKit対応"
   },
   "pt": {
     "tool": "Ferramenta",
@@ -1274,7 +1310,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "Edita documentos de escritório",
     "colEmailTools": "Ajuda com e-mails",
     "colResumeBuilder": "Currículos e cartas",
-    "colSummarize": "Resumos"
+    "colSummarize": "Resumos",
+    "segCameras": "Câmeras e casa inteligente",
+    "colObjectDetection": "Detecção de objetos integrada",
+    "colRecording": "Gravação de vídeo (NVR)",
+    "colAiSummaries": "Descrições de eventos por IA",
+    "colHomeAssistant": "Integração com Home Assistant",
+    "colHomeKit": "Compatível com Apple HomeKit"
   },
   "ar": {
     "tool": "الأداة",
@@ -1455,7 +1497,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "تحرير مستندات المكتب",
     "colEmailTools": "مساعدة البريد",
     "colResumeBuilder": "السير الذاتية وخطابات التقديم",
-    "colSummarize": "التلخيص"
+    "colSummarize": "التلخيص",
+    "segCameras": "الكاميرات والمنزل الذكي",
+    "colObjectDetection": "كشف الأجسام مدمج",
+    "colRecording": "تسجيل الفيديو (NVR)",
+    "colAiSummaries": "وصف الأحداث بالذكاء",
+    "colHomeAssistant": "تكامل مع Home Assistant",
+    "colHomeKit": "دعم Apple HomeKit"
   },
   "ko": {
     "tool": "도구",
@@ -1636,7 +1684,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colDocumentEditor": "오피스 문서 편집",
     "colEmailTools": "이메일 지원",
     "colResumeBuilder": "이력서·자기소개서",
-    "colSummarize": "요약"
+    "colSummarize": "요약",
+    "segCameras": "카메라와 스마트홈",
+    "colObjectDetection": "객체 감지 내장",
+    "colRecording": "영상 녹화(NVR)",
+    "colAiSummaries": "AI 이벤트 설명",
+    "colHomeAssistant": "Home Assistant 연동",
+    "colHomeKit": "Apple HomeKit 지원"
   }
 }
 

@@ -141818,5 +141818,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "7f8aa35f-c706-45af-8bcc-90bd5320db4d",
+    "slug": "/power-local-llm/local-ai-camera-smart-home-compared",
+    "date": "2026-12-25T07:40:27.525Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Camera and Smart Home Tools Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (3 camera and smart home tools)",
+    "queries": [
+      "local ai security camera",
+      "frigate vs scrypted",
+      "home assistant llm vision"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

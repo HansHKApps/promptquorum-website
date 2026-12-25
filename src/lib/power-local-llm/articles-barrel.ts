@@ -362,6 +362,7 @@ import { article as a_local_llm_images_video_compared } from './articles/local-l
 import { article as a_local_llm_run_serve_compared } from './articles/local-llm-run-serve-compared'
 import { article as a_local_llm_knowledge_retrieval_compared } from './articles/local-llm-knowledge-retrieval-compared'
 import { article as a_local_pdf_parsers_compared } from './articles/local-pdf-parsers-compared'
+import { article as a_local_ai_camera_smart_home_compared } from './articles/local-ai-camera-smart-home-compared'
 import { article as a_local_ai_writing_document_apps_compared } from './articles/local-ai-writing-document-apps-compared'
 import { article as a_local_ai_chat_with_data_compared } from './articles/local-ai-chat-with-data-compared'
 import { article as a_local_ai_browser_sidebars_compared } from './articles/local-ai-browser-sidebars-compared'
@@ -980,6 +981,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-browser-sidebars-compared': a_local_ai_browser_sidebars_compared,
   'local-ai-chat-with-data-compared': a_local_ai_chat_with_data_compared,
   'local-ai-writing-document-apps-compared': a_local_ai_writing_document_apps_compared,
+  'local-ai-camera-smart-home-compared': a_local_ai_camera_smart_home_compared,
   'local-pdf-parsers-compared':                     a_local_pdf_parsers_compared,
   'local-llm-chat-assistants-compared':             a_local_llm_chat_assistants_compared,
   'local-llm-code-development-compared':            a_local_llm_code_development_compared,

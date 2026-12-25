@@ -1590,6 +1590,7 @@ const HUB_THEMES: Array<{
       'local-ai-browser-sidebars-compared',
       'local-ai-chat-with-data-compared',
       'local-ai-writing-document-apps-compared',
+      'local-ai-camera-smart-home-compared',
       'local-ai-photo-editing-upscaling-compared',
       'diffusionbee-review',
       'diffusionbear-review',

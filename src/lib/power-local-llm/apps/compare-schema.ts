@@ -128,7 +128,24 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       ],
     },
   ],
-  'photos-cameras-home': [],
+  'photos-cameras-home': [
+    {
+      key: 'cameras-smart-home',
+      label: 'Cameras and smart home',
+      subs: ['security-cameras-nvr'],
+      article: 'local-ai-camera-smart-home-compared',
+      tools: ['frigate', 'scrypted', 'llm-vision'],
+      labelKey: 'segCameras',
+      attributes: [
+        { key: 'objectDetection', label: 'Built-in object detection', kind: 'boolean' },
+        { key: 'recording', label: 'Video recording (NVR)', kind: 'boolean' },
+        { key: 'aiSummaries', label: 'AI event descriptions', kind: 'boolean' },
+        { key: 'localLlm', label: 'Works with local LLMs', kind: 'boolean' },
+        { key: 'homeAssistant', label: 'Home Assistant integration', kind: 'boolean' },
+        { key: 'homeKit', label: 'Apple HomeKit support', kind: 'boolean' },
+      ],
+    },
+  ],
   'llmops-security': [],
   'hardware-edge': [],
   // Pilot category — attributes are proposals until each is confirmed against the tools' reviews.

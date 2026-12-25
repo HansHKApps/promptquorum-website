@@ -36370,6 +36370,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+    "excerpt": "Compare 3 camera and smart home tools with local AI: detection, recording, event descriptions, Home Assistant, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI für Kameras und Smart Home im Vergleich (2026)",
+    "excerpt": "3 Kamera- und Smart-Home-Werkzeuge mit lokaler KI: Erkennung, Aufzeichnung, Beschreibungen, Home Assistant, Preis, Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale pour caméras et maison connectée : comparatif (2026)",
+    "excerpt": "3 outils pour caméras et maison connectée avec IA locale : détection, enregistrement, descriptions, Home Assistant, prix.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIのカメラ・スマートホーム向けツール比較（2026年）",
+    "excerpt": "ローカルAIのカメラ・スマートホーム向けツール3本を比較。検出、録画、説明、Home Assistant、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 摄像头与智能家居工具对比（2026）",
+    "excerpt": "对比 3 款本地 AI 摄像头与智能家居工具：检测、录像、事件描述、Home Assistant、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local para cámaras y hogar inteligente: comparativa (2026)",
+    "excerpt": "Compara 3 herramientas de cámaras y hogar inteligente con IA local: detección, grabación, descripciones, Home Assistant, precio.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local para câmeras e casa inteligente: comparativo (2026)",
+    "excerpt": "Compare 3 ferramentas de câmera e casa inteligente com IA local: detecção, gravação, descrições, Home Assistant e preço.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أدوات الكاميرات والمنزل الذكي بالذكاء المحلي: مقارنة (2026)",
+    "excerpt": "مقارنة 3 أدوات للكاميرات والمنزل الذكي بذكاء محلي: الكشف والتسجيل والوصف وHome Assistant والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 카메라·스마트홈 도구 비교(2026)",
+    "excerpt": "로컬 AI 카메라·스마트홈 도구 3개 비교: 감지, 녹화, 이벤트 설명, Home Assistant, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
     "excerpt": "Compare 13 local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
     "publishDate": "2026-11-17",

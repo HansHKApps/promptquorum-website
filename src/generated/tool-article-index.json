@@ -12030,9 +12030,17 @@
         "url": "/power-local-llm/llm-vision-review",
         "dateModified": "2026-12-18",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "PicoClaw": {
@@ -12077,6 +12085,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -12084,7 +12100,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Screenpipe": {
@@ -15907,6 +15923,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-chat-with-data-compared",
         "title": "Local AI Chat With Your Data: Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-chat-with-data-compared",
@@ -15960,17 +15984,9 @@
         "url": "/power-local-llm/bloks-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "brainsoup-review",
-        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
-        "url": "/power-local-llm/brainsoup-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 378,
+    "totalCount": 379,
     "capped": true
   },
   "Qdrant": {
@@ -21261,6 +21277,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llm-vision-review",
         "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
         "url": "/power-local-llm/llm-vision-review",
@@ -21268,7 +21292,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "GPT Researcher": {
