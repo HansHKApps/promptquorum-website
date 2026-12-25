@@ -16,6 +16,7 @@ at each step; this is the checklist that ties them together in order.
 - `~/.claude/skills/risk-checker/SKILL.md` — legal/reputational gate (`/risk-checker`)
 - `docs/ARTICLE_SCAFFOLD_2026.md` — canonical article field order
 - Repo `CLAUDE.md` — freshness tier, no year/month in slugs, GEO rules
+- `docs/NAME_SEARCH_TITLES.md` — title, fact file and "Before you install" section for app reviews
 
 ## Before starting
 
@@ -109,6 +110,8 @@ section linking 2–4 same-sub-segment reviews, and version stated via `pqReview
 the `ToolRecord` (never hand-typed — `validate-app-versions.mjs` enforces the match).
 
 **Original source and nugget (owner rule 2026-12-24, mandatory for every new page).** Run `docs/PAGE_UPDATER.md` Steps 0.3 and 0.4 while writing: set `originalSource` (the app's official page) and `nugget` (what that page does not lead with, or `'none-found'`) in the EN block. With a nugget, the title is the app name plus the nugget, the description gives a second fact, and the first screen answers it. Without one, never invent one.
+
+**Name searches.** Every new app review also follows `docs/NAME_SEARCH_TITLES.md`: research its five questions, save the fact file, and add the "Before you install" section.
 
 File: `src/lib/power-local-llm/articles/<slug>.ts` (EN block only at this stage).
 Register in `src/lib/power-local-llm/slugs.ts` + `articles-barrel.ts`.
