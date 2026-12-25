@@ -5883,5 +5883,65 @@
     "cluster": "power-local-llm",
     "urlSlug": "inferpal-review",
     "url": "/power-local-llm/inferpal-review"
+  },
+  "cogitae": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cogitae-review",
+    "url": "/power-local-llm/cogitae-review"
+  },
+  "inferencer": {
+    "cluster": "power-local-llm",
+    "urlSlug": "inferencer-review",
+    "url": "/power-local-llm/inferencer-review"
+  },
+  "ownai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ownai-review",
+    "url": "/power-local-llm/ownai-review"
+  },
+  "quobi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "quobi-review",
+    "url": "/power-local-llm/quobi-review"
+  },
+  "verzeta-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "verzeta-studio-review",
+    "url": "/power-local-llm/verzeta-studio-review"
+  },
+  "biscotti": {
+    "cluster": "power-local-llm",
+    "urlSlug": "biscotti-review",
+    "url": "/power-local-llm/biscotti-review"
+  },
+  "typewhisper": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typewhisper-review",
+    "url": "/power-local-llm/typewhisper-review"
+  },
+  "hyperwhisper": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hyperwhisper-review",
+    "url": "/power-local-llm/hyperwhisper-review"
+  },
+  "tuxtalk": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tuxtalk-review",
+    "url": "/power-local-llm/tuxtalk-review"
+  },
+  "voconly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voconly-review",
+    "url": "/power-local-llm/voconly-review"
+  },
+  "vocaphone": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocaphone-review",
+    "url": "/power-local-llm/vocaphone-review"
+  },
+  "fregata": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fregata-review",
+    "url": "/power-local-llm/fregata-review"
   }
 }

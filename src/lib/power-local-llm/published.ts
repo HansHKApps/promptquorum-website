@@ -1640,6 +1640,18 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'backglance-review',
   'grux-ai-review',
   'inferpal-review',
+  'cogitae-review',
+  'inferencer-review',
+  'ownai-review',
+  'quobi-review',
+  'verzeta-studio-review',
+  'biscotti-review',
+  'typewhisper-review',
+  'hyperwhisper-review',
+  'tuxtalk-review',
+  'voconly-review',
+  'vocaphone-review',
+  'fregata-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

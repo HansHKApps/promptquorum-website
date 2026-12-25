@@ -792,6 +792,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'fregata-review',
       'tonguetype-review',
       'nosia-review',
       'reply-better-ai-review',
@@ -965,6 +966,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-blue-50 text-blue-700 border-blue-200',
     colorDot: 'bg-blue-400',
     slugs: [
+      'inferencer-review',
       'mlx-studio-review',
       'tierlm-review',
       'quo-review',
@@ -1203,6 +1205,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'verzeta-studio-review',
+      'ownai-review',
       'grux-ai-review',
       'openskydive-review',
       'deskdive-review',
@@ -1644,6 +1648,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'cogitae-review',
       'backglance-review',
       'toshllm-review',
       'screenmind-review',
@@ -1794,6 +1799,13 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'vocaphone-review',
+      'voconly-review',
+      'tuxtalk-review',
+      'hyperwhisper-review',
+      'typewhisper-review',
+      'biscotti-review',
+      'quobi-review',
       'hitoku-draft-review',
       'shiyin-review',
       'enviouswispr-review',

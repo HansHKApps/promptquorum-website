@@ -1193,6 +1193,18 @@ import { app as app_mlx_studio } from './apps/mlx-studio'
 import { app as app_backglance } from './apps/backglance'
 import { app as app_grux_ai } from './apps/grux-ai'
 import { app as app_inferpal } from './apps/inferpal'
+import { app as app_cogitae } from './apps/cogitae'
+import { app as app_inferencer } from './apps/inferencer'
+import { app as app_ownai } from './apps/ownai'
+import { app as app_quobi } from './apps/quobi'
+import { app as app_verzeta_studio } from './apps/verzeta-studio'
+import { app as app_biscotti } from './apps/biscotti'
+import { app as app_typewhisper } from './apps/typewhisper'
+import { app as app_hyperwhisper } from './apps/hyperwhisper'
+import { app as app_tuxtalk } from './apps/tuxtalk'
+import { app as app_voconly } from './apps/voconly'
+import { app as app_vocaphone } from './apps/vocaphone'
+import { app as app_fregata } from './apps/fregata'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2374,6 +2386,18 @@ export const localAiApps: ToolRecord[] = [
   app_backglance,
   app_grux_ai,
   app_inferpal,
+  app_cogitae,
+  app_inferencer,
+  app_ownai,
+  app_quobi,
+  app_verzeta_studio,
+  app_biscotti,
+  app_typewhisper,
+  app_hyperwhisper,
+  app_tuxtalk,
+  app_voconly,
+  app_vocaphone,
+  app_fregata,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
