@@ -109,6 +109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
       { label: 'Lekh AI: On-Device Chat, Image Tools and a Local Server (Not Benchmarked)', anchor: '#lekh-ai' },
       { label: 'Colloqio: On-Device AI Companion and Journal (Not Benchmarked)', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data (Not Benchmarked)', anchor: '#nobodywho-chat' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -702,6 +703,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data (Not Benchmarked)',
+        content:
+          '**NobodyWho Chat is a free, open-source iPhone and iPad app that runs a downloaded model on the device, listed as [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350).** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+        items: [
+          '**Models and features:** The [maker post](https://www.nobodywho.ai/posts/nobodywho-chat-app) names Gemma 4, Ministral, Granite, LFM and Qwen among the models you download inside the app. The maker also describes image and audio input on multimodal models, voice features and tool calling on selected models. The model list the app reads offered chat models of roughly 0.5 to 3.8 GB when checked.',
+          '**Where your text goes:** According to the [privacy policy](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), conversations are processed and stored on the phone. Anonymous crash reports and performance data for a sample of sessions go to the diagnostics service Sentry; they include the error type, app and OS version, device model and model name, not your messages. The policy describes no switch for these reports.',
+          '**Web search:** It is off until you switch it on. Short search queries then go to DuckDuckGo, Brave Search or Mojeek, and the app loads result pages from those websites.',
+          '**Requirements and price:** iOS or iPadOS 16.4 or later. Free, with no account or subscription. The App Store lists English, Danish, French, Portuguese and Spanish. The app [filters models by device memory](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts).',
+          '**Licence and import:** The [app code](https://github.com/nobodywho-ooo/NobodyWho-Chat) is published under EUPL-1.2. The README and store listings mention no import of your own model files.',
+          '**Install path:** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350). Last update: version 1.6.2 on 21 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the store listings, the repository, the privacy policy and the maker post, read on 25 December 2026; PromptQuorum did not test NobodyWho Chat on a phone. Full notes: [NobodyWho Chat review](/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
@@ -1009,6 +1030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
       { label: 'Lekh AI: Chat auf dem Gerät, Bildwerkzeuge und lokaler Server (nicht gemessen)', anchor: '#lekh-ai' },
       { label: 'Colloqio: KI-Begleiter und Tagebuch auf dem Gerät (nicht gemessen)', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet (nicht gemessen)', anchor: '#nobodywho-chat' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1602,6 +1624,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet (nicht gemessen)',
+        content:
+          '**NobodyWho Chat ist eine kostenlose Open-Source-App für iPhone und iPad, die ein heruntergeladenes Modell auf dem Gerät ausführt; im Store heißt sie [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350).** Die App kam nach dem Hauptvergleich hinzu, steht deshalb nicht in der Vergleichstabelle, und wir haben sie nicht auf unseren Testgeräten gemessen.',
+        items: [
+          '**Modelle und Funktionen:** Der [Beitrag des Anbieters](https://www.nobodywho.ai/posts/nobodywho-chat-app) nennt Gemma 4, Ministral, Granite, LFM und Qwen unter den Modellen, die Sie in der App herunterladen. Der Anbieter beschreibt außerdem Bild- und Audioeingabe bei multimodalen Modellen, Sprachfunktionen und Tool-Aufrufe bei ausgewählten Modellen. Die Modellliste, die die App liest, bot beim Prüfen Chat-Modelle von etwa 0,5 bis 3,8 GB an.',
+          '**Wohin Ihr Text geht:** Laut [Datenschutzerklärung](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/) werden Unterhaltungen auf dem Smartphone verarbeitet und gespeichert. Anonyme Absturzberichte und Leistungsdaten eines Teils der Sitzungen gehen an den Diagnosedienst Sentry; sie enthalten Fehlertyp, App- und Betriebssystemversion, Gerätemodell und Modellname, nicht Ihre Nachrichten. Einen Schalter für diese Berichte beschreibt die Erklärung nicht.',
+          '**Websuche:** Sie ist aus, bis Sie sie einschalten. Dann gehen kurze Suchanfragen an DuckDuckGo, Brave Search oder Mojeek, und die App lädt Ergebnisseiten von den jeweiligen Websites.',
+          '**Voraussetzungen und Preis:** iOS oder iPadOS 16.4 oder neuer. Kostenlos, ohne Konto und Abo. Der App Store nennt Englisch, Dänisch, Französisch, Portugiesisch und Spanisch; Deutsch ist nicht aufgeführt. Die App [filtert Modelle nach Gerätespeicher](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts).',
+          '**Lizenz und Import:** Der [App-Code](https://github.com/nobodywho-ooo/NobodyWho-Chat) steht unter EUPL-1.2. README und Store-Einträge erwähnen keinen Import eigener Modelldateien.',
+          '**Installation:** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350). Letztes Update: Version 1.6.2 am 21. Dezember 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus den Store-Einträgen, dem Repository, der Datenschutzerklärung und dem Beitrag des Anbieters, gelesen am 25. Dezember 2026; PromptQuorum hat NobodyWho Chat nicht auf einem Smartphone getestet. Mehr dazu: [NobodyWho Chat im Check](/de/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
@@ -1917,6 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
       { label: 'Lekh AI：端末上のチャット、画像ツール、ローカルサーバー（未計測）', anchor: '#lekh-ai' },
       { label: 'Colloqio：端末上のAIコンパニオンとジャーナル（未計測）', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット（未計測）', anchor: '#nobodywho-chat' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -2510,6 +2553,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット（未計測）',
+        content:
+          '**NobodyWho Chatは、ダウンロードしたモデルを端末上で動かすiPhone・iPad向けの無料オープンソースアプリです。ストアでの名称は[Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350)です。**本編の比較の後に追加したため比較表には含まれず、テスト端末での計測もしていません。',
+        items: [
+          '**モデルと機能:** [開発元の記事](https://www.nobodywho.ai/posts/nobodywho-chat-app)は、アプリ内でダウンロードするモデルとしてGemma 4、Ministral、Granite、LFM、Qwenなどを挙げています。開発元はほかに、マルチモーダルモデルでの画像・音声入力、音声機能、一部モデルでのツール呼び出しを説明しています。アプリが読み込むモデル一覧には、確認時点で約0.5〜3.8GBのチャットモデルがありました。',
+          '**テキストの行き先:** [プライバシーポリシー](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)によると、会話はスマホ上で処理・保存されます。匿名のクラッシュレポートと一部セッションの性能データは診断サービスのSentryに送られます。内容はエラーの種類、アプリとOSのバージョン、端末の機種、使用モデル名で、メッセージは含まれません。このレポートを止める設定は、ポリシーに記載されていません。',
+          '**ウェブ検索:** 自分でオンにするまで無効です。オンにすると短い検索語がDuckDuckGo、Brave Search、Mojeekに送られ、その後アプリが該当サイトから結果ページを読み込みます。',
+          '**要件と価格:** iOSまたはiPadOS 16.4以降。無料で、アカウントもサブスクリプションも不要です。App Storeの掲載言語は英語、デンマーク語、フランス語、ポルトガル語、スペイン語で、日本語はありません。アプリは[端末のメモリに応じてモデルを絞り込みます](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts)。',
+          '**ライセンスと読み込み:** [アプリのコード](https://github.com/nobodywho-ooo/NobodyWho-Chat)はEUPL-1.2で公開されています。READMEとストア掲載には、自分のモデルファイルの読み込みについての記載はありません。',
+          '**入手方法:** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350)。最終更新は2026年12月21日のバージョン1.6.2です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の情報はストアの掲載内容、リポジトリ、プライバシーポリシー、開発元の記事に基づきます（2026年12月25日確認）。PromptQuorumはNobodyWho Chatをスマホで検証していません。詳しくは[NobodyWho Chatレビュー](/ja/power-local-llm/nobodywho-chat-review)をご覧ください。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
@@ -2817,6 +2880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
       { label: 'Lekh AI : chat sur l’appareil, outils d’image et serveur local (non mesuré)', anchor: '#lekh-ai' },
       { label: 'Colloqio : compagnon IA et journal sur l’appareil (non mesuré)', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage (non mesuré)', anchor: '#nobodywho-chat' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -3410,6 +3474,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage (non mesuré)',
+        content:
+          '**NobodyWho Chat est une application gratuite et open source pour iPhone et iPad qui exécute sur l’appareil un modèle téléchargé ; la boutique la nomme [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350).** Elle a été ajoutée après la comparaison principale : elle ne figure donc pas dans le tableau, et nous ne l’avons pas mesurée sur nos téléphones de test.',
+        items: [
+          '**Modèles et fonctions :** le [billet de l’éditeur](https://www.nobodywho.ai/posts/nobodywho-chat-app) cite Gemma 4, Ministral, Granite, LFM et Qwen parmi les modèles à télécharger dans l’application. L’éditeur décrit aussi l’entrée d’images et d’audio sur les modèles multimodaux, des fonctions vocales et l’appel d’outils sur certains modèles. La liste de modèles lue par l’application proposait, lors de notre vérification, des modèles de chat d’environ 0,5 à 3,8 Go.',
+          '**Où va votre texte :** selon la [politique de confidentialité](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), les conversations sont traitées et stockées sur le téléphone. Des rapports de plantage anonymes et des données de performance d’un échantillon de sessions sont envoyés au service de diagnostic Sentry ; ils contiennent le type d’erreur, la version de l’application et du système, le modèle d’appareil et le nom du modèle, pas vos messages. La politique ne décrit aucun réglage pour les désactiver.',
+          '**Recherche web :** elle reste désactivée tant que vous ne l’activez pas. De courtes requêtes partent alors vers DuckDuckGo, Brave Search ou Mojeek, puis l’application charge des pages de résultats depuis les sites concernés.',
+          '**Configuration et prix :** iOS ou iPadOS 16.4 ou version ultérieure. Gratuite, sans compte ni abonnement. L’App Store indique l’anglais, le danois, le français, le portugais et l’espagnol. L’application [filtre les modèles selon la mémoire de l’appareil](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts).',
+          '**Licence et import :** le [code de l’application](https://github.com/nobodywho-ooo/NobodyWho-Chat) est publié sous EUPL-1.2. Le README et les fiches des boutiques ne mentionnent pas d’import de vos propres fichiers de modèle.',
+          '**Installation :** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350). Dernière mise à jour : version 1.6.2 le 21 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent des fiches des boutiques, du dépôt, de la politique de confidentialité et du billet de l’éditeur, consultés le 25 décembre 2026 ; PromptQuorum n’a pas testé NobodyWho Chat sur un téléphone. Détails : [test de NobodyWho Chat](/fr/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
@@ -3717,6 +3801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
       { label: 'Lekh AI：设备端聊天、图像工具与本地服务器（未测速）', anchor: '#lekh-ai' },
       { label: 'Colloqio：设备端 AI 陪伴与日记（未测速）', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用（未实测）', anchor: '#nobodywho-chat' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -4310,6 +4395,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用（未实测）',
+        content:
+          '**NobodyWho Chat 是一款免费开源的 iPhone 和 iPad 应用，在设备上运行下载的模型，应用商店中的名称为 [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350)。**它是在主对比完成之后加入的，因此不在对比表中，我们也没有在测试手机上实测。',
+        items: [
+          '**模型与功能：**[开发者文章](https://www.nobodywho.ai/posts/nobodywho-chat-app)列出的可在应用内下载的模型包括 Gemma 4、Ministral、Granite、LFM 和 Qwen。开发者还介绍了多模态模型的图片和音频输入、语音功能，以及部分模型的工具调用。应用读取的模型清单在查阅时提供约 0.5 至 3.8 GB 的聊天模型。',
+          '**您的文本去向：**根据[隐私政策](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)，对话在手机上处理和保存。匿名崩溃报告以及部分会话的性能数据会发送给诊断服务 Sentry，内容包括错误类型、应用和系统版本、设备型号和所用模型名称，不包括您的消息。政策中没有说明可关闭这些报告的开关。',
+          '**网页搜索：**默认关闭，需手动开启。开启后，简短的搜索词会发送给 DuckDuckGo、Brave Search 或 Mojeek，应用随后从相应网站加载结果页面。',
+          '**要求与价格：**需 iOS 或 iPadOS 16.4 及以上。免费，无需账号，也没有订阅。App Store 列出的语言为英语、丹麦语、法语、葡萄牙语和西班牙语，不含中文。应用会[按设备内存筛选模型](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts)。',
+          '**许可与导入：**[应用代码](https://github.com/nobodywho-ooo/NobodyWho-Chat)以 EUPL-1.2 发布。README 和商店页面没有提到可导入自己的模型文件。',
+          '**安装方式：**[App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350)。最近更新：2026年12月21日发布 1.6.2 版。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自应用商店页面、代码仓库、隐私政策和开发者文章，查阅日期为2026年12月25日；PromptQuorum 没有在手机上测试过 NobodyWho Chat。详见 [NobodyWho Chat 评测](/zh/power-local-llm/nobodywho-chat-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
@@ -4617,6 +4722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
       { label: 'Lekh AI: chat en el dispositivo, herramientas de imagen y servidor local (sin medir)', anchor: '#lekh-ai' },
       { label: 'Colloqio: compañero de IA y diario en el dispositivo (sin medir)', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos (sin medir)', anchor: '#nobodywho-chat' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -5210,6 +5316,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos (sin medir)',
+        content:
+          '**NobodyWho Chat es una app gratuita y de código abierto para iPhone y iPad que ejecuta en el dispositivo un modelo descargado; en la tienda figura como [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350).** Se añadió después de la comparativa principal, por lo que no está en la tabla y no la hemos medido en nuestros teléfonos de prueba.',
+        items: [
+          '**Modelos y funciones:** la [publicación del desarrollador](https://www.nobodywho.ai/posts/nobodywho-chat-app) cita Gemma 4, Ministral, Granite, LFM y Qwen entre los modelos que se descargan dentro de la app. El desarrollador describe además entrada de imágenes y audio en modelos multimodales, funciones de voz y llamadas a herramientas en algunos modelos. La lista de modelos que lee la app ofrecía, al consultarla, modelos de chat de entre 0,5 y 3,8 GB aproximadamente.',
+          '**Adónde va tu texto:** según la [política de privacidad](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), las conversaciones se procesan y guardan en el teléfono. Los informes de fallos anónimos y los datos de rendimiento de una muestra de sesiones van al servicio de diagnóstico Sentry; incluyen el tipo de error, la versión de la app y del sistema, el modelo del dispositivo y el nombre del modelo, no tus mensajes. La política no describe ningún interruptor para estos informes.',
+          '**Búsqueda web:** está desactivada hasta que la actives. Entonces las consultas cortas van a DuckDuckGo, Brave Search o Mojeek, y la app carga páginas de resultados desde esos sitios.',
+          '**Requisitos y precio:** iOS o iPadOS 16.4 o posterior. Gratis, sin cuenta ni suscripción. La App Store indica inglés, danés, francés, portugués y español. La app [filtra los modelos según la memoria del dispositivo](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts).',
+          '**Licencia e importación:** el [código de la app](https://github.com/nobodywho-ooo/NobodyWho-Chat) se publica bajo EUPL-1.2. El README y las fichas de las tiendas no mencionan la importación de archivos de modelo propios.',
+          '**Instalación:** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350). Última actualización: versión 1.6.2 el 21 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de las fichas de las tiendas, el repositorio, la política de privacidad y la publicación del desarrollador, consultados el 25 de diciembre de 2026; PromptQuorum no ha probado NobodyWho Chat en un teléfono. Más detalles: [análisis de NobodyWho Chat](/es/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
@@ -5517,6 +5643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
       { label: 'Lekh AI: 기기 내 채팅, 이미지 도구, 로컬 서버(미측정)', anchor: '#lekh-ai' },
       { label: 'Colloqio: 기기 내 AI 컴패니언과 일기(미측정)', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱 (미측정)', anchor: '#nobodywho-chat' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -6112,6 +6239,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱 (미측정)',
+        content:
+          '**NobodyWho Chat은 내려받은 모델을 기기에서 실행하는 iPhone·iPad용 무료 오픈소스 앱으로, 스토어에는 [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350)로 등록되어 있습니다.** 본 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트용 휴대폰에서 측정하지 않았습니다.',
+        items: [
+          '**모델과 기능:** [개발사 게시글](https://www.nobodywho.ai/posts/nobodywho-chat-app)은 앱에서 내려받는 모델로 Gemma 4, Ministral, Granite, LFM, Qwen 등을 듭니다. 개발사는 멀티모달 모델의 이미지·오디오 입력, 음성 기능, 일부 모델의 도구 호출도 설명합니다. 앱이 읽는 모델 목록에는 확인 당시 약 0.5~3.8 GB 크기의 채팅 모델이 있었습니다.',
+          '**입력한 텍스트가 가는 곳:** [개인정보처리방침](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)에 따르면 대화는 휴대폰에서 처리되고 저장됩니다. 익명 충돌 보고서와 일부 세션의 성능 데이터는 진단 서비스 Sentry로 전송됩니다. 오류 유형, 앱과 OS 버전, 기기 모델, 사용 중인 모델 이름이 포함되며 메시지는 포함되지 않습니다. 이 보고를 끄는 설정은 방침에 나와 있지 않습니다.',
+          '**웹 검색:** 직접 켜기 전에는 꺼져 있습니다. 켜면 짧은 검색어가 DuckDuckGo, Brave Search 또는 Mojeek으로 전송되고, 앱이 해당 웹사이트에서 결과 페이지를 불러옵니다.',
+          '**요구 사항과 가격:** iOS 또는 iPadOS 16.4 이상. 무료이며 계정과 구독이 없습니다. App Store에 표시된 언어는 영어, 덴마크어, 프랑스어, 포르투갈어, 스페인어이며 한국어는 없습니다. 앱은 [기기 메모리에 따라 모델을 걸러냅니다](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts).',
+          '**라이선스와 가져오기:** [앱 코드](https://github.com/nobodywho-ooo/NobodyWho-Chat)는 EUPL-1.2로 공개되어 있습니다. README와 스토어 설명에는 직접 가진 모델 파일을 가져오는 기능에 대한 언급이 없습니다.',
+          '**설치 방법:** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350). 최근 업데이트: 2026년 12월 21일 버전 1.6.2.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 스토어 페이지, 저장소, 개인정보처리방침, 개발사 게시글을 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 NobodyWho Chat을 테스트하지 않았습니다. 자세한 내용은 [NobodyWho Chat 리뷰](/ko/power-local-llm/nobodywho-chat-review)를 참고하세요.',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
@@ -6422,6 +6569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
       { label: 'Lekh AI: chat no dispositivo, ferramentas de imagem e servidor local (não medido)', anchor: '#lekh-ai' },
       { label: 'Colloqio: companheiro de IA e diário no dispositivo (não medido)', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat: chat offline que ainda envia dados de falhas (não medido)', anchor: '#nobodywho-chat' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -7015,6 +7163,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: chat offline que ainda envia dados de falhas (não medido)',
+        content:
+          '**NobodyWho Chat é um app gratuito e de código aberto para iPhone e iPad que executa no aparelho um modelo baixado; na loja aparece como [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350).** Ele foi adicionado depois da comparação principal, por isso não está na tabela, e não o medimos em nossos celulares de teste.',
+        items: [
+          '**Modelos e recursos:** a [publicação do desenvolvedor](https://www.nobodywho.ai/posts/nobodywho-chat-app) cita Gemma 4, Ministral, Granite, LFM e Qwen entre os modelos baixados dentro do app. O desenvolvedor também descreve entrada de imagem e áudio em modelos multimodais, recursos de voz e chamada de ferramentas em alguns modelos. A lista de modelos lida pelo app oferecia, na consulta, modelos de chat de cerca de 0,5 a 3,8 GB.',
+          '**Para onde vai o seu texto:** segundo a [política de privacidade](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), as conversas são processadas e armazenadas no celular. Relatórios anônimos de falhas e dados de desempenho de uma amostra de sessões vão para o serviço de diagnóstico Sentry; incluem o tipo de erro, a versão do app e do sistema, o modelo do aparelho e o nome do modelo, não as suas mensagens. A política não descreve nenhuma opção para desativar esses relatórios.',
+          '**Busca na web:** fica desativada até você ativá-la. Então consultas curtas vão para DuckDuckGo, Brave Search ou Mojeek, e o app carrega páginas de resultado desses sites.',
+          '**Requisitos e preço:** iOS ou iPadOS 16.4 ou mais recente. Gratuito, sem conta nem assinatura. A App Store lista inglês, dinamarquês, francês, português e espanhol. O app [filtra os modelos conforme a memória do aparelho](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts).',
+          '**Licença e importação:** o [código do app](https://github.com/nobodywho-ooo/NobodyWho-Chat) é publicado sob EUPL-1.2. O README e as páginas das lojas não mencionam a importação de arquivos de modelo próprios.',
+          '**Instalação:** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350). Última atualização: versão 1.6.2 em 21 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm das páginas das lojas, do repositório, da política de privacidade e da publicação do desenvolvedor, lidos em 25 de dezembro de 2026; a PromptQuorum não testou o NobodyWho Chat em um celular. Mais detalhes: [análise do NobodyWho Chat](/pt/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
@@ -7322,6 +7490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
       { label: 'Lekh AI: دردشة على الجهاز وأدوات صور وخادم محلي (لم يُقَس)', anchor: '#lekh-ai' },
       { label: 'Colloqio: رفيق ذكاء اصطناعي ويوميات على الجهاز (لم يُقَس)', anchor: '#colloqio' },
+      { label: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال (لم يُقَس)', anchor: '#nobodywho-chat' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -7912,6 +8081,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'التفاصيل أعلاه مصدرها صفحة App Store وموقع الصانع؛ ولم تختبر PromptQuorum تطبيق Colloqio على هاتف. Colloqio ليس نصيحة طبية ولا رعاية طبية. التفاصيل الكاملة: [مراجعة Colloqio](/ar/power-local-llm/colloqio-review).',
+          },
+        ],
+      },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال (لم يُقَس)',
+        content:
+          '**NobodyWho Chat تطبيق مجاني مفتوح المصدر لهاتف iPhone وجهاز iPad يشغّل على الجهاز نموذجًا تنزّله، واسمه في المتجر [Local AI by NobodyWho](https://apps.apple.com/us/app/nobodywho-chat/id6781001350).** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة، ولم نقسه على هواتف الاختبار لدينا.',
+        items: [
+          '**النماذج والميزات:** يذكر [منشور المطوّر](https://www.nobodywho.ai/posts/nobodywho-chat-app) نماذج Gemma 4 وMinistral وGranite وLFM وQwen ضمن النماذج التي تنزّلها داخل التطبيق. ويصف المطوّر أيضًا إدخال الصور والصوت في النماذج متعددة الوسائط، وميزات صوتية، واستدعاء الأدوات في نماذج محددة. وعند الاطلاع عرضت قائمة النماذج التي يقرأها التطبيق نماذج دردشة بحجم يتراوح تقريبًا بين 0.5 و3.8 غيغابايت.',
+          '**أين يذهب نصك:** وفقًا لـ[سياسة الخصوصية](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)، تُعالج المحادثات وتُخزَّن على الهاتف. وتُرسل تقارير أعطال مجهولة وبيانات أداء لعينة من الجلسات إلى خدمة التشخيص Sentry، وتشمل نوع الخطأ وإصدار التطبيق ونظام التشغيل وطراز الجهاز واسم النموذج، لا رسائلك. ولا تصف السياسة أي خيار لإيقاف هذه التقارير.',
+          '**البحث على الويب:** يبقى متوقفًا إلى أن تشغّله. عندها تُرسل استعلامات قصيرة إلى DuckDuckGo أو Brave Search أو Mojeek، ثم يحمّل التطبيق صفحات النتائج من تلك المواقع.',
+          '**المتطلبات والسعر:** يتطلب iOS أو iPadOS 16.4 أو أحدث. مجاني، دون حساب أو اشتراك. يذكر App Store الإنجليزية والدنماركية والفرنسية والبرتغالية والإسبانية، وليست العربية ضمنها. ويقوم التطبيق بـ[تصفية النماذج حسب ذاكرة الجهاز](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts).',
+          '**الترخيص والاستيراد:** [شفرة التطبيق](https://github.com/nobodywho-ooo/NobodyWho-Chat) منشورة برخصة EUPL-1.2. ولا يذكر ملف README ولا صفحتا المتجرين استيراد ملفات نماذجك الخاصة.',
+          '**طريقة التثبيت:** [App Store](https://apps.apple.com/us/app/nobodywho-chat/id6781001350). آخر تحديث: الإصدار 1.6.2 في 21 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه من صفحتي المتجرين والمستودع وسياسة الخصوصية ومنشور المطوّر، وقد قُرئت في 25 ديسمبر 2026؛ لم تختبر PromptQuorum تطبيق NobodyWho Chat على هاتف. التفاصيل في [مراجعة NobodyWho Chat](/ar/power-local-llm/nobodywho-chat-review).',
           },
         ],
       },

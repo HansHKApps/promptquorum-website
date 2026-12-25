@@ -3508,5 +3508,100 @@
     "cluster": "power-local-llm",
     "urlSlug": "transcribe-offline-review",
     "url": "/power-local-llm/transcribe-offline-review"
+  },
+  "open-assistant": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-assistant-review",
+    "url": "/power-local-llm/open-assistant-review"
+  },
+  "llm-router": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llm-router-review",
+    "url": "/power-local-llm/llm-router-review"
+  },
+  "remembra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "remembra-review",
+    "url": "/power-local-llm/remembra-review"
+  },
+  "voxkey": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voxkey-review",
+    "url": "/power-local-llm/voxkey-review"
+  },
+  "pathrule": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pathrule-review",
+    "url": "/power-local-llm/pathrule-review"
+  },
+  "audiobud": {
+    "cluster": "power-local-llm",
+    "urlSlug": "audiobud-review",
+    "url": "/power-local-llm/audiobud-review"
+  },
+  "captain-memo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "captain-memo-review",
+    "url": "/power-local-llm/captain-memo-review"
+  },
+  "napari-chat-assistant": {
+    "cluster": "power-local-llm",
+    "urlSlug": "napari-chat-assistant-review",
+    "url": "/power-local-llm/napari-chat-assistant-review"
+  },
+  "palace": {
+    "cluster": "power-local-llm",
+    "urlSlug": "palace-review",
+    "url": "/power-local-llm/palace-review"
+  },
+  "personalclaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "personalclaw-review",
+    "url": "/power-local-llm/personalclaw-review"
+  },
+  "diariz": {
+    "cluster": "power-local-llm",
+    "urlSlug": "diariz-review",
+    "url": "/power-local-llm/diariz-review"
+  },
+  "nox": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nox-review",
+    "url": "/power-local-llm/nox-review"
+  },
+  "aiursoft-ollama-gateway": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aiursoft-ollama-gateway-review",
+    "url": "/power-local-llm/aiursoft-ollama-gateway-review"
+  },
+  "nobodywho-chat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nobodywho-chat-review",
+    "url": "/power-local-llm/nobodywho-chat-review"
+  },
+  "llm-fw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llm-fw-review",
+    "url": "/power-local-llm/llm-fw-review"
+  },
+  "qube": {
+    "cluster": "power-local-llm",
+    "urlSlug": "qube-review",
+    "url": "/power-local-llm/qube-review"
+  },
+  "holdspeak": {
+    "cluster": "power-local-llm",
+    "urlSlug": "holdspeak-review",
+    "url": "/power-local-llm/holdspeak-review"
+  },
+  "marbor": {
+    "cluster": "power-local-llm",
+    "urlSlug": "marbor-review",
+    "url": "/power-local-llm/marbor-review"
+  },
+  "next-wiki": {
+    "cluster": "power-local-llm",
+    "urlSlug": "next-wiki-review",
+    "url": "/power-local-llm/next-wiki-review"
   }
 }

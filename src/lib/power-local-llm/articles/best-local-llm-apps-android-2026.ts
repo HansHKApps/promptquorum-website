@@ -98,6 +98,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
       { label: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server (Not Benchmarked)', anchor: '#seekerclaw' },
       { label: 'Jenny: Phone Agent Whose GitHub APK Can Use Your Own Model Server (Not Benchmarked)', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data (Not Benchmarked)', anchor: '#nobodywho-chat' },
       { label: 'Android Fragmentation: Storage, RAM, and Background Limits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload and Termux Paths', anchor: '#sideload-paths' },
@@ -660,6 +661,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data (Not Benchmarked)',
+        content:
+          '**NobodyWho Chat is a free, open-source Android app that runs a downloaded model on the phone, listed as [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+        items: [
+          '**Models and features:** The [maker post](https://www.nobodywho.ai/posts/nobodywho-chat-app) names Gemma 4, Ministral, Granite, LFM and Qwen among the models you download inside the app. The maker also describes image and audio input on multimodal models, voice features and tool calling on selected models. The model list the app reads offered chat models of roughly 0.5 to 3.8 GB when checked.',
+          '**Where your text goes:** According to the [privacy policy](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), conversations are processed and stored on the phone. Anonymous crash reports and performance data for a sample of sessions go to the diagnostics service Sentry; they include the error type, app and OS version, device model and model name, not your messages. The policy describes no switch for these reports. Google Play lists app information and performance data as collected and possibly shared.',
+          '**Web search:** It is off until you switch it on. Short search queries then go to DuckDuckGo, Brave Search or Mojeek, and the app loads result pages from those websites.',
+          '**Requirements and price:** Free, with no account or subscription. We found no stated Android requirements on the pages read; the app [filters models by device memory](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts). The App Store listing names English, Danish, French, Portuguese and Spanish as languages.',
+          '**Licence and import:** The [app code](https://github.com/nobodywho-ooo/NobodyWho-Chat) is published under EUPL-1.2. The README and store listings mention no import of your own model files.',
+          '**Install path:** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile). The listing was last updated on 17 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the store listings, the repository, the privacy policy and the maker post, read on 25 December 2026; PromptQuorum did not test NobodyWho Chat on a phone. Full notes: [NobodyWho Chat review](/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android Fragmentation: Storage, RAM, and Background Limits',
@@ -945,6 +966,7 @@ snippetBlocks: [
       { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
       { label: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server (nicht gemessen)', anchor: '#seekerclaw' },
       { label: 'Jenny: Smartphone-Agent, dessen GitHub-APK Ihren eigenen Modellserver nutzen kann (nicht gemessen)', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet (nicht gemessen)', anchor: '#nobodywho-chat' },
       { label: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload- und Termux-Wege', anchor: '#sideload-paths' },
@@ -1506,6 +1528,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet (nicht gemessen)',
+        content:
+          '**NobodyWho Chat ist eine kostenlose Open-Source-App für Android, die ein heruntergeladenes Modell auf dem Smartphone ausführt; im Store heißt sie [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Die App kam nach dem Hauptvergleich hinzu, steht deshalb nicht in der Vergleichstabelle, und wir haben sie nicht auf unseren Testgeräten gemessen.',
+        items: [
+          '**Modelle und Funktionen:** Der [Beitrag des Anbieters](https://www.nobodywho.ai/posts/nobodywho-chat-app) nennt Gemma 4, Ministral, Granite, LFM und Qwen unter den Modellen, die Sie in der App herunterladen. Der Anbieter beschreibt außerdem Bild- und Audioeingabe bei multimodalen Modellen, Sprachfunktionen und Tool-Aufrufe bei ausgewählten Modellen. Die Modellliste, die die App liest, bot beim Prüfen Chat-Modelle von etwa 0,5 bis 3,8 GB an.',
+          '**Wohin Ihr Text geht:** Laut [Datenschutzerklärung](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/) werden Unterhaltungen auf dem Smartphone verarbeitet und gespeichert. Anonyme Absturzberichte und Leistungsdaten eines Teils der Sitzungen gehen an den Diagnosedienst Sentry; sie enthalten Fehlertyp, App- und Betriebssystemversion, Gerätemodell und Modellname, nicht Ihre Nachrichten. Einen Schalter für diese Berichte beschreibt die Erklärung nicht. Google Play führt App-Informationen und Leistungsdaten als erhoben und möglicherweise weitergegeben auf.',
+          '**Websuche:** Sie ist aus, bis Sie sie einschalten. Dann gehen kurze Suchanfragen an DuckDuckGo, Brave Search oder Mojeek, und die App lädt Ergebnisseiten von den jeweiligen Websites.',
+          '**Voraussetzungen und Preis:** Kostenlos, ohne Konto und Abo. Auf den gelesenen Seiten fanden wir keine Android-Anforderungen; die App [filtert Modelle nach Gerätespeicher](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts). Der App Store nennt Englisch, Dänisch, Französisch, Portugiesisch und Spanisch als Sprachen; Deutsch ist nicht aufgeführt.',
+          '**Lizenz und Import:** Der [App-Code](https://github.com/nobodywho-ooo/NobodyWho-Chat) steht unter EUPL-1.2. README und Store-Einträge erwähnen keinen Import eigener Modelldateien.',
+          '**Installation:** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile). Der Eintrag wurde zuletzt am 17. Dezember 2026 aktualisiert.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus den Store-Einträgen, dem Repository, der Datenschutzerklärung und dem Beitrag des Anbieters, gelesen am 25. Dezember 2026; PromptQuorum hat NobodyWho Chat nicht auf einem Smartphone getestet. Mehr dazu: [NobodyWho Chat im Check](/de/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits',
@@ -1814,6 +1856,7 @@ snippetBlocks: [
       { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
       { label: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur (non mesuré)', anchor: '#seekerclaw' },
       { label: 'Jenny : agent sur téléphone dont l’APK GitHub peut utiliser votre serveur de modèle (non mesuré)', anchor: '#jenny' },
+      { label: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage (non mesuré)', anchor: '#nobodywho-chat' },
       { label: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan', anchor: '#android-fragmentation' },
       { label: 'Intégration feuille de partage Android', anchor: '#share-sheet' },
       { label: 'Chemins de sideload et Termux : L\'avantage Android', anchor: '#sideload-paths' },
@@ -2375,6 +2418,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage (non mesuré)',
+        content:
+          '**NobodyWho Chat est une application Android gratuite et open source qui exécute sur le téléphone un modèle téléchargé ; la boutique la nomme [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Elle a été ajoutée après la comparaison principale : elle ne figure donc pas dans le tableau, et nous ne l’avons pas mesurée sur nos téléphones de test.',
+        items: [
+          '**Modèles et fonctions :** le [billet de l’éditeur](https://www.nobodywho.ai/posts/nobodywho-chat-app) cite Gemma 4, Ministral, Granite, LFM et Qwen parmi les modèles à télécharger dans l’application. L’éditeur décrit aussi l’entrée d’images et d’audio sur les modèles multimodaux, des fonctions vocales et l’appel d’outils sur certains modèles. La liste de modèles lue par l’application proposait, lors de notre vérification, des modèles de chat d’environ 0,5 à 3,8 Go.',
+          '**Où va votre texte :** selon la [politique de confidentialité](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), les conversations sont traitées et stockées sur le téléphone. Des rapports de plantage anonymes et des données de performance d’un échantillon de sessions sont envoyés au service de diagnostic Sentry ; ils contiennent le type d’erreur, la version de l’application et du système, le modèle d’appareil et le nom du modèle, pas vos messages. La politique ne décrit aucun réglage pour les désactiver. Google Play indique que des informations sur l’application et des données de performance sont collectées et peuvent être partagées.',
+          '**Recherche web :** elle reste désactivée tant que vous ne l’activez pas. De courtes requêtes partent alors vers DuckDuckGo, Brave Search ou Mojeek, puis l’application charge des pages de résultats depuis les sites concernés.',
+          '**Configuration et prix :** gratuite, sans compte ni abonnement. Nous n’avons trouvé aucune exigence Android sur les pages lues ; l’application [filtre les modèles selon la mémoire de l’appareil](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts). La fiche App Store indique l’anglais, le danois, le français, le portugais et l’espagnol.',
+          '**Licence et import :** le [code de l’application](https://github.com/nobodywho-ooo/NobodyWho-Chat) est publié sous EUPL-1.2. Le README et les fiches des boutiques ne mentionnent pas d’import de vos propres fichiers de modèle.',
+          '**Installation :** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile). La fiche a été mise à jour pour la dernière fois le 17 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent des fiches des boutiques, du dépôt, de la politique de confidentialité et du billet de l’éditeur, consultés le 25 décembre 2026 ; PromptQuorum n’a pas testé NobodyWho Chat sur un téléphone. Détails : [test de NobodyWho Chat](/fr/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan',
@@ -2664,6 +2727,7 @@ snippetBlocks: [
       { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
       { label: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント（未計測）', anchor: '#seekerclaw' },
       { label: 'Jenny：GitHub版APKなら自前のモデルサーバーを使えるスマホ上のエージェント（未計測）', anchor: '#jenny' },
+      { label: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット（未計測）', anchor: '#nobodywho-chat' },
       { label: 'Android の断片化：ストレージ、RAM、バックグラウンド制限', anchor: '#android-fragmentation' },
       { label: 'Android シェアシート統合', anchor: '#share-sheet' },
       { label: 'サイドロードと Termux パス：Android の利点', anchor: '#sideload-paths' },
@@ -3225,6 +3289,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット（未計測）',
+        content:
+          '**NobodyWho Chatは、ダウンロードしたモデルをスマホ上で動かすAndroid向けの無料オープンソースアプリです。ストアでの名称は[Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)です。**本編の比較の後に追加したため比較表には含まれず、テスト端末での計測もしていません。',
+        items: [
+          '**モデルと機能:** [開発元の記事](https://www.nobodywho.ai/posts/nobodywho-chat-app)は、アプリ内でダウンロードするモデルとしてGemma 4、Ministral、Granite、LFM、Qwenなどを挙げています。開発元はほかに、マルチモーダルモデルでの画像・音声入力、音声機能、一部モデルでのツール呼び出しを説明しています。アプリが読み込むモデル一覧には、確認時点で約0.5〜3.8GBのチャットモデルがありました。',
+          '**テキストの行き先:** [プライバシーポリシー](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)によると、会話はスマホ上で処理・保存されます。匿名のクラッシュレポートと一部セッションの性能データは診断サービスのSentryに送られます。内容はエラーの種類、アプリとOSのバージョン、端末の機種、使用モデル名で、メッセージは含まれません。このレポートを止める設定は、ポリシーに記載されていません。Google Playでは、アプリ情報とパフォーマンスデータが収集され、共有される可能性があると表示されています。',
+          '**ウェブ検索:** 自分でオンにするまで無効です。オンにすると短い検索語がDuckDuckGo、Brave Search、Mojeekに送られ、その後アプリが該当サイトから結果ページを読み込みます。',
+          '**要件と価格:** 無料で、アカウントもサブスクリプションも不要です。確認したページにはAndroidの要件の記載が見つかりませんでした。アプリは[端末のメモリに応じてモデルを絞り込みます](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts)。App Storeの掲載言語は英語、デンマーク語、フランス語、ポルトガル語、スペイン語で、日本語はありません。',
+          '**ライセンスと読み込み:** [アプリのコード](https://github.com/nobodywho-ooo/NobodyWho-Chat)はEUPL-1.2で公開されています。READMEとストア掲載には、自分のモデルファイルの読み込みについての記載はありません。',
+          '**入手方法:** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)。掲載ページの最終更新は2026年12月17日です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の情報はストアの掲載内容、リポジトリ、プライバシーポリシー、開発元の記事に基づきます（2026年12月25日確認）。PromptQuorumはNobodyWho Chatをスマホで検証していません。詳しくは[NobodyWho Chatレビュー](/ja/power-local-llm/nobodywho-chat-review)をご覧ください。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android の断片化：ストレージ、RAM、バックグラウンド制限',
@@ -3530,6 +3614,7 @@ snippetBlocks: [
       { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
       { label: 'SeekerClaw：使用云端模型或自有服务器的手机智能体（未实测）', anchor: '#seekerclaw' },
       { label: 'Jenny：GitHub 版 APK 可使用自有模型服务器的手机智能体（未实测）', anchor: '#jenny' },
+      { label: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用（未实测）', anchor: '#nobodywho-chat' },
       { label: '安卓碎片化：存储、RAM 与后台限制', anchor: '#android-fragmentation' },
       { label: '安卓分享菜单集成', anchor: '#share-sheet' },
       { label: '侧载与 Termux 路径', anchor: '#sideload-paths' },
@@ -4092,6 +4177,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用（未实测）',
+        content:
+          '**NobodyWho Chat 是一款免费开源的安卓应用，在手机上运行下载的模型，应用商店中的名称为 [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)。**它是在主对比完成之后加入的，因此不在对比表中，我们也没有在测试手机上实测。',
+        items: [
+          '**模型与功能：**[开发者文章](https://www.nobodywho.ai/posts/nobodywho-chat-app)列出的可在应用内下载的模型包括 Gemma 4、Ministral、Granite、LFM 和 Qwen。开发者还介绍了多模态模型的图片和音频输入、语音功能，以及部分模型的工具调用。应用读取的模型清单在查阅时提供约 0.5 至 3.8 GB 的聊天模型。',
+          '**您的文本去向：**根据[隐私政策](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)，对话在手机上处理和保存。匿名崩溃报告以及部分会话的性能数据会发送给诊断服务 Sentry，内容包括错误类型、应用和系统版本、设备型号和所用模型名称，不包括您的消息。政策中没有说明可关闭这些报告的开关。Google Play 显示应用信息和性能数据会被收集，并可能被共享。',
+          '**网页搜索：**默认关闭，需手动开启。开启后，简短的搜索词会发送给 DuckDuckGo、Brave Search 或 Mojeek，应用随后从相应网站加载结果页面。',
+          '**要求与价格：**免费，无需账号，也没有订阅。在查阅的页面上未找到安卓系统要求；应用会[按设备内存筛选模型](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts)。App Store 页面列出的语言为英语、丹麦语、法语、葡萄牙语和西班牙语，不含中文。',
+          '**许可与导入：**[应用代码](https://github.com/nobodywho-ooo/NobodyWho-Chat)以 EUPL-1.2 发布。README 和商店页面没有提到可导入自己的模型文件。',
+          '**安装方式：**[Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)。商店页面最近更新于2026年12月17日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自应用商店页面、代码仓库、隐私政策和开发者文章，查阅日期为2026年12月25日；PromptQuorum 没有在手机上测试过 NobodyWho Chat。详见 [NobodyWho Chat 评测](/zh/power-local-llm/nobodywho-chat-review)。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: '安卓碎片化：存储、RAM 与后台限制',
@@ -4377,6 +4482,7 @@ snippetBlocks: [
       { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
       { label: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor (sin medir)', anchor: '#seekerclaw' },
       { label: 'Jenny: agente en el móvil cuya APK de GitHub puede usar tu propio servidor de modelos (sin medir)', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos (sin medir)', anchor: '#nobodywho-chat' },
       { label: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integración con el panel compartir de Android', anchor: '#share-sheet' },
       { label: 'Rutas de sideload y Termux', anchor: '#sideload-paths' },
@@ -4938,6 +5044,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos (sin medir)',
+        content:
+          '**NobodyWho Chat es una app de Android gratuita y de código abierto que ejecuta en el teléfono un modelo descargado; en la tienda figura como [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Se añadió después de la comparativa principal, por lo que no está en la tabla y no la hemos medido en nuestros teléfonos de prueba.',
+        items: [
+          '**Modelos y funciones:** la [publicación del desarrollador](https://www.nobodywho.ai/posts/nobodywho-chat-app) cita Gemma 4, Ministral, Granite, LFM y Qwen entre los modelos que se descargan dentro de la app. El desarrollador describe además entrada de imágenes y audio en modelos multimodales, funciones de voz y llamadas a herramientas en algunos modelos. La lista de modelos que lee la app ofrecía, al consultarla, modelos de chat de entre 0,5 y 3,8 GB aproximadamente.',
+          '**Adónde va tu texto:** según la [política de privacidad](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), las conversaciones se procesan y guardan en el teléfono. Los informes de fallos anónimos y los datos de rendimiento de una muestra de sesiones van al servicio de diagnóstico Sentry; incluyen el tipo de error, la versión de la app y del sistema, el modelo del dispositivo y el nombre del modelo, no tus mensajes. La política no describe ningún interruptor para estos informes. Google Play indica que se recogen, y pueden compartirse, información de la app y datos de rendimiento.',
+          '**Búsqueda web:** está desactivada hasta que la actives. Entonces las consultas cortas van a DuckDuckGo, Brave Search o Mojeek, y la app carga páginas de resultados desde esos sitios.',
+          '**Requisitos y precio:** gratis, sin cuenta ni suscripción. No encontramos requisitos de Android en las páginas consultadas; la app [filtra los modelos según la memoria del dispositivo](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts). La ficha de la App Store indica inglés, danés, francés, portugués y español.',
+          '**Licencia e importación:** el [código de la app](https://github.com/nobodywho-ooo/NobodyWho-Chat) se publica bajo EUPL-1.2. El README y las fichas de las tiendas no mencionan la importación de archivos de modelo propios.',
+          '**Instalación:** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile). La ficha se actualizó por última vez el 17 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de las fichas de las tiendas, el repositorio, la política de privacidad y la publicación del desarrollador, consultados el 25 de diciembre de 2026; PromptQuorum no ha probado NobodyWho Chat en un teléfono. Más detalles: [análisis de NobodyWho Chat](/es/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano',
@@ -5223,6 +5349,7 @@ snippetBlocks: [
       { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
       { label: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor (não medido)', anchor: '#seekerclaw' },
       { label: 'Jenny: agente no celular cujo APK do GitHub pode usar seu próprio servidor de modelos (não medido)', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: chat offline que ainda envia dados de falhas (não medido)', anchor: '#nobodywho-chat' },
       { label: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integração com o painel de compartilhamento do Android', anchor: '#share-sheet' },
       { label: 'Caminhos de sideload e Termux', anchor: '#sideload-paths' },
@@ -5784,6 +5911,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: chat offline que ainda envia dados de falhas (não medido)',
+        content:
+          '**NobodyWho Chat é um app Android gratuito e de código aberto que executa no celular um modelo baixado; na loja aparece como [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** Ele foi adicionado depois da comparação principal, por isso não está na tabela, e não o medimos em nossos celulares de teste.',
+        items: [
+          '**Modelos e recursos:** a [publicação do desenvolvedor](https://www.nobodywho.ai/posts/nobodywho-chat-app) cita Gemma 4, Ministral, Granite, LFM e Qwen entre os modelos baixados dentro do app. O desenvolvedor também descreve entrada de imagem e áudio em modelos multimodais, recursos de voz e chamada de ferramentas em alguns modelos. A lista de modelos lida pelo app oferecia, na consulta, modelos de chat de cerca de 0,5 a 3,8 GB.',
+          '**Para onde vai o seu texto:** segundo a [política de privacidade](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/), as conversas são processadas e armazenadas no celular. Relatórios anônimos de falhas e dados de desempenho de uma amostra de sessões vão para o serviço de diagnóstico Sentry; incluem o tipo de erro, a versão do app e do sistema, o modelo do aparelho e o nome do modelo, não as suas mensagens. A política não descreve nenhuma opção para desativar esses relatórios. O Google Play informa que dados sobre o app e de desempenho são coletados e podem ser compartilhados.',
+          '**Busca na web:** fica desativada até você ativá-la. Então consultas curtas vão para DuckDuckGo, Brave Search ou Mojeek, e o app carrega páginas de resultado desses sites.',
+          '**Requisitos e preço:** gratuito, sem conta nem assinatura. Não encontramos requisitos para Android nas páginas consultadas; o app [filtra os modelos conforme a memória do aparelho](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts). A página da App Store lista inglês, dinamarquês, francês, português e espanhol.',
+          '**Licença e importação:** o [código do app](https://github.com/nobodywho-ooo/NobodyWho-Chat) é publicado sob EUPL-1.2. O README e as páginas das lojas não mencionam a importação de arquivos de modelo próprios.',
+          '**Instalação:** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile). A página foi atualizada pela última vez em 17 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm das páginas das lojas, do repositório, da política de privacidade e da publicação do desenvolvedor, lidos em 25 de dezembro de 2026; a PromptQuorum não testou o NobodyWho Chat em um celular. Mais detalhes: [análise do NobodyWho Chat](/pt/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano',
@@ -6069,6 +6216,7 @@ snippetBlocks: [
       { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
       { label: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص (لم يُقَس)', anchor: '#seekerclaw' },
       { label: 'Jenny: وكيل على الهاتف يمكن لملف APK من GitHub فيه استخدام خادم نماذجك (لم يُقَس)', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال (لم يُقَس)', anchor: '#nobodywho-chat' },
       { label: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية', anchor: '#android-fragmentation' },
       { label: 'التكامل مع قائمة المشاركة في Android', anchor: '#share-sheet' },
       { label: 'مسارات التحميل الجانبي وTermux', anchor: '#sideload-paths' },
@@ -6630,6 +6778,26 @@ snippetBlocks: [
           },
         ],
       },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال (لم يُقَس)',
+        content:
+          '**NobodyWho Chat تطبيق Android مجاني مفتوح المصدر يشغّل على الهاتف نموذجًا تنزّله، واسمه في المتجر [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile).** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة، ولم نقسه على هواتف الاختبار لدينا.',
+        items: [
+          '**النماذج والميزات:** يذكر [منشور المطوّر](https://www.nobodywho.ai/posts/nobodywho-chat-app) نماذج Gemma 4 وMinistral وGranite وLFM وQwen ضمن النماذج التي تنزّلها داخل التطبيق. ويصف المطوّر أيضًا إدخال الصور والصوت في النماذج متعددة الوسائط، وميزات صوتية، واستدعاء الأدوات في نماذج محددة. وعند الاطلاع عرضت قائمة النماذج التي يقرأها التطبيق نماذج دردشة بحجم يتراوح تقريبًا بين 0.5 و3.8 غيغابايت.',
+          '**أين يذهب نصك:** وفقًا لـ[سياسة الخصوصية](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)، تُعالج المحادثات وتُخزَّن على الهاتف. وتُرسل تقارير أعطال مجهولة وبيانات أداء لعينة من الجلسات إلى خدمة التشخيص Sentry، وتشمل نوع الخطأ وإصدار التطبيق ونظام التشغيل وطراز الجهاز واسم النموذج، لا رسائلك. ولا تصف السياسة أي خيار لإيقاف هذه التقارير. ويذكر Google Play أن معلومات التطبيق وبيانات الأداء تُجمع وقد تُشارَك.',
+          '**البحث على الويب:** يبقى متوقفًا إلى أن تشغّله. عندها تُرسل استعلامات قصيرة إلى DuckDuckGo أو Brave Search أو Mojeek، ثم يحمّل التطبيق صفحات النتائج من تلك المواقع.',
+          '**المتطلبات والسعر:** مجاني، دون حساب أو اشتراك. لم نجد متطلبات Android مذكورة في الصفحات التي قرأناها، ويقوم التطبيق بـ[تصفية النماذج حسب ذاكرة الجهاز](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts). وتذكر صفحة App Store الإنجليزية والدنماركية والفرنسية والبرتغالية والإسبانية، وليست العربية ضمنها.',
+          '**الترخيص والاستيراد:** [شفرة التطبيق](https://github.com/nobodywho-ooo/NobodyWho-Chat) منشورة برخصة EUPL-1.2. ولا يذكر ملف README ولا صفحتا المتجرين استيراد ملفات نماذجك الخاصة.',
+          '**طريقة التثبيت:** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile). حُدّثت صفحة المتجر آخر مرة في 17 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه من صفحتي المتجرين والمستودع وسياسة الخصوصية ومنشور المطوّر، وقد قُرئت في 25 ديسمبر 2026؛ لم تختبر PromptQuorum تطبيق NobodyWho Chat على هاتف. التفاصيل في [مراجعة NobodyWho Chat](/ar/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية',
@@ -6915,6 +7083,7 @@ snippetBlocks: [
       { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
       { label: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트 (미측정)', anchor: '#seekerclaw' },
       { label: 'Jenny: GitHub APK로 내 모델 서버를 쓸 수 있는 휴대폰 에이전트 (미측정)', anchor: '#jenny' },
+      { label: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱 (미측정)', anchor: '#nobodywho-chat' },
       { label: 'Android 파편화: 스토리지, RAM, 백그라운드 제한', anchor: '#android-fragmentation' },
       { label: 'Android 공유 패널 통합', anchor: '#share-sheet' },
       { label: '사이드로드 및 Termux 경로', anchor: '#sideload-paths' },
@@ -7477,6 +7646,26 @@ snippetBlocks: [
           {
             type: 'tip',
             text: '위 내용은 개발자 문서, 개인정보처리방침, 소스 코드 저장소, 스토어 페이지를 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 Jenny를 테스트하지 않았습니다. 자세한 내용은 [Jenny 리뷰](/ko/power-local-llm/jenny-review)를 참고하세요.',
+          },
+        ],
+      },
+      nobodywhoChat: {
+        id: 'nobodywho-chat',
+        title: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱 (미측정)',
+        content:
+          '**NobodyWho Chat은 내려받은 모델을 휴대폰에서 실행하는 Android용 무료 오픈소스 앱으로, 스토어에는 [Local AI by NobodyWho](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile)로 등록되어 있습니다.** 본 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트용 휴대폰에서 측정하지 않았습니다.',
+        items: [
+          '**모델과 기능:** [개발사 게시글](https://www.nobodywho.ai/posts/nobodywho-chat-app)은 앱에서 내려받는 모델로 Gemma 4, Ministral, Granite, LFM, Qwen 등을 듭니다. 개발사는 멀티모달 모델의 이미지·오디오 입력, 음성 기능, 일부 모델의 도구 호출도 설명합니다. 앱이 읽는 모델 목록에는 확인 당시 약 0.5~3.8 GB 크기의 채팅 모델이 있었습니다.',
+          '**입력한 텍스트가 가는 곳:** [개인정보처리방침](https://www.nobodywho.ai/privacy-policies/nobodywho-chat/)에 따르면 대화는 휴대폰에서 처리되고 저장됩니다. 익명 충돌 보고서와 일부 세션의 성능 데이터는 진단 서비스 Sentry로 전송됩니다. 오류 유형, 앱과 OS 버전, 기기 모델, 사용 중인 모델 이름이 포함되며 메시지는 포함되지 않습니다. 이 보고를 끄는 설정은 방침에 나와 있지 않습니다. Google Play에는 앱 정보와 성능 데이터가 수집되며 공유될 수 있다고 표시되어 있습니다.',
+          '**웹 검색:** 직접 켜기 전에는 꺼져 있습니다. 켜면 짧은 검색어가 DuckDuckGo, Brave Search 또는 Mojeek으로 전송되고, 앱이 해당 웹사이트에서 결과 페이지를 불러옵니다.',
+          '**요구 사항과 가격:** 무료이며 계정과 구독이 없습니다. 확인한 페이지에서 Android 요구 사항은 찾지 못했습니다. 앱은 [기기 메모리에 따라 모델을 걸러냅니다](https://github.com/nobodywho-ooo/NobodyWho-Chat/blob/main/app/helpers/deviceMemory.ts). App Store에 표시된 언어는 영어, 덴마크어, 프랑스어, 포르투갈어, 스페인어이며 한국어는 없습니다.',
+          '**라이선스와 가져오기:** [앱 코드](https://github.com/nobodywho-ooo/NobodyWho-Chat)는 EUPL-1.2로 공개되어 있습니다. README와 스토어 설명에는 직접 가진 모델 파일을 가져오는 기능에 대한 언급이 없습니다.',
+          '**설치 방법:** [Google Play](https://play.google.com/store/apps/details?id=ai.nobodywho.mobile). 스토어 페이지는 2026년 12월 17일에 마지막으로 업데이트되었습니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 스토어 페이지, 저장소, 개인정보처리방침, 개발사 게시글을 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 NobodyWho Chat을 테스트하지 않았습니다. 자세한 내용은 [NobodyWho Chat 리뷰](/ko/power-local-llm/nobodywho-chat-review)를 참고하세요.',
           },
         ],
       },

@@ -718,6 +718,25 @@ import { app as app_pretype } from './apps/pretype'
 import { app as app_lunargate } from './apps/lunargate'
 import { app as app_whisperstream } from './apps/whisperstream'
 import { app as app_transcribe_offline } from './apps/transcribe-offline'
+import { app as app_open_assistant } from './apps/open-assistant'
+import { app as app_llm_router } from './apps/llm-router'
+import { app as app_remembra } from './apps/remembra'
+import { app as app_voxkey } from './apps/voxkey'
+import { app as app_pathrule } from './apps/pathrule'
+import { app as app_audiobud } from './apps/audiobud'
+import { app as app_captain_memo } from './apps/captain-memo'
+import { app as app_napari_chat_assistant } from './apps/napari-chat-assistant'
+import { app as app_palace } from './apps/palace'
+import { app as app_personalclaw } from './apps/personalclaw'
+import { app as app_diariz } from './apps/diariz'
+import { app as app_nox } from './apps/nox'
+import { app as app_aiursoft_ollama_gateway } from './apps/aiursoft-ollama-gateway'
+import { app as app_nobodywho_chat } from './apps/nobodywho-chat'
+import { app as app_llm_fw } from './apps/llm-fw'
+import { app as app_qube } from './apps/qube'
+import { app as app_holdspeak } from './apps/holdspeak'
+import { app as app_marbor } from './apps/marbor'
+import { app as app_next_wiki } from './apps/next-wiki'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1424,6 +1443,25 @@ export const localAiApps: ToolRecord[] = [
   app_lunargate,
   app_whisperstream,
   app_transcribe_offline,
+  app_open_assistant,
+  app_llm_router,
+  app_remembra,
+  app_voxkey,
+  app_pathrule,
+  app_audiobud,
+  app_captain_memo,
+  app_napari_chat_assistant,
+  app_palace,
+  app_personalclaw,
+  app_diariz,
+  app_nox,
+  app_aiursoft_ollama_gateway,
+  app_nobodywho_chat,
+  app_llm_fw,
+  app_qube,
+  app_holdspeak,
+  app_marbor,
+  app_next_wiki,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

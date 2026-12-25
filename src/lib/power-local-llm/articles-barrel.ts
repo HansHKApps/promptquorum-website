@@ -833,6 +833,25 @@ import { article as a_pretype_review } from './articles/pretype-review'
 import { article as a_lunargate_review } from './articles/lunargate-review'
 import { article as a_whisperstream_review } from './articles/whisperstream-review'
 import { article as a_transcribe_offline_review } from './articles/transcribe-offline-review'
+import { article as a_open_assistant_review } from './articles/open-assistant-review'
+import { article as a_llm_router_review } from './articles/llm-router-review'
+import { article as a_remembra_review } from './articles/remembra-review'
+import { article as a_voxkey_review } from './articles/voxkey-review'
+import { article as a_pathrule_review } from './articles/pathrule-review'
+import { article as a_audiobud_review } from './articles/audiobud-review'
+import { article as a_captain_memo_review } from './articles/captain-memo-review'
+import { article as a_napari_chat_assistant_review } from './articles/napari-chat-assistant-review'
+import { article as a_palace_review } from './articles/palace-review'
+import { article as a_personalclaw_review } from './articles/personalclaw-review'
+import { article as a_diariz_review } from './articles/diariz-review'
+import { article as a_nox_review } from './articles/nox-review'
+import { article as a_aiursoft_ollama_gateway_review } from './articles/aiursoft-ollama-gateway-review'
+import { article as a_nobodywho_chat_review } from './articles/nobodywho-chat-review'
+import { article as a_llm_fw_review } from './articles/llm-fw-review'
+import { article as a_qube_review } from './articles/qube-review'
+import { article as a_holdspeak_review } from './articles/holdspeak-review'
+import { article as a_marbor_review } from './articles/marbor-review'
+import { article as a_next_wiki_review } from './articles/next-wiki-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1703,6 +1722,25 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'lunargate-review': a_lunargate_review,
   'whisperstream-review': a_whisperstream_review,
   'transcribe-offline-review': a_transcribe_offline_review,
+  'open-assistant-review': a_open_assistant_review,
+  'llm-router-review': a_llm_router_review,
+  'remembra-review': a_remembra_review,
+  'voxkey-review': a_voxkey_review,
+  'pathrule-review': a_pathrule_review,
+  'audiobud-review': a_audiobud_review,
+  'captain-memo-review': a_captain_memo_review,
+  'napari-chat-assistant-review': a_napari_chat_assistant_review,
+  'palace-review': a_palace_review,
+  'personalclaw-review': a_personalclaw_review,
+  'diariz-review': a_diariz_review,
+  'nox-review': a_nox_review,
+  'aiursoft-ollama-gateway-review': a_aiursoft_ollama_gateway_review,
+  'nobodywho-chat-review': a_nobodywho_chat_review,
+  'llm-fw-review': a_llm_fw_review,
+  'qube-review': a_qube_review,
+  'holdspeak-review': a_holdspeak_review,
+  'marbor-review': a_marbor_review,
+  'next-wiki-review': a_next_wiki_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

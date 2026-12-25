@@ -791,6 +791,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'next-wiki-review',
+      'marbor-review',
+      'aiursoft-ollama-gateway-review',
       'lunargate-review',
       'fed-biomed-review',
       'appfl-review',
@@ -957,6 +960,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'qube-review',
       'paperwise-review',
       'doc-haus-review',
       'stella-review',
@@ -1076,6 +1080,16 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'llm-fw-review',
+      'nox-review',
+      'personalclaw-review',
+      'palace-review',
+      'napari-chat-assistant-review',
+      'captain-memo-review',
+      'pathrule-review',
+      'remembra-review',
+      'llm-router-review',
+      'open-assistant-review',
       'eidon-ai-review',
       'capka-review',
       'taskyon-review',
@@ -1269,6 +1283,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     colorDot: 'bg-cyan-400',
     slugs: [
+      'nobodywho-chat-review',
       'best-local-llm-apps-iphone-2026',
       'best-local-llm-apps-android-2026',
       'local-ai-on-iphone-guide',
@@ -1449,6 +1464,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'holdspeak-review',
+      'diariz-review',
+      'audiobud-review',
+      'voxkey-review',
       'transcribe-offline-review',
       'whisperstream-review',
       'writher-review',
