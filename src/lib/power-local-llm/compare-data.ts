@@ -164,6 +164,8 @@ const COLUMN_KEY: Record<string, CompareUiKey> = {
   tableExtraction: 'colTableExtraction',
   boundingBoxes: 'colBoundingBoxes',
   languageBindings: 'colLanguageBindings',
+  pageChat: 'colPageChat',
+  fullBrowser: 'colFullBrowser',
   games: 'colGames',
   subtitles: 'colSubtitles',
   documents: 'colDocuments',

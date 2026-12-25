@@ -55,6 +55,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0',
   },
   verdict: 'Best for people who already run Ollama or LM Studio and want to try a free, open-source AI browser on Mac, Windows or Linux; since version 0.51.0 there is no built-in model, so you connect your own, the docs say local models are not yet powerful enough for Agent Mode, parts of the documentation lag behind the release, and PromptQuorum did not test the app hands-on.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { fullBrowser: true, pageChat: true, ollama: true, customEndpoint: true, agentMode: true, mcp: true },
   lastVerifiedDate: '2026-12-13',
   lastUpstreamUpdate: '2026-10-05', // GitHub release v0.51.0 of the original BrowserOS
   lastUpstreamUpdateSource: 'https://github.com/browseros-ai/BrowserOS/releases/tag/v0.51.0',

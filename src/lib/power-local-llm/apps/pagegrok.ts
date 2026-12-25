@@ -40,6 +40,8 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'pagegrok-review',
   pqReview: { date: '2026-12-12', version: '1.1.4', versionSourceUrl: 'https://microsoftedge.microsoft.com/addons/detail/gdmeidjkfpoicbbepkoaoeghclbhonea' },
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { pageChat: true, ollama: true, customEndpoint: true },
   lastVerifiedDate: '2026-12-12',
   lastUpstreamUpdate: '2026-12-09', // Edge Add-ons lastUpdateDate
   lastUpstreamUpdateSource: 'https://microsoftedge.microsoft.com/addons/detail/gdmeidjkfpoicbbepkoaoeghclbhonea',

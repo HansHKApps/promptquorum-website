@@ -303,6 +303,22 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // a tool delivered through several interfaces appears in each matching segment.
   'chat-assistants': [
     {
+      key: 'browser-sidebars',
+      label: 'AI browser sidebars',
+      subs: ['browser-sidebars'],
+      article: 'local-ai-browser-sidebars-compared',
+      tools: ['brave-leo', 'browseros', 'lastbrowser', 'pagegrok'],
+      labelKey: 'segBrowserAi',
+      attributes: [
+        { key: 'fullBrowser', label: 'Complete browser', kind: 'boolean' },
+        { key: 'pageChat', label: 'Ask about the open page', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'customEndpoint', label: 'OpenAI-compatible endpoints', kind: 'boolean' },
+        { key: 'agentMode', label: 'Agent mode (multi-step edits)', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
       key: 'desktop-chat',
       label: 'Desktop chat apps',
       subs: ['general-chat-clients'],

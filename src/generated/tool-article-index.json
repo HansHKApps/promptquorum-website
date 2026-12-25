@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "bloks-review",
         "title": "Bloks Review: Desktop App for a Team of AI Agents",
         "url": "/power-local-llm/bloks-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/guaardvark-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "immersive-translate-review",
-        "title": "Immersive Translate Review: Browser Translator with Cloud Engines and an Ollama Option",
-        "url": "/power-local-llm/immersive-translate-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 534,
+    "totalCount": 535,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 256,
+    "totalCount": 257,
     "capped": true
   },
   "Atomic Chat": {
@@ -2794,9 +2794,17 @@
         "url": "/power-local-llm/lastbrowser-review",
         "dateModified": "2026-12-19",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "BrowserOS": {
@@ -2808,9 +2816,17 @@
         "url": "/power-local-llm/browseros-review",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Chatbox": {
@@ -12400,9 +12416,17 @@
         "url": "/power-local-llm/pagegrok-review",
         "dateModified": "2026-12-12",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "CC Switch": {
@@ -15867,6 +15891,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-photo-editing-upscaling-compared",
         "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
@@ -15928,17 +15960,9 @@
         "url": "/power-local-llm/dictate-keyboard-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "enconvo-review",
-        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
-        "url": "/power-local-llm/enconvo-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 375,
+    "totalCount": 376,
     "capped": true
   },
   "Qdrant": {
@@ -18448,9 +18472,17 @@
         "url": "/power-local-llm/brave-leo-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "QwenPaw": {

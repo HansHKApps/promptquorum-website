@@ -4,7 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 
-export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips", "segTranslation", "colLocalEngine", "colWebPages", "colDocuments", "colSubtitles", "colGames"] as const
+export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips", "segTranslation", "colLocalEngine", "colWebPages", "colDocuments", "colSubtitles", "colGames", "segBrowserAi", "colFullBrowser", "colPageChat"] as const
 export type CompareUiKey = (typeof COMPARE_UI_KEYS)[number]
 export type CompareStrings = Record<CompareUiKey, string>
 
@@ -175,7 +175,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "Web page translation",
     "colDocuments": "Document / file translation",
     "colSubtitles": "Subtitle translation",
-    "colGames": "Video game translation"
+    "colGames": "Video game translation",
+    "segBrowserAi": "AI browser sidebars",
+    "colFullBrowser": "Complete browser",
+    "colPageChat": "Ask about the open page"
   },
   "de": {
     "tool": "Werkzeug",
@@ -343,7 +346,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "Webseiten übersetzen",
     "colDocuments": "Dokumente / Dateien",
     "colSubtitles": "Untertitel übersetzen",
-    "colGames": "Spiele übersetzen"
+    "colGames": "Spiele übersetzen",
+    "segBrowserAi": "KI-Seitenleisten im Browser",
+    "colFullBrowser": "Eigener Browser",
+    "colPageChat": "Fragen zur offenen Seite"
   },
   "fr": {
     "tool": "Outil",
@@ -511,7 +517,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "Traduction de pages web",
     "colDocuments": "Documents / fichiers",
     "colSubtitles": "Traduction de sous-titres",
-    "colGames": "Traduction de jeux vidéo"
+    "colGames": "Traduction de jeux vidéo",
+    "segBrowserAi": "Barres latérales IA du navigateur",
+    "colFullBrowser": "Navigateur complet",
+    "colPageChat": "Questions sur la page ouverte"
   },
   "es": {
     "tool": "Herramienta",
@@ -679,7 +688,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "网页翻译",
     "colDocuments": "文档/文件翻译",
     "colSubtitles": "字幕翻译",
-    "colGames": "游戏翻译"
+    "colGames": "游戏翻译",
+    "segBrowserAi": "浏览器 AI 侧边栏",
+    "colFullBrowser": "完整浏览器",
+    "colPageChat": "就当前网页提问"
   },
   "ja": {
     "tool": "ツール",
@@ -847,7 +859,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "Traducción de páginas web",
     "colDocuments": "Documentos / archivos",
     "colSubtitles": "Traducción de subtítulos",
-    "colGames": "Traducción de videojuegos"
+    "colGames": "Traducción de videojuegos",
+    "segBrowserAi": "Barras laterales de IA",
+    "colFullBrowser": "Navegador completo",
+    "colPageChat": "Preguntas sobre la página abierta"
   },
   "zh": {
     "tool": "工具",
@@ -1015,7 +1030,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "Webページ翻訳",
     "colDocuments": "文書・ファイル翻訳",
     "colSubtitles": "字幕翻訳",
-    "colGames": "ゲーム翻訳"
+    "colGames": "ゲーム翻訳",
+    "segBrowserAi": "ブラウザのAIサイドバー",
+    "colFullBrowser": "ブラウザ本体",
+    "colPageChat": "開いているページに質問"
   },
   "pt": {
     "tool": "Ferramenta",
@@ -1183,7 +1201,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "Tradução de páginas web",
     "colDocuments": "Documentos / arquivos",
     "colSubtitles": "Tradução de legendas",
-    "colGames": "Tradução de jogos"
+    "colGames": "Tradução de jogos",
+    "segBrowserAi": "Barras laterais de IA",
+    "colFullBrowser": "Navegador completo",
+    "colPageChat": "Perguntas sobre a página aberta"
   },
   "ar": {
     "tool": "الأداة",
@@ -1351,7 +1372,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "ترجمة صفحات الويب",
     "colDocuments": "المستندات / الملفات",
     "colSubtitles": "ترجمة نصوص الفيديو",
-    "colGames": "ترجمة الألعاب"
+    "colGames": "ترجمة الألعاب",
+    "segBrowserAi": "الأشرطة الجانبية للذكاء في المتصفح",
+    "colFullBrowser": "متصفح كامل",
+    "colPageChat": "أسئلة عن الصفحة المفتوحة"
   },
   "ko": {
     "tool": "도구",
@@ -1519,7 +1543,10 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colWebPages": "웹페이지 번역",
     "colDocuments": "문서·파일 번역",
     "colSubtitles": "자막 번역",
-    "colGames": "게임 번역"
+    "colGames": "게임 번역",
+    "segBrowserAi": "브라우저 AI 사이드바",
+    "colFullBrowser": "완전한 브라우저",
+    "colPageChat": "열린 페이지에 질문"
   }
 }
 

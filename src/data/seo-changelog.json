@@ -141758,5 +141758,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "5f3bf4ad-c240-4a51-9ac4-43c4556488ad",
+    "slug": "/power-local-llm/local-ai-browser-sidebars-compared",
+    "date": "2026-12-25T07:20:49.228Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Browser Sidebars Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (4 AI browser sidebars)",
+    "queries": [
+      "ai sidebar with ollama",
+      "local ai browser",
+      "brave leo ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

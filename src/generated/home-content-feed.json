@@ -36127,6 +36127,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Browser Sidebars Compared (2026)",
+    "excerpt": "Compare 4 AI browser sidebars that can use Ollama: page questions, own API keys, agent mode, MCP, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "KI-Seitenleisten im Browser: lokale Optionen im Vergleich (2026)",
+    "excerpt": "4 KI-Seitenleisten mit Ollama-Anschluss im Vergleich: Fragen zur Seite, eigene API-Schlüssel, Agentenmodus, MCP, Preis, Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Barres latérales IA du navigateur : options locales (2026)",
+    "excerpt": "4 barres latérales IA compatibles Ollama comparées : questions sur la page, clés API, mode agent, MCP, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIブラウザサイドバー比較（2026年）",
+    "excerpt": "Ollamaが使えるAIサイドバー4件を比較。ページへの質問、APIキー、エージェントモード、MCP、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 浏览器侧边栏对比（2026）",
+    "excerpt": "对比 4 款可接入 Ollama 的 AI 侧边栏：网页提问、自备 API 密钥、智能体模式、MCP、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Barras laterales de IA en el navegador, con opción local (2026)",
+    "excerpt": "Compara 4 barras laterales de IA con Ollama: preguntas sobre la página, claves API, modo agente, MCP, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Barras laterais de IA no navegador, com opção local (2026)",
+    "excerpt": "Compare 4 barras laterais de IA com Ollama: perguntas sobre a página, chaves de API, modo agente, MCP, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "الأشرطة الجانبية للذكاء في المتصفح مع خيار محلي (2026)",
+    "excerpt": "مقارنة 4 من الأشرطة الجانبية المتوافقة مع Ollama: أسئلة الصفحة ومفاتيح API ووضع الوكيل وMCP والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 브라우저 사이드바 비교(2026)",
+    "excerpt": "Ollama를 쓸 수 있는 AI 사이드바 4개 비교: 페이지 질문, API 키, 에이전트 모드, MCP, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
     "excerpt": "Compare 13 local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
     "publishDate": "2026-11-17",
