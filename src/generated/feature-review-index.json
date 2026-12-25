@@ -3208,5 +3208,105 @@
     "cluster": "power-local-llm",
     "urlSlug": "apache-maka-review",
     "url": "/power-local-llm/apache-maka-review"
+  },
+  "claude-devtools": {
+    "cluster": "power-local-llm",
+    "urlSlug": "claude-devtools-review",
+    "url": "/power-local-llm/claude-devtools-review"
+  },
+  "openbitfun": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openbitfun-review",
+    "url": "/power-local-llm/openbitfun-review"
+  },
+  "vibe-research": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vibe-research-review",
+    "url": "/power-local-llm/vibe-research-review"
+  },
+  "chainforge": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chainforge-review",
+    "url": "/power-local-llm/chainforge-review"
+  },
+  "lithe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lithe-review",
+    "url": "/power-local-llm/lithe-review"
+  },
+  "usertour": {
+    "cluster": "power-local-llm",
+    "urlSlug": "usertour-review",
+    "url": "/power-local-llm/usertour-review"
+  },
+  "claude-real-video": {
+    "cluster": "power-local-llm",
+    "urlSlug": "claude-real-video-review",
+    "url": "/power-local-llm/claude-real-video-review"
+  },
+  "memmy-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "memmy-agent-review",
+    "url": "/power-local-llm/memmy-agent-review"
+  },
+  "mindfs": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mindfs-review",
+    "url": "/power-local-llm/mindfs-review"
+  },
+  "openadapt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openadapt-review",
+    "url": "/power-local-llm/openadapt-review"
+  },
+  "inkeep-agents": {
+    "cluster": "power-local-llm",
+    "urlSlug": "inkeep-agents-review",
+    "url": "/power-local-llm/inkeep-agents-review"
+  },
+  "specstory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "specstory-review",
+    "url": "/power-local-llm/specstory-review"
+  },
+  "hexabot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hexabot-review",
+    "url": "/power-local-llm/hexabot-review"
+  },
+  "synaplan": {
+    "cluster": "power-local-llm",
+    "urlSlug": "synaplan-review",
+    "url": "/power-local-llm/synaplan-review"
+  },
+  "frontman": {
+    "cluster": "power-local-llm",
+    "urlSlug": "frontman-review",
+    "url": "/power-local-llm/frontman-review"
+  },
+  "sleap": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sleap-review",
+    "url": "/power-local-llm/sleap-review"
+  },
+  "kibitz": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kibitz-review",
+    "url": "/power-local-llm/kibitz-review"
+  },
+  "rssbox": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rssbox-review",
+    "url": "/power-local-llm/rssbox-review"
+  },
+  "avibe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "avibe-review",
+    "url": "/power-local-llm/avibe-review"
+  },
+  "dagu": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dagu-review",
+    "url": "/power-local-llm/dagu-review"
   }
 }

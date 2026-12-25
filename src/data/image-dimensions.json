@@ -3959,6 +3959,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/autogpt-local-review-2026-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/autogpt-local-review-2026-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/automatic1111-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -4058,6 +4103,51 @@
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
+  },
+  "/images/avibe-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/avibe-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
   },
   "/images/babyagi-review-autonomous-agent-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -8669,6 +8759,16 @@
     "width": 800,
     "height": 430
   },
+  "/images/best-local-coding-models-2026-common-mistakes-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 430
+  },
+  "/images/best-local-coding-models-2026-common-mistakes-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 430
+  },
   "/images/best-local-coding-models-2026-common-mistakes-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -8695,6 +8795,16 @@
     "height": 360
   },
   "/images/best-local-coding-models-2026-context-window-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 360
+  },
+  "/images/best-local-coding-models-2026-context-window-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 360
+  },
+  "/images/best-local-coding-models-2026-context-window-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 360
@@ -8729,6 +8839,16 @@
     "width": 800,
     "height": 420
   },
+  "/images/best-local-coding-models-2026-decision-tree-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
+  "/images/best-local-coding-models-2026-decision-tree-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
   "/images/best-local-coding-models-2026-decision-tree-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -8755,6 +8875,16 @@
     "height": 330
   },
   "/images/best-local-coding-models-2026-licence-comparison-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 330
+  },
+  "/images/best-local-coding-models-2026-licence-comparison-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 330
+  },
+  "/images/best-local-coding-models-2026-licence-comparison-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 330
@@ -8935,6 +9065,16 @@
     "height": 400
   },
   "/images/best-local-coding-models-2026-which-pick-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/best-local-coding-models-2026-which-pick-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/best-local-coding-models-2026-which-pick-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -10870,6 +11010,51 @@
     "height": 675
   },
   "/images/best-local-llms-code-review-tradeoffs-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/best-local-llms-customer-support-call-centers-enterprise-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -13204,6 +13389,11 @@
     "width": 1200,
     "height": 675
   },
+  "/images/best-pe-tools-2026-bottlenecks-to-tools-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
   "/images/best-pe-tools-2026-bottlenecks-to-tools-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -13229,10 +13419,25 @@
     "width": 800,
     "height": 350
   },
+  "/images/best-pe-tools-2026-bottlenecks-to-tools-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
+  "/images/best-pe-tools-2026-bottlenecks-to-tools-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
   "/images/best-pe-tools-2026-bottlenecks-to-tools-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 350
+  },
+  "/images/best-pe-tools-2026-braintrust-eval-loop-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 360
   },
   "/images/best-pe-tools-2026-braintrust-eval-loop-de.svg": {
     "encodingFormat": "image/svg+xml",
@@ -13259,10 +13464,25 @@
     "width": 800,
     "height": 360
   },
+  "/images/best-pe-tools-2026-braintrust-eval-loop-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 360
+  },
+  "/images/best-pe-tools-2026-braintrust-eval-loop-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 360
+  },
   "/images/best-pe-tools-2026-braintrust-eval-loop-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 360
+  },
+  "/images/best-pe-tools-2026-common-mistakes-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
   },
   "/images/best-pe-tools-2026-common-mistakes-de.svg": {
     "encodingFormat": "image/svg+xml",
@@ -13285,6 +13505,16 @@
     "height": 420
   },
   "/images/best-pe-tools-2026-common-mistakes-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
+  "/images/best-pe-tools-2026-common-mistakes-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
+  "/images/best-pe-tools-2026-common-mistakes-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 420
@@ -13319,6 +13549,11 @@
     "width": 800,
     "height": 420
   },
+  "/images/best-pe-tools-2026-decision-guide-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
   "/images/best-pe-tools-2026-decision-guide-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -13340,6 +13575,16 @@
     "height": 420
   },
   "/images/best-pe-tools-2026-decision-guide-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
+  "/images/best-pe-tools-2026-decision-guide-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
+  "/images/best-pe-tools-2026-decision-guide-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 420
@@ -16324,6 +16569,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/chainforge-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/chainforge-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/chainner-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -17069,6 +17359,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/claude-devtools-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-devtools-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/claude-mem-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -17110,6 +17445,51 @@
     "height": 675
   },
   "/images/claude-mem-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/claude-real-video-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -17654,6 +18034,11 @@
     "width": 1200,
     "height": 675
   },
+  "/images/code-review-security-steps-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/code-review-security-steps-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -17675,6 +18060,16 @@
     "height": 400
   },
   "/images/code-review-security-steps-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/code-review-security-steps-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/code-review-security-steps-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -17714,6 +18109,11 @@
     "width": 800,
     "height": 400
   },
+  "/images/code-review-workflow-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/code-review-workflow-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -17735,6 +18135,16 @@
     "height": 400
   },
   "/images/code-review-workflow-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/code-review-workflow-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/code-review-workflow-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -17904,6 +18314,11 @@
     "width": 800,
     "height": 420
   },
+  "/images/coding-agent-comparison-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
   "/images/coding-agent-comparison-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -17930,6 +18345,11 @@
     "height": 350
   },
   "/images/coding-agent-context-strategy-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
+  "/images/coding-agent-context-strategy-ko.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 350
@@ -17964,6 +18384,11 @@
     "width": 800,
     "height": 350
   },
+  "/images/coding-agent-edit-model-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 350
+  },
   "/images/coding-agent-edit-model-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -17994,6 +18419,11 @@
     "width": 800,
     "height": 420
   },
+  "/images/coding-agent-which-one-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
   "/images/coding-agent-which-one-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -18020,6 +18450,11 @@
     "height": 420
   },
   "/images/coding-agent-workflow-fit-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
+  "/images/coding-agent-workflow-fit-ko.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 420
@@ -19610,6 +20045,51 @@
     "height": 675
   },
   "/images/cvat-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/dagu-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -24479,6 +24959,51 @@
     "width": 800,
     "height": 415
   },
+  "/images/frontman-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/frontman-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/fullmoon-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -26174,6 +26699,11 @@
     "width": 800,
     "height": 400
   },
+  "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 900,
@@ -26193,6 +26723,11 @@
     "encodingFormat": "image/svg+xml",
     "width": 900,
     "height": 520
+  },
+  "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 900,
+    "height": 500
   },
   "/images/gpu-vs-cpu-vs-apple-silicon-overview-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -26260,6 +26795,11 @@
     "height": 420
   },
   "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 420
+  },
+  "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 420
@@ -27185,6 +27725,51 @@
     "height": 675
   },
   "/images/hermes-agent-review-2026-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/hexabot-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -28619,6 +29204,11 @@
     "width": 1200,
     "height": 675
   },
+  "/images/how-to-install-ollama-linux-systemd-flow-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/how-to-install-ollama-linux-systemd-flow-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -28655,6 +29245,11 @@
     "height": 675
   },
   "/images/how-to-install-ollama-troubleshooting-table-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/how-to-install-ollama-troubleshooting-table-hero-pt.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -29568,6 +30163,51 @@
     "encodingFormat": "image/svg+xml",
     "width": 900,
     "height": 435
+  },
+  "/images/inkeep-agents-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/inkeep-agents-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
   },
   "/images/invokeai-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -31005,6 +31645,51 @@
     "height": 675
   },
   "/images/khoj-ai-second-brain-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/kibitz-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -32865,6 +33550,51 @@
     "height": 675
   },
   "/images/litellm-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/lithe-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -34974,6 +35704,16 @@
     "width": 800,
     "height": 295
   },
+  "/images/local-ai-nontechnical-anythingllm-workspace-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 295
+  },
+  "/images/local-ai-nontechnical-anythingllm-workspace-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 295
+  },
   "/images/local-ai-nontechnical-anythingllm-workspace-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -35124,6 +35864,16 @@
     "width": 800,
     "height": 290
   },
+  "/images/local-ai-nontechnical-lmstudio-mac-speed-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
+  "/images/local-ai-nontechnical-lmstudio-mac-speed-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
   "/images/local-ai-nontechnical-lmstudio-mac-speed-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -35150,6 +35900,16 @@
     "height": 295
   },
   "/images/local-ai-nontechnical-msty-ui-features-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 295
+  },
+  "/images/local-ai-nontechnical-msty-ui-features-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 295
+  },
+  "/images/local-ai-nontechnical-msty-ui-features-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 295
@@ -43714,6 +44474,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/memmy-agent-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/memmy-agent-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/memoryai-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -44010,6 +44815,51 @@
     "height": 675
   },
   "/images/migrating-from-cloud-to-local-smart-home-overview-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/mindfs-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -44799,6 +45649,11 @@
     "width": 800,
     "height": 290
   },
+  "/images/mobile-llm-models-decision-flow-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 290
+  },
   "/images/mobile-llm-models-decision-flow-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -44825,6 +45680,11 @@
     "height": 275
   },
   "/images/mobile-llm-models-per-tier-verdict-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 275
+  },
+  "/images/mobile-llm-models-per-tier-verdict-ko.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 275
@@ -44945,6 +45805,11 @@
     "height": 280
   },
   "/images/mobile-llm-models-quantization-guide-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 280
+  },
+  "/images/mobile-llm-models-quantization-guide-ko.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 280
@@ -49189,6 +50054,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/openadapt-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openadapt-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/openagent-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -49433,6 +50343,51 @@
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 360
+  },
+  "/images/openbitfun-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/openbitfun-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
   },
   "/images/openchatcut-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
@@ -56224,6 +57179,11 @@
     "width": 800,
     "height": 300
   },
+  "/images/rag-vs-platforms-architecture-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 300
+  },
   "/images/rag-vs-platforms-architecture-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -56284,6 +57244,11 @@
     "width": 800,
     "height": 285
   },
+  "/images/rag-vs-platforms-embedding-flexibility-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 285
+  },
   "/images/rag-vs-platforms-embedding-flexibility-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -56314,6 +57279,11 @@
     "width": 800,
     "height": 305
   },
+  "/images/rag-vs-platforms-hallucination-rate-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 305
+  },
   "/images/rag-vs-platforms-hallucination-rate-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -56340,6 +57310,11 @@
     "height": 295
   },
   "/images/rag-vs-platforms-latency-breakdown-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 295
+  },
+  "/images/rag-vs-platforms-latency-breakdown-ko.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 295
@@ -57575,6 +58550,51 @@
     "height": 675
   },
   "/images/rowboat-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/rssbox-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -60294,6 +61314,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/sleap-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/sleap-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/small-llm-decision-tree-mockup.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 1000,
@@ -61370,6 +62435,51 @@
     "height": 675
   },
   "/images/specs-framework-overview-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/specstory-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -62605,6 +63715,51 @@
     "height": 675
   },
   "/images/swerve-ai-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/synaplan-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
@@ -65644,6 +66799,51 @@
     "width": 1200,
     "height": 675
   },
+  "/images/usertour-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/usertour-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/utsuwa-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -65910,6 +67110,51 @@
     "height": 675
   },
   "/images/vegaflow-review-hero-zh.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-de.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-en.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/vibe-research-review-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675

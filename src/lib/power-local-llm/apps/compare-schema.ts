@@ -101,7 +101,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Translation',
       subs: ['translation'],
       article: 'local-ai-translation-apps-compared',
-      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister'],
+      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox'],
       labelKey: 'segTranslation',
       attributes: [
         { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },

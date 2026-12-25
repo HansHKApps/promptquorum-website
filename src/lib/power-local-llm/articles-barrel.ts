@@ -773,6 +773,26 @@ import { article as a_trendradar_review } from './articles/trendradar-review'
 import { article as a_h2o_llm_studio_review } from './articles/h2o-llm-studio-review'
 import { article as a_agenta_review } from './articles/agenta-review'
 import { article as a_apache_maka_review } from './articles/apache-maka-review'
+import { article as a_claude_devtools_review } from './articles/claude-devtools-review'
+import { article as a_openbitfun_review } from './articles/openbitfun-review'
+import { article as a_vibe_research_review } from './articles/vibe-research-review'
+import { article as a_chainforge_review } from './articles/chainforge-review'
+import { article as a_lithe_review } from './articles/lithe-review'
+import { article as a_usertour_review } from './articles/usertour-review'
+import { article as a_claude_real_video_review } from './articles/claude-real-video-review'
+import { article as a_memmy_agent_review } from './articles/memmy-agent-review'
+import { article as a_mindfs_review } from './articles/mindfs-review'
+import { article as a_openadapt_review } from './articles/openadapt-review'
+import { article as a_inkeep_agents_review } from './articles/inkeep-agents-review'
+import { article as a_specstory_review } from './articles/specstory-review'
+import { article as a_hexabot_review } from './articles/hexabot-review'
+import { article as a_synaplan_review } from './articles/synaplan-review'
+import { article as a_frontman_review } from './articles/frontman-review'
+import { article as a_sleap_review } from './articles/sleap-review'
+import { article as a_kibitz_review } from './articles/kibitz-review'
+import { article as a_rssbox_review } from './articles/rssbox-review'
+import { article as a_avibe_review } from './articles/avibe-review'
+import { article as a_dagu_review } from './articles/dagu-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1583,6 +1603,26 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'h2o-llm-studio-review': a_h2o_llm_studio_review,
   'agenta-review': a_agenta_review,
   'apache-maka-review': a_apache_maka_review,
+  'claude-devtools-review': a_claude_devtools_review,
+  'openbitfun-review': a_openbitfun_review,
+  'vibe-research-review': a_vibe_research_review,
+  'chainforge-review': a_chainforge_review,
+  'lithe-review': a_lithe_review,
+  'usertour-review': a_usertour_review,
+  'claude-real-video-review': a_claude_real_video_review,
+  'memmy-agent-review': a_memmy_agent_review,
+  'mindfs-review': a_mindfs_review,
+  'openadapt-review': a_openadapt_review,
+  'inkeep-agents-review': a_inkeep_agents_review,
+  'specstory-review': a_specstory_review,
+  'hexabot-review': a_hexabot_review,
+  'synaplan-review': a_synaplan_review,
+  'frontman-review': a_frontman_review,
+  'sleap-review': a_sleap_review,
+  'kibitz-review': a_kibitz_review,
+  'rssbox-review': a_rssbox_review,
+  'avibe-review': a_avibe_review,
+  'dagu-review': a_dagu_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
