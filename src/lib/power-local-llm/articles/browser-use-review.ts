@@ -296,7 +296,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — 15 April 2026 test of the hosted service (German), read on 23 December 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — 17 May 2026 review (Japanese), read on 23 December 2026.',
             '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — engineering blog post (Korean, 27 March 2026, revised 22 October 2026), read on 23 December 2026.',
-            '[Localhosted listing](https://localhosted.com/browser-use) — directory listing with tags, read on 23 December 2026.',
           ],
         },
         relatedReading: {
@@ -597,7 +596,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — Test des gehosteten Dienstes vom 15. April 2026 (deutsch), gelesen am 23. Dezember 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — Rezension vom 17. Mai 2026 (japanisch), gelesen am 23. Dezember 2026.',
             '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — Beitrag im Engineering-Blog (koreanisch, 27. März 2026, aktualisiert am 22. Oktober 2026), gelesen am 23. Dezember 2026.',
-            '[Eintrag bei Localhosted](https://localhosted.com/browser-use) — Verzeichniseintrag mit Tags, gelesen am 23. Dezember 2026.',
           ],
         },
         relatedReading: {
@@ -898,7 +896,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — prueba del servicio alojado del 15 de abril de 2026 (alemán), leída el 23 de diciembre de 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — reseña del 17 de mayo de 2026 (japonés), leída el 23 de diciembre de 2026.',
             '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — entrada de blog de ingeniería (coreano, 27 de marzo de 2026, actualizado el 22 de octubre de 2026), leída el 23 de diciembre de 2026.',
-            '[Ficha de Localhosted](https://localhosted.com/browser-use) — ficha de directorio con etiquetas, leída el 23 de diciembre de 2026.',
           ],
         },
         relatedReading: {
@@ -1199,7 +1196,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[PC-WELT : KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — test du service hébergé du 15 avril 2026 (allemand), lu le 23 décembre 2026.',
             '[GIGAZINE : Browser-Use](https://gigazine.net/news/20260517-browser-use/) — article du 17 mai 2026 (japonais), lu le 23 décembre 2026.',
             '[Dale Seo : browser-use](https://daleseo.com/browser-use/) — billet de blog d’ingénierie (coréen, 27 mars 2026, mis à jour le 22 octobre 2026), lu le 23 décembre 2026.',
-            '[Fiche Localhosted](https://localhosted.com/browser-use) — fiche d’annuaire avec étiquettes, lue le 23 décembre 2026.',
           ],
         },
         relatedReading: {
@@ -1500,7 +1496,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — PlaywrightとPlaywright MCPの説明。2026年12月23日に読み取り。',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — 2026年4月15日のホスト型サービスのテスト（ドイツ語）。2026年12月23日に読み取り。',
             '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — エンジニアリングブログの記事（韓国語、2026年3月27日、2026年10月22日更新）。2026年12月23日に読み取り。',
-            '[Localhostedの掲載ページ](https://localhosted.com/browser-use) — タグ付きのディレクトリ掲載。2026年12月23日に読み取り。',
           ],
         },
         relatedReading: {
@@ -1801,7 +1796,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — teste do serviço hospedado de 15 de abril de 2026 (alemão), lido em 23 de dezembro de 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — matéria de 17 de maio de 2026 (japonês), lida em 23 de dezembro de 2026.',
             '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — post de blog de engenharia (coreano, 27 de março de 2026, atualizado em 22 de outubro de 2026), lido em 23 de dezembro de 2026.',
-            '[Ficha no Localhosted](https://localhosted.com/browser-use) — ficha de diretório com etiquetas, lida em 23 de dezembro de 2026.',
           ],
         },
         relatedReading: {
@@ -2102,7 +2096,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — 2026 年 4 月 15 日对托管服务的测试（德语），2026 年 12 月 23 日读取。',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — 2026 年 5 月 17 日的点评文章（日语），2026 年 12 月 23 日读取。',
             '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — 工程博客文章（韩语，2026 年 3 月 27 日，2026 年 10 月 22 日更新），2026 年 12 月 23 日读取。',
-            '[Localhosted 条目](https://localhosted.com/browser-use) — 带标签的目录条目，2026 年 12 月 23 日读取。',
           ],
         },
         relatedReading: {
@@ -2403,7 +2396,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — اختبار الخدمة المستضافة بتاريخ 15 أبريل 2026 (بالألمانية)، قُرئ في 23 ديسمبر 2026.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — مراجعة بتاريخ 17 مايو 2026 (باليابانية)، قُرئت في 23 ديسمبر 2026.',
             '[Dale Seo: browser-use](https://daleseo.com/browser-use/) — تدوينة هندسية (بالكورية، 27 مارس 2026، حُدّثت في 22 أكتوبر 2026)، قُرئت في 23 ديسمبر 2026.',
-            '[صفحة Localhosted](https://localhosted.com/browser-use) — إدراج في دليل مع وسوم، قُرئ في 23 ديسمبر 2026.',
           ],
         },
         relatedReading: {
@@ -2704,7 +2696,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Playwright](https://playwright.dev) — Playwright와 Playwright MCP 설명, 2026년 12월 23일에 읽음.',
             '[PC-WELT: KI-Agenten im Test](https://www.pcwelt.de/?p=3095252) — 2026년 4월 15일 호스팅 서비스 테스트(독일어), 2026년 12월 23일에 읽음.',
             '[GIGAZINE: Browser-Use](https://gigazine.net/news/20260517-browser-use/) — 2026년 5월 17일 리뷰(일본어), 2026년 12월 23일에 읽음.',
-            '[Localhosted 목록](https://localhosted.com/browser-use) — 태그가 있는 디렉터리 목록, 2026년 12월 23일에 읽음.',
           ],
         },
         relatedReading: {
