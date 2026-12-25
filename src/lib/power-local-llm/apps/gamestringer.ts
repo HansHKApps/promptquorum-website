@@ -71,6 +71,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/rouges78/GameStringer/releases',
   },
   verdict: 'Best for players who want to translate a single-player game they own into their own language and are willing to connect their own Ollama, LM Studio or cloud API provider, and who accept a source-available licence limited to personal use, antivirus warnings that the maker calls false positives, and Windows-only runtime features; PromptQuorum did not test translation quality, game compatibility or network traffic.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { localEngine: true, subtitles: true, games: true, ollama: true, apiServer: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-19', // GitHub API: newest commit on main (merge of PR #300); latest release v1.17.0 2026-08-17; read 2026-12-24
   lastUpstreamUpdateSource: 'https://github.com/rouges78/GameStringer',

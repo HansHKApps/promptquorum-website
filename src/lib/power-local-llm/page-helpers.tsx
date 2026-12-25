@@ -1586,6 +1586,7 @@ const HUB_THEMES: Array<{
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
       'local-ai-video-editing-compared',
+      'local-ai-translation-apps-compared',
       'local-ai-photo-editing-upscaling-compared',
       'diffusionbee-review',
       'diffusionbear-review',

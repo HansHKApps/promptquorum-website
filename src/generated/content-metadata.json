@@ -9432,6 +9432,24 @@
       ],
       "images": []
     },
+    "local-ai-translation-apps-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "local-pdf-parsers-compared": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,

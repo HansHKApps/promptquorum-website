@@ -64,6 +64,23 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // Document chat, notes and search tools in this group are compared in the knowledge-retrieval segments (they select tools by category key, not by group).
   'documents-research': [
     {
+      key: 'translation',
+      label: 'Translation',
+      subs: ['translation'],
+      article: 'local-ai-translation-apps-compared',
+      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister'],
+      labelKey: 'segTranslation',
+      attributes: [
+        { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },
+        { key: 'webPages', label: 'Web page translation', kind: 'boolean' },
+        { key: 'documents', label: 'Document / file translation', kind: 'boolean' },
+        { key: 'subtitles', label: 'Subtitle translation', kind: 'boolean' },
+        { key: 'games', label: 'Video game translation', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'apiServer', label: 'Local API server', kind: 'boolean' },
+      ],
+    },
+    {
       key: 'document-parsing',
       label: 'Document parsing & OCR',
       subs: ['ocr-document-parsing'],

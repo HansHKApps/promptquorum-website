@@ -36046,6 +36046,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Translation Apps Compared (2026)",
+    "excerpt": "Compare 5 translation apps: local translation options, web pages, documents, subtitles, games, API, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI-Übersetzer im Vergleich (2026)",
+    "excerpt": "5 Übersetzungs-Apps im Vergleich: lokale Übersetzung, Webseiten, Dokumente, Untertitel, Spiele, API, Preis und Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Applications de traduction par IA locale comparées (2026)",
+    "excerpt": "5 applications de traduction comparées : traduction locale, pages web, documents, sous-titres, jeux, API, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI翻訳アプリ比較（2026年）",
+    "excerpt": "翻訳アプリ5本を比較。ローカル翻訳、Webページ、文書、字幕、ゲーム、API、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 翻译应用对比（2026）",
+    "excerpt": "对比 5 款翻译应用：本地翻译、网页、文档、字幕、游戏、API、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Apps de traducción con IA local comparadas (2026)",
+    "excerpt": "Compara 5 apps de traducción: traducción local, webs, documentos, subtítulos, juegos, API, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Apps de tradução com IA local comparados (2026)",
+    "excerpt": "Compare 5 apps de tradução: tradução local, páginas web, documentos, legendas, jogos, API, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مقارنة تطبيقات الترجمة بالذكاء الاصطناعي المحلي (2026)",
+    "excerpt": "مقارنة 5 من تطبيقات الترجمة: الترجمة المحلية وصفحات الويب والمستندات ونصوص الفيديو والألعاب وواجهة API والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 번역 앱 비교(2026)",
+    "excerpt": "번역 앱 5개 비교: 로컬 번역, 웹페이지, 문서, 자막, 게임, API, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
     "excerpt": "Compare 13 local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
     "publishDate": "2026-11-17",

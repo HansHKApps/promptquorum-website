@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 533,
+    "totalCount": 534,
     "capped": true
   },
   "llama.cpp": {
@@ -14465,6 +14465,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lingarr-review",
         "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
         "url": "/power-local-llm/lingarr-review",
@@ -14488,7 +14496,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "GameStringer": {
@@ -14500,9 +14508,17 @@
         "url": "/power-local-llm/gamestringer-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Humla": {
@@ -15859,6 +15875,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-video-editing-compared",
         "title": "Local AI Video Editing Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-video-editing-compared",
@@ -15912,17 +15936,9 @@
         "url": "/power-local-llm/enconvo-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "feeds-fun-review",
-        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
-        "url": "/power-local-llm/feeds-fun-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 374,
+    "totalCount": 375,
     "capped": true
   },
   "Qdrant": {
@@ -18974,9 +18990,17 @@
         "url": "/power-local-llm/immersive-translate-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "ChatWise": {
@@ -21280,9 +21304,17 @@
         "url": "/power-local-llm/libretranslate-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Linguist": {
@@ -21294,9 +21326,17 @@
         "url": "/power-local-llm/linguister-review",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Dayflow": {
@@ -23114,9 +23154,17 @@
         "url": "/power-local-llm/lingarr-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "WeKnora": {

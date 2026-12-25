@@ -141738,5 +141738,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "82d8b30d-3ff3-4b3b-accc-9da4aed6eb3d",
+    "slug": "/power-local-llm/local-ai-translation-apps-compared",
+    "date": "2026-12-25T07:10:41.557Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Translation Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (5 translation apps)",
+    "queries": [
+      "local ai translator",
+      "self hosted translation api",
+      "offline browser translator"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

@@ -4,7 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 
-export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips"] as const
+export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips", "segTranslation", "colLocalEngine", "colWebPages", "colDocuments", "colSubtitles", "colGames"] as const
 export type CompareUiKey = (typeof COMPARE_UI_KEYS)[number]
 export type CompareStrings = Record<CompareUiKey, string>
 
@@ -169,7 +169,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "Timeline editor",
     "colCaptions": "Captions / transcription",
     "colVoiceover": "AI voiceover or dubbing",
-    "colAutoClips": "Short clips from long video"
+    "colAutoClips": "Short clips from long video",
+    "segTranslation": "Translation",
+    "colLocalEngine": "Local translation option",
+    "colWebPages": "Web page translation",
+    "colDocuments": "Document / file translation",
+    "colSubtitles": "Subtitle translation",
+    "colGames": "Video game translation"
   },
   "de": {
     "tool": "Werkzeug",
@@ -331,7 +337,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "Timeline-Editor",
     "colCaptions": "Untertitel / Transkription",
     "colVoiceover": "KI-Vertonung oder Dubbing",
-    "colAutoClips": "Kurzclips aus langen Videos"
+    "colAutoClips": "Kurzclips aus langen Videos",
+    "segTranslation": "Übersetzung",
+    "colLocalEngine": "Lokale Übersetzung möglich",
+    "colWebPages": "Webseiten übersetzen",
+    "colDocuments": "Dokumente / Dateien",
+    "colSubtitles": "Untertitel übersetzen",
+    "colGames": "Spiele übersetzen"
   },
   "fr": {
     "tool": "Outil",
@@ -493,7 +505,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "Montage sur timeline",
     "colCaptions": "Sous-titres / transcription",
     "colVoiceover": "Voix off ou doublage par IA",
-    "colAutoClips": "Extraits courts de longues vidéos"
+    "colAutoClips": "Extraits courts de longues vidéos",
+    "segTranslation": "Traduction",
+    "colLocalEngine": "Traduction locale possible",
+    "colWebPages": "Traduction de pages web",
+    "colDocuments": "Documents / fichiers",
+    "colSubtitles": "Traduction de sous-titres",
+    "colGames": "Traduction de jeux vidéo"
   },
   "es": {
     "tool": "Herramienta",
@@ -655,7 +673,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "时间线编辑",
     "colCaptions": "字幕/转写",
     "colVoiceover": "AI 配音",
-    "colAutoClips": "长视频切短片"
+    "colAutoClips": "长视频切短片",
+    "segTranslation": "翻译",
+    "colLocalEngine": "支持本地翻译",
+    "colWebPages": "网页翻译",
+    "colDocuments": "文档/文件翻译",
+    "colSubtitles": "字幕翻译",
+    "colGames": "游戏翻译"
   },
   "ja": {
     "tool": "ツール",
@@ -817,7 +841,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "Editor con línea de tiempo",
     "colCaptions": "Subtítulos / transcripción",
     "colVoiceover": "Locución o doblaje con IA",
-    "colAutoClips": "Clips cortos de vídeos largos"
+    "colAutoClips": "Clips cortos de vídeos largos",
+    "segTranslation": "Traducción",
+    "colLocalEngine": "Opción de traducción local",
+    "colWebPages": "Traducción de páginas web",
+    "colDocuments": "Documentos / archivos",
+    "colSubtitles": "Traducción de subtítulos",
+    "colGames": "Traducción de videojuegos"
   },
   "zh": {
     "tool": "工具",
@@ -979,7 +1009,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "タイムライン編集",
     "colCaptions": "字幕・文字起こし",
     "colVoiceover": "AIナレーション・吹替",
-    "colAutoClips": "長尺から短尺クリップ"
+    "colAutoClips": "長尺から短尺クリップ",
+    "segTranslation": "翻訳",
+    "colLocalEngine": "ローカル翻訳に対応",
+    "colWebPages": "Webページ翻訳",
+    "colDocuments": "文書・ファイル翻訳",
+    "colSubtitles": "字幕翻訳",
+    "colGames": "ゲーム翻訳"
   },
   "pt": {
     "tool": "Ferramenta",
@@ -1141,7 +1177,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "Editor com linha do tempo",
     "colCaptions": "Legendas / transcrição",
     "colVoiceover": "Narração ou dublagem por IA",
-    "colAutoClips": "Cortes curtos de vídeos longos"
+    "colAutoClips": "Cortes curtos de vídeos longos",
+    "segTranslation": "Tradução",
+    "colLocalEngine": "Opção de tradução local",
+    "colWebPages": "Tradução de páginas web",
+    "colDocuments": "Documentos / arquivos",
+    "colSubtitles": "Tradução de legendas",
+    "colGames": "Tradução de jogos"
   },
   "ar": {
     "tool": "الأداة",
@@ -1303,7 +1345,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "محرر بخط زمني",
     "colCaptions": "ترجمة نصية / تفريغ",
     "colVoiceover": "تعليق صوتي أو دبلجة",
-    "colAutoClips": "مقاطع قصيرة من فيديو طويل"
+    "colAutoClips": "مقاطع قصيرة من فيديو طويل",
+    "segTranslation": "الترجمة",
+    "colLocalEngine": "خيار ترجمة محلي",
+    "colWebPages": "ترجمة صفحات الويب",
+    "colDocuments": "المستندات / الملفات",
+    "colSubtitles": "ترجمة نصوص الفيديو",
+    "colGames": "ترجمة الألعاب"
   },
   "ko": {
     "tool": "도구",
@@ -1465,7 +1513,13 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTimeline": "타임라인 편집",
     "colCaptions": "자막·받아쓰기",
     "colVoiceover": "AI 내레이션·더빙",
-    "colAutoClips": "긴 영상에서 쇼츠 추출"
+    "colAutoClips": "긴 영상에서 쇼츠 추출",
+    "segTranslation": "번역",
+    "colLocalEngine": "로컬 번역 지원",
+    "colWebPages": "웹페이지 번역",
+    "colDocuments": "문서·파일 번역",
+    "colSubtitles": "자막 번역",
+    "colGames": "게임 번역"
   }
 }
 
