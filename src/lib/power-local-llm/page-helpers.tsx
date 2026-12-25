@@ -792,6 +792,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'nurby-review',
+      'ocak-review',
       'kindi-review',
       'pmetal-review',
       'flyx-review',
@@ -955,6 +957,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-blue-50 text-blue-700 border-blue-200',
     colorDot: 'bg-blue-400',
     slugs: [
+      'vortelio-review',
       'plinth-review',
       'zeraix-review',
       'hob-review',
@@ -1115,6 +1118,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'lucinate-review',
+      'opencodex-review',
       'autohand-code-review',
       'jcode-review',
       'codex-cli-review',
@@ -1180,6 +1185,13 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'tater-review',
+      'ambersight-review',
+      'joebro-review',
+      'echobird-review',
+      'neomind-review',
+      'lumabrowser-review',
+      'nekko-agent-review',
       'verdict-review',
       'loors-review',
       'kwant-review',
@@ -1469,6 +1481,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-rose-50 text-rose-700 border-rose-200',
     colorDot: 'bg-rose-400',
     slugs: [
+      'voxta-review',
       'lettuceai-review',
       'pagekin-review',
       'front-porch-ai-review',
@@ -1500,6 +1513,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     colorDot: 'bg-cyan-400',
     slugs: [
+      'm1k3-review',
+      'lemolm-review',
+      'offlinegpt-review',
       'pocket-tank-review',
       'litert-lm-review',
       'opengym-review',
@@ -1599,6 +1615,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'youcoded-review',
+      'ratica-review',
+      'janus-review',
       'synthadoc-review',
       'qtranslate-review',
       'pdfmathtranslate-next-review',
@@ -1739,6 +1758,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'talat-review',
+      'spokenly-review',
+      'jestype-review',
+      'plainsay-review',
       'voltip-review',
       'arara-voice-review',
       'opensubs-review',
@@ -1983,6 +2006,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'mold-review',
+      'mix-studio-review',
       'iv-studio-review',
       'superpicky-review',
       'localminidrama-review',

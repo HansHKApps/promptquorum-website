@@ -1115,6 +1115,31 @@ import { app as app_kindi } from './apps/kindi'
 import { app as app_loors } from './apps/loors'
 import { app as app_plinth } from './apps/plinth'
 import { app as app_verdict } from './apps/verdict'
+import { app as app_janus } from './apps/janus'
+import { app as app_ocak } from './apps/ocak'
+import { app as app_plainsay } from './apps/plainsay'
+import { app as app_vortelio } from './apps/vortelio'
+import { app as app_nekko_agent } from './apps/nekko-agent'
+import { app as app_jestype } from './apps/jestype'
+import { app as app_spokenly } from './apps/spokenly'
+import { app as app_talat } from './apps/talat'
+import { app as app_lumabrowser } from './apps/lumabrowser'
+import { app as app_neomind } from './apps/neomind'
+import { app as app_opencodex } from './apps/opencodex'
+import { app as app_echobird } from './apps/echobird'
+import { app as app_mix_studio } from './apps/mix-studio'
+import { app as app_ratica } from './apps/ratica'
+import { app as app_youcoded } from './apps/youcoded'
+import { app as app_lucinate } from './apps/lucinate'
+import { app as app_nurby } from './apps/nurby'
+import { app as app_joebro } from './apps/joebro'
+import { app as app_ambersight } from './apps/ambersight'
+import { app as app_mold } from './apps/mold'
+import { app as app_tater } from './apps/tater'
+import { app as app_voxta } from './apps/voxta'
+import { app as app_offlinegpt } from './apps/offlinegpt'
+import { app as app_lemolm } from './apps/lemolm'
+import { app as app_m1k3 } from './apps/m1k3'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2218,6 +2243,31 @@ export const localAiApps: ToolRecord[] = [
   app_loors,
   app_plinth,
   app_verdict,
+  app_janus,
+  app_ocak,
+  app_plainsay,
+  app_vortelio,
+  app_nekko_agent,
+  app_jestype,
+  app_spokenly,
+  app_talat,
+  app_lumabrowser,
+  app_neomind,
+  app_opencodex,
+  app_echobird,
+  app_mix_studio,
+  app_ratica,
+  app_youcoded,
+  app_lucinate,
+  app_nurby,
+  app_joebro,
+  app_ambersight,
+  app_mold,
+  app_tater,
+  app_voxta,
+  app_offlinegpt,
+  app_lemolm,
+  app_m1k3,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

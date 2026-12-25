@@ -5493,5 +5493,130 @@
     "cluster": "power-local-llm",
     "urlSlug": "verdict-review",
     "url": "/power-local-llm/verdict-review"
+  },
+  "janus": {
+    "cluster": "power-local-llm",
+    "urlSlug": "janus-review",
+    "url": "/power-local-llm/janus-review"
+  },
+  "ocak": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ocak-review",
+    "url": "/power-local-llm/ocak-review"
+  },
+  "plainsay": {
+    "cluster": "power-local-llm",
+    "urlSlug": "plainsay-review",
+    "url": "/power-local-llm/plainsay-review"
+  },
+  "vortelio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vortelio-review",
+    "url": "/power-local-llm/vortelio-review"
+  },
+  "nekko-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nekko-agent-review",
+    "url": "/power-local-llm/nekko-agent-review"
+  },
+  "jestype": {
+    "cluster": "power-local-llm",
+    "urlSlug": "jestype-review",
+    "url": "/power-local-llm/jestype-review"
+  },
+  "spokenly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "spokenly-review",
+    "url": "/power-local-llm/spokenly-review"
+  },
+  "talat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "talat-review",
+    "url": "/power-local-llm/talat-review"
+  },
+  "lumabrowser": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lumabrowser-review",
+    "url": "/power-local-llm/lumabrowser-review"
+  },
+  "neomind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "neomind-review",
+    "url": "/power-local-llm/neomind-review"
+  },
+  "opencodex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opencodex-review",
+    "url": "/power-local-llm/opencodex-review"
+  },
+  "echobird": {
+    "cluster": "power-local-llm",
+    "urlSlug": "echobird-review",
+    "url": "/power-local-llm/echobird-review"
+  },
+  "mix-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mix-studio-review",
+    "url": "/power-local-llm/mix-studio-review"
+  },
+  "ratica": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ratica-review",
+    "url": "/power-local-llm/ratica-review"
+  },
+  "youcoded": {
+    "cluster": "power-local-llm",
+    "urlSlug": "youcoded-review",
+    "url": "/power-local-llm/youcoded-review"
+  },
+  "lucinate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lucinate-review",
+    "url": "/power-local-llm/lucinate-review"
+  },
+  "nurby": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nurby-review",
+    "url": "/power-local-llm/nurby-review"
+  },
+  "joebro": {
+    "cluster": "power-local-llm",
+    "urlSlug": "joebro-review",
+    "url": "/power-local-llm/joebro-review"
+  },
+  "ambersight": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ambersight-review",
+    "url": "/power-local-llm/ambersight-review"
+  },
+  "mold": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mold-review",
+    "url": "/power-local-llm/mold-review"
+  },
+  "tater": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tater-review",
+    "url": "/power-local-llm/tater-review"
+  },
+  "voxta": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voxta-review",
+    "url": "/power-local-llm/voxta-review"
+  },
+  "offlinegpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "offlinegpt-review",
+    "url": "/power-local-llm/offlinegpt-review"
+  },
+  "lemolm": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lemolm-review",
+    "url": "/power-local-llm/lemolm-review"
+  },
+  "m1k3": {
+    "cluster": "power-local-llm",
+    "urlSlug": "m1k3-review",
+    "url": "/power-local-llm/m1k3-review"
   }
 }
