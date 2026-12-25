@@ -1018,6 +1018,33 @@ import { app as app_openutau } from './apps/openutau'
 import { app as app_autosubs } from './apps/autosubs'
 import { app as app_neuralnote } from './apps/neuralnote'
 import { app as app_vieneu_tts } from './apps/vieneu-tts'
+import { app as app_nodetool } from './apps/nodetool'
+import { app as app_ohmyshot } from './apps/ohmyshot'
+import { app as app_trex } from './apps/trex'
+import { app as app_paddler } from './apps/paddler'
+import { app as app_llamastash } from './apps/llamastash'
+import { app as app_dive } from './apps/dive'
+import { app as app_nomily } from './apps/nomily'
+import { app as app_knownote } from './apps/knownote'
+import { app as app_abu } from './apps/abu'
+import { app as app_observer_ai } from './apps/observer-ai'
+import { app as app_camera_ui } from './apps/camera-ui'
+import { app as app_lightnvr } from './apps/lightnvr'
+import { app as app_opennvr } from './apps/opennvr'
+import { app as app_cowork_os } from './apps/cowork-os'
+import { app as app_isair_jarvis } from './apps/isair-jarvis'
+import { app as app_wingman_ai } from './apps/wingman-ai'
+import { app as app_overtchat } from './apps/overtchat'
+import { app as app_mimvox } from './apps/mimvox'
+import { app as app_vocello } from './apps/vocello'
+import { app as app_pandrator } from './apps/pandrator'
+import { app as app_sdai } from './apps/sdai'
+import { app as app_freestyle } from './apps/freestyle'
+import { app as app_meeting_transcriber } from './apps/meeting-transcriber'
+import { app as app_stenoai } from './apps/stenoai'
+import { app as app_voquill } from './apps/voquill'
+import { app as app_opentypeless } from './apps/opentypeless'
+import { app as app_sayit } from './apps/sayit'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2024,6 +2051,33 @@ export const localAiApps: ToolRecord[] = [
   app_autosubs,
   app_neuralnote,
   app_vieneu_tts,
+  app_nodetool,
+  app_ohmyshot,
+  app_trex,
+  app_paddler,
+  app_llamastash,
+  app_dive,
+  app_nomily,
+  app_knownote,
+  app_abu,
+  app_observer_ai,
+  app_camera_ui,
+  app_lightnvr,
+  app_opennvr,
+  app_cowork_os,
+  app_isair_jarvis,
+  app_wingman_ai,
+  app_overtchat,
+  app_mimvox,
+  app_vocello,
+  app_pandrator,
+  app_sdai,
+  app_freestyle,
+  app_meeting_transcriber,
+  app_stenoai,
+  app_voquill,
+  app_opentypeless,
+  app_sayit,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
