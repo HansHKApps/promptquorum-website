@@ -81,7 +81,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Development stopped July 29, 2026; the GitHub repository is archived (read-only) and end of life was August 31, 2026',
           'Flowise Cloud: the wind-down notice gives no shutdown date, and the sign-in address cloud.flowiseai.com did not resolve when we checked',
           'Last release before the freeze: v3.1.4, published July 29, 2026 (confirmed via [Flowise\'s GitHub releases](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4))',
-          'Its node library included a documented [Ollama integration](https://docs.flowiseai.com/integrations/langchain/llms/ollama) for connecting local LLMs, alongside cloud providers',
+          'Its node library included a documented [Ollama integration](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md) for connecting local LLMs, alongside cloud providers',
           'Two build modes: Chatflow (single-agent chatbots with RAG and tool calling) and Agentflow (multi-agent orchestration)',
           'Self-hosting via Docker or npm is still possible, but [security advisories](https://github.com/FlowiseAI/Flowise/security/advisories) without a patched release exist',
           'For any new project with a multi-year horizon, evaluate a maintained alternative or a community fork instead of starting fresh on Flowise',
@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Milestone', 'Date', 'What it means'],
         callouts: [
-          { type: 'note', text: '[flowiseai.com](https://flowiseai.com) still lists Cloud plans: Free ($0), Starter ($35 per month) and Pro ($65 per month, plus $15 per extra user). Do not treat that page as proof that the service is available.' },
+          { type: 'note', text: 'The Flowise website listed Cloud plans at Free ($0), Starter ($35 per month) and Pro ($65 per month, plus $15 per extra user). The site no longer loaded when we checked on December 25, 2026.' },
         ],
       },
       overview: {
@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           'Install Docker and Docker Compose if you do not already have them, on Linux, macOS, or Windows with WSL2.',
           'Clone the archived repository: git clone https://github.com/FlowiseAI/Flowise.git, then cd Flowise/docker.',
-          'Copy the example environment file (cp .env.example .env) and set your own JWT and token secrets, as the [Flowise authentication docs](https://docs.flowiseai.com/configuration/authorization/app-level) recommend.',
+          'Copy the example environment file (cp .env.example .env) and set your own JWT and token secrets, as the [Flowise authentication docs](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md) recommend.',
           'Start the stack with docker compose up -d. Flowise listens on port 3000 by default; change PORT in .env if that conflicts with another service.',
           'Open http://localhost:3000, create the admin account with email and password, add your model provider under Credentials, and build a Chatflow or Agentflow on the canvas.',
           'Back up your Flowise data directory regularly. With no upstream maintainer, a corrupted local database has no vendor support to fall back on.',
@@ -211,7 +211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'For anyone starting a new project today, an actively maintained alternative removes the biggest risk Flowise now carries: no one fixing bugs.',
         columns: ['Tool', 'Interface', 'License', 'Best For', 'Maintenance'],
         rows: [
-          { 'Tool': '[Flowise](https://flowiseai.com)', 'Interface': 'Visual drag-and-drop', 'License': 'Apache 2.0 (core)', 'Best For': 'Existing self-hosted setups', 'Maintenance': 'Archived / none' },
+          { 'Tool': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visual drag-and-drop', 'License': 'Apache 2.0 (core)', 'Best For': 'Existing self-hosted setups', 'Maintenance': 'Archived / none' },
           { 'Tool': '[LangChain](https://www.langchain.com)', 'Interface': 'Python / JS code', 'License': 'MIT', 'Best For': 'Full custom control', 'Maintenance': 'Active' },
           { 'Tool': '[LlamaIndex](https://www.llamaindex.ai)', 'Interface': 'Python / TS code', 'License': 'MIT', 'Best For': 'Data-heavy RAG pipelines', 'Maintenance': 'Active' },
           { 'Tool': '[n8n](https://n8n.io)', 'Interface': 'Visual drag-and-drop', 'License': 'Sustainable Use License', 'Best For': 'General workflow automation', 'Maintenance': 'Active' },
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Mistake 1: Signing up for Flowise Cloud',
-            content: 'The pricing on flowiseai.com is still online, but the wind-down notice gives no Cloud roadmap and cloud.flowiseai.com did not resolve when we checked. Export any existing data and do not buy a new subscription.',
+            content: 'The wind-down notice gives no Cloud roadmap, and neither flowiseai.com nor cloud.flowiseai.com resolved when we checked on December 25, 2026. Export any data you can still reach and do not buy a new subscription.',
           },
           {
             title: 'Mistake 2: Assuming "open source" means "maintained"',
@@ -244,7 +244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Is Flowise still maintained?', a: 'No. FlowiseAI stopped active development on July 29, 2026, archived the GitHub repository (read-only) on August 10, 2026, and the core team left Discord and GitHub support channels on August 31, 2026.' },
           { q: 'Can I still self-host Flowise?', a: 'Yes. The archived repository is public under Apache 2.0 and runs the same as before. You can clone it, run it with Docker, and use every existing node — you just will not get bug fixes, security patches, or new integrations going forward. Connectors to outside services can break over time.' },
-          { q: 'What happens to Flowise Cloud?', a: 'The official wind-down notice does not give a Cloud shutdown date. flowiseai.com still lists plans at $0, $35 and $65 per month, but the sign-in address cloud.flowiseai.com did not resolve when we checked. Do not sign up, and export any data you can still reach.' },
+          { q: 'What happens to Flowise Cloud?', a: 'The official wind-down notice does not give a Cloud shutdown date. When we checked on December 25, 2026, neither flowiseai.com nor the sign-in address cloud.flowiseai.com resolved. Do not sign up, and export any data you can still reach.' },
           { q: 'What license is Flowise released under?', a: 'The core code is under the Apache License 2.0, which allows use, modification, redistribution and forks. The enterprise directory and some marked files are under a separate FlowiseAI commercial license, so read LICENSE.md before redistributing.' },
           { q: 'How is Flowise different from LangChain?', a: 'Flowise is a visual, node-based interface that generates the same LangChain and LangGraph building blocks a developer would otherwise write in code. LangChain itself is a code-first framework with no visual canvas — it stays actively maintained independently of Flowise\'s shutdown.' },
           { q: 'Does Flowise support retrieval-augmented generation (RAG)?', a: 'Yes. Chatflow mode connects document loader, text splitter, embedding model, and vector store nodes to build a RAG pipeline visually, without writing retrieval code by hand.' },
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What should I use instead of Flowise for a new project?', a: 'For a visual builder, look at Langflow (MIT), Dify (modified Apache 2.0) or n8n (Sustainable Use License). For code-first control, use LangChain or LlamaIndex. All are actively developed; compare licenses before you choose.' },
           { q: 'Is it safe to self-host an archived, unmaintained project?', a: 'It carries the same risk as any unmaintained open-source dependency: no one is patching newly discovered vulnerabilities. Keep it off the public internet where possible, isolate it from sensitive systems, and monitor it the way you would any dependency with no active maintainer.' },
           { q: 'Can I import Flowise flows into Langflow or Dify?', a: 'Plan to rebuild them. A Flowise JSON export describes Flowise nodes, while Langflow and Dify use their own flow formats. Keep the export as a reference for prompts, model settings and connections.' },
-          { q: 'How much does Flowise cost?', a: 'The self-hosted software is free to use. The Flowise website still lists Cloud plans at $0, $35 (Starter) and $65 (Pro) per month, but we do not recommend buying one for a discontinued product.' },
+          { q: 'How much does Flowise cost?', a: 'The self-hosted software is free to use. The Flowise website listed Cloud plans at $0, $35 (Starter) and $65 (Pro) per month, but it no longer loaded when we checked on December 25, 2026.' },
           { q: 'Is there a maintained Flowise fork?', a: 'Flow-Wiser is a community fork that describes itself as a continuation under Apache 2.0, without affiliation to FlowiseAI or Workday. It is a small project and PromptQuorum has not tested it, so review it before use.' },
         ],
       },
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'FlowiseAI\'s official wind-down announcement with the full shutdown timeline.' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'FlowiseAI\'s official wind-down announcement with the full shutdown timeline.' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'FlowiseAI/Flowise on GitHub', description: 'The archived (read-only) source repository, Apache 2.0 licensed.' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — GitHub Discussion', description: 'Community discussion thread on the shutdown, migration options, and forks.' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Flowise security advisories', description: 'Published vulnerabilities with affected and patched versions.' },
@@ -349,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Entwicklungsstopp am 29. Juli 2026; GitHub-Repository archiviert (nur lesbar), Supportende am 31. August 2026',
           'Flowise Cloud: Die Ankündigung nennt kein Abschaltdatum, die Anmeldeadresse cloud.flowiseai.com war bei unserer Prüfung nicht auflösbar',
           'Letztes Release vor dem Entwicklungsstopp: v3.1.4, veröffentlicht am 29. Juli 2026 (bestätigt über [Flowises GitHub-Releases](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4))',
-          'Die Node-Bibliothek enthielt eine dokumentierte [Ollama-Integration](https://docs.flowiseai.com/integrations/langchain/llms/ollama) zum Anbinden lokaler LLMs neben Cloud-Anbietern',
+          'Die Node-Bibliothek enthielt eine dokumentierte [Ollama-Integration](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md) zum Anbinden lokaler LLMs neben Cloud-Anbietern',
           'Zwei Baumodi: Chatflow (Einzel-Agent-Chatbots mit RAG und Tool-Aufrufen) und Agentflow (Multi-Agenten-Orchestrierung)',
           'Selbst-Hosting per Docker oder npm geht weiterhin, es gibt aber [Sicherheitsmeldungen](https://github.com/FlowiseAI/Flowise/security/advisories) ohne gepatchtes Release',
           'Für jedes neue Projekt mit mehrjährigem Zeithorizont: eine gepflegte Alternative oder einen Community-Fork statt eines Neustarts mit Flowise prüfen',
@@ -374,7 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Meilenstein', 'Datum', 'Bedeutung'],
         callouts: [
-          { type: 'note', text: '[flowiseai.com](https://flowiseai.com) listet weiterhin Cloud-Tarife: Free (0 $), Starter (35 $ pro Monat) und Pro (65 $ pro Monat, plus 15 $ je weiterem Nutzer). Die Preisseite belegt nicht, dass der Dienst verfügbar ist.' },
+          { type: 'note', text: 'Die Flowise-Website listete Cloud-Tarife: Free (0 $), Starter (35 $ pro Monat) und Pro (65 $ pro Monat, plus 15 $ je weiterem Nutzer). Bei unserer Prüfung am 25. Dezember 2026 war die Website nicht mehr erreichbar.' },
         ],
       },
       overview: {
@@ -425,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           'Docker und Docker Compose installieren, falls noch nicht vorhanden — unter Linux, macOS oder Windows mit WSL2.',
           'Das archivierte Repository klonen: git clone https://github.com/FlowiseAI/Flowise.git, dann cd Flowise/docker.',
-          'Die Beispiel-Umgebungsdatei kopieren (cp .env.example .env) und eigene JWT- und Token-Secrets setzen, wie es die [Flowise-Dokumentation zur Authentifizierung](https://docs.flowiseai.com/configuration/authorization/app-level) empfiehlt.',
+          'Die Beispiel-Umgebungsdatei kopieren (cp .env.example .env) und eigene JWT- und Token-Secrets setzen, wie es die [Flowise-Dokumentation zur Authentifizierung](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md) empfiehlt.',
           'Den Stack mit docker compose up -d starten. Flowise läuft standardmäßig auf Port 3000; PORT in .env ändern, falls das mit einem anderen Dienst kollidiert.',
           'http://localhost:3000 öffnen, das Admin-Konto mit E-Mail und Passwort anlegen, den Modellanbieter unter Credentials hinterlegen und einen Chatflow oder Agentflow bauen.',
           'Das Flowise-Datenverzeichnis regelmäßig sichern. Ohne Upstream-Maintainer gibt es bei einer beschädigten lokalen Datenbank keinen Hersteller-Support mehr.',
@@ -479,7 +479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Für jedes neue Projekt entfällt mit einer aktiv gepflegten Alternative das größte Risiko, das Flowise jetzt trägt: dass niemand mehr Fehler behebt.',
         columns: ['Tool', 'Oberfläche', 'Lizenz', 'Am besten für', 'Pflegestatus'],
         rows: [
-          { 'Tool': '[Flowise](https://flowiseai.com)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Apache 2.0 (Kern)', 'Am besten für': 'Bestehende Self-Hosting-Setups', 'Pflegestatus': 'Archiviert / keine' },
+          { 'Tool': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Apache 2.0 (Kern)', 'Am besten für': 'Bestehende Self-Hosting-Setups', 'Pflegestatus': 'Archiviert / keine' },
           { 'Tool': '[LangChain](https://www.langchain.com)', 'Oberfläche': 'Python-/JS-Code', 'Lizenz': 'MIT', 'Am besten für': 'Volle individuelle Kontrolle', 'Pflegestatus': 'Aktiv' },
           { 'Tool': '[LlamaIndex](https://www.llamaindex.ai)', 'Oberfläche': 'Python-/TS-Code', 'Lizenz': 'MIT', 'Am besten für': 'Datenintensive RAG-Pipelines', 'Pflegestatus': 'Aktiv' },
           { 'Tool': '[n8n](https://n8n.io)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Sustainable Use License', 'Am besten für': 'Allgemeine Workflow-Automatisierung', 'Pflegestatus': 'Aktiv' },
@@ -494,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Fehler 1: Bei Flowise Cloud registrieren',
-            content: 'Die Preise stehen noch auf flowiseai.com, aber die Ankündigung nennt keine Cloud-Roadmap, und cloud.flowiseai.com war bei unserer Prüfung nicht auflösbar. Sichern Sie vorhandene Daten und schließen Sie kein neues Abo ab.',
+            content: 'Die Ankündigung nennt keine Cloud-Roadmap, und weder flowiseai.com noch cloud.flowiseai.com waren bei unserer Prüfung am 25. Dezember 2026 auflösbar. Sichern Sie erreichbare Daten und schließen Sie kein neues Abo ab.',
           },
           {
             title: 'Fehler 2: "Open Source" mit "gepflegt" gleichsetzen',
@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Wird Flowise noch weiterentwickelt?', a: 'Nein. FlowiseAI stoppte die aktive Entwicklung am 29. Juli 2026, archivierte das GitHub-Repository (nur lesbar) am 10. August 2026, und das Kernteam verließ Discord und GitHub-Support-Kanäle am 31. August 2026.' },
           { q: 'Kann ich Flowise noch selbst hosten?', a: 'Ja. Das archivierte Repository ist unter Apache 2.0 öffentlich und läuft wie zuvor. Sie können es klonen, mit Docker starten und jeden vorhandenen Knoten nutzen — nur Fehlerbehebungen, Sicherheitsupdates und neue Integrationen bleiben künftig aus. Anbindungen an externe Dienste können mit der Zeit ausfallen.' },
-          { q: 'Was passiert mit Flowise Cloud?', a: 'Die offizielle Abwicklungsankündigung nennt kein Abschaltdatum für die Cloud. flowiseai.com listet noch Tarife für 0 $, 35 $ und 65 $ pro Monat, die Anmeldeadresse cloud.flowiseai.com war bei unserer Prüfung aber nicht auflösbar. Registrieren Sie sich nicht und sichern Sie erreichbare Daten.' },
+          { q: 'Was passiert mit Flowise Cloud?', a: 'Die offizielle Abwicklungsankündigung nennt kein Abschaltdatum für die Cloud. Bei unserer Prüfung am 25. Dezember 2026 waren weder flowiseai.com noch die Anmeldeadresse cloud.flowiseai.com auflösbar. Registrieren Sie sich nicht und sichern Sie erreichbare Daten.' },
           { q: 'Unter welcher Lizenz steht Flowise?', a: 'Der Kern steht unter der Apache License 2.0, die Nutzung, Änderung, Weitergabe und Forks erlaubt. Das Enterprise-Verzeichnis und einige markierte Dateien unterliegen einer separaten kommerziellen Lizenz von FlowiseAI; lesen Sie vor einer Weitergabe die LICENSE.md.' },
           { q: 'Wie unterscheidet sich Flowise von LangChain?', a: 'Flowise ist eine visuelle, knotenbasierte Oberfläche, die dieselben LangChain- und LangGraph-Bausteine erzeugt, die ein Entwickler sonst im Code schreiben würde. LangChain selbst ist ein code-first-Framework ohne visuelle Oberfläche — es bleibt unabhängig von der Einstellung von Flowise aktiv gepflegt.' },
           { q: 'Unterstützt Flowise Retrieval-Augmented Generation (RAG)?', a: 'Ja. Der Chatflow-Modus verbindet Knoten für Dokumenten-Loader, Text-Splitter, Embedding-Modell und Vektorspeicher zu einer visuellen RAG-Pipeline, ohne Retrieval-Code von Hand zu schreiben.' },
@@ -523,7 +523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Muss ich bei der Verwendung von Flowise die DSGVO beachten?', a: 'Ja, sobald personenbezogene Daten verarbeitet werden. Selbst-Hosting hält die Daten auf Ihrer Infrastruktur, solange Sie keine externen LLM-APIs einbinden, ersetzt aber keine Prüfung Ihrer Pflichten. Berücksichtigen Sie dabei, dass die Software nicht mehr gepflegt wird. Dies ist keine Rechtsberatung.' },
           { q: 'Ist Flowise für den deutschen Mittelstand geeignet?', a: 'Für neue Produktiveinsätze empfehlen wir Flowise nicht, weil Herstellersupport und Sicherheitsupdates fehlen. Ein bestehender Prototyp lässt sich selbst gehostet weiterbetreiben, möglichst abgeschottet und mit Migrationsplan.' },
           { q: 'Kann ich Flowise-Flows in Langflow oder Dify importieren?', a: 'Planen Sie einen Neubau ein. Ein Flowise-JSON-Export beschreibt Flowise-Knoten, Langflow und Dify nutzen eigene Flow-Formate. Der Export dient als Vorlage für Prompts, Modelleinstellungen und Verbindungen.' },
-          { q: 'Was kostet Flowise?', a: 'Die selbst gehostete Software ist kostenlos nutzbar. Die Flowise-Website listet noch Cloud-Tarife für 0 $, 35 $ (Starter) und 65 $ (Pro) pro Monat; für ein eingestelltes Produkt raten wir vom Abo ab.' },
+          { q: 'Was kostet Flowise?', a: 'Die selbst gehostete Software ist kostenlos nutzbar. Die Flowise-Website listete Cloud-Tarife für 0 $, 35 $ (Starter) und 65 $ (Pro) pro Monat, war bei unserer Prüfung am 25. Dezember 2026 aber nicht mehr erreichbar.' },
           { q: 'Gibt es einen gepflegten Flowise-Fork?', a: 'Flow-Wiser ist ein Community-Fork, der sich als Fortführung unter Apache 2.0 ohne Verbindung zu FlowiseAI oder Workday beschreibt. Es ist ein kleines Projekt, das PromptQuorum nicht getestet hat; prüfen Sie es vor dem Einsatz.' },
         ],
       },
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'Die offizielle Abwicklungsankündigung von FlowiseAI mit dem vollständigen Zeitplan der Einstellung.' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'Die offizielle Abwicklungsankündigung von FlowiseAI mit dem vollständigen Zeitplan der Einstellung.' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'FlowiseAI/Flowise auf GitHub', description: 'Das archivierte (nur lesbare) Quell-Repository, lizenziert unter Apache 2.0.' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — GitHub-Diskussion', description: 'Community-Diskussionsthread zur Einstellung, zu Migrationsoptionen und Forks.' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Flowise-Sicherheitsmeldungen', description: 'Veröffentlichte Schwachstellen mit betroffenen und gepatchten Versionen.' },
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Développement arrêté le 29 juillet 2026 ; dépôt GitHub archivé (lecture seule), fin de vie le 31 août 2026',
           'Flowise Cloud : l\'annonce ne donne aucune date d\'arrêt, et l\'adresse cloud.flowiseai.com ne se résolvait pas lors de notre vérification',
           'Dernière version avant l\'arrêt : v3.1.4, publiée le 29 juillet 2026 (confirmée via les [releases GitHub de Flowise](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4))',
-          'Sa bibliothèque de nœuds incluait une [intégration Ollama](https://docs.flowiseai.com/integrations/langchain/llms/ollama) documentée pour connecter des LLM locaux, en plus des fournisseurs cloud',
+          'Sa bibliothèque de nœuds incluait une [intégration Ollama](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md) documentée pour connecter des LLM locaux, en plus des fournisseurs cloud',
           'Deux modes de construction : Chatflow (chatbots mono-agent avec RAG et appels d\'outils) et Agentflow (orchestration multi-agents)',
           'L\'auto-hébergement par Docker ou npm reste possible, mais des [avis de sécurité](https://github.com/FlowiseAI/Flowise/security/advisories) n\'ont pas de version corrigée',
           'Pour tout nouveau projet à horizon pluriannuel, évaluez une alternative maintenue ou un fork communautaire plutôt que de repartir de zéro sur Flowise',
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Jalon', 'Date', 'Signification'],
         callouts: [
-          { type: 'note', text: '[flowiseai.com](https://flowiseai.com) affiche toujours les offres Cloud : Free (0 $), Starter (35 $ par mois) et Pro (65 $ par mois, plus 15 $ par utilisateur supplémentaire). Cette page ne prouve pas que le service est disponible.' },
+          { type: 'note', text: 'Le site de Flowise affichait les offres Cloud : Free (0 $), Starter (35 $ par mois) et Pro (65 $ par mois, plus 15 $ par utilisateur supplémentaire). Le site ne se chargeait plus lors de notre vérification du 25 décembre 2026.' },
         ],
       },
       overview: {
@@ -695,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           'Installez Docker et Docker Compose si ce n\'est pas déjà fait, sous Linux, macOS ou Windows avec WSL2.',
           'Clonez le dépôt archivé : git clone https://github.com/FlowiseAI/Flowise.git, puis cd Flowise/docker.',
-          'Copiez le fichier d\'environnement d\'exemple (cp .env.example .env) et définissez vos propres secrets JWT et de jetons, comme le recommande la [documentation d\'authentification de Flowise](https://docs.flowiseai.com/configuration/authorization/app-level).',
+          'Copiez le fichier d\'environnement d\'exemple (cp .env.example .env) et définissez vos propres secrets JWT et de jetons, comme le recommande la [documentation d\'authentification de Flowise](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md).',
           'Démarrez la pile avec docker compose up -d. Flowise écoute par défaut sur le port 3000 ; modifiez PORT dans .env en cas de conflit avec un autre service.',
           'Ouvrez http://localhost:3000, créez le compte administrateur avec e-mail et mot de passe, ajoutez votre fournisseur de modèle dans Credentials et construisez un Chatflow ou un Agentflow.',
           'Sauvegardez régulièrement le répertoire de données de Flowise. Sans mainteneur amont, une base locale corrompue n\'a plus aucun support éditeur vers qui se tourner.',
@@ -749,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Pour tout nouveau projet, une alternative activement maintenue élimine le plus gros risque que porte désormais Flowise : que plus personne ne corrige les bugs.',
         columns: ['Outil', 'Interface', 'Licence', 'Idéal pour', 'Maintenance'],
         rows: [
-          { 'Outil': '[Flowise](https://flowiseai.com)', 'Interface': 'Visuelle, glisser-déposer', 'Licence': 'Apache 2.0 (cœur)', 'Idéal pour': 'Installations auto-hébergées existantes', 'Maintenance': 'Archivé / aucune' },
+          { 'Outil': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visuelle, glisser-déposer', 'Licence': 'Apache 2.0 (cœur)', 'Idéal pour': 'Installations auto-hébergées existantes', 'Maintenance': 'Archivé / aucune' },
           { 'Outil': '[LangChain](https://www.langchain.com)', 'Interface': 'Code Python / JS', 'Licence': 'MIT', 'Idéal pour': 'Contrôle total sur mesure', 'Maintenance': 'Active' },
           { 'Outil': '[LlamaIndex](https://www.llamaindex.ai)', 'Interface': 'Code Python / TS', 'Licence': 'MIT', 'Idéal pour': 'Pipelines RAG riches en données', 'Maintenance': 'Active' },
           { 'Outil': '[n8n](https://n8n.io)', 'Interface': 'Visuelle, glisser-déposer', 'Licence': 'Sustainable Use License', 'Idéal pour': 'Automatisation générale', 'Maintenance': 'Active' },
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Erreur 1 : s\'inscrire sur Flowise Cloud',
-            content: 'Les tarifs figurent encore sur flowiseai.com, mais l\'annonce ne donne aucune feuille de route pour le Cloud et cloud.flowiseai.com ne se résolvait pas lors de notre vérification. Sauvegardez vos données et ne prenez pas de nouvel abonnement.',
+            content: 'L\'annonce ne donne aucune feuille de route pour le Cloud, et ni flowiseai.com ni cloud.flowiseai.com ne se résolvaient lors de notre vérification du 25 décembre 2026. Exportez les données encore accessibles et ne prenez pas de nouvel abonnement.',
           },
           {
             title: 'Erreur 2 : confondre « open source » et « maintenu »',
@@ -782,7 +782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Flowise est-il encore maintenu ?', a: 'Non. FlowiseAI a arrêté le développement actif le 29 juillet 2026, archivé le dépôt GitHub (lecture seule) le 10 août 2026, et l\'équipe centrale a quitté Discord et les canaux de support GitHub le 31 août 2026.' },
           { q: 'Puis-je encore auto-héberger Flowise ?', a: 'Oui. Le dépôt archivé est public sous Apache 2.0 et fonctionne comme avant. Vous pouvez le cloner, le lancer avec Docker et utiliser chaque nœud existant — vous n\'aurez simplement plus de corrections de bugs, de correctifs de sécurité ni de nouvelles intégrations. Les connecteurs vers des services externes peuvent cesser de fonctionner avec le temps.' },
-          { q: 'Que devient Flowise Cloud ?', a: 'L\'annonce officielle ne donne aucune date d\'arrêt du Cloud. flowiseai.com affiche encore des offres à 0 $, 35 $ et 65 $ par mois, mais l\'adresse cloud.flowiseai.com ne se résolvait pas lors de notre vérification. Ne vous inscrivez pas et exportez les données encore accessibles.' },
+          { q: 'Que devient Flowise Cloud ?', a: 'L\'annonce officielle ne donne aucune date d\'arrêt du Cloud. Lors de notre vérification du 25 décembre 2026, ni flowiseai.com ni l\'adresse de connexion cloud.flowiseai.com ne se résolvaient. Ne vous inscrivez pas et exportez les données encore accessibles.' },
           { q: 'Sous quelle licence Flowise est-il publié ?', a: 'Le cœur est sous Apache License 2.0, qui autorise l\'usage, la modification, la redistribution et les forks. Le dossier enterprise et certains fichiers marqués relèvent d\'une licence commerciale FlowiseAI distincte : lisez LICENSE.md avant toute redistribution.' },
           { q: 'En quoi Flowise diffère-t-il de LangChain ?', a: 'Flowise est une interface visuelle à base de nœuds qui génère les mêmes briques LangChain et LangGraph qu\'un développeur écrirait autrement en code. LangChain lui-même est un framework code-first sans canevas visuel — il reste maintenu activement indépendamment de la fermeture de Flowise.' },
           { q: 'Flowise prend-il en charge la génération augmentée par récupération (RAG) ?', a: 'Oui. Le mode Chatflow relie des nœuds de chargement de documents, de découpage de texte, de modèle d\'embedding et de base vectorielle pour construire visuellement une pipeline RAG, sans écrire de code de récupération à la main.' },
@@ -791,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Que choisir à la place de Flowise pour un nouveau projet ?', a: 'Pour un outil visuel : Langflow (MIT), Dify (Apache 2.0 modifiée) ou n8n (Sustainable Use License). Pour un contrôle par le code : LangChain ou LlamaIndex. Tous sont activement développés ; comparez les licences avant de choisir.' },
           { q: 'Est-il prudent d\'auto-héberger un projet archivé et non maintenu ?', a: 'Cela comporte le même risque que toute dépendance open source non maintenue : personne ne corrige les vulnérabilités nouvellement découvertes. Tenez-le si possible à l\'écart d\'Internet public, isolez-le des systèmes sensibles, et surveillez-le comme toute dépendance sans mainteneur actif.' },
           { q: 'Peut-on importer des flux Flowise dans Langflow ou Dify ?', a: 'Prévoyez de les reconstruire. Un export JSON de Flowise décrit des nœuds Flowise, alors que Langflow et Dify ont leurs propres formats. Gardez l\'export comme référence pour les prompts, les réglages de modèle et les connexions.' },
-          { q: 'Combien coûte Flowise ?', a: 'Le logiciel auto-hébergé est utilisable gratuitement. Le site de Flowise affiche encore des offres Cloud à 0 $, 35 $ (Starter) et 65 $ (Pro) par mois ; nous déconseillons de payer pour un produit abandonné.' },
+          { q: 'Combien coûte Flowise ?', a: 'Le logiciel auto-hébergé est utilisable gratuitement. Le site de Flowise affichait des offres Cloud à 0 $, 35 $ (Starter) et 65 $ (Pro) par mois, mais il ne se chargeait plus lors de notre vérification du 25 décembre 2026.' },
           { q: 'Existe-t-il un fork maintenu de Flowise ?', a: 'Flow-Wiser est un fork communautaire qui se présente comme une continuation sous Apache 2.0, sans lien avec FlowiseAI ni Workday. C\'est un petit projet que PromptQuorum n\'a pas testé : examinez-le avant usage.' },
         ],
       },
@@ -799,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'L\'annonce officielle de fermeture de FlowiseAI avec le calendrier complet.' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'L\'annonce officielle de fermeture de FlowiseAI avec le calendrier complet.' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'FlowiseAI/Flowise sur GitHub', description: 'Le dépôt source archivé (lecture seule), sous licence Apache 2.0.' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — discussion GitHub', description: 'Fil de discussion communautaire sur la fermeture, les options de migration et les forks.' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Avis de sécurité Flowise', description: 'Vulnérabilités publiées avec versions touchées et corrigées.' },
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El desarrollo se detuvo el 29 de julio de 2026; repositorio archivado (solo lectura) y fin de vida el 31 de agosto de 2026',
           'Flowise Cloud: el anuncio no da fecha de cierre y la dirección cloud.flowiseai.com no resolvía cuando la comprobamos',
           'Última versión antes de la congelación: v3.1.4, publicada el 29 de julio de 2026 (confirmada mediante los [lanzamientos de GitHub de Flowise](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4))',
-          'Su biblioteca de nodos incluía una [integración con Ollama](https://docs.flowiseai.com/integrations/langchain/llms/ollama) documentada para conectar LLM locales, junto a proveedores en la nube',
+          'Su biblioteca de nodos incluía una [integración con Ollama](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md) documentada para conectar LLM locales, junto a proveedores en la nube',
           'Dos modos de construcción: Chatflow (chatbots de un solo agente con RAG y llamadas a herramientas) y Agentflow (orquestación multiagente)',
           'Autoalojar con Docker o npm aún es posible, pero hay [avisos de seguridad](https://github.com/FlowiseAI/Flowise/security/advisories) sin versión corregida',
           'Para cualquier proyecto nuevo con horizonte de varios años, evalúa una alternativa mantenida o un fork de la comunidad en lugar de empezar de cero en Flowise',
@@ -912,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Hito', 'Fecha', 'Qué significa'],
         callouts: [
-          { type: 'note', text: '[flowiseai.com](https://flowiseai.com) aún muestra los planes Cloud: Free (0 USD), Starter (35 USD al mes) y Pro (65 USD al mes, más 15 USD por usuario adicional). Esa página no demuestra que el servicio esté disponible.' },
+          { type: 'note', text: 'La web de Flowise mostraba los planes Cloud: Free (0 USD), Starter (35 USD al mes) y Pro (65 USD al mes, más 15 USD por usuario adicional). La web ya no cargaba cuando la comprobamos el 25 de diciembre de 2026.' },
         ],
       },
       overview: {
@@ -963,7 +963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           'Instala Docker y Docker Compose si aún no los tienes, en Linux, macOS o Windows con WSL2.',
           'Clona el repositorio archivado: git clone https://github.com/FlowiseAI/Flowise.git, luego cd Flowise/docker.',
-          'Copia el archivo de entorno de ejemplo (cp .env.example .env) y define tus propios secretos JWT y de tokens, como recomienda la [documentación de autenticación de Flowise](https://docs.flowiseai.com/configuration/authorization/app-level).',
+          'Copia el archivo de entorno de ejemplo (cp .env.example .env) y define tus propios secretos JWT y de tokens, como recomienda la [documentación de autenticación de Flowise](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md).',
           'Inicia la pila con docker compose up -d. Flowise escucha por defecto en el puerto 3000; cambia PORT en .env si eso choca con otro servicio.',
           'Abre http://localhost:3000, crea la cuenta de administrador con correo y contraseña, añade tu proveedor de modelos en Credentials y construye un Chatflow o Agentflow.',
           'Haz copias de seguridad del directorio de datos de Flowise con regularidad. Sin un mantenedor upstream, una base de datos local corrupta no tiene soporte del proveedor al que recurrir.',
@@ -1017,7 +1017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Para cualquier proyecto nuevo, una alternativa mantenida activamente elimina el mayor riesgo que ahora carga Flowise: que nadie corrija los errores.',
         columns: ['Herramienta', 'Interfaz', 'Licencia', 'Mejor para', 'Mantenimiento'],
         rows: [
-          { 'Herramienta': '[Flowise](https://flowiseai.com)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Apache 2.0 (núcleo)', 'Mejor para': 'Instalaciones autoalojadas existentes', 'Mantenimiento': 'Archivado / ninguno' },
+          { 'Herramienta': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Apache 2.0 (núcleo)', 'Mejor para': 'Instalaciones autoalojadas existentes', 'Mantenimiento': 'Archivado / ninguno' },
           { 'Herramienta': '[LangChain](https://www.langchain.com)', 'Interfaz': 'Código Python / JS', 'Licencia': 'MIT', 'Mejor para': 'Control total a medida', 'Mantenimiento': 'Activo' },
           { 'Herramienta': '[LlamaIndex](https://www.llamaindex.ai)', 'Interfaz': 'Código Python / TS', 'Licencia': 'MIT', 'Mejor para': 'Pipelines RAG con muchos datos', 'Mantenimiento': 'Activo' },
           { 'Herramienta': '[n8n](https://n8n.io)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Sustainable Use License', 'Mejor para': 'Automatización general de flujos', 'Mantenimiento': 'Activo' },
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Error 1: registrarte en Flowise Cloud',
-            content: 'Los precios siguen en flowiseai.com, pero el anuncio no ofrece hoja de ruta para Cloud y cloud.flowiseai.com no resolvía cuando lo comprobamos. Guarda tus datos y no contrates una suscripción nueva.',
+            content: 'El anuncio no ofrece hoja de ruta para Cloud, y ni flowiseai.com ni cloud.flowiseai.com resolvían cuando los comprobamos el 25 de diciembre de 2026. Exporta los datos a los que aún puedas acceder y no contrates una suscripción nueva.',
           },
           {
             title: 'Error 2: asumir que "open source" significa "mantenido"',
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Sigue mantenido Flowise?', a: 'No. FlowiseAI detuvo el desarrollo activo el 29 de julio de 2026, archivó el repositorio de GitHub (solo lectura) el 10 de agosto de 2026, y el equipo principal abandonó Discord y los canales de soporte de GitHub el 31 de agosto de 2026.' },
           { q: '¿Puedo seguir autoalojando Flowise?', a: 'Sí. El repositorio archivado es público bajo Apache 2.0 y funciona igual que antes. Puedes clonarlo, ejecutarlo con Docker y usar cada nodo existente — solo dejarás de recibir correcciones de errores, parches de seguridad y nuevas integraciones. Los conectores con servicios externos pueden dejar de funcionar con el tiempo.' },
-          { q: '¿Qué pasa con Flowise Cloud?', a: 'El anuncio oficial no indica fecha de cierre de Cloud. flowiseai.com aún muestra planes de 0, 35 y 65 USD al mes, pero la dirección cloud.flowiseai.com no resolvía cuando la comprobamos. No te registres y exporta los datos a los que aún puedas acceder.' },
+          { q: '¿Qué pasa con Flowise Cloud?', a: 'El anuncio oficial no indica fecha de cierre de Cloud. Cuando lo comprobamos el 25 de diciembre de 2026, no resolvían ni flowiseai.com ni la dirección de acceso cloud.flowiseai.com. No te registres y exporta los datos a los que aún puedas acceder.' },
           { q: '¿Bajo qué licencia se publica Flowise?', a: 'El núcleo usa Apache License 2.0, que permite usar, modificar, redistribuir y bifurcar. El directorio enterprise y algunos archivos marcados tienen una licencia comercial aparte de FlowiseAI: lee LICENSE.md antes de redistribuir.' },
           { q: '¿En qué se diferencia Flowise de LangChain?', a: 'Flowise es una interfaz visual basada en nodos que genera los mismos componentes de LangChain y LangGraph que un desarrollador escribiría de otro modo en código. LangChain en sí es un framework code-first sin lienzo visual, y sigue mantenido activamente de forma independiente al cierre de Flowise.' },
           { q: '¿Flowise soporta generación aumentada por recuperación (RAG)?', a: 'Sí. El modo Chatflow conecta nodos de carga de documentos, división de texto, modelo de embedding y base vectorial para construir un pipeline RAG visualmente, sin escribir código de recuperación a mano.' },
@@ -1059,7 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué usar en lugar de Flowise en un proyecto nuevo?', a: 'Como constructor visual: Langflow (MIT), Dify (Apache 2.0 modificada) o n8n (Sustainable Use License). Para control por código: LangChain o LlamaIndex. Todos siguen en desarrollo activo; compara las licencias antes de elegir.' },
           { q: '¿Es seguro autoalojar un proyecto archivado y sin mantenimiento?', a: 'Conlleva el mismo riesgo que cualquier dependencia open source sin mantenimiento: nadie corrige las vulnerabilidades recién descubiertas. Mantenla fuera de internet público cuando sea posible, aíslala de sistemas sensibles y vigílala como cualquier dependencia sin mantenedor activo.' },
           { q: '¿Se pueden importar flujos de Flowise en Langflow o Dify?', a: 'Cuenta con reconstruirlos. Una exportación JSON de Flowise describe nodos de Flowise, y Langflow y Dify usan sus propios formatos. Conserva la exportación como referencia de prompts, ajustes de modelo y conexiones.' },
-          { q: '¿Cuánto cuesta Flowise?', a: 'El software autoalojado se puede usar gratis. La web de Flowise todavía muestra planes Cloud de 0, 35 (Starter) y 65 USD (Pro) al mes; no recomendamos pagar por un producto descontinuado.' },
+          { q: '¿Cuánto cuesta Flowise?', a: 'El software autoalojado se puede usar gratis. La web de Flowise mostraba planes Cloud de 0, 35 (Starter) y 65 USD (Pro) al mes, pero ya no cargaba cuando la comprobamos el 25 de diciembre de 2026.' },
           { q: '¿Hay un fork de Flowise mantenido?', a: 'Flow-Wiser es un fork comunitario que se presenta como continuación bajo Apache 2.0, sin relación con FlowiseAI ni Workday. Es un proyecto pequeño que PromptQuorum no ha probado: revísalo antes de usarlo.' },
         ],
       },
@@ -1067,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'El anuncio oficial de cierre de FlowiseAI con el calendario completo del proceso.' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'El anuncio oficial de cierre de FlowiseAI con el calendario completo del proceso.' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'FlowiseAI/Flowise en GitHub', description: 'El repositorio fuente archivado (solo lectura), bajo licencia Apache 2.0.' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — discusión en GitHub', description: 'Hilo de discusión comunitario sobre el cierre, opciones de migración y forks.' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Avisos de seguridad de Flowise', description: 'Vulnerabilidades publicadas con versiones afectadas y corregidas.' },
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '開発は2026年7月29日に停止。リポジトリはアーカイブ済みで、サポート終了は2026年8月31日です',
           'Flowise Cloud：告知に停止日はなく、cloud.flowiseai.comは当サイトの確認時に名前解決できませんでした',
           '開発凍結前の最終リリース：v3.1.4（2026年7月29日公開、[FlowiseのGitHubリリース](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4)で確認）',
-          'ノードライブラリには、クラウドプロバイダーに加えてローカルLLMを接続するための[Ollama連携](https://docs.flowiseai.com/integrations/langchain/llms/ollama)がドキュメント化されていた',
+          'ノードライブラリには、クラウドプロバイダーに加えてローカルLLMを接続するための[Ollama連携](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md)がドキュメント化されていた',
           '2つのビルドモード：Chatflow（RAGとツール呼び出しを備えた単一エージェントのチャットボット）とAgentflow（マルチエージェントのオーケストレーション）',
           'Dockerやnpmでのセルフホストは可能ですが、修正版のない[セキュリティアドバイザリ](https://github.com/FlowiseAI/Flowise/security/advisories)があります',
           '複数年にわたる新規プロジェクトでは、Flowiseでゼロから始めるより、メンテナンスされている代替ツールかコミュニティフォークを検討するべき',
@@ -1180,7 +1180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['マイルストーン', '日付', '意味'],
         callouts: [
-          { type: 'note', text: '[flowiseai.com](https://flowiseai.com)には今もCloudの料金（Free $0、Starter 月$35、Pro 月$65、追加ユーザー1人$15）が掲載されています。掲載はサービスが使えることの証明にはなりません。' },
+          { type: 'note', text: 'FlowiseのWebサイトにはCloudの料金（Free $0、Starter 月$35、Pro 月$65、追加ユーザー1人$15）が掲載されていました。2026年12月25日の当サイトの確認時には、サイトは表示できませんでした。' },
         ],
       },
       overview: {
@@ -1231,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           'DockerとDocker Composeがまだなければインストールします（Linux、macOS、またはWSL2上のWindowsで動作）。',
           'アーカイブされたリポジトリをクローンします：git clone https://github.com/FlowiseAI/Flowise.git、続けてcd Flowise/docker。',
-          '環境ファイルの例をコピーし（cp .env.example .env）、[Flowiseの認証ドキュメント](https://docs.flowiseai.com/configuration/authorization/app-level)の推奨どおり、独自のJWTとトークンの秘密鍵を設定します。',
+          '環境ファイルの例をコピーし（cp .env.example .env）、[Flowiseの認証ドキュメント](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md)の推奨どおり、独自のJWTとトークンの秘密鍵を設定します。',
           'docker compose up -dでスタックを起動します。Flowiseはデフォルトでポート3000で待ち受けます。他のサービスと競合する場合は.envのPORTを変更してください。',
           'http://localhost:3000 を開き、メールとパスワードで管理者アカウントを作成し、Credentialsにモデル提供元を登録してChatflowやAgentflowを組み立てます。',
           'Flowiseのデータディレクトリを定期的にバックアップしてください。アップストリームのメンテナーがいないため、ローカルのデータベースが破損してもベンダーサポートに頼ることはできません。',
@@ -1285,7 +1285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '新しいプロジェクトを始めるなら、積極的にメンテナンスされている代替ツールを使うことで、Flowiseが今抱える最大のリスク（誰もバグを直さないこと）を取り除けます。',
         columns: ['ツール', 'インターフェース', 'ライセンス', '最適な用途', 'メンテナンス'],
         rows: [
-          { 'ツール': '[Flowise](https://flowiseai.com)', 'インターフェース': 'ビジュアル / ドラッグ&ドロップ', 'ライセンス': 'Apache 2.0（中核）', '最適な用途': '既存のセルフホスト環境', 'メンテナンス': 'アーカイブ済み／なし' },
+          { 'ツール': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'インターフェース': 'ビジュアル / ドラッグ&ドロップ', 'ライセンス': 'Apache 2.0（中核）', '最適な用途': '既存のセルフホスト環境', 'メンテナンス': 'アーカイブ済み／なし' },
           { 'ツール': '[LangChain](https://www.langchain.com)', 'インターフェース': 'Python / JSコード', 'ライセンス': 'MIT', '最適な用途': '細部まで自由に制御', 'メンテナンス': '継続中' },
           { 'ツール': '[LlamaIndex](https://www.llamaindex.ai)', 'インターフェース': 'Python / TSコード', 'ライセンス': 'MIT', '最適な用途': 'データ量の多いRAG', 'メンテナンス': '継続中' },
           { 'ツール': '[n8n](https://n8n.io)', 'インターフェース': 'ビジュアル / ドラッグ&ドロップ', 'ライセンス': 'Sustainable Use License', '最適な用途': '汎用のワークフロー自動化', 'メンテナンス': '継続中' },
@@ -1300,7 +1300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '間違い1：Flowise Cloudに新規登録する',
-            content: '料金はflowiseai.comに残っていますが、告知にCloudの今後の予定はなく、cloud.flowiseai.comは確認時に名前解決できませんでした。データを保存し、新規契約はしないでください。',
+            content: '告知にCloudの今後の予定はなく、2026年12月25日の確認時にはflowiseai.comもcloud.flowiseai.comも名前解決できませんでした。アクセスできるデータは書き出し、新規契約はしないでください。',
           },
           {
             title: '間違い2：「オープンソース」を「メンテナンスされている」と同一視する',
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Flowiseはまだメンテナンスされていますか？', a: 'いいえ。FlowiseAIは2026年7月29日に積極的な開発を停止し、2026年8月10日にGitHubリポジトリをアーカイブ（読み取り専用）しました。コアチームは2026年8月31日にDiscordとGitHubのサポートチャネルから離脱しています。' },
           { q: 'Flowiseはまだセルフホストできますか？', a: 'はい。アーカイブされたリポジトリはApache 2.0のもとで公開されており、以前と同じように動作します。クローンしてDockerで起動し、既存のノードをすべて使えますが、今後バグ修正、セキュリティパッチ、新しい連携は提供されません。外部サービスへの接続は、時間とともに使えなくなる可能性があります。' },
-          { q: 'Flowise Cloudはどうなりますか？', a: '公式の終了告知はCloudの停止日を示していません。flowiseai.comには月$0、$35、$65のプランが残っていますが、cloud.flowiseai.comは当サイトの確認時に名前解決できませんでした。登録せず、アクセスできるデータは書き出してください。' },
+          { q: 'Flowise Cloudはどうなりますか？', a: '公式の終了告知はCloudの停止日を示していません。2026年12月25日の当サイトの確認時には、flowiseai.comもログイン用のcloud.flowiseai.comも名前解決できませんでした。登録せず、アクセスできるデータは書き出してください。' },
           { q: 'Flowiseのライセンスは何ですか？', a: '中核はApache License 2.0で、利用、改変、再配布、フォークが認められています。enterpriseディレクトリと一部の指定ファイルはFlowiseAIの別の商用ライセンスです。再配布の前にLICENSE.mdを確認してください。' },
           { q: 'FlowiseはLangChainとどう違いますか？', a: 'Flowiseは、開発者が本来コードで書くはずのLangChainやLangGraphの構成要素を生成する、ビジュアルなノードベースのインターフェースです。LangChain自体はビジュアルなキャンバスを持たないコードファーストなフレームワークで、Flowiseのサービス終了とは無関係に、今後も積極的にメンテナンスされ続けます。' },
           { q: 'Flowiseは検索拡張生成（RAG）に対応していますか？', a: 'はい。Chatflowモードでは、ドキュメントローダー、テキストスプリッター、埋め込みモデル、ベクトルストアの各ノードをつなぎ、検索コードを手書きすることなくRAGパイプラインをビジュアルに構築できます。' },
@@ -1327,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '新規プロジェクトでは何を使えばよいですか？', a: 'ビジュアル型ならLangflow（MIT）、Dify（改変版Apache 2.0）、n8n（Sustainable Use License）。コードで制御するならLangChainやLlamaIndexです。いずれも開発が続いています。ライセンスを比較して選んでください。' },
           { q: 'アーカイブされ、メンテナンスされていないプロジェクトをセルフホストするのは安全ですか？', a: 'メンテナンスされていない他のオープンソース依存関係と同じリスクを伴います。新たに発見された脆弱性を誰も修正しません。可能な限り公開インターネットから遠ざけ、機微なシステムから隔離し、アクティブなメンテナーがいない依存関係と同様に監視してください。' },
           { q: 'FlowiseのフローをLangflowやDifyに取り込めますか？', a: '作り直す前提で計画してください。FlowiseのJSONはFlowise固有のノードを記述しており、LangflowとDifyは独自形式を使います。書き出したファイルはプロンプトや設定の参考にできます。' },
-          { q: 'Flowiseの料金はいくらですか？', a: 'セルフホスト版は無料で使えます。公式サイトには月$0、$35（Starter）、$65（Pro）のCloudプランが残っていますが、終了した製品への支払いはお勧めしません。' },
+          { q: 'Flowiseの料金はいくらですか？', a: 'セルフホスト版は無料で使えます。公式サイトには月$0、$35（Starter）、$65（Pro）のCloudプランが掲載されていましたが、2026年12月25日の確認時にはサイトを表示できませんでした。' },
           { q: '保守されているフォークはありますか？', a: 'Flow-WiserはApache 2.0の後継をうたうコミュニティ版フォークで、FlowiseAIやWorkdayとは無関係です。小規模でPromptQuorumは検証していないため、利用前に内容を確認してください。' },
         ],
       },
@@ -1335,7 +1335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'FlowiseAIによる公式のサービス終了発表。終了までの完全なタイムラインを含む。' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'FlowiseAIによる公式のサービス終了発表。終了までの完全なタイムラインを含む。' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'GitHub上のFlowiseAI/Flowise', description: 'アーカイブされた（読み取り専用の）ソースリポジトリ。Apache 2.0ライセンス。' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — GitHubディスカッション', description: 'サービス終了、移行オプション、フォークに関するコミュニティの議論スレッド。' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Flowiseのセキュリティアドバイザリ', description: '公開された脆弱性と影響版・修正版。' },
@@ -1423,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '开发于2026年7月29日停止；仓库已归档（只读），生命周期于2026年8月31日结束',
           'Flowise Cloud：公告未给出停服日期，我们查验时cloud.flowiseai.com无法解析',
           '冻结前的最后一个版本：v3.1.4，发布于2026年7月29日（通过[Flowise的GitHub发布页](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4)确认）',
-          '其节点库包含文档化的[Ollama集成](https://docs.flowiseai.com/integrations/langchain/llms/ollama)，可连接本地LLM，与云端提供商并存',
+          '其节点库包含文档化的[Ollama集成](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md)，可连接本地LLM，与云端提供商并存',
           '两种构建模式：Chatflow（具备 RAG 和工具调用的单智能体聊天机器人）与 Agentflow（多智能体编排）',
           '仍可用Docker或npm自托管，但存在没有修复版本的[安全公告](https://github.com/FlowiseAI/Flowise/security/advisories)',
           '对于任何时间跨度较长的新项目，应评估维护中的替代方案或社区分叉，而不是从零开始使用 Flowise',
@@ -1448,7 +1448,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['里程碑', '日期', '意味着什么'],
         callouts: [
-          { type: 'note', text: '[flowiseai.com](https://flowiseai.com)仍列出Cloud套餐：Free（$0）、Starter（每月$35）、Pro（每月$65，每增加一名用户$15）。页面存在并不代表服务可用。' },
+          { type: 'note', text: 'Flowise官网曾列出Cloud套餐：Free（$0）、Starter（每月$35）、Pro（每月$65，每增加一名用户$15）。我们于2026年12月25日查验时，该网站已无法打开。' },
         ],
       },
       overview: {
@@ -1499,7 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '如尚未安装，请在 Linux、macOS 或搭配 WSL2 的 Windows 上安装 Docker 和 Docker Compose。',
           '克隆已存档的仓库：git clone https://github.com/FlowiseAI/Flowise.git，然后执行 cd Flowise/docker。',
-          '复制示例环境文件（cp .env.example .env），并按照[Flowise认证文档](https://docs.flowiseai.com/configuration/authorization/app-level)的建议设置自己的JWT和令牌密钥。',
+          '复制示例环境文件（cp .env.example .env），并按照[Flowise认证文档](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md)的建议设置自己的JWT和令牌密钥。',
           '使用 docker compose up -d 启动服务栈。Flowise 默认监听3000端口；如与其他服务冲突，可在 .env 中修改 PORT。',
           '打开 http://localhost:3000，用邮箱和密码创建管理员账户，在Credentials中添加模型提供商，然后搭建Chatflow或Agentflow。',
           '定期备份 Flowise 的数据目录。由于没有上游维护者，本地数据库一旦损坏，将没有厂商支持可以求助。',
@@ -1553,7 +1553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '对于任何新项目而言，选择积极维护的替代方案可以消除 Flowise 现在面临的最大风险：没有人修复问题。',
         columns: ['工具', '界面', '许可证', '最适合', '维护状态'],
         rows: [
-          { '工具': '[Flowise](https://flowiseai.com)', '界面': '可视化拖拽', '许可证': 'Apache 2.0（核心）', '最适合': '现有自托管环境', '维护状态': '已归档／无' },
+          { '工具': '[Flowise](https://github.com/FlowiseAI/Flowise)', '界面': '可视化拖拽', '许可证': 'Apache 2.0（核心）', '最适合': '现有自托管环境', '维护状态': '已归档／无' },
           { '工具': '[LangChain](https://www.langchain.com)', '界面': 'Python / JS 代码', '许可证': 'MIT', '最适合': '完全自定义控制', '维护状态': '活跃' },
           { '工具': '[LlamaIndex](https://www.llamaindex.ai)', '界面': 'Python / TS 代码', '许可证': 'MIT', '最适合': '数据密集型RAG流程', '维护状态': '活跃' },
           { '工具': '[n8n](https://n8n.io)', '界面': '可视化拖拽', '许可证': 'Sustainable Use License', '最适合': '通用工作流自动化', '维护状态': '活跃' },
@@ -1568,7 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '错误1：注册 Flowise Cloud',
-            content: 'flowiseai.com上仍有价格，但公告没有Cloud路线图，我们查验时cloud.flowiseai.com无法解析。请保存已有数据，不要新购订阅。',
+            content: '公告没有Cloud路线图；我们于2026年12月25日查验时，flowiseai.com和cloud.flowiseai.com均无法解析。请导出仍能访问的数据，不要新购订阅。',
           },
           {
             title: '错误2：认为"开源"就等于"有人维护"',
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Flowise 还在维护吗？', a: '不再维护。FlowiseAI 于2026年7月29日停止了积极开发，于2026年8月10日将 GitHub 仓库存档（只读），核心团队于2026年8月31日退出了 Discord 和 GitHub 支持渠道。' },
           { q: '我还能自托管 Flowise 吗？', a: '可以。已存档的仓库在 Apache 2.0 许可下公开可用，运行方式与之前相同。你可以克隆它、用 Docker 启动，并使用所有现有节点——只是今后不会再有错误修复、安全补丁或新的集成。与外部服务的连接器可能随时间失效。' },
-          { q: 'Flowise Cloud会怎样？', a: '官方终止公告没有给出Cloud停服日期。flowiseai.com仍列出每月$0、$35和$65的套餐，但我们查验时cloud.flowiseai.com无法解析。请勿注册，并导出仍能访问的数据。' },
+          { q: 'Flowise Cloud会怎样？', a: '官方终止公告没有给出Cloud停服日期。我们于2026年12月25日查验时，flowiseai.com和登录地址cloud.flowiseai.com均无法解析。请勿注册，并导出仍能访问的数据。' },
           { q: 'Flowise采用什么许可证？', a: '核心代码采用Apache License 2.0，允许使用、修改、再分发和分叉。企业版目录和部分标注文件适用FlowiseAI单独的商业许可，再分发前请阅读LICENSE.md。' },
           { q: 'Flowise 与 LangChain 有何不同？', a: 'Flowise 是一个基于节点的可视化界面，生成的正是开发者原本需要在代码中手写的相同 LangChain 和 LangGraph 构建块。LangChain 本身是一个没有可视化画布的代码优先框架，其维护独立于 Flowise 的关闭，仍在积极进行。' },
           { q: 'Flowise 支持检索增强生成（RAG）吗？', a: '支持。Chatflow 模式通过连接文档加载器、文本分割器、嵌入模型和向量存储节点，以可视化方式搭建 RAG 管道，无需手写检索代码。' },
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '新项目应改用什么？', a: '可视化工具可考虑Langflow（MIT）、Dify（修改版Apache 2.0）或n8n（Sustainable Use License）；需要代码级控制则用LangChain或LlamaIndex。它们都在持续开发，选择前请比较许可证。' },
           { q: '自托管一个已存档、无人维护的项目安全吗？', a: '这与自托管任何无人维护的开源依赖存在相同风险：没有人会修复新发现的漏洞。应尽量使其远离公共互联网、与敏感系统隔离，并像对待任何没有活跃维护者的依赖项一样持续监控。' },
           { q: '能把Flowise流程导入Langflow或Dify吗？', a: '请按重建来规划。Flowise的JSON描述的是Flowise节点，而Langflow和Dify使用各自的格式。导出文件可作为提示词、模型设置和连接关系的参考。' },
-          { q: 'Flowise多少钱？', a: '自托管软件可免费使用。官网仍列出每月$0、$35（Starter）和$65（Pro）的Cloud套餐，但我们不建议为已停止维护的产品付费。' },
+          { q: 'Flowise多少钱？', a: '自托管软件可免费使用。官网曾列出每月$0、$35（Starter）和$65（Pro）的Cloud套餐，但我们于2026年12月25日查验时该网站已无法打开。' },
           { q: '有仍在维护的Flowise分叉吗？', a: 'Flow-Wiser是一个社区分叉，自称以Apache 2.0延续Flowise，与FlowiseAI和Workday无关联。项目规模小，PromptQuorum未测试，使用前请自行审查。' },
         ],
       },
@@ -1603,7 +1603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'FlowiseAI 官方发布的关闭公告，包含完整的关闭时间表。' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'FlowiseAI 官方发布的关闭公告，包含完整的关闭时间表。' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'GitHub 上的 FlowiseAI/Flowise', description: '已存档（只读）的源代码仓库，采用 Apache 2.0 许可证。' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — GitHub 讨论', description: '关于关闭、迁移选项和分叉的社区讨论帖。' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Flowise安全公告', description: '已公开的漏洞及受影响与修复版本。' },
@@ -1691,7 +1691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Desenvolvimento parado em 29 de julho de 2026; repositório arquivado (somente leitura) e fim de vida em 31 de agosto de 2026',
           'Flowise Cloud: o anúncio não dá data de desligamento e o endereço cloud.flowiseai.com não resolvia quando verificamos',
           'Última versão antes do congelamento: v3.1.4, publicada em 29 de julho de 2026 (confirmada via os [releases do GitHub do Flowise](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4))',
-          'Sua biblioteca de nós incluía uma [integração com Ollama](https://docs.flowiseai.com/integrations/langchain/llms/ollama) documentada para conectar LLMs locais, além de provedores em nuvem',
+          'Sua biblioteca de nós incluía uma [integração com Ollama](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md) documentada para conectar LLMs locais, além de provedores em nuvem',
           'Dois modos de construção: Chatflow (chatbots de agente único com RAG e chamadas de ferramentas) e Agentflow (orquestração multiagente)',
           'Auto-hospedar com Docker ou npm ainda é possível, mas há [alertas de segurança](https://github.com/FlowiseAI/Flowise/security/advisories) sem versão corrigida',
           'Para qualquer projeto novo com horizonte de vários anos, avalie uma alternativa mantida ou um fork da comunidade em vez de começar do zero no Flowise',
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Marco', 'Data', 'O que significa'],
         callouts: [
-          { type: 'note', text: 'O [flowiseai.com](https://flowiseai.com) ainda lista os planos Cloud: Free (US$ 0), Starter (US$ 35 por mês) e Pro (US$ 65 por mês, mais US$ 15 por usuário adicional). Essa página não prova que o serviço está disponível.' },
+          { type: 'note', text: 'O site do Flowise listava os planos Cloud: Free (US$ 0), Starter (US$ 35 por mês) e Pro (US$ 65 por mês, mais US$ 15 por usuário adicional). O site já não carregava quando verificamos em 25 de dezembro de 2026.' },
         ],
       },
       overview: {
@@ -1767,7 +1767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           'Instale o Docker e o Docker Compose caso ainda não tenha, no Linux, macOS ou Windows com WSL2.',
           'Clone o repositório arquivado: git clone https://github.com/FlowiseAI/Flowise.git, depois cd Flowise/docker.',
-          'Copie o arquivo de ambiente de exemplo (cp .env.example .env) e defina seus próprios segredos JWT e de tokens, como recomenda a [documentação de autenticação do Flowise](https://docs.flowiseai.com/configuration/authorization/app-level).',
+          'Copie o arquivo de ambiente de exemplo (cp .env.example .env) e defina seus próprios segredos JWT e de tokens, como recomenda a [documentação de autenticação do Flowise](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md).',
           'Inicie a stack com docker compose up -d. O Flowise escuta na porta 3000 por padrão; altere PORT no .env se houver conflito com outro serviço.',
           'Abra http://localhost:3000, crie a conta de administrador com e-mail e senha, adicione o provedor de modelo em Credentials e monte um Chatflow ou Agentflow.',
           'Faça backup do diretório de dados do Flowise regularmente. Sem um mantenedor upstream, um banco de dados local corrompido não terá suporte do fornecedor para recorrer.',
@@ -1821,7 +1821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Para qualquer projeto novo, uma alternativa ativamente mantida elimina o maior risco que o Flowise carrega agora: ninguém corrigindo os bugs.',
         columns: ['Ferramenta', 'Interface', 'Licença', 'Melhor para', 'Manutenção'],
         rows: [
-          { 'Ferramenta': '[Flowise](https://flowiseai.com)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Apache 2.0 (núcleo)', 'Melhor para': 'Instalações auto-hospedadas existentes', 'Manutenção': 'Arquivado / nenhuma' },
+          { 'Ferramenta': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Apache 2.0 (núcleo)', 'Melhor para': 'Instalações auto-hospedadas existentes', 'Manutenção': 'Arquivado / nenhuma' },
           { 'Ferramenta': '[LangChain](https://www.langchain.com)', 'Interface': 'Código Python / JS', 'Licença': 'MIT', 'Melhor para': 'Controle total sob medida', 'Manutenção': 'Ativo' },
           { 'Ferramenta': '[LlamaIndex](https://www.llamaindex.ai)', 'Interface': 'Código Python / TS', 'Licença': 'MIT', 'Melhor para': 'Pipelines RAG com muitos dados', 'Manutenção': 'Ativo' },
           { 'Ferramenta': '[n8n](https://n8n.io)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Sustainable Use License', 'Melhor para': 'Automação geral de fluxos', 'Manutenção': 'Ativo' },
@@ -1836,7 +1836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'Erro 1: se cadastrar no Flowise Cloud',
-            content: 'Os preços continuam no flowiseai.com, mas o anúncio não traz roteiro para o Cloud e o cloud.flowiseai.com não resolvia quando verificamos. Salve seus dados e não faça uma nova assinatura.',
+            content: 'O anúncio não traz roteiro para o Cloud, e nem o flowiseai.com nem o cloud.flowiseai.com resolviam quando verificamos em 25 de dezembro de 2026. Exporte os dados que ainda conseguir acessar e não faça uma nova assinatura.',
           },
           {
             title: 'Erro 2: presumir que "open source" significa "mantido"',
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'O Flowise ainda é mantido?', a: 'Não. A FlowiseAI parou o desenvolvimento ativo em 29 de julho de 2026, arquivou o repositório do GitHub (somente leitura) em 10 de agosto de 2026, e a equipe principal saiu do Discord e dos canais de suporte do GitHub em 31 de agosto de 2026.' },
           { q: 'Ainda posso auto-hospedar o Flowise?', a: 'Sim. O repositório arquivado é público sob Apache 2.0 e funciona como antes. Você pode cloná-lo, rodá-lo com Docker e usar todos os nós existentes — só não vai mais receber correções de bugs, patches de segurança ou novas integrações. Conectores com serviços externos podem parar de funcionar com o tempo.' },
-          { q: 'O que acontece com o Flowise Cloud?', a: 'O anúncio oficial não informa data de desligamento do Cloud. O flowiseai.com ainda lista planos de US$ 0, 35 e 65 por mês, mas o endereço cloud.flowiseai.com não resolvia quando verificamos. Não se cadastre e exporte os dados que ainda conseguir acessar.' },
+          { q: 'O que acontece com o Flowise Cloud?', a: 'O anúncio oficial não informa data de desligamento do Cloud. Quando verificamos em 25 de dezembro de 2026, nem o flowiseai.com nem o endereço de acesso cloud.flowiseai.com resolviam. Não se cadastre e exporte os dados que ainda conseguir acessar.' },
           { q: 'Sob qual licença o Flowise é publicado?', a: 'O núcleo usa a Apache License 2.0, que permite usar, modificar, redistribuir e fazer fork. O diretório enterprise e alguns arquivos marcados têm uma licença comercial separada da FlowiseAI: leia o LICENSE.md antes de redistribuir.' },
           { q: 'Em que o Flowise é diferente do LangChain?', a: 'O Flowise é uma interface visual baseada em nós que gera os mesmos blocos de construção do LangChain e do LangGraph que um desenvolvedor escreveria manualmente em código. O próprio LangChain é um framework code-first sem canvas visual — continua sendo mantido ativamente, de forma independente do encerramento do Flowise.' },
           { q: 'O Flowise oferece suporte a geração aumentada por recuperação (RAG)?', a: 'Sim. O modo Chatflow conecta nós de carregamento de documentos, divisão de texto, modelo de embedding e banco vetorial para montar visualmente um pipeline RAG, sem escrever código de recuperação manualmente.' },
@@ -1863,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O que usar no lugar do Flowise em um projeto novo?', a: 'Como construtor visual: Langflow (MIT), Dify (Apache 2.0 modificada) ou n8n (Sustainable Use License). Para controle por código: LangChain ou LlamaIndex. Todos seguem em desenvolvimento ativo; compare as licenças antes de escolher.' },
           { q: 'É seguro auto-hospedar um projeto arquivado e sem manutenção?', a: 'Isso carrega o mesmo risco de qualquer dependência open source sem manutenção: ninguém corrige as vulnerabilidades recém-descobertas. Mantenha-o fora da internet pública quando possível, isole-o de sistemas sensíveis, e monitore-o como faria com qualquer dependência sem mantenedor ativo.' },
           { q: 'Dá para importar fluxos do Flowise no Langflow ou no Dify?', a: 'Planeje reconstruí-los. Uma exportação JSON do Flowise descreve nós do Flowise, enquanto Langflow e Dify usam formatos próprios. Guarde a exportação como referência de prompts, ajustes de modelo e conexões.' },
-          { q: 'Quanto custa o Flowise?', a: 'O software auto-hospedado pode ser usado de graça. O site do Flowise ainda lista planos Cloud de US$ 0, 35 (Starter) e 65 (Pro) por mês; não recomendamos pagar por um produto descontinuado.' },
+          { q: 'Quanto custa o Flowise?', a: 'O software auto-hospedado pode ser usado de graça. O site do Flowise listava planos Cloud de US$ 0, 35 (Starter) e 65 (Pro) por mês, mas já não carregava quando verificamos em 25 de dezembro de 2026.' },
           { q: 'Existe um fork do Flowise mantido?', a: 'O Flow-Wiser é um fork da comunidade que se descreve como continuação sob Apache 2.0, sem vínculo com a FlowiseAI ou a Workday. É um projeto pequeno que a PromptQuorum não testou: avalie antes de usar.' },
         ],
       },
@@ -1871,7 +1871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'O anúncio oficial de encerramento da FlowiseAI, com o cronograma completo.' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'O anúncio oficial de encerramento da FlowiseAI, com o cronograma completo.' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'FlowiseAI/Flowise no GitHub', description: 'O repositório-fonte arquivado (somente leitura), sob licença Apache 2.0.' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — discussão no GitHub', description: 'Tópico de discussão da comunidade sobre o encerramento, opções de migração e forks.' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Alertas de segurança do Flowise', description: 'Vulnerabilidades publicadas com versões afetadas e corrigidas.' },
@@ -1959,7 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'توقف التطوير في 29 يوليو 2026؛ المستودع مؤرشف (للقراءة فقط) وانتهى الدعم في 31 أغسطس 2026',
           'Flowise Cloud: لا يحدد الإعلان تاريخ إيقاف، ولم يكن العنوان cloud.flowiseai.com قابلًا للتحليل عند فحصنا',
           'آخر إصدار قبل التجميد: v3.1.4، صدر في 29 يوليو 2026 (تم التأكد عبر [إصدارات Flowise على GitHub](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4))',
-          'تضمّنت مكتبة العقد تكاملًا موثّقًا مع [Ollama](https://docs.flowiseai.com/integrations/langchain/llms/ollama) لربط نماذج اللغة المحلية إلى جانب مزودي السحابة',
+          'تضمّنت مكتبة العقد تكاملًا موثّقًا مع [Ollama](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md) لربط نماذج اللغة المحلية إلى جانب مزودي السحابة',
           'وضعان للبناء: Chatflow (روبوتات محادثة بوكيل واحد مع RAG واستدعاء الأدوات) وAgentflow (تنسيق متعدد الوكلاء)',
           'لا تزال الاستضافة الذاتية عبر Docker أو npm ممكنة، لكن توجد [تنبيهات أمنية](https://github.com/FlowiseAI/Flowise/security/advisories) بلا إصدار مُصلَح',
           'لأي مشروع جديد بأفق زمني يمتد لسنوات، قيّم بديلاً مُصانًا أو تفريعة مجتمعية بدلاً من البدء من الصفر مع Flowise',
@@ -1984,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['المرحلة', 'التاريخ', 'ماذا يعني'],
         callouts: [
-          { type: 'note', text: 'لا يزال [flowiseai.com](https://flowiseai.com) يعرض خطط Cloud: ‏Free ‏(0$)، وStarter ‏(35$ شهريًا)، وPro ‏(65$ شهريًا مع 15$ لكل مستخدم إضافي). وجود الصفحة لا يثبت توفر الخدمة.' },
+          { type: 'note', text: 'كان موقع Flowise يعرض خطط Cloud:‏ Free ‏(0$)، وStarter ‏(35$ شهريًا)، وPro ‏(65$ شهريًا مع 15$ لكل مستخدم إضافي). ولم يعد الموقع يُفتح عند فحصنا في 25 ديسمبر 2026.' },
         ],
       },
       overview: {
@@ -2035,7 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           'ثبّت Docker وDocker Compose إن لم يكونا مثبّتين، على Linux أو macOS أو Windows مع WSL2.',
           'استنسخ المستودع المؤرشف: git clone https://github.com/FlowiseAI/Flowise.git، ثم cd Flowise/docker.',
-          'انسخ ملف البيئة النموذجي (cp .env.example .env) وعيّن أسرار JWT والرموز الخاصة بك كما توصي [وثائق المصادقة في Flowise](https://docs.flowiseai.com/configuration/authorization/app-level).',
+          'انسخ ملف البيئة النموذجي (cp .env.example .env) وعيّن أسرار JWT والرموز الخاصة بك كما توصي [وثائق المصادقة في Flowise](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md).',
           'شغّل الحزمة بأمر docker compose up -d. تستمع Flowise افتراضيًا على المنفذ 3000؛ غيّر PORT في .env إذا تعارض مع خدمة أخرى.',
           'افتح http://localhost:3000، وأنشئ حساب المدير بالبريد وكلمة المرور، وأضف مزود النموذج في Credentials، ثم ابنِ Chatflow أو Agentflow.',
           'انسخ احتياطيًا دليل بيانات Flowise بانتظام. بلا مصين رئيسي أعلى المصب، لن يكون هناك دعم من الشركة تلجأ إليه إن تلفت قاعدة بيانات محلية.',
@@ -2089,7 +2089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'بالنسبة لأي مشروع جديد، يُزيل البديل المُصان بنشاط أكبر مخاطر Flowise الحالية: ألا يُصلح أحد الأخطاء.',
         columns: ['الأداة', 'الواجهة', 'الترخيص', 'الأنسب لـ', 'الصيانة'],
         rows: [
-          { 'الأداة': '[Flowise](https://flowiseai.com)', 'الواجهة': 'مرئية، سحب وإفلات', 'الترخيص': 'Apache 2.0 (النواة)', 'الأنسب لـ': 'الإعدادات المستضافة ذاتيًا القائمة', 'الصيانة': 'مؤرشف / لا يوجد' },
+          { 'الأداة': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'الواجهة': 'مرئية، سحب وإفلات', 'الترخيص': 'Apache 2.0 (النواة)', 'الأنسب لـ': 'الإعدادات المستضافة ذاتيًا القائمة', 'الصيانة': 'مؤرشف / لا يوجد' },
           { 'الأداة': '[LangChain](https://www.langchain.com)', 'الواجهة': 'كود Python / JS', 'الترخيص': 'MIT', 'الأنسب لـ': 'تحكم مخصص كامل', 'الصيانة': 'نشط' },
           { 'الأداة': '[LlamaIndex](https://www.llamaindex.ai)', 'الواجهة': 'كود Python / TS', 'الترخيص': 'MIT', 'الأنسب لـ': 'خطوط RAG كثيفة البيانات', 'الصيانة': 'نشط' },
           { 'الأداة': '[n8n](https://n8n.io)', 'الواجهة': 'مرئية، سحب وإفلات', 'الترخيص': 'Sustainable Use License', 'الأنسب لـ': 'أتمتة سير العمل العامة', 'الصيانة': 'نشط' },
@@ -2104,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: 'الخطأ 1: الاشتراك في Flowise Cloud',
-            content: 'لا تزال الأسعار على flowiseai.com، لكن الإعلان لا يقدم خطة لمستقبل Cloud، ولم يكن cloud.flowiseai.com قابلًا للتحليل عند فحصنا. احفظ بياناتك ولا تشترك من جديد.',
+            content: 'لا يقدم الإعلان خطة لمستقبل Cloud، ولم يكن flowiseai.com ولا cloud.flowiseai.com قابلين للتحليل عند فحصنا في 25 ديسمبر 2026. صدّر البيانات التي لا يزال الوصول إليها ممكنًا ولا تشترك من جديد.',
           },
           {
             title: 'الخطأ 2: افتراض أن "مفتوح المصدر" تعني "مُصان"',
@@ -2122,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'هل ما زالت Flowise تُصان؟', a: 'لا. أوقفت FlowiseAI التطوير النشط في 29 يوليو 2026، وأرشفت مستودع GitHub (للقراءة فقط) في 10 أغسطس 2026، وغادر الفريق الأساسي قنوات دعم Discord وGitHub في 31 أغسطس 2026.' },
           { q: 'هل يمكنني الاستمرار في استضافة Flowise ذاتيًا؟', a: 'نعم. المستودع المؤرشف عام بموجب Apache 2.0 ويعمل كما كان من قبل. يمكنك استنساخه، وتشغيله عبر Docker، واستخدام كل عقدة موجودة — لكنك لن تحصل بعد الآن على إصلاحات الأخطاء أو التحديثات الأمنية أو التكاملات الجديدة. وقد تتعطل موصلات الخدمات الخارجية مع الوقت.' },
-          { q: 'ماذا سيحدث لـ Flowise Cloud؟', a: 'لا يحدد الإعلان الرسمي تاريخًا لإيقاف Cloud. لا يزال flowiseai.com يعرض خططًا بسعر 0 و35 و65 دولارًا شهريًا، لكن العنوان cloud.flowiseai.com لم يكن قابلًا للتحليل عند فحصنا. لا تسجّل، وصدّر البيانات التي لا يزال الوصول إليها ممكنًا.' },
+          { q: 'ماذا سيحدث لـ Flowise Cloud؟', a: 'لا يحدد الإعلان الرسمي تاريخًا لإيقاف Cloud. وعند فحصنا في 25 ديسمبر 2026 لم يكن flowiseai.com ولا عنوان تسجيل الدخول cloud.flowiseai.com قابلين للتحليل. لا تسجّل، وصدّر البيانات التي لا يزال الوصول إليها ممكنًا.' },
           { q: 'ما ترخيص Flowise؟', a: 'النواة بترخيص Apache License 2.0 الذي يسمح بالاستخدام والتعديل وإعادة التوزيع والتفريع. أما مجلد المؤسسات وبعض الملفات المعلَّمة فلها ترخيص تجاري منفصل من FlowiseAI، فاقرأ LICENSE.md قبل إعادة التوزيع.' },
           { q: 'كيف تختلف Flowise عن LangChain؟', a: 'Flowise واجهة مرئية قائمة على العُقد تُولّد نفس مكوّنات LangChain وLangGraph التي كان المطوّر سيكتبها في الكود بخلاف ذلك. أما LangChain نفسها فهي إطار عمل قائم على الكود أولًا بلا لوحة مرئية — وتظل مُصانة بنشاط بشكل مستقل عن إغلاق Flowise.' },
           { q: 'هل تدعم Flowise التوليد المعزَّز بالاسترجاع (RAG)؟', a: 'نعم. يربط وضع Chatflow عُقد تحميل المستندات، وتقسيم النص، ونموذج التضمين، وقاعدة البيانات المتجهية لبناء أنبوب RAG بصريًا، دون كتابة كود الاسترجاع يدويًا.' },
@@ -2131,7 +2131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ماذا أستخدم بدل Flowise في مشروع جديد؟', a: 'للبناء المرئي: Langflow ‏(MIT) أو Dify ‏(Apache 2.0 معدّل) أو n8n ‏(Sustainable Use License). وللتحكم بالكود: LangChain أو LlamaIndex. جميعها قيد التطوير النشط؛ قارن التراخيص قبل الاختيار.' },
           { q: 'هل من الآمن استضافة مشروع مؤرشف وبلا صيانة ذاتيًا؟', a: 'يحمل ذلك نفس مخاطر أي تبعية مفتوحة المصدر بلا صيانة: لا أحد يصلح الثغرات المكتشفة حديثًا. أبقه بعيدًا عن الإنترنت العام قدر الإمكان، واعزله عن الأنظمة الحساسة، وراقبه كما تراقب أي تبعية بلا مُصين نشط.' },
           { q: 'هل يمكن استيراد تدفقات Flowise إلى Langflow أو Dify؟', a: 'خطط لإعادة بنائها. يصف ملف JSON المصدَّر من Flowise عقد Flowise، بينما يستخدم Langflow وDify صيغهما الخاصة. احتفظ بالملف مرجعًا للمطالبات وإعدادات النموذج والاتصالات.' },
-          { q: 'كم تكلفة Flowise؟', a: 'البرنامج المستضاف ذاتيًا يمكن استخدامه مجانًا. لا يزال موقع Flowise يعرض خطط Cloud بسعر 0 و35 ‏(Starter) و65 دولارًا ‏(Pro) شهريًا، ولا ننصح بالدفع مقابل منتج متوقف.' },
+          { q: 'كم تكلفة Flowise؟', a: 'البرنامج المستضاف ذاتيًا يمكن استخدامه مجانًا. كان موقع Flowise يعرض خطط Cloud بسعر 0 و35 ‏(Starter) و65 دولارًا ‏(Pro) شهريًا، لكنه لم يعد يُفتح عند فحصنا في 25 ديسمبر 2026.' },
           { q: 'هل يوجد تفريع مُصان لـ Flowise؟', a: 'Flow-Wiser تفريع مجتمعي يصف نفسه بأنه استمرار بترخيص Apache 2.0 دون ارتباط بـ FlowiseAI أو Workday. هو مشروع صغير لم تختبره PromptQuorum، فراجعه قبل الاستخدام.' },
         ],
       },
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'إعلان الإغلاق الرسمي من FlowiseAI مع الجدول الزمني الكامل.' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: 'إعلان الإغلاق الرسمي من FlowiseAI مع الجدول الزمني الكامل.' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'FlowiseAI/Flowise على GitHub', description: 'المستودع المصدري المؤرشف (للقراءة فقط)، بترخيص Apache 2.0.' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — نقاش على GitHub', description: 'خيط نقاش مجتمعي حول الإغلاق وخيارات الترحيل والتفريعات.' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'تنبيهات Flowise الأمنية', description: 'الثغرات المنشورة والإصدارات المتأثرة والمُصلَحة.' },
@@ -2227,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026년 7월 29일 개발 중단. 저장소는 보관(읽기 전용)되었고 2026년 8월 31일 지원이 종료되었습니다',
           'Flowise Cloud: 공지에 종료일이 없으며, 확인 당시 cloud.flowiseai.com 주소는 조회되지 않았습니다',
           '개발 동결 전 마지막 릴리스: v3.1.4, 2026년 7월 29일 공개 ([Flowise GitHub 릴리스](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4)에서 확인)',
-          '노드 라이브러리에는 클라우드 제공업체와 함께 로컬 LLM을 연결하기 위한 [Ollama 연동](https://docs.flowiseai.com/integrations/langchain/llms/ollama)이 문서화되어 있었습니다',
+          '노드 라이브러리에는 클라우드 제공업체와 함께 로컬 LLM을 연결하기 위한 [Ollama 연동](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/integrations/langchain/llms/ollama.md)이 문서화되어 있었습니다',
           '두 가지 구축 모드: Chatflow(RAG와 도구 호출을 갖춘 단일 에이전트 챗봇)와 Agentflow(멀티 에이전트 오케스트레이션)',
           'Docker나 npm 자체 호스팅은 가능하지만 수정 버전이 없는 [보안 권고](https://github.com/FlowiseAI/Flowise/security/advisories)가 있습니다',
           '수년에 걸친 신규 프로젝트라면 Flowise에서 새로 시작하는 대신 유지보수 중인 대안이나 커뮤니티 포크를 검토해야 합니다',
@@ -2252,7 +2252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['단계', '날짜', '의미'],
         callouts: [
-          { type: 'note', text: '[flowiseai.com](https://flowiseai.com)에는 Cloud 요금제(Free $0, Starter 월 $35, Pro 월 $65, 추가 사용자당 $15)가 아직 게시되어 있습니다. 게시되어 있다고 서비스 이용이 보장되지는 않습니다.' },
+          { type: 'note', text: 'Flowise 웹사이트에는 Cloud 요금제(Free $0, Starter 월 $35, Pro 월 $65, 추가 사용자당 $15)가 게시되어 있었습니다. 2026년 12월 25일 확인 당시에는 사이트가 열리지 않았습니다.' },
         ],
       },
       overview: {
@@ -2303,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '아직 설치하지 않았다면 Linux, macOS, 또는 WSL2가 설치된 Windows에서 Docker와 Docker Compose를 설치합니다.',
           '아카이브된 저장소를 클론합니다: git clone https://github.com/FlowiseAI/Flowise.git, 이후 cd Flowise/docker를 실행합니다.',
-          '예시 환경 파일을 복사하고(cp .env.example .env) [Flowise 인증 문서](https://docs.flowiseai.com/configuration/authorization/app-level)의 권장대로 자체 JWT 및 토큰 비밀 값을 설정합니다.',
+          '예시 환경 파일을 복사하고(cp .env.example .env) [Flowise 인증 문서](https://github.com/FlowiseAI/FlowiseDocs/blob/main/en/configuration/authorization/app-level.md)의 권장대로 자체 JWT 및 토큰 비밀 값을 설정합니다.',
           'docker compose up -d로 스택을 시작합니다. Flowise는 기본적으로 3000번 포트에서 대기하며, 다른 서비스와 충돌하면 .env의 PORT를 변경합니다.',
           'http://localhost:3000 을 열고 이메일과 비밀번호로 관리자 계정을 만든 뒤 Credentials에 모델 제공자를 추가하고 Chatflow 또는 Agentflow를 구성합니다.',
           'Flowise 데이터 디렉터리를 정기적으로 백업합니다. 업스트림 유지보수자가 없으므로 로컬 데이터베이스가 손상되어도 의지할 벤더 지원이 없습니다.',
@@ -2357,7 +2357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '신규 프로젝트라면 활발히 유지보수되는 대안을 선택함으로써 Flowise가 현재 안고 있는 가장 큰 위험, 즉 아무도 버그를 고치지 않는다는 문제를 제거할 수 있습니다.',
         columns: ['도구', '인터페이스', '라이선스', '적합한 용도', '유지보수'],
         rows: [
-          { '도구': '[Flowise](https://flowiseai.com)', '인터페이스': '시각적, 드래그 앤 드롭', '라이선스': 'Apache 2.0(핵심)', '적합한 용도': '기존 자체 호스팅 환경', '유지보수': '보관됨 / 없음' },
+          { '도구': '[Flowise](https://github.com/FlowiseAI/Flowise)', '인터페이스': '시각적, 드래그 앤 드롭', '라이선스': 'Apache 2.0(핵심)', '적합한 용도': '기존 자체 호스팅 환경', '유지보수': '보관됨 / 없음' },
           { '도구': '[LangChain](https://www.langchain.com)', '인터페이스': 'Python / JS 코드', '라이선스': 'MIT', '적합한 용도': '완전한 맞춤 제어', '유지보수': '활발' },
           { '도구': '[LlamaIndex](https://www.llamaindex.ai)', '인터페이스': 'Python / TS 코드', '라이선스': 'MIT', '적합한 용도': '데이터가 많은 RAG 파이프라인', '유지보수': '활발' },
           { '도구': '[n8n](https://n8n.io)', '인터페이스': '시각적, 드래그 앤 드롭', '라이선스': 'Sustainable Use License', '적합한 용도': '범용 워크플로 자동화', '유지보수': '활발' },
@@ -2372,7 +2372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         subsections: [
           {
             title: '실수 1: Flowise Cloud에 가입하기',
-            content: 'flowiseai.com에 가격은 남아 있지만 공지에는 Cloud 로드맵이 없고, 확인 당시 cloud.flowiseai.com은 조회되지 않았습니다. 데이터를 저장하고 새로 구독하지 마십시오.',
+            content: '공지에는 Cloud 로드맵이 없으며, 2026년 12월 25일 확인 당시 flowiseai.com과 cloud.flowiseai.com은 모두 조회되지 않았습니다. 접근 가능한 데이터를 내보내고 새로 구독하지 마십시오.',
           },
           {
             title: '실수 2: "오픈소스"를 "유지보수됨"과 동일시하기',
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Flowise는 아직 유지보수되고 있습니까?', a: '아닙니다. FlowiseAI는 2026년 7월 29일에 활발한 개발을 중단했고, 2026년 8월 10일에 GitHub 저장소를 아카이브(읽기 전용)했으며, 핵심 팀은 2026년 8월 31일에 Discord와 GitHub 지원 채널에서 철수했습니다.' },
           { q: 'Flowise를 계속 셀프 호스팅할 수 있습니까?', a: '예. 아카이브된 저장소는 Apache 2.0 아래 공개되어 있으며 이전과 동일하게 작동합니다. 클론하여 Docker로 실행하고 기존 노드를 모두 사용할 수 있지만, 앞으로 버그 수정, 보안 패치, 새로운 연동은 제공되지 않습니다. 외부 서비스 커넥터는 시간이 지나면 작동하지 않을 수 있습니다.' },
-          { q: 'Flowise Cloud는 어떻게 됩니까?', a: '공식 종료 공지에는 Cloud 종료일이 없습니다. flowiseai.com에는 월 $0, $35, $65 요금제가 남아 있지만 확인 당시 cloud.flowiseai.com 주소는 조회되지 않았습니다. 가입하지 말고 접근 가능한 데이터를 내보내십시오.' },
+          { q: 'Flowise Cloud는 어떻게 됩니까?', a: '공식 종료 공지에는 Cloud 종료일이 없습니다. 2026년 12월 25일 확인 당시 flowiseai.com과 로그인 주소 cloud.flowiseai.com은 모두 조회되지 않았습니다. 가입하지 말고 접근 가능한 데이터를 내보내십시오.' },
           { q: 'Flowise의 라이선스는 무엇입니까?', a: '핵심 코드는 Apache License 2.0이며 사용, 수정, 재배포, 포크가 허용됩니다. 엔터프라이즈 디렉터리와 일부 표시된 파일은 FlowiseAI의 별도 상용 라이선스이므로 재배포 전에 LICENSE.md를 확인하십시오.' },
           { q: 'Flowise는 LangChain과 어떻게 다릅니까?', a: 'Flowise는 개발자가 원래 코드로 작성했을 것과 동일한 LangChain 및 LangGraph 구성 요소를 생성하는, 노드 기반의 시각적 인터페이스입니다. LangChain 자체는 시각적 캔버스가 없는 코드 우선 프레임워크로, Flowise의 종료와 무관하게 독립적으로 계속 활발히 유지보수됩니다.' },
           { q: 'Flowise는 검색 증강 생성(RAG)을 지원합니까?', a: '예. Chatflow 모드는 문서 로더, 텍스트 분할기, 임베딩 모델, 벡터 저장소 노드를 연결하여 검색 코드를 직접 작성하지 않고도 시각적으로 RAG 파이프라인을 구성합니다.' },
@@ -2399,7 +2399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '새 프로젝트에는 무엇을 써야 합니까?', a: '시각적 도구로는 Langflow(MIT), Dify(수정된 Apache 2.0), n8n(Sustainable Use License)이 있고, 코드 중심 제어에는 LangChain이나 LlamaIndex가 있습니다. 모두 활발히 개발 중이며 라이선스를 비교해 선택하십시오.' },
           { q: '아카이브되어 유지보수되지 않는 프로젝트를 셀프 호스팅해도 안전합니까?', a: '유지보수되지 않는 다른 오픈소스 의존성과 동일한 위험이 있습니다. 새로 발견된 취약점을 아무도 수정하지 않습니다. 가능하면 공개 인터넷에서 멀리 두고, 민감한 시스템과 격리하며, 활발한 유지보수자가 없는 다른 의존성과 마찬가지로 계속 모니터링하십시오.' },
           { q: 'Flowise 플로를 Langflow나 Dify로 가져올 수 있습니까?', a: '다시 만드는 것을 전제로 계획하십시오. Flowise의 JSON은 Flowise 노드를 기술하며 Langflow와 Dify는 자체 형식을 씁니다. 내보낸 파일은 프롬프트, 모델 설정, 연결 관계의 참고 자료로 쓰십시오.' },
-          { q: 'Flowise 비용은 얼마입니까?', a: '자체 호스팅 소프트웨어는 무료로 사용할 수 있습니다. 공식 사이트에는 월 $0, $35(Starter), $65(Pro) Cloud 요금제가 남아 있지만 종료된 제품에 비용을 지불하는 것은 권하지 않습니다.' },
+          { q: 'Flowise 비용은 얼마입니까?', a: '자체 호스팅 소프트웨어는 무료로 사용할 수 있습니다. 공식 사이트에는 월 $0, $35(Starter), $65(Pro) Cloud 요금제가 게시되어 있었지만, 2026년 12월 25일 확인 당시에는 사이트가 열리지 않았습니다.' },
           { q: '유지 관리되는 Flowise 포크가 있습니까?', a: 'Flow-Wiser는 Apache 2.0으로 이어 간다고 소개하는 커뮤니티 포크이며 FlowiseAI·Workday와 무관합니다. 소규모 프로젝트이고 PromptQuorum은 테스트하지 않았으므로 사용 전에 검토하십시오.' },
         ],
       },
@@ -2407,7 +2407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         links: [
-          { url: 'https://flowiseai.com/sunset', title: 'The Future of Flowise', description: '전체 종료 일정을 포함한 FlowiseAI의 공식 종료 발표.' },
+          { url: 'https://web.archive.org/web/20261123030815/https://flowiseai.com/sunset', title: 'The Future of Flowise', description: '전체 종료 일정을 포함한 FlowiseAI의 공식 종료 발표.' },
           { url: 'https://github.com/FlowiseAI/Flowise', title: 'GitHub의 FlowiseAI/Flowise', description: 'Apache 2.0 라이선스로 아카이브된(읽기 전용) 소스 저장소.' },
           { url: 'https://github.com/FlowiseAI/Flowise/discussions/6727', title: 'The Future of Flowise — GitHub 토론', description: '종료, 마이그레이션 옵션, 포크에 관한 커뮤니티 토론 스레드.' },
           { url: 'https://github.com/FlowiseAI/Flowise/security/advisories', title: 'Flowise 보안 권고', description: '공개된 취약점과 영향 버전 및 수정 버전.' },
