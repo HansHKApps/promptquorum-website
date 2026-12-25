@@ -1230,6 +1230,27 @@ import { article as a_kindi_review } from './articles/kindi-review'
 import { article as a_loors_review } from './articles/loors-review'
 import { article as a_plinth_review } from './articles/plinth-review'
 import { article as a_verdict_review } from './articles/verdict-review'
+import { article as a_waifu2x_extension_gui_review } from './articles/waifu2x-extension-gui-review'
+import { article as a_openjet_review } from './articles/openjet-review'
+import { article as a_lumio_review } from './articles/lumio-review'
+import { article as a_autodoc_review } from './articles/autodoc-review'
+import { article as a_gno_review } from './articles/gno-review'
+import { article as a_phasyn_studio_review } from './articles/phasyn-studio-review'
+import { article as a_vapourkit_review } from './articles/vapourkit-review'
+import { article as a_frameshift_review } from './articles/frameshift-review'
+import { article as a_kaman_ai_translator_review } from './articles/kaman-ai-translator-review'
+import { article as a_sillage_review } from './articles/sillage-review'
+import { article as a_ollama_client_review } from './articles/ollama-client-review'
+import { article as a_lilbee_review } from './articles/lilbee-review'
+import { article as a_scanly_review } from './articles/scanly-review'
+import { article as a_zmninjang_review } from './articles/zmninjang-review'
+import { article as a_papyrus_review } from './articles/papyrus-review'
+import { article as a_panelize_review } from './articles/panelize-review'
+import { article as a_click_n_translate_review } from './articles/click-n-translate-review'
+import { article as a_rwkv_app_review } from './articles/rwkv-app-review'
+import { article as a_cutawan_review } from './articles/cutawan-review'
+import { article as a_tale_review } from './articles/tale-review'
+import { article as a_nuxiva_review } from './articles/nuxiva-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2497,6 +2518,27 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'loors-review': a_loors_review,
   'plinth-review': a_plinth_review,
   'verdict-review': a_verdict_review,
+  'waifu2x-extension-gui-review': a_waifu2x_extension_gui_review,
+  'openjet-review': a_openjet_review,
+  'lumio-review': a_lumio_review,
+  'autodoc-review': a_autodoc_review,
+  'gno-review': a_gno_review,
+  'phasyn-studio-review': a_phasyn_studio_review,
+  'vapourkit-review': a_vapourkit_review,
+  'frameshift-review': a_frameshift_review,
+  'kaman-ai-translator-review': a_kaman_ai_translator_review,
+  'sillage-review': a_sillage_review,
+  'ollama-client-review': a_ollama_client_review,
+  'lilbee-review': a_lilbee_review,
+  'scanly-review': a_scanly_review,
+  'zmninjang-review': a_zmninjang_review,
+  'papyrus-review': a_papyrus_review,
+  'panelize-review': a_panelize_review,
+  'click-n-translate-review': a_click_n_translate_review,
+  'rwkv-app-review': a_rwkv_app_review,
+  'cutawan-review': a_cutawan_review,
+  'tale-review': a_tale_review,
+  'nuxiva-review': a_nuxiva_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

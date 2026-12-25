@@ -1115,6 +1115,27 @@ import { app as app_kindi } from './apps/kindi'
 import { app as app_loors } from './apps/loors'
 import { app as app_plinth } from './apps/plinth'
 import { app as app_verdict } from './apps/verdict'
+import { app as app_waifu2x_extension_gui } from './apps/waifu2x-extension-gui'
+import { app as app_openjet } from './apps/openjet'
+import { app as app_lumio } from './apps/lumio'
+import { app as app_autodoc } from './apps/autodoc'
+import { app as app_gno } from './apps/gno'
+import { app as app_phasyn_studio } from './apps/phasyn-studio'
+import { app as app_vapourkit } from './apps/vapourkit'
+import { app as app_frameshift } from './apps/frameshift'
+import { app as app_kaman_ai_translator } from './apps/kaman-ai-translator'
+import { app as app_sillage } from './apps/sillage'
+import { app as app_ollama_client } from './apps/ollama-client'
+import { app as app_lilbee } from './apps/lilbee'
+import { app as app_scanly } from './apps/scanly'
+import { app as app_zmninjang } from './apps/zmninjang'
+import { app as app_papyrus } from './apps/papyrus'
+import { app as app_panelize } from './apps/panelize'
+import { app as app_click_n_translate } from './apps/click-n-translate'
+import { app as app_rwkv_app } from './apps/rwkv-app'
+import { app as app_cutawan } from './apps/cutawan'
+import { app as app_tale } from './apps/tale'
+import { app as app_nuxiva } from './apps/nuxiva'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2218,6 +2239,27 @@ export const localAiApps: ToolRecord[] = [
   app_loors,
   app_plinth,
   app_verdict,
+  app_waifu2x_extension_gui,
+  app_openjet,
+  app_lumio,
+  app_autodoc,
+  app_gno,
+  app_phasyn_studio,
+  app_vapourkit,
+  app_frameshift,
+  app_kaman_ai_translator,
+  app_sillage,
+  app_ollama_client,
+  app_lilbee,
+  app_scanly,
+  app_zmninjang,
+  app_papyrus,
+  app_panelize,
+  app_click_n_translate,
+  app_rwkv_app,
+  app_cutawan,
+  app_tale,
+  app_nuxiva,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
