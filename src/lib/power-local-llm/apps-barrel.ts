@@ -747,6 +747,25 @@ import { app as app_flymd } from './apps/flymd'
 import { app as app_cellpose } from './apps/cellpose'
 import { app as app_torrix } from './apps/torrix'
 import { app as app_avclabs_photo_enhancer } from './apps/avclabs-photo-enhancer'
+import { app as app_blue_iris } from './apps/blue-iris'
+import { app as app_dictivo } from './apps/dictivo'
+import { app as app_digikam } from './apps/digikam'
+import { app as app_izotope_nectar } from './apps/izotope-nectar'
+import { app as app_izotope_neoverb } from './apps/izotope-neoverb'
+import { app as app_izotope_ozone } from './apps/izotope-ozone'
+import { app as app_izotope_rx } from './apps/izotope-rx'
+import { app as app_gptlocalhost } from './apps/gptlocalhost'
+import { app as app_hovor } from './apps/hovor'
+import { app as app_memo_ai } from './apps/memo-ai'
+import { app as app_octipus } from './apps/octipus'
+import { app as app_omit_redact } from './apps/omit-redact'
+import { app as app_private_ai_models } from './apps/private-ai-models'
+import { app as app_photolife } from './apps/photolife'
+import { app as app_radiant_photo } from './apps/radiant-photo'
+import { app as app_sandbook } from './apps/sandbook'
+import { app as app_scrieb } from './apps/scrieb'
+import { app as app_sonible_pure_level } from './apps/sonible-pure-level'
+import { app as app_sonible_pure_unmask } from './apps/sonible-pure-unmask'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1482,6 +1501,25 @@ export const localAiApps: ToolRecord[] = [
   app_cellpose,
   app_torrix,
   app_avclabs_photo_enhancer,
+  app_blue_iris,
+  app_dictivo,
+  app_digikam,
+  app_izotope_nectar,
+  app_izotope_neoverb,
+  app_izotope_ozone,
+  app_izotope_rx,
+  app_gptlocalhost,
+  app_hovor,
+  app_memo_ai,
+  app_octipus,
+  app_omit_redact,
+  app_private_ai_models,
+  app_photolife,
+  app_radiant_photo,
+  app_sandbook,
+  app_scrieb,
+  app_sonible_pure_level,
+  app_sonible_pure_unmask,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 591,
+    "totalCount": 594,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 255,
+    "totalCount": 257,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 162,
+    "totalCount": 163,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 275,
+    "totalCount": 276,
     "capped": true
   },
   "Atomic Chat": {
@@ -5859,6 +5859,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictivo-review",
+        "title": "Dictivo: Local Dictation, Unsigned Windows Installer",
+        "url": "/power-local-llm/dictivo-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "eidon-ai-review",
         "title": "Eidon AI Review: Chat Shell Commands Run Unsandboxed",
         "url": "/power-local-llm/eidon-ai-review",
@@ -5872,17 +5880,9 @@
         "url": "/power-local-llm/flymd-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "front-porch-ai-review",
-        "title": "Front Porch AI Review: Intel Macs Need a Remote API",
-        "url": "/power-local-llm/front-porch-ai-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 327,
+    "totalCount": 338,
     "capped": true
   },
   "Piper TTS": {
@@ -6628,7 +6628,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 58,
+    "totalCount": 59,
     "capped": true
   },
   "Pocket AI": {
@@ -10749,6 +10749,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "octipus-review",
+        "title": "Octipus: The Installer Builds Main, Not a Release",
+        "url": "/power-local-llm/octipus-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "bloks-review",
         "title": "Bloks Review: Desktop App for a Team of AI Agents",
         "url": "/power-local-llm/bloks-review",
@@ -10764,7 +10772,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "nanobot": {
@@ -11039,6 +11047,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "omit-redact-review",
+        "title": "Omit Redact: No Legal Entity Named in Its Privacy Policy",
+        "url": "/power-local-llm/omit-redact-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "opendataloader-pdf-review",
         "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
         "url": "/power-local-llm/opendataloader-pdf-review",
@@ -11054,7 +11070,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Blinko": {
@@ -11577,6 +11593,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "digikam-review",
+        "title": "digiKam Review: Its AI Features Call for 16 GB of RAM",
+        "url": "/power-local-llm/digikam-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "eidon-ai-review",
         "title": "Eidon AI Review: Chat Shell Commands Run Unsandboxed",
         "url": "/power-local-llm/eidon-ai-review",
@@ -11614,17 +11638,9 @@
         "url": "/power-local-llm/nobodywho-chat-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pi-desktop-review",
-        "title": "PI-Desktop Review: Plugins Are Not Fully Sandboxed",
-        "url": "/power-local-llm/pi-desktop-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 69,
+    "totalCount": 70,
     "capped": true
   },
   "FluidVoice": {
@@ -13148,6 +13164,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "octipus-review",
+        "title": "Octipus: The Installer Builds Main, Not a Release",
+        "url": "/power-local-llm/octipus-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-beginner-local-llm-models",
         "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
@@ -13170,17 +13194,9 @@
         "url": "/local-llms/llm-quantization-explained",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llms-business-writing",
-        "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
-        "url": "/local-llms/best-local-llms-business-writing",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 67,
+    "totalCount": 68,
     "capped": true
   },
   "Newelle": {
@@ -13348,7 +13364,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 133,
+    "totalCount": 135,
     "capped": true
   },
   "DoodleNote": {
@@ -14914,9 +14930,17 @@
         "url": "/power-local-llm/humla-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "scrieb-review",
+        "title": "Scrieb Review: Fully Offline Mode Needs the Pro Plan",
+        "url": "/power-local-llm/scrieb-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "llmfit": {
@@ -15913,6 +15937,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "scrieb-review",
+        "title": "Scrieb Review: Fully Offline Mode Needs the Pro Plan",
+        "url": "/power-local-llm/scrieb-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -15928,7 +15960,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "TranscriptionSuite": {
@@ -16442,7 +16474,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 421,
+    "totalCount": 427,
     "capped": true
   },
   "Qdrant": {
@@ -17953,6 +17985,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "digikam-review",
+        "title": "digiKam Review: Its AI Features Call for 16 GB of RAM",
+        "url": "/power-local-llm/digikam-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -17992,7 +18032,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "EverShelf": {
@@ -18065,6 +18105,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "radiant-photo-review",
+        "title": "Radiant Photo 2.5: One-Time Price, Six Months of Updates",
+        "url": "/power-local-llm/radiant-photo-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -18088,7 +18136,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "ACDSee Photo Studio Ultimate 2027": {
@@ -20262,9 +20310,17 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sandbook-review",
+        "title": "Sandbook Review: Limits to Check on Older iPhones",
+        "url": "/power-local-llm/sandbook-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Dictate Keyboard": {
@@ -22222,9 +22278,17 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sandbook-review",
+        "title": "Sandbook Review: Limits to Check on Older iPhones",
+        "url": "/power-local-llm/sandbook-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "OpenMausBot": {
@@ -22266,9 +22330,17 @@
         "url": "/power-local-llm/local-pdf-parsers-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "omit-redact-review",
+        "title": "Omit Redact: No Legal Entity Named in Its Privacy Policy",
+        "url": "/power-local-llm/omit-redact-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "StratoSort": {
@@ -24400,9 +24472,17 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "octipus-review",
+        "title": "Octipus: The Installer Builds Main, Not a Release",
+        "url": "/power-local-llm/octipus-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Bitterbot": {
@@ -24520,9 +24600,17 @@
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "gptlocalhost-review",
+        "title": "GPTLocalhost Review: Lifetime License, One Year of Updates",
+        "url": "/power-local-llm/gptlocalhost-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Agenvoy": {
@@ -27400,6 +27488,384 @@
         "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Blue Iris": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "blue-iris-review",
+        "title": "Blue Iris: Windows Only, One Year of Updates Included",
+        "url": "/power-local-llm/blue-iris-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Dictivo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictivo-review",
+        "title": "Dictivo: Local Dictation, Unsigned Windows Installer",
+        "url": "/power-local-llm/dictivo-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "digiKam": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "digikam-review",
+        "title": "digiKam Review: Its AI Features Call for 16 GB of RAM",
+        "url": "/power-local-llm/digikam-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "facet-review",
+        "title": "Facet Review: Local Photo Scoring, Culling and Gallery",
+        "url": "/power-local-llm/facet-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "iZotope Nectar": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "izotope-nectar-review",
+        "title": "iZotope Nectar 5 Review: Vocal Assistant and Moments",
+        "url": "/power-local-llm/izotope-nectar-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "iZotope Neoverb": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "izotope-neoverb-review",
+        "title": "iZotope Neoverb Review: AI-Assisted Reverb Plug-in",
+        "url": "/power-local-llm/izotope-neoverb-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "iZotope Ozone": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "izotope-ozone-review",
+        "title": "iZotope Ozone 12 Review: AI Mastering Inside Your DAW",
+        "url": "/power-local-llm/izotope-ozone-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "iZotope RX": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "izotope-rx-review",
+        "title": "iZotope RX 12 Review: Machine-Learning Audio Repair",
+        "url": "/power-local-llm/izotope-rx-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "GPTLocalhost": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "gptlocalhost-review",
+        "title": "GPTLocalhost Review: Lifetime License, One Year of Updates",
+        "url": "/power-local-llm/gptlocalhost-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Hovor": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "hovor-review",
+        "title": "Hovor Review: On-Device Speech, Cloud Text Cleanup",
+        "url": "/power-local-llm/hovor-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Memo AI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "memo-ai-review",
+        "title": "Memo AI Review: Local Transcription, Online Translation",
+        "url": "/power-local-llm/memo-ai-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Octipus": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "octipus-review",
+        "title": "Octipus: The Installer Builds Main, Not a Release",
+        "url": "/power-local-llm/octipus-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Omit Redact": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "omit-redact-review",
+        "title": "Omit Redact: No Legal Entity Named in Its Privacy Policy",
+        "url": "/power-local-llm/omit-redact-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Private AI Models": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "private-ai-models-review",
+        "title": "Private AI Models Review: Local Chat That Still Shows Ads",
+        "url": "/power-local-llm/private-ai-models-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
+  "PhotoLife": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "photolife-review",
+        "title": "PhotoLife Review: Every Plan Caps How Many Photos",
+        "url": "/power-local-llm/photolife-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Radiant Photo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "radiant-photo-review",
+        "title": "Radiant Photo 2.5: One-Time Price, Six Months of Updates",
+        "url": "/power-local-llm/radiant-photo-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Sandbook": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sandbook-review",
+        "title": "Sandbook Review: Limits to Check on Older iPhones",
+        "url": "/power-local-llm/sandbook-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Scrieb": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "scrieb-review",
+        "title": "Scrieb Review: Fully Offline Mode Needs the Pro Plan",
+        "url": "/power-local-llm/scrieb-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "pure:level": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sonible-pure-level-review",
+        "title": "pure:level Review: A Level Rider That Does Not Compress",
+        "url": "/power-local-llm/sonible-pure-level-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sonible-pure-unmask-review",
+        "title": "pure:unmask Review: You Need a Real Sidechain to Use It",
+        "url": "/power-local-llm/sonible-pure-unmask-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "pure:unmask": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sonible-pure-unmask-review",
+        "title": "pure:unmask Review: You Need a Real Sidechain to Use It",
+        "url": "/power-local-llm/sonible-pure-unmask-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "sonible-pure-level-review",
+        "title": "pure:level Review: A Level Rider That Does Not Compress",
+        "url": "/power-local-llm/sonible-pure-level-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,

@@ -68,7 +68,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Writing, email and documents',
       subs: ['writing-email'],
       article: 'local-ai-writing-document-apps-compared',
-      tools: ['onlyoffice-docs', 'reactive-resume', 'thunderai'],
+      tools: ['gptlocalhost', 'onlyoffice-docs', 'reactive-resume', 'thunderai'],
       labelKey: 'segWriting',
       attributes: [
         { key: 'documentEditor', label: 'Edits office documents', kind: 'boolean' },
@@ -134,7 +134,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Cameras and smart home',
       subs: ['security-cameras-nvr'],
       article: 'local-ai-camera-smart-home-compared',
-      tools: ['frigate', 'scrypted', 'llm-vision'],
+      tools: ['blue-iris', 'frigate', 'scrypted', 'llm-vision'],
       labelKey: 'segCameras',
       attributes: [
         { key: 'objectDetection', label: 'Built-in object detection', kind: 'boolean' },
@@ -211,7 +211,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Photo editing & upscaling',
       subs: ['editing-upscaling'],
       article: 'local-ai-photo-editing-upscaling-compared',
-      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl'],
+      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl'],
       labelKey: 'segPhotoEdit',
       attributes: [
         { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },

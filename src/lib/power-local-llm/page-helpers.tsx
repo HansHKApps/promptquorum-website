@@ -791,6 +791,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'blue-iris-review',
       'next-wiki-review',
       'marbor-review',
       'aiursoft-ollama-gateway-review',
@@ -1081,6 +1082,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'octipus-review',
       'torrix-review',
       'tandem-browser-review',
       'void-review',
@@ -1288,6 +1290,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     colorDot: 'bg-cyan-400',
     slugs: [
+      'private-ai-models-review',
       'nobodywho-chat-review',
       'best-local-llm-apps-iphone-2026',
       'best-local-llm-apps-android-2026',
@@ -1381,6 +1384,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'omit-redact-review',
+      'gptlocalhost-review',
       'chatz-review',
       'cellpose-review',
       'flymd-review',
@@ -1472,6 +1477,17 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'sonible-pure-unmask-review',
+      'sonible-pure-level-review',
+      'scrieb-review',
+      'sandbook-review',
+      'memo-ai-review',
+      'hovor-review',
+      'izotope-rx-review',
+      'izotope-ozone-review',
+      'izotope-neoverb-review',
+      'izotope-nectar-review',
+      'dictivo-review',
       'talk-dat-review',
       'holdspeak-review',
       'diariz-review',
@@ -1643,6 +1659,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'radiant-photo-review',
+      'photolife-review',
+      'digikam-review',
       'avclabs-photo-enhancer-review',
       'local-ai-video-generation-vs-cloud',
       'local-ai-image-generation-vs-cloud',

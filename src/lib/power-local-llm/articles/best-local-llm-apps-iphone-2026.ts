@@ -110,6 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI: On-Device Chat, Image Tools and a Local Server (Not Benchmarked)', anchor: '#lekh-ai' },
       { label: 'Colloqio: On-Device AI Companion and Journal (Not Benchmarked)', anchor: '#colloqio' },
       { label: 'NobodyWho Chat: Offline Chat That Still Sends Crash Data (Not Benchmarked)', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (formerly Personal LLM): Offline Chat with Ads in the Free Version (Not Benchmarked)', anchor: '#private-ai-models' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -723,6 +724,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models (formerly Personal LLM): Offline Chat with Ads in the Free Version (Not Benchmarked)',
+        content:
+          '**Private AI Models, formerly Personal LLM, is a free iPhone and iPad app that, according to its maker, runs open models on the phone itself, listed on [App Store](https://apps.apple.com/app/id6754661513).** The free version shows ads. It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+        items: [
+          '**Models and features:** The [official site](https://llm.chinesepowered.com/) and store listings describe Qwen 3.5, Gemma 4, GLM 4.6V Flash and Ministral 3 in the model catalogue, plus loading any GGUF file from a URL. They also describe searching attached PDF, text or Markdown files on the phone, image input with an add-on file, on-device read-aloud and a built-in speed test.',
+          '**Where your text goes:** According to the [privacy policy](https://llm.chinesepowered.com/privacy.html), conversations stay on the device and are not collected; the exception it names is an answer you choose to report. Models are downloaded from Hugging Face or ModelScope, which see your IP address. Anonymous event counts and cleaned error messages go to PostHog and can be switched off in Settings; RevenueCat handles purchase records.',
+          '**Ads:** Google AdMob serves ads in the free version. The developer-reported [App Store privacy label](https://apps.apple.com/app/id6754661513) lists coarse location, device ID and usage data as linked to you. According to the policy, the iOS app does not ask for tracking permission and requests non-personalised ads.',
+          '**Requirements and price:** iOS 16.4 or later. Models are 0.8–6 GB downloads, and the app shows whether one fits your phone’s RAM. Free with ads; the optional Pro purchase removes them and costs $4.99 a month, $19.99 a year or $39.99 once in the US App Store.',
+          '**Licence and operator:** Closed source; we found no public repository. Each model has its own licence. Neither the privacy policy nor the [terms](https://llm.chinesepowered.com/terms.html) name a company; Google Play lists the developer as Chinese Powered Labs.',
+          '**Install path:** [App Store](https://apps.apple.com/app/id6754661513). Last update: version 1.4.8 on 23 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the official site, the store listings, the privacy policy and the terms, read on 25 December 2026; PromptQuorum did not install or test Private AI Models. Full notes: [Private AI Models review](/power-local-llm/private-ai-models-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
@@ -1031,6 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI: Chat auf dem Gerät, Bildwerkzeuge und lokaler Server (nicht gemessen)', anchor: '#lekh-ai' },
       { label: 'Colloqio: KI-Begleiter und Tagebuch auf dem Gerät (nicht gemessen)', anchor: '#colloqio' },
       { label: 'NobodyWho Chat: Offline-Chat, der trotzdem Absturzdaten sendet (nicht gemessen)', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (früher Personal LLM): Offline-Chat mit Werbung in der Gratisversion (nicht gemessen)', anchor: '#private-ai-models' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1644,6 +1666,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models (früher Personal LLM): Offline-Chat mit Werbung in der Gratisversion (nicht gemessen)',
+        content:
+          '**Private AI Models, früher Personal LLM, ist eine kostenlose App für iPhone und iPad, die laut Hersteller offene Modelle direkt auf dem Smartphone ausführt und im [App Store](https://apps.apple.com/app/id6754661513) angeboten wird.** Die Gratisversion zeigt Werbung. Die App kam nach dem Hauptvergleich hinzu, steht deshalb nicht in der Vergleichstabelle und wurde nicht auf unseren Testgeräten gemessen.',
+        items: [
+          '**Modelle und Funktionen:** Die [offizielle Website](https://llm.chinesepowered.com/) und die Store-Einträge nennen Qwen 3.5, Gemma 4, GLM 4.6V Flash und Ministral 3 im Modellkatalog; außerdem lässt sich jede GGUF-Datei per URL laden. Beschrieben werden auch die Suche in angehängten PDF-, Text- oder Markdown-Dateien auf dem Gerät, Bildeingabe mit einer Zusatzdatei, Vorlesen auf dem Gerät und ein eingebauter Geschwindigkeitstest.',
+          '**Wohin Ihr Text geht:** Laut [Datenschutzerklärung (englisch)](https://llm.chinesepowered.com/privacy.html) bleiben Unterhaltungen auf dem Gerät und werden nicht erhoben; als Ausnahme nennt sie eine Antwort, die Sie selbst melden. Modelle werden von Hugging Face oder ModelScope geladen, die dabei Ihre IP-Adresse sehen. Anonyme Ereigniszählungen und bereinigte Fehlermeldungen gehen an PostHog und lassen sich in den Einstellungen abschalten; RevenueCat verarbeitet die Kaufdaten.',
+          '**Werbung:** In der Gratisversion liefert Google AdMob Anzeigen. Das vom Entwickler ausgefüllte [Datenschutz-Label im App Store](https://apps.apple.com/app/id6754661513) nennt ungefähren Standort, Geräte-ID und Nutzungsdaten als mit Ihnen verknüpft. Laut Erklärung fragt die iOS-App keine Tracking-Erlaubnis ab und fordert nicht personalisierte Werbung an.',
+          '**Voraussetzungen und Preis:** iOS 16.4 oder neuer. Die Modelle sind Downloads von 0,8–6 GB; die App zeigt an, ob eines in den Arbeitsspeicher Ihres Geräts passt. Kostenlos mit Werbung; das optionale Pro entfernt sie und kostet im deutschen App Store 5,99 € pro Monat, 22,99 € pro Jahr oder 44,99 € einmalig.',
+          '**Lizenz und Anbieter:** Kein offener Quellcode; wir fanden kein öffentliches Repository. Jedes Modell hat seine eigene Lizenz. Weder die Datenschutzerklärung noch die [Nutzungsbedingungen](https://llm.chinesepowered.com/terms.html) nennen ein Unternehmen; Google Play führt Chinese Powered Labs als Entwickler.',
+          '**Installation:** [App Store](https://apps.apple.com/app/id6754661513). Letztes Update: Version 1.4.8 am 23. Dezember 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen von der offiziellen Website, aus den Store-Einträgen, der Datenschutzerklärung und den Nutzungsbedingungen, gelesen am 25. Dezember 2026; PromptQuorum hat Private AI Models weder installiert noch getestet. Mehr dazu: [Private-AI-Models-Übersicht](/de/power-local-llm/private-ai-models-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
@@ -1960,6 +2002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI：端末上のチャット、画像ツール、ローカルサーバー（未計測）', anchor: '#lekh-ai' },
       { label: 'Colloqio：端末上のAIコンパニオンとジャーナル（未計測）', anchor: '#colloqio' },
       { label: 'NobodyWho Chat：クラッシュ情報は送信されるオフラインチャット（未計測）', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models（旧Personal LLM）：無料版に広告があるオフラインチャット（未計測）', anchor: '#private-ai-models' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -2573,6 +2616,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models（旧Personal LLM）：無料版に広告があるオフラインチャット（未計測）',
+        content:
+          '**Private AI Models（旧Personal LLM）は、開発者によると公開モデルをスマホ本体で動かすiPhone・iPad向けの無料アプリで、[App Store](https://apps.apple.com/app/id6754661513)で配信されています。** 無料版には広告が表示されます。主な比較の後に追加したため比較表には含まれておらず、当サイトのテスト端末でも計測していません。',
+        items: [
+          '**モデルと機能:** [公式サイト](https://llm.chinesepowered.com/)とストアの掲載は、モデル一覧としてQwen 3.5、Gemma 4、GLM 4.6V Flash、Ministral 3を挙げ、URLから任意のGGUFファイルも読み込めるとしています。添付したPDF・テキスト・Markdownの端末内検索、追加ファイルによる画像入力、端末内の読み上げ、内蔵の速度テストも説明されています。',
+          '**テキストの行き先:** [プライバシーポリシー（英語）](https://llm.chinesepowered.com/privacy.html)によると、会話は端末内にとどまり収集されません。例外は、利用者が自分で回答を報告する場合です。モデルはHugging FaceまたはModelScopeからダウンロードするため、これらのサービスにはIPアドレスが伝わります。匿名の操作回数と整理済みのエラー内容はPostHogに送られ、設定でオフにできます。購入記録はRevenueCatが扱います。',
+          '**広告:** 無料版ではGoogle AdMobの広告が表示されます。開発者が記入した[App Storeのプライバシー表示](https://apps.apple.com/app/id6754661513)は、おおよその位置情報、デバイスID、使用状況データを利用者に紐づくデータとしています。ポリシーによると、iOS版はトラッキング許可を求めず、非パーソナライズ広告を要求します。',
+          '**要件と価格:** iOS 16.4以降。モデルは0.8〜6 GBのダウンロードで、端末のRAMに収まるかをアプリが表示します。無料版は広告付きです。任意のProは広告を消し、日本のApp Storeでは月額¥800、年額¥3,000、買い切り¥6,000です。',
+          '**ライセンスと運営者:** クローズドソースで、公開リポジトリは確認できませんでした。モデルごとにライセンスが異なります。プライバシーポリシーにも[利用規約](https://llm.chinesepowered.com/terms.html)にも会社名の記載はありません。Google Playの開発者名はChinese Powered Labsです。',
+          '**入手方法:** [App Store](https://apps.apple.com/app/id6754661513)。最終更新は2026年12月23日のバージョン1.4.8です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の情報は公式サイト、ストアの掲載内容、プライバシーポリシー、利用規約に基づきます（2026年12月25日確認）。PromptQuorumはPrivate AI Modelsをインストールも検証もしていません。詳しくは[Private AI Modelsレビュー](/ja/power-local-llm/private-ai-models-review)をご覧ください。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
@@ -2881,6 +2944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI : chat sur l’appareil, outils d’image et serveur local (non mesuré)', anchor: '#lekh-ai' },
       { label: 'Colloqio : compagnon IA et journal sur l’appareil (non mesuré)', anchor: '#colloqio' },
       { label: 'NobodyWho Chat : chat hors ligne qui envoie tout de même des données de plantage (non mesuré)', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (ex-Personal LLM) : discussion hors ligne avec publicité en version gratuite (non mesuré)', anchor: '#private-ai-models' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -3494,6 +3558,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models (ex-Personal LLM) : discussion hors ligne avec publicité en version gratuite (non mesuré)',
+        content:
+          '**Private AI Models, anciennement Personal LLM, est une application gratuite pour iPhone et iPad qui, selon son éditeur, exécute des modèles ouverts directement sur le téléphone ; elle est proposée sur [App Store](https://apps.apple.com/app/id6754661513).** La version gratuite affiche de la publicité. Ajoutée après le comparatif principal, elle ne figure pas dans le tableau et nous ne l’avons pas mesurée sur nos téléphones de test.',
+        items: [
+          '**Modèles et fonctions :** le [site officiel](https://llm.chinesepowered.com/) et les fiches des boutiques citent Qwen 3.5, Gemma 4, GLM 4.6V Flash et Ministral 3 dans le catalogue, avec en plus le chargement de tout fichier GGUF par URL. Ils décrivent aussi la recherche sur le téléphone dans des fichiers PDF, texte ou Markdown joints, la saisie d’images avec un fichier complémentaire, la lecture à voix haute sur l’appareil et un test de vitesse intégré.',
+          '**Où va votre texte :** selon la [politique de confidentialité (en anglais)](https://llm.chinesepowered.com/privacy.html), les conversations restent sur l’appareil et ne sont pas collectées ; l’exception citée est une réponse que vous choisissez de signaler. Les modèles sont téléchargés depuis Hugging Face ou ModelScope, qui voient votre adresse IP. Des comptages d’événements anonymes et des messages d’erreur nettoyés sont envoyés à PostHog et peuvent être désactivés dans les réglages ; RevenueCat traite l’historique d’achat.',
+          '**Publicité :** Google AdMob diffuse des annonces dans la version gratuite. La [fiche de confidentialité de l’App Store](https://apps.apple.com/app/id6754661513), remplie par le développeur, classe la position approximative, l’identifiant de l’appareil et les données d’utilisation comme liées à vous. Selon la politique, l’application iOS ne demande pas l’autorisation de suivi et sollicite des publicités non personnalisées.',
+          '**Configuration et prix :** iOS 16.4 ou plus récent. Les modèles sont des téléchargements de 0,8 à 6 Go et l’application indique si un modèle tient dans la mémoire de votre téléphone. Gratuite avec publicité ; l’achat facultatif Pro la supprime et coûte, dans l’App Store français, 5,99 € par mois, 22,99 € par an ou 44,99 € en une fois.',
+          '**Licence et éditeur :** code fermé ; nous n’avons trouvé aucun dépôt public. Chaque modèle a sa propre licence. Ni la politique de confidentialité ni les [conditions d’utilisation](https://llm.chinesepowered.com/terms.html) ne nomment d’entreprise ; Google Play indique Chinese Powered Labs comme développeur.',
+          '**Installation :** [App Store](https://apps.apple.com/app/id6754661513). Dernière mise à jour : version 1.4.8 le 23 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent du site officiel, des fiches des boutiques, de la politique de confidentialité et des conditions d’utilisation, consultés le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé Private AI Models. Détails : [présentation de Private AI Models](/fr/power-local-llm/private-ai-models-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
@@ -3802,6 +3886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI：设备端聊天、图像工具与本地服务器（未测速）', anchor: '#lekh-ai' },
       { label: 'Colloqio：设备端 AI 陪伴与日记（未测速）', anchor: '#colloqio' },
       { label: 'NobodyWho Chat：仍会发送崩溃数据的离线聊天应用（未实测）', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models（原名 Personal LLM）：免费版带广告的离线聊天应用（未实测）', anchor: '#private-ai-models' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -4415,6 +4500,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models（原名 Personal LLM）：免费版带广告的离线聊天应用（未实测）',
+        content:
+          '**Private AI Models 原名 Personal LLM，是一款面向 iPhone 和 iPad 的免费应用，据开发者称开放模型直接在手机上运行，可在 [App Store](https://apps.apple.com/app/id6754661513) 获取。** 免费版会显示广告。它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上对它进行测量。',
+        items: [
+          '**模型与功能：** [官网](https://llm.chinesepowered.com/)和商店页面列出的模型目录包括 Qwen 3.5、Gemma 4、GLM 4.6V Flash 和 Ministral 3，还可通过网址加载任意 GGUF 文件。页面还介绍了在手机上检索所附 PDF、文本或 Markdown 文件、借助附加文件输入图片、设备端朗读和内置速度测试。',
+          '**文本去向：** 根据[隐私政策（英文）](https://llm.chinesepowered.com/privacy.html)，对话保留在设备上，不会被收集；政策列出的例外是你主动举报的回答。模型从 Hugging Face 或 ModelScope 下载，这些服务会看到你的 IP 地址。匿名事件次数和清理后的错误信息发送给 PostHog，可在设置中关闭；购买记录由 RevenueCat 处理。',
+          '**广告：** 免费版由 Google AdMob 投放广告。开发者填写的 [App Store 隐私标签](https://apps.apple.com/app/id6754661513)将粗略位置、设备 ID 和使用数据列为与你关联的数据。据政策，iOS 版不请求跟踪权限，只请求非个性化广告。',
+          '**系统要求与价格：** iOS 16.4 或更高版本。模型下载大小为 0.8–6 GB，应用会显示模型是否适合你手机的内存。免费版带广告；可选的 Pro 可去除广告，美国区 App Store 价格为每月 $4.99、每年 $19.99 或一次性 $39.99。',
+          '**许可与运营方：** 闭源，我们未找到公开仓库。每个模型有各自的许可协议。隐私政策和[使用条款](https://llm.chinesepowered.com/terms.html)均未注明公司名称；Google Play 显示的开发者为 Chinese Powered Labs。',
+          '**安装方式：** [App Store](https://apps.apple.com/app/id6754661513)。最近更新：2026 年 12 月 23 日的 1.4.8 版。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自官网、商店页面、隐私政策和使用条款，读取于 2026 年 12 月 25 日；PromptQuorum 未安装或测试 Private AI Models。详见 [Private AI Models 介绍](/zh/power-local-llm/private-ai-models-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
@@ -4723,6 +4828,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI: chat en el dispositivo, herramientas de imagen y servidor local (sin medir)', anchor: '#lekh-ai' },
       { label: 'Colloqio: compañero de IA y diario en el dispositivo (sin medir)', anchor: '#colloqio' },
       { label: 'NobodyWho Chat: chat sin conexión que aun así envía datos de fallos (sin medir)', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (antes Personal LLM): chat sin conexión con anuncios en la versión gratis (sin medir)', anchor: '#private-ai-models' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -5336,6 +5442,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models (antes Personal LLM): chat sin conexión con anuncios en la versión gratis (sin medir)',
+        content:
+          '**Private AI Models, antes Personal LLM, es una app gratuita para iPhone y iPad que, según su desarrollador, ejecuta modelos abiertos en el propio teléfono; se ofrece en [App Store](https://apps.apple.com/app/id6754661513).** La versión gratis muestra anuncios. Se añadió después de la comparativa principal, así que no está en la tabla y no la hemos medido en nuestros teléfonos de prueba.',
+        items: [
+          '**Modelos y funciones:** el [sitio oficial](https://llm.chinesepowered.com/) y las fichas de las tiendas citan Qwen 3.5, Gemma 4, GLM 4.6V Flash y Ministral 3 en el catálogo, además de la carga de cualquier archivo GGUF desde una URL. También describen la búsqueda en el teléfono dentro de archivos PDF, de texto o Markdown adjuntos, entrada de imágenes con un archivo complementario, lectura en voz alta en el dispositivo y una prueba de velocidad integrada.',
+          '**A dónde va tu texto:** según la [política de privacidad (en inglés)](https://llm.chinesepowered.com/privacy.html), las conversaciones se quedan en el dispositivo y no se recopilan; la excepción que menciona es una respuesta que decidas denunciar. Los modelos se descargan de Hugging Face o ModelScope, que ven tu dirección IP. Los recuentos anónimos de eventos y los errores depurados van a PostHog y se pueden desactivar en Ajustes; RevenueCat gestiona el registro de compras.',
+          '**Anuncios:** Google AdMob sirve anuncios en la versión gratis. La [etiqueta de privacidad del App Store](https://apps.apple.com/app/id6754661513), rellenada por el desarrollador, indica ubicación aproximada, ID del dispositivo y datos de uso como vinculados a ti. Según la política, la app de iOS no pide permiso de seguimiento y solicita anuncios no personalizados.',
+          '**Requisitos y precio:** iOS 16.4 o posterior. Los modelos son descargas de 0,8–6 GB y la app indica si uno cabe en la RAM de tu teléfono. Gratis con anuncios; la compra opcional Pro los quita y cuesta en el App Store de España 5,99 € al mes, 22,99 € al año o 44,99 € en un pago.',
+          '**Licencia y responsable:** código cerrado; no hemos encontrado repositorio público. Cada modelo tiene su propia licencia. Ni la política de privacidad ni las [condiciones de uso](https://llm.chinesepowered.com/terms.html) nombran una empresa; Google Play indica Chinese Powered Labs como desarrollador.',
+          '**Instalación:** [App Store](https://apps.apple.com/app/id6754661513). Última actualización: versión 1.4.8 el 23 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden del sitio oficial, las fichas de las tiendas, la política de privacidad y las condiciones de uso, leídos el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado Private AI Models. Más detalles: [ficha de Private AI Models](/es/power-local-llm/private-ai-models-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
@@ -5644,6 +5770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI: 기기 내 채팅, 이미지 도구, 로컬 서버(미측정)', anchor: '#lekh-ai' },
       { label: 'Colloqio: 기기 내 AI 컴패니언과 일기(미측정)', anchor: '#colloqio' },
       { label: 'NobodyWho Chat: 충돌 데이터는 전송하는 오프라인 채팅 앱 (미측정)', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models(이전 Personal LLM): 무료판에 광고가 있는 오프라인 채팅 앱 (미실측)', anchor: '#private-ai-models' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -6259,6 +6386,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models(이전 Personal LLM): 무료판에 광고가 있는 오프라인 채팅 앱 (미실측)',
+        content:
+          '**Private AI Models(이전 이름 Personal LLM)는 개발자에 따르면 공개 모델을 휴대폰에서 직접 실행하는 iPhone·iPad용 무료 앱으로, [App Store](https://apps.apple.com/app/id6754661513)에서 받을 수 있습니다.** 무료판에는 광고가 표시됩니다. 주요 비교 이후에 추가해 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+        items: [
+          '**모델과 기능:** [공식 사이트](https://llm.chinesepowered.com/)와 스토어 설명은 모델 목록에 Qwen 3.5, Gemma 4, GLM 4.6V Flash, Ministral 3를 들고, URL로 임의의 GGUF 파일도 불러올 수 있다고 안내합니다. 첨부한 PDF·텍스트·Markdown 파일의 휴대폰 내 검색, 추가 파일을 통한 이미지 입력, 기기 내 읽어주기, 내장 속도 테스트도 설명합니다.',
+          '**텍스트가 가는 곳:** [개인정보처리방침(영어)](https://llm.chinesepowered.com/privacy.html)에 따르면 대화는 기기에 남고 수집되지 않으며, 예외는 사용자가 직접 신고하는 답변입니다. 모델은 Hugging Face나 ModelScope에서 내려받으므로 이 서비스에는 IP 주소가 전달됩니다. 익명 이벤트 횟수와 정리된 오류 메시지는 PostHog로 전송되며 설정에서 끌 수 있고, 구매 기록은 RevenueCat이 처리합니다.',
+          '**광고:** 무료판에서는 Google AdMob 광고가 표시됩니다. 개발자가 작성한 [App Store 개인정보 라벨](https://apps.apple.com/app/id6754661513)은 대략적인 위치, 기기 ID, 사용 데이터를 사용자에게 연결되는 데이터로 표시합니다. 방침에 따르면 iOS 앱은 추적 권한을 요청하지 않고 비맞춤 광고를 요청합니다.',
+          '**요구 사항과 가격:** iOS 16.4 이상. 모델 다운로드 크기는 0.8–6 GB이며, 휴대폰 RAM에 맞는지 앱이 표시합니다. 무료판은 광고가 있고, 선택 구매인 Pro는 광고를 없애며 한국 App Store에서 월 ₩7,700, 연 ₩33,000 또는 평생 이용 ₩66,000입니다.',
+          '**라이선스와 운영자:** 비공개 소스이며 공개 저장소를 찾지 못했습니다. 모델마다 라이선스가 다릅니다. 개인정보처리방침과 [이용약관](https://llm.chinesepowered.com/terms.html) 모두 회사명을 밝히지 않으며, Google Play의 개발자 표기는 Chinese Powered Labs입니다.',
+          '**설치 방법:** [App Store](https://apps.apple.com/app/id6754661513). 최근 업데이트는 2026년 12월 23일의 1.4.8 버전입니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 공식 사이트, 스토어 설명, 개인정보처리방침, 이용약관을 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 Private AI Models를 설치하거나 테스트하지 않았습니다. 자세한 내용: [Private AI Models 소개](/ko/power-local-llm/private-ai-models-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
@@ -6570,6 +6717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI: chat no dispositivo, ferramentas de imagem e servidor local (não medido)', anchor: '#lekh-ai' },
       { label: 'Colloqio: companheiro de IA e diário no dispositivo (não medido)', anchor: '#colloqio' },
       { label: 'NobodyWho Chat: chat offline que ainda envia dados de falhas (não medido)', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (antes Personal LLM): chat offline com anúncios na versão grátis (não medido)', anchor: '#private-ai-models' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -7183,6 +7331,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models (antes Personal LLM): chat offline com anúncios na versão grátis (não medido)',
+        content:
+          '**O Private AI Models, antes Personal LLM, é um app gratuito para iPhone e iPad que, segundo o desenvolvedor, roda modelos abertos no próprio celular; ele é oferecido no [App Store](https://apps.apple.com/app/id6754661513).** A versão grátis exibe anúncios. Foi incluído depois da comparação principal, por isso não está na tabela e não o medimos nos nossos celulares de teste.',
+        items: [
+          '**Modelos e recursos:** o [site oficial](https://llm.chinesepowered.com/) e as páginas das lojas citam Qwen 3.5, Gemma 4, GLM 4.6V Flash e Ministral 3 no catálogo, além do carregamento de qualquer arquivo GGUF por URL. Também descrevem a busca no celular em arquivos PDF, de texto ou Markdown anexados, entrada de imagens com um arquivo complementar, leitura em voz alta no aparelho e um teste de velocidade integrado.',
+          '**Para onde vai o seu texto:** segundo a [política de privacidade (em inglês)](https://llm.chinesepowered.com/privacy.html), as conversas ficam no aparelho e não são coletadas; a exceção citada é uma resposta que você decida denunciar. Os modelos são baixados do Hugging Face ou do ModelScope, que veem seu endereço IP. Contagens anônimas de eventos e mensagens de erro filtradas vão para a PostHog e podem ser desligadas nas configurações; a RevenueCat trata o registro de compras.',
+          '**Anúncios:** o Google AdMob exibe anúncios na versão grátis. O [rótulo de privacidade da App Store](https://apps.apple.com/app/id6754661513), preenchido pelo desenvolvedor, lista localização aproximada, ID do aparelho e dados de uso como vinculados a você. Segundo a política, o app para iOS não pede permissão de rastreamento e solicita anúncios não personalizados.',
+          '**Requisitos e preço:** iOS 16.4 ou posterior. Os modelos são downloads de 0,8–6 GB, e o app mostra se um deles cabe na RAM do seu celular. Grátis com anúncios; a compra opcional Pro os remove e custa, na App Store do Brasil, R$ 29,90 por mês, R$ 129,90 por ano ou R$ 249,90 em pagamento único.',
+          '**Licença e responsável:** código fechado; não encontramos repositório público. Cada modelo tem sua própria licença. Nem a política de privacidade nem os [termos de uso](https://llm.chinesepowered.com/terms.html) citam uma empresa; o Google Play indica Chinese Powered Labs como desenvolvedor.',
+          '**Instalação:** [App Store](https://apps.apple.com/app/id6754661513). Última atualização: versão 1.4.8 em 23 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm do site oficial, das páginas das lojas, da política de privacidade e dos termos de uso, lidos em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o Private AI Models. Mais detalhes: [ficha do Private AI Models](/pt/power-local-llm/private-ai-models-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
@@ -7491,6 +7659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lekh AI: دردشة على الجهاز وأدوات صور وخادم محلي (لم يُقَس)', anchor: '#lekh-ai' },
       { label: 'Colloqio: رفيق ذكاء اصطناعي ويوميات على الجهاز (لم يُقَس)', anchor: '#colloqio' },
       { label: 'NobodyWho Chat: دردشة دون اتصال ترسل مع ذلك بيانات الأعطال (لم يُقَس)', anchor: '#nobodywho-chat' },
+      { label: 'Private AI Models (سابقًا Personal LLM): محادثة دون اتصال مع إعلانات في النسخة المجانية (دون قياس)', anchor: '#private-ai-models' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -8101,6 +8270,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'المعلومات أعلاه من صفحتي المتجرين والمستودع وسياسة الخصوصية ومنشور المطوّر، وقد قُرئت في 25 ديسمبر 2026؛ لم تختبر PromptQuorum تطبيق NobodyWho Chat على هاتف. التفاصيل في [مراجعة NobodyWho Chat](/ar/power-local-llm/nobodywho-chat-review).',
+          },
+        ],
+      },
+      privateAiModels: {
+        id: 'private-ai-models',
+        title: 'Private AI Models (سابقًا Personal LLM): محادثة دون اتصال مع إعلانات في النسخة المجانية (دون قياس)',
+        content:
+          '**Private AI Models، واسمه السابق Personal LLM، تطبيق مجاني لأجهزة iPhone وiPad يشغّل، بحسب مطوّره، نماذج مفتوحة على الهاتف نفسه، وهو متاح على [App Store](https://apps.apple.com/app/id6754661513).** تعرض النسخة المجانية إعلانات. أُضيف التطبيق بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+        items: [
+          '**النماذج والميزات:** يذكر [الموقع الرسمي](https://llm.chinesepowered.com/) وصفحات المتجرين Qwen 3.5 وGemma 4 وGLM 4.6V Flash وMinistral 3 في دليل النماذج، إضافة إلى تحميل أي ملف GGUF عبر رابط. وتصف أيضًا البحث على الهاتف داخل ملفات PDF أو النصوص أو Markdown المرفقة، وإدخال الصور بملف إضافي، والقراءة الصوتية على الجهاز، واختبار سرعة مدمجًا.',
+          '**أين يذهب نصّك:** وفق [سياسة الخصوصية (بالإنجليزية)](https://llm.chinesepowered.com/privacy.html)، تبقى المحادثات على الجهاز ولا تُجمع؛ والاستثناء الذي تذكره هو إجابة تختار الإبلاغ عنها. تُنزَّل النماذج من Hugging Face أو ModelScope، فيظهر لهما عنوان IP الخاص بك. وتُرسل أعداد مجهولة للأحداث ورسائل أخطاء منقّحة إلى PostHog ويمكن إيقافها من الإعدادات، وتتولى RevenueCat سجل الشراء.',
+          '**الإعلانات:** تعرض Google AdMob الإعلانات في النسخة المجانية. وتُدرج [بطاقة الخصوصية في App Store](https://apps.apple.com/app/id6754661513)، التي يملؤها المطوّر، الموقع التقريبي ومعرّف الجهاز وبيانات الاستخدام ضمن البيانات المرتبطة بك. وبحسب السياسة، لا يطلب تطبيق iOS إذن التتبع ويطلب إعلانات غير مخصصة.',
+          '**المتطلبات والسعر:** iOS 16.4 أو أحدث. يتراوح حجم تنزيل النماذج بين 0.8 و6 GB، ويبيّن التطبيق هل تتسع له ذاكرة هاتفك. مجاني مع إعلانات؛ وتزيلها ترقية Pro الاختيارية بسعر 4.99 دولار شهريًا أو 19.99 دولار سنويًا أو 39.99 دولار مرة واحدة في متجر App Store الأمريكي.',
+          '**الترخيص والمشغّل:** مغلق المصدر، ولم نعثر على مستودع عام. ولكل نموذج ترخيصه الخاص. لا تذكر سياسة الخصوصية ولا [شروط الاستخدام](https://llm.chinesepowered.com/terms.html) اسم شركة؛ ويعرض Google Play اسم المطوّر Chinese Powered Labs.',
+          '**طريقة التثبيت:** [App Store](https://apps.apple.com/app/id6754661513). آخر تحديث: الإصدار 1.4.8 في 23 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه مأخوذة من الموقع الرسمي وصفحات المتجرين وسياسة الخصوصية وشروط الاستخدام، وقُرئت في 25 ديسمبر 2026؛ ولم تثبّت PromptQuorum تطبيق Private AI Models ولم تختبره. للتفاصيل: [صفحة Private AI Models](/ar/power-local-llm/private-ai-models-review).',
           },
         ],
       },
