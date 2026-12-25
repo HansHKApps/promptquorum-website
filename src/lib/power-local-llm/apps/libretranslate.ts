@@ -88,6 +88,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/LibreTranslate/LibreTranslate/releases',
   },
   verdict: 'Best for developers and teams who want a free, self-hosted translation API with a web interface and a REST API they control, and who accept a terminal or Docker setup, language models that must be downloaded, and no stated hardware requirements; PromptQuorum did not test translation quality or speed, and the hosted API is a separate paid service.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { localEngine: true, documents: true, apiServer: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-22', // GitHub API: newest push to the default branch (code merge, PR #1050); latest release v1.11.0 2026-12-14; read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/LibreTranslate/LibreTranslate',

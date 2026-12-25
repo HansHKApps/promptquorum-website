@@ -62,5 +62,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'upscayl-review',
   verdict: 'Best for people with a Vulkan-capable GPU on Windows, macOS or Linux who want a free, installable desktop app for upscaling single images or batches with Real-ESRGAN-type models, as the maker describes; limited by the Vulkan GPU requirement, no published release since December 2024 (development continues on a separate branch), a paid Mac App Store listing next to the free DMG, a separate paid Upscayl Cloud service with its own terms, and speed, quality and privacy claims PromptQuorum could not verify.',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, batch: true },
   lastVerifiedDate: '2026-12-24',
 }

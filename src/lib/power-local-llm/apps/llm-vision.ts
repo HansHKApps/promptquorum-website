@@ -55,6 +55,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/valentinfrlch/ha-llmvision/releases/tag/v1.7.2',
   },
   verdict: 'Best for Home Assistant users who want camera events described and queryable by a vision model and can run Ollama, Open WebUI or LocalAI themselves; limited by the need for a separate AI provider (cloud providers receive your frames), no stated minimum Home Assistant version and speed and accuracy PromptQuorum could not test.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { aiSummaries: true, localLlm: true, homeAssistant: true },
   lastVerifiedDate: '2026-12-18',
   lastUpstreamUpdate: '2026-11-12', // GitHub API: repo pushed_at 2026-11-12 (commit on branch v1.7.3-beta); pre-release v1.7.3-beta.1 on 2026-11-06, latest stable v1.7.2 on 2026-09-03; read 2026-12-18 (36 days, no stale warning)
   lastUpstreamUpdateSource: 'https://github.com/valentinfrlch/ha-llmvision/commits/v1.7.3-beta',

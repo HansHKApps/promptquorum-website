@@ -53,6 +53,8 @@ export const app: ToolRecord = {
     ar: 'تطبيق لتنقيح الصور على iPhone وiPad وMac، مجاني التثبيت، يرمّم الصور القديمة ويطبّق أنماطًا فنية بذكاء اصطناعي على الجهاز؛ دون تحديث منذ فبراير 2026',
     ko: '기기 내 AI로 오래된 사진을 복원하고 아트 스타일을 적용하는, 무료로 설치할 수 있는 iPhone·iPad·Mac 사진 보정 앱. 2026년 2월 이후 업데이트 없음',
   },
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true },
   lastVerifiedDate: '2026-12-15',
   lastUpstreamUpdate: '2026-02-20', // App Store version history (v1.1.0 "20 Feb."), year from the version list and the policy date, read 2026-10-16
   lastUpstreamUpdateSource: 'https://apps.apple.com/de/app/lokale-ki-foto-retusche-pcai/id6751140211',

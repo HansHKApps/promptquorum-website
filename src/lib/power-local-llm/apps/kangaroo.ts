@@ -61,5 +61,7 @@ export const app: ToolRecord = {
     ko: 'MariaDB, MongoDB, MySQL, Oracle, PostgreSQL, Redis, SQLite, SQL Server를 지원하는 유료 비공개 소스 데스크톱 SQL 클라이언트. AI 어시스턴트는 설정한 제공업체를 사용합니다',
   },
   reviewSlug: 'kangaroo-review',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { naturalQuery: true, databases: true, mcp: true },
   lastVerifiedDate: '2026-12-22',
 }

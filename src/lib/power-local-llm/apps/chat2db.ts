@@ -55,5 +55,7 @@ export const app: ToolRecord = {
     ko: '40개 이상의 데이터베이스를 지원하는 데이터베이스 클라이언트이자 SQL 워크스페이스. AI 어시스턴트는 OpenAI, Claude, Gemini 등 직접 연결한 모델을 사용합니다',
   },
   reviewSlug: 'chat2db-review',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { naturalQuery: true, databases: true, dataFiles: true, charts: true, mcp: true },
   lastVerifiedDate: '2026-12-22',
 }

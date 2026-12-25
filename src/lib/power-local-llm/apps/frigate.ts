@@ -29,5 +29,7 @@ export const app: ToolRecord = {
   pqReview: { date: '2026-12-18', version: 'v0.18.4', versionSourceUrl: 'https://github.com/blakeblackshear/frigate/releases' },
   tagline: {"en":"Self-hosted NVR with local object detection for IP cameras; optional event descriptions from a local LLM","de":"Selbst gehosteter NVR mit lokaler Objekterkennung; optionale Ereignisbeschreibungen durch ein lokales LLM","fr":"NVR auto-hébergé avec détection d’objets locale ; descriptions optionnelles par un LLM local","ja":"物体検知をローカルで行うセルフホストNVR。任意でローカルLLMがイベントを説明","zh":"本地目标检测的自托管监控录像系统；可选本地大模型描述事件","es":"NVR autoalojado con detección de objetos local; descripciones opcionales con un LLM local","pt":"NVR auto-hospedado com detecção local de objetos; descrições opcionais por um LLM local","ar":"مسجل كاميرات تستضيفه بنفسك بكشف محلي للأجسام ووصف اختياري بنموذج LLM محلي","ko":"IP 카메라의 객체를 로컬에서 감지하는 자체 호스팅 NVR. 선택적으로 로컬 LLM이 이벤트 설명"},
   reviewSlug: 'frigate-review',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { objectDetection: true, recording: true, aiSummaries: true, localLlm: true, homeAssistant: true },
   lastVerifiedDate: '2026-12-18',
 }

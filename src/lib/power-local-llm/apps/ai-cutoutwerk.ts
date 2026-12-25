@@ -49,6 +49,8 @@ export const app: ToolRecord = {
     version: '1.1.1',
     versionSourceUrl: 'https://apps.apple.com/de/app/ai-cutoutwerk/id6745748800',
   },
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { backgroundRemoval: true },
   lastVerifiedDate: '2026-12-15',
   lastUpstreamUpdate: '2026-11-11', // iTunes lookup API currentVersionReleaseDate (2026-11-11T23:27:34Z) + App Store version history (1.1.1, 11 Nov), read 2026-12-15
   lastUpstreamUpdateSource: 'https://apps.apple.com/de/app/ai-cutoutwerk/id6745748800',

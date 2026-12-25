@@ -54,6 +54,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/ONLYOFFICE/DocumentServer/releases/tag/v10.0.0',
   },
   verdict: 'Best for admins and small teams who already want to host their own office editors and would like to try pointing the editors\' AI tools at Ollama, LM Studio or LocalAI; Docs is an office server, not an AI product, the sources disagree on which edition includes the AI tools (README edition table vs its What\'s new text), Community has no guaranteed support, and PromptQuorum did not test it hands-on.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { documentEditor: true, summarize: true, ollama: true, customEndpoint: true, mcp: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-11-13', // GitHub API: DocumentServer last push 2026-11-13; latest release v10.0.0 on 2026-10-12 (40 days, not stale)
   lastUpstreamUpdateSource: 'https://github.com/ONLYOFFICE/DocumentServer',

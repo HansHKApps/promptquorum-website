@@ -56,5 +56,7 @@ export const app: ToolRecord = {
     ko: 'Python 수식을 쓰고 직접 호스팅할 수 있는 오픈소스 관계형 스프레드시트. 다른 엔드포인트를 지정하지 않으면 AI 어시스턴트가 OpenAI로 데이터를 보냅니다',
   },
   reviewSlug: 'grist-review',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { naturalQuery: true, localLlm: true, dataFiles: true, charts: true, mcp: true },
   lastVerifiedDate: '2026-12-22',
 }

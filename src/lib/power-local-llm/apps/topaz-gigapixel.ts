@@ -59,6 +59,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://community.topazlabs.com/t/topaz-gigapixel-v1-5-2/106218',
   },
   verdict: 'Best for photographers and designers on Mac or Windows with a recent GPU who want a paid, subscription-based upscaler that, according to the maker, renders on their own computer and can optionally use cloud rendering; limited by the subscription price, cloud rendering sending images to the maker\'s servers, generative models needing more video memory, and quality, speed and privacy claims that PromptQuorum could not verify.',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, denoise: true, faceTools: true, hostPlugin: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-17', // release post "Topaz Gigapixel v1.5.2", Released December 17, 2026 (read 2026-12-24)
   lastUpstreamUpdateSource: 'https://community.topazlabs.com/t/topaz-gigapixel-v1-5-2/106218',

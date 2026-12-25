@@ -57,5 +57,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'alh-pro-review',
   verdict: 'Best for people who want a free, installable tool to upscale videos and images and to raise the frame rate of footage on a Windows PC or an Android phone, with the files processed on the device as the maker describes; limited by a Chinese-only website and documentation, no named company or country, advertising cards in the Windows app, a Windows installer that the maker says carries no code-signing certificate, a repository that is only a few months old, a separate paid ALH Pro Max announced for Steam, and speed, quality and privacy claims PromptQuorum could not verify.',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, denoise: true, backgroundRemoval: true, batch: true },
   lastVerifiedDate: '2026-12-24',
 }

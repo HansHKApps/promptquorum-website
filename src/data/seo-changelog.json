@@ -141981,5 +141981,145 @@
       "period": "28d to 2026-12-24"
     },
     "deployedAt": null
+  },
+  {
+    "id": "6764f3e6-9efc-4e53-a30b-bd82228d469b",
+    "slug": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "date": "2026-12-25T06:51:27.844Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Photo Editing and Upscaling Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (12 photo editing and upscaling apps)",
+    "queries": [
+      "local ai photo upscaler",
+      "upscayl vs topaz gigapixel",
+      "offline ai photo editor"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "fdfe7e0b-3486-4c44-bad1-37e208ecce84",
+    "slug": "/power-local-llm/local-ai-video-editing-compared",
+    "date": "2026-12-25T07:00:06.873Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Video Editing Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (6 AI video editing apps)",
+    "queries": [
+      "local ai video editor",
+      "open source ai video editing",
+      "ai shorts generator self hosted"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "82d8b30d-3ff3-4b3b-accc-9da4aed6eb3d",
+    "slug": "/power-local-llm/local-ai-translation-apps-compared",
+    "date": "2026-12-25T07:10:41.557Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Translation Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (5 translation apps)",
+    "queries": [
+      "local ai translator",
+      "self hosted translation api",
+      "offline browser translator"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "5f3bf4ad-c240-4a51-9ac4-43c4556488ad",
+    "slug": "/power-local-llm/local-ai-browser-sidebars-compared",
+    "date": "2026-12-25T07:20:49.228Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Browser Sidebars Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (4 AI browser sidebars)",
+    "queries": [
+      "ai sidebar with ollama",
+      "local ai browser",
+      "brave leo ollama"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4e2ba962-14f9-4b98-a59e-37c1a0804fe5",
+    "slug": "/power-local-llm/local-ai-chat-with-data-compared",
+    "date": "2026-12-25T07:27:37.301Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Chat With Your Data: Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (4 chat-with-data apps)",
+    "queries": [
+      "local ai data analysis",
+      "text to sql local llm",
+      "chat2db alternative"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0d23d5a1-9bba-40da-827e-c307cb57177a",
+    "slug": "/power-local-llm/local-ai-writing-document-apps-compared",
+    "date": "2026-12-25T07:34:11.009Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Writing, Email and Document Tools Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (3 writing, email and document tools)",
+    "queries": [
+      "local ai writing assistant",
+      "thunderbird ollama add-on",
+      "onlyoffice local ai"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7f8aa35f-c706-45af-8bcc-90bd5320db4d",
+    "slug": "/power-local-llm/local-ai-camera-smart-home-compared",
+    "date": "2026-12-25T07:40:27.525Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Camera and Smart Home Tools Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (3 camera and smart home tools)",
+    "queries": [
+      "local ai security camera",
+      "frigate vs scrypted",
+      "home assistant llm vision"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

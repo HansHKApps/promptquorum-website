@@ -59,6 +59,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.60',
   },
   verdict: 'Best for Windows users who want a free browser with an AI sidebar they can point at a local Ollama model and who accept a very young project (repository created September 2026, beta releases, Linux still a preview, commercial use needs a paid licence according to the website, while a press report says otherwise); selected tab content goes to whichever provider you choose, and PromptQuorum did not test the app hands-on.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { fullBrowser: true, pageChat: true, ollama: true, customEndpoint: true, agentMode: true, mcp: true },
   lastVerifiedDate: '2026-12-19',
   lastUpstreamUpdate: '2026-12-10', // GitHub API: repo pushed_at 2026-12-10 (latest stable release v0.1.60 of 2026-10-26, pre-release beta-0.1.62-rc2 of 2026-11-20), read 2026-12-19
   lastUpstreamUpdateSource: 'https://github.com/Loggableim/lastbrowser',

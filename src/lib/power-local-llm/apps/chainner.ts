@@ -52,5 +52,7 @@ export const app: ToolRecord = {
     ko: 'AI 업스케일, 얼굴 복원, 배경 제거 등 여러 단계를 이어 붙여 내 GPU나 CPU에서 실행하는 무료 오픈소스 노드 기반 이미지 편집기(GPL-3.0)',
   },
   reviewSlug: 'chainner-review',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, backgroundRemoval: true, batch: true },
   lastVerifiedDate: '2026-12-22',
 }

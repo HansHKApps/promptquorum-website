@@ -53,6 +53,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/brave/brave-browser/releases/tag/v1.101.68',
   },
   verdict: 'Best for people who already use the Brave browser and want a built-in assistant, with an optional desktop bring-your-own-model path to a local Ollama model; the default models run on Brave\'s servers, mobile local-model support was not confirmed and PromptQuorum did not test it hands-on.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { fullBrowser: true, pageChat: true, ollama: true, customEndpoint: true },
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-22', // GitHub release v1.101.68 of brave/brave-browser
   lastUpstreamUpdateSource: 'https://github.com/brave/brave-browser/releases/tag/v1.101.68',

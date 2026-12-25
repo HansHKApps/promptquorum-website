@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-beginner-local-llm-models",
         "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/doodlenote-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "enconvo-review",
-        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
-        "url": "/power-local-llm/enconvo-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 533,
+    "totalCount": 536,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 256,
+    "totalCount": 257,
     "capped": true
   },
   "Atomic Chat": {
@@ -2794,9 +2794,17 @@
         "url": "/power-local-llm/lastbrowser-review",
         "dateModified": "2026-12-19",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "BrowserOS": {
@@ -2808,9 +2816,17 @@
         "url": "/power-local-llm/browseros-review",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Chatbox": {
@@ -5731,6 +5747,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -5792,17 +5816,9 @@
         "url": "/power-local-llm/koboldcpp-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kuku-review",
-        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
-        "url": "/power-local-llm/kuku-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 298,
+    "totalCount": 299,
     "capped": true
   },
   "Piper TTS": {
@@ -7987,6 +8003,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -8026,7 +8050,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "AnimateDiff": {
@@ -11361,6 +11385,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictate-keyboard-review",
         "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
         "url": "/power-local-llm/dictate-keyboard-review",
@@ -11414,17 +11446,9 @@
         "url": "/power-local-llm/speakoflow-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swerve-ai-review",
-        "title": "Swerve Review: AI Story and Character Chat for iPhone and Android",
-        "url": "/power-local-llm/swerve-ai-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "FluidVoice": {
@@ -12006,9 +12030,17 @@
         "url": "/power-local-llm/llm-vision-review",
         "dateModified": "2026-12-18",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "PicoClaw": {
@@ -12053,6 +12085,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -12060,7 +12100,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Screenpipe": {
@@ -12392,9 +12432,17 @@
         "url": "/power-local-llm/pagegrok-review",
         "dateModified": "2026-12-12",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "CC Switch": {
@@ -14209,6 +14257,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kition-review",
         "title": "Kition Review: 16 Editors for You and Your AI Agent",
         "url": "/power-local-llm/kition-review",
@@ -14216,7 +14272,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "OpenShorts": {
@@ -14231,6 +14287,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -14238,7 +14302,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Lexora": {
@@ -14441,6 +14505,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lingarr-review",
         "title": "Lingarr Review: Self-Hosted Subtitle Translation with Local AI",
         "url": "/power-local-llm/lingarr-review",
@@ -14464,7 +14536,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "GameStringer": {
@@ -14476,9 +14548,17 @@
         "url": "/power-local-llm/gamestringer-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Humla": {
@@ -14824,9 +14904,17 @@
         "url": "/power-local-llm/reactive-resume-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "T3 Code": {
@@ -15827,6 +15915,62 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-chat-with-data-compared",
+        "title": "Local AI Chat With Your Data: Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-chat-with-data-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -15840,65 +15984,9 @@
         "url": "/power-local-llm/bloks-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "brainsoup-review",
-        "title": "BrainSoup Review: A Windows App for Multi-Agent AI Chat",
-        "url": "/power-local-llm/brainsoup-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chatwise-review",
-        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
-        "url": "/power-local-llm/chatwise-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dictate-keyboard-review",
-        "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
-        "url": "/power-local-llm/dictate-keyboard-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "enconvo-review",
-        "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
-        "url": "/power-local-llm/enconvo-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "feeds-fun-review",
-        "title": "Feeds Fun Review: Open-Source News Reader with LLM Tags",
-        "url": "/power-local-llm/feeds-fun-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "frona-review",
-        "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
-        "url": "/power-local-llm/frona-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gamestringer-review",
-        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
-        "url": "/power-local-llm/gamestringer-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 372,
+    "totalCount": 379,
     "capped": true
   },
   "Qdrant": {
@@ -16599,6 +16687,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -16606,7 +16702,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "OpenMontage": {
@@ -17579,6 +17675,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "on1-photo-raw-review",
         "title": "ON1 Photo RAW Review: AI RAW Editor for Mac and Windows",
         "url": "/power-local-llm/on1-photo-raw-review",
@@ -17586,7 +17690,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Aftershoot": {
@@ -17623,6 +17727,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "photomator-review",
         "title": "Photomator Review: Photo Editor With ML Tools for Mac, iPhone and iPad",
         "url": "/power-local-llm/photomator-review",
@@ -17630,7 +17742,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "ON1 Photo RAW": {
@@ -18384,9 +18496,17 @@
         "url": "/power-local-llm/brave-leo-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-browser-sidebars-compared",
+        "title": "Local AI Browser Sidebars Compared (2026)",
+        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "QwenPaw": {
@@ -18814,9 +18934,17 @@
         "url": "/power-local-llm/davinci-resolve-studio-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Raycast": {
@@ -18918,9 +19046,17 @@
         "url": "/power-local-llm/immersive-translate-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "ChatWise": {
@@ -18971,6 +19107,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-email-and-calendar-automation",
         "title": "Local AI Email Triage with Ollama and Thunderbird (2026)",
         "url": "/power-local-llm/local-llm-email-and-calendar-automation",
@@ -18978,7 +19122,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Stability Matrix": {
@@ -19053,6 +19197,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-video-review",
         "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
         "url": "/power-local-llm/topaz-video-review",
@@ -19060,7 +19212,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Upscayl": {
@@ -19071,6 +19223,14 @@
         "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
         "url": "/power-local-llm/upscayl-review",
         "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
         "tier": "about"
       },
       {
@@ -19098,7 +19258,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Topaz Gigapixel": {
@@ -19109,6 +19269,14 @@
         "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
         "url": "/power-local-llm/topaz-gigapixel-review",
         "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
         "tier": "about"
       },
       {
@@ -19128,7 +19296,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "unbagrnd": {
@@ -19140,9 +19308,17 @@
         "url": "/power-local-llm/unbagrnd-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "ALH Pro": {
@@ -19157,6 +19333,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-gigapixel-review",
         "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
         "url": "/power-local-llm/topaz-gigapixel-review",
@@ -19164,7 +19348,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Phosphene": {
@@ -19711,6 +19895,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fablecut-review",
         "title": "FableCut Review: The Browser Video Editor AI Agents Can Drive",
         "url": "/power-local-llm/fablecut-review",
@@ -19718,7 +19910,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "MioSub": {
@@ -20094,9 +20286,17 @@
         "url": "/power-local-llm/grist-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-chat-with-data-compared",
+        "title": "Local AI Chat With Your Data: Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-chat-with-data-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SilverBullet": {
@@ -20319,6 +20519,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-video-review",
         "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
         "url": "/power-local-llm/topaz-video-review",
@@ -20334,7 +20542,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Mercury CLI": {
@@ -20434,9 +20642,17 @@
         "url": "/power-local-llm/dux-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-chat-with-data-compared",
+        "title": "Local AI Chat With Your Data: Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-chat-with-data-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Media Search": {
@@ -20651,6 +20867,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -20666,7 +20890,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Topaz Video": {
@@ -20681,6 +20905,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-photo-review",
         "title": "Topaz Photo Review: AI Photo Enhancer for Mac and Windows",
         "url": "/power-local-llm/topaz-photo-review",
@@ -20688,7 +20920,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "5ire": {
@@ -20744,9 +20976,17 @@
         "url": "/power-local-llm/short-video-factory-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Kangaroo": {
@@ -20758,9 +20998,17 @@
         "url": "/power-local-llm/kangaroo-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-chat-with-data-compared",
+        "title": "Local AI Chat With Your Data: Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-chat-with-data-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "CodePilot": {
@@ -20827,6 +21075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-chat-with-data-compared",
+        "title": "Local AI Chat With Your Data: Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-chat-with-data-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "libredb-studio-review",
         "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
         "url": "/power-local-llm/libredb-studio-review",
@@ -20834,7 +21090,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Pinokio": {
@@ -21021,6 +21277,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-camera-smart-home-compared",
+        "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llm-vision-review",
         "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
         "url": "/power-local-llm/llm-vision-review",
@@ -21028,7 +21292,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "GPT Researcher": {
@@ -21144,9 +21408,17 @@
         "url": "/power-local-llm/libretranslate-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Linguist": {
@@ -21158,9 +21430,17 @@
         "url": "/power-local-llm/linguister-review",
         "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Dayflow": {
@@ -22031,6 +22311,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -22038,7 +22326,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Honey LLM": {
@@ -22970,9 +23258,17 @@
         "url": "/power-local-llm/lingarr-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "WeKnora": {
@@ -23472,9 +23768,17 @@
         "url": "/power-local-llm/onlyoffice-docs-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Agenvoy": {

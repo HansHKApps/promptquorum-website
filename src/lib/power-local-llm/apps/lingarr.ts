@@ -48,5 +48,7 @@ export const app: ToolRecord = {
     ko: 'Radarr·Sonarr 라이브러리를 위한 셀프 호스팅 자막 번역 도구로, 클라우드 API 대신 로컬 Ollama 모델이나 LibreTranslate를 쓸 수 있으며 Docker로 설치합니다',
   },
   reviewSlug: 'lingarr-review',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { localEngine: true, subtitles: true, ollama: true, apiServer: true },
   lastVerifiedDate: '2026-12-22',
 }

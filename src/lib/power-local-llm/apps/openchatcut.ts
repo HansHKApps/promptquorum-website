@@ -57,6 +57,8 @@ export const app: ToolRecord = {
     version: '0.2.18',
     versionSourceUrl: 'https://github.com/0xsline/OpenChatCut/releases/tag/v0.2.18',
   },
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { timeline: true, captions: true, voiceover: true, autoClips: true, upscaling: true, mcp: true },
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-21', // GitHub: latest commits on main 2026-12-21; Pro 6.2.0 published 2026-12-21 (openchatcut.com/download)
   lastUpstreamUpdateSource: 'https://github.com/0xsline/OpenChatCut/commits/main',
