@@ -11,6 +11,7 @@
 // with no segments yet render only the common columns until their pilot defines them.
 
 import type { CategoryGroupKey, CategorySubKey, InterfaceKey } from './categories'
+import type { CompareUiKey } from '../compare-i18n'
 
 export type CompareAttributeKind = 'boolean' | 'text' | 'number' | 'list'
 
@@ -39,6 +40,15 @@ export interface CompareSegment {
   subs: CategorySubKey[]
   /** Optional: also require the tool to be delivered through one of these interfaces (desktop/mobile/web/cli/…). */
   interfaces?: InterfaceKey[]
+  /**
+   * Slug of a topic comparison page of its own (2026-12-25). Such a segment is NOT part of the group guide:
+   * it renders only on that page, and cards and reviews of its tools link there.
+   */
+  article?: string
+  /** With `article`: the exact tool slugs the page compares (the owner's list), instead of selecting by `subs`. */
+  tools?: string[]
+  /** With `article`: key of the localized segment label in compare-i18n.ts. */
+  labelKey?: CompareUiKey
   attributes: CompareAttribute[]
 }
 
@@ -54,6 +64,56 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // Document chat, notes and search tools in this group are compared in the knowledge-retrieval segments (they select tools by category key, not by group).
   'documents-research': [
     {
+      key: 'writing-documents',
+      label: 'Writing, email and documents',
+      subs: ['writing-email'],
+      article: 'local-ai-writing-document-apps-compared',
+      tools: ['onlyoffice-docs', 'reactive-resume', 'thunderai'],
+      labelKey: 'segWriting',
+      attributes: [
+        { key: 'documentEditor', label: 'Edits office documents', kind: 'boolean' },
+        { key: 'emailTools', label: 'Email assistance', kind: 'boolean' },
+        { key: 'resumeBuilder', label: 'Resumes and cover letters', kind: 'boolean' },
+        { key: 'summarize', label: 'Summaries', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'customEndpoint', label: 'OpenAI-compatible endpoints', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'chat-with-data',
+      label: 'Chat with your data',
+      subs: ['chat-with-data'],
+      article: 'local-ai-chat-with-data-compared',
+      tools: ['chat2db', 'dux', 'grist', 'kangaroo'],
+      labelKey: 'segChatData',
+      attributes: [
+        { key: 'naturalQuery', label: 'Ask in plain language', kind: 'boolean' },
+        { key: 'localLlm', label: 'Works with local LLMs', kind: 'boolean' },
+        { key: 'databases', label: 'Connects to database servers', kind: 'boolean' },
+        { key: 'dataFiles', label: 'Opens CSV / Excel files', kind: 'boolean' },
+        { key: 'charts', label: 'Charts or dashboards', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'translation',
+      label: 'Translation',
+      subs: ['translation'],
+      article: 'local-ai-translation-apps-compared',
+      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister'],
+      labelKey: 'segTranslation',
+      attributes: [
+        { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },
+        { key: 'webPages', label: 'Web page translation', kind: 'boolean' },
+        { key: 'documents', label: 'Document / file translation', kind: 'boolean' },
+        { key: 'subtitles', label: 'Subtitle translation', kind: 'boolean' },
+        { key: 'games', label: 'Video game translation', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'apiServer', label: 'Local API server', kind: 'boolean' },
+      ],
+    },
+    {
       key: 'document-parsing',
       label: 'Document parsing & OCR',
       subs: ['ocr-document-parsing'],
@@ -68,7 +128,24 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       ],
     },
   ],
-  'photos-cameras-home': [],
+  'photos-cameras-home': [
+    {
+      key: 'cameras-smart-home',
+      label: 'Cameras and smart home',
+      subs: ['security-cameras-nvr'],
+      article: 'local-ai-camera-smart-home-compared',
+      tools: ['frigate', 'scrypted', 'llm-vision'],
+      labelKey: 'segCameras',
+      attributes: [
+        { key: 'objectDetection', label: 'Built-in object detection', kind: 'boolean' },
+        { key: 'recording', label: 'Video recording (NVR)', kind: 'boolean' },
+        { key: 'aiSummaries', label: 'AI event descriptions', kind: 'boolean' },
+        { key: 'localLlm', label: 'Works with local LLMs', kind: 'boolean' },
+        { key: 'homeAssistant', label: 'Home Assistant integration', kind: 'boolean' },
+        { key: 'homeKit', label: 'Apple HomeKit support', kind: 'boolean' },
+      ],
+    },
+  ],
   'llmops-security': [],
   'hardware-edge': [],
   // Pilot category — attributes are proposals until each is confirmed against the tools' reviews.
@@ -112,6 +189,40 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // Pilot 2. Editing & upscaling (Real-ESRGAN, FunClip) is intentionally not a segment: two unrelated
   // tools with nothing in common to compare. Tools without their own review are not in the table.
   'images-video': [
+    {
+      key: 'ai-video-editing',
+      label: 'AI video editing',
+      subs: ['video-editing'],
+      article: 'local-ai-video-editing-compared',
+      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video'],
+      labelKey: 'segVideoEdit',
+      attributes: [
+        { key: 'timeline', label: 'Timeline editor', kind: 'boolean' },
+        { key: 'captions', label: 'Captions / transcription', kind: 'boolean' },
+        { key: 'voiceover', label: 'AI voiceover or dubbing', kind: 'boolean' },
+        { key: 'autoClips', label: 'Short clips from long video', kind: 'boolean' },
+        { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },
+        { key: 'batch', label: 'Batch processing', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
+      key: 'photo-editing',
+      label: 'Photo editing & upscaling',
+      subs: ['editing-upscaling'],
+      article: 'local-ai-photo-editing-upscaling-compared',
+      tools: ['ai-cutoutwerk', 'alh-pro', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl'],
+      labelKey: 'segPhotoEdit',
+      attributes: [
+        { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },
+        { key: 'denoise', label: 'Noise reduction', kind: 'boolean' },
+        { key: 'backgroundRemoval', label: 'Background removal', kind: 'boolean' },
+        { key: 'faceTools', label: 'Face restore or enhance', kind: 'boolean' },
+        { key: 'objectRemoval', label: 'Object removal', kind: 'boolean' },
+        { key: 'batch', label: 'Batch processing', kind: 'boolean' },
+        { key: 'hostPlugin', label: 'Plug-in for other editors', kind: 'boolean' },
+      ],
+    },
     {
       key: 'image-video-generation',
       label: 'Image & video generation',
@@ -241,6 +352,22 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // Pilot 5. general-chat-clients is split by interface (desktop / mobile / web+CLI) because those are different products;
   // a tool delivered through several interfaces appears in each matching segment.
   'chat-assistants': [
+    {
+      key: 'browser-sidebars',
+      label: 'AI browser sidebars',
+      subs: ['browser-sidebars'],
+      article: 'local-ai-browser-sidebars-compared',
+      tools: ['brave-leo', 'browseros', 'lastbrowser', 'pagegrok'],
+      labelKey: 'segBrowserAi',
+      attributes: [
+        { key: 'fullBrowser', label: 'Complete browser', kind: 'boolean' },
+        { key: 'pageChat', label: 'Ask about the open page', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'customEndpoint', label: 'OpenAI-compatible endpoints', kind: 'boolean' },
+        { key: 'agentMode', label: 'Agent mode (multi-step edits)', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
     {
       key: 'desktop-chat',
       label: 'Desktop chat apps',

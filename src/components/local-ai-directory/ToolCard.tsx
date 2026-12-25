@@ -118,7 +118,7 @@ export function ToolCard({
   const count = articleCount(app.name)
   const review = featureReviewUrl(app.slug, lang)
   const handsOn = handsOnTestUrl(app.slug, lang)
-  const guide = guideForCategories(app.categories, lang)
+  const guide = guideForCategories(app.categories, lang, app.slug)
   const guideHref = guide ? `${lang === 'en' ? '' : `/${lang}`}/power-local-llm/${guide.slug}` : null
   const lastUpdatedIso = app.lastVerifiedDate ?? app.addedDate
   const lastUpdatedLabel = lastUpdatedIso ? formatDisplayDate(lastUpdatedIso, lang) : null

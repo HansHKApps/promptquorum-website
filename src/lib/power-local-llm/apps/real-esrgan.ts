@@ -34,6 +34,8 @@ export const app: ToolRecord = {
     ko: '고품질 이미지 확대를 위한 AI 업스케일러 — 2022년 이후 릴리스 없음(4년 이상)',
   },
   reviewSlug: 'real-esrgan-ai-image-upscaler-review', // dedicated PromptQuorum review — pinned to #1 in the article index
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, denoise: true, faceTools: true, batch: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
   lastUpstreamUpdate: '2024-08-06', // GitHub pushed_at, read 2026-12-12 (latest release v0.3.0, 2022-09-20)
   lastUpstreamUpdateSource: 'https://github.com/xinntao/Real-ESRGAN',

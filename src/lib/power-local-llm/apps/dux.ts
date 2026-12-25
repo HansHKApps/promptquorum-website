@@ -52,5 +52,7 @@ export const app: ToolRecord = {
     ko: 'Mac과 Windows용 무료 MIT DuckDB 데스크톱 앱으로, 로컬 AI 모델이 CSV, Parquet, Excel 파일에 대한 질문에 답합니다. 프로젝트에 따르면 텔레메트리와 계정이 없습니다',
   },
   reviewSlug: 'dux-review',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { naturalQuery: true, localLlm: true, dataFiles: true, charts: true },
   lastVerifiedDate: '2026-12-22',
 }

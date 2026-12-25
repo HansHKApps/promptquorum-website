@@ -57,6 +57,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary',
   },
   verdict: 'Best for editors, colourists and photographers who want the maker\'s DaVinci Neural Engine AI tools inside a full professional suite and accept a paid, closed-source licence; limited by maker pages that do not say where every AI tool runs or whether all work offline, connected AI assistants whose processing location is not stated, and behaviour that PromptQuorum has not tested.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { timeline: true, upscaling: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-14', // 21.2.2 per press reports; the maker's release-notes summary lists it undated, readme 21.2 is dated 2026-11-04
   lastUpstreamUpdateSource: 'https://www.blackmagicdesign.com/support/partial/llm-release-notes-summary',

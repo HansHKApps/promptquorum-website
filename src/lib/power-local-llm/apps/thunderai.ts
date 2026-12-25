@@ -52,6 +52,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/micz/ThunderAI/releases/tag/v5.3.0',
   },
   verdict: 'Best for Thunderbird users who want AI help with email and are willing to pick a provider: a local Ollama or OpenAI-compatible server if you want mail to stay on your own machine, according to the maker, or a cloud provider if you do not; limited by the fact that the add-on has no model of its own, that cloud options send email content to that provider, and that behaviour is not hands-on tested by PromptQuorum.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { emailTools: true, summarize: true, ollama: true, customEndpoint: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-19', // newer of release v5.3.0 (2026-11-28) and the last commit on the default branch main (2026-12-19, PRIVACY.md); GitHub API read 2026-12-24
   lastUpstreamUpdateSource: 'https://github.com/micz/ThunderAI/commits/main',

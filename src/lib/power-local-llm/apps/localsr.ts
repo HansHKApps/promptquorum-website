@@ -56,5 +56,7 @@ export const app: ToolRecord = {
     ko: 'Mac, Windows, Linux용 무료 오픈소스 AI 이미지·동영상 업스케일러(AGPL-3.0, 베타)로 iPhone·Android 앱도 있습니다. 모델은 내 컴퓨터에서 오프라인으로 실행되며, 개발자에 따르면 계정과 업로드가 없습니다',
   },
   reviewSlug: 'localsr-review',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, denoise: true, faceTools: true, batch: true },
   lastVerifiedDate: '2026-12-22',
 }

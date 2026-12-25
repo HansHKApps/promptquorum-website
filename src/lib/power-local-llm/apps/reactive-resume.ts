@@ -72,6 +72,8 @@ export const app: ToolRecord = {
   verdict: 'Best for job seekers who want a free, open-source resume and cover-letter builder with PDF, Word, Markdown and JSON export that they can use online or self-host; according to its privacy policy, the optional AI assistant sends your document content to the provider you connect, an account is needed to build and download, and PromptQuorum has not tested it.',
   hqCountry: 'DE',
   hqCountrySource: 'https://docs.rxresu.me/legal/terms-of-service',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { resumeBuilder: true, ollama: true, customEndpoint: true, mcp: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-23', // GitHub API: last commit on main 2026-12-23T13:01Z, read 2026-12-23; latest release v6.1.3 published 2026-12-17
   lastUpstreamUpdateSource: 'https://github.com/reactive-resume/reactive-resume (last commit 2026-12-23; latest release v6.1.3, 2026-12-17)',

@@ -60,6 +60,8 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for Mac and Windows photographers who want one RAW editor with AI tools that Skylum says work offline, bought as a one-time plan; limits: closed source, activation needs an internet connection, three generative AI features need a connection and, per the privacy policy, send the photo to third-party AI providers, AI tools and generative features are included for one year and then need Luminar Prime, and PromptQuorum did not test anything hands-on.',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, denoise: true, backgroundRemoval: true, faceTools: true, objectRemoval: true, batch: true, hostPlugin: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-23', // Mac App Store build 1.29.10 (iTunes lookup currentVersionReleaseDate); maker release notes page lists Luminar 1.29.3 on 2026-12-22
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/luminar-photo-editor/id1584373150',

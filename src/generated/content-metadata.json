@@ -181,7 +181,7 @@
       ]
     },
     "best-beginner-local-llm-models": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": "2026-12-12",
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -288,7 +288,7 @@
       ]
     },
     "local-llm-security-privacy-checklist": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -439,7 +439,7 @@
       ]
     },
     "best-local-llms-for-coding": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -525,7 +525,7 @@
       "images": []
     },
     "llm-quantization-explained": {
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-24",
       "lastFactChecked": "2026-12-12",
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1943,7 +1943,7 @@
       "images": []
     },
     "best-laptops-local-llm": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -3508,7 +3508,7 @@
       "images": []
     },
     "nvidia-dgx-spark-local-ai-workstation": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -3526,7 +3526,7 @@
       "images": []
     },
     "amd-ryzen-ai-halo-local-ai-workstation": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-10-31",
       "hasSections": true,
@@ -7556,7 +7556,7 @@
       "images": []
     },
     "vast-ai-review": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-11-22",
       "hasSections": true,
@@ -8096,7 +8096,7 @@
       "images": []
     },
     "lemonade-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -9396,6 +9396,132 @@
       ],
       "images": []
     },
+    "local-ai-photo-editing-upscaling-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-ai-video-editing-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-ai-translation-apps-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-ai-browser-sidebars-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-ai-chat-with-data-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-ai-writing-document-apps-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "local-ai-camera-smart-home-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "local-pdf-parsers-compared": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
@@ -9757,7 +9883,7 @@
       "images": []
     },
     "pocketpal-ai-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -10009,7 +10135,7 @@
       "images": []
     },
     "koboldcpp-review": {
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10387,7 +10513,7 @@
       "images": []
     },
     "stableswarmui-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10675,7 +10801,7 @@
       "images": []
     },
     "swerve-ai-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -14041,7 +14167,7 @@
       "images": []
     },
     "strata-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -16057,7 +16183,7 @@
       "images": []
     },
     "tgpt-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -16327,7 +16453,7 @@
       "images": []
     },
     "rakugo-review": {
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-16",
       "hasSections": true,
@@ -16795,7 +16921,7 @@
       "images": []
     },
     "stable-diffusion-forge-review": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -22502,7 +22628,7 @@
       "images": []
     },
     "best-zigbee-thread-dongles-2027": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,

@@ -57,6 +57,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/translate-tools/linguist/releases/latest',
   },
   verdict: 'Best for Chrome and Firefox users who read foreign-language sites and want a free, open-source translator where they choose between cloud services, the built-in Bergamot offline translator and a local server such as LibreTranslate or Ollama; limited by a Google translator as the default, telemetry added in 7.1.0 next to a site that says it collects no user data, disagreeing license files, no image translation, and an offline translator limited to 11 languages in the source code; no main-branch change since 4 September 2026, and offline quality that PromptQuorum did not test.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { localEngine: true, webPages: true, subtitles: true },
   lastVerifiedDate: '2026-12-13',
   lastUpstreamUpdate: '2026-09-04', // GitHub: newer of release v7.1.0 (2026-08-07) and the newest commit on the default branch (2026-09-04T14:59:55Z); read again 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/translate-tools/linguist',

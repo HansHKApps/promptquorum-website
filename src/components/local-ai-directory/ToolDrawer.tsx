@@ -178,7 +178,7 @@ export function ToolDrawer({
   const [licenseModalOpen, setLicenseModalOpen] = useState(false)
   const featureReview = app ? featureReviewUrl(app.slug, lang) : null
   const handsOn = app ? handsOnTestUrl(app.slug, lang) : null
-  const guide = app ? guideForCategories(app.categories, lang) : null
+  const guide = app ? guideForCategories(app.categories, lang, app.slug) : null
   const guideHref = guide ? `${lang === 'en' ? '' : `/${lang}`}/power-local-llm/${guide.slug}` : null
 
   const STATUS_LABEL: Record<ToolRecord['status'], string> = {

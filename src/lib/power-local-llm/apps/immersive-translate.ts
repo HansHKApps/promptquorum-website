@@ -59,6 +59,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/immersive-translate/immersive-translate/releases/tag/v1.36.6',
   },
   verdict: 'Best for readers of foreign-language pages, PDFs and subtitles who want a bilingual view and are fine choosing their own engine, with a documented Ollama connection if you already run it; limited by text going to the engine you pick (cloud services included), PDFs going to a third-party provider, Local Translation described in one release-note line, an unclear plan requirement for Ollama, closed source, and claims PromptQuorum could not test.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { webPages: true, documents: true, subtitles: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-22', // GitHub release v1.36.6, read 2026-12-24
   lastUpstreamUpdateSource: 'https://github.com/immersive-translate/immersive-translate/releases/tag/v1.36.6',

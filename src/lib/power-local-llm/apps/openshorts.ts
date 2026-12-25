@@ -64,6 +64,8 @@ export const app: ToolRecord = {
   reviewSlug: 'openshorts-review',
   verdict:
     'Best for creators, podcasters and developers who want an open-source alternative to hosted clip tools and can either self-host with Docker or accept the hosted cloud; limited by a default dependency on Google Gemini for moment picking (a local LLM replaces only part of it), no tagged releases, and no hands-on testing by PromptQuorum.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { captions: true, voiceover: true, autoClips: true, mcp: true },
   lastVerifiedDate: '2026-11-20',
   lastUpstreamUpdate: '2026-12-10', // GitHub release/last commit, read 2026-12-11
   lastUpstreamUpdateSource: 'https://github.com/mutonby/openshorts/commits',

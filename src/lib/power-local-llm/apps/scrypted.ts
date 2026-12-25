@@ -62,6 +62,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/koush/nvr.scrypted.app/releases/tag/v0.147.1',
   },
   verdict: 'Best for people with local RTSP/ONVIF cameras who want them in HomeKit, Google Home or Home Assistant and are willing to pay for the NVR and desktop app; it is a video platform, not an LLM app, so local AI is limited to detection and optional AI Summaries that need 12 GB of VRAM or 16 GB of Apple Silicon memory for local models, and PromptQuorum could not test any of it.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { objectDetection: true, recording: true, aiSummaries: true, localLlm: true, homeAssistant: true, homeKit: true },
   lastVerifiedDate: '2026-11-01',
   lastUpstreamUpdate: '2026-11-01', // GitHub API: koush/scrypted pushed_at 2026-11-01 (latest release tag v0.147.0 2026-09-13; desktop app v0.147.1 2026-09-19), read 2026-11-01
   lastUpstreamUpdateSource: 'https://github.com/koush/scrypted',

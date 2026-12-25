@@ -57,6 +57,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://apps.apple.com/us/app/pixelmator-pro-edit-images/id6746662575',
   },
   verdict: 'Best for Mac and iPad users who want one image editor with the machine learning-powered tools Apple lists (background removal, upscaling, noise removal, selections) and who accept that Apple does not say where those tools run, that the generative features go to third-party cloud providers and need an Apple Creator Studio subscription, and that PromptQuorum has not tested anything hands-on.',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, denoise: true, backgroundRemoval: true, objectRemoval: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-11-18', // App Store version history, Pixelmator Pro: Edit Images 5.0 (iTunes lookup currentVersionReleaseDate 2026-11-18), read 2026-12-24
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/pixelmator-pro-edit-images/id6746662575',
