@@ -1161,6 +1161,38 @@ import { app as app_voxta } from './apps/voxta'
 import { app as app_offlinegpt } from './apps/offlinegpt'
 import { app as app_lemolm } from './apps/lemolm'
 import { app as app_m1k3 } from './apps/m1k3'
+import { app as app_kun } from './apps/kun'
+import { app as app_minuspod } from './apps/minuspod'
+import { app as app_lonelynathan } from './apps/lonelynathan'
+import { app as app_draggy } from './apps/draggy'
+import { app as app_uniquechat } from './apps/uniquechat'
+import { app as app_captionshaper } from './apps/captionshaper'
+import { app as app_diction } from './apps/diction'
+import { app as app_screenmind } from './apps/screenmind'
+import { app as app_toshllm } from './apps/toshllm'
+import { app as app_alzeo } from './apps/alzeo'
+import { app as app_reelsaw } from './apps/reelsaw'
+import { app as app_reply_better_ai } from './apps/reply-better-ai'
+import { app as app_nosia } from './apps/nosia'
+import { app as app_tonguetype } from './apps/tonguetype'
+import { app as app_openwhisper } from './apps/openwhisper'
+import { app as app_blitztext } from './apps/blitztext'
+import { app as app_enviouswispr } from './apps/enviouswispr'
+import { app as app_turbollm } from './apps/turbollm'
+import { app as app_shiyin } from './apps/shiyin'
+import { app as app_kokon } from './apps/kokon'
+import { app as app_dodaios } from './apps/dodaios'
+import { app as app_pibot } from './apps/pibot'
+import { app as app_hitoku_draft } from './apps/hitoku-draft'
+import { app as app_joanium } from './apps/joanium'
+import { app as app_quo } from './apps/quo'
+import { app as app_tierlm } from './apps/tierlm'
+import { app as app_deskdive } from './apps/deskdive'
+import { app as app_openskydive } from './apps/openskydive'
+import { app as app_mlx_studio } from './apps/mlx-studio'
+import { app as app_backglance } from './apps/backglance'
+import { app as app_grux_ai } from './apps/grux-ai'
+import { app as app_inferpal } from './apps/inferpal'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2310,6 +2342,38 @@ export const localAiApps: ToolRecord[] = [
   app_offlinegpt,
   app_lemolm,
   app_m1k3,
+  app_kun,
+  app_minuspod,
+  app_lonelynathan,
+  app_draggy,
+  app_uniquechat,
+  app_captionshaper,
+  app_diction,
+  app_screenmind,
+  app_toshllm,
+  app_alzeo,
+  app_reelsaw,
+  app_reply_better_ai,
+  app_nosia,
+  app_tonguetype,
+  app_openwhisper,
+  app_blitztext,
+  app_enviouswispr,
+  app_turbollm,
+  app_shiyin,
+  app_kokon,
+  app_dodaios,
+  app_pibot,
+  app_hitoku_draft,
+  app_joanium,
+  app_quo,
+  app_tierlm,
+  app_deskdive,
+  app_openskydive,
+  app_mlx_studio,
+  app_backglance,
+  app_grux_ai,
+  app_inferpal,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

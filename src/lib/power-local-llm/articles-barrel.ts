@@ -1276,6 +1276,38 @@ import { article as a_voxta_review } from './articles/voxta-review'
 import { article as a_offlinegpt_review } from './articles/offlinegpt-review'
 import { article as a_lemolm_review } from './articles/lemolm-review'
 import { article as a_m1k3_review } from './articles/m1k3-review'
+import { article as a_kun_review } from './articles/kun-review'
+import { article as a_minuspod_review } from './articles/minuspod-review'
+import { article as a_lonelynathan_review } from './articles/lonelynathan-review'
+import { article as a_draggy_review } from './articles/draggy-review'
+import { article as a_uniquechat_review } from './articles/uniquechat-review'
+import { article as a_captionshaper_review } from './articles/captionshaper-review'
+import { article as a_diction_review } from './articles/diction-review'
+import { article as a_screenmind_review } from './articles/screenmind-review'
+import { article as a_toshllm_review } from './articles/toshllm-review'
+import { article as a_alzeo_review } from './articles/alzeo-review'
+import { article as a_reelsaw_review } from './articles/reelsaw-review'
+import { article as a_reply_better_ai_review } from './articles/reply-better-ai-review'
+import { article as a_nosia_review } from './articles/nosia-review'
+import { article as a_tonguetype_review } from './articles/tonguetype-review'
+import { article as a_openwhisper_review } from './articles/openwhisper-review'
+import { article as a_blitztext_review } from './articles/blitztext-review'
+import { article as a_enviouswispr_review } from './articles/enviouswispr-review'
+import { article as a_turbollm_review } from './articles/turbollm-review'
+import { article as a_shiyin_review } from './articles/shiyin-review'
+import { article as a_kokon_review } from './articles/kokon-review'
+import { article as a_dodaios_review } from './articles/dodaios-review'
+import { article as a_pibot_review } from './articles/pibot-review'
+import { article as a_hitoku_draft_review } from './articles/hitoku-draft-review'
+import { article as a_joanium_review } from './articles/joanium-review'
+import { article as a_quo_review } from './articles/quo-review'
+import { article as a_tierlm_review } from './articles/tierlm-review'
+import { article as a_deskdive_review } from './articles/deskdive-review'
+import { article as a_openskydive_review } from './articles/openskydive-review'
+import { article as a_mlx_studio_review } from './articles/mlx-studio-review'
+import { article as a_backglance_review } from './articles/backglance-review'
+import { article as a_grux_ai_review } from './articles/grux-ai-review'
+import { article as a_inferpal_review } from './articles/inferpal-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2589,6 +2621,38 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'offlinegpt-review': a_offlinegpt_review,
   'lemolm-review': a_lemolm_review,
   'm1k3-review': a_m1k3_review,
+  'kun-review': a_kun_review,
+  'minuspod-review': a_minuspod_review,
+  'lonelynathan-review': a_lonelynathan_review,
+  'draggy-review': a_draggy_review,
+  'uniquechat-review': a_uniquechat_review,
+  'captionshaper-review': a_captionshaper_review,
+  'diction-review': a_diction_review,
+  'screenmind-review': a_screenmind_review,
+  'toshllm-review': a_toshllm_review,
+  'alzeo-review': a_alzeo_review,
+  'reelsaw-review': a_reelsaw_review,
+  'reply-better-ai-review': a_reply_better_ai_review,
+  'nosia-review': a_nosia_review,
+  'tonguetype-review': a_tonguetype_review,
+  'openwhisper-review': a_openwhisper_review,
+  'blitztext-review': a_blitztext_review,
+  'enviouswispr-review': a_enviouswispr_review,
+  'turbollm-review': a_turbollm_review,
+  'shiyin-review': a_shiyin_review,
+  'kokon-review': a_kokon_review,
+  'dodaios-review': a_dodaios_review,
+  'pibot-review': a_pibot_review,
+  'hitoku-draft-review': a_hitoku_draft_review,
+  'joanium-review': a_joanium_review,
+  'quo-review': a_quo_review,
+  'tierlm-review': a_tierlm_review,
+  'deskdive-review': a_deskdive_review,
+  'openskydive-review': a_openskydive_review,
+  'mlx-studio-review': a_mlx_studio_review,
+  'backglance-review': a_backglance_review,
+  'grux-ai-review': a_grux_ai_review,
+  'inferpal-review': a_inferpal_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
