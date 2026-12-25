@@ -780,6 +780,20 @@ import { app as app_dictus_desktop } from './apps/dictus-desktop'
 import { app as app_aiden } from './apps/aiden'
 import { app as app_riffado } from './apps/riffado'
 import { app as app_ownpilot } from './apps/ownpilot'
+import { app as app_new_api } from './apps/new-api'
+import { app as app_hindsight } from './apps/hindsight'
+import { app as app_kestra } from './apps/kestra'
+import { app as app_nanoclaw } from './apps/nanoclaw'
+import { app as app_vibe_trading } from './apps/vibe-trading'
+import { app as app_daily_stock_analysis } from './apps/daily-stock-analysis'
+import { app as app_moneyprinterturbo } from './apps/moneyprinterturbo'
+import { app as app_deeptutor } from './apps/deeptutor'
+import { app as app_ocrmypdf } from './apps/ocrmypdf'
+import { app as app_openmaic } from './apps/openmaic'
+import { app as app_open_design } from './apps/open-design'
+import { app as app_opencodereview } from './apps/opencodereview'
+import { app as app_oh_my_pi } from './apps/oh-my-pi'
+import { app as app_aionui } from './apps/aionui'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1548,6 +1562,20 @@ export const localAiApps: ToolRecord[] = [
   app_aiden,
   app_riffado,
   app_ownpilot,
+  app_new_api,
+  app_hindsight,
+  app_kestra,
+  app_nanoclaw,
+  app_vibe_trading,
+  app_daily_stock_analysis,
+  app_moneyprinterturbo,
+  app_deeptutor,
+  app_ocrmypdf,
+  app_openmaic,
+  app_open_design,
+  app_opencodereview,
+  app_oh_my_pi,
+  app_aionui,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -51,9 +51,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "daily-stock-analysis-review",
+        "title": "Daily Stock Analysis Review: Mac App Not Notarized",
+        "url": "/power-local-llm/daily-stock-analysis-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "inference-gateway-review",
         "title": "Inference Gateway Review: Check the Login Settings First",
         "url": "/power-local-llm/inference-gateway-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kestra-review",
+        "title": "Kestra Review: Set a Model Before You Use Copilot",
+        "url": "/power-local-llm/kestra-review",
         "dateModified": "2026-12-25",
         "tier": "about"
       },
@@ -64,25 +80,9 @@
         "url": "/power-local-llm/lithe-review",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-browser-sidebars-compared",
-        "title": "Local AI Browser Sidebars Compared (2026)",
-        "url": "/power-local-llm/local-ai-browser-sidebars-compared",
-        "dateModified": "2026-12-25",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "marbor-review",
-        "title": "Marbor Review: Check What Is Validated Before You Deploy",
-        "url": "/power-local-llm/marbor-review",
-        "dateModified": "2026-12-25",
-        "tier": "about"
       }
     ],
-    "totalCount": 599,
+    "totalCount": 611,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 257,
+    "totalCount": 259,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 163,
+    "totalCount": 165,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 279,
+    "totalCount": 284,
     "capped": true
   },
   "Atomic Chat": {
@@ -3100,7 +3100,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 59,
+    "totalCount": 60,
     "capped": true
   },
   "Atlarix": {
@@ -3630,7 +3630,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 57,
     "capped": true
   },
   "ShellGPT": {
@@ -4223,6 +4223,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "deeptutor-review",
+        "title": "DeepTutor Desktop Is a Preview: Check Before Install",
+        "url": "/power-local-llm/deeptutor-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-rag-tools-for-business-documents",
         "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
         "url": "/power-local-llm/best-rag-tools-for-business-documents",
@@ -4284,17 +4292,9 @@
         "url": "/power-local-llm/txtai-embedded-vector-database-review",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-rag-tools",
-        "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
-        "url": "/local-llms/best-local-rag-tools",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 32,
+    "totalCount": 33,
     "capped": true
   },
   "Haystack": {
@@ -5470,7 +5470,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 36,
+    "totalCount": 37,
     "capped": true
   },
   "OpenHuman": {
@@ -5789,22 +5789,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "writher-review",
-        "title": "WritHer Download Is Older Than Its README: Check First",
-        "url": "/power-local-llm/writher-review",
+        "slug": "moneyprinterturbo-review",
+        "title": "MoneyPrinterTurbo: Check the Music Before You Post",
+        "url": "/power-local-llm/moneyprinterturbo-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "localtext2voice-review",
-        "title": "LocalText2Voice Review: Free Text-to-Speech for Audiobooks",
-        "url": "/power-local-llm/localtext2voice-review",
-        "dateModified": "2026-12-24",
+        "slug": "writher-review",
+        "title": "WritHer Download Is Older Than Its README: Check First",
+        "url": "/power-local-llm/writher-review",
+        "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 25,
+    "totalCount": 26,
     "capped": true
   },
   "Voz": {
@@ -5890,7 +5890,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 346,
+    "totalCount": 348,
     "capped": true
   },
   "Piper TTS": {
@@ -9136,9 +9136,17 @@
         "url": "/power-local-llm/vane-review",
         "dateModified": "2026-09-14",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "openmaic-review",
+        "title": "OpenMAIC: Set an Access Code Before You Share It",
+        "url": "/power-local-llm/openmaic-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Foundry Local": {
@@ -9327,6 +9335,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-design-review",
+        "title": "OpenDesign Review: Check Telemetry Before You Install",
+        "url": "/power-local-llm/open-design-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tgpt-review",
         "title": "tgpt Review: AI in Your Terminal, No API Key Required",
         "url": "/power-local-llm/tgpt-review",
@@ -9372,17 +9388,9 @@
         "url": "/power-local-llm/pooled-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "t3-code-review",
-        "title": "T3 Code Review: Open-Source Interface for Coding Agents",
-        "url": "/power-local-llm/t3-code-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 63,
+    "totalCount": 67,
     "capped": true
   },
   "MaxKB": {
@@ -10012,7 +10020,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 17,
+    "totalCount": 18,
     "capped": true
   },
   "Docker Model Runner": {
@@ -10750,7 +10758,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 37,
+    "totalCount": 38,
     "capped": true
   },
   "multica": {
@@ -10848,9 +10856,17 @@
         "url": "/power-local-llm/my-virtual-office-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "nanoclaw-review",
+        "title": "NanoClaw Review: Claude by Default, Ollama Is Extra",
+        "url": "/power-local-llm/nanoclaw-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Vane (formerly Perplexica)": {
@@ -12390,9 +12406,17 @@
         "url": "/power-local-llm/dyad-review",
         "dateModified": "2026-11-18",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-design-review",
+        "title": "OpenDesign Review: Check Telemetry Before You Install",
+        "url": "/power-local-llm/open-design-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "GenOffice": {
@@ -13534,9 +13558,17 @@
         "url": "/power-local-llm/presenton-review",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-design-review",
+        "title": "OpenDesign Review: Check Telemetry Before You Install",
+        "url": "/power-local-llm/open-design-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Buzz": {
@@ -14499,6 +14531,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "hindsight-review",
+        "title": "Hindsight Review: The Server Starts Without a Login",
+        "url": "/power-local-llm/hindsight-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "xberg-review",
         "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
         "url": "/power-local-llm/xberg-review",
@@ -14506,7 +14546,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Cognira": {
@@ -14679,6 +14719,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "moneyprinterturbo-review",
+        "title": "MoneyPrinterTurbo: Check the Music Before You Post",
+        "url": "/power-local-llm/moneyprinterturbo-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -14686,7 +14734,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Lexora": {
@@ -15687,6 +15735,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-design-review",
+        "title": "OpenDesign Review: Check Telemetry Before You Install",
+        "url": "/power-local-llm/open-design-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "torrix-review",
         "title": "Torrix: Approving Agent Actions Needs a Paid Edition",
         "url": "/power-local-llm/torrix-review",
@@ -15716,17 +15772,9 @@
         "url": "/power-local-llm/weknora-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "plano-review",
-        "title": "Plano Review: The Envoy-Based AI Proxy for Agentic Apps",
-        "url": "/power-local-llm/plano-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "little-coder": {
@@ -16506,7 +16554,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 431,
+    "totalCount": 433,
     "capped": true
   },
   "Qdrant": {
@@ -20285,6 +20333,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vibe-trading-review",
+        "title": "Vibe-Trading Review: Broker Trading Is Experimental",
+        "url": "/power-local-llm/vibe-trading-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -20338,17 +20394,9 @@
         "url": "/power-local-llm/audiototext-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "captain-memo-review",
-        "title": "Captain Memo Review: Some Defaults Use Cloud Services",
-        "url": "/power-local-llm/captain-memo-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 17,
+    "totalCount": 19,
     "capped": true
   },
   "open-wispr": {
@@ -21989,6 +22037,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "deeptutor-review",
+        "title": "DeepTutor Desktop Is a Preview: Check Before Install",
+        "url": "/power-local-llm/deeptutor-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "openmaic-review",
+        "title": "OpenMAIC: Set an Access Code Before You Share It",
+        "url": "/power-local-llm/openmaic-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "stella-review",
         "title": "Stella on a Local Model: Check Chat Attachments First",
         "url": "/power-local-llm/stella-review",
@@ -22012,7 +22076,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 7,
     "capped": false
   },
   "Kotaemon": {
@@ -22469,6 +22533,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ocrmypdf-review",
+        "title": "OCRmyPDF: Use It Only on PDFs You Trust, Docs Say",
+        "url": "/power-local-llm/ocrmypdf-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "omit-redact-review",
         "title": "Omit Redact: No Legal Entity Named in Its Privacy Policy",
         "url": "/power-local-llm/omit-redact-review",
@@ -22476,7 +22548,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "StratoSort": {
@@ -22853,6 +22925,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ocrmypdf-review",
+        "title": "OCRmyPDF: Use It Only on PDFs You Trust, Docs Say",
+        "url": "/power-local-llm/ocrmypdf-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "deeix-chat-review",
         "title": "DEEIX Chat Review: Self-Hosted Multi-User AI Workspace",
         "url": "/power-local-llm/deeix-chat-review",
@@ -22874,17 +22954,9 @@
         "url": "/power-local-llm/kotaemon-review",
         "dateModified": "2026-12-21",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "marker-review",
-        "title": "Marker Review: PDF-to-Markdown Converter with OCR and Table Extraction",
-        "url": "/power-local-llm/marker-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Marker": {
@@ -22993,6 +23065,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ocrmypdf-review",
+        "title": "OCRmyPDF: Use It Only on PDFs You Trust, Docs Say",
+        "url": "/power-local-llm/ocrmypdf-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "openmaic-review",
+        "title": "OpenMAIC: Set an Access Code Before You Share It",
+        "url": "/power-local-llm/openmaic-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "docling-review",
         "title": "Docling Review: Open-Source PDF and Document Parser for RAG",
         "url": "/power-local-llm/docling-review",
@@ -23008,7 +23096,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 7,
     "capped": false
   },
   "Unstructured": {
@@ -23757,6 +23845,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "opencodereview-review",
+        "title": "OpenCodeReview: Local Models Need Tool Calling",
+        "url": "/power-local-llm/opencodereview-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "openqodex-review",
         "title": "OpenQodex Review: Open-Source AI Code Review Before You Push",
         "url": "/power-local-llm/openqodex-review",
@@ -23764,7 +23860,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "OpenQodex": {
@@ -23776,9 +23872,17 @@
         "url": "/power-local-llm/openqodex-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "opencodereview-review",
+        "title": "OpenCodeReview: Local Models Need Tool Calling",
+        "url": "/power-local-llm/opencodereview-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Fabric": {
@@ -23868,9 +23972,17 @@
         "url": "/power-local-llm/bolt-diy-review",
         "dateModified": "2026-12-21",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-design-review",
+        "title": "OpenDesign Review: Check Telemetry Before You Install",
+        "url": "/power-local-llm/open-design-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "SnapOtter": {
@@ -24684,9 +24796,17 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "nanoclaw-review",
+        "title": "NanoClaw Review: Claude by Default, Ollama Is Extra",
+        "url": "/power-local-llm/nanoclaw-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Olares": {
@@ -25077,6 +25197,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "aionui-review",
+        "title": "AionUi Review: Check Sign-In and Log Uploads First",
+        "url": "/power-local-llm/aionui-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "claude-command-center-review",
         "title": "Claude Command Center: Check Its Permissions Before Use",
         "url": "/power-local-llm/claude-command-center-review",
@@ -25124,7 +25252,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "Sim": {
@@ -25427,6 +25555,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "aionui-review",
+        "title": "AionUi Review: Check Sign-In and Log Uploads First",
+        "url": "/power-local-llm/aionui-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "forge-orchestrator-review",
         "title": "Forge Orchestrator: README Says Locks Don't Block Writes",
         "url": "/power-local-llm/forge-orchestrator-review",
@@ -25434,7 +25570,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "1Panel": {
@@ -25764,9 +25900,25 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "daily-stock-analysis-review",
+        "title": "Daily Stock Analysis Review: Mac App Not Notarized",
+        "url": "/power-local-llm/daily-stock-analysis-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "vibe-trading-review",
+        "title": "Vibe-Trading Review: Broker Trading Is Experimental",
+        "url": "/power-local-llm/vibe-trading-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "ChainForge": {
@@ -26116,9 +26268,17 @@
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "aionui-review",
+        "title": "AionUi Review: Check Sign-In and Log Uploads First",
+        "url": "/power-local-llm/aionui-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Dagu": {
@@ -26138,9 +26298,17 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "kestra-review",
+        "title": "Kestra Review: Set a Model Before You Use Copilot",
+        "url": "/power-local-llm/kestra-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Compunity": {
@@ -26376,9 +26544,17 @@
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "new-api-review",
+        "title": "New API Review: The Compose File Ships Password 123456",
+        "url": "/power-local-llm/new-api-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Tiledesk": {
@@ -26600,9 +26776,17 @@
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "new-api-review",
+        "title": "New API Review: The Compose File Ships Password 123456",
+        "url": "/power-local-llm/new-api-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "APPFL": {
@@ -26826,9 +27010,17 @@
         "url": "/power-local-llm/total-agent-memory-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "hindsight-review",
+        "title": "Hindsight Review: The Server Starts Without a Login",
+        "url": "/power-local-llm/hindsight-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Paperwise": {
@@ -28289,6 +28481,306 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "New API": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "new-api-review",
+        "title": "New API Review: The Compose File Ships Password 123456",
+        "url": "/power-local-llm/new-api-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-openai-compatible-api",
+        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
+        "url": "/local-llms/local-llm-openai-compatible-api",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Hindsight": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "hindsight-review",
+        "title": "Hindsight Review: The Server Starts Without a Login",
+        "url": "/power-local-llm/hindsight-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Kestra": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kestra-review",
+        "title": "Kestra Review: Set a Model Before You Use Copilot",
+        "url": "/power-local-llm/kestra-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "NanoClaw": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "nanoclaw-review",
+        "title": "NanoClaw Review: Claude by Default, Ollama Is Extra",
+        "url": "/power-local-llm/nanoclaw-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Vibe-Trading": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vibe-trading-review",
+        "title": "Vibe-Trading Review: Broker Trading Is Experimental",
+        "url": "/power-local-llm/vibe-trading-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "daily-stock-analysis-review",
+        "title": "Daily Stock Analysis Review: Mac App Not Notarized",
+        "url": "/power-local-llm/daily-stock-analysis-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Daily Stock Analysis": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "daily-stock-analysis-review",
+        "title": "Daily Stock Analysis Review: Mac App Not Notarized",
+        "url": "/power-local-llm/daily-stock-analysis-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "vibe-trading-review",
+        "title": "Vibe-Trading Review: Broker Trading Is Experimental",
+        "url": "/power-local-llm/vibe-trading-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "MoneyPrinterTurbo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "moneyprinterturbo-review",
+        "title": "MoneyPrinterTurbo: Check the Music Before You Post",
+        "url": "/power-local-llm/moneyprinterturbo-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "DeepTutor": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "deeptutor-review",
+        "title": "DeepTutor Desktop Is a Preview: Check Before Install",
+        "url": "/power-local-llm/deeptutor-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "openmaic-review",
+        "title": "OpenMAIC: Set an Access Code Before You Share It",
+        "url": "/power-local-llm/openmaic-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OCRmyPDF": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ocrmypdf-review",
+        "title": "OCRmyPDF: Use It Only on PDFs You Trust, Docs Say",
+        "url": "/power-local-llm/ocrmypdf-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stirling-pdf-review",
+        "title": "Stirling PDF Review: Open-Core PDF Toolkit for Desktop and Self-Hosting",
+        "url": "/power-local-llm/stirling-pdf-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OpenMAIC": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openmaic-review",
+        "title": "OpenMAIC: Set an Access Code Before You Share It",
+        "url": "/power-local-llm/openmaic-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "deeptutor-review",
+        "title": "DeepTutor Desktop Is a Preview: Check Before Install",
+        "url": "/power-local-llm/deeptutor-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OpenDesign": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-design-review",
+        "title": "OpenDesign Review: Check Telemetry Before You Install",
+        "url": "/power-local-llm/open-design-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "OpenCodeReview": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "opencodereview-review",
+        "title": "OpenCodeReview: Local Models Need Tool Calling",
+        "url": "/power-local-llm/opencodereview-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Oh My Pi": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "oh-my-pi-review",
+        "title": "Oh My Pi Review: Check the Default Approval Mode First",
+        "url": "/power-local-llm/oh-my-pi-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "AionUi": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "aionui-review",
+        "title": "AionUi Review: Check Sign-In and Log Uploads First",
+        "url": "/power-local-llm/aionui-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

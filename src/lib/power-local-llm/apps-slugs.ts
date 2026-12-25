@@ -700,6 +700,20 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'aiden': 'aiden',
   'riffado': 'riffado',
   'ownpilot': 'ownpilot',
+  'new-api': 'new-api',
+  'hindsight': 'hindsight',
+  'kestra': 'kestra',
+  'nanoclaw': 'nanoclaw',
+  'vibe-trading': 'vibe-trading',
+  'daily-stock-analysis': 'daily-stock-analysis',
+  'moneyprinterturbo': 'moneyprinterturbo',
+  'deeptutor': 'deeptutor',
+  'ocrmypdf': 'ocrmypdf',
+  'openmaic': 'openmaic',
+  'open-design': 'open-design',
+  'opencodereview': 'opencodereview',
+  'oh-my-pi': 'oh-my-pi',
+  'aionui': 'aionui',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
