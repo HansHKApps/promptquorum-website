@@ -931,6 +931,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'bionic-gpt': 'bionic-gpt',
   'ltx-desktop': 'ltx-desktop',
   'mike': 'mike',
+  'rikai-translate': 'rikai-translate',
   'lichtfeld-studio': 'lichtfeld-studio',
   'clearcam': 'clearcam',
   'manga-image-translator': 'manga-image-translator',
