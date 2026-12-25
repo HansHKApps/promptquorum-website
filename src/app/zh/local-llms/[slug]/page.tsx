@@ -139,7 +139,7 @@ export default async function ZhLocalLLMsArticlePage({ params }: PageProps) {
       <LocalLLMsPostClient
         slug={slug}
         initialLang="zh"
-        {...reviewPageProps('local-llms', slug, 'zh', narrowArticleData(llmContent[key], 'zh'))}
+        {...await reviewPageProps('local-llms', slug, 'zh', narrowArticleData(llmContent[key], 'zh'))}
       />
     </>
   )

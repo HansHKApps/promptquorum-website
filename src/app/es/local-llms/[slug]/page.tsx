@@ -139,7 +139,7 @@ export default async function EsLocalLLMsArticlePage({ params }: PageProps) {
       <LocalLLMsPostClient
         slug={slug}
         initialLang="es"
-        {...reviewPageProps('local-llms', slug, 'es', narrowArticleData(llmContent[key], 'es'))}
+        {...await reviewPageProps('local-llms', slug, 'es', narrowArticleData(llmContent[key], 'es'))}
       />
     </>
   )
