@@ -2,7 +2,7 @@
 // Added 2026-12-25 (owner's list). Official website deeptutor.info; repository HKUDS/DeepTutor.
 // Facts verified 2026-12-25 against deeptutor.info, README, apps/desktop/README.md, release notes v1.7.4 / v1.7.7, provider_registry.py.
 // Desktop app is labelled "Preview" by the project, so installEffort follows the Docker one-command path. No compare segment for tutors.
-// HQ: GitHub organisation HKUDS (the maintainer group's own profile) gives location "Hong Kong".
+// HQ: unset (no privacy policy or impressum names a country).
 
 import type { ToolRecord } from './types'
 
@@ -29,8 +29,6 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installEvidence: 'README "Docker — Fastest Full-App Trial": one docker run command (ghcr.io/hkuds/deeptutor); release v1.7.7 also ships DMG/EXE/AppImage/deb but the README labels the desktop app a preview; checked 2026-12-25',
-  hqCountry: 'HK',
-  hqCountrySource: 'https://github.com/HKUDS',
   tagline: {
     en: 'Open-source AI tutoring workspace with chat, quizzes, research and study paths over your own material; local or cloud models',
     de: 'Quelloffener KI-Lernbereich mit Chat, Quiz, Recherche und Lernpfaden zu eigenem Material; lokale oder Cloud-Modelle',

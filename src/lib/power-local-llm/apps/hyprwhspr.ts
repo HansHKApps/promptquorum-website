@@ -46,8 +46,6 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/goodroot/hyprwhspr/releases/latest',
   },
   verdict: 'Best for Linux users comfortable in a terminal who want a free, scriptable dictation service with local models; limited to Linux, with a 14-language default model and accuracy claims PromptQuorum could not check.',
-  hqCountry: 'CA', // README footer: "Built with love in Canada" (maintainer's own statement); privacy page: single developer, no company
-  hqCountrySource: 'https://github.com/goodroot/hyprwhspr#readme',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24', // release v1.61.0
   lastUpstreamUpdateSource: 'https://github.com/goodroot/hyprwhspr/releases/tag/v1.61.0',
