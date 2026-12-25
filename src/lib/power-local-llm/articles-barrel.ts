@@ -862,6 +862,25 @@ import { article as a_flymd_review } from './articles/flymd-review'
 import { article as a_cellpose_review } from './articles/cellpose-review'
 import { article as a_torrix_review } from './articles/torrix-review'
 import { article as a_avclabs_photo_enhancer_review } from './articles/avclabs-photo-enhancer-review'
+import { article as a_blue_iris_review } from './articles/blue-iris-review'
+import { article as a_dictivo_review } from './articles/dictivo-review'
+import { article as a_digikam_review } from './articles/digikam-review'
+import { article as a_izotope_nectar_review } from './articles/izotope-nectar-review'
+import { article as a_izotope_neoverb_review } from './articles/izotope-neoverb-review'
+import { article as a_izotope_ozone_review } from './articles/izotope-ozone-review'
+import { article as a_izotope_rx_review } from './articles/izotope-rx-review'
+import { article as a_gptlocalhost_review } from './articles/gptlocalhost-review'
+import { article as a_hovor_review } from './articles/hovor-review'
+import { article as a_memo_ai_review } from './articles/memo-ai-review'
+import { article as a_octipus_review } from './articles/octipus-review'
+import { article as a_omit_redact_review } from './articles/omit-redact-review'
+import { article as a_private_ai_models_review } from './articles/private-ai-models-review'
+import { article as a_photolife_review } from './articles/photolife-review'
+import { article as a_radiant_photo_review } from './articles/radiant-photo-review'
+import { article as a_sandbook_review } from './articles/sandbook-review'
+import { article as a_scrieb_review } from './articles/scrieb-review'
+import { article as a_sonible_pure_level_review } from './articles/sonible-pure-level-review'
+import { article as a_sonible_pure_unmask_review } from './articles/sonible-pure-unmask-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1761,6 +1780,25 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'cellpose-review': a_cellpose_review,
   'torrix-review': a_torrix_review,
   'avclabs-photo-enhancer-review': a_avclabs_photo_enhancer_review,
+  'blue-iris-review': a_blue_iris_review,
+  'dictivo-review': a_dictivo_review,
+  'digikam-review': a_digikam_review,
+  'izotope-nectar-review': a_izotope_nectar_review,
+  'izotope-neoverb-review': a_izotope_neoverb_review,
+  'izotope-ozone-review': a_izotope_ozone_review,
+  'izotope-rx-review': a_izotope_rx_review,
+  'gptlocalhost-review': a_gptlocalhost_review,
+  'hovor-review': a_hovor_review,
+  'memo-ai-review': a_memo_ai_review,
+  'octipus-review': a_octipus_review,
+  'omit-redact-review': a_omit_redact_review,
+  'private-ai-models-review': a_private_ai_models_review,
+  'photolife-review': a_photolife_review,
+  'radiant-photo-review': a_radiant_photo_review,
+  'sandbook-review': a_sandbook_review,
+  'scrieb-review': a_scrieb_review,
+  'sonible-pure-level-review': a_sonible_pure_level_review,
+  'sonible-pure-unmask-review': a_sonible_pure_unmask_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

@@ -3653,5 +3653,100 @@
     "cluster": "power-local-llm",
     "urlSlug": "avclabs-photo-enhancer-review",
     "url": "/power-local-llm/avclabs-photo-enhancer-review"
+  },
+  "blue-iris": {
+    "cluster": "power-local-llm",
+    "urlSlug": "blue-iris-review",
+    "url": "/power-local-llm/blue-iris-review"
+  },
+  "dictivo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dictivo-review",
+    "url": "/power-local-llm/dictivo-review"
+  },
+  "digikam": {
+    "cluster": "power-local-llm",
+    "urlSlug": "digikam-review",
+    "url": "/power-local-llm/digikam-review"
+  },
+  "izotope-nectar": {
+    "cluster": "power-local-llm",
+    "urlSlug": "izotope-nectar-review",
+    "url": "/power-local-llm/izotope-nectar-review"
+  },
+  "izotope-neoverb": {
+    "cluster": "power-local-llm",
+    "urlSlug": "izotope-neoverb-review",
+    "url": "/power-local-llm/izotope-neoverb-review"
+  },
+  "izotope-ozone": {
+    "cluster": "power-local-llm",
+    "urlSlug": "izotope-ozone-review",
+    "url": "/power-local-llm/izotope-ozone-review"
+  },
+  "izotope-rx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "izotope-rx-review",
+    "url": "/power-local-llm/izotope-rx-review"
+  },
+  "gptlocalhost": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gptlocalhost-review",
+    "url": "/power-local-llm/gptlocalhost-review"
+  },
+  "hovor": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hovor-review",
+    "url": "/power-local-llm/hovor-review"
+  },
+  "memo-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "memo-ai-review",
+    "url": "/power-local-llm/memo-ai-review"
+  },
+  "octipus": {
+    "cluster": "power-local-llm",
+    "urlSlug": "octipus-review",
+    "url": "/power-local-llm/octipus-review"
+  },
+  "omit-redact": {
+    "cluster": "power-local-llm",
+    "urlSlug": "omit-redact-review",
+    "url": "/power-local-llm/omit-redact-review"
+  },
+  "private-ai-models": {
+    "cluster": "power-local-llm",
+    "urlSlug": "private-ai-models-review",
+    "url": "/power-local-llm/private-ai-models-review"
+  },
+  "photolife": {
+    "cluster": "power-local-llm",
+    "urlSlug": "photolife-review",
+    "url": "/power-local-llm/photolife-review"
+  },
+  "radiant-photo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "radiant-photo-review",
+    "url": "/power-local-llm/radiant-photo-review"
+  },
+  "sandbook": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sandbook-review",
+    "url": "/power-local-llm/sandbook-review"
+  },
+  "scrieb": {
+    "cluster": "power-local-llm",
+    "urlSlug": "scrieb-review",
+    "url": "/power-local-llm/scrieb-review"
+  },
+  "sonible-pure-level": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sonible-pure-level-review",
+    "url": "/power-local-llm/sonible-pure-level-review"
+  },
+  "sonible-pure-unmask": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sonible-pure-unmask-review",
+    "url": "/power-local-llm/sonible-pure-unmask-review"
   }
 }
