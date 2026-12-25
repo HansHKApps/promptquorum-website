@@ -141926,37 +141926,6 @@
     "deployedAt": null
   },
   {
-    "id": "e12f2ea1-e14c-4e02-abc5-a9e964d4d6b6",
-    "slug": "/power-local-llm/omlx-review",
-    "date": "2026-12-24T10:59:13.130Z",
-    "fields": [
-      {
-        "field": "metaDescription",
-        "old": "oMLX (github.com/jundot/omlx): free, open-source MLX server for Macs. Install, SSD cache, distributed mode, latest version, vs mlx-lm and mlx-serve.",
-        "new": "oMLX (github.com/jundot/omlx): free, open-source MLX server, Mac only. Install, SSD cache, distributed mode, latest version, vs mlx-lm and mlx-serve."
-      },
-      {
-        "field": "faq faqs[2]",
-        "old": "(none)",
-        "new": "added: Does oMLX run on Windows?"
-      }
-    ],
-    "reason": "Meta description says \"Mac only\"; new FAQ \"Does oMLX run on Windows?\" answers no.",
-    "queries": [
-      "omlx",
-      "omlx windows",
-      "omlx vs mlx"
-    ],
-    "baseline": {
-      "position": 7.45,
-      "impressions": 27694,
-      "clicks": 42,
-      "ctr": 0.00151657398714523,
-      "period": "28d to 2026-12-24"
-    },
-    "deployedAt": null
-  },
-  {
     "id": "36e10ee9-912b-4ec8-a3b6-86dce1e6d70f",
     "slug": "/smart-home/best-zigbee-thread-dongles-2027",
     "date": "2026-12-24T10:59:13.731Z",
