@@ -344,7 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Memanto im Test: Gratis-Backend nicht für Firmen frei',
+    title: 'Memanto Review: Gratis-Backend nicht für Firmen frei',
     seoTitle: 'Memanto Test: Gratis-Backend begrenzt Firmennutzung',
     intro: 'Memanto ist ein Gedächtnis-Agent für KI-Agenten von Edge AI Innovations Inc., mit Apache-2.0-Kern, gehosteter Cloud und lokalem Modus mit Docker und Ollama. Diese Rezension stützt sich auf die [Memanto-Website](https://memanto.ai), die Dokumentation, das Repository und die Lizenz des lokalen Backends, gelesen am 25. Dezember 2026; PromptQuorum hat Memanto weder installiert noch getestet.',
     metaDescription: 'Memanto ist quelloffen, das lokale Backend ist aber nur für einen Knoten und nicht kommerzielle Nutzung lizenziert. Modi, Anforderungen und Grenzen.',

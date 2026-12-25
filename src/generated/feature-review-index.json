@@ -4598,5 +4598,120 @@
     "cluster": "power-local-llm",
     "urlSlug": "webllm-review",
     "url": "/power-local-llm/webllm-review"
+  },
+  "bifrost": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bifrost-review",
+    "url": "/power-local-llm/bifrost-review"
+  },
+  "code-graph-rag": {
+    "cluster": "power-local-llm",
+    "urlSlug": "code-graph-rag-review",
+    "url": "/power-local-llm/code-graph-rag-review"
+  },
+  "codeburn": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codeburn-review",
+    "url": "/power-local-llm/codeburn-review"
+  },
+  "cog": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cog-review",
+    "url": "/power-local-llm/cog-review"
+  },
+  "digup": {
+    "cluster": "power-local-llm",
+    "urlSlug": "digup-review",
+    "url": "/power-local-llm/digup-review"
+  },
+  "engram": {
+    "cluster": "power-local-llm",
+    "urlSlug": "engram-review",
+    "url": "/power-local-llm/engram-review"
+  },
+  "falkordb": {
+    "cluster": "power-local-llm",
+    "urlSlug": "falkordb-review",
+    "url": "/power-local-llm/falkordb-review"
+  },
+  "geniex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "geniex-review",
+    "url": "/power-local-llm/geniex-review"
+  },
+  "genkit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "genkit-review",
+    "url": "/power-local-llm/genkit-review"
+  },
+  "hex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hex-review",
+    "url": "/power-local-llm/hex-review"
+  },
+  "linger": {
+    "cluster": "power-local-llm",
+    "urlSlug": "linger-review",
+    "url": "/power-local-llm/linger-review"
+  },
+  "litert-lm": {
+    "cluster": "power-local-llm",
+    "urlSlug": "litert-lm-review",
+    "url": "/power-local-llm/litert-lm-review"
+  },
+  "litgpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "litgpt-review",
+    "url": "/power-local-llm/litgpt-review"
+  },
+  "ludwig": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ludwig-review",
+    "url": "/power-local-llm/ludwig-review"
+  },
+  "manifest-llm-gateway": {
+    "cluster": "power-local-llm",
+    "urlSlug": "manifest-llm-gateway-review",
+    "url": "/power-local-llm/manifest-llm-gateway-review"
+  },
+  "nullclaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nullclaw-review",
+    "url": "/power-local-llm/nullclaw-review"
+  },
+  "opencompass": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opencompass-review",
+    "url": "/power-local-llm/opencompass-review"
+  },
+  "openmed": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openmed-review",
+    "url": "/power-local-llm/openmed-review"
+  },
+  "openvino": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openvino-review",
+    "url": "/power-local-llm/openvino-review"
+  },
+  "orkas": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orkas-review",
+    "url": "/power-local-llm/orkas-review"
+  },
+  "vespa": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vespa-review",
+    "url": "/power-local-llm/vespa-review"
+  },
+  "vllm-semantic-router": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vllm-semantic-router-review",
+    "url": "/power-local-llm/vllm-semantic-router-review"
+  },
+  "yogurt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "yogurt-review",
+    "url": "/power-local-llm/yogurt-review"
   }
 }

@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Neural Amp Modeler im Test: Verstärker mit lokaler KI",
+    "title": "Neural Amp Modeler Review: Verstärker mit lokaler KI",
     "seoTitle": "Neural Amp Modeler: Gateway oder das Open-Source-Plugin?",
     "intro": "Neural Amp Modeler (NAM) ist kostenlose Open-Source-Software, die Gitarrenverstärker und Pedale mit neuronalen Netzen nachbildet und als Plugin am Rechner spielt. Neueste Versionen: Gateway 1.1.2 vom 11. Dezember 2026 auf Basis von Plugin 0.8.2 vom 10. Dezember 2026. Dieser Test gibt Website und Repositorys wieder; PromptQuorum hat NAM nicht installiert oder getestet.",
     "metaDescription": "Neural Amp Modeler ist ein kostenloses Gitarrenverstärker-Plugin mit zwei Installern: Gateway von der Website und die Open-Source-Version auf GitHub.",

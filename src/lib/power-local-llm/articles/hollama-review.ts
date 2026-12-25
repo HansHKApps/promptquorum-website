@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Easiest Desktop Apps',
-    title: 'Hollama im Test: OLLAMA_ORIGINS für die Web-App',
+    title: 'Hollama Review: OLLAMA_ORIGINS für die Web-App',
     seoTitle: 'Hollama Test: OLLAMA_ORIGINS für die Web-App setzen',
     intro: 'Hollama ist eine kostenlose Chat-Oberfläche unter MIT-Lizenz von Fernando Maclen für Ollama und OpenAI-kompatible Server, nutzbar im Browser, als Desktop-App oder in Docker. Diese Rezension stützt sich auf die [gehostete App](https://hollama.fernando.is), das Repository, die Releases und den Issue-Tracker, gelesen am 25. Dezember 2026; PromptQuorum hat Hollama weder installiert noch getestet.',
     metaDescription: 'Hollama läuft im Browser, doch die gehostete Version erreicht Ihr Ollama erst mit gesetztem OLLAMA_ORIGINS. Downloads, Grenzen und Datenschutzpunkte.',

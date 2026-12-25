@@ -342,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Easiest Desktop Apps',
-    title: 'Erudi im Test: Windows-Installer noch unsigniert',
+    title: 'Erudi Review: Windows-Installer noch unsigniert',
     seoTitle: 'Erudi Test: Windows-Installer sind noch unsigniert',
     intro: 'Erudi ist eine kostenlose Desktop-App unter MIT-Lizenz des französischen Unternehmens ERUDI SAS, die offene Modelle herunterlädt, auf dem eigenen Rechner ausführt und Chats mit Ihren Dokumenten ermöglicht. Diese Rezension stützt sich auf die [Erudi-Website](https://www.erudi.app/open-source/desktop), die Dokumentation, das Repository und den Issue-Tracker, gelesen am 25. Dezember 2026; PromptQuorum hat Erudi weder installiert noch getestet.',
     metaDescription: 'Erudi führt offene Modelle und Dokumentenchat auf Ihrem Rechner aus, doch die Installer für Windows und Linux sind unsigniert. Anforderungen, Datenfluss.',

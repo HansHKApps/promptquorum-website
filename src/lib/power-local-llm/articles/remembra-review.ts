@@ -393,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Remembra Relay im Test: Was bei Übergaben in die Cloud geht',
+    title: 'Remembra Relay Review: Was bei Übergaben in die Cloud geht',
     seoTitle: 'Remembra Relay Test: Was Übergaben in die Cloud senden',
     intro: 'Remembra Relay von DolphyTech speichert beim Ende einer Coding-Agenten-Sitzung eine Übergabe, damit der nächste Agent weitermachen kann. Das neueste Paket ist [0.17.8 vom 11. November 2026](https://pypi.org/project/remembra/), im Repository wurden am 25. Dezember 2026 Änderungen übernommen. Grundlage sind Repository, Dokumentation und Website, geprüft am 25. Dezember 2026; PromptQuorum hat nichts installiert oder getestet.',
     metaDescription: 'Remembra Relay übergibt Arbeit zwischen Coding-Agenten. Standardmäßig landen Übergaben in einer US-Cloud; Selbsthosten mit Ollama ist möglich.',

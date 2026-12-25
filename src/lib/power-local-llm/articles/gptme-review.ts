@@ -351,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Coding Assistants',
-    title: 'gptme im Test: Ollama-Kontextfenster zuerst vergrößern',
+    title: 'gptme Review: Ollama-Kontextfenster zuerst vergrößern',
     seoTitle: 'gptme Test: Ollama-Kontextfenster zuerst vergrößern',
     intro: 'gptme ist ein kostenloser, MIT-lizenzierter KI-Agent von Superuser Labs, der im Terminal oder als Desktop-App mit Cloud-Modellen oder lokalen Modellen läuft. Diese Rezension stützt sich auf die [gptme-Website](https://gptme.org), die Dokumentation, das Repository und die Release Notes, gelesen am 25. Dezember 2026; PromptQuorum hat gptme weder installiert noch getestet.',
     metaDescription: 'gptme mit Ollama kann beim Standard-Kontextfenster unbemerkt Teile seiner Anweisungen verlieren. Was Sie einstellen und was der Agent ausführen darf.',

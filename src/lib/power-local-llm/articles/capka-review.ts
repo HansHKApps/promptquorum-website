@@ -438,7 +438,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Capka im Test-Check: Die Sandbox startet ohne Internet',
+    title: 'Capka Review: Die Sandbox startet ohne Internet',
     seoTitle: 'Capka-Rezension: Die Sandbox startet ohne Internetzugang',
     intro: 'Capka ist eine quelloffene Plattform für KI-Agenten, die Sie auf einem eigenen Linux-Server betreiben: Sie hängen Dateien an, beschreiben das Ergebnis und bekommen Dokumente zurück. Eine einzelne Person entwickelt das Projekt, die Website ist [capka.app](https://capka.app). Diese Rezension stützt sich auf die offizielle Seite, das Repository und seine Dokumente, gelesen am 25. Dezember 2026; PromptQuorum hat Capka weder installiert noch getestet.',
     metaDescription: 'Capka-Rezension: selbst gehosteter KI-Agent, der fertige Dateien liefert. Die Sandbox hat erst nach Freigabe durch den Admin Internetzugang.',
