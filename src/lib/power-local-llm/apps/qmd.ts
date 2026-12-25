@@ -46,8 +46,6 @@ export const app: ToolRecord = {
   // Comparison attributes from the README, 2026-12-25; a missing key = not stated, never false.
   compare: { localLlm: true, privateDocs: true },
   verdict: 'Best for terminal users and coding-agent setups that need local search over Markdown notes and documents; limited by about 2 GB of model downloads, no graphical app and open issue reports.',
-  hqCountry: 'CA',
-  hqCountrySource: 'https://github.com/tobi', // maintainer's own GitHub profile: Ottawa, Canada (no privacy policy or imprint exists)
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-19',
   lastUpstreamUpdateSource: 'https://github.com/tobi/qmd/commits/main',
