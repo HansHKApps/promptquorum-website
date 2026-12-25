@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 752,
+    "totalCount": 753,
     "capped": true
   },
   "llama.cpp": {
@@ -5970,7 +5970,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 428,
+    "totalCount": 429,
     "capped": true
   },
   "Piper TTS": {
@@ -13325,6 +13325,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "prefy-review",
+        "title": "Prefy Review: Closed Beta and Local Models Optional",
+        "url": "/power-local-llm/prefy-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lexora-review",
         "title": "Lexora Review: Open-Source Desktop AI Agent",
         "url": "/power-local-llm/lexora-review",
@@ -13332,7 +13340,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Halo": {
@@ -27898,9 +27906,17 @@
         "url": "/power-local-llm/aionui-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "prefy-review",
+        "title": "Prefy Review: Closed Beta and Local Models Optional",
+        "url": "/power-local-llm/prefy-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Dagu": {
@@ -30608,6 +30624,44 @@
         "url": "/power-local-llm/orkas-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "prefy-review",
+        "title": "Prefy Review: Closed Beta and Local Models Optional",
+        "url": "/power-local-llm/prefy-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
+  "Prefy": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "prefy-review",
+        "title": "Prefy Review: Closed Beta and Local Models Optional",
+        "url": "/power-local-llm/prefy-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
       }
     ],
     "totalCount": 3,

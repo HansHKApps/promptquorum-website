@@ -3889,6 +3889,11 @@
     "urlSlug": "aionui-review",
     "url": "/power-local-llm/aionui-review"
   },
+  "prefy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "prefy-review",
+    "url": "/power-local-llm/prefy-review"
+  },
   "tradingagents": {
     "cluster": "power-local-llm",
     "urlSlug": "tradingagents-review",

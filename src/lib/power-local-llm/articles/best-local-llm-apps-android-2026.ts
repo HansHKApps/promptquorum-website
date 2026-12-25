@@ -93,6 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On Device LLM: Simple Offline Chat with Built-in Models (Not Benchmarked)', anchor: '#on-device-llm' },
       { label: 'Conduit: Client for Open WebUI and Your Own Endpoints (Not Benchmarked)', anchor: '#conduit' },
       { label: 'Skales: Agent App for Desktop and Phone (Not Benchmarked)', anchor: '#skales' },
+      { label: 'Prefy: Closed-Beta Agent Workspace with an Android APK (Not Benchmarked)', anchor: '#prefy' },
       { label: 'Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)', anchor: '#zero1llm' },
       { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
       { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
@@ -567,6 +568,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy: Closed-Beta Agent Workspace with an Android APK (Not Benchmarked)',
+        content:
+          '**Prefy is a multi-model agent workspace whose Android version is a signed APK or a web app in Chrome, alongside apps for Mac, Windows and Linux.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+        items: [
+          '**What it does:** The maker describes agents that share one editable memory, 40+ connectors and approval steps before they send, book or pay, synced with the desktop apps and a Telegram bot. We did not verify any of this.',
+          '**Models:** The phone app is a client of the workspace. The maker lists Claude, Codex, Gemini, Grok, Cursor and local Ollama as providers and describes Ollama for desktop and Linux setups, so running a model on the phone itself is not documented.',
+          '**Requirements and price:** Android 11+ per the maker (package com.prefy.app). Prefy is in a closed beta with 100 starter messages; public prices follow after the beta.',
+          '**Privacy and licence:** The privacy policy names Dear Innovations OÜ in Estonia and says prompts go to the AI provider you choose. No public source code was found for the app (the MIT repository on GitHub holds reference documents), and whether prompts for local models pass through Prefy\'s servers is not stated.',
+          '**Install path:** Signed APK from prefy.com/download/android or the web app at cloud.prefy.com; the download page links no Google Play listing. The newest changelog entry is dated 13 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the maker\'s website, privacy policy and changelog; we have not opened Prefy on our test phones. Full notes: [Prefy review](/power-local-llm/prefy-review).',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)',
@@ -982,6 +1002,7 @@ snippetBlocks: [
       { label: 'On Device LLM: einfacher Offline-Chat mit integrierten Modellen (nicht gemessen)', anchor: '#on-device-llm' },
       { label: 'Conduit: Client für Open WebUI und eigene Endpunkte (nicht gemessen)', anchor: '#conduit' },
       { label: 'Skales: Agenten-App für Desktop und Smartphone (nicht gemessen)', anchor: '#skales' },
+      { label: 'Prefy: Agenten-Arbeitsbereich in der Closed Beta mit Android-APK (nicht gemessen)', anchor: '#prefy' },
       { label: 'Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)', anchor: '#zero1llm' },
       { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
       { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
@@ -1455,6 +1476,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy: Agenten-Arbeitsbereich in der Closed Beta mit Android-APK (nicht gemessen)',
+        content:
+          '**Prefy ist ein Arbeitsbereich für mehrere KI-Modelle und Agenten; die Android-Version ist eine signierte APK oder eine Web-App in Chrome, dazu gibt es Apps für Mac, Windows und Linux.** Er wurde nach dem Hauptvergleich aufgenommen, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unserer Tests.',
+        items: [
+          '**Was er kann:** Laut Hersteller teilen Agenten ein bearbeitbares Gedächtnis, mehr als 40 Konnektoren und Freigabeschritte vor dem Senden, Buchen oder Bezahlen, abgeglichen mit den Desktop-Apps und einem Telegram-Bot. Nichts davon haben wir geprüft.',
+          '**Modelle:** Die Smartphone-App ist ein Client des Arbeitsbereichs. Der Hersteller nennt Claude, Codex, Gemini, Grok, Cursor und lokales Ollama als Anbieter und beschreibt Ollama für Desktop und Linux; ein Modell auf dem Smartphone selbst auszuführen, ist nicht dokumentiert.',
+          '**Anforderungen und Preis:** Android 11 oder neuer laut Hersteller (Paket com.prefy.app). Prefy läuft in einer Closed Beta mit 100 Start-Nachrichten; öffentliche Preise folgen nach der Beta.',
+          '**Datenschutz und Lizenz:** Die Datenschutzerklärung nennt Dear Innovations OÜ in Estland und sagt, dass Prompts an den gewählten KI-Anbieter gehen. Für die App wurde kein öffentlicher Quellcode gefunden (das MIT-Repository auf GitHub enthält Referenzdokumente); ob Prompts für lokale Modelle über Prefys Server laufen, steht nicht dort.',
+          '**Installationsweg:** Signierte APK von prefy.com/download/android oder die Web-App unter cloud.prefy.com; die Download-Seite verlinkt keinen Google-Play-Eintrag. Der neueste Changelog-Eintrag stammt vom 13. Dezember 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen von Website, Datenschutzerklärung und Changelog des Herstellers; wir haben Prefy nicht auf unseren Test-Smartphones geöffnet. Ausführliche Hinweise: [Prefy im Test](/de/power-local-llm/prefy-review).',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)',
@@ -1893,6 +1933,7 @@ snippetBlocks: [
       { label: 'On Device LLM : chat hors ligne simple avec modèles intégrés (non mesuré)', anchor: '#on-device-llm' },
       { label: 'Conduit : client pour Open WebUI et vos propres serveurs (non mesuré)', anchor: '#conduit' },
       { label: 'Skales : appli d’agent pour ordinateur et téléphone (non mesuré)', anchor: '#skales' },
+      { label: 'Prefy : espace d’agents en bêta fermée avec APK Android (non mesuré)', anchor: '#prefy' },
       { label: 'Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)', anchor: '#zero1llm' },
       { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
       { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
@@ -2366,6 +2407,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy : espace d’agents en bêta fermée avec APK Android (non mesuré)',
+        content:
+          '**Prefy est un espace d’agents multi-modèles dont la version Android est un APK signé ou une appli web dans Chrome, en plus des applis pour Mac, Windows et Linux.** Il a été ajouté après la comparaison principale ; il n’est donc pas dans le tableau comparatif et n’a pas fait partie de nos tests.',
+        items: [
+          '**Ce qu’il fait :** L’éditeur décrit des agents qui partagent une mémoire modifiable, plus de 40 connecteurs et des étapes de validation avant d’envoyer, de réserver ou de payer, synchronisés avec les applis de bureau et un bot Telegram. Nous n’avons rien vérifié de cela.',
+          '**Modèles :** L’appli mobile est un client de l’espace de travail. L’éditeur cite Claude, Codex, Gemini, Grok, Cursor et Ollama en local comme fournisseurs et décrit Ollama pour les installations de bureau et Linux ; faire tourner un modèle sur le téléphone lui-même n’est pas documenté.',
+          '**Configuration et prix :** Android 11 ou ultérieur selon l’éditeur (paquet com.prefy.app). Prefy est en bêta fermée avec 100 messages de départ ; les prix publics suivront après la bêta.',
+          '**Confidentialité et licence :** La politique de confidentialité nomme Dear Innovations OÜ, en Estonie, et indique que les requêtes vont au fournisseur d’IA choisi. Aucun code source public n’a été trouvé pour l’appli (le dépôt MIT sur GitHub contient des documents de référence) ; elle ne dit pas si les requêtes pour les modèles locaux transitent par les serveurs de Prefy.',
+          '**Installation :** APK signé depuis prefy.com/download/android ou appli web sur cloud.prefy.com ; la page de téléchargement ne renvoie à aucune fiche Google Play. La dernière entrée du journal des modifications date du 13 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Les informations ci-dessus proviennent du site, de la politique de confidentialité et du journal des modifications de l’éditeur ; nous n’avons pas ouvert Prefy sur nos téléphones de test. Notes complètes : [avis Prefy](/fr/power-local-llm/prefy-review).',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)',
@@ -2785,6 +2845,7 @@ snippetBlocks: [
       { label: 'On Device LLM:内蔵モデルで使えるシンプルなオフラインチャット(未計測)', anchor: '#on-device-llm' },
       { label: 'Conduit：Open WebUIと自前エンドポイント向けクライアント（未計測）', anchor: '#conduit' },
       { label: 'Skales：デスクトップとスマートフォン向けエージェントアプリ（未計測）', anchor: '#skales' },
+      { label: 'Prefy：Android用APKがあるクローズドベータのエージェント作業環境（未計測）', anchor: '#prefy' },
       { label: 'Zero1LLM：PCとつながるローカルAI（未計測）', anchor: '#zero1llm' },
       { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
       { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
@@ -3258,6 +3319,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy：Android用APKがあるクローズドベータのエージェント作業環境（未計測）',
+        content:
+          '**Prefyは、Mac・Windows・Linux向けアプリに加え、Android版は署名済みAPKまたはChromeのWebアプリとして提供される、マルチモデル対応のエージェント作業環境です。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。',
+        items: [
+          '**できること：**開発元の説明では、エージェントが編集可能な1つのメモリ、40以上のコネクタ、送信・予約・支払いの前の承認ステップを共有し、デスクトップアプリやTelegramボットと同期します。いずれも検証していません。',
+          '**モデル：**スマートフォンアプリは作業環境のクライアントです。開発元はプロバイダーとしてClaude、Codex、Gemini、Grok、Cursor、ローカルのOllamaを挙げ、Ollamaはデスクトップ版とLinux版の構成で説明しているため、スマートフォン上でモデルを動かせるかは記載がありません。',
+          '**動作要件と価格：**開発元によるとAndroid 11以降（パッケージ名com.prefy.app）。Prefyは100メッセージ付きのクローズドベータで、正式な料金はベータ終了後に公開されます。',
+          '**プライバシーとライセンス：**プライバシーポリシーはエストニアのDear Innovations OÜを挙げ、プロンプトは選んだAIプロバイダーに送られると述べています。アプリの公開ソースコードは見つかりませんでした（GitHubのMITリポジトリは参考資料です）、ローカルモデル向けのプロンプトがPrefyのサーバーを経由するかは明記されていません。',
+          '**入手方法：**prefy.com/download/androidの署名済みAPK、またはcloud.prefy.comのWebアプリ。ダウンロードページにGoogle Playのページへのリンクはありません。更新履歴の最新エントリは2026年12月13日付です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の内容は、開発元の公式サイト、プライバシーポリシー、更新履歴に基づきます。当方のテスト用スマートフォンでPrefyは開いていません。詳細：[Prefyレビュー](/ja/power-local-llm/prefy-review)。',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM：PCとつながるローカルAI（未計測）',
@@ -3693,6 +3773,7 @@ snippetBlocks: [
       { label: 'On Device LLM:内置模型的简单离线聊天(未实测)', anchor: '#on-device-llm' },
       { label: 'Conduit：面向 Open WebUI 和自有接口的客户端（未测速）', anchor: '#conduit' },
       { label: 'Skales：面向桌面和手机的智能体应用（未测速）', anchor: '#skales' },
+      { label: 'Prefy：提供Android APK的封闭测试智能体工作区（未测速）', anchor: '#prefy' },
       { label: 'Zero1LLM：可连接电脑的本地 AI（未测速）', anchor: '#zero1llm' },
       { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
       { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
@@ -4167,6 +4248,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy：提供Android APK的封闭测试智能体工作区（未测速）',
+        content:
+          '**Prefy是一款多模型智能体工作区，除Mac、Windows和Linux应用外，Android版以已签名APK或Chrome网页版的形式提供。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。',
+        items: [
+          '**功能：**据开发方称，智能体共享一份可编辑的记忆、40多个连接器，并在发送、预订或付款之前设有审批步骤，与桌面应用和Telegram机器人同步。以上我们均未核实。',
+          '**模型：**手机应用是该工作区的客户端。开发方列出Claude、Codex、Gemini、Grok、Cursor和本地Ollama作为提供商，Ollama是针对桌面和Linux环境介绍的，因此在手机本机上运行模型并无文档说明。',
+          '**要求与价格：**据开发方称需要Android 11或更高（包名com.prefy.app）。Prefy处于封闭测试阶段，含100条起始消息；公开价格在测试结束后公布。',
+          '**隐私与许可：**隐私政策列出爱沙尼亚的Dear Innovations OÜ，并称提示词会发送给你所选的AI提供商。我们没有找到应用的公开源代码（GitHub上的MIT仓库只含参考文档），发给本地模型的提示词是否经过Prefy的服务器，没有说明。',
+          '**安装途径：**从prefy.com/download/android下载已签名APK，或使用cloud.prefy.com的网页版；下载页没有链接Google Play商店页面。更新日志的最新条目日期为2026年12月13日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上内容来自开发方的官网、隐私政策和更新日志；我们没有在测试手机上打开过Prefy。完整说明：[Prefy评测](/zh/power-local-llm/prefy-review)。',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM：可连接电脑的本地 AI（未测速）',
@@ -4582,6 +4682,7 @@ snippetBlocks: [
       { label: 'On Device LLM: chat sin conexión sencillo con modelos integrados (sin medir)', anchor: '#on-device-llm' },
       { label: 'Conduit: cliente para Open WebUI y tus propios endpoints (sin medir)', anchor: '#conduit' },
       { label: 'Skales: app de agente para escritorio y móvil (sin medir)', anchor: '#skales' },
+      { label: 'Prefy: espacio de agentes en beta cerrada con APK de Android (sin medir)', anchor: '#prefy' },
       { label: 'Zero1LLM: IA local conectada al ordenador (sin medir)', anchor: '#zero1llm' },
       { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
       { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
@@ -5055,6 +5156,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy: espacio de agentes en beta cerrada con APK de Android (sin medir)',
+        content:
+          '**Prefy es un espacio de agentes multimodelo cuya versión de Android es un APK firmado o una app web en Chrome, además de apps para Mac, Windows y Linux.** Se añadió después de la comparación principal, así que no está en la tabla comparativa y no formó parte de nuestras pruebas.',
+        items: [
+          '**Qué hace:** El fabricante describe agentes que comparten una memoria editable, más de 40 conectores y pasos de aprobación antes de enviar, reservar o pagar, sincronizados con las apps de escritorio y un bot de Telegram. No verificamos nada de esto.',
+          '**Modelos:** La app móvil es un cliente del espacio de trabajo. El fabricante cita Claude, Codex, Gemini, Grok, Cursor y Ollama local como proveedores y describe Ollama para configuraciones de escritorio y Linux, por lo que ejecutar un modelo en el propio móvil no está documentado.',
+          '**Requisitos y precio:** Android 11 o posterior según el fabricante (paquete com.prefy.app). Prefy está en beta cerrada con 100 mensajes iniciales; los precios públicos llegarán tras la beta.',
+          '**Privacidad y licencia:** La política de privacidad nombra a Dear Innovations OÜ, en Estonia, y dice que los prompts van al proveedor de IA que elijas. No se encontró código fuente público de la app (el repositorio MIT de GitHub contiene documentos de referencia) y no se indica si los prompts para modelos locales pasan por los servidores de Prefy.',
+          '**Instalación:** APK firmado desde prefy.com/download/android o la app web en cloud.prefy.com; la página de descarga no enlaza ninguna ficha de Google Play. La entrada más reciente del registro de cambios es del 13 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden del sitio web, la política de privacidad y el registro de cambios del fabricante; no hemos abierto Prefy en nuestros móviles de prueba. Notas completas: [reseña de Prefy](/es/power-local-llm/prefy-review).',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM: IA local conectada al ordenador (sin medir)',
@@ -5470,6 +5590,7 @@ snippetBlocks: [
       { label: 'On Device LLM: chat offline simples com modelos integrados (não medido)', anchor: '#on-device-llm' },
       { label: 'Conduit: cliente para Open WebUI e seus próprios endpoints (não medido)', anchor: '#conduit' },
       { label: 'Skales: app de agente para desktop e celular (não medido)', anchor: '#skales' },
+      { label: 'Prefy: espaço de agentes em beta fechado com APK para Android (não medido)', anchor: '#prefy' },
       { label: 'Zero1LLM: IA local com conexão ao computador (não medido)', anchor: '#zero1llm' },
       { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
       { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
@@ -5943,6 +6064,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy: espaço de agentes em beta fechado com APK para Android (não medido)',
+        content:
+          '**O Prefy é um espaço de agentes multimodelo cuja versão para Android é um APK assinado ou um app web no Chrome, além de apps para Mac, Windows e Linux.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes.',
+        items: [
+          '**O que faz:** O fabricante descreve agentes que compartilham uma memória editável, mais de 40 conectores e etapas de aprovação antes de enviar, reservar ou pagar, sincronizados com os apps de desktop e um bot do Telegram. Não verificamos nada disso.',
+          '**Modelos:** O app para celular é um cliente do espaço de trabalho. O fabricante cita Claude, Codex, Gemini, Grok, Cursor e Ollama local como provedores e descreve o Ollama para configurações de desktop e Linux; rodar um modelo no próprio celular não está documentado.',
+          '**Requisitos e preço:** Android 11 ou superior segundo o fabricante (pacote com.prefy.app). O Prefy está em beta fechado com 100 mensagens iniciais; os preços públicos vêm depois do beta.',
+          '**Privacidade e licença:** A política de privacidade nomeia a Dear Innovations OÜ, na Estônia, e diz que os prompts vão ao provedor de IA escolhido. Não foi encontrado código-fonte público do app (o repositório MIT no GitHub contém documentos de referência) e não se informa se os prompts para modelos locais passam pelos servidores do Prefy.',
+          '**Instalação:** APK assinado em prefy.com/download/android ou o app web em cloud.prefy.com; a página de download não traz link para uma página no Google Play. A entrada mais recente do registro de mudanças é de 13 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Os dados acima vêm do site, da política de privacidade e do registro de mudanças do fabricante; não abrimos o Prefy em nossos celulares de teste. Notas completas: [análise do Prefy](/pt/power-local-llm/prefy-review).',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM: IA local com conexão ao computador (não medido)',
@@ -6358,6 +6498,7 @@ snippetBlocks: [
       { label: 'On Device LLM: دردشة بسيطة دون اتصال بنماذج مدمجة (لم يُقَس)', anchor: '#on-device-llm' },
       { label: 'Conduit: عميل لـ Open WebUI ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#conduit' },
       { label: 'Skales: تطبيق وكيل لسطح المكتب والهاتف (لم يُقَس)', anchor: '#skales' },
+      { label: 'Prefy: مساحة وكلاء في نسخة تجريبية مغلقة مع APK لنظام Android (لم يُقَس)', anchor: '#prefy' },
       { label: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)', anchor: '#zero1llm' },
       { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
       { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
@@ -6831,6 +6972,25 @@ snippetBlocks: [
           },
         ],
       },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy: مساحة وكلاء في نسخة تجريبية مغلقة مع APK لنظام Android (لم يُقَس)',
+        content:
+          '**Prefy مساحة وكلاء متعددة النماذج، وإصدار Android منها ملف APK موقّع أو تطبيق ويب في Chrome، إلى جانب تطبيقات Mac وWindows وLinux.** أُضيف بعد المقارنة الرئيسية، لذلك ليس في جدول المقارنة ولم يكن جزءًا من اختباراتنا.',
+        items: [
+          '**ما يفعله:** يصف المطوّر وكلاء يتشاركون ذاكرة واحدة قابلة للتعديل وأكثر من 40 موصّلًا وخطوات موافقة قبل الإرسال أو الحجز أو الدفع، مع مزامنة مع تطبيقات سطح المكتب وروبوت Telegram. لم نتحقق من شيء من ذلك.',
+          '**النماذج:** تطبيق الهاتف عميل لمساحة العمل. يذكر المطوّر Claude وCodex وGemini وGrok وCursor وOllama المحلي كمزوّدين ويصف Ollama لإعدادات سطح المكتب وLinux، لذلك لا يوجد توثيق لتشغيل نموذج على الهاتف نفسه.',
+          '**المتطلبات والسعر:** Android 11 أو أحدث بحسب المطوّر (الحزمة com.prefy.app). Prefy في نسخة تجريبية مغلقة مع 100 رسالة ابتدائية؛ وتُنشر الأسعار العامة بعد انتهائها.',
+          '**الخصوصية والترخيص:** تذكر سياسة الخصوصية شركة Dear Innovations OÜ في إستونيا وتقول إن الطلبات تذهب إلى مزوّد الذكاء الاصطناعي الذي تختاره. لم نعثر على شيفرة مصدرية عامة للتطبيق (ومستودع MIT على GitHub يضم وثائق مرجعية)، ولم يُذكر ما إذا كانت الطلبات الموجهة إلى النماذج المحلية تمر عبر خوادم Prefy.',
+          '**طريقة التثبيت:** ملف APK موقّع من prefy.com/download/android أو تطبيق الويب على cloud.prefy.com؛ ولا تربط صفحة التنزيل بصفحة على Google Play. أحدث إدخال في سجل التغييرات بتاريخ 13 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'التفاصيل أعلاه مصدرها موقع المطوّر وسياسة الخصوصية وسجل التغييرات؛ ولم نفتح Prefy على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Prefy](/ar/power-local-llm/prefy-review).',
+          },
+        ],
+      },
       zero1llm: {
         id: 'zero1llm',
         title: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)',
@@ -7246,6 +7406,7 @@ snippetBlocks: [
       { label: 'On Device LLM: 내장 모델로 쓰는 간단한 오프라인 채팅(미측정)', anchor: '#on-device-llm' },
       { label: 'Conduit: Open WebUI와 자체 엔드포인트용 클라이언트(미측정)', anchor: '#conduit' },
       { label: 'Skales: 데스크톱·휴대폰용 에이전트 앱(미측정)', anchor: '#skales' },
+      { label: 'Prefy: Android APK를 제공하는 비공개 베타 에이전트 작업 공간(미측정)', anchor: '#prefy' },
       { label: 'Zero1LLM: 컴퓨터와 연결되는 로컬 AI(미측정)', anchor: '#zero1llm' },
       { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
       { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
@@ -7720,6 +7881,25 @@ snippetBlocks: [
           {
             type: 'tip',
             text: '위 내용은 개발자 웹사이트, 개인정보 처리 안내, 라이선스, GitHub 저장소에서 가져온 것이며, 저희 테스트 휴대폰에서 Skales를 열어 보지는 않았습니다. 자세한 내용: [Skales 리뷰](/ko/power-local-llm/skales-review).',
+          },
+        ],
+      },
+      prefy: {
+        id: 'prefy',
+        title: 'Prefy: Android APK를 제공하는 비공개 베타 에이전트 작업 공간(미측정)',
+        content:
+          '**Prefy는 Mac·Windows·Linux 앱과 함께 Android 버전을 서명된 APK 또는 Chrome 웹 앱으로 제공하는 멀티 모델 에이전트 작업 공간입니다.** 주요 비교 이후에 추가되어 비교표에 없으며 저희 테스트 대상도 아니었습니다.',
+        items: [
+          '**기능:** 개발사는 에이전트들이 편집 가능한 하나의 메모리, 40개 이상의 커넥터, 전송·예약·결제 전 승인 단계를 공유하며 데스크톱 앱 및 Telegram 봇과 동기화된다고 설명합니다. 이 중 어느 것도 확인하지 않았습니다.',
+          '**모델:** 휴대폰 앱은 작업 공간의 클라이언트입니다. 개발사는 제공업체로 Claude, Codex, Gemini, Grok, Cursor, 로컬 Ollama를 꼽고 Ollama는 데스크톱과 Linux 구성에서 설명하므로, 휴대폰 자체에서 모델을 실행하는 방법은 문서화되어 있지 않습니다.',
+          '**요구 사항과 가격:** 개발사에 따르면 Android 11 이상(패키지 com.prefy.app). Prefy는 시작 메시지 100개가 포함된 비공개 베타이며, 공개 가격은 베타 종료 후 발표됩니다.',
+          '**개인정보와 라이선스:** 개인정보 처리방침은 에스토니아의 Dear Innovations OÜ를 명시하고 프롬프트가 선택한 AI 제공업체로 전달된다고 밝힙니다. 앱의 공개 소스 코드는 찾지 못했습니다(GitHub의 MIT 저장소에는 참고 문서가 있습니다). 로컬 모델용 프롬프트가 Prefy 서버를 거치는지는 명시되어 있지 않습니다.',
+          '**설치 경로:** prefy.com/download/android의 서명된 APK 또는 cloud.prefy.com의 웹 앱. 다운로드 페이지에는 Google Play 등록 정보 링크가 없습니다. 변경 내역의 최신 항목은 2026년 12월 13일자입니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 개발사의 웹사이트, 개인정보 처리방침, 변경 내역에서 가져왔으며, 저희 테스트 휴대폰에서 Prefy를 열어 보지는 않았습니다. 자세한 내용: [Prefy 리뷰](/ko/power-local-llm/prefy-review).',
           },
         ],
       },

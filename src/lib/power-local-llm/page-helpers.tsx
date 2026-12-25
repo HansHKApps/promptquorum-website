@@ -1258,6 +1258,7 @@ const HUB_THEMES: Array<{
       'headroom-review',
       'tradingagents-review',
       'aionui-review',
+      'prefy-review',
       'oh-my-pi-review',
       'opencodereview-review',
       'open-design-review',

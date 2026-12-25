@@ -1326,6 +1326,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'voquill-review': 'voquill-review',
   'opentypeless-review': 'opentypeless-review',
   'sayit-review': 'sayit-review',
+  'prefy-review': 'prefy-review',
   'apipark-review': 'apipark-review',
   'audioghost-ai-review': 'audioghost-ai-review',
   'autohand-code-review': 'autohand-code-review',
