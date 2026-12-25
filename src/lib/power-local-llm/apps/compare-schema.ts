@@ -194,7 +194,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'AI video editing',
       subs: ['video-editing'],
       article: 'local-ai-video-editing-compared',
-      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video'],
+      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video', 'videoproc-converter-ai'],
       labelKey: 'segVideoEdit',
       attributes: [
         { key: 'timeline', label: 'Timeline editor', kind: 'boolean' },
@@ -211,7 +211,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Photo editing & upscaling',
       subs: ['editing-upscaling'],
       article: 'local-ai-photo-editing-upscaling-compared',
-      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl'],
+      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai'],
       labelKey: 'segPhotoEdit',
       attributes: [
         { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },

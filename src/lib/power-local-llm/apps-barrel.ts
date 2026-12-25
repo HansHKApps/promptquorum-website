@@ -766,6 +766,20 @@ import { app as app_sandbook } from './apps/sandbook'
 import { app as app_scrieb } from './apps/scrieb'
 import { app as app_sonible_pure_level } from './apps/sonible-pure-level'
 import { app as app_sonible_pure_unmask } from './apps/sonible-pure-unmask'
+import { app as app_sonible_smartchain } from './apps/sonible-smartchain'
+import { app as app_sonible_smarteq } from './apps/sonible-smarteq'
+import { app as app_speakup } from './apps/speakup'
+import { app as app_speechpulse } from './apps/speechpulse'
+import { app as app_videoproc_converter_ai } from './apps/videoproc-converter-ai'
+import { app as app_voibe } from './apps/voibe'
+import { app as app_whisper_mate } from './apps/whisper-mate'
+import { app as app_whisperian } from './apps/whisperian'
+import { app as app_tts_webui } from './apps/tts-webui'
+import { app as app_usecomputer } from './apps/usecomputer'
+import { app as app_dictus_desktop } from './apps/dictus-desktop'
+import { app as app_aiden } from './apps/aiden'
+import { app as app_riffado } from './apps/riffado'
+import { app as app_ownpilot } from './apps/ownpilot'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1520,6 +1534,20 @@ export const localAiApps: ToolRecord[] = [
   app_scrieb,
   app_sonible_pure_level,
   app_sonible_pure_unmask,
+  app_sonible_smartchain,
+  app_sonible_smarteq,
+  app_speakup,
+  app_speechpulse,
+  app_videoproc_converter_ai,
+  app_voibe,
+  app_whisper_mate,
+  app_whisperian,
+  app_tts_webui,
+  app_usecomputer,
+  app_dictus_desktop,
+  app_aiden,
+  app_riffado,
+  app_ownpilot,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

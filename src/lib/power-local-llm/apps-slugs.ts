@@ -686,6 +686,20 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'scrieb': 'scrieb',
   'sonible-pure-level': 'sonible-pure-level',
   'sonible-pure-unmask': 'sonible-pure-unmask',
+  'sonible-smartchain': 'sonible-smartchain',
+  'sonible-smarteq': 'sonible-smarteq',
+  'speakup': 'speakup',
+  'speechpulse': 'speechpulse',
+  'videoproc-converter-ai': 'videoproc-converter-ai',
+  'voibe': 'voibe',
+  'whisper-mate': 'whisper-mate',
+  'whisperian': 'whisperian',
+  'tts-webui': 'tts-webui',
+  'usecomputer': 'usecomputer',
+  'dictus-desktop': 'dictus-desktop',
+  'aiden': 'aiden',
+  'riffado': 'riffado',
+  'ownpilot': 'ownpilot',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

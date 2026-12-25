@@ -881,6 +881,20 @@ import { article as a_sandbook_review } from './articles/sandbook-review'
 import { article as a_scrieb_review } from './articles/scrieb-review'
 import { article as a_sonible_pure_level_review } from './articles/sonible-pure-level-review'
 import { article as a_sonible_pure_unmask_review } from './articles/sonible-pure-unmask-review'
+import { article as a_sonible_smartchain_review } from './articles/sonible-smartchain-review'
+import { article as a_sonible_smarteq_review } from './articles/sonible-smarteq-review'
+import { article as a_speakup_review } from './articles/speakup-review'
+import { article as a_speechpulse_review } from './articles/speechpulse-review'
+import { article as a_videoproc_converter_ai_review } from './articles/videoproc-converter-ai-review'
+import { article as a_voibe_review } from './articles/voibe-review'
+import { article as a_whisper_mate_review } from './articles/whisper-mate-review'
+import { article as a_whisperian_review } from './articles/whisperian-review'
+import { article as a_tts_webui_review } from './articles/tts-webui-review'
+import { article as a_usecomputer_review } from './articles/usecomputer-review'
+import { article as a_dictus_desktop_review } from './articles/dictus-desktop-review'
+import { article as a_aiden_review } from './articles/aiden-review'
+import { article as a_riffado_review } from './articles/riffado-review'
+import { article as a_ownpilot_review } from './articles/ownpilot-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1799,6 +1813,20 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'scrieb-review': a_scrieb_review,
   'sonible-pure-level-review': a_sonible_pure_level_review,
   'sonible-pure-unmask-review': a_sonible_pure_unmask_review,
+  'sonible-smartchain-review': a_sonible_smartchain_review,
+  'sonible-smarteq-review': a_sonible_smarteq_review,
+  'speakup-review': a_speakup_review,
+  'speechpulse-review': a_speechpulse_review,
+  'videoproc-converter-ai-review': a_videoproc_converter_ai_review,
+  'voibe-review': a_voibe_review,
+  'whisper-mate-review': a_whisper_mate_review,
+  'whisperian-review': a_whisperian_review,
+  'tts-webui-review': a_tts_webui_review,
+  'usecomputer-review': a_usecomputer_review,
+  'dictus-desktop-review': a_dictus_desktop_review,
+  'aiden-review': a_aiden_review,
+  'riffado-review': a_riffado_review,
+  'ownpilot-review': a_ownpilot_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

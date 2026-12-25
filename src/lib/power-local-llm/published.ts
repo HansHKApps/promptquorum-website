@@ -1213,6 +1213,20 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'scrieb-review',
   'sonible-pure-level-review',
   'sonible-pure-unmask-review',
+  'sonible-smartchain-review',
+  'sonible-smarteq-review',
+  'speakup-review',
+  'speechpulse-review',
+  'videoproc-converter-ai-review',
+  'voibe-review',
+  'whisper-mate-review',
+  'whisperian-review',
+  'tts-webui-review',
+  'usecomputer-review',
+  'dictus-desktop-review',
+  'aiden-review',
+  'riffado-review',
+  'ownpilot-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true
