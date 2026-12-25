@@ -1046,6 +1046,46 @@ import { app as app_stenoai } from './apps/stenoai'
 import { app as app_voquill } from './apps/voquill'
 import { app as app_opentypeless } from './apps/opentypeless'
 import { app as app_sayit } from './apps/sayit'
+import { app as app_apipark } from './apps/apipark'
+import { app as app_audioghost_ai } from './apps/audioghost-ai'
+import { app as app_autohand_code } from './apps/autohand-code'
+import { app as app_beetroot } from './apps/beetroot'
+import { app as app_cicada } from './apps/cicada'
+import { app as app_cove } from './apps/cove'
+import { app as app_dashai } from './apps/dashai'
+import { app as app_defthand } from './apps/defthand'
+import { app as app_docling_studio } from './apps/docling-studio'
+import { app as app_dodari } from './apps/dodari'
+import { app as app_gaia } from './apps/gaia'
+import { app as app_gomodel } from './apps/gomodel'
+import { app as app_heard } from './apps/heard'
+import { app as app_helix } from './apps/helix'
+import { app as app_hippo_memory } from './apps/hippo-memory'
+import { app as app_hob } from './apps/hob'
+import { app as app_knovum } from './apps/knovum'
+import { app as app_kraken } from './apps/kraken'
+import { app as app_kronk } from './apps/kronk'
+import { app as app_localminidrama } from './apps/localminidrama'
+import { app as app_memorix } from './apps/memorix'
+import { app as app_mibee_nvr } from './apps/mibee-nvr'
+import { app as app_mika } from './apps/mika'
+import { app as app_mindroom } from './apps/mindroom'
+import { app as app_mirli } from './apps/mirli'
+import { app as app_omni } from './apps/omni'
+import { app as app_openvino_model_server } from './apps/openvino-model-server'
+import { app as app_pagekin } from './apps/pagekin'
+import { app as app_pasteguard } from './apps/pasteguard'
+import { app as app_pdfmathtranslate_next } from './apps/pdfmathtranslate-next'
+import { app as app_pinvou_agent } from './apps/pinvou-agent'
+import { app as app_pocket_tank } from './apps/pocket-tank'
+import { app as app_project_maya } from './apps/project-maya'
+import { app as app_qtranslate } from './apps/qtranslate'
+import { app as app_sourceweft } from './apps/sourceweft'
+import { app as app_superlocalmemory } from './apps/superlocalmemory'
+import { app as app_taos } from './apps/taos'
+import { app as app_thclaws } from './apps/thclaws'
+import { app as app_uteke } from './apps/uteke'
+import { app as app_wenlan } from './apps/wenlan'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2080,6 +2120,46 @@ export const localAiApps: ToolRecord[] = [
   app_voquill,
   app_opentypeless,
   app_sayit,
+  app_apipark,
+  app_audioghost_ai,
+  app_autohand_code,
+  app_beetroot,
+  app_cicada,
+  app_cove,
+  app_dashai,
+  app_defthand,
+  app_docling_studio,
+  app_dodari,
+  app_gaia,
+  app_gomodel,
+  app_heard,
+  app_helix,
+  app_hippo_memory,
+  app_hob,
+  app_knovum,
+  app_kraken,
+  app_kronk,
+  app_localminidrama,
+  app_memorix,
+  app_mibee_nvr,
+  app_mika,
+  app_mindroom,
+  app_mirli,
+  app_omni,
+  app_openvino_model_server,
+  app_pagekin,
+  app_pasteguard,
+  app_pdfmathtranslate_next,
+  app_pinvou_agent,
+  app_pocket_tank,
+  app_project_maya,
+  app_qtranslate,
+  app_sourceweft,
+  app_superlocalmemory,
+  app_taos,
+  app_thclaws,
+  app_uteke,
+  app_wenlan,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

@@ -5148,5 +5148,205 @@
     "cluster": "power-local-llm",
     "urlSlug": "sayit-review",
     "url": "/power-local-llm/sayit-review"
+  },
+  "apipark": {
+    "cluster": "power-local-llm",
+    "urlSlug": "apipark-review",
+    "url": "/power-local-llm/apipark-review"
+  },
+  "audioghost-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "audioghost-ai-review",
+    "url": "/power-local-llm/audioghost-ai-review"
+  },
+  "autohand-code": {
+    "cluster": "power-local-llm",
+    "urlSlug": "autohand-code-review",
+    "url": "/power-local-llm/autohand-code-review"
+  },
+  "beetroot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "beetroot-review",
+    "url": "/power-local-llm/beetroot-review"
+  },
+  "cicada": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cicada-review",
+    "url": "/power-local-llm/cicada-review"
+  },
+  "cove": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cove-review",
+    "url": "/power-local-llm/cove-review"
+  },
+  "dashai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dashai-review",
+    "url": "/power-local-llm/dashai-review"
+  },
+  "defthand": {
+    "cluster": "power-local-llm",
+    "urlSlug": "defthand-review",
+    "url": "/power-local-llm/defthand-review"
+  },
+  "docling-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "docling-studio-review",
+    "url": "/power-local-llm/docling-studio-review"
+  },
+  "dodari": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dodari-review",
+    "url": "/power-local-llm/dodari-review"
+  },
+  "gaia": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gaia-review",
+    "url": "/power-local-llm/gaia-review"
+  },
+  "gomodel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gomodel-review",
+    "url": "/power-local-llm/gomodel-review"
+  },
+  "heard": {
+    "cluster": "power-local-llm",
+    "urlSlug": "heard-review",
+    "url": "/power-local-llm/heard-review"
+  },
+  "helix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "helix-review",
+    "url": "/power-local-llm/helix-review"
+  },
+  "hippo-memory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hippo-memory-review",
+    "url": "/power-local-llm/hippo-memory-review"
+  },
+  "hob": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hob-review",
+    "url": "/power-local-llm/hob-review"
+  },
+  "knovum": {
+    "cluster": "power-local-llm",
+    "urlSlug": "knovum-review",
+    "url": "/power-local-llm/knovum-review"
+  },
+  "kraken": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kraken-review",
+    "url": "/power-local-llm/kraken-review"
+  },
+  "kronk": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kronk-review",
+    "url": "/power-local-llm/kronk-review"
+  },
+  "localminidrama": {
+    "cluster": "power-local-llm",
+    "urlSlug": "localminidrama-review",
+    "url": "/power-local-llm/localminidrama-review"
+  },
+  "memorix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "memorix-review",
+    "url": "/power-local-llm/memorix-review"
+  },
+  "mibee-nvr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mibee-nvr-review",
+    "url": "/power-local-llm/mibee-nvr-review"
+  },
+  "mika": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mika-review",
+    "url": "/power-local-llm/mika-review"
+  },
+  "mindroom": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mindroom-review",
+    "url": "/power-local-llm/mindroom-review"
+  },
+  "mirli": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mirli-review",
+    "url": "/power-local-llm/mirli-review"
+  },
+  "omni": {
+    "cluster": "power-local-llm",
+    "urlSlug": "omni-review",
+    "url": "/power-local-llm/omni-review"
+  },
+  "openvino-model-server": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openvino-model-server-review",
+    "url": "/power-local-llm/openvino-model-server-review"
+  },
+  "pagekin": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pagekin-review",
+    "url": "/power-local-llm/pagekin-review"
+  },
+  "pasteguard": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pasteguard-review",
+    "url": "/power-local-llm/pasteguard-review"
+  },
+  "pdfmathtranslate-next": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pdfmathtranslate-next-review",
+    "url": "/power-local-llm/pdfmathtranslate-next-review"
+  },
+  "pinvou-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pinvou-agent-review",
+    "url": "/power-local-llm/pinvou-agent-review"
+  },
+  "pocket-tank": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pocket-tank-review",
+    "url": "/power-local-llm/pocket-tank-review"
+  },
+  "project-maya": {
+    "cluster": "power-local-llm",
+    "urlSlug": "project-maya-review",
+    "url": "/power-local-llm/project-maya-review"
+  },
+  "qtranslate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "qtranslate-review",
+    "url": "/power-local-llm/qtranslate-review"
+  },
+  "sourceweft": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sourceweft-review",
+    "url": "/power-local-llm/sourceweft-review"
+  },
+  "superlocalmemory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "superlocalmemory-review",
+    "url": "/power-local-llm/superlocalmemory-review"
+  },
+  "taos": {
+    "cluster": "power-local-llm",
+    "urlSlug": "taos-review",
+    "url": "/power-local-llm/taos-review"
+  },
+  "thclaws": {
+    "cluster": "power-local-llm",
+    "urlSlug": "thclaws-review",
+    "url": "/power-local-llm/thclaws-review"
+  },
+  "uteke": {
+    "cluster": "power-local-llm",
+    "urlSlug": "uteke-review",
+    "url": "/power-local-llm/uteke-review"
+  },
+  "wenlan": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wenlan-review",
+    "url": "/power-local-llm/wenlan-review"
   }
 }

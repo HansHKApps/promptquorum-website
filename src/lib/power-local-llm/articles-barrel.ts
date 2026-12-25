@@ -1161,6 +1161,46 @@ import { article as a_stenoai_review } from './articles/stenoai-review'
 import { article as a_voquill_review } from './articles/voquill-review'
 import { article as a_opentypeless_review } from './articles/opentypeless-review'
 import { article as a_sayit_review } from './articles/sayit-review'
+import { article as a_apipark_review } from './articles/apipark-review'
+import { article as a_audioghost_ai_review } from './articles/audioghost-ai-review'
+import { article as a_autohand_code_review } from './articles/autohand-code-review'
+import { article as a_beetroot_review } from './articles/beetroot-review'
+import { article as a_cicada_review } from './articles/cicada-review'
+import { article as a_cove_review } from './articles/cove-review'
+import { article as a_dashai_review } from './articles/dashai-review'
+import { article as a_defthand_review } from './articles/defthand-review'
+import { article as a_docling_studio_review } from './articles/docling-studio-review'
+import { article as a_dodari_review } from './articles/dodari-review'
+import { article as a_gaia_review } from './articles/gaia-review'
+import { article as a_gomodel_review } from './articles/gomodel-review'
+import { article as a_heard_review } from './articles/heard-review'
+import { article as a_helix_review } from './articles/helix-review'
+import { article as a_hippo_memory_review } from './articles/hippo-memory-review'
+import { article as a_hob_review } from './articles/hob-review'
+import { article as a_knovum_review } from './articles/knovum-review'
+import { article as a_kraken_review } from './articles/kraken-review'
+import { article as a_kronk_review } from './articles/kronk-review'
+import { article as a_localminidrama_review } from './articles/localminidrama-review'
+import { article as a_memorix_review } from './articles/memorix-review'
+import { article as a_mibee_nvr_review } from './articles/mibee-nvr-review'
+import { article as a_mika_review } from './articles/mika-review'
+import { article as a_mindroom_review } from './articles/mindroom-review'
+import { article as a_mirli_review } from './articles/mirli-review'
+import { article as a_omni_review } from './articles/omni-review'
+import { article as a_openvino_model_server_review } from './articles/openvino-model-server-review'
+import { article as a_pagekin_review } from './articles/pagekin-review'
+import { article as a_pasteguard_review } from './articles/pasteguard-review'
+import { article as a_pdfmathtranslate_next_review } from './articles/pdfmathtranslate-next-review'
+import { article as a_pinvou_agent_review } from './articles/pinvou-agent-review'
+import { article as a_pocket_tank_review } from './articles/pocket-tank-review'
+import { article as a_project_maya_review } from './articles/project-maya-review'
+import { article as a_qtranslate_review } from './articles/qtranslate-review'
+import { article as a_sourceweft_review } from './articles/sourceweft-review'
+import { article as a_superlocalmemory_review } from './articles/superlocalmemory-review'
+import { article as a_taos_review } from './articles/taos-review'
+import { article as a_thclaws_review } from './articles/thclaws-review'
+import { article as a_uteke_review } from './articles/uteke-review'
+import { article as a_wenlan_review } from './articles/wenlan-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2359,6 +2399,46 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'voquill-review': a_voquill_review,
   'opentypeless-review': a_opentypeless_review,
   'sayit-review': a_sayit_review,
+  'apipark-review': a_apipark_review,
+  'audioghost-ai-review': a_audioghost_ai_review,
+  'autohand-code-review': a_autohand_code_review,
+  'beetroot-review': a_beetroot_review,
+  'cicada-review': a_cicada_review,
+  'cove-review': a_cove_review,
+  'dashai-review': a_dashai_review,
+  'defthand-review': a_defthand_review,
+  'docling-studio-review': a_docling_studio_review,
+  'dodari-review': a_dodari_review,
+  'gaia-review': a_gaia_review,
+  'gomodel-review': a_gomodel_review,
+  'heard-review': a_heard_review,
+  'helix-review': a_helix_review,
+  'hippo-memory-review': a_hippo_memory_review,
+  'hob-review': a_hob_review,
+  'knovum-review': a_knovum_review,
+  'kraken-review': a_kraken_review,
+  'kronk-review': a_kronk_review,
+  'localminidrama-review': a_localminidrama_review,
+  'memorix-review': a_memorix_review,
+  'mibee-nvr-review': a_mibee_nvr_review,
+  'mika-review': a_mika_review,
+  'mindroom-review': a_mindroom_review,
+  'mirli-review': a_mirli_review,
+  'omni-review': a_omni_review,
+  'openvino-model-server-review': a_openvino_model_server_review,
+  'pagekin-review': a_pagekin_review,
+  'pasteguard-review': a_pasteguard_review,
+  'pdfmathtranslate-next-review': a_pdfmathtranslate_next_review,
+  'pinvou-agent-review': a_pinvou_agent_review,
+  'pocket-tank-review': a_pocket_tank_review,
+  'project-maya-review': a_project_maya_review,
+  'qtranslate-review': a_qtranslate_review,
+  'sourceweft-review': a_sourceweft_review,
+  'superlocalmemory-review': a_superlocalmemory_review,
+  'taos-review': a_taos_review,
+  'thclaws-review': a_thclaws_review,
+  'uteke-review': a_uteke_review,
+  'wenlan-review': a_wenlan_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
