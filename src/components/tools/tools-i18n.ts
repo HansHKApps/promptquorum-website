@@ -417,15 +417,7 @@ const TOOLS_UI = {
     pt: 'Os melhores apps do diretório', ar: 'أفضل التطبيقات في الدليل', ko: '디렉터리 인기 앱',
   },
   resultsEmpty: {
-    en: 'No apps matched that hardware. Try raising RAM/VRAM, or browse the full directory below.',
-    de: 'Keine Apps passen zu dieser Hardware. Erhöhen Sie RAM/VRAM oder durchsuchen Sie unten das gesamte Verzeichnis.',
-    fr: 'Aucune application ne correspond à ce matériel. Augmentez la RAM/VRAM ou parcourez le répertoire complet ci-dessous.',
-    ja: '条件に合うアプリが見つかりませんでした。RAM/VRAMを増やすか、以下のディレクトリ全体をご覧ください。',
-    zh: '没有应用符合该硬件条件。请尝试提高 RAM/VRAM，或在下方浏览完整目录。',
-    es: 'Ninguna app coincide con ese hardware. Prueba a aumentar la RAM/VRAM o explora el directorio completo abajo.',
-    pt: 'Nenhum app corresponde a esse hardware. Tente aumentar a RAM/VRAM ou explore o diretório completo abaixo.',
-    ar: 'لم يتطابق أي تطبيق مع هذا الجهاز. جرّب زيادة الذاكرة العشوائية/VRAM أو تصفح الدليل الكامل أدناه.',
-    ko: '이 하드웨어에 맞는 앱이 없습니다. RAM/VRAM을 늘려보거나 아래에서 전체 디렉터리를 확인해 보세요.',
+    en: 'No apps matched these filters. Try a different software type, relax a filter, or browse the full directory below.', de: 'Keine Apps passen zu diesen Filtern. Wählen Sie eine andere Software-Art, lockern Sie einen Filter oder durchsuchen Sie unten das gesamte Verzeichnis.', fr: 'Aucune application ne correspond à ces filtres. Essayez un autre type de logiciel, assouplissez un filtre ou parcourez le répertoire complet ci-dessous.', ja: '条件に合うアプリが見つかりませんでした。別の種類を選ぶか、フィルターを緩めるか、以下のディレクトリ全体をご覧ください。', zh: '没有应用符合这些筛选条件。请尝试其他软件类型、放宽某个筛选条件，或在下方浏览完整目录。', es: 'Ninguna app coincide con estos filtros. Prueba otro tipo de software, relaja algún filtro o explora el directorio completo abajo.', pt: 'Nenhum app corresponde a esses filtros. Tente outro tipo de software, flexibilize um filtro ou explore o diretório completo abaixo.', ar: 'لم يتطابق أي تطبيق مع هذه المرشحات. جرّب نوع برنامج آخر أو خفف أحد المرشحات أو تصفح الدليل الكامل أدناه.', ko: '이 필터에 맞는 앱이 없습니다. 다른 소프트웨어 유형을 선택하거나 필터를 완화하거나 아래에서 전체 디렉터리를 확인해 보세요.',
   },
   readFullReview: {
     en: 'Read the full review', de: 'Vollständige Bewertung lesen', fr: 'Lire l\'avis complet',
@@ -530,6 +522,75 @@ const TOOLS_UI = {
     ar: 'بيانات الدليل تحريرية وقد تكون قديمة، وروابط التنزيل غير موثقة من قبل PromptQuorum. تحقق من المصدر الرسمي قبل التثبيت.',
     ko: '디렉터리 데이터는 편집 콘텐츠이며 오래되었을 수 있고, 다운로드 링크는 PromptQuorum이 검증하지 않았습니다. 설치 전 공식 출처를 확인하세요.',
   },
+  formUseCaseLabel: {
+    en: 'What do you want to do?', de: 'Was möchten Sie tun?', fr: 'Que voulez-vous faire ?', ja: 'やりたいこと', zh: '你想做什么？', es: '¿Qué quieres hacer?', pt: 'O que você quer fazer?', ar: 'ماذا تريد أن تفعل؟', ko: '무엇을 하고 싶나요?',
+  },
+  formUseCaseAny: {
+    en: 'Anything', de: 'Alles', fr: 'Tout', ja: 'すべて', zh: '全部', es: 'Cualquier cosa', pt: 'Qualquer coisa', ar: 'أي شيء', ko: '전체',
+  },
+  formCategoryLabel: {
+    en: 'Software type', de: 'Software-Art', fr: 'Type de logiciel', ja: 'ソフトウェアの種類', zh: '软件类型', es: 'Tipo de software', pt: 'Tipo de software', ar: 'نوع البرنامج', ko: '소프트웨어 유형',
+  },
+  formCategoryAny: {
+    en: 'All types', de: 'Alle Arten', fr: 'Tous les types', ja: 'すべての種類', zh: '所有类型', es: 'Todos los tipos', pt: 'Todos os tipos', ar: 'كل الأنواع', ko: '모든 유형',
+  },
+  formPriceLabel: {
+    en: 'Price', de: 'Preis', fr: 'Prix', ja: '価格', zh: '价格', es: 'Precio', pt: 'Preço', ar: 'السعر', ko: '가격',
+  },
+  priceFree: {
+    en: 'Free', de: 'Kostenlos', fr: 'Gratuit', ja: '無料', zh: '免费', es: 'Gratis', pt: 'Grátis', ar: 'مجاني', ko: '무료',
+  },
+  priceFreemium: {
+    en: 'Free + paid tier', de: 'Kostenlos + Bezahlstufe', fr: 'Gratuit + offre payante', ja: '無料＋有料プラン', zh: '免费＋付费版', es: 'Gratis + plan de pago', pt: 'Grátis + plano pago', ar: 'مجاني + خطة مدفوعة', ko: '무료 + 유료 플랜',
+  },
+  pricePaid: {
+    en: 'Paid', de: 'Kostenpflichtig', fr: 'Payant', ja: '有料', zh: '付费', es: 'De pago', pt: 'Pago', ar: 'مدفوع', ko: '유료',
+  },
+  formSortLabel: {
+    en: 'Sort by', de: 'Sortieren nach', fr: 'Trier par', ja: '並べ替え', zh: '排序', es: 'Ordenar por', pt: 'Ordenar por', ar: 'ترتيب حسب', ko: '정렬',
+  },
+  sortBest: {
+    en: 'Best match', de: 'Beste Treffer', fr: 'Pertinence', ja: 'おすすめ順', zh: '最佳匹配', es: 'Mejor coincidencia', pt: 'Melhor correspondência', ar: 'الأنسب', ko: '추천순',
+  },
+  sortNewest: {
+    en: 'Newest listed', de: 'Neueste zuerst', fr: 'Plus récentes', ja: '新着順', zh: '最新收录', es: 'Más recientes', pt: 'Mais recentes', ar: 'الأحدث', ko: '최신순',
+  },
+  sortEasiest: {
+    en: 'Easiest to install', de: 'Einfachste Installation', fr: 'Installation la plus simple', ja: 'インストールが簡単な順', zh: '安装最简单', es: 'Instalación más sencilla', pt: 'Instalação mais simples', ar: 'الأسهل تثبيتًا', ko: '설치 쉬운 순',
+  },
+  formActiveOnly: {
+    en: 'Hide apps with no update in 3+ months', de: 'Apps ohne Update seit über 3 Monaten ausblenden', fr: 'Masquer les applications sans mise à jour depuis plus de 3 mois', ja: '3か月以上更新のないアプリを非表示', zh: '隐藏 3 个月以上未更新的应用', es: 'Ocultar apps sin actualización en más de 3 meses', pt: 'Ocultar apps sem atualização há mais de 3 meses', ar: 'إخفاء التطبيقات التي لم تُحدَّث منذ أكثر من 3 أشهر', ko: '3개월 이상 업데이트 없는 앱 숨기기',
+  },
+  formLocalOnly: {
+    en: 'Hide cloud-only apps', de: 'Reine Cloud-Apps ausblenden', fr: 'Masquer les applications uniquement cloud', ja: 'クラウド専用アプリを非表示', zh: '隐藏仅云端的应用', es: 'Ocultar apps solo en la nube', pt: 'Ocultar apps apenas na nuvem', ar: 'إخفاء التطبيقات السحابية فقط', ko: '클라우드 전용 앱 숨기기',
+  },
+  formPageSize: {
+    en: 'Per page', de: 'Pro Seite', fr: 'Par page', ja: '1ページの件数', zh: '每页显示', es: 'Por página', pt: 'Por página', ar: 'لكل صفحة', ko: '페이지당',
+  },
+  formReset: {
+    en: 'Reset filters', de: 'Filter zurücksetzen', fr: 'Réinitialiser les filtres', ja: 'フィルターをリセット', zh: '重置筛选', es: 'Restablecer filtros', pt: 'Redefinir filtros', ar: 'إعادة ضبط المرشحات', ko: '필터 초기화',
+  },
+  pagePrev: {
+    en: 'Previous', de: 'Zurück', fr: 'Précédent', ja: '前へ', zh: '上一页', es: 'Anterior', pt: 'Anterior', ar: 'السابق', ko: '이전',
+  },
+  pageNext: {
+    en: 'Next', de: 'Weiter', fr: 'Suivant', ja: '次へ', zh: '下一页', es: 'Siguiente', pt: 'Próxima', ar: 'التالي', ko: '다음',
+  },
+  pageOf: {
+    en: 'Page {page} of {pages}', de: 'Seite {page} von {pages}', fr: 'Page {page} sur {pages}', ja: '{pages} ページ中 {page} ページ目', zh: '第 {page} 页，共 {pages} 页', es: 'Página {page} de {pages}', pt: 'Página {page} de {pages}', ar: 'الصفحة {page} من {pages}', ko: '{page} / {pages} 페이지',
+  },
+  resultsRange: {
+    en: 'Showing {from}–{to} of {total} apps that fit', de: '{from}–{to} von {total} passenden Apps', fr: '{from}–{to} sur {total} applications compatibles', ja: '{total} 件中 {from}–{to} 件を表示', zh: '显示第 {from}–{to} 款，共 {total} 款符合条件的应用', es: 'Mostrando {from}–{to} de {total} apps que encajan', pt: 'Mostrando {from}–{to} de {total} apps compatíveis', ar: 'عرض {from}–{to} من {total} تطبيقًا مناسبًا', ko: '맞는 앱 {total}개 중 {from}–{to}번째 표시',
+  },
+  wantChat: { en: 'Chat', de: 'Chatten', fr: 'Discuter', ja: 'チャット', zh: '聊天', es: 'Chatear', pt: 'Conversar', ar: 'الدردشة', ko: '채팅' },
+  wantCode: { en: 'Code', de: 'Programmieren', fr: 'Coder', ja: 'コーディング', zh: '编程', es: 'Programar', pt: 'Programar', ar: 'البرمجة', ko: '코딩' },
+  wantAgent: { en: 'Run agents', de: 'Agenten ausführen', fr: 'Exécuter des agents', ja: 'エージェントを実行', zh: '运行智能体', es: 'Ejecutar agentes', pt: 'Executar agentes', ar: 'تشغيل الوكلاء', ko: '에이전트 실행' },
+  wantDocs: { en: 'Chat with docs', de: 'Mit Dokumenten chatten', fr: 'Discuter avec des documents', ja: 'ドキュメントとチャット', zh: '与文档对话', es: 'Chatear con documentos', pt: 'Conversar com documentos', ar: 'الدردشة مع المستندات', ko: '문서와 채팅' },
+  wantImage: { en: 'Generate images', de: 'Bilder generieren', fr: 'Générer des images', ja: '画像を生成', zh: '生成图像', es: 'Generar imágenes', pt: 'Gerar imagens', ar: 'توليد الصور', ko: '이미지 생성' },
+  wantAudio: { en: 'Voice / audio', de: 'Sprache / Audio', fr: 'Voix / audio', ja: '音声・オーディオ', zh: '语音/音频', es: 'Voz / audio', pt: 'Voz / áudio', ar: 'الصوت', ko: '음성 / 오디오' },
+  wantPhone: { en: 'Use on my phone', de: 'Auf dem Handy nutzen', fr: 'Utiliser sur mon téléphone', ja: 'スマホで使う', zh: '在手机上使用', es: 'Usar en mi teléfono', pt: 'Usar no celular', ar: 'الاستخدام على هاتفي', ko: '휴대폰에서 사용' },
+  wantBuild: { en: 'Build my own app', de: 'Eigene App entwickeln', fr: 'Créer ma propre appli', ja: '自分でアプリを作る', zh: '构建自己的应用', es: 'Crear mi propia app', pt: 'Criar meu próprio app', ar: 'بناء تطبيقي الخاص', ko: '내 앱 만들기' },
+  wantServe: { en: 'Serve a model', de: 'Ein Modell bereitstellen', fr: 'Servir un modèle', ja: 'モデルを配信する', zh: '部署模型', es: 'Servir un modelo', pt: 'Servir um modelo', ar: 'تشغيل نموذج كخدمة', ko: '모델 서빙' },
   breadcrumbHome: {
     en: 'Home', de: 'Startseite', fr: 'Accueil', ja: 'ホーム', zh: '首页',
     es: 'Inicio', pt: 'Início', ar: 'الصفحة الرئيسية', ko: '홈',
