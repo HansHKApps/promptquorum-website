@@ -101,7 +101,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Translation',
       subs: ['translation'],
       article: 'local-ai-translation-apps-compared',
-      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox'],
+      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch'],
       labelKey: 'segTranslation',
       attributes: [
         { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },
@@ -134,7 +134,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Cameras and smart home',
       subs: ['security-cameras-nvr'],
       article: 'local-ai-camera-smart-home-compared',
-      tools: ['blue-iris', 'frigate', 'scrypted', 'llm-vision'],
+      tools: ['blue-iris', 'frigate', 'scrypted', 'llm-vision', 'viseron', 'zoneminder'],
       labelKey: 'segCameras',
       attributes: [
         { key: 'objectDetection', label: 'Built-in object detection', kind: 'boolean' },
@@ -194,7 +194,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'AI video editing',
       subs: ['video-editing'],
       article: 'local-ai-video-editing-compared',
-      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video', 'videoproc-converter-ai'],
+      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video', 'videoproc-converter-ai', 'concat', 'hyperframes', 'shotcut', 'openscreen', 'the-anime-scripter'],
       labelKey: 'segVideoEdit',
       attributes: [
         { key: 'timeline', label: 'Timeline editor', kind: 'boolean' },
@@ -211,7 +211,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Photo editing & upscaling',
       subs: ['editing-upscaling'],
       article: 'local-ai-photo-editing-upscaling-compared',
-      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai'],
+      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai', 'rembg'],
       labelKey: 'segPhotoEdit',
       attributes: [
         { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },
