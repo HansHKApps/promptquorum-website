@@ -792,6 +792,11 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'kindi-review',
+      'pmetal-review',
+      'flyx-review',
+      'flide-review',
+      'llamactl-review',
       'project-maya-review',
       'openvino-model-server-review',
       'kronk-review',
@@ -950,6 +955,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-blue-50 text-blue-700 border-blue-200',
     colorDot: 'bg-blue-400',
     slugs: [
+      'plinth-review',
+      'zeraix-review',
       'hob-review',
       'dashai-review',
       'cove-review',
@@ -1018,6 +1025,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'better-vault-review',
+      'orbit-review',
       'sourceweft-review',
       'docling-studio-review',
       'knownote-review',
@@ -1171,6 +1180,18 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'verdict-review',
+      'loors-review',
+      'kwant-review',
+      'keystone-review',
+      'openhack-review',
+      'suparagent-review',
+      'algernon-review',
+      'hermes-router-review',
+      'songe-review',
+      'dreamshift-review',
+      'nod-review',
+      'librefang-review',
       'wenlan-review',
       'uteke-review',
       'thclaws-review',
@@ -1448,6 +1469,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-rose-50 text-rose-700 border-rose-200',
     colorDot: 'bg-rose-400',
     slugs: [
+      'lettuceai-review',
       'pagekin-review',
       'front-porch-ai-review',
       'best-local-llm-creative-writing',
@@ -1577,6 +1599,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'synthadoc-review',
       'qtranslate-review',
       'pdfmathtranslate-next-review',
       'omni-review',
@@ -1716,6 +1739,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'voltip-review',
+      'arara-voice-review',
+      'opensubs-review',
       'mirli-review',
       'heard-review',
       'cicada-review',
@@ -1957,6 +1983,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'iv-studio-review',
+      'superpicky-review',
       'localminidrama-review',
       'sdai-review',
       'nodetool-review',

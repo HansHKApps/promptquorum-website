@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1074 listed projects."
+          "title": "The 14 categories of the directory, covering 1102 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -27235,6 +27235,510 @@
       "images": []
     },
     "wenlan-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "librefang-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "zeraix-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "orbit-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "opensubs-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "arara-voice-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "voltip-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "llamactl-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "better-vault-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "nod-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "flide-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "dreamshift-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "flyx-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "superpicky-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "iv-studio-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "songe-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "lettuceai-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "synthadoc-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "hermes-router-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "algernon-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "pmetal-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "suparagent-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "openhack-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "keystone-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "kwant-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "kindi-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "loors-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "plinth-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "verdict-review": {
       "dateModified": "2026-12-25",
       "lastFactChecked": null,
       "publishDate": "2026-12-25",

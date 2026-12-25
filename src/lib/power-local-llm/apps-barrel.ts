@@ -1087,6 +1087,34 @@ import { app as app_taos } from './apps/taos'
 import { app as app_thclaws } from './apps/thclaws'
 import { app as app_uteke } from './apps/uteke'
 import { app as app_wenlan } from './apps/wenlan'
+import { app as app_librefang } from './apps/librefang'
+import { app as app_zeraix } from './apps/zeraix'
+import { app as app_orbit } from './apps/orbit'
+import { app as app_opensubs } from './apps/opensubs'
+import { app as app_arara_voice } from './apps/arara-voice'
+import { app as app_voltip } from './apps/voltip'
+import { app as app_llamactl } from './apps/llamactl'
+import { app as app_better_vault } from './apps/better-vault'
+import { app as app_nod } from './apps/nod'
+import { app as app_flide } from './apps/flide'
+import { app as app_dreamshift } from './apps/dreamshift'
+import { app as app_flyx } from './apps/flyx'
+import { app as app_superpicky } from './apps/superpicky'
+import { app as app_iv_studio } from './apps/iv-studio'
+import { app as app_songe } from './apps/songe'
+import { app as app_lettuceai } from './apps/lettuceai'
+import { app as app_synthadoc } from './apps/synthadoc'
+import { app as app_hermes_router } from './apps/hermes-router'
+import { app as app_algernon } from './apps/algernon'
+import { app as app_pmetal } from './apps/pmetal'
+import { app as app_suparagent } from './apps/suparagent'
+import { app as app_openhack } from './apps/openhack'
+import { app as app_keystone } from './apps/keystone'
+import { app as app_kwant } from './apps/kwant'
+import { app as app_kindi } from './apps/kindi'
+import { app as app_loors } from './apps/loors'
+import { app as app_plinth } from './apps/plinth'
+import { app as app_verdict } from './apps/verdict'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -2162,6 +2190,34 @@ export const localAiApps: ToolRecord[] = [
   app_thclaws,
   app_uteke,
   app_wenlan,
+  app_librefang,
+  app_zeraix,
+  app_orbit,
+  app_opensubs,
+  app_arara_voice,
+  app_voltip,
+  app_llamactl,
+  app_better_vault,
+  app_nod,
+  app_flide,
+  app_dreamshift,
+  app_flyx,
+  app_superpicky,
+  app_iv_studio,
+  app_songe,
+  app_lettuceai,
+  app_synthadoc,
+  app_hermes_router,
+  app_algernon,
+  app_pmetal,
+  app_suparagent,
+  app_openhack,
+  app_keystone,
+  app_kwant,
+  app_kindi,
+  app_loors,
+  app_plinth,
+  app_verdict,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

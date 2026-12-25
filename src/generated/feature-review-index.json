@@ -5353,5 +5353,145 @@
     "cluster": "power-local-llm",
     "urlSlug": "wenlan-review",
     "url": "/power-local-llm/wenlan-review"
+  },
+  "librefang": {
+    "cluster": "power-local-llm",
+    "urlSlug": "librefang-review",
+    "url": "/power-local-llm/librefang-review"
+  },
+  "zeraix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zeraix-review",
+    "url": "/power-local-llm/zeraix-review"
+  },
+  "orbit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orbit-review",
+    "url": "/power-local-llm/orbit-review"
+  },
+  "opensubs": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opensubs-review",
+    "url": "/power-local-llm/opensubs-review"
+  },
+  "arara-voice": {
+    "cluster": "power-local-llm",
+    "urlSlug": "arara-voice-review",
+    "url": "/power-local-llm/arara-voice-review"
+  },
+  "voltip": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voltip-review",
+    "url": "/power-local-llm/voltip-review"
+  },
+  "llamactl": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llamactl-review",
+    "url": "/power-local-llm/llamactl-review"
+  },
+  "better-vault": {
+    "cluster": "power-local-llm",
+    "urlSlug": "better-vault-review",
+    "url": "/power-local-llm/better-vault-review"
+  },
+  "nod": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nod-review",
+    "url": "/power-local-llm/nod-review"
+  },
+  "flide": {
+    "cluster": "power-local-llm",
+    "urlSlug": "flide-review",
+    "url": "/power-local-llm/flide-review"
+  },
+  "dreamshift": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dreamshift-review",
+    "url": "/power-local-llm/dreamshift-review"
+  },
+  "flyx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "flyx-review",
+    "url": "/power-local-llm/flyx-review"
+  },
+  "superpicky": {
+    "cluster": "power-local-llm",
+    "urlSlug": "superpicky-review",
+    "url": "/power-local-llm/superpicky-review"
+  },
+  "iv-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "iv-studio-review",
+    "url": "/power-local-llm/iv-studio-review"
+  },
+  "songe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "songe-review",
+    "url": "/power-local-llm/songe-review"
+  },
+  "lettuceai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lettuceai-review",
+    "url": "/power-local-llm/lettuceai-review"
+  },
+  "synthadoc": {
+    "cluster": "power-local-llm",
+    "urlSlug": "synthadoc-review",
+    "url": "/power-local-llm/synthadoc-review"
+  },
+  "hermes-router": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hermes-router-review",
+    "url": "/power-local-llm/hermes-router-review"
+  },
+  "algernon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "algernon-review",
+    "url": "/power-local-llm/algernon-review"
+  },
+  "pmetal": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pmetal-review",
+    "url": "/power-local-llm/pmetal-review"
+  },
+  "suparagent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "suparagent-review",
+    "url": "/power-local-llm/suparagent-review"
+  },
+  "openhack": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openhack-review",
+    "url": "/power-local-llm/openhack-review"
+  },
+  "keystone": {
+    "cluster": "power-local-llm",
+    "urlSlug": "keystone-review",
+    "url": "/power-local-llm/keystone-review"
+  },
+  "kwant": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kwant-review",
+    "url": "/power-local-llm/kwant-review"
+  },
+  "kindi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kindi-review",
+    "url": "/power-local-llm/kindi-review"
+  },
+  "loors": {
+    "cluster": "power-local-llm",
+    "urlSlug": "loors-review",
+    "url": "/power-local-llm/loors-review"
+  },
+  "plinth": {
+    "cluster": "power-local-llm",
+    "urlSlug": "plinth-review",
+    "url": "/power-local-llm/plinth-review"
+  },
+  "verdict": {
+    "cluster": "power-local-llm",
+    "urlSlug": "verdict-review",
+    "url": "/power-local-llm/verdict-review"
   }
 }
