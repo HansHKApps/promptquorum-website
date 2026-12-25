@@ -271,6 +271,8 @@ A price inside a nugget follows the price rules of the run (§ UPDATE RULE at th
 
 #### Writing rules for pages with an original
 
+**App reviews** also follow `docs/NAME_SEARCH_TITLES.md` (five research questions, fact file per app, title patterns, "Before you install" section). Protected pages and the title-change table below still apply.
+
 - Prefer the contrarian angle when the facts carry it: "Who Should Not Use <Name>", "Skip <Name> If <condition>", "Before You Choose <Name>: <drawback>".
 - Say what to use instead, and when the product is the right choice.
 - No "hidden", "secret", "scam" or "dangerous" without proof. No claim of testing unless we tested.
