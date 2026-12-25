@@ -889,6 +889,22 @@ import { app as app_talkify } from './apps/talkify'
 import { app as app_tensorsharp } from './apps/tensorsharp'
 import { app as app_vocamac } from './apps/vocamac'
 import { app as app_xerj } from './apps/xerj'
+import { app as app_paperless_ngx } from './apps/paperless-ngx'
+import { app as app_paddleocr } from './apps/paddleocr'
+import { app as app_pdfmathtranslate } from './apps/pdfmathtranslate'
+import { app as app_skyvern } from './apps/skyvern'
+import { app as app_pi_coding_agent } from './apps/pi-coding-agent'
+import { app as app_deerflow } from './apps/deerflow'
+import { app as app_crush } from './apps/crush'
+import { app as app_agenticseek } from './apps/agenticseek'
+import { app as app_astrbot } from './apps/astrbot'
+import { app as app_cowagent } from './apps/cowagent'
+import { app as app_lunatranslator } from './apps/lunatranslator'
+import { app as app_easydict } from './apps/easydict'
+import { app as app_darktable } from './apps/darktable'
+import { app as app_rapidraw } from './apps/rapidraw'
+import { app as app_vidbee } from './apps/vidbee'
+import { app as app_kiss_translator } from './apps/kiss-translator'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1766,6 +1782,22 @@ export const localAiApps: ToolRecord[] = [
   app_tensorsharp,
   app_vocamac,
   app_xerj,
+  app_paperless_ngx,
+  app_paddleocr,
+  app_pdfmathtranslate,
+  app_skyvern,
+  app_pi_coding_agent,
+  app_deerflow,
+  app_crush,
+  app_agenticseek,
+  app_astrbot,
+  app_cowagent,
+  app_lunatranslator,
+  app_easydict,
+  app_darktable,
+  app_rapidraw,
+  app_vidbee,
+  app_kiss_translator,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

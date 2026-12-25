@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 876 listed projects."
+          "title": "The 14 categories of the directory, covering 892 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -23671,6 +23671,294 @@
       "images": []
     },
     "xerj-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "paperless-ngx-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "paddleocr-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "pdfmathtranslate-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "skyvern-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "pi-coding-agent-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "deerflow-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "crush-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "agenticseek-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "astrbot-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "cowagent-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "lunatranslator-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "easydict-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "darktable-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "rapidraw-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "vidbee-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "kiss-translator-review": {
       "dateModified": "2026-12-25",
       "lastFactChecked": null,
       "publishDate": "2026-12-25",

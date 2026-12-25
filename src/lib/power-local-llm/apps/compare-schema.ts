@@ -101,7 +101,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Translation',
       subs: ['translation'],
       article: 'local-ai-translation-apps-compared',
-      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it'],
+      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it', 'lunatranslator', 'easydict', 'kiss-translator', 'pdfmathtranslate'],
       labelKey: 'segTranslation',
       attributes: [
         { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },
@@ -211,7 +211,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Photo editing & upscaling',
       subs: ['editing-upscaling'],
       article: 'local-ai-photo-editing-upscaling-compared',
-      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai', 'rembg', 'calibraw', 'rembrandt', 'nextgenup'],
+      tools: ['ai-cutoutwerk', 'alh-pro', 'avclabs-photo-enhancer', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'radiant-photo', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl', 'videoproc-converter-ai', 'rembg', 'calibraw', 'rembrandt', 'nextgenup', 'darktable', 'rapidraw'],
       labelKey: 'segPhotoEdit',
       attributes: [
         { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },

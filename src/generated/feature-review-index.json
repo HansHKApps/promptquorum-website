@@ -4363,5 +4363,85 @@
     "cluster": "power-local-llm",
     "urlSlug": "xerj-review",
     "url": "/power-local-llm/xerj-review"
+  },
+  "paperless-ngx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "paperless-ngx-review",
+    "url": "/power-local-llm/paperless-ngx-review"
+  },
+  "paddleocr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "paddleocr-review",
+    "url": "/power-local-llm/paddleocr-review"
+  },
+  "pdfmathtranslate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pdfmathtranslate-review",
+    "url": "/power-local-llm/pdfmathtranslate-review"
+  },
+  "skyvern": {
+    "cluster": "power-local-llm",
+    "urlSlug": "skyvern-review",
+    "url": "/power-local-llm/skyvern-review"
+  },
+  "pi-coding-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pi-coding-agent-review",
+    "url": "/power-local-llm/pi-coding-agent-review"
+  },
+  "deerflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "deerflow-review",
+    "url": "/power-local-llm/deerflow-review"
+  },
+  "crush": {
+    "cluster": "power-local-llm",
+    "urlSlug": "crush-review",
+    "url": "/power-local-llm/crush-review"
+  },
+  "agenticseek": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agenticseek-review",
+    "url": "/power-local-llm/agenticseek-review"
+  },
+  "astrbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "astrbot-review",
+    "url": "/power-local-llm/astrbot-review"
+  },
+  "cowagent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cowagent-review",
+    "url": "/power-local-llm/cowagent-review"
+  },
+  "lunatranslator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lunatranslator-review",
+    "url": "/power-local-llm/lunatranslator-review"
+  },
+  "easydict": {
+    "cluster": "power-local-llm",
+    "urlSlug": "easydict-review",
+    "url": "/power-local-llm/easydict-review"
+  },
+  "darktable": {
+    "cluster": "power-local-llm",
+    "urlSlug": "darktable-review",
+    "url": "/power-local-llm/darktable-review"
+  },
+  "rapidraw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rapidraw-review",
+    "url": "/power-local-llm/rapidraw-review"
+  },
+  "vidbee": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vidbee-review",
+    "url": "/power-local-llm/vidbee-review"
+  },
+  "kiss-translator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kiss-translator-review",
+    "url": "/power-local-llm/kiss-translator-review"
   }
 }

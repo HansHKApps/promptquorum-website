@@ -976,6 +976,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'paddleocr-review',
+      'paperless-ngx-review',
       'xerj-review',
       'rag-assistant-for-zotero-review',
       'rapidocr-review',
@@ -1112,6 +1114,13 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'cowagent-review',
+      'astrbot-review',
+      'agenticseek-review',
+      'crush-review',
+      'deerflow-review',
+      'pi-coding-agent-review',
+      'skyvern-review',
       'peekaboo-review',
       'openresearch-review',
       'ollaya-review',
@@ -1447,6 +1456,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'kiss-translator-review',
+      'easydict-review',
+      'lunatranslator-review',
+      'pdfmathtranslate-review',
       'oh-my-ppt-review',
       'ranuts-document-review',
       'lexicon-review',
@@ -1558,6 +1571,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'vidbee-review',
       'vocamac-review',
       'talkify-review',
       'openasr-review',
@@ -1769,6 +1783,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'rapidraw-review',
+      'darktable-review',
       'nextgenup-review',
       'rembrandt-review',
       'rollfilm-review',
