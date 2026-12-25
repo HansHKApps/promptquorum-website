@@ -17,6 +17,7 @@ import { AppLink as Link } from '@/components/AppLink'
 import { truncateTitle } from '@/lib/utils'
 import { PowerLocalLLMPostClient } from '@/components/PowerLocalLLMPostClient'
 import { loadPowerArticle } from './load-article'
+import { loadPowerIndex, type PowerIndex } from './load-index'
 import { POWER_LLM_SLUG_TO_KEY } from './slugs'
 import { powerLLMAlternates, powerLLMHubPath, powerLLMArticlePath } from './metadata-helpers'
 import { POWER_LLM_BRIEFS, type ArticleBrief } from './briefs'
@@ -2810,12 +2811,10 @@ function latestPowerLLMDateModified(content: PowerContent): string {
   return dates.sort().at(-1) ?? '2026-05-07'
 }
 
-// The hub lists every article, so it needs the whole barrel. Imported here, on demand, so that article
-// pages (same module) never load it.
-type PowerContent = typeof import('./content').powerLLMContent
+type PowerContent = PowerIndex
 
 async function renderLocalizedHub(lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko') {
-  const { powerLLMContent } = await import('./content')
+  const powerLLMContent = await loadPowerIndex()
   const lastUpdated = latestPowerLLMDateModified(powerLLMContent)
   const hero = HUB_HERO_L10N[lang]
   const faqs = HUB_FAQS_L10N[lang].map((f) => ({

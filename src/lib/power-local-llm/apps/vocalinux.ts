@@ -47,8 +47,6 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/VocaHQ/vocalinux/releases/latest',
   },
   verdict: 'Best for Linux users who want a free graphical dictation app with several local engines; limited to Linux, with CPU-only distro packages, a lagging Snap channel and a telemetry default in releases before 0.19.0 per the release notes.',
-  hqCountry: 'US', // VocaHQ GitHub organisation profile states "United States of America"
-  hqCountrySource: 'https://github.com/VocaHQ',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-20', // newest substantive commits on main (release v0.19.0 2026-12-03)
   lastUpstreamUpdateSource: 'https://github.com/VocaHQ/vocalinux/commits/main',

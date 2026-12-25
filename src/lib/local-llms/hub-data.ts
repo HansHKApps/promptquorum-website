@@ -2,7 +2,7 @@ import { llmContent } from '@/lib/local-llms/content'
 import { LLM_SLUG_TO_KEY } from '@/lib/local-llms/slugs'
 import { COMING_SOON_SLUGS } from '@/lib/local-llms/comingSoon'
 import { llmThemes } from '@/lib/local-llms/themes'
-import { powerLLMContent } from '@/lib/power-local-llm/content'
+import { loadPowerIndex } from '@/lib/power-local-llm/load-index'
 import { POWER_LLM_SLUG_TO_KEY } from '@/lib/power-local-llm/slugs'
 import { isPowerLLMArticlePublished } from '@/lib/power-local-llm/published'
 import type { Language } from '@/lib/blog/blogContent'
@@ -24,7 +24,8 @@ export interface LLMHubData {
  * 9 languages) never ships to the browser — only the single title per slug
  * that this page will actually render.
  */
-export function buildLLMHubData(lang: Language): LLMHubData {
+export async function buildLLMHubData(lang: Language): Promise<LLMHubData> {
+  const powerLLMContent = await loadPowerIndex()
   const titlesMap: Record<string, string> = {}
   const datesMap: Record<string, { publishDate?: string; dateModified?: string }> = {}
   const liveSlugs: string[] = []

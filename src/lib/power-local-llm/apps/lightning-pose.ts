@@ -51,8 +51,6 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/paninski-lab/lightning-pose/releases/tag/v2.5.2',
   },
   verdict: 'Best for research labs that track animal keypoints in video and have an NVIDIA GPU on Linux or WSL2; limited on macOS and native Windows, the pre-trained mouse model is non-commercial, and the app uses web analytics unless you opt out.',
-  hqCountry: 'US',
-  hqCountrySource: 'https://github.com/paninski-lab',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-22', // release v2.5.2 and last commits, GitHub API, 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/paninski-lab/lightning-pose/releases/tag/v2.5.2',

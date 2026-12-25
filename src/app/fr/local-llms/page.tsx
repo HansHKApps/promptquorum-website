@@ -32,7 +32,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function FrLocalLLMsPage() {
-  const hubData = buildLLMHubData('fr')
+  const hubData = await buildLLMHubData('fr')
   const jsonLd = generateLocalLlmsJsonLd('fr', 'https://www.promptquorum.com/fr/local-llms', '/fr')
   return (
     <>

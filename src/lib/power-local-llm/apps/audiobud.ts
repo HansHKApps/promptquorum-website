@@ -49,8 +49,6 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/jamditis/audiobud/releases/latest',
   },
   verdict: 'Best for Windows users who want free push-to-talk dictation with transcription on their own PC and a signed installer; limited by no published Mac download, no Linux support, a Microsoft Store package that is older than the GitHub release, and accuracy and speed PromptQuorum did not test.',
-  hqCountry: 'US',
-  hqCountrySource: 'https://github.com/jamditis/audiobud#verify-your-download',
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-10-22', // release v0.6.5; later main commits are CI/dependency only
   lastUpstreamUpdateSource: 'https://github.com/jamditis/audiobud/releases/tag/v0.6.5',

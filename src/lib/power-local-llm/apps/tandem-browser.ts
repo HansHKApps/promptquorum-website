@@ -31,8 +31,6 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installOn: ['mac', 'win'],
   installEvidence: 'GitHub release v1.11.7 assets checked 2026-12-25: tandem-browser-1.11.7-arm64.dmg, -x64-setup.exe, -x64-portable.exe (Windows unsigned); Linux is build-from-source',
-  hqCountry: 'BE',
-  hqCountrySource: 'https://github.com/hydro13', // maintainer's own profile states "Belgium"; the website has no privacy policy or imprint
   tagline: {
     en: 'Free open-source desktop browser where AI agents work in your tabs over MCP or HTTP, with a local or cloud model you connect',
     de: 'Kostenloser, quelloffener Desktop-Browser, in dem KI-Agenten per MCP oder HTTP in Ihren Tabs arbeiten, mit einem lokalen oder Cloud-Modell',

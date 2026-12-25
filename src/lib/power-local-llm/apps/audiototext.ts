@@ -31,8 +31,6 @@ export const app: ToolRecord = {
   },
   installEffort: 'terminal-setup',
   installEvidence: 'README "Local installation": clone or download audiototext.py, install Python and ffmpeg, run from a terminal; the script then pip-installs its dependencies. No installer and no releases; checked 2026-12-25',
-  hqCountry: 'ES',
-  hqCountrySource: 'https://github.com/carleslc', // maintainer's own GitHub profile states Barcelona; no privacy policy or imprint exists
   tagline: {
     en: 'Whisper transcription and translation as a Python script or notebook, run on your own computer or on Google Colab',
     de: 'Transkription und Übersetzung mit Whisper als Python-Skript oder Notebook, auf dem eigenen Rechner oder in Google Colab',

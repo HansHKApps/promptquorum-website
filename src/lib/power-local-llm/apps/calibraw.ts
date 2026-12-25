@@ -31,8 +31,6 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installEvidence: 'Release v1.6.1 assets Windows setup .exe, macOS .zip, AppImage, .deb and .apk; README lists Flathub, Google Play and F-Droid; checked 2026-12-25',
-  hqCountry: 'DE',
-  hqCountrySource: 'https://github.com/Duecki1/CalibRaw/blob/main/play/privacypolicy.md',
   tagline: {
     en: 'Free GPL-3.0 RAW photo editor for desktop and Android with AI masks, object removal and denoise running on your own device',
     de: 'Kostenloser RAW-Editor unter GPL-3.0 für Desktop und Android mit KI-Masken, Objektentfernung und Entrauschen auf dem eigenen Gerät',
