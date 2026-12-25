@@ -1251,6 +1251,31 @@ import { article as a_rwkv_app_review } from './articles/rwkv-app-review'
 import { article as a_cutawan_review } from './articles/cutawan-review'
 import { article as a_tale_review } from './articles/tale-review'
 import { article as a_nuxiva_review } from './articles/nuxiva-review'
+import { article as a_janus_review } from './articles/janus-review'
+import { article as a_ocak_review } from './articles/ocak-review'
+import { article as a_plainsay_review } from './articles/plainsay-review'
+import { article as a_vortelio_review } from './articles/vortelio-review'
+import { article as a_nekko_agent_review } from './articles/nekko-agent-review'
+import { article as a_jestype_review } from './articles/jestype-review'
+import { article as a_spokenly_review } from './articles/spokenly-review'
+import { article as a_talat_review } from './articles/talat-review'
+import { article as a_lumabrowser_review } from './articles/lumabrowser-review'
+import { article as a_neomind_review } from './articles/neomind-review'
+import { article as a_opencodex_review } from './articles/opencodex-review'
+import { article as a_echobird_review } from './articles/echobird-review'
+import { article as a_mix_studio_review } from './articles/mix-studio-review'
+import { article as a_ratica_review } from './articles/ratica-review'
+import { article as a_youcoded_review } from './articles/youcoded-review'
+import { article as a_lucinate_review } from './articles/lucinate-review'
+import { article as a_nurby_review } from './articles/nurby-review'
+import { article as a_joebro_review } from './articles/joebro-review'
+import { article as a_ambersight_review } from './articles/ambersight-review'
+import { article as a_mold_review } from './articles/mold-review'
+import { article as a_tater_review } from './articles/tater-review'
+import { article as a_voxta_review } from './articles/voxta-review'
+import { article as a_offlinegpt_review } from './articles/offlinegpt-review'
+import { article as a_lemolm_review } from './articles/lemolm-review'
+import { article as a_m1k3_review } from './articles/m1k3-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2539,6 +2564,31 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'cutawan-review': a_cutawan_review,
   'tale-review': a_tale_review,
   'nuxiva-review': a_nuxiva_review,
+  'janus-review': a_janus_review,
+  'ocak-review': a_ocak_review,
+  'plainsay-review': a_plainsay_review,
+  'vortelio-review': a_vortelio_review,
+  'nekko-agent-review': a_nekko_agent_review,
+  'jestype-review': a_jestype_review,
+  'spokenly-review': a_spokenly_review,
+  'talat-review': a_talat_review,
+  'lumabrowser-review': a_lumabrowser_review,
+  'neomind-review': a_neomind_review,
+  'opencodex-review': a_opencodex_review,
+  'echobird-review': a_echobird_review,
+  'mix-studio-review': a_mix_studio_review,
+  'ratica-review': a_ratica_review,
+  'youcoded-review': a_youcoded_review,
+  'lucinate-review': a_lucinate_review,
+  'nurby-review': a_nurby_review,
+  'joebro-review': a_joebro_review,
+  'ambersight-review': a_ambersight_review,
+  'mold-review': a_mold_review,
+  'tater-review': a_tater_review,
+  'voxta-review': a_voxta_review,
+  'offlinegpt-review': a_offlinegpt_review,
+  'lemolm-review': a_lemolm_review,
+  'm1k3-review': a_m1k3_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
