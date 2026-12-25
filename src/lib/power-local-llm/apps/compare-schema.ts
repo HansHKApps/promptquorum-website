@@ -101,7 +101,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Translation',
       subs: ['translation'],
       article: 'local-ai-translation-apps-compared',
-      tools: ['gamestringer', 'manga-image-translator', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it', 'lunatranslator', 'easydict', 'kiss-translator', 'pdfmathtranslate'],
+      tools: ['rikai-translate', 'gamestringer', 'manga-image-translator', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it', 'lunatranslator', 'easydict', 'kiss-translator', 'pdfmathtranslate'],
       labelKey: 'segTranslation',
       attributes: [
         { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },

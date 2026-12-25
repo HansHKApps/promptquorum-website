@@ -4979,6 +4979,11 @@
     "urlSlug": "mike-review",
     "url": "/power-local-llm/mike-review"
   },
+  "rikai-translate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rikai-translate-review",
+    "url": "/power-local-llm/rikai-translate-review"
+  },
   "lichtfeld-studio": {
     "cluster": "power-local-llm",
     "urlSlug": "lichtfeld-studio-review",

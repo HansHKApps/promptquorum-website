@@ -1711,6 +1711,7 @@ const HUB_THEMES: Array<{
       'immersive-translate-review',
       'chatwise-review',
       'libretranslate-review',
+      'rikai-translate-review',
       'gamestringer-review',
       'lingarr-review',
       'linguister-review',

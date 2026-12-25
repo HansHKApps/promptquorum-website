@@ -1459,6 +1459,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'bionic-gpt-review',
   'ltx-desktop-review',
   'mike-review',
+  'rikai-translate-review',
   'lichtfeld-studio-review',
   'clearcam-review',
   'manga-image-translator-review',

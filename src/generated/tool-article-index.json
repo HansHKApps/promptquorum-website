@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 772,
+    "totalCount": 773,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 302,
+    "totalCount": 303,
     "capped": true
   },
   "vLLM": {
@@ -15729,6 +15729,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "rikai-translate-review",
+        "title": "Rikai 3.3B Review: Scores Come From MLX, Not the GGUF",
+        "url": "/power-local-llm/rikai-translate-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "rssbox-review",
         "title": "RSSBox: Change the Default Password Before Going Live",
         "url": "/power-local-llm/rssbox-review",
@@ -15742,17 +15750,9 @@
         "url": "/power-local-llm/stranslate-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "translate-it-review",
-        "title": "Translate It Review: Its Default Translator Is a Cloud One",
-        "url": "/power-local-llm/translate-it-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "GameStringer": {
@@ -37065,6 +37065,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "Rikai 3.3B Alpha": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "rikai-translate-review",
+        "title": "Rikai 3.3B Review: Scores Come From MLX, Not the GGUF",
+        "url": "/power-local-llm/rikai-translate-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-translation-apps-compared",
+        "title": "Local AI Translation Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-translation-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "LichtFeld Studio": {
     "articles": [
       {
@@ -39394,7 +39416,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 943,
+    "totalCount": 944,
     "capped": true
   }
 }

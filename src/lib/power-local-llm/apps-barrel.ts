@@ -1012,6 +1012,7 @@ import { app as app_vexa } from './apps/vexa'
 import { app as app_bionic_gpt } from './apps/bionic-gpt'
 import { app as app_ltx_desktop } from './apps/ltx-desktop'
 import { app as app_mike } from './apps/mike'
+import { app as app_rikai_translate } from './apps/rikai-translate'
 import { app as app_lichtfeld_studio } from './apps/lichtfeld-studio'
 import { app as app_clearcam } from './apps/clearcam'
 import { app as app_manga_image_translator } from './apps/manga-image-translator'
@@ -2114,6 +2115,7 @@ export const localAiApps: ToolRecord[] = [
   app_bionic_gpt,
   app_ltx_desktop,
   app_mike,
+  app_rikai_translate,
   app_lichtfeld_studio,
   app_clearcam,
   app_manga_image_translator,
