@@ -1074,6 +1074,34 @@ import { article as a_orkas_review } from './articles/orkas-review'
 import { article as a_vespa_review } from './articles/vespa-review'
 import { article as a_vllm_semantic_router_review } from './articles/vllm-semantic-router-review'
 import { article as a_yogurt_review } from './articles/yogurt-review'
+import { article as a_strix_review } from './articles/strix-review'
+import { article as a_pentagi_review } from './articles/pentagi-review'
+import { article as a_ifixai_review } from './articles/ifixai-review'
+import { article as a_skillspector_review } from './articles/skillspector-review'
+import { article as a_discourse_ai_review } from './articles/discourse-ai-review'
+import { article as a_kong_gateway_review } from './articles/kong-gateway-review'
+import { article as a_helicone_review } from './articles/helicone-review'
+import { article as a_deepspeed_review } from './articles/deepspeed-review'
+import { article as a_colossalai_review } from './articles/colossalai-review'
+import { article as a_megatron_lm_review } from './articles/megatron-lm-review'
+import { article as a_faiss_review } from './articles/faiss-review'
+import { article as a_lmcache_review } from './articles/lmcache-review'
+import { article as a_flashinfer_review } from './articles/flashinfer-review'
+import { article as a_vllm_omni_review } from './articles/vllm-omni-review'
+import { article as a_triton_inference_server_review } from './articles/triton-inference-server-review'
+import { article as a_tensorflow_serving_review } from './articles/tensorflow-serving-review'
+import { article as a_soup_review } from './articles/soup-review'
+import { article as a_experiential_review } from './articles/experiential-review'
+import { article as a_openbot_review } from './articles/openbot-review'
+import { article as a_learnharness_review } from './articles/learnharness-review'
+import { article as a_horizon_review } from './articles/horizon-review'
+import { article as a_quantdinger_review } from './articles/quantdinger-review'
+import { article as a_everos_review } from './articles/everos-review'
+import { article as a_opencreator_review } from './articles/opencreator-review'
+import { article as a_arcreel_review } from './articles/arcreel-review'
+import { article as a_open_multi_agent_review } from './articles/open-multi-agent-review'
+import { article as a_dossier_review } from './articles/dossier-review'
+import { article as a_autorag_review } from './articles/autorag-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2185,6 +2213,34 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'vespa-review': a_vespa_review,
   'vllm-semantic-router-review': a_vllm_semantic_router_review,
   'yogurt-review': a_yogurt_review,
+  'strix-review': a_strix_review,
+  'pentagi-review': a_pentagi_review,
+  'ifixai-review': a_ifixai_review,
+  'skillspector-review': a_skillspector_review,
+  'discourse-ai-review': a_discourse_ai_review,
+  'kong-gateway-review': a_kong_gateway_review,
+  'helicone-review': a_helicone_review,
+  'deepspeed-review': a_deepspeed_review,
+  'colossalai-review': a_colossalai_review,
+  'megatron-lm-review': a_megatron_lm_review,
+  'faiss-review': a_faiss_review,
+  'lmcache-review': a_lmcache_review,
+  'flashinfer-review': a_flashinfer_review,
+  'vllm-omni-review': a_vllm_omni_review,
+  'triton-inference-server-review': a_triton_inference_server_review,
+  'tensorflow-serving-review': a_tensorflow_serving_review,
+  'soup-review': a_soup_review,
+  'experiential-review': a_experiential_review,
+  'openbot-review': a_openbot_review,
+  'learnharness-review': a_learnharness_review,
+  'horizon-review': a_horizon_review,
+  'quantdinger-review': a_quantdinger_review,
+  'everos-review': a_everos_review,
+  'opencreator-review': a_opencreator_review,
+  'arcreel-review': a_arcreel_review,
+  'open-multi-agent-review': a_open_multi_agent_review,
+  'dossier-review': a_dossier_review,
+  'autorag-review': a_autorag_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

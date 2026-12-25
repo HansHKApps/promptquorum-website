@@ -4713,5 +4713,145 @@
     "cluster": "power-local-llm",
     "urlSlug": "yogurt-review",
     "url": "/power-local-llm/yogurt-review"
+  },
+  "strix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "strix-review",
+    "url": "/power-local-llm/strix-review"
+  },
+  "pentagi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pentagi-review",
+    "url": "/power-local-llm/pentagi-review"
+  },
+  "ifixai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ifixai-review",
+    "url": "/power-local-llm/ifixai-review"
+  },
+  "skillspector": {
+    "cluster": "power-local-llm",
+    "urlSlug": "skillspector-review",
+    "url": "/power-local-llm/skillspector-review"
+  },
+  "discourse-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "discourse-ai-review",
+    "url": "/power-local-llm/discourse-ai-review"
+  },
+  "kong-gateway": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kong-gateway-review",
+    "url": "/power-local-llm/kong-gateway-review"
+  },
+  "helicone": {
+    "cluster": "power-local-llm",
+    "urlSlug": "helicone-review",
+    "url": "/power-local-llm/helicone-review"
+  },
+  "deepspeed": {
+    "cluster": "power-local-llm",
+    "urlSlug": "deepspeed-review",
+    "url": "/power-local-llm/deepspeed-review"
+  },
+  "colossalai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "colossalai-review",
+    "url": "/power-local-llm/colossalai-review"
+  },
+  "megatron-lm": {
+    "cluster": "power-local-llm",
+    "urlSlug": "megatron-lm-review",
+    "url": "/power-local-llm/megatron-lm-review"
+  },
+  "faiss": {
+    "cluster": "power-local-llm",
+    "urlSlug": "faiss-review",
+    "url": "/power-local-llm/faiss-review"
+  },
+  "lmcache": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lmcache-review",
+    "url": "/power-local-llm/lmcache-review"
+  },
+  "flashinfer": {
+    "cluster": "power-local-llm",
+    "urlSlug": "flashinfer-review",
+    "url": "/power-local-llm/flashinfer-review"
+  },
+  "vllm-omni": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vllm-omni-review",
+    "url": "/power-local-llm/vllm-omni-review"
+  },
+  "triton-inference-server": {
+    "cluster": "power-local-llm",
+    "urlSlug": "triton-inference-server-review",
+    "url": "/power-local-llm/triton-inference-server-review"
+  },
+  "tensorflow-serving": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tensorflow-serving-review",
+    "url": "/power-local-llm/tensorflow-serving-review"
+  },
+  "soup": {
+    "cluster": "power-local-llm",
+    "urlSlug": "soup-review",
+    "url": "/power-local-llm/soup-review"
+  },
+  "experiential": {
+    "cluster": "power-local-llm",
+    "urlSlug": "experiential-review",
+    "url": "/power-local-llm/experiential-review"
+  },
+  "openbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openbot-review",
+    "url": "/power-local-llm/openbot-review"
+  },
+  "learnharness": {
+    "cluster": "power-local-llm",
+    "urlSlug": "learnharness-review",
+    "url": "/power-local-llm/learnharness-review"
+  },
+  "horizon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "horizon-review",
+    "url": "/power-local-llm/horizon-review"
+  },
+  "quantdinger": {
+    "cluster": "power-local-llm",
+    "urlSlug": "quantdinger-review",
+    "url": "/power-local-llm/quantdinger-review"
+  },
+  "everos": {
+    "cluster": "power-local-llm",
+    "urlSlug": "everos-review",
+    "url": "/power-local-llm/everos-review"
+  },
+  "opencreator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opencreator-review",
+    "url": "/power-local-llm/opencreator-review"
+  },
+  "arcreel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "arcreel-review",
+    "url": "/power-local-llm/arcreel-review"
+  },
+  "open-multi-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-multi-agent-review",
+    "url": "/power-local-llm/open-multi-agent-review"
+  },
+  "dossier": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dossier-review",
+    "url": "/power-local-llm/dossier-review"
+  },
+  "autorag": {
+    "cluster": "power-local-llm",
+    "urlSlug": "autorag-review",
+    "url": "/power-local-llm/autorag-review"
   }
 }

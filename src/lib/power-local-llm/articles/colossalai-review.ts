@@ -1,0 +1,2681 @@
+// Colossal-AI review
+// Slug: colossalai-review
+// Sources read 2026-12-25 (no hands-on testing): https://colossalai.org/, https://github.com/hpcaitech/ColossalAI, https://github.com/hpcaitech/ColossalAI#installation, https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0, https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md
+// No pictures (owner rule 2026-12-25).
+
+import type { Language } from '@/lib/blog/blogContent'
+import type { LLMArticle } from '@/lib/local-llms/types'
+
+export const article: Partial<Record<Language, LLMArticle>> = {
+  en: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "originalSource": "https://colossalai.org/",
+    "nugget": {
+      "angle": "Linux only, pinned Transformers",
+      "fact": "The README installation section lists Linux only and requires transformers==5.17.0 and diffusers==0.40.0.",
+      "sourceUrl": "https://github.com/hpcaitech/ColossalAI#installation",
+      "readDate": "2026-12-25"
+    },
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0: Linux Only, Pinned Transformers",
+    "seoTitle": "Colossal-AI 0.6.0: Linux Only, Pinned Transformers",
+    "intro": "[Colossal-AI](https://colossalai.org/) is a free, Apache-2.0 system from HPC-AI Technology for training and running large models in parallel on PyTorch. This review is based on the repository, its README and the release notes.",
+    "metaDescription": "Colossal-AI review: version 0.6.0 pins Transformers 5.17.0 and the README lists Linux only. Requirements, install paths and alternatives to weigh.",
+    "twitterDescription": "Colossal-AI 0.6.0 pins Transformers 5.17.0 and lists Linux only. Requirements and alternatives.",
+    "audience": "Developers and research teams who train large models on several Linux GPU or NPU machines.",
+    "readTime": "5 min read",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI review",
+    "targetKeywords": [
+      "Colossal-AI review",
+      "Colossal-AI install",
+      "ColossalAI 0.6.0",
+      "colossalai transformers version",
+      "ColossalAI Linux",
+      "distributed training framework",
+      "Colossal-AI alternatives"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AI is a parallel training and inference system for large models that you run on your own GPU or NPU machines.** **Its README lists Linux only and an exact Transformers version, so it is best given its own environment.**",
+    "quickAnswerTop": {
+      "en": {
+        "question": "Can I install Colossal-AI next to my existing PyTorch setup?",
+        "answer": "Check the versions first. The [installation section](https://github.com/hpcaitech/ColossalAI#installation) asks for PyTorch 2.5 up to but excluding 2.14, transformers==5.17.0, diffusers==0.40.0 and Python 3.10 to 3.12.",
+        "bullets": [
+          "Linux is the only listed operating system.",
+          "CUDA 12.1 or newer for NVIDIA GPUs.",
+          "Docker images are published as an alternative."
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "Quick Answer",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Before You Install Colossal-AI",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "What Is Colossal-AI?",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "Get It",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Features Confirmed by the Sources",
+        "anchor": "key-features"
+      },
+      {
+        "label": "Data Flow and Privacy",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Who Should Use It",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "Limits and What We Could Not Verify",
+        "anchor": "limits"
+      },
+      {
+        "label": "Competitors and Alternatives",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Frequently Asked Questions",
+        "anchor": "faq"
+      },
+      {
+        "label": "Verdict",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Sources",
+        "anchor": "sources"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "TL;DR",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AI is an open-source toolkit that splits the training of large models across many accelerators."
+          },
+          {
+            "type": "plain-terms",
+            "text": "If a model or its training run does not fit on one graphics card, it divides the work and the memory across several."
+          }
+        ],
+        "items": [
+          "Platform: Linux (x86_64 for CUDA GPUs, ARM64 for Ascend NPUs).",
+          "Pins: transformers 5.17.0 and diffusers 0.40.0.",
+          "Parallelism: data, pipeline, tensor, sequence and ZeRO.",
+          "Version: 0.6.0 of 16 December 2026; last code update 23 December 2026.",
+          "License: Apache-2.0."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "This review is based on the sources listed below, read on 25 December 2026. PromptQuorum has not installed or tested Colossal-AI."
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "Before You Install Colossal-AI",
+        "content": "**Check the operating system, the pinned versions and your GPU generation before you start.**",
+        "items": [
+          "What a quick start does not show: By default `pip install colossalai` builds no PyTorch extensions; CUDA kernels are compiled at run time when needed ([installation](https://github.com/hpcaitech/ColossalAI#installation)).",
+          "Known limit: The same section says only Linux is supported for now.",
+          "Be careful: The exact Transformers pin can clash with other projects; the [compatibility notes](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) cover migrating older models.",
+          "Alternatives: [DeepSpeed](/power-local-llm/deepspeed-review) for a comparable training library, or [Axolotl](/power-local-llm/axolotl-review) for fine-tuning from a configuration file.",
+          "What this page adds: Version pins, platform limits and release status in one place."
+        ],
+        "note": "Read on 25 December 2026. PromptQuorum has not installed or tested Colossal-AI."
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "What Is Colossal-AI?",
+        "content": [
+          "**Colossal-AI provides parallel components that you add to PyTorch code.** The README lists data, pipeline, tensor and sequence parallelism, ZeRO, auto-parallelism and heterogeneous memory management.",
+          "The [0.6.0 release notes](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) say the project has resumed active full-time maintenance; the previous listed release, 0.5.0, dates from June 2025. New in 0.6.0 are Ascend NPU support, a world-model training recipe, further model policies and the Muon optimizer."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Get It",
+        "content": [
+          "**Colossal-AI is free; install it from PyPI, from source or as a Docker image.**"
+        ],
+        "columns": [
+          "Item",
+          "Details"
+        ],
+        "rows": [
+          {
+            "Item": "Install",
+            "Details": "`pip install colossalai` on Linux, or `docker pull hpcaitech/colossalai:0.6.0` (see [installation](https://github.com/hpcaitech/ColossalAI#installation))"
+          },
+          {
+            "Item": "Website",
+            "Details": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "Item": "Source code",
+            "Details": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "Item": "Version",
+            "Details": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0), 16 December 2026"
+          },
+          {
+            "Item": "Last update",
+            "Details": "23 December 2026 (merged code change)"
+          },
+          {
+            "Item": "Privacy policy",
+            "Details": "No privacy policy found on the project site"
+          }
+        ],
+        "note": "`BUILD_EXT=1` builds the PyTorch extensions during installation instead of at run time."
+      },
+      "features": {
+        "id": "key-features",
+        "title": "Features Confirmed by the Sources",
+        "items": [
+          "**Parallelism.** Configuration-driven data, pipeline, tensor and sequence parallelism.",
+          "**Memory.** ZeRO and heterogeneous memory management reduce what each device must hold.",
+          "**Models.** ShardFormer policies cover families such as Llama, Qwen, Mixtral, DeepSeek-V3 and Gemma 4.",
+          "**Examples.** The repository ships training and inference examples."
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Data Flow and Privacy",
+        "content": [
+          "**You run Colossal-AI on your own machines; a hosted service is not required by the installation steps.**",
+          "The README also links to commercial GPU cloud offers from companies around the project. We found no privacy policy on colossalai.org and did not inspect network traffic."
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "Who Should Use It",
+        "items": [
+          "**Teams with several Linux GPUs or Ascend NPUs.**",
+          "**Researchers** who want to choose the parallelism strategy.",
+          "**Projects that can dedicate an environment** to the pinned versions."
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "Limits and What We Could Not Verify",
+        "items": [
+          "**Windows and macOS.** The README lists neither.",
+          "**GPU generation.** On CUDA 13.0 the listed compute capability is 7.5 or higher.",
+          "**Experimental parts.** The release notes label the multimodal additions as early previews.",
+          "**No testing.** PromptQuorum ran nothing; speed-up claims of the project are not assessed."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Competitors and Alternatives",
+        "columns": [
+          "App",
+          "Platforms",
+          "License",
+          "Key difference"
+        ],
+        "rows": [
+          {
+            "App": "[DeepSpeed](/power-local-llm/deepspeed-review)",
+            "Platforms": "Linux / Windows",
+            "License": "Apache-2.0",
+            "Key difference": "Library with ZeRO and tensor parallelism; lists NVIDIA and AMD GPUs"
+          },
+          {
+            "App": "[Axolotl](/power-local-llm/axolotl-review)",
+            "Platforms": "macOS / Windows / Linux",
+            "License": "Apache-2.0",
+            "Key difference": "Fine-tunes from a YAML file on your GPUs"
+          },
+          {
+            "App": "[LitGPT](/power-local-llm/litgpt-review)",
+            "Platforms": "macOS / Windows / Linux",
+            "License": "Apache-2.0",
+            "Key difference": "Readable model code with one command line for training and serving"
+          }
+        ],
+        "note": "The tools differ in scope; none was tested against Colossal-AI."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Frequently Asked Questions",
+        "faqs": [
+          {
+            "q": "Is Colossal-AI still maintained?",
+            "a": "The [0.6.0 release notes](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) say full-time maintenance has resumed; the release is dated 16 December 2026."
+          },
+          {
+            "q": "Do I need a GPU to build the Docker image?",
+            "a": "No. The [README](https://github.com/hpcaitech/ColossalAI#installation) says CUDA extensions are cross-compiled during the build."
+          },
+          {
+            "q": "Which Python versions work?",
+            "a": "The README lists Python 3.10, 3.11 and 3.12."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Verdict",
+        "content": "Colossal-AI is worth a look for Linux teams that need several parallelism strategies and can isolate its pinned versions. For plain fine-tuning, a configuration-based tool is less work."
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Colossal-AI website](https://colossalai.org/)",
+          "[Repository and README](https://github.com/hpcaitech/ColossalAI)",
+          "[Installation requirements](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[Release 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Transformers compatibility notes](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[DeepSpeed](/power-local-llm/deepspeed-review) — distributed training library",
+          "[Axolotl](/power-local-llm/axolotl-review) — fine-tuning from a config file"
+        ]
+      }
+    }
+  },
+  de: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0: nur Linux, Transformers fixiert",
+    "seoTitle": "Colossal-AI 0.6.0: nur Linux, Transformers fixiert",
+    "intro": "[Colossal-AI](https://colossalai.org/) ist ein kostenloses System unter Apache 2.0 von HPC-AI Technology, um große Modelle mit PyTorch parallel zu trainieren und auszuführen. Grundlage dieser Rezension sind das Repository, das README und die Release Notes.",
+    "metaDescription": "Colossal-AI-Rezension: Version 0.6.0 schreibt Transformers 5.17.0 fest, das README nennt nur Linux. Voraussetzungen, Installation und Alternativen.",
+    "twitterDescription": "Colossal-AI 0.6.0 fixiert Transformers 5.17.0 und nennt nur Linux. Voraussetzungen und Alternativen.",
+    "audience": "Für Entwickler und Forschungsteams, die große Modelle auf mehreren Linux-Rechnern mit GPU oder NPU trainieren.",
+    "readTime": "5 Min. Lesezeit",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI Rezension",
+    "targetKeywords": [
+      "Colossal-AI Rezension",
+      "Colossal-AI installieren",
+      "ColossalAI 0.6.0",
+      "colossalai Transformers Version",
+      "ColossalAI Linux",
+      "Framework für verteiltes Training",
+      "Colossal-AI Alternativen"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AI ist ein System für paralleles Training und Inferenz großer Modelle, das Sie auf eigenen GPU- oder NPU-Rechnern betreiben.** **Das README nennt nur Linux und eine exakte Transformers-Version; eine eigene Umgebung ist daher ratsam.**",
+    "quickAnswerTop": {
+      "de": {
+        "question": "Kann ich Colossal-AI neben meiner bestehenden PyTorch-Umgebung installieren?",
+        "answer": "Prüfen Sie zuerst die Versionen. Der [Installationsabschnitt](https://github.com/hpcaitech/ColossalAI#installation) verlangt PyTorch ab 2.5 und unter 2.14, transformers==5.17.0, diffusers==0.40.0 und Python 3.10 bis 3.12.",
+        "bullets": [
+          "Als Betriebssystem ist nur Linux genannt.",
+          "Für NVIDIA-GPUs CUDA 12.1 oder neuer.",
+          "Alternativ gibt es Docker-Images."
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "Kurze Antwort",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Vor der Installation von Colossal-AI",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "Was ist Colossal-AI?",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "Bezug und Installation",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Von den Quellen belegte Funktionen",
+        "anchor": "key-features"
+      },
+      {
+        "label": "Datenfluss und Datenschutz",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Für wen es passt",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "Grenzen und was wir nicht prüfen konnten",
+        "anchor": "limits"
+      },
+      {
+        "label": "Wettbewerber und Alternativen",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Häufig gestellte Fragen",
+        "anchor": "faq"
+      },
+      {
+        "label": "Fazit",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "sources"
+      },
+      {
+        "label": "Weiterführende Artikel",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "Zusammenfassung",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AI ist ein Open-Source-Baukasten, der das Training großer Modelle auf viele Beschleuniger verteilt."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Passt ein Modell oder sein Training nicht auf eine Grafikkarte, teilt es Arbeit und Speicher auf mehrere auf."
+          }
+        ],
+        "items": [
+          "Plattform: Linux (x86_64 für CUDA-GPUs, ARM64 für Ascend-NPUs).",
+          "Fixierte Versionen: transformers 5.17.0 und diffusers 0.40.0.",
+          "Parallelität: Daten, Pipeline, Tensor, Sequenz und ZeRO.",
+          "Version: 0.6.0 vom 16. Dezember 2026; letztes Code-Update am 23. Dezember 2026.",
+          "Lizenz: Apache 2.0."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Diese Rezension stützt sich auf die unten genannten Quellen, gelesen am 25. Dezember 2026. PromptQuorum hat Colossal-AI weder installiert noch getestet."
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "Vor der Installation von Colossal-AI",
+        "content": "**Prüfen Sie vor dem Start Betriebssystem, fixierte Versionen und GPU-Generation.**",
+        "items": [
+          "Was der Schnellstart nicht zeigt: Standardmäßig baut `pip install colossalai` keine PyTorch-Erweiterungen; CUDA-Kernel entstehen bei Bedarf zur Laufzeit ([Installation](https://github.com/hpcaitech/ColossalAI#installation)).",
+          "Bekannte Grenze: Laut demselben Abschnitt wird derzeit nur Linux unterstützt.",
+          "Zu beachten: Die exakte Transformers-Vorgabe kann mit anderen Projekten kollidieren; die [Kompatibilitätshinweise](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) behandeln die Umstellung älterer Modelle.",
+          "Alternativen: [DeepSpeed](/de/power-local-llm/deepspeed-review) als vergleichbare Trainingsbibliothek oder [Axolotl](/de/power-local-llm/axolotl-review) für Fine-Tuning per Konfigurationsdatei.",
+          "Was diese Seite ergänzt: Versionsvorgaben, Plattformgrenzen und Release-Stand an einem Ort."
+        ],
+        "note": "Gelesen am 25. Dezember 2026. PromptQuorum hat Colossal-AI weder installiert noch getestet."
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "Was ist Colossal-AI?",
+        "content": [
+          "**Colossal-AI liefert Parallelisierungsbausteine, die Sie in PyTorch-Code einbinden.** Das README nennt Daten-, Pipeline-, Tensor- und Sequenzparallelität, ZeRO, Auto-Parallelität und heterogene Speicherverwaltung.",
+          "Laut den [Release Notes zu 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) wird das Projekt wieder in Vollzeit gepflegt; die davor geführte Version 0.5.0 stammt vom Juni 2025. Neu sind Ascend-NPU-Unterstützung, ein Trainingsrezept für Weltmodelle, weitere Modellrichtlinien und der Optimierer Muon."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Bezug und Installation",
+        "content": [
+          "**Colossal-AI ist kostenlos; installiert wird aus PyPI, aus dem Quellcode oder als Docker-Image.**"
+        ],
+        "columns": [
+          "Punkt",
+          "Details"
+        ],
+        "rows": [
+          {
+            "Punkt": "Installation",
+            "Details": "`pip install colossalai` unter Linux oder `docker pull hpcaitech/colossalai:0.6.0` (siehe [Installation](https://github.com/hpcaitech/ColossalAI#installation))"
+          },
+          {
+            "Punkt": "Website",
+            "Details": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "Punkt": "Quellcode",
+            "Details": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "Punkt": "Version",
+            "Details": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0), 16. Dezember 2026"
+          },
+          {
+            "Punkt": "Letzte Aktualisierung",
+            "Details": "23. Dezember 2026 (übernommene Code-Änderung)"
+          },
+          {
+            "Punkt": "Datenschutzerklärung",
+            "Details": "Auf der Projektseite wurde keine Datenschutzerklärung gefunden"
+          }
+        ],
+        "note": "Mit `BUILD_EXT=1` werden die PyTorch-Erweiterungen schon bei der Installation statt zur Laufzeit gebaut."
+      },
+      "features": {
+        "id": "key-features",
+        "title": "Von den Quellen belegte Funktionen",
+        "items": [
+          "**Parallelität.** Per Konfiguration gesteuerte Daten-, Pipeline-, Tensor- und Sequenzparallelität.",
+          "**Speicher.** ZeRO und heterogene Speicherverwaltung verringern, was jedes Gerät halten muss.",
+          "**Modelle.** ShardFormer-Richtlinien decken Familien wie Llama, Qwen, Mixtral, DeepSeek-V3 und Gemma 4 ab.",
+          "**Beispiele.** Das Repository enthält Trainings- und Inferenzbeispiele."
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Datenfluss und Datenschutz",
+        "content": [
+          "**Sie betreiben Colossal-AI auf eigenen Rechnern; die Installationsschritte setzen keinen gehosteten Dienst voraus.**",
+          "Das README verlinkt zudem kommerzielle GPU-Cloud-Angebote aus dem Umfeld des Projekts. Auf colossalai.org fanden wir keine Datenschutzerklärung und haben keinen Netzwerkverkehr untersucht."
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "Für wen es passt",
+        "items": [
+          "**Teams mit mehreren Linux-GPUs oder Ascend-NPUs.**",
+          "**Forschende**, die die Parallelisierungsstrategie selbst wählen wollen.",
+          "**Projekte mit eigener Umgebung** für die fixierten Versionen."
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "Grenzen und was wir nicht prüfen konnten",
+        "items": [
+          "**Windows und macOS.** Das README führt beide nicht auf.",
+          "**GPU-Generation.** Unter CUDA 13.0 ist eine Compute Capability ab 7.5 genannt.",
+          "**Experimentelle Teile.** Die Release Notes bezeichnen die multimodalen Neuerungen als frühe Vorschau.",
+          "**Kein Test.** PromptQuorum hat nichts ausgeführt; Beschleunigungsangaben des Projekts sind nicht bewertet."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Wettbewerber und Alternativen",
+        "columns": [
+          "Tool",
+          "Plattformen",
+          "Lizenz",
+          "Wichtigster Unterschied"
+        ],
+        "rows": [
+          {
+            "Tool": "[DeepSpeed](/de/power-local-llm/deepspeed-review)",
+            "Plattformen": "Linux / Windows",
+            "Lizenz": "Apache-2.0",
+            "Wichtigster Unterschied": "Bibliothek mit ZeRO und Tensor-Parallelität; nennt NVIDIA- und AMD-GPUs"
+          },
+          {
+            "Tool": "[Axolotl](/de/power-local-llm/axolotl-review)",
+            "Plattformen": "macOS / Windows / Linux",
+            "Lizenz": "Apache-2.0",
+            "Wichtigster Unterschied": "Fine-Tuning per YAML-Datei auf eigenen GPUs"
+          },
+          {
+            "Tool": "[LitGPT](/de/power-local-llm/litgpt-review)",
+            "Plattformen": "macOS / Windows / Linux",
+            "Lizenz": "Apache-2.0",
+            "Wichtigster Unterschied": "Gut lesbarer Modellcode mit einer Kommandozeile für Training und Serving"
+          }
+        ],
+        "note": "Die Werkzeuge haben unterschiedlichen Umfang; keines wurde gegen Colossal-AI getestet."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Häufig gestellte Fragen",
+        "faqs": [
+          {
+            "q": "Wird Colossal-AI noch gepflegt?",
+            "a": "Laut den [Release Notes zu 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) läuft die Pflege wieder in Vollzeit; die Version ist vom 16. Dezember 2026."
+          },
+          {
+            "q": "Braucht der Bau des Docker-Images eine GPU?",
+            "a": "Nein. Laut [README](https://github.com/hpcaitech/ColossalAI#installation) werden die CUDA-Erweiterungen beim Bau querübersetzt."
+          },
+          {
+            "q": "Welche Python-Versionen funktionieren?",
+            "a": "Das README nennt Python 3.10, 3.11 und 3.12."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Fazit",
+        "content": "Colossal-AI lohnt einen Blick für Linux-Teams, die mehrere Parallelisierungsstrategien brauchen und die fixierten Versionen isolieren können. Für reines Fine-Tuning macht ein konfigurationsbasiertes Werkzeug weniger Arbeit."
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[Colossal-AI-Website](https://colossalai.org/)",
+          "[Repository und README](https://github.com/hpcaitech/ColossalAI)",
+          "[Installationsvoraussetzungen](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[Release 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Hinweise zur Transformers-Kompatibilität](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterführende Artikel",
+        "items": [
+          "[DeepSpeed](/de/power-local-llm/deepspeed-review) — Bibliothek für verteiltes Training",
+          "[Axolotl](/de/power-local-llm/axolotl-review) — Fine-Tuning per Konfigurationsdatei"
+        ]
+      }
+    }
+  },
+  es: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0: solo Linux y Transformers fijo",
+    "seoTitle": "Colossal-AI 0.6.0: solo Linux y Transformers fijo",
+    "intro": "[Colossal-AI](https://colossalai.org/) es un sistema gratuito con licencia Apache 2.0, de HPC-AI Technology, para entrenar y ejecutar en paralelo modelos grandes con PyTorch. Este análisis se basa en el repositorio, su README y las notas de versión.",
+    "metaDescription": "Colossal-AI, análisis: la versión 0.6.0 fija Transformers 5.17.0 y el README solo cita Linux. Requisitos, vías de instalación y alternativas.",
+    "twitterDescription": "Colossal-AI 0.6.0 fija Transformers 5.17.0 y solo cita Linux. Requisitos y alternativas.",
+    "audience": "Desarrolladores y equipos de investigación que entrenan modelos grandes en varias máquinas Linux con GPU o NPU.",
+    "readTime": "5 min de lectura",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI análisis",
+    "targetKeywords": [
+      "Colossal-AI análisis",
+      "instalar Colossal-AI",
+      "ColossalAI 0.6.0",
+      "versión de transformers colossalai",
+      "ColossalAI Linux",
+      "framework de entrenamiento distribuido",
+      "alternativas a Colossal-AI"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AI es un sistema de entrenamiento e inferencia en paralelo para modelos grandes que ejecutas en tus propias máquinas con GPU o NPU.** **Su README solo cita Linux y una versión exacta de Transformers, por lo que conviene darle un entorno propio.**",
+    "quickAnswerTop": {
+      "es": {
+        "question": "¿Puedo instalar Colossal-AI junto a mi entorno PyTorch actual?",
+        "answer": "Comprueba antes las versiones. La [sección de instalación](https://github.com/hpcaitech/ColossalAI#installation) pide PyTorch desde 2.5 y por debajo de 2.14, transformers==5.17.0, diffusers==0.40.0 y Python 3.10 a 3.12.",
+        "bullets": [
+          "Linux es el único sistema citado.",
+          "CUDA 12.1 o posterior para GPU NVIDIA.",
+          "También hay imágenes Docker."
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "Respuesta rápida",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Antes de instalar Colossal-AI",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "¿Qué es Colossal-AI?",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "Cómo conseguirlo",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Funciones confirmadas por las fuentes",
+        "anchor": "key-features"
+      },
+      {
+        "label": "Flujo de datos y privacidad",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Para quién es",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "Límites y lo que no pudimos verificar",
+        "anchor": "limits"
+      },
+      {
+        "label": "Competidores y alternativas",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Preguntas frecuentes",
+        "anchor": "faq"
+      },
+      {
+        "label": "Veredicto",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "sources"
+      },
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "Puntos clave",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AI es un conjunto de herramientas abierto que reparte el entrenamiento de modelos grandes entre muchos aceleradores."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Si un modelo o su entrenamiento no cabe en una tarjeta gráfica, divide el trabajo y la memoria entre varias."
+          }
+        ],
+        "items": [
+          "Plataforma: Linux (x86_64 para GPU CUDA, ARM64 para NPU Ascend).",
+          "Versiones fijadas: transformers 5.17.0 y diffusers 0.40.0.",
+          "Paralelismo: de datos, de canalización, tensorial, de secuencia y ZeRO.",
+          "Versión: 0.6.0 del 16 de diciembre de 2026; último cambio de código el 23 de diciembre de 2026.",
+          "Licencia: Apache 2.0."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Este análisis se basa en las fuentes indicadas abajo, leídas el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado Colossal-AI."
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "Antes de instalar Colossal-AI",
+        "content": "**Comprueba el sistema operativo, las versiones fijadas y la generación de tu GPU antes de empezar.**",
+        "items": [
+          "Lo que no muestra el inicio rápido: Por defecto `pip install colossalai` no compila extensiones de PyTorch; los kernels CUDA se compilan al ejecutar cuando hacen falta ([instalación](https://github.com/hpcaitech/ColossalAI#installation)).",
+          "Límite conocido: La misma sección dice que por ahora solo se admite Linux.",
+          "Atención: La versión exacta de Transformers puede chocar con otros proyectos; las [notas de compatibilidad](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) tratan la migración de modelos antiguos.",
+          "Alternativas: [DeepSpeed](/es/power-local-llm/deepspeed-review) como biblioteca de entrenamiento comparable, o [Axolotl](/es/power-local-llm/axolotl-review) para ajustar desde un archivo de configuración.",
+          "Lo que aporta esta página: Versiones fijadas, límites de plataforma y estado de las versiones en un solo sitio."
+        ],
+        "note": "Leído el 25 de diciembre de 2026. PromptQuorum no ha instalado ni probado Colossal-AI."
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "¿Qué es Colossal-AI?",
+        "content": [
+          "**Colossal-AI ofrece componentes de paralelismo que añades a tu código PyTorch.** El README cita paralelismo de datos, canalización, tensorial y de secuencia, ZeRO, autoparalelismo y gestión de memoria heterogénea.",
+          "Las [notas de la versión 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) dicen que el proyecto ha retomado el mantenimiento a tiempo completo; la versión anterior listada, 0.5.0, es de junio de 2025. Añade soporte para NPU Ascend, una receta de entrenamiento de modelos de mundo, más políticas de modelos y el optimizador Muon."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Cómo conseguirlo",
+        "content": [
+          "**Colossal-AI es gratuito; se instala desde PyPI, desde el código o como imagen Docker.**"
+        ],
+        "columns": [
+          "Elemento",
+          "Detalles"
+        ],
+        "rows": [
+          {
+            "Elemento": "Instalación",
+            "Detalles": "`pip install colossalai` en Linux, o `docker pull hpcaitech/colossalai:0.6.0` (ver [instalación](https://github.com/hpcaitech/ColossalAI#installation))"
+          },
+          {
+            "Elemento": "Sitio web",
+            "Detalles": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "Elemento": "Código fuente",
+            "Detalles": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "Elemento": "Versión",
+            "Detalles": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0), 16 de diciembre de 2026"
+          },
+          {
+            "Elemento": "Última actualización",
+            "Detalles": "23 de diciembre de 2026 (cambio de código integrado)"
+          },
+          {
+            "Elemento": "Política de privacidad",
+            "Detalles": "No se encontró política de privacidad en el sitio del proyecto"
+          }
+        ],
+        "note": "`BUILD_EXT=1` compila las extensiones de PyTorch durante la instalación en lugar de al ejecutar."
+      },
+      "features": {
+        "id": "key-features",
+        "title": "Funciones confirmadas por las fuentes",
+        "items": [
+          "**Paralelismo.** De datos, canalización, tensorial y de secuencia, controlado por configuración.",
+          "**Memoria.** ZeRO y la gestión heterogénea reducen lo que debe guardar cada dispositivo.",
+          "**Modelos.** Las políticas ShardFormer cubren familias como Llama, Qwen, Mixtral, DeepSeek-V3 y Gemma 4.",
+          "**Ejemplos.** El repositorio incluye ejemplos de entrenamiento e inferencia."
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Flujo de datos y privacidad",
+        "content": [
+          "**Ejecutas Colossal-AI en tus propias máquinas; los pasos de instalación no exigen un servicio alojado.**",
+          "El README enlaza además ofertas comerciales de GPU en la nube del entorno del proyecto. No encontramos política de privacidad en colossalai.org ni inspeccionamos el tráfico de red."
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "Para quién es",
+        "items": [
+          "**Equipos con varias GPU Linux o NPU Ascend.**",
+          "**Investigadores** que quieren elegir la estrategia de paralelismo.",
+          "**Proyectos que puedan dedicar un entorno** a las versiones fijadas."
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "Límites y lo que no pudimos verificar",
+        "items": [
+          "**Windows y macOS.** El README no cita ninguno.",
+          "**Generación de GPU.** Con CUDA 13.0 indica capacidad de cómputo 7.5 o superior.",
+          "**Partes experimentales.** Las notas de versión llaman vistas previas tempranas a las novedades multimodales.",
+          "**Sin pruebas.** PromptQuorum no ejecutó nada; no valoramos las cifras de aceleración del proyecto."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Competidores y alternativas",
+        "columns": [
+          "Herramienta",
+          "Plataformas",
+          "Licencia",
+          "Diferencia clave"
+        ],
+        "rows": [
+          {
+            "Herramienta": "[DeepSpeed](/es/power-local-llm/deepspeed-review)",
+            "Plataformas": "Linux / Windows",
+            "Licencia": "Apache-2.0",
+            "Diferencia clave": "Biblioteca con ZeRO y paralelismo tensorial; cita GPU NVIDIA y AMD"
+          },
+          {
+            "Herramienta": "[Axolotl](/es/power-local-llm/axolotl-review)",
+            "Plataformas": "macOS / Windows / Linux",
+            "Licencia": "Apache-2.0",
+            "Diferencia clave": "Ajusta modelos desde un YAML en tus GPU"
+          },
+          {
+            "Herramienta": "[LitGPT](/es/power-local-llm/litgpt-review)",
+            "Plataformas": "macOS / Windows / Linux",
+            "Licencia": "Apache-2.0",
+            "Diferencia clave": "Código de modelos legible y una línea de comandos para entrenar y servir"
+          }
+        ],
+        "note": "Las herramientas tienen distinto alcance; ninguna se probó frente a Colossal-AI."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿Sigue mantenido Colossal-AI?",
+            "a": "Las [notas de la versión 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) dicen que se ha retomado el mantenimiento a tiempo completo; la versión es del 16 de diciembre de 2026."
+          },
+          {
+            "q": "¿Hace falta GPU para construir la imagen Docker?",
+            "a": "No. El [README](https://github.com/hpcaitech/ColossalAI#installation) indica que las extensiones CUDA se compilan de forma cruzada."
+          },
+          {
+            "q": "¿Qué versiones de Python sirven?",
+            "a": "El README cita Python 3.10, 3.11 y 3.12."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Veredicto",
+        "content": "Colossal-AI merece una mirada en equipos con Linux que necesiten varias estrategias de paralelismo y puedan aislar sus versiones fijadas. Para solo ajustar un modelo, una herramienta basada en configuración da menos trabajo."
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[Sitio de Colossal-AI](https://colossalai.org/)",
+          "[Repositorio y README](https://github.com/hpcaitech/ColossalAI)",
+          "[Requisitos de instalación](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[Versión 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Notas de compatibilidad con Transformers](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[DeepSpeed](/es/power-local-llm/deepspeed-review) — biblioteca de entrenamiento distribuido",
+          "[Axolotl](/es/power-local-llm/axolotl-review) — ajuste fino desde un archivo de configuración"
+        ]
+      }
+    }
+  },
+  fr: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0 : Linux seul, Transformers figé",
+    "seoTitle": "Colossal-AI 0.6.0 : Linux seul, Transformers figé",
+    "intro": "[Colossal-AI](https://colossalai.org/) est un système gratuit sous licence Apache 2.0, de HPC-AI Technology, pour entraîner et exécuter en parallèle de grands modèles avec PyTorch. Cet avis s’appuie sur le dépôt, son README et les notes de version.",
+    "metaDescription": "Avis Colossal-AI : la version 0.6.0 fige Transformers 5.17.0 et le README ne cite que Linux. Prérequis, voies d’installation et alternatives.",
+    "twitterDescription": "Colossal-AI 0.6.0 fige Transformers 5.17.0 et ne cite que Linux. Prérequis et alternatives.",
+    "audience": "Développeurs et équipes de recherche qui entraînent de grands modèles sur plusieurs machines Linux à GPU ou NPU.",
+    "readTime": "5 min de lecture",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI avis",
+    "targetKeywords": [
+      "Colossal-AI avis",
+      "installer Colossal-AI",
+      "ColossalAI 0.6.0",
+      "version transformers colossalai",
+      "ColossalAI Linux",
+      "framework d’entraînement distribué",
+      "alternatives à Colossal-AI"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AI est un système d’entraînement et d’inférence parallèles pour grands modèles, que vous exécutez sur vos propres machines à GPU ou NPU.** **Son README ne cite que Linux et une version exacte de Transformers : mieux vaut lui réserver un environnement.**",
+    "quickAnswerTop": {
+      "fr": {
+        "question": "Puis-je installer Colossal-AI à côté de mon environnement PyTorch ?",
+        "answer": "Vérifiez d’abord les versions. La [section installation](https://github.com/hpcaitech/ColossalAI#installation) demande PyTorch à partir de 2.5 et inférieur à 2.14, transformers==5.17.0, diffusers==0.40.0 et Python 3.10 à 3.12.",
+        "bullets": [
+          "Linux est le seul système cité.",
+          "CUDA 12.1 ou plus récent pour les GPU NVIDIA.",
+          "Des images Docker sont aussi publiées."
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "Réponse rapide",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Avant d’installer Colossal-AI",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "Qu’est-ce que Colossal-AI ?",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "Se le procurer",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Fonctions confirmées par les sources",
+        "anchor": "key-features"
+      },
+      {
+        "label": "Flux de données et confidentialité",
+        "anchor": "privacy"
+      },
+      {
+        "label": "À qui il s’adresse",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "Limites et points non vérifiés",
+        "anchor": "limits"
+      },
+      {
+        "label": "Concurrents et alternatives",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Questions fréquentes",
+        "anchor": "faq"
+      },
+      {
+        "label": "Verdict",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Sources",
+        "anchor": "sources"
+      },
+      {
+        "label": "À lire aussi",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "Points clés",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AI est une boîte à outils open source qui répartit l’entraînement de grands modèles sur de nombreux accélérateurs."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Si un modèle ou son entraînement ne tient pas sur une carte graphique, elle répartit le travail et la mémoire sur plusieurs."
+          }
+        ],
+        "items": [
+          "Plateforme : Linux (x86_64 pour GPU CUDA, ARM64 pour NPU Ascend).",
+          "Versions figées : transformers 5.17.0 et diffusers 0.40.0.",
+          "Parallélisme : données, pipeline, tenseurs, séquences et ZeRO.",
+          "Version : 0.6.0 du 16 décembre 2026 ; dernière mise à jour du code le 23 décembre 2026.",
+          "Licence : Apache 2.0."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Cette analyse s’appuie sur les sources listées ci-dessous, consultées le 25 décembre 2026. PromptQuorum n’a ni installé ni testé Colossal-AI."
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "Avant d’installer Colossal-AI",
+        "content": "**Vérifiez le système d’exploitation, les versions figées et la génération de votre GPU avant de commencer.**",
+        "items": [
+          "Ce que le démarrage rapide ne montre pas : Par défaut, `pip install colossalai` ne compile aucune extension PyTorch ; les noyaux CUDA sont compilés à l’exécution au besoin ([installation](https://github.com/hpcaitech/ColossalAI#installation)).",
+          "Limite connue : La même section indique que seul Linux est pris en charge pour l’instant.",
+          "À surveiller : La version exacte de Transformers peut gêner d’autres projets ; les [notes de compatibilité](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) traitent la migration d’anciens modèles.",
+          "Alternatives : [DeepSpeed](/fr/power-local-llm/deepspeed-review), bibliothèque d’entraînement comparable, ou [Axolotl](/fr/power-local-llm/axolotl-review) pour affiner depuis un fichier de configuration.",
+          "Ce que cette page ajoute : Versions figées, limites de plateforme et état des versions au même endroit."
+        ],
+        "note": "Consulté le 25 décembre 2026. PromptQuorum n’a ni installé ni testé Colossal-AI."
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "Qu’est-ce que Colossal-AI ?",
+        "content": [
+          "**Colossal-AI fournit des composants de parallélisme à intégrer dans du code PyTorch.** Le README cite le parallélisme de données, de pipeline, de tenseurs et de séquences, ZeRO, l’auto-parallélisme et la gestion de mémoire hétérogène.",
+          "Les [notes de la version 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) annoncent la reprise d’une maintenance à plein temps ; la version précédente listée, 0.5.0, date de juin 2025. S’ajoutent les NPU Ascend, une recette d’entraînement de modèles de monde, de nouvelles politiques de modèles et l’optimiseur Muon."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Se le procurer",
+        "content": [
+          "**Colossal-AI est gratuit ; il s’installe depuis PyPI, les sources ou une image Docker.**"
+        ],
+        "columns": [
+          "Élément",
+          "Détails"
+        ],
+        "rows": [
+          {
+            "Élément": "Installation",
+            "Détails": "`pip install colossalai` sous Linux, ou `docker pull hpcaitech/colossalai:0.6.0` (voir [installation](https://github.com/hpcaitech/ColossalAI#installation))"
+          },
+          {
+            "Élément": "Site web",
+            "Détails": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "Élément": "Code source",
+            "Détails": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "Élément": "Version",
+            "Détails": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0), 16 décembre 2026"
+          },
+          {
+            "Élément": "Dernière mise à jour",
+            "Détails": "23 décembre 2026 (modification de code intégrée)"
+          },
+          {
+            "Élément": "Politique de confidentialité",
+            "Détails": "Aucune politique de confidentialité trouvée sur le site du projet"
+          }
+        ],
+        "note": "`BUILD_EXT=1` compile les extensions PyTorch dès l’installation au lieu de l’exécution."
+      },
+      "features": {
+        "id": "key-features",
+        "title": "Fonctions confirmées par les sources",
+        "items": [
+          "**Parallélisme.** Données, pipeline, tenseurs et séquences, pilotés par configuration.",
+          "**Mémoire.** ZeRO et la gestion hétérogène réduisent ce que chaque appareil doit porter.",
+          "**Modèles.** Les politiques ShardFormer couvrent Llama, Qwen, Mixtral, DeepSeek-V3 ou Gemma 4.",
+          "**Exemples.** Le dépôt fournit des exemples d’entraînement et d’inférence."
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Flux de données et confidentialité",
+        "content": [
+          "**Vous exécutez Colossal-AI sur vos machines ; les étapes d’installation n’exigent aucun service hébergé.**",
+          "Le README renvoie aussi vers des offres commerciales de GPU en cloud liées au projet. Nous n’avons pas trouvé de politique de confidentialité sur colossalai.org et n’avons pas inspecté le trafic réseau."
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "À qui il s’adresse",
+        "items": [
+          "**Les équipes avec plusieurs GPU Linux ou NPU Ascend.**",
+          "**Les chercheurs** qui veulent choisir la stratégie de parallélisme.",
+          "**Les projets pouvant réserver un environnement** aux versions figées."
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "Limites et points non vérifiés",
+        "items": [
+          "**Windows et macOS.** Le README n’en cite aucun.",
+          "**Génération de GPU.** Avec CUDA 13.0, la capacité de calcul indiquée est 7.5 ou plus.",
+          "**Parties expérimentales.** Les notes de version qualifient les ajouts multimodaux d’aperçus précoces.",
+          "**Aucun test.** PromptQuorum n’a rien exécuté ; les gains annoncés par le projet ne sont pas évalués."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Concurrents et alternatives",
+        "columns": [
+          "Outil",
+          "Plateformes",
+          "Licence",
+          "Différence principale"
+        ],
+        "rows": [
+          {
+            "Outil": "[DeepSpeed](/fr/power-local-llm/deepspeed-review)",
+            "Plateformes": "Linux / Windows",
+            "Licence": "Apache-2.0",
+            "Différence principale": "Bibliothèque avec ZeRO et parallélisme de tenseurs ; cite les GPU NVIDIA et AMD"
+          },
+          {
+            "Outil": "[Axolotl](/fr/power-local-llm/axolotl-review)",
+            "Plateformes": "macOS / Windows / Linux",
+            "Licence": "Apache-2.0",
+            "Différence principale": "Fine-tuning depuis un YAML sur vos GPU"
+          },
+          {
+            "Outil": "[LitGPT](/fr/power-local-llm/litgpt-review)",
+            "Plateformes": "macOS / Windows / Linux",
+            "Licence": "Apache-2.0",
+            "Différence principale": "Code de modèles lisible et une ligne de commande pour entraîner et servir"
+          }
+        ],
+        "note": "Ces outils n’ont pas le même périmètre ; aucun n’a été testé face à Colossal-AI."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Questions fréquentes",
+        "faqs": [
+          {
+            "q": "Colossal-AI est-il encore maintenu ?",
+            "a": "Les [notes de la version 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) annoncent la reprise d’une maintenance à plein temps ; la version date du 16 décembre 2026."
+          },
+          {
+            "q": "Faut-il un GPU pour construire l’image Docker ?",
+            "a": "Non. Le [README](https://github.com/hpcaitech/ColossalAI#installation) indique que les extensions CUDA sont compilées de façon croisée."
+          },
+          {
+            "q": "Quelles versions de Python fonctionnent ?",
+            "a": "Le README cite Python 3.10, 3.11 et 3.12."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Verdict",
+        "content": "Colossal-AI mérite un regard pour les équipes Linux qui ont besoin de plusieurs stratégies de parallélisme et peuvent isoler ses versions figées. Pour un simple fine-tuning, un outil à configuration demande moins d’efforts."
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[Site de Colossal-AI](https://colossalai.org/)",
+          "[Dépôt et README](https://github.com/hpcaitech/ColossalAI)",
+          "[Prérequis d’installation](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[Version 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Notes de compatibilité Transformers](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "À lire aussi",
+        "items": [
+          "[DeepSpeed](/fr/power-local-llm/deepspeed-review) — bibliothèque d’entraînement distribué",
+          "[Axolotl](/fr/power-local-llm/axolotl-review) — fine-tuning depuis un fichier de configuration"
+        ]
+      }
+    }
+  },
+  ja: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0：Linux限定と依存の固定",
+    "seoTitle": "Colossal-AI 0.6.0：Linux限定と依存の固定",
+    "intro": "[Colossal-AI](https://colossalai.org/)は、HPC-AI Technologyが提供するApache 2.0の無料システムで、PyTorchで大規模モデルを並列に学習・実行します。このレビューはリポジトリ、README、リリースノートに基づいています。",
+    "metaDescription": "Colossal-AIレビュー：0.6.0はTransformers 5.17.0に固定され、READMEの対応OSはLinuxのみです。要件、導入方法、代替ツールを整理しました。",
+    "twitterDescription": "Colossal-AI 0.6.0はTransformers 5.17.0固定、対応OSはLinuxのみ。要件と代替を解説。",
+    "audience": "GPUやNPUを積んだ複数のLinuxマシンで大規模モデルを学習する開発者・研究チーム向けです。",
+    "readTime": "5分で読める",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI レビュー",
+    "targetKeywords": [
+      "Colossal-AI レビュー",
+      "Colossal-AI インストール",
+      "ColossalAI 0.6.0",
+      "colossalai transformers バージョン",
+      "ColossalAI Linux",
+      "分散学習 フレームワーク",
+      "Colossal-AI 代替"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AIは、自分のGPU・NPUマシンで大規模モデルを並列に学習・推論するシステムです。** **READMEはLinuxのみを挙げ、Transformersのバージョンも指定しているため、専用の環境を用意するのが無難です。**",
+    "quickAnswerTop": {
+      "ja": {
+        "question": "既存のPyTorch環境に同居させて入れられますか？",
+        "answer": "先にバージョンを確認してください。[インストール欄](https://github.com/hpcaitech/ColossalAI#installation)はPyTorch 2.5以上2.14未満、transformers==5.17.0、diffusers==0.40.0、Python 3.10～3.12を求めています。",
+        "bullets": [
+          "記載されているOSはLinuxのみです。",
+          "NVIDIA GPUにはCUDA 12.1以上が必要です。",
+          "Dockerイメージも公開されています。"
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "クイックアンサー",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Colossal-AIをインストールする前に",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "Colossal-AIとは",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "入手方法",
+        "anchor": "get-it"
+      },
+      {
+        "label": "情報源で確認できる機能",
+        "anchor": "key-features"
+      },
+      {
+        "label": "データの流れとプライバシー",
+        "anchor": "privacy"
+      },
+      {
+        "label": "向いている人",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "制限事項と確認できなかった点",
+        "anchor": "limits"
+      },
+      {
+        "label": "競合と代替ツール",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "よくある質問",
+        "anchor": "faq"
+      },
+      {
+        "label": "結論",
+        "anchor": "verdict"
+      },
+      {
+        "label": "情報源",
+        "anchor": "sources"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "重要ポイント",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AIは、大規模モデルの学習を多数のアクセラレータに分割するオープンソースのツール群です。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "モデルや学習が1枚のGPUに収まらないとき、処理とメモリを複数枚に分けます。"
+          }
+        ],
+        "items": [
+          "対応OS：Linux（CUDA GPUはx86_64、Ascend NPUはARM64）。",
+          "固定依存：transformers 5.17.0とdiffusers 0.40.0。",
+          "並列化：データ、パイプライン、テンソル、シーケンス、ZeRO。",
+          "バージョン：0.6.0（2026年12月16日）。コードの最終更新は2026年12月23日。",
+          "ライセンス：Apache 2.0。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "このレビューは、下記の情報源を2026年12月25日に確認してまとめたものです。PromptQuorumはColossal-AIをインストールもテストもしていません。"
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "Colossal-AIをインストールする前に",
+        "content": "**始める前に、OS、固定されたバージョン、GPUの世代を確認してください。**",
+        "items": [
+          "クイックスタートでは分からない点： `pip install colossalai`は既定でPyTorch拡張をビルドせず、CUDAカーネルは必要時に実行中にビルドされます（[インストール](https://github.com/hpcaitech/ColossalAI#installation)）。",
+          "既知の制限： 同じ欄には、現時点ではLinuxのみ対応とあります。",
+          "注意点： Transformersの固定指定は他のプロジェクトと衝突し得ます。旧モデルの移行は[互換性メモ](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)にあります。",
+          "代替ツール： 近い学習ライブラリなら[DeepSpeed](/ja/power-local-llm/deepspeed-review)、設定ファイルで追加学習するなら[Axolotl](/ja/power-local-llm/axolotl-review)。",
+          "このページで補う内容： 固定依存、対応OSの制限、リリース状況を1か所にまとめています。"
+        ],
+        "note": "確認日：2026年12月25日。PromptQuorumはColossal-AIをインストールもテストもしていません。"
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "Colossal-AIとは",
+        "content": [
+          "**Colossal-AIは、PyTorchのコードに組み込む並列化の部品を提供します。** READMEはデータ、パイプライン、テンソル、シーケンスの各並列、ZeRO、自動並列、異種メモリ管理を挙げています。",
+          "[0.6.0のリリースノート](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)は、常勤体制での保守を再開したと述べています。一覧上の前版0.5.0は2025年6月です。Ascend NPU対応、ワールドモデル学習のレシピ、モデル対応の追加、Muonオプティマイザが加わりました。"
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "入手方法",
+        "content": [
+          "**Colossal-AIは無料で、PyPI、ソース、Dockerイメージから導入できます。**"
+        ],
+        "columns": [
+          "項目",
+          "内容"
+        ],
+        "rows": [
+          {
+            "項目": "インストール",
+            "内容": "Linuxで`pip install colossalai`、または`docker pull hpcaitech/colossalai:0.6.0`（[インストール](https://github.com/hpcaitech/ColossalAI#installation)を参照）"
+          },
+          {
+            "項目": "公式サイト",
+            "内容": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "項目": "ソースコード",
+            "内容": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "項目": "バージョン",
+            "内容": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)、2026年12月16日"
+          },
+          {
+            "項目": "最終更新",
+            "内容": "2026年12月23日（コード変更のマージ）"
+          },
+          {
+            "項目": "プライバシーポリシー",
+            "内容": "プロジェクトのサイトにプライバシーポリシーは見つかりませんでした"
+          }
+        ],
+        "note": "`BUILD_EXT=1`を指定すると、PyTorch拡張を実行時ではなくインストール時にビルドします。"
+      },
+      "features": {
+        "id": "key-features",
+        "title": "情報源で確認できる機能",
+        "items": [
+          "**並列化。** 設定で指定するデータ、パイプライン、テンソル、シーケンスの並列。",
+          "**メモリ。** ZeROと異種メモリ管理で各デバイスの保持量を減らします。",
+          "**モデル。** ShardFormerはLlama、Qwen、Mixtral、DeepSeek-V3、Gemma 4などに対応します。",
+          "**サンプル。** リポジトリに学習と推論の例があります。"
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "データの流れとプライバシー",
+        "content": [
+          "**Colossal-AIは自分のマシンで動かします。導入手順にホスト型サービスは必須ではありません。**",
+          "READMEには、プロジェクト周辺企業の有料GPUクラウドへのリンクもあります。colossalai.orgにプライバシーポリシーは見つからず、通信内容は調べていません。"
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "向いている人",
+        "items": [
+          "**LinuxのGPUやAscend NPUを複数持つチーム。**",
+          "**並列化の方式を自分で選びたい研究者。**",
+          "**固定依存のために専用環境を用意できるプロジェクト。**"
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "制限事項と確認できなかった点",
+        "items": [
+          "**WindowsとmacOS。** READMEにはどちらも記載がありません。",
+          "**GPU世代。** CUDA 13.0ではコンピュート能力7.5以上とされています。",
+          "**実験的な部分。** リリースノートはマルチモーダル追加分を早期プレビューとしています。",
+          "**未テスト。** PromptQuorumは実行していないため、プロジェクトの高速化の主張は評価していません。"
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "競合と代替ツール",
+        "columns": [
+          "ツール",
+          "対応環境",
+          "ライセンス",
+          "主な違い"
+        ],
+        "rows": [
+          {
+            "ツール": "[DeepSpeed](/ja/power-local-llm/deepspeed-review)",
+            "対応環境": "Linux / Windows",
+            "ライセンス": "Apache-2.0",
+            "主な違い": "ZeROとテンソル並列を持つライブラリ。NVIDIAとAMDのGPUを記載"
+          },
+          {
+            "ツール": "[Axolotl](/ja/power-local-llm/axolotl-review)",
+            "対応環境": "macOS / Windows / Linux",
+            "ライセンス": "Apache-2.0",
+            "主な違い": "YAMLファイルで自分のGPU上で追加学習"
+          },
+          {
+            "ツール": "[LitGPT](/ja/power-local-llm/litgpt-review)",
+            "対応環境": "macOS / Windows / Linux",
+            "ライセンス": "Apache-2.0",
+            "主な違い": "読みやすいモデルコードと学習・配信用のコマンドライン"
+          }
+        ],
+        "note": "対象範囲が異なります。Colossal-AIとの比較テストは行っていません。"
+      },
+      "faq": {
+        "id": "faq",
+        "title": "よくある質問",
+        "faqs": [
+          {
+            "q": "Colossal-AIは今も保守されていますか？",
+            "a": "[0.6.0のリリースノート](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)は常勤体制の保守を再開したと述べています。公開日は2026年12月16日です。"
+          },
+          {
+            "q": "Dockerイメージのビルドに GPU は必要ですか？",
+            "a": "いいえ。[README](https://github.com/hpcaitech/ColossalAI#installation)によると、CUDA拡張はビルド時にクロスコンパイルされます。"
+          },
+          {
+            "q": "対応するPythonは？",
+            "a": "READMEはPython 3.10、3.11、3.12を挙げています。"
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "結論",
+        "content": "Colossal-AIは、複数の並列化方式が必要で、固定された依存を分離できるLinuxチームに検討の価値があります。単なる追加学習なら、設定ファイル型のツールの方が手間は少なくなります。"
+      },
+      "sources": {
+        "id": "sources",
+        "title": "情報源",
+        "items": [
+          "[Colossal-AI公式サイト](https://colossalai.org/)",
+          "[リポジトリとREADME](https://github.com/hpcaitech/ColossalAI)",
+          "[インストール要件](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[リリース0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Transformers互換性メモ](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[DeepSpeed](/ja/power-local-llm/deepspeed-review) — 分散学習ライブラリ",
+          "[Axolotl](/ja/power-local-llm/axolotl-review) — 設定ファイルでの追加学習"
+        ]
+      }
+    }
+  },
+  pt: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0: só Linux, Transformers fixado",
+    "seoTitle": "Colossal-AI 0.6.0: só Linux, Transformers fixado",
+    "intro": "[Colossal-AI](https://colossalai.org/) é um sistema gratuito sob licença Apache 2.0, da HPC-AI Technology, para treinar e executar modelos grandes em paralelo com PyTorch. Esta análise se baseia no repositório, no README e nas notas de versão.",
+    "metaDescription": "Colossal-AI, análise: a versão 0.6.0 fixa o Transformers 5.17.0 e o README só cita Linux. Requisitos, formas de instalação e alternativas a considerar.",
+    "twitterDescription": "O Colossal-AI 0.6.0 fixa o Transformers 5.17.0 e só cita Linux. Requisitos e alternativas.",
+    "audience": "Desenvolvedores e equipes de pesquisa que treinam modelos grandes em várias máquinas Linux com GPU ou NPU.",
+    "readTime": "5 min de leitura",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI análise",
+    "targetKeywords": [
+      "Colossal-AI análise",
+      "instalar Colossal-AI",
+      "ColossalAI 0.6.0",
+      "versão do transformers colossalai",
+      "ColossalAI Linux",
+      "framework de treinamento distribuído",
+      "alternativas ao Colossal-AI"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**O Colossal-AI é um sistema de treinamento e inferência em paralelo para modelos grandes, executado nas suas próprias máquinas com GPU ou NPU.** **O README só cita Linux e uma versão exata do Transformers, então vale criar um ambiente separado.**",
+    "quickAnswerTop": {
+      "pt": {
+        "question": "Posso instalar o Colossal-AI junto do meu ambiente PyTorch atual?",
+        "answer": "Confira antes as versões. A [seção de instalação](https://github.com/hpcaitech/ColossalAI#installation) pede PyTorch a partir de 2.5 e abaixo de 2.14, transformers==5.17.0, diffusers==0.40.0 e Python 3.10 a 3.12.",
+        "bullets": [
+          "Linux é o único sistema citado.",
+          "CUDA 12.1 ou mais recente para GPUs NVIDIA.",
+          "Também há imagens Docker."
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "Resposta rápida",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Antes de instalar o Colossal-AI",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "O que é o Colossal-AI?",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "Como obter",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Recursos confirmados pelas fontes",
+        "anchor": "key-features"
+      },
+      {
+        "label": "Fluxo de dados e privacidade",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Para quem serve",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "Limites e o que não pudemos verificar",
+        "anchor": "limits"
+      },
+      {
+        "label": "Concorrentes e alternativas",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Perguntas frequentes",
+        "anchor": "faq"
+      },
+      {
+        "label": "Veredito",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "sources"
+      },
+      {
+        "label": "Leitura relacionada",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "Pontos principais",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "O Colossal-AI é um conjunto de ferramentas de código aberto que divide o treinamento de modelos grandes entre muitos aceleradores."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Se um modelo ou o treinamento não cabe em uma placa de vídeo, ele divide o trabalho e a memória entre várias."
+          }
+        ],
+        "items": [
+          "Plataforma: Linux (x86_64 para GPUs CUDA, ARM64 para NPUs Ascend).",
+          "Versões fixadas: transformers 5.17.0 e diffusers 0.40.0.",
+          "Paralelismo: de dados, pipeline, tensor, sequência e ZeRO.",
+          "Versão: 0.6.0 de 16 de dezembro de 2026; última mudança de código em 23 de dezembro de 2026.",
+          "Licença: Apache 2.0."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "Esta análise se baseia nas fontes listadas abaixo, lidas em 25 de dezembro de 2026. O PromptQuorum não instalou nem testou o Colossal-AI."
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "Antes de instalar o Colossal-AI",
+        "content": "**Confira o sistema operacional, as versões fixadas e a geração da sua GPU antes de começar.**",
+        "items": [
+          "O que o início rápido não mostra: Por padrão, `pip install colossalai` não compila extensões do PyTorch; os kernels CUDA são compilados na execução quando necessário ([instalação](https://github.com/hpcaitech/ColossalAI#installation)).",
+          "Limite conhecido: A mesma seção diz que por enquanto só Linux é suportado.",
+          "Atenção: A versão exata do Transformers pode conflitar com outros projetos; as [notas de compatibilidade](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) tratam da migração de modelos antigos.",
+          "Alternativas: [DeepSpeed](/pt/power-local-llm/deepspeed-review) como biblioteca de treinamento comparável, ou [Axolotl](/pt/power-local-llm/axolotl-review) para ajuste por arquivo de configuração.",
+          "O que esta página acrescenta: Versões fixadas, limites de plataforma e situação das versões em um só lugar."
+        ],
+        "note": "Lido em 25 de dezembro de 2026. O PromptQuorum não instalou nem testou o Colossal-AI."
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "O que é o Colossal-AI?",
+        "content": [
+          "**O Colossal-AI oferece componentes de paralelismo para adicionar ao código PyTorch.** O README cita paralelismo de dados, pipeline, tensor e sequência, ZeRO, autoparalelismo e gerenciamento de memória heterogênea.",
+          "As [notas da versão 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) dizem que o projeto retomou a manutenção em tempo integral; a versão anterior listada, 0.5.0, é de junho de 2025. Entram suporte a NPUs Ascend, uma receita de treino de modelos de mundo, novas políticas de modelos e o otimizador Muon."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Como obter",
+        "content": [
+          "**O Colossal-AI é gratuito; pode ser instalado pelo PyPI, pelo código-fonte ou como imagem Docker.**"
+        ],
+        "columns": [
+          "Item",
+          "Detalhes"
+        ],
+        "rows": [
+          {
+            "Item": "Instalação",
+            "Detalhes": "`pip install colossalai` no Linux, ou `docker pull hpcaitech/colossalai:0.6.0` (veja a [instalação](https://github.com/hpcaitech/ColossalAI#installation))"
+          },
+          {
+            "Item": "Site",
+            "Detalhes": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "Item": "Código-fonte",
+            "Detalhes": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "Item": "Versão",
+            "Detalhes": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0), 16 de dezembro de 2026"
+          },
+          {
+            "Item": "Última atualização",
+            "Detalhes": "23 de dezembro de 2026 (mudança de código integrada)"
+          },
+          {
+            "Item": "Política de privacidade",
+            "Detalhes": "Nenhuma política de privacidade encontrada no site do projeto"
+          }
+        ],
+        "note": "`BUILD_EXT=1` compila as extensões do PyTorch na instalação em vez de na execução."
+      },
+      "features": {
+        "id": "key-features",
+        "title": "Recursos confirmados pelas fontes",
+        "items": [
+          "**Paralelismo.** De dados, pipeline, tensor e sequência, definidos por configuração.",
+          "**Memória.** ZeRO e o gerenciamento heterogêneo reduzem o que cada dispositivo precisa guardar.",
+          "**Modelos.** As políticas do ShardFormer cobrem Llama, Qwen, Mixtral, DeepSeek-V3 e Gemma 4, entre outras.",
+          "**Exemplos.** O repositório traz exemplos de treinamento e inferência."
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "Fluxo de dados e privacidade",
+        "content": [
+          "**Você executa o Colossal-AI nas suas máquinas; as etapas de instalação não exigem um serviço hospedado.**",
+          "O README também aponta para ofertas comerciais de GPU na nuvem ligadas ao projeto. Não encontramos política de privacidade em colossalai.org e não inspecionamos o tráfego de rede."
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "Para quem serve",
+        "items": [
+          "**Equipes com várias GPUs Linux ou NPUs Ascend.**",
+          "**Pesquisadores** que querem escolher a estratégia de paralelismo.",
+          "**Projetos que podem dedicar um ambiente** às versões fixadas."
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "Limites e o que não pudemos verificar",
+        "items": [
+          "**Windows e macOS.** O README não cita nenhum.",
+          "**Geração da GPU.** Com CUDA 13.0, a capacidade de computação indicada é 7.5 ou maior.",
+          "**Partes experimentais.** As notas de versão chamam as novidades multimodais de prévias iniciais.",
+          "**Sem testes.** O PromptQuorum não executou nada; os ganhos de velocidade citados pelo projeto não foram avaliados."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "Concorrentes e alternativas",
+        "columns": [
+          "Ferramenta",
+          "Plataformas",
+          "Licença",
+          "Principal diferença"
+        ],
+        "rows": [
+          {
+            "Ferramenta": "[DeepSpeed](/pt/power-local-llm/deepspeed-review)",
+            "Plataformas": "Linux / Windows",
+            "Licença": "Apache-2.0",
+            "Principal diferença": "Biblioteca com ZeRO e paralelismo de tensores; cita GPUs NVIDIA e AMD"
+          },
+          {
+            "Ferramenta": "[Axolotl](/pt/power-local-llm/axolotl-review)",
+            "Plataformas": "macOS / Windows / Linux",
+            "Licença": "Apache-2.0",
+            "Principal diferença": "Ajuste fino a partir de um YAML nas suas GPUs"
+          },
+          {
+            "Ferramenta": "[LitGPT](/pt/power-local-llm/litgpt-review)",
+            "Plataformas": "macOS / Windows / Linux",
+            "Licença": "Apache-2.0",
+            "Principal diferença": "Código de modelos legível e uma linha de comando para treinar e servir"
+          }
+        ],
+        "note": "As ferramentas têm escopos diferentes; nenhuma foi testada contra o Colossal-AI."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Perguntas frequentes",
+        "faqs": [
+          {
+            "q": "O Colossal-AI ainda é mantido?",
+            "a": "As [notas da versão 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) dizem que a manutenção em tempo integral voltou; a versão é de 16 de dezembro de 2026."
+          },
+          {
+            "q": "Preciso de GPU para construir a imagem Docker?",
+            "a": "Não. O [README](https://github.com/hpcaitech/ColossalAI#installation) diz que as extensões CUDA são compiladas de forma cruzada."
+          },
+          {
+            "q": "Quais versões do Python funcionam?",
+            "a": "O README cita Python 3.10, 3.11 e 3.12."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Veredito",
+        "content": "O Colossal-AI vale a avaliação para equipes com Linux que precisam de várias estratégias de paralelismo e conseguem isolar as versões fixadas. Para apenas ajustar um modelo, uma ferramenta por configuração dá menos trabalho."
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[Site do Colossal-AI](https://colossalai.org/)",
+          "[Repositório e README](https://github.com/hpcaitech/ColossalAI)",
+          "[Requisitos de instalação](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[Versão 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Notas de compatibilidade com Transformers](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leitura relacionada",
+        "items": [
+          "[DeepSpeed](/pt/power-local-llm/deepspeed-review) — biblioteca de treinamento distribuído",
+          "[Axolotl](/pt/power-local-llm/axolotl-review) — ajuste fino por arquivo de configuração"
+        ]
+      }
+    }
+  },
+  ar: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0: لينكس فقط وإصدار Transformers مثبت",
+    "seoTitle": "Colossal-AI 0.6.0: لينكس فقط وإصدار Transformers مثبت",
+    "intro": "[Colossal-AI](https://colossalai.org/) نظام مجاني برخصة Apache 2.0 من HPC-AI Technology لتدريب النماذج الكبيرة وتشغيلها بالتوازي على PyTorch. تستند هذه المراجعة إلى المستودع وملف README وملاحظات الإصدار.",
+    "metaDescription": "مراجعة Colossal-AI: الإصدار 0.6.0 يثبت Transformers 5.17.0 ولا يذكر README سوى لينكس. المتطلبات وطرق التثبيت والبدائل.",
+    "twitterDescription": "يثبت Colossal-AI 0.6.0 إصدار Transformers 5.17.0 ويدعم لينكس فقط. المتطلبات والبدائل.",
+    "audience": "للمطورين وفرق البحث الذين يدربون نماذج كبيرة على عدة أجهزة لينكس مزودة بوحدات GPU أو NPU.",
+    "readTime": "5 دقائق للقراءة",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI مراجعة",
+    "targetKeywords": [
+      "Colossal-AI مراجعة",
+      "تثبيت Colossal-AI",
+      "ColossalAI 0.6.0",
+      "إصدار transformers مع colossalai",
+      "ColossalAI Linux",
+      "إطار التدريب الموزع",
+      "بدائل Colossal-AI"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AI نظام للتدريب والاستدلال المتوازي للنماذج الكبيرة تشغله على أجهزتك المزودة بوحدات GPU أو NPU.** **لا يذكر README سوى لينكس وإصداراً محدداً من Transformers، لذا يُستحسن تخصيص بيئة مستقلة له.**",
+    "quickAnswerTop": {
+      "ar": {
+        "question": "هل يمكن تثبيت Colossal-AI بجانب بيئة PyTorch الحالية؟",
+        "answer": "تحقق من الإصدارات أولاً. يطلب [قسم التثبيت](https://github.com/hpcaitech/ColossalAI#installation) إصدار PyTorch من 2.5 وأقل من 2.14، وtransformers==5.17.0 وdiffusers==0.40.0 وPython من 3.10 إلى 3.12.",
+        "bullets": [
+          "لينكس هو نظام التشغيل الوحيد المذكور.",
+          "CUDA 12.1 أو أحدث لوحدات NVIDIA.",
+          "تتوفر أيضاً صور Docker."
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "إجابة سريعة",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "قبل تثبيت Colossal-AI",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "ما هو Colossal-AI؟",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "كيفية الحصول عليه",
+        "anchor": "get-it"
+      },
+      {
+        "label": "الميزات التي تؤكدها المصادر",
+        "anchor": "key-features"
+      },
+      {
+        "label": "مسار البيانات والخصوصية",
+        "anchor": "privacy"
+      },
+      {
+        "label": "لمن يناسب",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "الحدود وما تعذر علينا التحقق منه",
+        "anchor": "limits"
+      },
+      {
+        "label": "المنافسون والبدائل",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "faq"
+      },
+      {
+        "label": "الخلاصة",
+        "anchor": "verdict"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "sources"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "النقاط الرئيسية",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AI مجموعة أدوات مفتوحة المصدر توزع تدريب النماذج الكبيرة على عدد من المسرّعات."
+          },
+          {
+            "type": "plain-terms",
+            "text": "إذا لم يتسع النموذج أو تدريبه لبطاقة رسومية واحدة، فإنه يقسم العمل والذاكرة على عدة بطاقات."
+          }
+        ],
+        "items": [
+          "المنصة: لينكس (x86_64 لوحدات CUDA وARM64 لوحدات Ascend).",
+          "إصدارات مثبتة: transformers 5.17.0 وdiffusers 0.40.0.",
+          "التوازي: البيانات وخط المعالجة والموترات والتسلسل وZeRO.",
+          "الإصدار: 0.6.0 بتاريخ 16 ديسمبر 2026، وآخر تحديث للشيفرة في 23 ديسمبر 2026.",
+          "الرخصة: Apache 2.0."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "تستند هذه المراجعة إلى المصادر المذكورة أدناه، وقد اطلعنا عليها في 25 ديسمبر 2026. لم يثبّت PromptQuorum أداة Colossal-AI ولم يختبرها."
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "قبل تثبيت Colossal-AI",
+        "content": "**تحقق من نظام التشغيل والإصدارات المثبتة وجيل وحدة GPU قبل أن تبدأ.**",
+        "items": [
+          "ما لا يظهره دليل البدء السريع: افتراضياً لا يبني الأمر `pip install colossalai` امتدادات PyTorch، وتُترجم أنوية CUDA وقت التشغيل عند الحاجة ([التثبيت](https://github.com/hpcaitech/ColossalAI#installation)).",
+          "قيد معروف: يذكر القسم نفسه أن لينكس وحده مدعوم حالياً.",
+          "انتبه: قد يتعارض تثبيت إصدار Transformers مع مشاريع أخرى، وتتناول [ملاحظات التوافق](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md) ترحيل النماذج الأقدم.",
+          "البدائل: [DeepSpeed](/ar/power-local-llm/deepspeed-review) بوصفه مكتبة تدريب مشابهة، أو [Axolotl](/ar/power-local-llm/axolotl-review) للضبط الدقيق من ملف إعداد.",
+          "ما تضيفه هذه الصفحة: الإصدارات المثبتة وقيود المنصات وحالة الإصدارات في مكان واحد."
+        ],
+        "note": "تاريخ الاطلاع: 25 ديسمبر 2026. لم يثبّت PromptQuorum أداة Colossal-AI ولم يختبرها."
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "ما هو Colossal-AI؟",
+        "content": [
+          "**يوفر Colossal-AI مكونات توازٍ تضيفها إلى شيفرة PyTorch.** ويذكر README توازي البيانات وخط المعالجة والموترات والتسلسل وZeRO والتوازي التلقائي وإدارة الذاكرة غير المتجانسة.",
+          "تقول [ملاحظات الإصدار 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) إن المشروع استأنف الصيانة بدوام كامل؛ والإصدار السابق المدرج 0.5.0 يعود إلى يونيو 2025. ويضيف دعم وحدات Ascend ووصفة لتدريب نماذج العالم وسياسات نماذج إضافية والمُحسِّن Muon."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "كيفية الحصول عليه",
+        "content": [
+          "**Colossal-AI مجاني، ويمكن تثبيته من PyPI أو من المصدر أو بصورة Docker.**"
+        ],
+        "columns": [
+          "البند",
+          "التفاصيل"
+        ],
+        "rows": [
+          {
+            "البند": "التثبيت",
+            "التفاصيل": "`pip install colossalai` على لينكس، أو `docker pull hpcaitech/colossalai:0.6.0` (انظر [التثبيت](https://github.com/hpcaitech/ColossalAI#installation))"
+          },
+          {
+            "البند": "الموقع الرسمي",
+            "التفاصيل": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "البند": "الشيفرة المصدرية",
+            "التفاصيل": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "البند": "الإصدار",
+            "التفاصيل": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)، 16 ديسمبر 2026"
+          },
+          {
+            "البند": "آخر تحديث",
+            "التفاصيل": "23 ديسمبر 2026 (دمج تعديل على الشيفرة)"
+          },
+          {
+            "البند": "سياسة الخصوصية",
+            "التفاصيل": "لم نعثر على سياسة خصوصية في موقع المشروع"
+          }
+        ],
+        "note": "يبني `BUILD_EXT=1` امتدادات PyTorch أثناء التثبيت بدلاً من وقت التشغيل."
+      },
+      "features": {
+        "id": "key-features",
+        "title": "الميزات التي تؤكدها المصادر",
+        "items": [
+          "**التوازي.** توازي البيانات وخط المعالجة والموترات والتسلسل بحسب الإعدادات.",
+          "**الذاكرة.** يقلل ZeRO وإدارة الذاكرة غير المتجانسة ما يحمله كل جهاز.",
+          "**النماذج.** تغطي سياسات ShardFormer عائلات مثل Llama وQwen وMixtral وDeepSeek-V3 وGemma 4.",
+          "**الأمثلة.** يضم المستودع أمثلة للتدريب والاستدلال."
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "مسار البيانات والخصوصية",
+        "content": [
+          "**تشغّل Colossal-AI على أجهزتك، ولا تشترط خطوات التثبيت خدمة مستضافة.**",
+          "يشير README كذلك إلى عروض تجارية لوحدات GPU السحابية من جهات مرتبطة بالمشروع. ولم نجد سياسة خصوصية على colossalai.org ولم نفحص حركة الشبكة."
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "لمن يناسب",
+        "items": [
+          "**الفرق التي لديها عدة وحدات GPU على لينكس أو وحدات Ascend.**",
+          "**الباحثون** الذين يريدون اختيار استراتيجية التوازي.",
+          "**المشاريع القادرة على تخصيص بيئة** للإصدارات المثبتة."
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "الحدود وما تعذر علينا التحقق منه",
+        "items": [
+          "**Windows وmacOS.** لا يذكرهما README.",
+          "**جيل وحدة GPU.** مع CUDA 13.0 تُذكر قدرة حوسبة 7.5 فأعلى.",
+          "**أجزاء تجريبية.** تصف ملاحظات الإصدار الإضافات متعددة الوسائط بأنها معاينات مبكرة.",
+          "**دون اختبار.** لم يشغّل PromptQuorum شيئاً، ولم نقيّم ادعاءات المشروع بشأن التسريع."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "المنافسون والبدائل",
+        "columns": [
+          "الأداة",
+          "المنصات",
+          "الرخصة",
+          "الفرق الأساسي"
+        ],
+        "rows": [
+          {
+            "الأداة": "[DeepSpeed](/ar/power-local-llm/deepspeed-review)",
+            "المنصات": "Linux / Windows",
+            "الرخصة": "Apache-2.0",
+            "الفرق الأساسي": "مكتبة تضم ZeRO وتوازي الموترات، وتذكر وحدات NVIDIA وAMD"
+          },
+          {
+            "الأداة": "[Axolotl](/ar/power-local-llm/axolotl-review)",
+            "المنصات": "macOS / Windows / Linux",
+            "الرخصة": "Apache-2.0",
+            "الفرق الأساسي": "ضبط دقيق من ملف YAML على وحداتك"
+          },
+          {
+            "الأداة": "[LitGPT](/ar/power-local-llm/litgpt-review)",
+            "المنصات": "macOS / Windows / Linux",
+            "الرخصة": "Apache-2.0",
+            "الفرق الأساسي": "شيفرة نماذج مقروءة وسطر أوامر واحد للتدريب والتقديم"
+          }
+        ],
+        "note": "تختلف الأدوات في نطاقها، ولم تُختبر أي منها مقابل Colossal-AI."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "الأسئلة الشائعة",
+        "faqs": [
+          {
+            "q": "هل ما زال Colossal-AI قيد الصيانة؟",
+            "a": "تقول [ملاحظات الإصدار 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0) إن الصيانة بدوام كامل استؤنفت، والإصدار مؤرخ في 16 ديسمبر 2026."
+          },
+          {
+            "q": "هل يلزم GPU لبناء صورة Docker؟",
+            "a": "لا. يذكر [README](https://github.com/hpcaitech/ColossalAI#installation) أن امتدادات CUDA تُترجم ترجمة متقاطعة أثناء البناء."
+          },
+          {
+            "q": "ما إصدارات Python المدعومة؟",
+            "a": "يذكر README الإصدارات 3.10 و3.11 و3.12."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "الخلاصة",
+        "content": "يستحق Colossal-AI النظر لدى فرق لينكس التي تحتاج عدة استراتيجيات للتوازي وتستطيع عزل إصداراته المثبتة. أما الضبط الدقيق البسيط فأداة قائمة على الإعدادات أقل جهداً."
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[موقع Colossal-AI](https://colossalai.org/)",
+          "[المستودع وREADME](https://github.com/hpcaitech/ColossalAI)",
+          "[متطلبات التثبيت](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[الإصدار 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[ملاحظات التوافق مع Transformers](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[DeepSpeed](/ar/power-local-llm/deepspeed-review) — مكتبة التدريب الموزع",
+          "[Axolotl](/ar/power-local-llm/axolotl-review) — ضبط دقيق من ملف إعداد"
+        ]
+      }
+    }
+  },
+  zh: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0：仅限 Linux，版本固定",
+    "seoTitle": "Colossal-AI 0.6.0：仅限 Linux，版本固定",
+    "intro": "[Colossal-AI](https://colossalai.org/) 是 HPC-AI Technology 推出的 Apache 2.0 免费系统，基于 PyTorch 并行训练和运行大模型。本评测基于代码仓库、README 和版本说明。",
+    "metaDescription": "Colossal-AI 评测：0.6.0 版本固定使用 Transformers 5.17.0，README 只列出 Linux。本页整理运行要求、pip 与 Docker 安装方式，以及可以考虑的几种替代工具。",
+    "twitterDescription": "Colossal-AI 0.6.0 固定 Transformers 5.17.0，只列 Linux。要求与替代方案。",
+    "audience": "适合在多台带 GPU 或 NPU 的 Linux 机器上训练大模型的开发者和研究团队。",
+    "readTime": "阅读约5分钟",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI 评测",
+    "targetKeywords": [
+      "Colossal-AI 评测",
+      "Colossal-AI 安装",
+      "ColossalAI 0.6.0",
+      "colossalai transformers 版本",
+      "ColossalAI Linux",
+      "分布式训练框架",
+      "Colossal-AI 替代"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AI 是一个大模型并行训练与推理系统，运行在你自己的 GPU 或 NPU 机器上。** **其 README 只列出 Linux 并指定了确切的 Transformers 版本，因此最好为它单独建环境。**",
+    "quickAnswerTop": {
+      "zh": {
+        "question": "能装在现有的 PyTorch 环境里吗？",
+        "answer": "先核对版本。[安装章节](https://github.com/hpcaitech/ColossalAI#installation)要求 PyTorch 2.5 及以上且低于 2.14、transformers==5.17.0、diffusers==0.40.0、Python 3.10 至 3.12。",
+        "bullets": [
+          "列出的操作系统只有 Linux。",
+          "NVIDIA GPU 需要 CUDA 12.1 或更高。",
+          "另有官方 Docker 镜像。"
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "快速回答",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "安装 Colossal-AI 之前",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "Colossal-AI 是什么？",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "获取方式",
+        "anchor": "get-it"
+      },
+      {
+        "label": "来源确认的功能",
+        "anchor": "key-features"
+      },
+      {
+        "label": "数据流向与隐私",
+        "anchor": "privacy"
+      },
+      {
+        "label": "适合谁",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "局限与未能核实的内容",
+        "anchor": "limits"
+      },
+      {
+        "label": "竞品与替代方案",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "faq"
+      },
+      {
+        "label": "结论",
+        "anchor": "verdict"
+      },
+      {
+        "label": "来源",
+        "anchor": "sources"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "核心要点",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AI 是一套开源工具，把大模型训练分摊到多个加速器上。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "当模型或训练过程装不进一张显卡时，它把计算和显存分到多张卡上。"
+          }
+        ],
+        "items": [
+          "平台：Linux（CUDA GPU 为 x86_64，昇腾 NPU 为 ARM64）。",
+          "固定依赖：transformers 5.17.0 与 diffusers 0.40.0。",
+          "并行方式：数据、流水线、张量、序列与 ZeRO。",
+          "版本：0.6.0（2026年12月16日）；代码最后更新于2026年12月23日。",
+          "许可证：Apache 2.0。"
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "本评测基于下列来源（2026年12月25日查阅）。PromptQuorum 未安装也未测试 Colossal-AI。"
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "安装 Colossal-AI 之前",
+        "content": "**开始前先确认操作系统、固定版本和 GPU 代际。**",
+        "items": [
+          "快速上手没有说明的： 默认情况下 `pip install colossalai` 不编译 PyTorch 扩展，CUDA 内核在运行时按需编译（见[安装](https://github.com/hpcaitech/ColossalAI#installation)）。",
+          "已知限制： 同一章节写明目前只支持 Linux。",
+          "注意： 固定的 Transformers 版本可能与其他项目冲突；旧模型迁移见[兼容性说明](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)。",
+          "替代方案： 同类训练库可看 [DeepSpeed](/zh/power-local-llm/deepspeed-review)，用配置文件微调可看 [Axolotl](/zh/power-local-llm/axolotl-review)。",
+          "本页补充的内容： 把版本固定、平台限制和发布状态集中在一处。"
+        ],
+        "note": "查阅日期：2026年12月25日。PromptQuorum 未安装也未测试 Colossal-AI。"
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "Colossal-AI 是什么？",
+        "content": [
+          "**Colossal-AI 提供可加入 PyTorch 代码的并行组件。** README 列出数据、流水线、张量和序列并行，以及 ZeRO、自动并行和异构内存管理。",
+          "[0.6.0 版本说明](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)称项目已恢复全职维护；列表中的上一版 0.5.0 发布于2025年6月。新增昇腾 NPU 支持、世界模型训练方案、更多模型策略和 Muon 优化器。"
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "获取方式",
+        "content": [
+          "**Colossal-AI 免费，可从 PyPI、源码或 Docker 镜像安装。**"
+        ],
+        "columns": [
+          "项目",
+          "详情"
+        ],
+        "rows": [
+          {
+            "项目": "安装",
+            "详情": "在 Linux 上执行 `pip install colossalai`，或 `docker pull hpcaitech/colossalai:0.6.0`（见[安装](https://github.com/hpcaitech/ColossalAI#installation)）"
+          },
+          {
+            "项目": "官方网站",
+            "详情": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "项目": "源代码",
+            "详情": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "项目": "版本",
+            "详情": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)，2026年12月16日"
+          },
+          {
+            "项目": "最后更新",
+            "详情": "2026年12月23日（代码合并）"
+          },
+          {
+            "项目": "隐私政策",
+            "详情": "项目网站上未找到隐私政策"
+          }
+        ],
+        "note": "设置 `BUILD_EXT=1` 可在安装时而非运行时编译 PyTorch 扩展。"
+      },
+      "features": {
+        "id": "key-features",
+        "title": "来源确认的功能",
+        "items": [
+          "**并行。** 通过配置使用数据、流水线、张量和序列并行。",
+          "**显存。** ZeRO 与异构内存管理减少单个设备需要保存的内容。",
+          "**模型。** ShardFormer 策略覆盖 Llama、Qwen、Mixtral、DeepSeek-V3、Gemma 4 等系列。",
+          "**示例。** 仓库附带训练和推理示例。"
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "数据流向与隐私",
+        "content": [
+          "**Colossal-AI 在你自己的机器上运行，安装步骤不要求使用托管服务。**",
+          "README 还链接了项目相关公司的商业 GPU 云服务。我们在 colossalai.org 上没有找到隐私政策，也没有检查网络流量。"
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "适合谁",
+        "items": [
+          "**拥有多张 Linux GPU 或昇腾 NPU 的团队。**",
+          "**希望自行选择并行策略的研究人员。**",
+          "**能为固定版本单独建环境的项目。**"
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "局限与未能核实的内容",
+        "items": [
+          "**Windows 和 macOS。** README 均未列出。",
+          "**GPU 代际。** 在 CUDA 13.0 下要求计算能力 7.5 及以上。",
+          "**实验性部分。** 版本说明把新增的多模态内容称为早期预览。",
+          "**未经测试。** PromptQuorum 没有运行任何代码，项目宣称的加速效果未作评估。"
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "竞品与替代方案",
+        "columns": [
+          "工具",
+          "平台",
+          "许可证",
+          "主要区别"
+        ],
+        "rows": [
+          {
+            "工具": "[DeepSpeed](/zh/power-local-llm/deepspeed-review)",
+            "平台": "Linux / Windows",
+            "许可证": "Apache-2.0",
+            "主要区别": "带 ZeRO 和张量并行的库；列出 NVIDIA 与 AMD GPU"
+          },
+          {
+            "工具": "[Axolotl](/zh/power-local-llm/axolotl-review)",
+            "平台": "macOS / Windows / Linux",
+            "许可证": "Apache-2.0",
+            "主要区别": "用 YAML 文件在自有 GPU 上微调"
+          },
+          {
+            "工具": "[LitGPT](/zh/power-local-llm/litgpt-review)",
+            "平台": "macOS / Windows / Linux",
+            "许可证": "Apache-2.0",
+            "主要区别": "模型代码易读，一套命令行完成训练和部署"
+          }
+        ],
+        "note": "各工具范围不同，均未与 Colossal-AI 做对比测试。"
+      },
+      "faq": {
+        "id": "faq",
+        "title": "常见问题",
+        "faqs": [
+          {
+            "q": "Colossal-AI 还在维护吗？",
+            "a": "[0.6.0 版本说明](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)称已恢复全职维护，该版本发布于2026年12月16日。"
+          },
+          {
+            "q": "构建 Docker 镜像需要 GPU 吗？",
+            "a": "不需要。[README](https://github.com/hpcaitech/ColossalAI#installation)称 CUDA 扩展在构建时交叉编译。"
+          },
+          {
+            "q": "支持哪些 Python 版本？",
+            "a": "README 列出 Python 3.10、3.11 和 3.12。"
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "结论",
+        "content": "需要多种并行策略、又能隔离固定版本的 Linux 团队，可以考虑 Colossal-AI。如果只是微调模型，配置文件类工具更省事。"
+      },
+      "sources": {
+        "id": "sources",
+        "title": "来源",
+        "items": [
+          "[Colossal-AI 官网](https://colossalai.org/)",
+          "[代码仓库与 README](https://github.com/hpcaitech/ColossalAI)",
+          "[安装要求](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[版本 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Transformers 兼容性说明](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "相关阅读",
+        "items": [
+          "[DeepSpeed](/zh/power-local-llm/deepspeed-review) — 分布式训练库",
+          "[Axolotl](/zh/power-local-llm/axolotl-review) — 用配置文件微调"
+        ]
+      }
+    }
+  },
+  ko: {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "next_refresh_due": "2027-06-25",
+    "theme": "Productivity & Knowledge Tools",
+    "title": "Colossal-AI 0.6.0: Linux 전용, 버전 고정 확인",
+    "seoTitle": "Colossal-AI 0.6.0: Linux 전용, 버전 고정 확인",
+    "intro": "[Colossal-AI](https://colossalai.org/)는 HPC-AI Technology의 Apache 2.0 무료 시스템으로, PyTorch에서 대형 모델을 병렬로 학습하고 실행합니다. 이 리뷰는 저장소, README, 릴리스 노트를 바탕으로 합니다.",
+    "metaDescription": "Colossal-AI 리뷰: 0.6.0은 Transformers 5.17.0을 고정하고 README에는 Linux만 나옵니다. 요구 사항, 설치 방법, 대안을 정리했습니다.",
+    "twitterDescription": "Colossal-AI 0.6.0은 Transformers 5.17.0 고정, Linux만 명시. 요구 사항과 대안을 정리했습니다.",
+    "audience": "GPU나 NPU를 갖춘 여러 Linux 서버에서 대형 모델을 학습하는 개발자와 연구팀에 맞습니다.",
+    "readTime": "5분 읽기",
+    "educationalLevel": "Intermediate",
+    "affiliateDisclosure": false,
+    "primaryTerm": "Colossal-AI 리뷰",
+    "targetKeywords": [
+      "Colossal-AI 리뷰",
+      "Colossal-AI 설치",
+      "ColossalAI 0.6.0",
+      "colossalai transformers 버전",
+      "ColossalAI Linux",
+      "분산 학습 프레임워크",
+      "Colossal-AI 대안"
+    ],
+    "current_models_mentioned": [],
+    "current_hardware_mentioned": [],
+    "leadAnswerBlock": "**Colossal-AI는 사용자의 GPU·NPU 서버에서 대형 모델을 병렬로 학습하고 추론하는 시스템입니다.** **README는 Linux만 명시하고 Transformers 버전을 정확히 지정하므로 별도 환경을 두는 편이 좋습니다.**",
+    "quickAnswerTop": {
+      "ko": {
+        "question": "기존 PyTorch 환경에 함께 설치해도 됩니까?",
+        "answer": "먼저 버전을 확인하십시오. [설치 항목](https://github.com/hpcaitech/ColossalAI#installation)은 PyTorch 2.5 이상 2.14 미만, transformers==5.17.0, diffusers==0.40.0, Python 3.10~3.12를 요구합니다.",
+        "bullets": [
+          "명시된 운영체제는 Linux뿐입니다.",
+          "NVIDIA GPU는 CUDA 12.1 이상이 필요합니다.",
+          "Docker 이미지도 제공됩니다."
+        ],
+        "updatedDate": "2026-12"
+      }
+    },
+    "toc": [
+      {
+        "label": "빠른 답변",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Colossal-AI 설치 전 확인 사항",
+        "anchor": "before-you-install"
+      },
+      {
+        "label": "Colossal-AI란 무엇인가요?",
+        "anchor": "what-is-colossalai"
+      },
+      {
+        "label": "설치 방법",
+        "anchor": "get-it"
+      },
+      {
+        "label": "출처로 확인된 기능",
+        "anchor": "key-features"
+      },
+      {
+        "label": "데이터 흐름과 개인정보",
+        "anchor": "privacy"
+      },
+      {
+        "label": "누구에게 적합한가",
+        "anchor": "who-should-use"
+      },
+      {
+        "label": "한계와 확인하지 못한 사항",
+        "anchor": "limits"
+      },
+      {
+        "label": "경쟁 도구와 대안",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "자주 묻는 질문",
+        "anchor": "faq"
+      },
+      {
+        "label": "총평",
+        "anchor": "verdict"
+      },
+      {
+        "label": "출처",
+        "anchor": "sources"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "tldr",
+        "title": "핵심 내용",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "Colossal-AI는 대형 모델 학습을 여러 가속기에 나누는 오픈소스 도구 모음입니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "모델이나 학습이 그래픽카드 한 장에 담기지 않으면 작업과 메모리를 여러 장에 나눕니다."
+          }
+        ],
+        "items": [
+          "플랫폼: Linux(CUDA GPU는 x86_64, Ascend NPU는 ARM64).",
+          "고정 버전: transformers 5.17.0, diffusers 0.40.0.",
+          "병렬 방식: 데이터, 파이프라인, 텐서, 시퀀스, ZeRO.",
+          "버전: 0.6.0(2026년 12월 16일), 마지막 코드 갱신은 2026년 12월 23일입니다.",
+          "라이선스: Apache 2.0."
+        ],
+        "callouts": [
+          {
+            "type": "note",
+            "text": "이 리뷰는 2026년 12월 25일에 확인한 아래 출처를 바탕으로 합니다. PromptQuorum은 Colossal-AI를 설치하거나 테스트하지 않았습니다."
+          }
+        ]
+      },
+      "beforeYouInstall": {
+        "id": "before-you-install",
+        "title": "Colossal-AI 설치 전 확인 사항",
+        "content": "**시작하기 전에 운영체제, 고정된 버전, GPU 세대를 확인하십시오.**",
+        "items": [
+          "빠른 시작에 나오지 않는 점: 기본적으로 `pip install colossalai`는 PyTorch 확장을 빌드하지 않으며 CUDA 커널은 필요할 때 실행 중에 컴파일됩니다([설치](https://github.com/hpcaitech/ColossalAI#installation)).",
+          "알려진 제한: 같은 항목에 현재는 Linux만 지원한다고 적혀 있습니다.",
+          "주의할 점: 고정된 Transformers 버전은 다른 프로젝트와 충돌할 수 있습니다. 이전 모델 이전 방법은 [호환성 안내](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)에 있습니다.",
+          "대안: 비슷한 학습 라이브러리는 [DeepSpeed](/ko/power-local-llm/deepspeed-review), 설정 파일 기반 미세 조정은 [Axolotl](/ko/power-local-llm/axolotl-review).",
+          "이 페이지가 더하는 내용: 버전 고정, 플랫폼 제한, 릴리스 현황을 한곳에 모았습니다."
+        ],
+        "note": "확인일: 2026년 12월 25일. PromptQuorum은 Colossal-AI를 설치하거나 테스트하지 않았습니다."
+      },
+      "overview": {
+        "id": "what-is-colossalai",
+        "title": "Colossal-AI란 무엇인가요?",
+        "content": [
+          "**Colossal-AI는 PyTorch 코드에 추가하는 병렬화 구성 요소를 제공합니다.** README는 데이터, 파이프라인, 텐서, 시퀀스 병렬과 ZeRO, 자동 병렬, 이기종 메모리 관리를 소개합니다.",
+          "[0.6.0 릴리스 노트](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)는 전담 유지보수를 재개했다고 밝힙니다. 목록상 이전 릴리스 0.5.0은 2025년 6월입니다. Ascend NPU 지원, 월드 모델 학습 예제, 모델 정책 추가, Muon 옵티마이저가 새로 들어갔습니다."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "설치 방법",
+        "content": [
+          "**Colossal-AI는 무료이며 PyPI, 소스, Docker 이미지로 설치합니다.**"
+        ],
+        "columns": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          {
+            "항목": "설치",
+            "내용": "Linux에서 `pip install colossalai` 또는 `docker pull hpcaitech/colossalai:0.6.0`([설치](https://github.com/hpcaitech/ColossalAI#installation) 참고)"
+          },
+          {
+            "항목": "웹사이트",
+            "내용": "[colossalai.org](https://colossalai.org/)"
+          },
+          {
+            "항목": "소스 코드",
+            "내용": "[hpcaitech/ColossalAI](https://github.com/hpcaitech/ColossalAI), Apache-2.0"
+          },
+          {
+            "항목": "버전",
+            "내용": "[0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0), 2026년 12월 16일"
+          },
+          {
+            "항목": "최근 업데이트",
+            "내용": "2026년 12월 23일(코드 병합)"
+          },
+          {
+            "항목": "개인정보 처리방침",
+            "내용": "프로젝트 사이트에서 개인정보 처리방침을 찾지 못했습니다"
+          }
+        ],
+        "note": "`BUILD_EXT=1`을 지정하면 PyTorch 확장을 실행 시점이 아닌 설치 시점에 빌드합니다."
+      },
+      "features": {
+        "id": "key-features",
+        "title": "출처로 확인된 기능",
+        "items": [
+          "**병렬화.** 설정으로 지정하는 데이터, 파이프라인, 텐서, 시퀀스 병렬.",
+          "**메모리.** ZeRO와 이기종 메모리 관리가 장치당 부담을 줄입니다.",
+          "**모델.** ShardFormer 정책은 Llama, Qwen, Mixtral, DeepSeek-V3, Gemma 4 등을 다룹니다.",
+          "**예제.** 저장소에 학습과 추론 예제가 있습니다."
+        ]
+      },
+      "privacy": {
+        "id": "privacy",
+        "title": "데이터 흐름과 개인정보",
+        "content": [
+          "**Colossal-AI는 사용자의 서버에서 실행하며 설치 절차에 호스팅 서비스가 필요하지 않습니다.**",
+          "README에는 프로젝트 관련 기업의 상용 GPU 클라우드 링크도 있습니다. colossalai.org에서 개인정보 처리방침을 찾지 못했고 네트워크 트래픽은 조사하지 않았습니다."
+        ]
+      },
+      "whoShouldUse": {
+        "id": "who-should-use",
+        "title": "누구에게 적합한가",
+        "items": [
+          "**Linux GPU나 Ascend NPU를 여러 개 갖춘 팀.**",
+          "**병렬화 전략을 직접 고르려는 연구자.**",
+          "**고정 버전용 환경을 따로 둘 수 있는 프로젝트.**"
+        ]
+      },
+      "whoShouldNotUse": {
+        "id": "limits",
+        "title": "한계와 확인하지 못한 사항",
+        "items": [
+          "**Windows와 macOS.** README에 둘 다 없습니다.",
+          "**GPU 세대.** CUDA 13.0에서는 연산 능력 7.5 이상으로 적혀 있습니다.",
+          "**실험적 부분.** 릴리스 노트는 멀티모달 추가분을 초기 미리보기로 설명합니다.",
+          "**미테스트.** PromptQuorum은 아무것도 실행하지 않았으며 프로젝트의 속도 향상 주장은 평가하지 않았습니다."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "경쟁 도구와 대안",
+        "columns": [
+          "도구",
+          "플랫폼",
+          "라이선스",
+          "주요 차이"
+        ],
+        "rows": [
+          {
+            "도구": "[DeepSpeed](/ko/power-local-llm/deepspeed-review)",
+            "플랫폼": "Linux / Windows",
+            "라이선스": "Apache-2.0",
+            "주요 차이": "ZeRO와 텐서 병렬을 갖춘 라이브러리, NVIDIA·AMD GPU 명시"
+          },
+          {
+            "도구": "[Axolotl](/ko/power-local-llm/axolotl-review)",
+            "플랫폼": "macOS / Windows / Linux",
+            "라이선스": "Apache-2.0",
+            "주요 차이": "YAML 파일로 자체 GPU에서 미세 조정"
+          },
+          {
+            "도구": "[LitGPT](/ko/power-local-llm/litgpt-review)",
+            "플랫폼": "macOS / Windows / Linux",
+            "라이선스": "Apache-2.0",
+            "주요 차이": "읽기 쉬운 모델 코드와 학습·서빙용 명령줄 하나"
+          }
+        ],
+        "note": "도구마다 범위가 다르며 Colossal-AI와 비교 테스트한 것은 없습니다."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "Colossal-AI는 계속 유지보수됩니까?",
+            "a": "[0.6.0 릴리스 노트](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)는 전담 유지보수를 재개했다고 밝히며, 릴리스 날짜는 2026년 12월 16일입니다."
+          },
+          {
+            "q": "Docker 이미지를 빌드할 때 GPU가 필요합니까?",
+            "a": "아닙니다. [README](https://github.com/hpcaitech/ColossalAI#installation)에 따르면 CUDA 확장은 빌드 중 교차 컴파일됩니다."
+          },
+          {
+            "q": "지원하는 Python 버전은?",
+            "a": "README는 Python 3.10, 3.11, 3.12를 명시합니다."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "총평",
+        "content": "여러 병렬화 전략이 필요하고 고정 버전을 격리할 수 있는 Linux 팀이라면 Colossal-AI를 검토할 만합니다. 단순 미세 조정이라면 설정 파일 기반 도구가 손이 덜 갑니다."
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[Colossal-AI 웹사이트](https://colossalai.org/)",
+          "[저장소와 README](https://github.com/hpcaitech/ColossalAI)",
+          "[설치 요구 사항](https://github.com/hpcaitech/ColossalAI#installation)",
+          "[릴리스 0.6.0](https://github.com/hpcaitech/ColossalAI/releases/tag/v0.6.0)",
+          "[Transformers 호환성 안내](https://github.com/hpcaitech/ColossalAI/blob/main/docs/HF5-COMPATIBILITY.md)"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 글",
+        "items": [
+          "[DeepSpeed](/ko/power-local-llm/deepspeed-review) — 분산 학습 라이브러리",
+          "[Axolotl](/ko/power-local-llm/axolotl-review) — 설정 파일로 미세 조정"
+        ]
+      }
+    }
+  },
+}
