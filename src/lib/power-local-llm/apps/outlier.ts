@@ -7,6 +7,7 @@
 // 2026-12-18: maker (Matthew Kerr) confirmed the review is accurate and sent two updates. Windows: outlier.host homepage + /download/ + GitHub release v1.11.1022 (2026-12-14):
 // Windows 10 22H2 or 11, 64-bit x86 with AVX2; homepage and maker: only Nano and Lite there, even with Pro. (The release notes say Pro adds Quick and Core when the PC passes a hardware check; not stated on the site, so the page follows the homepage/maker.)
 // Pro sale per the maker (email 2026-12-22): 50% off ($19.50) through 2026-12-24 (US Eastern); 2026-12-25 to 2027-01-31 33% off with code NEWYEAR ($26.13); regular $39 once. Homepage still showed $19.50 on 2026-12-22. The homepage still says the licence covers up to 3 Macs.
+// 2026-12-25 maker correction by email (replaces the sale line above): 27% off with code NEWYEAR27 ($28.47) until 2027-01-31, then $39.
 // Not checked: app binary, network traffic, speed. No hands-on testing by PromptQuorum.
 
 import type { ToolRecord } from './types'
@@ -45,15 +46,16 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'outlier-review',
   pqReview: {
-    date: '2026-12-18',
-    version: '1.11.1020',
+    date: '2026-12-25',
+    version: '1.11.1036',
     versionSourceUrl: 'https://github.com/Outlier-host/outlier-app-releases/releases',
   },
   hqCountry: 'US',
   hqCountrySource: 'https://outlier.host/privacy.html',
   compare: { desktopApp: true, builtInEngine: true, openaiApi: true },
   verdict: 'Best for Apple-silicon Mac users who want local chat and a coding agent in one native app; limited by closed source, only the two free models on Windows, and larger models, long context and the local API being paid.',
-  founderReviewedDate: '2026-12-18', // maker confirmed the published review is accurate ("It's accurate") and sent two updates; owner instruction
+  founderReviewDates: ['2026-12-18', '2026-12-25'], // second round: New Year price correction (27%, NEWYEAR27)
+  founderReviewedDate: '2026-12-25', // 12-18: maker confirmed the published review is accurate ("It's accurate") and sent two updates; owner instruction
   founder: {
     who: {
       en: "Matthew Kerr, maker of Outlier",
@@ -90,7 +92,7 @@ export const app: ToolRecord = {
       ko: ["Outlier의 아이디어는 채팅, 내 파일, 웹 리서치가 모두 내 컴퓨터 안에 머물고, 매달이 아니라 한 번만 결제하는 하나의 Mac 앱입니다. 파일 에이전트는 무엇이든 바꾸기 전에 먼저 묻고, Research는 출처를 밝히며, Pro의 로컬 API를 쓰면 Claude Code 같은 도구가 Mac에서 같은 모델을 사용할 수 있습니다."],
     },
   },
-  lastVerifiedDate: '2026-12-18',
-  lastUpstreamUpdate: '2026-12-14', // GitHub release v1.11.1022 (Windows first release); latest Mac release stays 1.11.1020 (2026-11-22)
+  lastVerifiedDate: '2026-12-25',
+  lastUpstreamUpdate: '2026-12-25', // GitHub release v1.11.1036 (Mac); Windows 1.11.1028 of 2026-12-22
   lastUpstreamUpdateSource: 'https://github.com/Outlier-host/outlier-app-releases/releases',
 }

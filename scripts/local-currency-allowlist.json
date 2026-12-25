@@ -292,6 +292,10 @@
     "src/lib/power-local-llm/articles/brainsoup-review.ts": {
       "reason": "All dollar amounts are the BrainSoup subscription starting price billed by the maker in US dollars (from 5 per month per its product page and cost article); no hardware or shop prices, and the maker names no local-currency price.",
       "date": "2026-12-24"
+    },
+    "src/lib/power-local-llm/articles/outlier-review.ts": {
+      "reason": "All dollar amounts are the Outlier Pro licence price ($39, $28.47 with the maker's code), billed by Kerr & Company LLC in US dollars on outlier.host; no hardware or retail prices.",
+      "date": "2026-12-25"
     }
   }
 }
