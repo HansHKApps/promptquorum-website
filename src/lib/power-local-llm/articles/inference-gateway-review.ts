@@ -445,7 +445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Overview & Reference',
-    title: 'Inference Gateway im Test: erst die Anmeldung prüfen',
+    title: 'Inference Gateway Review: erst die Anmeldung prüfen',
     seoTitle: 'Inference Gateway: erst die Anmeldung einrichten',
     intro: '[Inference Gateway](https://docs.inference-gateway.com) ist ein quelloffener Proxy, der Cloud-Modell-APIs und lokale Server wie Ollama und llama.cpp hinter eine OpenAI-kompatible Adresse stellt. Sie betreiben ihn selbst; bei Chats laufen die Modelle dort, wohin Sie ihn zeigen lassen. Grundlage sind Repository, Konfigurationsreferenz und Dokumentation, gelesen am 25. Dezember 2026; PromptQuorum hat das Gateway weder installiert noch getestet.',
     metaDescription: 'Inference Gateway: Laut Konfiguration ist die Anmeldung aus und der Container lauscht auf allen Adressen. Was Sie vor API-Schlüsseln einstellen.',

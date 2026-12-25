@@ -413,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "Rembrandt im Test: Kostenloser Fotoeditor mit lokaler KI",
+    "title": "Rembrandt Review: Kostenloser Fotoeditor mit lokaler KI",
     "seoTitle": "Rembrandt Fotoeditor: unsignierte Installer, junge Engine",
     "intro": "Rembrandt ist ein kostenloser Fotoeditor mit Bibliothek unter GPL-3.0 für macOS, Windows und Linux, dessen KI-Werkzeuge laut Entwickler auf dem eigenen Rechner laufen. Neueste Version: 0.3.37 vom 21. Dezember 2026, zugleich das Datum der letzten Codeänderung. Dieser Test gibt die offizielle Website und das Repository wieder; PromptQuorum hat Rembrandt nicht installiert oder getestet.",
     "metaDescription": "Rembrandt ist ein kostenloser GPL-Fotoeditor, dessen Installer noch nicht code-signiert sind. Prüfen Sie auch die junge Engine und offene Rechtsseiten.",

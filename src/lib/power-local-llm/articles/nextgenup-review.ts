@@ -417,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Image & Video Generation",
-    "title": "NextGenUp im Test: Kostenloser Upscaler mit lokaler KI",
+    "title": "NextGenUp Review: Kostenloser Upscaler mit lokaler KI",
     "seoTitle": "NextGenUp Gesichter: Das Modell müssen Sie selbst ergänzen",
     "intro": "NextGenUp ist ein kostenloser Upscaler und Medienwerkzeugkasten unter MIT-Lizenz von matily.org für Windows, macOS, Linux und Android, der laut Entwickler Dateien auf dem eigenen Gerät verarbeitet. Neueste Version: 1.3.0 vom 31. Oktober 2026. Dieser Test gibt Website, Repository und Store-Eintrag wieder; PromptQuorum hat NextGenUp nicht installiert oder getestet.",
     "metaDescription": "NextGenUp ist ein kostenloser MIT-Upscaler für Desktop und Android, doch dem Desktop-Installer fehlt das Modell zur Gesichtsrestaurierung. Prüfen.",

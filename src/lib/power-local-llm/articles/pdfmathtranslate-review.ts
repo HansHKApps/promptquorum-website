@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Productivity & Knowledge Tools',
-    title: 'PDFMathTranslate im Test-Check: Demo endet bei 20 Seiten',
+    title: 'PDFMathTranslate Review: Demo endet bei 20 Seiten',
     seoTitle: 'pdf2zh: PDF lokal übersetzen statt nur 20 Seiten Demo',
     intro: 'PDFMathTranslate, installiert als `pdf2zh`, übersetzt wissenschaftliche PDFs und erhält Formeln, Diagramme und Layout. Die öffentliche Demo auf [pdf2zh.com](https://pdf2zh.com) ist knapp bemessen: Am 25. Dezember 2026 nahm sie Dateien unter 5 MB an, übersetzte nur die erste Seite oder die ersten 20 Seiten und bot nur Google. PromptQuorum hat das Programm weder installiert noch getestet.',
     metaDescription: 'PDFMathTranslate übersetzt PDFs mit erhaltenem Layout. Die Demo ist begrenzt; lokal geht auch Ollama, Standarddienst ist aber Google. Was zu beachten ist.',

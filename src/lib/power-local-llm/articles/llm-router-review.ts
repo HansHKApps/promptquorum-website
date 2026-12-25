@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'LLM Router im Test: Authentifizierung ist ab Werk aus',
+    title: 'LLM Router Review: Authentifizierung ist ab Werk aus',
     seoTitle: 'LLM Router Test: Authentifizierung ist ab Werk aus',
     intro: 'LLM Router ist ein quelloffenes Gateway von radlab-dev-group, das lokale Modellserver und Cloud-APIs hinter einem Endpunkt bündelt. Die neueste Version ist [v1.1.13 vom 13. Dezember 2026](https://github.com/radlab-dev-group/llm-router/releases); Code-Änderungen wurden am 21. Dezember 2026 übernommen. Grundlage sind Repository und Website, geprüft am 25. Dezember 2026; PromptQuorum hat nichts installiert oder getestet.',
     metaDescription: 'LLM Router legt Ollama, vLLM und Cloud-APIs hinter einen Endpunkt, doch die Authentifizierung ist erst nach dem Einschalten aktiv. Setup, Grenzen.',

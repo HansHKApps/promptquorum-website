@@ -410,7 +410,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "dateModified": "2026-12-25",
     "next_refresh_due": "2027-06-25",
     "theme": "Voice, Speech & Multimodal",
-    "title": "Remiqora im Test: Kostenloses Musikstudio mit lokaler KI",
+    "title": "Remiqora Review: Kostenloses Musikstudio mit lokaler KI",
     "seoTitle": "Remiqora: Songs verkaufen? Das hängt an der Engine",
     "intro": "Remiqora ist ein kostenloses Musikstudio unter MIT-Lizenz für Windows, macOS und Linux, das offene Songmodelle auf dem eigenen Rechner ausführt, mit Stem-Trennung und Mehrspur-Editor. Neueste Version: 0.9.0, eine Vorabversion vom 15. Dezember 2026. Dieser Test gibt Website, Repository und Modelllizenz wieder; PromptQuorum hat Remiqora nicht installiert oder getestet.",
     "metaDescription": "Remiqora ist ein kostenloses MIT-Musikstudio auf dem eigenen Rechner. Ob Sie einen Song verkaufen dürfen, hängt jedoch von der gewählten Engine ab.",

@@ -1051,6 +1051,29 @@ import { article as a_ruoyi_ai_review } from './articles/ruoyi-ai-review'
 import { article as a_semantica_review } from './articles/semantica-review'
 import { article as a_sqlbot_review } from './articles/sqlbot-review'
 import { article as a_webllm_review } from './articles/webllm-review'
+import { article as a_bifrost_review } from './articles/bifrost-review'
+import { article as a_code_graph_rag_review } from './articles/code-graph-rag-review'
+import { article as a_codeburn_review } from './articles/codeburn-review'
+import { article as a_cog_review } from './articles/cog-review'
+import { article as a_digup_review } from './articles/digup-review'
+import { article as a_engram_review } from './articles/engram-review'
+import { article as a_falkordb_review } from './articles/falkordb-review'
+import { article as a_geniex_review } from './articles/geniex-review'
+import { article as a_genkit_review } from './articles/genkit-review'
+import { article as a_hex_review } from './articles/hex-review'
+import { article as a_linger_review } from './articles/linger-review'
+import { article as a_litert_lm_review } from './articles/litert-lm-review'
+import { article as a_litgpt_review } from './articles/litgpt-review'
+import { article as a_ludwig_review } from './articles/ludwig-review'
+import { article as a_manifest_llm_gateway_review } from './articles/manifest-llm-gateway-review'
+import { article as a_nullclaw_review } from './articles/nullclaw-review'
+import { article as a_opencompass_review } from './articles/opencompass-review'
+import { article as a_openmed_review } from './articles/openmed-review'
+import { article as a_openvino_review } from './articles/openvino-review'
+import { article as a_orkas_review } from './articles/orkas-review'
+import { article as a_vespa_review } from './articles/vespa-review'
+import { article as a_vllm_semantic_router_review } from './articles/vllm-semantic-router-review'
+import { article as a_yogurt_review } from './articles/yogurt-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2139,6 +2162,29 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'semantica-review': a_semantica_review,
   'sqlbot-review': a_sqlbot_review,
   'webllm-review': a_webllm_review,
+  'bifrost-review': a_bifrost_review,
+  'code-graph-rag-review': a_code_graph_rag_review,
+  'codeburn-review': a_codeburn_review,
+  'cog-review': a_cog_review,
+  'digup-review': a_digup_review,
+  'engram-review': a_engram_review,
+  'falkordb-review': a_falkordb_review,
+  'geniex-review': a_geniex_review,
+  'genkit-review': a_genkit_review,
+  'hex-review': a_hex_review,
+  'linger-review': a_linger_review,
+  'litert-lm-review': a_litert_lm_review,
+  'litgpt-review': a_litgpt_review,
+  'ludwig-review': a_ludwig_review,
+  'manifest-llm-gateway-review': a_manifest_llm_gateway_review,
+  'nullclaw-review': a_nullclaw_review,
+  'opencompass-review': a_opencompass_review,
+  'openmed-review': a_openmed_review,
+  'openvino-review': a_openvino_review,
+  'orkas-review': a_orkas_review,
+  'vespa-review': a_vespa_review,
+  'vllm-semantic-router-review': a_vllm_semantic_router_review,
+  'yogurt-review': a_yogurt_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

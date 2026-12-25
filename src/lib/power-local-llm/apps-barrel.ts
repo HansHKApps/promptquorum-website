@@ -936,6 +936,29 @@ import { app as app_ruoyi_ai } from './apps/ruoyi-ai'
 import { app as app_semantica } from './apps/semantica'
 import { app as app_sqlbot } from './apps/sqlbot'
 import { app as app_webllm } from './apps/webllm'
+import { app as app_bifrost } from './apps/bifrost'
+import { app as app_code_graph_rag } from './apps/code-graph-rag'
+import { app as app_codeburn } from './apps/codeburn'
+import { app as app_cog } from './apps/cog'
+import { app as app_digup } from './apps/digup'
+import { app as app_engram } from './apps/engram'
+import { app as app_falkordb } from './apps/falkordb'
+import { app as app_geniex } from './apps/geniex'
+import { app as app_genkit } from './apps/genkit'
+import { app as app_hex } from './apps/hex'
+import { app as app_linger } from './apps/linger'
+import { app as app_litert_lm } from './apps/litert-lm'
+import { app as app_litgpt } from './apps/litgpt'
+import { app as app_ludwig } from './apps/ludwig'
+import { app as app_manifest_llm_gateway } from './apps/manifest-llm-gateway'
+import { app as app_nullclaw } from './apps/nullclaw'
+import { app as app_opencompass } from './apps/opencompass'
+import { app as app_openmed } from './apps/openmed'
+import { app as app_openvino } from './apps/openvino'
+import { app as app_orkas } from './apps/orkas'
+import { app as app_vespa } from './apps/vespa'
+import { app as app_vllm_semantic_router } from './apps/vllm-semantic-router'
+import { app as app_yogurt } from './apps/yogurt'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1860,6 +1883,29 @@ export const localAiApps: ToolRecord[] = [
   app_semantica,
   app_sqlbot,
   app_webllm,
+  app_bifrost,
+  app_code_graph_rag,
+  app_codeburn,
+  app_cog,
+  app_digup,
+  app_engram,
+  app_falkordb,
+  app_geniex,
+  app_genkit,
+  app_hex,
+  app_linger,
+  app_litert_lm,
+  app_litgpt,
+  app_ludwig,
+  app_manifest_llm_gateway,
+  app_nullclaw,
+  app_opencompass,
+  app_openmed,
+  app_openvino,
+  app_orkas,
+  app_vespa,
+  app_vllm_semantic_router,
+  app_yogurt,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

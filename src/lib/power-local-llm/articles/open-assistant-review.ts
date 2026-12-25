@@ -393,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-25',
     next_refresh_due: '2027-06-25',
     theme: 'Local AI Agents & Tool Use',
-    title: 'Open Assistant im Test: Settings-API ohne Anmeldung',
+    title: 'Open Assistant Review: Settings-API ohne Anmeldung',
     seoTitle: 'Open Assistant Test: Settings-API ohne Anmeldung',
     intro: 'Open Assistant ist ein selbst gehosteter Assistent, der ein Sprachmodell mit E-Mail, Kalender, Dateien, Notizen und Messaging verbindet. Er läuft in einem Docker-Container; die neueste Version ist [v1.8.2 vom 24. Dezember 2026](https://github.com/open-assistant-org/open-assistant/releases). Grundlage sind Repository, Dokumentation und Website, geprüft am 25. Dezember 2026; PromptQuorum hat nichts installiert oder getestet.',
     metaDescription: 'Open Assistant bündelt Ihren Agenten in einem Docker-Container, doch Settings- und Browser-API haben keine Anmeldung. Lokale Modelle, Lizenz, Setup.',
