@@ -1020,6 +1020,37 @@ import { article as a_darktable_review } from './articles/darktable-review'
 import { article as a_rapidraw_review } from './articles/rapidraw-review'
 import { article as a_vidbee_review } from './articles/vidbee-review'
 import { article as a_kiss_translator_review } from './articles/kiss-translator-review'
+import { article as a_agentmemory_review } from './articles/agentmemory-review'
+import { article as a_agno_review } from './articles/agno-review'
+import { article as a_archon_review } from './articles/archon-review'
+import { article as a_autoclip_review } from './articles/autoclip-review'
+import { article as a_axolotl_review } from './articles/axolotl-review'
+import { article as a_bisheng_review } from './articles/bisheng-review'
+import { article as a_cactus_review } from './articles/cactus-review'
+import { article as a_codecompanion_nvim_review } from './articles/codecompanion-nvim-review'
+import { article as a_codex_cli_review } from './articles/codex-cli-review'
+import { article as a_crawl4ai_review } from './articles/crawl4ai-review'
+import { article as a_cua_review } from './articles/cua-review'
+import { article as a_db_gpt_review } from './articles/db-gpt-review'
+import { article as a_funasr_review } from './articles/funasr-review'
+import { article as a_garak_review } from './articles/garak-review'
+import { article as a_hermes_desktop_review } from './articles/hermes-desktop-review'
+import { article as a_jcode_review } from './articles/jcode-review'
+import { article as a_kdenlive_review } from './articles/kdenlive-review'
+import { article as a_llama_swap_review } from './articles/llama-swap-review'
+import { article as a_magnitude_review } from './articles/magnitude-review'
+import { article as a_masscode_review } from './articles/masscode-review'
+import { article as a_mastra_review } from './articles/mastra-review'
+import { article as a_mem0_review } from './articles/mem0-review'
+import { article as a_memos_review } from './articles/memos-review'
+import { article as a_memu_review } from './articles/memu-review'
+import { article as a_opengym_review } from './articles/opengym-review'
+import { article as a_openviking_review } from './articles/openviking-review'
+import { article as a_phoenix_review } from './articles/phoenix-review'
+import { article as a_ruoyi_ai_review } from './articles/ruoyi-ai-review'
+import { article as a_semantica_review } from './articles/semantica-review'
+import { article as a_sqlbot_review } from './articles/sqlbot-review'
+import { article as a_webllm_review } from './articles/webllm-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2077,6 +2108,37 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rapidraw-review': a_rapidraw_review,
   'vidbee-review': a_vidbee_review,
   'kiss-translator-review': a_kiss_translator_review,
+  'agentmemory-review': a_agentmemory_review,
+  'agno-review': a_agno_review,
+  'archon-review': a_archon_review,
+  'autoclip-review': a_autoclip_review,
+  'axolotl-review': a_axolotl_review,
+  'bisheng-review': a_bisheng_review,
+  'cactus-review': a_cactus_review,
+  'codecompanion-nvim-review': a_codecompanion_nvim_review,
+  'codex-cli-review': a_codex_cli_review,
+  'crawl4ai-review': a_crawl4ai_review,
+  'cua-review': a_cua_review,
+  'db-gpt-review': a_db_gpt_review,
+  'funasr-review': a_funasr_review,
+  'garak-review': a_garak_review,
+  'hermes-desktop-review': a_hermes_desktop_review,
+  'jcode-review': a_jcode_review,
+  'kdenlive-review': a_kdenlive_review,
+  'llama-swap-review': a_llama_swap_review,
+  'magnitude-review': a_magnitude_review,
+  'masscode-review': a_masscode_review,
+  'mastra-review': a_mastra_review,
+  'mem0-review': a_mem0_review,
+  'memos-review': a_memos_review,
+  'memu-review': a_memu_review,
+  'opengym-review': a_opengym_review,
+  'openviking-review': a_openviking_review,
+  'phoenix-review': a_phoenix_review,
+  'ruoyi-ai-review': a_ruoyi_ai_review,
+  'semantica-review': a_semantica_review,
+  'sqlbot-review': a_sqlbot_review,
+  'webllm-review': a_webllm_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

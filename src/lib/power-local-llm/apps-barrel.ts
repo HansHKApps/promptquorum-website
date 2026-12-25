@@ -905,6 +905,37 @@ import { app as app_darktable } from './apps/darktable'
 import { app as app_rapidraw } from './apps/rapidraw'
 import { app as app_vidbee } from './apps/vidbee'
 import { app as app_kiss_translator } from './apps/kiss-translator'
+import { app as app_agentmemory } from './apps/agentmemory'
+import { app as app_agno } from './apps/agno'
+import { app as app_archon } from './apps/archon'
+import { app as app_autoclip } from './apps/autoclip'
+import { app as app_axolotl } from './apps/axolotl'
+import { app as app_bisheng } from './apps/bisheng'
+import { app as app_cactus } from './apps/cactus'
+import { app as app_codecompanion_nvim } from './apps/codecompanion-nvim'
+import { app as app_codex_cli } from './apps/codex-cli'
+import { app as app_crawl4ai } from './apps/crawl4ai'
+import { app as app_cua } from './apps/cua'
+import { app as app_db_gpt } from './apps/db-gpt'
+import { app as app_funasr } from './apps/funasr'
+import { app as app_garak } from './apps/garak'
+import { app as app_hermes_desktop } from './apps/hermes-desktop'
+import { app as app_jcode } from './apps/jcode'
+import { app as app_kdenlive } from './apps/kdenlive'
+import { app as app_llama_swap } from './apps/llama-swap'
+import { app as app_magnitude } from './apps/magnitude'
+import { app as app_masscode } from './apps/masscode'
+import { app as app_mastra } from './apps/mastra'
+import { app as app_mem0 } from './apps/mem0'
+import { app as app_memos } from './apps/memos'
+import { app as app_memu } from './apps/memu'
+import { app as app_opengym } from './apps/opengym'
+import { app as app_openviking } from './apps/openviking'
+import { app as app_phoenix } from './apps/phoenix'
+import { app as app_ruoyi_ai } from './apps/ruoyi-ai'
+import { app as app_semantica } from './apps/semantica'
+import { app as app_sqlbot } from './apps/sqlbot'
+import { app as app_webllm } from './apps/webllm'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1798,6 +1829,37 @@ export const localAiApps: ToolRecord[] = [
   app_rapidraw,
   app_vidbee,
   app_kiss_translator,
+  app_agentmemory,
+  app_agno,
+  app_archon,
+  app_autoclip,
+  app_axolotl,
+  app_bisheng,
+  app_cactus,
+  app_codecompanion_nvim,
+  app_codex_cli,
+  app_crawl4ai,
+  app_cua,
+  app_db_gpt,
+  app_funasr,
+  app_garak,
+  app_hermes_desktop,
+  app_jcode,
+  app_kdenlive,
+  app_llama_swap,
+  app_magnitude,
+  app_masscode,
+  app_mastra,
+  app_mem0,
+  app_memos,
+  app_memu,
+  app_opengym,
+  app_openviking,
+  app_phoenix,
+  app_ruoyi_ai,
+  app_semantica,
+  app_sqlbot,
+  app_webllm,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

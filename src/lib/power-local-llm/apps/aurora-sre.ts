@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   engine: 'external',
   license: 'Apache-2.0',
   price: 'free',
-  hardware: { ramGb: 8, variesByModel: true },
+  hardware: { ramGb: 8, vramGb: null, cpuOnly: null, variesByModel: true },
   stars: 497,
   addedDate: '2026-12-25',
   status: 'listed',

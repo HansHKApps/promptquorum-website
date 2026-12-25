@@ -4443,5 +4443,160 @@
     "cluster": "power-local-llm",
     "urlSlug": "kiss-translator-review",
     "url": "/power-local-llm/kiss-translator-review"
+  },
+  "agentmemory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agentmemory-review",
+    "url": "/power-local-llm/agentmemory-review"
+  },
+  "agno": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agno-review",
+    "url": "/power-local-llm/agno-review"
+  },
+  "archon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "archon-review",
+    "url": "/power-local-llm/archon-review"
+  },
+  "autoclip": {
+    "cluster": "power-local-llm",
+    "urlSlug": "autoclip-review",
+    "url": "/power-local-llm/autoclip-review"
+  },
+  "axolotl": {
+    "cluster": "power-local-llm",
+    "urlSlug": "axolotl-review",
+    "url": "/power-local-llm/axolotl-review"
+  },
+  "bisheng": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bisheng-review",
+    "url": "/power-local-llm/bisheng-review"
+  },
+  "cactus": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cactus-review",
+    "url": "/power-local-llm/cactus-review"
+  },
+  "codecompanion-nvim": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codecompanion-nvim-review",
+    "url": "/power-local-llm/codecompanion-nvim-review"
+  },
+  "codex-cli": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codex-cli-review",
+    "url": "/power-local-llm/codex-cli-review"
+  },
+  "crawl4ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "crawl4ai-review",
+    "url": "/power-local-llm/crawl4ai-review"
+  },
+  "cua": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cua-review",
+    "url": "/power-local-llm/cua-review"
+  },
+  "db-gpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "db-gpt-review",
+    "url": "/power-local-llm/db-gpt-review"
+  },
+  "funasr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "funasr-review",
+    "url": "/power-local-llm/funasr-review"
+  },
+  "garak": {
+    "cluster": "power-local-llm",
+    "urlSlug": "garak-review",
+    "url": "/power-local-llm/garak-review"
+  },
+  "hermes-desktop": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hermes-desktop-review",
+    "url": "/power-local-llm/hermes-desktop-review"
+  },
+  "jcode": {
+    "cluster": "power-local-llm",
+    "urlSlug": "jcode-review",
+    "url": "/power-local-llm/jcode-review"
+  },
+  "kdenlive": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kdenlive-review",
+    "url": "/power-local-llm/kdenlive-review"
+  },
+  "llama-swap": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llama-swap-review",
+    "url": "/power-local-llm/llama-swap-review"
+  },
+  "magnitude": {
+    "cluster": "power-local-llm",
+    "urlSlug": "magnitude-review",
+    "url": "/power-local-llm/magnitude-review"
+  },
+  "masscode": {
+    "cluster": "power-local-llm",
+    "urlSlug": "masscode-review",
+    "url": "/power-local-llm/masscode-review"
+  },
+  "mastra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mastra-review",
+    "url": "/power-local-llm/mastra-review"
+  },
+  "mem0": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mem0-review",
+    "url": "/power-local-llm/mem0-review"
+  },
+  "memos": {
+    "cluster": "power-local-llm",
+    "urlSlug": "memos-review",
+    "url": "/power-local-llm/memos-review"
+  },
+  "memu": {
+    "cluster": "power-local-llm",
+    "urlSlug": "memu-review",
+    "url": "/power-local-llm/memu-review"
+  },
+  "opengym": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opengym-review",
+    "url": "/power-local-llm/opengym-review"
+  },
+  "openviking": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openviking-review",
+    "url": "/power-local-llm/openviking-review"
+  },
+  "phoenix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "phoenix-review",
+    "url": "/power-local-llm/phoenix-review"
+  },
+  "ruoyi-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ruoyi-ai-review",
+    "url": "/power-local-llm/ruoyi-ai-review"
+  },
+  "semantica": {
+    "cluster": "power-local-llm",
+    "urlSlug": "semantica-review",
+    "url": "/power-local-llm/semantica-review"
+  },
+  "sqlbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sqlbot-review",
+    "url": "/power-local-llm/sqlbot-review"
+  },
+  "webllm": {
+    "cluster": "power-local-llm",
+    "urlSlug": "webllm-review",
+    "url": "/power-local-llm/webllm-review"
   }
 }
