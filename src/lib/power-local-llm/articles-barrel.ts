@@ -793,6 +793,8 @@ import { article as a_kibitz_review } from './articles/kibitz-review'
 import { article as a_rssbox_review } from './articles/rssbox-review'
 import { article as a_avibe_review } from './articles/avibe-review'
 import { article as a_dagu_review } from './articles/dagu-review'
+import { article as a_compunity_review } from './articles/compunity-review'
+import { article as a_dictaflow_review } from './articles/dictaflow-review'
 import { article as a_martinloop_review } from './articles/martinloop-review'
 import { article as a_vigil_soc_review } from './articles/vigil-soc-review'
 import { article as a_ilastik_review } from './articles/ilastik-review'
@@ -1661,6 +1663,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rssbox-review': a_rssbox_review,
   'avibe-review': a_avibe_review,
   'dagu-review': a_dagu_review,
+  'compunity-review': a_compunity_review,
+  'dictaflow-review': a_dictaflow_review,
   'martinloop-review': a_martinloop_review,
   'vigil-soc-review': a_vigil_soc_review,
   'ilastik-review': a_ilastik_review,

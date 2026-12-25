@@ -678,6 +678,8 @@ import { app as app_kibitz } from './apps/kibitz'
 import { app as app_rssbox } from './apps/rssbox'
 import { app as app_avibe } from './apps/avibe'
 import { app as app_dagu } from './apps/dagu'
+import { app as app_compunity } from './apps/compunity'
+import { app as app_dictaflow } from './apps/dictaflow'
 import { app as app_martinloop } from './apps/martinloop'
 import { app as app_vigil_soc } from './apps/vigil-soc'
 import { app as app_ilastik } from './apps/ilastik'
@@ -1382,6 +1384,8 @@ export const localAiApps: ToolRecord[] = [
   app_rssbox,
   app_avibe,
   app_dagu,
+  app_compunity,
+  app_dictaflow,
   app_martinloop,
   app_vigil_soc,
   app_ilastik,

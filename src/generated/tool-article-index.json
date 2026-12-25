@@ -1268,7 +1268,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 55,
+    "totalCount": 56,
     "capped": true
   },
   "Msty": {
@@ -16355,14 +16355,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "eidon-ai-review",
-        "title": "Eidon AI Review: Chat Shell Commands Run Unsandboxed",
-        "url": "/power-local-llm/eidon-ai-review",
+        "slug": "dictaflow-review",
+        "title": "DictaFlow Review: Offline Dictation on Desktop Needs Pro",
+        "url": "/power-local-llm/dictaflow-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 410,
+    "totalCount": 411,
     "capped": true
   },
   "Qdrant": {
@@ -19840,9 +19840,17 @@
         "url": "/power-local-llm/voiceink-review",
         "dateModified": "2026-12-21",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictaflow-review",
+        "title": "DictaFlow Review: Offline Dictation on Desktop Needs Pro",
+        "url": "/power-local-llm/dictaflow-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Superwhisper": {
@@ -19865,6 +19873,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictaflow-review",
+        "title": "DictaFlow Review: Offline Dictation on Desktop Needs Pro",
+        "url": "/power-local-llm/dictaflow-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whisperstream-review",
         "title": "Whisperstream: What the Free Installer Asks You For",
         "url": "/power-local-llm/whisperstream-review",
@@ -19872,7 +19888,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "TypingMind": {
@@ -22151,6 +22167,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictaflow-review",
+        "title": "DictaFlow Review: Offline Dictation on Desktop Needs Pro",
+        "url": "/power-local-llm/dictaflow-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "weesper-transcribe-review",
         "title": "Weesper Transcribe Review: Offline File Transcription for Mac",
         "url": "/power-local-llm/weesper-transcribe-review",
@@ -22158,7 +22182,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Whispy": {
@@ -23259,6 +23283,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "compunity-review",
+        "title": "Compunity Review: The Windows Installer Is Not Signed Yet",
+        "url": "/power-local-llm/compunity-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "starcat-review",
         "title": "Starcat Review: App Store or Direct Download? Check First",
         "url": "/power-local-llm/starcat-review",
@@ -23266,7 +23298,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Indie Ingenuity Compass": {
@@ -25685,6 +25717,42 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Compunity": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "compunity-review",
+        "title": "Compunity Review: The Windows Installer Is Not Signed Yet",
+        "url": "/power-local-llm/compunity-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "DictaFlow": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictaflow-review",
+        "title": "DictaFlow Review: Offline Dictation on Desktop Needs Pro",
+        "url": "/power-local-llm/dictaflow-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "MartinLoop": {

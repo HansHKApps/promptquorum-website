@@ -598,6 +598,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'rssbox': 'rssbox',
   'avibe': 'avibe',
   'dagu': 'dagu',
+  'compunity': 'compunity',
+  'dictaflow': 'dictaflow',
   'martinloop': 'martinloop',
   'vigil-soc': 'vigil-soc',
   'ilastik': 'ilastik',
