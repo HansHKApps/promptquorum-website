@@ -296,6 +296,14 @@
     "src/lib/power-local-llm/articles/outlier-review.ts": {
       "reason": "All dollar amounts are the Outlier Pro licence price ($39, $28.47 with the maker's code), billed by Kerr & Company LLC in US dollars on outlier.host; no hardware or retail prices.",
       "date": "2026-12-25"
+    },
+    "src/lib/power-local-llm/articles/flowise-ai-visual-workflow-builder-review.ts": {
+      "reason": "All dollar amounts are the Flowise Cloud subscription plans, billed by FlowiseAI in US dollars and quoted as formerly listed; no hardware or retail prices appear.",
+      "date": "2026-12-25"
+    },
+    "src/lib/power-local-llm/articles/llamaindex-rag-framework-review.ts": {
+      "reason": "All dollar amounts are LlamaIndex cloud plan and credit prices billed by the vendor in US dollars; no hardware or retail prices appear in the article.",
+      "date": "2026-12-25"
     }
   }
 }
