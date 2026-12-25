@@ -1201,6 +1201,34 @@ import { article as a_taos_review } from './articles/taos-review'
 import { article as a_thclaws_review } from './articles/thclaws-review'
 import { article as a_uteke_review } from './articles/uteke-review'
 import { article as a_wenlan_review } from './articles/wenlan-review'
+import { article as a_librefang_review } from './articles/librefang-review'
+import { article as a_zeraix_review } from './articles/zeraix-review'
+import { article as a_orbit_review } from './articles/orbit-review'
+import { article as a_opensubs_review } from './articles/opensubs-review'
+import { article as a_arara_voice_review } from './articles/arara-voice-review'
+import { article as a_voltip_review } from './articles/voltip-review'
+import { article as a_llamactl_review } from './articles/llamactl-review'
+import { article as a_better_vault_review } from './articles/better-vault-review'
+import { article as a_nod_review } from './articles/nod-review'
+import { article as a_flide_review } from './articles/flide-review'
+import { article as a_dreamshift_review } from './articles/dreamshift-review'
+import { article as a_flyx_review } from './articles/flyx-review'
+import { article as a_superpicky_review } from './articles/superpicky-review'
+import { article as a_iv_studio_review } from './articles/iv-studio-review'
+import { article as a_songe_review } from './articles/songe-review'
+import { article as a_lettuceai_review } from './articles/lettuceai-review'
+import { article as a_synthadoc_review } from './articles/synthadoc-review'
+import { article as a_hermes_router_review } from './articles/hermes-router-review'
+import { article as a_algernon_review } from './articles/algernon-review'
+import { article as a_pmetal_review } from './articles/pmetal-review'
+import { article as a_suparagent_review } from './articles/suparagent-review'
+import { article as a_openhack_review } from './articles/openhack-review'
+import { article as a_keystone_review } from './articles/keystone-review'
+import { article as a_kwant_review } from './articles/kwant-review'
+import { article as a_kindi_review } from './articles/kindi-review'
+import { article as a_loors_review } from './articles/loors-review'
+import { article as a_plinth_review } from './articles/plinth-review'
+import { article as a_verdict_review } from './articles/verdict-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2439,6 +2467,34 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'thclaws-review': a_thclaws_review,
   'uteke-review': a_uteke_review,
   'wenlan-review': a_wenlan_review,
+  'librefang-review': a_librefang_review,
+  'zeraix-review': a_zeraix_review,
+  'orbit-review': a_orbit_review,
+  'opensubs-review': a_opensubs_review,
+  'arara-voice-review': a_arara_voice_review,
+  'voltip-review': a_voltip_review,
+  'llamactl-review': a_llamactl_review,
+  'better-vault-review': a_better_vault_review,
+  'nod-review': a_nod_review,
+  'flide-review': a_flide_review,
+  'dreamshift-review': a_dreamshift_review,
+  'flyx-review': a_flyx_review,
+  'superpicky-review': a_superpicky_review,
+  'iv-studio-review': a_iv_studio_review,
+  'songe-review': a_songe_review,
+  'lettuceai-review': a_lettuceai_review,
+  'synthadoc-review': a_synthadoc_review,
+  'hermes-router-review': a_hermes_router_review,
+  'algernon-review': a_algernon_review,
+  'pmetal-review': a_pmetal_review,
+  'suparagent-review': a_suparagent_review,
+  'openhack-review': a_openhack_review,
+  'keystone-review': a_keystone_review,
+  'kwant-review': a_kwant_review,
+  'kindi-review': a_kindi_review,
+  'loors-review': a_loors_review,
+  'plinth-review': a_plinth_review,
+  'verdict-review': a_verdict_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
