@@ -1308,6 +1308,18 @@ import { article as a_mlx_studio_review } from './articles/mlx-studio-review'
 import { article as a_backglance_review } from './articles/backglance-review'
 import { article as a_grux_ai_review } from './articles/grux-ai-review'
 import { article as a_inferpal_review } from './articles/inferpal-review'
+import { article as a_cogitae_review } from './articles/cogitae-review'
+import { article as a_inferencer_review } from './articles/inferencer-review'
+import { article as a_ownai_review } from './articles/ownai-review'
+import { article as a_quobi_review } from './articles/quobi-review'
+import { article as a_verzeta_studio_review } from './articles/verzeta-studio-review'
+import { article as a_biscotti_review } from './articles/biscotti-review'
+import { article as a_typewhisper_review } from './articles/typewhisper-review'
+import { article as a_hyperwhisper_review } from './articles/hyperwhisper-review'
+import { article as a_tuxtalk_review } from './articles/tuxtalk-review'
+import { article as a_voconly_review } from './articles/voconly-review'
+import { article as a_vocaphone_review } from './articles/vocaphone-review'
+import { article as a_fregata_review } from './articles/fregata-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2653,6 +2665,18 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'backglance-review': a_backglance_review,
   'grux-ai-review': a_grux_ai_review,
   'inferpal-review': a_inferpal_review,
+  'cogitae-review': a_cogitae_review,
+  'inferencer-review': a_inferencer_review,
+  'ownai-review': a_ownai_review,
+  'quobi-review': a_quobi_review,
+  'verzeta-studio-review': a_verzeta_studio_review,
+  'biscotti-review': a_biscotti_review,
+  'typewhisper-review': a_typewhisper_review,
+  'hyperwhisper-review': a_hyperwhisper_review,
+  'tuxtalk-review': a_tuxtalk_review,
+  'voconly-review': a_voconly_review,
+  'vocaphone-review': a_vocaphone_review,
+  'fregata-review': a_fregata_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

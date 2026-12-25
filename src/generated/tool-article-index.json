@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 818,
+    "totalCount": 824,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "cogitae-review",
+        "title": "Cogitae Review: MLX Local Models Need Apple Silicon",
+        "url": "/power-local-llm/cogitae-review",
+        "dateModified": "2026-12-25",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/loors-review",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ocak-review",
-        "title": "Ocak Has No Mac or ARM Build: Check Your GPU First",
-        "url": "/power-local-llm/ocak-review",
-        "dateModified": "2026-12-25",
-        "tier": "about"
       }
     ],
-    "totalCount": 327,
+    "totalCount": 332,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 220,
+    "totalCount": 221,
     "capped": true
   },
   "LocalAI": {
@@ -964,7 +964,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 372,
+    "totalCount": 377,
     "capped": true
   },
   "Atomic Chat": {
@@ -1112,7 +1112,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 71,
+    "totalCount": 73,
     "capped": true
   },
   "GPT4All": {
@@ -1284,7 +1284,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 65,
+    "totalCount": 66,
     "capped": true
   },
   "Msty": {
@@ -1355,22 +1355,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "joanium-review",
-        "title": "Joanium Is Free Only for Noncommercial Use, and Offline Needs Ollama or LM Studio",
-        "url": "/power-local-llm/joanium-review",
+        "slug": "cogitae-review",
+        "title": "Cogitae Review: MLX Local Models Need Apple Silicon",
+        "url": "/power-local-llm/cogitae-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pinvou-agent-review",
-        "title": "Pinvou Agent Review: Its Download Page Cites H3C Terms",
-        "url": "/power-local-llm/pinvou-agent-review",
+        "slug": "joanium-review",
+        "title": "Joanium Is Free Only for Noncommercial Use, and Offline Needs Ollama or LM Studio",
+        "url": "/power-local-llm/joanium-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 26,
+    "totalCount": 28,
     "capped": true
   },
   "Cherry Studio": {
@@ -1813,6 +1813,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cogitae-review",
+        "title": "Cogitae Review: MLX Local Models Need Apple Silicon",
+        "url": "/power-local-llm/cogitae-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "sidekick-review",
         "title": "Sidekick Review: A Free, Native macOS Local AI Chat App",
         "url": "/power-local-llm/sidekick-review",
@@ -1860,7 +1868,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "RecurseChat": {
@@ -2079,6 +2087,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "cogitae-review",
+        "title": "Cogitae Review: MLX Local Models Need Apple Silicon",
+        "url": "/power-local-llm/cogitae-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "inferencer-review",
+        "title": "Inferencer Review: Token Inspection Is a Paid Feature",
+        "url": "/power-local-llm/inferencer-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "outlier-review",
         "title": "Outlier Review: Local AI Chat and Coding App for Mac",
         "url": "/power-local-llm/outlier-review",
@@ -2086,7 +2110,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 6,
     "capped": false
   },
   "BoBe": {
@@ -5614,7 +5638,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 51,
+    "totalCount": 52,
     "capped": true
   },
   "OpenHuman": {
@@ -5870,7 +5894,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 61,
+    "totalCount": 62,
     "capped": true
   },
   "faster-whisper": {
@@ -6042,7 +6066,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 468,
+    "totalCount": 475,
     "capped": true
   },
   "Piper TTS": {
@@ -9222,7 +9246,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Zed": {
@@ -10655,6 +10679,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "biscotti-review",
+        "title": "Biscotti Review: A Free Mac Recorder With a Noncompete License",
+        "url": "/power-local-llm/biscotti-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "captionshaper-review",
         "title": "Captionshaper Review: Unsigned Apps, Apple Silicon Only",
         "url": "/power-local-llm/captionshaper-review",
@@ -10702,7 +10734,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "AquaVoice": {
@@ -11134,7 +11166,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 49,
+    "totalCount": 50,
     "capped": true
   },
   "multica": {
@@ -12168,7 +12200,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 115,
+    "totalCount": 121,
     "capped": true
   },
   "FluidVoice": {
@@ -12965,6 +12997,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fregata-review",
+        "title": "Fregata Review: Mac NVR That Checks Its License Every 6 Hours",
+        "url": "/power-local-llm/fregata-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "nurby-review",
         "title": "Nurby Review: Self-Hosted AI Camera Recorder Whose Site Terms and AGPL Licence Disagree",
         "url": "/power-local-llm/nurby-review",
@@ -12980,7 +13020,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Screenpipe": {
@@ -13383,6 +13423,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ownai-review",
+        "title": "ownAI Review: Which Setup Keeps Your Prompts Off Its Servers",
+        "url": "/power-local-llm/ownai-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "enconvo-review",
         "title": "Enconvo Review: Desktop AI Assistant with Ollama, LM Studio and MLX Models",
         "url": "/power-local-llm/enconvo-review",
@@ -13414,7 +13462,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "Nanobrowser": {
@@ -17217,6 +17265,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "biscotti-review",
+        "title": "Biscotti Review: A Free Mac Recorder With a Noncompete License",
+        "url": "/power-local-llm/biscotti-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cicada-review",
         "title": "Cicada Review: On-Device Speech Only on Apple Hardware",
         "url": "/power-local-llm/cicada-review",
@@ -17254,17 +17310,9 @@
         "url": "/power-local-llm/openoats-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stenoai-review",
-        "title": "StenoAI Review: Usage Analytics Are On by Default",
-        "url": "/power-local-llm/stenoai-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "TranscriptionSuite": {
@@ -17651,22 +17699,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlx-studio-review",
-        "title": "MLX Studio Review: vMLX Server Defaults to All Interfaces",
-        "url": "/power-local-llm/mlx-studio-review",
+        "slug": "inferencer-review",
+        "title": "Inferencer Review: Token Inspection Is a Paid Feature",
+        "url": "/power-local-llm/inferencer-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "pmetal-review",
-        "title": "PMetal Review: Apple Silicon Only and Still Pre-1.0",
-        "url": "/power-local-llm/pmetal-review",
+        "slug": "mlx-studio-review",
+        "title": "MLX Studio Review: vMLX Server Defaults to All Interfaces",
+        "url": "/power-local-llm/mlx-studio-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 19,
+    "totalCount": 20,
     "capped": true
   },
   "openai-edge-tts": {
@@ -17850,7 +17898,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 532,
+    "totalCount": 535,
     "capped": true
   },
   "Qdrant": {
@@ -21785,6 +21833,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "hyperwhisper-review",
+        "title": "HyperWhisper Review: Free Local Mode, Cloud Credits Cost Extra",
+        "url": "/power-local-llm/hyperwhisper-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "jestype-review",
         "title": "JesType Review: Terms Say 12 Months of Free Updates",
         "url": "/power-local-llm/jestype-review",
@@ -21801,31 +21857,23 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "typewhisper-review",
+        "title": "TypeWhisper Review: What the Free Core Leaves to Premium",
+        "url": "/power-local-llm/typewhisper-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voibe-review",
         "title": "Voibe Review: On-Device Dictation Needs Apple Silicon",
         "url": "/power-local-llm/voibe-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "whisperian-review",
-        "title": "Whisperian Review: Local Models vs Built-In Cloud",
-        "url": "/power-local-llm/whisperian-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "whisperstream-review",
-        "title": "Whisperstream: What the Free Installer Asks You For",
-        "url": "/power-local-llm/whisperstream-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 12,
+    "capped": true
   },
   "TypingMind": {
     "articles": [
@@ -22143,6 +22191,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vocaphone-review",
+        "title": "VocaPhone Review: Android Voice Keyboard, iPhone Still Beta",
+        "url": "/power-local-llm/vocaphone-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whisperian-review",
         "title": "Whisperian Review: Local Models vs Built-In Cloud",
         "url": "/power-local-llm/whisperian-review",
@@ -22158,7 +22214,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "SpeakoFlow": {
@@ -22219,6 +22275,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vocaphone-review",
+        "title": "VocaPhone Review: Android Voice Keyboard, iPhone Still Beta",
+        "url": "/power-local-llm/vocaphone-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whisperian-review",
         "title": "Whisperian Review: Local Models vs Built-In Cloud",
         "url": "/power-local-llm/whisperian-review",
@@ -22226,7 +22290,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "MacParakeet": {
@@ -22339,9 +22403,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "quobi-review",
+        "title": "Quobi Review: Linux Needs glibc 2.44 and the Windows Build Is Older",
+        "url": "/power-local-llm/quobi-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speechpulse-review",
         "title": "SpeechPulse Review: No Refunds, So Test the Trial First",
         "url": "/power-local-llm/speechpulse-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voconly-review",
+        "title": "Voconly Review: Local Dictation, Optional Cloud Polish",
+        "url": "/power-local-llm/voconly-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
@@ -22370,7 +22450,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 10,
     "capped": false
   },
   "Smart Second Brain": {
@@ -22571,6 +22651,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "typewhisper-review",
+        "title": "TypeWhisper Review: What the Free Core Leaves to Premium",
+        "url": "/power-local-llm/typewhisper-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whispering-review",
         "title": "Whispering Review: Its Download Lags the Source Code",
         "url": "/power-local-llm/whispering-review",
@@ -22632,17 +22720,9 @@
         "url": "/power-local-llm/best-local-tts-mac",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-tts-for-ollama",
-        "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
-        "url": "/power-local-llm/best-tts-for-ollama",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "NoteGen": {
@@ -24101,6 +24181,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fregata-review",
+        "title": "Fregata Review: Mac NVR That Checks Its License Every 6 Hours",
+        "url": "/power-local-llm/fregata-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-camera-smart-home-compared",
         "title": "Local AI Camera and Smart Home Tools Compared (2026)",
         "url": "/power-local-llm/local-ai-camera-smart-home-compared",
@@ -24154,18 +24242,10 @@
         "url": "/power-local-llm/nurby-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "zoneminder-review",
-        "title": "ZoneMinder Review: Object Detection Is a Separate Add-On",
-        "url": "/power-local-llm/zoneminder-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "GPT Researcher": {
     "articles": [
@@ -30343,6 +30423,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fregata-review",
+        "title": "Fregata Review: Mac NVR That Checks Its License Every 6 Hours",
+        "url": "/power-local-llm/fregata-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "viseron-review",
         "title": "Viseron Review: Login Is Off Until You Turn It On",
         "url": "/power-local-llm/viseron-review",
@@ -30350,7 +30438,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Dictivo": {
@@ -32141,14 +32229,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tuxtalk-review",
+        "title": "TuxTalk Review: First Run Asks for Your Admin Password",
+        "url": "/power-local-llm/tuxtalk-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vocamac-review",
         "title": "VocaMac Saves Audio Before Transcribing: Check First",
         "url": "/power-local-llm/vocamac-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "vocaphone-review",
+        "title": "VocaPhone Review: Android Voice Keyboard, iPhone Still Beta",
+        "url": "/power-local-llm/vocaphone-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "Muesli": {
@@ -32519,6 +32623,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "fregata-review",
+        "title": "Fregata Review: Mac NVR That Checks Its License Every 6 Hours",
+        "url": "/power-local-llm/fregata-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "nurby-review",
         "title": "Nurby Review: Self-Hosted AI Camera Recorder Whose Site Terms and AGPL Licence Disagree",
         "url": "/power-local-llm/nurby-review",
@@ -32534,7 +32646,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "OpenScreen": {
@@ -33949,6 +34061,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vocaphone-review",
+        "title": "VocaPhone Review: Android Voice Keyboard, iPhone Still Beta",
+        "url": "/power-local-llm/vocaphone-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -33956,7 +34076,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "XERJ": {
@@ -34216,7 +34336,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 182,
+    "totalCount": 184,
     "capped": true
   },
   "DeerFlow": {
@@ -37184,7 +37304,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 279,
+    "totalCount": 280,
     "capped": true
   },
   "AutoRAG": {
@@ -37596,9 +37716,49 @@
         "url": "/power-local-llm/freestyle-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "hyperwhisper-review",
+        "title": "HyperWhisper Review: Free Local Mode, Cloud Credits Cost Extra",
+        "url": "/power-local-llm/hyperwhisper-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "quobi-review",
+        "title": "Quobi Review: Linux Needs glibc 2.44 and the Windows Build Is Older",
+        "url": "/power-local-llm/quobi-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tuxtalk-review",
+        "title": "TuxTalk Review: First Run Asks for Your Admin Password",
+        "url": "/power-local-llm/tuxtalk-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "typewhisper-review",
+        "title": "TypeWhisper Review: What the Free Core Leaves to Premium",
+        "url": "/power-local-llm/typewhisper-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voconly-review",
+        "title": "Voconly Review: Local Dictation, Optional Cloud Polish",
+        "url": "/power-local-llm/voconly-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 7,
     "capped": false
   },
   "OpenLess": {
@@ -38585,6 +38745,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "biscotti-review",
+        "title": "Biscotti Review: A Free Mac Recorder With a Noncompete License",
+        "url": "/power-local-llm/biscotti-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "shiyin-review",
         "title": "Shiyin: Maker Reports 36% Word Errors in an English Test",
         "url": "/power-local-llm/shiyin-review",
@@ -38608,7 +38776,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "StenoAI": {
@@ -40240,7 +40408,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 1022,
+    "totalCount": 1034,
     "capped": true
   },
   "Waifu2x-Extension-GUI": {
@@ -41733,6 +41901,182 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Cogitae": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "cogitae-review",
+        "title": "Cogitae Review: MLX Local Models Need Apple Silicon",
+        "url": "/power-local-llm/cogitae-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Inferencer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "inferencer-review",
+        "title": "Inferencer Review: Token Inspection Is a Paid Feature",
+        "url": "/power-local-llm/inferencer-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "ownAI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ownai-review",
+        "title": "ownAI Review: Which Setup Keeps Your Prompts Off Its Servers",
+        "url": "/power-local-llm/ownai-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Quobi": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "quobi-review",
+        "title": "Quobi Review: Linux Needs glibc 2.44 and the Windows Build Is Older",
+        "url": "/power-local-llm/quobi-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Verzeta Studio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "verzeta-studio-review",
+        "title": "Verzeta Studio Review: Local AI Edition Lacks Tool Calling",
+        "url": "/power-local-llm/verzeta-studio-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Biscotti": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "biscotti-review",
+        "title": "Biscotti Review: A Free Mac Recorder With a Noncompete License",
+        "url": "/power-local-llm/biscotti-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "TypeWhisper": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "typewhisper-review",
+        "title": "TypeWhisper Review: What the Free Core Leaves to Premium",
+        "url": "/power-local-llm/typewhisper-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "HyperWhisper": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "hyperwhisper-review",
+        "title": "HyperWhisper Review: Free Local Mode, Cloud Credits Cost Extra",
+        "url": "/power-local-llm/hyperwhisper-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "TuxTalk": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tuxtalk-review",
+        "title": "TuxTalk Review: First Run Asks for Your Admin Password",
+        "url": "/power-local-llm/tuxtalk-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Voconly": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voconly-review",
+        "title": "Voconly Review: Local Dictation, Optional Cloud Polish",
+        "url": "/power-local-llm/voconly-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "VocaPhone": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vocaphone-review",
+        "title": "VocaPhone Review: Android Voice Keyboard, iPhone Still Beta",
+        "url": "/power-local-llm/vocaphone-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Fregata": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fregata-review",
+        "title": "Fregata Review: Mac NVR That Checks Its License Every 6 Hours",
+        "url": "/power-local-llm/fregata-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

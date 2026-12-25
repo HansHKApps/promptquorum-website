@@ -1113,6 +1113,18 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'backglance': 'backglance',
   'grux-ai': 'grux-ai',
   'inferpal': 'inferpal',
+  'cogitae': 'cogitae',
+  'inferencer': 'inferencer',
+  'ownai': 'ownai',
+  'quobi': 'quobi',
+  'verzeta-studio': 'verzeta-studio',
+  'biscotti': 'biscotti',
+  'typewhisper': 'typewhisper',
+  'hyperwhisper': 'hyperwhisper',
+  'tuxtalk': 'tuxtalk',
+  'voconly': 'voconly',
+  'vocaphone': 'vocaphone',
+  'fregata': 'fregata',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
