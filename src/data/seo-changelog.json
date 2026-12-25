@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -141726,6 +141726,259 @@
       "clicks": 29,
       "ctr": 0.001352044384353583,
       "period": "28d 2026-11-27..2026-12-24 (last days provisional)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9f028b4d-7d7f-450a-8f1f-d900b76e1df7",
+    "slug": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+    "date": "2026-12-24T10:59:11.019Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "NVIDIA DGX Spark price: $4,699 list (2026-02-25), $6,950 reported for 128 GB (2026-10-03), $4,999 for 64 GB. Specs: GB10, 273 GB/s, 1.2 kg. Who it suits.",
+        "new": "NVIDIA DGX Spark price: 128 GB Founders Edition $4,699 list, $6,950 reported in 2026; 64 GB from $4,999. Specs (GB10, 273 GB/s, 1.2 kg) and who it suits."
+      }
+    ],
+    "reason": "Meta description now leads with price (128 GB list vs reported, 64 GB) for price queries; existing price table moved directly under the Key Takeaways box; meta synced to schema.description.",
+    "queries": [
+      "dgx spark price",
+      "nvidia dgx spark price",
+      "nvidia spark price",
+      "dgx spark 128gb price"
+    ],
+    "baseline": {
+      "position": 8.52,
+      "impressions": 34753,
+      "clicks": 96,
+      "ctr": 0.0027623514516732367,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f1348131-d836-485a-9901-0db985793142",
+    "slug": "/local-llms/llm-quantization-explained",
+    "date": "2026-12-24T10:59:11.451Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_0, Q5_K_M and Q8_0 compare by VRAM needs.",
+        "new": "Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_K_XL, Q4_0, Q5_K_M and Q8_0 compare by VRAM."
+      }
+    ],
+    "reason": "Meta description names Q4_K_XL next to Q4_K_S and Q8_0 to match q4_k_m vs q4_k_xl queries.",
+    "queries": [
+      "q4_k_m",
+      "q4_k_m vs q4_k_xl",
+      "q8_0",
+      "q4_k_s",
+      "q8_0 vs q4_k_m"
+    ],
+    "baseline": {
+      "position": 7.59,
+      "impressions": 25417,
+      "clicks": 58,
+      "ctr": 0.0022819372860683794,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e74200db-aad9-43cf-9bea-8ba7318baa1d",
+    "slug": "/local-llms/best-local-llms-for-coding",
+    "date": "2026-12-24T10:59:11.709Z",
+    "fields": [
+      {
+        "field": "section vramQuickTable",
+        "old": "(none)",
+        "new": "added: 8 GB Qwen3 8B, 16 GB Devstral Small 2, 24 GB Qwen3.8 27B"
+      }
+    ],
+    "reason": "Added VRAM quick-pick table (8/16/24 GB to model) directly after the Key Takeaways box.",
+    "queries": [
+      "best local llm for coding",
+      "best local coding llm",
+      "best coding model for local llm",
+      "best local model for coding"
+    ],
+    "baseline": {
+      "position": 7.96,
+      "impressions": 21626,
+      "clicks": 103,
+      "ctr": 0.004762785535928974,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4582898b-a8af-411c-a73d-2ecdc6893261",
+    "slug": "/local-llms/local-llm-security-privacy-checklist",
+    "date": "2026-12-24T10:59:11.920Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Is LM Studio safe? What LM Studio, Ollama, Jan and GPT4All send, the llama.cpp CVE-2026-43632 flaw, the Ollama CVE-2026-7482 fix and a 12-step checklist.",
+        "new": "LM Studio is safe for prompt privacy: per its policy, chats stay on your device. Limits: untrusted models, open API ports. 12-step checklist and CVE fixes."
+      },
+      {
+        "field": "leadAnswerBlock",
+        "old": "**Per their documentation, LM Studio, Ollama, Jan and GPT4All keep local-model prompts off external servers, but that does not make your setup secure by itself. Telemetry, untrusted model files, unpatched versions and exposed APIs can still leak data. This checklist covers the main hardening steps.*",
+        "new": "**LM Studio is safe for prompt privacy: according to its privacy policy, chats and documents stay on your device unless you use LM Studio Cloud Services, and the app has no telemetry or user-specific tracking. The remaining risks are model files from untrusted publishers, a local API opened with \"Se"
+      }
+    ],
+    "reason": "Meta and lead now open with a direct, attributed answer to \"Is LM Studio safe?\" with the same verdict and limits as the FAQ.",
+    "queries": [
+      "is lm studio safe",
+      "is lmstudio safe",
+      "lm studio safe",
+      "lm studio privacy",
+      "are local llms safe"
+    ],
+    "baseline": {
+      "position": 6.68,
+      "impressions": 15348,
+      "clicks": 111,
+      "ctr": 0.007232212666145426,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3af74f29-e2b3-483a-b052-36a1b9c92de1",
+    "slug": "/local-llms/best-beginner-local-llm-models",
+    "date": "2026-12-24T10:59:12.136Z",
+    "fields": [
+      {
+        "field": "section smallModelsTable",
+        "old": "(none)",
+        "new": "added: Llama 3.2 1B, Gemma 4 E2B, Qwen3.5 2B, Llama 3.2 3B"
+      }
+    ],
+    "reason": "Added short \"Best 1B to 3B models\" table near the top from models already on the page.",
+    "queries": [
+      "best 1b llm",
+      "best 1b models",
+      "best 3b llm model",
+      "best 3b parameter model"
+    ],
+    "baseline": {
+      "position": 8.42,
+      "impressions": 11484,
+      "clicks": 29,
+      "ctr": 0.0025252525252525255,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "430a3342-844d-4bd8-9376-3cc559306027",
+    "slug": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+    "date": "2026-12-24T10:59:12.354Z",
+    "fields": [
+      {
+        "field": "section priceGlance",
+        "old": "(none)",
+        "new": "added: 128 GB $3,999.99 / 192 GB $7,299.99 with seller and date"
+      }
+    ],
+    "reason": "Added two-row price table (128 GB, 192 GB) with existing prices, seller and source date under the Key Takeaways box.",
+    "queries": [
+      "amd ryzen ai halo price",
+      "amd ai halo price",
+      "ryzen ai halo price",
+      "amd halo price"
+    ],
+    "baseline": {
+      "position": 6.85,
+      "impressions": 8604,
+      "clicks": 88,
+      "ctr": 0.010227801022780102,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "86fbabbf-ae15-43d9-ae35-b205d10c03a9",
+    "slug": "/local-llms/best-laptops-local-llm",
+    "date": "2026-12-24T10:59:12.717Z",
+    "fields": [
+      {
+        "field": "section quickPicks",
+        "old": "(none)",
+        "new": "added: 5-row quick pick table"
+      }
+    ],
+    "reason": "Added H2 \"Best Laptops for Running Local AI Models: Quick Picks\" with a short pick table.",
+    "queries": [
+      "best laptop for local ai models",
+      "best laptop for running local ai models",
+      "best laptops for running local ai models",
+      "best laptops for local ai"
+    ],
+    "baseline": {
+      "position": 7.6,
+      "impressions": 8474,
+      "clicks": 52,
+      "ctr": 0.006136417276374794,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "36e10ee9-912b-4ec8-a3b6-86dce1e6d70f",
+    "slug": "/smart-home/best-zigbee-thread-dongles-2027",
+    "date": "2026-12-24T10:59:13.731Z",
+    "fields": [
+      {
+        "field": "section threadDongle",
+        "old": "(none)",
+        "new": "added: Which Thread USB Dongle?"
+      }
+    ],
+    "reason": "Re-checked ZBT-2 ($49/EUR 45, home-assistant.io) and ConBee III (BerryBase EUR 36.90) prices on 2026-12-24; added \"Which Thread USB dongle?\" answer after Key Takeaways. SONOFF/SMLIGHT prices could not be re-checked (bot protection / no price on page).",
+    "queries": [
+      "thread usb dongle",
+      "best thread dongle for home assistant",
+      "best matter dongle for home assistant",
+      "matter thread usb dongle"
+    ],
+    "baseline": {
+      "position": 6.91,
+      "impressions": 8926,
+      "clicks": 115,
+      "ctr": 0.012883710508626484,
+      "period": "28d to 2026-12-24"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bdbb292d-72bc-4506-a98f-90f22ab397a5",
+    "slug": "/power-local-llm/lemonade-review",
+    "date": "2026-12-24T10:59:13.909Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Lemonade Review: AMD NPU/GPU Local AI Server",
+        "new": "AMD Lemonade Review: Local AI Server for NPU/GPU"
+      },
+      {
+        "field": "leadAnswerBlock",
+        "old": "**Lemonade is a free, open-source local AI server ([github.com/lemonade-sdk/lemonade](https://github.com/lemonade-sdk/lemonade), Apache License 2.0) that serves chat, vision, image-generation, and speech models through an OpenAI-compatible API at `http://localhost:13305/v1`.** AMD sponsors the proje",
+        "new": "**AMD Lemonade is a free, open-source local AI server ([github.com/lemonade-sdk/lemonade](https://github.com/lemonade-sdk/lemonade), Apache License 2.0) that serves chat, vision, image-generation, and speech models through an OpenAI-compatible API at `http://localhost:13305/v1`.** AMD sponsors the p"
+      }
+    ],
+    "reason": "seoTitle \"AMD Lemonade Review: Local AI Server for NPU/GPU\"; \"AMD Lemonade\" in first paragraph.",
+    "queries": [
+      "amd lemonade",
+      "lemonade vs ollama"
+    ],
+    "baseline": {
+      "position": 8.1,
+      "impressions": 6899,
+      "clicks": 25,
+      "ctr": 0.003623713581678504,
+      "period": "28d to 2026-12-24"
     },
     "deployedAt": null
   }
