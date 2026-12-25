@@ -239,7 +239,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Humla glossary: two-party consent](https://humla.team/glossary/two-party-consent) and [GDPR meeting recording](https://humla.team/glossary/gdpr-meeting-recording) — general information from the maker, read on 23 December 2026.',
           '[Parakeet vs Whisper on a Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — the maker\'s blog post of 17 December 2026, read on 23 December 2026.',
           '[Whisper repository: language list](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — OpenAI\'s tokenizer file naming the languages Whisper supports, read on 23 December 2026.',
-          '[Humla on Localhosted](https://localhosted.com/humla) — third-party listing with categories and local-model integrations.',
         ],
       },
       relatedReading: {
@@ -509,7 +508,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Humla-Glossar: Zwei-Parteien-Einwilligung](https://humla.team/glossary/two-party-consent) und [DSGVO bei Meeting-Aufnahmen](https://humla.team/glossary/gdpr-meeting-recording) — allgemeine Informationen des Entwicklers, gelesen am 23. Dezember 2026.',
           '[Parakeet vs. Whisper auf dem Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — Blogbeitrag des Entwicklers vom 17. Dezember 2026, gelesen am 23. Dezember 2026.',
           '[Whisper-Repository: Sprachliste](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — OpenAIs Tokenizer-Datei mit den von Whisper unterstützten Sprachen, gelesen am 23. Dezember 2026.',
-          '[Humla bei Localhosted](https://localhosted.com/humla) — Drittanbieter-Eintrag mit Kategorien und Integrationen lokaler Modelle.',
         ],
       },
       relatedReading: {
@@ -749,7 +747,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Glosario de Humla: consentimiento de dos partes](https://humla.team/glossary/two-party-consent) y [RGPD en la grabación de reuniones](https://humla.team/glossary/gdpr-meeting-recording) — información general del desarrollador, leída el 23 de diciembre de 2026.',
           '[Parakeet frente a Whisper en el Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — entrada del blog del desarrollador del 17 de diciembre de 2026, leída el 23 de diciembre de 2026.',
           '[Repositorio de Whisper: lista de idiomas](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — el archivo del tokenizador de OpenAI con los idiomas que admite Whisper, leído el 23 de diciembre de 2026.',
-          '[Humla en Localhosted](https://localhosted.com/humla) — ficha de terceros con categorías e integraciones de modelos locales.',
         ],
       },
       relatedReading: {
@@ -989,7 +986,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Glossaire de Humla : consentement des deux parties](https://humla.team/glossary/two-party-consent) et [RGPD pour l’enregistrement de réunions](https://humla.team/glossary/gdpr-meeting-recording) — informations générales du développeur, lues le 23 décembre 2026.',
           '[Parakeet contre Whisper sur Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — article de blog du développeur du 17 décembre 2026, lu le 23 décembre 2026.',
           '[Dépôt Whisper : liste des langues](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — le fichier tokenizer d’OpenAI qui nomme les langues prises en charge par Whisper, lu le 23 décembre 2026.',
-          '[Humla sur Localhosted](https://localhosted.com/humla) — fiche tierce avec catégories et intégrations de modèles locaux.',
         ],
       },
       relatedReading: {
@@ -1229,7 +1225,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Humlaの用語集：二者同意](https://humla.team/glossary/two-party-consent)と[会議録音とGDPR](https://humla.team/glossary/gdpr-meeting-recording) — 開発者による一般的な情報（2026年12月23日に読み取り）。',
           '[MacでのParakeetとWhisper](https://humla.team/blog/parakeet-vs-whisper-mac) — 開発者による2026年12月17日のブログ記事（2026年12月23日に読み取り）。',
           '[Whisperリポジトリ：言語一覧](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — Whisperが対応する言語を示すOpenAIのトークナイザーファイル（2026年12月23日に読み取り）。',
-          '[LocalhostedのHumla](https://localhosted.com/humla) — カテゴリとローカルモデル連携を載せたサードパーティの掲載ページ。',
         ],
       },
       relatedReading: {
@@ -1469,7 +1464,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Glossário do Humla: consentimento das duas partes](https://humla.team/glossary/two-party-consent) e [GDPR na gravação de reuniões](https://humla.team/glossary/gdpr-meeting-recording) — informações gerais do desenvolvedor, lidas em 23 de dezembro de 2026.',
           '[Parakeet versus Whisper no Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — publicação do blog do desenvolvedor de 17 de dezembro de 2026, lida em 23 de dezembro de 2026.',
           '[Repositório do Whisper: lista de idiomas](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — o arquivo do tokenizador da OpenAI com os idiomas aceitos pelo Whisper, lido em 23 de dezembro de 2026.',
-          '[Humla no Localhosted](https://localhosted.com/humla) — página de terceiros com categorias e integrações de modelos locais.',
         ],
       },
       relatedReading: {
@@ -1709,7 +1703,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مسرد Humla: موافقة الطرفين](https://humla.team/glossary/two-party-consent) و[GDPR وتسجيل الاجتماعات](https://humla.team/glossary/gdpr-meeting-recording) — معلومات عامة من المطوّر، قُرئت في 23 ديسمبر 2026.',
           '[Parakeet مقابل Whisper على Mac](https://humla.team/blog/parakeet-vs-whisper-mac) — مقالة المطوّر في مدونته بتاريخ 17 ديسمبر 2026، قُرئت في 23 ديسمبر 2026.',
           '[مستودع Whisper: قائمة اللغات](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — ملف المجزِّئ من OpenAI الذي يسمّي اللغات التي يدعمها Whisper، قُرئ في 23 ديسمبر 2026.',
-          '[Humla على Localhosted](https://localhosted.com/humla) — صفحة طرف ثالث تضم التصنيفات وتكاملات النماذج المحلية.',
         ],
       },
       relatedReading: {
@@ -1949,7 +1942,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Humla 术语页：双方同意](https://humla.team/glossary/two-party-consent)和[会议录音与 GDPR](https://humla.team/glossary/gdpr-meeting-recording) — 开发者提供的一般信息，2026 年 12 月 23 日读取。',
           '[Mac 上的 Parakeet 与 Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) — 开发者 2026 年 12 月 17 日的博客文章，2026 年 12 月 23 日读取。',
           '[Whisper 仓库：语言列表](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — OpenAI 的分词器文件，列出 Whisper 支持的语言，2026 年 12 月 23 日读取。',
-          '[Localhosted 上的 Humla](https://localhosted.com/humla) — 第三方收录页面，含分类和本地模型集成信息。',
         ],
       },
       relatedReading: {
@@ -2189,7 +2181,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Humla 용어집: 양측 동의](https://humla.team/glossary/two-party-consent)와 [회의 녹음과 GDPR](https://humla.team/glossary/gdpr-meeting-recording) — 개발자가 제공하는 일반 정보, 2026년 12월 23일 읽음.',
           '[Mac에서 Parakeet과 Whisper](https://humla.team/blog/parakeet-vs-whisper-mac) — 개발자의 2026년 12월 17일 블로그 글, 2026년 12월 23일 읽음.',
           '[Whisper 저장소: 언어 목록](https://github.com/openai/whisper/blob/main/whisper/tokenizer.py) — Whisper가 지원하는 언어를 적은 OpenAI의 토크나이저 파일, 2026년 12월 23일 읽음.',
-          '[Localhosted의 Humla](https://localhosted.com/humla) — 카테고리와 로컬 모델 연동 정보를 담은 제3자 목록.',
         ],
       },
       relatedReading: {

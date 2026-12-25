@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090 used (24 GB): $1,500-1,725 sold (median $1,650, 225 eBay US sold listings, 13-23 November 2026, per InsiderLLM, read on 23 December 2026), runs ~32B-class models at Q4**',
             '**RTX 4090 used (24 GB): $2,575-3,010 sold through October 2026 (InsiderLLM tracker, page last modified 27 November 2026); BuySellRAM\'s lowest used asking price on 10-11 December 2026 was $2,789.99. Runs ~32B-class models at Q4**',
             '**RTX 5090 new (32 GB): sources differ widely. InsiderLLM (page last modified 27 November 2026) lists about $4,500-4,700 at most retailers; BuySellRAM asking prices on 10-11 December 2026 were $5,900 (used) to $7,099.99 (retail new). NVIDIA launch MSRP $1,999. Runs ~32B-class models at Q5-Q6**',
-            '**70B models:** at Q4 they need about 43 GB for weights (the Ollama llama3.3:70b download is 43 GB), so a single 24 GB or 32 GB card cannot hold one. Two 24 GB cards or a 48 GB-class setup can.',
+            '**70B models:** at Q4 they need about 43 GB for weights (the Ollama llama3.3:70b download is 43 GB), so a single 24 GB or 32 GB card cannot hold one. Two 24 GB cards or a 48 GB-class setup can. A 128 GB unified-memory desktop is a different route to 70B; see [DGX Spark price, specs and who it suits](/local-llms/nvidia-dgx-spark-local-ai-workstation).',
             '**Annual operating cost:** about $10-20/year electricity at 5-10 hours a week and $0.19/kWh. EIA reported a US residential average of 18.64 cents/kWh for October 2026 (preliminary, released 22 December 2026). Use your own local rate.',
           ],
           callouts: [
@@ -465,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090 usada (24 GB): $1,500-1,725 en ventas realizadas (mediana $1,650, 225 anuncios vendidos en eBay EE. UU., 13-23 de noviembre de 2026, según InsiderLLM, leído el 23 de diciembre de 2026), ejecuta modelos de clase ~32B en Q4**',
             '**RTX 4090 usada (24 GB): $2,575-3,010 en ventas realizadas a octubre de 2026 (seguimiento de InsiderLLM, actualizado el 27 de noviembre de 2026); el precio de oferta usado más bajo de BuySellRAM el 10-11 de diciembre de 2026 fue $2,789.99. Ejecuta modelos de clase ~32B en Q4**',
             '**RTX 5090 nueva (32 GB): las fuentes difieren mucho. InsiderLLM (actualizado el 27 de noviembre de 2026) indica unos $4,500-4,700 en la mayoría de tiendas; los precios de oferta de BuySellRAM del 10-11 de diciembre de 2026 iban de $5,900 (usada) a $7,099.99 (tienda, nueva). PVPR de lanzamiento de NVIDIA $1,999. Ejecuta modelos de clase ~32B en Q5-Q6**',
-            '**Modelos de 70B:** en Q4 necesitan unos 43 GB solo para los pesos (la descarga de llama3.3:70b en Ollama pesa 43 GB), así que una sola tarjeta de 24 GB o 32 GB no cabe. Dos tarjetas de 24 GB o un equipo de clase 48 GB sí.',
+            '**Modelos de 70B:** en Q4 necesitan unos 43 GB solo para los pesos (la descarga de llama3.3:70b en Ollama pesa 43 GB), así que una sola tarjeta de 24 GB o 32 GB no cabe. Dos tarjetas de 24 GB o un equipo de clase 48 GB sí. Un equipo con 128 GB de memoria unificada es otra vía para los 70B; consulta [DGX Spark: precio, especificaciones y para quién es](/es/local-llms/nvidia-dgx-spark-local-ai-workstation).',
             '**Coste anual de funcionamiento:** unos $10-20/año de electricidad con 5-10 horas a la semana y $0.19/kWh. La EIA indicó una media residencial de EE. UU. de 18.64 centavos/kWh para octubre de 2026 (preliminar, publicada el 22 de diciembre de 2026). Usa tu tarifa local.',
           ],
           callouts: [
@@ -835,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090 مستعملة (24 GB): $1,500-1,725 عمليات بيع فعلية (الوسيط $1,650، و225 عملية بيع على eBay الولايات المتحدة بين 13 و23 نوفمبر 2026، وفق InsiderLLM الذي قُرئ في 23 ديسمبر 2026)، تشغّل نماذج من فئة ~32B بصيغة Q4**',
             '**RTX 4090 مستعملة (24 GB): $2,575-3,010 عمليات بيع فعلية حتى أكتوبر 2026 (متتبّع InsiderLLM، محدّث في 27 نوفمبر 2026)؛ وكان أدنى سعر عرض للمستعمل لدى BuySellRAM في 10-11 ديسمبر 2026 هو $2,789.99. تشغّل نماذج من فئة ~32B بصيغة Q4**',
             '**RTX 5090 جديدة (32 GB): تتباعد المصادر كثيرًا. يذكر InsiderLLM (محدّث في 27 نوفمبر 2026) نحو $4,500-4,700 لدى معظم المتاجر؛ وكانت أسعار العرض لدى BuySellRAM في 10-11 ديسمبر 2026 بين $5,900 (مستعملة) و$7,099.99 (جديدة من متجر). السعر المقترح عند إطلاق NVIDIA $1,999. تشغّل نماذج من فئة ~32B بصيغتي Q5-Q6**',
-            '**نماذج 70B:** تحتاج بصيغة Q4 إلى نحو 43 GB للأوزان وحدها (حجم تنزيل llama3.3:70b في Ollama هو 43 GB)، لذا لا تتسع لها بطاقة واحدة بسعة 24 GB أو 32 GB. أما بطاقتان بسعة 24 GB أو تجهيزة من فئة 48 GB فتتسعان لها.',
+            '**نماذج 70B:** تحتاج بصيغة Q4 إلى نحو 43 GB للأوزان وحدها (حجم تنزيل llama3.3:70b في Ollama هو 43 GB)، لذا لا تتسع لها بطاقة واحدة بسعة 24 GB أو 32 GB. أما بطاقتان بسعة 24 GB أو تجهيزة من فئة 48 GB فتتسعان لها. الحاسوب المكتبي بذاكرة موحّدة سعتها 128 GB طريق آخر لتشغيل نماذج 70B؛ راجع [سعر DGX Spark ومواصفاته ولمن يناسب](/ar/local-llms/nvidia-dgx-spark-local-ai-workstation).',
             '**تكلفة التشغيل السنوية:** نحو $10-20 سنويًا للكهرباء عند 5 إلى 10 ساعات أسبوعيًا وسعر $0.19/kWh. أوردت EIA متوسطًا سكنيًا أمريكيًا قدره 18.64 سنتًا/kWh لشهر أكتوبر 2026 (أولي، نُشر في 22 ديسمبر 2026). استخدم سعر منطقتك.',
           ],
           callouts: [
@@ -1205,7 +1205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090 usada (24 GB): US$ 1.500-1.725 em vendas realizadas (mediana US$ 1.650; 225 vendas no eBay dos EUA entre 13 e 23 de novembro de 2026, segundo a InsiderLLM lida em 23 de dezembro de 2026), roda modelos da classe ~32B em Q4**',
             '**RTX 4090 usada (24 GB): US$ 2.575-3.010 em vendas realizadas até outubro de 2026 (levantamento da InsiderLLM, atualizado em 27 de novembro de 2026); o menor preço pedido usado na BuySellRAM em 10-11 de dezembro de 2026 foi US$ 2.789,99. Roda modelos da classe ~32B em Q4**',
             '**RTX 5090 nova (32 GB): as fontes divergem muito. A InsiderLLM (atualizada em 27 de novembro de 2026) cita cerca de US$ 4.500-4.700 na maioria das lojas; os preços pedidos da BuySellRAM em 10-11 de dezembro de 2026 iam de US$ 5.900 (usada) a US$ 7.099,99 (nova em loja). Preço sugerido de lançamento da NVIDIA: US$ 1.999. Roda modelos da classe ~32B em Q5-Q6**',
-            '**Modelos de 70B:** em Q4 precisam de cerca de 43 GB só para os pesos (o download do llama3.3:70b no Ollama tem 43 GB), então uma única placa de 24 GB ou 32 GB não comporta um. Duas placas de 24 GB ou um equipamento da classe 48 GB comportam.',
+            '**Modelos de 70B:** em Q4 precisam de cerca de 43 GB só para os pesos (o download do llama3.3:70b no Ollama tem 43 GB), então uma única placa de 24 GB ou 32 GB não comporta um. Duas placas de 24 GB ou um equipamento da classe 48 GB comportam. Um desktop com 128 GB de memória unificada é outro caminho para os 70B; veja [DGX Spark: preço, especificações e para quem serve](/pt/local-llms/nvidia-dgx-spark-local-ai-workstation).',
             '**Custo anual de operação:** cerca de US$ 10-20/ano de eletricidade com 5 a 10 horas por semana a US$ 0,19/kWh. A EIA registrou média residencial dos EUA de 18,64 centavos/kWh em outubro de 2026 (preliminar, publicada em 22 de dezembro de 2026). Use a sua tarifa local.',
           ],
           callouts: [
@@ -1575,7 +1575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090 gebraucht (24 GB): 1.500-1.725 $ tatsächliche Verkäufe (Median 1.650 $; 225 Verkäufe auf eBay US zwischen dem 13. und 23. November 2026, laut InsiderLLM, gelesen am 23. Dezember 2026), führt Modelle der ~32B-Klasse in Q4 aus**',
             '**RTX 4090 gebraucht (24 GB): 2.575-3.010 $ tatsächliche Verkäufe bis Oktober 2026 (InsiderLLM-Tracker, aktualisiert am 27. November 2026); der niedrigste Angebotspreis gebraucht bei BuySellRAM lag am 10.-11. Dezember 2026 bei 2.789,99 $. Führt Modelle der ~32B-Klasse in Q4 aus**',
             '**RTX 5090 neu (32 GB): Die Quellen liegen weit auseinander. InsiderLLM (aktualisiert am 27. November 2026) nennt etwa 4.500-4.700 $ bei den meisten Händlern; die BuySellRAM-Angebotspreise vom 10.-11. Dezember 2026 reichten von 5.900 $ (gebraucht) bis 7.099,99 $ (neu im Handel). NVIDIA-UVP zum Start: 1.999 $. Führt Modelle der ~32B-Klasse in Q5-Q6 aus**',
-            '**70B-Modelle:** In Q4 brauchen sie allein für die Gewichte etwa 43 GB (der Ollama-Download von llama3.3:70b umfasst 43 GB), eine einzelne 24-GB- oder 32-GB-Karte reicht also nicht. Zwei 24-GB-Karten oder ein System der 48-GB-Klasse schon.',
+            '**70B-Modelle:** In Q4 brauchen sie allein für die Gewichte etwa 43 GB (der Ollama-Download von llama3.3:70b umfasst 43 GB), eine einzelne 24-GB- oder 32-GB-Karte reicht also nicht. Zwei 24-GB-Karten oder ein System der 48-GB-Klasse schon. Ein Desktop mit 128 GB Unified Memory ist ein anderer Weg zu 70B; siehe [DGX Spark: Preis, technische Daten und Zielgruppe](/de/local-llms/nvidia-dgx-spark-local-ai-workstation).',
             '**Jährliche Betriebskosten:** etwa 10-20 $/Jahr Strom bei 5 bis 10 Stunden pro Woche und 0,19 $/kWh. Die EIA nennt für Oktober 2026 einen US-Haushaltsdurchschnitt von 18,64 Cent/kWh (vorläufig, veröffentlicht am 22. Dezember 2026). Setzen Sie Ihren eigenen Tarif an.',
           ],
           callouts: [
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090 d\'occasion (24 Go) : 1 500-1 725 $ en ventes réalisées (médiane 1 650 $ ; 225 ventes eBay États-Unis du 13 au 23 novembre 2026, selon InsiderLLM lu le 23 décembre 2026), exécute des modèles de classe ~32B en Q4**',
             '**RTX 4090 d\'occasion (24 Go) : 2 575-3 010 $ en ventes réalisées jusqu\'en octobre 2026 (suivi InsiderLLM, mis à jour le 27 novembre 2026) ; le prix demandé d\'occasion le plus bas chez BuySellRAM était de 2 789,99 $ les 10 et 11 décembre 2026. Exécute des modèles de classe ~32B en Q4**',
             '**RTX 5090 neuve (32 Go) : les sources divergent beaucoup. InsiderLLM (mis à jour le 27 novembre 2026) cite environ 4 500-4 700 $ chez la plupart des revendeurs ; les prix demandés BuySellRAM des 10 et 11 décembre 2026 allaient de 5 900 $ (occasion) à 7 099,99 $ (neuve en magasin). Prix conseillé NVIDIA au lancement : 1 999 $. Exécute des modèles de classe ~32B en Q5-Q6**',
-            '**Modèles 70B :** en Q4, ils demandent environ 43 Go pour les seuls poids (le téléchargement de llama3.3:70b sur Ollama fait 43 Go) ; une seule carte de 24 Go ou 32 Go ne peut donc pas en contenir un. Deux cartes de 24 Go ou une configuration de classe 48 Go le peuvent.',
+            '**Modèles 70B :** en Q4, ils demandent environ 43 Go pour les seuls poids (le téléchargement de llama3.3:70b sur Ollama fait 43 Go) ; une seule carte de 24 Go ou 32 Go ne peut donc pas en contenir un. Deux cartes de 24 Go ou une configuration de classe 48 Go le peuvent. Un ordinateur à 128 Go de mémoire unifiée est une autre voie vers le 70B ; voir [DGX Spark : prix, caractéristiques et public visé](/fr/local-llms/nvidia-dgx-spark-local-ai-workstation).',
             '**Coût annuel d\'exploitation :** environ 10-20 $/an d\'électricité pour 5 à 10 heures par semaine à 0,19 $/kWh. L\'EIA indique une moyenne résidentielle américaine de 18,64 cents/kWh en octobre 2026 (provisoire, publiée le 22 décembre 2026). Utilisez votre tarif local.',
           ],
           callouts: [
@@ -2317,7 +2317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**日本での価格の例:** 価格.com(kakaku.com)のグラフィックボード一覧で読み取った範囲(2026年12月23日)では、RTX 5060 Ti 16 GBの最安は¥143,800(PNY製)でした。',
             '**RTX 4090 中古(24 GB): 2026年10月までの成約$2,575〜3,010(InsiderLLMトラッカー、2026年11月27日更新)。BuySellRAMの中古最安提示価格は2026年12月10〜11日に$2,789.99でした。Q4で~32Bクラスのモデルを実行**',
             '**RTX 5090 新品(32 GB): 情報源で大きく開きがあります。InsiderLLM(2026年11月27日更新)は多くの販売店で約$4,500〜4,700としています。BuySellRAMの提示価格(2026年12月10〜11日)は$5,900(中古)〜$7,099.99(店頭の新品)でした。NVIDIAの発売時希望小売価格は$1,999。Q5〜Q6で~32Bクラスのモデルを実行**',
-            '**70Bモデル:** Q4では重みだけで約43 GB必要です(Ollamaのllama3.3:70bのダウンロードは43 GB)。24 GBまたは32 GBのカード1枚では収まらず、24 GBのカード2枚か48 GBクラスの構成が必要です。',
+            '**70Bモデル:** Q4では重みだけで約43 GB必要です(Ollamaのllama3.3:70bのダウンロードは43 GB)。24 GBまたは32 GBのカード1枚では収まらず、24 GBのカード2枚か48 GBクラスの構成が必要です。128 GBのユニファイドメモリを備えたデスクトップは、70Bを動かす別の方法です。[DGX Sparkの価格・仕様・向いている人](/ja/local-llms/nvidia-dgx-spark-local-ai-workstation)をご覧ください。',
             '**年間運用コスト:** 週5〜10時間、$0.19/kWhで年約$10〜20。EIAは2026年10月の米国家庭向け平均を18.64セント/kWh(速報値、2026年12月22日公表)としています。お住まいの地域の料金を使ってください。',
           ],
           callouts: [
@@ -2689,7 +2689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090二手(24 GB):实际成交$1,500-1,725(中位价$1,650;2026年11月13至23日美国eBay共225笔成交,据InsiderLLM,读取于2026年12月23日),可在Q4下运行~32B级模型**',
             '**RTX 4090二手(24 GB):截至2026年10月的实际成交$2,575-3,010(InsiderLLM追踪器,2026年11月27日更新);BuySellRAM二手最低挂牌价在2026年12月10至11日为$2,789.99。可在Q4下运行~32B级模型**',
             '**RTX 5090全新(32 GB):各来源差距很大。InsiderLLM(2026年11月27日更新)给出多数商家约$4,500-4,700;BuySellRAM在2026年12月10至11日的挂牌价从$5,900(二手)到$7,099.99(商店全新)。NVIDIA发布时建议零售价$1,999。可在Q5-Q6下运行~32B级模型**',
-            '**70B模型:**在Q4下仅权重就需约43 GB(Ollama的llama3.3:70b下载为43 GB),因此单张24 GB或32 GB显卡装不下。两张24 GB显卡或48 GB级配置可以。',
+            '**70B模型:**在Q4下仅权重就需约43 GB(Ollama的llama3.3:70b下载为43 GB),因此单张24 GB或32 GB显卡装不下。两张24 GB显卡或48 GB级配置可以。配备128 GB统一内存的台式机是运行70B的另一条路线,参见[DGX Spark的价格、规格与适用人群](/zh/local-llms/nvidia-dgx-spark-local-ai-workstation)。',
             '**年运行成本:**每周5至10小时、$0.19/kWh时约每年$10-20。EIA给出2026年10月美国居民平均电价为18.64美分/kWh(初步数据,2026年12月22日发布)。请使用你所在地的电价。',
           ],
           callouts: [
@@ -3059,7 +3059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**RTX 3090 중고(24 GB): 실제 거래가 $1,500~1,725(중앙값 $1,650. 2026년 11월 13~23일 미국 eBay 거래 225건, 2026년 12월 23일에 읽은 InsiderLLM 기준), Q4에서 ~32B급 모델 실행**',
             '**RTX 4090 중고(24 GB): 2026년 10월까지의 실제 거래가 $2,575~3,010(InsiderLLM 트래커, 2026년 11월 27일 갱신). BuySellRAM의 중고 최저 호가는 2026년 12월 10~11일에 $2,789.99였습니다. Q4에서 ~32B급 모델 실행**',
             '**RTX 5090 신품(32 GB): 출처마다 차이가 큽니다. InsiderLLM(2026년 11월 27일 갱신)은 대부분의 판매점에서 약 $4,500~4,700로 보고하며, BuySellRAM의 호가(2026년 12월 10~11일)는 $5,900(중고)에서 $7,099.99(매장 신품)까지였습니다. NVIDIA 출시 권장 소비자가는 $1,999. Q5~Q6에서 ~32B급 모델 실행**',
-            '**70B 모델:** Q4에서는 가중치만으로 약 43 GB가 필요합니다(Ollama의 llama3.3:70b 다운로드는 43 GB). 24 GB나 32 GB 카드 한 장으로는 담을 수 없고, 24 GB 카드 두 장이나 48 GB급 구성이 필요합니다.',
+            '**70B 모델:** Q4에서는 가중치만으로 약 43 GB가 필요합니다(Ollama의 llama3.3:70b 다운로드는 43 GB). 24 GB나 32 GB 카드 한 장으로는 담을 수 없고, 24 GB 카드 두 장이나 48 GB급 구성이 필요합니다. 128 GB 통합 메모리 데스크톱은 70B를 돌리는 또 다른 방법입니다. [DGX Spark의 가격, 사양, 적합한 사용자](/ko/local-llms/nvidia-dgx-spark-local-ai-workstation)를 참고하세요.',
             '**연간 운영 비용:** 주 5~10시간, $0.19/kWh 기준 연간 약 $10~20의 전기 요금. EIA는 2026년 10월 미국 가정용 평균을 18.64센트/kWh(잠정치, 2026년 12월 22일 발표)로 제시합니다. 거주 지역의 요금을 사용하십시오.',
           ],
           callouts: [

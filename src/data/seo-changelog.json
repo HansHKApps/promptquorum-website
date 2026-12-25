@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -141423,6 +141423,313 @@
     }
   },
   {
+    "id": "fef28ccc-4e15-4c30-9402-63146929a2ab",
+    "slug": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+    "date": "2026-12-24T20:50:05.633Z",
+    "fields": [
+      {
+        "field": "internalLinks",
+        "old": "no link from how-much-vram, best-cpu-only, cost-calculator-build-vs-rent, gpu-vs-ai-subscription-roi, business-writing",
+        "new": "one contextual link from each of those five pages"
+      }
+    ],
+    "reason": "Internal links added from five related local-llms pages, all 9 locales",
+    "queries": [
+      "dgx spark price",
+      "nvidia dgx spark price"
+    ],
+    "baseline": {
+      "position": 8.52,
+      "impressions": 35375,
+      "clicks": 97,
+      "ctr": 0.0027420494699646643,
+      "period": "28d 2026-11-27..2026-12-24 (last days provisional)"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "a092e56a-f870-414b-b7db-6ee8bdb9ec24",
+    "slug": "/power-local-llm/tgpt-review",
+    "date": "2026-12-24T22:04:46.787Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "tgpt Review 2026: Free Terminal AI, No API Key",
+        "new": "Before You Install tgpt: Where Keyless Prompts Go"
+      }
+    ],
+    "reason": "Title test (pair 8): new title and description, new 'Before you install' section in 9 languages",
+    "queries": [
+      "tgpt",
+      "tgpt github",
+      "github tgpt"
+    ],
+    "angle": "where your keyless prompts go",
+    "baseline": {
+      "position": 7.4,
+      "impressions": 9974,
+      "clicks": 7,
+      "ctr": 0.0007018247443352717,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "c83ab28b-226c-4835-9131-7895dc5db32a",
+    "slug": "/power-local-llm/pocketpal-ai-review",
+    "date": "2026-12-24T22:22:10.898Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "PocketPal AI Review: Open-Source Local Chat App",
+        "new": "Before You Install PocketPal AI: What Costs Money"
+      }
+    ],
+    "reason": "Title test (pair 5): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "pocketpal",
+      "pocketpal ai",
+      "pocket pal"
+    ],
+    "angle": "what costs money and what leaves the phone",
+    "baseline": {
+      "position": 7.1,
+      "impressions": 11723,
+      "clicks": 63,
+      "ctr": 0.005374051010833405,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "4ab7a3e5-3f48-478b-9b0e-e75b243bdcc4",
+    "slug": "/power-local-llm/koboldcpp-review",
+    "date": "2026-12-24T22:26:35.194Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "KoboldCpp: Download, System Requirements, Models per VRAM",
+        "new": "Before You Install KoboldCpp: Watch for Fake Sites"
+      }
+    ],
+    "reason": "Title test (pair 7): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "koboldcpp",
+      "kobold cpp",
+      "koboldcpp download"
+    ],
+    "angle": "the fake download sites",
+    "baseline": {
+      "position": 8.6,
+      "impressions": 9677,
+      "clicks": 19,
+      "ctr": 0.0019634184147979744,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "c6532915-213a-43fe-accd-b8c33bbef0d0",
+    "slug": "/power-local-llm/stable-diffusion-forge-review",
+    "date": "2026-12-24T22:29:35.826Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Stable Diffusion WebUI Forge: Install & VRAM by GPU",
+        "new": "Before You Install Stable Diffusion Forge: No Updates"
+      }
+    ],
+    "reason": "Title test (pair 4): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "stable diffusion webui forge",
+      "stable diffusion forge",
+      "stable-diffusion-webui-forge"
+    ],
+    "angle": "RTX 50 cards and the bundled PyTorch",
+    "baseline": {
+      "position": 6.9,
+      "impressions": 15015,
+      "clicks": 54,
+      "ctr": 0.0035964035964035964,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "01c4820b-e53c-42e5-b057-bd906f572067",
+    "slug": "/power-local-llm/stableswarmui-review",
+    "date": "2026-12-24T22:32:10.412Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "SwarmUI Review 2026: Multi-GPU Web UI vs ComfyUI",
+        "new": "Before You Install SwarmUI: Check Before Sharing"
+      }
+    ],
+    "reason": "Title test (pair 6): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "swarmui",
+      "swarm ui",
+      "stableswarmui"
+    ],
+    "angle": "sharing is validated for trusted people only",
+    "baseline": {
+      "position": 7.9,
+      "impressions": 11416,
+      "clicks": 22,
+      "ctr": 0.0019271198318149966,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "e309cbd2-c65d-4ced-8055-bfe7984afbd6",
+    "slug": "/power-local-llm/swerve-ai-review",
+    "date": "2026-12-24T22:36:27.484Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Swerve AI Review: Privacy, Price, 18+ Rating and Android",
+        "new": "Before You Install Swerve AI: Privacy and Age Limits"
+      }
+    ],
+    "reason": "Title test (pair 2): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "swerve ai",
+      "swerve",
+      "swerve app"
+    ],
+    "angle": "ad-network sharing and the store age ratings",
+    "baseline": {
+      "position": 7.1,
+      "impressions": 18013,
+      "clicks": 63,
+      "ctr": 0.0034974740465219564,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "99b72f28-28a9-493c-b2d6-758031e47626",
+    "slug": "/power-local-llm/vast-ai-review",
+    "date": "2026-12-24T22:37:56.157Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Vast.ai Review 2026: Marketplace Prices vs Reliability",
+        "new": "Before You Rent on Vast.ai: Who Can Access Your Files"
+      }
+    ],
+    "reason": "Title test (pair 3): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "vast ai",
+      "vast.ai",
+      "vast ai review"
+    ],
+    "angle": "hosts can technically access files",
+    "baseline": {
+      "position": 6.8,
+      "impressions": 16314,
+      "clicks": 9,
+      "ctr": 0.0005516734093416697,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "2585ece9-6070-4faa-93fb-ffeb94b1a5e7",
+    "slug": "/power-local-llm/strata-review",
+    "date": "2026-12-24T22:45:25.777Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Strata Review: Run a 125B Open Model on a Gaming PC",
+        "new": "Before You Install Strata: the Windows App Is Unsigned"
+      }
+    ],
+    "reason": "Title test (pair 1): new title and description, 'Before you ...' section and fact corrections in 9 languages",
+    "queries": [
+      "strata llm",
+      "strata",
+      "strata desktop"
+    ],
+    "angle": "the chat agent reads files without asking",
+    "baseline": {
+      "position": 7.7,
+      "impressions": 31493,
+      "clicks": 99,
+      "ctr": 0.0031435557107928748,
+      "period": "26 Nov to 22 Dec 2026"
+    },
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
+  },
+  {
+    "id": "450a19f7-1f8e-4cfe-bf97-203dd52f6dad",
+    "slug": "/local-llms/local-llm-model-updates-2026",
+    "date": "2026-12-25T06:48:10.630Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Local LLM model updates 2026: every major open-weight release tracked, including Qwen3.8-27B (Aug 2026), with specs, benchmarks, and Ollama availability.",
+        "new": "Local LLM model updates 2026: major open-weight releases, including Qwen4-35B-A3B and Nemotron 3.5 Lightning, with specs, benchmarks and Ollama status."
+      },
+      {
+        "field": "content",
+        "old": "unverifiable GLM-5.2 ranking, wrong GPT-5.5 tie, wrong EU AI Act and China statements",
+        "new": "developer-reported figures with sources, pick wording, corrected legal statements"
+      }
+    ],
+    "reason": "Meta description now names newer releases; risky claims corrected in all 9 locales",
+    "queries": [
+      "local llm model updates",
+      "local llm 2026"
+    ],
+    "baseline": {
+      "position": 7.41,
+      "impressions": 21449,
+      "clicks": 29,
+      "ctr": 0.001352044384353583,
+      "period": "28d 2026-11-27..2026-12-24 (last days provisional)"
+    },
+    "deployedAt": null
+  },
+  {
     "id": "9f028b4d-7d7f-450a-8f1f-d900b76e1df7",
     "slug": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "date": "2026-12-24T10:59:11.019Z",
@@ -141619,39 +141926,6 @@
     "deployedAt": null
   },
   {
-    "id": "57ce7a81-2734-4155-b559-ec090123650f",
-    "slug": "/power-local-llm/strata-review",
-    "date": "2026-12-24T10:59:12.907Z",
-    "fields": [
-      {
-        "field": "seoTitle",
-        "old": "Strata Review: Run a 125B Open Model on a Gaming PC",
-        "new": "Strata Review: Run a 125B LLM on a Gaming PC"
-      },
-      {
-        "field": "leadAnswerBlock",
-        "old": "**Strata (version 0.2.2, released 21 October 2026) is a free, MIT-licensed app and Terminal tool that, per its README, runs one 125-billion-parameter open model on an ordinary gaming PC and serves it to your other programs through a local API.** Every speed, quality and privacy statement in this rev",
-        "new": "**Strata (version 0.2.2, released 21 October 2026) is a free, MIT-licensed app and Terminal tool; per its README, the Strata LLM engine runs one 125-billion-parameter open model on an ordinary gaming PC and serves it to your other programs through a local API.** Every speed, quality and privacy stat"
-      }
-    ],
-    "reason": "seoTitle now names the 125B/gaming-PC use case; \"Strata LLM\" in first paragraph; one attributed \"Is Strata safe?\" sentence with caveats near the top.",
-    "queries": [
-      "strata llm",
-      "strata",
-      "is strata ai safe",
-      "strata review",
-      "strata 125b model"
-    ],
-    "baseline": {
-      "position": 7.72,
-      "impressions": 31635,
-      "clicks": 98,
-      "ctr": 0.003097834676782045,
-      "period": "28d to 2026-12-24"
-    },
-    "deployedAt": null
-  },
-  {
     "id": "e12f2ea1-e14c-4e02-abc5-a9e964d4d6b6",
     "slug": "/power-local-llm/omlx-review",
     "date": "2026-12-24T10:59:13.130Z",
@@ -141678,64 +141952,6 @@
       "impressions": 27694,
       "clicks": 42,
       "ctr": 0.00151657398714523,
-      "period": "28d to 2026-12-24"
-    },
-    "deployedAt": null
-  },
-  {
-    "id": "48d6c9ca-6ed7-4702-b3b6-663fc0a9a7e4",
-    "slug": "/power-local-llm/swerve-ai-review",
-    "date": "2026-12-24T10:59:13.312Z",
-    "fields": [
-      {
-        "field": "leadAnswerBlock",
-        "old": "**Swerve: AI Chat & Stories is an iPhone app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.35.0, updated December 11, 2026, from public sources only, without hand",
-        "new": "**Swerve: AI Chat & Stories is an iPhone app for roleplay chats and branching stories, free to download with in-app purchases and with no public repository found; it runs as an online service, not local AI.** Reviewed version: 1.35.0, updated December 11, 2026, from public sources only, without hand"
-      }
-    ],
-    "reason": "Lead states the developer lists no official Android app or APK yet.",
-    "queries": [
-      "swerve ai",
-      "swerve ai apk android",
-      "swerve ai android apk",
-      "is swerve ai safe"
-    ],
-    "baseline": {
-      "position": 7.11,
-      "impressions": 17818,
-      "clicks": 63,
-      "ctr": 0.003535750364799641,
-      "period": "28d to 2026-12-24"
-    },
-    "deployedAt": null
-  },
-  {
-    "id": "da455eeb-87d6-4c76-9acf-bed79a551f2c",
-    "slug": "/power-local-llm/pocketpal-ai-review",
-    "date": "2026-12-24T10:59:13.515Z",
-    "fields": [
-      {
-        "field": "metaDescription",
-        "old": "PocketPal AI review: a free, MIT-licensed, open-source app that runs GGUF models locally on iPhone and Android. Models, RAM needs, pricing, and who it fits.",
-        "new": "PocketPal AI review: free, open-source (MIT) app running GGUF models locally on iPhone and Android. Is it safe? Public code, unaudited by us. RAM, pricing."
-      },
-      {
-        "field": "section safety",
-        "old": "(none)",
-        "new": "added: H2 Is PocketPal AI safe?"
-      }
-    ],
-    "reason": "\"Is PocketPal AI safe?\" is now its own H2 near the FAQ; meta mentions safety without overstating (public code, unaudited by us).",
-    "queries": [
-      "pocketpal ai",
-      "is pocketpal ai safe",
-      "pocketpal"
-    ],
-    "baseline": {
-      "position": 7.13,
-      "impressions": 12217,
-      "clicks": 69,
-      "ctr": 0.005647867725300811,
       "period": "28d to 2026-12-24"
     },
     "deployedAt": null

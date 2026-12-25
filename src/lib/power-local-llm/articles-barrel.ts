@@ -81,11 +81,19 @@ import { article as a_vanta_client_review } from './articles/vanta-client-review
 import { article as a_diffusionbear_review } from './articles/diffusionbear-review'
 import { article as a_amuse_review } from './articles/amuse-review'
 import { article as a_keeploop_review } from './articles/keeploop-review'
+import { article as a_davinci_resolve_studio_review } from './articles/davinci-resolve-studio-review'
+import { article as a_raycast_review } from './articles/raycast-review'
+import { article as a_enconvo_review } from './articles/enconvo-review'
+import { article as a_kerlig_review } from './articles/kerlig-review'
+import { article as a_immersive_translate_review } from './articles/immersive-translate-review'
+import { article as a_chatwise_review } from './articles/chatwise-review'
 import { article as a_utsuwa_review } from './articles/utsuwa-review'
 import { article as a_thunderai_review } from './articles/thunderai-review'
 import { article as a_stability_matrix_review } from './articles/stability-matrix-review'
 import { article as a_guaardvark_review } from './articles/guaardvark-review'
+import { article as a_topaz_photo_review } from './articles/topaz-photo-review'
 import { article as a_upscayl_review } from './articles/upscayl-review'
+import { article as a_topaz_gigapixel_review } from './articles/topaz-gigapixel-review'
 import { article as a_unbagrnd_review } from './articles/unbagrnd-review'
 import { article as a_alh_pro_review } from './articles/alh-pro-review'
 import { article as a_phosphene_review } from './articles/phosphene-review'
@@ -94,6 +102,8 @@ import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_notely_voice_review } from './articles/notely-voice-review'
 import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_superwhisper_review } from './articles/superwhisper-review'
+import { article as a_typingmind_review } from './articles/typingmind-review'
+import { article as a_brainsoup_review } from './articles/brainsoup-review'
 import { article as a_yap_dictation_review } from './articles/yap-dictation-review'
 import { article as a_phorminx_review } from './articles/phorminx-review'
 import { article as a_bloks_review } from './articles/bloks-review'
@@ -143,6 +153,7 @@ import { article as a_qownnotes_review } from './articles/qownnotes-review'
 import { article as a_kelivo_review } from './articles/kelivo-review'
 import { article as a_applio_review } from './articles/applio-review'
 import { article as a_chainner_review } from './articles/chainner-review'
+import { article as a_topaz_video_review } from './articles/topaz-video-review'
 import { article as a_5ire_review } from './articles/5ire-review'
 import { article as a_selene_review } from './articles/selene-review'
 import { article as a_short_video_factory_review } from './articles/short-video-factory-review'
@@ -214,6 +225,11 @@ import { article as a_facet_review } from './articles/facet-review'
 import { article as a_excire_foto_review } from './articles/excire-foto-review'
 import { article as a_mylio_photos_review } from './articles/mylio-photos-review'
 import { article as a_acdsee_photo_studio_ultimate_review } from './articles/acdsee-photo-studio-ultimate-review'
+import { article as a_photomator_review } from './articles/photomator-review'
+import { article as a_luminar_neo_review } from './articles/luminar-neo-review'
+import { article as a_aftershoot_review } from './articles/aftershoot-review'
+import { article as a_pixelmator_pro_review } from './articles/pixelmator-pro-review'
+import { article as a_on1_photo_raw_review } from './articles/on1-photo-raw-review'
 import { article as a_tonfotos_review } from './articles/tonfotos-review'
 import { article as a_ai_file_sorter_review } from './articles/ai-file-sorter-review'
 import { article as a_home_gallery_review } from './articles/home-gallery-review'
@@ -536,6 +552,7 @@ import { article as a_msty_go_review_2026 } from './articles/msty-go-review-2026
 import { article as a_msty_review } from './articles/msty-review'
 import { article as a_enchanted_review } from './articles/enchanted-review'
 import { article as a_boltai_review } from './articles/boltai-review'
+import { article as a_recursechat_review } from './articles/recursechat-review'
 import { article as a_jan_review } from './articles/jan-review'
 import { article as a_gpt4all_review } from './articles/gpt4all-review'
 import { article as a_locally_uncensored_review } from './articles/locally-uncensored-review'
@@ -899,6 +916,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'msty-review':                                       a_msty_review,
   'enchanted-review':                                  a_enchanted_review,
   'boltai-review':                                     a_boltai_review,
+  'recursechat-review':                                a_recursechat_review,
   'jan-review':                                        a_jan_review,
   'gpt4all-review':                                    a_gpt4all_review,
   'locally-uncensored-review':                         a_locally_uncensored_review,
@@ -1068,11 +1086,19 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'diffusionbear-review':                          a_diffusionbear_review,
   'amuse-review':                                  a_amuse_review,
   'keeploop-review':                               a_keeploop_review,
+  'davinci-resolve-studio-review':                 a_davinci_resolve_studio_review,
+  'raycast-review':                                a_raycast_review,
+  'enconvo-review':                                a_enconvo_review,
+  'kerlig-review':                                 a_kerlig_review,
+  'immersive-translate-review':                    a_immersive_translate_review,
+  'chatwise-review':                               a_chatwise_review,
   'utsuwa-review':                                 a_utsuwa_review,
   'thunderai-review':                              a_thunderai_review,
   'stability-matrix-review':                       a_stability_matrix_review,
   'guaardvark-review':                             a_guaardvark_review,
+  'topaz-photo-review':                            a_topaz_photo_review,
   'upscayl-review':                                a_upscayl_review,
+  'topaz-gigapixel-review':                        a_topaz_gigapixel_review,
   'unbagrnd-review':                               a_unbagrnd_review,
   'alh-pro-review':                                a_alh_pro_review,
   'phosphene-review':                              a_phosphene_review,
@@ -1081,6 +1107,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'notely-voice-review': a_notely_voice_review,
   'voiceink-review': a_voiceink_review,
   'superwhisper-review': a_superwhisper_review,
+  'typingmind-review': a_typingmind_review,
+  'brainsoup-review': a_brainsoup_review,
   'yap-dictation-review': a_yap_dictation_review,
   'phorminx-review': a_phorminx_review,
   'bloks-review': a_bloks_review,
@@ -1130,6 +1158,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'kelivo-review': a_kelivo_review,
   'applio-review': a_applio_review,
   'chainner-review': a_chainner_review,
+  'topaz-video-review': a_topaz_video_review,
   '5ire-review': a_5ire_review,
   'selene-review': a_selene_review,
   'short-video-factory-review': a_short_video_factory_review,
@@ -1201,6 +1230,11 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'excire-foto-review':                            a_excire_foto_review,
   'mylio-photos-review':                           a_mylio_photos_review,
   'acdsee-photo-studio-ultimate-review':           a_acdsee_photo_studio_ultimate_review,
+  'photomator-review':                             a_photomator_review,
+  'luminar-neo-review':                            a_luminar_neo_review,
+  'aftershoot-review':                             a_aftershoot_review,
+  'pixelmator-pro-review':                         a_pixelmator_pro_review,
+  'on1-photo-raw-review':                          a_on1_photo_raw_review,
   'tonfotos-review':                               a_tonfotos_review,
   'ai-file-sorter-review':                         a_ai_file_sorter_review,
   'home-gallery-review':                           a_home_gallery_review,

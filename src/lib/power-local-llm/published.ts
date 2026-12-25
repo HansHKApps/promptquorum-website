@@ -297,6 +297,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'msty-review',
   'enchanted-review',
   'boltai-review',
+  'recursechat-review',
   'jan-review',
   'gpt4all-review',
   'locally-uncensored-review',
@@ -814,6 +815,11 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'excire-foto-review',
   'mylio-photos-review',
   'acdsee-photo-studio-ultimate-review',
+  'photomator-review',
+  'luminar-neo-review',
+  'aftershoot-review',
+  'pixelmator-pro-review',
+  'on1-photo-raw-review',
   'tonfotos-review',
   'ai-file-sorter-review',
   'home-gallery-review',
@@ -928,12 +934,24 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'amuse-review',
   // Keeploop review (MCP servers & skills / personal assistants, Mac menu-bar connector for Mail, Calendar, Messages, Notes, Contacts and Slack; hybrid) — 2026-12-24
   'keeploop-review',
+  // Raycast review (Overview & Reference, Mac and Windows launcher whose Raycast AI uses cloud models and, on the Pro plan, local models through Ollama; hybrid) — 2026-12-24
+  'raycast-review',
+  'enconvo-review',
+  // Kerlig review (Overview & Reference, Mac writing and chat app with own API keys and Ollama, LM Studio and Apple Foundation Models as local options per the maker; hybrid) — 2026-12-24
+  'kerlig-review',
+  'immersive-translate-review',
+  'chatwise-review',
   // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
   'stability-matrix-review',
+  // DaVinci Resolve Studio review (Image & Video Generation, paid closed-source video suite; DaVinci Neural Engine AI tools, hybrid) — 2026-12-24
+  'davinci-resolve-studio-review',
   // Guaardvark review (Images & Video, free MIT self-hosted AI studio with local chat and RAG, agents and video, image, music and voice generation) — 2026-12-24
   'guaardvark-review',
   // Upscayl review (Overview & Reference, free AGPL-3.0 desktop AI image upscaler for Windows, macOS and Linux built on Real-ESRGAN and NCNN/Vulkan) — 2026-12-24
+  'topaz-photo-review',
   'upscayl-review',
+  // Topaz Gigapixel review (Image & Video Generation, paid Mac and Windows desktop AI image upscaler with local rendering and optional cloud rendering, per the maker) — 2026-12-24
+  'topaz-gigapixel-review',
   'unbagrnd-review',
   // ALH Pro review (Overview & Reference, free GPL-3.0 local AI video/image upscaler and frame interpolator for Windows and Android) — 2026-12-24
   'alh-pro-review',
@@ -946,6 +964,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'voiceink-review',
   // Superwhisper review (Overview & Reference, dictation for Mac/Windows/Linux/iOS/Android, local + cloud models) — 2026-12-23
   'superwhisper-review',
+  'typingmind-review',
+  'brainsoup-review',
   // Yap review (Overview & Reference, free MIT Mac dictation app, Apple on-device Speech framework) — 2026-12-24
   'yap-dictation-review',
   // Phorminx review (Overview & Reference, open-source Windows dictation and meeting app, speech and Ollama models on the PC per the maker) — 2026-12-24
@@ -1005,6 +1025,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'kelivo-review',
   'applio-review',
   'chainner-review',
+  // Topaz Video review (Overview & Reference, video enhancement for Windows and Mac, local GPU rendering + cloud rendering) — 2026-12-24
+  'topaz-video-review',
   '5ire-review',
   'selene-review',
   'short-video-factory-review',

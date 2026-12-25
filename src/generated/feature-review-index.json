@@ -119,6 +119,11 @@
     "urlSlug": "boltai-review",
     "url": "/power-local-llm/boltai-review"
   },
+  "recursechat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "recursechat-review",
+    "url": "/power-local-llm/recursechat-review"
+  },
   "draw-things": {
     "cluster": "power-local-llm",
     "urlSlug": "draw-things-review",
@@ -1939,6 +1944,31 @@
     "urlSlug": "acdsee-photo-studio-ultimate-review",
     "url": "/power-local-llm/acdsee-photo-studio-ultimate-review"
   },
+  "photomator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "photomator-review",
+    "url": "/power-local-llm/photomator-review"
+  },
+  "luminar-neo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "luminar-neo-review",
+    "url": "/power-local-llm/luminar-neo-review"
+  },
+  "aftershoot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aftershoot-review",
+    "url": "/power-local-llm/aftershoot-review"
+  },
+  "pixelmator-pro": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pixelmator-pro-review",
+    "url": "/power-local-llm/pixelmator-pro-review"
+  },
+  "on1-photo-raw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "on1-photo-raw-review",
+    "url": "/power-local-llm/on1-photo-raw-review"
+  },
   "tonfotos": {
     "cluster": "power-local-llm",
     "urlSlug": "tonfotos-review",
@@ -2149,6 +2179,36 @@
     "urlSlug": "keeploop-review",
     "url": "/power-local-llm/keeploop-review"
   },
+  "davinci-resolve-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "davinci-resolve-studio-review",
+    "url": "/power-local-llm/davinci-resolve-studio-review"
+  },
+  "raycast": {
+    "cluster": "power-local-llm",
+    "urlSlug": "raycast-review",
+    "url": "/power-local-llm/raycast-review"
+  },
+  "enconvo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "enconvo-review",
+    "url": "/power-local-llm/enconvo-review"
+  },
+  "kerlig": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kerlig-review",
+    "url": "/power-local-llm/kerlig-review"
+  },
+  "immersive-translate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "immersive-translate-review",
+    "url": "/power-local-llm/immersive-translate-review"
+  },
+  "chatwise": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chatwise-review",
+    "url": "/power-local-llm/chatwise-review"
+  },
   "utsuwa": {
     "cluster": "power-local-llm",
     "urlSlug": "utsuwa-review",
@@ -2169,10 +2229,20 @@
     "urlSlug": "guaardvark-review",
     "url": "/power-local-llm/guaardvark-review"
   },
+  "topaz-photo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-photo-review",
+    "url": "/power-local-llm/topaz-photo-review"
+  },
   "upscayl": {
     "cluster": "power-local-llm",
     "urlSlug": "upscayl-review",
     "url": "/power-local-llm/upscayl-review"
+  },
+  "topaz-gigapixel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-gigapixel-review",
+    "url": "/power-local-llm/topaz-gigapixel-review"
   },
   "unbagrnd": {
     "cluster": "power-local-llm",
@@ -2213,6 +2283,16 @@
     "cluster": "power-local-llm",
     "urlSlug": "superwhisper-review",
     "url": "/power-local-llm/superwhisper-review"
+  },
+  "typingmind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typingmind-review",
+    "url": "/power-local-llm/typingmind-review"
+  },
+  "brainsoup": {
+    "cluster": "power-local-llm",
+    "urlSlug": "brainsoup-review",
+    "url": "/power-local-llm/brainsoup-review"
   },
   "yap-dictation": {
     "cluster": "power-local-llm",
@@ -2458,6 +2538,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "chainner-review",
     "url": "/power-local-llm/chainner-review"
+  },
+  "topaz-video": {
+    "cluster": "power-local-llm",
+    "urlSlug": "topaz-video-review",
+    "url": "/power-local-llm/topaz-video-review"
   },
   "5ire": {
     "cluster": "power-local-llm",

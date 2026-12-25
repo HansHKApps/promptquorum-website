@@ -34,6 +34,7 @@ import { app as app_h2ogpt } from './apps/h2ogpt'
 import { app as app_open_interpreter } from './apps/open-interpreter'
 import { app as app_locally_uncensored } from './apps/locally-uncensored'
 import { app as app_boltai } from './apps/boltai'
+import { app as app_recursechat } from './apps/recursechat'
 import { app as app_draw_things } from './apps/draw-things'
 import { app as app_ekorbia } from './apps/ekorbia'
 import { app as app_hanoki } from './apps/hanoki'
@@ -149,6 +150,11 @@ import { app as app_facet } from './apps/facet'
 import { app as app_excire_foto } from './apps/excire-foto'
 import { app as app_mylio_photos } from './apps/mylio-photos'
 import { app as app_acdsee_photo_studio_ultimate } from './apps/acdsee-photo-studio-ultimate'
+import { app as app_photomator } from './apps/photomator'
+import { app as app_luminar_neo } from './apps/luminar-neo'
+import { app as app_aftershoot } from './apps/aftershoot'
+import { app as app_pixelmator_pro } from './apps/pixelmator-pro'
+import { app as app_on1_photo_raw } from './apps/on1-photo-raw'
 import { app as app_tonfotos } from './apps/tonfotos'
 import { app as app_ai_file_sorter } from './apps/ai-file-sorter'
 import { app as app_home_gallery } from './apps/home-gallery'
@@ -191,11 +197,19 @@ import { app as app_vanta_client } from './apps/vanta-client'
 import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_amuse } from './apps/amuse'
 import { app as app_keeploop } from './apps/keeploop'
+import { app as app_davinci_resolve_studio } from './apps/davinci-resolve-studio'
+import { app as app_raycast } from './apps/raycast'
+import { app as app_enconvo } from './apps/enconvo'
+import { app as app_kerlig } from './apps/kerlig'
+import { app as app_immersive_translate } from './apps/immersive-translate'
+import { app as app_chatwise } from './apps/chatwise'
 import { app as app_utsuwa } from './apps/utsuwa'
 import { app as app_thunderai } from './apps/thunderai'
 import { app as app_stability_matrix } from './apps/stability-matrix'
 import { app as app_guaardvark } from './apps/guaardvark'
+import { app as app_topaz_photo } from './apps/topaz-photo'
 import { app as app_upscayl } from './apps/upscayl'
+import { app as app_topaz_gigapixel } from './apps/topaz-gigapixel'
 import { app as app_unbagrnd } from './apps/unbagrnd'
 import { app as app_alh_pro } from './apps/alh-pro'
 import { app as app_phosphene } from './apps/phosphene'
@@ -204,6 +218,8 @@ import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_notely_voice } from './apps/notely-voice'
 import { app as app_voiceink } from './apps/voiceink'
 import { app as app_superwhisper } from './apps/superwhisper'
+import { app as app_typingmind } from './apps/typingmind'
+import { app as app_brainsoup } from './apps/brainsoup'
 import { app as app_yap_dictation } from './apps/yap-dictation'
 import { app as app_phorminx } from './apps/phorminx'
 import { app as app_bloks } from './apps/bloks'
@@ -253,6 +269,7 @@ import { app as app_qownnotes } from './apps/qownnotes'
 import { app as app_kelivo } from './apps/kelivo'
 import { app as app_applio } from './apps/applio'
 import { app as app_chainner } from './apps/chainner'
+import { app as app_topaz_video } from './apps/topaz-video'
 import { app as app_5ire } from './apps/5ire'
 import { app as app_selene } from './apps/selene'
 import { app as app_short_video_factory } from './apps/short-video-factory'
@@ -650,6 +667,7 @@ export const localAiApps: ToolRecord[] = [
   app_open_interpreter,
   app_locally_uncensored,
   app_boltai,
+  app_recursechat,
   app_draw_things,
   app_ekorbia,
   app_hanoki,
@@ -1014,6 +1032,11 @@ export const localAiApps: ToolRecord[] = [
   app_excire_foto,
   app_mylio_photos,
   app_acdsee_photo_studio_ultimate,
+  app_photomator,
+  app_luminar_neo,
+  app_aftershoot,
+  app_pixelmator_pro,
+  app_on1_photo_raw,
   app_tonfotos,
   app_ai_file_sorter,
   app_home_gallery,
@@ -1056,11 +1079,19 @@ export const localAiApps: ToolRecord[] = [
   app_diffusionbear,
   app_amuse,
   app_keeploop,
+  app_davinci_resolve_studio,
+  app_raycast,
+  app_enconvo,
+  app_kerlig,
+  app_immersive_translate,
+  app_chatwise,
   app_utsuwa,
   app_thunderai,
   app_stability_matrix,
   app_guaardvark,
+  app_topaz_photo,
   app_upscayl,
+  app_topaz_gigapixel,
   app_unbagrnd,
   app_alh_pro,
   app_phosphene,
@@ -1069,6 +1100,8 @@ export const localAiApps: ToolRecord[] = [
   app_notely_voice,
   app_voiceink,
   app_superwhisper,
+  app_typingmind,
+  app_brainsoup,
   app_yap_dictation,
   app_phorminx,
   app_bloks,
@@ -1118,6 +1151,7 @@ export const localAiApps: ToolRecord[] = [
   app_kelivo,
   app_applio,
   app_chainner,
+  app_topaz_video,
   app_5ire,
   app_selene,
   app_short_video_factory,

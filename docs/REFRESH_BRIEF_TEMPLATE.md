@@ -38,6 +38,8 @@ You are a writing agent for PromptQuorum. Refresh the pages listed below followi
 
 1. Read the entire file top to bottom. Note every specific reference (models, prices, numbers, dates).
 2. Pull GSC data: `mcp__gsc__page_stats` for the EN URL `https://www.promptquorum.com/<cluster>/<slug>`, 28 days, top 20 queries. If <500 impressions, use 90 days.
+   Then, on every page, **Step 0.3** (is there one original page, from one supplier? set `originalSource`) and, if yes, **Step 0.4** (find the nugget: what the original does not lead with; set `nugget` or `'none-found'`). Both run with or without GSC data. Writing rules: name plus nugget in the title, a second fact in the description, never a manufactured nugget, never a generic title over a nugget title. A facts-only refresh records both fields but changes the title only if it now contradicts the page. Never edit a page listed in `docs/tests/protected-pages.json`.
+   **Step 0.6** (every page): `npm run check:claims -- init <article>`, then verify **every** listed statement against a source read in this run, including text you did not touch. Report: statements checked / changed / removed. An old date or an earlier report is not evidence.
 3. Edit. Apply the full-depth refresh process (Steps 0–6 in PAGE_UPDATER.md). Include all 9 locale blocks.
 4. Run validators before committing:
    ```bash
@@ -118,6 +120,9 @@ If a page has drifted from its declared tier (e.g. an `evergreen` article now na
 - Currency fallbacks: [locale — product — reason] | none
 - Localization local-example: ja added | present | none found; ko added | present | none found  (source for each "added")
 - GSC data: [window, impressions, clicks, top queries used]
+- Original source: [URL | none]; original leads with: […]
+- Nugget: [angle — fact | none-found | n/a]; source [URL, read date]
+- Title: old "[…]" → new "[… | unchanged, reason]"
 - Freshness tier: [old tier] → [new tier]; next_refresh_due: <date>
 - Sections updated: [list]
 - Sections unchanged: [list with reason]

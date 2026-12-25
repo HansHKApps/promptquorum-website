@@ -39,6 +39,11 @@
  *   node scripts/query-coverage.mjs <url> --queries "..." --base=http://localhost:3000
  *   node scripts/query-coverage.mjs --html=page.html --locale=en --queries "..."  # offline / test
  *   node scripts/query-coverage.mjs ... --strict                                   # exit 1 if any gap
+ *   node scripts/query-coverage.mjs --html=page.html --article=<file.ts> ...       # offline, with Step 0.3/0.4 fields
+ *
+ * Differentiation (PAGE_UPDATER.md Steps 0.3/0.4): for a page that competes with an original,
+ * grade A is not enough. "differentiation missing" is printed when the article has no nugget or
+ * the EN title does not carry it. No fix plan is written for a protected page.
  *
  * CSV: header row with a query column ("query" or "Top queries") and optionally
  * clicks, impressions, ctr, position, locale. GSC "Queries" exports work as-is.
@@ -48,7 +53,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import readline from 'node:readline/promises'
 import { stdin, stdout } from 'node:process'
+import { fileURLToPath } from 'node:url'
 import { CJK, norm, keyTerms, field, hit } from './seo-terms.mjs'
+import { findArticleFile, hasOriginal, parseDifferentiation, protectionFor } from './article-differentiation.mjs'
 
 const LOCALES = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 // [titleMax, descMax] — same budgets as scripts/validate-meta-budgets.mjs
@@ -258,6 +265,23 @@ function proposals(row, g, page, loc) {
   return out
 }
 
+// ---------- differentiation ----------
+/** { gap, text } for one locale; null when the page has no original. */
+function differentiation(d, loc, page, slug) {
+  if (!d) return null
+  if (!d.originalSource) return { gap: false, text: 'original source not recorded: run Step 0.3 before judging this title' }
+  if (!hasOriginal(d)) return null
+  if (d.nugget === 'none-found') return { gap: false, text: 'differentiation missing: none found — keep the current title, never invent one' }
+  if (!d.nugget?.angle) return { gap: true, text: 'differentiation missing: no nugget recorded (Step 0.4)' }
+  if (loc !== 'en') return { gap: false, text: `differentiation not machine-checkable in ${loc}: confirm the title says "${d.nugget.angle}" in this language` }
+  const name = keyTerms(slug.replace(/-/g, ' ').replace(/\breview\b/, ''), 'en')
+  const terms = keyTerms(d.nugget.angle, 'en').filter((t) => !name.includes(t))
+  const title = field(page.title)
+  return terms.some((t) => hit(t, title))
+    ? { gap: false, text: `differentiation: title carries the nugget ("${d.nugget.angle}")` }
+    : { gap: true, text: `differentiation missing: title does not carry the nugget ("${d.nugget.angle}")` }
+}
+
 // ---------- fetch ----------
 async function getHtml(url) {
   const res = await fetch(url, { redirect: 'follow', headers: { 'user-agent': 'pq-query-coverage/1.0' } })
@@ -286,8 +310,16 @@ const slug = pagePath.split('/').filter(Boolean).pop() ?? path.basename(htmlFile
 let gapCount = 0
 const plan = []
 
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const found = val('article') ? null : urlArg ? findArticleFile(urlArg, root) : null
+const articleFile = val('article') ?? (found && path.join(root, found))
+const diff = articleFile ? parseDifferentiation(fs.readFileSync(articleFile, 'utf8')) : null
+const protection = found ? protectionFor(found, root) : null
+
 console.log(`\nQuery coverage: ${urlArg ? origin + pagePath : htmlFile}`)
 console.log(`${queries.length} queries · locales: ${locales.join(', ')}${minImpr ? ` · min impressions ${minImpr}` : ''}`)
+if (diff?.originalSource) console.log(`original source: ${diff.originalSource}`)
+if (protection) console.log(`PROTECTED until ${protection.until} (${protection.reason}): do not change title, description or content. No fix plan will be written.`)
 
 // Line iterator (not rl.question) so piped input and TTY input behave the same.
 const rl = interactive ? readline.createInterface({ input: stdin, terminal: false }) : null
@@ -315,6 +347,9 @@ for (const loc of locales) {
   console.log(`  title (${page.title.length}/${BUDGET[loc][0]}): ${page.title}`)
   console.log(`  h1: ${page.h1 || '(none)'}  ·  h2: ${page.h2.length}  ·  faq: ${page.faq.length}  ·  img alts: ${page.alts.length}`)
   if (!page.hasMain) console.log('  note: no <main> element found; lead/H1 parsed from the whole document')
+  const difference = differentiation(diff, loc, page, slug)
+  if (difference) console.log(`  ${difference.text}`)
+  if (difference?.gap) gapCount++
   if (!mine.length) { console.log('  no queries apply to this locale'); continue }
 
   console.log('\n  | grade | query | impr | pos | where found | missing terms |')
@@ -344,7 +379,7 @@ for (const loc of locales) {
       else if (ans && ans !== 'r') chosen = props.filter((p) => ans.split(/[ ,]+/).includes(p.id.toLowerCase())).map((p) => p.id)
       confirmed = chosen.length > 0
     }
-    if (writePlan && chosen.length) plan.push({ loc, url, query: row.query, grade: g.grade, row, items: props.filter((p) => chosen.includes(p.id)), confirmed })
+    if (writePlan && !protection && chosen.length) plan.push({ loc, url, query: row.query, grade: g.grade, row, items: props.filter((p) => chosen.includes(p.id)), confirmed })
   }
 }
 rl?.close()

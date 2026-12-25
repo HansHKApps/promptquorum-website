@@ -22,6 +22,7 @@
  * New article files are not logged (nothing to compare against).
  * Dry run unless --write.
  */
+import { parseDifferentiation } from './article-differentiation.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
@@ -139,11 +140,13 @@ for (const line of diff) {
     if (!fields.length) continue
     const slug = (loc === 'en' ? '' : `/${loc}`) + `/${m[1]}/${m[2]}`
     if (alreadyLogged.has(slugKey(slug))) { skippedLogged++; continue }
+    const angle = parseDifferentiation(git('show', `${head}:${file}`)).nugget?.angle
     newEntries.push({
       id: crypto.randomUUID(),
       slug,
       date: new Date().toISOString(),
       fields,
+      ...(angle ? { angle } : {}),
       reason: `Auto-logged from article diff ${base.slice(0, 9)}..${head === 'HEAD' ? 'HEAD' : head.slice(0, 9)}. Baseline is filled later from GSC history (seo-baseline-fill).`,
       baseline: null,
       deployedAt: null,
