@@ -909,6 +909,7 @@ import { article as a_open_design_review } from './articles/open-design-review'
 import { article as a_opencodereview_review } from './articles/opencodereview-review'
 import { article as a_oh_my_pi_review } from './articles/oh-my-pi-review'
 import { article as a_aionui_review } from './articles/aionui-review'
+import { article as a_prefy_review } from './articles/prefy-review'
 import { article as a_tradingagents_review } from './articles/tradingagents-review'
 import { article as a_headroom_review } from './articles/headroom-review'
 import { article as a_graphify_review } from './articles/graphify-review'
@@ -2106,6 +2107,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'opencodereview-review': a_opencodereview_review,
   'oh-my-pi-review': a_oh_my_pi_review,
   'aionui-review': a_aionui_review,
+  'prefy-review': a_prefy_review,
   'tradingagents-review': a_tradingagents_review,
   'headroom-review': a_headroom_review,
   'graphify-review': a_graphify_review,

@@ -794,6 +794,7 @@ import { app as app_open_design } from './apps/open-design'
 import { app as app_opencodereview } from './apps/opencodereview'
 import { app as app_oh_my_pi } from './apps/oh-my-pi'
 import { app as app_aionui } from './apps/aionui'
+import { app as app_prefy } from './apps/prefy'
 import { app as app_tradingagents } from './apps/tradingagents'
 import { app as app_headroom } from './apps/headroom'
 import { app as app_graphify } from './apps/graphify'
@@ -1827,6 +1828,7 @@ export const localAiApps: ToolRecord[] = [
   app_opencodereview,
   app_oh_my_pi,
   app_aionui,
+  app_prefy,
   app_tradingagents,
   app_headroom,
   app_graphify,
