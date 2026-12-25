@@ -164,6 +164,13 @@ const COLUMN_KEY: Record<string, CompareUiKey> = {
   tableExtraction: 'colTableExtraction',
   boundingBoxes: 'colBoundingBoxes',
   languageBindings: 'colLanguageBindings',
+  upscaling: 'colUpscaling',
+  denoise: 'colDenoise',
+  backgroundRemoval: 'colBackgroundRemoval',
+  faceTools: 'colFaceTools',
+  objectRemoval: 'colObjectRemoval',
+  batch: 'colBatch',
+  hostPlugin: 'colHostPlugin',
 }
 const SEGMENT_KEY: Record<string, CompareUiKey> = {
   'text-to-speech': 'segTts',
@@ -238,6 +245,7 @@ function commonCell(t: ToolRecord, key: string, cs: CompareStrings): string {
 }
 
 function inSegment(t: ToolRecord, seg: CompareSegment): boolean {
+  if (seg.tools) return seg.tools.includes(t.slug)
   return t.categories.some((c) => seg.subs.includes(c)) && (!seg.interfaces || t.interfaces.some((i) => seg.interfaces!.includes(i)))
 }
 
@@ -247,24 +255,25 @@ function publishedGuideSlug(group: CategoryGroupKey): string | null {
   return slug && POWER_LLM_PUBLISHED_SLUGS.has(slug) ? slug : null
 }
 
-export function buildCategoryCompareData(group: CategoryGroupKey, lang: Language | string = 'en'): CategoryCompareData {
-  const cs = compareStrings(lang)
-  const segments: CompareSegmentData[] = COMPARE_SEGMENTS[group].map((seg) => {
-    const columns: CompareColumn[] = [
-      ...COMMON_COLUMNS.map((c) => ({ key: c.key, label: COLUMN_KEY[c.key] ? cs[COLUMN_KEY[c.key]] : c.label })),
-      ...seg.attributes.map((a) => ({ key: a.key, label: COLUMN_KEY[a.key] ? cs[COLUMN_KEY[a.key]] : a.label })),
-    ]
-    const rows: CompareRow[] = localAiApps
-      .filter((t) => inSegment(t, seg) && reviewUrlSlug(t))
-      .sort((a, b) => a.name.localeCompare(b.name))
-      .map((t) => {
-        const cells: Record<string, string> = {}
-        for (const c of COMMON_COLUMNS) cells[c.key] = commonCell(t, c.key, cs)
-        for (const a of seg.attributes) cells[a.key] = valueCell(t.compare?.[a.key], cs)
-        return { slug: t.slug, name: t.name, url: t.url, reviewPath: reviewPath(t), siteUrl: t.url ? `https://${t.url}` : null, cells }
-      })
-    return { key: seg.key, label: SEGMENT_KEY[seg.key] ? cs[SEGMENT_KEY[seg.key]] : seg.label, columns, rows }
-  })
+function segmentData(seg: CompareSegment, cs: CompareStrings): CompareSegmentData {
+  const columns: CompareColumn[] = [
+    ...COMMON_COLUMNS.map((c) => ({ key: c.key, label: COLUMN_KEY[c.key] ? cs[COLUMN_KEY[c.key]] : c.label })),
+    ...seg.attributes.map((a) => ({ key: a.key, label: COLUMN_KEY[a.key] ? cs[COLUMN_KEY[a.key]] : a.label })),
+  ]
+  const rows: CompareRow[] = localAiApps
+    .filter((t) => inSegment(t, seg) && reviewUrlSlug(t))
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((t) => {
+      const cells: Record<string, string> = {}
+      for (const c of COMMON_COLUMNS) cells[c.key] = commonCell(t, c.key, cs)
+      for (const a of seg.attributes) cells[a.key] = valueCell(t.compare?.[a.key], cs)
+      return { slug: t.slug, name: t.name, url: t.url, reviewPath: reviewPath(t), siteUrl: t.url ? `https://${t.url}` : null, cells }
+    })
+  const key = seg.labelKey ?? SEGMENT_KEY[seg.key]
+  return { key: seg.key, label: key ? cs[key] : seg.label, columns, rows }
+}
+
+function compareData(group: CategoryGroupKey, segs: CompareSegment[], articleSlug: string | null, label: string, cs: CompareStrings): CategoryCompareData {
   return {
     group,
     ui: {
@@ -282,10 +291,33 @@ export function buildCategoryCompareData(group: CategoryGroupKey, lang: Language
       selectAtLeastTwo: cs.selectAtLeastTwo,
       readFullComparison: cs.readFullComparison,
     },
-    label: groupLabel(group, lang),
-    articleSlug: publishedGuideSlug(group),
-    segments,
+    label,
+    articleSlug,
+    segments: segs.map((seg) => segmentData(seg, cs)),
   }
+}
+
+/** The group guide: every segment of the group that has no topic page of its own. */
+export function buildCategoryCompareData(group: CategoryGroupKey, lang: Language | string = 'en'): CategoryCompareData {
+  return compareData(group, COMPARE_SEGMENTS[group].filter((s) => !s.article), publishedGuideSlug(group), groupLabel(group, lang), compareStrings(lang))
+}
+
+/** A topic comparison page (a segment with `article`), or undefined when `slug` is not one. */
+export function buildArticleCompareData(slug: string, lang: Language | string = 'en'): CategoryCompareData | undefined {
+  const cs = compareStrings(lang)
+  for (const group of Object.keys(COMPARE_SEGMENTS) as CategoryGroupKey[]) {
+    const segs = COMPARE_SEGMENTS[group].filter((s) => s.article === slug)
+    if (segs.length === 0) continue
+    const first = segs[0]!
+    return compareData(group, segs, POWER_LLM_PUBLISHED_SLUGS.has(slug) ? slug : null, first.labelKey ? cs[first.labelKey] : first.label, cs)
+  }
+  return undefined
+}
+
+/** Any segment of a group by key, topic-page segments included (for the list helpers below). */
+function segmentRows(group: CategoryGroupKey, segmentKey: string): CompareRow[] {
+  const seg = COMPARE_SEGMENTS[group].find((s) => s.key === segmentKey)
+  return seg ? segmentData(seg, compareStrings('en')).rows : []
 }
 
 /**
@@ -347,8 +379,7 @@ export function compareSegmentAttrCounts(group: CategoryGroupKey): Record<string
  */
 export function compareToolsByLicense(group: CategoryGroupKey, segmentKey: string, licenses: string[], lang: Language | string = 'en'): string {
   const bySlug = new Map(localAiApps.map((t) => [t.slug, t]))
-  const seg = buildCategoryCompareData(group, 'en').segments.find((s) => s.key === segmentKey)
-  const rows = (seg?.rows ?? []).filter((r) => {
+  const rows = segmentRows(group, segmentKey).filter((r) => {
     const t = bySlug.get(r.slug)
     return !!t && !!t.license && t.license !== 'TODO' && licenses.includes(normalizeLicenseLabel(t.license))
   })
@@ -364,8 +395,7 @@ export function compareToolsByLicense(group: CategoryGroupKey, segmentKey: strin
  */
 export function compareToolsByAttr(group: CategoryGroupKey, segmentKey: string, attrKey: string, lang: Language | string = 'en'): string {
   const bySlug = new Map(localAiApps.map((t) => [t.slug, t]))
-  const seg = buildCategoryCompareData(group, 'en').segments.find((s) => s.key === segmentKey)
-  const rows = (seg?.rows ?? []).filter((r) => bySlug.get(r.slug)?.compare?.[attrKey] === true)
+  const rows = segmentRows(group, segmentKey).filter((r) => bySlug.get(r.slug)?.compare?.[attrKey] === true)
   const prefix = lang === 'en' ? '' : `/${lang}`
   return formatToolList(rows.map((r) => (r.reviewPath ? `[${r.name}](${prefix}${r.reviewPath})` : r.name)), lang)
 }
@@ -395,7 +425,7 @@ export function compareGroupTotal(group: CategoryGroupKey): number {
 /** Groups that have at least one comparison segment defined (the homepage tool only offers these). */
 export function getComparableGroups(lang: Language | string = 'en'): CategoryCompareData[] {
   return (Object.keys(COMPARE_SEGMENTS) as CategoryGroupKey[])
-    .filter((g) => COMPARE_SEGMENTS[g].length > 0)
+    .filter((g) => COMPARE_SEGMENTS[g].some((s) => !s.article))
     .map((g) => buildCategoryCompareData(g, lang))
 }
 
@@ -418,7 +448,9 @@ export function getCategoryLinksForReview(
   const guides: { label: string; slug: string | null }[] = []
   let siblings: { name: string; reviewPath: string }[] = []
   for (const group of Object.keys(COMPARE_SEGMENTS) as CategoryGroupKey[]) {
-    const seg = COMPARE_SEGMENTS[group].find((s) => inSegment(tool, s))
+    const matching = COMPARE_SEGMENTS[group].filter((s) => inSegment(tool, s))
+    // A topic page that names the tool replaces the group guide of that group.
+    const seg = matching.find((s) => s.article) ?? matching[0]
     if (!seg) continue
     // Sibling reviews come from the first matching segment only (the FeatureAppPost "Competitors" cap of 4).
     if (guides.length === 0) {
@@ -428,8 +460,10 @@ export function getCategoryLinksForReview(
         .slice(0, 4)
         .map((t) => ({ name: t.name, reviewPath: reviewPath(t)! }))
     }
-    const segLabel = SEGMENT_KEY[seg.key] ? cs[SEGMENT_KEY[seg.key]] : seg.label
-    guides.push({ label: `${groupLabel(group, lang)} — ${segLabel}`, slug: publishedGuideSlug(group) })
+    const labelKey = seg.labelKey ?? SEGMENT_KEY[seg.key]
+    const segLabel = labelKey ? cs[labelKey] : seg.label
+    const slug = seg.article ? (POWER_LLM_PUBLISHED_SLUGS.has(seg.article) ? seg.article : null) : publishedGuideSlug(group)
+    guides.push({ label: seg.article ? segLabel : `${groupLabel(group, lang)} — ${segLabel}`, slug })
   }
   if (guides.length === 0) return null
   return {
@@ -437,4 +471,21 @@ export function getCategoryLinksForReview(
     siblings,
     ui: { blockTitle: cs.blockTitle, blockComparedIn: cs.blockComparedIn, blockCategory: cs.blockCategory, blockAlsoReviewed: cs.blockAlsoReviewed },
   }
+}
+
+/**
+ * Tools of one comparison tab with the given price, as the same localized linked list as compareToolsByAttr
+ * (empty string when there are none).
+ */
+export function compareToolsByPrice(group: CategoryGroupKey, segmentKey: string, price: 'free' | 'freemium' | 'paid', lang: Language | string = 'en'): string {
+  const bySlug = new Map(localAiApps.map((t) => [t.slug, t]))
+  const rows = segmentRows(group, segmentKey).filter((r) => bySlug.get(r.slug)?.price === price)
+  const prefix = lang === 'en' ? '' : `/${lang}`
+  return formatToolList(rows.map((r) => (r.reviewPath ? `[${r.name}](${prefix}${r.reviewPath})` : r.name)), lang)
+}
+
+/** Every tool of one comparison tab with its last upstream update (ISO date or null), in table order. */
+export function compareSegmentTools(group: CategoryGroupKey, segmentKey: string): { name: string; reviewPath: string | null; lastUpdate: string | null }[] {
+  const bySlug = new Map(localAiApps.map((t) => [t.slug, t]))
+  return segmentRows(group, segmentKey).map((r) => ({ name: r.name, reviewPath: r.reviewPath, lastUpdate: bySlug.get(r.slug)?.lastUpstreamUpdate ?? null }))
 }

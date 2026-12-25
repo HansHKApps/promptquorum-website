@@ -7556,7 +7556,7 @@
       "images": []
     },
     "vast-ai-review": {
-      "dateModified": "2026-12-23",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-11-22",
       "hasSections": true,
@@ -9396,6 +9396,24 @@
       ],
       "images": []
     },
+    "local-ai-photo-editing-upscaling-compared": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "local-pdf-parsers-compared": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
@@ -9757,7 +9775,7 @@
       "images": []
     },
     "pocketpal-ai-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -10009,7 +10027,7 @@
       "images": []
     },
     "koboldcpp-review": {
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10387,7 +10405,7 @@
       "images": []
     },
     "stableswarmui-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -10675,7 +10693,7 @@
       "images": []
     },
     "swerve-ai-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -14041,7 +14059,7 @@
       "images": []
     },
     "strata-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-10-23",
       "hasSections": true,
@@ -16057,7 +16075,7 @@
       "images": []
     },
     "tgpt-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -16327,7 +16345,7 @@
       "images": []
     },
     "rakugo-review": {
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-12-16",
       "hasSections": true,
@@ -16795,7 +16813,7 @@
       "images": []
     },
     "stable-diffusion-forge-review": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-24",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,

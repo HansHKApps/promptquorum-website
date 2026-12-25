@@ -4,7 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 
-export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing"] as const
+export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin"] as const
 export type CompareUiKey = (typeof COMPARE_UI_KEYS)[number]
 export type CompareStrings = Record<CompareUiKey, string>
 
@@ -156,7 +156,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "Table extraction",
     "colBoundingBoxes": "Bounding boxes / coordinates",
     "colLanguageBindings": "Language bindings",
-    "segDocParsing": "Document parsing & OCR"
+    "segDocParsing": "Document parsing & OCR",
+    "segPhotoEdit": "Photo editing & upscaling",
+    "colUpscaling": "Upscaling",
+    "colDenoise": "Noise reduction",
+    "colBackgroundRemoval": "Background removal",
+    "colFaceTools": "Face restore or enhance",
+    "colObjectRemoval": "Object removal",
+    "colBatch": "Batch processing",
+    "colHostPlugin": "Plug-in for other editors"
   },
   "de": {
     "tool": "Werkzeug",
@@ -305,7 +313,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "Tabellenextraktion",
     "colBoundingBoxes": "Begrenzungsrahmen / Koordinaten",
     "colLanguageBindings": "Sprachanbindungen",
-    "segDocParsing": "Dokumentenanalyse & OCR"
+    "segDocParsing": "Dokumentenanalyse & OCR",
+    "segPhotoEdit": "Fotobearbeitung & Upscaling",
+    "colUpscaling": "Hochskalieren",
+    "colDenoise": "Rauschminderung",
+    "colBackgroundRemoval": "Hintergrundentfernung",
+    "colFaceTools": "Gesichter restaurieren/verbessern",
+    "colObjectRemoval": "Objekte entfernen",
+    "colBatch": "Stapelverarbeitung",
+    "colHostPlugin": "Plug-in für andere Editoren"
   },
   "fr": {
     "tool": "Outil",
@@ -454,7 +470,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "Extraction de tableaux",
     "colBoundingBoxes": "Cadres de délimitation / coordonnées",
     "colLanguageBindings": "Liaisons de langage",
-    "segDocParsing": "Analyse de documents et OCR"
+    "segDocParsing": "Analyse de documents et OCR",
+    "segPhotoEdit": "Retouche photo et upscaling",
+    "colUpscaling": "Agrandissement",
+    "colDenoise": "Réduction du bruit",
+    "colBackgroundRemoval": "Suppression d’arrière-plan",
+    "colFaceTools": "Restauration des visages",
+    "colObjectRemoval": "Suppression d’objets",
+    "colBatch": "Traitement par lot",
+    "colHostPlugin": "Plug-in pour d’autres éditeurs"
   },
   "es": {
     "tool": "Herramienta",
@@ -603,7 +627,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "Extracción de tablas",
     "colBoundingBoxes": "Cuadros delimitadores / coordenadas",
     "colLanguageBindings": "Bindings de lenguaje",
-    "segDocParsing": "Análisis de documentos y OCR"
+    "segDocParsing": "Análisis de documentos y OCR",
+    "segPhotoEdit": "Edición de fotos y escalado",
+    "colUpscaling": "Ampliación",
+    "colDenoise": "Reducción de ruido",
+    "colBackgroundRemoval": "Eliminación de fondo",
+    "colFaceTools": "Restauración de rostros",
+    "colObjectRemoval": "Eliminación de objetos",
+    "colBatch": "Procesamiento por lotes",
+    "colHostPlugin": "Plugin para otros editores"
   },
   "ja": {
     "tool": "ツール",
@@ -752,7 +784,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "表の抽出",
     "colBoundingBoxes": "バウンディングボックス / 座標",
     "colLanguageBindings": "言語バインディング",
-    "segDocParsing": "ドキュメント解析・OCR"
+    "segDocParsing": "ドキュメント解析・OCR",
+    "segPhotoEdit": "写真編集＆アップスケーリング",
+    "colUpscaling": "アップスケール",
+    "colDenoise": "ノイズ除去",
+    "colBackgroundRemoval": "背景削除",
+    "colFaceTools": "顔の復元・補正",
+    "colObjectRemoval": "オブジェクト消去",
+    "colBatch": "一括処理",
+    "colHostPlugin": "他のエディタ用プラグイン"
   },
   "zh": {
     "tool": "工具",
@@ -901,7 +941,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "表格提取",
     "colBoundingBoxes": "边界框 / 坐标",
     "colLanguageBindings": "语言绑定",
-    "segDocParsing": "文档解析与 OCR"
+    "segDocParsing": "文档解析与 OCR",
+    "segPhotoEdit": "照片编辑与画质放大",
+    "colUpscaling": "画质放大",
+    "colDenoise": "降噪",
+    "colBackgroundRemoval": "背景移除",
+    "colFaceTools": "人脸修复/增强",
+    "colObjectRemoval": "物体移除",
+    "colBatch": "批量处理",
+    "colHostPlugin": "其他编辑器插件"
   },
   "pt": {
     "tool": "Ferramenta",
@@ -1050,7 +1098,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "Extração de tabelas",
     "colBoundingBoxes": "Caixas delimitadoras / coordenadas",
     "colLanguageBindings": "Bindings de linguagem",
-    "segDocParsing": "Análise de documentos e OCR"
+    "segDocParsing": "Análise de documentos e OCR",
+    "segPhotoEdit": "Edição de fotos e upscaling",
+    "colUpscaling": "Ampliação",
+    "colDenoise": "Redução de ruído",
+    "colBackgroundRemoval": "Remoção de fundo",
+    "colFaceTools": "Restauração de rostos",
+    "colObjectRemoval": "Remoção de objetos",
+    "colBatch": "Processamento em lote",
+    "colHostPlugin": "Plugin para outros editores"
   },
   "ar": {
     "tool": "الأداة",
@@ -1199,7 +1255,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "استخراج الجداول",
     "colBoundingBoxes": "مربعات الإحاطة / الإحداثيات",
     "colLanguageBindings": "ربط اللغات",
-    "segDocParsing": "تحليل المستندات و OCR"
+    "segDocParsing": "تحليل المستندات و OCR",
+    "segPhotoEdit": "تحرير الصور ورفع الدقة",
+    "colUpscaling": "رفع الدقة",
+    "colDenoise": "تقليل التشويش",
+    "colBackgroundRemoval": "إزالة الخلفية",
+    "colFaceTools": "ترميم الوجوه أو تحسينها",
+    "colObjectRemoval": "إزالة العناصر",
+    "colBatch": "المعالجة الدفعية",
+    "colHostPlugin": "إضافة لمحررات أخرى"
   },
   "ko": {
     "tool": "도구",
@@ -1348,7 +1412,15 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colTableExtraction": "표 추출",
     "colBoundingBoxes": "경계 상자 / 좌표",
     "colLanguageBindings": "언어 바인딩",
-    "segDocParsing": "문서 파싱 및 OCR"
+    "segDocParsing": "문서 파싱 및 OCR",
+    "segPhotoEdit": "사진 편집 및 업스케일링",
+    "colUpscaling": "업스케일링",
+    "colDenoise": "노이즈 제거",
+    "colBackgroundRemoval": "배경 제거",
+    "colFaceTools": "얼굴 복원·보정",
+    "colObjectRemoval": "객체 제거",
+    "colBatch": "일괄 처리",
+    "colHostPlugin": "다른 편집기용 플러그인"
   }
 }
 

@@ -57,5 +57,7 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'unbagrnd-review',
   verdict: 'Best for people who want a focused, free background remover that, according to its maker, keeps images on their own device and runs on macOS (Apple Silicon), Windows, Linux or Android; limited by a young single-developer project, unsigned installers, a website whose download buttons lag behind the newest release, no privacy policy or company details, and privacy and quality claims that PromptQuorum has not tested.',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { backgroundRemoval: true, batch: true },
   lastVerifiedDate: '2026-12-24',
 }

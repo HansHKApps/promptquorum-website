@@ -60,6 +60,8 @@ export const app: ToolRecord = {
   },
   verdict:
     'Best for photographers on Mac or Windows who want one subscription app for denoising, sharpening, face recovery and upscaling that Topaz Labs says can render on their own computer, with the option to use its cloud; limits: closed source, subscription only with monthly licence checks, a few generative models that are offered in the cloud, no published statement on what happens to cloud-rendered images, and PromptQuorum did not test anything hands-on.',
+  // Photo comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true, denoise: true, faceTools: true, objectRemoval: true, hostPlugin: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-17', // Topaz Photo v1.8.3 release post, read 2026-12-24
   lastUpstreamUpdateSource: 'https://community.topazlabs.com/t/topaz-photo-v1-8-3/106217',

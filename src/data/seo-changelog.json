@@ -141698,5 +141698,25 @@
       "t14": "2027-01-08",
       "t28": "2027-01-22"
     }
+  },
+  {
+    "id": "6764f3e6-9efc-4e53-a30b-bd82228d469b",
+    "slug": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "date": "2026-12-25T06:51:27.844Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Photo Editing and Upscaling Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (12 photo editing and upscaling apps)",
+    "queries": [
+      "local ai photo upscaler",
+      "upscayl vs topaz gigapixel",
+      "offline ai photo editor"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

@@ -11,6 +11,7 @@
 // with no segments yet render only the common columns until their pilot defines them.
 
 import type { CategoryGroupKey, CategorySubKey, InterfaceKey } from './categories'
+import type { CompareUiKey } from '../compare-i18n'
 
 export type CompareAttributeKind = 'boolean' | 'text' | 'number' | 'list'
 
@@ -39,6 +40,15 @@ export interface CompareSegment {
   subs: CategorySubKey[]
   /** Optional: also require the tool to be delivered through one of these interfaces (desktop/mobile/web/cli/…). */
   interfaces?: InterfaceKey[]
+  /**
+   * Slug of a topic comparison page of its own (2026-12-25). Such a segment is NOT part of the group guide:
+   * it renders only on that page, and cards and reviews of its tools link there.
+   */
+  article?: string
+  /** With `article`: the exact tool slugs the page compares (the owner's list), instead of selecting by `subs`. */
+  tools?: string[]
+  /** With `article`: key of the localized segment label in compare-i18n.ts. */
+  labelKey?: CompareUiKey
   attributes: CompareAttribute[]
 }
 
@@ -112,6 +122,23 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // Pilot 2. Editing & upscaling (Real-ESRGAN, FunClip) is intentionally not a segment: two unrelated
   // tools with nothing in common to compare. Tools without their own review are not in the table.
   'images-video': [
+    {
+      key: 'photo-editing',
+      label: 'Photo editing & upscaling',
+      subs: ['editing-upscaling'],
+      article: 'local-ai-photo-editing-upscaling-compared',
+      tools: ['ai-cutoutwerk', 'alh-pro', 'chainner', 'localsr', 'luminar-neo', 'pcai-photo-retouch', 'pixelmator-pro', 'real-esrgan', 'topaz-gigapixel', 'topaz-photo', 'unbagrnd', 'upscayl'],
+      labelKey: 'segPhotoEdit',
+      attributes: [
+        { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },
+        { key: 'denoise', label: 'Noise reduction', kind: 'boolean' },
+        { key: 'backgroundRemoval', label: 'Background removal', kind: 'boolean' },
+        { key: 'faceTools', label: 'Face restore or enhance', kind: 'boolean' },
+        { key: 'objectRemoval', label: 'Object removal', kind: 'boolean' },
+        { key: 'batch', label: 'Batch processing', kind: 'boolean' },
+        { key: 'hostPlugin', label: 'Plug-in for other editors', kind: 'boolean' },
+      ],
+    },
     {
       key: 'image-video-generation',
       label: 'Image & video generation',

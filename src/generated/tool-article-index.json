@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 532,
+    "totalCount": 533,
     "capped": true
   },
   "llama.cpp": {
@@ -97,9 +97,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "koboldcpp-review",
+        "title": "KoboldCpp Review: One File, No Install, Built for Roleplay",
+        "url": "/power-local-llm/koboldcpp-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "recursechat-review",
         "title": "RecurseChat Review: Mac Chat App With a llama.cpp Engine and Cloud Provider Options",
         "url": "/power-local-llm/recursechat-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "strata-review",
+        "title": "Strata Review: A 125B-Parameter Open Model on a Gaming PC",
+        "url": "/power-local-llm/strata-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
@@ -148,22 +164,6 @@
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "loci-ai-review-offline-local-ai",
-        "title": "Loci AI Review (2026): Offline AI for iPhone, Android, iPad, Mac and Windows",
-        "url": "/power-local-llm/loci-ai-review-offline-local-ai",
         "dateModified": "2026-12-23",
         "tier": "about"
       }
@@ -646,7 +646,7 @@
         "slug": "koboldcpp-review",
         "title": "KoboldCpp Review: One File, No Install, Built for Roleplay",
         "url": "/power-local-llm/koboldcpp-review",
-        "dateModified": "2026-12-15",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -722,7 +722,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Llamafile": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 255,
+    "totalCount": 256,
     "capped": true
   },
   "Atomic Chat": {
@@ -1454,6 +1454,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "swerve-ai-review",
+        "title": "Swerve Review: AI Story and Character Chat for iPhone and Android",
+        "url": "/power-local-llm/swerve-ai-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "sillytavern-review",
         "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
@@ -1466,14 +1474,6 @@
         "slug": "agnai-review",
         "title": "Agnai Review: Self-Hostable AI Roleplay Chat",
         "url": "/power-local-llm/agnai-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swerve-ai-review",
-        "title": "Swerve Review: AI Story and Character Chat for iPhone",
-        "url": "/power-local-llm/swerve-ai-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
@@ -2487,6 +2487,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "rakugo-review",
+        "title": "Rakugo Review: Roleplay Chat in the Browser for SillyTavern Cards",
+        "url": "/power-local-llm/rakugo-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "rin-chat-review",
         "title": "Rin Chat Review: Free Desktop App for AI Roleplay and Character Chat",
         "url": "/power-local-llm/rin-chat-review",
@@ -2499,14 +2507,6 @@
         "title": "Castmates Review: Offline AI Character Chat for iPhone",
         "url": "/power-local-llm/castmates-review",
         "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "rakugo-review",
-        "title": "Rakugo Review: Roleplay Chat in the Browser for SillyTavern Cards",
-        "url": "/power-local-llm/rakugo-review",
-        "dateModified": "2026-12-16",
         "tier": "about"
       },
       {
@@ -3611,18 +3611,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "shell-gpt-review",
-        "title": "shell-gpt (sgpt) Review: AI Shell Commands, One Keystroke Away",
-        "url": "/power-local-llm/shell-gpt-review",
-        "dateModified": "2026-12-13",
+        "slug": "tgpt-review",
+        "title": "tgpt Review: AI in Your Terminal, No API Key Required",
+        "url": "/power-local-llm/tgpt-review",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "tgpt-review",
-        "title": "tgpt Review: AI in Your Terminal, No API Key Required",
-        "url": "/power-local-llm/tgpt-review",
-        "dateModified": "2026-12-12",
+        "slug": "shell-gpt-review",
+        "title": "shell-gpt (sgpt) Review: AI Shell Commands, One Keystroke Away",
+        "url": "/power-local-llm/shell-gpt-review",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -3636,7 +3636,7 @@
         "slug": "tgpt-review",
         "title": "tgpt Review: AI in Your Terminal, No API Key Required",
         "url": "/power-local-llm/tgpt-review",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -5382,7 +5382,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 28,
+    "totalCount": 27,
     "capped": true
   },
   "OpenHuman": {
@@ -5498,7 +5498,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 14,
     "capped": true
   },
   "Msty Go": {
@@ -5787,17 +5787,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "kuku-review",
-        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
-        "url": "/power-local-llm/kuku-review",
+        "slug": "koboldcpp-review",
+        "title": "KoboldCpp Review: One File, No Install, Built for Roleplay",
+        "url": "/power-local-llm/koboldcpp-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "libre-webui-review",
-        "title": "Libre WebUI Review: Self-Hosted Chat Workspace for Ollama",
-        "url": "/power-local-llm/libre-webui-review",
+        "slug": "kuku-review",
+        "title": "Kuku Review: Mac Markdown Notes With Gemini AI Chat and Meeting Notes",
+        "url": "/power-local-llm/kuku-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
@@ -6472,7 +6472,7 @@
         "slug": "pocketpal-ai-review",
         "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
         "url": "/power-local-llm/pocketpal-ai-review",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -7145,6 +7145,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pocketpal-ai-review",
+        "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
+        "url": "/power-local-llm/pocketpal-ai-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "on-device-ai-review",
         "title": "On Device AI Review: 200+ Local Models for iPhone, iPad, Mac",
         "url": "/power-local-llm/on-device-ai-review",
@@ -7168,7 +7176,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Liquid Apollo": {
@@ -7521,6 +7529,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stable-diffusion-forge-review",
+        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
+        "url": "/power-local-llm/stable-diffusion-forge-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "amuse-review",
         "title": "Amuse Review: Free Local AI Studio for Images, Video, Music and Text on Windows",
         "url": "/power-local-llm/amuse-review",
@@ -7566,22 +7590,6 @@
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "haplo-ai-review",
-        "title": "Haplo AI Review: Offline Chat and Image App for iPhone and Mac",
-        "url": "/power-local-llm/haplo-ai-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lekh-ai-review",
-        "title": "Lekh AI Review: On-Device AI Chat, Image Tools and a Local API Server for iPhone and iPad",
-        "url": "/power-local-llm/lekh-ai-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
     "totalCount": 45,
@@ -7602,6 +7610,22 @@
         "slug": "stability-matrix-review",
         "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
         "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stable-diffusion-forge-review",
+        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
+        "url": "/power-local-llm/stable-diffusion-forge-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
@@ -7652,22 +7676,6 @@
         "url": "/power-local-llm/pixlstash-review",
         "dateModified": "2026-12-18",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "spiritbox-ultimate-review",
-        "title": "SpiritBox Ultimate Review: Windows Early Access Local AI App",
-        "url": "/power-local-llm/spiritbox-ultimate-review",
-        "dateModified": "2026-12-15",
-        "tier": "about"
       }
     ],
     "totalCount": 33,
@@ -7688,6 +7696,22 @@
         "slug": "stability-matrix-review",
         "title": "Stability Matrix Review: Free Package Manager and Launcher for Local Stable Diffusion UIs",
         "url": "/power-local-llm/stability-matrix-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stable-diffusion-forge-review",
+        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
+        "url": "/power-local-llm/stable-diffusion-forge-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-24",
         "tier": "about"
       },
@@ -7717,14 +7741,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "controlnet-review",
         "title": "ControlNet Review: Structural Control for Stable Diffusion",
         "url": "/power-local-llm/controlnet-review",
@@ -7744,14 +7760,6 @@
         "slug": "stable-diffusion-review",
         "title": "Stable Diffusion Review: Free Local Text-to-Image Models",
         "url": "/power-local-llm/stable-diffusion-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -7793,6 +7801,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stableswarmui-review",
+        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
+        "url": "/power-local-llm/stableswarmui-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
@@ -7825,14 +7841,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "comfyui-review",
         "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
         "url": "/power-local-llm/comfyui-review",
@@ -7841,18 +7849,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-image-generation-vs-cloud",
-        "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
-        "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
-        "dateModified": "2026-12-23",
+        "slug": "stable-diffusion-forge-review",
+        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
+        "url": "/power-local-llm/stable-diffusion-forge-review",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
+        "slug": "local-ai-image-generation-vs-cloud",
+        "title": "Local AI Images Are Free. Cloud AI Images Are Instant. Your GPU Decides.",
+        "url": "/power-local-llm/local-ai-image-generation-vs-cloud",
+        "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
@@ -7866,7 +7874,7 @@
         "slug": "stableswarmui-review",
         "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
         "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -7893,6 +7901,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stable-diffusion-forge-review",
+        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
+        "url": "/power-local-llm/stable-diffusion-forge-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "animatediff-video-generation-guide-2026",
         "title": "AnimateDiff Guide 2026: Animate Any Stable Diffusion Model",
         "url": "/power-local-llm/animatediff-video-generation-guide",
@@ -7905,14 +7921,6 @@
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-12-23",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
         "tier": "about"
       },
       {
@@ -7979,6 +7987,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -8018,7 +8034,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "AnimateDiff": {
@@ -8583,6 +8599,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "swerve-ai-review",
+        "title": "Swerve Review: AI Story and Character Chat for iPhone and Android",
+        "url": "/power-local-llm/swerve-ai-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -8644,14 +8668,6 @@
         "url": "/power-local-llm/castmates-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chapper-review",
-        "title": "Chapper Review: AI & LM Studio Client for iPhone, iPad, and Mac",
-        "url": "/power-local-llm/chapper-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
     "totalCount": 13,
@@ -8665,6 +8681,14 @@
         "title": "RisuAI Review: Open-Source Roleplay Chat Client",
         "url": "/power-local-llm/risuai-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "swerve-ai-review",
+        "title": "Swerve Review: AI Story and Character Chat for iPhone and Android",
+        "url": "/power-local-llm/swerve-ai-review",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -8709,14 +8733,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "swerve-ai-review",
-        "title": "Swerve Review: AI Story and Character Chat for iPhone",
-        "url": "/power-local-llm/swerve-ai-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "backyard-ai-review-local-roleplay-2026",
         "title": "Backyard AI Review: Local AI Character Chat and Roleplay",
         "url": "/power-local-llm/backyard-ai-review-local-roleplay",
@@ -8733,10 +8749,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-23",
+        "slug": "rakugo-review",
+        "title": "Rakugo Review: Roleplay Chat in the Browser for SillyTavern Cards",
+        "url": "/power-local-llm/rakugo-review",
+        "dateModified": "2026-12-24",
         "tier": "mentioned"
       }
     ],
@@ -8750,7 +8766,7 @@
         "slug": "rakugo-review",
         "title": "Rakugo Review: Roleplay Chat in the Browser for SillyTavern Cards",
         "url": "/power-local-llm/rakugo-review",
-        "dateModified": "2026-12-16",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -9167,6 +9183,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tgpt-review",
+        "title": "tgpt Review: AI in Your Terminal, No API Key Required",
+        "url": "/power-local-llm/tgpt-review",
+        "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "aqbot-review",
         "title": "AQBot Review: Desktop AI Client With Agents and a Local API Gateway",
         "url": "/power-local-llm/aqbot-review",
@@ -9227,14 +9251,6 @@
         "title": "Ollama Review: The One-Command Local LLM Runtime",
         "url": "/power-local-llm/ollama-review",
         "dateModified": "2026-12-15",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "blackbox-ai-cli-review",
-        "title": "Blackbox AI CLI Review: A Multi-Agent Terminal Tool, Fact-Checked",
-        "url": "/power-local-llm/blackbox-ai-cli-review",
-        "dateModified": "2026-12-13",
         "tier": "about"
       }
     ],
@@ -10932,7 +10948,7 @@
         "slug": "strata-review",
         "title": "Strata Review: A 125B-Parameter Open Model on a Gaming PC",
         "url": "/power-local-llm/strata-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -11353,6 +11369,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictate-keyboard-review",
         "title": "Dictate Keyboard Review: Open-Source Android Voice Typing",
         "url": "/power-local-llm/dictate-keyboard-review",
@@ -11385,38 +11409,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pocketpal-ai-review",
+        "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
+        "url": "/power-local-llm/pocketpal-ai-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "rakugo-review",
+        "title": "Rakugo Review: Roleplay Chat in the Browser for SillyTavern Cards",
+        "url": "/power-local-llm/rakugo-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "speakoflow-review",
         "title": "SpeakoFlow Review: Open-Source Dictation and Voice Assistant",
         "url": "/power-local-llm/speakoflow-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "chatbox-review",
-        "title": "Chatbox Review: Free, Open-Source AI Chat Client for Desktop, Web and Mobile",
-        "url": "/local-llms/chatbox-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "loci-ai-review-offline-local-ai",
-        "title": "Loci AI Review (2026): Offline AI for iPhone, Android, iPad, Mac and Windows",
-        "url": "/power-local-llm/loci-ai-review-offline-local-ai",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "FluidVoice": {
@@ -15819,6 +15835,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -15880,17 +15904,9 @@
         "url": "/power-local-llm/frona-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gamestringer-review",
-        "title": "GameStringer Review: AI Game Translation App With Ollama or Cloud Providers",
-        "url": "/power-local-llm/gamestringer-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 372,
+    "totalCount": 373,
     "capped": true
   },
   "Qdrant": {
@@ -16200,7 +16216,7 @@
         "slug": "stable-diffusion-forge-review",
         "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
         "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-12-18",
+        "dateModified": "2026-12-24",
         "tier": "about"
       },
       {
@@ -16591,6 +16607,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -16598,7 +16622,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "OpenMontage": {
@@ -17571,6 +17595,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "on1-photo-raw-review",
         "title": "ON1 Photo RAW Review: AI RAW Editor for Mac and Windows",
         "url": "/power-local-llm/on1-photo-raw-review",
@@ -17578,7 +17610,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Aftershoot": {
@@ -17615,6 +17647,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "photomator-review",
         "title": "Photomator Review: Photo Editor With ML Tools for Mac, iPhone and iPad",
         "url": "/power-local-llm/photomator-review",
@@ -17622,7 +17662,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "ON1 Photo RAW": {
@@ -19045,6 +19085,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-video-review",
         "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
         "url": "/power-local-llm/topaz-video-review",
@@ -19052,7 +19100,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Upscayl": {
@@ -19063,6 +19111,14 @@
         "title": "Upscayl Review: Free Open-Source Desktop Image Upscaler for Local AI",
         "url": "/power-local-llm/upscayl-review",
         "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
         "tier": "about"
       },
       {
@@ -19090,7 +19146,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Topaz Gigapixel": {
@@ -19101,6 +19157,14 @@
         "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
         "url": "/power-local-llm/topaz-gigapixel-review",
         "dateModified": "2026-12-24",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
         "tier": "about"
       },
       {
@@ -19120,7 +19184,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "unbagrnd": {
@@ -19132,9 +19196,17 @@
         "url": "/power-local-llm/unbagrnd-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "ALH Pro": {
@@ -19149,6 +19221,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-gigapixel-review",
         "title": "Topaz Gigapixel Review: Paid Image Upscaler With Optional Cloud Rendering",
         "url": "/power-local-llm/topaz-gigapixel-review",
@@ -19156,7 +19236,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Phosphene": {
@@ -20311,6 +20391,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-video-review",
         "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
         "url": "/power-local-llm/topaz-video-review",
@@ -20326,7 +20414,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Mercury CLI": {
@@ -20643,6 +20731,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -20658,7 +20754,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Topaz Video": {
@@ -22023,6 +22119,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -22030,7 +22134,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Honey LLM": {
@@ -23771,6 +23875,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "stable-diffusion-forge-review",
+        "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
+        "url": "/power-local-llm/stable-diffusion-forge-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "utsuwa-review",
         "title": "Utsuwa Review: Open-Source AI Companion with a 3D Avatar, Voice and Memory",
         "url": "/power-local-llm/utsuwa-review",
@@ -23822,14 +23934,6 @@
         "slug": "papersgpt-review",
         "title": "PapersGPT Review: Zotero AI Plugin for PDF Chat, Library Search and MCP",
         "url": "/power-local-llm/papersgpt-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "tabpilot-review",
-        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
-        "url": "/power-local-llm/tabpilot-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
