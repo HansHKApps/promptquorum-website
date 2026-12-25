@@ -1102,6 +1102,37 @@ import { article as a_arcreel_review } from './articles/arcreel-review'
 import { article as a_open_multi_agent_review } from './articles/open-multi-agent-review'
 import { article as a_dossier_review } from './articles/dossier-review'
 import { article as a_autorag_review } from './articles/autorag-review'
+import { article as a_lean_ctx_review } from './articles/lean-ctx-review'
+import { article as a_reme_review } from './articles/reme-review'
+import { article as a_memmachine_review } from './articles/memmachine-review'
+import { article as a_mcp_memory_service_review } from './articles/mcp-memory-service-review'
+import { article as a_ctranslate2_review } from './articles/ctranslate2-review'
+import { article as a_fastflowlm_review } from './articles/fastflowlm-review'
+import { article as a_roboflow_inference_review } from './articles/roboflow-inference-review'
+import { article as a_mercury_agent_review } from './articles/mercury-agent-review'
+import { article as a_nanocoder_review } from './articles/nanocoder-review'
+import { article as a_zoo_code_review } from './articles/zoo-code-review'
+import { article as a_paca_review } from './articles/paca-review'
+import { article as a_future_agi_review } from './articles/future-agi-review'
+import { article as a_langwatch_review } from './articles/langwatch-review'
+import { article as a_openlit_review } from './articles/openlit-review'
+import { article as a_nono_review } from './articles/nono-review'
+import { article as a_whispering_review } from './articles/whispering-review'
+import { article as a_openless_review } from './articles/openless-review'
+import { article as a_freeflow_review } from './articles/freeflow-review'
+import { article as a_openoats_review } from './articles/openoats-review'
+import { article as a_morphik_core_review } from './articles/morphik-core-review'
+import { article as a_vexa_review } from './articles/vexa-review'
+import { article as a_bionic_gpt_review } from './articles/bionic-gpt-review'
+import { article as a_ltx_desktop_review } from './articles/ltx-desktop-review'
+import { article as a_mike_review } from './articles/mike-review'
+import { article as a_lichtfeld_studio_review } from './articles/lichtfeld-studio-review'
+import { article as a_clearcam_review } from './articles/clearcam-review'
+import { article as a_manga_image_translator_review } from './articles/manga-image-translator-review'
+import { article as a_openutau_review } from './articles/openutau-review'
+import { article as a_autosubs_review } from './articles/autosubs-review'
+import { article as a_neuralnote_review } from './articles/neuralnote-review'
+import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2241,6 +2272,37 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'open-multi-agent-review': a_open_multi_agent_review,
   'dossier-review': a_dossier_review,
   'autorag-review': a_autorag_review,
+  'lean-ctx-review': a_lean_ctx_review,
+  'reme-review': a_reme_review,
+  'memmachine-review': a_memmachine_review,
+  'mcp-memory-service-review': a_mcp_memory_service_review,
+  'ctranslate2-review': a_ctranslate2_review,
+  'fastflowlm-review': a_fastflowlm_review,
+  'roboflow-inference-review': a_roboflow_inference_review,
+  'mercury-agent-review': a_mercury_agent_review,
+  'nanocoder-review': a_nanocoder_review,
+  'zoo-code-review': a_zoo_code_review,
+  'paca-review': a_paca_review,
+  'future-agi-review': a_future_agi_review,
+  'langwatch-review': a_langwatch_review,
+  'openlit-review': a_openlit_review,
+  'nono-review': a_nono_review,
+  'whispering-review': a_whispering_review,
+  'openless-review': a_openless_review,
+  'freeflow-review': a_freeflow_review,
+  'openoats-review': a_openoats_review,
+  'morphik-core-review': a_morphik_core_review,
+  'vexa-review': a_vexa_review,
+  'bionic-gpt-review': a_bionic_gpt_review,
+  'ltx-desktop-review': a_ltx_desktop_review,
+  'mike-review': a_mike_review,
+  'lichtfeld-studio-review': a_lichtfeld_studio_review,
+  'clearcam-review': a_clearcam_review,
+  'manga-image-translator-review': a_manga_image_translator_review,
+  'openutau-review': a_openutau_review,
+  'autosubs-review': a_autosubs_review,
+  'neuralnote-review': a_neuralnote_review,
+  'vieneu-tts-review': a_vieneu_tts_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
