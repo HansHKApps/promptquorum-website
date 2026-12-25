@@ -7375,7 +7375,7 @@
     "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 beginner local LLMs ranked: Llama 3.2 3B (2.5 GB), Phi-4 Mini (strong reasoning), Gemma 4 E2B (~5 GB, among the faster options), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, one Ollama command.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7384,7 +7384,7 @@
     "title": "Beste Einsteiger-LLMs 2026: 4GB & 8GB RAM Modelle (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 Einsteiger-LLMs: Llama 3.2 3B (2,5 GB), Phi-4 Mini (starke Logik), Gemma 4 E2B (~5 GB, unter den schnelleren Optionen), Llama 3.1 8B, Qwen3 8B. Alle mit 4–8 GB RAM, ein Ollama-Befehl.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7393,7 +7393,7 @@
     "title": "Meilleurs LLMs débutants 2026 : Modèles 4GB & 8GB RAM classés (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 LLMs locaux pour débutants : Llama 3.2 3B (2,5 Go), Phi-4 Mini (bon raisonnement), Gemma 4 E2B (~5 Go, parmi les options les plus rapides), Llama 3.1 8B, Qwen3 8B. 4–8 Go RAM via Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7402,7 +7402,7 @@
     "title": "2026年初心者向けローカルLLM：4GB & 8GB RAM完全比較ガイド（Llama、Phi、Gemma、Qwen）",
     "excerpt": "初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7411,7 +7411,7 @@
     "title": "2026年初学者最佳本地LLM：4GB & 8GB内存模型完整评测（Llama、Phi、Gemma、Qwen）",
     "excerpt": "5款入门本地LLM评测：Llama 3.2 3B（2.5GB）、Phi-4 Mini（推理能力较强）、Gemma 4 E2B（~5GB，速度较快的选择之一）、Llama 3.1 8B、Qwen3 8B。4–8GB内存，一条Ollama命令即可运行。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7420,7 +7420,7 @@
     "title": "Mejores LLMs locales para principiantes 2026: Modelos de 4 GB y 8 GB de RAM (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 LLMs locales para principiantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (buen razonamiento), Gemma 4 E2B (~5 GB, entre las opciones más rápidas), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, un comando Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7429,7 +7429,7 @@
     "title": "Melhores LLMs locais para iniciantes 2026: modelos de 4 GB e 8 GB de RAM",
     "excerpt": "5 LLMs locais para iniciantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (bom raciocínio), Gemma 4 E2B (entre as opções mais rápidas). Todos com 4–8 GB RAM via Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7438,7 +7438,7 @@
     "title": "أفضل نماذج ⁨LLM⁩ المحلية للمبتدئين ⁨2026⁩: نماذج بذاكرة ⁨4 GB⁩ و⁨8 GB⁩ (⁨Llama⁩ وPhi وGemma وQwen)",
     "excerpt": "⁨5⁩ نماذج ⁨LLM⁩ للمبتدئين: ⁨Llama 3.2 3B⁩ (⁨2.5GB⁩)، ⁨Phi-4 Mini⁩ استدلال قوي، ⁨Gemma 4 E2B⁩ من الخيارات الأسرع. كلها بـ ⁨4⁩–⁨8GB RAM⁩ وأمر ⁨Ollama⁩ واحد.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7447,7 +7447,7 @@
     "title": "2026년 초보자 입문 로컬 LLM: 4GB & 8GB RAM 모델 완전 비교 (Llama, Phi, Gemma, Qwen)",
     "excerpt": "로컬 AI·로컬 LLM 추천 순위: Llama 3.2 3B(2.5GB), Phi-4 Mini(2.5GB), Gemma 4 E2B(~5GB), Qwen3 8B. 모델 종류별 RAM 사양과 성능 비교, Ollama 명령어까지.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7697,81 +7697,81 @@
   {
     "lang": "en",
     "title": "Local LLM Security and Privacy Checklist: 12 Steps to a Safe Setup",
-    "excerpt": "Is LM Studio safe? What LM Studio, Ollama, Jan and GPT4All send, the llama.cpp CVE-2026-43632 flaw, the Ollama CVE-2026-7482 fix and a 12-step checklist.",
+    "excerpt": "LM Studio is safe for prompt privacy: per its policy, chats stay on your device. Limits: untrusted models, open API ports. 12-step checklist and CVE fixes.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Checkliste für Sicherheit und Datenschutz bei lokalen LLMs: 12 Schritte zu einem sicheren Setup",
-    "excerpt": "Ist LM Studio sicher? LLM lokal absichern: Was Tools senden, llama.cpp-Lücke CVE-2026-43632, Ollama-Fix CVE-2026-7482, Checkliste mit 12 Schritten.",
+    "excerpt": "LM Studio ist für Prompts sicher: laut Datenschutzerklärung bleiben Chats auf dem Gerät. Grenzen: unsichere Modelle, offene API. 12-Schritte-Checkliste.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Liste de Contrôle Sécurité et Confidentialité des LLM Locaux : 12 Étapes pour une Configuration Sûre",
-    "excerpt": "LM Studio est-il sûr ? Et Ollama ? Checklist en 12 étapes : ce que chaque outil envoie, correctif Ollama CVE-2026-7482, télémétrie et port 11434.",
+    "excerpt": "LM Studio est sûr pour vos prompts : selon sa politique, les chats restent sur l'appareil. Limites : modèles douteux, API exposée. Checklist en 12 étapes.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルLLMセキュリティ&プライバシーチェックリスト：12ステップで安全なセットアップを実現",
-    "excerpt": "LM Studioは安全？ローカルLLMのセキュリティ対策と危険性を12項目で解説。各ツールの通信内容、llama.cppとOllamaの脆弱性、ポート11434の保護を確認できます。",
+    "excerpt": "LM Studioはプロンプトのプライバシー面では安全です。ポリシー上、チャットは端末内に留まります。残るリスクは信頼できないモデル、公開API、古い版。12項目の対策を解説。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "本地LLM安全与隐私检查清单：12个步骤实现安全设置",
-    "excerpt": "LM Studio和Ollama安全吗？本地LLM安全12步检查清单：各工具发送哪些数据、Ollama CVE-2026-7482修复、遥测设置与端口11434隔离。",
+    "excerpt": "就提示隐私而言，LM Studio是安全的：据其隐私政策，聊天留在本机。局限：不可信的模型文件、暴露的API、过时的应用版本。附12步安全检查清单。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Lista de Verificación de Seguridad y Privacidad para LLMs Locales: 12 Pasos para una Configuración Segura",
-    "excerpt": "¿Es seguro LM Studio? LLM privado y seguro: qué envía cada herramienta, fallo de llama.cpp CVE-2026-43632, parche CVE-2026-7482 y checklist de 12 pasos.",
+    "excerpt": "LM Studio es seguro para tus prompts: según su política, los chats siguen en tu equipo. Límites: modelos dudosos, API expuesta. Checklist de 12 pasos.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Lista de Verificação de Segurança e Privacidade para LLMs Locais: 12 Passos para uma Configuração Segura",
-    "excerpt": "O LM Studio é seguro? E o Ollama? Checklist de 12 passos: o que cada ferramenta envia, a correção do CVE-2026-7482 do Ollama, telemetria e porta 11434.",
+    "excerpt": "O LM Studio é seguro para seus prompts: segundo a política, chats ficam no aparelho. Limites: modelos duvidosos, API exposta. Checklist de 12 passos.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "قائمة التحقق من الأمان والخصوصية لنماذج ⁨LLM⁩ المحلية: ⁨12⁩ خطوة لإعداد آمن",
-    "excerpt": "هل ⁨LM Studio⁩ آمن؟ وهل ⁨Ollama⁩ آمن؟ قائمة من ⁨12⁩ خطوة: ما ترسله كل أداة، إصلاح ⁨CVE-2026-7482⁩، القياس عن بُعد والمنفذ ⁨11434⁩.",
+    "excerpt": "LM Studio آمن لخصوصية المطالبات: وفق سياسته، تبقى المحادثات على جهازك. الحدود: نماذج غير موثوقة ومنافذ API مفتوحة. قائمة من 12 خطوة.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 LLM 보안 및 개인정보 체크리스트: 안전한 설정을 위한 12단계",
-    "excerpt": "LM Studio는 안전한가? 로컬 LLM 보안 체크리스트 12단계: 도구별 전송 데이터, llama.cpp·Ollama 취약점, 노출된 API, 텔레메트리, 거버넌스 문서화.",
+    "excerpt": "LM Studio는 프롬프트 개인정보 보호 측면에서 안전합니다. 방침상 채팅은 기기에 남습니다. 위험: 비신뢰 모델, 노출된 API. 12단계 체크리스트.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
@@ -8104,7 +8104,7 @@
     "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Qwen3.8 27B is the best local coding LLM for a 24 GB GPU (18 GB, 61.7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 and Qwen3 8B by VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8113,7 +8113,7 @@
     "title": "Beste lokale LLMs für Programmierung 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Welches lokale LLM für Coding? Qwen3.8 27B für 24-GB-GPUs (18 GB, 61,7 SWE-bench Pro). Lokale KI-Modelle zum Programmieren nach VRAM im Vergleich.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8122,7 +8122,7 @@
     "title": "Meilleurs LLM locaux pour coder en 2026 : Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Qwen3.8 27B est le meilleur LLM local pour coder sur un GPU de 24 Go (18 Go, 61,7 SWE-bench Pro). Comparez Devstral Small 2, Laguna XS 2.1 et Qwen3 8B par VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8131,7 +8131,7 @@
     "title": "2026年コーディング向け最高のローカルLLM：Qwen3.8 27B・Devstral・Laguna",
     "excerpt": "Qwen3.8 27Bは24GB GPU向けの最高のローカルコーディングLLM（18GB、SWE-bench Pro 61.7）。Devstral Small 2、Laguna XS 2.1、Qwen3 8BをVRAM別に比較。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8140,7 +8140,7 @@
     "title": "2026年最佳本地编程LLM：Qwen3.8 27B、Devstral、Laguna",
     "excerpt": "Qwen3.8 27B是24GB显卡上最佳的本地编程LLM（18GB，SWE-bench Pro 61.7）。按显存对比Devstral Small 2、Laguna XS 2.1与Qwen3 8B。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8149,7 +8149,7 @@
     "title": "Mejores LLMs locales para programar 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "¿Qué IA local usar para programar? Qwen3.8 27B en una GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compara Devstral Small 2, Laguna XS 2.1 y Qwen3 8B.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8158,7 +8158,7 @@
     "title": "Melhores LLMs locais para programar em 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "O Qwen3.8 27B é o melhor LLM local para programar em uma GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 e Qwen3 8B por VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8167,7 +8167,7 @@
     "title": "أفضل نماذج LLM المحلية للبرمجة 2026: Qwen3.8 27B وDevstral وLaguna",
     "excerpt": "Qwen3.8 27B هو أفضل LLM محلي للبرمجة على GPU بسعة 24 GB (18 GB، و61.7 في SWE-bench Pro). قارن Devstral Small 2 وLaguna XS 2.1 وQwen3 8B حسب VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8176,7 +8176,7 @@
     "title": "2026 코딩용 최고의 로컬 LLM: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Qwen3.8 27B는 24GB GPU용 최고의 로컬 코딩 LLM입니다(18GB, SWE-bench Pro 61.7). Devstral Small 2, Laguna XS 2.1, Qwen3 8B를 VRAM별로 비교하세요.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8426,81 +8426,81 @@
   {
     "lang": "en",
     "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_0, Q5_K_M and Q8_0 compare by VRAM needs.",
+    "excerpt": "Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_K_XL, Q4_0, Q5_K_M and Q8_0 compare by VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "LLM-Quantisierung erklärt: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "LLM-Quantisierung einfach erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell. Der Qualitäts-Kompromiss und der Vergleich mit Q4_K_S, Q5_K_M und Q8_0 nach VRAM.",
+    "excerpt": "LLM-Quantisierung erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell. Qualitäts-Kompromiss und Vergleich von Q4_K_S, Q4_K_XL, Q5_K_M und Q8_0 nach VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Quantification LLM expliquée : Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B. Compromis de qualité et comparatif avec Q4_K_S, Q5_K_M et Q8_0 selon la VRAM.",
+    "excerpt": "Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B. Compromis de qualité et comparatif Q4_K_S, Q4_K_XL, Q5_K_M et Q8_0 selon la VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "LLM量子化を解説：Q4_K_M vs Q4_0 vs Q8_0（2026）",
-    "excerpt": "LLMの量子化とは何かを解説。Q4_K_M、Q5_K_M、Q8_0などの種類を7BモデルのVRAM使用量と品質低下で比較し、量子化レベルの選び方を紹介します。",
+    "excerpt": "LLMの量子化とは何かを解説。Q4_K_M、Q4_K_S、Q4_K_XL、Q5_K_M、Q8_0などを7BモデルのVRAM使用量と品質低下で比較し、選び方を紹介します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "LLM量化详解：Q4_K_M vs Q4_0 vs Q8_0（2026）",
-    "excerpt": "Q4_K_M vs Q4_0、Q4_K_M vs Q4_K_S、Q8_0 vs Q4_K_M 以及 Q8_0 vs Q8_K_XL 全面对比。位数、每7B的VRAM、质量损失，以及2026年应为您的VRAM选择哪种GGUF量化。",
+    "excerpt": "Q4_K_M、Q4_K_S、Q4_K_XL、Q8_0 与 Q8_K_XL 对比：位数、每7B的VRAM、质量损失，以及2026年应按VRAM选择哪种GGUF量化。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Cuantización de LLM explicada: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M vs Q4_0, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M y Q8_0 vs Q8_K_XL comparados. Bits, VRAM por 7B, pérdida de calidad y qué cuantización GGUF elegir para tu VRAM en 2026.",
+    "excerpt": "Q4_K_M vs Q4_0, Q4_K_S, Q4_K_XL y Q8_0 vs Q8_K_XL: bits, VRAM por 7B, pérdida de calidad y qué cuantización GGUF elegir para tu VRAM en 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Quantização de LLM explicada: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M vs Q4_0, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M e Q8_0 vs Q8_K_XL comparados. Bits, VRAM por 7B, perda de qualidade e qual quant GGUF escolher para sua VRAM em 2026.",
+    "excerpt": "Q4_K_M vs Q4_0, Q4_K_S, Q4_K_XL e Q8_0 vs Q8_K_XL: bits, VRAM por 7B, perda de qualidade e qual quant GGUF escolher para a sua VRAM em 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "شرح تكميم ⁨LLM⁩: ⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨0⁩ مقابل ⁨Q8⁩_⁨0⁩ (⁨2026⁩)",
-    "excerpt": "مقارنة ⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨0⁩ و⁨Q8⁩_⁨0⁩ و⁨Q4⁩_⁨K⁩_⁨S⁩: البتات و⁨VRAM⁩ لكل ⁨7B⁩ وفقدان الجودة، وأي تكميم ⁨GGUF⁩ تختار لذاكرة ⁨VRAM⁩ لديك في ⁨2026⁩.",
+    "excerpt": "مقارنة ⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨K⁩_⁨S⁩ و⁨Q4⁩_⁨K⁩_⁨XL⁩ و⁨Q8⁩_⁨0⁩: البتات و⁨VRAM⁩ لكل ⁨7B⁩ وفقدان الجودة، وأي تكميم ⁨GGUF⁩ تختار لذاكرة ⁨VRAM⁩ لديك.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "LLM 양자화 완전 해설: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "LLM 양자화란 무엇인지 정리합니다. Q4_K_M 뜻, 4비트와 Q8_0의 차이, 7B 모델별 VRAM과 품질 손실, 본인 VRAM에 맞는 GGUF 선택법.",
+    "excerpt": "LLM 양자화란 무엇인지 정리합니다. Q4_K_M 뜻, Q4_K_S·Q4_K_XL·Q8_0 비교, 7B 모델별 VRAM과 품질 손실, 본인 VRAM에 맞는 GGUF 선택법.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
@@ -8750,7 +8750,7 @@
   {
     "lang": "en",
     "title": "Local LLM Model Updates 2026: Every Major Open-Weight Release This Year",
-    "excerpt": "Local LLM model updates 2026: every major open-weight release tracked, including Qwen3.8-27B (Aug 2026), with specs, benchmarks, and Ollama availability.",
+    "excerpt": "Local LLM model updates 2026: major open-weight releases, including Qwen4-35B-A3B and Nemotron 3.5 Lightning, with specs, benchmarks and Ollama status.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/local-llms/local-llm-model-updates-2026",
@@ -8759,7 +8759,7 @@
   {
     "lang": "de",
     "title": "Lokale LLM-Modell-Updates 2026: Alle großen Open-Weight-Releases dieses Jahr",
-    "excerpt": "Lokale LLM-Modell-Updates 2026: wichtige Open-Weight-Releases wie Qwen3.8-27B und Gemma 4 mit Spezifikationen, Benchmarks und Ollama-Verfügbarkeit.",
+    "excerpt": "Lokale LLM-Updates 2026: Open-Weight-Releases wie Qwen4-35B-A3B und Nemotron 3.5 Lightning mit Spezifikationen, Benchmarks und Ollama-Verfügbarkeit.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/de/local-llms/local-llm-model-updates-2026",
@@ -8768,7 +8768,7 @@
   {
     "lang": "fr",
     "title": "Mises à jour des LLM locaux 2026 : Chaque release open-weight majeure de l'année",
-    "excerpt": "Modèles LLM locaux 2026 : les grandes sorties open-weight comme Qwen3.8-27B et Gemma 4, avec spécifications, benchmarks et disponibilité sur Ollama.",
+    "excerpt": "LLM locaux 2026 : les sorties open-weight comme Qwen4-35B-A3B et Nemotron 3.5 Lightning, avec spécifications, benchmarks et disponibilité sur Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/fr/local-llms/local-llm-model-updates-2026",
@@ -8777,7 +8777,7 @@
   {
     "lang": "ja",
     "title": "ローカルLLMモデルアップデート2026年：すべての大型オープンウェイトリリース",
-    "excerpt": "ローカルLLMモデル更新2026：Qwen3.8-27Bをはじめとする主要なオープンウェイトリリースを、仕様・ベンチマーク・Ollama対応状況とあわせて追跡し一覧で紹介します。",
+    "excerpt": "ローカルLLMモデル更新2026：Qwen4-35B-A3BやNemotron 3.5 Lightningなど主要なオープンウェイトリリースを、仕様・ベンチマーク・Ollama対応状況とあわせて追跡します。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ja/local-llms/local-llm-model-updates-2026",
@@ -8786,7 +8786,7 @@
   {
     "lang": "zh",
     "title": "本地LLM模型更新2026年：所有大型开源权重发布",
-    "excerpt": "本地LLM模型更新2026：追踪Qwen3.8-27B、Gemma 4等主要开放权重模型的发布时间，汇总关键规格、厂商公布的基准测试成绩以及在Ollama上的可用情况，便于快速对比选型。",
+    "excerpt": "本地LLM模型更新2026：追踪Qwen4-35B-A3B、Nemotron 3.5 Lightning等主要开放权重模型的发布，汇总关键规格、厂商公布的基准测试成绩及Ollama可用情况。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/zh/local-llms/local-llm-model-updates-2026",
@@ -8795,7 +8795,7 @@
   {
     "lang": "es",
     "title": "Actualizaciones de modelos LLM locales 2026: Todos los lanzamientos open-weight importantes del año",
-    "excerpt": "Actualizaciones de modelos LLM locales 2026: todos los lanzamientos open-weight importantes con especificaciones, benchmarks y disponibilidad en Ollama.",
+    "excerpt": "Modelos LLM locales 2026: lanzamientos open-weight como Qwen4-35B-A3B y Nemotron 3.5 Lightning, con especificaciones, benchmarks y estado en Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/es/local-llms/local-llm-model-updates-2026",
@@ -8804,7 +8804,7 @@
   {
     "lang": "pt",
     "title": "Atualizações de modelos LLM locais 2026: Todos os grandes lançamentos open-weight do ano",
-    "excerpt": "Atualizações de modelos LLM locais 2026: todos os grandes lançamentos open-weight com especificações, benchmarks e disponibilidade no Ollama.",
+    "excerpt": "Modelos LLM locais 2026: lançamentos open-weight como Qwen4-35B-A3B e Nemotron 3.5 Lightning, com especificações, benchmarks e status no Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/pt/local-llms/local-llm-model-updates-2026",
@@ -8813,7 +8813,7 @@
   {
     "lang": "ar",
     "title": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: جميع الإصدارات مفتوحة الأوزان المهمة في العام",
-    "excerpt": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: جميع الإصدارات مفتوحة الأوزان المهمة بالمواصفات ونتائج الاختبارات وتوافرها في ⁨Ollama⁩.",
+    "excerpt": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: أهم الإصدارات مفتوحة الأوزان، منها ⁨Qwen4-35B-A3B⁩ و⁨Nemotron 3.5 Lightning⁩، مع المواصفات وحالة ⁨Ollama⁩.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ar/local-llms/local-llm-model-updates-2026",
@@ -8822,7 +8822,7 @@
   {
     "lang": "ko",
     "title": "로컬 LLM 모델 업데이트 2026: 올해 출시된 주요 오픈 웨이트 모델 총정리",
-    "excerpt": "로컬 LLM 모델 업데이트 2026: 모든 주요 오픈 웨이트 출시를 사양, 벤치마크, Ollama 지원 여부와 함께 추적합니다.",
+    "excerpt": "로컬 LLM 모델 업데이트 2026: Qwen4-35B-A3B, Nemotron 3.5 Lightning 등 주요 오픈 웨이트 출시를 사양, 벤치마크, Ollama 지원 여부와 함께 추적합니다.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ko/local-llms/local-llm-model-updates-2026",
@@ -13531,7 +13531,7 @@
     "title": "Best Laptops for Running Local LLMs (2026)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at 45–60 tok/s and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13540,7 +13540,7 @@
     "title": "Beste leise Laptops für lokale LLMs (2026)",
     "excerpt": "MacBook Pro M5 Pro (2.499 $, 24 GB) führt Qwen3 14B mit 45–60 Tok/s leise aus. Windows: RTX 5080 (~2.990 $) oder günstiger RTX 5070 (~1.600 $).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13549,7 +13549,7 @@
     "title": "Meilleurs Ordinateurs Portables Silencieux pour LLM Locaux (2026)",
     "excerpt": "MacBook Pro M5 Pro (2 499 $, 24 Go) exécute Qwen3 14B à 45–60 tok/s et reste discret. Windows : RTX 5080 (~2 990 $) ou RTX 5070 (~1 600 $).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13558,7 +13558,7 @@
     "title": "ローカルLLM向け静音ベストノートパソコン(2026年)",
     "excerpt": "MacBook Pro M5 Pro($2,499、24 GB)はQwen3 14Bを45～60 tok/sで静かに実行。Windows: RTX 5080(～$2,990)か最安RTX 5070(～$1,600)。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13567,7 +13567,7 @@
     "title": "本地LLM最佳静音笔记本电脑(2026年)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) 以45–60 tok/s安静运行Qwen3 14B。Windows: RTX 5080 (~$2,990) 或RTX 5070 (~$1,600)。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13576,7 +13576,7 @@
     "title": "Mejores Laptops para LLMs Locales (2026)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) ejecuta Qwen3 14B a 45–60 tok/s y es silenciosa. Windows: RTX 5080 (~$2,990) o la económica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13585,7 +13585,7 @@
     "title": "Melhores Notebooks Silenciosos para LLMs Locais (2026)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) roda Qwen3 14B a 45–60 tok/s e é silencioso. Windows: RTX 5080 (~$2,990) ou a econômica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13594,7 +13594,7 @@
     "title": "أفضل أجهزة اللابتوب الهادئة لنماذج ⁨LLM⁩ المحلية ⁨2026⁩",
     "excerpt": "MacBook Pro M5 Pro ($2,499، 24 GB) يشغّل Qwen3 14B بسرعة 45–60 tok/s بهدوء. في Windows: ‏RTX 5080 (~$2,990) أو RTX 5070 الاقتصادي (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13603,7 +13603,7 @@
     "title": "로컬 LLM을 위한 최고의 저소음 노트북 (2026년)",
     "excerpt": "MacBook M5 Pro ($2,499, 24 GB): Qwen3 14B 45~60 tok/s, 저소음. Windows: RTX 5080 (~$2,990), RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -19361,81 +19361,81 @@
   {
     "lang": "en",
     "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-    "excerpt": "NVIDIA DGX Spark price: $4,699 list (2026-02-25), $6,950 reported for 128 GB (2026-10-03), $4,999 for 64 GB. Specs: GB10, 273 GB/s, 1.2 kg. Who it suits.",
+    "excerpt": "NVIDIA DGX Spark price: 128 GB Founders Edition $4,699 list, $6,950 reported in 2026; 64 GB from $4,999. Specs (GB10, 273 GB/s, 1.2 kg) and who it suits.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "NVIDIA DGX Spark Preis und Spezifikationen für lokale KI",
-    "excerpt": "NVIDIA DGX Spark Preis: 4.699 $ Listenpreis (2026-02-25), 6.950 $ für 128 GB gemeldet (2026-10-03), 64 GB ab 4.999 $. Specs: GB10, 273 GB/s.",
+    "excerpt": "NVIDIA DGX Spark Preis: 128 GB Founders Edition 4.699 $ Liste, 6.950 $ laut Berichten 2026; 64 GB ab 4.999 $. Specs (GB10, 273 GB/s) und für wen er passt.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "NVIDIA DGX Spark : prix et caractéristiques pour l'IA locale",
-    "excerpt": "NVIDIA DGX Spark : prix de liste $4,699 (2026-02-25), $6,950 signalé pour 128 Go (2026-10-03), 64 Go dès $4,999. Specs GB10, 273 Go/s, 1,2 kg.",
+    "excerpt": "NVIDIA DGX Spark prix : 128 Go Founders Edition $4,699 de liste, $6,950 signalé en 2026 ; 64 Go dès $4,999. Specs (GB10, 273 Go/s) et à qui il convient.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルAI向けNVIDIA DGX Sparkの価格と仕様",
-    "excerpt": "NVIDIA DGX Sparkの価格：Founders Editionは$4,699（2026-02-25）、128GB版は$6,950と報道（2026-10-03）、64GB版は$4,999から。",
+    "excerpt": "NVIDIA DGX Sparkの価格：128GB版は定価$4,699、2026年に$6,950と報道、64GB版は$4,999から。GB10の仕様と向いている人を解説。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "用于本地AI的NVIDIA DGX Spark价格与规格",
-    "excerpt": "NVIDIA DGX Spark价格：Founders Edition标价$4,699（2026-02-25），128 GB版据报道$6,950（2026-10-03），64 GB版$4,999起。含GB10规格。",
+    "excerpt": "NVIDIA DGX Spark价格：128 GB版标价$4,699，2026年据报道$6,950；64 GB版$4,999起。含GB10规格及适合人群。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "NVIDIA DGX Spark: precio y especificaciones para IA local",
-    "excerpt": "NVIDIA DGX Spark precio: $4,699 de lista (2026-02-25), $6,950 informado para 128 GB (2026-10-03) y 64 GB desde $4,999. Specs del GB10, 273 GB/s.",
+    "excerpt": "NVIDIA DGX Spark precio: 128 GB Founders Edition $4,699 de lista, $6,950 informado en 2026; 64 GB desde $4,999. Specs (GB10, 273 GB/s) y para quién es.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "NVIDIA DGX Spark: preço e especificações para IA local",
-    "excerpt": "NVIDIA DGX Spark preço: $4,699 de lista (2026-02-25), $6,950 reportado para 128 GB (2026-10-03) e 64 GB a partir de $4,999. Specs do GB10, 273 GB/s.",
+    "excerpt": "NVIDIA DGX Spark preço: 128 GB $4,699 de lista, $6,950 reportado em 2026; 64 GB a partir de $4,999. Specs (GB10, 273 GB/s) e para quem serve.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "سعر NVIDIA DGX Spark ومواصفاته للذكاء الاصطناعي المحلي",
-    "excerpt": "سعر NVIDIA DGX Spark: $4,699 لنسخة Founders Edition (2026-02-25)، وأُفيد بـ$6,950 لطراز 128 GB (2026-10-03)، و$4,999 لطراز 64 GB. مواصفات GB10.",
+    "excerpt": "سعر NVIDIA DGX Spark: طراز 128 GB بسعر قائمة $4,699 وأُفيد بـ$6,950 في 2026، وطراز 64 GB يبدأ من $4,999. المواصفات ولمن يناسب.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 AI용 NVIDIA DGX Spark 가격과 사양",
-    "excerpt": "NVIDIA DGX Spark 가격: Founders Edition $4,699(2026-02-25), 128GB $6,950 보도(2026-10-03), 64GB $4,999부터. GB10 사양.",
+    "excerpt": "NVIDIA DGX Spark 가격: 128GB 정가 $4,699, 2026년 $6,950 보도, 64GB는 $4,999부터. GB10 사양과 적합한 사용자.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19444,7 +19444,7 @@
     "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
     "excerpt": "AMD Ryzen AI Halo price: reported US prices $3,999 (128 GB, Ryzen AI Max+ 395) and $7,299.99 (192 GB, PRO 495) at Micro Center. Specs, review results.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19453,7 +19453,7 @@
     "title": "AMD Ryzen AI Halo Preis und Spezifikationen für lokale KI",
     "excerpt": "AMD Ryzen AI Halo Preis: gemeldete US-Preise 3.999 $ (128 GB, Ryzen AI Max+ 395) und 7.299,99 $ (192 GB, PRO 495) bei Micro Center. Specs und Tests.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19462,7 +19462,7 @@
     "title": "AMD Ryzen AI Halo : prix et caractéristiques pour l'IA locale",
     "excerpt": "AMD Ryzen AI Halo : prix US rapportés $3,999 (128 Go, Ryzen AI Max+ 395) et $7,299.99 (192 Go, PRO 495) chez Micro Center. Specs et résultats des tests.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19471,7 +19471,7 @@
     "title": "ローカルAI向けAMD Ryzen AI Haloの価格と仕様",
     "excerpt": "AMD Ryzen AI Haloの価格：報じられた米国価格は128GB版が$3,999、192GB版（PRO 495）が$7,299.99で、いずれもMicro Center。仕様とレビュー結果を整理しました。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19480,7 +19480,7 @@
     "title": "本地AI用AMD Ryzen AI Halo的价格与规格",
     "excerpt": "AMD Ryzen AI Halo价格：据报道，美国Micro Center售价为128 GB版$3,999、192 GB版（PRO 495）$7,299.99。含规格与独立评测结果。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19489,7 +19489,7 @@
     "title": "AMD Ryzen AI Halo: precio y especificaciones para IA local",
     "excerpt": "AMD Ryzen AI Halo precio: precios en EE. UU. informados de $3,999 (128 GB, Ryzen AI Max+ 395) y $7,299.99 (192 GB, PRO 495) en Micro Center. Specs.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19498,7 +19498,7 @@
     "title": "AMD Ryzen AI Halo: preço e especificações para IA local",
     "excerpt": "AMD Ryzen AI Halo preço: preços nos EUA reportados de $3,999 (128 GB, Ryzen AI Max+ 395) e $7,299.99 (192 GB, PRO 495) na Micro Center. Specs e análises.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19507,7 +19507,7 @@
     "title": "AMD Ryzen AI Halo للذكاء الاصطناعي المحلي: السعر والمواصفات",
     "excerpt": "سعر AMD Ryzen AI Halo: بحسب التقارير $3,999 لنسخة 128 GB بشريحة 395، و$7,299.99 لنسخة 192 GB بشريحة PRO 495، في Micro Center. المواصفات والمراجعات.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19516,7 +19516,7 @@
     "title": "로컬 AI용 AMD Ryzen AI Halo 가격과 사양",
     "excerpt": "AMD Ryzen AI Halo 가격: 보도된 미국 가격은 128GB $3,999, 192GB(PRO 495) $7,299.99, 모두 Micro Center 판매. 사양과 리뷰 결과.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -30055,7 +30055,7 @@
     "title": "Lemonade Review: AMD-Sponsored Local AI Server for NPU and GPU",
     "excerpt": "Lemonade (Apache 2.0) is an AMD-sponsored, open-source local AI server with an OpenAI-compatible API, optimized for Ryzen AI NPUs and Radeon GPUs. Verified specs for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30064,7 +30064,7 @@
     "title": "Lemonade Review: AMD-gesponserter lokaler KI-Server für NPU und GPU",
     "excerpt": "Lemonade (Apache 2.0) ist ein AMD-gesponserter, quelloffener lokaler KI-Server mit OpenAI-kompatibler API, optimiert für Ryzen-AI-NPUs und Radeon-GPUs. Geprüfte Angaben für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30073,7 +30073,7 @@
     "title": "Lemonade Review: le serveur d'IA local sponsorisé par AMD pour NPU et GPU",
     "excerpt": "Lemonade (Apache 2.0) est un serveur d'IA local open source sponsorisé par AMD, avec API compatible OpenAI, optimisé pour les NPU Ryzen AI et GPU Radeon. Fiche vérifiée 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30082,7 +30082,7 @@
     "title": "Lemonadeレビュー：NPUとGPU向けAMDスポンサーのローカルAIサーバー",
     "excerpt": "Lemonade（Apache 2.0）はAMDがスポンサーするオープンソースのローカルAIサーバーで、OpenAI互換APIを備え、Ryzen AI NPUとRadeon GPUに最適化。2026年時点の検証済み仕様。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30091,7 +30091,7 @@
     "title": "Lemonade评测：面向NPU和GPU的AMD赞助本地AI服务器",
     "excerpt": "Lemonade（Apache 2.0）是AMD赞助的开源本地AI服务器，具备OpenAI兼容API，针对Ryzen AI NPU和Radeon GPU优化。2026年验证规格。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30100,7 +30100,7 @@
     "title": "Lemonade Review: el servidor de IA local patrocinado por AMD para NPU y GPU",
     "excerpt": "Lemonade (Apache 2.0) es un servidor de IA local de código abierto patrocinado por AMD, con API compatible con OpenAI, optimizado para NPU Ryzen AI y GPU Radeon. Datos verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30109,7 +30109,7 @@
     "title": "Lemonade Review: o servidor de IA local patrocinado pela AMD para NPU e GPU",
     "excerpt": "Lemonade (Apache 2.0) é um servidor de IA local de código aberto patrocinado pela AMD, com API compatível com OpenAI, otimizado para NPUs Ryzen AI e GPUs Radeon. Especificações verificadas para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30118,7 +30118,7 @@
     "title": "مراجعة Lemonade: خادم الذكاء الاصطناعي المحلي المدعوم من AMD لوحدات NPU وGPU",
     "excerpt": "Lemonade (رخصة Apache 2.0) خادم ذكاء اصطناعي محلي مفتوح المصدر مدعوم من AMD، بواجهة برمجية متوافقة مع OpenAI، مُحسَّن لوحدات Ryzen AI NPU وبطاقات Radeon. مواصفات موثقة لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30127,7 +30127,7 @@
     "title": "Lemonade 리뷰: NPU와 GPU를 위한 AMD 후원 로컬 AI 서버",
     "excerpt": "Lemonade(Apache 2.0)는 AMD가 후원하는 오픈소스 로컬 AI 서버로, OpenAI 호환 API를 갖추고 Ryzen AI NPU와 Radeon GPU에 최적화되어 있습니다. 2026년 검증된 사양.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -98905,7 +98905,7 @@
     "title": "Best Zigbee & Thread USB Dongles for Home Assistant (2026)",
     "excerpt": "Best Zigbee and Thread USB dongles for Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE coordinators, current prices, and which one to buy.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98914,7 +98914,7 @@
     "title": "Die besten Zigbee- & Thread-USB-Dongles für Home Assistant (2026)",
     "excerpt": "Die besten Zigbee- und Thread-USB-Dongles für Home Assistant (2026): ZBT-2 vs. SONOFF vs. ConBee III vs. Ethernet/PoE-Koordinatoren, aktuelle Preise und Kaufempfehlung.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/de/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98923,7 +98923,7 @@
     "title": "Meilleurs dongles USB Zigbee & Thread pour Home Assistant (2026)",
     "excerpt": "Meilleurs dongles USB Zigbee et Thread pour Home Assistant (2026) : ZBT-2 vs SONOFF vs ConBee III vs coordinateurs Ethernet/PoE, prix actuels et lequel acheter.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/fr/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98932,7 +98932,7 @@
     "title": "Home Assistant向け最良のZigbee & Thread USBドングル(2026年版)",
     "excerpt": "Home Assistant向け最良のZigbee・Thread USBドングル(2026年版):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoEコーディネーター比較、現在の価格とおすすめ。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ja/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98941,7 +98941,7 @@
     "title": "Home Assistant最佳Zigbee与Thread USB加密狗指南(2026年)",
     "excerpt": "Home Assistant最佳Zigbee与Thread USB加密狗(2026年):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE协调器对比,当前价格与购买建议。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/zh/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98950,7 +98950,7 @@
     "title": "Los mejores dongles USB Zigbee y Thread para Home Assistant (2026)",
     "excerpt": "Los mejores dongles USB Zigbee y Thread para Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordinadores Ethernet/PoE, precios actuales y cuál comprar.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/es/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98959,7 +98959,7 @@
     "title": "Melhores dongles USB Zigbee e Thread para o Home Assistant (2026)",
     "excerpt": "Melhores dongles USB Zigbee e Thread para o Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordenadores Ethernet/PoE, preços atuais e qual comprar.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/pt/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98968,7 +98968,7 @@
     "title": "أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026)",
     "excerpt": "أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026): مقارنة ZBT-2 مقابل SONOFF مقابل ConBee III مقابل منسقات Ethernet/PoE، الأسعار الحالية وما الذي يجب شراؤه.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ar/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98977,7 +98977,7 @@
     "title": "Home Assistant를 위한 최고의 Zigbee & Thread USB 동글(2026년)",
     "excerpt": "Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글(2026년): ZBT-2 대 SONOFF 대 ConBee III 대 Ethernet/PoE 코디네이터 비교, 현재 가격 및 구매 추천.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ko/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
