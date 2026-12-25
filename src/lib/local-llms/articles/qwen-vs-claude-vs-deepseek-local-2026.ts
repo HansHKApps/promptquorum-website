@@ -2355,7 +2355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Qwen 3.6・Claude Sonnet 5・DeepSeek API比較：ローカルかクラウドか（2026年）',
       description: 'Qwen 3.6 27Bのローカル実行とClaude Sonnet 5、DeepSeek APIを比較。メーカー公表ベンチマーク、17GBのモデルサイズ、API料金、データの処理場所を2026年版で確認。',
       inLanguage: 'ja',
-      image: 'https://www.promptquorum.com/images/og-qwen-vs-claude-vs-deepseek.webp',
+      image: 'https://www.promptquorum.com/images/qwen-vs-claude-vs-deepseek-local-2026-overview-hero-ja.webp',
       datePublished: '2026-05-16',
       dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },

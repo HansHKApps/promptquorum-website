@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="system-ui,-apple-system,sans-serif">
+  <rect width="800" height="430" fill="#FFFFFF"/>
+  <text x="400" y="28" font-size="20" font-weight="700" fill="#1C1B1F" text-anchor="middle">로컬 코딩 모델을 고를 때 흔한 6가지 실수</text>
+  <line x1="18" y1="38" x2="782" y2="38" stroke="#E8DEF8" stroke-width="1.5"/>
+  <circle cx="38" cy="62" r="14" fill="#EA4335"/>
+  <text x="38" y="66" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="62" y="57" font-size="12" font-weight="700" fill="#1C1B1F">VRAM 여유가 아닌 리더보드 점수로 선택</text>
+  <text x="62" y="73" font-size="11" fill="#49454F">Q4_K_M에서 VRAM 여유가 2–4 GB 미만이면 디스크로 넘쳐 대화형 코딩이 불가능해집니다.</text>
+  <line x1="18" y1="88" x2="782" y2="88" stroke="#F7F2FA" stroke-width="1"/>
+  <circle cx="38" cy="109" r="14" fill="#EA4335"/>
+  <text x="38" y="113" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="62" y="104" font-size="12" font-weight="700" fill="#1C1B1F">표기된 컨텍스트 창을 실제 한계로 신뢰</text>
+  <text x="62" y="120" font-size="11" fill="#49454F">코딩 정확도는 표기치의 약 절반을 넘으면 떨어집니다. 실사용 창을 기준으로 계획하십시오.</text>
+  <line x1="18" y1="135" x2="782" y2="135" stroke="#F7F2FA" stroke-width="1"/>
+  <circle cx="38" cy="156" r="14" fill="#EA4335"/>
+  <text x="38" y="160" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="62" y="151" font-size="12" font-weight="700" fill="#1C1B1F">라이선스 확인 생략</text>
+  <text x="62" y="167" font-size="11" fill="#49454F">Mistral Commercial 없이 상용 제품에 Codestral을 쓰면 조달 실패입니다. 통합 전에 라이선스를 읽으십시오.</text>
+  <line x1="18" y1="182" x2="782" y2="182" stroke="#F7F2FA" stroke-width="1"/>
+  <circle cx="38" cy="203" r="14" fill="#EA4335"/>
+  <text x="38" y="207" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="62" y="198" font-size="12" font-weight="700" fill="#1C1B1F">에이전트용 선택 시 도구 호출 안정성 무시</text>
+  <text x="62" y="214" font-size="11" fill="#49454F">7B 모델은 Cline의 엄격한 XML 스키마와 Continue.dev Agent 모드에서 자주 실패합니다. 30B 이상을 쓰십시오.</text>
+  <line x1="18" y1="229" x2="782" y2="229" stroke="#F7F2FA" stroke-width="1"/>
+  <circle cx="38" cy="250" r="14" fill="#EA4335"/>
+  <text x="38" y="254" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="62" y="245" font-size="12" font-weight="700" fill="#1C1B1F">채팅과 자동 완성에 모델 하나만 사용</text>
+  <text x="62" y="261" font-size="11" fill="#49454F">200 ms 자동 완성에 30B는 과합니다. 완성에는 1.5B–7B 모델을 따로 두고 30B는 채팅에 쓰십시오.</text>
+  <line x1="18" y1="276" x2="782" y2="276" stroke="#F7F2FA" stroke-width="1"/>
+  <circle cx="38" cy="297" r="14" fill="#EA4335"/>
+  <text x="38" y="301" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="62" y="292" font-size="12" font-weight="700" fill="#1C1B1F">6개월 뒤 모델과 라이선스를 재확인하지 않음</text>
+  <text x="62" y="308" font-size="11" fill="#49454F">오픈 웨이트 모델과 라이선스는 바뀝니다. 2026년 11월까지 선택을 다시 검토하십시오.</text>
+  <line x1="18" y1="323" x2="782" y2="323" stroke="#F7F2FA" stroke-width="1"/>
+  <text x="400" y="350" font-size="11" font-weight="600" fill="#79747E" text-anchor="middle">VRAM 여유 + 라이선스 확인 + 에이전트 테스트 = 가장 자주 빠지는 3단계 · 2026년 5월</text>
+  <text x="400" y="400" font-size="11" font-weight="600" fill="#6750A4" text-anchor="middle">promptquorum.com</text>
+</svg>

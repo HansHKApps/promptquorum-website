@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[LlamaIndex](https://llamaindex.ai)', 'Interface': 'Python code', 'License': 'MIT', 'Best For': 'Data-heavy custom RAG pipelines', 'Maintenance': 'Active' },
           { 'Tool': '[LangChain](https://langchain.com)', 'Interface': 'Python / JS code', 'License': 'MIT', 'Best For': 'General-purpose LLM orchestration', 'Maintenance': 'Active' },
           { 'Tool': '[Haystack](https://haystack.deepset.ai)', 'Interface': 'Python code', 'License': 'Apache 2.0', 'Best For': 'Enterprise search + RAG pipelines', 'Maintenance': 'Active' },
-          { 'Tool': '[Flowise](https://flowiseai.com)', 'Interface': 'Visual, drag-and-drop', 'License': 'Apache 2.0', 'Best For': 'No-code prototyping (unmaintained)', 'Maintenance': 'Archived / none' },
+          { 'Tool': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visual, drag-and-drop', 'License': 'Apache 2.0', 'Best For': 'No-code prototyping (unmaintained)', 'Maintenance': 'Archived / none' },
         ],
       },
       commonMistakes: {
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '[LlamaIndex](https://llamaindex.ai)', 'Oberfläche': 'Python-Code', 'Lizenz': 'MIT', 'Am besten für': 'Datenintensive individuelle RAG-Pipelines', 'Pflegestatus': 'Aktiv' },
           { 'Tool': '[LangChain](https://langchain.com)', 'Oberfläche': 'Python-/JS-Code', 'Lizenz': 'MIT', 'Am besten für': 'Universelle LLM-Orchestrierung', 'Pflegestatus': 'Aktiv' },
           { 'Tool': '[Haystack](https://haystack.deepset.ai)', 'Oberfläche': 'Python-Code', 'Lizenz': 'Apache 2.0', 'Am besten für': 'Enterprise-Suche + RAG-Pipelines', 'Pflegestatus': 'Aktiv' },
-          { 'Tool': '[Flowise](https://flowiseai.com)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Apache 2.0', 'Am besten für': 'No-Code-Prototyping (ungepflegt)', 'Pflegestatus': 'Archiviert / keine' },
+          { 'Tool': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Apache 2.0', 'Am besten für': 'No-Code-Prototyping (ungepflegt)', 'Pflegestatus': 'Archiviert / keine' },
         ],
       },
       commonMistakes: {
@@ -812,7 +812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Outil': '[LlamaIndex](https://llamaindex.ai)', 'Interface': 'Code Python', 'Licence': 'MIT', 'Idéal pour': 'Pipelines RAG riches en données, sur mesure', 'Maintenance': 'Active' },
           { 'Outil': '[LangChain](https://langchain.com)', 'Interface': 'Code Python / JS', 'Licence': 'MIT', 'Idéal pour': 'Orchestration LLM généraliste', 'Maintenance': 'Active' },
           { 'Outil': '[Haystack](https://haystack.deepset.ai)', 'Interface': 'Code Python', 'Licence': 'Apache 2.0', 'Idéal pour': 'Recherche d\'entreprise + pipelines RAG', 'Maintenance': 'Active' },
-          { 'Outil': '[Flowise](https://flowiseai.com)', 'Interface': 'Visuel, glisser-déposer', 'Licence': 'Apache 2.0', 'Idéal pour': 'Prototypage no-code (non maintenu)', 'Maintenance': 'Archivé / aucune' },
+          { 'Outil': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visuel, glisser-déposer', 'Licence': 'Apache 2.0', 'Idéal pour': 'Prototypage no-code (non maintenu)', 'Maintenance': 'Archivé / aucune' },
         ],
       },
       commonMistakes: {
@@ -1101,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Herramienta': '[LlamaIndex](https://llamaindex.ai)', 'Interfaz': 'Código Python', 'Licencia': 'MIT', 'Ideal para': 'Pipelines RAG a medida, intensivos en datos', 'Mantenimiento': 'Activo' },
           { 'Herramienta': '[LangChain](https://langchain.com)', 'Interfaz': 'Código Python / JS', 'Licencia': 'MIT', 'Ideal para': 'Orquestación LLM de propósito general', 'Mantenimiento': 'Activo' },
           { 'Herramienta': '[Haystack](https://haystack.deepset.ai)', 'Interfaz': 'Código Python', 'Licencia': 'Apache 2.0', 'Ideal para': 'Búsqueda empresarial + pipelines RAG', 'Mantenimiento': 'Activo' },
-          { 'Herramienta': '[Flowise](https://flowiseai.com)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Apache 2.0', 'Ideal para': 'Prototipado sin código (sin mantenimiento)', 'Mantenimiento': 'Archivado / ninguno' },
+          { 'Herramienta': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Apache 2.0', 'Ideal para': 'Prototipado sin código (sin mantenimiento)', 'Mantenimiento': 'Archivado / ninguno' },
         ],
       },
       commonMistakes: {
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ferramenta': '[LlamaIndex](https://llamaindex.ai)', 'Interface': 'Código Python', 'Licença': 'MIT', 'Ideal para': 'Pipelines RAG sob medida e intensivos em dados', 'Manutenção': 'Ativa' },
           { 'Ferramenta': '[LangChain](https://langchain.com)', 'Interface': 'Código Python / JS', 'Licença': 'MIT', 'Ideal para': 'Orquestração de LLM de propósito geral', 'Manutenção': 'Ativa' },
           { 'Ferramenta': '[Haystack](https://haystack.deepset.ai)', 'Interface': 'Código Python', 'Licença': 'Apache 2.0', 'Ideal para': 'Busca empresarial + pipelines RAG', 'Manutenção': 'Ativa' },
-          { 'Ferramenta': '[Flowise](https://flowiseai.com)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Apache 2.0', 'Ideal para': 'Prototipagem sem código (sem manutenção)', 'Manutenção': 'Arquivado / nenhuma' },
+          { 'Ferramenta': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Apache 2.0', 'Ideal para': 'Prototipagem sem código (sem manutenção)', 'Manutenção': 'Arquivado / nenhuma' },
         ],
       },
       commonMistakes: {
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ツール': '[LlamaIndex](https://llamaindex.ai)', 'インターフェース': 'Pythonコード', 'ライセンス': 'MIT', '最適な用途': 'データ量の多いカスタムRAGパイプライン', 'メンテナンス': '活発' },
           { 'ツール': '[LangChain](https://langchain.com)', 'インターフェース': 'Python/JSコード', 'ライセンス': 'MIT', '最適な用途': '汎用LLMオーケストレーション', 'メンテナンス': '活発' },
           { 'ツール': '[Haystack](https://haystack.deepset.ai)', 'インターフェース': 'Pythonコード', 'ライセンス': 'Apache 2.0', '最適な用途': 'エンタープライズ検索+RAGパイプライン', 'メンテナンス': '活発' },
-          { 'ツール': '[Flowise](https://flowiseai.com)', 'インターフェース': 'ビジュアル、ドラッグ&ドロップ', 'ライセンス': 'Apache 2.0', '最適な用途': 'ノーコード試作（非メンテナンス）', 'メンテナンス': 'アーカイブ済み/なし' },
+          { 'ツール': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'インターフェース': 'ビジュアル、ドラッグ&ドロップ', 'ライセンス': 'Apache 2.0', '最適な用途': 'ノーコード試作（非メンテナンス）', 'メンテナンス': 'アーカイブ済み/なし' },
         ],
       },
       commonMistakes: {
@@ -1968,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '工具': '[LlamaIndex](https://llamaindex.ai)', '交互方式': 'Python代码', '许可协议': 'MIT', '最适合': '数据密集型定制RAG管道', '维护状态': '活跃' },
           { '工具': '[LangChain](https://langchain.com)', '交互方式': 'Python/JS代码', '许可协议': 'MIT', '最适合': '通用LLM编排', '维护状态': '活跃' },
           { '工具': '[Haystack](https://haystack.deepset.ai)', '交互方式': 'Python代码', '许可协议': 'Apache 2.0', '最适合': '企业级搜索+RAG管道', '维护状态': '活跃' },
-          { '工具': '[Flowise](https://flowiseai.com)', '交互方式': '可视化，拖拽式', '许可协议': 'Apache 2.0', '最适合': '无代码原型（已无人维护）', '维护状态': '已归档/无' },
+          { '工具': '[Flowise](https://github.com/FlowiseAI/Flowise)', '交互方式': '可视化，拖拽式', '许可协议': 'Apache 2.0', '最适合': '无代码原型（已无人维护）', '维护状态': '已归档/无' },
         ],
       },
       commonMistakes: {
@@ -2257,7 +2257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الأداة': '[LlamaIndex](https://llamaindex.ai)', 'الواجهة': 'كود Python', 'الرخصة': 'MIT', 'الأنسب لـ': 'خطوط أنابيب RAG مخصصة كثيفة البيانات', 'الصيانة': 'نشطة' },
           { 'الأداة': '[LangChain](https://langchain.com)', 'الواجهة': 'كود Python / JS', 'الرخصة': 'MIT', 'الأنسب لـ': 'تنسيق LLM عام الغرض', 'الصيانة': 'نشطة' },
           { 'الأداة': '[Haystack](https://haystack.deepset.ai)', 'الواجهة': 'كود Python', 'الرخصة': 'Apache 2.0', 'الأنسب لـ': 'بحث المؤسسات + خطوط أنابيب RAG', 'الصيانة': 'نشطة' },
-          { 'الأداة': '[Flowise](https://flowiseai.com)', 'الواجهة': 'بصرية، سحب وإفلات', 'الرخصة': 'Apache 2.0', 'الأنسب لـ': 'نماذج أولية بلا كود (بلا صيانة)', 'الصيانة': 'مؤرشفة / لا شيء' },
+          { 'الأداة': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'الواجهة': 'بصرية، سحب وإفلات', 'الرخصة': 'Apache 2.0', 'الأنسب لـ': 'نماذج أولية بلا كود (بلا صيانة)', 'الصيانة': 'مؤرشفة / لا شيء' },
         ],
       },
       commonMistakes: {
@@ -2546,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '도구': '[LlamaIndex](https://llamaindex.ai)', '인터페이스': 'Python 코드', '라이선스': 'MIT', '적합한 용도': '데이터 집약적 맞춤 RAG 파이프라인', '유지보수': '활발함' },
           { '도구': '[LangChain](https://langchain.com)', '인터페이스': 'Python / JS 코드', '라이선스': 'MIT', '적합한 용도': '범용 LLM 오케스트레이션', '유지보수': '활발함' },
           { '도구': '[Haystack](https://haystack.deepset.ai)', '인터페이스': 'Python 코드', '라이선스': 'Apache 2.0', '적합한 용도': '엔터프라이즈 검색 + RAG 파이프라인', '유지보수': '활발함' },
-          { '도구': '[Flowise](https://flowiseai.com)', '인터페이스': '비주얼, 드래그 앤 드롭', '라이선스': 'Apache 2.0', '적합한 용도': '노코드 프로토타이핑(유지보수 안 됨)', '유지보수': '아카이브됨 / 없음' },
+          { '도구': '[Flowise](https://github.com/FlowiseAI/Flowise)', '인터페이스': '비주얼, 드래그 앤 드롭', '라이선스': 'Apache 2.0', '적합한 용도': '노코드 프로토타이핑(유지보수 안 됨)', '유지보수': '아카이브됨 / 없음' },
         ],
       },
       commonMistakes: {

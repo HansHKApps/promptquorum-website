@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Interface', 'License', 'Backing', 'Maintenance'],
         rows: [
           { 'Tool': '[Langflow](https://www.langflow.org)', 'Interface': 'Visual, Python-based', 'License': 'MIT', 'Backing': 'IBM (via DataStax)', 'Maintenance': 'Active' },
-          { 'Tool': '[Flowise](https://flowiseai.com)', 'Interface': 'Visual drag-and-drop', 'License': 'Apache 2.0', 'Backing': 'Independent (FlowiseAI)', 'Maintenance': 'Archived / none' },
+          { 'Tool': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visual drag-and-drop', 'License': 'Apache 2.0', 'Backing': 'Independent (FlowiseAI)', 'Maintenance': 'Archived / none' },
           { 'Tool': '[Dify](https://dify.ai)', 'Interface': 'Visual + backend', 'License': 'Apache 2.0 + restrictions', 'Backing': 'Independent (LangGenius)', 'Maintenance': 'Active' },
           { 'Tool': '[LlamaIndex](https://www.llamaindex.ai)', 'Interface': 'Python / TS code', 'License': 'MIT', 'Backing': 'Independent (LlamaIndex Inc.)', 'Maintenance': 'Active' },
           { 'Tool': '[n8n](https://n8n.io)', 'Interface': 'Visual drag-and-drop', 'License': 'Fair-code / Sustainable Use', 'Backing': 'Independent (n8n GmbH)', 'Maintenance': 'Active' },
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Oberfläche', 'Lizenz', 'Träger', 'Pflegestatus'],
         rows: [
           { 'Tool': '[Langflow](https://www.langflow.org)', 'Oberfläche': 'Visuell, Python-basiert', 'Lizenz': 'MIT', 'Träger': 'IBM (via DataStax)', 'Pflegestatus': 'Aktiv' },
-          { 'Tool': '[Flowise](https://flowiseai.com)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Apache 2.0', 'Träger': 'Unabhängig (FlowiseAI)', 'Pflegestatus': 'Archiviert / keine' },
+          { 'Tool': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Apache 2.0', 'Träger': 'Unabhängig (FlowiseAI)', 'Pflegestatus': 'Archiviert / keine' },
           { 'Tool': '[Dify](https://dify.ai)', 'Oberfläche': 'Visuell + Backend', 'Lizenz': 'Apache 2.0 + Einschränkungen', 'Träger': 'Unabhängig (LangGenius)', 'Pflegestatus': 'Aktiv' },
           { 'Tool': '[LlamaIndex](https://www.llamaindex.ai)', 'Oberfläche': 'Python-/TS-Code', 'Lizenz': 'MIT', 'Träger': 'Unabhängig (LlamaIndex Inc.)', 'Pflegestatus': 'Aktiv' },
           { 'Tool': '[n8n](https://n8n.io)', 'Oberfläche': 'Visuell, Drag-and-drop', 'Lizenz': 'Fair-code / Sustainable Use', 'Träger': 'Unabhängig (n8n GmbH)', 'Pflegestatus': 'Aktiv' },
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Outil', 'Interface', 'Licence', 'Soutien', 'Maintenance'],
         rows: [
           { 'Outil': '[Langflow](https://www.langflow.org)', 'Interface': 'Visuelle, basée Python', 'Licence': 'MIT', 'Soutien': 'IBM (via DataStax)', 'Maintenance': 'Active' },
-          { 'Outil': '[Flowise](https://flowiseai.com)', 'Interface': 'Visuelle, glisser-déposer', 'Licence': 'Apache 2.0', 'Soutien': 'Indépendant (FlowiseAI)', 'Maintenance': 'Archivé / aucune' },
+          { 'Outil': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visuelle, glisser-déposer', 'Licence': 'Apache 2.0', 'Soutien': 'Indépendant (FlowiseAI)', 'Maintenance': 'Archivé / aucune' },
           { 'Outil': '[Dify](https://dify.ai)', 'Interface': 'Visuelle + backend', 'Licence': 'Apache 2.0 + restrictions', 'Soutien': 'Indépendant (LangGenius)', 'Maintenance': 'Active' },
           { 'Outil': '[LlamaIndex](https://www.llamaindex.ai)', 'Interface': 'Code Python / TS', 'Licence': 'MIT', 'Soutien': 'Indépendant (LlamaIndex Inc.)', 'Maintenance': 'Active' },
           { 'Outil': '[n8n](https://n8n.io)', 'Interface': 'Visuelle, glisser-déposer', 'Licence': 'Fair-code / Sustainable Use', 'Soutien': 'Indépendant (n8n GmbH)', 'Maintenance': 'Active' },
@@ -1056,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['ツール', 'インターフェース', 'ライセンス', '運営元', '保守状況'],
         rows: [
           { 'ツール': '[Langflow](https://www.langflow.org)', 'インターフェース': 'ビジュアル（Python）', 'ライセンス': 'MIT', '運営元': 'IBM（DataStax経由）', '保守状況': '活発' },
-          { 'ツール': '[Flowise](https://flowiseai.com)', 'インターフェース': 'ビジュアル、ドラッグ&ドロップ', 'ライセンス': 'Apache 2.0', '運営元': '独立（FlowiseAI）', '保守状況': 'アーカイブ済／なし' },
+          { 'ツール': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'インターフェース': 'ビジュアル、ドラッグ&ドロップ', 'ライセンス': 'Apache 2.0', '運営元': '独立（FlowiseAI）', '保守状況': 'アーカイブ済／なし' },
           { 'ツール': '[Dify](https://dify.ai)', 'インターフェース': 'ビジュアル＋バックエンド', 'ライセンス': 'Apache 2.0＋制限', '運営元': '独立（LangGenius）', '保守状況': '活発' },
           { 'ツール': '[LlamaIndex](https://www.llamaindex.ai)', 'インターフェース': 'Python／TSコード', 'ライセンス': 'MIT', '運営元': '独立（LlamaIndex Inc.）', '保守状況': '活発' },
           { 'ツール': '[n8n](https://n8n.io)', 'インターフェース': 'ビジュアル、ドラッグ&ドロップ', 'ライセンス': 'Fair-code／Sustainable Use', '運営元': '独立（n8n GmbH）', '保守状況': '活発' },
@@ -1336,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['工具', '界面', '许可协议', '背后支持', '维护状态'],
         rows: [
           { '工具': '[Langflow](https://www.langflow.org)', '界面': '可视化，基于Python', '许可协议': 'MIT', '背后支持': 'IBM（通过DataStax）', '维护状态': '积极维护' },
-          { '工具': '[Flowise](https://flowiseai.com)', '界面': '可视化拖拽', '许可协议': 'Apache 2.0', '背后支持': '独立（FlowiseAI）', '维护状态': '已存档／无人维护' },
+          { '工具': '[Flowise](https://github.com/FlowiseAI/Flowise)', '界面': '可视化拖拽', '许可协议': 'Apache 2.0', '背后支持': '独立（FlowiseAI）', '维护状态': '已存档／无人维护' },
           { '工具': '[Dify](https://dify.ai)', '界面': '可视化＋后端', '许可协议': 'Apache 2.0＋附加限制', '背后支持': '独立（LangGenius）', '维护状态': '积极维护' },
           { '工具': '[LlamaIndex](https://www.llamaindex.ai)', '界面': 'Python／TS代码', '许可协议': 'MIT', '背后支持': '独立（LlamaIndex Inc.）', '维护状态': '积极维护' },
           { '工具': '[n8n](https://n8n.io)', '界面': '可视化拖拽', '许可协议': 'Fair-code／Sustainable Use', '背后支持': '独立（n8n GmbH）', '维护状态': '积极维护' },
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Herramienta', 'Interfaz', 'Licencia', 'Respaldo', 'Mantenimiento'],
         rows: [
           { 'Herramienta': '[Langflow](https://www.langflow.org)', 'Interfaz': 'Visual, basada en Python', 'Licencia': 'MIT', 'Respaldo': 'IBM (vía DataStax)', 'Mantenimiento': 'Activo' },
-          { 'Herramienta': '[Flowise](https://flowiseai.com)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Apache 2.0', 'Respaldo': 'Independiente (FlowiseAI)', 'Mantenimiento': 'Archivado / ninguno' },
+          { 'Herramienta': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Apache 2.0', 'Respaldo': 'Independiente (FlowiseAI)', 'Mantenimiento': 'Archivado / ninguno' },
           { 'Herramienta': '[Dify](https://dify.ai)', 'Interfaz': 'Visual + backend', 'Licencia': 'Apache 2.0 + restricciones', 'Respaldo': 'Independiente (LangGenius)', 'Mantenimiento': 'Activo' },
           { 'Herramienta': '[LlamaIndex](https://www.llamaindex.ai)', 'Interfaz': 'Código Python / TS', 'Licencia': 'MIT', 'Respaldo': 'Independiente (LlamaIndex Inc.)', 'Mantenimiento': 'Activo' },
           { 'Herramienta': '[n8n](https://n8n.io)', 'Interfaz': 'Visual, arrastrar y soltar', 'Licencia': 'Fair-code / Sustainable Use', 'Respaldo': 'Independiente (n8n GmbH)', 'Mantenimiento': 'Activo' },
@@ -1896,7 +1896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ferramenta', 'Interface', 'Licença', 'Apoio', 'Manutenção'],
         rows: [
           { 'Ferramenta': '[Langflow](https://www.langflow.org)', 'Interface': 'Visual, baseada em Python', 'Licença': 'MIT', 'Apoio': 'IBM (via DataStax)', 'Manutenção': 'Ativa' },
-          { 'Ferramenta': '[Flowise](https://flowiseai.com)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Apache 2.0', 'Apoio': 'Independente (FlowiseAI)', 'Manutenção': 'Arquivado / nenhuma' },
+          { 'Ferramenta': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Apache 2.0', 'Apoio': 'Independente (FlowiseAI)', 'Manutenção': 'Arquivado / nenhuma' },
           { 'Ferramenta': '[Dify](https://dify.ai)', 'Interface': 'Visual + backend', 'Licença': 'Apache 2.0 + restrições', 'Apoio': 'Independente (LangGenius)', 'Manutenção': 'Ativa' },
           { 'Ferramenta': '[LlamaIndex](https://www.llamaindex.ai)', 'Interface': 'Código Python / TS', 'Licença': 'MIT', 'Apoio': 'Independente (LlamaIndex Inc.)', 'Manutenção': 'Ativa' },
           { 'Ferramenta': '[n8n](https://n8n.io)', 'Interface': 'Visual, arrastar e soltar', 'Licença': 'Fair-code / Sustainable Use', 'Apoio': 'Independente (n8n GmbH)', 'Manutenção': 'Ativa' },
@@ -2176,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الأداة', 'الواجهة', 'الترخيص', 'الجهة الداعمة', 'الصيانة'],
         rows: [
           { 'الأداة': '[Langflow](https://www.langflow.org)', 'الواجهة': 'بصرية، مبنية بـPython', 'الترخيص': 'MIT', 'الجهة الداعمة': 'IBM (عبر DataStax)', 'الصيانة': 'نشطة' },
-          { 'الأداة': '[Flowise](https://flowiseai.com)', 'الواجهة': 'بصرية، سحب وإفلات', 'الترخيص': 'Apache 2.0', 'الجهة الداعمة': 'مستقلة (FlowiseAI)', 'الصيانة': 'مؤرشفة / لا يوجد' },
+          { 'الأداة': '[Flowise](https://github.com/FlowiseAI/Flowise)', 'الواجهة': 'بصرية، سحب وإفلات', 'الترخيص': 'Apache 2.0', 'الجهة الداعمة': 'مستقلة (FlowiseAI)', 'الصيانة': 'مؤرشفة / لا يوجد' },
           { 'الأداة': '[Dify](https://dify.ai)', 'الواجهة': 'بصرية + خلفية', 'الترخيص': 'Apache 2.0 + قيود', 'الجهة الداعمة': 'مستقلة (LangGenius)', 'الصيانة': 'نشطة' },
           { 'الأداة': '[LlamaIndex](https://www.llamaindex.ai)', 'الواجهة': 'كود Python / TS', 'الترخيص': 'MIT', 'الجهة الداعمة': 'مستقلة (LlamaIndex Inc.)', 'الصيانة': 'نشطة' },
           { 'الأداة': '[n8n](https://n8n.io)', 'الواجهة': 'بصرية، سحب وإفلات', 'الترخيص': 'Fair-code / Sustainable Use', 'الجهة الداعمة': 'مستقلة (n8n GmbH)', 'الصيانة': 'نشطة' },
@@ -2456,7 +2456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['도구', '인터페이스', '라이선스', '지원 주체', '유지보수'],
         rows: [
           { '도구': '[Langflow](https://www.langflow.org)', '인터페이스': '시각적, Python 기반', '라이선스': 'MIT', '지원 주체': 'IBM(DataStax 경유)', '유지보수': '활발' },
-          { '도구': '[Flowise](https://flowiseai.com)', '인터페이스': '시각적, 드래그 앤 드롭', '라이선스': 'Apache 2.0', '지원 주체': '독립(FlowiseAI)', '유지보수': '아카이브됨/없음' },
+          { '도구': '[Flowise](https://github.com/FlowiseAI/Flowise)', '인터페이스': '시각적, 드래그 앤 드롭', '라이선스': 'Apache 2.0', '지원 주체': '독립(FlowiseAI)', '유지보수': '아카이브됨/없음' },
           { '도구': '[Dify](https://dify.ai)', '인터페이스': '시각적 + 백엔드', '라이선스': 'Apache 2.0 + 제한', '지원 주체': '독립(LangGenius)', '유지보수': '활발' },
           { '도구': '[LlamaIndex](https://www.llamaindex.ai)', '인터페이스': 'Python/TS 코드', '라이선스': 'MIT', '지원 주체': '독립(LlamaIndex Inc.)', '유지보수': '활발' },
           { '도구': '[n8n](https://n8n.io)', '인터페이스': '시각적, 드래그 앤 드롭', '라이선스': 'Fair-code/Sustainable Use', '지원 주체': '독립(n8n GmbH)', '유지보수': '활발' },
