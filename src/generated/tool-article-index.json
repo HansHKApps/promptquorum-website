@@ -19,6 +19,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "aiden-review",
+        "title": "Aiden Review: Install aiden-runtime, Not npm aiden",
+        "url": "/power-local-llm/aiden-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "aiursoft-ollama-gateway-review",
         "title": "Ollama Gateway Review: Change the Default Admin Login",
         "url": "/power-local-llm/aiursoft-ollama-gateway-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/marbor-review",
         "dateModified": "2026-12-25",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mattermost-agents-review",
-        "title": "Mattermost Agents: What Works Without a Paid License",
-        "url": "/power-local-llm/mattermost-agents-review",
-        "dateModified": "2026-12-25",
-        "tier": "about"
       }
     ],
-    "totalCount": 594,
+    "totalCount": 599,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 276,
+    "totalCount": 279,
     "capped": true
   },
   "Atomic Chat": {
@@ -3415,6 +3415,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "aiden-review",
+        "title": "Aiden Review: Install aiden-runtime, Not npm aiden",
+        "url": "/power-local-llm/aiden-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "orbi-review",
         "title": "Orbi: Its Docs Say Agent Runs Have No Network Sandbox",
         "url": "/power-local-llm/orbi-review",
@@ -3446,7 +3454,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Cursor (local mode)": {
@@ -5710,7 +5718,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 47,
+    "totalCount": 49,
     "capped": true
   },
   "faster-whisper": {
@@ -5867,22 +5875,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "eidon-ai-review",
-        "title": "Eidon AI Review: Chat Shell Commands Run Unsandboxed",
-        "url": "/power-local-llm/eidon-ai-review",
+        "slug": "dictus-desktop-review",
+        "title": "Dictus Desktop: Version 0.3.1 Writes Dictation to Logs",
+        "url": "/power-local-llm/dictus-desktop-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "flymd-review",
-        "title": "FlyMD Review: The Built-In Free AI Is Not Local AI",
-        "url": "/power-local-llm/flymd-review",
+        "slug": "eidon-ai-review",
+        "title": "Eidon AI Review: Chat Shell Commands Run Unsandboxed",
+        "url": "/power-local-llm/eidon-ai-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 338,
+    "totalCount": 346,
     "capped": true
   },
   "Piper TTS": {
@@ -6241,14 +6249,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "willow-inference-server-review",
-        "title": "Willow Inference Server Review: Self-Hosted Whisper ASR and TTS",
-        "url": "/power-local-llm/willow-inference-server-review",
-        "dateModified": "2026-12-15",
+        "slug": "tts-webui-review",
+        "title": "TTS WebUI: MIT Code, but Some Models Are Non-Commercial",
+        "url": "/power-local-llm/tts-webui-review",
+        "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "StyleTTS 2": {
@@ -9014,7 +9022,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "Zed": {
@@ -9374,7 +9382,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 62,
+    "totalCount": 63,
     "capped": true
   },
   "MaxKB": {
@@ -10319,6 +10327,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "whisper-mate-review",
+        "title": "Whisper Mate Review: Price and Privacy Label to Check",
+        "url": "/power-local-llm/whisper-mate-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "aquavoice-review",
         "title": "AquaVoice Review: Pricing, Privacy and AI Prompt Dictation",
         "url": "/power-local-llm/aquavoice-review",
@@ -10342,7 +10358,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "AquaVoice": {
@@ -11569,6 +11585,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictus-desktop-review",
+        "title": "Dictus Desktop: Version 0.3.1 Writes Dictation to Logs",
+        "url": "/power-local-llm/dictus-desktop-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "parrot-review",
         "title": "Parrot Review: Free Offline Text-to-Speech That Reads Selected Text Aloud",
         "url": "/power-local-llm/parrot-review",
@@ -11630,17 +11654,9 @@
         "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nobodywho-chat-review",
-        "title": "NobodyWho Chat: Offline Chat That Still Sends Crash Data",
-        "url": "/power-local-llm/nobodywho-chat-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 70,
+    "totalCount": 74,
     "capped": true
   },
   "FluidVoice": {
@@ -11693,6 +11709,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictus-desktop-review",
+        "title": "Dictus Desktop: Version 0.3.1 Writes Dictation to Logs",
+        "url": "/power-local-llm/dictus-desktop-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "talk-dat-review",
         "title": "Talk DAT! Review: Free Tier Stops at 2,000 Words a Week",
         "url": "/power-local-llm/talk-dat-review",
@@ -11716,7 +11740,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Voicebox": {
@@ -13364,7 +13388,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 135,
+    "totalCount": 136,
     "capped": true
   },
   "DoodleNote": {
@@ -13543,6 +13567,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "whisper-mate-review",
+        "title": "Whisper Mate Review: Price and Privacy Label to Check",
+        "url": "/power-local-llm/whisper-mate-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pyvideotrans-review",
         "title": "pyVideoTrans Review: Free Video Translation and AI Dubbing",
         "url": "/power-local-llm/pyvideotrans-review",
@@ -13574,7 +13606,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 8,
     "capped": false
   },
   "Logseq": {
@@ -16403,6 +16435,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "aiden-review",
+        "title": "Aiden Review: Install aiden-runtime, Not npm aiden",
+        "url": "/power-local-llm/aiden-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "apache-maka-review",
         "title": "Apache Maka Review: Mac and Windows Builds Unsigned",
         "url": "/power-local-llm/apache-maka-review",
@@ -16464,17 +16504,9 @@
         "url": "/power-local-llm/claude-mem-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "codeg-review",
-        "title": "Codeg Review: Bring Your Own Coding Agents",
-        "url": "/power-local-llm/codeg-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 427,
+    "totalCount": 431,
     "capped": true
   },
   "Qdrant": {
@@ -19733,6 +19765,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "videoproc-converter-ai-review",
+        "title": "VideoProc Converter AI Review: Trial Limits, License",
+        "url": "/power-local-llm/videoproc-converter-ai-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "topaz-video-review",
         "title": "Topaz Video Review: AI Video Enhancement for Windows and Mac",
         "url": "/power-local-llm/topaz-video-review",
@@ -19740,7 +19780,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Upscayl": {
@@ -19779,6 +19819,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "videoproc-converter-ai-review",
+        "title": "VideoProc Converter AI Review: Trial Limits, License",
+        "url": "/power-local-llm/videoproc-converter-ai-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -19794,7 +19842,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Topaz Gigapixel": {
@@ -19995,9 +20043,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictus-desktop-review",
+        "title": "Dictus Desktop: Version 0.3.1 Writes Dictation to Logs",
+        "url": "/power-local-llm/dictus-desktop-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "holdspeak-review",
         "title": "HoldSpeak: What to Check Before You Install It on Mac",
         "url": "/power-local-llm/holdspeak-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "speakup-review",
+        "title": "SpeakUp Review: Local Dictation, Usage Signals Stay On",
+        "url": "/power-local-llm/speakup-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
@@ -20008,9 +20072,17 @@
         "url": "/power-local-llm/talk-dat-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "voibe-review",
+        "title": "Voibe Review: On-Device Dictation Needs Apple Silicon",
+        "url": "/power-local-llm/voibe-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 7,
     "capped": false
   },
   "Superwhisper": {
@@ -20041,6 +20113,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voibe-review",
+        "title": "Voibe Review: On-Device Dictation Needs Apple Silicon",
+        "url": "/power-local-llm/voibe-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "whisperian-review",
+        "title": "Whisperian Review: Local Models vs Built-In Cloud",
+        "url": "/power-local-llm/whisperian-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whisperstream-review",
         "title": "Whisperstream: What the Free Installer Asks You For",
         "url": "/power-local-llm/whisperstream-review",
@@ -20048,7 +20136,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 6,
     "capped": false
   },
   "TypingMind": {
@@ -20260,7 +20348,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 17,
     "capped": true
   },
   "open-wispr": {
@@ -20335,6 +20423,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "whisperian-review",
+        "title": "Whisperian Review: Local Models vs Built-In Cloud",
+        "url": "/power-local-llm/whisperian-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
@@ -20342,7 +20438,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "SpeakoFlow": {
@@ -20376,9 +20472,17 @@
         "url": "/power-local-llm/futo-voice-input-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "whisperian-review",
+        "title": "Whisperian Review: Local Models vs Built-In Cloud",
+        "url": "/power-local-llm/whisperian-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "MacParakeet": {
@@ -20459,6 +20563,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "dictus-desktop-review",
+        "title": "Dictus Desktop: Version 0.3.1 Writes Dictation to Logs",
+        "url": "/power-local-llm/dictus-desktop-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "speechpulse-review",
+        "title": "SpeechPulse Review: No Refunds, So Test the Trial First",
+        "url": "/power-local-llm/speechpulse-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "whisperstream-review",
         "title": "Whisperstream: What the Free Installer Asks You For",
         "url": "/power-local-llm/whisperstream-review",
@@ -20474,7 +20594,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 5,
     "capped": false
   },
   "Smart Second Brain": {
@@ -21268,9 +21388,17 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "usecomputer-review",
+        "title": "usecomputer: Its Repo Has a Passkey Approval Skill",
+        "url": "/power-local-llm/usecomputer-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "dux": {
@@ -21590,9 +21718,17 @@
         "url": "/power-local-llm/topaz-photo-review",
         "dateModified": "2026-12-24",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "videoproc-converter-ai-review",
+        "title": "VideoProc Converter AI Review: Trial Limits, License",
+        "url": "/power-local-llm/videoproc-converter-ai-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "5ire": {
@@ -22771,6 +22907,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "usecomputer-review",
+        "title": "usecomputer: Its Repo Has a Passkey Approval Skill",
+        "url": "/power-local-llm/usecomputer-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "fablecut-review",
         "title": "FableCut Review: The Browser Video Editor AI Agents Can Drive",
         "url": "/power-local-llm/fablecut-review",
@@ -22818,7 +22962,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "MinerU": {
@@ -23795,6 +23939,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "usecomputer-review",
+        "title": "usecomputer: Its Repo Has a Passkey Approval Skill",
+        "url": "/power-local-llm/usecomputer-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "newelle-review",
         "title": "Newelle Review: Free Open-Source AI Assistant for Linux with Local Models",
         "url": "/power-local-llm/newelle-review",
@@ -23816,17 +23968,9 @@
         "url": "/power-local-llm/mercury-cli-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "skales-review",
-        "title": "Skales Review: AI Agent App With Your Own Key or Local Models",
-        "url": "/power-local-llm/skales-review",
-        "dateModified": "2026-12-19",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "HolaOS": {
@@ -24849,6 +24993,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "usecomputer-review",
+        "title": "usecomputer: Its Repo Has a Passkey Approval Skill",
+        "url": "/power-local-llm/usecomputer-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -24856,7 +25008,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "opcode": {
@@ -27869,6 +28021,274 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "sonible smart:chain": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sonible-smarteq-review",
+        "title": "smart:EQ 4 Review: Not for Fully Sandboxed DAWs Yet",
+        "url": "/power-local-llm/sonible-smarteq-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "sonible smart:EQ 4": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "sonible-smartchain-review",
+        "title": "smart:chain Review: Low Latency Drops Gate and De-Esser",
+        "url": "/power-local-llm/sonible-smartchain-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SpeakUp": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "speakup-review",
+        "title": "SpeakUp Review: Local Dictation, Usage Signals Stay On",
+        "url": "/power-local-llm/speakup-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SpeechPulse": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "speechpulse-review",
+        "title": "SpeechPulse Review: No Refunds, So Test the Trial First",
+        "url": "/power-local-llm/speechpulse-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "VideoProc Converter AI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "videoproc-converter-ai-review",
+        "title": "VideoProc Converter AI Review: Trial Limits, License",
+        "url": "/power-local-llm/videoproc-converter-ai-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-photo-editing-upscaling-compared",
+        "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-video-editing-compared",
+        "title": "Local AI Video Editing Apps Compared (2026)",
+        "url": "/power-local-llm/local-ai-video-editing-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Voibe": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voibe-review",
+        "title": "Voibe Review: On-Device Dictation Needs Apple Silicon",
+        "url": "/power-local-llm/voibe-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Whisper Mate": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "whisper-mate-review",
+        "title": "Whisper Mate Review: Price and Privacy Label to Check",
+        "url": "/power-local-llm/whisper-mate-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Whisperian": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "whisperian-review",
+        "title": "Whisperian Review: Local Models vs Built-In Cloud",
+        "url": "/power-local-llm/whisperian-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "TTS WebUI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tts-webui-review",
+        "title": "TTS WebUI: MIT Code, but Some Models Are Non-Commercial",
+        "url": "/power-local-llm/tts-webui-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "usecomputer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "usecomputer-review",
+        "title": "usecomputer: Its Repo Has a Passkey Approval Skill",
+        "url": "/power-local-llm/usecomputer-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Dictus Desktop": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "dictus-desktop-review",
+        "title": "Dictus Desktop: Version 0.3.1 Writes Dictation to Logs",
+        "url": "/power-local-llm/dictus-desktop-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Aiden": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "aiden-review",
+        "title": "Aiden Review: Install aiden-runtime, Not npm aiden",
+        "url": "/power-local-llm/aiden-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Riffado": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "riffado-review",
+        "title": "Riffado Review: Self-Hosted Transcripts for Plaud",
+        "url": "/power-local-llm/riffado-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "OwnPilot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ownpilot-review",
+        "title": "OwnPilot Review: A Self-Hosted Agent Assistant Platform",
+        "url": "/power-local-llm/ownpilot-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   }
 }

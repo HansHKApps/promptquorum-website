@@ -3748,5 +3748,75 @@
     "cluster": "power-local-llm",
     "urlSlug": "sonible-pure-unmask-review",
     "url": "/power-local-llm/sonible-pure-unmask-review"
+  },
+  "sonible-smartchain": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sonible-smartchain-review",
+    "url": "/power-local-llm/sonible-smartchain-review"
+  },
+  "sonible-smarteq": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sonible-smarteq-review",
+    "url": "/power-local-llm/sonible-smarteq-review"
+  },
+  "speakup": {
+    "cluster": "power-local-llm",
+    "urlSlug": "speakup-review",
+    "url": "/power-local-llm/speakup-review"
+  },
+  "speechpulse": {
+    "cluster": "power-local-llm",
+    "urlSlug": "speechpulse-review",
+    "url": "/power-local-llm/speechpulse-review"
+  },
+  "videoproc-converter-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "videoproc-converter-ai-review",
+    "url": "/power-local-llm/videoproc-converter-ai-review"
+  },
+  "voibe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voibe-review",
+    "url": "/power-local-llm/voibe-review"
+  },
+  "whisper-mate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "whisper-mate-review",
+    "url": "/power-local-llm/whisper-mate-review"
+  },
+  "whisperian": {
+    "cluster": "power-local-llm",
+    "urlSlug": "whisperian-review",
+    "url": "/power-local-llm/whisperian-review"
+  },
+  "tts-webui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tts-webui-review",
+    "url": "/power-local-llm/tts-webui-review"
+  },
+  "usecomputer": {
+    "cluster": "power-local-llm",
+    "urlSlug": "usecomputer-review",
+    "url": "/power-local-llm/usecomputer-review"
+  },
+  "dictus-desktop": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dictus-desktop-review",
+    "url": "/power-local-llm/dictus-desktop-review"
+  },
+  "aiden": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aiden-review",
+    "url": "/power-local-llm/aiden-review"
+  },
+  "riffado": {
+    "cluster": "power-local-llm",
+    "urlSlug": "riffado-review",
+    "url": "/power-local-llm/riffado-review"
+  },
+  "ownpilot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ownpilot-review",
+    "url": "/power-local-llm/ownpilot-review"
   }
 }
