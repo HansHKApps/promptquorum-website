@@ -790,7 +790,7 @@ Run this against the **live or locally built HTML** of every locale URL of the p
 - [ ] Meta description promises nothing the body does not deliver (a "comparison" or "table" named in the description must exist as a section)
 - [ ] `rel=canonical` = the page's own www URL; hreflang set complete (9 locales + x-default); `robots` = index,follow
 - [ ] `<html lang>`/`dir` and `og:locale` match the locale (the raw server HTML now carries the right `lang`/`dir` per locale via `SiteRootLayout`; keep running `scripts/check-lang-dir-all-locales.mjs` as a regression check — a mismatch is a bug to fix, not a known gap)
-- [ ] `og:image`/`twitter:image` is the article's own localized hero, never `/og-image.png`; `article:published_time` and `article:modified_time` present
+- [ ] `og:image`/`twitter:image` is the article's existing localized hero or `/api/og/<slug>`, never `/og-image.png`; no new picture is ever made (repo `CLAUDE.md` "No New Pictures"); `article:published_time` and `article:modified_time` present
 
 **B. Structured data (JSON-LD)**
 - [ ] Parses without error; `Article`/`TechArticle`.`headline` = `<title>` or H1; `url`/`mainEntityOfPage`/breadcrumb `item` use `https://www.promptquorum.com/…` (never non-www) and equal the canonical

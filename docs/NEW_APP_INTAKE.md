@@ -116,15 +116,14 @@ the `ToolRecord` (never hand-typed — `validate-app-versions.mjs` enforces the 
 File: `src/lib/power-local-llm/articles/<slug>.ts` (EN block only at this stage).
 Register in `src/lib/power-local-llm/slugs.ts` + `articles-barrel.ts`.
 
-Generate localized hero images (facts strip: RAM/VRAM, license, price, platform pills) per
-repo `CLAUDE.md` hero-image process — one per locale, `public/images/<slug>-hero-<lang>.webp`.
+**No pictures (owner rule 2026-12-25, HARD):** create no hero image or any other picture and set no `heroImage`, in any language. The share preview comes from `/api/og/<slug>` automatically. See repo `CLAUDE.md` "No New Pictures".
 
 Add it to `published.ts` in the same run as soon as all 9 locales and the risk gate are done (index gate in `CLAUDE.md`: never leave a content page noindex).
 
 ### 3. Translate all 8 non-EN locales
 Run `/geo-translation` per locale. Never translate code-side identifiers (`theme`, `slug`,
 `type`, `id`, keys). Every locale block must match EN's field structure/count exactly.
-Generate the remaining localized hero images.
+No pictures in any language (see step 2).
 
 ### 4. Wire the category comparison
 Fill the `compare: {...}` block (+ optional `verdict`, `affiliate`) on the `ToolRecord`,
