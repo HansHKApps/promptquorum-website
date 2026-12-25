@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -141727,7 +141727,11 @@
       "ctr": 0.001352044384353583,
       "period": "28d 2026-11-27..2026-12-24 (last days provisional)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "9f028b4d-7d7f-450a-8f1f-d900b76e1df7",
@@ -141754,7 +141758,11 @@
       "ctr": 0.0027623514516732367,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "f1348131-d836-485a-9901-0db985793142",
@@ -141782,7 +141790,11 @@
       "ctr": 0.0022819372860683794,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "e74200db-aad9-43cf-9bea-8ba7318baa1d",
@@ -141809,7 +141821,11 @@
       "ctr": 0.004762785535928974,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "4582898b-a8af-411c-a73d-2ecdc6893261",
@@ -141842,7 +141858,11 @@
       "ctr": 0.007232212666145426,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "3af74f29-e2b3-483a-b052-36a1b9c92de1",
@@ -141869,7 +141889,11 @@
       "ctr": 0.0025252525252525255,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "430a3342-844d-4bd8-9376-3cc559306027",
@@ -141896,7 +141920,11 @@
       "ctr": 0.010227801022780102,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "86fbabbf-ae15-43d9-ae35-b205d10c03a9",
@@ -141923,7 +141951,11 @@
       "ctr": 0.006136417276374794,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "36e10ee9-912b-4ec8-a3b6-86dce1e6d70f",
@@ -141950,7 +141982,11 @@
       "ctr": 0.012883710508626484,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "bdbb292d-72bc-4506-a98f-90f22ab397a5",
@@ -141980,7 +142016,11 @@
       "ctr": 0.003623713581678504,
       "period": "28d to 2026-12-24"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "6764f3e6-9efc-4e53-a30b-bd82228d469b",
@@ -142000,7 +142040,11 @@
       "offline ai photo editor"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "fdfe7e0b-3486-4c44-bad1-37e208ecce84",
@@ -142020,7 +142064,11 @@
       "ai shorts generator self hosted"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "82d8b30d-3ff3-4b3b-accc-9da4aed6eb3d",
@@ -142040,7 +142088,11 @@
       "offline browser translator"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "5f3bf4ad-c240-4a51-9ac4-43c4556488ad",
@@ -142060,7 +142112,11 @@
       "brave leo ollama"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "4e2ba962-14f9-4b98-a59e-37c1a0804fe5",
@@ -142080,7 +142136,11 @@
       "chat2db alternative"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "0d23d5a1-9bba-40da-827e-c307cb57177a",
@@ -142100,7 +142160,11 @@
       "onlyoffice local ai"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   },
   {
     "id": "7f8aa35f-c706-45af-8bcc-90bd5320db4d",
@@ -142120,6 +142184,10 @@
       "home assistant llm vision"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-25",
+    "measure": {
+      "t14": "2027-01-08",
+      "t28": "2027-01-22"
+    }
   }
 ]
