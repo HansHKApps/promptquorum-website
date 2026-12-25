@@ -105,9 +105,9 @@ let withTable = 0
 for (const r of reviews) {
   const content = r.cluster === 'power-local-llm' ? powerLLMContent[POWER_LLM_SLUG_TO_KEY[r.urlSlug]] : llmContent[LLM_SLUG_TO_KEY[r.urlSlug]]
   for (const lang of LANGS) {
+    const narrowed = narrowArticleData(content, lang)
+    const props = await reviewPageProps(r.cluster, r.urlSlug, lang, narrowed)
     check(`block==table(${r.urlSlug}, ${lang})`, () => {
-      const narrowed = narrowArticleData(content, lang)
-      const props = reviewPageProps(r.cluster, r.urlSlug, lang, narrowed)
       const d = props.directoryFunnel
       assert.ok(d, 'no funnel data')
       const cards = d.similar.map((c) => new URL(c.href, 'https://x.test').searchParams.get('tool'))

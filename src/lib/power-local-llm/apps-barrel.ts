@@ -680,6 +680,25 @@ import { app as app_avibe } from './apps/avibe'
 import { app as app_dagu } from './apps/dagu'
 import { app as app_compunity } from './apps/compunity'
 import { app as app_dictaflow } from './apps/dictaflow'
+import { app as app_martinloop } from './apps/martinloop'
+import { app as app_vigil_soc } from './apps/vigil-soc'
+import { app as app_ilastik } from './apps/ilastik'
+import { app as app_lightning_pose } from './apps/lightning-pose'
+import { app as app_seekerclaw } from './apps/seekerclaw'
+import { app as app_devo } from './apps/devo'
+import { app as app_olla } from './apps/olla'
+import { app as app_tiledesk } from './apps/tiledesk'
+import { app as app_bankmcp } from './apps/bankmcp'
+import { app as app_audiototext } from './apps/audiototext'
+import { app as app_my_virtual_office } from './apps/my-virtual-office'
+import { app as app_stella } from './apps/stella'
+import { app as app_llmkube } from './apps/llmkube'
+import { app as app_sdmetrics } from './apps/sdmetrics'
+import { app as app_mattermost_agents } from './apps/mattermost-agents'
+import { app as app_orbi } from './apps/orbi'
+import { app as app_starcat } from './apps/starcat'
+import { app as app_claude_command_center } from './apps/claude-command-center'
+import { app as app_inference_gateway } from './apps/inference-gateway'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1348,6 +1367,25 @@ export const localAiApps: ToolRecord[] = [
   app_dagu,
   app_compunity,
   app_dictaflow,
+  app_martinloop,
+  app_vigil_soc,
+  app_ilastik,
+  app_lightning_pose,
+  app_seekerclaw,
+  app_devo,
+  app_olla,
+  app_tiledesk,
+  app_bankmcp,
+  app_audiototext,
+  app_my_virtual_office,
+  app_stella,
+  app_llmkube,
+  app_sdmetrics,
+  app_mattermost_agents,
+  app_orbi,
+  app_starcat,
+  app_claude_command_center,
+  app_inference_gateway,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

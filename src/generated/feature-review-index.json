@@ -3318,5 +3318,100 @@
     "cluster": "power-local-llm",
     "urlSlug": "dictaflow-review",
     "url": "/power-local-llm/dictaflow-review"
+  },
+  "martinloop": {
+    "cluster": "power-local-llm",
+    "urlSlug": "martinloop-review",
+    "url": "/power-local-llm/martinloop-review"
+  },
+  "vigil-soc": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vigil-soc-review",
+    "url": "/power-local-llm/vigil-soc-review"
+  },
+  "ilastik": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ilastik-review",
+    "url": "/power-local-llm/ilastik-review"
+  },
+  "lightning-pose": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lightning-pose-review",
+    "url": "/power-local-llm/lightning-pose-review"
+  },
+  "seekerclaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "seekerclaw-review",
+    "url": "/power-local-llm/seekerclaw-review"
+  },
+  "devo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "devo-review",
+    "url": "/power-local-llm/devo-review"
+  },
+  "olla": {
+    "cluster": "power-local-llm",
+    "urlSlug": "olla-review",
+    "url": "/power-local-llm/olla-review"
+  },
+  "tiledesk": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tiledesk-review",
+    "url": "/power-local-llm/tiledesk-review"
+  },
+  "bankmcp": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bankmcp-review",
+    "url": "/power-local-llm/bankmcp-review"
+  },
+  "audiototext": {
+    "cluster": "power-local-llm",
+    "urlSlug": "audiototext-review",
+    "url": "/power-local-llm/audiototext-review"
+  },
+  "my-virtual-office": {
+    "cluster": "power-local-llm",
+    "urlSlug": "my-virtual-office-review",
+    "url": "/power-local-llm/my-virtual-office-review"
+  },
+  "stella": {
+    "cluster": "power-local-llm",
+    "urlSlug": "stella-review",
+    "url": "/power-local-llm/stella-review"
+  },
+  "llmkube": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llmkube-review",
+    "url": "/power-local-llm/llmkube-review"
+  },
+  "sdmetrics": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sdmetrics-review",
+    "url": "/power-local-llm/sdmetrics-review"
+  },
+  "mattermost-agents": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mattermost-agents-review",
+    "url": "/power-local-llm/mattermost-agents-review"
+  },
+  "orbi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orbi-review",
+    "url": "/power-local-llm/orbi-review"
+  },
+  "starcat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "starcat-review",
+    "url": "/power-local-llm/starcat-review"
+  },
+  "claude-command-center": {
+    "cluster": "power-local-llm",
+    "urlSlug": "claude-command-center-review",
+    "url": "/power-local-llm/claude-command-center-review"
+  },
+  "inference-gateway": {
+    "cluster": "power-local-llm",
+    "urlSlug": "inference-gateway-review",
+    "url": "/power-local-llm/inference-gateway-review"
   }
 }

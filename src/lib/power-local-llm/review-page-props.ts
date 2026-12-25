@@ -22,13 +22,13 @@ const DIRECTORY_LINK_PAGES = new Set([
   'power-local-llm:uncensored-local-llm-creative-writing-ethics',
 ])
 
-export function reviewPageProps<T extends Partial<Record<Language, LLMArticle>>>(
+export async function reviewPageProps<T extends Partial<Record<Language, LLMArticle>>>(
   cluster: ReviewCluster,
   urlSlug: string,
   lang: Language,
   narrowed: { articleData: T; availableLangs: string[] },
-): { articleData: T; availableLangs: string[]; directoryFunnel: DirectoryFunnelData | undefined; staleBanner: StaleBanner | undefined; directoryLink: DirectoryLink | undefined } {
-  const staleBanner = getStaleBanner(cluster === 'local-llms' ? 'local-llms' : 'power-local-llm', urlSlug, lang)
+): Promise<{ articleData: T; availableLangs: string[]; directoryFunnel: DirectoryFunnelData | undefined; staleBanner: StaleBanner | undefined; directoryLink: DirectoryLink | undefined }> {
+  const staleBanner = await getStaleBanner(cluster === 'local-llms' ? 'local-llms' : 'power-local-llm', urlSlug, lang)
   const directoryLink = DIRECTORY_LINK_PAGES.has(`${cluster}:${urlSlug}`) ? buildDirectoryLink(lang) : undefined
   const selfSlug = getReviewedTool(cluster, urlSlug)?.slug ?? null
   // The block's "similar tools" come from the page's own competitor table (rendered locale block,

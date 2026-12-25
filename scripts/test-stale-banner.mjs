@@ -10,10 +10,10 @@ const LANGS = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 let fail = 0
 const check = (ok, name) => { if (!ok) { fail++; console.error('FAIL ' + name) } else console.log('PASS ' + name) }
 for (const lang of LANGS) {
-  const b = getStaleBanner('power-local-llm', 'local-ai-app-non-technical-users', lang)
+  const b = await getStaleBanner('power-local-llm', 'local-ai-app-non-technical-users', lang)
   check(!!b && b.label.length > 0 && b.body.includes('GPT4All') && !b.body.includes('{apps}'), `non-technical-users banner (${lang})`)
 }
-check(getStaleBanner('local-llms', 'best-local-llms-for-coding', 'en')?.body.includes('Continue.dev') === true, 'local-llms cluster banner (Continue.dev)')
-check(getStaleBanner('power-local-llm', 'gpt4all-review', 'en') === undefined, "app's own review gets no generic banner")
-check(getStaleBanner('power-local-llm', 'local-llm-software-directory-2026', 'en') === undefined, 'directory hub gets no generic banner')
+check((await getStaleBanner('local-llms', 'best-local-llms-for-coding', 'en'))?.body.includes('Continue.dev') === true, 'local-llms cluster banner (Continue.dev)')
+check(await getStaleBanner('power-local-llm', 'gpt4all-review', 'en') === undefined, "app's own review gets no generic banner")
+check(await getStaleBanner('power-local-llm', 'local-llm-software-directory-2026', 'en') === undefined, 'directory hub gets no generic banner')
 process.exit(fail ? 1 : 0)

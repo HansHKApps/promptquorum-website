@@ -790,7 +790,7 @@ Run this against the **live or locally built HTML** of every locale URL of the p
 - [ ] Meta description promises nothing the body does not deliver (a "comparison" or "table" named in the description must exist as a section)
 - [ ] `rel=canonical` = the page's own www URL; hreflang set complete (9 locales + x-default); `robots` = index,follow
 - [ ] `<html lang>`/`dir` and `og:locale` match the locale (the raw server HTML now carries the right `lang`/`dir` per locale via `SiteRootLayout`; keep running `scripts/check-lang-dir-all-locales.mjs` as a regression check — a mismatch is a bug to fix, not a known gap)
-- [ ] `og:image`/`twitter:image` is the article's own localized hero, never `/og-image.png`; `article:published_time` and `article:modified_time` present
+- [ ] `og:image`/`twitter:image` is the article's existing localized hero or `/api/og/<slug>`, never `/og-image.png`; no new picture is ever made (repo `CLAUDE.md` "No New Pictures"); `article:published_time` and `article:modified_time` present
 
 **B. Structured data (JSON-LD)**
 - [ ] Parses without error; `Article`/`TechArticle`.`headline` = `<title>` or H1; `url`/`mainEntityOfPage`/breadcrumb `item` use `https://www.promptquorum.com/…` (never non-www) and equal the canonical
@@ -826,6 +826,10 @@ Rules 1–8 (full text, one block for every guide): see `docs/GEO_WRITING_GUIDEL
 **Why:** the 2026-10-21 eight-page audit found every one of these failing on at least one page that had passed content review: empty `alt` on a hands-on test, generic `og:image`, 57 articles with non-www schema URLs, `Thing`-only entities on app reviews, a meta description promising a comparison the page lacks, and two flagship guides quoting the same figure with two or three different values. AI answer engines quote the inconsistency or skip the page; neither shows up in GSC as a crawl error.
 
 ---
+
+### Step 4.95: Pictures (every page-updater run)
+
+Apply repo `CLAUDE.md` "Pictures on refresh" to the refreshed page only: top 200 by 90-day clicks (all languages together) = keep and shrink (`node scripts/shrink-page-pictures.mjs <slug>`), otherwise remove in all 9 languages. Never create a new picture. Report rank, action and size.
 
 ### Step 4.9: Hub Skin (design only — mandatory for every new and updated article)
 

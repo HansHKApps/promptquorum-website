@@ -96,6 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)', anchor: '#zero1llm' },
       { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
       { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
+      { label: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server (Not Benchmarked)', anchor: '#seekerclaw' },
       { label: 'Android Fragmentation: Storage, RAM, and Background Limits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload and Termux Paths', anchor: '#sideload-paths' },
@@ -618,6 +619,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server (Not Benchmarked)',
+        content:
+          '**SeekerClaw is an open-source Android app that runs an AI agent on your phone, which you message in Telegram or Discord; [the model does not run on the phone](https://github.com/sepivip/SeekerClaw#limits).** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+        items: [
+          '**Where your text goes:** Prompts and conversation context go to the model provider you choose (Claude, OpenAI, xAI Grok, OpenRouter) or to your own OpenAI-compatible server; the README and changelog name Ollama. Chat messages travel through Telegram or Discord.',
+          '**Setup order:** The [README setup steps](https://github.com/sepivip/SeekerClaw#get-started) start with a cloud provider and add a custom endpoint in Settings afterwards. The endpoint form expects a non-empty API key and warns that plain http:// sends the key unencrypted. We did not connect the app to any server.',
+          '**Features listed by the project:** Phone tools, long-term memory, scheduled jobs, web search, skills and remote tools over MCP. Optional Solana wallet features can move real money, and the README says transactions cannot be undone.',
+          '**Requirements and price:** Android 14 or newer on arm64, 4 GB RAM or more per the project notes, and a Telegram bot token at setup. The app is free; a model provider may charge you. The README calls the app a beta.',
+          '**Privacy and licence:** The [privacy policy](https://seekerclaw.xyz/privacy.html) says the developers run no server that receives your data. It also says Firebase Analytics is on by default and can be switched off. MIT-licensed [source code](https://github.com/sepivip/SeekerClaw).',
+          '**Install path:** [Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) or the APK on GitHub Releases. [Version 2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0) was released on 30 November 2026; the last commit we found is dated 25 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the README, the source code, the privacy policy and the store listing, read on 25 December 2026; PromptQuorum did not test SeekerClaw on a phone. Full notes: [SeekerClaw review](/power-local-llm/seekerclaw-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android Fragmentation: Storage, RAM, and Background Limits',
@@ -901,6 +922,7 @@ snippetBlocks: [
       { label: 'Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)', anchor: '#zero1llm' },
       { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
       { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
+      { label: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server (nicht gemessen)', anchor: '#seekerclaw' },
       { label: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload- und Termux-Wege', anchor: '#sideload-paths' },
@@ -1422,6 +1444,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server (nicht gemessen)',
+        content:
+          '**SeekerClaw ist eine quelloffene Android-App, die einen KI-Agenten auf Ihrem Smartphone ausführt, dem Sie über Telegram oder Discord schreiben; [das Modell läuft nicht auf dem Telefon](https://github.com/sepivip/SeekerClaw#limits).** Die App wurde nach dem Hauptvergleich ergänzt, steht daher nicht in der Vergleichstabelle und wurde von uns nicht auf unseren Testgeräten gemessen.',
+        items: [
+          '**Wohin Ihr Text geht:** Prompts und Gesprächskontext gehen an den gewählten Modellanbieter (Claude, OpenAI, xAI Grok, OpenRouter) oder an Ihren eigenen OpenAI-kompatiblen Server; README und Änderungsprotokoll nennen Ollama. Chatnachrichten laufen über Telegram oder Discord.',
+          '**Reihenfolge der Einrichtung:** Die [Schritte im README](https://github.com/sepivip/SeekerClaw#get-started) beginnen mit einem Cloud-Anbieter; einen eigenen Endpunkt fügen Sie danach in den Einstellungen hinzu. Das Formular erwartet einen nicht leeren API-Schlüssel und warnt, dass bei http:// der Schlüssel unverschlüsselt übertragen wird. Wir haben die App mit keinem Server verbunden.',
+          '**Funktionen laut Projekt:** Telefonwerkzeuge, Langzeitgedächtnis, geplante Aufgaben, Websuche, Skills und entfernte Werkzeuge über MCP. Die optionalen Solana-Wallet-Funktionen können echtes Geld bewegen, und laut README lassen sich Transaktionen nicht rückgängig machen.',
+          '**Anforderungen und Preis:** Android 14 oder neuer auf arm64, laut Projektnotizen mindestens 4 GB RAM und bei der Einrichtung ein Telegram-Bot-Token. Die App ist kostenlos; ein Modellanbieter kann Kosten berechnen. Das README bezeichnet die App als Beta.',
+          '**Datenschutz und Lizenz:** Laut [Datenschutzerklärung](https://seekerclaw.xyz/privacy.html) betreiben die Entwickler keinen Server, der Ihre Daten empfängt. Dort steht auch, dass Firebase Analytics standardmäßig aktiv ist und abgeschaltet werden kann. [Quellcode](https://github.com/sepivip/SeekerClaw) unter MIT-Lizenz.',
+          '**Installation:** [Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) oder die APK unter GitHub Releases. [Version 2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0) erschien am 30. November 2026; der letzte Commit, den wir gefunden haben, stammt vom 25. Dezember 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus README, Quellcode, Datenschutzerklärung und Store-Eintrag, gelesen am 25. Dezember 2026; PromptQuorum hat SeekerClaw nicht auf einem Smartphone getestet. Mehr dazu: [SeekerClaw im Check](/de/power-local-llm/seekerclaw-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits',
@@ -1728,6 +1770,7 @@ snippetBlocks: [
       { label: 'Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)', anchor: '#zero1llm' },
       { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
       { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
+      { label: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur (non mesuré)', anchor: '#seekerclaw' },
       { label: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan', anchor: '#android-fragmentation' },
       { label: 'Intégration feuille de partage Android', anchor: '#share-sheet' },
       { label: 'Chemins de sideload et Termux : L\'avantage Android', anchor: '#sideload-paths' },
@@ -2249,6 +2292,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur (non mesuré)',
+        content:
+          '**SeekerClaw est une application Android open source qui exécute un agent IA sur votre téléphone, auquel vous écrivez via Telegram ou Discord ; [le modèle ne tourne pas sur le téléphone](https://github.com/sepivip/SeekerClaw#limits).** Ajoutée après la comparaison principale, elle ne figure pas dans le tableau comparatif et nous ne l’avons pas mesurée sur nos téléphones de test.',
+        items: [
+          '**Où va votre texte :** Les prompts et le contexte de conversation sont envoyés au fournisseur de modèle choisi (Claude, OpenAI, xAI Grok, OpenRouter) ou à votre propre serveur compatible OpenAI ; le README et le journal des modifications citent Ollama. Les messages passent par Telegram ou Discord.',
+          '**Ordre de configuration :** Les [étapes du README](https://github.com/sepivip/SeekerClaw#get-started) commencent par un fournisseur cloud ; le point d’accès personnalisé s’ajoute ensuite dans les réglages. Le formulaire exige une clé API non vide et avertit qu’en http:// la clé est transmise sans chiffrement. Nous n’avons connecté l’application à aucun serveur.',
+          '**Fonctions annoncées par le projet :** Outils du téléphone, mémoire à long terme, tâches planifiées, recherche web, compétences et outils distants via MCP. Les fonctions optionnelles de portefeuille Solana peuvent déplacer de l’argent réel, et le README précise que les transactions sont irréversibles.',
+          '**Prérequis et prix :** Android 14 ou plus récent en arm64, au moins 4 Go de RAM selon les notes du projet, et un jeton de bot Telegram à la configuration. L’application est gratuite ; un fournisseur de modèle peut vous facturer. Le README la présente comme une version bêta.',
+          '**Confidentialité et licence :** La [politique de confidentialité](https://seekerclaw.xyz/privacy.html) indique que les développeurs n’exploitent aucun serveur recevant vos données. Elle précise aussi que Firebase Analytics est activé par défaut et peut être désactivé. [Code source](https://github.com/sepivip/SeekerClaw) sous licence MIT.',
+          '**Installation :** [Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) ou l’APK sur GitHub Releases. La [version 2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0) est sortie le 30 novembre 2026 ; le dernier commit que nous avons trouvé date du 25 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent du README, du code source, de la politique de confidentialité et de la fiche de la boutique, consultés le 25 décembre 2026 ; PromptQuorum n’a pas testé SeekerClaw sur un téléphone. Détails : [test de SeekerClaw](/fr/power-local-llm/seekerclaw-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan',
@@ -2536,6 +2599,7 @@ snippetBlocks: [
       { label: 'Zero1LLM：PCとつながるローカルAI（未計測）', anchor: '#zero1llm' },
       { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
       { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
+      { label: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント（未計測）', anchor: '#seekerclaw' },
       { label: 'Android の断片化：ストレージ、RAM、バックグラウンド制限', anchor: '#android-fragmentation' },
       { label: 'Android シェアシート統合', anchor: '#share-sheet' },
       { label: 'サイドロードと Termux パス：Android の利点', anchor: '#sideload-paths' },
@@ -3057,6 +3121,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント（未計測）',
+        content:
+          '**SeekerClawは、スマホ上でAIエージェントを動かし、TelegramやDiscordから話しかけるオープンソースのAndroidアプリです。[モデルはスマホ上では動きません](https://github.com/sepivip/SeekerClaw#limits)。**主な比較の後に追加したため比較表には含まれず、当サイトのテスト端末では計測していません。',
+        items: [
+          '**テキストの送信先：**プロンプトと会話の文脈は、選んだモデル提供元（Claude、OpenAI、xAI Grok、OpenRouter）か、自分で用意したOpenAI互換サーバーに送られます。READMEと変更履歴にはOllamaの名前があります。チャットのメッセージはTelegramまたはDiscordを経由します。',
+          '**設定の順番：**[READMEの手順](https://github.com/sepivip/SeekerClaw#get-started)はクラウドの提供元から始まり、独自のエンドポイントは後から設定画面で追加します。入力欄は空でないAPIキーを求め、http://ではキーが暗号化されずに送られると警告します。当サイトではどのサーバーにも接続していません。',
+          '**プロジェクトが挙げる機能：**スマホ操作のツール、長期記憶、予約実行、ウェブ検索、スキル、MCP経由の外部ツール。任意のSolanaウォレット機能は実際のお金を動かすことがあり、READMEによると取引は取り消せません。',
+          '**要件と料金：**arm64のAndroid 14以降、プロジェクトの資料ではRAM 4GB以上、設定時にTelegramのボットトークンが必要です。アプリは無料ですが、モデル提供元の利用料がかかる場合があります。READMEはベータ版としています。',
+          '**プライバシーとライセンス：**[プライバシーポリシー](https://seekerclaw.xyz/privacy.html)によると、開発者はユーザーのデータを受け取るサーバーを運用していません。また、Firebase Analyticsは初期状態で有効で、オフにできます。[ソースコード](https://github.com/sepivip/SeekerClaw)はMITライセンスです。',
+          '**入手方法：**[Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app)またはGitHub ReleasesのAPK。[バージョン2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0)は2026年11月30日に公開されました。確認できた最新のコミットは2026年12月25日付です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の情報はREADME、ソースコード、プライバシーポリシー、ストアの掲載内容に基づきます（2026年12月25日確認）。PromptQuorumはSeekerClawをスマホで検証していません。詳しくは[SeekerClawレビュー](/ja/power-local-llm/seekerclaw-review)をご覧ください。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android の断片化：ストレージ、RAM、バックグラウンド制限',
@@ -3360,6 +3444,7 @@ snippetBlocks: [
       { label: 'Zero1LLM：可连接电脑的本地 AI（未测速）', anchor: '#zero1llm' },
       { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
       { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
+      { label: 'SeekerClaw：使用云端模型或自有服务器的手机智能体（未实测）', anchor: '#seekerclaw' },
       { label: '安卓碎片化：存储、RAM 与后台限制', anchor: '#android-fragmentation' },
       { label: '安卓分享菜单集成', anchor: '#share-sheet' },
       { label: '侧载与 Termux 路径', anchor: '#sideload-paths' },
@@ -3882,6 +3967,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw：使用云端模型或自有服务器的手机智能体（未实测）',
+        content:
+          '**SeekerClaw 是一款开源 Android 应用，在手机上运行 AI 智能体，你通过 Telegram 或 Discord 给它发消息；[模型并不在手机上运行](https://github.com/sepivip/SeekerClaw#limits)。**它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上实测过。',
+        items: [
+          '**文本发往哪里：**提示词和对话上下文会发送给你选择的模型提供商（Claude、OpenAI、xAI Grok、OpenRouter），或你自己的 OpenAI 兼容服务器；README 和更新日志提到了 Ollama。聊天消息经由 Telegram 或 Discord 传输。',
+          '**设置顺序：**[README 的设置步骤](https://github.com/sepivip/SeekerClaw#get-started)从云端提供商开始，之后再到设置中添加自定义端点。端点表单要求 API 密钥不能为空，并提示使用 http:// 时密钥会以未加密方式发送。我们没有将该应用连接到任何服务器。',
+          '**项目列出的功能：**手机工具、长期记忆、定时任务、网页搜索、技能，以及通过 MCP 使用的远程工具。可选的 Solana 钱包功能可能动用真实资金，README 说明交易无法撤销。',
+          '**系统要求和价格：**arm64 架构的 Android 14 或更高版本，项目说明要求 4GB 以上内存，设置时需要 Telegram 机器人令牌。应用免费；模型提供商可能向你收费。README 称该应用为测试版。',
+          '**隐私与许可证：**[隐私政策](https://seekerclaw.xyz/privacy.html)称开发者没有运行接收你数据的服务器；同时说明 Firebase Analytics 默认开启，可以关闭。[源代码](https://github.com/sepivip/SeekerClaw)采用 MIT 许可证。',
+          '**安装方式：**[Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) 或 GitHub Releases 上的 APK。[2.4.0 版](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0)发布于2026年11月30日；我们查到的最近一次提交日期为2026年12月25日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自 README、源代码、隐私政策和应用商店页面，查阅日期为2026年12月25日；PromptQuorum 没有在手机上测试过 SeekerClaw。详见 [SeekerClaw 评测](/zh/power-local-llm/seekerclaw-review)。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: '安卓碎片化：存储、RAM 与后台限制',
@@ -4165,6 +4270,7 @@ snippetBlocks: [
       { label: 'Zero1LLM: IA local conectada al ordenador (sin medir)', anchor: '#zero1llm' },
       { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
       { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
+      { label: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor (sin medir)', anchor: '#seekerclaw' },
       { label: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integración con el panel compartir de Android', anchor: '#share-sheet' },
       { label: 'Rutas de sideload y Termux', anchor: '#sideload-paths' },
@@ -4686,6 +4792,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor (sin medir)',
+        content:
+          '**SeekerClaw es una app de código abierto para Android que ejecuta un agente de IA en tu teléfono, al que escribes por Telegram o Discord; [el modelo no se ejecuta en el teléfono](https://github.com/sepivip/SeekerClaw#limits).** Se añadió después de la comparativa principal, así que no está en la tabla comparativa y no la hemos medido en nuestros teléfonos de prueba.',
+        items: [
+          '**A dónde va tu texto:** Los prompts y el contexto de la conversación se envían al proveedor de modelos que elijas (Claude, OpenAI, xAI Grok, OpenRouter) o a tu propio servidor compatible con OpenAI; el README y el registro de cambios mencionan Ollama. Los mensajes pasan por Telegram o Discord.',
+          '**Orden de configuración:** Los [pasos del README](https://github.com/sepivip/SeekerClaw#get-started) empiezan con un proveedor en la nube y añaden después un endpoint propio en los ajustes. El formulario exige una clave de API no vacía y advierte que con http:// la clave viaja sin cifrar. No hemos conectado la app a ningún servidor.',
+          '**Funciones que indica el proyecto:** Herramientas del teléfono, memoria a largo plazo, tareas programadas, búsqueda web, habilidades y herramientas remotas por MCP. Las funciones opcionales de monedero Solana pueden mover dinero real, y según el README las transacciones no se pueden deshacer.',
+          '**Requisitos y precio:** Android 14 o posterior en arm64, 4 GB de RAM o más según las notas del proyecto y un token de bot de Telegram al configurar. La app es gratis; un proveedor de modelos puede cobrarte. El README la describe como beta.',
+          '**Privacidad y licencia:** La [política de privacidad](https://seekerclaw.xyz/privacy.html) indica que los desarrolladores no tienen ningún servidor que reciba tus datos. También indica que Firebase Analytics está activado por defecto y se puede desactivar. [Código fuente](https://github.com/sepivip/SeekerClaw) con licencia MIT.',
+          '**Instalación:** [Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) o el APK en GitHub Releases. La [versión 2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0) se publicó el 30 de noviembre de 2026; el último commit que encontramos es del 25 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden del README, el código fuente, la política de privacidad y la ficha de la tienda, consultados el 25 de diciembre de 2026; PromptQuorum no ha probado SeekerClaw en un teléfono. Más detalles: [análisis de SeekerClaw](/es/power-local-llm/seekerclaw-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano',
@@ -4969,6 +5095,7 @@ snippetBlocks: [
       { label: 'Zero1LLM: IA local com conexão ao computador (não medido)', anchor: '#zero1llm' },
       { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
       { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
+      { label: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor (não medido)', anchor: '#seekerclaw' },
       { label: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integração com o painel de compartilhamento do Android', anchor: '#share-sheet' },
       { label: 'Caminhos de sideload e Termux', anchor: '#sideload-paths' },
@@ -5490,6 +5617,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor (não medido)',
+        content:
+          '**O SeekerClaw é um app de código aberto para Android que executa um agente de IA no seu celular, com quem você conversa pelo Telegram ou Discord; [o modelo não roda no celular](https://github.com/sepivip/SeekerClaw#limits).** Ele foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não foi medido nos nossos celulares de teste.',
+        items: [
+          '**Para onde vai o seu texto:** Os prompts e o contexto da conversa são enviados ao provedor de modelos escolhido (Claude, OpenAI, xAI Grok, OpenRouter) ou ao seu próprio servidor compatível com OpenAI; o README e o registro de mudanças citam o Ollama. As mensagens passam pelo Telegram ou Discord.',
+          '**Ordem da configuração:** Os [passos do README](https://github.com/sepivip/SeekerClaw#get-started) começam com um provedor na nuvem e só depois adicionam um endpoint próprio nas configurações. O formulário exige uma chave de API não vazia e avisa que com http:// a chave é enviada sem criptografia. Não conectamos o app a nenhum servidor.',
+          '**Recursos listados pelo projeto:** Ferramentas do celular, memória de longo prazo, tarefas agendadas, busca na web, habilidades e ferramentas remotas via MCP. Os recursos opcionais de carteira Solana podem movimentar dinheiro de verdade, e segundo o README as transações não podem ser desfeitas.',
+          '**Requisitos e preço:** Android 14 ou mais recente em arm64, 4 GB de RAM ou mais segundo as notas do projeto e um token de bot do Telegram na configuração. O app é gratuito; um provedor de modelos pode cobrar de você. O README o chama de beta.',
+          '**Privacidade e licença:** A [política de privacidade](https://seekerclaw.xyz/privacy.html) diz que os desenvolvedores não mantêm nenhum servidor que receba seus dados. Diz também que o Firebase Analytics vem ativado por padrão e pode ser desativado. [Código-fonte](https://github.com/sepivip/SeekerClaw) sob licença MIT.',
+          '**Instalação:** [Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) ou o APK no GitHub Releases. A [versão 2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0) foi lançada em 30 de novembro de 2026; o último commit que encontramos é de 25 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm do README, do código-fonte, da política de privacidade e da página na loja, lidos em 25 de dezembro de 2026; a PromptQuorum não testou o SeekerClaw em um celular. Mais detalhes: [análise do SeekerClaw](/pt/power-local-llm/seekerclaw-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano',
@@ -5773,6 +5920,7 @@ snippetBlocks: [
       { label: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)', anchor: '#zero1llm' },
       { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
       { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
+      { label: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص (لم يُقَس)', anchor: '#seekerclaw' },
       { label: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية', anchor: '#android-fragmentation' },
       { label: 'التكامل مع قائمة المشاركة في Android', anchor: '#share-sheet' },
       { label: 'مسارات التحميل الجانبي وTermux', anchor: '#sideload-paths' },
@@ -6294,6 +6442,26 @@ snippetBlocks: [
           },
         ],
       },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص (لم يُقَس)',
+        content:
+          '**تطبيق SeekerClaw مفتوح المصدر لنظام Android ويشغّل وكيل ذكاء اصطناعي على هاتفك تراسله عبر Telegram أو Discord؛ [والنموذج لا يعمل على الهاتف](https://github.com/sepivip/SeekerClaw#limits).** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+        items: [
+          '**إلى أين يذهب نصّك:** تُرسل الأوامر وسياق المحادثة إلى مزوّد النموذج الذي تختاره (Claude أو OpenAI أو xAI Grok أو OpenRouter) أو إلى خادمك المتوافق مع OpenAI؛ ويذكر ملف README وسجل التغييرات Ollama. وتمر رسائل الدردشة عبر Telegram أو Discord.',
+          '**ترتيب الإعداد:** تبدأ [خطوات README](https://github.com/sepivip/SeekerClaw#get-started) بمزوّد سحابي، ثم تُضاف نقطة الاتصال المخصصة لاحقًا من الإعدادات. ويشترط النموذج مفتاح API غير فارغ، ويحذّر من أن http:// ترسل المفتاح دون تشفير. لم نوصل التطبيق بأي خادم.',
+          '**ميزات يذكرها المشروع:** أدوات الهاتف، وذاكرة طويلة المدى، ومهام مجدولة، وبحث في الويب، ومهارات، وأدوات بعيدة عبر MCP. وميزات محفظة Solana الاختيارية قد تحرّك أموالًا حقيقية، ويقول README إن المعاملات لا يمكن التراجع عنها.',
+          '**المتطلبات والسعر:** نظام Android 14 أو أحدث على معالج arm64، وذاكرة 4 GB أو أكثر بحسب ملاحظات المشروع، ورمز بوت Telegram عند الإعداد. التطبيق مجاني؛ وقد يحاسبك مزوّد النموذج. ويصفه README بأنه إصدار تجريبي.',
+          '**الخصوصية والترخيص:** تقول [سياسة الخصوصية](https://seekerclaw.xyz/privacy.html) إن المطوّرين لا يشغّلون خادمًا يستقبل بياناتك، وإن Firebase Analytics مفعّل افتراضيًا ويمكن إيقافه. [الشفرة المصدرية](https://github.com/sepivip/SeekerClaw) برخصة MIT.',
+          '**طريقة التثبيت:** [Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) أو ملف APK من GitHub Releases. صدر [الإصدار 2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0) في 30 نوفمبر 2026؛ وآخر commit وجدناه مؤرّخ في 25 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه من ملف README والشفرة المصدرية وسياسة الخصوصية وصفحة المتجر، وقد قُرئت في 25 ديسمبر 2026؛ لم تختبر PromptQuorum تطبيق SeekerClaw على هاتف. التفاصيل في [مراجعة SeekerClaw](/ar/power-local-llm/seekerclaw-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية',
@@ -6577,6 +6745,7 @@ snippetBlocks: [
       { label: 'Zero1LLM: 컴퓨터와 연결되는 로컬 AI(미측정)', anchor: '#zero1llm' },
       { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
       { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
+      { label: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트 (미측정)', anchor: '#seekerclaw' },
       { label: 'Android 파편화: 스토리지, RAM, 백그라운드 제한', anchor: '#android-fragmentation' },
       { label: 'Android 공유 패널 통합', anchor: '#share-sheet' },
       { label: '사이드로드 및 Termux 경로', anchor: '#sideload-paths' },
@@ -7099,6 +7268,26 @@ snippetBlocks: [
           {
             type: 'tip',
             text: '위 내용은 스토어 페이지와 개발사 문서를 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 Synaplan을 테스트하지 않았습니다. 자세한 내용은 [Synaplan 리뷰](/ko/power-local-llm/synaplan-review)를 참고하세요.',
+          },
+        ],
+      },
+      seekerclaw: {
+        id: 'seekerclaw',
+        title: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트 (미측정)',
+        content:
+          '**SeekerClaw는 휴대폰에서 AI 에이전트를 실행하고 Telegram이나 Discord로 대화하는 오픈소스 Android 앱입니다. [모델은 휴대폰에서 실행되지 않습니다](https://github.com/sepivip/SeekerClaw#limits).** 주요 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+        items: [
+          '**텍스트가 전달되는 곳:** 프롬프트와 대화 맥락은 선택한 모델 제공업체(Claude, OpenAI, xAI Grok, OpenRouter)나 직접 운영하는 OpenAI 호환 서버로 전송됩니다. README와 변경 기록에는 Ollama가 언급됩니다. 채팅 메시지는 Telegram이나 Discord를 거칩니다.',
+          '**설정 순서:** [README의 설정 단계](https://github.com/sepivip/SeekerClaw#get-started)는 클라우드 제공업체로 시작하며, 사용자 지정 엔드포인트는 이후 설정에서 추가합니다. 입력 양식은 비어 있지 않은 API 키를 요구하고, http://를 쓰면 키가 암호화되지 않은 채 전송된다고 경고합니다. 당사는 앱을 어떤 서버에도 연결하지 않았습니다.',
+          '**프로젝트가 밝힌 기능:** 휴대폰 도구, 장기 메모리, 예약 작업, 웹 검색, 스킬, MCP를 통한 원격 도구를 제공합니다. 선택 사항인 Solana 지갑 기능은 실제 돈을 움직일 수 있으며, README에 따르면 거래는 되돌릴 수 없습니다.',
+          '**요구 사항과 가격:** arm64 기반 Android 14 이상, 프로젝트 문서 기준 RAM 4GB 이상, 설정 시 Telegram 봇 토큰이 필요합니다. 앱은 무료이며 모델 제공업체가 요금을 부과할 수 있습니다. README는 이 앱을 베타라고 설명합니다.',
+          '**개인정보와 라이선스:** [개인정보처리방침](https://seekerclaw.xyz/privacy.html)에 따르면 개발자는 사용자 데이터를 받는 서버를 운영하지 않습니다. 또한 Firebase Analytics는 기본으로 켜져 있으며 끌 수 있습니다. [소스 코드](https://github.com/sepivip/SeekerClaw)는 MIT 라이선스입니다.',
+          '**설치 방법:** [Google Play](https://play.google.com/store/apps/details?id=com.seekerclaw.app) 또는 GitHub Releases의 APK. [버전 2.4.0](https://github.com/sepivip/SeekerClaw/releases/tag/v2.4.0)은 2026년 11월 30일에 출시됐으며, 확인한 가장 최근 커밋은 2026년 12월 25일입니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 README, 소스 코드, 개인정보처리방침, 스토어 페이지를 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 SeekerClaw를 테스트하지 않았습니다. 자세한 내용은 [SeekerClaw 리뷰](/ko/power-local-llm/seekerclaw-review)를 참고하세요.',
           },
         ],
       },
