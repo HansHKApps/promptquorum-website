@@ -791,6 +791,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'inference-gateway-review',
+      'llmkube-review',
+      'olla-review',
       'local-llm-software-directory',
       'apple-mlx-vs-nvidia-cuda-local-llm-2026',
       'deepseek-vs-qwen-local-comparison-2026',
@@ -951,6 +954,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'stella-review',
       'synaplan-review',
       'lollms-webui-review',
       'xberg-review',
@@ -1066,6 +1070,13 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'claude-command-center-review',
+      'my-virtual-office-review',
+      'bankmcp-review',
+      'tiledesk-review',
+      'devo-review',
+      'vigil-soc-review',
+      'martinloop-review',
       'dagu-review',
       'avibe-review',
       'kibitz-review',
@@ -1336,6 +1347,13 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'starcat-review',
+      'orbi-review',
+      'mattermost-agents-review',
+      'sdmetrics-review',
+      'seekerclaw-review',
+      'lightning-pose-review',
+      'ilastik-review',
       'rssbox-review',
       'sleap-review',
       'usertour-review',
@@ -1415,6 +1433,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'audiototext-review',
       'local-whisper-stt-comparison',
       'local-vision-models-llava-ollama-2026',
       'local-tts-voice-cloning-piper-coqui-xtts',

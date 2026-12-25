@@ -793,6 +793,25 @@ import { article as a_kibitz_review } from './articles/kibitz-review'
 import { article as a_rssbox_review } from './articles/rssbox-review'
 import { article as a_avibe_review } from './articles/avibe-review'
 import { article as a_dagu_review } from './articles/dagu-review'
+import { article as a_martinloop_review } from './articles/martinloop-review'
+import { article as a_vigil_soc_review } from './articles/vigil-soc-review'
+import { article as a_ilastik_review } from './articles/ilastik-review'
+import { article as a_lightning_pose_review } from './articles/lightning-pose-review'
+import { article as a_seekerclaw_review } from './articles/seekerclaw-review'
+import { article as a_devo_review } from './articles/devo-review'
+import { article as a_olla_review } from './articles/olla-review'
+import { article as a_tiledesk_review } from './articles/tiledesk-review'
+import { article as a_bankmcp_review } from './articles/bankmcp-review'
+import { article as a_audiototext_review } from './articles/audiototext-review'
+import { article as a_my_virtual_office_review } from './articles/my-virtual-office-review'
+import { article as a_stella_review } from './articles/stella-review'
+import { article as a_llmkube_review } from './articles/llmkube-review'
+import { article as a_sdmetrics_review } from './articles/sdmetrics-review'
+import { article as a_mattermost_agents_review } from './articles/mattermost-agents-review'
+import { article as a_orbi_review } from './articles/orbi-review'
+import { article as a_starcat_review } from './articles/starcat-review'
+import { article as a_claude_command_center_review } from './articles/claude-command-center-review'
+import { article as a_inference_gateway_review } from './articles/inference-gateway-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1623,6 +1642,25 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rssbox-review': a_rssbox_review,
   'avibe-review': a_avibe_review,
   'dagu-review': a_dagu_review,
+  'martinloop-review': a_martinloop_review,
+  'vigil-soc-review': a_vigil_soc_review,
+  'ilastik-review': a_ilastik_review,
+  'lightning-pose-review': a_lightning_pose_review,
+  'seekerclaw-review': a_seekerclaw_review,
+  'devo-review': a_devo_review,
+  'olla-review': a_olla_review,
+  'tiledesk-review': a_tiledesk_review,
+  'bankmcp-review': a_bankmcp_review,
+  'audiototext-review': a_audiototext_review,
+  'my-virtual-office-review': a_my_virtual_office_review,
+  'stella-review': a_stella_review,
+  'llmkube-review': a_llmkube_review,
+  'sdmetrics-review': a_sdmetrics_review,
+  'mattermost-agents-review': a_mattermost_agents_review,
+  'orbi-review': a_orbi_review,
+  'starcat-review': a_starcat_review,
+  'claude-command-center-review': a_claude_command_center_review,
+  'inference-gateway-review': a_inference_gateway_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
