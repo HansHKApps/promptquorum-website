@@ -145,10 +145,22 @@ Writers do not need to create or manage og:images; they are handled automaticall
 **Never create a new picture.** No hero images, posters, diagrams, screenshots-as-art or any other new image file for new or updated pages, apps, comparisons or roundups, in any cluster or language. This covers `/api/hero-image`, the `scripts/gen-*heroes*` scripts and paid image tools. Only an explicit order from the owner, naming the pictures, lifts it for that order.
 
 - **New page:** leave `heroImage` out of every language block. The share preview (`og:image`) then comes from `/api/og/<slug>` automatically; nothing to make or commit.
-- **Existing page:** keep its pictures as they are. Don't regenerate them. If a picture shows something false, remove the `heroImage` field (all affected languages) instead of making a new one.
+- **Existing page:** never regenerate its pictures; they are only removed or shrunk during a refresh (below). If a picture shows something false, remove the `heroImage` field (all affected languages).
 - Never point one language block at another language's picture.
 
 This rule replaces every older instruction to generate or localize images.
+
+## Pictures on refresh (owner rule 2026-12-25)
+
+Cuts the site size bit by bit. **Only as a step of a refresh the owner started. Never as its own run, never for other pages.**
+
+1. **Rank the page:** clicks of the last 90 days (gsc tool, `dimensions: ["page"]`), **all 9 language URLs of a page added together**, compared with all other article pages. Never judge by English alone.
+2. **In the top 200:** keep the title pictures and shrink them: `node scripts/shrink-page-pictures.mjs <slug>`.
+3. **Not in the top 200:** remove the title pictures in all 9 languages: delete the `heroImage` fields (and any `schema.image`/`ogImage` naming the same file) and the files. Before deleting a file, grep `src/` for its name; a file still used elsewhere stays.
+4. **Leave alone:** protected or held-out pages (SEO holdout, title test). If GSC gives no data, shrink only, remove nothing.
+5. Report per page: rank, kept+shrunk or removed, size before and after.
+
+Discover traffic does not count in this decision (under 0.2% of clicks, owner 2026-12-25).
 
 ## Image Attribution (SVG Branding)
 
