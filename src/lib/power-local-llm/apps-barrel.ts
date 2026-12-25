@@ -869,6 +869,26 @@ import { app as app_rembrandt } from './apps/rembrandt'
 import { app as app_nextgenup } from './apps/nextgenup'
 import { app as app_remiqora } from './apps/remiqora'
 import { app as app_neural_amp_modeler } from './apps/neural-amp-modeler'
+import { app as app_aurora_sre } from './apps/aurora-sre'
+import { app as app_blurt } from './apps/blurt'
+import { app as app_chordvox } from './apps/chordvox'
+import { app as app_grimoire } from './apps/grimoire'
+import { app as app_higress } from './apps/higress'
+import { app as app_lexicon } from './apps/lexicon'
+import { app as app_marimo } from './apps/marimo'
+import { app as app_mirobody } from './apps/mirobody'
+import { app as app_oh_my_ppt } from './apps/oh-my-ppt'
+import { app as app_ollaya } from './apps/ollaya'
+import { app as app_openasr } from './apps/openasr'
+import { app as app_openresearch } from './apps/openresearch'
+import { app as app_orange_data_mining } from './apps/orange-data-mining'
+import { app as app_peekaboo } from './apps/peekaboo'
+import { app as app_rag_assistant_for_zotero } from './apps/rag-assistant-for-zotero'
+import { app as app_ranuts_document } from './apps/ranuts-document'
+import { app as app_talkify } from './apps/talkify'
+import { app as app_tensorsharp } from './apps/tensorsharp'
+import { app as app_vocamac } from './apps/vocamac'
+import { app as app_xerj } from './apps/xerj'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1726,6 +1746,26 @@ export const localAiApps: ToolRecord[] = [
   app_nextgenup,
   app_remiqora,
   app_neural_amp_modeler,
+  app_aurora_sre,
+  app_blurt,
+  app_chordvox,
+  app_grimoire,
+  app_higress,
+  app_lexicon,
+  app_marimo,
+  app_mirobody,
+  app_oh_my_ppt,
+  app_ollaya,
+  app_openasr,
+  app_openresearch,
+  app_orange_data_mining,
+  app_peekaboo,
+  app_rag_assistant_for_zotero,
+  app_ranuts_document,
+  app_talkify,
+  app_tensorsharp,
+  app_vocamac,
+  app_xerj,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

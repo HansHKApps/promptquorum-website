@@ -984,6 +984,26 @@ import { article as a_rembrandt_review } from './articles/rembrandt-review'
 import { article as a_nextgenup_review } from './articles/nextgenup-review'
 import { article as a_remiqora_review } from './articles/remiqora-review'
 import { article as a_neural_amp_modeler_review } from './articles/neural-amp-modeler-review'
+import { article as a_aurora_sre_review } from './articles/aurora-sre-review'
+import { article as a_blurt_review } from './articles/blurt-review'
+import { article as a_chordvox_review } from './articles/chordvox-review'
+import { article as a_grimoire_review } from './articles/grimoire-review'
+import { article as a_higress_review } from './articles/higress-review'
+import { article as a_lexicon_review } from './articles/lexicon-review'
+import { article as a_marimo_review } from './articles/marimo-review'
+import { article as a_mirobody_review } from './articles/mirobody-review'
+import { article as a_oh_my_ppt_review } from './articles/oh-my-ppt-review'
+import { article as a_ollaya_review } from './articles/ollaya-review'
+import { article as a_openasr_review } from './articles/openasr-review'
+import { article as a_openresearch_review } from './articles/openresearch-review'
+import { article as a_orange_data_mining_review } from './articles/orange-data-mining-review'
+import { article as a_peekaboo_review } from './articles/peekaboo-review'
+import { article as a_rag_assistant_for_zotero_review } from './articles/rag-assistant-for-zotero-review'
+import { article as a_ranuts_document_review } from './articles/ranuts-document-review'
+import { article as a_talkify_review } from './articles/talkify-review'
+import { article as a_tensorsharp_review } from './articles/tensorsharp-review'
+import { article as a_vocamac_review } from './articles/vocamac-review'
+import { article as a_xerj_review } from './articles/xerj-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2005,6 +2025,26 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'nextgenup-review': a_nextgenup_review,
   'remiqora-review': a_remiqora_review,
   'neural-amp-modeler-review': a_neural_amp_modeler_review,
+  'aurora-sre-review': a_aurora_sre_review,
+  'blurt-review': a_blurt_review,
+  'chordvox-review': a_chordvox_review,
+  'grimoire-review': a_grimoire_review,
+  'higress-review': a_higress_review,
+  'lexicon-review': a_lexicon_review,
+  'marimo-review': a_marimo_review,
+  'mirobody-review': a_mirobody_review,
+  'oh-my-ppt-review': a_oh_my_ppt_review,
+  'ollaya-review': a_ollaya_review,
+  'openasr-review': a_openasr_review,
+  'openresearch-review': a_openresearch_review,
+  'orange-data-mining-review': a_orange_data_mining_review,
+  'peekaboo-review': a_peekaboo_review,
+  'rag-assistant-for-zotero-review': a_rag_assistant_for_zotero_review,
+  'ranuts-document-review': a_ranuts_document_review,
+  'talkify-review': a_talkify_review,
+  'tensorsharp-review': a_tensorsharp_review,
+  'vocamac-review': a_vocamac_review,
+  'xerj-review': a_xerj_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

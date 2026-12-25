@@ -4263,5 +4263,105 @@
     "cluster": "power-local-llm",
     "urlSlug": "neural-amp-modeler-review",
     "url": "/power-local-llm/neural-amp-modeler-review"
+  },
+  "aurora-sre": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aurora-sre-review",
+    "url": "/power-local-llm/aurora-sre-review"
+  },
+  "blurt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "blurt-review",
+    "url": "/power-local-llm/blurt-review"
+  },
+  "chordvox": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chordvox-review",
+    "url": "/power-local-llm/chordvox-review"
+  },
+  "grimoire": {
+    "cluster": "power-local-llm",
+    "urlSlug": "grimoire-review",
+    "url": "/power-local-llm/grimoire-review"
+  },
+  "higress": {
+    "cluster": "power-local-llm",
+    "urlSlug": "higress-review",
+    "url": "/power-local-llm/higress-review"
+  },
+  "lexicon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lexicon-review",
+    "url": "/power-local-llm/lexicon-review"
+  },
+  "marimo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "marimo-review",
+    "url": "/power-local-llm/marimo-review"
+  },
+  "mirobody": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mirobody-review",
+    "url": "/power-local-llm/mirobody-review"
+  },
+  "oh-my-ppt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "oh-my-ppt-review",
+    "url": "/power-local-llm/oh-my-ppt-review"
+  },
+  "ollaya": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ollaya-review",
+    "url": "/power-local-llm/ollaya-review"
+  },
+  "openasr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openasr-review",
+    "url": "/power-local-llm/openasr-review"
+  },
+  "openresearch": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openresearch-review",
+    "url": "/power-local-llm/openresearch-review"
+  },
+  "orange-data-mining": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orange-data-mining-review",
+    "url": "/power-local-llm/orange-data-mining-review"
+  },
+  "peekaboo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "peekaboo-review",
+    "url": "/power-local-llm/peekaboo-review"
+  },
+  "rag-assistant-for-zotero": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rag-assistant-for-zotero-review",
+    "url": "/power-local-llm/rag-assistant-for-zotero-review"
+  },
+  "ranuts-document": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ranuts-document-review",
+    "url": "/power-local-llm/ranuts-document-review"
+  },
+  "talkify": {
+    "cluster": "power-local-llm",
+    "urlSlug": "talkify-review",
+    "url": "/power-local-llm/talkify-review"
+  },
+  "tensorsharp": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tensorsharp-review",
+    "url": "/power-local-llm/tensorsharp-review"
+  },
+  "vocamac": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocamac-review",
+    "url": "/power-local-llm/vocamac-review"
+  },
+  "xerj": {
+    "cluster": "power-local-llm",
+    "urlSlug": "xerj-review",
+    "url": "/power-local-llm/xerj-review"
   }
 }
