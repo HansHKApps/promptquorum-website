@@ -827,6 +827,10 @@ Rules 1–8 (full text, one block for every guide): see `docs/GEO_WRITING_GUIDEL
 
 ---
 
+### Step 4.95: Pictures (every page-updater run)
+
+Apply repo `CLAUDE.md` "Pictures on refresh" to the refreshed page only: top 200 by 90-day clicks (all languages together) = keep and shrink (`node scripts/shrink-page-pictures.mjs <slug>`), otherwise remove in all 9 languages. Never create a new picture. Report rank, action and size.
+
 ### Step 4.9: Hub Skin (design only — mandatory for every new and updated article)
 
 Articles reached from a cluster hub should look like the hub. **Owner rule 2026-11-01: every NEW article and every updated article in `local-llms` / `power-local-llm` / `prompt-engineering` ships on the new design — no new or refreshed page may stay on the old design.** Set the skin flag **on every locale object of that article**, in the same run that creates or updates it:
