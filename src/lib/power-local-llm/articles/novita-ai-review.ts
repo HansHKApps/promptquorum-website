@@ -279,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Open Novita AI →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'Check Novita AI model pricing →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'See Novita AI serverless GPUs →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'See Novita AI serverless GPUs →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -633,7 +633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Novita AI öffnen →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'Novita-AI-Modellpreise prüfen →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'Novita-AI-Serverless-GPUs ansehen →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'Novita-AI-Serverless-GPUs ansehen →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -985,7 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Ouvrir Novita AI →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'Vérifier les tarifs des modèles de Novita AI →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'Voir les GPU Serverless de Novita AI →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'Voir les GPU Serverless de Novita AI →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Abrir Novita AI →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'Consulta los precios de modelos de Novita AI →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'Ver las GPUs Serverless de Novita AI →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'Ver las GPUs Serverless de Novita AI →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -1690,7 +1690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Novita AIを開く →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'Novita AIのモデル料金を確認 →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'Novita AIのServerless GPUを見る →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'Novita AIのServerless GPUを見る →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -2043,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: '打开 Novita AI →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: '查看 Novita AI 模型价格 →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: '查看 Novita AI Serverless GPU →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: '查看 Novita AI Serverless GPU →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -2396,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Novita AI 열기 →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'Novita AI 모델 가격 확인 →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'Novita AI Serverless GPU 보기 →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'Novita AI Serverless GPU 보기 →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -2748,7 +2748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'Abrir a Novita AI →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'Ver preços de modelos da Novita AI →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'Ver GPUs serverless da Novita AI →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'Ver GPUs serverless da Novita AI →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {
@@ -3100,7 +3100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         affiliateLinks: [
           { label: 'افتح Novita AI →', url: 'https://novita.ai/', productName: 'Novita AI', productCategory: 'Model API and GPU cloud' },
           { label: 'تحقق من أسعار نماذج Novita AI →', url: 'https://novita.ai/pricing', productName: 'Novita AI model API', productCategory: 'Model API' },
-          { label: 'اطّلع على Serverless GPU في Novita AI →', url: 'https://novita.ai/serverless', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
+          { label: 'اطّلع على Serverless GPU في Novita AI →', url: 'https://novita.ai/models', productName: 'Novita AI serverless GPUs', productCategory: 'GPU cloud' },
         ],
       },
       alternatives: {

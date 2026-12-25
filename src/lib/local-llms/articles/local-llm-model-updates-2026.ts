@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Sources',
           items: [
             'Hugging Face. (2026). "Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- Real-time benchmark rankings for all open-weight model releases.',
-            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- Architecture, benchmarks, and vision capability data for all Gemma 3 variants.',
+            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- Architecture, benchmarks, and vision capability data for all Gemma 3 variants.',
             'Meta AI. (2024). "Llama 3.3 Release." [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- Official announcement and specifications for Llama 3.3 70B.',
             'DeepSeek AI. (2025). "DeepSeek-R1 Technical Paper." [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- Chain-of-thought architecture and benchmark results for DeepSeek-R1.',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Official repository: open model list and release news.',
@@ -460,7 +460,7 @@ schema: {
           title: 'Fuentes',
           items: [
             'Hugging Face. (2026). "Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- Clasificaciones de benchmark en tiempo real para todos los lanzamientos de modelos open-weight.',
-            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- Arquitectura, benchmarks y datos de capacidad de visión para todas las variantes de Gemma 3.',
+            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- Arquitectura, benchmarks y datos de capacidad de visión para todas las variantes de Gemma 3.',
             'Meta AI. (2024). "Llama 3.3 Release." [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- Anuncio oficial y especificaciones de Llama 3.3 70B.',
             'DeepSeek AI. (2025). "DeepSeek-R1 Technical Paper." [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- Arquitectura chain-of-thought y resultados de benchmark para DeepSeek-R1.',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Repositorio oficial: lista de modelos abiertos y novedades.',
@@ -726,7 +726,7 @@ schema: {
           title: 'المصادر',
           items: [
             'Hugging Face. (2026). "Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- تصنيفات اختبار فورية لجميع إصدارات النماذج مفتوحة الأوزان.',
-            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- البنية والاختبارات وبيانات قدرة الرؤية لجميع نسخ Gemma 3.',
+            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- البنية والاختبارات وبيانات قدرة الرؤية لجميع نسخ Gemma 3.',
             'Meta AI. (2024). "Llama 3.3 Release." [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- الإعلان الرسمي ومواصفات Llama 3.3 70B.',
             'DeepSeek AI. (2025). "DeepSeek-R1 Technical Paper." [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- بنية سلسلة التفكير ونتائج اختبار لـ DeepSeek-R1.',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- المستودع الرسمي: قائمة النماذج المفتوحة والأخبار.',
@@ -1009,7 +1009,7 @@ schema: {
           title: 'Fontes',
           items: [
             'Hugging Face. (2026). "Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- rankings de benchmark em tempo real dos lançamentos open-weight.',
-            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- arquitetura, benchmarks e dados de visão de todas as variantes do Gemma 3.',
+            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- arquitetura, benchmarks e dados de visão de todas as variantes do Gemma 3.',
             'Meta AI. (2024). "Llama 3.3 Release." [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- anúncio oficial e especificações do Llama 3.3 70B.',
             'DeepSeek AI. (2025). "DeepSeek-R1 Technical Paper." [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- arquitetura de cadeia de raciocínio e resultados do DeepSeek-R1.',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- repositório oficial: lista de modelos abertos e notícias de lançamento.',
@@ -1296,7 +1296,7 @@ schema: {
           title: 'ソース',
           items: [
             'Hugging Face.（2026）."Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- すべてのオープンウェイトモデルリリースのリアルタイムベンチマークランキング。',
-            'Google DeepMind.（2025）."Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- すべての Gemma 3 バリアントのアーキテクチャ、ベンチマーク、ビジョン機能データ。',
+            'Google DeepMind.（2025）."Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- すべての Gemma 3 バリアントのアーキテクチャ、ベンチマーク、ビジョン機能データ。',
             'Meta AI.（2024）."Llama 3.3 Release." [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- Llama 3.3 70B の公式発表と仕様。',
             'DeepSeek AI.（2025）."DeepSeek-R1 Technical Paper." [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- DeepSeek-R1 のチェーンオブソートアーキテクチャと ベンチマーク結果。',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 公式リポジトリ：公開モデル一覧とニュース。',
@@ -1540,7 +1540,7 @@ schema: {
           title: 'Quellen',
           items: [
             'Hugging Face. (2026). "Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- Echtzeit-Benchmark-Rankings für alle Open-Weight-Modell-Releases.',
-            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- Architektur, Benchmarks und Vision-Fähigkeits-Daten für alle Gemma 3 Varianten.',
+            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- Architektur, Benchmarks und Vision-Fähigkeits-Daten für alle Gemma 3 Varianten.',
             'Meta AI. (2024). "Llama 3.3 Release." [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- Offizielle Ankündigung und Spezifikationen für Llama 3.3 70B.',
             'DeepSeek AI. (2025). "DeepSeek-R1 Technical Paper." [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- Chain-of-Thought-Architektur und Benchmark-Ergebnisse für DeepSeek-R1.',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Offizielles Repository: Liste offener Modelle und Neuigkeiten.',
@@ -1777,7 +1777,7 @@ schema: {
           title: '来源',
           items: [
             'Hugging Face。（2026）。"开源LLM排行榜"。[huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- 所有开源模型发布的实时基准排名。',
-            'Google DeepMind。（2025）。"Gemma 3技术报告"。[storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- 所有Gemma 3变体的架构、基准和视觉能力数据。',
+            'Google DeepMind。（2025）。"Gemma 3技术报告"。[storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- 所有Gemma 3变体的架构、基准和视觉能力数据。',
             'Meta AI。（2024）。"Llama 3.3发布"。[ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- Llama 3.3 70B的官方声明和规格。',
             'DeepSeek AI。（2025）。"DeepSeek-R1技术论文"。[arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- DeepSeek-R1的思维链架构和 基准结果。',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 官方仓库：开放模型列表与发布消息。',
@@ -2075,7 +2075,7 @@ schema: {
           title: 'Sources',
           items: [
             'Hugging Face. (2026). « Open LLM Leaderboard ». [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- Classements de benchmark en temps réel pour toutes les releases de modèles open-weight.',
-            'Google DeepMind. (2025). « Gemma 3 Technical Report ». [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- Architecture, benchmarks et données de capacité vision pour toutes les variantes Gemma 3.',
+            'Google DeepMind. (2025). « Gemma 3 Technical Report ». [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- Architecture, benchmarks et données de capacité vision pour toutes les variantes Gemma 3.',
             'Meta AI. (2024). « Llama 3.3 Release ». [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- Annonce officielle et spécifications pour Llama 3.3 70B.',
             'DeepSeek AI. (2025). « DeepSeek-R1 Technical Paper ». [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- Architecture chain-of-thought et résultats de benchmark pour DeepSeek-R1.',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- Dépôt officiel : liste des modèles ouverts et actualités.',
@@ -2334,7 +2334,7 @@ schema: {
           title: '출처',
           items: [
             'Hugging Face. (2026). "Open LLM Leaderboard." [huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) -- 모든 오픈 웨이트 모델 출시에 대한 실시간 벤치마크 순위.',
-            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf) -- 모든 Gemma 3 변형의 아키텍처, 벤치마크, 비전 기능 데이터.',
+            'Google DeepMind. (2025). "Gemma 3 Technical Report." [storage.googleapis.com/deepmind-media/gemma/gemma-3-report.pdf](https://arxiv.org/abs/2503.19786) -- 모든 Gemma 3 변형의 아키텍처, 벤치마크, 비전 기능 데이터.',
             'Meta AI. (2024). "Llama 3.3 Release." [ai.meta.com/blog/llama-3-3/](https://ai.meta.com/blog/llama-3-3/) -- Llama 3.3 70B의 공식 발표 및 사양.',
             'DeepSeek AI. (2025). "DeepSeek-R1 Technical Paper." [arxiv.org/abs/2501.12948](https://arxiv.org/abs/2501.12948) -- DeepSeek-R1의 연쇄 사고 아키텍처 및 벤치마크 결과.',
             'Qwen Team. (2026). "Qwen4." [github.com/QwenLM/Qwen4](https://github.com/QwenLM/Qwen4) -- 공식 저장소: 공개 모델 목록과 소식.',

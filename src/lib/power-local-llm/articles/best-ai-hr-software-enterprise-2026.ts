@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Regulation (EU) 2024/1689 (the EU AI Act), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — official text, including the Annex III high-risk classification for recruitment and worker-evaluation AI systems.',
           '[NYC Department of Consumer and Worker Protection: Automated Employment Decision Tools](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) — Local Law 144 requirements for bias audits, published results, and candidate notice.',
-          '[U.S. EEOC: Artificial Intelligence and Algorithmic Fairness Initiative](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — federal guidance on AI use in employment decisions.',
+          '[U.S. EEOC: Artificial Intelligence and Algorithmic Fairness Initiative](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — federal guidance on AI use in employment decisions.',
           '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — referenced for the risk-management and human-oversight practices described in the deployment section.',
           '[vLLM documentation](https://docs.vllm.ai/) — OpenAI-compatible serving layer referenced for the self-hosted deployment pattern.',
           '[Regulation (EU) 2026/1744 (AI Omnibus), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — secondary report of the 24 July 2026 publication and the 2 December 2027 date for stand-alone Annex III systems; confirm against the Official Journal.',
@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Verordnung (EU) 2024/1689 (EU-KI-Gesetz), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — offizieller Text, einschließlich der Hochrisikoeinstufung nach Anhang III für Recruiting- und Leistungsbewertungssysteme.',
           '[NYC Department of Consumer and Worker Protection: Automated Employment Decision Tools](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) — Anforderungen der Local Law 144 an Bias-Audits, veröffentlichte Ergebnisse und Bewerber-Information.',
-          '[U.S. EEOC: Artificial Intelligence and Algorithmic Fairness Initiative](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — föderale Leitlinien zum KI-Einsatz bei Beschäftigungsentscheidungen.',
+          '[U.S. EEOC: Artificial Intelligence and Algorithmic Fairness Initiative](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — föderale Leitlinien zum KI-Einsatz bei Beschäftigungsentscheidungen.',
           '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — referenziert für die im Deployment-Abschnitt beschriebenen Risikomanagement- und Aufsichtspraktiken.',
           '[vLLM-Dokumentation](https://docs.vllm.ai/) — OpenAI-kompatible Serving-Schicht, referenziert für das selbst gehostete Deployment-Muster.',
           '[Verordnung (EU) 2026/1744 (KI-Omnibus), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — Sekundärbericht zur Veröffentlichung am 24. Juli 2026 und zum 2. Dezember 2027 für eigenständige Anhang-III-Systeme; mit dem Amtsblatt abgleichen.',
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Règlement (UE) 2024/1689 (règlement IA de l\'UE), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — texte officiel, incluant la classification à haut risque de l\'annexe III pour les systèmes IA de recrutement et d\'évaluation des travailleurs.',
           '[NYC Department of Consumer and Worker Protection : Automated Employment Decision Tools](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) — exigences de la Local Law 144 en matière d\'audits de biais, de résultats publiés et de notification aux candidats.',
-          '[U.S. EEOC : Artificial Intelligence and Algorithmic Fairness Initiative](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — orientations fédérales américaines sur l\'usage de l\'IA dans les décisions d\'emploi.',
+          '[U.S. EEOC : Artificial Intelligence and Algorithmic Fairness Initiative](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — orientations fédérales américaines sur l\'usage de l\'IA dans les décisions d\'emploi.',
           '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — référencé pour les pratiques de gestion des risques et de supervision humaine décrites dans la section déploiement.',
           '[Documentation vLLM](https://docs.vllm.ai/) — couche de service compatible OpenAI référencée pour le schéma de déploiement auto-hébergé.',
           '[Règlement (UE) 2026/1744 (omnibus IA), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — compte rendu secondaire de la publication du 24 juillet 2026 et de la date du 2 décembre 2027 pour les systèmes autonomes de l\'annexe III ; à vérifier au Journal officiel.',
@@ -1309,7 +1309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[規則（EU）2024/1689（EU AI法）、EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) —— 採用・労働者評価AIシステムの附属書III高リスク分類を含む公式条文。',
           '[NYC Department of Consumer and Worker Protection：Automated Employment Decision Tools](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) —— Local Law 144のバイアス監査・結果公表・候補者通知に関する要件。',
-          '[米国EEOC：Artificial Intelligence and Algorithmic Fairness Initiative](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) —— 雇用意思決定におけるAI活用に関する米連邦ガイダンス。',
+          '[米国EEOC：Artificial Intelligence and Algorithmic Fairness Initiative](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) —— 雇用意思決定におけるAI活用に関する米連邦ガイダンス。',
           '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) —— 導入セクションで説明したリスク管理・人間監督の実践に関する参照元。',
           '[vLLMドキュメント](https://docs.vllm.ai/) —— セルフホスト型導入パターンで参照したOpenAI互換のサービング層。',
           '[規則(EU) 2026/1744（AIオムニバス）、National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — 2026年7月24日の公布と、附属書III単独型システムの2027年12月2日適用を伝える二次報道。EU官報で確認してください。',
@@ -1613,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[第（EU）2024/1689号条例（欧盟AI法案），EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) —— 官方文本，包括针对招聘和员工评估AI系统的附件III高风险分类。',
           '[纽约市消费者与劳工保护局：自动化就业决策工具](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) —— Local Law 144关于偏见审计、结果公布和候选人告知的要求。',
-          '[美国平等就业机会委员会（EEOC）：人工智能与算法公平倡议](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) —— 关于就业决策中AI应用的联邦指导。',
+          '[美国平等就业机会委员会（EEOC）：人工智能与算法公平倡议](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) —— 关于就业决策中AI应用的联邦指导。',
           '[NIST人工智能风险管理框架](https://www.nist.gov/itl/ai-risk-management-framework) —— 部署部分所述风险管理与人工监督实践的参考来源。',
           '[vLLM文档](https://docs.vllm.ai/) —— 自托管部署模式所参考的OpenAI兼容服务层。',
           '[法规(EU) 2026/1744（AI综合修订）, National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — 关于2026年7月24日公布及附件III独立系统2027年12月2日适用的二手报道；请以官方公报为准。',
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Reglamento (UE) 2024/1689 (el Reglamento de IA de la UE), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — texto oficial, incluida la clasificación de alto riesgo del Anexo III para sistemas de IA de reclutamiento y evaluación de trabajadores.',
           '[Departamento de Protección al Consumidor y al Trabajador de NYC: Herramientas Automatizadas de Decisión de Empleo](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) — requisitos de la Local Law 144 sobre auditorías de sesgo, resultados publicados y notificación a candidatos.',
-          '[EEOC de EE. UU.: Iniciativa de Inteligencia Artificial y Equidad Algorítmica](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — orientación federal sobre el uso de IA en decisiones de empleo.',
+          '[EEOC de EE. UU.: Iniciativa de Inteligencia Artificial y Equidad Algorítmica](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — orientación federal sobre el uso de IA en decisiones de empleo.',
           '[Marco de Gestión de Riesgos de IA del NIST](https://www.nist.gov/itl/ai-risk-management-framework) — referenciado para las prácticas de gestión de riesgos y supervisión humana descritas en la sección de despliegue.',
           '[Documentación de vLLM](https://docs.vllm.ai/) — capa de servicio compatible con OpenAI referenciada para el patrón de despliegue autoalojado.',
           '[Reglamento (UE) 2026/1744 (ómnibus de IA), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — informe secundario sobre la publicación del 24 de julio de 2026 y la fecha del 2 de diciembre de 2027 para sistemas independientes del anexo III; contrasta con el Diario Oficial.',
@@ -2219,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Regulamento (UE) 2024/1689 (o AI Act da UE), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — texto oficial, incluindo a classificação de alto risco do Anexo III para sistemas de IA de recrutamento e avaliação de trabalhadores.',
           '[Departamento de Proteção ao Consumidor e ao Trabalhador de NYC: Ferramentas Automatizadas de Decisão de Emprego](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) — exigências da Local Law 144 sobre auditorias de viés, resultados publicados e notificação a candidatos.',
-          '[EEOC dos EUA: Iniciativa de Inteligência Artificial e Equidade Algorítmica](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — orientação federal americana sobre uso de IA em decisões de emprego.',
+          '[EEOC dos EUA: Iniciativa de Inteligência Artificial e Equidade Algorítmica](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — orientação federal americana sobre uso de IA em decisões de emprego.',
           '[Estrutura de Gestão de Riscos de IA do NIST](https://www.nist.gov/itl/ai-risk-management-framework) — referenciada para as práticas de gestão de riscos e supervisão humana descritas na seção de implantação.',
           '[Documentação do vLLM](https://docs.vllm.ai/) — camada de serviço compatível com OpenAI referenciada para o padrão de implantação auto-hospedado.',
           '[Regulamento (UE) 2026/1744 (omnibus de IA), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — relato secundário da publicação de 24 de julho de 2026 e da data de 2 de dezembro de 2027 para sistemas autônomos do Anexo III; confirme no Jornal Oficial.',
@@ -2521,7 +2521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[اللائحة (EU) 2024/1689 (قانون الذكاء الاصطناعي الأوروبي)، EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — النص الرسمي، بما في ذلك تصنيف المخاطر العالية في الملحق الثالث لأنظمة الذكاء الاصطناعي الخاصة بالتوظيف وتقييم العاملين.',
           '[إدارة حماية المستهلك والعامل بمدينة نيويورك: أدوات قرار التوظيف الآلية](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) — متطلبات قانون نيويورك المحلي رقم 144 بشأن تدقيق التحيز ونشر النتائج وإشعار المرشحين.',
-          '[لجنة تكافؤ فرص العمل الأمريكية: مبادرة الذكاء الاصطناعي والإنصاف الخوارزمي](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — إرشادات فيدرالية أمريكية بشأن استخدام الذكاء الاصطناعي في قرارات التوظيف.',
+          '[لجنة تكافؤ فرص العمل الأمريكية: مبادرة الذكاء الاصطناعي والإنصاف الخوارزمي](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — إرشادات فيدرالية أمريكية بشأن استخدام الذكاء الاصطناعي في قرارات التوظيف.',
           '[إطار إدارة مخاطر الذكاء الاصطناعي من NIST](https://www.nist.gov/itl/ai-risk-management-framework) — مرجع لممارسات إدارة المخاطر والرقابة البشرية الموصوفة في قسم النشر.',
           '[وثائق vLLM](https://docs.vllm.ai/) — طبقة خدمة متوافقة مع OpenAI يُشار إليها في نمط النشر المستضاف ذاتيًا.',
           '[اللائحة (EU) 2026/1744 (حزمة تبسيط الذكاء الاصطناعي)، National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — تقرير ثانوي عن النشر في 24 يوليو 2026 وموعد 2 ديسمبر 2027 للأنظمة المستقلة في الملحق III؛ قارنه بالجريدة الرسمية.',
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[규정(EU) 2024/1689(EU AI법), EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) — 채용 및 근로자 평가 AI 시스템에 대한 부속서 III 고위험 분류를 포함한 공식 조문.',
           '[뉴욕시 소비자·노동자보호국: 자동화된 고용 의사결정 도구](https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page) — 편향 감사, 결과 공개, 후보자 통지에 관한 Local Law 144 요건.',
-          '[미국 평등고용기회위원회(EEOC): 인공지능 및 알고리즘 공정성 이니셔티브](https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — 고용 의사결정에서의 AI 활용에 관한 연방 지침.',
+          '[미국 평등고용기회위원회(EEOC): 인공지능 및 알고리즘 공정성 이니셔티브](https://web.archive.org/web/20220605102533/https://www.eeoc.gov/artificial-intelligence-and-algorithmic-fairness-initiative) — 고용 의사결정에서의 AI 활용에 관한 연방 지침.',
           '[NIST AI 위험관리 프레임워크](https://www.nist.gov/itl/ai-risk-management-framework) — 구축 섹션에서 설명한 위험 관리 및 인간 감독 관행의 참고 자료.',
           '[vLLM 문서](https://docs.vllm.ai/) — 자체 호스팅 배포 패턴에서 참조한 OpenAI 호환 서빙 계층.',
           '[규정 (EU) 2026/1744 (AI 옴니버스), National Law Review](https://natlawreview.com/article/eu-digital-omnibus-ai-enters-force) — 2026년 7월 24일 게재와 부속서 III 독립형 시스템의 2027년 12월 2일 적용을 전하는 2차 보도이며, EU 관보로 확인하십시오.',

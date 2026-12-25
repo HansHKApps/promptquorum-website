@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Différence clé': 'Télécommande pour ComfyUI seul ; iOS 15 ou ultérieur',
           },
           {
-            'Application': '[Mobile Comfy Creator](https://apps.apple.com/fr/app/id6752901529)',
+            'Application': '[Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529)',
             'Plateformes': 'iPhone, iPad',
             'Prix et licence': 'Gratuit, Pro annuel',
             'Source des modèles': 'ComfyUI, SwarmUI',
@@ -1166,7 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Options en ligne de commande de ComfyUI](https://github.com/comfyanonymous/ComfyUI/blob/master/comfy/cli_args.py) — l\'option --listen.',
           '[Reins](https://apps.apple.com/fr/app/id6739738501) — fiche App Store.',
           '[Comfy Portal](https://apps.apple.com/fr/app/id6741044736) — fiche App Store.',
-          '[Mobile Comfy Creator](https://apps.apple.com/fr/app/id6752901529) — fiche App Store.',
+          '[Mobile Comfy Creator](https://apps.apple.com/us/app/id6752901529) — fiche App Store.',
         ],
       },
       relatedReading: {

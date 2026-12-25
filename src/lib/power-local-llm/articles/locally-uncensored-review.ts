@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Locally Uncensored GitHub',
       'locallyuncensored',
     ],
-    leadAnswerBlock: '**Locally Uncensored is a free, open-source desktop app ([locallyuncensored.com](https://locallyuncensored.com), source at [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) that runs chat, a coding agent, image generation, video generation, and LoRA training on your own Windows, Linux or Mac computer, working as a front end over backends such as Ollama, llama.cpp, KoboldCpp, and LocalAI.** The application itself carries no subscription and no fee — it is licensed under [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), matching the directory\'s license listing for this tool. A separate, optional paid add-on called LU Labs Cloud sells hosted GPU inference by subscription or credit pack for people without capable local hardware; the desktop app does not require it. Its most distinctive feature is phone and tablet access to the PC-hosted model via a QR-code and passcode pairing flow, reachable over the local network by default or, if the user explicitly turns it on, over an encrypted Cloudflare Tunnel for access outside the LAN.',
+    leadAnswerBlock: '**Locally Uncensored is a free, open-source desktop app ([locallyuncensored.com](https://locallyuncensored.com), source at [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) that runs chat, a coding agent, image generation, video generation, and LoRA training on your own Windows, Linux or Mac computer, working as a front end over backends such as Ollama, llama.cpp, KoboldCpp, and LocalAI.** The application itself carries no subscription and no fee — it is licensed under [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), matching the directory\'s license listing for this tool. A separate, optional paid add-on called LU Labs Cloud sells hosted GPU inference by subscription or credit pack for people without capable local hardware; the desktop app does not require it. Its most distinctive feature is phone and tablet access to the PC-hosted model via a QR-code and passcode pairing flow, reachable over the local network by default or, if the user explicitly turns it on, over an encrypted Cloudflare Tunnel for access outside the LAN.',
     quickAnswerTop: {
       en: {
         question: 'What is Locally Uncensored and how much does it cost?',
@@ -83,7 +83,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Instead of running separate tools for chat, coding help, image generation, video generation, and LoRA training, Locally Uncensored gives you one installer that manages all of them on your own PC. Your phone or tablet can reach the model running on that PC by scanning a QR code, without the model itself running on the phone. The app is free; a separate paid service exists only for people who want cloud GPU power instead of using their own hardware.' },
         ],
         items: [
-          'Free and open-source; the [GitHub LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) is AGPL-3.0-only, matching this app\'s entry in the [Local LLM Software Directory](/directory)',
+          'Free and open-source; the [GitHub LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) is AGPL-3.0-only, matching this app\'s entry in the [Local LLM Software Directory](/directory)',
           'Runs on Windows 10/11 and Linux (.deb, .rpm, .AppImage); a macOS build for Apple Silicon (macOS 14 or newer, Intel Macs not supported) has shipped since version 3.0.6 and is labeled beta on the project\'s [Mac page](https://locallyuncensored.com/mac/), which states it has been tested on one machine only (an M5 Pro with 48 GB) — PromptQuorum has run only one first-hand session of the Mac build, on an M4 Mac with 24 GB (linked under Related Reading), not a full evaluation',
           'Works as a front end that detects and connects to existing local backends — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io), vLLM, and [LM Studio](https://lmstudio.ai) among them — or its own bundled "LU Engine" when none are installed',
           'Covers local chat, a coding agent that reads/edits/runs code inside a project folder, image generation, video generation, and LoRA training (the visual tasks via an automatically configured [ComfyUI](https://www.comfy.org) install) in one interface',
@@ -177,7 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Locally Uncensored Pricing: Free App, Paid Cloud Add-On',
-        content: '**The Locally Uncensored desktop app itself is free.** Its [GitHub LICENSE file](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) is AGPL-3.0-only, and the project\'s own materials state the local app "stays free either way" regardless of whether you also use the separate cloud option described below.',
+        content: '**The Locally Uncensored desktop app itself is free.** Its [GitHub LICENSE file](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) is AGPL-3.0-only, and the project\'s own materials state the local app "stays free either way" regardless of whether you also use the separate cloud option described below.',
         items: [
           'No subscription, account, or usage limit is required to install and use the local desktop app',
           'A separate, optional service called LU Labs Cloud (hosted at lu-labs.ai) sells hosted GPU inference through subscription plans or one-time credit packs, for people whose own hardware cannot carry the largest image and video models',
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Is Locally Uncensored Safe and Legit?',
         content: '**Locally Uncensored is open-source software with publicly inspectable code and a named maintainer account, but PromptQuorum has not security-audited it, so "safe" here means "verifiable", not "certified".** The checks below are the ones a reader can repeat.',
         items: [
-          'The full source code is public on [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) under [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), so anyone can read what the app does before installing it',
+          'The full source code is public on [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) under [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), so anyone can read what the app does before installing it',
           'Installers are published on the project\'s [GitHub Releases page](https://github.com/PurpleDoubleD/locally-uncensored/releases) and linked from [locallyuncensored.com](https://locallyuncensored.com); download from those two places only, not from third-party mirrors',
           'Chat, coding, image, video, and LoRA training run on your own machine; nothing leaves it unless you connect a cloud provider or enable remote access',
           'Phone and tablet pairing stays on the local network by default; the encrypted Cloudflare Tunnel is opt-in',
@@ -236,7 +236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'You need Intel Mac support — the project states that Intel Macs are not supported',
               'Your machine falls well below that floor — under roughly 8 GB RAM with no dedicated GPU — since the app will install, but the image, video, and LoRA-training models it hosts will run poorly or not at all',
               'You need vendor support with an SLA rather than a single independent maintainer and a GitHub issue tracker',
-              'The AGPL-3.0 license\'s copyleft terms do not fit a requirement your organization has for software you plan to modify and distribute — read the [LICENSE file](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) directly before deciding',
+              'The AGPL-3.0 license\'s copyleft terms do not fit a requirement your organization has for software you plan to modify and distribute — read the [LICENSE file](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) directly before deciding',
               'You specifically want a single vendor-published model rather than a front end you point at backends and models of your own choosing',
             ],
           },
@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'What is Locally Uncensored?', a: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), source at [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) is a free, open-source desktop app for Windows, Linux and macOS (beta) that runs local chat, code, and image-generation models through backends such as Ollama, llama.cpp, KoboldCpp, and LocalAI, or its own bundled engine.' },
           { q: 'Is Locally Uncensored free?', a: 'The desktop app itself is free, licensed under AGPL-3.0-only. A separate, optional service called LU Labs Cloud sells hosted GPU inference by subscription or credit pack for people who want cloud compute instead of their own hardware — it is not required to use the free local app.' },
-          { q: 'What license does Locally Uncensored use?', a: 'AGPL-3.0-only, per the [GitHub LICENSE file](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) and the license badge on the repository.' },
+          { q: 'What license does Locally Uncensored use?', a: 'AGPL-3.0-only, per the [GitHub LICENSE file](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) and the license badge on the repository.' },
           { q: 'What platforms does Locally Uncensored support?', a: 'Windows 10/11, Linux, and macOS. Windows and Linux ship as .exe, .deb, .rpm, and .AppImage installers, per the [GitHub Releases page](https://github.com/PurpleDoubleD/locally-uncensored/releases). The macOS build is a .dmg for Apple Silicon (macOS 14 or newer) that the project labels beta; Intel Macs are not supported.' },
           { q: 'Which local AI backends does Locally Uncensored work with?', a: 'It detects and connects to Ollama, llama.cpp, KoboldCpp, LocalAI, vLLM, LM Studio, Jan, TabbyAPI, GPT4All, Aphrodite, SGLang, and TGI, per the project\'s GitHub README, and can install and manage its own bundled "LU Engine" if none of those are already present.' },
           { q: 'How does phone or tablet access work?', a: 'You pair a phone or tablet by scanning a QR code in the desktop app and entering a six-digit passcode. By default, the paired device connects over your local network. Remote access from outside the network requires explicitly enabling an encrypted Cloudflare Tunnel — it is off by default, not automatic. The model continues to run on the PC in both cases.' },
@@ -317,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: 'The official homepage, describing the app\'s feature set, pricing, and remote-access design.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'Locally Uncensored on GitHub', description: 'The canonical source-code repository, README, license badge, and release history used throughout this review.' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Locally Uncensored LICENSE file', description: 'The application\'s actual license text — AGPL-3.0-only.' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Locally Uncensored LICENSE file', description: 'The application\'s actual license text — AGPL-3.0-only.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Locally Uncensored Releases', description: 'Official release history and installer downloads for Windows, Linux and macOS.' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: 'Project origin write-up', description: 'The developer\'s own account of why the project was built, published under the PurpleDoubleD dev.to account.' },
         ],
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Locally Uncensored Lizenz',
       'lokale KI-Modelle mit Smartphone-Zugriff',
     ],
-    leadAnswerBlock: '**Locally Uncensored ist eine kostenlose, quelloffene Desktop-App ([locallyuncensored.com](https://locallyuncensored.com), Quellcode unter [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)), die Chat-, Code- und Bildgenerierungs-Modelle auf Ihrem eigenen Windows-, Linux- oder Mac-Rechner ausführt und dabei als Oberfläche über Backends wie Ollama, llama.cpp, KoboldCpp und LocalAI dient.** Die Anwendung selbst ist ohne Abonnement und ohne Gebühr — sie steht unter der Lizenz [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), was der Lizenzangabe im Verzeichnis für dieses Tool entspricht. Ein separates, optionales kostenpflichtiges Zusatzangebot namens LU Labs Cloud verkauft gehostete GPU-Inferenz per Abonnement oder Guthaben-Paket für Nutzer ohne leistungsfähige lokale Hardware; die Desktop-App selbst setzt dies nicht voraus. Das markanteste Merkmal ist der Zugriff vom Smartphone oder Tablet auf das PC-gehostete Modell über eine QR-Code- und Passcode-Kopplung, erreichbar standardmäßig im lokalen Netzwerk oder, sofern explizit aktiviert, über einen verschlüsselten Cloudflare Tunnel für den Zugriff außerhalb des LAN.',
+    leadAnswerBlock: '**Locally Uncensored ist eine kostenlose, quelloffene Desktop-App ([locallyuncensored.com](https://locallyuncensored.com), Quellcode unter [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)), die Chat-, Code- und Bildgenerierungs-Modelle auf Ihrem eigenen Windows-, Linux- oder Mac-Rechner ausführt und dabei als Oberfläche über Backends wie Ollama, llama.cpp, KoboldCpp und LocalAI dient.** Die Anwendung selbst ist ohne Abonnement und ohne Gebühr — sie steht unter der Lizenz [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), was der Lizenzangabe im Verzeichnis für dieses Tool entspricht. Ein separates, optionales kostenpflichtiges Zusatzangebot namens LU Labs Cloud verkauft gehostete GPU-Inferenz per Abonnement oder Guthaben-Paket für Nutzer ohne leistungsfähige lokale Hardware; die Desktop-App selbst setzt dies nicht voraus. Das markanteste Merkmal ist der Zugriff vom Smartphone oder Tablet auf das PC-gehostete Modell über eine QR-Code- und Passcode-Kopplung, erreichbar standardmäßig im lokalen Netzwerk oder, sofern explizit aktiviert, über einen verschlüsselten Cloudflare Tunnel für den Zugriff außerhalb des LAN.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Locally Uncensored und wie viel kostet es?',
@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Statt getrennte Tools für Chat, Programmierhilfe, Bildgenerierung, Videogenerierung und LoRA-Training zu betreiben, bietet Locally Uncensored einen einzigen Installer, der all das auf Ihrem eigenen PC verwaltet. Ihr Smartphone oder Tablet erreicht das auf diesem PC laufende Modell durch Scannen eines QR-Codes, ohne dass das Modell selbst auf dem Smartphone läuft. Die App ist kostenlos; ein separater kostenpflichtiger Dienst existiert nur für alle, die Cloud-GPU-Leistung statt eigener Hardware nutzen möchten.' },
         ],
         items: [
-          'Kostenlos und quelloffen; die [GitHub-LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) ist AGPL-3.0-only, was dem Eintrag dieser App im [lokalen KI-Software-Verzeichnis](/de/directory) entspricht',
+          'Kostenlos und quelloffen; die [GitHub-LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) ist AGPL-3.0-only, was dem Eintrag dieser App im [lokalen KI-Software-Verzeichnis](/de/directory) entspricht',
           'Läuft unter Windows 10/11 und Linux (.deb, .rpm, .AppImage); ein macOS-Build für Apple Silicon (macOS 14 oder neuer, keine Intel-Macs) wird seit Version 3.0.6 ausgeliefert und ist auf der [Mac-Seite](https://locallyuncensored.com/mac/) des Projekts als Beta gekennzeichnet — dort steht, dass er nur auf einem Gerät getestet wurde (M5 Pro mit 48 GB); PromptQuorum hat den Mac-Build nur in einer ersten Sitzung auf einem M4-Mac mit 24 GB selbst ausprobiert (siehe Weiterführende Artikel), nicht umfassend bewertet',
           'Dient als Oberfläche, die bestehende lokale Backends erkennt und verbindet — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io), vLLM und [LM Studio](https://lmstudio.ai) darunter — oder die eigene mitgelieferte "LU Engine", wenn keines installiert ist',
           'Deckt lokalen Chat, einen Coding-Agenten, der innerhalb eines Projektordners liest/bearbeitet/ausführt, Bildgenerierung, Videogenerierung und LoRA-Training ab (die visuellen Aufgaben über eine automatisch konfigurierte [ComfyUI](https://www.comfy.org)-Installation) — alles in einer Oberfläche',
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Locally Uncensored Preise: Kostenlose App, kostenpflichtiges Cloud-Zusatzangebot',
-        content: '**Die Desktop-App Locally Uncensored selbst ist kostenlos.** Die [GitHub-LICENSE-Datei](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) ist AGPL-3.0-only, und die eigenen Projektmaterialien geben an, dass die lokale App "in jedem Fall kostenlos bleibt", unabhängig davon, ob Sie zusätzlich die unten beschriebene separate Cloud-Option nutzen.',
+        content: '**Die Desktop-App Locally Uncensored selbst ist kostenlos.** Die [GitHub-LICENSE-Datei](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) ist AGPL-3.0-only, und die eigenen Projektmaterialien geben an, dass die lokale App "in jedem Fall kostenlos bleibt", unabhängig davon, ob Sie zusätzlich die unten beschriebene separate Cloud-Option nutzen.',
         items: [
           'Kein Abonnement, kein Konto und kein Nutzungslimit erforderlich, um die lokale Desktop-App zu installieren und zu nutzen',
           'Ein separater, optionaler Dienst namens LU Labs Cloud (gehostet unter lu-labs.ai) verkauft gehostete GPU-Inferenz über Abonnementpläne oder einmalige Guthaben-Pakete, für Nutzer, deren eigene Hardware die größten Bild- und Video-Modelle nicht bewältigen kann',
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Ist Locally Uncensored sicher und seriös?',
         content: '**Locally Uncensored ist Open-Source-Software mit öffentlich einsehbarem Code und einem namentlich genannten Maintainer-Konto, wurde von PromptQuorum aber keinem Sicherheitsaudit unterzogen; „sicher" heißt hier also „überprüfbar", nicht „zertifiziert".** Die folgenden Punkte kann jeder Leser selbst nachprüfen.',
         items: [
-          'Der gesamte Quellcode ist auf [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) unter [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) öffentlich, sodass jeder vor der Installation nachlesen kann, was die App tut',
+          'Der gesamte Quellcode ist auf [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) unter [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) öffentlich, sodass jeder vor der Installation nachlesen kann, was die App tut',
           'Installer werden auf der [GitHub-Releases-Seite](https://github.com/PurpleDoubleD/locally-uncensored/releases) des Projekts veröffentlicht und von [locallyuncensored.com](https://locallyuncensored.com) verlinkt; lade sie nur von diesen beiden Stellen herunter, nicht von Drittanbieter-Spiegeln',
           'Chat, Coding, Bild, Video und LoRA-Training laufen auf deinem eigenen Rechner; nichts verlässt ihn, solange du keinen Cloud-Anbieter verbindest oder den Fernzugriff aktivierst',
           'Die Kopplung von Smartphone und Tablet bleibt standardmäßig im lokalen Netzwerk; der verschlüsselte Cloudflare Tunnel ist optional',
@@ -557,7 +557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Sie Unterstützung für Intel-Macs benötigen — laut Projekt werden Intel-Macs nicht unterstützt',
               'Ihr Rechner deutlich unter dieser Mindestausstattung liegt — unter etwa 8 GB RAM ohne dedizierte GPU —, da die App zwar installiert, die für Bild-, Video- und LoRA-Training gehosteten Modelle aber schlecht oder gar nicht laufen',
               'Sie Hersteller-Support mit SLA statt eines einzelnen unabhängigen Maintainers und eines GitHub-Issue-Trackers benötigen',
-              'Die Copyleft-Bedingungen der AGPL-3.0-Lizenz nicht zu einer Anforderung Ihrer Organisation passen, falls Sie die Software modifizieren und weitergeben möchten — lesen Sie die [LICENSE-Datei](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) direkt, bevor Sie entscheiden',
+              'Die Copyleft-Bedingungen der AGPL-3.0-Lizenz nicht zu einer Anforderung Ihrer Organisation passen, falls Sie die Software modifizieren und weitergeben möchten — lesen Sie die [LICENSE-Datei](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) direkt, bevor Sie entscheiden',
               'Sie gezielt ein einzelnes, vom Hersteller veröffentlichtes Modell möchten, statt einer Oberfläche, die Sie auf Backends und Modelle Ihrer eigenen Wahl richten',
             ],
           },
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Was ist Locally Uncensored?', a: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), Quellcode unter [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) ist eine kostenlose, quelloffene Desktop-App für Windows, Linux und macOS (Beta), die lokalen Chat, Code und Bildgenerierung über Backends wie Ollama, llama.cpp, KoboldCpp und LocalAI oder eine eigene mitgelieferte Engine ausführt.' },
           { q: 'Ist Locally Uncensored kostenlos?', a: 'Die Desktop-App selbst ist kostenlos, lizenziert unter AGPL-3.0-only. Ein separater, optionaler Dienst namens LU Labs Cloud verkauft gehostete GPU-Inferenz per Abonnement oder Guthaben-Paket für alle, die Cloud-Rechenleistung statt eigener Hardware nutzen möchten — er ist für die Nutzung der kostenlosen lokalen App nicht erforderlich.' },
-          { q: 'Welche Lizenz nutzt Locally Uncensored?', a: 'AGPL-3.0-only, laut der [GitHub-LICENSE-Datei](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) und dem Lizenz-Badge im Repository.' },
+          { q: 'Welche Lizenz nutzt Locally Uncensored?', a: 'AGPL-3.0-only, laut der [GitHub-LICENSE-Datei](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) und dem Lizenz-Badge im Repository.' },
           { q: 'Welche Plattformen unterstützt Locally Uncensored?', a: 'Windows 10/11, Linux und macOS. Für Windows und Linux gibt es .exe-, .deb-, .rpm- und .AppImage-Installer, laut der [GitHub-Releases-Seite](https://github.com/PurpleDoubleD/locally-uncensored/releases). Der macOS-Build ist eine .dmg-Datei für Apple Silicon (macOS 14 oder neuer), die das Projekt als Beta kennzeichnet; Intel-Macs werden nicht unterstützt.' },
           { q: 'Mit welchen lokalen KI-Backends arbeitet Locally Uncensored?', a: 'Die App erkennt und verbindet sich mit Ollama, llama.cpp, KoboldCpp, LocalAI, vLLM, LM Studio, Jan, TabbyAPI, GPT4All, Aphrodite, SGLang und TGI, laut dem GitHub-README des Projekts, und kann die eigene mitgelieferte "LU Engine" installieren und verwalten, falls keines davon bereits vorhanden ist.' },
           { q: 'Wie funktioniert der Zugriff vom Smartphone oder Tablet?', a: 'Sie koppeln ein Smartphone oder Tablet, indem Sie einen QR-Code in der Desktop-App scannen und einen sechsstelligen Passcode eingeben. Standardmäßig verbindet sich das gekoppelte Gerät über Ihr lokales Netzwerk. Für den Fernzugriff außerhalb des Netzwerks muss explizit ein verschlüsselter Cloudflare Tunnel aktiviert werden — er ist standardmäßig deaktiviert, nicht automatisch. Das Modell läuft in beiden Fällen weiterhin auf dem PC.' },
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: 'Die offizielle Homepage, die den Funktionsumfang, die Preisgestaltung und das Design des Fernzugriffs der App beschreibt.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'Locally Uncensored auf GitHub', description: 'Das kanonische Quellcode-Repository, README, Lizenz-Badge und die in dieser Review verwendete Release-Historie.' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Locally Uncensored LICENSE-Datei', description: 'Der tatsächliche Lizenztext der Anwendung — AGPL-3.0-only.' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Locally Uncensored LICENSE-Datei', description: 'Der tatsächliche Lizenztext der Anwendung — AGPL-3.0-only.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Locally Uncensored Releases', description: 'Offizielle Release-Historie und Installer-Downloads für Windows, Linux und macOS.' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: 'Projekt-Ursprungsbeitrag', description: 'Die eigene Darstellung des Entwicklers, warum das Projekt entstand, veröffentlicht unter dem dev.to-Account PurpleDoubleD.' },
         ],
@@ -680,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'licence Locally Uncensored',
       'modèles IA locaux avec accès smartphone',
     ],
-    leadAnswerBlock: '**Locally Uncensored est une application de bureau gratuite et open source ([locallyuncensored.com](https://locallyuncensored.com), code source sur [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) qui exécute des modèles de chat, de code et de génération d\'images sur votre propre ordinateur Windows, Linux ou Mac, en servant d\'interface au-dessus de moteurs comme Ollama, llama.cpp, KoboldCpp et LocalAI.** L\'application elle-même n\'a ni abonnement ni frais : elle est distribuée sous licence [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), ce qui correspond à la licence indiquée dans l\'annuaire pour cet outil. Un service payant distinct et optionnel, LU Labs Cloud, vend de l\'inférence GPU hébergée par abonnement ou par crédits pour les personnes sans matériel local suffisant ; l\'application de bureau ne l\'exige pas. Sa fonctionnalité la plus distinctive est l\'accès depuis un téléphone ou une tablette au modèle hébergé sur le PC via un couplage par QR code et code d\'accès, joignable par défaut sur le réseau local ou, si l\'utilisateur l\'active explicitement, via un tunnel Cloudflare chiffré pour un accès hors du réseau local.',
+    leadAnswerBlock: '**Locally Uncensored est une application de bureau gratuite et open source ([locallyuncensored.com](https://locallyuncensored.com), code source sur [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) qui exécute des modèles de chat, de code et de génération d\'images sur votre propre ordinateur Windows, Linux ou Mac, en servant d\'interface au-dessus de moteurs comme Ollama, llama.cpp, KoboldCpp et LocalAI.** L\'application elle-même n\'a ni abonnement ni frais : elle est distribuée sous licence [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), ce qui correspond à la licence indiquée dans l\'annuaire pour cet outil. Un service payant distinct et optionnel, LU Labs Cloud, vend de l\'inférence GPU hébergée par abonnement ou par crédits pour les personnes sans matériel local suffisant ; l\'application de bureau ne l\'exige pas. Sa fonctionnalité la plus distinctive est l\'accès depuis un téléphone ou une tablette au modèle hébergé sur le PC via un couplage par QR code et code d\'accès, joignable par défaut sur le réseau local ou, si l\'utilisateur l\'active explicitement, via un tunnel Cloudflare chiffré pour un accès hors du réseau local.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Locally Uncensored et combien coûte-t-il ?',
@@ -725,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Plutôt que d\'utiliser des outils séparés pour le chat, l\'aide au code, la génération d\'images, la génération de vidéos et l\'entraînement de LoRA, Locally Uncensored propose un seul installeur qui gère tout cela sur votre propre PC. Votre téléphone ou tablette peut accéder au modèle exécuté sur ce PC en scannant un QR code, sans que le modèle lui-même tourne sur le téléphone. L\'application est gratuite ; un service payant distinct n\'existe que pour ceux qui veulent de la puissance GPU dans le cloud plutôt que d\'utiliser leur propre matériel.' },
         ],
         items: [
-          'Gratuite et open source ; la [LICENSE GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) est AGPL-3.0-only, ce qui correspond à l\'entrée de cette application dans l\'[Annuaire des logiciels IA locaux](/fr/directory)',
+          'Gratuite et open source ; la [LICENSE GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) est AGPL-3.0-only, ce qui correspond à l\'entrée de cette application dans l\'[Annuaire des logiciels IA locaux](/fr/directory)',
           'Fonctionne sous Windows 10/11 et Linux (.deb, .rpm, .AppImage) ; une version macOS pour Apple Silicon (macOS 14 ou plus récent, Mac Intel non pris en charge) est livrée depuis la version 3.0.6 et signalée comme bêta sur la [page Mac](https://locallyuncensored.com/mac/) du projet, qui indique qu\'elle n\'a été testée que sur une seule machine (un M5 Pro avec 48 Go) — PromptQuorum n\'a mené qu\'une première session pratique avec la version Mac, sur un Mac M4 de 24 Go (voir Lectures complémentaires), sans évaluation complète',
           'Sert d\'interface qui détecte et se connecte aux moteurs locaux existants — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) et [LM Studio](https://lmstudio.ai) parmi eux — ou son propre "LU Engine" intégré si aucun n\'est installé',
           'Couvre le chat local, un agent de codage qui lit/modifie/exécute du code dans un dossier de projet, la génération d\'images, la génération de vidéos et l\'entraînement de LoRA (les tâches visuelles via une installation [ComfyUI](https://www.comfy.org) configurée automatiquement) dans une seule interface',
@@ -819,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Tarifs de Locally Uncensored : application gratuite, extension cloud payante',
-        content: '**L\'application de bureau Locally Uncensored elle-même est gratuite.** Son [fichier LICENSE GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) est AGPL-3.0-only, et les propres documents du projet indiquent que l\'application locale "reste gratuite dans tous les cas", que vous utilisiez ou non l\'option cloud distincte décrite ci-dessous.',
+        content: '**L\'application de bureau Locally Uncensored elle-même est gratuite.** Son [fichier LICENSE GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) est AGPL-3.0-only, et les propres documents du projet indiquent que l\'application locale "reste gratuite dans tous les cas", que vous utilisiez ou non l\'option cloud distincte décrite ci-dessous.',
         items: [
           'Aucun abonnement, compte ou limite d\'utilisation n\'est requis pour installer et utiliser l\'application de bureau locale',
           'Un service distinct et optionnel appelé LU Labs Cloud (hébergé sur lu-labs.ai) vend de l\'inférence GPU hébergée via des plans d\'abonnement ou des packs de crédits ponctuels, pour les personnes dont le matériel ne peut pas gérer les plus gros modèles d\'image et de vidéo',
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Locally Uncensored est-il sûr et fiable ?',
         content: '**Locally Uncensored est un logiciel open source au code publiquement consultable et au compte de mainteneur identifié, mais PromptQuorum ne l\'a pas soumis à un audit de sécurité : « sûr » signifie ici « vérifiable », pas « certifié ».** Les points ci-dessous peuvent être revérifiés par tout lecteur.',
         items: [
-          'Le code source complet est public sur [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) sous licence [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) : chacun peut lire ce que fait l\'application avant de l\'installer',
+          'Le code source complet est public sur [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) sous licence [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) : chacun peut lire ce que fait l\'application avant de l\'installer',
           'Les installateurs sont publiés sur la [page Releases GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) du projet et liés depuis [locallyuncensored.com](https://locallyuncensored.com) ; téléchargez-les uniquement à ces deux endroits, pas sur des miroirs tiers',
           'Le chat, le code, l\'image, la vidéo et l\'entraînement LoRA s\'exécutent sur votre machine ; rien n\'en sort tant que vous ne connectez pas un fournisseur cloud ni n\'activez l\'accès à distance',
           'Le couplage du téléphone et de la tablette reste par défaut sur le réseau local ; le Cloudflare Tunnel chiffré est optionnel',
@@ -878,7 +878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Vous avez besoin du support des Mac Intel — le projet indique que les Mac Intel ne sont pas pris en charge',
               'Votre machine est nettement en dessous de ce seuil — moins d\'environ 8 Go de RAM sans GPU dédié — car l\'application s\'installera, mais les modèles d\'image, de vidéo et de LoRA qu\'elle héberge fonctionneront mal, voire pas du tout',
               'Vous avez besoin d\'un support éditeur avec un SLA plutôt que d\'un mainteneur indépendant unique et d\'un suivi d\'issues GitHub',
-              'Les conditions copyleft de la licence AGPL-3.0 ne correspondent pas à une exigence de votre organisation si vous prévoyez de modifier et de redistribuer le logiciel — lisez directement le [fichier LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) avant de décider',
+              'Les conditions copyleft de la licence AGPL-3.0 ne correspondent pas à une exigence de votre organisation si vous prévoyez de modifier et de redistribuer le logiciel — lisez directement le [fichier LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) avant de décider',
               'Vous voulez spécifiquement un modèle unique publié par un éditeur, plutôt qu\'une interface que vous dirigez vers les moteurs et modèles de votre choix',
             ],
           },
@@ -937,7 +937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Qu\'est-ce que Locally Uncensored ?', a: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), code source sur [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) est une application de bureau gratuite et open source pour Windows, Linux et macOS (bêta) qui exécute chat, code et génération d\'images en local via des moteurs comme Ollama, llama.cpp, KoboldCpp et LocalAI, ou son propre moteur intégré.' },
           { q: 'Locally Uncensored est-il gratuit ?', a: 'L\'application de bureau elle-même est gratuite, sous licence AGPL-3.0-only. Un service distinct et optionnel appelé LU Labs Cloud vend de l\'inférence GPU hébergée par abonnement ou par crédits pour les personnes qui souhaitent de la puissance de calcul cloud plutôt que leur propre matériel — il n\'est pas requis pour utiliser l\'application locale gratuite.' },
-          { q: 'Quelle licence utilise Locally Uncensored ?', a: 'AGPL-3.0-only, selon le [fichier LICENSE GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) et le badge de licence du dépôt.' },
+          { q: 'Quelle licence utilise Locally Uncensored ?', a: 'AGPL-3.0-only, selon le [fichier LICENSE GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) et le badge de licence du dépôt.' },
           { q: 'Quelles plateformes Locally Uncensored prend-il en charge ?', a: 'Windows 10/11, Linux et macOS. Windows et Linux sont proposés avec des installeurs .exe, .deb, .rpm et .AppImage, selon la [page Releases GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases). La version macOS est un fichier .dmg pour Apple Silicon (macOS 14 ou plus récent) que le projet signale comme bêta ; les Mac Intel ne sont pas pris en charge.' },
           { q: 'Avec quels moteurs IA locaux Locally Uncensored fonctionne-t-il ?', a: 'L\'application détecte et se connecte à Ollama, llama.cpp, KoboldCpp, LocalAI, vLLM, LM Studio, Jan, TabbyAPI, GPT4All, Aphrodite, SGLang et TGI, selon le README GitHub du projet, et peut installer et gérer son propre "LU Engine" intégré si aucun d\'entre eux n\'est déjà présent.' },
           { q: 'Comment fonctionne l\'accès depuis un smartphone ou une tablette ?', a: 'Vous couplez un smartphone ou une tablette en scannant un QR code dans l\'application de bureau et en saisissant un code d\'accès à six chiffres. Par défaut, l\'appareil couplé se connecte via votre réseau local. L\'accès distant depuis l\'extérieur du réseau nécessite d\'activer explicitement un tunnel Cloudflare chiffré — il est désactivé par défaut, pas automatique. Le modèle continue de s\'exécuter sur le PC dans les deux cas.' },
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: 'Le site officiel, décrivant l\'ensemble des fonctionnalités, la tarification et la conception de l\'accès distant de l\'application.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'Locally Uncensored sur GitHub', description: 'Le dépôt de code source canonique, le README, le badge de licence et l\'historique des versions utilisés tout au long de cet avis.' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Fichier LICENSE de Locally Uncensored', description: 'Le texte de licence réel de l\'application — AGPL-3.0-only.' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Fichier LICENSE de Locally Uncensored', description: 'Le texte de licence réel de l\'application — AGPL-3.0-only.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Versions de Locally Uncensored', description: 'Historique officiel des versions et téléchargements des installeurs pour Windows, Linux et macOS.' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: 'Billet sur l\'origine du projet', description: 'Le récit du développeur lui-même sur les raisons de la création du projet, publié sous le compte dev.to PurpleDoubleD.' },
         ],
@@ -1001,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'licencia de Locally Uncensored',
       'modelos de IA local con acceso desde el móvil',
     ],
-    leadAnswerBlock: '**Locally Uncensored es una aplicación de escritorio gratuita y de código abierto ([locallyuncensored.com](https://locallyuncensored.com), código fuente en [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) que ejecuta modelos de chat, código y generación de imágenes en tu propio equipo Windows, Linux o Mac, funcionando como interfaz sobre backends como Ollama, llama.cpp, KoboldCpp y LocalAI.** La aplicación en sí no tiene suscripción ni coste: está licenciada bajo [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), lo que coincide con la licencia indicada en el directorio para esta herramienta. Un complemento de pago independiente y opcional, LU Labs Cloud, vende inferencia en GPU alojada mediante suscripción o paquetes de créditos para quienes no tienen hardware local suficiente; la app de escritorio no lo requiere. Su función más distintiva es el acceso desde el teléfono o la tablet al modelo alojado en el PC mediante emparejamiento por código QR y código de acceso, accesible por defecto en la red local o, si el usuario lo activa explícitamente, mediante un túnel Cloudflare cifrado para acceso fuera de la LAN.',
+    leadAnswerBlock: '**Locally Uncensored es una aplicación de escritorio gratuita y de código abierto ([locallyuncensored.com](https://locallyuncensored.com), código fuente en [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) que ejecuta modelos de chat, código y generación de imágenes en tu propio equipo Windows, Linux o Mac, funcionando como interfaz sobre backends como Ollama, llama.cpp, KoboldCpp y LocalAI.** La aplicación en sí no tiene suscripción ni coste: está licenciada bajo [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), lo que coincide con la licencia indicada en el directorio para esta herramienta. Un complemento de pago independiente y opcional, LU Labs Cloud, vende inferencia en GPU alojada mediante suscripción o paquetes de créditos para quienes no tienen hardware local suficiente; la app de escritorio no lo requiere. Su función más distintiva es el acceso desde el teléfono o la tablet al modelo alojado en el PC mediante emparejamiento por código QR y código de acceso, accesible por defecto en la red local o, si el usuario lo activa explícitamente, mediante un túnel Cloudflare cifrado para acceso fuera de la LAN.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Locally Uncensored y cuánto cuesta?',
@@ -1046,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'En lugar de usar herramientas separadas para chat, ayuda con código, generación de imágenes, generación de video y entrenamiento de LoRA, Locally Uncensored ofrece un único instalador que gestiona todo eso en tu propio PC. Tu teléfono o tablet puede acceder al modelo que corre en ese PC escaneando un código QR, sin que el modelo se ejecute en el teléfono. La app es gratuita; existe un servicio de pago independiente solo para quienes quieren potencia de GPU en la nube en vez de usar su propio hardware.' },
         ],
         items: [
-          'Gratuita y de código abierto; la [LICENSE de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) es AGPL-3.0-only, lo que coincide con la entrada de esta app en el [Directorio de software de IA local](/es/directory)',
+          'Gratuita y de código abierto; la [LICENSE de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) es AGPL-3.0-only, lo que coincide con la entrada de esta app en el [Directorio de software de IA local](/es/directory)',
           'Funciona en Windows 10/11 y Linux (.deb, .rpm, .AppImage); una versión para macOS en Apple Silicon (macOS 14 o posterior, sin Mac con Intel) se publica desde la versión 3.0.6 y figura como beta en la [página de Mac](https://locallyuncensored.com/mac/) del proyecto, que indica que solo se ha probado en una máquina (un M5 Pro con 48 GB); PromptQuorum solo ha hecho una primera sesión práctica con la versión para Mac, en un Mac M4 con 24 GB (ver Lecturas relacionadas), sin una evaluación completa',
           'Funciona como interfaz que detecta y se conecta a backends locales existentes — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) y [LM Studio](https://lmstudio.ai) entre ellos — o su propio "LU Engine" incluido si no hay ninguno instalado',
           'Cubre chat local, un agente de código que lee/edita/ejecuta código dentro de una carpeta de proyecto, generación de imágenes, generación de video y entrenamiento de LoRA (las tareas visuales mediante una instalación de [ComfyUI](https://www.comfy.org) configurada automáticamente) en una sola interfaz',
@@ -1140,7 +1140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Precios de Locally Uncensored: app gratuita, complemento en la nube de pago',
-        content: '**La app de escritorio Locally Uncensored en sí es gratuita.** Su [archivo LICENSE de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) es AGPL-3.0-only, y los propios materiales del proyecto indican que la app local "sigue siendo gratuita en cualquier caso", uses o no la opción en la nube independiente descrita abajo.',
+        content: '**La app de escritorio Locally Uncensored en sí es gratuita.** Su [archivo LICENSE de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) es AGPL-3.0-only, y los propios materiales del proyecto indican que la app local "sigue siendo gratuita en cualquier caso", uses o no la opción en la nube independiente descrita abajo.',
         items: [
           'No se requiere suscripción, cuenta ni límite de uso para instalar y usar la app de escritorio local',
           'Un servicio independiente y opcional llamado LU Labs Cloud (alojado en lu-labs.ai) vende inferencia en GPU alojada mediante planes de suscripción o paquetes de créditos puntuales, para quienes tienen hardware que no puede con los modelos de imagen y video más grandes',
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Es seguro y legítimo Locally Uncensored?',
         content: '**Locally Uncensored es software de código abierto con código públicamente inspeccionable y una cuenta de mantenedor identificada, pero PromptQuorum no lo ha sometido a una auditoría de seguridad: aquí «seguro» significa «verificable», no «certificado».** Las comprobaciones siguientes puede repetirlas cualquier lector.',
         items: [
-          'Todo el código fuente es público en [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) bajo [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), así que cualquiera puede leer qué hace la app antes de instalarla',
+          'Todo el código fuente es público en [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) bajo [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), así que cualquiera puede leer qué hace la app antes de instalarla',
           'Los instaladores se publican en la [página de Releases de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) del proyecto y se enlazan desde [locallyuncensored.com](https://locallyuncensored.com); descárgalos solo de esos dos sitios, no de espejos de terceros',
           'El chat, el código, la imagen, el vídeo y el entrenamiento LoRA se ejecutan en tu propio equipo; nada sale de él salvo que conectes un proveedor en la nube o actives el acceso remoto',
           'El emparejamiento de teléfono y tableta se mantiene por defecto en la red local; el Cloudflare Tunnel cifrado es opcional',
@@ -1199,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Necesitas compatibilidad con Mac con Intel — el proyecto indica que no son compatibles',
               'Tu equipo está muy por debajo de ese umbral — menos de unos 8 GB de RAM sin GPU dedicada —, ya que la app se instalará, pero los modelos de imagen, video y LoRA que aloja funcionarán mal o no funcionarán en absoluto',
               'Necesitas soporte de proveedor con un SLA en lugar de un único mantenedor independiente y un sistema de incidencias de GitHub',
-              'Las condiciones copyleft de la licencia AGPL-3.0 no encajan con un requisito de tu organización, si planeas modificar y redistribuir el software — lee directamente el [archivo LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) antes de decidir',
+              'Las condiciones copyleft de la licencia AGPL-3.0 no encajan con un requisito de tu organización, si planeas modificar y redistribuir el software — lee directamente el [archivo LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) antes de decidir',
               'Quieres específicamente un único modelo publicado por un proveedor, en lugar de una interfaz que apuntas hacia los backends y modelos de tu elección',
             ],
           },
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Qué es Locally Uncensored?', a: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), código fuente en [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) es una aplicación de escritorio gratuita y de código abierto para Windows, Linux y macOS (beta) que ejecuta chat, código y generación de imágenes en local mediante backends como Ollama, llama.cpp, KoboldCpp y LocalAI, o su propio motor incluido.' },
           { q: '¿Locally Uncensored es gratis?', a: 'La app de escritorio en sí es gratuita, bajo licencia AGPL-3.0-only. Un servicio independiente y opcional llamado LU Labs Cloud vende inferencia en GPU alojada por suscripción o paquetes de créditos para quienes quieran potencia de cómputo en la nube en vez de su propio hardware; no es necesario para usar la app local gratuita.' },
-          { q: '¿Qué licencia usa Locally Uncensored?', a: 'AGPL-3.0-only, según el [archivo LICENSE de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) y la insignia de licencia del repositorio.' },
+          { q: '¿Qué licencia usa Locally Uncensored?', a: 'AGPL-3.0-only, según el [archivo LICENSE de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) y la insignia de licencia del repositorio.' },
           { q: '¿Qué plataformas admite Locally Uncensored?', a: 'Windows 10/11, Linux y macOS. Windows y Linux ofrecen instaladores .exe, .deb, .rpm y .AppImage, según la [página de Releases de GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases). La versión para macOS es un archivo .dmg para Apple Silicon (macOS 14 o posterior) que el proyecto marca como beta; los Mac con Intel no son compatibles.' },
           { q: '¿Con qué backends de IA local funciona Locally Uncensored?', a: 'La app detecta y se conecta a Ollama, llama.cpp, KoboldCpp, LocalAI, vLLM, LM Studio, Jan, TabbyAPI, GPT4All, Aphrodite, SGLang y TGI, según el README de GitHub del proyecto, y puede instalar y gestionar su propio "LU Engine" incluido si ninguno de ellos está ya presente.' },
           { q: '¿Cómo funciona el acceso desde un teléfono o tablet?', a: 'Emparejas un teléfono o tablet escaneando un código QR en la app de escritorio e introduciendo un código de acceso de seis dígitos. Por defecto, el dispositivo emparejado se conecta a través de tu red local. El acceso remoto desde fuera de la red requiere activar explícitamente un túnel Cloudflare cifrado; está desactivado por defecto, no es automático. El modelo sigue corriendo en el PC en ambos casos.' },
@@ -1280,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: 'La página oficial, que describe el conjunto de funciones, los precios y el diseño del acceso remoto de la app.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'Locally Uncensored en GitHub', description: 'El repositorio de código fuente canónico, el README, la insignia de licencia y el historial de versiones usado en toda esta reseña.' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Archivo LICENSE de Locally Uncensored', description: 'El texto de licencia real de la aplicación — AGPL-3.0-only.' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Archivo LICENSE de Locally Uncensored', description: 'El texto de licencia real de la aplicación — AGPL-3.0-only.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Versiones de Locally Uncensored', description: 'Historial oficial de versiones y descargas de instaladores para Windows, Linux y macOS.' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: 'Publicación sobre el origen del proyecto', description: 'El propio relato del desarrollador sobre por qué se creó el proyecto, publicado bajo la cuenta de dev.to PurpleDoubleD.' },
         ],
@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'licença do Locally Uncensored',
       'modelos de IA local com acesso pelo celular',
     ],
-    leadAnswerBlock: '**Locally Uncensored é um aplicativo de desktop gratuito e de código aberto ([locallyuncensored.com](https://locallyuncensored.com), código-fonte em [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) que executa modelos de chat, código e geração de imagens no seu próprio computador Windows, Linux ou Mac, funcionando como interface sobre backends como Ollama, llama.cpp, KoboldCpp e LocalAI.** O aplicativo em si não tem assinatura nem custo: é licenciado sob [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), o que corresponde à licença indicada no diretório para esta ferramenta. Um complemento pago separado e opcional, o LU Labs Cloud, vende inferência em GPU hospedada por assinatura ou pacotes de créditos para quem não tem hardware local suficiente; o app de desktop não exige isso. Seu recurso mais distintivo é o acesso pelo celular ou tablet ao modelo hospedado no PC via pareamento por QR code e código de acesso, alcançável por padrão na rede local ou, se o usuário ativar explicitamente, por um túnel Cloudflare criptografado para acesso fora da LAN.',
+    leadAnswerBlock: '**Locally Uncensored é um aplicativo de desktop gratuito e de código aberto ([locallyuncensored.com](https://locallyuncensored.com), código-fonte em [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) que executa modelos de chat, código e geração de imagens no seu próprio computador Windows, Linux ou Mac, funcionando como interface sobre backends como Ollama, llama.cpp, KoboldCpp e LocalAI.** O aplicativo em si não tem assinatura nem custo: é licenciado sob [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), o que corresponde à licença indicada no diretório para esta ferramenta. Um complemento pago separado e opcional, o LU Labs Cloud, vende inferência em GPU hospedada por assinatura ou pacotes de créditos para quem não tem hardware local suficiente; o app de desktop não exige isso. Seu recurso mais distintivo é o acesso pelo celular ou tablet ao modelo hospedado no PC via pareamento por QR code e código de acesso, alcançável por padrão na rede local ou, se o usuário ativar explicitamente, por um túnel Cloudflare criptografado para acesso fora da LAN.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Locally Uncensored e quanto custa?',
@@ -1367,7 +1367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Em vez de usar ferramentas separadas para chat, ajuda com código, geração de imagens, geração de vídeo e treinamento de LoRA, o Locally Uncensored oferece um único instalador que gerencia tudo isso no seu próprio PC. Seu celular ou tablet pode acessar o modelo que roda nesse PC escaneando um QR code, sem que o modelo em si seja executado no celular. O app é gratuito; existe um serviço pago separado apenas para quem quer poder computacional de GPU na nuvem em vez de usar o próprio hardware.' },
         ],
         items: [
-          'Gratuito e de código aberto; o [LICENSE do GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) é AGPL-3.0-only, o que corresponde à entrada deste app no [Diretório de Software de IA Local](/pt/directory)',
+          'Gratuito e de código aberto; o [LICENSE do GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) é AGPL-3.0-only, o que corresponde à entrada deste app no [Diretório de Software de IA Local](/pt/directory)',
           'Roda em Windows 10/11 e Linux (.deb, .rpm, .AppImage); uma versão para macOS em Apple Silicon (macOS 14 ou mais recente, sem Macs com Intel) é lançada desde a versão 3.0.6 e está marcada como beta na [página do Mac](https://locallyuncensored.com/mac/) do projeto, que informa ter sido testada em uma única máquina (um M5 Pro com 48 GB); a PromptQuorum fez apenas uma primeira sessão prática com a versão para Mac, em um Mac M4 com 24 GB (veja Leituras relacionadas), sem uma avaliação completa',
           'Funciona como interface que detecta e se conecta a backends locais existentes — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io) e [LM Studio](https://lmstudio.ai) entre eles — ou o próprio "LU Engine" embutido, caso nenhum esteja instalado',
           'Cobre chat local, um agente de codificação que lê/edita/executa código dentro de uma pasta de projeto, geração de imagens, geração de vídeo e treinamento de LoRA (as tarefas visuais por meio de uma instalação do [ComfyUI](https://www.comfy.org) configurada automaticamente) em uma única interface',
@@ -1461,7 +1461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Preços do Locally Uncensored: app gratuito, complemento em nuvem pago',
-        content: '**O aplicativo de desktop Locally Uncensored em si é gratuito.** Seu [arquivo LICENSE no GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) é AGPL-3.0-only, e os próprios materiais do projeto afirmam que o app local "continua gratuito de qualquer forma", esteja você usando ou não a opção de nuvem separada descrita abaixo.',
+        content: '**O aplicativo de desktop Locally Uncensored em si é gratuito.** Seu [arquivo LICENSE no GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) é AGPL-3.0-only, e os próprios materiais do projeto afirmam que o app local "continua gratuito de qualquer forma", esteja você usando ou não a opção de nuvem separada descrita abaixo.',
         items: [
           'Nenhuma assinatura, conta ou limite de uso é necessário para instalar e usar o app de desktop local',
           'Um serviço separado e opcional chamado LU Labs Cloud (hospedado em lu-labs.ai) vende inferência em GPU hospedada por meio de planos de assinatura ou pacotes de créditos avulsos, para quem tem hardware que não aguenta os maiores modelos de imagem e vídeo',
@@ -1476,7 +1476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O Locally Uncensored é seguro e confiável?',
         content: '**O Locally Uncensored é um software de código aberto com código publicamente inspecionável e uma conta de mantenedor identificada, mas a PromptQuorum não o submeteu a uma auditoria de segurança: aqui «seguro» significa «verificável», não «certificado».** As verificações abaixo podem ser repetidas por qualquer leitor.',
         items: [
-          'Todo o código-fonte é público no [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) sob a [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE), então qualquer pessoa pode ler o que o app faz antes de instalá-lo',
+          'Todo o código-fonte é público no [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) sob a [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE), então qualquer pessoa pode ler o que o app faz antes de instalá-lo',
           'Os instaladores são publicados na [página de Releases do GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) do projeto e linkados a partir de [locallyuncensored.com](https://locallyuncensored.com); baixe-os somente desses dois lugares, não de espelhos de terceiros',
           'Chat, código, imagem, vídeo e treinamento de LoRA rodam na sua própria máquina; nada sai dela, a menos que você conecte um provedor de nuvem ou ative o acesso remoto',
           'O pareamento de celular e tablet fica por padrão na rede local; o Cloudflare Tunnel criptografado é opcional',
@@ -1520,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Você precisa de suporte a Macs com Intel — o projeto informa que não são compatíveis',
               'Sua máquina fica bem abaixo desse patamar — menos de cerca de 8 GB de RAM sem GPU dedicada —, pois o app instala normalmente, mas os modelos de imagem, vídeo e LoRA que ele hospeda funcionarão mal ou não funcionarão',
               'Você precisa de suporte de fornecedor com SLA em vez de um único mantenedor independente e um sistema de issues do GitHub',
-              'As condições copyleft da licença AGPL-3.0 não atendem a um requisito da sua organização, caso você pretenda modificar e redistribuir o software — leia diretamente o [arquivo LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) antes de decidir',
+              'As condições copyleft da licença AGPL-3.0 não atendem a um requisito da sua organização, caso você pretenda modificar e redistribuir o software — leia diretamente o [arquivo LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) antes de decidir',
               'Você quer especificamente um único modelo publicado por um fornecedor, em vez de uma interface que você aponta para backends e modelos de sua escolha',
             ],
           },
@@ -1579,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'O que é o Locally Uncensored?', a: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com), código-fonte em [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) é um aplicativo de desktop gratuito e de código aberto para Windows, Linux e macOS (beta) que executa chat, código e geração de imagens local por meio de backends como Ollama, llama.cpp, KoboldCpp e LocalAI, ou seu próprio motor embutido.' },
           { q: 'O Locally Uncensored é gratuito?', a: 'O app de desktop em si é gratuito, licenciado sob AGPL-3.0-only. Um serviço separado e opcional chamado LU Labs Cloud vende inferência em GPU hospedada por assinatura ou pacotes de créditos para quem quer poder de computação em nuvem em vez do próprio hardware — não é necessário para usar o app local gratuito.' },
-          { q: 'Qual licença o Locally Uncensored usa?', a: 'AGPL-3.0-only, segundo o [arquivo LICENSE no GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) e o selo de licença do repositório.' },
+          { q: 'Qual licença o Locally Uncensored usa?', a: 'AGPL-3.0-only, segundo o [arquivo LICENSE no GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) e o selo de licença do repositório.' },
           { q: 'Quais plataformas o Locally Uncensored suporta?', a: 'Windows 10/11, Linux e macOS. Windows e Linux têm instaladores .exe, .deb, .rpm e .AppImage, segundo a [página de Releases do GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases). A versão para macOS é um arquivo .dmg para Apple Silicon (macOS 14 ou mais recente) que o projeto marca como beta; Macs com Intel não são compatíveis.' },
           { q: 'Com quais backends de IA local o Locally Uncensored funciona?', a: 'O app detecta e se conecta a Ollama, llama.cpp, KoboldCpp, LocalAI, vLLM, LM Studio, Jan, TabbyAPI, GPT4All, Aphrodite, SGLang e TGI, segundo o README do GitHub do projeto, e pode instalar e gerenciar seu próprio "LU Engine" embutido caso nenhum deles já esteja presente.' },
           { q: 'Como funciona o acesso pelo celular ou tablet?', a: 'Você pareia um celular ou tablet escaneando um QR code no app de desktop e digitando um código de acesso de seis dígitos. Por padrão, o dispositivo pareado se conecta pela sua rede local. O acesso remoto de fora da rede exige ativar explicitamente um túnel Cloudflare criptografado — ele fica desativado por padrão, não é automático. O modelo continua rodando no PC nos dois casos.' },
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: 'A página oficial, descrevendo o conjunto de recursos, os preços e o design de acesso remoto do app.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'Locally Uncensored no GitHub', description: 'O repositório de código-fonte canônico, o README, o selo de licença e o histórico de versões usados nesta análise.' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Arquivo LICENSE do Locally Uncensored', description: 'O texto de licença real do aplicativo — AGPL-3.0-only.' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Arquivo LICENSE do Locally Uncensored', description: 'O texto de licença real do aplicativo — AGPL-3.0-only.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Releases do Locally Uncensored', description: 'Histórico oficial de versões e downloads de instaladores para Windows, Linux e macOS.' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: 'Publicação sobre a origem do projeto', description: 'O relato do próprio desenvolvedor sobre por que o projeto foi criado, publicado na conta dev.to PurpleDoubleD.' },
         ],
@@ -1643,7 +1643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Locally Uncensored ライセンス',
       'スマホからアクセスできるローカルAIモデル',
     ],
-    leadAnswerBlock: '**Locally Uncensoredは、Windows・Linux・macOS（ベータ版）上で動く無料・オープンソースのデスクトップアプリ（[locallyuncensored.com](https://locallyuncensored.com)、ソースコードは[github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)）で、Ollama・llama.cpp・KoboldCpp・LocalAIなどのバックエンドの上で動くフロントエンドとして、チャット・コード・画像生成のモデルを自分のコンピューター上で実行します。** アプリ本体にサブスクリプションや料金はなく、[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)ライセンスで配布されています。これはディレクトリに記載されているこのツールのライセンスと一致します。別売りのオプションサービス「LU Labs Cloud」では、ローカルハードウェアが十分でないユーザー向けに、サブスクリプションまたはクレジットパックでホスト型GPU推論を販売していますが、デスクトップアプリ自体はこれを必須としません。最も特徴的な機能は、QRコードとパスコードによるペアリングを通じて、スマホやタブレットからPC上でホストされたモデルにアクセスできる点で、デフォルトではローカルネットワーク経由、ユーザーが明示的に有効化した場合はLAN外アクセス用の暗号化されたCloudflare Tunnel経由でも利用できます。',
+    leadAnswerBlock: '**Locally Uncensoredは、Windows・Linux・macOS（ベータ版）上で動く無料・オープンソースのデスクトップアプリ（[locallyuncensored.com](https://locallyuncensored.com)、ソースコードは[github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)）で、Ollama・llama.cpp・KoboldCpp・LocalAIなどのバックエンドの上で動くフロントエンドとして、チャット・コード・画像生成のモデルを自分のコンピューター上で実行します。** アプリ本体にサブスクリプションや料金はなく、[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)ライセンスで配布されています。これはディレクトリに記載されているこのツールのライセンスと一致します。別売りのオプションサービス「LU Labs Cloud」では、ローカルハードウェアが十分でないユーザー向けに、サブスクリプションまたはクレジットパックでホスト型GPU推論を販売していますが、デスクトップアプリ自体はこれを必須としません。最も特徴的な機能は、QRコードとパスコードによるペアリングを通じて、スマホやタブレットからPC上でホストされたモデルにアクセスできる点で、デフォルトではローカルネットワーク経由、ユーザーが明示的に有効化した場合はLAN外アクセス用の暗号化されたCloudflare Tunnel経由でも利用できます。',
     quickAnswerTop: {
       ja: {
         question: 'Locally Uncensoredとは何ですか？料金はいくらですか？',
@@ -1688,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'チャット・コーディング支援・画像生成・動画生成・LoRAトレーニングをそれぞれ別のツールで行う代わりに、Locally Uncensoredは1つのインストーラーで、それら全てを自分のPC上でまとめて管理します。スマホやタブレットは、QRコードをスキャンするだけでそのPC上で動いているモデルにアクセスでき、モデル自体がスマホ上で動くわけではありません。アプリ自体は無料で、自分のハードウェアの代わりにクラウドGPUを使いたい人向けの別料金サービスが存在するだけです。' },
         ],
         items: [
-          '無料・オープンソース。[GitHubのLICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)はAGPL-3.0-onlyで、[ローカルAIソフトウェアディレクトリ](/ja/directory)のこのアプリのライセンス表記と一致',
+          '無料・オープンソース。[GitHubのLICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)はAGPL-3.0-onlyで、[ローカルAIソフトウェアディレクトリ](/ja/directory)のこのアプリのライセンス表記と一致',
           'Windows 10/11とLinux（.deb、.rpm、.AppImage）に対応。Apple Silicon向けmacOS版（macOS 14以降、Intel Mac非対応）はバージョン3.0.6から提供され、プロジェクトの[Macページ](https://locallyuncensored.com/mac/)ではベータ版と表示されている。同ページによると動作確認は1台のみ（M5 Pro、48 GB）で、PromptQuorumによるMac版の検証は、24 GBのM4 Mac 1台での最初の実機セッションのみで、総合的な評価ではない（関連記事を参照）',
           '既存のローカルバックエンドを検出して接続するフロントエンド — [Ollama](https://ollama.com)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[KoboldCpp](https://github.com/LostRuins/koboldcpp)、[LocalAI](https://localai.io)、[LM Studio](https://lmstudio.ai)などが対象、いずれもなければ独自バンドルの「LU Engine」を使用',
           'ローカルチャット、プロジェクトフォルダ内でコードを読み取り・編集・実行するコーディングエージェント、画像生成、動画生成、LoRAトレーニング（画像系タスクは自動設定される[ComfyUI](https://www.comfy.org)インストール経由）を1つのインターフェースでカバー',
@@ -1782,7 +1782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Locally Uncensoredの料金：無料アプリと有料クラウドオプション',
-        content: '**Locally Uncensoredのデスクトップアプリ自体は無料です。** [GitHubのLICENSEファイル](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)はAGPL-3.0-onlyで、プロジェクトの資料には、以下で説明する別売りのクラウドオプションを使うかどうかに関わらず、ローカルアプリは「いずれにせよ無料のまま」であると記載されています。',
+        content: '**Locally Uncensoredのデスクトップアプリ自体は無料です。** [GitHubのLICENSEファイル](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)はAGPL-3.0-onlyで、プロジェクトの資料には、以下で説明する別売りのクラウドオプションを使うかどうかに関わらず、ローカルアプリは「いずれにせよ無料のまま」であると記載されています。',
         items: [
           'ローカルのデスクトップアプリのインストールと利用に、サブスクリプション・アカウント・利用制限は一切不要',
           '「LU Labs Cloud」という別売りのオプションサービス（lu-labs.aiでホスト）が、自分のハードウェアでは最大級の画像・動画モデルを扱えないユーザー向けに、サブスクリプションプランまたは単発のクレジットパックでホスト型GPU推論を販売',
@@ -1797,7 +1797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Locally Uncensoredは安全で信頼できる？',
         content: '**Locally Uncensoredはソースコードが公開され、メンテナーのアカウントも明示されたオープンソースソフトウェアですが、PromptQuorumはセキュリティ監査を行っていません。ここでの「安全」は「認証済み」ではなく「検証可能」という意味です。** 以下の確認項目は、どの読者でも再確認できます。',
         items: [
-          'ソースコード全体が[GitHub](https://github.com/PurpleDoubleD/locally-uncensored)で[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)として公開されており、インストール前にアプリの動作を誰でも読めます',
+          'ソースコード全体が[GitHub](https://github.com/PurpleDoubleD/locally-uncensored)で[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)として公開されており、インストール前にアプリの動作を誰でも読めます',
           'インストーラーはプロジェクトの[GitHub Releasesページ](https://github.com/PurpleDoubleD/locally-uncensored/releases)で公開され、[locallyuncensored.com](https://locallyuncensored.com)からリンクされています。ダウンロードはこの2か所からのみとし、第三者のミラーは避けてください',
           'チャット、コーディング、画像、動画、LoRAトレーニングはお使いのマシン上で動作し、クラウドプロバイダーを接続するかリモートアクセスを有効にしない限り、データは外部に出ません',
           'スマホ・タブレットのペアリングは既定でローカルネットワーク内に留まり、暗号化されたCloudflare Tunnelは任意のオプションです',
@@ -1841,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Intel Macへの対応が必要な場合 — プロジェクトはIntel Macを非対応としている',
               'マシンがこの目安を大きく下回る場合 — 専用GPUなしでRAMが8GB未満程度 — アプリ自体はインストールできても、画像・動画・LoRAトレーニング用のモデルはまともに動かないか、まったく動かない',
               '単独の個人メンテナーとGitHubのissueトラッカーではなく、SLA付きのベンダーサポートが必要な場合',
-              'ソフトウェアを改変・再配布する予定があり、AGPL-3.0ライセンスのコピーレフト条項が組織の要件に合わない場合 — 判断する前に[LICENSEファイル](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)を直接確認してください',
+              'ソフトウェアを改変・再配布する予定があり、AGPL-3.0ライセンスのコピーレフト条項が組織の要件に合わない場合 — 判断する前に[LICENSEファイル](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)を直接確認してください',
               '自分で選んだバックエンドやモデルに向けるフロントエンドではなく、特定のベンダーが公開する単一モデルを明確に求めている場合',
             ],
           },
@@ -1900,7 +1900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Locally Uncensoredとは何ですか？', a: 'Locally Uncensored（[locallyuncensored.com](https://locallyuncensored.com)、ソースコードは[github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)）は、Windows・Linux・macOS（ベータ版）向けの無料・オープンソースのデスクトップアプリで、Ollama、llama.cpp、KoboldCpp、LocalAIなどのバックエンド、または独自バンドルのエンジンを通じてローカルでのチャット・コード・画像生成を実行します。' },
           { q: 'Locally Uncensoredは無料ですか？', a: 'デスクトップアプリ自体は無料で、AGPL-3.0-onlyライセンスの下にあります。「LU Labs Cloud」という別売りのオプションサービスが、自分のハードウェアの代わりにクラウドの計算能力を使いたい人向けに、サブスクリプションまたはクレジットパックでホスト型GPU推論を販売していますが、無料のローカルアプリの利用には必須ではありません。' },
-          { q: 'Locally Uncensoredはどのライセンスを使用していますか？', a: '[GitHubのLICENSEファイル](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)とリポジトリのライセンスバッジによれば、AGPL-3.0-onlyです。' },
+          { q: 'Locally Uncensoredはどのライセンスを使用していますか？', a: '[GitHubのLICENSEファイル](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)とリポジトリのライセンスバッジによれば、AGPL-3.0-onlyです。' },
           { q: 'Locally Uncensoredはどのプラットフォームに対応していますか？', a: 'Windows 10/11、Linux、macOSに対応しています。[GitHubのReleasesページ](https://github.com/PurpleDoubleD/locally-uncensored/releases)によれば、WindowsとLinuxには.exe、.deb、.rpm、.AppImageのインストーラーが用意されています。macOSにはApple Silicon（macOS 14以降）向けの.dmgが提供され、プロジェクトはベータ版としています。Intel Macは非対応です。' },
           { q: 'Locally Uncensoredはどのローカルaiバックエンドに対応していますか？', a: 'プロジェクトのGitHub READMEによれば、アプリはOllama、llama.cpp、KoboldCpp、LocalAI、vLLM、LM Studio、Jan、TabbyAPI、GPT4All、Aphrodite、SGLang、TGIを検出して接続でき、いずれも存在しない場合は独自バンドルの「LU Engine」をインストール・管理できます。' },
           { q: 'スマホやタブレットからのアクセスはどのように機能しますか？', a: 'デスクトップアプリに表示されたQRコードをスキャンし、6桁のパスコードを入力することでスマホやタブレットをペアリングします。デフォルトでは、ペアリング済みのデバイスはローカルネットワーク経由で接続します。ネットワーク外からのリモートアクセスには、暗号化されたCloudflare Tunnelを明示的に有効化する必要があります — デフォルトでは無効で、自動的には有効になりません。いずれの場合もモデルはPC上で動作し続けます。' },
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: 'アプリの機能セット、価格、リモートアクセスの設計について説明する公式サイト。' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'GitHub上のLocally Uncensored', description: 'このレビュー全体を通じて使用した、正規のソースコードリポジトリ、README、ライセンスバッジ、リリース履歴。' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Locally UncensoredのLICENSEファイル', description: 'アプリケーションの実際のライセンス条文 — AGPL-3.0-only。' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Locally UncensoredのLICENSEファイル', description: 'アプリケーションの実際のライセンス条文 — AGPL-3.0-only。' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Locally UncensoredのReleases', description: 'Windows・Linux・macOS向けの公式リリース履歴とインストーラーのダウンロード。' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: 'プロジェクト誕生の経緯に関する投稿', description: 'dev.toアカウントPurpleDoubleDで公開された、プロジェクトが生まれた理由についての開発者自身による説明。' },
         ],
@@ -1964,7 +1964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Locally Uncensored 许可证',
       '可从手机访问的本地AI模型',
     ],
-    leadAnswerBlock: '**Locally Uncensored是一款免费开源的桌面应用（[locallyuncensored.com](https://locallyuncensored.com)，源代码见[github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)），可在你自己的Windows、Linux或Mac电脑上运行聊天、代码和图像生成模型，作为Ollama、llama.cpp、KoboldCpp、LocalAI等后端之上的前端界面。** 应用本身没有订阅费用，采用[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)许可证发布，这与目录中列出的该工具许可证一致。一个独立的可选付费服务LU Labs Cloud，面向没有足够本地硬件的用户，以订阅或积分包的形式出售托管GPU推理服务；桌面应用本身并不需要它。其最具特色的功能是通过二维码和密码配对，从手机或平板访问PC上托管的模型——默认在本地网络内可达，若用户明确开启,也可通过加密的Cloudflare Tunnel实现局域网外访问。',
+    leadAnswerBlock: '**Locally Uncensored是一款免费开源的桌面应用（[locallyuncensored.com](https://locallyuncensored.com)，源代码见[github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)），可在你自己的Windows、Linux或Mac电脑上运行聊天、代码和图像生成模型，作为Ollama、llama.cpp、KoboldCpp、LocalAI等后端之上的前端界面。** 应用本身没有订阅费用，采用[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)许可证发布，这与目录中列出的该工具许可证一致。一个独立的可选付费服务LU Labs Cloud，面向没有足够本地硬件的用户，以订阅或积分包的形式出售托管GPU推理服务；桌面应用本身并不需要它。其最具特色的功能是通过二维码和密码配对，从手机或平板访问PC上托管的模型——默认在本地网络内可达，若用户明确开启,也可通过加密的Cloudflare Tunnel实现局域网外访问。',
     quickAnswerTop: {
       zh: {
         question: 'Locally Uncensored是什么？价格如何？',
@@ -2009,7 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '与其为聊天、代码辅助、图像生成、视频生成和LoRA训练分别使用不同工具,Locally Uncensored提供单个安装包,在你自己的电脑上统一管理这一切。你的手机或平板只需扫描二维码即可访问那台电脑上运行的模型,模型本身并不在手机上运行。该应用是免费的;一项独立的付费服务仅面向那些希望使用云端GPU算力而非自有硬件的人。' },
         ],
         items: [
-          '免费开源;[GitHub上的LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)为AGPL-3.0-only,与[本地LLM软件目录](/zh/directory)中该应用的许可证记录一致',
+          '免费开源;[GitHub上的LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)为AGPL-3.0-only,与[本地LLM软件目录](/zh/directory)中该应用的许可证记录一致',
           '支持Windows 10/11和Linux（.deb、.rpm、.AppImage）；面向Apple Silicon的macOS版本（需macOS 14或更高版本，不支持Intel Mac）自3.0.6版起发布，在项目的[Mac页面](https://locallyuncensored.com/mac/)上标注为测试版，该页面称仅在一台设备上测试过（M5 Pro，48 GB）——PromptQuorum仅在一台24 GB的M4 Mac上对Mac版本做过一次初步实测，并非全面评估（见相关阅读）',
           '作为前端检测并连接现有本地后端——包括[Ollama](https://ollama.com)、[llama.cpp](https://github.com/ggml-org/llama.cpp)、[KoboldCpp](https://github.com/LostRuins/koboldcpp)、[LocalAI](https://localai.io)和[LM Studio](https://lmstudio.ai)——若均未安装,则使用自带的"LU Engine"',
           '在一个界面内覆盖本地聊天、在项目文件夹内读取/编辑/运行代码的编程代理、图像生成、视频生成和LoRA训练（视觉类任务通过自动配置的[ComfyUI](https://www.comfy.org)安装完成）',
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Locally Uncensored定价：免费应用加可选付费云服务',
-        content: '**Locally Uncensored桌面应用本身是免费的。** 其[GitHub LICENSE文件](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)为AGPL-3.0-only,项目方自己的资料指出,无论是否使用下文描述的独立云端选项,本地应用"始终保持免费"。',
+        content: '**Locally Uncensored桌面应用本身是免费的。** 其[GitHub LICENSE文件](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)为AGPL-3.0-only,项目方自己的资料指出,无论是否使用下文描述的独立云端选项,本地应用"始终保持免费"。',
         items: [
           '安装和使用本地桌面应用无需订阅、账户或使用限制',
           '一项名为LU Labs Cloud的独立可选服务（托管于lu-labs.ai）通过订阅方案或一次性积分包出售托管GPU推理,面向那些硬件无法承载最大图像和视频模型的用户',
@@ -2118,7 +2118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Locally Uncensored安全可靠吗？',
         content: '**Locally Uncensored是源代码公开、维护者账号明确的开源软件，但PromptQuorum并未对其做过安全审计，因此这里的"安全"指"可验证"，而不是"已认证"。** 以下检查项，任何读者都可以自行复核。',
         items: [
-          '完整源代码以[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)许可证公开在[GitHub](https://github.com/PurpleDoubleD/locally-uncensored)上，任何人都可以在安装前阅读应用的实际行为',
+          '完整源代码以[AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)许可证公开在[GitHub](https://github.com/PurpleDoubleD/locally-uncensored)上，任何人都可以在安装前阅读应用的实际行为',
           '安装包发布在项目的[GitHub Releases页面](https://github.com/PurpleDoubleD/locally-uncensored/releases)，并从[locallyuncensored.com](https://locallyuncensored.com)链接；请只从这两处下载，不要使用第三方镜像',
           '聊天、编程、图像、视频和LoRA训练都在你自己的设备上运行；除非你连接云服务商或开启远程访问，否则数据不会离开设备',
           '手机和平板配对默认只在本地网络内进行；加密的Cloudflare Tunnel为可选项',
@@ -2162,7 +2162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               '你需要支持Intel Mac——项目方表示不支持Intel Mac',
               '你的设备远低于上述配置门槛——例如内存不足约8GB且没有独立显卡——此时应用虽能安装,但其托管的图像、视频和LoRA训练模型将运行不佳甚至无法运行',
               '你需要有服务等级协议（SLA）的厂商支持,而非单一独立维护者和GitHub issue跟踪系统',
-              '如果你计划修改并再分发该软件,而AGPL-3.0许可证的著佐权（copyleft）条款不符合你所在组织的要求——请在决定前直接阅读[LICENSE文件](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)',
+              '如果你计划修改并再分发该软件,而AGPL-3.0许可证的著佐权（copyleft）条款不符合你所在组织的要求——请在决定前直接阅读[LICENSE文件](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)',
               '你明确需要单一厂商发布的模型,而非一个可指向你自选后端和模型的前端界面',
             ],
           },
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Locally Uncensored是什么？', a: 'Locally Uncensored（[locallyuncensored.com](https://locallyuncensored.com),源代码见[github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)）是一款面向Windows、Linux和macOS（测试版）的免费开源桌面应用,通过Ollama、llama.cpp、KoboldCpp、LocalAI等后端或自带引擎,在本地运行聊天、代码和图像生成。' },
           { q: 'Locally Uncensored是免费的吗？', a: '桌面应用本身是免费的,采用AGPL-3.0-only许可证。一项名为LU Labs Cloud的独立可选服务,面向希望使用云端算力而非自有硬件的用户,以订阅或积分包形式出售托管GPU推理——使用免费本地应用并不需要它。' },
-          { q: 'Locally Uncensored使用什么许可证？', a: '根据[GitHub LICENSE文件](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)及仓库的许可证徽章,为AGPL-3.0-only。' },
+          { q: 'Locally Uncensored使用什么许可证？', a: '根据[GitHub LICENSE文件](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)及仓库的许可证徽章,为AGPL-3.0-only。' },
           { q: 'Locally Uncensored支持哪些平台？', a: '支持Windows 10/11、Linux和macOS。Windows和Linux提供.exe、.deb、.rpm和.AppImage安装包，详见[GitHub Releases页面](https://github.com/PurpleDoubleD/locally-uncensored/releases)。macOS版本是面向Apple Silicon（macOS 14或更高版本）的.dmg文件，项目方将其标注为测试版；不支持Intel Mac。' },
           { q: 'Locally Uncensored支持哪些本地AI后端？', a: '根据项目的GitHub README,该应用可检测并连接Ollama、llama.cpp、KoboldCpp、LocalAI、vLLM、LM Studio、Jan、TabbyAPI、GPT4All、Aphrodite、SGLang和TGI,若这些后端均未安装,则可安装并管理自带的"LU Engine"。' },
           { q: '手机或平板访问是如何工作的？', a: '你可以通过在桌面应用中扫描二维码,并在手机或平板上输入六位数密码来完成配对。默认情况下,已配对设备通过你的本地网络连接。从网络外部进行远程访问,需要明确启用加密的Cloudflare Tunnel——该功能默认关闭,并非自动开启。两种情况下模型均在PC上继续运行。' },
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: '官方网站,介绍了该应用的功能集、定价和远程访问设计。' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'GitHub上的Locally Uncensored', description: '本评测通篇使用的权威源代码仓库、README、许可证徽章和发布历史。' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Locally Uncensored的LICENSE文件', description: '该应用实际的许可证条文——AGPL-3.0-only。' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Locally Uncensored的LICENSE文件', description: '该应用实际的许可证条文——AGPL-3.0-only。' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Locally Uncensored发布记录', description: 'Windows、Linux和macOS官方发布历史及安装包下载。' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: '项目起源文章', description: '发布于dev.to账户PurpleDoubleD下,开发者本人对项目诞生原因的讲述。' },
         ],
@@ -2285,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ترخيص Locally Uncensored',
       'نماذج ذكاء اصطناعي محلية مع وصول من الهاتف',
     ],
-    leadAnswerBlock: '**Locally Uncensored تطبيق سطح مكتب مجاني ومفتوح المصدر ([locallyuncensored.com](https://locallyuncensored.com)، والكود المصدري على [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) يشغّل نماذج الدردشة والبرمجة وتوليد الصور على جهاز Windows أو Linux أو Mac الخاص بك، ويعمل كواجهة أمامية فوق محركات مثل Ollama وَllama.cpp وَKoboldCpp وَLocalAI.** لا يفرض التطبيق نفسه أي اشتراك أو رسوم: فهو مرخَّص بموجب [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)، وهو ما يتطابق مع الترخيص المذكور في الدليل لهذه الأداة. خدمة مدفوعة منفصلة واختيارية تُدعى LU Labs Cloud تبيع استدلالًا سحابيًا مستضافًا على GPU عبر الاشتراك أو حزم الرصيد لمن لا يملكون أجهزة محلية كافية؛ ولا يتطلب تطبيق سطح المكتب هذه الخدمة. أبرز ميزاته المميزة هي الوصول من الهاتف أو الجهاز اللوحي إلى النموذج المستضاف على الكمبيوتر عبر اقتران برمز QR وكلمة مرور، ويكون ذلك افتراضيًا عبر الشبكة المحلية، أو عبر نفق Cloudflare Tunnel مشفّر إذا فعّله المستخدم صراحةً للوصول من خارج الشبكة المحلية.',
+    leadAnswerBlock: '**Locally Uncensored تطبيق سطح مكتب مجاني ومفتوح المصدر ([locallyuncensored.com](https://locallyuncensored.com)، والكود المصدري على [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) يشغّل نماذج الدردشة والبرمجة وتوليد الصور على جهاز Windows أو Linux أو Mac الخاص بك، ويعمل كواجهة أمامية فوق محركات مثل Ollama وَllama.cpp وَKoboldCpp وَLocalAI.** لا يفرض التطبيق نفسه أي اشتراك أو رسوم: فهو مرخَّص بموجب [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)، وهو ما يتطابق مع الترخيص المذكور في الدليل لهذه الأداة. خدمة مدفوعة منفصلة واختيارية تُدعى LU Labs Cloud تبيع استدلالًا سحابيًا مستضافًا على GPU عبر الاشتراك أو حزم الرصيد لمن لا يملكون أجهزة محلية كافية؛ ولا يتطلب تطبيق سطح المكتب هذه الخدمة. أبرز ميزاته المميزة هي الوصول من الهاتف أو الجهاز اللوحي إلى النموذج المستضاف على الكمبيوتر عبر اقتران برمز QR وكلمة مرور، ويكون ذلك افتراضيًا عبر الشبكة المحلية، أو عبر نفق Cloudflare Tunnel مشفّر إذا فعّله المستخدم صراحةً للوصول من خارج الشبكة المحلية.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Locally Uncensored وكم يكلّف؟',
@@ -2330,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'بدلًا من استخدام أدوات منفصلة للدردشة والمساعدة في البرمجة وتوليد الصور وتوليد الفيديو وتدريب LoRA، يوفّر Locally Uncensored مُثبِّتًا واحدًا يدير كل ذلك على جهاز الكمبيوتر الخاص بك. يمكن لهاتفك أو جهازك اللوحي الوصول إلى النموذج العامل على ذلك الكمبيوتر بمسح رمز QR فقط، دون أن يعمل النموذج نفسه على الهاتف. التطبيق مجاني؛ وتوجد خدمة مدفوعة منفصلة فقط لمن يريدون قوة معالجة GPU سحابية بدلًا من استخدام أجهزتهم الخاصة.' },
         ],
         items: [
-          'مجاني ومفتوح المصدر؛ ملف [LICENSE على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) هو AGPL-3.0-only، وهو ما يتطابق مع مدخل هذا التطبيق في [دليل برامج الذكاء الاصطناعي المحلية](/ar/directory)',
+          'مجاني ومفتوح المصدر؛ ملف [LICENSE على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) هو AGPL-3.0-only، وهو ما يتطابق مع مدخل هذا التطبيق في [دليل برامج الذكاء الاصطناعي المحلية](/ar/directory)',
           'يعمل على Windows 10/11 وLinux (.deb وَ.rpm وَ.AppImage)؛ يُوزَّع إصدار macOS لأجهزة Apple Silicon (macOS 14 أو أحدث، دون أجهزة Mac ذات معالجات Intel) منذ الإصدار 3.0.6 ويُوسَم بأنه تجريبي (Beta) في [صفحة Mac](https://locallyuncensored.com/mac/) الخاصة بالمشروع، التي تذكر أنه اختُبر على جهاز واحد فقط (M5 Pro بذاكرة 48 GB) — وقد أجرت PromptQuorum جلسة عملية أولى فقط مع إصدار Mac على جهاز Mac M4 بذاكرة 24 GB (انظر قراءات ذات صلة)، دون تقييم شامل',
           'يعمل كواجهة أمامية تكتشف وتتصل بمحركات محلية موجودة مسبقًا — من بينها [Ollama](https://ollama.com) وَ[llama.cpp](https://github.com/ggml-org/llama.cpp) وَ[KoboldCpp](https://github.com/LostRuins/koboldcpp) وَ[LocalAI](https://localai.io) وَ[LM Studio](https://lmstudio.ai) — أو محركه المدمج الخاص "LU Engine" إذا لم يكن أي منها مُثبَّتًا',
           'يغطي الدردشة المحلية، ووكيل برمجة يقرأ الكود ويعدّله وينفّذه داخل مجلد مشروع، وتوليد الصور، وتوليد الفيديو، وتدريب LoRA (المهام البصرية عبر تثبيت [ComfyUI](https://www.comfy.org) يُهيَّأ تلقائيًا) في واجهة واحدة',
@@ -2424,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'أسعار Locally Uncensored: تطبيق مجاني وإضافة سحابية مدفوعة',
-        content: '**تطبيق سطح المكتب Locally Uncensored نفسه مجاني.** ملف [LICENSE على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) هو AGPL-3.0-only، وتشير مواد المشروع نفسها إلى أن التطبيق المحلي "يبقى مجانيًا في كل الأحوال"، سواء استخدمتَ أو لم تستخدم خيار السحابة المنفصل الموصوف أدناه.',
+        content: '**تطبيق سطح المكتب Locally Uncensored نفسه مجاني.** ملف [LICENSE على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) هو AGPL-3.0-only، وتشير مواد المشروع نفسها إلى أن التطبيق المحلي "يبقى مجانيًا في كل الأحوال"، سواء استخدمتَ أو لم تستخدم خيار السحابة المنفصل الموصوف أدناه.',
         items: [
           'لا يلزم أي اشتراك أو حساب أو حد استخدام لتثبيت تطبيق سطح المكتب المحلي واستخدامه',
           'خدمة منفصلة واختيارية تُدعى LU Labs Cloud (مستضافة على lu-labs.ai) تبيع استدلالًا سحابيًا مستضافًا على GPU عبر خطط اشتراك أو حزم رصيد لمرة واحدة، لمن لا تستطيع أجهزتهم تشغيل أكبر نماذج الصور والفيديو',
@@ -2439,7 +2439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'هل Locally Uncensored آمن وموثوق؟',
         content: '**Locally Uncensored برنامج مفتوح المصدر شيفرته متاحة للفحص العلني وله حساب مشرف معروف، لكن PromptQuorum لم تُجرِ له تدقيقًا أمنيًا، لذا تعني كلمة «آمن» هنا «قابل للتحقق» وليس «معتمد».** يستطيع أي قارئ إعادة إجراء الفحوص التالية بنفسه.',
         items: [
-          'الشيفرة المصدرية كاملة متاحة علنًا على [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) بترخيص [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)، لذا يمكن لأي شخص قراءة ما يفعله التطبيق قبل تثبيته',
+          'الشيفرة المصدرية كاملة متاحة علنًا على [GitHub](https://github.com/PurpleDoubleD/locally-uncensored) بترخيص [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)، لذا يمكن لأي شخص قراءة ما يفعله التطبيق قبل تثبيته',
           'تُنشر ملفات التثبيت على [صفحة Releases في GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases) الخاصة بالمشروع وتُربط من [locallyuncensored.com](https://locallyuncensored.com)؛ نزّلها من هذين الموضعين فقط، لا من مرايا تابعة لجهات خارجية',
           'تعمل الدردشة والبرمجة والصور والفيديو وتدريب LoRA على جهازك الخاص؛ ولا يغادره أي شيء ما لم تربط مزوّد سحابة أو تفعّل الوصول عن بُعد',
           'يبقى اقتران الهاتف واللوح داخل الشبكة المحلية افتراضيًا، أما نفق Cloudflare Tunnel المشفّر فاختياري',
@@ -2483,7 +2483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'كنت بحاجة إلى دعم أجهزة Mac ذات معالجات Intel — يذكر المشروع أنها غير مدعومة',
               'كان جهازك أقل بكثير من هذا الحد — أقل من نحو 8 جيجابايت من الذاكرة العشوائية بدون بطاقة رسومات مخصّصة — إذ سيُثبَّت التطبيق، لكن نماذج الصور والفيديو وتدريب LoRA التي يستضيفها ستعمل بشكل ضعيف أو لن تعمل إطلاقًا',
               'كنت بحاجة إلى دعم من مزوّد باتفاقية مستوى خدمة (SLA) بدلًا من قائم صيانة مستقل واحد ونظام تتبّع مشكلات على GitHub',
-              'لم تكن شروط الحقوق المتروكة (copyleft) في ترخيص AGPL-3.0 تناسب متطلبات مؤسستك، في حال كنت تخطّط لتعديل البرنامج وإعادة توزيعه — اقرأ [ملف LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) مباشرةً قبل اتخاذ القرار',
+              'لم تكن شروط الحقوق المتروكة (copyleft) في ترخيص AGPL-3.0 تناسب متطلبات مؤسستك، في حال كنت تخطّط لتعديل البرنامج وإعادة توزيعه — اقرأ [ملف LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) مباشرةً قبل اتخاذ القرار',
               'كنت تريد تحديدًا نموذجًا واحدًا ينشره مزوّد بعينه، بدلًا من واجهة أمامية توجّهها نحو محركات ونماذج من اختيارك',
             ],
           },
@@ -2542,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'ما هو Locally Uncensored؟', a: 'Locally Uncensored ([locallyuncensored.com](https://locallyuncensored.com)، والكود المصدري على [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)) هو تطبيق سطح مكتب مجاني ومفتوح المصدر لأنظمة Windows وLinux وmacOS (تجريبي)، يشغّل الدردشة والبرمجة وتوليد الصور محليًا عبر محركات مثل Ollama وَllama.cpp وَKoboldCpp وَLocalAI، أو عبر محركه المدمج الخاص.' },
           { q: 'هل Locally Uncensored مجاني؟', a: 'تطبيق سطح المكتب نفسه مجاني، ومرخَّص بموجب AGPL-3.0-only. خدمة منفصلة واختيارية تُدعى LU Labs Cloud تبيع استدلالًا سحابيًا مستضافًا على GPU عبر الاشتراك أو حزم الرصيد لمن يريدون قدرة حوسبة سحابية بدلًا من أجهزتهم الخاصة — وهي غير مطلوبة لاستخدام التطبيق المحلي المجاني.' },
-          { q: 'ما الترخيص الذي يستخدمه Locally Uncensored؟', a: 'AGPL-3.0-only، وفقًا لِ[ملف LICENSE على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) وشارة الترخيص في المستودع.' },
+          { q: 'ما الترخيص الذي يستخدمه Locally Uncensored؟', a: 'AGPL-3.0-only، وفقًا لِ[ملف LICENSE على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) وشارة الترخيص في المستودع.' },
           { q: 'ما المنصات التي يدعمها Locally Uncensored؟', a: 'Windows 10/11 وLinux وmacOS. يتوفر لنظامي Windows وLinux مُثبِّتات .exe وَ.deb وَ.rpm وَ.AppImage، وفقًا لِ[صفحة الإصدارات على GitHub](https://github.com/PurpleDoubleD/locally-uncensored/releases). أما إصدار macOS فهو ملف .dmg لأجهزة Apple Silicon (macOS 14 أو أحدث) يصفه المشروع بأنه تجريبي (Beta)؛ وأجهزة Mac ذات معالجات Intel غير مدعومة.' },
           { q: 'مع أي محركات ذكاء اصطناعي محلية يعمل Locally Uncensored؟', a: 'يكتشف التطبيق ويتصل بِOllama وَllama.cpp وَKoboldCpp وَLocalAI وَvLLM وَLM Studio وَJan وَTabbyAPI وَGPT4All وَAphrodite وَSGLang وَTGI، وفقًا لملف README الخاص بالمشروع على GitHub، ويمكنه تثبيت وإدارة محركه المدمج الخاص "LU Engine" إذا لم يكن أي منها موجودًا بالفعل.' },
           { q: 'كيف يعمل الوصول من الهاتف أو الجهاز اللوحي؟', a: 'تقترن هاتفًا أو جهازًا لوحيًا بمسح رمز QR في تطبيق سطح المكتب وإدخال كلمة مرور من ستة أرقام. بشكل افتراضي، يتصل الجهاز المقترَن عبر شبكتك المحلية. يتطلب الوصول عن بُعد من خارج الشبكة تفعيل نفق Cloudflare مشفّر صراحةً — وهو معطَّل افتراضيًا، لا يعمل تلقائيًا. ويستمر النموذج في العمل على الكمبيوتر في كلتا الحالتين.' },
@@ -2564,7 +2564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: 'الموقع الرسمي، الذي يصف مجموعة ميزات التطبيق وتسعيره وتصميم الوصول عن بُعد فيه.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'Locally Uncensored على GitHub', description: 'المستودع الرسمي للكود المصدري وملف README وشارة الترخيص وسجل الإصدارات المستخدَم في هذه المراجعة بأكملها.' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'ملف LICENSE الخاص بـ Locally Uncensored', description: 'نص الترخيص الفعلي للتطبيق — AGPL-3.0-only.' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'ملف LICENSE الخاص بـ Locally Uncensored', description: 'نص الترخيص الفعلي للتطبيق — AGPL-3.0-only.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'إصدارات Locally Uncensored', description: 'سجل الإصدارات الرسمي وتنزيلات المُثبِّتات لأنظمة Windows وLinux وmacOS.' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: 'منشور عن أصل المشروع', description: 'رواية المطوّر نفسه عن سبب إنشاء المشروع، منشورة تحت حساب dev.to باسم PurpleDoubleD.' },
         ],
@@ -2606,7 +2606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Locally Uncensored 라이선스',
       '스마트폰으로 접근 가능한 로컬 AI 모델',
     ],
-    leadAnswerBlock: '**Locally Uncensored는 무료 오픈소스 데스크톱 앱([locallyuncensored.com](https://locallyuncensored.com), 소스 코드는 [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored))으로, Ollama, llama.cpp, KoboldCpp, LocalAI 같은 백엔드 위에서 프런트엔드로 작동하며 자신의 Windows, Linux 또는 Mac PC에서 채팅·코드·이미지 생성 모델을 실행합니다.** 앱 자체는 구독이나 요금이 전혀 없으며, [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE) 라이선스로 배포됩니다. 이는 디렉터리에 기재된 이 도구의 라이선스와 일치합니다. LU Labs Cloud라는 별도의 선택적 유료 서비스가 충분한 로컬 하드웨어가 없는 사용자를 위해 구독 또는 크레딧 팩 형태로 호스팅된 GPU 추론을 판매하지만, 데스크톱 앱 자체는 이를 필요로 하지 않습니다. 가장 두드러진 기능은 QR 코드와 패스코드 페어링을 통해 스마트폰이나 태블릿에서 PC에 호스팅된 모델에 접근할 수 있다는 점으로, 기본적으로는 로컬 네트워크를 통해, 사용자가 명시적으로 활성화한 경우에는 암호화된 Cloudflare Tunnel을 통해 LAN 밖에서도 접근할 수 있습니다.',
+    leadAnswerBlock: '**Locally Uncensored는 무료 오픈소스 데스크톱 앱([locallyuncensored.com](https://locallyuncensored.com), 소스 코드는 [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored))으로, Ollama, llama.cpp, KoboldCpp, LocalAI 같은 백엔드 위에서 프런트엔드로 작동하며 자신의 Windows, Linux 또는 Mac PC에서 채팅·코드·이미지 생성 모델을 실행합니다.** 앱 자체는 구독이나 요금이 전혀 없으며, [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE) 라이선스로 배포됩니다. 이는 디렉터리에 기재된 이 도구의 라이선스와 일치합니다. LU Labs Cloud라는 별도의 선택적 유료 서비스가 충분한 로컬 하드웨어가 없는 사용자를 위해 구독 또는 크레딧 팩 형태로 호스팅된 GPU 추론을 판매하지만, 데스크톱 앱 자체는 이를 필요로 하지 않습니다. 가장 두드러진 기능은 QR 코드와 패스코드 페어링을 통해 스마트폰이나 태블릿에서 PC에 호스팅된 모델에 접근할 수 있다는 점으로, 기본적으로는 로컬 네트워크를 통해, 사용자가 명시적으로 활성화한 경우에는 암호화된 Cloudflare Tunnel을 통해 LAN 밖에서도 접근할 수 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Locally Uncensored란 무엇이며 가격은 얼마입니까?',
@@ -2651,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '채팅, 코드 지원, 이미지 생성, 비디오 생성, LoRA 학습을 각각 별도의 도구로 사용하는 대신, Locally Uncensored는 설치 파일 하나로 이 모든 것을 자신의 PC에서 관리합니다. 스마트폰이나 태블릿은 QR 코드를 스캔하는 것만으로 그 PC에서 실행 중인 모델에 접근할 수 있으며, 모델 자체가 스마트폰에서 실행되는 것은 아닙니다. 이 앱은 무료이며, 별도의 유료 서비스는 자신의 하드웨어 대신 클라우드 GPU 성능을 사용하고 싶은 사람들만을 위해 존재합니다.' },
         ],
         items: [
-          '무료 오픈소스; [GitHub LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)는 AGPL-3.0-only로, [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 기재된 이 앱의 라이선스와 일치',
+          '무료 오픈소스; [GitHub LICENSE](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)는 AGPL-3.0-only로, [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 기재된 이 앱의 라이선스와 일치',
           'Windows 10/11과 Linux(.deb, .rpm, .AppImage)에서 실행; Apple Silicon용 macOS 버전(macOS 14 이상, Intel Mac 미지원)은 버전 3.0.6부터 제공되며 프로젝트의 [Mac 페이지](https://locallyuncensored.com/mac/)에 베타로 표시되어 있고, 해당 페이지에 따르면 테스트는 한 대(M5 Pro, 48 GB)에서만 이루어졌습니다. PromptQuorum은 24 GB M4 Mac에서 Mac 버전을 한 차례 직접 사용해 본 것이 전부이며, 종합적인 평가는 아닙니다(관련 읽을거리 참조)',
           '기존 로컬 백엔드를 감지하고 연결하는 프런트엔드로 작동 — [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggml-org/llama.cpp), [KoboldCpp](https://github.com/LostRuins/koboldcpp), [LocalAI](https://localai.io), [LM Studio](https://lmstudio.ai) 등이 포함되며, 아무것도 설치되어 있지 않으면 자체 번들 "LU Engine" 사용',
           '프로젝트 폴더 안에서 코드를 읽고 편집하고 실행하는 코딩 에이전트를 포함해 로컬 채팅, 이미지 생성, 비디오 생성, LoRA 학습(시각 관련 작업은 자동으로 설정되는 [ComfyUI](https://www.comfy.org) 설치를 통해)을 하나의 인터페이스에서 처리',
@@ -2745,7 +2745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pricing: {
         id: 'pricing',
         title: 'Locally Uncensored 가격: 무료 앱과 유료 클라우드 애드온',
-        content: '**Locally Uncensored 데스크톱 앱 자체는 무료입니다.** [GitHub LICENSE 파일](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)은 AGPL-3.0-only이며, 프로젝트 자체 자료에서는 아래에서 설명하는 별도의 클라우드 옵션을 사용하든 사용하지 않든 로컬 앱은 "어느 경우든 무료로 유지된다"고 명시하고 있습니다.',
+        content: '**Locally Uncensored 데스크톱 앱 자체는 무료입니다.** [GitHub LICENSE 파일](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)은 AGPL-3.0-only이며, 프로젝트 자체 자료에서는 아래에서 설명하는 별도의 클라우드 옵션을 사용하든 사용하지 않든 로컬 앱은 "어느 경우든 무료로 유지된다"고 명시하고 있습니다.',
         items: [
           '로컬 데스크톱 앱을 설치하고 사용하는 데 구독, 계정, 사용량 제한이 전혀 필요 없음',
           'LU Labs Cloud라는 별도의 선택적 서비스(lu-labs.ai에서 호스팅)가 가장 큰 이미지·비디오 모델을 감당할 수 없는 하드웨어를 가진 사용자를 위해 구독 요금제 또는 일회성 크레딧 팩 형태로 호스팅된 GPU 추론을 판매',
@@ -2760,7 +2760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Locally Uncensored는 안전하고 믿을 만한가?',
         content: '**Locally Uncensored는 소스 코드가 공개되어 있고 메인테이너 계정이 확인되는 오픈소스 소프트웨어이지만, PromptQuorum은 보안 감사를 수행하지 않았습니다. 여기서 "안전"은 "인증됨"이 아니라 "검증 가능"을 뜻합니다.** 아래 확인 항목은 누구나 직접 다시 확인할 수 있습니다.',
         items: [
-          '전체 소스 코드가 [GitHub](https://github.com/PurpleDoubleD/locally-uncensored)에 [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)로 공개되어 있어, 설치 전에 앱이 무엇을 하는지 누구나 읽을 수 있습니다',
+          '전체 소스 코드가 [GitHub](https://github.com/PurpleDoubleD/locally-uncensored)에 [AGPL-3.0-only](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)로 공개되어 있어, 설치 전에 앱이 무엇을 하는지 누구나 읽을 수 있습니다',
           '설치 파일은 프로젝트의 [GitHub Releases 페이지](https://github.com/PurpleDoubleD/locally-uncensored/releases)에 게시되고 [locallyuncensored.com](https://locallyuncensored.com)에서 링크됩니다. 이 두 곳에서만 내려받고 제3자 미러는 피하세요',
           '채팅, 코딩, 이미지, 비디오, LoRA 학습은 사용자의 기기에서 실행되며, 클라우드 제공업체를 연결하거나 원격 접속을 켜지 않는 한 데이터가 기기 밖으로 나가지 않습니다',
           '스마트폰·태블릿 페어링은 기본적으로 로컬 네트워크 안에서만 이루어지며, 암호화된 Cloudflare Tunnel은 선택 사항입니다',
@@ -2804,7 +2804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'Intel Mac 지원이 필요한 경우 — 프로젝트는 Intel Mac을 지원하지 않는다고 밝히고 있음',
               '기기가 이 기준을 크게 밑도는 경우 — 전용 GPU 없이 RAM이 대략 8GB 미만인 경우 — 앱 자체는 설치되지만 이미지·비디오·LoRA 학습용으로 호스팅되는 모델은 제대로 작동하지 않거나 전혀 작동하지 않음',
               '단일 독립 관리자와 GitHub 이슈 트래커가 아니라 SLA를 갖춘 벤더 지원이 필요한 경우',
-              '소프트웨어를 수정하고 재배포할 계획이 있는데 AGPL-3.0 라이선스의 코피레프트 조건이 조직의 요구 사항에 맞지 않는 경우 — 결정하기 전에 [LICENSE 파일](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)을 직접 읽어보세요',
+              '소프트웨어를 수정하고 재배포할 계획이 있는데 AGPL-3.0 라이선스의 코피레프트 조건이 조직의 요구 사항에 맞지 않는 경우 — 결정하기 전에 [LICENSE 파일](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)을 직접 읽어보세요',
               '자신이 선택한 백엔드와 모델을 향하게 하는 프런트엔드가 아니라, 특정 벤더가 배포한 단일 모델을 명확히 원하는 경우',
             ],
           },
@@ -2863,7 +2863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Locally Uncensored란 무엇입니까?', a: 'Locally Uncensored([locallyuncensored.com](https://locallyuncensored.com), 소스 코드는 [github.com/PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored))는 Windows, Linux, macOS(베타)용 무료 오픈소스 데스크톱 앱으로, Ollama, llama.cpp, KoboldCpp, LocalAI 같은 백엔드 또는 자체 번들 엔진을 통해 로컬에서 채팅·코드·이미지 생성을 실행합니다.' },
           { q: 'Locally Uncensored는 무료입니까?', a: '데스크톱 앱 자체는 무료이며 AGPL-3.0-only 라이선스 하에 있습니다. LU Labs Cloud라는 별도의 선택적 서비스가 자신의 하드웨어 대신 클라우드 컴퓨팅 성능을 원하는 사용자를 위해 구독 또는 크레딧 팩 형태로 호스팅된 GPU 추론을 판매하지만, 무료 로컬 앱을 사용하는 데 필수는 아닙니다.' },
-          { q: 'Locally Uncensored는 어떤 라이선스를 사용합니까?', a: '[GitHub LICENSE 파일](https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE)과 저장소의 라이선스 배지에 따라 AGPL-3.0-only입니다.' },
+          { q: 'Locally Uncensored는 어떤 라이선스를 사용합니까?', a: '[GitHub LICENSE 파일](https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE)과 저장소의 라이선스 배지에 따라 AGPL-3.0-only입니다.' },
           { q: 'Locally Uncensored는 어떤 플랫폼을 지원합니까?', a: 'Windows 10/11, Linux, macOS를 지원합니다. Windows와 Linux는 .exe, .deb, .rpm, .AppImage 설치 파일로 제공되며([GitHub Releases 페이지](https://github.com/PurpleDoubleD/locally-uncensored/releases) 기준), macOS 버전은 Apple Silicon(macOS 14 이상)용 .dmg 파일로 프로젝트가 베타로 표시하고 있습니다. Intel Mac은 지원되지 않습니다.' },
           { q: 'Locally Uncensored는 어떤 로컬 AI 백엔드와 작동합니까?', a: '프로젝트의 GitHub README에 따르면 이 앱은 Ollama, llama.cpp, KoboldCpp, LocalAI, vLLM, LM Studio, Jan, TabbyAPI, GPT4All, Aphrodite, SGLang, TGI를 감지하고 연결할 수 있으며, 이들 중 어느 것도 이미 존재하지 않는 경우 자체 번들 "LU Engine"을 설치하고 관리할 수 있습니다.' },
           { q: '스마트폰이나 태블릿에서의 접근은 어떻게 작동합니까?', a: '데스크톱 앱에서 QR 코드를 스캔하고 6자리 패스코드를 입력하여 스마트폰이나 태블릿을 페어링합니다. 기본적으로 페어링된 기기는 로컬 네트워크를 통해 연결됩니다. 네트워크 밖에서의 원격 접근은 암호화된 Cloudflare Tunnel을 명시적으로 활성화해야 하며, 이는 자동이 아니라 기본적으로 비활성화되어 있습니다. 두 경우 모두 모델은 계속 PC에서 실행됩니다.' },
@@ -2885,7 +2885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           { url: 'https://locallyuncensored.com', title: 'Locally Uncensored', description: '앱의 기능 구성, 가격, 원격 접근 설계를 설명하는 공식 사이트.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored', title: 'GitHub의 Locally Uncensored', description: '이 리뷰 전반에서 사용한 정식 소스 코드 저장소, README, 라이선스 배지, 릴리스 이력.' },
-          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/main/LICENSE', title: 'Locally Uncensored의 LICENSE 파일', description: '애플리케이션의 실제 라이선스 문구 — AGPL-3.0-only.' },
+          { url: 'https://github.com/PurpleDoubleD/locally-uncensored/blob/HEAD/LICENSE', title: 'Locally Uncensored의 LICENSE 파일', description: '애플리케이션의 실제 라이선스 문구 — AGPL-3.0-only.' },
           { url: 'https://github.com/PurpleDoubleD/locally-uncensored/releases', title: 'Locally Uncensored 릴리스', description: 'Windows, Linux, macOS용 공식 릴리스 이력 및 설치 파일 다운로드.' },
           { url: 'https://dev.to/purpledoubled/i-built-an-all-in-one-local-ai-app-chat-image-gen-and-video-gen-in-one-ui-2dda', title: '프로젝트 시작에 관한 게시글', description: 'dev.to 계정 PurpleDoubleD에 게시된, 프로젝트를 만든 이유에 대한 개발자 본인의 설명.' },
         ],

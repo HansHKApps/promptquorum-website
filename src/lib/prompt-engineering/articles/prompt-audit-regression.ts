@@ -309,7 +309,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI: deprecations (Evals shutdown)', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI: acquisition of Promptfoo', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo: command line reference', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -613,7 +613,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI: Abkündigungen (Ende von Evals)', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI: Übernahme von Promptfoo', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo: Kommandozeilen-Referenz', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -917,7 +917,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI: retiradas (cierre de Evals)', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI: compra de Promptfoo', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo: referencia de línea de comandos', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -1220,7 +1220,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI: descontinuações (fim do Evals)', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI: aquisição do Promptfoo', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo: referência da linha de comando', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -1524,7 +1524,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI : obsolescences (fin d\'Evals)', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI : rachat de Promptfoo', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo : référence de la ligne de commande', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -1828,7 +1828,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI：非推奨一覧（Evals終了）', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI：Promptfooの買収', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo：コマンドライン リファレンス', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -2132,7 +2132,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI：弃用公告（Evals关闭）', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI：收购Promptfoo', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo：命令行参考', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -2436,7 +2436,7 @@ jobs:
         items: [
           { title: 'Promptfoo: اختبار LLM مفتوح المصدر (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: منصة تقييم الذكاء الاصطناعي', url: 'https://www.braintrust.dev' },
-          { title: 'NIST: إطار إدارة مخاطر الذكاء الاصطناعي', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST: إطار إدارة مخاطر الذكاء الاصطناعي', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI: الإيقافات (إغلاق Evals)', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI: الاستحواذ على Promptfoo', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo: مرجع سطر الأوامر', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },
@@ -2746,7 +2746,7 @@ jobs:
         items: [
           { title: 'Promptfoo: Open-Source LLM Testing (GitHub)', url: 'https://github.com/promptfoo/promptfoo' },
           { title: 'Braintrust: AI Evaluation Platform', url: 'https://www.braintrust.dev' },
-          { title: 'NIST AI Risk Management Framework', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'OpenAI: 지원 중단 안내(Evals 종료)', url: 'https://developers.openai.com/api/docs/deprecations' },
           { title: 'OpenAI: Promptfoo 인수', url: 'https://openai.com/index/openai-to-acquire-promptfoo/' },
           { title: 'Promptfoo: 명령줄 참조', url: 'https://www.promptfoo.dev/docs/usage/command-line/' },

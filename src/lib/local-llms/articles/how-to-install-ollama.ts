@@ -2205,7 +2205,7 @@ schema: {
             { q: 'Comment mettent à jour Ollama vers la dernière version ?', a: 'Sous macOS et Windows, Ollama télécharge les mises à jour automatiquement ; redémarrez-le depuis l\'icône de la barre de menus ou de la zone de notification pour les appliquer, ou installez la dernière version depuis ollama.com. Sous Linux, réexécutez le script d\'installation : curl -fsSL https://ollama.com/install.sh | sh' },
             { q: 'Puis-je utiliser Ollama via le SDK OpenAI sans modifications de code ?', a: 'Oui. Définissez base_url sur http://localhost:11434/v1 dans le SDK OpenAI et transmettez n\'importe quelle chaîne comme clé API. Ollama expose une API de style OpenAI compatible avec de nombreuses bibliothèques clientes OpenAI ; une compatibilité complète n\'est pas garantie, testez donc les fonctionnalités dont vous dépendez.' },
             { q: 'Pourquoi mon inférence Ollama est-elle lente (moins de 5 tokens/sec) ?', a: 'Le modèle s\'exécute probablement sur CPU au lieu du GPU. Vérifiez avec ollama ps que le modèle est chargé. Si l\'utilisation du GPU est 0%, vérifiez que vos drivers GPU sont installés et à jour. Sur NVIDIA : nvidia-smi devrait afficher votre GPU. Sur AMD : rocm-smi. Sur Mac : l\'accélération GPU Metal est automatique sur Apple Silicon.' },
-            { q: 'Ollama peut-il exécuter plusieurs modèles simultanément ?', a: 'Oui. Ollama peut garder plusieurs modèles chargés en même temps tant qu\'ils tiennent en mémoire ; la limite se règle avec la variable d\'environnement OLLAMA_MAX_LOADED_MODELS (voir la [FAQ d\'Ollama](https://github.com/ollama/ollama/blob/main/docs/faq.md)). Si la mémoire manque, les nouvelles requêtes attendent qu\'un modèle inactif soit déchargé. Plusieurs modèles demandent donc davantage de RAM.' },
+            { q: 'Ollama peut-il exécuter plusieurs modèles simultanément ?', a: 'Oui. Ollama peut garder plusieurs modèles chargés en même temps tant qu\'ils tiennent en mémoire ; la limite se règle avec la variable d\'environnement OLLAMA_MAX_LOADED_MODELS (voir la [FAQ d\'Ollama](https://docs.ollama.com/faq)). Si la mémoire manque, les nouvelles requêtes attendent qu\'un modèle inactif soit déchargé. Plusieurs modèles demandent donc davantage de RAM.' },
             { q: 'Quelle est la différence entre ollama pull et ollama run ?', a: 'ollama pull télécharge un modèle depuis la bibliothèque Ollama sans le charger en mémoire. ollama run télécharge le modèle (s\'il n\'est pas en cache) et démarre immédiatement une session de chat. Pour utiliser un modèle via l\'API sans l\'interface de chat, pull d\'abord puis interrogez l\'API.' },
             { q: 'Un LLM local avec Ollama est-il conforme au RGPD ?', a: 'Pas automatiquement. Un LLM local traite les données localement, mais la conformité au RGPD nécessite en outre : chiffrement du disque, contrôle d\'accès, registre de traitement et éventuellement contrats de traitement. Le traitement local avec Ollama est une étape importante, mais pas une preuve complète de conformité au RGPD. Consultez votre délégué à la protection des données (DPO) pour la conformité.' },
             { q: 'Puis-je utiliser Ollama en production dans une PME française ?', a: 'Oui, c\'est techniquement possible. Ollama s\'exécute localement et peut servir au traitement interne de documents, à la revue de code ou à l\'analyse de données. Important : liez Ollama à localhost (valeur par défaut), activez le chiffrement du disque pour les données sensibles et vérifiez vos exigences de conformité, en particulier pour les données clients. Ceci n\'est pas un conseil juridique.' },
@@ -2638,7 +2638,7 @@ schema: {
             },
             {
               q: 'Ollama は複数のモデルを同時に実行できますか？',
-              a: 'はい。メモリに収まる限り、Ollama は複数のモデルを同時にロードしたままにできます。上限は環境変数 OLLAMA_MAX_LOADED_MODELS で設定します（[Ollama の FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md) を参照）。メモリが足りない場合は、アイドル状態のモデルが解放されるまで新しいリクエストが待機します。複数のモデルを使うほど、必要な RAM も増えます。',
+              a: 'はい。メモリに収まる限り、Ollama は複数のモデルを同時にロードしたままにできます。上限は環境変数 OLLAMA_MAX_LOADED_MODELS で設定します（[Ollama の FAQ](https://docs.ollama.com/faq) を参照）。メモリが足りない場合は、アイドル状態のモデルが解放されるまで新しいリクエストが待機します。複数のモデルを使うほど、必要な RAM も増えます。',
             },
             {
               q: 'ollama pull と ollama run の違いは？',
@@ -3083,7 +3083,7 @@ schema: {
             },
             {
               q: 'Ollama 可以同时运行多个模型吗？',
-              a: '可以。只要内存足够，Ollama 可以同时保持多个模型处于加载状态；上限由环境变量 OLLAMA_MAX_LOADED_MODELS 控制（参见 [Ollama 官方 FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.md)）。内存不足时，新请求会等待空闲模型被卸载。同时加载的模型越多，需要的 RAM 也越多。',
+              a: '可以。只要内存足够，Ollama 可以同时保持多个模型处于加载状态；上限由环境变量 OLLAMA_MAX_LOADED_MODELS 控制（参见 [Ollama 官方 FAQ](https://docs.ollama.com/faq)）。内存不足时，新请求会等待空闲模型被卸载。同时加载的模型越多，需要的 RAM 也越多。',
             },
             {
               q: 'ollama pull 和 ollama run 之间有什么区别？',

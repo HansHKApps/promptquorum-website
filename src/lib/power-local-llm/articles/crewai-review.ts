@@ -126,7 +126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI (the framework): free forever under the MIT license, whether self-hosted, used commercially, or modified',
           'CrewAI AMP Basic: $0/month, includes the visual editor, AI copilot, GitHub integration, and 50 workflow executions per month',
-          'CrewAI AMP Enterprise: custom pricing — [contact CrewAI\'s sales team](https://www.crewai.com/enterprise) for a quote',
+          'CrewAI AMP Enterprise: custom pricing — [contact CrewAI\'s sales team](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise) for a quote',
           'Enterprise adds SSO, role-based access control (RBAC), workload identity, PII redaction and policy controls, a choice of CrewAI cloud, private VPC, or self-hosted deployment, a 45-day structured onboarding program, and optional forward-deployed engineering and training services',
           'LLM token costs on any tier are pass-through — you bring your own API keys for whichever model provider your agents call; CrewAI does not mark up or resell model usage',
         ],
@@ -393,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI (das Framework): für immer kostenlos unter der MIT-Lizenz, ob selbst gehostet, kommerziell genutzt oder verändert',
           'CrewAI AMP Basic: 0 USD/Monat, enthält den visuellen Editor, den KI-Copiloten, die GitHub-Integration und 50 Workflow-Ausführungen pro Monat',
-          'CrewAI AMP Enterprise: individuelle Preisgestaltung — [Kontakt zum CrewAI-Vertrieb](https://www.crewai.com/enterprise) für ein Angebot',
+          'CrewAI AMP Enterprise: individuelle Preisgestaltung — [Kontakt zum CrewAI-Vertrieb](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise) für ein Angebot',
           'Enterprise ergänzt SSO, rollenbasierte Zugriffskontrolle (RBAC), Workload Identity, PII-Redaktion und Richtlinienkontrollen, Wahl zwischen CrewAI-Cloud, privater VPC oder Self-Hosting, ein strukturiertes 45-Tage-Onboarding-Programm sowie optionale Forward-Deployed-Engineering- und Trainingsleistungen',
           'LLM-Token-Kosten werden auf jeder Stufe durchgereicht — Sie bringen eigene API-Schlüssel für den jeweiligen Modellanbieter Ihrer Agenten mit; CrewAI schlägt keine Aufschläge auf oder verkauft Modellnutzung weiter',
         ],
@@ -659,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI (le framework) : gratuit pour toujours sous licence MIT, que ce soit auto-hébergé, utilisé commercialement ou modifié',
           "CrewAI AMP Basic : 0 $/mois, inclut l'éditeur visuel, le copilote IA, l'intégration GitHub et 50 exécutions de workflow par mois",
-          "CrewAI AMP Enterprise : tarification sur devis — [contactez l'équipe commerciale de CrewAI](https://www.crewai.com/enterprise) pour un devis",
+          "CrewAI AMP Enterprise : tarification sur devis — [contactez l'équipe commerciale de CrewAI](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise) pour un devis",
           "Enterprise ajoute le SSO, le contrôle d'accès basé sur les rôles (RBAC), l'identité de charge de travail, la rédaction des données PII et des contrôles de politique, le choix entre le cloud CrewAI, un VPC privé ou l'auto-hébergement, un programme d'intégration structuré de 45 jours, ainsi que des services optionnels d'ingénierie déployée sur site et de formation",
           "Les coûts de tokens LLM sont répercutés directement sur chaque palier — vous apportez vos propres clés API pour le fournisseur de modèle appelé par vos agents ; CrewAI ne facture pas de marge et ne revend pas l'usage des modèles",
         ],
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI(フレームワーク): セルフホスト、商用利用、改変のいずれであってもMITライセンスの下で永久に無料',
           'CrewAI AMP Basic: 月額0ドル。ビジュアルエディタ、AIコパイロット、GitHub連携、月50ワークフロー実行を含む',
-          'CrewAI AMP Enterprise: カスタム料金 — 見積もりは[CrewAIの営業チームに連絡](https://www.crewai.com/enterprise)',
+          'CrewAI AMP Enterprise: カスタム料金 — 見積もりは[CrewAIの営業チームに連絡](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise)',
           'EnterpriseはSSO、ロールベースアクセス制御(RBAC)、ワークロードID、PII redaction、ポリシー制御を追加し、CrewAIクラウド・プライベートVPC・自社インフラからのデプロイ選択、45日間の構造化オンボーディングプログラム、オプションのフォワードデプロイドエンジニアリングおよびトレーニングサービスを含む',
           'どの階層でもLLMトークンコストはパススルー — エージェントが呼び出すモデルプロバイダーのAPIキーは自分で用意する。CrewAIはモデル利用に上乗せ料金を課したり再販したりしない',
         ],
@@ -1191,7 +1191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI(框架):在MIT许可证下永久免费,无论自行托管、商业使用还是修改',
           'CrewAI AMP Basic:每月0美元,包含可视化编辑器、AI副驾驶、GitHub集成以及每月50次工作流执行',
-          'CrewAI AMP Enterprise:定制报价——[联系CrewAI销售团队](https://www.crewai.com/enterprise)获取报价',
+          'CrewAI AMP Enterprise:定制报价——[联系CrewAI销售团队](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise)获取报价',
           'Enterprise层级增加了SSO、基于角色的访问控制(RBAC)、工作负载身份、PII脱敏及策略控制,可选择CrewAI云、私有VPC或自有基础设施部署,提供为期45天的结构化引导计划,以及可选的现场部署工程与培训服务',
           '任何层级的LLM令牌费用均为直接转嫁——你需要为智能体调用的模型提供商自行提供API密钥;CrewAI不对模型使用加价或转售',
         ],
@@ -1457,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI (el framework): gratis para siempre bajo licencia MIT, ya sea auto-alojado, usado comercialmente o modificado',
           'CrewAI AMP Basic: 0 $/mes, incluye el editor visual, el copiloto de IA, la integración con GitHub y 50 ejecuciones de workflow al mes',
-          'CrewAI AMP Enterprise: precios personalizados — [contacte con el equipo de ventas de CrewAI](https://www.crewai.com/enterprise) para una cotización',
+          'CrewAI AMP Enterprise: precios personalizados — [contacte con el equipo de ventas de CrewAI](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise) para una cotización',
           'Enterprise añade SSO, control de acceso basado en roles (RBAC), identidad de carga de trabajo, redacción de PII y controles de políticas, elección entre la nube de CrewAI, una VPC privada o infraestructura propia, un programa de incorporación estructurado de 45 días, y servicios opcionales de ingeniería desplegada in situ y formación',
           'Los costes de tokens de LLM en cualquier nivel se repercuten directamente — usted aporta sus propias claves API para el proveedor de modelo que llamen sus agentes; CrewAI no aplica márgenes ni revende el uso de modelos',
         ],
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI (o framework): gratuito para sempre sob a licença MIT, seja auto-hospedado, usado comercialmente ou modificado',
           'CrewAI AMP Basic: US$ 0/mês, inclui editor visual, copiloto de IA, integração com o GitHub e 50 execuções de workflow por mês',
-          'CrewAI AMP Enterprise: preço personalizado — [fale com a equipe de vendas do CrewAI](https://www.crewai.com/enterprise) para uma cotação',
+          'CrewAI AMP Enterprise: preço personalizado — [fale com a equipe de vendas do CrewAI](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise) para uma cotação',
           'O Enterprise acrescenta SSO, controle de acesso baseado em papéis (RBAC), identidade de carga de trabalho, redação de dados pessoais (PII) e controles de política, escolha entre nuvem da CrewAI, VPC privada ou infraestrutura própria, um programa estruturado de integração de 45 dias e serviços opcionais de engenharia in loco e treinamento',
           'Os custos de tokens de LLM em qualquer nível são repassados diretamente — você traz suas próprias chaves de API para o provedor de modelo que seus agentes chamam; o CrewAI não aplica margem nem revende o uso de modelos',
         ],
@@ -1989,7 +1989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI (إطار العمل): مجاني إلى الأبد بموجب ترخيص MIT، سواء استُضيف ذاتيًا أو استُخدم تجاريًا أو عُدِّل',
           'CrewAI AMP Basic: صفر دولار شهريًا، ويشمل المحرر المرئي والمساعد الذكي وتكامل GitHub و50 عملية تنفيذ لسير العمل شهريًا',
-          'CrewAI AMP Enterprise: تسعير مخصص — [تواصل مع فريق مبيعات CrewAI](https://www.crewai.com/enterprise) للحصول على عرض سعر',
+          'CrewAI AMP Enterprise: تسعير مخصص — [تواصل مع فريق مبيعات CrewAI](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise) للحصول على عرض سعر',
           'يضيف مستوى Enterprise تسجيل الدخول الموحد (SSO)، والتحكم في الوصول القائم على الأدوار (RBAC)، وهوية عبء العمل، وإخفاء البيانات الشخصية (PII)، وضوابط السياسات، وخيار النشر عبر سحابة CrewAI أو شبكة VPC خاصة أو البنية التحتية الخاصة بالعميل، وبرنامج تأهيل هيكلي مدته 45 يومًا، وخدمات اختيارية للهندسة الميدانية والتدريب',
           'تُنقَل تكاليف رموز نماذج اللغة (tokens) مباشرة في أي مستوى — تُحضِر مفاتيح API الخاصة بك لمزود النموذج الذي يستدعيه وكلاؤك؛ CrewAI لا تضيف هامش ربح على استخدام النماذج ولا تعيد بيعه',
         ],
@@ -2255,7 +2255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'CrewAI(프레임워크): 자체 호스팅, 상업적 사용, 수정 여부와 무관하게 MIT 라이선스 하에 영구 무료',
           'CrewAI AMP Basic: 월 0달러, 비주얼 에디터, AI 코파일럿, GitHub 연동, 월 50회 워크플로 실행 포함',
-          'CrewAI AMP Enterprise: 맞춤 견적 — 견적 문의는 [CrewAI 영업팀에 문의](https://www.crewai.com/enterprise)',
+          'CrewAI AMP Enterprise: 맞춤 견적 — 견적 문의는 [CrewAI 영업팀에 문의](https://web.archive.org/web/20251116041339/https://www.crewai.com/enterprise)',
           'Enterprise는 SSO, 역할 기반 접근 제어(RBAC), 워크로드 아이덴티티, PII 마스킹 및 정책 제어를 추가하며, CrewAI 클라우드·프라이빗 VPC·자체 인프라 중 배포 방식을 선택할 수 있고, 45일간의 구조화된 온보딩 프로그램과 선택적인 현장 파견 엔지니어링·교육 서비스를 제공',
           '어떤 등급에서도 LLM 토큰 비용은 그대로 전가됩니다 — 에이전트가 호출하는 모델 제공업체의 API 키는 직접 준비해야 하며, CrewAI는 모델 사용량에 수수료를 붙이거나 재판매하지 않습니다',
         ],

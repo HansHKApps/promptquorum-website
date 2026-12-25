@@ -1667,7 +1667,7 @@ docker run --gpus all \\
             label: 'Ver Minisforum UM890 Pro (servidor CPU Qwen3 8B) →',
           },
           {
-            url: 'https://aoostar.com/products/aoostar-gem12-pro',
+            url: 'https://aoostar.com/',
             productName: 'AOOSTAR GEM12 Pro OCuLink',
             productCategory: 'mini-pc',
             priceRange: '$359 barebone (agotado, 2026-11-27)',
@@ -2236,7 +2236,7 @@ docker run --gpus all \\
             label: 'Ver Minisforum UM890 Pro (servidor CPU Qwen3 8B) →',
           },
           {
-            url: 'https://aoostar.com/products/aoostar-gem12-pro',
+            url: 'https://aoostar.com/',
             productName: 'AOOSTAR GEM12 Pro OCuLink',
             productCategory: 'mini-pc',
             priceRange: 'US$ 359 barebone (esgotado, 2026-11-27)',
@@ -3222,7 +3222,7 @@ docker run --gpus all \\
             label: 'Minisforum UM890 Pro 보기 (Qwen3 8B CPU 서버) →',
           },
           {
-            url: 'https://aoostar.com/products/aoostar-gem12-pro',
+            url: 'https://aoostar.com/',
             productName: 'AOOSTAR GEM12 Pro OCuLink',
             productCategory: 'mini-pc',
             priceRange: '$359 베어본 (품절, 2026-11-27)',
