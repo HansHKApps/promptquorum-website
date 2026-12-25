@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -198,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "APIPark: Check Its Install Script Before You Run It",
       description: "APIPark is an Apache-2.0 AI and API gateway. Its quick-start script runs privileged containers and publishes databases with fixed passwords.",
       url: "https://www.promptquorum.com/power-local-llm/apipark-review",

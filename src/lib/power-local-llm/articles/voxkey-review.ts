@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   "en": {
@@ -283,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "VoxKey Review: The Grammar Model Is Noncommercial Only",
       "description": "VoxKey is free, MIT-licensed local AI dictation for Mac. Its optional grammar model is noncommercial only, and the app needs Apple Silicon and macOS 26.",
       "url": "https://www.promptquorum.com/power-local-llm/voxkey-review",

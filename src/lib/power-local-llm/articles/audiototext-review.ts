@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -308,6 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'AudioToText Review: pip Installs on Every Start by Default',
       description: 'AudioToText transcribes with Whisper on your PC or Google Colab. By default its script installs packages each start, and the repo has no licence file.',
       url: 'https://www.promptquorum.com/power-local-llm/audiototext-review',

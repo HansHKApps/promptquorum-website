@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -285,7 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "Rollfilm Review: Windows and Linux See Less Use, Dev Says",
       description: "Rollfilm review: free photo manager and RAW editor with local search by description. The maker says Windows and Linux get less use than macOS.",
       url: "https://www.promptquorum.com/power-local-llm/rollfilm-review",

@@ -4,6 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -313,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Kdenlive Review: AI Subtitles Need Extra Downloads",
       "description": "Kdenlive review: free GPL video editor with local speech-to-text and object masks. Both need Python 3 and separate model downloads before first use.",
       "url": "https://www.promptquorum.com/power-local-llm/kdenlive-review",

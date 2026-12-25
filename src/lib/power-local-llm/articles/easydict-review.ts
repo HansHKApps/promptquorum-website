@@ -6,6 +6,7 @@
 // Website ownership: repository homepage field points to easydict.app.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -284,7 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Easydict Review: Online Services Are On by Default",
       "description": "Easydict for Mac enables Youdao, DeepL and a built-in AI service on a new install. How to switch to Ollama or offline options, and what to compare.",
       "url": "https://www.promptquorum.com/power-local-llm/easydict-review",

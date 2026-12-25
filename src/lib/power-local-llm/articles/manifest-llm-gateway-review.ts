@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -166,7 +167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Manifest LLM Gateway: What to Check Before You Install", "description": "Manifest LLM Gateway runs in Docker with local models. Request logs are on by default, and sources disagree on how long they are kept. Read before setup.", "url": "https://www.promptquorum.com/power-local-llm/manifest-llm-gateway-review", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "publisher": {"@type": "Organization", "name": "PromptQuorum", "url": "https://www.promptquorum.com"}, "educationalLevel": "Intermediate", "proficiencyLevel": "Intermediate", "about": [{"@type": "Thing", "name": "Manifest LLM Gateway"}, {"@type": "Thing", "name": "LLM gateway"}, {"@type": "Thing", "name": "Self-hosting"}, {"@type": "Thing", "name": "Buddyweb"}], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.promptquorum.com/power-local-llm/manifest-llm-gateway-review"}},
+    schema: {"@context": "https://schema.org", "@type": "TechArticle","author":authorRef(), "headline": "Manifest LLM Gateway: What to Check Before You Install", "description": "Manifest LLM Gateway runs in Docker with local models. Request logs are on by default, and sources disagree on how long they are kept. Read before setup.", "url": "https://www.promptquorum.com/power-local-llm/manifest-llm-gateway-review", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "publisher": {"@type": "Organization", "name": "PromptQuorum", "url": "https://www.promptquorum.com"}, "educationalLevel": "Intermediate", "proficiencyLevel": "Intermediate", "about": [{"@type": "Thing", "name": "Manifest LLM Gateway"}, {"@type": "Thing", "name": "LLM gateway"}, {"@type": "Thing", "name": "Self-hosting"}, {"@type": "Thing", "name": "Buddyweb"}], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.promptquorum.com/power-local-llm/manifest-llm-gateway-review"}},
     breadcrumbSchema: {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.promptquorum.com"}, {"@type": "ListItem", "position": 2, "name": "Power Local LLM", "item": "https://www.promptquorum.com/power-local-llm"}, {"@type": "ListItem", "position": 3, "name": "Manifest LLM Gateway Review", "item": "https://www.promptquorum.com/power-local-llm/manifest-llm-gateway-review"}]},
   },
   de: {

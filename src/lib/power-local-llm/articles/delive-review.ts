@@ -4,6 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   "en": {
@@ -297,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "DeLive Review: 14 Speech Engines, Only 3 Run Locally",
       "description": "DeLive review: free desktop transcription app with cloud and local speech engines. What stays on your computer, what needs an API key and limits.",
       "url": "https://www.promptquorum.com/power-local-llm/delive-review",

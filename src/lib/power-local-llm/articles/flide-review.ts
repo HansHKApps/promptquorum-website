@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -354,6 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Flide: Its Server Listens on All Interfaces by Default',
       description: 'Flide review: a free Apache-2.0 inference engine for decision models. Platforms and limits, the default network binding and what the sources leave unconfirmed.',
       url: 'https://www.promptquorum.com/power-local-llm/flide-review',

@@ -5,6 +5,7 @@
 // No impressum or terms found: no HQ country. No founder badge.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -360,6 +361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Knovum Review: Cited Answers, and a Daily Analytics Ping',
       description: 'Knovum review: a free local-first workspace for notes, PDFs and recordings with cited answers. A daily usage ping is on until you switch it off.',
       url: 'https://www.promptquorum.com/power-local-llm/knovum-review',

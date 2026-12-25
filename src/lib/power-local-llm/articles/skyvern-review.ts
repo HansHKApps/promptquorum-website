@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -309,6 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Skyvern With Ollama Sends No Screenshots by Default',
       description: 'Skyvern is a browser agent with cloud and self-hosted versions. With Ollama, screenshot input is off by default. Setup, data flow and prices explained.',
       url: 'https://www.promptquorum.com/power-local-llm/skyvern-review',

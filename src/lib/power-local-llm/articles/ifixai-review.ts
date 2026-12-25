@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -316,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "iFixAi Review: By Default a Second Provider Is the Judge",
       "description": "iFixAi review: open-source auditing of AI agents from the command line. How the judge model works, what local testing covers and what telemetry sends.",
       "url": "https://www.promptquorum.com/power-local-llm/ifixai-review",

@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -293,6 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange Data Mining: Some Widgets Still Send Data Out',
       description: 'Orange Data Mining review: most analysis runs on your computer, but some embedding and text widgets still send data to a server. What to check first.',
       url: 'https://www.promptquorum.com/power-local-llm/orange-data-mining-review',
@@ -643,6 +645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange Data Mining: Einige Widgets senden noch Daten',
       description: 'Orange Data Mining im Test: Die meiste Analyse läuft auf Ihrem Rechner, doch einige Embedding- und Text-Widgets senden Daten an einen Server.',
       url: 'https://www.promptquorum.com/de/power-local-llm/orange-data-mining-review',
@@ -993,6 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange Data Mining : des widgets envoient des données',
       description: 'Avis Orange Data Mining : l’analyse tourne surtout chez vous, mais des widgets d’embedding et de texte envoient encore des données à un serveur.',
       url: 'https://www.promptquorum.com/fr/power-local-llm/orange-data-mining-review',
@@ -1343,6 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange Data Mining: algunos widgets envían datos',
       description: 'Reseña de Orange Data Mining: casi todo se ejecuta en tu propio equipo, pero algunos widgets de embeddings y texto aún envían datos a un servidor.',
       url: 'https://www.promptquorum.com/es/power-local-llm/orange-data-mining-review',
@@ -1693,6 +1698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange Data Mining: alguns widgets ainda enviam dados',
       description: 'Análise do Orange Data Mining: quase tudo roda no seu computador, mas alguns widgets de embeddings e texto ainda enviam dados a um servidor.',
       url: 'https://www.promptquorum.com/pt/power-local-llm/orange-data-mining-review',
@@ -2043,6 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange評価：一部ウィジェットは今もサーバーへ送信',
       description: 'Orange Data Miningレビュー：分析の大半は手元のPCで動きますが、一部の埋め込み・テキスト系ウィジェットは今もサーバーへデータを送ります。事前の確認点を解説。',
       url: 'https://www.promptquorum.com/ja/power-local-llm/orange-data-mining-review',
@@ -2393,6 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange评测：部分控件仍然会向服务器发送数据',
       description: 'Orange Data Mining 评测：大部分分析在本机完成，但部分嵌入和文本控件仍会把数据发送到服务器。加载敏感数据之前应检查哪些控件，以及 Windows 拦截问题。',
       url: 'https://www.promptquorum.com/zh/power-local-llm/orange-data-mining-review',
@@ -2743,6 +2751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange Data Mining: بعض العناصر ما تزال ترسل بياناتك',
       description: 'مراجعة Orange Data Mining: معظم التحليل على جهازك، لكن بعض عناصر التضمين والنص ما تزال ترسل البيانات إلى خادم. ما يجب فحصه أولًا.',
       url: 'https://www.promptquorum.com/ar/power-local-llm/orange-data-mining-review',
@@ -3093,6 +3102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orange 리뷰: 일부 위젯은 데이터를 보냅니다',
       description: 'Orange Data Mining 리뷰: 분석 대부분은 내 컴퓨터에서 실행되지만 일부 임베딩·텍스트 위젯은 여전히 서버로 데이터를 보냅니다. 확인할 점을 정리했습니다.',
       url: 'https://www.promptquorum.com/ko/power-local-llm/orange-data-mining-review',

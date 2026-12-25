@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -374,6 +375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Starcat Review: App Store or Direct Download? Check First',
       description: 'Starcat keeps separate libraries in its App Store and website builds, at different Pro prices. Its docs say the built-in local AI is free to use.',
       url: 'https://www.promptquorum.com/power-local-llm/starcat-review',

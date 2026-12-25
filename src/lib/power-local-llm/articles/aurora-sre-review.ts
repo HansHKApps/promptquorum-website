@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -285,6 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE: Homepage Setup Uses a Hosted Aurora Server',
       description: 'Aurora SRE review: you can self-host this incident agent with Ollama, but the homepage setup uses a hosted server and Docker runs lack sandbox pods.',
       url: 'https://www.promptquorum.com/power-local-llm/aurora-sre-review',
@@ -628,6 +630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE: Startseiten-Setup nutzt gehosteten Server',
       description: 'Aurora SRE im Test: Der Störungsagent lässt sich mit Ollama selbst hosten, doch das Startseiten-Setup nutzt einen Server und Docker keine Sandbox-Pods.',
       url: 'https://www.promptquorum.com/de/power-local-llm/aurora-sre-review',
@@ -971,6 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE : l’installation rapide passe par un serveur',
       description: 'Avis Aurora SRE : auto-hébergeable avec Ollama, mais l’installation de la page d’accueil passe par un serveur et Docker Compose n’a pas de pods isolés.',
       url: 'https://www.promptquorum.com/fr/power-local-llm/aurora-sre-review',
@@ -1314,6 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE: la instalación rápida usa un servidor ajeno',
       description: 'Reseña de Aurora SRE: se autoaloja con Ollama, pero la instalación de la portada usa un servidor alojado y Docker Compose no usa pods aislados.',
       url: 'https://www.promptquorum.com/es/power-local-llm/aurora-sre-review',
@@ -1657,6 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE: a instalação rápida usa um servidor externo',
       description: 'Análise do Aurora SRE: dá para auto-hospedar com Ollama, mas a instalação da página inicial usa um servidor e o Docker Compose não tem pods isolados.',
       url: 'https://www.promptquorum.com/pt/power-local-llm/aurora-sre-review',
@@ -2000,6 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE：簡易導入はホスト型サーバーを使う',
       description: 'Aurora SREレビュー：Ollamaと組み合わせて自己ホストできますが、トップページの導入手順はホスト型サーバーを使い、Docker構成には隔離用のPodがありません。',
       url: 'https://www.promptquorum.com/ja/power-local-llm/aurora-sre-review',
@@ -2343,6 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE评测：首页安装方式连接托管服务器',
       description: 'Aurora SRE 评测：可配合 Ollama 自行部署，但首页的快速安装会连接托管服务器，Docker Compose 部署中代理命令没有独立沙箱。本文说明两种路径的差别。',
       url: 'https://www.promptquorum.com/zh/power-local-llm/aurora-sre-review',
@@ -2686,6 +2694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE: التثبيت السريع يتصل بخادم خارجي مستضاف',
       description: 'مراجعة Aurora SRE: يمكن استضافته ذاتيًا مع Ollama، لكن تثبيت الصفحة الرئيسية يستخدم خادمًا مستضافًا، وDocker Compose بلا حاويات عزل منفصلة.',
       url: 'https://www.promptquorum.com/ar/power-local-llm/aurora-sre-review',
@@ -3029,6 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Aurora SRE: 빠른 설치는 호스팅 서버를 씁니다',
       description: 'Aurora SRE 리뷰: Ollama와 함께 자체 호스팅할 수 있지만 홈페이지의 설치 방식은 호스팅 서버를 쓰고 Docker 구성에는 격리용 Pod가 없습니다.',
       url: 'https://www.promptquorum.com/ko/power-local-llm/aurora-sre-review',

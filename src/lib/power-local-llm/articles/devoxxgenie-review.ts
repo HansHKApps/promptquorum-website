@@ -2,6 +2,7 @@
 // No hands-on testing by PromptQuorum.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -303,6 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'DevoxxGenie: Its CLI Runners Skip Permission Prompts',
       description: 'DevoxxGenie adds local AI to IntelliJ through Ollama or LM Studio. Its CLI runner presets skip permission prompts: what to check before use.',
       url: 'https://www.promptquorum.com/power-local-llm/devoxxgenie-review',

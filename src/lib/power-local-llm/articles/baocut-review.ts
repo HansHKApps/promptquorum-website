@@ -4,6 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -296,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "BaoCut Review: Its Agent Features Need Your Own Agent",
       description: "BaoCut review: agent-driven video editor with local speech models. Agent features need Claude Code, Codex CLI or another engine that you sign in to.",
       url: "https://www.promptquorum.com/power-local-llm/baocut-review",

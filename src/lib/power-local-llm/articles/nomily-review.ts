@@ -3,6 +3,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -315,6 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Nomily Review: Free at Work Only for Up to 10 People',
       description: 'Nomily review: no subscription, but companies with more than 10 users need a paid licence. Also on-device transcription, provider costs and store gaps.',
       url: 'https://www.promptquorum.com/power-local-llm/nomily-review',

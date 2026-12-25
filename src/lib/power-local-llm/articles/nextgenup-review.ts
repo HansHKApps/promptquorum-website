@@ -4,6 +4,7 @@
 // github.com/riponcm/nextgenUp (README, release v1.3.0, nextgenup-server.spec, app.py, ai_engine.py). No founder badge.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -358,12 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": {
-        "@type": "Person",
-        "name": "Hans Kuepper",
-        "url": "https://www.promptquorum.com/author/hans-kuepper",
-        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
-      },
+      "author": authorRef(),
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",

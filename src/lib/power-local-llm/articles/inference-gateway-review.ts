@@ -8,6 +8,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -373,6 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Inference Gateway Review: Check the Login Settings First',
       description: 'Inference Gateway: its configuration shows login off by default and a container that listens on all addresses. What to set before adding keys.',
       url: 'https://www.promptquorum.com/power-local-llm/inference-gateway-review',

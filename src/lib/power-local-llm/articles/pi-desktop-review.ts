@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -326,6 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'PI-Desktop Review: Plugins Are Not Fully Sandboxed',
       description: 'PI-Desktop runs AI agents with local or cloud models, but its plugins run with your user rights. Downloads, data flow, signing and limits explained.',
       url: 'https://www.promptquorum.com/power-local-llm/pi-desktop-review',

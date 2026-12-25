@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -318,6 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Browser MCP: Its Docs Say Agents Can Overwrite Files',
       description: 'Browser MCP lets AI apps drive your signed-in Chrome. Its docs say agents can overwrite any file you can write. What to check before you install it.',
       url: 'https://www.promptquorum.com/power-local-llm/browser-mcp-review',

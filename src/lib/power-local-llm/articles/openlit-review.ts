@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   "en": {
@@ -282,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "OpenLIT: Every Self-Host Starts With a Default Login",
       "description": "OpenLIT review: Apache 2.0 tracing and evals for AI agents. A new install has a published default login and anonymous usage telemetry switched on.",
       "url": "https://www.promptquorum.com/power-local-llm/openlit-review",

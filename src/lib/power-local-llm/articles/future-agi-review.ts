@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   "en": {
@@ -285,7 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Future AGI: Self-Host Sends Admin Emails by Default",
       "description": "Future AGI review: an Apache 2.0 platform for tracing and testing AI agents. Telemetry is on by default, and some self-hosted features need a paid key.",
       "url": "https://www.promptquorum.com/power-local-llm/future-agi-review",

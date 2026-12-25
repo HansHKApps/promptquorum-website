@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -164,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {"@context": "https://schema.org", "@type": "TechArticle", "headline": "Genkit With Ollama: What to Check Before You Build", "description": "Genkit can use local Ollama models. Its CLI and Developer UI send usage analytics to Google after a first-run notice; see how to opt out before building.", "url": "https://www.promptquorum.com/power-local-llm/genkit-review", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "publisher": {"@type": "Organization", "name": "PromptQuorum", "url": "https://www.promptquorum.com"}, "educationalLevel": "Intermediate", "proficiencyLevel": "Intermediate", "about": [{"@type": "Thing", "name": "Genkit"}, {"@type": "Thing", "name": "AI application framework"}, {"@type": "Thing", "name": "Ollama"}, {"@type": "Thing", "name": "Google"}], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.promptquorum.com/power-local-llm/genkit-review"}},
+    schema: {"@context": "https://schema.org", "@type": "TechArticle","author":authorRef(), "headline": "Genkit With Ollama: What to Check Before You Build", "description": "Genkit can use local Ollama models. Its CLI and Developer UI send usage analytics to Google after a first-run notice; see how to opt out before building.", "url": "https://www.promptquorum.com/power-local-llm/genkit-review", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "publisher": {"@type": "Organization", "name": "PromptQuorum", "url": "https://www.promptquorum.com"}, "educationalLevel": "Intermediate", "proficiencyLevel": "Intermediate", "about": [{"@type": "Thing", "name": "Genkit"}, {"@type": "Thing", "name": "AI application framework"}, {"@type": "Thing", "name": "Ollama"}, {"@type": "Thing", "name": "Google"}], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.promptquorum.com/power-local-llm/genkit-review"}},
     breadcrumbSchema: {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.promptquorum.com"}, {"@type": "ListItem", "position": 2, "name": "Power Local LLM", "item": "https://www.promptquorum.com/power-local-llm"}, {"@type": "ListItem", "position": 3, "name": "Genkit Review", "item": "https://www.promptquorum.com/power-local-llm/genkit-review"}]},
   },
   de: {

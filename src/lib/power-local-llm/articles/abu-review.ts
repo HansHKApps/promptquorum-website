@@ -3,6 +3,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -316,6 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Abu Review: No OS Sandbox for Commands on Windows',
       description: 'Abu review: on Windows, shell commands have no OS-enforced sandbox. Also what the free desktop agent does, its permission modes and model options.',
       url: 'https://www.promptquorum.com/power-local-llm/abu-review',

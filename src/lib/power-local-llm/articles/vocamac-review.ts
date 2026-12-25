@@ -4,6 +4,7 @@
 // (README, LICENSE, release v1.4.0 of 2026-12-24, issue #464 as a user report). Free software, no prices. No founder badge. HQ not stated.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -321,6 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'VocaMac Saves Audio Before Transcribing: Check First',
       description: 'VocaMac review: free on-device dictation for Apple Silicon Macs. History is on by default and audio is saved before transcription. Check this first.',
       url: 'https://www.promptquorum.com/power-local-llm/vocamac-review',

@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -292,6 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'marimo Review: Full AI Access Runs Code Without Review',
       description: 'marimo review: the reactive Python notebook can use Ollama or LM Studio, but its Full access AI mode runs code without review. Setup and limits.',
       url: 'https://www.promptquorum.com/power-local-llm/marimo-review',
@@ -641,6 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'marimo-Test: KI-Vollzugriff führt Code ungeprüft aus',
       description: 'marimo-Test: Das reaktive Python-Notebook nutzt Ollama oder LM Studio, doch der KI-Vollzugriff führt Code ohne Prüfung aus. Einrichtung und Grenzen.',
       url: 'https://www.promptquorum.com/de/power-local-llm/marimo-review',
@@ -990,6 +993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Avis marimo : l’accès total de l’IA exécute du code',
       description: 'Avis marimo : ce notebook Python réactif utilise Ollama ou LM Studio, mais le mode IA « Full access » exécute du code sans relecture. Limites.',
       url: 'https://www.promptquorum.com/fr/power-local-llm/marimo-review',
@@ -1339,6 +1343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Reseña de marimo: la IA total ejecuta código sin revisión',
       description: 'Reseña de marimo: el cuaderno reactivo de Python usa Ollama o LM Studio, pero el modo de IA «Full access» ejecuta código sin revisión. Límites.',
       url: 'https://www.promptquorum.com/es/power-local-llm/marimo-review',
@@ -1688,6 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Análise do marimo: acesso total da IA executa código',
       description: 'Análise do marimo: o notebook Python reativo usa Ollama ou LM Studio, mas o modo de IA "Full access" executa código sem revisão. Veja os limites.',
       url: 'https://www.promptquorum.com/pt/power-local-llm/marimo-review',
@@ -2037,6 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'marimo評価：AIのフル権限は確認なしで実行',
       description: 'marimoレビュー：OllamaやLM Studioを使えるリアクティブなPythonノートブック。ただしAIの「Full access」は確認なしでコードを実行します。設定と注意点を解説。',
       url: 'https://www.promptquorum.com/ja/power-local-llm/marimo-review',
@@ -2386,6 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'marimo评测：AI完全访问模式可不经审核直接执行代码',
       description: 'marimo 评测：这款响应式 Python 笔记本可连接 Ollama 或 LM Studio，但 AI 的“Full access”模式会不经审核直接运行代码。介绍本地模型设置、信任风险、开发公司与隐私政策来源。',
       url: 'https://www.promptquorum.com/zh/power-local-llm/marimo-review',
@@ -2735,6 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'مراجعة marimo: الوصول الكامل للذكاء ينفّذ الشيفرة',
       description: 'مراجعة marimo: دفتر Python يعمل مع Ollama أو LM Studio، لكن وضع Full access ينفّذ الشيفرة دون مراجعة. الإعداد والحدود وسياسة الخصوصية.',
       url: 'https://www.promptquorum.com/ar/power-local-llm/marimo-review',
@@ -3084,6 +3093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'marimo 리뷰: AI 전체 권한은 확인 없이 실행',
       description: 'marimo 리뷰: Ollama와 LM Studio를 쓸 수 있는 반응형 Python 노트북이지만 AI의 Full access 모드는 확인 없이 코드를 실행합니다. 설정과 한계를 정리했습니다.',
       url: 'https://www.promptquorum.com/ko/power-local-llm/marimo-review',

@@ -4,6 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -313,6 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'MiBee NVR: AI Detection Pauses When the Tab Is Hidden',
       description: 'MiBee NVR records IP cameras without a cloud. Its built-in object detection runs in your browser and pauses in a background tab. Check this before setup.',
       url: 'https://www.promptquorum.com/power-local-llm/mibee-nvr-review',

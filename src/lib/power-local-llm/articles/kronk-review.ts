@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -200,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "Kronk: No Token Needed on Its API Until You Set One",
       description: "Kronk is a Go SDK and model server for local AI. Authorization is off by default, so anyone who can reach the port can run and manage the server.",
       url: "https://www.promptquorum.com/power-local-llm/kronk-review",

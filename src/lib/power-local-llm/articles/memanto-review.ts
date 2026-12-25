@@ -3,6 +3,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -272,6 +273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Memanto Review: Its Free Local Backend Limits Business Use',
       description: 'Memanto is open source, but the local backend it runs on is licensed for single-node, non-commercial use only. Modes, requirements and limits.',
       url: 'https://www.promptquorum.com/power-local-llm/memanto-review',

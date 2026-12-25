@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -308,6 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'PDFMathTranslate-next Review: Default Is Not Local',
       description: 'PDFMathTranslate-next keeps PDF layout, but the free default sends text to an online proxy. How to switch to Ollama and what to check before you install.',
       url: 'https://www.promptquorum.com/power-local-llm/pdfmathtranslate-next-review',

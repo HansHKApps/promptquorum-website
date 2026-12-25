@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -305,6 +306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'My Virtual Office Review: The Free Demo Stops at 3 Agents',
       description: 'My Virtual Office shows AI agents as office workers. The free demo allows 3 agents; without a passcode, anyone who reaches its port can use it.',
       url: 'https://www.promptquorum.com/power-local-llm/my-virtual-office-review',

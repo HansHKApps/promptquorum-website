@@ -8,6 +8,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -393,6 +394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'CVAT Review: No Built-In SAM 2 in the Free Edition',
       description: 'CVAT\'s free self-hosted edition has no built-in SAM 2 or SAM 3 auto-labeling, per its README. Also: the quick start\'s default branch pulls dev images.',
       url: 'https://www.promptquorum.com/power-local-llm/cvat-review',

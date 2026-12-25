@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -359,6 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Dreamshift: Its Agents Run Without Permission Prompts',
       description: 'Dreamshift review: a free MIT-licensed app that runs background AI agents on your own computer or server. Engines including local models, install paths and the permission mode its docs describe.',
       url: 'https://www.promptquorum.com/power-local-llm/dreamshift-review',

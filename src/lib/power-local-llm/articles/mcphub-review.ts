@@ -2,6 +2,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -294,6 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'MCPHub Smart Routing Needs Postgres and Embeddings',
       description: 'MCPHub runs your MCP servers behind one address, but Smart Routing needs PostgreSQL and an embedding service. Local options, security and rivals.',
       url: 'https://www.promptquorum.com/power-local-llm/mcphub-review',

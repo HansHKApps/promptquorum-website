@@ -4,6 +4,7 @@
 // github.com/sdatkinson/NeuralAmpModelerPlugin (README, release v0.8.2), github.com/sdatkinson/neural-amp-modeler. No founder badge.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -353,12 +354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": {
-        "@type": "Person",
-        "name": "Hans Kuepper",
-        "url": "https://www.promptquorum.com/author/hans-kuepper",
-        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
-      },
+      "author": authorRef(),
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",

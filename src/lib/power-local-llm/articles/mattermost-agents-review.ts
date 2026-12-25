@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -392,6 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Mattermost Agents: What Works Without a Paid License',
       description: 'Without a paid Mattermost license, the Agents plugin allows one agent and no channel mentions or thread summaries. Check the table before rollout.',
       url: 'https://www.promptquorum.com/power-local-llm/mattermost-agents-review',

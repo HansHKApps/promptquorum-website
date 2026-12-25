@@ -7,6 +7,7 @@
 // The app is free and no prices are listed, so non-EN blocks carry no currency figures.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -285,7 +286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "AstrBot Review: Usage Metrics Are On by Default",
       "description": "AstrBot's code sends usage metrics with your computer's host name by default. How to turn that off, what local models need and which bot fits instead.",
       "url": "https://www.promptquorum.com/power-local-llm/astrbot-review",

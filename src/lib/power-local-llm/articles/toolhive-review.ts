@@ -2,6 +2,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -292,6 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'ToolHive Needs Docker or Podman: Check Before Install',
       description: 'ToolHive runs each MCP server in its own container, so you need Docker or Podman first. Setup, telemetry to switch off, security notes and rivals.',
       url: 'https://www.promptquorum.com/power-local-llm/toolhive-review',

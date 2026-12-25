@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -341,6 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Orbi: Its Docs Say Agent Runs Have No Network Sandbox',
       description: 'Orbi\'s trust page says agent sessions have full network access and no command whitelist. It merges pull requests on its own, so check your CI first.',
       url: 'https://www.promptquorum.com/power-local-llm/orbi-review',

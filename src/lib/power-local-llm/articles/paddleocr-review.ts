@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -309,6 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'PaddleOCR.com Opens a Baidu Cloud: How to Run It Locally',
       description: 'PaddleOCR reads images and PDFs into Markdown or JSON. Its website leads to an online service; local use needs Python, an engine and model downloads.',
       url: 'https://www.promptquorum.com/power-local-llm/paddleocr-review',

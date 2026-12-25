@@ -2,6 +2,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -292,6 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Agentgateway Review: No Intel Mac Binary in 1.8.1',
       description: 'Agentgateway puts one API in front of Ollama and MCP tools, but release 1.8.1 has no Intel Mac binary. Setup, open ports, limits and alternatives.',
       url: 'https://www.promptquorum.com/power-local-llm/agentgateway-review',

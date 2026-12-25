@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   "en": {
@@ -282,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "LangWatch: Free Self-Host Deletes Traces After 49 Days",
       "description": "LangWatch review: Apache 2.0 tracing and testing for AI agents. Without a license the 49-day retention is fixed, and a daily usage report is on by default.",
       "url": "https://www.promptquorum.com/power-local-llm/langwatch-review",

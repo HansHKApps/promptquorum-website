@@ -6,6 +6,7 @@
 // the darktable-5.8.x RELEASE_NOTES.md and GitHub issue 23433. Free software: no prices to localise.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -340,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "darktable Review: Read This Before Connecting an AI Agent",
       "description": "darktable 5.8.0: free RAW editor with opt-in local AI and a new MCP server for agents. Read about an open file-overwrite report before you connect one.",
       "url": "https://www.promptquorum.com/power-local-llm/darktable-review",

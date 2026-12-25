@@ -6,6 +6,7 @@
 // notes and asset list, and GitHub issue 521. The only price is the vendor-billed RapidRAW Cloud plan in US dollars.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -349,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "RapidRAW 1.7.4 Is Unsigned on Windows: Check First",
       "description": "RapidRAW 1.7.4: free RAW editor with AI masks and denoise on your computer. Unsigned builds, model downloads and what the paid Cloud option sends.",
       "url": "https://www.promptquorum.com/power-local-llm/rapidraw-review",

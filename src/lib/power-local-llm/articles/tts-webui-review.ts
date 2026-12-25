@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -324,6 +325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'TTS WebUI: MIT Code, but Some Models Are Non-Commercial',
       description: 'TTS WebUI runs many speech and music models locally. The code is MIT, but MusicGen and AudioGen weights are non-commercial. Install limits inside.',
       url: 'https://www.promptquorum.com/power-local-llm/tts-webui-review',
