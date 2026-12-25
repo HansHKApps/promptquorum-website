@@ -1241,6 +1241,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'opencodereview-review',
   'oh-my-pi-review',
   'aionui-review',
+  'prefy-review',
   'tradingagents-review',
   'headroom-review',
   'graphify-review',
