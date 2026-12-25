@@ -1292,6 +1292,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'bionic-gpt-review': 'bionic-gpt-review',
   'ltx-desktop-review': 'ltx-desktop-review',
   'mike-review': 'mike-review',
+  'rikai-translate-review': 'rikai-translate-review',
   'lichtfeld-studio-review': 'lichtfeld-studio-review',
   'clearcam-review': 'clearcam-review',
   'manga-image-translator-review': 'manga-image-translator-review',

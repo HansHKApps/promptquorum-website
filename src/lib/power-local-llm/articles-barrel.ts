@@ -1127,6 +1127,7 @@ import { article as a_vexa_review } from './articles/vexa-review'
 import { article as a_bionic_gpt_review } from './articles/bionic-gpt-review'
 import { article as a_ltx_desktop_review } from './articles/ltx-desktop-review'
 import { article as a_mike_review } from './articles/mike-review'
+import { article as a_rikai_translate_review } from './articles/rikai-translate-review'
 import { article as a_lichtfeld_studio_review } from './articles/lichtfeld-studio-review'
 import { article as a_clearcam_review } from './articles/clearcam-review'
 import { article as a_manga_image_translator_review } from './articles/manga-image-translator-review'
@@ -2365,6 +2366,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'bionic-gpt-review': a_bionic_gpt_review,
   'ltx-desktop-review': a_ltx_desktop_review,
   'mike-review': a_mike_review,
+  'rikai-translate-review': a_rikai_translate_review,
   'lichtfeld-studio-review': a_lichtfeld_studio_review,
   'clearcam-review': a_clearcam_review,
   'manga-image-translator-review': a_manga_image_translator_review,
