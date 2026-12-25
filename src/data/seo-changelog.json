@@ -141698,5 +141698,35 @@
       "t14": "2027-01-08",
       "t28": "2027-01-22"
     }
+  },
+  {
+    "id": "450a19f7-1f8e-4cfe-bf97-203dd52f6dad",
+    "slug": "/local-llms/local-llm-model-updates-2026",
+    "date": "2026-12-25T06:48:10.630Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Local LLM model updates 2026: every major open-weight release tracked, including Qwen3.8-27B (Aug 2026), with specs, benchmarks, and Ollama availability.",
+        "new": "Local LLM model updates 2026: major open-weight releases, including Qwen4-35B-A3B and Nemotron 3.5 Lightning, with specs, benchmarks and Ollama status."
+      },
+      {
+        "field": "content",
+        "old": "unverifiable GLM-5.2 ranking, wrong GPT-5.5 tie, wrong EU AI Act and China statements",
+        "new": "developer-reported figures with sources, pick wording, corrected legal statements"
+      }
+    ],
+    "reason": "Meta description now names newer releases; risky claims corrected in all 9 locales",
+    "queries": [
+      "local llm model updates",
+      "local llm 2026"
+    ],
+    "baseline": {
+      "position": 7.41,
+      "impressions": 21449,
+      "clicks": 29,
+      "ctr": 0.001352044384353583,
+      "period": "28d 2026-11-27..2026-12-24 (last days provisional)"
+    },
+    "deployedAt": null
   }
 ]
