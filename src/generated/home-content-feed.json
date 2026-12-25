@@ -7375,7 +7375,7 @@
     "title": "Best Beginner Local LLMs 2026: 4GB & 8GB RAM Models (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 beginner local LLMs ranked: Llama 3.2 3B (2.5 GB), Phi-4 Mini (strong reasoning), Gemma 4 E2B (~5 GB, among the faster options), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, one Ollama command.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7384,7 +7384,7 @@
     "title": "Beste Einsteiger-LLMs 2026: 4GB & 8GB RAM Modelle (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 Einsteiger-LLMs: Llama 3.2 3B (2,5 GB), Phi-4 Mini (starke Logik), Gemma 4 E2B (~5 GB, unter den schnelleren Optionen), Llama 3.1 8B, Qwen3 8B. Alle mit 4–8 GB RAM, ein Ollama-Befehl.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7393,7 +7393,7 @@
     "title": "Meilleurs LLMs débutants 2026 : Modèles 4GB & 8GB RAM classés (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 LLMs locaux pour débutants : Llama 3.2 3B (2,5 Go), Phi-4 Mini (bon raisonnement), Gemma 4 E2B (~5 Go, parmi les options les plus rapides), Llama 3.1 8B, Qwen3 8B. 4–8 Go RAM via Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7402,7 +7402,7 @@
     "title": "2026年初心者向けローカルLLM：4GB & 8GB RAM完全比較ガイド（Llama、Phi、Gemma、Qwen）",
     "excerpt": "初心者向けローカルLLM5選：Llama 3.2 3B（2.5GB）、Phi-4 Mini（2.5GB、推論力に優れる）、Gemma 4 E2B（~5GB、比較的高速な選択肢）、Llama 3.1 8B、Qwen3 8B。すべて4–8GB RAMとOllamaコマンド1つで動作。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7411,7 +7411,7 @@
     "title": "2026年初学者最佳本地LLM：4GB & 8GB内存模型完整评测（Llama、Phi、Gemma、Qwen）",
     "excerpt": "5款入门本地LLM评测：Llama 3.2 3B（2.5GB）、Phi-4 Mini（推理能力较强）、Gemma 4 E2B（~5GB，速度较快的选择之一）、Llama 3.1 8B、Qwen3 8B。4–8GB内存，一条Ollama命令即可运行。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7420,7 +7420,7 @@
     "title": "Mejores LLMs locales para principiantes 2026: Modelos de 4 GB y 8 GB de RAM (Llama, Phi, Gemma, Qwen)",
     "excerpt": "5 LLMs locales para principiantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (buen razonamiento), Gemma 4 E2B (~5 GB, entre las opciones más rápidas), Llama 3.1 8B, Qwen3 8B. 4–8 GB RAM, un comando Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7429,7 +7429,7 @@
     "title": "Melhores LLMs locais para iniciantes 2026: modelos de 4 GB e 8 GB de RAM",
     "excerpt": "5 LLMs locais para iniciantes: Llama 3.2 3B (2,5 GB), Phi-4 Mini (bom raciocínio), Gemma 4 E2B (entre as opções mais rápidas). Todos com 4–8 GB RAM via Ollama.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7438,7 +7438,7 @@
     "title": "أفضل نماذج ⁨LLM⁩ المحلية للمبتدئين ⁨2026⁩: نماذج بذاكرة ⁨4 GB⁩ و⁨8 GB⁩ (⁨Llama⁩ وPhi وGemma وQwen)",
     "excerpt": "⁨5⁩ نماذج ⁨LLM⁩ للمبتدئين: ⁨Llama 3.2 3B⁩ (⁨2.5GB⁩)، ⁨Phi-4 Mini⁩ استدلال قوي، ⁨Gemma 4 E2B⁩ من الخيارات الأسرع. كلها بـ ⁨4⁩–⁨8GB RAM⁩ وأمر ⁨Ollama⁩ واحد.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7447,7 +7447,7 @@
     "title": "2026년 초보자 입문 로컬 LLM: 4GB & 8GB RAM 모델 완전 비교 (Llama, Phi, Gemma, Qwen)",
     "excerpt": "로컬 AI·로컬 LLM 추천 순위: Llama 3.2 3B(2.5GB), Phi-4 Mini(2.5GB), Gemma 4 E2B(~5GB), Qwen3 8B. 모델 종류별 RAM 사양과 성능 비교, Ollama 명령어까지.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/best-beginner-local-llm-models",
     "cluster": "local-llms"
   },
@@ -7697,81 +7697,81 @@
   {
     "lang": "en",
     "title": "Local LLM Security and Privacy Checklist: 12 Steps to a Safe Setup",
-    "excerpt": "Is LM Studio safe? What LM Studio, Ollama, Jan and GPT4All send, the llama.cpp CVE-2026-43632 flaw, the Ollama CVE-2026-7482 fix and a 12-step checklist.",
+    "excerpt": "LM Studio is safe for prompt privacy: per its policy, chats stay on your device. Limits: untrusted models, open API ports. 12-step checklist and CVE fixes.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Checkliste für Sicherheit und Datenschutz bei lokalen LLMs: 12 Schritte zu einem sicheren Setup",
-    "excerpt": "Ist LM Studio sicher? LLM lokal absichern: Was Tools senden, llama.cpp-Lücke CVE-2026-43632, Ollama-Fix CVE-2026-7482, Checkliste mit 12 Schritten.",
+    "excerpt": "LM Studio ist für Prompts sicher: laut Datenschutzerklärung bleiben Chats auf dem Gerät. Grenzen: unsichere Modelle, offene API. 12-Schritte-Checkliste.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Liste de Contrôle Sécurité et Confidentialité des LLM Locaux : 12 Étapes pour une Configuration Sûre",
-    "excerpt": "LM Studio est-il sûr ? Et Ollama ? Checklist en 12 étapes : ce que chaque outil envoie, correctif Ollama CVE-2026-7482, télémétrie et port 11434.",
+    "excerpt": "LM Studio est sûr pour vos prompts : selon sa politique, les chats restent sur l'appareil. Limites : modèles douteux, API exposée. Checklist en 12 étapes.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルLLMセキュリティ&プライバシーチェックリスト：12ステップで安全なセットアップを実現",
-    "excerpt": "LM Studioは安全？ローカルLLMのセキュリティ対策と危険性を12項目で解説。各ツールの通信内容、llama.cppとOllamaの脆弱性、ポート11434の保護を確認できます。",
+    "excerpt": "LM Studioはプロンプトのプライバシー面では安全です。ポリシー上、チャットは端末内に留まります。残るリスクは信頼できないモデル、公開API、古い版。12項目の対策を解説。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "本地LLM安全与隐私检查清单：12个步骤实现安全设置",
-    "excerpt": "LM Studio和Ollama安全吗？本地LLM安全12步检查清单：各工具发送哪些数据、Ollama CVE-2026-7482修复、遥测设置与端口11434隔离。",
+    "excerpt": "就提示隐私而言，LM Studio是安全的：据其隐私政策，聊天留在本机。局限：不可信的模型文件、暴露的API、过时的应用版本。附12步安全检查清单。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Lista de Verificación de Seguridad y Privacidad para LLMs Locales: 12 Pasos para una Configuración Segura",
-    "excerpt": "¿Es seguro LM Studio? LLM privado y seguro: qué envía cada herramienta, fallo de llama.cpp CVE-2026-43632, parche CVE-2026-7482 y checklist de 12 pasos.",
+    "excerpt": "LM Studio es seguro para tus prompts: según su política, los chats siguen en tu equipo. Límites: modelos dudosos, API expuesta. Checklist de 12 pasos.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Lista de Verificação de Segurança e Privacidade para LLMs Locais: 12 Passos para uma Configuração Segura",
-    "excerpt": "O LM Studio é seguro? E o Ollama? Checklist de 12 passos: o que cada ferramenta envia, a correção do CVE-2026-7482 do Ollama, telemetria e porta 11434.",
+    "excerpt": "O LM Studio é seguro para seus prompts: segundo a política, chats ficam no aparelho. Limites: modelos duvidosos, API exposta. Checklist de 12 passos.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "قائمة التحقق من الأمان والخصوصية لنماذج ⁨LLM⁩ المحلية: ⁨12⁩ خطوة لإعداد آمن",
-    "excerpt": "هل ⁨LM Studio⁩ آمن؟ وهل ⁨Ollama⁩ آمن؟ قائمة من ⁨12⁩ خطوة: ما ترسله كل أداة، إصلاح ⁨CVE-2026-7482⁩، القياس عن بُعد والمنفذ ⁨11434⁩.",
+    "excerpt": "LM Studio آمن لخصوصية المطالبات: وفق سياسته، تبقى المحادثات على جهازك. الحدود: نماذج غير موثوقة ومنافذ API مفتوحة. قائمة من 12 خطوة.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 LLM 보안 및 개인정보 체크리스트: 안전한 설정을 위한 12단계",
-    "excerpt": "LM Studio는 안전한가? 로컬 LLM 보안 체크리스트 12단계: 도구별 전송 데이터, llama.cpp·Ollama 취약점, 노출된 API, 텔레메트리, 거버넌스 문서화.",
+    "excerpt": "LM Studio는 프롬프트 개인정보 보호 측면에서 안전합니다. 방침상 채팅은 기기에 남습니다. 위험: 비신뢰 모델, 노출된 API. 12단계 체크리스트.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/local-llm-security-privacy-checklist",
     "cluster": "local-llms"
   },
@@ -8104,7 +8104,7 @@
     "title": "Best Local LLMs for Coding 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Qwen3.8 27B is the best local coding LLM for a 24 GB GPU (18 GB, 61.7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 and Qwen3 8B by VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8113,7 +8113,7 @@
     "title": "Beste lokale LLMs für Programmierung 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Welches lokale LLM für Coding? Qwen3.8 27B für 24-GB-GPUs (18 GB, 61,7 SWE-bench Pro). Lokale KI-Modelle zum Programmieren nach VRAM im Vergleich.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8122,7 +8122,7 @@
     "title": "Meilleurs LLM locaux pour coder en 2026 : Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Qwen3.8 27B est le meilleur LLM local pour coder sur un GPU de 24 Go (18 Go, 61,7 SWE-bench Pro). Comparez Devstral Small 2, Laguna XS 2.1 et Qwen3 8B par VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8131,7 +8131,7 @@
     "title": "2026年コーディング向け最高のローカルLLM：Qwen3.8 27B・Devstral・Laguna",
     "excerpt": "Qwen3.8 27Bは24GB GPU向けの最高のローカルコーディングLLM（18GB、SWE-bench Pro 61.7）。Devstral Small 2、Laguna XS 2.1、Qwen3 8BをVRAM別に比較。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8140,7 +8140,7 @@
     "title": "2026年最佳本地编程LLM：Qwen3.8 27B、Devstral、Laguna",
     "excerpt": "Qwen3.8 27B是24GB显卡上最佳的本地编程LLM（18GB，SWE-bench Pro 61.7）。按显存对比Devstral Small 2、Laguna XS 2.1与Qwen3 8B。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8149,7 +8149,7 @@
     "title": "Mejores LLMs locales para programar 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "¿Qué IA local usar para programar? Qwen3.8 27B en una GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compara Devstral Small 2, Laguna XS 2.1 y Qwen3 8B.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8158,7 +8158,7 @@
     "title": "Melhores LLMs locais para programar em 2026: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "O Qwen3.8 27B é o melhor LLM local para programar em uma GPU de 24 GB (18 GB, 61,7 SWE-bench Pro). Compare Devstral Small 2, Laguna XS 2.1 e Qwen3 8B por VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8167,7 +8167,7 @@
     "title": "أفضل نماذج LLM المحلية للبرمجة 2026: Qwen3.8 27B وDevstral وLaguna",
     "excerpt": "Qwen3.8 27B هو أفضل LLM محلي للبرمجة على GPU بسعة 24 GB (18 GB، و61.7 في SWE-bench Pro). قارن Devstral Small 2 وLaguna XS 2.1 وQwen3 8B حسب VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8176,7 +8176,7 @@
     "title": "2026 코딩용 최고의 로컬 LLM: Qwen3.8 27B, Devstral, Laguna",
     "excerpt": "Qwen3.8 27B는 24GB GPU용 최고의 로컬 코딩 LLM입니다(18GB, SWE-bench Pro 61.7). Devstral Small 2, Laguna XS 2.1, Qwen3 8B를 VRAM별로 비교하세요.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/best-local-llms-for-coding",
     "cluster": "local-llms"
   },
@@ -8426,81 +8426,81 @@
   {
     "lang": "en",
     "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_0, Q5_K_M and Q8_0 compare by VRAM needs.",
+    "excerpt": "Q4_K_M means 4-bit K-quant, Medium: ~4.5 GB per 7B model. See the quality trade-off and how Q4_K_S, Q4_K_XL, Q4_0, Q5_K_M and Q8_0 compare by VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "LLM-Quantisierung erklärt: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "LLM-Quantisierung einfach erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell. Der Qualitäts-Kompromiss und der Vergleich mit Q4_K_S, Q5_K_M und Q8_0 nach VRAM.",
+    "excerpt": "LLM-Quantisierung erklärt: Q4_K_M braucht ~4,5 GB pro 7B-Modell. Qualitäts-Kompromiss und Vergleich von Q4_K_S, Q4_K_XL, Q5_K_M und Q8_0 nach VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Quantification LLM expliquée : Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B. Compromis de qualité et comparatif avec Q4_K_S, Q5_K_M et Q8_0 selon la VRAM.",
+    "excerpt": "Q4_K_M est une quantification GGUF 4 bits : environ 4,5 Go par modèle 7B. Compromis de qualité et comparatif Q4_K_S, Q4_K_XL, Q5_K_M et Q8_0 selon la VRAM.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "LLM量子化を解説：Q4_K_M vs Q4_0 vs Q8_0（2026）",
-    "excerpt": "LLMの量子化とは何かを解説。Q4_K_M、Q5_K_M、Q8_0などの種類を7BモデルのVRAM使用量と品質低下で比較し、量子化レベルの選び方を紹介します。",
+    "excerpt": "LLMの量子化とは何かを解説。Q4_K_M、Q4_K_S、Q4_K_XL、Q5_K_M、Q8_0などを7BモデルのVRAM使用量と品質低下で比較し、選び方を紹介します。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "LLM量化详解：Q4_K_M vs Q4_0 vs Q8_0（2026）",
-    "excerpt": "Q4_K_M vs Q4_0、Q4_K_M vs Q4_K_S、Q8_0 vs Q4_K_M 以及 Q8_0 vs Q8_K_XL 全面对比。位数、每7B的VRAM、质量损失，以及2026年应为您的VRAM选择哪种GGUF量化。",
+    "excerpt": "Q4_K_M、Q4_K_S、Q4_K_XL、Q8_0 与 Q8_K_XL 对比：位数、每7B的VRAM、质量损失，以及2026年应按VRAM选择哪种GGUF量化。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Cuantización de LLM explicada: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M vs Q4_0, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M y Q8_0 vs Q8_K_XL comparados. Bits, VRAM por 7B, pérdida de calidad y qué cuantización GGUF elegir para tu VRAM en 2026.",
+    "excerpt": "Q4_K_M vs Q4_0, Q4_K_S, Q4_K_XL y Q8_0 vs Q8_K_XL: bits, VRAM por 7B, pérdida de calidad y qué cuantización GGUF elegir para tu VRAM en 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Quantização de LLM explicada: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "Q4_K_M vs Q4_0, Q4_K_M vs Q4_K_S, Q8_0 vs Q4_K_M e Q8_0 vs Q8_K_XL comparados. Bits, VRAM por 7B, perda de qualidade e qual quant GGUF escolher para sua VRAM em 2026.",
+    "excerpt": "Q4_K_M vs Q4_0, Q4_K_S, Q4_K_XL e Q8_0 vs Q8_K_XL: bits, VRAM por 7B, perda de qualidade e qual quant GGUF escolher para a sua VRAM em 2026.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "شرح تكميم ⁨LLM⁩: ⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨0⁩ مقابل ⁨Q8⁩_⁨0⁩ (⁨2026⁩)",
-    "excerpt": "مقارنة ⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨0⁩ و⁨Q8⁩_⁨0⁩ و⁨Q4⁩_⁨K⁩_⁨S⁩: البتات و⁨VRAM⁩ لكل ⁨7B⁩ وفقدان الجودة، وأي تكميم ⁨GGUF⁩ تختار لذاكرة ⁨VRAM⁩ لديك في ⁨2026⁩.",
+    "excerpt": "مقارنة ⁨Q4⁩_⁨K⁩_⁨M⁩ مقابل ⁨Q4⁩_⁨K⁩_⁨S⁩ و⁨Q4⁩_⁨K⁩_⁨XL⁩ و⁨Q8⁩_⁨0⁩: البتات و⁨VRAM⁩ لكل ⁨7B⁩ وفقدان الجودة، وأي تكميم ⁨GGUF⁩ تختار لذاكرة ⁨VRAM⁩ لديك.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "LLM 양자화 완전 해설: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-    "excerpt": "LLM 양자화란 무엇인지 정리합니다. Q4_K_M 뜻, 4비트와 Q8_0의 차이, 7B 모델별 VRAM과 품질 손실, 본인 VRAM에 맞는 GGUF 선택법.",
+    "excerpt": "LLM 양자화란 무엇인지 정리합니다. Q4_K_M 뜻, Q4_K_S·Q4_K_XL·Q8_0 비교, 7B 모델별 VRAM과 품질 손실, 본인 VRAM에 맞는 GGUF 선택법.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-12-20",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/llm-quantization-explained",
     "cluster": "local-llms"
   },
@@ -8750,7 +8750,7 @@
   {
     "lang": "en",
     "title": "Local LLM Model Updates 2026: Every Major Open-Weight Release This Year",
-    "excerpt": "Local LLM model updates 2026: every major open-weight release tracked, including Qwen3.8-27B (Aug 2026), with specs, benchmarks, and Ollama availability.",
+    "excerpt": "Local LLM model updates 2026: major open-weight releases, including Qwen4-35B-A3B and Nemotron 3.5 Lightning, with specs, benchmarks and Ollama status.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/local-llms/local-llm-model-updates-2026",
@@ -8759,7 +8759,7 @@
   {
     "lang": "de",
     "title": "Lokale LLM-Modell-Updates 2026: Alle großen Open-Weight-Releases dieses Jahr",
-    "excerpt": "Lokale LLM-Modell-Updates 2026: wichtige Open-Weight-Releases wie Qwen3.8-27B und Gemma 4 mit Spezifikationen, Benchmarks und Ollama-Verfügbarkeit.",
+    "excerpt": "Lokale LLM-Updates 2026: Open-Weight-Releases wie Qwen4-35B-A3B und Nemotron 3.5 Lightning mit Spezifikationen, Benchmarks und Ollama-Verfügbarkeit.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/de/local-llms/local-llm-model-updates-2026",
@@ -8768,7 +8768,7 @@
   {
     "lang": "fr",
     "title": "Mises à jour des LLM locaux 2026 : Chaque release open-weight majeure de l'année",
-    "excerpt": "Modèles LLM locaux 2026 : les grandes sorties open-weight comme Qwen3.8-27B et Gemma 4, avec spécifications, benchmarks et disponibilité sur Ollama.",
+    "excerpt": "LLM locaux 2026 : les sorties open-weight comme Qwen4-35B-A3B et Nemotron 3.5 Lightning, avec spécifications, benchmarks et disponibilité sur Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/fr/local-llms/local-llm-model-updates-2026",
@@ -8777,7 +8777,7 @@
   {
     "lang": "ja",
     "title": "ローカルLLMモデルアップデート2026年：すべての大型オープンウェイトリリース",
-    "excerpt": "ローカルLLMモデル更新2026：Qwen3.8-27Bをはじめとする主要なオープンウェイトリリースを、仕様・ベンチマーク・Ollama対応状況とあわせて追跡し一覧で紹介します。",
+    "excerpt": "ローカルLLMモデル更新2026：Qwen4-35B-A3BやNemotron 3.5 Lightningなど主要なオープンウェイトリリースを、仕様・ベンチマーク・Ollama対応状況とあわせて追跡します。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ja/local-llms/local-llm-model-updates-2026",
@@ -8786,7 +8786,7 @@
   {
     "lang": "zh",
     "title": "本地LLM模型更新2026年：所有大型开源权重发布",
-    "excerpt": "本地LLM模型更新2026：追踪Qwen3.8-27B、Gemma 4等主要开放权重模型的发布时间，汇总关键规格、厂商公布的基准测试成绩以及在Ollama上的可用情况，便于快速对比选型。",
+    "excerpt": "本地LLM模型更新2026：追踪Qwen4-35B-A3B、Nemotron 3.5 Lightning等主要开放权重模型的发布，汇总关键规格、厂商公布的基准测试成绩及Ollama可用情况。",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/zh/local-llms/local-llm-model-updates-2026",
@@ -8795,7 +8795,7 @@
   {
     "lang": "es",
     "title": "Actualizaciones de modelos LLM locales 2026: Todos los lanzamientos open-weight importantes del año",
-    "excerpt": "Actualizaciones de modelos LLM locales 2026: todos los lanzamientos open-weight importantes con especificaciones, benchmarks y disponibilidad en Ollama.",
+    "excerpt": "Modelos LLM locales 2026: lanzamientos open-weight como Qwen4-35B-A3B y Nemotron 3.5 Lightning, con especificaciones, benchmarks y estado en Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/es/local-llms/local-llm-model-updates-2026",
@@ -8804,7 +8804,7 @@
   {
     "lang": "pt",
     "title": "Atualizações de modelos LLM locais 2026: Todos os grandes lançamentos open-weight do ano",
-    "excerpt": "Atualizações de modelos LLM locais 2026: todos os grandes lançamentos open-weight com especificações, benchmarks e disponibilidade no Ollama.",
+    "excerpt": "Modelos LLM locais 2026: lançamentos open-weight como Qwen4-35B-A3B e Nemotron 3.5 Lightning, com especificações, benchmarks e status no Ollama.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-12-12",
     "url": "/pt/local-llms/local-llm-model-updates-2026",
@@ -8813,7 +8813,7 @@
   {
     "lang": "ar",
     "title": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: جميع الإصدارات مفتوحة الأوزان المهمة في العام",
-    "excerpt": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: جميع الإصدارات مفتوحة الأوزان المهمة بالمواصفات ونتائج الاختبارات وتوافرها في ⁨Ollama⁩.",
+    "excerpt": "تحديثات نماذج ⁨LLM⁩ المحلية ⁨2026⁩: أهم الإصدارات مفتوحة الأوزان، منها ⁨Qwen4-35B-A3B⁩ و⁨Nemotron 3.5 Lightning⁩، مع المواصفات وحالة ⁨Ollama⁩.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ar/local-llms/local-llm-model-updates-2026",
@@ -8822,7 +8822,7 @@
   {
     "lang": "ko",
     "title": "로컬 LLM 모델 업데이트 2026: 올해 출시된 주요 오픈 웨이트 모델 총정리",
-    "excerpt": "로컬 LLM 모델 업데이트 2026: 모든 주요 오픈 웨이트 출시를 사양, 벤치마크, Ollama 지원 여부와 함께 추적합니다.",
+    "excerpt": "로컬 LLM 모델 업데이트 2026: Qwen4-35B-A3B, Nemotron 3.5 Lightning 등 주요 오픈 웨이트 출시를 사양, 벤치마크, Ollama 지원 여부와 함께 추적합니다.",
     "publishDate": "2026-04-04",
     "dateModified": "2026-04-04",
     "url": "/ko/local-llms/local-llm-model-updates-2026",
@@ -13531,7 +13531,7 @@
     "title": "Best Laptops for Running Local LLMs (2026)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at 45–60 tok/s and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13540,7 +13540,7 @@
     "title": "Beste leise Laptops für lokale LLMs (2026)",
     "excerpt": "MacBook Pro M5 Pro (2.499 $, 24 GB) führt Qwen3 14B mit 45–60 Tok/s leise aus. Windows: RTX 5080 (~2.990 $) oder günstiger RTX 5070 (~1.600 $).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13549,7 +13549,7 @@
     "title": "Meilleurs Ordinateurs Portables Silencieux pour LLM Locaux (2026)",
     "excerpt": "MacBook Pro M5 Pro (2 499 $, 24 Go) exécute Qwen3 14B à 45–60 tok/s et reste discret. Windows : RTX 5080 (~2 990 $) ou RTX 5070 (~1 600 $).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13558,7 +13558,7 @@
     "title": "ローカルLLM向け静音ベストノートパソコン(2026年)",
     "excerpt": "MacBook Pro M5 Pro($2,499、24 GB)はQwen3 14Bを45～60 tok/sで静かに実行。Windows: RTX 5080(～$2,990)か最安RTX 5070(～$1,600)。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13567,7 +13567,7 @@
     "title": "本地LLM最佳静音笔记本电脑(2026年)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) 以45–60 tok/s安静运行Qwen3 14B。Windows: RTX 5080 (~$2,990) 或RTX 5070 (~$1,600)。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13576,7 +13576,7 @@
     "title": "Mejores Laptops para LLMs Locales (2026)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) ejecuta Qwen3 14B a 45–60 tok/s y es silenciosa. Windows: RTX 5080 (~$2,990) o la económica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13585,7 +13585,7 @@
     "title": "Melhores Notebooks Silenciosos para LLMs Locais (2026)",
     "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) roda Qwen3 14B a 45–60 tok/s e é silencioso. Windows: RTX 5080 (~$2,990) ou a econômica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13594,7 +13594,7 @@
     "title": "أفضل أجهزة اللابتوب الهادئة لنماذج ⁨LLM⁩ المحلية ⁨2026⁩",
     "excerpt": "MacBook Pro M5 Pro ($2,499، 24 GB) يشغّل Qwen3 14B بسرعة 45–60 tok/s بهدوء. في Windows: ‏RTX 5080 (~$2,990) أو RTX 5070 الاقتصادي (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -13603,7 +13603,7 @@
     "title": "로컬 LLM을 위한 최고의 저소음 노트북 (2026년)",
     "excerpt": "MacBook M5 Pro ($2,499, 24 GB): Qwen3 14B 45~60 tok/s, 저소음. Windows: RTX 5080 (~$2,990), RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -19361,81 +19361,81 @@
   {
     "lang": "en",
     "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-    "excerpt": "NVIDIA DGX Spark price: $4,699 list (2026-02-25), $6,950 reported for 128 GB (2026-10-03), $4,999 for 64 GB. Specs: GB10, 273 GB/s, 1.2 kg. Who it suits.",
+    "excerpt": "NVIDIA DGX Spark price: 128 GB Founders Edition $4,699 list, $6,950 reported in 2026; 64 GB from $4,999. Specs (GB10, 273 GB/s, 1.2 kg) and who it suits.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "NVIDIA DGX Spark Preis und Spezifikationen für lokale KI",
-    "excerpt": "NVIDIA DGX Spark Preis: 4.699 $ Listenpreis (2026-02-25), 6.950 $ für 128 GB gemeldet (2026-10-03), 64 GB ab 4.999 $. Specs: GB10, 273 GB/s.",
+    "excerpt": "NVIDIA DGX Spark Preis: 128 GB Founders Edition 4.699 $ Liste, 6.950 $ laut Berichten 2026; 64 GB ab 4.999 $. Specs (GB10, 273 GB/s) und für wen er passt.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "NVIDIA DGX Spark : prix et caractéristiques pour l'IA locale",
-    "excerpt": "NVIDIA DGX Spark : prix de liste $4,699 (2026-02-25), $6,950 signalé pour 128 Go (2026-10-03), 64 Go dès $4,999. Specs GB10, 273 Go/s, 1,2 kg.",
+    "excerpt": "NVIDIA DGX Spark prix : 128 Go Founders Edition $4,699 de liste, $6,950 signalé en 2026 ; 64 Go dès $4,999. Specs (GB10, 273 Go/s) et à qui il convient.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルAI向けNVIDIA DGX Sparkの価格と仕様",
-    "excerpt": "NVIDIA DGX Sparkの価格：Founders Editionは$4,699（2026-02-25）、128GB版は$6,950と報道（2026-10-03）、64GB版は$4,999から。",
+    "excerpt": "NVIDIA DGX Sparkの価格：128GB版は定価$4,699、2026年に$6,950と報道、64GB版は$4,999から。GB10の仕様と向いている人を解説。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "用于本地AI的NVIDIA DGX Spark价格与规格",
-    "excerpt": "NVIDIA DGX Spark价格：Founders Edition标价$4,699（2026-02-25），128 GB版据报道$6,950（2026-10-03），64 GB版$4,999起。含GB10规格。",
+    "excerpt": "NVIDIA DGX Spark价格：128 GB版标价$4,699，2026年据报道$6,950；64 GB版$4,999起。含GB10规格及适合人群。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "NVIDIA DGX Spark: precio y especificaciones para IA local",
-    "excerpt": "NVIDIA DGX Spark precio: $4,699 de lista (2026-02-25), $6,950 informado para 128 GB (2026-10-03) y 64 GB desde $4,999. Specs del GB10, 273 GB/s.",
+    "excerpt": "NVIDIA DGX Spark precio: 128 GB Founders Edition $4,699 de lista, $6,950 informado en 2026; 64 GB desde $4,999. Specs (GB10, 273 GB/s) y para quién es.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "NVIDIA DGX Spark: preço e especificações para IA local",
-    "excerpt": "NVIDIA DGX Spark preço: $4,699 de lista (2026-02-25), $6,950 reportado para 128 GB (2026-10-03) e 64 GB a partir de $4,999. Specs do GB10, 273 GB/s.",
+    "excerpt": "NVIDIA DGX Spark preço: 128 GB $4,699 de lista, $6,950 reportado em 2026; 64 GB a partir de $4,999. Specs (GB10, 273 GB/s) e para quem serve.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "سعر NVIDIA DGX Spark ومواصفاته للذكاء الاصطناعي المحلي",
-    "excerpt": "سعر NVIDIA DGX Spark: $4,699 لنسخة Founders Edition (2026-02-25)، وأُفيد بـ$6,950 لطراز 128 GB (2026-10-03)، و$4,999 لطراز 64 GB. مواصفات GB10.",
+    "excerpt": "سعر NVIDIA DGX Spark: طراز 128 GB بسعر قائمة $4,699 وأُفيد بـ$6,950 في 2026، وطراز 64 GB يبدأ من $4,999. المواصفات ولمن يناسب.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 AI용 NVIDIA DGX Spark 가격과 사양",
-    "excerpt": "NVIDIA DGX Spark 가격: Founders Edition $4,699(2026-02-25), 128GB $6,950 보도(2026-10-03), 64GB $4,999부터. GB10 사양.",
+    "excerpt": "NVIDIA DGX Spark 가격: 128GB 정가 $4,699, 2026년 $6,950 보도, 64GB는 $4,999부터. GB10 사양과 적합한 사용자.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/nvidia-dgx-spark-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19444,7 +19444,7 @@
     "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
     "excerpt": "AMD Ryzen AI Halo price: reported US prices $3,999 (128 GB, Ryzen AI Max+ 395) and $7,299.99 (192 GB, PRO 495) at Micro Center. Specs, review results.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19453,7 +19453,7 @@
     "title": "AMD Ryzen AI Halo Preis und Spezifikationen für lokale KI",
     "excerpt": "AMD Ryzen AI Halo Preis: gemeldete US-Preise 3.999 $ (128 GB, Ryzen AI Max+ 395) und 7.299,99 $ (192 GB, PRO 495) bei Micro Center. Specs und Tests.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/de/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19462,7 +19462,7 @@
     "title": "AMD Ryzen AI Halo : prix et caractéristiques pour l'IA locale",
     "excerpt": "AMD Ryzen AI Halo : prix US rapportés $3,999 (128 Go, Ryzen AI Max+ 395) et $7,299.99 (192 Go, PRO 495) chez Micro Center. Specs et résultats des tests.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/fr/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19471,7 +19471,7 @@
     "title": "ローカルAI向けAMD Ryzen AI Haloの価格と仕様",
     "excerpt": "AMD Ryzen AI Haloの価格：報じられた米国価格は128GB版が$3,999、192GB版（PRO 495）が$7,299.99で、いずれもMicro Center。仕様とレビュー結果を整理しました。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ja/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19480,7 +19480,7 @@
     "title": "本地AI用AMD Ryzen AI Halo的价格与规格",
     "excerpt": "AMD Ryzen AI Halo价格：据报道，美国Micro Center售价为128 GB版$3,999、192 GB版（PRO 495）$7,299.99。含规格与独立评测结果。",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/zh/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19489,7 +19489,7 @@
     "title": "AMD Ryzen AI Halo: precio y especificaciones para IA local",
     "excerpt": "AMD Ryzen AI Halo precio: precios en EE. UU. informados de $3,999 (128 GB, Ryzen AI Max+ 395) y $7,299.99 (192 GB, PRO 495) en Micro Center. Specs.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/es/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19498,7 +19498,7 @@
     "title": "AMD Ryzen AI Halo: preço e especificações para IA local",
     "excerpt": "AMD Ryzen AI Halo preço: preços nos EUA reportados de $3,999 (128 GB, Ryzen AI Max+ 395) e $7,299.99 (192 GB, PRO 495) na Micro Center. Specs e análises.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/pt/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19507,7 +19507,7 @@
     "title": "AMD Ryzen AI Halo للذكاء الاصطناعي المحلي: السعر والمواصفات",
     "excerpt": "سعر AMD Ryzen AI Halo: بحسب التقارير $3,999 لنسخة 128 GB بشريحة 395، و$7,299.99 لنسخة 192 GB بشريحة PRO 495، في Micro Center. المواصفات والمراجعات.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ar/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -19516,7 +19516,7 @@
     "title": "로컬 AI용 AMD Ryzen AI Halo 가격과 사양",
     "excerpt": "AMD Ryzen AI Halo 가격: 보도된 미국 가격은 128GB $3,999, 192GB(PRO 495) $7,299.99, 모두 Micro Center 판매. 사양과 리뷰 결과.",
     "publishDate": "2026-10-31",
-    "dateModified": "2026-12-13",
+    "dateModified": "2026-12-24",
     "url": "/ko/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
     "cluster": "local-llms"
   },
@@ -27623,81 +27623,81 @@
   {
     "lang": "en",
     "title": "Vast.ai Review (2026): Marketplace Prices vs Reliability",
-    "excerpt": "Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 statement and refund rules.",
+    "excerpt": "Vast.ai says hosts can technically access files on their machines, and spent credits are not refunded. Storage fees, host tiers and alternatives.",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Vast.ai Review (2026): Marktplatzpreise vs. Zuverlässigkeit",
-    "excerpt": "Vast.ai Review 2026: GPU-Marktplatz, On-Demand vs. unterbrechbar, Secure Cloud vs. verifizierte Hosts, SOC-2-Angabe und für wen es nichts ist.",
+    "excerpt": "Laut Vast.ai können Hosts technisch auf Dateien zugreifen, verbrauchtes Guthaben wird nicht erstattet. Speicherkosten, Host-Stufen und Alternativen.",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité",
-    "excerpt": "Avis Vast.ai 2026 : place de marché GPU, tarifs à la demande vs interruptibles, Secure Cloud vs hôtes vérifiés, SOC 2 et pour qui il ne convient pas.",
+    "excerpt": "Vast.ai indique que les hôtes peuvent techniquement accéder aux fichiers et que les crédits dépensés ne sont pas remboursés. Frais et alternatives.",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Vast.aiレビュー（2026）：マーケットプレイスの価格と信頼性のトレードオフ",
-    "excerpt": "Vast.aiレビュー2026：GPUマーケットプレイスの仕組み、オンデマンドと中断可能の課金、Secure Cloudと検証済みホストの違い、SOC 2の記載、向かない人を解説。",
+    "excerpt": "Vast.aiは、ホストが技術的にファイルへアクセスでき、使用済みクレジットは返金されないと説明しています。保存料金、ホストの区分、代替を紹介します。",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Vast.ai 评测（2026）：市场价格与可靠性的取舍",
-    "excerpt": "Vast.ai 评测 2026：GPU 市场如何运作、按需与可中断计费、Secure Cloud 与已验证主机、SOC 2 声明，以及哪些人应该跳过它。",
+    "excerpt": "Vast.ai 称主机方在技术上可以访问其机器上的文件，已经消费的充值额度不予退款。本页说明存储费用的计算方式、主机层级以及可选的替代平台。",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Análisis de Vast.ai (2026): precios del marketplace vs fiabilidad",
-    "excerpt": "Análisis de Vast.ai 2026: marketplace de GPUs, on-demand vs interrumpible, Secure Cloud vs hosts verificados, SOC 2 y a quién no le conviene.",
+    "excerpt": "Vast.ai indica que los anfitriones pueden acceder técnicamente a los archivos y no devuelve el crédito gastado. Costes, niveles de host y alternativas.",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise da Vast.ai (2026): Preços de Marketplace vs Confiabilidade",
-    "excerpt": "Análise Vast.ai 2026: como funciona o marketplace de GPUs, cobrança sob demanda vs interruptível, Secure Cloud vs hosts verificados, SOC 2 e riscos.",
+    "excerpt": "A Vast.ai informa que os hosts podem tecnicamente acessar arquivos e não devolve crédito gasto. Custos de armazenamento, níveis de host e opções.",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Vast.ai (2026): أسعار السوق مقابل الموثوقية",
-    "excerpt": "مراجعة Vast.ai 2026: كيف يعمل سوق GPU، والفوترة عند الطلب مقابل القابلة للمقاطعة، وSecure Cloud مقابل المضيفين الموثقين، وبيان SOC 2، ولمن لا تناسب.",
+    "excerpt": "تذكر Vast.ai أن المضيفين يمكنهم تقنيًا الوصول إلى الملفات، وأن الرصيد المصروف لا يُسترد. رسوم التخزين ومستويات المضيفين والبدائل.",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Vast.ai 리뷰 (2026): 마켓플레이스 가격과 안정성 비교",
-    "excerpt": "Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다.",
+    "excerpt": "Vast.ai는 호스트가 기술적으로 파일에 접근할 수 있고 사용한 크레딧은 환불되지 않는다고 안내합니다. 저장 비용, 호스트 등급, 대안을 정리했습니다.",
     "publishDate": "2026-11-22",
-    "dateModified": "2026-12-23",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/vast-ai-review",
     "cluster": "power-local-llm"
   },
@@ -30055,7 +30055,7 @@
     "title": "Lemonade Review: AMD-Sponsored Local AI Server for NPU and GPU",
     "excerpt": "Lemonade (Apache 2.0) is an AMD-sponsored, open-source local AI server with an OpenAI-compatible API, optimized for Ryzen AI NPUs and Radeon GPUs. Verified specs for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30064,7 +30064,7 @@
     "title": "Lemonade Review: AMD-gesponserter lokaler KI-Server für NPU und GPU",
     "excerpt": "Lemonade (Apache 2.0) ist ein AMD-gesponserter, quelloffener lokaler KI-Server mit OpenAI-kompatibler API, optimiert für Ryzen-AI-NPUs und Radeon-GPUs. Geprüfte Angaben für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30073,7 +30073,7 @@
     "title": "Lemonade Review: le serveur d'IA local sponsorisé par AMD pour NPU et GPU",
     "excerpt": "Lemonade (Apache 2.0) est un serveur d'IA local open source sponsorisé par AMD, avec API compatible OpenAI, optimisé pour les NPU Ryzen AI et GPU Radeon. Fiche vérifiée 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30082,7 +30082,7 @@
     "title": "Lemonadeレビュー：NPUとGPU向けAMDスポンサーのローカルAIサーバー",
     "excerpt": "Lemonade（Apache 2.0）はAMDがスポンサーするオープンソースのローカルAIサーバーで、OpenAI互換APIを備え、Ryzen AI NPUとRadeon GPUに最適化。2026年時点の検証済み仕様。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30091,7 +30091,7 @@
     "title": "Lemonade评测：面向NPU和GPU的AMD赞助本地AI服务器",
     "excerpt": "Lemonade（Apache 2.0）是AMD赞助的开源本地AI服务器，具备OpenAI兼容API，针对Ryzen AI NPU和Radeon GPU优化。2026年验证规格。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30100,7 +30100,7 @@
     "title": "Lemonade Review: el servidor de IA local patrocinado por AMD para NPU y GPU",
     "excerpt": "Lemonade (Apache 2.0) es un servidor de IA local de código abierto patrocinado por AMD, con API compatible con OpenAI, optimizado para NPU Ryzen AI y GPU Radeon. Datos verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30109,7 +30109,7 @@
     "title": "Lemonade Review: o servidor de IA local patrocinado pela AMD para NPU e GPU",
     "excerpt": "Lemonade (Apache 2.0) é um servidor de IA local de código aberto patrocinado pela AMD, com API compatível com OpenAI, otimizado para NPUs Ryzen AI e GPUs Radeon. Especificações verificadas para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30118,7 +30118,7 @@
     "title": "مراجعة Lemonade: خادم الذكاء الاصطناعي المحلي المدعوم من AMD لوحدات NPU وGPU",
     "excerpt": "Lemonade (رخصة Apache 2.0) خادم ذكاء اصطناعي محلي مفتوح المصدر مدعوم من AMD، بواجهة برمجية متوافقة مع OpenAI، مُحسَّن لوحدات Ryzen AI NPU وبطاقات Radeon. مواصفات موثقة لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -30127,7 +30127,7 @@
     "title": "Lemonade 리뷰: NPU와 GPU를 위한 AMD 후원 로컬 AI 서버",
     "excerpt": "Lemonade(Apache 2.0)는 AMD가 후원하는 오픈소스 로컬 AI 서버로, OpenAI 호환 API를 갖추고 Ryzen AI NPU와 Radeon GPU에 최적화되어 있습니다. 2026년 검증된 사양.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/lemonade-review",
     "cluster": "power-local-llm"
   },
@@ -35884,6 +35884,573 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Photo Editing and Upscaling Apps Compared (2026)",
+    "excerpt": "Compare 12 local AI photo apps: upscaling, noise reduction, background removal, plug-ins, price and licence, taken from each maker’s own pages.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI-Fotobearbeitung und Upscaling: Apps im Vergleich (2026)",
+    "excerpt": "12 lokale KI-Foto-Apps im Vergleich: Hochskalieren, Entrauschen, Freistellen, Plug-ins, Preis und Lizenz, laut den Seiten der Hersteller.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Retouche photo et upscaling par IA locale : comparatif (2026)",
+    "excerpt": "12 applications photo à IA locale comparées : agrandissement, débruitage, détourage, plug-ins, prix et licence, d’après les pages des éditeurs.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI写真編集・アップスケールアプリ比較（2026年）",
+    "excerpt": "ローカルAI写真アプリ12本を比較。アップスケール、ノイズ除去、背景削除、プラグイン、価格、ライセンスを提供元の公式情報から整理しました。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 照片编辑与画质放大应用对比（2026）",
+    "excerpt": "对比 12 款本地 AI 照片应用：放大、降噪、抠图、插件、价格与许可证，信息取自开发者官方页面。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Edición de fotos y escalado con IA local: apps comparadas (2026)",
+    "excerpt": "Compare 12 apps de fotos con IA local: ampliación, ruido, recorte de fondo, plugins, precio y licencia, según las páginas de cada fabricante.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Edição de fotos e upscaling com IA local: apps comparados (2026)",
+    "excerpt": "Compare 12 apps de fotos com IA local: ampliação, ruído, remoção de fundo, plugins, preço e licença, segundo as páginas dos fabricantes.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "تطبيقات تحرير الصور ورفع دقتها بالذكاء الاصطناعي المحلي (2026)",
+    "excerpt": "مقارنة 12 من تطبيقات الصور بالذكاء الاصطناعي المحلي: رفع الدقة وإزالة التشويش والخلفية والإضافات والسعر والترخيص من صفحات المطوّرين.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 사진 편집·업스케일링 앱 비교(2026)",
+    "excerpt": "로컬 AI 사진 앱 12개 비교: 업스케일링, 노이즈 제거, 배경 제거, 플러그인, 가격, 라이선스를 개발사 공식 정보로 정리했습니다.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-photo-editing-upscaling-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Local AI Video Editing Apps Compared (2026)",
+    "excerpt": "Compare 6 AI video editing apps you can run on your computer or server: timeline, captions, voiceover, short clips, upscaling, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI-Videobearbeitung: Apps im Vergleich (2026)",
+    "excerpt": "6 KI-Video-Apps für Rechner oder Server im Vergleich: Timeline, Untertitel, Vertonung, Kurzclips, Upscaling, Preis und Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Montage vidéo par IA locale : applications comparées (2026)",
+    "excerpt": "6 applications vidéo à IA, sur ordinateur ou serveur, comparées : timeline, sous-titres, voix off, extraits, upscaling, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI動画編集アプリ比較（2026年）",
+    "excerpt": "PCやサーバーで使うAI動画アプリ6本を比較。タイムライン、字幕、ナレーション、ショート生成、高画質化、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 视频编辑应用对比（2026）",
+    "excerpt": "对比 6 款可在电脑或服务器上运行的 AI 视频应用：时间线、字幕、配音、短片生成、画质提升、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Edición de vídeo con IA local: apps comparadas (2026)",
+    "excerpt": "Compare 6 apps de vídeo con IA para su PC o servidor: línea de tiempo, subtítulos, locución, clips cortos, escalado, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Edição de vídeo com IA local: apps comparados (2026)",
+    "excerpt": "Compare 6 apps de vídeo com IA para PC ou servidor: linha do tempo, legendas, narração, cortes curtos, upscaling, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي (2026)",
+    "excerpt": "مقارنة 6 من تطبيقات الفيديو بالذكاء الاصطناعي للحاسوب أو الخادم: الخط الزمني والترجمة والتعليق والمقاطع القصيرة والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 영상 편집 앱 비교(2026)",
+    "excerpt": "PC나 서버에서 쓰는 AI 영상 앱 6개 비교: 타임라인, 자막, 내레이션, 쇼츠 생성, 업스케일링, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Local AI Translation Apps Compared (2026)",
+    "excerpt": "Compare 5 translation apps: local translation options, web pages, documents, subtitles, games, API, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI-Übersetzer im Vergleich (2026)",
+    "excerpt": "5 Übersetzungs-Apps im Vergleich: lokale Übersetzung, Webseiten, Dokumente, Untertitel, Spiele, API, Preis und Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Applications de traduction par IA locale comparées (2026)",
+    "excerpt": "5 applications de traduction comparées : traduction locale, pages web, documents, sous-titres, jeux, API, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI翻訳アプリ比較（2026年）",
+    "excerpt": "翻訳アプリ5本を比較。ローカル翻訳、Webページ、文書、字幕、ゲーム、API、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 翻译应用对比（2026）",
+    "excerpt": "对比 5 款翻译应用：本地翻译、网页、文档、字幕、游戏、API、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Apps de traducción con IA local comparadas (2026)",
+    "excerpt": "Compara 5 apps de traducción: traducción local, webs, documentos, subtítulos, juegos, API, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Apps de tradução com IA local comparados (2026)",
+    "excerpt": "Compare 5 apps de tradução: tradução local, páginas web, documentos, legendas, jogos, API, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مقارنة تطبيقات الترجمة بالذكاء الاصطناعي المحلي (2026)",
+    "excerpt": "مقارنة 5 من تطبيقات الترجمة: الترجمة المحلية وصفحات الويب والمستندات ونصوص الفيديو والألعاب وواجهة API والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 번역 앱 비교(2026)",
+    "excerpt": "번역 앱 5개 비교: 로컬 번역, 웹페이지, 문서, 자막, 게임, API, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-translation-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Local AI Browser Sidebars Compared (2026)",
+    "excerpt": "Compare 4 AI browser sidebars that can use Ollama: page questions, own API keys, agent mode, MCP, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "KI-Seitenleisten im Browser: lokale Optionen im Vergleich (2026)",
+    "excerpt": "4 KI-Seitenleisten mit Ollama-Anschluss im Vergleich: Fragen zur Seite, eigene API-Schlüssel, Agentenmodus, MCP, Preis, Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Barres latérales IA du navigateur : options locales (2026)",
+    "excerpt": "4 barres latérales IA compatibles Ollama comparées : questions sur la page, clés API, mode agent, MCP, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIブラウザサイドバー比較（2026年）",
+    "excerpt": "Ollamaが使えるAIサイドバー4件を比較。ページへの質問、APIキー、エージェントモード、MCP、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 浏览器侧边栏对比（2026）",
+    "excerpt": "对比 4 款可接入 Ollama 的 AI 侧边栏：网页提问、自备 API 密钥、智能体模式、MCP、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Barras laterales de IA en el navegador, con opción local (2026)",
+    "excerpt": "Compara 4 barras laterales de IA con Ollama: preguntas sobre la página, claves API, modo agente, MCP, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Barras laterais de IA no navegador, com opção local (2026)",
+    "excerpt": "Compare 4 barras laterais de IA com Ollama: perguntas sobre a página, chaves de API, modo agente, MCP, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "الأشرطة الجانبية للذكاء في المتصفح مع خيار محلي (2026)",
+    "excerpt": "مقارنة 4 من الأشرطة الجانبية المتوافقة مع Ollama: أسئلة الصفحة ومفاتيح API ووضع الوكيل وMCP والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 브라우저 사이드바 비교(2026)",
+    "excerpt": "Ollama를 쓸 수 있는 AI 사이드바 4개 비교: 페이지 질문, API 키, 에이전트 모드, MCP, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-browser-sidebars-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Local AI Chat With Your Data: Apps Compared (2026)",
+    "excerpt": "Compare 4 apps for asking questions about your data: local models, databases, CSV and Excel files, charts, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI für eigene Daten: Apps im Vergleich (2026)",
+    "excerpt": "4 Apps für Fragen an eigene Daten: lokale Modelle, Datenbanken, CSV und Excel, Diagramme, Preis und Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale pour interroger ses données : comparatif (2026)",
+    "excerpt": "4 applications pour interroger vos données : modèles locaux, bases, fichiers CSV et Excel, graphiques, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIでデータに質問：アプリ比較（2026年）",
+    "excerpt": "データに質問できるアプリ4本を比較。ローカルモデル、データベース、CSV・Excel、グラフ、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "用本地 AI 与数据对话：应用对比（2026）",
+    "excerpt": "对比 4 款可向数据提问的应用：本地模型、数据库、CSV 与 Excel、图表、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local para preguntar a tus datos: apps comparadas (2026)",
+    "excerpt": "Compara 4 apps para preguntar a tus datos: modelos locales, bases de datos, CSV y Excel, gráficos, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local para perguntar aos seus dados: apps comparados (2026)",
+    "excerpt": "Compare 4 apps para perguntar aos seus dados: modelos locais, bancos de dados, CSV e Excel, gráficos, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "محادثة بياناتك بالذكاء المحلي: مقارنة التطبيقات (2026)",
+    "excerpt": "مقارنة 4 من تطبيقات سؤال البيانات: النماذج المحلية وقواعد البيانات وملفات CSV وExcel والمخططات والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI로 내 데이터에 질문하기: 앱 비교(2026)",
+    "excerpt": "데이터에 질문하는 앱 4개 비교: 로컬 모델, 데이터베이스, CSV·Excel 파일, 차트, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+    "excerpt": "Compare 3 tools for documents, email and resumes that can use Ollama: editing, summaries, MCP, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI zum Schreiben, für E-Mail und Dokumente im Vergleich (2026)",
+    "excerpt": "3 Werkzeuge für Dokumente, E-Mail und Lebenslauf mit Ollama-Anschluss: Bearbeiten, Zusammenfassen, MCP, Preis, Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale pour écrire, e-mails et documents : comparatif (2026)",
+    "excerpt": "3 outils pour documents, e-mails et CV compatibles Ollama : édition, résumés, MCP, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIの文章・メール・文書ツール比較（2026年）",
+    "excerpt": "Ollamaが使える文書・メール・履歴書ツール3本を比較。編集、要約、MCP、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 写作、邮件与文档工具对比（2026）",
+    "excerpt": "对比 3 款可接入 Ollama 的文档、邮件与简历工具：编辑、摘要、MCP、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local para escribir, correo y documentos: comparativa (2026)",
+    "excerpt": "Compara 3 herramientas de documentos, correo y currículum con Ollama: edición, resúmenes, MCP, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local para escrever, e-mail e documentos: comparativo (2026)",
+    "excerpt": "Compare 3 ferramentas de documentos, e-mail e currículo com Ollama: edição, resumos, MCP, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أدوات الكتابة والبريد والمستندات بالذكاء المحلي (2026)",
+    "excerpt": "مقارنة 3 أدوات للمستندات والبريد والسيرة الذاتية المتوافقة مع Ollama: التحرير والتلخيص وMCP والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 글쓰기·이메일·문서 도구 비교(2026)",
+    "excerpt": "Ollama를 쓸 수 있는 문서·이메일·이력서 도구 3개 비교: 편집, 요약, MCP, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Local AI Camera and Smart Home Tools Compared (2026)",
+    "excerpt": "Compare 3 camera and smart home tools with local AI: detection, recording, event descriptions, Home Assistant, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI für Kameras und Smart Home im Vergleich (2026)",
+    "excerpt": "3 Kamera- und Smart-Home-Werkzeuge mit lokaler KI: Erkennung, Aufzeichnung, Beschreibungen, Home Assistant, Preis, Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale pour caméras et maison connectée : comparatif (2026)",
+    "excerpt": "3 outils pour caméras et maison connectée avec IA locale : détection, enregistrement, descriptions, Home Assistant, prix.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIのカメラ・スマートホーム向けツール比較（2026年）",
+    "excerpt": "ローカルAIのカメラ・スマートホーム向けツール3本を比較。検出、録画、説明、Home Assistant、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 摄像头与智能家居工具对比（2026）",
+    "excerpt": "对比 3 款本地 AI 摄像头与智能家居工具：检测、录像、事件描述、Home Assistant、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local para cámaras y hogar inteligente: comparativa (2026)",
+    "excerpt": "Compara 3 herramientas de cámaras y hogar inteligente con IA local: detección, grabación, descripciones, Home Assistant, precio.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local para câmeras e casa inteligente: comparativo (2026)",
+    "excerpt": "Compare 3 ferramentas de câmera e casa inteligente com IA local: detecção, gravação, descrições, Home Assistant e preço.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أدوات الكاميرات والمنزل الذكي بالذكاء المحلي: مقارنة (2026)",
+    "excerpt": "مقارنة 3 أدوات للكاميرات والمنزل الذكي بذكاء محلي: الكشف والتسجيل والوصف وHome Assistant والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 카메라·스마트홈 도구 비교(2026)",
+    "excerpt": "로컬 AI 카메라·스마트홈 도구 3개 비교: 감지, 녹화, 이벤트 설명, Home Assistant, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-camera-smart-home-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
     "excerpt": "Compare 13 local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
     "publishDate": "2026-11-17",
@@ -37505,81 +38072,81 @@
   {
     "lang": "en",
     "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
-    "excerpt": "PocketPal AI review: a free, MIT-licensed, open-source app that runs GGUF models locally on iPhone and Android. Models, RAM needs, pricing, and who it fits.",
+    "excerpt": "PocketPal AI chat is free, but hands-free voice and the local API server need PocketPal Plus. A Metal speed report, privacy and alternatives inside.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "PocketPal-AI-Rezension: Kostenloser, quelloffener Chat auf dem Gerät",
-    "excerpt": "PocketPal-AI-Rezension: eine kostenlose, MIT-lizenzierte Open-Source-App, die GGUF-Modelle lokal auf iPhone und Android ausführt. Modelle, RAM-Bedarf, Preise und Zielgruppe.",
+    "excerpt": "PocketPal AI chattet kostenlos, doch Freisprechen und lokaler API-Server kosten PocketPal Plus. Ein Metal-Fehlerbericht, Datenschutz und Alternativen.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "PocketPal AI: test — chat local gratuit et open source",
-    "excerpt": "Test de PocketPal AI : une application gratuite, open source sous licence MIT, qui exécute des modèles GGUF localement sur iPhone et Android. Modèles, RAM requise, prix et public visé.",
+    "excerpt": "Le chat PocketPal AI est gratuit, mais la voix mains libres et le serveur d’API local exigent PocketPal Plus. Signalement Metal, vie privée, alternatives.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "PocketPal AIレビュー：無料・オープンソースのオンデバイスAIチャット",
-    "excerpt": "PocketPal AIレビュー：MITライセンスの無料オープンソースアプリで、iPhoneとAndroidでGGUFモデルをローカル実行。モデル、必要RAM、料金、向いている人を解説。",
+    "excerpt": "PocketPal AIのチャットは無料ですが、ハンズフリー音声とローカルAPIサーバーにはPocketPal Plusが必要です。Metalの不具合報告、プライバシー、代替アプリも紹介。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "PocketPal AI 测评：免费开源的本地设备端聊天应用",
-    "excerpt": "PocketPal AI 测评：一款免费的 MIT 开源应用，可在 iPhone 和 Android 上本地运行 GGUF 模型。模型、所需内存、价格及适用人群一览。",
+    "excerpt": "PocketPal AI 聊天免费，但免手持语音和本地 API 服务器需要购买 PocketPal Plus。页面还介绍一项 Metal 故障报告、隐私与替代应用。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "PocketPal AI: reseña — chat local gratis y de código abierto",
-    "excerpt": "Reseña de PocketPal AI: una app gratuita y de código abierto (MIT) que ejecuta modelos GGUF localmente en iPhone y Android. Modelos, RAM necesaria, precio y a quién le conviene.",
+    "excerpt": "El chat de PocketPal AI es gratis, pero la voz manos libres y el servidor API local requieren PocketPal Plus. Aviso sobre Metal, privacidad y alternativas.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "PocketPal AI: análise — chat local grátis e de código aberto",
-    "excerpt": "Análise do PocketPal AI: um app gratuito e de código aberto (MIT) que executa modelos GGUF localmente no iPhone e Android. Modelos, RAM necessária, preço e para quem é indicado.",
+    "excerpt": "O chat do PocketPal AI é grátis, mas voz sem as mãos e servidor de API local exigem o PocketPal Plus. Relato sobre Metal, privacidade e alternativas.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة PocketPal AI: محادثة مجانية ومفتوحة المصدر على الجهاز",
-    "excerpt": "مراجعة PocketPal AI: تطبيق مجاني ومفتوح المصدر (MIT) يشغّل نماذج GGUF محليًا على iPhone وAndroid. النماذج، ذاكرة الوصول العشوائي المطلوبة، السعر، والفئة المناسبة.",
+    "excerpt": "المحادثة في PocketPal AI مجانية، لكن الصوت دون يدين وخادم API المحلي يتطلبان PocketPal Plus. بلاغ عن Metal والخصوصية والبدائل في الصفحة.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "PocketPal AI 리뷰: 무료 오픈소스 온디바이스 채팅 앱",
-    "excerpt": "PocketPal AI 리뷰: iPhone과 Android에서 GGUF 모델을 로컬로 실행하는 무료 MIT 오픈소스 앱. 지원 모델, 필요 RAM, 가격, 적합한 사용자를 정리했습니다.",
+    "excerpt": "PocketPal AI 채팅은 무료지만 핸즈프리 음성과 로컬 API 서버는 PocketPal Plus 구매가 필요합니다. Metal 오류 보고, 개인정보, 대안 앱을 안내합니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/pocketpal-ai-review",
     "cluster": "power-local-llm"
   },
@@ -38639,81 +39206,81 @@
   {
     "lang": "en",
     "title": "KoboldCpp Review: One File, No Install, Built for Roleplay",
-    "excerpt": "KoboldCpp (also Kobold CPP, koboldcpp.exe) is a free one-file local LLM app. Download links, system requirements and which GGUF models fit 4-48 GB VRAM.",
+    "excerpt": "The project warns that koboldcpp.com and koboldcpp.cc are fake sites. Where to download KoboldCpp safely, which build to pick and the alternatives.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "KoboldCpp-Rezension: Eine Datei, keine Installation, für Rollenspiel gebaut",
-    "excerpt": "KoboldCpp (auch Kobold CPP, koboldcpp.exe): kostenlose Ein-Datei-App für lokale LLMs. Download-Links, Systemanforderungen, passende GGUF-Modelle je VRAM.",
+    "excerpt": "Laut Projekt sind koboldcpp.com und koboldcpp.cc gefälschte Seiten. Wo Sie KoboldCpp sicher laden, welcher Build passt und was die Alternativen sind.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "KoboldCpp: un seul fichier, aucune installation, pensé pour le jeu de rôle",
-    "excerpt": "KoboldCpp (ou Kobold CPP, koboldcpp.exe) : appli LLM locale gratuite en un fichier. Téléchargement, prérequis et modèles GGUF adaptés à votre VRAM.",
+    "excerpt": "Le projet signale que koboldcpp.com et koboldcpp.cc sont de faux sites. Où télécharger KoboldCpp sans risque, quelle version choisir et les alternatives.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "KoboldCpp レビュー：単一ファイル、インストール不要、ロールプレイ特化",
-    "excerpt": "KoboldCpp(koboldcpp.exe)はllama.cpp系の無料・単一ファイルLLMアプリです。ダウンロード先、動作要件、VRAM容量別に動かせるGGUFモデルの目安を解説します。",
+    "excerpt": "プロジェクトはkoboldcpp.comとkoboldcpp.ccが偽サイトだと警告しています。KoboldCppの安全な入手先、選ぶべきビルド、代替ツールをまとめて紹介します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "KoboldCpp 评测:单文件、免安装,专为角色扮演打造",
-    "excerpt": "KoboldCpp（koboldcpp.exe）是免费的单文件本地LLM应用。介绍下载方式、系统要求，以及不同显存容量可运行的GGUF模型大小。",
+    "excerpt": "项目方警告 koboldcpp.com 和 koboldcpp.cc 是假冒网站。本页说明从哪里安全下载 KoboldCpp、该选哪个版本，以及有哪些替代工具。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "KoboldCpp: un solo archivo, sin instalación, pensado para el rol",
-    "excerpt": "KoboldCpp (o Kobold CPP, koboldcpp.exe): app de LLM local gratuita de un archivo. Enlaces de descarga, requisitos y qué modelos GGUF caben según tu VRAM.",
+    "excerpt": "El proyecto avisa de que koboldcpp.com y koboldcpp.cc son webs falsas. Dónde descargar KoboldCpp con seguridad, qué versión elegir y las alternativas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "KoboldCpp: um arquivo só, sem instalação, feito para roleplay",
-    "excerpt": "KoboldCpp (ou Kobold CPP, koboldcpp.exe): app de LLM local gratuito de arquivo único. Links de download, requisitos e quais modelos GGUF cabem na sua VRAM.",
+    "excerpt": "O projeto avisa que koboldcpp.com e koboldcpp.cc são sites falsos. Onde baixar o KoboldCpp com segurança, qual versão escolher e quais as alternativas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة KoboldCpp: ملف واحد، بلا تثبيت، مصمم للعب الأدوار",
-    "excerpt": "KoboldCpp (وkoboldcpp.exe): تطبيق مجاني بملف واحد لتشغيل نماذج LLM محليًا. روابط التحميل ومتطلبات التشغيل والنماذج المناسبة لكل حجم VRAM.",
+    "excerpt": "يحذّر المشروع من أن koboldcpp.com وkoboldcpp.cc موقعان مزيفان. من أين تنزّل KoboldCpp بأمان، وأي نسخة تختار، وما البدائل المتاحة لك.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "KoboldCpp 리뷰: 파일 하나, 설치 불필요, 롤플레이 특화",
-    "excerpt": "KoboldCpp(koboldcpp.exe)는 무료 단일 파일 로컬 LLM 앱입니다. 다운로드 링크, 시스템 요구 사양, VRAM 용량별로 맞는 GGUF 모델 크기를 안내합니다.",
+    "excerpt": "프로젝트는 koboldcpp.com과 koboldcpp.cc가 가짜 사이트라고 경고합니다. KoboldCpp를 안전하게 받는 곳, 선택할 빌드, 대안 도구를 안내합니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-15",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/koboldcpp-review",
     "cluster": "power-local-llm"
   },
@@ -40340,81 +40907,81 @@
   {
     "lang": "en",
     "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-    "excerpt": "SwarmUI (formerly StableSwarmUI) is a free, MIT-licensed multi-GPU web UI built on ComfyUI. Setup, SwarmUI vs ComfyUI, supported models and install steps.",
+    "excerpt": "SwarmUI says it is only validated for sharing with friends and family. What to secure first, the old StableSwarmUI repository and the alternatives.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "SwarmUI-Rezension: Die Multi-GPU-Weboberfläche für Stable Diffusion",
-    "excerpt": "SwarmUI (früher StableSwarmUI) ist eine kostenlose, MIT-lizenzierte Multi-GPU-Weboberfläche auf ComfyUI-Basis. Installation, SwarmUI vs. ComfyUI und Modelle.",
+    "excerpt": "Laut Projekt ist SwarmUI nur für das Teilen mit Freunden und Familie geprüft. Was Sie zuerst absichern, das alte Repository und die Alternativen.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Avis SwarmUI: l'interface web multi-GPU pour Stable Diffusion",
-    "excerpt": "SwarmUI (ex-StableSwarmUI) est une interface web multi-GPU gratuite sous licence MIT, basée sur ComfyUI. Installation, SwarmUI vs ComfyUI et modèles.",
+    "excerpt": "Selon le projet, SwarmUI n’est validé que pour un partage avec la famille et les amis. Ce qu’il faut sécuriser, l’ancien dépôt et les alternatives.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "SwarmUIレビュー:マルチGPU対応のStable Diffusion用Web UI",
-    "excerpt": "SwarmUI(旧StableSwarmUI)は、ComfyUIをベースにした無料のMITライセンス対応マルチGPU Web UIです。インストール手順(使い方)とComfyUIとの違いを解説。",
+    "excerpt": "SwarmUIは友人や家族との共有のみ安全性が確認されています。先に守るべき設定、旧StableSwarmUIリポジトリ、代替ツールを紹介します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "SwarmUI评测:支持多GPU的Stable Diffusion网页界面",
-    "excerpt": "SwarmUI(原StableSwarmUI)是基于ComfyUI的免费、MIT许可多GPU网页界面。涵盖安装方法、SwarmUI与ComfyUI的区别以及支持的模型。",
+    "excerpt": "项目方表示，SwarmUI 仅在与亲友共享的场景下经过安全验证。本页说明应先做哪些防护、旧的 StableSwarmUI 仓库，以及替代工具。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de SwarmUI: la interfaz web multi-GPU para Stable Diffusion",
-    "excerpt": "SwarmUI (antes StableSwarmUI) es una interfaz web multi-GPU gratuita con licencia MIT basada en ComfyUI. Instalación, SwarmUI vs. ComfyUI y modelos.",
+    "excerpt": "Según el proyecto, SwarmUI solo está validado para compartir con amigos y familia. Qué proteger primero, el repositorio antiguo y las alternativas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise do SwarmUI: a interface web multi-GPU para Stable Diffusion",
-    "excerpt": "SwarmUI (antes StableSwarmUI) é uma interface web multi-GPU gratuita, com licença MIT, baseada no ComfyUI. Instalação, SwarmUI vs ComfyUI e modelos.",
+    "excerpt": "Segundo o projeto, o SwarmUI só é validado para compartilhar com amigos e família. O que proteger primeiro, o repositório antigo e alternativas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة SwarmUI: واجهة الويب متعددة GPU لـ Stable Diffusion",
-    "excerpt": "SwarmUI (سابقًا StableSwarmUI) واجهة ويب مجانية متعددة GPU بترخيص MIT مبنية على ComfyUI. التثبيت والفرق بين SwarmUI وComfyUI والنماذج المدعومة.",
+    "excerpt": "يقول المشروع إن SwarmUI مُتحقَّق من أمانه للمشاركة مع الأصدقاء والعائلة فقط. ما الذي تؤمّنه أولًا، والمستودع القديم، والبدائل المتاحة.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "SwarmUI 리뷰: 멀티 GPU를 지원하는 Stable Diffusion 웹 UI",
-    "excerpt": "SwarmUI(구 StableSwarmUI)는 ComfyUI 기반의 무료 MIT 라이선스 멀티 GPU 웹 UI입니다. 설치 방법, SwarmUI와 ComfyUI의 차이, 지원 모델을 정리했습니다.",
+    "excerpt": "프로젝트는 SwarmUI가 친구와 가족과의 공유에 대해서만 검증되었다고 밝힙니다. 먼저 보호할 설정, 이전 저장소, 대안을 안내합니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/stableswarmui-review",
     "cluster": "power-local-llm"
   },
@@ -41635,82 +42202,82 @@
   },
   {
     "lang": "en",
-    "title": "Swerve Review: AI Story and Character Chat for iPhone",
-    "excerpt": "Swerve AI privacy and age limits: what its privacy notice says about chats, the 18+ rating, free download, in-app purchases and the Android waitlist.",
+    "title": "Swerve Review: AI Story and Character Chat for iPhone and Android",
+    "excerpt": "Swerve AI says it shared identifiers with ad networks, and it names no AI provider. Ratings, price, the official Android app and local alternatives.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
-    "title": "Swerve Rezension: KI-Story- und Charakter-Chat für das iPhone",
-    "excerpt": "Swerve Rezension: kostenlose iPhone-App für KI-Charakter-Chat und verzweigte Geschichten. In-App-Käufe, 18+, Cloud, Datenschutz, lokale Alternativen.",
+    "title": "Swerve Rezension: KI-Story- und Charakter-Chat für iPhone und Android",
+    "excerpt": "Swerve AI teilte laut eigenem Hinweis Kennungen mit Werbenetzwerken und nennt keinen KI-Anbieter. Alter, Preise, Android-App und lokale Alternativen.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Test de Swerve : chat d’histoires et de personnages IA sur iPhone",
-    "excerpt": "Test de Swerve AI sur iPhone : appli gratuite avec achats intégrés, classement 18+, ce que dit l’avis de confidentialité et statut d’Android et du web.",
+    "title": "Test de Swerve : chat d’histoires et de personnages IA sur iPhone et Android",
+    "excerpt": "Swerve AI dit avoir partagé des identifiants avec des régies publicitaires et ne nomme aucun fournisseur d’IA. Âge, prix, Android et alternatives.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
-    "title": "Swerveレビュー：iPhone向けAIストーリー＆キャラクターチャット",
-    "excerpt": "Swerveのレビュー。AIキャラクターとのチャットとインタラクティブなストーリーを楽しめる無料のiPhoneアプリ。アプリ内課金、18+、クラウド、プライバシー、ローカルの代替も紹介。",
+    "title": "Swerveレビュー：iPhone・Android向けAIストーリー＆キャラクターチャット",
+    "excerpt": "Swerve AIは識別子を広告ネットワークと共有したと通知に記載し、AI提供元は示していません。年齢制限、料金、Android版、代替ツールを紹介します。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
-    "title": "Swerve评测：面向iPhone的AI故事与角色聊天应用",
-    "excerpt": "Swerve评测：免费的iPhone应用，支持AI角色聊天与互动故事。含应用内购买、18+分级、云端服务、隐私声明、局限性，以及可本地运行的角色扮演替代品。",
+    "title": "Swerve评测：面向iPhone和Android的AI故事与角色聊天应用",
+    "excerpt": "Swerve AI 的隐私声明称曾向广告网络共享标识符，且未说明 AI 提供方。本页说明年龄分级、价格、官方 Android 应用以及本地替代方案。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
-    "title": "Reseña de Swerve: chat de historias y personajes con IA para iPhone",
-    "excerpt": "Reseña de Swerve AI para iPhone: qué es, descarga gratis con compras en la app, clasificación 18+, qué dice su aviso de privacidad y si hay Android.",
+    "title": "Reseña de Swerve: chat de historias y personajes con IA para iPhone y Android",
+    "excerpt": "Swerve AI dice que compartió identificadores con redes de anuncios y no nombra proveedor de IA. Edad, precios, app de Android y alternativas locales.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
-    "title": "Análise do Swerve: chat de histórias e personagens com IA para iPhone",
-    "excerpt": "Análise do Swerve: app gratuito para iPhone de chat com personagens de IA e histórias ramificadas. Compras no app, 18+, nuvem, privacidade, alternativas.",
+    "title": "Análise do Swerve: chat de histórias e personagens com IA para iPhone e Android",
+    "excerpt": "O Swerve AI diz ter compartilhado identificadores com redes de anúncios e não cita provedor de IA. Idade, preços, app Android e alternativas locais.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
-    "title": "مراجعة Swerve: دردشة قصص وشخصيات بالذكاء الاصطناعي على iPhone",
-    "excerpt": "مراجعة Swerve: تطبيق iPhone مجاني للدردشة مع شخصيات الذكاء الاصطناعي وقصص متفرعة. مشتريات داخل التطبيق وتصنيف +18 وخدمة سحابية وخصوصية وبدائل محلية.",
+    "title": "مراجعة Swerve: دردشة قصص وشخصيات بالذكاء الاصطناعي على iPhone وAndroid",
+    "excerpt": "يذكر Swerve AI أنه شارك معرّفات مع شبكات إعلانية، ولا يسمّي مزوّدًا للذكاء الاصطناعي. العمر والأسعار وتطبيق أندرويد وبدائل محلية.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
-    "title": "Swerve 리뷰: iPhone용 AI 스토리·캐릭터 채팅 앱",
-    "excerpt": "Swerve 리뷰: AI 캐릭터 채팅과 인터랙티브 스토리를 제공하는 무료 iPhone 앱. 인앱 결제, 18+ 등급, 클라우드 서비스, 개인정보 고지, 한계, 로컬 대안을 정리했습니다.",
+    "title": "Swerve 리뷰: iPhone·Android용 AI 스토리·캐릭터 채팅 앱",
+    "excerpt": "Swerve AI는 식별자를 광고 네트워크와 공유했다고 고지하며 AI 제공업체는 밝히지 않습니다. 연령 등급, 가격, Android 앱, 대안을 안내합니다.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/swerve-ai-review",
     "cluster": "power-local-llm"
   },
@@ -43177,7 +43744,7 @@
     "title": "Outlier Review: Local AI Chat and Coding App for Mac",
     "excerpt": "Outlier review: app that runs open AI models locally for chat and coding on Apple-silicon Macs and Windows. Free tier, one-time Pro licence. Privacy.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43186,7 +43753,7 @@
     "title": "Outlier Test: Lokale KI für Chat und Code auf dem Mac",
     "excerpt": "Outlier im Test: App führt offene KI-Modelle lokal für Chat und Code aus, auf Apple-Silicon-Macs und unter Windows. Gratis-Stufe, Pro als Einmalkauf.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/de/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43195,7 +43762,7 @@
     "title": "Test d’Outlier : IA locale pour discuter et coder sur Mac",
     "excerpt": "Test d’Outlier : app qui exécute des modèles d’IA en local pour discuter et coder sur Mac Apple silicon et Windows. Offre gratuite, Pro en achat unique.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/fr/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43204,7 +43771,7 @@
     "title": "Outlierレビュー：MacでローカルAIチャットとコーディング",
     "excerpt": "OutlierレビューはApple silicon MacとWindowsでAIモデルをローカル実行するアプリを解説します。無料版あり、Proは買い切り。通信内容と代替アプリも紹介。",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/ja/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43213,7 +43780,7 @@
     "title": "Outlier 评测：在 Mac 上本地运行的 AI 聊天与编程应用",
     "excerpt": "Outlier 评测：一款在 Apple 芯片 Mac 和 Windows 上本地运行开放 AI 模型的应用，支持聊天与编程。提供免费版，Pro 版一次性购买。本文介绍联网情况与替代方案。",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/zh/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43222,7 +43789,7 @@
     "title": "Reseña de Outlier: IA local para chat y código en Mac",
     "excerpt": "Reseña de Outlier: app que ejecuta modelos de IA en local para chat y código en Mac con Apple silicon y Windows. Plan gratis, Pro de pago único. Privacidad.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/es/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43231,7 +43798,7 @@
     "title": "Análise do Outlier: IA local para chat e código no Mac",
     "excerpt": "Análise do Outlier: app que roda modelos de IA localmente para chat e código em Macs com Apple silicon e Windows. Plano grátis, Pro com pagamento único.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/pt/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43240,7 +43807,7 @@
     "title": "مراجعة Outlier: محادثة وبرمجة بذكاء اصطناعي محلي على Mac",
     "excerpt": "مراجعة Outlier: تطبيق يشغّل نماذج ذكاء اصطناعي محليًا للمحادثة والبرمجة على Mac بشرائح Apple وعلى Windows. خطة مجانية ونسخة Pro بدفعة واحدة. الخصوصية.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/ar/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -43249,7 +43816,7 @@
     "title": "Outlier 리뷰: Mac에서 실행하는 로컬 AI 채팅·코딩 앱",
     "excerpt": "Outlier 리뷰: 공개 AI 모델을 Apple silicon Mac과 Windows에서 로컬로 실행하는 채팅·코딩 앱입니다. 무료 버전과 1회 구매 Pro. 통신 내용과 대안을 정리했습니다.",
     "publishDate": "2026-12-10",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-25",
     "url": "/ko/power-local-llm/outlier-review",
     "cluster": "power-local-llm"
   },
@@ -56783,81 +57350,81 @@
   {
     "lang": "en",
     "title": "Strata Review: A 125B-Parameter Open Model on a Gaming PC",
-    "excerpt": "Strata review: free, MIT-licensed engine and app that runs a 125B open model on a gaming PC. Requirements, installers, local API and unverified claims.",
+    "excerpt": "Strata’s Windows installer is unsigned, and its chat agent reads files without asking. What to check first, memory needs by model and alternatives.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Strata-Rezension: Ein Open-Modell mit 125B Parametern auf dem Gaming-PC",
-    "excerpt": "Strata-Rezension: kostenlose MIT-Engine und App, die ein 125B-Open-Modell auf dem Gaming-PC ausführt. Anforderungen, Installer, lokale API, offene Punkte.",
+    "excerpt": "Der Windows-Installer von Strata ist unsigniert, und der Chat-Agent liest Dateien ohne Rückfrage. Was vorab zu prüfen ist, Speicherbedarf, Alternativen.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Test de Strata : un modèle ouvert de 125B sur un PC de jeu",
-    "excerpt": "Test de Strata : application gratuite sous licence MIT qui fait tourner un modèle ouvert de 125B sur un PC de jeu. Prérequis, API locale, zones d’ombre.",
+    "excerpt": "L’installateur Windows de Strata n’est pas signé et son agent de chat lit des fichiers sans demander. À vérifier avant, mémoire par modèle, alternatives.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Strataレビュー：ゲーミングPCで動く125Bパラメータのオープンモデル",
-    "excerpt": "Strataのレビュー：125BのオープンモデルをゲーミングPCで動かす無料のMITライセンス製アプリ。必要環境、インストーラー、ローカルAPI、未確認の点を解説します。",
+    "excerpt": "StrataのWindows版インストーラーは未署名で、チャットエージェントは確認なしにファイルを読みます。事前確認の要点、モデル別メモリ、代替候補を紹介します。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Strata 评测：在游戏电脑上运行 125B 参数开源模型",
-    "excerpt": "Strata 评测：免费、MIT 许可的引擎与应用，可在游戏电脑上运行 125B 开源模型。涵盖配置要求、安装包、本地 API 及未核实的说法。",
+    "excerpt": "Strata 的 Windows 安装包未签名，其聊天代理读取文件时不会询问。本页介绍安装前应检查的事项、各模型所需内存，以及 Ollama 等替代方案。",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de Strata: un modelo abierto de 125B en un PC gamer",
-    "excerpt": "Reseña de Strata: motor y app gratuitos con licencia MIT que ejecutan un modelo abierto de 125B en un PC gamer. Requisitos, instaladores, API local, dudas.",
+    "excerpt": "El instalador de Strata para Windows no está firmado y su agente de chat lee archivos sin preguntar. Qué revisar antes, memoria por modelo y alternativas.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise do Strata: um modelo aberto de 125B parâmetros em um PC gamer",
-    "excerpt": "Análise do Strata: app gratuito com licença MIT que roda um modelo aberto de 125B em PC gamer. Requisitos, instaladores, API local e dúvidas em aberto.",
+    "excerpt": "O instalador do Strata para Windows não é assinado e o agente de chat lê arquivos sem perguntar. O que checar antes, memória por modelo e alternativas.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Strata: نموذج مفتوح بـ 125 مليار معامل على حاسوب ألعاب",
-    "excerpt": "مراجعة Strata: محرك وتطبيق مجاني برخصة MIT يشغّل نموذجًا مفتوحًا بـ 125B على حاسوب ألعاب. المتطلبات وواجهة API المحلية وادعاءات لم يُتحقق منها.",
+    "excerpt": "مثبّت Strata على Windows غير موقّع، ووكيل المحادثة يقرأ الملفات دون استئذان. ما يجب فحصه أولًا، والذاكرة لكل نموذج، والبدائل.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Strata 리뷰: 게이밍 PC에서 125B 파라미터 오픈 모델 실행",
-    "excerpt": "Strata 리뷰: 게이밍 PC에서 125B 오픈 모델을 실행하는 무료 MIT 라이선스 앱. 요구 사양, 설치 파일, 로컬 API, 확인하지 못한 주장을 정리했습니다.",
+    "excerpt": "Strata의 Windows 설치 파일은 서명되지 않았고 채팅 에이전트는 묻지 않고 파일을 읽습니다. 설치 전 확인 사항, 모델별 메모리, 대안을 정리했습니다.",
     "publishDate": "2026-10-23",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/strata-review",
     "cluster": "power-local-llm"
   },
@@ -65855,81 +66422,81 @@
   {
     "lang": "en",
     "title": "tgpt Review: AI in Your Terminal, No API Key Required",
-    "excerpt": "tgpt is a free, open-source terminal AI chat tool with no login or API key by default. How it works, how to install it, and how to fix common errors.",
+    "excerpt": "tgpt needs no API key because your prompts go to opencode.ai on a shared public key. That default broke in September 2026. Local alternatives inside.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "tgpt Review: KI in Ihrem Terminal, ohne API-Schlüssel",
-    "excerpt": "tgpt ist ein kostenloses, quelloffenes KI-Chat-Tool fürs Terminal, standardmäßig ohne Login und API-Key. So funktioniert es, so installieren Sie es, so beheben Sie Fehler.",
+    "excerpt": "tgpt braucht keinen API-Key, weil Ihre Prompts mit einem gemeinsamen Schlüssel an opencode.ai gehen. Dieser Standard fiel im September 2026 aus.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "tgpt : l'IA dans votre terminal, sans clé API",
-    "excerpt": "tgpt est un outil de chat IA gratuit et open source pour le terminal, sans connexion ni clé API par défaut. Fonctionnement, installation et correction des erreurs courantes.",
+    "excerpt": "tgpt ne demande pas de clé API car vos prompts partent vers opencode.ai avec une clé publique partagée. Ce mode est tombé en panne en septembre 2026.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "tgptレビュー：APIキー不要でターミナルにAIを",
-    "excerpt": "tgpt はターミナルで使える無料のオープンソースAIチャットツールで、標準ではログインもAPIキーも不要です。仕組み、インストール方法、よくあるエラーの対処法を解説します。",
+    "excerpt": "tgptがAPIキー不要なのは、入力が共有の公開キーでopencode.aiに送られるためです。この既定の方式は2026年9月に一度使えなくなりました。ローカルの代替も紹介します。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "tgpt评测：终端里的AI，无需API密钥",
-    "excerpt": "tgpt 是一款免费开源的终端 AI 聊天工具，默认无需登录和 API 密钥。了解它的工作原理、安装方法以及常见错误的解决办法。",
+    "excerpt": "tgpt 无需 API 密钥，是因为你的提示词会用共享的公开密钥发送到 opencode.ai。这一默认方式曾在 2026 年 9 月失效。页面附本地替代方案。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "tgpt: IA en tu terminal, sin necesidad de clave API",
-    "excerpt": "tgpt es una herramienta de chat con IA gratuita y de código abierto para la terminal, sin inicio de sesión ni clave API por defecto. Cómo funciona, cómo instalarla y cómo corregir errores.",
+    "excerpt": "tgpt no pide clave API porque tus prompts van a opencode.ai con una clave pública compartida. Ese modo falló en septiembre de 2026. Mira alternativas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "tgpt: IA no seu terminal, sem precisar de chave de API",
-    "excerpt": "tgpt é uma ferramenta de chat com IA gratuita e de código aberto para o terminal, sem login nem chave de API por padrão. Como funciona, como instalar e como corrigir erros.",
+    "excerpt": "O tgpt não pede chave de API porque seus prompts vão para o opencode.ai com uma chave pública compartilhada. Esse modo falhou em setembro de 2026.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة tgpt: ذكاء اصطناعي في طرفيتك دون الحاجة إلى مفتاح API",
-    "excerpt": "tgpt أداة دردشة بالذكاء الاصطناعي مجانية ومفتوحة المصدر للطرفية، دون تسجيل دخول أو مفتاح API افتراضيًا. كيف تعمل وكيف تثبّتها وكيف تعالج الأخطاء الشائعة.",
+    "excerpt": "لا يطلب tgpt مفتاح API لأن طلباتك تُرسل إلى opencode.ai بمفتاح عام مشترك. توقف هذا الوضع في سبتمبر 2026. البدائل المحلية في الصفحة.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "tgpt 리뷰: API 키 없이 터미널에서 사용하는 AI",
-    "excerpt": "tgpt는 기본적으로 로그인과 API 키가 필요 없는 무료 오픈소스 터미널 AI 채팅 도구입니다. 작동 방식, 설치 방법, 자주 겪는 오류 해결법을 안내합니다.",
+    "excerpt": "tgpt에 API 키가 필요 없는 이유는 입력이 공용 키로 opencode.ai에 전송되기 때문입니다. 이 기본 방식은 2026년 9월에 한 번 멈췄습니다. 로컬 대안도 안내합니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-12-12",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/tgpt-review",
     "cluster": "power-local-llm"
   },
@@ -67072,7 +67639,7 @@
     "title": "Rakugo Review: Roleplay Chat in the Browser for SillyTavern Cards",
     "excerpt": "Rakugo review: browser roleplay app that reads SillyTavern cards. Free replies, your own API key or model server, what stays on your device, and limits.",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67081,7 +67648,7 @@
     "title": "Rakugo im Test-Überblick: Rollenspiel-Chat im Browser für SillyTavern-Karten",
     "excerpt": "Rakugo: Rollenspiel-App im Browser, die SillyTavern-Karten liest. Freie Antworten, eigener API-Schlüssel oder Modellserver, Daten auf dem Gerät, Grenzen.",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67090,7 +67657,7 @@
     "title": "Rakugo : le jeu de rôle dans le navigateur avec des cartes SillyTavern",
     "excerpt": "Rakugo : jeu de rôle dans le navigateur qui lit les cartes SillyTavern. Réponses gratuites, votre clé API ou votre serveur, données locales et limites.",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67099,7 +67666,7 @@
     "title": "Rakugoレビュー：SillyTavernのカードをブラウザで使うロールプレイチャット",
     "excerpt": "SillyTavernのカードを読み込めるブラウザ版ロールプレイアプリRakugo。無料返信、自分のAPIキーやサーバー、端末内保存と制限を解説します。",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67108,7 +67675,7 @@
     "title": "Rakugo评测：在浏览器中使用SillyTavern角色卡的角色扮演聊天",
     "excerpt": "Rakugo是可读取SillyTavern角色卡的浏览器角色扮演应用。介绍免费回复、自带API密钥或模型服务器、本机存储内容以及主要限制。",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67117,7 +67684,7 @@
     "title": "Rakugo: chat de rol en el navegador para tarjetas de SillyTavern",
     "excerpt": "Rakugo: rol en el navegador que lee tarjetas de SillyTavern. Respuestas gratis, tu clave API o tu servidor, datos en tu dispositivo y límites.",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67126,7 +67693,7 @@
     "title": "Rakugo: chat de roleplay no navegador para cartões do SillyTavern",
     "excerpt": "Rakugo: roleplay no navegador que lê cartões do SillyTavern. Respostas grátis, sua chave de API ou seu servidor, dados no aparelho e limites.",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67135,7 +67702,7 @@
     "title": "مراجعة Rakugo: دردشة لعب أدوار في المتصفح تقرأ بطاقات SillyTavern",
     "excerpt": "Rakugo تطبيق لعب أدوار في المتصفح يقرأ بطاقات SillyTavern. ردود مجانية، ومفتاح API أو خادم خاص، وما يبقى على جهازك، وأهم القيود.",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -67144,7 +67711,7 @@
     "title": "Rakugo 리뷰: SillyTavern 카드를 쓰는 브라우저 롤플레이 채팅",
     "excerpt": "SillyTavern 카드를 읽는 브라우저 롤플레이 앱 Rakugo. 무료 답변, 내 API 키나 모델 서버, 기기에 남는 데이터와 제한을 정리했습니다.",
     "publishDate": "2026-12-16",
-    "dateModified": "2026-12-16",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/rakugo-review",
     "cluster": "power-local-llm"
   },
@@ -69176,81 +69743,81 @@
   {
     "lang": "en",
     "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111 Fork",
-    "excerpt": "Stable Diffusion WebUI Forge is a free AGPL-3.0 AUTOMATIC1111 fork. Install steps, VRAM by GPU, no update since 2025, plus the Neo and reForge forks.",
+    "excerpt": "Forge has had no update since 2025, and an RTX 5080 startup issue is still open. Which maintained fork to check, known limits and alternatives inside.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Stable Diffusion WebUI Forge Review: AUTOMATIC1111-Fork",
-    "excerpt": "Stable Diffusion WebUI Forge ist ein freier AGPL-3.0-Fork von AUTOMATIC1111: Installation, VRAM nach GPU, kein Update seit 2025, dazu Neo und reForge.",
+    "excerpt": "Seit 2025 gab es kein Forge-Update, und ein Startproblem mit der RTX 5080 ist noch offen. Welchen Fork Sie prüfen sollten, Grenzen und Alternativen.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/de/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Stable Diffusion WebUI Forge Avis : le fork d'AUTOMATIC1111",
-    "excerpt": "Stable Diffusion WebUI Forge est un fork libre d'AUTOMATIC1111 (AGPL-3.0) : installation, VRAM par GPU, sans mise à jour depuis 2025, forks Neo, reForge.",
+    "excerpt": "Aucune mise à jour de Forge depuis 2025 et un problème de démarrage avec la RTX 5080 reste ouvert. Quel fork vérifier, les limites et les alternatives.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/fr/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Stable Diffusion WebUI Forgeレビュー：AUTOMATIC1111フォーク",
-    "excerpt": "Stable Diffusion WebUI ForgeはAUTOMATIC1111のAGPL-3.0フォークです。導入手順、GPU別VRAM目安、2025年以降更新なしの状況、NeoとreForgeを解説します。",
+    "excerpt": "Forgeは2025年以降更新がなく、RTX 5080で起動できない報告も未解決のままです。確認すべきフォーク、知られている制限、代替ツールを紹介します。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ja/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Stable Diffusion WebUI Forge评测：AUTOMATIC1111分支",
-    "excerpt": "Stable Diffusion WebUI Forge是AUTOMATIC1111的AGPL-3.0分支。含安装步骤、按显卡划分的VRAM参考、2025年以来无更新的状态，以及 Neo、reForge 分支。",
+    "excerpt": "Forge 自 2025 年以来没有更新，RTX 5080 的启动问题至今未关闭。本页说明该查看哪个分支、有哪些已知限制，以及可以考虑的替代工具。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/zh/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Stable Diffusion WebUI Forge, análisis: el fork de AUTOMATIC1111",
-    "excerpt": "Stable Diffusion WebUI Forge es un fork libre de AUTOMATIC1111 (AGPL-3.0): instalación, VRAM según la GPU, sin actualizar desde 2025, forks Neo, reForge.",
+    "excerpt": "Forge no se actualiza desde 2025 y sigue abierto un fallo de arranque con la RTX 5080. Qué fork mirar, sus límites y las alternativas disponibles.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/es/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Stable Diffusion WebUI Forge: análise do fork do AUTOMATIC1111",
-    "excerpt": "Stable Diffusion WebUI Forge é um fork livre do AUTOMATIC1111 (AGPL-3.0): instalação, VRAM por GPU, sem atualização desde 2025, forks Neo e reForge.",
+    "excerpt": "O Forge não é atualizado desde 2025 e um erro de inicialização com a RTX 5080 segue aberto. Qual fork conferir, os limites e as alternativas.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/pt/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Stable Diffusion WebUI Forge: نسخة متفرعة من AUTOMATIC1111",
-    "excerpt": "Stable Diffusion WebUI Forge فرع مجاني من AUTOMATIC1111 برخصة AGPL-3.0. خطوات التثبيت وVRAM حسب GPU، ولا تحديث منذ 2025، مع فرعي Neo وreForge.",
+    "excerpt": "لم يُحدَّث Forge منذ 2025، وما زالت مشكلة تشغيل مع RTX 5080 مفتوحة. أي تفرّع تفحصه، وما الحدود المعروفة، وما البدائل المتاحة لك.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ar/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Stable Diffusion WebUI Forge 리뷰: AUTOMATIC1111 포크",
-    "excerpt": "Stable Diffusion WebUI Forge는 AUTOMATIC1111의 AGPL-3.0 포크입니다. 설치 방법, GPU별 VRAM, 2025년 이후 업데이트 없음, Neo·reForge.",
+    "excerpt": "Forge는 2025년 이후 업데이트가 없고 RTX 5080 실행 문제도 아직 열려 있습니다. 확인할 포크, 알려진 제한, 대안 도구를 안내합니다.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-24",
     "url": "/ko/power-local-llm/stable-diffusion-forge-review",
     "cluster": "power-local-llm"
   },
@@ -98338,7 +98905,7 @@
     "title": "Best Zigbee & Thread USB Dongles for Home Assistant (2026)",
     "excerpt": "Best Zigbee and Thread USB dongles for Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE coordinators, current prices, and which one to buy.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98347,7 +98914,7 @@
     "title": "Die besten Zigbee- & Thread-USB-Dongles für Home Assistant (2026)",
     "excerpt": "Die besten Zigbee- und Thread-USB-Dongles für Home Assistant (2026): ZBT-2 vs. SONOFF vs. ConBee III vs. Ethernet/PoE-Koordinatoren, aktuelle Preise und Kaufempfehlung.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/de/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98356,7 +98923,7 @@
     "title": "Meilleurs dongles USB Zigbee & Thread pour Home Assistant (2026)",
     "excerpt": "Meilleurs dongles USB Zigbee et Thread pour Home Assistant (2026) : ZBT-2 vs SONOFF vs ConBee III vs coordinateurs Ethernet/PoE, prix actuels et lequel acheter.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/fr/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98365,7 +98932,7 @@
     "title": "Home Assistant向け最良のZigbee & Thread USBドングル(2026年版)",
     "excerpt": "Home Assistant向け最良のZigbee・Thread USBドングル(2026年版):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoEコーディネーター比較、現在の価格とおすすめ。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ja/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98374,7 +98941,7 @@
     "title": "Home Assistant最佳Zigbee与Thread USB加密狗指南(2026年)",
     "excerpt": "Home Assistant最佳Zigbee与Thread USB加密狗(2026年):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE协调器对比,当前价格与购买建议。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/zh/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98383,7 +98950,7 @@
     "title": "Los mejores dongles USB Zigbee y Thread para Home Assistant (2026)",
     "excerpt": "Los mejores dongles USB Zigbee y Thread para Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordinadores Ethernet/PoE, precios actuales y cuál comprar.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/es/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98392,7 +98959,7 @@
     "title": "Melhores dongles USB Zigbee e Thread para o Home Assistant (2026)",
     "excerpt": "Melhores dongles USB Zigbee e Thread para o Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordenadores Ethernet/PoE, preços atuais e qual comprar.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/pt/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98401,7 +98968,7 @@
     "title": "أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026)",
     "excerpt": "أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026): مقارنة ZBT-2 مقابل SONOFF مقابل ConBee III مقابل منسقات Ethernet/PoE، الأسعار الحالية وما الذي يجب شراؤه.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ar/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
@@ -98410,7 +98977,7 @@
     "title": "Home Assistant를 위한 최고의 Zigbee & Thread USB 동글(2026년)",
     "excerpt": "Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글(2026년): ZBT-2 대 SONOFF 대 ConBee III 대 Ethernet/PoE 코디네이터 비교, 현재 가격 및 구매 추천.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-11",
+    "dateModified": "2026-12-24",
     "url": "/ko/smart-home/best-zigbee-thread-dongles-2027",
     "cluster": "smart-home"
   },
