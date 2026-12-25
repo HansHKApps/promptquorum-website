@@ -101,7 +101,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Translation',
       subs: ['translation'],
       article: 'local-ai-translation-apps-compared',
-      tools: ['gamestringer', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it', 'lunatranslator', 'easydict', 'kiss-translator', 'pdfmathtranslate'],
+      tools: ['gamestringer', 'manga-image-translator', 'immersive-translate', 'libretranslate', 'lingarr', 'linguister', 'rssbox', 'read-frog', 'koharu', 'esearch', 'stranslate', 'translate-it', 'lunatranslator', 'easydict', 'kiss-translator', 'pdfmathtranslate'],
       labelKey: 'segTranslation',
       attributes: [
         { key: 'localEngine', label: 'Local translation option', kind: 'boolean' },
@@ -134,7 +134,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Cameras and smart home',
       subs: ['security-cameras-nvr'],
       article: 'local-ai-camera-smart-home-compared',
-      tools: ['blue-iris', 'frigate', 'scrypted', 'llm-vision', 'viseron', 'zoneminder'],
+      tools: ['blue-iris', 'clearcam', 'frigate', 'scrypted', 'llm-vision', 'viseron', 'zoneminder'],
       labelKey: 'segCameras',
       attributes: [
         { key: 'objectDetection', label: 'Built-in object detection', kind: 'boolean' },

@@ -987,6 +987,37 @@ import { app as app_arcreel } from './apps/arcreel'
 import { app as app_open_multi_agent } from './apps/open-multi-agent'
 import { app as app_dossier } from './apps/dossier'
 import { app as app_autorag } from './apps/autorag'
+import { app as app_lean_ctx } from './apps/lean-ctx'
+import { app as app_reme } from './apps/reme'
+import { app as app_memmachine } from './apps/memmachine'
+import { app as app_mcp_memory_service } from './apps/mcp-memory-service'
+import { app as app_ctranslate2 } from './apps/ctranslate2'
+import { app as app_fastflowlm } from './apps/fastflowlm'
+import { app as app_roboflow_inference } from './apps/roboflow-inference'
+import { app as app_mercury_agent } from './apps/mercury-agent'
+import { app as app_nanocoder } from './apps/nanocoder'
+import { app as app_zoo_code } from './apps/zoo-code'
+import { app as app_paca } from './apps/paca'
+import { app as app_future_agi } from './apps/future-agi'
+import { app as app_langwatch } from './apps/langwatch'
+import { app as app_openlit } from './apps/openlit'
+import { app as app_nono } from './apps/nono'
+import { app as app_whispering } from './apps/whispering'
+import { app as app_openless } from './apps/openless'
+import { app as app_freeflow } from './apps/freeflow'
+import { app as app_openoats } from './apps/openoats'
+import { app as app_morphik_core } from './apps/morphik-core'
+import { app as app_vexa } from './apps/vexa'
+import { app as app_bionic_gpt } from './apps/bionic-gpt'
+import { app as app_ltx_desktop } from './apps/ltx-desktop'
+import { app as app_mike } from './apps/mike'
+import { app as app_lichtfeld_studio } from './apps/lichtfeld-studio'
+import { app as app_clearcam } from './apps/clearcam'
+import { app as app_manga_image_translator } from './apps/manga-image-translator'
+import { app as app_openutau } from './apps/openutau'
+import { app as app_autosubs } from './apps/autosubs'
+import { app as app_neuralnote } from './apps/neuralnote'
+import { app as app_vieneu_tts } from './apps/vieneu-tts'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1962,6 +1993,37 @@ export const localAiApps: ToolRecord[] = [
   app_open_multi_agent,
   app_dossier,
   app_autorag,
+  app_lean_ctx,
+  app_reme,
+  app_memmachine,
+  app_mcp_memory_service,
+  app_ctranslate2,
+  app_fastflowlm,
+  app_roboflow_inference,
+  app_mercury_agent,
+  app_nanocoder,
+  app_zoo_code,
+  app_paca,
+  app_future_agi,
+  app_langwatch,
+  app_openlit,
+  app_nono,
+  app_whispering,
+  app_openless,
+  app_freeflow,
+  app_openoats,
+  app_morphik_core,
+  app_vexa,
+  app_bionic_gpt,
+  app_ltx_desktop,
+  app_mike,
+  app_lichtfeld_studio,
+  app_clearcam,
+  app_manga_image_translator,
+  app_openutau,
+  app_autosubs,
+  app_neuralnote,
+  app_vieneu_tts,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

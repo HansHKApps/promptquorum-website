@@ -4853,5 +4853,160 @@
     "cluster": "power-local-llm",
     "urlSlug": "autorag-review",
     "url": "/power-local-llm/autorag-review"
+  },
+  "lean-ctx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lean-ctx-review",
+    "url": "/power-local-llm/lean-ctx-review"
+  },
+  "reme": {
+    "cluster": "power-local-llm",
+    "urlSlug": "reme-review",
+    "url": "/power-local-llm/reme-review"
+  },
+  "memmachine": {
+    "cluster": "power-local-llm",
+    "urlSlug": "memmachine-review",
+    "url": "/power-local-llm/memmachine-review"
+  },
+  "mcp-memory-service": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mcp-memory-service-review",
+    "url": "/power-local-llm/mcp-memory-service-review"
+  },
+  "ctranslate2": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ctranslate2-review",
+    "url": "/power-local-llm/ctranslate2-review"
+  },
+  "fastflowlm": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fastflowlm-review",
+    "url": "/power-local-llm/fastflowlm-review"
+  },
+  "roboflow-inference": {
+    "cluster": "power-local-llm",
+    "urlSlug": "roboflow-inference-review",
+    "url": "/power-local-llm/roboflow-inference-review"
+  },
+  "mercury-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mercury-agent-review",
+    "url": "/power-local-llm/mercury-agent-review"
+  },
+  "nanocoder": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nanocoder-review",
+    "url": "/power-local-llm/nanocoder-review"
+  },
+  "zoo-code": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zoo-code-review",
+    "url": "/power-local-llm/zoo-code-review"
+  },
+  "paca": {
+    "cluster": "power-local-llm",
+    "urlSlug": "paca-review",
+    "url": "/power-local-llm/paca-review"
+  },
+  "future-agi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "future-agi-review",
+    "url": "/power-local-llm/future-agi-review"
+  },
+  "langwatch": {
+    "cluster": "power-local-llm",
+    "urlSlug": "langwatch-review",
+    "url": "/power-local-llm/langwatch-review"
+  },
+  "openlit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openlit-review",
+    "url": "/power-local-llm/openlit-review"
+  },
+  "nono": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nono-review",
+    "url": "/power-local-llm/nono-review"
+  },
+  "whispering": {
+    "cluster": "power-local-llm",
+    "urlSlug": "whispering-review",
+    "url": "/power-local-llm/whispering-review"
+  },
+  "openless": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openless-review",
+    "url": "/power-local-llm/openless-review"
+  },
+  "freeflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "freeflow-review",
+    "url": "/power-local-llm/freeflow-review"
+  },
+  "openoats": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openoats-review",
+    "url": "/power-local-llm/openoats-review"
+  },
+  "morphik-core": {
+    "cluster": "power-local-llm",
+    "urlSlug": "morphik-core-review",
+    "url": "/power-local-llm/morphik-core-review"
+  },
+  "vexa": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vexa-review",
+    "url": "/power-local-llm/vexa-review"
+  },
+  "bionic-gpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bionic-gpt-review",
+    "url": "/power-local-llm/bionic-gpt-review"
+  },
+  "ltx-desktop": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ltx-desktop-review",
+    "url": "/power-local-llm/ltx-desktop-review"
+  },
+  "mike": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mike-review",
+    "url": "/power-local-llm/mike-review"
+  },
+  "lichtfeld-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lichtfeld-studio-review",
+    "url": "/power-local-llm/lichtfeld-studio-review"
+  },
+  "clearcam": {
+    "cluster": "power-local-llm",
+    "urlSlug": "clearcam-review",
+    "url": "/power-local-llm/clearcam-review"
+  },
+  "manga-image-translator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "manga-image-translator-review",
+    "url": "/power-local-llm/manga-image-translator-review"
+  },
+  "openutau": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openutau-review",
+    "url": "/power-local-llm/openutau-review"
+  },
+  "autosubs": {
+    "cluster": "power-local-llm",
+    "urlSlug": "autosubs-review",
+    "url": "/power-local-llm/autosubs-review"
+  },
+  "neuralnote": {
+    "cluster": "power-local-llm",
+    "urlSlug": "neuralnote-review",
+    "url": "/power-local-llm/neuralnote-review"
+  },
+  "vieneu-tts": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vieneu-tts-review",
+    "url": "/power-local-llm/vieneu-tts-review"
   }
 }
