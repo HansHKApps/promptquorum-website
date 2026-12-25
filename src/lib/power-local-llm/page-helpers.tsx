@@ -791,6 +791,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'lunargate-review',
+      'fed-biomed-review',
+      'appfl-review',
       'inference-gateway-review',
       'llmkube-review',
       'olla-review',
@@ -954,6 +957,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'paperwise-review',
+      'doc-haus-review',
       'stella-review',
       'synaplan-review',
       'lollms-webui-review',
@@ -1019,6 +1024,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'forge-orchestrator-review',
       'specstory-review',
       'lithe-review',
       'repomix-review',
@@ -1070,6 +1076,13 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'eidon-ai-review',
+      'capka-review',
+      'taskyon-review',
+      'total-agent-memory-review',
+      'nextcloud-assistant-review',
+      'swarm-workspace-manager-review',
+      'jenny-review',
       'claude-command-center-review',
       'my-virtual-office-review',
       'bankmcp-review',
@@ -1227,6 +1240,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-rose-50 text-rose-700 border-rose-200',
     colorDot: 'bg-rose-400',
     slugs: [
+      'front-porch-ai-review',
       'best-local-llm-creative-writing',
       'sillytavern-vs-agnai-vs-risuai-roleplay',
       'local-llm-prompts-for-fiction-writers',
@@ -1347,6 +1361,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'pretype-review',
+      'taskuary-review',
       'starcat-review',
       'orbi-review',
       'mattermost-agents-review',
@@ -1433,6 +1449,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'transcribe-offline-review',
+      'whisperstream-review',
+      'writher-review',
       'audiototext-review',
       'local-whisper-stt-comparison',
       'local-vision-models-llava-ollama-2026',

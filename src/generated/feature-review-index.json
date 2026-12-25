@@ -3413,5 +3413,100 @@
     "cluster": "power-local-llm",
     "urlSlug": "inference-gateway-review",
     "url": "/power-local-llm/inference-gateway-review"
+  },
+  "appfl": {
+    "cluster": "power-local-llm",
+    "urlSlug": "appfl-review",
+    "url": "/power-local-llm/appfl-review"
+  },
+  "forge-orchestrator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "forge-orchestrator-review",
+    "url": "/power-local-llm/forge-orchestrator-review"
+  },
+  "taskuary": {
+    "cluster": "power-local-llm",
+    "urlSlug": "taskuary-review",
+    "url": "/power-local-llm/taskuary-review"
+  },
+  "jenny": {
+    "cluster": "power-local-llm",
+    "urlSlug": "jenny-review",
+    "url": "/power-local-llm/jenny-review"
+  },
+  "swarm-workspace-manager": {
+    "cluster": "power-local-llm",
+    "urlSlug": "swarm-workspace-manager-review",
+    "url": "/power-local-llm/swarm-workspace-manager-review"
+  },
+  "nextcloud-assistant": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nextcloud-assistant-review",
+    "url": "/power-local-llm/nextcloud-assistant-review"
+  },
+  "writher": {
+    "cluster": "power-local-llm",
+    "urlSlug": "writher-review",
+    "url": "/power-local-llm/writher-review"
+  },
+  "fed-biomed": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fed-biomed-review",
+    "url": "/power-local-llm/fed-biomed-review"
+  },
+  "front-porch-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "front-porch-ai-review",
+    "url": "/power-local-llm/front-porch-ai-review"
+  },
+  "doc-haus": {
+    "cluster": "power-local-llm",
+    "urlSlug": "doc-haus-review",
+    "url": "/power-local-llm/doc-haus-review"
+  },
+  "total-agent-memory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "total-agent-memory-review",
+    "url": "/power-local-llm/total-agent-memory-review"
+  },
+  "paperwise": {
+    "cluster": "power-local-llm",
+    "urlSlug": "paperwise-review",
+    "url": "/power-local-llm/paperwise-review"
+  },
+  "taskyon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "taskyon-review",
+    "url": "/power-local-llm/taskyon-review"
+  },
+  "capka": {
+    "cluster": "power-local-llm",
+    "urlSlug": "capka-review",
+    "url": "/power-local-llm/capka-review"
+  },
+  "eidon-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "eidon-ai-review",
+    "url": "/power-local-llm/eidon-ai-review"
+  },
+  "pretype": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pretype-review",
+    "url": "/power-local-llm/pretype-review"
+  },
+  "lunargate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lunargate-review",
+    "url": "/power-local-llm/lunargate-review"
+  },
+  "whisperstream": {
+    "cluster": "power-local-llm",
+    "urlSlug": "whisperstream-review",
+    "url": "/power-local-llm/whisperstream-review"
+  },
+  "transcribe-offline": {
+    "cluster": "power-local-llm",
+    "urlSlug": "transcribe-offline-review",
+    "url": "/power-local-llm/transcribe-offline-review"
   }
 }

@@ -97,6 +97,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
       { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
       { label: 'SeekerClaw: Phone Agent with a Cloud Model or Your Own Server (Not Benchmarked)', anchor: '#seekerclaw' },
+      { label: 'Jenny: Phone Agent Whose GitHub APK Can Use Your Own Model Server (Not Benchmarked)', anchor: '#jenny' },
       { label: 'Android Fragmentation: Storage, RAM, and Background Limits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload and Termux Paths', anchor: '#sideload-paths' },
@@ -639,6 +640,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny: Phone Agent Whose GitHub APK Can Use Your Own Model Server (Not Benchmarked)',
+        content:
+          '**Jenny is a free, open-source AI agent for Android that keeps memory and files on the phone; [only the free GitHub APK can use a model server you run](https://jenny.flagdizero.com/docs/reference/local-models/), such as Ollama or LM Studio.** The app ships no model. It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+        items: [
+          '**Two builds, one name:** The [Google Play app of the same name](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=en) is a subscription with a 3-day trial and then a monthly plan. Its [privacy policy](https://jenny.flagdizero.com/play/privacy/en/) says requests go through the maker\'s server and a routing service to a zero-data-retention model provider.',
+          '**Where your text goes (GitHub build):** With your own server or your own API key, the model provider you choose receives messages, tool results and files the agent reads. The [privacy page](https://jenny.flagdizero.com/privacy/) says there is no Jenny account or server. Web searches go to Bing when the agent uses the search tool, and the app checks GitHub daily for updates.',
+          '**Before you connect a server:** The [local models guide](https://jenny.flagdizero.com/docs/reference/local-models/) says the full loop from a phone to your own server over your network with TLS has not been verified on a real device. The maker advises HTTPS for addresses other than the phone itself. We did not connect the app to any server.',
+          '**Safety:** The [security model](https://jenny.flagdizero.com/docs/internals/security-model/) says `python_exec` is not a sandbox, prompt injection is not solved and API keys are stored in plain text.',
+          '**Features listed by the maker:** On-device memory in Markdown, scheduled jobs, small apps built from a chat description, and use of other apps through an accessibility service on Android 14 or later.',
+          '**Install path and licence:** [Signed APK from GitHub](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest), about 82 MB, Android 8 or later; you sideload it. The APK is free; a hosted model provider may charge you. The code is AGPL-3.0, with name and mascot excluded. [Version 3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) was released on 18 December 2026; the last upstream update is dated 22 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the maker\'s documentation, privacy policies, source repository and store listing, read on 25 December 2026; PromptQuorum did not test Jenny on a phone. Full notes: [Jenny review](/power-local-llm/jenny-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android Fragmentation: Storage, RAM, and Background Limits',
@@ -923,6 +944,7 @@ snippetBlocks: [
       { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
       { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
       { label: 'SeekerClaw: Agent auf dem Smartphone mit Cloud-Modell oder eigenem Server (nicht gemessen)', anchor: '#seekerclaw' },
+      { label: 'Jenny: Smartphone-Agent, dessen GitHub-APK Ihren eigenen Modellserver nutzen kann (nicht gemessen)', anchor: '#jenny' },
       { label: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload- und Termux-Wege', anchor: '#sideload-paths' },
@@ -1464,6 +1486,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny: Smartphone-Agent, dessen GitHub-APK Ihren eigenen Modellserver nutzen kann (nicht gemessen)',
+        content:
+          '**Jenny ist ein kostenloser Open-Source-KI-Agent für Android, der Gedächtnis und Dateien auf dem Telefon speichert; [nur die freie GitHub-APK kann einen eigenen Modellserver nutzen](https://jenny.flagdizero.com/docs/reference/local-models/), etwa Ollama oder LM Studio.** Die App bringt kein Modell mit. Sie wurde nach dem Hauptvergleich ergänzt, steht daher nicht in der Vergleichstabelle und wurde von uns nicht auf unseren Testgeräten gemessen.',
+        items: [
+          '**Zwei Versionen, ein Name:** Die [gleichnamige Google-Play-App](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=de) ist ein Abo mit 3 Tagen Testzeit und danach einem Monatstarif. Laut ihrer [Datenschutzerklärung](https://jenny.flagdizero.com/play/privacy/en/) laufen Anfragen über den Server des Entwicklers und einen Vermittlungsdienst zu einem Modellanbieter ohne Datenspeicherung.',
+          '**Wohin Ihr Text geht (GitHub-Version):** Mit eigenem Server oder eigenem API-Schlüssel erhält der gewählte Modellanbieter Nachrichten, Werkzeugergebnisse und vom Agenten gelesene Dateien. Laut [Datenschutzseite](https://jenny.flagdizero.com/privacy/) gibt es kein Jenny-Konto und keinen Jenny-Server. Websuchen gehen an Bing, wenn der Agent das Suchwerkzeug nutzt, und die App prüft täglich bei GitHub auf Updates.',
+          '**Vor dem Verbinden eines Servers:** Laut [Anleitung für lokale Modelle](https://jenny.flagdizero.com/docs/reference/local-models/) ist der gesamte Weg vom Telefon zu einem eigenen Server im Netz mit TLS nicht auf einem echten Gerät verifiziert. Für andere Adressen als das Telefon selbst empfiehlt der Entwickler HTTPS. Wir haben die App mit keinem Server verbunden.',
+          '**Sicherheit:** Laut [Sicherheitsmodell](https://jenny.flagdizero.com/docs/internals/security-model/) ist `python_exec` keine Sandbox, Prompt Injection ist nicht gelöst und API-Schlüssel liegen im Klartext.',
+          '**Funktionen laut Entwickler:** Gedächtnis als Markdown auf dem Gerät, geplante Aufgaben, kleine Apps aus einer Beschreibung im Chat und das Bedienen anderer Apps über eine Bedienungshilfe ab Android 14.',
+          '**Installation und Lizenz:** [Signierte APK von GitHub](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest), etwa 82 MB, Android 8 oder neuer; Installation per Sideload. Die APK ist kostenlos; ein gehosteter Modellanbieter kann Kosten berechnen. Der Code steht unter AGPL-3.0, Name und Maskottchen sind ausgenommen. [Version 3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) erschien am 18. Dezember 2026; die letzte Aktualisierung im Projekt stammt vom 22. Dezember 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus Dokumentation, Datenschutzerklärungen, Quellcode-Repository und Store-Eintrag, gelesen am 25. Dezember 2026; PromptQuorum hat Jenny nicht auf einem Smartphone getestet. Mehr dazu: [Jenny im Check](/de/power-local-llm/jenny-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits',
@@ -1771,6 +1813,7 @@ snippetBlocks: [
       { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
       { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
       { label: 'SeekerClaw : agent sur le téléphone avec modèle cloud ou votre serveur (non mesuré)', anchor: '#seekerclaw' },
+      { label: 'Jenny : agent sur téléphone dont l’APK GitHub peut utiliser votre serveur de modèle (non mesuré)', anchor: '#jenny' },
       { label: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan', anchor: '#android-fragmentation' },
       { label: 'Intégration feuille de partage Android', anchor: '#share-sheet' },
       { label: 'Chemins de sideload et Termux : L\'avantage Android', anchor: '#sideload-paths' },
@@ -2312,6 +2355,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny : agent sur téléphone dont l’APK GitHub peut utiliser votre serveur de modèle (non mesuré)',
+        content:
+          '**Jenny est un agent IA gratuit et open source pour Android qui conserve mémoire et fichiers sur le téléphone ; [seul l’APK gratuit de GitHub peut utiliser un serveur de modèle que vous exploitez](https://jenny.flagdizero.com/docs/reference/local-models/), comme Ollama ou LM Studio.** L’application n’intègre aucun modèle. Ajoutée après la comparaison principale, elle ne figure pas dans le tableau comparatif et nous ne l’avons pas mesurée sur nos téléphones de test.',
+        items: [
+          '**Deux versions, un seul nom :** L’[application du même nom sur Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=fr) est un abonnement avec 3 jours d’essai puis une formule mensuelle. Sa [politique de confidentialité](https://jenny.flagdizero.com/play/privacy/en/) indique que les requêtes passent par le serveur du développeur et un service de routage vers un fournisseur de modèle sans conservation des données.',
+          '**Où va votre texte (version GitHub) :** Avec votre propre serveur ou votre propre clé API, le fournisseur de modèle choisi reçoit les messages, les résultats des outils et les fichiers lus par l’agent. La [page de confidentialité](https://jenny.flagdizero.com/privacy/) indique qu’il n’existe ni compte ni serveur Jenny. Les recherches web vont vers Bing quand l’agent utilise l’outil de recherche, et l’application vérifie chaque jour les mises à jour sur GitHub.',
+          '**Avant de connecter un serveur :** Le [guide des modèles locaux](https://jenny.flagdizero.com/docs/reference/local-models/) indique que le parcours complet entre un téléphone et votre serveur sur votre réseau avec TLS n’a pas été vérifié sur un appareil réel. Le développeur conseille HTTPS pour les adresses autres que le téléphone lui-même. Nous n’avons connecté l’application à aucun serveur.',
+          '**Sécurité :** Le [modèle de sécurité](https://jenny.flagdizero.com/docs/internals/security-model/) précise que `python_exec` n’est pas un bac à sable, que l’injection de prompt n’est pas résolue et que les clés API sont stockées en clair.',
+          '**Fonctions annoncées par le développeur :** Mémoire en Markdown sur l’appareil, tâches planifiées, petites applications créées à partir d’une description dans le chat, et utilisation d’autres applications via un service d’accessibilité à partir d’Android 14.',
+          '**Installation et licence :** [APK signé sur GitHub](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest), environ 82 Mo, Android 8 ou plus récent ; installation manuelle (sideload). L’APK est gratuit ; un fournisseur de modèle hébergé peut vous facturer. Le code est sous AGPL-3.0, nom et mascotte exclus. La [version 3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) est sortie le 18 décembre 2026 ; la dernière mise à jour du projet date du 22 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent de la documentation, des politiques de confidentialité, du dépôt de code source et de la fiche de la boutique, consultés le 25 décembre 2026 ; PromptQuorum n’a pas testé Jenny sur un téléphone. Détails : [test de Jenny](/fr/power-local-llm/jenny-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan',
@@ -2600,6 +2663,7 @@ snippetBlocks: [
       { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
       { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
       { label: 'SeekerClaw：クラウドのモデルか自前サーバーを使うスマホ上のエージェント（未計測）', anchor: '#seekerclaw' },
+      { label: 'Jenny：GitHub版APKなら自前のモデルサーバーを使えるスマホ上のエージェント（未計測）', anchor: '#jenny' },
       { label: 'Android の断片化：ストレージ、RAM、バックグラウンド制限', anchor: '#android-fragmentation' },
       { label: 'Android シェアシート統合', anchor: '#share-sheet' },
       { label: 'サイドロードと Termux パス：Android の利点', anchor: '#sideload-paths' },
@@ -3141,6 +3205,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny：GitHub版APKなら自前のモデルサーバーを使えるスマホ上のエージェント（未計測）',
+        content:
+          '**Jennyは、記憶とファイルをスマホ内に保存する、無料でオープンソースのAndroid向けAIエージェントです。[自分で運用するモデルサーバー（OllamaやLM Studioなど）を使えるのは、無料のGitHub版APKだけです](https://jenny.flagdizero.com/docs/reference/local-models/)。**アプリにモデルは同梱されていません。主な比較の後に追加したため比較表には含まれず、当サイトのテスト端末では計測していません。',
+        items: [
+          '**同じ名前の2つのアプリ：**[同名のGoogle Play版](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ja)は、3日間の試用後に月額プランとなるサブスクリプションです。その[プライバシーポリシー](https://jenny.flagdizero.com/play/privacy/en/)によると、リクエストは開発者のサーバーと中継サービスを経由して、データを保持しないモデル提供元に送られます。',
+          '**テキストの送信先（GitHub版）：**自前のサーバーや自分のAPIキーを使う場合、選んだモデル提供元がメッセージ、ツールの実行結果、エージェントが読んだファイルを受け取ります。[プライバシーページ](https://jenny.flagdizero.com/privacy/)によると、Jennyのアカウントやサーバーはありません。エージェントが検索ツールを使うとウェブ検索はBingに送られ、アプリは毎日GitHubで更新を確認します。',
+          '**サーバーを接続する前に：**[ローカルモデルの手引き](https://jenny.flagdizero.com/docs/reference/local-models/)によると、スマホから自分のネットワーク上の自前サーバーへTLSで接続する一連の流れは、実機で検証されていません。スマホ自体以外のアドレスには、開発者はHTTPSを勧めています。当サイトではどのサーバーにも接続していません。',
+          '**安全面：**[セキュリティモデル](https://jenny.flagdizero.com/docs/internals/security-model/)によると、`python_exec`はサンドボックスではなく、プロンプトインジェクションは未解決で、APIキーは平文で保存されます。',
+          '**開発者が挙げる機能：**端末内のMarkdown形式の記憶、予約実行、チャットでの説明から作る小さなアプリ、Android 14以降でのアクセシビリティサービスを使った他アプリの操作。',
+          '**入手方法とライセンス：**[GitHubの署名付きAPK](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest)（約82MB、Android 8以降）を手動でインストール（サイドロード）します。APKは無料ですが、ホスト型のモデル提供元の利用料がかかる場合があります。コードはAGPL-3.0で、名称とマスコットは対象外です。[バージョン3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0)は2026年12月18日に公開され、プロジェクトの最終更新は2026年12月22日です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の情報は開発者のドキュメント、プライバシーポリシー、ソースコードのリポジトリ、ストアの掲載内容に基づきます（2026年12月25日確認）。PromptQuorumはJennyをスマホで検証していません。詳しくは[Jennyレビュー](/ja/power-local-llm/jenny-review)をご覧ください。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android の断片化：ストレージ、RAM、バックグラウンド制限',
@@ -3445,6 +3529,7 @@ snippetBlocks: [
       { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
       { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
       { label: 'SeekerClaw：使用云端模型或自有服务器的手机智能体（未实测）', anchor: '#seekerclaw' },
+      { label: 'Jenny：GitHub 版 APK 可使用自有模型服务器的手机智能体（未实测）', anchor: '#jenny' },
       { label: '安卓碎片化：存储、RAM 与后台限制', anchor: '#android-fragmentation' },
       { label: '安卓分享菜单集成', anchor: '#share-sheet' },
       { label: '侧载与 Termux 路径', anchor: '#sideload-paths' },
@@ -3987,6 +4072,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny：GitHub 版 APK 可使用自有模型服务器的手机智能体（未实测）',
+        content:
+          '**Jenny 是一款免费开源的 Android AI 智能体，记忆和文件保存在手机上；[只有免费的 GitHub 版 APK 能使用你自己运行的模型服务器](https://jenny.flagdizero.com/docs/reference/local-models/)，例如 Ollama 或 LM Studio。**应用不附带任何模型。它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上实测过。',
+        items: [
+          '**同一名称，两个版本：**[同名的 Google Play 应用](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=zh-CN)是订阅制，试用 3 天后按月付费。其[隐私政策](https://jenny.flagdizero.com/play/privacy/en/)称，请求会经由开发者的服务器和一个路由服务，发送给不保留数据的模型提供商。',
+          '**文本发往哪里（GitHub 版）：**使用自有服务器或自己的 API 密钥时，你选择的模型提供商会收到消息、工具结果以及智能体读取的文件。[隐私页面](https://jenny.flagdizero.com/privacy/)称不存在 Jenny 账户或服务器。智能体使用搜索工具时，网页搜索会发往 Bing；应用每天向 GitHub 检查更新。',
+          '**连接服务器之前：**[本地模型指南](https://jenny.flagdizero.com/docs/reference/local-models/)称，从手机经你的网络以 TLS 连接自有服务器的完整流程尚未在真机上验证。对于手机本身以外的地址，开发者建议使用 HTTPS。我们没有将该应用连接到任何服务器。',
+          '**安全：**[安全模型](https://jenny.flagdizero.com/docs/internals/security-model/)称 `python_exec` 不是沙箱，提示注入问题尚未解决，API 密钥以明文存储。',
+          '**开发者列出的功能：**手机上的 Markdown 记忆、定时任务、根据聊天描述生成的小应用，以及在 Android 14 或更高版本上通过无障碍服务操作其他应用。',
+          '**安装方式与许可证：**[GitHub 上的签名 APK](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest)，约 82MB，需 Android 8 或更高版本，须手动安装（侧载）。APK 免费；托管模型提供商可能向你收费。代码采用 AGPL-3.0，名称和吉祥物除外。[3.1.0 版](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0)发布于2026年12月18日；项目最近一次更新日期为2026年12月22日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自开发者文档、隐私政策、源代码仓库和应用商店页面，查阅日期为2026年12月25日；PromptQuorum 没有在手机上测试过 Jenny。详见 [Jenny 评测](/zh/power-local-llm/jenny-review)。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: '安卓碎片化：存储、RAM 与后台限制',
@@ -4271,6 +4376,7 @@ snippetBlocks: [
       { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
       { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
       { label: 'SeekerClaw: agente en el móvil con modelo en la nube o tu propio servidor (sin medir)', anchor: '#seekerclaw' },
+      { label: 'Jenny: agente en el móvil cuya APK de GitHub puede usar tu propio servidor de modelos (sin medir)', anchor: '#jenny' },
       { label: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integración con el panel compartir de Android', anchor: '#share-sheet' },
       { label: 'Rutas de sideload y Termux', anchor: '#sideload-paths' },
@@ -4812,6 +4918,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny: agente en el móvil cuya APK de GitHub puede usar tu propio servidor de modelos (sin medir)',
+        content:
+          '**Jenny es un agente de IA gratuito y de código abierto para Android que guarda memoria y archivos en el teléfono; [solo la APK gratuita de GitHub puede usar un servidor de modelos que tú mismo ejecutes](https://jenny.flagdizero.com/docs/reference/local-models/), como Ollama o LM Studio.** La app no incluye ningún modelo. Se añadió después de la comparativa principal, así que no está en la tabla comparativa y no la hemos medido en nuestros teléfonos de prueba.',
+        items: [
+          '**Dos versiones, un nombre:** La [app de Google Play con el mismo nombre](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=es) es una suscripción con 3 días de prueba y después un plan mensual. Su [política de privacidad](https://jenny.flagdizero.com/play/privacy/en/) indica que las peticiones pasan por el servidor del desarrollador y un servicio de enrutamiento hasta un proveedor de modelos que no conserva datos.',
+          '**A dónde va tu texto (versión de GitHub):** Con tu propio servidor o tu propia clave de API, el proveedor de modelos que elijas recibe los mensajes, los resultados de las herramientas y los archivos que lee el agente. La [página de privacidad](https://jenny.flagdizero.com/privacy/) indica que no hay cuenta ni servidor de Jenny. Las búsquedas web van a Bing cuando el agente usa la herramienta de búsqueda, y la app comprueba a diario en GitHub si hay actualizaciones.',
+          '**Antes de conectar un servidor:** La [guía de modelos locales](https://jenny.flagdizero.com/docs/reference/local-models/) indica que el recorrido completo desde un teléfono hasta tu propio servidor en tu red con TLS no se ha verificado en un dispositivo real. El desarrollador aconseja HTTPS para direcciones distintas del propio teléfono. No hemos conectado la app a ningún servidor.',
+          '**Seguridad:** El [modelo de seguridad](https://jenny.flagdizero.com/docs/internals/security-model/) indica que `python_exec` no es un entorno aislado, que la inyección de prompts no está resuelta y que las claves de API se guardan en texto plano.',
+          '**Funciones que indica el desarrollador:** Memoria en Markdown en el dispositivo, tareas programadas, pequeñas apps creadas a partir de una descripción en el chat y uso de otras apps mediante un servicio de accesibilidad en Android 14 o posterior.',
+          '**Instalación y licencia:** [APK firmado en GitHub](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest), unos 82 MB, Android 8 o posterior; se instala manualmente (sideload). El APK es gratis; un proveedor de modelos alojado puede cobrarte. El código es AGPL-3.0, con el nombre y la mascota excluidos. La [versión 3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) se publicó el 18 de diciembre de 2026; la última actualización del proyecto es del 22 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la documentación, las políticas de privacidad, el repositorio de código y la ficha de la tienda, consultados el 25 de diciembre de 2026; PromptQuorum no ha probado Jenny en un teléfono. Más detalles: [análisis de Jenny](/es/power-local-llm/jenny-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano',
@@ -5096,6 +5222,7 @@ snippetBlocks: [
       { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
       { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
       { label: 'SeekerClaw: agente no celular com modelo na nuvem ou seu próprio servidor (não medido)', anchor: '#seekerclaw' },
+      { label: 'Jenny: agente no celular cujo APK do GitHub pode usar seu próprio servidor de modelos (não medido)', anchor: '#jenny' },
       { label: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integração com o painel de compartilhamento do Android', anchor: '#share-sheet' },
       { label: 'Caminhos de sideload e Termux', anchor: '#sideload-paths' },
@@ -5637,6 +5764,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny: agente no celular cujo APK do GitHub pode usar seu próprio servidor de modelos (não medido)',
+        content:
+          '**O Jenny é um agente de IA gratuito e de código aberto para Android que guarda memória e arquivos no celular; [só o APK gratuito do GitHub pode usar um servidor de modelos que você mesmo mantém](https://jenny.flagdizero.com/docs/reference/local-models/), como Ollama ou LM Studio.** O app não traz nenhum modelo. Ele foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não foi medido nos nossos celulares de teste.',
+        items: [
+          '**Duas versões, um nome:** O [app de mesmo nome no Google Play](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=pt-BR) é uma assinatura com 3 dias de teste e depois um plano mensal. Sua [política de privacidade](https://jenny.flagdizero.com/play/privacy/en/) diz que as solicitações passam pelo servidor do desenvolvedor e por um serviço de roteamento até um provedor de modelos que não retém dados.',
+          '**Para onde vai o seu texto (versão do GitHub):** Com seu próprio servidor ou sua própria chave de API, o provedor de modelos escolhido recebe mensagens, resultados de ferramentas e arquivos que o agente lê. A [página de privacidade](https://jenny.flagdizero.com/privacy/) diz que não há conta nem servidor Jenny. As buscas na web vão para o Bing quando o agente usa a ferramenta de busca, e o app consulta o GitHub diariamente em busca de atualizações.',
+          '**Antes de conectar um servidor:** O [guia de modelos locais](https://jenny.flagdizero.com/docs/reference/local-models/) diz que o caminho completo de um celular até o seu próprio servidor na sua rede com TLS não foi verificado em um aparelho real. O desenvolvedor recomenda HTTPS para endereços que não sejam o próprio celular. Não conectamos o app a nenhum servidor.',
+          '**Segurança:** O [modelo de segurança](https://jenny.flagdizero.com/docs/internals/security-model/) diz que `python_exec` não é um sandbox, que a injeção de prompt não está resolvida e que as chaves de API são armazenadas em texto puro.',
+          '**Recursos listados pelo desenvolvedor:** Memória em Markdown no aparelho, tarefas agendadas, pequenos apps criados a partir de uma descrição no chat e uso de outros apps por um serviço de acessibilidade no Android 14 ou mais recente.',
+          '**Instalação e licença:** [APK assinado no GitHub](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest), cerca de 82 MB, Android 8 ou mais recente; a instalação é manual (sideload). O APK é gratuito; um provedor de modelos hospedado pode cobrar de você. O código é AGPL-3.0, com nome e mascote excluídos. A [versão 3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) foi lançada em 18 de dezembro de 2026; a última atualização do projeto é de 22 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm da documentação, das políticas de privacidade, do repositório de código e da página na loja, lidos em 25 de dezembro de 2026; a PromptQuorum não testou o Jenny em um celular. Mais detalhes: [análise do Jenny](/pt/power-local-llm/jenny-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano',
@@ -5921,6 +6068,7 @@ snippetBlocks: [
       { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
       { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
       { label: 'SeekerClaw: وكيل على الهاتف بنموذج سحابي أو بخادمك الخاص (لم يُقَس)', anchor: '#seekerclaw' },
+      { label: 'Jenny: وكيل على الهاتف يمكن لملف APK من GitHub فيه استخدام خادم نماذجك (لم يُقَس)', anchor: '#jenny' },
       { label: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية', anchor: '#android-fragmentation' },
       { label: 'التكامل مع قائمة المشاركة في Android', anchor: '#share-sheet' },
       { label: 'مسارات التحميل الجانبي وTermux', anchor: '#sideload-paths' },
@@ -6462,6 +6610,26 @@ snippetBlocks: [
           },
         ],
       },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny: وكيل على الهاتف يمكن لملف APK من GitHub فيه استخدام خادم نماذجك (لم يُقَس)',
+        content:
+          '**تطبيق Jenny وكيل ذكاء اصطناعي مجاني مفتوح المصدر لنظام Android يُبقي الذاكرة والملفات على الهاتف؛ [وملف APK المجاني من GitHub وحده يستطيع استخدام خادم نماذج تشغّله بنفسك](https://jenny.flagdizero.com/docs/reference/local-models/)، مثل Ollama أو LM Studio.** لا يأتي التطبيق بأي نموذج. أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+        items: [
+          '**نسختان باسم واحد:** [تطبيق Google Play الذي يحمل الاسم نفسه](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ar) اشتراك بفترة تجريبية مدتها 3 أيام ثم خطة شهرية. وتقول [سياسة خصوصيته](https://jenny.flagdizero.com/play/privacy/en/) إن الطلبات تمر عبر خادم المطوّر وخدمة توجيه إلى مزوّد نماذج لا يحتفظ بالبيانات.',
+          '**إلى أين يذهب نصّك (نسخة GitHub):** عند استخدام خادمك أو مفتاح API خاص بك، يتلقى مزوّد النموذج الذي تختاره الرسائل ونتائج الأدوات والملفات التي يقرؤها الوكيل. وتقول [صفحة الخصوصية](https://jenny.flagdizero.com/privacy/) إنه لا يوجد حساب أو خادم لـ Jenny. وتذهب عمليات البحث في الويب إلى Bing عندما يستخدم الوكيل أداة البحث، ويتحقق التطبيق من التحديثات على GitHub يوميًا.',
+          '**قبل توصيل خادم:** يقول [دليل النماذج المحلية](https://jenny.flagdizero.com/docs/reference/local-models/) إن المسار الكامل من الهاتف إلى خادمك عبر شبكتك باستخدام TLS لم يُتحقق منه على جهاز حقيقي. وينصح المطوّر باستخدام HTTPS للعناوين غير الهاتف نفسه. لم نوصل التطبيق بأي خادم.',
+          '**الأمان:** يقول [نموذج الأمان](https://jenny.flagdizero.com/docs/internals/security-model/) إن `python_exec` ليس بيئة معزولة، وإن مشكلة prompt injection لم تُحل، وإن مفاتيح API تُخزَّن بنص صريح.',
+          '**ميزات يذكرها المطوّر:** ذاكرة بصيغة Markdown على الجهاز، ومهام مجدولة، وتطبيقات صغيرة تُبنى من وصف في الدردشة، واستخدام تطبيقات أخرى عبر خدمة إمكانية الوصول على Android 14 أو أحدث.',
+          '**طريقة التثبيت والترخيص:** [ملف APK موقّع من GitHub](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest) بحجم نحو 82 MB، لنظام Android 8 أو أحدث، ويُثبَّت يدويًا (sideload). ملف APK مجاني؛ وقد يحاسبك مزوّد النموذج المستضاف. الشفرة برخصة AGPL-3.0 باستثناء الاسم والتميمة. صدر [الإصدار 3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0) في 18 ديسمبر 2026؛ وآخر تحديث للمشروع مؤرّخ في 22 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه من وثائق المطوّر وسياسات الخصوصية ومستودع الشفرة المصدرية وصفحة المتجر، وقد قُرئت في 25 ديسمبر 2026؛ لم تختبر PromptQuorum تطبيق Jenny على هاتف. التفاصيل في [مراجعة Jenny](/ar/power-local-llm/jenny-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية',
@@ -6746,6 +6914,7 @@ snippetBlocks: [
       { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
       { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
       { label: 'SeekerClaw: 클라우드 모델이나 내 서버를 쓰는 휴대폰 에이전트 (미측정)', anchor: '#seekerclaw' },
+      { label: 'Jenny: GitHub APK로 내 모델 서버를 쓸 수 있는 휴대폰 에이전트 (미측정)', anchor: '#jenny' },
       { label: 'Android 파편화: 스토리지, RAM, 백그라운드 제한', anchor: '#android-fragmentation' },
       { label: 'Android 공유 패널 통합', anchor: '#share-sheet' },
       { label: '사이드로드 및 Termux 경로', anchor: '#sideload-paths' },
@@ -7288,6 +7457,26 @@ snippetBlocks: [
           {
             type: 'tip',
             text: '위 내용은 README, 소스 코드, 개인정보처리방침, 스토어 페이지를 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 SeekerClaw를 테스트하지 않았습니다. 자세한 내용은 [SeekerClaw 리뷰](/ko/power-local-llm/seekerclaw-review)를 참고하세요.',
+          },
+        ],
+      },
+      jenny: {
+        id: 'jenny',
+        title: 'Jenny: GitHub APK로 내 모델 서버를 쓸 수 있는 휴대폰 에이전트 (미측정)',
+        content:
+          '**Jenny는 메모리와 파일을 휴대폰에 보관하는 무료 오픈소스 Android AI 에이전트입니다. [직접 운영하는 모델 서버(Ollama, LM Studio 등)를 쓸 수 있는 것은 무료 GitHub APK뿐입니다](https://jenny.flagdizero.com/docs/reference/local-models/).** 앱에는 모델이 포함되어 있지 않습니다. 주요 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+        items: [
+          '**이름은 같고 버전은 둘:** [같은 이름의 Google Play 앱](https://play.google.com/store/apps/details?id=com.flagdizero.jenny&hl=ko)은 3일 체험 후 월 요금제로 바뀌는 구독 상품입니다. 해당 [개인정보처리방침](https://jenny.flagdizero.com/play/privacy/en/)에 따르면 요청은 개발자의 서버와 라우팅 서비스를 거쳐 데이터를 보관하지 않는 모델 제공업체로 전달됩니다.',
+          '**텍스트가 전달되는 곳(GitHub 버전):** 직접 운영하는 서버나 본인의 API 키를 쓰면, 선택한 모델 제공업체가 메시지, 도구 실행 결과, 에이전트가 읽은 파일을 받습니다. [개인정보 안내 페이지](https://jenny.flagdizero.com/privacy/)에 따르면 Jenny 계정이나 서버는 없습니다. 에이전트가 검색 도구를 사용하면 웹 검색은 Bing으로 전송되며, 앱은 매일 GitHub에서 업데이트를 확인합니다.',
+          '**서버를 연결하기 전에:** [로컬 모델 안내서](https://jenny.flagdizero.com/docs/reference/local-models/)에 따르면 휴대폰에서 자체 네트워크의 내 서버까지 TLS로 연결하는 전체 과정은 실제 기기에서 검증되지 않았습니다. 휴대폰 자체가 아닌 주소에는 개발자가 HTTPS를 권장합니다. 당사는 앱을 어떤 서버에도 연결하지 않았습니다.',
+          '**보안:** [보안 모델 문서](https://jenny.flagdizero.com/docs/internals/security-model/)에 따르면 `python_exec`는 샌드박스가 아니고, 프롬프트 인젝션은 해결되지 않았으며, API 키는 평문으로 저장됩니다.',
+          '**개발자가 밝힌 기능:** 기기 내 Markdown 메모리, 예약 작업, 채팅 설명으로 만드는 작은 앱, Android 14 이상에서 접근성 서비스를 통한 다른 앱 조작을 제공합니다.',
+          '**설치 방법과 라이선스:** [GitHub의 서명된 APK](https://github.com/flagdizero/jenny-android-ai-agent/releases/latest)(약 82MB, Android 8 이상)를 직접 설치(사이드로드)합니다. APK는 무료이며 호스팅 모델 제공업체가 요금을 부과할 수 있습니다. 코드는 AGPL-3.0이며 이름과 마스코트는 제외됩니다. [버전 3.1.0](https://github.com/flagdizero/jenny-android-ai-agent/releases/tag/v3.1.0)은 2026년 12월 18일에 출시됐으며, 프로젝트의 마지막 업데이트는 2026년 12월 22일입니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 개발자 문서, 개인정보처리방침, 소스 코드 저장소, 스토어 페이지를 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 Jenny를 테스트하지 않았습니다. 자세한 내용은 [Jenny 리뷰](/ko/power-local-llm/jenny-review)를 참고하세요.',
           },
         ],
       },

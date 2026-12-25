@@ -814,6 +814,25 @@ import { article as a_orbi_review } from './articles/orbi-review'
 import { article as a_starcat_review } from './articles/starcat-review'
 import { article as a_claude_command_center_review } from './articles/claude-command-center-review'
 import { article as a_inference_gateway_review } from './articles/inference-gateway-review'
+import { article as a_appfl_review } from './articles/appfl-review'
+import { article as a_forge_orchestrator_review } from './articles/forge-orchestrator-review'
+import { article as a_taskuary_review } from './articles/taskuary-review'
+import { article as a_jenny_review } from './articles/jenny-review'
+import { article as a_swarm_workspace_manager_review } from './articles/swarm-workspace-manager-review'
+import { article as a_nextcloud_assistant_review } from './articles/nextcloud-assistant-review'
+import { article as a_writher_review } from './articles/writher-review'
+import { article as a_fed_biomed_review } from './articles/fed-biomed-review'
+import { article as a_front_porch_ai_review } from './articles/front-porch-ai-review'
+import { article as a_doc_haus_review } from './articles/doc-haus-review'
+import { article as a_total_agent_memory_review } from './articles/total-agent-memory-review'
+import { article as a_paperwise_review } from './articles/paperwise-review'
+import { article as a_taskyon_review } from './articles/taskyon-review'
+import { article as a_capka_review } from './articles/capka-review'
+import { article as a_eidon_ai_review } from './articles/eidon-ai-review'
+import { article as a_pretype_review } from './articles/pretype-review'
+import { article as a_lunargate_review } from './articles/lunargate-review'
+import { article as a_whisperstream_review } from './articles/whisperstream-review'
+import { article as a_transcribe_offline_review } from './articles/transcribe-offline-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1665,6 +1684,25 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'starcat-review': a_starcat_review,
   'claude-command-center-review': a_claude_command_center_review,
   'inference-gateway-review': a_inference_gateway_review,
+  'appfl-review': a_appfl_review,
+  'forge-orchestrator-review': a_forge_orchestrator_review,
+  'taskuary-review': a_taskuary_review,
+  'jenny-review': a_jenny_review,
+  'swarm-workspace-manager-review': a_swarm_workspace_manager_review,
+  'nextcloud-assistant-review': a_nextcloud_assistant_review,
+  'writher-review': a_writher_review,
+  'fed-biomed-review': a_fed_biomed_review,
+  'front-porch-ai-review': a_front_porch_ai_review,
+  'doc-haus-review': a_doc_haus_review,
+  'total-agent-memory-review': a_total_agent_memory_review,
+  'paperwise-review': a_paperwise_review,
+  'taskyon-review': a_taskyon_review,
+  'capka-review': a_capka_review,
+  'eidon-ai-review': a_eidon_ai_review,
+  'pretype-review': a_pretype_review,
+  'lunargate-review': a_lunargate_review,
+  'whisperstream-review': a_whisperstream_review,
+  'transcribe-offline-review': a_transcribe_offline_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
