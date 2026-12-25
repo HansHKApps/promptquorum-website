@@ -188,7 +188,7 @@ export default async function LocalLLMsArticlePage({ params }: PageProps) {
   return (
     <>
       <LocalLLMArticleJsonLd slug={slug} articleKey={key} lang={selectedLang} />
-      <LocalLLMsPostClient slug={slug} initialLang={selectedLang} {...reviewPageProps('local-llms', slug, selectedLang, narrowArticleData(llmContent[key], selectedLang))} />
+      <LocalLLMsPostClient slug={slug} initialLang={selectedLang} {...await reviewPageProps('local-llms', slug, selectedLang, narrowArticleData(llmContent[key], selectedLang))} />
     </>
   )
 }

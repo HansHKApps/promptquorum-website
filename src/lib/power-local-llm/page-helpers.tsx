@@ -16,7 +16,7 @@ import Image from 'next/image'
 import { AppLink as Link } from '@/components/AppLink'
 import { truncateTitle } from '@/lib/utils'
 import { PowerLocalLLMPostClient } from '@/components/PowerLocalLLMPostClient'
-import { powerLLMContent } from './content'
+import { loadPowerArticle } from './load-article'
 import { POWER_LLM_SLUG_TO_KEY } from './slugs'
 import { powerLLMAlternates, powerLLMHubPath, powerLLMArticlePath } from './metadata-helpers'
 import { POWER_LLM_BRIEFS, type ArticleBrief } from './briefs'
@@ -185,7 +185,7 @@ export async function buildArticleMetadata(slug: string, lang: Lang): Promise<Me
   const key = POWER_LLM_SLUG_TO_KEY[slug]
   if (!key) return notFound()
 
-  const articleData = powerLLMContent[key]
+  const articleData = await loadPowerArticle(key)
   const hasEnContent = !!articleData?.['en'] && Object.keys(articleData['en']?.sections ?? {}).length > 0
   const article = articleData?.[lang] ?? articleData?.['en']
 
@@ -247,7 +247,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
   const key = POWER_LLM_SLUG_TO_KEY[slug]
   if (!key) notFound()
 
-  const articleData = powerLLMContent[key]
+  const articleData = await loadPowerArticle(key)
   const enArticle = articleData?.['en']
   const hasEnContent = !!enArticle && Object.keys(enArticle.sections ?? {}).length > 0
 
@@ -255,7 +255,8 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
   if (!hasEnContent) {
     const brief = POWER_LLM_BRIEFS[slug]
     if (lang === 'en' && brief) {
-      return renderArticleBrief({ slug, brief })
+      const refs = brief.internalLinks.map((l) => l.ref)
+      return renderArticleBrief({ slug, brief, refTitles: await loadRefTitles(refs) })
     }
     return renderComingSoon({ slug, lang, kind: 'article' })
   }
@@ -466,7 +467,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
   const compareData = compareGroup ? buildCategoryCompareData(compareGroup, lang) : buildArticleCompareData(slug, lang)
   const categoryLinks = getCategoryLinksForReview(slug, lang) ?? undefined
   // Review pages only (untouched elsewhere): directory-funnel blocks + linked competitor tables.
-  const reviewProps = reviewPageProps('power-local-llm', slug, lang, narrowArticleData(articleData, lang))
+  const reviewProps = await reviewPageProps('power-local-llm', slug, lang, narrowArticleData(articleData, lang))
 
   return (
     <>
@@ -573,15 +574,14 @@ function refHref(ref: string): string {
   return ref
 }
 
-function refLabel(ref: string): string {
-  if (ref.startsWith('/')) return ref
-  if (isClusterSlug(ref)) {
-    return powerLLMContent[ref]?.['en']?.title ?? slugToTitle(ref)
-  }
-  return ref
+async function loadRefTitles(refs: string[]): Promise<Record<string, string>> {
+  const entries = await Promise.all(
+    refs.filter(isClusterSlug).map(async (ref) => [ref, (await loadPowerArticle(ref))?.['en']?.title ?? slugToTitle(ref)] as const),
+  )
+  return Object.fromEntries(entries)
 }
 
-function renderArticleBrief({ slug, brief }: { slug: string; brief: ArticleBrief }) {
+function renderArticleBrief({ slug, brief, refTitles }: { slug: string; brief: ArticleBrief; refTitles: Record<string, string> }) {
   const hubHref = powerLLMHubPath('en')
   const hasTable = !!brief.structure.headers && !!brief.structure.rows && brief.structure.rows.length > 0
 
@@ -684,7 +684,7 @@ function renderArticleBrief({ slug, brief }: { slug: string; brief: ArticleBrief
                     href={refHref(l.ref)}
                     className="font-medium text-primary hover:underline break-words"
                   >
-                    {refLabel(l.ref)}
+                    {refTitles[l.ref] ?? l.ref}
                   </Link>
                   <span className="text-text-secondary"> — {l.reasoning}</span>
                 </li>
@@ -2538,7 +2538,7 @@ const HUB_FAQS_L10N: Record<'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar
   ],
 }
 
-function PowerArticleCard({ slug, dot, lang }: { slug: string; dot: string; lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko' }) {
+function PowerArticleCard({ content: powerLLMContent, slug, dot, lang }: { content: PowerContent; slug: string; dot: string; lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko' }) {
   const contentKey = POWER_LLM_SLUG_TO_KEY[slug] ?? slug
   const hasContent =
     !!powerLLMContent[contentKey]?.['en'] &&
@@ -2593,15 +2593,20 @@ function PowerArticleCard({ slug, dot, lang }: { slug: string; dot: string; lang
 }
 
 // Most recent dateModified across all published power-local-llm articles (EN block).
-function latestPowerLLMDateModified(): string {
-  const dates = Object.values(powerLLMContent)
+function latestPowerLLMDateModified(content: PowerContent): string {
+  const dates = Object.values(content)
     .map((article) => (article?.en as any)?.dateModified ?? article?.en?.publishDate)
     .filter((d): d is string => !!d)
   return dates.sort().at(-1) ?? '2026-05-07'
 }
 
-function renderLocalizedHub(lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko') {
-  const lastUpdated = latestPowerLLMDateModified()
+// The hub lists every article, so it needs the whole barrel. Imported here, on demand, so that article
+// pages (same module) never load it.
+type PowerContent = typeof import('./content').powerLLMContent
+
+async function renderLocalizedHub(lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko') {
+  const { powerLLMContent } = await import('./content')
+  const lastUpdated = latestPowerLLMDateModified(powerLLMContent)
   const hero = HUB_HERO_L10N[lang]
   const faqs = HUB_FAQS_L10N[lang].map((f) => ({
     ...f,
@@ -2670,6 +2675,7 @@ function renderLocalizedHub(lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt'
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(hubCollectionSchema) }} />
         <PowerLocalLlmHubTemplate
           lang={lang}
+          content={powerLLMContent}
           hero={hero}
           themes={HUB_THEMES.map((theme, idx) => {
             const text = localizedThemeText?.[idx] ?? theme
@@ -2783,7 +2789,7 @@ function renderLocalizedHub(lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt'
                 <p className="text-xs text-emerald-700/70 mb-5">{RECENT_SUB[lang] ?? RECENT_SUB['en']}</p>
                 <div className="grid sm:grid-cols-2 gap-5">
                   {recentSlugs.map(slug => (
-                    <PowerArticleCard key={slug} slug={slug} dot="bg-emerald-400" lang={lang} />
+                    <PowerArticleCard key={slug} content={powerLLMContent} slug={slug} dot="bg-emerald-400" lang={lang} />
                   ))}
                 </div>
               </section>
@@ -2804,7 +2810,7 @@ function renderLocalizedHub(lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt'
                 <p className="text-text-secondary text-sm mb-6 max-w-2xl">{themeText.description}</p>
                 <div className="grid sm:grid-cols-2 gap-3">
                   {theme.slugs.map((slug) => (
-                    <PowerArticleCard key={slug} slug={slug} dot={theme.colorDot} lang={lang} />
+                    <PowerArticleCard key={slug} content={powerLLMContent} slug={slug} dot={theme.colorDot} lang={lang} />
                   ))}
                 </div>
               </section>

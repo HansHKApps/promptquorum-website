@@ -8,9 +8,9 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import { getToolActivity } from '@/components/local-ai-directory/staleness'
 import { localAiApps } from './apps-barrel'
-import { powerLLMContent } from './content'
+import { loadPowerArticle } from './load-article'
 import { POWER_LLM_SLUG_TO_KEY } from './slugs'
-import { llmContent } from '@/lib/local-llms/content'
+import { loadLocalArticle } from '@/lib/local-llms/load-article'
 import { LLM_SLUG_TO_KEY } from '@/lib/local-llms/slugs'
 import { resolveAll } from '@/components/local-ai-directory/directory-i18n'
 import { t as directoryT } from '@/components/local-ai-directory/directory-ui-client'
@@ -65,11 +65,12 @@ export function getStaleAppsForArticle(
 export type StaleBanner = { label: string; body: string }
 
 /** Fully resolved (single-language) banner copy for one article page, or undefined when nothing applies. */
-export function getStaleBanner(cluster: 'power-local-llm' | 'local-llms', urlSlug: string, lang: Language): StaleBanner | undefined {
-  const en =
+export async function getStaleBanner(cluster: 'power-local-llm' | 'local-llms', urlSlug: string, lang: Language): Promise<StaleBanner | undefined> {
+  const data =
     cluster === 'power-local-llm'
-      ? powerLLMContent[POWER_LLM_SLUG_TO_KEY[urlSlug] as keyof typeof powerLLMContent]?.['en']
-      : llmContent[LLM_SLUG_TO_KEY[urlSlug] as keyof typeof llmContent]?.['en']
+      ? await loadPowerArticle(POWER_LLM_SLUG_TO_KEY[urlSlug] ?? '')
+      : await loadLocalArticle(LLM_SLUG_TO_KEY[urlSlug] ?? '')
+  const en = data?.['en']
   const apps = getStaleAppsForArticle(urlSlug, en as LLMArticle | undefined, lang)
   if (apps.length === 0) return undefined
   const ui = resolveAll(lang)

@@ -18,7 +18,6 @@ import type { HubItem, HubLatestCard, HubLink, HubStartCard, HubTile } from '@/c
 import { isNewArticle, isUpdatedArticle } from '@/lib/article-freshness'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 import type { Lang } from '@/lib/i18n/constants'
-import { powerLLMContent } from './content'
 import { localAiApps } from './apps-barrel'
 import { CATEGORY_GROUPS, CATEGORY_GROUP_LABEL_I18N, CATEGORY_SUB_GROUP } from './apps/categories'
 import { POWER_LLM_BRIEFS } from './briefs'
@@ -668,6 +667,8 @@ export interface PowerLocalLlmHubTemplateSource {
   lastUpdatedLabel: string
   homeLabel: string
   fallbackTitle: (slug: string) => string
+  /** All articles, passed in by the caller so that this module does not load the barrel itself. */
+  content: typeof import('./content').powerLLMContent
 }
 
 function fill(template: string, values: Record<string, string | number>): string {
@@ -684,7 +685,7 @@ export function PowerLocalLlmHubTemplate(source: PowerLocalLlmHubTemplateSource)
 
   const articleOf = (slug: string) => {
     const key = POWER_LLM_SLUG_TO_KEY[slug] ?? slug
-    const data = powerLLMContent[key]
+    const data = source.content[key]
     return { en: data?.en, local: data?.[lang] ?? data?.en }
   }
 
