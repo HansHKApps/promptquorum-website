@@ -2,7 +2,7 @@
 // Added 2026-11-13 at the owner's request. Facts verified 2026-11-13 against linguister.io (home, docs/guides/OfflineTranslation, docs/CustomTranslator),
 // the GitHub API/README/LICENSE/package.json of translate-tools/linguist (1,084 stars, homepage linguister.io) and the Firefox Add-ons API listing.
 // Latest release v7.1.0 (not a pre-release) published 2026-08-07T18:01:24Z; newest commit on the default branch 2026-09-04T14:59:55Z (GitHub API pushed_at 2026-09-08).
-// Release assets: chrome.zip, chromium.zip, firefox.zip, firefox-standalone.zip, linguist.crx, linguist.xpi. Re-checked 2026-12-13: 3-month stale warning ON (no main-branch commit since 2026-09-04). Chrome Web Store 7.1.0, Firefox Add-ons still 7.0.5.
+// Release assets: chrome.zip, chromium.zip, firefox.zip, firefox-standalone.zip, linguist.crx, linguist.xpi. Re-checked 2026-12-25: stale warning OFF, main-branch commit 6e360bb3 of 2026-12-13 (website privacy page); latest release unchanged. Chrome Web Store 7.1.0, Firefox Add-ons still 7.0.5.
 // Product name is "Linguist" (website domain linguister.io, the owner calls it Linguister); other tools share the name Linguist.
 // Locality = hybrid: the built-in Bergamot offline translator (since 5.0) runs on the device when selected on the preferences page and works without a connection;
 // local servers (LibreTranslate via Docker, Ollama) attach through custom translator modules. The v7.1.0 release notes say the DEFAULT translator is a free Google
@@ -11,7 +11,7 @@
 // Telemetry: v7.1.0 release notes "Telemetry added ... does not collect any personal data or texts"; src/lib/telemetry sends event names, a random UID, browser language and
 // user agent to events.vitonsky.net (RybbitTracker). Homepage/README still say it collects no user data (not reconciled); no off switch found in the notes, app not checked.
 // Licence: LICENSE file = BSD-3-Clause (GitHub API), package.json + Firefox listing (7.0.5) = GPL-3.0 — unresolved, both recorded. Firefox listing showed 7.0.5 on 2026-11-13.
-// No dedicated privacy-policy page found on the site. No hands-on testing; translation quality, offline language coverage and network traffic not checked.
+// Privacy policy at linguister.io/privacy (dated 2026-12-11, added by commit 6e360bb3): pseudonymous telemetry incl. IP address and country. No hands-on testing; translation quality, offline language coverage and network traffic not checked.
 
 import type { ToolRecord } from './types'
 
@@ -56,10 +56,10 @@ export const app: ToolRecord = {
     version: '7.1.0',
     versionSourceUrl: 'https://github.com/translate-tools/linguist/releases/latest',
   },
-  verdict: 'Best for Chrome and Firefox users who read foreign-language sites and want a free, open-source translator where they choose between cloud services, the built-in Bergamot offline translator and a local server such as LibreTranslate or Ollama; limited by a Google translator as the default, telemetry added in 7.1.0 next to a site that says it collects no user data, disagreeing license files, no image translation, and an offline translator limited to 11 languages in the source code; no main-branch change since 4 September 2026, and offline quality that PromptQuorum did not test.',
+  verdict: 'Best for Chrome and Firefox users who read foreign-language sites and want a free, open-source translator where they choose between cloud services, the built-in Bergamot offline translator and a local server such as LibreTranslate or Ollama; limited by a Google translator as the default, telemetry added in 7.1.0 next to a homepage that says it collects no user data, disagreeing license files, no image translation, and an offline translator limited to 11 languages in the source code; and offline quality that PromptQuorum did not test.',
   // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
   compare: { localEngine: true, webPages: true, subtitles: true },
   lastVerifiedDate: '2026-12-13',
-  lastUpstreamUpdate: '2026-09-04', // GitHub: newer of release v7.1.0 (2026-08-07) and the newest commit on the default branch (2026-09-04T14:59:55Z); read again 2026-12-13
+  lastUpstreamUpdate: '2026-12-13', // GitHub: newer of release v7.1.0 (2026-08-07) and the newest commit on the default branch (2026-12-13T08:41:27Z, website privacy page); read 2026-12-25
   lastUpstreamUpdateSource: 'https://github.com/translate-tools/linguist',
 }
