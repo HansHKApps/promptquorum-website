@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 536,
+    "totalCount": 537,
     "capped": true
   },
   "llama.cpp": {
@@ -5747,6 +5747,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "label-studio-review",
+        "title": "Label Studio Review: Local Model Servers Blocked by Default",
+        "url": "/power-local-llm/label-studio-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-video-editing-compared",
         "title": "Local AI Video Editing Apps Compared (2026)",
         "url": "/power-local-llm/local-ai-video-editing-compared",
@@ -5808,17 +5816,9 @@
         "url": "/power-local-llm/guaardvark-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "koboldcpp-review",
-        "title": "KoboldCpp Review: One File, No Install, Built for Roleplay",
-        "url": "/power-local-llm/koboldcpp-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 299,
+    "totalCount": 300,
     "capped": true
   },
   "Piper TTS": {
@@ -12214,9 +12214,17 @@
         "url": "/power-local-llm/labelme-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "label-studio-review",
+        "title": "Label Studio Review: Local Model Servers Blocked by Default",
+        "url": "/power-local-llm/label-studio-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "OpenWork": {
@@ -24221,6 +24229,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Label Studio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "label-studio-review",
+        "title": "Label Studio Review: Local Model Servers Blocked by Default",
+        "url": "/power-local-llm/label-studio-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

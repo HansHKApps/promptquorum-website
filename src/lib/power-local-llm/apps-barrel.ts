@@ -642,6 +642,7 @@ import { app as app_chatwoot } from './apps/chatwoot'
 import { app as app_fastgpt } from './apps/fastgpt'
 import { app as app_langbot } from './apps/langbot'
 
+import { app as app_label_studio } from './apps/label-studio'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1272,6 +1273,7 @@ export const localAiApps: ToolRecord[] = [
   app_chatwoot,
   app_fastgpt,
   app_langbot,
+  app_label_studio,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

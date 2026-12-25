@@ -757,6 +757,7 @@ import { article as a_fastgpt_review } from './articles/fastgpt-review'
 import { article as a_langbot_review } from './articles/langbot-review'
 import { article as a_libre_webui_review } from './articles/libre-webui-review'
 
+import { article as a_label_studio_review } from './articles/label-studio-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1551,6 +1552,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'fastgpt-review': a_fastgpt_review,
   'langbot-review': a_langbot_review,
   'libre-webui-review': a_libre_webui_review,
+  'label-studio-review': a_label_studio_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

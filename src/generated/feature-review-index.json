@@ -3128,5 +3128,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "langbot-review",
     "url": "/power-local-llm/langbot-review"
+  },
+  "label-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "label-studio-review",
+    "url": "/power-local-llm/label-studio-review"
   }
 }

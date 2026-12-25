@@ -1089,6 +1089,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'fastgpt-review',
   'langbot-review',
   'libre-webui-review',
+  'label-studio-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true
