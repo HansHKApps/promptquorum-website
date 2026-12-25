@@ -64,6 +64,22 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // Document chat, notes and search tools in this group are compared in the knowledge-retrieval segments (they select tools by category key, not by group).
   'documents-research': [
     {
+      key: 'chat-with-data',
+      label: 'Chat with your data',
+      subs: ['chat-with-data'],
+      article: 'local-ai-chat-with-data-compared',
+      tools: ['chat2db', 'dux', 'grist', 'kangaroo'],
+      labelKey: 'segChatData',
+      attributes: [
+        { key: 'naturalQuery', label: 'Ask in plain language', kind: 'boolean' },
+        { key: 'localLlm', label: 'Works with local LLMs', kind: 'boolean' },
+        { key: 'databases', label: 'Connects to database servers', kind: 'boolean' },
+        { key: 'dataFiles', label: 'Opens CSV / Excel files', kind: 'boolean' },
+        { key: 'charts', label: 'Charts or dashboards', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
       key: 'translation',
       label: 'Translation',
       subs: ['translation'],

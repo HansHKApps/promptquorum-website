@@ -36208,6 +36208,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Chat With Your Data: Apps Compared (2026)",
+    "excerpt": "Compare 4 apps for asking questions about your data: local models, databases, CSV and Excel files, charts, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI für eigene Daten: Apps im Vergleich (2026)",
+    "excerpt": "4 Apps für Fragen an eigene Daten: lokale Modelle, Datenbanken, CSV und Excel, Diagramme, Preis und Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale pour interroger ses données : comparatif (2026)",
+    "excerpt": "4 applications pour interroger vos données : modèles locaux, bases, fichiers CSV et Excel, graphiques, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIでデータに質問：アプリ比較（2026年）",
+    "excerpt": "データに質問できるアプリ4本を比較。ローカルモデル、データベース、CSV・Excel、グラフ、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "用本地 AI 与数据对话：应用对比（2026）",
+    "excerpt": "对比 4 款可向数据提问的应用：本地模型、数据库、CSV 与 Excel、图表、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local para preguntar a tus datos: apps comparadas (2026)",
+    "excerpt": "Compara 4 apps para preguntar a tus datos: modelos locales, bases de datos, CSV y Excel, gráficos, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local para perguntar aos seus dados: apps comparados (2026)",
+    "excerpt": "Compare 4 apps para perguntar aos seus dados: modelos locais, bancos de dados, CSV e Excel, gráficos, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "محادثة بياناتك بالذكاء المحلي: مقارنة التطبيقات (2026)",
+    "excerpt": "مقارنة 4 من تطبيقات سؤال البيانات: النماذج المحلية وقواعد البيانات وملفات CSV وExcel والمخططات والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI로 내 데이터에 질문하기: 앱 비교(2026)",
+    "excerpt": "데이터에 질문하는 앱 4개 비교: 로컬 모델, 데이터베이스, CSV·Excel 파일, 차트, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-chat-with-data-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
     "excerpt": "Compare 13 local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
     "publishDate": "2026-11-17",

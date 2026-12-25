@@ -141778,5 +141778,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "4e2ba962-14f9-4b98-a59e-37c1a0804fe5",
+    "slug": "/power-local-llm/local-ai-chat-with-data-compared",
+    "date": "2026-12-25T07:27:37.301Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Chat With Your Data: Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (4 chat-with-data apps)",
+    "queries": [
+      "local ai data analysis",
+      "text to sql local llm",
+      "chat2db alternative"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]
