@@ -678,6 +678,8 @@ import { app as app_kibitz } from './apps/kibitz'
 import { app as app_rssbox } from './apps/rssbox'
 import { app as app_avibe } from './apps/avibe'
 import { app as app_dagu } from './apps/dagu'
+import { app as app_compunity } from './apps/compunity'
+import { app as app_dictaflow } from './apps/dictaflow'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1344,6 +1346,8 @@ export const localAiApps: ToolRecord[] = [
   app_rssbox,
   app_avibe,
   app_dagu,
+  app_compunity,
+  app_dictaflow,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

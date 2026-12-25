@@ -793,6 +793,8 @@ import { article as a_kibitz_review } from './articles/kibitz-review'
 import { article as a_rssbox_review } from './articles/rssbox-review'
 import { article as a_avibe_review } from './articles/avibe-review'
 import { article as a_dagu_review } from './articles/dagu-review'
+import { article as a_compunity_review } from './articles/compunity-review'
+import { article as a_dictaflow_review } from './articles/dictaflow-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1623,6 +1625,8 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rssbox-review': a_rssbox_review,
   'avibe-review': a_avibe_review,
   'dagu-review': a_dagu_review,
+  'compunity-review': a_compunity_review,
+  'dictaflow-review': a_dictaflow_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

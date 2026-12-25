@@ -1125,6 +1125,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'rssbox-review',
   'avibe-review',
   'dagu-review',
+  'compunity-review',
+  'dictaflow-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

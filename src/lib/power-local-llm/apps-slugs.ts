@@ -598,6 +598,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'rssbox': 'rssbox',
   'avibe': 'avibe',
   'dagu': 'dagu',
+  'compunity': 'compunity',
+  'dictaflow': 'dictaflow',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

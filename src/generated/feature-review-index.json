@@ -3308,5 +3308,15 @@
     "cluster": "power-local-llm",
     "urlSlug": "dagu-review",
     "url": "/power-local-llm/dagu-review"
+  },
+  "compunity": {
+    "cluster": "power-local-llm",
+    "urlSlug": "compunity-review",
+    "url": "/power-local-llm/compunity-review"
+  },
+  "dictaflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dictaflow-review",
+    "url": "/power-local-llm/dictaflow-review"
   }
 }
