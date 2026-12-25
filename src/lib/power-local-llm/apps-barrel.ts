@@ -642,6 +642,22 @@ import { app as app_chatwoot } from './apps/chatwoot'
 import { app as app_fastgpt } from './apps/fastgpt'
 import { app as app_langbot } from './apps/langbot'
 
+import { app as app_label_studio } from './apps/label-studio'
+import { app as app_browser_mcp } from './apps/browser-mcp'
+import { app as app_lollms_webui } from './apps/lollms-webui'
+import { app as app_cloud_cli } from './apps/cloud-cli'
+import { app as app_codeg } from './apps/codeg'
+import { app as app_1panel } from './apps/1panel'
+import { app as app_repomix } from './apps/repomix'
+import { app as app_atlas } from './apps/atlas'
+import { app as app_pi_desktop } from './apps/pi-desktop'
+import { app as app_cvat } from './apps/cvat'
+import { app as app_fiftyone } from './apps/fiftyone'
+import { app as app_claude_mem } from './apps/claude-mem'
+import { app as app_trendradar } from './apps/trendradar'
+import { app as app_h2o_llm_studio } from './apps/h2o-llm-studio'
+import { app as app_agenta } from './apps/agenta'
+import { app as app_apache_maka } from './apps/apache-maka'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1272,6 +1288,22 @@ export const localAiApps: ToolRecord[] = [
   app_chatwoot,
   app_fastgpt,
   app_langbot,
+  app_label_studio,
+  app_browser_mcp,
+  app_lollms_webui,
+  app_cloud_cli,
+  app_codeg,
+  app_1panel,
+  app_repomix,
+  app_atlas,
+  app_pi_desktop,
+  app_cvat,
+  app_fiftyone,
+  app_claude_mem,
+  app_trendradar,
+  app_h2o_llm_studio,
+  app_agenta,
+  app_apache_maka,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

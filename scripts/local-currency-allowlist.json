@@ -304,6 +304,10 @@
     "src/lib/power-local-llm/articles/llamaindex-rag-framework-review.ts": {
       "reason": "All dollar amounts are LlamaIndex cloud plan and credit prices billed by the vendor in US dollars; no hardware or retail prices appear in the article.",
       "date": "2026-12-25"
+    },
+    "src/lib/power-local-llm/articles/agenta-review.ts": {
+      "reason": "Agenta Cloud SaaS plan prices (USD 0, 29 and 299 per month), billed by the vendor in USD",
+      "date": "2026-12-25"
     }
   }
 }

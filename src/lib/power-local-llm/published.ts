@@ -1089,6 +1089,22 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'fastgpt-review',
   'langbot-review',
   'libre-webui-review',
+  'label-studio-review',
+  'browser-mcp-review',
+  'lollms-webui-review',
+  'cloud-cli-review',
+  'codeg-review',
+  '1panel-review',
+  'repomix-review',
+  'atlas-review',
+  'pi-desktop-review',
+  'cvat-review',
+  'fiftyone-review',
+  'claude-mem-review',
+  'trendradar-review',
+  'h2o-llm-studio-review',
+  'agenta-review',
+  'apache-maka-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

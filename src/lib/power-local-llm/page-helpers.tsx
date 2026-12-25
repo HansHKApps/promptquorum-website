@@ -951,6 +951,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'lollms-webui-review',
       'xberg-review',
       'anythingllm-vs-privategpt-vs-openwebui-rag',
       'local-rag-on-your-pdfs-step-by-step',
@@ -1013,6 +1014,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'repomix-review',
       'replace-github-copilot-with-local-llm',
       'continue-dev-vs-cline-vs-aider-local',
       'best-local-coding-models-2026',
@@ -1061,6 +1063,14 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'apache-maka-review',
+      'claude-mem-review',
+      'pi-desktop-review',
+      'atlas-review',
+      '1panel-review',
+      'codeg-review',
+      'cloud-cli-review',
+      'browser-mcp-review',
       'local-ai-agents-with-mcp',
       'mcp-spec-changes-local-ai',
       'best-local-models-tool-calling',
@@ -1309,6 +1319,12 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'agenta-review',
+      'h2o-llm-studio-review',
+      'trendradar-review',
+      'fiftyone-review',
+      'cvat-review',
+      'label-studio-review',
       'local-llm-with-obsidian-2026',
       'local-llm-with-logseq-and-joplin',
       'local-llm-personal-knowledge-base-2026',
