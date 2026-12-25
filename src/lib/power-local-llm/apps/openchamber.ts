@@ -47,8 +47,6 @@ export const app: ToolRecord = {
   // Comparison attributes from README + docs, 2026-12-25; a missing key = not stated, never false.
   compare: { localLlm: true, ollama: true, vscode: true, agentMode: true, mcp: true },
   verdict: 'Best for developers who want a graphical, multi-device workspace around OpenCode and keep it updated; limited by a long security advisory history, wide machine access and pre-release phone apps.',
-  hqCountry: 'UA',
-  hqCountrySource: 'https://github.com/openchamber', // the project's own GitHub organisation profile (and the maintainer's) states Ukraine; privacy policy names no country, no impressum
   lastVerifiedDate: '2026-12-25',
   lastUpstreamUpdate: '2026-12-24',
   lastUpstreamUpdateSource: 'https://github.com/openchamber/openchamber/releases/tag/v2.12.0',
