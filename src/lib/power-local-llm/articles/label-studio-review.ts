@@ -169,7 +169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is Label Studio?',
         content: [
           '**Label Studio is a data labeling tool that runs as a web server: you define a labeling screen, import files and mark them up.** Its README lists audio, text, images, video, HTML and time series, with import from files or cloud storage and a REST API.',
-          'Screens are configured with templates or your own XML-based setup, and one instance can hold several projects and several user accounts. The code is on [GitHub](https://github.com/HumanSignal/label-studio), where the repository showed about 28,900 stars on the day we read it.',
+          'Screens are configured with templates or your own XML-based setup, and one instance can hold several projects and several user accounts. The code is on [GitHub](https://github.com/HumanSignal/label-studio).',
         ],
       },
       getIt: {
@@ -642,7 +642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist Label Studio?',
         content: [
           '**Label Studio ist ein Werkzeug zum Daten-Labeling, das als Webserver läuft: Sie legen eine Label-Oberfläche fest, importieren Dateien und markieren sie.** Die README nennt Audio, Text, Bilder, Video, HTML und Zeitreihen, mit Import aus Dateien oder Cloudspeicher und einer REST-API.',
-          'Die Oberflächen werden mit Vorlagen oder einer eigenen XML-basierten Konfiguration eingerichtet, und eine Instanz fasst mehrere Projekte und Benutzerkonten. Der Code liegt auf [GitHub](https://github.com/HumanSignal/label-studio), wo das Repository am Lesetag rund 28.900 Sterne zeigte.',
+          'Die Oberflächen werden mit Vorlagen oder einer eigenen XML-basierten Konfiguration eingerichtet, und eine Instanz fasst mehrere Projekte und Benutzerkonten. Der Code liegt auf [GitHub](https://github.com/HumanSignal/label-studio).',
         ],
       },
       getIt: {
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu\'est-ce que Label Studio ?',
         content: [
           '**Label Studio est un outil d\'annotation qui fonctionne comme un serveur web : vous définissez un écran d\'annotation, importez des fichiers et les marquez.** Le README cite l\'audio, le texte, les images, la vidéo, le HTML et les séries temporelles, avec import depuis des fichiers ou un stockage cloud et une API REST.',
-          'Les écrans se configurent avec des modèles prêts à l\'emploi ou votre propre configuration XML, et une instance héberge plusieurs projets et comptes. Le code est sur [GitHub](https://github.com/HumanSignal/label-studio), où le dépôt affichait environ 28 900 étoiles le jour de notre lecture.',
+          'Les écrans se configurent avec des modèles prêts à l\'emploi ou votre propre configuration XML, et une instance héberge plusieurs projets et comptes. Le code est sur [GitHub](https://github.com/HumanSignal/label-studio).',
         ],
       },
       getIt: {
@@ -1460,7 +1460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es Label Studio?',
         content: [
           '**Label Studio es una herramienta de etiquetado que funciona como servidor web: defines una pantalla de anotación, importas archivos y los marcas.** El README cita audio, texto, imágenes, vídeo, HTML y series temporales, con importación desde archivos o almacenamiento en la nube y una API REST.',
-          'Las pantallas se configuran con plantillas o con tu propia configuración en XML, y una instancia admite varios proyectos y cuentas. El código está en [GitHub](https://github.com/HumanSignal/label-studio), donde el repositorio mostraba unas 28.900 estrellas el día que lo consultamos.',
+          'Las pantallas se configuran con plantillas o con tu propia configuración en XML, y una instancia admite varios proyectos y cuentas. El código está en [GitHub](https://github.com/HumanSignal/label-studio).',
         ],
       },
       getIt: {
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Label Studio?',
         content: [
           '**O Label Studio é uma ferramenta de rotulagem que funciona como servidor web: você define uma tela de anotação, importa arquivos e os marca.** O README cita áudio, texto, imagens, vídeo, HTML e séries temporais, com importação de arquivos ou armazenamento em nuvem e uma API REST.',
-          'As telas são configuradas com modelos prontos ou com sua própria configuração em XML, e uma instância comporta vários projetos e contas. O código está no [GitHub](https://github.com/HumanSignal/label-studio), onde o repositório mostrava cerca de 28.900 estrelas no dia da leitura.',
+          'As telas são configuradas com modelos prontos ou com sua própria configuração em XML, e uma instância comporta vários projetos e contas. O código está no [GitHub](https://github.com/HumanSignal/label-studio).',
         ],
       },
       getIt: {
@@ -2278,7 +2278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Label Studioとは',
         content: [
           '**Label StudioはWebサーバーとして動くラベリングツールです。注釈画面を定義し、ファイルを取り込んで印を付けます。** READMEには音声、テキスト、画像、動画、HTML、時系列が挙げられ、ファイルやクラウドストレージからの取り込みとREST APIも備えます。',
-          '画面はテンプレートか独自のXML設定で構成し、1つの環境に複数のプロジェクトとアカウントを持てます。コードは[GitHub](https://github.com/HumanSignal/label-studio)で公開されており、確認した日のスター数は約28,900でした。',
+          '画面はテンプレートか独自のXML設定で構成し、1つの環境に複数のプロジェクトとアカウントを持てます。コードは[GitHub](https://github.com/HumanSignal/label-studio)で公開されています。',
         ],
       },
       getIt: {
@@ -2687,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Label Studio 是什么',
         content: [
           '**Label Studio 是以网页服务器形式运行的标注工具：先定义标注界面，再导入文件进行标记。** README 列出音频、文本、图像、视频、HTML 和时间序列，支持从文件或云存储导入，并提供 REST API。',
-          '界面可用模板或自定义的 XML 配置，一个实例可容纳多个项目和多个账户。代码托管在 [GitHub](https://github.com/HumanSignal/label-studio)，读取当天仓库约有 28,900 个星标。',
+          '界面可用模板或自定义的 XML 配置，一个实例可容纳多个项目和多个账户。代码托管在 [GitHub](https://github.com/HumanSignal/label-studio)。',
         ],
       },
       getIt: {
@@ -3096,7 +3096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Label Studio؟',
         content: [
           '**Label Studio أداة وسم تعمل كخادم ويب: تحدد شاشة التعليق، وتستورد الملفات، ثم تضع العلامات عليها.** يذكر ملف README الصوت والنص والصور والفيديو وHTML والسلاسل الزمنية، مع الاستيراد من الملفات أو التخزين السحابي وواجهة REST.',
-          'تُضبط الشاشات بقوالب أو بإعداد XML خاص بك، وتستوعب النسخة الواحدة عدة مشاريع وحسابات. الشيفرة على [GitHub](https://github.com/HumanSignal/label-studio)، وكان المستودع يعرض نحو 28,900 نجمة يوم قراءتنا.',
+          'تُضبط الشاشات بقوالب أو بإعداد XML خاص بك، وتستوعب النسخة الواحدة عدة مشاريع وحسابات. الشيفرة على [GitHub](https://github.com/HumanSignal/label-studio).',
         ],
       },
       getIt: {
@@ -3505,7 +3505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Label Studio란 무엇입니까',
         content: [
           '**Label Studio는 웹 서버로 실행되는 라벨링 도구입니다. 주석 화면을 정의하고 파일을 가져와 표시합니다.** README에는 오디오, 텍스트, 이미지, 비디오, HTML, 시계열이 나열되어 있으며, 파일이나 클라우드 저장소에서 가져오기와 REST API를 지원합니다.',
-          '화면은 템플릿이나 직접 작성한 XML 설정으로 구성하며, 하나의 인스턴스에 여러 프로젝트와 계정을 둘 수 있습니다. 코드는 [GitHub](https://github.com/HumanSignal/label-studio)에 있으며, 확인한 날 저장소의 스타는 약 28,900개였습니다.',
+          '화면은 템플릿이나 직접 작성한 XML 설정으로 구성하며, 하나의 인스턴스에 여러 프로젝트와 계정을 둘 수 있습니다. 코드는 [GitHub](https://github.com/HumanSignal/label-studio)에 있습니다.',
         ],
       },
       getIt: {

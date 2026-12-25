@@ -3133,5 +3133,80 @@
     "cluster": "power-local-llm",
     "urlSlug": "label-studio-review",
     "url": "/power-local-llm/label-studio-review"
+  },
+  "browser-mcp": {
+    "cluster": "power-local-llm",
+    "urlSlug": "browser-mcp-review",
+    "url": "/power-local-llm/browser-mcp-review"
+  },
+  "lollms-webui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lollms-webui-review",
+    "url": "/power-local-llm/lollms-webui-review"
+  },
+  "cloud-cli": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cloud-cli-review",
+    "url": "/power-local-llm/cloud-cli-review"
+  },
+  "codeg": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codeg-review",
+    "url": "/power-local-llm/codeg-review"
+  },
+  "1panel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "1panel-review",
+    "url": "/power-local-llm/1panel-review"
+  },
+  "repomix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "repomix-review",
+    "url": "/power-local-llm/repomix-review"
+  },
+  "atlas": {
+    "cluster": "power-local-llm",
+    "urlSlug": "atlas-review",
+    "url": "/power-local-llm/atlas-review"
+  },
+  "pi-desktop": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pi-desktop-review",
+    "url": "/power-local-llm/pi-desktop-review"
+  },
+  "cvat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cvat-review",
+    "url": "/power-local-llm/cvat-review"
+  },
+  "fiftyone": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fiftyone-review",
+    "url": "/power-local-llm/fiftyone-review"
+  },
+  "claude-mem": {
+    "cluster": "power-local-llm",
+    "urlSlug": "claude-mem-review",
+    "url": "/power-local-llm/claude-mem-review"
+  },
+  "trendradar": {
+    "cluster": "power-local-llm",
+    "urlSlug": "trendradar-review",
+    "url": "/power-local-llm/trendradar-review"
+  },
+  "h2o-llm-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "h2o-llm-studio-review",
+    "url": "/power-local-llm/h2o-llm-studio-review"
+  },
+  "agenta": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agenta-review",
+    "url": "/power-local-llm/agenta-review"
+  },
+  "apache-maka": {
+    "cluster": "power-local-llm",
+    "urlSlug": "apache-maka-review",
+    "url": "/power-local-llm/apache-maka-review"
   }
 }

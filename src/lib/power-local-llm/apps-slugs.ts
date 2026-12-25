@@ -563,6 +563,21 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'libre-webui': 'libre-webui',
   'utsuwa': 'utsuwa',
   'label-studio': 'label-studio',
+  'browser-mcp': 'browser-mcp',
+  'lollms-webui': 'lollms-webui',
+  'cloud-cli': 'cloud-cli',
+  'codeg': 'codeg',
+  '1panel': '1panel',
+  'repomix': 'repomix',
+  'atlas': 'atlas',
+  'pi-desktop': 'pi-desktop',
+  'cvat': 'cvat',
+  'fiftyone': 'fiftyone',
+  'claude-mem': 'claude-mem',
+  'trendradar': 'trendradar',
+  'h2o-llm-studio': 'h2o-llm-studio',
+  'agenta': 'agenta',
+  'apache-maka': 'apache-maka',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

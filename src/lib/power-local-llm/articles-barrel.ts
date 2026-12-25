@@ -758,6 +758,21 @@ import { article as a_langbot_review } from './articles/langbot-review'
 import { article as a_libre_webui_review } from './articles/libre-webui-review'
 
 import { article as a_label_studio_review } from './articles/label-studio-review'
+import { article as a_browser_mcp_review } from './articles/browser-mcp-review'
+import { article as a_lollms_webui_review } from './articles/lollms-webui-review'
+import { article as a_cloud_cli_review } from './articles/cloud-cli-review'
+import { article as a_codeg_review } from './articles/codeg-review'
+import { article as a_1panel_review } from './articles/1panel-review'
+import { article as a_repomix_review } from './articles/repomix-review'
+import { article as a_atlas_review } from './articles/atlas-review'
+import { article as a_pi_desktop_review } from './articles/pi-desktop-review'
+import { article as a_cvat_review } from './articles/cvat-review'
+import { article as a_fiftyone_review } from './articles/fiftyone-review'
+import { article as a_claude_mem_review } from './articles/claude-mem-review'
+import { article as a_trendradar_review } from './articles/trendradar-review'
+import { article as a_h2o_llm_studio_review } from './articles/h2o-llm-studio-review'
+import { article as a_agenta_review } from './articles/agenta-review'
+import { article as a_apache_maka_review } from './articles/apache-maka-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1553,6 +1568,21 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'langbot-review': a_langbot_review,
   'libre-webui-review': a_libre_webui_review,
   'label-studio-review': a_label_studio_review,
+  'browser-mcp-review': a_browser_mcp_review,
+  'lollms-webui-review': a_lollms_webui_review,
+  'cloud-cli-review': a_cloud_cli_review,
+  'codeg-review': a_codeg_review,
+  '1panel-review': a_1panel_review,
+  'repomix-review': a_repomix_review,
+  'atlas-review': a_atlas_review,
+  'pi-desktop-review': a_pi_desktop_review,
+  'cvat-review': a_cvat_review,
+  'fiftyone-review': a_fiftyone_review,
+  'claude-mem-review': a_claude_mem_review,
+  'trendradar-review': a_trendradar_review,
+  'h2o-llm-studio-review': a_h2o_llm_studio_review,
+  'agenta-review': a_agenta_review,
+  'apache-maka-review': a_apache_maka_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

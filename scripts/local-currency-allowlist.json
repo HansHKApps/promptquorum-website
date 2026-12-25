@@ -296,6 +296,10 @@
     "src/lib/power-local-llm/articles/outlier-review.ts": {
       "reason": "All dollar amounts are the Outlier Pro licence price ($39, $28.47 with the maker's code), billed by Kerr & Company LLC in US dollars on outlier.host; no hardware or retail prices.",
       "date": "2026-12-25"
+    },
+    "src/lib/power-local-llm/articles/agenta-review.ts": {
+      "reason": "Agenta Cloud SaaS plan prices (USD 0, 29 and 299 per month), billed by the vendor in USD",
+      "date": "2026-12-25"
     }
   }
 }
