@@ -4,7 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 
-export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips", "segTranslation", "colLocalEngine", "colWebPages", "colDocuments", "colSubtitles", "colGames", "segBrowserAi", "colFullBrowser", "colPageChat", "segChatData", "colNaturalQuery", "colDatabases", "colDataFiles", "colCharts"] as const
+export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips", "segTranslation", "colLocalEngine", "colWebPages", "colDocuments", "colSubtitles", "colGames", "segBrowserAi", "colFullBrowser", "colPageChat", "segChatData", "colNaturalQuery", "colDatabases", "colDataFiles", "colCharts", "segWriting", "colDocumentEditor", "colEmailTools", "colResumeBuilder", "colSummarize"] as const
 export type CompareUiKey = (typeof COMPARE_UI_KEYS)[number]
 export type CompareStrings = Record<CompareUiKey, string>
 
@@ -183,7 +183,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "Ask in plain language",
     "colDatabases": "Connects to database servers",
     "colDataFiles": "Opens CSV / Excel files",
-    "colCharts": "Charts or dashboards"
+    "colCharts": "Charts or dashboards",
+    "segWriting": "Writing, email and documents",
+    "colDocumentEditor": "Edits office documents",
+    "colEmailTools": "Email assistance",
+    "colResumeBuilder": "Resumes and cover letters",
+    "colSummarize": "Summaries"
   },
   "de": {
     "tool": "Werkzeug",
@@ -359,7 +364,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "Fragen in Alltagssprache",
     "colDatabases": "Verbindet Datenbankserver",
     "colDataFiles": "Öffnet CSV-/Excel-Dateien",
-    "colCharts": "Diagramme / Dashboards"
+    "colCharts": "Diagramme / Dashboards",
+    "segWriting": "Schreiben, E-Mail und Dokumente",
+    "colDocumentEditor": "Bearbeitet Office-Dokumente",
+    "colEmailTools": "E-Mail-Hilfe",
+    "colResumeBuilder": "Lebenslauf und Anschreiben",
+    "colSummarize": "Zusammenfassungen"
   },
   "fr": {
     "tool": "Outil",
@@ -535,7 +545,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "Questions en langage courant",
     "colDatabases": "Connexion à des serveurs de bases",
     "colDataFiles": "Ouvre les fichiers CSV / Excel",
-    "colCharts": "Graphiques / tableaux de bord"
+    "colCharts": "Graphiques / tableaux de bord",
+    "segWriting": "Rédaction, e-mail et documents",
+    "colDocumentEditor": "Édite des documents bureautiques",
+    "colEmailTools": "Aide aux e-mails",
+    "colResumeBuilder": "CV et lettres de motivation",
+    "colSummarize": "Résumés"
   },
   "es": {
     "tool": "Herramienta",
@@ -711,7 +726,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "用自然语言提问",
     "colDatabases": "连接数据库服务器",
     "colDataFiles": "支持 CSV/Excel 文件",
-    "colCharts": "图表或仪表盘"
+    "colCharts": "图表或仪表盘",
+    "segWriting": "写作、邮件与文档",
+    "colDocumentEditor": "编辑办公文档",
+    "colEmailTools": "邮件辅助",
+    "colResumeBuilder": "简历与求职信",
+    "colSummarize": "摘要"
   },
   "ja": {
     "tool": "ツール",
@@ -887,7 +907,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "Preguntas en lenguaje natural",
     "colDatabases": "Se conecta a servidores de bases de datos",
     "colDataFiles": "Abre archivos CSV / Excel",
-    "colCharts": "Gráficos o paneles"
+    "colCharts": "Gráficos o paneles",
+    "segWriting": "Escritura, correo y documentos",
+    "colDocumentEditor": "Edita documentos ofimáticos",
+    "colEmailTools": "Ayuda con el correo",
+    "colResumeBuilder": "Currículums y cartas",
+    "colSummarize": "Resúmenes"
   },
   "zh": {
     "tool": "工具",
@@ -1063,7 +1088,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "自然言語で質問",
     "colDatabases": "DBサーバーに接続",
     "colDataFiles": "CSV・Excelを読み込む",
-    "colCharts": "グラフ・ダッシュボード"
+    "colCharts": "グラフ・ダッシュボード",
+    "segWriting": "文章・メール・文書",
+    "colDocumentEditor": "Office文書を編集",
+    "colEmailTools": "メール支援",
+    "colResumeBuilder": "履歴書・職務経歴書",
+    "colSummarize": "要約"
   },
   "pt": {
     "tool": "Ferramenta",
@@ -1239,7 +1269,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "Perguntas em linguagem natural",
     "colDatabases": "Conecta a servidores de banco de dados",
     "colDataFiles": "Abre arquivos CSV / Excel",
-    "colCharts": "Gráficos ou painéis"
+    "colCharts": "Gráficos ou painéis",
+    "segWriting": "Escrita, e-mail e documentos",
+    "colDocumentEditor": "Edita documentos de escritório",
+    "colEmailTools": "Ajuda com e-mails",
+    "colResumeBuilder": "Currículos e cartas",
+    "colSummarize": "Resumos"
   },
   "ar": {
     "tool": "الأداة",
@@ -1415,7 +1450,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "السؤال بلغة طبيعية",
     "colDatabases": "الاتصال بخوادم قواعد البيانات",
     "colDataFiles": "فتح ملفات CSV / Excel",
-    "colCharts": "مخططات أو لوحات معلومات"
+    "colCharts": "مخططات أو لوحات معلومات",
+    "segWriting": "الكتابة والبريد والمستندات",
+    "colDocumentEditor": "تحرير مستندات المكتب",
+    "colEmailTools": "مساعدة البريد",
+    "colResumeBuilder": "السير الذاتية وخطابات التقديم",
+    "colSummarize": "التلخيص"
   },
   "ko": {
     "tool": "도구",
@@ -1591,7 +1631,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colNaturalQuery": "자연어 질문",
     "colDatabases": "DB 서버 연결",
     "colDataFiles": "CSV·Excel 파일 지원",
-    "colCharts": "차트·대시보드"
+    "colCharts": "차트·대시보드",
+    "segWriting": "글쓰기·이메일·문서",
+    "colDocumentEditor": "오피스 문서 편집",
+    "colEmailTools": "이메일 지원",
+    "colResumeBuilder": "이력서·자기소개서",
+    "colSummarize": "요약"
   }
 }
 

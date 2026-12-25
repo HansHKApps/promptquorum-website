@@ -36289,6 +36289,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+    "excerpt": "Compare 3 tools for documents, email and resumes that can use Ollama: editing, summaries, MCP, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI zum Schreiben, für E-Mail und Dokumente im Vergleich (2026)",
+    "excerpt": "3 Werkzeuge für Dokumente, E-Mail und Lebenslauf mit Ollama-Anschluss: Bearbeiten, Zusammenfassen, MCP, Preis, Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "IA locale pour écrire, e-mails et documents : comparatif (2026)",
+    "excerpt": "3 outils pour documents, e-mails et CV compatibles Ollama : édition, résumés, MCP, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIの文章・メール・文書ツール比較（2026年）",
+    "excerpt": "Ollamaが使える文書・メール・履歴書ツール3本を比較。編集、要約、MCP、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 写作、邮件与文档工具对比（2026）",
+    "excerpt": "对比 3 款可接入 Ollama 的文档、邮件与简历工具：编辑、摘要、MCP、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "IA local para escribir, correo y documentos: comparativa (2026)",
+    "excerpt": "Compara 3 herramientas de documentos, correo y currículum con Ollama: edición, resúmenes, MCP, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "IA local para escrever, e-mail e documentos: comparativo (2026)",
+    "excerpt": "Compare 3 ferramentas de documentos, e-mail e currículo com Ollama: edição, resumos, MCP, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "أدوات الكتابة والبريد والمستندات بالذكاء المحلي (2026)",
+    "excerpt": "مقارنة 3 أدوات للمستندات والبريد والسيرة الذاتية المتوافقة مع Ollama: التحرير والتلخيص وMCP والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 글쓰기·이메일·문서 도구 비교(2026)",
+    "excerpt": "Ollama를 쓸 수 있는 문서·이메일·이력서 도구 3개 비교: 편집, 요약, MCP, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-writing-document-apps-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
     "excerpt": "Compare 13 local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
     "publishDate": "2026-11-17",

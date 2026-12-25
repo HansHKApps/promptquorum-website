@@ -370,6 +370,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-llm-code-development-compared',
   // Category comparison guide for documents-research / document parsing (all 9 locales, risk gate PASS 10/10) — generated table, see apps/compare-schema.ts
   'local-pdf-parsers-compared',
+  'local-ai-writing-document-apps-compared',
   'local-ai-chat-with-data-compared',
   'local-ai-browser-sidebars-compared',
   'local-ai-translation-apps-compared',

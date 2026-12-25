@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 535,
+    "totalCount": 536,
     "capped": true
   },
   "llama.cpp": {
@@ -14888,9 +14888,17 @@
         "url": "/power-local-llm/reactive-resume-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "T3 Code": {
@@ -15931,6 +15939,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alh-pro-review",
         "title": "ALH Pro Review: Free Local AI Video and Image Upscaler for Windows and Android",
         "url": "/power-local-llm/alh-pro-review",
@@ -15952,17 +15968,9 @@
         "url": "/power-local-llm/brainsoup-review",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "chatwise-review",
-        "title": "ChatWise Review: Desktop Chat App for Your Own API Keys and an Ollama Provider",
-        "url": "/power-local-llm/chatwise-review",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 377,
+    "totalCount": 378,
     "capped": true
   },
   "Qdrant": {
@@ -19083,6 +19091,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-email-and-calendar-automation",
         "title": "Local AI Email Triage with Ollama and Thunderbird (2026)",
         "url": "/power-local-llm/local-llm-email-and-calendar-automation",
@@ -19090,7 +19106,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Stability Matrix": {
@@ -23728,9 +23744,17 @@
         "url": "/power-local-llm/onlyoffice-docs-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Agenvoy": {

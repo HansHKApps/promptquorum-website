@@ -312,6 +312,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'local-ai-translation-apps-compared': 'local-ai-translation-apps-compared',
   'local-ai-browser-sidebars-compared': 'local-ai-browser-sidebars-compared',
   'local-ai-chat-with-data-compared': 'local-ai-chat-with-data-compared',
+  'local-ai-writing-document-apps-compared': 'local-ai-writing-document-apps-compared',
   'local-pdf-parsers-compared':              'local-pdf-parsers-compared',
   'local-llm-chat-assistants-compared':      'local-llm-chat-assistants-compared',
   'local-llm-code-development-compared':     'local-llm-code-development-compared',

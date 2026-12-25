@@ -141798,5 +141798,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "0d23d5a1-9bba-40da-827e-c307cb57177a",
+    "slug": "/power-local-llm/local-ai-writing-document-apps-compared",
+    "date": "2026-12-25T07:34:11.009Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Writing, Email and Document Tools Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (3 writing, email and document tools)",
+    "queries": [
+      "local ai writing assistant",
+      "thunderbird ollama add-on",
+      "onlyoffice local ai"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

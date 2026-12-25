@@ -64,6 +64,23 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // Document chat, notes and search tools in this group are compared in the knowledge-retrieval segments (they select tools by category key, not by group).
   'documents-research': [
     {
+      key: 'writing-documents',
+      label: 'Writing, email and documents',
+      subs: ['writing-email'],
+      article: 'local-ai-writing-document-apps-compared',
+      tools: ['onlyoffice-docs', 'reactive-resume', 'thunderai'],
+      labelKey: 'segWriting',
+      attributes: [
+        { key: 'documentEditor', label: 'Edits office documents', kind: 'boolean' },
+        { key: 'emailTools', label: 'Email assistance', kind: 'boolean' },
+        { key: 'resumeBuilder', label: 'Resumes and cover letters', kind: 'boolean' },
+        { key: 'summarize', label: 'Summaries', kind: 'boolean' },
+        { key: 'ollama', label: 'Connects to Ollama', kind: 'boolean' },
+        { key: 'customEndpoint', label: 'OpenAI-compatible endpoints', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
       key: 'chat-with-data',
       label: 'Chat with your data',
       subs: ['chat-with-data'],
