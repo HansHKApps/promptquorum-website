@@ -308,6 +308,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'local-llm-run-serve-compared':            'local-llm-run-serve-compared',
   'local-llm-knowledge-retrieval-compared':  'local-llm-knowledge-retrieval-compared',
   'local-ai-photo-editing-upscaling-compared': 'local-ai-photo-editing-upscaling-compared',
+  'local-ai-video-editing-compared': 'local-ai-video-editing-compared',
   'local-pdf-parsers-compared':              'local-pdf-parsers-compared',
   'local-llm-chat-assistants-compared':      'local-llm-chat-assistants-compared',
   'local-llm-code-development-compared':     'local-llm-code-development-compared',

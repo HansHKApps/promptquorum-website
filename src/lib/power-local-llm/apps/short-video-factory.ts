@@ -52,5 +52,7 @@ export const app: ToolRecord = {
     ko: '프롬프트와 가지고 있는 클립으로 대본, 음성 해설, 자막이 있는 숏폼 영상을 만들어 주는 오픈소스 데스크톱 앱(AGPL-3.0). 대본용 LLM은 클라우드 제공업체나 로컬 Ollama·LM Studio 모델을 쓸 수 있습니다',
   },
   reviewSlug: 'short-video-factory-review',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { captions: true, voiceover: true, batch: true },
   lastVerifiedDate: '2026-12-22',
 }

@@ -78,6 +78,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://github.com/ronak-create/FableCut/releases',
   },
   verdict: 'Best for developers and video editors who want an AI agent (Claude, Codex, Gemini CLI, Cursor, opencode, or Amp) to cut video directly from a prompt, with clips and the project.json timeline kept in a local folder according to its site; limited because PromptQuorum found no privacy policy, terms or company page on fablecut.space when it read the site on 23 December 2026, the repository is owned by an individual GitHub account, and PromptQuorum did not test it.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { timeline: true, captions: true, autoClips: true, mcp: true },
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-20', // GitHub API: repo pushed_at 2026-12-20T12:38:31Z, latest commit 5def4945; latest release v1.24.0 (2026-12-12); read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/ronak-create/FableCut',

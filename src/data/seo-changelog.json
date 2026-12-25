@@ -141718,5 +141718,25 @@
     ],
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "fdfe7e0b-3486-4c44-bad1-37e208ecce84",
+    "slug": "/power-local-llm/local-ai-video-editing-compared",
+    "date": "2026-12-25T07:00:06.873Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "(new page)",
+        "new": "Local AI Video Editing Apps Compared (2026)"
+      }
+    ],
+    "reason": "New topic comparison page (6 AI video editing apps)",
+    "queries": [
+      "local ai video editor",
+      "open source ai video editing",
+      "ai shorts generator self hosted"
+    ],
+    "baseline": null,
+    "deployedAt": null
   }
 ]

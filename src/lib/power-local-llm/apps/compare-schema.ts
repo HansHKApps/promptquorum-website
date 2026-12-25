@@ -123,6 +123,23 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
   // tools with nothing in common to compare. Tools without their own review are not in the table.
   'images-video': [
     {
+      key: 'ai-video-editing',
+      label: 'AI video editing',
+      subs: ['video-editing'],
+      article: 'local-ai-video-editing-compared',
+      tools: ['short-video-factory', 'davinci-resolve-studio', 'fablecut', 'openchatcut', 'openshorts', 'topaz-video'],
+      labelKey: 'segVideoEdit',
+      attributes: [
+        { key: 'timeline', label: 'Timeline editor', kind: 'boolean' },
+        { key: 'captions', label: 'Captions / transcription', kind: 'boolean' },
+        { key: 'voiceover', label: 'AI voiceover or dubbing', kind: 'boolean' },
+        { key: 'autoClips', label: 'Short clips from long video', kind: 'boolean' },
+        { key: 'upscaling', label: 'Upscaling', kind: 'boolean' },
+        { key: 'batch', label: 'Batch processing', kind: 'boolean' },
+        { key: 'mcp', label: 'MCP support', kind: 'boolean' },
+      ],
+    },
+    {
       key: 'photo-editing',
       label: 'Photo editing & upscaling',
       subs: ['editing-upscaling'],

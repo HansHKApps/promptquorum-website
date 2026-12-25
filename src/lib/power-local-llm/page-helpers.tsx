@@ -1585,6 +1585,7 @@ const HUB_THEMES: Array<{
       'stableswarmui-review',
       'animatediff-video-generation-guide',
       'local-llm-images-video-compared',
+      'local-ai-video-editing-compared',
       'local-ai-photo-editing-upscaling-compared',
       'diffusionbee-review',
       'diffusionbear-review',

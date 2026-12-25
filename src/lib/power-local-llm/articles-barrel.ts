@@ -362,6 +362,7 @@ import { article as a_local_llm_images_video_compared } from './articles/local-l
 import { article as a_local_llm_run_serve_compared } from './articles/local-llm-run-serve-compared'
 import { article as a_local_llm_knowledge_retrieval_compared } from './articles/local-llm-knowledge-retrieval-compared'
 import { article as a_local_pdf_parsers_compared } from './articles/local-pdf-parsers-compared'
+import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_local_ai_photo_editing_upscaling_compared } from './articles/local-ai-photo-editing-upscaling-compared'
 import { article as a_local_llm_chat_assistants_compared } from './articles/local-llm-chat-assistants-compared'
 import { article as a_local_llm_code_development_compared } from './articles/local-llm-code-development-compared'
@@ -970,6 +971,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-llm-run-serve-compared':                   a_local_llm_run_serve_compared,
   'local-llm-knowledge-retrieval-compared':         a_local_llm_knowledge_retrieval_compared,
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
+  'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'local-pdf-parsers-compared':                     a_local_pdf_parsers_compared,
   'local-llm-chat-assistants-compared':             a_local_llm_chat_assistants_compared,
   'local-llm-code-development-compared':            a_local_llm_code_development_compared,

@@ -35965,6 +35965,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Video Editing Apps Compared (2026)",
+    "excerpt": "Compare 6 AI video editing apps you can run on your computer or server: timeline, captions, voiceover, short clips, upscaling, price and licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI-Videobearbeitung: Apps im Vergleich (2026)",
+    "excerpt": "6 KI-Video-Apps für Rechner oder Server im Vergleich: Timeline, Untertitel, Vertonung, Kurzclips, Upscaling, Preis und Lizenz.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/de/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Montage vidéo par IA locale : applications comparées (2026)",
+    "excerpt": "6 applications vidéo à IA, sur ordinateur ou serveur, comparées : timeline, sous-titres, voix off, extraits, upscaling, prix et licence.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/fr/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAI動画編集アプリ比較（2026年）",
+    "excerpt": "PCやサーバーで使うAI動画アプリ6本を比較。タイムライン、字幕、ナレーション、ショート生成、高画質化、価格、ライセンス。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ja/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "本地 AI 视频编辑应用对比（2026）",
+    "excerpt": "对比 6 款可在电脑或服务器上运行的 AI 视频应用：时间线、字幕、配音、短片生成、画质提升、价格与许可证。",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/zh/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Edición de vídeo con IA local: apps comparadas (2026)",
+    "excerpt": "Compare 6 apps de vídeo con IA para su PC o servidor: línea de tiempo, subtítulos, locución, clips cortos, escalado, precio y licencia.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/es/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Edição de vídeo com IA local: apps comparados (2026)",
+    "excerpt": "Compare 6 apps de vídeo com IA para PC ou servidor: linha do tempo, legendas, narração, cortes curtos, upscaling, preço e licença.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/pt/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي (2026)",
+    "excerpt": "مقارنة 6 من تطبيقات الفيديو بالذكاء الاصطناعي للحاسوب أو الخادم: الخط الزمني والترجمة والتعليق والمقاطع القصيرة والسعر والترخيص.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ar/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 영상 편집 앱 비교(2026)",
+    "excerpt": "PC나 서버에서 쓰는 AI 영상 앱 6개 비교: 타임라인, 자막, 내레이션, 쇼츠 생성, 업스케일링, 가격, 라이선스.",
+    "publishDate": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "url": "/ko/power-local-llm/local-ai-video-editing-compared",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
     "excerpt": "Compare 13 local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.",
     "publishDate": "2026-11-17",

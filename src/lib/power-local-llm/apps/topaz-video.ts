@@ -58,6 +58,8 @@ export const app: ToolRecord = {
     versionSourceUrl: 'https://community.topazlabs.com/t/topaz-video-1-8-0/106153',
   },
   verdict: 'Best for people who enhance or upscale video on a Windows or Mac desktop and want rendering on their own GPU with optional cloud rendering for some models; limited by subscription-only pricing, cloud-only models and credits, a hardware floor that rises for the Starlight models, and quality and speed that PromptQuorum could not check.',
+  // Topic comparison attributes from the official site, README or store listing, read 2026-12-25 (a missing key = not stated, never false).
+  compare: { upscaling: true },
   lastVerifiedDate: '2026-12-24',
   lastUpstreamUpdate: '2026-12-11', // Topaz Video 1.8.0 release post, read 2026-12-24
   lastUpstreamUpdateSource: 'https://community.topazlabs.com/t/topaz-video-1-8-0/106153',

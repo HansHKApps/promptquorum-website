@@ -4,7 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 
-export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin"] as const
+export const COMPARE_UI_KEYS = ["tool", "review", "readReview", "expandTable", "copyTable", "copied", "copyFailed", "close", "notStatedNote", "yes", "no", "notStated", "priceFree", "priceFreemium", "pricePaid", "localityLocal", "localityHybrid", "localityCloud", "hardwareCpu", "hardwareVaries", "hardwareVram", "hardwareRam", "colPrice", "colLicense", "colPlatforms", "colRuns", "colHardware", "colVersion", "colLanguages", "colVoiceCloning", "colStreaming", "colCpuUsable", "colApiServer", "colRealtime", "colSpeakerLabels", "colFullyLocal", "colBargeIn", "colCustomLlm", "colTelephony", "segTts", "segStt", "segAgents", "groupVoiceAudio", "blockTitle", "blockComparedIn", "blockCategory", "blockAlsoReviewed", "chooseTools", "readFullReviews", "selectAtLeastTwo", "readFullComparison", "colInpainting", "colVideoGeneration", "colNodeWorkflow", "colExtensions", "colLowVram", "colOcr", "colMultiImage", "segImageVideo", "segVision", "colOpenaiApi", "colNvidiaGpu", "colAppleSilicon", "colAmdGpu", "colCpuInference", "colDistributed", "colDesktopApp", "colModelLibrary", "colHeadless", "colLocalModels", "colFallback", "segEngines", "segRuntimes", "segGateways", "colVisualBuilder", "colLocalLlm", "colAgents", "colMultiVector", "colDockerDeploy", "colMultiFormat", "colCitations", "colEmbeddedMode", "colHybridSearch", "colMetadataFilter", "colClustered", "colManagedCloud", "colNoteApp", "colSemanticSearch", "colChatNotes", "colWebSearch", "colPrivateDocs", "segRag", "segDocChat", "segVector", "segNotes", "segSearch", "colBuiltInEngine", "colOllama", "colCustomEndpoint", "colMcp", "colFileChat", "colVoice", "colOffline", "colImportModels", "colModelDownloads", "colVisionInput", "colMultiUser", "colMemory", "colToolUse", "colCharacterCards", "colLorebooks", "colGroupChats", "colLocalBackends", "segDesktop", "segMobile", "segWebSelf", "segAssistants", "segRoleplay", "colVscode", "colJetbrains", "colAgentMode", "colAutocomplete", "colMultiAgent", "colToolCalling", "colCodeExecution", "colWebBrowsing", "colSandbox", "segCoding", "segAgentFw", "segAutonomous", "segWorkflow", "colLoraQlora", "colWebUi", "colMultiGpu", "colExportGguf", "colTracing", "colEvaluations", "colPromptManagement", "colOpenTelemetry", "segFineTune", "segObservability", "colInputFormats", "colOutputFormats", "colTableExtraction", "colBoundingBoxes", "colLanguageBindings", "segDocParsing", "segPhotoEdit", "colUpscaling", "colDenoise", "colBackgroundRemoval", "colFaceTools", "colObjectRemoval", "colBatch", "colHostPlugin", "segVideoEdit", "colTimeline", "colCaptions", "colVoiceover", "colAutoClips"] as const
 export type CompareUiKey = (typeof COMPARE_UI_KEYS)[number]
 export type CompareStrings = Record<CompareUiKey, string>
 
@@ -164,7 +164,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "Face restore or enhance",
     "colObjectRemoval": "Object removal",
     "colBatch": "Batch processing",
-    "colHostPlugin": "Plug-in for other editors"
+    "colHostPlugin": "Plug-in for other editors",
+    "segVideoEdit": "AI video editing",
+    "colTimeline": "Timeline editor",
+    "colCaptions": "Captions / transcription",
+    "colVoiceover": "AI voiceover or dubbing",
+    "colAutoClips": "Short clips from long video"
   },
   "de": {
     "tool": "Werkzeug",
@@ -321,7 +326,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "Gesichter restaurieren/verbessern",
     "colObjectRemoval": "Objekte entfernen",
     "colBatch": "Stapelverarbeitung",
-    "colHostPlugin": "Plug-in für andere Editoren"
+    "colHostPlugin": "Plug-in für andere Editoren",
+    "segVideoEdit": "KI-Videobearbeitung",
+    "colTimeline": "Timeline-Editor",
+    "colCaptions": "Untertitel / Transkription",
+    "colVoiceover": "KI-Vertonung oder Dubbing",
+    "colAutoClips": "Kurzclips aus langen Videos"
   },
   "fr": {
     "tool": "Outil",
@@ -478,7 +488,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "Restauration des visages",
     "colObjectRemoval": "Suppression d’objets",
     "colBatch": "Traitement par lot",
-    "colHostPlugin": "Plug-in pour d’autres éditeurs"
+    "colHostPlugin": "Plug-in pour d’autres éditeurs",
+    "segVideoEdit": "Montage vidéo par IA",
+    "colTimeline": "Montage sur timeline",
+    "colCaptions": "Sous-titres / transcription",
+    "colVoiceover": "Voix off ou doublage par IA",
+    "colAutoClips": "Extraits courts de longues vidéos"
   },
   "es": {
     "tool": "Herramienta",
@@ -635,7 +650,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "Restauración de rostros",
     "colObjectRemoval": "Eliminación de objetos",
     "colBatch": "Procesamiento por lotes",
-    "colHostPlugin": "Plugin para otros editores"
+    "colHostPlugin": "Plugin para otros editores",
+    "segVideoEdit": "AI 视频编辑",
+    "colTimeline": "时间线编辑",
+    "colCaptions": "字幕/转写",
+    "colVoiceover": "AI 配音",
+    "colAutoClips": "长视频切短片"
   },
   "ja": {
     "tool": "ツール",
@@ -792,7 +812,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "顔の復元・補正",
     "colObjectRemoval": "オブジェクト消去",
     "colBatch": "一括処理",
-    "colHostPlugin": "他のエディタ用プラグイン"
+    "colHostPlugin": "他のエディタ用プラグイン",
+    "segVideoEdit": "Edición de vídeo con IA",
+    "colTimeline": "Editor con línea de tiempo",
+    "colCaptions": "Subtítulos / transcripción",
+    "colVoiceover": "Locución o doblaje con IA",
+    "colAutoClips": "Clips cortos de vídeos largos"
   },
   "zh": {
     "tool": "工具",
@@ -949,7 +974,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "人脸修复/增强",
     "colObjectRemoval": "物体移除",
     "colBatch": "批量处理",
-    "colHostPlugin": "其他编辑器插件"
+    "colHostPlugin": "其他编辑器插件",
+    "segVideoEdit": "AI動画編集",
+    "colTimeline": "タイムライン編集",
+    "colCaptions": "字幕・文字起こし",
+    "colVoiceover": "AIナレーション・吹替",
+    "colAutoClips": "長尺から短尺クリップ"
   },
   "pt": {
     "tool": "Ferramenta",
@@ -1106,7 +1136,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "Restauração de rostos",
     "colObjectRemoval": "Remoção de objetos",
     "colBatch": "Processamento em lote",
-    "colHostPlugin": "Plugin para outros editores"
+    "colHostPlugin": "Plugin para outros editores",
+    "segVideoEdit": "Edição de vídeo com IA",
+    "colTimeline": "Editor com linha do tempo",
+    "colCaptions": "Legendas / transcrição",
+    "colVoiceover": "Narração ou dublagem por IA",
+    "colAutoClips": "Cortes curtos de vídeos longos"
   },
   "ar": {
     "tool": "الأداة",
@@ -1263,7 +1298,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "ترميم الوجوه أو تحسينها",
     "colObjectRemoval": "إزالة العناصر",
     "colBatch": "المعالجة الدفعية",
-    "colHostPlugin": "إضافة لمحررات أخرى"
+    "colHostPlugin": "إضافة لمحررات أخرى",
+    "segVideoEdit": "تحرير الفيديو بالذكاء الاصطناعي",
+    "colTimeline": "محرر بخط زمني",
+    "colCaptions": "ترجمة نصية / تفريغ",
+    "colVoiceover": "تعليق صوتي أو دبلجة",
+    "colAutoClips": "مقاطع قصيرة من فيديو طويل"
   },
   "ko": {
     "tool": "도구",
@@ -1420,7 +1460,12 @@ const STRINGS: Partial<Record<Language, CompareStrings>> = {
     "colFaceTools": "얼굴 복원·보정",
     "colObjectRemoval": "객체 제거",
     "colBatch": "일괄 처리",
-    "colHostPlugin": "다른 편집기용 플러그인"
+    "colHostPlugin": "다른 편집기용 플러그인",
+    "segVideoEdit": "AI 영상 편집",
+    "colTimeline": "타임라인 편집",
+    "colCaptions": "자막·받아쓰기",
+    "colVoiceover": "AI 내레이션·더빙",
+    "colAutoClips": "긴 영상에서 쇼츠 추출"
   }
 }
 
