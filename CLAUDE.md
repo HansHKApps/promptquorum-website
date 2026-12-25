@@ -140,21 +140,15 @@ All Prompt Engineering articles automatically generate language-specific Open Gr
 
 Writers do not need to create or manage og:images; they are handled automatically by the system.
 
-## Hero Images Must Be Localized — No Language Exceptions
+## No New Pictures (owner rule 2026-12-25, HARD)
 
-**MANDATORY rule, no exceptions:** every article's `heroImage` field, in **every language block**, must point to a hero image rendered **in that block's own language**. Never point two different language blocks at the same hero file, and never reuse the `-en` hero as a placeholder for other locales "until someone gets to it later." A hero image with English text baked into it, served on a Spanish/German/Japanese page, is a visible, embarrassing bug — it is exactly the kind of crawler-visible English-on-a-translated-page defect this repo's i18n rules exist to prevent (see the "Critical: Server-to-Client Language Handoff" section above).
+**Never create a new picture.** No hero images, posters, diagrams, screenshots-as-art or any other new image file for new or updated pages, apps, comparisons or roundups, in any cluster or language. This covers `/api/hero-image`, the `scripts/gen-*heroes*` scripts and paid image tools. Only an explicit order from the owner, naming the pictures, lifts it for that order.
 
-This applies to every cluster that uses static pre-rendered hero images (`power-local-llm`, `local-llms`, etc. — anywhere an article sets `heroImage: '/images/{slug}-hero-{lang}.webp'`). It does **not** apply to the Prompt Engineering `/api/og/[slug]` route above, which renders OG images on-demand per request and is already language-aware automatically.
+- **New page:** leave `heroImage` out of every language block. The share preview (`og:image`) then comes from `/api/og/<slug>` automatically; nothing to make or commit.
+- **Existing page:** keep its pictures as they are. Don't regenerate them. If a picture shows something false, remove the `heroImage` field (all affected languages) instead of making a new one.
+- Never point one language block at another language's picture.
 
-**How to generate a hero image for one language:**
-1. Start the dev server (`npm run dev`).
-2. POST to `http://localhost:3000/api/hero-image` with `{ lang, title, highlights, facts, footer }`. **Discover posters must be sparse** — Discover cards show mostly on phones, next to three other cards, so the image is a bold full-bleed poster of ~30 words total: the localized article title (huge) plus up to 3 hand-written `highlights` of ≤7 words each (≤16 chars for zh/ja/ko). Never pass prose sentences: the route *drops* any line over 9 words (20 CJK chars) instead of truncating it, then falls back to short `facts` values, then to headline-only. `bullets` is still accepted and subject to the same rule, so long `quickAnswerTop.bullets` no longer render. Write `highlights` per language from that article's own translated content — never invent claims.
-3. **For FeatureAppPost review articles**, still pass `facts` (license, RAM/VRAM, price, platforms; same source and localization rules as before — reuse `directory-i18n.ts` strings, omit `null`/`'TODO'`). They are not drawn as chips any more (unreadable at thumbnail size) but become the poster's punch lines when no `highlights` fit, so keep each value short (`MIT`, `Free`, `8 GB RAM`). There is no minimum-body-chars floor any more; only `title` is required.
-4. Save the returned PNG to `public/images/{slug}-hero-{lang}.png`, then convert to lossless WebP (`sharp({lossless: true, effort: 6})`, matching `scripts/convert-heroes-to-webp.mjs`) and delete the intermediate PNG.
-5. Reference the resulting `{slug}-hero-{lang}.webp` from that language block's `heroImage` field — never from any other block.
-6. Repeat for **all 9 languages** (en, de, fr, ja, zh, es, pt, ar, ko) before considering a new article "done." Generating only the English hero and shipping the other 8 language blocks without their own hero is the same class of bug as shipping English body text on a translated URL.
-
-Existing batch scripts (`scripts/gen-batch*.mjs`, `scripts/gen-hub-heroes.mjs`, `scripts/gen-32-review-heroes.mjs`) show the working pattern — one hero spec object per language, one API call per language, one output file per language. Follow that pattern for new articles instead of improvising a shortcut.
+This rule replaces every older instruction to generate or localize images.
 
 ## Image Attribution (SVG Branding)
 
@@ -310,7 +304,7 @@ Every NEW directory app gets `hqCountry` (uppercase ISO alpha-2) + `hqCountrySou
 
 **Freshness gate first (owner rule 2026-12-24, HARD):** never add an app with no dated update in the last 3 months. Check before any other work; if it fails, stop and report the date and source. Details: `docs/NEW_APP_INTAKE.md` step 0.
 
-When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review, 9 localized heroes, category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
+When the owner says to add an app (a link, a name, "add it"), that is the complete `docs/NEW_APP_INTAKE.md` run, and nothing in it is "out of scope" or an optional extra: tile, 9-locale review (no new pictures), category comparison data, **platform roundups (step 4b: iPhone and/or Android roundup, 9 locales, `dateModified` bump)**, generated indexes, risk-checker run, `published.ts`, build, commit, **and merge to main**. Do not stop at tile + review and list the rest as "not done"; do not ask first. The only separate step is the deploy, which stays on demand. Report each intake step as DONE / NOT DONE with evidence. This overrides the task-control "scope guard" for app adds: the intake list is the scope.
 
 ## Task control protocol (owner rule 2026-12-05, HARD)
 
