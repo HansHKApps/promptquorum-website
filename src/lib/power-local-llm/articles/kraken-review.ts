@@ -4,6 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -306,6 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Kraken OCR Review: No Windows, Models Come Separately',
       description: 'Kraken reads historical and non-Latin scripts locally. It runs on Linux and macOS, not Windows, and you fetch models yourself. Here is what to expect.',
       url: 'https://www.promptquorum.com/power-local-llm/kraken-review',

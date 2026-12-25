@@ -3,6 +3,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -317,6 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Dive Review: Security Fixes Not Yet in the Download',
       description: 'Dive review: the 0.14.3 download predates security changes made in December. Also what the MCP desktop app does, its optional cloud plan and limits.',
       url: 'https://www.promptquorum.com/power-local-llm/dive-review',

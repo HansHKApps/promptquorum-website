@@ -2,6 +2,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -293,6 +294,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'LMCache Sends Usage Data by Default: How to Turn It Off',
       description: 'LMCache reuses KV cache across vLLM and SGLang requests, but usage statistics are on by default. Opt-out, hardware needs, security fixes, rivals.',
       url: 'https://www.promptquorum.com/power-local-llm/lmcache-review',

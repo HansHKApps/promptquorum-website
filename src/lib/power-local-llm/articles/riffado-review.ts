@@ -1,6 +1,7 @@
 // Riffado review. Sources read 2026-12-25 (repository, docs, issues, website). Not hands-on tested.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -315,7 +316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "Riffado Review: Self-Hosted Transcripts for Plaud",
       description: "Riffado review: self-hosted transcription for Plaud recorders with browser Whisper or Ollama. Setup, data flow, pricing, limits and the open Ollama report.",
       url: "https://www.promptquorum.com/power-local-llm/riffado-review",

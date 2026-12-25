@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -333,6 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Wenlan: Auto Steep, Once On, Reads Your Agent Chats',
       description: 'Wenlan shares one memory across coding agents. Automatic Steep is off by default; turned on, it reads Claude Code and Codex chats. Privacy and setup.',
       url: 'https://www.promptquorum.com/power-local-llm/wenlan-review',

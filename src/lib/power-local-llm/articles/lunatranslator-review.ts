@@ -6,6 +6,7 @@
 // Website ownership: repository homepage field and README links point to lunatranslator.org / docs.lunatranslator.org.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -280,7 +281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "LunaTranslator Review: Its Help Suggests Pausing Defender",
       "description": "LunaTranslator's download page suggests turning off Defender if the file is flagged. What to do instead, how offline translation works and alternatives.",
       "url": "https://www.promptquorum.com/power-local-llm/lunatranslator-review",

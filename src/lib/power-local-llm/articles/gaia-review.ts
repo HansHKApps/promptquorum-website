@@ -5,6 +5,7 @@
 // (2026-12-08); commits on master 2026-12-25. Vendor-billed USD price only (fallback note in de/fr/es/ja/pt/ko). No founder badge.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -362,6 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'GAIA Review: Self-Hosted Gmail Needs a Composio Account',
       description: 'GAIA review: on a self-hosted server, Gmail and Calendar connect through your own Composio project, and the licence allows noncommercial use only.',
       url: 'https://www.promptquorum.com/power-local-llm/gaia-review',

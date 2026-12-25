@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -165,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {"@context": "https://schema.org", "@type": "TechArticle", "headline": "vLLM Semantic Router: What to Check Before You Install", "description": "vLLM Semantic Router sends each request to a local or cloud model. Its example setup listens on every interface without a key: what to check first.", "url": "https://www.promptquorum.com/power-local-llm/vllm-semantic-router-review", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "publisher": {"@type": "Organization", "name": "PromptQuorum", "url": "https://www.promptquorum.com"}, "educationalLevel": "Intermediate", "proficiencyLevel": "Intermediate", "about": [{"@type": "Thing", "name": "vLLM Semantic Router"}, {"@type": "Thing", "name": "LLM router"}, {"@type": "Thing", "name": "Ollama"}, {"@type": "Thing", "name": "vLLM"}], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.promptquorum.com/power-local-llm/vllm-semantic-router-review"}},
+    schema: {"@context": "https://schema.org", "@type": "TechArticle","author":authorRef(), "headline": "vLLM Semantic Router: What to Check Before You Install", "description": "vLLM Semantic Router sends each request to a local or cloud model. Its example setup listens on every interface without a key: what to check first.", "url": "https://www.promptquorum.com/power-local-llm/vllm-semantic-router-review", "inLanguage": "en", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "publisher": {"@type": "Organization", "name": "PromptQuorum", "url": "https://www.promptquorum.com"}, "educationalLevel": "Intermediate", "proficiencyLevel": "Intermediate", "about": [{"@type": "Thing", "name": "vLLM Semantic Router"}, {"@type": "Thing", "name": "LLM router"}, {"@type": "Thing", "name": "Ollama"}, {"@type": "Thing", "name": "vLLM"}], "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.promptquorum.com/power-local-llm/vllm-semantic-router-review"}},
     breadcrumbSchema: {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.promptquorum.com"}, {"@type": "ListItem", "position": 2, "name": "Power Local LLM", "item": "https://www.promptquorum.com/power-local-llm"}, {"@type": "ListItem", "position": 3, "name": "vLLM Semantic Router Review", "item": "https://www.promptquorum.com/power-local-llm/vllm-semantic-router-review"}]},
   },
   de: {

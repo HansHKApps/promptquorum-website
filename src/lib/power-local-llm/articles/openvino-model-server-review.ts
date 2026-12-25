@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -199,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "OpenVINO Model Server: Open to Your Network by Default",
       description: "OpenVINO Model Server serves local models on Intel CPUs, GPUs and NPUs. It listens on all network interfaces and needs no key unless you set one.",
       url: "https://www.promptquorum.com/power-local-llm/openvino-model-server-review",

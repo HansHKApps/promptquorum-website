@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -314,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Axolotl Docs: Telemetry Is On by Default, How to Opt Out",
       "description": "Axolotl review: open-source fine-tuning from a YAML file. Telemetry is on by default. How to switch it off, what GPU you need and where limits are.",
       "url": "https://www.promptquorum.com/power-local-llm/axolotl-review",

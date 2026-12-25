@@ -6,6 +6,7 @@
 // #3087, #3508, #4001. Speed and size figures are Google's. Free, no prices, so non-EN blocks carry no currency figures.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -298,11 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "inLanguage": "en",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
-      "author": {
-        "@type": "Person",
-        "name": "Hans Kuepper",
-        "url": "https://www.promptquorum.com/author/hans-kuepper"
-      },
+      "author": authorRef(),
       "publisher": {
         "@type": "Organization",
         "name": "PromptQuorum",

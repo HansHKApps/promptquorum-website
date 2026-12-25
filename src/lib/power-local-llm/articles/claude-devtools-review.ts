@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -322,6 +323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Claude DevTools: The Docker Setup Asks for No Login',
       description: 'Claude DevTools reads Claude Code logs on your machine, but its Compose file publishes the web view on every network interface. Check before Docker.',
       url: 'https://www.promptquorum.com/power-local-llm/claude-devtools-review',

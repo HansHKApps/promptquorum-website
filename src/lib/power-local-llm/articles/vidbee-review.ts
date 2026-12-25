@@ -5,6 +5,7 @@
 // privacy updated 2026-09-05, terms, about), the nexmoe/VidBee README and source at v2.6.1. Prices: vendor-billed VidBee Cloud in USD.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -336,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "VidBee: Check the Analytics Setting Before You Start",
       "description": "VidBee 2.6.1: free downloader with local transcription. Read about the analytics setting, where AI prompts send text and what the paid Cloud adds.",
       "url": "https://www.promptquorum.com/power-local-llm/vidbee-review",

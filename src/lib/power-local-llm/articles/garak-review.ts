@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -316,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "garak Review: Its Own FAQ Says It Is Not a Benchmark",
       "description": "garak review: the open-source LLM vulnerability scanner for testing your own systems. Why its FAQ says it is no benchmark, plus setup size and limits.",
       "url": "https://www.promptquorum.com/power-local-llm/garak-review",

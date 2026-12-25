@@ -7,6 +7,7 @@
 // No plan prices are quoted, so non-EN blocks carry no currency figures.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -289,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "CowAgent Review: Its Write Limits Are Not a Sandbox",
       "description": "CowAgent's read-only and workspace-write modes are command checks, not an OS sandbox. How to turn the sandbox on, set up Ollama and pick an alternative.",
       "url": "https://www.promptquorum.com/power-local-llm/cowagent-review",

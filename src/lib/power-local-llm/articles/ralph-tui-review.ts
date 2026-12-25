@@ -2,6 +2,7 @@
 // Sources read 2026-12-25, no hands-on testing: ralph-tui.com (+ docs), github.com/subsy/ralph-tui (README, v0.12.1 source, issues), npm ralph-tui. Version 0.12.1 (npm 2026-12-25). Stale warning off.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -300,6 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Ralph TUI Skips Claude Permission Prompts by Default',
       description: 'Ralph TUI runs Claude Code with permission prompts off by default and its sandbox is opt-in. Requirements, local models via Ollama and open points.',
       url: 'https://www.promptquorum.com/power-local-llm/ralph-tui-review',

@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -321,6 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'OpenBitFun: Its Code Sets Full Access as the Default',
       description: 'OpenBitFun is a free agent app for desktop and terminal. In the source we read, Full access is the default: tools run without asking. Check it first.',
       url: 'https://www.promptquorum.com/power-local-llm/openbitfun-review',

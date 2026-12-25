@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -352,6 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: '1Panel: AI Gateway and Skills Hub Need Enterprise Edition',
       description: '1Panel manages Ollama and AI agents on your own Linux server. vLLM management needs Pro or Enterprise; AI Gateway and Skills Hub need Enterprise.',
       url: 'https://www.promptquorum.com/power-local-llm/1panel-review',

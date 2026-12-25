@@ -2,6 +2,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -298,6 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'llm-d Quickstart Needs 4 NVIDIA GPUs: Can You Run It?',
       description: 'llm-d serves models on your own Kubernetes cluster, but the default quickstart expects 4 NVIDIA GPUs. Smaller setups, security fixes and rivals.',
       url: 'https://www.promptquorum.com/power-local-llm/llm-d-review',

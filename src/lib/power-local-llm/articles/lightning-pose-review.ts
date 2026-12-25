@@ -8,6 +8,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -381,6 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Lightning Pose: MIT Code, but Non-Commercial Mouse Weights',
       description: 'Lightning Pose code is MIT while its pre-trained mouse weights are CC BY-NC 4.0. Hardware, operating system limits and analytics default.',
       url: 'https://www.promptquorum.com/power-local-llm/lightning-pose-review',

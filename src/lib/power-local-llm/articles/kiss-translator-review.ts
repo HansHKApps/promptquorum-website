@@ -5,6 +5,7 @@
 // (updated 2026-12-13) on branch dev, release v2.2.10 assets, GitHub issue 710. Free software: no prices to localise.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -334,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "KISS Translator: Local AI Needs the Full Extension",
       "description": "KISS Translator 2.2.10: free bilingual translation extension with local AI. Which builds run models on your device and where your text goes otherwise.",
       "url": "https://www.promptquorum.com/power-local-llm/kiss-translator-review",

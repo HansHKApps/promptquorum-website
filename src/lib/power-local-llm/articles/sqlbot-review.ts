@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -313,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "SQLBot Review: Change the Default Install Settings",
       "description": "SQLBot review: self-hosted text-to-SQL chat with charts. The one-line Docker install runs privileged with a default password, so change both.",
       "url": "https://www.promptquorum.com/power-local-llm/sqlbot-review",

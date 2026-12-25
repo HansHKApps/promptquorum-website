@@ -6,6 +6,7 @@
 // No privacy-policy/imprint page with an operator address was found, so no HQ flag. Free: no storefront prices, so no currency localisation.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -346,6 +347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Pretype Review: Its Typing Journal Is On by Default',
       description: 'Pretype is a free Mac autocomplete with a local model. Check its on-by-default typing journal, Accessibility access and language limits first.',
       url: 'https://www.promptquorum.com/power-local-llm/pretype-review',

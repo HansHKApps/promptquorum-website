@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -334,6 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'SDMetrics: Check This Before Trusting a Privacy Score',
       description: 'A user report says SDMetrics row subsampling can make copied records look safer in two privacy scores. The docs also list an older Python range.',
       url: 'https://www.promptquorum.com/power-local-llm/sdmetrics-review',

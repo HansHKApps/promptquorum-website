@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -297,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "Transub Review: Pro Is One PC, No Refund Once Activated",
       description: "Transub review: local subtitle tool for Windows. Free core, paid Pro that covers one PC and has no refund after activation. Requirements and limits.",
       url: "https://www.promptquorum.com/power-local-llm/transub-review",

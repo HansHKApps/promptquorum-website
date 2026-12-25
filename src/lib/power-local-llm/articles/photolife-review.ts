@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -303,7 +304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "PhotoLife Review: Every Plan Caps How Many Photos",
       "description": "PhotoLife review: a Windows photo manager with local face recognition. Plans cap the photo count and include 12 months of updates. Check before buying.",
       "url": "https://www.promptquorum.com/power-local-llm/photolife-review",

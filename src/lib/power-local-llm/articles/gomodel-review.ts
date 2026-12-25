@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -200,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "GoModel: No Master Key, No Lock on Your AI Gateway",
       description: "GoModel is an MIT AI gateway for cloud APIs and local model servers. Without a master key it accepts any request, and full request logging is on.",
       url: "https://www.promptquorum.com/power-local-llm/gomodel-review",

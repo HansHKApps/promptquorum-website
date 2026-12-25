@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -325,6 +326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Atlas Review: Built-In Agent Needs Paid AI Credits',
       description: 'Atlas records coding agent sessions on your machine, but its own agent needs AI credits that Free organizations do not have. Limits and privacy.',
       url: 'https://www.promptquorum.com/power-local-llm/atlas-review',

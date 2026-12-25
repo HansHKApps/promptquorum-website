@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -298,6 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Paperless-ngx Stores Documents Unencrypted: Plan for It',
       description: 'Paperless-ngx files and searches scans on your own server, with optional Ollama AI. Its README says data is stored unencrypted. What to check first.',
       url: 'https://www.promptquorum.com/power-local-llm/paperless-ngx-review',

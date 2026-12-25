@@ -1,6 +1,7 @@
 // OwnPilot review. Sources read 2026-12-25 (repository, changelog, issue, website). Not hands-on tested.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -313,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     schema: {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       headline: "OwnPilot Review: A Self-Hosted Agent Assistant Platform",
       description: "OwnPilot review: self-hosted assistant with agents and memory for Ollama or cloud models. Setup, what is stored unencrypted, default login and limits.",
       url: "https://www.promptquorum.com/power-local-llm/ownpilot-review",

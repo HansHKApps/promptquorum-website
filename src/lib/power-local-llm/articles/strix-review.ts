@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -309,7 +310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Strix Review: Its Docs Warn Local Models Often Struggle",
       "description": "Strix review: open-source AI penetration testing agents you can point at a local model. What its own docs say about small models, telemetry and setup.",
       "url": "https://www.promptquorum.com/power-local-llm/strix-review",

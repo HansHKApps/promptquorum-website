@@ -2,6 +2,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -291,6 +292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Triton Inference Server Dropped Windows in 2.70.0',
       description: 'Triton serves TensorRT, PyTorch and ONNX models over HTTP and gRPC, but newer releases have no Windows build. Setup, security notes and options.',
       url: 'https://www.promptquorum.com/power-local-llm/triton-inference-server-review',

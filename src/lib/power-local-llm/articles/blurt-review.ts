@@ -5,6 +5,7 @@
 // cost estimate (vendor-billed USD). No founder badge. HQ not stated.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -333,6 +334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Blurt Keeps Text Around Your Cursor: Check Before Use',
       description: 'Blurt review: free local dictation for Mac, Windows and Linux. History keeps audio and nearby text for 30 days, and the Windows installer is unsigned.',
       url: 'https://www.promptquorum.com/power-local-llm/blurt-review',

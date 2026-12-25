@@ -8,6 +8,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -428,6 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Label Studio Review: Local Model Servers Blocked by Default',
       description: 'Label Studio blocks localhost ML backends by default since 1.23.1, per its release notes. Its 1.23.2 source also has usage and error reporting switched on.',
       url: 'https://www.promptquorum.com/power-local-llm/label-studio-review',

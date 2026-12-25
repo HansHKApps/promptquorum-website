@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -329,6 +330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Omni for Mac: App Is Apache, Models Are Non-Commercial',
       description: 'Omni searches your Mac by meaning with on-device models. The code is Apache 2.0, the model weights are non-commercial. Requirements and limits.',
       url: 'https://www.promptquorum.com/power-local-llm/omni-review',

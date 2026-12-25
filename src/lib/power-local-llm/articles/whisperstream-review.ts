@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -391,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Whisperstream: What the Free Installer Asks You For",
       "description": "Whisperstream review: free GPL dictation for Windows and Mac with speech recognition on your computer. The official installer asks for name and email.",
       "url": "https://www.promptquorum.com/power-local-llm/whisperstream-review",

@@ -7,6 +7,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -359,6 +360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Flyx: NVIDIA GPUs Only, and Its Website Lags the README',
       description: 'Flyx review: a free Apache-2.0 local LLM inference engine for NVIDIA GPUs. Hardware limits, install paths, network defaults and where the product page and README disagree.',
       url: 'https://www.promptquorum.com/power-local-llm/flyx-review',

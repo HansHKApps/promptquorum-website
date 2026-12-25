@@ -3,6 +3,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -275,6 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Hollama Review: Set OLLAMA_ORIGINS for the Web App',
       description: 'Hollama runs in your browser, but the hosted version needs OLLAMA_ORIGINS set before it can reach your Ollama. Downloads, limits and privacy points.',
       url: 'https://www.promptquorum.com/power-local-llm/hollama-review',

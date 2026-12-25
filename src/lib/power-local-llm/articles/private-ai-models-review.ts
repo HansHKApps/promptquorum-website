@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -300,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Private AI Models Review: Local Chat That Still Shows Ads",
       "description": "Private AI Models, formerly Personal LLM, runs open models on your phone. The free version shows ads and its store label lists data linked to you.",
       "url": "https://www.promptquorum.com/power-local-llm/private-ai-models-review",

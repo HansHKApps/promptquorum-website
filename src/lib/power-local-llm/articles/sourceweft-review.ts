@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -336,6 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'SourceWeft: Desktop Installers Not Yet Code-Signed',
       description: 'SourceWeft desktop installers are not code-signed yet, and local models need your own Docker setup. Pricing, privacy, requirements and alternatives.',
       url: 'https://www.promptquorum.com/power-local-llm/sourceweft-review',

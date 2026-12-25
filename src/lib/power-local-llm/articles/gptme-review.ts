@@ -3,6 +3,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -279,6 +280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'gptme Review: Raise Ollama\'s Context Window First',
       description: 'gptme with Ollama can silently lose part of its instructions at the default context window. What to set, what the agent may run and where to get it.',
       url: 'https://www.promptquorum.com/power-local-llm/gptme-review',

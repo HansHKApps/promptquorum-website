@@ -4,6 +4,7 @@
 // releases v1.1.0 of 2026-12-22, issues #133 and #142 as user reports). Free everywhere, no prices to localize. No founder badge.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -319,6 +320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Talkify Checks for Updates Daily: Before You Install',
       description: 'Talkify review: free Mac dictation on Apple’s on-device speech engine. It checks for updates daily and pastes via the clipboard. What to check first.',
       url: 'https://www.promptquorum.com/power-local-llm/talkify-review',

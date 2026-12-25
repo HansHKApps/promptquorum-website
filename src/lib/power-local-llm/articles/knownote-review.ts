@@ -3,6 +3,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -312,6 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'KnowNote Review: One Maintainer and No Chat Model',
       description: 'KnowNote review: an early-stage app run by one person, with no chat model included. Also the unsigned installers, local retrieval and missing builds.',
       url: 'https://www.promptquorum.com/power-local-llm/knownote-review',

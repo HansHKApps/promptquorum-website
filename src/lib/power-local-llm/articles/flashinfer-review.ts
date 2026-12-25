@@ -2,6 +2,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -286,6 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'FlashInfer Upgrades Leave Old GPU Kernel Wheels Behind',
       description: 'FlashInfer brings GPU kernels for LLM serving, but upgrading the Python package does not upgrade its pre-built kernels. Setup, limits and rivals.',
       url: 'https://www.promptquorum.com/power-local-llm/flashinfer-review',

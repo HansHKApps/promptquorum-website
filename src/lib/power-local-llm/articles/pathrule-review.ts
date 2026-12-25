@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   "en": {
@@ -326,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Pathrule Review: Without --local, Prompts Go to Cloud",
       "description": "Pathrule keeps project notes for coding agents. Local mode needs no account, but the CLI setup adds automatic hooks for Claude Code and Codex only.",
       "url": "https://www.promptquorum.com/power-local-llm/pathrule-review",

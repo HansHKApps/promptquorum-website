@@ -4,6 +4,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -312,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "RuoYi AI Review: Change the Default Logins First",
       "description": "RuoYi AI review: MIT Java platform for agents and RAG. The quick Docker setup ships a default admin password and exposes database ports to change.",
       "url": "https://www.promptquorum.com/power-local-llm/ruoyi-ai-review",

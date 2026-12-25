@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -340,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Tandem Browser Download Trails Its Security Fixes",
       "description": "Tandem Browser lets AI agents work in your logged-in sessions. Its download, 1.11.7, predates two security fixes in the source. Check before installing.",
       "url": "https://www.promptquorum.com/power-local-llm/tandem-browser-review",

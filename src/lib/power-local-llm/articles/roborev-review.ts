@@ -2,6 +2,7 @@
 // Sources read 2026-12-25, no hands-on testing: github.com/kenn-io/roborev (README, docs/, issues, releases), docs.ollama.com/cloud. roborev.io robots.txt disallows ClaudeBot, so the repository docs were used. Release 0.80.0 (2026-12-23). Stale warning off.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -306,6 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'roborev: Its Local Ollama Example Uses a Cloud Model',
       description: 'roborev reviews each commit with your coding agent. Its README Ollama example uses a cloud model: what stays local, requirements and open points.',
       url: 'https://www.promptquorum.com/power-local-llm/roborev-review',

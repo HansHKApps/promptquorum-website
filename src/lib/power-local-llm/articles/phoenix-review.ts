@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -317,7 +318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Arize Phoenix Docs: Login Is Off and Analytics On",
       "description": "Arize Phoenix review: self-hosted LLM tracing and evals. Its docs say login is off and UI analytics on by default. How to change both, plus license.",
       "url": "https://www.promptquorum.com/power-local-llm/phoenix-review",

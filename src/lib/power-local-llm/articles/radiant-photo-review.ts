@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -311,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     "schema": {
       "@context": "https://schema.org",
-      "@type": "TechArticle",
+      "@type": "TechArticle","author":authorRef(),
       "headline": "Radiant Photo 2.5: One-Time Price, Six Months of Updates",
       "description": "Radiant Photo 2.5 edits with AI on your own computer. The $159 one-time licence includes six months of updates. Activation and platform limits.",
       "url": "https://www.promptquorum.com/power-local-llm/radiant-photo-review",

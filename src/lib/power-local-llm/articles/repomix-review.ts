@@ -6,6 +6,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -349,6 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Repomix: Its MCP Server Reads Any Path Without --sandbox',
       description: 'Repomix packs a codebase into one file for an LLM. The CLI works locally, but files uploaded to the website are processed on the Repomix servers.',
       url: 'https://www.promptquorum.com/power-local-llm/repomix-review',

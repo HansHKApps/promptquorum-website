@@ -7,6 +7,7 @@
 // Paid Dashboard tiers are listed as coming soon, so their prices are not quoted and no currency localisation is needed.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -351,6 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'LunarGate Review: Check Remote Control Before You Enable It',
       description: 'LunarGate is a free MIT gateway. Its docs describe local-first defaults and a remote control that bypasses the sharing switches: check that first.',
       url: 'https://www.promptquorum.com/power-local-llm/lunargate-review',

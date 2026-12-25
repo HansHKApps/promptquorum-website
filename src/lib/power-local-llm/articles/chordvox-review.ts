@@ -5,6 +5,7 @@
 // Prices are vendor-billed in CNY only. No founder badge. HQ not stated.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -325,6 +326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'ChordVox Diagnostics Are On by Default: Check First',
       description: 'ChordVox review: local dictation for Mac, Windows and Linux. Error reports default to on, and local AI polish needs the paid Pro tier. What to check.',
       url: 'https://www.promptquorum.com/power-local-llm/chordvox-review',

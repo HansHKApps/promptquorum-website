@@ -5,6 +5,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -290,6 +291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Higress Review: Check Plugin Versions for Auth Fixes',
       description: 'Higress review: a free gateway that can route to Ollama or vLLM. Check the plugin versions first, as advisories cover authentication and caching flaws.',
       url: 'https://www.promptquorum.com/power-local-llm/higress-review',
@@ -638,6 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Higress im Test: Plugin-Versionen auf Fixes prüfen',
       description: 'Higress im Test: ein kostenloses Gateway für Ollama oder vLLM. Prüfen Sie zuerst die Plugin-Versionen, Sicherheitshinweise betreffen Login und Cache.',
       url: 'https://www.promptquorum.com/de/power-local-llm/higress-review',
@@ -986,6 +989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Avis Higress : vérifiez bien la version des plugins',
       description: 'Avis Higress : passerelle gratuite vers Ollama ou vLLM. Vérifiez d’abord la version des plugins, des failles d’authentification ont été publiées.',
       url: 'https://www.promptquorum.com/fr/power-local-llm/higress-review',
@@ -1334,6 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Reseña de Higress: revisa la versión de los plugins',
       description: 'Reseña de Higress: pasarela gratuita hacia Ollama o vLLM. Revisa antes la versión de los plugins, hay avisos sobre fallos de autenticación y caché.',
       url: 'https://www.promptquorum.com/es/power-local-llm/higress-review',
@@ -1682,6 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Análise do Higress: confira a versão dos plugins',
       description: 'Análise do Higress: gateway gratuito para Ollama ou vLLM. Confira antes a versão dos plugins, há avisos sobre falhas de autenticação e de cache.',
       url: 'https://www.promptquorum.com/pt/power-local-llm/higress-review',
@@ -2030,6 +2036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Higressレビュー：認証の修正はプラグインの版を確認',
       description: 'Higressレビュー：OllamaやvLLMへ振り分けられる無料ゲートウェイ。認証やキャッシュの勧告があるため、まずプラグインの版を確認してください。',
       url: 'https://www.promptquorum.com/ja/power-local-llm/higress-review',
@@ -2378,6 +2385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Higress评测：部署前先核对插件版本是否已包含修复',
       description: 'Higress 评测：可将请求路由到 Ollama 或 vLLM 的免费网关。由于有涉及认证与缓存的安全公告，部署前请先核对插件版本，本文列出相关修复版本。',
       url: 'https://www.promptquorum.com/zh/power-local-llm/higress-review',
@@ -2726,6 +2734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'مراجعة Higress: تحقق من إصدارات الإضافات الأمنية أولًا',
       description: 'مراجعة Higress: بوابة مجانية توجّه الطلبات إلى Ollama أو vLLM. تحقق أولًا من إصدارات الإضافات بسبب تنبيهات المصادقة والتخزين المؤقت.',
       url: 'https://www.promptquorum.com/ar/power-local-llm/higress-review',
@@ -3074,6 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Higress 리뷰: 플러그인 버전을 확인하세요',
       description: 'Higress 리뷰: Ollama나 vLLM으로 라우팅하는 무료 게이트웨이입니다. 인증·캐시 관련 보안 권고가 있으니 먼저 플러그인 버전을 확인하세요.',
       url: 'https://www.promptquorum.com/ko/power-local-llm/higress-review',

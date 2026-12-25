@@ -5,6 +5,7 @@
 // open issues #3520 and #3461. Vendor-billed USD licence prices only (canonical fallback note in de/fr/es/ja/pt/ko). No founder badge.
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -361,6 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'Helix Review: Self-Hosting It Requires a Paid Licence',
       description: 'Helix review: the docs require a licence to self-host on Linux or Kubernetes, and an hourly version check is on by default. Requirements and limits.',
       url: 'https://www.promptquorum.com/power-local-llm/helix-review',

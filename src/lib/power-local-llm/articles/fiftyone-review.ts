@@ -8,6 +8,7 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -375,6 +376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
+      author: authorRef(),
       headline: 'FiftyOne Review: In-App Labeling Is Made for One-Off Edits',
       description: 'FiftyOne\'s guide says its in-app labeling is for one-off, sample-by-sample edits. Its FAQ also says anonymous App usage tracking is on by default.',
       url: 'https://www.promptquorum.com/power-local-llm/fiftyone-review',
