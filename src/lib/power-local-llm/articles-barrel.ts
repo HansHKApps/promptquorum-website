@@ -895,6 +895,20 @@ import { article as a_dictus_desktop_review } from './articles/dictus-desktop-re
 import { article as a_aiden_review } from './articles/aiden-review'
 import { article as a_riffado_review } from './articles/riffado-review'
 import { article as a_ownpilot_review } from './articles/ownpilot-review'
+import { article as a_new_api_review } from './articles/new-api-review'
+import { article as a_hindsight_review } from './articles/hindsight-review'
+import { article as a_kestra_review } from './articles/kestra-review'
+import { article as a_nanoclaw_review } from './articles/nanoclaw-review'
+import { article as a_vibe_trading_review } from './articles/vibe-trading-review'
+import { article as a_daily_stock_analysis_review } from './articles/daily-stock-analysis-review'
+import { article as a_moneyprinterturbo_review } from './articles/moneyprinterturbo-review'
+import { article as a_deeptutor_review } from './articles/deeptutor-review'
+import { article as a_ocrmypdf_review } from './articles/ocrmypdf-review'
+import { article as a_openmaic_review } from './articles/openmaic-review'
+import { article as a_open_design_review } from './articles/open-design-review'
+import { article as a_opencodereview_review } from './articles/opencodereview-review'
+import { article as a_oh_my_pi_review } from './articles/oh-my-pi-review'
+import { article as a_aionui_review } from './articles/aionui-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1827,6 +1841,20 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'aiden-review': a_aiden_review,
   'riffado-review': a_riffado_review,
   'ownpilot-review': a_ownpilot_review,
+  'new-api-review': a_new_api_review,
+  'hindsight-review': a_hindsight_review,
+  'kestra-review': a_kestra_review,
+  'nanoclaw-review': a_nanoclaw_review,
+  'vibe-trading-review': a_vibe_trading_review,
+  'daily-stock-analysis-review': a_daily_stock_analysis_review,
+  'moneyprinterturbo-review': a_moneyprinterturbo_review,
+  'deeptutor-review': a_deeptutor_review,
+  'ocrmypdf-review': a_ocrmypdf_review,
+  'openmaic-review': a_openmaic_review,
+  'open-design-review': a_open_design_review,
+  'opencodereview-review': a_opencodereview_review,
+  'oh-my-pi-review': a_oh_my_pi_review,
+  'aionui-review': a_aionui_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

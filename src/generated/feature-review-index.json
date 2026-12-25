@@ -3818,5 +3818,75 @@
     "cluster": "power-local-llm",
     "urlSlug": "ownpilot-review",
     "url": "/power-local-llm/ownpilot-review"
+  },
+  "new-api": {
+    "cluster": "power-local-llm",
+    "urlSlug": "new-api-review",
+    "url": "/power-local-llm/new-api-review"
+  },
+  "hindsight": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hindsight-review",
+    "url": "/power-local-llm/hindsight-review"
+  },
+  "kestra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kestra-review",
+    "url": "/power-local-llm/kestra-review"
+  },
+  "nanoclaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nanoclaw-review",
+    "url": "/power-local-llm/nanoclaw-review"
+  },
+  "vibe-trading": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vibe-trading-review",
+    "url": "/power-local-llm/vibe-trading-review"
+  },
+  "daily-stock-analysis": {
+    "cluster": "power-local-llm",
+    "urlSlug": "daily-stock-analysis-review",
+    "url": "/power-local-llm/daily-stock-analysis-review"
+  },
+  "moneyprinterturbo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "moneyprinterturbo-review",
+    "url": "/power-local-llm/moneyprinterturbo-review"
+  },
+  "deeptutor": {
+    "cluster": "power-local-llm",
+    "urlSlug": "deeptutor-review",
+    "url": "/power-local-llm/deeptutor-review"
+  },
+  "ocrmypdf": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ocrmypdf-review",
+    "url": "/power-local-llm/ocrmypdf-review"
+  },
+  "openmaic": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openmaic-review",
+    "url": "/power-local-llm/openmaic-review"
+  },
+  "open-design": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-design-review",
+    "url": "/power-local-llm/open-design-review"
+  },
+  "opencodereview": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opencodereview-review",
+    "url": "/power-local-llm/opencodereview-review"
+  },
+  "oh-my-pi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "oh-my-pi-review",
+    "url": "/power-local-llm/oh-my-pi-review"
+  },
+  "aionui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aionui-review",
+    "url": "/power-local-llm/aionui-review"
   }
 }

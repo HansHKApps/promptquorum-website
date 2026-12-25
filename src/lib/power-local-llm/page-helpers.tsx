@@ -791,6 +791,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'hindsight-review',
+      'new-api-review',
       'blue-iris-review',
       'next-wiki-review',
       'marbor-review',
@@ -961,6 +963,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'ocrmypdf-review',
       'zettabrain-rag-review',
       'qube-review',
       'paperwise-review',
@@ -1082,6 +1085,14 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'aionui-review',
+      'oh-my-pi-review',
+      'opencodereview-review',
+      'open-design-review',
+      'daily-stock-analysis-review',
+      'vibe-trading-review',
+      'nanoclaw-review',
+      'kestra-review',
       'ownpilot-review',
       'aiden-review',
       'usecomputer-review',
@@ -1387,6 +1398,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'openmaic-review',
+      'deeptutor-review',
       'omit-redact-review',
       'gptlocalhost-review',
       'chatz-review',
@@ -1672,6 +1685,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'moneyprinterturbo-review',
       'videoproc-converter-ai-review',
       'radiant-photo-review',
       'photolife-review',
