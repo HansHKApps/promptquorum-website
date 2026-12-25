@@ -960,6 +960,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'zettabrain-rag-review',
       'qube-review',
       'paperwise-review',
       'doc-haus-review',
@@ -1080,6 +1081,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'torrix-review',
+      'tandem-browser-review',
+      'void-review',
+      'remiai-review',
       'llm-fw-review',
       'nox-review',
       'personalclaw-review',
@@ -1376,6 +1381,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'chatz-review',
+      'cellpose-review',
+      'flymd-review',
       'pretype-review',
       'taskuary-review',
       'starcat-review',
@@ -1464,6 +1472,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'talk-dat-review',
       'holdspeak-review',
       'diariz-review',
       'audiobud-review',
@@ -1634,6 +1643,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'avclabs-photo-enhancer-review',
       'local-ai-video-generation-vs-cloud',
       'local-ai-image-generation-vs-cloud',
       'automatic1111-review',

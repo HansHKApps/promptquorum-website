@@ -737,6 +737,16 @@ import { app as app_qube } from './apps/qube'
 import { app as app_holdspeak } from './apps/holdspeak'
 import { app as app_marbor } from './apps/marbor'
 import { app as app_next_wiki } from './apps/next-wiki'
+import { app as app_remiai } from './apps/remiai'
+import { app as app_talk_dat } from './apps/talk-dat'
+import { app as app_zettabrain_rag } from './apps/zettabrain-rag'
+import { app as app_chatz } from './apps/chatz'
+import { app as app_void } from './apps/void'
+import { app as app_tandem_browser } from './apps/tandem-browser'
+import { app as app_flymd } from './apps/flymd'
+import { app as app_cellpose } from './apps/cellpose'
+import { app as app_torrix } from './apps/torrix'
+import { app as app_avclabs_photo_enhancer } from './apps/avclabs-photo-enhancer'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1462,6 +1472,16 @@ export const localAiApps: ToolRecord[] = [
   app_holdspeak,
   app_marbor,
   app_next_wiki,
+  app_remiai,
+  app_talk_dat,
+  app_zettabrain_rag,
+  app_chatz,
+  app_void,
+  app_tandem_browser,
+  app_flymd,
+  app_cellpose,
+  app_torrix,
+  app_avclabs_photo_enhancer,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

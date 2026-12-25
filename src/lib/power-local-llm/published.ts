@@ -1184,6 +1184,16 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'holdspeak-review',
   'marbor-review',
   'next-wiki-review',
+  'remiai-review',
+  'talk-dat-review',
+  'zettabrain-rag-review',
+  'chatz-review',
+  'void-review',
+  'tandem-browser-review',
+  'flymd-review',
+  'cellpose-review',
+  'torrix-review',
+  'avclabs-photo-enhancer-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

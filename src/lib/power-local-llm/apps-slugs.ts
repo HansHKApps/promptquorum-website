@@ -657,6 +657,16 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'holdspeak': 'holdspeak',
   'marbor': 'marbor',
   'next-wiki': 'next-wiki',
+  'remiai': 'remiai',
+  'talk-dat': 'talk-dat',
+  'zettabrain-rag': 'zettabrain-rag',
+  'chatz': 'chatz',
+  'void': 'void',
+  'tandem-browser': 'tandem-browser',
+  'flymd': 'flymd',
+  'cellpose': 'cellpose',
+  'torrix': 'torrix',
+  'avclabs-photo-enhancer': 'avclabs-photo-enhancer',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
