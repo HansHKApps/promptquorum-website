@@ -3603,5 +3603,55 @@
     "cluster": "power-local-llm",
     "urlSlug": "next-wiki-review",
     "url": "/power-local-llm/next-wiki-review"
+  },
+  "remiai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "remiai-review",
+    "url": "/power-local-llm/remiai-review"
+  },
+  "talk-dat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "talk-dat-review",
+    "url": "/power-local-llm/talk-dat-review"
+  },
+  "zettabrain-rag": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zettabrain-rag-review",
+    "url": "/power-local-llm/zettabrain-rag-review"
+  },
+  "chatz": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chatz-review",
+    "url": "/power-local-llm/chatz-review"
+  },
+  "void": {
+    "cluster": "power-local-llm",
+    "urlSlug": "void-review",
+    "url": "/power-local-llm/void-review"
+  },
+  "tandem-browser": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tandem-browser-review",
+    "url": "/power-local-llm/tandem-browser-review"
+  },
+  "flymd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "flymd-review",
+    "url": "/power-local-llm/flymd-review"
+  },
+  "cellpose": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cellpose-review",
+    "url": "/power-local-llm/cellpose-review"
+  },
+  "torrix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "torrix-review",
+    "url": "/power-local-llm/torrix-review"
+  },
+  "avclabs-photo-enhancer": {
+    "cluster": "power-local-llm",
+    "urlSlug": "avclabs-photo-enhancer-review",
+    "url": "/power-local-llm/avclabs-photo-enhancer-review"
   }
 }

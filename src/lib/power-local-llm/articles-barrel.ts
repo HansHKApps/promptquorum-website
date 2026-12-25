@@ -852,6 +852,16 @@ import { article as a_qube_review } from './articles/qube-review'
 import { article as a_holdspeak_review } from './articles/holdspeak-review'
 import { article as a_marbor_review } from './articles/marbor-review'
 import { article as a_next_wiki_review } from './articles/next-wiki-review'
+import { article as a_remiai_review } from './articles/remiai-review'
+import { article as a_talk_dat_review } from './articles/talk-dat-review'
+import { article as a_zettabrain_rag_review } from './articles/zettabrain-rag-review'
+import { article as a_chatz_review } from './articles/chatz-review'
+import { article as a_void_review } from './articles/void-review'
+import { article as a_tandem_browser_review } from './articles/tandem-browser-review'
+import { article as a_flymd_review } from './articles/flymd-review'
+import { article as a_cellpose_review } from './articles/cellpose-review'
+import { article as a_torrix_review } from './articles/torrix-review'
+import { article as a_avclabs_photo_enhancer_review } from './articles/avclabs-photo-enhancer-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1741,6 +1751,16 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'holdspeak-review': a_holdspeak_review,
   'marbor-review': a_marbor_review,
   'next-wiki-review': a_next_wiki_review,
+  'remiai-review': a_remiai_review,
+  'talk-dat-review': a_talk_dat_review,
+  'zettabrain-rag-review': a_zettabrain_rag_review,
+  'chatz-review': a_chatz_review,
+  'void-review': a_void_review,
+  'tandem-browser-review': a_tandem_browser_review,
+  'flymd-review': a_flymd_review,
+  'cellpose-review': a_cellpose_review,
+  'torrix-review': a_torrix_review,
+  'avclabs-photo-enhancer-review': a_avclabs_photo_enhancer_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
