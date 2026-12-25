@@ -829,6 +829,46 @@ import { app as app_text_grab } from './apps/text-grab'
 import { app as app_koharu } from './apps/koharu'
 import { app as app_read_frog } from './apps/read-frog'
 import { app as app_esearch } from './apps/esearch'
+import { app as app_pictopy } from './apps/pictopy'
+import { app as app_local_lens } from './apps/local-lens'
+import { app as app_calibraw } from './apps/calibraw'
+import { app as app_stranslate } from './apps/stranslate'
+import { app as app_snow_shot } from './apps/snow-shot'
+import { app as app_pdf_craft } from './apps/pdf-craft'
+import { app as app_translate_it } from './apps/translate-it'
+import { app as app_gptme } from './apps/gptme'
+import { app as app_hollama } from './apps/hollama'
+import { app as app_memanto } from './apps/memanto'
+import { app as app_erudi } from './apps/erudi'
+import { app as app_audioscript } from './apps/audioscript'
+import { app as app_delive } from './apps/delive'
+import { app as app_mediachef } from './apps/mediachef'
+import { app as app_whispaste } from './apps/whispaste'
+import { app as app_transub } from './apps/transub'
+import { app as app_tomoru } from './apps/tomoru'
+import { app as app_rollfilm } from './apps/rollfilm'
+import { app as app_baocut } from './apps/baocut'
+import { app as app_commonplace } from './apps/commonplace'
+import { app as app_lumina } from './apps/lumina'
+import { app as app_agentgateway } from './apps/agentgateway'
+import { app as app_llm_d } from './apps/llm-d'
+import { app as app_mcphub } from './apps/mcphub'
+import { app as app_toolhive } from './apps/toolhive'
+import { app as app_markra } from './apps/markra'
+import { app as app_nowen_note } from './apps/nowen-note'
+import { app as app_holmesgpt } from './apps/holmesgpt'
+import { app as app_eca } from './apps/eca'
+import { app as app_ralph_tui } from './apps/ralph-tui'
+import { app as app_roborev } from './apps/roborev'
+import { app as app_devoxxgenie } from './apps/devoxxgenie'
+import { app as app_codanna } from './apps/codanna'
+import { app as app_sourcebot } from './apps/sourcebot'
+import { app as app_ramalama } from './apps/ramalama'
+import { app as app_rapidocr } from './apps/rapidocr'
+import { app as app_rembrandt } from './apps/rembrandt'
+import { app as app_nextgenup } from './apps/nextgenup'
+import { app as app_remiqora } from './apps/remiqora'
+import { app as app_neural_amp_modeler } from './apps/neural-amp-modeler'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1646,6 +1686,46 @@ export const localAiApps: ToolRecord[] = [
   app_koharu,
   app_read_frog,
   app_esearch,
+  app_pictopy,
+  app_local_lens,
+  app_calibraw,
+  app_stranslate,
+  app_snow_shot,
+  app_pdf_craft,
+  app_translate_it,
+  app_gptme,
+  app_hollama,
+  app_memanto,
+  app_erudi,
+  app_audioscript,
+  app_delive,
+  app_mediachef,
+  app_whispaste,
+  app_transub,
+  app_tomoru,
+  app_rollfilm,
+  app_baocut,
+  app_commonplace,
+  app_lumina,
+  app_agentgateway,
+  app_llm_d,
+  app_mcphub,
+  app_toolhive,
+  app_markra,
+  app_nowen_note,
+  app_holmesgpt,
+  app_eca,
+  app_ralph_tui,
+  app_roborev,
+  app_devoxxgenie,
+  app_codanna,
+  app_sourcebot,
+  app_ramalama,
+  app_rapidocr,
+  app_rembrandt,
+  app_nextgenup,
+  app_remiqora,
+  app_neural_amp_modeler,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
