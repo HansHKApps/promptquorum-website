@@ -28,8 +28,6 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installEvidence: 'README and release v4.22.0 (read 2026-12-25): `npm install -g aiden-runtime`, Node 20/22; no desktop installer attached to the release',
-  hqCountry: 'IN',
-  hqCountrySource: 'https://github.com/taracodlabs/aiden/blob/v4.22.0/installer/legal-fns.js', // the maker's privacy policy text: "Jurisdiction: India"; terms: "Governing Law: India"
   tagline: {
     en: 'Open-source agent that works with your files, terminal and browser, asks approval for risky steps and can run on local models through Ollama',
     de: 'Quelloffener Agent für Dateien, Terminal und Browser, der bei riskanten Schritten nachfragt und über Ollama mit lokalen Modellen laufen kann',

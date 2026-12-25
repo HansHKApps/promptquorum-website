@@ -43,8 +43,6 @@ export const app: ToolRecord = {
     ko: '로컬 모델로 캐릭터 채팅을 하는 무료 오픈소스 데스크톱 앱. Intel Mac은 원격 API 필요',
   },
   reviewSlug: 'front-porch-ai-review',
-  hqCountry: 'US',
-  hqCountrySource: 'https://github.com/linux4life1',
   pqReview: { date: '2026-12-25', version: '1.7.2', versionSourceUrl: 'https://github.com/linux4life1/front-porch-AI/releases/latest' },
   compare: { lorebooks: true, groupChats: true }, // README: lorebook activation engine; group scenes
   verdict: 'Best for people who want a free, open-source character chat app that sets up its own local model engine; not suited to local use on Intel Macs, and hub sign-in enables opt-out analytics.',

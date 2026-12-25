@@ -31,8 +31,6 @@ export const app: ToolRecord = {
   lastUpstreamUpdate: '2026-10-25',
   lastUpstreamUpdateSource: 'https://github.com/Xyntopia/taskyon/commits/taskyon',
   pqReview: { date: '2026-12-25', version: '0.6.1', versionSourceUrl: 'https://github.com/Xyntopia/taskyon/releases/tag/v0.6.1' },
-  hqCountry: 'US',
-  hqCountrySource: 'https://github.com/Xyntopia',
   // Verified 2026-12-25 against README and user docs; a missing key = not stated, never false.
   compare: { localLlm: true, ollama: true, customEndpoint: true, fileChat: true, mcp: true, toolCalling: true, dockerDeploy: true },
   verdict: 'Best for developers who want a traceable task tree with their own tools and MIT code; version 0.6.1 preselects a hosted provider, so switch to a local server before private work.',

@@ -29,8 +29,6 @@ export const app: ToolRecord = {
   installEffort: 'one-command',
   installOn: ['linux'],
   installEvidence: 'README "Deploy": `curl -fsSL https://raw.githubusercontent.com/LyoSU/capka/master/install.sh | sh` installs Docker if needed and brings the stack up; releases carry no downloadable assets; checked 2026-12-25 (not run)',
-  hqCountry: 'UA',
-  hqCountrySource: 'https://github.com/LyoSU', // maintainer's own profile location
   tagline: {
     en: 'Self-hosted AI agent that works on your files in a Linux sandbox on your own server and hands back finished documents',
     de: 'Selbst gehosteter KI-Agent, der Ihre Dateien in einer Linux-Sandbox auf dem eigenen Server bearbeitet und fertige Dokumente liefert',

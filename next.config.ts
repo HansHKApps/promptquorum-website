@@ -82,6 +82,8 @@ const nextConfig: NextConfig = {
   // in prebuild) instead of importing every article barrel, which crashed them with out-of-memory on cold start.
   // The files are read via a runtime path, so tracing cannot see them: include them explicitly (~40 MB gzip).
   outputFileTracingIncludes: {
+    // Power Local LLM pages read one article file at request time (scripts/generate-power-articles.mjs).
+    '/**/power-local-llm/**': ['./generated-articles/*'],
     '/api/ask': ['./generated-corpus/**/*'],
     '/api/ask/solution': ['./generated-corpus/**/*'],
     '/api/mcp': ['./generated-corpus/**/*'],
