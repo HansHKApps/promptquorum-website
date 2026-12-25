@@ -1,0 +1,47 @@
+// Kong Gateway — open-source API gateway with AI proxy plugins (Kong/kong, Apache-2.0).
+// Read 2026-12-25 (no hands-on test): konghq.com, GitHub Kong/kong (release 3.9.5 of 2026-11-19, ai-proxy schema, kong.conf.default),
+// developer.konghq.com (version support policy: Enterprise 3.17; AI Proxy Advanced needs an AI licence). HQ: Kong terms of use.
+
+import type { ToolRecord } from './types'
+
+export const app: ToolRecord = {
+  slug: 'kong-gateway',
+  name: 'Kong Gateway',
+  categories: ['routers-gateways'],
+  interfaces: ['cli', 'web'],
+  locality: 'local',
+  platforms: ['linux', 'selfhosted'],
+  worksWith: ['Ollama', 'OpenAI API', 'Anthropic API'],
+  engine: 'external',
+  license: 'Apache-2.0',
+  price: 'freemium',
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true },
+  stars: 44548,
+  addedDate: '2026-12-25',
+  status: 'listed',
+  uses: ['serve'],
+  url: 'konghq.com',
+  storeLinks: { web: 'https://konghq.com', github: 'https://github.com/Kong/kong' },
+  installEffort: 'terminal-setup',
+  installEvidence: 'Official Docker images via github.com/Kong/docker-kong; setup is run from a terminal (read 2026-12-25)',
+  hqCountry: 'US',
+  hqCountrySource: 'https://konghq.com/legal/terms-of-use',
+  pqReview: { date: '2026-12-25', version: '3.9.5', versionSourceUrl: 'https://github.com/Kong/kong/releases/tag/3.9.5' },
+  compare: { openaiApi: true, localModels: true },
+  verdict: 'Fits teams that already run Kong; the open-source build is at 3.9 and advanced AI routing needs an Enterprise AI licence.',
+  lastVerifiedDate: '2026-12-25',
+  lastUpstreamUpdate: '2026-11-19',
+  lastUpstreamUpdateSource: 'https://github.com/Kong/kong/releases/tag/3.9.5',
+  tagline: {
+    en: 'Open-source API gateway that can route AI requests to local or cloud models',
+    de: 'Quelloffenes API-Gateway, das KI-Anfragen an lokale oder Cloud-Modelle leitet',
+    fr: 'Passerelle d’API open source qui dirige les requêtes IA vers des modèles locaux ou cloud',
+    es: 'Pasarela de API de código abierto que dirige peticiones de IA a modelos locales o en la nube',
+    pt: 'Gateway de API de código aberto que encaminha pedidos de IA a modelos locais ou na nuvem',
+    ja: 'AIの要求をローカルやクラウドのモデルへ中継できるオープンソースのAPIゲートウェイ',
+    zh: '可将 AI 请求转发到本地或云端模型的开源 API 网关',
+    ar: 'بوابة واجهات مفتوحة المصدر توجّه طلبات الذكاء الاصطناعي إلى نماذج محلية أو سحابية',
+    ko: 'AI 요청을 로컬 또는 클라우드 모델로 전달하는 오픈소스 API 게이트웨이',
+  },
+  reviewSlug: 'kong-gateway-review',
+}

@@ -959,6 +959,34 @@ import { app as app_orkas } from './apps/orkas'
 import { app as app_vespa } from './apps/vespa'
 import { app as app_vllm_semantic_router } from './apps/vllm-semantic-router'
 import { app as app_yogurt } from './apps/yogurt'
+import { app as app_strix } from './apps/strix'
+import { app as app_pentagi } from './apps/pentagi'
+import { app as app_ifixai } from './apps/ifixai'
+import { app as app_skillspector } from './apps/skillspector'
+import { app as app_discourse_ai } from './apps/discourse-ai'
+import { app as app_kong_gateway } from './apps/kong-gateway'
+import { app as app_helicone } from './apps/helicone'
+import { app as app_deepspeed } from './apps/deepspeed'
+import { app as app_colossalai } from './apps/colossalai'
+import { app as app_megatron_lm } from './apps/megatron-lm'
+import { app as app_faiss } from './apps/faiss'
+import { app as app_lmcache } from './apps/lmcache'
+import { app as app_flashinfer } from './apps/flashinfer'
+import { app as app_vllm_omni } from './apps/vllm-omni'
+import { app as app_triton_inference_server } from './apps/triton-inference-server'
+import { app as app_tensorflow_serving } from './apps/tensorflow-serving'
+import { app as app_soup } from './apps/soup'
+import { app as app_experiential } from './apps/experiential'
+import { app as app_openbot } from './apps/openbot'
+import { app as app_learnharness } from './apps/learnharness'
+import { app as app_horizon } from './apps/horizon'
+import { app as app_quantdinger } from './apps/quantdinger'
+import { app as app_everos } from './apps/everos'
+import { app as app_opencreator } from './apps/opencreator'
+import { app as app_arcreel } from './apps/arcreel'
+import { app as app_open_multi_agent } from './apps/open-multi-agent'
+import { app as app_dossier } from './apps/dossier'
+import { app as app_autorag } from './apps/autorag'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1906,6 +1934,34 @@ export const localAiApps: ToolRecord[] = [
   app_vespa,
   app_vllm_semantic_router,
   app_yogurt,
+  app_strix,
+  app_pentagi,
+  app_ifixai,
+  app_skillspector,
+  app_discourse_ai,
+  app_kong_gateway,
+  app_helicone,
+  app_deepspeed,
+  app_colossalai,
+  app_megatron_lm,
+  app_faiss,
+  app_lmcache,
+  app_flashinfer,
+  app_vllm_omni,
+  app_triton_inference_server,
+  app_tensorflow_serving,
+  app_soup,
+  app_experiential,
+  app_openbot,
+  app_learnharness,
+  app_horizon,
+  app_quantdinger,
+  app_everos,
+  app_opencreator,
+  app_arcreel,
+  app_open_multi_agent,
+  app_dossier,
+  app_autorag,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
