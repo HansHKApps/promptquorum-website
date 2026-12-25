@@ -264,7 +264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — start free (10k logs/mo)',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: 'Custom enterprise pricing',
@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — kostenlos starten (10k Logs/Monat)',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: 'Enterprise-Preise auf Anfrage',
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — empieza gratis (10k logs/mes)',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: 'Precio empresarial a medida',
@@ -1923,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — demarrer gratuitement (10k logs/mois)',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: 'Tarif entreprise sur devis',
@@ -2470,7 +2470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — comece grátis (10 mil logs/mês)',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: 'Preço corporativo sob consulta',
@@ -3017,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — 無料で始める（月1万ログ）',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: 'エンタープライズ価格は要問い合わせ',
@@ -3564,7 +3564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — 免费开始（每月1万条日志）',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: '企业定价需咨询',
@@ -4111,7 +4111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — ابدأ مجاناً (10 آلاف سجل شهرياً)',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: 'أسعار المؤسسات بالطلب',
@@ -4658,7 +4658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
                 label: 'Portkey — 무료로 시작(월 1만 로그)',
               },
               {
-                url: 'https://www.paloaltonetworks.com/prisma/prisma-airs',
+                url: 'https://www.paloaltonetworks.com/ai-security/prisma-airs',
                 productName: 'Palo Alto Networks Prisma AIRS',
                 productCategory: 'cloud-ai',
                 priceRange: '엔터프라이즈 가격 문의',

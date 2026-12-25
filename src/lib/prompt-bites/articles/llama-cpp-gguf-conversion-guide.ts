@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Convert online:** the [GGUF-my-repo space](https://huggingface.co/spaces/ggml-org/gguf-my-repo) converts and quantizes a model from the Hugging Face Hub without local setup. It runs on Hugging Face, not on your machine.',
           '**Without downloading the weights first:** the script has an experimental --remote flag. Pass a Hugging Face repository name instead of a folder; gated repositories need an HF_TOKEN.',
           '**Load the result in Ollama:** create a Modelfile with the line FROM /path/to/model-Q4_K_M.gguf, then run ollama create my-model. Ollama also documents [importing a safetensors folder directly](https://github.com/ollama/ollama/blob/main/docs/import.mdx), but it does not quantize GGUF files during import.',
-          '**GGUF back to safetensors:** llama.cpp has no script for this direction. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) can load supported GGUF files with the gguf_file argument and save them with save_pretrained(); precision lost in quantization does not come back.',
+          '**GGUF back to safetensors:** llama.cpp has no script for this direction. [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf) can load supported GGUF files with the gguf_file argument and save them with save_pretrained(); precision lost in quantization does not come back.',
         ],
       },
       faq: {
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Online konvertieren:** Der [Space GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) konvertiert und quantisiert ein Modell vom Hugging Face Hub ohne lokale Einrichtung. Er läuft bei Hugging Face, nicht auf Ihrem Rechner.',
           '**Ohne die Gewichte vorher herunterzuladen:** Das Skript hat die experimentelle Option --remote. Geben Sie statt eines Ordners den Namen eines Hugging-Face-Repositorys an; für zugangsbeschränkte Repositorys ist ein HF_TOKEN nötig.',
           '**Ergebnis in Ollama laden:** Legen Sie ein Modelfile mit der Zeile FROM /path/to/model-Q4_K_M.gguf an und führen Sie ollama create my-model aus. Ollama dokumentiert auch den [direkten Import eines safetensors-Ordners](https://github.com/ollama/ollama/blob/main/docs/import.mdx), quantisiert GGUF-Dateien beim Import aber nicht.',
-          '**GGUF zurück nach safetensors:** llama.cpp hat dafür kein Skript. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) kann unterstützte GGUF-Dateien mit dem Argument gguf_file laden und mit save_pretrained() speichern; durch Quantisierung verlorene Genauigkeit kommt nicht zurück.',
+          '**GGUF zurück nach safetensors:** llama.cpp hat dafür kein Skript. [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf) kann unterstützte GGUF-Dateien mit dem Argument gguf_file laden und mit save_pretrained() speichern; durch Quantisierung verlorene Genauigkeit kommt nicht zurück.',
         ],
       },
       faq: {
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Convertir en ligne :** l\'[espace GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) convertit et quantifie un modèle du Hugging Face Hub sans installation locale. Il s\'exécute chez Hugging Face, pas sur votre machine.',
           '**Sans télécharger les poids au préalable :** le script propose l\'option expérimentale --remote. Indiquez un nom de dépôt Hugging Face à la place d\'un dossier ; les dépôts à accès restreint exigent un HF_TOKEN.',
           '**Charger le résultat dans Ollama :** créez un Modelfile avec la ligne FROM /path/to/model-Q4_K_M.gguf, puis lancez ollama create my-model. Ollama documente aussi l\'[import direct d\'un dossier safetensors](https://github.com/ollama/ollama/blob/main/docs/import.mdx), mais ne quantifie pas les fichiers GGUF à l\'import.',
-          '**De GGUF vers safetensors :** llama.cpp n\'a pas de script pour ce sens. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) peut charger les fichiers GGUF pris en charge avec l\'argument gguf_file et les enregistrer avec save_pretrained() ; la précision perdue à la quantification ne revient pas.',
+          '**De GGUF vers safetensors :** llama.cpp n\'a pas de script pour ce sens. [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf) peut charger les fichiers GGUF pris en charge avec l\'argument gguf_file et les enregistrer avec save_pretrained() ; la précision perdue à la quantification ne revient pas.',
         ],
       },
       faq: {
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**オンラインで変換:** [GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo)は、Hugging Face Hubのモデルをローカル環境の準備なしで変換・量子化します。処理はお使いのマシンではなくHugging Face上で行われます。',
           '**重みを先にダウンロードしない方法:** 実験的な--remoteオプションがあります。フォルダの代わりにHugging Faceのリポジトリ名を指定します。アクセス制限付きリポジトリにはHF_TOKENが必要です。',
           '**Ollamaで読み込む:** FROM /path/to/model-Q4_K_M.ggufという行を書いたModelfileを作り、ollama create my-modelを実行します。Ollamaは[safetensorsフォルダの直接インポート](https://github.com/ollama/ollama/blob/main/docs/import.mdx)も案内していますが、GGUFファイルはインポート時に量子化しません。',
-          '**GGUFからsafetensorsへ戻す:** llama.cppにこの方向のスクリプトはありません。[Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf)は対応するGGUFファイルをgguf_file引数で読み込み、save_pretrained()で保存できます。量子化で失われた精度は戻りません。',
+          '**GGUFからsafetensorsへ戻す:** llama.cppにこの方向のスクリプトはありません。[Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf)は対応するGGUFファイルをgguf_file引数で読み込み、save_pretrained()で保存できます。量子化で失われた精度は戻りません。',
         ],
       },
       faq: {
@@ -682,7 +682,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**在线转换:** [GGUF-my-repo空间](https://huggingface.co/spaces/ggml-org/gguf-my-repo)可转换并量化Hugging Face Hub上的模型,无需本地配置。处理在Hugging Face上进行,而不是在你的电脑上。',
           '**无需先下载权重:** 脚本提供实验性的--remote参数。传入Hugging Face仓库名称代替文件夹;受限仓库需要HF_TOKEN。',
           '**在Ollama中加载结果:** 创建一个包含FROM /path/to/model-Q4_K_M.gguf这一行的Modelfile,然后运行ollama create my-model。Ollama文档也说明可以[直接导入safetensors文件夹](https://github.com/ollama/ollama/blob/main/docs/import.mdx),但导入GGUF文件时不会进行量化。',
-          '**GGUF转回safetensors:** llama.cpp没有这个方向的脚本。[Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf)可以用gguf_file参数加载受支持的GGUF文件,再用save_pretrained()保存;量化中丢失的精度无法找回。',
+          '**GGUF转回safetensors:** llama.cpp没有这个方向的脚本。[Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf)可以用gguf_file参数加载受支持的GGUF文件,再用save_pretrained()保存;量化中丢失的精度无法找回。',
         ],
       },
       faq: {
@@ -829,7 +829,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Convertir en línea:** el [espacio GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) convierte y cuantiza un modelo del Hugging Face Hub sin instalación local. Se ejecuta en Hugging Face, no en tu equipo.',
           '**Sin descargar antes los pesos:** el script tiene la opción experimental --remote. Indica el nombre de un repositorio de Hugging Face en lugar de una carpeta; los repositorios restringidos necesitan un HF_TOKEN.',
           '**Cargar el resultado en Ollama:** crea un Modelfile con la línea FROM /path/to/model-Q4_K_M.gguf y ejecuta ollama create my-model. Ollama también documenta la [importación directa de una carpeta safetensors](https://github.com/ollama/ollama/blob/main/docs/import.mdx), pero no cuantiza archivos GGUF al importarlos.',
-          '**De GGUF a safetensors:** llama.cpp no tiene script para este sentido. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) puede cargar archivos GGUF compatibles con el argumento gguf_file y guardarlos con save_pretrained(); la precisión perdida al cuantizar no se recupera.',
+          '**De GGUF a safetensors:** llama.cpp no tiene script para este sentido. [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf) puede cargar archivos GGUF compatibles con el argumento gguf_file y guardarlos con save_pretrained(); la precisión perdida al cuantizar no se recupera.',
         ],
       },
       faq: {
@@ -976,7 +976,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Converter online:** o [espaço GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) converte e quantiza um modelo do Hugging Face Hub sem instalação local. Ele roda no Hugging Face, não no seu computador.',
           '**Sem baixar os pesos antes:** o script tem a opção experimental --remote. Informe o nome de um repositório do Hugging Face em vez de uma pasta; repositórios restritos exigem um HF_TOKEN.',
           '**Carregar o resultado no Ollama:** crie um Modelfile com a linha FROM /path/to/model-Q4_K_M.gguf e execute ollama create my-model. O Ollama também documenta a [importação direta de uma pasta safetensors](https://github.com/ollama/ollama/blob/main/docs/import.mdx), mas não quantiza arquivos GGUF na importação.',
-          '**De GGUF para safetensors:** o llama.cpp não tem script para esse sentido. O [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) pode carregar arquivos GGUF compatíveis com o argumento gguf_file e salvá-los com save_pretrained(); a precisão perdida na quantização não volta.',
+          '**De GGUF para safetensors:** o llama.cpp não tem script para esse sentido. O [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf) pode carregar arquivos GGUF compatíveis com o argumento gguf_file e salvá-los com save_pretrained(); a precisão perdida na quantização não volta.',
         ],
       },
       faq: {
@@ -1123,7 +1123,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**التحويل عبر الإنترنت:** تحوّل [مساحة GGUF-my-repo](https://huggingface.co/spaces/ggml-org/gguf-my-repo) نموذجًا من Hugging Face Hub وتكمّمه دون إعداد محلي. وهي تعمل على Hugging Face لا على جهازك.',
           '**دون تنزيل الأوزان أولًا:** يوفّر السكربت خيارًا تجريبيًا هو --remote. مرّر اسم مستودع على Hugging Face بدل المجلد، وتتطلب المستودعات المقيّدة HF_TOKEN.',
           '**تحميل الناتج في Ollama:** أنشئ ملف Modelfile يحوي السطر FROM /path/to/model-Q4_K_M.gguf ثم نفّذ ollama create my-model. ويوثّق Ollama أيضًا [استيراد مجلد safetensors مباشرة](https://github.com/ollama/ollama/blob/main/docs/import.mdx)، لكنه لا يكمّم ملفات GGUF أثناء الاستيراد.',
-          '**من GGUF إلى safetensors:** لا يتضمن llama.cpp سكربتًا لهذا الاتجاه. يستطيع [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf) تحميل ملفات GGUF المدعومة بالوسيط gguf_file وحفظها بالدالة save_pretrained()، لكن الدقة المفقودة في التكميم لا تعود.',
+          '**من GGUF إلى safetensors:** لا يتضمن llama.cpp سكربتًا لهذا الاتجاه. يستطيع [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf) تحميل ملفات GGUF المدعومة بالوسيط gguf_file وحفظها بالدالة save_pretrained()، لكن الدقة المفقودة في التكميم لا تعود.',
         ],
       },
       faq: {
@@ -1270,7 +1270,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**온라인 변환:** [GGUF-my-repo 스페이스](https://huggingface.co/spaces/ggml-org/gguf-my-repo)는 로컬 설정 없이 Hugging Face Hub의 모델을 변환하고 양자화합니다. 사용자의 컴퓨터가 아니라 Hugging Face에서 실행됩니다.',
           '**가중치를 먼저 내려받지 않기:** 스크립트에는 실험적 옵션 --remote가 있습니다. 폴더 대신 Hugging Face 저장소 이름을 지정하며, 접근 제한 저장소에는 HF_TOKEN이 필요합니다.',
           '**Ollama에서 불러오기:** FROM /path/to/model-Q4_K_M.gguf 줄이 있는 Modelfile을 만들고 ollama create my-model을 실행합니다. Ollama는 [safetensors 폴더 직접 가져오기](https://github.com/ollama/ollama/blob/main/docs/import.mdx)도 문서화하고 있지만, GGUF 파일은 가져올 때 양자화하지 않습니다.',
-          '**GGUF를 safetensors로 되돌리기:** llama.cpp에는 이 방향의 스크립트가 없습니다. [Hugging Face Transformers](https://huggingface.co/docs/transformers/v4.57.6/en/gguf)는 지원되는 GGUF 파일을 gguf_file 인자로 불러와 save_pretrained()로 저장할 수 있습니다. 양자화로 잃은 정밀도는 돌아오지 않습니다.',
+          '**GGUF를 safetensors로 되돌리기:** llama.cpp에는 이 방향의 스크립트가 없습니다. [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/gguf)는 지원되는 GGUF 파일을 gguf_file 인자로 불러와 save_pretrained()로 저장할 수 있습니다. 양자화로 잃은 정밀도는 돌아오지 않습니다.',
         ],
       },
       faq: {

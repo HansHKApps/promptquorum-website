@@ -169,8 +169,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GPU, 32 GB GDDR7)', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': 'Not possible*', 'Power': '~450W', 'Cost': '$2,000' },
             { 'Hardware': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GPU, 16 GB GDDR7)', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': 'Not possible*', 'Power': '~360W', 'Cost': '$1,000' },
-            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'Not possible*', 'Power': '~300W', 'Cost': '$750' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'Not possible*', 'Power': '~250W', 'Cost': '$600' },
+            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'Not possible*', 'Power': '~300W', 'Cost': '$750' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'Not possible*', 'Power': '~250W', 'Cost': '$600' },
             { 'Hardware': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/) (36–64 GB, 307 GB/s)', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', 'Power': '~25W', 'Cost': '$2,399+' },
             { 'Hardware': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/) (64–128 GB, 460–614 GB/s)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', 'Power': '~35W', 'Cost': '$3,199+' },
             { 'Hardware': '[Mac mini M5 base](https://www.apple.com/mac-mini/) (16–32 GB, 200 GB/s)', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': 'Offload*', 'Power': '~15W', 'Cost': '$599+' },
@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           rows: [
             { 'Platform': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GDDR7)', 'Memory Bandwidth': '1,792 GB/s', 'Effective Speed (8B)': '150–200 tok/s' },
             { 'Platform': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GDDR7)', 'Memory Bandwidth': '960 GB/s', 'Effective Speed (8B)': '100–130 tok/s' },
-            { 'Platform': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GDDR7)', 'Memory Bandwidth': '672 GB/s', 'Effective Speed (8B)': '60–80 tok/s' },
+            { 'Platform': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GDDR7)', 'Memory Bandwidth': '672 GB/s', 'Effective Speed (8B)': '60–80 tok/s' },
             { 'Platform': '[M5 Max](https://www.apple.com/macbook-pro/) (unified, 128 GB)', 'Memory Bandwidth': '460–614 GB/s', 'Effective Speed (8B)': '60–80 tok/s' },
             { 'Platform': '[M5 Pro](https://www.apple.com/macbook-pro/) (unified, 64 GB)', 'Memory Bandwidth': '307 GB/s', 'Effective Speed (8B)': '40–60 tok/s' },
             { 'Platform': '[M5 base](https://www.apple.com/mac-mini/) (unified, 32 GB)', 'Memory Bandwidth': '200 GB/s', 'Effective Speed (8B)': '25–35 tok/s' },
@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (32 GB)', 'Initial Cost': '$2,000', 'Tok/s (8B)': '175', 'Cost per tok/s': '$11.4', 'Power (inference)': '450W' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (12 GB)', 'Initial Cost': '$600', 'Tok/s (8B)': '70', 'Cost per tok/s': '$8.6', 'Power (inference)': '250W' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (12 GB)', 'Initial Cost': '$600', 'Tok/s (8B)': '70', 'Cost per tok/s': '$8.6', 'Power (inference)': '250W' },
             { 'Hardware': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/) (64 GB)', 'Initial Cost': '$2,399', 'Tok/s (8B)': '50', 'Cost per tok/s': '$48', 'Power (inference)': '25W' },
             { 'Hardware': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/) (128 GB)', 'Initial Cost': '$3,199', 'Tok/s (8B)': '70', 'Cost per tok/s': '$46', 'Power (inference)': '35W' },
             { 'Hardware': 'CPU (modern DDR5 desktop)', 'Initial Cost': 'Included', 'Tok/s (8B)': '15', 'Cost per tok/s': '$0', 'Power (inference)': '65W' },
@@ -364,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Sources',
           items: [
             '[NVIDIA GPU Specifications](https://www.nvidia.com/en-us/geforce/) — RTX 40/50 series GPU specs, VRAM, memory bandwidth.',
-            '[Apple M3 Performance](https://www.apple.com/mac/m3/) — M5 Max unified memory architecture and inference performance.',
+            '[Apple M3 Performance](https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/) — M5 Max unified memory architecture and inference performance.',
             '[vLLM Benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks) — Production LLM inference throughput benchmarks.',
             'Different hardware produces different token rates, but all inference benefits from structured prompts. Long-context requests require different techniques than short ones: [context windows explained](https://www.promptquorum.com/prompt-engineering/context-windows-explained-why-ai-forgets) covers strategies for any hardware.',
           ],
@@ -472,8 +472,8 @@ schema: {
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GPU, 32 GB GDDR7)', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': 'No posible*', 'Consumo': '~450W', 'Coste': '$2.000' },
             { 'Hardware': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GPU, 16 GB GDDR7)', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': 'No posible*', 'Consumo': '~360W', 'Coste': '$1.000' },
-            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'No posible*', 'Consumo': '~300W', 'Coste': '$750' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'No posible*', 'Consumo': '~250W', 'Coste': '$600' },
+            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'No posible*', 'Consumo': '~300W', 'Coste': '$750' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'No posible*', 'Consumo': '~250W', 'Coste': '$600' },
             { 'Hardware': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/) (36–64 GB, 307 GB/s)', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', 'Consumo': '~25W', 'Coste': '$2.399+' },
             { 'Hardware': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/) (64–128 GB, 460–614 GB/s)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', 'Consumo': '~35W', 'Coste': '$3.199+' },
             { 'Hardware': '[Mac mini M5 base](https://www.apple.com/mac-mini/) (16–32 GB, 200 GB/s)', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': 'Offload*', 'Consumo': '~15W', 'Coste': '$599+' },
@@ -533,7 +533,7 @@ schema: {
           rows: [
             { 'Plataforma': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GDDR7)', 'Ancho de banda de memoria': '1.792 GB/s', 'Velocidad efectiva (8B)': '150–200 tok/s' },
             { 'Plataforma': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GDDR7)', 'Ancho de banda de memoria': '960 GB/s', 'Velocidad efectiva (8B)': '100–130 tok/s' },
-            { 'Plataforma': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GDDR7)', 'Ancho de banda de memoria': '672 GB/s', 'Velocidad efectiva (8B)': '60–80 tok/s' },
+            { 'Plataforma': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GDDR7)', 'Ancho de banda de memoria': '672 GB/s', 'Velocidad efectiva (8B)': '60–80 tok/s' },
             { 'Plataforma': '[M5 Max](https://www.apple.com/macbook-pro/) (unificada, 128 GB)', 'Ancho de banda de memoria': '460–614 GB/s', 'Velocidad efectiva (8B)': '60–80 tok/s' },
             { 'Plataforma': '[M5 Pro](https://www.apple.com/macbook-pro/) (unificada, 64 GB)', 'Ancho de banda de memoria': '307 GB/s', 'Velocidad efectiva (8B)': '40–60 tok/s' },
             { 'Plataforma': '[M5 base](https://www.apple.com/mac-mini/) (unificada, 32 GB)', 'Ancho de banda de memoria': '200 GB/s', 'Velocidad efectiva (8B)': '25–35 tok/s' },
@@ -559,7 +559,7 @@ schema: {
           ],
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (32 GB)', 'Coste inicial': '$2.000', 'Tok/s (8B)': '175', 'Coste por tok/s': '$11,4', 'Consumo (inferencia)': '450W' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (12 GB)', 'Coste inicial': '$600', 'Tok/s (8B)': '70', 'Coste por tok/s': '$8,6', 'Consumo (inferencia)': '250W' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (12 GB)', 'Coste inicial': '$600', 'Tok/s (8B)': '70', 'Coste por tok/s': '$8,6', 'Consumo (inferencia)': '250W' },
             { 'Hardware': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/) (64 GB)', 'Coste inicial': '$2.399', 'Tok/s (8B)': '50', 'Coste por tok/s': '$48', 'Consumo (inferencia)': '25W' },
             { 'Hardware': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/) (128 GB)', 'Coste inicial': '$3.199', 'Tok/s (8B)': '70', 'Coste por tok/s': '$46', 'Consumo (inferencia)': '35W' },
             { 'Hardware': 'CPU (escritorio DDR5 moderno)', 'Coste inicial': 'Incluido', 'Tok/s (8B)': '15', 'Coste por tok/s': '$0', 'Consumo (inferencia)': '65W' },
@@ -667,7 +667,7 @@ schema: {
           title: 'Fuentes',
           items: [
             '[Especificaciones de GPU NVIDIA](https://www.nvidia.com/en-us/geforce/) — Especificaciones de GPU series RTX 40/50, VRAM, ancho de banda de memoria.',
-            '[Rendimiento Apple M3](https://www.apple.com/mac/m3/) — Arquitectura de memoria unificada M5 Max y rendimiento de inferencia.',
+            '[Rendimiento Apple M3](https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/) — Arquitectura de memoria unificada M5 Max y rendimiento de inferencia.',
             '[Benchmarks vLLM](https://github.com/vllm-project/vllm/tree/main/benchmarks) — Benchmarks de rendimiento de inferencia de LLMs en producción.',
             'Diferentes hardware producen distintas tasas de tokens, pero toda inferencia se beneficia de prompts estructurados. Las solicitudes de contexto largo requieren técnicas distintas a las cortas: [ventanas de contexto explicadas](https://www.promptquorum.com/es/prompt-engineering/context-windows-explained-why-ai-forgets) cubre estrategias para cualquier hardware.',
           ],
@@ -780,8 +780,8 @@ schema: {
           rows: [
             { 'الجهاز': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GPU، 32 GB GDDR7)', 'Qwen3 8B': '150–200 رمز/ث', 'Qwen3 30B': 'غير ممكن*', 'الاستهلاك': '~450W', 'التكلفة': '2,000$' },
             { 'الجهاز': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GPU، 16 GB GDDR7)', 'Qwen3 8B': '100–130 رمز/ث', 'Qwen3 30B': 'غير ممكن*', 'الاستهلاك': '~360W', 'التكلفة': '1,000$' },
-            { 'الجهاز': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/) (GPU، 16 GB)', 'Qwen3 8B': '80–100 رمز/ث', 'Qwen3 30B': 'غير ممكن*', 'الاستهلاك': '~300W', 'التكلفة': '750$' },
-            { 'الجهاز': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GPU، 12 GB)', 'Qwen3 8B': '60–80 رمز/ث', 'Qwen3 30B': 'غير ممكن*', 'الاستهلاك': '~250W', 'التكلفة': '600$' },
+            { 'الجهاز': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU، 16 GB)', 'Qwen3 8B': '80–100 رمز/ث', 'Qwen3 30B': 'غير ممكن*', 'الاستهلاك': '~300W', 'التكلفة': '750$' },
+            { 'الجهاز': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU، 12 GB)', 'Qwen3 8B': '60–80 رمز/ث', 'Qwen3 30B': 'غير ممكن*', 'الاستهلاك': '~250W', 'التكلفة': '600$' },
             { 'الجهاز': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/) (36–64 GB، 307 GB/s)', 'Qwen3 8B': '40–60 رمز/ث', 'Qwen3 30B': '20–30 رمز/ث', 'الاستهلاك': '~25W', 'التكلفة': '2,399$+' },
             { 'الجهاز': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/) (64–128 GB، 460–614 GB/s)', 'Qwen3 8B': '60–80 رمز/ث', 'Qwen3 30B': '35–50 رمز/ث', 'الاستهلاك': '~35W', 'التكلفة': '3,199$+' },
             { 'الجهاز': '[Mac mini M5 base](https://www.apple.com/mac-mini/) (16–32 GB، 200 GB/s)', 'Qwen3 8B': '25–35 رمز/ث', 'Qwen3 30B': 'Offload*', 'الاستهلاك': '~15W', 'التكلفة': '599$+' },
@@ -841,7 +841,7 @@ schema: {
           rows: [
             { 'المنصة': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GDDR7)', 'عرض نطاق الذاكرة': '1,792 GB/s', 'السرعة الفعلية (8B)': '150–200 رمز/ث' },
             { 'المنصة': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GDDR7)', 'عرض نطاق الذاكرة': '960 GB/s', 'السرعة الفعلية (8B)': '100–130 رمز/ث' },
-            { 'المنصة': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GDDR7)', 'عرض نطاق الذاكرة': '672 GB/s', 'السرعة الفعلية (8B)': '60–80 رمز/ث' },
+            { 'المنصة': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GDDR7)', 'عرض نطاق الذاكرة': '672 GB/s', 'السرعة الفعلية (8B)': '60–80 رمز/ث' },
             { 'المنصة': '[M5 Max](https://www.apple.com/macbook-pro/) (موحدة، 128 GB)', 'عرض نطاق الذاكرة': '460–614 GB/s', 'السرعة الفعلية (8B)': '60–80 رمز/ث' },
             { 'المنصة': '[M5 Pro](https://www.apple.com/macbook-pro/) (موحدة، 64 GB)', 'عرض نطاق الذاكرة': '307 GB/s', 'السرعة الفعلية (8B)': '40–60 رمز/ث' },
             { 'المنصة': '[M5 base](https://www.apple.com/mac-mini/) (موحدة، 32 GB)', 'عرض نطاق الذاكرة': '200 GB/s', 'السرعة الفعلية (8B)': '25–35 رمز/ث' },
@@ -867,7 +867,7 @@ schema: {
           ],
           rows: [
             { 'الجهاز': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (32 GB)', 'التكلفة المبدئية': '2,000$', 'رمز/ث (8B)': '175', 'التكلفة لكل رمز/ث': '11.4$', 'الاستهلاك (استدلال)': '450W' },
-            { 'الجهاز': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (12 GB)', 'التكلفة المبدئية': '600$', 'رمز/ث (8B)': '70', 'التكلفة لكل رمز/ث': '8.6$', 'الاستهلاك (استدلال)': '250W' },
+            { 'الجهاز': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (12 GB)', 'التكلفة المبدئية': '600$', 'رمز/ث (8B)': '70', 'التكلفة لكل رمز/ث': '8.6$', 'الاستهلاك (استدلال)': '250W' },
             { 'الجهاز': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/) (64 GB)', 'التكلفة المبدئية': '2,399$', 'رمز/ث (8B)': '50', 'التكلفة لكل رمز/ث': '48$', 'الاستهلاك (استدلال)': '25W' },
             { 'الجهاز': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/) (128 GB)', 'التكلفة المبدئية': '3,199$', 'رمز/ث (8B)': '70', 'التكلفة لكل رمز/ث': '46$', 'الاستهلاك (استدلال)': '35W' },
             { 'الجهاز': 'CPU (جهاز مكتبي حديث بـ DDR5)', 'التكلفة المبدئية': 'مضمّن', 'رمز/ث (8B)': '15', 'التكلفة لكل رمز/ث': '0$', 'الاستهلاك (استدلال)': '65W' },
@@ -975,7 +975,7 @@ schema: {
           title: 'المصادر',
           items: [
             '[مواصفات GPU من NVIDIA](https://www.nvidia.com/en-us/geforce/) — مواصفات GPU سلسلة RTX 40/50 و VRAM وعرض نطاق الذاكرة.',
-            '[أداء Apple M3](https://www.apple.com/mac/m3/) — بنية الذاكرة الموحدة في M5 Max وأداء الاستدلال.',
+            '[أداء Apple M3](https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/) — بنية الذاكرة الموحدة في M5 Max وأداء الاستدلال.',
             '[معايير vLLM](https://github.com/vllm-project/vllm/tree/main/benchmarks) — معايير أداء استدلال نماذج LLM في الإنتاج.',
             'تنتج الأجهزة المختلفة معدلات tokens مختلفة، لكن كل استدلال يستفيد من prompts منظمة. تتطلب طلبات السياق الطويل تقنيات مختلفة عن القصيرة: [شرح نوافذ السياق](https://www.promptquorum.com/ar/prompt-engineering/context-windows-explained-why-ai-forgets) يغطي استراتيجيات لأي جهاز.',
           ],
@@ -1088,8 +1088,8 @@ schema: {
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GPU, 32 GB GDDR7)', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': 'Não é possível*', 'Consumo': '~450W', 'Custo': '$2.000' },
             { 'Hardware': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GPU, 16 GB GDDR7)', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': 'Não é possível*', 'Consumo': '~360W', 'Custo': '$1.000' },
-            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'Não é possível*', 'Consumo': '~300W', 'Custo': '$750' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'Não é possível*', 'Consumo': '~250W', 'Custo': '$600' },
+            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'Não é possível*', 'Consumo': '~300W', 'Custo': '$750' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'Não é possível*', 'Consumo': '~250W', 'Custo': '$600' },
             { 'Hardware': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/) (36–64 GB, 307 GB/s)', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', 'Consumo': '~25W', 'Custo': '$2.399+' },
             { 'Hardware': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/) (64–128 GB, 460–614 GB/s)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', 'Consumo': '~35W', 'Custo': '$3.199+' },
             { 'Hardware': '[Mac mini M5 base](https://www.apple.com/mac-mini/) (16–32 GB, 200 GB/s)', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': 'Offload*', 'Consumo': '~15W', 'Custo': '$599+' },
@@ -1149,7 +1149,7 @@ schema: {
           rows: [
             { 'Plataforma': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GDDR7)', 'Largura de banda': '1.792 GB/s', 'Velocidade efetiva (8B)': '150–200 tok/s' },
             { 'Plataforma': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GDDR7)', 'Largura de banda': '960 GB/s', 'Velocidade efetiva (8B)': '100–130 tok/s' },
-            { 'Plataforma': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GDDR7)', 'Largura de banda': '672 GB/s', 'Velocidade efetiva (8B)': '60–80 tok/s' },
+            { 'Plataforma': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GDDR7)', 'Largura de banda': '672 GB/s', 'Velocidade efetiva (8B)': '60–80 tok/s' },
             { 'Plataforma': '[M5 Max](https://www.apple.com/macbook-pro/) (unificada, 128 GB)', 'Largura de banda': '460–614 GB/s', 'Velocidade efetiva (8B)': '60–80 tok/s' },
             { 'Plataforma': '[M5 Pro](https://www.apple.com/macbook-pro/) (unificada, 64 GB)', 'Largura de banda': '307 GB/s', 'Velocidade efetiva (8B)': '40–60 tok/s' },
             { 'Plataforma': '[M5 base](https://www.apple.com/mac-mini/) (unificada, 32 GB)', 'Largura de banda': '200 GB/s', 'Velocidade efetiva (8B)': '25–35 tok/s' },
@@ -1175,7 +1175,7 @@ schema: {
           ],
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (32 GB)', 'Custo inicial': '$2.000', 'Tok/s (8B)': '175', 'Custo por tok/s': '$11,4', 'Consumo (inferência)': '450W' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (12 GB)', 'Custo inicial': '$600', 'Tok/s (8B)': '70', 'Custo por tok/s': '$8,6', 'Consumo (inferência)': '250W' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (12 GB)', 'Custo inicial': '$600', 'Tok/s (8B)': '70', 'Custo por tok/s': '$8,6', 'Consumo (inferência)': '250W' },
             { 'Hardware': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/) (64 GB)', 'Custo inicial': '$2.399', 'Tok/s (8B)': '50', 'Custo por tok/s': '$48', 'Consumo (inferência)': '25W' },
             { 'Hardware': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/) (128 GB)', 'Custo inicial': '$3.199', 'Tok/s (8B)': '70', 'Custo por tok/s': '$46', 'Consumo (inferência)': '35W' },
             { 'Hardware': 'CPU (desktop DDR5 moderno)', 'Custo inicial': 'Incluído', 'Tok/s (8B)': '15', 'Custo por tok/s': '$0', 'Consumo (inferência)': '65W' },
@@ -1233,7 +1233,7 @@ schema: {
           title: 'Fontes',
           items: [
             '[Especificações de GPU NVIDIA](https://www.nvidia.com/en-us/geforce/) — Especificações da série RTX 50, VRAM, largura de banda de memória.',
-            '[Desempenho Apple M3](https://www.apple.com/mac/m3/) — Arquitetura de memória unificada do M5 Max e desempenho de inferência.',
+            '[Desempenho Apple M3](https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/) — Arquitetura de memória unificada do M5 Max e desempenho de inferência.',
             '[Benchmarks vLLM](https://github.com/vllm-project/vllm/tree/main/benchmarks) — Benchmarks de throughput de inferência de LLM em produção.',
             'Hardwares diferentes produzem taxas de tokens diferentes, mas toda inferência se beneficia de prompts estruturados. Solicitações de contexto longo exigem técnicas diferentes das curtas: [janelas de contexto explicadas](https://www.promptquorum.com/pt/prompt-engineering/context-windows-explained-why-ai-forgets) cobre estratégias para qualquer hardware.',
           ],
@@ -1351,8 +1351,8 @@ schema: {
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GPU, 32 GB GDDR7)', 'Qwen3 8B': '150–200 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Verbrauch': '~450W', 'Kosten': '2.000 $' },
             { 'Hardware': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GPU, 16 GB GDDR7)', 'Qwen3 8B': '100–130 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Verbrauch': '~360W', 'Kosten': '1.000 $' },
-            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Verbrauch': '~300W', 'Kosten': '750 $' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Verbrauch': '~250W', 'Kosten': '600 $' },
+            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Verbrauch': '~300W', 'Kosten': '750 $' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 Tok/s', 'Qwen3 30B': 'Nicht möglich*', 'Verbrauch': '~250W', 'Kosten': '600 $' },
             { 'Hardware': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/) (36–64 GB, 307 GB/s)', 'Qwen3 8B': '40–60 Tok/s', 'Qwen3 30B': '20–30 Tok/s', 'Verbrauch': '~25W', 'Kosten': '2.399 $+' },
             { 'Hardware': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/) (64–128 GB, 460–614 GB/s)', 'Qwen3 8B': '60–80 Tok/s', 'Qwen3 30B': '35–50 Tok/s', 'Verbrauch': '~35W', 'Kosten': '3.199 $+' },
             { 'Hardware': '[Mac mini M5 base](https://www.apple.com/mac-mini/) (16–32 GB, 200 GB/s)', 'Qwen3 8B': '25–35 Tok/s', 'Qwen3 30B': 'Offload*', 'Verbrauch': '~15W', 'Kosten': '599 $+' },
@@ -1412,7 +1412,7 @@ schema: {
           rows: [
             { 'Plattform': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GDDR7)', 'Speicherbandbreite': '1.792 GB/s', 'Effektive Geschwindigkeit (8B)': '150–200 Tok/s' },
             { 'Plattform': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GDDR7)', 'Speicherbandbreite': '960 GB/s', 'Effektive Geschwindigkeit (8B)': '100–130 Tok/s' },
-            { 'Plattform': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GDDR7)', 'Speicherbandbreite': '672 GB/s', 'Effektive Geschwindigkeit (8B)': '60–80 Tok/s' },
+            { 'Plattform': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GDDR7)', 'Speicherbandbreite': '672 GB/s', 'Effektive Geschwindigkeit (8B)': '60–80 Tok/s' },
             { 'Plattform': '[M5 Max](https://www.apple.com/macbook-pro/) (einheitlich, 128 GB)', 'Speicherbandbreite': '460–614 GB/s', 'Effektive Geschwindigkeit (8B)': '60–80 Tok/s' },
             { 'Plattform': '[M5 Pro](https://www.apple.com/macbook-pro/) (einheitlich, 64 GB)', 'Speicherbandbreite': '307 GB/s', 'Effektive Geschwindigkeit (8B)': '40–60 Tok/s' },
             { 'Plattform': '[M5 base](https://www.apple.com/mac-mini/) (einheitlich, 32 GB)', 'Speicherbandbreite': '200 GB/s', 'Effektive Geschwindigkeit (8B)': '25–35 Tok/s' },
@@ -1438,7 +1438,7 @@ schema: {
           ],
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (32 GB)', 'Anfangskosten': '2.000 $', 'Tok/s (8B)': '175', 'Kosten pro Tok/s': '11,4 $', 'Verbrauch (Inferenz)': '450W' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (12 GB)', 'Anfangskosten': '600 $', 'Tok/s (8B)': '70', 'Kosten pro Tok/s': '8,6 $', 'Verbrauch (Inferenz)': '250W' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (12 GB)', 'Anfangskosten': '600 $', 'Tok/s (8B)': '70', 'Kosten pro Tok/s': '8,6 $', 'Verbrauch (Inferenz)': '250W' },
             { 'Hardware': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/) (64 GB)', 'Anfangskosten': '2.399 $', 'Tok/s (8B)': '50', 'Kosten pro Tok/s': '48 $', 'Verbrauch (Inferenz)': '25W' },
             { 'Hardware': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/) (128 GB)', 'Anfangskosten': '3.199 $', 'Tok/s (8B)': '70', 'Kosten pro Tok/s': '46 $', 'Verbrauch (Inferenz)': '35W' },
             { 'Hardware': 'CPU (moderner DDR5-Desktop)', 'Anfangskosten': 'Enthalten', 'Tok/s (8B)': '15', 'Kosten pro Tok/s': '0 $', 'Verbrauch (Inferenz)': '65W' },
@@ -1553,7 +1553,7 @@ schema: {
           title: 'Quellen',
           items: [
             '[NVIDIA GPU-Spezifikationen](https://www.nvidia.com/en-us/geforce/) — RTX 50 Serie GPU-Spezifikationen, VRAM, Speicherbandbreite.',
-            '[Apple M3 Leistung](https://www.apple.com/mac/m3/) — M5 Max einheitliche Speicherarchitektur und Inferenzleistung.',
+            '[Apple M3 Leistung](https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/) — M5 Max einheitliche Speicherarchitektur und Inferenzleistung.',
             '[vLLM-Benchmarks](https://github.com/vllm-project/vllm/tree/main/benchmarks) — Produktions-LLM-Inferenz-Durchsatz-Benchmarks.',
             'Unterschiedliche Hardware erzeugt unterschiedliche Token-Raten, aber jede Inferenz profitiert von strukturierten Prompts. Lange Kontextanfragen erfordern andere Techniken als kurze: [Kontextfenster erklärt](https://www.promptquorum.com/de/prompt-engineering/context-windows-explained-why-ai-forgets) behandelt Strategien für jede Hardware.',
           ],
@@ -1663,8 +1663,8 @@ schema: {
           rows: [
             { 'Matériel': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GPU, 32 Go GDDR7)', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': 'Impossible*', 'Consommation': '~450W', 'Coût': '2 000 $' },
             { 'Matériel': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GPU, 16 Go GDDR7)', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': 'Impossible*', 'Consommation': '~360W', 'Coût': '1 000 $' },
-            { 'Matériel': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/) (GPU, 16 Go)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'Impossible*', 'Consommation': '~300W', 'Coût': '750 $' },
-            { 'Matériel': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GPU, 12 Go)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'Impossible*', 'Consommation': '~250W', 'Coût': '600 $' },
+            { 'Matériel': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 16 Go)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': 'Impossible*', 'Consommation': '~300W', 'Coût': '750 $' },
+            { 'Matériel': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 12 Go)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': 'Impossible*', 'Consommation': '~250W', 'Coût': '600 $' },
             { 'Matériel': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/) (36–64 Go, 307 Go/s)', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', 'Consommation': '~25W', 'Coût': '2 399 $+' },
             { 'Matériel': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/) (64–128 Go, 460–614 Go/s)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', 'Consommation': '~35W', 'Coût': '3 199 $+' },
             { 'Matériel': '[Mac mini M5 base](https://www.apple.com/mac-mini/) (16–32 Go, 200 Go/s)', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': 'Offload*', 'Consommation': '~15W', 'Coût': '599 $+' },
@@ -1724,7 +1724,7 @@ schema: {
           rows: [
             { 'Plateforme': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GDDR7)', 'Bande passante mémoire': '1 792 Go/s', 'Vitesse effective (8B)': '150–200 tok/s' },
             { 'Plateforme': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GDDR7)', 'Bande passante mémoire': '960 Go/s', 'Vitesse effective (8B)': '100–130 tok/s' },
-            { 'Plateforme': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GDDR7)', 'Bande passante mémoire': '672 Go/s', 'Vitesse effective (8B)': '60–80 tok/s' },
+            { 'Plateforme': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GDDR7)', 'Bande passante mémoire': '672 Go/s', 'Vitesse effective (8B)': '60–80 tok/s' },
             { 'Plateforme': '[M5 Max](https://www.apple.com/macbook-pro/) (unifiée, 128 Go)', 'Bande passante mémoire': '460–614 Go/s', 'Vitesse effective (8B)': '60–80 tok/s' },
             { 'Plateforme': '[M5 Pro](https://www.apple.com/macbook-pro/) (unifiée, 64 Go)', 'Bande passante mémoire': '307 Go/s', 'Vitesse effective (8B)': '40–60 tok/s' },
             { 'Plateforme': '[M5 base](https://www.apple.com/mac-mini/) (unifiée, 32 Go)', 'Bande passante mémoire': '200 Go/s', 'Vitesse effective (8B)': '25–35 tok/s' },
@@ -1750,7 +1750,7 @@ schema: {
           ],
           rows: [
             { 'Matériel': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (32 Go)', 'Coût initial': '2 000 $', 'Tok/s (8B)': '175', 'Coût par tok/s': '11,4 $', 'Consommation (inférence)': '450W' },
-            { 'Matériel': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (12 Go)', 'Coût initial': '600 $', 'Tok/s (8B)': '70', 'Coût par tok/s': '8,6 $', 'Consommation (inférence)': '250W' },
+            { 'Matériel': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (12 Go)', 'Coût initial': '600 $', 'Tok/s (8B)': '70', 'Coût par tok/s': '8,6 $', 'Consommation (inférence)': '250W' },
             { 'Matériel': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/) (64 Go)', 'Coût initial': '2 399 $', 'Tok/s (8B)': '50', 'Coût par tok/s': '48 $', 'Consommation (inférence)': '25W' },
             { 'Matériel': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/) (128 Go)', 'Coût initial': '3 199 $', 'Tok/s (8B)': '70', 'Coût par tok/s': '46 $', 'Consommation (inférence)': '35W' },
             { 'Matériel': 'CPU (bureau moderne DDR5)', 'Coût initial': 'Inclus', 'Tok/s (8B)': '15', 'Coût par tok/s': '0 $', 'Consommation (inférence)': '65W' },
@@ -1857,7 +1857,7 @@ schema: {
           title: 'Sources',
           items: [
             '[Spécifications GPU NVIDIA](https://www.nvidia.com/en-us/geforce/) — Spécifications GPU série RTX 50, VRAM, bande passante mémoire.',
-            '[Performance Apple M3](https://www.apple.com/mac/m3/) — Architecture mémoire unifiée M5 Max et performances d\'inférence.',
+            '[Performance Apple M3](https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/) — Architecture mémoire unifiée M5 Max et performances d\'inférence.',
             '[Benchmarks vLLM](https://github.com/vllm-project/vllm/tree/main/benchmarks) — Benchmarks de débit d\'inférence LLM production.',
             'Un matériel différent produit des taux de tokens différents, mais toute inférence bénéficie de prompts structurés. Les requêtes à contexte long nécessitent des techniques différentes des courtes : [fenêtres de contexte expliquées](https://www.promptquorum.com/fr/prompt-engineering/context-windows-explained-why-ai-forgets) couvre des stratégies pour tout matériel.',
           ],
@@ -1965,8 +1965,8 @@ schema: {
           rows: [
             { 'ハードウェア': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)（GPU、32GB GDDR7）', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': '実行不可*', '消費電力': '約450W', 'コスト': '2,000 ドル' },
             { 'ハードウェア': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/)（GPU、16GB GDDR7）', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': '実行不可*', '消費電力': '約360W', 'コスト': '1,000 ドル' },
-            { 'ハードウェア': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/)（GPU、16GB）', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': '実行不可*', '消費電力': '約300W', 'コスト': '750 ドル' },
-            { 'ハードウェア': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/)（GPU、12GB）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '実行不可*', '消費電力': '約250W', 'コスト': '600 ドル' },
+            { 'ハードウェア': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（GPU、16GB）', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': '実行不可*', '消費電力': '約300W', 'コスト': '750 ドル' },
+            { 'ハードウェア': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（GPU、12GB）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '実行不可*', '消費電力': '約250W', 'コスト': '600 ドル' },
             { 'ハードウェア': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/)（36〜64GB、307 GB/s）', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', '消費電力': '約25W', 'コスト': '2,399 ドル〜' },
             { 'ハードウェア': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/)（64〜128GB、460〜614 GB/s）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', '消費電力': '約35W', 'コスト': '3,199 ドル〜' },
             { 'ハードウェア': '[Mac mini M5 base](https://www.apple.com/mac-mini/)（16〜32GB、200 GB/s）', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': 'オフロード*', '消費電力': '約15W', 'コスト': '599 ドル〜' },
@@ -2026,7 +2026,7 @@ schema: {
           rows: [
             { 'プラットフォーム': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)（GDDR7）', 'メモリ帯域幅': '1,792 GB/s', '実効速度（8B）': '150–200 tok/s' },
             { 'プラットフォーム': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/)（GDDR7）', 'メモリ帯域幅': '960 GB/s', '実効速度（8B）': '100–130 tok/s' },
-            { 'プラットフォーム': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/)（GDDR7）', 'メモリ帯域幅': '672 GB/s', '実効速度（8B）': '60–80 tok/s' },
+            { 'プラットフォーム': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（GDDR7）', 'メモリ帯域幅': '672 GB/s', '実効速度（8B）': '60–80 tok/s' },
             { 'プラットフォーム': '[M5 Max](https://www.apple.com/macbook-pro/)（統合、128GB）', 'メモリ帯域幅': '460–614 GB/s', '実効速度（8B）': '60–80 tok/s' },
             { 'プラットフォーム': '[M5 Pro](https://www.apple.com/macbook-pro/)（統合、64GB）', 'メモリ帯域幅': '307 GB/s', '実効速度（8B）': '40–60 tok/s' },
             { 'プラットフォーム': '[M5 base](https://www.apple.com/mac-mini/)（統合、32GB）', 'メモリ帯域幅': '200 GB/s', '実効速度（8B）': '25–35 tok/s' },
@@ -2052,7 +2052,7 @@ schema: {
           ],
           rows: [
             { 'ハードウェア': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)（32GB）', '初期コスト': '2,000 ドル', 'Tok/s（8B）': '175', 'tok/sあたりコスト': '11.4 ドル', '消費電力（推論時）': '450W' },
-            { 'ハードウェア': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/)（12GB）', '初期コスト': '600 ドル', 'Tok/s（8B）': '70', 'tok/sあたりコスト': '8.6 ドル', '消費電力（推論時）': '250W' },
+            { 'ハードウェア': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（12GB）', '初期コスト': '600 ドル', 'Tok/s（8B）': '70', 'tok/sあたりコスト': '8.6 ドル', '消費電力（推論時）': '250W' },
             { 'ハードウェア': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/)（64GB）', '初期コスト': '2,399 ドル', 'Tok/s（8B）': '50', 'tok/sあたりコスト': '48 ドル', '消費電力（推論時）': '25W' },
             { 'ハードウェア': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/)（128GB）', '初期コスト': '3,199 ドル', 'Tok/s（8B）': '70', 'tok/sあたりコスト': '46 ドル', '消費電力（推論時）': '35W' },
             { 'ハードウェア': 'CPU（最新DDR5デスクトップ）', '初期コスト': '内蔵', 'Tok/s（8B）': '15', 'tok/sあたりコスト': '0 ドル', '消費電力（推論時）': '65W' },
@@ -2225,8 +2225,8 @@ schema: {
           rows: [
             { '硬件': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)（GPU、32GB GDDR7）', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': '不可能*', '功耗': '约450W', '成本': '2,000 美元' },
             { '硬件': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/)（GPU、16GB GDDR7）', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': '不可能*', '功耗': '约360W', '成本': '1,000 美元' },
-            { '硬件': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/)（GPU、16GB）', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': '不可能*', '功耗': '约300W', '成本': '750 美元' },
-            { '硬件': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/)（GPU、12GB）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '不可能*', '功耗': '约250W', '成本': '600 美元' },
+            { '硬件': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（GPU、16GB）', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': '不可能*', '功耗': '约300W', '成本': '750 美元' },
+            { '硬件': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（GPU、12GB）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '不可能*', '功耗': '约250W', '成本': '600 美元' },
             { '硬件': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/)（36–64GB，307 GB/s）', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', '功耗': '约25W', '成本': '2,399 美元起' },
             { '硬件': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/)（64–128GB，460–614 GB/s）', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', '功耗': '约35W', '成本': '3,199 美元起' },
             { '硬件': '[Mac mini M5 base](https://www.apple.com/mac-mini/)（16–32GB，200 GB/s）', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': '需卸载*', '功耗': '约15W', '成本': '599 美元起' },
@@ -2286,7 +2286,7 @@ schema: {
           rows: [
             { '平台': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)（GDDR7）', '内存带宽': '1,792 GB/s', '实际速度（8B）': '150–200 tok/s' },
             { '平台': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/)（GDDR7）', '内存带宽': '960 GB/s', '实际速度（8B）': '100–130 tok/s' },
-            { '平台': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/)（GDDR7）', '内存带宽': '672 GB/s', '实际速度（8B）': '60–80 tok/s' },
+            { '平台': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（GDDR7）', '内存带宽': '672 GB/s', '实际速度（8B）': '60–80 tok/s' },
             { '平台': '[M5 Max](https://www.apple.com/macbook-pro/)（统一，128GB）', '内存带宽': '460–614 GB/s', '实际速度（8B）': '60–80 tok/s' },
             { '平台': '[M5 Pro](https://www.apple.com/macbook-pro/)（统一，64GB）', '内存带宽': '307 GB/s', '实际速度（8B）': '40–60 tok/s' },
             { '平台': '[M5 base](https://www.apple.com/mac-mini/)（统一，32GB）', '内存带宽': '200 GB/s', '实际速度（8B）': '25–35 tok/s' },
@@ -2312,7 +2312,7 @@ schema: {
           ],
           rows: [
             { '硬件': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)（32GB）', '初始成本': '2,000 美元', 'Tok/s（8B）': '175', '每Tok/s成本': '11.4 美元', '功耗（推理）': '450W' },
-            { '硬件': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/)（12GB）', '初始成本': '600 美元', 'Tok/s（8B）': '70', '每Tok/s成本': '8.6 美元', '功耗（推理）': '250W' },
+            { '硬件': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/)（12GB）', '初始成本': '600 美元', 'Tok/s（8B）': '70', '每Tok/s成本': '8.6 美元', '功耗（推理）': '250W' },
             { '硬件': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/)（64GB）', '初始成本': '2,399 美元', 'Tok/s（8B）': '50', '每Tok/s成本': '48 美元', '功耗（推理）': '25W' },
             { '硬件': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/)（128GB）', '初始成本': '3,199 美元', 'Tok/s（8B）': '70', '每Tok/s成本': '46 美元', '功耗（推理）': '35W' },
             { '硬件': 'CPU（现代DDR5台式机）', '初始成本': '已包含', 'Tok/s（8B）': '15', '每Tok/s成本': '0 美元', '功耗（推理）': '65W' },
@@ -2485,8 +2485,8 @@ schema: {
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GPU, 32 GB GDDR7)', 'Qwen3 8B': '150–200 tok/s', 'Qwen3 30B': '불가능*', 'Power': '~450W', 'Cost': '$2,000' },
             { 'Hardware': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GPU, 16 GB GDDR7)', 'Qwen3 8B': '100–130 tok/s', 'Qwen3 30B': '불가능*', 'Power': '~360W', 'Cost': '$1,000' },
-            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-ti/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': '불가능*', 'Power': '~300W', 'Cost': '$750' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '불가능*', 'Power': '~250W', 'Cost': '$600' },
+            { 'Hardware': '[RTX 5070 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 16 GB)', 'Qwen3 8B': '80–100 tok/s', 'Qwen3 30B': '불가능*', 'Power': '~300W', 'Cost': '$750' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GPU, 12 GB)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '불가능*', 'Power': '~250W', 'Cost': '$600' },
             { 'Hardware': '[MacBook Pro M5 Pro](https://www.apple.com/macbook-pro/) (36–64 GB, 307 GB/s)', 'Qwen3 8B': '40–60 tok/s', 'Qwen3 30B': '20–30 tok/s', 'Power': '~25W', 'Cost': '$2,399+' },
             { 'Hardware': '[MacBook Pro M5 Max](https://www.apple.com/macbook-pro/) (64–128 GB, 460–614 GB/s)', 'Qwen3 8B': '60–80 tok/s', 'Qwen3 30B': '35–50 tok/s', 'Power': '~35W', 'Cost': '$3,199+' },
             { 'Hardware': '[Mac mini M5 base](https://www.apple.com/mac-mini/) (16–32 GB, 200 GB/s)', 'Qwen3 8B': '25–35 tok/s', 'Qwen3 30B': '오프로드*', 'Power': '~15W', 'Cost': '$599+' },
@@ -2546,7 +2546,7 @@ schema: {
           rows: [
             { 'Platform': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (GDDR7)', 'Memory Bandwidth': '1,792 GB/s', 'Effective Speed (8B)': '150–200 tok/s' },
             { 'Platform': '[RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) (GDDR7)', 'Memory Bandwidth': '960 GB/s', 'Effective Speed (8B)': '100–130 tok/s' },
-            { 'Platform': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (GDDR7)', 'Memory Bandwidth': '672 GB/s', 'Effective Speed (8B)': '60–80 tok/s' },
+            { 'Platform': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (GDDR7)', 'Memory Bandwidth': '672 GB/s', 'Effective Speed (8B)': '60–80 tok/s' },
             { 'Platform': '[M5 Max](https://www.apple.com/macbook-pro/) (통합, 128 GB)', 'Memory Bandwidth': '460–614 GB/s', 'Effective Speed (8B)': '60–80 tok/s' },
             { 'Platform': '[M5 Pro](https://www.apple.com/macbook-pro/) (통합, 64 GB)', 'Memory Bandwidth': '307 GB/s', 'Effective Speed (8B)': '40–60 tok/s' },
             { 'Platform': '[M5 base](https://www.apple.com/mac-mini/) (통합, 32 GB)', 'Memory Bandwidth': '200 GB/s', 'Effective Speed (8B)': '25–35 tok/s' },
@@ -2572,7 +2572,7 @@ schema: {
           ],
           rows: [
             { 'Hardware': '[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) (32 GB)', 'Initial Cost': '$2,000', 'Tok/s (8B)': '175', 'Cost per tok/s': '$11.4', 'Power (inference)': '450W' },
-            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070/) (12 GB)', 'Initial Cost': '$600', 'Tok/s (8B)': '70', 'Cost per tok/s': '$8.6', 'Power (inference)': '250W' },
+            { 'Hardware': '[RTX 5070](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/) (12 GB)', 'Initial Cost': '$600', 'Tok/s (8B)': '70', 'Cost per tok/s': '$8.6', 'Power (inference)': '250W' },
             { 'Hardware': '[M5 Pro MacBook Pro](https://www.apple.com/macbook-pro/) (64 GB)', 'Initial Cost': '$2,399', 'Tok/s (8B)': '50', 'Cost per tok/s': '$48', 'Power (inference)': '25W' },
             { 'Hardware': '[M5 Max MacBook Pro](https://www.apple.com/macbook-pro/) (128 GB)', 'Initial Cost': '$3,199', 'Tok/s (8B)': '70', 'Cost per tok/s': '$46', 'Power (inference)': '35W' },
             { 'Hardware': 'CPU (최신 DDR5 데스크톱)', 'Initial Cost': '포함', 'Tok/s (8B)': '15', 'Cost per tok/s': '$0', 'Power (inference)': '65W' },
@@ -2680,7 +2680,7 @@ schema: {
           title: '출처',
           items: [
             '[NVIDIA GPU 사양](https://www.nvidia.com/en-us/geforce/) — RTX 40/50 시리즈 GPU 사양, VRAM, 메모리 대역폭.',
-            '[Apple M3 성능](https://www.apple.com/mac/m3/) — M5 Max 통합 메모리 아키텍처 및 추론 성능.',
+            '[Apple M3 성능](https://www.apple.com/newsroom/2023/10/apple-unveils-m3-m3-pro-and-m3-max-the-most-advanced-chips-for-a-personal-computer/) — M5 Max 통합 메모리 아키텍처 및 추론 성능.',
             '[vLLM 벤치마크](https://github.com/vllm-project/vllm/tree/main/benchmarks) — 프로덕션 LLM 추론 처리량 벤치마크.',
             '하드웨어마다 다른 토큰 속도를 생성하지만, 모든 추론은 구조화된 프롬프트의 혜택을 받습니다. 긴 컨텍스트 요청은 짧은 요청과 다른 기술이 필요합니다: [컨텍스트 윈도우 설명](https://www.promptquorum.com/prompt-engineering/context-windows-explained-why-ai-forgets)은 어떤 하드웨어에서든 적용할 수 있는 전략을 다룹니다.',
           ],

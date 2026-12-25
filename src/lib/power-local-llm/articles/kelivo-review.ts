@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Licence file",
-            "Link": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "Link": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "Item": "Privacy policy",
@@ -485,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Angebot": "Lizenzdatei",
-            "Link": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "Link": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "Angebot": "Datenschutzerklärung",
@@ -825,7 +825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Archivo de licencia",
-            "Enlace": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "Enlace": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "Elemento": "Política de privacidad",
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Fichier de licence",
-            "Lien": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "Lien": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "Élément": "Politique de confidentialité",
@@ -1505,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "ライセンスファイル",
-            "リンク": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "リンク": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "項目": "プライバシーポリシー",
@@ -1845,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "许可证文件",
-            "链接": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "链接": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "项目": "隐私政策",
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Arquivo de licença",
-            "Link": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "Link": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "Item": "Política de privacidade",
@@ -2525,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "ملف الترخيص",
-            "الرابط": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "الرابط": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "البند": "سياسة الخصوصية",
@@ -2865,7 +2865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "라이선스 파일",
-            "링크": "[LICENSE](https://github.com/Chevey339/kelivo/blob/main/LICENSE)"
+            "링크": "[LICENSE](https://github.com/Chevey339/kelivo/blob/HEAD/LICENSE)"
           },
           {
             "항목": "개인정보 처리방침",

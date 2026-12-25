@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[ProtonVPN — No-Logs Policy and Audits](https://protonvpn.com/blog/no-logs-vpn/) — Proton\'s published no-logs policy and its five consecutive annual Securitum audit summaries (2022–2026).',
+          '[ProtonVPN — No-Logs Policy and Audits](https://protonvpn.com/features/no-logs-policy) — Proton\'s published no-logs policy and its five consecutive annual Securitum audit summaries (2022–2026).',
           '[Mullvad VPN — Privacy and Account Model](https://mullvad.net/en/help/no-logging-data-policy) — Mullvad\'s account-number model and no-logging documentation.',
           '[Mullvad VPN — Security Audit Reports](https://mullvad.net/en/blog/tag/audits) — four Cure53 infrastructure audits (2018, 2020, 2022, June 2024) plus NCC Group, Assured, X41, and Leviathan audits (2025–2026).',
           '[WireGuard — Protocol Documentation](https://www.wireguard.com/) — official WireGuard documentation, including the small-codebase design rationale.',
@@ -872,7 +872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[ProtonVPN — Política sin registros y auditorías](https://protonvpn.com/blog/no-logs-vpn/) — la política sin registros publicada por Proton y los resúmenes de auditorías independientes.',
+          '[ProtonVPN — Política sin registros y auditorías](https://protonvpn.com/features/no-logs-policy) — la política sin registros publicada por Proton y los resúmenes de auditorías independientes.',
           '[Mullvad VPN — Privacidad y modelo de cuenta](https://mullvad.net/en/help/no-logging-data-policy) — el modelo de número de cuenta de Mullvad y la documentación de sin registros.',
           '[WireGuard — Documentación del protocolo](https://www.wireguard.com/) — documentación oficial de WireGuard, incluida la justificación de diseño de la base de código pequeña.',
           '[VPNs y IA local: lo que necesitas saber](/es/local-llms/vpn-for-local-llm-users) — guía de PromptQuorum sobre WireGuard frente a OpenVPN, sobrecarga de latencia y acceso remoto al LLM.',
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[ProtonVPN — 무로그 정책 및 감사](https://protonvpn.com/blog/no-logs-vpn/) — Proton이 공개한 무로그 정책 및 독립 감사 요약.',
+          '[ProtonVPN — 무로그 정책 및 감사](https://protonvpn.com/features/no-logs-policy) — Proton이 공개한 무로그 정책 및 독립 감사 요약.',
           '[Mullvad VPN — 프라이버시 및 계정 모델](https://mullvad.net/en/help/no-logging-data-policy) — Mullvad의 계정 번호 모델 및 무로그 문서.',
           '[WireGuard — 프로토콜 문서](https://www.wireguard.com/) — WireGuard 공식 문서, 소규모 코드베이스 설계 근거 포함.',
           '[VPN과 로컬 AI: 알아야 할 것](/ko/local-llms/vpn-for-local-llm-users) — WireGuard 대 OpenVPN, 지연시간 오버헤드, LLM 원격 접근에 대한 PromptQuorum 가이드.',
@@ -1799,7 +1799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[ProtonVPN — Política sem registros e auditorias](https://protonvpn.com/blog/no-logs-vpn/) — a política sem registros publicada pela Proton e os resumos de auditorias independentes.',
+          '[ProtonVPN — Política sem registros e auditorias](https://protonvpn.com/features/no-logs-policy) — a política sem registros publicada pela Proton e os resumos de auditorias independentes.',
           '[Mullvad VPN — Privacidade e modelo de conta](https://mullvad.net/en/help/no-logging-data-policy) — o modelo de número de conta do Mullvad e a documentação de sem registros.',
           '[WireGuard — Documentação do protocolo](https://www.wireguard.com/) — documentação oficial do WireGuard, incluindo a justificativa de design da base de código pequena.',
           '[VPNs e IA local: o que você precisa saber](/pt/local-llms/vpn-for-local-llm-users) — guia da PromptQuorum sobre WireGuard versus OpenVPN, sobrecarga de latência e acesso remoto ao LLM.',
@@ -2270,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[ProtonVPN — No-Logs-Richtlinie und Audits](https://protonvpn.com/blog/no-logs-vpn/) — Protons veröffentlichte No-Logs-Richtlinie und Zusammenfassungen unabhängiger Audits.',
+          '[ProtonVPN — No-Logs-Richtlinie und Audits](https://protonvpn.com/features/no-logs-policy) — Protons veröffentlichte No-Logs-Richtlinie und Zusammenfassungen unabhängiger Audits.',
           '[Mullvad VPN — Datenschutz und Kontomodell](https://mullvad.net/en/help/no-logging-data-policy) — Mullvads Kontonummer-Modell und No-Logging-Dokumentation.',
           '[WireGuard — Protokolldokumentation](https://www.wireguard.com/) — offizielle WireGuard-Dokumentation, einschließlich der Designbegründung für die kleine Codebasis.',
           '[VPNs und lokale KI: Was Sie wissen müssen](/de/local-llms/vpn-for-local-llm-users) — PromptQuorum-Leitfaden zu WireGuard versus OpenVPN, Latenz-Overhead und Fernzugriff auf das LLM.',
@@ -2735,7 +2735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[ProtonVPN — Politique sans journaux et audits](https://protonvpn.com/blog/no-logs-vpn/) — la politique sans journaux publiée par Proton et les résumés d\'audits indépendants.',
+          '[ProtonVPN — Politique sans journaux et audits](https://protonvpn.com/features/no-logs-policy) — la politique sans journaux publiée par Proton et les résumés d\'audits indépendants.',
           '[Mullvad VPN — Confidentialité et modèle de compte](https://mullvad.net/en/help/no-logging-data-policy) — le modèle de numéro de compte de Mullvad et sa documentation sur l\'absence de journaux.',
           '[WireGuard — Documentation du protocole](https://www.wireguard.com/) — la documentation officielle de WireGuard, y compris la justification de conception de sa base de code réduite.',
           '[VPN et IA locale : ce qu\'il faut savoir](/fr/local-llms/vpn-for-local-llm-users) — le guide PromptQuorum sur WireGuard contre OpenVPN, le surcoût de latence et l\'accès distant au LLM.',
@@ -3192,7 +3192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '出典',
         items: [
-          '[ProtonVPN — ノーログポリシーと監査](https://protonvpn.com/blog/no-logs-vpn/) — Protonが公開しているノーログポリシーと独立監査の概要。',
+          '[ProtonVPN — ノーログポリシーと監査](https://protonvpn.com/features/no-logs-policy) — Protonが公開しているノーログポリシーと独立監査の概要。',
           '[Mullvad VPN — プライバシーとアカウントモデル](https://mullvad.net/en/help/no-logging-data-policy) — Mullvadのアカウント番号モデルとノーログのドキュメント。',
           '[WireGuard — プロトコルのドキュメント](https://www.wireguard.com/) — 小さなコードベースの設計根拠を含む、WireGuardの公式ドキュメント。',
           '[VPNとローカルAI：知っておくべきこと](/ja/local-llms/vpn-for-local-llm-users) — WireGuard対OpenVPN、レイテンシのオーバーヘッド、LLMへのリモートアクセスに関するPromptQuorumのガイド。',
@@ -3649,7 +3649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[ProtonVPN — 无日志政策与审计](https://protonvpn.com/blog/no-logs-vpn/) — Proton 发布的无日志政策与独立审计摘要。',
+          '[ProtonVPN — 无日志政策与审计](https://protonvpn.com/features/no-logs-policy) — Proton 发布的无日志政策与独立审计摘要。',
           '[Mullvad VPN — 隐私与账户模式](https://mullvad.net/en/help/no-logging-data-policy) — Mullvad 的账户编号模式与无日志记录文档。',
           '[WireGuard — 协议文档](https://www.wireguard.com/) — WireGuard 官方文档，包括小型代码库的设计理由。',
           '[VPN 与本地 AI：你需要知道的](/zh/local-llms/vpn-for-local-llm-users) — PromptQuorum 关于 WireGuard 与 OpenVPN、延迟开销和远程 LLM 访问的指南。',
@@ -4107,7 +4107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[ProtonVPN — سياسة عدم السجلات والتدقيقات](https://protonvpn.com/blog/no-logs-vpn/) — السياسة المنشورة لعدم السجلات وملخصات التدقيق المستقل الصادرة عن Proton.',
+          '[ProtonVPN — سياسة عدم السجلات والتدقيقات](https://protonvpn.com/features/no-logs-policy) — السياسة المنشورة لعدم السجلات وملخصات التدقيق المستقل الصادرة عن Proton.',
           '[Mullvad VPN — الخصوصية ونموذج الحساب](https://mullvad.net/en/help/no-logging-data-policy) — نموذج رقم الحساب في Mullvad وتوثيق عدم الاحتفاظ بالسجلات.',
           '[WireGuard — توثيق البروتوكول](https://www.wireguard.com/) — التوثيق الرسمي لـ WireGuard بما في ذلك مبررات التصميم لقاعدة الكود الصغيرة.',
           '[شبكات VPN والذكاء الاصطناعي المحلي: ما تحتاج معرفته](/ar/local-llms/vpn-for-local-llm-users) — دليل PromptQuorum حول WireGuard مقابل OpenVPN وتكلفة زمن الاستجابة والوصول البعيد لنموذج اللغة.',

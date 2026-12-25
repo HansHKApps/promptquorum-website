@@ -345,7 +345,7 @@ for filename, review in reviews:
           title: 'Sources',
           items: [
             '[Ollama GitHub](https://github.com/ollama/ollama) — Official documentation, streaming API specification, and model library.',
-            '[vLLM GitHub](https://github.com/lm-sys/vllm) — OpenAI API compatibility, batch processing, and continuous batching documentation.',
+            '[vLLM GitHub](https://github.com/vllm-project/vllm) — OpenAI API compatibility, batch processing, and continuous batching documentation.',
             '[Qwen3-Coder Technical Report](https://qwenlm.github.io/blog/qwen2.5-coder/) — Alibaba Qwen. 82% HumanEval score, specialized for coding tasks. Apache 2.0 licensed.',
             '[LlamaIndex documentation](https://docs.llamaindex.ai) — Document indexing, chunking, and RAG retrieval framework.',
             '[LangGraph documentation](https://langchain-ai.github.io/langgraph/) — Agent workflow framework, state machines, tool use patterns.',
@@ -630,7 +630,7 @@ for filename, review in reviews:
           title: 'Fuentes',
           items: [
             '[Ollama GitHub](https://github.com/ollama/ollama) — Documentación oficial, especificación de la API de streaming y biblioteca de modelos.',
-            '[vLLM GitHub](https://github.com/lm-sys/vllm) — Compatibilidad con la API de OpenAI, procesamiento por lotes y documentación de continuous batching.',
+            '[vLLM GitHub](https://github.com/vllm-project/vllm) — Compatibilidad con la API de OpenAI, procesamiento por lotes y documentación de continuous batching.',
             '[Informe técnico de Qwen3-Coder](https://qwenlm.github.io/blog/qwen2.5-coder/) — Alibaba Qwen. Puntuación HumanEval del 82%, especializado en tareas de código. Licencia Apache 2.0.',
             '[Documentación de LlamaIndex](https://docs.llamaindex.ai) — Framework de indexación de documentos, chunking y recuperación RAG.',
             '[Documentación de LangGraph](https://langchain-ai.github.io/langgraph/) — Framework de workflows de agentes, máquinas de estado, patrones de uso de herramientas.',
@@ -924,7 +924,7 @@ for filename, review in reviews:
           title: 'المصادر',
           items: [
             '[Ollama GitHub](https://github.com/ollama/ollama) — الوثائق الرسمية، ومواصفات API الـ streaming، ومكتبة النماذج.',
-            '[vLLM GitHub](https://github.com/lm-sys/vllm) — التوافق مع API من OpenAI، ومعالجة الدفعات، ووثائق continuous batching.',
+            '[vLLM GitHub](https://github.com/vllm-project/vllm) — التوافق مع API من OpenAI، ومعالجة الدفعات، ووثائق continuous batching.',
             '[التقرير التقني لـ Qwen3-Coder](https://qwenlm.github.io/blog/qwen2.5-coder/) — Alibaba Qwen. نسبة 82% في HumanEval، متخصص في مهام البرمجة. ترخيص Apache 2.0.',
             '[وثائق LlamaIndex](https://docs.llamaindex.ai) — إطار عمل لفهرسة المستندات، والتقطيع، واسترجاع RAG.',
             '[وثائق LangGraph](https://langchain-ai.github.io/langgraph/) — إطار عمل سير عمل الوكلاء، وآلات الحالة، وأنماط استخدام الأدوات.',
@@ -1364,7 +1364,7 @@ for filename, review in reviews:
           title: 'Quellen',
           items: [
             '[Ollama GitHub](https://github.com/ollama/ollama) — Offizielle Dokumentation, Streaming-API-Spezifikation und Modellbibliothek.',
-            '[vLLM GitHub](https://github.com/lm-sys/vllm) — OpenAI-API-Kompatibilität, Batch-Verarbeitung und Continuous-Batching-Dokumentation.',
+            '[vLLM GitHub](https://github.com/vllm-project/vllm) — OpenAI-API-Kompatibilität, Batch-Verarbeitung und Continuous-Batching-Dokumentation.',
             '[Qwen3-Coder Technical Report](https://qwenlm.github.io/blog/qwen2.5-coder/) — Alibaba Qwen. 82% HumanEval-Score, spezialisiert für Coding-Aufgaben. Apache 2.0 lizenziert.',
             '[LlamaIndex-Dokumentation](https://docs.llamaindex.ai) — Dokument-Indexierung, Chunking und RAG-Retrieval-Framework.',
             '[LangGraph-Dokumentation](https://langchain-ai.github.io/langgraph/) — Agenten-Workflow-Framework, Zustandsmaschinen, Tool-Use-Muster.',
@@ -1651,7 +1651,7 @@ for filename, review in reviews:
           title: 'Sources',
           items: [
             '[GitHub Ollama](https://github.com/ollama/ollama) — Documentation officielle, spécification de l\'API streaming et bibliothèque de modèles.',
-            '[GitHub vLLM](https://github.com/lm-sys/vllm) — Compatibilité API OpenAI, traitement par lots et documentation sur le batching continu.',
+            '[GitHub vLLM](https://github.com/vllm-project/vllm) — Compatibilité API OpenAI, traitement par lots et documentation sur le batching continu.',
             '[Rapport technique Qwen3-Coder](https://qwenlm.github.io/blog/qwen2.5-coder/) — Alibaba Qwen. Score HumanEval 82 %, spécialisé pour le coding. Licence Apache 2.0.',
             '[Documentation LlamaIndex](https://docs.llamaindex.ai) — Framework d\'indexation de documents, découpage et récupération RAG.',
             '[Documentation LangGraph](https://langchain-ai.github.io/langgraph/) — Framework de workflows agents, machines d\'état, patterns d\'utilisation des outils.',
@@ -1936,7 +1936,7 @@ for filename, review in reviews:
           title: '参考資料',
           items: [
             '[Ollama GitHub](https://github.com/ollama/ollama) — 公式ドキュメント、ストリーミングAPI仕様、モデルライブラリ。',
-            '[vLLM GitHub](https://github.com/lm-sys/vllm) — OpenAI API互换性、バッチ処理、連続バッチングのドキュメント。',
+            '[vLLM GitHub](https://github.com/vllm-project/vllm) — OpenAI API互换性、バッチ処理、連続バッチングのドキュメント。',
             '[Qwen3-Coder技術レポート](https://qwenlm.github.io/blog/qwen2.5-coder/) — Alibaba Qwen。HumanEval 82％、コーディング特化。Apache 2.0ライセンス。',
             '[LlamaIndexドキュメント](https://docs.llamaindex.ai) — 文書インデックス、チャンク分割、RAG検索フレームワーク。',
             '[LangGraphドキュメント](https://langchain-ai.github.io/langgraph/) — エージェントワークフロー、ステートマシン、ツール使用パターン。',
@@ -2221,7 +2221,7 @@ for filename, review in reviews:
           title: '参考资料',
           items: [
             '[Ollama GitHub](https://github.com/ollama/ollama) — 官方文档、流式API规范、模型库。',
-            '[vLLM GitHub](https://github.com/lm-sys/vllm) — OpenAI API兼容性、批量处理、连续批处理文档。',
+            '[vLLM GitHub](https://github.com/vllm-project/vllm) — OpenAI API兼容性、批量处理、连续批处理文档。',
             '[Qwen3-Coder技术报告](https://qwenlm.github.io/blog/qwen2.5-coder/) — 阿里巴巴通义千问。HumanEval 82%，代码专用。Apache 2.0许可。',
             '[LlamaIndex文档](https://docs.llamaindex.ai) — 文档索引、分块、RAG检索框架。',
             '[LangGraph文档](https://langchain-ai.github.io/langgraph/) — 智能体工作流、状态机、工具调用模式。',
@@ -2535,7 +2535,7 @@ for filename, review in reviews:
       title: '출처',
       items: [
         '[Ollama GitHub](https://github.com/ollama/ollama) — 공식 문서, 스트리밍 API 사양, 모델 라이브러리.',
-        '[vLLM GitHub](https://github.com/lm-sys/vllm) — OpenAI API 호환성, 배치 처리, 연속 배치 문서.',
+        '[vLLM GitHub](https://github.com/vllm-project/vllm) — OpenAI API 호환성, 배치 처리, 연속 배치 문서.',
         '[Qwen3-Coder 기술 보고서](https://qwenlm.github.io/blog/qwen2.5-coder/) — Alibaba Qwen. HumanEval 점수 82%, 코딩 작업 특화. Apache 2.0 라이선스.',
         '[LlamaIndex 문서](https://docs.llamaindex.ai) — 문서 인덱싱, 청킹, RAG 검색 프레임워크.',
         '[LangGraph 문서](https://langchain-ai.github.io/langgraph/) — 에이전트 워크플로 프레임워크, 상태 머신, 도구 사용 패턴.',

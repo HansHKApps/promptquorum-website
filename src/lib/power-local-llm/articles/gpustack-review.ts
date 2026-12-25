@@ -147,7 +147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStack is a **self-hosted server-and-cluster tool, not a consumer download-button app**, so it installs via Docker, a Helm chart, or (legacy) a shell script — not a signed installer from a marketing page.',
         numberedItems: [
           'Docker (current recommended method, per official docs): run `sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack` on the machine that will act as the GPUStack server; the server itself works on Linux, macOS, or Windows via Docker Desktop.',
-          'Kubernetes: deploy the official Helm chart if your team already runs Kubernetes, per the [installation docs](https://docs.gpustack.ai/latest/installation/).',
+          'Kubernetes: deploy the official Helm chart if your team already runs Kubernetes, per the [installation docs](https://docs.gpustack.ai/latest/installation/requirements/).',
           'Air-gapped environments: follow the documented air-gapped install path if the target machine has no internet access.',
           'A desktop installer for macOS and Windows is also referenced in GPUStack\'s release history for setting up a server without Docker — confirm the current download link on [gpustack.ai](https://gpustack.ai) directly, since it is not part of the primary docs navigation as of this review\'s publish date.',
           'Legacy/Linux-oriented alternative: `curl -sfL https://get.gpustack.ai | sh -s -` — this install script still works but is deprecated as of GPUStack v0.7 in favor of the Docker and Helm paths above; treat it as a fallback, not the default choice for a new install.',
@@ -229,7 +229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Mistake 3: Using the deprecated curl install script by default',
-            content: 'The `curl -sfL https://get.gpustack.ai | sh -s -` script still exists but is deprecated as of GPUStack v0.7 and does not appear in the current docs navigation. Docker or the Helm chart are the current recommended installation paths — check the [official installation docs](https://docs.gpustack.ai/latest/installation/) before defaulting to the script.',
+            content: 'The `curl -sfL https://get.gpustack.ai | sh -s -` script still exists but is deprecated as of GPUStack v0.7 and does not appear in the current docs navigation. Docker or the Helm chart are the current recommended installation paths — check the [official installation docs](https://docs.gpustack.ai/latest/installation/requirements/) before defaulting to the script.',
           },
           {
             title: 'Mistake 4: Assuming GPUStack competes directly with vLLM, SGLang, or TensorRT-LLM',
@@ -258,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GPUStack on GitHub', description: 'The canonical source-code repository, README, LICENSE file, star count, and release history.' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'GPUStack Installation Docs', description: 'Official documentation covering Docker, Helm, and air-gapped installation paths.' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'GPUStack Installation Docs', description: 'Official documentation covering Docker, Helm, and air-gapped installation paths.' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'GPUStack Quickstart', description: 'Official quickstart guide, used to verify the current recommended Docker install command and platform support.' },
           { url: 'https://gpustack.ai', title: 'GPUStack project site', description: 'The official project site for GPUStack.' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'GPUStack Releases', description: 'Release history and version tags, used to verify version-specific claims such as the curl script deprecation.' },
@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStack ist ein **selbst gehostetes Server-und-Cluster-Tool, keine Consumer-App mit Download-Button**, daher erfolgt die Installation über Docker, ein Helm-Chart oder (veraltet) ein Shell-Skript — nicht über einen signierten Installer von einer Marketingseite.',
         numberedItems: [
           'Docker (aktuell empfohlene Methode laut offizieller Dokumentation): Führen Sie `sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack` auf der Maschine aus, die als GPUStack-Server fungieren soll; der Server selbst läuft unter Linux, macOS oder Windows über Docker Desktop.',
-          'Kubernetes: Stellen Sie das offizielle Helm-Chart bereit, wenn Ihr Team bereits Kubernetes betreibt, laut den [Installationsdokumenten](https://docs.gpustack.ai/latest/installation/).',
+          'Kubernetes: Stellen Sie das offizielle Helm-Chart bereit, wenn Ihr Team bereits Kubernetes betreibt, laut den [Installationsdokumenten](https://docs.gpustack.ai/latest/installation/requirements/).',
           'Air-Gapped-Umgebungen: Folgen Sie dem dokumentierten Air-Gapped-Installationspfad, wenn die Zielmaschine keinen Internetzugang hat.',
           'Ein Desktop-Installer für macOS und Windows wird auch in GPUStacks Release-Historie erwähnt, um einen Server ohne Docker einzurichten — bestätigen Sie den aktuellen Download-Link direkt auf [gpustack.ai](https://gpustack.ai), da er zum Zeitpunkt dieser Review nicht Teil der primären Docs-Navigation ist.',
           'Veraltete, eher auf Linux ausgerichtete Alternative: `curl -sfL https://get.gpustack.ai | sh -s -` — dieses Installationsskript funktioniert noch, ist aber seit GPUStack v0.7 zugunsten der oben genannten Docker- und Helm-Pfade als veraltet markiert; behandeln Sie es als Rückfalloption, nicht als Standardwahl für eine Neuinstallation.',
@@ -504,7 +504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Fehler 3: Standardmäßig das veraltete curl-Installationsskript verwenden',
-            content: 'Das Skript `curl -sfL https://get.gpustack.ai | sh -s -` existiert noch, ist aber seit GPUStack v0.7 als veraltet markiert und erscheint nicht in der aktuellen Docs-Navigation. Docker oder das Helm-Chart sind die aktuell empfohlenen Installationspfade — prüfen Sie die [offiziellen Installationsdokumente](https://docs.gpustack.ai/latest/installation/), bevor Sie standardmäßig das Skript verwenden.',
+            content: 'Das Skript `curl -sfL https://get.gpustack.ai | sh -s -` existiert noch, ist aber seit GPUStack v0.7 als veraltet markiert und erscheint nicht in der aktuellen Docs-Navigation. Docker oder das Helm-Chart sind die aktuell empfohlenen Installationspfade — prüfen Sie die [offiziellen Installationsdokumente](https://docs.gpustack.ai/latest/installation/requirements/), bevor Sie standardmäßig das Skript verwenden.',
           },
           {
             title: 'Fehler 4: Annehmen, GPUStack konkurriere direkt mit vLLM, SGLang oder TensorRT-LLM',
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GPUStack auf GitHub', description: 'Das kanonische Quellcode-Repository, README, LICENSE-Datei, Sternezahl und Release-Historie.' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'GPUStack-Installationsdokumentation', description: 'Offizielle Dokumentation zu Docker-, Helm- und Air-Gapped-Installationspfaden.' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'GPUStack-Installationsdokumentation', description: 'Offizielle Dokumentation zu Docker-, Helm- und Air-Gapped-Installationspfaden.' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'GPUStack Quickstart', description: 'Offizielle Quickstart-Anleitung, verwendet zur Verifizierung des aktuell empfohlenen Docker-Installationsbefehls und der Plattformunterstützung.' },
           { url: 'https://gpustack.ai', title: 'GPUStack-Projektseite', description: 'Die offizielle Projektseite von GPUStack.' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'GPUStack Releases', description: 'Release-Historie und Versions-Tags, verwendet zur Verifizierung versionsspezifischer Aussagen wie der Veraltung des curl-Skripts.' },
@@ -697,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStack est un **outil de serveur et de cluster auto-hébergé, pas une application grand public avec un bouton de téléchargement**, donc l\'installation passe par Docker, un chart Helm, ou (historiquement) un script shell — pas un installateur signé depuis une page marketing.',
         numberedItems: [
           'Docker (méthode actuellement recommandée, selon la documentation officielle) : exécutez `sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack` sur la machine qui servira de serveur GPUStack ; le serveur lui-même fonctionne sous Linux, macOS ou Windows via Docker Desktop.',
-          'Kubernetes : déployez le chart Helm officiel si votre équipe exploite déjà Kubernetes, selon la [documentation d\'installation](https://docs.gpustack.ai/latest/installation/).',
+          'Kubernetes : déployez le chart Helm officiel si votre équipe exploite déjà Kubernetes, selon la [documentation d\'installation](https://docs.gpustack.ai/latest/installation/requirements/).',
           'Environnements air-gapped : suivez le parcours d\'installation air-gapped documenté si la machine cible n\'a pas d\'accès internet.',
           'Un installateur de bureau pour macOS et Windows est également mentionné dans l\'historique des versions de GPUStack pour configurer un serveur sans Docker — confirmez le lien de téléchargement actuel directement sur [gpustack.ai](https://gpustack.ai), car il ne fait pas partie de la navigation principale de la documentation à la date de publication de cette revue.',
           'Alternative héritée, plutôt orientée Linux : `curl -sfL https://get.gpustack.ai | sh -s -` — ce script d\'installation fonctionne encore mais est déprécié depuis GPUStack v0.7 au profit des parcours Docker et Helm ci-dessus ; considérez-le comme un repli, pas comme le choix par défaut pour une nouvelle installation.',
@@ -779,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erreur 3 : utiliser par défaut le script d\'installation curl déprécié',
-            content: 'Le script `curl -sfL https://get.gpustack.ai | sh -s -` existe encore mais est déprécié depuis GPUStack v0.7 et n\'apparaît pas dans la navigation actuelle de la documentation. Docker ou le chart Helm sont les parcours d\'installation actuellement recommandés — consultez la [documentation d\'installation officielle](https://docs.gpustack.ai/latest/installation/) avant d\'utiliser le script par défaut.',
+            content: 'Le script `curl -sfL https://get.gpustack.ai | sh -s -` existe encore mais est déprécié depuis GPUStack v0.7 et n\'apparaît pas dans la navigation actuelle de la documentation. Docker ou le chart Helm sont les parcours d\'installation actuellement recommandés — consultez la [documentation d\'installation officielle](https://docs.gpustack.ai/latest/installation/requirements/) avant d\'utiliser le script par défaut.',
           },
           {
             title: 'Erreur 4 : supposer que GPUStack fait directement concurrence à vLLM, SGLang ou TensorRT-LLM',
@@ -808,7 +808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GPUStack sur GitHub', description: 'Le dépôt de code source canonique, le README, le fichier LICENSE, le nombre d\'étoiles et l\'historique des versions.' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'Documentation d\'installation de GPUStack', description: 'Documentation officielle couvrant les parcours d\'installation Docker, Helm et air-gapped.' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'Documentation d\'installation de GPUStack', description: 'Documentation officielle couvrant les parcours d\'installation Docker, Helm et air-gapped.' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'Prise en main de GPUStack', description: 'Guide officiel de prise en main, utilisé pour vérifier la commande d\'installation Docker actuellement recommandée et la prise en charge des plateformes.' },
           { url: 'https://gpustack.ai', title: 'Site du projet GPUStack', description: 'Le site officiel du projet GPUStack.' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'Versions de GPUStack', description: 'Historique des versions et étiquettes de version, utilisé pour vérifier des affirmations spécifiques à une version, comme la dépréciation du script curl.' },
@@ -972,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStackは**セルフホスト型のサーバー・クラスターツールであり、ダウンロードボタン付きの一般消費者向けアプリではありません**。そのため、マーケティングページからの署名済みインストーラーではなく、Docker、Helmチャート、（従来型の）シェルスクリプト経由でインストールします。',
         numberedItems: [
           'Docker（公式ドキュメントによる現在の推奨方法）：GPUStackサーバーとして機能させるマシンで`sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack`を実行する。サーバー自体はDocker Desktop経由でLinux・macOS・Windowで動作する。',
-          'Kubernetes：チームが既にKubernetesを運用している場合は、[インストールドキュメント](https://docs.gpustack.ai/latest/installation/)に従って公式Helmチャートをデプロイする。',
+          'Kubernetes：チームが既にKubernetesを運用している場合は、[インストールドキュメント](https://docs.gpustack.ai/latest/installation/requirements/)に従って公式Helmチャートをデプロイする。',
           'エアギャップ環境：対象マシンにインターネットアクセスがない場合は、記載されているエアギャップインストール手順に従う。',
           'macOSとWindows向けのデスクトップインストーラーも、Dockerを使わずにサーバーをセットアップする方法としてGPUStackのリリース履歴で言及されています——本レビュー公開時点では主要なドキュメントナビゲーションの一部ではないため、現在のダウンロードリンクは[gpustack.ai](https://gpustack.ai)で直接確認してください。',
           '従来型でLinux寄りの代替手段：`curl -sfL https://get.gpustack.ai | sh -s -`——このインストールスクリプトはまだ動作しますが、GPUStack v0.7以降は上記のDockerおよびHelm手順を優先して非推奨とされています。新規インストールのデフォルトの選択肢ではなく、フォールバックとして扱ってください。',
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '誤解3：非推奨のcurlインストールスクリプトをデフォルトで使う',
-            content: '`curl -sfL https://get.gpustack.ai | sh -s -`スクリプトはまだ存在しますが、GPUStack v0.7以降は非推奨とされ、現行のドキュメントナビゲーションには表示されません。DockerまたはHelmチャートが現在推奨されているインストール手順です——このスクリプトをデフォルトで使う前に、[公式インストールドキュメント](https://docs.gpustack.ai/latest/installation/)を確認してください。',
+            content: '`curl -sfL https://get.gpustack.ai | sh -s -`スクリプトはまだ存在しますが、GPUStack v0.7以降は非推奨とされ、現行のドキュメントナビゲーションには表示されません。DockerまたはHelmチャートが現在推奨されているインストール手順です——このスクリプトをデフォルトで使う前に、[公式インストールドキュメント](https://docs.gpustack.ai/latest/installation/requirements/)を確認してください。',
           },
           {
             title: '誤解4：GPUStackがvLLM、SGLang、TensorRT-LLMと直接競合すると思い込む',
@@ -1083,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '出典',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GitHub上のGPUStack', description: '正規のソースコードリポジトリ、README、LICENSEファイル、スター数、リリース履歴。' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'GPUStackインストールドキュメント', description: 'Docker、Helm、エアギャップのインストール手順を扱う公式ドキュメント。' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'GPUStackインストールドキュメント', description: 'Docker、Helm、エアギャップのインストール手順を扱う公式ドキュメント。' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'GPUStackクイックスタート', description: '現在推奨されるDockerインストールコマンドとプラットフォームサポートを確認するために使用した公式クイックスタートガイド。' },
           { url: 'https://gpustack.ai', title: 'GPUStackプロジェクトサイト', description: 'GPUStackの公式プロジェクトサイト。' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'GPUStackリリース', description: 'curlスクリプトの非推奨化など、バージョン固有の主張を検証するために使用したリリース履歴とバージョンタグ。' },
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStack是一款**自托管的服务器与集群工具，而不是带下载按钮的消费级应用**，因此安装是通过Docker、Helm chart，或（遗留方式）shell脚本进行的，而不是通过营销页面上的签名安装程序。',
         numberedItems: [
           'Docker（根据官方文档，为当前推荐的方式）：在将作为GPUStack服务器的机器上运行`sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack`；服务器本身可以在Linux、macOS或通过Docker Desktop在Windows上运行。',
-          'Kubernetes：如果您的团队已经运行Kubernetes，请根据[安装文档](https://docs.gpustack.ai/latest/installation/)部署官方Helm chart。',
+          'Kubernetes：如果您的团队已经运行Kubernetes，请根据[安装文档](https://docs.gpustack.ai/latest/installation/requirements/)部署官方Helm chart。',
           '离线环境：如果目标机器没有网络访问，请遵循文档中记录的air-gapped安装路径。',
           'GPUStack的发布历史中还提到了适用于macOS和Windows的桌面安装程序，可在不使用Docker的情况下搭建服务器——由于截至本评测撰写时它并非主要文档导航的一部分，请直接在[gpustack.ai](https://gpustack.ai)上确认当前的下载链接。',
           '遗留的、偏向Linux的替代方式：`curl -sfL https://get.gpustack.ai | sh -s -`——此安装脚本仍然可用，但自GPUStack v0.7起已被弃用，取而代之的是上述Docker和Helm路径；请将其视为备用方案，而非新装的默认选择。',
@@ -1329,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '误区三：默认使用已弃用的curl安装脚本',
-            content: '`curl -sfL https://get.gpustack.ai | sh -s -`脚本仍然存在，但自GPUStack v0.7起已被弃用，且不会出现在当前的文档导航中。Docker或Helm chart是目前推荐的安装路径——在默认使用该脚本之前，请查看[官方安装文档](https://docs.gpustack.ai/latest/installation/)。',
+            content: '`curl -sfL https://get.gpustack.ai | sh -s -`脚本仍然存在，但自GPUStack v0.7起已被弃用，且不会出现在当前的文档导航中。Docker或Helm chart是目前推荐的安装路径——在默认使用该脚本之前，请查看[官方安装文档](https://docs.gpustack.ai/latest/installation/requirements/)。',
           },
           {
             title: '误区四：以为GPUStack与vLLM、SGLang或TensorRT-LLM直接竞争',
@@ -1358,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '资料来源',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GitHub上的GPUStack', description: '规范的源代码仓库、README、LICENSE文件、星标数和发布历史。' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'GPUStack安装文档', description: '涵盖Docker、Helm和air-gapped安装路径的官方文档。' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'GPUStack安装文档', description: '涵盖Docker、Helm和air-gapped安装路径的官方文档。' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'GPUStack快速入门', description: '用于核实当前推荐的Docker安装命令和平台支持情况的官方快速入门指南。' },
           { url: 'https://gpustack.ai', title: 'GPUStack项目网站', description: 'GPUStack的官方项目网站。' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'GPUStack发布记录', description: '用于核实诸如curl脚本弃用等版本相关说法的发布历史和版本标签。' },
@@ -1522,7 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStack es una **herramienta de servidor y clúster autoalojada, no una aplicación de consumo con botón de descarga**, por lo que se instala mediante Docker, un chart de Helm o (de forma heredada) un script de shell, no mediante un instalador firmado desde una página de marketing.',
         numberedItems: [
           'Docker (método actualmente recomendado, según la documentación oficial): ejecute `sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack` en la máquina que actuará como servidor de GPUStack; el servidor en sí funciona en Linux, macOS o Windows mediante Docker Desktop.',
-          'Kubernetes: despliegue el chart de Helm oficial si su equipo ya ejecuta Kubernetes, según la [documentación de instalación](https://docs.gpustack.ai/latest/installation/).',
+          'Kubernetes: despliegue el chart de Helm oficial si su equipo ya ejecuta Kubernetes, según la [documentación de instalación](https://docs.gpustack.ai/latest/installation/requirements/).',
           'Entornos air-gapped: siga la ruta de instalación air-gapped documentada si la máquina objetivo no tiene acceso a internet.',
           'También se menciona en el historial de versiones de GPUStack un instalador de escritorio para macOS y Windows para configurar un servidor sin Docker — confirme el enlace de descarga actual directamente en [gpustack.ai](https://gpustack.ai), ya que no forma parte de la navegación principal de la documentación a fecha de publicación de este análisis.',
           'Alternativa heredada, orientada a Linux: `curl -sfL https://get.gpustack.ai | sh -s -` — este script de instalación todavía funciona, pero está obsoleto desde GPUStack v0.7 en favor de las rutas de Docker y Helm anteriores; trátelo como una alternativa de reserva, no como la opción predeterminada para una instalación nueva.',
@@ -1604,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Error 3: usar por defecto el script de instalación curl obsoleto',
-            content: 'El script `curl -sfL https://get.gpustack.ai | sh -s -` todavía existe, pero está obsoleto desde GPUStack v0.7 y no aparece en la navegación actual de la documentación. Docker o el chart de Helm son las rutas de instalación actualmente recomendadas — consulte la [documentación oficial de instalación](https://docs.gpustack.ai/latest/installation/) antes de usar el script por defecto.',
+            content: 'El script `curl -sfL https://get.gpustack.ai | sh -s -` todavía existe, pero está obsoleto desde GPUStack v0.7 y no aparece en la navegación actual de la documentación. Docker o el chart de Helm son las rutas de instalación actualmente recomendadas — consulte la [documentación oficial de instalación](https://docs.gpustack.ai/latest/installation/requirements/) antes de usar el script por defecto.',
           },
           {
             title: 'Error 4: suponer que GPUStack compite directamente con vLLM, SGLang o TensorRT-LLM',
@@ -1633,7 +1633,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fuentes',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GPUStack en GitHub', description: 'El repositorio canónico del código fuente, README, archivo LICENSE, número de estrellas e historial de versiones.' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'Documentación de instalación de GPUStack', description: 'Documentación oficial que cubre las rutas de instalación de Docker, Helm y air-gapped.' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'Documentación de instalación de GPUStack', description: 'Documentación oficial que cubre las rutas de instalación de Docker, Helm y air-gapped.' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'Inicio rápido de GPUStack', description: 'Guía oficial de inicio rápido, utilizada para verificar el comando de instalación de Docker actualmente recomendado y el soporte de plataformas.' },
           { url: 'https://gpustack.ai', title: 'Sitio del proyecto GPUStack', description: 'El sitio oficial del proyecto GPUStack.' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'Versiones de GPUStack', description: 'Historial de versiones y etiquetas de versión, utilizado para verificar afirmaciones específicas de versión como la obsolescencia del script curl.' },
@@ -1797,7 +1797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'O GPUStack é uma **ferramenta de servidor e cluster autogerenciada, não um aplicativo de consumo com botão de download**, então a instalação acontece via Docker, um chart Helm ou (de forma legada) um script shell — não por meio de um instalador assinado a partir de uma página de marketing.',
         numberedItems: [
           'Docker (método atualmente recomendado, segundo a documentação oficial): execute `sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack` na máquina que atuará como servidor do GPUStack; o próprio servidor funciona em Linux, macOS ou Windows via Docker Desktop.',
-          'Kubernetes: implante o chart Helm oficial se sua equipe já roda Kubernetes, segundo a [documentação de instalação](https://docs.gpustack.ai/latest/installation/).',
+          'Kubernetes: implante o chart Helm oficial se sua equipe já roda Kubernetes, segundo a [documentação de instalação](https://docs.gpustack.ai/latest/installation/requirements/).',
           'Ambientes air-gapped: siga o caminho de instalação air-gapped documentado se a máquina de destino não tiver acesso à internet.',
           'Um instalador de desktop para macOS e Windows também é mencionado no histórico de versões do GPUStack para configurar um servidor sem Docker — confirme o link de download atual diretamente em [gpustack.ai](https://gpustack.ai), já que ele não faz parte da navegação principal da documentação até a data de publicação desta análise.',
           'Alternativa legada, mais voltada ao Linux: `curl -sfL https://get.gpustack.ai | sh -s -` — esse script de instalação ainda funciona, mas está descontinuado desde o GPUStack v0.7 em favor dos caminhos de Docker e Helm acima; trate-o como uma opção de reserva, não como a escolha padrão para uma nova instalação.',
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erro 3: usar por padrão o script de instalação curl descontinuado',
-            content: 'O script `curl -sfL https://get.gpustack.ai | sh -s -` ainda existe, mas está descontinuado desde o GPUStack v0.7 e não aparece na navegação atual da documentação. Docker ou o chart Helm são os caminhos de instalação atualmente recomendados — consulte a [documentação oficial de instalação](https://docs.gpustack.ai/latest/installation/) antes de usar o script por padrão.',
+            content: 'O script `curl -sfL https://get.gpustack.ai | sh -s -` ainda existe, mas está descontinuado desde o GPUStack v0.7 e não aparece na navegação atual da documentação. Docker ou o chart Helm são os caminhos de instalação atualmente recomendados — consulte a [documentação oficial de instalação](https://docs.gpustack.ai/latest/installation/requirements/) antes de usar o script por padrão.',
           },
           {
             title: 'Erro 4: supor que o GPUStack compete diretamente com vLLM, SGLang ou TensorRT-LLM',
@@ -1908,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GPUStack no GitHub', description: 'O repositório canônico de código-fonte, README, arquivo LICENSE, número de estrelas e histórico de versões.' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'Documentação de instalação do GPUStack', description: 'Documentação oficial cobrindo os caminhos de instalação via Docker, Helm e air-gapped.' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'Documentação de instalação do GPUStack', description: 'Documentação oficial cobrindo os caminhos de instalação via Docker, Helm e air-gapped.' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'Início rápido do GPUStack', description: 'Guia oficial de início rápido, usado para verificar o comando de instalação via Docker atualmente recomendado e o suporte de plataformas.' },
           { url: 'https://gpustack.ai', title: 'Site do projeto GPUStack', description: 'O site oficial do projeto GPUStack.' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'Versões do GPUStack', description: 'Histórico de versões e tags de versão, usado para verificar afirmações específicas de versão, como a descontinuação do script curl.' },
@@ -2072,7 +2072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStack هو **أداة خادم وعنقود ذاتية الاستضافة، وليس تطبيقًا استهلاكيًا بزر تنزيل**، لذا يتم التثبيت عبر Docker أو مخطط Helm أو (بشكل قديم) نص برمجي — وليس عبر مثبّت موقّع من صفحة تسويقية.',
         numberedItems: [
           'Docker (الطريقة الموصى بها حاليًا وفقًا للتوثيق الرسمي): شغّل الأمر `sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack` على الجهاز الذي سيعمل كخادم لـ GPUStack؛ يعمل الخادم نفسه على Linux أو macOS أو Windows عبر Docker Desktop.',
-          'Kubernetes: انشر مخطط Helm الرسمي إذا كان فريقك يشغّل Kubernetes بالفعل، وفقًا [لتوثيق التثبيت](https://docs.gpustack.ai/latest/installation/).',
+          'Kubernetes: انشر مخطط Helm الرسمي إذا كان فريقك يشغّل Kubernetes بالفعل، وفقًا [لتوثيق التثبيت](https://docs.gpustack.ai/latest/installation/requirements/).',
           'البيئات المعزولة عن الشبكة: اتبع مسار التثبيت المعزول عن الشبكة الموثّق إذا لم يكن للجهاز المستهدف وصول إلى الإنترنت.',
           'يُشار أيضًا إلى مثبّت سطح مكتب لنظامي macOS وWindows في سجل إصدارات GPUStack لإعداد خادم دون استخدام Docker — تحقق من رابط التنزيل الحالي مباشرة على [gpustack.ai](https://gpustack.ai)، لأنه ليس جزءًا من تنقّل التوثيق الرئيسي حتى تاريخ نشر هذه المراجعة.',
           'بديل قديم موجّه لنظام Linux بشكل أساسي: `curl -sfL https://get.gpustack.ai | sh -s -` — لا يزال هذا النص البرمجي للتثبيت يعمل، لكنه أصبح غير مستحسن اعتبارًا من الإصدار GPUStack v0.7 لصالح مساري Docker وHelm أعلاه؛ عامله كخيار احتياطي، وليس الخيار الافتراضي لتثبيت جديد.',
@@ -2154,7 +2154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'الخطأ 3: استخدام نص curl القديم للتثبيت كخيار افتراضي',
-            content: 'لا يزال النص البرمجي `curl -sfL https://get.gpustack.ai | sh -s -` موجودًا، لكنه أصبح غير مستحسن اعتبارًا من الإصدار GPUStack v0.7 ولا يظهر في تنقّل التوثيق الحالي. يُعد Docker أو مخطط Helm مساري التثبيت الموصى بهما حاليًا — راجع [توثيق التثبيت الرسمي](https://docs.gpustack.ai/latest/installation/) قبل استخدام النص البرمجي بشكل افتراضي.',
+            content: 'لا يزال النص البرمجي `curl -sfL https://get.gpustack.ai | sh -s -` موجودًا، لكنه أصبح غير مستحسن اعتبارًا من الإصدار GPUStack v0.7 ولا يظهر في تنقّل التوثيق الحالي. يُعد Docker أو مخطط Helm مساري التثبيت الموصى بهما حاليًا — راجع [توثيق التثبيت الرسمي](https://docs.gpustack.ai/latest/installation/requirements/) قبل استخدام النص البرمجي بشكل افتراضي.',
           },
           {
             title: 'الخطأ 4: افتراض أن GPUStack ينافس مباشرة vLLM أو SGLang أو TensorRT-LLM',
@@ -2183,7 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المصادر',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GPUStack على GitHub', description: 'المستودع المرجعي للشيفرة المصدرية، وملف README، وملف LICENSE، وعدد النجوم، وسجل الإصدارات.' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'توثيق تثبيت GPUStack', description: 'توثيق رسمي يغطي مسارات التثبيت عبر Docker وHelm والتثبيت المعزول عن الشبكة.' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'توثيق تثبيت GPUStack', description: 'توثيق رسمي يغطي مسارات التثبيت عبر Docker وHelm والتثبيت المعزول عن الشبكة.' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'البدء السريع مع GPUStack', description: 'دليل البدء السريع الرسمي، المستخدم للتحقق من أمر تثبيت Docker الموصى به حاليًا ودعم المنصات.' },
           { url: 'https://gpustack.ai', title: 'موقع مشروع GPUStack', description: 'الموقع الرسمي لمشروع GPUStack.' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'إصدارات GPUStack', description: 'سجل الإصدارات ووسوم الإصدارات، المستخدم للتحقق من الادعاءات الخاصة بإصدار معيّن مثل إلغاء اعتماد نص curl.' },
@@ -2347,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'GPUStack은 **다운로드 버튼이 있는 일반 소비자용 앱이 아니라 셀프 호스팅 서버-클러스터 도구**이므로, 마케팅 페이지에서 서명된 설치 프로그램을 받는 대신 Docker, Helm 차트, (기존 방식인) 셸 스크립트를 통해 설치합니다.',
         numberedItems: [
           'Docker(공식 문서 기준 현재 권장 방식): GPUStack 서버 역할을 할 머신에서 `sudo docker run -d --name gpustack --restart unless-stopped -p 80:80 --volume gpustack-data:/var/lib/gpustack gpustack/gpustack`을 실행합니다. 서버 자체는 Linux, macOS, 또는 Docker Desktop을 통해 Windows에서 작동합니다.',
-          'Kubernetes: 팀이 이미 Kubernetes를 운영 중이라면 [설치 문서](https://docs.gpustack.ai/latest/installation/)에 따라 공식 Helm 차트를 배포합니다.',
+          'Kubernetes: 팀이 이미 Kubernetes를 운영 중이라면 [설치 문서](https://docs.gpustack.ai/latest/installation/requirements/)에 따라 공식 Helm 차트를 배포합니다.',
           '에어갭 환경: 대상 머신에 인터넷 접속이 없다면 문서화된 에어갭 설치 경로를 따릅니다.',
           'Docker 없이 서버를 구성하기 위한 macOS 및 Windows용 데스크톱 설치 프로그램도 GPUStack의 릴리스 이력에서 언급되어 있습니다 — 이 리뷰 발행 시점 기준 주요 문서 내비게이션에 포함되어 있지 않으므로, 현재 다운로드 링크는 [gpustack.ai](https://gpustack.ai)에서 직접 확인하세요.',
           'Linux 위주의 기존 대체 방식: `curl -sfL https://get.gpustack.ai | sh -s -` — 이 설치 스크립트는 여전히 작동하지만 GPUStack v0.7부터 위의 Docker 및 Helm 경로를 선호하며 지원 중단되었습니다. 새 설치의 기본 선택지가 아니라 대체 수단으로 취급하세요.',
@@ -2429,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '오해 3: 지원 중단된 curl 설치 스크립트를 기본값으로 사용하기',
-            content: '`curl -sfL https://get.gpustack.ai | sh -s -` 스크립트는 여전히 존재하지만 GPUStack v0.7부터 지원 중단되었으며 현재 문서 내비게이션에는 나타나지 않습니다. Docker나 Helm 차트가 현재 권장되는 설치 경로입니다 — 이 스크립트를 기본값으로 사용하기 전에 [공식 설치 문서](https://docs.gpustack.ai/latest/installation/)를 확인하세요.',
+            content: '`curl -sfL https://get.gpustack.ai | sh -s -` 스크립트는 여전히 존재하지만 GPUStack v0.7부터 지원 중단되었으며 현재 문서 내비게이션에는 나타나지 않습니다. Docker나 Helm 차트가 현재 권장되는 설치 경로입니다 — 이 스크립트를 기본값으로 사용하기 전에 [공식 설치 문서](https://docs.gpustack.ai/latest/installation/requirements/)를 확인하세요.',
           },
           {
             title: '오해 4: GPUStack이 vLLM, SGLang, TensorRT-LLM과 직접 경쟁한다고 가정하기',
@@ -2458,7 +2458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '출처',
         links: [
           { url: 'https://github.com/gpustack/gpustack', title: 'GitHub의 GPUStack', description: '표준 소스코드 저장소, README, LICENSE 파일, 스타 수, 릴리스 이력.' },
-          { url: 'https://docs.gpustack.ai/latest/installation/', title: 'GPUStack 설치 문서', description: 'Docker, Helm, 에어갭 설치 경로를 다루는 공식 문서.' },
+          { url: 'https://docs.gpustack.ai/latest/installation/requirements/', title: 'GPUStack 설치 문서', description: 'Docker, Helm, 에어갭 설치 경로를 다루는 공식 문서.' },
           { url: 'https://docs.gpustack.ai/latest/quickstart/', title: 'GPUStack 퀵스타트', description: '현재 권장되는 Docker 설치 명령과 플랫폼 지원을 확인하는 데 사용한 공식 퀵스타트 가이드.' },
           { url: 'https://gpustack.ai', title: 'GPUStack 프로젝트 사이트', description: 'GPUStack의 공식 프로젝트 사이트.' },
           { url: 'https://github.com/gpustack/gpustack/releases', title: 'GPUStack 릴리스', description: 'curl 스크립트 지원 중단과 같은 버전별 주장을 검증하는 데 사용한 릴리스 이력 및 버전 태그.' },

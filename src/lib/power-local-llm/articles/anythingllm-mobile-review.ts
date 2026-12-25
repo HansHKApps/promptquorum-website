@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM Mobile Review: On-Device Chat + RAG',
     seoTitle: 'AnythingLLM Mobile Review: On-Device or Client?',
     intro:
-      'AnythingLLM Mobile is a free, MIT-licensed Android app from [Mintplex Labs](https://mintplex.com) that runs a small language model and a local vector database directly on the phone for offline document chat, and can optionally pair with a self-hosted [AnythingLLM Desktop](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) or AnythingLLM Cloud instance over the local network for the full desktop feature set. This review covers exactly how the standalone on-device mode differs from the connected mode, real platform availability (Android is live; iOS is not yet released), pricing for the mobile app versus the separately priced AnythingLLM Cloud service, and who should — and should not — install it.',
+      'AnythingLLM Mobile is a free, MIT-licensed Android app from [Mintplex Labs](https://mintplexlabs.com) that runs a small language model and a local vector database directly on the phone for offline document chat, and can optionally pair with a self-hosted [AnythingLLM Desktop](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) or AnythingLLM Cloud instance over the local network for the full desktop feature set. This review covers exactly how the standalone on-device mode differs from the connected mode, real platform availability (Android is live; iOS is not yet released), pricing for the mobile app versus the separately priced AnythingLLM Cloud service, and who should — and should not — install it.',
     metaDescription:
       'AnythingLLM Mobile review: free, MIT-licensed Android app that runs models on-device AND can sync with a self-hosted AnythingLLM instance. iOS status, pricing, RAG.',
     twitterDescription:
@@ -41,7 +41,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**AnythingLLM Mobile is a free, MIT-licensed Android app that works two ways: standalone, running a small hand-picked language model plus a local vector database entirely on the phone for offline document chat and RAG, or connected, syncing chats, workspaces, and documents with a self-hosted [AnythingLLM Desktop](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) or AnythingLLM Cloud instance over the local network via QR-code pairing.** It is built by [Mintplex Labs](https://mintplex.com), the company behind the open-source AnythingLLM desktop/server project, and published on [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) under the MIT license. As of this review, the app is available only on [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) for Android; there is no iOS release on the App Store yet.',
+      '**AnythingLLM Mobile is a free, MIT-licensed Android app that works two ways: standalone, running a small hand-picked language model plus a local vector database entirely on the phone for offline document chat and RAG, or connected, syncing chats, workspaces, and documents with a self-hosted [AnythingLLM Desktop](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) or AnythingLLM Cloud instance over the local network via QR-code pairing.** It is built by [Mintplex Labs](https://mintplexlabs.com), the company behind the open-source AnythingLLM desktop/server project, and published on [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) under the MIT license. As of this review, the app is available only on [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) for Android; there is no iOS release on the App Store yet.',
     quickAnswerTop: {
       en: {
         question: 'Does AnythingLLM Mobile run models on the phone, or is it just a client for a server?',
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Connected mode pairs (via QR code) with a self-hosted AnythingLLM Desktop or Cloud instance for custom agent tools and cross-device sync.',
           'Android only via [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) or direct APK; no iOS App Store release as of this review.',
           'Free and open source under the MIT license; the separate AnythingLLM Cloud hosting service starts at $50/month for anyone who wants the connected mode without self-hosting.',
-          'Built by [Mintplex Labs](https://mintplex.com), a Y Combinator (Summer 2022) company founded by Timothy Carambat, also behind the desktop/server AnythingLLM project.',
+          'Built by [Mintplex Labs](https://mintplexlabs.com), a Y Combinator (Summer 2022) company founded by Timothy Carambat, also behind the desktop/server AnythingLLM project.',
         ],
         updatedDate: '2026-09-06',
       },
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Free and open source (MIT license); mobile source code is public on [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile).',
           'Dual-mode: standalone on-device inference (Cactus Compute runtime, bundled GGUF model, local vector DB) or connected mode paired with a self-hosted Desktop/Cloud instance via QR code.',
           'Android only at review time — available on [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) and as a direct APK; no iOS App Store release yet.',
-          'Built by [Mintplex Labs](https://mintplex.com), a Y Combinator company also responsible for the [desktop/server AnythingLLM project](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
+          'Built by [Mintplex Labs](https://mintplexlabs.com), a Y Combinator company also responsible for the [desktop/server AnythingLLM project](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
           'The mobile app itself has no subscription; AnythingLLM Cloud, the separate hosted-server product some users pair with, starts at $50/month.',
         ],
         callouts: [
@@ -118,11 +118,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: 'Who Built AnythingLLM Mobile?',
         content: [
-          '**AnythingLLM Mobile is built by [Mintplex Labs](https://mintplex.com), the company founded by Timothy Carambat that also created the original desktop and server versions of AnythingLLM.** Mintplex Labs was founded in 2022, is based in Irvine, California, and went through Y Combinator\'s Summer 2022 batch, raising pre-seed funding from Y Combinator, Goodwater Capital, UpHonest Capital, and Orange DAO.',
+          '**AnythingLLM Mobile is built by [Mintplex Labs](https://mintplexlabs.com), the company founded by Timothy Carambat that also created the original desktop and server versions of AnythingLLM.** Mintplex Labs was founded in 2022, is based in Irvine, California, and went through Y Combinator\'s Summer 2022 batch, raising pre-seed funding from Y Combinator, Goodwater Capital, UpHonest Capital, and Orange DAO.',
           'The flagship desktop/server AnythingLLM project — an open-source, self-hostable "all-in-one AI application" for chatting with documents and building custom agents — predates the mobile app by several years and has its own large GitHub following, covered in detail in [PromptQuorum\'s AnythingLLM vs. PrivateGPT vs. Open WebUI comparison](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag). AnythingLLM Mobile is a newer, separate React Native codebase that extends the same workspace and RAG concepts to a phone.',
         ],
         items: [
-          'Company: [Mintplex Labs](https://mintplex.com), founded 2022 in Irvine, California, by Timothy Carambat.',
+          'Company: [Mintplex Labs](https://mintplexlabs.com), founded 2022 in Irvine, California, by Timothy Carambat.',
           'Y Combinator Summer 2022 batch; pre-seed backers include Y Combinator, Goodwater Capital, UpHonest Capital, and Orange DAO.',
           'Also builds: the [desktop/server AnythingLLM application](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) and VectorAdmin, an open-source vector database management tool.',
           'AnythingLLM Mobile source: [github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile), MIT license.',
@@ -469,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM-Mobile-Rezension: Chat + RAG auf dem Gerät',
     seoTitle: 'AnythingLLM-Mobile-Rezension: On-Device oder Client?',
     intro:
-      'AnythingLLM Mobile ist eine kostenlose, unter der MIT-Lizenz veröffentlichte Android-App von [Mintplex Labs](https://mintplex.com), die ein kleines Sprachmodell und eine lokale Vektordatenbank direkt auf dem Smartphone ausführt, um Dokumente offline durchsuchbar zu machen. Optional lässt sich die App per Kopplung mit einer selbst gehosteten [AnythingLLM-Desktop](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)- oder AnythingLLM-Cloud-Instanz im lokalen Netzwerk verbinden, um den vollen Funktionsumfang der Desktop-Version zu nutzen. Diese Rezension erklärt genau, wie sich der eigenständige On-Device-Modus vom verbundenen Modus unterscheidet, welche Plattformen wirklich unterstützt werden (Android ist verfügbar, iOS noch nicht), was die App im Vergleich zum separat bepreisten AnythingLLM-Cloud-Dienst kostet, und für wen sie sich eignet — und für wen nicht.',
+      'AnythingLLM Mobile ist eine kostenlose, unter der MIT-Lizenz veröffentlichte Android-App von [Mintplex Labs](https://mintplexlabs.com), die ein kleines Sprachmodell und eine lokale Vektordatenbank direkt auf dem Smartphone ausführt, um Dokumente offline durchsuchbar zu machen. Optional lässt sich die App per Kopplung mit einer selbst gehosteten [AnythingLLM-Desktop](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)- oder AnythingLLM-Cloud-Instanz im lokalen Netzwerk verbinden, um den vollen Funktionsumfang der Desktop-Version zu nutzen. Diese Rezension erklärt genau, wie sich der eigenständige On-Device-Modus vom verbundenen Modus unterscheidet, welche Plattformen wirklich unterstützt werden (Android ist verfügbar, iOS noch nicht), was die App im Vergleich zum separat bepreisten AnythingLLM-Cloud-Dienst kostet, und für wen sie sich eignet — und für wen nicht.',
     metaDescription:
       'AnythingLLM-Mobile-Rezension: kostenlose, MIT-lizenzierte Android-App, die Modelle auf dem Gerät ausführt UND mit einer selbst gehosteten AnythingLLM-Instanz synchronisiert. iOS-Status, Preise, RAG.',
     twitterDescription:
@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**AnythingLLM Mobile ist eine kostenlose, unter der MIT-Lizenz stehende Android-App, die auf zwei Arten funktioniert: eigenständig, mit einem kleinen, ausgewählten Sprachmodell samt lokaler Vektordatenbank vollständig auf dem Gerät für Offline-Dokumentenchat und RAG, oder verbunden, indem Chats, Workspaces und Dokumente per QR-Code-Kopplung im lokalen Netzwerk mit einer selbst gehosteten [AnythingLLM-Desktop](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)- oder AnythingLLM-Cloud-Instanz synchronisiert werden.** Entwickelt wird sie von [Mintplex Labs](https://mintplex.com), dem Unternehmen hinter dem Open-Source-Projekt AnythingLLM für Desktop und Server, veröffentlicht auf [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) unter der MIT-Lizenz. Zum Zeitpunkt dieser Rezension ist die App ausschließlich über [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) für Android erhältlich; eine iOS-Version im App Store gibt es noch nicht.',
+      '**AnythingLLM Mobile ist eine kostenlose, unter der MIT-Lizenz stehende Android-App, die auf zwei Arten funktioniert: eigenständig, mit einem kleinen, ausgewählten Sprachmodell samt lokaler Vektordatenbank vollständig auf dem Gerät für Offline-Dokumentenchat und RAG, oder verbunden, indem Chats, Workspaces und Dokumente per QR-Code-Kopplung im lokalen Netzwerk mit einer selbst gehosteten [AnythingLLM-Desktop](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)- oder AnythingLLM-Cloud-Instanz synchronisiert werden.** Entwickelt wird sie von [Mintplex Labs](https://mintplexlabs.com), dem Unternehmen hinter dem Open-Source-Projekt AnythingLLM für Desktop und Server, veröffentlicht auf [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) unter der MIT-Lizenz. Zum Zeitpunkt dieser Rezension ist die App ausschließlich über [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) für Android erhältlich; eine iOS-Version im App Store gibt es noch nicht.',
     quickAnswerTop: {
       de: {
         question: 'Führt AnythingLLM Mobile Modelle auf dem Smartphone aus, oder ist es nur ein Client für einen Server?',
@@ -503,7 +503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der verbundene Modus koppelt sich (per QR-Code) mit einer selbst gehosteten AnythingLLM-Desktop- oder Cloud-Instanz für benutzerdefinierte Agenten-Tools und geräteübergreifende Synchronisierung.',
           'Nur Android, über [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) oder direkte APK; zum Zeitpunkt dieser Rezension keine iOS-App-Store-Version.',
           'Kostenlos und quelloffen unter der MIT-Lizenz; der separate AnythingLLM-Cloud-Hosting-Dienst startet bei 50 $/Monat für alle, die den verbundenen Modus ohne eigenes Hosting nutzen möchten.',
-          'Entwickelt von [Mintplex Labs](https://mintplex.com), einem Y-Combinator-Unternehmen (Sommer 2022), gegründet von Timothy Carambat, das auch hinter dem Desktop-/Server-Projekt AnythingLLM steht.',
+          'Entwickelt von [Mintplex Labs](https://mintplexlabs.com), einem Y-Combinator-Unternehmen (Sommer 2022), gegründet von Timothy Carambat, das auch hinter dem Desktop-/Server-Projekt AnythingLLM steht.',
         ],
         updatedDate: '2026-09-06',
       },
@@ -546,7 +546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kostenlos und quelloffen (MIT-Lizenz); der Quellcode der mobilen App ist auf [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) öffentlich.',
           'Zwei Modi: eigenständige On-Device-Inferenz (Cactus-Compute-Engine, mitgeliefertes GGUF-Modell, lokale Vektordatenbank) oder verbundener Modus mit Kopplung an eine selbst gehostete Desktop-/Cloud-Instanz per QR-Code.',
           'Zum Zeitpunkt dieser Rezension nur Android — verfügbar über [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) und als direkte APK; noch keine iOS-App-Store-Version.',
-          'Entwickelt von [Mintplex Labs](https://mintplex.com), einem Y-Combinator-Unternehmen, das auch für das [Desktop-/Server-Projekt AnythingLLM](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) verantwortlich ist.',
+          'Entwickelt von [Mintplex Labs](https://mintplexlabs.com), einem Y-Combinator-Unternehmen, das auch für das [Desktop-/Server-Projekt AnythingLLM](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) verantwortlich ist.',
           'Die mobile App selbst hat kein Abo; AnythingLLM Cloud, der separate gehostete Serverdienst, mit dem sich manche Nutzer koppeln, startet bei 50 $/Monat.',
         ],
         callouts: [
@@ -569,11 +569,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: 'Wer entwickelt AnythingLLM Mobile?',
         content: [
-          '**AnythingLLM Mobile wird von [Mintplex Labs](https://mintplex.com) entwickelt, dem von Timothy Carambat gegründeten Unternehmen, das auch die ursprünglichen Desktop- und Server-Versionen von AnythingLLM geschaffen hat.** Mintplex Labs wurde 2022 gegründet, hat seinen Sitz in Irvine, Kalifornien, und durchlief den Sommer-2022-Jahrgang von Y Combinator, mit Pre-Seed-Finanzierung von Y Combinator, Goodwater Capital, UpHonest Capital und Orange DAO.',
+          '**AnythingLLM Mobile wird von [Mintplex Labs](https://mintplexlabs.com) entwickelt, dem von Timothy Carambat gegründeten Unternehmen, das auch die ursprünglichen Desktop- und Server-Versionen von AnythingLLM geschaffen hat.** Mintplex Labs wurde 2022 gegründet, hat seinen Sitz in Irvine, Kalifornien, und durchlief den Sommer-2022-Jahrgang von Y Combinator, mit Pre-Seed-Finanzierung von Y Combinator, Goodwater Capital, UpHonest Capital und Orange DAO.',
           'Das Flaggschiff-Projekt AnythingLLM für Desktop und Server — eine Open-Source-, selbst hostbare "All-in-One-KI-Anwendung" für den Dokumentenchat und den Aufbau eigener Agenten — existiert bereits seit mehreren Jahren vor der mobilen App und hat eine eigene, große GitHub-Community, ausführlich behandelt im [PromptQuorum-Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag). AnythingLLM Mobile ist eine neuere, separate React-Native-Codebasis, die dieselben Workspace- und RAG-Konzepte auf das Smartphone überträgt.',
         ],
         items: [
-          'Unternehmen: [Mintplex Labs](https://mintplex.com), gegründet 2022 in Irvine, Kalifornien, von Timothy Carambat.',
+          'Unternehmen: [Mintplex Labs](https://mintplexlabs.com), gegründet 2022 in Irvine, Kalifornien, von Timothy Carambat.',
           'Y-Combinator-Jahrgang Sommer 2022; Pre-Seed-Investoren sind unter anderem Y Combinator, Goodwater Capital, UpHonest Capital und Orange DAO.',
           'Ebenfalls von Mintplex Labs: die [Desktop-/Server-Anwendung AnythingLLM](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) und VectorAdmin, ein Open-Source-Tool zur Verwaltung von Vektordatenbanken.',
           'Quellcode von AnythingLLM Mobile: [github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile), MIT-Lizenz.',
@@ -928,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM Mobile: Reseña — Chat + RAG en el dispositivo',
     seoTitle: 'AnythingLLM Mobile: ¿on-device o cliente?',
     intro:
-      'AnythingLLM Mobile es una app gratuita para Android, con licencia MIT, de [Mintplex Labs](https://mintplex.com), que ejecuta un modelo de lenguaje pequeño y una base de datos vectorial local directamente en el teléfono para chatear con documentos sin conexión. También puede emparejarse con una instancia autoalojada de [AnythingLLM Desktop](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) o AnythingLLM Cloud en la red local para acceder a todas las funciones de la versión de escritorio. Esta reseña explica con precisión en qué se diferencia el modo autónomo en el dispositivo del modo conectado, la disponibilidad real por plataforma (Android está disponible; iOS todavía no), el precio de la app frente al servicio AnythingLLM Cloud, y para quién es y no es adecuada.',
+      'AnythingLLM Mobile es una app gratuita para Android, con licencia MIT, de [Mintplex Labs](https://mintplexlabs.com), que ejecuta un modelo de lenguaje pequeño y una base de datos vectorial local directamente en el teléfono para chatear con documentos sin conexión. También puede emparejarse con una instancia autoalojada de [AnythingLLM Desktop](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) o AnythingLLM Cloud en la red local para acceder a todas las funciones de la versión de escritorio. Esta reseña explica con precisión en qué se diferencia el modo autónomo en el dispositivo del modo conectado, la disponibilidad real por plataforma (Android está disponible; iOS todavía no), el precio de la app frente al servicio AnythingLLM Cloud, y para quién es y no es adecuada.',
     metaDescription:
       'Reseña de AnythingLLM Mobile: app gratuita con licencia MIT que ejecuta modelos en el dispositivo Y se sincroniza con una instancia autoalojada de AnythingLLM. Estado de iOS, precios, RAG.',
     twitterDescription:
@@ -951,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**AnythingLLM Mobile es una app gratuita para Android con licencia MIT que funciona de dos maneras: de forma autónoma, ejecutando un modelo de lenguaje pequeño y seleccionado más una base de datos vectorial local por completo en el dispositivo para chat con documentos y RAG sin conexión, o de forma conectada, sincronizando chats, espacios de trabajo y documentos con una instancia autoalojada de [AnythingLLM Desktop](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) o AnythingLLM Cloud mediante emparejamiento por código QR en la red local.** La desarrolla [Mintplex Labs](https://mintplex.com), la empresa detrás del proyecto de código abierto AnythingLLM para escritorio y servidor, y se publica en [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) bajo licencia MIT. Al momento de esta reseña, la app solo está disponible en [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) para Android; todavía no existe una versión en la App Store de iOS.',
+      '**AnythingLLM Mobile es una app gratuita para Android con licencia MIT que funciona de dos maneras: de forma autónoma, ejecutando un modelo de lenguaje pequeño y seleccionado más una base de datos vectorial local por completo en el dispositivo para chat con documentos y RAG sin conexión, o de forma conectada, sincronizando chats, espacios de trabajo y documentos con una instancia autoalojada de [AnythingLLM Desktop](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) o AnythingLLM Cloud mediante emparejamiento por código QR en la red local.** La desarrolla [Mintplex Labs](https://mintplexlabs.com), la empresa detrás del proyecto de código abierto AnythingLLM para escritorio y servidor, y se publica en [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) bajo licencia MIT. Al momento de esta reseña, la app solo está disponible en [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) para Android; todavía no existe una versión en la App Store de iOS.',
     quickAnswerTop: {
       es: {
         question: '¿AnythingLLM Mobile ejecuta modelos en el teléfono o es solo un cliente para un servidor?',
@@ -962,7 +962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El modo conectado se empareja (mediante código QR) con una instancia autoalojada de AnythingLLM Desktop o Cloud para herramientas de agentes personalizadas y sincronización entre dispositivos.',
           'Solo Android, mediante [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) o APK directo; sin versión en la App Store de iOS al momento de esta reseña.',
           'Gratuita y de código abierto bajo licencia MIT; el servicio separado AnythingLLM Cloud, para quienes quieran el modo conectado sin autoalojarse, comienza en 50 $/mes.',
-          'Desarrollada por [Mintplex Labs](https://mintplex.com), una empresa de Y Combinator (verano de 2022) fundada por Timothy Carambat, también responsable del proyecto AnythingLLM para escritorio/servidor.',
+          'Desarrollada por [Mintplex Labs](https://mintplexlabs.com), una empresa de Y Combinator (verano de 2022) fundada por Timothy Carambat, también responsable del proyecto AnythingLLM para escritorio/servidor.',
         ],
         updatedDate: '2026-09-06',
       },
@@ -1005,7 +1005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuita y de código abierto (licencia MIT); el código fuente de la app móvil es público en [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile).',
           'Doble modo: inferencia autónoma en el dispositivo (motor Cactus Compute, modelo GGUF incluido, base de datos vectorial local) o modo conectado emparejado con una instancia autoalojada de escritorio o Cloud mediante código QR.',
           'Solo Android al momento de esta reseña — disponible en [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) y como APK directo; sin versión en la App Store de iOS.',
-          'Desarrollada por [Mintplex Labs](https://mintplex.com), una empresa de Y Combinator también responsable del [proyecto AnythingLLM para escritorio/servidor](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
+          'Desarrollada por [Mintplex Labs](https://mintplexlabs.com), una empresa de Y Combinator también responsable del [proyecto AnythingLLM para escritorio/servidor](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
           'La app móvil en sí no tiene suscripción; AnythingLLM Cloud, el servicio de servidor alojado por separado con el que algunos usuarios se emparejan, empieza en 50 $/mes.',
         ],
         callouts: [
@@ -1028,11 +1028,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: '¿Quién desarrolla AnythingLLM Mobile?',
         content: [
-          '**AnythingLLM Mobile la desarrolla [Mintplex Labs](https://mintplex.com), la empresa fundada por Timothy Carambat que también creó las versiones originales de AnythingLLM para escritorio y servidor.** Mintplex Labs se fundó en 2022, tiene sede en Irvine, California, y pasó por la promoción de verano de 2022 de Y Combinator, con financiación semilla de Y Combinator, Goodwater Capital, UpHonest Capital y Orange DAO.',
+          '**AnythingLLM Mobile la desarrolla [Mintplex Labs](https://mintplexlabs.com), la empresa fundada por Timothy Carambat que también creó las versiones originales de AnythingLLM para escritorio y servidor.** Mintplex Labs se fundó en 2022, tiene sede en Irvine, California, y pasó por la promoción de verano de 2022 de Y Combinator, con financiación semilla de Y Combinator, Goodwater Capital, UpHonest Capital y Orange DAO.',
           'El proyecto insignia AnythingLLM para escritorio y servidor —una "aplicación de IA todo en uno" de código abierto y autoalojable para chatear con documentos y crear agentes personalizados— existe desde varios años antes que la app móvil y cuenta con una comunidad propia y numerosa en GitHub, analizado en detalle en la [comparativa de PromptQuorum entre AnythingLLM, PrivateGPT y Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag). AnythingLLM Mobile es una base de código React Native más nueva y separada, que traslada los mismos conceptos de espacios de trabajo y RAG al teléfono.',
         ],
         items: [
-          'Empresa: [Mintplex Labs](https://mintplex.com), fundada en 2022 en Irvine, California, por Timothy Carambat.',
+          'Empresa: [Mintplex Labs](https://mintplexlabs.com), fundada en 2022 en Irvine, California, por Timothy Carambat.',
           'Promoción de verano de 2022 de Y Combinator; entre los inversores de la ronda semilla están Y Combinator, Goodwater Capital, UpHonest Capital y Orange DAO.',
           'También desarrolla: la [aplicación AnythingLLM para escritorio/servidor](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) y VectorAdmin, una herramienta de código abierto para gestionar bases de datos vectoriales.',
           'Código fuente de AnythingLLM Mobile: [github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile), licencia MIT.',
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM Mobile: test — chat + RAG sur l\'appareil',
     seoTitle: 'AnythingLLM Mobile: local ou client?',
     intro:
-      'AnythingLLM Mobile est une application Android gratuite, sous licence MIT, développée par [Mintplex Labs](https://mintplex.com), qui exécute un petit modèle de langage et une base de données vectorielle locale directement sur le téléphone pour discuter avec des documents hors connexion. Elle peut aussi se coupler avec une instance auto-hébergée d\'[AnythingLLM Desktop](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou d\'AnythingLLM Cloud sur le réseau local pour profiter de toutes les fonctionnalités de la version de bureau. Ce test explique précisément en quoi le mode autonome sur l\'appareil diffère du mode connecté, la disponibilité réelle par plateforme (Android est disponible, iOS pas encore), le prix de l\'application face au service AnythingLLM Cloud facturé séparément, et à qui elle convient — ou non.',
+      'AnythingLLM Mobile est une application Android gratuite, sous licence MIT, développée par [Mintplex Labs](https://mintplexlabs.com), qui exécute un petit modèle de langage et une base de données vectorielle locale directement sur le téléphone pour discuter avec des documents hors connexion. Elle peut aussi se coupler avec une instance auto-hébergée d\'[AnythingLLM Desktop](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou d\'AnythingLLM Cloud sur le réseau local pour profiter de toutes les fonctionnalités de la version de bureau. Ce test explique précisément en quoi le mode autonome sur l\'appareil diffère du mode connecté, la disponibilité réelle par plateforme (Android est disponible, iOS pas encore), le prix de l\'application face au service AnythingLLM Cloud facturé séparément, et à qui elle convient — ou non.',
     metaDescription:
       'Test d\'AnythingLLM Mobile : appli Android gratuite sous licence MIT qui exécute des modèles sur l\'appareil ET se synchronise avec une instance AnythingLLM auto-hébergée. Statut iOS, prix, RAG.',
     twitterDescription:
@@ -1402,7 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**AnythingLLM Mobile est une application Android gratuite sous licence MIT qui fonctionne de deux façons : en mode autonome, avec un petit modèle de langage sélectionné et une base de données vectorielle locale exécutés entièrement sur l\'appareil pour le chat documentaire et le RAG hors connexion, ou en mode connecté, en synchronisant discussions, espaces de travail et documents avec une instance auto-hébergée d\'[AnythingLLM Desktop](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou d\'AnythingLLM Cloud via un appairage par code QR sur le réseau local.** Elle est développée par [Mintplex Labs](https://mintplex.com), l\'entreprise à l\'origine du projet open source AnythingLLM pour ordinateur et serveur, et publiée sur [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) sous licence MIT. Au moment de ce test, l\'application n\'est disponible que sur [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) pour Android ; aucune version App Store pour iOS n\'existe encore.',
+      '**AnythingLLM Mobile est une application Android gratuite sous licence MIT qui fonctionne de deux façons : en mode autonome, avec un petit modèle de langage sélectionné et une base de données vectorielle locale exécutés entièrement sur l\'appareil pour le chat documentaire et le RAG hors connexion, ou en mode connecté, en synchronisant discussions, espaces de travail et documents avec une instance auto-hébergée d\'[AnythingLLM Desktop](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou d\'AnythingLLM Cloud via un appairage par code QR sur le réseau local.** Elle est développée par [Mintplex Labs](https://mintplexlabs.com), l\'entreprise à l\'origine du projet open source AnythingLLM pour ordinateur et serveur, et publiée sur [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) sous licence MIT. Au moment de ce test, l\'application n\'est disponible que sur [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) pour Android ; aucune version App Store pour iOS n\'existe encore.',
     quickAnswerTop: {
       fr: {
         question: 'AnythingLLM Mobile exécute-t-il les modèles sur le téléphone, ou n\'est-ce qu\'un client pour un serveur ?',
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le mode connecté se couple (par code QR) à une instance auto-hébergée d\'AnythingLLM Desktop ou Cloud pour les outils d\'agents personnalisés et la synchronisation entre appareils.',
           'Android uniquement, via [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) ou APK direct ; aucune version App Store iOS au moment de ce test.',
           'Gratuite et open source sous licence MIT ; le service séparé AnythingLLM Cloud, pour qui veut le mode connecté sans auto-hébergement, démarre à 50 $/mois.',
-          'Développée par [Mintplex Labs](https://mintplex.com), une entreprise issue de Y Combinator (été 2022) fondée par Timothy Carambat, également à l\'origine du projet AnythingLLM pour ordinateur/serveur.',
+          'Développée par [Mintplex Labs](https://mintplexlabs.com), une entreprise issue de Y Combinator (été 2022) fondée par Timothy Carambat, également à l\'origine du projet AnythingLLM pour ordinateur/serveur.',
         ],
         updatedDate: '2026-09-06',
       },
@@ -1456,7 +1456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuite et open source (licence MIT) ; le code source de l\'application mobile est public sur [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile).',
           'Double mode : inférence autonome sur l\'appareil (moteur Cactus Compute, modèle GGUF intégré, base de données vectorielle locale) ou mode connecté couplé à une instance de bureau/Cloud auto-hébergée par code QR.',
           'Android uniquement au moment de ce test — disponible sur [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) et en APK direct ; pas de version App Store iOS.',
-          'Développée par [Mintplex Labs](https://mintplex.com), une entreprise issue de Y Combinator, également responsable du [projet AnythingLLM pour ordinateur/serveur](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
+          'Développée par [Mintplex Labs](https://mintplexlabs.com), une entreprise issue de Y Combinator, également responsable du [projet AnythingLLM pour ordinateur/serveur](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
           'L\'application mobile elle-même n\'a pas d\'abonnement ; AnythingLLM Cloud, le service serveur hébergé séparément avec lequel certains utilisateurs se couplent, démarre à 50 $/mois.',
         ],
         callouts: [
@@ -1479,11 +1479,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: 'Qui développe AnythingLLM Mobile ?',
         content: [
-          '**AnythingLLM Mobile est développée par [Mintplex Labs](https://mintplex.com), l\'entreprise fondée par Timothy Carambat qui a également créé les versions originales d\'AnythingLLM pour ordinateur et serveur.** Mintplex Labs a été fondée en 2022, est basée à Irvine, en Californie, et a intégré la promotion été 2022 de Y Combinator, avec un financement pre-seed de Y Combinator, Goodwater Capital, UpHonest Capital et Orange DAO.',
+          '**AnythingLLM Mobile est développée par [Mintplex Labs](https://mintplexlabs.com), l\'entreprise fondée par Timothy Carambat qui a également créé les versions originales d\'AnythingLLM pour ordinateur et serveur.** Mintplex Labs a été fondée en 2022, est basée à Irvine, en Californie, et a intégré la promotion été 2022 de Y Combinator, avec un financement pre-seed de Y Combinator, Goodwater Capital, UpHonest Capital et Orange DAO.',
           'Le projet phare AnythingLLM pour ordinateur et serveur — une "application IA tout-en-un" open source et auto-hébergeable pour discuter avec des documents et créer des agents personnalisés — existe depuis plusieurs années avant l\'application mobile et dispose d\'une large communauté GitHub, détaillée dans la [comparaison AnythingLLM vs PrivateGPT vs Open WebUI de PromptQuorum](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag). AnythingLLM Mobile est une base de code React Native plus récente et distincte, qui transpose les mêmes concepts d\'espace de travail et de RAG sur téléphone.',
         ],
         items: [
-          'Entreprise : [Mintplex Labs](https://mintplex.com), fondée en 2022 à Irvine, en Californie, par Timothy Carambat.',
+          'Entreprise : [Mintplex Labs](https://mintplexlabs.com), fondée en 2022 à Irvine, en Californie, par Timothy Carambat.',
           'Promotion été 2022 de Y Combinator ; parmi les investisseurs pre-seed figurent Y Combinator, Goodwater Capital, UpHonest Capital et Orange DAO.',
           'Développe également : l\'[application AnythingLLM pour ordinateur/serveur](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) et VectorAdmin, un outil open source de gestion de bases de données vectorielles.',
           'Code source d\'AnythingLLM Mobile : [github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile), licence MIT.',
@@ -1830,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM Mobileレビュー：オンデバイスチャット+RAG',
     seoTitle: 'AnythingLLM Mobile：オンデバイスかクライアントか',
     intro:
-      'AnythingLLM Mobileは、[Mintplex Labs](https://mintplex.com)が開発した無料・MITライセンスのAndroidアプリです。小型の言語モデルとローカルベクトルデータベースをスマートフォン上で直接実行し、オフラインでドキュメントチャットができます。さらに、自前でホストする[AnythingLLM Desktop](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)やAnythingLLM Cloudのインスタンスとローカルネットワーク経由でペアリングし、デスクトップ版のフル機能を使うこともできます。本レビューでは、オンデバイス単独モードと接続モードの正確な違い、実際のプラットフォーム対応状況（Androidは利用可能、iOSはまだ未対応）、モバイルアプリの料金と別料金のAnythingLLM Cloudサービスとの違い、そして導入すべき人・避けるべき人を解説します。',
+      'AnythingLLM Mobileは、[Mintplex Labs](https://mintplexlabs.com)が開発した無料・MITライセンスのAndroidアプリです。小型の言語モデルとローカルベクトルデータベースをスマートフォン上で直接実行し、オフラインでドキュメントチャットができます。さらに、自前でホストする[AnythingLLM Desktop](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)やAnythingLLM Cloudのインスタンスとローカルネットワーク経由でペアリングし、デスクトップ版のフル機能を使うこともできます。本レビューでは、オンデバイス単独モードと接続モードの正確な違い、実際のプラットフォーム対応状況（Androidは利用可能、iOSはまだ未対応）、モバイルアプリの料金と別料金のAnythingLLM Cloudサービスとの違い、そして導入すべき人・避けるべき人を解説します。',
     metaDescription:
       'AnythingLLM Mobileレビュー：モデルをオンデバイスで実行し、自前ホストのAnythingLLMインスタンスとも同期できる、無料・MITライセンスのAndroidアプリ。iOS対応状況、料金、RAGを解説。',
     twitterDescription:
@@ -1853,7 +1853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**AnythingLLM Mobileは、無料・MITライセンスのAndroidアプリで、2つの方式で動作します。単独モードでは、選定済みの小型言語モデルとローカルベクトルデータベースをスマートフォン上だけで実行し、オフラインでドキュメントチャットとRAGを行います。接続モードでは、QRコードによるペアリングでローカルネットワーク上の自前ホスト[AnythingLLM Desktop](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)またはAnythingLLM Cloudインスタンスとチャット・ワークスペース・ドキュメントを同期します。** 開発元は、デスクトップ/サーバー版AnythingLLMプロジェクトの開発元でもある[Mintplex Labs](https://mintplex.com)で、[GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)上でMITライセンスとして公開されています。本レビュー時点で、このアプリは[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)経由のAndroid版のみで、iOS版のApp Storeリリースはまだありません。',
+      '**AnythingLLM Mobileは、無料・MITライセンスのAndroidアプリで、2つの方式で動作します。単独モードでは、選定済みの小型言語モデルとローカルベクトルデータベースをスマートフォン上だけで実行し、オフラインでドキュメントチャットとRAGを行います。接続モードでは、QRコードによるペアリングでローカルネットワーク上の自前ホスト[AnythingLLM Desktop](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)またはAnythingLLM Cloudインスタンスとチャット・ワークスペース・ドキュメントを同期します。** 開発元は、デスクトップ/サーバー版AnythingLLMプロジェクトの開発元でもある[Mintplex Labs](https://mintplexlabs.com)で、[GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)上でMITライセンスとして公開されています。本レビュー時点で、このアプリは[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)経由のAndroid版のみで、iOS版のApp Storeリリースはまだありません。',
     quickAnswerTop: {
       ja: {
         question: 'AnythingLLM Mobileはスマホ上でモデルを実行するのか、それともサーバー用のクライアントに過ぎないのか？',
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '接続モードでは、QRコードで自前ホストのAnythingLLM DesktopまたはCloudインスタンスとペアリングし、カスタムエージェントツールとデバイス間同期を利用可能。',
           '[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)または直接APKでAndroid限定提供。本レビュー時点でiOS版App Storeリリースなし。',
           'MITライセンスの無料オープンソース。自前ホストせずに接続モードを使いたい人向けの別サービスAnythingLLM Cloudは月額50ドルから。',
-          'Y Combinator（2022年夏バッチ）出身のTimothy Carambat氏が創業した[Mintplex Labs](https://mintplex.com)が開発。同社はデスクトップ/サーバー版AnythingLLMプロジェクトも手がける。',
+          'Y Combinator（2022年夏バッチ）出身のTimothy Carambat氏が創業した[Mintplex Labs](https://mintplexlabs.com)が開発。同社はデスクトップ/サーバー版AnythingLLMプロジェクトも手がける。',
         ],
         updatedDate: '2026-09-06',
       },
@@ -1907,7 +1907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '無料・オープンソース（MITライセンス）。モバイルアプリのソースコードは[GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)で公開。',
           '二つのモードを提供：オンデバイス単独推論（Cactus Computeエンジン、同梱GGUFモデル、ローカルベクトルDB）、またはQRコードで自前ホストのデスクトップ/クラウドインスタンスとペアリングする接続モード。',
           'レビュー時点ではAndroid限定 — [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)または直接APKで提供、iOS版App Storeリリースはまだなし。',
-          '[Mintplex Labs](https://mintplex.com)が開発。同社はY Combinator出身企業で、[デスクトップ/サーバー版AnythingLLMプロジェクト](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)も手がける。',
+          '[Mintplex Labs](https://mintplexlabs.com)が開発。同社はY Combinator出身企業で、[デスクトップ/サーバー版AnythingLLMプロジェクト](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)も手がける。',
           'モバイルアプリ自体にサブスクリプションはない。一部ユーザーがペアリングする別サービスのAnythingLLM Cloudは月額50ドルから。',
         ],
         callouts: [
@@ -1930,11 +1930,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: 'AnythingLLM Mobileの開発元は？',
         content: [
-          '**AnythingLLM Mobileは、[Mintplex Labs](https://mintplex.com)が開発しています。同社はTimothy Carambat氏が創業し、デスクトップ・サーバー版のAnythingLLMのオリジナル版も手がけました。** Mintplex Labsは2022年に設立され、米カリフォルニア州アーバインを拠点とし、Y Combinatorの2022年夏バッチに参加、Y Combinator、Goodwater Capital、UpHonest Capital、Orange DAOからプレシード資金を調達しています。',
+          '**AnythingLLM Mobileは、[Mintplex Labs](https://mintplexlabs.com)が開発しています。同社はTimothy Carambat氏が創業し、デスクトップ・サーバー版のAnythingLLMのオリジナル版も手がけました。** Mintplex Labsは2022年に設立され、米カリフォルニア州アーバインを拠点とし、Y Combinatorの2022年夏バッチに参加、Y Combinator、Goodwater Capital、UpHonest Capital、Orange DAOからプレシード資金を調達しています。',
           'デスクトップ・サーバー版のAnythingLLM — ドキュメントとのチャットや独自エージェント構築のためのオープンソース・セルフホスト可能な「オールインワンAIアプリケーション」— はモバイルアプリより数年前から存在し、GitHubで大規模なコミュニティを持っています。詳細は[PromptQuorumのAnythingLLM対PrivateGPT対Open WebUI比較記事](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)で解説しています。AnythingLLM Mobileは、同じワークスペースとRAGの概念をスマホに拡張した、より新しく独立したReact Nativeコードベースです。',
         ],
         items: [
-          '企業：[Mintplex Labs](https://mintplex.com)、2022年に米カリフォルニア州アーバインでTimothy Carambat氏が創業。',
+          '企業：[Mintplex Labs](https://mintplexlabs.com)、2022年に米カリフォルニア州アーバインでTimothy Carambat氏が創業。',
           'Y Combinator 2022年夏バッチ出身。プレシード投資家にはY Combinator、Goodwater Capital、UpHonest Capital、Orange DAOが含まれる。',
           '同社は[デスクトップ/サーバー版AnythingLLMアプリケーション](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)と、ベクトルデータベース管理用オープンソースツールVectorAdminも開発。',
           'AnythingLLM Mobileのソースコード：[github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile)、MITライセンス。',
@@ -2282,7 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM Mobile: Análise — Chat + RAG no aparelho',
     seoTitle: 'AnythingLLM Mobile: on-device ou cliente?',
     intro:
-      'O AnythingLLM Mobile é um aplicativo Android gratuito, com licença MIT, da [Mintplex Labs](https://mintplex.com), que executa um modelo de linguagem pequeno e um banco de dados vetorial local diretamente no celular para conversar com documentos offline. Ele também pode se parear com uma instância auto-hospedada do [AnythingLLM Desktop](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou do AnythingLLM Cloud pela rede local para usar todos os recursos da versão de desktop. Esta análise explica exatamente em que o modo autônomo no aparelho difere do modo conectado, a disponibilidade real por plataforma (Android está disponível; iOS ainda não), o preço do app em comparação ao serviço AnythingLLM Cloud, cobrado separadamente, e para quem ele é — e não é — indicado.',
+      'O AnythingLLM Mobile é um aplicativo Android gratuito, com licença MIT, da [Mintplex Labs](https://mintplexlabs.com), que executa um modelo de linguagem pequeno e um banco de dados vetorial local diretamente no celular para conversar com documentos offline. Ele também pode se parear com uma instância auto-hospedada do [AnythingLLM Desktop](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou do AnythingLLM Cloud pela rede local para usar todos os recursos da versão de desktop. Esta análise explica exatamente em que o modo autônomo no aparelho difere do modo conectado, a disponibilidade real por plataforma (Android está disponível; iOS ainda não), o preço do app em comparação ao serviço AnythingLLM Cloud, cobrado separadamente, e para quem ele é — e não é — indicado.',
     metaDescription:
       'Análise do AnythingLLM Mobile: app Android gratuito com licença MIT que roda modelos no aparelho E sincroniza com uma instância AnythingLLM auto-hospedada. Status do iOS, preços, RAG.',
     twitterDescription:
@@ -2305,7 +2305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**O AnythingLLM Mobile é um app Android gratuito, com licença MIT, que funciona de duas formas: de modo autônomo, executando um modelo de linguagem pequeno e selecionado mais um banco de dados vetorial local inteiramente no aparelho para chat com documentos e RAG offline, ou de modo conectado, sincronizando conversas, workspaces e documentos com uma instância auto-hospedada do [AnythingLLM Desktop](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou do AnythingLLM Cloud por pareamento via QR code na rede local.** Ele é desenvolvido pela [Mintplex Labs](https://mintplex.com), empresa por trás do projeto open source AnythingLLM para desktop e servidor, e publicado no [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) sob licença MIT. No momento desta análise, o app está disponível apenas na [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) para Android; ainda não existe versão na App Store para iOS.',
+      '**O AnythingLLM Mobile é um app Android gratuito, com licença MIT, que funciona de duas formas: de modo autônomo, executando um modelo de linguagem pequeno e selecionado mais um banco de dados vetorial local inteiramente no aparelho para chat com documentos e RAG offline, ou de modo conectado, sincronizando conversas, workspaces e documentos com uma instância auto-hospedada do [AnythingLLM Desktop](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) ou do AnythingLLM Cloud por pareamento via QR code na rede local.** Ele é desenvolvido pela [Mintplex Labs](https://mintplexlabs.com), empresa por trás do projeto open source AnythingLLM para desktop e servidor, e publicado no [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) sob licença MIT. No momento desta análise, o app está disponível apenas na [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) para Android; ainda não existe versão na App Store para iOS.',
     quickAnswerTop: {
       pt: {
         question: 'O AnythingLLM Mobile roda modelos no celular ou é apenas um cliente para um servidor?',
@@ -2316,7 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O modo conectado se pareia (via QR code) com uma instância auto-hospedada do AnythingLLM Desktop ou Cloud para ferramentas de agentes personalizadas e sincronização entre dispositivos.',
           'Apenas Android, via [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) ou APK direto; sem versão na App Store para iOS no momento desta análise.',
           'Gratuito e open source sob licença MIT; o serviço separado AnythingLLM Cloud, para quem quer o modo conectado sem se auto-hospedar, começa em US$ 50/mês.',
-          'Desenvolvido pela [Mintplex Labs](https://mintplex.com), empresa da Y Combinator (verão de 2022) fundada por Timothy Carambat, também responsável pelo projeto AnythingLLM para desktop/servidor.',
+          'Desenvolvido pela [Mintplex Labs](https://mintplexlabs.com), empresa da Y Combinator (verão de 2022) fundada por Timothy Carambat, também responsável pelo projeto AnythingLLM para desktop/servidor.',
         ],
         updatedDate: '2026-09-06',
       },
@@ -2359,7 +2359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuito e open source (licença MIT); o código-fonte do app móvel é público no [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile).',
           'Modo duplo: inferência autônoma no aparelho (mecanismo Cactus Compute, modelo GGUF incluso, banco de dados vetorial local) ou modo conectado pareado com uma instância de desktop/Cloud auto-hospedada via QR code.',
           'Apenas Android no momento desta análise — disponível na [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) e como APK direto; ainda sem versão na App Store para iOS.',
-          'Desenvolvido pela [Mintplex Labs](https://mintplex.com), empresa da Y Combinator também responsável pelo [projeto AnythingLLM para desktop/servidor](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
+          'Desenvolvido pela [Mintplex Labs](https://mintplexlabs.com), empresa da Y Combinator também responsável pelo [projeto AnythingLLM para desktop/servidor](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
           'O app móvel em si não tem assinatura; o AnythingLLM Cloud, o serviço de servidor hospedado separadamente com o qual alguns usuários se pareiam, começa em US$ 50/mês.',
         ],
         callouts: [
@@ -2382,11 +2382,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: 'Quem desenvolve o AnythingLLM Mobile?',
         content: [
-          '**O AnythingLLM Mobile é desenvolvido pela [Mintplex Labs](https://mintplex.com), empresa fundada por Timothy Carambat, que também criou as versões originais de desktop e servidor do AnythingLLM.** A Mintplex Labs foi fundada em 2022, tem sede em Irvine, Califórnia, e passou pela turma de verão de 2022 da Y Combinator, com financiamento pre-seed de Y Combinator, Goodwater Capital, UpHonest Capital e Orange DAO.',
+          '**O AnythingLLM Mobile é desenvolvido pela [Mintplex Labs](https://mintplexlabs.com), empresa fundada por Timothy Carambat, que também criou as versões originais de desktop e servidor do AnythingLLM.** A Mintplex Labs foi fundada em 2022, tem sede em Irvine, Califórnia, e passou pela turma de verão de 2022 da Y Combinator, com financiamento pre-seed de Y Combinator, Goodwater Capital, UpHonest Capital e Orange DAO.',
           'O projeto principal, o AnythingLLM para desktop e servidor — uma "aplicação de IA tudo em um" open source e auto-hospedável para conversar com documentos e criar agentes personalizados — existe há vários anos antes do app móvel e tem uma comunidade própria e numerosa no GitHub, detalhada na [comparação da PromptQuorum entre AnythingLLM, PrivateGPT e Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag). O AnythingLLM Mobile é uma base de código React Native mais nova e separada, que estende os mesmos conceitos de workspace e RAG para o celular.',
         ],
         items: [
-          'Empresa: [Mintplex Labs](https://mintplex.com), fundada em 2022 em Irvine, Califórnia, por Timothy Carambat.',
+          'Empresa: [Mintplex Labs](https://mintplexlabs.com), fundada em 2022 em Irvine, Califórnia, por Timothy Carambat.',
           'Turma de verão de 2022 da Y Combinator; entre os investidores pre-seed estão Y Combinator, Goodwater Capital, UpHonest Capital e Orange DAO.',
           'Também desenvolve: a [aplicação AnythingLLM para desktop/servidor](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) e o VectorAdmin, uma ferramenta open source para gerenciar bancos de dados vetoriais.',
           'Código-fonte do AnythingLLM Mobile: [github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile), licença MIT.',
@@ -2733,7 +2733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة AnythingLLM Mobile: محادثة + RAG على الجهاز',
     seoTitle: 'AnythingLLM Mobile: تشغيل محلي أم عميل؟',
     intro:
-      'تطبيق AnythingLLM Mobile هو تطبيق أندرويد مجاني برخصة MIT من [Mintplex Labs](https://mintplex.com)، يشغّل نموذج لغة صغيرًا وقاعدة بيانات متجهية محلية مباشرة على الهاتف للمحادثة مع المستندات دون اتصال بالإنترنت. كما يمكنه الاقتران بنسخة مستضافة ذاتيًا من [AnythingLLM Desktop](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) أو AnythingLLM Cloud عبر الشبكة المحلية للحصول على كامل ميزات نسخة سطح المكتب. توضح هذه المراجعة بدقة الفرق بين الوضع المستقل على الجهاز والوضع المتصل، وتوفر المنصات الفعلي (أندرويد متاح، iOS ليس بعد)، وسعر التطبيق مقارنة بخدمة AnythingLLM Cloud المنفصلة السعر، ولمن يناسب — ولمن لا يناسب.',
+      'تطبيق AnythingLLM Mobile هو تطبيق أندرويد مجاني برخصة MIT من [Mintplex Labs](https://mintplexlabs.com)، يشغّل نموذج لغة صغيرًا وقاعدة بيانات متجهية محلية مباشرة على الهاتف للمحادثة مع المستندات دون اتصال بالإنترنت. كما يمكنه الاقتران بنسخة مستضافة ذاتيًا من [AnythingLLM Desktop](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) أو AnythingLLM Cloud عبر الشبكة المحلية للحصول على كامل ميزات نسخة سطح المكتب. توضح هذه المراجعة بدقة الفرق بين الوضع المستقل على الجهاز والوضع المتصل، وتوفر المنصات الفعلي (أندرويد متاح، iOS ليس بعد)، وسعر التطبيق مقارنة بخدمة AnythingLLM Cloud المنفصلة السعر، ولمن يناسب — ولمن لا يناسب.',
     metaDescription:
       'مراجعة AnythingLLM Mobile: تطبيق أندرويد مجاني برخصة MIT يشغّل النماذج على الجهاز ويتزامن أيضًا مع نسخة AnythingLLM مستضافة ذاتيًا. حالة iOS، الأسعار، RAG.',
     twitterDescription:
@@ -2756,7 +2756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**تطبيق AnythingLLM Mobile هو تطبيق أندرويد مجاني برخصة MIT يعمل بطريقتين: بشكل مستقل، عبر تشغيل نموذج لغة صغير مُختار مسبقًا مع قاعدة بيانات متجهية محلية بالكامل على الجهاز للمحادثة مع المستندات وRAG دون اتصال، أو بشكل متصل، عبر مزامنة المحادثات ومساحات العمل والمستندات مع نسخة مستضافة ذاتيًا من [AnythingLLM Desktop](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) أو AnythingLLM Cloud عبر اقتران برمز QR على الشبكة المحلية.** يطوّره [Mintplex Labs](https://mintplex.com)، الشركة المسؤولة عن مشروع AnythingLLM مفتوح المصدر لسطح المكتب والخوادم، ويُنشر على [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) برخصة MIT. وقت كتابة هذه المراجعة، يتوفر التطبيق فقط عبر [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) لأندرويد؛ ولا توجد بعد نسخة على App Store لـ iOS.',
+      '**تطبيق AnythingLLM Mobile هو تطبيق أندرويد مجاني برخصة MIT يعمل بطريقتين: بشكل مستقل، عبر تشغيل نموذج لغة صغير مُختار مسبقًا مع قاعدة بيانات متجهية محلية بالكامل على الجهاز للمحادثة مع المستندات وRAG دون اتصال، أو بشكل متصل، عبر مزامنة المحادثات ومساحات العمل والمستندات مع نسخة مستضافة ذاتيًا من [AnythingLLM Desktop](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) أو AnythingLLM Cloud عبر اقتران برمز QR على الشبكة المحلية.** يطوّره [Mintplex Labs](https://mintplexlabs.com)، الشركة المسؤولة عن مشروع AnythingLLM مفتوح المصدر لسطح المكتب والخوادم، ويُنشر على [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile) برخصة MIT. وقت كتابة هذه المراجعة، يتوفر التطبيق فقط عبر [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) لأندرويد؛ ولا توجد بعد نسخة على App Store لـ iOS.',
     quickAnswerTop: {
       ar: {
         question: 'هل يشغّل AnythingLLM Mobile النماذج على الهاتف، أم أنه مجرد عميل لخادم؟',
@@ -2767,7 +2767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الوضع المتصل يقترن (عبر رمز QR) بنسخة مستضافة ذاتيًا من AnythingLLM Desktop أو Cloud للحصول على أدوات وكلاء مخصصة ومزامنة بين الأجهزة.',
           'أندرويد فقط، عبر [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) أو ملف APK مباشر؛ لا توجد نسخة App Store لـ iOS وقت هذه المراجعة.',
           'مجاني ومفتوح المصدر برخصة MIT؛ خدمة AnythingLLM Cloud المنفصلة، لمن يريد الوضع المتصل دون استضافة ذاتية، تبدأ من 50 دولارًا شهريًا.',
-          'يطوّره [Mintplex Labs](https://mintplex.com)، شركة من دفعة Y Combinator (صيف 2022) أسسها Timothy Carambat، وهي أيضًا الجهة المسؤولة عن مشروع AnythingLLM لسطح المكتب/الخادم.',
+          'يطوّره [Mintplex Labs](https://mintplexlabs.com)، شركة من دفعة Y Combinator (صيف 2022) أسسها Timothy Carambat، وهي أيضًا الجهة المسؤولة عن مشروع AnythingLLM لسطح المكتب/الخادم.',
         ],
         updatedDate: '2026-09-06',
       },
@@ -2810,7 +2810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مجاني ومفتوح المصدر (رخصة MIT)؛ الكود المصدري للتطبيق متاح للعامة على [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile).',
           'وضعان: استدلال مستقل على الجهاز (محرك Cactus Compute، نموذج GGUF مضمّن، قاعدة بيانات متجهية محلية)، أو وضع متصل يقترن بنسخة سطح مكتب/سحابية مستضافة ذاتيًا عبر رمز QR.',
           'أندرويد فقط وقت هذه المراجعة — متاح عبر [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) وكملف APK مباشر؛ لا توجد نسخة App Store لـ iOS بعد.',
-          'يطوّره [Mintplex Labs](https://mintplex.com)، شركة من Y Combinator وهي أيضًا المسؤولة عن [مشروع AnythingLLM لسطح المكتب/الخادم](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
+          'يطوّره [Mintplex Labs](https://mintplexlabs.com)، شركة من Y Combinator وهي أيضًا المسؤولة عن [مشروع AnythingLLM لسطح المكتب/الخادم](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).',
           'التطبيق ذاته لا يتضمن اشتراكًا؛ AnythingLLM Cloud، خدمة الخادم المستضافة المنفصلة التي يقترن بها بعض المستخدمين، تبدأ من 50 دولارًا شهريًا.',
         ],
         callouts: [
@@ -2833,11 +2833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: 'من طوّر AnythingLLM Mobile؟',
         content: [
-          '**يطوّر AnythingLLM Mobile شركة [Mintplex Labs](https://mintplex.com)، التي أسسها Timothy Carambat، وهي أيضًا من أنشأ النسخ الأصلية لسطح المكتب والخادم من AnythingLLM.** تأسست Mintplex Labs عام 2022، ومقرها في إرفاين، كاليفورنيا، وشاركت في دفعة صيف 2022 من Y Combinator، بتمويل تأسيسي من Y Combinator وGoodwater Capital وUpHonest Capital وOrange DAO.',
+          '**يطوّر AnythingLLM Mobile شركة [Mintplex Labs](https://mintplexlabs.com)، التي أسسها Timothy Carambat، وهي أيضًا من أنشأ النسخ الأصلية لسطح المكتب والخادم من AnythingLLM.** تأسست Mintplex Labs عام 2022، ومقرها في إرفاين، كاليفورنيا، وشاركت في دفعة صيف 2022 من Y Combinator، بتمويل تأسيسي من Y Combinator وGoodwater Capital وUpHonest Capital وOrange DAO.',
           'مشروع AnythingLLM الرئيسي لسطح المكتب والخادم — "تطبيق ذكاء اصطناعي شامل" مفتوح المصدر وقابل للاستضافة الذاتية للمحادثة مع المستندات وبناء وكلاء مخصصين — موجود منذ سنوات قبل تطبيق الجوال، وله مجتمع كبير خاص به على GitHub، تناولته بالتفصيل [مقارنة PromptQuorum بين AnythingLLM وPrivateGPT وOpen WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag). أما AnythingLLM Mobile فهو قاعدة كود React Native أحدث ومنفصلة، تنقل نفس مفاهيم مساحة العمل وRAG إلى الهاتف.',
         ],
         items: [
-          'الشركة: [Mintplex Labs](https://mintplex.com)، تأسست عام 2022 في إرفاين، كاليفورنيا، على يد Timothy Carambat.',
+          'الشركة: [Mintplex Labs](https://mintplexlabs.com)، تأسست عام 2022 في إرفاين، كاليفورنيا، على يد Timothy Carambat.',
           'دفعة صيف 2022 من Y Combinator؛ من بين مستثمري التمويل التأسيسي Y Combinator وGoodwater Capital وUpHonest Capital وOrange DAO.',
           'تطوّر أيضًا: [تطبيق AnythingLLM لسطح المكتب/الخادم](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) وVectorAdmin، أداة مفتوحة المصدر لإدارة قواعد البيانات المتجهية.',
           'الكود المصدري لـ AnythingLLM Mobile: [github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile)، رخصة MIT.',
@@ -3184,7 +3184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM Mobile评测：设备端聊天+RAG',
     seoTitle: 'AnythingLLM Mobile：本地运行还是客户端？',
     intro:
-      'AnythingLLM Mobile是[Mintplex Labs](https://mintplex.com)开发的免费、MIT许可的Android应用，可直接在手机上运行小型语言模型和本地向量数据库，实现离线文档聊天。它还可以通过局域网与自托管的[AnythingLLM Desktop](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)或AnythingLLM Cloud实例配对，使用桌面版的完整功能。本评测将准确说明设备端独立模式与连接模式的区别、各平台的真实可用性（Android已上线，iOS尚未支持）、该应用与单独计价的AnythingLLM Cloud服务之间的价格差异，以及它适合谁、不适合谁。',
+      'AnythingLLM Mobile是[Mintplex Labs](https://mintplexlabs.com)开发的免费、MIT许可的Android应用，可直接在手机上运行小型语言模型和本地向量数据库，实现离线文档聊天。它还可以通过局域网与自托管的[AnythingLLM Desktop](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)或AnythingLLM Cloud实例配对，使用桌面版的完整功能。本评测将准确说明设备端独立模式与连接模式的区别、各平台的真实可用性（Android已上线，iOS尚未支持）、该应用与单独计价的AnythingLLM Cloud服务之间的价格差异，以及它适合谁、不适合谁。',
     metaDescription:
       'AnythingLLM Mobile评测：免费、MIT许可的Android应用，既能在设备端运行模型，又能与自托管的AnythingLLM实例同步。iOS状态、价格、RAG详解。',
     twitterDescription:
@@ -3207,7 +3207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**AnythingLLM Mobile是一款免费、MIT许可的Android应用，支持两种工作方式：独立模式下，在设备上完整运行一个经过挑选的小型语言模型和本地向量数据库，实现离线文档聊天和RAG；连接模式下，通过局域网扫描二维码配对，将聊天记录、工作区和文档与自托管的[AnythingLLM Desktop](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)或AnythingLLM Cloud实例同步。** 开发方是[Mintplex Labs](https://mintplex.com)，即桌面版/服务器版AnythingLLM开源项目的开发公司，代码发布在[GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)，采用MIT许可证。截至本评测时，该应用仅通过[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)提供Android版本；尚无iOS版App Store上架。',
+      '**AnythingLLM Mobile是一款免费、MIT许可的Android应用，支持两种工作方式：独立模式下，在设备上完整运行一个经过挑选的小型语言模型和本地向量数据库，实现离线文档聊天和RAG；连接模式下，通过局域网扫描二维码配对，将聊天记录、工作区和文档与自托管的[AnythingLLM Desktop](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)或AnythingLLM Cloud实例同步。** 开发方是[Mintplex Labs](https://mintplexlabs.com)，即桌面版/服务器版AnythingLLM开源项目的开发公司，代码发布在[GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)，采用MIT许可证。截至本评测时，该应用仅通过[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)提供Android版本；尚无iOS版App Store上架。',
     quickAnswerTop: {
       zh: {
         question: 'AnythingLLM Mobile是在手机上运行模型，还是只是服务器的客户端？',
@@ -3218,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '连接模式通过扫描二维码与自托管的AnythingLLM Desktop或Cloud实例配对，可使用自定义智能体工具和跨设备同步。',
           '仅支持Android，可通过[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)或直接下载APK获取；截至本评测时尚无iOS版App Store上架。',
           '免费、MIT许可的开源软件；对于想使用连接模式又不想自行搭建服务器的用户，独立计价的AnythingLLM Cloud服务起价为每月50美元。',
-          '由[Mintplex Labs](https://mintplex.com)开发，该公司出自Y Combinator（2022年夏季批次），创始人为Timothy Carambat，同时也是桌面版/服务器版AnythingLLM项目的开发方。',
+          '由[Mintplex Labs](https://mintplexlabs.com)开发，该公司出自Y Combinator（2022年夏季批次），创始人为Timothy Carambat，同时也是桌面版/服务器版AnythingLLM项目的开发方。',
         ],
         updatedDate: '2026-09-06',
       },
@@ -3261,7 +3261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '免费开源（MIT许可）；移动端应用源代码公开发布在[GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)。',
           '双模式：设备端独立推理（Cactus Compute引擎、内置GGUF模型、本地向量数据库），或通过二维码与自托管的桌面/云端实例配对的连接模式。',
           '截至本评测时仅支持Android——可通过[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)或直接下载APK获取；尚无iOS版App Store上架。',
-          '由[Mintplex Labs](https://mintplex.com)开发，这是一家Y Combinator出身的公司，同时也负责[桌面版/服务器版AnythingLLM项目](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)。',
+          '由[Mintplex Labs](https://mintplexlabs.com)开发，这是一家Y Combinator出身的公司，同时也负责[桌面版/服务器版AnythingLLM项目](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)。',
           '移动端应用本身没有订阅费；部分用户配对使用的独立托管服务AnythingLLM Cloud起价为每月50美元。',
         ],
         callouts: [
@@ -3284,11 +3284,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: '谁开发了AnythingLLM Mobile？',
         content: [
-          '**AnythingLLM Mobile由[Mintplex Labs](https://mintplex.com)开发，该公司由Timothy Carambat创立，也是最初开发桌面版和服务器版AnythingLLM的公司。** Mintplex Labs成立于2022年，总部位于美国加利福尼亚州尔湾市，曾参加Y Combinator 2022年夏季批次，天使轮投资方包括Y Combinator、Goodwater Capital、UpHonest Capital和Orange DAO。',
+          '**AnythingLLM Mobile由[Mintplex Labs](https://mintplexlabs.com)开发，该公司由Timothy Carambat创立，也是最初开发桌面版和服务器版AnythingLLM的公司。** Mintplex Labs成立于2022年，总部位于美国加利福尼亚州尔湾市，曾参加Y Combinator 2022年夏季批次，天使轮投资方包括Y Combinator、Goodwater Capital、UpHonest Capital和Orange DAO。',
           '桌面版/服务器版AnythingLLM旗舰项目——一款开源、可自托管、用于文档聊天和构建自定义智能体的"一体化AI应用程序"——比移动端应用早出现数年，在GitHub上拥有庞大的社区，[PromptQuorum的AnythingLLM对比PrivateGPT对比Open WebUI文章](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)对其有详细介绍。AnythingLLM Mobile则是一个更新、独立的React Native代码库，将相同的工作区和RAG理念延伸到了手机上。',
         ],
         items: [
-          '公司：[Mintplex Labs](https://mintplex.com)，2022年由Timothy Carambat在美国加利福尼亚州尔湾市创立。',
+          '公司：[Mintplex Labs](https://mintplexlabs.com)，2022年由Timothy Carambat在美国加利福尼亚州尔湾市创立。',
           'Y Combinator 2022年夏季批次；天使轮投资方包括Y Combinator、Goodwater Capital、UpHonest Capital和Orange DAO。',
           '同时开发：[桌面版/服务器版AnythingLLM应用程序](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)，以及用于管理向量数据库的开源工具VectorAdmin。',
           'AnythingLLM Mobile源代码：[github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile)，MIT许可证。',
@@ -3636,7 +3636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AnythingLLM Mobile 리뷰: 온디바이스 채팅 + RAG',
     seoTitle: 'AnythingLLM Mobile: 온디바이스인가 클라이언트인가',
     intro:
-      'AnythingLLM Mobile은 [Mintplex Labs](https://mintplex.com)가 개발한 무료 MIT 라이선스 Android 앱으로, 소형 언어 모델과 로컬 벡터 데이터베이스를 스마트폰에서 직접 실행하여 오프라인으로 문서와 대화할 수 있습니다. 또한 로컬 네트워크를 통해 자체 호스팅된 [AnythingLLM Desktop](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) 또는 AnythingLLM Cloud 인스턴스와 페어링하여 데스크톱 버전의 모든 기능을 사용할 수도 있습니다. 이 리뷰에서는 독립형 온디바이스 모드와 연결 모드가 정확히 어떻게 다른지, 실제 플랫폼 지원 현황(Android는 제공, iOS는 아직 미제공), 모바일 앱 가격과 별도로 과금되는 AnythingLLM Cloud 서비스의 차이, 그리고 어떤 사람에게 적합하고 적합하지 않은지를 설명합니다.',
+      'AnythingLLM Mobile은 [Mintplex Labs](https://mintplexlabs.com)가 개발한 무료 MIT 라이선스 Android 앱으로, 소형 언어 모델과 로컬 벡터 데이터베이스를 스마트폰에서 직접 실행하여 오프라인으로 문서와 대화할 수 있습니다. 또한 로컬 네트워크를 통해 자체 호스팅된 [AnythingLLM Desktop](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) 또는 AnythingLLM Cloud 인스턴스와 페어링하여 데스크톱 버전의 모든 기능을 사용할 수도 있습니다. 이 리뷰에서는 독립형 온디바이스 모드와 연결 모드가 정확히 어떻게 다른지, 실제 플랫폼 지원 현황(Android는 제공, iOS는 아직 미제공), 모바일 앱 가격과 별도로 과금되는 AnythingLLM Cloud 서비스의 차이, 그리고 어떤 사람에게 적합하고 적합하지 않은지를 설명합니다.',
     metaDescription:
       'AnythingLLM Mobile 리뷰: 모델을 온디바이스로 실행하면서 자체 호스팅된 AnythingLLM 인스턴스와도 동기화할 수 있는 무료 MIT 라이선스 Android 앱. iOS 지원 현황, 가격, RAG를 정리했습니다.',
     twitterDescription:
@@ -3659,7 +3659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**AnythingLLM Mobile은 무료 MIT 라이선스 Android 앱으로 두 가지 방식으로 작동합니다. 독립형 모드에서는 엄선된 소형 언어 모델과 로컬 벡터 데이터베이스를 기기에서 완전히 실행하여 오프라인 문서 채팅과 RAG를 지원하고, 연결 모드에서는 로컬 네트워크에서 QR 코드 페어링을 통해 자체 호스팅된 [AnythingLLM Desktop](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) 또는 AnythingLLM Cloud 인스턴스와 채팅, 워크스페이스, 문서를 동기화합니다.** 개발사는 데스크톱/서버용 AnythingLLM 오픈소스 프로젝트를 개발한 [Mintplex Labs](https://mintplex.com)이며, [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)에 MIT 라이선스로 공개되어 있습니다. 본 리뷰 시점 기준으로 이 앱은 [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)를 통해 Android에서만 제공되며, iOS용 App Store 출시는 아직 없습니다.',
+      '**AnythingLLM Mobile은 무료 MIT 라이선스 Android 앱으로 두 가지 방식으로 작동합니다. 독립형 모드에서는 엄선된 소형 언어 모델과 로컬 벡터 데이터베이스를 기기에서 완전히 실행하여 오프라인 문서 채팅과 RAG를 지원하고, 연결 모드에서는 로컬 네트워크에서 QR 코드 페어링을 통해 자체 호스팅된 [AnythingLLM Desktop](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) 또는 AnythingLLM Cloud 인스턴스와 채팅, 워크스페이스, 문서를 동기화합니다.** 개발사는 데스크톱/서버용 AnythingLLM 오픈소스 프로젝트를 개발한 [Mintplex Labs](https://mintplexlabs.com)이며, [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)에 MIT 라이선스로 공개되어 있습니다. 본 리뷰 시점 기준으로 이 앱은 [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm)를 통해 Android에서만 제공되며, iOS용 App Store 출시는 아직 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'AnythingLLM Mobile은 스마트폰에서 모델을 실행하나요, 아니면 서버용 클라이언트에 불과한가요?',
@@ -3670,7 +3670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '연결 모드는 QR 코드로 자체 호스팅된 AnythingLLM Desktop 또는 Cloud 인스턴스와 페어링하여 사용자 정의 에이전트 도구와 기기 간 동기화를 사용할 수 있습니다.',
           '[Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) 또는 직접 APK를 통해 Android에서만 제공되며, 본 리뷰 시점 기준 iOS용 App Store 출시는 없습니다.',
           'MIT 라이선스로 무료 오픈소스이며, 자체 호스팅 없이 연결 모드를 사용하고 싶은 사용자를 위한 별도 서비스인 AnythingLLM Cloud는 월 50달러부터 시작합니다.',
-          'Y Combinator 출신(2022년 여름 배치) 기업으로 Timothy Carambat가 설립한 [Mintplex Labs](https://mintplex.com)가 개발했으며, 이 회사는 데스크톱/서버용 AnythingLLM 프로젝트도 담당하고 있습니다.',
+          'Y Combinator 출신(2022년 여름 배치) 기업으로 Timothy Carambat가 설립한 [Mintplex Labs](https://mintplexlabs.com)가 개발했으며, 이 회사는 데스크톱/서버용 AnythingLLM 프로젝트도 담당하고 있습니다.',
         ],
         updatedDate: '2026-09-06',
       },
@@ -3713,7 +3713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '무료 오픈소스(MIT 라이선스)이며, 모바일 앱의 소스코드는 [GitHub](https://github.com/Mintplex-Labs/anythingllm-mobile)에 공개되어 있습니다.',
           '두 가지 모드 제공: 온디바이스 독립형 추론(Cactus Compute 엔진, 내장 GGUF 모델, 로컬 벡터 DB) 또는 QR 코드로 자체 호스팅된 데스크톱/클라우드 인스턴스와 페어링하는 연결 모드.',
           '본 리뷰 시점 기준 Android 전용 — [Google Play](https://play.google.com/store/apps/details?id=com.anythingllm) 또는 직접 APK로 제공되며, iOS용 App Store 출시는 아직 없습니다.',
-          '[Mintplex Labs](https://mintplex.com)가 개발했으며, 이 회사는 Y Combinator 출신으로 [데스크톱/서버용 AnythingLLM 프로젝트](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)도 담당합니다.',
+          '[Mintplex Labs](https://mintplexlabs.com)가 개발했으며, 이 회사는 Y Combinator 출신으로 [데스크톱/서버용 AnythingLLM 프로젝트](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)도 담당합니다.',
           '모바일 앱 자체에는 구독료가 없습니다. 일부 사용자가 페어링에 사용하는 별도 호스팅 서버 서비스인 AnythingLLM Cloud는 월 50달러부터 시작합니다.',
         ],
         callouts: [
@@ -3736,11 +3736,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'history-and-developer',
         title: 'AnythingLLM Mobile은 누가 개발했나?',
         content: [
-          '**AnythingLLM Mobile은 [Mintplex Labs](https://mintplex.com)가 개발했으며, 이 회사는 Timothy Carambat가 설립했고 데스크톱 및 서버용 AnythingLLM 원본 버전도 만들었습니다.** Mintplex Labs는 2022년에 설립되었고 미국 캘리포니아주 어바인에 본사를 두고 있으며, Y Combinator 2022년 여름 배치를 거쳤고 Y Combinator, Goodwater Capital, UpHonest Capital, Orange DAO로부터 프리시드 투자를 받았습니다.',
+          '**AnythingLLM Mobile은 [Mintplex Labs](https://mintplexlabs.com)가 개발했으며, 이 회사는 Timothy Carambat가 설립했고 데스크톱 및 서버용 AnythingLLM 원본 버전도 만들었습니다.** Mintplex Labs는 2022년에 설립되었고 미국 캘리포니아주 어바인에 본사를 두고 있으며, Y Combinator 2022년 여름 배치를 거쳤고 Y Combinator, Goodwater Capital, UpHonest Capital, Orange DAO로부터 프리시드 투자를 받았습니다.',
           '데스크톱 및 서버용 AnythingLLM 대표 프로젝트 — 문서와 대화하고 사용자 정의 에이전트를 구축할 수 있는 오픈소스이자 자체 호스팅 가능한 "올인원 AI 애플리케이션" — 은 모바일 앱보다 수년 앞서 존재해 왔으며 GitHub에서 자체적으로 큰 커뮤니티를 보유하고 있습니다. 자세한 내용은 [PromptQuorum의 AnythingLLM 대 PrivateGPT 대 Open WebUI 비교 기사](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)에서 다루고 있습니다. AnythingLLM Mobile은 더 최신의 별도 React Native 코드베이스로, 동일한 워크스페이스 및 RAG 개념을 스마트폰으로 확장한 것입니다.',
         ],
         items: [
-          '기업: [Mintplex Labs](https://mintplex.com), 2022년 미국 캘리포니아주 어바인에서 Timothy Carambat가 설립.',
+          '기업: [Mintplex Labs](https://mintplexlabs.com), 2022년 미국 캘리포니아주 어바인에서 Timothy Carambat가 설립.',
           'Y Combinator 2022년 여름 배치 출신; 프리시드 투자자로는 Y Combinator, Goodwater Capital, UpHonest Capital, Orange DAO가 있습니다.',
           '함께 개발하는 제품: [데스크톱/서버용 AnythingLLM 애플리케이션](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)과 벡터 데이터베이스 관리용 오픈소스 도구인 VectorAdmin.',
           'AnythingLLM Mobile 소스코드: [github.com/Mintplex-Labs/anythingllm-mobile](https://github.com/Mintplex-Labs/anythingllm-mobile), MIT 라이선스.',

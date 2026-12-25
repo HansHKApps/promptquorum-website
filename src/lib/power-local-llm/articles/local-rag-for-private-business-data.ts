@@ -558,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GDPR Full Text (Official)](https://gdpr-info.eu/) — Complete text of the General Data Protection Regulation with article-by-article commentary.',
           '[EU AI Act Full Text](https://artificialintelligenceact.eu/) — Complete regulation text with risk classification framework.',
-          '[NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — US federal governance framework applicable to AI risk assessment.',
+          '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — US federal governance framework applicable to AI risk assessment.',
           '[BDSG-Neu (German Federal Data Protection Act)](https://www.gesetze-im-internet.de/bdsg_2018/) — German implementation of GDPR with sector-specific additions.',
           '[EDPB Guidelines on DPIA](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — European Data Protection Board guidance on when and how to conduct DPIAs.',
           '[BfDI (German Federal Commissioner for Data Protection)](https://www.bfdi.bund.de/) — German Federal Commissioner for Data Protection position papers on AI deployment.',
@@ -1181,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[DSGVO-Volltext (Offiziell)](https://gdpr-info.eu/) — Vollständiger Text der Datenschutz-Grundverordnung mit Kommentar je Artikel.',
           '[EU-AI-Act-Volltext](https://artificialintelligenceact.eu/) — Vollständiger Verordnungstext mit Risikoklassifizierungsrahmen.',
-          '[NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — US-Bundesrahmenwerk, anwendbar auf KI-Risikobewertung.',
+          '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — US-Bundesrahmenwerk, anwendbar auf KI-Risikobewertung.',
           '[BDSG-Neu (Bundesdatenschutzgesetz)](https://www.gesetze-im-internet.de/bdsg_2018/) — Deutsche Umsetzung der DSGVO mit sektorspezifischen Ergänzungen.',
           '[EDSA-Leitlinien zur DSFA](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — Leitfaden des Europäischen Datenschutzausschusses zu Anlass und Durchführung einer DSFA.',
           '[BfDI (Bundesbeauftragter für den Datenschutz)](https://www.bfdi.bund.de/) — Positionspapiere des Bundesbeauftragten zu KI-Bereitstellungen.',
@@ -1812,7 +1812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Texte intégral du RGPD (Officiel)](https://gdpr-info.eu/) — Texte complet du Règlement Général sur la Protection des Données avec commentaire article par article.',
           "[Texte intégral de l'AI Act](https://artificialintelligenceact.eu/) — Texte réglementaire complet avec cadre de classification des risques.",
-          '[NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Cadre fédéral US applicable à l\'évaluation des risques IA.',
+          '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — Cadre fédéral US applicable à l\'évaluation des risques IA.',
           '[BDSG-Neu (loi fédérale allemande)](https://www.gesetze-im-internet.de/bdsg_2018/) — Transposition allemande du RGPD avec ajouts sectoriels.',
           '[Lignes directrices EDPB sur la PIA](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — Guide du Comité européen de la protection des données sur quand et comment mener une PIA.',
           '[CNIL](https://www.cnil.fr/) : recommandations et fiches de la CNIL sur l\'IA et la protection des données.',
@@ -2434,7 +2434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GDPR全文（公式）](https://gdpr-info.eu/) — 一般データ保護規則の完全テキスト、条文ごとの注釈付き。',
           '[EU AI Act全文](https://artificialintelligenceact.eu/) — リスク分類フレームワークを含む完全な規則テキスト。',
-          '[NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — AIリスク評価に適用可能な米連邦ガバナンスフレームワーク。',
+          '[NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) — AIリスク評価に適用可能な米連邦ガバナンスフレームワーク。',
           '[BDSG-Neu（ドイツ連邦データ保護法）](https://www.gesetze-im-internet.de/bdsg_2018/) — 業界別追加を含むGDPRのドイツでの実装。',
           '[EDPBによるDPIAガイドライン](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — DPIAをいつ・どう実施するかに関する欧州データ保護理事会の指針。',
           '[METI AI事業者ガイドライン](https://www.meti.go.jp/) — 経済産業省のAIガバナンス指針、日本企業のAI展開に対するベストプラクティス。',
@@ -3065,7 +3065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GDPR 全文（官方）](https://gdpr-info.eu/) — 通用数据保护条例完整条文，含逐条注释。',
           '[欧盟 AI 法案全文](https://artificialintelligenceact.eu/) — 含风险分级框架的完整法规文本。',
-          '[NIST AI 风险管理框架](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 适用于 AI 风险评估的美国联邦治理框架。',
+          '[NIST AI 风险管理框架](https://www.nist.gov/itl/ai-risk-management-framework) — 适用于 AI 风险评估的美国联邦治理框架。',
           '[BDSG-Neu（德国联邦数据保护法）](https://www.gesetze-im-internet.de/bdsg_2018/) — 在 GDPR 基础上叠加行业规则的德国实施法。',
           '[EDPB DPIA 指南](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — 欧洲数据保护委员会关于何时与如何开展 DPIA 的指引。',
           '[中国《数据安全法》(2021)](http://www.npc.gov.cn/) — 全国人大常委会关于数据安全的基础法律，含重要数据保护与跨境传输规定。',
@@ -3694,7 +3694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Texto completo del RGPD (Oficial)](https://gdpr-info.eu/) — Texto completo del Reglamento General de Protección de Datos con comentario artículo por artículo.',
           '[Texto completo de la Ley de IA de la UE](https://artificialintelligenceact.eu/) — Texto completo del reglamento con el marco de clasificación de riesgos.',
-          '[Marco de Gestión de Riesgos de IA del NIST](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Marco de gobernanza federal de EE.UU. aplicable a la evaluación de riesgos de IA.',
+          '[Marco de Gestión de Riesgos de IA del NIST](https://www.nist.gov/itl/ai-risk-management-framework) — Marco de gobernanza federal de EE.UU. aplicable a la evaluación de riesgos de IA.',
           '[BDSG-Neu (Ley Federal Alemana de Protección de Datos)](https://www.gesetze-im-internet.de/bdsg_2018/) — Implementación alemana del RGPD con adiciones sectoriales.',
           '[Directrices del CEPD sobre EIPD](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — Orientación del Comité Europeo de Protección de Datos sobre cuándo y cómo realizar EIPDs.',
           '[BfDI (Comisionado Federal Alemán para la Protección de Datos)](https://www.bfdi.bund.de/) — Documentos de posición del Comisionado Federal Alemán para la Protección de Datos sobre despliegues de IA.',
@@ -4315,7 +4315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[GDPR 전문(공식)](https://gdpr-info.eu/) — 조항별 해설이 있는 일반 데이터 보호 규정 전문.',
           '[EU AI Act 전문](https://artificialintelligenceact.eu/) — 위험 분류 프레임워크가 포함된 규정 전문.',
-          '[NIST AI 위험 관리 프레임워크](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — AI 위험 평가에 적용 가능한 미국 연방 거버넌스 프레임워크.',
+          '[NIST AI 위험 관리 프레임워크](https://www.nist.gov/itl/ai-risk-management-framework) — AI 위험 평가에 적용 가능한 미국 연방 거버넌스 프레임워크.',
           '[BDSG-Neu (독일 연방 데이터 보호법)](https://www.gesetze-im-internet.de/bdsg_2018/) — 섹터별 추가 사항이 있는 독일의 GDPR 이행법.',
           '[EDPB DPIA 가이드라인](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — DPIA를 언제, 어떻게 수행할지에 대한 유럽 데이터 보호 이사회 지침.',
           '[BfDI (독일 연방 데이터 보호 감독관)](https://www.bfdi.bund.de/) — AI 배포에 관한 독일 연방 데이터 보호 감독관의 입장 문서.',
@@ -4938,7 +4938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Texto completo do GDPR (Oficial)](https://gdpr-info.eu/) — Texto completo do Regulamento Geral de Proteção de Dados com comentário artigo por artigo.',
           '[Texto completo do Regulamento de IA da UE](https://artificialintelligenceact.eu/) — Texto completo do regulamento com o marco de classificação de riscos.',
-          '[Marco de Gestão de Riscos de IA do NIST](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Marco de governança federal dos EUA aplicável à avaliação de riscos de IA.',
+          '[Marco de Gestão de Riscos de IA do NIST](https://www.nist.gov/itl/ai-risk-management-framework) — Marco de governança federal dos EUA aplicável à avaliação de riscos de IA.',
           '[BDSG-Neu (Lei Federal Alemã de Proteção de Dados)](https://www.gesetze-im-internet.de/bdsg_2018/) — Implementação alemã do GDPR com adições setoriais.',
           '[Diretrizes do EDPB sobre DPIA](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — Orientação do Comitê Europeu de Proteção de Dados sobre quando e como realizar DPIAs.',
           '[BfDI (Comissário Federal Alemão para a Proteção de Dados)](https://www.bfdi.bund.de/) — Documentos de posição do Comissário Federal Alemão para a Proteção de Dados sobre implantações de IA.',
@@ -5559,7 +5559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[النص الكامل لـ GDPR (الرسمي)](https://gdpr-info.eu/) — النص الكامل للائحة العامة لحماية البيانات مع تعليق مادة بمادة.',
           '[النص الكامل لقانون الذكاء الاصطناعي للاتحاد الأوروبي](https://artificialintelligenceact.eu/) — النص الكامل للائحة مع إطار تصنيف المخاطر.',
-          '[إطار إدارة مخاطر الذكاء الاصطناعي من NIST](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — إطار حوكمة اتحادي أمريكي قابل للتطبيق على تقييم مخاطر الذكاء الاصطناعي.',
+          '[إطار إدارة مخاطر الذكاء الاصطناعي من NIST](https://www.nist.gov/itl/ai-risk-management-framework) — إطار حوكمة اتحادي أمريكي قابل للتطبيق على تقييم مخاطر الذكاء الاصطناعي.',
           '[BDSG-Neu (القانون الاتحادي الألماني لحماية البيانات)](https://www.gesetze-im-internet.de/bdsg_2018/) — التطبيق الألماني لـ GDPR مع إضافات قطاعية.',
           '[إرشادات EDPB بشأن تقييم الأثر](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-data-protection-impact-assessment-and-determining_en) — توجيهات المجلس الأوروبي لحماية البيانات حول متى وكيف يُجرى تقييم الأثر.',
           '[BfDI (المفوّض الاتحادي الألماني لحماية البيانات)](https://www.bfdi.bund.de/) — وثائق مواقف المفوّض الاتحادي الألماني لحماية البيانات بشأن عمليات نشر الذكاء الاصطناعي.',

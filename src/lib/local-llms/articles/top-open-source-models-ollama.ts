@@ -3723,7 +3723,7 @@ schema: {
             '[Ollama官方库](https://ollama.ai/library)----所有支持的模型和下载命令',
             '[OpenCompass](https://opencompass.org/)----第三方基准榜单',
             '[DeepSeek-R1研究论文](https://arxiv.org/abs/2501.12948)----推理模型技术细节',
-            '[Qwen2.5开源发布博客](https://qwenlm.github.io/blog/qwen2-5-opensource/)----Qwen模型系列与性能说明',
+            '[Qwen2.5开源发布博客](https://qwenlm.github.io/blog/qwen2.5/)----Qwen模型系列与性能说明',
           ],
         },
       },

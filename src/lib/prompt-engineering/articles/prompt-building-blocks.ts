@@ -456,7 +456,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Sources & Further Reading',
           items: [
             '[Crafting Effective Prompts: Guidelines and Best Practices — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — Official prompt engineering guidance from OpenAI, including best practices for role-based and structured prompts.',
-            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — Security implications of unstructured prompts and recommendations for constraints.',
+            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — Security implications of unstructured prompts and recommendations for constraints.',
             '[A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al., 2023](https://arxiv.org/abs/2302.11382) — Comprehensive catalog of prompt design patterns including structured and role-based techniques directly applicable to the 5-block model.',
             '[Prompt Engineering — Claude Documentation — Anthropic](https://docs.anthropic.com/) — System prompt best practices, structured outputs, and caching strategies for production pipelines.',
             '[Structured Outputs — Responses API — OpenAI](https://platform.openai.com/docs/) — API-level output format enforcement that constrains JSON to your schema in supported modes.',
@@ -914,7 +914,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Quellenangaben & Weiterführendes',
           items: [
             '[Crafting Effective Prompts: Guidelines and Best Practices — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — Offizielle Prompt-Engineering-Anleitung von OpenAI, einschließlich Best Practices für rollenbasierte und strukturierte Prompts.',
-            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — Sicherheitsimplikationen unstrukturierter Prompts und Empfehlungen für Einschränkungen.',
+            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — Sicherheitsimplikationen unstrukturierter Prompts und Empfehlungen für Einschränkungen.',
             '[A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al., 2023](https://arxiv.org/abs/2302.11382) — Umfassender Katalog von Prompt-Design-Mustern, einschließlich strukturierter und rollenbasierter Techniken, die direkt auf das Fünf-Bausteine-Modell anwendbar sind.',
             '[Prompt Engineering — Claude Documentation — Anthropic](https://docs.anthropic.com/) — System-Prompt-Best-Practices, strukturierte Ausgaben und Caching-Strategien für Produktions-Pipelines.',
             '[Structured Outputs — Responses API — OpenAI](https://platform.openai.com/docs/) — API-seitige Formatvorgabe, die JSON in unterstützten Modi an Ihr Schema bindet.',
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Fuentes y lecturas adicionales',
           items: [
             '[Crafting Effective Prompts: Guidelines and Best Practices — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — Guía oficial de prompt engineering de OpenAI, incluyendo mejores prácticas para prompts basados en roles y estructurados.',
-            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — Implicaciones de seguridad de los prompts no estructurados y recomendaciones de restricciones.',
+            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — Implicaciones de seguridad de los prompts no estructurados y recomendaciones de restricciones.',
             '[A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al., 2023](https://arxiv.org/abs/2302.11382) — Catálogo completo de patrones de diseño de prompts, incluyendo técnicas estructuradas y basadas en roles directamente aplicables al modelo de cinco bloques.',
           ],
         },
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'المصادر والقراءات الإضافية',
           items: [
             '[Crafting Effective Prompts: Guidelines and Best Practices — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — الدليل الرسمي لهندسة البرومبت من OpenAI، بما يشمل أفضل الممارسات للبرومبتات القائمة على الأدوار والبرومبتات المنظمة.',
-            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — الآثار الأمنية للبرومبتات غير المنظمة وتوصيات القيود.',
+            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — الآثار الأمنية للبرومبتات غير المنظمة وتوصيات القيود.',
             '[A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al., 2023](https://arxiv.org/abs/2302.11382) — كتالوج شامل لأنماط تصميم البرومبتات، بما يشمل تقنيات منظمة وقائمة على الأدوار قابلة للتطبيق مباشرة على نموذج المكونات الخمسة.',
           ],
         },
@@ -1945,7 +1945,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Fontes e leituras adicionais',
           items: [
             '[Crafting Effective Prompts: Guidelines and Best Practices — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — Guia oficial de prompt engineering da OpenAI, incluindo melhores práticas para prompts baseados em papéis e estruturados.',
-            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — Implicações de segurança dos prompts não estruturados e recomendações de restrições.',
+            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — Implicações de segurança dos prompts não estruturados e recomendações de restrições.',
             '[A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al., 2023](https://arxiv.org/abs/2302.11382) — Catálogo abrangente de padrões de design de prompts, incluindo técnicas estruturadas e baseadas em papéis diretamente aplicáveis ao modelo de cinco blocos.',
           ],
         },
@@ -2373,7 +2373,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Sources et références',
           items: [
             '[Crafting Effective Prompts: Guidelines and Best Practices — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — Guide officiel d\'ingénierie de prompts d\'OpenAI, incluant les bonnes pratiques pour les prompts basés sur rôles et structurés.',
-            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — Implications de sécurité des prompts non structurés et recommandations pour les contraintes.',
+            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — Implications de sécurité des prompts non structurés et recommandations pour les contraintes.',
             '[A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al., 2023](https://arxiv.org/abs/2302.11382) — Catalogue complet des motifs de conception de prompts, incluant les techniques structurées et basées sur rôles directement applicables au modèle des 5 éléments.',
           ],
         },
@@ -2813,7 +2813,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ソースと参考資料',
           items: [
             '[Crafting Effective Prompts: Guidelines and Best Practices — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — OpenAI 公式プロンプトエンジニアリングガイド。役割ベースおよび構造化プロンプトのベストプラクティスを含む。',
-            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — 非構造化プロンプトのセキュリティ影響。制約の推奨。',
+            '[Prompt Injection Threats & Mitigations — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — 非構造化プロンプトのセキュリティ影響。制約の推奨。',
             '[A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT — White et al., 2023](https://arxiv.org/abs/2302.11382) — プロンプト設計パターンの総合カタログ。5つの構成要素モデルに直接適用可能な構造化および役割ベースの技法。',
           ],
         },
@@ -3532,7 +3532,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '출처 및 추가 읽을거리',
           items: [
             '[효과적인 프롬프트 작성: 가이드라인 및 모범 사례 — OpenAI](https://platform.openai.com/docs/guides/prompt-engineering) — 역할 기반 및 구조화된 프롬프트에 대한 모범 사례를 포함한 OpenAI의 공식 프롬프트 엔지니어링 가이드.',
-            '[프롬프트 인젝션 위협 및 완화 — OWASP](https://owasp.org/www-community/attacks/Prompt_Injection) — 비구조화된 프롬프트의 보안 함의와 제약 조건에 대한 권장 사항.',
+            '[프롬프트 인젝션 위협 및 완화 — OWASP](https://owasp.org/www-community/attacks/PromptInjection) — 비구조화된 프롬프트의 보안 함의와 제약 조건에 대한 권장 사항.',
             '[ChatGPT를 통한 프롬프트 엔지니어링 향상을 위한 프롬프트 패턴 카탈로그 — White 외, 2023](https://arxiv.org/abs/2302.11382) — 5블록 모델에 직접 적용 가능한 구조화 및 역할 기반 기법을 포함한 포괄적인 프롬프트 디자인 패턴 카탈로그.',
             '[프롬프트 엔지니어링 — Claude 문서 — Anthropic](https://docs.anthropic.com/) — 프로덕션 파이프라인을 위한 시스템 프롬프트 모범 사례, 구조화된 출력, 캐싱 전략.',
             '[구조화된 출력 — Responses API — OpenAI](https://platform.openai.com/docs/) — 지원되는 모드에서 JSON을 스키마에 맞게 제한하는 API 수준 출력 형식 적용.',

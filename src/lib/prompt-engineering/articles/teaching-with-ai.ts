@@ -1804,7 +1804,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         description: 'Ensaio de Harvard: um tutor de IA mais que dobrou o ganho mediano em um curso de física. Ferramentas, prompt de 5 partes e regras para escolas.',
         datePublished: '2026-03-23',
         dateModified: '2026-12-13',
-        url: 'https://www.promptquorum.com/pt/prompt-engineering/teaching-with-ai-tools-guide-2026',
+        url: 'https://www.promptquorum.com/pt/prompt-engineering/teaching-with-ai',
         inLanguage: 'pt-BR',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },

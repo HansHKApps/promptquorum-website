@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AI Review: Local AI Character Chat and Roleplay',
     seoTitle: 'Backyard AI Review: Local Roleplay & Character Chat',
     intro:
-      "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
+      "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog), and [its docs](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
     metaDescription:
       "Backyard AI has shut down: desktop apps deprecated in June 2025, data download window closed in November 2026. See alternatives for local roleplay.",
     twitterDescription:
@@ -46,12 +46,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16 GB VRAM gaming GPU', 'RTX 4090 24 GB', 'Apple Silicon 36 GB+ unified memory'],
     leadAnswerBlock:
-      "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
+      "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog), and [its docs](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
+          "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog), and [its docs](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
         bullets: [
           "Backyard AI has shut down and is no longer an option for new users.",
           "The desktop apps were deprecated on 25 June 2025.",
@@ -299,7 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is Backyard AI free?',
-            a: "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
+            a: "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog), and [its docs](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
           },
           {
             q: 'What was Backyard AI called before?',
@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://backyard.ai/changelog), and [its docs](https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
+          "⚠️ **Backyard AI has shut down. Do not choose it for a new setup.** The company [deprecated its desktop apps on 25 June 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog), and [its docs](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) told users to download their data before 6 November 2026; [backyard.ai](https://backyard.ai/) says that window has closed. The rest of this review describes the product as it was.",
       },
       sources: {
         id: 'sources',
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard-AI-Rezension: Lokaler KI-Charakter-Chat und Rollenspiel',
     seoTitle: 'Backyard-AI-Rezension: Lokales Rollenspiel & Charakter-Chat',
     intro:
-      "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
+      "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); laut [Dokumentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
     metaDescription:
       "Backyard AI wurde eingestellt: Desktop-Apps seit Juni 2025 abgekündigt, Frist zum Datendownload im November 2026 abgelaufen. Alternativen für lokales Rollenspiel.",
     twitterDescription:
@@ -407,12 +407,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16 GB VRAM Gaming-GPU', 'RTX 4090 24 GB', 'Apple Silicon 36 GB+ Unified Memory'],
     leadAnswerBlock:
-      "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
+      "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); laut [Dokumentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
+          "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); laut [Dokumentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
         bullets: [
           "Backyard AI wurde eingestellt und ist für neue Nutzer keine Option mehr.",
           "Die Desktop-Apps wurden am 25. Juni 2025 abgekündigt.",
@@ -673,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist Backyard AI kostenlos?',
-            a: "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
+            a: "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); laut [Dokumentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
           },
           {
             q: 'Wie hieß Backyard AI vorher?',
@@ -717,7 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://backyard.ai/changelog); laut [Dokumentation](https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
+          "⚠️ **Backyard AI wurde eingestellt. Wählen Sie es nicht für ein neues Setup.** Der Anbieter hat [seine Desktop-Apps am 25. Juni 2025 abgekündigt](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); laut [Dokumentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) mussten Nutzer ihre Daten vor dem 6. November 2026 herunterladen, und [backyard.ai](https://backyard.ai/) meldet, dass diese Frist abgelaufen ist. Der Rest dieses Tests beschreibt das Produkt, wie es war.",
       },
       sources: {
         id: 'sources',
@@ -754,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análisis de Backyard AI: Chat de Personajes IA y Roleplay Local',
     seoTitle: 'Backyard AI: Roleplay Local y Chat de Personajes',
     intro:
-      "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
+      "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [su documentación](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
     metaDescription:
       "Backyard AI ha cerrado: apps de escritorio sin soporte desde junio de 2025 y plazo de descarga de datos terminado en noviembre de 2026. Alternativas para roleplay local.",
     twitterDescription:
@@ -781,12 +781,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['GPU gaming 16 GB VRAM', 'RTX 4090 24 GB', 'Apple Silicon 36 GB+ memoria unificada'],
     leadAnswerBlock:
-      "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
+      "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [su documentación](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
+          "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [su documentación](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
         bullets: [
           "Backyard AI ha cerrado y ya no es una opción para nuevos usuarios.",
           "Las apps de escritorio dejaron de tener soporte el 25 de junio de 2025.",
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es gratis Backyard AI?',
-            a: "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
+            a: "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [su documentación](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
           },
           {
             q: '¿Cómo se llamaba antes Backyard AI?',
@@ -1091,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://backyard.ai/changelog); [su documentación](https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
+          "⚠️ **Backyard AI ha cerrado. No lo elijas para una instalación nueva.** La empresa [dejó de dar soporte a sus apps de escritorio el 25 de junio de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [su documentación](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedía descargar los datos antes del 6 de noviembre de 2026, y [backyard.ai](https://backyard.ai/) indica que ese plazo ya terminó. El resto de este análisis describe el producto tal como era.",
       },
       sources: {
         id: 'sources',
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis sur Backyard AI: chat de personnages IA et roleplay local',
     seoTitle: 'Backyard AI: roleplay local et chat de personnages',
     intro:
-      "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
+      "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog) ; [sa documentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
     metaDescription:
       "Backyard AI a fermé : applications de bureau abandonnées en juin 2025, délai de téléchargement des données clos en novembre 2026. Les alternatives pour le roleplay local.",
     twitterDescription:
@@ -1155,12 +1155,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['GPU gaming 16 Go VRAM', 'RTX 4090 24 Go', 'Apple Silicon 36 Go+ mémoire unifiée'],
     leadAnswerBlock:
-      "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
+      "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog) ; [sa documentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
+          "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog) ; [sa documentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
         bullets: [
           "Backyard AI a fermé et n'est plus une option pour les nouveaux utilisateurs.",
           "Les applications de bureau ont été abandonnées le 25 juin 2025.",
@@ -1421,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AI est-elle gratuite ?',
-            a: "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
+            a: "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog) ; [sa documentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
           },
           {
             q: 'Comment s\'appelait Backyard AI avant ?',
@@ -1465,7 +1465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://backyard.ai/changelog) ; [sa documentation](https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
+          "⚠️ **Backyard AI a fermé. Ne le choisissez pas pour une nouvelle installation.** L'éditeur a [abandonné ses applications de bureau le 25 juin 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog) ; [sa documentation](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) demandait de télécharger ses données avant le 6 novembre 2026, et [backyard.ai](https://backyard.ai/) indique que ce délai est passé. La suite de ce test décrit le produit tel qu'il était.",
       },
       sources: {
         id: 'sources',
@@ -1502,7 +1502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AIレビュー:ローカルAIキャラクターチャットとロールプレイ',
     seoTitle: 'Backyard AI レビュー:ローカルロールプレイとキャラクターチャット',
     intro:
-      "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
+      "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)しました。[公式ドキュメント](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
     metaDescription:
       "Backyard AIはサービス終了。デスクトップアプリは2025年6月に非推奨化され、データのダウンロード受付も2026年11月に終了しました。ローカルロールプレイの代替を紹介します。",
     twitterDescription:
@@ -1529,12 +1529,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16GB VRAMのゲーミングGPU', 'RTX 4090 24GB', 'Apple Silicon 36GB以上のユニファイドメモリ'],
     leadAnswerBlock:
-      "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
+      "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)しました。[公式ドキュメント](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
+          "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)しました。[公式ドキュメント](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
         bullets: [
           "Backyard AIはサービスを終了し、新規ユーザーは利用できません。",
           "デスクトップアプリは2025年6月25日に非推奨になりました。",
@@ -1795,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AIは無料ですか?',
-            a: "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
+            a: "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)しました。[公式ドキュメント](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
           },
           {
             q: 'Backyard AIの旧名は何ですか?',
@@ -1839,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://backyard.ai/changelog)しました。[公式ドキュメント](https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
+          "⚠️ **Backyard AIはサービスを終了しました。新しく使い始める対象にはできません。** 運営会社は[2025年6月25日にデスクトップアプリを非推奨化](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)しました。[公式ドキュメント](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)は2026年11月6日より前のデータダウンロードを求めており、[backyard.ai](https://backyard.ai/)はその受付が終了したと案内しています。以下のレビューは当時の製品を説明したものです。",
       },
       sources: {
         id: 'sources',
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AI评测:本地AI角色聊天与角色扮演',
     seoTitle: 'Backyard AI 评测:本地角色扮演与角色聊天',
     intro:
-      "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
+      "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)；[官方文档](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
     metaDescription:
       "Backyard AI 已停止服务：桌面应用于 2025年6月弃用，数据下载期限已于 2026年11月结束。附本地角色扮演替代方案。",
     twitterDescription:
@@ -1903,12 +1903,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16GB显存游戏GPU', 'RTX 4090 24GB', 'Apple Silicon 36GB以上统一内存'],
     leadAnswerBlock:
-      "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
+      "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)；[官方文档](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
+          "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)；[官方文档](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
         bullets: [
           "Backyard AI 已停止服务，新用户无法再选用。",
           "桌面应用已于 2025年6月25日弃用。",
@@ -2169,7 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AI是免费的吗?',
-            a: "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
+            a: "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)；[官方文档](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
           },
           {
             q: 'Backyard AI以前叫什么名字?',
@@ -2213,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://backyard.ai/changelog)；[官方文档](https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
+          "⚠️ **Backyard AI 已停止服务，请不要再将它用于新的部署。** 该公司[于 2025年6月25日弃用桌面应用](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)；[官方文档](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)要求用户在 2026年11月6日之前下载数据，[backyard.ai](https://backyard.ai/) 表示该期限已过。以下评测描述的是该产品停服前的情况。",
       },
       sources: {
         id: 'sources',
@@ -2250,7 +2250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do Backyard AI: Chat de Personagens IA e Roleplay Local',
     seoTitle: 'Backyard AI: Roleplay Local e Chat de Personagens',
     intro:
-      "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
+      "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [a documentação](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
     metaDescription:
       "O Backyard AI foi encerrado: apps de desktop descontinuados em junho de 2025 e prazo para baixar dados encerrado em novembro de 2026. Alternativas para roleplay local.",
     twitterDescription:
@@ -2277,12 +2277,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['GPU gamer com 16 GB de VRAM', 'RTX 4090 24 GB', 'Apple Silicon com 36 GB+ de memória unificada'],
     leadAnswerBlock:
-      "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
+      "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [a documentação](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
+          "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [a documentação](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
         bullets: [
           "O Backyard AI foi encerrado e não é mais uma opção para novos usuários.",
           "Os apps de desktop foram descontinuados em 25 de junho de 2025.",
@@ -2543,7 +2543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Backyard AI é gratuito?',
-            a: "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
+            a: "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [a documentação](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
           },
           {
             q: 'Como o Backyard AI se chamava antes?',
@@ -2587,7 +2587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://backyard.ai/changelog); [a documentação](https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
+          "⚠️ **O Backyard AI foi encerrado. Não o escolha para uma instalação nova.** A empresa [descontinuou os apps de desktop em 25 de junho de 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog); [a documentação](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) pedia que os dados fossem baixados antes de 6 de novembro de 2026, e o [backyard.ai](https://backyard.ai/) informa que esse prazo acabou. O restante desta análise descreve o produto como ele era.",
       },
       sources: {
         id: 'sources',
@@ -2624,7 +2624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة Backyard AI: محادثة الشخصيات بالذكاء الاصطناعي ولعب الأدوار محلياً',
     seoTitle: 'مراجعة Backyard AI: لعب الأدوار المحلي ومحادثة الشخصيات',
     intro:
-      "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
+      "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)، وطلبت [وثائقها](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
     metaDescription:
       "توقفت خدمة Backyard AI: أُوقف دعم تطبيقات سطح المكتب في يونيو 2025 وانتهت مهلة تنزيل البيانات في نوفمبر 2026. إليك بدائل لعب الأدوار محليًا.",
     twitterDescription:
@@ -2651,12 +2651,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['بطاقة رسومات ألعاب بذاكرة VRAM سعة 16 GB', 'RTX 4090 24 GB', 'Apple Silicon بذاكرة موحدة 36 GB فأكثر'],
     leadAnswerBlock:
-      "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
+      "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)، وطلبت [وثائقها](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
+          "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)، وطلبت [وثائقها](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
         bullets: [
           "توقفت خدمة Backyard AI ولم تعد خيارًا للمستخدمين الجدد.",
           "أُوقف دعم تطبيقات سطح المكتب في 25 يونيو 2025.",
@@ -2917,7 +2917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل Backyard AI مجاني؟',
-            a: "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
+            a: "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)، وطلبت [وثائقها](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
           },
           {
             q: 'ما الاسم السابق لـ Backyard AI؟',
@@ -2961,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://backyard.ai/changelog)، وطلبت [وثائقها](https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
+          "⚠️ **توقفت خدمة Backyard AI، فلا تختره لإعداد جديد.** [أوقفت الشركة دعم تطبيقات سطح المكتب في 25 يونيو 2025](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)، وطلبت [وثائقها](https://web.archive.org/web/20250108232037/https://backyard.ai/docs) تنزيل البيانات قبل 6 نوفمبر 2026، ويذكر [backyard.ai](https://backyard.ai/) أن هذه المهلة انتهت. تصف بقية المراجعة المنتج كما كان.",
       },
       sources: {
         id: 'sources',
@@ -2998,7 +2998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Backyard AI 리뷰: 로컬 AI 캐릭터 채팅과 롤플레이',
     seoTitle: 'Backyard AI 리뷰: 로컬 롤플레이와 캐릭터 채팅',
     intro:
-      "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
+      "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)했고, [공식 문서](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
     metaDescription:
       "Backyard AI 서비스 종료: 데스크톱 앱은 2025년 6월 지원이 중단되었고 데이터 다운로드 기간도 2026년 11월에 끝났습니다. 로컬 롤플레이 대안을 확인하세요.",
     twitterDescription:
@@ -3025,12 +3025,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Fimbulvetr 10.7B', 'Llama 3.1 Instruct 8B', 'Mythomax-Kimiko 13B', 'Llama 3 Stheno V3.3', 'Chunky Lemon Cookie 11B', 'Llama 3 Jamet MK.V Blackroot 8B', 'Midnight Rose 70B', 'Magnum 72B', 'Psyonic-Cetacean Ultra 20B'],
     current_hardware_mentioned: ['16GB VRAM 게이밍 GPU', 'RTX 4090 24GB', 'Apple Silicon 36GB 이상 통합 메모리'],
     leadAnswerBlock:
-      "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
+      "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)했고, [공식 문서](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
     quickAnswerTop: {
       en: {
         question: 'Should I use Backyard AI for local roleplay and character chat?',
         answer:
-          "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
+          "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)했고, [공식 문서](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
         bullets: [
           "Backyard AI는 서비스를 종료해 신규 사용자가 선택할 수 없습니다.",
           "데스크톱 앱은 2025년 6월 25일 지원이 중단되었습니다.",
@@ -3291,7 +3291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Backyard AI는 무료입니까?',
-            a: "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
+            a: "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)했고, [공식 문서](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
           },
           {
             q: 'Backyard AI의 이전 이름은 무엇입니까?',
@@ -3335,7 +3335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://backyard.ai/changelog)했고, [공식 문서](https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
+          "⚠️ **Backyard AI는 서비스를 종료했습니다. 새로 설치할 대상으로 선택하지 마세요.** 회사는 [2025년 6월 25일 데스크톱 앱 지원을 중단](https://web.archive.org/web/20251107235432/https://backyard.ai/changelog)했고, [공식 문서](https://web.archive.org/web/20250108232037/https://backyard.ai/docs)는 2026년 11월 6일 전에 데이터를 내려받으라고 안내했으며, [backyard.ai](https://backyard.ai/)는 그 기간이 끝났다고 밝힙니다. 아래 리뷰는 종료 전의 제품을 설명합니다.",
       },
       sources: {
         id: 'sources',

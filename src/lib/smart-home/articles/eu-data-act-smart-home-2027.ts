@@ -115,7 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'This design obligation applies only to products and related services placed on the market after that date; devices already sold fall under the access-on-request rights that have applied since September 12, 2025.',
           'Sellers must also tell you before purchase what data the product generates and how to access it (Article 3(2)–(3)).',
           'Home Assistant: the Data Act does not require any manufacturer to ship a local API or a Home Assistant integration. It gives you a right to the data and to have it passed to a third party you choose. Whether a given brand offers a usable export is device-specific — check its documentation. Local-first setups built on open local protocols do not depend on this right.',
-          "Changes to the Data Act proposed in the Digital Omnibus are not law: on 19 December 2026 the European Parliament's [procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) still showed a committee decision pending.",
+          "Changes to the Data Act proposed in the Digital Omnibus are not law: on 19 December 2026 the European Parliament's [procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD)) still showed a committee decision pending.",
         ],
       },
       limits: {
@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Regulation (EU) 2023/2854 (Data Act), official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[European Commission: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[European Parliament: Digital Omnibus procedure file 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[European Parliament: Digital Omnibus procedure file 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Diese Designpflicht gilt nur für Produkte und verbundene Dienste, die nach diesem Datum in Verkehr gebracht werden; bereits verkaufte Geräte fallen unter die Zugangsrechte auf Anfrage, die seit dem 12. September 2025 gelten.',
           'Verkäufer müssen dich außerdem vor dem Kauf informieren, welche Daten das Produkt erzeugt und wie du darauf zugreifen kannst (Artikel 3 Absätze 2–3).',
           'Home Assistant: Der Data Act verpflichtet keinen Hersteller, eine lokale API oder eine Home-Assistant-Integration bereitzustellen. Er gibt dir ein Recht auf die Daten und darauf, sie an einen Dritten deiner Wahl weitergeben zu lassen. Ob eine Marke einen brauchbaren Export anbietet, hängt vom Gerät ab — prüfe die Dokumentation. Lokal-first-Setups auf offenen lokalen Protokollen sind von diesem Recht nicht abhängig.',
-          "Die im Digital Omnibus vorgeschlagenen Änderungen am Data Act sind kein geltendes Recht: Mit Stand 19. Dezember 2026 weist die [Verfahrensakte](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) des Europäischen Parlaments noch eine ausstehende Ausschussentscheidung aus.",
+          "Die im Digital Omnibus vorgeschlagenen Änderungen am Data Act sind kein geltendes Recht: Mit Stand 19. Dezember 2026 weist die [Verfahrensakte](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD)) des Europäischen Parlaments noch eine ausstehende Ausschussentscheidung aus.",
         ],
       },
       limits: {
@@ -376,7 +376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Verordnung (EU) 2023/2854 (Data Act), amtlicher Text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[Europäische Kommission: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[Europäisches Parlament: Verfahrensakte 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[Europäisches Parlament: Verfahrensakte 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
           "[Bundesnetzagentur: zuständige Behörde für den Data Act](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260530_DA.html)",
         ],
       },
@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cette obligation de conception ne vaut que pour les produits et services connexes mis sur le marché après cette date ; les appareils déjà vendus relèvent des droits d\'accès sur demande applicables depuis le 12 septembre 2025.',
           'Les vendeurs doivent aussi vous indiquer avant l\'achat quelles données le produit génère et comment y accéder (article 3, paragraphes 2 et 3).',
           'Home Assistant : le Data Act n\'oblige aucun fabricant à fournir une API locale ou une intégration Home Assistant. Il vous donne un droit sur les données et celui de les faire transmettre à un tiers de votre choix. La disponibilité d\'un export exploitable dépend de l\'appareil — consultez sa documentation. Les installations local-first reposant sur des protocoles locaux ouverts ne dépendent pas de ce droit.',
-          "Les modifications du Data Act proposées dans le Digital Omnibus ne sont pas du droit en vigueur : au 19 décembre 2026, le [dossier de procédure](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) du Parlement européen indique toujours une décision en commission en attente.",
+          "Les modifications du Data Act proposées dans le Digital Omnibus ne sont pas du droit en vigueur : au 19 décembre 2026, le [dossier de procédure](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD)) du Parlement européen indique toujours une décision en commission en attente.",
         ],
       },
       limits: {
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Règlement (UE) 2023/2854 (Data Act), texte officiel](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[Commission européenne : Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[Parlement européen : dossier 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[Parlement européen : dossier 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {
@@ -710,7 +710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'この設計義務は、同日以降に市場に投入された製品および関連サービスにのみ適用されます。すでに販売された機器には、2025年9月12日から適用されている請求ベースのアクセス権が適用されます。',
           '販売者は購入前に、製品がどのようなデータを生成し、どのようにアクセスできるかを通知する必要があります(第3条第2項・第3項)。',
           'Home Assistant:Data Actは、メーカーにローカルAPIやHome Assistant連携の提供を義務付けるものではありません。データへの権利と、自分が選んだ第三者へデータを渡させる権利を与えるものです。使いやすいエクスポートが提供されるかは機器ごとに異なるため、ドキュメントを確認してください。オープンなローカルプロトコルに基づくローカルファーストの構成は、この権利に依存しません。',
-          "Digital Omnibusで提案されたData Actの改正は現行法ではありません。2026年12月19日時点で、欧州議会の[手続きファイル](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))では委員会の決定がまだ出ていません。",
+          "Digital Omnibusで提案されたData Actの改正は現行法ではありません。2026年12月19日時点で、欧州議会の[手続きファイル](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))では委員会の決定がまだ出ていません。",
         ],
       },
       limits: {
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[規則(EU) 2023/2854（データ法）公式テキスト](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[欧州委員会：Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[欧州議会：手続き2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[欧州議会：手続き2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '该设计义务仅适用于该日期之后投放市场的产品和相关服务;已售出的设备适用自2025年9月12日起生效的按请求获取数据的权利。',
           '卖家还必须在购买前告知您产品会产生哪些数据以及如何获取(第3条第2款和第3款)。',
           'Home Assistant:《数据法案》并不强制制造商提供本地API或Home Assistant集成。它赋予您获取数据的权利,以及要求将数据交给您指定的第三方的权利。某个品牌是否提供可用的导出功能因设备而异,请查阅其文档。基于开放本地协议的本地优先方案并不依赖这项权利。',
-          "Digital Omnibus 中提出的《数据法案》修订尚不是现行法律:截至2026年12月19日,欧洲议会的[程序档案](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))仍显示委员会决定待定。",
+          "Digital Omnibus 中提出的《数据法案》修订尚不是现行法律:截至2026年12月19日,欧洲议会的[程序档案](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))仍显示委员会决定待定。",
         ],
       },
       limits: {
@@ -971,7 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[(EU) 2023/2854号法规（数据法案）官方文本](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[欧盟委员会：Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[欧洲议会：程序 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[欧洲议会：程序 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {
@@ -1106,7 +1106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Esta obligación de diseño solo se aplica a productos y servicios relacionados comercializados después de esa fecha; los dispositivos ya vendidos se rigen por los derechos de acceso bajo petición vigentes desde el 12 de septiembre de 2025.',
           'Los vendedores también deben informarte antes de la compra de qué datos genera el producto y cómo acceder a ellos (artículo 3, apartados 2 y 3).',
           'Home Assistant: la Data Act no obliga a ningún fabricante a ofrecer una API local ni una integración con Home Assistant. Te da derecho a los datos y a que se transmitan a un tercero de tu elección. Que una marca ofrezca una exportación utilizable depende del dispositivo: consulta su documentación. Las instalaciones local-first basadas en protocolos locales abiertos no dependen de este derecho.',
-          "Los cambios a la Ley de Datos propuestos en el Digital Omnibus no son derecho vigente: a 19 de diciembre de 2026, el [expediente de procedimiento](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) del Parlamento Europeo sigue mostrando pendiente la decisión en comisión.",
+          "Los cambios a la Ley de Datos propuestos en el Digital Omnibus no son derecho vigente: a 19 de diciembre de 2026, el [expediente de procedimiento](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD)) del Parlamento Europeo sigue mostrando pendiente la decisión en comisión.",
         ],
       },
       limits: {
@@ -1169,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Reglamento (UE) 2023/2854 (Ley de Datos), texto oficial](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[Comisión Europea: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[Parlamento Europeo: expediente 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[Parlamento Europeo: expediente 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {
@@ -1304,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Essa obrigação de design vale apenas para produtos e serviços relacionados colocados no mercado após essa data; os dispositivos já vendidos estão sujeitos aos direitos de acesso mediante solicitação, em vigor desde 12 de setembro de 2025.',
           'Os vendedores também precisam informar você, antes da compra, quais dados o produto gera e como acessá-los (artigo 3, itens 2 e 3).',
           'Home Assistant: o Data Act não obriga nenhum fabricante a oferecer uma API local ou uma integração com o Home Assistant. Ele dá a você o direito aos dados e a que sejam repassados a um terceiro de sua escolha. Se uma marca oferece uma exportação utilizável depende do dispositivo — consulte a documentação. Configurações local-first baseadas em protocolos locais abertos não dependem desse direito.',
-          "As mudanças na Lei de Dados propostas no Digital Omnibus não são lei em vigor: em 19 de dezembro de 2026, o [dossiê do processo](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) no Parlamento Europeu ainda indica decisão de comissão pendente.",
+          "As mudanças na Lei de Dados propostas no Digital Omnibus não são lei em vigor: em 19 de dezembro de 2026, o [dossiê do processo](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD)) no Parlamento Europeu ainda indica decisão de comissão pendente.",
         ],
       },
       limits: {
@@ -1367,7 +1367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Regulamento (UE) 2023/2854 (Lei de Dados), texto oficial](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[Comissão Europeia: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[Parlamento Europeu: processo 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[Parlamento Europeu: processo 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {
@@ -1502,7 +1502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ينطبق هذا الالتزام التصميمي فقط على المنتجات والخدمات ذات الصلة المطروحة في السوق بعد هذا التاريخ؛ أما الأجهزة المباعة بالفعل فتخضع لحقوق الوصول عند الطلب السارية منذ 12 سبتمبر 2025.',
           'يجب على البائعين أيضًا إبلاغك قبل الشراء بالبيانات التي ينتجها المنتج وكيفية الوصول إليها (المادة 3(2)–(3)).',
           'Home Assistant: لا يُلزم Data Act أي شركة مصنّعة بتوفير واجهة API محلية أو تكامل مع Home Assistant. إنه يمنحك حقًا في البيانات وفي إتاحتها لطرف ثالث تختاره. أما توفّر تصدير قابل للاستخدام فيختلف من جهاز إلى آخر — راجع وثائق الجهاز. الإعدادات المحلية أولًا القائمة على بروتوكولات محلية مفتوحة لا تعتمد على هذا الحق.',
-          "التعديلات المقترحة على Data Act ضمن Digital Omnibus ليست قانونًا نافذًا: حتى 19 ديسمبر 2026 يُظهر [ملف الإجراء](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) في البرلمان الأوروبي أن قرار اللجنة لم يصدر بعد.",
+          "التعديلات المقترحة على Data Act ضمن Digital Omnibus ليست قانونًا نافذًا: حتى 19 ديسمبر 2026 يُظهر [ملف الإجراء](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD)) في البرلمان الأوروبي أن قرار اللجنة لم يصدر بعد.",
         ],
       },
       limits: {
@@ -1565,7 +1565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[اللائحة (الاتحاد الأوروبي) 2023/2854 (قانون البيانات)، النص الرسمي](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[المفوضية الأوروبية: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[البرلمان الأوروبي: ملف الإجراء 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[البرلمان الأوروبي: ملف الإجراء 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {
@@ -1700,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이 설계 의무는 해당 날짜 이후 시장에 출시된 제품과 관련 서비스에만 적용됩니다. 이미 판매된 기기에는 2025년 9월 12일부터 적용되는 요청 기반 접근권이 적용됩니다.',
           '판매자는 구매 전에 제품이 어떤 데이터를 생성하는지, 그리고 어떻게 접근할 수 있는지 알려야 합니다(제3조 제2항·제3항).',
           'Home Assistant: 데이터법은 제조사에 로컬 API나 Home Assistant 연동 제공을 의무화하지 않습니다. 데이터에 대한 권리와 원하는 제3자에게 데이터를 전달하게 할 권리를 줄 뿐입니다. 쓸 만한 내보내기를 제공하는지는 기기마다 다르므로 문서를 확인하세요. 개방형 로컬 프로토콜 기반의 로컬 우선 구성은 이 권리에 의존하지 않습니다.',
-          "Digital Omnibus로 제안된 데이터법 개정안은 현행법이 아닙니다. 2026년 12월 19일 현재 유럽의회의 [절차 문서](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))에는 위원회 결정이 아직 남아 있습니다.",
+          "Digital Omnibus로 제안된 데이터법 개정안은 현행법이 아닙니다. 2026년 12월 19일 현재 유럽의회의 [절차 문서](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))에는 위원회 결정이 아직 남아 있습니다.",
         ],
       },
       limits: {
@@ -1763,7 +1763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[규정 (EU) 2023/2854(데이터법) 공식 원문](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)",
           "[유럽위원회: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)",
-          "[유럽의회: 절차 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))",
+          "[유럽의회: 절차 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)(COD))",
         ],
       },
       relatedReading: {

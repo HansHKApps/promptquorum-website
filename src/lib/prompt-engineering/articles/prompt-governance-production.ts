@@ -307,7 +307,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: 'Sources',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — Official Text', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'Regulation (EU) 2026/1744 — Digital Omnibus on AI (Official Journal)', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — Promptfoo is joining OpenAI', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: 'Quellen',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU-KI-Verordnung — Amtlicher Text', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'Verordnung (EU) 2026/1744 — Digital Omnibus zur KI (Amtsblatt)', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — Promptfoo wechselt zu OpenAI', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -939,7 +939,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: 'Fuentes',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — texto oficial', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'Regulation (EU) 2026/1744 — Digital Omnibus on AI (Diario Oficial)', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — Promptfoo se une a OpenAI', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -1255,7 +1255,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: 'Fontes',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — texto oficial', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'Regulamento (UE) 2026/1744 — Digital Omnibus on AI (Jornal Oficial)', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — Promptfoo passa a fazer parte da OpenAI', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -1571,7 +1571,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: 'Sources',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — Texte officiel', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'Règlement (UE) 2026/1744 — Omnibus numérique sur l\'IA (Journal officiel)', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — Promptfoo rejoint OpenAI', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -1887,7 +1887,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: '情報源',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — 公式条文', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: '規則（EU）2026/1744 — AIに関するデジタルオムニバス（官報）', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — PromptfooがOpenAIに参加', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -2203,7 +2203,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: 'المصادر',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — النص الرسمي', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'اللائحة (EU) 2026/1744 — حزمة Digital Omnibus الخاصة بالذكاء الاصطناعي (الجريدة الرسمية)', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — انضمام Promptfoo إلى OpenAI', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -2519,7 +2519,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: '参考来源',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — Official Text', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'Regulation (EU) 2026/1744 — 针对AI的数字综合法案（《官方公报》）', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — Promptfoo 将加入 OpenAI', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },
@@ -2835,7 +2835,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: '출처',
         items: [
-          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://www.nist.gov/system/files/documents/2023/01/26/AI%20RMF%201.0.pdf' },
+          { title: 'NIST AI Risk Management Framework (AI RMF 1.0)', url: 'https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf' },
           { title: 'EU AI Act — 공식 원문', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689' },
           { title: 'Regulation (EU) 2026/1744 — AI 디지털 옴니버스(관보)', url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744' },
           { title: 'Promptfoo — Promptfoo, OpenAI에 합류', url: 'https://www.promptfoo.dev/blog/promptfoo-joining-openai/' },

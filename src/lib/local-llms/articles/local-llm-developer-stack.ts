@@ -337,7 +337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "How do I debug and monitor the stack?",
         "items": [
-          "**Logs:** vLLM writes to stdout (model loading, out-of-memory and CUDA errors). Ollama's server log location depends on the OS; see the [Ollama troubleshooting docs](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Logs:** vLLM writes to stdout (model loading, out-of-memory and CUDA errors). Ollama's server log location depends on the OS; see the [Ollama troubleshooting docs](https://docs.ollama.com/troubleshooting).",
           "**Metrics:** vLLM exposes Prometheus metrics at `/metrics`.",
           "**Token counts:** use the tokenizer that belongs to your model; counts from another vendor's tokenizer can differ.",
           "**Latency:** log timestamps before and after each request in your client to find where time goes."
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "¿Cómo depuro y monitorizo el stack?",
         "items": [
-          "**Registros:** vLLM escribe en stdout (carga del modelo, errores de memoria y CUDA). La ubicación del registro del servidor de Ollama depende del sistema; consulta la [solución de problemas de Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Registros:** vLLM escribe en stdout (carga del modelo, errores de memoria y CUDA). La ubicación del registro del servidor de Ollama depende del sistema; consulta la [solución de problemas de Ollama](https://docs.ollama.com/troubleshooting).",
           "**Métricas:** vLLM expone métricas de Prometheus en `/metrics`.",
           "**Conteo de tokens:** usa el tokenizador propio de tu modelo; los conteos con el tokenizador de otro proveedor pueden diferir.",
           "**Latencia:** registra marcas de tiempo antes y después de cada petición en tu cliente para ver dónde se va el tiempo."
@@ -1264,7 +1264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "كيف أصحّح الأخطاء وأراقب الحزمة؟",
         "items": [
-          "**السجلات:** يكتب vLLM إلى stdout (تحميل النموذج وأخطاء الذاكرة وCUDA). يختلف موقع سجل خادم Ollama بحسب نظام التشغيل؛ راجع [استكشاف أخطاء Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**السجلات:** يكتب vLLM إلى stdout (تحميل النموذج وأخطاء الذاكرة وCUDA). يختلف موقع سجل خادم Ollama بحسب نظام التشغيل؛ راجع [استكشاف أخطاء Ollama](https://docs.ollama.com/troubleshooting).",
           "**المقاييس:** يوفّر vLLM مقاييس Prometheus على `/metrics`.",
           "**عدّ الرموز:** استخدم المُجزّئ الخاص بنموذجك؛ فقد تختلف الأعداد عند استخدام مُجزّئ جهة أخرى.",
           "**التأخير:** سجّل الطوابع الزمنية قبل كل طلب وبعده في عميلك لمعرفة أين يذهب الوقت."
@@ -1614,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "Como depuro e monitoro o stack?",
         "items": [
-          "**Logs:** o vLLM escreve em stdout (carregamento do modelo, erros de memória e CUDA). O local do log do servidor Ollama depende do sistema; veja a [solução de problemas do Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Logs:** o vLLM escreve em stdout (carregamento do modelo, erros de memória e CUDA). O local do log do servidor Ollama depende do sistema; veja a [solução de problemas do Ollama](https://docs.ollama.com/troubleshooting).",
           "**Métricas:** o vLLM expõe métricas do Prometheus em `/metrics`.",
           "**Contagem de tokens:** use o tokenizer do seu modelo; contagens com o tokenizer de outro fornecedor podem diferir.",
           "**Latência:** registre timestamps antes e depois de cada requisição no seu cliente para ver onde o tempo vai."
@@ -2134,7 +2134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "Wie debugge und überwache ich den Stack?",
         "items": [
-          "**Logs:** vLLM schreibt auf stdout (Modellladen, Speicher- und CUDA-Fehler). Der Speicherort des Ollama-Server-Logs hängt vom Betriebssystem ab; siehe die [Ollama-Fehlerbehebung](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Logs:** vLLM schreibt auf stdout (Modellladen, Speicher- und CUDA-Fehler). Der Speicherort des Ollama-Server-Logs hängt vom Betriebssystem ab; siehe die [Ollama-Fehlerbehebung](https://docs.ollama.com/troubleshooting).",
           "**Metriken:** vLLM stellt Prometheus-Metriken unter `/metrics` bereit.",
           "**Token-Zählung:** Nutzen Sie den zu Ihrem Modell gehörenden Tokenizer; Zählungen mit dem Tokenizer eines anderen Anbieters können abweichen.",
           "**Latenz:** Protokollieren Sie in Ihrem Client Zeitstempel vor und nach jeder Anfrage, um zu sehen, wo die Zeit bleibt."
@@ -2578,7 +2578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "Comment déboguer et surveiller la pile ?",
         "items": [
-          "**Journaux :** vLLM écrit sur stdout (chargement du modèle, erreurs de mémoire et CUDA). L'emplacement du journal du serveur Ollama dépend du système ; voir le [dépannage Ollama](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md).",
+          "**Journaux :** vLLM écrit sur stdout (chargement du modèle, erreurs de mémoire et CUDA). L'emplacement du journal du serveur Ollama dépend du système ; voir le [dépannage Ollama](https://docs.ollama.com/troubleshooting).",
           "**Métriques :** vLLM expose des métriques Prometheus sur `/metrics`.",
           "**Comptage de tokens :** utilisez le tokenizer propre à votre modèle ; les comptes d'un tokenizer d'un autre éditeur peuvent différer.",
           "**Latence :** journalisez des horodatages avant et après chaque requête dans votre client pour voir où passe le temps."
@@ -3021,7 +3021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "スタックのデバッグと監視はどうしますか?",
         "items": [
-          "**ログ:** vLLMはstdoutに出力します(モデルのロード、メモリ不足、CUDAエラー)。OllamaのサーバーログはOSで場所が異なります。[Ollamaのトラブルシューティング](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md)を参照してください。",
+          "**ログ:** vLLMはstdoutに出力します(モデルのロード、メモリ不足、CUDAエラー)。OllamaのサーバーログはOSで場所が異なります。[Ollamaのトラブルシューティング](https://docs.ollama.com/troubleshooting)を参照してください。",
           "**メトリクス:** vLLMは `/metrics` でPrometheusメトリクスを公開します。",
           "**トークン数:** モデル固有のトークナイザーを使ってください。他社のトークナイザーでは数が異なることがあります。",
           "**レイテンシ:** クライアントで各リクエストの前後にタイムスタンプを記録し、時間がかかっている箇所を特定します。"
@@ -3464,7 +3464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "如何调试和监控?",
         "items": [
-          "**日志:** vLLM 输出到 stdout(模型加载、内存不足和 CUDA 错误)。Ollama 服务器日志的位置因操作系统而异;参见 [Ollama 故障排查文档](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md)。",
+          "**日志:** vLLM 输出到 stdout(模型加载、内存不足和 CUDA 错误)。Ollama 服务器日志的位置因操作系统而异;参见 [Ollama 故障排查文档](https://docs.ollama.com/troubleshooting)。",
           "**指标:** vLLM 在 `/metrics` 提供 Prometheus 指标。",
           "**Token 计数:** 使用您所用模型自带的分词器;其他厂商分词器的计数可能不同。",
           "**延迟:** 在客户端记录每次请求前后的时间戳,找出耗时所在。"
@@ -3918,7 +3918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "monitoring",
         "title": "스택을 어떻게 디버깅하고 모니터링합니까?",
         "items": [
-          "**로그:** vLLM은 stdout에 출력합니다(모델 로딩, 메모리 부족, CUDA 오류). Ollama 서버 로그 위치는 OS에 따라 다릅니다. [Ollama 문제 해결 문서](https://github.com/ollama/ollama/blob/main/docs/troubleshooting.md)를 참고하십시오.",
+          "**로그:** vLLM은 stdout에 출력합니다(모델 로딩, 메모리 부족, CUDA 오류). Ollama 서버 로그 위치는 OS에 따라 다릅니다. [Ollama 문제 해결 문서](https://docs.ollama.com/troubleshooting)를 참고하십시오.",
           "**지표:** vLLM은 `/metrics`에서 Prometheus 지표를 제공합니다.",
           "**토큰 수:** 사용하는 모델에 맞는 토크나이저를 쓰십시오. 다른 벤더의 토크나이저로 센 값은 다를 수 있습니다.",
           "**지연 시간:** 클라이언트에서 각 요청 전후의 타임스탬프를 기록해 시간이 어디서 소요되는지 찾습니다."
