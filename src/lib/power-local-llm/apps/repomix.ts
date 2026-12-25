@@ -31,8 +31,6 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installEvidence: 'README Quick Start: `npx repomix@latest`, `npm install -g repomix`, `brew install repomix`; npm engines node >=22; checked 2026-12-25 (not run)',
-  hqCountry: 'JP',
-  hqCountrySource: 'https://github.com/yamadashy',
   tagline: {
     en: 'Command-line tool that packs a code repository into one AI-readable file with token counts, also usable as an MCP server',
     de: 'Kommandozeilenwerkzeug, das ein Code-Repository mit Token-Zahlen in eine KI-lesbare Datei packt, auch als MCP-Server',

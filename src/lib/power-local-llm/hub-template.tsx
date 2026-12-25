@@ -7,6 +7,7 @@
 // Nothing here fetches data. Every article link comes from the HUB_THEMES slug lists passed in by
 // page-helpers.tsx, so scripts/validate-hub-coverage.mjs keeps working unchanged.
 
+import type { PowerIndex } from './load-index'
 import hubDates from '@/data/hub-dates.json'
 import type { ReactNode } from 'react'
 import { AppLink as Link } from '@/components/AppLink'
@@ -668,7 +669,7 @@ export interface PowerLocalLlmHubTemplateSource {
   homeLabel: string
   fallbackTitle: (slug: string) => string
   /** All articles, passed in by the caller so that this module does not load the barrel itself. */
-  content: typeof import('./content').powerLLMContent
+  content: PowerIndex
 }
 
 function fill(template: string, values: Record<string, string | number>): string {

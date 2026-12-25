@@ -17,6 +17,7 @@ import { AppLink as Link } from '@/components/AppLink'
 import { truncateTitle } from '@/lib/utils'
 import { PowerLocalLLMPostClient } from '@/components/PowerLocalLLMPostClient'
 import { loadPowerArticle } from './load-article'
+import { loadPowerIndex, type PowerIndex } from './load-index'
 import { POWER_LLM_SLUG_TO_KEY } from './slugs'
 import { powerLLMAlternates, powerLLMHubPath, powerLLMArticlePath } from './metadata-helpers'
 import { POWER_LLM_BRIEFS, type ArticleBrief } from './briefs'
@@ -791,6 +792,18 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'tensorsharp-review',
+      'orange-data-mining-review',
+      'higress-review',
+      'ramalama-review',
+      'llm-d-review',
+      'viseron-review',
+      'zoneminder-review',
+      'opik-review',
+      'promptfoo-review',
+      'mlflow-review',
+      'hindsight-review',
+      'new-api-review',
       'blue-iris-review',
       'next-wiki-review',
       'marbor-review',
@@ -898,6 +911,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-blue-50 text-blue-700 border-blue-200',
     colorDot: 'bg-blue-400',
     slugs: [
+      'erudi-review',
+      'hollama-review',
       'lm-studio-vs-jan-vs-gpt4all',
       'easiest-local-ai-app-windows-mac-linux',
       'best-local-llm-apps-mac',
@@ -963,6 +978,12 @@ const HUB_THEMES: Array<{
     slugs: [
       'paddleocr-review',
       'paperless-ngx-review',
+      'xerj-review',
+      'rag-assistant-for-zotero-review',
+      'rapidocr-review',
+      'papra-review',
+      'qmd-review',
+      'ocrmypdf-review',
       'zettabrain-rag-review',
       'qube-review',
       'paperwise-review',
@@ -1032,6 +1053,15 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'marimo-review',
+      'sourcebot-review',
+      'codanna-review',
+      'eca-review',
+      'gptme-review',
+      'openchamber-review',
+      'kodus-review',
+      'code-review-graph-review',
+      'codewhale-review',
       'forge-orchestrator-review',
       'specstory-review',
       'lithe-review',
@@ -1091,6 +1121,35 @@ const HUB_THEMES: Array<{
       'deerflow-review',
       'pi-coding-agent-review',
       'skyvern-review',
+      'peekaboo-review',
+      'openresearch-review',
+      'ollaya-review',
+      'mirobody-review',
+      'aurora-sre-review',
+      'devoxxgenie-review',
+      'roborev-review',
+      'ralph-tui-review',
+      'holmesgpt-review',
+      'toolhive-review',
+      'mcphub-review',
+      'agentgateway-review',
+      'memanto-review',
+      'basic-memory-review',
+      'obot-review',
+      'maxun-review',
+      'windmill-review',
+      'eigent-review',
+      'graphify-review',
+      'headroom-review',
+      'tradingagents-review',
+      'aionui-review',
+      'oh-my-pi-review',
+      'opencodereview-review',
+      'open-design-review',
+      'daily-stock-analysis-review',
+      'vibe-trading-review',
+      'nanoclaw-review',
+      'kestra-review',
       'ownpilot-review',
       'aiden-review',
       'usecomputer-review',
@@ -1302,6 +1361,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     colorDot: 'bg-cyan-400',
     slugs: [
+      'commonplace-review',
       'private-ai-models-review',
       'nobodywho-chat-review',
       'best-local-llm-apps-iphone-2026',
@@ -1396,10 +1456,28 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'kiss-translator-review',
       'easydict-review',
       'lunatranslator-review',
-      'kiss-translator-review',
       'pdfmathtranslate-review',
+      'oh-my-ppt-review',
+      'ranuts-document-review',
+      'lexicon-review',
+      'grimoire-review',
+      'nowen-note-review',
+      'markra-review',
+      'lumina-review',
+      'translate-it-review',
+      'pdf-craft-review',
+      'snow-shot-review',
+      'stranslate-review',
+      'esearch-review',
+      'read-frog-review',
+      'koharu-review',
+      'text-grab-review',
+      'cotabby-review',
+      'openmaic-review',
+      'deeptutor-review',
       'omit-redact-review',
       'gptlocalhost-review',
       'chatz-review',
@@ -1494,6 +1572,25 @@ const HUB_THEMES: Array<{
     colorDot: 'bg-violet-400',
     slugs: [
       'vidbee-review',
+      'vocamac-review',
+      'talkify-review',
+      'openasr-review',
+      'chordvox-review',
+      'blurt-review',
+      'neural-amp-modeler-review',
+      'remiqora-review',
+      'baocut-review',
+      'tomoru-review',
+      'transub-review',
+      'whispaste-review',
+      'mediachef-review',
+      'delive-review',
+      'audioscript-review',
+      'muesli-review',
+      'vocalinux-review',
+      'hyprwhspr-review',
+      'ebook2audiobook-review',
+      'whisperx-review',
       'riffado-review',
       'dictus-desktop-review',
       'tts-webui-review',
@@ -1688,6 +1785,19 @@ const HUB_THEMES: Array<{
     slugs: [
       'rapidraw-review',
       'darktable-review',
+      'nextgenup-review',
+      'rembrandt-review',
+      'rollfilm-review',
+      'calibraw-review',
+      'local-lens-review',
+      'pictopy-review',
+      'the-anime-scripter-review',
+      'openscreen-review',
+      'rembg-review',
+      'shotcut-review',
+      'hyperframes-review',
+      'concat-review',
+      'moneyprinterturbo-review',
       'videoproc-converter-ai-review',
       'radiant-photo-review',
       'photolife-review',
@@ -2737,12 +2847,10 @@ function latestPowerLLMDateModified(content: PowerContent): string {
   return dates.sort().at(-1) ?? '2026-05-07'
 }
 
-// The hub lists every article, so it needs the whole barrel. Imported here, on demand, so that article
-// pages (same module) never load it.
-type PowerContent = typeof import('./content').powerLLMContent
+type PowerContent = PowerIndex
 
 async function renderLocalizedHub(lang: 'en' | 'de' | 'fr' | 'ja' | 'zh' | 'es' | 'pt' | 'ar' | 'ko') {
-  const { powerLLMContent } = await import('./content')
+  const powerLLMContent = await loadPowerIndex()
   const lastUpdated = latestPowerLLMDateModified(powerLLMContent)
   const hero = HUB_HERO_L10N[lang]
   const faqs = HUB_FAQS_L10N[lang].map((f) => ({

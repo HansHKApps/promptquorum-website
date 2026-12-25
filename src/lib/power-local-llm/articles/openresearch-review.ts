@@ -1,0 +1,2636 @@
+// OpenResearch Review: open-source research agent harness with local model option through OpenCode (alphaXiv)
+// Slug: openresearch-review
+// Sources (all read 2026-12-25, no hands-on testing): github.com/alphaXiv/OpenResearch (README, LICENSE, releases incl. v0.3.0 notes, commits,
+// issues, GitHub API) and the openresearch.sh privacy policy (company name and address only).
+
+import type { Language } from '@/lib/blog/blogContent'
+import type { LLMArticle } from '@/lib/local-llms/types'
+import { authorRef } from '@/lib/author'
+
+export const article: Partial<Record<Language, LLMArticle>> = {
+  en: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    originalSource: 'https://openresearch.sh',
+    nugget: {
+      angle: 'local models go through OpenCode, analytics are opt-out',
+      fact: 'The README documents local models through OpenCode with LM Studio, oMLX, Rapid-MLX, Ollama or a custom endpoint, and says official builds send opt-out analytics.',
+      sourceUrl: 'https://github.com/alphaXiv/OpenResearch',
+      readDate: '2026-12-25',
+    },
+    title: 'OpenResearch Review: Local Models Are Set Up Through OpenCode',
+    seoTitle: 'OpenResearch: Local Models Are Set Up via OpenCode',
+    intro: 'OpenResearch is an MIT-licensed desktop app and command line from alphaXiv that runs coding agents as research agents: they read literature, form hypotheses and run experiments. Version 0.3.0 was released on 22 December 2026 and the code was last updated on 25 December 2026. PromptQuorum has not installed or tested it.',
+    metaDescription: 'OpenResearch is a free MIT research agent workspace from alphaXiv. Local models run through OpenCode, and official builds send opt-out analytics.',
+    twitterDescription: 'OpenResearch is a free MIT research agent workspace from alphaXiv. Local models run through OpenCode, and official builds send opt-out analytics.',
+    audience: 'Researchers and machine-learning practitioners who want an agent to plan and run experiments.',
+    readTime: '6 min read',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'OpenResearch review',
+    targetKeywords: [
+      'OpenResearch review',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'AI research agent',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**OpenResearch gives a coding agent a workspace for literature search, hypotheses and experiments, and keeps the records on your machine.** **Which model does the thinking depends on the agent you pick.**',
+    quickAnswerTop: {
+      en: {
+        question: 'Can OpenResearch use local models?',
+        answer: 'Yes, through OpenCode, with LM Studio, oMLX, Rapid-MLX, Ollama or a custom endpoint. With Claude Code or Codex, model calls go to those vendors.',
+        bullets: [
+          'Experiments can run locally, over SSH or on cluster and cloud services.',
+          'The project says it does not collect your code or agent traces.',
+          'Official builds send analytics you can turn off.',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: 'Quick Answer',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'Before You Install OpenResearch',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'What Is OpenResearch?',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: 'Get It',
+        anchor: 'get-it',
+      },
+      {
+        label: 'Features in the Sources',
+        anchor: 'key-features',
+      },
+      {
+        label: 'Data Flow and Privacy',
+        anchor: 'privacy',
+      },
+      {
+        label: 'Competitors and Alternatives',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: 'Frequently Asked Questions',
+        anchor: 'faq',
+      },
+      {
+        label: 'Verdict',
+        anchor: 'verdict',
+      },
+      {
+        label: 'Sources',
+        anchor: 'sources',
+      },
+      {
+        label: 'Related Reading',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: 'TL;DR',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearch is a harness that turns coding agents into research agents and records its experiments.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'You give a research question to an agent; it searches papers, runs experiments and keeps the logs on your computer.',
+          },
+        ],
+        items: [
+          'Agents: Claude Code, Codex, OpenCode, Cursor and Google Antigravity.',
+          'Literature: alphaXiv, bioRxiv and PubMed.',
+          'Records: experiments in a local SQL database with logs and code.',
+          'Licence: MIT; managed compute is optional and paid.',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'Before You Install OpenResearch',
+        content: '**Choose your agent and check the analytics setting first.**',
+        items: [
+          'Not led with: the local route is documented for OpenCode, so plan to use that agent if inference must stay on your hardware.',
+          'Known limit: after moving to 0.3.0 you cannot go back to a 0.2.x version, per the [release notes](https://github.com/alphaXiv/OpenResearch/releases).',
+          'Be careful: official builds send opt-out product analytics and agent feedback; turn both off in Settings or with `orx telemetry off`.',
+          'Reported problem: an [open issue](https://github.com/alphaXiv/OpenResearch/issues/686) says deleted chats leave native sessions in the agent database.',
+          'Alternatives: see the comparison below.',
+        ],
+        note: 'Read on 25 December 2026; PromptQuorum has not installed or tested OpenResearch.',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'What Is OpenResearch?',
+        content: [
+          '**OpenResearch is a workspace around existing coding agents rather than a model of its own.** The agents search literature, propose hypotheses, run experiments and produce research artifacts.',
+          'It is an alphaXiv project. The privacy policy names alphaXiv Inc., doing business as OpenResearch, in San Francisco.',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: 'Get It',
+        content: [
+          '**Download the desktop app for your system; a command line version also exists.**',
+        ],
+        columns: [
+          'Option',
+          'How to get it',
+        ],
+        rows: [
+          {
+            Option: 'Mac',
+            'How to get it': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest), Apple Silicon and Intel, macOS 11 or later',
+          },
+          {
+            Option: 'Windows',
+            'How to get it': 'Setup `.exe` from the same page, listed as beta, needs Git for Windows',
+          },
+          {
+            Option: 'Linux',
+            'How to get it': 'AppImage for x86_64 or arm64, glibc 2.35 or later',
+          },
+          {
+            Option: 'Command line',
+            'How to get it': 'Command `orx`; `orx up` opens a dashboard at 127.0.0.1:4791',
+          },
+          {
+            Option: 'Website',
+            'How to get it': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            Option: 'Source code',
+            'How to get it': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            Option: 'Privacy policy',
+            'How to get it': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            Option: 'Price',
+            'How to get it': 'App free; managed compute is a paid, optional service',
+          },
+          {
+            Option: 'Version',
+            'How to get it': '0.3.0 (22 December 2026)',
+          },
+        ],
+        note: 'You need a coding agent. A free account on the site is for email updates and managed compute.',
+      },
+      features: {
+        id: 'key-features',
+        title: 'Features in the Sources',
+        content: [
+          '**The features below come from the repository and have not been tested by us.**',
+        ],
+        items: [
+          'Literature search through alphaXiv, bioRxiv and PubMed.',
+          'Experiment history in a local database with logs, code and artifacts.',
+          'Compute on your machine, SSH, Slurm, Kubernetes, Modal, Ray, Tinker or Hugging Face Jobs.',
+          'A desktop view to inspect what agents did and the evidence behind results.',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: 'Data Flow and Privacy',
+        content: [
+          '**The project says projects, conversations, experiments and logs stay on your machine and that it does not collect your code or agent traces.** These are its statements; we did not inspect the traffic.',
+          'Usage analytics are opt-out and tied to a random installation ID, and the project says prompts, file contents and repository names are not collected. Anonymized token and message counts feed a public model ranking. Cloud agents, managed compute and remote services send data to their own providers.',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: 'Competitors and Alternatives',
+        columns: [
+          'App',
+          'Platforms',
+          'Price / license',
+          'Key difference',
+        ],
+        rows: [
+          {
+            App: '[Local Deep Research](/power-local-llm/local-deep-research-review)',
+            Platforms: 'Mac, Windows, Linux',
+            'Price / license': 'Free / MIT',
+            'Key difference': 'Self-hosted deep-research agent with citations across web, arXiv, PubMed and your files.',
+          },
+          {
+            App: '[Kady](/power-local-llm/kady-review)',
+            Platforms: 'Mac, Windows, Linux',
+            'Price / license': 'Free / MIT',
+            'Key difference': 'Research assistant for scientists with local Ollama or cloud models.',
+          },
+          {
+            App: '[AIPOCH Open-Science](/power-local-llm/aipoch-open-science-review)',
+            Platforms: 'Mac, Windows, Linux',
+            'Price / license': 'Free / Apache 2.0',
+            'Key difference': 'Research workbench for scientific work with external model options.',
+          },
+          {
+            App: '[GPT Researcher](/power-local-llm/gpt-researcher-review)',
+            Platforms: 'Mac, Windows, Linux',
+            'Price / license': 'Free / Apache 2.0',
+            'Key difference': 'Agent that writes research reports from web and local sources.',
+          },
+        ],
+        note: 'None of these was tested against OpenResearch.',
+      },
+      faq: {
+        id: 'faq',
+        title: 'Frequently Asked Questions',
+        faqs: [
+          {
+            q: 'Is OpenResearch free?',
+            a: 'The app is MIT-licensed. Managed compute is a paid option, and the agent or model you connect may bill separately.',
+          },
+          {
+            q: 'Does it work offline?',
+            a: 'Not stated. A local model covers inference, but literature search uses online databases.',
+          },
+          {
+            q: 'Is Windows ready?',
+            a: 'The Windows build is listed as beta and requires Git for Windows.',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: 'Verdict',
+        content: 'OpenResearch is an active, open-source choice for researchers who want experiment tracking around an agent. For local inference, use OpenCode with a local server, switch off analytics if you prefer, and expect Windows to be beta. We did not test research quality or run experiments.',
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README, license and commit history',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — releases, version and dates',
+          '[openresearch.sh](https://openresearch.sh) — official website',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — privacy policy',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Related Reading',
+        items: [
+          '[Local Deep Research](/power-local-llm/local-deep-research-review)',
+          '[Kady](/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/power-local-llm/gpt-researcher-review)',
+          '[Local AI Software Directory](/directory)',
+        ],
+      },
+    },
+    schema: {
+      '@context': 'https://schema.org',
+      '@type': 'TechArticle',
+      headline: 'OpenResearch Review: Local Models Are Set Up Through OpenCode',
+      description: 'OpenResearch is a free MIT research agent workspace from alphaXiv. Local models run through OpenCode, and official builds send opt-out analytics.',
+      url: 'https://www.promptquorum.com/power-local-llm/openresearch-review',
+      inLanguage: 'en',
+      datePublished: '2026-12-25',
+      dateModified: '2026-12-25',
+      author: authorRef(),
+      publisher: {
+        '@type': 'Organization',
+        name: 'PromptQuorum',
+        url: 'https://www.promptquorum.com',
+      },
+      about: [
+        {
+          '@type': 'Thing',
+          name: 'OpenResearch',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Research agent',
+        },
+        {
+          '@type': 'Thing',
+          name: 'OpenCode',
+        },
+        {
+          '@type': 'Thing',
+          name: 'Local AI',
+        },
+      ],
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://www.promptquorum.com/power-local-llm/openresearch-review',
+      },
+    },
+    breadcrumbSchema: {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://www.promptquorum.com',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Power Local LLM',
+          item: 'https://www.promptquorum.com/power-local-llm',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'OpenResearch Review',
+          item: 'https://www.promptquorum.com/power-local-llm/openresearch-review',
+        },
+      ],
+    },
+  },
+  de: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'OpenResearch Test: Lokale Modelle werden über OpenCode eingerichtet',
+    seoTitle: 'OpenResearch: Lokale Modelle laufen über OpenCode',
+    intro: 'OpenResearch ist eine Desktop-App und Kommandozeile unter MIT-Lizenz von alphaXiv, die Coding-Agenten als Forschungsagenten arbeiten lässt: Sie lesen Literatur, bilden Hypothesen und führen Experimente durch. Version 0.3.0 erschien am 22. Dezember 2026, der Code wurde zuletzt am 25. Dezember 2026 aktualisiert. PromptQuorum hat es weder installiert noch getestet.',
+    metaDescription: 'OpenResearch ist ein kostenloser MIT-Arbeitsplatz für Forschungsagenten von alphaXiv. Lokale Modelle laufen über OpenCode, Analysen sind abschaltbar.',
+    twitterDescription: 'OpenResearch ist ein kostenloser MIT-Arbeitsplatz für Forschungsagenten von alphaXiv. Lokale Modelle laufen über OpenCode, Analysen sind abschaltbar.',
+    audience: 'Forschende und Machine-Learning-Fachleute, die Experimente von einem Agenten planen und ausführen lassen wollen.',
+    readTime: '6 Min. Lesezeit',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'OpenResearch Test',
+    targetKeywords: [
+      'OpenResearch Test',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'KI Forschungsagent',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**OpenResearch gibt einem Coding-Agenten einen Arbeitsplatz für Literatursuche, Hypothesen und Experimente und behält die Aufzeichnungen auf Ihrem Rechner.** **Welches Modell denkt, hängt vom gewählten Agenten ab.**',
+    quickAnswerTop: {
+      de: {
+        question: 'Kann OpenResearch lokale Modelle nutzen?',
+        answer: 'Ja, über OpenCode mit LM Studio, oMLX, Rapid-MLX, Ollama oder einem eigenen Endpunkt. Bei Claude Code oder Codex gehen die Modellaufrufe an diese Anbieter.',
+        bullets: [
+          'Experimente laufen lokal, per SSH oder auf Cluster- und Clouddiensten.',
+          'Laut Projekt werden weder Code noch Agentenverläufe gesammelt.',
+          'Offizielle Builds senden abschaltbare Analysedaten.',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: 'Kurzantwort',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'Bevor Sie OpenResearch installieren',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'Was ist OpenResearch?',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: 'Bezugsquelle',
+        anchor: 'get-it',
+      },
+      {
+        label: 'Funktionen laut Quellen',
+        anchor: 'key-features',
+      },
+      {
+        label: 'Datenfluss und Datenschutz',
+        anchor: 'privacy',
+      },
+      {
+        label: 'Konkurrenten und Alternativen',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: 'Häufige Fragen',
+        anchor: 'faq',
+      },
+      {
+        label: 'Fazit',
+        anchor: 'verdict',
+      },
+      {
+        label: 'Quellen',
+        anchor: 'sources',
+      },
+      {
+        label: 'Weiterführende Artikel',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: 'Zusammenfassung',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearch ist ein Rahmen, der Coding-Agenten zu Forschungsagenten macht und die Experimente festhält.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Sie geben einem Agenten eine Forschungsfrage; er sucht Paper, führt Experimente aus und hält die Protokolle auf Ihrem Rechner.',
+          },
+        ],
+        items: [
+          'Agenten: Claude Code, Codex, OpenCode, Cursor und Google Antigravity.',
+          'Literatur: alphaXiv, bioRxiv und PubMed.',
+          'Aufzeichnungen: Experimente in einer lokalen SQL-Datenbank mit Logs und Code.',
+          'Lizenz: MIT; verwaltete Rechenleistung ist optional und kostenpflichtig.',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'Bevor Sie OpenResearch installieren',
+        content: '**Wählen Sie zuerst den Agenten und prüfen Sie die Analyse-Einstellung.**',
+        items: [
+          'Nicht im Vordergrund: Der lokale Weg ist für OpenCode dokumentiert; soll die Inferenz auf Ihrer Hardware bleiben, planen Sie diesen Agenten ein.',
+          'Bekannte Grenze: Nach dem Wechsel auf 0.3.0 ist laut [Release Notes](https://github.com/alphaXiv/OpenResearch/releases) kein Zurück auf 0.2.x möglich.',
+          'Vorsicht: Offizielle Builds senden standardmäßig Produktanalysen und Agenten-Feedback; beides lässt sich in den Einstellungen oder mit `orx telemetry off` abschalten.',
+          'Gemeldetes Problem: Laut einem [offenen Issue](https://github.com/alphaXiv/OpenResearch/issues/686) hinterlassen gelöschte Chats native Sitzungen in der Agentendatenbank.',
+          'Alternativen: siehe den Vergleich weiter unten.',
+        ],
+        note: 'Gelesen am 25. Dezember 2026; PromptQuorum hat OpenResearch nicht installiert oder getestet.',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'Was ist OpenResearch?',
+        content: [
+          '**OpenResearch ist ein Arbeitsplatz rund um vorhandene Coding-Agenten, kein eigenes Modell.** Die Agenten durchsuchen Literatur, schlagen Hypothesen vor, führen Experimente aus und erzeugen Forschungsergebnisse.',
+          'Es ist ein Projekt von alphaXiv. Die Datenschutzerklärung nennt alphaXiv Inc. (Geschäftsname OpenResearch) in San Francisco.',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: 'Bezugsquelle',
+        content: [
+          '**Laden Sie die Desktop-App für Ihr System herunter; eine Kommandozeilenversion gibt es ebenfalls.**',
+        ],
+        columns: [
+          'Option',
+          'So bekommen Sie es',
+        ],
+        rows: [
+          {
+            Option: 'Mac',
+            'So bekommen Sie es': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest), Apple Silicon und Intel, ab macOS 11',
+          },
+          {
+            Option: 'Windows',
+            'So bekommen Sie es': 'Setup-`.exe` von derselben Seite, als Beta geführt, benötigt Git for Windows',
+          },
+          {
+            Option: 'Linux',
+            'So bekommen Sie es': 'AppImage für x86_64 oder arm64, ab glibc 2.35',
+          },
+          {
+            Option: 'Kommandozeile',
+            'So bekommen Sie es': 'Befehl `orx`; `orx up` öffnet ein Dashboard auf 127.0.0.1:4791',
+          },
+          {
+            Option: 'Website',
+            'So bekommen Sie es': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            Option: 'Quellcode',
+            'So bekommen Sie es': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            Option: 'Datenschutzerklärung',
+            'So bekommen Sie es': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            Option: 'Preis',
+            'So bekommen Sie es': 'App kostenlos; verwaltete Rechenleistung ist optional und kostenpflichtig',
+          },
+          {
+            Option: 'Version',
+            'So bekommen Sie es': '0.3.0 (22. Dezember 2026)',
+          },
+        ],
+        note: 'Sie brauchen einen Coding-Agenten. Ein kostenloses Konto auf der Website dient E-Mail-Updates und verwalteter Rechenleistung.',
+      },
+      features: {
+        id: 'key-features',
+        title: 'Funktionen laut Quellen',
+        content: [
+          '**Die folgenden Funktionen stammen aus dem Repository und wurden von uns nicht getestet.**',
+        ],
+        items: [
+          'Literatursuche über alphaXiv, bioRxiv und PubMed.',
+          'Experimentverlauf in lokaler Datenbank mit Logs, Code und Artefakten.',
+          'Rechenleistung auf dem Rechner, per SSH, Slurm, Kubernetes, Modal, Ray, Tinker oder Hugging Face Jobs.',
+          'Desktop-Ansicht, um Agentenschritte und Belege zu prüfen.',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: 'Datenfluss und Datenschutz',
+        content: [
+          '**Laut Projekt bleiben Projekte, Gespräche, Experimente und Logs auf Ihrem Rechner, und Code sowie Agentenverläufe werden nicht gesammelt.** Das sind Angaben des Projekts; wir haben den Datenverkehr nicht geprüft.',
+          'Nutzungsanalysen sind standardmäßig aktiv, an eine zufällige Installations-ID gebunden; laut Projekt werden Prompts, Dateiinhalte und Repository-Namen nicht erfasst. Anonymisierte Token- und Nachrichtenzahlen fließen in ein öffentliches Modellranking. Cloud-Agenten, verwaltete Rechenleistung und Fernzugriffe übermitteln Daten an ihre Anbieter.',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: 'Konkurrenten und Alternativen',
+        columns: [
+          'App',
+          'Plattformen',
+          'Preis / Lizenz',
+          'Unterschied',
+        ],
+        rows: [
+          {
+            App: '[Local Deep Research](/de/power-local-llm/local-deep-research-review)',
+            Plattformen: 'Mac, Windows, Linux',
+            'Preis / Lizenz': 'Kostenlos / MIT',
+            Unterschied: 'Selbst gehosteter Deep-Research-Agent mit Quellenangaben über Web, arXiv, PubMed und eigene Dateien.',
+          },
+          {
+            App: '[Kady](/de/power-local-llm/kady-review)',
+            Plattformen: 'Mac, Windows, Linux',
+            'Preis / Lizenz': 'Kostenlos / MIT',
+            Unterschied: 'Forschungsassistent mit lokalem Ollama oder Cloud-Modellen.',
+          },
+          {
+            App: '[AIPOCH Open-Science](/de/power-local-llm/aipoch-open-science-review)',
+            Plattformen: 'Mac, Windows, Linux',
+            'Preis / Lizenz': 'Kostenlos / Apache 2.0',
+            Unterschied: 'Arbeitsumgebung für Wissenschaft mit externen Modelloptionen.',
+          },
+          {
+            App: '[GPT Researcher](/de/power-local-llm/gpt-researcher-review)',
+            Plattformen: 'Mac, Windows, Linux',
+            'Preis / Lizenz': 'Kostenlos / Apache 2.0',
+            Unterschied: 'Agent, der Forschungsberichte aus Web- und lokalen Quellen schreibt.',
+          },
+        ],
+        note: 'Keine davon wurde gegen OpenResearch getestet.',
+      },
+      faq: {
+        id: 'faq',
+        title: 'Häufige Fragen',
+        faqs: [
+          {
+            q: 'Ist OpenResearch kostenlos?',
+            a: 'Die App steht unter MIT-Lizenz. Verwaltete Rechenleistung ist kostenpflichtig, und der angeschlossene Agent oder das Modell kann eigene Kosten verursachen.',
+          },
+          {
+            q: 'Funktioniert es offline?',
+            a: 'Dazu gibt es keine Angabe. Ein lokales Modell übernimmt die Inferenz, die Literatursuche nutzt aber Online-Datenbanken.',
+          },
+          {
+            q: 'Ist Windows fertig?',
+            a: 'Der Windows-Build ist als Beta ausgewiesen und benötigt Git for Windows.',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: 'Fazit',
+        content: 'OpenResearch ist eine aktive Open-Source-Wahl für Forschende, die Experimente rund um einen Agenten nachverfolgen wollen. Für lokale Inferenz nutzen Sie OpenCode mit lokalem Server, schalten Analysen bei Bedarf ab und rechnen unter Windows mit Beta-Stand. Forschungsqualität haben wir nicht getestet.',
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README, Lizenz und Commit-Verlauf',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — Releases, Version und Daten',
+          '[openresearch.sh](https://openresearch.sh) — offizielle Website',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — Datenschutzerklärung',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Weiterführende Artikel',
+        items: [
+          '[Local Deep Research](/de/power-local-llm/local-deep-research-review)',
+          '[Kady](/de/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/de/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/de/power-local-llm/gpt-researcher-review)',
+          '[Verzeichnis für Software für lokale KI](/de/directory)',
+        ],
+      },
+    },
+  },
+  fr: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'OpenResearch : les modèles locaux se configurent via OpenCode',
+    seoTitle: 'OpenResearch : les modèles locaux passent par OpenCode',
+    intro: 'OpenResearch est une application de bureau et une ligne de commande sous licence MIT d’alphaXiv qui font travailler des agents de code comme agents de recherche : littérature, hypothèses, expériences. La version 0.3.0 date du 22 décembre 2026 et le code a été mis à jour le 25 décembre 2026. PromptQuorum ne l’a ni installé ni testé.',
+    metaDescription: 'OpenResearch, espace MIT gratuit d’agents de recherche d’alphaXiv : les modèles locaux passent par OpenCode, l’analyse d’usage est désactivable.',
+    twitterDescription: 'OpenResearch, espace MIT gratuit d’agents de recherche d’alphaXiv : les modèles locaux passent par OpenCode, l’analyse d’usage est désactivable.',
+    audience: 'Chercheurs et praticiens du machine learning qui veulent qu’un agent planifie et lance des expériences.',
+    readTime: '6 min de lecture',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'avis OpenResearch',
+    targetKeywords: [
+      'avis OpenResearch',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'agent de recherche IA',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**OpenResearch offre à un agent de code un espace pour la recherche bibliographique, les hypothèses et les expériences, et garde les traces sur votre machine.** **Le modèle utilisé dépend de l’agent choisi.**',
+    quickAnswerTop: {
+      fr: {
+        question: 'OpenResearch peut-il utiliser des modèles locaux ?',
+        answer: 'Oui, via OpenCode, avec LM Studio, oMLX, Rapid-MLX, Ollama ou un point d’accès personnalisé. Avec Claude Code ou Codex, les appels vont à ces éditeurs.',
+        bullets: [
+          'Les expériences tournent en local, en SSH ou sur des services de calcul.',
+          'Le projet indique ne collecter ni code ni traces d’agents.',
+          'Les builds officiels envoient des statistiques désactivables.',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: 'Réponse rapide',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'Avant d’installer OpenResearch',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'Qu’est-ce que OpenResearch ?',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: 'Se procurer l’application',
+        anchor: 'get-it',
+      },
+      {
+        label: 'Fonctions décrites par les sources',
+        anchor: 'key-features',
+      },
+      {
+        label: 'Flux de données et confidentialité',
+        anchor: 'privacy',
+      },
+      {
+        label: 'Concurrents et alternatives',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: 'Questions fréquentes',
+        anchor: 'faq',
+      },
+      {
+        label: 'Verdict',
+        anchor: 'verdict',
+      },
+      {
+        label: 'Sources',
+        anchor: 'sources',
+      },
+      {
+        label: 'À lire aussi',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: 'Points clés',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearch est un cadre qui transforme des agents de code en agents de recherche et enregistre les expériences.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Vous confiez une question à un agent ; il cherche des articles, lance des expériences et conserve les journaux sur votre ordinateur.',
+          },
+        ],
+        items: [
+          'Agents : Claude Code, Codex, OpenCode, Cursor et Google Antigravity.',
+          'Littérature : alphaXiv, bioRxiv et PubMed.',
+          'Traces : expériences dans une base SQL locale avec journaux et code.',
+          'Licence : MIT ; calcul géré optionnel et payant.',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'Avant d’installer OpenResearch',
+        content: '**Choisissez d’abord l’agent et vérifiez le réglage des statistiques.**',
+        items: [
+          'Peu mis en avant : la voie locale est documentée pour OpenCode ; prévoyez cet agent si l’inférence doit rester sur votre matériel.',
+          'Limite connue : après le passage en 0.3.0, pas de retour en 0.2.x, selon les [notes de version](https://github.com/alphaXiv/OpenResearch/releases).',
+          'Prudence : les builds officiels envoient par défaut des statistiques et des retours d’agent ; désactivez-les dans les réglages ou avec `orx telemetry off`.',
+          'Problème signalé : un [ticket ouvert](https://github.com/alphaXiv/OpenResearch/issues/686) indique que les discussions supprimées laissent des sessions dans la base de l’agent.',
+          'Alternatives : voir la comparaison plus bas.',
+        ],
+        note: 'Consulté le 25 décembre 2026 ; PromptQuorum n’a ni installé ni testé OpenResearch.',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'Qu’est-ce que OpenResearch ?',
+        content: [
+          '**OpenResearch est un espace autour d’agents de code existants, pas un modèle.** Ces agents explorent la littérature, proposent des hypothèses, lancent des expériences et produisent des livrables.',
+          'C’est un projet alphaXiv. La politique de confidentialité désigne alphaXiv Inc., exerçant sous le nom OpenResearch, à San Francisco.',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: 'Se procurer l’application',
+        content: [
+          '**Téléchargez l’application de bureau pour votre système ; une version en ligne de commande existe aussi.**',
+        ],
+        columns: [
+          'Option',
+          'Comment l’obtenir',
+        ],
+        rows: [
+          {
+            Option: 'Mac',
+            'Comment l’obtenir': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest), Apple Silicon et Intel, macOS 11 ou plus',
+          },
+          {
+            Option: 'Windows',
+            'Comment l’obtenir': 'Installateur `.exe` sur la même page, indiqué en bêta, nécessite Git for Windows',
+          },
+          {
+            Option: 'Linux',
+            'Comment l’obtenir': 'AppImage x86_64 ou arm64, glibc 2.35 ou plus',
+          },
+          {
+            Option: 'Ligne de commande',
+            'Comment l’obtenir': 'Commande `orx` ; `orx up` ouvre un tableau de bord sur 127.0.0.1:4791',
+          },
+          {
+            Option: 'Site web',
+            'Comment l’obtenir': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            Option: 'Code source',
+            'Comment l’obtenir': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            Option: 'Politique de confidentialité',
+            'Comment l’obtenir': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            Option: 'Prix',
+            'Comment l’obtenir': 'Application gratuite ; calcul géré optionnel et payant',
+          },
+          {
+            Option: 'Version',
+            'Comment l’obtenir': '0.3.0 (22 décembre 2026)',
+          },
+        ],
+        note: 'Il faut un agent de code. Un compte gratuit sur le site sert aux e-mails d’actualité et au calcul géré.',
+      },
+      features: {
+        id: 'key-features',
+        title: 'Fonctions décrites par les sources',
+        content: [
+          '**Les fonctions ci-dessous viennent du dépôt ; nous ne les avons pas testées.**',
+        ],
+        items: [
+          'Recherche bibliographique via alphaXiv, bioRxiv et PubMed.',
+          'Historique des expériences dans une base locale avec journaux, code et livrables.',
+          'Calcul sur la machine, en SSH, Slurm, Kubernetes, Modal, Ray, Tinker ou Hugging Face Jobs.',
+          'Vue bureau pour inspecter les actions des agents et les preuves des résultats.',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: 'Flux de données et confidentialité',
+        content: [
+          '**Le projet indique que projets, discussions, expériences et journaux restent sur votre machine, sans collecte du code ni des traces d’agents.** Ce sont ses déclarations ; nous n’avons pas inspecté le trafic.',
+          'L’analyse d’usage est activée par défaut et liée à un identifiant aléatoire ; le projet dit ne pas collecter prompts, contenus de fichiers ni noms de dépôts. Des volumes anonymisés de tokens et messages alimentent un classement public des modèles. Agents cloud, calcul géré et services distants transmettent des données à leurs fournisseurs.',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: 'Concurrents et alternatives',
+        columns: [
+          'Application',
+          'Plateformes',
+          'Prix / licence',
+          'Différence clé',
+        ],
+        rows: [
+          {
+            Application: '[Local Deep Research](/fr/power-local-llm/local-deep-research-review)',
+            Plateformes: 'Mac, Windows, Linux',
+            'Prix / licence': 'Gratuit / MIT',
+            'Différence clé': 'Agent de recherche approfondie auto-hébergé, avec citations sur web, arXiv, PubMed et vos fichiers.',
+          },
+          {
+            Application: '[Kady](/fr/power-local-llm/kady-review)',
+            Plateformes: 'Mac, Windows, Linux',
+            'Prix / licence': 'Gratuit / MIT',
+            'Différence clé': 'Assistant de recherche avec Ollama local ou modèles cloud.',
+          },
+          {
+            Application: '[AIPOCH Open-Science](/fr/power-local-llm/aipoch-open-science-review)',
+            Plateformes: 'Mac, Windows, Linux',
+            'Prix / licence': 'Gratuit / Apache 2.0',
+            'Différence clé': 'Environnement pour le travail scientifique avec modèles externes.',
+          },
+          {
+            Application: '[GPT Researcher](/fr/power-local-llm/gpt-researcher-review)',
+            Plateformes: 'Mac, Windows, Linux',
+            'Prix / licence': 'Gratuit / Apache 2.0',
+            'Différence clé': 'Agent qui rédige des rapports à partir de sources web et locales.',
+          },
+        ],
+        note: 'Aucune n’a été testée face à OpenResearch.',
+      },
+      faq: {
+        id: 'faq',
+        title: 'Questions fréquentes',
+        faqs: [
+          {
+            q: 'OpenResearch est-il gratuit ?',
+            a: 'L’application est sous licence MIT. Le calcul géré est payant, et l’agent ou le modèle connecté peut facturer à part.',
+          },
+          {
+            q: 'Fonctionne-t-il hors ligne ?',
+            a: 'Ce n’est pas précisé. Un modèle local assure l’inférence, mais la recherche bibliographique utilise des bases en ligne.',
+          },
+          {
+            q: 'La version Windows est-elle prête ?',
+            a: 'Elle est indiquée en bêta et requiert Git for Windows.',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: 'Verdict',
+        content: 'OpenResearch est un choix open source actif pour les chercheurs qui veulent suivre des expériences menées par un agent. Pour une inférence locale, utilisez OpenCode avec un serveur local, coupez les statistiques si vous préférez et attendez une bêta sous Windows. Nous n’avons pas testé la qualité des recherches.',
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README, licence et historique des commits',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — versions publiées et dates',
+          '[openresearch.sh](https://openresearch.sh) — site officiel',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — politique de confidentialité',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'À lire aussi',
+        items: [
+          '[Local Deep Research](/fr/power-local-llm/local-deep-research-review)',
+          '[Kady](/fr/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/fr/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/fr/power-local-llm/gpt-researcher-review)',
+          '[Annuaire des logiciels d’IA locale](/fr/directory)',
+        ],
+      },
+    },
+  },
+  es: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'OpenResearch: los modelos locales se configuran mediante OpenCode',
+    seoTitle: 'OpenResearch: los modelos locales van por OpenCode',
+    intro: 'OpenResearch es una app de escritorio y línea de comandos con licencia MIT de alphaXiv que pone agentes de programación a investigar: leen literatura, plantean hipótesis y ejecutan experimentos. La versión 0.3.0 salió el 22 de diciembre de 2026 y el código se actualizó el 25 de diciembre de 2026. PromptQuorum no la ha instalado ni probado.',
+    metaDescription: 'OpenResearch es un espacio MIT gratuito de agentes de investigación de alphaXiv. Los modelos locales van por OpenCode y la analítica se desactiva.',
+    twitterDescription: 'OpenResearch es un espacio MIT gratuito de agentes de investigación de alphaXiv. Los modelos locales van por OpenCode y la analítica se desactiva.',
+    audience: 'Investigadores y profesionales del machine learning que quieren que un agente planifique y ejecute experimentos.',
+    readTime: '6 min de lectura',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'reseña de OpenResearch',
+    targetKeywords: [
+      'reseña de OpenResearch',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'agente de investigación con IA',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**OpenResearch da a un agente de programación un espacio para buscar literatura, formular hipótesis y experimentar, y guarda los registros en tu equipo.** **El modelo que razona depende del agente que elijas.**',
+    quickAnswerTop: {
+      es: {
+        question: '¿Puede OpenResearch usar modelos locales?',
+        answer: 'Sí, mediante OpenCode con LM Studio, oMLX, Rapid-MLX, Ollama o un endpoint propio. Con Claude Code o Codex las llamadas van a esos proveedores.',
+        bullets: [
+          'Los experimentos se ejecutan en local, por SSH o en servicios de cómputo.',
+          'El proyecto dice que no recoge tu código ni los rastros de los agentes.',
+          'Las versiones oficiales envían analítica que puedes apagar.',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: 'Respuesta rápida',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'Antes de instalar OpenResearch',
+        anchor: 'before-you-install',
+      },
+      {
+        label: '¿Qué es OpenResearch?',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: 'Cómo conseguirlo',
+        anchor: 'get-it',
+      },
+      {
+        label: 'Funciones según las fuentes',
+        anchor: 'key-features',
+      },
+      {
+        label: 'Flujo de datos y privacidad',
+        anchor: 'privacy',
+      },
+      {
+        label: 'Competidores y alternativas',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: 'Preguntas frecuentes',
+        anchor: 'faq',
+      },
+      {
+        label: 'Veredicto',
+        anchor: 'verdict',
+      },
+      {
+        label: 'Fuentes',
+        anchor: 'sources',
+      },
+      {
+        label: 'Lecturas relacionadas',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: 'Puntos clave',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearch es un entorno que convierte agentes de programación en agentes de investigación y registra los experimentos.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Planteas una pregunta a un agente; busca artículos, ejecuta experimentos y guarda los registros en tu ordenador.',
+          },
+        ],
+        items: [
+          'Agentes: Claude Code, Codex, OpenCode, Cursor y Google Antigravity.',
+          'Literatura: alphaXiv, bioRxiv y PubMed.',
+          'Registros: experimentos en una base SQL local con logs y código.',
+          'Licencia: MIT; el cómputo gestionado es opcional y de pago.',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'Antes de instalar OpenResearch',
+        content: '**Elige primero el agente y revisa el ajuste de analítica.**',
+        items: [
+          'Poco destacado: la vía local está documentada para OpenCode, así que cuenta con ese agente si la inferencia debe quedarse en tu hardware.',
+          'Límite conocido: tras pasar a la 0.3.0 no se puede volver a una 0.2.x, según las [notas de versión](https://github.com/alphaXiv/OpenResearch/releases).',
+          'Cuidado: las versiones oficiales envían por defecto analítica y comentarios del agente; desactívalos en Ajustes o con `orx telemetry off`.',
+          'Problema notificado: una [incidencia abierta](https://github.com/alphaXiv/OpenResearch/issues/686) dice que los chats borrados dejan sesiones en la base de datos del agente.',
+          'Alternativas: consulta la comparación más abajo.',
+        ],
+        note: 'Consultado el 25 de diciembre de 2026; PromptQuorum no ha instalado ni probado OpenResearch.',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: '¿Qué es OpenResearch?',
+        content: [
+          '**OpenResearch es un espacio alrededor de agentes de programación existentes, no un modelo propio.** Los agentes buscan literatura, proponen hipótesis, ejecutan experimentos y generan resultados de investigación.',
+          'Es un proyecto de alphaXiv. La política de privacidad nombra a alphaXiv Inc., que opera como OpenResearch, en San Francisco.',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: 'Cómo conseguirlo',
+        content: [
+          '**Descarga la app de escritorio para tu sistema; también hay versión de línea de comandos.**',
+        ],
+        columns: [
+          'Opción',
+          'Cómo conseguirlo',
+        ],
+        rows: [
+          {
+            Opción: 'Mac',
+            'Cómo conseguirlo': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest), Apple Silicon e Intel, macOS 11 o posterior',
+          },
+          {
+            Opción: 'Windows',
+            'Cómo conseguirlo': 'Instalador `.exe` en la misma página, en beta, requiere Git for Windows',
+          },
+          {
+            Opción: 'Linux',
+            'Cómo conseguirlo': 'AppImage para x86_64 o arm64, glibc 2.35 o posterior',
+          },
+          {
+            Opción: 'Línea de comandos',
+            'Cómo conseguirlo': 'Comando `orx`; `orx up` abre un panel en 127.0.0.1:4791',
+          },
+          {
+            Opción: 'Sitio web',
+            'Cómo conseguirlo': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            Opción: 'Código fuente',
+            'Cómo conseguirlo': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            Opción: 'Política de privacidad',
+            'Cómo conseguirlo': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            Opción: 'Precio',
+            'Cómo conseguirlo': 'App gratis; el cómputo gestionado es opcional y de pago',
+          },
+          {
+            Opción: 'Versión',
+            'Cómo conseguirlo': '0.3.0 (22 de diciembre de 2026)',
+          },
+        ],
+        note: 'Necesitas un agente de programación. Una cuenta gratuita en la web sirve para avisos por correo y cómputo gestionado.',
+      },
+      features: {
+        id: 'key-features',
+        title: 'Funciones según las fuentes',
+        content: [
+          '**Las funciones siguientes proceden del repositorio y no las hemos probado.**',
+        ],
+        items: [
+          'Búsqueda de literatura en alphaXiv, bioRxiv y PubMed.',
+          'Historial de experimentos en base local con logs, código y resultados.',
+          'Cómputo en tu equipo, SSH, Slurm, Kubernetes, Modal, Ray, Tinker o Hugging Face Jobs.',
+          'Vista de escritorio para revisar lo que hicieron los agentes y la evidencia.',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: 'Flujo de datos y privacidad',
+        content: [
+          '**El proyecto indica que proyectos, conversaciones, experimentos y logs se quedan en tu equipo y que no recoge tu código ni los rastros del agente.** Son sus declaraciones; no hemos inspeccionado el tráfico.',
+          'La analítica está activada por defecto y ligada a un identificador aleatorio; el proyecto dice que no recoge prompts, contenido de archivos ni nombres de repositorios. Recuentos anonimizados de tokens y mensajes alimentan un ranking público de modelos. Agentes en la nube, cómputo gestionado y servicios remotos envían datos a sus proveedores.',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: 'Competidores y alternativas',
+        columns: [
+          'App',
+          'Plataformas',
+          'Precio / licencia',
+          'Diferencia clave',
+        ],
+        rows: [
+          {
+            App: '[Local Deep Research](/es/power-local-llm/local-deep-research-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Precio / licencia': 'Gratis / MIT',
+            'Diferencia clave': 'Agente de investigación profunda autoalojado con citas en web, arXiv, PubMed y tus archivos.',
+          },
+          {
+            App: '[Kady](/es/power-local-llm/kady-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Precio / licencia': 'Gratis / MIT',
+            'Diferencia clave': 'Asistente de investigación con Ollama local o modelos en la nube.',
+          },
+          {
+            App: '[AIPOCH Open-Science](/es/power-local-llm/aipoch-open-science-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Precio / licencia': 'Gratis / Apache 2.0',
+            'Diferencia clave': 'Entorno de trabajo científico con modelos externos.',
+          },
+          {
+            App: '[GPT Researcher](/es/power-local-llm/gpt-researcher-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Precio / licencia': 'Gratis / Apache 2.0',
+            'Diferencia clave': 'Agente que redacta informes a partir de fuentes web y locales.',
+          },
+        ],
+        note: 'Ninguno se ha probado frente a OpenResearch.',
+      },
+      faq: {
+        id: 'faq',
+        title: 'Preguntas frecuentes',
+        faqs: [
+          {
+            q: '¿Es gratis OpenResearch?',
+            a: 'La app tiene licencia MIT. El cómputo gestionado es de pago y el agente o modelo que conectes puede cobrar aparte.',
+          },
+          {
+            q: '¿Funciona sin conexión?',
+            a: 'No se indica. Un modelo local cubre la inferencia, pero la búsqueda de literatura usa bases en línea.',
+          },
+          {
+            q: '¿Está lista la versión de Windows?',
+            a: 'Figura como beta y requiere Git for Windows.',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: 'Veredicto',
+        content: 'OpenResearch es una opción activa y de código abierto para quien quiera seguir experimentos hechos por un agente. Para inferencia local usa OpenCode con un servidor local, apaga la analítica si lo prefieres y cuenta con que Windows está en beta. No hemos probado la calidad de la investigación.',
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README, licencia e historial de commits',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — versiones y fechas',
+          '[openresearch.sh](https://openresearch.sh) — sitio oficial',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — política de privacidad',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Lecturas relacionadas',
+        items: [
+          '[Local Deep Research](/es/power-local-llm/local-deep-research-review)',
+          '[Kady](/es/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/es/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/es/power-local-llm/gpt-researcher-review)',
+          '[Directorio de software de IA local](/es/directory)',
+        ],
+      },
+    },
+  },
+  pt: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'OpenResearch: os modelos locais são configurados pelo OpenCode',
+    seoTitle: 'OpenResearch: modelos locais passam pelo OpenCode',
+    intro: 'OpenResearch é um app de desktop e linha de comando sob licença MIT da alphaXiv que coloca agentes de programação para pesquisar: eles leem a literatura, criam hipóteses e rodam experimentos. A versão 0.3.0 saiu em 22 de dezembro de 2026 e o código foi atualizado em 25 de dezembro de 2026. A PromptQuorum não a instalou nem testou.',
+    metaDescription: 'OpenResearch é um ambiente MIT gratuito de agentes de pesquisa da alphaXiv. Modelos locais passam pelo OpenCode, e a análise pode ser desligada.',
+    twitterDescription: 'OpenResearch é um ambiente MIT gratuito de agentes de pesquisa da alphaXiv. Modelos locais passam pelo OpenCode, e a análise pode ser desligada.',
+    audience: 'Pesquisadores e profissionais de machine learning que querem um agente planejando e executando experimentos.',
+    readTime: '6 min de leitura',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'análise do OpenResearch',
+    targetKeywords: [
+      'análise do OpenResearch',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'agente de pesquisa com IA',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**O OpenResearch dá a um agente de programação um espaço para buscar literatura, criar hipóteses e experimentar, guardando os registros na sua máquina.** **O modelo que raciocina depende do agente escolhido.**',
+    quickAnswerTop: {
+      pt: {
+        question: 'O OpenResearch usa modelos locais?',
+        answer: 'Sim, pelo OpenCode com LM Studio, oMLX, Rapid-MLX, Ollama ou um endpoint próprio. Com Claude Code ou Codex, as chamadas vão para esses fornecedores.',
+        bullets: [
+          'Os experimentos rodam localmente, por SSH ou em serviços de computação.',
+          'O projeto diz não coletar seu código nem os rastros dos agentes.',
+          'As versões oficiais enviam análises que você pode desativar.',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: 'Resposta rápida',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'Antes de instalar o OpenResearch',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'O que é o OpenResearch?',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: 'Como obter',
+        anchor: 'get-it',
+      },
+      {
+        label: 'Recursos segundo as fontes',
+        anchor: 'key-features',
+      },
+      {
+        label: 'Fluxo de dados e privacidade',
+        anchor: 'privacy',
+      },
+      {
+        label: 'Concorrentes e alternativas',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: 'Perguntas frequentes',
+        anchor: 'faq',
+      },
+      {
+        label: 'Veredito',
+        anchor: 'verdict',
+      },
+      {
+        label: 'Fontes',
+        anchor: 'sources',
+      },
+      {
+        label: 'Leituras relacionadas',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: 'Pontos principais',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'O OpenResearch é uma estrutura que transforma agentes de programação em agentes de pesquisa e registra os experimentos.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'Você faz uma pergunta a um agente; ele busca artigos, roda experimentos e guarda os registros no seu computador.',
+          },
+        ],
+        items: [
+          'Agentes: Claude Code, Codex, OpenCode, Cursor e Google Antigravity.',
+          'Literatura: alphaXiv, bioRxiv e PubMed.',
+          'Registros: experimentos em banco SQL local com logs e código.',
+          'Licença: MIT; computação gerenciada é opcional e paga.',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'Antes de instalar o OpenResearch',
+        content: '**Escolha primeiro o agente e confira a configuração de análise.**',
+        items: [
+          'Pouco destacado: o caminho local é documentado para o OpenCode; se a inferência precisa ficar no seu hardware, planeje usar esse agente.',
+          'Limite conhecido: depois de migrar para a 0.3.0 não dá para voltar à 0.2.x, segundo as [notas da versão](https://github.com/alphaXiv/OpenResearch/releases).',
+          'Atenção: versões oficiais enviam por padrão análises de uso e feedback do agente; desative nas configurações ou com `orx telemetry off`.',
+          'Problema relatado: uma [issue aberta](https://github.com/alphaXiv/OpenResearch/issues/686) diz que conversas apagadas deixam sessões no banco de dados do agente.',
+          'Alternativas: veja a comparação abaixo.',
+        ],
+        note: 'Consultado em 25 de dezembro de 2026; a PromptQuorum não instalou nem testou o OpenResearch.',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'O que é o OpenResearch?',
+        content: [
+          '**O OpenResearch é um ambiente em torno de agentes de programação já existentes, não um modelo próprio.** Os agentes buscam literatura, propõem hipóteses, rodam experimentos e produzem artefatos de pesquisa.',
+          'É um projeto da alphaXiv. A política de privacidade cita a alphaXiv Inc., que atua como OpenResearch, em San Francisco.',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: 'Como obter',
+        content: [
+          '**Baixe o app de desktop do seu sistema; também há versão de linha de comando.**',
+        ],
+        columns: [
+          'Opção',
+          'Como obter',
+        ],
+        rows: [
+          {
+            Opção: 'Mac',
+            'Como obter': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest), Apple Silicon e Intel, macOS 11 ou superior',
+          },
+          {
+            Opção: 'Windows',
+            'Como obter': 'Instalador `.exe` na mesma página, em beta, exige Git for Windows',
+          },
+          {
+            Opção: 'Linux',
+            'Como obter': 'AppImage para x86_64 ou arm64, glibc 2.35 ou superior',
+          },
+          {
+            Opção: 'Linha de comando',
+            'Como obter': 'Comando `orx`; `orx up` abre um painel em 127.0.0.1:4791',
+          },
+          {
+            Opção: 'Site',
+            'Como obter': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            Opção: 'Código-fonte',
+            'Como obter': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            Opção: 'Política de privacidade',
+            'Como obter': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            Opção: 'Preço',
+            'Como obter': 'App grátis; a computação gerenciada é opcional e paga',
+          },
+          {
+            Opção: 'Versão',
+            'Como obter': '0.3.0 (22 de dezembro de 2026)',
+          },
+        ],
+        note: 'É preciso um agente de programação. Uma conta gratuita no site serve para e-mails e computação gerenciada.',
+      },
+      features: {
+        id: 'key-features',
+        title: 'Recursos segundo as fontes',
+        content: [
+          '**Os recursos abaixo vêm do repositório e não foram testados por nós.**',
+        ],
+        items: [
+          'Busca de literatura no alphaXiv, bioRxiv e PubMed.',
+          'Histórico de experimentos em banco local com logs, código e artefatos.',
+          'Computação na máquina, SSH, Slurm, Kubernetes, Modal, Ray, Tinker ou Hugging Face Jobs.',
+          'Visão no desktop para conferir o que os agentes fizeram e as evidências.',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: 'Fluxo de dados e privacidade',
+        content: [
+          '**O projeto informa que projetos, conversas, experimentos e logs ficam na sua máquina e que não coleta seu código nem os rastros do agente.** São declarações dele; não inspecionamos o tráfego.',
+          'A análise de uso vem ativada e ligada a um ID aleatório; o projeto diz não coletar prompts, conteúdo de arquivos nem nomes de repositórios. Contagens anônimas de tokens e mensagens alimentam um ranking público de modelos. Agentes em nuvem, computação gerenciada e serviços remotos enviam dados aos respectivos fornecedores.',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: 'Concorrentes e alternativas',
+        columns: [
+          'App',
+          'Plataformas',
+          'Preço / licença',
+          'Diferença principal',
+        ],
+        rows: [
+          {
+            App: '[Local Deep Research](/pt/power-local-llm/local-deep-research-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Preço / licença': 'Grátis / MIT',
+            'Diferença principal': 'Agente de pesquisa profunda auto-hospedado, com citações na web, arXiv, PubMed e seus arquivos.',
+          },
+          {
+            App: '[Kady](/pt/power-local-llm/kady-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Preço / licença': 'Grátis / MIT',
+            'Diferença principal': 'Assistente de pesquisa com Ollama local ou modelos em nuvem.',
+          },
+          {
+            App: '[AIPOCH Open-Science](/pt/power-local-llm/aipoch-open-science-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Preço / licença': 'Grátis / Apache 2.0',
+            'Diferença principal': 'Ambiente para trabalho científico com modelos externos.',
+          },
+          {
+            App: '[GPT Researcher](/pt/power-local-llm/gpt-researcher-review)',
+            Plataformas: 'Mac, Windows, Linux',
+            'Preço / licença': 'Grátis / Apache 2.0',
+            'Diferença principal': 'Agente que escreve relatórios a partir de fontes web e locais.',
+          },
+        ],
+        note: 'Nenhuma foi testada contra o OpenResearch.',
+      },
+      faq: {
+        id: 'faq',
+        title: 'Perguntas frequentes',
+        faqs: [
+          {
+            q: 'O OpenResearch é gratuito?',
+            a: 'O app é licenciado sob MIT. A computação gerenciada é paga, e o agente ou modelo conectado pode cobrar à parte.',
+          },
+          {
+            q: 'Funciona offline?',
+            a: 'Não é informado. Um modelo local faz a inferência, mas a busca de literatura usa bases online.',
+          },
+          {
+            q: 'A versão Windows está pronta?',
+            a: 'Ela aparece como beta e exige Git for Windows.',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: 'Veredito',
+        content: 'O OpenResearch é uma opção ativa e de código aberto para quem quer acompanhar experimentos feitos por um agente. Para inferência local, use o OpenCode com um servidor local, desligue a análise se preferir e espere o Windows em beta. Não testamos a qualidade da pesquisa.',
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README, licença e histórico de commits',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — versões e datas',
+          '[openresearch.sh](https://openresearch.sh) — site oficial',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — política de privacidade',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'Leituras relacionadas',
+        items: [
+          '[Local Deep Research](/pt/power-local-llm/local-deep-research-review)',
+          '[Kady](/pt/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/pt/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/pt/power-local-llm/gpt-researcher-review)',
+          '[Diretório de software de IA local](/pt/directory)',
+        ],
+      },
+    },
+  },
+  ja: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'OpenResearchレビュー：ローカルモデルはOpenCode経由で設定',
+    seoTitle: 'OpenResearch：ローカルモデルはOpenCode経由',
+    intro: 'OpenResearchはalphaXivがMITライセンスで公開するデスクトップアプリとコマンドラインで、コーディングエージェントを研究エージェントとして動かします。文献を読み、仮説を立て、実験を実行します。バージョン0.3.0は2026年12月22日公開、コードの最終更新は2026年12月25日です。PromptQuorumはインストールもテストもしていません。READMEには日本語版もあります。',
+    metaDescription: 'OpenResearchはalphaXivによる無料のMITライセンス研究エージェント環境です。ローカルモデルはOpenCode経由で使い、公式ビルドの利用分析は停止できます。',
+    twitterDescription: 'OpenResearchはalphaXivによる無料のMITライセンス研究エージェント環境です。ローカルモデルはOpenCode経由で使い、公式ビルドの利用分析は停止できます。',
+    audience: '実験の計画と実行をエージェントに任せたい研究者や機械学習の担当者。',
+    readTime: '6分で読める',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'OpenResearch レビュー',
+    targetKeywords: [
+      'OpenResearch レビュー',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'AI 研究エージェント',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**OpenResearchは、コーディングエージェントに文献調査、仮説、実験の作業場を与え、記録を手元のマシンに残します。** **どのモデルが考えるかは選ぶエージェント次第です。**',
+    quickAnswerTop: {
+      ja: {
+        question: 'OpenResearchはローカルモデルを使えますか？',
+        answer: 'はい。OpenCodeからLM Studio、oMLX、Rapid-MLX、Ollama、独自の接続先を使います。Claude CodeやCodexではその事業者にモデル呼び出しが送られます。',
+        bullets: [
+          '実験はローカル、SSH、クラスターやクラウドで実行できます。',
+          'コードやエージェントの記録は収集しないとされています。',
+          '公式ビルドは停止できる利用分析を送ります。',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: '結論',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'OpenResearchを入れる前に',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'OpenResearchとは',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: '入手方法',
+        anchor: 'get-it',
+      },
+      {
+        label: '公式資料にある機能',
+        anchor: 'key-features',
+      },
+      {
+        label: 'データの流れとプライバシー',
+        anchor: 'privacy',
+      },
+      {
+        label: '競合と代替候補',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: 'よくある質問',
+        anchor: 'faq',
+      },
+      {
+        label: '総評',
+        anchor: 'verdict',
+      },
+      {
+        label: '出典',
+        anchor: 'sources',
+      },
+      {
+        label: '関連記事',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: '重要ポイント',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearchはコーディングエージェントを研究エージェントにし、実験を記録する枠組みです。',
+          },
+          {
+            type: 'plain-terms',
+            text: 'エージェントに研究の問いを渡すと、論文を探し、実験を実行し、記録を手元に残します。',
+          },
+        ],
+        items: [
+          '対応エージェント：Claude Code、Codex、OpenCode、Cursor、Google Antigravity。',
+          '文献：alphaXiv、bioRxiv、PubMed。',
+          '記録：実験はローカルのSQLデータベースにログとコード付きで保存。',
+          'ライセンス：MIT。マネージド計算資源は任意で有料。',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'OpenResearchを入れる前に',
+        content: '**まず使うエージェントを決め、分析送信の設定を確認してください。**',
+        items: [
+          '目立たない点：ローカル利用はOpenCode向けに説明されています。推論を自分の機器内にとどめるならこのエージェントを使います。',
+          '既知の制限：[リリースノート](https://github.com/alphaXiv/OpenResearch/releases)によると、0.3.0に移ると0.2.xに戻せません。',
+          '注意：公式ビルドは利用分析とエージェントの報告を初期状態で送ります。設定か`orx telemetry off`で停止できます。',
+          '報告されている問題：[未解決のIssue](https://github.com/alphaXiv/OpenResearch/issues/686)では、削除したチャットがエージェントのデータベースにセッションを残すとされています。',
+          '代替候補：下の比較をご覧ください。',
+        ],
+        note: '2026年12月25日に確認。PromptQuorumはOpenResearchのインストールもテストもしていません。',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'OpenResearchとは',
+        content: [
+          '**OpenResearchは独自モデルではなく、既存のコーディングエージェントを囲む作業環境です。** 文献を探し、仮説を立て、実験して研究成果物を作ります。',
+          'alphaXivのプロジェクトです。プライバシーポリシーには、OpenResearchとして事業を行うalphaXiv Inc.（サンフランシスコ）と記されています。',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: '入手方法',
+        content: [
+          '**お使いのOS向けのデスクトップアプリを入手します。コマンドライン版もあります。**',
+        ],
+        columns: [
+          '項目',
+          '入手方法',
+        ],
+        rows: [
+          {
+            '項目': 'Mac',
+            '入手方法': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest)（Apple SiliconとIntel、macOS 11以降）',
+          },
+          {
+            '項目': 'Windows',
+            '入手方法': '同ページのSetup `.exe`（ベータ版扱い。Git for Windowsが必要）',
+          },
+          {
+            '項目': 'Linux',
+            '入手方法': 'x86_64またはarm64のAppImage（glibc 2.35以降）',
+          },
+          {
+            '項目': 'コマンドライン',
+            '入手方法': 'コマンド`orx`。`orx up`で127.0.0.1:4791の画面が開く',
+          },
+          {
+            '項目': '公式サイト',
+            '入手方法': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            '項目': 'ソースコード',
+            '入手方法': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            '項目': 'プライバシーポリシー',
+            '入手方法': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            '項目': '価格',
+            '入手方法': 'アプリは無料。マネージド計算資源は任意の有料サービス',
+          },
+          {
+            '項目': 'バージョン',
+            '入手方法': '0.3.0（2026年12月22日）',
+          },
+        ],
+        note: 'コーディングエージェントが必要です。サイトの無料アカウントはメール通知とマネージド計算に使います。',
+      },
+      features: {
+        id: 'key-features',
+        title: '公式資料にある機能',
+        content: [
+          '**以下はリポジトリの説明で、当サイトは未検証です。**',
+        ],
+        items: [
+          'alphaXiv、bioRxiv、PubMedで文献を検索。',
+          'ログ、コード、成果物を含む実験履歴をローカルDBに保存。',
+          '手元のPC、SSH、Slurm、Kubernetes、Modal、Ray、Tinker、Hugging Face Jobsで計算。',
+          'エージェントの操作と結果の根拠を確認できる画面。',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: 'データの流れとプライバシー',
+        content: [
+          '**プロジェクトは、会話、実験、ログは手元に残り、コードやエージェントの記録は収集しないとしています。** これは同社の説明で、当サイトは通信を調べていません。',
+          '利用分析は初期状態で有効で、ランダムなインストールIDに紐づきます。プロンプト、ファイル内容、リポジトリ名は収集しないとされ、匿名化したトークン数とメッセージ数は公開ランキングに使われます。クラウドのエージェントや計算サービスには各事業者にデータが送られます。',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: '競合と代替候補',
+        columns: [
+          'アプリ',
+          '対応環境',
+          '価格 / ライセンス',
+          '主な違い',
+        ],
+        rows: [
+          {
+            'アプリ': '[Local Deep Research](/ja/power-local-llm/local-deep-research-review)',
+            '対応環境': 'Mac, Windows, Linux',
+            '価格 / ライセンス': '無料 / MIT',
+            '主な違い': 'Web、arXiv、PubMed、手元の文書を横断し引用付きで調べる自己ホスト型エージェント。',
+          },
+          {
+            'アプリ': '[Kady](/ja/power-local-llm/kady-review)',
+            '対応環境': 'Mac, Windows, Linux',
+            '価格 / ライセンス': '無料 / MIT',
+            '主な違い': 'ローカルのOllamaかクラウドモデルで使う研究アシスタント。',
+          },
+          {
+            'アプリ': '[AIPOCH Open-Science](/ja/power-local-llm/aipoch-open-science-review)',
+            '対応環境': 'Mac, Windows, Linux',
+            '価格 / ライセンス': '無料 / Apache 2.0',
+            '主な違い': '外部モデルも使える科学研究向けの作業環境。',
+          },
+          {
+            'アプリ': '[GPT Researcher](/ja/power-local-llm/gpt-researcher-review)',
+            '対応環境': 'Mac, Windows, Linux',
+            '価格 / ライセンス': '無料 / Apache 2.0',
+            '主な違い': 'Webや手元の資料から調査報告を書くエージェント。',
+          },
+        ],
+        note: 'いずれもOpenResearchと比較テストはしていません。',
+      },
+      faq: {
+        id: 'faq',
+        title: 'よくある質問',
+        faqs: [
+          {
+            q: 'OpenResearchは無料ですか？',
+            a: 'アプリはMITライセンスです。マネージド計算は有料で、接続するエージェントやモデルには別の料金がかかる場合があります。',
+          },
+          {
+            q: 'オフラインで動きますか？',
+            a: '記載はありません。ローカルモデルは推論を担いますが、文献検索はオンラインのデータベースを使います。',
+          },
+          {
+            q: 'Windows版は完成していますか？',
+            a: 'ベータ版とされ、Git for Windowsが必要です。',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: '総評',
+        content: 'エージェントの実験を追跡したい研究者にとって、OpenResearchは活発なオープンソースの選択肢です。ローカル推論にはOpenCodeとローカルサーバーを使い、必要なら分析送信を止め、Windowsはベータと考えてください。研究の品質は検証していません。',
+      },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README、ライセンス、コミット履歴',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — リリース、バージョン、日付',
+          '[openresearch.sh](https://openresearch.sh) — 公式サイト',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — プライバシーポリシー',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '関連記事',
+        items: [
+          '[Local Deep Research](/ja/power-local-llm/local-deep-research-review)',
+          '[Kady](/ja/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/ja/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/ja/power-local-llm/gpt-researcher-review)',
+          '[ローカルAIソフトウェア一覧](/ja/directory)',
+        ],
+      },
+    },
+  },
+  zh: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'OpenResearch 评测：本地模型需通过 OpenCode 配置',
+    seoTitle: 'OpenResearch：本地模型需经 OpenCode 配置',
+    intro: 'OpenResearch 是 alphaXiv 以 MIT 许可发布的桌面应用和命令行工具，让编码代理充当研究代理：阅读文献、提出假设并运行实验。0.3.0 版发布于2026年12月22日，代码最近更新于2026年12月25日。PromptQuorum 未安装也未测试。',
+    metaDescription: 'OpenResearch 是 alphaXiv 推出的免费 MIT 研究代理工作区。本地模型通过 OpenCode 使用，官方版本默认发送可关闭的使用分析。本文整理安装、数据与局限。',
+    twitterDescription: 'OpenResearch 是 alphaXiv 推出的免费 MIT 研究代理工作区。本地模型通过 OpenCode 使用，官方版本默认发送可关闭的使用分析。本文整理安装、数据与局限。',
+    audience: '希望让代理规划并执行实验的研究人员和机器学习从业者。',
+    readTime: '阅读约6分钟',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'OpenResearch 评测',
+    targetKeywords: [
+      'OpenResearch 评测',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'AI 研究代理',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**OpenResearch 为编码代理提供文献检索、假设和实验的工作区，并把记录留在你的电脑上。** **由哪个模型推理取决于你选的代理。**',
+    quickAnswerTop: {
+      zh: {
+        question: 'OpenResearch 能用本地模型吗？',
+        answer: '可以，通过 OpenCode 连接 LM Studio、oMLX、Rapid-MLX、Ollama 或自定义接口。使用 Claude Code 或 Codex 时，模型调用发给相应厂商。',
+        bullets: [
+          '实验可在本地、SSH 或集群与云服务上运行。',
+          '项目称不收集你的代码和代理记录。',
+          '官方版本发送可关闭的使用分析。',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: '快速回答',
+        anchor: 'quick-answer',
+      },
+      {
+        label: '安装 OpenResearch 之前',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'OpenResearch 是什么',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: '获取方式',
+        anchor: 'get-it',
+      },
+      {
+        label: '资料中列出的功能',
+        anchor: 'key-features',
+      },
+      {
+        label: '数据流向与隐私',
+        anchor: 'privacy',
+      },
+      {
+        label: '同类与替代方案',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: '常见问题',
+        anchor: 'faq',
+      },
+      {
+        label: '结论',
+        anchor: 'verdict',
+      },
+      {
+        label: '来源',
+        anchor: 'sources',
+      },
+      {
+        label: '相关阅读',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: '核心要点',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearch 是把编码代理变成研究代理并记录实验的框架。',
+          },
+          {
+            type: 'plain-terms',
+            text: '给代理一个研究问题，它会查论文、跑实验，并把日志保存在你的电脑上。',
+          },
+        ],
+        items: [
+          '支持的代理：Claude Code、Codex、OpenCode、Cursor 和 Google Antigravity。',
+          '文献来源：alphaXiv、bioRxiv 和 PubMed。',
+          '记录：实验连同日志和代码存入本地 SQL 数据库。',
+          '许可：MIT；托管算力为可选付费项。',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: '安装 OpenResearch 之前',
+        content: '**先确定用哪个代理，并检查分析设置。**',
+        items: [
+          '不显眼的一点：本地方式是针对 OpenCode 说明的；若推理必须留在自己的硬件上，需使用该代理。',
+          '已知限制：[发布说明](https://github.com/alphaXiv/OpenResearch/releases)称升级到 0.3.0 后无法退回 0.2.x。',
+          '注意：官方版本默认发送产品分析和代理反馈，可在设置中或用 `orx telemetry off` 关闭。',
+          '已报告的问题：一个[未解决的 issue](https://github.com/alphaXiv/OpenResearch/issues/686) 称删除的对话会在代理数据库中留下会话。',
+          '替代方案：见下方对比。',
+        ],
+        note: '2026年12月25日查阅；PromptQuorum 未安装也未测试 OpenResearch。',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'OpenResearch 是什么',
+        content: [
+          '**OpenResearch 是围绕现有编码代理的工作区，本身不是模型。** 代理检索文献、提出假设、运行实验并产出研究成果。',
+          '它是 alphaXiv 的项目。隐私政策载明运营方为以 OpenResearch 名义经营的 alphaXiv Inc.（旧金山）。',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: '获取方式',
+        content: [
+          '**下载对应系统的桌面应用，也提供命令行版本。**',
+        ],
+        columns: [
+          '选项',
+          '获取方式',
+        ],
+        rows: [
+          {
+            '选项': 'Mac',
+            '获取方式': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest)，支持 Apple Silicon 与 Intel，macOS 11 或更高',
+          },
+          {
+            '选项': 'Windows',
+            '获取方式': '同一页面的 Setup `.exe`（标注为测试版，需要 Git for Windows）',
+          },
+          {
+            '选项': 'Linux',
+            '获取方式': 'x86_64 或 arm64 的 AppImage，需 glibc 2.35 或更高',
+          },
+          {
+            '选项': '命令行',
+            '获取方式': '命令 `orx`；`orx up` 在 127.0.0.1:4791 打开面板',
+          },
+          {
+            '选项': '官网',
+            '获取方式': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            '选项': '源代码',
+            '获取方式': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            '选项': '隐私政策',
+            '获取方式': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            '选项': '价格',
+            '获取方式': '应用免费；托管算力为可选付费服务',
+          },
+          {
+            '选项': '版本',
+            '获取方式': '0.3.0（2026年12月22日）',
+          },
+        ],
+        note: '需要一个编码代理。网站免费账户用于邮件更新和托管算力。',
+      },
+      features: {
+        id: 'key-features',
+        title: '资料中列出的功能',
+        content: [
+          '**以下功能来自代码仓库，我们未做测试。**',
+        ],
+        items: [
+          '通过 alphaXiv、bioRxiv 和 PubMed 检索文献。',
+          '本地数据库保存实验历史、日志、代码和成果。',
+          '算力可选本机、SSH、Slurm、Kubernetes、Modal、Ray、Tinker 或 Hugging Face Jobs。',
+          '桌面界面可查看代理做了什么以及结果依据。',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: '数据流向与隐私',
+        content: [
+          '**项目称项目、对话、实验和日志保存在你的电脑上，且不收集代码和代理记录。** 这是项目方的说明，我们未检查网络流量。',
+          '使用分析默认开启，绑定随机安装 ID；项目称不收集提示、文件内容和仓库名。匿名的 token 与消息计数用于公开的模型排行。云端代理、托管算力和远程服务会把数据交给各自的提供商。',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: '同类与替代方案',
+        columns: [
+          '应用',
+          '平台',
+          '价格 / 许可证',
+          '主要区别',
+        ],
+        rows: [
+          {
+            '应用': '[Local Deep Research](/zh/power-local-llm/local-deep-research-review)',
+            '平台': 'Mac, Windows, Linux',
+            '价格 / 许可证': '免费 / MIT',
+            '主要区别': '可自托管的深度研究代理，跨网页、arXiv、PubMed 和本地文件并给出引用。',
+          },
+          {
+            '应用': '[Kady](/zh/power-local-llm/kady-review)',
+            '平台': 'Mac, Windows, Linux',
+            '价格 / 许可证': '免费 / MIT',
+            '主要区别': '支持本地 Ollama 或云端模型的科研助手。',
+          },
+          {
+            '应用': '[AIPOCH Open-Science](/zh/power-local-llm/aipoch-open-science-review)',
+            '平台': 'Mac, Windows, Linux',
+            '价格 / 许可证': '免费 / Apache 2.0',
+            '主要区别': '可接外部模型的科研工作台。',
+          },
+          {
+            '应用': '[GPT Researcher](/zh/power-local-llm/gpt-researcher-review)',
+            '平台': 'Mac, Windows, Linux',
+            '价格 / 许可证': '免费 / Apache 2.0',
+            '主要区别': '从网页和本地资料撰写研究报告的代理。',
+          },
+        ],
+        note: '它们未与 OpenResearch 做过对比测试。',
+      },
+      faq: {
+        id: 'faq',
+        title: '常见问题',
+        faqs: [
+          {
+            q: 'OpenResearch 免费吗？',
+            a: '应用采用 MIT 许可。托管算力收费，所接代理或模型可能另行计费。',
+          },
+          {
+            q: '能离线使用吗？',
+            a: '没有说明。本地模型可完成推理，但文献检索使用在线数据库。',
+          },
+          {
+            q: 'Windows 版成熟了吗？',
+            a: '标注为测试版，需要 Git for Windows。',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: '结论',
+        content: '对想围绕代理跟踪实验的研究者，OpenResearch 是活跃的开源选择。要本地推理请用 OpenCode 加本地服务器，按需关闭分析，并把 Windows 版视为测试版。我们未测试研究质量。',
+      },
+      sources: {
+        id: 'sources',
+        title: '来源',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README、许可证和提交记录',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — 发布版本与日期',
+          '[openresearch.sh](https://openresearch.sh) — 官方网站',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — 隐私政策',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '相关阅读',
+        items: [
+          '[Local Deep Research](/zh/power-local-llm/local-deep-research-review)',
+          '[Kady](/zh/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/zh/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/zh/power-local-llm/gpt-researcher-review)',
+          '[本地 AI 软件目录](/zh/directory)',
+        ],
+      },
+    },
+  },
+  ar: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'مراجعة OpenResearch: النماذج المحلية تُعدّ عبر OpenCode',
+    seoTitle: 'OpenResearch: النماذج المحلية تُعدّ عبر OpenCode',
+    intro: 'OpenResearch تطبيق سطح مكتب وسطر أوامر برخصة MIT من alphaXiv يشغّل وكلاء البرمجة كوكلاء بحث: يقرؤون الأدبيات ويضعون الفرضيات وينفّذون التجارب. صدر الإصدار 0.3.0 في 22 ديسمبر 2026 وآخر تحديث للشيفرة في 25 ديسمبر 2026. لم تثبّته PromptQuorum ولم تختبره.',
+    metaDescription: 'OpenResearch بيئة وكلاء بحث مجانية برخصة MIT من alphaXiv. النماذج المحلية تعمل عبر OpenCode، وتحليلات الاستخدام مفعّلة ويمكن إيقافها.',
+    twitterDescription: 'OpenResearch بيئة وكلاء بحث مجانية برخصة MIT من alphaXiv. النماذج المحلية تعمل عبر OpenCode، وتحليلات الاستخدام مفعّلة ويمكن إيقافها.',
+    audience: 'الباحثون وممارسو تعلّم الآلة الذين يريدون وكيلًا يخطط للتجارب وينفّذها.',
+    readTime: '6 دقائق للقراءة',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'مراجعة OpenResearch',
+    targetKeywords: [
+      'مراجعة OpenResearch',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'وكيل بحث بالذكاء الاصطناعي',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**يمنح OpenResearch وكيل البرمجة مساحة للبحث في الأدبيات والفرضيات والتجارب، ويحفظ السجلات على جهازك.** **ويتوقف النموذج الذي يفكّر على الوكيل الذي تختاره.**',
+    quickAnswerTop: {
+      ar: {
+        question: 'هل يستطيع OpenResearch استخدام نماذج محلية؟',
+        answer: 'نعم عبر OpenCode مع LM Studio أو oMLX أو Rapid-MLX أو Ollama أو نقطة اتصال مخصصة. مع Claude Code أو Codex تذهب طلبات النموذج إلى تلك الشركات.',
+        bullets: [
+          'تعمل التجارب محليًا أو عبر SSH أو على خدمات الحوسبة.',
+          'يقول المشروع إنه لا يجمع شيفرتك ولا سجلات الوكلاء.',
+          'الإصدارات الرسمية ترسل تحليلات يمكنك إيقافها.',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: 'الإجابة السريعة',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'قبل تثبيت OpenResearch',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'ما هو OpenResearch؟',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: 'طريقة الحصول عليه',
+        anchor: 'get-it',
+      },
+      {
+        label: 'الميزات الواردة في المصادر',
+        anchor: 'key-features',
+      },
+      {
+        label: 'تدفق البيانات والخصوصية',
+        anchor: 'privacy',
+      },
+      {
+        label: 'المنافسون والبدائل',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: 'الأسئلة الشائعة',
+        anchor: 'faq',
+      },
+      {
+        label: 'الخلاصة',
+        anchor: 'verdict',
+      },
+      {
+        label: 'المصادر',
+        anchor: 'sources',
+      },
+      {
+        label: 'قراءات ذات صلة',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: 'النقاط الرئيسية',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearch إطار يحوّل وكلاء البرمجة إلى وكلاء بحث ويسجّل التجارب.',
+          },
+          {
+            type: 'plain-terms',
+            text: 'تطرح سؤالًا بحثيًا على وكيل فيبحث في الأوراق وينفّذ التجارب ويحفظ السجلات على حاسوبك.',
+          },
+        ],
+        items: [
+          'الوكلاء: Claude Code وCodex وOpenCode وCursor وGoogle Antigravity.',
+          'الأدبيات: alphaXiv وbioRxiv وPubMed.',
+          'السجلات: التجارب في قاعدة SQL محلية مع السجلات والشيفرة.',
+          'الترخيص: MIT؛ والحوسبة المُدارة اختيارية ومدفوعة.',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'قبل تثبيت OpenResearch',
+        content: '**اختر الوكيل أولًا وراجع إعداد التحليلات.**',
+        items: [
+          'ما لا يتصدر العرض: المسار المحلي موثّق لـ OpenCode، فخطط لاستخدامه إن كان يجب أن يبقى الاستدلال على عتادك.',
+          'قيد معروف: بعد الانتقال إلى 0.3.0 لا يمكن العودة إلى 0.2.x وفق [ملاحظات الإصدار](https://github.com/alphaXiv/OpenResearch/releases).',
+          'انتبه: ترسل الإصدارات الرسمية تحليلات المنتج وملاحظات الوكيل افتراضيًا؛ أوقفها من الإعدادات أو بالأمر `orx telemetry off`.',
+          'مشكلة مُبلّغ عنها: تقول [مشكلة مفتوحة](https://github.com/alphaXiv/OpenResearch/issues/686) إن المحادثات المحذوفة تترك جلسات في قاعدة بيانات الوكيل.',
+          'البدائل: انظر المقارنة أدناه.',
+        ],
+        note: 'قُرئت المصادر في 25 ديسمبر 2026؛ لم تثبّت PromptQuorum تطبيق OpenResearch ولم تختبره.',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'ما هو OpenResearch؟',
+        content: [
+          '**OpenResearch بيئة حول وكلاء برمجة قائمين وليس نموذجًا بحد ذاته.** يبحث الوكلاء في الأدبيات ويقترحون الفرضيات وينفّذون التجارب وينتجون مخرجات بحثية.',
+          'هو مشروع تابع لـ alphaXiv. وتذكر سياسة الخصوصية شركة alphaXiv Inc. العاملة باسم OpenResearch في سان فرانسيسكو.',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: 'طريقة الحصول عليه',
+        content: [
+          '**نزّل تطبيق سطح المكتب لنظامك، وتوجد أيضًا نسخة سطر أوامر.**',
+        ],
+        columns: [
+          'الخيار',
+          'طريقة الحصول',
+        ],
+        rows: [
+          {
+            'الخيار': 'Mac',
+            'طريقة الحصول': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest) لأجهزة Apple Silicon وIntel، macOS 11 أو أحدث',
+          },
+          {
+            'الخيار': 'Windows',
+            'طريقة الحصول': 'مثبّت `.exe` من الصفحة نفسها، مُدرج كإصدار تجريبي ويتطلب Git for Windows',
+          },
+          {
+            'الخيار': 'Linux',
+            'طريقة الحصول': 'AppImage لمعمارية x86_64 أو arm64 مع glibc 2.35 أو أحدث',
+          },
+          {
+            'الخيار': 'سطر الأوامر',
+            'طريقة الحصول': 'الأمر `orx`؛ ويفتح `orx up` لوحة على 127.0.0.1:4791',
+          },
+          {
+            'الخيار': 'الموقع الرسمي',
+            'طريقة الحصول': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            'الخيار': 'الشيفرة المصدرية',
+            'طريقة الحصول': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            'الخيار': 'سياسة الخصوصية',
+            'طريقة الحصول': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            'الخيار': 'السعر',
+            'طريقة الحصول': 'التطبيق مجاني؛ والحوسبة المُدارة خدمة اختيارية مدفوعة',
+          },
+          {
+            'الخيار': 'الإصدار',
+            'طريقة الحصول': '0.3.0 (22 ديسمبر 2026)',
+          },
+        ],
+        note: 'تحتاج إلى وكيل برمجة. الحساب المجاني في الموقع لتحديثات البريد والحوسبة المُدارة.',
+      },
+      features: {
+        id: 'key-features',
+        title: 'الميزات الواردة في المصادر',
+        content: [
+          '**الميزات التالية من المستودع ولم نختبرها.**',
+        ],
+        items: [
+          'بحث في الأدبيات عبر alphaXiv وbioRxiv وPubMed.',
+          'سجل تجارب في قاعدة محلية مع السجلات والشيفرة والمخرجات.',
+          'الحوسبة على جهازك أو عبر SSH أو Slurm أو Kubernetes أو Modal أو Ray أو Tinker أو Hugging Face Jobs.',
+          'عرض مكتبي لمراجعة ما فعله الوكلاء والأدلة على النتائج.',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: 'تدفق البيانات والخصوصية',
+        content: [
+          '**يقول المشروع إن المشاريع والمحادثات والتجارب والسجلات تبقى على جهازك وإنه لا يجمع شيفرتك ولا سجلات الوكيل.** هذه تصريحاته، ولم نفحص حركة البيانات.',
+          'تحليلات الاستخدام مفعّلة افتراضيًا ومرتبطة بمعرّف عشوائي، ويقول المشروع إن الموجّهات ومحتوى الملفات وأسماء المستودعات لا تُجمع. وتغذّي أعداد الرموز والرسائل المجهّلة ترتيبًا عامًا للنماذج. أما الوكلاء السحابيون والحوسبة المُدارة والخدمات البعيدة فترسل البيانات إلى مزوّديها.',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: 'المنافسون والبدائل',
+        columns: [
+          'التطبيق',
+          'المنصات',
+          'السعر / الترخيص',
+          'الفرق الأساسي',
+        ],
+        rows: [
+          {
+            'التطبيق': '[Local Deep Research](/ar/power-local-llm/local-deep-research-review)',
+            'المنصات': 'Mac, Windows, Linux',
+            'السعر / الترخيص': 'مجاني / MIT',
+            'الفرق الأساسي': 'وكيل بحث معمّق يُستضاف ذاتيًا مع استشهادات من الويب وarXiv وPubMed وملفاتك.',
+          },
+          {
+            'التطبيق': '[Kady](/ar/power-local-llm/kady-review)',
+            'المنصات': 'Mac, Windows, Linux',
+            'السعر / الترخيص': 'مجاني / MIT',
+            'الفرق الأساسي': 'مساعد بحثي مع Ollama محلي أو نماذج سحابية.',
+          },
+          {
+            'التطبيق': '[AIPOCH Open-Science](/ar/power-local-llm/aipoch-open-science-review)',
+            'المنصات': 'Mac, Windows, Linux',
+            'السعر / الترخيص': 'مجاني / Apache 2.0',
+            'الفرق الأساسي': 'بيئة للعمل العلمي مع خيارات نماذج خارجية.',
+          },
+          {
+            'التطبيق': '[GPT Researcher](/ar/power-local-llm/gpt-researcher-review)',
+            'المنصات': 'Mac, Windows, Linux',
+            'السعر / الترخيص': 'مجاني / Apache 2.0',
+            'الفرق الأساسي': 'وكيل يكتب تقارير بحثية من مصادر الويب والمصادر المحلية.',
+          },
+        ],
+        note: 'لم يُختبر أي منها في مقارنة مع OpenResearch.',
+      },
+      faq: {
+        id: 'faq',
+        title: 'الأسئلة الشائعة',
+        faqs: [
+          {
+            q: 'هل OpenResearch مجاني؟',
+            a: 'التطبيق برخصة MIT. الحوسبة المُدارة مدفوعة، وقد يحاسبك الوكيل أو النموذج المتصل بشكل منفصل.',
+          },
+          {
+            q: 'هل يعمل دون اتصال؟',
+            a: 'لا يُذكر ذلك. يتولى النموذج المحلي الاستدلال، لكن البحث في الأدبيات يستخدم قواعد على الإنترنت.',
+          },
+          {
+            q: 'هل نسخة Windows جاهزة؟',
+            a: 'مُدرجة كإصدار تجريبي وتتطلب Git for Windows.',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: 'الخلاصة',
+        content: 'OpenResearch خيار مفتوح المصدر ونشط للباحثين الذين يريدون تتبّع تجارب ينفّذها وكيل. للاستدلال المحلي استخدم OpenCode مع خادم محلي، وأوقف التحليلات إن شئت، وتوقّع أن Windows إصدار تجريبي. لم نختبر جودة البحث.',
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — ملف README والترخيص وسجل الإيداعات',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — الإصدارات وتواريخها',
+          '[openresearch.sh](https://openresearch.sh) — الموقع الرسمي',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — سياسة الخصوصية',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: 'قراءات ذات صلة',
+        items: [
+          '[Local Deep Research](/ar/power-local-llm/local-deep-research-review)',
+          '[Kady](/ar/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/ar/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/ar/power-local-llm/gpt-researcher-review)',
+          '[دليل برامج الذكاء الاصطناعي المحلي](/ar/directory)',
+        ],
+      },
+    },
+  },
+  ko: {
+    designSkin: 'hub',
+    freshness_tier: 'semi_annual',
+    publishDate: '2026-12-25',
+    dateModified: '2026-12-25',
+    next_refresh_due: '2027-06-25',
+    theme: 'Local AI Agents & Tool Use',
+    title: 'OpenResearch 리뷰: 로컬 모델은 OpenCode로 설정',
+    seoTitle: 'OpenResearch: 로컬 모델은 OpenCode로 설정',
+    intro: 'OpenResearch는 alphaXiv가 MIT 라이선스로 공개한 데스크톱 앱과 명령줄 도구로, 코딩 에이전트를 연구 에이전트로 운용합니다. 문헌을 읽고 가설을 세우며 실험을 실행합니다. 0.3.0 버전은 2026년 12월 22일에 나왔고 코드는 2026년 12월 25일에 마지막으로 갱신되었습니다. PromptQuorum은 설치하거나 테스트하지 않았으며 저장소에는 한국어 README도 있습니다.',
+    metaDescription: 'OpenResearch는 alphaXiv의 무료 MIT 연구 에이전트 작업 공간입니다. 로컬 모델은 OpenCode를 통해 쓰며, 공식 빌드의 사용 분석은 끌 수 있습니다.',
+    twitterDescription: 'OpenResearch는 alphaXiv의 무료 MIT 연구 에이전트 작업 공간입니다. 로컬 모델은 OpenCode를 통해 쓰며, 공식 빌드의 사용 분석은 끌 수 있습니다.',
+    audience: '에이전트에게 실험 계획과 실행을 맡기려는 연구자와 머신러닝 실무자.',
+    readTime: '6분 읽기',
+    educationalLevel: 'Intermediate',
+    affiliateDisclosure: false,
+    primaryTerm: 'OpenResearch 리뷰',
+    targetKeywords: [
+      'OpenResearch 리뷰',
+      'OpenResearch Ollama',
+      'OpenResearch alphaXiv',
+      'AI 연구 에이전트',
+    ],
+    current_models_mentioned: [],
+    current_hardware_mentioned: [
+      'Apple Silicon',
+    ],
+    leadAnswerBlock: '**OpenResearch는 코딩 에이전트에게 문헌 검색, 가설, 실험을 위한 작업 공간을 주고 기록을 내 컴퓨터에 남깁니다.** **어떤 모델이 추론하는지는 고른 에이전트에 달려 있습니다.**',
+    quickAnswerTop: {
+      ko: {
+        question: 'OpenResearch에서 로컬 모델을 쓸 수 있습니까?',
+        answer: '예, OpenCode를 통해 LM Studio, oMLX, Rapid-MLX, Ollama 또는 사용자 지정 주소를 씁니다. Claude Code나 Codex는 해당 업체로 모델 호출을 보냅니다.',
+        bullets: [
+          '실험은 로컬, SSH, 클러스터나 클라우드에서 실행됩니다.',
+          '프로젝트는 코드와 에이전트 기록을 수집하지 않는다고 밝힙니다.',
+          '공식 빌드는 끌 수 있는 사용 분석을 보냅니다.',
+        ],
+        updatedDate: '2026-12',
+      },
+    },
+    toc: [
+      {
+        label: '빠른 답변',
+        anchor: 'quick-answer',
+      },
+      {
+        label: 'OpenResearch 설치 전 확인',
+        anchor: 'before-you-install',
+      },
+      {
+        label: 'OpenResearch란?',
+        anchor: 'what-is-openresearch',
+      },
+      {
+        label: '받는 방법',
+        anchor: 'get-it',
+      },
+      {
+        label: '공식 자료에 나온 기능',
+        anchor: 'key-features',
+      },
+      {
+        label: '데이터 흐름과 개인정보',
+        anchor: 'privacy',
+      },
+      {
+        label: '경쟁 제품과 대안',
+        anchor: 'vs-alternatives',
+      },
+      {
+        label: '자주 묻는 질문',
+        anchor: 'faq',
+      },
+      {
+        label: '총평',
+        anchor: 'verdict',
+      },
+      {
+        label: '출처',
+        anchor: 'sources',
+      },
+      {
+        label: '관련 글',
+        anchor: 'related-reading',
+      },
+    ],
+    sections: {
+      tldr: {
+        id: 'tldr',
+        title: '핵심 내용',
+        isTldr: true,
+        snippetBlocks: [
+          {
+            type: 'one-sentence',
+            text: 'OpenResearch는 코딩 에이전트를 연구 에이전트로 만들고 실험을 기록하는 틀입니다.',
+          },
+          {
+            type: 'plain-terms',
+            text: '에이전트에게 연구 질문을 주면 논문을 찾고 실험을 돌리며 기록을 컴퓨터에 남깁니다.',
+          },
+        ],
+        items: [
+          '지원 에이전트: Claude Code, Codex, OpenCode, Cursor, Google Antigravity.',
+          '문헌: alphaXiv, bioRxiv, PubMed.',
+          '기록: 로그와 코드를 포함한 실험을 로컬 SQL 데이터베이스에 저장.',
+          '라이선스: MIT이며 관리형 컴퓨팅은 선택형 유료.',
+        ],
+      },
+      beforeYouInstall: {
+        id: 'before-you-install',
+        title: 'OpenResearch 설치 전 확인',
+        content: '**먼저 에이전트를 고르고 분석 설정을 확인하십시오.**',
+        items: [
+          '눈에 띄지 않는 점: 로컬 방식은 OpenCode용으로 설명되어 있어, 추론을 내 하드웨어에 두려면 이 에이전트를 써야 합니다.',
+          '알려진 한계: [릴리스 노트](https://github.com/alphaXiv/OpenResearch/releases)에 따르면 0.3.0으로 올린 뒤에는 0.2.x로 되돌릴 수 없습니다.',
+          '주의: 공식 빌드는 제품 분석과 에이전트 피드백을 기본으로 보냅니다. 설정이나 `orx telemetry off`로 끌 수 있습니다.',
+          '보고된 문제: [열린 이슈](https://github.com/alphaXiv/OpenResearch/issues/686)에는 삭제한 대화가 에이전트 데이터베이스에 세션을 남긴다고 적혀 있습니다.',
+          '대안: 아래 비교를 참고하십시오.',
+        ],
+        note: '2026년 12월 25일에 확인했으며, PromptQuorum은 OpenResearch을(를) 설치하거나 테스트하지 않았습니다.',
+      },
+      overview: {
+        id: 'what-is-openresearch',
+        title: 'OpenResearch란?',
+        content: [
+          '**OpenResearch는 자체 모델이 아니라 기존 코딩 에이전트를 둘러싼 작업 환경입니다.** 에이전트가 문헌을 찾고 가설을 제안하며 실험을 실행해 연구 산출물을 만듭니다.',
+          'alphaXiv의 프로젝트입니다. 개인정보 처리방침에는 OpenResearch라는 이름으로 사업하는 alphaXiv Inc.(샌프란시스코)가 명시되어 있습니다.',
+        ],
+      },
+      getIt: {
+        id: 'get-it',
+        title: '받는 방법',
+        content: [
+          '**운영체제에 맞는 데스크톱 앱을 내려받습니다. 명령줄 버전도 있습니다.**',
+        ],
+        columns: [
+          '항목',
+          '받는 방법',
+        ],
+        rows: [
+          {
+            '항목': 'Mac',
+            '받는 방법': '[OpenResearch.dmg](https://github.com/alphaXiv/OpenResearch/releases/latest), Apple Silicon·Intel, macOS 11 이상',
+          },
+          {
+            '항목': 'Windows',
+            '받는 방법': '같은 페이지의 설치 `.exe`(베타 표기, Git for Windows 필요)',
+          },
+          {
+            '항목': 'Linux',
+            '받는 방법': 'x86_64 또는 arm64 AppImage, glibc 2.35 이상',
+          },
+          {
+            '항목': '명령줄',
+            '받는 방법': '명령 `orx`, `orx up`은 127.0.0.1:4791 대시보드를 엽니다',
+          },
+          {
+            '항목': '공식 웹사이트',
+            '받는 방법': '[openresearch.sh](https://openresearch.sh)',
+          },
+          {
+            '항목': '소스 코드',
+            '받는 방법': '[github.com/alphaXiv/OpenResearch](https://github.com/alphaXiv/OpenResearch) (MIT)',
+          },
+          {
+            '항목': '개인정보 처리방침',
+            '받는 방법': '[openresearch.sh/privacy](https://openresearch.sh/privacy)',
+          },
+          {
+            '항목': '가격',
+            '받는 방법': '앱은 무료이며 관리형 컴퓨팅은 선택형 유료 서비스',
+          },
+          {
+            '항목': '버전',
+            '받는 방법': '0.3.0 (2026년 12월 22일)',
+          },
+        ],
+        note: '코딩 에이전트가 필요합니다. 사이트의 무료 계정은 이메일 소식과 관리형 컴퓨팅에 씁니다.',
+      },
+      features: {
+        id: 'key-features',
+        title: '공식 자료에 나온 기능',
+        content: [
+          '**아래 기능은 저장소의 설명이며 저희는 테스트하지 않았습니다.**',
+        ],
+        items: [
+          'alphaXiv, bioRxiv, PubMed로 문헌 검색.',
+          '로그, 코드, 산출물을 포함한 실험 이력을 로컬 DB에 저장.',
+          '내 컴퓨터, SSH, Slurm, Kubernetes, Modal, Ray, Tinker, Hugging Face Jobs에서 계산.',
+          '에이전트가 한 일과 결과의 근거를 확인하는 데스크톱 화면.',
+        ],
+      },
+      privacy: {
+        id: 'privacy',
+        title: '데이터 흐름과 개인정보',
+        content: [
+          '**프로젝트는 프로젝트, 대화, 실험, 로그가 컴퓨터에 남고 코드와 에이전트 기록을 수집하지 않는다고 밝힙니다.** 이는 프로젝트의 설명이며 저희는 통신을 확인하지 않았습니다.',
+          '사용 분석은 기본으로 켜져 있고 무작위 설치 ID에 연결됩니다. 프롬프트, 파일 내용, 저장소 이름은 수집하지 않는다고 하며, 익명화된 토큰·메시지 수는 공개 모델 순위에 쓰입니다. 클라우드 에이전트와 관리형 컴퓨팅, 원격 서비스는 각 제공업체로 데이터를 보냅니다.',
+        ],
+      },
+      vsAlternatives: {
+        id: 'vs-alternatives',
+        itemHeadings: true,
+        title: '경쟁 제품과 대안',
+        columns: [
+          '앱',
+          '플랫폼',
+          '가격 / 라이선스',
+          '주요 차이',
+        ],
+        rows: [
+          {
+            '앱': '[Local Deep Research](/ko/power-local-llm/local-deep-research-review)',
+            '플랫폼': 'Mac, Windows, Linux',
+            '가격 / 라이선스': '무료 / MIT',
+            '주요 차이': '웹, arXiv, PubMed, 내 문서를 인용과 함께 조사하는 셀프 호스팅 연구 에이전트.',
+          },
+          {
+            '앱': '[Kady](/ko/power-local-llm/kady-review)',
+            '플랫폼': 'Mac, Windows, Linux',
+            '가격 / 라이선스': '무료 / MIT',
+            '주요 차이': '로컬 Ollama나 클라우드 모델을 쓰는 연구 도우미.',
+          },
+          {
+            '앱': '[AIPOCH Open-Science](/ko/power-local-llm/aipoch-open-science-review)',
+            '플랫폼': 'Mac, Windows, Linux',
+            '가격 / 라이선스': '무료 / Apache 2.0',
+            '주요 차이': '외부 모델을 선택할 수 있는 과학 연구 작업 환경.',
+          },
+          {
+            '앱': '[GPT Researcher](/ko/power-local-llm/gpt-researcher-review)',
+            '플랫폼': 'Mac, Windows, Linux',
+            '가격 / 라이선스': '무료 / Apache 2.0',
+            '주요 차이': '웹과 로컬 자료로 연구 보고서를 작성하는 에이전트.',
+          },
+        ],
+        note: 'OpenResearch와 비교 테스트한 것은 없습니다.',
+      },
+      faq: {
+        id: 'faq',
+        title: '자주 묻는 질문',
+        faqs: [
+          {
+            q: 'OpenResearch는 무료입니까?',
+            a: '앱은 MIT 라이선스입니다. 관리형 컴퓨팅은 유료이고 연결한 에이전트나 모델은 별도 요금이 있을 수 있습니다.',
+          },
+          {
+            q: '오프라인에서 동작합니까?',
+            a: '안내가 없습니다. 로컬 모델이 추론을 맡지만 문헌 검색은 온라인 데이터베이스를 사용합니다.',
+          },
+          {
+            q: 'Windows판은 완성되었습니까?',
+            a: '베타로 표기되어 있고 Git for Windows가 필요합니다.',
+          },
+        ],
+      },
+      verdict: {
+        id: 'verdict',
+        title: '총평',
+        content: '에이전트의 실험을 추적하려는 연구자에게 OpenResearch는 활발한 오픈소스 선택지입니다. 로컬 추론에는 OpenCode와 로컬 서버를 쓰고, 원하면 분석을 끄며, Windows는 베타로 보십시오. 연구 품질은 테스트하지 않았습니다.',
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[GitHub](https://github.com/alphaXiv/OpenResearch) — README, 라이선스, 커밋 기록',
+          '[Releases](https://github.com/alphaXiv/OpenResearch/releases) — 릴리스, 버전, 날짜',
+          '[openresearch.sh](https://openresearch.sh) — 공식 웹사이트',
+          '[openresearch.sh/privacy](https://openresearch.sh/privacy) — 개인정보 처리방침',
+        ],
+      },
+      relatedReading: {
+        id: 'related-reading',
+        title: '관련 글',
+        items: [
+          '[Local Deep Research](/ko/power-local-llm/local-deep-research-review)',
+          '[Kady](/ko/power-local-llm/kady-review)',
+          '[AIPOCH Open-Science](/ko/power-local-llm/aipoch-open-science-review)',
+          '[GPT Researcher](/ko/power-local-llm/gpt-researcher-review)',
+          '[로컬 AI 소프트웨어 디렉터리](/ko/directory)',
+        ],
+      },
+    },
+  },
+}

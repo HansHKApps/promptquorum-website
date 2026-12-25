@@ -36,8 +36,6 @@ export const app: ToolRecord = {
   },
   installEffort: 'one-command',
   installEvidence: 'README Quick start: `curl -fsSL https://riffado.com/install.sh | sh` for Linux/macOS with Docker (or manual docker compose); a Plaud account is also needed. Checked 2026-12-25.',
-  hqCountry: 'PL',
-  hqCountrySource: 'https://github.com/riffado/riffado/blob/main/src/lib/legal/constants.ts', // operator PERIER sp. z o.o., Szczecin; governing law Poland
   lastUpstreamUpdate: '2026-11-24',
   lastUpstreamUpdateSource: 'https://github.com/riffado/riffado/commits/main',
   pqReview: { date: '2026-12-25', version: '0.7.1', versionSourceUrl: 'https://github.com/riffado/riffado/releases/tag/v0.7.1' },

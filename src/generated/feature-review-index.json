@@ -3819,6 +3819,551 @@
     "urlSlug": "ownpilot-review",
     "url": "/power-local-llm/ownpilot-review"
   },
+  "new-api": {
+    "cluster": "power-local-llm",
+    "urlSlug": "new-api-review",
+    "url": "/power-local-llm/new-api-review"
+  },
+  "hindsight": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hindsight-review",
+    "url": "/power-local-llm/hindsight-review"
+  },
+  "kestra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kestra-review",
+    "url": "/power-local-llm/kestra-review"
+  },
+  "nanoclaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nanoclaw-review",
+    "url": "/power-local-llm/nanoclaw-review"
+  },
+  "vibe-trading": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vibe-trading-review",
+    "url": "/power-local-llm/vibe-trading-review"
+  },
+  "daily-stock-analysis": {
+    "cluster": "power-local-llm",
+    "urlSlug": "daily-stock-analysis-review",
+    "url": "/power-local-llm/daily-stock-analysis-review"
+  },
+  "moneyprinterturbo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "moneyprinterturbo-review",
+    "url": "/power-local-llm/moneyprinterturbo-review"
+  },
+  "deeptutor": {
+    "cluster": "power-local-llm",
+    "urlSlug": "deeptutor-review",
+    "url": "/power-local-llm/deeptutor-review"
+  },
+  "ocrmypdf": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ocrmypdf-review",
+    "url": "/power-local-llm/ocrmypdf-review"
+  },
+  "openmaic": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openmaic-review",
+    "url": "/power-local-llm/openmaic-review"
+  },
+  "open-design": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-design-review",
+    "url": "/power-local-llm/open-design-review"
+  },
+  "opencodereview": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opencodereview-review",
+    "url": "/power-local-llm/opencodereview-review"
+  },
+  "oh-my-pi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "oh-my-pi-review",
+    "url": "/power-local-llm/oh-my-pi-review"
+  },
+  "aionui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aionui-review",
+    "url": "/power-local-llm/aionui-review"
+  },
+  "tradingagents": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tradingagents-review",
+    "url": "/power-local-llm/tradingagents-review"
+  },
+  "headroom": {
+    "cluster": "power-local-llm",
+    "urlSlug": "headroom-review",
+    "url": "/power-local-llm/headroom-review"
+  },
+  "graphify": {
+    "cluster": "power-local-llm",
+    "urlSlug": "graphify-review",
+    "url": "/power-local-llm/graphify-review"
+  },
+  "eigent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "eigent-review",
+    "url": "/power-local-llm/eigent-review"
+  },
+  "mlflow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mlflow-review",
+    "url": "/power-local-llm/mlflow-review"
+  },
+  "promptfoo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "promptfoo-review",
+    "url": "/power-local-llm/promptfoo-review"
+  },
+  "opik": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opik-review",
+    "url": "/power-local-llm/opik-review"
+  },
+  "windmill": {
+    "cluster": "power-local-llm",
+    "urlSlug": "windmill-review",
+    "url": "/power-local-llm/windmill-review"
+  },
+  "codewhale": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codewhale-review",
+    "url": "/power-local-llm/codewhale-review"
+  },
+  "concat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "concat-review",
+    "url": "/power-local-llm/concat-review"
+  },
+  "maxun": {
+    "cluster": "power-local-llm",
+    "urlSlug": "maxun-review",
+    "url": "/power-local-llm/maxun-review"
+  },
+  "hyperframes": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hyperframes-review",
+    "url": "/power-local-llm/hyperframes-review"
+  },
+  "shotcut": {
+    "cluster": "power-local-llm",
+    "urlSlug": "shotcut-review",
+    "url": "/power-local-llm/shotcut-review"
+  },
+  "rembg": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rembg-review",
+    "url": "/power-local-llm/rembg-review"
+  },
+  "whisperx": {
+    "cluster": "power-local-llm",
+    "urlSlug": "whisperx-review",
+    "url": "/power-local-llm/whisperx-review"
+  },
+  "ebook2audiobook": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ebook2audiobook-review",
+    "url": "/power-local-llm/ebook2audiobook-review"
+  },
+  "hyprwhspr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hyprwhspr-review",
+    "url": "/power-local-llm/hyprwhspr-review"
+  },
+  "vocalinux": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocalinux-review",
+    "url": "/power-local-llm/vocalinux-review"
+  },
+  "muesli": {
+    "cluster": "power-local-llm",
+    "urlSlug": "muesli-review",
+    "url": "/power-local-llm/muesli-review"
+  },
+  "cotabby": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cotabby-review",
+    "url": "/power-local-llm/cotabby-review"
+  },
+  "code-review-graph": {
+    "cluster": "power-local-llm",
+    "urlSlug": "code-review-graph-review",
+    "url": "/power-local-llm/code-review-graph-review"
+  },
+  "kodus": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kodus-review",
+    "url": "/power-local-llm/kodus-review"
+  },
+  "obot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "obot-review",
+    "url": "/power-local-llm/obot-review"
+  },
+  "qmd": {
+    "cluster": "power-local-llm",
+    "urlSlug": "qmd-review",
+    "url": "/power-local-llm/qmd-review"
+  },
+  "openchamber": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openchamber-review",
+    "url": "/power-local-llm/openchamber-review"
+  },
+  "papra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "papra-review",
+    "url": "/power-local-llm/papra-review"
+  },
+  "basic-memory": {
+    "cluster": "power-local-llm",
+    "urlSlug": "basic-memory-review",
+    "url": "/power-local-llm/basic-memory-review"
+  },
+  "zoneminder": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zoneminder-review",
+    "url": "/power-local-llm/zoneminder-review"
+  },
+  "viseron": {
+    "cluster": "power-local-llm",
+    "urlSlug": "viseron-review",
+    "url": "/power-local-llm/viseron-review"
+  },
+  "openscreen": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openscreen-review",
+    "url": "/power-local-llm/openscreen-review"
+  },
+  "the-anime-scripter": {
+    "cluster": "power-local-llm",
+    "urlSlug": "the-anime-scripter-review",
+    "url": "/power-local-llm/the-anime-scripter-review"
+  },
+  "text-grab": {
+    "cluster": "power-local-llm",
+    "urlSlug": "text-grab-review",
+    "url": "/power-local-llm/text-grab-review"
+  },
+  "koharu": {
+    "cluster": "power-local-llm",
+    "urlSlug": "koharu-review",
+    "url": "/power-local-llm/koharu-review"
+  },
+  "read-frog": {
+    "cluster": "power-local-llm",
+    "urlSlug": "read-frog-review",
+    "url": "/power-local-llm/read-frog-review"
+  },
+  "esearch": {
+    "cluster": "power-local-llm",
+    "urlSlug": "esearch-review",
+    "url": "/power-local-llm/esearch-review"
+  },
+  "pictopy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pictopy-review",
+    "url": "/power-local-llm/pictopy-review"
+  },
+  "local-lens": {
+    "cluster": "power-local-llm",
+    "urlSlug": "local-lens-review",
+    "url": "/power-local-llm/local-lens-review"
+  },
+  "calibraw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "calibraw-review",
+    "url": "/power-local-llm/calibraw-review"
+  },
+  "stranslate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "stranslate-review",
+    "url": "/power-local-llm/stranslate-review"
+  },
+  "snow-shot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "snow-shot-review",
+    "url": "/power-local-llm/snow-shot-review"
+  },
+  "pdf-craft": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pdf-craft-review",
+    "url": "/power-local-llm/pdf-craft-review"
+  },
+  "translate-it": {
+    "cluster": "power-local-llm",
+    "urlSlug": "translate-it-review",
+    "url": "/power-local-llm/translate-it-review"
+  },
+  "gptme": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gptme-review",
+    "url": "/power-local-llm/gptme-review"
+  },
+  "hollama": {
+    "cluster": "power-local-llm",
+    "urlSlug": "hollama-review",
+    "url": "/power-local-llm/hollama-review"
+  },
+  "memanto": {
+    "cluster": "power-local-llm",
+    "urlSlug": "memanto-review",
+    "url": "/power-local-llm/memanto-review"
+  },
+  "erudi": {
+    "cluster": "power-local-llm",
+    "urlSlug": "erudi-review",
+    "url": "/power-local-llm/erudi-review"
+  },
+  "audioscript": {
+    "cluster": "power-local-llm",
+    "urlSlug": "audioscript-review",
+    "url": "/power-local-llm/audioscript-review"
+  },
+  "delive": {
+    "cluster": "power-local-llm",
+    "urlSlug": "delive-review",
+    "url": "/power-local-llm/delive-review"
+  },
+  "mediachef": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mediachef-review",
+    "url": "/power-local-llm/mediachef-review"
+  },
+  "whispaste": {
+    "cluster": "power-local-llm",
+    "urlSlug": "whispaste-review",
+    "url": "/power-local-llm/whispaste-review"
+  },
+  "transub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "transub-review",
+    "url": "/power-local-llm/transub-review"
+  },
+  "tomoru": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tomoru-review",
+    "url": "/power-local-llm/tomoru-review"
+  },
+  "rollfilm": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rollfilm-review",
+    "url": "/power-local-llm/rollfilm-review"
+  },
+  "baocut": {
+    "cluster": "power-local-llm",
+    "urlSlug": "baocut-review",
+    "url": "/power-local-llm/baocut-review"
+  },
+  "commonplace": {
+    "cluster": "power-local-llm",
+    "urlSlug": "commonplace-review",
+    "url": "/power-local-llm/commonplace-review"
+  },
+  "lumina": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lumina-review",
+    "url": "/power-local-llm/lumina-review"
+  },
+  "agentgateway": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agentgateway-review",
+    "url": "/power-local-llm/agentgateway-review"
+  },
+  "llm-d": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llm-d-review",
+    "url": "/power-local-llm/llm-d-review"
+  },
+  "mcphub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mcphub-review",
+    "url": "/power-local-llm/mcphub-review"
+  },
+  "toolhive": {
+    "cluster": "power-local-llm",
+    "urlSlug": "toolhive-review",
+    "url": "/power-local-llm/toolhive-review"
+  },
+  "markra": {
+    "cluster": "power-local-llm",
+    "urlSlug": "markra-review",
+    "url": "/power-local-llm/markra-review"
+  },
+  "nowen-note": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nowen-note-review",
+    "url": "/power-local-llm/nowen-note-review"
+  },
+  "holmesgpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "holmesgpt-review",
+    "url": "/power-local-llm/holmesgpt-review"
+  },
+  "eca": {
+    "cluster": "power-local-llm",
+    "urlSlug": "eca-review",
+    "url": "/power-local-llm/eca-review"
+  },
+  "ralph-tui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ralph-tui-review",
+    "url": "/power-local-llm/ralph-tui-review"
+  },
+  "roborev": {
+    "cluster": "power-local-llm",
+    "urlSlug": "roborev-review",
+    "url": "/power-local-llm/roborev-review"
+  },
+  "devoxxgenie": {
+    "cluster": "power-local-llm",
+    "urlSlug": "devoxxgenie-review",
+    "url": "/power-local-llm/devoxxgenie-review"
+  },
+  "codanna": {
+    "cluster": "power-local-llm",
+    "urlSlug": "codanna-review",
+    "url": "/power-local-llm/codanna-review"
+  },
+  "sourcebot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sourcebot-review",
+    "url": "/power-local-llm/sourcebot-review"
+  },
+  "ramalama": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ramalama-review",
+    "url": "/power-local-llm/ramalama-review"
+  },
+  "rapidocr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rapidocr-review",
+    "url": "/power-local-llm/rapidocr-review"
+  },
+  "rembrandt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rembrandt-review",
+    "url": "/power-local-llm/rembrandt-review"
+  },
+  "nextgenup": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nextgenup-review",
+    "url": "/power-local-llm/nextgenup-review"
+  },
+  "remiqora": {
+    "cluster": "power-local-llm",
+    "urlSlug": "remiqora-review",
+    "url": "/power-local-llm/remiqora-review"
+  },
+  "neural-amp-modeler": {
+    "cluster": "power-local-llm",
+    "urlSlug": "neural-amp-modeler-review",
+    "url": "/power-local-llm/neural-amp-modeler-review"
+  },
+  "aurora-sre": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aurora-sre-review",
+    "url": "/power-local-llm/aurora-sre-review"
+  },
+  "blurt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "blurt-review",
+    "url": "/power-local-llm/blurt-review"
+  },
+  "chordvox": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chordvox-review",
+    "url": "/power-local-llm/chordvox-review"
+  },
+  "grimoire": {
+    "cluster": "power-local-llm",
+    "urlSlug": "grimoire-review",
+    "url": "/power-local-llm/grimoire-review"
+  },
+  "higress": {
+    "cluster": "power-local-llm",
+    "urlSlug": "higress-review",
+    "url": "/power-local-llm/higress-review"
+  },
+  "lexicon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lexicon-review",
+    "url": "/power-local-llm/lexicon-review"
+  },
+  "marimo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "marimo-review",
+    "url": "/power-local-llm/marimo-review"
+  },
+  "mirobody": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mirobody-review",
+    "url": "/power-local-llm/mirobody-review"
+  },
+  "oh-my-ppt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "oh-my-ppt-review",
+    "url": "/power-local-llm/oh-my-ppt-review"
+  },
+  "ollaya": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ollaya-review",
+    "url": "/power-local-llm/ollaya-review"
+  },
+  "openasr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openasr-review",
+    "url": "/power-local-llm/openasr-review"
+  },
+  "openresearch": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openresearch-review",
+    "url": "/power-local-llm/openresearch-review"
+  },
+  "orange-data-mining": {
+    "cluster": "power-local-llm",
+    "urlSlug": "orange-data-mining-review",
+    "url": "/power-local-llm/orange-data-mining-review"
+  },
+  "peekaboo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "peekaboo-review",
+    "url": "/power-local-llm/peekaboo-review"
+  },
+  "rag-assistant-for-zotero": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rag-assistant-for-zotero-review",
+    "url": "/power-local-llm/rag-assistant-for-zotero-review"
+  },
+  "ranuts-document": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ranuts-document-review",
+    "url": "/power-local-llm/ranuts-document-review"
+  },
+  "talkify": {
+    "cluster": "power-local-llm",
+    "urlSlug": "talkify-review",
+    "url": "/power-local-llm/talkify-review"
+  },
+  "tensorsharp": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tensorsharp-review",
+    "url": "/power-local-llm/tensorsharp-review"
+  },
+  "vocamac": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocamac-review",
+    "url": "/power-local-llm/vocamac-review"
+  },
+  "xerj": {
+    "cluster": "power-local-llm",
+    "urlSlug": "xerj-review",
+    "url": "/power-local-llm/xerj-review"
+  },
   "paperless-ngx": {
     "cluster": "power-local-llm",
     "urlSlug": "paperless-ngx-review",

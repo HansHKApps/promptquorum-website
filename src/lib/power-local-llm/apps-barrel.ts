@@ -780,6 +780,115 @@ import { app as app_dictus_desktop } from './apps/dictus-desktop'
 import { app as app_aiden } from './apps/aiden'
 import { app as app_riffado } from './apps/riffado'
 import { app as app_ownpilot } from './apps/ownpilot'
+import { app as app_new_api } from './apps/new-api'
+import { app as app_hindsight } from './apps/hindsight'
+import { app as app_kestra } from './apps/kestra'
+import { app as app_nanoclaw } from './apps/nanoclaw'
+import { app as app_vibe_trading } from './apps/vibe-trading'
+import { app as app_daily_stock_analysis } from './apps/daily-stock-analysis'
+import { app as app_moneyprinterturbo } from './apps/moneyprinterturbo'
+import { app as app_deeptutor } from './apps/deeptutor'
+import { app as app_ocrmypdf } from './apps/ocrmypdf'
+import { app as app_openmaic } from './apps/openmaic'
+import { app as app_open_design } from './apps/open-design'
+import { app as app_opencodereview } from './apps/opencodereview'
+import { app as app_oh_my_pi } from './apps/oh-my-pi'
+import { app as app_aionui } from './apps/aionui'
+import { app as app_tradingagents } from './apps/tradingagents'
+import { app as app_headroom } from './apps/headroom'
+import { app as app_graphify } from './apps/graphify'
+import { app as app_eigent } from './apps/eigent'
+import { app as app_mlflow } from './apps/mlflow'
+import { app as app_promptfoo } from './apps/promptfoo'
+import { app as app_opik } from './apps/opik'
+import { app as app_windmill } from './apps/windmill'
+import { app as app_codewhale } from './apps/codewhale'
+import { app as app_concat } from './apps/concat'
+import { app as app_maxun } from './apps/maxun'
+import { app as app_hyperframes } from './apps/hyperframes'
+import { app as app_shotcut } from './apps/shotcut'
+import { app as app_rembg } from './apps/rembg'
+import { app as app_whisperx } from './apps/whisperx'
+import { app as app_ebook2audiobook } from './apps/ebook2audiobook'
+import { app as app_hyprwhspr } from './apps/hyprwhspr'
+import { app as app_vocalinux } from './apps/vocalinux'
+import { app as app_muesli } from './apps/muesli'
+import { app as app_cotabby } from './apps/cotabby'
+import { app as app_code_review_graph } from './apps/code-review-graph'
+import { app as app_kodus } from './apps/kodus'
+import { app as app_obot } from './apps/obot'
+import { app as app_qmd } from './apps/qmd'
+import { app as app_openchamber } from './apps/openchamber'
+import { app as app_papra } from './apps/papra'
+import { app as app_basic_memory } from './apps/basic-memory'
+import { app as app_zoneminder } from './apps/zoneminder'
+import { app as app_viseron } from './apps/viseron'
+import { app as app_openscreen } from './apps/openscreen'
+import { app as app_the_anime_scripter } from './apps/the-anime-scripter'
+import { app as app_text_grab } from './apps/text-grab'
+import { app as app_koharu } from './apps/koharu'
+import { app as app_read_frog } from './apps/read-frog'
+import { app as app_esearch } from './apps/esearch'
+import { app as app_pictopy } from './apps/pictopy'
+import { app as app_local_lens } from './apps/local-lens'
+import { app as app_calibraw } from './apps/calibraw'
+import { app as app_stranslate } from './apps/stranslate'
+import { app as app_snow_shot } from './apps/snow-shot'
+import { app as app_pdf_craft } from './apps/pdf-craft'
+import { app as app_translate_it } from './apps/translate-it'
+import { app as app_gptme } from './apps/gptme'
+import { app as app_hollama } from './apps/hollama'
+import { app as app_memanto } from './apps/memanto'
+import { app as app_erudi } from './apps/erudi'
+import { app as app_audioscript } from './apps/audioscript'
+import { app as app_delive } from './apps/delive'
+import { app as app_mediachef } from './apps/mediachef'
+import { app as app_whispaste } from './apps/whispaste'
+import { app as app_transub } from './apps/transub'
+import { app as app_tomoru } from './apps/tomoru'
+import { app as app_rollfilm } from './apps/rollfilm'
+import { app as app_baocut } from './apps/baocut'
+import { app as app_commonplace } from './apps/commonplace'
+import { app as app_lumina } from './apps/lumina'
+import { app as app_agentgateway } from './apps/agentgateway'
+import { app as app_llm_d } from './apps/llm-d'
+import { app as app_mcphub } from './apps/mcphub'
+import { app as app_toolhive } from './apps/toolhive'
+import { app as app_markra } from './apps/markra'
+import { app as app_nowen_note } from './apps/nowen-note'
+import { app as app_holmesgpt } from './apps/holmesgpt'
+import { app as app_eca } from './apps/eca'
+import { app as app_ralph_tui } from './apps/ralph-tui'
+import { app as app_roborev } from './apps/roborev'
+import { app as app_devoxxgenie } from './apps/devoxxgenie'
+import { app as app_codanna } from './apps/codanna'
+import { app as app_sourcebot } from './apps/sourcebot'
+import { app as app_ramalama } from './apps/ramalama'
+import { app as app_rapidocr } from './apps/rapidocr'
+import { app as app_rembrandt } from './apps/rembrandt'
+import { app as app_nextgenup } from './apps/nextgenup'
+import { app as app_remiqora } from './apps/remiqora'
+import { app as app_neural_amp_modeler } from './apps/neural-amp-modeler'
+import { app as app_aurora_sre } from './apps/aurora-sre'
+import { app as app_blurt } from './apps/blurt'
+import { app as app_chordvox } from './apps/chordvox'
+import { app as app_grimoire } from './apps/grimoire'
+import { app as app_higress } from './apps/higress'
+import { app as app_lexicon } from './apps/lexicon'
+import { app as app_marimo } from './apps/marimo'
+import { app as app_mirobody } from './apps/mirobody'
+import { app as app_oh_my_ppt } from './apps/oh-my-ppt'
+import { app as app_ollaya } from './apps/ollaya'
+import { app as app_openasr } from './apps/openasr'
+import { app as app_openresearch } from './apps/openresearch'
+import { app as app_orange_data_mining } from './apps/orange-data-mining'
+import { app as app_peekaboo } from './apps/peekaboo'
+import { app as app_rag_assistant_for_zotero } from './apps/rag-assistant-for-zotero'
+import { app as app_ranuts_document } from './apps/ranuts-document'
+import { app as app_talkify } from './apps/talkify'
+import { app as app_tensorsharp } from './apps/tensorsharp'
+import { app as app_vocamac } from './apps/vocamac'
+import { app as app_xerj } from './apps/xerj'
 import { app as app_paperless_ngx } from './apps/paperless-ngx'
 import { app as app_paddleocr } from './apps/paddleocr'
 import { app as app_pdfmathtranslate } from './apps/pdfmathtranslate'
@@ -1564,6 +1673,115 @@ export const localAiApps: ToolRecord[] = [
   app_aiden,
   app_riffado,
   app_ownpilot,
+  app_new_api,
+  app_hindsight,
+  app_kestra,
+  app_nanoclaw,
+  app_vibe_trading,
+  app_daily_stock_analysis,
+  app_moneyprinterturbo,
+  app_deeptutor,
+  app_ocrmypdf,
+  app_openmaic,
+  app_open_design,
+  app_opencodereview,
+  app_oh_my_pi,
+  app_aionui,
+  app_tradingagents,
+  app_headroom,
+  app_graphify,
+  app_eigent,
+  app_mlflow,
+  app_promptfoo,
+  app_opik,
+  app_windmill,
+  app_codewhale,
+  app_concat,
+  app_maxun,
+  app_hyperframes,
+  app_shotcut,
+  app_rembg,
+  app_whisperx,
+  app_ebook2audiobook,
+  app_hyprwhspr,
+  app_vocalinux,
+  app_muesli,
+  app_cotabby,
+  app_code_review_graph,
+  app_kodus,
+  app_obot,
+  app_qmd,
+  app_openchamber,
+  app_papra,
+  app_basic_memory,
+  app_zoneminder,
+  app_viseron,
+  app_openscreen,
+  app_the_anime_scripter,
+  app_text_grab,
+  app_koharu,
+  app_read_frog,
+  app_esearch,
+  app_pictopy,
+  app_local_lens,
+  app_calibraw,
+  app_stranslate,
+  app_snow_shot,
+  app_pdf_craft,
+  app_translate_it,
+  app_gptme,
+  app_hollama,
+  app_memanto,
+  app_erudi,
+  app_audioscript,
+  app_delive,
+  app_mediachef,
+  app_whispaste,
+  app_transub,
+  app_tomoru,
+  app_rollfilm,
+  app_baocut,
+  app_commonplace,
+  app_lumina,
+  app_agentgateway,
+  app_llm_d,
+  app_mcphub,
+  app_toolhive,
+  app_markra,
+  app_nowen_note,
+  app_holmesgpt,
+  app_eca,
+  app_ralph_tui,
+  app_roborev,
+  app_devoxxgenie,
+  app_codanna,
+  app_sourcebot,
+  app_ramalama,
+  app_rapidocr,
+  app_rembrandt,
+  app_nextgenup,
+  app_remiqora,
+  app_neural_amp_modeler,
+  app_aurora_sre,
+  app_blurt,
+  app_chordvox,
+  app_grimoire,
+  app_higress,
+  app_lexicon,
+  app_marimo,
+  app_mirobody,
+  app_oh_my_ppt,
+  app_ollaya,
+  app_openasr,
+  app_openresearch,
+  app_orange_data_mining,
+  app_peekaboo,
+  app_rag_assistant_for_zotero,
+  app_ranuts_document,
+  app_talkify,
+  app_tensorsharp,
+  app_vocamac,
+  app_xerj,
   app_paperless_ngx,
   app_paddleocr,
   app_pdfmathtranslate,
