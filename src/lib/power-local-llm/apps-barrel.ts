@@ -658,6 +658,26 @@ import { app as app_trendradar } from './apps/trendradar'
 import { app as app_h2o_llm_studio } from './apps/h2o-llm-studio'
 import { app as app_agenta } from './apps/agenta'
 import { app as app_apache_maka } from './apps/apache-maka'
+import { app as app_claude_devtools } from './apps/claude-devtools'
+import { app as app_openbitfun } from './apps/openbitfun'
+import { app as app_vibe_research } from './apps/vibe-research'
+import { app as app_chainforge } from './apps/chainforge'
+import { app as app_lithe } from './apps/lithe'
+import { app as app_usertour } from './apps/usertour'
+import { app as app_claude_real_video } from './apps/claude-real-video'
+import { app as app_memmy_agent } from './apps/memmy-agent'
+import { app as app_mindfs } from './apps/mindfs'
+import { app as app_openadapt } from './apps/openadapt'
+import { app as app_inkeep_agents } from './apps/inkeep-agents'
+import { app as app_specstory } from './apps/specstory'
+import { app as app_hexabot } from './apps/hexabot'
+import { app as app_synaplan } from './apps/synaplan'
+import { app as app_frontman } from './apps/frontman'
+import { app as app_sleap } from './apps/sleap'
+import { app as app_kibitz } from './apps/kibitz'
+import { app as app_rssbox } from './apps/rssbox'
+import { app as app_avibe } from './apps/avibe'
+import { app as app_dagu } from './apps/dagu'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1304,6 +1324,26 @@ export const localAiApps: ToolRecord[] = [
   app_h2o_llm_studio,
   app_agenta,
   app_apache_maka,
+  app_claude_devtools,
+  app_openbitfun,
+  app_vibe_research,
+  app_chainforge,
+  app_lithe,
+  app_usertour,
+  app_claude_real_video,
+  app_memmy_agent,
+  app_mindfs,
+  app_openadapt,
+  app_inkeep_agents,
+  app_specstory,
+  app_hexabot,
+  app_synaplan,
+  app_frontman,
+  app_sleap,
+  app_kibitz,
+  app_rssbox,
+  app_avibe,
+  app_dagu,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

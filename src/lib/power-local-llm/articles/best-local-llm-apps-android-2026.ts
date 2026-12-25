@@ -95,6 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Skales: Agent App for Desktop and Phone (Not Benchmarked)', anchor: '#skales' },
       { label: 'Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)', anchor: '#zero1llm' },
       { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
+      { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
       { label: 'Android Fragmentation: Storage, RAM, and Background Limits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload and Termux Paths', anchor: '#sideload-paths' },
@@ -598,6 +599,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)',
+        content:
+          '**Synaplan is an Android app that is a client for a Synaplan server: [by default the service hosted by the maker](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, or your own self-hosted instance.** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+        items: [
+          '**Where your text goes:** With the default setting, chats and uploaded files go to the maker’s hosted service. You can point the app at your own server; whether text then leaves that server depends on the model set there (local through Ollama, or a cloud provider). Neither store listing describes a model that runs on the phone.',
+          '**Features listed by the store:** Questions about your own files with sources, knowledge folders, voice input, live voice conversations and image generation.',
+          '**Requirements and price:** Free to install, with optional subscriptions billed through Google Play.',
+          '**Privacy and licence:** According to the developer’s Google Play data safety entry, the app may collect data, including personal info, and may share personal info and messages with third parties; data is encrypted in transit and deletion can be requested. The [server platform](https://github.com/metadist/synaplan) is published under Apache 2.0.',
+          '**Install path:** [Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app), listed as Synaplan: AI Chat & Knowledge. The listing was last updated on 9 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the store listing and the maker’s documentation, read on 25 December 2026; PromptQuorum did not test Synaplan on a phone. Full notes: [Synaplan review](/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android Fragmentation: Storage, RAM, and Background Limits',
@@ -880,6 +900,7 @@ snippetBlocks: [
       { label: 'Skales: Agenten-App für Desktop und Smartphone (nicht gemessen)', anchor: '#skales' },
       { label: 'Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)', anchor: '#zero1llm' },
       { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
+      { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
       { label: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits', anchor: '#android-fragmentation' },
       { label: 'Android Share Sheet Integration', anchor: '#share-sheet' },
       { label: 'Sideload- und Termux-Wege', anchor: '#sideload-paths' },
@@ -1382,6 +1403,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)',
+        content:
+          '**Synaplan ist eine Android-App, die als Client für einen Synaplan-Server dient: [voreingestellt ist der vom Hersteller gehostete Dienst](https://docs.synaplan.com/mobile-apps) der metadist data management GmbH, alternativ Ihre selbst gehostete Instanz.** Die App wurde nach dem Hauptvergleich ergänzt, steht daher nicht in der Vergleichstabelle und wurde von uns nicht auf unseren Testgeräten gemessen.',
+        items: [
+          '**Wohin Ihr Text geht:** In der Voreinstellung gehen Chats und hochgeladene Dateien an den gehosteten Dienst des Herstellers. Sie können die App auf den eigenen Server umstellen; ob der Text diesen Server dann verlässt, hängt vom dort eingestellten Modell ab (lokal über Ollama oder ein Cloud-Anbieter). Keiner der beiden Store-Einträge beschreibt ein Modell, das auf dem Smartphone läuft.',
+          '**Funktionen laut Store:** Fragen an eigene Dateien mit Quellenangaben, Wissensordner, Spracheingabe, Live-Sprachgespräche und Bilderzeugung.',
+          '**Voraussetzungen und Preis:** Kostenlos installierbar, optionale Abos werden über Google Play abgerechnet.',
+          '**Datenschutz und Lizenz:** Laut den Angaben des Entwicklers zur Datensicherheit bei Google Play kann die App Daten erheben, darunter personenbezogene Angaben, und personenbezogene Angaben sowie Nachrichten an Dritte weitergeben; die Übertragung ist verschlüsselt, eine Löschung kann beantragt werden. Die [Serverplattform](https://github.com/metadist/synaplan) steht unter der Apache-2.0-Lizenz.',
+          '**Installation:** [Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app), dort als Synaplan: AI Chat & Knowledge. Der Eintrag wurde zuletzt am 9. Dezember 2026 aktualisiert.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem Store-Eintrag und der Dokumentation des Herstellers, gelesen am 25. Dezember 2026; PromptQuorum hat Synaplan nicht auf einem Smartphone getestet. Mehr dazu: [Synaplan im Check](/de/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android-Fragmentierung: Speicher, RAM und Hintergrundlimits',
@@ -1687,6 +1727,7 @@ snippetBlocks: [
       { label: 'Skales : appli d’agent pour ordinateur et téléphone (non mesuré)', anchor: '#skales' },
       { label: 'Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)', anchor: '#zero1llm' },
       { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
+      { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
       { label: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan', anchor: '#android-fragmentation' },
       { label: 'Intégration feuille de partage Android', anchor: '#share-sheet' },
       { label: 'Chemins de sideload et Termux : L\'avantage Android', anchor: '#sideload-paths' },
@@ -2189,6 +2230,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)',
+        content:
+          '**Synaplan est une application Android qui sert de client à un serveur Synaplan : [par défaut le service hébergé par l’éditeur](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, ou votre propre instance auto-hébergée.** Ajoutée après la comparaison principale, elle ne figure pas dans le tableau comparatif et nous ne l’avons pas mesurée sur nos téléphones de test.',
+        items: [
+          '**Où va votre texte :** Avec le réglage par défaut, les discussions et les fichiers envoyés vont au service hébergé par l’éditeur. Vous pouvez diriger l’application vers votre propre serveur ; la sortie éventuelle du texte de ce serveur dépend alors du modèle qui y est configuré (local via Ollama, ou fournisseur cloud). Aucune des deux fiches de boutique ne décrit un modèle exécuté sur le téléphone.',
+          '**Fonctions indiquées par la boutique :** questions sur vos propres fichiers avec sources, dossiers de connaissances, saisie vocale, conversations vocales en direct et génération d’images.',
+          '**Configuration et prix :** installation gratuite, abonnements facultatifs facturés par Google Play.',
+          '**Confidentialité et licence :** Selon la section « Sécurité des données » remplie par le développeur sur Google Play, l’application peut collecter des données, dont des informations personnelles, et partager des informations personnelles et des messages avec des tiers ; les données sont chiffrées en transit et leur suppression peut être demandée. La [plateforme serveur](https://github.com/metadist/synaplan) est publiée sous licence Apache 2.0.',
+          '**Installation :** [Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app), sous le nom Synaplan: AI Chat & Knowledge. La fiche a été mise à jour pour la dernière fois le 9 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent de la fiche de la boutique et de la documentation de l’éditeur, consultées le 25 décembre 2026 ; PromptQuorum n’a pas testé Synaplan sur un téléphone. Détails : [test de Synaplan](/fr/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentation Android : Stockage, RAM et limites d\'arrière-plan',
@@ -2475,6 +2535,7 @@ snippetBlocks: [
       { label: 'Skales：デスクトップとスマートフォン向けエージェントアプリ（未計測）', anchor: '#skales' },
       { label: 'Zero1LLM：PCとつながるローカルAI（未計測）', anchor: '#zero1llm' },
       { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
+      { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
       { label: 'Android の断片化：ストレージ、RAM、バックグラウンド制限', anchor: '#android-fragmentation' },
       { label: 'Android シェアシート統合', anchor: '#share-sheet' },
       { label: 'サイドロードと Termux パス：Android の利点', anchor: '#sideload-paths' },
@@ -2977,6 +3038,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）',
+        content:
+          '**SynaplanのAndroidアプリは、Synaplanサーバーに接続するクライアントです。[初期設定の接続先は開発元がホストするサービス](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH）で、自分でホストするサーバーに切り替えることもできます。**主な比較の後に追加したため比較表には含まれず、当サイトのテスト端末では計測していません。',
+        items: [
+          '**テキストの送信先：**初期設定では、チャットとアップロードしたファイルは開発元のホスト型サービスに送られます。接続先は自分のサーバーに変更できます。その場合、テキストがサーバーの外に出るかどうかは、そこで設定したモデル（Ollamaのローカルモデルかクラウド事業者）によります。どちらのストアの説明にも、スマホ上で動くモデルの記載はありません。',
+          '**ストアに記載の機能：**出典付きで自分のファイルに質問、ナレッジフォルダ、音声入力、リアルタイムの音声会話、画像生成。',
+          '**動作条件と料金：**インストールは無料で、任意のサブスクリプションはGoogle Play経由の課金です。',
+          '**プライバシーとライセンス：**開発元がGoogle Playのデータセーフティに記入した内容では、アプリは個人情報を含むデータを収集する場合があり、個人情報やメッセージを第三者と共有する場合があります。通信中のデータは暗号化され、削除も依頼できます。[サーバー側のプラットフォーム](https://github.com/metadist/synaplan)はApache 2.0で公開されています。',
+          '**入手方法：**[Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app)（名称はSynaplan: AI Chat & Knowledge）。掲載情報の最終更新日は2026年12月9日です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の情報はストアの掲載内容と開発元のドキュメントに基づきます（2026年12月25日確認）。PromptQuorumはSynaplanをスマホで検証していません。詳しくは[Synaplanレビュー](/ja/power-local-llm/synaplan-review)をご覧ください。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Android の断片化：ストレージ、RAM、バックグラウンド制限',
@@ -3279,6 +3359,7 @@ snippetBlocks: [
       { label: 'Skales：面向桌面和手机的智能体应用（未测速）', anchor: '#skales' },
       { label: 'Zero1LLM：可连接电脑的本地 AI（未测速）', anchor: '#zero1llm' },
       { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
+      { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
       { label: '安卓碎片化：存储、RAM 与后台限制', anchor: '#android-fragmentation' },
       { label: '安卓分享菜单集成', anchor: '#share-sheet' },
       { label: '侧载与 Termux 路径', anchor: '#sideload-paths' },
@@ -3782,6 +3863,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）',
+        content:
+          '**Synaplan 的 Android 应用是 Synaplan 服务器的客户端：[默认连接开发商托管的服务](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH），也可以改为连接你自己托管的实例。**它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上实测过。',
+        items: [
+          '**你的文字发往哪里：**默认设置下，聊天内容和上传的文件会发送到开发商的托管服务。你可以把应用指向自己的服务器；之后文字是否离开该服务器，取决于那里设置的模型（通过 Ollama 在本地运行，或使用云服务商）。两个应用商店的介绍都没有提到在手机上运行的模型。',
+          '**商店列出的功能：**针对自己的文件提问并附来源、知识文件夹、语音输入、实时语音对话和图片生成。',
+          '**要求与价格：**免费安装，可选订阅通过 Google Play 扣费。',
+          '**隐私与许可证：**根据开发者在 Google Play 填写的数据安全信息，应用可能收集包括个人信息在内的数据，并可能与第三方共享个人信息和消息；数据在传输中加密，可以申请删除。[服务器平台](https://github.com/metadist/synaplan)以 Apache 2.0 许可证发布。',
+          '**安装方式：**[Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app)，名称为 Synaplan: AI Chat & Knowledge。商店页面最近更新于2026年12月9日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自应用商店页面和开发商文档，查阅日期为2026年12月25日；PromptQuorum 没有在手机上测试过 Synaplan。详见 [Synaplan 评测](/zh/power-local-llm/synaplan-review)。',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: '安卓碎片化：存储、RAM 与后台限制',
@@ -4064,6 +4164,7 @@ snippetBlocks: [
       { label: 'Skales: app de agente para escritorio y móvil (sin medir)', anchor: '#skales' },
       { label: 'Zero1LLM: IA local conectada al ordenador (sin medir)', anchor: '#zero1llm' },
       { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
+      { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
       { label: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integración con el panel compartir de Android', anchor: '#share-sheet' },
       { label: 'Rutas de sideload y Termux', anchor: '#sideload-paths' },
@@ -4566,6 +4667,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)',
+        content:
+          '**Synaplan es una app para Android que actúa como cliente de un servidor Synaplan: [por defecto, el servicio alojado por el fabricante](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, o tu propia instancia autoalojada.** Se añadió después de la comparativa principal, así que no está en la tabla comparativa y no la hemos medido en nuestros teléfonos de prueba.',
+        items: [
+          '**Adónde va tu texto:** Con el ajuste predeterminado, los chats y los archivos subidos van al servicio alojado por el fabricante. Puedes apuntar la app a tu propio servidor; que el texto salga o no de él depende entonces del modelo configurado allí (local con Ollama o un proveedor en la nube). Ninguna de las dos fichas de tienda describe un modelo que se ejecute en el teléfono.',
+          '**Funciones según la tienda:** preguntas sobre tus propios archivos con fuentes, carpetas de conocimiento, entrada por voz, conversaciones de voz en directo y generación de imágenes.',
+          '**Requisitos y precio:** instalación gratuita, con suscripciones opcionales cobradas a través de Google Play.',
+          '**Privacidad y licencia:** Según la sección de seguridad de los datos que el desarrollador completa en Google Play, la app puede recopilar datos, entre ellos información personal, y compartir información personal y mensajes con terceros; los datos se cifran en tránsito y se puede pedir su eliminación. La [plataforma del servidor](https://github.com/metadist/synaplan) se publica bajo Apache 2.0.',
+          '**Instalación:** [Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app), con el nombre Synaplan: AI Chat & Knowledge. La ficha se actualizó por última vez el 9 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la tienda y de la documentación del fabricante, consultadas el 25 de diciembre de 2026; PromptQuorum no ha probado Synaplan en un teléfono. Más detalles: [análisis de Synaplan](/es/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentación Android: almacenamiento, RAM y límites en segundo plano',
@@ -4848,6 +4968,7 @@ snippetBlocks: [
       { label: 'Skales: app de agente para desktop e celular (não medido)', anchor: '#skales' },
       { label: 'Zero1LLM: IA local com conexão ao computador (não medido)', anchor: '#zero1llm' },
       { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
+      { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
       { label: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano', anchor: '#android-fragmentation' },
       { label: 'Integração com o painel de compartilhamento do Android', anchor: '#share-sheet' },
       { label: 'Caminhos de sideload e Termux', anchor: '#sideload-paths' },
@@ -5350,6 +5471,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)',
+        content:
+          '**O Synaplan é um app para Android que funciona como cliente de um servidor Synaplan: [por padrão, o serviço hospedado pelo fabricante](https://docs.synaplan.com/mobile-apps), a metadist data management GmbH, ou a sua própria instância auto-hospedada.** Ele foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não foi medido nos nossos celulares de teste.',
+        items: [
+          '**Para onde vai o seu texto:** Na configuração padrão, as conversas e os arquivos enviados vão para o serviço hospedado pelo fabricante. Você pode apontar o app para o seu próprio servidor; se o texto sai dele ou não depende então do modelo configurado ali (local via Ollama ou um provedor na nuvem). Nenhuma das duas páginas nas lojas descreve um modelo que rode no celular.',
+          '**Recursos listados pela loja:** perguntas sobre os seus próprios arquivos com fontes, pastas de conhecimento, entrada por voz, conversas de voz ao vivo e geração de imagens.',
+          '**Requisitos e preço:** instalação gratuita, com assinaturas opcionais cobradas pelo Google Play.',
+          '**Privacidade e licença:** Segundo a seção de segurança de dados preenchida pelo desenvolvedor no Google Play, o app pode coletar dados, incluindo informações pessoais, e compartilhar informações pessoais e mensagens com terceiros; os dados são criptografados em trânsito e é possível pedir a exclusão. A [plataforma do servidor](https://github.com/metadist/synaplan) é publicada sob Apache 2.0.',
+          '**Instalação:** [Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app), com o nome Synaplan: AI Chat & Knowledge. A página foi atualizada pela última vez em 9 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm da página na loja e da documentação do fabricante, lidas em 25 de dezembro de 2026; a PromptQuorum não testou o Synaplan em um celular. Mais detalhes: [análise do Synaplan](/pt/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'Fragmentação do Android: armazenamento, RAM e limites em segundo plano',
@@ -5632,6 +5772,7 @@ snippetBlocks: [
       { label: 'Skales: تطبيق وكيل لسطح المكتب والهاتف (لم يُقَس)', anchor: '#skales' },
       { label: 'Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)', anchor: '#zero1llm' },
       { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
+      { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
       { label: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية', anchor: '#android-fragmentation' },
       { label: 'التكامل مع قائمة المشاركة في Android', anchor: '#share-sheet' },
       { label: 'مسارات التحميل الجانبي وTermux', anchor: '#sideload-paths' },
@@ -6134,6 +6275,25 @@ snippetBlocks: [
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)',
+        content:
+          '**تطبيق Synaplan على Android هو عميل لخادم Synaplan: [يتصل افتراضيًا بالخدمة التي يستضيفها المطوّر](https://docs.synaplan.com/mobile-apps)، شركة metadist data management GmbH، أو بنسختك المستضافة ذاتيًا.** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+        items: [
+          '**أين يذهب نصك:** في الإعداد الافتراضي تُرسل المحادثات والملفات المرفوعة إلى الخدمة التي يستضيفها المطوّر. يمكنك توجيه التطبيق إلى خادمك الخاص، وعندها يتوقف خروج النص من ذلك الخادم على النموذج المضبوط فيه (محلي عبر Ollama أو مزوّد سحابي). لا يذكر وصف التطبيق في أيٍّ من المتجرين نموذجًا يعمل على الهاتف نفسه.',
+          '**الميزات المذكورة في المتجر:** أسئلة عن ملفاتك مع ذكر المصادر، ومجلدات معرفة، وإدخال صوتي، ومحادثات صوتية مباشرة، وتوليد الصور.',
+          '**المتطلبات والسعر:** التثبيت مجاني، والاشتراكات الاختيارية تُحصَّل عبر Google Play.',
+          '**الخصوصية والترخيص:** بحسب قسم أمان البيانات الذي عبّأه المطوّر في Google Play، قد يجمع التطبيق بيانات منها معلومات شخصية، وقد يشارك المعلومات الشخصية والرسائل مع أطراف ثالثة؛ وتُشفَّر البيانات أثناء النقل ويمكن طلب حذفها. [منصة الخادم](https://github.com/metadist/synaplan) منشورة برخصة Apache 2.0.',
+          '**طريقة التثبيت:** [Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app) باسم Synaplan: AI Chat & Knowledge. حُدّثت صفحة المتجر آخر مرة في 9 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه من صفحة المتجر ووثائق المطوّر، وقد قُرئت في 25 ديسمبر 2026؛ لم تختبر PromptQuorum تطبيق Synaplan على هاتف. التفاصيل في [مراجعة Synaplan](/ar/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       androidFragmentation: {
         id: 'android-fragmentation',
         title: 'تشرذم Android: التخزين والذاكرة وحدود الخلفية',
@@ -6416,6 +6576,7 @@ snippetBlocks: [
       { label: 'Skales: 데스크톱·휴대폰용 에이전트 앱(미측정)', anchor: '#skales' },
       { label: 'Zero1LLM: 컴퓨터와 연결되는 로컬 AI(미측정)', anchor: '#zero1llm' },
       { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
+      { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
       { label: 'Android 파편화: 스토리지, RAM, 백그라운드 제한', anchor: '#android-fragmentation' },
       { label: 'Android 공유 패널 통합', anchor: '#share-sheet' },
       { label: '사이드로드 및 Termux 경로', anchor: '#sideload-paths' },
@@ -6919,6 +7080,25 @@ snippetBlocks: [
           {
             type: 'tip',
             text: '위 내용은 README, GitHub 릴리스, 개인정보 처리방침에서 가져온 것이며, PromptQuorum은 휴대폰에서 Kelivo를 테스트하지 않았습니다. 자세한 내용: [Kelivo 리뷰](/ko/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)',
+        content:
+          '**Synaplan의 Android 앱은 Synaplan 서버에 연결하는 클라이언트입니다. [기본 연결 대상은 개발사가 호스팅하는 서비스](https://docs.synaplan.com/mobile-apps)(metadist data management GmbH)이며, 직접 호스팅하는 서버로 바꿀 수도 있습니다.** 주요 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+        items: [
+          '**텍스트가 전송되는 곳:** 기본 설정에서는 대화와 업로드한 파일이 개발사의 호스팅 서비스로 전송됩니다. 앱의 연결 대상을 내 서버로 바꿀 수 있으며, 이때 텍스트가 그 서버 밖으로 나가는지는 서버에 설정한 모델(Ollama를 통한 로컬 모델 또는 클라우드 제공업체)에 달려 있습니다. 두 스토어 설명 어디에도 휴대폰에서 실행되는 모델은 언급되어 있지 않습니다.',
+          '**스토어에 안내된 기능:** 내 파일에 질문하고 출처 확인, 지식 폴더, 음성 입력, 실시간 음성 대화, 이미지 생성.',
+          '**요구 사항과 가격:** 설치는 무료이며 선택형 구독은 Google Play를 통해 결제됩니다.',
+          '**개인정보와 라이선스:** 개발사가 Google Play 데이터 보안 항목에 작성한 내용에 따르면 앱은 개인정보를 포함한 데이터를 수집할 수 있고 개인정보와 메시지를 제3자와 공유할 수 있습니다. 데이터는 전송 중에 암호화되며 삭제를 요청할 수 있습니다. [서버 플랫폼](https://github.com/metadist/synaplan)은 Apache 2.0 라이선스로 공개되어 있습니다.',
+          '**설치 방법:** [Google Play](https://play.google.com/store/apps/details?id=com.synaplan.app)의 Synaplan: AI Chat & Knowledge. 스토어 페이지의 마지막 업데이트는 2026년 12월 9일입니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 스토어 페이지와 개발사 문서를 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 Synaplan을 테스트하지 않았습니다. 자세한 내용은 [Synaplan 리뷰](/ko/power-local-llm/synaplan-review)를 참고하세요.',
           },
         ],
       },

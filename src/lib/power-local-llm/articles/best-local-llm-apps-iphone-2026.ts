@@ -106,6 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: Open-Source Chat App for Your Server or On-Device MLX (Not Benchmarked)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: Offline Translation with Local AI (Not Benchmarked)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
+      { label: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)', anchor: '#synaplan' },
       { label: 'Lekh AI: On-Device Chat, Image Tools and a Local Server (Not Benchmarked)', anchor: '#lekh-ai' },
       { label: 'Colloqio: On-Device AI Companion and Journal (Not Benchmarked)', anchor: '#colloqio' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
@@ -640,6 +641,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: Phone Client for the Hosted Service or Your Own Server (Not Benchmarked)',
+        content:
+          '**Synaplan is an iPhone app that is a client for a Synaplan server: [by default the service hosted by the maker](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, or your own self-hosted instance.** It was added after the main comparison, so it is not in the comparison table, and we have not measured it on our test phones.',
+        items: [
+          '**Where your text goes:** With the default setting, chats and uploaded files go to the maker’s hosted service. You can point the app at your own server; whether text then leaves that server depends on the model set there (local through Ollama, or a cloud provider). Neither store listing describes a model that runs on the phone.',
+          '**Features listed by the store:** Questions about your own files with sources, knowledge folders, voice input, live voice conversations and image generation. The release notes also name live conversations in CarPlay.',
+          '**Requirements and price:** iOS 15.0+. Free to download, with optional subscriptions billed through the App Store.',
+          '**Privacy and licence:** The developer’s App Store privacy label lists contact info, user content, identifiers, usage data and purchases as data that may be linked to you. The [server platform](https://github.com/metadist/synaplan) is published under Apache 2.0.',
+          '**Install path:** [App Store](https://apps.apple.com/app/id6784278288), listed as Synaplan AI Control. Last update: version 6.1.0 on 15 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the store listing and the maker’s documentation, read on 25 December 2026; PromptQuorum did not test Synaplan on a phone. Full notes: [Synaplan review](/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI: On-Device Chat, Image Tools and a Local Server (Not Benchmarked)',
@@ -986,6 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: Open-Source-Chat-App für Ihren Server oder MLX auf dem Gerät (nicht gemessen)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: Offline-Übersetzen mit lokaler KI (nicht gemessen)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
+      { label: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)', anchor: '#synaplan' },
       { label: 'Lekh AI: Chat auf dem Gerät, Bildwerkzeuge und lokaler Server (nicht gemessen)', anchor: '#lekh-ai' },
       { label: 'Colloqio: KI-Begleiter und Tagebuch auf dem Gerät (nicht gemessen)', anchor: '#colloqio' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
@@ -1520,6 +1541,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: Smartphone-Client für den gehosteten Dienst oder den eigenen Server (nicht gemessen)',
+        content:
+          '**Synaplan ist eine iPhone-App, die als Client für einen Synaplan-Server dient: [voreingestellt ist der vom Hersteller gehostete Dienst](https://docs.synaplan.com/mobile-apps) der metadist data management GmbH, alternativ Ihre selbst gehostete Instanz.** Die App wurde nach dem Hauptvergleich ergänzt, steht daher nicht in der Vergleichstabelle und wurde von uns nicht auf unseren Testgeräten gemessen.',
+        items: [
+          '**Wohin Ihr Text geht:** In der Voreinstellung gehen Chats und hochgeladene Dateien an den gehosteten Dienst des Herstellers. Sie können die App auf den eigenen Server umstellen; ob der Text diesen Server dann verlässt, hängt vom dort eingestellten Modell ab (lokal über Ollama oder ein Cloud-Anbieter). Keiner der beiden Store-Einträge beschreibt ein Modell, das auf dem Smartphone läuft.',
+          '**Funktionen laut Store:** Fragen an eigene Dateien mit Quellenangaben, Wissensordner, Spracheingabe, Live-Sprachgespräche und Bilderzeugung. Die Versionshinweise nennen außerdem Live-Gespräche in CarPlay.',
+          '**Voraussetzungen und Preis:** ab iOS 15.0. Kostenloser Download, optionale Abos werden über den App Store abgerechnet.',
+          '**Datenschutz und Lizenz:** Laut den Datenschutzangaben des Entwicklers im App Store können Kontaktdaten, Nutzerinhalte, Kennungen, Nutzungsdaten und Käufe mit Ihrer Identität verknüpft werden. Die [Serverplattform](https://github.com/metadist/synaplan) steht unter der Apache-2.0-Lizenz.',
+          '**Installation:** [App Store](https://apps.apple.com/app/id6784278288), dort als Synaplan AI Control. Letztes Update: Version 6.1.0 am 15. Dezember 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem Store-Eintrag und der Dokumentation des Herstellers, gelesen am 25. Dezember 2026; PromptQuorum hat Synaplan nicht auf einem Smartphone getestet. Mehr dazu: [Synaplan im Check](/de/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI: Chat auf dem Gerät, Bildwerkzeuge und lokaler Server (nicht gemessen)',
@@ -1874,6 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient：自分のサーバーにも端末上のMLXにも対応するオープンソースチャット（未計測）', anchor: '#openclient' },
       { label: 'On-Device AI Translator：ローカルAIでオフライン翻訳（未計測）', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
+      { label: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）', anchor: '#synaplan' },
       { label: 'Lekh AI：端末上のチャット、画像ツール、ローカルサーバー（未計測）', anchor: '#lekh-ai' },
       { label: 'Colloqio：端末上のAIコンパニオンとジャーナル（未計測）', anchor: '#colloqio' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
@@ -2408,6 +2449,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan：ホスト型サービスか自前サーバーにつなぐスマホ用クライアント（未計測）',
+        content:
+          '**SynaplanのiPhoneアプリは、Synaplanサーバーに接続するクライアントです。[初期設定の接続先は開発元がホストするサービス](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH）で、自分でホストするサーバーに切り替えることもできます。**主な比較の後に追加したため比較表には含まれず、当サイトのテスト端末では計測していません。',
+        items: [
+          '**テキストの送信先：**初期設定では、チャットとアップロードしたファイルは開発元のホスト型サービスに送られます。接続先は自分のサーバーに変更できます。その場合、テキストがサーバーの外に出るかどうかは、そこで設定したモデル（Ollamaのローカルモデルかクラウド事業者）によります。どちらのストアの説明にも、スマホ上で動くモデルの記載はありません。',
+          '**ストアに記載の機能：**出典付きで自分のファイルに質問、ナレッジフォルダ、音声入力、リアルタイムの音声会話、画像生成。リリースノートにはCarPlayでのライブ会話も記載されています。',
+          '**動作条件と料金：**iOS 15.0以降。ダウンロードは無料で、任意のサブスクリプションはApp Store経由の課金です。',
+          '**プライバシーとライセンス：**開発元が申告したApp Storeのプライバシー表示では、連絡先情報、ユーザーコンテンツ、識別子、使用状況データ、購入履歴が本人にひも付けられる可能性があるとされています。[サーバー側のプラットフォーム](https://github.com/metadist/synaplan)はApache 2.0で公開されています。',
+          '**入手方法：**[App Store](https://apps.apple.com/app/id6784278288)（名称はSynaplan AI Control）。最新の更新は2026年12月15日のバージョン6.1.0です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の情報はストアの掲載内容と開発元のドキュメントに基づきます（2026年12月25日確認）。PromptQuorumはSynaplanをスマホで検証していません。詳しくは[Synaplanレビュー](/ja/power-local-llm/synaplan-review)をご覧ください。',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI：端末上のチャット、画像ツール、ローカルサーバー（未計測）',
@@ -2754,6 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient : chat open source pour votre serveur ou MLX sur l’appareil (non mesuré)', anchor: '#openclient' },
       { label: 'On-Device AI Translator : traduction hors ligne avec l’IA locale (non mesuré)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
+      { label: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)', anchor: '#synaplan' },
       { label: 'Lekh AI : chat sur l’appareil, outils d’image et serveur local (non mesuré)', anchor: '#lekh-ai' },
       { label: 'Colloqio : compagnon IA et journal sur l’appareil (non mesuré)', anchor: '#colloqio' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
@@ -3288,6 +3349,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan : client mobile pour le service hébergé ou votre propre serveur (non mesuré)',
+        content:
+          '**Synaplan est une application iPhone qui sert de client à un serveur Synaplan : [par défaut le service hébergé par l’éditeur](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, ou votre propre instance auto-hébergée.** Ajoutée après la comparaison principale, elle ne figure pas dans le tableau comparatif et nous ne l’avons pas mesurée sur nos téléphones de test.',
+        items: [
+          '**Où va votre texte :** Avec le réglage par défaut, les discussions et les fichiers envoyés vont au service hébergé par l’éditeur. Vous pouvez diriger l’application vers votre propre serveur ; la sortie éventuelle du texte de ce serveur dépend alors du modèle qui y est configuré (local via Ollama, ou fournisseur cloud). Aucune des deux fiches de boutique ne décrit un modèle exécuté sur le téléphone.',
+          '**Fonctions indiquées par la boutique :** questions sur vos propres fichiers avec sources, dossiers de connaissances, saisie vocale, conversations vocales en direct et génération d’images. Les notes de version mentionnent aussi les conversations en direct dans CarPlay.',
+          '**Configuration et prix :** iOS 15.0 ou ultérieur. Téléchargement gratuit, abonnements facultatifs facturés par l’App Store.',
+          '**Confidentialité et licence :** La fiche de confidentialité déclarée par le développeur sur l’App Store indique que coordonnées, contenu utilisateur, identifiants, données d’utilisation et achats peuvent être liés à votre identité. La [plateforme serveur](https://github.com/metadist/synaplan) est publiée sous licence Apache 2.0.',
+          '**Installation :** [App Store](https://apps.apple.com/app/id6784278288), sous le nom Synaplan AI Control. Dernière mise à jour : version 6.1.0 le 15 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Ces informations viennent de la fiche de la boutique et de la documentation de l’éditeur, consultées le 25 décembre 2026 ; PromptQuorum n’a pas testé Synaplan sur un téléphone. Détails : [test de Synaplan](/fr/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI : chat sur l’appareil, outils d’image et serveur local (non mesuré)',
@@ -3634,6 +3714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient：可连接自建服务器或在设备上运行 MLX 的开源聊天应用（未实测）', anchor: '#openclient' },
       { label: 'On-Device AI Translator：用本地AI离线翻译（未实测）', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
+      { label: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）', anchor: '#synaplan' },
       { label: 'Lekh AI：设备端聊天、图像工具与本地服务器（未测速）', anchor: '#lekh-ai' },
       { label: 'Colloqio：设备端 AI 陪伴与日记（未测速）', anchor: '#colloqio' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
@@ -4168,6 +4249,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan：连接托管服务或自有服务器的手机客户端（未实测）',
+        content:
+          '**Synaplan 的 iPhone 应用是 Synaplan 服务器的客户端：[默认连接开发商托管的服务](https://docs.synaplan.com/mobile-apps)（metadist data management GmbH），也可以改为连接你自己托管的实例。**它是在主要对比之后加入的，因此不在对比表中，我们也没有在测试手机上实测过。',
+        items: [
+          '**你的文字发往哪里：**默认设置下，聊天内容和上传的文件会发送到开发商的托管服务。你可以把应用指向自己的服务器；之后文字是否离开该服务器，取决于那里设置的模型（通过 Ollama 在本地运行，或使用云服务商）。两个应用商店的介绍都没有提到在手机上运行的模型。',
+          '**商店列出的功能：**针对自己的文件提问并附来源、知识文件夹、语音输入、实时语音对话和图片生成。版本说明还提到 CarPlay 中的实时对话。',
+          '**要求与价格：**iOS 15.0 及以上。免费下载，可选订阅通过 App Store 扣费。',
+          '**隐私与许可证：**开发者在 App Store 申报的隐私标签显示，联系信息、用户内容、标识符、使用数据和购买记录可能与你的身份关联。[服务器平台](https://github.com/metadist/synaplan)以 Apache 2.0 许可证发布。',
+          '**安装方式：**[App Store](https://apps.apple.com/app/id6784278288)，名称为 Synaplan AI Control。最近一次更新：2026年12月15日发布的 6.1.0 版。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上信息来自应用商店页面和开发商文档，查阅日期为2026年12月25日；PromptQuorum 没有在手机上测试过 Synaplan。详见 [Synaplan 评测](/zh/power-local-llm/synaplan-review)。',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI：设备端聊天、图像工具与本地服务器（未测速）',
@@ -4514,6 +4614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: chat open source para tu servidor o MLX en el dispositivo (sin medir)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: traducción sin conexión con IA local (sin medir)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
+      { label: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)', anchor: '#synaplan' },
       { label: 'Lekh AI: chat en el dispositivo, herramientas de imagen y servidor local (sin medir)', anchor: '#lekh-ai' },
       { label: 'Colloqio: compañero de IA y diario en el dispositivo (sin medir)', anchor: '#colloqio' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
@@ -5048,6 +5149,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: cliente móvil para el servicio alojado o tu propio servidor (sin medir)',
+        content:
+          '**Synaplan es una app para iPhone que actúa como cliente de un servidor Synaplan: [por defecto, el servicio alojado por el fabricante](https://docs.synaplan.com/mobile-apps), metadist data management GmbH, o tu propia instancia autoalojada.** Se añadió después de la comparativa principal, así que no está en la tabla comparativa y no la hemos medido en nuestros teléfonos de prueba.',
+        items: [
+          '**Adónde va tu texto:** Con el ajuste predeterminado, los chats y los archivos subidos van al servicio alojado por el fabricante. Puedes apuntar la app a tu propio servidor; que el texto salga o no de él depende entonces del modelo configurado allí (local con Ollama o un proveedor en la nube). Ninguna de las dos fichas de tienda describe un modelo que se ejecute en el teléfono.',
+          '**Funciones según la tienda:** preguntas sobre tus propios archivos con fuentes, carpetas de conocimiento, entrada por voz, conversaciones de voz en directo y generación de imágenes. Las notas de versión mencionan además conversaciones en directo en CarPlay.',
+          '**Requisitos y precio:** iOS 15.0 o posterior. Descarga gratuita, con suscripciones opcionales cobradas a través de App Store.',
+          '**Privacidad y licencia:** La etiqueta de privacidad que el desarrollador declara en App Store indica que datos de contacto, contenido del usuario, identificadores, datos de uso y compras pueden vincularse a tu identidad. La [plataforma del servidor](https://github.com/metadist/synaplan) se publica bajo Apache 2.0.',
+          '**Instalación:** [App Store](https://apps.apple.com/app/id6784278288), con el nombre Synaplan AI Control. Última actualización: versión 6.1.0 el 15 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la tienda y de la documentación del fabricante, consultadas el 25 de diciembre de 2026; PromptQuorum no ha probado Synaplan en un teléfono. Más detalles: [análisis de Synaplan](/es/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI: chat en el dispositivo, herramientas de imagen y servidor local (sin medir)',
@@ -5394,6 +5514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: 내 서버 또는 기기 내 MLX를 쓰는 오픈소스 채팅 앱(미측정)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: 로컬 AI로 오프라인 번역(미측정)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
+      { label: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)', anchor: '#synaplan' },
       { label: 'Lekh AI: 기기 내 채팅, 이미지 도구, 로컬 서버(미측정)', anchor: '#lekh-ai' },
       { label: 'Colloqio: 기기 내 AI 컴패니언과 일기(미측정)', anchor: '#colloqio' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
@@ -5930,6 +6051,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: 호스팅 서비스나 내 서버에 연결하는 휴대폰 클라이언트 (미측정)',
+        content:
+          '**Synaplan의 iPhone 앱은 Synaplan 서버에 연결하는 클라이언트입니다. [기본 연결 대상은 개발사가 호스팅하는 서비스](https://docs.synaplan.com/mobile-apps)(metadist data management GmbH)이며, 직접 호스팅하는 서버로 바꿀 수도 있습니다.** 주요 비교 이후에 추가했기 때문에 비교표에는 없으며, 테스트 휴대폰에서 측정하지 않았습니다.',
+        items: [
+          '**텍스트가 전송되는 곳:** 기본 설정에서는 대화와 업로드한 파일이 개발사의 호스팅 서비스로 전송됩니다. 앱의 연결 대상을 내 서버로 바꿀 수 있으며, 이때 텍스트가 그 서버 밖으로 나가는지는 서버에 설정한 모델(Ollama를 통한 로컬 모델 또는 클라우드 제공업체)에 달려 있습니다. 두 스토어 설명 어디에도 휴대폰에서 실행되는 모델은 언급되어 있지 않습니다.',
+          '**스토어에 안내된 기능:** 내 파일에 질문하고 출처 확인, 지식 폴더, 음성 입력, 실시간 음성 대화, 이미지 생성. 릴리스 노트에는 CarPlay 실시간 대화도 언급되어 있습니다.',
+          '**요구 사항과 가격:** iOS 15.0 이상. 다운로드는 무료이며 선택형 구독은 App Store를 통해 결제됩니다.',
+          '**개인정보와 라이선스:** 개발사가 App Store에 신고한 개인정보 라벨에 따르면 연락처 정보, 사용자 콘텐츠, 식별자, 사용 데이터, 구매 내역이 사용자와 연결될 수 있습니다. [서버 플랫폼](https://github.com/metadist/synaplan)은 Apache 2.0 라이선스로 공개되어 있습니다.',
+          '**설치 방법:** [App Store](https://apps.apple.com/app/id6784278288)의 Synaplan AI Control. 마지막 업데이트는 2026년 12월 15일의 버전 6.1.0입니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 스토어 페이지와 개발사 문서를 2026년 12월 25일에 확인한 것입니다. PromptQuorum은 휴대폰에서 Synaplan을 테스트하지 않았습니다. 자세한 내용은 [Synaplan 리뷰](/ko/power-local-llm/synaplan-review)를 참고하세요.',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI: 기기 내 채팅, 이미지 도구, 로컬 서버(미측정)',
@@ -6279,6 +6419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: chat open source para o seu servidor ou MLX no aparelho (sem medição)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: tradução offline com IA local (sem medição)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
+      { label: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)', anchor: '#synaplan' },
       { label: 'Lekh AI: chat no dispositivo, ferramentas de imagem e servidor local (não medido)', anchor: '#lekh-ai' },
       { label: 'Colloqio: companheiro de IA e diário no dispositivo (não medido)', anchor: '#colloqio' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
@@ -6813,6 +6954,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: cliente para celular do serviço hospedado ou do seu próprio servidor (não medido)',
+        content:
+          '**O Synaplan é um app para iPhone que funciona como cliente de um servidor Synaplan: [por padrão, o serviço hospedado pelo fabricante](https://docs.synaplan.com/mobile-apps), a metadist data management GmbH, ou a sua própria instância auto-hospedada.** Ele foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não foi medido nos nossos celulares de teste.',
+        items: [
+          '**Para onde vai o seu texto:** Na configuração padrão, as conversas e os arquivos enviados vão para o serviço hospedado pelo fabricante. Você pode apontar o app para o seu próprio servidor; se o texto sai dele ou não depende então do modelo configurado ali (local via Ollama ou um provedor na nuvem). Nenhuma das duas páginas nas lojas descreve um modelo que rode no celular.',
+          '**Recursos listados pela loja:** perguntas sobre os seus próprios arquivos com fontes, pastas de conhecimento, entrada por voz, conversas de voz ao vivo e geração de imagens. As notas da versão citam ainda conversas ao vivo no CarPlay.',
+          '**Requisitos e preço:** iOS 15.0 ou mais recente. Download gratuito, com assinaturas opcionais cobradas pela App Store.',
+          '**Privacidade e licença:** O rótulo de privacidade declarado pelo desenvolvedor na App Store indica que dados de contato, conteúdo do usuário, identificadores, dados de uso e compras podem ser vinculados à sua identidade. A [plataforma do servidor](https://github.com/metadist/synaplan) é publicada sob Apache 2.0.',
+          '**Instalação:** [App Store](https://apps.apple.com/app/id6784278288), com o nome Synaplan AI Control. Última atualização: versão 6.1.0 em 15 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'As informações acima vêm da página na loja e da documentação do fabricante, lidas em 25 de dezembro de 2026; a PromptQuorum não testou o Synaplan em um celular. Mais detalhes: [análise do Synaplan](/pt/power-local-llm/synaplan-review).',
+          },
+        ],
+      },
       lekhAi: {
         id: 'lekh-ai',
         title: 'Lekh AI: chat no dispositivo, ferramentas de imagem e servidor local (não medido)',
@@ -7159,6 +7319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'OpenClient: دردشة مفتوحة المصدر لخادمك أو لنماذج MLX على الجهاز (دون قياس)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: ترجمة دون اتصال بالذكاء الاصطناعي المحلي (دون قياس)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
+      { label: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)', anchor: '#synaplan' },
       { label: 'Lekh AI: دردشة على الجهاز وأدوات صور وخادم محلي (لم يُقَس)', anchor: '#lekh-ai' },
       { label: 'Colloqio: رفيق ذكاء اصطناعي ويوميات على الجهاز (لم يُقَس)', anchor: '#colloqio' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
@@ -7690,6 +7851,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'التفاصيل أعلاه مصدرها صفحة App Store وREADME وسياسة الخصوصية؛ ولم تختبر PromptQuorum تطبيق Kelivo على هاتف. ملاحظات كاملة: [مراجعة Kelivo](/ar/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
+      synaplan: {
+        id: 'synaplan',
+        title: 'Synaplan: تطبيق هاتف للخدمة المستضافة أو لخادمك الخاص (لم يُقَس)',
+        content:
+          '**تطبيق Synaplan على iPhone هو عميل لخادم Synaplan: [يتصل افتراضيًا بالخدمة التي يستضيفها المطوّر](https://docs.synaplan.com/mobile-apps)، شركة metadist data management GmbH، أو بنسختك المستضافة ذاتيًا.** أُضيف بعد المقارنة الرئيسية، لذا لا يظهر في جدول المقارنة ولم نقِسه على هواتف الاختبار لدينا.',
+        items: [
+          '**أين يذهب نصك:** في الإعداد الافتراضي تُرسل المحادثات والملفات المرفوعة إلى الخدمة التي يستضيفها المطوّر. يمكنك توجيه التطبيق إلى خادمك الخاص، وعندها يتوقف خروج النص من ذلك الخادم على النموذج المضبوط فيه (محلي عبر Ollama أو مزوّد سحابي). لا يذكر وصف التطبيق في أيٍّ من المتجرين نموذجًا يعمل على الهاتف نفسه.',
+          '**الميزات المذكورة في المتجر:** أسئلة عن ملفاتك مع ذكر المصادر، ومجلدات معرفة، وإدخال صوتي، ومحادثات صوتية مباشرة، وتوليد الصور. كما تذكر ملاحظات الإصدار المحادثات المباشرة في CarPlay.',
+          '**المتطلبات والسعر:** iOS 15.0 أو أحدث. التنزيل مجاني، والاشتراكات الاختيارية تُحصَّل عبر App Store.',
+          '**الخصوصية والترخيص:** تفيد بطاقة الخصوصية التي صرّح بها المطوّر في App Store بأن معلومات الاتصال ومحتوى المستخدم والمعرّفات وبيانات الاستخدام والمشتريات قد تُربط بهويتك. [منصة الخادم](https://github.com/metadist/synaplan) منشورة برخصة Apache 2.0.',
+          '**طريقة التثبيت:** [App Store](https://apps.apple.com/app/id6784278288) باسم Synaplan AI Control. آخر تحديث: الإصدار 6.1.0 في 15 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'المعلومات أعلاه من صفحة المتجر ووثائق المطوّر، وقد قُرئت في 25 ديسمبر 2026؛ لم تختبر PromptQuorum تطبيق Synaplan على هاتف. التفاصيل في [مراجعة Synaplan](/ar/power-local-llm/synaplan-review).',
           },
         ],
       },

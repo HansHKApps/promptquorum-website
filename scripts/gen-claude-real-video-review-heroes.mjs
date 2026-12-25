@@ -1,0 +1,183 @@
+#!/usr/bin/env node
+// Hero generator for claude-real-video-review (all 9 locales). Sparse poster: localized title + 3 hand-written highlights + facts
+// (price, license, platforms) taken from src/lib/power-local-llm/apps/claude-real-video.ts.
+import fs from 'fs'
+import path from 'path'
+import sharp from 'sharp'
+import ts from 'typescript'
+
+const BASE = process.env.HERO_BASE || 'http://localhost:3443'
+const IMAGES_DIR = path.join(process.cwd(), 'public/images')
+const SLUG = 'claude-real-video-review'
+const SRC = path.join(process.cwd(), `src/lib/power-local-llm/articles/${SLUG}.ts`)
+const js = ts.transpileModule(fs.readFileSync(SRC, 'utf8'), {
+  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+}).outputText
+const mod = { exports: {} }
+new Function('module', 'exports', 'require', js)(mod, mod.exports, () => ({ authorPerson: () => ({}) }))
+const article = mod.exports.article
+const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
+
+const L = {
+  "en": {
+    "hl": [
+      "Video to frames for AI",
+      "Extraction runs on your computer",
+      "Agent may send frames onward"
+    ],
+    "price": "Price",
+    "priceV": "Free core",
+    "lic": "License",
+    "licV": "MIT",
+    "plat": "Platforms",
+    "platV": "Mac, Windows, Linux",
+    "footer": "PromptQuorum Guide"
+  },
+  "de": {
+    "hl": [
+      "Video als Bilder für KI",
+      "Extraktion läuft auf Ihrem Rechner",
+      "Agent kann Bilder weitersenden"
+    ],
+    "price": "Preis",
+    "priceV": "Kern gratis",
+    "lic": "Lizenz",
+    "licV": "MIT",
+    "plat": "Plattformen",
+    "platV": "Mac, Windows, Linux",
+    "footer": "PromptQuorum-Leitfaden"
+  },
+  "fr": {
+    "hl": [
+      "Vidéo en images pour l'IA",
+      "Extraction sur votre ordinateur",
+      "L'agent peut transmettre les images"
+    ],
+    "price": "Prix",
+    "priceV": "Base gratuite",
+    "lic": "Licence",
+    "licV": "MIT",
+    "plat": "Plateformes",
+    "platV": "Mac, Windows, Linux",
+    "footer": "Guide PromptQuorum"
+  },
+  "es": {
+    "hl": [
+      "De vídeo a fotogramas",
+      "Extracción en tu equipo",
+      "El agente puede reenviarlos"
+    ],
+    "price": "Precio",
+    "priceV": "Base gratis",
+    "lic": "Licencia",
+    "licV": "MIT",
+    "plat": "Plataformas",
+    "platV": "Mac, Windows, Linux",
+    "footer": "Guía de PromptQuorum"
+  },
+  "pt": {
+    "hl": [
+      "De vídeo a quadros",
+      "Extração no seu computador",
+      "O agente pode reenviá-los"
+    ],
+    "price": "Preço",
+    "priceV": "Base grátis",
+    "lic": "Licença",
+    "licV": "MIT",
+    "plat": "Plataformas",
+    "platV": "Mac, Windows, Linux",
+    "footer": "Guia PromptQuorum"
+  },
+  "ja": {
+    "hl": [
+      "動画をAI向けに変換",
+      "抽出は手元で実行",
+      "画像は外部に届く場合あり"
+    ],
+    "price": "価格",
+    "priceV": "本体無料",
+    "lic": "ライセンス",
+    "licV": "MIT",
+    "plat": "対応OS",
+    "platV": "Mac, Windows, Linux",
+    "footer": "PromptQuorumガイド"
+  },
+  "zh": {
+    "hl": [
+      "视频转画面给AI",
+      "提取在本机进行",
+      "画面可能发给模型方"
+    ],
+    "price": "价格",
+    "priceV": "核心免费",
+    "lic": "许可证",
+    "licV": "MIT",
+    "plat": "支持平台",
+    "platV": "Mac, Windows, Linux",
+    "footer": "PromptQuorum 指南"
+  },
+  "ar": {
+    "hl": [
+      "من الفيديو إلى لقطات",
+      "الاستخراج على جهازك",
+      "قد يرسل الوكيل اللقطات"
+    ],
+    "price": "السعر",
+    "priceV": "الأساس مجاني",
+    "lic": "الترخيص",
+    "licV": "MIT",
+    "plat": "المنصات",
+    "platV": "Mac, Windows, Linux",
+    "footer": "دليل PromptQuorum"
+  },
+  "ko": {
+    "hl": [
+      "영상을 AI용 프레임으로",
+      "추출은 내 컴퓨터에서",
+      "프레임은 전송될 수 있음"
+    ],
+    "price": "가격",
+    "priceV": "기본 무료",
+    "lic": "라이선스",
+    "licV": "MIT",
+    "plat": "플랫폼",
+    "platV": "Mac, Windows, Linux",
+    "footer": "PromptQuorum 가이드"
+  }
+}
+
+let generated = 0
+const failures = []
+const only = process.env.LANGS ? process.env.LANGS.split(',') : null
+for (const lang of Object.keys(L)) {
+  if (only && !only.includes(lang)) continue
+  const t = L[lang]
+  const spec = {
+    lang,
+    title: stripMd(article[lang].title),
+    highlights: t.hl,
+    facts: [
+      { label: t.price, value: t.priceV },
+      { label: t.lic, value: t.licV },
+      { label: t.plat, value: t.platV },
+    ],
+    footer: t.footer,
+  }
+  try {
+    const res = await fetch(`${BASE}/api/hero-image`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(spec) })
+    if (!res.ok) throw new Error(`HTTP ${res.status}: ${await res.text()}`)
+    const buf = Buffer.from(await res.arrayBuffer())
+    const png = path.join(IMAGES_DIR, `${SLUG}-hero-${lang}.png`)
+    fs.writeFileSync(png, buf)
+    await sharp(png).webp({ lossless: true, effort: 6 }).toFile(path.join(IMAGES_DIR, `${SLUG}-hero-${lang}.webp`))
+    fs.unlinkSync(png)
+    console.log(`OK ${lang}`)
+    generated++
+  } catch (e) {
+    console.error(`FAIL ${lang}: ${e.message}`)
+    failures.push(lang)
+  }
+}
+console.log(`Generated ${generated}, failed ${failures.length}`)
+if (failures.length) process.exitCode = 1
