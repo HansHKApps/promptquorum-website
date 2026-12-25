@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 1005 listed projects."
+          "title": "The 14 categories of the directory, covering 1032 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -25993,6 +25993,492 @@
       "images": []
     },
     "vieneu-tts-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "nodetool-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ohmyshot-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "trex-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "paddler-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "llamastash-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "dive-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "nomily-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "knownote-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "abu-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "observer-ai-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "camera-ui-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "lightnvr-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "opennvr-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "cowork-os-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "isair-jarvis-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "wingman-ai-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "overtchat-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "mimvox-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "vocello-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "pandrator-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "sdai-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "freestyle-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "meeting-transcriber-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "stenoai-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "voquill-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "opentypeless-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "sayit-review": {
       "dateModified": "2026-12-25",
       "lastFactChecked": null,
       "publishDate": "2026-12-25",

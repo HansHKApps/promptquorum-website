@@ -134,7 +134,7 @@ export const COMPARE_SEGMENTS: Record<CategoryGroupKey, CompareSegment[]> = {
       label: 'Cameras and smart home',
       subs: ['security-cameras-nvr'],
       article: 'local-ai-camera-smart-home-compared',
-      tools: ['blue-iris', 'clearcam', 'frigate', 'scrypted', 'llm-vision', 'viseron', 'zoneminder'],
+      tools: ['blue-iris', 'camera-ui', 'clearcam', 'lightnvr', 'opennvr', 'frigate', 'scrypted', 'llm-vision', 'viseron', 'zoneminder'],
       labelKey: 'segCameras',
       attributes: [
         { key: 'objectDetection', label: 'Built-in object detection', kind: 'boolean' },

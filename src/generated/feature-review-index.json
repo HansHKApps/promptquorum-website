@@ -5008,5 +5008,140 @@
     "cluster": "power-local-llm",
     "urlSlug": "vieneu-tts-review",
     "url": "/power-local-llm/vieneu-tts-review"
+  },
+  "nodetool": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nodetool-review",
+    "url": "/power-local-llm/nodetool-review"
+  },
+  "ohmyshot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ohmyshot-review",
+    "url": "/power-local-llm/ohmyshot-review"
+  },
+  "trex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "trex-review",
+    "url": "/power-local-llm/trex-review"
+  },
+  "paddler": {
+    "cluster": "power-local-llm",
+    "urlSlug": "paddler-review",
+    "url": "/power-local-llm/paddler-review"
+  },
+  "llamastash": {
+    "cluster": "power-local-llm",
+    "urlSlug": "llamastash-review",
+    "url": "/power-local-llm/llamastash-review"
+  },
+  "dive": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dive-review",
+    "url": "/power-local-llm/dive-review"
+  },
+  "nomily": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nomily-review",
+    "url": "/power-local-llm/nomily-review"
+  },
+  "knownote": {
+    "cluster": "power-local-llm",
+    "urlSlug": "knownote-review",
+    "url": "/power-local-llm/knownote-review"
+  },
+  "abu": {
+    "cluster": "power-local-llm",
+    "urlSlug": "abu-review",
+    "url": "/power-local-llm/abu-review"
+  },
+  "observer-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "observer-ai-review",
+    "url": "/power-local-llm/observer-ai-review"
+  },
+  "camera-ui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "camera-ui-review",
+    "url": "/power-local-llm/camera-ui-review"
+  },
+  "lightnvr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lightnvr-review",
+    "url": "/power-local-llm/lightnvr-review"
+  },
+  "opennvr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opennvr-review",
+    "url": "/power-local-llm/opennvr-review"
+  },
+  "cowork-os": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cowork-os-review",
+    "url": "/power-local-llm/cowork-os-review"
+  },
+  "isair-jarvis": {
+    "cluster": "power-local-llm",
+    "urlSlug": "isair-jarvis-review",
+    "url": "/power-local-llm/isair-jarvis-review"
+  },
+  "wingman-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wingman-ai-review",
+    "url": "/power-local-llm/wingman-ai-review"
+  },
+  "overtchat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "overtchat-review",
+    "url": "/power-local-llm/overtchat-review"
+  },
+  "mimvox": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mimvox-review",
+    "url": "/power-local-llm/mimvox-review"
+  },
+  "vocello": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vocello-review",
+    "url": "/power-local-llm/vocello-review"
+  },
+  "pandrator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pandrator-review",
+    "url": "/power-local-llm/pandrator-review"
+  },
+  "sdai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sdai-review",
+    "url": "/power-local-llm/sdai-review"
+  },
+  "freestyle": {
+    "cluster": "power-local-llm",
+    "urlSlug": "freestyle-review",
+    "url": "/power-local-llm/freestyle-review"
+  },
+  "meeting-transcriber": {
+    "cluster": "power-local-llm",
+    "urlSlug": "meeting-transcriber-review",
+    "url": "/power-local-llm/meeting-transcriber-review"
+  },
+  "stenoai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "stenoai-review",
+    "url": "/power-local-llm/stenoai-review"
+  },
+  "voquill": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voquill-review",
+    "url": "/power-local-llm/voquill-review"
+  },
+  "opentypeless": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opentypeless-review",
+    "url": "/power-local-llm/opentypeless-review"
+  },
+  "sayit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sayit-review",
+    "url": "/power-local-llm/sayit-review"
   }
 }

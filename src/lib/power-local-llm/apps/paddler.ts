@@ -1,0 +1,46 @@
+// Local AI App Directory — Paddler by Intentee (self-hosted LLM server and load balancer). Added 2026-12-25, independent entry, no founder badge.
+// Facts and sources: docs/name-search-facts/paddler.md. Not installed or tested by PromptQuorum.
+import type { ToolRecord } from './types'
+
+export const app: ToolRecord = {
+  slug: 'paddler',
+  name: 'Paddler',
+  categories: ['distributed-inference', 'inference-engines'],
+  interfaces: ['cli', 'web', 'desktop'],
+  locality: 'local',
+  platforms: ['mac', 'linux'],
+  worksWith: ['llama.cpp', 'OpenAI API', 'OpenCode', 'Hugging Face'],
+  engine: 'builtin',
+  license: 'Apache-2.0',
+  price: 'free',
+  hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true },
+  stars: 1704, // GitHub API, read 2026-12-25
+  addedDate: '2026-12-25',
+  status: 'listed',
+  uses: ['serve', 'build'],
+  url: 'paddler.intentee.com',
+  storeLinks: { web: 'https://paddler.intentee.com', github: 'https://github.com/intentee/paddler' },
+  exposesApi: true,
+  installEffort: 'terminal-setup',
+  installEvidence: 'Release v4.1.0 ships paddler-bin files for Linux x86-64 and macOS arm64; the guide runs a balancer and an agent in two terminals; checked 2026-12-25',
+  hqCountry: 'PL',
+  hqCountrySource: 'https://intentee.com/privacy-policy/',
+  tagline: {
+    en: 'Open-source LLM server and load balancer with built-in llama.cpp; runs agents across your own CPUs and GPUs',
+    de: 'Quelloffener LLM-Server und Lastverteiler mit eingebautem llama.cpp für Agenten auf eigenen CPUs und GPUs',
+    fr: 'Serveur et répartiteur de charge LLM open source avec llama.cpp intégré, pour vos CPU et GPU',
+    ja: 'llama.cpp内蔵のオープンソースLLMサーバー兼ロードバランサー。自前のCPUとGPUで稼働',
+    zh: '内置 llama.cpp 的开源 LLM 服务器与负载均衡器，运行于自有 CPU 和 GPU',
+    es: 'Servidor y balanceador de LLM de código abierto con llama.cpp integrado, para sus propias CPU y GPU',
+    pt: 'Servidor e balanceador de LLM de código aberto com llama.cpp embutido, para suas CPUs e GPUs',
+    ar: 'خادم وموازن أحمال مفتوح المصدر للنماذج بمحرك llama.cpp مدمج على معالجاتك وبطاقاتك',
+    ko: 'llama.cpp를 내장한 오픈 소스 LLM 서버 겸 로드 밸런서. 자체 CPU와 GPU에서 실행',
+  },
+  compare: { openaiApi: true, nvidiaGpu: true, appleSilicon: true, cpuInference: true, distributed: true },
+  reviewSlug: 'paddler-review',
+  pqReview: { date: '2026-12-25', version: '4.1.0', versionSourceUrl: 'https://github.com/intentee/paddler/releases/tag/v4.1.0' },
+  verdict: 'For people who want queueing and load balancing for GGUF models across their own machines; the command-line reference lists no API key option, so keep it on a trusted network or add your own gateway.',
+  lastVerifiedDate: '2026-12-25',
+  lastUpstreamUpdate: '2026-11-25',
+  lastUpstreamUpdateSource: 'https://github.com/intentee/paddler/commits/main',
+}

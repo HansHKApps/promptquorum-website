@@ -1133,6 +1133,33 @@ import { article as a_openutau_review } from './articles/openutau-review'
 import { article as a_autosubs_review } from './articles/autosubs-review'
 import { article as a_neuralnote_review } from './articles/neuralnote-review'
 import { article as a_vieneu_tts_review } from './articles/vieneu-tts-review'
+import { article as a_nodetool_review } from './articles/nodetool-review'
+import { article as a_ohmyshot_review } from './articles/ohmyshot-review'
+import { article as a_trex_review } from './articles/trex-review'
+import { article as a_paddler_review } from './articles/paddler-review'
+import { article as a_llamastash_review } from './articles/llamastash-review'
+import { article as a_dive_review } from './articles/dive-review'
+import { article as a_nomily_review } from './articles/nomily-review'
+import { article as a_knownote_review } from './articles/knownote-review'
+import { article as a_abu_review } from './articles/abu-review'
+import { article as a_observer_ai_review } from './articles/observer-ai-review'
+import { article as a_camera_ui_review } from './articles/camera-ui-review'
+import { article as a_lightnvr_review } from './articles/lightnvr-review'
+import { article as a_opennvr_review } from './articles/opennvr-review'
+import { article as a_cowork_os_review } from './articles/cowork-os-review'
+import { article as a_isair_jarvis_review } from './articles/isair-jarvis-review'
+import { article as a_wingman_ai_review } from './articles/wingman-ai-review'
+import { article as a_overtchat_review } from './articles/overtchat-review'
+import { article as a_mimvox_review } from './articles/mimvox-review'
+import { article as a_vocello_review } from './articles/vocello-review'
+import { article as a_pandrator_review } from './articles/pandrator-review'
+import { article as a_sdai_review } from './articles/sdai-review'
+import { article as a_freestyle_review } from './articles/freestyle-review'
+import { article as a_meeting_transcriber_review } from './articles/meeting-transcriber-review'
+import { article as a_stenoai_review } from './articles/stenoai-review'
+import { article as a_voquill_review } from './articles/voquill-review'
+import { article as a_opentypeless_review } from './articles/opentypeless-review'
+import { article as a_sayit_review } from './articles/sayit-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -2303,6 +2330,33 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'autosubs-review': a_autosubs_review,
   'neuralnote-review': a_neuralnote_review,
   'vieneu-tts-review': a_vieneu_tts_review,
+  'nodetool-review': a_nodetool_review,
+  'ohmyshot-review': a_ohmyshot_review,
+  'trex-review': a_trex_review,
+  'paddler-review': a_paddler_review,
+  'llamastash-review': a_llamastash_review,
+  'dive-review': a_dive_review,
+  'nomily-review': a_nomily_review,
+  'knownote-review': a_knownote_review,
+  'abu-review': a_abu_review,
+  'observer-ai-review': a_observer_ai_review,
+  'camera-ui-review': a_camera_ui_review,
+  'lightnvr-review': a_lightnvr_review,
+  'opennvr-review': a_opennvr_review,
+  'cowork-os-review': a_cowork_os_review,
+  'isair-jarvis-review': a_isair_jarvis_review,
+  'wingman-ai-review': a_wingman_ai_review,
+  'overtchat-review': a_overtchat_review,
+  'mimvox-review': a_mimvox_review,
+  'vocello-review': a_vocello_review,
+  'pandrator-review': a_pandrator_review,
+  'sdai-review': a_sdai_review,
+  'freestyle-review': a_freestyle_review,
+  'meeting-transcriber-review': a_meeting_transcriber_review,
+  'stenoai-review': a_stenoai_review,
+  'voquill-review': a_voquill_review,
+  'opentypeless-review': a_opentypeless_review,
+  'sayit-review': a_sayit_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
