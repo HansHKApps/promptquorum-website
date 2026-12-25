@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 856 listed projects."
+          "title": "The 14 categories of the directory, covering 876 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -23311,6 +23311,366 @@
       "images": []
     },
     "neural-amp-modeler-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "aurora-sre-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "blurt-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "chordvox-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "grimoire-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "higress-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "lexicon-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "marimo-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "mirobody-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "oh-my-ppt-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ollaya-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "openasr-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "openresearch-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "orange-data-mining-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "peekaboo-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "rag-assistant-for-zotero-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "ranuts-document-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "talkify-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "tensorsharp-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "vocamac-review": {
+      "dateModified": "2026-12-25",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-25",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "xerj-review": {
       "dateModified": "2026-12-25",
       "lastFactChecked": null,
       "publishDate": "2026-12-25",

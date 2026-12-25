@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 645,
+    "totalCount": 656,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 265,
+    "totalCount": 267,
     "capped": true
   },
   "vLLM": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 172,
+    "totalCount": 173,
     "capped": true
   },
   "LocalAI": {
@@ -722,7 +722,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 23,
+    "totalCount": 24,
     "capped": true
   },
   "Llamafile": {
@@ -884,6 +884,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "rag-assistant-for-zotero-review",
+        "title": "RAG Assistant for Zotero: Scanned PDFs Are Not Indexed",
+        "url": "/power-local-llm/rag-assistant-for-zotero-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/gamestringer-review",
         "dateModified": "2026-12-24",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kerlig-review",
-        "title": "Kerlig Review: Mac Writing and Chat App with Ollama, LM Studio and Apple Foundation Models",
-        "url": "/power-local-llm/kerlig-review",
-        "dateModified": "2026-12-24",
-        "tier": "about"
       }
     ],
-    "totalCount": 295,
+    "totalCount": 300,
     "capped": true
   },
   "Atomic Chat": {
@@ -1268,7 +1268,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 57,
+    "totalCount": 58,
     "capped": true
   },
   "Msty": {
@@ -4489,6 +4489,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "xerj-review",
+        "title": "XERJ Search: Facts Model Is Not in the Source Code",
+        "url": "/power-local-llm/xerj-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "weaviate-review",
         "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
         "url": "/power-local-llm/weaviate-review",
@@ -4512,7 +4520,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "LangChain": {
@@ -5415,6 +5423,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "peekaboo-review",
+        "title": "Peekaboo Review: Its Agent Defaults to Cloud Models, Set Up Ollama First",
+        "url": "/power-local-llm/peekaboo-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "frona-review",
         "title": "Frona Review: Self-Hosted Personal AI Agent Platform",
         "url": "/power-local-llm/frona-review",
@@ -5460,17 +5476,9 @@
         "url": "/power-local-llm/atomic-bot-review",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-felix-review",
-        "title": "Open Felix Review: A Local-First Mac AI Agent",
-        "url": "/power-local-llm/open-felix-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
-    "totalCount": 37,
+    "totalCount": 38,
     "capped": true
   },
   "OpenHuman": {
@@ -5718,7 +5726,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "faster-whisper": {
@@ -5859,6 +5867,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "blurt-review",
+        "title": "Blurt Keeps Text Around Your Cursor: Check Before Use",
+        "url": "/power-local-llm/blurt-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "claude-real-video-review",
         "title": "claude-real-video Review: Your AI Provider May Get Frames",
         "url": "/power-local-llm/claude-real-video-review",
@@ -5872,25 +5896,9 @@
         "url": "/power-local-llm/codeg-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "commonplace-review",
-        "title": "Commonplace Offline AI: 8 GB RAM and Double Disk Space",
-        "url": "/power-local-llm/commonplace-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "concat-review",
-        "title": "Concat Review: Unsigned Builds on Windows and Mac",
-        "url": "/power-local-llm/concat-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 366,
+    "totalCount": 373,
     "capped": true
   },
   "Piper TTS": {
@@ -9367,6 +9375,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "openresearch-review",
+        "title": "OpenResearch Review: Local Models Are Set Up Through OpenCode",
+        "url": "/power-local-llm/openresearch-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "tgpt-review",
         "title": "tgpt Review: AI in Your Terminal, No API Key Required",
         "url": "/power-local-llm/tgpt-review",
@@ -9396,17 +9412,9 @@
         "url": "/power-local-llm/nativ-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openwork-review",
-        "title": "OpenWork Review: Open-Source Desktop AI Agent for Your Files",
-        "url": "/power-local-llm/openwork-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 73,
+    "totalCount": 74,
     "capped": true
   },
   "MaxKB": {
@@ -10774,7 +10782,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 40,
+    "totalCount": 41,
     "capped": true
   },
   "multica": {
@@ -11617,6 +11625,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "blurt-review",
+        "title": "Blurt Keeps Text Around Your Cursor: Check Before Use",
+        "url": "/power-local-llm/blurt-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictus-desktop-review",
         "title": "Dictus Desktop: Version 0.3.1 Writes Dictation to Logs",
         "url": "/power-local-llm/dictus-desktop-review",
@@ -11670,25 +11694,9 @@
         "url": "/power-local-llm/eidon-ai-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "front-porch-ai-review",
-        "title": "Front Porch AI Review: Intel Macs Need a Remote API",
-        "url": "/power-local-llm/front-porch-ai-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "holdspeak-review",
-        "title": "HoldSpeak: What to Check Before You Install It on Mac",
-        "url": "/power-local-llm/holdspeak-review",
-        "dateModified": "2026-12-25",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 79,
+    "totalCount": 83,
     "capped": true
   },
   "FluidVoice": {
@@ -11703,9 +11711,25 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "talkify-review",
+        "title": "Talkify Checks for Updates Daily: Before You Install",
+        "url": "/power-local-llm/talkify-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "holdspeak-review",
         "title": "HoldSpeak: What to Check Before You Install It on Mac",
         "url": "/power-local-llm/holdspeak-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "vocamac-review",
+        "title": "VocaMac Saves Audio Before Transcribing: Check First",
+        "url": "/power-local-llm/vocamac-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
@@ -11718,7 +11742,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 5,
     "capped": false
   },
   "OpenWhispr": {
@@ -11733,11 +11757,27 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "blurt-review",
+        "title": "Blurt Keeps Text Around Your Cursor: Check Before Use",
+        "url": "/power-local-llm/blurt-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -11772,7 +11812,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 8,
     "capped": false
   },
   "Voicebox": {
@@ -13161,6 +13201,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "rag-assistant-for-zotero-review",
+        "title": "RAG Assistant for Zotero: Scanned PDFs Are Not Indexed",
+        "url": "/power-local-llm/rag-assistant-for-zotero-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kition-review",
         "title": "Kition Review: 16 Editors for You and Your AI Agent",
         "url": "/power-local-llm/kition-review",
@@ -13176,7 +13224,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "SoloMD": {
@@ -13253,6 +13301,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "octipus-review",
         "title": "Octipus: The Installer Builds Main, Not a Release",
         "url": "/power-local-llm/octipus-review",
@@ -13274,17 +13330,9 @@
         "url": "/local-llms/best-local-llms-for-coding",
         "dateModified": "2026-12-24",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "llm-quantization-explained",
-        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-        "url": "/local-llms/llm-quantization-explained",
-        "dateModified": "2026-12-24",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 68,
+    "totalCount": 69,
     "capped": true
   },
   "Newelle": {
@@ -13452,7 +13500,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 136,
+    "totalCount": 137,
     "capped": true
   },
   "DoodleNote": {
@@ -13939,6 +13987,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "grimoire-review",
+        "title": "Grimoire Bookmarks: No Sync, No Windows Installer",
+        "url": "/power-local-llm/grimoire-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -13954,7 +14010,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Tolaria": {
@@ -15685,6 +15741,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "grimoire-review",
+        "title": "Grimoire Bookmarks: No Sync, No Windows Installer",
+        "url": "/power-local-llm/grimoire-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "starcat-review",
         "title": "Starcat Review: App Store or Direct Download? Check First",
         "url": "/power-local-llm/starcat-review",
@@ -15724,7 +15788,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "KServe": {
@@ -16683,22 +16747,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "claude-devtools-review",
-        "title": "Claude DevTools: The Docker Setup Asks for No Login",
-        "url": "/power-local-llm/claude-devtools-review",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "claude-mem-review",
-        "title": "Claude-Mem Review: Claude Writes Its Memory by Default",
-        "url": "/power-local-llm/claude-mem-review",
+        "slug": "claude-devtools-review",
+        "title": "Claude DevTools: The Docker Setup Asks for No Login",
+        "url": "/power-local-llm/claude-devtools-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 446,
+    "totalCount": 449,
     "capped": true
   },
   "Qdrant": {
@@ -16784,7 +16848,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 33,
+    "totalCount": 34,
     "capped": true
   },
   "Rapid-MLX": {
@@ -16907,6 +16971,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "ollaya-review",
+        "title": "Ollaya Review: The Desktop App Alone Runs on CPU",
+        "url": "/power-local-llm/ollaya-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tensorsharp-review",
+        "title": "TensorSharp Review: No Built-In Server Authentication",
+        "url": "/power-local-llm/tensorsharp-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lucebox-review",
         "title": "Lucebox Review: Hand-Tuned Inference Engine and the Company Behind It",
         "url": "/power-local-llm/lucebox-review",
@@ -16914,7 +16994,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 5,
     "capped": false
   },
   "Sidekick": {
@@ -19832,9 +19912,17 @@
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lexicon-review",
+        "title": "Lexicon Review: The Browser Extension Needs a Beta",
+        "url": "/power-local-llm/lexicon-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Immersive Translate": {
@@ -20299,6 +20387,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "talkify-review",
+        "title": "Talkify Checks for Updates Daily: Before You Install",
+        "url": "/power-local-llm/talkify-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dictaflow-review",
         "title": "DictaFlow Review: Offline Dictation on Desktop Needs Pro",
         "url": "/power-local-llm/dictaflow-review",
@@ -20339,6 +20435,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "vocamac-review",
+        "title": "VocaMac Saves Audio Before Transcribing: Check First",
+        "url": "/power-local-llm/vocamac-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voibe-review",
         "title": "Voibe Review: On-Device Dictation Needs Apple Silicon",
         "url": "/power-local-llm/voibe-review",
@@ -20346,7 +20450,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 7,
+    "totalCount": 9,
     "capped": false
   },
   "Superwhisper": {
@@ -20459,6 +20563,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "talkify-review",
+        "title": "Talkify Checks for Updates Daily: Before You Install",
+        "url": "/power-local-llm/talkify-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voxkey-review",
         "title": "VoxKey Review: The Grammar Model Is Noncommercial Only",
         "url": "/power-local-llm/voxkey-review",
@@ -20474,7 +20586,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Phorminx": {
@@ -20612,7 +20724,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "open-wispr": {
@@ -20717,14 +20829,30 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "blurt-review",
+        "title": "Blurt Keeps Text Around Your Cursor: Check Before Use",
+        "url": "/power-local-llm/blurt-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "FUTO Voice Input": {
@@ -23259,6 +23387,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pdf-craft-review",
         "title": "PDF Craft Review: Local OCR Needs an NVIDIA CUDA GPU",
         "url": "/power-local-llm/pdf-craft-review",
@@ -23312,17 +23448,9 @@
         "url": "/power-local-llm/mineru-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "anythingllm-vs-privategpt-vs-openwebui-rag",
-        "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG in 2026",
-        "url": "/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "MinerU": {
@@ -25190,9 +25318,17 @@
         "url": "/power-local-llm/gptlocalhost-review",
         "dateModified": "2026-12-25",
         "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ranuts-document-review",
+        "title": "Document by ranuts: Its Browser AI Needs GPU Memory",
+        "url": "/power-local-llm/ranuts-document-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Agenvoy": {
@@ -25250,9 +25386,17 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ollaya-review",
+        "title": "Ollaya Review: The Desktop App Alone Runs on CPU",
+        "url": "/power-local-llm/ollaya-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Super Agent Party": {
@@ -25600,6 +25744,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "ollaya-review",
+        "title": "Ollaya Review: The Desktop App Alone Runs on CPU",
+        "url": "/power-local-llm/ollaya-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "local-llm-security-privacy-checklist",
         "title": "Local LLM Security and Privacy Checklist: 12 Steps to a Safe Setup",
@@ -25646,17 +25798,9 @@
         "url": "/power-local-llm/enterprise-rag-vector-database-deployment-guide",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kokoro-vs-elevenlabs",
-        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
-        "url": "/power-local-llm/kokoro-vs-elevenlabs",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 97,
+    "totalCount": 98,
     "capped": true
   },
   "Chatwoot": {
@@ -27946,9 +28090,17 @@
         "url": "/power-local-llm/llm-fw-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ollaya-review",
+        "title": "Ollaya Review: The Desktop App Alone Runs on CPU",
+        "url": "/power-local-llm/ollaya-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Qube": {
@@ -28422,9 +28574,25 @@
         "url": "/power-local-llm/local-ai-writing-document-apps-compared",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lexicon-review",
+        "title": "Lexicon Review: The Browser Extension Needs a Beta",
+        "url": "/power-local-llm/lexicon-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ranuts-document-review",
+        "title": "Document by ranuts: Its Browser AI Needs GPU Memory",
+        "url": "/power-local-llm/ranuts-document-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "Hovor": {
@@ -29812,9 +29980,17 @@
         "url": "/power-local-llm/vocalinux-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "vocamac-review",
+        "title": "VocaMac Saves Audio Before Transcribing: Check First",
+        "url": "/power-local-llm/vocamac-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Muesli": {
@@ -29848,9 +30024,17 @@
         "url": "/power-local-llm/cotabby-review",
         "dateModified": "2026-12-25",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "lexicon-review",
+        "title": "Lexicon Review: The Browser Extension Needs a Beta",
+        "url": "/power-local-llm/lexicon-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Code Review Graph": {
@@ -29920,9 +30104,17 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "xerj-review",
+        "title": "XERJ Search: Facts Model Is Not in the Source Code",
+        "url": "/power-local-llm/xerj-review",
+        "dateModified": "2026-12-25",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "OpenChamber": {
@@ -30997,6 +31189,422 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Aurora SRE": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "aurora-sre-review",
+        "title": "Aurora SRE: Homepage Setup Uses a Hosted Aurora Server",
+        "url": "/power-local-llm/aurora-sre-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Blurt": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "blurt-review",
+        "title": "Blurt Keeps Text Around Your Cursor: Check Before Use",
+        "url": "/power-local-llm/blurt-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "ChordVox": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chordvox-review",
+        "title": "ChordVox Diagnostics Are On by Default: Check First",
+        "url": "/power-local-llm/chordvox-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Grimoire": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "grimoire-review",
+        "title": "Grimoire Bookmarks: No Sync, No Windows Installer",
+        "url": "/power-local-llm/grimoire-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-with-obsidian-2026",
+        "title": "Obsidian + Ollama: 5 Local LLM Plugins for Your Vault (2026)",
+        "url": "/power-local-llm/local-llm-with-obsidian-2026",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
+  "Higress": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "higress-review",
+        "title": "Higress Review: Check Plugin Versions for Auth Fixes",
+        "url": "/power-local-llm/higress-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Lexicon": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "lexicon-review",
+        "title": "Lexicon Review: The Browser Extension Needs a Beta",
+        "url": "/power-local-llm/lexicon-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "phorminx-review",
+        "title": "Phorminx Review: Open-Source Windows Dictation and Meeting Notes",
+        "url": "/power-local-llm/phorminx-review",
+        "dateModified": "2026-12-24",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "marimo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "marimo-review",
+        "title": "marimo Review: Full AI Access Runs Code Without Review",
+        "url": "/power-local-llm/marimo-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Mirobody": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "mirobody-review",
+        "title": "Mirobody Review: What Its Self-Hosted Setup Leaves Unencrypted",
+        "url": "/power-local-llm/mirobody-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Oh My PPT": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "oh-my-ppt-review",
+        "title": "Oh My PPT Review: Installer Warnings and What Ollama Covers",
+        "url": "/power-local-llm/oh-my-ppt-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Ollaya": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ollaya-review",
+        "title": "Ollaya Review: The Desktop App Alone Runs on CPU",
+        "url": "/power-local-llm/ollaya-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OpenASR": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openasr-review",
+        "title": "OpenASR Review: The Desktop App Is Closed Source",
+        "url": "/power-local-llm/openasr-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OpenResearch": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openresearch-review",
+        "title": "OpenResearch Review: Local Models Are Set Up Through OpenCode",
+        "url": "/power-local-llm/openresearch-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Orange Data Mining": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "orange-data-mining-review",
+        "title": "Orange Data Mining: Some Widgets Still Send Data Out",
+        "url": "/power-local-llm/orange-data-mining-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Peekaboo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "peekaboo-review",
+        "title": "Peekaboo Review: Its Agent Defaults to Cloud Models, Set Up Ollama First",
+        "url": "/power-local-llm/peekaboo-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "RAG Assistant for Zotero": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "rag-assistant-for-zotero-review",
+        "title": "RAG Assistant for Zotero: Scanned PDFs Are Not Indexed",
+        "url": "/power-local-llm/rag-assistant-for-zotero-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Document (ranuts)": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "ranuts-document-review",
+        "title": "Document by ranuts: Its Browser AI Needs GPU Memory",
+        "url": "/power-local-llm/ranuts-document-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-ai-writing-document-apps-compared",
+        "title": "Local AI Writing, Email and Document Tools Compared (2026)",
+        "url": "/power-local-llm/local-ai-writing-document-apps-compared",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Talkify": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "talkify-review",
+        "title": "Talkify Checks for Updates Daily: Before You Install",
+        "url": "/power-local-llm/talkify-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "TensorSharp": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tensorsharp-review",
+        "title": "TensorSharp Review: No Built-In Server Authentication",
+        "url": "/power-local-llm/tensorsharp-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "VocaMac": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vocamac-review",
+        "title": "VocaMac Saves Audio Before Transcribing: Check First",
+        "url": "/power-local-llm/vocamac-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "XERJ": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "xerj-review",
+        "title": "XERJ Search: Facts Model Is Not in the Source Code",
+        "url": "/power-local-llm/xerj-review",
+        "dateModified": "2026-12-25",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

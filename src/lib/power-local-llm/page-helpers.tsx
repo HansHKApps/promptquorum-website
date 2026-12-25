@@ -792,6 +792,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'tensorsharp-review',
+      'orange-data-mining-review',
+      'higress-review',
       'ramalama-review',
       'llm-d-review',
       'viseron-review',
@@ -973,6 +976,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'xerj-review',
+      'rag-assistant-for-zotero-review',
       'rapidocr-review',
       'papra-review',
       'qmd-review',
@@ -1046,6 +1051,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-purple-50 text-purple-700 border-purple-200',
     colorDot: 'bg-purple-400',
     slugs: [
+      'marimo-review',
       'sourcebot-review',
       'codanna-review',
       'eca-review',
@@ -1106,6 +1112,11 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'peekaboo-review',
+      'openresearch-review',
+      'ollaya-review',
+      'mirobody-review',
+      'aurora-sre-review',
       'devoxxgenie-review',
       'roborev-review',
       'ralph-tui-review',
@@ -1436,6 +1447,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'oh-my-ppt-review',
+      'ranuts-document-review',
+      'lexicon-review',
+      'grimoire-review',
       'nowen-note-review',
       'markra-review',
       'lumina-review',
@@ -1543,6 +1558,11 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'vocamac-review',
+      'talkify-review',
+      'openasr-review',
+      'chordvox-review',
+      'blurt-review',
       'neural-amp-modeler-review',
       'remiqora-review',
       'baocut-review',
