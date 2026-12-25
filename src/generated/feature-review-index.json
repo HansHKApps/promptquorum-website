@@ -5494,6 +5494,111 @@
     "urlSlug": "verdict-review",
     "url": "/power-local-llm/verdict-review"
   },
+  "waifu2x-extension-gui": {
+    "cluster": "power-local-llm",
+    "urlSlug": "waifu2x-extension-gui-review",
+    "url": "/power-local-llm/waifu2x-extension-gui-review"
+  },
+  "openjet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openjet-review",
+    "url": "/power-local-llm/openjet-review"
+  },
+  "lumio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lumio-review",
+    "url": "/power-local-llm/lumio-review"
+  },
+  "autodoc": {
+    "cluster": "power-local-llm",
+    "urlSlug": "autodoc-review",
+    "url": "/power-local-llm/autodoc-review"
+  },
+  "gno": {
+    "cluster": "power-local-llm",
+    "urlSlug": "gno-review",
+    "url": "/power-local-llm/gno-review"
+  },
+  "phasyn-studio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "phasyn-studio-review",
+    "url": "/power-local-llm/phasyn-studio-review"
+  },
+  "vapourkit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vapourkit-review",
+    "url": "/power-local-llm/vapourkit-review"
+  },
+  "frameshift": {
+    "cluster": "power-local-llm",
+    "urlSlug": "frameshift-review",
+    "url": "/power-local-llm/frameshift-review"
+  },
+  "kaman-ai-translator": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kaman-ai-translator-review",
+    "url": "/power-local-llm/kaman-ai-translator-review"
+  },
+  "sillage": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sillage-review",
+    "url": "/power-local-llm/sillage-review"
+  },
+  "ollama-client": {
+    "cluster": "power-local-llm",
+    "urlSlug": "ollama-client-review",
+    "url": "/power-local-llm/ollama-client-review"
+  },
+  "lilbee": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lilbee-review",
+    "url": "/power-local-llm/lilbee-review"
+  },
+  "scanly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "scanly-review",
+    "url": "/power-local-llm/scanly-review"
+  },
+  "zmninjang": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zmninjang-review",
+    "url": "/power-local-llm/zmninjang-review"
+  },
+  "papyrus": {
+    "cluster": "power-local-llm",
+    "urlSlug": "papyrus-review",
+    "url": "/power-local-llm/papyrus-review"
+  },
+  "panelize": {
+    "cluster": "power-local-llm",
+    "urlSlug": "panelize-review",
+    "url": "/power-local-llm/panelize-review"
+  },
+  "click-n-translate": {
+    "cluster": "power-local-llm",
+    "urlSlug": "click-n-translate-review",
+    "url": "/power-local-llm/click-n-translate-review"
+  },
+  "rwkv-app": {
+    "cluster": "power-local-llm",
+    "urlSlug": "rwkv-app-review",
+    "url": "/power-local-llm/rwkv-app-review"
+  },
+  "cutawan": {
+    "cluster": "power-local-llm",
+    "urlSlug": "cutawan-review",
+    "url": "/power-local-llm/cutawan-review"
+  },
+  "tale": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tale-review",
+    "url": "/power-local-llm/tale-review"
+  },
+  "nuxiva": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nuxiva-review",
+    "url": "/power-local-llm/nuxiva-review"
+  },
   "janus": {
     "cluster": "power-local-llm",
     "urlSlug": "janus-review",
