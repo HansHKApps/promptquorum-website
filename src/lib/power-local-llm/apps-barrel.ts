@@ -794,6 +794,41 @@ import { app as app_open_design } from './apps/open-design'
 import { app as app_opencodereview } from './apps/opencodereview'
 import { app as app_oh_my_pi } from './apps/oh-my-pi'
 import { app as app_aionui } from './apps/aionui'
+import { app as app_tradingagents } from './apps/tradingagents'
+import { app as app_headroom } from './apps/headroom'
+import { app as app_graphify } from './apps/graphify'
+import { app as app_eigent } from './apps/eigent'
+import { app as app_mlflow } from './apps/mlflow'
+import { app as app_promptfoo } from './apps/promptfoo'
+import { app as app_opik } from './apps/opik'
+import { app as app_windmill } from './apps/windmill'
+import { app as app_codewhale } from './apps/codewhale'
+import { app as app_concat } from './apps/concat'
+import { app as app_maxun } from './apps/maxun'
+import { app as app_hyperframes } from './apps/hyperframes'
+import { app as app_shotcut } from './apps/shotcut'
+import { app as app_rembg } from './apps/rembg'
+import { app as app_whisperx } from './apps/whisperx'
+import { app as app_ebook2audiobook } from './apps/ebook2audiobook'
+import { app as app_hyprwhspr } from './apps/hyprwhspr'
+import { app as app_vocalinux } from './apps/vocalinux'
+import { app as app_muesli } from './apps/muesli'
+import { app as app_cotabby } from './apps/cotabby'
+import { app as app_code_review_graph } from './apps/code-review-graph'
+import { app as app_kodus } from './apps/kodus'
+import { app as app_obot } from './apps/obot'
+import { app as app_qmd } from './apps/qmd'
+import { app as app_openchamber } from './apps/openchamber'
+import { app as app_papra } from './apps/papra'
+import { app as app_basic_memory } from './apps/basic-memory'
+import { app as app_zoneminder } from './apps/zoneminder'
+import { app as app_viseron } from './apps/viseron'
+import { app as app_openscreen } from './apps/openscreen'
+import { app as app_the_anime_scripter } from './apps/the-anime-scripter'
+import { app as app_text_grab } from './apps/text-grab'
+import { app as app_koharu } from './apps/koharu'
+import { app as app_read_frog } from './apps/read-frog'
+import { app as app_esearch } from './apps/esearch'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1576,6 +1611,41 @@ export const localAiApps: ToolRecord[] = [
   app_opencodereview,
   app_oh_my_pi,
   app_aionui,
+  app_tradingagents,
+  app_headroom,
+  app_graphify,
+  app_eigent,
+  app_mlflow,
+  app_promptfoo,
+  app_opik,
+  app_windmill,
+  app_codewhale,
+  app_concat,
+  app_maxun,
+  app_hyperframes,
+  app_shotcut,
+  app_rembg,
+  app_whisperx,
+  app_ebook2audiobook,
+  app_hyprwhspr,
+  app_vocalinux,
+  app_muesli,
+  app_cotabby,
+  app_code_review_graph,
+  app_kodus,
+  app_obot,
+  app_qmd,
+  app_openchamber,
+  app_papra,
+  app_basic_memory,
+  app_zoneminder,
+  app_viseron,
+  app_openscreen,
+  app_the_anime_scripter,
+  app_text_grab,
+  app_koharu,
+  app_read_frog,
+  app_esearch,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

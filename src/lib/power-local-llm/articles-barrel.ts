@@ -909,6 +909,41 @@ import { article as a_open_design_review } from './articles/open-design-review'
 import { article as a_opencodereview_review } from './articles/opencodereview-review'
 import { article as a_oh_my_pi_review } from './articles/oh-my-pi-review'
 import { article as a_aionui_review } from './articles/aionui-review'
+import { article as a_tradingagents_review } from './articles/tradingagents-review'
+import { article as a_headroom_review } from './articles/headroom-review'
+import { article as a_graphify_review } from './articles/graphify-review'
+import { article as a_eigent_review } from './articles/eigent-review'
+import { article as a_mlflow_review } from './articles/mlflow-review'
+import { article as a_promptfoo_review } from './articles/promptfoo-review'
+import { article as a_opik_review } from './articles/opik-review'
+import { article as a_windmill_review } from './articles/windmill-review'
+import { article as a_codewhale_review } from './articles/codewhale-review'
+import { article as a_concat_review } from './articles/concat-review'
+import { article as a_maxun_review } from './articles/maxun-review'
+import { article as a_hyperframes_review } from './articles/hyperframes-review'
+import { article as a_shotcut_review } from './articles/shotcut-review'
+import { article as a_rembg_review } from './articles/rembg-review'
+import { article as a_whisperx_review } from './articles/whisperx-review'
+import { article as a_ebook2audiobook_review } from './articles/ebook2audiobook-review'
+import { article as a_hyprwhspr_review } from './articles/hyprwhspr-review'
+import { article as a_vocalinux_review } from './articles/vocalinux-review'
+import { article as a_muesli_review } from './articles/muesli-review'
+import { article as a_cotabby_review } from './articles/cotabby-review'
+import { article as a_code_review_graph_review } from './articles/code-review-graph-review'
+import { article as a_kodus_review } from './articles/kodus-review'
+import { article as a_obot_review } from './articles/obot-review'
+import { article as a_qmd_review } from './articles/qmd-review'
+import { article as a_openchamber_review } from './articles/openchamber-review'
+import { article as a_papra_review } from './articles/papra-review'
+import { article as a_basic_memory_review } from './articles/basic-memory-review'
+import { article as a_zoneminder_review } from './articles/zoneminder-review'
+import { article as a_viseron_review } from './articles/viseron-review'
+import { article as a_openscreen_review } from './articles/openscreen-review'
+import { article as a_the_anime_scripter_review } from './articles/the-anime-scripter-review'
+import { article as a_text_grab_review } from './articles/text-grab-review'
+import { article as a_koharu_review } from './articles/koharu-review'
+import { article as a_read_frog_review } from './articles/read-frog-review'
+import { article as a_esearch_review } from './articles/esearch-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1855,6 +1890,41 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'opencodereview-review': a_opencodereview_review,
   'oh-my-pi-review': a_oh_my_pi_review,
   'aionui-review': a_aionui_review,
+  'tradingagents-review': a_tradingagents_review,
+  'headroom-review': a_headroom_review,
+  'graphify-review': a_graphify_review,
+  'eigent-review': a_eigent_review,
+  'mlflow-review': a_mlflow_review,
+  'promptfoo-review': a_promptfoo_review,
+  'opik-review': a_opik_review,
+  'windmill-review': a_windmill_review,
+  'codewhale-review': a_codewhale_review,
+  'concat-review': a_concat_review,
+  'maxun-review': a_maxun_review,
+  'hyperframes-review': a_hyperframes_review,
+  'shotcut-review': a_shotcut_review,
+  'rembg-review': a_rembg_review,
+  'whisperx-review': a_whisperx_review,
+  'ebook2audiobook-review': a_ebook2audiobook_review,
+  'hyprwhspr-review': a_hyprwhspr_review,
+  'vocalinux-review': a_vocalinux_review,
+  'muesli-review': a_muesli_review,
+  'cotabby-review': a_cotabby_review,
+  'code-review-graph-review': a_code_review_graph_review,
+  'kodus-review': a_kodus_review,
+  'obot-review': a_obot_review,
+  'qmd-review': a_qmd_review,
+  'openchamber-review': a_openchamber_review,
+  'papra-review': a_papra_review,
+  'basic-memory-review': a_basic_memory_review,
+  'zoneminder-review': a_zoneminder_review,
+  'viseron-review': a_viseron_review,
+  'openscreen-review': a_openscreen_review,
+  'the-anime-scripter-review': a_the_anime_scripter_review,
+  'text-grab-review': a_text_grab_review,
+  'koharu-review': a_koharu_review,
+  'read-frog-review': a_read_frog_review,
+  'esearch-review': a_esearch_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
