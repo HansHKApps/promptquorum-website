@@ -1227,6 +1227,22 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'aiden-review',
   'riffado-review',
   'ownpilot-review',
+  'paperless-ngx-review',
+  'paddleocr-review',
+  'pdfmathtranslate-review',
+  'skyvern-review',
+  'pi-coding-agent-review',
+  'deerflow-review',
+  'crush-review',
+  'agenticseek-review',
+  'astrbot-review',
+  'cowagent-review',
+  'lunatranslator-review',
+  'easydict-review',
+  'darktable-review',
+  'rapidraw-review',
+  'vidbee-review',
+  'kiss-translator-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

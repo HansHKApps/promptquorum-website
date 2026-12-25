@@ -895,6 +895,22 @@ import { article as a_dictus_desktop_review } from './articles/dictus-desktop-re
 import { article as a_aiden_review } from './articles/aiden-review'
 import { article as a_riffado_review } from './articles/riffado-review'
 import { article as a_ownpilot_review } from './articles/ownpilot-review'
+import { article as a_paperless_ngx_review } from './articles/paperless-ngx-review'
+import { article as a_paddleocr_review } from './articles/paddleocr-review'
+import { article as a_pdfmathtranslate_review } from './articles/pdfmathtranslate-review'
+import { article as a_skyvern_review } from './articles/skyvern-review'
+import { article as a_pi_coding_agent_review } from './articles/pi-coding-agent-review'
+import { article as a_deerflow_review } from './articles/deerflow-review'
+import { article as a_crush_review } from './articles/crush-review'
+import { article as a_agenticseek_review } from './articles/agenticseek-review'
+import { article as a_astrbot_review } from './articles/astrbot-review'
+import { article as a_cowagent_review } from './articles/cowagent-review'
+import { article as a_lunatranslator_review } from './articles/lunatranslator-review'
+import { article as a_easydict_review } from './articles/easydict-review'
+import { article as a_darktable_review } from './articles/darktable-review'
+import { article as a_rapidraw_review } from './articles/rapidraw-review'
+import { article as a_vidbee_review } from './articles/vidbee-review'
+import { article as a_kiss_translator_review } from './articles/kiss-translator-review'
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
   'anythingllm-vs-privategpt-vs-openwebui-rag': a_anythingllm_vs_privategpt_vs_openwebui_rag,
@@ -1827,6 +1843,22 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'aiden-review': a_aiden_review,
   'riffado-review': a_riffado_review,
   'ownpilot-review': a_ownpilot_review,
+  'paperless-ngx-review': a_paperless_ngx_review,
+  'paddleocr-review': a_paddleocr_review,
+  'pdfmathtranslate-review': a_pdfmathtranslate_review,
+  'skyvern-review': a_skyvern_review,
+  'pi-coding-agent-review': a_pi_coding_agent_review,
+  'deerflow-review': a_deerflow_review,
+  'crush-review': a_crush_review,
+  'agenticseek-review': a_agenticseek_review,
+  'astrbot-review': a_astrbot_review,
+  'cowagent-review': a_cowagent_review,
+  'lunatranslator-review': a_lunatranslator_review,
+  'easydict-review': a_easydict_review,
+  'darktable-review': a_darktable_review,
+  'rapidraw-review': a_rapidraw_review,
+  'vidbee-review': a_vidbee_review,
+  'kiss-translator-review': a_kiss_translator_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own
