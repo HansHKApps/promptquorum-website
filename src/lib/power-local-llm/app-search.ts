@@ -20,7 +20,7 @@ import { CATEGORY_SUB_LABEL, CATEGORY_SUB_GROUP, CATEGORY_GROUPS, CATEGORY_GROUP
 import type { CategoryGroupKey, CategorySubKey } from '@/lib/power-local-llm/apps/categories'
 import type { OSKey, PriceKey, ToolRecord, UseCaseKey } from '@/lib/power-local-llm/apps/types'
 import { CATEGORY_COMPARE_ARTICLE } from '@/lib/power-local-llm/apps/compare-schema'
-import { getListingFreshness } from '@/components/local-ai-directory/staleness'
+import { getListingFreshness, getToolActivity } from '@/components/local-ai-directory/staleness'
 
 export const DIRECTORY_DISCLAIMER =
   'Directory data is editorial, may be outdated, and download links are not verified by PromptQuorum. Check the official source before installing.'
@@ -445,6 +445,10 @@ export function searchApps(args: {
   license?: string
   /** stars (default) | recent (newest addedDate first) | easiest (best install effort first). Ignored when a free-text query is given. */
   sortBy?: 'stars' | 'recent' | 'easiest'
+  /** true = drop apps whose last upstream update is over 90 days old (quiet/dead). Apps with no recorded date stay (unknown). Web tool only. */
+  activeOnly?: boolean
+  /** true = drop cloud-only apps; keeps local and hybrid. Web tool only. */
+  localOnly?: boolean
   limit?: number
   offset?: number
 }) {
@@ -504,6 +508,8 @@ export function searchApps(args: {
   }
 
   if (args.installEffort) pool = pool.filter((a) => a.installEffort === args.installEffort)
+  if (args.activeOnly) pool = pool.filter((a) => { const act = getToolActivity(a); return act !== 'quiet' && act !== 'dead' })
+  if (args.localOnly) pool = pool.filter((a) => a.locality !== 'cloud')
   if (args.locality) pool = pool.filter((a) => a.locality === args.locality)
   if (args.mcpSupport) pool = pool.filter((a) => a.mcpSupport === true)
   if (args.exposesApi) pool = pool.filter((a) => a.exposesApi === true)

@@ -6,6 +6,10 @@
 
 import { NextResponse } from 'next/server'
 import { searchApps } from '@/lib/power-local-llm/app-search'
+import { CATEGORY_GROUPS } from '@/lib/power-local-llm/apps/categories'
+import { INSTALL_EFFORT_KEYS } from '@/lib/power-local-llm/apps/types'
+
+const USE_CASES: string[] = ['chat', 'code', 'agent', 'docs', 'image', 'audio', 'phone', 'build', 'serve']
 
 export const runtime = 'nodejs'
 export const dynamic = 'force-dynamic'
@@ -19,15 +23,25 @@ function parseNumber(value: string | null): number | undefined {
 export function GET(request: Request) {
   const { searchParams } = new URL(request.url)
 
+  const pick = <T extends string>(value: string | null, allowed: readonly T[]): T | undefined =>
+    value && (allowed as readonly string[]).includes(value) ? (value as T) : undefined
+  const categoryRaw = searchParams.get('category')
+  const useCaseRaw = searchParams.get('useCase')
+
   const result = searchApps({
     os: searchParams.get('os') || undefined,
     ramGb: parseNumber(searchParams.get('ramGb')),
     vramGb: parseNumber(searchParams.get('vramGb')),
-    category: searchParams.get('category') || undefined,
-    useCase: searchParams.get('useCase') || undefined,
-    // This route is a full-page UI, not an LLM context budget — default well above
-    // the MCP search_apps tool's 8/15 (see app-search.ts's searchApps() comment).
+    category: categoryRaw && CATEGORY_GROUPS.some((g) => g.key === categoryRaw) ? categoryRaw : undefined,
+    useCase: useCaseRaw && USE_CASES.includes(useCaseRaw) ? useCaseRaw : undefined,
+    price: pick(searchParams.get('price'), ['free', 'freemium', 'paid'] as const),
+    installEffort: pick(searchParams.get('installEffort'), INSTALL_EFFORT_KEYS),
+    sortBy: pick(searchParams.get('sortBy'), ['stars', 'recent', 'easiest'] as const),
+    activeOnly: searchParams.get('activeOnly') === '1',
+    localOnly: searchParams.get('localOnly') === '1',
+    // Full-page UI, not an LLM context budget: page size is chosen by the visitor (searchApps caps at 60).
     limit: parseNumber(searchParams.get('limit')) ?? 24,
+    offset: parseNumber(searchParams.get('offset')),
   })
 
   return NextResponse.json(result, {
