@@ -697,6 +697,25 @@ import { app as app_orbi } from './apps/orbi'
 import { app as app_starcat } from './apps/starcat'
 import { app as app_claude_command_center } from './apps/claude-command-center'
 import { app as app_inference_gateway } from './apps/inference-gateway'
+import { app as app_appfl } from './apps/appfl'
+import { app as app_forge_orchestrator } from './apps/forge-orchestrator'
+import { app as app_taskuary } from './apps/taskuary'
+import { app as app_jenny } from './apps/jenny'
+import { app as app_swarm_workspace_manager } from './apps/swarm-workspace-manager'
+import { app as app_nextcloud_assistant } from './apps/nextcloud-assistant'
+import { app as app_writher } from './apps/writher'
+import { app as app_fed_biomed } from './apps/fed-biomed'
+import { app as app_front_porch_ai } from './apps/front-porch-ai'
+import { app as app_doc_haus } from './apps/doc-haus'
+import { app as app_total_agent_memory } from './apps/total-agent-memory'
+import { app as app_paperwise } from './apps/paperwise'
+import { app as app_taskyon } from './apps/taskyon'
+import { app as app_capka } from './apps/capka'
+import { app as app_eidon_ai } from './apps/eidon-ai'
+import { app as app_pretype } from './apps/pretype'
+import { app as app_lunargate } from './apps/lunargate'
+import { app as app_whisperstream } from './apps/whisperstream'
+import { app as app_transcribe_offline } from './apps/transcribe-offline'
 export const localAiApps: ToolRecord[] = [
   app_ollama,
   app_llama_cpp,
@@ -1382,6 +1401,25 @@ export const localAiApps: ToolRecord[] = [
   app_starcat,
   app_claude_command_center,
   app_inference_gateway,
+  app_appfl,
+  app_forge_orchestrator,
+  app_taskuary,
+  app_jenny,
+  app_swarm_workspace_manager,
+  app_nextcloud_assistant,
+  app_writher,
+  app_fed_biomed,
+  app_front_porch_ai,
+  app_doc_haus,
+  app_total_agent_memory,
+  app_paperwise,
+  app_taskyon,
+  app_capka,
+  app_eidon_ai,
+  app_pretype,
+  app_lunargate,
+  app_whisperstream,
+  app_transcribe_offline,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
