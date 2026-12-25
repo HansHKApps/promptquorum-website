@@ -792,6 +792,10 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-slate-50 text-slate-700 border-slate-200',
     colorDot: 'bg-slate-400',
     slugs: [
+      'panelize-review',
+      'papyrus-review',
+      'zmninjang-review',
+      'scanly-review',
       'kindi-review',
       'pmetal-review',
       'flyx-review',
@@ -1025,6 +1029,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-emerald-50 text-emerald-700 border-emerald-200',
     colorDot: 'bg-emerald-400',
     slugs: [
+      'lilbee-review',
+      'gno-review',
       'better-vault-review',
       'orbit-review',
       'sourceweft-review',
@@ -1180,6 +1186,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-orange-50 text-orange-700 border-orange-200',
     colorDot: 'bg-orange-400',
     slugs: [
+      'tale-review',
+      'sillage-review',
+      'openjet-review',
       'verdict-review',
       'loors-review',
       'kwant-review',
@@ -1500,6 +1509,7 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-cyan-50 text-cyan-700 border-cyan-200',
     colorDot: 'bg-cyan-400',
     slugs: [
+      'rwkv-app-review',
       'pocket-tank-review',
       'litert-lm-review',
       'opengym-review',
@@ -1599,6 +1609,9 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-amber-50 text-amber-700 border-amber-200',
     colorDot: 'bg-amber-400',
     slugs: [
+      'click-n-translate-review',
+      'ollama-client-review',
+      'kaman-ai-translator-review',
       'synthadoc-review',
       'qtranslate-review',
       'pdfmathtranslate-next-review',
@@ -1739,6 +1752,8 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-violet-50 text-violet-700 border-violet-200',
     colorDot: 'bg-violet-400',
     slugs: [
+      'nuxiva-review',
+      'autodoc-review',
       'voltip-review',
       'arara-voice-review',
       'opensubs-review',
@@ -1983,6 +1998,12 @@ const HUB_THEMES: Array<{
     colorBadge: 'bg-pink-50 text-pink-700 border-pink-200',
     colorDot: 'bg-pink-400',
     slugs: [
+      'cutawan-review',
+      'frameshift-review',
+      'vapourkit-review',
+      'phasyn-studio-review',
+      'lumio-review',
+      'waifu2x-extension-gui-review',
       'iv-studio-review',
       'superpicky-review',
       'localminidrama-review',
