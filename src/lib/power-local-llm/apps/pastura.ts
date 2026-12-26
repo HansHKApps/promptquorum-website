@@ -15,6 +15,7 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'local', // inference runs on the iPhone through llama.cpp; network only for the model download (Hugging Face) and the Shared Scenarios index (GitHub)
   platforms: ['ios'],
+  stars: null,
   worksWith: ['llama.cpp', 'Hugging Face', 'Gemma', 'Qwen'],
   engine: 'builtin',
   license: 'MIT', // GitHub reports MIT for tyabu12/pastura, read 2026-12-26

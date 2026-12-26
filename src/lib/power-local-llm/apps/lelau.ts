@@ -14,6 +14,7 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'local', // answers are written on the iPhone by a model you download; optional Tor web look-up, optional LeLau Link to your own computer
   platforms: ['ios'],
+  stars: null,
   worksWith: ['LM Studio', 'Ollama', 'Hugging Face', 'Gemma'],
   engine: 'both', // own on-device runtime plus optional LM Studio or Ollama on your own computer (LeLau Link, preview)
   license: 'Proprietary (closed source; no source repository found)',

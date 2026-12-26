@@ -72,6 +72,21 @@ export function DirectoryBlock({ data, position }: Props) {
         </>
       )}
 
+      {position === 'end' && data.alsoCompared.length > 0 && (
+        <>
+          <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-text-muted">{data.alsoComparedLabel}</p>
+          <ul className="mt-2 flex list-none flex-wrap gap-x-4 gap-y-1 p-0 text-sm">
+            {data.alsoCompared.map((card) => (
+              <li key={card.href} className="m-0">
+                <Link href={card.href} className={LINK}>
+                  {card.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
       <p className="mt-3 text-sm">
         <Link href={data.compareAll.href} className={LINK}>
           {data.compareAll.label}

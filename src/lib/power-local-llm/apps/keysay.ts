@@ -14,6 +14,7 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'local', // speech recognition runs on the iPhone per the maker; only the optional Phonon-2 download and the Apple purchase check use the network
   platforms: ['ios'],
+  stars: null,
   worksWith: ['Whisper', 'Phonon-2', 'Apple Intelligence'],
   engine: 'builtin', // Whisper is built into the app; Phonon-2 is a model downloaded inside it
   license: 'Proprietary (closed source; no source repository found)',

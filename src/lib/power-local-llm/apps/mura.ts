@@ -15,6 +15,7 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   locality: 'local', // models run on the phone; per its privacy policy only anonymous analytics, crash reports and remote settings leave it, plus model downloads from Hugging Face
   platforms: ['ios', 'android'],
+  stars: null,
   worksWith: ['Hugging Face', 'Apple Intelligence', 'Llama', 'Gemma', 'Qwen'],
   engine: 'builtin', // own on-device runtime (MLX on Apple silicon per the website); optional Apple Intelligence model on supported iPhones
   license: 'Proprietary (closed source; no source repository linked on the site)',

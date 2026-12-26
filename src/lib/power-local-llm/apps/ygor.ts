@@ -16,6 +16,7 @@ export const app: ToolRecord = {
   locality: 'local', // maker: models run on the device; web search, weather and model downloads are optional online calls (privacy policy)
   platforms: ['ios', 'ipados', 'mac'],
   engine: 'builtin',
+  worksWith: [],
   license: 'Closed source',
   price: 'freemium', // free with 20 chats / 2 folders; one-time Ygor Lifetime in-app purchase
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // site: models need 4 GB to 12 GB of memory

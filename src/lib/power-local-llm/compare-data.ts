@@ -1,9 +1,9 @@
 import { localAiApps } from '@/lib/power-local-llm/apps-barrel'
-import { CATEGORY_GROUP_LABEL, type CategoryGroupKey } from './apps/categories'
+import { CATEGORY_GROUP_LABEL, CATEGORY_SUB_GROUP, type CategoryGroupKey } from './apps/categories'
 import { COMMON_COLUMNS, COMPARE_SEGMENTS, CATEGORY_COMPARE_ARTICLE, type CompareSegment } from './apps/compare-schema'
 import { normalizeLicenseLabel } from './license-taxonomy'
 import { POWER_LLM_PUBLISHED_SLUGS } from './published'
-import type { CompareValue, ToolRecord } from './apps/types'
+import type { CompareValue, OSKey, ToolRecord } from './apps/types'
 import type { Language } from '@/lib/blog/blogContent'
 import featureReviewIndex from '@/generated/feature-review-index.json'
 import { compareStrings, fmt, groupLabel, type CompareStrings, type CompareUiKey } from './compare-i18n'
@@ -336,6 +336,47 @@ export function buildArticleCompareData(slug: string, lang: Language | string = 
     return compareData(group, segs, POWER_LLM_PUBLISHED_SLUGS.has(slug) ? slug : null, first.labelKey ? cs[first.labelKey] : first.label, cs)
   }
   return undefined
+}
+
+/** Platform roundups (hand-written guides) that also show every reviewed tool listing that platform. */
+const PLATFORM_ROUNDUP: Record<string, OSKey> = {
+  'best-local-llm-apps-iphone-2026': 'ios',
+  'best-local-llm-apps-android-2026': 'android',
+}
+
+/**
+ * Self-filling "all apps for this platform" table for a platform roundup (undefined for every other slug).
+ * One tab per top-level category group, rows = every directory tool with a published review that lists the
+ * platform, so a new app appears here without anyone editing the nine-language roundup text.
+ */
+export function buildPlatformRoundupData(slug: string, lang: Language | string = 'en'): CategoryCompareData | undefined {
+  const platform = PLATFORM_ROUNDUP[slug]
+  if (!platform) return undefined
+  const cs = compareStrings(lang)
+  const keys = ['price', 'license', 'platforms', 'version'] as const
+  const columns: CompareColumn[] = keys.map((k) => ({ key: k, label: COLUMN_KEY[k] ? cs[COLUMN_KEY[k]] : k }))
+  const byGroup = new Map<CategoryGroupKey, CompareRow[]>()
+  for (const t of localAiApps) {
+    if (!t.platforms?.includes(platform) || !reviewUrlSlug(t)) continue
+    const group = CATEGORY_SUB_GROUP[t.categories[0]]
+    if (!group) continue
+    const cells: Record<string, string> = {}
+    for (const k of keys) cells[k] = commonCell(t, k, cs)
+    const row: CompareRow = { slug: t.slug, name: t.name, url: t.url, reviewPath: reviewPath(t), siteUrl: t.url ? `https://${t.url}` : null, cells }
+    byGroup.set(group, [...(byGroup.get(group) ?? []), row])
+  }
+  const groups = [...byGroup.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]))
+  if (groups.length === 0) return undefined
+  const base = compareData(groups[0]![0], [], null, groupLabel(groups[0]![0], lang), cs)
+  return {
+    ...base,
+    segments: groups.map(([group, rows]) => ({
+      key: group,
+      label: groupLabel(group, lang),
+      columns,
+      rows: rows.sort((a, b) => a.name.localeCompare(b.name)),
+    })),
+  }
 }
 
 /** Any segment of a group by key, topic-page segments included (for the list helpers below). */

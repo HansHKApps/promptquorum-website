@@ -43,6 +43,18 @@ const FUNNEL_UI = {
     ar: 'أدوات مماثلة',
     ko: '유사한 도구',
   },
+  // "Also compared in these reviews" - reviews whose own comparison table names this tool.
+  alsoComparedLabel: {
+    en: 'Also compared in these reviews',
+    de: 'Auch verglichen in diesen Reviews',
+    fr: 'Aussi comparé dans ces avis',
+    ja: 'これらのレビューでも比較されています',
+    zh: '也在这些评测中被对比',
+    es: 'También comparado en estas reseñas',
+    pt: 'Também comparado nestas análises',
+    ar: 'تُقارَن أيضًا في هذه المراجعات',
+    ko: '이 리뷰들에서도 비교됩니다',
+  },
   compareAll: {
     en: 'Compare all {n} tools by platform, license, price',
     de: 'Alle {n} Tools nach Plattform, Lizenz und Preis vergleichen',

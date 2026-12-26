@@ -14,6 +14,7 @@ export const app: ToolRecord = {
   interfaces: ['mobile', 'desktop'],
   locality: 'local', // per the maker, chats run on the device with downloaded open models; no cloud model named on the site or the store
   platforms: ['ios', 'mac'],
+  stars: null,
   worksWith: ['Llama', 'Mistral', 'Phi', 'Gemma'],
   engine: 'builtin',
   license: 'Proprietary (closed source; no source repository found)',

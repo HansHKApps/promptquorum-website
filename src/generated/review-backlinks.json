@@ -1,0 +1,5267 @@
+{
+  "5ire": [
+    "dive",
+    "joanium",
+    "pygpt",
+    "selene",
+    "verzeta-studio"
+  ],
+  "acdsee-photo-studio-ultimate": [
+    "aftershoot",
+    "luminar-neo",
+    "on1-photo-raw",
+    "photomator",
+    "pixelmator-pro",
+    "rembrandt",
+    "topaz-photo"
+  ],
+  "activepieces": [
+    "dagu",
+    "hexabot",
+    "kestra",
+    "lonelynathan",
+    "windmill"
+  ],
+  "affine": [
+    "appflowy",
+    "notegen",
+    "writeopia"
+  ],
+  "aftershoot": [
+    "on1-photo-raw",
+    "pixelmator-pro",
+    "superpicky"
+  ],
+  "agent-zero": [
+    "agenta",
+    "agenticseek",
+    "aiden",
+    "apache-maka",
+    "aurora-sre",
+    "browser-use",
+    "capka",
+    "coil",
+    "deerflow",
+    "dreamshift",
+    "frona",
+    "halo",
+    "helix",
+    "intentkit",
+    "kruvo",
+    "librefang",
+    "local-deep-research",
+    "local-operator",
+    "nanobot",
+    "nod",
+    "openhuman",
+    "openmausbot",
+    "orbi",
+    "phoneclaw",
+    "tale",
+    "taos",
+    "taskyon",
+    "tecadrisebot",
+    "thclaws",
+    "tradingagents",
+    "vigil-soc"
+  ],
+  "agenta": [
+    "dreamshift",
+    "mlflow",
+    "opencompass",
+    "opik",
+    "promptfoo",
+    "torrix"
+  ],
+  "agentgateway": [
+    "mcphub",
+    "orbit",
+    "toolhive"
+  ],
+  "agentic-inbox": [
+    "gaia",
+    "inbox-zero",
+    "inboxly",
+    "laya",
+    "local-ai-mail",
+    "reactive-resume",
+    "thunderai"
+  ],
+  "agentmemory": [
+    "everos",
+    "hippo-memory",
+    "mcp-memory-service",
+    "memorix",
+    "reme",
+    "superlocalmemory",
+    "uteke"
+  ],
+  "agnai": [
+    "front-porch-ai",
+    "hiwaifu",
+    "lettuceai",
+    "open-llm-vtuber",
+    "rakugo",
+    "rin-chat",
+    "risuai",
+    "swerve-ai",
+    "synfu"
+  ],
+  "ai-cutoutwerk": [
+    "unbagrnd"
+  ],
+  "ai-file-sorter": [
+    "docspell",
+    "stratosort",
+    "vostlinx"
+  ],
+  "ai-notebook": [
+    "better-vault",
+    "local-ai-notes",
+    "memex",
+    "open-notebook",
+    "vow-ask-your-files"
+  ],
+  "ai-on-device": [
+    "localmindai",
+    "on-device-ai"
+  ],
+  "aichat": [
+    "apfel",
+    "fabric",
+    "lucinate",
+    "shellgpt",
+    "tgpt"
+  ],
+  "aiclient2api": [
+    "cc-switch",
+    "litellm",
+    "plano"
+  ],
+  "aider": [
+    "aichat",
+    "atlarix",
+    "blackbox-ai",
+    "bodega-one-code",
+    "claude-code-local",
+    "cline",
+    "codewhale",
+    "codex-cli",
+    "continue-dev",
+    "devo",
+    "ecc",
+    "github-copilot-cli-local",
+    "goose",
+    "gpt-engineer",
+    "gptme",
+    "jcode",
+    "kilo-code",
+    "libredb-studio",
+    "little-coder",
+    "mercury-cli",
+    "multica",
+    "nanocoder",
+    "oh-my-pi",
+    "open-interpreter",
+    "opencode",
+    "opencodereview",
+    "openhands",
+    "openjet",
+    "openqodex",
+    "orbi",
+    "pr-agent",
+    "repomix",
+    "shellgpt",
+    "terax",
+    "tgpt"
+  ],
+  "aiko": [
+    "basil",
+    "ondia",
+    "rescript",
+    "sablate",
+    "scribekit",
+    "vibe-transcribe",
+    "vocatim",
+    "weesper-transcribe"
+  ],
+  "aionui": [
+    "openbot",
+    "orkas",
+    "prefy",
+    "suparagent",
+    "youcoded"
+  ],
+  "aipoch-open-science": [
+    "napari-chat-assistant",
+    "openresearch"
+  ],
+  "airi": [
+    "super-agent-party",
+    "utsuwa"
+  ],
+  "aiursoft-ollama-gateway": [
+    "bifrost"
+  ],
+  "alh-pro": [
+    "topaz-gigapixel",
+    "unbagrnd"
+  ],
+  "aloe-scribe": [
+    "note67",
+    "openscribe",
+    "talat"
+  ],
+  "amical": [
+    "audiobud",
+    "doodlenote",
+    "holdspeak",
+    "minutes",
+    "openless",
+    "opentypeless",
+    "sayit",
+    "sprich",
+    "voicely",
+    "voquill",
+    "whispering"
+  ],
+  "amuse": [
+    "guaardvark"
+  ],
+  "anarlog": [
+    "aloe-scribe",
+    "autodoc",
+    "cicada",
+    "delive",
+    "doodlenote",
+    "humla",
+    "loyal-ai",
+    "meetini",
+    "minutes",
+    "nomily",
+    "note67",
+    "openoats",
+    "openscribe",
+    "perfect-memory",
+    "shiyin",
+    "stenoai",
+    "thunai-edge",
+    "vexa",
+    "wafflenote",
+    "yogurt"
+  ],
+  "animatediff": [
+    "openmontage"
+  ],
+  "anyllm": [
+    "oriveo"
+  ],
+  "anythingllm": [
+    "5ire",
+    "ai-notebook",
+    "arynwood-mcp",
+    "askimo",
+    "atomic-chat",
+    "better-vault",
+    "bionic-gpt",
+    "boltai",
+    "brainsoup",
+    "chattermate",
+    "compunity",
+    "deepchat",
+    "deeptutor",
+    "doc-haus",
+    "docsgpt",
+    "eidon-ai",
+    "erudi",
+    "gno",
+    "gpt4all",
+    "guaardvark",
+    "h2ogpt",
+    "hilbertraum",
+    "hyperlink-nexa",
+    "indie-ingenuity-compass",
+    "jan",
+    "khoj",
+    "knownote",
+    "kotaemon",
+    "libre-webui",
+    "librechat",
+    "lilbee",
+    "locally-uncensored",
+    "lollms-webui",
+    "maxkb",
+    "mike",
+    "msty",
+    "newelle",
+    "nosia",
+    "odysseus",
+    "olares",
+    "onyx",
+    "open-notebook",
+    "open-science-desktop",
+    "openrag",
+    "orbit",
+    "overtchat",
+    "papersgpt",
+    "pinvou-agent",
+    "pipeshub",
+    "presenton",
+    "privategpt",
+    "qube",
+    "quivr",
+    "rag-assistant-for-zotero",
+    "return-editor",
+    "second-me",
+    "selene",
+    "sourceweft",
+    "stratosort",
+    "surfsense",
+    "synaplan",
+    "vane",
+    "verzeta-studio",
+    "vow-ask-your-files",
+    "weknora",
+    "witsy",
+    "zettabrain-rag"
+  ],
+  "anythingllm-mobile": [
+    "chapper",
+    "layla",
+    "llm-farm",
+    "lm-mini",
+    "maid",
+    "private-llm",
+    "rikkahub",
+    "tina"
+  ],
+  "aori": [
+    "cognira",
+    "local-ai-mail"
+  ],
+  "apfel": [
+    "lucinate"
+  ],
+  "appfl": [
+    "fed-biomed"
+  ],
+  "appflowy": [
+    "docmost",
+    "notegen",
+    "writeopia"
+  ],
+  "applio": [
+    "mimvox",
+    "mirli"
+  ],
+  "aquavoice": [
+    "dictaflow",
+    "dictate-keyboard",
+    "fluidvoice",
+    "handy",
+    "macwhisper",
+    "openwhispr",
+    "voicely",
+    "whisper-notes"
+  ],
+  "arbiter": [
+    "liquid-apollo",
+    "private-llm"
+  ],
+  "arcreel": [
+    "iv-studio",
+    "localminidrama"
+  ],
+  "arden": [
+    "qwenpaw"
+  ],
+  "argos-translate": [
+    "click-n-translate",
+    "immersive-translate",
+    "kaman-ai-translator",
+    "libretranslate",
+    "ratica",
+    "rikai-translate",
+    "snow-shot",
+    "stranslate",
+    "translate-it"
+  ],
+  "askimo": [
+    "myagents"
+  ],
+  "atomic": [
+    "affine",
+    "kuku",
+    "synthadoc"
+  ],
+  "atomic-agent": [
+    "openwork"
+  ],
+  "atomic-bot": [
+    "arden",
+    "kun",
+    "linger",
+    "lobsterai",
+    "local-ai-mail",
+    "localmcp",
+    "nvidia-g-assist",
+    "openmausbot",
+    "ownai",
+    "qwenpaw",
+    "tecadrisebot",
+    "zeno"
+  ],
+  "atomic-chat": [
+    "atomic-bot",
+    "hanoki"
+  ],
+  "audiobud": [
+    "whispaste"
+  ],
+  "audioghost-ai": [
+    "minuspod"
+  ],
+  "audioscript": [
+    "minuspod"
+  ],
+  "audiosmith": [
+    "izotope-rx",
+    "remiqora",
+    "sandbook",
+    "sonible-pure-level",
+    "sonible-pure-unmask",
+    "sonible-smartchain",
+    "sonible-smarteq",
+    "subwave"
+  ],
+  "autoclip": [
+    "cutawan",
+    "reelsaw"
+  ],
+  "autogen": [
+    "agent-zero",
+    "camel",
+    "crewai",
+    "intentkit",
+    "langchain",
+    "langgraph",
+    "leon-ai",
+    "letta",
+    "metagpt",
+    "microsoft-agent-framework",
+    "semantic-kernel",
+    "superagi",
+    "taskweaver"
+  ],
+  "autogpt": [
+    "babyagi",
+    "gpt-engineer",
+    "hermes-agent",
+    "metagpt",
+    "multica",
+    "nanobot",
+    "open-interpreter",
+    "openclaw",
+    "superagi"
+  ],
+  "automatic1111-webui": [
+    "diffusionbee",
+    "draw-things",
+    "easy-diffusion",
+    "invoke-ai",
+    "stable-diffusion-forge",
+    "stableswarmui"
+  ],
+  "autosubs": [
+    "captionshaper"
+  ],
+  "avibe": [
+    "aionui",
+    "prefy"
+  ],
+  "axolotl": [
+    "colossalai",
+    "deepspeed",
+    "llama-factory",
+    "megatron-lm",
+    "songe",
+    "soup",
+    "unsloth"
+  ],
+  "babyagi": [
+    "hermes-agent",
+    "local-deep-research",
+    "open-interpreter"
+  ],
+  "backyard-ai": [
+    "risuai"
+  ],
+  "bambooai": [
+    "napari-chat-assistant"
+  ],
+  "bankmcp": [
+    "daily-stock-analysis",
+    "vibe-trading"
+  ],
+  "bark": [
+    "coqui-tts",
+    "murmur",
+    "openai-edge-tts",
+    "parrot",
+    "piper-tts",
+    "styletts-2",
+    "xtts-v2",
+    "yovoice"
+  ],
+  "basalt": [
+    "splash"
+  ],
+  "baserow": [
+    "budibase",
+    "chat2db",
+    "grist",
+    "nocobase",
+    "nocodb",
+    "tooljet"
+  ],
+  "basic-memory": [
+    "agentmemory",
+    "engram",
+    "everos",
+    "hippo-memory",
+    "mcp-memory-service",
+    "mem0",
+    "memorix",
+    "openviking",
+    "reme",
+    "superlocalmemory",
+    "synthadoc",
+    "wenlan"
+  ],
+  "bifrost": [
+    "experiential",
+    "gomodel",
+    "hermes-router",
+    "kong-gateway"
+  ],
+  "big-agi": [
+    "obscurify"
+  ],
+  "blinko": [
+    "atomic",
+    "docmost",
+    "linkwarden",
+    "logseq",
+    "notediscovery",
+    "nowen-note",
+    "surf",
+    "tolaria"
+  ],
+  "blitztext": [
+    "keysay"
+  ],
+  "blue-iris": [
+    "camera-ui",
+    "fregata",
+    "viseron",
+    "zoneminder"
+  ],
+  "bmo-chatbot": [
+    "text-generator"
+  ],
+  "bolt-diy": [
+    "algernon",
+    "dyad",
+    "open-design"
+  ],
+  "boltai": [
+    "cogitae",
+    "ekorbia",
+    "enchanted",
+    "enconvo",
+    "gpt4all",
+    "jan",
+    "kerlig",
+    "msty",
+    "radostllm",
+    "raycast",
+    "recursechat",
+    "sidekick",
+    "typingmind"
+  ],
+  "brave-leo": [
+    "lastbrowser"
+  ],
+  "browser-mcp": [
+    "bankmcp",
+    "tandem-browser"
+  ],
+  "browser-use": [
+    "browser-mcp",
+    "crawl4ai",
+    "cua",
+    "firecrawl",
+    "localdive",
+    "maxun",
+    "nanobrowser",
+    "nod",
+    "openadapt",
+    "peekaboo",
+    "skyvern",
+    "tabpilot",
+    "usecomputer",
+    "webbrain"
+  ],
+  "browseros": [
+    "brave-leo",
+    "lastbrowser",
+    "lumabrowser",
+    "nanobrowser",
+    "nativemind",
+    "ollama-client",
+    "skyvern",
+    "tandem-browser",
+    "webbrain"
+  ],
+  "budibase": [
+    "nocobase",
+    "tooljet",
+    "usertour"
+  ],
+  "buzz-captions": [
+    "aiko",
+    "audioscript",
+    "audiototext",
+    "autosubs",
+    "captionshaper",
+    "cicada",
+    "memo-ai",
+    "opensubs",
+    "pyvideotrans",
+    "riffado",
+    "sablate",
+    "sokuji",
+    "tero-subtitler",
+    "text-grab",
+    "tomoru",
+    "vibe-transcribe",
+    "weesper-transcribe",
+    "whisper-mate",
+    "whispy"
+  ],
+  "camel": [
+    "pastura"
+  ],
+  "candle-vllm": [
+    "ctranslate2",
+    "ocak",
+    "openvino",
+    "openvino-model-server"
+  ],
+  "captain-memo": [
+    "engram"
+  ],
+  "castmates": [
+    "asiden"
+  ],
+  "cc-switch": [
+    "echobird",
+    "emdash",
+    "opcode",
+    "opencodex"
+  ],
+  "chainforge": [
+    "garak",
+    "ifixai",
+    "promptfoo"
+  ],
+  "chainner": [
+    "alh-pro",
+    "localsr",
+    "nextgenup",
+    "the-anime-scripter",
+    "topaz-photo",
+    "unbagrnd",
+    "upscayl"
+  ],
+  "chapper": [
+    "lm-mini"
+  ],
+  "chat2db": [
+    "db-gpt",
+    "dux",
+    "kangaroo",
+    "libredb-studio",
+    "marimo",
+    "sqlbot",
+    "wren-ai"
+  ],
+  "chatbox": [
+    "askimo",
+    "boltai",
+    "kelivo",
+    "msty",
+    "pygpt",
+    "witsy"
+  ],
+  "chattermate": [
+    "chatwoot",
+    "discourse-ai",
+    "tiledesk"
+  ],
+  "chatwoot": [
+    "discourse-ai",
+    "tiledesk"
+  ],
+  "cherry-studio": [
+    "aqbot",
+    "askimo",
+    "deepchat",
+    "kelivo",
+    "open-science-desktop",
+    "pygpt",
+    "witsy"
+  ],
+  "chocky": [
+    "local-ai-huaxiaoman"
+  ],
+  "chroma": [
+    "faiss",
+    "milvus",
+    "txtai",
+    "weaviate"
+  ],
+  "claude-command-center": [
+    "joebro"
+  ],
+  "claude-devtools": [
+    "codeburn"
+  ],
+  "claude-mem": [
+    "basic-memory",
+    "captain-memo",
+    "engram",
+    "hippo-memory",
+    "lean-ctx",
+    "memorix",
+    "palace",
+    "pathrule",
+    "remembra",
+    "total-agent-memory",
+    "wenlan"
+  ],
+  "clawrouter": [
+    "cc-switch",
+    "inference-gateway",
+    "litellm",
+    "llm-fw",
+    "llm-router",
+    "lunargate",
+    "marbor",
+    "olla"
+  ],
+  "clearcam": [
+    "opennvr"
+  ],
+  "cline": [
+    "aider",
+    "atlarix",
+    "bodega-one-code",
+    "bolt-diy",
+    "claude-code-local",
+    "codecompanion-nvim",
+    "codegpt",
+    "codepilot",
+    "codewhale",
+    "continue-dev",
+    "cursor",
+    "devo",
+    "devoxxgenie",
+    "dodaios",
+    "draggy",
+    "eca",
+    "ecc",
+    "frontman",
+    "goose",
+    "inferpal",
+    "kilo-code",
+    "libredb-studio",
+    "little-coder",
+    "mission-control",
+    "oh-my-pi",
+    "open-interpreter",
+    "opencode",
+    "openhands",
+    "openqodex",
+    "pearai",
+    "pr-agent",
+    "repomix",
+    "sillage",
+    "sourcegraph-cody",
+    "t3-code",
+    "tabby",
+    "twinny",
+    "void",
+    "windsurf",
+    "zed",
+    "zoo-code"
+  ],
+  "cloud-cli": [
+    "forge-orchestrator",
+    "openchamber"
+  ],
+  "cocoindex": [
+    "codanna",
+    "opendataloader-pdf",
+    "sourcebot"
+  ],
+  "code-review-graph": [
+    "code-graph-rag"
+  ],
+  "codeg": [
+    "aionui",
+    "forge-orchestrator",
+    "openchamber",
+    "swarm-workspace-manager"
+  ],
+  "codepilot": [
+    "claude-devtools",
+    "pi-desktop"
+  ],
+  "codex-cli": [
+    "autohand-code",
+    "jcode"
+  ],
+  "cognee": [
+    "agentmemory",
+    "claude-mem",
+    "cocoindex",
+    "falkordb",
+    "graphify",
+    "hindsight",
+    "longmemory",
+    "memanto",
+    "memmachine",
+    "memos",
+    "memu",
+    "openviking",
+    "remembra",
+    "semantica",
+    "wake",
+    "xberg"
+  ],
+  "coil": [
+    "kruvo"
+  ],
+  "colossalai": [
+    "megatron-lm"
+  ],
+  "comfyui": [
+    "amuse",
+    "arcreel",
+    "automatic1111-webui",
+    "chainner",
+    "diffusionbear",
+    "diffusionbee",
+    "draw-things",
+    "easy-diffusion",
+    "fooocus",
+    "guaardvark",
+    "invoke-ai",
+    "kokon",
+    "krita-ai-diffusion",
+    "lichtfeld-studio",
+    "ltx-desktop",
+    "mix-studio",
+    "modly",
+    "mold",
+    "nodetool",
+    "onetrainer",
+    "open-generative-ai",
+    "openmontage",
+    "phasyn-studio",
+    "phosphene",
+    "pixlstash",
+    "stability-matrix",
+    "stable-diffusion-forge",
+    "stableswarmui"
+  ],
+  "compunity": [
+    "digup"
+  ],
+  "conduit": [
+    "kelivo"
+  ],
+  "continue-dev": [
+    "aider",
+    "atlarix",
+    "bodega-one-code",
+    "cline",
+    "codegpt",
+    "cursor",
+    "kilo-code",
+    "libredb-studio",
+    "open-interpreter",
+    "pearai",
+    "pr-agent",
+    "sourcegraph-cody",
+    "tabby",
+    "twinny",
+    "windsurf",
+    "zed"
+  ],
+  "copilot-for-obsidian": [
+    "bmo-chatbot",
+    "note-companion",
+    "smart-second-brain",
+    "text-generator"
+  ],
+  "coqui-tts": [
+    "ebook2audiobook",
+    "izwi",
+    "mlx-audio",
+    "openai-edge-tts",
+    "parrot",
+    "piper-tts",
+    "speechbrain",
+    "tts-webui",
+    "voicebox",
+    "willow-inference-server",
+    "yovoice"
+  ],
+  "cotabby": [
+    "lexicon"
+  ],
+  "cowagent": [
+    "gaia"
+  ],
+  "cowork-os": [
+    "taos",
+    "youcoded"
+  ],
+  "cozyclay": [
+    "fablecut",
+    "kition",
+    "lichtfeld-studio"
+  ],
+  "crewai": [
+    "agent-zero",
+    "agno",
+    "atomic-agent",
+    "autogen",
+    "babyagi",
+    "camel",
+    "genkit",
+    "intentkit",
+    "langchain",
+    "langgraph",
+    "letta",
+    "mastra",
+    "metagpt",
+    "microsoft-agent-framework",
+    "multica",
+    "myagents",
+    "n8n",
+    "nanobot",
+    "open-multi-agent",
+    "paperclip",
+    "pastura",
+    "semantic-kernel",
+    "superagi",
+    "taskweaver"
+  ],
+  "crush": [
+    "autohand-code",
+    "nanocoder",
+    "openjet"
+  ],
+  "cua": [
+    "deskdive",
+    "openskydive"
+  ],
+  "cursor": [
+    "blackbox-ai",
+    "cline",
+    "codegpt",
+    "continue-dev",
+    "lithe",
+    "openhands",
+    "pearai",
+    "t3-code",
+    "tabby",
+    "windsurf",
+    "zed"
+  ],
+  "cvat": [
+    "cellpose",
+    "fiftyone",
+    "ilastik",
+    "labelme",
+    "lightning-pose"
+  ],
+  "dagu": [
+    "archon",
+    "kestra"
+  ],
+  "daily-stock-analysis": [
+    "quantdinger",
+    "vibe-trading"
+  ],
+  "darktable": [
+    "rapidraw",
+    "superpicky"
+  ],
+  "davinci-resolve-studio": [
+    "kdenlive",
+    "openscreen"
+  ],
+  "dayflow": [
+    "backglance",
+    "perfect-memory",
+    "remynd",
+    "rowboat",
+    "sentient-os"
+  ],
+  "deepchat": [
+    "5ire",
+    "dive",
+    "everywhere",
+    "selene",
+    "typingmind"
+  ],
+  "deepspeed": [
+    "colossalai",
+    "megatron-lm"
+  ],
+  "deeptutor": [
+    "learnharness",
+    "openmaic"
+  ],
+  "devoxxgenie": [
+    "codecompanion-nvim"
+  ],
+  "dictate-keyboard": [
+    "vocaphone",
+    "whisperian"
+  ],
+  "diction": [
+    "keysay"
+  ],
+  "diffusionbear": [
+    "conjure",
+    "easy-diffusion",
+    "phosphene",
+    "radiant-canvas"
+  ],
+  "diffusionbee": [
+    "diffusionbear",
+    "easy-diffusion",
+    "genva",
+    "localpix",
+    "mold",
+    "pcai-photo-retouch",
+    "radiant-canvas"
+  ],
+  "dify": [
+    "1panel",
+    "activepieces",
+    "bisheng",
+    "chattermate",
+    "chatwoot",
+    "fastgpt",
+    "flowise",
+    "h2ogpt",
+    "hexabot",
+    "inkeep-agents",
+    "langbot",
+    "langflow",
+    "maxkb",
+    "n8n",
+    "nodetool",
+    "openrag",
+    "ragflow",
+    "ruoyi-ai",
+    "sim",
+    "tale",
+    "typebot"
+  ],
+  "digikam": [
+    "calibraw",
+    "darktable",
+    "local-lens",
+    "pictopy",
+    "rollfilm",
+    "superpicky"
+  ],
+  "digup": [
+    "omni"
+  ],
+  "doc-haus": [
+    "mike"
+  ],
+  "docker-model-runner": [
+    "amd-gaia",
+    "dreamserver",
+    "foundry-local",
+    "gpustack",
+    "lemonade",
+    "llmfit",
+    "ramalama",
+    "runanywhere",
+    "ypipe"
+  ],
+  "docling": [
+    "docling-studio",
+    "kraken",
+    "marker",
+    "mineru",
+    "nutrient",
+    "ocrmypdf",
+    "opendataloader-pdf",
+    "paddleocr",
+    "papyrus",
+    "pdf-craft",
+    "rapidocr",
+    "readanydoc",
+    "taxhacker",
+    "unstract",
+    "unstructured",
+    "xberg"
+  ],
+  "docmost": [
+    "next-wiki",
+    "notediscovery",
+    "openflowkit",
+    "pandawiki"
+  ],
+  "docsgpt": [
+    "doc-haus",
+    "open-notebook",
+    "paperwise",
+    "weknora"
+  ],
+  "docspell": [
+    "paperless-ngx",
+    "paperwise",
+    "papra",
+    "taxhacker"
+  ],
+  "dograh": [
+    "home-assistant-assist"
+  ],
+  "draw-things": [
+    "ai-cutoutwerk",
+    "conjure",
+    "diffusionbear",
+    "genva",
+    "kokon",
+    "krita-ai-diffusion",
+    "localpix",
+    "modly",
+    "mold",
+    "pcai-photo-retouch",
+    "phosphene",
+    "radiant-canvas",
+    "sdai"
+  ],
+  "dreamserver": [
+    "echobird",
+    "pinokio"
+  ],
+  "dspy": [
+    "firecrawl",
+    "pydantic-ai"
+  ],
+  "dux": [
+    "bambooai",
+    "db-gpt",
+    "marimo",
+    "orange-data-mining",
+    "sqlbot",
+    "wren-ai"
+  ],
+  "dyad": [
+    "algernon",
+    "bolt-diy",
+    "open-design"
+  ],
+  "dynamo": [
+    "candle-vllm",
+    "kserve",
+    "llm-d",
+    "lmcache",
+    "lorax",
+    "pooled",
+    "triton-inference-server"
+  ],
+  "easy-diffusion": [
+    "amuse",
+    "genva",
+    "localpix",
+    "pinokio",
+    "sdai",
+    "stability-matrix"
+  ],
+  "easydict": [
+    "ohmyshot",
+    "qtranslate",
+    "trex"
+  ],
+  "ebook2audiobook": [
+    "mimvox",
+    "pandrator"
+  ],
+  "eca": [
+    "codecompanion-nvim"
+  ],
+  "eigent": [
+    "abu",
+    "cowork-os",
+    "dreamshift",
+    "kwant",
+    "openbot",
+    "orkas",
+    "suparagent"
+  ],
+  "emdash": [
+    "aionui",
+    "archon",
+    "atlas",
+    "claude-command-center",
+    "cloud-cli",
+    "codeg",
+    "dodaios",
+    "forge-orchestrator",
+    "kibitz",
+    "martinloop",
+    "mindfs",
+    "ralph-tui",
+    "swarm-workspace-manager"
+  ],
+  "enchanted": [
+    "alpaca",
+    "boltai",
+    "compactifai-app",
+    "conduit",
+    "ekorbia",
+    "gpt4all",
+    "hollama",
+    "jan",
+    "lm-mini",
+    "localmind",
+    "m1k3",
+    "msty",
+    "openclient",
+    "phantasm",
+    "radostllm",
+    "reins",
+    "sidekick",
+    "tina"
+  ],
+  "enclave-ai": [
+    "ai-on-device",
+    "chocky",
+    "cloak-local-ai",
+    "dontkeep",
+    "l3m",
+    "layla",
+    "liquid-apollo",
+    "llm-farm",
+    "m1k3",
+    "maid",
+    "mollama",
+    "mortise",
+    "newton",
+    "nodal",
+    "noema",
+    "off-grid-ai",
+    "offlinegpt",
+    "on-device-ai",
+    "oscilla",
+    "pocketbot",
+    "pocketpal-ai",
+    "private-llm",
+    "secret-ai",
+    "vanta-client"
+  ],
+  "enconvo": [
+    "beetroot",
+    "grux-ai"
+  ],
+  "engram": [
+    "hippo-memory",
+    "memorix"
+  ],
+  "ensu": [
+    "compass-local-ai",
+    "newton"
+  ],
+  "ente-photos": [
+    "excire-foto",
+    "immich",
+    "media-search",
+    "mylio-photos"
+  ],
+  "esearch": [
+    "ohmyshot",
+    "text-grab",
+    "trex"
+  ],
+  "everywhere": [
+    "enconvo",
+    "kerlig",
+    "localdive",
+    "raycast",
+    "vegaflow"
+  ],
+  "excire-foto": [
+    "acdsee-photo-studio-ultimate",
+    "aftershoot",
+    "mylio-photos",
+    "orcah-studio",
+    "photomator",
+    "pixelmator-pro",
+    "tonfotos"
+  ],
+  "exllamav2": [
+    "lmdeploy"
+  ],
+  "exo": [
+    "alzeo",
+    "llmkube",
+    "omlx",
+    "paddler",
+    "pooled",
+    "project-maya"
+  ],
+  "fablecut": [
+    "baocut",
+    "concat",
+    "hyperframes",
+    "kdenlive",
+    "kition",
+    "openchatcut",
+    "openshorts"
+  ],
+  "fabric": [
+    "lucinate"
+  ],
+  "facet": [
+    "acdsee-photo-studio-ultimate",
+    "aftershoot",
+    "home-gallery",
+    "photoview",
+    "pictaria-server",
+    "tonfotos"
+  ],
+  "farfalle": [
+    "morphic",
+    "searxng"
+  ],
+  "faster-whisper": [
+    "aquavoice",
+    "buzz-captions",
+    "diction",
+    "dograh",
+    "funasr",
+    "funclip",
+    "macwhisper",
+    "meetily",
+    "mlx-audio",
+    "snapotter",
+    "speechbrain",
+    "subtitle-edit",
+    "transcriptionsuite",
+    "voz",
+    "whisper-cpp",
+    "whisperx",
+    "willow-inference-server"
+  ],
+  "fastgpt": [
+    "bisheng",
+    "maxkb",
+    "ruoyi-ai"
+  ],
+  "feeds-fun": [
+    "horizon",
+    "rssbox",
+    "trendradar"
+  ],
+  "fiftyone": [
+    "cvat",
+    "orange-data-mining",
+    "sdmetrics"
+  ],
+  "firecrawl": [
+    "crawl4ai",
+    "maxun",
+    "xberg"
+  ],
+  "fish-speech": [
+    "vieneu-tts"
+  ],
+  "flowise": [
+    "activepieces",
+    "chattermate",
+    "dify",
+    "inkeep-agents",
+    "langflow",
+    "llamaindex",
+    "loors",
+    "n8n",
+    "sim",
+    "tiledesk",
+    "typebot"
+  ],
+  "fluidvoice": [
+    "amical",
+    "blitztext",
+    "enviouswispr",
+    "freeflow",
+    "holdspeak",
+    "muesli",
+    "open-wispr",
+    "pretype",
+    "sprich",
+    "talkify",
+    "vocamac",
+    "voiceink",
+    "voxkey",
+    "weesper-neon-flow",
+    "yap-dictation"
+  ],
+  "fooocus": [
+    "automatic1111-webui",
+    "comfyui",
+    "diffusionbee",
+    "draw-things",
+    "easy-diffusion",
+    "invoke-ai",
+    "open-generative-ai",
+    "stable-diffusion-forge",
+    "stableswarmui"
+  ],
+  "foundry-local": [
+    "geniex"
+  ],
+  "frankly-ai": [
+    "colloqio",
+    "haplo-ai"
+  ],
+  "friedrichai": [
+    "spiritbox-ultimate"
+  ],
+  "frigate": [
+    "ambersight",
+    "blue-iris",
+    "camera-ui",
+    "clearcam",
+    "fregata",
+    "keystone",
+    "lightnvr",
+    "llm-vision",
+    "mibee-nvr",
+    "neomind",
+    "nurby",
+    "opennvr",
+    "roboflow-inference",
+    "viseron",
+    "zmninjang",
+    "zoneminder"
+  ],
+  "frona": [
+    "nono",
+    "vigil-soc"
+  ],
+  "fullmoon": [
+    "aigoodbye",
+    "askbotty",
+    "localmee",
+    "newton"
+  ],
+  "funclip": [
+    "autoclip",
+    "cutawan",
+    "fablecut",
+    "openchatcut",
+    "openshorts",
+    "rescript",
+    "vidbee"
+  ],
+  "futo-voice-input": [
+    "diction",
+    "vocaphone",
+    "whisperian"
+  ],
+  "gamestringer": [
+    "lumina",
+    "lunatranslator"
+  ],
+  "garak": [
+    "ifixai",
+    "pentagi",
+    "skillspector",
+    "strix"
+  ],
+  "genoffice": [
+    "kition",
+    "oh-my-ppt",
+    "onlyoffice-docs"
+  ],
+  "github-copilot-cli-local": [
+    "aichat",
+    "blackbox-ai",
+    "shellgpt",
+    "tgpt"
+  ],
+  "google-ai-edge-gallery": [
+    "caelum",
+    "chaterminal",
+    "commonplace",
+    "ensu",
+    "lemolm",
+    "llamatik",
+    "llm-hub",
+    "loci-ai",
+    "memoryai",
+    "ollitert",
+    "on-device-llm",
+    "paios",
+    "private-mind"
+  ],
+  "goose": [
+    "abu",
+    "aiden",
+    "apache-maka",
+    "aurora-sre",
+    "bloks",
+    "codex-cli",
+    "coil",
+    "cowork-os",
+    "crush",
+    "dreamserver",
+    "eca",
+    "eigent",
+    "gptme",
+    "halo",
+    "helix",
+    "holmesgpt",
+    "jcode",
+    "kun",
+    "little-coder",
+    "martinloop",
+    "myagents",
+    "openbitfun",
+    "openclaw",
+    "openwork",
+    "orca",
+    "ownai",
+    "paca",
+    "pi-coding-agent",
+    "pibot",
+    "sillage",
+    "thclaws"
+  ],
+  "gpt-engineer": [
+    "opencode"
+  ],
+  "gpt-researcher": [
+    "aipoch-open-science",
+    "kady",
+    "openresearch",
+    "trendradar",
+    "vibe-research"
+  ],
+  "gpt4all": [
+    "alpaca",
+    "atomic-chat",
+    "boltai",
+    "docker-model-runner",
+    "ekorbia",
+    "enchanted",
+    "friedrichai",
+    "greencube",
+    "hilbertraum",
+    "hob",
+    "iimagine-desktop",
+    "jan",
+    "llama-app",
+    "lm-studio",
+    "locally-uncensored",
+    "msty",
+    "newelle",
+    "nosignal-ai",
+    "spiritbox-ultimate",
+    "ypipe",
+    "zero1llm"
+  ],
+  "gptlocalhost": [
+    "cotabby",
+    "lexicon",
+    "ranuts-document"
+  ],
+  "gpustack": [
+    "dreamserver",
+    "dynamo",
+    "exo",
+    "llm-d",
+    "llmkube",
+    "paddler",
+    "pooled"
+  ],
+  "graphify": [
+    "code-graph-rag",
+    "falkordb",
+    "semantica",
+    "sourcegraph-cody"
+  ],
+  "grist": [
+    "dux",
+    "kangaroo",
+    "nocodb"
+  ],
+  "h2o-llm-studio": [
+    "axolotl",
+    "dashai",
+    "litgpt",
+    "ludwig"
+  ],
+  "h2ogpt": [
+    "presenton"
+  ],
+  "halo": [
+    "lobsterai",
+    "rowboat",
+    "sentient-os"
+  ],
+  "handy": [
+    "amical",
+    "anarlog",
+    "arara-voice",
+    "audiobud",
+    "blurt",
+    "chordvox",
+    "dictivo",
+    "dictus-desktop",
+    "fluidvoice",
+    "freeflow",
+    "futo-voice-input",
+    "hex",
+    "hitoku-draft",
+    "holdspeak",
+    "hovor",
+    "hyprwhspr",
+    "jestype",
+    "macparakeet",
+    "mediachef",
+    "murmure",
+    "notely-voice",
+    "open-wispr",
+    "openasr",
+    "openless",
+    "opentypeless",
+    "openwhisper",
+    "openwhispr",
+    "phorminx",
+    "quobi",
+    "sayit",
+    "speakoflow",
+    "speakup",
+    "speechpulse",
+    "spokenly",
+    "superwhisper",
+    "talk-dat",
+    "tonguetype",
+    "transcribe-offline",
+    "tuxtalk",
+    "vocalinux",
+    "vocamac",
+    "voconly",
+    "voibe",
+    "voicebox",
+    "voiceink",
+    "voicetypr",
+    "voltip",
+    "voquill",
+    "voxtmini",
+    "weesper-neon-flow",
+    "whispaste",
+    "whispering",
+    "whisperstream",
+    "writher",
+    "yap-dictation"
+  ],
+  "hanoki": [
+    "greencube"
+  ],
+  "haplo-ai": [
+    "l3m",
+    "newton",
+    "nodal"
+  ],
+  "haystack": [
+    "cocoindex",
+    "crewai",
+    "langchain",
+    "llamaindex",
+    "longmemory",
+    "qdrant",
+    "self-hosted-ai-starter-kit"
+  ],
+  "headroom": [
+    "lean-ctx"
+  ],
+  "helicone": [
+    "future-agi",
+    "langwatch",
+    "openlit"
+  ],
+  "hermes-agent": [
+    "agenvoy",
+    "atomic-bot",
+    "avibe",
+    "bitterbot",
+    "cindy",
+    "frona",
+    "hermes-desktop",
+    "leon-ai",
+    "linger",
+    "lobsterai",
+    "mercury-agent",
+    "moltis",
+    "nod",
+    "octop",
+    "openagent",
+    "openhuman",
+    "ownpilot",
+    "personalclaw",
+    "picoclaw",
+    "qwenpaw",
+    "row-bot",
+    "skales",
+    "taskuary",
+    "tecadrisebot",
+    "turnstone",
+    "zeroclaw"
+  ],
+  "hermes-desktop": [
+    "joebro",
+    "kun",
+    "ownai",
+    "tater",
+    "youcoded"
+  ],
+  "hex": [
+    "freestyle",
+    "tonguetype"
+  ],
+  "higress": [
+    "apipark",
+    "kong-gateway"
+  ],
+  "hilbertraum": [
+    "friedrichai",
+    "nosignal-ai",
+    "return-editor",
+    "surfsense"
+  ],
+  "hillnote": [
+    "kuku",
+    "local-ai-notes",
+    "memex",
+    "solomd",
+    "ultrajournal"
+  ],
+  "hindsight": [
+    "mem0",
+    "memanto",
+    "memos",
+    "openviking"
+  ],
+  "holdspeak": [
+    "quobi"
+  ],
+  "hollama": [
+    "overtchat"
+  ],
+  "home-assistant-assist": [
+    "evershelf",
+    "home-generative-agent",
+    "isair-jarvis",
+    "llm-vision",
+    "neomind",
+    "nuxiva",
+    "openvoiceos",
+    "scrypted",
+    "tater",
+    "wingman-ai"
+  ],
+  "home-gallery": [
+    "orcah-studio"
+  ],
+  "home-generative-agent": [
+    "blue-iris",
+    "neomind"
+  ],
+  "hovor": [
+    "autodoc",
+    "keysay"
+  ],
+  "humla": [
+    "aloe-scribe",
+    "scrieb",
+    "wafflenote"
+  ],
+  "hyperlink-nexa": [
+    "ai-file-sorter",
+    "ai-notebook",
+    "dayflow",
+    "pixafind",
+    "stratosort"
+  ],
+  "hyprwhspr": [
+    "vocalinux"
+  ],
+  "ilastik": [
+    "cellpose",
+    "orange-data-mining"
+  ],
+  "immersive-translate": [
+    "easydict",
+    "kaman-ai-translator",
+    "kiss-translator",
+    "koharu",
+    "lunatranslator",
+    "pdfmathtranslate",
+    "pdfmathtranslate-next",
+    "read-frog",
+    "rssbox",
+    "snow-shot",
+    "stranslate",
+    "translate-it"
+  ],
+  "immich": [
+    "digikam",
+    "excire-foto",
+    "facet",
+    "home-gallery",
+    "librephotos",
+    "lumio",
+    "media-search",
+    "meme-search",
+    "mylio-photos",
+    "photolife",
+    "photonix",
+    "photoview",
+    "pictaria-server",
+    "pictopy",
+    "pixlstash",
+    "refto",
+    "rollfilm",
+    "trailsnap"
+  ],
+  "inbox-zero": [
+    "inboxly",
+    "laya",
+    "taskuary",
+    "thunderai"
+  ],
+  "inboxly": [
+    "thunderai"
+  ],
+  "inference-gateway": [
+    "agentgateway",
+    "experiential",
+    "obot"
+  ],
+  "intentkit": [
+    "vigil-soc"
+  ],
+  "invoke-ai": [
+    "airunner",
+    "amuse",
+    "automatic1111-webui",
+    "comfyui",
+    "draw-things",
+    "fooocus",
+    "kokon",
+    "krita-ai-diffusion",
+    "mix-studio",
+    "modly",
+    "nodetool",
+    "open-generative-ai",
+    "stability-matrix",
+    "stable-diffusion-forge",
+    "stableswarmui"
+  ],
+  "isair-jarvis": [
+    "jarvis",
+    "nuxiva"
+  ],
+  "izotope-nectar": [
+    "izotope-neoverb",
+    "izotope-ozone"
+  ],
+  "izotope-neoverb": [
+    "izotope-nectar"
+  ],
+  "izotope-ozone": [
+    "izotope-neoverb",
+    "izotope-rx",
+    "neural-amp-modeler"
+  ],
+  "izotope-rx": [
+    "audioghost-ai",
+    "izotope-nectar",
+    "izotope-ozone"
+  ],
+  "izwi": [
+    "mirli",
+    "parrot",
+    "transcriptionsuite",
+    "tts-webui"
+  ],
+  "jan": [
+    "5ire",
+    "alpaca",
+    "aqbot",
+    "arynwood-mcp",
+    "atomic-chat",
+    "boltai",
+    "chatwise",
+    "cove",
+    "deepchat",
+    "dive",
+    "docker-model-runner",
+    "draggy",
+    "ekorbia",
+    "enchanted",
+    "ensu",
+    "erudi",
+    "friedrichai",
+    "gpt4all",
+    "greencube",
+    "hanoki",
+    "hilbertraum",
+    "hob",
+    "hollama",
+    "iimagine-desktop",
+    "indie-ingenuity-compass",
+    "joanium",
+    "kai-9000",
+    "llama-app",
+    "lm-studio",
+    "locally-uncensored",
+    "lumabrowser",
+    "metalmind",
+    "msty",
+    "nativ",
+    "nekko-agent",
+    "newelle",
+    "nosignal-ai",
+    "osaurus",
+    "outlier",
+    "pinokio",
+    "plinth",
+    "qube",
+    "quo",
+    "recursechat",
+    "selene",
+    "spiritbox-ultimate",
+    "toshllm",
+    "turbollm",
+    "typingmind",
+    "uniquechat",
+    "verzeta-studio",
+    "vortelio",
+    "witsy",
+    "ypipe",
+    "zeraix",
+    "zero1llm"
+  ],
+  "jarvis": [
+    "cognira",
+    "home-assistant-assist",
+    "joplin-ai",
+    "keeploop",
+    "localmcp",
+    "nvidia-g-assist",
+    "openvoiceos",
+    "raycast"
+  ],
+  "kady": [
+    "openresearch"
+  ],
+  "kangaroo": [
+    "sqlbot"
+  ],
+  "karakeep": [
+    "atomic",
+    "blinko",
+    "feeds-fun",
+    "grimoire",
+    "linkwarden",
+    "photoprism",
+    "pixlstash",
+    "starcat",
+    "surf",
+    "translate-books-with-llms"
+  ],
+  "kerlig": [
+    "beetroot",
+    "cotabby",
+    "grux-ai",
+    "lexicon"
+  ],
+  "kernelai": [
+    "lelau",
+    "mura",
+    "pastura",
+    "privacy-ai"
+  ],
+  "kestra": [
+    "archon"
+  ],
+  "khoj": [
+    "agentic-inbox",
+    "ai-notebook",
+    "anythingllm",
+    "atomic",
+    "atomic-bot",
+    "cognira",
+    "dayflow",
+    "exprism",
+    "gno",
+    "hyperlink-nexa",
+    "localghost",
+    "locul",
+    "nekoni",
+    "nextcloud-assistant",
+    "odysseus",
+    "open-assistant",
+    "open-paper",
+    "ownpilot",
+    "papersgpt",
+    "privategpt",
+    "qmd",
+    "quivr",
+    "second-me",
+    "sidekick",
+    "siyuan",
+    "surf",
+    "surfsense",
+    "translate-books-with-llms"
+  ],
+  "kiln": [
+    "appfl",
+    "axolotl",
+    "chainforge",
+    "dashai",
+    "holaos",
+    "label-studio",
+    "mlflow",
+    "promptfoo",
+    "sdmetrics"
+  ],
+  "kilo-code": [
+    "atlarix",
+    "devoxxgenie",
+    "frontman",
+    "inferpal",
+    "zoo-code"
+  ],
+  "kition": [
+    "next-ai-draw-io"
+  ],
+  "knownote": [
+    "local-ai-notes"
+  ],
+  "koboldcpp": [
+    "exllamav2",
+    "kindi",
+    "litert-lm",
+    "llamafile",
+    "lm-studio",
+    "magnitude",
+    "ocak",
+    "ollama",
+    "pagekin",
+    "project-maya",
+    "ramen",
+    "strata",
+    "tensorsharp",
+    "tierlm"
+  ],
+  "koharu": [
+    "manga-image-translator"
+  ],
+  "kong-gateway": [
+    "apipark"
+  ],
+  "kotaemon": [
+    "knownote",
+    "lilbee",
+    "maxkb",
+    "nosia",
+    "paperwise",
+    "stella",
+    "synaplan"
+  ],
+  "kruvo": [
+    "halo"
+  ],
+  "kserve": [
+    "cog",
+    "llm-d",
+    "llmkube",
+    "tensorflow-serving",
+    "triton-inference-server"
+  ],
+  "label-studio": [
+    "cvat",
+    "fiftyone",
+    "ilastik",
+    "labelme",
+    "lightning-pose"
+  ],
+  "labelme": [
+    "cellpose",
+    "cvat",
+    "fiftyone",
+    "ilastik",
+    "label-studio",
+    "lightning-pose",
+    "sleap"
+  ],
+  "langbot": [
+    "astrbot",
+    "mattermost-agents"
+  ],
+  "langchain": [
+    "atomic-agent",
+    "chroma",
+    "cognee",
+    "crewai",
+    "dify",
+    "dspy",
+    "firecrawl",
+    "flowise",
+    "genkit",
+    "haystack",
+    "langgraph",
+    "letta",
+    "litellm",
+    "llamaindex",
+    "microsoft-agent-framework",
+    "n8n",
+    "pydantic-ai",
+    "qdrant",
+    "semantic-kernel",
+    "superagi"
+  ],
+  "langchain-chatchat": [
+    "self-hosted-ai-starter-kit"
+  ],
+  "langflow": [
+    "activepieces",
+    "babyagi",
+    "chainforge",
+    "flowise",
+    "inkeep-agents",
+    "loors",
+    "openrag"
+  ],
+  "langfuse": [
+    "chainforge",
+    "claude-devtools",
+    "future-agi",
+    "garak",
+    "helicone",
+    "kiln",
+    "langwatch",
+    "mission-control",
+    "mlflow",
+    "openlit",
+    "opik",
+    "phoenix",
+    "plano",
+    "promptfoo",
+    "torrix"
+  ],
+  "langgraph": [
+    "agno",
+    "autogpt",
+    "babyagi",
+    "camel",
+    "letta",
+    "mastra",
+    "metagpt",
+    "microsoft-agent-framework",
+    "open-multi-agent",
+    "semantic-kernel",
+    "taskweaver"
+  ],
+  "lastbrowser": [
+    "browseros",
+    "nanobrowser"
+  ],
+  "layla": [
+    "anythingllm-mobile",
+    "chapper",
+    "laria",
+    "liquid-apollo",
+    "llm-farm",
+    "llm-hub",
+    "localai-apexcreator",
+    "ollama-local-ai",
+    "ollitert",
+    "paios",
+    "private-ai-models",
+    "private-llm",
+    "rikkahub",
+    "tokforge",
+    "toolneuron"
+  ],
+  "lekh-ai": [
+    "colloqio"
+  ],
+  "lemonade": [
+    "alzeo",
+    "dreamserver",
+    "fastflowlm",
+    "geniex",
+    "janus",
+    "llamactl",
+    "llamastash",
+    "magnitude",
+    "ocak"
+  ],
+  "leon-ai": [
+    "agent-zero",
+    "lexora",
+    "nextcloud-assistant",
+    "open-assistant",
+    "ownpilot",
+    "phoneclaw",
+    "remiai"
+  ],
+  "letta": [
+    "bitterbot",
+    "claude-mem",
+    "hindsight",
+    "leon-ai",
+    "mem0",
+    "memanto",
+    "memmachine",
+    "memmy-agent",
+    "memos",
+    "memu",
+    "palace",
+    "semantica",
+    "superagi",
+    "wake"
+  ],
+  "lexicon": [
+    "reply-better-ai"
+  ],
+  "librechat": [
+    "chatz",
+    "deeix-chat",
+    "eidon-ai",
+    "h2ogpt",
+    "libre-webui",
+    "lollms-webui",
+    "obscurify",
+    "odysseus",
+    "openclient",
+    "oriveo",
+    "taskyon"
+  ],
+  "libredb-studio": [
+    "chat2db",
+    "grist",
+    "wren-ai"
+  ],
+  "librephotos": [
+    "digikam",
+    "lumio",
+    "meme-search",
+    "photonix",
+    "pictaria-server",
+    "trailsnap"
+  ],
+  "libretranslate": [
+    "argos-translate",
+    "dodari",
+    "easydict",
+    "gamestringer",
+    "immersive-translate",
+    "kaman-ai-translator",
+    "kiss-translator",
+    "koharu",
+    "lingarr",
+    "lunatranslator",
+    "pdfmathtranslate",
+    "pdfmathtranslate-next",
+    "qtranslate",
+    "read-frog",
+    "rikai-translate",
+    "rssbox",
+    "stranslate",
+    "translate-it"
+  ],
+  "lightnvr": [
+    "mibee-nvr"
+  ],
+  "lingarr": [
+    "gamestringer"
+  ],
+  "linguister": [
+    "easydict",
+    "gptlocalhost",
+    "kiss-translator",
+    "lumina",
+    "read-frog"
+  ],
+  "linkwarden": [
+    "feeds-fun",
+    "grimoire",
+    "karakeep"
+  ],
+  "liquid-apollo": [
+    "solair-ai"
+  ],
+  "litellm": [
+    "agentgateway",
+    "aiclient2api",
+    "aiursoft-ollama-gateway",
+    "bifrost",
+    "cc-switch",
+    "clawrouter",
+    "deeix-chat",
+    "experiential",
+    "gomodel",
+    "hermes-router",
+    "higress",
+    "inference-gateway",
+    "kong-gateway",
+    "llama-swap",
+    "llm-fw",
+    "llm-router",
+    "llmkube",
+    "lunargate",
+    "manifest-llm-gateway",
+    "marbor",
+    "new-api",
+    "obot",
+    "olla",
+    "opencodex",
+    "openllm",
+    "orbit",
+    "plano",
+    "torrix",
+    "vllm-semantic-router"
+  ],
+  "litgpt": [
+    "colossalai",
+    "deepspeed"
+  ],
+  "little-coder": [
+    "pi-coding-agent"
+  ],
+  "llama-cpp": [
+    "basalt",
+    "cactus",
+    "docker-model-runner",
+    "exllamav2",
+    "fastflowlm",
+    "flyx",
+    "kindi",
+    "koboldcpp",
+    "litert-lm",
+    "llamactl",
+    "llamafile",
+    "localai",
+    "lucebox",
+    "mlc-llm",
+    "mlx-lm",
+    "netron",
+    "ollama",
+    "openvino",
+    "ramen",
+    "runanywhere",
+    "sglang",
+    "shimmy",
+    "splash",
+    "strata",
+    "tensorrt-llm",
+    "vllm",
+    "webllm"
+  ],
+  "llama-factory": [
+    "appfl",
+    "axolotl",
+    "dashai",
+    "deepspeed",
+    "h2o-llm-studio",
+    "kiln",
+    "label-studio",
+    "litgpt",
+    "lorax",
+    "ludwig",
+    "onetrainer",
+    "songe",
+    "soup"
+  ],
+  "llama-swap": [
+    "janus",
+    "kronk",
+    "llamactl",
+    "llamastash",
+    "paddler"
+  ],
+  "llamafile": [
+    "omlx",
+    "ramalama"
+  ],
+  "llamaindex": [
+    "chroma",
+    "cocoindex",
+    "cognee",
+    "crewai",
+    "dify",
+    "dspy",
+    "flowise",
+    "haystack",
+    "langchain",
+    "langchain-chatchat",
+    "langflow",
+    "longmemory",
+    "privategpt",
+    "qdrant",
+    "ragflow",
+    "semantic-kernel",
+    "txtai"
+  ],
+  "llamatik": [
+    "cactus",
+    "runanywhere"
+  ],
+  "llava": [
+    "idefics",
+    "pixlstash"
+  ],
+  "llm-d": [
+    "lmcache"
+  ],
+  "llm-farm": [
+    "anythingllm-mobile",
+    "chapper",
+    "layla",
+    "private-llm",
+    "rikkahub"
+  ],
+  "llm-fw": [
+    "ollaya",
+    "pasteguard",
+    "skillspector"
+  ],
+  "llm-hub": [
+    "lelau",
+    "llm-studio-go",
+    "lm-playground",
+    "secret-ai",
+    "tokforge"
+  ],
+  "llm-router": [
+    "new-api",
+    "opencodex",
+    "vllm-semantic-router"
+  ],
+  "llm-vision": [
+    "blue-iris",
+    "frigate",
+    "keystone",
+    "nurby"
+  ],
+  "llmfit": [
+    "holaos",
+    "llm-radar"
+  ],
+  "llmkube": [
+    "holmesgpt",
+    "llm-d"
+  ],
+  "lm-mini": [
+    "compactifai-app",
+    "frankly-ai",
+    "haplo-ai",
+    "nekoni",
+    "phantasm",
+    "reins"
+  ],
+  "lm-playground": [
+    "localmind"
+  ],
+  "lm-studio": [
+    "amd-gaia",
+    "arynwood-mcp",
+    "atomic-chat",
+    "chatwise",
+    "cove",
+    "draggy",
+    "foundry-local",
+    "friedrichai",
+    "gpt4all",
+    "gpustack",
+    "hanoki",
+    "haplo-ai",
+    "hob",
+    "hyperlink-nexa",
+    "iimagine-desktop",
+    "inferencer",
+    "jan",
+    "janus",
+    "koboldcpp",
+    "lemonade",
+    "llama-app",
+    "llama-cpp",
+    "llamafile",
+    "llmfit",
+    "lumabrowser",
+    "metalmind",
+    "mlc-chat",
+    "mlx-studio",
+    "msty",
+    "mtplx",
+    "nativ",
+    "nekko-agent",
+    "netron",
+    "newelle",
+    "ollama",
+    "ollama-vision-models",
+    "omlx",
+    "osaurus",
+    "outlier",
+    "plinth",
+    "qube",
+    "quo",
+    "ramen",
+    "rapid-mlx",
+    "spiritbox-ultimate",
+    "tierlm",
+    "toshllm",
+    "turbollm",
+    "uniquechat",
+    "verdict",
+    "vllm",
+    "vortelio",
+    "zeraix",
+    "zero1llm"
+  ],
+  "lmdeploy": [
+    "candle-vllm",
+    "ctranslate2",
+    "dynamo",
+    "kserve",
+    "lorax",
+    "openvino",
+    "openvino-model-server",
+    "shimmy",
+    "turbo-fieldfare",
+    "vllm-omni"
+  ],
+  "lobechat": [
+    "deeix-chat",
+    "obscurify"
+  ],
+  "lobsterai": [
+    "octop",
+    "openagent"
+  ],
+  "local-ai-chat-pocket": [
+    "localmindai"
+  ],
+  "local-ai-mail": [
+    "inbox-zero",
+    "inboxly",
+    "reactive-resume"
+  ],
+  "local-deep-research": [
+    "aipoch-open-science",
+    "commonplace",
+    "deerflow",
+    "farfalle",
+    "gpt-researcher",
+    "kady",
+    "morphic",
+    "open-science-desktop",
+    "openresearch",
+    "searxng",
+    "trendradar",
+    "vibe-research",
+    "web-search-mcp"
+  ],
+  "local-operator": [
+    "browser-use",
+    "nanobrowser",
+    "openadapt",
+    "phone-harness",
+    "sentient-os",
+    "tabpilot"
+  ],
+  "localai": [
+    "aiclient2api",
+    "airunner",
+    "litellm",
+    "ollama",
+    "openllm"
+  ],
+  "localbrief": [
+    "scribekit",
+    "thoth-ai-scribe"
+  ],
+  "localdive": [
+    "peekaboo",
+    "usecomputer",
+    "vegaflow"
+  ],
+  "localghost": [
+    "nekoni",
+    "nuxiva",
+    "zeno"
+  ],
+  "locally-ai": [
+    "aigoodbye",
+    "arbiter",
+    "askbotty",
+    "cabin-ai",
+    "cloak-local-ai",
+    "colloqio",
+    "compass-local-ai",
+    "dontkeep",
+    "ensu",
+    "fullmoon",
+    "google-ai-edge-gallery",
+    "kernelai",
+    "l3m",
+    "lekh-ai",
+    "lemolm",
+    "llm-farm",
+    "llm-studio-go",
+    "lm-mini",
+    "local-ai-chat-pocket",
+    "localmee",
+    "localmindai",
+    "loci-ai",
+    "m1k3",
+    "mlxhub",
+    "mollama",
+    "mortise",
+    "mura",
+    "nodal",
+    "noema",
+    "offlinegpt",
+    "on-device-ai-translator",
+    "oscilla",
+    "pocket-ai",
+    "pocketpal-ai",
+    "privacy-ai",
+    "private-llm",
+    "reins",
+    "rwkv-app",
+    "ygor"
+  ],
+  "locally-uncensored": [
+    "hilbertraum",
+    "openmontage",
+    "synfu"
+  ],
+  "localmcp": [
+    "bankmcp",
+    "keeploop",
+    "mcphub",
+    "toolhive"
+  ],
+  "localmind": [
+    "localmindai"
+  ],
+  "localsr": [
+    "avclabs-photo-enhancer",
+    "nextgenup",
+    "rembg",
+    "topaz-video",
+    "upscayl"
+  ],
+  "localtext2voice": [
+    "heard",
+    "mirli",
+    "sandbook"
+  ],
+  "loci-ai": [
+    "arbiter",
+    "backyard-ai",
+    "chatty-mini",
+    "google-ai-edge-gallery",
+    "jarvis",
+    "locally-ai",
+    "off-grid-ai",
+    "pocketpal-ai"
+  ],
+  "locul": [
+    "memmy-agent"
+  ],
+  "logseq": [
+    "affine",
+    "appflowy",
+    "hillnote",
+    "kuku",
+    "memex",
+    "notediscovery",
+    "notegen",
+    "qownnotes",
+    "siyuan",
+    "solomd",
+    "trilium-notes"
+  ],
+  "logseq-copilot": [
+    "blinko",
+    "siyuan"
+  ],
+  "longmemory": [
+    "captain-memo",
+    "claude-mem",
+    "memmy-agent",
+    "palace",
+    "pathrule",
+    "remembra",
+    "specstory",
+    "total-agent-memory"
+  ],
+  "lorax": [
+    "candle-vllm",
+    "mlx-serve",
+    "mlxcel",
+    "vllm-mlx"
+  ],
+  "ltx-desktop": [
+    "iv-studio",
+    "phasyn-studio"
+  ],
+  "lucebox": [
+    "strata"
+  ],
+  "luminar-neo": [
+    "calibraw",
+    "radiant-photo",
+    "rapidraw",
+    "rembrandt"
+  ],
+  "lunatranslator": [
+    "click-n-translate"
+  ],
+  "lyonesse": [
+    "thoth-ai-scribe"
+  ],
+  "macparakeet": [
+    "autodoc",
+    "dicta-actnow",
+    "hex",
+    "localbrief",
+    "murmure",
+    "tonguetype",
+    "yap-dictation"
+  ],
+  "macwhisper": [
+    "aiko",
+    "anarlog",
+    "aquavoice",
+    "biscotti",
+    "buzz-captions",
+    "captionshaper",
+    "fluidvoice",
+    "funclip",
+    "handy",
+    "humla",
+    "hyperwhisper",
+    "izwi",
+    "lyonesse",
+    "meetily",
+    "ondia",
+    "openwhispr",
+    "plainsay",
+    "private-transcriber",
+    "sablate",
+    "shiyin",
+    "sprich",
+    "subtitle-edit",
+    "transcriptionsuite",
+    "typewhisper",
+    "univocal",
+    "vibe-transcribe",
+    "vocatim",
+    "weesper-neon-flow",
+    "weesper-transcribe",
+    "whisper-mate",
+    "whisper-notes",
+    "whispy",
+    "willow-inference-server"
+  ],
+  "maid": [
+    "anythingllm-mobile",
+    "blorple",
+    "chapper",
+    "layla",
+    "llm-farm",
+    "ollama-local-ai",
+    "private-ai-models",
+    "private-llm",
+    "private-mind",
+    "rikkahub",
+    "tina",
+    "toolneuron"
+  ],
+  "manifest-llm-gateway": [
+    "gomodel"
+  ],
+  "marker": [
+    "docling",
+    "kraken",
+    "mineru",
+    "nutrient",
+    "paddleocr",
+    "papyrus",
+    "pdf-craft",
+    "rapidocr",
+    "readanydoc",
+    "unstract",
+    "unstructured",
+    "xberg"
+  ],
+  "mastra": [
+    "open-multi-agent"
+  ],
+  "mattermost-agents": [
+    "discourse-ai"
+  ],
+  "maxkb": [
+    "bisheng",
+    "fastgpt",
+    "langchain-chatchat",
+    "onyx",
+    "pandawiki",
+    "ruoyi-ai",
+    "vane",
+    "weknora"
+  ],
+  "maxun": [
+    "crawl4ai"
+  ],
+  "mcphub": [
+    "toolhive"
+  ],
+  "media-search": [
+    "digup",
+    "meme-search",
+    "refto"
+  ],
+  "meetily": [
+    "aloe-scribe",
+    "anarlog",
+    "audioscript",
+    "autodoc",
+    "basil",
+    "biscotti",
+    "cicada",
+    "clearminutes",
+    "delive",
+    "diariz",
+    "dicta-actnow",
+    "doodlenote",
+    "hex",
+    "humla",
+    "localbrief",
+    "loyal-ai",
+    "lyonesse",
+    "meeting-transcriber",
+    "meetini",
+    "minutes",
+    "muesli",
+    "nomily",
+    "note67",
+    "openoats",
+    "openscribe",
+    "perfect-memory",
+    "phorminx",
+    "riffado",
+    "scrieb",
+    "stenoai",
+    "transcribe-offline",
+    "transcriptionsuite",
+    "vexa",
+    "wafflenote",
+    "whisperstream",
+    "yogurt"
+  ],
+  "meeting-transcriber": [
+    "biscotti",
+    "shiyin",
+    "talat"
+  ],
+  "meetini": [
+    "diariz",
+    "wafflenote"
+  ],
+  "mem0": [
+    "everos",
+    "memmachine",
+    "reme",
+    "superlocalmemory",
+    "uteke",
+    "wenlan"
+  ],
+  "memanto": [
+    "memu"
+  ],
+  "memmy-agent": [
+    "memos"
+  ],
+  "memo-ai": [
+    "viska"
+  ],
+  "memoryai": [
+    "caelum",
+    "castmates"
+  ],
+  "microsoft-agent-framework": [
+    "autogen",
+    "langgraph",
+    "semantic-kernel"
+  ],
+  "milvus": [
+    "faiss",
+    "qdrant",
+    "vespa",
+    "weaviate"
+  ],
+  "mindroom": [
+    "pibot",
+    "tater"
+  ],
+  "mineru": [
+    "docling",
+    "docling-studio",
+    "marker",
+    "nutrient",
+    "ocrmypdf",
+    "paddleocr",
+    "pdf-craft",
+    "rapidocr",
+    "readanydoc",
+    "unstructured",
+    "xberg"
+  ],
+  "minutes": [
+    "aloe-scribe",
+    "claude-real-video",
+    "clearminutes",
+    "doodlenote",
+    "note67",
+    "openscribe",
+    "sokuji",
+    "stenoai",
+    "thunai-edge"
+  ],
+  "miosub": [
+    "transub"
+  ],
+  "mirobody": [
+    "openmed"
+  ],
+  "mission-control": [
+    "codeburn",
+    "kibitz",
+    "munder-difflin",
+    "my-virtual-office",
+    "octipus",
+    "openmausbot",
+    "ralph-tui"
+  ],
+  "mlc-chat": [
+    "blorple",
+    "fullmoon",
+    "idefics",
+    "ollitert",
+    "private-mind",
+    "runanywhere",
+    "rwkv-app"
+  ],
+  "mlc-llm": [
+    "runanywhere",
+    "webllm"
+  ],
+  "mlflow": [
+    "phoenix"
+  ],
+  "mlx-audio": [
+    "audiosmith",
+    "heard",
+    "murmur",
+    "vocello"
+  ],
+  "mlx-lm": [
+    "mlx-serve",
+    "omlx",
+    "swiftlm",
+    "unsloth"
+  ],
+  "mlx-serve": [
+    "omlx",
+    "verdict"
+  ],
+  "mlx-studio": [
+    "metalmind"
+  ],
+  "mlxcel": [
+    "mlx-studio",
+    "verdict",
+    "vllm-mlx"
+  ],
+  "modly": [
+    "lichtfeld-studio"
+  ],
+  "moltis": [
+    "agenvoy",
+    "mindroom",
+    "nono",
+    "zeroclaw"
+  ],
+  "moneyprinterturbo": [
+    "arcreel",
+    "localminidrama"
+  ],
+  "morphic": [
+    "farfalle"
+  ],
+  "msty": [
+    "alpaca",
+    "aqbot",
+    "arynwood-mcp",
+    "boltai",
+    "brainsoup",
+    "chatwise",
+    "cogitae",
+    "cove",
+    "ekorbia",
+    "enchanted",
+    "erudi",
+    "gpt4all",
+    "greencube",
+    "hollama",
+    "jan",
+    "joanium",
+    "kai-9000",
+    "libre-webui",
+    "nekko-agent",
+    "odysseus",
+    "openclient",
+    "oriveo",
+    "quo",
+    "radostllm",
+    "recursechat",
+    "sidekick",
+    "typingmind",
+    "verzeta-studio",
+    "zero1llm"
+  ],
+  "msty-go": [
+    "enchanted",
+    "phoneclaw",
+    "pinvou-agent",
+    "zeno"
+  ],
+  "muesli": [
+    "meeting-transcriber",
+    "yogurt"
+  ],
+  "multica": [
+    "agentic-inbox",
+    "bloks",
+    "codeg",
+    "munder-difflin",
+    "octipus",
+    "openmausbot",
+    "paca",
+    "tecadrisebot",
+    "web-search-mcp"
+  ],
+  "munder-difflin": [
+    "my-virtual-office"
+  ],
+  "murmur": [
+    "remiqora",
+    "subwave"
+  ],
+  "murmure": [
+    "dictivo",
+    "voicetypr"
+  ],
+  "myagents": [
+    "bloks",
+    "brainsoup",
+    "orca",
+    "paperclip",
+    "valo"
+  ],
+  "mylio-photos": [
+    "excire-foto",
+    "photomator"
+  ],
+  "n8n": [
+    "activepieces",
+    "agenta",
+    "baserow",
+    "budibase",
+    "dagu",
+    "flowise",
+    "hexabot",
+    "kestra",
+    "langbot",
+    "langflow",
+    "lonelynathan",
+    "loors",
+    "nocobase",
+    "observer-ai",
+    "openclaw",
+    "self-hosted-ai-starter-kit",
+    "sim",
+    "tale",
+    "tooljet",
+    "typebot",
+    "windmill"
+  ],
+  "nanobot": [
+    "agentic-inbox",
+    "agenvoy",
+    "astrbot",
+    "cowagent",
+    "home-generative-agent",
+    "jenny",
+    "keeploop",
+    "local-operator",
+    "localmcp",
+    "mission-control",
+    "moltis",
+    "nanoclaw",
+    "nullclaw",
+    "openagent",
+    "openhuman",
+    "parlor",
+    "picoclaw",
+    "web-search-mcp"
+  ],
+  "nanobrowser": [
+    "brave-leo",
+    "browser-mcp",
+    "browser-use",
+    "lumabrowser",
+    "nativemind",
+    "pagegrok",
+    "skyvern",
+    "tabpilot",
+    "tandem-browser",
+    "webbrain"
+  ],
+  "nanoclaw": [
+    "kwant",
+    "nono"
+  ],
+  "nativemind": [
+    "brave-leo"
+  ],
+  "neural-amp-modeler": [
+    "neuralnote",
+    "openutau"
+  ],
+  "new-api": [
+    "apipark",
+    "hermes-router",
+    "manifest-llm-gateway"
+  ],
+  "newelle": [
+    "aqbot"
+  ],
+  "next-ai-draw-io": [
+    "openflowkit",
+    "penecho"
+  ],
+  "nocobase": [
+    "budibase",
+    "tooljet",
+    "usertour"
+  ],
+  "noema": [
+    "ai-on-device",
+    "aigoodbye",
+    "on-device-ai",
+    "solair-ai",
+    "ygor"
+  ],
+  "note-companion": [
+    "smart-second-brain"
+  ],
+  "note67": [
+    "phorminx"
+  ],
+  "notegen": [
+    "flymd"
+  ],
+  "notely-voice": [
+    "dictate-keyboard",
+    "futo-voice-input",
+    "ultrajournal",
+    "viska",
+    "vocatim"
+  ],
+  "nutrient": [
+    "docling",
+    "marker",
+    "mineru",
+    "omit-redact",
+    "opendataloader-pdf"
+  ],
+  "ocrmypdf": [
+    "kraken",
+    "rapidocr",
+    "snow-shot"
+  ],
+  "octop": [
+    "octipus",
+    "taos"
+  ],
+  "odysseus": [
+    "capka",
+    "eidon-ai",
+    "lexora",
+    "linger",
+    "localghost",
+    "localmcp",
+    "nekoni",
+    "open-assistant",
+    "remiai"
+  ],
+  "off-grid-ai": [
+    "kernelai",
+    "local-ai-geetmark",
+    "on-device-llm",
+    "paios",
+    "pocketbot",
+    "solair-ai"
+  ],
+  "olares": [
+    "1panel"
+  ],
+  "oleafly": [
+    "genoffice",
+    "onlyoffice-docs",
+    "reactive-resume"
+  ],
+  "olla": [
+    "agentgateway",
+    "bifrost",
+    "higress",
+    "llama-swap",
+    "manifest-llm-gateway",
+    "new-api",
+    "vllm-semantic-router"
+  ],
+  "ollama": [
+    "airunner",
+    "amd-gaia",
+    "apfel",
+    "claude-code-local",
+    "docker-model-runner",
+    "exllamav2",
+    "foundry-local",
+    "geniex",
+    "gpustack",
+    "haplo-ai",
+    "holaos",
+    "janus",
+    "kindi",
+    "koboldcpp",
+    "kronk",
+    "lemonade",
+    "lingarr",
+    "llama-app",
+    "llama-cpp",
+    "llama-factory",
+    "llama-swap",
+    "llamactl",
+    "llamafile",
+    "llm-vision",
+    "llmfit",
+    "lm-studio",
+    "localai",
+    "mlc-chat",
+    "mlc-llm",
+    "mlx-lm",
+    "mlx-serve",
+    "mtplx",
+    "nativ",
+    "netron",
+    "ocak",
+    "ollaya",
+    "osaurus",
+    "plinth",
+    "project-maya",
+    "ramalama",
+    "ramen",
+    "rapid-mlx",
+    "sglang",
+    "shimmy",
+    "strata",
+    "swiftlm",
+    "tensorsharp",
+    "tierlm",
+    "toshllm",
+    "turbo-fieldfare",
+    "turbollm",
+    "uniquechat",
+    "unsloth",
+    "verdict",
+    "vllm",
+    "vortelio",
+    "webllm",
+    "ypipe"
+  ],
+  "ollama-vision-models": [
+    "pixlstash"
+  ],
+  "ollitert": [
+    "chaterminal",
+    "litert-lm"
+  ],
+  "omit-redact": [
+    "openmed",
+    "pasteguard"
+  ],
+  "omlx": [
+    "claude-code-local",
+    "inferencer",
+    "mlx-serve",
+    "mlx-studio",
+    "mlxcel",
+    "mtplx",
+    "nativ",
+    "pmetal",
+    "rapid-mlx",
+    "splash",
+    "swiftlm",
+    "vllm-mlx"
+  ],
+  "on-device-ai-translator": [
+    "argos-translate",
+    "immersive-translate",
+    "libretranslate",
+    "linguister",
+    "rikai-translate"
+  ],
+  "on1-photo-raw": [
+    "darktable",
+    "rapidraw",
+    "rembrandt"
+  ],
+  "onlyoffice-docs": [
+    "gptlocalhost",
+    "ranuts-document"
+  ],
+  "onyx": [
+    "bionic-gpt",
+    "capka",
+    "doc-haus",
+    "docsgpt",
+    "farfalle",
+    "karakeep",
+    "local-deep-research",
+    "lollms-webui",
+    "mattermost-agents",
+    "morphik-core",
+    "nextcloud-assistant",
+    "openclaw",
+    "pandawiki",
+    "pipeshub",
+    "privategpt",
+    "qmd",
+    "stella",
+    "synaplan",
+    "vane",
+    "zettabrain-rag"
+  ],
+  "opcode": [
+    "archon",
+    "claude-command-center",
+    "claude-devtools",
+    "cloud-cli",
+    "codeg",
+    "kibitz",
+    "martinloop",
+    "specstory"
+  ],
+  "open-design": [
+    "algernon",
+    "oh-my-ppt"
+  ],
+  "open-interpreter": [
+    "agenticseek",
+    "atomic-agent",
+    "bambooai",
+    "browser-use",
+    "cua",
+    "deskdive",
+    "goose",
+    "kruvo",
+    "local-operator",
+    "multica",
+    "nanobot",
+    "openadapt",
+    "openclaw",
+    "openskydive",
+    "openwork",
+    "peekaboo",
+    "phone-harness",
+    "phoneclaw",
+    "skales"
+  ],
+  "open-llm-vtuber": [
+    "airi",
+    "pocket-tank",
+    "super-agent-party",
+    "utsuwa",
+    "voxta",
+    "wingman-ai"
+  ],
+  "open-notebook": [
+    "ai-notebook",
+    "better-vault",
+    "deeptutor",
+    "kady",
+    "knovum",
+    "knownote",
+    "kotaemon",
+    "learnharness",
+    "openmaic",
+    "sourceweft",
+    "stella",
+    "synthadoc"
+  ],
+  "open-science-desktop": [
+    "aipoch-open-science",
+    "oleafly"
+  ],
+  "open-webui": [
+    "bionic-gpt",
+    "boltai",
+    "capka",
+    "chatz",
+    "deeix-chat",
+    "eidon-ai",
+    "ekorbia",
+    "enchanted",
+    "gpt4all",
+    "h2ogpt",
+    "jan",
+    "khoj",
+    "librechat",
+    "locally-uncensored",
+    "lollms-webui",
+    "mattermost-agents",
+    "msty",
+    "obscurify",
+    "odysseus",
+    "olares",
+    "overtchat",
+    "privategpt",
+    "rikkahub",
+    "second-me",
+    "synaplan",
+    "taskyon",
+    "uniquechat"
+  ],
+  "open-wispr": [
+    "arara-voice",
+    "voxkey",
+    "writher"
+  ],
+  "openadapt": [
+    "peekaboo"
+  ],
+  "openagent": [
+    "agenvoy",
+    "mindroom"
+  ],
+  "openai-edge-tts": [
+    "heard"
+  ],
+  "openchamber": [
+    "joebro",
+    "openbot"
+  ],
+  "openchatcut": [
+    "baocut",
+    "claude-real-video",
+    "concat",
+    "davinci-resolve-studio",
+    "fablecut",
+    "hyperframes",
+    "kdenlive",
+    "moneyprinterturbo",
+    "openscreen",
+    "shotcut"
+  ],
+  "openclaw": [
+    "agenta",
+    "aiden",
+    "atomic-bot",
+    "avibe",
+    "bitterbot",
+    "coil",
+    "deskdive",
+    "frona",
+    "hermes-desktop",
+    "jenny",
+    "kai-9000",
+    "librefang",
+    "linger",
+    "local-by-base-compute",
+    "mercury-agent",
+    "nanoclaw",
+    "observer-ai",
+    "octop",
+    "olares",
+    "openhuman",
+    "openskydive",
+    "ownai",
+    "paperclip",
+    "personalclaw",
+    "pibot",
+    "picoclaw",
+    "remiai",
+    "seekerclaw",
+    "skales",
+    "tale",
+    "taskuary",
+    "turnstone"
+  ],
+  "opencode": [
+    "autohand-code",
+    "codecompanion-nvim",
+    "codepilot",
+    "codewhale",
+    "codex-cli",
+    "crush",
+    "devo",
+    "dodaios",
+    "draggy",
+    "eca",
+    "ecc",
+    "frontman",
+    "github-copilot-cli-local",
+    "gptme",
+    "holmesgpt",
+    "jcode",
+    "kun",
+    "lithe",
+    "loors",
+    "martinloop",
+    "mercury-cli",
+    "mindfs",
+    "munder-difflin",
+    "nanocoder",
+    "oh-my-pi",
+    "openbitfun",
+    "openchamber",
+    "openjet",
+    "openwork",
+    "orca",
+    "pi-coding-agent",
+    "pi-desktop",
+    "ralph-tui",
+    "repomix",
+    "sillage",
+    "t3-code",
+    "terax",
+    "thclaws",
+    "void",
+    "zoo-code"
+  ],
+  "opencodereview": [
+    "roborev"
+  ],
+  "opendataloader-pdf": [
+    "docling",
+    "docling-studio",
+    "marker",
+    "mineru",
+    "nutrient",
+    "readanydoc",
+    "unstract",
+    "unstructured",
+    "xberg"
+  ],
+  "openhands": [
+    "agenticseek",
+    "aiden",
+    "aider",
+    "atomic-agent",
+    "blackbox-ai",
+    "bolt-diy",
+    "crush",
+    "deerflow",
+    "goose",
+    "gpt-engineer",
+    "helix",
+    "little-coder",
+    "mission-control",
+    "open-interpreter",
+    "openbitfun",
+    "opencode",
+    "orbi",
+    "paca",
+    "pr-agent"
+  ],
+  "openhuman": [
+    "personalclaw"
+  ],
+  "openllm": [
+    "cog",
+    "litert-lm",
+    "tensorflow-serving"
+  ],
+  "openmaic": [
+    "deeptutor"
+  ],
+  "openmausbot": [
+    "halo",
+    "skales",
+    "tecadrisebot",
+    "valo"
+  ],
+  "openmed": [
+    "pasteguard"
+  ],
+  "openmontage": [
+    "fablecut",
+    "guaardvark",
+    "localminidrama",
+    "moneyprinterturbo",
+    "openshorts"
+  ],
+  "openoats": [
+    "meeting-transcriber"
+  ],
+  "openqodex": [
+    "code-review-graph",
+    "kodus",
+    "nox",
+    "opencodereview",
+    "roborev"
+  ],
+  "openrag": [
+    "morphik-core"
+  ],
+  "openscribe": [
+    "diariz",
+    "mirobody",
+    "opengym",
+    "openmed",
+    "scrieb"
+  ],
+  "openshorts": [
+    "autoclip",
+    "claude-real-video",
+    "moneyprinterturbo",
+    "reelsaw",
+    "short-video-factory",
+    "shotcut"
+  ],
+  "openvino": [
+    "ctranslate2",
+    "fastflowlm",
+    "roboflow-inference"
+  ],
+  "openvoiceos": [
+    "isair-jarvis",
+    "nuxiva"
+  ],
+  "openwhispr": [
+    "amical",
+    "audiobud",
+    "blitztext",
+    "blurt",
+    "chordvox",
+    "dictivo",
+    "dictus-desktop",
+    "freestyle",
+    "hex",
+    "hyprwhspr",
+    "keysay",
+    "opentypeless",
+    "openwhisper",
+    "sayit",
+    "speechpulse",
+    "talk-dat",
+    "vocalinux",
+    "voicebox",
+    "voquill",
+    "weesper-neon-flow",
+    "writher"
+  ],
+  "openwork": [
+    "abu",
+    "apache-maka",
+    "cowork-os",
+    "eigent",
+    "hermes-desktop",
+    "kruvo",
+    "orkas",
+    "paperclip",
+    "valo"
+  ],
+  "opik": [
+    "future-agi",
+    "helicone",
+    "langwatch",
+    "opencompass",
+    "openlit",
+    "phoenix"
+  ],
+  "orca": [
+    "atlas",
+    "cindy",
+    "cloud-cli",
+    "codeg",
+    "emdash",
+    "mindfs",
+    "opcode",
+    "penecho",
+    "rapr-ai",
+    "swarm-workspace-manager",
+    "t3-code",
+    "terax",
+    "valo",
+    "wake"
+  ],
+  "orcah-studio": [
+    "davinci-resolve-studio"
+  ],
+  "osaurus": [
+    "cogitae",
+    "inferencer",
+    "nativ",
+    "outlier"
+  ],
+  "oscilla": [
+    "local-ai-chat-pocket",
+    "mlxhub"
+  ],
+  "paddleocr": [
+    "kraken",
+    "scanly"
+  ],
+  "page-assist": [
+    "browseros",
+    "lastbrowser",
+    "nativemind",
+    "ollama-client",
+    "pagegrok",
+    "panelize",
+    "webbrain"
+  ],
+  "pagegrok": [
+    "ollama-client",
+    "panelize"
+  ],
+  "pajdo": [
+    "mirobody",
+    "opengym"
+  ],
+  "pandawiki": [
+    "next-wiki"
+  ],
+  "paperclip": [
+    "kwant",
+    "my-virtual-office",
+    "openwork",
+    "suparagent"
+  ],
+  "papersgpt": [
+    "kition",
+    "oleafly",
+    "open-paper",
+    "rag-assistant-for-zotero"
+  ],
+  "paperwise": [
+    "paperless-ngx",
+    "papra"
+  ],
+  "parrot": [
+    "univocal"
+  ],
+  "pcai-photo-retouch": [
+    "ente-photos",
+    "luminar-neo"
+  ],
+  "pdfmathtranslate": [
+    "dodari",
+    "manga-image-translator",
+    "pdfmathtranslate-next",
+    "ratica"
+  ],
+  "pearai": [
+    "cline",
+    "continue-dev",
+    "windsurf"
+  ],
+  "pentagi": [
+    "openhack",
+    "strix"
+  ],
+  "perfect-memory": [
+    "dayflow",
+    "meetini",
+    "screenmind",
+    "thunai-edge"
+  ],
+  "phantasm": [
+    "conduit"
+  ],
+  "phoenix": [
+    "future-agi",
+    "helicone",
+    "langwatch",
+    "openlit"
+  ],
+  "phone-harness": [
+    "defthand",
+    "mika"
+  ],
+  "phoneclaw": [
+    "defthand",
+    "jenny",
+    "mika",
+    "phone-harness",
+    "seekerclaw"
+  ],
+  "phosphene": [
+    "iv-studio"
+  ],
+  "photoprism": [
+    "acdsee-photo-studio-ultimate",
+    "digikam",
+    "excire-foto",
+    "facet",
+    "home-gallery",
+    "immich",
+    "librephotos",
+    "local-lens",
+    "lumio",
+    "mylio-photos",
+    "orcah-studio",
+    "photolife",
+    "photonix",
+    "photoview",
+    "pictopy",
+    "pixlstash",
+    "tonfotos",
+    "trailsnap"
+  ],
+  "photoview": [
+    "home-gallery",
+    "librephotos",
+    "lumio"
+  ],
+  "picoclaw": [
+    "home-generative-agent",
+    "moltis",
+    "nullclaw",
+    "seekerclaw",
+    "zeroclaw"
+  ],
+  "pinokio": [
+    "1panel",
+    "echobird",
+    "phasyn-studio",
+    "stability-matrix"
+  ],
+  "piper-tts": [
+    "localtext2voice",
+    "openai-edge-tts",
+    "parrot",
+    "vieneu-tts",
+    "willow-inference-server"
+  ],
+  "pixafind": [
+    "media-search",
+    "omni",
+    "refto",
+    "vostlinx"
+  ],
+  "pixelmator-pro": [
+    "radiant-photo"
+  ],
+  "pixlstash": [
+    "ai-file-sorter",
+    "ente-photos",
+    "facet",
+    "photoprism",
+    "pixafind"
+  ],
+  "plano": [
+    "agentgateway",
+    "aiursoft-ollama-gateway",
+    "clawrouter",
+    "higress",
+    "inference-gateway",
+    "litellm",
+    "llm-fw",
+    "llm-router",
+    "lunargate",
+    "marbor",
+    "olla"
+  ],
+  "pocket-ai": [
+    "lelau",
+    "privacy-ai"
+  ],
+  "pocketbot": [
+    "chocky",
+    "jenny",
+    "local-ai-huaxiaoman"
+  ],
+  "pocketpal-ai": [
+    "ai-on-device",
+    "anyllm",
+    "anythingllm-mobile",
+    "arbiter",
+    "askbotty",
+    "blorple",
+    "cabin-ai",
+    "caelum",
+    "castmates",
+    "chapper",
+    "chaterminal",
+    "chatty-mini",
+    "chocky",
+    "cloak-local-ai",
+    "commonplace",
+    "compactifai-app",
+    "compass-local-ai",
+    "dontkeep",
+    "ensu",
+    "frankly-ai",
+    "fullmoon",
+    "google-ai-edge-gallery",
+    "haplo-ai",
+    "honey-llm",
+    "kai-9000",
+    "kernelai",
+    "l3m",
+    "laria",
+    "layla",
+    "lekh-ai",
+    "lemolm",
+    "llamatik",
+    "llm-farm",
+    "llm-hub",
+    "llm-studio-go",
+    "lm-mini",
+    "lm-playground",
+    "local-ai-chat-pocket",
+    "local-ai-geetmark",
+    "local-ai-huaxiaoman",
+    "localmee",
+    "localmind",
+    "loci-ai",
+    "maid",
+    "memoryai",
+    "mlc-chat",
+    "mlxhub",
+    "mollama",
+    "mortise",
+    "mura",
+    "nobodywho-chat",
+    "nodal",
+    "noema",
+    "off-grid-ai",
+    "offlinegpt",
+    "ollama-local-ai",
+    "ollitert",
+    "on-device-ai-translator",
+    "on-device-llm",
+    "oscilla",
+    "paios",
+    "pocket-ai",
+    "pocket-tank",
+    "pocketbot",
+    "private-ai-models",
+    "private-llm",
+    "private-mind",
+    "ragondin",
+    "reins",
+    "resident",
+    "rikkahub",
+    "rwkv-app",
+    "secret-ai",
+    "seekerclaw",
+    "tokforge",
+    "vanta-client",
+    "ygor"
+  ],
+  "pr-agent": [
+    "code-review-graph",
+    "kodus",
+    "nox",
+    "opencodereview",
+    "openqodex",
+    "roborev"
+  ],
+  "presenton": [
+    "genoffice",
+    "next-ai-draw-io",
+    "oh-my-ppt",
+    "onlyoffice-docs",
+    "open-design",
+    "openmaic",
+    "penecho"
+  ],
+  "pretype": [
+    "cotabby",
+    "reply-better-ai"
+  ],
+  "private-llm": [
+    "ai-on-device",
+    "aigoodbye",
+    "anythingllm-mobile",
+    "arbiter",
+    "askbotty",
+    "cabin-ai",
+    "chapper",
+    "chatty-mini",
+    "chocky",
+    "cloak-local-ai",
+    "dontkeep",
+    "google-ai-edge-gallery",
+    "kernelai",
+    "layla",
+    "lekh-ai",
+    "liquid-apollo",
+    "llm-farm",
+    "llm-studio-go",
+    "local-ai-huaxiaoman",
+    "locally-ai",
+    "localmee",
+    "loci-ai",
+    "maid",
+    "mollama",
+    "mortise",
+    "noema",
+    "off-grid-ai",
+    "oscilla",
+    "pocket-ai",
+    "pocketbot",
+    "pocketpal-ai",
+    "ragondin",
+    "resident",
+    "rikkahub",
+    "solair-ai",
+    "vanta-client",
+    "ygor"
+  ],
+  "private-mind": [
+    "anyllm",
+    "caelum",
+    "castmates",
+    "chaterminal",
+    "compactifai-app",
+    "compass-local-ai",
+    "frankly-ai",
+    "fullmoon",
+    "haplo-ai",
+    "honey-llm",
+    "laria",
+    "lelau",
+    "llamatik",
+    "llm-hub",
+    "lm-mini",
+    "lm-playground",
+    "local-ai-chat-pocket",
+    "local-ai-geetmark",
+    "localmind",
+    "memoryai",
+    "mlxhub",
+    "mura",
+    "nobodywho-chat",
+    "on-device-ai-translator",
+    "on-device-llm",
+    "pastura",
+    "privacy-ai",
+    "secret-ai",
+    "tokforge"
+  ],
+  "privategpt": [
+    "anythingllm",
+    "h2ogpt",
+    "hyperlink-nexa",
+    "kotaemon",
+    "lilbee",
+    "nosia",
+    "onyx",
+    "orbit",
+    "presenton",
+    "quivr",
+    "return-editor",
+    "surfsense",
+    "zettabrain-rag"
+  ],
+  "promptfoo": [
+    "garak",
+    "ifixai",
+    "opencompass"
+  ],
+  "pydantic-ai": [
+    "agno",
+    "firecrawl",
+    "mastra"
+  ],
+  "pyvideotrans": [
+    "baocut",
+    "miosub",
+    "opencreator",
+    "pandrator",
+    "short-video-factory",
+    "smartsub",
+    "transub",
+    "videolingo"
+  ],
+  "qdrant": [
+    "faiss",
+    "falkordb",
+    "milvus",
+    "txtai",
+    "vespa",
+    "weaviate",
+    "xerj"
+  ],
+  "qmd": [
+    "autorag",
+    "digup",
+    "gno",
+    "omni",
+    "xerj"
+  ],
+  "qownnotes": [
+    "flymd",
+    "masscode",
+    "writeopia"
+  ],
+  "quivr": [
+    "anythingllm",
+    "hyperlink-nexa",
+    "ragflow"
+  ],
+  "qwenpaw": [
+    "astrbot",
+    "bitterbot",
+    "cindy",
+    "cowagent",
+    "lobsterai",
+    "mindroom",
+    "moltis",
+    "octop",
+    "openagent",
+    "ownpilot",
+    "super-agent-party",
+    "zeroclaw"
+  ],
+  "radiant-canvas": [
+    "diffusionbear"
+  ],
+  "radiant-photo": [
+    "calibraw"
+  ],
+  "ragflow": [
+    "anythingllm",
+    "kotaemon",
+    "langchain-chatchat",
+    "maxkb",
+    "morphik-core",
+    "openrag",
+    "pipeshub",
+    "ruoyi-ai",
+    "self-hosted-ai-starter-kit",
+    "weknora"
+  ],
+  "ramalama": [
+    "cog",
+    "kronk",
+    "llama-swap",
+    "llamastash"
+  ],
+  "rapid-mlx": [
+    "magnitude",
+    "mlx-serve",
+    "mlx-studio",
+    "mlxcel",
+    "swiftlm",
+    "vllm-mlx"
+  ],
+  "rapidocr": [
+    "scanly"
+  ],
+  "rapidraw": [
+    "darktable"
+  ],
+  "raycast": [
+    "enconvo",
+    "kerlig"
+  ],
+  "reactive-resume": [
+    "dossier"
+  ],
+  "real-esrgan": [
+    "ai-cutoutwerk",
+    "alh-pro",
+    "chainner",
+    "localsr",
+    "pcai-photo-retouch",
+    "snapotter",
+    "topaz-gigapixel",
+    "topaz-video",
+    "upscayl",
+    "waifu2x-extension-gui"
+  ],
+  "reins": [
+    "conduit",
+    "openclient",
+    "phantasm",
+    "tina",
+    "vanta-client"
+  ],
+  "rembg": [
+    "frameshift"
+  ],
+  "remembra": [
+    "basic-memory",
+    "engram",
+    "uteke"
+  ],
+  "remiqora": [
+    "audioghost-ai",
+    "neuralnote",
+    "openutau"
+  ],
+  "remynd": [
+    "palace",
+    "specstory",
+    "total-agent-memory"
+  ],
+  "repomix": [
+    "codanna",
+    "code-graph-rag",
+    "code-review-graph",
+    "graphify",
+    "headroom",
+    "lean-ctx",
+    "sourcebot"
+  ],
+  "rescript": [
+    "vidbee"
+  ],
+  "return-editor": [
+    "stella"
+  ],
+  "rikkahub": [
+    "anyllm",
+    "anythingllm-mobile",
+    "chapper",
+    "kelivo",
+    "layla",
+    "llm-farm",
+    "localai-apexcreator",
+    "maid",
+    "ollama-local-ai",
+    "pocketpal-ai",
+    "private-llm",
+    "toolneuron"
+  ],
+  "rin-chat": [
+    "synfu"
+  ],
+  "risuai": [
+    "agnai",
+    "asiden",
+    "backyard-ai",
+    "front-porch-ai",
+    "hiwaifu",
+    "lettuceai",
+    "open-llm-vtuber",
+    "rakugo",
+    "rin-chat",
+    "swerve-ai",
+    "synfu",
+    "voxta"
+  ],
+  "row-bot": [
+    "personalclaw"
+  ],
+  "rowboat": [
+    "arden",
+    "exprism",
+    "kruvo",
+    "laya",
+    "local-by-base-compute",
+    "locul",
+    "loyal-ai",
+    "memmy-agent",
+    "row-bot",
+    "turnstone"
+  ],
+  "rssbox": [
+    "horizon"
+  ],
+  "sablate": [
+    "argos-translate",
+    "pyvideotrans",
+    "sokuji",
+    "videolingo",
+    "whispy"
+  ],
+  "screenpipe": [
+    "backglance",
+    "claude-mem",
+    "minutes",
+    "observer-ai",
+    "perfect-memory",
+    "remynd",
+    "rowboat",
+    "screenmind",
+    "sentient-os"
+  ],
+  "scrypted": [
+    "camera-ui",
+    "clearcam",
+    "fregata",
+    "frigate",
+    "keystone",
+    "nurby",
+    "viseron",
+    "zmninjang",
+    "zoneminder"
+  ],
+  "sdai": [
+    "conjure"
+  ],
+  "second-me": [
+    "agentic-inbox",
+    "cognira",
+    "llama-factory",
+    "localghost"
+  ],
+  "seekerclaw": [
+    "mika"
+  ],
+  "self-hosted-ai-starter-kit": [
+    "baserow",
+    "pinokio"
+  ],
+  "semantic-kernel": [
+    "crewai",
+    "dspy",
+    "genkit",
+    "langchain",
+    "langgraph",
+    "letta",
+    "microsoft-agent-framework",
+    "pydantic-ai",
+    "taskweaver"
+  ],
+  "sentient-os": [
+    "arden",
+    "locul",
+    "remynd",
+    "rowboat"
+  ],
+  "sglang": [
+    "aiclient2api",
+    "dynamo",
+    "flashinfer",
+    "flide",
+    "lmdeploy",
+    "mlx-lm",
+    "openllm",
+    "vllm-omni"
+  ],
+  "shellgpt": [
+    "aichat",
+    "fabric",
+    "github-copilot-cli-local",
+    "tgpt"
+  ],
+  "shimmy": [
+    "apfel",
+    "cactus",
+    "lucebox",
+    "ollaya",
+    "tensorsharp"
+  ],
+  "short-video-factory": [
+    "arcreel",
+    "autoclip",
+    "concat",
+    "cutawan",
+    "hyperframes",
+    "moneyprinterturbo",
+    "reelsaw",
+    "shotcut"
+  ],
+  "shotcut": [
+    "kdenlive",
+    "openscreen"
+  ],
+  "sidekick": [
+    "everywhere",
+    "return-editor"
+  ],
+  "sillytavern": [
+    "agnai",
+    "airi",
+    "backyard-ai",
+    "castmates",
+    "front-porch-ai",
+    "lettuceai",
+    "librechat",
+    "open-llm-vtuber",
+    "pagekin",
+    "rin-chat",
+    "risuai",
+    "super-agent-party",
+    "utsuwa",
+    "voxta"
+  ],
+  "silverbullet": [
+    "flymd",
+    "masscode"
+  ],
+  "sim": [
+    "dagu",
+    "hexabot",
+    "inkeep-agents",
+    "lonelynathan",
+    "windmill"
+  ],
+  "siyuan": [
+    "affine",
+    "atomic",
+    "hillnote",
+    "knovum",
+    "logseq",
+    "masscode",
+    "next-wiki",
+    "nowen-note",
+    "silverbullet",
+    "solomd",
+    "tolaria",
+    "trilium-notes"
+  ],
+  "skales": [
+    "cindy",
+    "lexora",
+    "prefy"
+  ],
+  "sleap": [
+    "fed-biomed"
+  ],
+  "smart-connections": [
+    "blinko",
+    "karakeep",
+    "note-companion",
+    "qmd",
+    "smart-second-brain",
+    "starcat"
+  ],
+  "smartsub": [
+    "opencreator",
+    "pyvideotrans",
+    "transub",
+    "vidbee"
+  ],
+  "snapotter": [
+    "taxhacker",
+    "unbagrnd"
+  ],
+  "snow-shot": [
+    "ohmyshot"
+  ],
+  "solair-ai": [
+    "anyllm",
+    "on-device-ai",
+    "oriveo"
+  ],
+  "solomd": [
+    "genoffice",
+    "markra",
+    "oleafly",
+    "vostlinx"
+  ],
+  "sonible-pure-level": [
+    "sonible-pure-unmask"
+  ],
+  "sonible-pure-unmask": [
+    "sonible-pure-level"
+  ],
+  "sonible-smartchain": [
+    "sonible-smarteq"
+  ],
+  "sonible-smarteq": [
+    "neural-amp-modeler",
+    "sonible-smartchain"
+  ],
+  "sourcegraph-cody": [
+    "sourcebot",
+    "tabby"
+  ],
+  "speakoflow": [
+    "blurt",
+    "chordvox"
+  ],
+  "specstory": [
+    "captain-memo"
+  ],
+  "speechbrain": [
+    "funasr",
+    "voz"
+  ],
+  "splash": [
+    "basalt"
+  ],
+  "spokenly": [
+    "hyperwhisper"
+  ],
+  "sprich": [
+    "univocal",
+    "voicely"
+  ],
+  "stability-matrix": [
+    "mix-studio"
+  ],
+  "stable-diffusion": [
+    "draw-things"
+  ],
+  "stable-diffusion-forge": [
+    "automatic1111-webui",
+    "krita-ai-diffusion",
+    "mold",
+    "open-generative-ai"
+  ],
+  "stableswarmui": [
+    "amuse",
+    "comfyui",
+    "invoke-ai",
+    "ltx-desktop"
+  ],
+  "stella": [
+    "mike"
+  ],
+  "stirling-pdf": [
+    "docspell",
+    "esearch",
+    "nutrient",
+    "ocrmypdf",
+    "omit-redact",
+    "paperless-ngx",
+    "scanly",
+    "snapotter",
+    "text-grab"
+  ],
+  "stranslate": [
+    "click-n-translate",
+    "qtranslate"
+  ],
+  "strata": [
+    "basalt",
+    "kindi",
+    "lucebox",
+    "magnitude",
+    "plinth",
+    "splash"
+  ],
+  "stratosort": [
+    "ai-file-sorter",
+    "docspell",
+    "pixafind",
+    "vostlinx"
+  ],
+  "strix": [
+    "openhack",
+    "pentagi"
+  ],
+  "styletts-2": [
+    "bark",
+    "coqui-tts",
+    "piper-tts",
+    "xtts-v2"
+  ],
+  "subtitle-edit": [
+    "autosubs",
+    "frameshift",
+    "lingarr",
+    "mediachef",
+    "miosub",
+    "opensubs",
+    "pyvideotrans",
+    "rescript",
+    "sablate",
+    "smartsub",
+    "tero-subtitler",
+    "transub",
+    "videolingo"
+  ],
+  "superagi": [
+    "agent-zero",
+    "intentkit",
+    "leon-ai"
+  ],
+  "superwhisper": [
+    "dictaflow",
+    "dictate-keyboard",
+    "enviouswispr",
+    "futo-voice-input",
+    "hitoku-draft",
+    "hovor",
+    "hyperwhisper",
+    "jestype",
+    "phorminx",
+    "plainsay",
+    "speakoflow",
+    "speakup",
+    "spokenly",
+    "typewhisper",
+    "voibe",
+    "whisperian",
+    "whisperstream",
+    "yap-dictation"
+  ],
+  "surfsense": [
+    "ai-notebook",
+    "better-vault",
+    "deeptutor",
+    "docsgpt",
+    "gpt-researcher",
+    "hyperlink-nexa",
+    "kady",
+    "knovum",
+    "open-notebook",
+    "open-paper",
+    "openmaic",
+    "papersgpt",
+    "sourceweft"
+  ],
+  "t3-code": [
+    "atlas",
+    "claude-command-center",
+    "cloud-cli",
+    "emdash",
+    "opcode",
+    "penecho"
+  ],
+  "tabby": [
+    "cursor",
+    "github-copilot-cli-local",
+    "inferpal",
+    "kilo-code",
+    "libredb-studio",
+    "sourcegraph-cody",
+    "twinny"
+  ],
+  "tabpilot": [
+    "browser-mcp",
+    "usecomputer"
+  ],
+  "taskweaver": [
+    "bambooai"
+  ],
+  "taxhacker": [
+    "bankmcp"
+  ],
+  "tensorrt-llm": [
+    "flashinfer",
+    "flide",
+    "flyx",
+    "lmdeploy",
+    "mlc-llm",
+    "triton-inference-server"
+  ],
+  "terax": [
+    "pi-desktop"
+  ],
+  "tero-subtitler": [
+    "opensubs"
+  ],
+  "text-generation-webui": [
+    "koboldcpp"
+  ],
+  "text-generator": [
+    "bmo-chatbot",
+    "note-companion"
+  ],
+  "text-grab": [
+    "esearch",
+    "trex"
+  ],
+  "tgpt": [
+    "aichat",
+    "fabric",
+    "shellgpt"
+  ],
+  "thunderai": [
+    "beetroot",
+    "dossier",
+    "gptlocalhost",
+    "pretype",
+    "reply-better-ai"
+  ],
+  "tokforge": [
+    "hiwaifu",
+    "laria",
+    "local-ai-geetmark"
+  ],
+  "tolaria": [
+    "flymd",
+    "hillnote",
+    "kuku",
+    "markra",
+    "masscode",
+    "solomd",
+    "trilium-notes"
+  ],
+  "tonfotos": [
+    "excire-foto",
+    "local-lens",
+    "photolife",
+    "pictopy"
+  ],
+  "toolhive": [
+    "mcphub",
+    "skillspector"
+  ],
+  "tooljet": [
+    "budibase",
+    "nocobase",
+    "usertour"
+  ],
+  "toolneuron": [
+    "honey-llm",
+    "localai-apexcreator",
+    "on-device-llm"
+  ],
+  "topaz-photo": [
+    "avclabs-photo-enhancer",
+    "radiant-photo",
+    "videoproc-converter-ai"
+  ],
+  "topaz-video": [
+    "the-anime-scripter",
+    "vapourkit",
+    "videoproc-converter-ai",
+    "waifu2x-extension-gui"
+  ],
+  "torrix": [
+    "codeburn",
+    "mlflow",
+    "opik"
+  ],
+  "total-agent-memory": [
+    "agentmemory",
+    "basic-memory",
+    "headroom",
+    "hindsight",
+    "mcp-memory-service"
+  ],
+  "tradingagents": [
+    "quantdinger"
+  ],
+  "transcribe-offline": [
+    "private-transcriber"
+  ],
+  "transcriptionsuite": [
+    "audiototext",
+    "delive",
+    "handy",
+    "memo-ai",
+    "riffado",
+    "subtitle-edit",
+    "talat",
+    "tomoru",
+    "transcribe-offline",
+    "vexa",
+    "whisper-notes",
+    "whisperx"
+  ],
+  "translate-books-with-llms": [
+    "argos-translate",
+    "dodari",
+    "gamestringer",
+    "immersive-translate",
+    "koharu",
+    "libretranslate",
+    "linguister",
+    "lumina",
+    "manga-image-translator",
+    "on-device-ai-translator",
+    "pdfmathtranslate",
+    "pdfmathtranslate-next",
+    "ratica"
+  ],
+  "trilium-notes": [
+    "affine",
+    "markra",
+    "memex",
+    "notediscovery",
+    "nowen-note",
+    "qownnotes",
+    "silverbullet"
+  ],
+  "triton-inference-server": [
+    "openvino-model-server",
+    "roboflow-inference"
+  ],
+  "tts-webui": [
+    "ebook2audiobook"
+  ],
+  "turbo-fieldfare": [
+    "lucebox"
+  ],
+  "turnstone": [
+    "local-by-base-compute"
+  ],
+  "twinny": [
+    "devoxxgenie"
+  ],
+  "txtai": [
+    "chroma",
+    "cocoindex",
+    "cognee",
+    "longmemory",
+    "milvus",
+    "qdrant",
+    "weaviate",
+    "xberg",
+    "xerj"
+  ],
+  "typebot": [
+    "chatwoot",
+    "langbot",
+    "tiledesk"
+  ],
+  "ultimate-vocal-remover": [
+    "audioghost-ai",
+    "izotope-nectar",
+    "izotope-rx",
+    "minuspod",
+    "neural-amp-modeler",
+    "neuralnote",
+    "openutau",
+    "sonible-pure-level",
+    "sonible-pure-unmask",
+    "sonible-smartchain",
+    "sonible-smarteq"
+  ],
+  "unbagrnd": [
+    "rembg"
+  ],
+  "univocal": [
+    "audiosmith",
+    "sandbook"
+  ],
+  "unsloth": [
+    "appfl",
+    "deepspeed",
+    "h2o-llm-studio",
+    "kiln",
+    "litgpt",
+    "llama-factory",
+    "lorax",
+    "ludwig",
+    "metalmind",
+    "onetrainer",
+    "pmetal",
+    "songe",
+    "soup"
+  ],
+  "unstructured": [
+    "docling",
+    "marker",
+    "mineru",
+    "ocrmypdf",
+    "opendataloader-pdf",
+    "papyrus",
+    "unstract",
+    "xberg"
+  ],
+  "upscayl": [
+    "alh-pro",
+    "avclabs-photo-enhancer",
+    "darktable",
+    "davinci-resolve-studio",
+    "frameshift",
+    "luminar-neo",
+    "nextgenup",
+    "on1-photo-raw",
+    "rapidraw",
+    "real-esrgan",
+    "rembg",
+    "the-anime-scripter",
+    "topaz-gigapixel",
+    "topaz-photo",
+    "topaz-video",
+    "vapourkit",
+    "videoproc-converter-ai",
+    "waifu2x-extension-gui"
+  ],
+  "usecomputer": [
+    "cua",
+    "deskdive",
+    "openskydive"
+  ],
+  "vane": [
+    "gpt-researcher",
+    "karakeep",
+    "local-deep-research",
+    "morphic",
+    "open-science-desktop",
+    "searxng",
+    "trendradar",
+    "vibe-research"
+  ],
+  "vibe-research": [
+    "daily-stock-analysis",
+    "tradingagents",
+    "vibe-trading"
+  ],
+  "vibe-trading": [
+    "daily-stock-analysis",
+    "quantdinger"
+  ],
+  "vibe-transcribe": [
+    "audioscript",
+    "audiototext",
+    "autosubs",
+    "captionshaper",
+    "diariz",
+    "mediachef",
+    "memo-ai",
+    "nomily",
+    "openasr",
+    "opensubs",
+    "riffado",
+    "speakoflow",
+    "tero-subtitler",
+    "transcribe-offline",
+    "whispaste",
+    "whisper-mate",
+    "whisperx"
+  ],
+  "videolingo": [
+    "baocut",
+    "miosub",
+    "opencreator",
+    "pyvideotrans",
+    "smartsub"
+  ],
+  "viseron": [
+    "ambersight",
+    "camera-ui",
+    "clearcam",
+    "fregata",
+    "lightnvr",
+    "mibee-nvr",
+    "nurby",
+    "zoneminder"
+  ],
+  "vllm": [
+    "aiclient2api",
+    "basalt",
+    "candle-vllm",
+    "docker-model-runner",
+    "dynamo",
+    "flashinfer",
+    "flide",
+    "flyx",
+    "koboldcpp",
+    "kserve",
+    "litellm",
+    "llama-cpp",
+    "lmcache",
+    "lmdeploy",
+    "localai",
+    "lucebox",
+    "mlx-lm",
+    "openllm",
+    "sglang",
+    "tensorrt-llm",
+    "vllm-omni"
+  ],
+  "vllm-mlx": [
+    "mlxcel",
+    "pmetal"
+  ],
+  "vocalinux": [
+    "freestyle",
+    "hyprwhspr",
+    "tuxtalk",
+    "vocaphone"
+  ],
+  "vocamac": [
+    "vocaphone"
+  ],
+  "voicebox": [
+    "applio",
+    "audiosmith",
+    "ebook2audiobook",
+    "fish-speech",
+    "localtext2voice",
+    "mimvox",
+    "pandrator",
+    "tts-webui",
+    "univocal",
+    "vieneu-tts",
+    "vocello",
+    "voicestudio",
+    "yovoice"
+  ],
+  "voiceink": [
+    "blitztext",
+    "dictaflow",
+    "dictus-desktop",
+    "enviouswispr",
+    "freeflow",
+    "hitoku-draft",
+    "holdspeak",
+    "hovor",
+    "macparakeet",
+    "muesli",
+    "open-wispr",
+    "plainsay",
+    "pretype",
+    "speakup",
+    "spokenly",
+    "superwhisper",
+    "talk-dat",
+    "talkify",
+    "vocamac",
+    "voibe",
+    "voicetypr",
+    "voxtmini"
+  ],
+  "voicestudio": [
+    "audiosmith",
+    "localtext2voice",
+    "tts-webui"
+  ],
+  "voicetypr": [
+    "arara-voice",
+    "diction",
+    "dictus-desktop",
+    "jestype",
+    "openless",
+    "quobi",
+    "speechpulse",
+    "superwhisper",
+    "voconly",
+    "voltip",
+    "voxtmini",
+    "whispering",
+    "whisperstream"
+  ],
+  "void": [
+    "pearai"
+  ],
+  "vow-ask-your-files": [
+    "compunity",
+    "digup",
+    "starcat"
+  ],
+  "voxa": [
+    "dograh",
+    "home-assistant-assist",
+    "meetily",
+    "nvidia-g-assist",
+    "openvoiceos",
+    "parlor",
+    "wingman-ai"
+  ],
+  "wafflenote": [
+    "dicta-actnow",
+    "meetini",
+    "thunai-edge"
+  ],
+  "wake": [
+    "specstory"
+  ],
+  "weaviate": [
+    "faiss",
+    "vespa"
+  ],
+  "web-search-mcp": [
+    "searxng"
+  ],
+  "webbrain": [
+    "nativemind",
+    "panelize",
+    "tabpilot"
+  ],
+  "webllm": [
+    "mlc-llm"
+  ],
+  "weesper-neon-flow": [
+    "amical",
+    "dictaflow",
+    "sprich",
+    "univocal"
+  ],
+  "weesper-transcribe": [
+    "exprism",
+    "loyal-ai"
+  ],
+  "weknora": [
+    "bisheng",
+    "fastgpt",
+    "pandawiki",
+    "pipeshub"
+  ],
+  "whisper-cpp": [
+    "aquavoice",
+    "buzz-captions",
+    "dograh",
+    "faster-whisper",
+    "funclip",
+    "izwi",
+    "macwhisper",
+    "meetily",
+    "mlx-audio",
+    "openasr",
+    "speechbrain",
+    "subtitle-edit",
+    "voz",
+    "whisper-notes",
+    "whisperx",
+    "willow-inference-server"
+  ],
+  "whisper-notes": [
+    "aiko",
+    "basil",
+    "clearminutes",
+    "local-ai-notes",
+    "lyonesse",
+    "notely-voice",
+    "ondia",
+    "private-transcriber",
+    "scribekit",
+    "thoth-ai-scribe",
+    "typewhisper",
+    "ultrajournal",
+    "viska",
+    "vocatim",
+    "weesper-transcribe"
+  ],
+  "whisperian": [
+    "voltip"
+  ],
+  "whispering": [
+    "freestyle",
+    "hyperwhisper",
+    "openwhisper",
+    "quobi",
+    "tuxtalk",
+    "typewhisper",
+    "voconly"
+  ],
+  "whisperstream": [
+    "tomoru"
+  ],
+  "whisperx": [
+    "faster-whisper",
+    "funasr",
+    "whisper-cpp"
+  ],
+  "windsurf": [
+    "cline",
+    "pearai",
+    "zed"
+  ],
+  "witsy": [
+    "chatwise",
+    "everywhere"
+  ],
+  "wren-ai": [
+    "db-gpt",
+    "sqlbot"
+  ],
+  "writeopia": [
+    "pagekin"
+  ],
+  "xberg": [
+    "docling",
+    "omit-redact",
+    "opendataloader-pdf"
+  ],
+  "xerj": [
+    "autorag"
+  ],
+  "xtts-v2": [
+    "applio",
+    "bark",
+    "coqui-tts",
+    "fish-speech",
+    "openai-edge-tts",
+    "piper-tts",
+    "styletts-2",
+    "voicebox",
+    "voicestudio",
+    "yovoice"
+  ],
+  "yap-dictation": [
+    "talkify",
+    "voxkey"
+  ],
+  "yovoice": [
+    "kition",
+    "remiqora",
+    "subwave",
+    "voicestudio"
+  ],
+  "zed": [
+    "lithe",
+    "marimo",
+    "void"
+  ],
+  "zeno": [
+    "grux-ai",
+    "zeraix"
+  ],
+  "zeroclaw": [
+    "cowagent",
+    "librefang",
+    "nanoclaw",
+    "nullclaw"
+  ],
+  "zoneminder": [
+    "ambersight",
+    "lightnvr",
+    "mibee-nvr",
+    "opennvr",
+    "viseron",
+    "zmninjang"
+  ]
+}
