@@ -114,4 +114,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-text-to-speech-apps-open-source': { cats: ['text-to-speech'], openSource: true, include: ['mirli', 'localtext2voice'], exclude: ['applio', 'willow-inference-server', 'openai-edge-tts', 'speechbrain'] },
   'best-local-ai-roleplay-companion-apps-for-windows': { cats: ['roleplay-companions'], plat: 'win', exclude: ['backyard-ai', 'synfu'] },
   'local-ai-notes-apps-compared': { cats: ['notes-integrations'], columns: ['interfaces'] },
+  'best-local-ai-code-assistants-for-mac': { cats: ['code-assistants-ide-plugins'], plat: 'mac', exclude: ['libredb-studio', 'aqbot', 'skales', 'dodaios', 'ecc'], include: ['draggy'] },
+  'best-local-ai-code-assistants-for-windows': { cats: ['code-assistants-ide-plugins'], plat: 'win', exclude: ['libredb-studio', 'aqbot', 'skales', 'dodaios', 'ecc'], include: ['draggy', 'terax'] },
+  'best-local-ai-code-assistants-open-source': { cats: ['code-assistants-ide-plugins'], openSource: true, include: ['twinny', 'kilo-code', 'zed', 'draggy'], exclude: ['libredb-studio', 'aqbot', 'dodaios', 'cc-switch', 'pi-desktop'] },
 }
