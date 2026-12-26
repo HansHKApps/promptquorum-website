@@ -53,3 +53,45 @@ F0017 FIXED
 F0018 FIXED
 F0019 FIXED
 Packet 1 half 1 note (F0001-F0019): section F Qwen3-30B-A3B flag on best-cpu-only-llm SKIPPED (model-registry marks it current). dateModified/updatedDate NOT moved on these pages (check:claims not completed). Full risk-checker file review NOT run (5 files, 2.2 MB); only scan hits on changed lines checked (MEDIUM only).
+
+## Packet 1, half 2 (F0020-F0057)
+F0020 FIXED
+F0021 SKIPPED: held page until 2027-03-08
+F0022 SKIPPED: held page until 2027-03-08
+F0023 FIXED
+F0024 FIXED
+F0025 FIXED
+F0026 FIXED
+F0027 FIXED
+F0028 FIXED
+F0029 FIXED
+F0030 FIXED
+F0031 FIXED
+F0032 FIXED
+F0033 FIXED
+F0034 FIXED
+F0035 FIXED
+F0036 FIXED
+F0037 FIXED
+F0038 FIXED
+F0039 FIXED
+F0040 FIXED
+F0041 FIXED
+F0042 FIXED
+F0043 SKIPPED: owner rule, testing claim (for owner: MLC demo APK is dated Sept 2024 and built for the S23; page reports S25 Ultra/Qwen3 1.7B figures)
+F0044 FIXED
+F0045 SKIPPED: owner rule, testing claim (for owner: page says "measured" but its own callout calls Layla/Private AI figures CPU-path estimates)
+F0046 FIXED
+F0047 FIXED
+F0048 FIXED
+F0049 FIXED
+F0050 FIXED
+F0051 FIXED
+F0052 FIXED
+F0053 FIXED
+F0054 FIXED
+F0055 FIXED
+F0056 FIXED
+F0057 FIXED
+best-mac-for-local-ai-2026: DROPPED from the refresh test (HIGH finding F0020 fixed on a held page); src/data/holdout-lock.json does not exist in this worktree, so no void list was edited.
+Note: dateModified NOT moved on the half-2 pages (check:claims not completed). Full risk-checker NOT run. fastest-local-llms gamma slide deck (external) may still show old speed numbers.
