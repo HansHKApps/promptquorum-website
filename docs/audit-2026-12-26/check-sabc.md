@@ -42,3 +42,14 @@ The changes made by the commit itself pass.
 - best-local-coding-models-2026.ts DE lead and meta still say "Mai 2026".
 - check:page-updater exits 1 (48 status-sweep items across files changed against origin/main, incl. zed-review.ts,
   which this commit does not touch).
+
+## Round 2 (commit 4e005b10c)
+
+Verdict for sections A, B, C: **PASS**.
+
+- L1287, L1336, L1337, L1407, L1408, L1421 of best-local-llm-stack-use-case.ts: fixed as listed, German only, one file.
+  No "DSGVO-konform", "erfüllt ... Art. 28" or "entspricht BSI-Grundschutz" claim left; FAQ and JSON-LD agree on substance.
+- Parse check: pass. validate-internal-links: all resolve. File is not a held or control page.
+- risk-checker rules re-applied to the final file (changed passages, risk scan): no CRITICAL or HIGH finding.
+  **Risk gate: PASS** for this file, same scope as round 1. No open item.
+- The "Not blocking" items above are unchanged and still open.
