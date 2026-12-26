@@ -7,6 +7,7 @@ import type { CompareValue, OSKey, ToolRecord } from './apps/types'
 import type { Language } from '@/lib/blog/blogContent'
 import featureReviewIndex from '@/generated/feature-review-index.json'
 import { compareStrings, fmt, groupLabel, type CompareStrings, type CompareUiKey } from './compare-i18n'
+import { LIST_ROUNDUP } from './list-roundups'
 
 // Serializable comparison data for one category group. Built on the server from the tool records
 // (the single source of truth) and handed to client components as props, so the client bundle never
@@ -70,7 +71,7 @@ const reviewUrlSlug = (t: ToolRecord): string | null => REVIEW_URL_SLUG[t.slug]?
 // Unprefixed path to the review, INCLUDING its section (most are /power-local-llm/…, a few live under /local-llms/…).
 const reviewPath = (t: ToolRecord): string | null => REVIEW_URL_SLUG[t.slug]?.url ?? null
 
-const OS_LABEL: Record<string, string> = { mac: 'macOS', win: 'Windows', linux: 'Linux', ios: 'iOS', android: 'Android', web: 'Web' }
+const OS_LABEL: Record<string, string> = { mac: 'macOS', win: 'Windows', linux: 'Linux', ios: 'iOS', ipados: 'iPadOS', watchos: 'watchOS', android: 'Android', web: 'Web', rpi: 'Raspberry Pi', selfhosted: 'Self-hosted' }
 
 const COLUMN_KEY: Record<string, CompareUiKey> = {
   price: 'colPrice',
@@ -436,6 +437,38 @@ export function buildPlatformRoundupData(slug: string, lang: Language | string =
       rows: rows.sort((a, b) => a.name.localeCompare(b.name)),
     })),
   }
+}
+
+/** Directory apps that belong on a "best X" list page: reviewed, not cloud-only, not archived, matching the list's filter. */
+export function listRoundupTools(slug: string): ToolRecord[] {
+  const f = LIST_ROUNDUP[slug]
+  if (!f) return []
+  return localAiApps
+    .filter((t) => {
+      if (!reviewUrlSlug(t) || t.locality === 'cloud' || t.upstreamStatus?.state === 'archived') return false
+      if (f.exclude?.includes(t.slug)) return false
+      if (f.include?.includes(t.slug)) return true
+      return t.categories.some((c) => f.cats.includes(c)) && (!f.plat || !!t.platforms?.includes(f.plat))
+    })
+    .sort((a, b) => a.name.localeCompare(b.name))
+}
+
+/** Self-filling "all apps on this list" table for a list page (undefined for every other slug). One tab, rows = listRoundupTools. */
+export function buildListRoundupData(slug: string, lang: Language | string = 'en'): CategoryCompareData | undefined {
+  const f = LIST_ROUNDUP[slug]
+  if (!f) return undefined
+  const cs = compareStrings(lang)
+  const keys = ['price', 'license', 'platforms', 'locality'] as const
+  const columns: CompareColumn[] = keys.map((k) => ({ key: k, label: COLUMN_KEY[k] ? cs[COLUMN_KEY[k]] : k }))
+  const rows: CompareRow[] = listRoundupTools(slug).map((t) => {
+    const cells: Record<string, string> = {}
+    for (const k of keys) cells[k] = commonCell(t, k, cs)
+    return { slug: t.slug, name: t.name, url: t.url, reviewPath: reviewPath(t), siteUrl: t.url ? `https://${t.url}` : null, cells }
+  })
+  if (rows.length === 0) return undefined
+  const group = CATEGORY_SUB_GROUP[listRoundupTools(slug)[0]!.categories[0]] ?? ('voice-audio' as CategoryGroupKey)
+  const base = compareData(group, [], null, groupLabel(group, lang), cs)
+  return { ...base, segments: [{ key: slug, label: base.label, columns, rows }] }
 }
 
 /** Any segment of a group by key, topic-page segments included (for the list helpers below). */
