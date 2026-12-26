@@ -203,7 +203,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What does unified memory mean for local LLMs?',
-            a: 'Unified memory is RAM shared between the CPU and GPU on Apple Silicon. There is no separate VRAM pool, so the full memory amount is available to load a model — but it cannot be upgraded after purchase.',
+            a: 'Unified memory is RAM shared between the CPU and GPU on Apple Silicon. There is no separate VRAM pool, so models can use most of it, but not all: macOS shares the same memory and limits how much the GPU may take. It also it cannot be upgraded after purchase.',
           },
           {
             q: 'How much memory should I buy in a Mac Mini M4 for LLMs?',
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was bedeutet Unified Memory für lokale LLMs?',
-            a: 'Unified Memory ist RAM, der zwischen CPU und GPU auf Apple Silicon geteilt wird. Es gibt keinen separaten VRAM-Pool, sodass die gesamte Speichermenge zum Laden eines Modells verfügbar ist — lässt sich nach dem Kauf aber nicht nachrüsten.',
+            a: 'Unified Memory ist RAM, der zwischen CPU und GPU auf Apple Silicon geteilt wird. Es gibt keinen separaten VRAM-Pool, sodass Modelle den größten Teil davon nutzen können, aber nicht alles: macOS teilt sich denselben Speicher und begrenzt den Anteil der GPU. Nachrüsten lässt er sich nach dem Kauf nicht.',
           },
           {
             q: 'Wie viel Speicher sollte ich im Mac Mini M4 für LLMs kaufen?',
@@ -679,7 +679,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Que signifie la mémoire unifiée pour les LLM locaux ?',
-            a: 'La mémoire unifiée est de la RAM partagée entre CPU et GPU sur Apple Silicon. Il n\'y a pas de pool VRAM séparé, donc toute la mémoire est disponible pour charger un modèle — mais elle n\'est pas évolutive après achat.',
+            a: 'La mémoire unifiée est de la RAM partagée entre CPU et GPU sur Apple Silicon. Il n\'y a pas de pool VRAM séparé, donc les modèles peuvent en utiliser la plus grande partie, mais pas la totalité : macOS partage la même mémoire et limite la part du GPU. Elle n\'est pas non plus évolutive après achat.',
           },
           {
             q: 'Combien de mémoire choisir sur un Mac Mini M4 pour les LLM ?',
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ローカルLLMにおいてユニファイドメモリとは何ですか？',
-            a: 'ユニファイドメモリはApple SiliconでCPUとGPUが共有するRAMです。別建てのVRAMプールがないため全メモリをモデルのロードに使えますが、購入後に増設はできません。',
+            a: 'ユニファイドメモリはApple SiliconでCPUとGPUが共有するRAMです。別建てのVRAMプールがないためメモリの大部分をモデルに使えます。ただし全部ではありません。macOSが同じメモリを共有し、GPUが使える量にも上限があります。購入後の増設もできません。',
           },
           {
             q: 'LLM用にMac Mini M4のメモリはどれくらい必要ですか？',
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '统一内存对本地LLM意味着什么？',
-            a: '统一内存是Apple Silicon上CPU与GPU共享的RAM。无独立VRAM池，因此全部内存均可用于加载模型——但购买后无法升级。',
+            a: '统一内存是Apple Silicon上CPU与GPU共享的RAM。无独立VRAM池，因此模型可以使用其中大部分内存，但不是全部：macOS共享同一内存，并限制GPU可占用的容量。购买后也无法升级。',
           },
           {
             q: 'Mac Mini M4用于LLM该选多大内存？',
@@ -1393,7 +1393,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O que significa memória unificada para LLMs locais?',
-            a: 'Memória unificada é RAM compartilhada entre CPU e GPU no Apple Silicon. Não há pool de VRAM separado, então toda a memória está disponível para carregar um modelo — mas não pode ser ampliada após a compra.',
+            a: 'Memória unificada é RAM compartilhada entre CPU e GPU no Apple Silicon. Não há pool de VRAM separado, então os modelos podem usar a maior parte dela, mas não toda: o macOS divide a mesma memória e limita quanto a GPU pode ocupar. Também não pode ser ampliada após a compra.',
           },
           {
             q: 'Quanta memória devo comprar em um Mac Mini M4 para LLMs?',
@@ -1631,7 +1631,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué significa la memoria unificada para los LLMs locales?',
-            a: 'La memoria unificada es RAM compartida entre CPU y GPU en Apple Silicon. No hay un pool de VRAM separado, así que toda la memoria disponible puede usarse para cargar un modelo — pero no se puede ampliar después de la compra.',
+            a: 'La memoria unificada es RAM compartida entre CPU y GPU en Apple Silicon. No hay un pool de VRAM separado, así que los modelos pueden usar la mayor parte, pero no toda: macOS comparte la misma memoria y limita cuánto puede ocupar la GPU. Tampoco se puede ampliar después de la compra.',
           },
           {
             q: '¿Cuánta memoria debo comprar en un Mac Mini M4 para LLMs?',
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما معنى الذاكرة الموحدة بالنسبة للنماذج اللغوية المحلية؟',
-            a: 'الذاكرة الموحدة هي ⁨RAM⁩ مشتركة بين ⁨CPU⁩ و⁨GPU⁩ في ⁨Apple Silicon⁩. لا يوجد مجموعة ⁨VRAM⁩ منفصلة، لذا يمكن استخدام كامل الذاكرة لتحميل النموذج — لكن لا يمكن ترقيتها بعد الشراء.',
+            a: 'الذاكرة الموحدة هي ⁨RAM⁩ مشتركة بين ⁨CPU⁩ و⁨GPU⁩ في ⁨Apple Silicon⁩. لا يوجد مجموعة ⁨VRAM⁩ منفصلة، لذا يمكن للنماذج استخدام معظمها لا كلها: يتشارك ⁨macOS⁩ الذاكرة نفسها ويحدّ مما يمكن أن تشغله ⁨GPU⁩. كما لا يمكن ترقيتها بعد الشراء.',
           },
           {
             q: 'كم ذاكرة يجب أن أشتري في ⁨Mac Mini M4⁩ للنماذج اللغوية؟',
@@ -2130,7 +2130,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '통합 메모리는 로컬 LLM에 어떤 의미가 있습니까?',
-            a: '통합 메모리는 Apple Silicon에서 CPU와 GPU 간에 공유되는 RAM입니다. 별도의 VRAM 풀이 없으므로 전체 메모리를 모델 로드에 사용할 수 있지만, 구매 후에는 업그레이드할 수 없습니다.',
+            a: '통합 메모리는 Apple Silicon에서 CPU와 GPU 간에 공유되는 RAM입니다. 별도의 VRAM 풀이 없으므로 모델이 메모리의 대부분을 사용할 수 있지만 전부는 아닙니다. macOS가 같은 메모리를 공유하며 GPU가 쓸 수 있는 양도 제한합니다. 구매 후에는 업그레이드할 수도 없습니다.',
           },
           {
             q: 'LLM을 위해 Mac Mini M4를 구매할 때 메모리를 얼마나 선택해야 합니까?',
