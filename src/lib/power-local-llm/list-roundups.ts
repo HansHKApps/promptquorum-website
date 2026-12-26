@@ -106,4 +106,8 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-search-apps-for-windows': { cats: ['local-search'], plat: 'win', exclude: ['ai-file-sorter', 'backglance', 'excire-foto', 'facet', 'home-gallery', 'hyperlink-nexa', 'librephotos', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'tonfotos', 'trailsnap'] },
   'best-local-ai-search-apps-open-source': { cats: ['local-search'], openSource: true, exclude: ['ai-file-sorter', 'backglance', 'facet', 'home-gallery', 'immich', 'librephotos', 'meme-search', 'photonix', 'photoview', 'pictopy', 'pixlstash', 'trailsnap'] },
   'local-mcp-servers-compared': { cats: ['mcp-servers-skills'], columns: ['interfaces'] },
+  'best-local-image-generation-apps-for-mac': { cats: ['image-generation'], plat: 'mac', exclude: ['animatediff', 'controlnet', 'stable-diffusion'] },
+  'best-local-photo-editing-upscaling-apps-for-mac': { cats: ['editing-upscaling'], plat: 'mac', exclude: ['davinci-resolve-studio', 'topaz-video', 'vapourkit', 'videoproc-converter-ai', 'frameshift', 'alh-pro', 'funclip', 'subtitle-edit', 'koharu', 'manga-image-translator'] },
+  'best-local-photo-editing-upscaling-apps-for-windows': { cats: ['editing-upscaling'], plat: 'win', exclude: ['davinci-resolve-studio', 'topaz-video', 'vapourkit', 'videoproc-converter-ai', 'frameshift', 'alh-pro', 'funclip', 'subtitle-edit', 'koharu', 'manga-image-translator'] },
+  'best-local-ai-photo-libraries-for-windows': { cats: ['photo-libraries'], plat: 'win', exclude: ['pixafind'] },
 }
