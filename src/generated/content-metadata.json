@@ -95,7 +95,7 @@
         },
         {
           "url": "/images/what-are-local-llms-vs-cloud-api-en.svg",
-          "title": "Local LLM vs Cloud API comparison: local runs at $0 per token with prompts processed on your machine at 10-120 tok/sec, while Cloud API costs $0.10-$50 per 1M tokens, is usually faster and requires an active internet connection."
+          "title": "Local LLM vs Cloud API comparison: local runs at $0 per token with prompts processed on your machine at 10-120 tok/sec for 7B-class models, while Cloud API costs $0.10-$50 per 1M tokens, is usually faster and requires an active internet connection."
         }
       ]
     },
@@ -478,12 +478,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/small-local-llm-models-quantization-tradeoff-hero-en.webp",
-          "title": "Quantization trade-off, illustrated for a 3B-class model: Q4_K_M (2.5 GB, -0.5% quality) is the recommended default. Q8_0 uses 3.8 GB with no meaningful quality gain. Q3_K_M (1.8 GB, -1.8% loss) is for extreme RAM constraints."
-        }
-      ]
+      "images": []
     },
     "70b-models-consumer-hardware": {
       "dateModified": "2026-12-13",
@@ -1145,7 +1140,7 @@
       "images": [
         {
           "url": "/images/local-llm-hardware-guide-2026-vram-formula-hero-en.webp",
-          "title": "VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9.1 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware."
+          "title": "VRAM calculator showing the formula (Model Size × Bits) ÷ 8, with examples: 8B Q4_K_M = 4.7 GB, 13B Q5_K_M = 9 GB, 70B Q4_K_M = 40 GB. Q4_K_M is the recommended sweet spot for most hardware."
         },
         {
           "url": "/images/rtx4090-70b-reality-en.svg",
@@ -1216,20 +1211,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/gpu-vs-cpu-vs-apple-silicon-speed-comparison-en.svg",
-          "title": "Apple M5 Pro runs 30B models at 20–30 tok/s with 25W power draw. RTX 5090 is faster on 8B but cannot fit 30B in VRAM without offloading."
-        },
-        {
-          "url": "/images/gpu-vs-cpu-vs-apple-silicon-cost-performance-en.svg",
-          "title": "RTX 5070 ($600) offers the lowest cost per tok/s for 8B models. M5 Pro wins on total cost of ownership when power and 30B model capability are factored in."
-        },
-        {
-          "url": "/images/gpu-vs-cpu-vs-apple-silicon-decision-matrix-en.svg",
-          "title": "Decision matrix: RTX 50-series wins on raw speed for 7B–14B. M5 Pro wins on model range (up to 30B), power, and total cost. CPU-only works for occasional use only."
-        }
-      ]
+      "images": []
     },
     "apple-silicon-vs-nvidia-gpu-local-llm": {
       "dateModified": "2026-11-28",
@@ -1833,10 +1815,6 @@
       ],
       "images": [
         {
-          "url": "/images/best-amd-gpus-local-llm-price-performance-hero-en.webp",
-          "title": "AMD vs NVIDIA for local LLMs: VRAM, memory bandwidth and typical price (US, Sept–Oct 2026 snapshots)."
-        },
-        {
           "url": "/images/best-amd-gpus-local-llm-software-support-hero-en.webp",
           "title": "Local LLM tools that run on AMD GPUs: Ollama, llama.cpp, LM Studio and vLLM."
         }
@@ -1916,10 +1894,6 @@
         {
           "url": "/images/best-laptops-local-llm-vram-fit-chart-hero-en.webp",
           "title": "VRAM and unified memory tiers mapped to local LLM model sizes: 8 GB (RTX 5070) fits 7B only, 12–16 GB (RTX 5070 Ti, RTX 5080) comfortably runs 7B–14B, 24 GB (Apple M5 Pro) handles up to 14B, 36 GB handles 30B, and 64 GB+ (M5 Max) handles 70B models at Q4."
-        },
-        {
-          "url": "/images/best-laptops-local-llm-comparison-table-hero-en.webp",
-          "title": "Laptop comparison for local LLMs: MacBook Pro M5 Pro ($2,499, 24 GB unified memory, 45–60 tok/s) vs. RTX 5080 laptop (~$2,990, 16 GB VRAM, ~70 tok/s) vs. RTX 5070 Ti laptop (~$1,999, 12 GB VRAM), tested with Ollama and LM Studio."
         }
       ]
     },
@@ -2157,20 +2131,12 @@
       ],
       "images": [
         {
-          "url": "/images/fastest-local-llms-low-end-pcs-speed-by-tier-hero-en.webp",
-          "title": "Estimated speed of fast local LLMs on low-end PCs by hardware tier, from 4 GB CPU-only to 16 GB with iGPU"
-        },
-        {
-          "url": "/images/fastest-local-llms-low-end-pcs-cpu-vs-gpu-hero-en.webp",
-          "title": "Estimated CPU-only vs discrete GPU speed for local LLMs: a GPU is typically 5–10× faster for the same model"
-        },
-        {
           "url": "/images/fastest-local-llms-low-end-pcs-quantization-guide-en.svg",
           "title": "Quantization trade-offs for local LLMs: Q4_K_M balances file size and quality, Q2 is smallest and lossiest"
         },
         {
           "url": "/images/fastest-local-llms-low-end-pcs-speed-perception-en.svg",
-          "title": "Speed perception thresholds for local LLMs: under 10 tok/s feels broken, 30+ tok/s feels smooth"
+          "title": "Speed perception thresholds for local LLMs: under 10 tok/s feels slow, 30+ tok/s feels smooth"
         }
       ]
     },
@@ -5648,7 +5614,7 @@
       "images": [
         {
           "url": "/images/best-local-ai-app-low-end-pc-tokens-per-sec-en.svg",
-          "title": "Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, requires compile), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (unreleased since Feb 2025)."
+          "title": "Tokens/sec on 8 GB RAM, no GPU: llama.cpp 5–18 tok/s (fastest, command line), Ollama 4–14 tok/s (best balance), Jan 3–11 tok/s (best GUI, Apple Silicon native), GPT4All 3–10 tok/s (unreleased since Feb 2025)."
         },
         {
           "url": "/images/best-local-ai-app-low-end-pc-ram-budget-en.svg",
@@ -5719,16 +5685,7 @@
         "ar",
         "ko"
       ],
-      "images": [
-        {
-          "url": "/images/best-local-llm-apps-android-2026-speed-comparison-hero-en.webp",
-          "title": "MLC Chat reaches 22 tok/sec on Phi-4 Mini via Snapdragon Hexagon NPU, fastest of 6 Android LLM apps tested."
-        },
-        {
-          "url": "/images/best-local-llm-apps-android-2026-chipset-npu-hero-en.webp",
-          "title": "Snapdragon 8 Elite's exposed Hexagon NPU runs Phi-4 Mini at 22 tok/sec; Tensor G5's CPU-only path manages 10-18."
-        }
-      ]
+      "images": []
     },
     "local-ai-on-android-guide": {
       "dateModified": "2026-12-23",
@@ -5992,7 +5949,7 @@
       "images": [
         {
           "url": "/images/local-ai-agents-with-mcp-2026-mcp-architecture-en.svg",
-          "title": "MCP architecture diagram: Ollama serves the local model, an MCP client (Goose, Cline, Continue.dev, or LM Studio) bridges to MCP servers over stdio using JSON-RPC 2.0, and four kinds of server — filesystem, database, browser, and GitHub — expose the actual tools."
+          "title": "MCP architecture diagram: Ollama serves the local model, an MCP client (Goose, Cline, or LM Studio) bridges to MCP servers over stdio using JSON-RPC 2.0, and four kinds of server — filesystem, database, browser, and GitHub — expose the actual tools."
         },
         {
           "url": "/images/local-ai-agents-with-mcp-2026-setup-flow-en.svg",
@@ -6505,14 +6462,6 @@
         {
           "url": "/images/run-ai-on-tablet-termux-setup-en.svg",
           "title": "Android on-device AI: 5-step Termux + Ollama setup — install Termux from F-Droid (not Play Store), update packages, install Ollama with pkg install ollama, pull a model (phi4-mini or qwen3:1.7b), then start the server at localhost:11434. Requires 8 GB RAM minimum."
-        },
-        {
-          "url": "/images/run-ai-on-tablet-ipad-android-remote-setup-hero-en.webp",
-          "title": "Remote AI from a tablet in 4 steps: install Ollama on your home machine, pull a model + Open WebUI, find your home IP address, then open http://[IP]:3000 in your tablet browser — no model stored on tablet, runs 70B models at 20–40 tok/sec."
-        },
-        {
-          "url": "/images/run-ai-on-tablet-ipad-android-model-by-device-hero-en.webp",
-          "title": "Best model by tablet: iPad Pro M5 (12 GB / 16 GB) reaches 32–38 tok/sec on Llama 3.2 3B; iPad Air M4 runs Phi-4 Mini at 18–20 tok/sec; Android 8 GB reaches 10–15 tok/sec via Termux; Pixel Tablet requires remote connection due to slow Tensor G2 chip."
         }
       ]
     },
@@ -7193,12 +7142,8 @@
       ],
       "images": [
         {
-          "url": "/images/deepseek-vs-qwen-local-comparison-2026-benchmark-comparison-en.svg",
-          "title": "For math and step-by-step reasoning, DeepSeek-R1-Distill-Qwen-32B scores 94% on MATH-500 vs 90.3% for Qwen3 32B. For coding and Chinese text, Qwen3 32B scores 91.5% HumanEval vs 83% for the DeepSeek distill."
-        },
-        {
           "url": "/images/deepseek-vs-qwen-local-comparison-2026-use-case-decision-en.svg",
-          "title": "Use-case guide for DeepSeek vs Qwen: math tutoring and reasoning chains favor DeepSeek-R1-Distill-Qwen, while code generation (Qwen2.5-Coder 32B, 91.5% HumanEval) and Chinese-language chat favor Qwen3."
+          "title": "Use-case guide for DeepSeek vs Qwen: DeepSeek-R1 distills for math tutoring and visible reasoning, Qwen3-Coder for code, Qwen3 for Chinese-language chat."
         }
       ]
     },
@@ -9350,6 +9295,708 @@
       "images": []
     },
     "best-offline-speech-to-text-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-dictation-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-dictation-apps-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-dictation-apps-for-iphone": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-dictation-apps-for-android": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-speech-to-text-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-speech-to-text-apps-for-mac": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-speech-to-text-apps-for-iphone": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-free-open-source-local-ai-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-apps-for-raspberry-pi": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-apps-for-ipad": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-apps-for-linux": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-roleplay-companion-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-apps-for-windows": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-security-camera-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-voice-cloning-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-video-generation-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-music-audio-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-video-editing-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-writing-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-workflow-builders": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-subtitle-dubbing-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-photo-libraries": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ocr-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-text-to-speech-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-terminal-coding-agents": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-photo-editing-upscaling-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-image-generation-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-code-assistants": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-computer-use-agents": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-notes-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-translation-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-agents": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-mcp-servers": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-search-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-chat-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-inference-engines": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-meeting-notes-apps": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-local-ai-personal-assistants": {
+      "dateModified": "2026-12-26",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-26",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "best-offline-dictation-apps": {
       "dateModified": "2026-12-26",
       "lastFactChecked": null,
       "publishDate": "2026-12-26",

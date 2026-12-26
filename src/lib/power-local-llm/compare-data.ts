@@ -7,7 +7,7 @@ import type { CompareValue, OSKey, ToolRecord } from './apps/types'
 import type { Language } from '@/lib/blog/blogContent'
 import featureReviewIndex from '@/generated/feature-review-index.json'
 import { compareStrings, fmt, groupLabel, type CompareStrings, type CompareUiKey } from './compare-i18n'
-import { LIST_ROUNDUP } from './list-roundups'
+import { LIST_ROUNDUP, isPlainOpenSourceLicense } from './list-roundups'
 
 // Serializable comparison data for one category group. Built on the server from the tool records
 // (the single source of truth) and handed to client components as props, so the client bundle never
@@ -448,6 +448,7 @@ export function listRoundupTools(slug: string): ToolRecord[] {
       if (!reviewUrlSlug(t) || t.locality === 'cloud' || t.upstreamStatus?.state === 'archived') return false
       if (f.exclude?.includes(t.slug)) return false
       if (f.include?.includes(t.slug)) return true
+      if (f.openSource && !(t.price === 'free' && isPlainOpenSourceLicense(t.license))) return false
       return t.categories.some((c) => f.cats.includes(c)) && (!f.plat || !!t.platforms?.includes(f.plat))
     })
     .sort((a, b) => a.name.localeCompare(b.name))

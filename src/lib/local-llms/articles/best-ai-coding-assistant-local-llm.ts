@@ -341,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which AI coding assistant has the best local LLM support?',
-            a: 'For individuals, Cline: Ollama and LM Studio are documented and no account is needed. Continue.dev was built around local models but is read-only.',
+            a: 'For individuals, Cline: Ollama and LM Studio are documented and no account is needed. Continue.dev lists Ollama as a provider but is read-only.',
           },
           {
             q: 'Is Continue.dev still free and maintained?',
@@ -377,7 +377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Continue.dev work in JetBrains IDEs?',
-            a: 'It shipped a JetBrains plugin before becoming read-only, and it receives no fixes. Cline also offers a [JetBrains plugin](https://github.com/cline/cline).',
+            a: 'It shipped a JetBrains plugin before becoming read-only, and it is no longer maintained. Cline also offers a [JetBrains plugin](https://github.com/cline/cline).',
           },
           {
             q: 'How does Devin Desktop (formerly Windsurf) compare to Grok Build (formerly Cursor)?',
@@ -780,7 +780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué asistente tiene el mejor soporte de LLM local?',
-            a: 'Para particulares, Cline: Ollama y LM Studio documentados y sin cuenta. Continue.dev se creó para modelos locales, pero está en solo lectura.',
+            a: 'Para particulares, Cline: Ollama y LM Studio documentados y sin cuenta. Continue.dev lista Ollama como proveedor, pero está en solo lectura.',
           },
           {
             q: '¿Continue.dev sigue siendo gratis y mantenido?',
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Continue.dev funciona en los IDE de JetBrains?',
-            a: 'Tuvo un plugin de JetBrains antes de quedar en solo lectura, sin correcciones. Cline también ofrece un [plugin de JetBrains](https://github.com/cline/cline).',
+            a: 'Tuvo un plugin de JetBrains antes de quedar en solo lectura y ya no recibe mantenimiento. Cline también ofrece un [plugin de JetBrains](https://github.com/cline/cline).',
           },
           {
             q: '¿En qué se diferencian Devin Desktop (antes Windsurf) y Grok Build (antes Cursor)?',
@@ -1243,7 +1243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي مساعد يدعم LLM المحلي بشكل أفضل؟',
-            a: 'للأفراد: Cline، فـ Ollama وLM Studio موثَّقان ولا حساب مطلوب. أما Continue.dev فبُني للنماذج المحلية لكنه للقراءة فقط.',
+            a: 'للأفراد: Cline، فـ Ollama وLM Studio موثَّقان ولا حساب مطلوب. أما Continue.dev فيُدرج Ollama مزوّدًا لكنه للقراءة فقط.',
           },
           {
             q: 'هل لا يزال Continue.dev مجانيًا ومُصانًا؟',
@@ -1279,7 +1279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يعمل Continue.dev في بيئات JetBrains؟',
-            a: 'كانت له إضافة JetBrains قبل أن يصبح للقراءة فقط، ولا تتلقى إصلاحات. ويوفّر Cline أيضًا [إضافة JetBrains](https://github.com/cline/cline).',
+            a: 'كانت له إضافة JetBrains قبل أن يصبح للقراءة فقط، ولم تعد تُصان. ويوفّر Cline أيضًا [إضافة JetBrains](https://github.com/cline/cline).',
           },
           {
             q: 'كيف يقارن Devin Desktop (Windsurf سابقًا) بـ Grok Build (Cursor سابقًا)؟',
@@ -1709,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual assistente tem o melhor suporte a LLM local?',
-            a: 'Para pessoas físicas, o Cline: Ollama e LM Studio documentados e sem conta. O Continue.dev foi feito para modelos locais, mas está somente leitura.',
+            a: 'Para pessoas físicas, o Cline: Ollama e LM Studio documentados e sem conta. O Continue.dev lista o Ollama como provedor, mas está somente leitura.',
           },
           {
             q: 'O Continue.dev ainda é grátis e mantido?',
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Continue.dev funciona em IDEs JetBrains?',
-            a: 'Tinha um plugin JetBrains antes de virar somente leitura, sem correções desde então. O Cline também oferece um [plugin JetBrains](https://github.com/cline/cline).',
+            a: 'Tinha um plugin JetBrains antes de virar somente leitura e não é mais mantido. O Cline também oferece um [plugin JetBrains](https://github.com/cline/cline).',
           },
           {
             q: 'Como o Devin Desktop (antigo Windsurf) se compara ao Grok Build (antigo Cursor)?',
@@ -2149,7 +2149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welcher KI-Coding-Assistent unterstützt lokale LLMs am besten?',
-            a: 'Für Einzelpersonen Cline: Ollama und LM Studio sind dokumentiert, ein Konto ist nicht nötig. Continue.dev wurde für lokale Modelle gebaut, ist aber schreibgeschützt.',
+            a: 'Für Einzelpersonen Cline: Ollama und LM Studio sind dokumentiert, ein Konto ist nicht nötig. Continue.dev listet Ollama als Anbieter, ist aber schreibgeschützt.',
           },
           {
             q: 'Ist Continue.dev noch kostenlos und gepflegt?',
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Funktioniert Continue.dev in JetBrains-IDEs?',
-            a: 'Vor dem Schreibschutz gab es ein JetBrains-Plugin, das keine Korrekturen mehr erhält. Cline bietet ebenfalls ein [JetBrains-Plugin](https://github.com/cline/cline).',
+            a: 'Vor dem Schreibschutz gab es ein JetBrains-Plugin, das nicht mehr gepflegt wird. Cline bietet ebenfalls ein [JetBrains-Plugin](https://github.com/cline/cline).',
           },
           {
             q: 'Wie unterscheidet sich Devin Desktop (früher Windsurf) von Grok Build (früher Cursor)?',
@@ -2587,7 +2587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quel assistant a le meilleur support de LLM local ?',
-            a: 'Pour les particuliers, Cline : Ollama et LM Studio documentés, sans compte. Continue.dev a été conçu pour les modèles locaux mais est en lecture seule.',
+            a: 'Pour les particuliers, Cline : Ollama et LM Studio documentés, sans compte. Continue.dev liste Ollama comme fournisseur mais est en lecture seule.',
           },
           {
             q: 'Continue.dev est-il encore gratuit et maintenu ?',
@@ -2623,7 +2623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Continue.dev fonctionne-t-il dans les IDE JetBrains ?',
-            a: 'Il proposait un plugin JetBrains avant de passer en lecture seule, sans correctifs depuis. Cline propose aussi un [plugin JetBrains](https://github.com/cline/cline).',
+            a: 'Il proposait un plugin JetBrains avant de passer en lecture seule, et n\'est plus maintenu. Cline propose aussi un [plugin JetBrains](https://github.com/cline/cline).',
           },
           {
             q: 'Devin Desktop (ex-Windsurf) face à Grok Build (ex-Cursor) ?',
@@ -2946,7 +2946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'ローカルLLM対応が最も充実しているのはどれですか？',
-          a: '個人ならClineです。OllamaとLM Studioが文書化され、アカウントも不要です。Continue.devはローカル向けに作られましたが読み取り専用です。',
+          a: '個人ならClineです。OllamaとLM Studioが文書化され、アカウントも不要です。Continue.devはOllamaをプロバイダーとして挙げていますが読み取り専用です。',
         },
         {
           q: 'Continue.devは今も無料で保守されていますか？',
@@ -2982,7 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Continue.devはJetBrains系IDEで使えますか？',
-          a: '読み取り専用になる前はJetBrainsプラグインがありましたが修正はありません。Clineにも[JetBrainsプラグイン](https://github.com/cline/cline)があります。',
+          a: '読み取り専用になる前はJetBrainsプラグインがありましたがメンテナンスは終了しています。Clineにも[JetBrainsプラグイン](https://github.com/cline/cline)があります。',
         },
         {
           q: 'Devin Desktop（旧Windsurf）とGrok Build（旧Cursor）はどう違いますか？',
@@ -3301,7 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '哪款助手本地LLM支持最好？',
-          a: '个人用户选 Cline：Ollama 和 LM Studio 有文档且无需账户。Continue.dev 为本地模型而建，但已只读。',
+          a: '个人用户选 Cline：Ollama 和 LM Studio 有文档且无需账户。Continue.dev 将 Ollama 列为提供方，但已只读。',
         },
         {
           q: 'Continue.dev 还免费且在维护吗？',
@@ -3337,7 +3337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Continue.dev 能在 JetBrains IDE 中使用吗？',
-          a: '只读前提供 JetBrains 插件，之后无修复。Cline 也提供[JetBrains 插件](https://github.com/cline/cline)。',
+          a: '只读前提供 JetBrains 插件，之后不再维护。Cline 也提供[JetBrains 插件](https://github.com/cline/cline)。',
         },
         {
           q: 'Devin Desktop（原 Windsurf）与 Grok Build（原 Cursor）如何比较？',
@@ -3759,7 +3759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 LLM 지원이 가장 좋은 어시스턴트는 무엇입니까?',
-            a: '개인이라면 Cline입니다. Ollama와 LM Studio가 문서화되고 계정이 필요 없습니다. Continue.dev는 로컬 모델용으로 만들어졌지만 읽기 전용입니다.',
+            a: '개인이라면 Cline입니다. Ollama와 LM Studio가 문서화되고 계정이 필요 없습니다. Continue.dev는 Ollama를 제공자로 나열하지만 읽기 전용입니다.',
           },
           {
             q: 'Continue.dev는 여전히 무료이며 유지보수됩니까?',
@@ -3795,7 +3795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Continue.dev는 JetBrains IDE에서 동작합니까?',
-            a: '읽기 전용이 되기 전 JetBrains 플러그인이 있었고 이후 수정은 없습니다. Cline도 [JetBrains 플러그인](https://github.com/cline/cline)을 제공합니다.',
+            a: '읽기 전용이 되기 전 JetBrains 플러그인이 있었고 이후 유지보수되지 않습니다. Cline도 [JetBrains 플러그인](https://github.com/cline/cline)을 제공합니다.',
           },
           {
             q: 'Devin Desktop(옛 Windsurf)과 Grok Build(옛 Cursor)는 어떻게 다릅니까?',
