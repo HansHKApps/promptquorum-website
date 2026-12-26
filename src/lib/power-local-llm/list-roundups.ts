@@ -93,4 +93,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-agents-for-windows': { cats: ['autonomous-agents'], plat: 'win', exclude: ['holmesgpt', 'pentagi', 'strix', 'phone-harness', 'nanobrowser', 'webbrain', 'browser-use', 'skyvern', 'bisheng', 'multica', 'loci-ai'] },
   'best-local-ai-agents-open-source': { cats: ['autonomous-agents'], openSource: true, include: ['abu'], exclude: ['aurora-sre', 'holmesgpt', 'strix', 'openhack', 'vigil-soc', 'pentagi', 'tradingagents', 'phone-harness', 'mika', 'seekerclaw', 'nanobrowser', 'webbrain', 'browser-use', 'skyvern', 'orbi', 'paperclip', 'multica', 'agenta', 'paca', 'bisheng', 'helix', 'loci-ai'] },
   'best-local-computer-use-agents-for-mac': { cats: ['computer-browser-agents'], plat: 'mac', exclude: ['loci-ai', 'nativemind', 'observer-ai', 'phone-harness', 'sentient-os'] },
+  'local-ai-dictation-apps-compared': { cats: ['dictation'], columns: ['interfaces'] },
 }
