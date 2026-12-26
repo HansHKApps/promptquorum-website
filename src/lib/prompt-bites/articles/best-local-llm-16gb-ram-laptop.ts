@@ -140,7 +140,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Is 32 GB RAM worth the upgrade for local LLMs?',
             a: 'Yes, if you run 14B+ models regularly, want long context, or keep the model loaded next to heavy applications. At 32 GB you can run Gemma 4 26B (16–19 GB), Qwen3.5 27B (17–20 GB), Qwen3.6 27B (17–19 GB), and Qwen3-Coder 30B (19 GB) for coding. For most users running 4–9B models, 16 GB is enough.',
           },
-          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it." },
         ],
       },
       relatedReading: {
@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Lohnt sich ein 32-GB-RAM-Upgrade für lokale LLMs?',
             a: 'Ja, wenn Sie regelmäßig 14B+-Modelle ausführen, langen Kontext wollen oder das Modell neben ressourcenintensiven Anwendungen geladen halten. Mit 32 GB laufen Gemma 4 26B (16–19 GB), Qwen3.5 27B (17–20 GB), Qwen3.6 27B (17–19 GB) und fürs Coding Qwen3-Coder 30B (19 GB). Für die meisten Nutzer mit 4–9B-Modellen reichen 16 GB.',
           },
-          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet." },
         ],
       },
       relatedReading: {
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Passer à 32 Go de RAM vaut-il le coup pour les LLM locaux ?',
             a: 'Oui, si vous exécutez régulièrement des modèles 14B+, voulez un long contexte ou gardez le modèle chargé à côté d\'applications lourdes. Avec 32 Go, vous pouvez exécuter Gemma 4 26B (16–19 Go), Qwen3.5 27B (17–20 Go), Qwen3.6 27B (17–19 Go) et Qwen3-Coder 30B (19 Go) pour le Coding. Pour la plupart des utilisateurs de modèles 4–9B, 16 Go suffisent.',
           },
-          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé." },
         ],
       },
       relatedReading: {
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'ローカル LLM 用に 32 GB RAM へのアップグレードは価値がありますか？',
             a: '14B 以上のモデルを定期的に使う場合、長いコンテキストが必要な場合、重いアプリと並行してモデルをロードしたままにする場合は価値があります。32 GB なら Gemma 4 26B（16～19 GB）、Qwen3.5 27B（17～20 GB）、Qwen3.6 27B（17～19 GB）、Coding 用の Qwen3-Coder 30B（19 GB）が動かせます。4～9B モデルを使う大半のユーザーには 16 GB で十分です。',
           },
-          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '¿Vale la pena actualizar a 32 GB de RAM para LLMs locales?',
             a: 'Sí, si ejecutas con frecuencia modelos de 14B o más, quieres contexto largo o mantienes el modelo cargado junto a aplicaciones pesadas. Con 32 GB puedes ejecutar Gemma 4 26B (16–19 GB), Qwen3.5 27B (17–20 GB), Qwen3.6 27B (17–19 GB) y Qwen3-Coder 30B (19 GB) para programar. Para la mayoría de usuarios de modelos de 4–9B, 16 GB son suficientes.',
           },
-          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado." },
         ],
       },
       relatedReading: {
@@ -655,7 +655,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Vale a pena atualizar para 32 GB de RAM para LLMs locais?',
             a: 'Sim, se você executa modelos de 14B ou mais com frequência, quer contexto longo ou mantém o modelo carregado junto de aplicativos pesados. Com 32 GB é possível rodar o Gemma 4 26B (16–19 GB), o Qwen3.5 27B (17–20 GB), o Qwen3.6 27B (17–19 GB) e, para programar, o Qwen3-Coder 30B (19 GB). Para a maioria dos usuários de modelos de 4–9B, 16 GB bastam.',
           },
-          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou." },
         ],
       },
       relatedReading: {
@@ -758,7 +758,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'هل تستحق الترقية إلى 32 جيجابايت RAM للنماذج المحلية؟',
             a: 'نعم، إذا كنت تشغّل نماذج 14B فأكثر بانتظام، أو تريد سياقاً طويلاً، أو تُبقي النموذج محمّلاً بجانب تطبيقات ثقيلة. مع 32 جيجابايت يمكنك تشغيل Gemma 4 26B (16–19 جيجابايت) وQwen3.5 27B (17–20 جيجابايت) وQwen3.6 27B (17–19 جيجابايت) وQwen3-Coder 30B (19 جيجابايت) للبرمجة. ولمعظم مستخدمي نماذج 4–9B تكفي 16 جيجابايت.',
           },
-          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum." },
         ],
       },
       relatedReading: {
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '为了本地 LLM 升级到 32 GB 内存值得吗？',
             a: '如果你经常运行 14B 以上模型、需要长上下文，或要在运行大型应用的同时保持模型加载，就值得。32 GB 可运行 Gemma 4 26B（16–19 GB）、Qwen3.5 27B（17–20 GB）、Qwen3.6 27B（17–19 GB），以及用于编程的 Qwen3-Coder 30B（19 GB）。对于大多数运行 4–9B 模型的用户，16 GB 足够。',
           },
-          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。" },
         ],
       },
       relatedReading: {
@@ -988,7 +988,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '로컬 LLM을 위해 32 GB RAM으로 업그레이드할 가치가 있습니까?',
             a: '14B 이상 모델을 자주 실행하거나 긴 컨텍스트가 필요하거나 무거운 애플리케이션과 함께 모델을 로드해 두려면 가치가 있습니다. 32 GB에서는 Gemma 4 26B(16–19 GB), Qwen3.5 27B(17–20 GB), Qwen3.6 27B(17–19 GB), 코딩용 Qwen3-Coder 30B(19 GB)를 실행할 수 있습니다. 4–9B 모델을 실행하는 대부분의 사용자에게는 16 GB면 충분합니다.',
           },
-          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {

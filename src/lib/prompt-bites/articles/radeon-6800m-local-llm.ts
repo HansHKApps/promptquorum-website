@@ -111,7 +111,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'How hot does the 6800M get running LLMs continuously?',
             a: 'Sustained inference loads the GPU much like a gaming session, so laptop temperatures can reach the 80s °C depending on cooling. Monitor your own temperatures, keep the vents clear, and consider a modest undervolt in Radeon Software (Windows) or CoreCtrl (Linux) if the laptop throttles. Undervolting is at your own risk: it can cause instability and may affect your warranty.',
           },
-          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. This page's comparison was written before that release, and PromptQuorum has not tested Qwen4-35B-A3B." },
+          { q: "Is there a newer Qwen model than the ones compared here?", a: "Yes. According to the [official Qwen4 repository](https://github.com/QwenLM/Qwen4), Qwen released the open weights of Qwen4-35B-A3B on 4 December 2026. The model card lists it as a mixture-of-experts model under Apache 2.0; PromptQuorum has not tested it." },
         ],
       },
       relatedReading: {
@@ -224,7 +224,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Wie heiß wird die 6800M bei dauerhafter LLM-Nutzung?',
             a: 'Dauerhafte Inferenz belastet die GPU ähnlich wie eine Gaming-Session; je nach Kühlung können Laptop-Temperaturen in den 80er-°C-Bereich steigen. Überwachen Sie Ihre eigenen Temperaturen, halten Sie die Lüftungsöffnungen frei und erwägen Sie ein moderates Undervolting in Radeon Software (Windows) oder CoreCtrl (Linux), falls der Laptop drosselt. Undervolting erfolgt auf eigenes Risiko: Es kann zu Instabilität führen und die Garantie beeinträchtigen.',
           },
-          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Der Vergleich auf dieser Seite entstand vor dieser Veröffentlichung, und PromptQuorum hat Qwen4-35B-A3B nicht getestet." },
+          { q: "Gibt es ein neueres Qwen-Modell als die hier verglichenen?", a: "Ja. Laut dem [offiziellen Qwen4-Repository](https://github.com/QwenLM/Qwen4) hat Qwen am 4. Dezember 2026 die offenen Gewichte von Qwen4-35B-A3B veröffentlicht. Laut Modellkarte ist es ein Mixture-of-Experts-Modell unter Apache 2.0; PromptQuorum hat es nicht getestet." },
         ],
       },
       relatedReading: {
@@ -337,7 +337,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Quelle température atteint la 6800M lors d\'une utilisation continue ?',
             a: 'Une inférence soutenue sollicite le GPU comme une session de jeu ; selon le refroidissement, les températures d\'un portable peuvent atteindre les 80 °C. Surveillez vos propres températures, dégagez les aérations et envisagez un léger undervolting dans Radeon Software (Windows) ou CoreCtrl (Linux) si le portable bride ses performances. Le undervolting se fait à vos risques : il peut provoquer des instabilités et affecter la garantie.',
           },
-          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La comparaison de cette page a été rédigée avant cette publication, et PromptQuorum n'a pas testé Qwen4-35B-A3B." },
+          { q: "Existe-t-il un modèle Qwen plus récent que ceux comparés ici ?", a: "Oui. Selon le [dépôt officiel Qwen4](https://github.com/QwenLM/Qwen4), Qwen a publié les poids ouverts de Qwen4-35B-A3B le 4 décembre 2026. La fiche du modèle le présente comme un modèle mixture-of-experts sous licence Apache 2.0 ; PromptQuorum ne l’a pas testé." },
         ],
       },
       relatedReading: {
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '6800M は継続的な LLM 推論でどのくらい熱くなりますか？',
             a: '継続的な推論はゲームプレイと同様に GPU に負荷をかけ、冷却次第ではノート PC の温度が 80℃台に達することがあります。ご自身で温度を監視し、通気口を確保し、スロットリングが起きる場合は Radeon Software（Windows）または CoreCtrl（Linux）で控えめなアンダーボルトを検討してください。undervolt は自己責任で行ってください。不安定になったり保証に影響したりする可能性があります。',
           },
-          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。このページの比較はその公開前に書かれたもので、PromptQuorumはQwen4-35B-A3Bをテストしていません。" },
+          { q: "ここで比較しているモデルより新しいQwenモデルはありますか？", a: "はい。[Qwen4の公式リポジトリ](https://github.com/QwenLM/Qwen4)によると、Qwenは2026年12月4日にQwen4-35B-A3Bのオープンウェイトを公開しました。モデルカードでは、Apache 2.0ライセンスのmixture-of-experts（MoE）モデルとされています。PromptQuorumはこのモデルをテストしていません。" },
         ],
       },
       relatedReading: {
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '6800M 持续运行 LLM 时会有多热？',
             a: '持续推理对 GPU 的负载与游戏类似，视散热而定，笔记本温度可能达到 80 多摄氏度。请监控自己的温度，保持通风口畅通，若笔记本降频，可考虑在 Radeon Software（Windows）或 CoreCtrl（Linux）中适度降压。降压需自行承担风险：可能导致不稳定，并可能影响保修。',
           },
-          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。本页的对比写于该发布之前，PromptQuorum 未测试 Qwen4-35B-A3B。" },
+          { q: "有没有比这里对比的更新的 Qwen 模型？", a: "有。据 [Qwen4 官方仓库](https://github.com/QwenLM/Qwen4)，Qwen 于 2026年12月4日发布了 Qwen4-35B-A3B 的开放权重。模型卡将其列为采用 Apache 2.0 许可的混合专家（MoE）模型；PromptQuorum 未测试该模型。" },
         ],
       },
       relatedReading: {
@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Quanto a 6800M esquenta rodando LLMs continuamente?',
             a: 'A inferência contínua exige da GPU algo parecido com uma sessão de jogos; dependendo da refrigeração, as temperaturas do notebook podem chegar à casa dos 80 °C. Monitore suas próprias temperaturas, mantenha as saídas de ar livres e considere um undervolt moderado no Radeon Software (Windows) ou no CoreCtrl (Linux) se o notebook reduzir o desempenho. O undervolt é por sua conta e risco: pode causar instabilidade e afetar a garantia.',
           },
-          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. A comparação desta página foi escrita antes desse lançamento, e a PromptQuorum não testou o Qwen4-35B-A3B." },
+          { q: "Existe um modelo Qwen mais novo do que os comparados aqui?", a: "Sim. Segundo o [repositório oficial do Qwen4](https://github.com/QwenLM/Qwen4), a Qwen publicou os pesos abertos do Qwen4-35B-A3B em 4 de dezembro de 2026. O cartão do modelo o descreve como um modelo mixture-of-experts sob a licença Apache 2.0; a PromptQuorum não o testou." },
         ],
       },
       relatedReading: {
@@ -789,7 +789,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '¿Cuánto se calienta la 6800M ejecutando LLMs de forma continua?',
             a: 'La inferencia sostenida exige a la GPU algo parecido a una sesión de juego; según la refrigeración, las temperaturas del portátil pueden llegar a los 80 °C. Supervisa tus propias temperaturas, mantén libres las salidas de aire y considera un undervolt moderado en Radeon Software (Windows) o CoreCtrl (Linux) si el portátil reduce el rendimiento. El undervolt es bajo tu propia responsabilidad: puede causar inestabilidad y afectar la garantía.',
           },
-          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La comparación de esta página se escribió antes de ese lanzamiento, y PromptQuorum no ha probado Qwen4-35B-A3B." },
+          { q: "¿Hay un modelo Qwen más reciente que los comparados aquí?", a: "Sí. Según el [repositorio oficial de Qwen4](https://github.com/QwenLM/Qwen4), Qwen publicó los pesos abiertos de Qwen4-35B-A3B el 4 de diciembre de 2026. La ficha del modelo lo describe como un modelo mixture-of-experts con licencia Apache 2.0; PromptQuorum no lo ha probado." },
         ],
       },
       relatedReading: {
@@ -902,7 +902,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'ما مدى سخونة 6800M عند تشغيل نماذج اللغة باستمرار؟',
             a: 'يحمّل الاستنتاج المستمر وحدة GPU بما يشبه جلسة ألعاب؛ وبحسب التبريد قد تبلغ حرارة الحاسوب المحمول الثمانينيات المئوية. راقب درجات حرارة جهازك، وأبقِ فتحات التهوية مفتوحة، وفكّر في خفض جهد معتدل في Radeon Software (على Windows) أو CoreCtrl (على Linux) إذا خفّض الجهاز أداءه. خفض الجهد على مسؤوليتك الخاصة: فقد يسبب عدم استقرار وقد يؤثر في الضمان.',
           },
-          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. كُتبت مقارنة هذه الصفحة قبل ذلك الإصدار، ولم تختبر PromptQuorum النموذج Qwen4-35B-A3B." },
+          { q: "هل يوجد نموذج Qwen أحدث من النماذج المقارَنة هنا؟", a: "نعم. وفق [المستودع الرسمي لـ Qwen4](https://github.com/QwenLM/Qwen4)، نشرت Qwen الأوزان المفتوحة لنموذج Qwen4-35B-A3B في 4 ديسمبر 2026. وتصفه بطاقة النموذج بأنه نموذج mixture-of-experts برخصة Apache 2.0، ولم تختبره PromptQuorum." },
         ],
       },
       relatedReading: {
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '6800M은 LLM을 계속 실행하면 얼마나 뜨거워집니까?',
             a: '지속적인 추론은 게임 세션처럼 GPU에 부하를 주며, 쿨링에 따라 노트북 온도가 80℃대에 이를 수 있습니다. 본인 기기의 온도를 모니터링하고 통풍구를 확보하세요. 스로틀링이 발생하면 Radeon Software(Windows) 또는 CoreCtrl(Linux)에서 적당한 언더볼팅을 고려할 수 있습니다. 언더볼팅은 본인 책임하에 진행하세요. 불안정을 일으키거나 보증에 영향을 줄 수 있습니다.',
           },
-          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 이 페이지의 비교는 그 공개 이전에 작성되었으며 PromptQuorum은 Qwen4-35B-A3B를 테스트하지 않았습니다." },
+          { q: "여기서 비교한 모델보다 더 새로운 Qwen 모델이 있나요?", a: "네. [Qwen4 공식 저장소](https://github.com/QwenLM/Qwen4)에 따르면 Qwen은 2026년 12월 4일 Qwen4-35B-A3B의 오픈 웨이트를 공개했습니다. 모델 카드에는 Apache 2.0 라이선스의 mixture-of-experts(MoE) 모델로 소개되어 있으며, PromptQuorum은 이 모델을 테스트하지 않았습니다." },
         ],
       },
       relatedReading: {
