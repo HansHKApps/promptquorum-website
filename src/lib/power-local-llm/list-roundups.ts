@@ -129,4 +129,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'local-ai-multi-agent-orchestration-compared': { cats: ['multi-agent-orchestration'], columns: ['interfaces'], include: ['langgraph', 'microsoft-agent-framework', 'semantic-kernel', 'rapr-ai'], exclude: ['holaos'] },
   'best-local-ai-writing-apps-for-mac': { cats: ['writing-email'], plat: 'mac', exclude: ['dossier', 'open-science-desktop', 'loyal-ai'] },
   'best-local-ai-writing-apps-for-windows': { cats: ['writing-email'], plat: 'win', exclude: ['loyal-ai', 'open-science-desktop', 'onlyoffice-docs'] },
+  'best-local-terminal-coding-agents-for-mac': { cats: ['terminal-coding-agents'], plat: 'mac', exclude: ['claude-command-center', 'cloud-cli', 'codeg', 'mindfs', 'munder-difflin', 'openchamber', 'valo', 'eca', 'loors'] },
+  'best-local-terminal-coding-agents-for-windows': { cats: ['terminal-coding-agents'], plat: 'win', exclude: ['claude-command-center', 'cloud-cli', 'codeg', 'mindfs', 'munder-difflin', 'openchamber', 'valo', 'eca', 'loors'] },
+  'best-local-terminal-coding-agents-open-source': { cats: ['terminal-coding-agents'], openSource: true, include: ['codex-cli', 'opencode', 'jcode'], exclude: ['codeg', 'mindfs', 'openchamber', 'eca'] },
 }
