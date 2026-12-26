@@ -2647,7 +2647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Un outil de code IA fonctionne-t-il entièrement hors ligne ?',
-            a: 'Selon sa [documentation](https://lmstudio.ai/docs/app/offline), LM Studio peut fonctionner sans connexion internet. PromptQuorum n'a pas testé de configuration de programmation entièrement hors ligne. Les éditeurs cloud exigent une connexion.',
+            a: 'Selon sa [documentation](https://lmstudio.ai/docs/app/offline), LM Studio peut fonctionner sans connexion internet. PromptQuorum n\'a pas testé de configuration de programmation entièrement hors ligne. Les éditeurs cloud exigent une connexion.',
           },
           {
             q: 'Comment passer de GitHub Copilot à une alternative locale ?',
