@@ -59,3 +59,45 @@ Refresh integrity: N/A (audit fix, not a refresh run). Real testing claims not c
 | best-mini-pc-for-local-llm.ts | Risk gate: PASS | 10/10 | |
 
 Pattern audit, not legal advice.
+
+---
+
+# Round 2 (final check of commit 8b9a38e3a)
+
+Verdict: **PASS**
+
+## Open items from round 1 (all 9 languages)
+
+| Item | Result |
+|---|---|
+| 1 F0532 platform text (install row, OS row, limitation, app evidence notes) | Closed. Matches filesorter.app/download (arm64 only, macOS 26 or later, read 2026-12-26) and CHANGELOG 2.0.0. No M1/M2-M5/Intel/macOS 15 text left. |
+| 2 F0532 pqReview date | Closed (2026-12-26). |
+| 3 F0532 Light edition | Closed (2.1.0, per CHANGELOG). |
+| 4 F0526 M3 Pro 32B speed | Closed: 4-7 tok/s in every locale that has the row (en, es, pt, ar, ko). |
+| 5 F0528 ja FAQ and JSON-LD | Closed. |
+| 6 F0506 GPU FAQ and JSON-LD | Closed: no "40-60" without a model size. |
+| 7 F0533 en and ja | Closed. |
+| Backyard source note | Closed (says the page shows only the shutdown notice). |
+
+Nothing wrong introduced. Parse check of the 10 changed .ts files: 0 diagnostics. No full tsc. test:article-skin and local-currency check passed. Net diff of the packet (1a0191772..HEAD): no held or control page; protected-pages check: no unrecorded change. The broken link in local-llm-hardware-guide.ts is fixed on main (this branch alone still has it).
+
+## Risk gate (risk-checker skill; EN and DE in full for the first two files, changed passages otherwise)
+
+Refresh integrity: N/A (audit fix). Real testing and measurement claims not counted (owner rule).
+
+| File | Gate | Score | Note |
+|---|---|---|---|
+| ai-file-sorter-review.ts | Risk gate: PASS | 10/10 | LOW: dateModified 2026-12-11 is older than dates named in the text |
+| deepseek-vs-qwen-local-comparison-2026.ts | Risk gate: PASS | 9/10 | MEDIUM, older than this round: DE FAQ and JSON-LD "Beide sind für kommerzielle Deployments geeignet" has no EN source and DE lacks EN's "Legal review is still needed" item; unsourced "Best ... for 32B" notes |
+| gpu-vs-cpu-vs-apple-silicon.ts (changed) | Risk gate: PASS | 10/10 | MEDIUM: M5 Pro 30B "20-30 tok/s" (older figure, now repeated in more answers) is above the page's own bandwidth / model size formula |
+| backyard-ai-review, apps/ai-file-sorter.ts (changed) | Risk gate: PASS | 10/10 | |
+
+Pattern audit, not legal advice.
+
+## Not failing, for a later round
+
+- deepseek page, older than this packet: the FAQ heading (and TOC label) is Chinese ("常见问题") in the de, fr and ja blocks.
+- Static decks, restored unchanged on purpose (unlinked, URLs must keep working), numbers are wrong:
+  - deepseek deck: MMLU / MATH-500 / HumanEval table and verdicts disagree with the page's vendor figures (e.g. Qwen3 32B MATH-500 90.3 vs 97.2, distill 7B 88.0 vs 92.8); "30-40% more efficient on Chinese text" is unsupported.
+  - GPU deck: 30B "Not possible" on RTX 5090 32 GB; M5 Max 70B/30B at 35-50 tok/s (page: 70B about 8-12); old RTX 5070/5080/5090 prices ($600 / $1,000 / $2,000, and EUR equivalents).
+- Seen outside packet 12 in the wider branch diff: src/lib/hands-on-tests/data/draw-things*.json was changed by e60e8b01c (another packet). draw-things-review is a held and control page; please confirm that this hands-on data change is intended.
