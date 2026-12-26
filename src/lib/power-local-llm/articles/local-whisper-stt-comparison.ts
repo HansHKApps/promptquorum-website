@@ -2502,7 +2502,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'why-local-stt',
         title: 'なぜローカル音声認識なのか？',
         content:
-          'クラウドSTTサービス（Google Speech-to-Text、AWS Transcribe、Azure Speech）は音声1分当たりの料金を請求し、通常$0.006〜$0.024/分 — そして音声をリモートサーバーに送信します。プライバシーが重要なアプリケーション（医療口述、法的録音、ジャーナリストのインタビュー、企業会議）では、ローカル文字起こしなら音声を第三者のサービスに送信せずに済みます。',
+          'クラウドSTTサービス（Google Speech-to-Text、AWS Transcribe、Azure Speech）は音声1分当たりの料金を請求し、通常$0.006〜$0.024/分 — そして音声をリモートサーバーに送信します。プライバシーが重要なアプリケーション（医療口述、法的録音、ジャーナリストのインタビュー、企業会議）では、ローカル文字起こしなら音声を第三者のサービスに送信せずに済みます。価格は米ドル表記です。価格は地域や販売店により異なります。',
         items: [
           '**プライバシー：** どちらのツールもローカルで動作でき、音声をクラウドサービスに送信せずに済むため、文字起こしにクラウド事業者は関与しません。法的根拠や安全な保管といったデータ保護上の義務は引き続きご自身にあります。',
           '**コスト：** 分単位の費用はありません。クラウドSTTの一般的な定価（$0.006〜$0.024/分、最新の料金は各社で確認）では、週8時間の会議を文字起こしする開発者で月およそ$12〜50に相当し、ローカルならこの費用はかかりません（ハードウェアと電気代は含みません）。',
@@ -4076,7 +4076,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'why-local-stt',
         title: '¿Por qué reconocimiento de voz local?',
         content:
-          'Los servicios STT en la nube (Google Speech-to-Text, AWS Transcribe, Azure Speech) cobran por minuto de audio — típicamente $0,006–$0,024/minuto — y envían el audio a servidores remotos. Para aplicaciones sensibles a la privacidad (dictado médico, grabaciones legales, entrevistas periodísticas, reuniones corporativas), la transcripción local evita enviar el audio a un servicio de terceros.',
+          'Los servicios STT en la nube (Google Speech-to-Text, AWS Transcribe, Azure Speech) cobran por minuto de audio — típicamente $0,006–$0,024/minuto — y envían el audio a servidores remotos. Para aplicaciones sensibles a la privacidad (dictado médico, grabaciones legales, entrevistas periodísticas, reuniones corporativas), la transcripción local evita enviar el audio a un servicio de terceros. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         items: [
           '**Privacidad:** ambas herramientas pueden ejecutarse en local sin enviar el audio a un servicio cloud, así que ningún proveedor cloud tiene que intervenir en la transcripción. Las obligaciones de protección de datos, como la base legal y el almacenamiento seguro, siguen siendo tuyas.',
           '**Costo:** sin tarifas por minuto. Con los precios de lista habituales de STT en la nube ($0,006–$0,024/minuto; consulta los precios actuales), un desarrollador que transcribe 8 horas de reuniones por semana pagaría aproximadamente $12–50/mes, un gasto que la transcripción local evita (hardware y electricidad aparte).',
@@ -4877,7 +4877,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'why-local-stt',
         title: 'Por que reconhecimento de voz local?',
         content:
-          'Os serviços de STT na nuvem (Google Speech-to-Text, AWS Transcribe, Azure Speech) cobram por minuto de áudio — normalmente US$ 0,006–0,024/minuto — e enviam seu áudio para servidores remotos. Para aplicações sensíveis à privacidade (ditado médico, gravações jurídicas, entrevistas jornalísticas, reuniões corporativas), a transcrição local evita enviar o áudio a um serviço de terceiros.',
+          'Os serviços de STT na nuvem (Google Speech-to-Text, AWS Transcribe, Azure Speech) cobram por minuto de áudio — normalmente US$ 0,006–0,024/minuto — e enviam seu áudio para servidores remotos. Para aplicações sensíveis à privacidade (ditado médico, gravações jurídicas, entrevistas jornalísticas, reuniões corporativas), a transcrição local evita enviar o áudio a um serviço de terceiros. Preços em dólares; os preços no Brasil podem variar.',
         items: [
           '**Privacidade:** ambas as ferramentas podem rodar localmente sem enviar o áudio a um serviço de nuvem, então nenhum provedor de nuvem precisa participar da transcrição. As obrigações de proteção de dados, como base legal e armazenamento seguro, continuam sendo suas.',
           '**Custo:** sem tarifas por minuto. Com os preços de tabela comuns de STT na nuvem (US$ 0,006–0,024/minuto; confira os preços atuais), um desenvolvedor que transcreve 8 horas de reuniões por semana pagaria cerca de US$ 12–50/mês, gasto que a transcrição local evita (hardware e energia à parte).',
@@ -6478,7 +6478,7 @@ model = WhisperModel("small", device="cuda", compute_type="float32")`,
         id: 'why-local-stt',
         title: '로컬 음성 인식이 필요한 이유',
         content:
-          '클라우드 STT 서비스(Google Speech-to-Text, AWS Transcribe, Azure Speech)는 오디오 분당 요금을 부과하며 — 일반적으로 $0.006–$0.024/분 — 오디오를 원격 서버로 전송합니다. 개인 정보 보호가 중요한 애플리케이션(의료 받아쓰기, 법적 녹음, 저널리즘 인터뷰, 기업 회의)의 경우, 로컬 전사는 오디오를 제3자 서비스로 보내지 않아도 되게 해 줍니다.',
+          '클라우드 STT 서비스(Google Speech-to-Text, AWS Transcribe, Azure Speech)는 오디오 분당 요금을 부과하며 — 일반적으로 $0.006–$0.024/분 — 오디오를 원격 서버로 전송합니다. 개인 정보 보호가 중요한 애플리케이션(의료 받아쓰기, 법적 녹음, 저널리즘 인터뷰, 기업 회의)의 경우, 로컬 전사는 오디오를 제3자 서비스로 보내지 않아도 되게 해 줍니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         items: [
           '**개인 정보 보호:** 두 도구 모두 로컬에서 실행할 수 있어 오디오를 클라우드 서비스로 보내지 않아도 되므로, 전사 과정에 클라우드 사업자가 관여할 필요가 없습니다. 법적 근거와 안전한 보관 같은 개인정보 보호 의무는 여전히 사용자에게 있습니다.',
           '**비용:** 분당 요금 없음. 일반적인 클라우드 STT 정가($0.006–$0.024/분, 최신 요금은 제공업체에서 확인)로 계산하면 주당 8시간 회의를 전사하는 개발자는 월 약 $12–50를 내게 되며, 로컬 전사는 이 비용이 들지 않습니다(하드웨어와 전기 요금 제외).',

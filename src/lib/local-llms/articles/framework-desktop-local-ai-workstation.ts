@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Konfiguration': '192 GB PRO 495, nur Mainboard', 'US-Preis (gesehen)': '6.469 $', 'Quelle und Datum': 'Mainboard-Seite von Framework, 2026-10-31, geschätzte Summe ohne Steuern', 'Status': 'Limited Batch 3 (Dezember); EU-Seite zeigt alle Chargen als ausverkauft' },
           { 'Konfiguration': '128 GB Ryzen AI Max+ 395', 'US-Preis (gesehen)': '3.449 $', 'Quelle und Datum': 'Phoronix 2026-09-30', 'Status': 'Aktuelles Modell' },
         ],
-        note: 'Frameworks Ankündigung beschrieb eine erste Charge und nannte Preis und Zeitpunkt weiterer Chargen abhängig von Speicherkosten und -versorgung; inzwischen sind weitere Chargen hinzugekommen. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Chargen 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als ausverkauft. Eine vollständig erstattbare Anzahlung reserviert ein Gerät (US-Mainboard-Seite: 100 $), und eine 30-tägige Rückgabegarantie ist aufgeführt. Den aktuellen Konfigurator finden Sie beim [Framework Desktop](https://frame.work/desktop).',
+        note: 'Frameworks Ankündigung beschrieb eine erste Charge und nannte Preis und Zeitpunkt weiterer Chargen abhängig von Speicherkosten und -versorgung; inzwischen sind weitere Chargen hinzugekommen. Die europäischen Shop-Seiten von Framework zeigen am 2026-12-12 die Chargen 1 und 2 als versandt und die für Dezember angesetzte Charge 3 als ausverkauft. Eine vollständig erstattbare Anzahlung reserviert ein Gerät (US-Mainboard-Seite: 100 $), und eine 30-tägige Rückgabegarantie ist aufgeführt. Den aktuellen Konfigurator finden Sie beim [Framework Desktop](https://frame.work/desktop). Preise in US-Dollar; die Preise in Deutschland können abweichen.',
       },
       evidence: {
         id: 'evidence',
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuration': '192 Go PRO 495, carte mère seule', 'Prix US relevé': '$6,469', 'Source et date': 'Page carte mère de Framework, 2026-10-31, total estimé hors taxes', 'Statut': 'Lot limité 3 (décembre) ; la page UE indique tous les lots épuisés' },
           { 'Configuration': '128 Go Ryzen AI Max+ 395', 'Prix US relevé': '$3,449', 'Source et date': 'Phoronix 2026-09-30', 'Statut': 'Modèle actuel' },
         ],
-        note: 'L\'annonce de Framework décrivait un premier lot et précisait que le prix et le calendrier des lots suivants dépendent du coût et de l\'approvisionnement en mémoire ; d\'autres lots ont depuis été ajoutés. Les pages européennes de la boutique indiquent au 2026-12-12 les lots 1 et 2 comme expédiés et le lot 3, annoncé pour décembre, comme épuisé. Un acompte entièrement remboursable réserve une unité (page carte mère US : 100 $), et une garantie de retour de 30 jours est indiquée. Voir le configurateur sur [Framework Desktop](https://frame.work/desktop).',
+        note: 'L\'annonce de Framework décrivait un premier lot et précisait que le prix et le calendrier des lots suivants dépendent du coût et de l\'approvisionnement en mémoire ; d\'autres lots ont depuis été ajoutés. Les pages européennes de la boutique indiquent au 2026-12-12 les lots 1 et 2 comme expédiés et le lot 3, annoncé pour décembre, comme épuisé. Un acompte entièrement remboursable réserve une unité (page carte mère US : 100 $), et une garantie de retour de 30 jours est indiquée. Voir le configurateur sur [Framework Desktop](https://frame.work/desktop). Prix en dollars US ; les prix en France peuvent varier.',
       },
       evidence: {
         id: 'evidence',
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '構成': '192GB PRO 495、マザーボードのみ', '米国価格': '$6,469', '情報源と日付': 'Frameworkのメインボードページ、2026-10-31、税抜きの見積合計', '状況': '限定バッチ3（12月）；EUページは全バッチ完売と表示' },
           { '構成': '128GB Ryzen AI Max+ 395', '米国価格': '$3,449', '情報源と日付': 'Phoronix 2026-09-30', '状況': '現行モデル' },
         ],
-        note: 'Frameworkの発表は最初の1バッチについてのもので、以降のバッチの価格と時期はメモリのコストと供給次第としています。その後、追加のバッチが加わりました。2026-12-12時点の欧州ストアでは、バッチ1と2は出荷済み、12月予定のバッチ3は完売と表示されています。全額返金可能な予約金で確保でき（米国のメインボードページでは$100）、30日間の返品保証があります。最新の構成は[Framework Desktop](https://frame.work/desktop)を参照してください。',
+        note: 'Frameworkの発表は最初の1バッチについてのもので、以降のバッチの価格と時期はメモリのコストと供給次第としています。その後、追加のバッチが加わりました。2026-12-12時点の欧州ストアでは、バッチ1と2は出荷済み、12月予定のバッチ3は完売と表示されています。全額返金可能な予約金で確保でき（米国のメインボードページでは$100）、30日間の返品保証があります。最新の構成は[Framework Desktop](https://frame.work/desktop)を参照してください。価格は米ドル表記です。価格は地域や販売店により異なります。',
       },
       evidence: {
         id: 'evidence',
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Configuración': '192 GB PRO 495, solo Mainboard', 'Precio en EE. UU.': '$6,469', 'Fuente y fecha': 'Página de placa base de Framework, 2026-10-31, total estimado sin impuestos', 'Estado': 'Lote limitado 3 (diciembre); la página UE muestra todo agotado' },
           { 'Configuración': '128 GB Ryzen AI Max+ 395', 'Precio en EE. UU.': '$3,449', 'Fuente y fecha': 'Phoronix 2026-09-30', 'Estado': 'Modelo actual' },
         ],
-        note: 'El anuncio de Framework describía un primer lote y decía que el precio y las fechas de los siguientes dependen del coste y suministro de memoria; desde entonces se han añadido más lotes. Las páginas europeas de la tienda muestran el 2026-12-12 los lotes 1 y 2 como enviados y el lote 3, anunciado para diciembre, como agotado. Un depósito totalmente reembolsable reserva una unidad (página de placa base de EE. UU.: 100 $) y figura una garantía de devolución de 30 días. Consulta el configurador en [Framework Desktop](https://frame.work/desktop).',
+        note: 'El anuncio de Framework describía un primer lote y decía que el precio y las fechas de los siguientes dependen del coste y suministro de memoria; desde entonces se han añadido más lotes. Las páginas europeas de la tienda muestran el 2026-12-12 los lotes 1 y 2 como enviados y el lote 3, anunciado para diciembre, como agotado. Un depósito totalmente reembolsable reserva una unidad (página de placa base de EE. UU.: 100 $) y figura una garantía de devolución de 30 días. Consulta el configurador en [Framework Desktop](https://frame.work/desktop). Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
       },
       evidence: {
         id: 'evidence',
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '구성': '192GB PRO 495, 메인보드만', '미국 가격': '$6,469', '출처 및 날짜': 'Framework 메인보드 페이지, 2026-10-31, 세금 제외 예상 합계', '상태': '한정 배치 3(12월); EU 페이지는 전 배치 매진 표시' },
           { '구성': '128GB Ryzen AI Max+ 395', '미국 가격': '$3,449', '출처 및 날짜': 'Phoronix 2026-09-30', '상태': '현행 모델' },
         ],
-        note: 'Framework 발표는 첫 배치에 관한 것이며, 이후 배치의 가격과 시점은 메모리 비용과 공급에 달려 있다고 밝혔으며, 이후 추가 배치가 더해졌습니다. 2026-12-12 기준 유럽 스토어에는 배치 1과 2가 배송 완료, 12월 예정 배치 3이 매진으로 표시됩니다. 전액 환불 가능한 예약금으로 확보할 수 있고(미국 메인보드 페이지: $100), 30일 반품 보증이 명시되어 있습니다. 최신 구성은 [Framework Desktop](https://frame.work/desktop)에서 확인하십시오.',
+        note: 'Framework 발표는 첫 배치에 관한 것이며, 이후 배치의 가격과 시점은 메모리 비용과 공급에 달려 있다고 밝혔으며, 이후 추가 배치가 더해졌습니다. 2026-12-12 기준 유럽 스토어에는 배치 1과 2가 배송 완료, 12월 예정 배치 3이 매진으로 표시됩니다. 전액 환불 가능한 예약금으로 확보할 수 있고(미국 메인보드 페이지: $100), 30일 반품 보증이 명시되어 있습니다. 최신 구성은 [Framework Desktop](https://frame.work/desktop)에서 확인하십시오. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
       },
       evidence: {
         id: 'evidence',

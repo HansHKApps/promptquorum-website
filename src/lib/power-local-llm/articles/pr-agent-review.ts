@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Pick it when": "You want an agent inside VS Code"
           },
           {
-            "Tool": "[Continue.dev](/power-local-llm/continue-dev-review)",
+            "Tool": "[Continue.dev](/power-local-llm/continue-dev-review) (discontinued)",
             "Pick it when": "You want chat and completion in your editor"
           },
           {
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Passt, wenn": "Sie einen Agenten in VS Code wollen"
           },
           {
-            "Werkzeug": "[Continue.dev](/de/power-local-llm/continue-dev-review)",
+            "Werkzeug": "[Continue.dev](/de/power-local-llm/continue-dev-review) (eingestellt)",
             "Passt, wenn": "Sie Chat und Vervollständigung im Editor wollen"
           },
           {
@@ -948,7 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Elígela si": "Quieres un agente dentro de VS Code"
           },
           {
-            "Herramienta": "[Continue.dev](/es/power-local-llm/continue-dev-review)",
+            "Herramienta": "[Continue.dev](/es/power-local-llm/continue-dev-review) (descontinuado)",
             "Elígela si": "Quieres chat y autocompletado en tu editor"
           },
           {
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "À choisir si": "Vous voulez un agent dans VS Code"
           },
           {
-            "Outil": "[Continue.dev](/fr/power-local-llm/continue-dev-review)",
+            "Outil": "[Continue.dev](/fr/power-local-llm/continue-dev-review) (abandonné)",
             "À choisir si": "Vous voulez chat et complétion dans l'éditeur"
           },
           {
@@ -1618,7 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "向いている場面": "VS Code内でエージェントを使いたい"
           },
           {
-            "ツール": "[Continue.dev](/ja/power-local-llm/continue-dev-review)",
+            "ツール": "[Continue.dev](/ja/power-local-llm/continue-dev-review)（開発終了）",
             "向いている場面": "エディタでチャットと補完を使いたい"
           },
           {
@@ -1953,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "适合场景": "想在 VS Code 中使用代理"
           },
           {
-            "工具": "[Continue.dev](/zh/power-local-llm/continue-dev-review)",
+            "工具": "[Continue.dev](/zh/power-local-llm/continue-dev-review)（已停止开发）",
             "适合场景": "想在编辑器里聊天和补全代码"
           },
           {
@@ -2288,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Escolha quando": "Você quer um agente dentro do VS Code"
           },
           {
-            "Ferramenta": "[Continue.dev](/pt/power-local-llm/continue-dev-review)",
+            "Ferramenta": "[Continue.dev](/pt/power-local-llm/continue-dev-review) (descontinuado)",
             "Escolha quando": "Você quer chat e autocompletar no editor"
           },
           {
@@ -2623,7 +2623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "اخترها عندما": "تريد وكيلًا داخل VS Code"
           },
           {
-            "الأداة": "[Continue.dev](/ar/power-local-llm/continue-dev-review)",
+            "الأداة": "[Continue.dev](/ar/power-local-llm/continue-dev-review) (متوقف)",
             "اخترها عندما": "تريد دردشة وإكمالًا في المحرر"
           },
           {
@@ -2958,7 +2958,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "이럴 때 선택": "VS Code 안에서 에이전트를 쓰고 싶을 때"
           },
           {
-            "도구": "[Continue.dev](/ko/power-local-llm/continue-dev-review)",
+            "도구": "[Continue.dev](/ko/power-local-llm/continue-dev-review)(개발 중단)",
             "이럴 때 선택": "편집기에서 채팅과 자동 완성이 필요할 때"
           },
           {

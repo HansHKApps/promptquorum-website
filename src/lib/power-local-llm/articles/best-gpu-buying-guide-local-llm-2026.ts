@@ -70,11 +70,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'What is the best graphics card for running local LLMs in 2026?',
         answer:
-          'Buy for VRAM, then speed. According to BuySellRAM\'s lowest US asking prices (collected 10-11 December 2026), an RTX 3060 12 GB (~$375-430 new, ~$325-360 used) is the budget pick and runs any 7B model. A 16 GB card is the mid-tier pick for 14B models — an RTX 5060 Ti 16 GB (~$840 new, ~$725 used) or a used RTX 4060 Ti 16 GB (~$650). An RTX 4090 24 GB runs 33B models, and of the cards in this guide only the RTX 5090 32 GB (~$7,100 new, ~$5,900 used) comes close to 70B, and only with aggressive quantization or partial CPU offload (70B at Q4 is about 43 GB per Ollama). Note that 2026 prices run well above MSRP.',
+          'Buy for VRAM, then speed. New prices for the 16 GB and larger cards named here are Tom’s Hardware figures of 21 December 2026; other prices are BuySellRAM asking prices (10-11 December 2026). An RTX 3060 12 GB (~$375-430 new, ~$325-360 used) is the budget pick and runs any 7B model. A 16 GB card is the mid-tier pick for 14B models — an RTX 5060 Ti 16 GB (~$829 new, ~$725 used) or a used RTX 4060 Ti 16 GB (~$650). An RTX 4090 24 GB runs 33B models, and of the cards in this guide only the RTX 5090 32 GB (~$6,999 new, ~$5,900 used) comes close to 70B, and only with aggressive quantization or partial CPU offload (70B at Q4 is about 43 GB per Ollama). Note that 2026 prices run well above MSRP.',
         bullets: [
           'Budget: RTX 3060 12 GB, ~$375-430 new or ~$325-360 used (asking prices), runs every 7B model at ~76 tok/s (Llama 2 7B Q4_0, developer-reported)',
-          'Mid: RTX 5060 Ti 16 GB, ~$840 new or ~$725 used ([MSRP $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), runs 14B models with headroom',
-          'Enthusiast: RTX 5090 32 GB, ~$7,100 new or ~$5,900 used, the only 32 GB card here; 70B (about 43 GB at Q4) needs aggressive quantization or offload',
+          'Mid: RTX 5060 Ti 16 GB, ~$829 new or ~$725 used ([MSRP $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), runs 14B models with headroom',
+          'Enthusiast: RTX 5090 32 GB, ~$6,999 new or ~$5,900 used, the only 32 GB card here; 70B (about 43 GB at Q4) needs aggressive quantization or offload',
           'According to BuySellRAM, US asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti and RTX 5070 Ti — compare new and used before you buy',
         ],
         updatedDate: '2026-12',
@@ -87,7 +87,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'GPU Comparison Table', anchor: '#comparison-table' },
       { label: 'Which GPU Should You Buy?', anchor: '#which-gpu' },
       { label: 'Budget Tier ($325-430)', anchor: '#budget-tier' },
-      { label: 'Mid Tier ($650-840)', anchor: '#mid-tier' },
+      { label: 'Mid Tier ($650-830)', anchor: '#mid-tier' },
       { label: 'High Tier ($1,100-2,000)', anchor: '#high-tier' },
       { label: 'Enthusiast Tier ($2,800+)', anchor: '#enthusiast-tier' },
       { label: 'GPU Requirements: How Much VRAM?', anchor: '#vram-needs' },
@@ -105,11 +105,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**VRAM is the binding constraint.** A model that does not fit in VRAM fails to load or spills to system RAM and runs too slowly. Choose the tier whose VRAM fits your model, then optimize speed within it.',
-          '**Prices surged in 2026.** According to BuySellRAM, lowest US retailer asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti 16 GB and RTX 5070 Ti. Reported contributors include DRAM/GDDR7 supply, AI-datacenter demand and reported production changes, and the sources disagree on how much each contributes. An RTX 5090 lists at ~$7,100 new, not its $1,999 launch price, down from an October peak. Treat the prices here as a snapshot — they are US asking prices collected 10-11 December 2026, PromptQuorum did not verify them, and used asks sit below new on most cards — and compare new against used before you buy.',
+          '**Prices surged in 2026.** According to BuySellRAM, lowest US retailer asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti 16 GB and RTX 5070 Ti. Reported contributors include DRAM/GDDR7 supply, AI-datacenter demand and reported production changes, and the sources disagree on how much each contributes. An RTX 5090 lists at ~$6,999 new, not its $1,999 launch price. Treat the prices here as a snapshot — apart from the new prices named below they are US asking prices collected 10-11 December 2026, PromptQuorum did not verify any of them, and used asks sit below new on most cards — and compare new against used before you buy. New prices for the RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 and RTX 5090 are from [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 December 2026.',
           '**Budget pick: NVIDIA RTX 3060 12 GB** (~$375-430 new, ~$325-360 used asking) — runs every 7B model (~76 tok/s on Llama 2 7B Q4_0, developer-reported) and most 13B models at Q4.',
-          '**Mid pick: NVIDIA RTX 5060 Ti 16 GB** (~$840 new, ~$725 used asking) — 16 GB of VRAM clears 14B models with context headroom, and its 448 GB/s memory bandwidth (~91 tok/s, developer-reported) is faster than the older RTX 4060 Ti 16 GB at 288 GB/s (~64 tok/s on the 8 GB card, developer-reported). A used RTX 4060 Ti 16 GB asks about $650; BuySellRAM found no retailer listing for it, so its ~$800 new figure is a resale-marketplace asking price.',
-          '**High pick: NVIDIA RTX 4080 Super 16 GB** (~$1,977 new, ~$1,150 used asking) — the highest-priced new 16 GB card here (~148 tok/s, developer-reported). The RTX 5070 Ti (~$1,500 new) and RTX 4070 Ti Super (~$1,599 new, ~$1,100 used) cost less new and may be the better value; the RTX 5070 Ti is faster in the same developer-reported tests (~177 tok/s).',
-          '**Enthusiast pick: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — the RTX 4090 (~$4,800 new, ~$2,790 used asking) runs 33B models, and a used RTX 3090 24 GB (~$1,600-1,700 asking, not one of the ten cards compared here) offers the same 24 GB for less; of the cards in this guide, only the RTX 5090 (~$7,100 new, ~$5,900 used) comes close to 70B, and only with aggressive quantization or partial CPU offload (70B at Q4 is about 43 GB per Ollama).',
+          '**Mid pick: NVIDIA RTX 5060 Ti 16 GB** (~$829 new, ~$725 used asking) — 16 GB of VRAM clears 14B models with context headroom, and its 448 GB/s memory bandwidth (~91 tok/s, developer-reported) is faster than the older RTX 4060 Ti 16 GB at 288 GB/s (~64 tok/s on the 8 GB card, developer-reported). A used RTX 4060 Ti 16 GB asks about $650; BuySellRAM found no retailer listing for it, so its ~$800 new figure is a resale-marketplace asking price.',
+          '**High pick: NVIDIA RTX 4080 Super 16 GB** (~$1,977 new, ~$1,150 used asking) — the highest-priced new 16 GB card here (~148 tok/s, developer-reported). The RTX 5070 Ti (~$1,399 new) and RTX 4070 Ti Super (~$1,499 new, ~$1,100 used) cost less new and may be the better value; the RTX 5070 Ti is faster in the same developer-reported tests (~177 tok/s).',
+          '**Enthusiast pick: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — the RTX 4090 (~$4,799 new, ~$2,790 used asking) runs 33B models, and a used RTX 3090 24 GB (~$1,600-1,700 asking, not one of the ten cards compared here) offers the same 24 GB for less; of the cards in this guide, only the RTX 5090 (~$6,999 new, ~$5,900 used) comes close to 70B, and only with aggressive quantization or partial CPU offload (70B at Q4 is about 43 GB per Ollama).',
           '**AMD is viable but higher-friction.** The RX 6700 XT (12 GB) and RX 7800 XT (16 GB) offer VRAM at competitive prices, but ROCm setup time varies by distro and card.',
           '**Power draw scales with the tier.** An RTX 3060 draws 170 W; an RTX 5090 is rated at 575 W TGP, and [NVIDIA lists](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 1000 W required system power (Ryzen 9 9950X configuration) and an 850 W minimum in its PSU checker. Budget the power supply alongside the card.',
         ],
@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quick Facts',
         items: [
           '**Budget tier ($325-430):** RTX 3060 12 GB or RX 6700 XT 12 GB — runs 7B and most 13B models.',
-          '**Mid tier ($650-840):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB or RX 7800 XT 16 GB — runs 14B models comfortably.',
+          '**Mid tier ($650-830):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB or RX 7800 XT 16 GB — runs 14B models comfortably.',
           '**High tier ($1,100-2,000):** RTX 4080 Super, RTX 5070 Ti or RTX 4070 Ti Super, all 16 GB — fast 14B inference, light 22B work.',
           '**Enthusiast tier ($2,800+):** RTX 4090 24 GB or RTX 5090 32 GB — 33B models, and 70B only with aggressive quantization or partial CPU offload on the 5090.',
           '**VRAM rule of thumb at Q4_K_M:** roughly 0.6 GB per billion parameters, plus 2-4 GB for context and tooling.',
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Editor\'s Choice (Premium 16 GB): RTX 4080 Super',
         highlight: true,
         content:
-          '**For buyers who want a premium 16 GB card, the NVIDIA RTX 4080 Super 16 GB is the Editor\'s Choice — a pick for a premium 16 GB build, not for value.** Its 16 GB of VRAM clears every 14B model with context headroom, it reaches about 148 tok/s on Llama 2 7B Q4_0 (developer-reported), and at ~$1,977 new it is the highest-priced new 16 GB card here; its used asking price of ~$1,150 is far lower. The RTX 5070 Ti (~$1,500 new, ~$1,275 used, ~177 tok/s) and the RTX 4070 Ti Super (~$1,599 new, ~$1,100 used, ~132 tok/s) may be the better value; the RTX 5070 Ti is faster in the same developer-reported tests. If your budget is fixed below $850, the RTX 5060 Ti 16 GB is the value pick. Spend more only if you specifically need 33B or 70B models.',
+          '**For buyers who want a premium 16 GB card, the NVIDIA RTX 4080 Super 16 GB is the Editor\'s Choice — a pick for a premium 16 GB build, not for value.** Its 16 GB of VRAM clears every 14B model with context headroom, it reaches about 148 tok/s on Llama 2 7B Q4_0 (developer-reported), and at ~$1,977 new it is the highest-priced new 16 GB card here; its used asking price of ~$1,150 is far lower. The RTX 5070 Ti (~$1,399 new, ~$1,275 used, ~177 tok/s) and the RTX 4070 Ti Super (~$1,499 new, ~$1,100 used, ~132 tok/s) may be the better value; the RTX 5070 Ti is faster in the same developer-reported tests. If your budget is fixed below $850, the RTX 5060 Ti 16 GB is the value pick. Spend more only if you specifically need 33B or 70B models.',
         callouts: [
           {
             type: 'note',
@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'How the Ten GPUs Compare for Local LLMs in 2026',
         content:
-          'VRAM and power figures are manufacturer specifications. Speeds marked dev-reported are developer-reported llama-bench results (Llama 2 7B Q4_0, CUDA) from the llama.cpp scoreboard linked in Sources; entries come from different users and builds, and PromptQuorum did not re-measure them. The RTX 4060 Ti 16 GB figure is the 8 GB card\'s result (same GPU die and 288 GB/s memory bandwidth). The RX 6700 XT and RX 7800 XT have no result there, so their speeds are rough estimates (est.) scaled from memory bandwidth against the measured results. Prices are the lowest US asking prices in the linked BuySellRAM data (collected 10-11 December 2026); where BuySellRAM reports no retailer price (RTX 3060, because it collects retailer prices only for RTX 40 and RTX 50 cards; RTX 4060 Ti 16 GB, where it found no retailer listing), the new figure is a resale-marketplace asking price. According to BuySellRAM, retail asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti and RTX 5070 Ti, so re-check before buying (see the page update date). The linked budget-GPU page uses sold-listing prices from InsiderLLM (for example $310-350 used for the RTX 3060 12 GB, 17-26 November 2026) rather than these asking prices, so figures differ between the two pages.',
+          'VRAM and power figures are manufacturer specifications. Speeds marked dev-reported are developer-reported llama-bench results (Llama 2 7B Q4_0, CUDA) from the llama.cpp scoreboard linked in Sources; entries come from different users and builds, and PromptQuorum did not re-measure them. The RTX 4060 Ti 16 GB figure is the 8 GB card\'s result (same GPU die and 288 GB/s memory bandwidth). The RX 6700 XT and RX 7800 XT have no result there, so their speeds are rough estimates (est.) scaled from memory bandwidth against the measured results. Prices are the lowest US asking prices in the linked BuySellRAM data (collected 10-11 December 2026); where BuySellRAM reports no retailer price (RTX 3060, because it collects retailer prices only for RTX 40 and RTX 50 cards; RTX 4060 Ti 16 GB, where it found no retailer listing), the new figure is a resale-marketplace asking price. According to BuySellRAM, retail asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti and RTX 5070 Ti, so re-check before buying (see the page update date). The linked budget-GPU page uses sold-listing prices from InsiderLLM (for example $310-350 used for the RTX 3060 12 GB, 17-26 November 2026) rather than these asking prices, so figures differ between the two pages. New prices for the RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 and RTX 5090 are from [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 December 2026.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -202,7 +202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Speed (7B Q4)': '~91 tok/s (dev-reported)',
             'Power': '180 W',
-            'Price (US, 2026)': '$840 new / $725 used',
+            'Price (US, 2026)': '$829 new / $725 used',
             'Best for': 'Mid tier — 14B, current generation',
           },
           {
@@ -218,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Speed (7B Q4)': '~132 tok/s (dev-reported)',
             'Power': '285 W',
-            'Price (US, 2026)': '$1,599 new / $1,100 used',
+            'Price (US, 2026)': '$1,499 new / $1,100 used',
             'Best for': 'Fast 14B, lower power draw',
           },
           {
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Speed (7B Q4)': '~177 tok/s (dev-reported)',
             'Power': '300 W',
-            'Price (US, 2026)': '$1,500 new / $1,275 used',
+            'Price (US, 2026)': '$1,399 new / $1,275 used',
             'Best for': 'Fast 14B, value 16 GB',
           },
           {
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 GB',
             'Speed (7B Q4)': '~186 tok/s (dev-reported)',
             'Power': '450 W',
-            'Price (US, 2026)': '$4,800 new / $2,790 used',
+            'Price (US, 2026)': '$4,799 new / $2,790 used',
             'Best for': '33B models, dual-GPU 70B',
           },
           {
@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 GB',
             'Speed (7B Q4)': '~290 tok/s (dev-reported)',
             'Power': '575 W',
-            'Price (US, 2026)': '$7,100 new / $5,900 used',
+            'Price (US, 2026)': '$6,999 new / $5,900 used',
             'Best for': '70B only with aggressive quantization or offload',
           },
         ],
@@ -314,11 +314,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: 'Mid Tier ($650-840): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB and RX 7800 XT',
+        title: 'Mid Tier ($650-830): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB and RX 7800 XT',
         content:
           '**The mid tier exists for one reason: 16 GB of VRAM clears 14B models that 12 GB cards cannot fit with usable context.** If 14B-class models are your target, this is the cheapest tier that runs them properly. The RTX 5060 Ti 16 GB is the current-generation pick; at the asking prices used in this guide the older RTX 4060 Ti 16 GB is cheaper used (~$650 vs ~$725), and its ~$800 new figure is a resale-marketplace price without a retailer listing, so the two are close.',
         items: [
-          '**RTX 5060 Ti 16 GB (~$840 new / ~$725 used asking, $429 MSRP):** 16 GB GDDR7, 180 W, 448 GB/s memory bandwidth. PromptQuorum did not benchmark it for this guide; the llama.cpp scoreboard lists about 91 tok/s on Llama 2 7B Q4_0 (developer-reported). It runs Qwen3 14B-class models comfortably. According to BuySellRAM, its retailer asking price was about 1.96x MSRP.',
+          '**RTX 5060 Ti 16 GB (~$829 new / ~$725 used asking, $429 MSRP):** 16 GB GDDR7, 180 W, 448 GB/s memory bandwidth. PromptQuorum did not benchmark it for this guide; the llama.cpp scoreboard lists about 91 tok/s on Llama 2 7B Q4_0 (developer-reported). It runs Qwen3 14B-class models comfortably. According to BuySellRAM, its retailer asking price was about 1.96x MSRP.',
           '**RTX 4060 Ti 16 GB (~$800 new / ~$650 used asking):** 16 GB VRAM, 165 W, about 64 tok/s on 7B models (the llama.cpp scoreboard figure for the 8 GB card, developer-reported). It uses the same GPU die and 288 GB/s memory bandwidth as the 8 GB RTX 4060 Ti, so per-token speed is similar — the 16 GB version buys capacity, not raw speed. Used it asks about $75 less than the RTX 5060 Ti 16 GB (~$650 vs ~$725); BuySellRAM found no retailer listing for it, so the ~$800 new figure is a resale-marketplace asking price.',
           '**RX 7800 XT (AMD price: check live listings — the BuySellRAM data covers NVIDIA only):** 16 GB VRAM, 263 W. It was not individually benchmarked for this guide; expect roughly 90-115 tok/s on 7B Q4 (rough estimate scaled from memory bandwidth, not measured), with AMD ROCm setup as the trade-off.',
           '**Why buy this tier:** you want 14B models, you want low power draw (RTX 4060 Ti), or you want 16 GB at the lowest possible price.',
@@ -327,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'The RTX 4060 Ti 16 GB is a capacity upgrade, not a speed upgrade, over the 8 GB version — buy it because you need to fit 14B models, not because you expect more tokens per second. The RTX 5060 Ti 16 GB is the faster option and, at the asking prices used in this guide, costs somewhat more (~$840 vs ~$800 new, ~$725 vs ~$650 used).',
+            text: 'The RTX 4060 Ti 16 GB is a capacity upgrade, not a speed upgrade, over the 8 GB version — buy it because you need to fit 14B models, not because you expect more tokens per second. The RTX 5060 Ti 16 GB is the faster option and, at the asking prices used in this guide, costs somewhat more (~$829 vs ~$800 new, ~$725 vs ~$650 used).',
           },
         ],
         affiliateLinks: [
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'Check RTX 5060 Ti 16GB price on Amazon',
           },
           {
@@ -359,9 +359,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The high tier keeps 16 GB of VRAM but adds the speed that makes 7B-14B models feel instant and 22B models usable.** All three cards fit the same models as the mid tier — you are paying for tokens per second, not capacity. The 2026 surge widened the gap between this tier and the mid tier.',
         items: [
-          '**RTX 4080 Super 16 GB (~$1,977 new / ~$1,150 used asking):** 16 GB VRAM, 320 W, about 148 tok/s on Llama 2 7B Q4_0 (developer-reported). The Editor\'s Choice as a premium 16 GB option — the highest-priced new card here, at roughly $380-480 over the two cards below, and slower than the RTX 5070 Ti in the same tests; used, its ask is below a used RTX 5070 Ti.',
-          '**RTX 5070 Ti 16 GB (~$1,500 new / ~$1,275 used asking, [$749 MSRP](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s memory bandwidth. Not benchmarked for this guide; the llama.cpp scoreboard lists about 177 tok/s on Llama 2 7B Q4_0 (developer-reported).',
-          '**RTX 4070 Ti Super 16 GB (~$1,599 new / ~$1,100 used asking):** 16 GB VRAM, 285 W, about 132 tok/s (developer-reported). The lowest used ask in this tier and the lowest power draw of the three; new, it costs more than the RTX 5070 Ti.',
+          '**RTX 4080 Super 16 GB (~$1,977 new / ~$1,150 used asking):** 16 GB VRAM, 320 W, about 148 tok/s on Llama 2 7B Q4_0 (developer-reported). The Editor\'s Choice as a premium 16 GB option — the highest-priced new card here, at roughly $480-580 over the two cards below, and slower than the RTX 5070 Ti in the same tests; used, its ask is below a used RTX 5070 Ti.',
+          '**RTX 5070 Ti 16 GB (~$1,399 new / ~$1,275 used asking, [$749 MSRP](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s memory bandwidth. Not benchmarked for this guide; the llama.cpp scoreboard lists about 177 tok/s on Llama 2 7B Q4_0 (developer-reported).',
+          '**RTX 4070 Ti Super 16 GB (~$1,499 new / ~$1,100 used asking):** 16 GB VRAM, 285 W, about 132 tok/s (developer-reported). The lowest used ask in this tier and the lowest power draw of the three; new, it costs more than the RTX 5070 Ti.',
           '**Why buy this tier:** you run 14B models constantly and want them instant, or you do light 22B work and want headroom.',
           '**Why skip this tier:** if you need 33B or 70B models, no 16 GB card will fit them — move to the enthusiast tier instead of overspending here.',
         ],
@@ -383,14 +383,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'Check RTX 5070 Ti price on Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'Check RTX 4070 Ti Super price on Amazon',
           },
         ],
@@ -401,8 +401,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The enthusiast tier is the only tier that runs models above 22B — and of the cards in this guide, only the RTX 5090 32 GB comes close to a 70B model: 70B at Q4 is about 43 GB per Ollama, so even it requires aggressive quantization or partial CPU offload.** Buy here for VRAM capacity, not speed; the speed is a side effect. The 2026 surge hit the RTX 5090 hardest, so prices move week to week.',
         items: [
-          '**RTX 4090 24 GB (~$4,800 new / ~$2,790 used asking):** 24 GB VRAM, 450 W, about 186 tok/s on Llama 2 7B Q4_0 (developer-reported). Fits 33B models at Q4, with little headroom. New RTX 4090 stock is thin: BuySellRAM lists ~$3,358 for a resale-marketplace new card against ~$4,800 at retailers, and the used ask is the lowest of the three.',
-          '**RTX 5090 32 GB (~$7,100 new / ~$5,900 used asking, $1,999 MSRP):** 32 GB GDDR7 VRAM, 575 W, about 290 tok/s on Llama 2 7B Q4_0 (developer-reported). The 32 GB capacity is the headline — it is the only card in this guide with 32 GB, though a 70B model at Q4 is about 43 GB per Ollama and so still requires aggressive quantization or partial CPU offload. According to BuySellRAM, the median lowest new price fell from ~$9,344 in October to ~$7,200 in December (about 23% lower) but stayed about 60% above August, and the used ask sits below new.',
+          '**RTX 4090 24 GB (~$4,799 new / ~$2,790 used asking):** 24 GB VRAM, 450 W, about 186 tok/s on Llama 2 7B Q4_0 (developer-reported). Fits 33B models at Q4, with little headroom. New RTX 4090 stock is thin: BuySellRAM lists ~$3,358 for a resale-marketplace new card against ~$4,800 at retailers, and the used ask is the lowest of the three.',
+          '**RTX 5090 32 GB (~$6,999 new / ~$5,900 used asking, $1,999 MSRP):** 32 GB GDDR7 VRAM, 575 W, about 290 tok/s on Llama 2 7B Q4_0 (developer-reported). The 32 GB capacity is the headline — it is the only card in this guide with 32 GB, though a 70B model at Q4 is about 43 GB per Ollama and so still requires aggressive quantization or partial CPU offload. According to BuySellRAM, the median lowest new price fell from ~$9,344 in October to ~$7,200 in December (about 23% lower) but stayed about 60% above August, and the used ask sits below new.',
           '**Used RTX 3090 24 GB (~$1,600-1,700 used asking; not one of the ten cards compared above):** 24 GB GDDR6X, 350 W graphics card power, 750 W required system power according to NVIDIA, and about 158 tok/s on Llama 2 7B Q4_0 (developer-reported). It offers the same 24 GB as the RTX 4090 for roughly 40% less at these asking prices (~$1,600-1,700 vs ~$2,790). Two used RTX 3090s add up to 48 GB for about $3,190-3,400, but PromptQuorum did not test multi-GPU setups, and a used card carries condition risk, so prefer sellers with returns.',
           '**Why buy this tier:** you need 33B or 70B models, you run batch inference, or you want a card that will not need replacing for years.',
           '**Why skip this tier:** for 7B-14B models it is overkill — the high tier delivers instant responses on those sizes for roughly $1,100-2,000 instead of $2,800+, at 285-320 W instead of 450-575 W.',
@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'At the used asking price of ~$2,790 per RTX 4090 (BuySellRAM), a pair costs about $5,580, about the same as a single used RTX 5090 (~$5,900; ~$7,100 new). A single RTX 5090 is simpler to install, but its 32 GB cannot hold a 70B model at Q4 (about 43 GB), so it needs partial CPU offload or heavier quantization; two 24 GB cards fit it.',
+            text: 'At the used asking price of ~$2,790 per RTX 4090 (BuySellRAM), a pair costs about $5,580, about the same as a single used RTX 5090 (~$5,900; ~$6,999 new). A single RTX 5090 is simpler to install, but its 32 GB cannot hold a 70B model at Q4 (about 43 GB), so it needs partial CPU offload or heavier quantization; two 24 GB cards fit it.',
           },
         ],
         affiliateLinks: [
@@ -422,14 +422,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'Check RTX 4090 price on Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'Check RTX 5090 price on Amazon',
           },
         ],
@@ -526,28 +526,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: 'Local-LLM GPUs (US)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Browse GPUs on Amazon US',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'Local-LLM GPUs (Germany)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Browse GPUs on Amazon.de',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: 'Local-LLM GPUs (France)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Browse GPUs on Amazon.fr',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: 'Local-LLM GPUs (Japan)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Browse GPUs on Amazon.co.jp',
           },
         ],
@@ -574,7 +574,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[NVIDIA GeForce RTX 40 Series Specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — Official VRAM capacity and power (TGP) figures for the RTX 4060 Ti, 4070 Ti Super, 4080 Super, and 4090.',
           '[NVIDIA GeForce RTX 5090 Specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — Official 32 GB GDDR7 VRAM, 575 W TGP, 1000 W required system power (Ryzen 9 9950X configuration) and 850 W minimum in the PSU checker for the RTX 5090.',
-          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — lowest US new and used asking prices collected 10-11 December 2026 (read 23 December 2026), with August and October comparisons, used for the prices in this guide (asking prices, not completed sales).',
+          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — lowest US new and used asking prices collected 10-11 December 2026 (read 23 December 2026), with August and October comparisons, used for the used-card prices and the new prices not listed under Tom’s Hardware in this guide (asking prices, not completed sales).',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — new prices for the RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 and RTX 5090, 21 December 2026.',
           '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — retail and sold-listing ranges for used RTX 3090, RTX 4090 and RTX 5090 cards (page dated 27 November 2026, read 23 December 2026), used as a cross-check; the earlier [InsiderLLM price-rise article](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (page dated 27 November 2026) is cited in the price section.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — 24 GB GDDR6X, 350 W graphics card power and 750 W required system power for the RTX 3090 (read 23 December 2026).',
           '[Kakaku.com](https://kakaku.com/) — lowest listed Japanese yen prices for the graphics cards named in the Japan entry (read 23 December 2026; shop stock not checked).',
@@ -599,7 +600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Why are GPU prices so high in 2026?',
-            a: 'No single cause is established. Reported contributors include DRAM/GDDR7 supply, AI-datacenter demand and reported production changes, and the sources (InsiderLLM and BuySellRAM) do not give the same account: InsiderLLM names a GDDR7 memory shortage and NVIDIA\'s priority for datacenter AI, while BuySellRAM notes that reported memory costs and supply cuts should push the RTX 5090 price up, saw it fall instead and reads that as buyers backing off. In BuySellRAM\'s December 2026 data, cards sold well above their original MSRP — about 3.55x on the RTX 5090 and about 2x on the RTX 5060 Ti and RTX 5070 Ti. An RTX 5090 launched at $1,999 but lists near $7,100 new. Used asks sat below new on most cards in that data.',
+            a: 'No single cause is established. Reported contributors include DRAM/GDDR7 supply, AI-datacenter demand and reported production changes, and the sources (InsiderLLM and BuySellRAM) do not give the same account: InsiderLLM names a GDDR7 memory shortage and NVIDIA\'s priority for datacenter AI, while BuySellRAM notes that reported memory costs and supply cuts should push the RTX 5090 price up, saw it fall instead and reads that as buyers backing off. In BuySellRAM\'s December 2026 data, cards sold well above their original MSRP — about 3.55x on the RTX 5090 and about 2x on the RTX 5060 Ti and RTX 5070 Ti. Used asks sat below new on most cards in that data. Separately, Tom’s Hardware listed a new RTX 5090 at $6,999 on 21 December 2026, against a $1,999 launch price.',
           },
           {
             q: 'What are the GPU requirements for running a local LLM?',
@@ -607,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which graphics card is best for local LLMs?',
-            a: 'The best graphics card for local LLMs is the one with enough VRAM for your target model at your budget. For 7B models, an RTX 3060 12 GB (~$375-430 new) is enough. For 14B models, an RTX 5060 Ti 16 GB (~$840 new) or a used RTX 4060 Ti 16 GB (~$650) is the mid-tier pick. For 33B models you need 24 GB — an RTX 4090 or a used RTX 3090 — and for 70B only the RTX 5090 32 GB comes close, with aggressive quantization or partial CPU offload (70B at Q4 is about 43 GB per Ollama). NVIDIA cards are the lowest-friction choice because CUDA usually works without extra setup.',
+            a: 'The best graphics card for local LLMs is the one with enough VRAM for your target model at your budget. For 7B models, an RTX 3060 12 GB (~$375-430 new) is enough. For 14B models, an RTX 5060 Ti 16 GB (~$829 new) or a used RTX 4060 Ti 16 GB (~$650) is the mid-tier pick. For 33B models you need 24 GB — an RTX 4090 or a used RTX 3090 — and for 70B only the RTX 5090 32 GB comes close, with aggressive quantization or partial CPU offload (70B at Q4 is about 43 GB per Ollama). NVIDIA cards are the lowest-friction choice because CUDA usually works without extra setup.',
           },
           {
             q: 'Is the RTX 4060 Ti 16 GB faster than the 8 GB version?',
@@ -623,7 +624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is the RTX 5090 worth it over the RTX 4090 for local LLMs?',
-            a: 'Only if you specifically need more than 24 GB on a single card, for example to get closer to 70B models. The RTX 5090 has 32 GB of VRAM versus the RTX 4090\'s 24 GB, which is the deciding factor. For 7B-33B models, the RTX 4090 fits the same models; at the asking prices used in this guide the RTX 5090 costs roughly 1.5x an RTX 4090 new (~$7,100 vs ~$4,800) and about 2.1x used (~$5,900 vs ~$2,790), so pay for it only if the extra 8 GB solves a real problem.',
+            a: 'Only if you specifically need more than 24 GB on a single card, for example to get closer to 70B models. The RTX 5090 has 32 GB of VRAM versus the RTX 4090\'s 24 GB, which is the deciding factor. For 7B-33B models, the RTX 4090 fits the same models; at the asking prices used in this guide the RTX 5090 costs roughly 1.5x an RTX 4090 new (~$6,999 vs ~$4,799) and about 2.1x used (~$5,900 vs ~$2,790), so pay for it only if the extra 8 GB solves a real problem.',
           },
           {
             q: 'What power supply do I need for these GPUs?',
@@ -716,11 +717,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Welche Grafikkarte ist 2026 die beste für lokale LLMs?',
         answer:
-          'Kaufen Sie nach VRAM, dann nach Tempo. Laut den niedrigsten US-Angebotspreisen von BuySellRAM (erhoben am 10.–11. Dezember 2026) ist eine RTX 3060 12 GB (~375–430 $ neu, ~325–360 $ gebraucht) die Budget-Wahl und führt jedes 7B-Modell aus. Eine 16-GB-Karte ist die Mittelklasse-Wahl für 14B-Modelle — eine RTX 5060 Ti 16 GB (~840 $ neu, ~725 $ gebraucht) oder eine gebrauchte RTX 4060 Ti 16 GB (~650 $). Eine RTX 4090 24 GB führt 33B-Modelle aus, und von den Karten in diesem Ratgeber kommt nur die RTX 5090 32 GB (~7.100 $ neu, ~5.900 $ gebraucht) an 70B heran, und nur mit aggressiver Quantisierung oder teilweisem CPU-Offloading (70B bei Q4 sind laut Ollama rund 43 GB). Beachten Sie, dass die Preise 2026 deutlich über der UVP liegen.',
+          'Kaufen Sie nach VRAM, dann nach Tempo. Die Neupreise der hier genannten Karten ab 16 GB stammen von Tom’s Hardware, Stand 21. Dezember 2026; die übrigen Preise sind BuySellRAM-Angebotspreise (10.–11. Dezember 2026). Eine RTX 3060 12 GB (~375–430 $ neu, ~325–360 $ gebraucht) die Budget-Wahl und führt jedes 7B-Modell aus. Eine 16-GB-Karte ist die Mittelklasse-Wahl für 14B-Modelle — eine RTX 5060 Ti 16 GB (~829 $ neu, ~725 $ gebraucht) oder eine gebrauchte RTX 4060 Ti 16 GB (~650 $). Eine RTX 4090 24 GB führt 33B-Modelle aus, und von den Karten in diesem Ratgeber kommt nur die RTX 5090 32 GB (~6.999 $ neu, ~5.900 $ gebraucht) an 70B heran, und nur mit aggressiver Quantisierung oder teilweisem CPU-Offloading (70B bei Q4 sind laut Ollama rund 43 GB). Beachten Sie, dass die Preise 2026 deutlich über der UVP liegen.',
         bullets: [
           'Budget: RTX 3060 12 GB, ~375–430 $ neu oder ~325–360 $ gebraucht (Angebotspreise), führt jedes 7B-Modell mit ~76 Token/s aus (Llama 2 7B Q4_0, Entwicklerwert)',
-          'Mittelklasse: RTX 5060 Ti 16 GB, ~840 $ neu oder ~725 $ gebraucht ([UVP 429 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), führt 14B-Modelle mit Reserve aus',
-          'Enthusiast: RTX 5090 32 GB, ~7.100 $ neu oder ~5.900 $ gebraucht, die einzige 32-GB-Karte hier; 70B (rund 43 GB bei Q4) erfordert aggressive Quantisierung oder Offloading',
+          'Mittelklasse: RTX 5060 Ti 16 GB, ~829 $ neu oder ~725 $ gebraucht ([UVP 429 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), führt 14B-Modelle mit Reserve aus',
+          'Enthusiast: RTX 5090 32 GB, ~6.999 $ neu oder ~5.900 $ gebraucht, die einzige 32-GB-Karte hier; 70B (rund 43 GB bei Q4) erfordert aggressive Quantisierung oder Offloading',
           'Laut BuySellRAM lagen die US-Angebotspreise etwa beim 3,55-Fachen der UVP (RTX 5090) und beim etwa 2-Fachen (RTX 5060 Ti und RTX 5070 Ti) — vergleichen Sie vor dem Kauf Neu- und Gebrauchtpreise',
         ],
         updatedDate: '2026-12',
@@ -733,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'GPU-Vergleichstabelle', anchor: '#comparison-table' },
       { label: 'Welche GPU sollten Sie kaufen?', anchor: '#which-gpu' },
       { label: 'Budget-Klasse (325–430 $)', anchor: '#budget-tier' },
-      { label: 'Mittelklasse (650–840 $)', anchor: '#mid-tier' },
+      { label: 'Mittelklasse (650–829 $)', anchor: '#mid-tier' },
       { label: 'Oberklasse (1.100–2.000 $)', anchor: '#high-tier' },
       { label: 'Enthusiast-Klasse (2.800 $+)', anchor: '#enthusiast-tier' },
       { label: 'GPU-Anforderungen: Wie viel VRAM?', anchor: '#vram-needs' },
@@ -751,11 +752,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**VRAM ist die entscheidende Beschränkung.** Passt ein Modell nicht in den VRAM, lädt es nicht oder läuft zu langsam. Wählen Sie die Klasse nach dem Modell, dann optimieren Sie darin das Tempo.',
-          '**Die Preise sind 2026 stark gestiegen.** Laut BuySellRAM lagen die niedrigsten US-Händler-Angebotspreise etwa beim 3,55-Fachen der UVP (RTX 5090) und beim etwa 2-Fachen (RTX 5060 Ti 16 GB und RTX 5070 Ti). Genannte Einflussfaktoren sind DRAM-/GDDR7-Angebot, Nachfrage durch KI-Rechenzentren und gemeldete Produktionsänderungen; die Quellen sind sich uneinig, wie stark jeder Faktor wiegt. Eine RTX 5090 wird mit ~7.100 $ neu gelistet, nicht mit ihrem Einführungspreis von 1.999 $, nach einem Höchststand im Oktober. Betrachten Sie die Preise hier als Momentaufnahme — es sind US-Angebotspreise vom 10.–11. Dezember 2026, PromptQuorum hat sie nicht überprüft, und gebrauchte Angebote liegen bei den meisten Karten unter Neu — und vergleichen Sie vor dem Kauf Neu- und Gebrauchtpreise.',
+          '**Die Preise sind 2026 stark gestiegen.** Laut BuySellRAM lagen die niedrigsten US-Händler-Angebotspreise etwa beim 3,55-Fachen der UVP (RTX 5090) und beim etwa 2-Fachen (RTX 5060 Ti 16 GB und RTX 5070 Ti). Genannte Einflussfaktoren sind DRAM-/GDDR7-Angebot, Nachfrage durch KI-Rechenzentren und gemeldete Produktionsänderungen; die Quellen sind sich uneinig, wie stark jeder Faktor wiegt. Eine RTX 5090 wird mit ~6.999 $ neu gelistet, nicht mit ihrem Einführungspreis von 1.999 $. Betrachten Sie die Preise hier als Momentaufnahme — abgesehen von den unten genannten Neupreisen sind es US-Angebotspreise vom 10.–11. Dezember 2026, PromptQuorum hat keinen davon überprüft, und gebrauchte Angebote liegen bei den meisten Karten unter Neu — und vergleichen Sie vor dem Kauf Neu- und Gebrauchtpreise. Die Neupreise für RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 und RTX 5090 stammen von [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), Stand 21. Dezember 2026.',
           '**Budget-Wahl: NVIDIA RTX 3060 12 GB** (~375–430 $ neu, ~325–360 $ gebraucht angeboten) — führt jedes 7B-Modell aus (~76 Token/s bei Llama 2 7B Q4_0, Entwicklerwert) und die meisten 13B-Modelle bei Q4.',
-          '**Mittelklasse-Wahl: NVIDIA RTX 5060 Ti 16 GB** (~840 $ neu, ~725 $ gebraucht angeboten) — 16 GB VRAM bewältigen 14B-Modelle mit Kontextreserve, und ihre Speicherbandbreite von 448 GB/s (~91 Token/s, Entwicklerwert) ist höher als die 288 GB/s der älteren RTX 4060 Ti 16 GB (~64 Token/s bei der 8-GB-Karte, Entwicklerwert). Eine gebrauchte RTX 4060 Ti 16 GB wird für etwa 650 $ angeboten; BuySellRAM fand dafür kein Händlerangebot, ihr Neupreis von ~800 $ ist also ein Angebotspreis von einem Wiederverkaufsmarkt.',
-          '**Oberklasse-Wahl: NVIDIA RTX 4080 Super 16 GB** (~1.977 $ neu, ~1.150 $ gebraucht angeboten) — die teuerste neue 16-GB-Karte hier (~148 Token/s, Entwicklerwert). Die RTX 5070 Ti (~1.500 $ neu) und die RTX 4070 Ti Super (~1.599 $ neu, ~1.100 $ gebraucht) kosten neu weniger und sind womöglich das bessere Preis-Leistungs-Verhältnis; die RTX 5070 Ti ist in denselben Entwickler-Messungen schneller (~177 Token/s).',
-          '**Enthusiast-Wahl: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — die RTX 4090 (~4.800 $ neu, ~2.790 $ gebraucht angeboten) bewältigt 33B-Modelle, und eine gebrauchte RTX 3090 24 GB (~1.600–1.700 $ angeboten, keine der zehn hier verglichenen Karten) bietet dieselben 24 GB günstiger; von den Karten in diesem Ratgeber kommt nur die RTX 5090 (~7.100 $ neu, ~5.900 $ gebraucht) an 70B heran, und nur mit aggressiver Quantisierung oder teilweisem CPU-Offloading (70B bei Q4 sind laut Ollama rund 43 GB).',
+          '**Mittelklasse-Wahl: NVIDIA RTX 5060 Ti 16 GB** (~829 $ neu, ~725 $ gebraucht angeboten) — 16 GB VRAM bewältigen 14B-Modelle mit Kontextreserve, und ihre Speicherbandbreite von 448 GB/s (~91 Token/s, Entwicklerwert) ist höher als die 288 GB/s der älteren RTX 4060 Ti 16 GB (~64 Token/s bei der 8-GB-Karte, Entwicklerwert). Eine gebrauchte RTX 4060 Ti 16 GB wird für etwa 650 $ angeboten; BuySellRAM fand dafür kein Händlerangebot, ihr Neupreis von ~800 $ ist also ein Angebotspreis von einem Wiederverkaufsmarkt.',
+          '**Oberklasse-Wahl: NVIDIA RTX 4080 Super 16 GB** (~1.977 $ neu, ~1.150 $ gebraucht angeboten) — die teuerste neue 16-GB-Karte hier (~148 Token/s, Entwicklerwert). Die RTX 5070 Ti (~1.399 $ neu) und die RTX 4070 Ti Super (~1.499 $ neu, ~1.100 $ gebraucht) kosten neu weniger und sind womöglich das bessere Preis-Leistungs-Verhältnis; die RTX 5070 Ti ist in denselben Entwickler-Messungen schneller (~177 Token/s).',
+          '**Enthusiast-Wahl: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — die RTX 4090 (~4.799 $ neu, ~2.790 $ gebraucht angeboten) bewältigt 33B-Modelle, und eine gebrauchte RTX 3090 24 GB (~1.600–1.700 $ angeboten, keine der zehn hier verglichenen Karten) bietet dieselben 24 GB günstiger; von den Karten in diesem Ratgeber kommt nur die RTX 5090 (~6.999 $ neu, ~5.900 $ gebraucht) an 70B heran, und nur mit aggressiver Quantisierung oder teilweisem CPU-Offloading (70B bei Q4 sind laut Ollama rund 43 GB).',
           '**AMD ist nutzbar, aber aufwendiger.** Die RX 6700 XT (12 GB) und RX 7800 XT (16 GB) bieten VRAM zu konkurrenzfähigen Preisen, aber der ROCm-Einrichtungsaufwand variiert je nach Distribution und Karte.',
           '**Die Leistungsaufnahme skaliert mit der Klasse.** Eine RTX 3060 zieht 170 W; eine RTX 5090 ist mit 575 W TGP angegeben, und [NVIDIA nennt](https://www.nvidia.com/de-de/geforce/graphics-cards/50-series/rtx-5090/) 1000 W erforderliche Systemleistung (Konfiguration mit Ryzen 9 9950X) und 850 W Minimum im PSU-Checker. Kalkulieren Sie das Netzteil zusammen mit der Karte ein.',
         ],
@@ -765,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kurzfakten',
         items: [
           '**Budget-Klasse (325–430 $):** RTX 3060 12 GB oder RX 6700 XT 12 GB — führt 7B- und die meisten 13B-Modelle aus.',
-          '**Mittelklasse (650–840 $):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB oder RX 7800 XT 16 GB — führt 14B-Modelle komfortabel aus.',
+          '**Mittelklasse (650–829 $):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB oder RX 7800 XT 16 GB — führt 14B-Modelle komfortabel aus.',
           '**Oberklasse (1.100–2.000 $):** RTX 4080 Super, RTX 5070 Ti oder RTX 4070 Ti Super, alle 16 GB — schnelle 14B-Inferenz, leichte 22B-Arbeit.',
           '**Enthusiast-Klasse (2.800 $+):** RTX 4090 24 GB oder RTX 5090 32 GB — 33B-Modelle, und 70B nur mit aggressiver Quantisierung oder teilweisem CPU-Offloading auf der 5090.',
           '**VRAM-Faustregel bei Q4_K_M:** rund 0,6 GB pro Milliarde Parameter, plus 2–4 GB für Kontext und Werkzeuge.',
@@ -778,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Redaktionsempfehlung (Premium 16 GB): RTX 4080 Super',
         highlight: true,
         content:
-          '**Für Käufer, die eine Premium-16-GB-Karte wollen, ist die NVIDIA RTX 4080 Super 16 GB die Redaktionsempfehlung — eine Wahl für einen Premium-16-GB-Aufbau, nicht für das beste Preis-Leistungs-Verhältnis.** Ihre 16 GB VRAM bewältigen jedes 14B-Modell mit Kontextreserve, sie erreicht etwa 148 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert), und mit ~1.977 $ neu ist sie die teuerste neue 16-GB-Karte hier; ihr gebrauchter Angebotspreis von ~1.150 $ liegt deutlich darunter. Die RTX 5070 Ti (~1.500 $ neu, ~1.275 $ gebraucht, ~177 Token/s) und die RTX 4070 Ti Super (~1.599 $ neu, ~1.100 $ gebraucht, ~132 Token/s) sind womöglich das bessere Preis-Leistungs-Verhältnis; die RTX 5070 Ti ist in denselben Entwickler-Messungen schneller. Liegt Ihr Budget fest unter 850 $, ist die RTX 5060 Ti 16 GB die Preis-Leistungs-Wahl. Geben Sie nur mehr aus, wenn Sie gezielt 33B- oder 70B-Modelle brauchen.',
+          '**Für Käufer, die eine Premium-16-GB-Karte wollen, ist die NVIDIA RTX 4080 Super 16 GB die Redaktionsempfehlung — eine Wahl für einen Premium-16-GB-Aufbau, nicht für das beste Preis-Leistungs-Verhältnis.** Ihre 16 GB VRAM bewältigen jedes 14B-Modell mit Kontextreserve, sie erreicht etwa 148 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert), und mit ~1.977 $ neu ist sie die teuerste neue 16-GB-Karte hier; ihr gebrauchter Angebotspreis von ~1.150 $ liegt deutlich darunter. Die RTX 5070 Ti (~1.399 $ neu, ~1.275 $ gebraucht, ~177 Token/s) und die RTX 4070 Ti Super (~1.499 $ neu, ~1.100 $ gebraucht, ~132 Token/s) sind womöglich das bessere Preis-Leistungs-Verhältnis; die RTX 5070 Ti ist in denselben Entwickler-Messungen schneller. Liegt Ihr Budget fest unter 850 $, ist die RTX 5060 Ti 16 GB die Preis-Leistungs-Wahl. Geben Sie nur mehr aus, wenn Sie gezielt 33B- oder 70B-Modelle brauchen.',
         callouts: [
           {
             type: 'note',
@@ -806,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Wie die zehn GPUs für lokale LLMs 2026 abschneiden',
         content:
-          'VRAM- und Leistungsangaben sind Herstellerspezifikationen. Als Entwicklerwert gekennzeichnete Tempi sind von Entwicklern gemeldete llama-bench-Ergebnisse (Llama 2 7B Q4_0, CUDA) aus dem unter Quellen verlinkten llama.cpp-Scoreboard; die Einträge stammen von verschiedenen Nutzern und Builds, und PromptQuorum hat sie nicht erneut gemessen. Der Wert der RTX 4060 Ti 16 GB ist das Ergebnis der 8-GB-Karte (gleicher GPU-Chip und 288 GB/s Speicherbandbreite). Für RX 6700 XT und RX 7800 XT liegt dort kein Ergebnis vor; ihre Tempi sind grobe, aus der Speicherbandbreite abgeleitete Schätzungen (geschätzt) im Vergleich zu den gemessenen Ergebnissen. Die Preise sind die niedrigsten US-Angebotspreise aus den verlinkten BuySellRAM-Daten (erhoben am 10.–11. Dezember 2026); wo BuySellRAM keinen Händlerpreis meldet (RTX 3060, weil es Händlerpreise nur für RTX 40 und RTX 50 erfasst; RTX 4060 Ti 16 GB, wo es kein Händlerangebot fand), ist der Neupreis ein Angebotspreis von einem Wiederverkaufsmarkt. Laut BuySellRAM lagen die Händler-Angebotspreise etwa beim 3,55-Fachen der UVP (RTX 5090) und beim etwa 2-Fachen (RTX 5060 Ti und RTX 5070 Ti), prüfen Sie sie also vor dem Kauf erneut (siehe Aktualisierungsdatum der Seite). Die verlinkte Budget-GPU-Seite nutzt Verkaufspreise aus InsiderLLM (zum Beispiel 310–350 $ gebraucht für die RTX 3060 12 GB, 17.–26. November 2026) statt dieser Angebotspreise, daher weichen die Zahlen zwischen beiden Seiten ab.',
+          'VRAM- und Leistungsangaben sind Herstellerspezifikationen. Als Entwicklerwert gekennzeichnete Tempi sind von Entwicklern gemeldete llama-bench-Ergebnisse (Llama 2 7B Q4_0, CUDA) aus dem unter Quellen verlinkten llama.cpp-Scoreboard; die Einträge stammen von verschiedenen Nutzern und Builds, und PromptQuorum hat sie nicht erneut gemessen. Der Wert der RTX 4060 Ti 16 GB ist das Ergebnis der 8-GB-Karte (gleicher GPU-Chip und 288 GB/s Speicherbandbreite). Für RX 6700 XT und RX 7800 XT liegt dort kein Ergebnis vor; ihre Tempi sind grobe, aus der Speicherbandbreite abgeleitete Schätzungen (geschätzt) im Vergleich zu den gemessenen Ergebnissen. Die Preise sind die niedrigsten US-Angebotspreise aus den verlinkten BuySellRAM-Daten (erhoben am 10.–11. Dezember 2026); wo BuySellRAM keinen Händlerpreis meldet (RTX 3060, weil es Händlerpreise nur für RTX 40 und RTX 50 erfasst; RTX 4060 Ti 16 GB, wo es kein Händlerangebot fand), ist der Neupreis ein Angebotspreis von einem Wiederverkaufsmarkt. Laut BuySellRAM lagen die Händler-Angebotspreise etwa beim 3,55-Fachen der UVP (RTX 5090) und beim etwa 2-Fachen (RTX 5060 Ti und RTX 5070 Ti), prüfen Sie sie also vor dem Kauf erneut (siehe Aktualisierungsdatum der Seite). Die verlinkte Budget-GPU-Seite nutzt Verkaufspreise aus InsiderLLM (zum Beispiel 310–350 $ gebraucht für die RTX 3060 12 GB, 17.–26. November 2026) statt dieser Angebotspreise, daher weichen die Zahlen zwischen beiden Seiten ab. Die Neupreise für RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 und RTX 5090 stammen von [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), Stand 21. Dezember 2026.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -848,7 +849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Tempo (7B Q4)': '~91 Token/s (Entwicklerwert)',
             'Leistungsaufnahme': '180 W',
-            'Preis (US, 2026)': '840 $ neu / 725 $ gebraucht',
+            'Preis (US, 2026)': '829 $ neu / 725 $ gebraucht',
             'Am besten für': 'Mittelklasse — 14B, aktuelle Generation',
           },
           {
@@ -864,7 +865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Tempo (7B Q4)': '~132 Token/s (Entwicklerwert)',
             'Leistungsaufnahme': '285 W',
-            'Preis (US, 2026)': '1.599 $ neu / 1.100 $ gebraucht',
+            'Preis (US, 2026)': '1.499 $ neu / 1.100 $ gebraucht',
             'Am besten für': 'Schnelle 14B, geringere Leistungsaufnahme',
           },
           {
@@ -872,7 +873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Tempo (7B Q4)': '~177 Token/s (Entwicklerwert)',
             'Leistungsaufnahme': '300 W',
-            'Preis (US, 2026)': '1.500 $ neu / 1.275 $ gebraucht',
+            'Preis (US, 2026)': '1.399 $ neu / 1.275 $ gebraucht',
             'Am besten für': 'Schnelle 14B, 16 GB mit gutem Preis',
           },
           {
@@ -888,7 +889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 GB',
             'Tempo (7B Q4)': '~186 Token/s (Entwicklerwert)',
             'Leistungsaufnahme': '450 W',
-            'Preis (US, 2026)': '4.800 $ neu / 2.790 $ gebraucht',
+            'Preis (US, 2026)': '4.799 $ neu / 2.790 $ gebraucht',
             'Am besten für': '33B-Modelle, Dual-GPU für 70B',
           },
           {
@@ -896,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 GB',
             'Tempo (7B Q4)': '~290 Token/s (Entwicklerwert)',
             'Leistungsaufnahme': '575 W',
-            'Preis (US, 2026)': '7.100 $ neu / 5.900 $ gebraucht',
+            'Preis (US, 2026)': '6.999 $ neu / 5.900 $ gebraucht',
             'Am besten für': '70B nur mit aggressiver Quantisierung oder Offload',
           },
         ],
@@ -960,11 +961,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: 'Mittelklasse (650–840 $): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB und RX 7800 XT',
+        title: 'Mittelklasse (650–829 $): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB und RX 7800 XT',
         content:
           '**Die Mittelklasse existiert aus einem Grund: 16 GB VRAM fassen 14B-Modelle, die 12-GB-Karten nicht mit brauchbarem Kontext aufnehmen können.** Wenn 14B-Modelle Ihr Ziel sind, ist dies die günstigste Klasse, die sie ordentlich ausführt. Die RTX 5060 Ti 16 GB ist die Wahl der aktuellen Generation; bei den in diesem Leitfaden verwendeten Angebotspreisen ist die ältere RTX 4060 Ti 16 GB gebraucht günstiger (~650 $ gegenüber ~725 $), und ihr Neupreis von ~800 $ ist ein Wiederverkaufspreis ohne Händlerangebot, beide liegen also nah beieinander.',
         items: [
-          '**RTX 5060 Ti 16 GB (~840 $ neu / ~725 $ gebraucht angeboten, UVP 429 $):** 16 GB GDDR7, 180 W, 448 GB/s Speicherbandbreite. PromptQuorum hat sie für diesen Leitfaden nicht gebenchmarkt; das llama.cpp-Scoreboard führt etwa 91 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Sie führt Modelle der Qwen3-14B-Klasse komfortabel aus. Laut BuySellRAM lag ihr Händler-Angebotspreis beim etwa 1,96-Fachen der UVP.',
+          '**RTX 5060 Ti 16 GB (~829 $ neu / ~725 $ gebraucht angeboten, UVP 429 $):** 16 GB GDDR7, 180 W, 448 GB/s Speicherbandbreite. PromptQuorum hat sie für diesen Leitfaden nicht gebenchmarkt; das llama.cpp-Scoreboard führt etwa 91 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Sie führt Modelle der Qwen3-14B-Klasse komfortabel aus. Laut BuySellRAM lag ihr Händler-Angebotspreis beim etwa 1,96-Fachen der UVP.',
           '**RTX 4060 Ti 16 GB (~800 $ neu / ~650 $ gebraucht angeboten):** 16 GB VRAM, 165 W, etwa 64 Token/s bei 7B-Modellen (der Scoreboard-Wert der 8-GB-Karte, Entwicklerwert). Sie nutzt denselben GPU-Chip und dieselben 288 GB/s Speicherbandbreite wie die 8-GB-RTX-4060-Ti, das Tempo pro Token ist also ähnlich — die 16-GB-Version kauft Kapazität, nicht rohe Geschwindigkeit. Gebraucht wird sie etwa 75 $ günstiger angeboten als die RTX 5060 Ti 16 GB (~650 $ gegenüber ~725 $); BuySellRAM fand kein Händlerangebot, der Neupreis von ~800 $ ist daher ein Angebotspreis von einem Wiederverkaufsmarkt.',
           '**RX 7800 XT (AMD-Preis: aktuelle Angebote prüfen — die BuySellRAM-Daten decken nur NVIDIA ab):** 16 GB VRAM, 263 W. Sie wurde für diesen Leitfaden nicht einzeln gemessen; erwarten Sie grob 90–115 Token/s bei 7B Q4 (grobe, aus der Speicherbandbreite abgeleitete Schätzung, nicht gemessen), mit der AMD-ROCm-Einrichtung als Kompromiss.',
           '**Warum diese Klasse kaufen:** Sie wollen 14B-Modelle, Sie wollen geringe Leistungsaufnahme (RTX 4060 Ti) oder Sie wollen 16 GB zum niedrigstmöglichen Preis.',
@@ -973,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Die RTX 4060 Ti 16 GB ist ein Kapazitäts-Upgrade, kein Tempo-Upgrade gegenüber der 8-GB-Version — kaufen Sie sie, weil Sie 14B-Modelle fassen müssen, nicht weil Sie mehr Token pro Sekunde erwarten. Die RTX 5060 Ti 16 GB ist die schnellere Option und kostet bei den in diesem Leitfaden verwendeten Angebotspreisen etwas mehr (~840 $ gegenüber ~800 $ neu, ~725 $ gegenüber ~650 $ gebraucht).',
+            text: 'Die RTX 4060 Ti 16 GB ist ein Kapazitäts-Upgrade, kein Tempo-Upgrade gegenüber der 8-GB-Version — kaufen Sie sie, weil Sie 14B-Modelle fassen müssen, nicht weil Sie mehr Token pro Sekunde erwarten. Die RTX 5060 Ti 16 GB ist die schnellere Option und kostet bei den in diesem Leitfaden verwendeten Angebotspreisen etwas mehr (~829 $ gegenüber ~800 $ neu, ~725 $ gegenüber ~650 $ gebraucht).',
           },
         ],
         affiliateLinks: [
@@ -981,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.de/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'RTX 5060 Ti 16GB Preis bei Amazon.de prüfen',
           },
           {
@@ -1005,9 +1006,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Die Oberklasse behält 16 GB VRAM, ergänzt aber das Tempo, das 7B–14B-Modelle sofort wirken lässt und 22B-Modelle brauchbar macht.** Alle drei Karten fassen dieselben Modelle wie die Mittelklasse — Sie zahlen für Token pro Sekunde, nicht für Kapazität. Der Preisanstieg 2026 hat den Abstand zwischen dieser Klasse und der Mittelklasse vergrößert.',
         items: [
-          '**RTX 4080 Super 16 GB (~1.977 $ neu / ~1.150 $ gebraucht angeboten):** 16 GB VRAM, 320 W, etwa 148 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Die Redaktionsempfehlung als Premium-16-GB-Wahl — die teuerste neue Karte hier, mit einem Aufpreis von grob 380–480 $ gegenüber den beiden folgenden Karten, und in denselben Messungen langsamer als die RTX 5070 Ti; gebraucht liegt ihr Angebotspreis unter dem einer gebrauchten RTX 5070 Ti.',
-          '**RTX 5070 Ti 16 GB (~1.500 $ neu / ~1.275 $ gebraucht angeboten, [UVP 749 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s Speicherbandbreite. Für diesen Leitfaden nicht gebenchmarkt; das llama.cpp-Scoreboard führt etwa 177 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert).',
-          '**RTX 4070 Ti Super 16 GB (~1.599 $ neu / ~1.100 $ gebraucht angeboten):** 16 GB VRAM, 285 W, etwa 132 Token/s (Entwicklerwert). Der niedrigste Gebrauchtpreis in dieser Klasse und die niedrigste Leistungsaufnahme der drei; neu kostet sie mehr als die RTX 5070 Ti.',
+          '**RTX 4080 Super 16 GB (~1.977 $ neu / ~1.150 $ gebraucht angeboten):** 16 GB VRAM, 320 W, etwa 148 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Die Redaktionsempfehlung als Premium-16-GB-Wahl — die teuerste neue Karte hier, mit einem Aufpreis von grob 480–580 $ gegenüber den beiden folgenden Karten, und in denselben Messungen langsamer als die RTX 5070 Ti; gebraucht liegt ihr Angebotspreis unter dem einer gebrauchten RTX 5070 Ti.',
+          '**RTX 5070 Ti 16 GB (~1.399 $ neu / ~1.275 $ gebraucht angeboten, [UVP 749 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s Speicherbandbreite. Für diesen Leitfaden nicht gebenchmarkt; das llama.cpp-Scoreboard führt etwa 177 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert).',
+          '**RTX 4070 Ti Super 16 GB (~1.499 $ neu / ~1.100 $ gebraucht angeboten):** 16 GB VRAM, 285 W, etwa 132 Token/s (Entwicklerwert). Der niedrigste Gebrauchtpreis in dieser Klasse und die niedrigste Leistungsaufnahme der drei; neu kostet sie mehr als die RTX 5070 Ti.',
           '**Warum diese Klasse kaufen:** Sie führen ständig 14B-Modelle aus und wollen sie sofort, oder Sie machen leichte 22B-Arbeit und wollen Reserve.',
           '**Warum diese Klasse überspringen:** Wenn Sie 33B- oder 70B-Modelle brauchen, fasst keine 16-GB-Karte sie — wechseln Sie in die Enthusiast-Klasse, statt hier zu viel auszugeben.',
         ],
@@ -1029,14 +1030,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.de/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'RTX 5070 Ti Preis bei Amazon.de prüfen',
           },
           {
             url: 'https://www.amazon.de/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'RTX 4070 Ti Super Preis bei Amazon.de prüfen',
           },
         ],
@@ -1047,8 +1048,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Die Enthusiast-Klasse ist die einzige Klasse, die Modelle über 22B ausführt — und von den Karten in diesem Ratgeber kommt nur die RTX 5090 32 GB an ein 70B-Modell heran: 70B bei Q4 sind laut Ollama rund 43 GB, daher erfordert selbst sie aggressive Quantisierung oder teilweises CPU-Offloading.** Kaufen Sie hier wegen der VRAM-Kapazität, nicht wegen des Tempos; das Tempo ist ein Nebeneffekt. Der Preisanstieg 2026 hat die RTX 5090 am härtesten getroffen, daher bewegen sich die Preise wöchentlich.',
         items: [
-          '**RTX 4090 24 GB (~4.800 $ neu / ~2.790 $ gebraucht angeboten):** 24 GB VRAM, 450 W, etwa 186 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Fasst 33B-Modelle bei Q4, mit wenig Reserve. Neue RTX 4090 sind knapp: BuySellRAM nennt ~3.358 $ für eine neue Karte vom Wiederverkaufsmarkt gegenüber ~4.800 $ im Handel, und der Gebrauchtpreis ist der niedrigste der drei.',
-          '**RTX 5090 32 GB (~7.100 $ neu / ~5.900 $ gebraucht angeboten, UVP 1.999 $):** 32 GB GDDR7-VRAM, 575 W, etwa 290 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Die 32 GB Kapazität sind das Hauptargument — es ist die einzige Karte in diesem Ratgeber mit 32 GB, doch ein 70B-Modell bei Q4 sind laut Ollama rund 43 GB und erfordert daher weiterhin aggressive Quantisierung oder teilweises CPU-Offloading. Laut BuySellRAM fiel der Median des niedrigsten Neupreises von ~9.344 $ im Oktober auf ~7.200 $ im Dezember (rund 23 % weniger), blieb aber etwa 60 % über dem Augustwert, und der Gebrauchtpreis liegt unter dem Neupreis.',
+          '**RTX 4090 24 GB (~4.799 $ neu / ~2.790 $ gebraucht angeboten):** 24 GB VRAM, 450 W, etwa 186 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Fasst 33B-Modelle bei Q4, mit wenig Reserve. Neue RTX 4090 sind knapp: BuySellRAM nennt ~3.358 $ für eine neue Karte vom Wiederverkaufsmarkt gegenüber ~4.800 $ im Handel, und der Gebrauchtpreis ist der niedrigste der drei.',
+          '**RTX 5090 32 GB (~6.999 $ neu / ~5.900 $ gebraucht angeboten, UVP 1.999 $):** 32 GB GDDR7-VRAM, 575 W, etwa 290 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Die 32 GB Kapazität sind das Hauptargument — es ist die einzige Karte in diesem Ratgeber mit 32 GB, doch ein 70B-Modell bei Q4 sind laut Ollama rund 43 GB und erfordert daher weiterhin aggressive Quantisierung oder teilweises CPU-Offloading. Laut BuySellRAM fiel der Median des niedrigsten Neupreises von ~9.344 $ im Oktober auf ~7.200 $ im Dezember (rund 23 % weniger), blieb aber etwa 60 % über dem Augustwert, und der Gebrauchtpreis liegt unter dem Neupreis.',
           '**Gebrauchte RTX 3090 24 GB (~1.600–1.700 $ gebraucht angeboten; keine der zehn oben verglichenen Karten):** 24 GB GDDR6X, 350 W Grafikkartenleistung, laut NVIDIA 750 W erforderliche Systemleistung und etwa 158 Token/s bei Llama 2 7B Q4_0 (Entwicklerwert). Sie bietet dieselben 24 GB wie die RTX 4090 bei diesen Angebotspreisen für grob 40 % weniger (~1.600–1.700 $ gegenüber ~2.790 $). Zwei gebrauchte RTX 3090 ergeben 48 GB für etwa 3.190–3.400 $, doch PromptQuorum hat keine Multi-GPU-Aufbauten getestet, und eine gebrauchte Karte birgt Zustandsrisiken — bevorzugen Sie Verkäufer mit Rückgaberecht.',
           '**Warum diese Klasse kaufen:** Sie brauchen 33B- oder 70B-Modelle, Sie betreiben Batch-Inferenz oder Sie wollen eine Karte, die jahrelang nicht ersetzt werden muss.',
           '**Warum diese Klasse überspringen:** Für 7B–14B-Modelle ist sie überdimensioniert — die Oberklasse liefert bei diesen Größen sofortige Antworten für grob 1.100–2.000 $ statt 2.800 $+, bei 285–320 W statt 450–575 W.',
@@ -1060,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Beim gebrauchten Angebotspreis von ~2.790 $ je RTX 4090 (BuySellRAM) kostet ein Paar etwa 5.580 $ und damit ungefähr so viel wie eine einzelne gebrauchte RTX 5090 (~5.900 $; ~7.100 $ neu). Eine einzelne RTX 5090 ist einfacher einzubauen, ihre 32 GB fassen ein 70B-Modell bei Q4 (rund 43 GB) aber nicht, sodass teilweises CPU-Offloading oder stärkere Quantisierung nötig ist; zwei 24-GB-Karten fassen es.',
+            text: 'Beim gebrauchten Angebotspreis von ~2.790 $ je RTX 4090 (BuySellRAM) kostet ein Paar etwa 5.580 $ und damit ungefähr so viel wie eine einzelne gebrauchte RTX 5090 (~5.900 $; ~6.999 $ neu). Eine einzelne RTX 5090 ist einfacher einzubauen, ihre 32 GB fassen ein 70B-Modell bei Q4 (rund 43 GB) aber nicht, sodass teilweises CPU-Offloading oder stärkere Quantisierung nötig ist; zwei 24-GB-Karten fassen es.',
           },
         ],
         affiliateLinks: [
@@ -1068,14 +1069,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.de/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'RTX 4090 Preis bei Amazon.de prüfen',
           },
           {
             url: 'https://www.mindfactory.de/search_result.php?search_query=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'RTX 5090 Preis bei Mindfactory prüfen',
           },
         ],
@@ -1172,28 +1173,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'GPUs für lokale LLMs (Deutschland)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'GPUs bei Amazon.de durchsuchen',
           },
           {
             url: 'https://www.mindfactory.de/Hardware/Grafikkarten+(VGA).html',
             productName: 'GPUs für lokale LLMs (Mindfactory)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'GPUs bei Mindfactory durchsuchen',
           },
           {
             url: 'https://www.alternate.de/Grafikkarten',
             productName: 'GPUs für lokale LLMs (alternate.de)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'GPUs bei alternate.de durchsuchen',
           },
           {
             url: 'https://geizhals.de/?cat=gra16_512',
             productName: 'GPU-Preisvergleich (Geizhals)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'GPU-Preise bei Geizhals vergleichen',
           },
         ],
@@ -1220,7 +1221,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[NVIDIA GeForce RTX 40 Series — Spezifikationen](https://www.nvidia.com/de-de/geforce/graphics-cards/40-series/) — Offizielle VRAM-Kapazität und Leistungsaufnahme (TGP) für RTX 4060 Ti, 4070 Ti Super, 4080 Super und 4090.',
           '[NVIDIA GeForce RTX 5090 — Spezifikationen](https://www.nvidia.com/de-de/geforce/graphics-cards/50-series/rtx-5090/) — Offizielle 32 GB GDDR7-VRAM, 575 W TGP, 1000 W erforderliche Systemleistung (Konfiguration mit Ryzen 9 9950X) und 850 W Minimum im PSU-Checker der RTX 5090.',
-          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — niedrigste US-Angebotspreise für Neu- und Gebrauchtkarten, erhoben am 10.–11. Dezember 2026 (gelesen am 23. Dezember 2026), mit Vergleichen zu August und Oktober, Grundlage der Preise in diesem Leitfaden (Angebotspreise, keine abgeschlossenen Verkäufe).',
+          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — niedrigste US-Angebotspreise für Neu- und Gebrauchtkarten, erhoben am 10.–11. Dezember 2026 (gelesen am 23. Dezember 2026), mit Vergleichen zu August und Oktober, Grundlage der Gebrauchtpreise und der übrigen Neupreise in diesem Leitfaden (Angebotspreise, keine abgeschlossenen Verkäufe).',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — Neupreise für RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 und RTX 5090, Stand 21. Dezember 2026.',
           '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — Händler- und Verkaufsangebotsspannen für gebrauchte RTX 3090, RTX 4090 und RTX 5090 (aktualisiert am 2026-11-27, gelesen am 23. Dezember 2026), als Gegenprobe genutzt; der frühere [InsiderLLM-Artikel zum Preisanstieg](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (aktualisiert am 2026-11-27) wird im Preisabschnitt zitiert.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — 24 GB GDDR6X, 350 W Grafikkartenleistung und 750 W erforderliche Systemleistung für die RTX 3090 (gelesen am 23. Dezember 2026).',
           '[Kakaku.com](https://kakaku.com/) — niedrigste gelistete Yen-Preise für die im Japan-Eintrag genannten Grafikkarten (gelesen am 23. Dezember 2026; Lagerbestände nicht geprüft).',
@@ -1246,7 +1248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Warum sind die GPU-Preise 2026 so hoch?',
-            a: 'Keine einzelne Ursache ist belegt. Genannte Einflussfaktoren sind DRAM-/GDDR7-Angebot, Nachfrage durch KI-Rechenzentren und gemeldete Produktionsänderungen, und die Quellen (InsiderLLM und BuySellRAM) liefern nicht dasselbe Bild: InsiderLLM nennt einen GDDR7-Speichermangel und NVIDIAs Vorrang für KI-Rechenzentren, während BuySellRAM festhält, dass gemeldete Speicherkosten und Lieferkürzungen den Preis der RTX 5090 eigentlich steigen lassen müssten, er aber fiel, und das als Rückzug der Käufer deutet. In den BuySellRAM-Daten vom Dezember 2026 lagen Karten deutlich über ihrer ursprünglichen UVP — etwa beim 3,55-Fachen bei der RTX 5090 und beim etwa 2-Fachen bei RTX 5060 Ti und RTX 5070 Ti. Eine RTX 5090 startete mit 1.999 $, wird aber bei rund 7.100 $ neu gelistet. Gebrauchte Angebote lagen in diesen Daten bei den meisten Karten unter Neu.',
+            a: 'Keine einzelne Ursache ist belegt. Genannte Einflussfaktoren sind DRAM-/GDDR7-Angebot, Nachfrage durch KI-Rechenzentren und gemeldete Produktionsänderungen, und die Quellen (InsiderLLM und BuySellRAM) liefern nicht dasselbe Bild: InsiderLLM nennt einen GDDR7-Speichermangel und NVIDIAs Vorrang für KI-Rechenzentren, während BuySellRAM festhält, dass gemeldete Speicherkosten und Lieferkürzungen den Preis der RTX 5090 eigentlich steigen lassen müssten, er aber fiel, und das als Rückzug der Käufer deutet. In den BuySellRAM-Daten vom Dezember 2026 lagen Karten deutlich über ihrer ursprünglichen UVP — etwa beim 3,55-Fachen bei der RTX 5090 und beim etwa 2-Fachen bei RTX 5060 Ti und RTX 5070 Ti. Gebrauchte Angebote lagen in diesen Daten bei den meisten Karten unter Neu. Unabhängig davon führte Tom’s Hardware am 21. Dezember 2026 eine neue RTX 5090 mit 6.999 $, bei einem Einführungspreis von 1.999 $.',
           },
           {
             q: 'Welche GPU-Anforderungen gelten für den Betrieb eines lokalen LLMs?',
@@ -1254,7 +1256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Grafikkarte ist am besten für lokale LLMs?',
-            a: 'Die beste Grafikkarte für lokale LLMs ist die mit genug VRAM für Ihr Zielmodell bei Ihrem Budget. Für 7B-Modelle genügt eine RTX 3060 12 GB (~375–430 $ neu). Für 14B-Modelle ist eine RTX 5060 Ti 16 GB (~840 $ neu) oder eine gebrauchte RTX 4060 Ti 16 GB (~650 $) die Mittelklasse-Wahl. Für 33B-Modelle brauchen Sie 24 GB — eine RTX 4090 oder eine gebrauchte RTX 3090 —, und für 70B kommt nur die RTX 5090 32 GB heran, mit aggressiver Quantisierung oder teilweisem CPU-Offloading (70B bei Q4 sind laut Ollama rund 43 GB). NVIDIA-Karten sind die reibungsärmste Wahl, weil CUDA meist ohne zusätzliche Einrichtung funktioniert.',
+            a: 'Die beste Grafikkarte für lokale LLMs ist die mit genug VRAM für Ihr Zielmodell bei Ihrem Budget. Für 7B-Modelle genügt eine RTX 3060 12 GB (~375–430 $ neu). Für 14B-Modelle ist eine RTX 5060 Ti 16 GB (~829 $ neu) oder eine gebrauchte RTX 4060 Ti 16 GB (~650 $) die Mittelklasse-Wahl. Für 33B-Modelle brauchen Sie 24 GB — eine RTX 4090 oder eine gebrauchte RTX 3090 —, und für 70B kommt nur die RTX 5090 32 GB heran, mit aggressiver Quantisierung oder teilweisem CPU-Offloading (70B bei Q4 sind laut Ollama rund 43 GB). NVIDIA-Karten sind die reibungsärmste Wahl, weil CUDA meist ohne zusätzliche Einrichtung funktioniert.',
           },
           {
             q: 'Ist die RTX 4060 Ti 16 GB schneller als die 8-GB-Version?',
@@ -1270,7 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Lohnt sich die RTX 5090 gegenüber der RTX 4090 für lokale LLMs?',
-            a: 'Nur, wenn Sie gezielt mehr als 24 GB auf einer einzelnen Karte brauchen, zum Beispiel um näher an 70B-Modelle heranzukommen. Die RTX 5090 hat 32 GB VRAM gegenüber den 24 GB der RTX 4090, was der entscheidende Faktor ist. Für 7B–33B-Modelle fasst die RTX 4090 dieselben Modelle; zu den in diesem Leitfaden verwendeten Angebotspreisen kostet die RTX 5090 neu etwa das 1,5-Fache einer RTX 4090 (~7.100 $ gegenüber ~4.800 $) und gebraucht etwa das 2,1-Fache (~5.900 $ gegenüber ~2.790 $), zahlen Sie also nur dann dafür, wenn die zusätzlichen 8 GB ein echtes Problem lösen.',
+            a: 'Nur, wenn Sie gezielt mehr als 24 GB auf einer einzelnen Karte brauchen, zum Beispiel um näher an 70B-Modelle heranzukommen. Die RTX 5090 hat 32 GB VRAM gegenüber den 24 GB der RTX 4090, was der entscheidende Faktor ist. Für 7B–33B-Modelle fasst die RTX 4090 dieselben Modelle; zu den in diesem Leitfaden verwendeten Angebotspreisen kostet die RTX 5090 neu etwa das 1,5-Fache einer RTX 4090 (~6.999 $ gegenüber ~4.799 $) und gebraucht etwa das 2,1-Fache (~5.900 $ gegenüber ~2.790 $), zahlen Sie also nur dann dafür, wenn die zusätzlichen 8 GB ein echtes Problem lösen.',
           },
           {
             q: 'Welches Netzteil brauche ich für diese GPUs?',
@@ -1363,11 +1365,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Quelle est la meilleure carte graphique pour exécuter des LLM locaux en 2026 ?',
         answer:
-          'Achetez d\'abord pour la VRAM, puis pour la vitesse. Selon les prix demandés américains les plus bas de BuySellRAM (relevés les 10 et 11 décembre 2026), un RTX 3060 12 Go (env. 375-430 $ neuf, env. 325-360 $ d\'occasion) est le choix économique et exécute tout modèle 7B. Une carte 16 Go est le choix milieu de gamme pour les modèles 14B — un RTX 5060 Ti 16 Go (env. 840 $ neuf, env. 725 $ d\'occasion) ou un RTX 4060 Ti 16 Go d\'occasion (env. 650 $). Un RTX 4090 24 Go exécute les modèles 33B, et parmi les cartes de ce guide, seul le RTX 5090 32 Go (env. 7 100 $ neuf, env. 5 900 $ d\'occasion) s\'approche du 70B, et seulement avec une quantification agressive ou un déchargement partiel sur le CPU (le 70B en Q4 pèse environ 43 Go selon Ollama). Notez que les prix de 2026 dépassent largement le tarif de lancement.',
+          'Achetez d\'abord pour la VRAM, puis pour la vitesse. Les prix neufs des cartes de 16 Go et plus citées ici viennent de Tom’s Hardware (21 décembre 2026) ; les autres sont des prix demandés BuySellRAM (10 et 11 décembre 2026). Un RTX 3060 12 Go (env. 375-430 $ neuf, env. 325-360 $ d\'occasion) est le choix économique et exécute tout modèle 7B. Une carte 16 Go est le choix milieu de gamme pour les modèles 14B — un RTX 5060 Ti 16 Go (env. 829 $ neuf, env. 725 $ d\'occasion) ou un RTX 4060 Ti 16 Go d\'occasion (env. 650 $). Un RTX 4090 24 Go exécute les modèles 33B, et parmi les cartes de ce guide, seul le RTX 5090 32 Go (env. 6 999 $ neuf, env. 5 900 $ d\'occasion) s\'approche du 70B, et seulement avec une quantification agressive ou un déchargement partiel sur le CPU (le 70B en Q4 pèse environ 43 Go selon Ollama). Notez que les prix de 2026 dépassent largement le tarif de lancement.',
         bullets: [
           'Économique : RTX 3060 12 Go, env. 375-430 $ neuf ou env. 325-360 $ d\'occasion (prix demandés), exécute tout modèle 7B à ~76 tok/s (Llama 2 7B Q4_0, valeur rapportée par des développeurs)',
-          'Milieu de gamme : RTX 5060 Ti 16 Go, env. 840 $ neuf ou env. 725 $ d\'occasion ([tarif de lancement 429 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), exécute les modèles 14B avec de la marge',
-          'Enthousiaste : RTX 5090 32 Go, env. 7 100 $ neuf ou env. 5 900 $ d\'occasion, la seule carte 32 Go ici ; le 70B (environ 43 Go en Q4) exige une quantification agressive ou un déchargement',
+          'Milieu de gamme : RTX 5060 Ti 16 Go, env. 829 $ neuf ou env. 725 $ d\'occasion ([tarif de lancement 429 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), exécute les modèles 14B avec de la marge',
+          'Enthousiaste : RTX 5090 32 Go, env. 6 999 $ neuf ou env. 5 900 $ d\'occasion, la seule carte 32 Go ici ; le 70B (environ 43 Go en Q4) exige une quantification agressive ou un déchargement',
           'Selon BuySellRAM, les prix demandés américains atteignaient environ 3,55 fois le tarif de lancement pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti et RTX 5070 Ti — comparez le neuf et l\'occasion avant d\'acheter',
         ],
         updatedDate: '2026-12',
@@ -1380,7 +1382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Tableau comparatif des GPU', anchor: '#comparison-table' },
       { label: 'Quel GPU acheter ?', anchor: '#which-gpu' },
       { label: 'Gamme économique (325-430 $)', anchor: '#budget-tier' },
-      { label: 'Milieu de gamme (650-840 $)', anchor: '#mid-tier' },
+      { label: 'Milieu de gamme (650-829 $)', anchor: '#mid-tier' },
       { label: 'Haut de gamme (1 100-2 000 $)', anchor: '#high-tier' },
       { label: 'Gamme enthousiaste (2 800 $+)', anchor: '#enthusiast-tier' },
       { label: 'GPU requis : combien de VRAM ?', anchor: '#vram-needs' },
@@ -1398,11 +1400,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**La VRAM est la contrainte déterminante.** Un modèle qui ne tient pas en VRAM échoue ou devient trop lent. Choisissez la gamme selon votre modèle, puis optimisez la vitesse dans cette gamme.',
-          '**Les prix ont flambé en 2026.** Selon BuySellRAM, les prix demandés américains les plus bas chez les revendeurs atteignaient environ 3,55 fois le tarif de lancement pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti 16 Go et RTX 5070 Ti. Les facteurs cités incluent l\'offre de DRAM/GDDR7, la demande des centres de données IA et des changements de production rapportés ; les sources divergent sur le poids de chacun. Un RTX 5090 s\'affiche à env. 7 100 $ neuf, pas à son tarif de lancement de 1 999 $, après un pic en octobre. Traitez les prix ici comme un instantané — ce sont des prix demandés américains relevés les 10 et 11 décembre 2026, PromptQuorum ne les a pas vérifiés, et les annonces d\'occasion se situent sous le neuf pour la plupart des cartes — et comparez le neuf et l\'occasion avant d\'acheter.',
+          '**Les prix ont flambé en 2026.** Selon BuySellRAM, les prix demandés américains les plus bas chez les revendeurs atteignaient environ 3,55 fois le tarif de lancement pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti 16 Go et RTX 5070 Ti. Les facteurs cités incluent l\'offre de DRAM/GDDR7, la demande des centres de données IA et des changements de production rapportés ; les sources divergent sur le poids de chacun. Un RTX 5090 s\'affiche à env. 6 999 $ neuf, pas à son tarif de lancement de 1 999 $. Traitez les prix ici comme un instantané — hormis les prix neufs cités ci-dessous, ce sont des prix demandés américains relevés les 10 et 11 décembre 2026, PromptQuorum n’en a vérifié aucun, et les annonces d\'occasion se situent sous le neuf pour la plupart des cartes — et comparez le neuf et l\'occasion avant d\'acheter. Les prix neufs des RTX 5060 Ti 16 Go, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 et RTX 5090 viennent de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), au 21 décembre 2026.',
           '**Choix économique : NVIDIA RTX 3060 12 Go** (env. 375-430 $ neuf, env. 325-360 $ d\'occasion demandé) — exécute tout modèle 7B (~76 tok/s en Llama 2 7B Q4_0, valeur rapportée par des développeurs) et la plupart des modèles 13B en Q4.',
-          '**Choix milieu de gamme : NVIDIA RTX 5060 Ti 16 Go** (env. 840 $ neuf, env. 725 $ d\'occasion demandé) — 16 Go de VRAM dégagent les modèles 14B avec une marge de contexte, et sa bande passante mémoire de 448 Go/s (~91 tok/s, valeur rapportée par des développeurs) est supérieure aux 288 Go/s du RTX 4060 Ti 16 Go, plus ancien (~64 tok/s pour la version 8 Go, valeur rapportée par des développeurs). Un RTX 4060 Ti 16 Go d\'occasion est demandé autour de 650 $ ; BuySellRAM n\'a trouvé aucune annonce de revendeur pour lui, donc son prix neuf d\'env. 800 $ est un prix demandé sur une place de revente.',
-          '**Choix haut de gamme : NVIDIA RTX 4080 Super 16 Go** (env. 1 977 $ neuf, env. 1 150 $ d\'occasion demandé) — la carte 16 Go neuve la plus chère ici (~148 tok/s, valeur rapportée par des développeurs). Le RTX 5070 Ti (env. 1 500 $ neuf) et le RTX 4070 Ti Super (env. 1 599 $ neuf, env. 1 100 $ d\'occasion) coûtent moins cher neufs et offrent peut-être un meilleur rapport qualité-prix ; le RTX 5070 Ti est plus rapide dans les mêmes mesures de développeurs (~177 tok/s).',
-          '**Choix enthousiaste : NVIDIA RTX 4090 24 Go / RTX 5090 32 Go** — le RTX 4090 (env. 4 800 $ neuf, env. 2 790 $ d\'occasion demandé) exécute les modèles 33B, et un RTX 3090 24 Go d\'occasion (env. 1 600-1 700 $ demandé, hors des dix cartes comparées ici) offre les mêmes 24 Go pour moins cher ; parmi les cartes de ce guide, seul le RTX 5090 (env. 7 100 $ neuf, env. 5 900 $ d\'occasion) s\'approche du 70B, et seulement avec une quantification agressive ou un déchargement partiel sur le CPU (le 70B en Q4 pèse environ 43 Go selon Ollama).',
+          '**Choix milieu de gamme : NVIDIA RTX 5060 Ti 16 Go** (env. 829 $ neuf, env. 725 $ d\'occasion demandé) — 16 Go de VRAM dégagent les modèles 14B avec une marge de contexte, et sa bande passante mémoire de 448 Go/s (~91 tok/s, valeur rapportée par des développeurs) est supérieure aux 288 Go/s du RTX 4060 Ti 16 Go, plus ancien (~64 tok/s pour la version 8 Go, valeur rapportée par des développeurs). Un RTX 4060 Ti 16 Go d\'occasion est demandé autour de 650 $ ; BuySellRAM n\'a trouvé aucune annonce de revendeur pour lui, donc son prix neuf d\'env. 800 $ est un prix demandé sur une place de revente.',
+          '**Choix haut de gamme : NVIDIA RTX 4080 Super 16 Go** (env. 1 977 $ neuf, env. 1 150 $ d\'occasion demandé) — la carte 16 Go neuve la plus chère ici (~148 tok/s, valeur rapportée par des développeurs). Le RTX 5070 Ti (env. 1 399 $ neuf) et le RTX 4070 Ti Super (env. 1 499 $ neuf, env. 1 100 $ d\'occasion) coûtent moins cher neufs et offrent peut-être un meilleur rapport qualité-prix ; le RTX 5070 Ti est plus rapide dans les mêmes mesures de développeurs (~177 tok/s).',
+          '**Choix enthousiaste : NVIDIA RTX 4090 24 Go / RTX 5090 32 Go** — le RTX 4090 (env. 4 799 $ neuf, env. 2 790 $ d\'occasion demandé) exécute les modèles 33B, et un RTX 3090 24 Go d\'occasion (env. 1 600-1 700 $ demandé, hors des dix cartes comparées ici) offre les mêmes 24 Go pour moins cher ; parmi les cartes de ce guide, seul le RTX 5090 (env. 6 999 $ neuf, env. 5 900 $ d\'occasion) s\'approche du 70B, et seulement avec une quantification agressive ou un déchargement partiel sur le CPU (le 70B en Q4 pèse environ 43 Go selon Ollama).',
           '**AMD est viable mais plus exigeant.** Le RX 6700 XT (12 Go) et le RX 7800 XT (16 Go) offrent de la VRAM à des prix compétitifs, mais la durée de configuration de ROCm varie selon la distribution et la carte.',
           '**La consommation évolue avec la gamme.** Un RTX 3060 tire 170 W ; un RTX 5090 est donné pour 575 W de TGP, et [NVIDIA indique](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 1000 W de puissance système requise (configuration Ryzen 9 9950X) et 850 W minimum dans son vérificateur d\'alimentation. Budgétez l\'alimentation en même temps que la carte.',
         ],
@@ -1412,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Faits en bref',
         items: [
           '**Gamme économique (325-430 $) :** RTX 3060 12 Go ou RX 6700 XT 12 Go — exécute les modèles 7B et la plupart des 13B.',
-          '**Milieu de gamme (650-840 $) :** RTX 5060 Ti 16 Go, RTX 4060 Ti 16 Go ou RX 7800 XT 16 Go — exécute les modèles 14B confortablement.',
+          '**Milieu de gamme (650-829 $) :** RTX 5060 Ti 16 Go, RTX 4060 Ti 16 Go ou RX 7800 XT 16 Go — exécute les modèles 14B confortablement.',
           '**Haut de gamme (1 100-2 000 $) :** RTX 4080 Super, RTX 5070 Ti ou RTX 4070 Ti Super, toutes en 16 Go — inférence 14B rapide, travail 22B léger.',
           '**Gamme enthousiaste (2 800 $+) :** RTX 4090 24 Go ou RTX 5090 32 Go — modèles 33B, et 70B seulement avec une quantification agressive ou un déchargement partiel sur le CPU avec le 5090.',
           '**Règle VRAM pour Q4_K_M :** environ 0,6 Go par milliard de paramètres, plus 2-4 Go pour le contexte et l\'outillage.',
@@ -1425,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Choix de la rédaction (16 Go premium) : RTX 4080 Super',
         highlight: true,
         content:
-          '**Pour les acheteurs qui veulent une carte 16 Go premium, le NVIDIA RTX 4080 Super 16 Go est le choix de la rédaction — un choix pour une configuration 16 Go premium, pas pour le meilleur rapport qualité-prix.** Ses 16 Go de VRAM dégagent tout modèle 14B avec une marge de contexte, elle atteint environ 148 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs), et à env. 1 977 $ neuf c\'est la carte 16 Go neuve la plus chère ici ; son prix d\'occasion demandé, env. 1 150 $, est bien plus bas. Le RTX 5070 Ti (env. 1 500 $ neuf, env. 1 275 $ d\'occasion, ~177 tok/s) et le RTX 4070 Ti Super (env. 1 599 $ neuf, env. 1 100 $ d\'occasion, ~132 tok/s) offrent peut-être un meilleur rapport qualité-prix ; le RTX 5070 Ti est plus rapide dans les mêmes mesures de développeurs. Si votre budget est fixé sous 850 $, le RTX 5060 Ti 16 Go est le choix du meilleur rapport qualité-prix. Ne dépensez plus que si vous avez précisément besoin de modèles 33B ou 70B.',
+          '**Pour les acheteurs qui veulent une carte 16 Go premium, le NVIDIA RTX 4080 Super 16 Go est le choix de la rédaction — un choix pour une configuration 16 Go premium, pas pour le meilleur rapport qualité-prix.** Ses 16 Go de VRAM dégagent tout modèle 14B avec une marge de contexte, elle atteint environ 148 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs), et à env. 1 977 $ neuf c\'est la carte 16 Go neuve la plus chère ici ; son prix d\'occasion demandé, env. 1 150 $, est bien plus bas. Le RTX 5070 Ti (env. 1 399 $ neuf, env. 1 275 $ d\'occasion, ~177 tok/s) et le RTX 4070 Ti Super (env. 1 499 $ neuf, env. 1 100 $ d\'occasion, ~132 tok/s) offrent peut-être un meilleur rapport qualité-prix ; le RTX 5070 Ti est plus rapide dans les mêmes mesures de développeurs. Si votre budget est fixé sous 850 $, le RTX 5060 Ti 16 Go est le choix du meilleur rapport qualité-prix. Ne dépensez plus que si vous avez précisément besoin de modèles 33B ou 70B.',
         callouts: [
           {
             type: 'note',
@@ -1453,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Comment les dix GPU se comparent pour les LLM locaux en 2026',
         content:
-          'Les chiffres de VRAM et de puissance sont des spécifications constructeur. Les vitesses marquées « valeur rapportée par des développeurs » sont des résultats llama-bench rapportés par des développeurs (Llama 2 7B Q4_0, CUDA), tirés du tableau llama.cpp lié dans les Sources ; les entrées viennent d\'utilisateurs et de versions différents, et PromptQuorum ne les a pas remesurées. La valeur du RTX 4060 Ti 16 Go est celle de la carte 8 Go (même puce GPU et bande passante mémoire de 288 Go/s). Les RX 6700 XT et RX 7800 XT n\'y ont aucun résultat, leurs vitesses sont donc de grossières estimations (est.) déduites de la bande passante mémoire par rapport aux résultats mesurés. Les prix sont les prix demandés américains les plus bas des données BuySellRAM liées (relevés les 10 et 11 décembre 2026) ; là où BuySellRAM ne signale aucun prix de revendeur (RTX 3060, car il ne relève les prix de revendeurs que pour les RTX 40 et RTX 50 ; RTX 4060 Ti 16 Go, où il n\'a trouvé aucune annonce de revendeur), le prix neuf est un prix demandé sur une place de revente. Selon BuySellRAM, les prix demandés chez les revendeurs atteignaient environ 3,55 fois le tarif de lancement pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti et RTX 5070 Ti ; revérifiez donc avant d\'acheter (voir la date de mise à jour de la page). La page liée sur les GPU économiques utilise des prix de vente constatés d\'InsiderLLM (par exemple 310-350 $ d\'occasion pour le RTX 3060 12 Go, du 17 au 26 novembre 2026) plutôt que ces prix demandés, les chiffres diffèrent donc entre les deux pages.',
+          'Les chiffres de VRAM et de puissance sont des spécifications constructeur. Les vitesses marquées « valeur rapportée par des développeurs » sont des résultats llama-bench rapportés par des développeurs (Llama 2 7B Q4_0, CUDA), tirés du tableau llama.cpp lié dans les Sources ; les entrées viennent d\'utilisateurs et de versions différents, et PromptQuorum ne les a pas remesurées. La valeur du RTX 4060 Ti 16 Go est celle de la carte 8 Go (même puce GPU et bande passante mémoire de 288 Go/s). Les RX 6700 XT et RX 7800 XT n\'y ont aucun résultat, leurs vitesses sont donc de grossières estimations (est.) déduites de la bande passante mémoire par rapport aux résultats mesurés. Les prix sont les prix demandés américains les plus bas des données BuySellRAM liées (relevés les 10 et 11 décembre 2026) ; là où BuySellRAM ne signale aucun prix de revendeur (RTX 3060, car il ne relève les prix de revendeurs que pour les RTX 40 et RTX 50 ; RTX 4060 Ti 16 Go, où il n\'a trouvé aucune annonce de revendeur), le prix neuf est un prix demandé sur une place de revente. Selon BuySellRAM, les prix demandés chez les revendeurs atteignaient environ 3,55 fois le tarif de lancement pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti et RTX 5070 Ti ; revérifiez donc avant d\'acheter (voir la date de mise à jour de la page). La page liée sur les GPU économiques utilise des prix de vente constatés d\'InsiderLLM (par exemple 310-350 $ d\'occasion pour le RTX 3060 12 Go, du 17 au 26 novembre 2026) plutôt que ces prix demandés, les chiffres diffèrent donc entre les deux pages. Les prix neufs des RTX 5060 Ti 16 Go, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 et RTX 5090 viennent de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), au 21 décembre 2026.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1495,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 Go',
             'Vitesse (7B Q4)': '~91 tok/s (valeur dév.)',
             'Consommation': '180 W',
-            'Prix (US, 2026)': '840 $ neuf / 725 $ occasion',
+            'Prix (US, 2026)': '829 $ neuf / 725 $ occasion',
             'Idéal pour': 'Milieu de gamme — 14B, génération actuelle',
           },
           {
@@ -1511,7 +1513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 Go',
             'Vitesse (7B Q4)': '~132 tok/s (valeur dév.)',
             'Consommation': '285 W',
-            'Prix (US, 2026)': '1 599 $ neuf / 1 100 $ occasion',
+            'Prix (US, 2026)': '1 499 $ neuf / 1 100 $ occasion',
             'Idéal pour': '14B rapide, consommation plus basse',
           },
           {
@@ -1519,7 +1521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 Go',
             'Vitesse (7B Q4)': '~177 tok/s (valeur dév.)',
             'Consommation': '300 W',
-            'Prix (US, 2026)': '1 500 $ neuf / 1 275 $ occasion',
+            'Prix (US, 2026)': '1 399 $ neuf / 1 275 $ occasion',
             'Idéal pour': '14B rapide, 16 Go à bon rapport qualité-prix',
           },
           {
@@ -1535,7 +1537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 Go',
             'Vitesse (7B Q4)': '~186 tok/s (valeur dév.)',
             'Consommation': '450 W',
-            'Prix (US, 2026)': '4 800 $ neuf / 2 790 $ occasion',
+            'Prix (US, 2026)': '4 799 $ neuf / 2 790 $ occasion',
             'Idéal pour': 'Modèles 33B, bi-GPU pour le 70B',
           },
           {
@@ -1543,7 +1545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 Go',
             'Vitesse (7B Q4)': '~290 tok/s (valeur dév.)',
             'Consommation': '575 W',
-            'Prix (US, 2026)': '7 100 $ neuf / 5 900 $ occasion',
+            'Prix (US, 2026)': '6 999 $ neuf / 5 900 $ occasion',
             'Idéal pour': '70B uniquement avec quantification agressive ou déchargement',
           },
         ],
@@ -1607,11 +1609,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: 'Milieu de gamme (650-840 $) : RTX 5060 Ti 16 Go, RTX 4060 Ti 16 Go et RX 7800 XT',
+        title: 'Milieu de gamme (650-829 $) : RTX 5060 Ti 16 Go, RTX 4060 Ti 16 Go et RX 7800 XT',
         content:
           '**Le milieu de gamme existe pour une seule raison : 16 Go de VRAM dégagent les modèles 14B que les cartes 12 Go ne peuvent pas loger avec un contexte utilisable.** Si les modèles de classe 14B sont votre cible, c\'est la gamme la moins chère qui les exécute correctement. Le RTX 5060 Ti 16 Go est le choix de la génération actuelle ; aux prix demandés utilisés dans ce guide, le RTX 4060 Ti 16 Go plus ancien est moins cher d\'occasion (env. 650 $ contre env. 725 $), et son prix neuf d\'env. 800 $ est un prix de revente sans annonce de revendeur, les deux sont donc proches.',
         items: [
-          '**RTX 5060 Ti 16 Go (env. 840 $ neuf / env. 725 $ d\'occasion demandé, tarif de lancement 429 $) :** 16 Go de GDDR7, 180 W, bande passante mémoire de 448 Go/s. PromptQuorum ne l\'a pas testé pour ce guide ; le tableau llama.cpp indique environ 91 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). Elle exécute confortablement les modèles de classe Qwen3 14B. Selon BuySellRAM, son prix demandé chez les revendeurs atteignait environ 1,96 fois le tarif de lancement.',
+          '**RTX 5060 Ti 16 Go (env. 829 $ neuf / env. 725 $ d\'occasion demandé, tarif de lancement 429 $) :** 16 Go de GDDR7, 180 W, bande passante mémoire de 448 Go/s. PromptQuorum ne l\'a pas testé pour ce guide ; le tableau llama.cpp indique environ 91 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). Elle exécute confortablement les modèles de classe Qwen3 14B. Selon BuySellRAM, son prix demandé chez les revendeurs atteignait environ 1,96 fois le tarif de lancement.',
           '**RTX 4060 Ti 16 Go (env. 800 $ neuf / env. 650 $ d\'occasion demandé) :** 16 Go de VRAM, 165 W, environ 64 tok/s sur les modèles 7B (la valeur du tableau llama.cpp pour la carte 8 Go, valeur rapportée par des développeurs). Elle utilise la même puce GPU et la même bande passante mémoire de 288 Go/s que le RTX 4060 Ti 8 Go, la vitesse par token est donc similaire — la version 16 Go achète de la capacité, pas de la vitesse brute. D\'occasion, elle est demandée environ 75 $ moins cher que le RTX 5060 Ti 16 Go (env. 650 $ contre env. 725 $) ; BuySellRAM n\'a trouvé aucune annonce de revendeur pour elle, donc le prix neuf d\'env. 800 $ est un prix demandé sur une place de revente.',
           '**RX 7800 XT (prix AMD : consulter les annonces actuelles — les données BuySellRAM ne couvrent que NVIDIA) :** 16 Go de VRAM, 263 W. Il n\'a pas été testé pour ce guide ; attendez-vous à environ 90-115 tok/s en 7B Q4 (estimation grossière déduite de la bande passante mémoire, non mesurée), avec la configuration AMD ROCm comme contrepartie.',
           '**Pourquoi acheter cette gamme :** vous voulez des modèles 14B, vous voulez une faible consommation (RTX 4060 Ti) ou vous voulez 16 Go au prix le plus bas possible.',
@@ -1620,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Le RTX 4060 Ti 16 Go est une amélioration de capacité, pas de vitesse, par rapport à la version 8 Go — achetez-le parce que vous devez loger des modèles 14B, pas parce que vous attendez plus de tokens par seconde. Le RTX 5060 Ti 16 Go est l\'option la plus rapide et, aux prix demandés utilisés dans ce guide, coûte un peu plus (env. 840 $ contre env. 800 $ neuf, env. 725 $ contre env. 650 $ d\'occasion).',
+            text: 'Le RTX 4060 Ti 16 Go est une amélioration de capacité, pas de vitesse, par rapport à la version 8 Go — achetez-le parce que vous devez loger des modèles 14B, pas parce que vous attendez plus de tokens par seconde. Le RTX 5060 Ti 16 Go est l\'option la plus rapide et, aux prix demandés utilisés dans ce guide, coûte un peu plus (env. 829 $ contre env. 800 $ neuf, env. 725 $ contre env. 650 $ d\'occasion).',
           },
         ],
         affiliateLinks: [
@@ -1628,7 +1630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'Vérifier le prix du RTX 5060 Ti 16 Go sur Amazon',
           },
           {
@@ -1652,9 +1654,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Le haut de gamme garde 16 Go de VRAM mais ajoute la vitesse qui rend les modèles 7B-14B instantanés et les modèles 22B utilisables.** Les trois cartes font tenir les mêmes modèles que le milieu de gamme — vous payez pour des tokens par seconde, pas pour de la capacité. La flambée de 2026 a creusé l\'écart entre cette gamme et le milieu de gamme.',
         items: [
-          '**RTX 4080 Super 16 Go (env. 1 977 $ neuf / env. 1 150 $ d\'occasion demandé) :** 16 Go de VRAM, 320 W, environ 148 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). Le choix de la rédaction comme option 16 Go premium — la carte neuve la plus chère ici, avec environ 380-480 $ de plus que les deux cartes suivantes, et plus lente que le RTX 5070 Ti dans les mêmes tests ; d\'occasion, son prix demandé est inférieur à celui d\'un RTX 5070 Ti d\'occasion.',
-          '**RTX 5070 Ti 16 Go (env. 1 500 $ neuf / env. 1 275 $ d\'occasion demandé, [tarif de lancement 749 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)) :** 16 Go de GDDR7, 300 W, bande passante mémoire de 896 Go/s. Non testé pour ce guide ; le tableau llama.cpp indique environ 177 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs).',
-          '**RTX 4070 Ti Super 16 Go (env. 1 599 $ neuf / env. 1 100 $ d\'occasion demandé) :** 16 Go de VRAM, 285 W, environ 132 tok/s (valeur rapportée par des développeurs). Le prix d\'occasion demandé le plus bas de cette gamme et la consommation la plus faible des trois ; neuf, elle coûte plus que le RTX 5070 Ti.',
+          '**RTX 4080 Super 16 Go (env. 1 977 $ neuf / env. 1 150 $ d\'occasion demandé) :** 16 Go de VRAM, 320 W, environ 148 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). Le choix de la rédaction comme option 16 Go premium — la carte neuve la plus chère ici, avec environ 480-580 $ de plus que les deux cartes suivantes, et plus lente que le RTX 5070 Ti dans les mêmes tests ; d\'occasion, son prix demandé est inférieur à celui d\'un RTX 5070 Ti d\'occasion.',
+          '**RTX 5070 Ti 16 Go (env. 1 399 $ neuf / env. 1 275 $ d\'occasion demandé, [tarif de lancement 749 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)) :** 16 Go de GDDR7, 300 W, bande passante mémoire de 896 Go/s. Non testé pour ce guide ; le tableau llama.cpp indique environ 177 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs).',
+          '**RTX 4070 Ti Super 16 Go (env. 1 499 $ neuf / env. 1 100 $ d\'occasion demandé) :** 16 Go de VRAM, 285 W, environ 132 tok/s (valeur rapportée par des développeurs). Le prix d\'occasion demandé le plus bas de cette gamme et la consommation la plus faible des trois ; neuf, elle coûte plus que le RTX 5070 Ti.',
           '**Pourquoi acheter cette gamme :** vous exécutez des modèles 14B en continu et les voulez instantanés, ou vous faites du travail 22B léger et voulez de la marge.',
           '**Pourquoi éviter cette gamme :** si vous avez besoin de modèles 33B ou 70B, aucune carte 16 Go ne les fera tenir — passez à la gamme enthousiaste plutôt que de trop dépenser ici.',
         ],
@@ -1676,14 +1678,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'Vérifier le prix du RTX 5070 Ti sur Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'Vérifier le prix du RTX 4070 Ti Super sur Amazon',
           },
         ],
@@ -1694,8 +1696,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**La gamme enthousiaste est la seule qui exécute des modèles au-delà de 22B — et, parmi les cartes de ce guide, seul le RTX 5090 32 Go s\'approche d\'un modèle 70B : le 70B en Q4 pèse environ 43 Go selon Ollama, donc même lui exige une quantification agressive ou un déchargement partiel sur le CPU.** Achetez ici pour la capacité VRAM, pas pour la vitesse ; la vitesse est un effet secondaire. La flambée de 2026 a frappé le RTX 5090 le plus durement, les prix bougent donc d\'une semaine à l\'autre.',
         items: [
-          '**RTX 4090 24 Go (env. 4 800 $ neuf / env. 2 790 $ d\'occasion demandé) :** 24 Go de VRAM, 450 W, environ 186 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). Loge les modèles 33B en Q4, avec peu de marge. Le stock de RTX 4090 neufs est mince : BuySellRAM indique env. 3 358 $ pour une carte neuve sur une place de revente contre env. 4 800 $ chez les revendeurs, et le prix d\'occasion demandé est le plus bas des trois.',
-          '**RTX 5090 32 Go (env. 7 100 $ neuf / env. 5 900 $ d\'occasion demandé, tarif de lancement 1 999 $) :** 32 Go de VRAM GDDR7, 575 W, environ 290 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). La capacité de 32 Go est l\'argument principal — c\'est la seule carte de ce guide avec 32 Go, mais un modèle 70B en Q4 pèse environ 43 Go selon Ollama et exige donc encore une quantification agressive ou un déchargement partiel sur le CPU. Selon BuySellRAM, la médiane du prix neuf le plus bas est passée d\'env. 9 344 $ en octobre à env. 7 200 $ en décembre (environ 23 % de moins) mais restait environ 60 % au-dessus d\'août, et le prix d\'occasion demandé se situe sous le neuf.',
+          '**RTX 4090 24 Go (env. 4 799 $ neuf / env. 2 790 $ d\'occasion demandé) :** 24 Go de VRAM, 450 W, environ 186 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). Loge les modèles 33B en Q4, avec peu de marge. Le stock de RTX 4090 neufs est mince : BuySellRAM indique env. 3 358 $ pour une carte neuve sur une place de revente contre env. 4 800 $ chez les revendeurs, et le prix d\'occasion demandé est le plus bas des trois.',
+          '**RTX 5090 32 Go (env. 6 999 $ neuf / env. 5 900 $ d\'occasion demandé, tarif de lancement 1 999 $) :** 32 Go de VRAM GDDR7, 575 W, environ 290 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). La capacité de 32 Go est l\'argument principal — c\'est la seule carte de ce guide avec 32 Go, mais un modèle 70B en Q4 pèse environ 43 Go selon Ollama et exige donc encore une quantification agressive ou un déchargement partiel sur le CPU. Selon BuySellRAM, la médiane du prix neuf le plus bas est passée d\'env. 9 344 $ en octobre à env. 7 200 $ en décembre (environ 23 % de moins) mais restait environ 60 % au-dessus d\'août, et le prix d\'occasion demandé se situe sous le neuf.',
           '**RTX 3090 24 Go d\'occasion (env. 1 600-1 700 $ d\'occasion demandé ; hors des dix cartes comparées ci-dessus) :** 24 Go de GDDR6X, 350 W de puissance de carte graphique, 750 W de puissance système requise selon NVIDIA, et environ 158 tok/s en Llama 2 7B Q4_0 (valeur rapportée par des développeurs). Elle offre les mêmes 24 Go que le RTX 4090 pour environ 40 % de moins à ces prix demandés (env. 1 600-1 700 $ contre env. 2 790 $). Deux RTX 3090 d\'occasion font 48 Go pour environ 3 190-3 400 $, mais PromptQuorum n\'a pas testé de configurations multi-GPU, et une carte d\'occasion comporte un risque d\'état — privilégiez les vendeurs qui acceptent les retours.',
           '**Pourquoi acheter cette gamme :** vous avez besoin de modèles 33B ou 70B, vous faites de l\'inférence par lots, ou vous voulez une carte qui n\'aura pas besoin d\'être remplacée avant des années.',
           '**Pourquoi sauter cette gamme :** pour les modèles 7B-14B, elle est surdimensionnée — le haut de gamme offre des réponses instantanées à ces tailles pour environ 1 100-2 000 $ au lieu de 2 800 $+, à 285-320 W au lieu de 450-575 W.',
@@ -1707,7 +1709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Au prix d\'occasion demandé d\'env. 2 790 $ par RTX 4090 (BuySellRAM), une paire coûte environ 5 580 $, soit à peu près autant qu\'un seul RTX 5090 d\'occasion (env. 5 900 $ ; env. 7 100 $ neuf). Un seul RTX 5090 est plus simple à installer, mais ses 32 Go ne peuvent pas loger un modèle 70B en Q4 (environ 43 Go) : il faut un déchargement partiel sur le CPU ou une quantification plus forte ; deux cartes 24 Go le logent.',
+            text: 'Au prix d\'occasion demandé d\'env. 2 790 $ par RTX 4090 (BuySellRAM), une paire coûte environ 5 580 $, soit à peu près autant qu\'un seul RTX 5090 d\'occasion (env. 5 900 $ ; env. 6 999 $ neuf). Un seul RTX 5090 est plus simple à installer, mais ses 32 Go ne peuvent pas loger un modèle 70B en Q4 (environ 43 Go) : il faut un déchargement partiel sur le CPU ou une quantification plus forte ; deux cartes 24 Go le logent.',
           },
         ],
         affiliateLinks: [
@@ -1715,14 +1717,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'Vérifier le prix du RTX 4090 sur Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'Vérifier le prix du RTX 5090 sur Amazon',
           },
         ],
@@ -1819,28 +1821,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: 'Local-LLM GPUs (US)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Parcourir les GPU sur Amazon US',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'Local-LLM GPUs (Germany)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Parcourir les GPU sur Amazon.de',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: 'Local-LLM GPUs (France)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Parcourir les GPU sur Amazon.fr',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: 'Local-LLM GPUs (Japan)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Parcourir les GPU sur Amazon.co.jp',
           },
         ],
@@ -1867,7 +1869,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Spécifications NVIDIA GeForce RTX série 40](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — Capacité VRAM et consommation (TGP) officielles pour les RTX 4060 Ti, 4070 Ti Super, 4080 Super et 4090.',
           '[Spécifications NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — VRAM officielle de 32 Go GDDR7, 575 W de TGP, 1000 W de puissance système requise (configuration Ryzen 9 9950X) et 850 W minimum dans le vérificateur d\'alimentation pour le RTX 5090.',
-          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — prix demandés américains les plus bas pour le neuf et l\'occasion, relevés les 10 et 11 décembre 2026 (lue le 23 décembre 2026), avec des comparaisons à août et octobre, à la base des prix de ce guide (prix demandés, pas des ventes conclues).',
+          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — prix demandés américains les plus bas pour le neuf et l\'occasion, relevés les 10 et 11 décembre 2026 (lue le 23 décembre 2026), avec des comparaisons à août et octobre, à la base des prix d’occasion et des autres prix neufs de ce guide (prix demandés, pas des ventes conclues).',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — prix neufs des RTX 5060 Ti 16 Go, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 et RTX 5090, au 21 décembre 2026.',
           '[InsiderLLM : GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — fourchettes de prix en revendeur et en annonces vendues pour les RTX 3090, RTX 4090 et RTX 5090 d\'occasion (mis à jour le 2026-11-27, lu le 23 décembre 2026), utilisées comme recoupement ; l\'[article antérieur d\'InsiderLLM sur la hausse des prix](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mis à jour le 2026-11-27) est cité dans la section sur les prix.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — 24 Go de GDDR6X, 350 W de puissance de carte graphique et 750 W de puissance système requise pour le RTX 3090 (lu le 23 décembre 2026).',
           '[Kakaku.com](https://kakaku.com/) — prix les plus bas listés en yens japonais pour les cartes graphiques citées dans l\'entrée Japon (lu le 23 décembre 2026 ; stocks des boutiques non vérifiés).',
@@ -1892,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Pourquoi les prix GPU sont-ils si élevés en 2026 ?',
-            a: 'Aucune cause unique n\'est établie. Les facteurs cités incluent l\'offre de DRAM/GDDR7, la demande des centres de données IA et des changements de production rapportés, et les sources (InsiderLLM et BuySellRAM) ne donnent pas le même tableau : InsiderLLM cite une pénurie de mémoire GDDR7 et la priorité de NVIDIA pour l\'IA des centres de données, tandis que BuySellRAM note que les coûts de mémoire et les réductions d\'approvisionnement rapportés devraient faire monter le prix du RTX 5090, le voit baisser malgré tout et y lit un repli des acheteurs. Dans les données BuySellRAM de décembre 2026, les cartes se vendaient bien au-dessus de leur tarif de lancement — environ 3,55 fois pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti et RTX 5070 Ti. Un RTX 5090 est sorti à 1 999 $ mais s\'affiche près de 7 100 $ neuf. Les annonces d\'occasion se situaient sous le neuf pour la plupart des cartes dans ces données.',
+            a: 'Aucune cause unique n\'est établie. Les facteurs cités incluent l\'offre de DRAM/GDDR7, la demande des centres de données IA et des changements de production rapportés, et les sources (InsiderLLM et BuySellRAM) ne donnent pas le même tableau : InsiderLLM cite une pénurie de mémoire GDDR7 et la priorité de NVIDIA pour l\'IA des centres de données, tandis que BuySellRAM note que les coûts de mémoire et les réductions d\'approvisionnement rapportés devraient faire monter le prix du RTX 5090, le voit baisser malgré tout et y lit un repli des acheteurs. Dans les données BuySellRAM de décembre 2026, les cartes se vendaient bien au-dessus de leur tarif de lancement — environ 3,55 fois pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti et RTX 5070 Ti. Les annonces d’occasion se situaient sous le neuf pour la plupart des cartes dans ces données. Par ailleurs, Tom’s Hardware affichait un RTX 5090 neuf à 6 999 $ au 21 décembre 2026, pour un tarif de lancement de 1 999 $.',
           },
           {
             q: 'Quels sont les GPU requis pour exécuter un LLM local ?',
@@ -1900,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle carte graphique est la meilleure pour les LLM locaux ?',
-            a: 'La meilleure carte graphique pour les LLM locaux est celle qui a assez de VRAM pour votre modèle cible à votre budget. Pour les modèles 7B, un RTX 3060 12 Go (env. 375-430 $ neuf) suffit. Pour les modèles 14B, un RTX 5060 Ti 16 Go (env. 840 $ neuf) ou un RTX 4060 Ti 16 Go d\'occasion (env. 650 $) est le choix milieu de gamme. Pour les modèles 33B, il faut 24 Go — un RTX 4090 ou un RTX 3090 d\'occasion —, et pour le 70B seul le RTX 5090 32 Go s\'en approche, avec une quantification agressive ou un déchargement partiel sur le CPU (le 70B en Q4 pèse environ 43 Go selon Ollama). Les cartes NVIDIA sont le choix le plus simple, car CUDA fonctionne généralement sans configuration supplémentaire.',
+            a: 'La meilleure carte graphique pour les LLM locaux est celle qui a assez de VRAM pour votre modèle cible à votre budget. Pour les modèles 7B, un RTX 3060 12 Go (env. 375-430 $ neuf) suffit. Pour les modèles 14B, un RTX 5060 Ti 16 Go (env. 829 $ neuf) ou un RTX 4060 Ti 16 Go d\'occasion (env. 650 $) est le choix milieu de gamme. Pour les modèles 33B, il faut 24 Go — un RTX 4090 ou un RTX 3090 d\'occasion —, et pour le 70B seul le RTX 5090 32 Go s\'en approche, avec une quantification agressive ou un déchargement partiel sur le CPU (le 70B en Q4 pèse environ 43 Go selon Ollama). Les cartes NVIDIA sont le choix le plus simple, car CUDA fonctionne généralement sans configuration supplémentaire.',
           },
           {
             q: 'Le RTX 4060 Ti 16 Go est-il plus rapide que la version 8 Go ?',
@@ -1916,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Le RTX 5090 vaut-il la peine face au RTX 4090 pour des LLM locaux ?',
-            a: 'Seulement si vous avez précisément besoin de plus de 24 Go sur une seule carte, par exemple pour s\'approcher des modèles 70B. Le RTX 5090 a 32 Go de VRAM contre 24 Go pour le RTX 4090, ce qui est le facteur décisif. Pour les modèles 7B-33B, le RTX 4090 loge les mêmes modèles ; aux prix demandés utilisés dans ce guide, le RTX 5090 coûte environ 1,5 fois un RTX 4090 neuf (env. 7 100 $ contre env. 4 800 $) et environ 2,1 fois d\'occasion (env. 5 900 $ contre env. 2 790 $), ne le payez donc que si les 8 Go supplémentaires résolvent un vrai problème.',
+            a: 'Seulement si vous avez précisément besoin de plus de 24 Go sur une seule carte, par exemple pour s\'approcher des modèles 70B. Le RTX 5090 a 32 Go de VRAM contre 24 Go pour le RTX 4090, ce qui est le facteur décisif. Pour les modèles 7B-33B, le RTX 4090 loge les mêmes modèles ; aux prix demandés utilisés dans ce guide, le RTX 5090 coûte environ 1,5 fois un RTX 4090 neuf (env. 6 999 $ contre env. 4 799 $) et environ 2,1 fois d\'occasion (env. 5 900 $ contre env. 2 790 $), ne le payez donc que si les 8 Go supplémentaires résolvent un vrai problème.',
           },
           {
             q: 'Quelle alimentation me faut-il pour ces GPU ?',
@@ -2009,11 +2012,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '2026年にローカルLLMを動かすのに最適なグラフィックカードはどれですか？',
         answer:
-          'まずVRAM、次に速度で選んでください。BuySellRAMの米国最低掲示価格（2026年12月10～11日に収集）によると、RTX 3060 12 GB（新品約$375-430、中古約$325-360）は低予算の選択で、あらゆる7Bモデルを動かします。14Bモデル向けの中位の選択は16 GBカードで、RTX 5060 Ti 16 GB（新品約$840、中古約$725）または中古のRTX 4060 Ti 16 GB（約$650）です。RTX 4090 24 GBは33Bモデルを動かし、このガイドのカードの中で70Bに近づけるのはRTX 5090 32 GB（新品約$7,100、中古約$5,900）だけで、それも積極的な量子化またはCPUへの部分的なオフロードが前提です（Q4の70BはOllamaによると約43 GB）。2026年の価格は発売価格を大きく上回っている点にご注意ください。',
+          'まずVRAM、次に速度で選んでください。ここで挙げる16 GB以上のカードの新品価格はTom’s Hardwareの2026年12月21日時点の値で、その他の価格はBuySellRAMの掲示価格（2026年12月10～11日）です。RTX 3060 12 GB（新品約$375-430、中古約$325-360）は低予算の選択で、あらゆる7Bモデルを動かします。14Bモデル向けの中位の選択は16 GBカードで、RTX 5060 Ti 16 GB（新品約$829、中古約$725）または中古のRTX 4060 Ti 16 GB（約$650）です。RTX 4090 24 GBは33Bモデルを動かし、このガイドのカードの中で70Bに近づけるのはRTX 5090 32 GB（新品約$6,999、中古約$5,900）だけで、それも積極的な量子化またはCPUへの部分的なオフロードが前提です（Q4の70BはOllamaによると約43 GB）。2026年の価格は発売価格を大きく上回っている点にご注意ください。',
         bullets: [
           '低予算：RTX 3060 12 GB、新品約$375-430または中古約$325-360（掲示価格）、あらゆる7Bモデルを約76 tok/sで動かします（Llama 2 7B Q4_0、開発者報告値）',
-          '中位：RTX 5060 Ti 16 GB、新品約$840または中古約$725（[発売価格$429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)）、14Bモデルに余裕をもって対応',
-          'ハイエンド：RTX 5090 32 GB、新品約$7,100または中古約$5,900、このガイドで唯一の32 GBカード。70B（Q4で約43 GB）には積極的な量子化かオフロードが必要',
+          '中位：RTX 5060 Ti 16 GB、新品約$829または中古約$725（[発売価格$429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)）、14Bモデルに余裕をもって対応',
+          'ハイエンド：RTX 5090 32 GB、新品約$6,999または中古約$5,900、このガイドで唯一の32 GBカード。70B（Q4で約43 GB）には積極的な量子化かオフロードが必要',
           'BuySellRAMによると、米国掲示価格は発売価格の約3.55倍（RTX 5090）、約2倍（RTX 5060 TiとRTX 5070 Ti）でした — 買う前に新品と中古を比べてください',
         ],
         updatedDate: '2026-12',
@@ -2026,7 +2029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'GPU比較表', anchor: '#comparison-table' },
       { label: 'どのGPUを買うべきか？', anchor: '#which-gpu' },
       { label: '低予算ティア（$325-430）', anchor: '#budget-tier' },
-      { label: '中位ティア（$650-840）', anchor: '#mid-tier' },
+      { label: '中位ティア（$650-830）', anchor: '#mid-tier' },
       { label: '上位ティア（$1,100-2,000）', anchor: '#high-tier' },
       { label: 'ハイエンドティア（$2,800以上）', anchor: '#enthusiast-tier' },
       { label: 'GPU要件：VRAMはどれくらい必要か？', anchor: '#vram-needs' },
@@ -2044,11 +2047,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**VRAMが決定的な制約です。** VRAMに収まらないモデルは読み込みに失敗するか、システムRAMにあふれて対話用途には遅すぎる状態になります。対象モデルにVRAMが合う価格帯を選び、その帯の中で速度を最適化してください。',
-          '**価格は2026年に急騰しました。** BuySellRAMによると、米国小売店の最低掲示価格は発売価格の約3.55倍（RTX 5090）、約2倍（RTX 5060 Ti 16 GBとRTX 5070 Ti）でした。要因としてDRAM/GDDR7の供給、AIデータセンター需要、報じられている生産計画の変更が挙げられていますが、各要因の寄与については情報源の見解が分かれます。RTX 5090は発売価格の$1,999ではなく新品で約$7,100と掲示されており、10月のピークからは下がっています。本記事の価格はスナップショットとして扱ってください — 2026年12月10～11日に収集した米国の掲示価格で、PromptQuorumは検証しておらず、多くのカードで中古の掲示価格は新品を下回っています — そして買う前に新品と中古を比べてください。',
+          '**価格は2026年に急騰しました。** BuySellRAMによると、米国小売店の最低掲示価格は発売価格の約3.55倍（RTX 5090）、約2倍（RTX 5060 Ti 16 GBとRTX 5070 Ti）でした。要因としてDRAM/GDDR7の供給、AIデータセンター需要、報じられている生産計画の変更が挙げられていますが、各要因の寄与については情報源の見解が分かれます。RTX 5090は発売価格の$1,999ではなく新品で約$6,999と掲示されており。本記事の価格はスナップショットとして扱ってください — 下記の新品価格を除き2026年12月10～11日に収集した米国の掲示価格で、PromptQuorumはいずれも検証しておらず、多くのカードで中古の掲示価格は新品を下回っています — そして買う前に新品と中古を比べてください。 RTX 5060 Ti 16 GB、RTX 4070 Ti Super、RTX 5070 Ti、RTX 4090、RTX 5090の新品価格は[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)の2026年12月21日時点の値です。',
           '**低予算の選択：NVIDIA RTX 3060 12 GB**（新品約$375-430、中古の掲示価格約$325-360） — あらゆる7Bモデル（Llama 2 7B Q4_0で約76 tok/s、開発者報告値）とほとんどの13BモデルをQ4で動かします。',
-          '**中位の選択：NVIDIA RTX 5060 Ti 16 GB**（新品約$840、中古の掲示価格約$725） — 16 GBのVRAMはコンテキストの余裕を残して14Bモデルをこなし、448 GB/sのメモリ帯域（約91 tok/s、開発者報告値）は、旧世代のRTX 4060 Ti 16 GBの288 GB/s（8 GB版で約64 tok/s、開発者報告値）より高速です。中古のRTX 4060 Ti 16 GBの掲示価格は約$650です。BuySellRAMはこのカードの小売店の出品を見つけられなかったため、新品約$800はリセール市場の掲示価格です。',
-          '**上位の選択：NVIDIA RTX 4080 Super 16 GB**（新品約$1,977、中古の掲示価格約$1,150） — ここで最も高価な新品の16 GBカードです（約148 tok/s、開発者報告値）。RTX 5070 Ti（新品約$1,500）とRTX 4070 Ti Super（新品約$1,599、中古約$1,100）は新品でより安く、コストパフォーマンスで優れる可能性があります。RTX 5070 Tiは同じ開発者測定でより高速です（約177 tok/s）。',
-          '**ハイエンドの選択：NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — RTX 4090（新品約$4,800、中古の掲示価格約$2,790）は33Bモデルを動かし、中古のRTX 3090 24 GB（掲示価格約$1,600-1,700、ここで比較する10種類のカードには含まれません）は同じ24 GBをより安く提供します。このガイドのカードの中で70Bに近づけるのはRTX 5090（新品約$7,100、中古約$5,900）だけで、それも積極的な量子化またはCPUへの部分的なオフロードが前提です（Q4の70BはOllamaによると約43 GB）。',
+          '**中位の選択：NVIDIA RTX 5060 Ti 16 GB**（新品約$829、中古の掲示価格約$725） — 16 GBのVRAMはコンテキストの余裕を残して14Bモデルをこなし、448 GB/sのメモリ帯域（約91 tok/s、開発者報告値）は、旧世代のRTX 4060 Ti 16 GBの288 GB/s（8 GB版で約64 tok/s、開発者報告値）より高速です。中古のRTX 4060 Ti 16 GBの掲示価格は約$650です。BuySellRAMはこのカードの小売店の出品を見つけられなかったため、新品約$800はリセール市場の掲示価格です。',
+          '**上位の選択：NVIDIA RTX 4080 Super 16 GB**（新品約$1,977、中古の掲示価格約$1,150） — ここで最も高価な新品の16 GBカードです（約148 tok/s、開発者報告値）。RTX 5070 Ti（新品約$1,399）とRTX 4070 Ti Super（新品約$1,499、中古約$1,100）は新品でより安く、コストパフォーマンスで優れる可能性があります。RTX 5070 Tiは同じ開発者測定でより高速です（約177 tok/s）。',
+          '**ハイエンドの選択：NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — RTX 4090（新品約$4,799、中古の掲示価格約$2,790）は33Bモデルを動かし、中古のRTX 3090 24 GB（掲示価格約$1,600-1,700、ここで比較する10種類のカードには含まれません）は同じ24 GBをより安く提供します。このガイドのカードの中で70Bに近づけるのはRTX 5090（新品約$6,999、中古約$5,900）だけで、それも積極的な量子化またはCPUへの部分的なオフロードが前提です（Q4の70BはOllamaによると約43 GB）。',
           '**AMDは選択肢になりますが手間が増えます。** RX 6700 XT（12 GB）とRX 7800 XT（16 GB）は競争力のある価格でVRAMを提供しますが、ROCmのセットアップ時間はディストリビューションやカードによって異なります。',
           '**消費電力は価格帯に比例します。** RTX 3060は170 W、RTX 5090は575 WのTGPで、[NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)は必要システム電力1000 W（Ryzen 9 9950X構成）、PSUチェッカーの最小値850 Wと記載しています。電源はカードと一緒に予算に入れてください。',
         ],
@@ -2058,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'クイックファクト',
         items: [
           '**低予算ティア（$325-430）：** RTX 3060 12 GBまたはRX 6700 XT 12 GB — 7Bとほとんどの13Bモデルを動かします。',
-          '**中位ティア（$650-840）：** RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB、またはRX 7800 XT 16 GB — 14Bモデルを快適に動かします。',
+          '**中位ティア（$650-830）：** RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB、またはRX 7800 XT 16 GB — 14Bモデルを快適に動かします。',
           '**上位ティア（$1,100-2,000）：** RTX 4080 Super、RTX 5070 Ti、またはRTX 4070 Ti Super（いずれも16 GB） — 高速な14B推論、軽い22B作業。',
           '**ハイエンドティア（$2,800以上）：** RTX 4090 24 GBまたはRTX 5090 32 GB — 33Bモデル。70Bは5090で積極的な量子化またはCPUへの部分的なオフロードを行う場合のみ。',
           '**Q4_K_MでのVRAMの目安：** パラメータ10億あたり約0.6 GB、加えてコンテキストとツールに2～4 GB。',
@@ -2071,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '編集部の選択（プレミアム16 GB）：RTX 4080 Super',
         highlight: true,
         content:
-          '**プレミアムな16 GBカードを求める購入者には、NVIDIA RTX 4080 Super 16 GBが編集部の選択です。これはコストパフォーマンスではなく、プレミアムな16 GB構成のための選択です。** 16 GBのVRAMはコンテキストの余裕を残してあらゆる14Bモデルをこなし、Llama 2 7B Q4_0で約148 tok/s（開発者報告値）、新品約$1,977で、ここで最も高価な新品の16 GBカードです。中古の掲示価格は約$1,150とはるかに低くなっています。RTX 5070 Ti（新品約$1,500、中古約$1,275、約177 tok/s）とRTX 4070 Ti Super（新品約$1,599、中古約$1,100、約132 tok/s）はコストパフォーマンスで優れる可能性があり、RTX 5070 Tiは同じ開発者測定でより高速です。予算が$850以下に固定されているなら、RTX 5060 Ti 16 GBがコストパフォーマンスの選択です。33Bや70Bモデルが特に必要な場合に限り、さらに支出してください。',
+          '**プレミアムな16 GBカードを求める購入者には、NVIDIA RTX 4080 Super 16 GBが編集部の選択です。これはコストパフォーマンスではなく、プレミアムな16 GB構成のための選択です。** 16 GBのVRAMはコンテキストの余裕を残してあらゆる14Bモデルをこなし、Llama 2 7B Q4_0で約148 tok/s（開発者報告値）、新品約$1,977で、ここで最も高価な新品の16 GBカードです。中古の掲示価格は約$1,150とはるかに低くなっています。RTX 5070 Ti（新品約$1,399、中古約$1,275、約177 tok/s）とRTX 4070 Ti Super（新品約$1,499、中古約$1,100、約132 tok/s）はコストパフォーマンスで優れる可能性があり、RTX 5070 Tiは同じ開発者測定でより高速です。予算が$850以下に固定されているなら、RTX 5060 Ti 16 GBがコストパフォーマンスの選択です。33Bや70Bモデルが特に必要な場合に限り、さらに支出してください。',
         callouts: [
           {
             type: 'note',
@@ -2099,7 +2102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: '2026年のローカルLLMで10枚のGPUを比較',
         content:
-          'VRAMと消費電力の数値はメーカー仕様です。「開発者報告値」と記した速度は、出典にリンクしたllama.cppスコアボードの開発者報告のllama-bench結果（Llama 2 7B Q4_0、CUDA）です。エントリーは異なるユーザーとビルドによるもので、PromptQuorumは再測定していません。RTX 4060 Ti 16 GBの数値は8 GB版の結果（同じGPUダイ、メモリ帯域288 GB/s）です。RX 6700 XTとRX 7800 XTにはそこに結果がないため、速度はメモリ帯域から測定結果に対して換算した大まかな推定値（推定）です。価格は、リンクしたBuySellRAMのデータにある米国の最低掲示価格（米ドル、2026年12月10～11日に収集）です。BuySellRAMが小売店価格を報告していないカード（RTX 3060は小売店価格をRTX 40とRTX 50のみ収集するため、RTX 4060 Ti 16 GBは小売店の出品が見つからなかったため）の新品価格は、リセール市場の掲示価格です。BuySellRAMによると、小売店の掲示価格は発売価格の約3.55倍（RTX 5090）、約2倍（RTX 5060 TiとRTX 5070 Ti）だったため、購入前に再確認してください（ページの更新日を参照）。リンクした低予算GPUのページは、これらの掲示価格ではなくInsiderLLMの落札価格を使っている（例：RTX 3060 12 GBの中古は$310-350、2026年11月17〜26日）ため、2つのページで数値が異なります。',
+          'VRAMと消費電力の数値はメーカー仕様です。「開発者報告値」と記した速度は、出典にリンクしたllama.cppスコアボードの開発者報告のllama-bench結果（Llama 2 7B Q4_0、CUDA）です。エントリーは異なるユーザーとビルドによるもので、PromptQuorumは再測定していません。RTX 4060 Ti 16 GBの数値は8 GB版の結果（同じGPUダイ、メモリ帯域288 GB/s）です。RX 6700 XTとRX 7800 XTにはそこに結果がないため、速度はメモリ帯域から測定結果に対して換算した大まかな推定値（推定）です。価格は、リンクしたBuySellRAMのデータにある米国の最低掲示価格（米ドル、2026年12月10～11日に収集）です。BuySellRAMが小売店価格を報告していないカード（RTX 3060は小売店価格をRTX 40とRTX 50のみ収集するため、RTX 4060 Ti 16 GBは小売店の出品が見つからなかったため）の新品価格は、リセール市場の掲示価格です。BuySellRAMによると、小売店の掲示価格は発売価格の約3.55倍（RTX 5090）、約2倍（RTX 5060 TiとRTX 5070 Ti）だったため、購入前に再確認してください（ページの更新日を参照）。リンクした低予算GPUのページは、これらの掲示価格ではなくInsiderLLMの落札価格を使っている（例：RTX 3060 12 GBの中古は$310-350、2026年11月17〜26日）ため、2つのページで数値が異なります。 RTX 5060 Ti 16 GB、RTX 4070 Ti Super、RTX 5070 Ti、RTX 4090、RTX 5090の新品価格は[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)の2026年12月21日時点の値です。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2141,7 +2144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             '速度（7B Q4）': '約91 tok/s（開発者報告値）',
             '消費電力': '180 W',
-            '価格（米国、2026）': '新品$840 / 中古$725',
+            '価格（米国、2026）': '新品$829 / 中古$725',
             '最適な用途': '中位帯 — 14B、最新世代',
           },
           {
@@ -2157,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             '速度（7B Q4）': '約132 tok/s（開発者報告値）',
             '消費電力': '285 W',
-            '価格（米国、2026）': '新品$1,599 / 中古$1,100',
+            '価格（米国、2026）': '新品$1,499 / 中古$1,100',
             '最適な用途': '高速な14B、低めの消費電力',
           },
           {
@@ -2165,7 +2168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             '速度（7B Q4）': '約177 tok/s（開発者報告値）',
             '消費電力': '300 W',
-            '価格（米国、2026）': '新品$1,500 / 中古$1,275',
+            '価格（米国、2026）': '新品$1,399 / 中古$1,275',
             '最適な用途': '高速な14B、お得な16 GB',
           },
           {
@@ -2181,7 +2184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 GB',
             '速度（7B Q4）': '約186 tok/s（開発者報告値）',
             '消費電力': '450 W',
-            '価格（米国、2026）': '新品$4,800 / 中古$2,790',
+            '価格（米国、2026）': '新品$4,799 / 中古$2,790',
             '最適な用途': '33Bモデル、70B用のデュアルGPU',
           },
           {
@@ -2189,7 +2192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 GB',
             '速度（7B Q4）': '約290 tok/s（開発者報告値）',
             '消費電力': '575 W',
-            '価格（米国、2026）': '新品$7,100 / 中古$5,900',
+            '価格（米国、2026）': '新品$6,999 / 中古$5,900',
             '最適な用途': '70B（積極的な量子化かオフロードが前提）',
           },
         ],
@@ -2253,11 +2256,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: '中位ティア（$650-840）：RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB、RX 7800 XT',
+        title: '中位ティア（$650-830）：RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB、RX 7800 XT',
         content:
           '**中位ティアが存在する理由は1つです：16 GBのVRAMは、12 GBカードでは実用的なコンテキストで収められない14Bモデルをこなします。** 14Bクラスのモデルが目標なら、これはそれらを適切に動かせる最も安価なティアです。RTX 5060 Ti 16 GBは現行世代の選択です。本ガイドで用いた掲示価格では、旧世代のRTX 4060 Ti 16 GBの方が中古は安く（約$650対約$725）、新品約$800は小売店の出品がないリセール価格のため、両者は近い水準です。',
         items: [
-          '**RTX 5060 Ti 16 GB（新品約$840 / 中古の掲示価格約$725、発売価格$429）：** 16 GB GDDR7、180 W、メモリ帯域448 GB/s。本ガイドのためのベンチマークはPromptQuorumは行っておらず、llama.cppスコアボードにはLlama 2 7B Q4_0で約91 tok/s（開発者報告値）と記載されています。Qwen3 14Bクラスのモデルを快適に動かします。BuySellRAMによると、小売店の掲示価格は発売価格の約1.96倍でした。',
+          '**RTX 5060 Ti 16 GB（新品約$829 / 中古の掲示価格約$725、発売価格$429）：** 16 GB GDDR7、180 W、メモリ帯域448 GB/s。本ガイドのためのベンチマークはPromptQuorumは行っておらず、llama.cppスコアボードにはLlama 2 7B Q4_0で約91 tok/s（開発者報告値）と記載されています。Qwen3 14Bクラスのモデルを快適に動かします。BuySellRAMによると、小売店の掲示価格は発売価格の約1.96倍でした。',
           '**RTX 4060 Ti 16 GB（新品約$800 / 中古の掲示価格約$650）：** 16 GB VRAM、165 W、7Bモデルで約64 tok/s（8 GB版のllama.cppスコアボード値、開発者報告値）。8 GB版RTX 4060 Tiと同じGPUダイとメモリ帯域288 GB/sのため、トークンあたりの速度は同等です — 16 GB版は速度ではなく容量を買うものです。中古ではRTX 5060 Ti 16 GBより約$75安く掲示されています（約$650対約$725）。BuySellRAMはこのカードの小売店の出品を見つけられなかったため、新品約$800はリセール市場の掲示価格です。',
           '**RX 7800 XT（AMDの価格：最新の出品を確認。BuySellRAMのデータはNVIDIAのみ対象）：** 16 GB VRAM、263 W。本ガイドでは計測していません。7B Q4で約90～115 tok/sを見込み（メモリ帯域からの大まかな推定で、実測ではありません）、AMD ROCmのセットアップが引き換えになります。',
           '**この帯を買う理由：** 14Bモデルがほしい、低消費電力がほしい（RTX 4060 Ti）、または可能な限り安く16 GBがほしい。',
@@ -2266,7 +2269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RTX 4060 Ti 16 GBは8 GB版に対する容量のアップグレードであり、速度のアップグレードではありません — 1秒あたりのトークン数が増えると期待してではなく、14Bモデルを収める必要があるから買ってください。RTX 5060 Ti 16 GBはより高速な選択肢で、本ガイドで用いた掲示価格ではやや高くなります（新品約$840対約$800、中古約$725対約$650）。',
+            text: 'RTX 4060 Ti 16 GBは8 GB版に対する容量のアップグレードであり、速度のアップグレードではありません — 1秒あたりのトークン数が増えると期待してではなく、14Bモデルを収める必要があるから買ってください。RTX 5060 Ti 16 GBはより高速な選択肢で、本ガイドで用いた掲示価格ではやや高くなります（新品約$829対約$800、中古約$725対約$650）。',
           },
         ],
         affiliateLinks: [
@@ -2274,7 +2277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'AmazonでRTX 5060 Ti 16GBの価格を確認',
           },
           {
@@ -2298,9 +2301,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**上位帯は16 GBのVRAMを保ちつつ、7B～14Bモデルを瞬時に感じさせ22Bモデルを実用的にする速度を加えます。** 3枚とも中位帯と同じモデルを収めます — 容量ではなくトークン毎秒に対して支払っているのです。2026年の急騰はこの帯と中位帯の差を広げました。',
         items: [
-          '**RTX 4080 Super 16 GB（新品約$1,977 / 中古の掲示価格約$1,150）：** 16 GB VRAM、320 W、Llama 2 7B Q4_0で約148 tok/s（開発者報告値）。プレミアムな16 GBオプションとしての編集部の選択 — ここで最も高価な新品で、下の2枚より約$380-480高く、同じテストではRTX 5070 Tiより遅くなります。中古では、掲示価格は中古のRTX 5070 Tiを下回ります。',
-          '**RTX 5070 Ti 16 GB（新品約$1,500 / 中古の掲示価格約$1,275、[発売価格$749](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)）：** 16 GB GDDR7、300 W、メモリ帯域896 GB/s。本ガイドのためのベンチマークは行っておらず、llama.cppスコアボードにはLlama 2 7B Q4_0で約177 tok/s（開発者報告値）と記載されています。',
-          '**RTX 4070 Ti Super 16 GB（新品約$1,599 / 中古の掲示価格約$1,100）：** 16 GB VRAM、285 W、約132 tok/s（開発者報告値）。このティアで中古の掲示価格が最も低く、3枚の中で消費電力が最も低いカードです。新品ではRTX 5070 Tiより高くなります。',
+          '**RTX 4080 Super 16 GB（新品約$1,977 / 中古の掲示価格約$1,150）：** 16 GB VRAM、320 W、Llama 2 7B Q4_0で約148 tok/s（開発者報告値）。プレミアムな16 GBオプションとしての編集部の選択 — ここで最も高価な新品で、下の2枚より約$480-580高く、同じテストではRTX 5070 Tiより遅くなります。中古では、掲示価格は中古のRTX 5070 Tiを下回ります。',
+          '**RTX 5070 Ti 16 GB（新品約$1,399 / 中古の掲示価格約$1,275、[発売価格$749](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)）：** 16 GB GDDR7、300 W、メモリ帯域896 GB/s。本ガイドのためのベンチマークは行っておらず、llama.cppスコアボードにはLlama 2 7B Q4_0で約177 tok/s（開発者報告値）と記載されています。',
+          '**RTX 4070 Ti Super 16 GB（新品約$1,499 / 中古の掲示価格約$1,100）：** 16 GB VRAM、285 W、約132 tok/s（開発者報告値）。このティアで中古の掲示価格が最も低く、3枚の中で消費電力が最も低いカードです。新品ではRTX 5070 Tiより高くなります。',
           '**この帯を買う理由：** 14Bモデルを常に動かし瞬時の応答がほしい、または軽めの22B作業をして余裕がほしい。',
           '**この帯を避ける理由：** 33Bや70Bモデルが必要なら、どの16 GBカードもそれらを収められません — ここで使いすぎる代わりにエンスージアスト帯へ移ってください。',
         ],
@@ -2322,14 +2325,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'AmazonでRTX 5070 Tiの価格を確認',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'AmazonでRTX 4070 Ti Superの価格を確認',
           },
         ],
@@ -2340,8 +2343,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**エンスージアスト帯は22Bを超えるモデルを動かせる唯一の帯であり、本ガイドのカードの中で70Bモデルに近づけるのはRTX 5090 32 GBだけです。Q4の70BはOllamaによると約43 GBのため、それでも積極的な量子化かCPUへの部分オフロードが必要です。** ここでは速度ではなくVRAM容量のために買ってください。速度は副産物です。2026年の急騰はRTX 5090を最も激しく直撃したため、価格は週ごとに動きます。',
         items: [
-          '**RTX 4090 24 GB（新品約$4,800 / 中古の掲示価格約$2,790）：** 24 GB VRAM、450 W、Llama 2 7B Q4_0で約186 tok/s（開発者報告値）。Q4の33Bモデルが収まりますが、余裕はわずかです。新品のRTX 4090は在庫が薄く、BuySellRAMはリセール市場の新品で約$3,358、小売店で約$4,800と記載しており、3つのうち中古の掲示価格が最も低くなっています。',
-          '**RTX 5090 32 GB（新品約$7,100 / 中古の掲示価格約$5,900、発売価格$1,999）：** 32 GB GDDR7 VRAM、575 W、Llama 2 7B Q4_0で約290 tok/s（開発者報告値）。32 GBの容量が最大の特徴で、このガイドで唯一32 GBを持つカードですが、Q4の70BモデルはOllamaによると約43 GBなので、やはり積極的な量子化またはCPUへの部分的なオフロードが必要です。BuySellRAMによると、新品の最低価格の中央値は10月の約$9,344から12月の約$7,200へ下がりました（約23%減）が、8月より約60%高い水準にあり、中古の掲示価格は新品を下回っています。',
+          '**RTX 4090 24 GB（新品約$4,799 / 中古の掲示価格約$2,790）：** 24 GB VRAM、450 W、Llama 2 7B Q4_0で約186 tok/s（開発者報告値）。Q4の33Bモデルが収まりますが、余裕はわずかです。新品のRTX 4090は在庫が薄く、BuySellRAMはリセール市場の新品で約$3,358、小売店で約$4,800と記載しており、3つのうち中古の掲示価格が最も低くなっています。',
+          '**RTX 5090 32 GB（新品約$6,999 / 中古の掲示価格約$5,900、発売価格$1,999）：** 32 GB GDDR7 VRAM、575 W、Llama 2 7B Q4_0で約290 tok/s（開発者報告値）。32 GBの容量が最大の特徴で、このガイドで唯一32 GBを持つカードですが、Q4の70BモデルはOllamaによると約43 GBなので、やはり積極的な量子化またはCPUへの部分的なオフロードが必要です。BuySellRAMによると、新品の最低価格の中央値は10月の約$9,344から12月の約$7,200へ下がりました（約23%減）が、8月より約60%高い水準にあり、中古の掲示価格は新品を下回っています。',
           '**中古のRTX 3090 24 GB（中古の掲示価格約$1,600-1,700。上で比較した10種類のカードには含まれません）：** 24 GB GDDR6X、グラフィックスカード電力350 W、NVIDIAによると必要システム電力750 W、Llama 2 7B Q4_0で約158 tok/s（開発者報告値）。これらの掲示価格では、RTX 4090と同じ24 GBを約40%安く提供します（約$1,600-1,700対約$2,790）。中古のRTX 3090を2枚使うと48 GBになり、約$3,190-3,400ですが、PromptQuorumはマルチGPU構成をテストしておらず、中古カードには状態のリスクがあるため、返品に対応する販売者を優先してください。',
           '**この帯を買う理由：** 33Bや70Bモデルが必要、バッチ推論を行う、または何年も買い替え不要のカードがほしい。',
           '**このティアを飛ばす理由：** 7B～14Bモデルにはオーバースペックです — 上位ティアなら、これらのサイズで即座の応答を、$2,800以上ではなく約$1,100-2,000で、450-575 Wではなく285-320 Wで得られます。',
@@ -2353,7 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'RTX 4090 1枚あたりの中古の掲示価格約$2,790（BuySellRAM）では、2枚で約$5,580となり、中古のRTX 5090 1枚（約$5,900、新品約$7,100）とほぼ同額です。RTX 5090 1枚のほうが取り付けは簡単ですが、32 GBにはQ4の70Bモデル（約43 GB）が収まらないため、CPUへの部分的なオフロードかより強い量子化が必要です。24 GBカード2枚なら収まります。',
+            text: 'RTX 4090 1枚あたりの中古の掲示価格約$2,790（BuySellRAM）では、2枚で約$5,580となり、中古のRTX 5090 1枚（約$5,900、新品約$6,999）とほぼ同額です。RTX 5090 1枚のほうが取り付けは簡単ですが、32 GBにはQ4の70Bモデル（約43 GB）が収まらないため、CPUへの部分的なオフロードかより強い量子化が必要です。24 GBカード2枚なら収まります。',
           },
         ],
         affiliateLinks: [
@@ -2361,14 +2364,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'AmazonでRTX 4090の価格を確認',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'AmazonでRTX 5090の価格を確認',
           },
         ],
@@ -2465,28 +2468,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: 'Local-LLM GPUs (US)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon USでGPUを探す',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'Local-LLM GPUs (Germany)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon.deでGPUを探す',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: 'Local-LLM GPUs (France)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon.frでGPUを探す',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: 'Local-LLM GPUs (Japan)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon.co.jpでGPUを探す',
           },
         ],
@@ -2513,7 +2516,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[NVIDIA GeForce RTX 40シリーズ 仕様](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — RTX 4060 Ti、4070 Ti Super、4080 Super、4090の公式VRAM容量と消費電力（TGP）。',
           '[NVIDIA GeForce RTX 5090 仕様](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — RTX 5090の公式32 GB GDDR7 VRAM、575 W TGP、必要システム電力1000 W（Ryzen 9 9950X構成）、PSUチェッカーの最小値850 W。',
-          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — 2026年12月10～11日に収集した米国の新品・中古の最低掲示価格（2026年12月23日に読み取り）。8月・10月との比較つきで、本ガイドの価格に使用（実際の成約価格ではなく掲示価格）。',
+          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — 2026年12月10～11日に収集した米国の新品・中古の最低掲示価格（2026年12月23日に読み取り）。8月・10月との比較つきで、本ガイドの中古価格とその他の新品価格に使用（実際の成約価格ではなく掲示価格）。',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — RTX 5060 Ti 16 GB、RTX 4070 Ti Super、RTX 5070 Ti、RTX 4090、RTX 5090の新品価格（2026年12月21日時点）。',
           '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — 中古のRTX 3090、RTX 4090、RTX 5090の小売価格と落札価格の範囲（2026-11-27更新、2026年12月23日に読み取り）。照合用に使用。以前の[InsiderLLMの値上がり記事](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（2026-11-27更新）は価格の節で引用しています。',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — RTX 3090の24 GB GDDR6X、グラフィックスカード電力350 W、必要システム電力750 W（2026年12月23日に読み取り）。',
           '[Kakaku.com（価格.com）](https://kakaku.com/) — 日本の項に挙げたグラフィックカードの最安掲載価格（円、2026年12月23日に読み取り、販売店の在庫は未確認）。',
@@ -2538,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'なぜ2026年のGPU価格はこれほど高いのですか？',
-            a: '単一の原因は確定していません。要因としてDRAM/GDDR7の供給、AIデータセンター需要、報じられている生産計画の変更が挙げられており、情報源（InsiderLLMとBuySellRAM）の説明は一致していません。InsiderLLMはGDDR7メモリ不足とNVIDIAのデータセンターAI優先を挙げ、BuySellRAMは、報じられているメモリコストと供給削減は本来RTX 5090の価格を押し上げるはずだとしつつ、実際には価格が下落したとして、それを買い手が手を引いた結果と読み取っています。BuySellRAMの2026年12月のデータでは、カードは発売価格を大きく上回って売られていました — RTX 5090で約3.55倍、RTX 5060 TiとRTX 5070 Tiで約2倍です。RTX 5090は$1,999で発売されましたが、新品で約$7,100と掲示されています。そのデータでは、多くのカードで中古の掲示価格は新品を下回っていました。',
+            a: '単一の原因は確定していません。要因としてDRAM/GDDR7の供給、AIデータセンター需要、報じられている生産計画の変更が挙げられており、情報源（InsiderLLMとBuySellRAM）の説明は一致していません。InsiderLLMはGDDR7メモリ不足とNVIDIAのデータセンターAI優先を挙げ、BuySellRAMは、報じられているメモリコストと供給削減は本来RTX 5090の価格を押し上げるはずだとしつつ、実際には価格が下落したとして、それを買い手が手を引いた結果と読み取っています。BuySellRAMの2026年12月のデータでは、カードは発売価格を大きく上回って売られていました — RTX 5090で約3.55倍、RTX 5060 TiとRTX 5070 Tiで約2倍です。そのデータでは、多くのカードで中古の掲示価格は新品を下回っていました。これとは別に、Tom’s Hardwareは2026年12月21日時点で新品のRTX 5090を$6,999と掲載しています（発売価格は$1,999）。',
           },
           {
             q: 'ローカルLLMを動かすためのGPU要件は何ですか？',
@@ -2546,7 +2550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルLLMに最適なグラフィックカードはどれですか？',
-            a: 'ローカルLLM向けの最良のグラフィックカードは、予算内で目標モデルに十分なVRAMを持つカードです。7BモデルにはRTX 3060 12 GB（新品約$375-430）で十分です。14Bモデルの中位の選択はRTX 5060 Ti 16 GB（新品約$840）または中古のRTX 4060 Ti 16 GB（約$650）です。33Bモデルには24 GB — RTX 4090または中古のRTX 3090 — が必要で、70Bに近づけるのはRTX 5090 32 GBだけであり、それも積極的な量子化またはCPUへの部分的なオフロードが前提です（Q4の70BはOllamaによると約43 GB）。CUDAは通常追加設定なしで動くため、NVIDIAカードが最も手間の少ない選択です。',
+            a: 'ローカルLLM向けの最良のグラフィックカードは、予算内で目標モデルに十分なVRAMを持つカードです。7BモデルにはRTX 3060 12 GB（新品約$375-430）で十分です。14Bモデルの中位の選択はRTX 5060 Ti 16 GB（新品約$829）または中古のRTX 4060 Ti 16 GB（約$650）です。33Bモデルには24 GB — RTX 4090または中古のRTX 3090 — が必要で、70Bに近づけるのはRTX 5090 32 GBだけであり、それも積極的な量子化またはCPUへの部分的なオフロードが前提です（Q4の70BはOllamaによると約43 GB）。CUDAは通常追加設定なしで動くため、NVIDIAカードが最も手間の少ない選択です。',
           },
           {
             q: 'RTX 4060 Ti 16 GBは8 GB版より速いですか？',
@@ -2562,7 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルLLMでRTX 5090はRTX 4090に対して価値がありますか？',
-            a: '1枚のカードで24 GBを超えるVRAMが特に必要な場合に限られます。たとえば70Bモデルにより近づくためです。RTX 5090のVRAMは32 GBで、RTX 4090の24 GBを上回り、これが決め手です。7B～33Bモデルなら、RTX 4090で同じモデルが収まります。本ガイドで用いた掲示価格では、RTX 5090は新品でRTX 4090の約1.5倍（約$7,100対約$4,800）、中古で約2.1倍（約$5,900対約$2,790）なので、追加の8 GBが実際の問題を解決する場合にのみ支払ってください。',
+            a: '1枚のカードで24 GBを超えるVRAMが特に必要な場合に限られます。たとえば70Bモデルにより近づくためです。RTX 5090のVRAMは32 GBで、RTX 4090の24 GBを上回り、これが決め手です。7B～33Bモデルなら、RTX 4090で同じモデルが収まります。本ガイドで用いた掲示価格では、RTX 5090は新品でRTX 4090の約1.5倍（約$6,999対約$4,799）、中古で約2.1倍（約$5,900対約$2,790）なので、追加の8 GBが実際の問題を解決する場合にのみ支払ってください。',
           },
           {
             q: 'これらのGPUにはどの電源が必要ですか？',
@@ -2655,11 +2659,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '2026 年运行本地大模型最好的显卡是哪款？',
         answer:
-          '先看显存，再看速度。据 BuySellRAM 的美国最低挂牌价（2026 年 12 月 10 至 11 日收集），RTX 3060 12 GB（全新约 $375-430，二手约 $325-360）是预算之选，可运行任何 7B 模型。14B 模型的中端之选是 16 GB 显卡——RTX 5060 Ti 16 GB（全新约 $840，二手约 $725）或二手 RTX 4060 Ti 16 GB（约 $650）。RTX 4090 24 GB 可运行 33B 模型，在本指南的显卡中，只有 RTX 5090 32 GB（全新约 $7,100，二手约 $5,900）接近能运行 70B，而且只能靠激进量化或部分 CPU 卸载（70B 以 Q4 运行据 Ollama 约为 43 GB）。请注意，2026 年的价格远高于建议零售价。',
+          '先看显存，再看速度。本文所列 16 GB 及以上显卡的全新价格来自 Tom’s Hardware（2026年12月21日），其他价格为 BuySellRAM 挂牌价（2026 年 12 月 10 至 11 日）。RTX 3060 12 GB（全新约 $375-430，二手约 $325-360）是预算之选，可运行任何 7B 模型。14B 模型的中端之选是 16 GB 显卡——RTX 5060 Ti 16 GB（全新约 $829，二手约 $725）或二手 RTX 4060 Ti 16 GB（约 $650）。RTX 4090 24 GB 可运行 33B 模型，在本指南的显卡中，只有 RTX 5090 32 GB（全新约 $6,999，二手约 $5,900）接近能运行 70B，而且只能靠激进量化或部分 CPU 卸载（70B 以 Q4 运行据 Ollama 约为 43 GB）。请注意，2026 年的价格远高于建议零售价。',
         bullets: [
           '预算：RTX 3060 12 GB，全新约 $375-430 或二手约 $325-360（挂牌价），可运行所有 7B 模型，约 76 tok/s（Llama 2 7B Q4_0，开发者报告）',
-          '中端：RTX 5060 Ti 16 GB，全新约 $840 或二手约 $725（[建议零售价 $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)），可从容运行 14B 模型',
-          '发烧：RTX 5090 32 GB，全新约 $7,100 或二手约 $5,900，本指南中唯一的 32 GB 显卡；70B（Q4 约 43 GB）需要激进量化或卸载',
+          '中端：RTX 5060 Ti 16 GB，全新约 $829 或二手约 $725（[建议零售价 $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)），可从容运行 14B 模型',
+          '发烧：RTX 5090 32 GB，全新约 $6,999 或二手约 $5,900，本指南中唯一的 32 GB 显卡；70B（Q4 约 43 GB）需要激进量化或卸载',
           '据 BuySellRAM，美国挂牌价约为建议零售价的 3.55 倍（RTX 5090）和约 2 倍（RTX 5060 Ti 与 RTX 5070 Ti）——购买前请比较全新和二手',
         ],
         updatedDate: '2026-12',
@@ -2672,7 +2676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '显卡对比表', anchor: '#comparison-table' },
       { label: '你该买哪款显卡？', anchor: '#which-gpu' },
       { label: '预算档（$325-430）', anchor: '#budget-tier' },
-      { label: '中端档（$650-840）', anchor: '#mid-tier' },
+      { label: '中端档（$650-830）', anchor: '#mid-tier' },
       { label: '高端档（$1,100-2,000）', anchor: '#high-tier' },
       { label: '发烧档（$2,800 起）', anchor: '#enthusiast-tier' },
       { label: '显卡要求：需要多少显存？', anchor: '#vram-needs' },
@@ -2690,11 +2694,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**显存是决定性约束。** 装不进显存的模型要么加载失败，要么溢出到系统内存，慢到无法交互使用。先选显存匹配目标模型的档次，再在该档次内优化速度。',
-          '**2026 年价格大幅上涨。** 据 BuySellRAM，美国零售商最低挂牌价约为建议零售价的 3.55 倍（RTX 5090）和约 2 倍（RTX 5060 Ti 16 GB 与 RTX 5070 Ti）。已报道的因素包括 DRAM/GDDR7 供应、AI 数据中心需求和据报道的生产变化，各来源对各因素占比看法不一。RTX 5090 全新挂牌约 $7,100，而不是 $1,999 的发布价，较 10 月的高点有所回落。请把这里的价格当作快照——它们是 2026 年 12 月 10 至 11 日收集的美国挂牌价，PromptQuorum 未核实，且多数显卡的二手挂牌价低于全新——购买前请比较全新和二手。',
+          '**2026 年价格大幅上涨。** 据 BuySellRAM，美国零售商最低挂牌价约为建议零售价的 3.55 倍（RTX 5090）和约 2 倍（RTX 5060 Ti 16 GB 与 RTX 5070 Ti）。已报道的因素包括 DRAM/GDDR7 供应、AI 数据中心需求和据报道的生产变化，各来源对各因素占比看法不一。RTX 5090 全新挂牌约 $6,999，而不是 $1,999 的发布价。请把这里的价格当作快照——除下述全新价格外，它们是 2026 年 12 月 10 至 11 日收集的美国挂牌价，PromptQuorum 均未核实，且多数显卡的二手挂牌价低于全新——购买前请比较全新和二手。 RTX 5060 Ti 16 GB、RTX 4070 Ti Super、RTX 5070 Ti、RTX 4090和RTX 5090的全新价格来自[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)（2026年12月21日）。',
           '**预算之选：NVIDIA RTX 3060 12 GB**（全新约 $375-430，二手挂牌约 $325-360）——运行任何 7B 模型（Llama 2 7B Q4_0 下约 76 tok/s，开发者报告），并以 Q4 运行大多数 13B 模型。',
-          '**中端之选：NVIDIA RTX 5060 Ti 16 GB**（全新约 $840，二手挂牌约 $725）——16 GB 显存可容纳 14B 模型并留有上下文余量，其 448 GB/s 的显存带宽（约 91 tok/s，开发者报告）高于旧款 RTX 4060 Ti 16 GB 的 288 GB/s（8 GB 版约 64 tok/s，开发者报告）。二手 RTX 4060 Ti 16 GB 挂牌约 $650；BuySellRAM 没有找到它的零售商挂牌，因此其全新约 $800 是转售市场的挂牌价。',
-          '**高端之选：NVIDIA RTX 4080 Super 16 GB**（全新约 $1,977，二手挂牌约 $1,150）——这里全新标价最高的 16 GB 显卡（约 148 tok/s，开发者报告）。RTX 5070 Ti（全新约 $1,500）和 RTX 4070 Ti Super（全新约 $1,599，二手约 $1,100）全新价格更低，性价比可能更好；在同一批开发者测试中 RTX 5070 Ti 更快（约 177 tok/s）。',
-          '**发烧之选：NVIDIA RTX 4090 24 GB / RTX 5090 32 GB**——RTX 4090（全新约 $4,800，二手挂牌约 $2,790）能运行 33B 模型，而二手 RTX 3090 24 GB（挂牌约 $1,600-1,700，不在这里比较的十款显卡之列）以更低价格提供同样的 24 GB；在本指南的显卡中，只有 RTX 5090（全新约 $7,100，二手约 $5,900）接近能运行 70B，而且只能靠激进量化或部分 CPU 卸载（70B 以 Q4 运行据 Ollama 约为 43 GB）。',
+          '**中端之选：NVIDIA RTX 5060 Ti 16 GB**（全新约 $829，二手挂牌约 $725）——16 GB 显存可容纳 14B 模型并留有上下文余量，其 448 GB/s 的显存带宽（约 91 tok/s，开发者报告）高于旧款 RTX 4060 Ti 16 GB 的 288 GB/s（8 GB 版约 64 tok/s，开发者报告）。二手 RTX 4060 Ti 16 GB 挂牌约 $650；BuySellRAM 没有找到它的零售商挂牌，因此其全新约 $800 是转售市场的挂牌价。',
+          '**高端之选：NVIDIA RTX 4080 Super 16 GB**（全新约 $1,977，二手挂牌约 $1,150）——这里全新标价最高的 16 GB 显卡（约 148 tok/s，开发者报告）。RTX 5070 Ti（全新约 $1,399）和 RTX 4070 Ti Super（全新约 $1,499，二手约 $1,100）全新价格更低，性价比可能更好；在同一批开发者测试中 RTX 5070 Ti 更快（约 177 tok/s）。',
+          '**发烧之选：NVIDIA RTX 4090 24 GB / RTX 5090 32 GB**——RTX 4090（全新约 $4,799，二手挂牌约 $2,790）能运行 33B 模型，而二手 RTX 3090 24 GB（挂牌约 $1,600-1,700，不在这里比较的十款显卡之列）以更低价格提供同样的 24 GB；在本指南的显卡中，只有 RTX 5090（全新约 $6,999，二手约 $5,900）接近能运行 70B，而且只能靠激进量化或部分 CPU 卸载（70B 以 Q4 运行据 Ollama 约为 43 GB）。',
           '**AMD 可行但门槛更高。** RX 6700 XT（12 GB）和 RX 7800 XT（16 GB）价格有竞争力，但 ROCm 配置所需时间因发行版和显卡而异。',
           '**功耗随档次上升。** RTX 3060 功耗 170 W；RTX 5090 的 TGP 为 575 W，[NVIDIA 标注](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)所需系统功率为 1000 W（Ryzen 9 9950X 配置），其电源检查器的最低值为 850 W。把电源和显卡一起纳入预算。',
         ],
@@ -2704,7 +2708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '速览事实',
         items: [
           '**预算档（$325-430）：** RTX 3060 12 GB 或 RX 6700 XT 12 GB——可运行 7B 和大多数 13B 模型。',
-          '**中端档（$650-840）：** RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB 或 RX 7800 XT 16 GB——可从容运行 14B 模型。',
+          '**中端档（$650-830）：** RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB 或 RX 7800 XT 16 GB——可从容运行 14B 模型。',
           '**高端档（$1,100-2,000）：** RTX 4080 Super、RTX 5070 Ti 或 RTX 4070 Ti Super，均为 16 GB——14B 推理快速，可做轻量的 22B 工作。',
           '**发烧档（$2,800 起）：** RTX 4090 24 GB 或 RTX 5090 32 GB——33B 模型；70B 仅限 5090 上的激进量化或部分 CPU 卸载。',
           '**Q4_K_M 下的显存经验法则：** 每十亿参数约 0.6 GB，外加 2-4 GB 用于上下文和工具。',
@@ -2717,7 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '编辑推荐（高端 16 GB）：RTX 4080 Super',
         highlight: true,
         content:
-          '**对想要高端 16 GB 显卡的买家，NVIDIA RTX 4080 Super 16 GB 是编辑推荐——这是为高端 16 GB 配置做的选择，而非性价比之选。** 它的 16 GB 显存可容纳所有 14B 模型并留有上下文余量，在 Llama 2 7B Q4_0 下约 148 tok/s（开发者报告），全新约 $1,977，是这里全新标价最高的 16 GB 显卡；其二手挂牌价约 $1,150，低得多。RTX 5070 Ti（全新约 $1,500，二手约 $1,275，约 177 tok/s）和 RTX 4070 Ti Super（全新约 $1,599，二手约 $1,100，约 132 tok/s）性价比可能更好；在同一批开发者测试中 RTX 5070 Ti 更快。如果预算固定在 $850 以下，RTX 5060 Ti 16 GB 是性价比之选。只有确实需要 33B 或 70B 模型时才多花钱。',
+          '**对想要高端 16 GB 显卡的买家，NVIDIA RTX 4080 Super 16 GB 是编辑推荐——这是为高端 16 GB 配置做的选择，而非性价比之选。** 它的 16 GB 显存可容纳所有 14B 模型并留有上下文余量，在 Llama 2 7B Q4_0 下约 148 tok/s（开发者报告），全新约 $1,977，是这里全新标价最高的 16 GB 显卡；其二手挂牌价约 $1,150，低得多。RTX 5070 Ti（全新约 $1,399，二手约 $1,275，约 177 tok/s）和 RTX 4070 Ti Super（全新约 $1,499，二手约 $1,100，约 132 tok/s）性价比可能更好；在同一批开发者测试中 RTX 5070 Ti 更快。如果预算固定在 $850 以下，RTX 5060 Ti 16 GB 是性价比之选。只有确实需要 33B 或 70B 模型时才多花钱。',
         callouts: [
           {
             type: 'note',
@@ -2745,7 +2749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: '2026 年十款显卡运行本地大模型的对比',
         content:
-          '显存和功耗数字为厂商规格。标注“开发者报告”的速度是开发者报告的 llama-bench 结果（Llama 2 7B Q4_0，CUDA），取自“来源”中链接的 llama.cpp 排行榜；条目来自不同用户和不同构建版本，PromptQuorum 未重新测量。RTX 4060 Ti 16 GB 的数字是 8 GB 版本的结果（相同的 GPU 核心和 288 GB/s 显存带宽）。RX 6700 XT 和 RX 7800 XT 在该榜单中没有结果，其速度是根据显存带宽对照实测结果换算的粗略估算（估算）。价格为所链接 BuySellRAM 数据中的美国最低挂牌价（2026 年 12 月 10 至 11 日收集）；对于 BuySellRAM 未报告零售商价格的显卡（RTX 3060 因其只收集 RTX 40 和 RTX 50 的零售商价格；RTX 4060 Ti 16 GB 则是没有找到零售商挂牌），全新价格为转售市场的挂牌价。据 BuySellRAM，零售挂牌价约为建议零售价的 3.55 倍（RTX 5090）和约 2 倍（RTX 5060 Ti 与 RTX 5070 Ti），因此购买前请重新核对（见页面更新日期）。所链接的预算显卡页面使用的是 InsiderLLM 的成交价而非这些挂牌价（例如 RTX 3060 12 GB 二手 $310-350，2026 年 11 月 17 至 26 日），因此两个页面的数字有所不同。',
+          '显存和功耗数字为厂商规格。标注“开发者报告”的速度是开发者报告的 llama-bench 结果（Llama 2 7B Q4_0，CUDA），取自“来源”中链接的 llama.cpp 排行榜；条目来自不同用户和不同构建版本，PromptQuorum 未重新测量。RTX 4060 Ti 16 GB 的数字是 8 GB 版本的结果（相同的 GPU 核心和 288 GB/s 显存带宽）。RX 6700 XT 和 RX 7800 XT 在该榜单中没有结果，其速度是根据显存带宽对照实测结果换算的粗略估算（估算）。价格为所链接 BuySellRAM 数据中的美国最低挂牌价（2026 年 12 月 10 至 11 日收集）；对于 BuySellRAM 未报告零售商价格的显卡（RTX 3060 因其只收集 RTX 40 和 RTX 50 的零售商价格；RTX 4060 Ti 16 GB 则是没有找到零售商挂牌），全新价格为转售市场的挂牌价。据 BuySellRAM，零售挂牌价约为建议零售价的 3.55 倍（RTX 5090）和约 2 倍（RTX 5060 Ti 与 RTX 5070 Ti），因此购买前请重新核对（见页面更新日期）。所链接的预算显卡页面使用的是 InsiderLLM 的成交价而非这些挂牌价（例如 RTX 3060 12 GB 二手 $310-350，2026 年 11 月 17 至 26 日），因此两个页面的数字有所不同。 RTX 5060 Ti 16 GB、RTX 4070 Ti Super、RTX 5070 Ti、RTX 4090和RTX 5090的全新价格来自[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)（2026年12月21日）。',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2787,7 +2791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '显存': '16 GB',
             '速度（7B Q4）': '约 91 tok/s（开发者报告）',
             '功耗': '180 W',
-            '价格（美国，2026）': '全新 $840 / 二手 $725',
+            '价格（美国，2026）': '全新 $829 / 二手 $725',
             '最适合': '中端档——14B，当代架构',
           },
           {
@@ -2803,7 +2807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '显存': '16 GB',
             '速度（7B Q4）': '约 132 tok/s（开发者报告）',
             '功耗': '285 W',
-            '价格（美国，2026）': '全新 $1,599 / 二手 $1,100',
+            '价格（美国，2026）': '全新 $1,499 / 二手 $1,100',
             '最适合': '快速 14B，较低功耗',
           },
           {
@@ -2811,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '显存': '16 GB',
             '速度（7B Q4）': '约 177 tok/s（开发者报告）',
             '功耗': '300 W',
-            '价格（美国，2026）': '全新 $1,500 / 二手 $1,275',
+            '价格（美国，2026）': '全新 $1,399 / 二手 $1,275',
             '最适合': '快速 14B，高性价比 16 GB',
           },
           {
@@ -2827,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '显存': '24 GB',
             '速度（7B Q4）': '约 186 tok/s（开发者报告）',
             '功耗': '450 W',
-            '价格（美国，2026）': '全新 $4,800 / 二手 $2,790',
+            '价格（美国，2026）': '全新 $4,799 / 二手 $2,790',
             '最适合': '33B 模型，双卡 70B',
           },
           {
@@ -2835,7 +2839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '显存': '32 GB',
             '速度（7B Q4）': '约 290 tok/s（开发者报告）',
             '功耗': '575 W',
-            '价格（美国，2026）': '全新 $7,100 / 二手 $5,900',
+            '价格（美国，2026）': '全新 $6,999 / 二手 $5,900',
             '最适合': '70B（仅限激进量化或卸载）',
           },
         ],
@@ -2899,11 +2903,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: '中端档（$650-840）：RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB 和 RX 7800 XT',
+        title: '中端档（$650-830）：RTX 5060 Ti 16 GB、RTX 4060 Ti 16 GB 和 RX 7800 XT',
         content:
           '**中端档存在的理由只有一个：16 GB 显存可容纳 12 GB 显卡无法在可用上下文下装下的 14B 模型。** 如果你的目标是 14B 级模型，这是能把它们跑好的最便宜的档次。RTX 5060 Ti 16 GB 是当代之选；按本指南采用的挂牌价，较旧的 RTX 4060 Ti 16 GB 二手更便宜（约 $650 对约 $725），其全新约 $800 是没有零售商挂牌的转售价格，因此两者很接近。',
         items: [
-          '**RTX 5060 Ti 16 GB（全新约 $840 / 二手挂牌约 $725，建议零售价 $429）：** 16 GB GDDR7，180 W，448 GB/s 显存带宽。PromptQuorum 未为本指南做基准测试；llama.cpp 排行榜列出 Llama 2 7B Q4_0 下约 91 tok/s（开发者报告）。可从容运行 Qwen3 14B 级模型。据 BuySellRAM，其零售挂牌价约为建议零售价的 1.96 倍。',
+          '**RTX 5060 Ti 16 GB（全新约 $829 / 二手挂牌约 $725，建议零售价 $429）：** 16 GB GDDR7，180 W，448 GB/s 显存带宽。PromptQuorum 未为本指南做基准测试；llama.cpp 排行榜列出 Llama 2 7B Q4_0 下约 91 tok/s（开发者报告）。可从容运行 Qwen3 14B 级模型。据 BuySellRAM，其零售挂牌价约为建议零售价的 1.96 倍。',
           '**RTX 4060 Ti 16 GB（全新约 $800 / 二手挂牌约 $650）：** 16 GB 显存，165 W，7B 模型约 64 tok/s（8 GB 版的 llama.cpp 排行榜数值，开发者报告）。它与 8 GB 版 RTX 4060 Ti 使用同一颗 GPU 核心和 288 GB/s 显存带宽，因此每 token 速度相近——16 GB 版本买的是容量，不是原始速度。二手挂牌价比 RTX 5060 Ti 16 GB 低约 $75（约 $650 对约 $725）；BuySellRAM 没有找到它的零售商挂牌，因此全新约 $800 是转售市场的挂牌价。',
           '**RX 7800 XT（AMD 价格：请查看最新挂牌；BuySellRAM 数据仅涵盖 NVIDIA）：** 16 GB 显存，263 W。本指南未对它做基准测试；7B Q4 下预计约 90-115 tok/s（根据显存带宽的粗略估算，非实测），代价是 AMD ROCm 配置。',
           '**为何买这一档：** 你想要 14B 模型、想要低功耗（RTX 4060 Ti），或想以尽可能低的价格获得 16 GB。',
@@ -2912,7 +2916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '相比 8 GB 版本，RTX 4060 Ti 16 GB 是容量升级而非速度升级——买它是因为你需要装下 14B 模型，而不是指望更高的每秒 token 数。RTX 5060 Ti 16 GB 是更快的选择，按本指南采用的挂牌价略贵（全新约 $840 对约 $800，二手约 $725 对约 $650）。',
+            text: '相比 8 GB 版本，RTX 4060 Ti 16 GB 是容量升级而非速度升级——买它是因为你需要装下 14B 模型，而不是指望更高的每秒 token 数。RTX 5060 Ti 16 GB 是更快的选择，按本指南采用的挂牌价略贵（全新约 $829 对约 $800，二手约 $725 对约 $650）。',
           },
         ],
         affiliateLinks: [
@@ -2920,7 +2924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: '在 Amazon 查看 RTX 5060 Ti 16GB 价格',
           },
           {
@@ -2944,9 +2948,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**高端档保持 16 GB 显存，但加上了让 7B-14B 模型感觉即时、让 22B 模型可用的速度。** 三款显卡装下的模型与中端档相同——你为每秒 token 付费，而非容量。2026 年涨价拉开了这一档与中端档的差距。',
         items: [
-          '**RTX 4080 Super 16 GB（全新约 $1,977 / 二手挂牌约 $1,150）：** 16 GB 显存，320 W，Llama 2 7B Q4_0 下约 148 tok/s（开发者报告）。作为高端 16 GB 之选的编辑推荐——这里全新标价最高的显卡，比下面两款贵约 $380-480，且在同一批测试中比 RTX 5070 Ti 慢；二手挂牌价则低于二手 RTX 5070 Ti。',
-          '**RTX 5070 Ti 16 GB（全新约 $1,500 / 二手挂牌约 $1,275，[建议零售价 $749](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)）：** 16 GB GDDR7，300 W，896 GB/s 显存带宽。未为本指南做基准测试；llama.cpp 排行榜列出 Llama 2 7B Q4_0 下约 177 tok/s（开发者报告）。',
-          '**RTX 4070 Ti Super 16 GB（全新约 $1,599 / 二手挂牌约 $1,100）：** 16 GB 显存，285 W，约 132 tok/s（开发者报告）。这一档中二手挂牌价最低，三款中功耗最低；全新价格则高于 RTX 5070 Ti。',
+          '**RTX 4080 Super 16 GB（全新约 $1,977 / 二手挂牌约 $1,150）：** 16 GB 显存，320 W，Llama 2 7B Q4_0 下约 148 tok/s（开发者报告）。作为高端 16 GB 之选的编辑推荐——这里全新标价最高的显卡，比下面两款贵约 $480-580，且在同一批测试中比 RTX 5070 Ti 慢；二手挂牌价则低于二手 RTX 5070 Ti。',
+          '**RTX 5070 Ti 16 GB（全新约 $1,399 / 二手挂牌约 $1,275，[建议零售价 $749](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)）：** 16 GB GDDR7，300 W，896 GB/s 显存带宽。未为本指南做基准测试；llama.cpp 排行榜列出 Llama 2 7B Q4_0 下约 177 tok/s（开发者报告）。',
+          '**RTX 4070 Ti Super 16 GB（全新约 $1,499 / 二手挂牌约 $1,100）：** 16 GB 显存，285 W，约 132 tok/s（开发者报告）。这一档中二手挂牌价最低，三款中功耗最低；全新价格则高于 RTX 5070 Ti。',
           '**为何买这一档：** 你持续运行 14B 模型并希望它们即时响应，或你做轻量 22B 工作并想要余量。',
           '**为何跳过这一档：** 如果你需要 33B 或 70B 模型，没有任何 16 GB 显卡能装下它们——直接转向发烧档，而不是在这里过度花钱。',
         ],
@@ -2968,14 +2972,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: '在 Amazon 查看 RTX 5070 Ti 价格',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: '在 Amazon 查看 RTX 4070 Ti Super 价格',
           },
         ],
@@ -2986,8 +2990,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**发烧档是唯一能运行 22B 以上模型的档次——在本指南的显卡中，只有 RTX 5090 32 GB 接近能运行 70B 模型：70B 以 Q4 运行据 Ollama 约为 43 GB，因此它也需要激进量化或部分 CPU 卸载。** 在这里购买是为显存容量，而非速度；速度是副产品。2026 年涨价对 RTX 5090 冲击最大，价格逐周变动。',
         items: [
-          '**RTX 4090 24 GB（全新约 $4,800 / 二手挂牌约 $2,790）：** 24 GB 显存，450 W，Llama 2 7B Q4_0 下约 186 tok/s（开发者报告）。可装下 Q4 的 33B 模型，但余量很小。全新 RTX 4090 货源稀少：BuySellRAM 列出转售市场全新约 $3,358，零售商约 $4,800，三者中二手挂牌价最低。',
-          '**RTX 5090 32 GB（全新约 $7,100 / 二手挂牌约 $5,900，建议零售价 $1,999）：** 32 GB GDDR7 显存，575 W，Llama 2 7B Q4_0 下约 290 tok/s（开发者报告）。32 GB 容量是最大亮点——它是本指南中唯一拥有 32 GB 的显卡，但 70B 模型以 Q4 运行据 Ollama 约为 43 GB，因此仍需激进量化或部分 CPU 卸载。据 BuySellRAM，全新最低价的中位数从 10 月的约 $9,344 降至 12 月的约 $7,200（约低 23%），但仍比 8 月高约 60%，二手挂牌价低于全新。',
+          '**RTX 4090 24 GB（全新约 $4,799 / 二手挂牌约 $2,790）：** 24 GB 显存，450 W，Llama 2 7B Q4_0 下约 186 tok/s（开发者报告）。可装下 Q4 的 33B 模型，但余量很小。全新 RTX 4090 货源稀少：BuySellRAM 列出转售市场全新约 $3,358，零售商约 $4,800，三者中二手挂牌价最低。',
+          '**RTX 5090 32 GB（全新约 $6,999 / 二手挂牌约 $5,900，建议零售价 $1,999）：** 32 GB GDDR7 显存，575 W，Llama 2 7B Q4_0 下约 290 tok/s（开发者报告）。32 GB 容量是最大亮点——它是本指南中唯一拥有 32 GB 的显卡，但 70B 模型以 Q4 运行据 Ollama 约为 43 GB，因此仍需激进量化或部分 CPU 卸载。据 BuySellRAM，全新最低价的中位数从 10 月的约 $9,344 降至 12 月的约 $7,200（约低 23%），但仍比 8 月高约 60%，二手挂牌价低于全新。',
           '**二手 RTX 3090 24 GB（二手挂牌约 $1,600-1,700；不在上面比较的十款显卡之列）：** 24 GB GDDR6X，显卡功耗 350 W，据 NVIDIA 所需系统功率为 750 W，Llama 2 7B Q4_0 下约 158 tok/s（开发者报告）。按这些挂牌价，它以大约低 40% 的价格提供与 RTX 4090 相同的 24 GB（约 $1,600-1,700 对约 $2,790）。两张二手 RTX 3090 合计 48 GB，约 $3,190-3,400，但 PromptQuorum 未测试多显卡配置，二手卡存在成色风险，请优先选择提供退货的卖家。',
           '**为何买这一档：** 你需要 33B 或 70B 模型、你做批量推理，或你想要一款多年无需更换的显卡。',
           '**为什么跳过这一档：** 对 7B-14B 模型来说它过剩了——高端档在这些规模上同样能即时响应，价格约 $1,100-2,000 而非 $2,800 起，功耗 285-320 W 而非 450-575 W。',
@@ -2999,7 +3003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: '按每张 RTX 4090 二手挂牌约 $2,790（BuySellRAM）计算，一对约 $5,580，与单张二手 RTX 5090（约 $5,900；全新约 $7,100）相近。单张 RTX 5090 安装更简单，但其 32 GB 装不下 Q4 的 70B 模型（约 43 GB），需要部分 CPU 卸载或更激进的量化；两张 24 GB 显卡则装得下。',
+            text: '按每张 RTX 4090 二手挂牌约 $2,790（BuySellRAM）计算，一对约 $5,580，与单张二手 RTX 5090（约 $5,900；全新约 $6,999）相近。单张 RTX 5090 安装更简单，但其 32 GB 装不下 Q4 的 70B 模型（约 43 GB），需要部分 CPU 卸载或更激进的量化；两张 24 GB 显卡则装得下。',
           },
         ],
         affiliateLinks: [
@@ -3007,14 +3011,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: '在 Amazon 查看 RTX 4090 价格',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: '在 Amazon 查看 RTX 5090 价格',
           },
         ],
@@ -3111,28 +3115,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: 'Local-LLM GPUs (US)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: '在 Amazon US 浏览显卡',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'Local-LLM GPUs (Germany)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: '在 Amazon.de 浏览显卡',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: 'Local-LLM GPUs (France)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: '在 Amazon.fr 浏览显卡',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: 'Local-LLM GPUs (Japan)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: '在 Amazon.co.jp 浏览显卡',
           },
         ],
@@ -3159,7 +3163,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[NVIDIA GeForce RTX 40 系列规格](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — RTX 4060 Ti、4070 Ti Super、4080 Super 和 4090 的官方显存容量与功耗（TGP）数据。',
           '[NVIDIA GeForce RTX 5090 规格](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — RTX 5090 的官方 32 GB GDDR7 显存、575 W TGP、所需系统功率 1000 W（Ryzen 9 9950X 配置）和电源检查器最低值 850 W。',
-          '[BuySellRAM — NVIDIA 消费级 GPU 市场更新](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — 2026 年 12 月 10 至 11 日收集的美国全新和二手最低挂牌价（2026 年 12 月 23 日读取），附 8 月和 10 月的对比，本指南的价格出自此处（挂牌价，非成交价）。',
+          '[BuySellRAM — NVIDIA 消费级 GPU 市场更新](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — 2026 年 12 月 10 至 11 日收集的美国全新和二手最低挂牌价（2026 年 12 月 23 日读取），附 8 月和 10 月的对比，本指南的二手价格和其余全新价格出自此处（挂牌价，非成交价）。',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — RTX 5060 Ti 16 GB、RTX 4070 Ti Super、RTX 5070 Ti、RTX 4090、RTX 5090 的全新价格（2026年12月21日）。',
           '[InsiderLLM：本地 AI 的 GPU 选购指南](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — 二手 RTX 3090、RTX 4090 和 RTX 5090 的零售价与成交记录区间（2026-11-27 更新，2026 年 12 月 23 日读取），用作交叉参考；较早的 [InsiderLLM 涨价文章](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（2026-11-27 更新）在价格部分被引用。',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — RTX 3090 的 24 GB GDDR6X、350 W 显卡功耗和 750 W 所需系统功率（2026 年 12 月 23 日读取）。',
           '[Kakaku.com](https://kakaku.com/) — 日本条目中所列显卡的最低日元挂牌价（2026 年 12 月 23 日读取；未核对商店库存）。',
@@ -3196,7 +3201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '为什么 2026 年显卡价格这么高？',
-            a: '成因尚无定论。已报道的因素包括 DRAM/GDDR7 供应、AI 数据中心需求和据报道的生产变化，InsiderLLM 与 BuySellRAM 的说法并不一致：InsiderLLM 列出 GDDR7 内存短缺和 NVIDIA 优先供应数据中心 AI，而 BuySellRAM 指出，据报道的内存成本和供应削减本应推高 RTX 5090 的价格，价格却下降，并将其解读为买家退出。在 BuySellRAM 2026 年 12 月的数据中，显卡售价远高于原始建议零售价——RTX 5090 约 3.55 倍，RTX 5060 Ti 和 RTX 5070 Ti 约 2 倍。RTX 5090 发布价 $1,999，但全新挂牌接近 $7,100。该数据中多数显卡的二手挂牌价低于全新。',
+            a: '成因尚无定论。已报道的因素包括 DRAM/GDDR7 供应、AI 数据中心需求和据报道的生产变化，InsiderLLM 与 BuySellRAM 的说法并不一致：InsiderLLM 列出 GDDR7 内存短缺和 NVIDIA 优先供应数据中心 AI，而 BuySellRAM 指出，据报道的内存成本和供应削减本应推高 RTX 5090 的价格，价格却下降，并将其解读为买家退出。在 BuySellRAM 2026 年 12 月的数据中，显卡售价远高于原始建议零售价——RTX 5090 约 3.55 倍，RTX 5060 Ti 和 RTX 5070 Ti 约 2 倍。该数据中多数显卡的二手挂牌价低于全新。另外，Tom’s Hardware 在 2026 年 12 月 21 日列出的全新 RTX 5090 价格为 $6,999，而发布价为 $1,999。',
           },
           {
             q: '运行本地大模型有哪些显卡要求？',
@@ -3204,7 +3209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '本地大模型用哪款显卡最好？',
-            a: '本地大模型的最佳显卡，是在你的预算内显存足够运行目标模型的那一款。7B 模型用 RTX 3060 12 GB（全新约 $375-430）就够了。14B 模型的中端之选是 RTX 5060 Ti 16 GB（全新约 $840）或二手 RTX 4060 Ti 16 GB（约 $650）。33B 模型需要 24 GB——RTX 4090 或二手 RTX 3090——70B 只有 RTX 5090 32 GB 能接近，且仅限激进量化或部分 CPU 卸载（70B 以 Q4 运行据 Ollama 约为 43 GB）。NVIDIA 显卡的上手门槛最低，因为 CUDA 通常无需额外配置即可使用。',
+            a: '本地大模型的最佳显卡，是在你的预算内显存足够运行目标模型的那一款。7B 模型用 RTX 3060 12 GB（全新约 $375-430）就够了。14B 模型的中端之选是 RTX 5060 Ti 16 GB（全新约 $829）或二手 RTX 4060 Ti 16 GB（约 $650）。33B 模型需要 24 GB——RTX 4090 或二手 RTX 3090——70B 只有 RTX 5090 32 GB 能接近，且仅限激进量化或部分 CPU 卸载（70B 以 Q4 运行据 Ollama 约为 43 GB）。NVIDIA 显卡的上手门槛最低，因为 CUDA 通常无需额外配置即可使用。',
           },
           {
             q: 'RTX 4060 Ti 16 GB 比 8 GB 版本更快吗？',
@@ -3220,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '对本地大模型而言，RTX 5090 相比 RTX 4090 值得吗？',
-            a: '只有在你确实需要单卡超过 24 GB 显存时才值得，例如为了更接近运行 70B 模型。RTX 5090 有 32 GB 显存，对比 RTX 4090 的 24 GB，这是决定性因素。对 7B-33B 模型，RTX 4090 装下的模型相同；按本指南采用的挂牌价，RTX 5090 全新约为 RTX 4090 的 1.5 倍（约 $7,100 对约 $4,800），二手约为 2.1 倍（约 $5,900 对约 $2,790），因此只有多出的 8 GB 能解决实际问题时才值得为它付费。',
+            a: '只有在你确实需要单卡超过 24 GB 显存时才值得，例如为了更接近运行 70B 模型。RTX 5090 有 32 GB 显存，对比 RTX 4090 的 24 GB，这是决定性因素。对 7B-33B 模型，RTX 4090 装下的模型相同；按本指南采用的挂牌价，RTX 5090 全新约为 RTX 4090 的 1.5 倍（约 $6,999 对约 $4,799），二手约为 2.1 倍（约 $5,900 对约 $2,790），因此只有多出的 8 GB 能解决实际问题时才值得为它付费。',
           },
           {
             q: '这些显卡需要什么电源？',
@@ -3313,11 +3318,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cuál es la mejor tarjeta gráfica para ejecutar LLMs locales en 2026?',
         answer:
-          'Compra primero por VRAM y después por velocidad. Según los precios de venta mínimos en EE. UU. de BuySellRAM (recopilados el 10 y 11 de diciembre de 2026), una RTX 3060 12 GB (~$375-430 nueva, ~$325-360 de segunda mano) es la elección de presupuesto y ejecuta cualquier modelo de 7B. Una tarjeta de 16 GB es la elección de gama media para modelos de 14B — una RTX 5060 Ti 16 GB (~$840 nueva, ~$725 de segunda mano) o una RTX 4060 Ti 16 GB de segunda mano (~$650). Una RTX 4090 24 GB ejecuta modelos de 33B, y de las tarjetas de esta guía solo la RTX 5090 32 GB (~$7.100 nueva, ~$5.900 de segunda mano) se acerca al 70B, y solo con cuantización agresiva o descarga parcial a la CPU (el 70B en Q4 ocupa unos 43 GB según Ollama). Ten en cuenta que los precios de 2026 están muy por encima del precio de lista.',
+          'Compra primero por VRAM y después por velocidad. Los precios nuevos de las tarjetas de 16 GB o más citadas aquí son de Tom’s Hardware (21 de diciembre de 2026); los demás son precios pedidos de BuySellRAM (10 y 11 de diciembre de 2026). Una RTX 3060 12 GB (~$375-430 nueva, ~$325-360 de segunda mano) es la elección de presupuesto y ejecuta cualquier modelo de 7B. Una tarjeta de 16 GB es la elección de gama media para modelos de 14B — una RTX 5060 Ti 16 GB (~$829 nueva, ~$725 de segunda mano) o una RTX 4060 Ti 16 GB de segunda mano (~$650). Una RTX 4090 24 GB ejecuta modelos de 33B, y de las tarjetas de esta guía solo la RTX 5090 32 GB (~$6.999 nueva, ~$5.900 de segunda mano) se acerca al 70B, y solo con cuantización agresiva o descarga parcial a la CPU (el 70B en Q4 ocupa unos 43 GB según Ollama). Ten en cuenta que los precios de 2026 están muy por encima del precio de lista.',
         bullets: [
           'Presupuesto: RTX 3060 12 GB, ~$375-430 nueva o ~$325-360 de segunda mano (precios de venta), ejecuta cualquier modelo de 7B a ~76 tok/s (Llama 2 7B Q4_0, dato reportado por desarrolladores)',
-          'Gama media: RTX 5060 Ti 16 GB, ~$840 nueva o ~$725 de segunda mano ([precio de lista $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), ejecuta modelos de 14B con margen',
-          'Entusiasta: RTX 5090 32 GB, ~$7.100 nueva o ~$5.900 de segunda mano, la única tarjeta de 32 GB aquí; el 70B (unos 43 GB en Q4) exige cuantización agresiva o descarga',
+          'Gama media: RTX 5060 Ti 16 GB, ~$829 nueva o ~$725 de segunda mano ([precio de lista $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), ejecuta modelos de 14B con margen',
+          'Entusiasta: RTX 5090 32 GB, ~$6.999 nueva o ~$5.900 de segunda mano, la única tarjeta de 32 GB aquí; el 70B (unos 43 GB en Q4) exige cuantización agresiva o descarga',
           'Según BuySellRAM, los precios de venta en EE. UU. eran de unas 3,55 veces el precio de lista en la RTX 5090 y de unas 2 veces en la RTX 5060 Ti y la RTX 5070 Ti — compara nuevas y de segunda mano antes de comprar',
         ],
         updatedDate: '2026-12',
@@ -3330,7 +3335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Tabla comparativa de GPUs', anchor: '#comparison-table' },
       { label: '¿Qué GPU deberías comprar?', anchor: '#which-gpu' },
       { label: 'Rango de presupuesto ($325-430)', anchor: '#budget-tier' },
-      { label: 'Rango medio ($650-840)', anchor: '#mid-tier' },
+      { label: 'Rango medio ($650-830)', anchor: '#mid-tier' },
       { label: 'Rango alto ($1.100-2.000)', anchor: '#high-tier' },
       { label: 'Rango entusiasta ($2.800+)', anchor: '#enthusiast-tier' },
       { label: 'Requisitos de GPU: ¿cuánta VRAM necesitas?', anchor: '#vram-needs' },
@@ -3348,11 +3353,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**La VRAM es la restricción determinante.** Un modelo que no cabe en VRAM falla o se vuelve demasiado lento. Elige el rango según tu modelo y luego optimiza la velocidad dentro de él.',
-          '**Los precios se dispararon en 2026.** Según BuySellRAM, los precios de venta mínimos en minoristas de EE. UU. eran de unas 3,55 veces el precio de lista en la RTX 5090 y de unas 2 veces en la RTX 5060 Ti 16 GB y la RTX 5070 Ti. Entre los factores citados están el suministro de DRAM/GDDR7, la demanda de los centros de datos de IA y cambios de producción reportados; las fuentes discrepan sobre cuánto aporta cada uno. Una RTX 5090 figura en ~$7.100 nueva, no en su precio de lanzamiento de $1.999, tras un máximo en octubre. Trata los precios de aquí como una instantánea — son precios de venta en EE. UU. recopilados el 10 y 11 de diciembre de 2026, PromptQuorum no los verificó, y los anuncios de segunda mano quedan por debajo de los nuevos en la mayoría de las tarjetas — y compara nuevas con de segunda mano antes de comprar.',
+          '**Los precios se dispararon en 2026.** Según BuySellRAM, los precios de venta mínimos en minoristas de EE. UU. eran de unas 3,55 veces el precio de lista en la RTX 5090 y de unas 2 veces en la RTX 5060 Ti 16 GB y la RTX 5070 Ti. Entre los factores citados están el suministro de DRAM/GDDR7, la demanda de los centros de datos de IA y cambios de producción reportados; las fuentes discrepan sobre cuánto aporta cada uno. Una RTX 5090 figura en ~$6.999 nueva, no en su precio de lanzamiento de $1.999. Trata los precios de aquí como una instantánea — salvo los precios nuevos citados abajo, son precios pedidos en EE. UU. recopilados el 10 y 11 de diciembre de 2026, PromptQuorum no verificó ninguno, y los anuncios de segunda mano quedan por debajo de los nuevos en la mayoría de las tarjetas — y compara nuevas con de segunda mano antes de comprar. Los precios nuevos de las RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 y RTX 5090 son de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), a 21 de diciembre de 2026.',
           '**Elección de presupuesto: NVIDIA RTX 3060 12 GB** (~$375-430 nueva, ~$325-360 de segunda mano en precio de venta) — ejecuta cualquier modelo de 7B (~76 tok/s en Llama 2 7B Q4_0, dato reportado por desarrolladores) y la mayoría de los modelos de 13B en Q4.',
-          '**Elección de gama media: NVIDIA RTX 5060 Ti 16 GB** (~$840 nueva, ~$725 de segunda mano en precio de venta) — 16 GB de VRAM resuelven los modelos de 14B con margen de contexto, y su ancho de banda de memoria de 448 GB/s (~91 tok/s, dato reportado por desarrolladores) es mayor que los 288 GB/s de la RTX 4060 Ti 16 GB anterior (~64 tok/s en la versión de 8 GB, dato reportado por desarrolladores). Una RTX 4060 Ti 16 GB de segunda mano se vende por unos $650; BuySellRAM no encontró ningún anuncio de minorista para ella, así que su precio nuevo de ~$800 es un precio de venta en un mercado de reventa.',
-          '**Elección de gama alta: NVIDIA RTX 4080 Super 16 GB** (~$1.977 nueva, ~$1.150 de segunda mano en precio de venta) — la tarjeta nueva de 16 GB de mayor precio de esta guía (~148 tok/s, dato reportado por desarrolladores). La RTX 5070 Ti (~$1.500 nueva) y la RTX 4070 Ti Super (~$1.599 nueva, ~$1.100 de segunda mano) cuestan menos nuevas y pueden ofrecer mejor valor; la RTX 5070 Ti es más rápida en las mismas mediciones de desarrolladores (~177 tok/s).',
-          '**Elección entusiasta: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — la RTX 4090 (~$4.800 nueva, ~$2.790 de segunda mano en precio de venta) ejecuta modelos de 33B, y una RTX 3090 24 GB de segunda mano (~$1.600-1.700 en precio de venta, fuera de las diez tarjetas comparadas aquí) ofrece los mismos 24 GB por menos; de las tarjetas de esta guía, solo la RTX 5090 (~$7.100 nueva, ~$5.900 de segunda mano) se acerca al 70B, y solo con cuantización agresiva o descarga parcial a la CPU (el 70B en Q4 ocupa unos 43 GB según Ollama).',
+          '**Elección de gama media: NVIDIA RTX 5060 Ti 16 GB** (~$829 nueva, ~$725 de segunda mano en precio de venta) — 16 GB de VRAM resuelven los modelos de 14B con margen de contexto, y su ancho de banda de memoria de 448 GB/s (~91 tok/s, dato reportado por desarrolladores) es mayor que los 288 GB/s de la RTX 4060 Ti 16 GB anterior (~64 tok/s en la versión de 8 GB, dato reportado por desarrolladores). Una RTX 4060 Ti 16 GB de segunda mano se vende por unos $650; BuySellRAM no encontró ningún anuncio de minorista para ella, así que su precio nuevo de ~$800 es un precio de venta en un mercado de reventa.',
+          '**Elección de gama alta: NVIDIA RTX 4080 Super 16 GB** (~$1.977 nueva, ~$1.150 de segunda mano en precio de venta) — la tarjeta nueva de 16 GB de mayor precio de esta guía (~148 tok/s, dato reportado por desarrolladores). La RTX 5070 Ti (~$1.399 nueva) y la RTX 4070 Ti Super (~$1.499 nueva, ~$1.100 de segunda mano) cuestan menos nuevas y pueden ofrecer mejor valor; la RTX 5070 Ti es más rápida en las mismas mediciones de desarrolladores (~177 tok/s).',
+          '**Elección entusiasta: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — la RTX 4090 (~$4.799 nueva, ~$2.790 de segunda mano en precio de venta) ejecuta modelos de 33B, y una RTX 3090 24 GB de segunda mano (~$1.600-1.700 en precio de venta, fuera de las diez tarjetas comparadas aquí) ofrece los mismos 24 GB por menos; de las tarjetas de esta guía, solo la RTX 5090 (~$6.999 nueva, ~$5.900 de segunda mano) se acerca al 70B, y solo con cuantización agresiva o descarga parcial a la CPU (el 70B en Q4 ocupa unos 43 GB según Ollama).',
           '**AMD es viable pero con más fricción.** La RX 6700 XT (12 GB) y la RX 7800 XT (16 GB) ofrecen VRAM a precios competitivos, pero el tiempo de configuración de ROCm varía según la distribución y la tarjeta.',
           '**El consumo energético escala con el rango.** Una RTX 3060 consume 170 W; una RTX 5090 tiene un TGP de 575 W, y [NVIDIA indica](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 1000 W de potencia de sistema requerida (configuración con Ryzen 9 9950X) y 850 W como mínimo en su comprobador de fuentes. Incluye la fuente de alimentación en el presupuesto junto con la tarjeta.',
         ],
@@ -3362,7 +3367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datos rápidos',
         items: [
           '**Rango de presupuesto ($325-430):** RTX 3060 12 GB o RX 6700 XT 12 GB — ejecuta modelos de 7B y la mayoría de los de 13B.',
-          '**Rango medio ($650-840):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB o RX 7800 XT 16 GB — ejecuta modelos de 14B con comodidad.',
+          '**Rango medio ($650-830):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB o RX 7800 XT 16 GB — ejecuta modelos de 14B con comodidad.',
           '**Rango alto ($1.100-2.000):** RTX 4080 Super, RTX 5070 Ti o RTX 4070 Ti Super, todas de 16 GB — inferencia rápida de 14B, trabajo ligero de 22B.',
           '**Rango entusiasta ($2.800+):** RTX 4090 24 GB o RTX 5090 32 GB — modelos de 33B, y 70B solo con cuantización agresiva o descarga parcial a la CPU en la 5090.',
           '**Regla general de VRAM en Q4_K_M:** aproximadamente 0,6 GB por cada mil millones de parámetros, más 2-4 GB para contexto y herramientas.',
@@ -3375,7 +3380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Elección del editor (16 GB premium): RTX 4080 Super',
         highlight: true,
         content:
-          '**Para compradores que quieren una tarjeta premium de 16 GB, la NVIDIA RTX 4080 Super 16 GB es la elección del editor — una elección para una configuración premium de 16 GB, no por valor.** Sus 16 GB de VRAM resuelven cualquier modelo de 14B con margen de contexto, alcanza unos 148 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores), y a ~$1.977 nueva es la tarjeta nueva de 16 GB de mayor precio de esta guía; su precio de venta de segunda mano, ~$1.150, es mucho menor. La RTX 5070 Ti (~$1.500 nueva, ~$1.275 de segunda mano, ~177 tok/s) y la RTX 4070 Ti Super (~$1.599 nueva, ~$1.100 de segunda mano, ~132 tok/s) pueden ofrecer mejor valor; la RTX 5070 Ti es más rápida en las mismas mediciones de desarrolladores. Si tu presupuesto está fijado por debajo de $850, la RTX 5060 Ti 16 GB es la elección de valor. Gasta más solo si necesitas específicamente modelos de 33B o 70B.',
+          '**Para compradores que quieren una tarjeta premium de 16 GB, la NVIDIA RTX 4080 Super 16 GB es la elección del editor — una elección para una configuración premium de 16 GB, no por valor.** Sus 16 GB de VRAM resuelven cualquier modelo de 14B con margen de contexto, alcanza unos 148 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores), y a ~$1.977 nueva es la tarjeta nueva de 16 GB de mayor precio de esta guía; su precio de venta de segunda mano, ~$1.150, es mucho menor. La RTX 5070 Ti (~$1.399 nueva, ~$1.275 de segunda mano, ~177 tok/s) y la RTX 4070 Ti Super (~$1.499 nueva, ~$1.100 de segunda mano, ~132 tok/s) pueden ofrecer mejor valor; la RTX 5070 Ti es más rápida en las mismas mediciones de desarrolladores. Si tu presupuesto está fijado por debajo de $850, la RTX 5060 Ti 16 GB es la elección de valor. Gasta más solo si necesitas específicamente modelos de 33B o 70B.',
         callouts: [
           {
             type: 'note',
@@ -3403,7 +3408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Cómo se comparan las diez GPUs para LLMs locales en 2026',
         content:
-          'Las cifras de VRAM y consumo energético son especificaciones del fabricante. Las velocidades marcadas «reportado» son resultados de llama-bench reportados por desarrolladores (Llama 2 7B Q4_0, CUDA) del marcador de llama.cpp enlazado en Fuentes; las entradas provienen de distintos usuarios y compilaciones y PromptQuorum no las volvió a medir. La cifra de la RTX 4060 Ti 16 GB es el resultado de la tarjeta de 8 GB (mismo chip GPU y 288 GB/s de ancho de banda de memoria). La RX 6700 XT y la RX 7800 XT no tienen resultado allí, así que sus velocidades son estimaciones aproximadas (est.) escaladas desde el ancho de banda de memoria frente a los resultados medidos. Los precios son los precios de venta mínimos en EE. UU. de los datos de BuySellRAM enlazados (recopilados el 10 y 11 de diciembre de 2026); donde BuySellRAM no informa de precio de minorista (RTX 3060, porque solo recopila precios de minoristas para las RTX 40 y RTX 50; RTX 4060 Ti 16 GB, donde no encontró anuncio de minorista), el precio nuevo es un precio de venta en un mercado de reventa. Según BuySellRAM, los precios de venta en minoristas eran de unas 3,55 veces el precio de lista en la RTX 5090 y de unas 2 veces en la RTX 5060 Ti y la RTX 5070 Ti, así que vuelve a comprobarlos antes de comprar (consulta la fecha de actualización de la página). La página enlazada de GPUs económicas usa precios de anuncios vendidos de InsiderLLM (por ejemplo, $310-350 de segunda mano para la RTX 3060 12 GB, del 17 al 26 de noviembre de 2026) en lugar de estos precios pedidos, así que las cifras difieren entre las dos páginas.',
+          'Las cifras de VRAM y consumo energético son especificaciones del fabricante. Las velocidades marcadas «reportado» son resultados de llama-bench reportados por desarrolladores (Llama 2 7B Q4_0, CUDA) del marcador de llama.cpp enlazado en Fuentes; las entradas provienen de distintos usuarios y compilaciones y PromptQuorum no las volvió a medir. La cifra de la RTX 4060 Ti 16 GB es el resultado de la tarjeta de 8 GB (mismo chip GPU y 288 GB/s de ancho de banda de memoria). La RX 6700 XT y la RX 7800 XT no tienen resultado allí, así que sus velocidades son estimaciones aproximadas (est.) escaladas desde el ancho de banda de memoria frente a los resultados medidos. Los precios son los precios de venta mínimos en EE. UU. de los datos de BuySellRAM enlazados (recopilados el 10 y 11 de diciembre de 2026); donde BuySellRAM no informa de precio de minorista (RTX 3060, porque solo recopila precios de minoristas para las RTX 40 y RTX 50; RTX 4060 Ti 16 GB, donde no encontró anuncio de minorista), el precio nuevo es un precio de venta en un mercado de reventa. Según BuySellRAM, los precios de venta en minoristas eran de unas 3,55 veces el precio de lista en la RTX 5090 y de unas 2 veces en la RTX 5060 Ti y la RTX 5070 Ti, así que vuelve a comprobarlos antes de comprar (consulta la fecha de actualización de la página). La página enlazada de GPUs económicas usa precios de anuncios vendidos de InsiderLLM (por ejemplo, $310-350 de segunda mano para la RTX 3060 12 GB, del 17 al 26 de noviembre de 2026) en lugar de estos precios pedidos, así que las cifras difieren entre las dos páginas. Los precios nuevos de las RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 y RTX 5090 son de [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), a 21 de diciembre de 2026.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -3445,7 +3450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Velocidad (7B Q4)': '~91 tok/s (reportado)',
             'Consumo': '180 W',
-            'Precio (EE. UU., 2026)': '$840 nueva / $725 segunda mano',
+            'Precio (EE. UU., 2026)': '$829 nueva / $725 segunda mano',
             'Ideal para': 'Rango medio — 14B, generación actual',
           },
           {
@@ -3461,7 +3466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Velocidad (7B Q4)': '~132 tok/s (reportado)',
             'Consumo': '285 W',
-            'Precio (EE. UU., 2026)': '$1.599 nueva / $1.100 segunda mano',
+            'Precio (EE. UU., 2026)': '$1.499 nueva / $1.100 segunda mano',
             'Ideal para': 'Rápida en 14B, menor consumo energético',
           },
           {
@@ -3469,7 +3474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Velocidad (7B Q4)': '~177 tok/s (reportado)',
             'Consumo': '300 W',
-            'Precio (EE. UU., 2026)': '$1.500 nueva / $1.275 segunda mano',
+            'Precio (EE. UU., 2026)': '$1.399 nueva / $1.275 segunda mano',
             'Ideal para': 'Rápida en 14B, 16 GB de buen valor',
           },
           {
@@ -3485,7 +3490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 GB',
             'Velocidad (7B Q4)': '~186 tok/s (reportado)',
             'Consumo': '450 W',
-            'Precio (EE. UU., 2026)': '$4.800 nueva / $2.790 segunda mano',
+            'Precio (EE. UU., 2026)': '$4.799 nueva / $2.790 segunda mano',
             'Ideal para': 'Modelos de 33B, doble GPU para 70B',
           },
           {
@@ -3493,7 +3498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 GB',
             'Velocidad (7B Q4)': '~290 tok/s (reportado)',
             'Consumo': '575 W',
-            'Precio (EE. UU., 2026)': '$7.100 nueva / $5.900 segunda mano',
+            'Precio (EE. UU., 2026)': '$6.999 nueva / $5.900 segunda mano',
             'Ideal para': '70B solo con cuantización agresiva o descarga',
           },
         ],
@@ -3557,11 +3562,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: 'Rango medio ($650-840): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB y RX 7800 XT',
+        title: 'Rango medio ($650-830): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB y RX 7800 XT',
         content:
           '**El rango medio existe por una sola razón: 16 GB de VRAM resuelven modelos de 14B que las tarjetas de 12 GB no pueden alojar con un contexto utilizable.** Si tu objetivo son modelos de clase 14B, este es el rango más barato que los ejecuta bien. La RTX 5060 Ti 16 GB es la elección de la generación actual; con los precios de venta usados en esta guía, la RTX 4060 Ti 16 GB anterior es más barata de segunda mano (~$650 frente a ~$725), y su precio nuevo de ~$800 es un precio de reventa sin anuncio de minorista, así que las dos están cerca.',
         items: [
-          '**RTX 5060 Ti 16 GB (~$840 nueva / ~$725 de segunda mano en precio de venta, $429 de precio de lista):** 16 GB GDDR7, 180 W, 448 GB/s de ancho de banda de memoria. PromptQuorum no la sometió a pruebas de rendimiento para esta guía; el marcador de llama.cpp indica unos 91 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). Ejecuta con comodidad modelos de clase Qwen3 14B. Según BuySellRAM, su precio de venta en minoristas era de unas 1,96 veces el precio de lista.',
+          '**RTX 5060 Ti 16 GB (~$829 nueva / ~$725 de segunda mano en precio de venta, $429 de precio de lista):** 16 GB GDDR7, 180 W, 448 GB/s de ancho de banda de memoria. PromptQuorum no la sometió a pruebas de rendimiento para esta guía; el marcador de llama.cpp indica unos 91 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). Ejecuta con comodidad modelos de clase Qwen3 14B. Según BuySellRAM, su precio de venta en minoristas era de unas 1,96 veces el precio de lista.',
           '**RTX 4060 Ti 16 GB (~$800 nueva / ~$650 de segunda mano en precio de venta):** 16 GB de VRAM, 165 W, unos 64 tok/s en modelos de 7B (la cifra del marcador de llama.cpp para la tarjeta de 8 GB, dato reportado por desarrolladores). Usa el mismo chip GPU y los mismos 288 GB/s de ancho de banda de memoria que la RTX 4060 Ti de 8 GB, así que la velocidad por token es similar — la versión de 16 GB compra capacidad, no velocidad bruta. De segunda mano se vende unos $75 más barata que la RTX 5060 Ti 16 GB (~$650 frente a ~$725); BuySellRAM no encontró anuncio de minorista para ella, así que el precio nuevo de ~$800 es un precio de venta en un mercado de reventa.',
           '**RX 7800 XT (precio AMD: consulta los anuncios actuales; los datos de BuySellRAM solo cubren NVIDIA):** 16 GB de VRAM, 263 W. PromptQuorum no la midió para esta guía; espera unos 90-115 tok/s en 7B Q4 (estimación aproximada escalada del ancho de banda de memoria, no medida), con la configuración de AMD ROCm como contrapartida.',
           '**Por qué comprar en este rango:** quieres modelos de 14B, quieres bajo consumo energético (RTX 4060 Ti) o quieres 16 GB al precio más bajo posible.',
@@ -3570,7 +3575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'La RTX 4060 Ti 16 GB es una mejora de capacidad, no de velocidad, respecto a la versión de 8 GB — cómprala porque necesitas alojar modelos de 14B, no porque esperes más tokens por segundo. La RTX 5060 Ti 16 GB es la opción más rápida y, con los precios de venta usados en esta guía, cuesta algo más (~$840 frente a ~$800 nueva, ~$725 frente a ~$650 de segunda mano).',
+            text: 'La RTX 4060 Ti 16 GB es una mejora de capacidad, no de velocidad, respecto a la versión de 8 GB — cómprala porque necesitas alojar modelos de 14B, no porque esperes más tokens por segundo. La RTX 5060 Ti 16 GB es la opción más rápida y, con los precios de venta usados en esta guía, cuesta algo más (~$829 frente a ~$800 nueva, ~$725 frente a ~$650 de segunda mano).',
           },
         ],
         affiliateLinks: [
@@ -3578,7 +3583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'Ver precio de la RTX 5060 Ti 16GB en Amazon',
           },
           {
@@ -3602,9 +3607,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El rango alto mantiene 16 GB de VRAM pero añade la velocidad que hace que los modelos de 7B-14B se sientan instantáneos y los de 22B sean utilizables.** Las tres tarjetas alojan los mismos modelos que el rango medio — estás pagando por tokens por segundo, no por capacidad. La subida de 2026 amplió la brecha entre este rango y el medio.',
         items: [
-          '**RTX 4080 Super 16 GB (~$1.977 nueva / ~$1.150 de segunda mano en precio de venta):** 16 GB de VRAM, 320 W, unos 148 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). La elección del editor como opción premium de 16 GB — la tarjeta nueva de mayor precio de esta guía, con una prima de unos $380-480 sobre las dos tarjetas siguientes, y más lenta que la RTX 5070 Ti en las mismas pruebas; de segunda mano, su precio de venta queda por debajo del de una RTX 5070 Ti de segunda mano.',
-          '**RTX 5070 Ti 16 GB (~$1.500 nueva / ~$1.275 de segunda mano en precio de venta, [$749 de precio de lista](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s de ancho de banda de memoria. No se sometió a pruebas de rendimiento para esta guía; el marcador de llama.cpp indica unos 177 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores).',
-          '**RTX 4070 Ti Super 16 GB (~$1.599 nueva / ~$1.100 de segunda mano en precio de venta):** 16 GB de VRAM, 285 W, unos 132 tok/s (dato reportado por desarrolladores). El precio de segunda mano más bajo de este rango y el menor consumo de las tres; nueva, cuesta más que la RTX 5070 Ti.',
+          '**RTX 4080 Super 16 GB (~$1.977 nueva / ~$1.150 de segunda mano en precio de venta):** 16 GB de VRAM, 320 W, unos 148 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). La elección del editor como opción premium de 16 GB — la tarjeta nueva de mayor precio de esta guía, con una prima de unos $480-580 sobre las dos tarjetas siguientes, y más lenta que la RTX 5070 Ti en las mismas pruebas; de segunda mano, su precio de venta queda por debajo del de una RTX 5070 Ti de segunda mano.',
+          '**RTX 5070 Ti 16 GB (~$1.399 nueva / ~$1.275 de segunda mano en precio de venta, [$749 de precio de lista](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s de ancho de banda de memoria. No se sometió a pruebas de rendimiento para esta guía; el marcador de llama.cpp indica unos 177 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores).',
+          '**RTX 4070 Ti Super 16 GB (~$1.499 nueva / ~$1.100 de segunda mano en precio de venta):** 16 GB de VRAM, 285 W, unos 132 tok/s (dato reportado por desarrolladores). El precio de segunda mano más bajo de este rango y el menor consumo de las tres; nueva, cuesta más que la RTX 5070 Ti.',
           '**Por qué comprar en este rango:** ejecutas modelos de 14B constantemente y los quieres instantáneos, o haces trabajo ligero de 22B y quieres margen.',
           '**Por qué saltarse este rango:** si necesitas modelos de 33B o 70B, ninguna tarjeta de 16 GB los alojará — muévete al rango entusiasta en lugar de gastar de más aquí.',
         ],
@@ -3626,14 +3631,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'Ver precio de la RTX 5070 Ti en Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'Ver precio del RTX 4070 Ti Super en Amazon',
           },
         ],
@@ -3644,8 +3649,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**El rango entusiasta es el único que ejecuta modelos por encima de 22B — y, de las tarjetas de esta guía, solo la RTX 5090 32 GB se acerca a un modelo de 70B: el 70B en Q4 ocupa unos 43 GB según Ollama, así que incluso ella requiere cuantización agresiva o descarga parcial a la CPU.** Compra aquí por capacidad de VRAM, no por velocidad; la velocidad es un efecto secundario. La subida de 2026 golpeó con más fuerza a la RTX 5090, así que los precios cambian semana a semana.',
         items: [
-          '**RTX 4090 24 GB (~$4.800 nueva / ~$2.790 de segunda mano en precio de venta):** 24 GB de VRAM, 450 W, unos 186 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). Admite modelos de 33B en Q4, con poco margen. El stock de RTX 4090 nuevas es escaso: BuySellRAM indica ~$3.358 para una tarjeta nueva en un mercado de reventa frente a ~$4.800 en minoristas, y el precio de segunda mano es el más bajo de los tres.',
-          '**RTX 5090 32 GB (~$7.100 nueva / ~$5.900 de segunda mano en precio de venta, $1.999 de precio de lista):** 32 GB de VRAM GDDR7, 575 W, unos 290 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). La capacidad de 32 GB es lo más destacado — es la única tarjeta de esta guía con 32 GB, aunque un modelo de 70B en Q4 ocupa unos 43 GB según Ollama y por tanto sigue exigiendo cuantización agresiva o descarga parcial a la CPU. Según BuySellRAM, la mediana del precio nuevo más bajo bajó de ~$9.344 en octubre a ~$7.200 en diciembre (un 23 % menos aproximadamente), pero seguía un 60 % por encima de agosto, y el precio de segunda mano queda por debajo del nuevo.',
+          '**RTX 4090 24 GB (~$4.799 nueva / ~$2.790 de segunda mano en precio de venta):** 24 GB de VRAM, 450 W, unos 186 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). Admite modelos de 33B en Q4, con poco margen. El stock de RTX 4090 nuevas es escaso: BuySellRAM indica ~$3.358 para una tarjeta nueva en un mercado de reventa frente a ~$4.800 en minoristas, y el precio de segunda mano es el más bajo de los tres.',
+          '**RTX 5090 32 GB (~$6.999 nueva / ~$5.900 de segunda mano en precio de venta, $1.999 de precio de lista):** 32 GB de VRAM GDDR7, 575 W, unos 290 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). La capacidad de 32 GB es lo más destacado — es la única tarjeta de esta guía con 32 GB, aunque un modelo de 70B en Q4 ocupa unos 43 GB según Ollama y por tanto sigue exigiendo cuantización agresiva o descarga parcial a la CPU. Según BuySellRAM, la mediana del precio nuevo más bajo bajó de ~$9.344 en octubre a ~$7.200 en diciembre (un 23 % menos aproximadamente), pero seguía un 60 % por encima de agosto, y el precio de segunda mano queda por debajo del nuevo.',
           '**RTX 3090 24 GB de segunda mano (~$1.600-1.700 en precio de venta; no es una de las diez tarjetas comparadas arriba):** 24 GB GDDR6X, 350 W de potencia de la tarjeta gráfica, 750 W de potencia del sistema requerida según NVIDIA y unos 158 tok/s en Llama 2 7B Q4_0 (dato reportado por desarrolladores). Ofrece los mismos 24 GB que la RTX 4090 por un 40 % menos aproximadamente con estos precios de venta (~$1.600-1.700 frente a ~$2.790). Dos RTX 3090 de segunda mano suman 48 GB por unos $3.190-3.400, pero PromptQuorum no probó configuraciones con varias GPU, y una tarjeta de segunda mano conlleva riesgo de estado, así que prefiere vendedores con devoluciones.',
           '**Por qué comprar en este rango:** necesitas modelos de 33B o 70B, ejecutas inferencia en lotes, o quieres una tarjeta que no necesite reemplazarse en años.',
           '**Por qué saltarse este rango:** para modelos de 7B-14B es excesivo — el rango alto ofrece respuestas instantáneas con esos tamaños por unos $1.100-2.000 en lugar de $2.800+, a 285-320 W en lugar de 450-575 W.',
@@ -3657,7 +3662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Con el precio de venta de segunda mano de ~$2.790 por RTX 4090 (BuySellRAM), un par cuesta unos $5.580, aproximadamente lo mismo que una sola RTX 5090 de segunda mano (~$5.900; ~$7.100 nueva). Una sola RTX 5090 es más fácil de instalar, pero sus 32 GB no alojan un modelo de 70B en Q4 (unos 43 GB), así que necesita descarga parcial a la CPU o una cuantización más fuerte; dos tarjetas de 24 GB sí lo alojan.',
+            text: 'Con el precio de venta de segunda mano de ~$2.790 por RTX 4090 (BuySellRAM), un par cuesta unos $5.580, aproximadamente lo mismo que una sola RTX 5090 de segunda mano (~$5.900; ~$6.999 nueva). Una sola RTX 5090 es más fácil de instalar, pero sus 32 GB no alojan un modelo de 70B en Q4 (unos 43 GB), así que necesita descarga parcial a la CPU o una cuantización más fuerte; dos tarjetas de 24 GB sí lo alojan.',
           },
         ],
         affiliateLinks: [
@@ -3665,14 +3670,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'Ver precio de la RTX 4090 en Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'Ver precio de la RTX 5090 en Amazon',
           },
         ],
@@ -3769,28 +3774,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: 'GPUs para LLMs locales (EE. UU.)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs en Amazon EE. UU.',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'GPUs para LLMs locales (Alemania)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs en Amazon.de',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: 'GPUs para LLMs locales (Francia)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs en Amazon.fr',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: 'GPUs para LLMs locales (Japón)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs en Amazon.co.jp',
           },
         ],
@@ -3817,7 +3822,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Especificaciones NVIDIA GeForce RTX Serie 40](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — Cifras oficiales de capacidad de VRAM y consumo (TGP) para la RTX 4060 Ti, 4070 Ti Super, 4080 Super y 4090.',
           '[Especificaciones NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — Cifras oficiales de la RTX 5090: 32 GB de VRAM GDDR7, 575 W de TGP, 1000 W de potencia de sistema requerida (configuración con Ryzen 9 9950X) y 850 W como mínimo en el comprobador de fuentes.',
-          '[BuySellRAM — Actualización del mercado de GPU de consumo de NVIDIA](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — precios de venta mínimos en EE. UU., nuevos y de segunda mano, recopilados el 10 y 11 de diciembre de 2026 (leída el 23 de diciembre de 2026), con comparaciones de agosto y octubre, usados para los precios de esta guía (precios de venta, no ventas completadas).',
+          '[BuySellRAM — Actualización del mercado de GPU de consumo de NVIDIA](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — precios de venta mínimos en EE. UU., nuevos y de segunda mano, recopilados el 10 y 11 de diciembre de 2026 (leída el 23 de diciembre de 2026), con comparaciones de agosto y octubre, usados para los precios de segunda mano y los demás precios nuevos de esta guía (precios de venta, no ventas completadas).',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — precios nuevos de las RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 y RTX 5090, a 21 de diciembre de 2026.',
           '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — rangos de precios de minoristas y de ventas completadas para RTX 3090, RTX 4090 y RTX 5090 de segunda mano (actualizado el 2026-11-27, leído el 23 de diciembre de 2026), usados como contraste; el [artículo anterior de InsiderLLM sobre la subida de precios](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (actualizado el 2026-11-27) se cita en la sección de precios.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — 24 GB GDDR6X, 350 W de potencia de la tarjeta gráfica y 750 W de potencia del sistema requerida para la RTX 3090 (leído el 23 de diciembre de 2026).',
           '[Kakaku.com](https://kakaku.com/) — precios más bajos listados en yenes para las tarjetas gráficas citadas en la entrada de Japón (leído el 23 de diciembre de 2026; stock de las tiendas no comprobado).',
@@ -3842,7 +3848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Por qué los precios de GPU son tan altos en 2026?',
-            a: 'No hay una causa única establecida. Entre los factores citados están el suministro de DRAM/GDDR7, la demanda de los centros de datos de IA y cambios de producción reportados, y las fuentes (InsiderLLM y BuySellRAM) no ofrecen el mismo relato: InsiderLLM señala una escasez de memoria GDDR7 y la prioridad de NVIDIA por la IA de los centros de datos, mientras que BuySellRAM indica que los costes de memoria y los recortes de suministro reportados deberían subir el precio de la RTX 5090, ve que bajó igualmente y lo interpreta como un repliegue de los compradores. En los datos de BuySellRAM de diciembre de 2026, las tarjetas se vendían muy por encima de su precio de lista original — unas 3,55 veces en la RTX 5090 y unas 2 veces en la RTX 5060 Ti y la RTX 5070 Ti. Una RTX 5090 se lanzó a $1.999 pero figura cerca de $7.100 nueva. En esos datos, los anuncios de segunda mano quedaban por debajo de los nuevos en la mayoría de las tarjetas.',
+            a: 'No hay una causa única establecida. Entre los factores citados están el suministro de DRAM/GDDR7, la demanda de los centros de datos de IA y cambios de producción reportados, y las fuentes (InsiderLLM y BuySellRAM) no ofrecen el mismo relato: InsiderLLM señala una escasez de memoria GDDR7 y la prioridad de NVIDIA por la IA de los centros de datos, mientras que BuySellRAM indica que los costes de memoria y los recortes de suministro reportados deberían subir el precio de la RTX 5090, ve que bajó igualmente y lo interpreta como un repliegue de los compradores. En los datos de BuySellRAM de diciembre de 2026, las tarjetas se vendían muy por encima de su precio de lista original — unas 3,55 veces en la RTX 5090 y unas 2 veces en la RTX 5060 Ti y la RTX 5070 Ti. En esos datos, los anuncios de segunda mano quedaban por debajo de los nuevos en la mayoría de las tarjetas. Aparte, Tom’s Hardware listaba una RTX 5090 nueva a $6.999 el 21 de diciembre de 2026, frente a un precio de lanzamiento de $1.999.',
           },
           {
             q: '¿Cuáles son los requisitos de GPU para ejecutar un LLM local?',
@@ -3850,7 +3856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la mejor tarjeta gráfica para LLMs locales?',
-            a: 'La mejor tarjeta gráfica para LLMs locales es la que tiene suficiente VRAM para tu modelo objetivo con tu presupuesto. Para modelos de 7B, basta una RTX 3060 12 GB (~$375-430 nueva). Para modelos de 14B, una RTX 5060 Ti 16 GB (~$840 nueva) o una RTX 4060 Ti 16 GB de segunda mano (~$650) es la elección de gama media. Para modelos de 33B necesitas 24 GB — una RTX 4090 o una RTX 3090 de segunda mano —, y para el 70B solo la RTX 5090 32 GB se acerca, con cuantización agresiva o descarga parcial a la CPU (el 70B en Q4 ocupa unos 43 GB según Ollama). Las tarjetas NVIDIA son la opción con menos fricción porque CUDA suele funcionar sin configuración adicional.',
+            a: 'La mejor tarjeta gráfica para LLMs locales es la que tiene suficiente VRAM para tu modelo objetivo con tu presupuesto. Para modelos de 7B, basta una RTX 3060 12 GB (~$375-430 nueva). Para modelos de 14B, una RTX 5060 Ti 16 GB (~$829 nueva) o una RTX 4060 Ti 16 GB de segunda mano (~$650) es la elección de gama media. Para modelos de 33B necesitas 24 GB — una RTX 4090 o una RTX 3090 de segunda mano —, y para el 70B solo la RTX 5090 32 GB se acerca, con cuantización agresiva o descarga parcial a la CPU (el 70B en Q4 ocupa unos 43 GB según Ollama). Las tarjetas NVIDIA son la opción con menos fricción porque CUDA suele funcionar sin configuración adicional.',
           },
           {
             q: '¿La RTX 4060 Ti 16 GB es más rápida que la versión de 8 GB?',
@@ -3866,7 +3872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Vale la pena la RTX 5090 frente a la RTX 4090 para LLMs locales?',
-            a: 'Solo si necesitas específicamente más de 24 GB en una sola tarjeta, por ejemplo para acercarte más a los modelos de 70B. La RTX 5090 tiene 32 GB de VRAM frente a los 24 GB de la RTX 4090, que es el factor decisivo. Para modelos de 7B-33B, la RTX 4090 aloja los mismos modelos; con los precios de venta usados en esta guía, la RTX 5090 cuesta aproximadamente 1,5 veces una RTX 4090 nueva (~$7.100 frente a ~$4.800) y unas 2,1 veces de segunda mano (~$5.900 frente a ~$2.790), así que págala solo si los 8 GB adicionales resuelven un problema real.',
+            a: 'Solo si necesitas específicamente más de 24 GB en una sola tarjeta, por ejemplo para acercarte más a los modelos de 70B. La RTX 5090 tiene 32 GB de VRAM frente a los 24 GB de la RTX 4090, que es el factor decisivo. Para modelos de 7B-33B, la RTX 4090 aloja los mismos modelos; con los precios de venta usados en esta guía, la RTX 5090 cuesta aproximadamente 1,5 veces una RTX 4090 nueva (~$6.999 frente a ~$4.799) y unas 2,1 veces de segunda mano (~$5.900 frente a ~$2.790), así que págala solo si los 8 GB adicionales resuelven un problema real.',
           },
           {
             q: '¿Qué fuente de alimentación necesito para estas GPUs?',
@@ -3972,11 +3978,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Qual é a melhor placa de vídeo para executar LLMs locais em 2026?',
         answer:
-          'Compre primeiro pela VRAM e depois pela velocidade. Segundo os menores preços pedidos nos EUA da BuySellRAM (coletados em 10 e 11 de dezembro de 2026), uma RTX 3060 12 GB (~$375–430 nova, ~$325–360 usada) é a escolha econômica e executa qualquer modelo 7B. Uma placa de 16 GB é a escolha intermediária para modelos 14B — uma RTX 5060 Ti 16 GB (~$840 nova, ~$725 usada) ou uma RTX 4060 Ti 16 GB usada (~$650). Uma RTX 4090 24 GB executa modelos 33B, e entre as placas deste guia só a RTX 5090 32 GB (~$7.100 nova, ~$5.900 usada) chega perto do 70B, e apenas com quantização agressiva ou descarga parcial para a CPU (o 70B em Q4 tem cerca de 43 GB segundo a Ollama). Note que os preços de 2026 estão bem acima do preço de lista.',
+          'Compre primeiro pela VRAM e depois pela velocidade. Os preços novos das placas de 16 GB ou mais citadas aqui são da Tom’s Hardware (21 de dezembro de 2026); os demais são preços pedidos da BuySellRAM (10 e 11 de dezembro de 2026). Uma RTX 3060 12 GB (~$375–430 nova, ~$325–360 usada) é a escolha econômica e executa qualquer modelo 7B. Uma placa de 16 GB é a escolha intermediária para modelos 14B — uma RTX 5060 Ti 16 GB (~$829 nova, ~$725 usada) ou uma RTX 4060 Ti 16 GB usada (~$650). Uma RTX 4090 24 GB executa modelos 33B, e entre as placas deste guia só a RTX 5090 32 GB (~$6.999 nova, ~$5.900 usada) chega perto do 70B, e apenas com quantização agressiva ou descarga parcial para a CPU (o 70B em Q4 tem cerca de 43 GB segundo a Ollama). Note que os preços de 2026 estão bem acima do preço de lista.',
         bullets: [
           'Econômica: RTX 3060 12 GB, ~$375–430 nova ou ~$325–360 usada (preços pedidos), executa todo modelo 7B a ~76 tok/s (Llama 2 7B Q4_0, dado relatado por desenvolvedores)',
-          'Intermediária: RTX 5060 Ti 16 GB, ~$840 nova ou ~$725 usada ([preço de lista $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), executa modelos 14B com folga',
-          'Entusiasta: RTX 5090 32 GB, ~$7.100 nova ou ~$5.900 usada, a única placa de 32 GB aqui; o 70B (cerca de 43 GB em Q4) exige quantização agressiva ou descarga',
+          'Intermediária: RTX 5060 Ti 16 GB, ~$829 nova ou ~$725 usada ([preço de lista $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), executa modelos 14B com folga',
+          'Entusiasta: RTX 5090 32 GB, ~$6.999 nova ou ~$5.900 usada, a única placa de 32 GB aqui; o 70B (cerca de 43 GB em Q4) exige quantização agressiva ou descarga',
           'Segundo a BuySellRAM, os preços pedidos nos EUA estavam em cerca de 3,55 vezes o preço de lista na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti e na RTX 5070 Ti — compare novas e usadas antes de comprar',
         ],
         updatedDate: '2026-12',
@@ -3989,7 +3995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Tabela comparativa de GPUs', anchor: '#comparison-table' },
       { label: 'Qual GPU você deve comprar?', anchor: '#which-gpu' },
       { label: 'Faixa econômica ($325–430)', anchor: '#budget-tier' },
-      { label: 'Faixa intermediária ($650–840)', anchor: '#mid-tier' },
+      { label: 'Faixa intermediária ($650–830)', anchor: '#mid-tier' },
       { label: 'Faixa alta ($1.100–2.000)', anchor: '#high-tier' },
       { label: 'Faixa entusiasta ($2.800+)', anchor: '#enthusiast-tier' },
       { label: 'Requisitos de GPU: quanta VRAM você precisa?', anchor: '#vram-needs' },
@@ -4007,11 +4013,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**A VRAM é a restrição determinante.** Um modelo que não cabe na VRAM falha ou fica lento demais. Escolha a faixa conforme o seu modelo e depois otimize a velocidade dentro dela.',
-          '**Os preços dispararam em 2026.** Segundo a BuySellRAM, os menores preços pedidos em varejistas dos EUA estavam em cerca de 3,55 vezes o preço de lista na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti 16 GB e na RTX 5070 Ti. Os fatores citados incluem o fornecimento de DRAM/GDDR7, a demanda de data centers de IA e mudanças de produção noticiadas; as fontes divergem sobre quanto cada um contribui. Uma RTX 5090 aparece por ~$7.100 nova, não pelo preço de lançamento de $1.999, depois de um pico em outubro. Trate os preços aqui como um retrato do momento — são preços pedidos nos EUA coletados em 10 e 11 de dezembro de 2026, a PromptQuorum não os verificou, e os anúncios de usadas ficam abaixo das novas na maioria das placas — e compare novas e usadas antes de comprar.',
+          '**Os preços dispararam em 2026.** Segundo a BuySellRAM, os menores preços pedidos em varejistas dos EUA estavam em cerca de 3,55 vezes o preço de lista na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti 16 GB e na RTX 5070 Ti. Os fatores citados incluem o fornecimento de DRAM/GDDR7, a demanda de data centers de IA e mudanças de produção noticiadas; as fontes divergem sobre quanto cada um contribui. Uma RTX 5090 aparece por ~$6.999 nova, não pelo preço de lançamento de $1.999. Trate os preços aqui como um retrato do momento — fora os preços novos citados abaixo, são preços pedidos nos EUA coletados em 10 e 11 de dezembro de 2026, a PromptQuorum não verificou nenhum deles, e os anúncios de usadas ficam abaixo das novas na maioria das placas — e compare novas e usadas antes de comprar. Os preços novos das RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 e RTX 5090 são da [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), em 21 de dezembro de 2026.',
           '**Escolha econômica: NVIDIA RTX 3060 12 GB** (~$375–430 nova, ~$325–360 usada pedida) — executa qualquer modelo 7B (~76 tok/s em Llama 2 7B Q4_0, dado relatado por desenvolvedores) e a maioria dos modelos 13B em Q4.',
-          '**Escolha intermediária: NVIDIA RTX 5060 Ti 16 GB** (~$840 nova, ~$725 usada pedida) — 16 GB de VRAM lida com modelos 14B com margem de contexto, e sua largura de banda de memória de 448 GB/s (~91 tok/s, dado relatado por desenvolvedores) é maior que os 288 GB/s da RTX 4060 Ti 16 GB mais antiga (~64 tok/s na versão de 8 GB, dado relatado por desenvolvedores). Uma RTX 4060 Ti 16 GB usada é pedida por cerca de $650; a BuySellRAM não encontrou anúncio de varejista para ela, então o preço novo de ~$800 é um preço pedido em um mercado de revenda.',
-          '**Escolha de alta faixa: NVIDIA RTX 4080 Super 16 GB** (~$1.977 nova, ~$1.150 usada pedida) — a placa nova de 16 GB de maior preço aqui (~148 tok/s, dado relatado por desenvolvedores). A RTX 5070 Ti (~$1.500 nova) e a RTX 4070 Ti Super (~$1.599 nova, ~$1.100 usada) custam menos novas e podem ter melhor custo-benefício; a RTX 5070 Ti é mais rápida nas mesmas medições de desenvolvedores (~177 tok/s).',
-          '**Escolha entusiasta: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — a RTX 4090 (~$4.800 nova, ~$2.790 usada pedida) executa modelos 33B, e uma RTX 3090 24 GB usada (~$1.600–1.700 pedida, fora das dez placas comparadas aqui) oferece os mesmos 24 GB por menos; entre as placas deste guia, só a RTX 5090 (~$7.100 nova, ~$5.900 usada) chega perto do 70B, e apenas com quantização agressiva ou descarga parcial para a CPU (o 70B em Q4 tem cerca de 43 GB segundo a Ollama).',
+          '**Escolha intermediária: NVIDIA RTX 5060 Ti 16 GB** (~$829 nova, ~$725 usada pedida) — 16 GB de VRAM lida com modelos 14B com margem de contexto, e sua largura de banda de memória de 448 GB/s (~91 tok/s, dado relatado por desenvolvedores) é maior que os 288 GB/s da RTX 4060 Ti 16 GB mais antiga (~64 tok/s na versão de 8 GB, dado relatado por desenvolvedores). Uma RTX 4060 Ti 16 GB usada é pedida por cerca de $650; a BuySellRAM não encontrou anúncio de varejista para ela, então o preço novo de ~$800 é um preço pedido em um mercado de revenda.',
+          '**Escolha de alta faixa: NVIDIA RTX 4080 Super 16 GB** (~$1.977 nova, ~$1.150 usada pedida) — a placa nova de 16 GB de maior preço aqui (~148 tok/s, dado relatado por desenvolvedores). A RTX 5070 Ti (~$1.399 nova) e a RTX 4070 Ti Super (~$1.499 nova, ~$1.100 usada) custam menos novas e podem ter melhor custo-benefício; a RTX 5070 Ti é mais rápida nas mesmas medições de desenvolvedores (~177 tok/s).',
+          '**Escolha entusiasta: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — a RTX 4090 (~$4.799 nova, ~$2.790 usada pedida) executa modelos 33B, e uma RTX 3090 24 GB usada (~$1.600–1.700 pedida, fora das dez placas comparadas aqui) oferece os mesmos 24 GB por menos; entre as placas deste guia, só a RTX 5090 (~$6.999 nova, ~$5.900 usada) chega perto do 70B, e apenas com quantização agressiva ou descarga parcial para a CPU (o 70B em Q4 tem cerca de 43 GB segundo a Ollama).',
           '**A AMD é viável, mas gera mais atrito.** A RX 6700 XT (12 GB) e a RX 7800 XT (16 GB) oferecem VRAM a preços competitivos, mas o tempo de configuração do ROCm varia conforme a distribuição e a placa.',
           '**O consumo de energia escala com a faixa.** Uma RTX 3060 consome 170 W; uma RTX 5090 tem TGP de 575 W, e a [NVIDIA indica](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 1000 W de potência de sistema exigida (configuração com Ryzen 9 9950X) e 850 W como mínimo no seu verificador de fontes. Inclua a fonte de alimentação no orçamento junto com a placa.',
         ],
@@ -4021,7 +4027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fatos rápidos',
         items: [
           '**Faixa econômica ($325–430):** RTX 3060 12 GB ou RX 6700 XT 12 GB — executa modelos 7B e a maioria dos 13B.',
-          '**Faixa intermediária ($650–840):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB ou RX 7800 XT 16 GB — executa modelos 14B com conforto.',
+          '**Faixa intermediária ($650–830):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB ou RX 7800 XT 16 GB — executa modelos 14B com conforto.',
           '**Faixa alta ($1.100–2.000):** RTX 4080 Super, RTX 5070 Ti ou RTX 4070 Ti Super, todas de 16 GB — inferência 14B rápida, trabalho leve com 22B.',
           '**Faixa entusiasta ($2.800+):** RTX 4090 24 GB ou RTX 5090 32 GB — modelos 33B, e 70B só com quantização agressiva ou descarga parcial para a CPU na 5090.',
           '**Regra geral de VRAM em Q4_K_M:** aproximadamente 0,6 GB por bilhão de parâmetros, mais 2–4 GB para contexto e ferramentas.',
@@ -4034,7 +4040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Escolha do editor (16 GB premium): RTX 4080 Super',
         highlight: true,
         content:
-          '**Para compradores que querem uma placa premium de 16 GB, a NVIDIA RTX 4080 Super 16 GB é a escolha do editor — uma escolha para uma configuração premium de 16 GB, não por custo-benefício.** Seus 16 GB de VRAM lidam com qualquer modelo 14B com margem de contexto, ela alcança cerca de 148 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores), e a ~$1.977 nova é a placa nova de 16 GB de maior preço aqui; seu preço pedido usada, ~$1.150, é bem menor. A RTX 5070 Ti (~$1.500 nova, ~$1.275 usada, ~177 tok/s) e a RTX 4070 Ti Super (~$1.599 nova, ~$1.100 usada, ~132 tok/s) podem ter melhor custo-benefício; a RTX 5070 Ti é mais rápida nas mesmas medições de desenvolvedores. Se o seu orçamento está fixado abaixo de $850, a RTX 5060 Ti 16 GB é a escolha de custo-benefício. Gaste mais só se precisar especificamente de modelos 33B ou 70B.',
+          '**Para compradores que querem uma placa premium de 16 GB, a NVIDIA RTX 4080 Super 16 GB é a escolha do editor — uma escolha para uma configuração premium de 16 GB, não por custo-benefício.** Seus 16 GB de VRAM lidam com qualquer modelo 14B com margem de contexto, ela alcança cerca de 148 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores), e a ~$1.977 nova é a placa nova de 16 GB de maior preço aqui; seu preço pedido usada, ~$1.150, é bem menor. A RTX 5070 Ti (~$1.399 nova, ~$1.275 usada, ~177 tok/s) e a RTX 4070 Ti Super (~$1.499 nova, ~$1.100 usada, ~132 tok/s) podem ter melhor custo-benefício; a RTX 5070 Ti é mais rápida nas mesmas medições de desenvolvedores. Se o seu orçamento está fixado abaixo de $850, a RTX 5060 Ti 16 GB é a escolha de custo-benefício. Gaste mais só se precisar especificamente de modelos 33B ou 70B.',
         callouts: [
           {
             type: 'note',
@@ -4062,7 +4068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'Como as dez GPUs se comparam para LLMs locais em 2026',
         content:
-          'As cifras de VRAM e consumo de energia são especificações do fabricante. As velocidades marcadas «relatado» são resultados do llama-bench relatados por desenvolvedores (Llama 2 7B Q4_0, CUDA) do placar do llama.cpp vinculado em Fontes; as entradas vêm de usuários e builds diferentes e a PromptQuorum não as mediu novamente. O valor da RTX 4060 Ti 16 GB é o resultado da placa de 8 GB (mesmo chip de GPU e 288 GB/s de largura de banda de memória). A RX 6700 XT e a RX 7800 XT não têm resultado ali, então suas velocidades são estimativas aproximadas (est.) escaladas a partir da largura de banda de memória em relação aos resultados medidos. Os preços são os menores preços pedidos nos EUA dos dados da BuySellRAM vinculados (coletados em 10 e 11 de dezembro de 2026); onde a BuySellRAM não informa preço de varejista (RTX 3060, porque só coleta preços de varejistas para as RTX 40 e RTX 50; RTX 4060 Ti 16 GB, em que não encontrou anúncio de varejista), o preço novo é um preço pedido em um mercado de revenda. Segundo a BuySellRAM, os preços pedidos em varejistas estavam em cerca de 3,55 vezes o preço de lista na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti e na RTX 5070 Ti, então confira novamente antes de comprar (veja a data de atualização da página). A página vinculada de GPUs econômicas usa preços de anúncios vendidos da InsiderLLM (por exemplo, $310–350 usada para a RTX 3060 12 GB, de 17 a 26 de novembro de 2026) em vez destes preços pedidos, então os números diferem entre as duas páginas.',
+          'As cifras de VRAM e consumo de energia são especificações do fabricante. As velocidades marcadas «relatado» são resultados do llama-bench relatados por desenvolvedores (Llama 2 7B Q4_0, CUDA) do placar do llama.cpp vinculado em Fontes; as entradas vêm de usuários e builds diferentes e a PromptQuorum não as mediu novamente. O valor da RTX 4060 Ti 16 GB é o resultado da placa de 8 GB (mesmo chip de GPU e 288 GB/s de largura de banda de memória). A RX 6700 XT e a RX 7800 XT não têm resultado ali, então suas velocidades são estimativas aproximadas (est.) escaladas a partir da largura de banda de memória em relação aos resultados medidos. Os preços são os menores preços pedidos nos EUA dos dados da BuySellRAM vinculados (coletados em 10 e 11 de dezembro de 2026); onde a BuySellRAM não informa preço de varejista (RTX 3060, porque só coleta preços de varejistas para as RTX 40 e RTX 50; RTX 4060 Ti 16 GB, em que não encontrou anúncio de varejista), o preço novo é um preço pedido em um mercado de revenda. Segundo a BuySellRAM, os preços pedidos em varejistas estavam em cerca de 3,55 vezes o preço de lista na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti e na RTX 5070 Ti, então confira novamente antes de comprar (veja a data de atualização da página). A página vinculada de GPUs econômicas usa preços de anúncios vendidos da InsiderLLM (por exemplo, $310–350 usada para a RTX 3060 12 GB, de 17 a 26 de novembro de 2026) em vez destes preços pedidos, então os números diferem entre as duas páginas. Os preços novos das RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 e RTX 5090 são da [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), em 21 de dezembro de 2026.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4104,7 +4110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Velocidade (7B Q4)': '~91 tok/s (relatado)',
             'Consumo': '180 W',
-            'Preço (EUA, 2026)': '$840 nova / $725 usada',
+            'Preço (EUA, 2026)': '$829 nova / $725 usada',
             'Melhor para': 'Faixa intermediária — 14B, geração atual',
           },
           {
@@ -4120,7 +4126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Velocidade (7B Q4)': '~132 tok/s (relatado)',
             'Consumo': '285 W',
-            'Preço (EUA, 2026)': '$1.599 nova / $1.100 usada',
+            'Preço (EUA, 2026)': '$1.499 nova / $1.100 usada',
             'Melhor para': 'Rápida em 14B, menor consumo de energia',
           },
           {
@@ -4128,7 +4134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'Velocidade (7B Q4)': '~177 tok/s (relatado)',
             'Consumo': '300 W',
-            'Preço (EUA, 2026)': '$1.500 nova / $1.275 usada',
+            'Preço (EUA, 2026)': '$1.399 nova / $1.275 usada',
             'Melhor para': 'Rápida em 14B, 16 GB com bom custo-benefício',
           },
           {
@@ -4144,7 +4150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 GB',
             'Velocidade (7B Q4)': '~186 tok/s (relatado)',
             'Consumo': '450 W',
-            'Preço (EUA, 2026)': '$4.800 nova / $2.790 usada',
+            'Preço (EUA, 2026)': '$4.799 nova / $2.790 usada',
             'Melhor para': 'Modelos 33B, GPU dupla para 70B',
           },
           {
@@ -4152,7 +4158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 GB',
             'Velocidade (7B Q4)': '~290 tok/s (relatado)',
             'Consumo': '575 W',
-            'Preço (EUA, 2026)': '$7.100 nova / $5.900 usada',
+            'Preço (EUA, 2026)': '$6.999 nova / $5.900 usada',
             'Melhor para': '70B apenas com quantização agressiva ou offload',
           },
         ],
@@ -4216,11 +4222,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: 'Faixa intermediária ($650–840): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB e RX 7800 XT',
+        title: 'Faixa intermediária ($650–830): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB e RX 7800 XT',
         content:
           '**A faixa intermediária existe por um único motivo: 16 GB de VRAM comportam modelos 14B que as placas de 12 GB não conseguem acomodar com contexto utilizável.** Se modelos da classe 14B são o seu alvo, esta é a faixa mais barata que os executa bem. A RTX 5060 Ti 16 GB é a escolha da geração atual; com os preços pedidos usados neste guia, a RTX 4060 Ti 16 GB mais antiga é mais barata usada (~$650 contra ~$725), e seu preço novo de ~$800 é um preço de revenda sem anúncio de varejista, então as duas ficam próximas.',
         items: [
-          '**RTX 5060 Ti 16 GB (~$840 nova / ~$725 usada pedida, preço de lista $429):** 16 GB GDDR7, 180 W, 448 GB/s de largura de banda de memória. A PromptQuorum não a testou para este guia; o placar do llama.cpp indica cerca de 91 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). Executa com conforto modelos da classe Qwen3 14B. Segundo a BuySellRAM, seu preço pedido em varejistas estava em cerca de 1,96 vezes o preço de lista.',
+          '**RTX 5060 Ti 16 GB (~$829 nova / ~$725 usada pedida, preço de lista $429):** 16 GB GDDR7, 180 W, 448 GB/s de largura de banda de memória. A PromptQuorum não a testou para este guia; o placar do llama.cpp indica cerca de 91 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). Executa com conforto modelos da classe Qwen3 14B. Segundo a BuySellRAM, seu preço pedido em varejistas estava em cerca de 1,96 vezes o preço de lista.',
           '**RTX 4060 Ti 16 GB (~$800 nova / ~$650 usada pedida):** 16 GB de VRAM, 165 W, cerca de 64 tok/s em modelos 7B (o valor do placar do llama.cpp para a placa de 8 GB, dado relatado por desenvolvedores). Usa o mesmo chip de GPU e os mesmos 288 GB/s de largura de banda de memória da RTX 4060 Ti de 8 GB, então a velocidade por token é parecida — a versão de 16 GB compra capacidade, não velocidade bruta. Usada, é pedida por cerca de $75 a menos que a RTX 5060 Ti 16 GB (~$650 contra ~$725); a BuySellRAM não encontrou anúncio de varejista para ela, então o preço novo de ~$800 é um preço pedido em um mercado de revenda.',
           '**RX 7800 XT (preço AMD: consulte as listagens atuais; os dados da BuySellRAM cobrem só NVIDIA):** 16 GB de VRAM, 263 W. Não a medimos para este guia; espere cerca de 90–115 tok/s em 7B Q4 (estimativa aproximada escalada da largura de banda de memória, não medida), com a configuração AMD ROCm como contrapartida.',
           '**Por que comprar nesta faixa:** você quer modelos 14B, quer baixo consumo de energia (RTX 4060 Ti) ou quer 16 GB ao menor preço possível.',
@@ -4229,7 +4235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'A RTX 4060 Ti 16 GB é uma melhoria de capacidade, não de velocidade, em relação à versão de 8 GB — compre-a porque precisa acomodar modelos 14B, não porque espera mais tokens por segundo. A RTX 5060 Ti 16 GB é a opção mais rápida e, com os preços pedidos usados neste guia, custa um pouco mais (~$840 contra ~$800 nova, ~$725 contra ~$650 usada).',
+            text: 'A RTX 4060 Ti 16 GB é uma melhoria de capacidade, não de velocidade, em relação à versão de 8 GB — compre-a porque precisa acomodar modelos 14B, não porque espera mais tokens por segundo. A RTX 5060 Ti 16 GB é a opção mais rápida e, com os preços pedidos usados neste guia, custa um pouco mais (~$829 contra ~$800 nova, ~$725 contra ~$650 usada).',
           },
         ],
         affiliateLinks: [
@@ -4237,7 +4243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'Ver preço da RTX 5060 Ti 16GB na Amazon',
           },
           {
@@ -4261,9 +4267,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A faixa alta mantém 16 GB de VRAM, mas adiciona a velocidade que torna os modelos 7B–14B instantâneos e os modelos 22B utilizáveis.** As três placas acomodam os mesmos modelos que a faixa intermediária — você está pagando por tokens por segundo, não por capacidade. O aumento de 2026 ampliou a lacuna entre esta faixa e a intermediária.',
         items: [
-          '**RTX 4080 Super 16 GB (~$1.977 nova / ~$1.150 usada pedida):** 16 GB de VRAM, 320 W, cerca de 148 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). A escolha do editor como opção premium de 16 GB — a placa nova de maior preço aqui, com um prêmio de cerca de $380–480 sobre as duas placas abaixo, e mais lenta que a RTX 5070 Ti nos mesmos testes; usada, seu preço pedido fica abaixo do de uma RTX 5070 Ti usada.',
-          '**RTX 5070 Ti 16 GB (~$1.500 nova / ~$1.275 usada pedida, [$749 de preço de lista](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s de largura de banda de memória. Não testada para este guia; o placar do llama.cpp indica cerca de 177 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores).',
-          '**RTX 4070 Ti Super 16 GB (~$1.599 nova / ~$1.100 usada pedida):** 16 GB de VRAM, 285 W, cerca de 132 tok/s (dado relatado por desenvolvedores). O menor preço de usada desta faixa e o menor consumo das três; nova, custa mais que a RTX 5070 Ti.',
+          '**RTX 4080 Super 16 GB (~$1.977 nova / ~$1.150 usada pedida):** 16 GB de VRAM, 320 W, cerca de 148 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). A escolha do editor como opção premium de 16 GB — a placa nova de maior preço aqui, com um prêmio de cerca de $480–580 sobre as duas placas abaixo, e mais lenta que a RTX 5070 Ti nos mesmos testes; usada, seu preço pedido fica abaixo do de uma RTX 5070 Ti usada.',
+          '**RTX 5070 Ti 16 GB (~$1.399 nova / ~$1.275 usada pedida, [$749 de preço de lista](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** 16 GB GDDR7, 300 W, 896 GB/s de largura de banda de memória. Não testada para este guia; o placar do llama.cpp indica cerca de 177 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores).',
+          '**RTX 4070 Ti Super 16 GB (~$1.499 nova / ~$1.100 usada pedida):** 16 GB de VRAM, 285 W, cerca de 132 tok/s (dado relatado por desenvolvedores). O menor preço de usada desta faixa e o menor consumo das três; nova, custa mais que a RTX 5070 Ti.',
           '**Por que comprar nesta faixa:** você executa modelos 14B constantemente e os quer instantâneos, ou faz trabalho leve de 22B e quer margem.',
           '**Por que pular esta faixa:** se você precisa de modelos 33B ou 70B, nenhuma placa de 16 GB os acomodará — passe para a faixa entusiasta em vez de gastar demais aqui.',
         ],
@@ -4285,14 +4291,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'Ver preço da RTX 5070 Ti na Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'Ver preço do RTX 4070 Ti Super na Amazon',
           },
         ],
@@ -4303,8 +4309,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A faixa entusiasta é a única que executa modelos acima de 22B — e, entre as placas deste guia, só a RTX 5090 32 GB chega perto de um modelo 70B: o 70B em Q4 tem cerca de 43 GB segundo a Ollama, então até ela exige quantização agressiva ou descarga parcial para a CPU.** Compre aqui pela capacidade de VRAM, não pela velocidade; a velocidade é um efeito colateral. O aumento de 2026 atingiu a RTX 5090 com mais força, então os preços se movem semana a semana.',
         items: [
-          '**RTX 4090 24 GB (~$4.800 nova / ~$2.790 usada pedida):** 24 GB de VRAM, 450 W, cerca de 186 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). Comporta modelos 33B em Q4, com pouca folga. O estoque de RTX 4090 novas é escasso: a BuySellRAM indica ~$3.358 para uma placa nova em um mercado de revenda contra ~$4.800 em varejistas, e o preço pedido usada é o menor dos três.',
-          '**RTX 5090 32 GB (~$7.100 nova / ~$5.900 usada pedida, preço de lista $1.999):** 32 GB de VRAM GDDR7, 575 W, cerca de 290 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). A capacidade de 32 GB é o destaque — é a única placa deste guia com 32 GB, embora um modelo 70B em Q4 tenha cerca de 43 GB segundo a Ollama e, portanto, ainda exija quantização agressiva ou descarga parcial para a CPU. Segundo a BuySellRAM, a mediana do menor preço novo caiu de ~$9.344 em outubro para ~$7.200 em dezembro (cerca de 23% a menos), mas ficou cerca de 60% acima de agosto, e o preço pedido usada fica abaixo do novo.',
+          '**RTX 4090 24 GB (~$4.799 nova / ~$2.790 usada pedida):** 24 GB de VRAM, 450 W, cerca de 186 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). Comporta modelos 33B em Q4, com pouca folga. O estoque de RTX 4090 novas é escasso: a BuySellRAM indica ~$3.358 para uma placa nova em um mercado de revenda contra ~$4.800 em varejistas, e o preço pedido usada é o menor dos três.',
+          '**RTX 5090 32 GB (~$6.999 nova / ~$5.900 usada pedida, preço de lista $1.999):** 32 GB de VRAM GDDR7, 575 W, cerca de 290 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). A capacidade de 32 GB é o destaque — é a única placa deste guia com 32 GB, embora um modelo 70B em Q4 tenha cerca de 43 GB segundo a Ollama e, portanto, ainda exija quantização agressiva ou descarga parcial para a CPU. Segundo a BuySellRAM, a mediana do menor preço novo caiu de ~$9.344 em outubro para ~$7.200 em dezembro (cerca de 23% a menos), mas ficou cerca de 60% acima de agosto, e o preço pedido usada fica abaixo do novo.',
           '**RTX 3090 24 GB usada (~$1.600–1.700 pedida; não é uma das dez placas comparadas acima):** 24 GB GDDR6X, 350 W de potência da placa de vídeo, 750 W de potência do sistema exigida segundo a NVIDIA e cerca de 158 tok/s em Llama 2 7B Q4_0 (dado relatado por desenvolvedores). Oferece os mesmos 24 GB da RTX 4090 por cerca de 40% menos com esses preços pedidos (~$1.600–1.700 contra ~$2.790). Duas RTX 3090 usadas somam 48 GB por cerca de $3.190–3.400, mas a PromptQuorum não testou configurações com várias GPUs, e uma placa usada traz risco de condição, então prefira vendedores com devolução.',
           '**Por que comprar nesta faixa:** você precisa de modelos 33B ou 70B, executa inferência em lote, ou quer uma placa que não precise ser substituída por anos.',
           '**Por que pular esta faixa:** para modelos 7B-14B ela é exagerada — a faixa alta entrega respostas instantâneas nesses tamanhos por cerca de $1.100–2.000 em vez de $2.800+, a 285–320 W em vez de 450–575 W.',
@@ -4316,7 +4322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Com o preço pedido usada de ~$2.790 por RTX 4090 (BuySellRAM), um par custa cerca de $5.580, aproximadamente o mesmo que uma única RTX 5090 usada (~$5.900; ~$7.100 nova). Uma única RTX 5090 é mais simples de instalar, mas seus 32 GB não comportam um modelo 70B em Q4 (cerca de 43 GB), então exige descarga parcial para a CPU ou quantização mais forte; duas placas de 24 GB o comportam.',
+            text: 'Com o preço pedido usada de ~$2.790 por RTX 4090 (BuySellRAM), um par custa cerca de $5.580, aproximadamente o mesmo que uma única RTX 5090 usada (~$5.900; ~$6.999 nova). Uma única RTX 5090 é mais simples de instalar, mas seus 32 GB não comportam um modelo 70B em Q4 (cerca de 43 GB), então exige descarga parcial para a CPU ou quantização mais forte; duas placas de 24 GB o comportam.',
           },
         ],
         affiliateLinks: [
@@ -4324,14 +4330,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'Ver preço da RTX 4090 na Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'Ver preço da RTX 5090 na Amazon',
           },
         ],
@@ -4428,28 +4434,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: 'GPUs para LLMs locais (EUA)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs na Amazon EUA',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'GPUs para LLMs locais (Alemanha)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs na Amazon.de',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: 'GPUs para LLMs locais (França)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs na Amazon.fr',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: 'GPUs para LLMs locais (Japão)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Ver GPUs na Amazon.co.jp',
           },
         ],
@@ -4476,7 +4482,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Especificações NVIDIA GeForce RTX Série 40](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — Cifras oficiais de capacidade de VRAM e consumo (TGP) para a RTX 4060 Ti, 4070 Ti Super, 4080 Super e 4090.',
           '[Especificações NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — Cifras oficiais da RTX 5090: 32 GB de VRAM GDDR7, 575 W de TGP, 1000 W de potência de sistema exigida (configuração com Ryzen 9 9950X) e 850 W como mínimo no verificador de fontes.',
-          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — menores preços pedidos nos EUA, novas e usadas, coletados em 10 e 11 de dezembro de 2026 (lida em 23 de dezembro de 2026), com comparações de agosto e outubro, usados para os preços deste guia (preços pedidos, não vendas concluídas).',
+          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — menores preços pedidos nos EUA, novas e usadas, coletados em 10 e 11 de dezembro de 2026 (lida em 23 de dezembro de 2026), com comparações de agosto e outubro, usados para os preços de usadas e os demais preços novos deste guia (preços pedidos, não vendas concluídas).',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — preços novos das RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090 e RTX 5090, em 21 de dezembro de 2026.',
           '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — faixas de preços de varejistas e de vendas concluídas para RTX 3090, RTX 4090 e RTX 5090 usadas (atualizado em 2026-11-27, lido em 23 de dezembro de 2026), usadas como conferência; o [artigo anterior da InsiderLLM sobre a alta de preços](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (atualizado em 2026-11-27) é citado na seção de preços.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — 24 GB GDDR6X, 350 W de potência da placa de vídeo e 750 W de potência do sistema exigida para a RTX 3090 (lido em 23 de dezembro de 2026).',
           '[Kakaku.com](https://kakaku.com/) — menores preços listados em ienes para as placas de vídeo citadas na entrada do Japão (lido em 23 de dezembro de 2026; estoque das lojas não verificado).',
@@ -4501,7 +4508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Por que os preços de GPU estão tão altos em 2026?',
-            a: 'Nenhuma causa única está estabelecida. Os fatores citados incluem o fornecimento de DRAM/GDDR7, a demanda de data centers de IA e mudanças de produção noticiadas, e as fontes (InsiderLLM e BuySellRAM) não dão o mesmo relato: a InsiderLLM aponta uma escassez de memória GDDR7 e a prioridade da NVIDIA para a IA de data centers, enquanto a BuySellRAM observa que os custos de memória e os cortes de fornecimento noticiados deveriam elevar o preço da RTX 5090, vê que ele caiu mesmo assim e interpreta isso como recuo dos compradores. Nos dados da BuySellRAM de dezembro de 2026, as placas eram vendidas bem acima do preço de lista original — cerca de 3,55 vezes na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti e na RTX 5070 Ti. Uma RTX 5090 foi lançada a $1.999, mas aparece perto de $7.100 nova. Nesses dados, os anúncios de usadas ficavam abaixo das novas na maioria das placas.',
+            a: 'Nenhuma causa única está estabelecida. Os fatores citados incluem o fornecimento de DRAM/GDDR7, a demanda de data centers de IA e mudanças de produção noticiadas, e as fontes (InsiderLLM e BuySellRAM) não dão o mesmo relato: a InsiderLLM aponta uma escassez de memória GDDR7 e a prioridade da NVIDIA para a IA de data centers, enquanto a BuySellRAM observa que os custos de memória e os cortes de fornecimento noticiados deveriam elevar o preço da RTX 5090, vê que ele caiu mesmo assim e interpreta isso como recuo dos compradores. Nos dados da BuySellRAM de dezembro de 2026, as placas eram vendidas bem acima do preço de lista original — cerca de 3,55 vezes na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti e na RTX 5070 Ti. Nesses dados, os anúncios de usadas ficavam abaixo das novas na maioria das placas. À parte, a Tom’s Hardware listava uma RTX 5090 nova a US$ 6.999 em 21 de dezembro de 2026, contra um preço de lançamento de US$ 1.999.',
           },
           {
             q: 'Quais são os requisitos de GPU para executar um LLM local?',
@@ -4509,7 +4516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual placa de vídeo é a melhor para LLMs locais?',
-            a: 'A melhor placa de vídeo para LLMs locais é a que tem VRAM suficiente para o seu modelo-alvo dentro do orçamento. Para modelos 7B, uma RTX 3060 12 GB (~$375–430 nova) basta. Para modelos 14B, uma RTX 5060 Ti 16 GB (~$840 nova) ou uma RTX 4060 Ti 16 GB usada (~$650) é a escolha intermediária. Para modelos 33B você precisa de 24 GB — uma RTX 4090 ou uma RTX 3090 usada —, e para o 70B só a RTX 5090 32 GB chega perto, com quantização agressiva ou descarga parcial para a CPU (o 70B em Q4 tem cerca de 43 GB segundo a Ollama). As placas NVIDIA são a opção de menor atrito porque o CUDA costuma funcionar sem configuração extra.',
+            a: 'A melhor placa de vídeo para LLMs locais é a que tem VRAM suficiente para o seu modelo-alvo dentro do orçamento. Para modelos 7B, uma RTX 3060 12 GB (~$375–430 nova) basta. Para modelos 14B, uma RTX 5060 Ti 16 GB (~$829 nova) ou uma RTX 4060 Ti 16 GB usada (~$650) é a escolha intermediária. Para modelos 33B você precisa de 24 GB — uma RTX 4090 ou uma RTX 3090 usada —, e para o 70B só a RTX 5090 32 GB chega perto, com quantização agressiva ou descarga parcial para a CPU (o 70B em Q4 tem cerca de 43 GB segundo a Ollama). As placas NVIDIA são a opção de menor atrito porque o CUDA costuma funcionar sem configuração extra.',
           },
           {
             q: 'A RTX 4060 Ti 16 GB é mais rápida que a versão de 8 GB?',
@@ -4525,7 +4532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'A RTX 5090 vale a pena em relação à RTX 4090 para LLMs locais?',
-            a: 'Só se você precisar especificamente de mais de 24 GB em uma única placa, por exemplo para chegar mais perto de modelos 70B. A RTX 5090 tem 32 GB de VRAM contra os 24 GB da RTX 4090, que é o fator decisivo. Para modelos 7B-33B, a RTX 4090 acomoda os mesmos modelos; com os preços pedidos usados neste guia, a RTX 5090 custa cerca de 1,5 vez uma RTX 4090 nova (~$7.100 contra ~$4.800) e cerca de 2,1 vezes usada (~$5.900 contra ~$2.790), então pague por ela só se os 8 GB extras resolverem um problema real.',
+            a: 'Só se você precisar especificamente de mais de 24 GB em uma única placa, por exemplo para chegar mais perto de modelos 70B. A RTX 5090 tem 32 GB de VRAM contra os 24 GB da RTX 4090, que é o fator decisivo. Para modelos 7B-33B, a RTX 4090 acomoda os mesmos modelos; com os preços pedidos usados neste guia, a RTX 5090 custa cerca de 1,5 vez uma RTX 4090 nova (~$6.999 contra ~$4.799) e cerca de 2,1 vezes usada (~$5.900 contra ~$2.790), então pague por ela só se os 8 GB extras resolverem um problema real.',
           },
           {
             q: 'Qual fonte de alimentação preciso para essas GPUs?',
@@ -4631,11 +4638,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'ما أفضل بطاقة رسومات لتشغيل النماذج اللغوية المحلية في 2026؟',
         answer:
-          'اشترِ بحسب VRAM أولاً ثم السرعة. بحسب أدنى أسعار العرض الأمريكية من BuySellRAM (جُمعت في 10 و11 ديسمبر 2026)، تُعد RTX 3060 12 GB (نحو 375-430 دولاراً جديدة، ونحو 325-360 دولاراً مستعملة) الخيار الاقتصادي وتشغّل أي نموذج 7B. والبطاقة 16 جيجابايت هي الخيار المتوسط لنماذج 14B — RTX 5060 Ti 16 GB (نحو 840 دولاراً جديدة، ونحو 725 دولاراً مستعملة) أو RTX 4060 Ti 16 GB مستعملة (نحو 650 دولاراً). وتشغّل RTX 4090 24 GB نماذج 33B، ومن بطاقات هذا الدليل لا تقترب من 70B إلا RTX 5090 32 GB (نحو 7100 دولار جديدة، ونحو 5900 دولار مستعملة)، وذلك فقط بتكمية عدوانية أو نقل جزئي إلى المعالج (نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama). لاحظ أن أسعار 2026 أعلى بكثير من سعر الإطلاق.',
+          'اشترِ بحسب VRAM أولاً ثم السرعة. أسعار الجديد للبطاقات المذكورة هنا من 16 جيجابايت فأكثر هي من Tom’s Hardware بتاريخ 21 ديسمبر 2026، أما بقية الأسعار فهي أسعار عرض من BuySellRAM (10 و11 ديسمبر 2026). تُعد RTX 3060 12 GB (نحو 375-430 دولاراً جديدة، ونحو 325-360 دولاراً مستعملة) الخيار الاقتصادي وتشغّل أي نموذج 7B. والبطاقة 16 جيجابايت هي الخيار المتوسط لنماذج 14B — RTX 5060 Ti 16 GB (نحو 829 دولاراً جديدة، ونحو 725 دولاراً مستعملة) أو RTX 4060 Ti 16 GB مستعملة (نحو 650 دولاراً). وتشغّل RTX 4090 24 GB نماذج 33B، ومن بطاقات هذا الدليل لا تقترب من 70B إلا RTX 5090 32 GB (نحو 6999 دولار جديدة، ونحو 5900 دولار مستعملة)، وذلك فقط بتكمية عدوانية أو نقل جزئي إلى المعالج (نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama). لاحظ أن أسعار 2026 أعلى بكثير من سعر الإطلاق.',
         bullets: [
           'اقتصادي: RTX 3060 12 GB، نحو 375-430 دولاراً جديدة أو نحو 325-360 دولاراً مستعملة (أسعار عرض)، تشغّل كل نموذج 7B بنحو 76 رمز/ثانية (Llama 2 7B Q4_0، مُبلَّغ من مطوّرين)',
-          'متوسط: RTX 5060 Ti 16 GB، نحو 840 دولاراً جديدة أو نحو 725 دولاراً مستعملة ([سعر الإطلاق 429 دولاراً](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299))، تشغّل نماذج 14B بهامش مريح',
-          'للمتحمسين: RTX 5090 32 GB، نحو 7100 دولار جديدة أو نحو 5900 دولار مستعملة، وهي البطاقة الوحيدة بسعة 32 جيجابايت هنا؛ ونموذج 70B (نحو 43 جيجابايت بـQ4) يتطلب تكمية عدوانية أو نقلاً جزئياً',
+          'متوسط: RTX 5060 Ti 16 GB، نحو 829 دولاراً جديدة أو نحو 725 دولاراً مستعملة ([سعر الإطلاق 429 دولاراً](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299))، تشغّل نماذج 14B بهامش مريح',
+          'للمتحمسين: RTX 5090 32 GB، نحو 6999 دولار جديدة أو نحو 5900 دولار مستعملة، وهي البطاقة الوحيدة بسعة 32 جيجابايت هنا؛ ونموذج 70B (نحو 43 جيجابايت بـQ4) يتطلب تكمية عدوانية أو نقلاً جزئياً',
           'بحسب BuySellRAM، بلغت أسعار العرض الأمريكية نحو 3.55 ضعف سعر الإطلاق لبطاقة RTX 5090 ونحو ضعفين لـRTX 5060 Ti وRTX 5070 Ti — قارن الجديدة والمستعملة قبل الشراء',
         ],
         updatedDate: '2026-12',
@@ -4648,7 +4655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'جدول مقارنة بطاقات الرسومات', anchor: '#comparison-table' },
       { label: 'أي بطاقة رسومات يجب أن تشتري؟', anchor: '#which-gpu' },
       { label: 'الفئة الاقتصادية (325-430 دولاراً)', anchor: '#budget-tier' },
-      { label: 'الفئة المتوسطة (650-840 دولاراً)', anchor: '#mid-tier' },
+      { label: 'الفئة المتوسطة (650-830 دولاراً)', anchor: '#mid-tier' },
       { label: 'الفئة العالية (1100-2000 دولار)', anchor: '#high-tier' },
       { label: 'فئة المتحمسين (2800 دولار فأكثر)', anchor: '#enthusiast-tier' },
       { label: 'متطلبات GPU: كم VRAM تحتاج؟', anchor: '#vram-needs' },
@@ -4666,11 +4673,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**VRAM هو القيد الحاسم.** نموذج لا يناسب VRAM يفشل في التحميل أو يفيض إلى RAM النظام ويصبح بطيئاً جداً للاستخدام التفاعلي. اختر الفئة التي تناسب VRAM نموذجك المستهدف ثم حسّن السرعة ضمن تلك الفئة.',
-          '**ارتفعت الأسعار بشدة في 2026.** بحسب BuySellRAM، بلغت أدنى أسعار العرض لدى تجار التجزئة الأمريكيين نحو 3.55 ضعف سعر الإطلاق لبطاقة RTX 5090 ونحو ضعفين لبطاقتي RTX 5060 Ti 16 GB وRTX 5070 Ti. تشمل العوامل المذكورة توريد DRAM/GDDR7 وطلب مراكز بيانات الذكاء الاصطناعي وتغييرات إنتاج مُبلَّغ عنها، وتختلف المصادر في حصة كل عامل. تُعرض RTX 5090 بنحو 7100 دولار جديدة، لا بسعر إطلاقها البالغ 1999 دولاراً، بعد ذروة في أكتوبر. تعامل مع الأسعار هنا كلقطة — فهي أسعار عرض أمريكية جُمعت في 10 و11 ديسمبر 2026، ولم تتحقق منها PromptQuorum، وتأتي إعلانات المستعمل دون الجديد في معظم البطاقات — وقارن الجديدة بالمستعملة قبل الشراء.',
+          '**ارتفعت الأسعار بشدة في 2026.** بحسب BuySellRAM، بلغت أدنى أسعار العرض لدى تجار التجزئة الأمريكيين نحو 3.55 ضعف سعر الإطلاق لبطاقة RTX 5090 ونحو ضعفين لبطاقتي RTX 5060 Ti 16 GB وRTX 5070 Ti. تشمل العوامل المذكورة توريد DRAM/GDDR7 وطلب مراكز بيانات الذكاء الاصطناعي وتغييرات إنتاج مُبلَّغ عنها، وتختلف المصادر في حصة كل عامل. تُعرض RTX 5090 بنحو 6999 دولار جديدة، لا بسعر إطلاقها البالغ 1999 دولاراً. تعامل مع الأسعار هنا كلقطة — فباستثناء أسعار الجديد المذكورة أدناه هي أسعار عرض أمريكية جُمعت في 10 و11 ديسمبر 2026، ولم تتحقق PromptQuorum من أي منها، وتأتي إعلانات المستعمل دون الجديد في معظم البطاقات — وقارن الجديدة بالمستعملة قبل الشراء. أسعار الجديد لبطاقات RTX 5060 Ti 16 GB وRTX 4070 Ti Super وRTX 5070 Ti وRTX 4090 وRTX 5090 من [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) بتاريخ 21 ديسمبر 2026.',
           '**الاختيار الاقتصادي: NVIDIA RTX 3060 12 GB** (نحو 375-430 دولاراً جديدة، ونحو 325-360 دولاراً مستعملة بسعر العرض) — تشغّل أي نموذج 7B (نحو 76 رمز/ثانية على Llama 2 7B Q4_0، مُبلَّغ من مطوّرين) ومعظم نماذج 13B بـQ4.',
-          '**الاختيار المتوسط: NVIDIA RTX 5060 Ti 16 GB** (نحو 840 دولاراً جديدة، ونحو 725 دولاراً مستعملة بسعر العرض) — 16 جيجابايت VRAM تتعامل مع نماذج 14B بهامش للسياق، وعرض نطاقها 448 GB/s (نحو 91 رمز/ثانية، مُبلَّغ من مطوّرين) أعلى من 288 GB/s في RTX 4060 Ti 16 GB الأقدم (نحو 64 رمز/ثانية لإصدار 8 جيجابايت، مُبلَّغ من مطوّرين). تُعرض RTX 4060 Ti 16 GB المستعملة بنحو 650 دولاراً؛ ولم تجد BuySellRAM إعلاناً لها لدى تجار التجزئة، لذا فسعرها الجديد البالغ نحو 800 دولار هو سعر عرض في سوق لإعادة البيع.',
-          '**الاختيار العالي: NVIDIA RTX 4080 Super 16 GB** (نحو 1977 دولاراً جديدة، ونحو 1150 دولاراً مستعملة بسعر العرض) — أعلى بطاقة 16 جيجابايت جديدة سعراً هنا (نحو 148 رمز/ثانية، مُبلَّغ من مطوّرين). تكلّف RTX 5070 Ti (نحو 1500 دولار جديدة) وRTX 4070 Ti Super (نحو 1599 دولاراً جديدة، ونحو 1100 دولار مستعملة) أقل وهي جديدة وقد تكون أفضل قيمة؛ وRTX 5070 Ti أسرع في اختبارات المطوّرين نفسها (نحو 177 رمز/ثانية).',
-          '**اختيار المتحمسين: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — تشغّل RTX 4090 (نحو 4800 دولار جديدة، ونحو 2790 دولاراً مستعملة بسعر العرض) نماذج 33B، وتقدّم RTX 3090 24 GB المستعملة (نحو 1600-1700 دولار بسعر العرض، وليست من البطاقات العشر المقارَنة هنا) السعة نفسها 24 جيجابايت بسعر أقل؛ ومن بطاقات هذا الدليل لا تقترب من 70B إلا RTX 5090 (نحو 7100 دولار جديدة، ونحو 5900 دولار مستعملة)، وذلك فقط بتكمية عدوانية أو نقل جزئي إلى المعالج (نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama).',
+          '**الاختيار المتوسط: NVIDIA RTX 5060 Ti 16 GB** (نحو 829 دولاراً جديدة، ونحو 725 دولاراً مستعملة بسعر العرض) — 16 جيجابايت VRAM تتعامل مع نماذج 14B بهامش للسياق، وعرض نطاقها 448 GB/s (نحو 91 رمز/ثانية، مُبلَّغ من مطوّرين) أعلى من 288 GB/s في RTX 4060 Ti 16 GB الأقدم (نحو 64 رمز/ثانية لإصدار 8 جيجابايت، مُبلَّغ من مطوّرين). تُعرض RTX 4060 Ti 16 GB المستعملة بنحو 650 دولاراً؛ ولم تجد BuySellRAM إعلاناً لها لدى تجار التجزئة، لذا فسعرها الجديد البالغ نحو 800 دولار هو سعر عرض في سوق لإعادة البيع.',
+          '**الاختيار العالي: NVIDIA RTX 4080 Super 16 GB** (نحو 1977 دولاراً جديدة، ونحو 1150 دولاراً مستعملة بسعر العرض) — أعلى بطاقة 16 جيجابايت جديدة سعراً هنا (نحو 148 رمز/ثانية، مُبلَّغ من مطوّرين). تكلّف RTX 5070 Ti (نحو 1399 دولار جديدة) وRTX 4070 Ti Super (نحو 1499 دولاراً جديدة، ونحو 1100 دولار مستعملة) أقل وهي جديدة وقد تكون أفضل قيمة؛ وRTX 5070 Ti أسرع في اختبارات المطوّرين نفسها (نحو 177 رمز/ثانية).',
+          '**اختيار المتحمسين: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — تشغّل RTX 4090 (نحو 4799 دولار جديدة، ونحو 2790 دولاراً مستعملة بسعر العرض) نماذج 33B، وتقدّم RTX 3090 24 GB المستعملة (نحو 1600-1700 دولار بسعر العرض، وليست من البطاقات العشر المقارَنة هنا) السعة نفسها 24 جيجابايت بسعر أقل؛ ومن بطاقات هذا الدليل لا تقترب من 70B إلا RTX 5090 (نحو 6999 دولار جديدة، ونحو 5900 دولار مستعملة)، وذلك فقط بتكمية عدوانية أو نقل جزئي إلى المعالج (نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama).',
           '**AMD قابلة للتطبيق لكن تولّد احتكاكاً أكثر.** RX 6700 XT (12 جيجابايت) وRX 7800 XT (16 جيجابايت) تقدمان VRAM بأسعار تنافسية، لكن مدة إعداد ROCm تختلف حسب التوزيعة والبطاقة.',
           '**استهلاك الطاقة يتصاعد مع الفئة.** RTX 3060 تستهلك 170 واط؛ RTX 5090 بقدرة TGP تبلغ 575 واط، و[تذكر NVIDIA](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) أن طاقة النظام المطلوبة 1000 واط (تكوين Ryzen 9 9950X) وأن الحد الأدنى 850 واط في أداة فحص وحدات الطاقة لديها. أدرج وحدة الطاقة في الميزانية مع البطاقة.',
         ],
@@ -4680,7 +4687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'حقائق سريعة',
         items: [
           '**الفئة الاقتصادية (325-430 دولاراً):** RTX 3060 12 GB أو RX 6700 XT 12 GB — تشغّل نماذج 7B ومعظم 13B.',
-          '**الفئة المتوسطة (650-840 دولاراً):** RTX 5060 Ti 16 GB أو RTX 4060 Ti 16 GB أو RX 7800 XT 16 GB — تشغّل نماذج 14B بارتياح.',
+          '**الفئة المتوسطة (650-830 دولاراً):** RTX 5060 Ti 16 GB أو RTX 4060 Ti 16 GB أو RX 7800 XT 16 GB — تشغّل نماذج 14B بارتياح.',
           '**الفئة العالية (1100-2000 دولار):** RTX 4080 Super أو RTX 5070 Ti أو RTX 4070 Ti Super، كلها 16 جيجابايت — استدلال 14B سريع وعمل خفيف مع 22B.',
           '**فئة المتحمسين (2800 دولار فأكثر):** RTX 4090 24 GB أو RTX 5090 32 GB — نماذج 33B، ونموذج 70B فقط بتكمية عدوانية أو نقل جزئي إلى المعالج على 5090.',
           '**حسابة VRAM المرجعية بـQ4_K_M:** نحو 0.6 جيجابايت لكل مليار معامل، بالإضافة إلى 2–4 جيجابايت للسياق والأدوات.',
@@ -4693,7 +4700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'اختيار المحرر (16 جيجابايت مميزة): RTX 4080 Super',
         highlight: true,
         content:
-          '**لمن يريد بطاقة 16 جيجابايت مميزة، فإن NVIDIA RTX 4080 Super 16 GB هي اختيار المحرر — اختيار لبناء مميز بذاكرة 16 جيجابايت، لا لأفضل قيمة.** تتعامل 16 جيجابايت VRAM فيها مع أي نموذج 14B بهامش للسياق، وتبلغ نحو 148 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين)، وبنحو 1977 دولاراً جديدة هي أعلى بطاقة 16 جيجابايت جديدة سعراً هنا؛ أما سعر عرضها مستعملة البالغ نحو 1150 دولاراً فأقل بكثير. وقد تكون RTX 5070 Ti (نحو 1500 دولار جديدة، ونحو 1275 دولاراً مستعملة، نحو 177 رمز/ثانية) وRTX 4070 Ti Super (نحو 1599 دولاراً جديدة، ونحو 1100 دولار مستعملة، نحو 132 رمز/ثانية) أفضل قيمة؛ وRTX 5070 Ti أسرع في اختبارات المطوّرين نفسها. إن كانت ميزانيتك ثابتة دون 850 دولاراً فإن RTX 5060 Ti 16 GB هي خيار القيمة. أنفق أكثر فقط إن كنت تحتاج تحديداً إلى نماذج 33B أو 70B.',
+          '**لمن يريد بطاقة 16 جيجابايت مميزة، فإن NVIDIA RTX 4080 Super 16 GB هي اختيار المحرر — اختيار لبناء مميز بذاكرة 16 جيجابايت، لا لأفضل قيمة.** تتعامل 16 جيجابايت VRAM فيها مع أي نموذج 14B بهامش للسياق، وتبلغ نحو 148 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين)، وبنحو 1977 دولاراً جديدة هي أعلى بطاقة 16 جيجابايت جديدة سعراً هنا؛ أما سعر عرضها مستعملة البالغ نحو 1150 دولاراً فأقل بكثير. وقد تكون RTX 5070 Ti (نحو 1399 دولار جديدة، ونحو 1275 دولاراً مستعملة، نحو 177 رمز/ثانية) وRTX 4070 Ti Super (نحو 1499 دولاراً جديدة، ونحو 1100 دولار مستعملة، نحو 132 رمز/ثانية) أفضل قيمة؛ وRTX 5070 Ti أسرع في اختبارات المطوّرين نفسها. إن كانت ميزانيتك ثابتة دون 850 دولاراً فإن RTX 5060 Ti 16 GB هي خيار القيمة. أنفق أكثر فقط إن كنت تحتاج تحديداً إلى نماذج 33B أو 70B.',
         callouts: [
           {
             type: 'note',
@@ -4721,7 +4728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: 'كيف تتقارن البطاقات العشر للنماذج اللغوية المحلية في 2026؟',
         content:
-          'أرقام VRAM والطاقة مواصفات من الشركة المصنّعة. السرعات الموسومة «مُبلَّغ من مطوّرين» هي نتائج llama-bench التي أبلغ عنها مطوّرون (Llama 2 7B Q4_0، CUDA) من لوحة llama.cpp المرتبطة في المصادر؛ وتأتي الإدخالات من مستخدمين وإصدارات مختلفة ولم تعد PromptQuorum قياسها. رقم RTX 4060 Ti 16 GB هو نتيجة بطاقة 8 جيجابايت (نفس شريحة GPU وعرض نطاق ذاكرة 288 GB/s). لا توجد نتيجة لـRX 6700 XT وRX 7800 XT هناك، لذا فسرعاتهما تقديرات تقريبية (تقدير) مشتقة من عرض نطاق الذاكرة مقارنةً بالنتائج المقيسة. الأسعار هي أدنى أسعار العرض الأمريكية في بيانات BuySellRAM المرتبطة (جُمعت في 10 و11 ديسمبر 2026)؛ وحيث لا تُبلغ BuySellRAM عن سعر لدى تجار التجزئة (RTX 3060 لأنها تجمع أسعار التجزئة لبطاقات RTX 40 وRTX 50 فقط؛ وRTX 4060 Ti 16 GB التي لم تجد لها إعلاناً لدى تجار التجزئة) فإن السعر الجديد هو سعر عرض في سوق لإعادة البيع. بحسب BuySellRAM بلغت أسعار العرض لدى تجار التجزئة نحو 3.55 ضعف سعر الإطلاق لـRTX 5090 ونحو ضعفين لـRTX 5060 Ti وRTX 5070 Ti، لذا أعد التحقق قبل الشراء (راجع تاريخ تحديث الصفحة). تستخدم صفحة GPU الاقتصادية المرتبطة أسعار إعلانات مباعة من InsiderLLM (مثلاً 310-350 دولاراً مستعملة لـRTX 3060 12 GB، من 17 إلى 26 نوفمبر 2026) بدل أسعار العرض هذه، لذا تختلف الأرقام بين الصفحتين.',
+          'أرقام VRAM والطاقة مواصفات من الشركة المصنّعة. السرعات الموسومة «مُبلَّغ من مطوّرين» هي نتائج llama-bench التي أبلغ عنها مطوّرون (Llama 2 7B Q4_0، CUDA) من لوحة llama.cpp المرتبطة في المصادر؛ وتأتي الإدخالات من مستخدمين وإصدارات مختلفة ولم تعد PromptQuorum قياسها. رقم RTX 4060 Ti 16 GB هو نتيجة بطاقة 8 جيجابايت (نفس شريحة GPU وعرض نطاق ذاكرة 288 GB/s). لا توجد نتيجة لـRX 6700 XT وRX 7800 XT هناك، لذا فسرعاتهما تقديرات تقريبية (تقدير) مشتقة من عرض نطاق الذاكرة مقارنةً بالنتائج المقيسة. الأسعار هي أدنى أسعار العرض الأمريكية في بيانات BuySellRAM المرتبطة (جُمعت في 10 و11 ديسمبر 2026)؛ وحيث لا تُبلغ BuySellRAM عن سعر لدى تجار التجزئة (RTX 3060 لأنها تجمع أسعار التجزئة لبطاقات RTX 40 وRTX 50 فقط؛ وRTX 4060 Ti 16 GB التي لم تجد لها إعلاناً لدى تجار التجزئة) فإن السعر الجديد هو سعر عرض في سوق لإعادة البيع. بحسب BuySellRAM بلغت أسعار العرض لدى تجار التجزئة نحو 3.55 ضعف سعر الإطلاق لـRTX 5090 ونحو ضعفين لـRTX 5060 Ti وRTX 5070 Ti، لذا أعد التحقق قبل الشراء (راجع تاريخ تحديث الصفحة). تستخدم صفحة GPU الاقتصادية المرتبطة أسعار إعلانات مباعة من InsiderLLM (مثلاً 310-350 دولاراً مستعملة لـRTX 3060 12 GB، من 17 إلى 26 نوفمبر 2026) بدل أسعار العرض هذه، لذا تختلف الأرقام بين الصفحتين. أسعار الجديد لبطاقات RTX 5060 Ti 16 GB وRTX 4070 Ti Super وRTX 5070 Ti وRTX 4090 وRTX 5090 من [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) بتاريخ 21 ديسمبر 2026.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -4763,7 +4770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'السرعة (7B Q4)': '~91 tok/s (مُبلَّغ)',
             'الطاقة': '180 W',
-            'السعر (أمريكا، 2026)': '840 دولاراً جديدة / 725 دولاراً مستعملة',
+            'السعر (أمريكا، 2026)': '829 دولاراً جديدة / 725 دولاراً مستعملة',
             'الأنسب لـ': 'فئة متوسطة — 14B، الجيل الحالي',
           },
           {
@@ -4779,7 +4786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'السرعة (7B Q4)': '~132 tok/s (مُبلَّغ)',
             'الطاقة': '285 W',
-            'السعر (أمريكا، 2026)': '1599 دولاراً جديدة / 1100 دولار مستعملة',
+            'السعر (أمريكا، 2026)': '1499 دولاراً جديدة / 1100 دولار مستعملة',
             'الأنسب لـ': '14B سريع، استهلاك طاقة أقل',
           },
           {
@@ -4787,7 +4794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             'السرعة (7B Q4)': '~177 tok/s (مُبلَّغ)',
             'الطاقة': '300 W',
-            'السعر (أمريكا، 2026)': '1500 دولار جديدة / 1275 دولاراً مستعملة',
+            'السعر (أمريكا، 2026)': '1399 دولار جديدة / 1275 دولاراً مستعملة',
             'الأنسب لـ': '14B سريع، 16 GB بقيمة جيدة',
           },
           {
@@ -4803,7 +4810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 GB',
             'السرعة (7B Q4)': '~186 tok/s (مُبلَّغ)',
             'الطاقة': '450 W',
-            'السعر (أمريكا، 2026)': '4800 دولار جديدة / 2790 دولاراً مستعملة',
+            'السعر (أمريكا، 2026)': '4799 دولار جديدة / 2790 دولاراً مستعملة',
             'الأنسب لـ': 'نماذج 33B، و70B بـGPU مزدوج',
           },
           {
@@ -4811,7 +4818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 GB',
             'السرعة (7B Q4)': '~290 tok/s (مُبلَّغ)',
             'الطاقة': '575 W',
-            'السعر (أمريكا، 2026)': '7100 دولار جديدة / 5900 دولار مستعملة',
+            'السعر (أمريكا، 2026)': '6999 دولار جديدة / 5900 دولار مستعملة',
             'الأنسب لـ': '70B فقط بتكميم مكثّف أو تفريغ',
           },
         ],
@@ -4875,11 +4882,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: 'الفئة المتوسطة (650-840 دولاراً): RTX 5060 Ti 16 GB وRTX 4060 Ti 16 GB وRX 7800 XT',
+        title: 'الفئة المتوسطة (650-830 دولاراً): RTX 5060 Ti 16 GB وRTX 4060 Ti 16 GB وRX 7800 XT',
         content:
           '**توجد الفئة المتوسطة لسبب واحد: 16 جيجابايت VRAM تتسع لنماذج 14B التي لا تتسع لها بطاقات 12 جيجابايت بسياق قابل للاستخدام.** إن كان هدفك نماذج من فئة 14B فهذه أرخص فئة تشغّلها جيداً. RTX 5060 Ti 16 GB هي خيار الجيل الحالي؛ وبأسعار العرض المستخدمة في هذا الدليل تكون RTX 4060 Ti 16 GB الأقدم أرخص مستعملة (نحو 650 دولاراً مقابل نحو 725)، وسعرها الجديد البالغ نحو 800 دولار سعر إعادة بيع بلا إعلان لدى تجار التجزئة، لذا فالبطاقتان متقاربتان.',
         items: [
-          '**RTX 5060 Ti 16 GB (نحو 840 دولاراً جديدة / نحو 725 دولاراً مستعملة بسعر العرض، سعر الإطلاق 429 دولاراً):** ذاكرة 16 جيجابايت GDDR7 وطاقة 180 واط وعرض نطاق ذاكرة 448 GB/s. لم تُجرِ PromptQuorum اختبار أداء لها لهذا الدليل؛ وتورد لوحة llama.cpp نحو 91 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). تشغّل نماذج من فئة Qwen3 14B بارتياح. بحسب BuySellRAM كان سعر عرضها لدى تجار التجزئة نحو 1.96 ضعف سعر الإطلاق.',
+          '**RTX 5060 Ti 16 GB (نحو 829 دولاراً جديدة / نحو 725 دولاراً مستعملة بسعر العرض، سعر الإطلاق 429 دولاراً):** ذاكرة 16 جيجابايت GDDR7 وطاقة 180 واط وعرض نطاق ذاكرة 448 GB/s. لم تُجرِ PromptQuorum اختبار أداء لها لهذا الدليل؛ وتورد لوحة llama.cpp نحو 91 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). تشغّل نماذج من فئة Qwen3 14B بارتياح. بحسب BuySellRAM كان سعر عرضها لدى تجار التجزئة نحو 1.96 ضعف سعر الإطلاق.',
           '**RTX 4060 Ti 16 GB (نحو 800 دولار جديدة / نحو 650 دولاراً مستعملة بسعر العرض):** ذاكرة VRAM بسعة 16 جيجابايت وطاقة 165 واط ونحو 64 رمز/ثانية على نماذج 7B (رقم لوحة llama.cpp لبطاقة 8 جيجابايت، مُبلَّغ من مطوّرين). تستخدم شريحة GPU نفسها وعرض نطاق الذاكرة 288 GB/s نفسه لبطاقة RTX 4060 Ti ذات 8 جيجابايت، لذا فالسرعة لكل رمز متقاربة — إصدار 16 جيجابايت يشتري السعة لا السرعة الخام. مستعملة تُعرض بنحو 75 دولاراً أقل من RTX 5060 Ti 16 GB (نحو 650 دولاراً مقابل نحو 725)؛ ولم تجد BuySellRAM إعلاناً لها لدى تجار التجزئة، لذا فسعرها الجديد البالغ نحو 800 دولار هو سعر عرض في سوق لإعادة البيع.',
           '**RX 7800 XT (سعر AMD: راجع القوائم الحالية؛ بيانات BuySellRAM تغطي NVIDIA فقط):** 16 جيجابايت VRAM و263 واط. لم نقِس أداءها في هذا الدليل؛ توقّع نحو 90–115 رمز/ثانية على 7B Q4 (تقدير تقريبي مُحتسب من عرض نطاق الذاكرة، غير مقيس)، مع إعداد AMD ROCm كمقايضة.',
           '**لماذا تشتري هذه الفئة:** تريد نماذج 14B، أو تريد استهلاك طاقة منخفضاً (RTX 4060 Ti)، أو تريد 16 جيجابايت بأقل سعر ممكن.',
@@ -4888,7 +4895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RTX 4060 Ti 16 GB ترقية في السعة لا في السرعة مقارنةً بإصدار 8 جيجابايت — اشترِها لأنك تحتاج إلى استيعاب نماذج 14B، لا لأنك تتوقع رموزاً أكثر في الثانية. RTX 5060 Ti 16 GB هي الخيار الأسرع، وبأسعار العرض المستخدمة في هذا الدليل تكلّف أكثر قليلاً (نحو 840 دولاراً مقابل نحو 800 جديدة، ونحو 725 مقابل نحو 650 مستعملة).',
+            text: 'RTX 4060 Ti 16 GB ترقية في السعة لا في السرعة مقارنةً بإصدار 8 جيجابايت — اشترِها لأنك تحتاج إلى استيعاب نماذج 14B، لا لأنك تتوقع رموزاً أكثر في الثانية. RTX 5060 Ti 16 GB هي الخيار الأسرع، وبأسعار العرض المستخدمة في هذا الدليل تكلّف أكثر قليلاً (نحو 829 دولاراً مقابل نحو 800 جديدة، ونحو 725 مقابل نحو 650 مستعملة).',
           },
         ],
         affiliateLinks: [
@@ -4896,7 +4903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'ابحث عن سعر RTX 5060 Ti 16GB على Amazon',
           },
           {
@@ -4920,9 +4927,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**تحتفظ الفئة العالية بـ16 جيجابايت VRAM لكنها تضيف السرعة التي تجعل نماذج 7B–14B فورية ونماذج 22B قابلة للاستخدام.** تناسب البطاقات الثلاث النماذج نفسها التي تناسبها الفئة المتوسطة — أنت تدفع مقابل الرموز في الثانية لا السعة. وسّع ارتفاع أسعار 2026 الفجوة بين هذه الفئة والفئة المتوسطة.',
         items: [
-          '**RTX 4080 Super 16 GB (نحو 1977 دولاراً جديدة / نحو 1150 دولاراً مستعملة بسعر العرض):** ذاكرة VRAM بسعة 16 جيجابايت وطاقة 320 واط ونحو 148 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). اختيار المحرر كخيار مميز بذاكرة 16 جيجابايت — أعلى بطاقة جديدة سعراً هنا، بعلاوة تبلغ نحو 380-480 دولاراً فوق البطاقتين التاليتين، وهي أبطأ من RTX 5070 Ti في الاختبارات نفسها؛ ومستعملة يقع سعر عرضها دون سعر RTX 5070 Ti المستعملة.',
-          '**RTX 5070 Ti 16 GB (نحو 1500 دولار جديدة / نحو 1275 دولاراً مستعملة بسعر العرض، [سعر الإطلاق 749 دولاراً](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** ذاكرة 16 جيجابايت GDDR7 وطاقة 300 واط وعرض نطاق ذاكرة 896 GB/s. لم تُختبر لهذا الدليل؛ وتورد لوحة llama.cpp نحو 177 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين).',
-          '**RTX 4070 Ti Super 16 GB (نحو 1599 دولاراً جديدة / نحو 1100 دولار مستعملة بسعر العرض):** ذاكرة VRAM بسعة 16 جيجابايت وطاقة 285 واط ونحو 132 رمز/ثانية (مُبلَّغ من مطوّرين). أدنى سعر عرض مستعملة في هذه الفئة وأقل استهلاك للطاقة بين الثلاث؛ وجديدة تكلّف أكثر من RTX 5070 Ti.',
+          '**RTX 4080 Super 16 GB (نحو 1977 دولاراً جديدة / نحو 1150 دولاراً مستعملة بسعر العرض):** ذاكرة VRAM بسعة 16 جيجابايت وطاقة 320 واط ونحو 148 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). اختيار المحرر كخيار مميز بذاكرة 16 جيجابايت — أعلى بطاقة جديدة سعراً هنا، بعلاوة تبلغ نحو 480-580 دولاراً فوق البطاقتين التاليتين، وهي أبطأ من RTX 5070 Ti في الاختبارات نفسها؛ ومستعملة يقع سعر عرضها دون سعر RTX 5070 Ti المستعملة.',
+          '**RTX 5070 Ti 16 GB (نحو 1399 دولار جديدة / نحو 1275 دولاراً مستعملة بسعر العرض، [سعر الإطلاق 749 دولاراً](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** ذاكرة 16 جيجابايت GDDR7 وطاقة 300 واط وعرض نطاق ذاكرة 896 GB/s. لم تُختبر لهذا الدليل؛ وتورد لوحة llama.cpp نحو 177 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين).',
+          '**RTX 4070 Ti Super 16 GB (نحو 1499 دولاراً جديدة / نحو 1100 دولار مستعملة بسعر العرض):** ذاكرة VRAM بسعة 16 جيجابايت وطاقة 285 واط ونحو 132 رمز/ثانية (مُبلَّغ من مطوّرين). أدنى سعر عرض مستعملة في هذه الفئة وأقل استهلاك للطاقة بين الثلاث؛ وجديدة تكلّف أكثر من RTX 5070 Ti.',
           '**لماذا تشتري هذه الفئة:** تُشغّل نماذج 14B باستمرار وتريدها فورية، أو تقوم بعمل خفيف مع 22B وتريد هامشاً.',
           '**لماذا تتجاوز هذه الفئة:** إن كنت تحتاج نماذج 33B أو 70B فلن تتسع لها أي بطاقة 16 جيجابايت — انتقل إلى فئة المتحمسين بدل الإنفاق الزائد هنا.',
         ],
@@ -4944,14 +4951,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'ابحث عن سعر RTX 5070 Ti على Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'ابحث عن سعر RTX 4070 Ti Super على Amazon',
           },
         ],
@@ -4962,8 +4969,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**فئة المتحمسين هي الوحيدة التي تُشغّل نماذج أكبر من 22B — ومن بطاقات هذا الدليل لا تقترب من نموذج 70B إلا RTX 5090 بـ32 جيجابايت: فنموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama، لذا تتطلب هي أيضاً تكمية عدوانية أو نقلاً جزئياً إلى المعالج.** اشترِ هنا من أجل سعة VRAM لا السرعة؛ فالسرعة أثر جانبي. ضربت موجة الارتفاع في 2026 بطاقة RTX 5090 أشد من غيرها، لذا تتحرك الأسعار من أسبوع لآخر.',
         items: [
-          '**RTX 4090 24 GB (نحو 4800 دولار جديدة / نحو 2790 دولاراً مستعملة بسعر العرض):** ذاكرة VRAM بسعة 24 جيجابايت وطاقة 450 واط ونحو 186 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). تتسع لنماذج 33B بصيغة Q4 مع هامش ضئيل. مخزون RTX 4090 الجديدة قليل: تورد BuySellRAM نحو 3358 دولاراً لبطاقة جديدة في سوق لإعادة البيع مقابل نحو 4800 دولار لدى تجار التجزئة، وسعر العرض مستعملة هو الأدنى بين الثلاثة.',
-          '**RTX 5090 32 GB (نحو 7100 دولار جديدة / نحو 5900 دولار مستعملة بسعر العرض، سعر الإطلاق 1999 دولاراً):** ذاكرة VRAM بسعة 32 جيجابايت GDDR7 وطاقة 575 واط ونحو 290 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). سعة 32 جيجابايت هي العنوان الأبرز — فهي البطاقة الوحيدة في هذا الدليل بهذه السعة، لكن نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama، فما زال يتطلب تكمية عدوانية أو نقلاً جزئياً إلى المعالج. بحسب BuySellRAM انخفض وسيط أدنى سعر جديد من نحو 9344 دولاراً في أكتوبر إلى نحو 7200 دولار في ديسمبر (أقل بنحو 23%)، لكنه بقي أعلى بنحو 60% من مستوى أغسطس، ويقع سعر العرض مستعملة دون الجديد.',
+          '**RTX 4090 24 GB (نحو 4799 دولار جديدة / نحو 2790 دولاراً مستعملة بسعر العرض):** ذاكرة VRAM بسعة 24 جيجابايت وطاقة 450 واط ونحو 186 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). تتسع لنماذج 33B بصيغة Q4 مع هامش ضئيل. مخزون RTX 4090 الجديدة قليل: تورد BuySellRAM نحو 3358 دولاراً لبطاقة جديدة في سوق لإعادة البيع مقابل نحو 4800 دولار لدى تجار التجزئة، وسعر العرض مستعملة هو الأدنى بين الثلاثة.',
+          '**RTX 5090 32 GB (نحو 6999 دولار جديدة / نحو 5900 دولار مستعملة بسعر العرض، سعر الإطلاق 1999 دولاراً):** ذاكرة VRAM بسعة 32 جيجابايت GDDR7 وطاقة 575 واط ونحو 290 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). سعة 32 جيجابايت هي العنوان الأبرز — فهي البطاقة الوحيدة في هذا الدليل بهذه السعة، لكن نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama، فما زال يتطلب تكمية عدوانية أو نقلاً جزئياً إلى المعالج. بحسب BuySellRAM انخفض وسيط أدنى سعر جديد من نحو 9344 دولاراً في أكتوبر إلى نحو 7200 دولار في ديسمبر (أقل بنحو 23%)، لكنه بقي أعلى بنحو 60% من مستوى أغسطس، ويقع سعر العرض مستعملة دون الجديد.',
           '**RTX 3090 24 GB المستعملة (نحو 1600-1700 دولار بسعر العرض مستعملة؛ وليست من البطاقات العشر المقارَنة أعلاه):** ذاكرة 24 جيجابايت GDDR6X وطاقة بطاقة الرسومات 350 واط، وطاقة النظام المطلوبة 750 واط بحسب NVIDIA، ونحو 158 رمز/ثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). تقدّم السعة نفسها 24 جيجابايت كما في RTX 4090 بنحو 40% أقل بهذه الأسعار المعروضة (نحو 1600-1700 دولار مقابل نحو 2790). تعطي بطاقتا RTX 3090 مستعملتان 48 جيجابايت بنحو 3190-3400 دولار، لكن PromptQuorum لم تختبر إعدادات متعددة GPU، والبطاقة المستعملة تنطوي على مخاطر الحالة، لذا فضّل البائعين الذين يتيحون الإرجاع.',
           '**لماذا تشتري هذه الفئة:** تحتاج نماذج 33B أو 70B، أو تُشغّل استدلالاً دفعياً، أو تريد بطاقة لا تحتاج استبدالاً لسنوات.',
           '**لماذا تتجاوز هذه الفئة:** لنماذج 7B-14B هي مبالغة — فالفئة العالية تعطي استجابات فورية بهذه الأحجام بنحو 1100-2000 دولار بدلاً من 2800 دولار فأكثر، وبطاقة 285-320 واط بدلاً من 450-575 واط.',
@@ -4975,7 +4982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'بسعر العرض مستعملة البالغ نحو 2790 دولاراً لكل RTX 4090 (BuySellRAM) يبلغ ثمن الزوج نحو 5580 دولاراً، أي نحو سعر RTX 5090 مستعملة واحدة (نحو 5900 دولار؛ ونحو 7100 دولار جديدة). تركيب RTX 5090 واحدة أبسط، لكن ذاكرتها البالغة 32 جيجابايت لا تتسع لنموذج 70B بتكمية Q4 (نحو 43 جيجابايت)، فتحتاج إلى نقل جزئي إلى المعالج أو تكمية أشد؛ أما بطاقتان بـ24 جيجابايت فتتسعان له.',
+            text: 'بسعر العرض مستعملة البالغ نحو 2790 دولاراً لكل RTX 4090 (BuySellRAM) يبلغ ثمن الزوج نحو 5580 دولاراً، أي نحو سعر RTX 5090 مستعملة واحدة (نحو 5900 دولار؛ ونحو 6999 دولار جديدة). تركيب RTX 5090 واحدة أبسط، لكن ذاكرتها البالغة 32 جيجابايت لا تتسع لنموذج 70B بتكمية Q4 (نحو 43 جيجابايت)، فتحتاج إلى نقل جزئي إلى المعالج أو تكمية أشد؛ أما بطاقتان بـ24 جيجابايت فتتسعان له.',
           },
         ],
         affiliateLinks: [
@@ -4983,14 +4990,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'ابحث عن سعر RTX 4090 على Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'ابحث عن سعر RTX 5090 على Amazon',
           },
         ],
@@ -5088,28 +5095,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: 'بطاقات GPU للنماذج اللغوية المحلية (الولايات المتحدة)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'تصفح بطاقات GPU على Amazon الأمريكي',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: 'بطاقات GPU للنماذج اللغوية المحلية (ألمانيا)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'تصفح بطاقات GPU على Amazon.de',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: 'بطاقات GPU للنماذج اللغوية المحلية (فرنسا)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'تصفح بطاقات GPU على Amazon.fr',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: 'بطاقات GPU للنماذج اللغوية المحلية (اليابان)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'تصفح بطاقات GPU على Amazon.co.jp',
           },
         ],
@@ -5136,7 +5143,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[NVIDIA GeForce RTX 40 Series Specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — أرقام رسمية لسعة VRAM والطاقة (TGP) لبطاقات RTX 4060 Ti وRTX 4070 Ti Super وRTX 4080 Super وRTX 4090.',
           '[NVIDIA GeForce RTX 5090 Specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — أرقام رسمية لبطاقة RTX 5090: VRAM بسعة 32 جيجابايت GDDR7، وTGP بقدرة 575 واط، وطاقة نظام مطلوبة 1000 واط (تكوين Ryzen 9 9950X)، وحد أدنى 850 واط في أداة فحص وحدات الطاقة.',
-          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — أدنى أسعار العرض الأمريكية للجديد والمستعمل جُمعت في 10 و11 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026)، مع مقارنات أغسطس وأكتوبر، واستُخدمت لأسعار هذا الدليل (أسعار عرض لا صفقات مكتملة).',
+          '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — أدنى أسعار العرض الأمريكية للجديد والمستعمل جُمعت في 10 و11 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026)، مع مقارنات أغسطس وأكتوبر، واستُخدمت لأسعار المستعمل وبقية أسعار الجديد في هذا الدليل (أسعار عرض لا صفقات مكتملة).',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — أسعار الجديد لبطاقات RTX 5060 Ti 16 GB وRTX 4070 Ti Super وRTX 5070 Ti وRTX 4090 وRTX 5090 بتاريخ 21 ديسمبر 2026.',
           '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — نطاقات أسعار التجزئة والإعلانات المباعة لبطاقات RTX 3090 وRTX 4090 وRTX 5090 المستعملة (حُدّث في 2026-11-27، وقُرئ في 23 ديسمبر 2026)، واستُخدمت للمقارنة؛ ويُستشهد بمقال [InsiderLLM السابق عن ارتفاع الأسعار](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (حُدّث في 2026-11-27) في قسم الأسعار.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — ذاكرة 24 جيجابايت GDDR6X وطاقة بطاقة الرسومات 350 واط وطاقة النظام المطلوبة 750 واط لبطاقة RTX 3090 (قُرئ في 23 ديسمبر 2026).',
           '[Kakaku.com](https://kakaku.com/) — أدنى الأسعار المعروضة بالين الياباني لبطاقات الرسومات المذكورة في بند اليابان (قُرئ في 23 ديسمبر 2026؛ ولم يُتحقق من مخزون المتاجر).',
@@ -5157,11 +5165,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما أرخص GPU لاستدلال النماذج اللغوية في 2026؟',
-            a: 'تُعد NVIDIA RTX 3060 12 GB، بنحو 375-430 دولاراً جديدة أو 325-360 دولاراً مستعملة (أسعار عرض BuySellRAM)، أرخص بطاقة جديدة في هذا الدليل تشغّل استدلال النماذج اللغوية المحلية جيداً. تتسع 12 جيجابايت VRAM فيها لكل نموذج 7B ومعظم نماذج 13B بتكمية Q4، بنحو 76 رمزاً في الثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). قد تكون RX 6700 XT أرخص في سوق المستعمل، لكن الأسعار تختلف بحسب البائع وتتطلب إعداد AMD ROCm. وتقع أسعار عرض RTX 3060 الجديدة والمستعملة ضمن نحو 100 دولار من بعضها، لذا قارن الاثنتين.',
+            a: 'تُعد NVIDIA RTX 3060 12 GB، بنحو 375-430 دولاراً جديدة أو 325-360 دولاراً مستعملة (أسعار عرض BuySellRAM)، أرخص بطاقة جديدة في هذا الدليل تشغّل استدلال النماذج اللغوية المحلية جيداً. تتسع 12 جيجابايت VRAM فيها لكل نموذج 7B ومعظم نماذج 13B بتكمية Q4، بنحو 76 رمزاً في الثانية على Llama 2 7B Q4_0 (مُبلَّغ من مطوّرين). قد تكون RX 6700 XT أرخص في سوق المستعمل، لكن الأسعار تختلف بحسب البائع وتتطلب إعداد AMD ROCm. وتقع أسعار عرض RTX 3060 الجديدة والمستعملة ضمن نحو 100 دولار من بعضها، لذا قارن الاثنتين. أسعار الجديد لبطاقات RTX 5060 Ti 16 GB وRTX 4070 Ti Super وRTX 5070 Ti وRTX 4090 وRTX 5090 من [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) بتاريخ 21 ديسمبر 2026.',
           },
           {
             q: 'لماذا أسعار GPU مرتفعة جداً في 2026؟',
-            a: 'لا يوجد سبب واحد مثبت. تشمل العوامل المذكورة توريد DRAM/GDDR7 وطلب مراكز بيانات الذكاء الاصطناعي وتغييرات إنتاج مُبلَّغ عنها، ولا تقدّم المصادر (InsiderLLM وBuySellRAM) الرواية نفسها: تذكر InsiderLLM نقص ذاكرة GDDR7 وأولوية NVIDIA لمراكز البيانات، بينما تشير BuySellRAM إلى أن تكلفة الذاكرة وتخفيضات التوريد المُبلَّغ عنها كان ينبغي أن ترفع سعر RTX 5090، لكنه انخفض، وتقرأ ذلك على أنه تراجع للمشترين. في بيانات BuySellRAM لشهر ديسمبر 2026 بيعت البطاقات بأعلى بكثير من سعر الإطلاق الأصلي — نحو 3.55 ضعف لـRTX 5090 ونحو ضعفين لـRTX 5060 Ti وRTX 5070 Ti. أُطلقت RTX 5090 بسعر 1999 دولاراً لكنها تُعرض قرب 7100 دولار جديدة. وجاء المستعمل دون الجديد في معظم البطاقات ضمن تلك البيانات.',
+            a: 'لا يوجد سبب واحد مثبت. تشمل العوامل المذكورة توريد DRAM/GDDR7 وطلب مراكز بيانات الذكاء الاصطناعي وتغييرات إنتاج مُبلَّغ عنها، ولا تقدّم المصادر (InsiderLLM وBuySellRAM) الرواية نفسها: تذكر InsiderLLM نقص ذاكرة GDDR7 وأولوية NVIDIA لمراكز البيانات، بينما تشير BuySellRAM إلى أن تكلفة الذاكرة وتخفيضات التوريد المُبلَّغ عنها كان ينبغي أن ترفع سعر RTX 5090، لكنه انخفض، وتقرأ ذلك على أنه تراجع للمشترين. في بيانات BuySellRAM لشهر ديسمبر 2026 بيعت البطاقات بأعلى بكثير من سعر الإطلاق الأصلي — نحو 3.55 ضعف لـRTX 5090 ونحو ضعفين لـRTX 5060 Ti وRTX 5070 Ti. وجاء المستعمل دون الجديد في معظم البطاقات ضمن تلك البيانات. وبشكل منفصل، أدرجت Tom’s Hardware بطاقة RTX 5090 جديدة بسعر 6999 دولاراً في 21 ديسمبر 2026، مقابل سعر إطلاق 1999 دولاراً.',
           },
           {
             q: 'ما متطلبات GPU لتشغيل نموذج لغوي محلي؟',
@@ -5169,7 +5177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما أفضل بطاقة رسومات للنماذج اللغوية المحلية؟',
-            a: 'أفضل بطاقة رسومات للنماذج اللغوية المحلية هي التي تملك VRAM كافية للنموذج المستهدف ضمن ميزانيتك. لنماذج 7B تكفي RTX 3060 12 GB (نحو 375-430 دولاراً جديدة). ولنماذج 14B فإن RTX 5060 Ti 16 GB (نحو 840 دولاراً جديدة) أو RTX 4060 Ti 16 GB مستعملة (نحو 650 دولاراً) هي الخيار المتوسط. ولنماذج 33B تحتاج إلى 24 جيجابايت — RTX 4090 أو RTX 3090 مستعملة — ولنموذج 70B لا تقترب إلا RTX 5090 32 GB، بتكمية عدوانية أو نقل جزئي إلى المعالج (نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama). بطاقات NVIDIA هي الأقل احتكاكاً لأن CUDA تعمل عادةً دون إعداد إضافي.',
+            a: 'أفضل بطاقة رسومات للنماذج اللغوية المحلية هي التي تملك VRAM كافية للنموذج المستهدف ضمن ميزانيتك. لنماذج 7B تكفي RTX 3060 12 GB (نحو 375-430 دولاراً جديدة). ولنماذج 14B فإن RTX 5060 Ti 16 GB (نحو 829 دولاراً جديدة) أو RTX 4060 Ti 16 GB مستعملة (نحو 650 دولاراً) هي الخيار المتوسط. ولنماذج 33B تحتاج إلى 24 جيجابايت — RTX 4090 أو RTX 3090 مستعملة — ولنموذج 70B لا تقترب إلا RTX 5090 32 GB، بتكمية عدوانية أو نقل جزئي إلى المعالج (نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama). بطاقات NVIDIA هي الأقل احتكاكاً لأن CUDA تعمل عادةً دون إعداد إضافي.',
           },
           {
             q: 'هل RTX 4060 Ti 16GB أسرع من إصدار 8GB؟',
@@ -5185,7 +5193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل تستحق RTX 5090 مقارنةً بـRTX 4090 للنماذج اللغوية المحلية؟',
-            a: 'فقط إن كنت تحتاج تحديداً إلى أكثر من 24 جيجابايت على بطاقة واحدة، مثلاً للاقتراب أكثر من نماذج 70B. تملك RTX 5090 ذاكرة VRAM بسعة 32 جيجابايت مقابل 24 جيجابايت في RTX 4090، وهذا هو العامل الحاسم. لنماذج 7B-33B تتسع RTX 4090 للنماذج نفسها؛ وبأسعار العرض المستخدمة في هذا الدليل تكلّف RTX 5090 نحو 1.5 ضعف RTX 4090 جديدة (نحو 7100 دولار مقابل نحو 4800) ونحو 2.1 ضعف مستعملة (نحو 5900 دولار مقابل نحو 2790)، فادفع ثمنها فقط إن كانت الجيجابايتات الثمانية الإضافية تحل مشكلة حقيقية.',
+            a: 'فقط إن كنت تحتاج تحديداً إلى أكثر من 24 جيجابايت على بطاقة واحدة، مثلاً للاقتراب أكثر من نماذج 70B. تملك RTX 5090 ذاكرة VRAM بسعة 32 جيجابايت مقابل 24 جيجابايت في RTX 4090، وهذا هو العامل الحاسم. لنماذج 7B-33B تتسع RTX 4090 للنماذج نفسها؛ وبأسعار العرض المستخدمة في هذا الدليل تكلّف RTX 5090 نحو 1.5 ضعف RTX 4090 جديدة (نحو 6999 دولار مقابل نحو 4799) ونحو 2.1 ضعف مستعملة (نحو 5900 دولار مقابل نحو 2790)، فادفع ثمنها فقط إن كانت الجيجابايتات الثمانية الإضافية تحل مشكلة حقيقية.',
           },
           {
             q: 'ما وحدة الطاقة التي أحتاجها لهذه البطاقات؟',
@@ -5291,11 +5299,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '2026년 로컬 LLM 실행에 가장 좋은 그래픽카드는 무엇입니까?',
         answer:
-          'VRAM을 먼저, 그다음 속도를 보고 구매하십시오. BuySellRAM의 미국 최저 호가(2026년 12월 10~11일 수집)에 따르면 RTX 3060 12 GB(신품 ~$375-430, 중고 ~$325-360)는 보급형 추천이며 모든 7B 모델을 실행합니다. 14B 모델에는 16 GB 카드가 중급형 추천입니다 — RTX 5060 Ti 16 GB(신품 ~$840, 중고 ~$725) 또는 중고 RTX 4060 Ti 16 GB(~$650). RTX 4090 24 GB는 33B 모델을 실행하며, 이 가이드의 카드 중 70B에 근접하는 것은 RTX 5090 32 GB(신품 ~$7,100, 중고 ~$5,900)뿐이고 그것도 공격적인 양자화나 CPU로의 부분 오프로드가 있어야 합니다(Q4의 70B는 Ollama 기준 약 43 GB). 2026년 가격은 출시 가격을 크게 웃돈다는 점에 유의하십시오.',
+          'VRAM을 먼저, 그다음 속도를 보고 구매하십시오. 여기에 나온 16 GB 이상 카드의 신품 가격은 Tom’s Hardware(2026년 12월 21일) 기준이고, 그 밖의 가격은 BuySellRAM 호가(2026년 12월 10~11일)입니다. RTX 3060 12 GB(신품 ~$375-430, 중고 ~$325-360)는 보급형 추천이며 모든 7B 모델을 실행합니다. 14B 모델에는 16 GB 카드가 중급형 추천입니다 — RTX 5060 Ti 16 GB(신품 ~$829, 중고 ~$725) 또는 중고 RTX 4060 Ti 16 GB(~$650). RTX 4090 24 GB는 33B 모델을 실행하며, 이 가이드의 카드 중 70B에 근접하는 것은 RTX 5090 32 GB(신품 ~$6,999, 중고 ~$5,900)뿐이고 그것도 공격적인 양자화나 CPU로의 부분 오프로드가 있어야 합니다(Q4의 70B는 Ollama 기준 약 43 GB). 2026년 가격은 출시 가격을 크게 웃돈다는 점에 유의하십시오.',
         bullets: [
           '보급형: RTX 3060 12 GB, 신품 ~$375-430 또는 중고 ~$325-360(호가), 모든 7B 모델을 ~76 토큰/초로 실행(Llama 2 7B Q4_0, 개발자 보고)',
-          '중급형: RTX 5060 Ti 16 GB, 신품 ~$840 또는 중고 ~$725 ([출시 가격 $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), 14B 모델을 여유 있게 실행',
-          '고성능: RTX 5090 32 GB, 신품 ~$7,100 또는 중고 ~$5,900, 여기서 유일한 32 GB 카드. 70B(Q4에서 약 43 GB)에는 공격적인 양자화나 오프로드가 필요',
+          '중급형: RTX 5060 Ti 16 GB, 신품 ~$829 또는 중고 ~$725 ([출시 가격 $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), 14B 모델을 여유 있게 실행',
+          '고성능: RTX 5090 32 GB, 신품 ~$6,999 또는 중고 ~$5,900, 여기서 유일한 32 GB 카드. 70B(Q4에서 약 43 GB)에는 공격적인 양자화나 오프로드가 필요',
           'BuySellRAM에 따르면 미국 호가는 출시 가격의 약 3.55배(RTX 5090), 약 2배(RTX 5060 Ti와 RTX 5070 Ti)였습니다 — 구매 전에 신품과 중고를 비교하십시오',
         ],
         updatedDate: '2026-12',
@@ -5308,7 +5316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'GPU 비교표', anchor: '#comparison-table' },
       { label: '어떤 GPU를 구매해야 합니까?', anchor: '#which-gpu' },
       { label: '보급형 등급 ($325-430)', anchor: '#budget-tier' },
-      { label: '중급형 등급 ($650-840)', anchor: '#mid-tier' },
+      { label: '중급형 등급 ($650-830)', anchor: '#mid-tier' },
       { label: '고급형 등급 ($1,100-2,000)', anchor: '#high-tier' },
       { label: '고성능 등급 ($2,800+)', anchor: '#enthusiast-tier' },
       { label: 'GPU 요구 사양: VRAM은 얼마나 필요합니까?', anchor: '#vram-needs' },
@@ -5326,11 +5334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**VRAM이 결정적인 제약 조건입니다.** VRAM에 맞지 않는 모델은 로드에 실패하거나 시스템 RAM으로 넘쳐 대화형 사용에 너무 느려집니다. 목표 모델에 맞는 VRAM을 가진 등급을 선택한 후, 해당 등급 내에서 속도를 최적화하십시오.',
-          '**2026년에 가격이 급등했습니다.** BuySellRAM에 따르면 미국 소매점 최저 호가는 출시 가격의 약 3.55배(RTX 5090), 약 2배(RTX 5060 Ti 16 GB와 RTX 5070 Ti)였습니다. 거론되는 요인으로는 DRAM/GDDR7 공급, AI 데이터센터 수요, 보도된 생산 변화가 있으며, 각 요인의 비중에 대해서는 출처마다 의견이 다릅니다. RTX 5090은 출시 가격 $1,999가 아니라 신품 ~$7,100에 올라와 있으며, 10월의 정점에서는 내려왔습니다. 여기의 가격을 스냅샷으로 취급하십시오 — 2026년 12월 10~11일에 수집한 미국 호가이고 PromptQuorum은 검증하지 않았으며, 대부분의 카드에서 중고 호가가 신품보다 낮습니다 — 그리고 구매 전에 신품과 중고를 비교하십시오.',
+          '**2026년에 가격이 급등했습니다.** BuySellRAM에 따르면 미국 소매점 최저 호가는 출시 가격의 약 3.55배(RTX 5090), 약 2배(RTX 5060 Ti 16 GB와 RTX 5070 Ti)였습니다. 거론되는 요인으로는 DRAM/GDDR7 공급, AI 데이터센터 수요, 보도된 생산 변화가 있으며, 각 요인의 비중에 대해서는 출처마다 의견이 다릅니다. RTX 5090은 출시 가격 $1,999가 아니라 신품 ~$6,999에 올라와 있습니다. 여기의 가격을 스냅샷으로 취급하십시오 — 아래에 밝힌 신품 가격을 제외하면 2026년 12월 10~11일에 수집한 미국 호가이고 PromptQuorum은 어느 것도 검증하지 않았으며, 대부분의 카드에서 중고 호가가 신품보다 낮습니다 — 그리고 구매 전에 신품과 중고를 비교하십시오. RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090, RTX 5090의 신품 가격은 [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)(2026년 12월 21일) 기준입니다.',
           '**보급형 추천: NVIDIA RTX 3060 12 GB** (신품 ~$375-430, 중고 호가 ~$325-360) — 7B 모델(Llama 2 7B Q4_0에서 ~76 토큰/초, 개발자 보고)을 실행하고 Q4에서 대부분의 13B 모델도 처리합니다.',
-          '**중급형 추천: NVIDIA RTX 5060 Ti 16 GB** (신품 ~$840, 중고 호가 ~$725) — 16 GB VRAM으로 여유 있는 컨텍스트와 함께 14B 모델을 해결하며, 448 GB/s 메모리 대역폭(~91 토큰/초, 개발자 보고)은 구형 RTX 4060 Ti 16 GB의 288 GB/s(8 GB 버전 ~64 토큰/초, 개발자 보고)보다 높습니다. 중고 RTX 4060 Ti 16 GB의 호가는 약 $650입니다. BuySellRAM은 이 카드의 소매점 매물을 찾지 못했으므로 신품 ~$800은 재판매 시장의 호가입니다.',
-          '**고급형 추천: NVIDIA RTX 4080 Super 16 GB** (신품 ~$1,977, 중고 호가 ~$1,150) — 여기서 가장 비싼 신품 16 GB 카드입니다 (~148 토큰/초, 개발자 보고). RTX 5070 Ti (신품 ~$1,500)와 RTX 4070 Ti Super (신품 ~$1,599, 중고 ~$1,100)는 신품 기준으로 더 저렴하고 가성비가 더 좋을 수 있으며, RTX 5070 Ti는 같은 개발자 측정에서 더 빠릅니다 (~177 토큰/초).',
-          '**고성능 추천: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — RTX 4090(신품 ~$4,800, 중고 호가 ~$2,790)은 33B 모델을 실행하며, 중고 RTX 3090 24 GB(호가 ~$1,600-1,700, 여기서 비교하는 10종에는 포함되지 않음)는 같은 24 GB를 더 싸게 제공합니다. 이 가이드의 카드 중 70B에 근접하는 것은 RTX 5090(신품 ~$7,100, 중고 ~$5,900)뿐이고 그것도 공격적인 양자화나 CPU로의 부분 오프로드가 있어야 합니다(Q4의 70B는 Ollama 기준 약 43 GB).',
+          '**중급형 추천: NVIDIA RTX 5060 Ti 16 GB** (신품 ~$829, 중고 호가 ~$725) — 16 GB VRAM으로 여유 있는 컨텍스트와 함께 14B 모델을 해결하며, 448 GB/s 메모리 대역폭(~91 토큰/초, 개발자 보고)은 구형 RTX 4060 Ti 16 GB의 288 GB/s(8 GB 버전 ~64 토큰/초, 개발자 보고)보다 높습니다. 중고 RTX 4060 Ti 16 GB의 호가는 약 $650입니다. BuySellRAM은 이 카드의 소매점 매물을 찾지 못했으므로 신품 ~$800은 재판매 시장의 호가입니다.',
+          '**고급형 추천: NVIDIA RTX 4080 Super 16 GB** (신품 ~$1,977, 중고 호가 ~$1,150) — 여기서 가장 비싼 신품 16 GB 카드입니다 (~148 토큰/초, 개발자 보고). RTX 5070 Ti (신품 ~$1,399)와 RTX 4070 Ti Super (신품 ~$1,499, 중고 ~$1,100)는 신품 기준으로 더 저렴하고 가성비가 더 좋을 수 있으며, RTX 5070 Ti는 같은 개발자 측정에서 더 빠릅니다 (~177 토큰/초).',
+          '**고성능 추천: NVIDIA RTX 4090 24 GB / RTX 5090 32 GB** — RTX 4090(신품 ~$4,799, 중고 호가 ~$2,790)은 33B 모델을 실행하며, 중고 RTX 3090 24 GB(호가 ~$1,600-1,700, 여기서 비교하는 10종에는 포함되지 않음)는 같은 24 GB를 더 싸게 제공합니다. 이 가이드의 카드 중 70B에 근접하는 것은 RTX 5090(신품 ~$6,999, 중고 ~$5,900)뿐이고 그것도 공격적인 양자화나 CPU로의 부분 오프로드가 있어야 합니다(Q4의 70B는 Ollama 기준 약 43 GB).',
           '**AMD는 실행 가능하지만 설정 작업이 더 많습니다.** RX 6700 XT (12 GB)와 RX 7800 XT (16 GB)는 경쟁력 있는 가격에 VRAM을 제공하지만, ROCm 설정 시간은 배포판과 카드에 따라 다릅니다.',
           '**전력 소비는 등급에 따라 증가합니다.** RTX 3060은 170 W를 사용하고, RTX 5090의 TGP는 575 W이며, [NVIDIA는](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 필요 시스템 전력 1000 W(Ryzen 9 9950X 구성)와 PSU 검사기 최소값 850 W를 제시합니다. 카드 가격과 함께 파워 서플라이 비용도 예산에 포함하십시오.',
         ],
@@ -5340,7 +5348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '빠른 사실',
         items: [
           '**보급형 등급($325-430):** RTX 3060 12 GB 또는 RX 6700 XT 12 GB — 7B와 대부분의 13B 모델을 실행합니다.',
-          '**중급형 등급($650-840):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB 또는 RX 7800 XT 16 GB — 14B 모델을 편안하게 실행합니다.',
+          '**중급형 등급($650-830):** RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB 또는 RX 7800 XT 16 GB — 14B 모델을 편안하게 실행합니다.',
           '**고급형 등급($1,100-2,000):** RTX 4080 Super, RTX 5070 Ti 또는 RTX 4070 Ti Super, 모두 16 GB — 빠른 14B 추론, 가벼운 22B 작업.',
           '**고성능 등급($2,800+):** RTX 4090 24 GB 또는 RTX 5090 32 GB — 33B 모델, 70B는 5090에서 공격적인 양자화나 CPU로의 부분 오프로드로만 가능합니다.',
           '**Q4_K_M VRAM 기본 규칙:** 파라미터 10억 개당 약 0.6 GB, 여기에 컨텍스트와 도구를 위한 2-4 GB 추가.',
@@ -5353,7 +5361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '편집자 추천 (프리미엄 16 GB): RTX 4080 Super',
         highlight: true,
         content:
-          '**프리미엄 16 GB 카드를 원하는 구매자에게 NVIDIA RTX 4080 Super 16 GB는 편집자 추천입니다. 가성비가 아니라 프리미엄 16 GB 구성을 위한 선택입니다.** 16 GB VRAM으로 여유 있는 컨텍스트와 함께 14B 모델을 처리하고, Llama 2 7B Q4_0에서 약 148 토큰/초(개발자 보고)를 제공하며, 신품 ~$1,977로 여기서 가장 비싼 신품 16 GB 카드입니다. 중고 호가 ~$1,150는 훨씬 낮습니다. RTX 5070 Ti (신품 ~$1,500, 중고 ~$1,275, ~177 토큰/초)와 RTX 4070 Ti Super (신품 ~$1,599, 중고 ~$1,100, ~132 토큰/초)는 가성비가 더 좋을 수 있고, RTX 5070 Ti는 같은 개발자 측정에서 더 빠릅니다. 예산이 $850 이하로 고정되어 있다면 RTX 5060 Ti 16 GB가 가성비 선택입니다. 구체적으로 33B 또는 70B 모델이 필요한 경우에만 더 많이 지출하십시오.',
+          '**프리미엄 16 GB 카드를 원하는 구매자에게 NVIDIA RTX 4080 Super 16 GB는 편집자 추천입니다. 가성비가 아니라 프리미엄 16 GB 구성을 위한 선택입니다.** 16 GB VRAM으로 여유 있는 컨텍스트와 함께 14B 모델을 처리하고, Llama 2 7B Q4_0에서 약 148 토큰/초(개발자 보고)를 제공하며, 신품 ~$1,977로 여기서 가장 비싼 신품 16 GB 카드입니다. 중고 호가 ~$1,150는 훨씬 낮습니다. RTX 5070 Ti (신품 ~$1,399, 중고 ~$1,275, ~177 토큰/초)와 RTX 4070 Ti Super (신품 ~$1,499, 중고 ~$1,100, ~132 토큰/초)는 가성비가 더 좋을 수 있고, RTX 5070 Ti는 같은 개발자 측정에서 더 빠릅니다. 예산이 $850 이하로 고정되어 있다면 RTX 5060 Ti 16 GB가 가성비 선택입니다. 구체적으로 33B 또는 70B 모델이 필요한 경우에만 더 많이 지출하십시오.',
         callouts: [
           {
             type: 'note',
@@ -5381,7 +5389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'comparison-table',
         title: '2026년 로컬 LLM용 10종 GPU 비교',
         content:
-          'VRAM과 전력 소비 수치는 제조사 사양입니다. 「개발자 보고」로 표시한 속도는 출처에 링크된 llama.cpp 스코어보드의 개발자 보고 llama-bench 결과(Llama 2 7B Q4_0, CUDA)입니다. 항목은 서로 다른 사용자와 빌드에서 나온 것이며 PromptQuorum은 다시 측정하지 않았습니다. RTX 4060 Ti 16 GB 수치는 8 GB 버전의 결과입니다(동일한 GPU 다이, 288 GB/s 메모리 대역폭). RX 6700 XT와 RX 7800 XT는 해당 스코어보드에 결과가 없으므로 속도는 메모리 대역폭에서 측정 결과에 비례해 환산한 대략적인 추정치(추정)입니다. 가격은 링크된 BuySellRAM 데이터의 미국 최저 호가(2026년 12월 10~11일 수집)입니다. BuySellRAM이 소매점 가격을 보고하지 않은 카드(RTX 3060은 소매점 가격을 RTX 40과 RTX 50만 수집하기 때문이고, RTX 4060 Ti 16 GB는 소매점 매물을 찾지 못했기 때문입니다)의 신품 가격은 재판매 시장의 호가입니다. BuySellRAM에 따르면 소매점 호가는 출시 가격의 약 3.55배(RTX 5090), 약 2배(RTX 5060 Ti와 RTX 5070 Ti)였으므로 구매 전에 다시 확인하십시오(페이지 갱신일 참조). 링크된 보급형 GPU 페이지는 이러한 호가 대신 InsiderLLM의 낙찰 가격을 사용하므로(예: RTX 3060 12 GB 중고 $310-350, 2026년 11월 17~26일) 두 페이지의 수치가 다릅니다.',
+          'VRAM과 전력 소비 수치는 제조사 사양입니다. 「개발자 보고」로 표시한 속도는 출처에 링크된 llama.cpp 스코어보드의 개발자 보고 llama-bench 결과(Llama 2 7B Q4_0, CUDA)입니다. 항목은 서로 다른 사용자와 빌드에서 나온 것이며 PromptQuorum은 다시 측정하지 않았습니다. RTX 4060 Ti 16 GB 수치는 8 GB 버전의 결과입니다(동일한 GPU 다이, 288 GB/s 메모리 대역폭). RX 6700 XT와 RX 7800 XT는 해당 스코어보드에 결과가 없으므로 속도는 메모리 대역폭에서 측정 결과에 비례해 환산한 대략적인 추정치(추정)입니다. 가격은 링크된 BuySellRAM 데이터의 미국 최저 호가(2026년 12월 10~11일 수집)입니다. BuySellRAM이 소매점 가격을 보고하지 않은 카드(RTX 3060은 소매점 가격을 RTX 40과 RTX 50만 수집하기 때문이고, RTX 4060 Ti 16 GB는 소매점 매물을 찾지 못했기 때문입니다)의 신품 가격은 재판매 시장의 호가입니다. BuySellRAM에 따르면 소매점 호가는 출시 가격의 약 3.55배(RTX 5090), 약 2배(RTX 5060 Ti와 RTX 5070 Ti)였으므로 구매 전에 다시 확인하십시오(페이지 갱신일 참조). 링크된 보급형 GPU 페이지는 이러한 호가 대신 InsiderLLM의 낙찰 가격을 사용하므로(예: RTX 3060 12 GB 중고 $310-350, 2026년 11월 17~26일) 두 페이지의 수치가 다릅니다. RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090, RTX 5090의 신품 가격은 [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)(2026년 12월 21일) 기준입니다.',
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -5423,7 +5431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             '속도 (7B Q4)': '~91 토큰/초 (개발자 보고)',
             '전력 소비': '180 W',
-            '가격 (미국, 2026)': '신품 $840 / 중고 $725',
+            '가격 (미국, 2026)': '신품 $829 / 중고 $725',
             '적합 용도': '중급형 — 14B, 최신 세대',
           },
           {
@@ -5439,7 +5447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             '속도 (7B Q4)': '~132 토큰/초 (개발자 보고)',
             '전력 소비': '285 W',
-            '가격 (미국, 2026)': '신품 $1,599 / 중고 $1,100',
+            '가격 (미국, 2026)': '신품 $1,499 / 중고 $1,100',
             '적합 용도': '14B 고속, 저전력 소비',
           },
           {
@@ -5447,7 +5455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '16 GB',
             '속도 (7B Q4)': '~177 토큰/초 (개발자 보고)',
             '전력 소비': '300 W',
-            '가격 (미국, 2026)': '신품 $1,500 / 중고 $1,275',
+            '가격 (미국, 2026)': '신품 $1,399 / 중고 $1,275',
             '적합 용도': '14B 고속, 가성비 16 GB',
           },
           {
@@ -5463,7 +5471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '24 GB',
             '속도 (7B Q4)': '~186 토큰/초 (개발자 보고)',
             '전력 소비': '450 W',
-            '가격 (미국, 2026)': '신품 $4,800 / 중고 $2,790',
+            '가격 (미국, 2026)': '신품 $4,799 / 중고 $2,790',
             '적합 용도': '33B 모델, 70B용 이중 GPU',
           },
           {
@@ -5471,7 +5479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'VRAM': '32 GB',
             '속도 (7B Q4)': '~290 토큰/초 (개발자 보고)',
             '전력 소비': '575 W',
-            '가격 (미국, 2026)': '신품 $7,100 / 중고 $5,900',
+            '가격 (미국, 2026)': '신품 $6,999 / 중고 $5,900',
             '적합 용도': '70B (공격적인 양자화나 오프로드 전제)',
           },
         ],
@@ -5535,11 +5543,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       midTier: {
         id: 'mid-tier',
-        title: '중급형 등급 ($650-840): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB, RX 7800 XT',
+        title: '중급형 등급 ($650-830): RTX 5060 Ti 16 GB, RTX 4060 Ti 16 GB, RX 7800 XT',
         content:
           '**중급형이 존재하는 이유는 하나입니다: 16 GB VRAM이 12 GB 카드가 쓸 만한 컨텍스트로 수용할 수 없는 14B 모델을 해결하기 때문입니다.** 14B급 모델이 목표라면 이것이 가장 저렴하게 제대로 실행할 수 있는 등급입니다. RTX 5060 Ti 16 GB는 최신 세대 선택입니다. 이 가이드에서 사용한 호가 기준으로는 구형 RTX 4060 Ti 16 GB가 중고로 더 저렴하고(~$650 대 ~$725), 신품 ~$800은 소매점 매물이 없는 재판매 가격이므로 둘은 가깝습니다.',
         items: [
-          '**RTX 5060 Ti 16 GB (신품 ~$840 / 중고 호가 ~$725, 출시 가격 $429):** GDDR7 16 GB, 180 W, 448 GB/s 메모리 대역폭. PromptQuorum은 이 가이드를 위해 벤치마크하지 않았으며, llama.cpp 스코어보드에는 Llama 2 7B Q4_0에서 약 91 토큰/초(개발자 보고)로 나옵니다. Qwen3 14B급 모델을 편안하게 실행합니다. BuySellRAM에 따르면 소매점 호가는 출시 가격의 약 1.96배였습니다.',
+          '**RTX 5060 Ti 16 GB (신품 ~$829 / 중고 호가 ~$725, 출시 가격 $429):** GDDR7 16 GB, 180 W, 448 GB/s 메모리 대역폭. PromptQuorum은 이 가이드를 위해 벤치마크하지 않았으며, llama.cpp 스코어보드에는 Llama 2 7B Q4_0에서 약 91 토큰/초(개발자 보고)로 나옵니다. Qwen3 14B급 모델을 편안하게 실행합니다. BuySellRAM에 따르면 소매점 호가는 출시 가격의 약 1.96배였습니다.',
           '**RTX 4060 Ti 16 GB (신품 ~$800 / 중고 호가 ~$650):** VRAM 16 GB, 165 W, 7B 모델 약 64 토큰/초(8 GB 버전의 llama.cpp 스코어보드 값, 개발자 보고). 8 GB 버전과 동일한 GPU 다이와 288 GB/s 메모리 대역폭을 사용하므로 토큰당 속도는 비슷합니다. 16 GB 버전은 용량을 구매하는 것이지 순수 속도를 구매하는 것이 아닙니다. 중고로는 RTX 5060 Ti 16 GB보다 약 $75 낮게 나와 있습니다(~$650 대 ~$725). BuySellRAM은 이 카드의 소매점 매물을 찾지 못했으므로 신품 ~$800은 재판매 시장의 호가입니다.',
           '**RX 7800 XT (AMD 가격: 최신 매물 확인, BuySellRAM 데이터는 NVIDIA만 포함):** VRAM 16 GB, 263 W. 이 가이드를 위해 측정하지 않았습니다. 7B Q4에서 약 90-115 토큰/초를 예상하며(메모리 대역폭에서 환산한 대략적 추정치이며 실측 아님), AMD ROCm 설정이 단점입니다.',
           '**이 등급을 선택하는 이유:** 14B 모델을 원하거나, 낮은 전력 소비를 원하거나 (RTX 4060 Ti), 가능한 가장 낮은 가격에 16 GB를 원합니다.',
@@ -5548,7 +5556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'RTX 4060 Ti 16 GB는 8 GB 버전에 비해 용량 업그레이드이지 속도 업그레이드가 아닙니다 — 초당 토큰 수가 늘어날 것을 기대해서가 아니라 14B 모델을 수용해야 해서 구매하십시오. RTX 5060 Ti 16 GB는 더 빠른 선택지이며, 이 가이드에서 사용한 호가 기준으로 조금 더 비쌉니다(신품 ~$840 대 ~$800, 중고 ~$725 대 ~$650).',
+            text: 'RTX 4060 Ti 16 GB는 8 GB 버전에 비해 용량 업그레이드이지 속도 업그레이드가 아닙니다 — 초당 토큰 수가 늘어날 것을 기대해서가 아니라 14B 모델을 수용해야 해서 구매하십시오. RTX 5060 Ti 16 GB는 더 빠른 선택지이며, 이 가이드에서 사용한 호가 기준으로 조금 더 비쌉니다(신품 ~$829 대 ~$800, 중고 ~$725 대 ~$650).',
           },
         ],
         affiliateLinks: [
@@ -5556,7 +5564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5060+Ti+16GB',
             productName: 'NVIDIA RTX 5060 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '725-840',
+            priceRange: '725-830',
             label: 'Amazon에서 RTX 5060 Ti 16GB 가격 보기',
           },
           {
@@ -5580,9 +5588,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**고급형은 16 GB VRAM을 유지하지만 7B-14B 모델을 즉각적으로 느끼게 하고 22B를 사용 가능하게 만드는 속도를 추가합니다.** 세 카드 모두 중급형과 동일한 모델을 수용합니다. 초당 토큰에 비용을 지불하는 것이지 용량에 지불하는 것이 아닙니다. 2026년 가격 급등으로 이 등급과 중급형 사이의 격차가 벌어졌습니다.',
         items: [
-          '**RTX 4080 Super 16 GB (신품 ~$1,977 / 중고 호가 ~$1,150):** VRAM 16 GB, 320 W, Llama 2 7B Q4_0에서 약 148 토큰/초(개발자 보고). 프리미엄 16 GB 선택으로서의 편집자 추천 — 여기서 가장 비싼 신품 카드이며, 아래 두 카드보다 약 $380-480 비싸고 같은 측정에서 RTX 5070 Ti보다 느립니다. 중고 기준으로는 호가가 중고 RTX 5070 Ti보다 낮습니다.',
-          '**RTX 5070 Ti 16 GB (신품 ~$1,500 / 중고 호가 ~$1,275, [출시 가격 $749](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** GDDR7 16 GB, 300 W, 896 GB/s 메모리 대역폭. 이 가이드를 위해 벤치마크하지 않았으며, llama.cpp 스코어보드에는 Llama 2 7B Q4_0에서 약 177 토큰/초(개발자 보고)로 나옵니다.',
-          '**RTX 4070 Ti Super 16 GB (신품 ~$1,599 / 중고 호가 ~$1,100):** VRAM 16 GB, 285 W, 약 132 토큰/초(개발자 보고). 이 등급에서 중고 호가가 가장 낮고 세 카드 중 전력 소모가 가장 낮습니다. 신품으로는 RTX 5070 Ti보다 비쌉니다.',
+          '**RTX 4080 Super 16 GB (신품 ~$1,977 / 중고 호가 ~$1,150):** VRAM 16 GB, 320 W, Llama 2 7B Q4_0에서 약 148 토큰/초(개발자 보고). 프리미엄 16 GB 선택으로서의 편집자 추천 — 여기서 가장 비싼 신품 카드이며, 아래 두 카드보다 약 $480-580 비싸고 같은 측정에서 RTX 5070 Ti보다 느립니다. 중고 기준으로는 호가가 중고 RTX 5070 Ti보다 낮습니다.',
+          '**RTX 5070 Ti 16 GB (신품 ~$1,399 / 중고 호가 ~$1,275, [출시 가격 $749](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics)):** GDDR7 16 GB, 300 W, 896 GB/s 메모리 대역폭. 이 가이드를 위해 벤치마크하지 않았으며, llama.cpp 스코어보드에는 Llama 2 7B Q4_0에서 약 177 토큰/초(개발자 보고)로 나옵니다.',
+          '**RTX 4070 Ti Super 16 GB (신품 ~$1,499 / 중고 호가 ~$1,100):** VRAM 16 GB, 285 W, 약 132 토큰/초(개발자 보고). 이 등급에서 중고 호가가 가장 낮고 세 카드 중 전력 소모가 가장 낮습니다. 신품으로는 RTX 5070 Ti보다 비쌉니다.',
           '**이 등급을 선택하는 이유:** 14B 모델을 지속적으로 실행하며 즉각적으로 원하거나, 경량 22B 작업을 수행하며 여유를 원합니다.',
           '**이 등급을 건너뛰는 이유:** 33B 또는 70B 모델이 필요하다면 어떤 16 GB 카드도 수용할 수 없습니다. 여기에 과다 지출하는 대신 최고급형으로 이동하십시오.',
         ],
@@ -5604,14 +5612,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+5070+Ti+16GB',
             productName: 'NVIDIA RTX 5070 Ti 16GB',
             productCategory: 'gpu',
-            priceRange: '1275-1500',
+            priceRange: '1275-1399',
             label: 'Amazon에서 RTX 5070 Ti 가격 보기',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+4070+Ti+Super+16GB',
             productName: 'NVIDIA RTX 4070 Ti Super 16GB',
             productCategory: 'gpu',
-            priceRange: '1100-1599',
+            priceRange: '1100-1499',
             label: 'Amazon에서 RTX 4070 Ti Super 가격 보기',
           },
         ],
@@ -5622,8 +5630,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**최고급형만이 22B 이상의 모델을 실행할 수 있으며, 이 가이드의 카드 중 70B 모델에 근접하는 것은 RTX 5090 32 GB뿐입니다. Q4의 70B는 Ollama 기준 약 43 GB이므로 이 카드도 공격적인 양자화나 CPU로의 부분 오프로드가 필요합니다.** 속도가 아닌 VRAM 용량을 위해 여기에서 구매하십시오. 속도는 부수적인 효과입니다. 2026년 가격 급등은 RTX 5090을 가장 크게 타격했으며, 가격은 주별로 변동됩니다.',
         items: [
-          '**RTX 4090 24 GB (신품 ~$4,800 / 중고 호가 ~$2,790):** VRAM 24 GB, 450 W, Llama 2 7B Q4_0에서 약 186 토큰/초(개발자 보고). Q4의 33B 모델이 들어가지만 여유는 크지 않습니다. 신품 RTX 4090 재고는 얇습니다. BuySellRAM은 재판매 시장의 신품을 ~$3,358, 소매점을 ~$4,800으로 기재했으며, 세 가지 중 중고 호가가 가장 낮습니다.',
-          '**RTX 5090 32 GB (신품 ~$7,100 / 중고 호가 ~$5,900, 출시 가격 $1,999):** GDDR7 VRAM 32 GB, 575 W, Llama 2 7B Q4_0에서 약 290 토큰/초(개발자 보고). 32 GB 용량이 핵심입니다 — 이 가이드에서 32 GB를 갖춘 유일한 카드이지만, Q4의 70B 모델은 Ollama 기준 약 43 GB이므로 여전히 공격적인 양자화나 CPU로의 부분 오프로드가 필요합니다. BuySellRAM에 따르면 신품 최저가의 중앙값은 10월 ~$9,344에서 12월 ~$7,200으로 내려왔지만(약 23% 하락) 8월보다는 약 60% 높았고, 중고 호가는 신품보다 낮습니다.',
+          '**RTX 4090 24 GB (신품 ~$4,799 / 중고 호가 ~$2,790):** VRAM 24 GB, 450 W, Llama 2 7B Q4_0에서 약 186 토큰/초(개발자 보고). Q4의 33B 모델이 들어가지만 여유는 크지 않습니다. 신품 RTX 4090 재고는 얇습니다. BuySellRAM은 재판매 시장의 신품을 ~$3,358, 소매점을 ~$4,800으로 기재했으며, 세 가지 중 중고 호가가 가장 낮습니다.',
+          '**RTX 5090 32 GB (신품 ~$6,999 / 중고 호가 ~$5,900, 출시 가격 $1,999):** GDDR7 VRAM 32 GB, 575 W, Llama 2 7B Q4_0에서 약 290 토큰/초(개발자 보고). 32 GB 용량이 핵심입니다 — 이 가이드에서 32 GB를 갖춘 유일한 카드이지만, Q4의 70B 모델은 Ollama 기준 약 43 GB이므로 여전히 공격적인 양자화나 CPU로의 부분 오프로드가 필요합니다. BuySellRAM에 따르면 신품 최저가의 중앙값은 10월 ~$9,344에서 12월 ~$7,200으로 내려왔지만(약 23% 하락) 8월보다는 약 60% 높았고, 중고 호가는 신품보다 낮습니다.',
           '**중고 RTX 3090 24 GB (중고 호가 ~$1,600-1,700, 위에서 비교한 10종에는 포함되지 않음):** GDDR6X 24 GB, 그래픽카드 전력 350 W, NVIDIA 기준 필요 시스템 전력 750 W, Llama 2 7B Q4_0에서 약 158 토큰/초(개발자 보고). 이 호가 기준으로 RTX 4090과 같은 24 GB를 약 40% 낮은 가격에 제공합니다(~$1,600-1,700 대 ~$2,790). 중고 RTX 3090 두 장은 48 GB가 되며 약 $3,190-3,400이지만, PromptQuorum은 멀티 GPU 구성을 테스트하지 않았고 중고 카드에는 상태 위험이 있으므로 반품이 가능한 판매자를 선호하십시오.',
           '**이 등급을 선택하는 이유:** 33B 또는 70B 모델이 필요하거나, 배치 추론을 실행하거나, 몇 년간 교체 없이 사용할 카드를 원합니다.',
           '**이 등급을 건너뛰는 이유:** 7B-14B 모델에는 과합니다 — 고급형은 이 크기에서 즉각적인 응답을 $2,800+ 대신 약 $1,100-2,000에, 450-575 W 대신 285-320 W로 제공합니다.',
@@ -5635,7 +5643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'RTX 4090 한 장당 중고 호가 ~$2,790(BuySellRAM) 기준으로 두 장은 약 $5,580이며, 중고 RTX 5090 한 장(~$5,900, 신품 ~$7,100)과 비슷합니다. RTX 5090 한 장은 설치가 더 간단하지만 32 GB에는 Q4의 70B 모델(약 43 GB)이 들어가지 않아 부분 CPU 오프로드나 더 강한 양자화가 필요합니다. 24 GB 카드 두 장이면 들어갑니다.',
+            text: 'RTX 4090 한 장당 중고 호가 ~$2,790(BuySellRAM) 기준으로 두 장은 약 $5,580이며, 중고 RTX 5090 한 장(~$5,900, 신품 ~$6,999)과 비슷합니다. RTX 5090 한 장은 설치가 더 간단하지만 32 GB에는 Q4의 70B 모델(약 43 GB)이 들어가지 않아 부분 CPU 오프로드나 더 강한 양자화가 필요합니다. 24 GB 카드 두 장이면 들어갑니다.',
           },
         ],
         affiliateLinks: [
@@ -5643,14 +5651,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=RTX+4090',
             productName: 'NVIDIA RTX 4090 24GB',
             productCategory: 'gpu',
-            priceRange: '2790-4800',
+            priceRange: '2790-4799',
             label: 'Amazon에서 RTX 4090 가격 보기',
           },
           {
             url: 'https://www.amazon.com/s?k=RTX+5090',
             productName: 'NVIDIA RTX 5090 32GB',
             productCategory: 'gpu',
-            priceRange: '5900-7100',
+            priceRange: '5900-6999',
             label: 'Amazon에서 RTX 5090 가격 보기',
           },
         ],
@@ -5747,28 +5755,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             url: 'https://www.amazon.com/s?k=GPU+for+local+LLM',
             productName: '로컬 LLM용 GPU (미국)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon 미국에서 GPU 보기',
           },
           {
             url: 'https://www.amazon.de/s?k=Grafikkarte+RTX',
             productName: '로컬 LLM용 GPU (독일)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon.de에서 GPU 보기',
           },
           {
             url: 'https://www.amazon.fr/s?k=carte+graphique+RTX',
             productName: '로컬 LLM용 GPU (프랑스)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon.fr에서 GPU 보기',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=RTX+GPU',
             productName: '로컬 LLM용 GPU (일본)',
             productCategory: 'gpu',
-            priceRange: '325-7100',
+            priceRange: '325-6999',
             label: 'Amazon.co.jp에서 GPU 보기',
           },
         ],
@@ -5795,7 +5803,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[NVIDIA GeForce RTX 40 시리즈 사양](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — RTX 4060 Ti, 4070 Ti Super, 4080 Super, 4090의 공식 VRAM 용량 및 전력 소비 (TGP) 수치.',
           '[NVIDIA GeForce RTX 5090 사양](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — RTX 5090의 공식 32 GB GDDR7 VRAM, 575 W TGP, 필요 시스템 전력 1000 W(Ryzen 9 9950X 구성), PSU 검사기 최소값 850 W.',
-          '[BuySellRAM — NVIDIA 소비자용 GPU 시장 업데이트](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — 2026년 12월 10~11일에 수집한 미국 신품 및 중고 최저 호가(2026년 12월 23일에 읽음)로, 8월 및 10월과의 비교를 포함하며 이 가이드의 가격에 사용되었습니다 (완료된 거래가 아닌 호가).',
+          '[BuySellRAM — NVIDIA 소비자용 GPU 시장 업데이트](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — 2026년 12월 10~11일에 수집한 미국 신품 및 중고 최저 호가(2026년 12월 23일에 읽음)로, 8월 및 10월과의 비교를 포함하며 이 가이드의 중고 가격과 그 밖의 신품 가격에 사용되었습니다 (완료된 거래가 아닌 호가).',
+          '[Tom’s Hardware — GPU price tracker](https://www.tomshardware.com/news/lowest-gpu-prices) — RTX 5060 Ti 16 GB, RTX 4070 Ti Super, RTX 5070 Ti, RTX 4090, RTX 5090의 신품 가격(2026년 12월 21일).',
           '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — 중고 RTX 3090, RTX 4090, RTX 5090의 소매가 및 낙찰 가격대(2026-11-27 갱신, 2026년 12월 23일에 읽음)로, 대조용으로 사용했습니다. 이전의 [InsiderLLM 가격 상승 기사](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(2026-11-27 갱신)는 가격 섹션에서 인용합니다.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — RTX 3090의 GDDR6X 24 GB, 그래픽카드 전력 350 W, 필요 시스템 전력 750 W (2026년 12월 23일에 읽음).',
           '[Kakaku.com](https://kakaku.com/) — 일본 항목에 언급한 그래픽카드의 최저 표시 가격(엔화, 2026년 12월 23일에 읽음, 판매처 재고는 확인하지 않음).',
@@ -5820,7 +5829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '2026년에 GPU 가격이 왜 이렇게 높습니까?',
-            a: '단일 원인은 확정되지 않았습니다. 거론되는 요인으로는 DRAM/GDDR7 공급, AI 데이터센터 수요, 보도된 생산 변화가 있으며, 출처(InsiderLLM과 BuySellRAM)의 설명은 서로 다릅니다. InsiderLLM은 GDDR7 메모리 부족과 NVIDIA의 데이터센터 AI 우선을 들고, BuySellRAM은 보도된 메모리 비용과 공급 감축이 RTX 5090 가격을 끌어올려야 하지만 가격은 내렸다며 이를 구매자가 물러난 결과로 해석합니다. BuySellRAM의 2026년 12월 데이터에서 카드는 출시 가격을 크게 웃돌았습니다 — RTX 5090은 약 3.55배, RTX 5060 Ti와 RTX 5070 Ti는 약 2배였습니다. RTX 5090은 $1,999에 출시되었지만 신품 ~$7,100 부근에 올라와 있습니다. 해당 데이터에서 대부분의 카드는 중고 호가가 신품보다 낮았습니다.',
+            a: '단일 원인은 확정되지 않았습니다. 거론되는 요인으로는 DRAM/GDDR7 공급, AI 데이터센터 수요, 보도된 생산 변화가 있으며, 출처(InsiderLLM과 BuySellRAM)의 설명은 서로 다릅니다. InsiderLLM은 GDDR7 메모리 부족과 NVIDIA의 데이터센터 AI 우선을 들고, BuySellRAM은 보도된 메모리 비용과 공급 감축이 RTX 5090 가격을 끌어올려야 하지만 가격은 내렸다며 이를 구매자가 물러난 결과로 해석합니다. BuySellRAM의 2026년 12월 데이터에서 카드는 출시 가격을 크게 웃돌았습니다 — RTX 5090은 약 3.55배, RTX 5060 Ti와 RTX 5070 Ti는 약 2배였습니다. 해당 데이터에서 대부분의 카드는 중고 호가가 신품보다 낮았습니다. 이와 별도로 Tom’s Hardware는 2026년 12월 21일 기준 신품 RTX 5090을 $6,999로 올려 두었으며, 출시 가격은 $1,999였습니다.',
           },
           {
             q: '로컬 LLM 실행에 필요한 GPU 요구 사양은 무엇입니까?',
@@ -5828,7 +5837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 LLM에 가장 좋은 그래픽카드는 무엇입니까?',
-            a: '로컬 LLM에 가장 좋은 그래픽카드는 예산 내에서 목표 모델에 충분한 VRAM을 가진 카드입니다. 7B 모델에는 RTX 3060 12 GB(신품 ~$375-430)면 충분합니다. 14B 모델에는 RTX 5060 Ti 16 GB(신품 ~$840) 또는 중고 RTX 4060 Ti 16 GB(~$650)가 중급형 선택입니다. 33B 모델에는 24 GB — RTX 4090 또는 중고 RTX 3090 — 가 필요하고, 70B에는 RTX 5090 32 GB만 근접하며 그것도 공격적인 양자화나 CPU로의 부분 오프로드가 있어야 합니다(Q4의 70B는 Ollama 기준 약 43 GB). CUDA는 보통 추가 설정 없이 작동하므로 NVIDIA 카드가 가장 마찰이 적은 선택입니다.',
+            a: '로컬 LLM에 가장 좋은 그래픽카드는 예산 내에서 목표 모델에 충분한 VRAM을 가진 카드입니다. 7B 모델에는 RTX 3060 12 GB(신품 ~$375-430)면 충분합니다. 14B 모델에는 RTX 5060 Ti 16 GB(신품 ~$829) 또는 중고 RTX 4060 Ti 16 GB(~$650)가 중급형 선택입니다. 33B 모델에는 24 GB — RTX 4090 또는 중고 RTX 3090 — 가 필요하고, 70B에는 RTX 5090 32 GB만 근접하며 그것도 공격적인 양자화나 CPU로의 부분 오프로드가 있어야 합니다(Q4의 70B는 Ollama 기준 약 43 GB). CUDA는 보통 추가 설정 없이 작동하므로 NVIDIA 카드가 가장 마찰이 적은 선택입니다.',
           },
           {
             q: 'RTX 4060 Ti 16 GB가 8 GB 버전보다 빠릅니까?',
@@ -5844,7 +5853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 LLM용으로 RTX 5090이 RTX 4090보다 가치가 있습니까?',
-            a: '단일 카드에서 24 GB를 넘는 용량이 구체적으로 필요한 경우에만 그렇습니다. 예를 들어 70B 모델에 더 가까이 가려는 경우입니다. RTX 5090은 32 GB VRAM으로 RTX 4090의 24 GB를 웃돌며, 이것이 결정적 요인입니다. 7B-33B 모델에서는 RTX 4090이 같은 모델을 수용합니다. 이 가이드에서 사용한 호가 기준으로 RTX 5090은 신품이 RTX 4090의 약 1.5배(~$7,100 대 ~$4,800), 중고가 약 2.1배(~$5,900 대 ~$2,790)이므로, 추가 8 GB가 실제 문제를 해결할 때만 비용을 지불하십시오.',
+            a: '단일 카드에서 24 GB를 넘는 용량이 구체적으로 필요한 경우에만 그렇습니다. 예를 들어 70B 모델에 더 가까이 가려는 경우입니다. RTX 5090은 32 GB VRAM으로 RTX 4090의 24 GB를 웃돌며, 이것이 결정적 요인입니다. 7B-33B 모델에서는 RTX 4090이 같은 모델을 수용합니다. 이 가이드에서 사용한 호가 기준으로 RTX 5090은 신품이 RTX 4090의 약 1.5배(~$6,999 대 ~$4,799), 중고가 약 2.1배(~$5,900 대 ~$2,790)이므로, 추가 8 GB가 실제 문제를 해결할 때만 비용을 지불하십시오.',
           },
           {
             q: '이 GPU들에 어떤 파워 서플라이가 필요합니까?',

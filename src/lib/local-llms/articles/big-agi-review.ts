@@ -427,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Kernfunktion ist Beam: Einen Prompt gleichzeitig an mehrere Modelle senden und die Antworten nebeneinander vergleichen oder zusammenführen.',
           'Es verbindet sich mit 20+ Modell-Anbietern -- OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek und mehr -- sowie jedem OpenAI-kompatiblen Endpunkt, einschließlich lokaler Ollama- oder LM-Studio-Server.',
           'Weitere integrierte Funktionen sind Personas, Echtzeit-Sprachanrufe, Websuche mit Quellenangaben, Bildgenerierung und PDF-Import.',
-          'Self-Hosting ist unter der reinen MIT-Lizenz kostenlos; eine gehostete Version unter big-agi.com bietet eine kostenlose Stufe plus einen optionalen Pro-Plan für 9 $/Monat, jährlich abgerechnet.',
+          'Self-Hosting ist unter der reinen MIT-Lizenz kostenlos; eine gehostete Version unter big-agi.com bietet eine kostenlose Stufe plus einen optionalen Pro-Plan für 9 $/Monat, jährlich abgerechnet. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
         ],
         callouts: [
           { type: 'note', text: 'Diese Rezension ist die Vertiefung zu Big-AGIs Eintrag im [Verzeichnis lokaler LLM-Software](/de/directory) -- dort sehen Sie auf einen Blick, wie Big-AGI im Vergleich zu Dutzenden anderer lokaler KI-Tools abschneidet.' },
@@ -731,7 +731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sa fonctionnalité phare est Beam : envoyer un prompt à plusieurs modèles simultanément et comparer ou fusionner les réponses côte à côte.',
           'Elle se connecte à 20+ fournisseurs de modèles -- OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek et plus -- ainsi qu\'à tout point de terminaison compatible OpenAI, y compris des serveurs Ollama ou LM Studio locaux.',
           'Les autres fonctionnalités intégrées incluent Personas, les appels vocaux en temps réel, la recherche web avec citations, la génération d\'images et l\'import de PDF.',
-          'L\'auto-hébergement est gratuit sous licence MIT pure ; une version hébergée sur big-agi.com propose un niveau gratuit plus un plan Pro optionnel à 9 $/mois, facturé annuellement.',
+          'L\'auto-hébergement est gratuit sous licence MIT pure ; une version hébergée sur big-agi.com propose un niveau gratuit plus un plan Pro optionnel à 9 $/mois, facturé annuellement. Prix en dollars US ; les prix en France peuvent varier.',
         ],
         callouts: [
           { type: 'note', text: 'Cet avis est le complément approfondi de la fiche de Big-AGI dans l\'[Annuaire des logiciels LLM locaux](/fr/directory) -- consultez cette page pour voir comment Big-AGI se compare en un coup d\'œil à des dizaines d\'autres outils d\'IA locale.' },
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '特徴的な機能はBeam：1つのプロンプトを複数モデルに同時送信し、回答を並べて比較または統合します。',
           'OpenAI、Anthropic、Google Gemini、AWS Bedrock、Azure、Mistralなど20以上のモデルプロバイダー、そしてローカルのOllamaやLM Studioサーバーを含むあらゆるOpenAI互換エンドポイントに接続します。',
           'その他の内蔵機能には、ペルソナ、リアルタイム音声通話、引用付きウェブ検索、画像生成、PDFインポートが含まれます。',
-          '純粋なMITライセンスの下で自己ホストは無料。big-agi.comのホスト版は無料プランに加え、月額9ドル（年払い）の任意Proプランを提供します。',
+          '純粋なMITライセンスの下で自己ホストは無料。big-agi.comのホスト版は無料プランに加え、月額9ドル（年払い）の任意Proプランを提供します。価格は米ドル表記です。価格は地域や販売店により異なります。',
         ],
         callouts: [
           { type: 'note', text: 'このレビューは、[ローカルLLMソフトウェアディレクトリ](/ja/directory)にあるBig-AGIの掲載情報を深掘りする記事です -- Big-AGIが他の数十のローカルAIツールと一目でどう比較されるかは、そちらのページをご覧ください。' },
@@ -1640,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Su función distintiva es Beam: enviar un prompt a varios modelos simultáneamente y comparar o fusionar las respuestas en paralelo.',
           'Se conecta a 20+ proveedores de modelos -- OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek y más -- además de cualquier endpoint compatible con OpenAI, incluyendo servidores Ollama o LM Studio locales.',
           'Otras funciones integradas incluyen Personas, llamadas de voz en tiempo real, búsqueda web con citas, generación de imágenes e importación de PDF.',
-          'Auto-alojarlo es gratis bajo licencia MIT pura; una versión alojada en big-agi.com ofrece un nivel gratuito más un plan Pro opcional a 9 $/mes, facturado anualmente.',
+          'Auto-alojarlo es gratis bajo licencia MIT pura; una versión alojada en big-agi.com ofrece un nivel gratuito más un plan Pro opcional a 9 $/mes, facturado anualmente. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
         ],
         callouts: [
           { type: 'note', text: 'Esta reseña es el análisis en profundidad complementario de la ficha de Big-AGI en el [Directorio de software LLM local](/es/directory) -- consulta esa página para ver cómo se compara Big-AGI de un vistazo con docenas de otras herramientas de IA local.' },
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Seu recurso de destaque é o Beam: enviar um prompt para vários modelos simultaneamente e comparar ou mesclar as respostas lado a lado.',
           'Ele se conecta a 20+ provedores de modelos -- OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek e mais -- além de qualquer endpoint compatível com OpenAI, incluindo servidores Ollama ou LM Studio locais.',
           'Outros recursos integrados incluem Personas, chamadas de voz em tempo real, busca na web com citações, geração de imagens e importação de PDF.',
-          'Auto-hospedar é gratuito sob a licença MIT pura; uma versão hospedada em big-agi.com oferece um nível gratuito além de um plano Pro opcional de US$ 9/mês, cobrado anualmente.',
+          'Auto-hospedar é gratuito sob a licença MIT pura; uma versão hospedada em big-agi.com oferece um nível gratuito além de um plano Pro opcional de US$ 9/mês, cobrado anualmente. Preços em dólares; os preços no Brasil podem variar.',
         ],
         callouts: [
           { type: 'note', text: 'Esta análise é o complemento aprofundado da entrada do Big-AGI no [Diretório de software de LLM local](/pt/directory) -- veja essa página para comparar o Big-AGI rapidamente com dezenas de outras ferramentas de IA local.' },
@@ -2549,7 +2549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '대표 기능은 Beam입니다: 하나의 프롬프트를 여러 모델에 동시에 전송하고 답변을 나란히 비교하거나 병합합니다.',
           'OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek 등 20개 이상의 모델 제공업체와, 로컬 Ollama나 LM Studio 서버를 포함한 모든 OpenAI 호환 엔드포인트에 연결됩니다.',
           '그 밖의 내장 기능으로 페르소나, 실시간 음성 통화, 인용을 포함한 웹 검색, 이미지 생성, PDF 가져오기가 있습니다.',
-          '순수 MIT 라이선스 아래 셀프 호스팅은 무료이며, big-agi.com의 호스팅 버전은 무료 플랜에 더해 월 9달러(연간 결제)인 선택적 Pro 플랜을 제공합니다.',
+          '순수 MIT 라이선스 아래 셀프 호스팅은 무료이며, big-agi.com의 호스팅 버전은 무료 플랜에 더해 월 9달러(연간 결제)인 선택적 Pro 플랜을 제공합니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
         ],
         callouts: [
           { type: 'note', text: '이 리뷰는 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 있는 Big-AGI 항목을 심층적으로 다루는 글입니다 -- Big-AGI가 다른 수십 개의 로컬 AI 도구와 한눈에 어떻게 비교되는지는 해당 페이지를 참고하세요.' },

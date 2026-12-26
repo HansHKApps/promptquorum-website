@@ -492,7 +492,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'A RTX 3060 12 GB é boa para LLMs locais?',
-            a: 'Sim — é a melhor relação custo-benefício neste nível de VRAM. A capacidade de 12 GB permite modelos 14B em Q4, que placas de 8 GB não conseguem executar. O preço de segunda mão é tipicamente $280–$350.',
+            a: 'Sim — é a melhor relação custo-benefício neste nível de VRAM. A capacidade de 12 GB permite modelos 14B em Q4, que placas de 8 GB não conseguem executar. O preço de segunda mão é tipicamente $280–$350. Preços em dólares; os preços no Brasil podem variar.',
           },
           {
             q: 'Qual quantização usar na RTX 3060 12 GB?',
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Es buena la RTX 3060 12 GB para LLMs locales?',
-            a: 'Sí — es la mejor relación calidad-precio en este rango de VRAM. La capacidad de 12 GB permite modelos 14B en Q4, que las tarjetas de 8 GB no pueden ejecutar. El precio de segunda mano suele ser $280–$350.',
+            a: 'Sí — es la mejor relación calidad-precio en este rango de VRAM. La capacidad de 12 GB permite modelos 14B en Q4, que las tarjetas de 8 GB no pueden ejecutar. El precio de segunda mano suele ser $280–$350. Precios en dólares estadounidenses. Los precios en tu país pueden variar según impuestos locales.',
           },
           {
             q: '¿Qué cuantización usar en RTX 3060 12 GB?',
@@ -745,7 +745,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'RTX 3060 12 GB는 로컬 LLM에 적합합니까?',
-            a: '예 — 이 VRAM 등급에서 최고의 가성비를 제공합니다. 12 GB 용량은 Q4 기준 14B 모델을 실행할 수 있으며, 8 GB 카드로는 불가능합니다. 중고 가격은 보통 $280–$350입니다.',
+            a: '예 — 이 VRAM 등급에서 최고의 가성비를 제공합니다. 12 GB 용량은 Q4 기준 14B 모델을 실행할 수 있으며, 8 GB 카드로는 불가능합니다. 중고 가격은 보통 $280–$350입니다. 가격은 미국 달러 기준이며 한국에서의 가격은 다를 수 있습니다.',
           },
           {
             q: 'RTX 3060 12 GB에서 어떤 양자화를 사용해야 합니까?',
