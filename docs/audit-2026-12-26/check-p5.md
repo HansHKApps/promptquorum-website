@@ -70,3 +70,44 @@ Refresh integrity: FAIL by script on all 8 files (removed/replaced lines); the s
 - npm run test:article-skin: pass. validate-month-drift: pass. Localized titles: pass.
 - npm run check:page-updater: exit 1. Local-currency strict check reports mac-mini and ide-plugins (older, the base had the same local-currency coverage); edit-history phrase list is site-wide output.
 - No build or install run. Testing claims: no change to a real testing claim seen.
+
+# Round 2 check (second and final independent check), fix commit bd7aff4ac
+
+## Result: FAIL (one open HIGH risk finding; all round 1 items are closed)
+
+| Round 1 open item | Round 2 verdict |
+|---|---|
+| 1. mac-mini parse break (F0302, F0296-F0301) | CLOSED: 8 codeBlock openings restored, all 9 languages; file parses |
+| 2. F0289 ko/ar library links | CLOSED: every ItemList and table link matches its model, 9 languages |
+| 3. Wrong hero pictures (5 sets; includes F0309, F0310, how-to) | CLOSED: references removed in all 9 languages; no article file still points to them; no orphan captions; files kept |
+
+Round 2 changes: nothing wrong found (diff: picture references removed, 8 codeBlock openings, 6 ko/ar links, gemma2 and Kimi coding lines in 9 languages).
+
+## Open item: "none of them phone home" (best-local-llm-ide-plugins-2026) - HIGH, must be fixed
+Older text, not caused by round 2, but false, so it is not acceptable to leave. Lines 236 (en), 570 (de), 874 (fr), 1174 (ja), 1478 (zh), 1787 (es), 2123 (ko), 2461 (pt), 2797 (ar).
+Sources read 26 December 2026: Cline telemetry is on by default (https://docs.cline.bot/more-info/telemetry); Tabby collects usage stats by default (https://tabby.tabbyml.com/docs/administration/usage-collection/). Pointing at a local model does not turn either off. Aider analytics are opt-in (https://aider.chat/docs/more/analytics.html). Continue has opt-out telemetry (search result summary only; its docs page returned 404 at the URL tried).
+The "held page" reason no longer applies (status-p5: page dropped from the refresh test). src/data/seo-holdout.json still lists it, so check:page-updater still warns.
+EN, replace "- none of them phone home when configured this way." (keep the sentence before it) with:
+"- your prompts and code then go to that backend instead of a cloud model. Some of these tools still collect usage data by default (Cline and Tabby do), so switch it off before relying on them offline or for regulated data (Cline: clear \"Allow error and usage reporting\"; Tabby: set TABBY_DISABLE_USAGE_COLLECTION=1)."
+DE: "- Prompts und Code gehen dann an dieses Backend statt an ein Cloud-Modell. Einige dieser Tools erfassen standardmäßig trotzdem Nutzungsdaten (Cline und Tabby), schalte das also ab, bevor du sie offline oder für regulierte Daten einsetzt (Cline: „Allow error and usage reporting\" abwählen; Tabby: TABBY_DISABLE_USAGE_COLLECTION=1 setzen)."
+Same change in the other 7 languages (docs/geo-translation.md).
+
+## Notes (not blocking)
+- top-open-source "new projects" paragraph recommends cloud-only Kimi K2.6 for coding without saying so, in es 893, de 1816, ko 4080, ar 4480 (EN says Devstral Small 2: use that). Same page pt line 1575 FAQ names Kimi K2.6 for frontier coding without "cloud". MEDIUM.
+- "(cloud tag; local GGUF builds need 300+ GB)" still untranslated in de 1688 and ko 3957/3959. DE 1877 Windows path lacks backslashes (older).
+- src/generated/content-metadata.json is stale (generate --check fails); prebuild rewrites it.
+- Round 1 notes on dates and seo:log not re-checked.
+
+## Risk gate, round 2 (EN+DE read in full; other 7 languages: changed passages plus targeted searches)
+| File | Gate | Score | EN C/H/M/L | DE C/H/M/L | Failing item |
+|---|---|---|---|---|---|
+| how-to-install-ollama | PASS | 10/10 | 0/0/1/0 | 0/0/1/0 | - |
+| local-llm-security-privacy-checklist | PASS | 10/10 | 0/0/1/0 | 0/0/1/0 | - |
+| mac-mini-m5-local-ai-server | PASS | 10/10 | 0/0/0/1 | 0/0/0/1 | - |
+| top-open-source-models-ollama | PASS | 9/10 | 0/0/1/1 | 0/0/2/2 | DE/ES/KO/AR stronger than EN on Kimi (10) |
+| best-local-llm-ide-plugins-2026 | REVIEW | 9/10 | 0/1/1/0 | 0/1/1/0 | "none of them phone home" (2) |
+--verify-citations off. Pattern audit, not legal advice.
+Refresh integrity (base bd7aff4ac~1): script FAIL on 4 files for removed lines (picture references and the rewritten coding/speed lines), justified by round 1; mac-mini ok. Copy overlap not checked.
+
+## Checks
+TypeScript parser on all 19 changed .ts files: 0 diagnostics. tsc (8 GB heap): only the 2 old errors in scripts/test-mcp-spec.ts. test:article-skin, validate-image-schema, validate-translations, month drift, localized titles: pass. check:page-updater: local-currency notes on mac-mini and ide-plugins and the holdout warning (as before). No build run.
