@@ -30,11 +30,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Zigbee & Thread USB Dongles for Home Assistant (2026)',
     seoTitle: 'Best Zigbee & Thread Dongles for Home Assistant 2026',
     intro:
-      "A Zigbee coordinator dongle or Thread border router dongle is what turns a mini PC or Raspberry Pi running Home Assistant into a hub that can pair Zigbee and Thread/Matter devices directly. This guide compares five confirmed-current USB and Ethernet/PoE options (checked 2026-08-25; ZBT-2 and ConBee III prices re-checked 2026-12-24): Home Assistant's own Connect ZBT-2 ($49/€45), SONOFF's ZBDongle-E (~$20–27) and Dongle Plus MG24 (~$35.50, the only one here that runs Zigbee and Thread at once), Dresden Elektronik's ConBee III (~€40), and SMLIGHT's SLZB-06 Ethernet/PoE family. None of these have been tested or benchmarked by PromptQuorum — every compatibility and range claim below comes from the manufacturers' own documentation and independent published reviews, cited inline.",
+      "A Zigbee coordinator dongle or Thread border router dongle is what turns a mini PC or Raspberry Pi running Home Assistant into a hub that can pair Zigbee and Thread/Matter devices directly. This guide compares five confirmed-current USB and Ethernet/PoE options (checked 2026-08-25; ZBT-2 and ConBee III prices re-checked 2026-12-24): Home Assistant's own Connect ZBT-2 ($49/€45), SONOFF's ZBDongle-E (~$20–27) and Dongle Plus MG24 (~$35.50, the only one here that runs Zigbee and Thread at once), Dresden Elektronik's ConBee III (~€40), and SMLIGHT's SLZB-06 Ethernet/PoE family. None of these have been tested or benchmarked by PromptQuorum — every compatibility and range claim below comes from the manufacturers' own documentation and independent published reviews, cited inline. Caveat: Home Assistant no longer supports running Zigbee and Thread on one radio (multiprotocol), so for a supported setup use two sticks, one per protocol.",
     metaDescription:
       'Best Zigbee and Thread USB dongles for Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE coordinators, current prices, and which one to buy.',
     twitterDescription:
-      'Zigbee + Thread USB dongle buying guide for Home Assistant — ZBT-2, SONOFF, ConBee III, and Ethernet/PoE coordinators compared, current prices checked Aug 2026.',
+      'Zigbee + Thread USB dongle buying guide for Home Assistant — ZBT-2, SONOFF, ConBee III, and Ethernet/PoE coordinators compared, with dated prices.',
     readTime: '11 min read',
     educationalLevel: 'Intermediate',
     audience: 'Home Assistant users choosing a Zigbee coordinator or Thread border router dongle',
@@ -48,20 +48,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      "**Buy the Home Assistant Connect ZBT-2 ($49/€45) if you want the official, best-supported Zigbee-or-Thread USB dongle — it's the current-generation Silicon Labs MG24 hardware with first-party Home Assistant integration, replacing the discontinued Connect ZBT-1.** Budget alternative: SONOFF's ZBDongle-E (~$20–27, Zigbee only). Want Zigbee and Thread running at once, on one dongle? That's the SONOFF Dongle Plus MG24 (~$35.50), not the ZBT-2 — the ZBT-2 runs one protocol at a time, confirmed on Home Assistant's own FAQ.",
+      "**Buy the Home Assistant Connect ZBT-2 ($49/€45) if you want the official, best-supported Zigbee-or-Thread USB dongle — it's the current-generation Silicon Labs MG24 hardware with first-party Home Assistant integration, replacing the discontinued Connect ZBT-1.** Budget alternative: SONOFF's ZBDongle-E (~$20–27, Zigbee only). Want Zigbee and Thread running at once, on one dongle? That's the SONOFF Dongle Plus MG24 (~$35.50), not the ZBT-2 — the ZBT-2 runs one protocol at a time, confirmed on Home Assistant's own FAQ. Caveat: Home Assistant no longer supports running Zigbee and Thread on one radio (multiprotocol), so for a supported setup use two sticks, one per protocol.",
     quickAnswerTop: {
       en: {
         question: 'What is the best Zigbee and Thread USB dongle for Home Assistant?',
         answer:
-          "For most buyers: Home Assistant's own Connect ZBT-2 ($49/€45, Silicon Labs MG24 chipset) — official first-party hardware, runs Zigbee or Thread (not simultaneously), replaces the discontinued Connect ZBT-1/SkyConnect. Budget Zigbee-only pick: SONOFF ZBDongle-E (~$20–27, EFR32MG21 chipset, +20dBm). If you need Zigbee and Thread running at the same time on one dongle: SONOFF's Dongle Plus MG24 (~$35.50, EFR32MG24) is the option confirmed to do that — the ZBT-2 cannot. For deCONZ/Phoscon users or firmware flexibility: Dresden Elektronik's ConBee III (~€40). For large houses, multi-floor coverage, or a server-cabinet setup: SMLIGHT's SLZB-06 Ethernet/PoE family lets you place the radio away from the mini PC entirely.",
+          "For most buyers: Home Assistant's own Connect ZBT-2 ($49/€45, Silicon Labs MG24 chipset) — official first-party hardware, runs Zigbee or Thread (not simultaneously), replaces the discontinued Connect ZBT-1/SkyConnect. Budget Zigbee-only pick: SONOFF ZBDongle-E (~$20–27, EFR32MG21 chipset, +20dBm). If you need Zigbee and Thread running at the same time on one dongle: SONOFF's Dongle Plus MG24 (~$35.50, EFR32MG24) is the option confirmed to do that — the ZBT-2 cannot. For deCONZ/Phoscon users or firmware flexibility: Dresden Elektronik's ConBee III (~€40). For large houses, multi-floor coverage, or a server-cabinet setup: SMLIGHT's SLZB-06 Ethernet/PoE family lets you place the radio away from the mini PC entirely. Caveat: Home Assistant no longer supports running Zigbee and Thread on one radio (multiprotocol), so for a supported setup use two sticks, one per protocol.",
         bullets: [
           'Best overall: Home Assistant Connect ZBT-2 — $49/€45, official hardware, Zigbee or Thread (one at a time)',
           'Best budget Zigbee: SONOFF ZBDongle-E — ~$20–27, EFR32MG21 chipset',
-          'Best simultaneous Zigbee+Thread: SONOFF Dongle Plus MG24 — ~$35.50, EFR32MG24 chipset',
+          'Best simultaneous Zigbee+Thread: SONOFF Dongle Plus MG24 — ~$35.50, EFR32MG24 chipset (unsupported by Home Assistant; for a supported setup use two sticks)',
           'Best Ethernet/PoE for large homes: SMLIGHT SLZB-06 family — place the radio anywhere on your network',
           'Verify the exact model name before buying — "Dongle Plus" alone is not enough; confirm ZBDongle-E vs -P vs MG24',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Final Buying Decision', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'The Home Assistant Connect ZBT-2 ($49/€45) is the best overall Zigbee-or-Thread USB dongle for Home Assistant in 2026, with the SONOFF ZBDongle-E (~$20–27) as the budget Zigbee-only pick and the SONOFF Dongle Plus MG24 (~$35.50) the only one here confirmed to run Zigbee and Thread simultaneously.' },
+      { type: 'one-sentence', content: 'The Home Assistant Connect ZBT-2 ($49/€45) is the best overall Zigbee-or-Thread USB dongle for Home Assistant in 2026, with the SONOFF ZBDongle-E (~$20–27) as the budget Zigbee-only pick and the SONOFF Dongle Plus MG24 (~$35.50) the only one here confirmed to run Zigbee and Thread simultaneously. Caveat: Home Assistant no longer supports running Zigbee and Thread on one radio (multiprotocol), so for a supported setup use two sticks, one per protocol.' },
       { type: 'plain-terms', content: 'A mini PC or Raspberry Pi running Home Assistant usually has no built-in radio for Zigbee sensors, bulbs, or plugs. A small USB dongle (or an Ethernet/PoE box for larger homes) adds that radio. Thread works the same way, though many households already own a Thread border router without realizing it — check your existing smart speakers before buying anything.' },
     ],
     sections: {
@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Best overall: Home Assistant Connect ZBT-2 ($49/€45) — official MG24 hardware, Zigbee or Thread (not both at once)',
           'Best budget: SONOFF ZBDongle-E (~$20–27) — Zigbee-only, EFR32MG21 chipset, +20dBm output',
-          'Best for simultaneous Zigbee + Thread on one dongle: SONOFF Dongle Plus MG24 (~$35.50) — the ZBT-2 cannot do this',
+          'Best for simultaneous Zigbee + Thread on one dongle: SONOFF Dongle Plus MG24 (~$35.50) — the ZBT-2 cannot do this (unsupported by Home Assistant; for a supported setup use two sticks)',
           'Best Ethernet/PoE: SMLIGHT SLZB-06 family — for large homes, multi-floor coverage, or a server-cabinet install',
           'You might not need to buy anything: check whether an existing smart speaker or hub is already a Thread border router first',
           'Every price and spec below was checked 2026-08-25 against manufacturer sources (ZBT-2 and ConBee III prices re-checked 2026-12-24) — none of this hardware has been tested by PromptQuorum',
@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'Which Thread USB Dongle?',
         content:
-          '**Buy the Home Assistant Connect ZBT-2 ($49/€45) as your Thread USB dongle, unless you also need Zigbee at the same time.** The ZBT-2 runs Thread or Zigbee, one at a time. For Thread and Zigbee together on one dongle, choose the SONOFF Dongle Plus MG24 (~$35.50). The SONOFF ZBDongle-E (~$20–27) is Zigbee only, and the ConBee III needs a separately flashed OpenThread firmware, also one mode at a time. A smart speaker or hub you already own may be a Thread border router, so check that before buying.',
+          '**Buy the Home Assistant Connect ZBT-2 ($49/€45) as your Thread USB dongle, unless you also need Zigbee at the same time.** The ZBT-2 runs Thread or Zigbee, one at a time. For Thread and Zigbee together on one dongle, choose the SONOFF Dongle Plus MG24 (~$35.50). The SONOFF ZBDongle-E (~$20–27) is Zigbee only, and the ConBee III needs a separately flashed OpenThread firmware, also one mode at a time. A smart speaker or hub you already own may be a Thread border router, so check that before buying. Caveat: Home Assistant no longer supports running Zigbee and Thread on one radio (multiprotocol), so for a supported setup use two sticks, one per protocol.',
       },
       topPicks: {
         id: 'top-picks',
@@ -117,14 +117,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Award: 'Best overall', Product: 'HA Connect ZBT-2 ($49/€45)', 'Best for': 'Most buyers, official support' },
           { Award: 'Best budget', Product: 'SONOFF ZBDongle-E (~$20–27)', 'Best for': 'Zigbee-only, lowest cost' },
-          { Award: 'Best Zigbee+Thread', Product: 'SONOFF Dongle Plus MG24 (~$35.50)', 'Best for': 'Both protocols at once' },
+          { Award: 'Best Zigbee+Thread', Product: 'SONOFF Dongle Plus MG24 (~$35.50)', 'Best for': 'Both on one stick (unsupported)' },
           { Award: 'Best Ethernet/PoE', Product: 'SMLIGHT SLZB-06 (~$60–85)', 'Best for': 'Large/multi-floor homes' },
           { Award: 'Best deCONZ pick', Product: 'ConBee III (~€40)', 'Best for': 'Phoscon/deCONZ users' },
         ],
         items: [
           "Best overall — Home Assistant Connect ZBT-2 ($49/€45): current-generation Silicon Labs MG24 radio, first-party Home Assistant integration, replaces the discontinued Connect ZBT-1. Editorial rating: 9.4/10 (spec and compatibility research, not a lab benchmark).",
           "Best budget — SONOFF ZBDongle-E (~$20–27): the cheapest reliable Zigbee-only coordinator here, EFR32MG21 chipset with +20dBm output. Editorial rating: 9.0/10.",
-          "Runner-up worth knowing about — SONOFF Dongle Plus MG24 (~$35.50): the only dongle in this guide confirmed to run Zigbee and Thread at the same time. If your household genuinely needs both protocols from one device, this beats the ZBT-2 on that specific point.",
+          "Runner-up worth knowing about — SONOFF Dongle Plus MG24 (~$35.50): the only dongle in this guide confirmed to run Zigbee and Thread at the same time. If your household genuinely needs both protocols from one device, this beats the ZBT-2 on that specific point. Caveat: Home Assistant no longer supports running Zigbee and Thread on one radio (multiprotocol), so for a supported setup use two sticks, one per protocol.",
         ],
         affiliateLinks: [
           { label: 'Check current price — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -158,7 +158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Dongle: 'HA Connect ZBT-2', Zigbee: '✅ (either)', Thread: '✅ (either)', 'Ethernet/PoE': '❌', 'Best for': 'Most buyers', Price: '$49 / €45' },
           { Dongle: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', 'Best for': 'Budget Zigbee', Price: '~$20–27' },
-          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (both at once)', 'Ethernet/PoE': '❌', 'Best for': 'Zigbee+Thread together', Price: '~$35.50' },
+          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (both: unsupported)', 'Ethernet/PoE': '❌', 'Best for': 'Zigbee+Thread together', Price: '~$35.50' },
           { Dongle: 'ConBee III', Zigbee: '✅', Thread: '⚠️ (alt firmware)', 'Ethernet/PoE': '❌', 'Best for': 'deCONZ/Phoscon', Price: '~€40' },
           { Dongle: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️ (SKU-dependent)', 'Ethernet/PoE': '✅ PoE', 'Best for': 'Large/multi-floor homes', Price: '~$60–85' },
         ],
@@ -176,7 +176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Your situation': 'Easiest setup, no strong preference', 'Buy this': 'HA Connect ZBT-2' },
           { 'Your situation': 'Cheapest reliable option', 'Buy this': 'SONOFF ZBDongle-E' },
           { 'Your situation': 'Heavy Zigbee2MQTT user', 'Buy this': 'ZBT-2 or ZBDongle-E (both work)' },
-          { 'Your situation': 'Need Zigbee + Thread at once', 'Buy this': 'SONOFF Dongle Plus MG24' },
+          { 'Your situation': 'Need Zigbee + Thread at once', 'Buy this': 'Two sticks, one per protocol' },
           { 'Your situation': 'Large house, multiple floors', 'Buy this': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Your situation': 'Mini PC in a server cabinet', 'Buy this': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Your situation': 'Already have a Thread border router', 'Buy this': 'Skip Thread — see "Do I need one" above' },
@@ -189,7 +189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Editorial rating: 9.4/10 (spec and compatibility research, not a lab-tested score).** The ZBT-2 is Home Assistant's own first-party Zigbee/Thread coordinator, built around Silicon Labs' current-generation MG24 chip paired with an ESP32-S3 USB-serial bridge. It replaced the Connect ZBT-1 (formerly SkyConnect), which Home Assistant confirms is now discontinued — a real, current example of why this whole category needs checking before buying, not just a general warning.",
         items: [
-          "The catch: the ZBT-2 runs Zigbee OR Thread, not simultaneously — Home Assistant's own FAQ states plainly that it \"cannot do both Zigbee and Thread simultaneously.\" If you need both at once from one dongle, buy the SONOFF Dongle Plus MG24 instead (see below).",
+          "The catch: the ZBT-2 runs Zigbee OR Thread, not simultaneously — Home Assistant's own FAQ states plainly that it \"cannot do both Zigbee and Thread simultaneously.\" If you need both at once from one dongle, buy the SONOFF Dongle Plus MG24 instead (see below). Caveat: Home Assistant no longer supports running Zigbee and Thread on one radio (multiprotocol), so for a supported setup use two sticks, one per protocol.",
           "Price: $49 (US, excludes tax) / €45 (EU, tax included) — official MSRP, checked 2026-12-24.",
           "Antenna: omnidirectional, 2400–2483.5 MHz, 10dBm (EU) / 8dBm (rest of world) transmit power, rated 4.16dBi peak gain.",
           "Why buy it: first-party Home Assistant support means firmware updates and compatibility fixes ship through Home Assistant itself, not a third-party changelog you have to track separately.",
@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'zigbee-vs-thread',
         title: 'Zigbee vs Thread: Which Should You Choose?',
         content:
-          "**Neither protocol is strictly \"better\" — they solve overlapping problems differently, and the honest answer for most households in 2027 is \"both,\" not \"pick one.\"**",
+          "**Neither protocol is strictly \"better\" — they solve overlapping problems differently, and the honest answer for most households in 2026 is \"both,\" not \"pick one.\"**",
         columns: ['Factor', 'Zigbee', 'Thread'],
         rows: [
           { Factor: 'Ecosystem maturity', Zigbee: 'Longer track record', Thread: 'Newer, growing fast' },
@@ -290,7 +290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Device selection today: Zigbee has the larger installed base of sensors, bulbs, and plugs as of this check; Thread's catalog is smaller but growing specifically because Matter-certified devices increasingly ship with Thread as their radio layer — check current device listings for your specific product category rather than trusting a one-time snapshot, this shifts.",
           "You very likely already have Thread coverage: unlike Zigbee, which always needs a dedicated coordinator, Thread border routers are commonly built into existing smart speakers and mesh routers — see \"Do I even need one?\" above before buying dedicated Thread hardware.",
-          "Best choice today for a new smart home: don't choose one exclusively. Use Zigbee for the large, mature device catalog (sensors, bulbs, plugs) and rely on Thread/Matter for newer devices that specifically ship Thread-first — the ZBT-2 or Dongle Plus MG24 both let you cover Zigbee immediately and add Thread later or simultaneously.",
+          "Best choice today for a new smart home: don't choose one exclusively. Use Zigbee for the large, mature device catalog (sensors, bulbs, plugs) and rely on Thread/Matter for newer devices that specifically ship Thread-first — start with one stick for Zigbee and add a second one for Thread, because Home Assistant no longer supports running both on one radio (multiprotocol).",
         ],
       },
       usbVsEthernet: {
@@ -367,7 +367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ethernet/PoE vs USB coordinator — which is better?', a: 'USB is simpler and cheaper for apartments and small homes. Ethernet/PoE (like SMLIGHT\'s SLZB-06) is worth the extra cost and setup step for large or multi-floor houses, or a server-cabinet install, because it decouples radio placement from the mini PC\'s location.' },
           { q: 'How many Zigbee devices can one coordinator support?', a: 'It depends on your mesh, not just the coordinator — powered "router" devices (bulbs, plugs, in-wall switches) extend the network, and a dense mesh with an ordinary coordinator outperforms a high-spec coordinator with few router devices. Don\'t shop by a single device-count number.' },
           { q: 'Can I run multiple Thread border routers at once?', a: 'Yes — they cooperate to extend mesh coverage rather than conflict, so adding a dedicated one (ZBT-2 or Dongle Plus MG24 in Thread mode) alongside an existing Apple/Google/Amazon border router is additive, not a replacement requirement.' },
-          { q: 'Zigbee or Thread for a new smart home in 2026?', a: 'Don\'t choose exclusively — use Zigbee for its larger current device catalog and Thread/Matter for newer devices that ship Thread-first. The ZBT-2 or Dongle Plus MG24 let you cover both from day one.' },
+          { q: 'Zigbee or Thread for a new smart home in 2026?', a: 'Don\'t choose exclusively — use Zigbee for its larger current device catalog and Thread/Matter for newer devices that ship Thread-first. To cover both from day one, use two sticks (one per protocol), because Home Assistant no longer supports running both on one radio (multiprotocol).' },
           { q: "How do I set up the ZBT-2 as a Thread border router in Home Assistant?", a: "Install the OpenThread Border Router app and enable Thread on the Connect ZBT-2, then check under Settings > Connectivity > Thread that your border router is listed. The [Home Assistant Thread documentation](https://www.home-assistant.io/integrations/thread/) has the full steps. While the stick is used for Thread, it does not serve your Zigbee devices." },
         ],
       },
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'You are…': 'Most people, no strong preference', 'Buy this': 'HA Connect ZBT-2 ($49/€45)' },
           { 'You are…': 'On a tight budget, Zigbee only', 'Buy this': 'SONOFF ZBDongle-E (~$20–27)' },
           { 'You are…': 'Running a large/advanced setup', 'Buy this': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
-          { 'You are…': 'Focused specifically on Thread', 'Buy this': 'HA Connect ZBT-2, or Dongle Plus MG24 for simultaneous Zigbee' },
+          { 'You are…': 'Focused specifically on Thread', 'Buy this': 'HA Connect ZBT-2' },
         ],
         items: [
           "The hardware landscape this guide describes (ZBT-2 as current-gen, ZBT-1 discontinued) is accurate as of this 2026-08-25 check.",
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Zigbee coordinator' }, { '@type': 'Thing', name: 'Thread border router' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -444,11 +444,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Die besten Zigbee- & Thread-USB-Dongles für Home Assistant (2026)',
     seoTitle: 'Beste Zigbee & Thread Dongles für Home Assistant 2026',
     intro:
-      "Ein Zigbee-Koordinator-Dongle oder Thread-Border-Router-Dongle verwandelt einen Mini-PC oder Raspberry Pi mit Home Assistant in einen Hub, der Zigbee- und Thread/Matter-Geräte direkt koppeln kann. Dieser Ratgeber vergleicht fünf bestätigte, aktuelle USB- und Ethernet/PoE-Optionen (geprüft am 25.08.2026; Preise von ZBT-2 und ConBee III am 24.12.2026 erneut geprüft): Home Assistants eigenen Connect ZBT-2 ($49/€45), SONOFFs ZBDongle-E (~$20–27) und Dongle Plus MG24 (~$35,50, der einzige hier, der Zigbee und Thread gleichzeitig ausführt), Dresden Elektroniks ConBee III (~€40) und SMLIGHTs SLZB-06-Ethernet/PoE-Familie. Keines dieser Geräte wurde von PromptQuorum getestet oder benchmarked — jede Kompatibilitäts- und Reichweitenangabe unten stammt aus der Dokumentation der Hersteller und unabhängigen veröffentlichten Tests, jeweils mit Quelle.",
+      "Ein Zigbee-Koordinator-Dongle oder Thread-Border-Router-Dongle verwandelt einen Mini-PC oder Raspberry Pi mit Home Assistant in einen Hub, der Zigbee- und Thread/Matter-Geräte direkt koppeln kann. Dieser Ratgeber vergleicht fünf bestätigte, aktuelle USB- und Ethernet/PoE-Optionen (geprüft am 25.08.2026; Preise von ZBT-2 und ConBee III am 24.12.2026 erneut geprüft): Home Assistants eigenen Connect ZBT-2 ($49/€45), SONOFFs ZBDongle-E (~$20–27) und Dongle Plus MG24 (~$35,50, der einzige hier, der Zigbee und Thread gleichzeitig ausführt), Dresden Elektroniks ConBee III (~€40) und SMLIGHTs SLZB-06-Ethernet/PoE-Familie. Keines dieser Geräte wurde von PromptQuorum getestet oder benchmarked — jede Kompatibilitäts- und Reichweitenangabe unten stammt aus der Dokumentation der Hersteller und unabhängigen veröffentlichten Tests, jeweils mit Quelle. Einschränkung: Home Assistant unterstützt Zigbee und Thread auf einem einzigen Funkmodul (Multiprotocol) nicht mehr. Für ein unterstütztes Setup nehmen Sie zwei Sticks, einen pro Protokoll.",
     metaDescription:
       'Die besten Zigbee- und Thread-USB-Dongles für Home Assistant (2026): ZBT-2 vs. SONOFF vs. ConBee III vs. Ethernet/PoE-Koordinatoren, aktuelle Preise und Kaufempfehlung.',
     twitterDescription:
-      'Zigbee + Thread USB-Dongle-Kaufratgeber für Home Assistant — ZBT-2, SONOFF, ConBee III und Ethernet/PoE-Koordinatoren im Vergleich, Preise geprüft im August 2026.',
+      'Zigbee + Thread USB-Dongle-Kaufratgeber für Home Assistant — ZBT-2, SONOFF, ConBee III und Ethernet/PoE-Koordinatoren im Vergleich, mit datierten Preisen.',
     readTime: '11 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Home-Assistant-Nutzer, die einen Zigbee-Koordinator- oder Thread-Border-Router-Dongle auswählen',
@@ -462,20 +462,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee koordinator usb',
     ],
     leadAnswerBlock:
-      "**Kaufe den Home Assistant Connect ZBT-2 ($49/€45), wenn du den offiziellen, am besten unterstützten Zigbee-oder-Thread-USB-Dongle willst — er nutzt die aktuelle Silicon-Labs-MG24-Hardware mit Erstanbieter-Home-Assistant-Integration und ersetzt den eingestellten Connect ZBT-1.** Budget-Alternative: SONOFFs ZBDongle-E (~$20–27, nur Zigbee). Willst du Zigbee und Thread gleichzeitig auf einem Dongle? Das ist der SONOFF Dongle Plus MG24 (~$35,50), nicht der ZBT-2 — der ZBT-2 läuft immer nur mit einem Protokoll gleichzeitig, bestätigt in Home Assistants eigener FAQ.",
+      "**Kaufe den Home Assistant Connect ZBT-2 ($49/€45), wenn du den offiziellen, am besten unterstützten Zigbee-oder-Thread-USB-Dongle willst — er nutzt die aktuelle Silicon-Labs-MG24-Hardware mit Erstanbieter-Home-Assistant-Integration und ersetzt den eingestellten Connect ZBT-1.** Budget-Alternative: SONOFFs ZBDongle-E (~$20–27, nur Zigbee). Willst du Zigbee und Thread gleichzeitig auf einem Dongle? Das ist der SONOFF Dongle Plus MG24 (~$35,50), nicht der ZBT-2 — der ZBT-2 läuft immer nur mit einem Protokoll gleichzeitig, bestätigt in Home Assistants eigener FAQ. Einschränkung: Home Assistant unterstützt Zigbee und Thread auf einem einzigen Funkmodul (Multiprotocol) nicht mehr. Für ein unterstütztes Setup nehmen Sie zwei Sticks, einen pro Protokoll.",
     quickAnswerTop: {
       de: {
         question: 'Was ist der beste Zigbee- und Thread-USB-Dongle für Home Assistant?',
         answer:
-          "Für die meisten Käufer: Home Assistants eigener Connect ZBT-2 ($49/€45, Silicon-Labs-MG24-Chipsatz) — offizielle Erstanbieter-Hardware, läuft mit Zigbee oder Thread (nicht gleichzeitig), ersetzt den eingestellten Connect ZBT-1/SkyConnect. Budget-Zigbee-Only-Empfehlung: SONOFF ZBDongle-E (~$20–27, EFR32MG21-Chipsatz, +20dBm). Falls du Zigbee und Thread gleichzeitig auf einem Dongle brauchst: SONOFFs Dongle Plus MG24 (~$35,50, EFR32MG24) ist bestätigt dafür geeignet — der ZBT-2 kann das nicht. Für deCONZ/Phoscon-Nutzer oder Firmware-Flexibilität: Dresden Elektroniks ConBee III (~€40). Für große Häuser, mehrstöckige Abdeckung oder eine Server-Schrank-Installation: SMLIGHTs SLZB-06-Ethernet/PoE-Familie lässt dich das Funkmodul komplett vom Mini-PC entfernt platzieren.",
+          "Für die meisten Käufer: Home Assistants eigener Connect ZBT-2 ($49/€45, Silicon-Labs-MG24-Chipsatz) — offizielle Erstanbieter-Hardware, läuft mit Zigbee oder Thread (nicht gleichzeitig), ersetzt den eingestellten Connect ZBT-1/SkyConnect. Budget-Zigbee-Only-Empfehlung: SONOFF ZBDongle-E (~$20–27, EFR32MG21-Chipsatz, +20dBm). Falls du Zigbee und Thread gleichzeitig auf einem Dongle brauchst: SONOFFs Dongle Plus MG24 (~$35,50, EFR32MG24) ist bestätigt dafür geeignet — der ZBT-2 kann das nicht. Für deCONZ/Phoscon-Nutzer oder Firmware-Flexibilität: Dresden Elektroniks ConBee III (~€40). Für große Häuser, mehrstöckige Abdeckung oder eine Server-Schrank-Installation: SMLIGHTs SLZB-06-Ethernet/PoE-Familie lässt dich das Funkmodul komplett vom Mini-PC entfernt platzieren. Einschränkung: Home Assistant unterstützt Zigbee und Thread auf einem einzigen Funkmodul (Multiprotocol) nicht mehr. Für ein unterstütztes Setup nehmen Sie zwei Sticks, einen pro Protokoll.",
         bullets: [
           'Beste Gesamtwahl: Home Assistant Connect ZBT-2 — $49/€45, offizielle Hardware, Zigbee oder Thread (nacheinander)',
           'Bestes Budget-Zigbee: SONOFF ZBDongle-E — ~$20–27, EFR32MG21-Chipsatz',
-          'Beste gleichzeitige Zigbee+Thread-Lösung: SONOFF Dongle Plus MG24 — ~$35,50, EFR32MG24-Chipsatz',
+          'Beste gleichzeitige Zigbee+Thread-Lösung: SONOFF Dongle Plus MG24 — ~$35,50, EFR32MG24-Chipsatz (von Home Assistant nicht unterstützt; unterstützt: zwei Sticks)',
           'Bestes Ethernet/PoE für große Häuser: SMLIGHT SLZB-06-Familie — platziere das Funkmodul überall im Netzwerk',
           'Prüfe das genaue Modell vor dem Kauf — "Dongle Plus" allein reicht nicht; bestätige ZBDongle-E vs. -P vs. MG24',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -499,7 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Finale Kaufentscheidung', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Der Home Assistant Connect ZBT-2 ($49/€45) ist 2026 der beste Zigbee-oder-Thread-USB-Dongle für Home Assistant insgesamt, mit dem SONOFF ZBDongle-E (~$20–27) als Budget-Zigbee-Only-Wahl und dem SONOFF Dongle Plus MG24 (~$35,50) als einzigem hier bestätigt gleichzeitig Zigbee-und-Thread-fähigen Gerät.' },
+      { type: 'one-sentence', content: 'Der Home Assistant Connect ZBT-2 ($49/€45) ist 2026 der beste Zigbee-oder-Thread-USB-Dongle für Home Assistant insgesamt, mit dem SONOFF ZBDongle-E (~$20–27) als Budget-Zigbee-Only-Wahl und dem SONOFF Dongle Plus MG24 (~$35,50) als einzigem hier bestätigt gleichzeitig Zigbee-und-Thread-fähigen Gerät. Einschränkung: Home Assistant unterstützt Zigbee und Thread auf einem einzigen Funkmodul (Multiprotocol) nicht mehr. Für ein unterstütztes Setup nehmen Sie zwei Sticks, einen pro Protokoll.' },
       { type: 'plain-terms', content: 'Ein Mini-PC oder Raspberry Pi mit Home Assistant hat normalerweise kein eingebautes Funkmodul für Zigbee-Sensoren, -Lampen oder -Steckdosen. Ein kleiner USB-Dongle (oder eine Ethernet/PoE-Box für größere Häuser) fügt dieses Funkmodul hinzu. Bei Thread ist es ähnlich, auch wenn viele Haushalte bereits einen Thread-Border-Router besitzen, ohne es zu wissen — prüfe deine vorhandenen Smart Speaker, bevor du etwas kaufst.' },
     ],
     sections: {
@@ -510,7 +510,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Beste Gesamtwahl: Home Assistant Connect ZBT-2 ($49/€45) — offizielle MG24-Hardware, Zigbee oder Thread (nicht beides gleichzeitig)',
           'Beste Budget-Wahl: SONOFF ZBDongle-E (~$20–27) — nur Zigbee, EFR32MG21-Chipsatz, +20dBm Ausgangsleistung',
-          'Beste gleichzeitige Zigbee+Thread-Lösung auf einem Dongle: SONOFF Dongle Plus MG24 (~$35,50) — der ZBT-2 kann das nicht',
+          'Beste gleichzeitige Zigbee+Thread-Lösung auf einem Dongle: SONOFF Dongle Plus MG24 (~$35,50) — der ZBT-2 kann das nicht (von Home Assistant nicht unterstützt; unterstützt: zwei Sticks)',
           'Bestes Ethernet/PoE: SMLIGHT SLZB-06-Familie — für große Häuser, mehrstöckige Abdeckung oder eine Server-Schrank-Installation',
           'Du musst vielleicht gar nichts kaufen: prüfe zuerst, ob ein vorhandener Smart Speaker oder Hub bereits ein Thread-Border-Router ist',
           'Jeder Preis und jede Spezifikation unten wurde am 25.08.2026 gegen Herstellerquellen geprüft (Preise von ZBT-2 und ConBee III am 24.12.2026 erneut geprüft) — keine dieser Geräte wurde von PromptQuorum getestet',
@@ -520,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'Welcher Thread-USB-Dongle?',
         content:
-          '**Kaufe den Home Assistant Connect ZBT-2 ($49/€45) als Thread-USB-Dongle, außer du brauchst gleichzeitig Zigbee.** Der ZBT-2 läuft mit Thread oder Zigbee, immer nur eines von beiden. Für Thread und Zigbee gleichzeitig auf einem Dongle nimm den SONOFF Dongle Plus MG24 (~$35,50). Der SONOFF ZBDongle-E (~$20–27) kann nur Zigbee, und der ConBee III braucht eine separat geflashte OpenThread-Firmware, ebenfalls nur ein Modus gleichzeitig. Ein Smart Speaker oder Hub, den du schon besitzt, ist vielleicht bereits ein Thread-Border-Router — prüfe das vor dem Kauf.',
+          '**Kaufe den Home Assistant Connect ZBT-2 ($49/€45) als Thread-USB-Dongle, außer du brauchst gleichzeitig Zigbee.** Der ZBT-2 läuft mit Thread oder Zigbee, immer nur eines von beiden. Für Thread und Zigbee gleichzeitig auf einem Dongle nimm den SONOFF Dongle Plus MG24 (~$35,50). Der SONOFF ZBDongle-E (~$20–27) kann nur Zigbee, und der ConBee III braucht eine separat geflashte OpenThread-Firmware, ebenfalls nur ein Modus gleichzeitig. Ein Smart Speaker oder Hub, den du schon besitzt, ist vielleicht bereits ein Thread-Border-Router — prüfe das vor dem Kauf. Einschränkung: Home Assistant unterstützt Zigbee und Thread auf einem einzigen Funkmodul (Multiprotocol) nicht mehr. Für ein unterstütztes Setup nehmen Sie zwei Sticks, einen pro Protokoll.',
       },
       topPicks: {
         id: 'top-picks',
@@ -530,14 +530,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Auszeichnung: 'Beste Gesamtwahl', Produkt: 'HA Connect ZBT-2 ($49/€45)', 'Am besten für': 'Die meisten Käufer, offizieller Support' },
           { Auszeichnung: 'Beste Budget-Wahl', Produkt: 'SONOFF ZBDongle-E (~$20–27)', 'Am besten für': 'Nur Zigbee, niedrigste Kosten' },
-          { Auszeichnung: 'Beste Zigbee+Thread', Produkt: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Am besten für': 'Beide Protokolle gleichzeitig' },
+          { Auszeichnung: 'Beste Zigbee+Thread', Produkt: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Am besten für': 'Beides auf einem Stick (ohne Support)' },
           { Auszeichnung: 'Bestes Ethernet/PoE', Produkt: 'SMLIGHT SLZB-06 (~$60–85)', 'Am besten für': 'Große/mehrstöckige Häuser' },
           { Auszeichnung: 'Beste deCONZ-Wahl', Produkt: 'ConBee III (~€40)', 'Am besten für': 'Phoscon/deCONZ-Nutzer' },
         ],
         items: [
           "Beste Gesamtwahl — Home Assistant Connect ZBT-2 ($49/€45): aktuelles Silicon-Labs-MG24-Funkmodul, Erstanbieter-Home-Assistant-Integration, ersetzt den eingestellten Connect ZBT-1. Redaktionelle Bewertung: 9,4/10 (Spezifikations- und Kompatibilitätsrecherche, kein Laborbenchmark).",
           "Beste Budget-Wahl — SONOFF ZBDongle-E (~$20–27): der günstigste zuverlässige Zigbee-Only-Koordinator hier, EFR32MG21-Chipsatz mit +20dBm-Ausgangsleistung. Redaktionelle Bewertung: 9,0/10.",
-          "Erwähnenswerter Zweitplatzierter — SONOFF Dongle Plus MG24 (~$35,50): der einzige Dongle in diesem Ratgeber, der bestätigt Zigbee und Thread gleichzeitig ausführt. Wenn dein Haushalt wirklich beide Protokolle von einem Gerät braucht, schlägt dieser den ZBT-2 in genau diesem Punkt.",
+          "Erwähnenswerter Zweitplatzierter — SONOFF Dongle Plus MG24 (~$35,50): der einzige Dongle in diesem Ratgeber, der bestätigt Zigbee und Thread gleichzeitig ausführt. Wenn dein Haushalt wirklich beide Protokolle von einem Gerät braucht, schlägt dieser den ZBT-2 in genau diesem Punkt. Einschränkung: Home Assistant unterstützt Zigbee und Thread auf einem einzigen Funkmodul (Multiprotocol) nicht mehr. Für ein unterstütztes Setup nehmen Sie zwei Sticks, einen pro Protokoll.",
         ],
         affiliateLinks: [
           { label: 'Aktuellen Preis prüfen — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Dongle: 'HA Connect ZBT-2', Zigbee: '✅ (eins von beiden)', Thread: '✅ (eins von beiden)', 'Ethernet/PoE': '❌', 'Am besten für': 'Die meisten Käufer', Preis: '$49 / €45' },
           { Dongle: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', 'Am besten für': 'Budget-Zigbee', Preis: '~$20–27' },
-          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (beides gleichzeitig)', 'Ethernet/PoE': '❌', 'Am besten für': 'Zigbee+Thread zusammen', Preis: '~$35,50' },
+          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (beides: ohne Support)', 'Ethernet/PoE': '❌', 'Am besten für': 'Zigbee+Thread zusammen', Preis: '~$35,50' },
           { Dongle: 'ConBee III', Zigbee: '✅', Thread: '⚠️ (Alt-Firmware)', 'Ethernet/PoE': '❌', 'Am besten für': 'deCONZ/Phoscon', Preis: '~€40' },
           { Dongle: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️ (je nach SKU)', 'Ethernet/PoE': '✅ PoE', 'Am besten für': 'Große/mehrstöckige Häuser', Preis: '~$60–85' },
         ],
@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Deine Situation': 'Einfachste Einrichtung, keine starke Präferenz', 'Kaufe dies': 'HA Connect ZBT-2' },
           { 'Deine Situation': 'Günstigste zuverlässige Option', 'Kaufe dies': 'SONOFF ZBDongle-E' },
           { 'Deine Situation': 'Starker Zigbee2MQTT-Nutzer', 'Kaufe dies': 'ZBT-2 oder ZBDongle-E (beide funktionieren)' },
-          { 'Deine Situation': 'Brauche Zigbee + Thread gleichzeitig', 'Kaufe dies': 'SONOFF Dongle Plus MG24' },
+          { 'Deine Situation': 'Brauche Zigbee + Thread gleichzeitig', 'Kaufe dies': 'Zwei Sticks, einer pro Protokoll' },
           { 'Deine Situation': 'Großes Haus, mehrere Etagen', 'Kaufe dies': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Deine Situation': 'Mini-PC in einem Server-Schrank', 'Kaufe dies': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Deine Situation': 'Habe bereits einen Thread-Border-Router', 'Kaufe dies': 'Thread überspringen — siehe "Brauche ich einen" oben' },
@@ -601,7 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Redaktionelle Bewertung: 9,4/10 (Spezifikations- und Kompatibilitätsrecherche, kein Labortest).** Der ZBT-2 ist Home Assistants eigener Erstanbieter-Zigbee/Thread-Koordinator, aufgebaut auf Silicon Labs' aktuellem MG24-Chip mit einer ESP32-S3-USB-Serial-Bridge. Er ersetzte den Connect ZBT-1 (vormals SkyConnect), der laut Home Assistant inzwischen eingestellt ist — ein reales, aktuelles Beispiel dafür, warum diese ganze Kategorie vor dem Kauf geprüft werden muss, nicht nur eine allgemeine Warnung.",
         items: [
-          "Der Haken: Der ZBT-2 läuft mit Zigbee ODER Thread, nicht gleichzeitig — Home Assistants eigene FAQ stellt klar fest, dass er \"nicht Zigbee und Thread gleichzeitig kann\". Wer beides gleichzeitig auf einem Dongle braucht, sollte stattdessen den SONOFF Dongle Plus MG24 kaufen (siehe unten).",
+          "Der Haken: Der ZBT-2 läuft mit Zigbee ODER Thread, nicht gleichzeitig — Home Assistants eigene FAQ stellt klar fest, dass er \"nicht Zigbee und Thread gleichzeitig kann\". Wer beides gleichzeitig auf einem Dongle braucht, sollte stattdessen den SONOFF Dongle Plus MG24 kaufen (siehe unten). Einschränkung: Home Assistant unterstützt Zigbee und Thread auf einem einzigen Funkmodul (Multiprotocol) nicht mehr. Für ein unterstütztes Setup nehmen Sie zwei Sticks, einen pro Protokoll.",
           'Preis: $49 (USA, ohne Steuer) / €45 (EU, inkl. Steuer) — offizielle UVP, geprüft am 24.12.2026.',
           'Antenne: omnidirektional, 2400–2483,5 MHz, 10dBm (EU) / 8dBm (Rest der Welt) Sendeleistung, 4,16dBi Spitzengewinn.',
           'Warum kaufen: Erstanbieter-Support bedeutet, dass Firmware-Updates und Kompatibilitäts-Fixes über Home Assistant selbst laufen, nicht über ein separates Drittanbieter-Changelog, das man selbst verfolgen muss.',
@@ -689,7 +689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee vs. Thread: Was solltest du wählen?',
-        content: "**Kein Protokoll ist strikt \"besser\" — sie lösen überlappende Probleme unterschiedlich, und die ehrliche Antwort für die meisten Haushalte 2027 ist \"beides\", nicht \"eins wählen\".**",
+        content: "**Kein Protokoll ist strikt \"besser\" — sie lösen überlappende Probleme unterschiedlich, und die ehrliche Antwort für die meisten Haushalte 2026 ist \"beides\", nicht \"eins wählen\".**",
         columns: ['Faktor', 'Zigbee', 'Thread'],
         rows: [
           { Faktor: 'Ökosystem-Reife', Zigbee: 'Längere Erfolgsbilanz', Thread: 'Neuer, wächst schnell' },
@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Geräteauswahl heute: Zigbee hat aktuell die größere installierte Basis an Sensoren, Lampen und Steckdosen; Threads Katalog ist kleiner, wächst aber gerade, weil Matter-zertifizierte Geräte zunehmend Thread als Funkschicht mitbringen — aktuelle Gerätelistings für deine spezifische Produktkategorie prüfen statt einer einmaligen Momentaufnahme zu vertrauen, das verschiebt sich.',
           'Du hast wahrscheinlich schon Thread-Abdeckung: Anders als Zigbee, das immer einen dedizierten Koordinator braucht, sind Thread-Border-Router häufig in vorhandene Smart Speaker und Mesh-Router eingebaut — siehe "Brauche ich überhaupt einen?" oben, bevor du dedizierte Thread-Hardware kaufst.',
-          'Beste Wahl heute für ein neues Smart Home: nicht exklusiv wählen. Zigbee für den großen, reifen Gerätekatalog (Sensoren, Lampen, Steckdosen) nutzen und für neuere Geräte, die speziell Thread-first ausgeliefert werden, auf Thread/Matter setzen — der ZBT-2 oder Dongle Plus MG24 lassen dich Zigbee sofort abdecken und Thread später oder gleichzeitig hinzufügen.',
+          'Beste Wahl heute für ein neues Smart Home: nicht exklusiv wählen. Zigbee für den großen, reifen Gerätekatalog (Sensoren, Lampen, Steckdosen) nutzen und für neuere Geräte, die speziell Thread-first ausgeliefert werden, auf Thread/Matter setzen — beginnen Sie mit einem Stick für Zigbee und ergänzen Sie einen zweiten für Thread, weil Home Assistant beides auf einem Funkmodul (Multiprotocol) nicht mehr unterstützt.',
         ],
       },
       usbVsEthernet: {
@@ -775,7 +775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ethernet/PoE- vs. USB-Koordinator — was ist besser?', a: 'USB ist einfacher und günstiger für Wohnungen und kleine Häuser. Ethernet/PoE (wie SMLIGHTs SLZB-06) lohnt die Mehrkosten und den zusätzlichen Einrichtungsschritt für große oder mehrstöckige Häuser oder eine Server-Schrank-Installation, weil es die Funkplatzierung vom Standort des Mini-PCs entkoppelt.' },
           { q: 'Wie viele Zigbee-Geräte kann ein Koordinator unterstützen?', a: 'Das hängt vom Mesh ab, nicht nur vom Koordinator — stromversorgte "Router"-Geräte (Lampen, Steckdosen, Unterputzschalter) erweitern das Netzwerk, und ein dichtes Mesh mit einem gewöhnlichen Koordinator übertrifft einen High-Spec-Koordinator mit wenigen Router-Geräten. Nicht nach einer einzelnen Gerätezahl einkaufen.' },
           { q: 'Kann ich mehrere Thread-Border-Router gleichzeitig betreiben?', a: 'Ja — sie arbeiten zusammen, um die Mesh-Abdeckung zu erweitern, statt zu konkurrieren, sodass ein dedizierter zusätzlicher (ZBT-2 oder Dongle Plus MG24 im Thread-Modus) neben einem vorhandenen Apple-/Google-/Amazon-Border-Router additiv ist, kein Ersatzerfordernis.' },
-          { q: 'Zigbee oder Thread für ein neues Smart Home 2027?', a: 'Nicht exklusiv wählen — Zigbee für den größeren aktuellen Gerätekatalog nutzen und Thread/Matter für neuere Geräte, die Thread-first ausgeliefert werden. Der ZBT-2 oder Dongle Plus MG24 decken beides von Tag eins ab.' },
+          { q: 'Zigbee oder Thread für ein neues Smart Home 2026?', a: 'Nicht exklusiv wählen — Zigbee für den größeren aktuellen Gerätekatalog nutzen und Thread/Matter für neuere Geräte, die Thread-first ausgeliefert werden. Um beides von Anfang an abzudecken, nehmen Sie zwei Sticks (einen pro Protokoll), weil Home Assistant beides auf einem Funkmodul (Multiprotocol) nicht mehr unterstützt.' },
           { q: "Wie richte ich den ZBT-2 in Home Assistant als Thread Border Router ein?", a: "Installiere die App OpenThread Border Router und aktiviere Thread auf dem Connect ZBT-2. Prüfe dann unter Einstellungen > Konnektivität > Thread, ob dein Border Router aufgeführt ist. Alle Schritte stehen in der [Thread-Dokumentation von Home Assistant](https://www.home-assistant.io/integrations/thread/). Solange der Stick für Thread genutzt wird, bedient er deine Zigbee-Geräte nicht." },
         ],
       },
@@ -788,10 +788,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Du bist…': 'Die meisten Menschen, keine starke Präferenz', 'Kaufe dies': 'HA Connect ZBT-2 ($49/€45)' },
           { 'Du bist…': 'Knappes Budget, nur Zigbee', 'Kaufe dies': 'SONOFF ZBDongle-E (~$20–27)' },
           { 'Du bist…': 'Betreibst ein großes/fortgeschrittenes Setup', 'Kaufe dies': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
-          { 'Du bist…': 'Speziell auf Thread fokussiert', 'Kaufe dies': 'HA Connect ZBT-2, oder Dongle Plus MG24 für gleichzeitiges Zigbee' },
+          { 'Du bist…': 'Speziell auf Thread fokussiert', 'Kaufe dies': 'HA Connect ZBT-2' },
         ],
         items: [
-          'Der Slug und die Rahmung dieser Seite behalten den "2027"-Jahresbezug der Originalveröffentlichung bei — das beschriebene Hardware-Umfeld (ZBT-2 als aktuelle Generation, ZBT-1 eingestellt) ist mit Stand dieser Prüfung am 25.08.2026 korrekt und bleibt die richtige Einordnung mit Blick auf 2027.',
+          'Die in diesem Leitfaden beschriebene Hardwarelage (ZBT-2 als aktuelle Generation, ZBT-1 eingestellt) entspricht dem Prüfstand vom 25.08.2026.',
         ],
         affiliateLinks: [
           { label: 'Aktuellen Preis prüfen — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Zigbee-Koordinator' }, { '@type': 'Thing', name: 'Thread-Border-Router' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -852,11 +852,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleurs dongles USB Zigbee & Thread pour Home Assistant (2026)',
     seoTitle: 'Meilleurs dongles Zigbee & Thread Home Assistant 2026',
     intro:
-      "Un dongle coordinateur Zigbee ou routeur de bordure Thread transforme un mini PC ou un Raspberry Pi exécutant Home Assistant en un hub capable d'appairer directement des appareils Zigbee et Thread/Matter. Ce guide compare cinq options actuelles confirmées, USB et Ethernet/PoE (vérifié le 25/08/2026; prix du ZBT-2 et du ConBee III revérifiés le 24/12/2026) : le Connect ZBT-2 de Home Assistant lui-même ($49/€45), le ZBDongle-E (~$20–27) et le Dongle Plus MG24 (~$35,50, le seul ici à exécuter Zigbee et Thread en même temps) de SONOFF, le ConBee III de Dresden Elektronik (~€40), et la famille Ethernet/PoE SLZB-06 de SMLIGHT. Aucun de ces produits n'a été testé ni benchmarké par PromptQuorum — chaque affirmation de compatibilité et de portée ci-dessous provient de la documentation des fabricants et de tests publiés indépendants, cités en ligne.",
+      "Un dongle coordinateur Zigbee ou routeur de bordure Thread transforme un mini PC ou un Raspberry Pi exécutant Home Assistant en un hub capable d'appairer directement des appareils Zigbee et Thread/Matter. Ce guide compare cinq options actuelles confirmées, USB et Ethernet/PoE (vérifié le 25/08/2026; prix du ZBT-2 et du ConBee III revérifiés le 24/12/2026) : le Connect ZBT-2 de Home Assistant lui-même ($49/€45), le ZBDongle-E (~$20–27) et le Dongle Plus MG24 (~$35,50, le seul ici à exécuter Zigbee et Thread en même temps) de SONOFF, le ConBee III de Dresden Elektronik (~€40), et la famille Ethernet/PoE SLZB-06 de SMLIGHT. Aucun de ces produits n'a été testé ni benchmarké par PromptQuorum — chaque affirmation de compatibilité et de portée ci-dessous provient de la documentation des fabricants et de tests publiés indépendants, cités en ligne. Réserve : Home Assistant ne prend plus en charge Zigbee et Thread sur une même radio (multiprotocole). Pour une configuration prise en charge, utilisez deux clés, une par protocole.",
     metaDescription:
       "Meilleurs dongles USB Zigbee et Thread pour Home Assistant (2026) : ZBT-2 vs SONOFF vs ConBee III vs coordinateurs Ethernet/PoE, prix actuels et lequel acheter.",
     twitterDescription:
-      "Guide d'achat dongle USB Zigbee + Thread pour Home Assistant — ZBT-2, SONOFF, ConBee III et coordinateurs Ethernet/PoE comparés, prix vérifiés en août 2026.",
+      "Guide d'achat dongle USB Zigbee + Thread pour Home Assistant — ZBT-2, SONOFF, ConBee III et coordinateurs Ethernet/PoE comparés, avec des prix datés.",
     readTime: '11 min de lecture',
     educationalLevel: 'Intermediate',
     audience: "Utilisateurs de Home Assistant choisissant un dongle coordinateur Zigbee ou routeur de bordure Thread",
@@ -870,20 +870,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      "**Achetez le Connect ZBT-2 de Home Assistant ($49/€45) si vous voulez le dongle USB Zigbee-ou-Thread officiel le mieux pris en charge — c'est le matériel Silicon Labs MG24 de génération actuelle avec intégration Home Assistant de premier fournisseur, remplaçant le Connect ZBT-1 désormais discontinué.** Alternative économique : le ZBDongle-E de SONOFF (~$20–27, Zigbee uniquement). Vous voulez Zigbee et Thread en même temps sur un seul dongle ? C'est le SONOFF Dongle Plus MG24 (~$35,50), pas le ZBT-2 — le ZBT-2 ne fait tourner qu'un protocole à la fois, confirmé dans la FAQ officielle de Home Assistant.",
+      "**Achetez le Connect ZBT-2 de Home Assistant ($49/€45) si vous voulez le dongle USB Zigbee-ou-Thread officiel le mieux pris en charge — c'est le matériel Silicon Labs MG24 de génération actuelle avec intégration Home Assistant de premier fournisseur, remplaçant le Connect ZBT-1 désormais discontinué.** Alternative économique : le ZBDongle-E de SONOFF (~$20–27, Zigbee uniquement). Vous voulez Zigbee et Thread en même temps sur un seul dongle ? C'est le SONOFF Dongle Plus MG24 (~$35,50), pas le ZBT-2 — le ZBT-2 ne fait tourner qu'un protocole à la fois, confirmé dans la FAQ officielle de Home Assistant. Réserve : Home Assistant ne prend plus en charge Zigbee et Thread sur une même radio (multiprotocole). Pour une configuration prise en charge, utilisez deux clés, une par protocole.",
     quickAnswerTop: {
       fr: {
         question: "Quel est le meilleur dongle USB Zigbee et Thread pour Home Assistant ?",
         answer:
-          "Pour la plupart des acheteurs : le Connect ZBT-2 de Home Assistant lui-même ($49/€45, chipset Silicon Labs MG24) — matériel officiel de premier fournisseur, fonctionne en Zigbee ou Thread (pas simultanément), remplace le Connect ZBT-1/SkyConnect discontinué. Choix économique Zigbee uniquement : le ZBDongle-E de SONOFF (~$20–27, chipset EFR32MG21, +20dBm). Si vous avez besoin de Zigbee et Thread simultanément sur un seul dongle : le Dongle Plus MG24 de SONOFF (~$35,50, EFR32MG24) est l'option confirmée pour cela — le ZBT-2 ne le peut pas. Pour les utilisateurs deCONZ/Phoscon ou la flexibilité firmware : le ConBee III de Dresden Elektronik (~€40). Pour les grandes maisons, la couverture multi-étages ou une installation en baie serveur : la famille Ethernet/PoE SLZB-06 de SMLIGHT permet de placer la radio entièrement à l'écart du mini PC.",
+          "Pour la plupart des acheteurs : le Connect ZBT-2 de Home Assistant lui-même ($49/€45, chipset Silicon Labs MG24) — matériel officiel de premier fournisseur, fonctionne en Zigbee ou Thread (pas simultanément), remplace le Connect ZBT-1/SkyConnect discontinué. Choix économique Zigbee uniquement : le ZBDongle-E de SONOFF (~$20–27, chipset EFR32MG21, +20dBm). Si vous avez besoin de Zigbee et Thread simultanément sur un seul dongle : le Dongle Plus MG24 de SONOFF (~$35,50, EFR32MG24) est l'option confirmée pour cela — le ZBT-2 ne le peut pas. Pour les utilisateurs deCONZ/Phoscon ou la flexibilité firmware : le ConBee III de Dresden Elektronik (~€40). Pour les grandes maisons, la couverture multi-étages ou une installation en baie serveur : la famille Ethernet/PoE SLZB-06 de SMLIGHT permet de placer la radio entièrement à l'écart du mini PC. Réserve : Home Assistant ne prend plus en charge Zigbee et Thread sur une même radio (multiprotocole). Pour une configuration prise en charge, utilisez deux clés, une par protocole.",
         bullets: [
           'Meilleur choix global : Home Assistant Connect ZBT-2 — $49/€45, matériel officiel, Zigbee ou Thread (l\'un ou l\'autre)',
           'Meilleur Zigbee économique : SONOFF ZBDongle-E — ~$20–27, chipset EFR32MG21',
-          'Meilleur Zigbee+Thread simultané : SONOFF Dongle Plus MG24 — ~$35,50, chipset EFR32MG24',
+          'Meilleur Zigbee+Thread simultané : SONOFF Dongle Plus MG24 — ~$35,50, chipset EFR32MG24 (non pris en charge par Home Assistant ; sinon deux clés)',
           'Meilleur Ethernet/PoE pour grandes maisons : famille SMLIGHT SLZB-06 — placez la radio n\'importe où sur le réseau',
           'Vérifiez le nom de modèle exact avant d\'acheter — "Dongle Plus" seul ne suffit pas ; confirmez ZBDongle-E vs -P vs MG24',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -907,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Décision d\'achat finale', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: "Le Connect ZBT-2 de Home Assistant ($49/€45) est le meilleur dongle USB Zigbee-ou-Thread pour Home Assistant en 2026, avec le ZBDongle-E de SONOFF (~$20–27) comme choix économique Zigbee uniquement et le Dongle Plus MG24 de SONOFF (~$35,50) le seul ici confirmé pour exécuter Zigbee et Thread simultanément." },
+      { type: 'one-sentence', content: "Le Connect ZBT-2 de Home Assistant ($49/€45) est le meilleur dongle USB Zigbee-ou-Thread pour Home Assistant en 2026, avec le ZBDongle-E de SONOFF (~$20–27) comme choix économique Zigbee uniquement et le Dongle Plus MG24 de SONOFF (~$35,50) le seul ici confirmé pour exécuter Zigbee et Thread simultanément. Réserve : Home Assistant ne prend plus en charge Zigbee et Thread sur une même radio (multiprotocole). Pour une configuration prise en charge, utilisez deux clés, une par protocole." },
       { type: 'plain-terms', content: "Un mini PC ou Raspberry Pi exécutant Home Assistant n'a généralement pas de radio intégrée pour les capteurs, ampoules ou prises Zigbee. Un petit dongle USB (ou un boîtier Ethernet/PoE pour les grandes maisons) ajoute cette radio. Thread fonctionne de la même façon, bien que de nombreux foyers possèdent déjà un routeur de bordure Thread sans le savoir — vérifiez vos enceintes connectées existantes avant d'acheter quoi que ce soit." },
     ],
     sections: {
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Meilleur choix global : Home Assistant Connect ZBT-2 ($49/€45) — matériel MG24 officiel, Zigbee ou Thread (pas les deux à la fois)',
           'Meilleur choix économique : SONOFF ZBDongle-E (~$20–27) — Zigbee uniquement, chipset EFR32MG21, sortie +20dBm',
-          'Meilleur Zigbee + Thread simultané sur un dongle : SONOFF Dongle Plus MG24 (~$35,50) — le ZBT-2 ne peut pas faire ça',
+          'Meilleur Zigbee + Thread simultané sur un dongle : SONOFF Dongle Plus MG24 (~$35,50) — le ZBT-2 ne peut pas faire ça (non pris en charge par Home Assistant ; sinon deux clés)',
           'Meilleur Ethernet/PoE : famille SMLIGHT SLZB-06 — pour grandes maisons, couverture multi-étages, ou installation en baie serveur',
           "Vous n'avez peut-être rien à acheter : vérifiez d'abord si une enceinte connectée ou un hub existant est déjà un routeur de bordure Thread",
           "Chaque prix et spécification ci-dessous a été vérifié le 25/08/2026 auprès de sources fabricants (prix du ZBT-2 et du ConBee III revérifiés le 24/12/2026) — aucun de ces matériels n'a été testé par PromptQuorum",
@@ -928,7 +928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'Quel dongle USB Thread choisir ?',
         content:
-          '**Achetez le Home Assistant Connect ZBT-2 ($49/€45) comme dongle USB Thread, sauf si vous avez aussi besoin de Zigbee en même temps.** Le ZBT-2 exécute Thread ou Zigbee, un seul à la fois. Pour Thread et Zigbee simultanément sur un seul dongle, choisissez le SONOFF Dongle Plus MG24 (~$35,50). Le SONOFF ZBDongle-E (~$20–27) ne gère que Zigbee, et le ConBee III nécessite un firmware OpenThread flashé séparément, lui aussi un seul mode à la fois. Une enceinte connectée ou un hub que vous possédez déjà est peut-être un routeur de bordure Thread : vérifiez-le avant d\'acheter.',
+          '**Achetez le Home Assistant Connect ZBT-2 ($49/€45) comme dongle USB Thread, sauf si vous avez aussi besoin de Zigbee en même temps.** Le ZBT-2 exécute Thread ou Zigbee, un seul à la fois. Pour Thread et Zigbee simultanément sur un seul dongle, choisissez le SONOFF Dongle Plus MG24 (~$35,50). Le SONOFF ZBDongle-E (~$20–27) ne gère que Zigbee, et le ConBee III nécessite un firmware OpenThread flashé séparément, lui aussi un seul mode à la fois. Une enceinte connectée ou un hub que vous possédez déjà est peut-être un routeur de bordure Thread : vérifiez-le avant d\'acheter. Réserve : Home Assistant ne prend plus en charge Zigbee et Thread sur une même radio (multiprotocole). Pour une configuration prise en charge, utilisez deux clés, une par protocole.',
       },
       topPicks: {
         id: 'top-picks',
@@ -938,14 +938,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Distinction: 'Meilleur global', Produit: 'HA Connect ZBT-2 ($49/€45)', 'Idéal pour': 'La plupart des acheteurs, support officiel' },
           { Distinction: 'Meilleur économique', Produit: 'SONOFF ZBDongle-E (~$20–27)', 'Idéal pour': 'Zigbee uniquement, coût minimal' },
-          { Distinction: 'Meilleur Zigbee+Thread', Produit: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Idéal pour': 'Les deux protocoles à la fois' },
+          { Distinction: 'Meilleur Zigbee+Thread', Produit: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Idéal pour': 'Les deux sur une clé (non pris en charge)' },
           { Distinction: 'Meilleur Ethernet/PoE', Produit: 'SMLIGHT SLZB-06 (~$60–85)', 'Idéal pour': 'Grandes maisons/multi-étages' },
           { Distinction: 'Meilleur choix deCONZ', Produit: 'ConBee III (~€40)', 'Idéal pour': 'Utilisateurs Phoscon/deCONZ' },
         ],
         items: [
           "Meilleur global — Home Assistant Connect ZBT-2 ($49/€45) : radio Silicon Labs MG24 de génération actuelle, intégration Home Assistant de premier fournisseur, remplace le Connect ZBT-1 discontinué. Note éditoriale : 9,4/10 (recherche spécifications et compatibilité, pas un benchmark en laboratoire).",
           "Meilleur économique — SONOFF ZBDongle-E (~$20–27) : le coordinateur Zigbee uniquement fiable le moins cher de ce guide, chipset EFR32MG21 avec sortie +20dBm. Note éditoriale : 9,0/10.",
-          "Deuxième choix à connaître — SONOFF Dongle Plus MG24 (~$35,50) : le seul dongle de ce guide confirmé pour exécuter Zigbee et Thread en même temps. Si votre foyer a vraiment besoin des deux protocoles depuis un seul appareil, celui-ci bat le ZBT-2 sur ce point précis.",
+          "Deuxième choix à connaître — SONOFF Dongle Plus MG24 (~$35,50) : le seul dongle de ce guide confirmé pour exécuter Zigbee et Thread en même temps. Si votre foyer a vraiment besoin des deux protocoles depuis un seul appareil, celui-ci bat le ZBT-2 sur ce point précis. Réserve : Home Assistant ne prend plus en charge Zigbee et Thread sur une même radio (multiprotocole). Pour une configuration prise en charge, utilisez deux clés, une par protocole.",
         ],
         affiliateLinks: [
           { label: 'Vérifier le prix actuel — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Dongle: 'HA Connect ZBT-2', Zigbee: '✅ (l\'un ou l\'autre)', Thread: '✅ (l\'un ou l\'autre)', 'Ethernet/PoE': '❌', 'Idéal pour': 'La plupart des acheteurs', Prix: '$49 / €45' },
           { Dongle: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', 'Idéal pour': 'Zigbee économique', Prix: '~$20–27' },
-          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (les deux à la fois)', 'Ethernet/PoE': '❌', 'Idéal pour': 'Zigbee+Thread ensemble', Prix: '~$35,50' },
+          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (les deux : non géré)', 'Ethernet/PoE': '❌', 'Idéal pour': 'Zigbee+Thread ensemble', Prix: '~$35,50' },
           { Dongle: 'ConBee III', Zigbee: '✅', Thread: '⚠️ (firmware alternatif)', 'Ethernet/PoE': '❌', 'Idéal pour': 'deCONZ/Phoscon', Prix: '~€40' },
           { Dongle: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️ (selon référence)', 'Ethernet/PoE': '✅ PoE', 'Idéal pour': 'Grandes maisons/multi-étages', Prix: '~$60–85' },
         ],
@@ -996,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Votre situation': 'Installation la plus simple, pas de préférence forte', 'Achetez ceci': 'HA Connect ZBT-2' },
           { 'Votre situation': 'Option fiable la moins chère', 'Achetez ceci': 'SONOFF ZBDongle-E' },
           { 'Votre situation': 'Utilisateur intensif de Zigbee2MQTT', 'Achetez ceci': 'ZBT-2 ou ZBDongle-E (les deux fonctionnent)' },
-          { 'Votre situation': 'Besoin de Zigbee + Thread en même temps', 'Achetez ceci': 'SONOFF Dongle Plus MG24' },
+          { 'Votre situation': 'Besoin de Zigbee + Thread en même temps', 'Achetez ceci': 'Deux clés, une par protocole' },
           { 'Votre situation': 'Grande maison, plusieurs étages', 'Achetez ceci': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Votre situation': 'Mini PC dans une baie serveur', 'Achetez ceci': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Votre situation': 'Vous avez déjà un routeur de bordure Thread', 'Achetez ceci': 'Passez Thread — voir "En ai-je besoin" ci-dessus' },
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Note éditoriale : 9,4/10 (recherche spécifications et compatibilité, pas un score testé en laboratoire).** Le ZBT-2 est le coordinateur Zigbee/Thread de premier fournisseur de Home Assistant lui-même, construit autour de la puce MG24 de génération actuelle de Silicon Labs associée à un pont USB-série ESP32-S3. Il a remplacé le Connect ZBT-1 (anciennement SkyConnect), dont Home Assistant confirme qu'il est désormais discontinué — un exemple réel et actuel de pourquoi toute cette catégorie doit être vérifiée avant l'achat, pas seulement un avertissement général.",
         items: [
-          "Le piège : le ZBT-2 fonctionne en Zigbee OU Thread, pas simultanément — la FAQ officielle de Home Assistant indique clairement qu'il \"ne peut pas faire Zigbee et Thread simultanément\". Si vous avez besoin des deux à la fois depuis un seul dongle, achetez plutôt le SONOFF Dongle Plus MG24 (voir ci-dessous).",
+          "Le piège : le ZBT-2 fonctionne en Zigbee OU Thread, pas simultanément — la FAQ officielle de Home Assistant indique clairement qu'il \"ne peut pas faire Zigbee et Thread simultanément\". Si vous avez besoin des deux à la fois depuis un seul dongle, achetez plutôt le SONOFF Dongle Plus MG24 (voir ci-dessous). Réserve : Home Assistant ne prend plus en charge Zigbee et Thread sur une même radio (multiprotocole). Pour une configuration prise en charge, utilisez deux clés, une par protocole.",
           "Prix : $49 (US, hors taxes) / €45 (UE, taxes incluses) — PDSF officiel, vérifié le 24/12/2026.",
           "Antenne : omnidirectionnelle, 2400–2483,5 MHz, puissance d'émission 10dBm (UE) / 8dBm (reste du monde), gain de crête évalué à 4,16dBi.",
           "Pourquoi l'acheter : le support de premier fournisseur signifie que les mises à jour firmware et correctifs de compatibilité passent par Home Assistant lui-même, pas par un changelog tiers séparé à suivre soi-même.",
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee vs Thread : lequel choisir ?',
-        content: "**Aucun protocole n'est strictement \"meilleur\" — ils résolvent des problèmes qui se recoupent de manières différentes, et la réponse honnête pour la plupart des foyers en 2027 est \"les deux\", pas \"en choisir un\".**",
+        content: "**Aucun protocole n'est strictement \"meilleur\" — ils résolvent des problèmes qui se recoupent de manières différentes, et la réponse honnête pour la plupart des foyers en 2026 est \"les deux\", pas \"en choisir un\".**",
         columns: ['Facteur', 'Zigbee', 'Thread'],
         rows: [
           { Facteur: 'Maturité de l\'écosystème', Zigbee: 'Plus long historique', Thread: 'Plus récent, croît vite' },
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "Choix d'appareils aujourd'hui : Zigbee a la plus grande base installée de capteurs, ampoules et prises actuellement ; le catalogue de Thread est plus restreint mais croît spécifiquement parce que les appareils certifiés Matter sont de plus en plus livrés avec Thread comme couche radio — vérifiez les listings actuels d'appareils pour votre catégorie de produit spécifique plutôt que de faire confiance à un instantané ponctuel, cela évolue.",
           "Vous avez très probablement déjà une couverture Thread : contrairement à Zigbee, qui a toujours besoin d'un coordinateur dédié, les routeurs de bordure Thread sont couramment intégrés dans les enceintes connectées et routeurs mesh existants — voir \"En ai-je vraiment besoin ?\" ci-dessus avant d'acheter du matériel Thread dédié.",
-          "Meilleur choix aujourd'hui pour une nouvelle maison connectée : ne choisissez pas exclusivement l'un. Utilisez Zigbee pour le catalogue d'appareils large et mature (capteurs, ampoules, prises) et comptez sur Thread/Matter pour les appareils plus récents livrés spécifiquement Thread-first — le ZBT-2 ou le Dongle Plus MG24 vous permettent tous deux de couvrir Zigbee immédiatement et d'ajouter Thread plus tard ou simultanément.",
+          "Meilleur choix aujourd'hui pour une nouvelle maison connectée : ne choisissez pas exclusivement l'un. Utilisez Zigbee pour le catalogue d'appareils large et mature (capteurs, ampoules, prises) et comptez sur Thread/Matter pour les appareils plus récents livrés spécifiquement Thread-first — commencez avec une clé pour Zigbee et ajoutez-en une seconde pour Thread, car Home Assistant ne prend plus en charge les deux sur une même radio (multiprotocole).",
         ],
       },
       usbVsEthernet: {
@@ -1183,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Coordinateur Ethernet/PoE vs USB — lequel est le meilleur ?', a: "L'USB est plus simple et moins cher pour les appartements et petites maisons. L'Ethernet/PoE (comme le SLZB-06 de SMLIGHT) vaut le coût et l'étape d'installation supplémentaires pour les grandes maisons ou maisons multi-étages, ou une installation en baie serveur, car il découple le placement radio de l'emplacement du mini PC." },
           { q: 'Combien d\'appareils Zigbee un coordinateur peut-il supporter ?', a: "Cela dépend de votre maillage, pas seulement du coordinateur — les appareils \"routeurs\" alimentés (ampoules, prises, interrupteurs muraux) étendent le réseau, et un maillage dense avec un coordinateur ordinaire surpasse un coordinateur haut de gamme avec peu d'appareils routeurs. N'achetez pas sur la base d'un seul chiffre d'appareils." },
           { q: 'Puis-je exécuter plusieurs routeurs de bordure Thread à la fois ?', a: "Oui — ils coopèrent pour étendre la couverture du maillage plutôt que d'entrer en conflit, donc en ajouter un dédié (ZBT-2 ou Dongle Plus MG24 en mode Thread) à côté d'un routeur de bordure Apple/Google/Amazon existant est additif, pas une exigence de remplacement." },
-          { q: 'Zigbee ou Thread pour une nouvelle maison connectée en 2027 ?', a: "Ne choisissez pas exclusivement — utilisez Zigbee pour son catalogue d'appareils actuel plus large et Thread/Matter pour les appareils plus récents livrés Thread-first. Le ZBT-2 ou le Dongle Plus MG24 vous permettent de couvrir les deux dès le premier jour." },
+          { q: 'Zigbee ou Thread pour une nouvelle maison connectée en 2026 ?', a: "Ne choisissez pas exclusivement — utilisez Zigbee pour son catalogue d'appareils actuel plus large et Thread/Matter pour les appareils plus récents livrés Thread-first. Pour couvrir les deux dès le premier jour, utilisez deux clés (une par protocole), car Home Assistant ne prend plus en charge les deux sur une même radio (multiprotocole)." },
           { q: "Comment configurer le ZBT-2 comme routeur de bordure Thread dans Home Assistant ?", a: "Installez l'application OpenThread Border Router et activez Thread sur le Connect ZBT-2, puis vérifiez dans Paramètres > Connectivité > Thread que votre routeur de bordure apparaît. La [documentation Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) détaille les étapes. Tant que la clé sert à Thread, elle ne gère pas vos appareils Zigbee." },
         ],
       },
@@ -1196,10 +1196,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Vous êtes…': 'La plupart des gens, pas de préférence forte', 'Achetez ceci': 'HA Connect ZBT-2 ($49/€45)' },
           { 'Vous êtes…': 'Budget serré, Zigbee uniquement', 'Achetez ceci': 'SONOFF ZBDongle-E (~$20–27)' },
           { 'Vous êtes…': 'Exécutant une installation grande/avancée', 'Achetez ceci': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
-          { 'Vous êtes…': 'Spécifiquement focalisé sur Thread', 'Achetez ceci': 'HA Connect ZBT-2, ou Dongle Plus MG24 pour Zigbee simultané' },
+          { 'Vous êtes…': 'Spécifiquement focalisé sur Thread', 'Achetez ceci': 'HA Connect ZBT-2' },
         ],
         items: [
-          "Le slug et le cadrage de cette page conservent la référence à l'année \"2027\" de la publication originale — le paysage matériel décrit (ZBT-2 comme génération actuelle, ZBT-1 discontinué) est exact à la date de cette vérification du 25/08/2026 et reste le bon cadrage à l'approche de 2027.",
+          'Le paysage matériel décrit dans ce guide (ZBT-2 comme génération actuelle, ZBT-1 arrêté) est exact à la date de la vérification du 25/08/2026.',
         ],
         affiliateLinks: [
           { label: 'Vérifier le prix actuel — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -1228,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Coordinateur Zigbee' }, { '@type': 'Thing', name: 'Routeur de bordure Thread' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1260,11 +1260,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Los mejores dongles USB Zigbee y Thread para Home Assistant (2026)',
     seoTitle: 'Mejores dongles Zigbee y Thread para Home Assistant 2026',
     intro:
-      "Un dongle coordinador Zigbee o un dongle router de borde Thread convierte un mini PC o Raspberry Pi con Home Assistant en un hub capaz de emparejar directamente dispositivos Zigbee y Thread/Matter. Esta guía compara cinco opciones actuales confirmadas, USB y Ethernet/PoE (verificado el 25/08/2026; precios del ZBT-2 y del ConBee III reverificados el 24/12/2026): el propio Connect ZBT-2 de Home Assistant ($49/€45), el ZBDongle-E (~$20–27) y el Dongle Plus MG24 (~$35,50, el único aquí que ejecuta Zigbee y Thread a la vez) de SONOFF, el ConBee III de Dresden Elektronik (~€40), y la familia Ethernet/PoE SLZB-06 de SMLIGHT. Ninguno de estos productos ha sido probado ni evaluado en laboratorio por PromptQuorum — cada afirmación de compatibilidad y alcance a continuación proviene de la documentación de los fabricantes y de pruebas publicadas independientes, citadas en el texto.",
+      "Un dongle coordinador Zigbee o un dongle router de borde Thread convierte un mini PC o Raspberry Pi con Home Assistant en un hub capaz de emparejar directamente dispositivos Zigbee y Thread/Matter. Esta guía compara cinco opciones actuales confirmadas, USB y Ethernet/PoE (verificado el 25/08/2026; precios del ZBT-2 y del ConBee III reverificados el 24/12/2026): el propio Connect ZBT-2 de Home Assistant ($49/€45), el ZBDongle-E (~$20–27) y el Dongle Plus MG24 (~$35,50, el único aquí que ejecuta Zigbee y Thread a la vez) de SONOFF, el ConBee III de Dresden Elektronik (~€40), y la familia Ethernet/PoE SLZB-06 de SMLIGHT. Ninguno de estos productos ha sido probado ni evaluado en laboratorio por PromptQuorum — cada afirmación de compatibilidad y alcance a continuación proviene de la documentación de los fabricantes y de pruebas publicadas independientes, citadas en el texto. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.",
     metaDescription:
       'Los mejores dongles USB Zigbee y Thread para Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordinadores Ethernet/PoE, precios actuales y cuál comprar.',
     twitterDescription:
-      'Guía de compra de dongles USB Zigbee + Thread para Home Assistant — ZBT-2, SONOFF, ConBee III y coordinadores Ethernet/PoE comparados, precios verificados en agosto de 2026.',
+      'Guía de compra de dongles USB Zigbee + Thread para Home Assistant — ZBT-2, SONOFF, ConBee III y coordinadores Ethernet/PoE comparados, con precios fechados.',
     readTime: '11 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios de Home Assistant eligiendo un dongle coordinador Zigbee o router de borde Thread',
@@ -1278,20 +1278,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      "**Compra el Connect ZBT-2 de Home Assistant ($49/€45) si quieres el dongle USB Zigbee-o-Thread oficial mejor soportado — es el hardware Silicon Labs MG24 de generación actual con integración de primera parte en Home Assistant, sustituyendo al descontinuado Connect ZBT-1.** Alternativa económica: el ZBDongle-E de SONOFF (~$20–27, solo Zigbee). ¿Necesitas Zigbee y Thread a la vez en un solo dongle? Ese es el SONOFF Dongle Plus MG24 (~$35,50), no el ZBT-2 — el ZBT-2 ejecuta un protocolo a la vez, confirmado en las propias preguntas frecuentes de Home Assistant.",
+      "**Compra el Connect ZBT-2 de Home Assistant ($49/€45) si quieres el dongle USB Zigbee-o-Thread oficial mejor soportado — es el hardware Silicon Labs MG24 de generación actual con integración de primera parte en Home Assistant, sustituyendo al descontinuado Connect ZBT-1.** Alternativa económica: el ZBDongle-E de SONOFF (~$20–27, solo Zigbee). ¿Necesitas Zigbee y Thread a la vez en un solo dongle? Ese es el SONOFF Dongle Plus MG24 (~$35,50), no el ZBT-2 — el ZBT-2 ejecuta un protocolo a la vez, confirmado en las propias preguntas frecuentes de Home Assistant. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.",
     quickAnswerTop: {
       es: {
         question: '¿Cuál es el mejor dongle USB Zigbee y Thread para Home Assistant?',
         answer:
-          "Para la mayoría de compradores: el propio Connect ZBT-2 de Home Assistant ($49/€45, chipset Silicon Labs MG24) — hardware oficial de primera parte, funciona con Zigbee o Thread (no simultáneamente), sustituye al descontinuado Connect ZBT-1/SkyConnect. Opción económica solo Zigbee: SONOFF ZBDongle-E (~$20–27, chipset EFR32MG21, +20dBm). Si necesitas Zigbee y Thread funcionando a la vez en un dongle: el Dongle Plus MG24 de SONOFF (~$35,50, EFR32MG24) es la opción confirmada para eso — el ZBT-2 no puede. Para usuarios de deCONZ/Phoscon o flexibilidad de firmware: el ConBee III de Dresden Elektronik (~€40). Para casas grandes, cobertura multiplanta o una instalación en armario de servidores: la familia Ethernet/PoE SLZB-06 de SMLIGHT permite colocar la radio completamente lejos del mini PC.",
+          "Para la mayoría de compradores: el propio Connect ZBT-2 de Home Assistant ($49/€45, chipset Silicon Labs MG24) — hardware oficial de primera parte, funciona con Zigbee o Thread (no simultáneamente), sustituye al descontinuado Connect ZBT-1/SkyConnect. Opción económica solo Zigbee: SONOFF ZBDongle-E (~$20–27, chipset EFR32MG21, +20dBm). Si necesitas Zigbee y Thread funcionando a la vez en un dongle: el Dongle Plus MG24 de SONOFF (~$35,50, EFR32MG24) es la opción confirmada para eso — el ZBT-2 no puede. Para usuarios de deCONZ/Phoscon o flexibilidad de firmware: el ConBee III de Dresden Elektronik (~€40). Para casas grandes, cobertura multiplanta o una instalación en armario de servidores: la familia Ethernet/PoE SLZB-06 de SMLIGHT permite colocar la radio completamente lejos del mini PC. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.",
         bullets: [
           'Mejor en general: Home Assistant Connect ZBT-2 — $49/€45, hardware oficial, Zigbee o Thread (uno u otro)',
           'Mejor Zigbee económico: SONOFF ZBDongle-E — ~$20–27, chipset EFR32MG21',
-          'Mejor Zigbee+Thread simultáneo: SONOFF Dongle Plus MG24 — ~$35,50, chipset EFR32MG24',
+          'Mejor Zigbee+Thread simultáneo: SONOFF Dongle Plus MG24 — ~$35,50, chipset EFR32MG24 (sin soporte de Home Assistant; con soporte: dos sticks)',
           'Mejor Ethernet/PoE para casas grandes: familia SMLIGHT SLZB-06 — coloca la radio donde quieras en la red',
           'Verifica el modelo exacto antes de comprar — "Dongle Plus" solo no basta; confirma ZBDongle-E vs -P vs MG24',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1315,7 +1315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Decisión de compra final', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'El Connect ZBT-2 de Home Assistant ($49/€45) es el mejor dongle USB Zigbee-o-Thread para Home Assistant en 2026 en general, con el ZBDongle-E de SONOFF (~$20–27) como opción económica solo Zigbee y el Dongle Plus MG24 de SONOFF (~$35,50) como el único aquí confirmado para ejecutar Zigbee y Thread simultáneamente.' },
+      { type: 'one-sentence', content: 'El Connect ZBT-2 de Home Assistant ($49/€45) es el mejor dongle USB Zigbee-o-Thread para Home Assistant en 2026 en general, con el ZBDongle-E de SONOFF (~$20–27) como opción económica solo Zigbee y el Dongle Plus MG24 de SONOFF (~$35,50) como el único aquí confirmado para ejecutar Zigbee y Thread simultáneamente. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.' },
       { type: 'plain-terms', content: 'Un mini PC o Raspberry Pi con Home Assistant normalmente no tiene una radio integrada para sensores, bombillas o enchufes Zigbee. Un pequeño dongle USB (o una caja Ethernet/PoE para casas más grandes) añade esa radio. Thread funciona igual, aunque muchos hogares ya tienen un router de borde Thread sin saberlo — revisa tus altavoces inteligentes existentes antes de comprar nada.' },
     ],
     sections: {
@@ -1326,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Mejor en general: Home Assistant Connect ZBT-2 ($49/€45) — hardware MG24 oficial, Zigbee o Thread (no ambos a la vez)',
           'Mejor económico: SONOFF ZBDongle-E (~$20–27) — solo Zigbee, chipset EFR32MG21, salida +20dBm',
-          'Mejor Zigbee + Thread simultáneo en un dongle: SONOFF Dongle Plus MG24 (~$35,50) — el ZBT-2 no puede hacer esto',
+          'Mejor Zigbee + Thread simultáneo en un dongle: SONOFF Dongle Plus MG24 (~$35,50) — el ZBT-2 no puede hacer esto (sin soporte de Home Assistant; con soporte: dos sticks)',
           'Mejor Ethernet/PoE: familia SMLIGHT SLZB-06 — para casas grandes, cobertura multiplanta o instalación en armario de servidores',
           'Puede que no necesites comprar nada: revisa primero si un altavoz inteligente o hub existente ya es un router de borde Thread',
           'Cada precio y especificación abajo se verificó el 25/08/2026 contra fuentes de fabricantes (precios del ZBT-2 y del ConBee III reverificados el 24/12/2026) — ninguno de estos productos ha sido probado por PromptQuorum',
@@ -1336,7 +1336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: '¿Qué dongle USB Thread elegir?',
         content:
-          '**Compra el Home Assistant Connect ZBT-2 ($49/€45) como dongle USB Thread, salvo que necesites Zigbee al mismo tiempo.** El ZBT-2 ejecuta Thread o Zigbee, uno a la vez. Para Thread y Zigbee a la vez en un solo dongle, elige el SONOFF Dongle Plus MG24 (~$35,50). El SONOFF ZBDongle-E (~$20–27) solo admite Zigbee, y el ConBee III requiere un firmware OpenThread que se flashea aparte, también un solo modo a la vez. Un altavoz inteligente o un hub que ya tengas puede ser un border router Thread: compruébalo antes de comprar.',
+          '**Compra el Home Assistant Connect ZBT-2 ($49/€45) como dongle USB Thread, salvo que necesites Zigbee al mismo tiempo.** El ZBT-2 ejecuta Thread o Zigbee, uno a la vez. Para Thread y Zigbee a la vez en un solo dongle, elige el SONOFF Dongle Plus MG24 (~$35,50). El SONOFF ZBDongle-E (~$20–27) solo admite Zigbee, y el ConBee III requiere un firmware OpenThread que se flashea aparte, también un solo modo a la vez. Un altavoz inteligente o un hub que ya tengas puede ser un border router Thread: compruébalo antes de comprar. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.',
       },
       topPicks: {
         id: 'top-picks',
@@ -1346,14 +1346,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Premio: 'Mejor en general', Producto: 'HA Connect ZBT-2 ($49/€45)', 'Mejor para': 'La mayoría de compradores' },
           { Premio: 'Mejor económico', Producto: 'SONOFF ZBDongle-E (~$20–27)', 'Mejor para': 'Solo Zigbee, coste mínimo' },
-          { Premio: 'Mejor Zigbee+Thread', Producto: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Mejor para': 'Ambos protocolos a la vez' },
+          { Premio: 'Mejor Zigbee+Thread', Producto: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Mejor para': 'Ambos en un stick (sin soporte)' },
           { Premio: 'Mejor Ethernet/PoE', Producto: 'SMLIGHT SLZB-06 (~$60–85)', 'Mejor para': 'Casas grandes/multiplanta' },
           { Premio: 'Mejor opción deCONZ', Producto: 'ConBee III (~€40)', 'Mejor para': 'Usuarios de Phoscon/deCONZ' },
         ],
         items: [
           "Mejor en general — Home Assistant Connect ZBT-2 ($49/€45): radio Silicon Labs MG24 de generación actual, integración de primera parte en Home Assistant, sustituye al descontinuado Connect ZBT-1. Puntuación editorial: 9,4/10 (investigación de especificaciones y compatibilidad, no una prueba de laboratorio).",
           "Mejor económico — SONOFF ZBDongle-E (~$20–27): el coordinador Zigbee solo fiable más barato de esta guía, chipset EFR32MG21 con salida +20dBm. Puntuación editorial: 9,0/10.",
-          "Subcampeón que vale la pena conocer — SONOFF Dongle Plus MG24 (~$35,50): el único dongle de esta guía confirmado para ejecutar Zigbee y Thread a la vez. Si tu hogar realmente necesita ambos protocolos desde un solo dispositivo, este supera al ZBT-2 en ese punto específico.",
+          "Subcampeón que vale la pena conocer — SONOFF Dongle Plus MG24 (~$35,50): el único dongle de esta guía confirmado para ejecutar Zigbee y Thread a la vez. Si tu hogar realmente necesita ambos protocolos desde un solo dispositivo, este supera al ZBT-2 en ese punto específico. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.",
         ],
         affiliateLinks: [
           { label: 'Ver precio actual — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Dongle: 'HA Connect ZBT-2', Zigbee: '✅ (uno u otro)', Thread: '✅ (uno u otro)', 'Ethernet/PoE': '❌', 'Mejor para': 'La mayoría', Precio: '$49 / €45' },
           { Dongle: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', 'Mejor para': 'Zigbee económico', Precio: '~$20–27' },
-          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (ambos a la vez)', 'Ethernet/PoE': '❌', 'Mejor para': 'Zigbee+Thread juntos', Precio: '~$35,50' },
+          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (ambos: sin soporte)', 'Ethernet/PoE': '❌', 'Mejor para': 'Zigbee+Thread juntos', Precio: '~$35,50' },
           { Dongle: 'ConBee III', Zigbee: '✅', Thread: '⚠️ (firmware alt.)', 'Ethernet/PoE': '❌', 'Mejor para': 'deCONZ/Phoscon', Precio: '~€40' },
           { Dongle: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️ (según modelo)', 'Ethernet/PoE': '✅ PoE', 'Mejor para': 'Casas grandes/multiplanta', Precio: '~$60–85' },
         ],
@@ -1404,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tu situación': 'Instalación más fácil, sin preferencia fuerte', 'Compra esto': 'HA Connect ZBT-2' },
           { 'Tu situación': 'Opción fiable más barata', 'Compra esto': 'SONOFF ZBDongle-E' },
           { 'Tu situación': 'Usuario intensivo de Zigbee2MQTT', 'Compra esto': 'ZBT-2 o ZBDongle-E (ambos funcionan)' },
-          { 'Tu situación': 'Necesito Zigbee + Thread a la vez', 'Compra esto': 'SONOFF Dongle Plus MG24' },
+          { 'Tu situación': 'Necesito Zigbee + Thread a la vez', 'Compra esto': 'Dos sticks, uno por protocolo' },
           { 'Tu situación': 'Casa grande, varias plantas', 'Compra esto': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Tu situación': 'Mini PC en un armario de servidores', 'Compra esto': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Tu situación': 'Ya tengo un router de borde Thread', 'Compra esto': 'Sáltate Thread — ve "¿Lo necesito?" arriba' },
@@ -1417,7 +1417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Puntuación editorial: 9,4/10 (investigación de especificaciones y compatibilidad, no un resultado probado en laboratorio).** El ZBT-2 es el coordinador Zigbee/Thread de primera parte del propio Home Assistant, construido alrededor del chip MG24 de generación actual de Silicon Labs junto con un puente USB-serie ESP32-S3. Sustituyó al Connect ZBT-1 (antes SkyConnect), que Home Assistant confirma que ahora está descontinuado — un ejemplo real y actual de por qué toda esta categoría necesita revisión antes de comprar, no solo una advertencia genérica.",
         items: [
-          "El truco: el ZBT-2 funciona con Zigbee O Thread, no simultáneamente — las propias preguntas frecuentes de Home Assistant indican claramente que \"no puede hacer Zigbee y Thread simultáneamente\". Si necesitas ambos a la vez desde un dongle, compra en su lugar el SONOFF Dongle Plus MG24 (ver abajo).",
+          "El truco: el ZBT-2 funciona con Zigbee O Thread, no simultáneamente — las propias preguntas frecuentes de Home Assistant indican claramente que \"no puede hacer Zigbee y Thread simultáneamente\". Si necesitas ambos a la vez desde un dongle, compra en su lugar el SONOFF Dongle Plus MG24 (ver abajo). Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.",
           'Precio: $49 (EE. UU., sin impuestos) / €45 (UE, impuestos incluidos) — PVP oficial, verificado el 24/12/2026.',
           'Antena: omnidireccional, 2400–2483,5 MHz, potencia de transmisión 10dBm (UE) / 8dBm (resto del mundo), ganancia máxima de 4,16dBi.',
           'Por qué comprarlo: el soporte de primera parte significa que las actualizaciones de firmware y correcciones de compatibilidad llegan a través del propio Home Assistant, no de un changelog de terceros que hay que seguir aparte.',
@@ -1505,7 +1505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee vs Thread: ¿cuál elegir?',
-        content: "**Ningún protocolo es estrictamente \"mejor\" — resuelven problemas superpuestos de formas distintas, y la respuesta honesta para la mayoría de hogares en 2027 es \"ambos\", no \"elegir uno\".**",
+        content: "**Ningún protocolo es estrictamente \"mejor\" — resuelven problemas superpuestos de formas distintas, y la respuesta honesta para la mayoría de hogares en 2026 es \"ambos\", no \"elegir uno\".**",
         columns: ['Factor', 'Zigbee', 'Thread'],
         rows: [
           { Factor: 'Madurez del ecosistema', Zigbee: 'Trayectoria más larga', Thread: 'Más nuevo, crece rápido' },
@@ -1517,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Selección de dispositivos hoy: Zigbee tiene la mayor base instalada de sensores, bombillas y enchufes en esta revisión; el catálogo de Thread es menor pero crece específicamente porque los dispositivos certificados Matter cada vez más incluyen Thread como su capa de radio — revisa los listados de dispositivos actuales para tu categoría de producto específica en lugar de confiar en una instantánea puntual, esto cambia.',
           'Es muy probable que ya tengas cobertura Thread: a diferencia de Zigbee, que siempre necesita un coordinador dedicado, los routers de borde Thread suelen estar integrados en altavoces inteligentes y routers mesh existentes — ve "¿Realmente lo necesito?" arriba antes de comprar hardware Thread dedicado.',
-          'Mejor elección hoy para un hogar inteligente nuevo: no elijas uno exclusivamente. Usa Zigbee para el catálogo de dispositivos amplio y maduro (sensores, bombillas, enchufes) y confía en Thread/Matter para dispositivos más nuevos que llegan específicamente con Thread primero — el ZBT-2 o el Dongle Plus MG24 te permiten cubrir Zigbee de inmediato y añadir Thread después o a la vez.',
+          'Mejor elección hoy para un hogar inteligente nuevo: no elijas uno exclusivamente. Usa Zigbee para el catálogo de dispositivos amplio y maduro (sensores, bombillas, enchufes) y confía en Thread/Matter para dispositivos más nuevos que llegan específicamente con Thread primero — el ZBT-2 o el Dongle Plus MG24 te permiten cubrir Zigbee de inmediato y añadir Thread después o a la vez. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.',
         ],
       },
       usbVsEthernet: {
@@ -1591,7 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Coordinador Ethernet/PoE vs USB — cuál es mejor?', a: 'El USB es más simple y barato para apartamentos y casas pequeñas. El Ethernet/PoE (como el SLZB-06 de SMLIGHT) vale el coste y paso de instalación extra para casas grandes o de varias plantas, o una instalación en armario de servidores, porque desacopla la colocación de la radio de la ubicación del mini PC.' },
           { q: '¿Cuántos dispositivos Zigbee puede soportar un coordinador?', a: 'Depende de tu mallado, no solo del coordinador — los dispositivos "router" alimentados (bombillas, enchufes, interruptores de pared) extienden la red, y un mallado denso con un coordinador ordinario supera a un coordinador de alta gama con pocos dispositivos router. No compres basándote en una sola cifra de dispositivos.' },
           { q: '¿Puedo ejecutar varios routers de borde Thread a la vez?', a: 'Sí — cooperan para extender la cobertura del mallado en vez de entrar en conflicto, así que añadir uno dedicado (ZBT-2 o Dongle Plus MG24 en modo Thread) junto a un router de borde Apple/Google/Amazon existente es aditivo, no un requisito de reemplazo.' },
-          { q: '¿Zigbee o Thread para un hogar inteligente nuevo en 2027?', a: 'No elijas exclusivamente — usa Zigbee por su catálogo de dispositivos actual más amplio y Thread/Matter para dispositivos más nuevos que llegan Thread primero. El ZBT-2 o el Dongle Plus MG24 te permiten cubrir ambos desde el primer día.' },
+          { q: '¿Zigbee o Thread para un hogar inteligente nuevo en 2026?', a: 'No elijas exclusivamente — usa Zigbee por su catálogo de dispositivos actual más amplio y Thread/Matter para dispositivos más nuevos que llegan Thread primero. El ZBT-2 o el Dongle Plus MG24 te permiten cubrir ambos desde el primer día. Salvedad: Home Assistant ya no admite Zigbee y Thread en una sola radio (multiprotocolo). Para una configuración con soporte, usa dos sticks, uno por protocolo.' },
           { q: "¿Cómo configuro el ZBT-2 como router de borde Thread en Home Assistant?", a: "Instala la aplicación OpenThread Border Router y activa Thread en el Connect ZBT-2; después comprueba en Ajustes > Conectividad > Thread que aparece tu router de borde. La [documentación de Thread de Home Assistant](https://www.home-assistant.io/integrations/thread/) explica todos los pasos. Mientras el adaptador se use para Thread, no atiende tus dispositivos Zigbee." },
         ],
       },
@@ -1604,10 +1604,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Eres…': 'La mayoría de las personas, sin preferencia fuerte', 'Compra esto': 'HA Connect ZBT-2 ($49/€45)' },
           { 'Eres…': 'Presupuesto ajustado, solo Zigbee', 'Compra esto': 'SONOFF ZBDongle-E (~$20–27)' },
           { 'Eres…': 'Ejecutando una instalación grande/avanzada', 'Compra esto': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
-          { 'Eres…': 'Enfocado específicamente en Thread', 'Compra esto': 'HA Connect ZBT-2, o Dongle Plus MG24 para Zigbee simultáneo' },
+          { 'Eres…': 'Enfocado específicamente en Thread', 'Compra esto': 'HA Connect ZBT-2' },
         ],
         items: [
-          "El slug y el enfoque de esta página mantienen la referencia al año \"2027\" de la publicación original — el panorama de hardware que describe (ZBT-2 como generación actual, ZBT-1 descontinuado) es preciso a fecha de esta revisión del 25/08/2026 y sigue siendo el enfoque correcto de cara a 2027.",
+          'El panorama de hardware que describe esta guía (ZBT-2 como generación actual, ZBT-1 descatalogado) es correcto según la comprobación del 25-08-2026.',
         ],
         affiliateLinks: [
           { label: 'Ver precio actual — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -1636,7 +1636,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Coordinador Zigbee' }, { '@type': 'Thing', name: 'Router de borde Thread' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -1668,11 +1668,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Home Assistant向け最良のZigbee & Thread USBドングル(2026年版)',
     seoTitle: 'Home Assistant向け最良のZigbee & Threadドングル2026',
     intro:
-      'ZigbeeコーディネータードングルまたはThreadボーダールータードングルは、Home Assistantを実行するミニPCやRaspberry PiをZigbeeおよびThread/Matterデバイスを直接ペアリングできるハブに変えます。本ガイドは確認済みの現行USBおよびEthernet/PoEオプション5製品を比較しています(2026年8月25日確認,ZBT-2とConBee IIIの価格は2026年12月24日に再確認):Home Assistant純正のConnect ZBT-2($49/€45)、SonoffのZBDongle-E(約$20〜27)とDongle Plus MG24(約$35.50、本ガイド中で唯一ZigbeeとThreadを同時実行できる製品)、Dresden ElektronikのConBee III(約€40)、SMLIGHTのSLZB-06 Ethernet/PoEファミリー。これらの製品はPromptQuorumによってテストやベンチマークを行われていません — 以下の互換性・到達距離に関するすべての記述はメーカー自身の文書と独立した公開レビューに基づいており、それぞれ出典を明記しています。',
+      'ZigbeeコーディネータードングルまたはThreadボーダールータードングルは、Home Assistantを実行するミニPCやRaspberry PiをZigbeeおよびThread/Matterデバイスを直接ペアリングできるハブに変えます。本ガイドは確認済みの現行USBおよびEthernet/PoEオプション5製品を比較しています(2026年8月25日確認,ZBT-2とConBee IIIの価格は2026年12月24日に再確認):Home Assistant純正のConnect ZBT-2($49/€45)、SonoffのZBDongle-E(約$20〜27)とDongle Plus MG24(約$35.50、本ガイド中で唯一ZigbeeとThreadを同時実行できる製品)、Dresden ElektronikのConBee III(約€40)、SMLIGHTのSLZB-06 Ethernet/PoEファミリー。これらの製品はPromptQuorumによってテストやベンチマークを行われていません — 以下の互換性・到達距離に関するすべての記述はメーカー自身の文書と独立した公開レビューに基づいており、それぞれ出典を明記しています。ただし、Home Assistantは1つの無線でZigbeeとThreadを同時に動かすマルチプロトコルをサポートしなくなりました。サポートされる構成にするには、プロトコルごとに1本ずつ、2本のスティックを使ってください。',
     metaDescription:
       'Home Assistant向け最良のZigbee・Thread USBドングル(2026年版):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoEコーディネーター比較、現在の価格とおすすめ。',
     twitterDescription:
-      'Home Assistant向けZigbee + Thread USBドングル購入ガイド — ZBT-2、SONOFF、ConBee III、Ethernet/PoEコーディネーターを比較、2026年8月確認の価格。',
+      'Home Assistant向けZigbee + Thread USBドングル購入ガイド — ZBT-2、SONOFF、ConBee III、Ethernet/PoEコーディネーターを比較、価格は確認日付き。',
     readTime: '11分で読めます',
     educationalLevel: 'Intermediate',
     audience: 'ZigbeeコーディネーターまたはThreadボーダールータードングルを選ぶHome Assistantユーザー',
@@ -1686,20 +1686,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      '**公式でサポートが最も充実したZigbeeまたはThread USBドングルが欲しいなら、Home Assistant Connect ZBT-2($49/€45)を買おう — 現行世代のSilicon Labs MG24ハードウェアで、純正Home Assistant統合があり、生産終了となったConnect ZBT-1の後継です。** 予算重視の代替:SonoffのZBDongle-E(約$20〜27、Zigbeeのみ)。ZigbeeとThreadを1つのドングルで同時に使いたい場合は、ZBT-2ではなくSONOFF Dongle Plus MG24(約$35.50)が該当します — ZBT-2は一度に1つのプロトコルしか動作しません。これはHome Assistant自身のFAQで確認済みです。',
+      '**公式でサポートが最も充実したZigbeeまたはThread USBドングルが欲しいなら、Home Assistant Connect ZBT-2($49/€45)を買おう — 現行世代のSilicon Labs MG24ハードウェアで、純正Home Assistant統合があり、生産終了となったConnect ZBT-1の後継です。** 予算重視の代替:SonoffのZBDongle-E(約$20〜27、Zigbeeのみ)。ZigbeeとThreadを1つのドングルで同時に使いたい場合は、ZBT-2ではなくSONOFF Dongle Plus MG24(約$35.50)が該当します — ZBT-2は一度に1つのプロトコルしか動作しません。これはHome Assistant自身のFAQで確認済みです。ただし、Home Assistantは1つの無線でZigbeeとThreadを同時に動かすマルチプロトコルをサポートしなくなりました。サポートされる構成にするには、プロトコルごとに1本ずつ、2本のスティックを使ってください。',
     quickAnswerTop: {
       ja: {
         question: 'Home Assistant向けの最良のZigbee・Thread USBドングルは何ですか?',
         answer:
-          '多くの購入者にとって:Home Assistant純正のConnect ZBT-2($49/€45、Silicon Labs MG24チップセット)— 純正の第一者ハードウェアで、Zigbeeまたはthread(同時ではない)で動作し、生産終了となったConnect ZBT-1/SkyConnectの後継です。予算重視のZigbee専用:Sonoff ZBDongle-E(約$20〜27、EFR32MG21チップセット、+20dBm)。1つのドングルでZigbeeとThreadを同時に動かす必要がある場合:SonoffのDongle Plus MG24(約$35.50、EFR32MG24)がそれに対応すると確認されている選択肢です — ZBT-2はできません。deCONZ/Phosconユーザーやファームウェアの柔軟性を求める場合:Dresden ElektronikのConBee III(約€40)。大規模な住宅、複数階のカバレッジ、サーバーキャビネット設置には:SMLIGHTのSLZB-06 Ethernet/PoEファミリーを使えば、無線モジュールをミニPCから完全に離して設置できます。',
+          '多くの購入者にとって:Home Assistant純正のConnect ZBT-2($49/€45、Silicon Labs MG24チップセット)— 純正の第一者ハードウェアで、Zigbeeまたはthread(同時ではない)で動作し、生産終了となったConnect ZBT-1/SkyConnectの後継です。予算重視のZigbee専用:Sonoff ZBDongle-E(約$20〜27、EFR32MG21チップセット、+20dBm)。1つのドングルでZigbeeとThreadを同時に動かす必要がある場合:SonoffのDongle Plus MG24(約$35.50、EFR32MG24)がそれに対応すると確認されている選択肢です — ZBT-2はできません。deCONZ/Phosconユーザーやファームウェアの柔軟性を求める場合:Dresden ElektronikのConBee III(約€40)。大規模な住宅、複数階のカバレッジ、サーバーキャビネット設置には:SMLIGHTのSLZB-06 Ethernet/PoEファミリーを使えば、無線モジュールをミニPCから完全に離して設置できます。ただし、Home Assistantは1つの無線でZigbeeとThreadを同時に動かすマルチプロトコルをサポートしなくなりました。サポートされる構成にするには、プロトコルごとに1本ずつ、2本のスティックを使ってください。',
         bullets: [
           '総合ベスト:Home Assistant Connect ZBT-2 — $49/€45、純正ハードウェア、Zigbeeまたはthread(一方のみ)',
           '予算重視のZigbeeベスト:Sonoff ZBDongle-E — 約$20〜27、EFR32MG21チップセット',
-          'Zigbee+Thread同時対応ベスト:Sonoff Dongle Plus MG24 — 約$35.50、EFR32MG24チップセット',
+          'Zigbee+Thread同時対応ベスト:Sonoff Dongle Plus MG24 — 約$35.50、EFR32MG24チップセット（Home Assistantのサポート対象外。サポート構成は2本）',
           '大規模住宅向けEthernet/PoEベスト:SMLIGHT SLZB-06ファミリー — 無線モジュールをネットワーク内どこにでも設置可能',
           '購入前に正確なモデル名を確認 — "Dongle Plus"だけでは不十分。ZBDongle-E vs -P vs MG24を確認すること',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1723,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '最終的な購入判断', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant Connect ZBT-2($49/€45)は2026年のHome Assistant向けZigbeeまたはThread USBドングルの総合ベストであり、Sonoff ZBDongle-E(約$20〜27)は予算重視のZigbee専用ベスト、Sonoff Dongle Plus MG24(約$35.50)は本ガイド中で唯一ZigbeeとThreadの同時実行が確認されている製品です。' },
+      { type: 'one-sentence', content: 'Home Assistant Connect ZBT-2($49/€45)は2026年のHome Assistant向けZigbeeまたはThread USBドングルの総合ベストであり、Sonoff ZBDongle-E(約$20〜27)は予算重視のZigbee専用ベスト、Sonoff Dongle Plus MG24(約$35.50)は本ガイド中で唯一ZigbeeとThreadの同時実行が確認されている製品です。ただし、Home Assistantは1つの無線でZigbeeとThreadを同時に動かすマルチプロトコルをサポートしなくなりました。サポートされる構成にするには、プロトコルごとに1本ずつ、2本のスティックを使ってください。' },
       { type: 'plain-terms', content: 'Home Assistantを実行するミニPCやRaspberry Piには通常、Zigbeeセンサーや電球、プラグ用の無線モジュールが内蔵されていません。小さなUSBドングル(または大規模な住宅向けのEthernet/PoEボックス)がその無線機能を追加します。Threadも同様の仕組みですが、多くの家庭では気づかないうちに既にThreadボーダールーターを持っています — 何かを購入する前に、既存のスマートスピーカーを確認しましょう。' },
     ],
     sections: {
@@ -1734,7 +1734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '総合ベスト:Home Assistant Connect ZBT-2($49/€45)— 純正MG24ハードウェア、Zigbeeまたはthread(同時利用不可)',
           '予算重視ベスト:Sonoff ZBDongle-E(約$20〜27)— Zigbeeのみ、EFR32MG21チップセット、+20dBm出力',
-          '1台でZigbee+Thread同時対応ベスト:Sonoff Dongle Plus MG24(約$35.50)— ZBT-2ではこれはできない',
+          '1台でZigbee+Thread同時対応ベスト:Sonoff Dongle Plus MG24(約$35.50)— ZBT-2ではこれはできない（Home Assistantのサポート対象外。サポート構成は2本）',
           'Ethernet/PoEベスト:SMLIGHT SLZB-06ファミリー — 大規模住宅、複数階カバレッジ、サーバーキャビネット設置向け',
           '何も買う必要がないかもしれない:まず既存のスマートスピーカーやハブが既にThreadボーダールーターかどうか確認を',
           '以下の全価格・仕様は2026年8月25日にメーカー情報源に対して確認済み(ZBT-2とConBee IIIの価格は2026年12月24日に再確認) — これらの製品はいずれもPromptQuorumによってテストされていません',
@@ -1744,7 +1744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'ThreadのUSBドングルはどれ?',
         content:
-          '**ThreadのUSBドングルには、Zigbeeも同時に使う必要がなければ、Home Assistant Connect ZBT-2($49/€45)を選びましょう。** ZBT-2はThreadとZigbeeのどちらか一方だけを動かします。1本のドングルでThreadとZigbeeを同時に使うなら、SONOFF Dongle Plus MG24(約$35.50)です。SONOFF ZBDongle-E(約$20〜27)はZigbee専用で、ConBee IIIは別途書き込むOpenThreadファームウェアが必要で、こちらも同時には1つのモードだけです。すでにお持ちのスマートスピーカーやハブがThreadボーダールーターの場合もあるため、購入前に確認してください。',
+          '**ThreadのUSBドングルには、Zigbeeも同時に使う必要がなければ、Home Assistant Connect ZBT-2($49/€45)を選びましょう。** ZBT-2はThreadとZigbeeのどちらか一方だけを動かします。1本のドングルでThreadとZigbeeを同時に使うなら、SONOFF Dongle Plus MG24(約$35.50)です。SONOFF ZBDongle-E(約$20〜27)はZigbee専用で、ConBee IIIは別途書き込むOpenThreadファームウェアが必要で、こちらも同時には1つのモードだけです。すでにお持ちのスマートスピーカーやハブがThreadボーダールーターの場合もあるため、購入前に確認してください。ただし、Home Assistantは1つの無線でZigbeeとThreadを同時に動かすマルチプロトコルをサポートしなくなりました。サポートされる構成にするには、プロトコルごとに1本ずつ、2本のスティックを使ってください。',
         note: '価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
       },
       topPicks: {
@@ -1755,14 +1755,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 受賞: '総合ベスト', 製品: 'HA Connect ZBT-2($49/€45)', '最適な用途': '大半の購入者、純正サポート' },
           { 受賞: '予算ベスト', 製品: 'Sonoff ZBDongle-E(約$20〜27)', '最適な用途': 'Zigbeeのみ、最低コスト' },
-          { 受賞: 'Zigbee+Threadベスト', 製品: 'Sonoff Dongle Plus MG24(約$35.50)', '最適な用途': '両プロトコル同時利用' },
+          { 受賞: 'Zigbee+Threadベスト', 製品: 'Sonoff Dongle Plus MG24(約$35.50)', '最適な用途': '1本で両方（サポート対象外）' },
           { 受賞: 'Ethernet/PoEベスト', 製品: 'SMLIGHT SLZB-06(約$60〜85)', '最適な用途': '大規模・複数階住宅' },
           { 受賞: 'deCONZベスト', 製品: 'ConBee III(約€40)', '最適な用途': 'Phoscon/deCONZユーザー' },
         ],
         items: [
           '総合ベスト — Home Assistant Connect ZBT-2($49/€45):現行世代のSilicon Labs MG24無線モジュール、純正Home Assistant統合、生産終了となったConnect ZBT-1の後継。編集部評価:9.4/10(仕様・互換性リサーチに基づく、ラボベンチマークではない)。',
           '予算ベスト — Sonoff ZBDongle-E(約$20〜27):本ガイド中で最も安価で信頼できるZigbee専用コーディネーター、+20dBm出力のEFR32MG21チップセット搭載。編集部評価:9.0/10。',
-          '知っておくべき次点 — Sonoff Dongle Plus MG24(約$35.50):本ガイド中で唯一ZigbeeとThreadを同時実行できると確認されているドングル。両プロトコルを1台で本当に必要とする家庭には、この点でZBT-2を上回ります。',
+          '知っておくべき次点 — Sonoff Dongle Plus MG24(約$35.50):本ガイド中で唯一ZigbeeとThreadを同時実行できると確認されているドングル。両プロトコルを1台で本当に必要とする家庭には、この点でZBT-2を上回ります。ただし、Home Assistantは1つの無線でZigbeeとThreadを同時に動かすマルチプロトコルをサポートしなくなりました。サポートされる構成にするには、プロトコルごとに1本ずつ、2本のスティックを使ってください。',
         ],
         affiliateLinks: [
           { label: '現在の価格を確認 — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -1795,7 +1795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { ドングル: 'HA Connect ZBT-2', Zigbee: '✅(いずれか)', Thread: '✅(いずれか)', 'Ethernet/PoE': '❌', '最適な用途': '大半の購入者', 価格: '$49 / €45' },
           { ドングル: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', '最適な用途': '予算重視Zigbee', 価格: '約$20〜27' },
-          { ドングル: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅(同時)', 'Ethernet/PoE': '❌', '最適な用途': 'Zigbee+Thread併用', 価格: '約$35.50' },
+          { ドングル: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅（両方は対象外）', 'Ethernet/PoE': '❌', '最適な用途': 'Zigbee+Thread併用', 価格: '約$35.50' },
           { ドングル: 'ConBee III', Zigbee: '✅', Thread: '⚠️(代替ファームウェア)', 'Ethernet/PoE': '❌', '最適な用途': 'deCONZ/Phoscon', 価格: '約€40' },
           { ドングル: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️(SKU依存)', 'Ethernet/PoE': '✅ PoE', '最適な用途': '大規模・複数階住宅', 価格: '約$60〜85' },
         ],
@@ -1813,7 +1813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'あなたの状況': '最も簡単なセットアップ、強いこだわりなし', '購入するもの': 'HA Connect ZBT-2' },
           { 'あなたの状況': '信頼できる最安の選択肢', '購入するもの': 'SONOFF ZBDongle-E' },
           { 'あなたの状況': 'Zigbee2MQTTを多用', '購入するもの': 'ZBT-2またはZBDongle-E(どちらも可)' },
-          { 'あなたの状況': 'Zigbee + Threadを同時に使いたい', '購入するもの': 'SONOFF Dongle Plus MG24' },
+          { 'あなたの状況': 'Zigbee + Threadを同時に使いたい', '購入するもの': '2本（プロトコルごとに1本）' },
           { 'あなたの状況': '大規模住宅、複数階', '購入するもの': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
           { 'あなたの状況': 'サーバーキャビネット内のミニPC', '購入するもの': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
           { 'あなたの状況': '既にThreadボーダールーターがある', '購入するもの': 'Threadは不要 — 上記「本当に必要?」参照' },
@@ -1826,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**編集部評価:9.4/10(仕様・互換性リサーチに基づく、ラボテストのスコアではない)。** ZBT-2はHome Assistant純正のZigbee/Threadコーディネーターで、Silicon Labsの現行世代MG24チップとESP32-S3 USBシリアルブリッジを組み合わせて構築されています。以前のConnect ZBT-1(旧SkyConnect)の後継であり、Home Assistantはこれが現在生産終了していることを確認しています — このカテゴリー全体が一般的な注意喚起にとどまらず、購入前に実際確認が必要な理由の現実的で最新の実例です。',
         items: [
-          '注意点:ZBT-2はZigbeeまたはThreadのどちらかで動作し、同時には動作しません — Home Assistant自身のFAQには「ZigbeeとThreadを同時には行えません」と明記されています。1台のドングルで両方を同時に必要とする場合は、代わりに下記のSONOFF Dongle Plus MG24を購入してください。',
+          '注意点:ZBT-2はZigbeeまたはThreadのどちらかで動作し、同時には動作しません — Home Assistant自身のFAQには「ZigbeeとThreadを同時には行えません」と明記されています。1台のドングルで両方を同時に必要とする場合は、代わりに下記のSONOFF Dongle Plus MG24を購入してください。ただし、Home Assistantは1つの無線でZigbeeとThreadを同時に動かすマルチプロトコルをサポートしなくなりました。サポートされる構成にするには、プロトコルごとに1本ずつ、2本のスティックを使ってください。',
           '価格:$49(米国、税別)/ €45(EU、税込)— 公式希望小売価格、2026年12月24日確認。',
           'アンテナ:無指向性、2400〜2483.5MHz、送信出力10dBm(EU)/ 8dBm(その他の地域)、最大利得4.16dBi。',
           '購入する理由:純正サポートにより、ファームウェア更新や互換性修正がHome Assistant自体を通じて配信されるため、別途追跡が必要な第三者の変更履歴に頼る必要がありません。',
@@ -1914,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee vs Thread:どちらを選ぶべきか',
-        content: '**どちらのプロトコルも厳密に「優れている」わけではありません — 重なり合う問題を異なる方法で解決しており、2027年の多くの家庭にとって正直な答えは「どちらか一方を選ぶ」ではなく「両方」です。**',
+        content: '**どちらのプロトコルも厳密に「優れている」わけではありません — 重なり合う問題を異なる方法で解決しており、2026年の多くの家庭にとって正直な答えは「どちらか一方を選ぶ」ではなく「両方」です。**',
         columns: ['要素', 'Zigbee', 'Thread'],
         rows: [
           { 要素: 'エコシステムの成熟度', Zigbee: '実績がより長い', Thread: 'より新しく急成長中' },
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '現時点でのデバイスの選択肢:Zigbeeは今回の確認時点でセンサー、電球、プラグのより大きな導入実績を持っています。Threadのカタログはより小さいものの、Matter認定デバイスが無線層としてThreadを採用するケースが増えているために特に成長しています — この点は変化するため、一度限りのスナップショットに頼らず、対象製品カテゴリーの最新のデバイス一覧を確認してください。',
           'あなたの家庭には既にThreadカバレッジがある可能性が非常に高いです:常に専用コーディネーターが必要なZigbeeとは異なり、Threadボーダールーターは既存のスマートスピーカーやメッシュルーターに組み込まれていることが一般的です — 専用のThreadハードウェアを購入する前に、上記の「本当に必要?」を確認してください。',
-          '新しいスマートホームにとっての現時点でのベストな選択:どちらか一方だけを選ばないこと。大規模で成熟したデバイスカタログ(センサー、電球、プラグ)にはZigbeeを使い、特にThreadファーストで出荷される新しいデバイスにはThread/Matterを頼りましょう — ZBT-2またはDongle Plus MG24を使えば、Zigbeeを即座にカバーしつつ、後からまたは同時にThreadを追加できます。',
+          '新しいスマートホームにとっての現時点でのベストな選択:どちらか一方だけを選ばないこと。大規模で成熟したデバイスカタログ(センサー、電球、プラグ)にはZigbeeを使い、特にThreadファーストで出荷される新しいデバイスにはThread/Matterを頼りましょう — まずZigbee用に1本を用意し、Thread用にもう1本を追加してください。Home Assistantは1つの無線で両方を動かすマルチプロトコルをサポートしなくなったためです。',
         ],
       },
       usbVsEthernet: {
@@ -2000,7 +2000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ethernet/PoE コーディネーター vs USB — どちらが優れていますか?', a: 'アパートや小規模住宅にはUSBのほうがシンプルで安価です。Ethernet/PoE(SMLIGHTのSLZB-06など)は、無線配置をミニPCの設置場所から切り離せるため、大規模住宅や複数階住宅、サーバーキャビネット設置には追加コストとセットアップ手順に見合う価値があります。' },
           { q: '1台のコーディネーターは何台のZigbeeデバイスに対応できますか?', a: 'コーディネーターだけでなく、メッシュに左右されます — 電源接続された「ルーター」デバイス(電球、プラグ、埋め込み型スイッチ)がネットワークを拡張し、密なメッシュを持つ普通のコーディネーターは、ルーターデバイスが少ない高性能コーディネーターを上回ります。単一のデバイス数だけを根拠に購入しないでください。' },
           { q: '複数のThreadボーダールーターを同時に運用できますか?', a: 'はい — 競合せずメッシュカバレッジを拡張するために協調動作するため、専用機(Threadモードの ZBT-2またはDongle Plus MG24)を既存のApple/Google/Amazonボーダールーターと並行して追加することは、加えるものであり、置き換えの必須要件ではありません。' },
-          { q: '2027年の新しいスマートホームには、ZigbeeとThreadのどちらを選ぶべきですか?', a: 'どちらか一方だけを選ばないでください — 現在より幅広いデバイスカタログを持つZigbeeと、Threadファーストで出荷される新しいデバイス向けのThread/Matterを併用してください。ZBT-2またはDongle Plus MG24を使えば、初日から両方をカバーできます。' },
+          { q: '2026年の新しいスマートホームには、ZigbeeとThreadのどちらを選ぶべきですか?', a: 'どちらか一方だけを選ばないでください — 現在より幅広いデバイスカタログを持つZigbeeと、Threadファーストで出荷される新しいデバイス向けのThread/Matterを併用してください。初日から両方をカバーするには、Home Assistantがマルチプロトコルをサポートしなくなったため、プロトコルごとに1本ずつ、2本のスティックを使ってください。' },
           { q: "Home AssistantでZBT-2をThreadボーダールーターとして設定するには？", a: "OpenThread Border Routerアプリをインストールし、Connect ZBT-2でThreadを有効にします。その後、設定 > 接続 > Threadでボーダールーターが表示されることを確認します。詳しい手順は[Home AssistantのThreadドキュメント](https://www.home-assistant.io/integrations/thread/)にあります。このドングルをThreadに使っている間は、Zigbee機器には利用できません。" },
         ],
       },
@@ -2013,10 +2013,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'あなたは…': '特に強いこだわりのない大半の人', '購入するもの': 'HA Connect ZBT-2($49/€45)' },
           { 'あなたは…': '予算が限られており、Zigbeeのみ', '購入するもの': 'SONOFF ZBDongle-E(約$20〜27)' },
           { 'あなたは…': '大規模・高度なセットアップを運用中', '購入するもの': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
-          { 'あなたは…': '特にThreadに重点を置いている', '購入するもの': 'HA Connect ZBT-2、またはZigbee同時利用にはDongle Plus MG24' },
+          { 'あなたは…': '特にThreadに重点を置いている', '購入するもの': 'HA Connect ZBT-2' },
         ],
         items: [
-          'このページのスラッグとフレーミングは、初回公開時の「2027」という年の言及を保持しています — 説明しているハードウェア環境(現行世代としてのZBT-2、生産終了となったZBT-1)は、2026年8月25日のこの確認時点で正確であり、2027年に向けても適切な位置づけです。',
+          'このガイドで説明しているハードウェア状況（ZBT-2が現行世代、ZBT-1は販売終了）は、2026年8月25日の確認時点のものです。',
         ],
         affiliateLinks: [
           { label: '現在の価格を確認 — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -2045,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Zigbeeコーディネーター' }, { '@type': 'Thing', name: 'Threadボーダールーター' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2077,11 +2077,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Home Assistant最佳Zigbee与Thread USB加密狗指南(2026年)',
     seoTitle: 'Home Assistant最佳Zigbee与Thread加密狗2026',
     intro:
-      'Zigbee协调器加密狗或Thread边界路由器加密狗,能把运行Home Assistant的迷你主机或树莓派变成可以直接配对Zigbee和Thread/Matter设备的中枢。本指南比较了五款经确认的当前USB与Ethernet/PoE选项(核实于2026年8月25日;ZBT-2和ConBee III的价格于2026年12月24日再次核实):Home Assistant官方的Connect ZBT-2($49/€45)、SONOFF的ZBDongle-E(约$20–27)与Dongle Plus MG24(约$35.50,本指南中唯一可同时运行Zigbee和Thread的产品)、Dresden Elektronik的ConBee III(约€40),以及SMLIGHT的SLZB-06 Ethernet/PoE系列。这些产品均未经PromptQuorum测试或跑分——以下所有兼容性与覆盖范围的说法均来自制造商自身文档及独立发布的评测,均已在文中注明来源。',
+      'Zigbee协调器加密狗或Thread边界路由器加密狗,能把运行Home Assistant的迷你主机或树莓派变成可以直接配对Zigbee和Thread/Matter设备的中枢。本指南比较了五款经确认的当前USB与Ethernet/PoE选项(核实于2026年8月25日;ZBT-2和ConBee III的价格于2026年12月24日再次核实):Home Assistant官方的Connect ZBT-2($49/€45)、SONOFF的ZBDongle-E(约$20–27)与Dongle Plus MG24(约$35.50,本指南中唯一可同时运行Zigbee和Thread的产品)、Dresden Elektronik的ConBee III(约€40),以及SMLIGHT的SLZB-06 Ethernet/PoE系列。这些产品均未经PromptQuorum测试或跑分——以下所有兼容性与覆盖范围的说法均来自制造商自身文档及独立发布的评测,均已在文中注明来源。但请注意：Home Assistant已不再支持在同一射频上同时运行Zigbee和Thread（多协议）。要获得受支持的配置，请用两支适配器，每种协议一支。',
     metaDescription:
       'Home Assistant最佳Zigbee与Thread USB加密狗(2026年):ZBT-2 vs SONOFF vs ConBee III vs Ethernet/PoE协调器对比,当前价格与购买建议。',
     twitterDescription:
-      'Home Assistant Zigbee + Thread USB加密狗购买指南——对比ZBT-2、SONOFF、ConBee III与Ethernet/PoE协调器,价格核实于2026年8月。',
+      'Home Assistant Zigbee + Thread USB加密狗购买指南——对比ZBT-2、SONOFF、ConBee III与Ethernet/PoE协调器,价格标注核实日期。',
     readTime: '11分钟阅读',
     educationalLevel: 'Intermediate',
     audience: '正在为Home Assistant选择Zigbee协调器或Thread边界路由器加密狗的用户',
@@ -2095,20 +2095,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      '**如果你想要官方、支持最完善的Zigbee或Thread USB加密狗,请购买Home Assistant Connect ZBT-2($49/€45)——它采用当代Silicon Labs MG24硬件,拥有官方Home Assistant原生集成,取代了已停产的Connect ZBT-1。** 预算替代方案:SONOFF的ZBDongle-E(约$20–27,仅Zigbee)。想要一个加密狗同时运行Zigbee和Thread?那是SONOFF Dongle Plus MG24(约$35.50),而不是ZBT-2——ZBT-2一次只能运行一种协议,这一点已在Home Assistant官方FAQ中确认。',
+      '**如果你想要官方、支持最完善的Zigbee或Thread USB加密狗,请购买Home Assistant Connect ZBT-2($49/€45)——它采用当代Silicon Labs MG24硬件,拥有官方Home Assistant原生集成,取代了已停产的Connect ZBT-1。** 预算替代方案:SONOFF的ZBDongle-E(约$20–27,仅Zigbee)。想要一个加密狗同时运行Zigbee和Thread?那是SONOFF Dongle Plus MG24(约$35.50),而不是ZBT-2——ZBT-2一次只能运行一种协议,这一点已在Home Assistant官方FAQ中确认。但请注意：Home Assistant已不再支持在同一射频上同时运行Zigbee和Thread（多协议）。要获得受支持的配置，请用两支适配器，每种协议一支。',
     quickAnswerTop: {
       zh: {
         question: 'Home Assistant的最佳Zigbee与Thread USB加密狗是什么?',
         answer:
-          '对大多数买家而言:Home Assistant官方的Connect ZBT-2($49/€45,Silicon Labs MG24芯片组)——官方原厂硬件,运行Zigbee或Thread(不能同时),取代了已停产的Connect ZBT-1/SkyConnect。预算型纯Zigbee选择:SONOFF ZBDongle-E(约$20–27,EFR32MG21芯片组,+20dBm)。如果你需要一个加密狗同时运行Zigbee和Thread:SONOFF的Dongle Plus MG24(约$35.50,EFR32MG24)是经确认可以做到这一点的选项——ZBT-2做不到。对于deCONZ/Phoscon用户或需要固件灵活性的人:Dresden Elektronik的ConBee III(约€40)。对于大户型、多楼层覆盖或服务器机柜安装:SMLIGHT的SLZB-06 Ethernet/PoE系列可让你把无线模块完全放在迷你主机之外。',
+          '对大多数买家而言:Home Assistant官方的Connect ZBT-2($49/€45,Silicon Labs MG24芯片组)——官方原厂硬件,运行Zigbee或Thread(不能同时),取代了已停产的Connect ZBT-1/SkyConnect。预算型纯Zigbee选择:SONOFF ZBDongle-E(约$20–27,EFR32MG21芯片组,+20dBm)。如果你需要一个加密狗同时运行Zigbee和Thread:SONOFF的Dongle Plus MG24(约$35.50,EFR32MG24)是经确认可以做到这一点的选项——ZBT-2做不到。对于deCONZ/Phoscon用户或需要固件灵活性的人:Dresden Elektronik的ConBee III(约€40)。对于大户型、多楼层覆盖或服务器机柜安装:SMLIGHT的SLZB-06 Ethernet/PoE系列可让你把无线模块完全放在迷你主机之外。但请注意：Home Assistant已不再支持在同一射频上同时运行Zigbee和Thread（多协议）。要获得受支持的配置，请用两支适配器，每种协议一支。',
         bullets: [
           '综合最佳:Home Assistant Connect ZBT-2——$49/€45,官方硬件,Zigbee或Thread(二选一)',
           '预算Zigbee最佳:SONOFF ZBDongle-E——约$20–27,EFR32MG21芯片组',
-          'Zigbee+Thread同时运行最佳:SONOFF Dongle Plus MG24——约$35.50,EFR32MG24芯片组',
+          'Zigbee+Thread同时运行最佳:SONOFF Dongle Plus MG24——约$35.50,EFR32MG24芯片组（Home Assistant不支持；受支持的做法是用两支）',
           '大户型Ethernet/PoE最佳:SMLIGHT SLZB-06系列——无线模块可安装在网络中任意位置',
           '购买前请核实准确型号——仅凭"Dongle Plus"不够,需确认是ZBDongle-E、-P还是MG24',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2132,7 +2132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '最终购买建议', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant Connect ZBT-2($49/€45)是2026年Home Assistant最佳Zigbee或Thread USB加密狗综合之选,SONOFF ZBDongle-E(约$20–27)是预算型纯Zigbee首选,而SONOFF Dongle Plus MG24(约$35.50)是本指南中唯一经确认可同时运行Zigbee和Thread的产品。' },
+      { type: 'one-sentence', content: 'Home Assistant Connect ZBT-2($49/€45)是2026年Home Assistant最佳Zigbee或Thread USB加密狗综合之选,SONOFF ZBDongle-E(约$20–27)是预算型纯Zigbee首选,而SONOFF Dongle Plus MG24(约$35.50)是本指南中唯一经确认可同时运行Zigbee和Thread的产品。但请注意：Home Assistant已不再支持在同一射频上同时运行Zigbee和Thread（多协议）。要获得受支持的配置，请用两支适配器，每种协议一支。' },
       { type: 'plain-terms', content: '运行Home Assistant的迷你主机或树莓派通常没有内置的Zigbee传感器、灯泡或插座无线模块。一个小小的USB加密狗(或面向大户型的Ethernet/PoE设备)可以添加这种无线功能。Thread的原理相同,不过很多家庭其实已经拥有一台Thread边界路由器却不自知——购买任何东西之前,先检查一下你现有的智能音箱。' },
     ],
     sections: {
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '综合最佳:Home Assistant Connect ZBT-2($49/€45)——官方MG24硬件,Zigbee或Thread(不能同时使用)',
           '预算最佳:SONOFF ZBDongle-E(约$20–27)——仅Zigbee,EFR32MG21芯片组,+20dBm输出',
-          '一台设备同时运行Zigbee+Thread最佳:SONOFF Dongle Plus MG24(约$35.50)——ZBT-2做不到这一点',
+          '一台设备同时运行Zigbee+Thread最佳:SONOFF Dongle Plus MG24(约$35.50)——ZBT-2做不到这一点（Home Assistant不支持；受支持的做法是用两支）',
           'Ethernet/PoE最佳:SMLIGHT SLZB-06系列——适合大户型、多楼层覆盖或服务器机柜安装',
           '你可能什么都不用买:先检查现有的智能音箱或中枢是否已经是Thread边界路由器',
           '以下所有价格和规格均于2026年8月25日对照制造商信息源核实(ZBT-2和ConBee III的价格于2026年12月24日再次核实)——这些硬件均未经PromptQuorum测试',
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'Thread USB加密狗选哪款?',
         content:
-          '**需要Thread的话,买Home Assistant Connect ZBT-2($49/€45),除非你还需要同时使用Zigbee。** ZBT-2一次只能运行Thread或Zigbee之一。若要在一个加密狗上同时运行Thread和Zigbee,请选SONOFF Dongle Plus MG24(约$35.50)。SONOFF ZBDongle-E(约$20–27)只支持Zigbee,ConBee III则需要另行刷入OpenThread固件,同样一次只能用一种模式。你已有的智能音箱或网关可能本身就是Thread边界路由器,购买前请先确认。',
+          '**需要Thread的话,买Home Assistant Connect ZBT-2($49/€45),除非你还需要同时使用Zigbee。** ZBT-2一次只能运行Thread或Zigbee之一。若要在一个加密狗上同时运行Thread和Zigbee,请选SONOFF Dongle Plus MG24(约$35.50)。SONOFF ZBDongle-E(约$20–27)只支持Zigbee,ConBee III则需要另行刷入OpenThread固件,同样一次只能用一种模式。你已有的智能音箱或网关可能本身就是Thread边界路由器,购买前请先确认。但请注意：Home Assistant已不再支持在同一射频上同时运行Zigbee和Thread（多协议）。要获得受支持的配置，请用两支适配器，每种协议一支。',
       },
       topPicks: {
         id: 'top-picks',
@@ -2163,14 +2163,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 奖项: '综合最佳', 产品: 'HA Connect ZBT-2($49/€45)', '最适合': '大多数买家,官方支持' },
           { 奖项: '预算最佳', 产品: 'SONOFF ZBDongle-E(约$20–27)', '最适合': '仅Zigbee,最低成本' },
-          { 奖项: '最佳Zigbee+Thread', 产品: 'SONOFF Dongle Plus MG24(约$35.50)', '最适合': '两种协议同时使用' },
+          { 奖项: '最佳Zigbee+Thread', 产品: 'SONOFF Dongle Plus MG24(约$35.50)', '最适合': '单支双协议（不受支持）' },
           { 奖项: '最佳Ethernet/PoE', 产品: 'SMLIGHT SLZB-06(约$60–85)', '最适合': '大户型/多楼层住宅' },
           { 奖项: '最佳deCONZ选择', 产品: 'ConBee III(约€40)', '最适合': 'Phoscon/deCONZ用户' },
         ],
         items: [
           '综合最佳——Home Assistant Connect ZBT-2($49/€45):当代Silicon Labs MG24无线模块,官方Home Assistant原生集成,取代已停产的Connect ZBT-1。编辑评分:9.4/10(基于规格与兼容性调研,非实验室跑分)。',
           '预算最佳——SONOFF ZBDongle-E(约$20–27):本指南中价格最低、可靠的纯Zigbee协调器,搭载+20dBm输出的EFR32MG21芯片组。编辑评分:9.0/10。',
-          '值得了解的亚军——SONOFF Dongle Plus MG24(约$35.50):本指南中唯一经确认可同时运行Zigbee和Thread的加密狗。如果你家确实需要一台设备同时支持两种协议,它在这一点上胜过ZBT-2。',
+          '值得了解的亚军——SONOFF Dongle Plus MG24(约$35.50):本指南中唯一经确认可同时运行Zigbee和Thread的加密狗。如果你家确实需要一台设备同时支持两种协议,它在这一点上胜过ZBT-2。但请注意：Home Assistant已不再支持在同一射频上同时运行Zigbee和Thread（多协议）。要获得受支持的配置，请用两支适配器，每种协议一支。',
         ],
         affiliateLinks: [
           { label: '查看当前价格——Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -2203,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 加密狗: 'HA Connect ZBT-2', Zigbee: '✅(二选一)', Thread: '✅(二选一)', 'Ethernet/PoE': '❌', '最适合': '大多数买家', 价格: '$49 / €45' },
           { 加密狗: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', '最适合': '预算Zigbee', 价格: '约$20–27' },
-          { 加密狗: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅(同时)', 'Ethernet/PoE': '❌', '最适合': 'Zigbee+Thread并用', 价格: '约$35.50' },
+          { 加密狗: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅（双协议不受支持）', 'Ethernet/PoE': '❌', '最适合': 'Zigbee+Thread并用', 价格: '约$35.50' },
           { 加密狗: 'ConBee III', Zigbee: '✅', Thread: '⚠️(替代固件)', 'Ethernet/PoE': '❌', '最适合': 'deCONZ/Phoscon', 价格: '约€40' },
           { 加密狗: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️(视型号而定)', 'Ethernet/PoE': '✅ PoE', '最适合': '大户型/多楼层住宅', 价格: '约$60–85' },
         ],
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '你的情况': '安装最简单,没有强烈偏好', '购买这款': 'HA Connect ZBT-2' },
           { '你的情况': '最便宜且可靠的选项', '购买这款': 'SONOFF ZBDongle-E' },
           { '你的情况': 'Zigbee2MQTT重度用户', '购买这款': 'ZBT-2或ZBDongle-E(两者均可)' },
-          { '你的情况': '需要同时使用Zigbee+Thread', '购买这款': 'SONOFF Dongle Plus MG24' },
+          { '你的情况': '需要同时使用Zigbee+Thread', '购买这款': '两支，每种协议一支' },
           { '你的情况': '大户型,多楼层', '购买这款': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
           { '你的情况': '迷你主机放在服务器机柜内', '购买这款': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
           { '你的情况': '已经有Thread边界路由器', '购买这款': '跳过Thread——见上方"我需要吗"' },
@@ -2234,7 +2234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**编辑评分:9.4/10(基于规格与兼容性调研,非实验室测试评分)。** ZBT-2是Home Assistant官方的Zigbee/Thread协调器,采用Silicon Labs当代MG24芯片,搭配ESP32-S3 USB串行桥。它取代了此前的Connect ZBT-1(原名SkyConnect),Home Assistant官方确认后者现已停产——这是这一整个品类需要在购买前进行核实、而不仅仅是泛泛警告的一个真实、当下的例证。',
         items: [
-          '需要注意的一点:ZBT-2只能运行Zigbee或Thread,不能同时运行——Home Assistant官方FAQ明确指出它"无法同时运行Zigbee和Thread"。如果你需要一台设备同时支持两者,请改为购买下方的SONOFF Dongle Plus MG24。',
+          '需要注意的一点:ZBT-2只能运行Zigbee或Thread,不能同时运行——Home Assistant官方FAQ明确指出它"无法同时运行Zigbee和Thread"。如果你需要一台设备同时支持两者,请改为购买下方的SONOFF Dongle Plus MG24。但请注意：Home Assistant已不再支持在同一射频上同时运行Zigbee和Thread（多协议）。要获得受支持的配置，请用两支适配器，每种协议一支。',
           '价格:$49(美国,不含税)/ €45(欧盟,含税)——官方建议零售价,核实于2026年12月24日。',
           '天线:全向,2400–2483.5 MHz,发射功率10dBm(欧盟)/ 8dBm(其他地区),峰值增益4.16dBi。',
           '购买理由:官方支持意味着固件更新和兼容性修复通过Home Assistant本身发布,而不是需要单独追踪的第三方更新日志。',
@@ -2322,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee vs Thread:该选哪一个?',
-        content: '**两种协议都不能算严格意义上"更好"——它们以不同方式解决相互重叠的问题,对2027年大多数家庭而言,诚实的答案是"两者都要",而不是"二选一"。**',
+        content: '**两种协议都不能算严格意义上"更好"——它们以不同方式解决相互重叠的问题,对2026年大多数家庭而言,诚实的答案是"两者都要",而不是"二选一"。**',
         columns: ['因素', 'Zigbee', 'Thread'],
         rows: [
           { 因素: '生态成熟度', Zigbee: '历史更悠久', Thread: '更新,增长迅速' },
@@ -2334,7 +2334,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '当前的设备选择:截至本次核实,Zigbee拥有更庞大的传感器、灯泡和插座装机基数;Thread的产品目录较小,但正在增长,原因是通过Matter认证的设备越来越多地以Thread作为其无线层——请查看你所需具体产品类别的最新设备列表,而不要依赖某一时间点的快照,这一点会不断变化。',
           '你很可能已经拥有Thread覆盖:与始终需要专用协调器的Zigbee不同,Thread边界路由器通常已内置在现有的智能音箱和网状路由器中——在购买专用Thread硬件之前,请先查看上方"我真的需要吗?"。',
-          '当前为新智能家居选择协议的最佳方案:不要只选其一。用Zigbee覆盖庞大成熟的设备目录(传感器、灯泡、插座),用Thread/Matter支持特意以Thread优先出厂的较新设备——ZBT-2或Dongle Plus MG24都能让你立即覆盖Zigbee,并在之后或同时加入Thread。',
+          '当前为新智能家居选择协议的最佳方案:不要只选其一。用Zigbee覆盖庞大成熟的设备目录(传感器、灯泡、插座),用Thread/Matter支持特意以Thread优先出厂的较新设备——先用一支适配器接Zigbee，再为Thread加第二支，因为Home Assistant已不再支持在同一射频上同时运行两者（多协议）。',
         ],
       },
       usbVsEthernet: {
@@ -2408,7 +2408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ethernet/PoE协调器与USB协调器,哪个更好?', a: '对公寓和小户型住宅而言,USB更简单、更便宜。对大户型、多楼层住宅或服务器机柜安装场景而言,Ethernet/PoE(如SMLIGHT的SLZB-06)值得多花的成本和安装步骤,因为它能让无线位置摆脱迷你主机所在位置的限制。' },
           { q: '一台协调器能支持多少台Zigbee设备?', a: '这取决于你的网状网络,而不仅仅是协调器——带电的"路由"设备(灯泡、插座、嵌入式开关)会扩展网络,网状网络密集的普通协调器会胜过路由设备稀少的高规格协调器。不要仅凭单一设备数量数字购买。' },
           { q: '我能同时运行多个Thread边界路由器吗?', a: '可以——它们协作扩展网状网络覆盖,而不是相互冲突,因此在现有Apple/Google/Amazon边界路由器旁再添加一台专用设备(处于Thread模式的ZBT-2或Dongle Plus MG24)是补充,而非必须替换的要求。' },
-          { q: '2027年打造新智能家居,该选Zigbee还是Thread?', a: '不要只选其一——用Zigbee覆盖目前更广泛的设备目录,用Thread/Matter支持以Thread优先出厂的较新设备。ZBT-2或Dongle Plus MG24都能让你从第一天起同时覆盖两者。' },
+          { q: '2026年打造新智能家居,该选Zigbee还是Thread?', a: '不要只选其一——用Zigbee覆盖目前更广泛的设备目录,用Thread/Matter支持以Thread优先出厂的较新设备。要从第一天起同时覆盖两者，请用两支适配器（每种协议一支），因为Home Assistant已不再支持多协议。' },
           { q: "如何在 Home Assistant 中把 ZBT-2 设置为 Thread 边界路由器？", a: "安装 OpenThread Border Router 应用，并在 Connect ZBT-2 上启用 Thread，然后在“设置 > 连接 > Thread”中确认边界路由器已列出。完整步骤见 [Home Assistant 的 Thread 文档](https://www.home-assistant.io/integrations/thread/)。当该适配器用于 Thread 时，它不能同时服务你的 Zigbee 设备。" },
         ],
       },
@@ -2421,10 +2421,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '你的情况…': '大多数人,没有强烈偏好', '购买这款': 'HA Connect ZBT-2($49/€45)' },
           { '你的情况…': '预算有限,仅需Zigbee', '购买这款': 'SONOFF ZBDongle-E(约$20–27)' },
           { '你的情况…': '正在运行大型/高级配置', '购买这款': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
-          { '你的情况…': '专注于Thread', '购买这款': 'HA Connect ZBT-2,或需要同时支持Zigbee时选Dongle Plus MG24' },
+          { '你的情况…': '专注于Thread', '购买这款': 'HA Connect ZBT-2' },
         ],
         items: [
-          '本页的URL和整体定位保留了最初发布时的"2027"年份指向——所描述的硬件格局(ZBT-2为当代主力、ZBT-1已停产)截至本次2026年8月25日核实均属准确,并在迈向2027年的过程中仍是正确的定位方式。',
+          '本指南描述的硬件格局（ZBT-2为当前一代，ZBT-1已停产）以2026年8月25日的核实为准。',
         ],
         affiliateLinks: [
           { label: '查看当前价格——Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -2453,7 +2453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Zigbee协调器' }, { '@type': 'Thing', name: 'Thread边界路由器' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2485,11 +2485,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Melhores dongles USB Zigbee e Thread para o Home Assistant (2026)',
     seoTitle: 'Melhores dongles Zigbee e Thread Home Assistant 2026',
     intro:
-      "Um dongle coordenador Zigbee ou um dongle roteador de borda Thread transforma um mini PC ou Raspberry Pi rodando Home Assistant em um hub capaz de parear dispositivos Zigbee e Thread/Matter diretamente. Este guia compara cinco opções atuais confirmadas, USB e Ethernet/PoE (verificado em 25/08/2026; preços do ZBT-2 e do ConBee III reverificados em 24/12/2026): o próprio Connect ZBT-2 da Home Assistant ($49/€45), o ZBDongle-E (~$20–27) e o Dongle Plus MG24 (~$35,50, o único aqui que roda Zigbee e Thread ao mesmo tempo) da SONOFF, o ConBee III da Dresden Elektronik (~€40), e a família Ethernet/PoE SLZB-06 da SMLIGHT. Nenhum desses produtos foi testado ou avaliado em bancada pela PromptQuorum — toda afirmação de compatibilidade e alcance abaixo vem da documentação dos próprios fabricantes e de avaliações publicadas independentes, citadas ao longo do texto.",
+      "Um dongle coordenador Zigbee ou um dongle roteador de borda Thread transforma um mini PC ou Raspberry Pi rodando Home Assistant em um hub capaz de parear dispositivos Zigbee e Thread/Matter diretamente. Este guia compara cinco opções atuais confirmadas, USB e Ethernet/PoE (verificado em 25/08/2026; preços do ZBT-2 e do ConBee III reverificados em 24/12/2026): o próprio Connect ZBT-2 da Home Assistant ($49/€45), o ZBDongle-E (~$20–27) e o Dongle Plus MG24 (~$35,50, o único aqui que roda Zigbee e Thread ao mesmo tempo) da SONOFF, o ConBee III da Dresden Elektronik (~€40), e a família Ethernet/PoE SLZB-06 da SMLIGHT. Nenhum desses produtos foi testado ou avaliado em bancada pela PromptQuorum — toda afirmação de compatibilidade e alcance abaixo vem da documentação dos próprios fabricantes e de avaliações publicadas independentes, citadas ao longo do texto. Ressalva: o Home Assistant não oferece mais suporte a Zigbee e Thread no mesmo rádio (multiprotocolo). Para uma configuração com suporte, use dois dongles, um por protocolo.",
     metaDescription:
       'Melhores dongles USB Zigbee e Thread para o Home Assistant (2026): ZBT-2 vs SONOFF vs ConBee III vs coordenadores Ethernet/PoE, preços atuais e qual comprar.',
     twitterDescription:
-      'Guia de compra de dongle USB Zigbee + Thread para o Home Assistant — ZBT-2, SONOFF, ConBee III e coordenadores Ethernet/PoE comparados, preços verificados em agosto de 2026.',
+      'Guia de compra de dongle USB Zigbee + Thread para o Home Assistant — ZBT-2, SONOFF, ConBee III e coordenadores Ethernet/PoE comparados, com preços datados.',
     readTime: '11 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Usuários do Home Assistant escolhendo um dongle coordenador Zigbee ou roteador de borda Thread',
@@ -2503,20 +2503,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      "**Compre o Connect ZBT-2 da Home Assistant ($49/€45) se você quer o dongle USB Zigbee-ou-Thread oficial com o melhor suporte — é o hardware Silicon Labs MG24 de geração atual, com integração nativa na Home Assistant, substituindo o Connect ZBT-1 já descontinuado.** Alternativa econômica: o ZBDongle-E da SONOFF (~$20–27, somente Zigbee). Precisa de Zigbee e Thread ao mesmo tempo em um único dongle? Esse é o SONOFF Dongle Plus MG24 (~$35,50), não o ZBT-2 — o ZBT-2 roda um protocolo por vez, confirmado nas próprias perguntas frequentes da Home Assistant.",
+      "**Compre o Connect ZBT-2 da Home Assistant ($49/€45) se você quer o dongle USB Zigbee-ou-Thread oficial com o melhor suporte — é o hardware Silicon Labs MG24 de geração atual, com integração nativa na Home Assistant, substituindo o Connect ZBT-1 já descontinuado.** Alternativa econômica: o ZBDongle-E da SONOFF (~$20–27, somente Zigbee). Precisa de Zigbee e Thread ao mesmo tempo em um único dongle? Esse é o SONOFF Dongle Plus MG24 (~$35,50), não o ZBT-2 — o ZBT-2 roda um protocolo por vez, confirmado nas próprias perguntas frequentes da Home Assistant. Ressalva: o Home Assistant não oferece mais suporte a Zigbee e Thread no mesmo rádio (multiprotocolo). Para uma configuração com suporte, use dois dongles, um por protocolo.",
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor dongle USB Zigbee e Thread para o Home Assistant?',
         answer:
-          "Para a maioria dos compradores: o próprio Connect ZBT-2 da Home Assistant ($49/€45, chipset Silicon Labs MG24) — hardware oficial de primeira parte, roda Zigbee ou Thread (não simultaneamente), substitui o Connect ZBT-1/SkyConnect já descontinuado. Opção econômica somente Zigbee: SONOFF ZBDongle-E (~$20–27, chipset EFR32MG21, +20dBm). Se você precisa de Zigbee e Thread rodando ao mesmo tempo em um dongle: o Dongle Plus MG24 da SONOFF (~$35,50, EFR32MG24) é a opção confirmada para isso — o ZBT-2 não consegue. Para usuários de deCONZ/Phoscon ou flexibilidade de firmware: o ConBee III da Dresden Elektronik (~€40). Para casas grandes, cobertura em vários andares ou instalação em um rack de servidor: a família Ethernet/PoE SLZB-06 da SMLIGHT deixa o rádio totalmente afastado do mini PC.",
+          "Para a maioria dos compradores: o próprio Connect ZBT-2 da Home Assistant ($49/€45, chipset Silicon Labs MG24) — hardware oficial de primeira parte, roda Zigbee ou Thread (não simultaneamente), substitui o Connect ZBT-1/SkyConnect já descontinuado. Opção econômica somente Zigbee: SONOFF ZBDongle-E (~$20–27, chipset EFR32MG21, +20dBm). Se você precisa de Zigbee e Thread rodando ao mesmo tempo em um dongle: o Dongle Plus MG24 da SONOFF (~$35,50, EFR32MG24) é a opção confirmada para isso — o ZBT-2 não consegue. Para usuários de deCONZ/Phoscon ou flexibilidade de firmware: o ConBee III da Dresden Elektronik (~€40). Para casas grandes, cobertura em vários andares ou instalação em um rack de servidor: a família Ethernet/PoE SLZB-06 da SMLIGHT deixa o rádio totalmente afastado do mini PC. Ressalva: o Home Assistant não oferece mais suporte a Zigbee e Thread no mesmo rádio (multiprotocolo). Para uma configuração com suporte, use dois dongles, um por protocolo.",
         bullets: [
           'Melhor geral: Home Assistant Connect ZBT-2 — $49/€45, hardware oficial, Zigbee ou Thread (um ou outro)',
           'Melhor Zigbee econômico: SONOFF ZBDongle-E — ~$20–27, chipset EFR32MG21',
-          'Melhor Zigbee+Thread simultâneo: SONOFF Dongle Plus MG24 — ~$35,50, chipset EFR32MG24',
+          'Melhor Zigbee+Thread simultâneo: SONOFF Dongle Plus MG24 — ~$35,50, chipset EFR32MG24 (sem suporte do Home Assistant; com suporte: dois dongles)',
           'Melhor Ethernet/PoE para casas grandes: família SMLIGHT SLZB-06 — coloque o rádio em qualquer ponto da rede',
           'Confirme o modelo exato antes de comprar — só "Dongle Plus" não basta; confirme ZBDongle-E vs -P vs MG24',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Decisão de compra final', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'O Connect ZBT-2 da Home Assistant ($49/€45) é o melhor dongle USB Zigbee-ou-Thread geral para o Home Assistant em 2026, com o ZBDongle-E da SONOFF (~$20–27) como opção econômica somente Zigbee e o Dongle Plus MG24 da SONOFF (~$35,50) o único aqui confirmado para rodar Zigbee e Thread simultaneamente.' },
+      { type: 'one-sentence', content: 'O Connect ZBT-2 da Home Assistant ($49/€45) é o melhor dongle USB Zigbee-ou-Thread geral para o Home Assistant em 2026, com o ZBDongle-E da SONOFF (~$20–27) como opção econômica somente Zigbee e o Dongle Plus MG24 da SONOFF (~$35,50) o único aqui confirmado para rodar Zigbee e Thread simultaneamente. Ressalva: o Home Assistant não oferece mais suporte a Zigbee e Thread no mesmo rádio (multiprotocolo). Para uma configuração com suporte, use dois dongles, um por protocolo.' },
       { type: 'plain-terms', content: 'Um mini PC ou Raspberry Pi rodando Home Assistant geralmente não tem rádio embutido para sensores, lâmpadas ou tomadas Zigbee. Um pequeno dongle USB (ou uma caixa Ethernet/PoE para casas maiores) adiciona esse rádio. O Thread funciona da mesma forma, embora muitas casas já tenham um roteador de borda Thread sem saber — verifique suas caixas de som inteligentes existentes antes de comprar qualquer coisa.' },
     ],
     sections: {
@@ -2551,7 +2551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Melhor geral: Home Assistant Connect ZBT-2 ($49/€45) — hardware MG24 oficial, Zigbee ou Thread (não os dois ao mesmo tempo)',
           'Melhor econômico: SONOFF ZBDongle-E (~$20–27) — somente Zigbee, chipset EFR32MG21, saída +20dBm',
-          'Melhor Zigbee + Thread simultâneo em um dongle: SONOFF Dongle Plus MG24 (~$35,50) — o ZBT-2 não faz isso',
+          'Melhor Zigbee + Thread simultâneo em um dongle: SONOFF Dongle Plus MG24 (~$35,50) — o ZBT-2 não faz isso (sem suporte do Home Assistant; com suporte: dois dongles)',
           'Melhor Ethernet/PoE: família SMLIGHT SLZB-06 — para casas grandes, cobertura em vários andares ou instalação em rack de servidor',
           'Você pode não precisar comprar nada: verifique primeiro se uma caixa de som inteligente ou hub existente já é um roteador de borda Thread',
           'Todo preço e especificação abaixo foi verificado em 25/08/2026 contra fontes dos fabricantes (preços do ZBT-2 e do ConBee III reverificados em 24/12/2026) — nenhum desses produtos foi testado pela PromptQuorum',
@@ -2561,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'Qual dongle USB Thread escolher?',
         content:
-          '**Compre o Home Assistant Connect ZBT-2 ($49/€45) como dongle USB Thread, a menos que você também precise de Zigbee ao mesmo tempo.** O ZBT-2 executa Thread ou Zigbee, um de cada vez. Para Thread e Zigbee juntos em um único dongle, escolha o SONOFF Dongle Plus MG24 (~$35,50). O SONOFF ZBDongle-E (~$20–27) é só Zigbee, e o ConBee III exige um firmware OpenThread gravado separadamente, também com um modo por vez. Uma caixa de som inteligente ou um hub que você já tem pode ser um roteador de borda Thread: confira antes de comprar.',
+          '**Compre o Home Assistant Connect ZBT-2 ($49/€45) como dongle USB Thread, a menos que você também precise de Zigbee ao mesmo tempo.** O ZBT-2 executa Thread ou Zigbee, um de cada vez. Para Thread e Zigbee juntos em um único dongle, escolha o SONOFF Dongle Plus MG24 (~$35,50). O SONOFF ZBDongle-E (~$20–27) é só Zigbee, e o ConBee III exige um firmware OpenThread gravado separadamente, também com um modo por vez. Uma caixa de som inteligente ou um hub que você já tem pode ser um roteador de borda Thread: confira antes de comprar. Ressalva: o Home Assistant não oferece mais suporte a Zigbee e Thread no mesmo rádio (multiprotocolo). Para uma configuração com suporte, use dois dongles, um por protocolo.',
         note: 'Os preços no Brasil podem variar bastante devido a impostos de importação.',
       },
       topPicks: {
@@ -2572,14 +2572,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Prêmio: 'Melhor geral', Produto: 'HA Connect ZBT-2 ($49/€45)', 'Melhor para': 'A maioria dos compradores' },
           { Prêmio: 'Melhor econômico', Produto: 'SONOFF ZBDongle-E (~$20–27)', 'Melhor para': 'Somente Zigbee, menor custo' },
-          { Prêmio: 'Melhor Zigbee+Thread', Produto: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Melhor para': 'Os dois protocolos juntos' },
+          { Prêmio: 'Melhor Zigbee+Thread', Produto: 'SONOFF Dongle Plus MG24 (~$35,50)', 'Melhor para': 'Os dois em um dongle (sem suporte)' },
           { Prêmio: 'Melhor Ethernet/PoE', Produto: 'SMLIGHT SLZB-06 (~$60–85)', 'Melhor para': 'Casas grandes/vários andares' },
           { Prêmio: 'Melhor escolha deCONZ', Produto: 'ConBee III (~€40)', 'Melhor para': 'Usuários de Phoscon/deCONZ' },
         ],
         items: [
           "Melhor geral — Home Assistant Connect ZBT-2 ($49/€45): rádio Silicon Labs MG24 de geração atual, integração nativa na Home Assistant, substitui o Connect ZBT-1 descontinuado. Nota editorial: 9,4/10 (pesquisa de especificações e compatibilidade, não um benchmark de laboratório).",
           "Melhor econômico — SONOFF ZBDongle-E (~$20–27): o coordenador somente Zigbee confiável mais barato deste guia, chipset EFR32MG21 com saída +20dBm. Nota editorial: 9,0/10.",
-          "Vice-campeão que vale a pena conhecer — SONOFF Dongle Plus MG24 (~$35,50): o único dongle deste guia confirmado para rodar Zigbee e Thread ao mesmo tempo. Se sua casa realmente precisa dos dois protocolos em um único dispositivo, ele supera o ZBT-2 nesse ponto específico.",
+          "Vice-campeão que vale a pena conhecer — SONOFF Dongle Plus MG24 (~$35,50): o único dongle deste guia confirmado para rodar Zigbee e Thread ao mesmo tempo. Se sua casa realmente precisa dos dois protocolos em um único dispositivo, ele supera o ZBT-2 nesse ponto específico. Ressalva: o Home Assistant não oferece mais suporte a Zigbee e Thread no mesmo rádio (multiprotocolo). Para uma configuração com suporte, use dois dongles, um por protocolo.",
         ],
         affiliateLinks: [
           { label: 'Ver preço atual — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -2612,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Dongle: 'HA Connect ZBT-2', Zigbee: '✅ (um ou outro)', Thread: '✅ (um ou outro)', 'Ethernet/PoE': '❌', 'Melhor para': 'A maioria', Preço: '$49 / €45' },
           { Dongle: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', 'Melhor para': 'Zigbee econômico', Preço: '~$20–27' },
-          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (ambos juntos)', 'Ethernet/PoE': '❌', 'Melhor para': 'Zigbee+Thread juntos', Preço: '~$35,50' },
+          { Dongle: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (ambos: sem suporte)', 'Ethernet/PoE': '❌', 'Melhor para': 'Zigbee+Thread juntos', Preço: '~$35,50' },
           { Dongle: 'ConBee III', Zigbee: '✅', Thread: '⚠️ (firmware alt.)', 'Ethernet/PoE': '❌', 'Melhor para': 'deCONZ/Phoscon', Preço: '~€40' },
           { Dongle: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️ (depende do SKU)', 'Ethernet/PoE': '✅ PoE', 'Melhor para': 'Casas grandes/vários andares', Preço: '~$60–85' },
         ],
@@ -2630,7 +2630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Sua situação': 'Instalação mais fácil, sem preferência forte', 'Compre isto': 'HA Connect ZBT-2' },
           { 'Sua situação': 'Opção confiável mais barata', 'Compre isto': 'SONOFF ZBDongle-E' },
           { 'Sua situação': 'Usuário intenso de Zigbee2MQTT', 'Compre isto': 'ZBT-2 ou ZBDongle-E (ambos funcionam)' },
-          { 'Sua situação': 'Preciso de Zigbee + Thread ao mesmo tempo', 'Compre isto': 'SONOFF Dongle Plus MG24' },
+          { 'Sua situação': 'Preciso de Zigbee + Thread ao mesmo tempo', 'Compre isto': 'Dois dongles, um por protocolo' },
           { 'Sua situação': 'Casa grande, vários andares', 'Compre isto': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Sua situação': 'Mini PC em um rack de servidor', 'Compre isto': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { 'Sua situação': 'Já tenho um roteador de borda Thread', 'Compre isto': 'Pule o Thread — veja "Eu preciso?" acima' },
@@ -2643,7 +2643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           "**Nota editorial: 9,4/10 (pesquisa de especificações e compatibilidade, não um resultado testado em bancada).** O ZBT-2 é o coordenador Zigbee/Thread de primeira parte da própria Home Assistant, construído em torno do chip MG24 de geração atual da Silicon Labs, junto com uma ponte USB-serial ESP32-S3. Ele substituiu o Connect ZBT-1 (antes SkyConnect), que a Home Assistant confirma estar agora descontinuado — um exemplo real e atual de por que toda essa categoria precisa ser verificada antes da compra, não apenas um aviso genérico.",
         items: [
-          "A pegadinha: o ZBT-2 roda Zigbee OU Thread, não simultaneamente — as próprias perguntas frequentes da Home Assistant afirmam claramente que ele \"não consegue fazer Zigbee e Thread simultaneamente\". Se você precisa dos dois ao mesmo tempo em um dongle, compre o SONOFF Dongle Plus MG24 em vez disso (veja abaixo).",
+          "A pegadinha: o ZBT-2 roda Zigbee OU Thread, não simultaneamente — as próprias perguntas frequentes da Home Assistant afirmam claramente que ele \"não consegue fazer Zigbee e Thread simultaneamente\". Se você precisa dos dois ao mesmo tempo em um dongle, compre o SONOFF Dongle Plus MG24 em vez disso (veja abaixo). Ressalva: o Home Assistant não oferece mais suporte a Zigbee e Thread no mesmo rádio (multiprotocolo). Para uma configuração com suporte, use dois dongles, um por protocolo.",
           'Preço: $49 (EUA, sem impostos) / €45 (UE, com impostos) — preço de tabela oficial, verificado em 24/12/2026.',
           'Antena: onidirecional, 2400–2483,5 MHz, potência de transmissão de 10dBm (UE) / 8dBm (resto do mundo), ganho de pico de 4,16dBi.',
           'Por que comprar: suporte de primeira parte significa que atualizações de firmware e correções de compatibilidade chegam pela própria Home Assistant, não por um changelog de terceiros que você precisa acompanhar separadamente.',
@@ -2731,7 +2731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee vs Thread: qual escolher?',
-        content: "**Nenhum protocolo é estritamente \"melhor\" — eles resolvem problemas sobrepostos de formas diferentes, e a resposta honesta para a maioria das casas em 2027 é \"os dois\", não \"escolher um\".**",
+        content: "**Nenhum protocolo é estritamente \"melhor\" — eles resolvem problemas sobrepostos de formas diferentes, e a resposta honesta para a maioria das casas em 2026 é \"os dois\", não \"escolher um\".**",
         columns: ['Fator', 'Zigbee', 'Thread'],
         rows: [
           { Fator: 'Maturidade do ecossistema', Zigbee: 'Histórico mais longo', Thread: 'Mais novo, crescendo rápido' },
@@ -2743,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Seleção de dispositivos hoje: o Zigbee tem a maior base instalada de sensores, lâmpadas e tomadas nesta verificação; o catálogo do Thread é menor, mas está crescendo especificamente porque dispositivos certificados Matter cada vez mais vêm com Thread como sua camada de rádio — confira as listagens atuais de dispositivos para sua categoria de produto específica em vez de confiar em um retrato único no tempo, isso muda.',
           'É bem provável que você já tenha cobertura Thread: diferente do Zigbee, que sempre precisa de um coordenador dedicado, roteadores de borda Thread costumam estar embutidos em caixas de som inteligentes e roteadores mesh já existentes — veja "Eu realmente preciso de um?" acima antes de comprar hardware Thread dedicado.',
-          'Melhor escolha hoje para uma casa inteligente nova: não escolha um exclusivamente. Use Zigbee para o catálogo de dispositivos amplo e maduro (sensores, lâmpadas, tomadas) e confie em Thread/Matter para dispositivos mais novos que vêm especificamente Thread-first — o ZBT-2 ou o Dongle Plus MG24 permitem cobrir Zigbee imediatamente e adicionar Thread depois ou ao mesmo tempo.',
+          'Melhor escolha hoje para uma casa inteligente nova: não escolha um exclusivamente. Use Zigbee para o catálogo de dispositivos amplo e maduro (sensores, lâmpadas, tomadas) e confie em Thread/Matter para dispositivos mais novos que vêm especificamente Thread-first — comece com um dongle para Zigbee e adicione um segundo para Thread, porque o Home Assistant não oferece mais suporte aos dois no mesmo rádio (multiprotocolo).',
         ],
       },
       usbVsEthernet: {
@@ -2817,7 +2817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Coordenador Ethernet/PoE vs USB — qual é melhor?', a: 'USB é mais simples e barato para apartamentos e casas pequenas. Ethernet/PoE (como o SLZB-06 da SMLIGHT) vale o custo e a etapa extra de instalação para casas grandes ou com vários andares, ou instalação em rack de servidor, porque desacopla o posicionamento do rádio da localização do mini PC.' },
           { q: 'Quantos dispositivos Zigbee um coordenador consegue suportar?', a: 'Depende da sua malha, não só do coordenador — dispositivos "roteador" alimentados (lâmpadas, tomadas, interruptores embutidos) estendem a rede, e uma malha densa com um coordenador comum supera um coordenador de ponta com poucos dispositivos roteadores. Não compre com base em um único número de dispositivos.' },
           { q: 'Posso rodar vários roteadores de borda Thread ao mesmo tempo?', a: 'Sim — eles cooperam para estender a cobertura da malha em vez de entrar em conflito, então adicionar um dedicado (ZBT-2 ou Dongle Plus MG24 em modo Thread) junto a um roteador de borda Apple/Google/Amazon existente é um complemento, não uma exigência de substituição.' },
-          { q: 'Zigbee ou Thread para uma casa inteligente nova em 2027?', a: 'Não escolha exclusivamente um dos dois — use Zigbee pelo catálogo de dispositivos atual mais amplo e Thread/Matter para dispositivos mais novos que vêm Thread-first. O ZBT-2 ou o Dongle Plus MG24 permitem cobrir os dois desde o primeiro dia.' },
+          { q: 'Zigbee ou Thread para uma casa inteligente nova em 2026?', a: 'Não escolha exclusivamente um dos dois — use Zigbee pelo catálogo de dispositivos atual mais amplo e Thread/Matter para dispositivos mais novos que vêm Thread-first. Para cobrir os dois desde o primeiro dia, use dois dongles (um por protocolo), porque o Home Assistant não oferece mais suporte aos dois no mesmo rádio (multiprotocolo).' },
           { q: "Como configuro o ZBT-2 como roteador de borda Thread no Home Assistant?", a: "Instale o aplicativo OpenThread Border Router e ative o Thread no Connect ZBT-2; depois confira em Configurações > Conectividade > Thread se o seu roteador de borda aparece. A [documentação de Thread do Home Assistant](https://www.home-assistant.io/integrations/thread/) traz o passo a passo. Enquanto o adaptador estiver em uso para Thread, ele não atende seus dispositivos Zigbee." },
         ],
       },
@@ -2830,10 +2830,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Você é…': 'A maioria das pessoas, sem preferência forte', 'Compre isto': 'HA Connect ZBT-2 ($49/€45)' },
           { 'Você é…': 'Orçamento apertado, somente Zigbee', 'Compre isto': 'SONOFF ZBDongle-E (~$20–27)' },
           { 'Você é…': 'Rodando uma instalação grande/avançada', 'Compre isto': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
-          { 'Você é…': 'Focado especificamente em Thread', 'Compre isto': 'HA Connect ZBT-2, ou Dongle Plus MG24 para Zigbee simultâneo' },
+          { 'Você é…': 'Focado especificamente em Thread', 'Compre isto': 'HA Connect ZBT-2' },
         ],
         items: [
-          "O slug e o enquadramento desta página mantêm a referência ao ano \"2027\" da publicação original — o cenário de hardware descrito (ZBT-2 como geração atual, ZBT-1 descontinuado) está correto nesta verificação de 25/08/2026 e continua sendo o enquadramento certo rumo a 2027.",
+          'O cenário de hardware descrito neste guia (ZBT-2 como geração atual, ZBT-1 descontinuado) está correto conforme a verificação de 25/08/2026.',
         ],
         affiliateLinks: [
           { label: 'Ver preço atual — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -2862,7 +2862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Coordenador Zigbee' }, { '@type': 'Thing', name: 'Roteador de borda Thread' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -2894,11 +2894,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026)',
     seoTitle: 'أفضل محولات Zigbee وThread لـ Home Assistant 2026',
     intro:
-      'محول منسق Zigbee أو محول موجه حدود Thread يحوّل جهاز الكمبيوتر المصغّر أو Raspberry Pi الذي يشغّل Home Assistant إلى مركز قادر على إقران أجهزة Zigbee وThread/Matter مباشرةً. يقارن هذا الدليل خمسة خيارات حالية مؤكدة، USB وEthernet/PoE (تم التحقق في 25/08/2026؛ أُعيد التحقق من سعري ZBT-2 وConBee III في 24/12/2026): محول Connect ZBT-2 الرسمي من Home Assistant نفسها ($49/€45)، ومحول ZBDongle-E (~$20–27) ومحول Dongle Plus MG24 (~$35.50، وهو الوحيد هنا الذي يشغّل Zigbee وThread في آن واحد) من SONOFF، ومحول ConBee III من Dresden Elektronik (~€40)، وعائلة SLZB-06 من SMLIGHT عبر Ethernet/PoE. لم يتم اختبار أو قياس أداء أي من هذه المنتجات بواسطة PromptQuorum — كل ادعاء بشأن التوافق أو المدى أدناه مأخوذ من وثائق الشركات المصنّعة نفسها ومن مراجعات مستقلة منشورة، مع ذكر المصدر في النص.',
+      'محول منسق Zigbee أو محول موجه حدود Thread يحوّل جهاز الكمبيوتر المصغّر أو Raspberry Pi الذي يشغّل Home Assistant إلى مركز قادر على إقران أجهزة Zigbee وThread/Matter مباشرةً. يقارن هذا الدليل خمسة خيارات حالية مؤكدة، USB وEthernet/PoE (تم التحقق في 25/08/2026؛ أُعيد التحقق من سعري ZBT-2 وConBee III في 24/12/2026): محول Connect ZBT-2 الرسمي من Home Assistant نفسها ($49/€45)، ومحول ZBDongle-E (~$20–27) ومحول Dongle Plus MG24 (~$35.50، وهو الوحيد هنا الذي يشغّل Zigbee وThread في آن واحد) من SONOFF، ومحول ConBee III من Dresden Elektronik (~€40)، وعائلة SLZB-06 من SMLIGHT عبر Ethernet/PoE. لم يتم اختبار أو قياس أداء أي من هذه المنتجات بواسطة PromptQuorum — كل ادعاء بشأن التوافق أو المدى أدناه مأخوذ من وثائق الشركات المصنّعة نفسها ومن مراجعات مستقلة منشورة، مع ذكر المصدر في النص. تنبيه: لم يعد Home Assistant يدعم تشغيل Zigbee وThread على راديو واحد (multiprotocol)، لذا استخدم للحصول على إعداد مدعوم وحدتين منفصلتين، واحدة لكل بروتوكول.',
     metaDescription:
       'أفضل محولات USB لـ Zigbee وThread لـ Home Assistant (2026): مقارنة ZBT-2 مقابل SONOFF مقابل ConBee III مقابل منسقات Ethernet/PoE، الأسعار الحالية وما الذي يجب شراؤه.',
     twitterDescription:
-      'دليل شراء محول USB لـ Zigbee + Thread لـ Home Assistant — مقارنة ZBT-2 وSONOFF وConBee III ومنسقات Ethernet/PoE، أسعار تم التحقق منها في أغسطس 2026.',
+      'دليل شراء محول USB لـ Zigbee + Thread لـ Home Assistant — مقارنة ZBT-2 وSONOFF وConBee III ومنسقات Ethernet/PoE، مع أسعار مؤرخة.',
     readTime: '11 دقيقة قراءة',
     educationalLevel: 'Intermediate',
     audience: 'مستخدمو Home Assistant الذين يختارون محول منسق Zigbee أو موجه حدود Thread',
@@ -2912,20 +2912,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      '**اشترِ محول Connect ZBT-2 من Home Assistant ($49/€45) إذا كنت تريد محول USB الرسمي والأكثر دعمًا لـ Zigbee أو Thread — فهو يعتمد على أجهزة Silicon Labs MG24 من الجيل الحالي مع تكامل رسمي من Home Assistant نفسها، ويحل محل محول Connect ZBT-1 المتوقف عن الإنتاج.** بديل اقتصادي: محول ZBDongle-E من SONOFF (~$20–27، Zigbee فقط). هل تحتاج Zigbee وThread في آن واحد على محول واحد؟ هذا هو محول SONOFF Dongle Plus MG24 (~$35.50)، وليس ZBT-2 — فمحول ZBT-2 يعمل ببروتوكول واحد في كل مرة، وهذا مؤكد في الأسئلة الشائعة الرسمية لـ Home Assistant.',
+      '**اشترِ محول Connect ZBT-2 من Home Assistant ($49/€45) إذا كنت تريد محول USB الرسمي والأكثر دعمًا لـ Zigbee أو Thread — فهو يعتمد على أجهزة Silicon Labs MG24 من الجيل الحالي مع تكامل رسمي من Home Assistant نفسها، ويحل محل محول Connect ZBT-1 المتوقف عن الإنتاج.** بديل اقتصادي: محول ZBDongle-E من SONOFF (~$20–27، Zigbee فقط). هل تحتاج Zigbee وThread في آن واحد على محول واحد؟ هذا هو محول SONOFF Dongle Plus MG24 (~$35.50)، وليس ZBT-2 — فمحول ZBT-2 يعمل ببروتوكول واحد في كل مرة، وهذا مؤكد في الأسئلة الشائعة الرسمية لـ Home Assistant. تنبيه: لم يعد Home Assistant يدعم تشغيل Zigbee وThread على راديو واحد (multiprotocol)، لذا استخدم للحصول على إعداد مدعوم وحدتين منفصلتين، واحدة لكل بروتوكول.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل محول USB لـ Zigbee وThread مع Home Assistant؟',
         answer:
-          'بالنسبة لمعظم المشترين: محول Connect ZBT-2 الرسمي من Home Assistant ($49/€45، شريحة Silicon Labs MG24) — أجهزة رسمية من الشركة نفسها، تعمل بـ Zigbee أو Thread (وليس في آن واحد)، وتحل محل محول Connect ZBT-1/SkyConnect المتوقف عن الإنتاج. خيار اقتصادي مخصص لـ Zigbee فقط: محول SONOFF ZBDongle-E (~$20–27، شريحة EFR32MG21، قدرة إرسال +20dBm). إذا كنت تحتاج إلى تشغيل Zigbee وThread في آن واحد على محول واحد: محول Dongle Plus MG24 من SONOFF (~$35.50، شريحة EFR32MG24) هو الخيار المؤكد لذلك — فمحول ZBT-2 لا يستطيع ذلك. لمستخدمي deCONZ/Phoscon أو من يريد مرونة في البرامج الثابتة: محول ConBee III من Dresden Elektronik (~€40). للمنازل الكبيرة أو التغطية متعددة الطوابق أو التركيب داخل خزانة خوادم: تتيح لك عائلة SLZB-06 من SMLIGHT عبر Ethernet/PoE وضع وحدة اللاسلكي بعيدًا تمامًا عن الكمبيوتر المصغّر.',
+          'بالنسبة لمعظم المشترين: محول Connect ZBT-2 الرسمي من Home Assistant ($49/€45، شريحة Silicon Labs MG24) — أجهزة رسمية من الشركة نفسها، تعمل بـ Zigbee أو Thread (وليس في آن واحد)، وتحل محل محول Connect ZBT-1/SkyConnect المتوقف عن الإنتاج. خيار اقتصادي مخصص لـ Zigbee فقط: محول SONOFF ZBDongle-E (~$20–27، شريحة EFR32MG21، قدرة إرسال +20dBm). إذا كنت تحتاج إلى تشغيل Zigbee وThread في آن واحد على محول واحد: محول Dongle Plus MG24 من SONOFF (~$35.50، شريحة EFR32MG24) هو الخيار المؤكد لذلك — فمحول ZBT-2 لا يستطيع ذلك. لمستخدمي deCONZ/Phoscon أو من يريد مرونة في البرامج الثابتة: محول ConBee III من Dresden Elektronik (~€40). للمنازل الكبيرة أو التغطية متعددة الطوابق أو التركيب داخل خزانة خوادم: تتيح لك عائلة SLZB-06 من SMLIGHT عبر Ethernet/PoE وضع وحدة اللاسلكي بعيدًا تمامًا عن الكمبيوتر المصغّر. تنبيه: لم يعد Home Assistant يدعم تشغيل Zigbee وThread على راديو واحد (multiprotocol)، لذا استخدم للحصول على إعداد مدعوم وحدتين منفصلتين، واحدة لكل بروتوكول.',
         bullets: [
           'الأفضل عمومًا: محول Home Assistant Connect ZBT-2 — $49/€45، أجهزة رسمية، Zigbee أو Thread (واحد فقط)',
           'أفضل خيار اقتصادي لـ Zigbee: محول SONOFF ZBDongle-E — ~$20–27، شريحة EFR32MG21',
-          'أفضل خيار لتشغيل Zigbee وThread معًا: محول SONOFF Dongle Plus MG24 — ~$35.50، شريحة EFR32MG24',
+          'أفضل خيار لتشغيل Zigbee وThread معًا: محول SONOFF Dongle Plus MG24 — ~$35.50، شريحة EFR32MG24 (غير مدعوم من Home Assistant؛ الإعداد المدعوم: وحدتان)',
           'أفضل خيار Ethernet/PoE للمنازل الكبيرة: عائلة SMLIGHT SLZB-06 — ضع وحدة اللاسلكي في أي مكان على الشبكة',
           'تحقق من الطراز الدقيق قبل الشراء — اسم "Dongle Plus" وحده لا يكفي؛ تأكد من كونه ZBDongle-E أو -P أو MG24',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2949,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'قرار الشراء النهائي', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'محول Home Assistant Connect ZBT-2 ($49/€45) هو أفضل محول USB لـ Zigbee أو Thread بشكل عام لـ Home Assistant في 2026، مع محول SONOFF ZBDongle-E (~$20–27) كخيار اقتصادي مخصص لـ Zigbee فقط، ومحول SONOFF Dongle Plus MG24 (~$35.50) هو الوحيد هنا المؤكد أنه يشغّل Zigbee وThread في آن واحد.' },
+      { type: 'one-sentence', content: 'محول Home Assistant Connect ZBT-2 ($49/€45) هو أفضل محول USB لـ Zigbee أو Thread بشكل عام لـ Home Assistant في 2026، مع محول SONOFF ZBDongle-E (~$20–27) كخيار اقتصادي مخصص لـ Zigbee فقط، ومحول SONOFF Dongle Plus MG24 (~$35.50) هو الوحيد هنا المؤكد أنه يشغّل Zigbee وThread في آن واحد. تنبيه: لم يعد Home Assistant يدعم تشغيل Zigbee وThread على راديو واحد (multiprotocol)، لذا استخدم للحصول على إعداد مدعوم وحدتين منفصلتين، واحدة لكل بروتوكول.' },
       { type: 'plain-terms', content: 'عادةً لا يحتوي جهاز الكمبيوتر المصغّر أو Raspberry Pi الذي يشغّل Home Assistant على وحدة لاسلكية مدمجة لأجهزة استشعار Zigbee أو المصابيح أو المقابس. محول USB صغير (أو صندوق Ethernet/PoE للمنازل الأكبر) يضيف هذه الوحدة اللاسلكية. يعمل Thread بنفس الطريقة، رغم أن العديد من المنازل تمتلك بالفعل موجه حدود Thread دون أن تدرك ذلك — تحقق من مكبرات الصوت الذكية الموجودة لديك قبل شراء أي شيء.' },
     ],
     sections: {
@@ -2960,7 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الأفضل عمومًا: محول Home Assistant Connect ZBT-2 ($49/€45) — أجهزة MG24 رسمية، Zigbee أو Thread (وليس كليهما في آن واحد)',
           'أفضل خيار اقتصادي: محول SONOFF ZBDongle-E (~$20–27) — Zigbee فقط، شريحة EFR32MG21، قدرة إرسال +20dBm',
-          'أفضل خيار لتشغيل Zigbee وThread معًا على محول واحد: محول SONOFF Dongle Plus MG24 (~$35.50) — لا يستطيع ZBT-2 فعل ذلك',
+          'أفضل خيار لتشغيل Zigbee وThread معًا على محول واحد: محول SONOFF Dongle Plus MG24 (~$35.50) — لا يستطيع ZBT-2 فعل ذلك (غير مدعوم من Home Assistant؛ الإعداد المدعوم: وحدتان)',
           'أفضل خيار Ethernet/PoE: عائلة SMLIGHT SLZB-06 — للمنازل الكبيرة أو التغطية متعددة الطوابق أو التركيب داخل خزانة خوادم',
           'قد لا تحتاج لشراء أي شيء: تحقق أولاً مما إذا كان مكبر الصوت الذكي أو المركز الموجود لديك بالفعل موجه حدود Thread',
           'تم التحقق من جميع الأسعار والمواصفات أدناه في 25/08/2026 مقابل مصادر الشركات المصنّعة (أُعيد التحقق من سعري ZBT-2 وConBee III في 24/12/2026) — لم يتم اختبار أي من هذه المنتجات بواسطة PromptQuorum',
@@ -2970,7 +2970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'أي محول USB لـ Thread؟',
         content:
-          '**اشترِ Home Assistant Connect ZBT-2 ($49/€45) كمحول USB لـ Thread، ما لم تحتج إلى Zigbee في الوقت نفسه.** يشغّل ZBT-2 إما Thread أو Zigbee، واحدًا في كل مرة. وللحصول على Thread وZigbee معًا على محول واحد، اختر SONOFF Dongle Plus MG24 (~$35.50). أما SONOFF ZBDongle-E (~$20–27) فهو لـ Zigbee فقط، ويحتاج ConBee III إلى برنامج ثابت OpenThread يُحمَّل بشكل منفصل، وبوضع واحد في كل مرة أيضًا. قد يكون مكبّر الصوت الذكي أو الموزّع الذي تملكه بالفعل Thread Border Router، لذا تحقق من ذلك قبل الشراء.',
+          '**اشترِ Home Assistant Connect ZBT-2 ($49/€45) كمحول USB لـ Thread، ما لم تحتج إلى Zigbee في الوقت نفسه.** يشغّل ZBT-2 إما Thread أو Zigbee، واحدًا في كل مرة. وللحصول على Thread وZigbee معًا على محول واحد، اختر SONOFF Dongle Plus MG24 (~$35.50). أما SONOFF ZBDongle-E (~$20–27) فهو لـ Zigbee فقط، ويحتاج ConBee III إلى برنامج ثابت OpenThread يُحمَّل بشكل منفصل، وبوضع واحد في كل مرة أيضًا. قد يكون مكبّر الصوت الذكي أو الموزّع الذي تملكه بالفعل Thread Border Router، لذا تحقق من ذلك قبل الشراء. تنبيه: لم يعد Home Assistant يدعم تشغيل Zigbee وThread على راديو واحد (multiprotocol)، لذا استخدم للحصول على إعداد مدعوم وحدتين منفصلتين، واحدة لكل بروتوكول.',
       },
       topPicks: {
         id: 'top-picks',
@@ -2980,14 +2980,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { الجائزة: 'الأفضل عمومًا', المنتج: 'HA Connect ZBT-2 ($49/€45)', 'الأنسب لـ': 'معظم المشترين، دعم رسمي' },
           { الجائزة: 'الأفضل اقتصاديًا', المنتج: 'SONOFF ZBDongle-E (~$20–27)', 'الأنسب لـ': 'Zigbee فقط، أقل تكلفة' },
-          { الجائزة: 'أفضل Zigbee+Thread', المنتج: 'SONOFF Dongle Plus MG24 (~$35.50)', 'الأنسب لـ': 'كلا البروتوكولين معًا' },
+          { الجائزة: 'أفضل Zigbee+Thread', المنتج: 'SONOFF Dongle Plus MG24 (~$35.50)', 'الأنسب لـ': 'كلاهما على وحدة واحدة (غير مدعوم)' },
           { الجائزة: 'أفضل Ethernet/PoE', المنتج: 'SMLIGHT SLZB-06 (~$60–85)', 'الأنسب لـ': 'المنازل الكبيرة/متعددة الطوابق' },
           { الجائزة: 'أفضل خيار deCONZ', المنتج: 'ConBee III (~€40)', 'الأنسب لـ': 'مستخدمو Phoscon/deCONZ' },
         ],
         items: [
           'الأفضل عمومًا — محول Home Assistant Connect ZBT-2 ($49/€45): وحدة لاسلكية Silicon Labs MG24 من الجيل الحالي، تكامل رسمي مع Home Assistant نفسها، يحل محل محول Connect ZBT-1 المتوقف عن الإنتاج. التقييم التحريري: 9.4/10 (بحث في المواصفات والتوافق، وليس اختبارًا معمليًا).',
           'الأفضل اقتصاديًا — محول SONOFF ZBDongle-E (~$20–27): أرخص منسق Zigbee فقط موثوق في هذا الدليل، بشريحة EFR32MG21 وقدرة إرسال +20dBm. التقييم التحريري: 9.0/10.',
-          'وصيف يستحق المعرفة — محول SONOFF Dongle Plus MG24 (~$35.50): المحول الوحيد في هذا الدليل المؤكد أنه يشغّل Zigbee وThread في آن واحد. إذا كان منزلك يحتاج فعلاً إلى كلا البروتوكولين من جهاز واحد، فهو يتفوق على ZBT-2 في هذه النقطة تحديدًا.',
+          'وصيف يستحق المعرفة — محول SONOFF Dongle Plus MG24 (~$35.50): المحول الوحيد في هذا الدليل المؤكد أنه يشغّل Zigbee وThread في آن واحد. إذا كان منزلك يحتاج فعلاً إلى كلا البروتوكولين من جهاز واحد، فهو يتفوق على ZBT-2 في هذه النقطة تحديدًا. تنبيه: لم يعد Home Assistant يدعم تشغيل Zigbee وThread على راديو واحد (multiprotocol)، لذا استخدم للحصول على إعداد مدعوم وحدتين منفصلتين، واحدة لكل بروتوكول.',
         ],
         affiliateLinks: [
           { label: 'تحقق من السعر الحالي — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -3020,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { المحول: 'HA Connect ZBT-2', Zigbee: '✅ (أحدهما)', Thread: '✅ (أحدهما)', 'Ethernet/PoE': '❌', 'الأنسب لـ': 'معظم المشترين', السعر: '$49 / €45' },
           { المحول: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', 'الأنسب لـ': 'Zigbee اقتصادي', السعر: '~$20–27' },
-          { المحول: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (كلاهما معًا)', 'Ethernet/PoE': '❌', 'الأنسب لـ': 'Zigbee+Thread معًا', السعر: '~$35.50' },
+          { المحول: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (كلاهما: غير مدعوم)', 'Ethernet/PoE': '❌', 'الأنسب لـ': 'Zigbee+Thread معًا', السعر: '~$35.50' },
           { المحول: 'ConBee III', Zigbee: '✅', Thread: '⚠️ (برنامج ثابت بديل)', 'Ethernet/PoE': '❌', 'الأنسب لـ': 'deCONZ/Phoscon', السعر: '~€40' },
           { المحول: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️ (حسب الطراز)', 'Ethernet/PoE': '✅ PoE', 'الأنسب لـ': 'منازل كبيرة/متعددة الطوابق', السعر: '~$60–85' },
         ],
@@ -3038,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { وضعك: 'أسهل إعداد، بدون تفضيل قوي', 'اشترِ هذا': 'HA Connect ZBT-2' },
           { وضعك: 'الخيار الموثوق الأرخص', 'اشترِ هذا': 'SONOFF ZBDongle-E' },
           { وضعك: 'مستخدم كثيف لـ Zigbee2MQTT', 'اشترِ هذا': 'ZBT-2 أو ZBDongle-E (كلاهما يعمل)' },
-          { وضعك: 'أحتاج Zigbee + Thread في آن واحد', 'اشترِ هذا': 'SONOFF Dongle Plus MG24' },
+          { وضعك: 'أحتاج Zigbee + Thread في آن واحد', 'اشترِ هذا': 'وحدتان، واحدة لكل بروتوكول' },
           { وضعك: 'منزل كبير، عدة طوابق', 'اشترِ هذا': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { وضعك: 'كمبيوتر مصغّر داخل خزانة خوادم', 'اشترِ هذا': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
           { وضعك: 'لدي بالفعل موجه حدود Thread', 'اشترِ هذا': 'تجاهل Thread — راجع "هل أحتاج؟" أعلاه' },
@@ -3051,7 +3051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**التقييم التحريري: 9.4/10 (بحث في المواصفات والتوافق، وليس نتيجة اختبار معملي).** محول ZBT-2 هو منسق Zigbee/Thread الرسمي من Home Assistant نفسها، ومبني حول شريحة MG24 من الجيل الحالي من Silicon Labs مع جسر USB تسلسلي من طراز ESP32-S3. حل محل محول Connect ZBT-1 (المعروف سابقًا باسم SkyConnect)، والذي تؤكد Home Assistant أنه أصبح الآن متوقفًا عن الإنتاج — مثال حقيقي وحالي على سبب حاجة هذه الفئة بأكملها إلى التحقق قبل الشراء، وليس مجرد تحذير عام.',
         items: [
-          'الملاحظة المهمة: يعمل محول ZBT-2 بـ Zigbee أو Thread، وليس في آن واحد — تنص الأسئلة الشائعة الرسمية لـ Home Assistant بوضوح على أنه "لا يمكنه تشغيل Zigbee وThread في آن واحد". إذا كنت تحتاج كليهما معًا من محول واحد، فاشترِ بدلاً من ذلك محول SONOFF Dongle Plus MG24 (انظر أدناه).',
+          'الملاحظة المهمة: يعمل محول ZBT-2 بـ Zigbee أو Thread، وليس في آن واحد — تنص الأسئلة الشائعة الرسمية لـ Home Assistant بوضوح على أنه "لا يمكنه تشغيل Zigbee وThread في آن واحد". إذا كنت تحتاج كليهما معًا من محول واحد، فاشترِ بدلاً من ذلك محول SONOFF Dongle Plus MG24 (انظر أدناه). تنبيه: لم يعد Home Assistant يدعم تشغيل Zigbee وThread على راديو واحد (multiprotocol)، لذا استخدم للحصول على إعداد مدعوم وحدتين منفصلتين، واحدة لكل بروتوكول.',
           'السعر: $49 (الولايات المتحدة، قبل الضريبة) / €45 (الاتحاد الأوروبي، شامل الضريبة) — السعر الرسمي المقترح، تم التحقق منه في 24/12/2026.',
           'الهوائي: غير موجّه، 2400–2483.5 ميغاهرتز، قدرة إرسال 10dBm (الاتحاد الأوروبي) / 8dBm (بقية العالم)، أقصى كسب 4.16dBi.',
           'لماذا تشتريه: الدعم الرسمي يعني أن تحديثات البرامج الثابتة وإصلاحات التوافق تصل عبر Home Assistant نفسها، وليس عبر سجل تغييرات من طرف ثالث يتعين عليك متابعته بشكل منفصل.',
@@ -3139,7 +3139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee مقابل Thread: أيهما تختار؟',
-        content: '**لا يُعد أي من البروتوكولين "أفضل" بشكل قاطع — فهما يحلان مشكلات متداخلة بطرق مختلفة، والإجابة الصادقة لمعظم المنازل في 2027 هي "كلاهما"، وليس "اختر واحدًا".**',
+        content: '**لا يُعد أي من البروتوكولين "أفضل" بشكل قاطع — فهما يحلان مشكلات متداخلة بطرق مختلفة، والإجابة الصادقة لمعظم المنازل في 2026 هي "كلاهما"، وليس "اختر واحدًا".**',
         columns: ['العامل', 'Zigbee', 'Thread'],
         rows: [
           { العامل: 'نضج النظام البيئي', Zigbee: 'سجل حافل أطول', Thread: 'أحدث، ينمو بسرعة' },
@@ -3151,7 +3151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'تنوع الأجهزة حاليًا: يمتلك Zigbee قاعدة أكبر من أجهزة الاستشعار والمصابيح والمقابس المُركّبة اعتبارًا من هذا التحقق؛ كتالوج Thread أصغر لكنه ينمو تحديدًا لأن الأجهزة المعتمدة من Matter تأتي بشكل متزايد مع Thread كطبقة لاسلكية لها — تحقق من قوائم الأجهزة الحالية لفئة المنتج المحددة لديك بدلاً من الاعتماد على لقطة زمنية واحدة، فهذا يتغير باستمرار.',
           'من المرجح جدًا أن يكون لديك بالفعل تغطية Thread: على عكس Zigbee الذي يحتاج دائمًا إلى منسق مخصص، غالبًا ما تكون موجهات حدود Thread مدمجة في مكبرات الصوت الذكية وموجهات الشبكات المتداخلة الموجودة بالفعل — راجع "هل أحتاج فعلاً إلى واحد؟" أعلاه قبل شراء أجهزة Thread مخصصة.',
-          'أفضل خيار حاليًا لمنزل ذكي جديد: لا تختر أحدهما حصريًا. استخدم Zigbee لكتالوج الأجهزة الكبير والناضج (أجهزة الاستشعار، المصابيح، المقابس)، واعتمد على Thread/Matter للأجهزة الأحدث التي تُشحن مع Thread كخيار أول تحديدًا — يتيح لك محول ZBT-2 أو Dongle Plus MG24 تغطية Zigbee فورًا وإضافة Thread لاحقًا أو في آن واحد.',
+          'أفضل خيار حاليًا لمنزل ذكي جديد: لا تختر أحدهما حصريًا. استخدم Zigbee لكتالوج الأجهزة الكبير والناضج (أجهزة الاستشعار، المصابيح، المقابس)، واعتمد على Thread/Matter للأجهزة الأحدث التي تُشحن مع Thread كخيار أول تحديدًا — ابدأ بوحدة واحدة لـ Zigbee وأضف وحدة ثانية لـ Thread، لأن Home Assistant لم يعد يدعم تشغيلهما على راديو واحد (multiprotocol).',
         ],
       },
       usbVsEthernet: {
@@ -3225,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'منسق Ethernet/PoE مقابل USB — أيهما أفضل؟', a: 'USB أبسط وأرخص للشقق والمنازل الصغيرة. يستحق Ethernet/PoE (مثل SLZB-06 من SMLIGHT) التكلفة الإضافية وخطوة التركيب الإضافية للمنازل الكبيرة أو متعددة الطوابق، أو التركيب داخل خزانة خوادم، لأنه يفصل موضع الوحدة اللاسلكية عن موقع الكمبيوتر المصغّر.' },
           { q: 'كم عدد أجهزة Zigbee التي يمكن أن يدعمها منسق واحد؟', a: 'يعتمد ذلك على شبكتك المتداخلة، وليس المنسق وحده — تُوسّع أجهزة "الموجّه" المزوّدة بالطاقة (المصابيح، المقابس، المفاتيح المدمجة) الشبكة، وتتفوق شبكة متداخلة كثيفة مع منسق عادي على منسق عالي المواصفات مع أجهزة موجّه قليلة. لا تشترِ بناءً على رقم واحد لعدد الأجهزة.' },
           { q: 'هل يمكنني تشغيل عدة موجهات حدود Thread في آن واحد؟', a: 'نعم — فهي تتعاون لتوسيع تغطية الشبكة المتداخلة بدلاً من التعارض، لذا فإن إضافة جهاز مخصص (ZBT-2 أو Dongle Plus MG24 في وضع Thread) إلى جانب موجه حدود Apple/Google/Amazon موجود بالفعل هو إضافة، وليس متطلبًا للاستبدال.' },
-          { q: 'Zigbee أو Thread لمنزل ذكي جديد في 2027؟', a: 'لا تختر أحدهما حصريًا — استخدم Zigbee لكتالوج الأجهزة الحالي الأوسع وThread/Matter للأجهزة الأحدث التي تُشحن مع Thread كخيار أول. يتيح لك محول ZBT-2 أو Dongle Plus MG24 تغطية كليهما منذ اليوم الأول.' },
+          { q: 'Zigbee أو Thread لمنزل ذكي جديد في 2026؟', a: 'لا تختر أحدهما حصريًا — استخدم Zigbee لكتالوج الأجهزة الحالي الأوسع وThread/Matter للأجهزة الأحدث التي تُشحن مع Thread كخيار أول. لتغطية الاثنين منذ اليوم الأول استخدم وحدتين (واحدة لكل بروتوكول)، لأن Home Assistant لم يعد يدعم تشغيلهما على راديو واحد (multiprotocol).' },
           { q: "كيف أُعدّ ZBT-2 كموجّه حدودي لشبكة Thread في Home Assistant؟", a: "ثبّت تطبيق OpenThread Border Router وفعّل Thread على Connect ZBT-2، ثم تأكد من ظهور الموجّه الحدودي ضمن الإعدادات > الاتصال > Thread. تجد الخطوات كاملة في [توثيق Thread في Home Assistant](https://www.home-assistant.io/integrations/thread/). وأثناء استخدام القطعة لشبكة Thread فإنها لا تخدم أجهزة Zigbee لديك." },
         ],
       },
@@ -3238,10 +3238,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'أنت…': 'معظم الناس، بدون تفضيل قوي', 'اشترِ هذا': 'HA Connect ZBT-2 ($49/€45)' },
           { 'أنت…': 'ميزانية محدودة، Zigbee فقط', 'اشترِ هذا': 'SONOFF ZBDongle-E (~$20–27)' },
           { 'أنت…': 'تدير إعدادًا كبيرًا/متقدمًا', 'اشترِ هذا': 'SMLIGHT SLZB-06 (Ethernet/PoE)' },
-          { 'أنت…': 'تركز تحديدًا على Thread', 'اشترِ هذا': 'HA Connect ZBT-2، أو Dongle Plus MG24 لتشغيل Zigbee في آن واحد' },
+          { 'أنت…': 'تركز تحديدًا على Thread', 'اشترِ هذا': 'HA Connect ZBT-2' },
         ],
         items: [
-          'يحافظ رابط الصفحة (slug) وإطارها على إشارة عام "2027" من النشر الأصلي — فالمشهد الخاص بالأجهزة الموصوف (ZBT-2 كجيل حالي، وZBT-1 المتوقف عن الإنتاج) دقيق اعتبارًا من هذا التحقق بتاريخ 25/08/2026 ويبقى الإطار الصحيح مع اقتراب عام 2027.',
+          'المشهد العتادي الذي يصفه هذا الدليل (ZBT-2 هو الجيل الحالي، وتوقف إنتاج ZBT-1) دقيق وفق تحقق 2026-08-25.',
         ],
         affiliateLinks: [
           { label: 'تحقق من السعر الحالي — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -3270,7 +3270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'منسق Zigbee' }, { '@type': 'Thing', name: 'موجه حدود Thread' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
@@ -3302,11 +3302,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Home Assistant를 위한 최고의 Zigbee & Thread USB 동글(2026년)',
     seoTitle: 'Home Assistant 최고의 Zigbee & Thread 동글 2026',
     intro:
-      'Zigbee 코디네이터 동글 또는 Thread 경계 라우터 동글은 Home Assistant를 실행하는 미니 PC나 라즈베리 파이를 Zigbee 및 Thread/Matter 기기를 직접 페어링할 수 있는 허브로 바꿔줍니다. 이 가이드는 확인된 현재 USB 및 Ethernet/PoE 옵션 5종을 비교합니다(2026년 8월 25일 확인, ZBT-2와 ConBee III 가격은 2026년 12월 24일 재확인): Home Assistant 자체의 Connect ZBT-2($49/€45), SONOFF의 ZBDongle-E(약 $20–27)와 Dongle Plus MG24(약 $35.50, 본 가이드에서 Zigbee와 Thread를 동시에 실행할 수 있는 유일한 제품), Dresden Elektronik의 ConBee III(약 €40), 그리고 SMLIGHT의 SLZB-06 Ethernet/PoE 제품군입니다. 이 제품들 중 어느 것도 PromptQuorum이 직접 테스트하거나 벤치마크하지 않았습니다 — 아래의 모든 호환성 및 도달 범위 관련 서술은 제조사 자체 문서와 독립적으로 발행된 리뷰에 근거한 것이며, 본문에 각 출처를 명시했습니다.',
+      'Zigbee 코디네이터 동글 또는 Thread 경계 라우터 동글은 Home Assistant를 실행하는 미니 PC나 라즈베리 파이를 Zigbee 및 Thread/Matter 기기를 직접 페어링할 수 있는 허브로 바꿔줍니다. 이 가이드는 확인된 현재 USB 및 Ethernet/PoE 옵션 5종을 비교합니다(2026년 8월 25일 확인, ZBT-2와 ConBee III 가격은 2026년 12월 24일 재확인): Home Assistant 자체의 Connect ZBT-2($49/€45), SONOFF의 ZBDongle-E(약 $20–27)와 Dongle Plus MG24(약 $35.50, 본 가이드에서 Zigbee와 Thread를 동시에 실행할 수 있는 유일한 제품), Dresden Elektronik의 ConBee III(약 €40), 그리고 SMLIGHT의 SLZB-06 Ethernet/PoE 제품군입니다. 이 제품들 중 어느 것도 PromptQuorum이 직접 테스트하거나 벤치마크하지 않았습니다 — 아래의 모든 호환성 및 도달 범위 관련 서술은 제조사 자체 문서와 독립적으로 발행된 리뷰에 근거한 것이며, 본문에 각 출처를 명시했습니다. 주의: Home Assistant는 더 이상 하나의 무선에서 Zigbee와 Thread를 함께 돌리는 멀티프로토콜을 지원하지 않습니다. 지원되는 구성을 원하면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오.',
     metaDescription:
       'Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글(2026년): ZBT-2 대 SONOFF 대 ConBee III 대 Ethernet/PoE 코디네이터 비교, 현재 가격 및 구매 추천.',
     twitterDescription:
-      'Home Assistant용 Zigbee + Thread USB 동글 구매 가이드 — ZBT-2, SONOFF, ConBee III, Ethernet/PoE 코디네이터 비교, 2026년 8월 확인된 가격.',
+      'Home Assistant용 Zigbee + Thread USB 동글 구매 가이드 — ZBT-2, SONOFF, ConBee III, Ethernet/PoE 코디네이터 비교, 확인 날짜가 있는 가격.',
     readTime: '11분 읽기',
     educationalLevel: 'Intermediate',
     audience: 'Zigbee 코디네이터 또는 Thread 경계 라우터 동글을 선택하는 Home Assistant 사용자',
@@ -3320,20 +3320,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'zigbee coordinator usb',
     ],
     leadAnswerBlock:
-      '**공식 지원이 가장 잘 되어 있는 Zigbee 또는 Thread USB 동글을 원한다면 Home Assistant Connect ZBT-2($49/€45)를 구매하세요 — 최신 세대 Silicon Labs MG24 하드웨어에 Home Assistant 자체의 1차 통합을 제공하며, 단종된 Connect ZBT-1을 대체합니다.** 예산형 대안: SONOFF의 ZBDongle-E(약 $20–27, Zigbee 전용). 하나의 동글로 Zigbee와 Thread를 동시에 사용해야 하나요? 그럴 경우는 ZBT-2가 아니라 SONOFF Dongle Plus MG24(약 $35.50)입니다 — ZBT-2는 Home Assistant 자체 FAQ에서 확인된 대로 한 번에 한 프로토콜만 실행됩니다.',
+      '**공식 지원이 가장 잘 되어 있는 Zigbee 또는 Thread USB 동글을 원한다면 Home Assistant Connect ZBT-2($49/€45)를 구매하세요 — 최신 세대 Silicon Labs MG24 하드웨어에 Home Assistant 자체의 1차 통합을 제공하며, 단종된 Connect ZBT-1을 대체합니다.** 예산형 대안: SONOFF의 ZBDongle-E(약 $20–27, Zigbee 전용). 하나의 동글로 Zigbee와 Thread를 동시에 사용해야 하나요? 그럴 경우는 ZBT-2가 아니라 SONOFF Dongle Plus MG24(약 $35.50)입니다 — ZBT-2는 Home Assistant 자체 FAQ에서 확인된 대로 한 번에 한 프로토콜만 실행됩니다. 주의: Home Assistant는 더 이상 하나의 무선에서 Zigbee와 Thread를 함께 돌리는 멀티프로토콜을 지원하지 않습니다. 지원되는 구성을 원하면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오.',
     quickAnswerTop: {
       ko: {
         question: 'Home Assistant를 위한 최고의 Zigbee 및 Thread USB 동글은 무엇인가요?',
         answer:
-          '대부분의 구매자에게는: Home Assistant 자체의 Connect ZBT-2($49/€45, Silicon Labs MG24 칩셋) — 공식 1차 하드웨어로, Zigbee 또는 Thread(동시 아님)로 작동하며 단종된 Connect ZBT-1/SkyConnect를 대체합니다. 예산형 Zigbee 전용 선택: SONOFF ZBDongle-E(약 $20–27, EFR32MG21 칩셋, +20dBm). 하나의 동글로 Zigbee와 Thread를 동시에 실행해야 한다면: SONOFF의 Dongle Plus MG24(약 $35.50, EFR32MG24)가 이를 지원하는 것으로 확인된 옵션입니다 — ZBT-2는 불가능합니다. deCONZ/Phoscon 사용자나 펌웨어 유연성이 필요한 경우: Dresden Elektronik의 ConBee III(약 €40). 대형 주택, 여러 층 커버리지, 또는 서버 캐비닛 설치의 경우: SMLIGHT의 SLZB-06 Ethernet/PoE 제품군을 사용하면 무선 모듈을 미니 PC에서 완전히 떨어뜨려 설치할 수 있습니다.',
+          '대부분의 구매자에게는: Home Assistant 자체의 Connect ZBT-2($49/€45, Silicon Labs MG24 칩셋) — 공식 1차 하드웨어로, Zigbee 또는 Thread(동시 아님)로 작동하며 단종된 Connect ZBT-1/SkyConnect를 대체합니다. 예산형 Zigbee 전용 선택: SONOFF ZBDongle-E(약 $20–27, EFR32MG21 칩셋, +20dBm). 하나의 동글로 Zigbee와 Thread를 동시에 실행해야 한다면: SONOFF의 Dongle Plus MG24(약 $35.50, EFR32MG24)가 이를 지원하는 것으로 확인된 옵션입니다 — ZBT-2는 불가능합니다. deCONZ/Phoscon 사용자나 펌웨어 유연성이 필요한 경우: Dresden Elektronik의 ConBee III(약 €40). 대형 주택, 여러 층 커버리지, 또는 서버 캐비닛 설치의 경우: SMLIGHT의 SLZB-06 Ethernet/PoE 제품군을 사용하면 무선 모듈을 미니 PC에서 완전히 떨어뜨려 설치할 수 있습니다. 주의: Home Assistant는 더 이상 하나의 무선에서 Zigbee와 Thread를 함께 돌리는 멀티프로토콜을 지원하지 않습니다. 지원되는 구성을 원하면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오.',
         bullets: [
           '종합 최고: Home Assistant Connect ZBT-2 — $49/€45, 공식 하드웨어, Zigbee 또는 Thread(둘 중 하나)',
           '예산형 Zigbee 최고: SONOFF ZBDongle-E — 약 $20–27, EFR32MG21 칩셋',
-          'Zigbee+Thread 동시 지원 최고: SONOFF Dongle Plus MG24 — 약 $35.50, EFR32MG24 칩셋',
+          'Zigbee+Thread 동시 지원 최고: SONOFF Dongle Plus MG24 — 약 $35.50, EFR32MG24 칩셋(Home Assistant 미지원, 지원 구성은 스틱 2개)',
           '대형 주택용 Ethernet/PoE 최고: SMLIGHT SLZB-06 제품군 — 네트워크 어디든 무선 모듈 설치 가능',
           '구매 전 정확한 모델명을 확인하세요 — "Dongle Plus"만으로는 부족하며 ZBDongle-E인지 -P인지 MG24인지 확인해야 합니다',
         ],
-        updatedDate: '2026-08',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -3357,7 +3357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '최종 구매 결정', anchor: 'final-decision' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant Connect ZBT-2($49/€45)는 2026년 Home Assistant를 위한 최고의 Zigbee 또는 Thread USB 동글이며, SONOFF ZBDongle-E(약 $20–27)는 예산형 Zigbee 전용 최고 선택, SONOFF Dongle Plus MG24(약 $35.50)는 본 가이드에서 Zigbee와 Thread를 동시에 실행할 수 있다고 확인된 유일한 제품입니다.' },
+      { type: 'one-sentence', content: 'Home Assistant Connect ZBT-2($49/€45)는 2026년 Home Assistant를 위한 최고의 Zigbee 또는 Thread USB 동글이며, SONOFF ZBDongle-E(약 $20–27)는 예산형 Zigbee 전용 최고 선택, SONOFF Dongle Plus MG24(약 $35.50)는 본 가이드에서 Zigbee와 Thread를 동시에 실행할 수 있다고 확인된 유일한 제품입니다. 주의: Home Assistant는 더 이상 하나의 무선에서 Zigbee와 Thread를 함께 돌리는 멀티프로토콜을 지원하지 않습니다. 지원되는 구성을 원하면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오.' },
       { type: 'plain-terms', content: 'Home Assistant를 실행하는 미니 PC나 라즈베리 파이에는 보통 Zigbee 센서, 전구, 플러그를 위한 무선 모듈이 내장되어 있지 않습니다. 작은 USB 동글(또는 더 큰 주택을 위한 Ethernet/PoE 박스)이 그 무선 기능을 추가해줍니다. Thread도 마찬가지 방식으로 작동하지만, 많은 가정에서 이미 자신도 모르게 Thread 경계 라우터를 보유하고 있습니다 — 무언가를 구매하기 전에 기존 스마트 스피커를 먼저 확인해보세요.' },
     ],
     sections: {
@@ -3368,7 +3368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '종합 최고: Home Assistant Connect ZBT-2($49/€45) — 공식 MG24 하드웨어, Zigbee 또는 Thread(동시 사용 불가)',
           '예산형 최고: SONOFF ZBDongle-E(약 $20–27) — Zigbee 전용, EFR32MG21 칩셋, +20dBm 출력',
-          '하나의 동글로 Zigbee+Thread 동시 지원 최고: SONOFF Dongle Plus MG24(약 $35.50) — ZBT-2는 이것이 불가능함',
+          '하나의 동글로 Zigbee+Thread 동시 지원 최고: SONOFF Dongle Plus MG24(약 $35.50) — ZBT-2는 이것이 불가능함(Home Assistant 미지원, 지원 구성은 스틱 2개)',
           'Ethernet/PoE 최고: SMLIGHT SLZB-06 제품군 — 대형 주택, 여러 층 커버리지, 서버 캐비닛 설치에 적합',
           '아무것도 살 필요가 없을 수도 있습니다: 먼저 기존 스마트 스피커나 허브가 이미 Thread 경계 라우터인지 확인하세요',
           '아래의 모든 가격과 사양은 2026년 8월 25일 제조사 정보원을 기준으로 확인되었습니다 (ZBT-2와 ConBee III 가격은 2026년 12월 24일 재확인) — 이 제품들 중 어느 것도 PromptQuorum이 테스트하지 않았습니다',
@@ -3378,7 +3378,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'which-thread-usb-dongle',
         title: 'Thread USB 동글, 어떤 것을 살까요?',
         content:
-          '**Zigbee를 동시에 쓸 필요가 없다면 Thread USB 동글로 Home Assistant Connect ZBT-2($49/€45)를 선택하세요.** ZBT-2는 Thread와 Zigbee 중 한 번에 하나만 실행합니다. 동글 하나로 Thread와 Zigbee를 함께 쓰려면 SONOFF Dongle Plus MG24(약 $35.50)를 선택하세요. SONOFF ZBDongle-E(약 $20~27)는 Zigbee 전용이고, ConBee III는 별도로 플래시하는 OpenThread 펌웨어가 필요하며 역시 한 번에 한 모드만 쓸 수 있습니다. 이미 가지고 있는 스마트 스피커나 허브가 Thread 보더 라우터일 수 있으니 구매 전에 확인하세요.',
+          '**Zigbee를 동시에 쓸 필요가 없다면 Thread USB 동글로 Home Assistant Connect ZBT-2($49/€45)를 선택하세요.** ZBT-2는 Thread와 Zigbee 중 한 번에 하나만 실행합니다. 동글 하나로 Thread와 Zigbee를 함께 쓰려면 SONOFF Dongle Plus MG24(약 $35.50)를 선택하세요. SONOFF ZBDongle-E(약 $20~27)는 Zigbee 전용이고, ConBee III는 별도로 플래시하는 OpenThread 펌웨어가 필요하며 역시 한 번에 한 모드만 쓸 수 있습니다. 이미 가지고 있는 스마트 스피커나 허브가 Thread 보더 라우터일 수 있으니 구매 전에 확인하세요. 주의: Home Assistant는 더 이상 하나의 무선에서 Zigbee와 Thread를 함께 돌리는 멀티프로토콜을 지원하지 않습니다. 지원되는 구성을 원하면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오.',
         note: '가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.',
       },
       topPicks: {
@@ -3389,14 +3389,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 부문: '종합 최고', 제품: 'HA Connect ZBT-2($49/€45)', '적합한 용도': '대부분의 구매자, 공식 지원' },
           { 부문: '예산형 최고', 제품: 'SONOFF ZBDongle-E(약 $20–27)', '적합한 용도': 'Zigbee 전용, 최저 비용' },
-          { 부문: '최고의 Zigbee+Thread', 제품: 'SONOFF Dongle Plus MG24(약 $35.50)', '적합한 용도': '두 프로토콜 동시 사용' },
+          { 부문: '최고의 Zigbee+Thread', 제품: 'SONOFF Dongle Plus MG24(약 $35.50)', '적합한 용도': '스틱 하나로 둘 다(미지원)' },
           { 부문: '최고의 Ethernet/PoE', 제품: 'SMLIGHT SLZB-06(약 $60–85)', '적합한 용도': '대형/다층 주택' },
           { 부문: '최고의 deCONZ 선택', 제품: 'ConBee III(약 €40)', '적합한 용도': 'Phoscon/deCONZ 사용자' },
         ],
         items: [
           '종합 최고 — Home Assistant Connect ZBT-2($49/€45): 최신 세대 Silicon Labs MG24 무선 모듈, Home Assistant 자체의 1차 통합, 단종된 Connect ZBT-1을 대체. 에디터 평점: 9.4/10(사양 및 호환성 조사 기반, 실험실 벤치마크 아님).',
           '예산형 최고 — SONOFF ZBDongle-E(약 $20–27): 본 가이드에서 가장 저렴하면서 신뢰할 수 있는 Zigbee 전용 코디네이터로, +20dBm 출력의 EFR32MG21 칩셋을 탑재. 에디터 평점: 9.0/10.',
-          '알아둘 만한 차점자 — SONOFF Dongle Plus MG24(약 $35.50): 본 가이드에서 Zigbee와 Thread를 동시에 실행할 수 있다고 확인된 유일한 동글. 가정에서 정말로 하나의 기기로 두 프로토콜이 모두 필요하다면, 이 점에서 ZBT-2를 능가합니다.',
+          '알아둘 만한 차점자 — SONOFF Dongle Plus MG24(약 $35.50): 본 가이드에서 Zigbee와 Thread를 동시에 실행할 수 있다고 확인된 유일한 동글. 가정에서 정말로 하나의 기기로 두 프로토콜이 모두 필요하다면, 이 점에서 ZBT-2를 능가합니다. 주의: Home Assistant는 더 이상 하나의 무선에서 Zigbee와 Thread를 함께 돌리는 멀티프로토콜을 지원하지 않습니다. 지원되는 구성을 원하면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오.',
         ],
         affiliateLinks: [
           { label: '현재 가격 확인 — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -3429,7 +3429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 동글: 'HA Connect ZBT-2', Zigbee: '✅(둘 중 하나)', Thread: '✅(둘 중 하나)', 'Ethernet/PoE': '❌', '적합한 용도': '대부분의 구매자', 가격: '$49 / €45' },
           { 동글: 'SONOFF ZBDongle-E', Zigbee: '✅', Thread: '❌', 'Ethernet/PoE': '❌', '적합한 용도': '예산형 Zigbee', 가격: '약 $20–27' },
-          { 동글: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅(동시)', 'Ethernet/PoE': '❌', '적합한 용도': 'Zigbee+Thread 병행', 가격: '약 $35.50' },
+          { 동글: 'SONOFF Dongle+ MG24', Zigbee: '✅', Thread: '✅ (동시: 미지원)', 'Ethernet/PoE': '❌', '적합한 용도': 'Zigbee+Thread 병행', 가격: '약 $35.50' },
           { 동글: 'ConBee III', Zigbee: '✅', Thread: '⚠️(대체 펌웨어)', 'Ethernet/PoE': '❌', '적합한 용도': 'deCONZ/Phoscon', 가격: '약 €40' },
           { 동글: 'SMLIGHT SLZB-06', Zigbee: '✅', Thread: '⚠️(모델별 상이)', 'Ethernet/PoE': '✅ PoE', '적합한 용도': '대형/다층 주택', 가격: '약 $60–85' },
         ],
@@ -3447,7 +3447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '당신의 상황': '가장 쉬운 설치, 강한 선호 없음', '이것을 구매하세요': 'HA Connect ZBT-2' },
           { '당신의 상황': '가장 저렴하면서 신뢰할 수 있는 옵션', '이것을 구매하세요': 'SONOFF ZBDongle-E' },
           { '당신의 상황': 'Zigbee2MQTT를 많이 사용', '이것을 구매하세요': 'ZBT-2 또는 ZBDongle-E(둘 다 가능)' },
-          { '당신의 상황': 'Zigbee + Thread를 동시에 필요', '이것을 구매하세요': 'SONOFF Dongle Plus MG24' },
+          { '당신의 상황': 'Zigbee + Thread를 동시에 필요', '이것을 구매하세요': '스틱 2개, 프로토콜당 하나' },
           { '당신의 상황': '대형 주택, 여러 층', '이것을 구매하세요': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
           { '당신의 상황': '서버 캐비닛 안의 미니 PC', '이것을 구매하세요': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
           { '당신의 상황': '이미 Thread 경계 라우터가 있음', '이것을 구매하세요': 'Thread는 건너뛰기 — 위 "필요할까?" 참고' },
@@ -3460,7 +3460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**에디터 평점: 9.4/10(사양 및 호환성 조사 기반, 실험실 테스트 점수 아님).** ZBT-2는 Home Assistant 자체의 1차 Zigbee/Thread 코디네이터로, Silicon Labs의 최신 세대 MG24 칩과 ESP32-S3 USB 시리얼 브리지로 구성되어 있습니다. 이전의 Connect ZBT-1(구 SkyConnect)을 대체했으며, Home Assistant는 이것이 현재 단종되었음을 확인했습니다 — 이는 이 카테고리 전체가 단순한 일반적 경고가 아니라 구매 전 실제로 확인이 필요한 이유를 보여주는 실제 사례입니다.',
         items: [
-          '주의할 점: ZBT-2는 Zigbee 또는 Thread 중 하나로만 작동하며 동시에는 불가능합니다 — Home Assistant 자체 FAQ에는 "Zigbee와 Thread를 동시에 사용할 수 없다"고 명확히 명시되어 있습니다. 하나의 동글로 둘 다 동시에 필요하다면 대신 아래의 SONOFF Dongle Plus MG24를 구매하세요.',
+          '주의할 점: ZBT-2는 Zigbee 또는 Thread 중 하나로만 작동하며 동시에는 불가능합니다 — Home Assistant 자체 FAQ에는 "Zigbee와 Thread를 동시에 사용할 수 없다"고 명확히 명시되어 있습니다. 하나의 동글로 둘 다 동시에 필요하다면 대신 아래의 SONOFF Dongle Plus MG24를 구매하세요. 주의: Home Assistant는 더 이상 하나의 무선에서 Zigbee와 Thread를 함께 돌리는 멀티프로토콜을 지원하지 않습니다. 지원되는 구성을 원하면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오.',
           '가격: $49(미국, 세금 별도) / €45(EU, 세금 포함) — 공식 권장 소비자가, 2026년 12월 24일 확인.',
           '안테나: 무지향성, 2400–2483.5MHz, 송신 출력 10dBm(EU) / 8dBm(그 외 지역), 최대 이득 4.16dBi.',
           '구매하는 이유: 1차 지원은 펌웨어 업데이트와 호환성 수정이 별도로 추적해야 하는 서드파티 변경 로그가 아니라 Home Assistant 자체를 통해 제공된다는 것을 의미합니다.',
@@ -3548,7 +3548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zigbeeVsThread: {
         id: 'zigbee-vs-thread',
         title: 'Zigbee 대 Thread: 무엇을 선택해야 할까?',
-        content: '**어느 프로토콜도 엄밀히 "더 낫다"고 할 수 없습니다 — 서로 겹치는 문제를 다른 방식으로 해결하며, 2027년 대부분의 가정에게 정직한 답은 "하나를 고르는 것"이 아니라 "둘 다"입니다.**',
+        content: '**어느 프로토콜도 엄밀히 "더 낫다"고 할 수 없습니다 — 서로 겹치는 문제를 다른 방식으로 해결하며, 2026년 대부분의 가정에게 정직한 답은 "하나를 고르는 것"이 아니라 "둘 다"입니다.**',
         columns: ['요소', 'Zigbee', 'Thread'],
         rows: [
           { 요소: '생태계 성숙도', Zigbee: '더 오랜 실적', Thread: '더 신규, 빠르게 성장 중' },
@@ -3560,7 +3560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '현재의 기기 선택 폭: 이번 확인 시점 기준, Zigbee는 센서, 전구, 플러그의 설치 기반이 더 큽니다; Thread의 카탈로그는 더 작지만, Matter 인증 기기들이 무선 계층으로 Thread를 점점 더 많이 채택하고 있기 때문에 특히 성장하고 있습니다 — 이는 계속 변하므로 일회성 스냅샷을 믿기보다는 원하는 제품 카테고리의 최신 기기 목록을 확인하세요.',
           '이미 Thread 커버리지를 갖추고 있을 가능성이 매우 높습니다: 항상 전용 코디네이터가 필요한 Zigbee와 달리, Thread 경계 라우터는 기존 스마트 스피커나 메시 라우터에 흔히 내장되어 있습니다 — 전용 Thread 하드웨어를 구매하기 전에 위의 "정말 필요할까?"를 먼저 확인하세요.',
-          '새로운 스마트 홈을 위한 현재의 최선의 선택: 하나만 배타적으로 고르지 마세요. 규모가 크고 성숙한 기기 카탈로그(센서, 전구, 플러그)에는 Zigbee를 사용하고, 특히 Thread 우선으로 출시되는 최신 기기에는 Thread/Matter를 활용하세요 — ZBT-2나 Dongle Plus MG24를 사용하면 Zigbee를 즉시 커버하면서 나중에 또는 동시에 Thread를 추가할 수 있습니다.',
+          '새로운 스마트 홈을 위한 현재의 최선의 선택: 하나만 배타적으로 고르지 마세요. 규모가 크고 성숙한 기기 카탈로그(센서, 전구, 플러그)에는 Zigbee를 사용하고, 특히 Thread 우선으로 출시되는 최신 기기에는 Thread/Matter를 활용하세요 — Zigbee용 스틱 하나로 시작하고 Thread용을 하나 더 추가하십시오. Home Assistant가 하나의 무선에서 둘을 함께 돌리는 멀티프로토콜을 더 이상 지원하지 않기 때문입니다.',
         ],
       },
       usbVsEthernet: {
@@ -3634,7 +3634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ethernet/PoE 코디네이터와 USB 코디네이터 중 어느 것이 더 나은가요?', a: '아파트와 소형 주택에는 USB가 더 단순하고 저렴합니다. Ethernet/PoE(SMLIGHT의 SLZB-06 등)는 무선 배치를 미니 PC 위치에서 분리해주기 때문에 대형 주택, 다층 주택, 또는 서버 캐비닛 설치에 추가 비용과 설치 단계를 들일 가치가 있습니다.' },
           { q: '하나의 코디네이터는 몇 대의 Zigbee 기기를 지원할 수 있나요?', a: '코디네이터만이 아니라 메시에 달려 있습니다 — 전원 공급형 "라우터" 기기(전구, 플러그, 벽 스위치)가 네트워크를 확장하며, 촘촘한 메시를 갖춘 일반 코디네이터가 라우터 기기가 적은 고사양 코디네이터를 능가합니다. 단일 기기 대수 숫자만 보고 구매하지 마세요.' },
           { q: '여러 대의 Thread 경계 라우터를 동시에 운영할 수 있나요?', a: '네 — 이들은 충돌하는 대신 메시 커버리지를 확장하기 위해 협력하므로, 기존 Apple/Google/Amazon 경계 라우터 옆에 전용 기기(Thread 모드의 ZBT-2 또는 Dongle Plus MG24)를 추가하는 것은 더해지는 것이지 대체가 필요한 것이 아닙니다.' },
-          { q: '2027년 새로운 스마트 홈에는 Zigbee와 Thread 중 무엇이 좋을까요?', a: '하나만 배타적으로 고르지 마세요 — 현재 더 넓은 기기 카탈로그를 위해 Zigbee를 사용하고, Thread 우선으로 출시되는 최신 기기를 위해 Thread/Matter를 사용하세요. ZBT-2나 Dongle Plus MG24를 사용하면 첫날부터 둘 다 커버할 수 있습니다.' },
+          { q: '2026년 새로운 스마트 홈에는 Zigbee와 Thread 중 무엇이 좋을까요?', a: '하나만 배타적으로 고르지 마세요 — 현재 더 넓은 기기 카탈로그를 위해 Zigbee를 사용하고, Thread 우선으로 출시되는 최신 기기를 위해 Thread/Matter를 사용하세요. 첫날부터 둘 다 쓰려면 프로토콜마다 하나씩, 스틱 두 개를 사용하십시오. Home Assistant가 멀티프로토콜을 더 이상 지원하지 않기 때문입니다.' },
           { q: "Home Assistant에서 ZBT-2를 Thread 보더 라우터로 설정하려면 어떻게 하나요?", a: "OpenThread Border Router 앱을 설치하고 Connect ZBT-2에서 Thread를 활성화한 다음, 설정 > 연결 > Thread에서 보더 라우터가 표시되는지 확인합니다. 전체 절차는 [Home Assistant Thread 문서](https://www.home-assistant.io/integrations/thread/)에 있습니다. 동글을 Thread용으로 사용하는 동안에는 Zigbee 기기를 처리하지 않습니다." },
         ],
       },
@@ -3647,10 +3647,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '당신은…': '강한 선호 없는 대부분의 사람', '이것을 구매하세요': 'HA Connect ZBT-2($49/€45)' },
           { '당신은…': '예산이 빠듯하고 Zigbee만 필요', '이것을 구매하세요': 'SONOFF ZBDongle-E(약 $20–27)' },
           { '당신은…': '대형/고급 구성을 운영 중', '이것을 구매하세요': 'SMLIGHT SLZB-06(Ethernet/PoE)' },
-          { '당신은…': 'Thread에 특히 집중', '이것을 구매하세요': 'HA Connect ZBT-2, 또는 Zigbee 동시 지원이 필요하면 Dongle Plus MG24' },
+          { '당신은…': 'Thread에 특히 집중', '이것을 구매하세요': 'HA Connect ZBT-2' },
         ],
         items: [
-          '이 페이지의 슬러그와 전체적인 구성은 최초 게시 당시의 "2027" 연도 표기를 그대로 유지합니다 — 설명된 하드웨어 환경(ZBT-2가 최신 세대, ZBT-1은 단종)은 2026년 8월 25일의 이 확인 시점 기준 정확하며, 2027년을 향해서도 여전히 올바른 구성입니다.',
+          '이 가이드가 설명하는 하드웨어 상황(ZBT-2가 현행 세대, ZBT-1 단종)은 2026-08-25 확인 시점 기준입니다.',
         ],
         affiliateLinks: [
           { label: '현재 가격 확인 — Home Assistant Connect ZBT-2', url: 'https://www.home-assistant.io/connect/zbt-2/', productName: 'Home Assistant Connect ZBT-2', productCategory: 'Zigbee/Thread coordinator', priceRange: '$49 / €45' },
@@ -3679,7 +3679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-24',
       about: [{ '@type': 'Thing', name: 'Zigbee 코디네이터' }, { '@type': 'Thing', name: 'Thread 경계 라우터' }],
       'proficiencyLevel': 'Intermediate',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
