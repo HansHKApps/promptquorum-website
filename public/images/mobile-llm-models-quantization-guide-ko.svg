@@ -20,7 +20,7 @@
   <rect x="16" y="80" width="768" height="32" fill="#F7F2FA"/>
   <text x="32" y="100" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#6750A4">Q4_K_M ★</text>
   <text x="155" y="100" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="#6750A4">~95%</text>
-  <text x="235" y="100" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">Q8_0의 약 절반 크기0</text>
+  <text x="235" y="100" font-family="system-ui,-apple-system,sans-serif" font-size="13" fill="#1C1B1F">×0.50</text>
   <text x="330" y="100" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="600" fill="#6750A4">모바일 기본값 (6 GB 이상) — 권장</text>
   <line x1="16" y1="112" x2="784" y2="112" stroke="#F7F2FA" stroke-width="1"/>
 

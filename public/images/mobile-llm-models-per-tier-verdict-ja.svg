@@ -44,5 +44,5 @@
   <!-- Footer divider -->
   <line x1="0" y1="240" x2="800" y2="240" stroke="#E8DEF8" stroke-width="1.5"/>
   <!-- Footer -->
-  <text x="400" y="258" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E">iPhone 17 Pro・S25 Ultra → Phi-4 Mini · iPhone 14 → SmolLM 2 · iPhone SE → Gemma 3 1B · promptquorum.com</text>
+  <text x="400" y="258" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="#79747E">iPhone 17 Pro・S25 Ultra → Phi-4 Mini · iPhone 14 Pro → SmolLM 2 · iPhone SE → Gemma 3 1B · promptquorum.com</text>
 </svg>
