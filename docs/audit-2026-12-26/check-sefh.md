@@ -76,3 +76,13 @@ price, date, version or model replacements and count as justified. mac-mini: 0 r
   and the other locales).
 
 *Pattern audit, not legal advice.*
+
+## Round 2 (commit 74f6d2460): PASS
+
+- Item 1 FIXED: all 45 lines attribute $829 to the Tom's Hardware GPU price tracker; localized wording reads correctly, brackets balanced.
+- Item 2 FIXED: all 9 dual RTX 5090 rows show ~$14,000; no 9,000-9,400 left.
+- Item 3 FIXED: zh lines 3090 and 3238 now 20% to 30%.
+- Item 4 FIXED: repository date is 26 December in all 9 languages; re-check sentence added in all 9.
+- Item 5 FIXED: the 5 deck rows show ~$829; no 679 left.
+- Changed .ts files parse; test:article-skin passes; validate-app-versions unchanged (orca, subtitle-edit, listed as skipped).
+- Risk gate on the changed text: PASS for all three files; the round 1 CRITICAL and HIGH items are closed. The non-blocking notes above still apply.
