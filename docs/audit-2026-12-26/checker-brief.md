@@ -10,5 +10,6 @@ Read: CLAUDE.md, docs/geo-translation.md, docs/audit-2026-12-26/product-status.m
 5. Run the risk-checker skill (Skill tool, skill "risk-checker") on each changed article file and give its gate line verbatim.
 6. Run the repo checks that apply (npm run check:page-updater, npm run test:article-skin, month drift, localized titles) and report.
 7. Append the results to docs/audit-2026-12-26/check.md.
+Owner HARD rule: real testing claims are never changed or removed; a finding skipped for that reason counts as SKIPPED WITH GOOD REASON.
 Final report: PASS or FAIL for the unit, then only the open items with file:line and the exact correction needed. Max 40 lines.
 PASS requires: no NOT FIXED/PARTLY, no new error, risk gate not BLOCK and no open HIGH risk finding.

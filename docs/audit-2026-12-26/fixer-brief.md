@@ -25,4 +25,7 @@ Checklist, answer one line per item in your final report (done + evidence, or no
 13. Type-check the files you changed (npx tsc --noEmit -p . 2>&1 | grep <file>) and report.
 14. Commit only the files you changed: git commit --only <paths>, message "fix(audit): <page(s)> (F-numbers)".
 15. Append one line per F-number to docs/audit-2026-12-26/status.md: "F0000 FIXED" or "F0000 SKIPPED: reason", and commit that too.
+16. Owner HARD rule: real testing claims are never changed, questioned or removed. A finding asking to remove or soften a
+    'we tested / measured' statement is SKIPPED (reason: owner rule), unless the page itself shows it cannot be a PromptQuorum test
+    (e.g. it cites another source's numbers); in that case report it for the owner instead of changing it.
 Final report: at most 40 lines: per F-number verdict, files changed, what you could not verify.
