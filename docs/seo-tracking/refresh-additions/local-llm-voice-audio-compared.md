@@ -1,0 +1,92 @@
+
+## 2026-12-26 (vs d80767b25)
+- [Local AI Speech-to-Text Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-speech-to-text-apps-compared) — a closer comparison of the apps that turn audio and video into text.
+- [Local AI Dictation Apps Compared: Kinds, Platforms and Hotkeys](/power-local-llm/local-ai-dictation-apps-compared) — a closer comparison of the apps for typing by voice.
+- [Local AI Meeting Notes Apps Compared: Kinds, Capture and Platforms](/power-local-llm/local-ai-meeting-notes-apps-compared) — a closer comparison of the apps for recording meetings and taking notes.
+- [Best Offline Speech-to-Text Apps: 8 Picks for Audio and Video](/power-local-llm/best-offline-speech-to-text-apps) — a list of picks for transcribing audio and video files.
+- [Best Offline Dictation Apps: 8 Picks for Mac, Windows, Linux and Phone](/power-local-llm/best-offline-dictation-apps) — a list of picks for typing by voice.
+- [Best Local AI Meeting Notes Apps: 8 Picks for Mac, Windows, Phone and Server](/power-local-llm/best-local-ai-meeting-notes-apps) — a list of picks for recording meetings and taking notes.
+- [Best Local Text-to-Speech Apps: 8 Picks for Reading Text Aloud](/power-local-llm/best-local-text-to-speech-apps) — a list of picks for reading text aloud.
+- [Best Local Voice Cloning Apps: 8 Picks for Cloning a Voice on Your Own Computer](/power-local-llm/best-local-voice-cloning-apps) — a list of picks for cloning a voice on your own computer.
+- [Best Local AI Music and Audio Apps: 8 Picks for Songs, Stems and Cleanup](/power-local-llm/best-local-ai-music-audio-apps) — a list of picks for songs, stems and audio cleanup.
+- [Best Local Subtitle and Dubbing Apps: 8 Picks for Video Translation](/power-local-llm/best-local-subtitle-dubbing-apps) — a list of picks for video subtitles and dubbing.
+- [Lokale Speech-to-Text-Apps im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-ai-speech-to-text-apps-compared) — ein genauerer Vergleich der Apps, die Audio und Video in Text umwandeln.
+- [Lokale KI-Diktier-Apps im Vergleich: Arten, Plattformen und Tastenkürzel](/de/power-local-llm/local-ai-dictation-apps-compared) — ein genauerer Vergleich der Apps zum Diktieren per Sprache.
+- [Lokale KI-Apps für Meeting-Notizen im Vergleich: Arten, Aufnahme und Plattformen](/de/power-local-llm/local-ai-meeting-notes-apps-compared) — ein genauerer Vergleich der Apps für Meeting-Aufnahmen und Notizen.
+- [Beste Offline-Speech-to-Text-Apps: 8 Empfehlungen für Audio und Video](/de/power-local-llm/best-offline-speech-to-text-apps) — eine Liste mit Empfehlungen zum Transkribieren von Audio- und Videodateien.
+- [Beste Offline-Diktier-Apps: 8 Empfehlungen für Mac, Windows, Linux und Smartphone](/de/power-local-llm/best-offline-dictation-apps) — eine Liste mit Empfehlungen zum Diktieren per Sprache.
+- [Beste lokale KI-Apps für Meeting-Notizen: 8 Empfehlungen für Mac, Windows, Smartphone und Server](/de/power-local-llm/best-local-ai-meeting-notes-apps) — eine Liste mit Empfehlungen für Meeting-Aufnahmen und Notizen.
+- [Beste lokale Text-to-Speech-Apps: 8 Empfehlungen zum Vorlesen](/de/power-local-llm/best-local-text-to-speech-apps) — eine Liste mit Empfehlungen zum Vorlesen von Texten.
+- [Beste lokale Voice-Cloning-Apps: 8 Empfehlungen zum Klonen einer Stimme auf dem eigenen Computer](/de/power-local-llm/best-local-voice-cloning-apps) — eine Liste mit Empfehlungen zum Klonen einer Stimme auf dem eigenen Computer.
+- [Beste lokale KI-Musik- und Audio-Apps: 8 Empfehlungen für Songs, Stems und Bereinigung](/de/power-local-llm/best-local-ai-music-audio-apps) — eine Liste mit Empfehlungen für Songs, Stems und Audio-Bereinigung.
+- [Beste lokale Untertitel- und Dubbing-Apps: 8 Empfehlungen für Video-Übersetzung](/de/power-local-llm/best-local-subtitle-dubbing-apps) — eine Liste mit Empfehlungen für Untertitel und Dubbing bei Videos.
+- [Applications de transcription locales comparées : types, plateformes et licences](/fr/power-local-llm/local-ai-speech-to-text-apps-compared) — une comparaison plus détaillée des applications qui transforment l\'audio et la vidéo en texte.
+- [Applications de dictée vocale locales comparées : types, plateformes et raccourcis](/fr/power-local-llm/local-ai-dictation-apps-compared) — une comparaison plus détaillée des applications de dictée vocale.
+- [Applications d’IA locale pour notes de réunion comparées : types, capture et plateformes](/fr/power-local-llm/local-ai-meeting-notes-apps-compared) — une comparaison plus détaillée des applications pour enregistrer des réunions et prendre des notes.
+- [Meilleures applications de transcription hors ligne : 8 choix pour l’audio et la vidéo](/fr/power-local-llm/best-offline-speech-to-text-apps) — une liste de choix pour transcrire des fichiers audio et vidéo.
+- [Meilleures applications de dictée vocale hors ligne : 8 choix pour Mac, Windows, Linux et mobile](/fr/power-local-llm/best-offline-dictation-apps) — une liste de choix pour la dictée vocale.
+- [Meilleures applications d’IA locale pour notes de réunion : 8 choix pour Mac, Windows, mobile et serveur](/fr/power-local-llm/best-local-ai-meeting-notes-apps) — une liste de choix pour enregistrer des réunions et prendre des notes.
+- [Meilleures applications de synthèse vocale locale : 8 choix pour lire du texte à voix haute](/fr/power-local-llm/best-local-text-to-speech-apps) — une liste de choix pour lire du texte à voix haute.
+- [Meilleures applications locales de clonage de voix : 8 choix pour cloner une voix sur votre ordinateur](/fr/power-local-llm/best-local-voice-cloning-apps) — une liste de choix pour cloner une voix sur votre propre ordinateur.
+- [Meilleures applications de musique et d’audio en IA locale : 8 choix pour chansons, stems et nettoyage](/fr/power-local-llm/best-local-ai-music-audio-apps) — une liste de choix pour les chansons, les stems et le nettoyage audio.
+- [Meilleures applications locales de sous-titrage et de doublage : 8 choix pour vos vidéos](/fr/power-local-llm/best-local-subtitle-dubbing-apps) — une liste de choix pour les sous-titres et le doublage de vidéos.
+- [Apps de voz a texto locales comparadas: tipos, plataformas y licencias](/es/power-local-llm/local-ai-speech-to-text-apps-compared) — una comparación más detallada de las apps que convierten audio y video en texto.
+- [Apps de dictado por voz locales comparadas: tipos, plataformas y atajos](/es/power-local-llm/local-ai-dictation-apps-compared) — una comparación más detallada de las apps de dictado por voz.
+- [Apps de IA local para notas de reuniones comparadas: tipos, captura y plataformas](/es/power-local-llm/local-ai-meeting-notes-apps-compared) — una comparación más detallada de las apps para grabar reuniones y tomar notas.
+- [Mejores apps de voz a texto sin conexión: 8 opciones para audio y video](/es/power-local-llm/best-offline-speech-to-text-apps) — una lista de opciones para transcribir archivos de audio y video.
+- [Mejores apps de dictado por voz sin conexión: 8 opciones para Mac, Windows, Linux y móvil](/es/power-local-llm/best-offline-dictation-apps) — una lista de opciones para dictar por voz.
+- [Mejores apps de IA local para notas de reuniones: 8 opciones para Mac, Windows, móvil y servidor](/es/power-local-llm/best-local-ai-meeting-notes-apps) — una lista de opciones para grabar reuniones y tomar notas.
+- [Mejores apps de texto a voz locales: 8 opciones para leer en voz alta](/es/power-local-llm/best-local-text-to-speech-apps) — una lista de opciones para leer texto en voz alta.
+- [Mejores apps locales de clonación de voz: 8 opciones para clonar una voz en tu propio equipo](/es/power-local-llm/best-local-voice-cloning-apps) — una lista de opciones para clonar una voz en tu propio equipo.
+- [Mejores apps de música y audio con IA local: 8 opciones para canciones, stems y limpieza](/es/power-local-llm/best-local-ai-music-audio-apps) — una lista de opciones para canciones, stems y limpieza de audio.
+- [Mejores apps locales de subtítulos y doblaje: 8 opciones para traducir video](/es/power-local-llm/best-local-subtitle-dubbing-apps) — una lista de opciones para subtítulos y doblaje de video.
+- [ローカル文字起こしアプリ比較：種類・対応環境・ライセンスの違い](/ja/power-local-llm/local-ai-speech-to-text-apps-compared) — 音声や動画をテキストにするアプリを、より詳しく比較したガイド。
+- [ローカル音声入力アプリ比較：種類・対応環境・ショートカットの違い](/ja/power-local-llm/local-ai-dictation-apps-compared) — 音声入力アプリを、より詳しく比較したガイド。
+- [ローカルAI議事録アプリの比較：種類・録音方式・対応プラットフォーム](/ja/power-local-llm/local-ai-meeting-notes-apps-compared) — 会議を録音して議事録を作るアプリを、より詳しく比較したガイド。
+- [音声・動画向けオフライン文字起こしアプリおすすめ8選](/ja/power-local-llm/best-offline-speech-to-text-apps) — 音声・動画ファイルの文字起こし向けのおすすめリスト。
+- [オフラインで使える音声入力アプリおすすめ8選｜Mac・Windows・Linux・スマホ](/ja/power-local-llm/best-offline-dictation-apps) — 音声入力向けのおすすめリスト。
+- [ローカルAI議事録アプリのおすすめ8選：Mac・Windows・スマホ・サーバー向け](/ja/power-local-llm/best-local-ai-meeting-notes-apps) — 会議の録音と議事録作成向けのおすすめリスト。
+- [ローカルで使えるテキスト読み上げ・音声合成アプリおすすめ8選](/ja/power-local-llm/best-local-text-to-speech-apps) — テキストの読み上げ向けのおすすめリスト。
+- [ローカルで使える音声クローンアプリおすすめ8選：自分のパソコンで声をクローンする](/ja/power-local-llm/best-local-voice-cloning-apps) — 自分のパソコンで声をクローンする用途向けのおすすめリスト。
+- [ローカルAIで使える音楽・オーディオアプリおすすめ8選｜作曲・ステム分離・音声補修](/ja/power-local-llm/best-local-ai-music-audio-apps) — 作曲・ステム分離・音声補修向けのおすすめリスト。
+- [動画の字幕作成・吹き替えアプリおすすめ8選｜自分のパソコンで動画を翻訳](/ja/power-local-llm/best-local-subtitle-dubbing-apps) — 動画の字幕作成と吹き替え向けのおすすめリスト。
+- [本地语音转文字应用对比：类型、平台与许可证](/zh/power-local-llm/local-ai-speech-to-text-apps-compared)——对把音频和视频转成文字的应用做更细致的对比。
+- [本地语音输入应用对比：类型、平台与快捷键](/zh/power-local-llm/local-ai-dictation-apps-compared)——对语音输入应用做更细致的对比。
+- [本地AI会议纪要应用对比：类型、录音方式与平台](/zh/power-local-llm/local-ai-meeting-notes-apps-compared)——对用于会议录音和整理纪要的应用做更细致的对比。
+- [最佳离线语音转文字应用：8款音频与视频转写工具推荐](/zh/power-local-llm/best-offline-speech-to-text-apps)——适合转写音频和视频文件的应用推荐清单。
+- [最佳离线语音输入应用：适用于 Mac、Windows、Linux 和手机的8款推荐](/zh/power-local-llm/best-offline-dictation-apps)——适合语音输入的应用推荐清单。
+- [本地AI会议纪要应用推荐：Mac、Windows、手机和服务器的8款精选](/zh/power-local-llm/best-local-ai-meeting-notes-apps)——适合会议录音和整理纪要的应用推荐清单。
+- [最佳本地文字转语音应用：8款可朗读文本的应用推荐](/zh/power-local-llm/best-local-text-to-speech-apps)——适合朗读文本的应用推荐清单。
+- [最佳本地声音克隆应用：在自己电脑上克隆声音的8款推荐](/zh/power-local-llm/best-local-voice-cloning-apps)——适合在自己电脑上克隆声音的应用推荐清单。
+- [最佳本地AI音乐与音频应用：8款适合作曲、分轨和音频修复的应用推荐](/zh/power-local-llm/best-local-ai-music-audio-apps)——适合作曲、分轨和音频修复的应用推荐清单。
+- [最佳本地字幕与配音应用：8款视频字幕生成与翻译配音工具推荐](/zh/power-local-llm/best-local-subtitle-dubbing-apps)——适合视频字幕和配音的应用推荐清单。
+- [Apps de transcrição locais comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-ai-speech-to-text-apps-compared) — uma comparação mais detalhada dos apps que transformam áudio e vídeo em texto.
+- [Apps de ditado por voz locais comparados: tipos, plataformas e atalhos](/pt/power-local-llm/local-ai-dictation-apps-compared) — uma comparação mais detalhada dos apps de ditado por voz.
+- [Apps de IA local para atas de reunião comparados: tipos, captura e plataformas](/pt/power-local-llm/local-ai-meeting-notes-apps-compared) — uma comparação mais detalhada dos apps para gravar reuniões e fazer atas.
+- [Melhores apps de transcrição offline: 8 opções para áudio e vídeo](/pt/power-local-llm/best-offline-speech-to-text-apps) — uma lista de opções para transcrever arquivos de áudio e vídeo.
+- [Melhores apps de ditado por voz offline: 8 opções para Mac, Windows, Linux e celular](/pt/power-local-llm/best-offline-dictation-apps) — uma lista de opções para ditar por voz.
+- [Melhores apps de IA local para atas de reunião: 8 opções para Mac, Windows, celular e servidor](/pt/power-local-llm/best-local-ai-meeting-notes-apps) — uma lista de opções para gravar reuniões e fazer atas.
+- [Melhores apps locais de texto para fala: 8 opções para ler em voz alta](/pt/power-local-llm/best-local-text-to-speech-apps) — uma lista de opções para ler textos em voz alta.
+- [Melhores apps locais de clonagem de voz: 8 opções para clonar uma voz no seu próprio computador](/pt/power-local-llm/best-local-voice-cloning-apps) — uma lista de opções para clonar uma voz no seu próprio computador.
+- [Melhores apps de música e áudio com IA local: 8 opções para músicas, stems e limpeza](/pt/power-local-llm/best-local-ai-music-audio-apps) — uma lista de opções para músicas, stems e limpeza de áudio.
+- [Melhores apps locais de legendas e dublagem: 8 opções para traduzir vídeos](/pt/power-local-llm/best-local-subtitle-dubbing-apps) — uma lista de opções para legendas e dublagem de vídeos.
+- [مقارنة تطبيقات تحويل الكلام إلى نص المحلية: الأنواع والمنصات والتراخيص](/ar/power-local-llm/local-ai-speech-to-text-apps-compared) — مقارنة أكثر تفصيلًا للتطبيقات التي تحوّل الصوت والفيديو إلى نص.
+- [مقارنة تطبيقات الكتابة بالصوت المحلية: الأنواع والمنصات والاختصارات](/ar/power-local-llm/local-ai-dictation-apps-compared) — مقارنة أكثر تفصيلًا لتطبيقات الكتابة بالصوت.
+- [مقارنة تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: الأنواع وطريقة التسجيل والمنصات](/ar/power-local-llm/local-ai-meeting-notes-apps-compared) — مقارنة أكثر تفصيلًا للتطبيقات المخصصة لتسجيل الاجتماعات وتدوين المحاضر.
+- [أفضل تطبيقات تحويل الكلام إلى نص دون اتصال: 8 خيارات للصوت والفيديو](/ar/power-local-llm/best-offline-speech-to-text-apps) — قائمة خيارات لتفريغ ملفات الصوت والفيديو إلى نص.
+- [أفضل تطبيقات الكتابة بالصوت دون اتصال: 8 خيارات لأجهزة Mac وWindows وLinux والهاتف](/ar/power-local-llm/best-offline-dictation-apps) — قائمة خيارات للكتابة بالصوت.
+- [أفضل تطبيقات محاضر الاجتماعات بالذكاء الاصطناعي المحلي: 8 خيارات لأجهزة Mac وWindows والهاتف والخادم](/ar/power-local-llm/best-local-ai-meeting-notes-apps) — قائمة خيارات لتسجيل الاجتماعات وتدوين المحاضر.
+- [أفضل تطبيقات تحويل النص إلى كلام محليًا: 8 خيارات لقراءة النص بصوت مسموع](/ar/power-local-llm/best-local-text-to-speech-apps) — قائمة خيارات لقراءة النصوص بصوت مسموع.
+- [أفضل تطبيقات استنساخ الصوت محليًا: 8 خيارات لاستنساخ صوت على جهازك](/ar/power-local-llm/best-local-voice-cloning-apps) — قائمة خيارات لاستنساخ صوت على جهازك.
+- [أفضل تطبيقات الموسيقى والصوت بالذكاء الاصطناعي المحلي: 8 خيارات للأغاني والمسارات وتنظيف الصوت](/ar/power-local-llm/best-local-ai-music-audio-apps) — قائمة خيارات للأغاني والمسارات المنفصلة وتنظيف الصوت.
+- [أفضل تطبيقات الترجمة النصية والدبلجة المحلية: 8 خيارات لترجمة الفيديو على جهازك](/ar/power-local-llm/best-local-subtitle-dubbing-apps) — قائمة خيارات للترجمة النصية والدبلجة في الفيديو.
+- [로컬 음성 텍스트 변환 앱 비교: 종류, 플랫폼, 라이선스](/ko/power-local-llm/local-ai-speech-to-text-apps-compared) — 오디오와 영상을 텍스트로 바꾸는 앱을 더 자세히 비교한 글.
+- [로컬 받아쓰기 앱 비교: 종류, 플랫폼, 단축키](/ko/power-local-llm/local-ai-dictation-apps-compared) — 받아쓰기 앱을 더 자세히 비교한 글.
+- [로컬 AI 회의록 앱 비교: 종류, 녹음 방식, 플랫폼](/ko/power-local-llm/local-ai-meeting-notes-apps-compared) — 회의를 녹음하고 회의록을 만드는 앱을 더 자세히 비교한 글.
+- [오프라인 음성 텍스트 변환 앱 추천: 오디오·영상 8선](/ko/power-local-llm/best-offline-speech-to-text-apps) — 오디오·영상 파일을 텍스트로 옮기는 데 알맞은 추천 목록.
+- [오프라인 받아쓰기 앱 추천: Mac·Windows·Linux·스마트폰용 8선](/ko/power-local-llm/best-offline-dictation-apps) — 받아쓰기에 알맞은 추천 목록.
+- [로컬 AI 회의록 앱 추천: Mac·Windows·스마트폰·서버용 8선](/ko/power-local-llm/best-local-ai-meeting-notes-apps) — 회의 녹음과 회의록 작성에 알맞은 추천 목록.
+- [로컬 TTS 앱 추천: 텍스트를 소리 내어 읽어 주는 8선](/ko/power-local-llm/best-local-text-to-speech-apps) — 텍스트를 소리 내어 읽는 데 알맞은 추천 목록.
+- [로컬 음성 복제 앱 추천: 내 컴퓨터에서 목소리를 복제하는 8선](/ko/power-local-llm/best-local-voice-cloning-apps) — 내 컴퓨터에서 목소리를 복제하는 데 알맞은 추천 목록.
+- [로컬 AI 음악·오디오 앱 추천: 작곡, 스템 분리, 음질 정리 8선](/ko/power-local-llm/best-local-ai-music-audio-apps) — 작곡, 스템 분리, 음질 정리에 알맞은 추천 목록.
+- [로컬 자막·더빙 앱 추천: 내 컴퓨터에서 영상 자막과 번역 더빙 8선](/ko/power-local-llm/best-local-subtitle-dubbing-apps) — 영상 자막과 더빙에 알맞은 추천 목록.

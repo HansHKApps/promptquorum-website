@@ -1241,3 +1241,50 @@
 - [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) 모델 카드와 [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee), [Ragas](https://github.com/explodinggradients/ragas)의 README(2026년 12월 23일에 읽은 내용).
 - [로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 데이터베이스를 한 가이드에 담았습니다.
 - [AnythingLLM vs PrivateGPT vs Open WebUI](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 세 가지 문서 채팅 도구의 직접 비교입니다.
+
+## 2026-12-26 (vs d80767b25)
+- [Local AI Search Apps Compared: Kinds, Platforms and Licences](/power-local-llm/local-ai-search-apps-compared) — a closer comparison of the apps that search your files, notes and the web.
+- [Local AI Notes Apps Compared: Kinds, Storage and Platforms](/power-local-llm/local-ai-notes-apps-compared) — a closer comparison of the notes apps and plugins that use local AI.
+- [Best Local AI Search Apps: 8 Picks for Files, Notes and the Web](/power-local-llm/best-local-ai-search-apps) — a list of picks for searching files, notes and the web.
+- [Best Local AI Notes Apps and Plugins: 8 Picks for Obsidian and More](/power-local-llm/best-local-ai-notes-apps) — a list of picks for notes apps and plugins, including Obsidian.
+- [Local AI Apps With Built-In RAG: Chat With Your Files](/power-local-llm/local-ai-app-with-built-in-rag) — apps with built-in RAG for chatting with your own files.
+- [Lokale KI-Suchapps im Vergleich: Arten, Plattformen und Lizenzen](/de/power-local-llm/local-ai-search-apps-compared) — ein genauerer Vergleich der Apps, die Dateien, Notizen und das Web durchsuchen.
+- [Lokale KI-Notiz-Apps im Vergleich: Arten, Speicherung und Plattformen](/de/power-local-llm/local-ai-notes-apps-compared) — ein genauerer Vergleich der Notiz-Apps, die lokale KI nutzen.
+- [Beste lokale KI-Suchapps: 8 Empfehlungen für Dateien, Notizen und das Web](/de/power-local-llm/best-local-ai-search-apps) — eine Liste mit Empfehlungen zum Durchsuchen von Dateien, Notizen und dem Web.
+- [Beste lokale KI-Notiz-Apps und Plugins: 8 Empfehlungen für Obsidian und mehr](/de/power-local-llm/best-local-ai-notes-apps) — eine Liste mit Empfehlungen für Notiz-Apps und Plugins, auch für Obsidian.
+- [Lokale KI-Apps mit integriertem RAG: Chat mit Ihren Dateien](/de/power-local-llm/local-ai-app-with-built-in-rag) — Apps mit integriertem RAG zum Chatten mit den eigenen Dateien.
+- [Applications de recherche IA locales comparées : types, plateformes et licences](/fr/power-local-llm/local-ai-search-apps-compared) — une comparaison plus détaillée des applications qui recherchent dans vos fichiers, vos notes et sur le web.
+- [Applications de notes avec IA locale comparées : types, stockage et plateformes](/fr/power-local-llm/local-ai-notes-apps-compared) — une comparaison plus détaillée des applications de notes qui utilisent une IA locale.
+- [Meilleures applications de recherche IA locale : 8 choix pour vos fichiers, notes et le web](/fr/power-local-llm/best-local-ai-search-apps) — une liste de choix pour rechercher dans vos fichiers, vos notes et sur le web.
+- [Meilleures applications de notes et plugins d’IA locale : 8 choix pour Obsidian et plus](/fr/power-local-llm/best-local-ai-notes-apps) — une liste de choix pour les applications de notes et les plugins, dont Obsidian.
+- [Applications IA locales avec RAG intégré : Discutez avec vos fichiers](/fr/power-local-llm/local-ai-app-with-built-in-rag) — des applications avec RAG intégré pour discuter avec vos propres fichiers.
+- [Apps de búsqueda con IA local comparadas: tipos, plataformas y licencias](/es/power-local-llm/local-ai-search-apps-compared) — una comparación más detallada de las apps que buscan en tus archivos, tus notas y la web.
+- [Apps de notas con IA local comparadas: tipos, almacenamiento y plataformas](/es/power-local-llm/local-ai-notes-apps-compared) — una comparación más detallada de las apps de notas que usan IA local.
+- [Mejores apps de búsqueda con IA local: 8 opciones para archivos, notas y la web](/es/power-local-llm/best-local-ai-search-apps) — una lista de opciones para buscar en archivos, notas y la web.
+- [Mejores apps de notas y plugins de IA local: 8 opciones para Obsidian y más](/es/power-local-llm/best-local-ai-notes-apps) — una lista de opciones para apps de notas y plugins, incluido Obsidian.
+- [Apps de IA local con RAG integrado: Chatea con tus archivos](/es/power-local-llm/local-ai-app-with-built-in-rag) — apps con RAG integrado para chatear con tus propios archivos.
+- [ローカルAI検索アプリ比較：種類・対応環境・ライセンスの違い](/ja/power-local-llm/local-ai-search-apps-compared) — ファイル・ノート・Webを検索するアプリを、より詳しく比較したガイド。
+- [ローカルAIノートアプリの比較：種類・保存場所・対応プラットフォーム](/ja/power-local-llm/local-ai-notes-apps-compared) — ローカルAIを使うノートアプリを、より詳しく比較したガイド。
+- [ローカルAI検索アプリおすすめ8選：ファイル・ノート・Webを検索](/ja/power-local-llm/best-local-ai-search-apps) — ファイル・ノート・Web検索向けのおすすめリスト。
+- [ローカルAIノートアプリとプラグインのおすすめ8選：Obsidianほか](/ja/power-local-llm/best-local-ai-notes-apps) — Obsidianを含むノートアプリとプラグイン向けのおすすめリスト。
+- [ローカルAIアプリ（内蔵RAG対応）：ファイルとチャット](/ja/power-local-llm/local-ai-app-with-built-in-rag) — 内蔵RAGでファイルとチャットできるアプリ。
+- [本地 AI 搜索应用对比：类型、平台与许可证](/zh/power-local-llm/local-ai-search-apps-compared)——对用于搜索文件、笔记和网页的应用做更细致的对比。
+- [本地AI笔记应用对比：类型、存储位置与平台](/zh/power-local-llm/local-ai-notes-apps-compared)——对使用本地AI的笔记应用做更细致的对比。
+- [最佳本地 AI 搜索应用：8款适合搜索文件、笔记和网页的推荐](/zh/power-local-llm/best-local-ai-search-apps)——适合搜索文件、笔记和网页的应用推荐清单。
+- [本地AI笔记应用与插件推荐：Obsidian等8款精选](/zh/power-local-llm/best-local-ai-notes-apps)——适合笔记应用和插件（含Obsidian）的推荐清单。
+- [内置RAG的本地AI应用：与文件聊天](/zh/power-local-llm/local-ai-app-with-built-in-rag)——内置RAG、可与自己文件对话的应用。
+- [Apps de busca com IA local comparados: tipos, plataformas e licenças](/pt/power-local-llm/local-ai-search-apps-compared) — uma comparação mais detalhada dos apps que buscam em seus arquivos, notas e na web.
+- [Apps de notas com IA local comparados: tipos, armazenamento e plataformas](/pt/power-local-llm/local-ai-notes-apps-compared) — uma comparação mais detalhada dos apps de notas que usam IA local.
+- [Melhores apps de busca com IA local: 8 opções para arquivos, notas e a web](/pt/power-local-llm/best-local-ai-search-apps) — uma lista de opções para buscar em arquivos, notas e na web.
+- [Melhores apps de notas e plugins de IA local: 8 opções para Obsidian e mais](/pt/power-local-llm/best-local-ai-notes-apps) — uma lista de opções para apps de notas e plugins, incluindo o Obsidian.
+- [Apps de IA local com RAG integrado: Converse com seus arquivos](/pt/power-local-llm/local-ai-app-with-built-in-rag) — apps com RAG integrado para conversar com seus próprios arquivos.
+- [مقارنة تطبيقات البحث بالذكاء الاصطناعي المحلي: الأنواع والمنصات والتراخيص](/ar/power-local-llm/local-ai-search-apps-compared) — مقارنة أكثر تفصيلًا للتطبيقات التي تبحث في الملفات والملاحظات والويب.
+- [مقارنة تطبيقات الملاحظات بالذكاء الاصطناعي المحلي: الأنواع ومكان التخزين والمنصات](/ar/power-local-llm/local-ai-notes-apps-compared) — مقارنة أكثر تفصيلًا لتطبيقات الملاحظات التي تستخدم الذكاء الاصطناعي المحلي.
+- [أفضل تطبيقات البحث بالذكاء الاصطناعي المحلي: 8 خيارات للملفات والملاحظات والويب](/ar/power-local-llm/best-local-ai-search-apps) — قائمة خيارات للبحث في الملفات والملاحظات والويب.
+- [أفضل تطبيقات الملاحظات وإضافاتها بالذكاء الاصطناعي المحلي: 8 خيارات لـ Obsidian وغيره](/ar/power-local-llm/best-local-ai-notes-apps) — قائمة خيارات لتطبيقات الملاحظات والإضافات، بما فيها Obsidian.
+- [تطبيقات الذكاء الاصطناعي المحلي مع ⁨RAG⁩ مدمج: تحدّث مع ملفاتك](/ar/power-local-llm/local-ai-app-with-built-in-rag) — تطبيقات مزوّدة بـ RAG مدمج للتحدث مع ملفاتك الخاصة.
+- [로컬 AI 검색 앱 비교: 종류, 플랫폼, 라이선스](/ko/power-local-llm/local-ai-search-apps-compared) — 파일·노트·웹을 검색하는 앱을 더 자세히 비교한 글.
+- [로컬 AI 노트 앱 비교: 종류, 저장 위치, 플랫폼](/ko/power-local-llm/local-ai-notes-apps-compared) — 로컬 AI를 쓰는 노트 앱을 더 자세히 비교한 글.
+- [로컬 AI 검색 앱 추천 8선: 파일·노트·웹 검색용](/ko/power-local-llm/best-local-ai-search-apps) — 파일·노트·웹 검색에 알맞은 추천 목록.
+- [로컬 AI 노트 앱과 플러그인 추천: Obsidian 등 8선](/ko/power-local-llm/best-local-ai-notes-apps) — Obsidian을 포함한 노트 앱과 플러그인에 알맞은 추천 목록.
+- [내장 RAG가 있는 로컬 AI 앱: 파일과 대화하기](/ko/power-local-llm/local-ai-app-with-built-in-rag) — 내장 RAG로 내 파일과 대화하는 앱.

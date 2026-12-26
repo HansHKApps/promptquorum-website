@@ -724,3 +724,50 @@
 - 채팅 앱은 사용자가 입력하는 화면입니다. Ollama 같은 모델 실행기는 모델을 불러와 다른 프로그램에 제공합니다. 자체 실행기를 내장한 채팅 앱도 있으며 데스크톱 표의 "모델을 자체 실행" 열에서 확인할 수 있고, 나머지는 Ollama나 다른 엔드포인트에 연결합니다.
 - [GitHub의 Jan README](https://github.com/janhq/jan) — 클라우드 연동과 로컬 실행에 관한 설명, 2026년 12월 23일에 읽은 내용.
 - [GitHub의 Open WebUI README](https://github.com/open-webui/open-webui) — Ollama 및 OpenAI 호환 API 연결, 2026년 12월 23일에 읽은 내용.
+
+## 2026-12-26 (vs d80767b25)
+- [Local AI Personal Assistants Compared: Kinds, Memory and Platforms](/power-local-llm/local-ai-personal-assistants-compared) — a closer comparison of the local AI assistants for mail, notes and daily tasks.
+- [Best Local AI Personal Assistants: 8 Picks for Mail, Notes and Daily Tasks](/power-local-llm/best-local-ai-personal-assistants) — a list of picks for mail, notes and daily tasks.
+- [Best Local AI Chat Apps: 8 Picks for Desktop, Phone and Browser](/power-local-llm/best-local-ai-chat-apps) — a list of picks for chat on desktop, phone and in the browser.
+- [Best Local AI Writing Apps: 8 Picks for Rewriting and Email](/power-local-llm/best-local-ai-writing-apps) — a list of picks for rewriting text and writing email.
+- [Best Local AI Roleplay and Companion Apps: 8 Picks for Character Chat](/power-local-llm/best-local-ai-roleplay-companion-apps) — a list of picks for character chat.
+- [Lokale KI-Assistenten im Vergleich: Arten, Gedächtnis und Plattformen](/de/power-local-llm/local-ai-personal-assistants-compared) – ein genauerer Vergleich der lokalen KI-Assistenten für Mail, Notizen und Alltagsaufgaben.
+- [Beste lokale KI-Assistenten: 8 Empfehlungen für Mail, Notizen und Alltagsaufgaben](/de/power-local-llm/best-local-ai-personal-assistants) – eine Liste mit Empfehlungen für Mail, Notizen und Alltagsaufgaben.
+- [Beste lokale KI-Chat-Apps: 8 Empfehlungen für Desktop, Smartphone und Browser](/de/power-local-llm/best-local-ai-chat-apps) – eine Liste mit Empfehlungen für Chat am Desktop, auf dem Smartphone und im Browser.
+- [Beste lokale KI-Schreib-Apps: 8 Empfehlungen für Texte und E-Mails](/de/power-local-llm/best-local-ai-writing-apps) – eine Liste mit Empfehlungen zum Umschreiben von Texten und für E-Mails.
+- [Beste lokale KI-Apps für Rollenspiel und Companions: 8 Empfehlungen für Charakter-Chat](/de/power-local-llm/best-local-ai-roleplay-companion-apps) – eine Liste mit Empfehlungen für Charakter-Chat.
+- [Assistants IA locaux comparés : types, mémoire et plateformes](/fr/power-local-llm/local-ai-personal-assistants-compared) — une comparaison plus détaillée des assistants IA locaux pour les e-mails, les notes et le quotidien.
+- [Meilleurs assistants IA locaux : 8 choix pour les e-mails, les notes et les tâches du quotidien](/fr/power-local-llm/best-local-ai-personal-assistants) — une liste de choix pour les e-mails, les notes et les tâches du quotidien.
+- [Meilleures applications de chat IA locale : 8 choix pour ordinateur, téléphone et navigateur](/fr/power-local-llm/best-local-ai-chat-apps) — une liste de choix pour discuter sur ordinateur, téléphone et navigateur.
+- [Meilleures applications d’écriture avec IA locale : 8 choix pour réécrire et rédiger vos e-mails](/fr/power-local-llm/best-local-ai-writing-apps) — une liste de choix pour réécrire des textes et rédiger des e-mails.
+- [Meilleures applications d’IA locale pour le jeu de rôle et les compagnons : 8 choix pour le chat avec personnages](/fr/power-local-llm/best-local-ai-roleplay-companion-apps) — une liste de choix pour discuter avec des personnages.
+- [Asistentes personales de IA local comparados: tipos, memoria y plataformas](/es/power-local-llm/local-ai-personal-assistants-compared) — una comparación más detallada de los asistentes de IA local para correo, notas y tareas diarias.
+- [Mejores asistentes personales de IA local: 8 opciones para correo, notas y tareas diarias](/es/power-local-llm/best-local-ai-personal-assistants) — una lista de opciones para correo, notas y tareas diarias.
+- [Mejores apps de chat con IA local: 8 opciones para PC, móvil y navegador](/es/power-local-llm/best-local-ai-chat-apps) — una lista de opciones para chatear en PC, móvil y navegador.
+- [Mejores apps de escritura con IA local: 8 opciones para reescribir y redactar correos](/es/power-local-llm/best-local-ai-writing-apps) — una lista de opciones para reescribir textos y redactar correos.
+- [Mejores apps de IA local para rol y compañeros: 8 opciones para chatear con personajes](/es/power-local-llm/best-local-ai-roleplay-companion-apps) — una lista de opciones para chatear con personajes.
+- [ローカルAIアシスタント比較：種類・メモリ・対応環境の違い](/ja/power-local-llm/local-ai-personal-assistants-compared) — メール・メモ・日常タスク向けのローカルAIアシスタントを、より詳しく比較したガイド。
+- [ローカルAIアシスタントおすすめ8選：メール・メモ・日常タスクを任せられるアプリ](/ja/power-local-llm/best-local-ai-personal-assistants) — メール・メモ・日常タスク向けのおすすめリスト。
+- [ローカルAIチャットアプリおすすめ8選：パソコン・スマホ・ブラウザ別の選び方](/ja/power-local-llm/best-local-ai-chat-apps) — パソコン・スマホ・ブラウザでのチャット向けのおすすめリスト。
+- [ローカルAI文章作成アプリおすすめ8選｜校正・書き換え・メール対応](/ja/power-local-llm/best-local-ai-writing-apps) — 文章の書き換えとメール作成向けのおすすめリスト。
+- [ローカルAIのロールプレイ・コンパニオンアプリおすすめ8選：キャラクターチャット向け](/ja/power-local-llm/best-local-ai-roleplay-companion-apps) — キャラクターチャット向けのおすすめリスト。
+- [本地 AI 个人助手对比：类型、记忆与平台的区别](/zh/power-local-llm/local-ai-personal-assistants-compared)——对用于邮件、笔记和日常任务的本地AI助手做更细致的对比。
+- [最佳本地 AI 个人助手：8款适合邮件、笔记和日常任务的应用推荐](/zh/power-local-llm/best-local-ai-personal-assistants)——适合邮件、笔记和日常任务的应用推荐清单。
+- [最佳本地 AI 聊天应用：桌面、手机和浏览器的8款推荐](/zh/power-local-llm/best-local-ai-chat-apps)——适合在桌面、手机和浏览器上聊天的应用推荐清单。
+- [本地 AI 写作应用推荐：8 款适合润色、改写与写邮件的选择](/zh/power-local-llm/best-local-ai-writing-apps)——适合改写文本和撰写邮件的应用推荐清单。
+- [本地AI角色扮演与陪伴应用推荐：8款角色聊天应用](/zh/power-local-llm/best-local-ai-roleplay-companion-apps)——适合与角色聊天的应用推荐清单。
+- [Assistentes pessoais de IA local comparados: tipos, memória e plataformas](/pt/power-local-llm/local-ai-personal-assistants-compared) — uma comparação mais detalhada dos assistentes de IA local para e-mail, notas e tarefas do dia a dia.
+- [Melhores assistentes pessoais de IA local: 8 opções para e-mail, notas e tarefas do dia a dia](/pt/power-local-llm/best-local-ai-personal-assistants) — uma lista de opções para e-mail, notas e tarefas do dia a dia.
+- [Melhores apps de chat com IA local: 8 opções para computador, celular e navegador](/pt/power-local-llm/best-local-ai-chat-apps) — uma lista de opções para conversar no computador, no celular e no navegador.
+- [Melhores apps de escrita com IA local: 8 opções para reescrever e redigir e-mails](/pt/power-local-llm/best-local-ai-writing-apps) — uma lista de opções para reescrever textos e redigir e-mails.
+- [Melhores apps de IA local para RPG e companhia: 8 opções para conversar com personagens](/pt/power-local-llm/best-local-ai-roleplay-companion-apps) — uma lista de opções para conversar com personagens.
+- [مقارنة المساعدين الشخصيين بالذكاء الاصطناعي المحلي: الأنواع والذاكرة والمنصات](/ar/power-local-llm/local-ai-personal-assistants-compared) — مقارنة أكثر تفصيلًا للمساعدين بالذكاء الاصطناعي المحلي للبريد والملاحظات والمهام اليومية.
+- [أفضل مساعدين شخصيين بالذكاء الاصطناعي المحلي: 8 خيارات للبريد والملاحظات والمهام](/ar/power-local-llm/best-local-ai-personal-assistants) — قائمة خيارات للبريد والملاحظات والمهام اليومية.
+- [أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي: 8 خيارات لسطح المكتب والهاتف والمتصفح](/ar/power-local-llm/best-local-ai-chat-apps) — قائمة خيارات للدردشة على سطح المكتب والهاتف والمتصفح.
+- [أفضل تطبيقات الكتابة بالذكاء الاصطناعي المحلي: 8 خيارات لإعادة الصياغة والبريد الإلكتروني](/ar/power-local-llm/best-local-ai-writing-apps) — قائمة خيارات لإعادة صياغة النصوص وكتابة البريد الإلكتروني.
+- [أفضل تطبيقات الذكاء الاصطناعي المحلي للعب الأدوار والرفقة: 8 اختيارات لمحادثة الشخصيات](/ar/power-local-llm/best-local-ai-roleplay-companion-apps) — قائمة خيارات لمحادثة الشخصيات.
+- [로컬 AI 개인 비서 비교: 종류, 메모리, 플랫폼](/ko/power-local-llm/local-ai-personal-assistants-compared) — 메일·메모·일상 업무용 로컬 AI 비서를 더 자세히 비교한 글.
+- [로컬 AI 개인 비서 추천 8선: 메일·메모·일상 업무용](/ko/power-local-llm/best-local-ai-personal-assistants) — 메일·메모·일상 업무에 알맞은 추천 목록.
+- [로컬 AI 채팅 앱 추천 8선: 데스크톱·스마트폰·브라우저별 선택 가이드](/ko/power-local-llm/best-local-ai-chat-apps) — 데스크톱·스마트폰·브라우저 채팅에 알맞은 추천 목록.
+- [로컬 AI 글쓰기 앱 추천 8선: 교정, 문장 다듬기, 이메일 작성](/ko/power-local-llm/best-local-ai-writing-apps) — 문장 다듬기와 이메일 작성에 알맞은 추천 목록.
+- [로컬 AI 롤플레이·컴패니언 앱 추천 8선: 캐릭터 채팅에 알맞은 앱](/ko/power-local-llm/best-local-ai-roleplay-companion-apps) — 캐릭터 채팅에 알맞은 추천 목록.
