@@ -369,6 +369,16 @@ import { article as a_local_ai_browser_sidebars_compared } from './articles/loca
 import { article as a_local_ai_translation_apps_compared } from './articles/local-ai-translation-apps-compared'
 import { article as a_local_ai_video_editing_compared } from './articles/local-ai-video-editing-compared'
 import { article as a_best_offline_speech_to_text_apps } from './articles/best-offline-speech-to-text-apps'
+import { article as a_best_offline_dictation_apps_for_windows } from './articles/best-offline-dictation-apps-for-windows'
+import { article as a_best_offline_dictation_apps_for_mac } from './articles/best-offline-dictation-apps-for-mac'
+import { article as a_best_offline_dictation_apps_for_iphone } from './articles/best-offline-dictation-apps-for-iphone'
+import { article as a_best_offline_dictation_apps_for_android } from './articles/best-offline-dictation-apps-for-android'
+import { article as a_best_offline_speech_to_text_apps_for_windows } from './articles/best-offline-speech-to-text-apps-for-windows'
+import { article as a_best_offline_speech_to_text_apps_for_mac } from './articles/best-offline-speech-to-text-apps-for-mac'
+import { article as a_best_offline_speech_to_text_apps_for_iphone } from './articles/best-offline-speech-to-text-apps-for-iphone'
+import { article as a_best_free_open_source_local_ai_apps } from './articles/best-free-open-source-local-ai-apps'
+import { article as a_best_local_ai_apps_for_raspberry_pi } from './articles/best-local-ai-apps-for-raspberry-pi'
+import { article as a_best_local_ai_apps_for_ipad } from './articles/best-local-ai-apps-for-ipad'
 import { article as a_best_local_ai_apps_for_linux } from './articles/best-local-ai-apps-for-linux'
 import { article as a_best_local_ai_roleplay_companion_apps } from './articles/best-local-ai-roleplay-companion-apps'
 import { article as a_best_local_ai_apps_for_windows } from './articles/best-local-ai-apps-for-windows'
@@ -1603,6 +1613,16 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-ai-photo-editing-upscaling-compared': a_local_ai_photo_editing_upscaling_compared,
   'local-ai-video-editing-compared': a_local_ai_video_editing_compared,
   'best-offline-speech-to-text-apps': a_best_offline_speech_to_text_apps,
+  'best-offline-dictation-apps-for-windows': a_best_offline_dictation_apps_for_windows,
+  'best-offline-dictation-apps-for-mac': a_best_offline_dictation_apps_for_mac,
+  'best-offline-dictation-apps-for-iphone': a_best_offline_dictation_apps_for_iphone,
+  'best-offline-dictation-apps-for-android': a_best_offline_dictation_apps_for_android,
+  'best-offline-speech-to-text-apps-for-windows': a_best_offline_speech_to_text_apps_for_windows,
+  'best-offline-speech-to-text-apps-for-mac': a_best_offline_speech_to_text_apps_for_mac,
+  'best-offline-speech-to-text-apps-for-iphone': a_best_offline_speech_to_text_apps_for_iphone,
+  'best-free-open-source-local-ai-apps': a_best_free_open_source_local_ai_apps,
+  'best-local-ai-apps-for-raspberry-pi': a_best_local_ai_apps_for_raspberry_pi,
+  'best-local-ai-apps-for-ipad': a_best_local_ai_apps_for_ipad,
   'best-local-ai-apps-for-linux': a_best_local_ai_apps_for_linux,
   'best-local-ai-roleplay-companion-apps': a_best_local_ai_roleplay_companion_apps,
   'best-local-ai-apps-for-windows': a_best_local_ai_apps_for_windows,
