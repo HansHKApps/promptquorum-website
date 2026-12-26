@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erste Schritte: Framework-Überblick',
         items: [
           'Ollama: einfachste Einrichtung, automatische Metal-Erkennung, keine Konfiguration. REST-API inbegriffen. Beste für Anfänger.',
-          'MLX: Apples nativess Framework, in Community-Tests oft schneller als Ollama, Python-Integration, LoRA-Feinabstimmung. Steilere Lernkurve.',
+          'MLX: Apples natives Framework, in Community-Tests oft schneller als Ollama, Python-Integration, LoRA-Feinabstimmung. Steilere Lernkurve.',
           'llama.cpp: plattformübergreifend, meiste Modellformatunterstützung, Metal-Backend. Beste für Integration in größere Anwendungen.',
         ],
       },
