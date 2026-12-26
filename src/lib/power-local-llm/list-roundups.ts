@@ -9,8 +9,19 @@ import type { OSKey } from './apps/types'
 export interface ListRoundupFilter {
   cats: string[]
   plat?: OSKey
+  /** Free-and-open-source lists: only apps with price "free" and a plain standard open-source licence label (see isPlainOpenSourceLicense). */
+  openSource?: boolean
   include?: string[]
   exclude?: string[]
+}
+
+// A licence label counts as plain open source only when the whole label is a standard licence name (optionally "OR" / "/" pairs),
+// so labels with extra terms, source-available, custom or proprietary parts ("Apache 2.0 (variant)", "MIT (core) + Enterprise") never match.
+const PLAIN_OSS =
+  /^(MIT|ISC|Unlicense|Apache[ -]2\.0|AGPL[ -]3\.0(-only|-or-later)?|GPL[ -]?[23](\.0)?(-only|-or-later)?|LGPL[ -]?[23](\.\d)?(-only|-or-later)?|BSD[ -][23][ -]Clause|MPL[ -]2\.0|EUPL-1\.2|(MIT|Apache[ -]2\.0)( OR | or | \/ )(MIT|Apache[ -]2\.0))( \(models carry their own licen[cs]es\))?$/i
+
+export function isPlainOpenSourceLicense(raw: string | undefined | null): boolean {
+  return !!raw && PLAIN_OSS.test(raw.trim())
 }
 
 export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {

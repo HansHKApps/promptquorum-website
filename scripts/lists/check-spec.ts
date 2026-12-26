@@ -6,6 +6,7 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import type { Lang, ListCopy, ListSpec } from './list-spec'
+import { isPlainOpenSourceLicense } from '../../src/lib/power-local-llm/list-roundups'
 
 const LANGS: Lang[] = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
 const B = (l: Lang) => (l === 'ja' || l === 'zh' ? { t: [24, 32], d: [70, 110] } : l === 'ko' ? { t: [28, 38], d: [70, 110] } : l === 'ar' ? { t: [40, 55], d: [110, 150] } : { t: [48, 58], d: [140, 155] })
@@ -56,8 +57,8 @@ async function main() {
 
   // table size
   const f = spec.roundup
-  const table = recs.filter((t) => reviewed(t) && !f.exclude?.includes(t.slug) && (f.include?.includes(t.slug) || (t.cats.some((c: string) => f.cats.includes(c)) && (!f.plat || t.plat.includes(f.plat)))))
-  info.push(`table: ${table.length} apps (cats ${f.cats.join('+')}${f.plat ? ', plat ' + f.plat : ''})`)
+  const table = recs.filter((t) => reviewed(t) && !f.exclude?.includes(t.slug) && (f.include?.includes(t.slug) || (t.cats.some((c: string) => f.cats.includes(c)) && (!f.plat || t.plat.includes(f.plat)) && (!f.openSource || (t.price === 'free' && isPlainOpenSourceLicense(t.lic))))))
+  info.push(`table: ${table.length} apps (cats ${f.cats.join('+')}${f.plat ? ', plat ' + f.plat : ''}${f.openSource ? ', free + plain open-source licence' : ''})`)
   if (table.length < 8) errs.push(`only ${table.length} apps fit: fewer than 8, so skip this page and report it`)
   for (const p of en.picks) if (!table.some((t) => t.slug === p.slug)) warns.push(`pick "${p.slug}" is not in the table: add it to roundup.include`)
 
