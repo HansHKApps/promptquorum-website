@@ -25,3 +25,22 @@ F0079 FIXED (lead answers first, GPT4All warning follows in same block)
 F0080 FIXED (Llama 3.2 1B Q4_0 for GPT4All picks)
 F0081 FIXED (30-60% / 35-55% claims removed; two settings in intro, five tweaks listed)
 F0082 FIXED (consumer ESU to 12 Oct 2027, microsoft.com/en-us/windows/extended-security-updates)
+F0083 FIXED
+F0084 FIXED
+F0085 FIXED
+F0086 FIXED
+F0087 FIXED
+F0088 FIXED
+F0089 FIXED
+F0090 FIXED
+F0091 FIXED
+F0092 FIXED
+F0093 FIXED
+F0094 FIXED
+F0095 FIXED
+F0096 FIXED
+F0097 FIXED
+F0098 FIXED
+F0099 FIXED
+F0100 FIXED
+F0101 FIXED
