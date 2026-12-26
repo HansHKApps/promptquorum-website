@@ -54,7 +54,7 @@ export const app: ToolRecord = {
   reviewSlug: 'evershelf-review',
   pqReview: {
     date: '2026-12-19',
-    version: 'v2.3.5',
+    version: '2.3.5',
     versionSourceUrl: 'https://github.com/dadaloop82/EverShelf/releases',
   },
   verdict: 'Best for self-hosters who want a free, MIT-licensed pantry and expiry tracker with barcode scanning, a shopping list and Home Assistant or MCP hooks; the AI is optional and, unless you point it at your own Llama server, sends data to Gemini or OpenAI. Limited by a Docker setup with a hand-edited .env, a vision model being needed for photos on the local-Llama route, and no hands-on testing by PromptQuorum.',

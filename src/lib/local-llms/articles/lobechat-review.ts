@@ -1,8 +1,8 @@
 // LobeHub Review (formerly LobeChat) -- slug kept as lobechat-review so existing links, the directory tile and the comparison article keep resolving.
 // Companion to: open-webui-review, librechat-review, big-agi-review, local-llm-chat-assistants-compared
-// Sources (all checked 2026-12-11, no hands-on use): lobehub.com, lobehub.com/pricing.md, github.com/lobehub/lobehub (README, LICENSE, releases v2.3.9,
+// Sources (all checked 2026-12-26, no hands-on use): lobehub.com, lobehub.com/pricing.md, github.com/lobehub/lobehub (README, LICENSE, releases v2.3.12,
 // docs/usage/providers/ollama.mdx), lobehub.com/privacy (last updated 2026-03-05).
-// Last upstream update 2026-12-11 (repository push; latest release v2.3.9 on 2026-12-10) => no stale warning (owner rule 2026-10-16).
+// Last upstream update 2026-12-26 (repository push; latest release v2.3.12 on 2026-12-26) => no stale warning (owner rule 2026-10-16).
 // Rewritten on the hub skin 2026-10-24; star counts come from the directory tile (GEO Rule 49).
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -89,7 +89,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Rename: the project and its repository moved from LobeChat to LobeHub; the old repository address redirects.',
-          'Platforms: desktop installers for macOS, Windows and Linux (version 2.3.9, published 10 December 2026), plus the cloud app and self-hosting.',
+          'Platforms: desktop installers for macOS, Windows and Linux (version 2.3.12, published 26 December 2026), plus the cloud app and self-hosting.',
           'Local models: Ollama is a supported provider, set up like any other.',
           `Code: ${st.en('lobechat')} GitHub stars; the repository was last updated on 11 December 2026.`,
         ],
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Where to get it': '[lobehub.com/privacy](https://lobehub.com/privacy) (last updated 5 March 2026)',
           },
         ],
-        note: 'Version reviewed: 2.3.9, published on GitHub Releases on 10 December 2026; the repository itself was updated on 11 December 2026, so there is no stale warning. Self-hosting needs a terminal, as described below.',
+        note: 'Version reviewed: 2.3.12, published on GitHub Releases on 26 December 2026; the repository itself was updated on 26 December 2026, so there is no stale warning. Self-hosting needs a terminal, as described below.',
       },
       features: {
         id: 'key-features',
@@ -297,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LobeHub website](https://lobehub.com) — product description, checked 11 December 2026.',
           '[LobeHub pricing](https://lobehub.com/pricing.md) — plans, credits and storage, checked 11 December 2026.',
-          '[LobeHub on GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, releases (2.3.9) and repository activity, checked 11 December 2026.',
+          '[LobeHub on GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, releases (2.3.12) and repository activity, checked 26 December 2026.',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — provider setup, checked 11 December 2026.',
           '[LobeHub privacy policy](https://lobehub.com/privacy) — data collected and storage; last updated 5 March 2026.',
         ],
@@ -419,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Umbenennung: Projekt und Repository wurden von LobeChat in LobeHub umbenannt; die alte Repository-Adresse leitet weiter.',
-          'Plattformen: Desktop-Installer für macOS, Windows und Linux (Version 2.3.9, veröffentlicht am 10. Dezember 2026) sowie die Cloud-App und Self-Hosting.',
+          'Plattformen: Desktop-Installer für macOS, Windows und Linux (Version 2.3.12, veröffentlicht am 26. Dezember 2026) sowie die Cloud-App und Self-Hosting.',
           'Lokale Modelle: Ollama ist ein unterstützter Provider und wird wie jeder andere eingerichtet.',
           `Code: ${st.de('lobechat')} GitHub-Sterne; das Repository wurde zuletzt am 11. Dezember 2026 aktualisiert.`,
         ],
@@ -479,7 +479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Bezugsquelle': '[lobehub.com/privacy](https://lobehub.com/privacy) (zuletzt aktualisiert am 5. März 2026)',
           },
         ],
-        note: 'Geprüfte Version: 2.3.9, veröffentlicht auf GitHub Releases am 10. Dezember 2026; das Repository selbst wurde am 11. Dezember 2026 aktualisiert, daher gibt es keine Warnung wegen fehlender Pflege. Self-Hosting erfordert ein Terminal, wie unten beschrieben.',
+        note: 'Geprüfte Version: 2.3.12, veröffentlicht auf GitHub Releases am 26. Dezember 2026; das Repository selbst wurde am 26. Dezember 2026 aktualisiert, daher gibt es keine Warnung wegen fehlender Pflege. Self-Hosting erfordert ein Terminal, wie unten beschrieben.',
       },
       features: {
         id: 'key-features',
@@ -627,7 +627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LobeHub-Website](https://lobehub.com) — Produktbeschreibung, geprüft am 11. Dezember 2026.',
           '[LobeHub-Preise](https://lobehub.com/pricing.md) — Tarife, Credits und Speicher, geprüft am 11. Dezember 2026.',
-          '[LobeHub auf GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, Releases (2.3.9) und Repository-Aktivität, geprüft am 11. Dezember 2026.',
+          '[LobeHub auf GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, Releases (2.3.12) und Repository-Aktivität, geprüft am 26. Dezember 2026.',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — Einrichtung des Providers, geprüft am 11. Dezember 2026.',
           '[LobeHub-Datenschutzerklärung](https://lobehub.com/privacy) — erhobene Daten und Speicherung; zuletzt aktualisiert am 5. März 2026.',
         ],
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Cambio de nombre: el proyecto y su repositorio pasaron de LobeChat a LobeHub; la dirección antigua del repositorio redirige.',
-          'Plataformas: instaladores de escritorio para macOS, Windows y Linux (versión 2.3.9, publicada el 10 de diciembre de 2026), además de la app en la nube y el autoalojamiento.',
+          'Plataformas: instaladores de escritorio para macOS, Windows y Linux (versión 2.3.12, publicada el 26 de diciembre de 2026), además de la app en la nube y el autoalojamiento.',
           'Modelos locales: Ollama es un proveedor compatible y se configura como cualquier otro.',
           `Código: ${st.es('lobechat')} estrellas en GitHub; el repositorio se actualizó por última vez el 11 de diciembre de 2026.`,
         ],
@@ -779,7 +779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Dónde obtenerlo': '[lobehub.com/privacy](https://lobehub.com/privacy) (última actualización: 5 de marzo de 2026)',
           },
         ],
-        note: 'Versión revisada: 2.3.9, publicada en GitHub Releases el 10 de diciembre de 2026; el propio repositorio se actualizó el 11 de diciembre de 2026, por lo que no hay aviso de proyecto sin mantenimiento. El autoalojamiento requiere una terminal, como se describe más abajo.',
+        note: 'Versión revisada: 2.3.12, publicada en GitHub Releases el 26 de diciembre de 2026; el propio repositorio se actualizó el 26 de diciembre de 2026, por lo que no hay aviso de proyecto sin mantenimiento. El autoalojamiento requiere una terminal, como se describe más abajo.',
       },
       features: {
         id: 'key-features',
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Sitio web de LobeHub](https://lobehub.com) — descripción del producto, consultado el 11 de diciembre de 2026.',
           '[Precios de LobeHub](https://lobehub.com/pricing.md) — planes, créditos y almacenamiento, consultado el 11 de diciembre de 2026.',
-          '[LobeHub en GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, versiones (2.3.9) y actividad del repositorio, consultado el 11 de diciembre de 2026.',
+          '[LobeHub en GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, versiones (2.3.12) y actividad del repositorio, consultado el 26 de diciembre de 2026.',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — configuración del proveedor, consultado el 11 de diciembre de 2026.',
           '[Política de privacidad de LobeHub](https://lobehub.com/privacy) — datos recogidos y almacenamiento; última actualización el 5 de marzo de 2026.',
         ],
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Changement de nom : le projet et son dépôt sont passés de LobeChat à LobeHub ; l\'ancienne adresse du dépôt redirige.',
-          'Plateformes : installateurs de bureau pour macOS, Windows et Linux (version 2.3.9, publiée le 10 décembre 2026), plus l\'application cloud et l\'auto-hébergement.',
+          'Plateformes : installateurs de bureau pour macOS, Windows et Linux (version 2.3.12, publiée le 26 décembre 2026), plus l\'application cloud et l\'auto-hébergement.',
           'Modèles locaux : Ollama est un fournisseur pris en charge, configuré comme n\'importe quel autre.',
           `Code : ${st.fr('lobechat')} étoiles GitHub ; le dépôt a été mis à jour pour la dernière fois le 11 décembre 2026.`,
         ],
@@ -1079,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où le trouver': '[lobehub.com/privacy](https://lobehub.com/privacy) (dernière mise à jour : 5 mars 2026)',
           },
         ],
-        note: 'Version testée : 2.3.9, publiée sur GitHub Releases le 10 décembre 2026 ; le dépôt lui-même a été mis à jour le 11 décembre 2026, il n\'y a donc pas d\'avertissement d\'abandon. L\'auto-hébergement exige un terminal, comme décrit ci-dessous.',
+        note: 'Version testée : 2.3.12, publiée sur GitHub Releases le 26 décembre 2026 ; le dépôt lui-même a été mis à jour le 26 décembre 2026, il n\'y a donc pas d\'avertissement d\'abandon. L\'auto-hébergement exige un terminal, comme décrit ci-dessous.',
       },
       features: {
         id: 'key-features',
@@ -1227,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Site web de LobeHub](https://lobehub.com) — description du produit, consultée le 11 décembre 2026.',
           '[Tarifs de LobeHub](https://lobehub.com/pricing.md) — offres, crédits et stockage, consultés le 11 décembre 2026.',
-          '[LobeHub sur GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, versions (2.3.9) et activité du dépôt, consultés le 11 décembre 2026.',
+          '[LobeHub sur GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, versions (2.3.12) et activité du dépôt, consultés le 26 décembre 2026.',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — configuration du fournisseur, consultée le 11 décembre 2026.',
           '[Politique de confidentialité de LobeHub](https://lobehub.com/privacy) — données collectées et stockage ; dernière mise à jour le 5 mars 2026.',
         ],
@@ -1319,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '名称変更：プロジェクトとリポジトリはLobeChatからLobeHubに変わり、旧リポジトリのアドレスは転送されます。',
-          '対応環境：macOS、Windows、Linux用のデスクトップインストーラー（バージョン2.3.9、2026年12月10日公開）に加え、クラウド版とセルフホストがあります。',
+          '対応環境：macOS、Windows、Linux用のデスクトップインストーラー（バージョン2.3.12、2026年12月26日公開）に加え、クラウド版とセルフホストがあります。',
           'ローカルモデル：Ollamaは対応プロバイダーで、他と同じように設定します。',
           `コード：GitHubスターは${st.ja('lobechat')}、リポジトリの最終更新は2026年12月11日です。`,
         ],
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '入手先': '[lobehub.com/privacy](https://lobehub.com/privacy)（最終更新：2026年3月5日）',
           },
         ],
-        note: '確認したバージョン：2.3.9（2026年12月10日にGitHub Releasesで公開）。リポジトリ自体は2026年12月11日に更新されているため、メンテナンス停止の警告は出していません。セルフホストには、後述のとおりターミナルが必要です。',
+        note: '確認したバージョン：2.3.12（2026年12月26日にGitHub Releasesで公開）。リポジトリ自体は2026年12月26日に更新されているため、メンテナンス停止の警告は出していません。セルフホストには、後述のとおりターミナルが必要です。',
       },
       features: {
         id: 'key-features',
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LobeHub公式サイト](https://lobehub.com) — 製品説明、2026年12月11日確認。',
           '[LobeHub料金ページ](https://lobehub.com/pricing.md) — プラン、クレジット、ストレージ、2026年12月11日確認。',
-          '[GitHubのLobeHub](https://github.com/lobehub/lobehub) — README、LICENSE、リリース（2.3.9）、リポジトリの更新状況、2026年12月11日確認。',
+          '[GitHubのLobeHub](https://github.com/lobehub/lobehub) — README、LICENSE、リリース（2.3.12）、リポジトリの更新状況、2026年12月26日確認。',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — プロバイダーの設定、2026年12月11日確認。',
           '[LobeHubプライバシーポリシー](https://lobehub.com/privacy) — 収集データと保存、最終更新は2026年3月5日。',
         ],
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Mudança de nome: o projeto e o repositório passaram de LobeChat para LobeHub; o endereço antigo do repositório redireciona.',
-          'Plataformas: instaladores de desktop para macOS, Windows e Linux (versão 2.3.9, publicada em 10 de dezembro de 2026), além do app na nuvem e da hospedagem própria.',
+          'Plataformas: instaladores de desktop para macOS, Windows e Linux (versão 2.3.12, publicada em 26 de dezembro de 2026), além do app na nuvem e da hospedagem própria.',
           'Modelos locais: o Ollama é um provedor compatível e é configurado como qualquer outro.',
           `Código: ${st.pt('lobechat')} estrelas no GitHub; o repositório foi atualizado pela última vez em 11 de dezembro de 2026.`,
         ],
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Onde obter': '[lobehub.com/privacy](https://lobehub.com/privacy) (última atualização: 5 de março de 2026)',
           },
         ],
-        note: 'Versão analisada: 2.3.9, publicada no GitHub Releases em 10 de dezembro de 2026; o próprio repositório foi atualizado em 11 de dezembro de 2026, portanto não há aviso de projeto sem manutenção. A hospedagem própria exige um terminal, como descrito abaixo.',
+        note: 'Versão analisada: 2.3.12, publicada no GitHub Releases em 26 de dezembro de 2026; o próprio repositório foi atualizado em 26 de dezembro de 2026, portanto não há aviso de projeto sem manutenção. A hospedagem própria exige um terminal, como descrito abaixo.',
       },
       features: {
         id: 'key-features',
@@ -1827,7 +1827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Site do LobeHub](https://lobehub.com) — descrição do produto, consultado em 11 de dezembro de 2026.',
           '[Preços do LobeHub](https://lobehub.com/pricing.md) — planos, créditos e armazenamento, consultados em 11 de dezembro de 2026.',
-          '[LobeHub no GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, versões (2.3.9) e atividade do repositório, consultados em 11 de dezembro de 2026.',
+          '[LobeHub no GitHub](https://github.com/lobehub/lobehub) — README, LICENSE, versões (2.3.12) e atividade do repositório, consultados em 26 de dezembro de 2026.',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — configuração do provedor, consultada em 11 de dezembro de 2026.',
           '[Política de privacidade do LobeHub](https://lobehub.com/privacy) — dados coletados e armazenamento; última atualização em 5 de março de 2026.',
         ],
@@ -1919,7 +1919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'تغيير الاسم: انتقل المشروع ومستودعه من LobeChat إلى LobeHub، ويُحوَّل عنوان المستودع القديم إلى الجديد.',
-          'المنصات: مثبّتات سطح المكتب لأنظمة macOS وWindows وLinux (الإصدار 2.3.9، نُشر في 10 ديسمبر 2026)، إضافة إلى التطبيق السحابي والاستضافة الذاتية.',
+          'المنصات: مثبّتات سطح المكتب لأنظمة macOS وWindows وLinux (الإصدار 2.3.12، نُشر في 26 ديسمبر 2026)، إضافة إلى التطبيق السحابي والاستضافة الذاتية.',
           'النماذج المحلية: Ollama مزوّد مدعوم ويُضبط مثل أي مزوّد آخر.',
           `الشيفرة: ${st.ar('lobechat')} نجمة على GitHub، وآخر تحديث للمستودع في 11 ديسمبر 2026.`,
         ],
@@ -1979,7 +1979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'مكان الحصول عليه': '[lobehub.com/privacy](https://lobehub.com/privacy) (آخر تحديث: 5 مارس 2026)',
           },
         ],
-        note: 'الإصدار الذي روجعناه: 2.3.9، نُشر على GitHub Releases في 10 ديسمبر 2026؛ وحُدّث المستودع نفسه في 11 ديسمبر 2026، لذلك لا يوجد تحذير من توقف الصيانة. تتطلب الاستضافة الذاتية طرفية كما هو موضح أدناه.',
+        note: 'الإصدار الذي روجعناه: 2.3.12، نُشر على GitHub Releases في 26 ديسمبر 2026؛ وحُدّث المستودع نفسه في 26 ديسمبر 2026، لذلك لا يوجد تحذير من توقف الصيانة. تتطلب الاستضافة الذاتية طرفية كما هو موضح أدناه.',
       },
       features: {
         id: 'key-features',
@@ -2127,7 +2127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[موقع LobeHub](https://lobehub.com) — وصف المنتج، روجع في 11 ديسمبر 2026.',
           '[أسعار LobeHub](https://lobehub.com/pricing.md) — الخطط والأرصدة والتخزين، روجعت في 11 ديسمبر 2026.',
-          '[LobeHub على GitHub](https://github.com/lobehub/lobehub) — README وLICENSE والإصدارات (2.3.9) ونشاط المستودع، روجعت في 11 ديسمبر 2026.',
+          '[LobeHub على GitHub](https://github.com/lobehub/lobehub) — README وLICENSE والإصدارات (2.3.12) ونشاط المستودع، روجعت في 26 ديسمبر 2026.',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — إعداد المزوّد، روجع في 11 ديسمبر 2026.',
           '[سياسة خصوصية LobeHub](https://lobehub.com/privacy) — البيانات المجمّعة والتخزين؛ آخر تحديث في 5 مارس 2026.',
         ],
@@ -2219,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '更名：项目及其仓库已从 LobeChat 改名为 LobeHub，旧仓库地址会自动跳转。',
-          '平台：提供 macOS、Windows 和 Linux 桌面安装包（版本 2.3.9，2026年12月10日发布），另有云端应用和自托管。',
+          '平台：提供 macOS、Windows 和 Linux 桌面安装包（版本 2.3.12，2026年12月26日发布），另有云端应用和自托管。',
           '本地模型：Ollama 是受支持的提供商，设置方式与其他提供商相同。',
           `代码：GitHub 星标 ${st.zh('lobechat')}，仓库最近更新于2026年12月11日。`,
         ],
@@ -2279,7 +2279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '获取方式': '[lobehub.com/privacy](https://lobehub.com/privacy)（最后更新：2026年3月5日）',
           },
         ],
-        note: '评测版本：2.3.9，于2026年12月10日发布在 GitHub Releases；仓库本身在2026年12月11日有更新，因此没有停止维护的警告。自托管需要终端，详见下文。',
+        note: '评测版本：2.3.12，于2026年12月26日发布在 GitHub Releases；仓库本身在2026年12月26日有更新，因此没有停止维护的警告。自托管需要终端，详见下文。',
       },
       features: {
         id: 'key-features',
@@ -2427,7 +2427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LobeHub 官方网站](https://lobehub.com) — 产品介绍，核查于2026年12月11日。',
           '[LobeHub 价格页](https://lobehub.com/pricing.md) — 套餐、积分和存储，核查于2026年12月11日。',
-          '[GitHub 上的 LobeHub](https://github.com/lobehub/lobehub) — README、LICENSE、发布版本（2.3.9）和仓库活动，核查于2026年12月11日。',
+          '[GitHub 上的 LobeHub](https://github.com/lobehub/lobehub) — README、LICENSE、发布版本（2.3.12）和仓库活动，核查于2026年12月26日。',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — 提供商设置，核查于2026年12月11日。',
           '[LobeHub 隐私政策](https://lobehub.com/privacy) — 收集的数据和存储方式，最后更新于2026年3月5日。',
         ],
@@ -2519,7 +2519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '이름 변경: 프로젝트와 저장소가 LobeChat에서 LobeHub로 바뀌었으며, 이전 저장소 주소는 새 주소로 연결됩니다.',
-          '플랫폼: macOS, Windows, Linux용 데스크톱 설치 프로그램(버전 2.3.9, 2026년 12월 10일 공개)과 클라우드 앱, 셀프 호스팅이 있습니다.',
+          '플랫폼: macOS, Windows, Linux용 데스크톱 설치 프로그램(버전 2.3.12, 2026년 12월 26일 공개)과 클라우드 앱, 셀프 호스팅이 있습니다.',
           '로컬 모델: Ollama는 지원되는 제공자이며 다른 제공자와 같은 방식으로 설정합니다.',
           `코드: GitHub 스타 ${st.ko('lobechat')}개, 저장소는 2026년 12월 11일에 마지막으로 업데이트되었습니다.`,
         ],
@@ -2579,7 +2579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '받는 곳': '[lobehub.com/privacy](https://lobehub.com/privacy)(최종 업데이트: 2026년 3월 5일)',
           },
         ],
-        note: '확인한 버전: 2.3.9(2026년 12월 10일 GitHub Releases에 공개). 저장소 자체는 2026년 12월 11일에 업데이트되어 유지보수 중단 경고는 없습니다. 셀프 호스팅에는 아래 설명처럼 터미널이 필요합니다.',
+        note: '확인한 버전: 2.3.12(2026년 12월 26일 GitHub Releases에 공개). 저장소 자체는 2026년 12월 26일에 업데이트되어 유지보수 중단 경고는 없습니다. 셀프 호스팅에는 아래 설명처럼 터미널이 필요합니다.',
       },
       features: {
         id: 'key-features',
@@ -2727,7 +2727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LobeHub 웹사이트](https://lobehub.com) — 제품 설명, 2026년 12월 11일 확인.',
           '[LobeHub 가격](https://lobehub.com/pricing.md) — 요금제, 크레딧, 저장소, 2026년 12월 11일 확인.',
-          '[GitHub의 LobeHub](https://github.com/lobehub/lobehub) — README, LICENSE, 릴리스(2.3.9), 저장소 활동, 2026년 12월 11일 확인.',
+          '[GitHub의 LobeHub](https://github.com/lobehub/lobehub) — README, LICENSE, 릴리스(2.3.12), 저장소 활동, 2026년 12월 26일 확인.',
           '[Using Ollama in LobeHub](https://github.com/lobehub/lobehub/blob/main/docs/usage/providers/ollama.mdx) — 제공자 설정, 2026년 12월 11일 확인.',
           '[LobeHub 개인정보 처리방침](https://lobehub.com/privacy) — 수집 데이터와 저장 방식, 최종 업데이트 2026년 3월 5일.',
         ],
