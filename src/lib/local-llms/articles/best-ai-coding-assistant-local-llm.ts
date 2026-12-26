@@ -12,6 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     publishDate: '2026-05-17',
     theme: 'light',
     freshness_tier: 'semi_annual',
+    originalSource: 'none',
     next_refresh_due: '2027-06-12',
     last_full_refresh: '2026-12-12',
     educationalLevel: 'Intermediate',
