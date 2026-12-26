@@ -55,7 +55,7 @@ F0019 FIXED
 Packet 1 half 1 note (F0001-F0019): section F Qwen3-30B-A3B flag on best-cpu-only-llm SKIPPED (model-registry marks it current). dateModified/updatedDate NOT moved on these pages (check:claims not completed). Full risk-checker file review NOT run (5 files, 2.2 MB); only scan hits on changed lines checked (MEDIUM only).
 
 ## Packet 1, half 2 (F0020-F0057)
-F0020 FIXED
+F0020 SKIPPED: held page (changed back)
 F0021 SKIPPED: held page until 2027-03-08
 F0022 SKIPPED: held page until 2027-03-08
 F0023 FIXED
@@ -93,7 +93,7 @@ F0054 FIXED
 F0055 FIXED
 F0056 FIXED
 F0057 FIXED
-best-mac-for-local-ai-2026: DROPPED from the refresh test (HIGH finding F0020 fixed on a held page); src/data/holdout-lock.json does not exist in this worktree, so no void list was edited.
+best-mac-for-local-ai-2026: CHANGED BACK (owner 12-26: held-out pages are not to be touched); F0020 SKIPPED: held page. It stays in the refresh test.
 Note: dateModified NOT moved on the half-2 pages (check:claims not completed). Full risk-checker NOT run. fastest-local-llms gamma slide deck (external) may still show old speed numbers.
 Packet 1 half 2 round 2: all open items from check.md fixed (F0020 ko, F0023/24/27 pictures + deck, F0028, F0032, F0047, F0049, NPU FAQ sentence, Locally Uncensored APK since v3.0.7 + tile version 3.1.9).
 Packet 1: NOT MERGED (failed after two check rounds: F0024 ja, deck line 828; line fixed afterwards but not re-checked). First half F0001-F0019 passed.
@@ -104,3 +104,4 @@ TODO section D: propose PAGE_UPDATER.md diff to owner (do not apply).
 Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check; 5,6 being fixed (worktrees ~/pq-sessions/top200-p2,p4,p5,p6).
 12-26 ~13:30: packets 3, 4 merged (a0b315b1b, not deployed; 21 merged ts files parse). Packet 2 in round 2, packet 5 in check, packet 6 being fixed. Packet 1 not merged. No build run yet on any merged packet.
 12-26: packet 2 (branch session/top200-p2) NOT MERGED after two rounds: all audit items closed, but the risk gate fails on older sentences (5 items in check-p2.md: DE GDPR claims on run-ai-on-tablet-ipad-android incl. FR CNIL, METI sentence on best-local-llms-for-coding). Worktree removed, branch kept.
+12-26 OWNER: held-out pages are NOT to be touched at all (replaces the six-page HIGH exception). Held = pairs[].hold in src/data/seo-holdout.json.

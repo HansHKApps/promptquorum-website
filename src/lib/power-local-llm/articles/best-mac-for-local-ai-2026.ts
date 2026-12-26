@@ -29,7 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Best Mac for Local AI 2026: Mac Mini vs Mac Studio vs MacBook Pro',
     seoTitle: 'Best Mac for Local AI 2026: Mac Mini vs Studio vs MBP',
     intro:
-      'Most Mac-for-AI advice fixates on the chip name when the number that actually binds the decision is unified memory. On Apple Silicon the model lives in the same memory pool as everything else, so a 64 GB Mac Mini runs a 34B model that fits only very tightly, at short context, on a faster 32 GB Mac Mini. Apple refreshed the Mac Mini and Mac Studio lineups on August 25, 2026 (shipping since September 22, 2026), and this guide compares four tiers for running local LLMs on the new hardware — the entry-level Mac Mini M6 as a budget always-on server, the Mac Mini M5 Pro as a more capable server, the MacBook Pro 16" as a portable workstation (M5 Pro or M5 Max), and the Mac Studio (M5 Max or M5 Ultra) as the desktop and extreme-memory options — on the figures that decide a purchase: unified memory, memory bandwidth, tokens-per-second figures where we have them (one small-model test; estimates are labelled), and price. Two caveats: Apple\'s advertised starting prices cover base memory, not the memory local LLMs need — the $899 Mac Mini M6 has 16 GB, the $1,699 Mac Mini M5 Pro has 24 GB, and the $2,499 Mac Studio M5 Max has 36 GB — so the configurations recommended here cost more (a 32 GB M6 is about $1,300, a 64 GB M5 Pro about $2,700, a 128 GB Mac Studio M5 Max about $5,100). And independent testing of the new chips is still thin: one hands-on test measured the M6 and M5 Pro Mac Mini on a small model, and we found no independent 70B measurements for the M5 Max or M5 Ultra, so this guide gives no measured 70B speed for those chips. MacStories and BGR have tested the M5 Ultra on other models. Prices are US list prices at the time of the last update; confirm current Apple Store pricing before buying.',
+      'Most Mac-for-AI advice fixates on the chip name when the number that actually binds the decision is unified memory. On Apple Silicon the model lives in the same memory pool as everything else, so a 64 GB Mac Mini runs a 34B model that a faster 32 GB Mac Mini cannot fit. Apple refreshed the Mac Mini and Mac Studio lineups on August 25, 2026 (shipping since September 22, 2026), and this guide compares four tiers for running local LLMs on the new hardware — the entry-level Mac Mini M6 as a budget always-on server, the Mac Mini M5 Pro as a more capable server, the MacBook Pro 16" as a portable workstation (M5 Pro or M5 Max), and the Mac Studio (M5 Max or M5 Ultra) as the desktop and extreme-memory options — on the figures that decide a purchase: unified memory, memory bandwidth, tokens-per-second figures where we have them (one small-model test; estimates are labelled), and price. Two caveats: Apple\'s advertised starting prices cover base memory, not the memory local LLMs need — the $899 Mac Mini M6 has 16 GB, the $1,699 Mac Mini M5 Pro has 24 GB, and the $2,499 Mac Studio M5 Max has 36 GB — so the configurations recommended here cost more (a 32 GB M6 is about $1,300, a 64 GB M5 Pro about $2,700, a 128 GB Mac Studio M5 Max about $5,100). And independent testing of the new chips is still thin: one hands-on test measured the M6 and M5 Pro Mac Mini on a small model, and we found no independent 70B measurements for the M5 Max or M5 Ultra, so this guide gives no measured 70B speed for those chips. MacStories and BGR have tested the M5 Ultra on other models. Prices are US list prices at the time of the last update; confirm current Apple Store pricing before buying.',
     metaDescription:
       'Mac Mini M6 32GB ~$1,300, M5 Pro 64GB ~$2,700. Mac Studio M5 Max 128GB ~$5,100, M5 Ultra from $5,499. Unified memory, bandwidth and real prices compared.',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-en.webp',
@@ -77,9 +77,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Which Mac should I buy for running local LLMs in 2026?',
         answer:
-          'Buy for unified memory, then bandwidth — and price the memory, not the chip: Apple\'s starting prices cover only base memory. A Mac Mini M6 32 GB (about $1,300; the $899 base has 16 GB) is the budget entry and comfortably covers 7B-14B models — 30B-34B is very tight at short context and 70B does not fit. A Mac Mini M5 Pro 64 GB (about $2,700; the $1,699 base has 24 GB) is the value pick for serious use and runs 34B models silently as an always-on server. A MacBook Pro 16" M5 Pro 64 GB is the portable pick for 34B-70B Q4 work, and the M5 Max 128 GB runs 70B at Q5. A Mac Studio M5 Max (64 GB about $3,500, 128 GB about $5,100) is the desktop pick with twice the Mac Mini M5 Pro\'s bandwidth, and the Mac Studio M5 Ultra (from $5,499 with 96 GB, 256 GB about $9,500, up to 512 GB) is the extreme pick for the largest local models. All of these have shipped since September 22, 2026; the M5 Ultra 512 GB configuration has been orderable since October 28, 2026 (from $22,299).',
+          'Buy for unified memory, then bandwidth — and price the memory, not the chip: Apple\'s starting prices cover only base memory. A Mac Mini M6 32 GB (about $1,300; the $899 base has 16 GB) is the budget entry and covers 7B-14B models — it cannot fit 30B or 70B models. A Mac Mini M5 Pro 64 GB (about $2,700; the $1,699 base has 24 GB) is the value pick for serious use and runs 34B models silently as an always-on server. A MacBook Pro 16" M5 Pro 64 GB is the portable pick for 34B-70B Q4 work, and the M5 Max 128 GB runs 70B at Q5. A Mac Studio M5 Max (64 GB about $3,500, 128 GB about $5,100) is the desktop pick with twice the Mac Mini M5 Pro\'s bandwidth, and the Mac Studio M5 Ultra (from $5,499 with 96 GB, 256 GB about $9,500, up to 512 GB) is the extreme pick for the largest local models. All of these have shipped since September 22, 2026; the M5 Ultra 512 GB configuration has been orderable since October 28, 2026 (from $22,299).',
         bullets: [
-          'Budget: Mac Mini M6 32 GB, about $1,300, comfortable for 7B-14B models (32 GB memory ceiling)',
+          'Budget: Mac Mini M6 32 GB, about $1,300, 7B-14B models only (32 GB memory ceiling)',
           'Value / always-on server: Mac Mini M5 Pro 64 GB, about $2,700, 34B models and tight 70B Q4',
           'Portable: MacBook Pro 16" M5 Pro 64 GB or M5 Max 128 GB (about $5,000+), up to 70B',
           'Desktop: Mac Studio M5 Max 64 GB ~$3,500 or 128 GB ~$5,100; extreme: M5 Ultra from $5,499, up to 512 GB',
@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Unified memory is the binding constraint.** On Apple Silicon the model shares one memory pool with the system — a model that does not fit in unified memory cannot run. Choose the Mac whose memory fits your target model, then optimize for bandwidth and form factor.',
           '**Memory cannot be upgraded after purchase.** Apple Silicon unified memory is soldered. Whatever you buy is permanent — size for the model you will want in two years, not just today.',
-          '**Budget pick: Mac Mini M6 32 GB (about $1,300)** — Apple\'s Aug 25, 2026 refresh entry chip, 170 GB/s bandwidth, 32 GB memory ceiling is comfortable for 7B-14B models; 30B-34B is very tight at short context, and 70B does not fit. The advertised $899 is the 16 GB model.',
+          '**Budget pick: Mac Mini M6 32 GB (about $1,300)** — Apple\'s Aug 25, 2026 refresh entry chip, 170 GB/s bandwidth, 32 GB memory ceiling covers 7B-14B models only; not enough for 30B or 70B. The advertised $899 is the 16 GB model.',
           '**Value / server pick: Mac Mini M5 Pro 64 GB (about $2,700)** — silent, 25-55 W (estimate) under load, ~$26-39/year electricity, and 64 GB runs 34B models and fits 70B Q4 tightly. The advertised $1,699 is the 24 GB model.',
           '**Portable pick: MacBook Pro 16" M5 Pro 64 GB (about $3,000-3,400) or M5 Max 128 GB (about $5,000+)** — 307-614 GB/s bandwidth, runs 70B Q4 to Q5. Can throttle under sustained load (size varies by workload and chassis) — the trade-off for portability.',
           '**Desktop pick: Mac Studio M5 Max 64 GB (~$3,500) or 128 GB (~$5,100)** — 614 GB/s bandwidth runs 70B at Q5 on the 128 GB model. Shipping since September 22, 2026; we found no independent benchmarks yet.',
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**Budget tier (~$1,300):** Mac Mini M6 32 GB — 170 GB/s bandwidth, comfortable for 7B-14B models. The $899 base model has 16 GB.',
+          '**Budget tier (~$1,300):** Mac Mini M6 32 GB — 170 GB/s bandwidth, covers 7B-14B models only. The $899 base model has 16 GB.',
           '**Server tier (~$2,700):** Mac Mini M5 Pro 64 GB — silent, always-on, runs up to 34B and tight 70B Q4. The $1,699 base model has 24 GB.',
           '**Portable tier (~$3,000-5,000+):** MacBook Pro 16" M5 Pro 64 GB / M5 Max 128 GB — runs 70B on the move.',
           '**Desktop tier (~$3,500-5,100):** Mac Studio M5 Max 64 GB / 128 GB — 614 GB/s, runs 70B at Q5 on the 128 GB model.',
@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Editor\'s Choice: Mac Mini M5 Pro 64 GB',
         highlight: true,
         content:
-          '**For most buyers choosing a Mac specifically for local AI, the Mac Mini M5 Pro with 64 GB of unified memory is the pick that balances capability, price, and running cost.** Its 64 GB clears every model up to 34B with context headroom and fits 70B Q4 tightly, it runs silently and draws only 25-55 W (estimate) under inference load, and at about $2,700 (the $1,699 base model has only 24 GB) it is the lowest-priced Mac in this guide that holds a 64 GB model. It also makes an ideal always-on home or office AI server. Step down to the Mac Mini M6 32 GB (about $1,300) only if 7B-14B models genuinely cover your use case — its 32 GB ceiling makes 30B-34B very tight and cannot fit 70B. Step up to a Mac Studio M5 Max 64 GB (about $3,500) if you want twice the memory bandwidth at the same memory size, to the MacBook Pro 16" only if you need portability, to a Mac Studio M5 Max 128 GB (about $5,100) only if you need 70B at higher quality on the desktop, or to a Mac Studio M5 Ultra if you need the largest local models.',
+          '**For most buyers choosing a Mac specifically for local AI, the Mac Mini M5 Pro with 64 GB of unified memory is the pick that balances capability, price, and running cost.** Its 64 GB clears every model up to 34B with context headroom and fits 70B Q4 tightly, it runs silently and draws only 25-55 W (estimate) under inference load, and at about $2,700 (the $1,699 base model has only 24 GB) it is the lowest-priced Mac in this guide that holds a 64 GB model. It also makes an ideal always-on home or office AI server. Step down to the Mac Mini M6 32 GB (about $1,300) only if 7B-14B models genuinely cover your use case — its 32 GB ceiling cannot fit 30B or 70B models. Step up to a Mac Studio M5 Max 64 GB (about $3,500) if you want twice the memory bandwidth at the same memory size, to the MacBook Pro 16" only if you need portability, to a Mac Studio M5 Max 128 GB (about $5,100) only if you need 70B at higher quality on the desktop, or to a Mac Studio M5 Ultra if you need the largest local models.',
         callouts: [
           {
             type: 'note',
@@ -193,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Speed (8B Q4)': '4B test: ~54 tok/s',
             'Speed (70B Q4)': 'cannot fit (32 GB max)',
             'Price (US)': '~$1,300',
-            'Best for': 'Budget entry, comfortable to 14B',
+            'Best for': 'Budget entry, 7B-14B models only',
           },
           {
             'Mac': '[Mac Mini M5 Pro 64 GB](https://www.apple.com/mac-mini/)',
@@ -276,18 +276,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac Mini M6 vs M5 Pro: The Silent Always-On Server',
         content:
-          '**Apple refreshed the Mac Mini on August 25, 2026 with two chips: the M6 (budget) and the M5 Pro (value pick for serious local AI), and both shipped September 22, 2026.** In our view the M5 Pro is the best-value Mac in this guide for an always-on server — near-silent, low-power, and able to run models up to 34B with a tight 70B Q4 fit. The M6 is capable but capped at 32 GB, which rules out 70B models and leaves 30B-34B very tight at short context. The advertised prices ($899 and $1,699) are for the base 16 GB and 24 GB models; the 32 GB M6 costs about $1,300 and the 64 GB M5 Pro about $2,700.',
+          '**Apple refreshed the Mac Mini on August 25, 2026 with two chips: the M6 (budget) and the M5 Pro (value pick for serious local AI), and both shipped September 22, 2026.** In our view the M5 Pro is the best-value Mac in this guide for an always-on server — near-silent, low-power, and able to run models up to 34B with a tight 70B Q4 fit. The M6 is capable but capped at 32 GB, which rules out 30B and 70B models. The advertised prices ($899 and $1,699) are for the base 16 GB and 24 GB models; the 32 GB M6 costs about $1,300 and the 64 GB M5 Pro about $2,700.',
         items: [
-          '**Mac Mini M6 (from $899 with 16 GB; about $1,300 with 32 GB, the maximum):** 12-core CPU, 12-core GPU, dual 16-core Neural Engine, 170 GB/s bandwidth at 24 GB and 32 GB (153 GB/s at 16 GB). Apple states roughly 40% faster CPU performance and up to 4x AI performance versus the outgoing M4 (Apple\'s own claim; the larger gains are in prompt processing, while token generation is bandwidth-bound). Handles 7B-14B models comfortably; 32 GB is a hard ceiling that rules out 70B models and leaves 30B-34B very tight at short context.',
+          '**Mac Mini M6 (from $899 with 16 GB; about $1,300 with 32 GB, the maximum):** 12-core CPU, 12-core GPU, dual 16-core Neural Engine, 170 GB/s bandwidth at 24 GB and 32 GB (153 GB/s at 16 GB). Apple states roughly 40% faster CPU performance and up to 4x AI performance versus the outgoing M4 (Apple\'s own claim; the larger gains are in prompt processing, while token generation is bandwidth-bound). Handles 7B-14B models comfortably; 32 GB is a hard ceiling that rules out 30B and 70B models.',
           '**Mac Mini M5 Pro (from $1,699 with 24 GB; about $2,700 with 64 GB):** the recommended pick. Up to 18-core CPU, 20-core GPU (the 18/20-core model with 64 GB is about $2,900), 307 GB/s bandwidth, Thunderbolt 5. Fits 34B models with headroom and 70B at Q4 tightly. Enough memory to run an LLM, Whisper speech-to-text, and a RAG pipeline at the same time.',
           '**Measured speed:** in one independent hands-on test (Gemma 3 4B in LM Studio, base-memory machines), the M6 generated about 53-54 tokens per second and the M5 Pro about 92-93, with time to first token under half a second on both. The roughly 70% gap tracks the M5 Pro\'s bandwidth advantage. It is a single small-model test, not a 70B result.',
           '**Why buy this Mac:** the M5 Pro is the lowest-cost entry to serious Apple Silicon AI, silent operation, 25-55 W (estimate) power draw (~$26-39/year electricity), and a small footprint that fits in a closet as a server. The M6 undercuts it in price if 7B-14B genuinely covers your use case.',
-          '**Why skip this Mac:** the M6\'s 32 GB ceiling cannot fit a 70B model and leaves a 30B model very tight at short context, and neither Mac Mini is portable. If 70B at real headroom is your target, choose a MacBook Pro or a Mac Studio M5 Max instead.',
+          '**Why skip this Mac:** the M6\'s 32 GB ceiling cannot fit a 30B or 70B model, and neither Mac Mini is portable. If 70B at real headroom is your target, choose a MacBook Pro or a Mac Studio M5 Max instead.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Buy the 64 GB M5 Pro, not the 32 GB M6, if 34B or 70B models are on your roadmap. The extra memory is the difference between being comfortable only up to about 14B models and comfortably running 34B — and Apple Silicon memory cannot be added later.',
+            text: 'Buy the 64 GB M5 Pro, not the 32 GB M6, if 34B or 70B models are on your roadmap. The extra memory is the difference between topping out at 14B models and comfortably running 34B — and Apple Silicon memory cannot be added later.',
           },
           {
             type: 'note',
@@ -429,7 +429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8B models — 8-9 GB:** fit any Mac with 16 GB or more, including the Mac Mini M6. A 32 GB Mac leaves comfortable headroom.',
           '**13-14B models — 11-13 GB:** need 32 GB once macOS and context overhead are counted. Mac Mini M6 (32 GB) and up.',
-          '**34B models — 21-25 GB:** need 64 GB in practice. Mac Mini M5 Pro 64 GB is the value pick here — the M6\'s 32 GB ceiling fits a 34B model only very tightly, at short context.',
+          '**34B models — 21-25 GB:** need 64 GB in practice. Mac Mini M5 Pro 64 GB is the value pick here — the M6\'s 32 GB ceiling cannot fit a 34B model.',
           '**70B models at Q4 — 43+ GB:** need 64 GB minimum, with 64 GB tight once context is added. Mac Mini M5 Pro 64 GB or MacBook Pro 16" M5 Pro 64 GB is the floor.',
           '**70B models at Q5 or concurrent models — 50-70 GB+:** need 128 GB. MacBook Pro 16" M5 Max 128 GB or a Mac Studio M5 Max 128 GB.',
           '**Models larger than a single 70B, or very large MoE models — 100 GB+:** need the Mac Studio M5 Ultra, which reaches up to 512 GB unified memory (the 512 GB configuration has been orderable since October 28, 2026, from $22,299).',
@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Buying for the chip name instead of unified memory.** A faster M5 Max with too little memory cannot fit your model. Confirm the model fits in unified memory with 2-4 GB of headroom first, then compare bandwidth.',
           '**Reading the advertised starting price as the price of the Mac you need.** $899 buys a Mac Mini M6 with 16 GB, $1,699 a Mac Mini M5 Pro with 24 GB, and $2,499 a Mac Studio M5 Max with 36 GB. The 32 GB M6 is about $1,300, the 64 GB M5 Pro about $2,700 and the 128 GB M5 Max about $5,100.',
-          '**Assuming the Mac Mini M6\'s 32 GB is enough for 30B or 70B models.** It is not: 70B does not fit, and 30B-34B fits only very tightly at short context. 32 GB is comfortable up to about 14B models — the M5 Pro (64 GB) is the practical floor for 34B and up.',
+          '**Assuming the Mac Mini M6\'s 32 GB ceiling covers 30B or 70B models.** It does not. 32 GB is a hard limit at roughly 14B models — the M5 Pro (64 GB) is the floor for 34B and up.',
           '**Forgetting that Apple Silicon memory cannot be upgraded.** The memory is soldered. Underbuy and the only fix is a new Mac — size one tier above today\'s need.',
           '**Planning around the 512 GB Mac Studio M5 Ultra without checking the price.** It starts at $22,299 (orderable since October 28, 2026), and the 256 GB configuration is about $9,500.',
           '**Buying a MacBook Pro for a desk-bound 24/7 server.** It can throttle under sustained load. For an always-on server, the Mac Mini M5 Pro or a Mac Studio runs cooler and quieter.',
@@ -533,7 +533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'What is the cheapest Mac that can run local LLMs well?',
-            a: 'For serious use, the Mac Mini M5 Pro with 64 GB, at about $2,700, is the lowest-priced Mac in this guide with 64 GB of unified memory, enough to run local LLMs well. Its 64 GB of unified memory fits every model up to 34B at Q4 quantization and fits 70B Q4 tightly, and it draws only 25-55 W (estimate). For lighter use, the Mac Mini M6 with 32 GB (about $1,300; the $899 base model has only 16 GB) covers 7B-14B models, but its 32 GB ceiling makes 30B-34B very tight at short context and cannot fit 70B — that ceiling is the trade-off for the lower price. Both shipped September 22, 2026.',
+            a: 'For serious use, the Mac Mini M5 Pro with 64 GB, at about $2,700, is the lowest-priced Mac in this guide with 64 GB of unified memory, enough to run local LLMs well. Its 64 GB of unified memory fits every model up to 34B at Q4 quantization and fits 70B Q4 tightly, and it draws only 25-55 W (estimate). For lighter use, the Mac Mini M6 with 32 GB (about $1,300; the $899 base model has only 16 GB) covers 7B-14B models, but its 32 GB ceiling cannot fit 30B or 70B models — that ceiling is the trade-off for the lower price. Both shipped September 22, 2026.',
           },
           {
             q: 'Is the Mac Studio M5 available yet?',
@@ -545,7 +545,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How fast is the Mac Mini M6 for local LLMs?',
-            a: 'In one independent hands-on test, a Mac Mini M6 generated about 53-54 tokens per second on Gemma 3 4B in LM Studio, versus about 92-93 for the Mac Mini M5 Pro, with time to first token under half a second on both. Token generation is limited by memory bandwidth (170 GB/s on the M6 at 32 GB, 307 GB/s on the M5 Pro), so expect the M6 to be noticeably slower on larger models, and its 32 GB ceiling rules out 70B models and leaves 30B-34B very tight at short context. We found no independent 70B measurements for either Mac Mini.',
+            a: 'In one independent hands-on test, a Mac Mini M6 generated about 53-54 tokens per second on Gemma 3 4B in LM Studio, versus about 92-93 for the Mac Mini M5 Pro, with time to first token under half a second on both. Token generation is limited by memory bandwidth (170 GB/s on the M6 at 32 GB, 307 GB/s on the M5 Pro), so expect the M6 to be noticeably slower on larger models, and its 32 GB ceiling rules out 30B and 70B models. We found no independent 70B measurements for either Mac Mini.',
           },
           {
             q: 'What is a good alternative to the Mac Studio for local AI?',
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'El mejor Mac para IA local 2026: Mac Mini vs Mac Studio vs MacBook Pro',
     seoTitle: 'El mejor Mac para IA local 2026: Mini vs Studio vs MBP',
     intro:
-      'La mayoría de los consejos sobre Mac para IA se centran en el nombre del chip, cuando el número que realmente define la decisión es la memoria unificada. En Apple Silicon el modelo vive en el mismo pool de memoria que todo lo demás, por lo que un Mac Mini de 64 GB puede ejecutar un modelo 34B que en un Mac Mini de 32 GB más rápido solo cabe muy justo, con contexto corto. Apple renovó las líneas Mac Mini y Mac Studio el 25 de agosto de 2026 (con envíos desde el 22 de septiembre de 2026), y esta guía compara cuatro niveles para ejecutar LLMs locales en el nuevo hardware — el Mac Mini M6 de entrada como servidor económico siempre activo, el Mac Mini M5 Pro como servidor más capaz, el MacBook Pro 16" como estación de trabajo portátil (M5 Pro o M5 Max), y el Mac Studio (M5 Max o M5 Ultra) como opciones de escritorio y de memoria extrema — en las cifras que deciden una compra: memoria unificada, ancho de banda de memoria, cifras de tokens por segundo donde las tenemos (una prueba con un modelo pequeño; las estimaciones se indican) y precio. Dos advertencias: los precios iniciales anunciados por Apple cubren solo la memoria base, no la memoria que necesitan los LLMs locales — el Mac Mini M6 de $899 tiene 16 GB, el Mac Mini M5 Pro de $1,699 tiene 24 GB y el Mac Studio M5 Max de $2,499 tiene 36 GB — por lo que las configuraciones recomendadas aquí cuestan más (un M6 de 32 GB cuesta unos $1,300, un M5 Pro de 64 GB unos $2,700 y un Mac Studio M5 Max de 128 GB unos $5,100). Y las pruebas independientes de los nuevos chips siguen siendo escasas: una prueba práctica midió el M6 y el M5 Pro del Mac Mini con un modelo pequeño, y no encontramos mediciones independientes de 70B para el M5 Max ni para el M5 Ultra, por lo que esta guía no da ninguna velocidad 70B medida para esos chips. MacStories y BGR han probado el M5 Ultra con otros modelos. Los precios son precios de lista en EE. UU. en el momento de la última actualización; confirma el precio actual en la Apple Store antes de comprar.',
+      'La mayoría de los consejos sobre Mac para IA se centran en el nombre del chip, cuando el número que realmente define la decisión es la memoria unificada. En Apple Silicon el modelo vive en el mismo pool de memoria que todo lo demás, por lo que un Mac Mini de 64 GB puede ejecutar un modelo 34B que un Mac Mini de 32 GB más rápido no puede cargar. Apple renovó las líneas Mac Mini y Mac Studio el 25 de agosto de 2026 (con envíos desde el 22 de septiembre de 2026), y esta guía compara cuatro niveles para ejecutar LLMs locales en el nuevo hardware — el Mac Mini M6 de entrada como servidor económico siempre activo, el Mac Mini M5 Pro como servidor más capaz, el MacBook Pro 16" como estación de trabajo portátil (M5 Pro o M5 Max), y el Mac Studio (M5 Max o M5 Ultra) como opciones de escritorio y de memoria extrema — en las cifras que deciden una compra: memoria unificada, ancho de banda de memoria, cifras de tokens por segundo donde las tenemos (una prueba con un modelo pequeño; las estimaciones se indican) y precio. Dos advertencias: los precios iniciales anunciados por Apple cubren solo la memoria base, no la memoria que necesitan los LLMs locales — el Mac Mini M6 de $899 tiene 16 GB, el Mac Mini M5 Pro de $1,699 tiene 24 GB y el Mac Studio M5 Max de $2,499 tiene 36 GB — por lo que las configuraciones recomendadas aquí cuestan más (un M6 de 32 GB cuesta unos $1,300, un M5 Pro de 64 GB unos $2,700 y un Mac Studio M5 Max de 128 GB unos $5,100). Y las pruebas independientes de los nuevos chips siguen siendo escasas: una prueba práctica midió el M6 y el M5 Pro del Mac Mini con un modelo pequeño, y no encontramos mediciones independientes de 70B para el M5 Max ni para el M5 Ultra, por lo que esta guía no da ninguna velocidad 70B medida para esos chips. MacStories y BGR han probado el M5 Ultra con otros modelos. Los precios son precios de lista en EE. UU. en el momento de la última actualización; confirma el precio actual en la Apple Store antes de comprar.',
     metaDescription:
       'Mac Mini M6 32GB ~$1,300, M5 Pro 64GB ~$2,700. Mac Studio M5 Max 128GB ~$5,100, M5 Ultra desde $5,499. Memoria unificada, ancho de banda y precios reales comparados.',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-es.webp',
@@ -651,9 +651,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Qué Mac debo comprar para ejecutar LLMs locales en 2026?',
         answer:
-          'Compra por memoria unificada, luego por ancho de banda — y fija el precio de la memoria, no del chip: los precios iniciales de Apple cubren solo la memoria base. Un Mac Mini M6 de 32 GB (unos $1,300; el modelo base de $899 tiene 16 GB) es la entrada económica y cubre con holgura modelos 7B-14B — 30B-34B queda muy justo con contexto corto y 70B no cabe. Un Mac Mini M5 Pro de 64 GB (unos $2,700; el modelo base de $1,699 tiene 24 GB) es la opción con mejor relación precio-prestaciones para uso serio y ejecuta modelos 34B silenciosamente como servidor siempre activo. Un MacBook Pro 16" M5 Pro de 64 GB es la opción portátil para 34B-70B Q4, y el M5 Max de 128 GB ejecuta 70B en Q5. Un Mac Studio M5 Max (64 GB unos $3,500, 128 GB unos $5,100) es la opción de escritorio con el doble de ancho de banda que el Mac Mini M5 Pro, y el Mac Studio M5 Ultra (desde $5,499 con 96 GB, 256 GB unos $9,500, hasta 512 GB) es la opción extrema para los modelos locales más grandes. Todos se envían desde el 22 de septiembre de 2026; la configuración M5 Ultra de 512 GB se puede pedir desde el 28 de octubre de 2026 (desde $22,299).',
+          'Compra por memoria unificada, luego por ancho de banda — y fija el precio de la memoria, no del chip: los precios iniciales de Apple cubren solo la memoria base. Un Mac Mini M6 de 32 GB (unos $1,300; el modelo base de $899 tiene 16 GB) es la entrada económica y cubre modelos 7B-14B — no puede cargar modelos 30B ni 70B. Un Mac Mini M5 Pro de 64 GB (unos $2,700; el modelo base de $1,699 tiene 24 GB) es la opción con mejor relación precio-prestaciones para uso serio y ejecuta modelos 34B silenciosamente como servidor siempre activo. Un MacBook Pro 16" M5 Pro de 64 GB es la opción portátil para 34B-70B Q4, y el M5 Max de 128 GB ejecuta 70B en Q5. Un Mac Studio M5 Max (64 GB unos $3,500, 128 GB unos $5,100) es la opción de escritorio con el doble de ancho de banda que el Mac Mini M5 Pro, y el Mac Studio M5 Ultra (desde $5,499 con 96 GB, 256 GB unos $9,500, hasta 512 GB) es la opción extrema para los modelos locales más grandes. Todos se envían desde el 22 de septiembre de 2026; la configuración M5 Ultra de 512 GB se puede pedir desde el 28 de octubre de 2026 (desde $22,299).',
         bullets: [
-          'Económico: Mac Mini M6 32 GB, unos $1,300, holgado con modelos 7B-14B (techo de 32 GB de memoria)',
+          'Económico: Mac Mini M6 32 GB, unos $1,300, solo modelos 7B-14B (techo de 32 GB de memoria)',
           'Valor / servidor siempre activo: Mac Mini M5 Pro 64 GB, unos $2,700, modelos 34B y 70B Q4 ajustado',
           'Portátil: MacBook Pro 16" M5 Pro 64 GB o M5 Max 128 GB (unos $5,000+), hasta 70B',
           'Escritorio: Mac Studio M5 Max 64 GB ~$3,500 o 128 GB ~$5,100; extremo: M5 Ultra desde $5,499, hasta 512 GB',
@@ -688,7 +688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**La memoria unificada es la restricción determinante.** En Apple Silicon el modelo comparte un único pool de memoria con el sistema — un modelo que no cabe en la memoria unificada no puede ejecutarse. Elige el Mac cuya memoria se ajuste a tu modelo objetivo, luego optimiza el ancho de banda y el factor de forma.',
           '**La memoria no se puede actualizar después de la compra.** La memoria unificada de Apple Silicon está soldada. Lo que compras es permanente — dimensiona para el modelo que querrás en dos años, no solo para hoy.',
-          '**Opción económica: Mac Mini M6 32 GB (unos $1,300)** — chip de entrada de la renovación de Apple del 25 de agosto de 2026, 170 GB/s de ancho de banda, techo de 32 GB de memoria, holgado para modelos 7B-14B; 30B-34B queda muy justo con contexto corto y 70B no cabe. Los $899 anunciados corresponden al modelo de 16 GB.',
+          '**Opción económica: Mac Mini M6 32 GB (unos $1,300)** — chip de entrada de la renovación de Apple del 25 de agosto de 2026, 170 GB/s de ancho de banda, techo de 32 GB de memoria que cubre solo modelos 7B-14B; no alcanza para 30B ni 70B. Los $899 anunciados corresponden al modelo de 16 GB.',
           '**Mejor relación precio-prestaciones / servidor: Mac Mini M5 Pro 64 GB (unos $2,700)** — silencioso, 25-55 W (estimación) bajo carga, ~$26-39/año en electricidad, y 64 GB ejecutan modelos 34B y ajustan 70B Q4. Los $1,699 anunciados corresponden al modelo de 24 GB.',
           '**Opción portátil: MacBook Pro 16" M5 Pro 64 GB (unos $3,000-3,400) o M5 Max 128 GB (unos $5,000+)** — 307-614 GB/s de ancho de banda, ejecuta 70B de Q4 a Q5. Puede reducir su rendimiento bajo carga sostenida (el alcance varía según la carga y el chasis) a cambio de portabilidad.',
           '**Opción de escritorio: Mac Studio M5 Max 64 GB (~$3,500) o 128 GB (~$5,100)** — 614 GB/s de ancho de banda ejecuta 70B en Q5 con el modelo de 128 GB. Se envía desde el 22 de septiembre de 2026; aún no encontramos benchmarks independientes.',
@@ -703,7 +703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Nivel económico (~$1,300):** Mac Mini M6 32 GB — 170 GB/s de ancho de banda, holgado con modelos 7B-14B. El modelo base de $899 tiene 16 GB.',
+          '**Nivel económico (~$1,300):** Mac Mini M6 32 GB — 170 GB/s de ancho de banda, cubre solo modelos 7B-14B. El modelo base de $899 tiene 16 GB.',
           '**Nivel servidor (~$2,700):** Mac Mini M5 Pro 64 GB — silencioso, siempre activo, ejecuta hasta 34B y 70B Q4 ajustado. El modelo base de $1,699 tiene 24 GB.',
           '**Nivel portátil (~$3,000-5,000+):** MacBook Pro 16" M5 Pro 64 GB / M5 Max 128 GB — ejecuta 70B en movimiento.',
           '**Nivel escritorio (~$3,500-5,100):** Mac Studio M5 Max 64 GB / 128 GB — 614 GB/s, ejecuta 70B en Q5 con el modelo de 128 GB.',
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Elección del editor: Mac Mini M5 Pro 64 GB',
         highlight: true,
         content:
-          '**Para la mayoría de los compradores que eligen un Mac específicamente para IA local, el Mac Mini M5 Pro con 64 GB de memoria unificada es la opción que equilibra capacidad, precio y costo operativo.** Sus 64 GB acomodan todos los modelos hasta 34B con margen de contexto y ajustan 70B Q4, funciona en silencio y consume solo 25-55 W (estimación) bajo carga de inferencia, y a unos $2,700 (el modelo base de $1,699 tiene solo 24 GB) es el Mac de menor precio de esta guía que alberga un modelo de 64 GB. También es un servidor de IA siempre activo ideal para el hogar o la oficina. Baja al Mac Mini M6 de 32 GB (unos $1,300) solo si los modelos 7B-14B cubren de verdad tu caso de uso — su techo de 32 GB deja 30B-34B muy justo y no admite modelos 70B. Sube a un Mac Studio M5 Max de 64 GB (unos $3,500) si quieres el doble de ancho de banda con la misma memoria, al MacBook Pro 16" solo si necesitas portabilidad, a un Mac Studio M5 Max de 128 GB (unos $5,100) solo si necesitas 70B con mayor calidad en el escritorio, o a un Mac Studio M5 Ultra si necesitas los modelos locales más grandes.',
+          '**Para la mayoría de los compradores que eligen un Mac específicamente para IA local, el Mac Mini M5 Pro con 64 GB de memoria unificada es la opción que equilibra capacidad, precio y costo operativo.** Sus 64 GB acomodan todos los modelos hasta 34B con margen de contexto y ajustan 70B Q4, funciona en silencio y consume solo 25-55 W (estimación) bajo carga de inferencia, y a unos $2,700 (el modelo base de $1,699 tiene solo 24 GB) es el Mac de menor precio de esta guía que alberga un modelo de 64 GB. También es un servidor de IA siempre activo ideal para el hogar o la oficina. Baja al Mac Mini M6 de 32 GB (unos $1,300) solo si los modelos 7B-14B cubren de verdad tu caso de uso — su techo de 32 GB no admite modelos 30B ni 70B. Sube a un Mac Studio M5 Max de 64 GB (unos $3,500) si quieres el doble de ancho de banda con la misma memoria, al MacBook Pro 16" solo si necesitas portabilidad, a un Mac Studio M5 Max de 128 GB (unos $5,100) solo si necesitas 70B con mayor calidad en el escritorio, o a un Mac Studio M5 Ultra si necesitas los modelos locales más grandes.',
         callouts: [
           {
             type: 'note',
@@ -767,7 +767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Velocidad (8B Q4)': 'prueba 4B: ~54 tok/s',
             'Velocidad (70B Q4)': 'no cabe (máx. 32 GB)',
             'Precio (EE. UU.)': '~$1,300',
-            'Ideal para': 'Entrada económica, holgado hasta 14B',
+            'Ideal para': 'Entrada económica, solo modelos 7B-14B',
           },
           {
             'Mac': '[Mac Mini M5 Pro 64 GB](https://www.apple.com/mac-mini/)',
@@ -850,18 +850,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac Mini M6 vs M5 Pro: El servidor siempre activo y silencioso',
         content:
-          '**Apple renovó el Mac Mini el 25 de agosto de 2026 con dos chips: el M6 (económico) y el M5 Pro (opción recomendada para IA local seria), y ambos se enviaron el 22 de septiembre de 2026.** En nuestra opinión, el M5 Pro es el Mac con mejor relación calidad-precio de esta guía para un servidor siempre activo — casi silencioso, de bajo consumo y capaz de ejecutar modelos de hasta 34B con 70B Q4 ajustado. El M6 es capaz pero limitado a 32 GB, lo que descarta modelos 70B y deja 30B-34B muy justo con contexto corto. Los precios anunciados ($899 y $1,699) corresponden a los modelos base de 16 GB y 24 GB; el M6 de 32 GB cuesta unos $1,300 y el M5 Pro de 64 GB unos $2,700.',
+          '**Apple renovó el Mac Mini el 25 de agosto de 2026 con dos chips: el M6 (económico) y el M5 Pro (opción recomendada para IA local seria), y ambos se enviaron el 22 de septiembre de 2026.** En nuestra opinión, el M5 Pro es el Mac con mejor relación calidad-precio de esta guía para un servidor siempre activo — casi silencioso, de bajo consumo y capaz de ejecutar modelos de hasta 34B con 70B Q4 ajustado. El M6 es capaz pero limitado a 32 GB, lo que descarta modelos 30B y 70B. Los precios anunciados ($899 y $1,699) corresponden a los modelos base de 16 GB y 24 GB; el M6 de 32 GB cuesta unos $1,300 y el M5 Pro de 64 GB unos $2,700.',
         items: [
-          '**Mac Mini M6 (desde $899 con 16 GB; unos $1,300 con 32 GB, el máximo):** CPU de 12 núcleos, GPU de 12 núcleos, motor neuronal dual de 16 núcleos, 170 GB/s de ancho de banda con 24 GB y 32 GB (153 GB/s con 16 GB). Apple indica aproximadamente un 40% más de rendimiento de CPU y hasta 4 veces más rendimiento de IA frente al M4 saliente (cifra propia de Apple; las mayores mejoras están en el procesamiento del prompt, mientras que la generación de tokens está limitada por el ancho de banda). Maneja cómodamente modelos 7B-14B; 32 GB es un techo estricto que descarta modelos 70B y deja 30B-34B muy justo con contexto corto.',
+          '**Mac Mini M6 (desde $899 con 16 GB; unos $1,300 con 32 GB, el máximo):** CPU de 12 núcleos, GPU de 12 núcleos, motor neuronal dual de 16 núcleos, 170 GB/s de ancho de banda con 24 GB y 32 GB (153 GB/s con 16 GB). Apple indica aproximadamente un 40% más de rendimiento de CPU y hasta 4 veces más rendimiento de IA frente al M4 saliente (cifra propia de Apple; las mayores mejoras están en el procesamiento del prompt, mientras que la generación de tokens está limitada por el ancho de banda). Maneja cómodamente modelos 7B-14B; 32 GB es un techo estricto que descarta modelos 30B y 70B.',
           '**Mac Mini M5 Pro (desde $1,699 con 24 GB; unos $2,700 con 64 GB):** la opción recomendada. CPU de hasta 18 núcleos, GPU de 20 núcleos (el modelo de 18/20 núcleos con 64 GB cuesta unos $2,900), 307 GB/s de ancho de banda, Thunderbolt 5. Acomoda modelos 34B con margen y ajusta 70B en Q4. Memoria suficiente para ejecutar un LLM, transcripción de voz con Whisper y un pipeline RAG al mismo tiempo.',
           '**Velocidad medida:** en una prueba práctica independiente (Gemma 3 4B en LM Studio, equipos con memoria base), el M6 generó unos 53-54 tokens por segundo y el M5 Pro unos 92-93, con un tiempo hasta el primer token inferior a medio segundo en ambos. La diferencia de aproximadamente el 70% sigue la ventaja de ancho de banda del M5 Pro. Es una única prueba con un modelo pequeño, no un resultado con 70B.',
           '**Por qué comprar este Mac:** el M5 Pro es la entrada más económica a la IA seria en Apple Silicon, operación silenciosa, consumo de 25-55 W (estimación) (~$26-39/año en electricidad), y un tamaño reducido que cabe en un armario como servidor. El M6 lo supera en precio si 7B-14B cubre de verdad tu caso de uso.',
-          '**Por qué descartarlo:** el techo de 32 GB del M6 no admite un modelo 70B y deja un modelo 30B muy justo con contexto corto, y ningún Mac Mini es portátil. Si 70B con margen real es tu objetivo, elige un MacBook Pro o un Mac Studio M5 Max en su lugar.',
+          '**Por qué descartarlo:** el techo de 32 GB del M6 no admite un modelo 30B ni 70B, y ningún Mac Mini es portátil. Si 70B con margen real es tu objetivo, elige un MacBook Pro o un Mac Studio M5 Max en su lugar.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Compra el M5 Pro de 64 GB, no el M6 de 32 GB, si tienes previsto usar modelos 34B o 70B. La memoria adicional es la diferencia entre ir holgado solo hasta unos 14B y ejecutar cómodamente modelos 34B — y la memoria de Apple Silicon no se puede añadir después.',
+            text: 'Compra el M5 Pro de 64 GB, no el M6 de 32 GB, si tienes previsto usar modelos 34B o 70B. La memoria adicional es la diferencia entre quedarte en modelos 14B y ejecutar cómodamente modelos 34B — y la memoria de Apple Silicon no se puede añadir después.',
           },
           {
             type: 'note',
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modelos 8B — 8-9 GB:** caben en cualquier Mac con 16 GB o más, incluido el Mac Mini M6. Un Mac de 32 GB deja un margen cómodo.',
           '**Modelos 13-14B — 11-13 GB:** necesitan 32 GB una vez contados macOS y el overhead de contexto. Mac Mini M6 (32 GB) en adelante.',
-          '**Modelos 34B — 21-25 GB:** necesitan 64 GB en la práctica. El Mac Mini M5 Pro de 64 GB es la opción con mejor relación precio-prestaciones aquí — en el techo de 32 GB del M6 un modelo 34B solo cabe muy justo, con contexto corto.',
+          '**Modelos 34B — 21-25 GB:** necesitan 64 GB en la práctica. El Mac Mini M5 Pro de 64 GB es la opción con mejor relación precio-prestaciones aquí — el techo de 32 GB del M6 no admite un modelo 34B.',
           '**Modelos 70B en Q4 — 43+ GB:** necesitan 64 GB como mínimo, y con el contexto añadido los 64 GB quedan ajustados. El Mac Mini M5 Pro de 64 GB o el MacBook Pro 16" M5 Pro de 64 GB son el piso.',
           '**Modelos 70B en Q5 o modelos concurrentes — 50-70 GB+:** necesitan 128 GB. MacBook Pro 16" M5 Max de 128 GB o un Mac Studio M5 Max de 128 GB.',
           '**Modelos más grandes que un solo 70B, o modelos MoE muy grandes — 100 GB+:** necesitan el Mac Studio M5 Ultra, que alcanza hasta 512 GB de memoria unificada (la configuración de 512 GB se puede pedir desde el 28 de octubre de 2026, desde $22,299).',
@@ -1079,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Comprar por el nombre del chip en lugar de la memoria unificada.** Un M5 Max más rápido con poca memoria no puede cargar tu modelo. Confirma primero que el modelo cabe en la memoria unificada con 2-4 GB de margen, luego compara el ancho de banda.',
           '**Leer el precio inicial anunciado como el precio del Mac que necesitas.** $899 compra un Mac Mini M6 con 16 GB, $1,699 un Mac Mini M5 Pro con 24 GB y $2,499 un Mac Studio M5 Max con 36 GB. El M6 de 32 GB cuesta unos $1,300, el M5 Pro de 64 GB unos $2,700 y el M5 Max de 128 GB unos $5,100.',
-          '**Asumir que los 32 GB del Mac Mini M6 bastan para modelos 30B o 70B.** No es así: 70B no cabe y 30B-34B solo entra muy justo con contexto corto. 32 GB van holgados hasta unos 14B — el M5 Pro (64 GB) es el piso práctico para 34B en adelante.',
+          '**Asumir que el techo de 32 GB del Mac Mini M6 cubre modelos 30B o 70B.** No es así. 32 GB es un límite estricto en torno a los modelos 14B — el M5 Pro (64 GB) es el piso para 34B en adelante.',
           '**Olvidar que la memoria de Apple Silicon no se puede actualizar.** La memoria está soldada. Comprar con poca memoria y la única solución es un Mac nuevo — dimensiona un nivel por encima de tu necesidad actual.',
           '**Planificar en torno al Mac Studio M5 Ultra de 512 GB sin comprobar el precio.** Parte de $22,299 (se puede pedir desde el 28 de octubre de 2026), y la configuración de 256 GB cuesta unos $9,500.',
           '**Comprar un MacBook Pro para un servidor fijo en escritorio 24/7.** Puede reducir su rendimiento bajo carga sostenida. Para un servidor siempre activo, el Mac Mini M5 Pro o un Mac Studio funciona más frío y silencioso.',
@@ -1107,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuál es el Mac más económico que puede ejecutar LLMs locales correctamente?',
-            a: 'Para uso serio, el Mac Mini M5 Pro con 64 GB, a unos $2,700, es el Mac de menor precio de esta guía con 64 GB de memoria unificada, suficiente para ejecutar bien LLMs locales. Sus 64 GB de memoria unificada acomodan todos los modelos de hasta 34B con cuantización Q4 y ajustan 70B Q4, y consume solo 25-55 W (estimación). Para uso más ligero, el Mac Mini M6 con 32 GB (unos $1,300; el modelo base de $899 tiene solo 16 GB) cubre modelos 7B-14B, pero su techo de 32 GB deja 30B-34B muy justo con contexto corto y no admite modelos 70B — esa es la contrapartida por el precio menor. Ambos se enviaron el 22 de septiembre de 2026.',
+            a: 'Para uso serio, el Mac Mini M5 Pro con 64 GB, a unos $2,700, es el Mac de menor precio de esta guía con 64 GB de memoria unificada, suficiente para ejecutar bien LLMs locales. Sus 64 GB de memoria unificada acomodan todos los modelos de hasta 34B con cuantización Q4 y ajustan 70B Q4, y consume solo 25-55 W (estimación). Para uso más ligero, el Mac Mini M6 con 32 GB (unos $1,300; el modelo base de $899 tiene solo 16 GB) cubre modelos 7B-14B, pero su techo de 32 GB no admite modelos 30B ni 70B — esa es la contrapartida por el precio menor. Ambos se enviaron el 22 de septiembre de 2026.',
           },
           {
             q: '¿Ya está disponible el Mac Studio M5?',
@@ -1119,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué tan rápido es el Mac Mini M6 para LLMs locales?',
-            a: 'En una prueba práctica independiente, un Mac Mini M6 generó unos 53-54 tokens por segundo con Gemma 3 4B en LM Studio, frente a unos 92-93 del Mac Mini M5 Pro, con un tiempo hasta el primer token inferior a medio segundo en ambos. La generación de tokens está limitada por el ancho de banda de memoria (170 GB/s en el M6 con 32 GB, 307 GB/s en el M5 Pro), así que espera que el M6 sea notablemente más lento con modelos más grandes, y su techo de 32 GB descarta modelos 70B y deja 30B-34B muy justo con contexto corto. No encontramos mediciones independientes de 70B para ninguno de los dos Mac Mini.',
+            a: 'En una prueba práctica independiente, un Mac Mini M6 generó unos 53-54 tokens por segundo con Gemma 3 4B en LM Studio, frente a unos 92-93 del Mac Mini M5 Pro, con un tiempo hasta el primer token inferior a medio segundo en ambos. La generación de tokens está limitada por el ancho de banda de memoria (170 GB/s en el M6 con 32 GB, 307 GB/s en el M5 Pro), así que espera que el M6 sea notablemente más lento con modelos más grandes, y su techo de 32 GB descarta modelos 30B y 70B. No encontramos mediciones independientes de 70B para ninguno de los dos Mac Mini.',
           },
           {
             q: '¿Cuál es una buena alternativa al Mac Studio para IA local?',
@@ -1193,7 +1193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Bester Mac für lokale KI 2026: Mac Mini vs. Mac Studio vs. MacBook Pro',
     seoTitle: 'Bester Mac für lokale KI 2026: Mini vs. Studio vs. MBP',
     intro:
-      'Die meisten Mac-für-KI-Empfehlungen fixieren sich auf den Chipnamen, dabei ist die Zahl, die die Entscheidung tatsächlich bindet, der Unified Memory. Auf Apple Silicon liegt das Modell im selben Speicherpool wie alles andere — ein Mac Mini mit 64 GB führt daher ein 34B-Modell aus, das in einen Mac Mini mit 32 GB nur sehr knapp und mit kurzem Kontext passt. Apple hat die Mac-Mini- und Mac-Studio-Reihe am 25. August 2026 aufgefrischt (Auslieferung seit dem 22. September 2026), und dieser Leitfaden vergleicht vier Klassen für den Betrieb lokaler LLMs auf der neuen Hardware — den Einstiegs-Mac-Mini-M6 als günstigen Server, den Mac Mini M5 Pro als leistungsfähigeren Server, das MacBook Pro 16" als portable Workstation (M5 Pro oder M5 Max) und den Mac Studio (M5 Max oder M5 Ultra) als Desktop- und Extrem-Speicher-Option — anhand der Kennzahlen, die einen Kauf entscheiden: Unified Memory, Speicherbandbreite, Token-pro-Sekunde-Werte, soweit vorhanden (ein Test mit kleinem Modell; Schätzwerte sind gekennzeichnet), und Preis. Zwei Hinweise: Apples beworbene Einstiegspreise gelten nur für den Basisspeicher, nicht für den Speicher, den lokale LLMs brauchen — der Mac Mini M6 für 899 $ hat 16 GB, der Mac Mini M5 Pro für 1.699 $ hat 24 GB, und der Mac Studio M5 Max für 2.499 $ hat 36 GB —, daher kosten die hier empfohlenen Konfigurationen mehr (ein M6 mit 32 GB etwa 1.300 $, ein M5 Pro mit 64 GB etwa 2.700 $, ein Mac Studio M5 Max mit 128 GB etwa 5.100 $). Und unabhängige Tests der neuen Chips sind weiterhin dünn gesät: Ein Hands-on-Test hat den M6 und den M5 Pro im Mac Mini mit einem kleinen Modell gemessen, und für den M5 Max und den M5 Ultra haben wir keine unabhängigen 70B-Messungen gefunden; dieser Leitfaden nennt daher keine gemessene 70B-Geschwindigkeit für diese Chips. MacStories und BGR haben den M5 Ultra mit anderen Modellen getestet. Die Preise sind US-Listenpreise zum Zeitpunkt der letzten Aktualisierung; prüfen Sie vor dem Kauf den aktuellen Apple-Store-Preis.',
+      'Die meisten Mac-für-KI-Empfehlungen fixieren sich auf den Chipnamen, dabei ist die Zahl, die die Entscheidung tatsächlich bindet, der Unified Memory. Auf Apple Silicon liegt das Modell im selben Speicherpool wie alles andere — ein Mac Mini mit 64 GB führt daher ein 34B-Modell aus, das in einen Mac Mini mit 32 GB schlicht nicht passt. Apple hat die Mac-Mini- und Mac-Studio-Reihe am 25. August 2026 aufgefrischt (Auslieferung seit dem 22. September 2026), und dieser Leitfaden vergleicht vier Klassen für den Betrieb lokaler LLMs auf der neuen Hardware — den Einstiegs-Mac-Mini-M6 als günstigen Server, den Mac Mini M5 Pro als leistungsfähigeren Server, das MacBook Pro 16" als portable Workstation (M5 Pro oder M5 Max) und den Mac Studio (M5 Max oder M5 Ultra) als Desktop- und Extrem-Speicher-Option — anhand der Kennzahlen, die einen Kauf entscheiden: Unified Memory, Speicherbandbreite, Token-pro-Sekunde-Werte, soweit vorhanden (ein Test mit kleinem Modell; Schätzwerte sind gekennzeichnet), und Preis. Zwei Hinweise: Apples beworbene Einstiegspreise gelten nur für den Basisspeicher, nicht für den Speicher, den lokale LLMs brauchen — der Mac Mini M6 für 899 $ hat 16 GB, der Mac Mini M5 Pro für 1.699 $ hat 24 GB, und der Mac Studio M5 Max für 2.499 $ hat 36 GB —, daher kosten die hier empfohlenen Konfigurationen mehr (ein M6 mit 32 GB etwa 1.300 $, ein M5 Pro mit 64 GB etwa 2.700 $, ein Mac Studio M5 Max mit 128 GB etwa 5.100 $). Und unabhängige Tests der neuen Chips sind weiterhin dünn gesät: Ein Hands-on-Test hat den M6 und den M5 Pro im Mac Mini mit einem kleinen Modell gemessen, und für den M5 Max und den M5 Ultra haben wir keine unabhängigen 70B-Messungen gefunden; dieser Leitfaden nennt daher keine gemessene 70B-Geschwindigkeit für diese Chips. MacStories und BGR haben den M5 Ultra mit anderen Modellen getestet. Die Preise sind US-Listenpreise zum Zeitpunkt der letzten Aktualisierung; prüfen Sie vor dem Kauf den aktuellen Apple-Store-Preis.',
     metaDescription:
       'Mac Mini M6 32GB ca. 1.300 $, M5 Pro 64GB ca. 2.700 $. Mac Studio M5 Max 128GB ca. 5.100 $, M5 Ultra ab 5.499 $. Speicher, Bandbreite, echte Preise.',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-de.webp',
@@ -1240,9 +1240,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Welchen Mac sollte ich 2026 für den Betrieb lokaler LLMs kaufen?',
         answer:
-          'Kaufen Sie nach Unified Memory, dann nach Bandbreite — und bewerten Sie den Preis des Speichers, nicht des Chips: Apples Einstiegspreise gelten nur für den Basisspeicher. Ein Mac Mini M6 mit 32 GB (ca. 1.300 $; das Basismodell für 899 $ hat 16 GB) ist der günstige Einstieg und deckt 7B-14B-Modelle komfortabel ab — 30B-34B wird mit kurzem Kontext sehr knapp, 70B passt nicht. Ein Mac Mini M5 Pro mit 64 GB (ca. 2.700 $; das Basismodell für 1.699 $ hat 24 GB) ist die Preis-Leistungs-Empfehlung für ernsthaften Einsatz und führt 34B-Modelle lautlos als Always-on-Server aus. Ein MacBook Pro 16" M5 Pro mit 64 GB ist die portable Wahl für 34B-70B Q4, und der M5 Max mit 128 GB führt 70B bei Q5 aus. Ein Mac Studio M5 Max (64 GB ca. 3.500 $, 128 GB ca. 5.100 $) ist die Desktop-Wahl mit der doppelten Bandbreite des Mac Mini M5 Pro, und der Mac Studio M5 Ultra (ab 5.499 $ mit 96 GB, 256 GB ca. 9.500 $, bis 512 GB) ist die Extrem-Wahl für die größten lokalen Modelle. Alle diese Modelle werden seit dem 22. September 2026 ausgeliefert; die M5-Ultra-Konfiguration mit 512 GB ist seit dem 28. Oktober 2026 bestellbar (ab 22.299 $).',
+          'Kaufen Sie nach Unified Memory, dann nach Bandbreite — und bewerten Sie den Preis des Speichers, nicht des Chips: Apples Einstiegspreise gelten nur für den Basisspeicher. Ein Mac Mini M6 mit 32 GB (ca. 1.300 $; das Basismodell für 899 $ hat 16 GB) ist der günstige Einstieg und deckt 7B-14B-Modelle ab — 30B- oder 70B-Modelle passen nicht hinein. Ein Mac Mini M5 Pro mit 64 GB (ca. 2.700 $; das Basismodell für 1.699 $ hat 24 GB) ist die Preis-Leistungs-Empfehlung für ernsthaften Einsatz und führt 34B-Modelle lautlos als Always-on-Server aus. Ein MacBook Pro 16" M5 Pro mit 64 GB ist die portable Wahl für 34B-70B Q4, und der M5 Max mit 128 GB führt 70B bei Q5 aus. Ein Mac Studio M5 Max (64 GB ca. 3.500 $, 128 GB ca. 5.100 $) ist die Desktop-Wahl mit der doppelten Bandbreite des Mac Mini M5 Pro, und der Mac Studio M5 Ultra (ab 5.499 $ mit 96 GB, 256 GB ca. 9.500 $, bis 512 GB) ist die Extrem-Wahl für die größten lokalen Modelle. Alle diese Modelle werden seit dem 22. September 2026 ausgeliefert; die M5-Ultra-Konfiguration mit 512 GB ist seit dem 28. Oktober 2026 bestellbar (ab 22.299 $).',
         bullets: [
-          'Günstig: Mac Mini M6 32 GB, ca. 1.300 $, komfortabel für 7B-14B-Modelle (32-GB-Speichergrenze)',
+          'Günstig: Mac Mini M6 32 GB, ca. 1.300 $, nur 7B-14B-Modelle (32-GB-Speichergrenze)',
           'Preis-Leistung / Always-on-Server: Mac Mini M5 Pro 64 GB, ca. 2.700 $, 34B-Modelle und knappes 70B Q4',
           'Portabel: MacBook Pro 16" M5 Pro 64 GB oder M5 Max 128 GB (ca. 5.000 $ und mehr), bis 70B',
           'Desktop: Mac Studio M5 Max 64 GB ca. 3.500 $ oder 128 GB ca. 5.100 $; extrem: M5 Ultra ab 5.499 $, bis 512 GB',
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Unified Memory ist die bindende Beschränkung.** Auf Apple Silicon teilt sich das Modell einen einzigen Speicherpool mit dem System — ein Modell, das nicht in den Unified Memory passt, lässt sich nicht ausführen. Wählen Sie den Mac, dessen Speicher zu Ihrem Zielmodell passt, und optimieren Sie erst danach auf Bandbreite und Bauform.',
           '**Der Speicher lässt sich nach dem Kauf nicht aufrüsten.** Der Unified Memory von Apple Silicon ist verlötet. Was Sie kaufen, ist endgültig — dimensionieren Sie für das Modell, das Sie in zwei Jahren ausführen wollen, nicht nur für heute.',
-          '**Günstige Empfehlung: Mac Mini M6 32 GB (ca. 1.300 $)** — Einstiegschip der Apple-Auffrischung vom 25. August 2026, 170 GB/s Bandbreite, 32-GB-Speichergrenze: komfortabel für 7B-14B-Modelle; 30B-34B wird mit kurzem Kontext sehr knapp, 70B passt nicht. Die beworbenen 899 $ gelten für das Modell mit 16 GB.',
+          '**Günstige Empfehlung: Mac Mini M6 32 GB (ca. 1.300 $)** — Einstiegschip der Apple-Auffrischung vom 25. August 2026, 170 GB/s Bandbreite, 32-GB-Speichergrenze deckt nur 7B-14B-Modelle ab; nicht ausreichend für 30B oder 70B. Die beworbenen 899 $ gelten für das Modell mit 16 GB.',
           '**Preis-Leistungs- / Server-Empfehlung: Mac Mini M5 Pro 64 GB (ca. 2.700 $)** — lautlos, 25-55 W (Schätzung) unter Last, rund 26-39 $ Strom pro Jahr (Schätzung zu 0,15 $/kWh bei leichter bis gemischter Nutzung; Ihr Tarif kann abweichen), und 64 GB führen 34B-Modelle aus und fassen 70B Q4 knapp. Die beworbenen 1.699 $ gelten für das Modell mit 24 GB.',
           '**Portable Empfehlung: MacBook Pro 16" M5 Pro 64 GB (ca. 3.000-3.400 $) oder M5 Max 128 GB (ca. 5.000 $ und mehr)** — 307-614 GB/s Bandbreite, führt 70B von Q4 bis Q5 aus. Kann unter Dauerlast drosseln (das Ausmaß hängt von Workload und Gehäuse ab) — der Preis für die Portabilität.',
           '**Desktop-Empfehlung: Mac Studio M5 Max 64 GB (ca. 3.500 $) oder 128 GB (ca. 5.100 $)** — 614 GB/s Bandbreite führen 70B bei Q5 auf dem Modell mit 128 GB aus. Wird seit dem 22. September 2026 ausgeliefert; wir haben noch keine unabhängigen Benchmarks gefunden.',
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Kurzfakten',
         items: [
-          '**Günstige Klasse (ca. 1.300 $):** Mac Mini M6 32 GB — 170 GB/s Bandbreite, komfortabel für 7B-14B-Modelle. Das Basismodell für 899 $ hat 16 GB.',
+          '**Günstige Klasse (ca. 1.300 $):** Mac Mini M6 32 GB — 170 GB/s Bandbreite, deckt nur 7B-14B-Modelle ab. Das Basismodell für 899 $ hat 16 GB.',
           '**Server-Klasse (ca. 2.700 $):** Mac Mini M5 Pro 64 GB — lautlos, Always-on, führt bis 34B und knappes 70B Q4 aus. Das Basismodell für 1.699 $ hat 24 GB.',
           '**Portable Klasse (ca. 3.000-5.000 $ und mehr):** MacBook Pro 16" M5 Pro 64 GB / M5 Max 128 GB — führt 70B-Modelle unterwegs aus.',
           '**Desktop-Klasse (ca. 3.500-5.100 $):** Mac Studio M5 Max 64 GB / 128 GB — 614 GB/s, führt 70B bei Q5 auf dem Modell mit 128 GB aus.',
@@ -1308,7 +1308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Empfehlung der Redaktion: Mac Mini M5 Pro 64 GB',
         highlight: true,
         content:
-          '**Für die meisten Käuferinnen und Käufer, die gezielt einen Mac für lokale KI wählen, ist der Mac Mini M5 Pro mit 64 GB Unified Memory die Wahl, die Leistungsfähigkeit, Preis und Betriebskosten ausbalanciert.** Seine 64 GB fassen jedes Modell bis 34B mit Kontext-Reserve und fassen 70B Q4 knapp, er arbeitet lautlos und zieht unter Inferenzlast nur 25-55 W (Schätzung), und bei etwa 2.700 $ (das Basismodell für 1.699 $ hat nur 24 GB) ist er der preisgünstigste Mac in diesem Ratgeber, der ein Modell mit 64 GB fasst. Er gibt zudem einen idealen Always-on-KI-Server für Zuhause oder das Büro ab. Steigen Sie nur dann auf den Mac Mini M6 32 GB (ca. 1.300 $) herunter, wenn 7B-14B-Modelle Ihren Anwendungsfall wirklich abdecken — seine 32-GB-Grenze macht 30B-34B sehr knapp und reicht nicht für 70B-Modelle. Wechseln Sie zu einem Mac Studio M5 Max mit 64 GB (ca. 3.500 $), wenn Sie bei gleicher Speichergröße die doppelte Speicherbandbreite wollen, zum MacBook Pro 16" nur, wenn Sie Portabilität brauchen, zu einem Mac Studio M5 Max mit 128 GB (ca. 5.100 $) nur, wenn Sie 70B in höherer Qualität auf dem Desktop brauchen, oder zu einem Mac Studio M5 Ultra, wenn Sie die größten lokalen Modelle brauchen.',
+          '**Für die meisten Käuferinnen und Käufer, die gezielt einen Mac für lokale KI wählen, ist der Mac Mini M5 Pro mit 64 GB Unified Memory die Wahl, die Leistungsfähigkeit, Preis und Betriebskosten ausbalanciert.** Seine 64 GB fassen jedes Modell bis 34B mit Kontext-Reserve und fassen 70B Q4 knapp, er arbeitet lautlos und zieht unter Inferenzlast nur 25-55 W (Schätzung), und bei etwa 2.700 $ (das Basismodell für 1.699 $ hat nur 24 GB) ist er der preisgünstigste Mac in diesem Ratgeber, der ein Modell mit 64 GB fasst. Er gibt zudem einen idealen Always-on-KI-Server für Zuhause oder das Büro ab. Steigen Sie nur dann auf den Mac Mini M6 32 GB (ca. 1.300 $) herunter, wenn 7B-14B-Modelle Ihren Anwendungsfall wirklich abdecken — seine 32-GB-Grenze reicht nicht für 30B- oder 70B-Modelle. Wechseln Sie zu einem Mac Studio M5 Max mit 64 GB (ca. 3.500 $), wenn Sie bei gleicher Speichergröße die doppelte Speicherbandbreite wollen, zum MacBook Pro 16" nur, wenn Sie Portabilität brauchen, zu einem Mac Studio M5 Max mit 128 GB (ca. 5.100 $) nur, wenn Sie 70B in höherer Qualität auf dem Desktop brauchen, oder zu einem Mac Studio M5 Ultra, wenn Sie die größten lokalen Modelle brauchen.',
         callouts: [
           {
             type: 'note',
@@ -1356,7 +1356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Tempo (8B Q4)': '4B-Test: ca. 54 Tok/s',
             'Tempo (70B Q4)': 'passt nicht (max. 32 GB)',
             'Preis (US)': 'ca. 1.300 $',
-            'Am besten für': 'Günstiger Einstieg, bequem bis 14B',
+            'Am besten für': 'Günstiger Einstieg, nur 7B-14B',
           },
           {
             'Mac': '[Mac Mini M5 Pro 64 GB](https://www.apple.com/mac-mini/)',
@@ -1439,18 +1439,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac Mini M6 vs. M5 Pro: Der lautlose Always-on-Server',
         content:
-          '**Apple hat den Mac Mini am 25. August 2026 mit zwei Chips aufgefrischt: dem M6 (günstig) und dem M5 Pro (empfohlene Wahl für ernsthafte lokale KI), und beide werden seit dem 22. September 2026 ausgeliefert.** Unserer Einschätzung nach ist der M5 Pro der Mac mit dem besten Preis-Leistungs-Verhältnis in diesem Ratgeber für einen Always-on-Server — nahezu lautlos, stromsparend und fähig, Modelle bis 34B mit knappem 70B Q4 auszuführen. Der M6 ist leistungsfähig, aber auf 32 GB begrenzt, was 70B-Modelle ausschließt und 30B-34B mit kurzem Kontext sehr knapp macht. Die beworbenen Preise (899 $ und 1.699 $) gelten für die Basismodelle mit 16 GB und 24 GB; der M6 mit 32 GB kostet etwa 1.300 $ und der M5 Pro mit 64 GB etwa 2.700 $.',
+          '**Apple hat den Mac Mini am 25. August 2026 mit zwei Chips aufgefrischt: dem M6 (günstig) und dem M5 Pro (empfohlene Wahl für ernsthafte lokale KI), und beide werden seit dem 22. September 2026 ausgeliefert.** Unserer Einschätzung nach ist der M5 Pro der Mac mit dem besten Preis-Leistungs-Verhältnis in diesem Ratgeber für einen Always-on-Server — nahezu lautlos, stromsparend und fähig, Modelle bis 34B mit knappem 70B Q4 auszuführen. Der M6 ist leistungsfähig, aber auf 32 GB begrenzt, was 30B- und 70B-Modelle ausschließt. Die beworbenen Preise (899 $ und 1.699 $) gelten für die Basismodelle mit 16 GB und 24 GB; der M6 mit 32 GB kostet etwa 1.300 $ und der M5 Pro mit 64 GB etwa 2.700 $.',
         items: [
-          '**Mac Mini M6 (ab 899 $ mit 16 GB; etwa 1.300 $ mit 32 GB, dem Maximum):** 12-Core-CPU, 12-Core-GPU, doppelte 16-Core Neural Engine, 170 GB/s Bandbreite bei 24 GB und 32 GB (153 GB/s bei 16 GB). Apple gibt rund 40 % mehr CPU-Leistung und bis zu 4-fache KI-Leistung gegenüber dem auslaufenden M4 an (Apples eigene Angabe; die größeren Zugewinne liegen in der Prompt-Verarbeitung, während die Token-Erzeugung von der Bandbreite begrenzt wird). Bewältigt 7B-14B-Modelle komfortabel; 32 GB sind eine feste Grenze, die 70B-Modelle ausschließt und 30B-34B mit kurzem Kontext sehr knapp macht.',
+          '**Mac Mini M6 (ab 899 $ mit 16 GB; etwa 1.300 $ mit 32 GB, dem Maximum):** 12-Core-CPU, 12-Core-GPU, doppelte 16-Core Neural Engine, 170 GB/s Bandbreite bei 24 GB und 32 GB (153 GB/s bei 16 GB). Apple gibt rund 40 % mehr CPU-Leistung und bis zu 4-fache KI-Leistung gegenüber dem auslaufenden M4 an (Apples eigene Angabe; die größeren Zugewinne liegen in der Prompt-Verarbeitung, während die Token-Erzeugung von der Bandbreite begrenzt wird). Bewältigt 7B-14B-Modelle komfortabel; 32 GB sind eine feste Grenze, die 30B- und 70B-Modelle ausschließt.',
           '**Mac Mini M5 Pro (ab 1.699 $ mit 24 GB; etwa 2.700 $ mit 64 GB):** die empfohlene Wahl. Bis zu 18-Core-CPU, 20-Core-GPU (das Modell mit 18/20 Kernen und 64 GB kostet etwa 2.900 $), 307 GB/s Bandbreite, Thunderbolt 5. Fasst 34B-Modelle mit Reserve und 70B bei Q4 knapp. Genug Speicher, um ein LLM, Whisper-Spracherkennung und eine RAG-Pipeline gleichzeitig zu betreiben.',
           '**Gemessenes Tempo:** In einem unabhängigen Hands-on-Test (Gemma 3 4B in LM Studio, Maschinen mit Basisspeicher) erzeugte der M6 rund 53-54 Tokens pro Sekunde und der M5 Pro rund 92-93, bei einer Zeit bis zum ersten Token unter einer halben Sekunde auf beiden. Der Abstand von etwa 70 % folgt dem Bandbreitenvorteil des M5 Pro. Es ist ein einzelner Test mit einem kleinen Modell, kein 70B-Ergebnis.',
           '**Warum diesen Mac kaufen:** Der M5 Pro ist der günstigste Einstieg in ernsthafte Apple-Silicon-KI, lautloser Betrieb, 25-55 W (Schätzung) Stromverbrauch (ca. 26-39 $ Strom pro Jahr bei 0,15 $/kWh, Schätzung) und eine kompakte Bauform, die als Server in einen Schrank passt. Der M6 unterbietet ihn im Preis, wenn 7B-14B Ihren Anwendungsfall wirklich abdeckt.',
-          '**Warum diesen Mac überspringen:** Die 32-GB-Grenze des M6 fasst kein 70B-Modell und macht ein 30B-Modell mit kurzem Kontext sehr knapp, und kein Mac Mini ist portabel. Wenn 70B mit echter Reserve Ihr Ziel ist, wählen Sie stattdessen ein MacBook Pro oder einen Mac Studio M5 Max.',
+          '**Warum diesen Mac überspringen:** Die 32-GB-Grenze des M6 fasst kein 30B- oder 70B-Modell, und kein Mac Mini ist portabel. Wenn 70B mit echter Reserve Ihr Ziel ist, wählen Sie stattdessen ein MacBook Pro oder einen Mac Studio M5 Max.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Kaufen Sie den M5 Pro mit 64 GB, nicht den M6 mit 32 GB, wenn 34B- oder 70B-Modelle auf Ihrer Roadmap stehen. Der zusätzliche Speicher ist der Unterschied zwischen Komfort nur bis etwa 14B-Modelle und dem komfortablen Betrieb von 34B-Modellen — und der Speicher von Apple Silicon lässt sich später nicht ergänzen.',
+            text: 'Kaufen Sie den M5 Pro mit 64 GB, nicht den M6 mit 32 GB, wenn 34B- oder 70B-Modelle auf Ihrer Roadmap stehen. Der zusätzliche Speicher ist der Unterschied zwischen einer Obergrenze bei 14B-Modellen und dem komfortablen Betrieb von 34B-Modellen — und der Speicher von Apple Silicon lässt sich später nicht ergänzen.',
           },
           {
             type: 'note',
@@ -1592,7 +1592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8B-Modelle — 8-9 GB:** passen in jeden Mac mit 16 GB oder mehr, einschließlich dem Mac Mini M6. Ein Mac mit 32 GB lässt komfortable Reserve.',
           '**13-14B-Modelle — 11-13 GB:** brauchen 32 GB, sobald macOS und der Kontext-Overhead mitgezählt werden. Mac Mini M6 (32 GB) und mehr.',
-          '**34B-Modelle — 21-25 GB:** brauchen in der Praxis 64 GB. Der Mac Mini M5 Pro 64 GB ist hier die Preis-Leistungs-Empfehlung — in die 32-GB-Grenze des M6 passt ein 34B-Modell nur sehr knapp und mit kurzem Kontext.',
+          '**34B-Modelle — 21-25 GB:** brauchen in der Praxis 64 GB. Der Mac Mini M5 Pro 64 GB ist hier die Preis-Leistungs-Empfehlung — die 32-GB-Grenze des M6 reicht für ein 34B-Modell nicht aus.',
           '**70B-Modelle bei Q4 — 43+ GB:** brauchen mindestens 64 GB, wobei 64 GB knapp werden, sobald Kontext hinzukommt. Der Mac Mini M5 Pro mit 64 GB oder das MacBook Pro 16" M5 Pro mit 64 GB sind die Untergrenze.',
           '**70B-Modelle bei Q5 oder parallele Modelle — 50-70 GB+:** brauchen 128 GB. MacBook Pro 16" M5 Max 128 GB oder ein Mac Studio M5 Max mit 128 GB.',
           '**Modelle größer als ein einzelnes 70B, oder sehr große MoE-Modelle — 100 GB+:** brauchen den Mac Studio M5 Ultra, der bis zu 512 GB Unified Memory erreicht (die 512-GB-Konfiguration ist seit dem 28. Oktober 2026 bestellbar, ab 22.299 $).',
@@ -1668,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Nach dem Chipnamen statt nach Unified Memory kaufen.** Ein schnellerer M5 Max mit zu wenig Speicher fasst Ihr Modell nicht. Bestätigen Sie zuerst, dass das Modell mit 2-4 GB Reserve in den Unified Memory passt, und vergleichen Sie erst dann die Bandbreite.',
           '**Den beworbenen Einstiegspreis für den Preis des Macs halten, den Sie brauchen.** 899 $ kaufen einen Mac Mini M6 mit 16 GB, 1.699 $ einen Mac Mini M5 Pro mit 24 GB und 2.499 $ einen Mac Studio M5 Max mit 36 GB. Der M6 mit 32 GB kostet etwa 1.300 $, der M5 Pro mit 64 GB etwa 2.700 $ und der M5 Max mit 128 GB etwa 5.100 $.',
-          '**Annehmen, die 32 GB des Mac Mini M6 reichten für 30B- oder 70B-Modelle.** Das ist nicht der Fall: 70B passt nicht, und 30B-34B passt nur sehr knapp mit kurzem Kontext. 32 GB sind bis etwa 14B-Modelle komfortabel — der M5 Pro (64 GB) ist die praktische Untergrenze für 34B aufwärts.',
+          '**Annehmen, die 32-GB-Grenze des Mac Mini M6 decke 30B- oder 70B-Modelle ab.** Das ist nicht der Fall. 32 GB sind eine feste Grenze bei rund 14B-Modellen — der M5 Pro (64 GB) ist die Untergrenze für 34B aufwärts.',
           '**Vergessen, dass sich der Speicher von Apple Silicon nicht aufrüsten lässt.** Der Speicher ist verlötet. Wer zu klein kauft, dem bleibt als einzige Lösung ein neuer Mac — dimensionieren Sie eine Klasse über dem heutigen Bedarf.',
           '**Mit dem Mac Studio M5 Ultra mit 512 GB planen, ohne den Preis zu prüfen.** Er beginnt bei 22.299 $ (seit dem 28. Oktober 2026 bestellbar), und die Konfiguration mit 256 GB kostet etwa 9.500 $.',
           '**Ein MacBook Pro für einen schreibtischgebundenen 24/7-Server kaufen.** Es kann unter Dauerlast drosseln. Für einen Always-on-Server laufen der Mac Mini M5 Pro oder ein Mac Studio kühler und leiser.',
@@ -1696,7 +1696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Was ist der günstigste Mac, der lokale LLMs gut ausführt?',
-            a: 'Für ernsthaften Einsatz ist der Mac Mini M5 Pro mit 64 GB für etwa 2.700 $ der preisgünstigste Mac in diesem Ratgeber mit 64 GB Unified Memory, genug, um lokale LLMs gut auszuführen. Seine 64 GB Unified Memory fassen jedes Modell bis 34B bei Q4-Quantisierung und fassen 70B Q4 knapp, und er zieht nur 25-55 W (Schätzung). Für leichteren Einsatz deckt der Mac Mini M6 mit 32 GB (etwa 1.300 $; das Basismodell für 899 $ hat nur 16 GB) 7B-14B-Modelle ab, doch seine 32-GB-Grenze macht 30B-34B mit kurzem Kontext sehr knapp und reicht nicht für 70B-Modelle — das ist der Kompromiss für den niedrigeren Preis. Beide werden seit dem 22. September 2026 ausgeliefert.',
+            a: 'Für ernsthaften Einsatz ist der Mac Mini M5 Pro mit 64 GB für etwa 2.700 $ der preisgünstigste Mac in diesem Ratgeber mit 64 GB Unified Memory, genug, um lokale LLMs gut auszuführen. Seine 64 GB Unified Memory fassen jedes Modell bis 34B bei Q4-Quantisierung und fassen 70B Q4 knapp, und er zieht nur 25-55 W (Schätzung). Für leichteren Einsatz deckt der Mac Mini M6 mit 32 GB (etwa 1.300 $; das Basismodell für 899 $ hat nur 16 GB) 7B-14B-Modelle ab, doch seine 32-GB-Grenze reicht nicht für 30B- oder 70B-Modelle — das ist der Kompromiss für den niedrigeren Preis. Beide werden seit dem 22. September 2026 ausgeliefert.',
           },
           {
             q: 'Ist der Mac Studio M5 schon verfügbar?',
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie schnell ist der Mac Mini M6 für lokale LLMs?',
-            a: 'In einem unabhängigen Hands-on-Test erzeugte ein Mac Mini M6 mit Gemma 3 4B in LM Studio rund 53-54 Tokens pro Sekunde, gegenüber rund 92-93 beim Mac Mini M5 Pro, bei einer Zeit bis zum ersten Token unter einer halben Sekunde auf beiden. Die Token-Erzeugung wird von der Speicherbandbreite begrenzt (170 GB/s beim M6 mit 32 GB, 307 GB/s beim M5 Pro); erwarten Sie also, dass der M6 bei größeren Modellen spürbar langsamer ist, und seine 32-GB-Grenze schließt 70B-Modelle aus und macht 30B-34B mit kurzem Kontext sehr knapp. Unabhängige 70B-Messungen für einen der beiden Mac Mini haben wir nicht gefunden.',
+            a: 'In einem unabhängigen Hands-on-Test erzeugte ein Mac Mini M6 mit Gemma 3 4B in LM Studio rund 53-54 Tokens pro Sekunde, gegenüber rund 92-93 beim Mac Mini M5 Pro, bei einer Zeit bis zum ersten Token unter einer halben Sekunde auf beiden. Die Token-Erzeugung wird von der Speicherbandbreite begrenzt (170 GB/s beim M6 mit 32 GB, 307 GB/s beim M5 Pro); erwarten Sie also, dass der M6 bei größeren Modellen spürbar langsamer ist, und seine 32-GB-Grenze schließt 30B- und 70B-Modelle aus. Unabhängige 70B-Messungen für einen der beiden Mac Mini haben wir nicht gefunden.',
           },
           {
             q: 'Was ist eine gute Alternative zum Mac Studio für lokale KI?',
@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleur Mac pour l\'IA locale 2026 : Mac mini vs Mac Studio vs MacBook Pro',
     seoTitle: 'Meilleur Mac pour l\'IA locale 2026 : mini vs Studio vs MBP',
     intro:
-      'La plupart des conseils sur les Mac pour l\'IA se fixent sur le nom de la puce, alors que le chiffre qui détermine réellement le choix est la mémoire unifiée. Sur Apple Silicon, le modèle réside dans le même pool mémoire que tout le reste : un Mac mini de 64 Go fait donc tourner un modèle 34B qui, sur un Mac mini de 32 Go, ne tient que de justesse, avec un contexte court. Apple a rafraîchi les gammes Mac mini et Mac Studio le 25 août 2026 (livrées depuis le 22 septembre 2026), et ce guide compare quatre catégories pour exécuter des LLM en local sur le nouveau matériel — le Mac mini M6 d\'entrée comme serveur économique, le Mac mini M5 Pro comme serveur plus capable, le MacBook Pro 16" comme station de travail portable (M5 Pro ou M5 Max), et le Mac Studio (M5 Max ou M5 Ultra) comme options de bureau et de mémoire extrême — sur les chiffres qui décident d\'un achat : mémoire unifiée, bande passante mémoire, chiffres en tokens par seconde quand nous en avons (un test sur petit modèle ; les estimations sont signalées) et prix. Deux réserves : les prix de départ annoncés par Apple ne couvrent que la mémoire de base, pas celle dont les LLM locaux ont besoin — le Mac mini M6 à 899 $ a 16 Go, le Mac mini M5 Pro à 1 699 $ a 24 Go et le Mac Studio M5 Max à 2 499 $ a 36 Go — si bien que les configurations recommandées ici coûtent plus cher (un M6 de 32 Go revient à environ 1 300 $, un M5 Pro de 64 Go à environ 2 700 $, un Mac Studio M5 Max de 128 Go à environ 5 100 $). Et les tests indépendants des nouvelles puces restent rares : un test pratique a mesuré le Mac mini M6 et le Mac mini M5 Pro sur un petit modèle, et nous n\'avons trouvé aucune mesure indépendante en 70B pour le M5 Max ni le M5 Ultra ; ce guide ne donne donc aucune vitesse 70B mesurée pour ces puces. MacStories et BGR ont testé le M5 Ultra sur d\'autres modèles. Les prix sont les prix catalogue américains à la date de la dernière mise à jour ; vérifiez le tarif actuel de l\'Apple Store avant d\'acheter.',
+      'La plupart des conseils sur les Mac pour l\'IA se fixent sur le nom de la puce, alors que le chiffre qui détermine réellement le choix est la mémoire unifiée. Sur Apple Silicon, le modèle réside dans le même pool mémoire que tout le reste : un Mac mini de 64 Go fait donc tourner un modèle 34B qu\'un Mac mini de 32 Go ne peut pas charger. Apple a rafraîchi les gammes Mac mini et Mac Studio le 25 août 2026 (livrées depuis le 22 septembre 2026), et ce guide compare quatre catégories pour exécuter des LLM en local sur le nouveau matériel — le Mac mini M6 d\'entrée comme serveur économique, le Mac mini M5 Pro comme serveur plus capable, le MacBook Pro 16" comme station de travail portable (M5 Pro ou M5 Max), et le Mac Studio (M5 Max ou M5 Ultra) comme options de bureau et de mémoire extrême — sur les chiffres qui décident d\'un achat : mémoire unifiée, bande passante mémoire, chiffres en tokens par seconde quand nous en avons (un test sur petit modèle ; les estimations sont signalées) et prix. Deux réserves : les prix de départ annoncés par Apple ne couvrent que la mémoire de base, pas celle dont les LLM locaux ont besoin — le Mac mini M6 à 899 $ a 16 Go, le Mac mini M5 Pro à 1 699 $ a 24 Go et le Mac Studio M5 Max à 2 499 $ a 36 Go — si bien que les configurations recommandées ici coûtent plus cher (un M6 de 32 Go revient à environ 1 300 $, un M5 Pro de 64 Go à environ 2 700 $, un Mac Studio M5 Max de 128 Go à environ 5 100 $). Et les tests indépendants des nouvelles puces restent rares : un test pratique a mesuré le Mac mini M6 et le Mac mini M5 Pro sur un petit modèle, et nous n\'avons trouvé aucune mesure indépendante en 70B pour le M5 Max ni le M5 Ultra ; ce guide ne donne donc aucune vitesse 70B mesurée pour ces puces. MacStories et BGR ont testé le M5 Ultra sur d\'autres modèles. Les prix sont les prix catalogue américains à la date de la dernière mise à jour ; vérifiez le tarif actuel de l\'Apple Store avant d\'acheter.',
     metaDescription:
       'Mac mini M6 32 Go ~1 300 $, M5 Pro 64 Go ~2 700 $. Mac Studio M5 Max 128 Go ~5 100 $, M5 Ultra dès 5 499 $. Mémoire unifiée, bande passante et prix réels comparés.',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-fr.webp',
@@ -1824,9 +1824,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Quel Mac acheter pour exécuter des LLM en local en 2026 ?',
         answer:
-          'Achetez selon la mémoire unifiée, puis la bande passante — et comptez le prix de la mémoire, pas celui de la puce : les prix de départ d\'Apple ne couvrent que la mémoire de base. Un Mac mini M6 32 Go (environ 1 300 $ ; le modèle de base à 899 $ a 16 Go) est l\'entrée économique et couvre confortablement les modèles 7B-14B — le 30B-34B est très juste en contexte court et le 70B n\'y tient pas. Un Mac mini M5 Pro 64 Go (environ 2 700 $ ; le modèle de base à 1 699 $ a 24 Go) est le choix rapport qualité-prix pour un usage sérieux et fait tourner les modèles 34B en silence comme serveur toujours actif. Un MacBook Pro 16" M5 Pro 64 Go est le choix portable pour le 34B-70B Q4, et le M5 Max 128 Go exécute le 70B en Q5. Un Mac Studio M5 Max (64 Go environ 3 500 $, 128 Go environ 5 100 $) est le choix de bureau, avec le double de la bande passante du Mac mini M5 Pro, et le Mac Studio M5 Ultra (dès 5 499 $ avec 96 Go, 256 Go environ 9 500 $, jusqu\'à 512 Go) est le choix extrême pour les plus gros modèles locaux. Toutes ces configurations sont livrées depuis le 22 septembre 2026 ; la configuration M5 Ultra de 512 Go est commandable depuis le 28 octobre 2026 (à partir de 22 299 $).',
+          'Achetez selon la mémoire unifiée, puis la bande passante — et comptez le prix de la mémoire, pas celui de la puce : les prix de départ d\'Apple ne couvrent que la mémoire de base. Un Mac mini M6 32 Go (environ 1 300 $ ; le modèle de base à 899 $ a 16 Go) est l\'entrée économique et couvre les modèles 7B-14B — les modèles 30B ou 70B n\'y tiennent pas. Un Mac mini M5 Pro 64 Go (environ 2 700 $ ; le modèle de base à 1 699 $ a 24 Go) est le choix rapport qualité-prix pour un usage sérieux et fait tourner les modèles 34B en silence comme serveur toujours actif. Un MacBook Pro 16" M5 Pro 64 Go est le choix portable pour le 34B-70B Q4, et le M5 Max 128 Go exécute le 70B en Q5. Un Mac Studio M5 Max (64 Go environ 3 500 $, 128 Go environ 5 100 $) est le choix de bureau, avec le double de la bande passante du Mac mini M5 Pro, et le Mac Studio M5 Ultra (dès 5 499 $ avec 96 Go, 256 Go environ 9 500 $, jusqu\'à 512 Go) est le choix extrême pour les plus gros modèles locaux. Toutes ces configurations sont livrées depuis le 22 septembre 2026 ; la configuration M5 Ultra de 512 Go est commandable depuis le 28 octobre 2026 (à partir de 22 299 $).',
         bullets: [
-          'Économique : Mac mini M6 32 Go, environ 1 300 $, à l\'aise en 7B-14B (plafond mémoire 32 Go)',
+          'Économique : Mac mini M6 32 Go, environ 1 300 $, uniquement 7B-14B (plafond mémoire 32 Go)',
           'Rapport qualité-prix / serveur toujours actif : Mac mini M5 Pro 64 Go, environ 2 700 $, modèles 34B et 70B Q4 serré',
           'Portable : MacBook Pro 16" M5 Pro 64 Go ou M5 Max 128 Go (environ 5 000 $ et plus), jusqu\'au 70B',
           'Bureau : Mac Studio M5 Max 64 Go ~3 500 $ ou 128 Go ~5 100 $ ; extrême : M5 Ultra dès 5 499 $, jusqu\'à 512 Go',
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**La mémoire unifiée est la contrainte déterminante.** Sur Apple Silicon, le modèle partage un seul pool mémoire avec le système — un modèle qui n\'y tient pas ne peut pas s\'exécuter. Choisissez le Mac dont la mémoire correspond à votre modèle cible, puis optimisez la bande passante et le format.',
           '**La mémoire n\'est pas évolutive après l\'achat.** La mémoire unifiée d\'Apple Silicon est soudée. Ce que vous achetez est définitif — dimensionnez pour le modèle que vous voudrez dans deux ans, pas seulement aujourd\'hui.',
-          '**Choix économique : Mac mini M6 32 Go (environ 1 300 $)** — puce d\'entrée du rafraîchissement Apple du 25 août 2026, 170 Go/s de bande passante, plafond mémoire de 32 Go, à l\'aise avec les modèles 7B-14B ; le 30B-34B est très juste en contexte court et le 70B ne tient pas. Les 899 $ annoncés correspondent au modèle de 16 Go.',
+          '**Choix économique : Mac mini M6 32 Go (environ 1 300 $)** — puce d\'entrée du rafraîchissement Apple du 25 août 2026, 170 Go/s de bande passante, plafond mémoire de 32 Go qui couvre seulement les modèles 7B-14B ; insuffisant pour 30B ou 70B. Les 899 $ annoncés correspondent au modèle de 16 Go.',
           '**Choix rapport qualité-prix / serveur : Mac mini M5 Pro 64 Go (environ 2 700 $)** — silencieux, 25-55 W (estimation) en charge, environ 26-39 $ d\'électricité par an (estimation à 0,15 $/kWh en usage léger à mixte ; votre tarif peut différer), et 64 Go font tourner les modèles 34B et font tenir le 70B Q4 de justesse. Les 1 699 $ annoncés correspondent au modèle de 24 Go.',
           '**Choix portable : MacBook Pro 16" M5 Pro 64 Go (environ 3 000-3 400 $) ou M5 Max 128 Go (environ 5 000 $ et plus)** — 307-614 Go/s de bande passante, exécute le 70B de Q4 à Q5. Peut subir un throttling en charge soutenue (l\'ampleur varie selon la charge et le châssis) en échange de la portabilité.',
           '**Choix de bureau : Mac Studio M5 Max 64 Go (~3 500 $) ou 128 Go (~5 100 $)** — 614 Go/s de bande passante font tourner le 70B en Q5 sur le modèle de 128 Go. Livré depuis le 22 septembre 2026 ; nous n\'avons pas encore trouvé de benchmarks indépendants.',
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          '**Catégorie économique (~1 300 $) :** Mac mini M6 32 Go — 170 Go/s de bande passante, à l\'aise avec les modèles 7B-14B. Le modèle de base à 899 $ a 16 Go.',
+          '**Catégorie économique (~1 300 $) :** Mac mini M6 32 Go — 170 Go/s de bande passante, couvre seulement les modèles 7B-14B. Le modèle de base à 899 $ a 16 Go.',
           '**Catégorie serveur (~2 700 $) :** Mac mini M5 Pro 64 Go — silencieux, toujours actif, exécute jusqu\'à 34B et le 70B Q4 de justesse. Le modèle de base à 1 699 $ a 24 Go.',
           '**Catégorie portable (~3 000-5 000 $ et plus) :** MacBook Pro 16" M5 Pro 64 Go / M5 Max 128 Go — exécute les modèles 70B en déplacement.',
           '**Catégorie bureau (~3 500-5 100 $) :** Mac Studio M5 Max 64 Go / 128 Go — 614 Go/s, exécute le 70B en Q5 sur le modèle de 128 Go.',
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Choix de la rédaction : Mac mini M5 Pro 64 Go',
         highlight: true,
         content:
-          '**Pour la plupart des acheteurs qui choisissent un Mac spécifiquement pour l\'IA locale, le Mac mini M5 Pro doté de 64 Go de mémoire unifiée est le choix qui équilibre capacité, prix et coût d\'exploitation.** Ses 64 Go absorbent tous les modèles jusqu\'à 34B avec de la marge de contexte et font tenir le 70B Q4 de justesse, il fonctionne en silence et ne consomme que 25-55 W (estimation) sous charge d\'inférence, et à environ 2 700 $ (le modèle de base à 1 699 $ n\'a que 24 Go) c\'est le Mac le moins cher de ce guide qui contienne un modèle de 64 Go. Il fait aussi un serveur d\'IA toujours actif idéal pour la maison ou le bureau. Descendez au Mac mini M6 32 Go (environ 1 300 $) seulement si les modèles 7B-14B couvrent réellement votre usage — son plafond de 32 Go rend le 30B-34B très juste et ne supporte pas les modèles 70B. Passez à un Mac Studio M5 Max 64 Go (environ 3 500 $) si vous voulez le double de bande passante à mémoire égale, au MacBook Pro 16" uniquement si vous avez besoin de portabilité, à un Mac Studio M5 Max 128 Go (environ 5 100 $) uniquement si vous avez besoin du 70B en meilleure qualité sur le bureau, ou à un Mac Studio M5 Ultra si vous avez besoin des plus gros modèles locaux.',
+          '**Pour la plupart des acheteurs qui choisissent un Mac spécifiquement pour l\'IA locale, le Mac mini M5 Pro doté de 64 Go de mémoire unifiée est le choix qui équilibre capacité, prix et coût d\'exploitation.** Ses 64 Go absorbent tous les modèles jusqu\'à 34B avec de la marge de contexte et font tenir le 70B Q4 de justesse, il fonctionne en silence et ne consomme que 25-55 W (estimation) sous charge d\'inférence, et à environ 2 700 $ (le modèle de base à 1 699 $ n\'a que 24 Go) c\'est le Mac le moins cher de ce guide qui contienne un modèle de 64 Go. Il fait aussi un serveur d\'IA toujours actif idéal pour la maison ou le bureau. Descendez au Mac mini M6 32 Go (environ 1 300 $) seulement si les modèles 7B-14B couvrent réellement votre usage — son plafond de 32 Go ne supporte pas les modèles 30B ou 70B. Passez à un Mac Studio M5 Max 64 Go (environ 3 500 $) si vous voulez le double de bande passante à mémoire égale, au MacBook Pro 16" uniquement si vous avez besoin de portabilité, à un Mac Studio M5 Max 128 Go (environ 5 100 $) uniquement si vous avez besoin du 70B en meilleure qualité sur le bureau, ou à un Mac Studio M5 Ultra si vous avez besoin des plus gros modèles locaux.',
         callouts: [
           {
             type: 'note',
@@ -1940,7 +1940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Vitesse (8B Q4)': 'test 4B : ~54 tok/s',
             'Vitesse (70B Q4)': 'ne tient pas (max. 32 Go)',
             'Prix (US)': '~1 300 $',
-            'Idéal pour': 'Entrée économique, à l\'aise jusqu\'à 14B',
+            'Idéal pour': 'Entrée économique, 7B-14B seulement',
           },
           {
             'Mac': '[Mac mini M5 Pro 64 Go](https://www.apple.com/mac-mini/)',
@@ -2023,18 +2023,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac mini M6 vs M5 Pro : le serveur silencieux toujours actif',
         content:
-          '**Apple a rafraîchi le Mac mini le 25 août 2026 avec deux puces : le M6 (économique) et le M5 Pro (choix recommandé pour l\'IA locale sérieuse), toutes deux livrées depuis le 22 septembre 2026.** Selon nous, le M5 Pro est le Mac au meilleur rapport qualité-prix de ce guide pour un serveur toujours actif — quasi silencieux, peu énergivore et capable d\'exécuter des modèles jusqu\'à 34B avec le 70B Q4 de justesse. Le M6 est capable mais limité à 32 Go, ce qui exclut les modèles 70B et rend le 30B-34B très juste en contexte court. Les prix annoncés (899 $ et 1 699 $) correspondent aux modèles de base de 16 Go et 24 Go ; le M6 de 32 Go coûte environ 1 300 $ et le M5 Pro de 64 Go environ 2 700 $.',
+          '**Apple a rafraîchi le Mac mini le 25 août 2026 avec deux puces : le M6 (économique) et le M5 Pro (choix recommandé pour l\'IA locale sérieuse), toutes deux livrées depuis le 22 septembre 2026.** Selon nous, le M5 Pro est le Mac au meilleur rapport qualité-prix de ce guide pour un serveur toujours actif — quasi silencieux, peu énergivore et capable d\'exécuter des modèles jusqu\'à 34B avec le 70B Q4 de justesse. Le M6 est capable mais limité à 32 Go, ce qui exclut les modèles 30B et 70B. Les prix annoncés (899 $ et 1 699 $) correspondent aux modèles de base de 16 Go et 24 Go ; le M6 de 32 Go coûte environ 1 300 $ et le M5 Pro de 64 Go environ 2 700 $.',
         items: [
-          '**Mac mini M6 (dès 899 $ avec 16 Go ; environ 1 300 $ avec 32 Go, le maximum) :** CPU 12 cœurs, GPU 12 cœurs, moteur neuronal double 16 cœurs, 170 Go/s de bande passante à 24 Go et 32 Go (153 Go/s à 16 Go). Apple annonce environ 40 % de performance CPU en plus et jusqu\'à 4 fois la performance IA par rapport au M4 sortant (chiffre propre à Apple ; les gains les plus importants concernent le traitement du prompt, tandis que la génération de tokens est limitée par la bande passante). Gère confortablement les modèles 7B-14B ; 32 Go est un plafond strict qui exclut les modèles 70B et rend le 30B-34B très juste en contexte court.',
+          '**Mac mini M6 (dès 899 $ avec 16 Go ; environ 1 300 $ avec 32 Go, le maximum) :** CPU 12 cœurs, GPU 12 cœurs, moteur neuronal double 16 cœurs, 170 Go/s de bande passante à 24 Go et 32 Go (153 Go/s à 16 Go). Apple annonce environ 40 % de performance CPU en plus et jusqu\'à 4 fois la performance IA par rapport au M4 sortant (chiffre propre à Apple ; les gains les plus importants concernent le traitement du prompt, tandis que la génération de tokens est limitée par la bande passante). Gère confortablement les modèles 7B-14B ; 32 Go est un plafond strict qui exclut les modèles 30B et 70B.',
           '**Mac mini M5 Pro (dès 1 699 $ avec 24 Go ; environ 2 700 $ avec 64 Go) :** le choix recommandé. CPU jusqu\'à 18 cœurs, GPU 20 cœurs (le modèle 18/20 cœurs avec 64 Go coûte environ 2 900 $), 307 Go/s de bande passante, Thunderbolt 5. Fait tenir les modèles 34B avec marge et le 70B en Q4 de justesse. Assez de mémoire pour exécuter en même temps un LLM, la reconnaissance vocale Whisper et un pipeline RAG.',
           '**Vitesse mesurée :** lors d\'un test pratique indépendant (Gemma 3 4B dans LM Studio, machines à mémoire de base), le M6 a généré environ 53-54 tokens par seconde et le M5 Pro environ 92-93, avec un temps jusqu\'au premier token inférieur à une demi-seconde sur les deux. L\'écart d\'environ 70 % suit l\'avantage de bande passante du M5 Pro. Il s\'agit d\'un seul test sur un petit modèle, pas d\'un résultat en 70B.',
           '**Pourquoi acheter ce Mac :** le M5 Pro est l\'entrée la moins chère dans l\'IA Apple Silicon sérieuse, fonctionnement silencieux, consommation de 25-55 W (estimation) (env. 26-39 $ d\'électricité par an à 0,15 $/kWh, estimation) et un format compact qui se loge dans un placard comme serveur. Le M6 le bat sur le prix si le 7B-14B couvre réellement votre usage.',
-          '**Pourquoi écarter ce Mac :** le plafond de 32 Go du M6 ne supporte pas un modèle 70B et rend un modèle 30B très juste en contexte court, et aucun Mac mini n\'est portable. Si le 70B avec une vraie marge est votre objectif, choisissez plutôt un MacBook Pro ou un Mac Studio M5 Max.',
+          '**Pourquoi écarter ce Mac :** le plafond de 32 Go du M6 ne supporte pas un modèle 30B ni 70B, et aucun Mac mini n\'est portable. Si le 70B avec une vraie marge est votre objectif, choisissez plutôt un MacBook Pro ou un Mac Studio M5 Max.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Achetez le M5 Pro 64 Go, pas le M6 32 Go, si des modèles 34B ou 70B figurent dans vos plans. La mémoire supplémentaire fait la différence entre n\'être à l\'aise que jusqu\'à environ 14B et exécuter sans peine les modèles 34B — et la mémoire d\'Apple Silicon ne peut pas être ajoutée plus tard.',
+            text: 'Achetez le M5 Pro 64 Go, pas le M6 32 Go, si des modèles 34B ou 70B figurent dans vos plans. La mémoire supplémentaire fait la différence entre plafonner aux modèles 14B et exécuter sans peine les modèles 34B — et la mémoire d\'Apple Silicon ne peut pas être ajoutée plus tard.',
           },
           {
             type: 'note',
@@ -2176,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modèles 8B — 8-9 Go :** tiennent sur tout Mac doté de 16 Go ou plus, y compris le Mac mini M6. Un Mac de 32 Go laisse une marge confortable.',
           '**Modèles 13-14B — 11-13 Go :** nécessitent 32 Go une fois macOS et la surcharge de contexte comptés. Mac mini M6 (32 Go) et au-delà.',
-          '**Modèles 34B — 21-25 Go :** nécessitent 64 Go en pratique. Le Mac mini M5 Pro 64 Go est le choix rapport qualité-prix ici — sous le plafond de 32 Go du M6, un modèle 34B ne tient que de justesse, avec un contexte court.',
+          '**Modèles 34B — 21-25 Go :** nécessitent 64 Go en pratique. Le Mac mini M5 Pro 64 Go est le choix rapport qualité-prix ici — le plafond de 32 Go du M6 ne suffit pas pour un modèle 34B.',
           '**Modèles 70B en Q4 — 43+ Go :** nécessitent 64 Go au minimum, 64 Go devenant juste une fois le contexte ajouté. Le Mac mini M5 Pro 64 Go ou le MacBook Pro 16" M5 Pro 64 Go est le plancher.',
           '**Modèles 70B en Q5 ou modèles simultanés — 50-70 Go+ :** nécessitent 128 Go. MacBook Pro 16" M5 Max 128 Go ou un Mac Studio M5 Max de 128 Go.',
           '**Modèles plus gros qu\'un seul 70B, ou modèles MoE très volumineux — 100 Go+ :** nécessitent le Mac Studio M5 Ultra, qui atteint jusqu\'à 512 Go de mémoire unifiée (la configuration de 512 Go est commandable depuis le 28 octobre 2026, à partir de 22 299 $).',
@@ -2252,7 +2252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Acheter pour le nom de la puce plutôt que pour la mémoire unifiée.** Un M5 Max plus rapide avec trop peu de mémoire ne peut pas charger votre modèle. Confirmez d\'abord que le modèle tient dans la mémoire unifiée avec 2-4 Go de marge, puis comparez la bande passante.',
           '**Prendre le prix de départ annoncé pour le prix du Mac dont vous avez besoin.** 899 $ achètent un Mac mini M6 avec 16 Go, 1 699 $ un Mac mini M5 Pro avec 24 Go et 2 499 $ un Mac Studio M5 Max avec 36 Go. Le M6 de 32 Go coûte environ 1 300 $, le M5 Pro de 64 Go environ 2 700 $ et le M5 Max de 128 Go environ 5 100 $.',
-          '**Supposer que les 32 Go du Mac mini M6 suffisent pour des modèles 30B ou 70B.** Ce n\'est pas le cas : le 70B ne tient pas et le 30B-34B ne passe que de justesse, en contexte court. 32 Go sont confortables jusqu\'à environ 14B — le M5 Pro (64 Go) est le plancher pratique pour le 34B et au-delà.',
+          '**Supposer que le plafond de 32 Go du Mac mini M6 couvre les modèles 30B ou 70B.** Ce n\'est pas le cas. 32 Go est une limite stricte autour des modèles 14B — le M5 Pro (64 Go) est le plancher pour le 34B et au-delà.',
           '**Oublier que la mémoire d\'Apple Silicon n\'est pas évolutive.** La mémoire est soudée. Sous-dimensionnez et la seule solution est un nouveau Mac — dimensionnez une catégorie au-dessus du besoin actuel.',
           '**Prévoir le Mac Studio M5 Ultra de 512 Go sans vérifier le prix.** Il démarre à 22 299 $ (commandable depuis le 28 octobre 2026), et la configuration de 256 Go coûte environ 9 500 $.',
           '**Acheter un MacBook Pro pour un serveur 24/7 fixe.** Il peut subir un throttling en charge soutenue. Pour un serveur toujours actif, le Mac mini M5 Pro ou un Mac Studio chauffe moins et reste plus silencieux.',
@@ -2280,7 +2280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quel est le Mac le moins cher capable de bien exécuter des LLM locaux ?',
-            a: 'Pour un usage sérieux, le Mac mini M5 Pro avec 64 Go, à environ 2 700 $, est le Mac le moins cher de ce guide avec 64 Go de mémoire unifiée, de quoi bien exécuter les LLM locaux. Ses 64 Go de mémoire unifiée absorbent tous les modèles jusqu\'à 34B en quantification Q4 et font tenir le 70B Q4 de justesse, et il ne consomme que 25-55 W (estimation). Pour un usage plus léger, le Mac mini M6 avec 32 Go (environ 1 300 $ ; le modèle de base à 899 $ n\'a que 16 Go) couvre les modèles 7B-14B, mais son plafond de 32 Go rend le 30B-34B très juste en contexte court et ne supporte pas les modèles 70B — c\'est la contrepartie du prix plus bas. Les deux sont livrés depuis le 22 septembre 2026.',
+            a: 'Pour un usage sérieux, le Mac mini M5 Pro avec 64 Go, à environ 2 700 $, est le Mac le moins cher de ce guide avec 64 Go de mémoire unifiée, de quoi bien exécuter les LLM locaux. Ses 64 Go de mémoire unifiée absorbent tous les modèles jusqu\'à 34B en quantification Q4 et font tenir le 70B Q4 de justesse, et il ne consomme que 25-55 W (estimation). Pour un usage plus léger, le Mac mini M6 avec 32 Go (environ 1 300 $ ; le modèle de base à 899 $ n\'a que 16 Go) couvre les modèles 7B-14B, mais son plafond de 32 Go ne supporte pas les modèles 30B ou 70B — c\'est la contrepartie du prix plus bas. Les deux sont livrés depuis le 22 septembre 2026.',
           },
           {
             q: 'Le Mac Studio M5 est-il déjà disponible ?',
@@ -2292,7 +2292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle est la vitesse du Mac mini M6 pour les LLM locaux ?',
-            a: 'Lors d\'un test pratique indépendant, un Mac mini M6 a généré environ 53-54 tokens par seconde sur Gemma 3 4B dans LM Studio, contre environ 92-93 pour le Mac mini M5 Pro, avec un temps jusqu\'au premier token inférieur à une demi-seconde sur les deux. La génération de tokens est limitée par la bande passante mémoire (170 Go/s sur le M6 à 32 Go, 307 Go/s sur le M5 Pro) : attendez-vous donc à un M6 nettement plus lent sur les modèles plus gros, et son plafond de 32 Go exclut les modèles 70B et rend le 30B-34B très juste en contexte court. Nous n\'avons trouvé aucune mesure indépendante en 70B pour l\'un ou l\'autre Mac mini.',
+            a: 'Lors d\'un test pratique indépendant, un Mac mini M6 a généré environ 53-54 tokens par seconde sur Gemma 3 4B dans LM Studio, contre environ 92-93 pour le Mac mini M5 Pro, avec un temps jusqu\'au premier token inférieur à une demi-seconde sur les deux. La génération de tokens est limitée par la bande passante mémoire (170 Go/s sur le M6 à 32 Go, 307 Go/s sur le M5 Pro) : attendez-vous donc à un M6 nettement plus lent sur les modèles plus gros, et son plafond de 32 Go exclut les modèles 30B et 70B. Nous n\'avons trouvé aucune mesure indépendante en 70B pour l\'un ou l\'autre Mac mini.',
           },
           {
             q: 'Quelle est une bonne alternative au Mac Studio pour l\'IA locale ?',
@@ -2353,7 +2353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ローカルAIおすすめMac 2026：Mac mini vs Mac Studio vs MacBook Pro',
     seoTitle: 'ローカルAI用おすすめMac 2026：Mini vs Studio vs MBP',
     intro:
-      'Mac選びの多くのアドバイスはチップ名にとらわれがちですが、購入判断を実際に左右する数値はunified memoryです。Apple Siliconではモデルが他のすべてと同じメモリプールに置かれるため、64GBのMac miniは34Bモデルを動かせますが、32GBのMac miniでは短いコンテキストでぎりぎり収まる程度です。Appleは2026年8月25日にMac miniとMac Studioのラインアップを刷新しました（2026年9月22日から出荷中）。本ガイドでは、新しいハードウェアでローカルLLMを動かすための4つの階層——エントリーの常時稼働サーバーとしてのMac mini M6、より高性能なサーバーとしてのMac mini M5 Pro、ポータブルワークステーションとしてのMacBook Pro 16"（M5 ProまたはM5 Max）、デスクトップおよび超大容量メモリの選択肢としてのMac Studio（M5 MaxまたはM5 Ultra）——を、購入を決める数値、すなわちunified memory、メモリ帯域幅、tokens per secondの数値（小型モデルのテスト1件のみ。推定値はその旨を明記）、価格で比較します。2点の注意があります。第一に、Appleが示す開始価格は基本メモリ構成のものであり、ローカルLLMに必要なメモリ量のものではありません——$899のMac mini M6は16GB、$1,699のMac mini M5 Proは24GB、$2,499のMac Studio M5 Maxは36GBです——そのため、本ガイドで推奨する構成はより高価になります（32GBのM6は約$1,300、64GBのM5 Proは約$2,700、128GBのMac Studio M5 Maxは約$5,100）。第二に、新チップの独立したテストはまだ乏しい状況です。あるハンズオンテストが小さなモデルでM6とM5 ProのMac miniを測定したにとどまり、M5 MaxとM5 Ultraについては独立した70B測定を見つけられませんでした。そのため、本ガイドではこれらのチップの70B実測速度を示していません。MacStoriesとBGRは別のモデルでM5 Ultraをテストしています。本ページの$表記は米ドルの米国価格で、日本での販売価格は税・輸入コスト・為替・販売店により異なります。購入前にApple Store（apple.com/jp）の税込価格を確認し、価格.comで比較してください。',
+      'Mac選びの多くのアドバイスはチップ名にとらわれがちですが、購入判断を実際に左右する数値はunified memoryです。Apple Siliconではモデルが他のすべてと同じメモリプールに置かれるため、64GBのMac miniは34Bモデルを動かせますが、32GBのMac miniには収まりません。Appleは2026年8月25日にMac miniとMac Studioのラインアップを刷新しました（2026年9月22日から出荷中）。本ガイドでは、新しいハードウェアでローカルLLMを動かすための4つの階層——エントリーの常時稼働サーバーとしてのMac mini M6、より高性能なサーバーとしてのMac mini M5 Pro、ポータブルワークステーションとしてのMacBook Pro 16"（M5 ProまたはM5 Max）、デスクトップおよび超大容量メモリの選択肢としてのMac Studio（M5 MaxまたはM5 Ultra）——を、購入を決める数値、すなわちunified memory、メモリ帯域幅、tokens per secondの数値（小型モデルのテスト1件のみ。推定値はその旨を明記）、価格で比較します。2点の注意があります。第一に、Appleが示す開始価格は基本メモリ構成のものであり、ローカルLLMに必要なメモリ量のものではありません——$899のMac mini M6は16GB、$1,699のMac mini M5 Proは24GB、$2,499のMac Studio M5 Maxは36GBです——そのため、本ガイドで推奨する構成はより高価になります（32GBのM6は約$1,300、64GBのM5 Proは約$2,700、128GBのMac Studio M5 Maxは約$5,100）。第二に、新チップの独立したテストはまだ乏しい状況です。あるハンズオンテストが小さなモデルでM6とM5 ProのMac miniを測定したにとどまり、M5 MaxとM5 Ultraについては独立した70B測定を見つけられませんでした。そのため、本ガイドではこれらのチップの70B実測速度を示していません。MacStoriesとBGRは別のモデルでM5 Ultraをテストしています。本ページの$表記は米ドルの米国価格で、日本での販売価格は税・輸入コスト・為替・販売店により異なります。購入前にApple Store（apple.com/jp）の税込価格を確認し、価格.comで比較してください。',
     metaDescription:
       'おすすめMac比較：Mac mini M6 32GBは米国価格で約$1,300、M5 Pro 64GBは約$2,700、Mac Studio M5 Max 128GBは約$5,100。日本の価格は価格.comで確認。',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-ja.webp',
@@ -2400,9 +2400,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '2026年にローカルLLMを動かすにはどのMacを買うべきですか？',
         answer:
-          'まずunified memoryで、次に帯域幅で選びます——そしてチップではなくメモリに値段をつけて考えてください。Appleの開始価格は基本メモリ構成のみのものです。Mac mini M6 32GB（約$1,300；$899のベースモデルは16GB）はエントリーの選択肢で7B-14Bモデルを余裕でカバーします——30B〜34Bは短いコンテキストで非常にぎりぎり、70Bは収まりません。Mac mini M5 Pro 64GB（約$2,700；$1,699のベースモデルは24GB）は本格的な用途向けのコストパフォーマンスの選択肢で、常時稼働サーバーとして34Bモデルを静かに動かします。MacBook Pro 16" M5 Pro 64GBは34B-70B Q4向けのポータブルの選択肢で、M5 Max 128GBはQ5で70Bを動かします。Mac Studio M5 Max（64GBで約$3,500、128GBで約$5,100）はMac mini M5 Proの2倍の帯域幅を持つデスクトップの選択肢で、Mac Studio M5 Ultra（96GBで$5,499から、256GBで約$9,500、最大512GB）は最大のローカルモデル向けの極端な選択肢です。これらはすべて2026年9月22日から出荷されており、M5 Ultraの512GB構成も2026年10月28日から注文できます（$22,299から）。ここで示した$は米国価格です。日本での価格は税・為替・販売店で異なるため、Apple Store（apple.com/jp）と価格.comで確認してください。',
+          'まずunified memoryで、次に帯域幅で選びます——そしてチップではなくメモリに値段をつけて考えてください。Appleの開始価格は基本メモリ構成のみのものです。Mac mini M6 32GB（約$1,300；$899のベースモデルは16GB）はエントリーの選択肢で7B-14Bモデルをカバーします——30Bや70Bモデルは収まりません。Mac mini M5 Pro 64GB（約$2,700；$1,699のベースモデルは24GB）は本格的な用途向けのコストパフォーマンスの選択肢で、常時稼働サーバーとして34Bモデルを静かに動かします。MacBook Pro 16" M5 Pro 64GBは34B-70B Q4向けのポータブルの選択肢で、M5 Max 128GBはQ5で70Bを動かします。Mac Studio M5 Max（64GBで約$3,500、128GBで約$5,100）はMac mini M5 Proの2倍の帯域幅を持つデスクトップの選択肢で、Mac Studio M5 Ultra（96GBで$5,499から、256GBで約$9,500、最大512GB）は最大のローカルモデル向けの極端な選択肢です。これらはすべて2026年9月22日から出荷されており、M5 Ultraの512GB構成も2026年10月28日から注文できます（$22,299から）。ここで示した$は米国価格です。日本での価格は税・為替・販売店で異なるため、Apple Store（apple.com/jp）と価格.comで確認してください。',
         bullets: [
-          'エントリー：Mac mini M6 32GB、約$1,300、7B-14Bモデルが快適（32GBのメモリ上限）',
+          'エントリー：Mac mini M6 32GB、約$1,300、7B-14Bモデルのみ（32GBのメモリ上限）',
           'コスパ／常時稼働サーバー：Mac mini M5 Pro 64GB、約$2,700、34Bモデルと余裕の少ない70B Q4',
           'ポータブル：MacBook Pro 16" M5 Pro 64GBまたはM5 Max 128GB（約$5,000以上）、70Bまで',
           'デスクトップ：Mac Studio M5 Max 64GB 約$3,500または128GB 約$5,100；極端：M5 Ultra $5,499から、最大512GB',
@@ -2437,7 +2437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**unified memoryが拘束的な制約です。** Apple Siliconではモデルがシステムと一つのメモリプールを共有します——unified memoryに収まらないモデルは動きません。ターゲットモデルにメモリが合うMacを選び、その後で帯域幅とフォームファクターを最適化してください。',
           '**メモリは購入後にアップグレードできません。** Apple Siliconのunified memoryは基板に直付けされています。買ったものが恒久的な構成です——今だけでなく2年後に動かしたいモデルに合わせて容量を決めてください。',
-          '**エントリーの選択：Mac mini M6 32GB（米国価格で約$1,300）** ——Appleの2026年8月25日刷新のエントリーチップ、170GB/sの帯域幅、32GBのメモリ上限で快適なのは7B-14Bモデル。30B〜34Bは短いコンテキストで非常にぎりぎり、70Bは収まりません。広告されている$899は16GBモデルの価格です。',
+          '**エントリーの選択：Mac mini M6 32GB（米国価格で約$1,300）** ——Appleの2026年8月25日刷新のエントリーチップ、170GB/sの帯域幅、32GBのメモリ上限は7B-14Bモデルのみをカバー；30Bや70Bには不十分です。広告されている$899は16GBモデルの価格です。',
           '**コスパ／サーバーの選択：Mac mini M5 Pro 64GB（約$2,700）** ——静音、負荷時25-55W（推定）、電気代は年間約$26-39（$0.15/kWh、軽め〜混在利用の推定。日本の料金では異なります）、64GBで34Bモデルを動かし、70B Q4を余裕の少ない状態で収めます。広告されている$1,699は24GBモデルの価格です。',
           '**ポータブルの選択：MacBook Pro 16" M5 Pro 64GB（約$3,000-3,400）またはM5 Max 128GB（約$5,000以上）** ——307-614GB/sの帯域幅、70BをQ4からQ5まで実行。ポータビリティと引き換えに、持続負荷時にスロットリングが発生することがあります（程度は負荷や筐体により異なります）。',
           '**デスクトップの選択：Mac Studio M5 Max 64GB（約$3,500）または128GB（約$5,100）** ——614GB/sの帯域幅で、128GBモデルならQ5の70Bを動かします。2026年9月22日から出荷中；独立したベンチマークはまだ見つかっていません。',
@@ -2452,7 +2452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'クイックファクト',
         items: [
-          '**エントリー帯（約$1,300）：** Mac mini M6 32GB——170GB/sの帯域幅、7B-14Bモデルが快適。$899のベースモデルは16GBです。',
+          '**エントリー帯（約$1,300）：** Mac mini M6 32GB——170GB/sの帯域幅、7B-14Bモデルのみカバー。$899のベースモデルは16GBです。',
           '**サーバー帯（約$2,700）：** Mac mini M5 Pro 64GB——静音、常時稼働、最大34Bと余裕の少ない70B Q4を実行。$1,699のベースモデルは24GBです。',
           '**ポータブル帯（約$3,000-5,000以上）：** MacBook Pro 16" M5 Pro 64GB／M5 Max 128GB——移動先で70Bモデルを実行。',
           '**デスクトップ帯（約$3,500-5,100）：** Mac Studio M5 Max 64GB／128GB——614GB/s、128GBモデルならQ5で70Bを実行。',
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '編集部の選択：Mac mini M5 Pro 64GB',
         highlight: true,
         content:
-          '**ローカルAI専用にMacを選ぶ大半の購入者にとって、64GBのunified memoryを備えたMac mini M5 Proが、能力・価格・運用コストのバランスが取れた選択肢です。** 64GBは34Bまでのあらゆるモデルをコンテキストの余裕とともに収め、70B Q4も余裕の少ない状態で収め、静音で動作し、推論負荷時の消費電力はわずか25-55W（推定）です。約$2,700（$1,699のベースモデルは24GBのみ）で、本ガイドで64GBモデルを載せられるMacの中で最も安価です。家庭やオフィスの常時稼働AIサーバーとしても理想的です。7B-14Bモデルで用途が本当に足りる場合のみMac mini M6 32GB（約$1,300）にダウングレードしてください——その32GBの上限では30B〜34Bは非常にぎりぎりで、70Bには対応できません。同じメモリ容量で2倍の帯域幅が欲しいならMac Studio M5 Max 64GB（約$3,500）へ、ポータビリティが必要な場合のみMacBook Pro 16"へ、デスクトップでより高品質な70Bが必要な場合のみMac Studio M5 Max 128GB（約$5,100）へ、最大のローカルモデルが必要な場合はMac Studio M5 Ultraへステップアップしてください。',
+          '**ローカルAI専用にMacを選ぶ大半の購入者にとって、64GBのunified memoryを備えたMac mini M5 Proが、能力・価格・運用コストのバランスが取れた選択肢です。** 64GBは34Bまでのあらゆるモデルをコンテキストの余裕とともに収め、70B Q4も余裕の少ない状態で収め、静音で動作し、推論負荷時の消費電力はわずか25-55W（推定）です。約$2,700（$1,699のベースモデルは24GBのみ）で、本ガイドで64GBモデルを載せられるMacの中で最も安価です。家庭やオフィスの常時稼働AIサーバーとしても理想的です。7B-14Bモデルで用途が本当に足りる場合のみMac mini M6 32GB（約$1,300）にダウングレードしてください——その32GBの上限は30Bや70Bモデルには対応できません。同じメモリ容量で2倍の帯域幅が欲しいならMac Studio M5 Max 64GB（約$3,500）へ、ポータビリティが必要な場合のみMacBook Pro 16"へ、デスクトップでより高品質な70Bが必要な場合のみMac Studio M5 Max 128GB（約$5,100）へ、最大のローカルモデルが必要な場合はMac Studio M5 Ultraへステップアップしてください。',
         callouts: [
           {
             type: 'note',
@@ -2516,7 +2516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '速度（8B Q4）': '4Bテスト：約54 tok/s',
             '速度（70B Q4）': '収まらない（最大32GB）',
             '価格（米国）': '約$1,300',
-            '最適な用途': 'エントリー、14Bまで快適',
+            '最適な用途': 'エントリー、7B-14Bモデルのみ',
           },
           {
             'Mac': '[Mac mini M5 Pro 64GB](https://www.apple.com/mac-mini/)',
@@ -2599,18 +2599,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac mini M6 対 M5 Pro：静音の常時稼働サーバー',
         content:
-          '**Appleは2026年8月25日、Mac miniを2つのチップで刷新しました：M6（エントリー）とM5 Pro（本格的なローカルAI向けの推奨選択肢）で、どちらも2026年9月22日に出荷されました。** 当社の見解では、M5 Proは本ガイドの中で常時稼働サーバーに最もコスパの高いMacです——ほぼ無音に近い静音性、低消費電力で、最大34Bのモデルを、そして余裕の少ない70B Q4を動かせます。M6は能力がありますが32GBに制限されており、70Bモデルは除外され、30B〜34Bは短いコンテキストで非常にぎりぎりです。広告されている価格（$899と$1,699）は、基本の16GBモデルと24GBモデルのものです。32GBのM6は約$1,300、64GBのM5 Proは約$2,700です。',
+          '**Appleは2026年8月25日、Mac miniを2つのチップで刷新しました：M6（エントリー）とM5 Pro（本格的なローカルAI向けの推奨選択肢）で、どちらも2026年9月22日に出荷されました。** 当社の見解では、M5 Proは本ガイドの中で常時稼働サーバーに最もコスパの高いMacです——ほぼ無音に近い静音性、低消費電力で、最大34Bのモデルを、そして余裕の少ない70B Q4を動かせます。M6は能力がありますが32GBに制限されており、30Bと70Bモデルは除外されます。広告されている価格（$899と$1,699）は、基本の16GBモデルと24GBモデルのものです。32GBのM6は約$1,300、64GBのM5 Proは約$2,700です。',
         items: [
-          '**Mac mini M6（16GBで$899から；最大の32GBで約$1,300）：** 12コアCPU、12コアGPU、デュアル16コアNeural Engine、24GBと32GBで170GB/sの帯域幅（16GBでは153GB/s）。Appleは出荷終了のM4と比べてCPU性能が約40%向上、AI性能は最大4倍と述べています（Apple自身の主張です。大きな向上はプロンプト処理にあり、トークン生成は帯域幅に律速されます）。7B-14Bモデルを快適に処理します；32GBは厳格な上限で、70Bモデルは除外され、30B〜34Bは短いコンテキストで非常にぎりぎりです。',
+          '**Mac mini M6（16GBで$899から；最大の32GBで約$1,300）：** 12コアCPU、12コアGPU、デュアル16コアNeural Engine、24GBと32GBで170GB/sの帯域幅（16GBでは153GB/s）。Appleは出荷終了のM4と比べてCPU性能が約40%向上、AI性能は最大4倍と述べています（Apple自身の主張です。大きな向上はプロンプト処理にあり、トークン生成は帯域幅に律速されます）。7B-14Bモデルを快適に処理します；32GBは厳格な上限で、30Bと70Bモデルを除外します。',
           '**Mac mini M5 Pro（24GBで$1,699から；64GBで約$2,700）：** 推奨の選択肢。最大18コアCPU、20コアGPU（18/20コアで64GBのモデルは約$2,900）、307GB/sの帯域幅、Thunderbolt 5。34Bモデルを余裕を持って収め、70BもQ4で余裕の少ない状態で収めます。LLM、Whisperの音声認識、RAGパイプラインを同時に動かすのに十分なメモリです。',
           '**実測速度：** 独立したハンズオンテスト1件（LM StudioでのGemma 3 4B、基本メモリ構成のマシン）では、M6は毎秒約53-54トークン、M5 Proは約92-93トークンを生成し、どちらも最初のトークンまでの時間は0.5秒未満でした。約70%の差はM5 Proの帯域幅の優位に沿ったものです。これは小さなモデルでの単一テストであり、70Bの結果ではありません。',
           '**このMacを買う理由：** M5 ProはApple Silicon本格AIへの最も安い参入コストであり、静音動作、25-55W（推定）の消費電力（年間約$26-39の電気代。$0.15/kWhでの推定で、日本の料金では異なります）、そしてサーバーとしてクローゼットに収まるコンパクトな筐体です。7B-14Bで用途が本当に足りるならM6のほうが価格で上回ります。',
-          '**このMacを見送る理由：** M6の32GBの上限は70Bモデルを収められず、30Bモデルも短いコンテキストで非常にぎりぎりで、どちらのMac miniもポータブルではありません。本当の余裕を持った70Bが目標なら、代わりにMacBook ProかMac Studio M5 Maxを選んでください。',
+          '**このMacを見送る理由：** M6の32GBの上限は30Bや70Bモデルを収められず、どちらのMac miniもポータブルではありません。本当の余裕を持った70Bが目標なら、代わりにMacBook ProかMac Studio M5 Maxを選んでください。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '34Bや70Bモデルを計画しているなら、32GBのM6ではなく64GBのM5 Proを買ってください。追加のメモリは、快適なのが14B前後までか、34Bモデルを余裕で動かせるかの違いです——そしてApple Siliconのメモリは後から追加できません。',
+            text: '34Bや70Bモデルを計画しているなら、32GBのM6ではなく64GBのM5 Proを買ってください。追加のメモリは、14Bモデルで頭打ちになるか34Bモデルを余裕で動かすかの違いです——そしてApple Siliconのメモリは後から追加できません。',
           },
           {
             type: 'note',
@@ -2752,7 +2752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8Bモデル——8-9GB：** 16GB以上のあらゆるMacに収まります（Mac mini M6を含む）。32GBのMacなら快適な余裕が残ります。',
           '**13-14Bモデル——11-13GB：** macOSとコンテキストのオーバーヘッドを数えると32GBが必要です。Mac mini M6（32GB）以上。',
-          '**34Bモデル——21-25GB：** 実際には64GBが必要です。ここではMac mini M5 Pro 64GBがコスパの選択肢です——M6の32GBの上限では34Bモデルは短いコンテキストでぎりぎり収まる程度です。',
+          '**34Bモデル——21-25GB：** 実際には64GBが必要です。ここではMac mini M5 Pro 64GBがコスパの選択肢です——M6の32GBの上限では34Bモデルは収まりません。',
           '**Q4の70Bモデル——43+GB：** 最低64GBが必要で、コンテキストを加えると64GBは厳しくなります。Mac mini M5 Pro 64GBまたはMacBook Pro 16" M5 Pro 64GBが下限です。',
           '**Q5の70Bモデルまたは同時実行モデル——50-70GB以上：** 128GBが必要です。MacBook Pro 16" M5 Max 128GBまたはMac Studio M5 Max 128GB。',
           '**単一の70Bを超えるモデル、または非常に大きなMoEモデル——100GB以上：** 最大512GBのunified memoryに到達できるMac Studio M5 Ultraが必要です（512GB構成は2026年10月28日から注文可能、$22,299から）。',
@@ -2864,7 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**unified memoryではなくチップ名で買う。** メモリが少なすぎる高速なM5 Maxは、あなたのモデルを収められません。まずモデルが2-4GBの余裕とともにunified memoryに収まることを確認し、それから帯域幅を比較してください。',
           '**広告されている開始価格を、必要なMacの価格と読んでしまう。** $899で買えるのは16GBのMac mini M6、$1,699で24GBのMac mini M5 Pro、$2,499で36GBのMac Studio M5 Maxです。32GBのM6は約$1,300、64GBのM5 Proは約$2,700、128GBのM5 Maxは約$5,100です。',
-          '**Mac mini M6の32GBで30Bや70Bモデルに十分だと思い込む。** そうではありません。70Bは収まらず、30B〜34Bは短いコンテキストで非常にぎりぎりです。快適なのは14B前後までで、34B以上ではM5 Pro（64GB）が実用上の下限です。',
+          '**Mac mini M6の32GBの上限が30Bや70Bモデルをカバーすると思い込む。** そうではありません。32GBはおよそ14Bモデルで厳格な上限です——M5 Pro（64GB）が34B以上の下限です。',
           '**Apple Siliconのメモリがアップグレードできないことを忘れる。** メモリは直付けされています。少なく買ってしまうと唯一の解決策は新しいMacです——今日の必要より1段階上の容量にしてください。',
           '**価格を確認せずに512GBのMac Studio M5 Ultraを前提にする。** 価格は$22,299から（2026年10月28日から注文可能）で、256GB構成は約$9,500です。',
           '**デスクに固定の24時間365日サーバーにMacBook Proを買う。** 持続負荷でスロットリングすることがあります。常時稼働サーバーには、Mac mini M5 ProかMac Studioのほうが冷えて静かに動きます。',
@@ -2892,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ローカルLLMをうまく動かせる最も安いMacは何ですか？',
-            a: '本格的な用途向けには、64GBのMac mini M5 Pro（約$2,700）が、このガイドで64GBのunified memoryを備えた最も安いMacであり、ローカルLLMを十分にうまく動かせます。64GBのunified memoryはQ4量子化で34Bまでのあらゆるモデルを収め、70B Q4も余裕の少ない状態で収め、消費電力はわずか25-55W（推定）です。より軽い用途には、32GBのMac mini M6（約$1,300；$899のベースモデルは16GBのみ）が7B-14Bモデルをカバーしますが、32GBの上限では30B〜34Bは短いコンテキストで非常にぎりぎりで、70Bには対応できません——それが低価格の代償です。どちらも2026年9月22日に出荷されました。',
+            a: '本格的な用途向けには、64GBのMac mini M5 Pro（約$2,700）が、このガイドで64GBのunified memoryを備えた最も安いMacであり、ローカルLLMを十分にうまく動かせます。64GBのunified memoryはQ4量子化で34Bまでのあらゆるモデルを収め、70B Q4も余裕の少ない状態で収め、消費電力はわずか25-55W（推定）です。より軽い用途には、32GBのMac mini M6（約$1,300；$899のベースモデルは16GBのみ）が7B-14Bモデルをカバーしますが、32GBの上限は30Bや70Bモデルには対応できません——それが低価格の代償です。どちらも2026年9月22日に出荷されました。',
           },
           {
             q: 'Mac Studio M5はもう入手できますか？',
@@ -2904,7 +2904,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac mini M6はローカルLLMでどれくらい速いですか？',
-            a: '独立したハンズオンテスト1件では、Mac mini M6はLM StudioでのGemma 3 4Bで毎秒約53-54トークンを生成し、Mac mini M5 Proは約92-93トークンで、どちらも最初のトークンまでの時間は0.5秒未満でした。トークン生成はメモリ帯域幅に律速される（32GBのM6は170GB/s、M5 Proは307GB/s）ため、より大きなモデルではM6が目に見えて遅くなると予想され、32GBの上限により70Bモデルは除外され、30B〜34Bは短いコンテキストで非常にぎりぎりです。どちらのMac miniについても、独立した70B測定は見つかっていません。',
+            a: '独立したハンズオンテスト1件では、Mac mini M6はLM StudioでのGemma 3 4Bで毎秒約53-54トークンを生成し、Mac mini M5 Proは約92-93トークンで、どちらも最初のトークンまでの時間は0.5秒未満でした。トークン生成はメモリ帯域幅に律速される（32GBのM6は170GB/s、M5 Proは307GB/s）ため、より大きなモデルではM6が目に見えて遅くなると予想され、32GBの上限により30Bと70Bモデルは除外されます。どちらのMac miniについても、独立した70B測定は見つかっていません。',
           },
           {
             q: 'ローカルAI向けのMac Studioの代わりになる良い選択肢は何ですか？',
@@ -2977,7 +2977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026 年最适合本地 AI 的 Mac：Mac mini vs Mac Studio vs MacBook Pro',
     seoTitle: '2026本地AI最佳Mac：Mini vs Studio vs MBP',
     intro:
-      '大多数关于「Mac 跑 AI」的建议都盯着芯片型号，但真正决定选择的数字是统一内存。在 Apple Silicon 上，模型与其他一切共用同一个内存池，因此一台 64 GB 的 Mac mini 能跑 34B 模型，而在 32 GB 的 Mac mini 上只能在短上下文下非常勉强地装下。Apple 在 2026 年 8 月 25 日更新了 Mac mini 和 Mac Studio 产品线（自 2026 年 9 月 22 日起发货），本指南在新硬件上比较四个档位来运行本地 LLM——作为经济型常开服务器的入门款 Mac mini M6、更强的服务器 Mac mini M5 Pro、作为便携工作站的 MacBook Pro 16"（M5 Pro 或 M5 Max），以及作为桌面和超大内存选择的 Mac Studio（M5 Max 或 M5 Ultra）——从决定购买的几个数字：统一内存、内存带宽、现有的每秒 token 数（仅一项小模型实测，估算值另行标注）和价格。有两点提醒：Apple 宣传的起售价只包含基础内存，而不是本地 LLM 所需的内存——$899 的 Mac mini M6 只有 16 GB，$1,699 的 Mac mini M5 Pro 只有 24 GB，$2,499 的 Mac Studio M5 Max 只有 36 GB——因此本文推荐的配置要贵得多（32 GB 的 M6 约 $1,300，64 GB 的 M5 Pro 约 $2,700，128 GB 的 Mac Studio M5 Max 约 $5,100）。另外，对新芯片的独立测试仍然很少：一项实测在小模型上测试了 M6 和 M5 Pro 版 Mac mini，而我们没有找到针对 M5 Max 或 M5 Ultra 的独立 70B 实测，因此本指南不给出这些芯片的 70B 实测速度。MacStories 和 BGR 已用其他模型测试过 M5 Ultra。价格为最近一次更新时的美国官方标价；购买前请确认当前 Apple Store 价格。',
+      '大多数关于「Mac 跑 AI」的建议都盯着芯片型号，但真正决定选择的数字是统一内存。在 Apple Silicon 上，模型与其他一切共用同一个内存池，因此一台 64 GB 的 Mac mini 能跑 34B 模型，而一台 32 GB 的 Mac mini 却装不下。Apple 在 2026 年 8 月 25 日更新了 Mac mini 和 Mac Studio 产品线（自 2026 年 9 月 22 日起发货），本指南在新硬件上比较四个档位来运行本地 LLM——作为经济型常开服务器的入门款 Mac mini M6、更强的服务器 Mac mini M5 Pro、作为便携工作站的 MacBook Pro 16"（M5 Pro 或 M5 Max），以及作为桌面和超大内存选择的 Mac Studio（M5 Max 或 M5 Ultra）——从决定购买的几个数字：统一内存、内存带宽、现有的每秒 token 数（仅一项小模型实测，估算值另行标注）和价格。有两点提醒：Apple 宣传的起售价只包含基础内存，而不是本地 LLM 所需的内存——$899 的 Mac mini M6 只有 16 GB，$1,699 的 Mac mini M5 Pro 只有 24 GB，$2,499 的 Mac Studio M5 Max 只有 36 GB——因此本文推荐的配置要贵得多（32 GB 的 M6 约 $1,300，64 GB 的 M5 Pro 约 $2,700，128 GB 的 Mac Studio M5 Max 约 $5,100）。另外，对新芯片的独立测试仍然很少：一项实测在小模型上测试了 M6 和 M5 Pro 版 Mac mini，而我们没有找到针对 M5 Max 或 M5 Ultra 的独立 70B 实测，因此本指南不给出这些芯片的 70B 实测速度。MacStories 和 BGR 已用其他模型测试过 M5 Ultra。价格为最近一次更新时的美国官方标价；购买前请确认当前 Apple Store 价格。',
     metaDescription:
       'Mac mini M6 32GB约$1,300，M5 Pro 64GB约$2,700。Mac Studio M5 Max 128GB约$5,100，M5 Ultra起$5,499。统一内存、带宽与真实价格对比。',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-zh.webp',
@@ -3024,9 +3024,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '2026 年运行本地 LLM 应该买哪台 Mac？',
         answer:
-          '先按统一内存买，再看带宽——而且要为内存定价，而不是为芯片定价：Apple 的起售价只包含基础内存。Mac mini M6 32 GB（约 $1,300；$899 的基础款只有 16 GB）是经济入门款，可从容覆盖 7B-14B 模型——30B-34B 在短上下文下非常吃紧，70B 装不下。Mac mini M5 Pro 64 GB（约 $2,700；$1,699 的基础款只有 24 GB）是认真使用的性价比之选，作为常开服务器静音运行 34B 模型。MacBook Pro 16" M5 Pro 64 GB 是 34B-70B Q4 的便携之选，128 GB 的 M5 Max 以 Q5 运行 70B。Mac Studio M5 Max（64 GB 约 $3,500，128 GB 约 $5,100）是带宽达到 Mac mini M5 Pro 两倍的桌面之选，Mac Studio M5 Ultra（96 GB 起售价 $5,499，256 GB 约 $9,500，最高 512 GB）是运行最大本地模型的极限之选。以上机型自 2026 年 9 月 22 日起发货；M5 Ultra 512 GB 配置自 2026 年 10 月 28 日起可订购（$22,299 起）。',
+          '先按统一内存买，再看带宽——而且要为内存定价，而不是为芯片定价：Apple 的起售价只包含基础内存。Mac mini M6 32 GB（约 $1,300；$899 的基础款只有 16 GB）是经济入门款，覆盖 7B-14B 模型——装不下 30B 或 70B 模型。Mac mini M5 Pro 64 GB（约 $2,700；$1,699 的基础款只有 24 GB）是认真使用的性价比之选，作为常开服务器静音运行 34B 模型。MacBook Pro 16" M5 Pro 64 GB 是 34B-70B Q4 的便携之选，128 GB 的 M5 Max 以 Q5 运行 70B。Mac Studio M5 Max（64 GB 约 $3,500，128 GB 约 $5,100）是带宽达到 Mac mini M5 Pro 两倍的桌面之选，Mac Studio M5 Ultra（96 GB 起售价 $5,499，256 GB 约 $9,500，最高 512 GB）是运行最大本地模型的极限之选。以上机型自 2026 年 9 月 22 日起发货；M5 Ultra 512 GB 配置自 2026 年 10 月 28 日起可订购（$22,299 起）。',
         bullets: [
-          '经济款：Mac mini M6 32 GB，约 $1,300，从容运行 7B-14B 模型（32 GB 内存上限）',
+          '经济款：Mac mini M6 32 GB，约 $1,300，仅限 7B-14B 模型（32 GB 内存上限）',
           '性价比 / 常开服务器：Mac mini M5 Pro 64 GB，约 $2,700，34B 模型及较紧张的 70B Q4',
           '便携：MacBook Pro 16" M5 Pro 64 GB 或 M5 Max 128 GB（约 $5,000 以上），最高支持 70B',
           '桌面：Mac Studio M5 Max 64 GB 约 $3,500 或 128 GB 约 $5,100；极限：M5 Ultra 起售价 $5,499，最高 512 GB',
@@ -3061,7 +3061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**统一内存是决定性约束。** 在 Apple Silicon 上，模型与系统共用一个内存池——装不进统一内存的模型根本无法运行。先选统一内存匹配目标模型的 Mac，再针对带宽和外形优化。',
           '**内存购买后无法升级。** Apple Silicon 的统一内存是焊死的。你买到的就是永久配置——按两年后想跑的模型来确定容量，而不是只看当下。',
-          '**经济款之选：Mac mini M6 32 GB（约 $1,300）** ——Apple 2026 年 8 月 25 日更新中的入门芯片，170 GB/s 带宽，32 GB 内存上限下可从容运行 7B-14B 模型；30B-34B 在短上下文下非常吃紧，70B 装不下。宣传的 $899 是 16 GB 版本。',
+          '**经济款之选：Mac mini M6 32 GB（约 $1,300）** ——Apple 2026 年 8 月 25 日更新中的入门芯片，170 GB/s 带宽，32 GB 内存上限仅覆盖 7B-14B 模型；不足以运行 30B 或 70B。宣传的 $899 是 16 GB 版本。',
           '**性价比 / 服务器之选：Mac mini M5 Pro 64 GB（约 $2,700）** ——静音，满载 25-55 W（估算），每年电费约 $26-39，64 GB 可跑 34B 模型并较紧张地装下 70B Q4。宣传的 $1,699 是 24 GB 版本。',
           '**便携之选：MacBook Pro 16" M5 Pro 64 GB（约 $3,000-3,400）或 M5 Max 128 GB（约 $5,000 以上）** ——307-614 GB/s 带宽，运行 70B 从 Q4 到 Q5。为了便携，持续负载下可能出现降频（幅度因负载和机身而异）。',
           '**桌面之选：Mac Studio M5 Max 64 GB（约 $3,500）或 128 GB（约 $5,100）** ——614 GB/s 带宽，128 GB 版本可以 Q5 运行 70B。自 2026 年 9 月 22 日起发货；我们尚未找到独立基准测试。',
@@ -3076,7 +3076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '速览',
         items: [
-          '**经济级（约 $1,300）：** Mac mini M6 32 GB——170 GB/s 带宽，可从容运行 7B-14B 模型。$899 的基础款只有 16 GB。',
+          '**经济级（约 $1,300）：** Mac mini M6 32 GB——170 GB/s 带宽，仅覆盖 7B-14B 模型。$899 的基础款只有 16 GB。',
           '**服务器级（约 $2,700）：** Mac mini M5 Pro 64 GB——静音、常开，最高可跑 34B 及较紧张的 70B Q4。$1,699 的基础款只有 24 GB。',
           '**便携级（约 $3,000-5,000 以上）：** MacBook Pro 16" M5 Pro 64 GB／M5 Max 128 GB——可在移动中跑 70B 模型。',
           '**桌面级（约 $3,500-5,100）：** Mac Studio M5 Max 64 GB／128 GB——614 GB/s，128 GB 版本可以 Q5 跑 70B。',
@@ -3092,7 +3092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '编辑推荐：Mac mini M5 Pro 64 GB',
         highlight: true,
         content:
-          '**对于大多数专门为本地 AI 挑选 Mac 的购买者来说，配备 64 GB 统一内存的 Mac mini M5 Pro 是在能力、价格和运行成本之间取得平衡的选择。** 它的 64 GB 能装下最高 34B 的所有模型并留有上下文余量，也能较紧张地装下 70B Q4，运行静音，推理负载下功耗仅 25-55 W（估算），约 $2,700 的价格（$1,699 的基础款只有 24 GB）使它成为本指南中能容纳 64 GB 模型的价格最低的 Mac。它也是理想的家用或办公常开 AI 服务器。只有当 7B-14B 模型确实能满足你的使用场景时，才降级选择 Mac mini M6 32 GB（约 $1,300）——它的 32 GB 上限让 30B-34B 非常吃紧，且无法支持 70B 模型。如果你想在相同内存下获得两倍的内存带宽，就升级到 Mac Studio M5 Max 64 GB（约 $3,500）；只有当你需要便携性时，才升级到 MacBook Pro 16"；只有当你需要在桌面以更高质量跑 70B 时，才升级到 Mac Studio M5 Max 128 GB（约 $5,100）；如果你需要运行最大的本地模型，则升级到 Mac Studio M5 Ultra。',
+          '**对于大多数专门为本地 AI 挑选 Mac 的购买者来说，配备 64 GB 统一内存的 Mac mini M5 Pro 是在能力、价格和运行成本之间取得平衡的选择。** 它的 64 GB 能装下最高 34B 的所有模型并留有上下文余量，也能较紧张地装下 70B Q4，运行静音，推理负载下功耗仅 25-55 W（估算），约 $2,700 的价格（$1,699 的基础款只有 24 GB）使它成为本指南中能容纳 64 GB 模型的价格最低的 Mac。它也是理想的家用或办公常开 AI 服务器。只有当 7B-14B 模型确实能满足你的使用场景时，才降级选择 Mac mini M6 32 GB（约 $1,300）——它的 32 GB 上限无法支持 30B 或 70B 模型。如果你想在相同内存下获得两倍的内存带宽，就升级到 Mac Studio M5 Max 64 GB（约 $3,500）；只有当你需要便携性时，才升级到 MacBook Pro 16"；只有当你需要在桌面以更高质量跑 70B 时，才升级到 Mac Studio M5 Max 128 GB（约 $5,100）；如果你需要运行最大的本地模型，则升级到 Mac Studio M5 Ultra。',
         callouts: [
           {
             type: 'note',
@@ -3140,7 +3140,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '速度（8B Q4）': '4B 测试：约 54 tok/s',
             '速度（70B Q4）': '装不下（最高 32 GB）',
             '价格（美国）': '约 $1,300',
-            '最适合': '经济入门，14B 以内从容',
+            '最适合': '经济入门，仅限 7B-14B 模型',
           },
           {
             'Mac': '[Mac mini M5 Pro 64 GB](https://www.apple.com/mac-mini/)',
@@ -3223,18 +3223,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac mini M6 对比 M5 Pro：静音常开服务器',
         content:
-          '**Apple 在 2026 年 8 月 25 日用两款芯片更新了 Mac mini：M6（经济款）和 M5 Pro（认真使用本地 AI 的推荐之选），两者均已于 2026 年 9 月 22 日发货。** 我们认为 M5 Pro 是本指南中最适合用作常开服务器的高性价比 Mac——近乎静音、低功耗，最高可跑 34B 模型，并能较紧张地运行 70B Q4。M6 能力不错，但受限于 32 GB，排除了 70B 模型，30B-34B 在短上下文下非常吃紧。宣传的价格（$899 和 $1,699）对应的是 16 GB 和 24 GB 的基础款；32 GB 的 M6 约 $1,300，64 GB 的 M5 Pro 约 $2,700。',
+          '**Apple 在 2026 年 8 月 25 日用两款芯片更新了 Mac mini：M6（经济款）和 M5 Pro（认真使用本地 AI 的推荐之选），两者均已于 2026 年 9 月 22 日发货。** 我们认为 M5 Pro 是本指南中最适合用作常开服务器的高性价比 Mac——近乎静音、低功耗，最高可跑 34B 模型，并能较紧张地运行 70B Q4。M6 能力不错，但受限于 32 GB，排除了 30B 和 70B 模型。宣传的价格（$899 和 $1,699）对应的是 16 GB 和 24 GB 的基础款；32 GB 的 M6 约 $1,300，64 GB 的 M5 Pro 约 $2,700。',
         items: [
-          '**Mac mini M6（16 GB 起售价 $899；32 GB 约 $1,300，为最高配置）：** 12 核 CPU、12 核 GPU、双 16 核神经网络引擎，24 GB 和 32 GB 版本带宽为 170 GB/s（16 GB 版本为 153 GB/s）。Apple 表示相较停产的 M4，CPU 性能提升约 40%，AI 性能最高提升 4 倍（这是 Apple 自己的宣称；更大的提升体现在提示词处理上，而 token 生成受限于带宽）。可以从容处理 7B-14B 模型；32 GB 是硬性上限，排除了 70B 模型，30B-34B 在短上下文下非常吃紧。',
+          '**Mac mini M6（16 GB 起售价 $899；32 GB 约 $1,300，为最高配置）：** 12 核 CPU、12 核 GPU、双 16 核神经网络引擎，24 GB 和 32 GB 版本带宽为 170 GB/s（16 GB 版本为 153 GB/s）。Apple 表示相较停产的 M4，CPU 性能提升约 40%，AI 性能最高提升 4 倍（这是 Apple 自己的宣称；更大的提升体现在提示词处理上，而 token 生成受限于带宽）。可以从容处理 7B-14B 模型；32 GB 是硬性上限，排除了 30B 和 70B 模型。',
           '**Mac mini M5 Pro（24 GB 起售价 $1,699；64 GB 约 $2,700）：** 推荐之选。最高 18 核 CPU、20 核 GPU（配 64 GB 的 18/20 核型号约 $2,900），307 GB/s 带宽，Thunderbolt 5。留有余量地装下 34B 模型，并较紧张地以 Q4 装下 70B。内存足以同时运行一个 LLM、Whisper 语音转文字和一条 RAG 流水线。',
           '**实测速度：** 在一项独立实测中（基础内存机器上，在 LM Studio 中运行 Gemma 3 4B），M6 每秒生成约 53-54 个 token，M5 Pro 约 92-93 个，两者的首 token 时间都在半秒以内。约 70% 的差距与 M5 Pro 的带宽优势相符。这只是一项小模型测试，而不是 70B 的结果。',
           '**为什么买这台 Mac：** M5 Pro 是进入认真的 Apple Silicon AI 的最低成本选择、静音运行、25-55 W（估算） 功耗（每年电费约 $26-39），体积小巧可作为服务器塞进柜子。如果 7B-14B 确实能满足你的使用场景，M6 在价格上更胜一筹。',
-          '**为什么跳过这台 Mac：** M6 的 32 GB 上限装不下 70B 模型，30B 模型在短上下文下也非常吃紧，且两款 Mac mini 都不便携。如果目标是有真实余量的 70B，请改选 MacBook Pro 或 Mac Studio M5 Max。',
+          '**为什么跳过这台 Mac：** M6 的 32 GB 上限装不下 30B 或 70B 模型，且两款 Mac mini 都不便携。如果目标是有真实余量的 70B，请改选 MacBook Pro 或 Mac Studio M5 Max。',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '如果 34B 或 70B 模型在你的计划之内，请买 64 GB 的 M5 Pro，而不是 32 GB 的 M6。多出的内存是「仅在约 14B 以内从容」与「从容运行 34B 模型」的区别——而且 Apple Silicon 的内存以后无法添加。',
+            text: '如果 34B 或 70B 模型在你的计划之内，请买 64 GB 的 M5 Pro，而不是 32 GB 的 M6。多出的内存是「止步于 14B 模型」与「从容运行 34B 模型」的区别——而且 Apple Silicon 的内存以后无法添加。',
           },
           {
             type: 'note',
@@ -3376,7 +3376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8B 模型——8-9 GB：** 适用于任何 16 GB 或以上的 Mac，包括 Mac mini M6。32 GB 的 Mac 留有宽裕余量。',
           '**13-14B 模型——11-13 GB：** 计入 macOS 和上下文开销后需要 32 GB。Mac mini M6（32 GB）及以上。',
-          '**34B 模型——21-25 GB：** 实际需要 64 GB。Mac mini M5 Pro 64 GB 在这一档是性价比之选——M6 的 32 GB 上限下 34B 模型只能在短上下文下非常勉强地装下。',
+          '**34B 模型——21-25 GB：** 实际需要 64 GB。Mac mini M5 Pro 64 GB 在这一档是性价比之选——M6 的 32 GB 上限装不下 34B 模型。',
           '**Q4 的 70B 模型——43+ GB：** 至少需要 64 GB，而加上上下文后 64 GB 会很紧。Mac mini M5 Pro 64 GB 或 MacBook Pro 16" M5 Pro 64 GB 是底线。',
           '**Q5 的 70B 模型或并行模型——50-70 GB+：** 需要 128 GB。MacBook Pro 16" M5 Max 128 GB 或一台 Mac Studio M5 Max 128 GB。',
           '**超过单个 70B 的模型，或非常大的 MoE 模型——100 GB+：** 需要 Mac Studio M5 Ultra，最高可达 512 GB 统一内存（512 GB 配置自 2026 年 10 月 28 日起可订购，$22,299 起）。',
@@ -3452,7 +3452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**按芯片名称而不是统一内存来买。** 一颗更快但内存太少的 M5 Max 装不下你的模型。先确认模型能装进统一内存并留有 2-4 GB 余量，再比较带宽。',
           '**把宣传的起售价当成你需要的那台 Mac 的价格。** $899 买到的是 16 GB 的 Mac mini M6，$1,699 是 24 GB 的 Mac mini M5 Pro，$2,499 是 36 GB 的 Mac Studio M5 Max。32 GB 的 M6 约 $1,300，64 GB 的 M5 Pro 约 $2,700，128 GB 的 M5 Max 约 $5,100。',
-          '**以为 Mac mini M6 的 32 GB 足以运行 30B 或 70B 模型。** 并非如此。70B 装不下，30B-34B 只能在短上下文下非常勉强地运行。32 GB 在约 14B 以内才从容——34B 及以上，M5 Pro（64 GB）才是实际的底线。',
+          '**以为 Mac mini M6 的 32 GB 上限能覆盖 30B 或 70B 模型。** 并非如此。32 GB 在约 14B 模型处是硬性上限——M5 Pro（64 GB）才是 34B 及以上的底线。',
           '**忘记 Apple Silicon 的内存无法升级。** 内存是焊死的。买少了，唯一的补救就是换一台新 Mac——按比今天需求高一档来配置。',
           '**没确认价格就把 512 GB 的 Mac Studio M5 Ultra 纳入计划。** 它 $22,299 起（自 2026 年 10 月 28 日起可订购），256 GB 配置约 $9,500。',
           '**为固定在桌面的 7×24 小时服务器买 MacBook Pro。** 它在持续负载下可能降频。对于常开服务器，Mac mini M5 Pro 或 Mac Studio 更凉快也更安静。',
@@ -3480,7 +3480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '能很好运行本地 LLM 的最便宜 Mac 是哪台？',
-            a: '对于认真使用而言，64 GB 的 Mac mini M5 Pro（约 $2,700）是本指南中配备 64 GB 统一内存、足以很好运行本地 LLM 的价格最低的 Mac。它的 64 GB 统一内存在 Q4 量化下能装下最高 34B 的所有模型，并较紧张地装下 70B Q4，功耗仅 25-55 W（估算）。对于更轻度的使用，32 GB 的 Mac mini M6（约 $1,300；$899 的基础款只有 16 GB）覆盖 7B-14B 模型，但其 32 GB 上限让 30B-34B 在短上下文下非常吃紧，且装不下 70B 模型——这是较低价格的代价。两者均已于 2026 年 9 月 22 日发货。',
+            a: '对于认真使用而言，64 GB 的 Mac mini M5 Pro（约 $2,700）是本指南中配备 64 GB 统一内存、足以很好运行本地 LLM 的价格最低的 Mac。它的 64 GB 统一内存在 Q4 量化下能装下最高 34B 的所有模型，并较紧张地装下 70B Q4，功耗仅 25-55 W（估算）。对于更轻度的使用，32 GB 的 Mac mini M6（约 $1,300；$899 的基础款只有 16 GB）覆盖 7B-14B 模型，但其 32 GB 上限装不下 30B 或 70B 模型——这是较低价格的代价。两者均已于 2026 年 9 月 22 日发货。',
           },
           {
             q: 'Mac Studio M5 已经上市了吗？',
@@ -3492,7 +3492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac mini M6 跑本地 LLM 有多快？',
-            a: '在一项独立实测中，Mac mini M6 在 LM Studio 里运行 Gemma 3 4B，每秒生成约 53-54 个 token，而 Mac mini M5 Pro 约为 92-93 个，两者的首 token 时间都在半秒以内。token 生成受限于内存带宽（32 GB 的 M6 为 170 GB/s，M5 Pro 为 307 GB/s），因此在更大的模型上，M6 明显会更慢，而且它的 32 GB 上限排除了 70B 模型，30B-34B 在短上下文下非常吃紧。我们没有找到针对这两款 Mac mini 的独立 70B 实测。',
+            a: '在一项独立实测中，Mac mini M6 在 LM Studio 里运行 Gemma 3 4B，每秒生成约 53-54 个 token，而 Mac mini M5 Pro 约为 92-93 个，两者的首 token 时间都在半秒以内。token 生成受限于内存带宽（32 GB 的 M6 为 170 GB/s，M5 Pro 为 307 GB/s），因此在更大的模型上，M6 明显会更慢，而且它的 32 GB 上限排除了 30B 和 70B 模型。我们没有找到针对这两款 Mac mini 的独立 70B 实测。',
           },
           {
             q: '本地 AI 有什么好的 Mac Studio 替代品？',
@@ -3553,7 +3553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'O melhor Mac para IA local 2026: Mac Mini vs Mac Studio vs MacBook Pro',
     seoTitle: 'O melhor Mac para IA local 2026: Mini vs Studio vs MBP',
     intro:
-      'A maioria dos conselhos sobre Mac para IA foca no nome do chip, quando o número que realmente define a decisão é a memória unificada. No Apple Silicon o modelo vive no mesmo pool de memória que todo o resto, então um Mac Mini de 64 GB consegue executar um modelo 34B que em um Mac Mini de 32 GB, mesmo mais rápido, só cabe muito apertado, com contexto curto. A Apple renovou as linhas Mac Mini e Mac Studio em 25 de agosto de 2026 (entregues desde 22 de setembro de 2026), e este guia compara quatro níveis para executar LLMs locais no novo hardware — o Mac Mini M6 de entrada como servidor econômico sempre ativo, o Mac Mini M5 Pro como servidor mais capaz, o MacBook Pro 16" como estação de trabalho portátil (M5 Pro ou M5 Max), e o Mac Studio (M5 Max ou M5 Ultra) como opções de desktop e memória extrema — nos números que decidem uma compra: memória unificada, largura de banda de memória, números de tokens por segundo quando existem (um teste com modelo pequeno; as estimativas são identificadas) e preço. Duas ressalvas: os preços iniciais anunciados pela Apple cobrem apenas a memória base, não a memória de que os LLMs locais precisam — o Mac Mini M6 de US$ 899 tem 16 GB, o Mac Mini M5 Pro de US$ 1.699 tem 24 GB e o Mac Studio M5 Max de US$ 2.499 tem 36 GB — então as configurações recomendadas aqui custam mais (um M6 de 32 GB custa cerca de US$ 1.300, um M5 Pro de 64 GB cerca de US$ 2.700, um Mac Studio M5 Max de 128 GB cerca de US$ 5.100). E os testes independentes dos novos chips ainda são escassos: um teste prático mediu o Mac Mini M6 e o M5 Pro em um modelo pequeno, e não encontramos medições independentes de 70B para o M5 Max nem para o M5 Ultra, então este guia não informa nenhuma velocidade 70B medida para esses chips. A MacStories e a BGR testaram o M5 Ultra com outros modelos. Os preços são preços de tabela nos EUA na data da última atualização; confirme o preço atual na Apple Store antes de comprar.',
+      'A maioria dos conselhos sobre Mac para IA foca no nome do chip, quando o número que realmente define a decisão é a memória unificada. No Apple Silicon o modelo vive no mesmo pool de memória que todo o resto, então um Mac Mini de 64 GB consegue executar um modelo 34B que um Mac Mini de 32 GB, mesmo mais rápido, não consegue carregar. A Apple renovou as linhas Mac Mini e Mac Studio em 25 de agosto de 2026 (entregues desde 22 de setembro de 2026), e este guia compara quatro níveis para executar LLMs locais no novo hardware — o Mac Mini M6 de entrada como servidor econômico sempre ativo, o Mac Mini M5 Pro como servidor mais capaz, o MacBook Pro 16" como estação de trabalho portátil (M5 Pro ou M5 Max), e o Mac Studio (M5 Max ou M5 Ultra) como opções de desktop e memória extrema — nos números que decidem uma compra: memória unificada, largura de banda de memória, números de tokens por segundo quando existem (um teste com modelo pequeno; as estimativas são identificadas) e preço. Duas ressalvas: os preços iniciais anunciados pela Apple cobrem apenas a memória base, não a memória de que os LLMs locais precisam — o Mac Mini M6 de US$ 899 tem 16 GB, o Mac Mini M5 Pro de US$ 1.699 tem 24 GB e o Mac Studio M5 Max de US$ 2.499 tem 36 GB — então as configurações recomendadas aqui custam mais (um M6 de 32 GB custa cerca de US$ 1.300, um M5 Pro de 64 GB cerca de US$ 2.700, um Mac Studio M5 Max de 128 GB cerca de US$ 5.100). E os testes independentes dos novos chips ainda são escassos: um teste prático mediu o Mac Mini M6 e o M5 Pro em um modelo pequeno, e não encontramos medições independentes de 70B para o M5 Max nem para o M5 Ultra, então este guia não informa nenhuma velocidade 70B medida para esses chips. A MacStories e a BGR testaram o M5 Ultra com outros modelos. Os preços são preços de tabela nos EUA na data da última atualização; confirme o preço atual na Apple Store antes de comprar.',
     metaDescription:
       'Mac Mini M6 32GB ~US$ 1.300, M5 Pro 64GB ~US$ 2.700. Mac Studio M5 Max 128GB ~US$ 5.100, M5 Ultra a partir de US$ 5.499. Memória, largura de banda e preços reais.',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-pt.webp',
@@ -3600,9 +3600,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Qual Mac devo comprar para executar LLMs locais em 2026?',
         answer:
-          'Compre pela memória unificada, depois pela largura de banda — e some o preço da memória, não do chip: os preços iniciais da Apple cobrem apenas a memória base. Um Mac Mini M6 de 32 GB (cerca de US$ 1.300; o modelo base de US$ 899 tem 16 GB) é a entrada econômica e cobre com folga modelos 7B-14B — 30B-34B fica muito apertado com contexto curto e 70B não cabe. Um Mac Mini M5 Pro de 64 GB (cerca de US$ 2.700; o modelo base de US$ 1.699 tem 24 GB) é a opção com melhor custo-benefício para uso sério e executa modelos 34B silenciosamente como servidor sempre ativo. Um MacBook Pro 16" M5 Pro de 64 GB é a opção portátil para 34B-70B Q4, e o M5 Max de 128 GB executa 70B em Q5. Um Mac Studio M5 Max (64 GB cerca de US$ 3.500, 128 GB cerca de US$ 5.100) é a opção de desktop com o dobro da largura de banda do Mac Mini M5 Pro, e o Mac Studio M5 Ultra (a partir de US$ 5.499 com 96 GB, 256 GB cerca de US$ 9.500, até 512 GB) é a opção extrema para os maiores modelos locais. Todos são entregues desde 22 de setembro de 2026; a configuração M5 Ultra de 512 GB pode ser encomendada desde 28 de outubro de 2026 (a partir de US$ 22.299).',
+          'Compre pela memória unificada, depois pela largura de banda — e some o preço da memória, não do chip: os preços iniciais da Apple cobrem apenas a memória base. Um Mac Mini M6 de 32 GB (cerca de US$ 1.300; o modelo base de US$ 899 tem 16 GB) é a entrada econômica e cobre modelos 7B-14B — modelos 30B ou 70B não cabem. Um Mac Mini M5 Pro de 64 GB (cerca de US$ 2.700; o modelo base de US$ 1.699 tem 24 GB) é a opção com melhor custo-benefício para uso sério e executa modelos 34B silenciosamente como servidor sempre ativo. Um MacBook Pro 16" M5 Pro de 64 GB é a opção portátil para 34B-70B Q4, e o M5 Max de 128 GB executa 70B em Q5. Um Mac Studio M5 Max (64 GB cerca de US$ 3.500, 128 GB cerca de US$ 5.100) é a opção de desktop com o dobro da largura de banda do Mac Mini M5 Pro, e o Mac Studio M5 Ultra (a partir de US$ 5.499 com 96 GB, 256 GB cerca de US$ 9.500, até 512 GB) é a opção extrema para os maiores modelos locais. Todos são entregues desde 22 de setembro de 2026; a configuração M5 Ultra de 512 GB pode ser encomendada desde 28 de outubro de 2026 (a partir de US$ 22.299).',
         bullets: [
-          'Econômico: Mac Mini M6 32 GB, cerca de US$ 1.300, folgado em modelos 7B-14B (teto de memória de 32 GB)',
+          'Econômico: Mac Mini M6 32 GB, cerca de US$ 1.300, apenas modelos 7B-14B (teto de memória de 32 GB)',
           'Custo-benefício / servidor sempre ativo: Mac Mini M5 Pro 64 GB, cerca de US$ 2.700, modelos 34B e 70B Q4 apertado',
           'Portátil: MacBook Pro 16" M5 Pro 64 GB ou M5 Max 128 GB (cerca de US$ 5.000+), até 70B',
           'Desktop: Mac Studio M5 Max 64 GB ~US$ 3.500 ou 128 GB ~US$ 5.100; extremo: M5 Ultra a partir de US$ 5.499, até 512 GB',
@@ -3637,7 +3637,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**A memória unificada é a restrição determinante.** No Apple Silicon o modelo compartilha um único pool de memória com o sistema — um modelo que não cabe na memória unificada não consegue ser executado. Escolha o Mac cuja memória se ajuste ao seu modelo-alvo, depois otimize a largura de banda e o fator de forma.',
           '**A memória não pode ser atualizada após a compra.** A memória unificada do Apple Silicon é soldada. O que você compra é permanente — dimensione para o modelo que vai querer daqui a dois anos, não apenas para hoje.',
-          '**Opção econômica: Mac Mini M6 32 GB (cerca de US$ 1.300)** — chip de entrada da atualização da Apple de 25 de agosto de 2026, 170 GB/s de largura de banda, teto de memória de 32 GB, folgado para modelos 7B-14B; 30B-34B fica muito apertado com contexto curto e 70B não cabe. Os US$ 899 anunciados são do modelo de 16 GB.',
+          '**Opção econômica: Mac Mini M6 32 GB (cerca de US$ 1.300)** — chip de entrada da atualização da Apple de 25 de agosto de 2026, 170 GB/s de largura de banda, teto de memória de 32 GB que cobre apenas modelos 7B-14B; insuficiente para 30B ou 70B. Os US$ 899 anunciados são do modelo de 16 GB.',
           '**Melhor custo-benefício / servidor: Mac Mini M5 Pro 64 GB (cerca de US$ 2.700)** — silencioso, 25-55 W (estimativa) sob carga, ~US$ 26-39/ano em eletricidade, e 64 GB executam modelos 34B e cabem 70B Q4 com margem apertada. Os US$ 1.699 anunciados são do modelo de 24 GB.',
           '**Opção portátil: MacBook Pro 16" M5 Pro 64 GB (cerca de US$ 3.000-3.400) ou M5 Max 128 GB (cerca de US$ 5.000+)** — 307-614 GB/s de largura de banda, executa 70B de Q4 a Q5. Pode reduzir o desempenho sob carga sustentada (a intensidade varia conforme a carga e o chassi) em troca de portabilidade.',
           '**Opção de desktop: Mac Studio M5 Max 64 GB (~US$ 3.500) ou 128 GB (~US$ 5.100)** — 614 GB/s de largura de banda executa 70B em Q5 no modelo de 128 GB. Entregue desde 22 de setembro de 2026; ainda não encontramos benchmarks independentes.',
@@ -3652,7 +3652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Dados rápidos',
         items: [
-          '**Nível econômico (~US$ 1.300):** Mac Mini M6 32 GB — 170 GB/s de largura de banda, folgado em modelos 7B-14B. O modelo base de US$ 899 tem 16 GB.',
+          '**Nível econômico (~US$ 1.300):** Mac Mini M6 32 GB — 170 GB/s de largura de banda, cobre apenas modelos 7B-14B. O modelo base de US$ 899 tem 16 GB.',
           '**Nível servidor (~US$ 2.700):** Mac Mini M5 Pro 64 GB — silencioso, sempre ativo, executa até 34B e 70B Q4 apertado. O modelo base de US$ 1.699 tem 24 GB.',
           '**Nível portátil (~US$ 3.000-5.000+):** MacBook Pro 16" M5 Pro 64 GB / M5 Max 128 GB — executa modelos 70B em movimento.',
           '**Nível desktop (~US$ 3.500-5.100):** Mac Studio M5 Max 64 GB / 128 GB — 614 GB/s, executa 70B em Q5 no modelo de 128 GB.',
@@ -3668,7 +3668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Escolha do editor: Mac Mini M5 Pro 64 GB',
         highlight: true,
         content:
-          '**Para a maioria dos compradores que escolhem um Mac especificamente para IA local, o Mac Mini M5 Pro com 64 GB de memória unificada é a opção que equilibra capacidade, preço e custo operacional.** Seus 64 GB acomodam todos os modelos até 34B com margem de contexto e cabem 70B Q4 com margem apertada, ele funciona em silêncio e consome apenas 25-55 W (estimativa) sob carga de inferência, e por cerca de US$ 2.700 (o modelo base de US$ 1.699 tem apenas 24 GB) é o Mac de menor preço deste guia que comporta um modelo de 64 GB. Ele também é um servidor de IA sempre ativo ideal para casa ou escritório. Desça para o Mac Mini M6 32 GB (cerca de US$ 1.300) apenas se modelos 7B-14B realmente cobrirem o seu caso de uso — seu teto de 32 GB deixa 30B-34B muito apertado e não suporta modelos 70B. Suba para um Mac Studio M5 Max de 64 GB (cerca de US$ 3.500) se quiser o dobro da largura de banda de memória com o mesmo tamanho de memória, para o MacBook Pro 16" apenas se precisar de portabilidade, para um Mac Studio M5 Max de 128 GB (cerca de US$ 5.100) apenas se precisar de 70B com maior qualidade no desktop, ou para um Mac Studio M5 Ultra se precisar dos maiores modelos locais.',
+          '**Para a maioria dos compradores que escolhem um Mac especificamente para IA local, o Mac Mini M5 Pro com 64 GB de memória unificada é a opção que equilibra capacidade, preço e custo operacional.** Seus 64 GB acomodam todos os modelos até 34B com margem de contexto e cabem 70B Q4 com margem apertada, ele funciona em silêncio e consome apenas 25-55 W (estimativa) sob carga de inferência, e por cerca de US$ 2.700 (o modelo base de US$ 1.699 tem apenas 24 GB) é o Mac de menor preço deste guia que comporta um modelo de 64 GB. Ele também é um servidor de IA sempre ativo ideal para casa ou escritório. Desça para o Mac Mini M6 32 GB (cerca de US$ 1.300) apenas se modelos 7B-14B realmente cobrirem o seu caso de uso — seu teto de 32 GB não suporta modelos 30B ou 70B. Suba para um Mac Studio M5 Max de 64 GB (cerca de US$ 3.500) se quiser o dobro da largura de banda de memória com o mesmo tamanho de memória, para o MacBook Pro 16" apenas se precisar de portabilidade, para um Mac Studio M5 Max de 128 GB (cerca de US$ 5.100) apenas se precisar de 70B com maior qualidade no desktop, ou para um Mac Studio M5 Ultra se precisar dos maiores modelos locais.',
         callouts: [
           {
             type: 'note',
@@ -3716,7 +3716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Velocidade (8B Q4)': 'teste 4B: ~54 tok/s',
             'Velocidade (70B Q4)': 'não cabe (máx. 32 GB)',
             'Preço (EUA)': '~US$ 1.300',
-            'Ideal para': 'Entrada econômica, folga até 14B',
+            'Ideal para': 'Entrada econômica, só 7B-14B',
           },
           {
             'Mac': '[Mac Mini M5 Pro 64 GB](https://www.apple.com/mac-mini/)',
@@ -3799,18 +3799,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac Mini M6 vs M5 Pro: O servidor sempre ativo e silencioso',
         content:
-          '**A Apple renovou o Mac Mini em 25 de agosto de 2026 com dois chips: o M6 (econômico) e o M5 Pro (opção recomendada para IA local séria), e ambos foram entregues em 22 de setembro de 2026.** Em nossa visão, o M5 Pro é o Mac com melhor custo-benefício deste guia para um servidor sempre ativo — quase silencioso, de baixo consumo e capaz de executar modelos de até 34B com 70B Q4 apertado. O M6 é capaz, mas limitado a 32 GB, o que exclui modelos 70B e deixa 30B-34B muito apertado com contexto curto. Os preços anunciados (US$ 899 e US$ 1.699) são dos modelos base de 16 GB e 24 GB; o M6 de 32 GB custa cerca de US$ 1.300 e o M5 Pro de 64 GB cerca de US$ 2.700.',
+          '**A Apple renovou o Mac Mini em 25 de agosto de 2026 com dois chips: o M6 (econômico) e o M5 Pro (opção recomendada para IA local séria), e ambos foram entregues em 22 de setembro de 2026.** Em nossa visão, o M5 Pro é o Mac com melhor custo-benefício deste guia para um servidor sempre ativo — quase silencioso, de baixo consumo e capaz de executar modelos de até 34B com 70B Q4 apertado. O M6 é capaz, mas limitado a 32 GB, o que exclui modelos 30B e 70B. Os preços anunciados (US$ 899 e US$ 1.699) são dos modelos base de 16 GB e 24 GB; o M6 de 32 GB custa cerca de US$ 1.300 e o M5 Pro de 64 GB cerca de US$ 2.700.',
         items: [
-          '**Mac Mini M6 (a partir de US$ 899 com 16 GB; cerca de US$ 1.300 com 32 GB, o máximo):** CPU de 12 núcleos, GPU de 12 núcleos, Neural Engine dupla de 16 núcleos, 170 GB/s de largura de banda com 24 GB e 32 GB (153 GB/s com 16 GB). A Apple afirma cerca de 40% mais desempenho de CPU e até 4x mais desempenho de IA em relação ao M4 anterior (afirmação da própria Apple; os maiores ganhos estão no processamento do prompt, enquanto a geração de tokens é limitada pela largura de banda). Lida confortavelmente com modelos 7B-14B; 32 GB é um teto rígido que exclui modelos 70B e deixa 30B-34B muito apertado com contexto curto.',
+          '**Mac Mini M6 (a partir de US$ 899 com 16 GB; cerca de US$ 1.300 com 32 GB, o máximo):** CPU de 12 núcleos, GPU de 12 núcleos, Neural Engine dupla de 16 núcleos, 170 GB/s de largura de banda com 24 GB e 32 GB (153 GB/s com 16 GB). A Apple afirma cerca de 40% mais desempenho de CPU e até 4x mais desempenho de IA em relação ao M4 anterior (afirmação da própria Apple; os maiores ganhos estão no processamento do prompt, enquanto a geração de tokens é limitada pela largura de banda). Lida confortavelmente com modelos 7B-14B; 32 GB é um teto rígido que exclui modelos 30B e 70B.',
           '**Mac Mini M5 Pro (a partir de US$ 1.699 com 24 GB; cerca de US$ 2.700 com 64 GB):** a opção recomendada. CPU de até 18 núcleos, GPU de 20 núcleos (o modelo 18/20 núcleos com 64 GB custa cerca de US$ 2.900), 307 GB/s de largura de banda, Thunderbolt 5. Cabe modelos 34B com margem e 70B em Q4 com margem apertada. Memória suficiente para executar um LLM, transcrição de voz com Whisper e um pipeline RAG ao mesmo tempo.',
           '**Velocidade medida:** em um teste prático independente (Gemma 3 4B no LM Studio, máquinas com memória base), o M6 gerou cerca de 53-54 tokens por segundo e o M5 Pro cerca de 92-93, com tempo até o primeiro token abaixo de meio segundo em ambos. A diferença de cerca de 70% acompanha a vantagem de largura de banda do M5 Pro. É um único teste com modelo pequeno, não um resultado de 70B.',
           '**Por que comprar este Mac:** o M5 Pro é a entrada mais barata para IA séria no Apple Silicon, operação silenciosa, consumo de 25-55 W (estimativa) (~US$ 26-39/ano em eletricidade), e um formato compacto que cabe em um armário como servidor. O M6 vence em preço se 7B-14B realmente cobrir o seu caso de uso.',
-          '**Por que descartá-lo:** o teto de 32 GB do M6 não comporta um modelo 70B e deixa um modelo 30B muito apertado com contexto curto, e nenhum Mac Mini é portátil. Se 70B com margem real é o seu objetivo, escolha um MacBook Pro ou um Mac Studio M5 Max no lugar.',
+          '**Por que descartá-lo:** o teto de 32 GB do M6 não cabe um modelo 30B nem 70B, e nenhum Mac Mini é portátil. Se 70B com margem real é o seu objetivo, escolha um MacBook Pro ou um Mac Studio M5 Max no lugar.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'Compre o M5 Pro de 64 GB, não o M6 de 32 GB, se modelos 34B ou 70B estiverem nos seus planos. A memória adicional é a diferença entre ter folga só até cerca de 14B e executar confortavelmente modelos 34B — e a memória do Apple Silicon não pode ser adicionada depois.',
+            text: 'Compre o M5 Pro de 64 GB, não o M6 de 32 GB, se modelos 34B ou 70B estiverem nos seus planos. A memória adicional é a diferença entre travar nos modelos 14B e executar confortavelmente modelos 34B — e a memória do Apple Silicon não pode ser adicionada depois.',
           },
           {
             type: 'note',
@@ -3952,7 +3952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modelos 8B — 8-9 GB:** cabem em qualquer Mac com 16 GB ou mais, incluindo o Mac Mini M6. Um Mac de 32 GB deixa uma margem confortável.',
           '**Modelos 13-14B — 11-13 GB:** precisam de 32 GB depois de contados o macOS e o overhead de contexto. Mac Mini M6 (32 GB) em diante.',
-          '**Modelos 34B — 21-25 GB:** precisam de 64 GB na prática. O Mac Mini M5 Pro de 64 GB é a opção com melhor custo-benefício aqui — no teto de 32 GB do M6 um modelo 34B só cabe muito apertado, com contexto curto.',
+          '**Modelos 34B — 21-25 GB:** precisam de 64 GB na prática. O Mac Mini M5 Pro de 64 GB é a opção com melhor custo-benefício aqui — o teto de 32 GB do M6 não cabe um modelo 34B.',
           '**Modelos 70B em Q4 — 43+ GB:** precisam de 64 GB no mínimo, e com o contexto adicionado os 64 GB ficam apertados. O Mac Mini M5 Pro de 64 GB ou o MacBook Pro 16" M5 Pro de 64 GB são o piso.',
           '**Modelos 70B em Q5 ou modelos concorrentes — 50-70 GB+:** precisam de 128 GB. MacBook Pro 16" M5 Max de 128 GB ou um Mac Studio M5 Max de 128 GB.',
           '**Modelos maiores do que um único 70B, ou modelos MoE muito grandes — 100 GB+:** precisam do Mac Studio M5 Ultra, que chega a até 512 GB de memória unificada (a configuração de 512 GB pode ser encomendada desde 28 de outubro de 2026, a partir de US$ 22.299).',
@@ -4028,7 +4028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Comprar pelo nome do chip em vez da memória unificada.** Um M5 Max mais rápido com pouca memória não consegue carregar o seu modelo. Confirme primeiro que o modelo cabe na memória unificada com 2-4 GB de margem, depois compare a largura de banda.',
           '**Ler o preço inicial anunciado como o preço do Mac de que você precisa.** US$ 899 compram um Mac Mini M6 com 16 GB, US$ 1.699 um Mac Mini M5 Pro com 24 GB e US$ 2.499 um Mac Studio M5 Max com 36 GB. O M6 de 32 GB custa cerca de US$ 1.300, o M5 Pro de 64 GB cerca de US$ 2.700 e o M5 Max de 128 GB cerca de US$ 5.100.',
-          '**Presumir que os 32 GB do Mac Mini M6 bastam para modelos 30B ou 70B.** Não bastam: 70B não cabe e 30B-34B só entra muito apertado, com contexto curto. 32 GB têm folga até cerca de 14B — o M5 Pro (64 GB) é o piso prático para 34B em diante.',
+          '**Presumir que o teto de 32 GB do Mac Mini M6 cobre modelos 30B ou 70B.** Não cobre. 32 GB é um limite rígido perto de modelos 14B — o M5 Pro (64 GB) é o piso para 34B em diante.',
           '**Esquecer que a memória do Apple Silicon não pode ser atualizada.** A memória é soldada. Comprar com pouca memória e a única solução é um Mac novo — dimensione um nível acima da sua necessidade atual.',
           '**Planejar em torno do Mac Studio M5 Ultra de 512 GB sem verificar o preço.** Ele começa em US$ 22.299 (pode ser encomendado desde 28 de outubro de 2026), e a configuração de 256 GB custa cerca de US$ 9.500.',
           '**Comprar um MacBook Pro para um servidor fixo na mesa 24/7.** Ele pode reduzir o desempenho sob carga sustentada. Para um servidor sempre ativo, o Mac Mini M5 Pro ou um Mac Studio funciona mais frio e silencioso.',
@@ -4056,7 +4056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qual é o Mac mais econômico que consegue executar LLMs locais bem?',
-            a: 'Para uso sério, o Mac Mini M5 Pro com 64 GB, por cerca de US$ 2.700, é o Mac de menor preço deste guia com 64 GB de memória unificada, suficiente para executar bem LLMs locais. Seus 64 GB de memória unificada acomodam todos os modelos de até 34B com quantização Q4 e cabem 70B Q4 com margem apertada, e consome apenas 25-55 W (estimativa). Para uso mais leve, o Mac Mini M6 com 32 GB (cerca de US$ 1.300; o modelo base de US$ 899 tem apenas 16 GB) cobre modelos 7B-14B, mas seu teto de 32 GB deixa 30B-34B muito apertado com contexto curto e não suporta modelos 70B — essa é a contrapartida do preço menor. Ambos foram entregues em 22 de setembro de 2026.',
+            a: 'Para uso sério, o Mac Mini M5 Pro com 64 GB, por cerca de US$ 2.700, é o Mac de menor preço deste guia com 64 GB de memória unificada, suficiente para executar bem LLMs locais. Seus 64 GB de memória unificada acomodam todos os modelos de até 34B com quantização Q4 e cabem 70B Q4 com margem apertada, e consome apenas 25-55 W (estimativa). Para uso mais leve, o Mac Mini M6 com 32 GB (cerca de US$ 1.300; o modelo base de US$ 899 tem apenas 16 GB) cobre modelos 7B-14B, mas seu teto de 32 GB não suporta modelos 30B ou 70B — essa é a contrapartida do preço menor. Ambos foram entregues em 22 de setembro de 2026.',
           },
           {
             q: 'O Mac Studio M5 já está disponível?',
@@ -4068,7 +4068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual a velocidade do Mac Mini M6 para LLMs locais?',
-            a: 'Em um teste prático independente, um Mac Mini M6 gerou cerca de 53-54 tokens por segundo no Gemma 3 4B no LM Studio, contra cerca de 92-93 do Mac Mini M5 Pro, com tempo até o primeiro token abaixo de meio segundo em ambos. A geração de tokens é limitada pela largura de banda de memória (170 GB/s no M6 com 32 GB, 307 GB/s no M5 Pro), então espere que o M6 seja visivelmente mais lento em modelos maiores, e seu teto de 32 GB exclui modelos 70B e deixa 30B-34B muito apertado com contexto curto. Não encontramos medições independentes de 70B para nenhum dos dois Mac Mini.',
+            a: 'Em um teste prático independente, um Mac Mini M6 gerou cerca de 53-54 tokens por segundo no Gemma 3 4B no LM Studio, contra cerca de 92-93 do Mac Mini M5 Pro, com tempo até o primeiro token abaixo de meio segundo em ambos. A geração de tokens é limitada pela largura de banda de memória (170 GB/s no M6 com 32 GB, 307 GB/s no M5 Pro), então espere que o M6 seja visivelmente mais lento em modelos maiores, e seu teto de 32 GB exclui modelos 30B e 70B. Não encontramos medições independentes de 70B para nenhum dos dois Mac Mini.',
           },
           {
             q: 'Qual é uma boa alternativa ao Mac Studio para IA local?',
@@ -4143,7 +4143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أفضل ⁨Mac⁩ للذكاء الاصطناعي المحلي ⁨2026⁩: ⁨Mac Mini⁩ مقابل ⁨Mac Studio⁩ مقابل ⁨MacBook Pro⁩',
     seoTitle: '⁨Mac⁩ للذكاء الاصطناعي المحلي ⁨2026⁩: ⁨Mini⁩ أم ⁨Studio⁩',
     intro:
-      'تركّز معظم نصائح Mac للذكاء الاصطناعي على اسم الشريحة، بينما الرقم الذي يحدد القرار فعلاً هو الذاكرة الموحّدة. في Apple Silicon يعيش النموذج في نفس تجمّع الذاكرة مع كل شيء آخر، لذا يمكن لجهاز Mac Mini بذاكرة 64 GB تشغيل نموذج 34B لا يتسع له جهاز Mac Mini بذاكرة 32 GB إلا بصعوبة شديدة وبسياق قصير. جدّدت Apple خطي Mac Mini وMac Studio في 25 أغسطس 2026 (ويُشحنان منذ 22 سبتمبر 2026)، ويقارن هذا الدليل أربع فئات لتشغيل نماذج LLM محلياً على الأجهزة الجديدة — Mac Mini M6 الأساسي كخادم اقتصادي، وMac Mini M5 Pro كخادم أقدر، وMacBook Pro 16" كمحطة عمل محمولة (M5 Pro أو M5 Max)، وMac Studio (M5 Max أو M5 Ultra) كخيار لسطح المكتب والذاكرة الضخمة — في الأرقام التي تحدد عملية الشراء: الذاكرة الموحّدة، وعرض نطاق الذاكرة، وأرقام الرموز في الثانية حيثما توفرت (اختبار واحد لنموذج صغير، والتقديرات موضحة)، والسعر. تحذيران: أسعار Apple المعلنة للبدء تشمل الذاكرة الأساسية فقط، لا الذاكرة التي تحتاجها نماذج LLM المحلية — فجهاز Mac Mini M6 بسعر 899 دولاراً بذاكرة 16 GB، وMac Mini M5 Pro بسعر 1,699 دولار بذاكرة 24 GB، وMac Studio M5 Max بسعر 2,499 دولار بذاكرة 36 GB — لذا تكلّف التهيئات الموصى بها هنا أكثر (حوالي 1,300 دولار لـM6 بذاكرة 32 GB، وحوالي 2,700 دولار لـM5 Pro بذاكرة 64 GB، وحوالي 5,100 دولار لـMac Studio M5 Max بذاكرة 128 GB). والاختبار المستقل للشرائح الجديدة لا يزال محدوداً: قاس اختبار عملي واحد جهازي M6 وM5 Pro في Mac Mini على نموذج صغير، ولم نعثر على أي قياسات مستقلة لنماذج 70B على M5 Max أو M5 Ultra، لذا لا يقدّم هذا الدليل أي سرعة 70B مقاسة لهاتين الشريحتين. وقد اختبرت MacStories وBGR شريحة M5 Ultra بنماذج أخرى. الأسعار هي أسعار القائمة في الولايات المتحدة وقت آخر تحديث؛ تحقق من السعر الحالي في Apple Store قبل الشراء.',
+      'تركّز معظم نصائح Mac للذكاء الاصطناعي على اسم الشريحة، بينما الرقم الذي يحدد القرار فعلاً هو الذاكرة الموحّدة. في Apple Silicon يعيش النموذج في نفس تجمّع الذاكرة مع كل شيء آخر، لذا يمكن لجهاز Mac Mini بذاكرة 64 GB تشغيل نموذج 34B لا يستطيع جهاز Mac Mini بذاكرة 32 GB تحميله. جدّدت Apple خطي Mac Mini وMac Studio في 25 أغسطس 2026 (ويُشحنان منذ 22 سبتمبر 2026)، ويقارن هذا الدليل أربع فئات لتشغيل نماذج LLM محلياً على الأجهزة الجديدة — Mac Mini M6 الأساسي كخادم اقتصادي، وMac Mini M5 Pro كخادم أقدر، وMacBook Pro 16" كمحطة عمل محمولة (M5 Pro أو M5 Max)، وMac Studio (M5 Max أو M5 Ultra) كخيار لسطح المكتب والذاكرة الضخمة — في الأرقام التي تحدد عملية الشراء: الذاكرة الموحّدة، وعرض نطاق الذاكرة، وأرقام الرموز في الثانية حيثما توفرت (اختبار واحد لنموذج صغير، والتقديرات موضحة)، والسعر. تحذيران: أسعار Apple المعلنة للبدء تشمل الذاكرة الأساسية فقط، لا الذاكرة التي تحتاجها نماذج LLM المحلية — فجهاز Mac Mini M6 بسعر 899 دولاراً بذاكرة 16 GB، وMac Mini M5 Pro بسعر 1,699 دولار بذاكرة 24 GB، وMac Studio M5 Max بسعر 2,499 دولار بذاكرة 36 GB — لذا تكلّف التهيئات الموصى بها هنا أكثر (حوالي 1,300 دولار لـM6 بذاكرة 32 GB، وحوالي 2,700 دولار لـM5 Pro بذاكرة 64 GB، وحوالي 5,100 دولار لـMac Studio M5 Max بذاكرة 128 GB). والاختبار المستقل للشرائح الجديدة لا يزال محدوداً: قاس اختبار عملي واحد جهازي M6 وM5 Pro في Mac Mini على نموذج صغير، ولم نعثر على أي قياسات مستقلة لنماذج 70B على M5 Max أو M5 Ultra، لذا لا يقدّم هذا الدليل أي سرعة 70B مقاسة لهاتين الشريحتين. وقد اختبرت MacStories وBGR شريحة M5 Ultra بنماذج أخرى. الأسعار هي أسعار القائمة في الولايات المتحدة وقت آخر تحديث؛ تحقق من السعر الحالي في Apple Store قبل الشراء.',
     metaDescription:
       'Mac Mini M6 بذاكرة 32GB بحوالي 1,300 دولار، وM5 Pro بذاكرة 64GB بحوالي 2,700 دولار. Mac Studio M5 Max بذاكرة 128GB بحوالي 5,100 دولار، وM5 Ultra من 5,499 دولاراً. مقارنة الذاكرة الموحّدة وعرض النطاق والأسعار الفعلية.',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-ar.webp',
@@ -4190,9 +4190,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'أي Mac يجب أن أشتري لتشغيل نماذج LLM المحلية في 2026؟',
         answer:
-          'اشترِ بالذاكرة الموحّدة أولاً، ثم بعرض النطاق — وسعّر الذاكرة لا الشريحة: أسعار Apple للبدء تشمل الذاكرة الأساسية فقط. جهاز Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار؛ الطراز الأساسي بسعر 899 دولاراً بذاكرة 16 GB) هو المدخل الاقتصادي ويغطي نماذج 7B-14B بارتياح — أما 30B-34B فضيق جداً بسياق قصير، ولا تتسع نماذج 70B فيه. Mac Mini M5 Pro بذاكرة 64 GB (حوالي 2,700 دولار؛ الطراز الأساسي بسعر 1,699 دولار بذاكرة 24 GB) هو الخيار الأفضل من حيث القيمة للاستخدام الجاد ويُشغّل نماذج 34B بصمت كخادم دائم التشغيل. MacBook Pro 16" M5 Pro بذاكرة 64 GB هو الخيار المحمول لنماذج 34B-70B Q4، وM5 Max بذاكرة 128 GB يُشغّل 70B بتكميم Q5. Mac Studio M5 Max (حوالي 3,500 دولار بذاكرة 64 GB، وحوالي 5,100 دولار بذاكرة 128 GB) هو خيار سطح المكتب بضعف عرض نطاق Mac Mini M5 Pro، وMac Studio M5 Ultra (من 5,499 دولاراً بذاكرة 96 GB، وحوالي 9,500 دولار بذاكرة 256 GB، حتى 512 GB) هو الخيار الأقصى لأكبر النماذج المحلية. تُشحن كلها منذ 22 سبتمبر 2026، وتهيئة M5 Ultra بذاكرة 512 GB متاحة للطلب منذ 28 أكتوبر 2026 (من 22,299 دولار).',
+          'اشترِ بالذاكرة الموحّدة أولاً، ثم بعرض النطاق — وسعّر الذاكرة لا الشريحة: أسعار Apple للبدء تشمل الذاكرة الأساسية فقط. جهاز Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار؛ الطراز الأساسي بسعر 899 دولاراً بذاكرة 16 GB) هو المدخل الاقتصادي ويغطي نماذج 7B-14B — لا تتسع نماذج 30B أو 70B فيه. Mac Mini M5 Pro بذاكرة 64 GB (حوالي 2,700 دولار؛ الطراز الأساسي بسعر 1,699 دولار بذاكرة 24 GB) هو الخيار الأفضل من حيث القيمة للاستخدام الجاد ويُشغّل نماذج 34B بصمت كخادم دائم التشغيل. MacBook Pro 16" M5 Pro بذاكرة 64 GB هو الخيار المحمول لنماذج 34B-70B Q4، وM5 Max بذاكرة 128 GB يُشغّل 70B بتكميم Q5. Mac Studio M5 Max (حوالي 3,500 دولار بذاكرة 64 GB، وحوالي 5,100 دولار بذاكرة 128 GB) هو خيار سطح المكتب بضعف عرض نطاق Mac Mini M5 Pro، وMac Studio M5 Ultra (من 5,499 دولاراً بذاكرة 96 GB، وحوالي 9,500 دولار بذاكرة 256 GB، حتى 512 GB) هو الخيار الأقصى لأكبر النماذج المحلية. تُشحن كلها منذ 22 سبتمبر 2026، وتهيئة M5 Ultra بذاكرة 512 GB متاحة للطلب منذ 28 أكتوبر 2026 (من 22,299 دولار).',
         bullets: [
-          'اقتصادي: Mac Mini M6 بذاكرة 32 GB، حوالي 1,300 دولار، مريح لنماذج 7B-14B (سقف ذاكرة 32 GB)',
+          'اقتصادي: Mac Mini M6 بذاكرة 32 GB، حوالي 1,300 دولار، نماذج 7B-14B فقط (سقف ذاكرة 32 GB)',
           'قيمة / خادم دائم التشغيل: Mac Mini M5 Pro 64 GB، حوالي 2,700 دولار، نماذج 34B و70B Q4 بهامش ضيق',
           'محمول: MacBook Pro 16" M5 Pro 64 GB أو M5 Max 128 GB (حوالي 5,000 دولار فأكثر)، حتى 70B',
           'سطح المكتب: Mac Studio M5 Max 64 GB حوالي 3,500 دولار أو 128 GB حوالي 5,100 دولار؛ الأقصى: M5 Ultra من 5,499 دولاراً، حتى 512 GB',
@@ -4227,7 +4227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الذاكرة الموحّدة هي القيد الحاسم.** في Apple Silicon يشترك النموذج في تجمّع ذاكرة واحد مع النظام — نموذج لا يتسع في الذاكرة الموحّدة لا يمكن تشغيله. اختر Mac تناسب ذاكرته نموذجك المستهدف، ثم حسّن عرض النطاق وعامل الشكل.',
           '**لا يمكن ترقية الذاكرة بعد الشراء.** الذاكرة الموحّدة في Apple Silicon ملحومة. ما تشتريه دائم — قِس للنموذج الذي ستريده خلال سنتين، وليس اليوم فقط.',
-          '**الخيار الاقتصادي: Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار)** — شريحة الدخول في تحديث Apple بتاريخ 25 أغسطس 2026، عرض نطاق 170 GB/ثانية، سقف ذاكرة 32 GB مريح لنماذج 7B-14B؛ أما 30B-34B فضيق جداً بسياق قصير، ولا يتسع لـ70B. السعر المعلن 899 دولاراً هو للطراز بذاكرة 16 GB.',
+          '**الخيار الاقتصادي: Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار)** — شريحة الدخول في تحديث Apple بتاريخ 25 أغسطس 2026، عرض نطاق 170 GB/ثانية، سقف ذاكرة 32 GB يغطي فقط نماذج 7B-14B؛ غير كافٍ لـ30B أو 70B. السعر المعلن 899 دولاراً هو للطراز بذاكرة 16 GB.',
           '**أفضل قيمة/خادم: Mac Mini M5 Pro 64 GB (حوالي 2,700 دولار)** — صامت، 25-55 واط (تقدير) تحت الحمل، ~26-39 دولاراً/سنة في الكهرباء، و64 GB تُشغّل نماذج 34B وتتسع لـ70B Q4 بهامش ضيق. السعر المعلن 1,699 دولار هو للطراز بذاكرة 24 GB.',
           '**الخيار المحمول: MacBook Pro 16" M5 Pro 64 GB (حوالي 3,000-3,400 دولار) أو M5 Max 128 GB (حوالي 5,000 دولار فأكثر)** — عرض نطاق 307-614 GB/ثانية، يُشغّل 70B من Q4 إلى Q5. قد يخفض أداءه تحت الحمل المستمر (يختلف المقدار حسب الحمل والهيكل) مقابل قابلية التنقل.',
           '**خيار سطح المكتب: Mac Studio M5 Max 64 GB (~3,500 دولار) أو 128 GB (~5,100 دولار)** — عرض نطاق 614 GB/ثانية يُشغّل 70B بتكميم Q5 في طراز 128 GB. يُشحن منذ 22 سبتمبر 2026؛ لم نعثر بعد على معايير مستقلة.',
@@ -4242,7 +4242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**الفئة الاقتصادية (~1,300 دولار):** Mac Mini M6 بذاكرة 32 GB — عرض نطاق 170 GB/ثانية، مريح لنماذج 7B-14B. الطراز الأساسي بسعر 899 دولاراً بذاكرة 16 GB.',
+          '**الفئة الاقتصادية (~1,300 دولار):** Mac Mini M6 بذاكرة 32 GB — عرض نطاق 170 GB/ثانية، يغطي فقط نماذج 7B-14B. الطراز الأساسي بسعر 899 دولاراً بذاكرة 16 GB.',
           '**فئة الخادم (~2,700 دولار):** Mac Mini M5 Pro 64 GB — صامت، دائم التشغيل، يُشغّل حتى 34B و70B Q4 بهامش ضيق. الطراز الأساسي بسعر 1,699 دولار بذاكرة 24 GB.',
           '**الفئة المحمولة (~3,000-5,000 دولار فأكثر):** MacBook Pro 16" M5 Pro 64 GB / M5 Max 128 GB — يُشغّل نماذج 70B أثناء التنقل.',
           '**فئة سطح المكتب (~3,500-5,100 دولار):** Mac Studio M5 Max 64 GB / 128 GB — بعرض نطاق 614 GB/ثانية، يُشغّل 70B بتكميم Q5 في طراز 128 GB.',
@@ -4258,7 +4258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'اختيار المحرر: Mac Mini M5 Pro 64 GB',
         highlight: true,
         content:
-          '**لمعظم المشترين الذين يختارون Mac تحديداً للذكاء الاصطناعي المحلي، Mac Mini M5 Pro بذاكرة موحّدة 64 GB هو الخيار الذي يوازن بين السعة والسعر والتكلفة التشغيلية.** ذاكرته البالغة 64 GB تستوعب جميع النماذج حتى 34B مع هامش للسياق وتتسع لـ70B Q4 بهامش ضيق، ويعمل بصمت ولا يستهلك سوى 25-55 واط (تقدير) تحت حمل الاستدلال، وبحوالي 2,700 دولار (الطراز الأساسي بسعر 1,699 دولار لا يملك سوى 24 GB) هو أرخص Mac في هذا الدليل يستوعب نموذجاً بحجم 64 GB. كما يُعدّ خادم ذكاء اصطناعي دائم التشغيل مثالياً للمنزل أو المكتب. انتقل إلى Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار) فقط إذا كانت نماذج 7B-14B تغطي فعلاً حالة استخدامك — سقفه 32 GB يجعل 30B-34B ضيقاً جداً ولا يدعم نماذج 70B. ارتقِ إلى Mac Studio M5 Max بذاكرة 64 GB (حوالي 3,500 دولار) إذا أردت ضعف عرض النطاق بنفس حجم الذاكرة، وإلى MacBook Pro 16" فقط إذا احتجت قابلية التنقل، وإلى Mac Studio M5 Max بذاكرة 128 GB (حوالي 5,100 دولار) فقط إذا احتجت نماذج 70B بجودة أعلى على سطح المكتب، أو إلى Mac Studio M5 Ultra إذا احتجت أكبر النماذج المحلية.',
+          '**لمعظم المشترين الذين يختارون Mac تحديداً للذكاء الاصطناعي المحلي، Mac Mini M5 Pro بذاكرة موحّدة 64 GB هو الخيار الذي يوازن بين السعة والسعر والتكلفة التشغيلية.** ذاكرته البالغة 64 GB تستوعب جميع النماذج حتى 34B مع هامش للسياق وتتسع لـ70B Q4 بهامش ضيق، ويعمل بصمت ولا يستهلك سوى 25-55 واط (تقدير) تحت حمل الاستدلال، وبحوالي 2,700 دولار (الطراز الأساسي بسعر 1,699 دولار لا يملك سوى 24 GB) هو أرخص Mac في هذا الدليل يستوعب نموذجاً بحجم 64 GB. كما يُعدّ خادم ذكاء اصطناعي دائم التشغيل مثالياً للمنزل أو المكتب. انتقل إلى Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار) فقط إذا كانت نماذج 7B-14B تغطي فعلاً حالة استخدامك — سقفه 32 GB لا يدعم نماذج 30B أو 70B. ارتقِ إلى Mac Studio M5 Max بذاكرة 64 GB (حوالي 3,500 دولار) إذا أردت ضعف عرض النطاق بنفس حجم الذاكرة، وإلى MacBook Pro 16" فقط إذا احتجت قابلية التنقل، وإلى Mac Studio M5 Max بذاكرة 128 GB (حوالي 5,100 دولار) فقط إذا احتجت نماذج 70B بجودة أعلى على سطح المكتب، أو إلى Mac Studio M5 Ultra إذا احتجت أكبر النماذج المحلية.',
         callouts: [
           {
             type: 'note',
@@ -4306,7 +4306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'السرعة (8B Q4)': 'اختبار 4B: ~54 رمز/ثانية',
             'السرعة (70B Q4)': 'لا يتسع (حد أقصى 32 GB)',
             'السعر (الولايات المتحدة)': '~1,300 دولار',
-            'الأنسب لـ': 'مدخل اقتصادي، مريح حتى 14B',
+            'الأنسب لـ': 'مدخل اقتصادي، نماذج 7B-14B فقط',
           },
           {
             'Mac': '[Mac Mini M5 Pro 64 GB](https://www.apple.com/mac-mini/)',
@@ -4389,18 +4389,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac Mini M6 مقابل M5 Pro: الخادم الصامت الدائم التشغيل',
         content:
-          '**جدّدت Apple Mac Mini في 25 أغسطس 2026 بشريحتين: M6 (اقتصادي) وM5 Pro (الخيار الموصى به للذكاء الاصطناعي المحلي الجاد)، وقد شُحنتا كلتاهما في 22 سبتمبر 2026.** في رأينا، M5 Pro هو أفضل Mac من حيث القيمة في هذا الدليل لخادم دائم التشغيل — شبه صامت ومنخفض الاستهلاك وقادر على تشغيل نماذج حتى 34B مع 70B Q4 بهامش ضيق. أما M6 فقادر لكنه محدود بـ32 GB، ما يستبعد نماذج 70B ويجعل 30B-34B ضيقاً جداً بسياق قصير. الأسعار المعلنة (899 و1,699 دولار) هي للطرازين الأساسيين بذاكرة 16 GB و24 GB؛ أما M6 بذاكرة 32 GB فيكلّف حوالي 1,300 دولار، وM5 Pro بذاكرة 64 GB حوالي 2,700 دولار.',
+          '**جدّدت Apple Mac Mini في 25 أغسطس 2026 بشريحتين: M6 (اقتصادي) وM5 Pro (الخيار الموصى به للذكاء الاصطناعي المحلي الجاد)، وقد شُحنتا كلتاهما في 22 سبتمبر 2026.** في رأينا، M5 Pro هو أفضل Mac من حيث القيمة في هذا الدليل لخادم دائم التشغيل — شبه صامت ومنخفض الاستهلاك وقادر على تشغيل نماذج حتى 34B مع 70B Q4 بهامش ضيق. أما M6 فقادر لكنه محدود بـ32 GB، ما يستبعد نماذج 30B و70B. الأسعار المعلنة (899 و1,699 دولار) هي للطرازين الأساسيين بذاكرة 16 GB و24 GB؛ أما M6 بذاكرة 32 GB فيكلّف حوالي 1,300 دولار، وM5 Pro بذاكرة 64 GB حوالي 2,700 دولار.',
         items: [
-          '**Mac Mini M6 (من 899 دولاراً بذاكرة 16 GB؛ حوالي 1,300 دولار بذاكرة 32 GB وهي الحد الأقصى):** معالج مركزي بـ12 نواة، ووحدة معالجة رسومية بـ12 نواة، ومحرك عصبي مزدوج بـ16 نواة، وعرض نطاق 170 GB/ثانية عند 24 GB و32 GB (153 GB/ثانية عند 16 GB). تذكر Apple تحسناً في أداء المعالج بنحو 40% وأداءً بالذكاء الاصطناعي يصل إلى 4 أضعاف مقارنةً بـM4 السابق (ادعاء Apple نفسها؛ الجزء الأكبر من المكاسب في معالجة الموجّه، بينما توليد الرموز محكوم بعرض النطاق). يتعامل بارتياح مع نماذج 7B-14B؛ 32 GB سقف صارم يستبعد نماذج 70B ويجعل 30B-34B ضيقاً جداً بسياق قصير.',
+          '**Mac Mini M6 (من 899 دولاراً بذاكرة 16 GB؛ حوالي 1,300 دولار بذاكرة 32 GB وهي الحد الأقصى):** معالج مركزي بـ12 نواة، ووحدة معالجة رسومية بـ12 نواة، ومحرك عصبي مزدوج بـ16 نواة، وعرض نطاق 170 GB/ثانية عند 24 GB و32 GB (153 GB/ثانية عند 16 GB). تذكر Apple تحسناً في أداء المعالج بنحو 40% وأداءً بالذكاء الاصطناعي يصل إلى 4 أضعاف مقارنةً بـM4 السابق (ادعاء Apple نفسها؛ الجزء الأكبر من المكاسب في معالجة الموجّه، بينما توليد الرموز محكوم بعرض النطاق). يتعامل بارتياح مع نماذج 7B-14B؛ 32 GB سقف صارم يستبعد نماذج 30B و70B.',
           '**Mac Mini M5 Pro (من 1,699 دولار بذاكرة 24 GB؛ حوالي 2,700 دولار بذاكرة 64 GB):** الخيار الموصى به. معالج مركزي حتى 18 نواة، ووحدة معالجة رسومية بـ20 نواة (طراز 18/20 نواة بذاكرة 64 GB بحوالي 2,900 دولار)، وعرض نطاق 307 GB/ثانية، وThunderbolt 5. يتسع لنماذج 34B بهامش ولـ70B بتكميم Q4 بهامش ضيق. ذاكرة كافية لتشغيل نموذج LLM وتفريغ صوت Whisper وخط RAG في وقت واحد.',
           '**السرعة المقاسة:** في اختبار عملي مستقل واحد (نموذج Gemma 3 4B في LM Studio، على أجهزة بذاكرة أساسية)، ولّد M6 حوالي 53-54 رمزاً في الثانية وM5 Pro حوالي 92-93، مع زمن حتى الرمز الأول أقل من نصف ثانية في كليهما. الفجوة البالغة نحو 70% تتبع ميزة عرض النطاق لدى M5 Pro. هذا اختبار واحد لنموذج صغير، وليس نتيجة لنموذج 70B.',
           '**لماذا تشتري هذا الجهاز:** M5 Pro هو أقل تكلفة دخول إلى الذكاء الاصطناعي الجاد على Apple Silicon، وتشغيل صامت، واستهلاك 25-55 واط (تقدير) (~26-39 دولاراً/سنة في الكهرباء)، وحجم مدمج يتسع في خزانة كخادم. يتفوق M6 في السعر إذا كانت نماذج 7B-14B تغطي فعلاً حالة استخدامك.',
-          '**لماذا تتجاهله:** سقف M6 البالغ 32 GB لا يتسع لنموذج 70B ويجعل نموذج 30B ضيقاً جداً بسياق قصير، وكلا جهازي Mac Mini غير محمولين. إذا كان 70B بهامش حقيقي هو هدفك، اختر MacBook Pro أو Mac Studio M5 Max بدلاً من ذلك.',
+          '**لماذا تتجاهله:** سقف M6 البالغ 32 GB لا يتسع لنموذج 30B أو 70B، وكلا جهازي Mac Mini غير محمولين. إذا كان 70B بهامش حقيقي هو هدفك، اختر MacBook Pro أو Mac Studio M5 Max بدلاً من ذلك.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: 'اشترِ M5 Pro بذاكرة 64 GB، لا M6 بذاكرة 32 GB، إذا كانت نماذج 34B أو 70B ضمن خططك. الذاكرة الإضافية هي الفارق بين الارتياح حتى نحو 14B فقط وتشغيل نماذج 34B بارتياح — وذاكرة Apple Silicon لا يمكن إضافتها لاحقاً.',
+            text: 'اشترِ M5 Pro بذاكرة 64 GB، لا M6 بذاكرة 32 GB، إذا كانت نماذج 34B أو 70B ضمن خططك. الذاكرة الإضافية هي الفارق بين التوقف عند نماذج 14B وتشغيل نماذج 34B بارتياح — وذاكرة Apple Silicon لا يمكن إضافتها لاحقاً.',
           },
           {
             type: 'note',
@@ -4542,7 +4542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**نماذج 8B — 8-9 GB:** تتسع في أي Mac بذاكرة 16 GB أو أكثر، بما في ذلك Mac Mini M6. Mac بذاكرة 32 GB يترك هامشاً مريحاً.',
           '**نماذج 13-14B — 11-13 GB:** تحتاج 32 GB بعد احتساب macOS وعبء السياق. Mac Mini M6 (بذاكرة 32 GB) فما فوق.',
-          '**نماذج 34B — 21-25 GB:** تحتاج 64 GB عملياً. Mac Mini M5 Pro بذاكرة 64 GB هو الخيار الأفضل من حيث القيمة هنا — وتحت سقف M6 البالغ 32 GB لا يتسع نموذج 34B إلا بصعوبة شديدة وبسياق قصير.',
+          '**نماذج 34B — 21-25 GB:** تحتاج 64 GB عملياً. Mac Mini M5 Pro بذاكرة 64 GB هو الخيار الأفضل من حيث القيمة هنا — سقف M6 البالغ 32 GB لا يتسع لنموذج 34B.',
           '**نماذج 70B بتكميم Q4 — 43+ GB:** تحتاج 64 GB كحد أدنى، ومع السياق المضاف تضيق 64 GB. Mac Mini M5 Pro بذاكرة 64 GB أو MacBook Pro 16" M5 Pro بذاكرة 64 GB هو الحد الأدنى.',
           '**نماذج 70B بتكميم Q5 أو النماذج المتزامنة — 50-70 GB+:** تحتاج 128 GB. MacBook Pro 16" M5 Max بذاكرة 128 GB أو Mac Studio M5 Max بذاكرة 128 GB.',
           '**نماذج أكبر من 70B واحد، أو نماذج MoE ضخمة — +100 GB:** تحتاج Mac Studio M5 Ultra، الذي يصل حتى 512 GB ذاكرة موحّدة (تهيئة 512 GB متاحة للطلب منذ 28 أكتوبر 2026 من 22,299 دولار).',
@@ -4618,7 +4618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الشراء باسم الشريحة بدلاً من الذاكرة الموحّدة.** M5 Max أسرع بذاكرة أقل لا يستطيع تحميل نموذجك. تحقق أولاً أن النموذج يتسع في الذاكرة الموحّدة مع هامش 2-4 GB، ثم قارن عرض النطاق.',
           '**قراءة السعر المعلن للبدء على أنه سعر الـMac الذي تحتاجه.** 899 دولاراً تشتري Mac Mini M6 بذاكرة 16 GB، و1,699 دولار تشتري Mac Mini M5 Pro بذاكرة 24 GB، و2,499 دولار تشتري Mac Studio M5 Max بذاكرة 36 GB. أما M6 بذاكرة 32 GB فحوالي 1,300 دولار، وM5 Pro بذاكرة 64 GB حوالي 2,700 دولار، وM5 Max بذاكرة 128 GB حوالي 5,100 دولار.',
-          '**افتراض أن ذاكرة Mac Mini M6 البالغة 32 GB تكفي لنماذج 30B أو 70B.** غير صحيح: لا تتسع لـ70B، ولا يتسع فيها 30B-34B إلا بصعوبة شديدة وبسياق قصير. 32 GB مريحة حتى نحو 14B — وM5 Pro (بذاكرة 64 GB) هو الحد الأدنى العملي لـ34B فما فوق.',
+          '**افتراض أن سقف Mac Mini M6 البالغ 32 GB يغطي نماذج 30B أو 70B.** غير صحيح. 32 GB هو حد صارم قرب نماذج 14B — M5 Pro (بذاكرة 64 GB) هو الحد الأدنى لـ34B فما فوق.',
           '**نسيان أن ذاكرة Apple Silicon لا يمكن ترقيتها.** الذاكرة ملحومة. شراء بذاكرة أقل والحل الوحيد هو جهاز Mac جديد — قِس مستوى واحداً فوق حاجتك الحالية.',
           '**التخطيط على Mac Studio M5 Ultra بذاكرة 512 GB دون التحقق من السعر.** يبدأ من 22,299 دولار (متاح للطلب منذ 28 أكتوبر 2026)، بينما تكلّف تهيئة 256 GB حوالي 9,500 دولار.',
           '**شراء MacBook Pro لخادم ثابت على مكتب 24/7.** قد يخفض أداءه تحت الحمل المستمر. لخادم دائم التشغيل، Mac Mini M5 Pro أو Mac Studio يعمل بحرارة وصمت أقل.',
@@ -4646,7 +4646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما أرخص Mac يستطيع تشغيل نماذج LLM المحلية بشكل صحيح؟',
-            a: 'للاستخدام الجاد، Mac Mini M5 Pro بذاكرة 64 GB بحوالي 2,700 دولار هو أرخص Mac في هذا الدليل بذاكرة موحّدة 64 GB، وهي كافية لتشغيل نماذج LLM المحلية بشكل جيد. ذاكرته الموحّدة البالغة 64 GB تستوعب جميع النماذج حتى 34B بتكميم Q4 وتتسع لـ70B Q4 بهامش ضيق، ولا يستهلك سوى 25-55 واط (تقدير). للاستخدام الأخف، Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار؛ الطراز الأساسي بسعر 899 دولاراً لا يملك سوى 16 GB) يغطي نماذج 7B-14B، لكن سقفه 32 GB يجعل 30B-34B ضيقاً جداً بسياق قصير ولا يدعم نماذج 70B — هذه هي المقايضة مقابل السعر الأقل. كلاهما شُحن في 22 سبتمبر 2026.',
+            a: 'للاستخدام الجاد، Mac Mini M5 Pro بذاكرة 64 GB بحوالي 2,700 دولار هو أرخص Mac في هذا الدليل بذاكرة موحّدة 64 GB، وهي كافية لتشغيل نماذج LLM المحلية بشكل جيد. ذاكرته الموحّدة البالغة 64 GB تستوعب جميع النماذج حتى 34B بتكميم Q4 وتتسع لـ70B Q4 بهامش ضيق، ولا يستهلك سوى 25-55 واط (تقدير). للاستخدام الأخف، Mac Mini M6 بذاكرة 32 GB (حوالي 1,300 دولار؛ الطراز الأساسي بسعر 899 دولاراً لا يملك سوى 16 GB) يغطي نماذج 7B-14B، لكن سقفه 32 GB لا يدعم نماذج 30B أو 70B — هذه هي المقايضة مقابل السعر الأقل. كلاهما شُحن في 22 سبتمبر 2026.',
           },
           {
             q: 'هل Mac Studio M5 متاح بعد؟',
@@ -4658,7 +4658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما مدى سرعة Mac Mini M6 مع نماذج LLM المحلية؟',
-            a: 'في اختبار عملي مستقل واحد، ولّد Mac Mini M6 حوالي 53-54 رمزاً في الثانية على نموذج Gemma 3 4B في LM Studio، مقابل حوالي 92-93 لـMac Mini M5 Pro، مع زمن حتى الرمز الأول أقل من نصف ثانية في كليهما. توليد الرموز محكوم بعرض نطاق الذاكرة (170 GB/ثانية في M6 بذاكرة 32 GB، و307 GB/ثانية في M5 Pro)، لذا توقّع أن يكون M6 أبطأ بشكل ملحوظ على النماذج الأكبر، كما أن سقفه 32 GB يستبعد نماذج 70B ويجعل 30B-34B ضيقاً جداً بسياق قصير. لم نعثر على قياسات مستقلة لنماذج 70B على أي من جهازي Mac Mini.',
+            a: 'في اختبار عملي مستقل واحد، ولّد Mac Mini M6 حوالي 53-54 رمزاً في الثانية على نموذج Gemma 3 4B في LM Studio، مقابل حوالي 92-93 لـMac Mini M5 Pro، مع زمن حتى الرمز الأول أقل من نصف ثانية في كليهما. توليد الرموز محكوم بعرض نطاق الذاكرة (170 GB/ثانية في M6 بذاكرة 32 GB، و307 GB/ثانية في M5 Pro)، لذا توقّع أن يكون M6 أبطأ بشكل ملحوظ على النماذج الأكبر، كما أن سقفه 32 GB يستبعد نماذج 30B و70B. لم نعثر على قياسات مستقلة لنماذج 70B على أي من جهازي Mac Mini.',
           },
           {
             q: 'ما البديل الجيد لـMac Studio للذكاء الاصطناعي المحلي؟',
@@ -4732,7 +4732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '로컬 AI용 Mac 추천 2026: 맥미니 vs Mac Studio vs MacBook Pro',
     seoTitle: '로컬 AI Mac 추천 2026: 맥미니 vs Studio vs MBP',
     intro:
-      'Mac을 AI용으로 추천하는 대부분의 글은 칩 이름에만 집중하지만, 실제로 구매 결정을 좌우하는 수치는 통합 메모리(Unified Memory)입니다. Apple Silicon에서는 모델이 시스템의 모든 것과 동일한 메모리 풀을 공유합니다. 따라서 64GB Mac Mini는 더 빠른 32GB Mac Mini에는 짧은 컨텍스트로 아주 빠듯하게만 들어가는 34B 모델을 실행할 수 있습니다. Apple은 2026년 8월 25일에 Mac Mini와 Mac Studio 라인업을 새롭게 했으며(2026년 9월 22일부터 출하 중), 이 가이드는 새 하드웨어에서 로컬 LLM을 실행하기 위한 네 가지 등급을 비교합니다. 저렴한 상시 가동 서버인 보급형 Mac Mini M6, 더 강력한 서버인 Mac Mini M5 Pro, 휴대용 워크스테이션인 MacBook Pro 16"(M5 Pro 또는 M5 Max), 그리고 데스크톱 및 초대용량 메모리 옵션인 Mac Studio(M5 Max 또는 M5 Ultra)를 구매 결정에 중요한 수치인 통합 메모리, 메모리 대역폭, 초당 토큰 수치(소형 모델 테스트 1건. 추정치는 표시), 가격으로 비교합니다. 두 가지 주의 사항이 있습니다. 첫째, Apple이 내세우는 시작 가격은 기본 메모리 구성 기준이며 로컬 LLM에 필요한 메모리 구성이 아닙니다. $899의 Mac Mini M6는 16GB, $1,699의 Mac Mini M5 Pro는 24GB, $2,499의 Mac Studio M5 Max는 36GB이므로, 여기서 권장하는 구성은 더 비쌉니다(32GB M6는 약 $1,300, 64GB M5 Pro는 약 $2,700, 128GB Mac Studio M5 Max는 약 $5,100). 둘째, 새 칩에 대한 독립적인 테스트는 아직 부족합니다. 한 건의 실제 사용 테스트가 소형 모델에서 M6와 M5 Pro Mac Mini를 측정했을 뿐이며, M5 Max나 M5 Ultra의 70B 독립 측정치는 찾지 못했습니다. 따라서 이 가이드는 해당 칩의 70B 실측 속도를 제시하지 않습니다. MacStories와 BGR은 다른 모델로 M5 Ultra를 테스트했습니다. 이 페이지의 $ 표기는 달러 기준 미국 가격이며, 국내 판매 가격은 세금·수입 비용·환율·판매처에 따라 다릅니다. 구매 전 Apple Store 한국(apple.com/kr)의 세금 포함 가격을 확인하고 다나와에서 비교하십시오.',
+      'Mac을 AI용으로 추천하는 대부분의 글은 칩 이름에만 집중하지만, 실제로 구매 결정을 좌우하는 수치는 통합 메모리(Unified Memory)입니다. Apple Silicon에서는 모델이 시스템의 모든 것과 동일한 메모리 풀을 공유합니다. 따라서 64GB Mac Mini는 더 빠른 32GB Mac Mini가 담을 수 없는 34B 모델을 실행할 수 있습니다. Apple은 2026년 8월 25일에 Mac Mini와 Mac Studio 라인업을 새롭게 했으며(2026년 9월 22일부터 출하 중), 이 가이드는 새 하드웨어에서 로컬 LLM을 실행하기 위한 네 가지 등급을 비교합니다. 저렴한 상시 가동 서버인 보급형 Mac Mini M6, 더 강력한 서버인 Mac Mini M5 Pro, 휴대용 워크스테이션인 MacBook Pro 16"(M5 Pro 또는 M5 Max), 그리고 데스크톱 및 초대용량 메모리 옵션인 Mac Studio(M5 Max 또는 M5 Ultra)를 구매 결정에 중요한 수치인 통합 메모리, 메모리 대역폭, 초당 토큰 수치(소형 모델 테스트 1건. 추정치는 표시), 가격으로 비교합니다. 두 가지 주의 사항이 있습니다. 첫째, Apple이 내세우는 시작 가격은 기본 메모리 구성 기준이며 로컬 LLM에 필요한 메모리 구성이 아닙니다. $899의 Mac Mini M6는 16GB, $1,699의 Mac Mini M5 Pro는 24GB, $2,499의 Mac Studio M5 Max는 36GB이므로, 여기서 권장하는 구성은 더 비쌉니다(32GB M6는 약 $1,300, 64GB M5 Pro는 약 $2,700, 128GB Mac Studio M5 Max는 약 $5,100). 둘째, 새 칩에 대한 독립적인 테스트는 아직 부족합니다. 한 건의 실제 사용 테스트가 소형 모델에서 M6와 M5 Pro Mac Mini를 측정했을 뿐이며, M5 Max나 M5 Ultra의 70B 독립 측정치는 찾지 못했습니다. 따라서 이 가이드는 해당 칩의 70B 실측 속도를 제시하지 않습니다. MacStories와 BGR은 다른 모델로 M5 Ultra를 테스트했습니다. 이 페이지의 $ 표기는 달러 기준 미국 가격이며, 국내 판매 가격은 세금·수입 비용·환율·판매처에 따라 다릅니다. 구매 전 Apple Store 한국(apple.com/kr)의 세금 포함 가격을 확인하고 다나와에서 비교하십시오.',
     metaDescription:
       '로컬 AI Mac 추천: Mac Mini M6 32GB 미국 가격 약 $1,300, M5 Pro 64GB 약 $2,700, M5 Max 128GB 약 $5,100. 국내 가격은 다나와에서 확인.',
     heroImage: '/images/best-mac-for-local-ai-2026-comparison-table-hero-ko.webp',
@@ -4780,9 +4780,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '2026년에 로컬 LLM 실행을 위해 어떤 Mac을 구매해야 합니까?',
         answer:
-          '통합 메모리를 먼저 보고, 그다음 대역폭을 고려하십시오. 그리고 칩이 아니라 메모리의 가격을 따져야 합니다. Apple의 시작 가격은 기본 메모리만 포함하기 때문입니다. Mac Mini M6 32GB(약 $1,300, $899 기본 모델은 16GB)는 보급형 진입점으로 7B-14B 모델을 여유 있게 커버하며, 30B-34B는 짧은 컨텍스트로 아주 빠듯하고 70B는 담을 수 없습니다. Mac Mini M5 Pro 64GB(약 $2,700, $1,699 기본 모델은 24GB)는 진지한 사용을 위한 가성비 선택으로, 34B 모델을 조용하게 상시 가동 서버로 실행합니다. MacBook Pro 16" M5 Pro 64GB는 34B-70B Q4 작업을 위한 휴대용 선택이고, M5 Max 128GB는 70B를 Q5로 실행합니다. Mac Studio M5 Max(64GB 약 $3,500, 128GB 약 $5,100)는 Mac Mini M5 Pro의 두 배 대역폭을 가진 데스크톱 선택이고, Mac Studio M5 Ultra(96GB $5,499부터, 256GB 약 $9,500, 최대 512GB)는 가장 큰 로컬 모델을 위한 극단적 선택입니다. 이 모두는 2026년 9월 22일부터 출하되고 있으며, M5 Ultra 512GB 구성은 2026년 10월 28일부터 주문할 수 있습니다($22,299부터). 여기의 $는 미국 가격입니다. 국내 가격은 세금·환율·판매처에 따라 다르므로 Apple Store 한국(apple.com/kr)과 다나와에서 확인하십시오.',
+          '통합 메모리를 먼저 보고, 그다음 대역폭을 고려하십시오. 그리고 칩이 아니라 메모리의 가격을 따져야 합니다. Apple의 시작 가격은 기본 메모리만 포함하기 때문입니다. Mac Mini M6 32GB(약 $1,300, $899 기본 모델은 16GB)는 보급형 진입점으로 7B-14B 모델을 커버하며, 30B나 70B 모델은 담을 수 없습니다. Mac Mini M5 Pro 64GB(약 $2,700, $1,699 기본 모델은 24GB)는 진지한 사용을 위한 가성비 선택으로, 34B 모델을 조용하게 상시 가동 서버로 실행합니다. MacBook Pro 16" M5 Pro 64GB는 34B-70B Q4 작업을 위한 휴대용 선택이고, M5 Max 128GB는 70B를 Q5로 실행합니다. Mac Studio M5 Max(64GB 약 $3,500, 128GB 약 $5,100)는 Mac Mini M5 Pro의 두 배 대역폭을 가진 데스크톱 선택이고, Mac Studio M5 Ultra(96GB $5,499부터, 256GB 약 $9,500, 최대 512GB)는 가장 큰 로컬 모델을 위한 극단적 선택입니다. 이 모두는 2026년 9월 22일부터 출하되고 있으며, M5 Ultra 512GB 구성은 2026년 10월 28일부터 주문할 수 있습니다($22,299부터). 여기의 $는 미국 가격입니다. 국내 가격은 세금·환율·판매처에 따라 다르므로 Apple Store 한국(apple.com/kr)과 다나와에서 확인하십시오.',
         bullets: [
-          '보급형: Mac Mini M6 32GB, 약 $1,300, 7B-14B 모델에 여유(32GB 메모리 한계)',
+          '보급형: Mac Mini M6 32GB, 약 $1,300, 7B-14B 모델만(32GB 메모리 한계)',
           '가성비 / 상시 가동 서버: Mac Mini M5 Pro 64GB, 약 $2,700, 34B 모델과 여유가 빠듯한 70B Q4',
           '휴대용: MacBook Pro 16" M5 Pro 64GB 또는 M5 Max 128GB(약 $5,000 이상), 70B까지',
           '데스크톱: Mac Studio M5 Max 64GB 약 $3,500 또는 128GB 약 $5,100; 극단: M5 Ultra $5,499부터, 최대 512GB',
@@ -4817,7 +4817,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**통합 메모리가 결정적인 제약입니다.** Apple Silicon에서 모델은 시스템과 동일한 메모리 풀을 공유합니다. 통합 메모리에 맞지 않는 모델은 실행할 수 없습니다. 목표 모델에 맞는 메모리를 가진 Mac을 선택하고, 그 후에 대역폭과 폼 팩터를 최적화하십시오.',
           '**메모리는 구매 후 업그레이드가 불가능합니다.** Apple Silicon 통합 메모리는 납땜되어 있습니다. 구매하는 것이 영구적입니다. 오늘뿐만 아니라 2년 후에 실행하고 싶은 모델에 맞게 크기를 결정하십시오.',
-          '**보급형 추천: Mac Mini M6 32GB(미국 가격 약 $1,300)** — Apple의 2026년 8월 25일 업데이트의 진입 칩, 170GB/s 대역폭, 32GB 메모리 한계에서는 7B-14B 모델이 여유 있고, 30B-34B는 짧은 컨텍스트로 아주 빠듯하며 70B는 들어가지 않습니다. 광고된 $899는 16GB 모델입니다.',
+          '**보급형 추천: Mac Mini M6 32GB(미국 가격 약 $1,300)** — Apple의 2026년 8월 25일 업데이트의 진입 칩, 170GB/s 대역폭, 32GB 메모리 한계는 7B-14B 모델만 커버; 30B나 70B에는 부족합니다. 광고된 $899는 16GB 모델입니다.',
           '**가성비 / 서버 추천: Mac Mini M5 Pro 64GB(약 $2,700)** — 조용하고, LLM 부하 시 25-55W(추정), 연간 전기료 약 $26-39, 64GB로 34B 모델 실행 및 70B Q4를 여유가 빠듯하게 수용 가능. 광고된 $1,699는 24GB 모델입니다.',
           '**휴대용 추천: MacBook Pro 16" M5 Pro 64GB(약 $3,000-3,400) 또는 M5 Max 128GB(약 $5,000 이상)** — 307-614GB/s 대역폭, 70B를 Q4부터 Q5까지 실행. 지속적인 부하 시 성능이 제한될 수 있으며(정도는 작업 부하와 본체에 따라 다름), 그 대신 휴대성을 얻습니다.',
           '**데스크톱 추천: Mac Studio M5 Max 64GB(약 $3,500) 또는 128GB(약 $5,100)** — 614GB/s 대역폭으로 128GB 모델은 70B를 Q5 품질로 실행. 2026년 9월 22일부터 출하 중이며, 아직 독립적인 벤치마크는 찾지 못했습니다.',
@@ -4832,7 +4832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '빠른 사실',
         items: [
-          '**보급형(약 $1,300):** Mac Mini M6 32GB — 170GB/s 대역폭, 7B-14B 모델에 여유. $899 기본 모델은 16GB입니다.',
+          '**보급형(약 $1,300):** Mac Mini M6 32GB — 170GB/s 대역폭, 7B-14B 모델만 커버. $899 기본 모델은 16GB입니다.',
           '**서버급(약 $2,700):** Mac Mini M5 Pro 64GB — 조용하고 상시 가동, 34B 및 여유가 빠듯한 70B Q4까지 실행 가능. $1,699 기본 모델은 24GB입니다.',
           '**휴대용급(약 $3,000-5,000 이상):** MacBook Pro 16" M5 Pro 64GB / M5 Max 128GB — 이동 중에 70B 모델 실행.',
           '**데스크톱급(약 $3,500-5,100):** Mac Studio M5 Max 64GB / 128GB — 614GB/s, 128GB 모델은 Q5 품질로 70B 실행.',
@@ -4848,7 +4848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '편집자 추천: Mac Mini M5 Pro 64GB',
         highlight: true,
         content:
-          '**로컬 AI를 위해 특별히 Mac을 선택하는 대부분의 구매자에게 통합 메모리 64GB의 Mac Mini M5 Pro는 성능, 가격, 운영 비용의 균형을 맞춘 선택입니다.** 64GB는 컨텍스트 여유를 두고 최대 34B 모델을 수용하며 70B Q4도 여유가 빠듯하게 수용합니다. 조용하게 작동하고 추론 부하 시 25-55W(추정)만 소비하며, 약 $2,700로(기본 $1,699 모델은 24GB뿐입니다) 이 가이드에서 64GB 모델을 담을 수 있는 Mac 중 가장 저렴합니다. 또한 가정이나 사무실을 위한 이상적인 상시 가동 AI 서버이기도 합니다. 7B-14B 모델이 실제로 사용 사례를 충족하는 경우에만 Mac Mini M6 32GB(약 $1,300)로 내려가십시오. 32GB 한계로는 30B-34B가 아주 빠듯하고 70B 모델은 담을 수 없습니다. 같은 메모리 크기에서 두 배의 메모리 대역폭을 원한다면 Mac Studio M5 Max 64GB(약 $3,500)로, 휴대성이 필요한 경우에만 MacBook Pro 16"로, 데스크톱에서 더 높은 품질의 70B가 필요한 경우에만 Mac Studio M5 Max 128GB(약 $5,100)로, 가장 큰 로컬 모델이 필요한 경우에는 Mac Studio M5 Ultra로 올라가십시오.',
+          '**로컬 AI를 위해 특별히 Mac을 선택하는 대부분의 구매자에게 통합 메모리 64GB의 Mac Mini M5 Pro는 성능, 가격, 운영 비용의 균형을 맞춘 선택입니다.** 64GB는 컨텍스트 여유를 두고 최대 34B 모델을 수용하며 70B Q4도 여유가 빠듯하게 수용합니다. 조용하게 작동하고 추론 부하 시 25-55W(추정)만 소비하며, 약 $2,700로(기본 $1,699 모델은 24GB뿐입니다) 이 가이드에서 64GB 모델을 담을 수 있는 Mac 중 가장 저렴합니다. 또한 가정이나 사무실을 위한 이상적인 상시 가동 AI 서버이기도 합니다. 7B-14B 모델이 실제로 사용 사례를 충족하는 경우에만 Mac Mini M6 32GB(약 $1,300)로 내려가십시오. 32GB 한계로는 30B나 70B 모델을 담을 수 없습니다. 같은 메모리 크기에서 두 배의 메모리 대역폭을 원한다면 Mac Studio M5 Max 64GB(약 $3,500)로, 휴대성이 필요한 경우에만 MacBook Pro 16"로, 데스크톱에서 더 높은 품질의 70B가 필요한 경우에만 Mac Studio M5 Max 128GB(약 $5,100)로, 가장 큰 로컬 모델이 필요한 경우에는 Mac Studio M5 Ultra로 올라가십시오.',
         callouts: [
           {
             type: 'note',
@@ -4896,7 +4896,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '속도 (8B Q4)': '4B 테스트: 약 54 tok/s',
             '속도 (70B Q4)': '수용 불가(최대 32GB)',
             '가격 (미국)': '약 $1,300',
-            '최적 용도': '보급형 진입, 14B까지 여유',
+            '최적 용도': '보급형 진입, 7B-14B만',
           },
           {
             'Mac': '[Mac Mini M5 Pro 64GB](https://www.apple.com/mac-mini/)',
@@ -4979,18 +4979,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'mac-mini',
         title: 'Mac Mini M6 vs M5 Pro: 조용한 상시 가동 서버',
         content:
-          '**Apple은 2026년 8월 25일에 Mac Mini를 두 가지 칩으로 새롭게 했습니다: M6(보급형)와 M5 Pro(진지한 로컬 AI를 위한 가성비 선택). 둘 다 2026년 9월 22일에 출하되었습니다.** 저희 견해로는 M5 Pro가 이 가이드에서 상시 가동 서버용으로 가장 가성비가 좋은 Mac입니다. 거의 소음이 없고, 전력 소비가 낮으며, 최대 34B 모델을 실행하고 여유가 빠듯한 70B Q4도 실행할 수 있습니다. M6는 성능이 좋지만 32GB로 제한되어 70B 모델은 제외되고 30B-34B는 짧은 컨텍스트로 아주 빠듯합니다. 광고된 가격($899와 $1,699)은 기본 16GB와 24GB 모델의 가격이며, 32GB M6는 약 $1,300, 64GB M5 Pro는 약 $2,700입니다.',
+          '**Apple은 2026년 8월 25일에 Mac Mini를 두 가지 칩으로 새롭게 했습니다: M6(보급형)와 M5 Pro(진지한 로컬 AI를 위한 가성비 선택). 둘 다 2026년 9월 22일에 출하되었습니다.** 저희 견해로는 M5 Pro가 이 가이드에서 상시 가동 서버용으로 가장 가성비가 좋은 Mac입니다. 거의 소음이 없고, 전력 소비가 낮으며, 최대 34B 모델을 실행하고 여유가 빠듯한 70B Q4도 실행할 수 있습니다. M6는 성능이 좋지만 32GB로 제한되어 30B와 70B 모델은 제외됩니다. 광고된 가격($899와 $1,699)은 기본 16GB와 24GB 모델의 가격이며, 32GB M6는 약 $1,300, 64GB M5 Pro는 약 $2,700입니다.',
         items: [
-          '**Mac Mini M6($899부터 16GB; 32GB는 약 $1,300, 최대 구성):** 12코어 CPU, 12코어 GPU, 듀얼 16코어 Neural Engine, 24GB와 32GB에서 170GB/s 대역폭(16GB에서는 153GB/s). Apple은 이전 세대 M4 대비 CPU 성능이 약 40% 향상되고 AI 성능은 최대 4배라고 밝혔습니다(Apple 자체 주장이며, 큰 향상은 프롬프트 처리에 있고 토큰 생성은 대역폭에 의해 제한됩니다). 7B-14B 모델을 편안하게 처리합니다. 32GB는 70B 모델을 제외하고 30B-34B는 짧은 컨텍스트로 아주 빠듯한 엄격한 한계입니다.',
+          '**Mac Mini M6($899부터 16GB; 32GB는 약 $1,300, 최대 구성):** 12코어 CPU, 12코어 GPU, 듀얼 16코어 Neural Engine, 24GB와 32GB에서 170GB/s 대역폭(16GB에서는 153GB/s). Apple은 이전 세대 M4 대비 CPU 성능이 약 40% 향상되고 AI 성능은 최대 4배라고 밝혔습니다(Apple 자체 주장이며, 큰 향상은 프롬프트 처리에 있고 토큰 생성은 대역폭에 의해 제한됩니다). 7B-14B 모델을 편안하게 처리합니다. 32GB는 30B와 70B 모델을 제외하는 엄격한 한계입니다.',
           '**Mac Mini M5 Pro($1,699부터 24GB; 64GB는 약 $2,700):** 추천 옵션입니다. 최대 18코어 CPU, 20코어 GPU(64GB의 18/20코어 모델은 약 $2,900), 307GB/s 대역폭, Thunderbolt 5. 34B 모델을 여유 있게 수용하고 70B를 Q4로 여유가 빠듯하게 수용합니다. LLM, Whisper 음성 전사, RAG 파이프라인을 동시에 실행할 수 있는 충분한 메모리를 제공합니다.',
           '**측정된 속도:** 한 건의 독립적인 실제 사용 테스트(기본 메모리 기기, LM Studio의 Gemma 3 4B)에서 M6는 초당 약 53-54 토큰, M5 Pro는 약 92-93 토큰을 생성했으며, 첫 토큰까지의 시간은 둘 다 0.5초 미만이었습니다. 약 70%의 차이는 M5 Pro의 대역폭 우위와 일치합니다. 이는 단일 소형 모델 테스트이며 70B 결과가 아닙니다.',
           '**이 Mac을 구매하는 이유:** M5 Pro는 진지한 Apple Silicon AI로의 가장 저렴한 진입점, 조용한 작동, 25-55W(추정) 전력 소비(연간 전기료 약 $26-39), 서버로서 옷장에 들어가는 작은 크기입니다. 7B-14B가 실제로 사용 사례를 충족한다면 M6가 가격에서 앞섭니다.',
-          '**이 Mac을 제외하는 이유:** M6의 32GB 한계는 70B 모델을 수용할 수 없고 30B 모델도 짧은 컨텍스트로 아주 빠듯하며, 두 Mac Mini 모두 휴대용이 아닙니다. 진짜 여유가 있는 70B가 목표라면 대신 MacBook Pro나 Mac Studio M5 Max를 선택하십시오.',
+          '**이 Mac을 제외하는 이유:** M6의 32GB 한계는 30B나 70B 모델을 수용할 수 없으며, 두 Mac Mini 모두 휴대용이 아닙니다. 진짜 여유가 있는 70B가 목표라면 대신 MacBook Pro나 Mac Studio M5 Max를 선택하십시오.',
         ],
         callouts: [
           {
             type: 'tip',
-            text: '34B나 70B 모델이 계획에 있다면 32GB M6가 아니라 64GB M5 Pro를 구매하십시오. 추가 메모리는 약 14B까지만 여유로운 것과 34B 모델을 편안하게 실행하는 것의 차이입니다. Apple Silicon 메모리는 나중에 추가할 수 없습니다.',
+            text: '34B나 70B 모델이 계획에 있다면 32GB M6가 아니라 64GB M5 Pro를 구매하십시오. 추가 메모리는 14B 모델에 머무는 것과 34B 모델을 편안하게 실행하는 것의 차이입니다. Apple Silicon 메모리는 나중에 추가할 수 없습니다.',
           },
           {
             type: 'note',
@@ -5132,7 +5132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**8B 모델 — 8-9GB:** Mac Mini M6를 포함해 16GB 이상의 모든 Mac에서 실행 가능합니다. 32GB Mac은 충분한 여유를 제공합니다.',
           '**13-14B 모델 — 11-13GB:** macOS 및 컨텍스트 오버헤드를 포함하면 32GB가 필요합니다. Mac Mini M6(32GB)부터.',
-          '**34B 모델 — 21-25GB:** 실제로는 64GB가 필요합니다. Mac Mini M5 Pro 64GB가 여기서 가장 좋은 가성비 옵션입니다. M6의 32GB 한계에서는 34B 모델이 짧은 컨텍스트로 아주 빠듯하게만 들어갑니다.',
+          '**34B 모델 — 21-25GB:** 실제로는 64GB가 필요합니다. Mac Mini M5 Pro 64GB가 여기서 가장 좋은 가성비 옵션입니다. M6의 32GB 한계로는 34B 모델을 수용할 수 없습니다.',
           '**70B 모델 Q4 — 43+GB:** 최소 64GB가 필요하며, 컨텍스트를 추가하면 64GB가 빠듯합니다. Mac Mini M5 Pro 64GB 또는 MacBook Pro 16" M5 Pro 64GB가 최소 기준입니다.',
           '**70B 모델 Q5 또는 동시 모델 — 50-70GB+:** 128GB가 필요합니다. MacBook Pro 16" M5 Max 128GB 또는 Mac Studio M5 Max 128GB.',
           '**단일 70B보다 큰 모델, 또는 매우 큰 MoE 모델 — 100GB+:** 최대 512GB 통합 메모리에 도달하는 Mac Studio M5 Ultra가 필요합니다(512GB 구성은 2026년 10월 28일부터 주문 가능, $22,299부터).',
@@ -5244,7 +5244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**통합 메모리 대신 칩 이름으로 구매합니다.** 메모리가 적은 더 빠른 M5 Max는 모델을 로드할 수 없습니다. 먼저 통합 메모리에 2-4GB 여유를 두고 모델이 맞는지 확인한 후 대역폭을 비교하십시오.',
           '**광고된 시작 가격을 필요한 Mac의 가격으로 읽습니다.** $899는 16GB의 Mac Mini M6, $1,699는 24GB의 Mac Mini M5 Pro, $2,499는 36GB의 Mac Studio M5 Max를 살 수 있는 가격입니다. 32GB M6는 약 $1,300, 64GB M5 Pro는 약 $2,700, 128GB M5 Max는 약 $5,100입니다.',
-          '**Mac Mini M6의 32GB로 30B나 70B 모델에 충분하다고 가정합니다.** 그렇지 않습니다. 70B는 들어가지 않고 30B-34B는 짧은 컨텍스트로 아주 빠듯합니다. 32GB는 약 14B 모델까지 여유롭습니다. M5 Pro(64GB)가 34B 이상을 위한 최소 기준입니다.',
+          '**Mac Mini M6의 32GB 한계가 30B나 70B 모델을 커버한다고 가정합니다.** 그렇지 않습니다. 32GB는 약 14B 모델 근처에서 엄격한 한계입니다. M5 Pro(64GB)가 34B 이상을 위한 최소 기준입니다.',
           '**Apple Silicon 메모리가 업그레이드 불가능하다는 것을 잊습니다.** 메모리는 납땜되어 있습니다. 적은 메모리로 구매하면 유일한 해결책은 새 Mac입니다. 현재 필요보다 한 단계 위로 크기를 결정하십시오.',
           '**가격을 확인하지 않고 512GB Mac Studio M5 Ultra를 계획에 넣습니다.** 가격은 $22,299부터이며(2026년 10월 28일부터 주문 가능), 256GB 구성은 약 $9,500입니다.',
           '**24/7 데스크톱 서버로 MacBook Pro를 구매합니다.** 지속적인 부하 시 성능이 제한될 수 있습니다. 상시 가동 서버로는 Mac Mini M5 Pro 또는 Mac Studio가 더 시원하고 조용하게 작동합니다.',
@@ -5272,7 +5272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '로컬 LLM을 제대로 실행할 수 있는 가장 저렴한 Mac은 무엇입니까?',
-            a: '진지한 사용을 위해서는 64GB의 Mac Mini M5 Pro(약 $2,700)가 이 가이드에서 통합 메모리 64GB를 갖춘 가장 저렴한 Mac이며, 로컬 LLM을 충분히 잘 실행합니다. 64GB 통합 메모리는 Q4 양자화로 최대 34B 모델을 수용하고 70B Q4도 여유가 빠듯하게 수용하며, 25-55W(추정)만 소비합니다. 더 가벼운 사용에는 32GB의 Mac Mini M6(약 $1,300, $899 기본 모델은 16GB뿐입니다)가 7B-14B 모델을 커버하지만, 32GB 한계로는 30B-34B가 아주 빠듯하고 70B 모델은 담을 수 없습니다. 이것이 더 낮은 가격의 대가입니다. 둘 다 2026년 9월 22일에 출하되었습니다.',
+            a: '진지한 사용을 위해서는 64GB의 Mac Mini M5 Pro(약 $2,700)가 이 가이드에서 통합 메모리 64GB를 갖춘 가장 저렴한 Mac이며, 로컬 LLM을 충분히 잘 실행합니다. 64GB 통합 메모리는 Q4 양자화로 최대 34B 모델을 수용하고 70B Q4도 여유가 빠듯하게 수용하며, 25-55W(추정)만 소비합니다. 더 가벼운 사용에는 32GB의 Mac Mini M6(약 $1,300, $899 기본 모델은 16GB뿐입니다)가 7B-14B 모델을 커버하지만, 32GB 한계로는 30B나 70B 모델을 담을 수 없습니다. 이것이 더 낮은 가격의 대가입니다. 둘 다 2026년 9월 22일에 출하되었습니다.',
           },
           {
             q: 'Mac Studio M5가 이미 출시되었습니까?',
@@ -5284,7 +5284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mac Mini M6는 로컬 LLM에서 얼마나 빠릅니까?',
-            a: '한 건의 독립적인 실제 사용 테스트에서 Mac Mini M6는 LM Studio의 Gemma 3 4B에서 초당 약 53-54 토큰을 생성했으며, Mac Mini M5 Pro는 약 92-93 토큰이었고 첫 토큰까지의 시간은 둘 다 0.5초 미만이었습니다. 토큰 생성은 메모리 대역폭(32GB의 M6는 170GB/s, M5 Pro는 307GB/s)에 의해 제한되므로, 더 큰 모델에서는 M6가 눈에 띄게 느릴 것으로 예상되며, 32GB 한계로 70B 모델은 제외되고, 30B-34B는 짧은 컨텍스트에서 아주 빠듯합니다. 두 Mac Mini 모두 70B 독립 측정치는 찾지 못했습니다.',
+            a: '한 건의 독립적인 실제 사용 테스트에서 Mac Mini M6는 LM Studio의 Gemma 3 4B에서 초당 약 53-54 토큰을 생성했으며, Mac Mini M5 Pro는 약 92-93 토큰이었고 첫 토큰까지의 시간은 둘 다 0.5초 미만이었습니다. 토큰 생성은 메모리 대역폭(32GB의 M6는 170GB/s, M5 Pro는 307GB/s)에 의해 제한되므로, 더 큰 모델에서는 M6가 눈에 띄게 느릴 것으로 예상되며, 32GB 한계로 30B와 70B 모델은 제외됩니다. 두 Mac Mini 모두 70B 독립 측정치는 찾지 못했습니다.',
           },
           {
             q: '로컬 AI용 Mac Studio의 좋은 대안은 무엇입니까?',
