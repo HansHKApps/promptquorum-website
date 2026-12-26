@@ -118,4 +118,7 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-code-assistants-for-windows': { cats: ['code-assistants-ide-plugins'], plat: 'win', exclude: ['libredb-studio', 'aqbot', 'skales', 'dodaios', 'ecc'], include: ['draggy', 'terax'] },
   'best-local-ai-code-assistants-open-source': { cats: ['code-assistants-ide-plugins'], openSource: true, include: ['twinny', 'kilo-code', 'zed', 'draggy'], exclude: ['libredb-studio', 'aqbot', 'dodaios', 'cc-switch', 'pi-desktop'] },
   'local-ai-search-apps-compared': { cats: ['local-search'], columns: ['interfaces'], exclude: ['ai-file-sorter'] },
+  'best-offline-translation-apps-for-mac': { cats: ['translation'], plat: 'mac', exclude: ['inboxly', 'transub'] },
+  'best-offline-translation-apps-for-windows': { cats: ['translation'], plat: 'win', exclude: ['rikai-translate'] },
+  'best-offline-translation-apps-open-source': { cats: ['translation'], openSource: true, exclude: ['rikai-translate', 'dodari'] },
 }
