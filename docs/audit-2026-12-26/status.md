@@ -102,3 +102,4 @@ TODO section H (not started): model registry refresh (validate:registry fails, 2
 TODO section E (one dated price per product across pages) and G/C/F leftovers: verify in the final check.
 TODO section D: propose PAGE_UPDATER.md diff to owner (do not apply).
 Unit status 12-26 ~13:00: packet 3 PASS, merged 7dc86ba75. Packets 2,4 in check; 5,6 being fixed (worktrees ~/pq-sessions/top200-p2,p4,p5,p6).
+12-26 ~13:30: packets 3, 4 merged (a0b315b1b, not deployed; 21 merged ts files parse). Packet 2 in round 2, packet 5 in check, packet 6 being fixed. Packet 1 not merged. No build run yet on any merged packet.
