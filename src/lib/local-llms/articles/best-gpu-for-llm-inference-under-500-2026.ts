@@ -98,7 +98,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'GPU Comparison — Price Evidence and Capacity',
-        content: 'PromptQuorum has not benchmarked these cards, so the table shows VRAM, price evidence and model capacity. The RTX 3060 and RX 7800 XT figures are eBay US sold listings ([InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). We have no sold data for the Arc B580, and its listing figures disagree, so do not compare them like for like. Not ranked because the evidence puts them above $500: used RTX 3090 (sold $1,500–1,725), RTX 5060 Ti 16GB new ($617.99 lowest asking, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 October; $769.99 on Amazon US, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 November) and RTX 4070 (from $569.99 asking, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
+        content: 'PromptQuorum has not benchmarked these cards, so the table shows VRAM, price evidence and model capacity. The RTX 3060 and RX 7800 XT figures are eBay US sold listings ([InsiderLLM used GPU buying guide](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). We have no sold data for the Arc B580, and its listing figures disagree, so do not compare them like for like. Not ranked because the evidence puts them above $500: used RTX 3090 (sold $1,500–1,725), RTX 5060 Ti 16GB new ($829 lowest asking, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 December; $769.99 on Amazon US, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 November) and RTX 4070 (from $569.99 asking, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)).',
         columns: ['GPU', 'VRAM', 'Typical price', 'Max Model'],
         rows: [
           { GPU: 'RTX 3060 12GB (used) ★', VRAM: '12 GB', 'Typical price': '$310–350 sold (used)', 'Max Model': '14B (Q4)' },
@@ -187,7 +187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Will newer GPUs (RTX 5060 Ti) make these obsolete?',
-            a: 'Not at this budget on the prices we checked. The lowest new asking price for the RTX 5060 Ti 16GB was $617.99 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 October), and Amazon US showed $769.99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 November). It has 16 GB of VRAM and a $429 list price. If a reputable seller offers one under $500, it is worth considering. Listings on 27–28 November were higher still: about $800 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 November) and $849.99 on Amazon US per [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 November).',
+            a: 'Not at this budget on the prices we checked. The lowest new asking price for the RTX 5060 Ti 16GB was $829 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 December), and Amazon US showed $769.99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 November). It has 16 GB of VRAM and a $429 list price. If a reputable seller offers one under $500, it is worth considering. Listings on 27–28 November: about $800 on [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 November) and $849.99 on Amazon US per [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 November).',
           },
           {
             q: 'How much does a used RTX 4060 Ti 16GB cost?',
@@ -258,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Will newer GPUs (RTX 5060 Ti) make these obsolete?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Not at this budget on the prices we checked. The lowest new asking price for the RTX 5060 Ti 16GB was $617.99 (BuySellRAM, 11 October), and Amazon US showed $769.99 (GeekyInc, 7 November). It has 16 GB of VRAM and a $429 list price. If a reputable seller offers one under $500, it is worth considering. Listings on 27–28 November were higher still: about $800 on gpuprix (28 November) and $849.99 on Amazon US per BasketPrice (27 November).',
+            text: 'Not at this budget on the prices we checked. The lowest new asking price for the RTX 5060 Ti 16GB was $829 (Tom’s Hardware, 21 December), and Amazon US showed $769.99 (GeekyInc, 7 November). It has 16 GB of VRAM and a $429 list price. If a reputable seller offers one under $500, it is worth considering. Listings on 27–28 November: about $800 on gpuprix (28 November) and $849.99 on Amazon US per BasketPrice (27 November).',
           },
         },
         {
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'Comparativa de GPU — Datos de precio y capacidad',
-        content: 'PromptQuorum no ha hecho benchmarks de estas tarjetas, así que la tabla muestra VRAM, datos de precio y capacidad de modelos. Las cifras de la RTX 3060 y la RX 7800 XT son ventas cerradas en eBay EE. UU. ([guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). No tenemos datos de venta de la Arc B580 y sus cifras de anuncios discrepan, así que no las compares como equivalentes. Fuera de la clasificación porque los datos las sitúan por encima de $500: RTX 3090 usada (vendida a $1,500–1,725), RTX 5060 Ti 16GB nueva (precio pedido mínimo $617.99, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 de octubre; $769.99 en Amazon EE. UU., [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de noviembre) y RTX 4070 (desde $569.99 pedidos, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Precios en dólares; en tu país pueden variar.',
+        content: 'PromptQuorum no ha hecho benchmarks de estas tarjetas, así que la tabla muestra VRAM, datos de precio y capacidad de modelos. Las cifras de la RTX 3060 y la RX 7800 XT son ventas cerradas en eBay EE. UU. ([guía de GPU usadas de InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). No tenemos datos de venta de la Arc B580 y sus cifras de anuncios discrepan, así que no las compares como equivalentes. Fuera de la clasificación porque los datos las sitúan por encima de $500: RTX 3090 usada (vendida a $1,500–1,725), RTX 5060 Ti 16GB nueva (precio pedido mínimo $829, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de diciembre; $769.99 en Amazon EE. UU., [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de noviembre) y RTX 4070 (desde $569.99 pedidos, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Precios en dólares; en tu país pueden variar.',
         columns: ['GPU', 'VRAM', 'Precio habitual', 'Modelo máximo'],
         rows: [
           { GPU: 'RTX 3060 12GB (usada) ★', VRAM: '12 GB', 'Precio habitual': '$310–350 vendida (usada)', 'Modelo máximo': '14B (Q4)' },
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Los nuevos modelos (RTX 5060 Ti) harán obsoletas estas GPU?',
-            a: 'Con los precios que revisamos, no entra en este presupuesto. El precio pedido mínimo de la RTX 5060 Ti 16GB nueva era de $617.99 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 de octubre) y Amazon EE. UU. mostraba $769.99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de noviembre). Tiene 16 GB de VRAM y un precio de lista de $429. Si un vendedor fiable la ofrece por menos de $500, merece la pena considerarla. Los anuncios del 27–28 de noviembre eran aún más caros: unos $800 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de noviembre) y $849.99 en Amazon EE. UU. según [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de noviembre).',
+            a: 'Con los precios que revisamos, no entra en este presupuesto. El precio pedido mínimo de la RTX 5060 Ti 16GB nueva era de $829 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de diciembre) y Amazon EE. UU. mostraba $769.99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de noviembre). Tiene 16 GB de VRAM y un precio de lista de $429. Si un vendedor fiable la ofrece por menos de $500, merece la pena considerarla. Los anuncios del 27–28 de noviembre: unos $800 en [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de noviembre) y $849.99 en Amazon EE. UU. según [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de noviembre).',
           },
           {
             q: '¿Cuánto cuesta una RTX 4060 Ti 16GB de segunda mano?',
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Los nuevos modelos (RTX 5060 Ti) harán obsoletas estas GPU?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Con los precios que revisamos, no entra en este presupuesto. El precio pedido mínimo de la RTX 5060 Ti 16GB nueva era de $617.99 (BuySellRAM, 11 de octubre) y Amazon EE. UU. mostraba $769.99 (GeekyInc, 7 de noviembre). Tiene 16 GB de VRAM y un precio de lista de $429. Si un vendedor fiable la ofrece por menos de $500, merece la pena considerarla. Los anuncios del 27–28 de noviembre eran aún más caros: unos $800 en gpuprix (28 de noviembre) y $849.99 en Amazon EE. UU. según BasketPrice (27 de noviembre).',
+            text: 'Con los precios que revisamos, no entra en este presupuesto. El precio pedido mínimo de la RTX 5060 Ti 16GB nueva era de $829 (Tom’s Hardware, 21 de diciembre) y Amazon EE. UU. mostraba $769.99 (GeekyInc, 7 de noviembre). Tiene 16 GB de VRAM y un precio de lista de $429. Si un vendedor fiable la ofrece por menos de $500, merece la pena considerarla. Los anuncios del 27–28 de noviembre: unos $800 en gpuprix (28 de noviembre) y $849.99 en Amazon EE. UU. según BasketPrice (27 de noviembre).',
           },
         },
         {
@@ -711,7 +711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'مقارنة GPU — أدلة السعر والسعة',
-        content: 'لم تُجرِ PromptQuorum اختبارات أداء لهذه البطاقات، لذا يعرض الجدول VRAM وأدلة السعر وسعة النماذج. أرقام RTX 3060 وRX 7800 XT هي مبيعات مكتملة على eBay الأمريكي ([دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). ليست لدينا بيانات بيع لـ Arc B580 وأرقام إعلاناتها متضاربة، فلا تقارنها كأنها من الأساس نفسه. خارج الترتيب لأن الأدلة تضعها فوق $500: RTX 3090 المستعملة (بيعت بين $1,500–1,725)، وRTX 5060 Ti 16GB الجديدة (أدنى سعر طلب $617.99 لدى [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) في 11 أكتوبر؛ و$769.99 على Amazon الأمريكي وفق [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) في 7 نوفمبر)، وRTX 4070 (من $569.99 سعر طلب وفق [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). الأسعار بالدولار الأمريكي وقد تختلف في بلدك.',
+        content: 'لم تُجرِ PromptQuorum اختبارات أداء لهذه البطاقات، لذا يعرض الجدول VRAM وأدلة السعر وسعة النماذج. أرقام RTX 3060 وRX 7800 XT هي مبيعات مكتملة على eBay الأمريكي ([دليل InsiderLLM لبطاقات GPU المستعملة](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). ليست لدينا بيانات بيع لـ Arc B580 وأرقام إعلاناتها متضاربة، فلا تقارنها كأنها من الأساس نفسه. خارج الترتيب لأن الأدلة تضعها فوق $500: RTX 3090 المستعملة (بيعت بين $1,500–1,725)، وRTX 5060 Ti 16GB الجديدة (أدنى سعر طلب $829 لدى [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices) في 21 ديسمبر؛ و$769.99 على Amazon الأمريكي وفق [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/) في 7 نوفمبر)، وRTX 4070 (من $569.99 سعر طلب وفق [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). الأسعار بالدولار الأمريكي وقد تختلف في بلدك.',
         columns: ['GPU', 'VRAM', 'السعر النموذجي', 'أقصى نموذج'],
         rows: [
           { GPU: 'RTX 3060 12GB (مستعملة) ★', VRAM: '12 GB', 'السعر النموذجي': '$310–350 بيع (مستعملة)', 'أقصى نموذج': '14B (Q4)' },
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ستجعل البطاقات الجديدة (RTX 5060 Ti) هذه البطاقات قديمة؟',
-            a: 'ليست ضمن هذه الميزانية وفق الأسعار التي تحققنا منها. كان أدنى سعر طلب للجديدة من RTX 5060 Ti 16GB هو $617.99 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)، 11 أكتوبر)، وعرض Amazon الأمريكي $769.99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)، 7 نوفمبر). فيها 16 GB من VRAM وسعرها المُعلن $429. إن عرضها بائع موثوق بأقل من $500 فهي تستحق النظر. وكانت عروض 27–28 نوفمبر أعلى من ذلك: نحو $800 في [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 نوفمبر).',
+            a: 'ليست ضمن هذه الميزانية وفق الأسعار التي تحققنا منها. كان أدنى سعر طلب للجديدة من RTX 5060 Ti 16GB هو $829 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)، 21 ديسمبر)، وعرض Amazon الأمريكي $769.99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)، 7 نوفمبر). فيها 16 GB من VRAM وسعرها المُعلن $429. إن عرضها بائع موثوق بأقل من $500 فهي تستحق النظر. وكانت عروض 27–28 نوفمبر: نحو $800 في [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 نوفمبر).',
           },
           {
             q: 'كم يكلّف RTX 4060 Ti 16GB مستعملة؟',
@@ -871,7 +871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل ستجعل البطاقات الجديدة (RTX 5060 Ti) هذه البطاقات قديمة؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ليست ضمن هذه الميزانية وفق الأسعار التي تحققنا منها. كان أدنى سعر طلب للجديدة من RTX 5060 Ti 16GB هو $617.99 (BuySellRAM، 11 أكتوبر)، وعرض Amazon الأمريكي $769.99 (GeekyInc، 7 نوفمبر). فيها 16 GB من VRAM وسعرها المُعلن $429. إن عرضها بائع موثوق بأقل من $500 فهي تستحق النظر. وكانت عروض 27–28 نوفمبر أعلى من ذلك: نحو $800 في gpuprix (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق BasketPrice (27 نوفمبر).',
+            text: 'ليست ضمن هذه الميزانية وفق الأسعار التي تحققنا منها. كان أدنى سعر طلب للجديدة من RTX 5060 Ti 16GB هو $829 (Tom’s Hardware، 21 ديسمبر)، وعرض Amazon الأمريكي $769.99 (GeekyInc، 7 نوفمبر). فيها 16 GB من VRAM وسعرها المُعلن $429. إن عرضها بائع موثوق بأقل من $500 فهي تستحق النظر. وكانت عروض 27–28 نوفمبر: نحو $800 في gpuprix (28 نوفمبر) و$849.99 على Amazon الأمريكي وفق BasketPrice (27 نوفمبر).',
           },
         },
         {
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'Comparação de GPUs — Dados de preço e capacidade',
-        content: 'A PromptQuorum não fez benchmarks dessas placas, então a tabela mostra VRAM, dados de preço e capacidade de modelos. Os números da RTX 3060 e da RX 7800 XT são vendas concluídas no eBay dos EUA ([guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Não temos dados de venda da Arc B580 e os preços de anúncios divergem, então não os compare como equivalentes. Fora da classificação porque os dados as colocam acima de US$ 500: RTX 3090 usada (vendida por US$ 1.500–1.725), RTX 5060 Ti 16GB nova (menor preço pedido US$ 617,99, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 de outubro; US$ 769,99 na Amazon dos EUA, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de novembro) e RTX 4070 (a partir de US$ 569,99 pedidos, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). No Brasil os preços podem variar.',
+        content: 'A PromptQuorum não fez benchmarks dessas placas, então a tabela mostra VRAM, dados de preço e capacidade de modelos. Os números da RTX 3060 e da RX 7800 XT são vendas concluídas no eBay dos EUA ([guia de GPUs usadas da InsiderLLM](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Não temos dados de venda da Arc B580 e os preços de anúncios divergem, então não os compare como equivalentes. Fora da classificação porque os dados as colocam acima de US$ 500: RTX 3090 usada (vendida por US$ 1.500–1.725), RTX 5060 Ti 16GB nova (menor preço pedido US$ 829, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de dezembro; US$ 769,99 na Amazon dos EUA, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de novembro) e RTX 4070 (a partir de US$ 569,99 pedidos, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). No Brasil os preços podem variar.',
         columns: ['GPU', 'VRAM', 'Preço típico', 'Modelo máximo'],
         rows: [
           { GPU: 'RTX 3060 12GB (usada) ★', VRAM: '12 GB', 'Preço típico': 'US$ 310–350 vendida (usada)', 'Modelo máximo': '14B (Q4)' },
@@ -1116,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'As novas placas (RTX 5060 Ti) vão tornar essas GPUs obsoletas?',
-            a: 'Pelos preços que verificamos, não cabe neste orçamento. O menor preço pedido da RTX 5060 Ti 16GB nova era US$ 617,99 ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 de outubro), e a Amazon dos EUA mostrava US$ 769,99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de novembro). Ela tem 16 GB de VRAM e preço de tabela de US$ 429. Se um vendedor confiável oferecer uma abaixo de US$ 500, vale considerar. Anúncios de 27–28 de novembro estavam ainda mais caros: cerca de US$ 800 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de novembro).',
+            a: 'Pelos preços que verificamos, não cabe neste orçamento. O menor preço pedido da RTX 5060 Ti 16GB nova era US$ 829 ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 de dezembro), e a Amazon dos EUA mostrava US$ 769,99 ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 de novembro). Ela tem 16 GB de VRAM e preço de tabela de US$ 429. Se um vendedor confiável oferecer uma abaixo de US$ 500, vale considerar. Anúncios de 27–28 de novembro: cerca de US$ 800 no [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 de novembro).',
           },
           {
             q: 'Quanto custa uma RTX 4060 Ti 16GB usada?',
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'As novas placas (RTX 5060 Ti) vão tornar essas GPUs obsoletas?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Pelos preços que verificamos, não cabe neste orçamento. O menor preço pedido da RTX 5060 Ti 16GB nova era US$ 617,99 (BuySellRAM, 11 de outubro), e a Amazon dos EUA mostrava US$ 769,99 (GeekyInc, 7 de novembro). Ela tem 16 GB de VRAM e preço de tabela de US$ 429. Se um vendedor confiável oferecer uma abaixo de US$ 500, vale considerar. Anúncios de 27–28 de novembro estavam ainda mais caros: cerca de US$ 800 no gpuprix (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o BasketPrice (27 de novembro).',
+            text: 'Pelos preços que verificamos, não cabe neste orçamento. O menor preço pedido da RTX 5060 Ti 16GB nova era US$ 829 (Tom’s Hardware, 21 de dezembro), e a Amazon dos EUA mostrava US$ 769,99 (GeekyInc, 7 de novembro). Ela tem 16 GB de VRAM e preço de tabela de US$ 429. Se um vendedor confiável oferecer uma abaixo de US$ 500, vale considerar. Anúncios de 27–28 de novembro: cerca de US$ 800 no gpuprix (28 de novembro) e US$ 849,99 na Amazon dos EUA segundo o BasketPrice (27 de novembro).',
           },
         },
         {
@@ -1332,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'GPU-Vergleich — Preisbelege und Kapazität',
-        content: 'PromptQuorum hat diese Karten nicht gebenchmarkt; die Tabelle zeigt daher VRAM, Preisbelege und Modellkapazität. Die Werte zu RTX 3060 und RX 7800 XT sind abgeschlossene Verkäufe auf eBay US ([InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Für den Arc B580 haben wir keine Verkaufsdaten, und seine Angebotswerte widersprechen sich; vergleichen Sie sie daher nicht eins zu eins. Nicht in der Rangliste, weil sie laut den Belegen über 500 $ liegen: gebrauchte RTX 3090 (verkauft für 1.500–1.725 $), RTX 5060 Ti 16GB neu (niedrigster Angebotspreis 617,99 $, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11. Oktober; 769,99 $ auf Amazon US, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7. November) und RTX 4070 (ab 569,99 $ Angebotspreis, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Preise in US-Dollar; in Deutschland können sie abweichen.',
+        content: 'PromptQuorum hat diese Karten nicht gebenchmarkt; die Tabelle zeigt daher VRAM, Preisbelege und Modellkapazität. Die Werte zu RTX 3060 und RX 7800 XT sind abgeschlossene Verkäufe auf eBay US ([InsiderLLM-Ratgeber zu Gebraucht-GPUs](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Für den Arc B580 haben wir keine Verkaufsdaten, und seine Angebotswerte widersprechen sich; vergleichen Sie sie daher nicht eins zu eins. Nicht in der Rangliste, weil sie laut den Belegen über 500 $ liegen: gebrauchte RTX 3090 (verkauft für 1.500–1.725 $), RTX 5060 Ti 16GB neu (niedrigster Angebotspreis 829 $, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21. Dezember; 769,99 $ auf Amazon US, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7. November) und RTX 4070 (ab 569,99 $ Angebotspreis, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Preise in US-Dollar; in Deutschland können sie abweichen.',
         columns: ['GPU', 'VRAM', 'Typischer Preis', 'Max. Modell'],
         rows: [
           { GPU: 'RTX 3060 12GB (gebraucht) ★', VRAM: '12 GB', 'Typischer Preis': '310–350 $ verkauft (gebraucht)', 'Max. Modell': '14B (Q4)' },
@@ -1421,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Machen neuere GPUs (RTX 5060 Ti) diese Karten überflüssig?',
-            a: 'Nach den von uns geprüften Preisen nicht in diesem Budget. Der niedrigste Neu-Angebotspreis der RTX 5060 Ti 16GB lag bei 617,99 $ ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11. Oktober), Amazon US zeigte 769,99 $ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7. November). Sie hat 16 GB VRAM und eine UVP von 429 $. Bietet ein seriöser Händler eine unter 500 $ an, ist sie eine Überlegung wert. Angebote vom 27.–28. November lagen noch höher: rund 800 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28. November) und 849,99 $ auf Amazon US laut [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27. November).',
+            a: 'Nach den von uns geprüften Preisen nicht in diesem Budget. Der niedrigste Neu-Angebotspreis der RTX 5060 Ti 16GB lag bei 829 $ ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21. Dezember), Amazon US zeigte 769,99 $ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7. November). Sie hat 16 GB VRAM und eine UVP von 429 $. Bietet ein seriöser Händler eine unter 500 $ an, ist sie eine Überlegung wert. Angebote vom 27.–28. November: rund 800 $ bei [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28. November) und 849,99 $ auf Amazon US laut [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27. November).',
           },
           {
             q: 'Was kostet eine gebrauchte RTX 4060 Ti 16GB?',
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Machen neuere GPUs (RTX 5060 Ti) diese Karten überflüssig?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Nach den von uns geprüften Preisen nicht in diesem Budget. Der niedrigste Neu-Angebotspreis der RTX 5060 Ti 16GB lag bei 617,99 $ (BuySellRAM, 11. Oktober), Amazon US zeigte 769,99 $ (GeekyInc, 7. November). Sie hat 16 GB VRAM und eine UVP von 429 $. Bietet ein seriöser Händler eine unter 500 $ an, ist sie eine Überlegung wert. Angebote vom 27.–28. November lagen noch höher: rund 800 $ bei gpuprix (28. November) und 849,99 $ auf Amazon US laut BasketPrice (27. November).',
+            text: 'Nach den von uns geprüften Preisen nicht in diesem Budget. Der niedrigste Neu-Angebotspreis der RTX 5060 Ti 16GB lag bei 829 $ (Tom’s Hardware, 21. Dezember), Amazon US zeigte 769,99 $ (GeekyInc, 7. November). Sie hat 16 GB VRAM und eine UVP von 429 $. Bietet ein seriöser Händler eine unter 500 $ an, ist sie eine Überlegung wert. Angebote vom 27.–28. November: rund 800 $ bei gpuprix (28. November) und 849,99 $ auf Amazon US laut BasketPrice (27. November).',
           },
         },
         {
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'Comparatif GPU — Données de prix et capacité',
-        content: 'PromptQuorum n’a pas testé les performances de ces cartes : le tableau indique la VRAM, les données de prix et la capacité en modèles. Les chiffres RTX 3060 et RX 7800 XT sont des ventes conclues sur eBay US ([guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Nous n’avons pas de données de vente pour l’Arc B580 et ses prix d’annonces divergent : ne les comparez pas comme équivalents. Non classées car les données les placent au-dessus de 500 $ : RTX 3090 d’occasion (vendue 1 500–1 725 $), RTX 5060 Ti 16 Go neuve (prix demandé le plus bas 617,99 $, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 octobre ; 769,99 $ sur Amazon US, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 novembre) et RTX 4070 (à partir de 569,99 $ demandés, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Prix en dollars américains ; en France ils peuvent différer.',
+        content: 'PromptQuorum n’a pas testé les performances de ces cartes : le tableau indique la VRAM, les données de prix et la capacité en modèles. Les chiffres RTX 3060 et RX 7800 XT sont des ventes conclues sur eBay US ([guide InsiderLLM des GPU d’occasion](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Nous n’avons pas de données de vente pour l’Arc B580 et ses prix d’annonces divergent : ne les comparez pas comme équivalents. Non classées car les données les placent au-dessus de 500 $ : RTX 3090 d’occasion (vendue 1 500–1 725 $), RTX 5060 Ti 16 Go neuve (prix demandé le plus bas 829 $, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 décembre ; 769,99 $ sur Amazon US, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 novembre) et RTX 4070 (à partir de 569,99 $ demandés, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). Prix en dollars américains ; en France ils peuvent différer.',
         columns: ['GPU', 'VRAM', 'Prix habituel', 'Modèle max'],
         rows: [
           { GPU: 'RTX 3060 12 Go (occasion) ★', VRAM: '12 Go', 'Prix habituel': '310–350 $ vendue (occasion)', 'Modèle max': '14B (Q4)' },
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Les nouvelles GPU (RTX 5060 Ti) rendront-elles ces cartes obsolètes ?',
-            a: 'Pas dans ce budget aux prix que nous avons vérifiés. Le prix demandé le plus bas en neuf pour la RTX 5060 Ti 16 Go était de 617,99 $ ([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 11 octobre) et Amazon US affichait 769,99 $ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 novembre). Elle a 16 Go de VRAM et un prix conseillé de 429 $. Si un vendeur fiable la propose sous 500 $, elle mérite réflexion. Les annonces des 27–28 novembre étaient encore plus chères : environ 800 $ sur [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 novembre) et 849,99 $ sur Amazon US selon [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 novembre).',
+            a: 'Pas dans ce budget aux prix que nous avons vérifiés. Le prix demandé le plus bas en neuf pour la RTX 5060 Ti 16 Go était de 829 $ ([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 21 décembre) et Amazon US affichait 769,99 $ ([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 7 novembre). Elle a 16 Go de VRAM et un prix conseillé de 429 $. Si un vendeur fiable la propose sous 500 $, elle mérite réflexion. Les annonces des 27–28 novembre : environ 800 $ sur [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb) (28 novembre) et 849,99 $ sur Amazon US selon [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) (27 novembre).',
           },
           {
             q: 'Combien coûte une RTX 4060 Ti 16 Go d\'occasion ?',
@@ -1775,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Les nouvelles GPU (RTX 5060 Ti) rendront-elles ces cartes obsolètes ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Pas dans ce budget aux prix que nous avons vérifiés. Le prix demandé le plus bas en neuf pour la RTX 5060 Ti 16 Go était de 617,99 $ (BuySellRAM, 11 octobre) et Amazon US affichait 769,99 $ (GeekyInc, 7 novembre). Elle a 16 Go de VRAM et un prix conseillé de 429 $. Si un vendeur fiable la propose sous 500 $, elle mérite réflexion. Les annonces des 27–28 novembre étaient encore plus chères : environ 800 $ sur gpuprix (28 novembre) et 849,99 $ sur Amazon US selon BasketPrice (27 novembre).',
+            text: 'Pas dans ce budget aux prix que nous avons vérifiés. Le prix demandé le plus bas en neuf pour la RTX 5060 Ti 16 Go était de 829 $ (Tom’s Hardware, 21 décembre) et Amazon US affichait 769,99 $ (GeekyInc, 7 novembre). Elle a 16 Go de VRAM et un prix conseillé de 429 $. Si un vendeur fiable la propose sous 500 $, elle mérite réflexion. Les annonces des 27–28 novembre : environ 800 $ sur gpuprix (28 novembre) et 849,99 $ sur Amazon US selon BasketPrice (27 novembre).',
           },
         },
         {
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'GPU比較 — 価格の根拠と容量',
-        content: 'PromptQuorumはこれらのカードのベンチマークを行っていないため、表にはVRAM、価格の根拠、対応モデル規模を示します。RTX 3060とRX 7800 XTの数値はeBay米国の成約データです（[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。Arc B580の成約データはなく、出品価格は食い違うため、同じ基準として比較しないでください。根拠上$500を超えるため順位に含めないもの：中古RTX 3090（成約$1,500〜1,725）、新品RTX 5060 Ti 16GB（最低提示価格$617.99、[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)、10月11日／Amazon米国$769.99、[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、11月7日）、RTX 4070（提示価格$569.99から、[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。価格は米ドルで、日本では異なる場合があります。',
+        content: 'PromptQuorumはこれらのカードのベンチマークを行っていないため、表にはVRAM、価格の根拠、対応モデル規模を示します。RTX 3060とRX 7800 XTの数値はeBay米国の成約データです（[InsiderLLMの中古GPU購入ガイド](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。Arc B580の成約データはなく、出品価格は食い違うため、同じ基準として比較しないでください。根拠上$500を超えるため順位に含めないもの：中古RTX 3090（成約$1,500〜1,725）、新品RTX 5060 Ti 16GB（最低提示価格$829、[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、12月21日／Amazon米国$769.99、[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、11月7日）、RTX 4070（提示価格$569.99から、[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。価格は米ドルで、日本では異なる場合があります。',
         columns: ['GPU', 'VRAM', '一般的な価格', '最大モデル'],
         rows: [
           { GPU: 'RTX 3060 12GB（中古） ★', VRAM: '12GB', '一般的な価格': '成約$310〜350（中古）', '最大モデル': '14B (Q4)' },
@@ -1959,7 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '新しいGPU（RTX 5060 Ti）はこれらを時代遅れにしますか？',
-            a: '確認した価格では、この予算には収まりません。新品RTX 5060 Ti 16GBの最低提示価格は$617.99（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)、10月11日）、Amazon米国は$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、11月7日）でした。VRAMは16GB、希望小売価格は$429です。信頼できる販売元が$500未満で出していれば、検討する価値があります。11月27〜28日の掲載はさらに高く、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)で約$800（11月28日）、[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)によるとAmazon米国で$849.99（11月27日）でした。',
+            a: '確認した価格では、この予算には収まりません。新品RTX 5060 Ti 16GBの最低提示価格は$829（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)、12月21日）、Amazon米国は$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)、11月7日）でした。VRAMは16GB、希望小売価格は$429です。信頼できる販売元が$500未満で出していれば、検討する価値があります。11月27〜28日の掲載は、[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)で約$800（11月28日）、[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)によるとAmazon米国で$849.99（11月27日）でした。',
           },
           {
             q: '中古のRTX 4060 Ti 16GBはいくらですか？',
@@ -2026,7 +2026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '新しいGPU（RTX 5060 Ti）はこれらを時代遅れにしますか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '確認した価格では、この予算には収まりません。新品RTX 5060 Ti 16GBの最低提示価格は$617.99（BuySellRAM、10月11日）、Amazon米国は$769.99（GeekyInc、11月7日）でした。VRAMは16GB、希望小売価格は$429です。信頼できる販売元が$500未満で出していれば、検討する価値があります。11月27〜28日の掲載はさらに高く、gpuprixで約$800（11月28日）、BasketPriceによるとAmazon米国で$849.99（11月27日）でした。',
+            text: '確認した価格では、この予算には収まりません。新品RTX 5060 Ti 16GBの最低提示価格は$829（Tom’s Hardware、12月21日）、Amazon米国は$769.99（GeekyInc、11月7日）でした。VRAMは16GB、希望小売価格は$429です。信頼できる販売元が$500未満で出していれば、検討する価値があります。11月27〜28日の掲載は、gpuprixで約$800（11月28日）、BasketPriceによるとAmazon米国で$849.99（11月27日）でした。',
           },
         },
         {
@@ -2136,7 +2136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: '显卡对比——价格依据与容量',
-        content: 'PromptQuorum未对这些显卡做基准测试，因此表格只列出显存、价格依据和可运行的模型规模。RTX 3060和RX 7800 XT的数字来自eBay美国站成交数据（[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。Arc B580没有成交数据，挂牌价也相互矛盾，请勿按同一口径比较。依据显示超过$500而未列入排名：二手RTX 3090（成交$1,500–1,725）、全新RTX 5060 Ti 16GB（最低挂牌价$617.99，[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，10月11日；Amazon美国$769.99，[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)，11月7日）以及RTX 4070（挂牌价$569.99起，[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。价格以美元计，各地区价格可能不同。',
+        content: 'PromptQuorum未对这些显卡做基准测试，因此表格只列出显存、价格依据和可运行的模型规模。RTX 3060和RX 7800 XT的数字来自eBay美国站成交数据（[InsiderLLM 二手 GPU 选购指南](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)）。Arc B580没有成交数据，挂牌价也相互矛盾，请勿按同一口径比较。依据显示超过$500而未列入排名：二手RTX 3090（成交$1,500–1,725）、全新RTX 5060 Ti 16GB（最低挂牌价$829，[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，12月21日；Amazon美国$769.99，[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)，11月7日）以及RTX 4070（挂牌价$569.99起，[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)）。价格以美元计，各地区价格可能不同。',
         columns: ['GPU', '显存', '常见价格', '最大模型'],
         rows: [
           { GPU: 'RTX 3060 12GB（二手） ★', '显存': '12GB', '常见价格': '成交$310–350（二手）', '最大模型': '14B (Q4)' },
@@ -2209,7 +2209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '单块500美元以下的GPU能跑70B模型吗？', a: '无法流畅运行。即使是RTX 3090（24GB）也无法将70B Q4（约40GB）完全装入显存。用llama.cpp进行CPU卸载可以分割模型，但此时生成速度远低于完全放进显存的模型，交互使用并不实用。在GPU上运行70B模型需要两张24GB显卡（如2×RTX 3090共48GB）或云推理服务。' },
           {
             q: '新款GPU（RTX 5060 Ti）会让这些显卡过时吗？',
-            a: '按我们核实的价格，不在本预算内。全新RTX 5060 Ti 16GB最低挂牌价为$617.99（[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)，10月11日），Amazon美国为$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)，11月7日）。它有16GB显存，建议零售价$429。如果可靠卖家报价低于$500，值得考虑。11月27–28日的挂牌价更高：[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)约$800（11月28日），[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)显示美国亚马逊为$849.99（11月27日）。',
+            a: '按我们核实的价格，不在本预算内。全新RTX 5060 Ti 16GB最低挂牌价为$829（[Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices)，12月21日），Amazon美国为$769.99（[GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/)，11月7日）。它有16GB显存，建议零售价$429。如果可靠卖家报价低于$500，值得考虑。11月27–28日的挂牌价：[gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)约$800（11月28日），[BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti)显示美国亚马逊为$849.99（11月27日）。',
           },
           {
             q: '二手RTX 4060 Ti 16GB多少钱？',
@@ -2271,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '新款GPU（RTX 5060 Ti）会让这些显卡过时吗？',
-          acceptedAnswer: { '@type': 'Answer', text: '按我们核实的价格，不在本预算内。全新RTX 5060 Ti 16GB最低挂牌价为$617.99（BuySellRAM，10月11日），Amazon美国为$769.99（GeekyInc，11月7日）。它有16GB显存，建议零售价$429。如果可靠卖家报价低于$500，值得考虑。11月27–28日的挂牌价更高：gpuprix约$800（11月28日），BasketPrice显示美国亚马逊为$849.99（11月27日）。' },
+          acceptedAnswer: { '@type': 'Answer', text: '按我们核实的价格，不在本预算内。全新RTX 5060 Ti 16GB最低挂牌价为$829（Tom’s Hardware，12月21日），Amazon美国为$769.99（GeekyInc，11月7日）。它有16GB显存，建议零售价$429。如果可靠卖家报价低于$500，值得考虑。11月27–28日的挂牌价：gpuprix约$800（11月28日），BasketPrice显示美国亚马逊为$849.99（11月27日）。' },
         },
         {
           '@type': 'Question',
@@ -2380,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       benchmarkTable: {
         title: 'GPU 비교 — 가격 근거와 용량',
-        content: 'PromptQuorum은 이 카드들의 벤치마크를 수행하지 않았으므로 표에는 VRAM, 가격 근거, 실행 가능한 모델 규모만 담았습니다. RTX 3060과 RX 7800 XT 수치는 eBay 미국 체결 데이터입니다([InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Arc B580은 체결 데이터가 없고 매물 가격도 서로 어긋나므로 같은 기준으로 비교하지 마십시오. 근거상 $500을 넘어 순위에서 제외: 중고 RTX 3090(체결 $1,500–1,725), 신품 RTX 5060 Ti 16GB(최저 호가 $617.99, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 10월 11일; Amazon 미국 $769.99, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 11월 7일), RTX 4070(호가 $569.99부터, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). 가격은 미국 달러 기준이며 한국 내 가격은 다를 수 있습니다.',
+        content: 'PromptQuorum은 이 카드들의 벤치마크를 수행하지 않았으므로 표에는 VRAM, 가격 근거, 실행 가능한 모델 규모만 담았습니다. RTX 3060과 RX 7800 XT 수치는 eBay 미국 체결 데이터입니다([InsiderLLM 중고 GPU 구매 가이드](https://insiderllm.com/guides/used-gpu-buying-guide-local-ai/)). Arc B580은 체결 데이터가 없고 매물 가격도 서로 어긋나므로 같은 기준으로 비교하지 마십시오. 근거상 $500을 넘어 순위에서 제외: 중고 RTX 3090(체결 $1,500–1,725), 신품 RTX 5060 Ti 16GB(최저 호가 $829, [Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 12월 21일; Amazon 미국 $769.99, [GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 11월 7일), RTX 4070(호가 $569.99부터, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)). 가격은 미국 달러 기준이며 한국 내 가격은 다를 수 있습니다.',
         columns: ['GPU', 'VRAM', '일반적인 가격', '최대 모델'],
         rows: [
           { GPU: 'RTX 3060 12GB (중고) ★', VRAM: '12 GB', '일반적인 가격': '체결 $310–350 (중고)', '최대 모델': '14B (Q4)' },
@@ -2463,7 +2463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '새로운 GPU(RTX 5060 Ti)가 이 GPU들을 구식으로 만들 것입니까?',
-            a: '저희가 확인한 가격으로는 이 예산에 들어오지 않습니다. 신품 RTX 5060 Ti 16GB의 최저 호가는 $617.99([BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/), 10월 11일)였고 Amazon 미국은 $769.99([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 11월 7일)였습니다. VRAM 16GB, 권장가 $429입니다. 믿을 만한 판매자가 $500 미만에 판다면 고려할 만합니다. 11월 27~28일 매물은 더 비쌌습니다. [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)에서 약 $800(11월 28일), [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) 기준 Amazon 미국 $849.99(11월 27일)였습니다.',
+            a: '저희가 확인한 가격으로는 이 예산에 들어오지 않습니다. 신품 RTX 5060 Ti 16GB의 최저 호가는 $829([Tom’s Hardware](https://www.tomshardware.com/news/lowest-gpu-prices), 12월 21일)였고 Amazon 미국은 $769.99([GeekyInc](https://www.geekyinc.com/best-graphics-cards-2026/), 11월 7일)였습니다. VRAM 16GB, 권장가 $429입니다. 믿을 만한 판매자가 $500 미만에 판다면 고려할 만합니다. 11월 27~28일 매물은 다음과 같습니다. [gpuprix](https://gpuprix.com/us/gpus/geforce-rtx-5060-ti-16gb)에서 약 $800(11월 28일), [BasketPrice](https://www.basketprice.com/gpu/rtx-5060-ti) 기준 Amazon 미국 $849.99(11월 27일)였습니다.',
           },
           {
             q: '중고 RTX 4060 Ti 16GB의 가격은 얼마입니까?',
@@ -2534,7 +2534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '새로운 GPU(RTX 5060 Ti)가 이 GPU들을 구식으로 만들 것입니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '저희가 확인한 가격으로는 이 예산에 들어오지 않습니다. 신품 RTX 5060 Ti 16GB의 최저 호가는 $617.99(BuySellRAM, 10월 11일)였고 Amazon 미국은 $769.99(GeekyInc, 11월 7일)였습니다. VRAM 16GB, 권장가 $429입니다. 믿을 만한 판매자가 $500 미만에 판다면 고려할 만합니다. 11월 27~28일 매물은 더 비쌌습니다. gpuprix에서 약 $800(11월 28일), BasketPrice 기준 Amazon 미국 $849.99(11월 27일)였습니다.',
+            text: '저희가 확인한 가격으로는 이 예산에 들어오지 않습니다. 신품 RTX 5060 Ti 16GB의 최저 호가는 $829(Tom’s Hardware, 12월 21일)였고 Amazon 미국은 $769.99(GeekyInc, 11월 7일)였습니다. VRAM 16GB, 권장가 $429입니다. 믿을 만한 판매자가 $500 미만에 판다면 고려할 만합니다. 11월 27~28일 매물은 다음과 같습니다. gpuprix에서 약 $800(11월 28일), BasketPrice 기준 Amazon 미국 $849.99(11월 27일)였습니다.',
           },
         },
         {
