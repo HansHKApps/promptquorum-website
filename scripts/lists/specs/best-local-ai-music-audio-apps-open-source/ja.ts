@@ -80,7 +80,7 @@ export const copy: ListCopy = {
       slug: 'yovoice',
       role: 'Apache-2.0の無料の音声・音楽スタジオ',
       bestFor: 'モデルの条件が明記された音声、読み上げ、音楽',
-      why: '**YoVoiceは、音声、声のクローン、音楽生成のためのApache-2.0ライセンスの無料デスクトップスタジオです。** [リポジトリ](https://github.com/leemysw/yovoice)はApache-2.0で、[開発者のサイト](https://yovoice.leemysw.com)はWindowsとmacOS向けのデスクトップ版を案内し、ACE-Step 1.5、YuE2、Stable Audio 3などの音楽モデルを挙げています。',
+      why: '**YoVoiceは、音声、声のクローン、音楽生成のためのApache-2.0ライセンスの無料デスクトップスタジオです。** [リポジトリ](https://github.com/leemysw/yovoice)はApache-2.0で、[開発者のサイト](https://yovoice.leemysw.com/ja/)はWindows、macOS、Linux（x64）向けのデスクトップ版を案内し、ACE-Step 1.5、YuE2、Stable Audio 3などの音楽モデルを挙げています。',
       skip: 'すべてのモデルで商用利用が許可される必要がある場合は見送ってください。サイトは複数のモデルの重み（OmniVoice、YuE2、Voxtral、Fish Audio S2 Pro、MuScriptor、Breeze TTS 2）を非商用とし、Stable Audio 3をStabilityのコミュニティライセンスに分類しています。出力の商用利用は各モデルのライセンスと、参照音声、声、素材に対するあなたの権利に左右されるとしています。',
     },
     {
@@ -94,8 +94,8 @@ export const copy: ListCopy = {
       slug: 'neural-amp-modeler',
       role: 'MITライセンスの無料ギターアンプ・プラグイン',
       bestFor: 'ギターアンプとペダルのモデル',
-      why: '**Neural Amp Modelerは、ニューラルネットワークでギターアンプとペダルをモデリングする無料のプラグインです。** [開発者のサイト](https://www.neuralampmodeler.com)は無料のオープンソースのアンプモデリングプラグインと紹介し、[プラグインのリポジトリ](https://github.com/sdatkinson/NeuralAmpModelerPlugin)はMITライセンスで、Windows 10向けのVST3と、macOS向けのVST3とAudioUnitを案内しています。',
-      skip: 'プロンプトから音楽を作りたい場合は見送ってください。このプラグインは自分で弾くギターの音を処理します。リポジトリのライセンスはプラグインに適用されるため、他の人からダウンロードしたアンプモデルのファイルを共有する前に、その条件を確認してください。',
+      why: '**Neural Amp Modelerは、ニューラルネットワークでギターアンプとペダルをモデリングする無料のプラグインです。** [開発者のサイト](https://www.neuralampmodeler.com)は無料のオープンソースのアンプモデリングプラグインと紹介し、[プラグインのリポジトリ](https://github.com/sdatkinson/NeuralAmpModelerPlugin)はMITライセンスで、Windows 10以降向けのVST3と、macOS向けのVST3とAudioUnitを案内しています。',
+      skip: 'プロンプトから音楽を作りたい場合は見送ってください。このプラグインは自分で弾くギターの音を処理します。リポジトリのライセンスはプラグインに適用されるため、他の人からダウンロードしたアンプモデルのファイルを共有する前に、その条件を確認してください。プラグインのREADMEは、開発者のサイトにあるフォークのGatewayが提供するビルド済みインストーラーを案内しています。このページはGatewayのライセンスを確認していません。',
     },
     {
       slug: 'openutau',
@@ -136,7 +136,7 @@ export const copy: ListCopy = {
     title: 'よくある間違い',
     items: [
       '**オープンソースのライセンスがモデルにも及ぶと考えること。**[Ultimate Vocal RemoverのLICENSE](https://github.com/Anjok07/ultimatevocalremovergui/blob/master/LICENSE)によると、それはUVRのコードのみに適用され、各モデルは別のライセンスを持ちます。[RemiqoraのREADME](https://github.com/inikolax/remiqora)は各エンジンのライセンスを載せ、[NeuralNoteのREADME](https://github.com/DamRsn/NeuralNote)によると、コードはApache-2.0でもMuScriptorの重みはCC BY-NC 4.0です。',
-      '**無料のアプリなら出力の権利も自由だと考えること。**RemiqoraのREADMEは、生成された曲はそれを作ったモデルのライセンスに従うとし、ACE-Step 1.5の作者による、スタイルの類似による意図しない著作権侵害への警告を伝えています。[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルを売上による制限つきまたは非商用とし、[YoVoiceのサイト](https://yovoice.leemysw.com)は商用利用が各モデルのライセンスと、参照音声や声に対するあなたの権利に左右されるとしています。分離する録音がほかの人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。',
+      '**無料のアプリなら出力の権利も自由だと考えること。**RemiqoraのREADMEは、生成された曲はそれを作ったモデルのライセンスに従うとし、ACE-Step 1.5の作者による、スタイルの類似による意図しない著作権侵害への警告を伝えています。[MirliのREADME](https://github.com/mirli-ai/soundbox)は一部のモデルを売上による制限つきまたは非商用とし、[YoVoiceのサイト](https://yovoice.leemysw.com/ja/)は商用利用が各モデルのライセンスと、参照音声や声に対するあなたの権利に左右されるとしています。分離する録音がほかの人のものである場合もあるため、公開や販売の前に両方を確認してください。これは一般的な情報であり、法的助言ではありません。',
       '**実在の人物の声やアーティストの音を許可なく真似ること。**YoVoiceのサイトは、商用利用の前に参照音声、声、素材に必要な権利を持っているか確認するよう述べています。声、名前、肖像に関する権利は国によって異なる場合があります。このリストのために読んだページはモデルのライセンスを説明するもので、PromptQuorumはモデルの学習データを調べていません。RemiqoraのREADMEは、ステム分離に使うDemucsの重みのライセンスは、学習データの一部が研究用に限られていたため明確でないと述べています。これは一般的な情報であり、法的助言ではありません。',
       '**AGPL-3.0をMITと同じように扱うこと。**[AudioSmithのリポジトリ](https://github.com/hehehai/AudioSmith)はコピーレフトのライセンスであるAGPL-3.0なので、コードをもとに開発する前に条件をお読みください。これは一般的な情報であり、法的助言ではありません。',
       '**「ローカル」なら何もオンラインに出ないと考えること。**「動作環境」列とアプリ自体の説明を確認してください。Mirliのサイトと、AudioSmithのREADMEは1日1回の更新確認に触れており、[AudioGhostのREADME](https://github.com/0x0funky/audioghost-ai)は、開発者のGPUでブラウザ上で動く別のAudioGhost Cloudを説明しています。',

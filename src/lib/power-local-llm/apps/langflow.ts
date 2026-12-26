@@ -11,7 +11,7 @@ export const app: ToolRecord = {
   categories: ['workflow-node-builders', 'rag-frameworks'],
   interfaces: ['web'],
   locality: 'hybrid',
-  platforms: ['web'],
+  platforms: ['web', 'mac', 'win'], // Langflow Desktop: macOS 13 or later, Windows .msi (docs.langflow.org/get-started-installation, read 2026-12-26); Docker and uv routes work elsewhere but the docs name no Linux desktop app
   worksWith: ['Ollama', 'OpenAI API'],
   engine: 'external',
   license: 'MIT',

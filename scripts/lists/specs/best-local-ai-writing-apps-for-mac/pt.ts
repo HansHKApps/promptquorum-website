@@ -59,7 +59,7 @@ export const copy: ListCopy = {
       role: 'Autocompletar gratuito que funciona em outros apps do Mac',
       bestFor: 'Autocompletar grátis a partir do macOS 14',
       why: '**O Cotabby é um app gratuito e de código aberto para Mac que sugere as próximas palavras como texto fantasma no app em que você está digitando.** [O site do fabricante](https://cotabby.app) indica macOS 14 ou posterior com Apple silicon recomendado, instalação por DMG ou Homebrew, Apple Intelligence no macOS 26 ou um modelo local baixado, e a licença AGPL-3.0; o [README](https://github.com/FuJacob/cotabby) acrescenta um mecanismo opcional compatível com OpenAI que você aponta para um endpoint como um Ollama local.',
-      skip: 'Pule se você quer revisar ou reescrever um texto já pronto, porque ele completa o que você está digitando. [O site do fabricante](https://cotabby.app) lista os acessos de Acessibilidade, Monitoramento de Entrada e Gravação de Tela, e diz que a Gravação de Tela lê uma captura ao redor do campo como contexto. Também diz que o Cotabby fica fora de campos de senha e terminais.',
+      skip: 'Pule se você quer revisar ou reescrever um texto já pronto, porque ele completa o que você está digitando. [O site do fabricante](https://cotabby.app) lista os acessos de Acessibilidade, Monitoramento de Entrada e Gravação de Tela, e diz que a Gravação de Tela lê uma captura ao redor do campo como contexto. Também diz que o Cotabby fica fora de campos de senha e terminais. Pule também se você quer uma versão estável: todas as versões da sua [página de lançamentos](https://github.com/FuJacob/cotabby/releases) estão marcadas como beta, e a mais recente é a v0.7.0-beta.',
     },
     {
       slug: 'pretype',
@@ -101,7 +101,7 @@ export const copy: ListCopy = {
       role: 'App gratuito para escrever romances, com instaladores de Mac para os dois chips',
       bestFor: 'Romances longos em chinês ou inglês',
       why: '**O Pagekin é um app de desktop gratuito para planejar e redigir romances longos, capítulo por capítulo, com um modelo de sua escolha.** [O site do fabricante](https://www.orz.md/ai-novel-writer) descreve personagens, esboços, roteiros de capítulo e rascunhos guardados em uma pasta de projeto local, e o [README](https://github.com/EthanYoQ/Pagekin) oferece DMGs de Mac separados para Apple silicon e Intel, cita Ollama e provedores na nuvem e indica a licença GPL-3.0.',
-      skip: 'Pule se você escreve em outro idioma ou quer uma ferramenta para textos curtos: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou inglês. O README também diz que a versão para Mac não é notarizada, então o Gatekeeper do macOS pode bloqueá-la.',
+      skip: 'Pule se você escreve em outro idioma: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou inglês. O README também diz que a versão para Mac não é notarizada, então o Gatekeeper do macOS pode bloqueá-la.',
     },
   ],
   table: {

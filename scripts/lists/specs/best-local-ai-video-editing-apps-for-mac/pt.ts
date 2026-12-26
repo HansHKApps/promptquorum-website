@@ -16,9 +16,9 @@ export const copy: ListCopy = {
     answer: 'Depende do chip, da versão do macOS e da tarefa. Shotcut e Kdenlive são os editores gratuitos com legendas por reconhecimento de voz, o DaVinci Resolve Studio é a suíte paga que o fabricante diz ser otimizada para Apple silicon, o AutoClip cria clipes curtos, e o Topaz Video e o VideoProc Converter AI melhoram a imagem.',
     bullets: [
       'Editor gratuito com versão universal para macOS: Shotcut. Editor gratuito com instaladores separados para Apple silicon e Intel: Kdenlive.',
-      'Suíte paga com ferramentas do Neural Engine que o fabricante descreve como otimizada para Apple silicon: DaVinci Resolve Studio.',
+      'Suíte paga com ferramentas de IA do DaVinci Neural Engine que o fabricante descreve como otimizada para Apple silicon: DaVinci Resolve Studio.',
       'Vídeo longo em clipes legendados em um Mac com Apple silicon: AutoClip. Gravações de tela com legendas locais: OpenScreen.',
-      'Um editor operado por um agente de programação, só para Apple silicon: BaoCut.',
+      'Um editor que funciona com um agente de programação na nuvem no qual você mesmo faz login, com opções de transcrição local, só para Apple silicon: BaoCut.',
       'Ampliar e limpar: Topaz Video ou VideoProc Converter AI, ambos pagos; para todos os sistemas, veja a [lista principal](/power-local-llm/best-local-ai-video-editing-apps).',
     ],
   },
@@ -29,7 +29,7 @@ export const copy: ListCopy = {
     items: [
       'Editores gratuitos com legendas por reconhecimento de voz: {app:shotcut} (versão universal para macOS) e {app:kdenlive} (instaladores para Apple silicon e Intel).',
       'Suíte paga que o fabricante descreve como otimizada para Apple silicon: {app:davinci-resolve-studio}. Melhoradores pagos: {app:topaz-video} e {app:videoproc-converter-ai}.',
-      'Vídeo longo em clipes: {app:autoclip}. Gravações de tela: {app:openscreen}. Editor operado por um agente: {app:baocut}.',
+      'Vídeo longo em clipes: {app:autoclip}. Gravações de tela: {app:openscreen}. Editor que funciona com um agente de programação na nuvem no qual você mesmo faz login: {app:baocut}.',
       'Confira primeiro o seu chip: o app de desktop do AutoClip e os pacotes do BaoCut miram Apple silicon.',
       'Criar um vídeo novo a partir de um texto é outra tarefa; veja a lista de geração de vídeo em “Leitura relacionada”.',
     ],
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**Uma suíte paga para cor, áudio e ferramentas de IA, que o fabricante descreve como otimizada para Apple silicon:** {app:davinci-resolve-studio}.',
       '**Gravações longas viradas clipes legendados em um Mac com Apple silicon:** {app:autoclip}.',
       '**Tutoriais e demonstrações de produto gravados no seu Mac:** {app:openscreen}.',
-      '**Um editor que o Claude Code ou o Codex CLI operam por você:** {app:baocut}.',
+      '**Um editor que funciona com um agente de programação na nuvem (Claude Code ou Codex CLI) no qual você mesmo faz login, com opções de transcrição local:** {app:baocut}.',
       '**Imagem mais nítida, maior ou mais fluida:** {app:topaz-video} ou {app:videoproc-converter-ai}, e {app:the-anime-scripter} para material de anime em Apple silicon.',
       '**Outro sistema ou condição:** as listas de edição de vídeo para [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) e de [código aberto](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
@@ -66,7 +66,7 @@ export const copy: ListCopy = {
       slug: 'davinci-resolve-studio',
       role: 'Suíte paga de edição, cor e áudio',
       bestFor: 'Cor, áudio e ferramentas de IA em uma só suíte',
-      why: '**O DaVinci Resolve Studio é a edição paga da suíte de edição, cor e áudio da Blackmagic Design, e [a página do Studio do fabricante](https://www.blackmagicdesign.com/products/davinciresolve/studio) diz que ele é totalmente otimizado para Metal e para as GPUs de memória unificada do Apple silicon em um Mac.** [A página de IA do fabricante](https://www.blackmagicdesign.com/products/davinciresolve/ai) lista ferramentas do Neural Engine, como reenquadramento inteligente, Super Scale, máscara mágica e rastreamento de regiões por IA, além de isolamento de voz e rastreamento nas ferramentas de áudio Fairlight.',
+      why: '**O DaVinci Resolve Studio é a edição paga da suíte de edição, cor e áudio da Blackmagic Design, e [a página do Studio do fabricante](https://www.blackmagicdesign.com/products/davinciresolve/studio) diz que ele é totalmente otimizado para Metal e para as GPUs de memória unificada do Apple silicon em um Mac.** [A página de IA do fabricante](https://www.blackmagicdesign.com/products/davinciresolve/ai) lista ferramentas de IA do DaVinci Neural Engine, como reenquadramento inteligente, Super Scale, máscara mágica e rastreamento de regiões por IA, além de isolamento de voz e rastreamento nas ferramentas de áudio Fairlight.',
       skip: 'Pule se você quer um app gratuito: o Studio é pago, e a página de IA coloca várias ferramentas só no Studio. A coluna “Execução” mostra Híbrido; por isso, leia as notas do fabricante sobre onde cada ferramenta roda antes de processar material privado.',
     },
     {
@@ -74,7 +74,7 @@ export const copy: ListCopy = {
       role: 'Vídeos longos em clipes legendados, para Apple silicon',
       bestFor: 'Clipes curtos a partir de gravações longas',
       why: '**O AutoClip é um app gratuito com licença MIT que transforma um vídeo longo em clipes curtos com legendas.** O [README](https://github.com/zhouxiaoka/autoclip) cita um app de desktop para Macs com Apple silicon, instalado com Homebrew ou pelo site do fabricante, e diz que a versão para macOS é assinada e notarizada. Segundo o README, ele roda offline com Ollama ou LM Studio mais Whisper ou SenseVoice, e o corte e a renderização acontecem no seu computador.',
-      skip: 'Pule se você tem um Mac com Intel ou quer editar em uma linha do tempo: o README lista o app de desktop só para Apple silicon e indica um caminho com Docker para Macs com Intel. Ele também diz que a análise na nuvem envia o texto da transcrição e que o reconhecimento de voz na nuvem envia o áudio; por isso, mantenha modelos locais com material privado.',
+      skip: 'Pule se você tem um Mac com Intel ou quer editar em uma linha do tempo: o README lista o app de desktop só para Apple silicon e indica um caminho com Docker para Macs com Intel. Ele também diz que a análise na nuvem envia o texto da transcrição e que o reconhecimento de voz na nuvem envia o áudio; por isso, mantenha modelos locais com material privado. O README também diz que as análises de uso e os relatórios de falhas podem ser desativados nas configurações.',
     },
     {
       slug: 'baocut',
@@ -88,7 +88,7 @@ export const copy: ListCopy = {
       role: 'Gravador de tela com legendas locais para Mac',
       bestFor: 'Gravações de tela e demonstrações',
       why: '**O OpenScreen é um gravador de tela e editor de demonstrações gratuito com licença MIT, que [o site do fabricante](https://getopenscreen.com) oferece como DMG assinado e notarizado para Mac.** O site diz que a captura usa o ScreenCaptureKit, que os efeitos do cursor exigem acesso de Acessibilidade e que as legendas são criadas localmente com whisper.cpp após um único download do modelo. A [documentação de edição com IA](https://getopenscreen.com/docs/ai-editing/) diz que o agente integrado fica desligado até você conectar um provedor.',
-      skip: 'Pule se você edita sobretudo material de câmera: o fabricante o apresenta como gravador de tela e editor de demonstrações. O site não informa quais chips nem quais versões do macOS são aceitos; por isso, confira a página de download para o seu Mac.',
+      skip: 'Pule se você edita sobretudo material de câmera: o fabricante o apresenta como gravador de tela e editor de demonstrações. A página de instalação do fabricante indica macOS 13 (Ventura) ou posterior; por isso, confira primeiro a sua versão do macOS.',
     },
     {
       slug: 'topaz-video',

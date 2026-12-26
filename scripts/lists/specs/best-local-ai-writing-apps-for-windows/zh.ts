@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: '有 Windows 安装包的免费小说写作应用',
       bestFor: '中文或英文长篇小说',
       why: '**Pagekin 是一款免费桌面应用，用你选的模型逐章规划和起草长篇小说。**[厂商网站](https://www.orz.md/ai-novel-writer)介绍了保存在本地项目文件夹里的人物、大纲、章节蓝图和草稿；[README](https://github.com/EthanYoQ/Pagekin) 提供 Windows x64 安装文件或 winget 包，提到 Ollama 和云端提供商，并写明 GPL-3.0 许可证。',
-      skip: '如果你用其他语言写作，或想要处理短文本的工具，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Windows 安装包没有代码签名，可能会弹出未知发布者的提示。',
+      skip: '如果你用其他语言写作，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Windows 安装包没有代码签名，可能会弹出未知发布者的提示。',
     },
     {
       slug: 'dossier',
@@ -100,8 +100,8 @@ export const copy: ListCopy = {
       slug: 'genoffice',
       role: '带 AI 助手、可处理 Word 格式文件的免费办公编辑器',
       bestFor: 'Word 格式文件，Windows 10 或更高',
-      why: '**GenOffice 是一套免费的开源办公软件，能打开和保存 Word、Excel 和 PowerPoint 文件，并加入了 AI 助手。**其 [README](https://github.com/genspark-ai/genoffice) 列出了适用于 x64 和 Arm 的 Windows 10 或更高版本的安装包、Polish、Make more concise、Expand 和 Fix grammar 等 Markdown 快捷按钮，以及可以回滚的修订记录。',
-      skip: '如果 AI 部分需要在没有网络时使用，就跳过它：README 说明 AI 功能需要网络连接，助手通过 Genspark 登录或你自己的 API 密钥工作。它还说明分析统计默认开启，可以关闭。',
+      why: '**GenOffice 是一套免费的开源办公软件，能打开和保存 Word、Excel 和 PowerPoint 文件，并加入了 AI 助手。**其 [README](https://github.com/genspark-ai/genoffice) 列出了适用于 x64 和 Arm 的 Windows 10 或更高版本的安装包、Polish、Make more concise、Expand 和 Fix grammar 等 Markdown 快捷按钮，以及可以回滚的修订记录。README 还列出一个可接入任何兼容 OpenAI 的端点（包括本地模型服务器）的自定义入口，与 Genspark 登录和针对已列出提供商的自有密钥并列。',
+      skip: '如果 AI 部分需要在没有网络时使用，就跳过它：README 说明 AI 功能需要网络连接，需要 Genspark 登录或你自己的模型 API 密钥，PromptQuorum 没有试过在它上面接入本地模型。它还说明分析统计默认开启，可以关闭。',
     },
   ],
   table: {

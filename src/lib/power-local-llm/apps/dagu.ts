@@ -16,7 +16,7 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux', 'selfhosted'],
   worksWith: ['Ollama', 'vLLM', 'llama.cpp', 'LocalAI', 'OpenAI API', 'Anthropic API', 'MCP', 'Docker', 'Kubernetes'],
   engine: 'external',
-  license: 'GPL 3.0',
+  license: 'GPL-3.0-or-later', // README License section (github.com/dagucloud/dagu): "GNU GPLv3 or later", read 2026-12-26
   price: 'freemium', // Community self-hosted free; Team $50/month and Pro $150/month add Dagu Cloud, SSO, RBAC, audit logging (dagu.sh/pricing 2026-12-25)
   hardware: null, // no requirement stated
   stars: 4921, // GitHub API 2026-12-25

@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: 'App gratuito para escrever romances com instalador do Windows',
       bestFor: 'Romances longos em chinês ou inglês',
       why: '**O Pagekin é um app de desktop gratuito para planejar e redigir romances longos capítulo a capítulo com um modelo de sua escolha.** [O site do fabricante](https://www.orz.md/ai-novel-writer) descreve personagens, esboços, plantas de capítulos e rascunhos guardados em uma pasta de projeto local, e o [README](https://github.com/EthanYoQ/Pagekin) oferece um arquivo de instalação para Windows x64 ou um pacote winget, cita Ollama e provedores na nuvem, e a licença GPL-3.0.',
-      skip: 'Pule se você escreve em outro idioma ou quer uma ferramenta para textos curtos: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou em inglês. O README também diz que o instalador do Windows não é assinado e pode mostrar um aviso de editor desconhecido.',
+      skip: 'Pule se você escreve em outro idioma: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou em inglês. O README também diz que o instalador do Windows não é assinado e pode mostrar um aviso de editor desconhecido.',
     },
     {
       slug: 'dossier',
@@ -100,8 +100,8 @@ export const copy: ListCopy = {
       slug: 'genoffice',
       role: 'Editor de escritório gratuito para arquivos no formato Word com assistente de IA',
       bestFor: 'Formato Word, Windows 10 ou posterior',
-      why: '**O GenOffice é um pacote de escritório gratuito e de código aberto que abre e salva arquivos do Word, Excel e PowerPoint e acrescenta um assistente de IA.** O [README](https://github.com/genspark-ai/genoffice) indica instaladores para Windows 10 ou posterior em x64 e Arm, chips de Markdown como Polish, Make more concise, Expand e Fix grammar, e alterações controladas que você pode desfazer.',
-      skip: 'Pule se a parte de IA precisa funcionar sem rede: o README diz que os recursos de IA exigem conexão e que o assistente funciona com um login da Genspark ou com sua própria chave de API. Ele também diz que as análises de uso vêm ativadas por padrão e podem ser desligadas.',
+      why: '**O GenOffice é um pacote de escritório gratuito e de código aberto que abre e salva arquivos do Word, Excel e PowerPoint e acrescenta um assistente de IA.** O [README](https://github.com/genspark-ai/genoffice) indica instaladores para Windows 10 ou posterior em x64 e Arm, chips de Markdown como Polish, Make more concise, Expand e Fix grammar, e alterações controladas que você pode desfazer. O README também lista um espaço personalizado para qualquer endpoint compatível com a OpenAI, servidores de modelos locais incluídos, ao lado do login da Genspark e das suas próprias chaves para provedores nomeados.',
+      skip: 'Pule se a parte de IA precisa funcionar sem rede: o README diz que os recursos de IA exigem conexão de rede, com um login da Genspark ou com sua própria chave de API de modelo, e a PromptQuorum não experimentou um modelo local com ele. Ele também diz que as análises de uso vêm ativadas por padrão e podem ser desligadas.',
     },
   ],
   table: {

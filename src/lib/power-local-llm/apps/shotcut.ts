@@ -50,6 +50,6 @@ export const app: ToolRecord = {
   compare: { timeline: true, captions: true, voiceover: true, batch: true },
   verdict: 'Best for people who want a free, open-source desktop editor with automatic subtitles generated on their own computer; limited by a text-to-speech feature that needs Docker and a large separate image, and by speed and quality PromptQuorum has not tested.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-26', // GitHub API read 2026-12-26: last commit on master 2026-12-26T18:35Z; latest release v26.11.15 published 2026-11-16
   lastUpstreamUpdateSource: 'https://github.com/mltframework/shotcut/commits/master',
 }

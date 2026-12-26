@@ -60,7 +60,7 @@ export const copy: ListCopy = {
       role: '음악과 목소리 분리를 갖춘 무료 Mac 전용 스튜디오',
       bestFor: '음악과 음성 도구, Mac 전용',
       why: '**AudioSmith는 Apple silicon Mac 전용 무료 오픈소스 스튜디오로, ACE-Step 1.5로 작곡하고 음악에서 목소리를 분리합니다.** [개발자 사이트](https://actnow.dev/audiosmith)는 M1 이상에서 macOS 15 이상을 명시하고, 모든 모델이 Mac의 GPU에서 실행되며 내려받은 뒤에는 오프라인으로 동작한다고 밝힙니다. [README](https://github.com/hehehai/AudioSmith)는 목소리 분리에 HTDemucs를 쓰고, 릴리스는 Developer ID로 서명하고 공증을 받았다고 설명합니다.',
-      skip: '음악만 필요하다면 건너뛰십시오. 음성 생성, 목소리 복제, 더빙, 받아쓰기 변환도 앱의 기능입니다. Mac이 Intel 모델이거나 macOS 14 이하인 경우에도 맞지 않습니다. README에 따르면 AGPL-3.0 라이선스는 앱에 적용되고, 모델 가중치는 각자의 라이선스를 유지하며(하나는 비상업용), 앱은 하루에 한 번 개발자 사이트에서 업데이트를 확인합니다.',
+      skip: '음악만 필요하다면 건너뛰십시오. 음성 생성, 목소리 복제, 더빙, 받아쓰기 변환도 앱의 기능입니다. Mac이 Intel 모델이거나 macOS 14 이하인 경우에도 맞지 않습니다. README에 따르면 AGPL-3.0 라이선스는 앱에 적용되고, 모델 가중치는 각자의 라이선스를 유지하며(하나는 비상업용), 앱은 하루에 한 번 개발자 사이트에서 업데이트를 확인합니다. 개발자 사이트에서 내려받으려면 무료 계정이 필요하며, GitHub 릴리스에서는 필요하지 않습니다.',
     },
     {
       slug: 'ultimate-vocal-remover',

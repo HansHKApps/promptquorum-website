@@ -60,7 +60,7 @@ export const copy: ListCopy = {
       role: 'Estudio gratuito solo para Mac con música y aislamiento de voz',
       bestFor: 'Música y herramientas de voz, solo Mac',
       why: '**AudioSmith es un estudio gratuito y de código abierto solo para Macs con Apple silicon que compone música con ACE-Step 1.5 y separa las voces de la música.** [El sitio del desarrollador](https://actnow.dev/audiosmith) indica macOS 15 o posterior en un M1 o más reciente y dice que cada modelo se ejecuta en la GPU de tu Mac y funciona sin conexión una vez descargado; el [README](https://github.com/hehehai/AudioSmith) cita HTDemucs para el aislamiento de voz y dice que las versiones están firmadas con un Developer ID y notarizadas.',
-      skip: 'Descártala si solo necesitas música, porque la voz, la clonación de voz, el doblaje y la transcripción también forman parte de la app, o si tu Mac es un modelo Intel o usa macOS 14 o anterior. Según el README, la licencia AGPL-3.0 cubre la app, los pesos de los modelos conservan sus propias licencias (una es no comercial) y la app consulta el sitio del desarrollador una vez al día para buscar actualizaciones.',
+      skip: 'Descártala si solo necesitas música, porque la voz, la clonación de voz, el doblaje y la transcripción también forman parte de la app, o si tu Mac es un modelo Intel o usa macOS 14 o anterior. Según el README, la licencia AGPL-3.0 cubre la app, los pesos de los modelos conservan sus propias licencias (una es no comercial) y la app consulta el sitio del desarrollador una vez al día para buscar actualizaciones. El sitio del desarrollador pide una cuenta gratuita para descargar; la versión de GitHub no.',
     },
     {
       slug: 'ultimate-vocal-remover',

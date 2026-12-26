@@ -598,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin is a free desktop app for planning and drafting long novels chapter by chapter with a model you choose.** [The maker’s site](https://www.orz.md/ai-novel-writer) describes characters, outlines, chapter blueprints and drafts kept in a local project folder, and the [README](https://github.com/EthanYoQ/Pagekin) offers a Windows x64 setup file or a winget package, names Ollama and cloud providers and a GPL-3.0 licence.`,
           `${factsLine('pagekin', 'en', LABELS.en)}`,
-          `Skip it if you write in another language or want a tool for short texts: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Windows installer is not code-signed and may show an unknown-publisher prompt.`,
+          `Skip it if you write in another language: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Windows installer is not code-signed and may show an unknown-publisher prompt.`,
         ],
       },
       pick_dossier: {
@@ -614,9 +614,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: Free Office Editor for Word-Format Files With an AI Assistant`,
         content: [
-          `**GenOffice is a free, open-source office suite that opens and saves Word, Excel and PowerPoint files and adds an AI assistant.** Its [README](https://github.com/genspark-ai/genoffice) lists installers for Windows 10 or later on x64 and Arm, Markdown chips such as Polish, Make more concise, Expand and Fix grammar, and tracked changes you can roll back.`,
+          `**GenOffice is a free, open-source office suite that opens and saves Word, Excel and PowerPoint files and adds an AI assistant.** Its [README](https://github.com/genspark-ai/genoffice) lists installers for Windows 10 or later on x64 and Arm, Markdown chips such as Polish, Make more concise, Expand and Fix grammar, and tracked changes you can roll back. The README also lists a custom slot for any OpenAI-compatible endpoint, local model servers included, next to the Genspark sign-in and your own keys for named providers.`,
           `${factsLine('genoffice', 'en', LABELS.en)}`,
-          `Skip it if you need the AI part to work without a network: the README says AI features need a connection, and the assistant works through a Genspark sign-in or your own API key. It also says analytics are on by default and can be switched off.`,
+          `Skip it if you need the AI part to work without a network: the README says the AI features need a network connection, with either a Genspark sign-in or your own model API key, and PromptQuorum has not tried a local model with it. It also says analytics are on by default and can be switched off.`,
         ],
       },
       picksTable: {
@@ -876,7 +876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin ist eine kostenlose Desktop-App, mit der Sie lange Romane Kapitel für Kapitel mit einem Modell Ihrer Wahl planen und entwerfen.** Die [Website des Herstellers](https://www.orz.md/ai-novel-writer) beschreibt Figuren, Gliederungen, Kapitelplanungen und Entwürfe in einem lokalen Projektordner, und die [README](https://github.com/EthanYoQ/Pagekin) bietet eine Setup-Datei für Windows x64 oder ein winget-Paket, nennt Ollama und Cloud-Anbieter sowie die Lizenz GPL-3.0.`,
           `${factsLine('pagekin', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben oder ein Werkzeug für kurze Texte suchen: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist der Windows-Installer außerdem nicht code-signiert und kann eine Meldung über einen unbekannten Herausgeber zeigen.`,
+          `Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist der Windows-Installer außerdem nicht code-signiert und kann eine Meldung über einen unbekannten Herausgeber zeigen.`,
         ],
       },
       pick_dossier: {
@@ -892,9 +892,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: Kostenloser Office-Editor für Word-Formate mit KI-Assistent`,
         content: [
-          `**GenOffice ist eine kostenlose Open-Source-Office-Suite, die Word-, Excel- und PowerPoint-Dateien öffnet und speichert und einen KI-Assistenten ergänzt.** Die [README](https://github.com/genspark-ai/genoffice) nennt Installer für Windows 10 oder neuer auf x64 und Arm, Markdown-Chips wie Polish, Make more concise, Expand und Fix grammar sowie nachverfolgte Änderungen, die Sie zurücksetzen können.`,
+          `**GenOffice ist eine kostenlose Open-Source-Office-Suite, die Word-, Excel- und PowerPoint-Dateien öffnet und speichert und einen KI-Assistenten ergänzt.** Die [README](https://github.com/genspark-ai/genoffice) nennt Installer für Windows 10 oder neuer auf x64 und Arm, Markdown-Chips wie Polish, Make more concise, Expand und Fix grammar sowie nachverfolgte Änderungen, die Sie zurücksetzen können. Außerdem nennt die README einen frei wählbaren Eintrag für jeden OpenAI-kompatiblen Endpunkt, lokale Modellserver eingeschlossen, neben der Genspark-Anmeldung und eigenen Schlüsseln für genannte Anbieter.`,
           `${factsLine('genoffice', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn der KI-Teil ohne Netzwerk funktionieren soll: Laut README brauchen die KI-Funktionen eine Verbindung, und der Assistent arbeitet über eine Genspark-Anmeldung oder Ihren eigenen API-Schlüssel. Außerdem sagt sie, dass die Nutzungsanalyse standardmäßig eingeschaltet ist und sich abschalten lässt.`,
+          `Verzichten Sie darauf, wenn der KI-Teil ohne Netzwerk funktionieren soll: Laut README brauchen die KI-Funktionen eine Netzwerkverbindung, entweder mit einer Genspark-Anmeldung oder mit Ihrem eigenen Modell-API-Schlüssel, und PromptQuorum hat kein lokales Modell damit ausprobiert. Außerdem sagt sie, dass die Nutzungsanalyse standardmäßig eingeschaltet ist und sich abschalten lässt.`,
         ],
       },
       picksTable: {
@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin est une application de bureau gratuite pour planifier et rédiger de longs romans chapitre par chapitre avec le modèle de votre choix.** [Le site du fabricant](https://www.orz.md/ai-novel-writer) décrit des personnages, des plans, des trames de chapitres et des brouillons conservés dans un dossier de projet local, et le [README](https://github.com/EthanYoQ/Pagekin) propose un fichier d’installation pour Windows x64 ou un paquet winget, cite Ollama et des fournisseurs cloud, et la licence GPL-3.0.`,
           `${factsLine('pagekin', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous écrivez dans une autre langue ou cherchez un outil pour des textes courts : [la FAQ sur les données](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) indique qu’un livre peut être écrit en chinois ou en anglais. Le README précise aussi que l’installateur Windows n’est pas signé et peut afficher un message d’éditeur inconnu.`,
+          `Passez votre chemin si vous écrivez dans une autre langue : [la FAQ sur les données](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) indique qu’un livre peut être écrit en chinois ou en anglais. Le README précise aussi que l’installateur Windows n’est pas signé et peut afficher un message d’éditeur inconnu.`,
         ],
       },
       pick_dossier: {
@@ -1170,9 +1170,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: Éditeur bureautique gratuit pour fichiers au format Word avec assistant d’IA`,
         content: [
-          `**GenOffice est une suite bureautique gratuite et open source qui ouvre et enregistre des fichiers Word, Excel et PowerPoint et ajoute un assistant d’IA.** Son [README](https://github.com/genspark-ai/genoffice) indique des installateurs pour Windows 10 ou plus sur x64 et Arm, des puces Markdown comme Polish, Make more concise, Expand et Fix grammar, et des modifications suivies que vous pouvez annuler.`,
+          `**GenOffice est une suite bureautique gratuite et open source qui ouvre et enregistre des fichiers Word, Excel et PowerPoint et ajoute un assistant d’IA.** Son [README](https://github.com/genspark-ai/genoffice) indique des installateurs pour Windows 10 ou plus sur x64 et Arm, des puces Markdown comme Polish, Make more concise, Expand et Fix grammar, et des modifications suivies que vous pouvez annuler. Le README liste aussi un emplacement libre pour tout point d’accès compatible OpenAI, serveurs de modèles locaux compris, à côté de la connexion Genspark et de vos propres clés pour des fournisseurs nommés.`,
           `${factsLine('genoffice', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si la partie IA doit fonctionner sans réseau : le README précise que les fonctions d’IA demandent une connexion et que l’assistant passe par une connexion Genspark ou votre propre clé d’API. Il précise aussi que l’analyse d’usage est activée par défaut et peut être désactivée.`,
+          `Passez votre chemin si la partie IA doit fonctionner sans réseau : le README précise que les fonctions d’IA demandent une connexion réseau, avec une connexion Genspark ou votre propre clé d’API de modèle, et PromptQuorum n’a pas essayé de modèle local avec cette application. Il précise aussi que l’analyse d’usage est activée par défaut et peut être désactivée.`,
         ],
       },
       picksTable: {
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekinは、好きなモデルで長編小説を章ごとに計画し下書きする、無料のデスクトップアプリです。**[開発元のサイト](https://www.orz.md/ai-novel-writer)には、登場人物、構成、章の設計図、下書きをローカルのプロジェクトフォルダーに保存すると記載があります。[README](https://github.com/EthanYoQ/Pagekin)には、Windows x64用のセットアップファイルまたはwingetパッケージ、Ollamaとクラウドのプロバイダー、GPL-3.0ライセンスが書かれています。`,
           `${factsLine('pagekin', 'ja', LABELS.ja)}`,
-          `他の言語で書く場合や短い文章向けのツールが欲しい場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはWindows用インストーラーがコード署名されておらず、発行元不明の確認が表示される場合があるとも書かれています。`,
+          `他の言語で書く場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはWindows用インストーラーがコード署名されておらず、発行元不明の確認が表示される場合があるとも書かれています。`,
         ],
       },
       pick_dossier: {
@@ -1448,9 +1448,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: AIアシスタントつきで、Word形式のファイルを扱う無料のオフィスエディタ`,
         content: [
-          `**GenOfficeは、Word・Excel・PowerPointのファイルを開いて保存でき、AIアシスタントを備えた、無料のオープンソースのオフィススイートです。**[README](https://github.com/genspark-ai/genoffice)には、x64とArm向けのWindows 10以降用インストーラー、Polish・Make more concise・Expand・Fix grammarなどのMarkdownチップ、元に戻せる変更履歴が記載されています。`,
+          `**GenOfficeは、Word・Excel・PowerPointのファイルを開いて保存でき、AIアシスタントを備えた、無料のオープンソースのオフィススイートです。**[README](https://github.com/genspark-ai/genoffice)には、x64とArm向けのWindows 10以降用インストーラー、Polish・Make more concise・Expand・Fix grammarなどのMarkdownチップ、元に戻せる変更履歴が記載されています。READMEには、Gensparkのサインインや、名前の挙がったプロバイダー向けの自分のキーに加えて、ローカルのモデルサーバーを含む、OpenAI互換のエンドポイントを指定できる枠もあると書かれています。`,
           `${factsLine('genoffice', 'ja', LABELS.ja)}`,
-          `AIの機能をネットワークなしで使いたい場合は見送ってください。READMEにはAI機能にはネットワーク接続が必要で、アシスタントはGensparkのサインインまたは自分のAPIキーで動くと書かれています。また、分析は初期状態でオンになっており、オフにできるとも書かれています。`,
+          `AIの機能をネットワークなしで使いたい場合は見送ってください。READMEにはAI機能にネットワーク接続が必要で、Gensparkのサインインか自分のモデルAPIキーのどちらかを使うと書かれており、PromptQuorumはローカルモデルを試していません。また、分析は初期状態でオンになっており、オフにできるとも書かれています。`,
         ],
       },
       picksTable: {
@@ -1710,7 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin 是一款免费桌面应用，用你选的模型逐章规划和起草长篇小说。**[厂商网站](https://www.orz.md/ai-novel-writer)介绍了保存在本地项目文件夹里的人物、大纲、章节蓝图和草稿；[README](https://github.com/EthanYoQ/Pagekin) 提供 Windows x64 安装文件或 winget 包，提到 Ollama 和云端提供商，并写明 GPL-3.0 许可证。`,
           `${factsLine('pagekin', 'zh', LABELS.zh)}`,
-          `如果你用其他语言写作，或想要处理短文本的工具，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Windows 安装包没有代码签名，可能会弹出未知发布者的提示。`,
+          `如果你用其他语言写作，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Windows 安装包没有代码签名，可能会弹出未知发布者的提示。`,
         ],
       },
       pick_dossier: {
@@ -1726,9 +1726,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: 带 AI 助手、可处理 Word 格式文件的免费办公编辑器`,
         content: [
-          `**GenOffice 是一套免费的开源办公软件，能打开和保存 Word、Excel 和 PowerPoint 文件，并加入了 AI 助手。**其 [README](https://github.com/genspark-ai/genoffice) 列出了适用于 x64 和 Arm 的 Windows 10 或更高版本的安装包、Polish、Make more concise、Expand 和 Fix grammar 等 Markdown 快捷按钮，以及可以回滚的修订记录。`,
+          `**GenOffice 是一套免费的开源办公软件，能打开和保存 Word、Excel 和 PowerPoint 文件，并加入了 AI 助手。**其 [README](https://github.com/genspark-ai/genoffice) 列出了适用于 x64 和 Arm 的 Windows 10 或更高版本的安装包、Polish、Make more concise、Expand 和 Fix grammar 等 Markdown 快捷按钮，以及可以回滚的修订记录。README 还列出一个可接入任何兼容 OpenAI 的端点（包括本地模型服务器）的自定义入口，与 Genspark 登录和针对已列出提供商的自有密钥并列。`,
           `${factsLine('genoffice', 'zh', LABELS.zh)}`,
-          `如果 AI 部分需要在没有网络时使用，就跳过它：README 说明 AI 功能需要网络连接，助手通过 Genspark 登录或你自己的 API 密钥工作。它还说明分析统计默认开启，可以关闭。`,
+          `如果 AI 部分需要在没有网络时使用，就跳过它：README 说明 AI 功能需要网络连接，需要 Genspark 登录或你自己的模型 API 密钥，PromptQuorum 没有试过在它上面接入本地模型。它还说明分析统计默认开启，可以关闭。`,
         ],
       },
       picksTable: {
@@ -1988,7 +1988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin es una app de escritorio gratuita para planificar y redactar novelas largas capítulo a capítulo con el modelo que elijas.** [El sitio del fabricante](https://www.orz.md/ai-novel-writer) describe personajes, esquemas, planos de capítulos y borradores guardados en una carpeta de proyecto local, y el [README](https://github.com/EthanYoQ/Pagekin) ofrece un archivo de instalación para Windows x64 o un paquete de winget, menciona Ollama y proveedores en la nube, y la licencia GPL-3.0.`,
           `${factsLine('pagekin', 'es', LABELS.es)}`,
-          `Descártala si escribes en otro idioma o buscas una herramienta para textos cortos: [la FAQ de datos](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) dice que un libro puede escribirse en chino o en inglés. El README también dice que el instalador de Windows no está firmado y puede mostrar un aviso de editor desconocido.`,
+          `Descártala si escribes en otro idioma: [la FAQ de datos](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) dice que un libro puede escribirse en chino o en inglés. El README también dice que el instalador de Windows no está firmado y puede mostrar un aviso de editor desconocido.`,
         ],
       },
       pick_dossier: {
@@ -2004,9 +2004,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: Editor de ofimática gratuito para archivos en formato Word con asistente de IA`,
         content: [
-          `**GenOffice es una suite de ofimática gratuita y de código abierto que abre y guarda archivos de Word, Excel y PowerPoint y añade un asistente de IA.** Su [README](https://github.com/genspark-ai/genoffice) indica instaladores para Windows 10 o posterior en x64 y Arm, chips de Markdown como Polish, Make more concise, Expand y Fix grammar, y cambios con seguimiento que puedes revertir.`,
+          `**GenOffice es una suite de ofimática gratuita y de código abierto que abre y guarda archivos de Word, Excel y PowerPoint y añade un asistente de IA.** Su [README](https://github.com/genspark-ai/genoffice) indica instaladores para Windows 10 o posterior en x64 y Arm, chips de Markdown como Polish, Make more concise, Expand y Fix grammar, y cambios con seguimiento que puedes revertir. El README también lista un espacio personalizado para cualquier endpoint compatible con OpenAI, servidores de modelos locales incluidos, junto al inicio de sesión de Genspark y tus propias claves para proveedores nombrados.`,
           `${factsLine('genoffice', 'es', LABELS.es)}`,
-          `Descártala si necesitas que la parte de IA funcione sin red: el README dice que las funciones de IA requieren conexión y que el asistente funciona con un inicio de sesión de Genspark o con tu propia clave de API. También dice que las analíticas vienen activadas por defecto y se pueden desactivar.`,
+          `Descártala si necesitas que la parte de IA funcione sin red: el README dice que las funciones de IA requieren conexión de red, con un inicio de sesión de Genspark o con tu propia clave de API de modelo, y PromptQuorum no ha probado un modelo local con ella. También dice que las analíticas vienen activadas por defecto y se pueden desactivar.`,
         ],
       },
       picksTable: {
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Pagekin é um app de desktop gratuito para planejar e redigir romances longos capítulo a capítulo com um modelo de sua escolha.** [O site do fabricante](https://www.orz.md/ai-novel-writer) descreve personagens, esboços, plantas de capítulos e rascunhos guardados em uma pasta de projeto local, e o [README](https://github.com/EthanYoQ/Pagekin) oferece um arquivo de instalação para Windows x64 ou um pacote winget, cita Ollama e provedores na nuvem, e a licença GPL-3.0.`,
           `${factsLine('pagekin', 'pt', LABELS.pt)}`,
-          `Pule se você escreve em outro idioma ou quer uma ferramenta para textos curtos: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou em inglês. O README também diz que o instalador do Windows não é assinado e pode mostrar um aviso de editor desconhecido.`,
+          `Pule se você escreve em outro idioma: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou em inglês. O README também diz que o instalador do Windows não é assinado e pode mostrar um aviso de editor desconhecido.`,
         ],
       },
       pick_dossier: {
@@ -2282,9 +2282,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: Editor de escritório gratuito para arquivos no formato Word com assistente de IA`,
         content: [
-          `**O GenOffice é um pacote de escritório gratuito e de código aberto que abre e salva arquivos do Word, Excel e PowerPoint e acrescenta um assistente de IA.** O [README](https://github.com/genspark-ai/genoffice) indica instaladores para Windows 10 ou posterior em x64 e Arm, chips de Markdown como Polish, Make more concise, Expand e Fix grammar, e alterações controladas que você pode desfazer.`,
+          `**O GenOffice é um pacote de escritório gratuito e de código aberto que abre e salva arquivos do Word, Excel e PowerPoint e acrescenta um assistente de IA.** O [README](https://github.com/genspark-ai/genoffice) indica instaladores para Windows 10 ou posterior em x64 e Arm, chips de Markdown como Polish, Make more concise, Expand e Fix grammar, e alterações controladas que você pode desfazer. O README também lista um espaço personalizado para qualquer endpoint compatível com a OpenAI, servidores de modelos locais incluídos, ao lado do login da Genspark e das suas próprias chaves para provedores nomeados.`,
           `${factsLine('genoffice', 'pt', LABELS.pt)}`,
-          `Pule se a parte de IA precisa funcionar sem rede: o README diz que os recursos de IA exigem conexão e que o assistente funciona com um login da Genspark ou com sua própria chave de API. Ele também diz que as análises de uso vêm ativadas por padrão e podem ser desligadas.`,
+          `Pule se a parte de IA precisa funcionar sem rede: o README diz que os recursos de IA exigem conexão de rede, com um login da Genspark ou com sua própria chave de API de modelo, e a PromptQuorum não experimentou um modelo local com ele. Ele também diz que as análises de uso vêm ativadas por padrão e podem ser desligadas.`,
         ],
       },
       picksTable: {
@@ -2544,7 +2544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin تطبيق سطح مكتب مجاني للتخطيط للروايات الطويلة وكتابة مسوداتها فصلًا فصلًا بنموذج تختاره.** يصف [موقع الجهة المطورة](https://www.orz.md/ai-novel-writer) الشخصيات والمخططات وخطط الفصول والمسودات المحفوظة في مجلد مشروع محلي، ويقدم [README](https://github.com/EthanYoQ/Pagekin) ملف إعداد لنظام Windows x64 أو حزمة winget، ويذكر Ollama ومزودين سحابيين وترخيص GPL-3.0.`,
           `${factsLine('pagekin', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تكتب بلغة أخرى أو تريد أداة للنصوص القصيرة: تقول [الأسئلة الشائعة عن البيانات](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) إنه يمكن كتابة الكتاب بالصينية أو الإنجليزية. ويقول README أيضًا إن مثبّت Windows غير موقّع برمجيًا وقد يعرض تنبيهًا بناشر غير معروف.`,
+          `تجاوزه إذا كنت تكتب بلغة أخرى: تقول [الأسئلة الشائعة عن البيانات](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) إنه يمكن كتابة الكتاب بالصينية أو الإنجليزية. ويقول README أيضًا إن مثبّت Windows غير موقّع برمجيًا وقد يعرض تنبيهًا بناشر غير معروف.`,
         ],
       },
       pick_dossier: {
@@ -2560,9 +2560,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: محرر مكتبي مجاني لملفات بصيغة Word مع مساعد ذكاء اصطناعي`,
         content: [
-          `**GenOffice حزمة مكتبية مجانية ومفتوحة المصدر تفتح ملفات Word وExcel وPowerPoint وتحفظها وتضيف مساعد ذكاء اصطناعي.** يسرد [README](https://github.com/genspark-ai/genoffice) مثبّتات لنظام Windows 10 أو أحدث على x64 وArm، وأزرار Markdown مثل Polish وMake more concise وExpand وFix grammar، وتغييرات متتبَّعة يمكنك التراجع عنها.`,
+          `**GenOffice حزمة مكتبية مجانية ومفتوحة المصدر تفتح ملفات Word وExcel وPowerPoint وتحفظها وتضيف مساعد ذكاء اصطناعي.** يسرد [README](https://github.com/genspark-ai/genoffice) مثبّتات لنظام Windows 10 أو أحدث على x64 وArm، وأزرار Markdown مثل Polish وMake more concise وExpand وFix grammar، وتغييرات متتبَّعة يمكنك التراجع عنها. ويسرد README أيضًا خانة مخصصة لأي نقطة نهاية متوافقة مع OpenAI، بما فيها خوادم النماذج المحلية، إلى جانب تسجيل دخول Genspark ومفاتيحك الخاصة لمزوّدين مذكورين.`,
           `${factsLine('genoffice', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تحتاج أن يعمل جزء الذكاء الاصطناعي دون شبكة: يقول README إن ميزات الذكاء الاصطناعي تحتاج اتصالًا، وإن المساعد يعمل بتسجيل دخول Genspark أو بمفتاح API الخاص بك. ويقول أيضًا إن التحليلات مفعّلة افتراضيًا ويمكن إيقافها.`,
+          `تجاوزه إذا كنت تحتاج أن يعمل جزء الذكاء الاصطناعي دون شبكة: يقول README إن ميزات الذكاء الاصطناعي تحتاج اتصالًا بالشبكة، إما بتسجيل دخول Genspark أو بمفتاح API لنموذجك الخاص، ولم تجرّب PromptQuorum نموذجًا محليًا معه. ويقول أيضًا إن التحليلات مفعّلة افتراضيًا ويمكن إيقافها.`,
         ],
       },
       picksTable: {
@@ -2822,7 +2822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin은 원하는 모델로 장편 소설을 챕터별로 구상하고 초안을 쓰는 무료 데스크톱 앱입니다.** [개발사 사이트](https://www.orz.md/ai-novel-writer)에는 인물, 개요, 챕터 설계, 초안을 로컬 프로젝트 폴더에 보관한다고 나옵니다. [README](https://github.com/EthanYoQ/Pagekin)에는 Windows x64 설치 파일 또는 winget 패키지, Ollama와 클라우드 제공업체, GPL-3.0 라이선스가 적혀 있습니다.`,
           `${factsLine('pagekin', 'ko', LABELS.ko)}`,
-          `다른 언어로 쓰거나 짧은 글용 도구가 필요하다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Windows 설치 파일이 코드 서명되지 않아 알 수 없는 게시자 안내가 표시될 수 있다고도 밝힙니다.`,
+          `다른 언어로 쓴다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Windows 설치 파일이 코드 서명되지 않아 알 수 없는 게시자 안내가 표시될 수 있다고도 밝힙니다.`,
         ],
       },
       pick_dossier: {
@@ -2838,9 +2838,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'pick-genoffice',
         title: `${toolOf('genoffice').name}: AI 어시스턴트가 있는 Word 형식 파일용 무료 오피스 편집기`,
         content: [
-          `**GenOffice는 Word, Excel, PowerPoint 파일을 열고 저장하며 AI 어시스턴트를 더한 무료 오픈소스 오피스 스위트입니다.** [README](https://github.com/genspark-ai/genoffice)에는 x64와 Arm용 Windows 10 이상 설치 파일, Polish·Make more concise·Expand·Fix grammar 같은 Markdown 칩, 되돌릴 수 있는 변경 추적이 나옵니다.`,
+          `**GenOffice는 Word, Excel, PowerPoint 파일을 열고 저장하며 AI 어시스턴트를 더한 무료 오픈소스 오피스 스위트입니다.** [README](https://github.com/genspark-ai/genoffice)에는 x64와 Arm용 Windows 10 이상 설치 파일, Polish·Make more concise·Expand·Fix grammar 같은 Markdown 칩, 되돌릴 수 있는 변경 추적이 나옵니다. README는 Genspark 로그인, 명시된 제공업체용 본인 키와 함께, 로컬 모델 서버를 포함해 OpenAI 호환 엔드포인트를 지정하는 사용자 지정 칸도 나열합니다.`,
           `${factsLine('genoffice', 'ko', LABELS.ko)}`,
-          `AI 기능을 네트워크 없이 써야 한다면 건너뛰십시오. README는 AI 기능에 네트워크 연결이 필요하고 어시스턴트가 Genspark 로그인 또는 본인 API 키로 동작한다고 밝힙니다. 또한 분석이 기본적으로 켜져 있으며 끌 수 있다고도 밝힙니다.`,
+          `AI 기능을 네트워크 없이 써야 한다면 건너뛰십시오. README는 AI 기능에 네트워크 연결이 필요하며 Genspark 로그인 또는 본인의 모델 API 키 중 하나를 쓴다고 밝히고, PromptQuorum은 로컬 모델을 시험해 보지 않았습니다. 또한 분석이 기본적으로 켜져 있으며 끌 수 있다고도 밝힙니다.`,
         ],
       },
       picksTable: {

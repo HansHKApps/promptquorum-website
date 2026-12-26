@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       slug: 'neural-amp-modeler',
       role: 'VST3 格式的免费吉他音箱插件',
       bestFor: '吉他音箱和效果器模型',
-      why: '**Neural Amp Modeler 是一款免费的开源插件，用神经网络模拟吉他音箱和效果器。** [开发者网站](https://www.neuralampmodeler.com)称它是免费的开源音箱建模插件，[插件 README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) 列出了面向 64 位 Windows 10 的 VST3 插件，采用 MIT 许可证。',
+      why: '**Neural Amp Modeler 是一款免费的开源插件，用神经网络模拟吉他音箱和效果器。** [开发者网站](https://www.neuralampmodeler.com)称它是免费的开源音箱建模插件，[插件 README](https://github.com/sdatkinson/NeuralAmpModelerPlugin) 列出了面向 64 位 Windows 10 及更高版本的 VST3 插件，采用 MIT 许可证。',
       skip: '如果你的音乐软件需要 AAX，或者你不用电脑弹奏乐器，请跳过：README 在 Windows 上只列出 VST3，而且这个插件处理的是你弹奏的吉他，并不创作音乐。',
     },
     {

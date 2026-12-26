@@ -50,6 +50,5 @@ export const app: ToolRecord = {
   compare: { visualBuilder: true, localLlm: true, dockerDeploy: true, apiServer: true, mcp: true, multiAgent: true, toolCalling: true, webUi: true, cliTool: true },
   verdict: 'Best for developer teams that want a code-and-canvas agent builder for their own assistants; limited by a source-available license that bars offering an agent builder to others, a developer-style Docker setup, Enterprise-only access controls and no documented Ollama path. Not tested by PromptQuorum.',
   lastVerifiedDate: '2026-12-25',
-  lastUpstreamUpdate: '2026-12-25', // commit ac5e125e (agents-api), read 2026-12-25
-  lastUpstreamUpdateSource: 'https://github.com/inkeep/agents/commits/main',
+  // 2026-12-26: lastUpstreamUpdate and lastUpstreamUpdateSource unset on purpose. https://github.com/inkeep/agents returned HTTP 404 (web and GitHub API) on 2026-12-26 although docs.inkeep.com still links it, so the 2026-12-25 commit date (ac5e125e, read 2026-12-25) can no longer be confirmed from a primary source. Set again once a primary source shows a dated release or commit.
 }

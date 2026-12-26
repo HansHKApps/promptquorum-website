@@ -16,9 +16,9 @@ export const copy: ListCopy = {
     answer: '칩, macOS 버전, 작업 내용에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트입니다. AutoClip은 짧은 클립을 만들고, Topaz Video와 VideoProc Converter AI는 화질을 개선합니다.',
     bullets: [
       'macOS 유니버설 빌드가 있는 무료 편집기: Shotcut. Apple silicon용과 Intel용 설치 파일이 따로 있는 무료 편집기: Kdenlive.',
-      'Neural Engine 도구를 갖추고 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트: DaVinci Resolve Studio.',
+      'DaVinci Neural Engine AI 도구를 갖추고 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트: DaVinci Resolve Studio.',
       'Apple silicon Mac에서 긴 영상을 자막 클립으로: AutoClip. 로컬 자막이 있는 화면 녹화: OpenScreen.',
-      '코딩 에이전트가 조작하는 편집기, Apple silicon 전용: BaoCut.',
+      '직접 로그인하는 클라우드 코딩 에이전트와 함께 쓰는 편집기, 로컬 받아쓰기 옵션 제공, Apple silicon 전용: BaoCut.',
       '업스케일과 화질 정리: Topaz Video 또는 VideoProc Converter AI, 둘 다 유료입니다. 모든 운영체제는 [상위 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오.',
     ],
   },
@@ -29,7 +29,7 @@ export const copy: ListCopy = {
     items: [
       '음성 인식 자막을 지원하는 무료 편집기: {app:shotcut}(유니버설 빌드)와 {app:kdenlive}(Apple silicon·Intel 설치 파일).',
       '제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트: {app:davinci-resolve-studio}. 유료 화질 개선 도구: {app:topaz-video}와 {app:videoproc-converter-ai}.',
-      '긴 영상을 클립으로: {app:autoclip}. 화면 녹화: {app:openscreen}. 에이전트가 조작하는 편집기: {app:baocut}.',
+      '긴 영상을 클립으로: {app:autoclip}. 화면 녹화: {app:openscreen}. 직접 로그인하는 클라우드 코딩 에이전트와 함께 쓰는 편집기: {app:baocut}.',
       '먼저 칩을 확인하십시오. AutoClip의 데스크톱 앱과 BaoCut의 패키지는 Apple silicon을 대상으로 합니다.',
       '텍스트 프롬프트로 새 영상을 만드는 일은 다른 작업입니다. “관련 글”의 영상 생성 목록을 참고하십시오.',
     ],
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**색 보정, 오디오, AI 도구를 한곳에 모은, 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트:** {app:davinci-resolve-studio}.',
       '**Apple silicon Mac에서 긴 녹화를 자막 클립으로:** {app:autoclip}.',
       '**Mac에서 녹화하는 튜토리얼과 제품 데모:** {app:openscreen}.',
-      '**Claude Code나 Codex CLI가 대신 조작하는 편집기:** {app:baocut}.',
+      '**직접 로그인하는 클라우드 코딩 에이전트(Claude Code나 Codex CLI)와 함께 쓰고 로컬 받아쓰기 옵션이 있는 편집기:** {app:baocut}.',
       '**더 선명하고, 더 크고, 더 부드러운 영상:** {app:topaz-video} 또는 {app:videoproc-converter-ai}, Apple silicon에서 애니메이션 영상은 {app:the-anime-scripter}.',
       '**다른 운영체제나 조건:** [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)와 [오픈소스](/power-local-llm/best-local-ai-video-editing-apps-open-source) 동영상 편집 목록.',
     ],
@@ -66,7 +66,7 @@ export const copy: ListCopy = {
       slug: 'davinci-resolve-studio',
       role: '편집·색 보정·오디오 유료 스위트',
       bestFor: '색 보정, 오디오, AI 도구를 하나로',
-      why: '**DaVinci Resolve Studio는 Blackmagic Design의 편집·색 보정·오디오 스위트의 유료 버전이며, [제작사의 Studio 페이지](https://www.blackmagicdesign.com/products/davinciresolve/studio)는 Mac에서 Metal과 Apple silicon 통합 메모리 GPU에 맞게 완전히 최적화되었다고 밝힙니다.** [제작사의 AI 페이지](https://www.blackmagicdesign.com/products/davinciresolve/ai)에는 스마트 리프레이밍, Super Scale, 매직 마스크, AI 영역 트래킹 같은 Neural Engine 도구와 Fairlight 오디오의 음성 분리, 트래킹이 나와 있습니다.',
+      why: '**DaVinci Resolve Studio는 Blackmagic Design의 편집·색 보정·오디오 스위트의 유료 버전이며, [제작사의 Studio 페이지](https://www.blackmagicdesign.com/products/davinciresolve/studio)는 Mac에서 Metal과 Apple silicon 통합 메모리 GPU에 맞게 완전히 최적화되었다고 밝힙니다.** [제작사의 AI 페이지](https://www.blackmagicdesign.com/products/davinciresolve/ai)에는 스마트 리프레이밍, Super Scale, 매직 마스크, AI 영역 트래킹 같은 DaVinci Neural Engine AI 도구와 Fairlight 오디오의 음성 분리, 트래킹이 나와 있습니다.',
       skip: '무료 앱을 원한다면 맞지 않습니다. Studio는 유료이며 AI 페이지는 여러 도구를 Studio 전용으로 분류합니다. “실행 방식” 열이 하이브리드이므로, 비공개 영상을 처리하기 전에 각 도구가 어디서 실행되는지 제작사 설명을 읽으십시오.',
     },
     {
@@ -74,7 +74,7 @@ export const copy: ListCopy = {
       role: 'Apple silicon용, 긴 영상을 자막 클립으로',
       bestFor: '긴 녹화에서 짧은 클립 만들기',
       why: '**AutoClip은 긴 영상을 자막이 들어간 짧은 클립으로 바꿔 주는 MIT 라이선스의 무료 앱입니다.** [README](https://github.com/zhouxiaoka/autoclip)에는 Apple silicon Mac용 데스크톱 앱이 나와 있고, Homebrew나 제작사 사이트로 설치하며 macOS 빌드는 서명과 공증을 거쳤다고 적혀 있습니다. README에 따르면 Ollama나 LM Studio에 Whisper 또는 SenseVoice를 더해 오프라인으로 실행할 수 있고, 자르기와 렌더링은 사용자의 컴퓨터에서 이루어집니다.',
-      skip: 'Intel Mac을 쓰거나 타임라인에서 편집하고 싶다면 맞지 않습니다. README는 데스크톱 앱을 Apple silicon용으로만 적고 Intel Mac에는 Docker 방식을 안내합니다. 또한 클라우드 분석은 받아쓰기 텍스트를 보내고 클라우드 음성 인식은 오디오를 업로드한다고 하므로, 비공개 영상에는 로컬 모델을 선택해 두십시오.',
+      skip: 'Intel Mac을 쓰거나 타임라인에서 편집하고 싶다면 맞지 않습니다. README는 데스크톱 앱을 Apple silicon용으로만 적고 Intel Mac에는 Docker 방식을 안내합니다. 또한 클라우드 분석은 받아쓰기 텍스트를 보내고 클라우드 음성 인식은 오디오를 업로드한다고 하므로, 비공개 영상에는 로컬 모델을 선택해 두십시오. README는 분석 데이터와 충돌 보고서를 설정에서 끌 수 있다고도 밝힙니다.',
     },
     {
       slug: 'baocut',
@@ -88,7 +88,7 @@ export const copy: ListCopy = {
       role: 'Mac용 로컬 자막 화면 녹화기',
       bestFor: '화면 녹화와 데모',
       why: '**OpenScreen은 MIT 라이선스의 무료 화면 녹화기 겸 데모 편집기이며, [제작사 사이트](https://getopenscreen.com)가 서명과 공증을 거친 Mac용 DMG로 제공합니다.** 사이트에 따르면 캡처에는 ScreenCaptureKit을 쓰고, 커서 효과에는 손쉬운 사용 권한이 필요하며, 자막은 모델을 한 번 내려받은 뒤 whisper.cpp로 로컬에서 만들어집니다. [AI 편집 문서](https://getopenscreen.com/docs/ai-editing/)는 내장 에이전트가 공급자를 연결하기 전까지 꺼져 있다고 설명합니다.',
-      skip: '주로 카메라 영상을 편집한다면 맞지 않습니다. 제작사는 화면 녹화기 겸 데모 편집기로 소개합니다. 사이트에는 지원하는 Mac 칩이나 macOS 버전이 나와 있지 않으므로 사용 중인 Mac에서 다운로드 페이지를 확인하십시오.',
+      skip: '주로 카메라 영상을 편집한다면 맞지 않습니다. 제작사는 화면 녹화기 겸 데모 편집기로 소개합니다. 제작사의 설치 페이지는 macOS 13(Ventura) 이상을 명시하므로 먼저 사용 중인 macOS 버전을 확인하십시오.',
     },
     {
       slug: 'topaz-video',

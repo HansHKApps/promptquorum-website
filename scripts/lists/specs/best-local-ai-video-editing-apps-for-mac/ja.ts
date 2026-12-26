@@ -16,9 +16,9 @@ export const copy: ListCopy = {
     answer: 'チップ、macOSのバージョン、作業内容によって変わります。ShotcutとKdenliveは音声認識で字幕を作れる無料のエディターで、DaVinci Resolve StudioはメーカーがApple silicon向けに最適化していると説明する有料スイートです。AutoClipはショートクリップを作り、Topaz VideoとVideoProc Converter AIは映像を高画質化します。',
     bullets: [
       'macOS用ユニバーサルビルドのある無料エディター：Shotcut。Apple siliconとIntel別のインストーラーがある無料エディター：Kdenlive。',
-      'Neural Engineのツールを備え、メーカーがApple silicon向けに最適化していると説明する有料スイート：DaVinci Resolve Studio。',
+      'DaVinci Neural EngineのAIツールを備え、メーカーがApple silicon向けに最適化していると説明する有料スイート：DaVinci Resolve Studio。',
       'Apple siliconのMacで長い動画を字幕付きクリップに：AutoClip。ローカルで字幕を作れる画面録画：OpenScreen。',
-      'コーディングエージェントが操作するエディター（Apple siliconのみ）：BaoCut。',
+      'ご自身でサインインするクラウドのコーディングエージェントと連携して使うエディター（文字起こしはローカルも選べます、Apple siliconのみ）：BaoCut。',
       'アップスケールと映像の修復：Topaz VideoまたはVideoProc Converter AI（どちらも有料）。すべてのOSは[親リスト](/power-local-llm/best-local-ai-video-editing-apps)をご覧ください。',
     ],
   },
@@ -29,7 +29,7 @@ export const copy: ListCopy = {
     items: [
       '音声認識で字幕を作れる無料エディター：{app:shotcut}（ユニバーサルビルド）と{app:kdenlive}（Apple siliconとIntelのインストーラー）。',
       'メーカーがApple silicon向けに最適化していると説明する有料スイート：{app:davinci-resolve-studio}。有料の高画質化ツール：{app:topaz-video}と{app:videoproc-converter-ai}。',
-      '長い動画をクリップに：{app:autoclip}。画面録画：{app:openscreen}。エージェントが操作するエディター：{app:baocut}。',
+      '長い動画をクリップに：{app:autoclip}。画面録画：{app:openscreen}。ご自身でサインインするクラウドのコーディングエージェントと連携するエディター：{app:baocut}。',
       'まずチップを確認してください。AutoClipのデスクトップアプリとBaoCutのパッケージはApple silicon向けです。',
       'テキストの指示から新しい動画を作るのは別の作業です。「関連記事」の動画生成リストをご覧ください。',
     ],
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**カラー、オーディオ、AIツールをまとめた、メーカーがApple silicon向けに最適化していると説明する有料スイート：**{app:davinci-resolve-studio}。',
       '**Apple siliconのMacで、長い録画を字幕付きクリップにする：**{app:autoclip}。',
       '**Macで録画するチュートリアルや製品デモ：**{app:openscreen}。',
-      '**Claude CodeやCodex CLIが操作してくれるエディター：**{app:baocut}。',
+      '**ご自身でサインインするクラウドのコーディングエージェント（Claude CodeやCodex CLI）と連携し、文字起こしはローカルも選べるエディター：**{app:baocut}。',
       '**より鮮明、より大きく、より滑らかな映像：**{app:topaz-video}または{app:videoproc-converter-ai}。Apple siliconでアニメ映像なら{app:the-anime-scripter}。',
       '**別のOSや条件：**[Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows)と[オープンソース](/power-local-llm/best-local-ai-video-editing-apps-open-source)の動画編集リスト。',
     ],
@@ -66,7 +66,7 @@ export const copy: ListCopy = {
       slug: 'davinci-resolve-studio',
       role: '編集・カラー・オーディオの有料スイート',
       bestFor: 'カラー、オーディオ、AIツールを1つに',
-      why: '**DaVinci Resolve StudioはBlackmagic Designの編集・カラー・オーディオスイートの有料版で、[メーカーのStudioページ](https://www.blackmagicdesign.com/products/davinciresolve/studio)は、MacではMetalとApple siliconのユニファイドメモリGPUに向けて十分に最適化されていると説明しています。**[メーカーのAIページ](https://www.blackmagicdesign.com/products/davinciresolve/ai)には、スマートリフレーム、Super Scale、マジックマスク、AI領域トラッキングなどのNeural Engineツールと、Fairlightのボイスアイソレーションやトラッキングが載っています。',
+      why: '**DaVinci Resolve StudioはBlackmagic Designの編集・カラー・オーディオスイートの有料版で、[メーカーのStudioページ](https://www.blackmagicdesign.com/products/davinciresolve/studio)は、MacではMetalとApple siliconのユニファイドメモリGPUに向けて十分に最適化されていると説明しています。**[メーカーのAIページ](https://www.blackmagicdesign.com/products/davinciresolve/ai)には、スマートリフレーム、Super Scale、マジックマスク、AI領域トラッキングなどのDaVinci Neural EngineのAIツールと、Fairlightのボイスアイソレーションやトラッキングが載っています。',
       skip: '無料のアプリが欲しい方には向きません。Studioは有料で、AIページは複数のツールをStudio限定としています。「動作環境」の列はハイブリッドなので、非公開の映像を処理する前に、各ツールがどこで動くかをメーカーの説明で確認してください。',
     },
     {
@@ -74,7 +74,7 @@ export const copy: ListCopy = {
       role: 'Apple silicon向け、長い動画を字幕付きクリップに',
       bestFor: '長い録画からのショートクリップ',
       why: '**AutoClipは、長い動画を字幕付きの短いクリップにするMITライセンスの無料アプリです。**[README](https://github.com/zhouxiaoka/autoclip)にはApple siliconのMac向けデスクトップアプリがあり、Homebrewまたはメーカーのサイトから導入でき、macOS版は署名と公証済みだと書かれています。READMEによると、OllamaまたはLM StudioとWhisperまたはSenseVoiceを使ってオフラインで動かせ、カットとレンダリングはお使いのパソコン上で行われます。',
-      skip: 'IntelのMacをお使いの方や、タイムラインで編集したい方には向きません。READMEはデスクトップアプリをApple silicon向けとしてのみ挙げ、IntelのMacにはDockerの方法を案内しています。また、クラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあるため、非公開の映像ではローカルモデルを選んでおいてください。',
+      skip: 'IntelのMacをお使いの方や、タイムラインで編集したい方には向きません。READMEはデスクトップアプリをApple silicon向けとしてのみ挙げ、IntelのMacにはDockerの方法を案内しています。また、クラウド分析は文字起こしのテキストを送り、クラウド音声認識は音声をアップロードするとあるため、非公開の映像ではローカルモデルを選んでおいてください。READMEは、利用状況の分析とクラッシュレポートを設定でオフにできるとも述べています。',
     },
     {
       slug: 'baocut',
@@ -88,7 +88,7 @@ export const copy: ListCopy = {
       role: 'Mac向けのローカル字幕付き画面レコーダー',
       bestFor: '画面録画とデモ',
       why: '**OpenScreenはMITライセンスの無料の画面レコーダー兼デモエディターで、[メーカーのサイト](https://getopenscreen.com)は署名と公証済みのMac向けDMGとして提供しています。**サイトによると、収録にはScreenCaptureKitを使い、カーソル効果にはアクセシビリティの許可が必要で、字幕は1回のモデルダウンロードの後にwhisper.cppでローカルに作られます。[AI編集のドキュメント](https://getopenscreen.com/docs/ai-editing/)には、内蔵エージェントはプロバイダーを接続するまでオフのままだとあります。',
-      skip: 'おもにカメラ映像を編集する方には向きません。メーカーは画面レコーダー兼デモエディターとして紹介しています。サイトは対応するMacのチップやmacOSのバージョンを示していないため、お使いのMacでダウンロードページを確認してください。',
+      skip: 'おもにカメラ映像を編集する方には向きません。メーカーは画面レコーダー兼デモエディターとして紹介しています。メーカーのインストールページはmacOS 13（Ventura）以降を挙げているため、まずお使いのmacOSのバージョンを確認してください。',
     },
     {
       slug: 'topaz-video',

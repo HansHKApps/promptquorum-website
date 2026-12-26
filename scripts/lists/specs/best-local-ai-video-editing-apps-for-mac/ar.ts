@@ -16,9 +16,9 @@ export const copy: ListCopy = {
     answer: 'يعتمد ذلك على المعالج وإصدار macOS والمهمة. Shotcut وKdenlive محرران مجانيان بترجمة مصاحبة عبر التعرف على الكلام، وDaVinci Resolve Studio حزمة مدفوعة تقول الشركة إنها محسّنة لـ Apple silicon، وAutoClip يصنع مقاطع قصيرة، وTopaz Video وVideoProc Converter AI يحسّنان الصورة.',
     bullets: [
       'محرر مجاني بإصدار macOS شامل: Shotcut. محرر مجاني بمثبّتين منفصلين لـ Apple silicon وIntel: Kdenlive.',
-      'حزمة مدفوعة بأدوات Neural Engine تقول الشركة إنها محسّنة لـ Apple silicon: DaVinci Resolve Studio.',
+      'حزمة مدفوعة بأدوات الذكاء الاصطناعي DaVinci Neural Engine تقول الشركة إنها محسّنة لـ Apple silicon: DaVinci Resolve Studio.',
       'فيديو طويل إلى مقاطع مترجمة على Mac بمعالج Apple silicon: AutoClip. تسجيل الشاشة بترجمة محلية: OpenScreen.',
-      'محرر يشغّله وكيل برمجي، لـ Apple silicon فقط: BaoCut.',
+      'محرر يعمل مع وكيل برمجي سحابي تسجّل الدخول إليه بنفسك، مع خيارات تفريغ نصي محلية، لـ Apple silicon فقط: BaoCut.',
       'رفع الدقة والتنظيف: Topaz Video أو VideoProc Converter AI، وكلاهما مدفوع؛ ولكل أنظمة التشغيل راجع [القائمة الرئيسية](/power-local-llm/best-local-ai-video-editing-apps).',
     ],
   },
@@ -29,7 +29,7 @@ export const copy: ListCopy = {
     items: [
       'محرران مجانيان بترجمة مصاحبة عبر التعرف على الكلام: {app:shotcut} (إصدار macOS شامل) و{app:kdenlive} (مثبّتان لـ Apple silicon وIntel).',
       'حزمة مدفوعة تقول الشركة إنها محسّنة لـ Apple silicon: {app:davinci-resolve-studio}. أدوات تحسين مدفوعة: {app:topaz-video} و{app:videoproc-converter-ai}.',
-      'فيديو طويل إلى مقاطع: {app:autoclip}. تسجيل الشاشة: {app:openscreen}. محرر يشغّله وكيل: {app:baocut}.',
+      'فيديو طويل إلى مقاطع: {app:autoclip}. تسجيل الشاشة: {app:openscreen}. محرر يعمل مع وكيل برمجي سحابي تسجّل الدخول إليه بنفسك: {app:baocut}.',
       'تحقق من معالجك أولًا: تطبيق سطح المكتب من AutoClip وحزم BaoCut موجهة إلى Apple silicon.',
       'إنشاء فيديو جديد من وصف نصي مهمة مختلفة؛ راجع قائمة توليد الفيديو ضمن «قراءات ذات صلة».',
     ],
@@ -42,7 +42,7 @@ export const copy: ListCopy = {
       '**حزمة مدفوعة للألوان والصوت وأدوات الذكاء الاصطناعي تقول الشركة إنها محسّنة لـ Apple silicon:** {app:davinci-resolve-studio}.',
       '**تسجيلات طويلة تتحول إلى مقاطع مترجمة على Mac بمعالج Apple silicon:** {app:autoclip}.',
       '**دروس وعروض منتجات تسجلها على جهاز Mac:** {app:openscreen}.',
-      '**محرر يشغّله Claude Code أو Codex CLI نيابة عنك:** {app:baocut}.',
+      '**محرر يعمل مع وكيل برمجي سحابي (Claude Code أو Codex CLI) تسجّل الدخول إليه بنفسك، مع خيارات تفريغ نصي محلية:** {app:baocut}.',
       '**صورة أوضح أو أكبر أو أكثر سلاسة:** {app:topaz-video} أو {app:videoproc-converter-ai}، و{app:the-anime-scripter} للقطات الأنمي على Apple silicon.',
       '**نظام تشغيل أو شرط آخر:** قائمتا تحرير الفيديو لنظام [Windows](/power-local-llm/best-local-ai-video-editing-apps-for-windows) وللتطبيقات [مفتوحة المصدر](/power-local-llm/best-local-ai-video-editing-apps-open-source).',
     ],
@@ -66,7 +66,7 @@ export const copy: ListCopy = {
       slug: 'davinci-resolve-studio',
       role: 'حزمة مدفوعة للتحرير والألوان والصوت',
       bestFor: 'الألوان والصوت وأدوات الذكاء الاصطناعي في حزمة واحدة',
-      why: '**DaVinci Resolve Studio هو الإصدار المدفوع من حزمة التحرير والألوان والصوت من Blackmagic Design، وتقول [صفحة Studio لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/studio) إنه محسّن بالكامل لـ Metal ولمعالجات GPU ذات الذاكرة الموحدة في Apple silicon على Mac.** تسرد [صفحة الذكاء الاصطناعي لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/ai) أدوات Neural Engine مثل إعادة التأطير الذكية وSuper Scale والقناع السحري وتتبع المناطق بالذكاء الاصطناعي، إضافة إلى عزل الصوت والتتبع في أدوات Fairlight الصوتية.',
+      why: '**DaVinci Resolve Studio هو الإصدار المدفوع من حزمة التحرير والألوان والصوت من Blackmagic Design، وتقول [صفحة Studio لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/studio) إنه محسّن بالكامل لـ Metal ولمعالجات GPU ذات الذاكرة الموحدة في Apple silicon على Mac.** تسرد [صفحة الذكاء الاصطناعي لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/ai) أدوات الذكاء الاصطناعي DaVinci Neural Engine مثل إعادة التأطير الذكية وSuper Scale والقناع السحري وتتبع المناطق بالذكاء الاصطناعي، إضافة إلى عزل الصوت والتتبع في أدوات Fairlight الصوتية.',
       skip: 'تجنبه إذا كنت تريد تطبيقًا مجانيًا: Studio مدفوع، وتضع صفحة الذكاء الاصطناعي عدة أدوات ضمن Studio فقط. يعرض عمود «التشغيل» القيمة «هجين»، لذا اقرأ ملاحظات الشركة عن مكان تشغيل كل أداة قبل معالجة لقطات خاصة.',
     },
     {
@@ -74,7 +74,7 @@ export const copy: ListCopy = {
       role: 'فيديوهات طويلة إلى مقاطع مترجمة، لـ Apple silicon',
       bestFor: 'مقاطع قصيرة من تسجيلات طويلة',
       why: '**AutoClip تطبيق مجاني برخصة MIT يحوّل فيديو طويلًا إلى مقاطع قصيرة مترجمة.** يذكر ملف [README](https://github.com/zhouxiaoka/autoclip) تطبيق سطح مكتب لأجهزة Mac بمعالج Apple silicon، يُثبَّت عبر Homebrew أو من موقع الشركة، ويقول إن إصدار macOS موقّع وموثّق. ويذكر الملف أنه يعمل دون اتصال مع Ollama أو LM Studio إضافة إلى Whisper أو SenseVoice، وأن القص والمعالجة يتمان على حاسوبك.',
-      skip: 'تجنبه إذا كان لديك Mac بمعالج Intel أو كنت تريد التحرير على خط زمني: يذكر الملف تطبيق سطح المكتب لـ Apple silicon فقط ويحيل أجهزة Intel إلى طريقة Docker. ويقول أيضًا إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، لذا أبقِ النماذج المحلية مختارة مع اللقطات الخاصة.',
+      skip: 'تجنبه إذا كان لديك Mac بمعالج Intel أو كنت تريد التحرير على خط زمني: يذكر الملف تطبيق سطح المكتب لـ Apple silicon فقط ويحيل أجهزة Intel إلى طريقة Docker. ويقول أيضًا إن التحليل السحابي يرسل نص التفريغ وإن التعرف السحابي على الكلام يرفع الصوت، لذا أبقِ النماذج المحلية مختارة مع اللقطات الخاصة. ويضيف README أن بيانات التحليلات وتقارير الأعطال يمكن إيقافها من الإعدادات.',
     },
     {
       slug: 'baocut',
@@ -88,7 +88,7 @@ export const copy: ListCopy = {
       role: 'مسجّل شاشة بترجمة محلية لنظام Mac',
       bestFor: 'تسجيلات الشاشة والعروض التوضيحية',
       why: '**OpenScreen مسجّل شاشة ومحرر عروض توضيحية مجاني برخصة MIT، يقدّمه [موقع الشركة](https://getopenscreen.com) بصيغة DMG موقّعة وموثّقة لنظام Mac.** يقول الموقع إن الالتقاط يستخدم ScreenCaptureKit، وإن تأثيرات المؤشر تحتاج إلى إذن إمكانية الوصول، وإن الترجمة المصاحبة تُنشأ محليًا بـ whisper.cpp بعد تنزيل النموذج مرة واحدة. وتقول [وثائق التحرير بالذكاء الاصطناعي](https://getopenscreen.com/docs/ai-editing/) إن الوكيل المدمج يبقى متوقفًا حتى تربط مزوّدًا.',
-      skip: 'تجنبه إذا كنت تحرّر في الغالب لقطات الكاميرا: تقدّمه الشركة مسجّل شاشة ومحرر عروض توضيحية. لا يذكر الموقع أي معالجات Mac أو إصدارات macOS مدعومة، لذا راجع صفحة التنزيل لجهازك.',
+      skip: 'تجنبه إذا كنت تحرّر في الغالب لقطات الكاميرا: تقدّمه الشركة مسجّل شاشة ومحرر عروض توضيحية. تذكر صفحة التثبيت لدى الشركة macOS 13 (Ventura) أو أحدث، لذا تحقق من إصدار macOS لديك أولًا.',
     },
     {
       slug: 'topaz-video',

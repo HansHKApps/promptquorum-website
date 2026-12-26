@@ -23,7 +23,7 @@ export const app: ToolRecord = {
   categories: ['stem-separation-cleanup', 'music-audio'],
   interfaces: ['desktop'],
   locality: 'local', // README: the installer bundles the UVR interface, Python, PyTorch and dependencies; separation runs in the app on the user's machine; updates can be downloaded from within the app
-  platforms: ['win', 'mac', 'linux'],
+  platforms: ['win', 'mac'], // 2026-12-26: 'linux' removed. README (read 2026-12-26): "Linux: Coming after the Mac version"; UVR 6 has no Linux build, only UVR 5.6 can be set up by hand
   worksWith: ['MDX-Net', 'Demucs', 'VR Architecture', 'Roformer', 'SCNet', 'Bandit'], // model families named in the UVR 6 README and release notes
   engine: 'builtin', // README: the bundles include the models; the core developers trained them except the Demucs v3 and v4 4-stem models
   license: 'MIT', // README: GUI code is MIT-licensed

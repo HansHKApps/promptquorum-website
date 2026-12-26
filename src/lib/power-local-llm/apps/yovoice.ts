@@ -69,6 +69,6 @@ export const app: ToolRecord = {
   hqCountry: 'SG',
   hqCountrySource: 'https://yovoice.leemysw.com/en/community/terms/', // governing law named as Singapore; maker's personal site also carries a Guangdong ICP filing, so the flag rests on the terms only
   lastVerifiedDate: '2026-12-19',
-  lastUpstreamUpdate: '2026-12-19', // GitHub API: latest commit on main 2026-12-19; latest release v0.10.0 published 2026-12-01
-  lastUpstreamUpdateSource: 'https://github.com/leemysw/yovoice/commits/main (last commit 2026-12-19; latest release 2026-12-01)',
+  lastUpstreamUpdate: '2026-12-25', // GitHub API read 2026-12-26: latest commit on main 2026-12-25T11:11Z (merge of PR #294); latest release v1.1.0 published 2026-12-24T03:17Z
+  lastUpstreamUpdateSource: 'https://github.com/leemysw/yovoice/commits/main (last commit 2026-12-25; latest release v1.1.0 2026-12-24)',
 }

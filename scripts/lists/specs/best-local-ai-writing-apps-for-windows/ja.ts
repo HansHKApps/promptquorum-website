@@ -87,7 +87,7 @@ export const copy: ListCopy = {
       role: 'Windows用インストーラーがある、小説執筆の無料アプリ',
       bestFor: '中国語または英語の長編小説',
       why: '**Pagekinは、好きなモデルで長編小説を章ごとに計画し下書きする、無料のデスクトップアプリです。**[開発元のサイト](https://www.orz.md/ai-novel-writer)には、登場人物、構成、章の設計図、下書きをローカルのプロジェクトフォルダーに保存すると記載があります。[README](https://github.com/EthanYoQ/Pagekin)には、Windows x64用のセットアップファイルまたはwingetパッケージ、Ollamaとクラウドのプロバイダー、GPL-3.0ライセンスが書かれています。',
-      skip: '他の言語で書く場合や短い文章向けのツールが欲しい場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはWindows用インストーラーがコード署名されておらず、発行元不明の確認が表示される場合があるとも書かれています。',
+      skip: '他の言語で書く場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはWindows用インストーラーがコード署名されておらず、発行元不明の確認が表示される場合があるとも書かれています。',
     },
     {
       slug: 'dossier',
@@ -100,8 +100,8 @@ export const copy: ListCopy = {
       slug: 'genoffice',
       role: 'AIアシスタントつきで、Word形式のファイルを扱う無料のオフィスエディタ',
       bestFor: 'Word形式のファイル、Windows 10以降',
-      why: '**GenOfficeは、Word・Excel・PowerPointのファイルを開いて保存でき、AIアシスタントを備えた、無料のオープンソースのオフィススイートです。**[README](https://github.com/genspark-ai/genoffice)には、x64とArm向けのWindows 10以降用インストーラー、Polish・Make more concise・Expand・Fix grammarなどのMarkdownチップ、元に戻せる変更履歴が記載されています。',
-      skip: 'AIの機能をネットワークなしで使いたい場合は見送ってください。READMEにはAI機能にはネットワーク接続が必要で、アシスタントはGensparkのサインインまたは自分のAPIキーで動くと書かれています。また、分析は初期状態でオンになっており、オフにできるとも書かれています。',
+      why: '**GenOfficeは、Word・Excel・PowerPointのファイルを開いて保存でき、AIアシスタントを備えた、無料のオープンソースのオフィススイートです。**[README](https://github.com/genspark-ai/genoffice)には、x64とArm向けのWindows 10以降用インストーラー、Polish・Make more concise・Expand・Fix grammarなどのMarkdownチップ、元に戻せる変更履歴が記載されています。READMEには、Gensparkのサインインや、名前の挙がったプロバイダー向けの自分のキーに加えて、ローカルのモデルサーバーを含む、OpenAI互換のエンドポイントを指定できる枠もあると書かれています。',
+      skip: 'AIの機能をネットワークなしで使いたい場合は見送ってください。READMEにはAI機能にネットワーク接続が必要で、Gensparkのサインインか自分のモデルAPIキーのどちらかを使うと書かれており、PromptQuorumはローカルモデルを試していません。また、分析は初期状態でオンになっており、オフにできるとも書かれています。',
     },
   ],
   table: {

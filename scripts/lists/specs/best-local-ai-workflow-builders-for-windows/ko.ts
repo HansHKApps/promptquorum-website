@@ -39,7 +39,7 @@ export const copy: ListCopy = {
       '**Docker 없이 쓰는 Windows 앱:** {app:nodetool}, Langflow Desktop({app:langflow}), {app:loors}.',
       '**명령줄이 익숙하고 YAML 워크플로를 쓰려면:** 설치 프로그램, PowerShell, Scoop으로 설치하는 {app:dagu} 또는 JAR인 {app:kestra}.',
       '**WSL 2의 Docker Desktop이 괜찮고 업무 앱 간 자동화를 원한다면:** {app:n8n}. **문서와 에이전트가 있는 AI 앱:** {app:dify}. **오픈소스 자동화:** {app:activepieces}.',
-      '**NVIDIA GPU가 있고 앱 안에서 로컬 엔진을 쓰려면:** {app:nodetool}은 GPU가 필요한 엔진을 밝힙니다. 나머지 추천 앱은 Ollama 같은 별도 서버에서 모델을 실행합니다.',
+      '**NVIDIA 그래픽 카드가 있고 앱 안에서 이미지나 영상을 생성하려면:** {app:nodetool}의 가이드는 그 작업에 그래픽 카드가 필요하다고 밝힙니다. 나머지 추천 앱은 Ollama 같은 별도 서버에서 모델을 실행합니다.',
       '**스스로 단계를 정하는 에이전트:** [Windows용 로컬 AI 에이전트 목록](/power-local-llm/best-local-ai-agents-for-windows). **모델에 도구를 제공하는 서버:** [Windows용 MCP 서버 목록](/power-local-llm/best-local-mcp-servers-for-windows).',
     ],
   },
@@ -49,14 +49,14 @@ export const copy: ListCopy = {
       role: 'Windows 설치 프로그램이 있는 무료 데스크톱 스튜디오',
       bestFor: 'Docker 없이 쓰는 Windows 앱',
       why: '**NodeTool은 노드 기반 AI 워크플로를 위한 무료 오픈소스 데스크톱 앱으로, Windows에서는 설치 파일로 설치합니다.** [README](https://github.com/nodetool-ai/nodetool)는 macOS, Windows, Linux와 AGPL-3.0 라이선스를 밝히고, [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)는 Windows x64용 설치 .exe와 7777번 포트의 로컬 서버를 소개합니다.',
-      skip: '모든 로컬 엔진이 어떤 PC에서나 동작하기를 기대한다면 맞지 않습니다. 가이드는 일부 엔진에 NVIDIA GPU가 필요하다고 밝힙니다. 주된 용도가 많은 업무 앱의 연결이라면 역시 맞지 않습니다. README는 노드 워크플로, 에이전트, 미디어 편집기를 갖춘 AI 스튜디오로 설명합니다.',
+      skip: '모든 로컬 엔진이 어떤 PC에서나 동작하기를 기대한다면 맞지 않습니다. [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)는 내 기기에서 이미지·영상을 생성하려면 그래픽 카드가 필요하다고 밝히고, [고급 설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)는 Windows에서 NVIDIA 카드에는 CUDA 빌드를, AMD 카드에는 CPU를 제시합니다. 주된 용도가 많은 업무 앱의 연결이라면 역시 맞지 않습니다. README는 노드 워크플로, 에이전트, 미디어 편집기를 갖춘 AI 스튜디오로 설명합니다.',
     },
     {
       slug: 'dagu',
       role: '설치 프로그램, PowerShell, Scoop으로 설치하는 단일 프로그램',
       bestFor: '설치 프로그램이나 Scoop으로 설치하는 YAML 워크플로',
       why: '**Dagu는 YAML로 워크플로를 작성하고 웹 UI에서 실행을 확인하는 워크플로 엔진입니다.** [README](https://github.com/dagucloud/dagu)는 Linux, macOS, Windows에서 실행되고, Windows 설치 프로그램, PowerShell 스크립트, Scoop을 소개하며, 베타 데스크톱 앱이 있고, 라이선스가 GPL-3.0 이상이라고 밝힙니다. [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models)는 채팅 단계가 기본적으로 같은 기기의 Ollama 서버를 향한다고 설명합니다.',
-      skip: '드래그 앤 드롭 캔버스로 만들고 싶다면 맞지 않습니다. README는 워크플로를 YAML 파일로 설명하고, 문서에 따르면 웹 UI에서 실행을 확인하고 YAML을 편집할 수 있습니다. 같은 Local Models 페이지는 localhost가 단계를 실행하는 기기 또는 컨테이너를 뜻한다고 경고합니다.',
+      skip: 'YAML을 전혀 쓰지 않는 도구를 원한다면 맞지 않습니다. README는 워크플로를 YAML 파일로 설명하고, [Web UI 가이드](https://docs.dagu.sh/overview/web-ui)는 캔버스에서 단계를 편집할 수도 있다고 하지만, 워크플로는 YAML 파일로 저장됩니다. 같은 Local Models 페이지는 localhost가 단계를 실행하는 기기 또는 컨테이너를 뜻한다고 경고합니다.',
     },
     {
       slug: 'langflow',
@@ -90,7 +90,7 @@ export const copy: ListCopy = {
       slug: 'dify',
       role: 'WSL 2의 Docker Desktop에서 쓰는 AI 앱과 문서 질의응답',
       bestFor: '채팅 앱, 에이전트, 문서',
-      why: '**Dify는 워크플로, 에이전트, 문서 질의응답(RAG)을 갖춘 AI 앱을 만드는 플랫폼이며, Windows에서는 Docker Compose로 실행합니다.** [Docker Compose 가이드](https://docs.dify.ai/en/self-host/quick-start/docker-compose)는 WSL 2를 쓰는 Docker Desktop for Windows를 언급하고 가상 머신에 최소 가상 CPU 2개와 메모리 8 GiB를 할당하라고 요구하며, [Ollama 플러그인](https://marketplace.dify.ai/plugin/langgenius/ollama)은 Ollama의 채팅 및 완성 모델을 통합합니다.',
+      why: '**Dify는 워크플로, 에이전트, 문서 질의응답(RAG)을 갖춘 AI 앱을 만드는 플랫폼이며, Windows에서는 Docker Compose로 실행합니다.** [Docker Compose 가이드](https://docs.dify.ai/en/self-host/quick-start/docker-compose)는 WSL 2를 쓰는 Docker Desktop for Windows를 언급하고, 소스 코드와 컨테이너 데이터를 Linux 파일 시스템에 두라고 요구하며 최소 CPU 코어 2개와 RAM 4 GiB를 명시하고, [Ollama 플러그인](https://marketplace.dify.ai/plugin/langgenius/ollama)은 Ollama의 채팅 및 완성 모델을 통합합니다.',
       skip: '업무 앱 간 예약 자동화만 필요하거나 단순한 오픈소스 라이선스가 필요하다면 맞지 않습니다. [README](https://github.com/langgenius/dify)는 라이선스를 추가 조건이 붙은 Apache 2.0이라고 밝힙니다.',
     },
     {
@@ -110,7 +110,7 @@ export const copy: ListCopy = {
     items: [
       '**먼저 설치 방법을 보십시오.** NodeTool, Langflow Desktop, Loors는 Windows 앱으로, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하고, Kestra는 JAR 또는 Docker로 실행하며, n8n, Dify, Activepieces는 Docker에서 실행합니다. Windows에서는 보통 Docker Desktop이나 WSL 2를 뜻합니다.',
       '**설치가 PC에 요구하는 조건을 확인하십시오.** 제한은 각 제작사가 직접 밝힙니다. Loors는 x64의 Windows 10/11, Langflow Desktop은 Microsoft C++ Build Tools가 필요할 수 있고, Kestra의 JAR에는 Java 런타임이 필요하며, Activepieces는 WSL 2 안의 Docker Compose v2를 요구합니다.',
-      '**Docker용 메모리를 계획하십시오.** Dify 가이드는 Docker Desktop 가상 머신에 최소 8 GiB를, Activepieces는 최소 4 GB RAM을, Kestra의 페이지는 최소 2 vCPU와 4 GiB를 요구하며, 옆에서 실행되는 모델이 쓰는 몫은 그 외의 부분입니다.',
+      '**Docker용 메모리를 계획하십시오.** Dify 가이드는 최소 4 GiB RAM을, Activepieces는 최소 4 GB RAM을, Kestra의 페이지는 최소 2 vCPU와 4 GiB를 요구하며, 옆에서 실행되는 모델이 쓰는 몫은 그 외의 부분입니다.',
       '**모델이 어디서 실행되는지 정하십시오.** n8n과 Langflow의 Ollama 페이지는 localhost 주소를 제시하는데, Docker 컨테이너 안에서 localhost는 컨테이너 자신입니다. Docker 밖의 Windows에서 실행되는 모델에는 컨테이너가 닿을 수 있는 주소가 필요합니다. “실행 방식” 열에는 로컬 또는 하이브리드가 표시되며, 하이브리드 빌더는 호스팅 모델과 온라인 서비스도 호출할 수 있습니다.',
       '**라이선스를 읽으십시오.** 선택지는 MIT와 Apache 2.0부터 GPL-3.0 이상, AGPL-3.0, fair-code, 소스 공개형 조건까지 다양하며, 조건에 따라 상업적 사용이나 타인을 위한 호스팅이 제한될 수 있으므로 제품을 만들기 전에 읽으십시오.',
       '**업데이트 날짜와 성숙도를 보십시오.** 3개월 넘게 업데이트가 없는 앱에는 디렉터리 타일과, 추천 앱의 경우 이 페이지에 경고가 표시됩니다. Loors는 알파 단계라고 밝히고 Kestra 가이드는 server local을 테스트 모드로 설명합니다.',
@@ -118,7 +118,7 @@ export const copy: ListCopy = {
   },
   all: {
     title: '디렉터리의 Windows용 워크플로 앱 전체 {N}개',
-    text: '이 표는 워크플로 및 노드 빌더 태그가 붙고 기록의 플랫폼에 Windows가 있는 PromptQuorum 리뷰 앱을 모두 싣고, 제작사가 Windows 설치 방법을 설명하지만 기록의 플랫폼은 다른 {app:langflow}, {app:dify}, {app:activepieces}도 더했습니다. {app:windmill} 같은 코드 중심 엔진, YAML 워크플로로 코딩 에이전트를 실행하는 {app:archon}, {app:bisheng}, {app:fastgpt}, {app:ruoyi-ai} 같은 엔터프라이즈 플랫폼도 포함되므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에 따르며, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 편집 없이 나타납니다.',
+    text: '이 표는 워크플로 및 노드 빌더 태그가 붙고 기록의 플랫폼에 Windows가 있는 PromptQuorum 리뷰 앱을 모두 싣고, 제작사가 Windows 설치 방법을 설명하지만 기록의 플랫폼은 다른 {app:activepieces}도 더했습니다. {app:windmill} 같은 코드 중심 엔진, YAML 워크플로로 코딩 에이전트를 실행하는 {app:archon}, {app:bisheng}, {app:fastgpt}, {app:ruoyi-ai} 같은 엔터프라이즈 플랫폼도 포함되므로 플랫폼, 실행 방식, 추천 용도 열로 범위를 좁히십시오. 플랫폼과 라이선스는 PromptQuorum의 테스트가 아니라 기록에 따르며, 표는 디렉터리에서 자동으로 채워지므로 새 앱은 수동 편집 없이 나타납니다.',
   },
   method: {
     title: '선정 방법',
@@ -145,9 +145,9 @@ export const copy: ListCopy = {
       { q: 'Windows에서 가장 좋은 로컬 AI 워크플로 빌더는 무엇입니까?', a: '원하는 설치 방법에 따라 다릅니다. NodeTool과 Langflow Desktop은 Windows에 설치하는 앱이고, Dagu는 설치 프로그램, PowerShell, Scoop으로 설치하며, Kestra는 Java JAR 또는 Docker로 실행하고, n8n, Dify, Activepieces는 Docker Desktop이나 WSL 2에서 실행합니다. 위 추천에서 각각의 이유를 설명했습니다.' },
       { q: 'Windows에서 워크플로 빌더를 실행하려면 Docker나 WSL 2가 필요합니까?', a: '모두에게 필요한 것은 아닙니다. 제작사에 따르면 NodeTool, Langflow Desktop, Loors는 Windows 앱으로 설치하고, Dagu에는 설치 프로그램, PowerShell, Scoop 방법이 있으며, Kestra에는 독립 실행형 JAR이 있습니다. 반면 Dify는 WSL 2의 Docker Desktop을, Activepieces는 WSL 2를 언급하고, n8n은 Docker에서 실행합니다.' },
       { q: 'Docker 안의 워크플로가 내 PC에서 실행 중인 Ollama를 쓸 수 있습니까?', a: '컨테이너가 PC에 닿을 수 있을 때만 가능합니다. 컨테이너 안에서 localhost는 컨테이너 자신이므로 n8n의 기본 주소 http://localhost:11434 같은 주소는 Windows의 Ollama를 가리키지 않습니다. 컨테이너가 닿을 수 있는 주소를 사용하고 도구의 문서에서 해당 설정을 찾으십시오. PromptQuorum은 이 연결들을 테스트하지 않았습니다.' },
-      { q: '이 워크플로 빌더 중 NVIDIA GPU 없이 동작하는 것은 무엇입니까?', a: '이 목록을 위해 읽은 페이지는 워크플로 빌더 자체의 GPU 요구 사항을 밝히지 않으며, NodeTool 가이드만 일부 엔진에 NVIDIA GPU가 필요하다고 밝힙니다. 모델의 속도는 연결하는 Ollama 같은 모델 서버에 달려 있으며 PromptQuorum은 측정하지 않았습니다.' },
+      { q: '이 워크플로 빌더 중 NVIDIA GPU 없이 동작하는 것은 무엇입니까?', a: '이 목록을 위해 읽은 페이지는 워크플로 빌더 자체의 GPU 요구 사항을 밝히지 않으며, NodeTool 가이드만 내 기기에서 이미지·영상을 생성하려면 그래픽 카드가 필요하다고 밝히고, GPU 표는 Windows에서 NVIDIA 카드에는 CUDA 빌드를, AMD 카드에는 CPU를 제시합니다. 모델의 속도는 연결하는 Ollama 같은 모델 서버에 달려 있으며 PromptQuorum은 측정하지 않았습니다.' },
       { q: '이 빌더 중 무료이면서 오픈소스인 것은 무엇입니까?', a: '제작사가 밝힌 대로 라이선스는 AGPL-3.0(NodeTool), MIT(Langflow), GPL-3.0 이상(Dagu), Apache 2.0(Kestra), 커뮤니티 에디션의 MIT(Activepieces), Sustainable Use License의 fair-code(n8n), 추가 조건이 붙은 Apache 2.0(Dify), 소스 공개형 FSL-1.1-MIT(Loors)입니다. NodeTool, Langflow, Loors는 무료로, 나머지 다섯은 프리미엄으로 분류되어 있습니다. 라이선스에 관한 자세한 내용은 [오픈소스 목록](/power-local-llm/best-local-ai-workflow-builders-open-source)에서 다룹니다.' },
-      { q: 'Windows에서 Docker에 메모리를 얼마나 줘야 합니까?', a: '제작사의 안내를 따르십시오. Dify 가이드는 Docker Desktop 가상 머신에 최소 가상 CPU 2개와 8 GiB를, Activepieces는 최소 2 vCPU와 4 GB RAM을 요구합니다. 같은 PC에서 Ollama가 제공하는 모델에는 별도의 메모리가 필요하며 그 양은 모델에 따라 다릅니다.' },
+      { q: 'Windows에서 Docker에 메모리를 얼마나 줘야 합니까?', a: '제작사의 안내를 따르십시오. Dify 가이드는 최소 CPU 코어 2개와 RAM 4 GiB를, Activepieces는 최소 2 vCPU와 4 GB RAM을 요구합니다. 같은 PC에서 Ollama가 제공하는 모델에는 별도의 메모리가 필요하며 그 양은 모델에 따라 다릅니다.' },
       { q: 'n8n에는 Windows 설치 프로그램이 있습니까?', a: '이 목록을 위해 읽은 페이지는 Windows에서의 n8n을 Docker Desktop을 통한 방식으로 설명하며, npm 가이드는 3.0 이후 버전이 npm에 게시되지 않는다고 밝힙니다. 방법은 바뀔 수 있으므로 제작사의 설치 페이지에서 현재 방법을 확인하십시오.' },
       { q: 'PromptQuorum은 이 링크로 수익을 얻습니까?', a: '작성 시점에 PromptQuorum은 이 페이지의 앱들과 제휴 관계가 없으며, 여기 있는 어떤 링크도 수수료를 발생시키지 않습니다.' },
     ],
@@ -156,7 +156,7 @@ export const copy: ListCopy = {
     title: '출처',
     items: [
       '각 앱의 공식 웹사이트, README, 문서(추천 항목과 PromptQuorum 리뷰에서 링크).',
-      '추천과 실수 항목에서 인용한 1차 페이지: [NodeTool README](https://github.com/nodetool-ai/nodetool)와 [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [Dagu README](https://github.com/dagucloud/dagu)와 [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models), [Langflow 설치 가이드](https://docs.langflow.org/get-started-installation)와 [Ollama 문서](https://docs.langflow.org/bundles-ollama), [Loors 사이트](https://loors.dev), [Kestra README](https://github.com/kestra-io/kestra)와 [Windows 가이드](https://kestra.io/docs/installation/windows), [n8n README](https://github.com/n8n-io/n8n), [n8n Docker 가이드](https://docs.n8n.io/hosting/installation/docker/), [npm 가이드](https://docs.n8n.io/hosting/installation/npm/), [Ollama 자격 증명 페이지](https://docs.n8n.io/integrations/builtin/credentials/ollama/), [Dify README](https://github.com/langgenius/dify), [Dify Docker Compose 가이드](https://docs.dify.ai/en/self-host/quick-start/docker-compose)와 [Ollama 플러그인](https://marketplace.dify.ai/plugin/langgenius/ollama), [Activepieces README](https://github.com/activepieces/activepieces), [Docker Compose 가이드](https://www.activepieces.com/docs/install/options/docker-compose), [AI 제공자 가이드](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers).',
+      '추천과 실수 항목에서 인용한 1차 페이지: [NodeTool README](https://github.com/nodetool-ai/nodetool)와 [설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md), [고급 설치 가이드](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md), [Dagu README](https://github.com/dagucloud/dagu), [Local Models 페이지](https://docs.dagu.sh/step-types/llm/local-models), [Web UI 가이드](https://docs.dagu.sh/overview/web-ui), [Langflow 설치 가이드](https://docs.langflow.org/get-started-installation)와 [Ollama 문서](https://docs.langflow.org/bundles-ollama), [Loors 사이트](https://loors.dev), [Kestra README](https://github.com/kestra-io/kestra)와 [Windows 가이드](https://kestra.io/docs/installation/windows), [n8n README](https://github.com/n8n-io/n8n), [n8n Docker 가이드](https://docs.n8n.io/hosting/installation/docker/), [npm 가이드](https://docs.n8n.io/hosting/installation/npm/), [Ollama 자격 증명 페이지](https://docs.n8n.io/integrations/builtin/credentials/ollama/), [Dify README](https://github.com/langgenius/dify), [Dify Docker Compose 가이드](https://docs.dify.ai/en/self-host/quick-start/docker-compose)와 [Ollama 플러그인](https://marketplace.dify.ai/plugin/langgenius/ollama), [Activepieces README](https://github.com/activepieces/activepieces), [Docker Compose 가이드](https://www.activepieces.com/docs/install/options/docker-compose), [AI 제공자 가이드](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers).',
       '[PromptQuorum 로컬 AI 앱 디렉터리](/directory): 이 페이지가 읽는 기록.',
     ],
   },

@@ -31,8 +31,8 @@ export const app: ToolRecord = {
   installEffort: 'installer',
   installEvidence: 'baocut.com and GitHub release v3.24.3 build 116: macOS Apple silicon DMG/ZIP (signed, notarised); Windows x64 setup.exe/ZIP in CPU, CUDA and Vulkan builds (unsigned). Checked 2026-12-25 (not downloaded).',
   compare: { speakerLabels: true, cpuUsable: true, voiceCloning: true, timeline: true, captions: true, voiceover: true, mcp: true },
-  lastUpstreamUpdate: '2026-12-21',
-  lastUpstreamUpdateSource: 'https://github.com/jimliu/baocut/commits/main',
+  lastUpstreamUpdate: '2026-12-26', // GitHub API read 2026-12-26: release baocut-v3.24.4-build.117 published 2026-12-26T08:01Z; last commit on main 2026-12-26T08:22Z; baocut.com shows v3.24.4 build 117
+  lastUpstreamUpdateSource: 'https://github.com/jimliu/baocut/releases/tag/baocut-v3.24.4-build.117',
   pqReview: { date: '2026-12-25', version: '3.24.3', versionSourceUrl: 'https://github.com/jimliu/baocut/releases/tag/baocut-v3.24.3-build.116' },
   tagline: {
     en: 'Video editor that AI agents operate, with local transcription and voices; the agent itself is external',

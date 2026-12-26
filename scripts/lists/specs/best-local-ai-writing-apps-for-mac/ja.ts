@@ -59,7 +59,7 @@ export const copy: ListCopy = {
       role: '他のMacアプリでも使える無料の入力補完',
       bestFor: 'macOS 14以降の無料の入力補完',
       why: '**Cotabbyは、入力中のアプリで次の単語をゴーストテキストとして提案する、無料のオープンソースのMacアプリです。**[開発元のサイト](https://cotabby.app)には、Apple siliconを推奨するmacOS 14以降、DMGまたはHomebrewでのインストール、macOS 26のApple Intelligenceまたはダウンロードしたローカルモデル、AGPL-3.0ライセンスと記載があります。[README](https://github.com/FuJacob/cotabby)には、ローカルのOllamaなどのエンドポイントを指定できるOpenAI互換の任意のエンジンも書かれています。',
-      skip: '書き終えた文章を校正・書き換えしたい場合は見送ってください。入力中の文を補完するアプリだからです。[開発元のサイト](https://cotabby.app)にはアクセシビリティ、入力監視、画面収録の権限が挙げられ、画面収録は文脈のために入力欄の周囲のスクリーンショットを読むと書かれています。また、Cotabbyはパスワード欄とターミナルでは動作しないとも書かれています。',
+      skip: '書き終えた文章を校正・書き換えしたい場合は見送ってください。入力中の文を補完するアプリだからです。[開発元のサイト](https://cotabby.app)にはアクセシビリティ、入力監視、画面収録の権限が挙げられ、画面収録は文脈のために入力欄の周囲のスクリーンショットを読むと書かれています。また、Cotabbyはパスワード欄とターミナルでは動作しないとも書かれています。 安定版を求める場合も見送ってください。[リリースページ](https://github.com/FuJacob/cotabby/releases)のリリースはすべてベータと表記されており、最新はv0.7.0-betaです。',
     },
     {
       slug: 'pretype',
@@ -101,7 +101,7 @@ export const copy: ListCopy = {
       role: '両方のチップのMacインストーラーがある、小説執筆の無料アプリ',
       bestFor: '中国語または英語の長編小説',
       why: '**Pagekinは、好きなモデルで長編小説を章ごとに計画し下書きする、無料のデスクトップアプリです。**[開発元のサイト](https://www.orz.md/ai-novel-writer)には、登場人物、構成、章の設計図、下書きをローカルのプロジェクトフォルダーに保存すると記載があります。[README](https://github.com/EthanYoQ/Pagekin)には、Apple silicon版とIntel版の別々のMac用DMG、Ollamaとクラウドのプロバイダー、GPL-3.0ライセンスが書かれています。',
-      skip: '他の言語で書く場合や短い文章向けのツールが欲しい場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはMac版が公証されていないため、macOSのGatekeeperにブロックされる場合があるとも書かれています。',
+      skip: '他の言語で書く場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはMac版が公証されていないため、macOSのGatekeeperにブロックされる場合があるとも書かれています。',
     },
   ],
   table: {

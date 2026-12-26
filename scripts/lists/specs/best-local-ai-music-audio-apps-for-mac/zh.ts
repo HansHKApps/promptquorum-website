@@ -60,7 +60,7 @@ export const copy: ListCopy = {
       role: '免费的 Mac 专用工作室，带音乐和人声分离',
       bestFor: '音乐加人声工具，仅限 Mac',
       why: '**AudioSmith 是一款只面向 Apple silicon Mac 的免费开源工作室，可用 ACE-Step 1.5 作曲，并把人声从音乐中分离出来。** [开发者网站](https://actnow.dev/audiosmith)列出 M1 或更新芯片上的 macOS 15 或更高版本，并说每个模型都在 Mac 的 GPU 上运行，下载后可离线使用；[README](https://github.com/hehehai/AudioSmith) 提到人声分离使用 HTDemucs，并说发布版使用 Developer ID 签名并经过公证。',
-      skip: '如果你只需要音乐，请跳过，因为语音生成、声音克隆、配音和转写也是应用的一部分；如果你的 Mac 是 Intel 机型或运行 macOS 14 及更早版本，也请跳过。README 说明 AGPL-3.0 许可证适用于应用本身，模型权重保留各自的许可证（其中一个仅限非商业），应用每天会向开发者网站检查一次更新。',
+      skip: '如果你只需要音乐，请跳过，因为语音生成、声音克隆、配音和转写也是应用的一部分；如果你的 Mac 是 Intel 机型或运行 macOS 14 及更早版本，也请跳过。README 说明 AGPL-3.0 许可证适用于应用本身，模型权重保留各自的许可证（其中一个仅限非商业），应用每天会向开发者网站检查一次更新。开发者网站要求先注册免费账号才能下载，GitHub 发布页则不需要。',
     },
     {
       slug: 'ultimate-vocal-remover',

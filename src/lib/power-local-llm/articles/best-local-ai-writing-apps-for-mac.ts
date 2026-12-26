@@ -562,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabby is a free, open-source Mac app that suggests the next words as ghost text in the app you are typing in.** [The maker’s site](https://cotabby.app) names macOS 14 or later with Apple silicon recommended, a DMG or Homebrew install, Apple Intelligence on macOS 26 or a downloaded local model, and an AGPL-3.0 licence; the [README](https://github.com/FuJacob/cotabby) adds an optional OpenAI-compatible engine that you point at an endpoint such as a local Ollama.`,
           `${factsLine('cotabby', 'en', LABELS.en)}`,
-          `Skip it if you want to proofread or rewrite finished text, because it completes what you are typing. [The maker’s site](https://cotabby.app) lists Accessibility, Input Monitoring and Screen Recording access and says Screen Recording reads a screenshot around the field for context. It also says Cotabby stays out of password fields and terminals.`,
+          `Skip it if you want to proofread or rewrite finished text, because it completes what you are typing. [The maker’s site](https://cotabby.app) lists Accessibility, Input Monitoring and Screen Recording access and says Screen Recording reads a screenshot around the field for context. It also says Cotabby stays out of password fields and terminals. Skip it too if you want a stable release: every release on its [releases page](https://github.com/FuJacob/cotabby/releases) is tagged beta, and the newest is v0.7.0-beta.`,
         ],
       },
       pick_pretype: {
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin is a free desktop app for planning and drafting long novels chapter by chapter with a model you choose.** [The maker’s site](https://www.orz.md/ai-novel-writer) describes characters, outlines, chapter blueprints and drafts kept in a local project folder, and the [README](https://github.com/EthanYoQ/Pagekin) offers separate Mac DMGs for Apple silicon and Intel, names Ollama and cloud providers and a GPL-3.0 licence.`,
           `${factsLine('pagekin', 'en', LABELS.en)}`,
-          `Skip it if you write in another language or want a tool for short texts: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Mac build is not notarized, so macOS Gatekeeper may block it.`,
+          `Skip it if you write in another language: [the data FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) says a book can be written in Chinese or English. The README also says the Mac build is not notarized, so macOS Gatekeeper may block it.`,
         ],
       },
       picksTable: {
@@ -840,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabby ist eine kostenlose Open-Source-Mac-App, die die nächsten Wörter als Geistertext in der App vorschlägt, in der Sie gerade tippen.** Die [Website des Herstellers](https://cotabby.app) nennt macOS 14 oder neuer mit empfohlenem Apple Silicon, eine Installation per DMG oder Homebrew, Apple Intelligence unter macOS 26 oder ein heruntergeladenes lokales Modell sowie die Lizenz AGPL-3.0; die [README](https://github.com/FuJacob/cotabby) ergänzt eine optionale OpenAI-kompatible Engine, die Sie auf einen Endpunkt wie ein lokales Ollama richten.`,
           `${factsLine('cotabby', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie fertigen Text korrigieren oder umformulieren möchten, denn die App vervollständigt, was Sie gerade tippen. Die [Website des Herstellers](https://cotabby.app) nennt Zugriff für Bedienungshilfen, Eingabeüberwachung und Bildschirmaufnahme und sagt, dass die Bildschirmaufnahme einen Screenshot rund um das Feld als Kontext liest. Sie sagt außerdem, dass Cotabby Passwortfelder und Terminals auslässt.`,
+          `Verzichten Sie darauf, wenn Sie fertigen Text korrigieren oder umformulieren möchten, denn die App vervollständigt, was Sie gerade tippen. Die [Website des Herstellers](https://cotabby.app) nennt Zugriff für Bedienungshilfen, Eingabeüberwachung und Bildschirmaufnahme und sagt, dass die Bildschirmaufnahme einen Screenshot rund um das Feld als Kontext liest. Sie sagt außerdem, dass Cotabby Passwortfelder und Terminals auslässt. Verzichten Sie auch darauf, wenn Sie eine stabile Version möchten: Jede Version auf der [Releases-Seite](https://github.com/FuJacob/cotabby/releases) ist als Beta gekennzeichnet, die neueste ist v0.7.0-beta.`,
         ],
       },
       pick_pretype: {
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin ist eine kostenlose Desktop-App, mit der Sie lange Romane Kapitel für Kapitel mit einem Modell Ihrer Wahl planen und entwerfen.** Die [Website des Herstellers](https://www.orz.md/ai-novel-writer) beschreibt Figuren, Gliederungen, Kapitelplanungen und Entwürfe in einem lokalen Projektordner, und die [README](https://github.com/EthanYoQ/Pagekin) bietet getrennte Mac-DMGs für Apple Silicon und Intel, nennt Ollama und Cloud-Anbieter sowie die Lizenz GPL-3.0.`,
           `${factsLine('pagekin', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben oder ein Werkzeug für kurze Texte suchen: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist die Mac-Version außerdem nicht notarisiert, sodass der macOS-Gatekeeper sie blockieren kann.`,
+          `Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist die Mac-Version außerdem nicht notarisiert, sodass der macOS-Gatekeeper sie blockieren kann.`,
         ],
       },
       picksTable: {
@@ -1118,7 +1118,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabby est une application Mac gratuite et open source qui propose les mots suivants en texte fantôme dans l’application où vous tapez.** [Le site du fabricant](https://cotabby.app) indique macOS 14 ou plus avec Apple silicon recommandé, une installation par DMG ou Homebrew, Apple Intelligence sous macOS 26 ou un modèle local téléchargé, et la licence AGPL-3.0 ; le [README](https://github.com/FuJacob/cotabby) ajoute un moteur optionnel compatible OpenAI que vous dirigez vers un point d’accès comme un Ollama local.`,
           `${factsLine('cotabby', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous voulez corriger ou reformuler un texte déjà écrit, car elle complète ce que vous tapez. [Le site du fabricant](https://cotabby.app) liste les accès Accessibilité, Surveillance de l’entrée et Enregistrement de l’écran, et précise que l’enregistrement de l’écran lit une capture autour du champ pour le contexte. Il précise aussi que Cotabby ignore les champs de mot de passe et les terminaux.`,
+          `Passez votre chemin si vous voulez corriger ou reformuler un texte déjà écrit, car elle complète ce que vous tapez. [Le site du fabricant](https://cotabby.app) liste les accès Accessibilité, Surveillance de l’entrée et Enregistrement de l’écran, et précise que l’enregistrement de l’écran lit une capture autour du champ pour le contexte. Il précise aussi que Cotabby ignore les champs de mot de passe et les terminaux. Passez aussi votre chemin si vous voulez une version stable : toutes les versions de sa [page des versions](https://github.com/FuJacob/cotabby/releases) sont étiquetées bêta, la plus récente étant v0.7.0-beta.`,
         ],
       },
       pick_pretype: {
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin est une application de bureau gratuite pour planifier et rédiger de longs romans chapitre par chapitre avec un modèle de votre choix.** [Le site du fabricant](https://www.orz.md/ai-novel-writer) décrit personnages, plans, fiches de chapitre et brouillons conservés dans un dossier de projet local, et le [README](https://github.com/EthanYoQ/Pagekin) propose des DMG Mac distincts pour Apple silicon et Intel, cite Ollama et des fournisseurs cloud, et indique la licence GPL-3.0.`,
           `${factsLine('pagekin', 'fr', LABELS.fr)}`,
-          `Passez votre chemin si vous écrivez dans une autre langue ou cherchez un outil pour des textes courts : [la FAQ sur les données](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) indique qu’un livre peut être écrit en chinois ou en anglais. Le README précise aussi que la version Mac n’est pas notarisée, si bien que le Gatekeeper de macOS peut la bloquer.`,
+          `Passez votre chemin si vous écrivez dans une autre langue : [la FAQ sur les données](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) indique qu’un livre peut être écrit en chinois ou en anglais. Le README précise aussi que la version Mac n’est pas notarisée, si bien que le Gatekeeper de macOS peut la bloquer.`,
         ],
       },
       picksTable: {
@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabbyは、入力中のアプリで次の単語をゴーストテキストとして提案する、無料のオープンソースのMacアプリです。**[開発元のサイト](https://cotabby.app)には、Apple siliconを推奨するmacOS 14以降、DMGまたはHomebrewでのインストール、macOS 26のApple Intelligenceまたはダウンロードしたローカルモデル、AGPL-3.0ライセンスと記載があります。[README](https://github.com/FuJacob/cotabby)には、ローカルのOllamaなどのエンドポイントを指定できるOpenAI互換の任意のエンジンも書かれています。`,
           `${factsLine('cotabby', 'ja', LABELS.ja)}`,
-          `書き終えた文章を校正・書き換えしたい場合は見送ってください。入力中の文を補完するアプリだからです。[開発元のサイト](https://cotabby.app)にはアクセシビリティ、入力監視、画面収録の権限が挙げられ、画面収録は文脈のために入力欄の周囲のスクリーンショットを読むと書かれています。また、Cotabbyはパスワード欄とターミナルでは動作しないとも書かれています。`,
+          `書き終えた文章を校正・書き換えしたい場合は見送ってください。入力中の文を補完するアプリだからです。[開発元のサイト](https://cotabby.app)にはアクセシビリティ、入力監視、画面収録の権限が挙げられ、画面収録は文脈のために入力欄の周囲のスクリーンショットを読むと書かれています。また、Cotabbyはパスワード欄とターミナルでは動作しないとも書かれています。 安定版を求める場合も見送ってください。[リリースページ](https://github.com/FuJacob/cotabby/releases)のリリースはすべてベータと表記されており、最新はv0.7.0-betaです。`,
         ],
       },
       pick_pretype: {
@@ -1450,7 +1450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekinは、好きなモデルで長編小説を章ごとに計画し下書きする、無料のデスクトップアプリです。**[開発元のサイト](https://www.orz.md/ai-novel-writer)には、登場人物、構成、章の設計図、下書きをローカルのプロジェクトフォルダーに保存すると記載があります。[README](https://github.com/EthanYoQ/Pagekin)には、Apple silicon版とIntel版の別々のMac用DMG、Ollamaとクラウドのプロバイダー、GPL-3.0ライセンスが書かれています。`,
           `${factsLine('pagekin', 'ja', LABELS.ja)}`,
-          `他の言語で書く場合や短い文章向けのツールが欲しい場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはMac版が公証されていないため、macOSのGatekeeperにブロックされる場合があるとも書かれています。`,
+          `他の言語で書く場合は見送ってください。[データのFAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)には、本は中国語または英語で書けると書かれています。READMEにはMac版が公証されていないため、macOSのGatekeeperにブロックされる場合があるとも書かれています。`,
         ],
       },
       picksTable: {
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabby 是一款免费的开源 Mac 应用，在你输入的应用里以灰色幽灵文字提示后面的词。**[厂商网站](https://cotabby.app)写明：需要 macOS 14 或更高，推荐 Apple silicon，用 DMG 或 Homebrew 安装，macOS 26 上可用 Apple Intelligence 或下载的本地模型，许可证为 AGPL-3.0；[README](https://github.com/FuJacob/cotabby) 还提到一个可选的 OpenAI 兼容引擎，可指向本地 Ollama 之类的端点。`,
           `${factsLine('cotabby', 'zh', LABELS.zh)}`,
-          `想校对或改写已写好的文字就跳过它，因为它补全的是你正在输入的内容。[厂商网站](https://cotabby.app)列出了辅助功能、输入监控和屏幕录制权限，并说明屏幕录制会读取输入框周围的截图作为上下文。网站还说明 Cotabby 不会在密码框和终端里运行。`,
+          `想校对或改写已写好的文字就跳过它，因为它补全的是你正在输入的内容。[厂商网站](https://cotabby.app)列出了辅助功能、输入监控和屏幕录制权限，并说明屏幕录制会读取输入框周围的截图作为上下文。网站还说明 Cotabby 不会在密码框和终端里运行。 如果你想要稳定版，也请跳过：[发布页面](https://github.com/FuJacob/cotabby/releases)上的所有版本都标记为 beta，最新的是 v0.7.0-beta。`,
         ],
       },
       pick_pretype: {
@@ -1728,7 +1728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin 是一款免费桌面应用，用你选的模型逐章规划和起草长篇小说。**[厂商网站](https://www.orz.md/ai-novel-writer)介绍了保存在本地项目文件夹里的人物、大纲、章节蓝图和草稿；[README](https://github.com/EthanYoQ/Pagekin) 提供分别针对 Apple silicon 和 Intel 的 Mac DMG，提到 Ollama 和云端提供商，并写明 GPL-3.0 许可证。`,
           `${factsLine('pagekin', 'zh', LABELS.zh)}`,
-          `如果你用其他语言写作，或想要处理短文本的工具，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Mac 版未经公证，所以 macOS 的 Gatekeeper 可能会拦截。`,
+          `如果你用其他语言写作，就跳过它：[数据常见问题](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)说明一本书可以用中文或英文写作。README 还说明 Mac 版未经公证，所以 macOS 的 Gatekeeper 可能会拦截。`,
         ],
       },
       picksTable: {
@@ -1952,7 +1952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabby es una app gratuita y de código abierto para Mac que sugiere las siguientes palabras como texto fantasma en la app donde escribes.** [El sitio del fabricante](https://cotabby.app) indica macOS 14 o posterior con Apple silicon recomendado, una instalación con DMG o Homebrew, Apple Intelligence en macOS 26 o un modelo local descargado, y la licencia AGPL-3.0; el [README](https://github.com/FuJacob/cotabby) añade un motor opcional compatible con OpenAI que apuntas a un endpoint como un Ollama local.`,
           `${factsLine('cotabby', 'es', LABELS.es)}`,
-          `Descártala si quieres corregir o reescribir un texto ya terminado, porque completa lo que estás escribiendo. [El sitio del fabricante](https://cotabby.app) enumera los accesos de Accesibilidad, Supervisión de entrada y Grabación de pantalla, y dice que la Grabación de pantalla lee una captura alrededor del campo como contexto. También dice que Cotabby se mantiene fuera de los campos de contraseña y las terminales.`,
+          `Descártala si quieres corregir o reescribir un texto ya terminado, porque completa lo que estás escribiendo. [El sitio del fabricante](https://cotabby.app) enumera los accesos de Accesibilidad, Supervisión de entrada y Grabación de pantalla, y dice que la Grabación de pantalla lee una captura alrededor del campo como contexto. También dice que Cotabby se mantiene fuera de los campos de contraseña y las terminales. Descártala también si quieres una versión estable: todas las versiones de su [página de lanzamientos](https://github.com/FuJacob/cotabby/releases) están marcadas como beta, y la más reciente es v0.7.0-beta.`,
         ],
       },
       pick_pretype: {
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin es una app de escritorio gratuita para planificar y redactar novelas largas capítulo a capítulo con un modelo que tú eliges.** [El sitio del fabricante](https://www.orz.md/ai-novel-writer) describe personajes, esquemas, planes de capítulo y borradores guardados en una carpeta de proyecto local, y el [README](https://github.com/EthanYoQ/Pagekin) ofrece DMG de Mac separados para Apple silicon e Intel, menciona Ollama y proveedores en la nube e indica la licencia GPL-3.0.`,
           `${factsLine('pagekin', 'es', LABELS.es)}`,
-          `Descártala si escribes en otro idioma o buscas una herramienta para textos cortos: [las preguntas frecuentes sobre datos](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) dicen que un libro puede escribirse en chino o inglés. El README también dice que la versión para Mac no está notarizada, por lo que el Gatekeeper de macOS puede bloquearla.`,
+          `Descártala si escribes en otro idioma: [las preguntas frecuentes sobre datos](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) dicen que un libro puede escribirse en chino o inglés. El README también dice que la versión para Mac no está notarizada, por lo que el Gatekeeper de macOS puede bloquearla.`,
         ],
       },
       picksTable: {
@@ -2230,7 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Cotabby é um app gratuito e de código aberto para Mac que sugere as próximas palavras como texto fantasma no app em que você está digitando.** [O site do fabricante](https://cotabby.app) indica macOS 14 ou posterior com Apple silicon recomendado, instalação por DMG ou Homebrew, Apple Intelligence no macOS 26 ou um modelo local baixado, e a licença AGPL-3.0; o [README](https://github.com/FuJacob/cotabby) acrescenta um mecanismo opcional compatível com OpenAI que você aponta para um endpoint como um Ollama local.`,
           `${factsLine('cotabby', 'pt', LABELS.pt)}`,
-          `Pule se você quer revisar ou reescrever um texto já pronto, porque ele completa o que você está digitando. [O site do fabricante](https://cotabby.app) lista os acessos de Acessibilidade, Monitoramento de Entrada e Gravação de Tela, e diz que a Gravação de Tela lê uma captura ao redor do campo como contexto. Também diz que o Cotabby fica fora de campos de senha e terminais.`,
+          `Pule se você quer revisar ou reescrever um texto já pronto, porque ele completa o que você está digitando. [O site do fabricante](https://cotabby.app) lista os acessos de Acessibilidade, Monitoramento de Entrada e Gravação de Tela, e diz que a Gravação de Tela lê uma captura ao redor do campo como contexto. Também diz que o Cotabby fica fora de campos de senha e terminais. Pule também se você quer uma versão estável: todas as versões da sua [página de lançamentos](https://github.com/FuJacob/cotabby/releases) estão marcadas como beta, e a mais recente é a v0.7.0-beta.`,
         ],
       },
       pick_pretype: {
@@ -2284,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Pagekin é um app de desktop gratuito para planejar e redigir romances longos, capítulo por capítulo, com um modelo de sua escolha.** [O site do fabricante](https://www.orz.md/ai-novel-writer) descreve personagens, esboços, roteiros de capítulo e rascunhos guardados em uma pasta de projeto local, e o [README](https://github.com/EthanYoQ/Pagekin) oferece DMGs de Mac separados para Apple silicon e Intel, cita Ollama e provedores na nuvem e indica a licença GPL-3.0.`,
           `${factsLine('pagekin', 'pt', LABELS.pt)}`,
-          `Pule se você escreve em outro idioma ou quer uma ferramenta para textos curtos: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou inglês. O README também diz que a versão para Mac não é notarizada, então o Gatekeeper do macOS pode bloqueá-la.`,
+          `Pule se você escreve em outro idioma: [o FAQ de dados](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) diz que um livro pode ser escrito em chinês ou inglês. O README também diz que a versão para Mac não é notarizada, então o Gatekeeper do macOS pode bloqueá-la.`,
         ],
       },
       picksTable: {
@@ -2508,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabby تطبيق Mac مجاني ومفتوح المصدر يقترح الكلمات التالية كنص شبحي في التطبيق الذي تكتب فيه.** يذكر [موقع الجهة المطورة](https://cotabby.app) macOS 14 أو أحدث مع توصية بـ Apple silicon، وتثبيتًا عبر DMG أو Homebrew، وApple Intelligence على macOS 26 أو نموذجًا محليًا منزَّلًا، وترخيص AGPL-3.0؛ ويضيف [README](https://github.com/FuJacob/cotabby) محركًا اختياريًا متوافقًا مع OpenAI توجهه إلى نقطة اتصال مثل Ollama محلي.`,
           `${factsLine('cotabby', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا أردت تدقيق نص مكتمل أو إعادة صياغته، لأنه يكمل ما تكتبه الآن. يسرد [موقع الجهة المطورة](https://cotabby.app) أذونات إمكانية الوصول ومراقبة الإدخال وتسجيل الشاشة، ويقول إن تسجيل الشاشة يقرأ لقطة حول الحقل كسياق. ويقول أيضًا إن Cotabby يبتعد عن حقول كلمات المرور والطرفيات.`,
+          `تجاوزه إذا أردت تدقيق نص مكتمل أو إعادة صياغته، لأنه يكمل ما تكتبه الآن. يسرد [موقع الجهة المطورة](https://cotabby.app) أذونات إمكانية الوصول ومراقبة الإدخال وتسجيل الشاشة، ويقول إن تسجيل الشاشة يقرأ لقطة حول الحقل كسياق. ويقول أيضًا إن Cotabby يبتعد عن حقول كلمات المرور والطرفيات. تجاوزه أيضًا إذا أردت إصدارًا مستقرًا: جميع الإصدارات في [صفحة الإصدارات](https://github.com/FuJacob/cotabby/releases) موسومة بأنها تجريبية (beta)، وأحدثها v0.7.0-beta.`,
         ],
       },
       pick_pretype: {
@@ -2562,7 +2562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin تطبيق سطح مكتب مجاني للتخطيط للروايات الطويلة وكتابة مسوداتها فصلًا فصلًا بنموذج تختاره.** يصف [موقع الجهة المطورة](https://www.orz.md/ai-novel-writer) الشخصيات والمخططات وخطط الفصول والمسودات المحفوظة في مجلد مشروع محلي، ويقدم [README](https://github.com/EthanYoQ/Pagekin) ملفات DMG منفصلة لـ Apple silicon وIntel، ويذكر Ollama ومزودين سحابيين وترخيص GPL-3.0.`,
           `${factsLine('pagekin', 'ar', LABELS.ar)}`,
-          `تجاوزه إذا كنت تكتب بلغة أخرى أو تريد أداة للنصوص القصيرة: تقول [الأسئلة الشائعة عن البيانات](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) إنه يمكن كتابة الكتاب بالصينية أو الإنجليزية. ويقول README أيضًا إن نسخة Mac غير موثَّقة، لذا قد يحجبها Gatekeeper في macOS.`,
+          `تجاوزه إذا كنت تكتب بلغة أخرى: تقول [الأسئلة الشائعة عن البيانات](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) إنه يمكن كتابة الكتاب بالصينية أو الإنجليزية. ويقول README أيضًا إن نسخة Mac غير موثَّقة، لذا قد يحجبها Gatekeeper في macOS.`,
         ],
       },
       picksTable: {
@@ -2786,7 +2786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Cotabby는 입력 중인 앱에서 다음 단어를 고스트 텍스트로 제안하는 무료 오픈소스 Mac 앱입니다.** [개발사 사이트](https://cotabby.app)에는 Apple silicon을 권장하는 macOS 14 이상, DMG 또는 Homebrew 설치, macOS 26의 Apple Intelligence 또는 내려받은 로컬 모델, AGPL-3.0 라이선스가 적혀 있습니다. [README](https://github.com/FuJacob/cotabby)에는 로컬 Ollama 같은 엔드포인트를 지정하는 선택적 OpenAI 호환 엔진도 나옵니다.`,
           `${factsLine('cotabby', 'ko', LABELS.ko)}`,
-          `이미 쓴 글을 교정하거나 다듬고 싶다면 건너뛰십시오. 입력 중인 문장을 이어 주는 앱이기 때문입니다. [개발사 사이트](https://cotabby.app)는 손쉬운 사용, 입력 모니터링, 화면 기록 권한을 열거하고, 화면 기록은 맥락을 위해 입력란 주변의 스크린샷을 읽는다고 밝힙니다. 또한 Cotabby는 비밀번호 입력란과 터미널에서는 동작하지 않는다고 밝힙니다.`,
+          `이미 쓴 글을 교정하거나 다듬고 싶다면 건너뛰십시오. 입력 중인 문장을 이어 주는 앱이기 때문입니다. [개발사 사이트](https://cotabby.app)는 손쉬운 사용, 입력 모니터링, 화면 기록 권한을 열거하고, 화면 기록은 맥락을 위해 입력란 주변의 스크린샷을 읽는다고 밝힙니다. 또한 Cotabby는 비밀번호 입력란과 터미널에서는 동작하지 않는다고 밝힙니다. 안정 버전을 원한다면 이것도 건너뛰십시오. [릴리스 페이지](https://github.com/FuJacob/cotabby/releases)의 모든 릴리스에 베타 표시가 있으며, 최신은 v0.7.0-beta입니다.`,
         ],
       },
       pick_pretype: {
@@ -2840,7 +2840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Pagekin은 원하는 모델로 장편 소설을 챕터별로 구상하고 초안을 쓰는 무료 데스크톱 앱입니다.** [개발사 사이트](https://www.orz.md/ai-novel-writer)에는 인물, 개요, 챕터 설계, 초안을 로컬 프로젝트 폴더에 보관한다고 나옵니다. [README](https://github.com/EthanYoQ/Pagekin)에는 Apple silicon용과 Intel용 Mac DMG가 따로 있고, Ollama와 클라우드 제공업체, GPL-3.0 라이선스가 적혀 있습니다.`,
           `${factsLine('pagekin', 'ko', LABELS.ko)}`,
-          `다른 언어로 쓰거나 짧은 글용 도구가 필요하다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Mac 빌드가 공증되지 않아 macOS Gatekeeper가 차단할 수 있다고도 밝힙니다.`,
+          `다른 언어로 쓴다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Mac 빌드가 공증되지 않아 macOS Gatekeeper가 차단할 수 있다고도 밝힙니다.`,
         ],
       },
       picksTable: {

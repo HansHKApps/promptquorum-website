@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '8分で読める',
   primaryTerm: 'オープンソースのローカルAIワークフロー作成ツール',
   targetKeywords: ['オープンソース aiワークフロー ツール', 'オープンソース ワークフロー自動化 ローカルllm', 'n8n オープンソース', 'n8n オープンソース 代替', 'セルフホスト ワークフロー自動化 オープンソース', 'mit ライセンス ワークフロー自動化', 'apache 2.0 ワークフロー自動化', 'n8n 代替 オープンソース'],
-  leadAnswerBlock: '**パーミッシブなライセンスならLangflow（MIT）、Kestra（Apache 2.0）、Activepieces（コミュニティ版はMIT）から、コピーレフトでよければNodeTool（AGPL-3.0）、Dagu（GPL-3.0以降）、Windmill（AGPLv3）から始めてください。n8nとDifyは、開発元が別の条件を示しているため入っていません。**',
+  leadAnswerBlock: '**パーミッシブなライセンスならLangflow（MIT）、Kestra（Apache 2.0）、Activepieces（コミュニティ版はMIT）から、コピーレフトでよければNodeTool（AGPL-3.0）、Dagu（GPL-3.0以降）、Windmill（AGPLv3、ただし再販には商用ライセンスが必要）から始めてください。n8nとDifyは、開発元が別の条件を示しているため入っていません。**',
   quickAnswer: {
     question: '最も使いやすいオープンソースのローカルAIワークフロー作成ツールはどれですか。',
     answer: '必要なライセンスで変わります。Langflow、Kestra、Activepieces（コミュニティ版）、Sim、Self-hosted AI Starter KitはMITまたはApache 2.0で、NodeTool、Dagu、WindmillはAGPLまたはGPLのコピーレフトです。',
@@ -24,11 +24,11 @@ export const copy: ListCopy = {
   tldr: {
     title: '重要ポイント',
     one: '開発元がオープンソースのライセンスと、自分で動かすモデルを使う方法を示している8本のワークフロー作成ツールを、ライセンスの種類、エンタープライズ部分、価格とともに、開発元のページとアプリ記録から取って整理しています。',
-    plain: 'ここでのオープンソースは[オープンソースの定義（Open Source Definition）](https://opensource.org/osd)に従います。これは、自由な再配布やソースコードの同梱などを求めています。商用利用やホスティングを制限するライセンス（フェアコードやソース公開型など）は数えません。「ローカル」とは、ツールを自分のマシンで動かし、モデルのステップを同じマシンで動くモデルに向けられるという意味です。多くはハイブリッドでオンラインサービスも呼び出せます。',
+    plain: 'ここでのオープンソースは[オープンソースの定義（Open Source Definition）](https://opensource.org/osd)に従います。これは、自由な再配布やソースコードの同梱などを求めています。商用利用やホスティングを制限するライセンス（フェアコードやソース公開型など）は数えませんが、WindmillはREADMEがオープンソース版のビルドにAGPLv3を挙げる一方で、Community Editionの再販やマネージドサービスとしての提供を制限しているため、その旨を添えて載せています。「ローカル」とは、ツールを自分のマシンで動かし、モデルのステップを同じマシンで動くモデルに向けられるという意味です。多くはハイブリッドでオンラインサービスも呼び出せます。',
     items: [
       'パーミッシブなライセンス（MIT、Apache 2.0）：{app:langflow}、{app:kestra}、{app:activepieces}、{app:sim}、{app:self-hosted-ai-starter-kit}。',
       'コピーレフトのライセンス（AGPL、GPL）：{app:nodetool}、{app:dagu}、{app:windmill}。',
-      'オープンコア：{app:kestra}、{app:activepieces}、{app:sim}、{app:windmill}は、別の条件のエンタープライズ版またはエンタープライズ機能も挙げています。',
+      'オープンコア：{app:kestra}、{app:activepieces}、{app:sim}、{app:dagu}、{app:windmill}は、別の条件のエンタープライズ版、エンタープライズ機能、またはセルフホスト用ライセンスも挙げています。',
       'リストに入らないもの：{app:n8n}（フェアコード）、{app:dify}（追加条件付きのApache 2.0）、{app:loors}（ソース公開型）。MacとWindowsのリストに載っています。',
     ],
   },
@@ -70,7 +70,7 @@ export const copy: ListCopy = {
       role: 'インストーラーがあるAGPL-3.0のデスクトップスタジオ',
       bestFor: 'ノードワークフローを使うオープンソースのデスクトップアプリ',
       why: '**NodeToolはノードベースのAIワークフローを作る無料のオープンソースのデスクトップアプリで、ライセンスはAGPL-3.0です。**[README](https://github.com/nodetool-ai/nodetool)はmacOS、Windows、LinuxとAGPL-3.0を挙げ、[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)はmacOSとWindows向けのインストーラーと、ポート7777のローカルサーバーを記載しています。',
-      skip: 'コピーレフトのライセンスを受け入れられない場合は向きません。AGPL-3.0は改変版を他者に提供する際の条件を定めているため、製品を作る前に条項を読んでください。インストールガイドは、一部のエンジンにNVIDIA GPUが必要だとも述べています。',
+      skip: 'コピーレフトのライセンスを受け入れられない場合は向きません。AGPL-3.0は改変版を他者に提供する際の条件を定めているため、製品を作る前に条項を読んでください。[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)は、ご自身のマシンでの画像・動画生成にはグラフィックスカードが必要だとも述べ、[詳細インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)はWindowsでNVIDIAカードにはCUDAビルド、AMDカードにはCPUを挙げています。',
     },
     {
       slug: 'sim',
@@ -84,13 +84,13 @@ export const copy: ListCopy = {
       role: '1つのプログラムで動くGPL-3.0以降のワークフローエンジン',
       bestFor: '1つのプログラムで動かすYAMLワークフロー',
       why: '**DaguはYAMLでワークフローを書き、実行の様子をWeb UIで確認できるワークフローエンジンで、ライセンスはGPL-3.0以降です。**[README](https://github.com/dagucloud/dagu)はGPL-3.0以降を挙げ、Linux、macOS、Windowsを記載しており、[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)は、チャットのステップが既定で同じマシン上のOllamaサーバーを向くと説明しています。',
-      skip: 'ドラッグ＆ドロップのキャンバスが欲しい場合や、コピーレフトのライセンスを受け入れられない場合は向きません。READMEはワークフローをYAMLファイルと説明し、GPLは改変版の配布に条件を定めています。同じLocal Modelsのページは、localhostがステップを実行するマシンまたはコンテナを指すと注意しています。',
+      skip: 'YAMLをまったく書かずに作りたい場合や、コピーレフトのライセンスを受け入れられない場合は向きません。READMEはワークフローをYAMLファイルとして説明しており、[Web UIガイド](https://docs.dagu.sh/overview/web-ui)にはキャンバス上でステップを編集することもできると書かれているものの、ワークフローはYAMLファイルとして保存されます。GPLは改変版の配布に条件を定めています。同じLocal Modelsのページは、localhostがステップを実行するマシンまたはコンテナを指すと注意しています。',
     },
     {
       slug: 'windmill',
       role: 'スクリプトをワークフローにするAGPLv3のプラットフォーム',
       bestFor: 'スクリプト、ワークフロー、社内アプリを1つのプラットフォームで',
-      why: '**Windmillはスクリプトをワークフロー、社内アプリ、AIステップにするセルフホスト型のプラットフォームで、READMEはAGPLv3で完全にオープンソースだと述べています。**[README](https://github.com/windmill-labs/windmill)は、APIクライアントとOpenAPI仕様がApache 2.0であり、エンタープライズ機能のフラグなしでビルドしたバイナリがAGPLv3のオープンソースだと補足しています。[AIのドキュメント](https://www.windmill.dev/docs/core_concepts/ai_generation)は、ローカルモデルではCustom AIを選んでOllamaサーバーのURLを入力するよう述べています。',
+      why: '**Windmillはスクリプトをワークフロー、社内アプリ、AIステップにするセルフホスト型のプラットフォームで、READMEはオープンソース版のビルドにAGPLv3を挙げています。**[README](https://github.com/windmill-labs/windmill)は、APIクライアントとOpenAPI仕様がApache 2.0であり、エンタープライズ機能のフラグなしでビルドしたバイナリがAGPLv3のオープンソースだと補足しています。[AIのドキュメント](https://www.windmill.dev/docs/core_concepts/ai_generation)は、ローカルモデルではCustom AIを選んでOllamaサーバーのURLを入力するよう述べています。',
       skip: '動かすものすべてがオープンソースである必要がある場合や、再販を考えている場合は向きません。READMEは、Community Editionを再販したりマネージドサービスとして提供したりするには商用ライセンスが必要だと述べ、Enterprise Edition用のライセンスキーを挙げています。ディレクトリ記録は公式イメージにプロプライエタリなコードが含まれると記し、AIのドキュメントは、ALLOW_PRIVATE_AI_BASE_URLSを設定しない限りプライベートURLやlocalhostのURLは拒否されると述べています。',
     },
     {
@@ -109,16 +109,16 @@ export const copy: ListCopy = {
     title: 'ライセンスの種類、エンタープライズ部分、モデルの動作場所、成熟度で選ぶ',
     items: [
       '**まずライセンスの種類を見ます。**MITとApache 2.0は少ない条件でコードを再利用できるパーミッシブなライセンスで、GPLとAGPLは改変版の配布に条件を定めるコピーレフトのライセンスです。AGPLはその条件を、改変版をネットワーク越しに提供する場合にも広げています。',
-      '**オープンソースでない部分を確認します。**KestraのREADMEはEnterprise Editionを挙げ、ActivepiecesのREADMEはエンタープライズ機能を商用ライセンスの下に置き、SimのREADMEはエンタープライズ用フォルダを別のライセンスの下に置き、WindmillのREADMEはEnterprise Edition用のライセンスキーを挙げています。つまり、オープンソースが及ぶのはコミュニティ版のビルドだけです。',
+      '**オープンソースでない部分を確認します。**KestraのREADMEはEnterprise Editionを挙げ、ActivepiecesのREADMEはエンタープライズ機能を商用ライセンスの下に置き、SimのREADMEはエンタープライズ用フォルダを別のライセンスの下に置き、DaguのREADMEはDagu ConsoleにSSO、RBAC、監査ログ、インシデント向けSaaS連携、モニタリングを加えるセルフホスト用ライセンスを説明し、WindmillのREADMEはEnterprise Edition用のライセンスキーを挙げています。つまり、オープンソースが及ぶのはコミュニティ版のビルドだけです。',
       '**ツールが入っていない理由を読みます。**n8nのREADMEはライセンスをフェアコードとし、DifyのREADMEは追加条件付きのApache 2.0とし、Loorsのサイトはソース公開型のFSL-1.1-MITとしています。このリストはこれらをオープンソースに数えず、[Mac向け](/power-local-llm/best-local-ai-workflow-builders-for-mac)と[Windows向け](/power-local-llm/best-local-ai-workflow-builders-for-windows)のリストに載せています。',
-      '**オープンソースの定義を物差しにします。**[オープンソースの定義（Open Source Definition）](https://opensource.org/osd)は、自由な再配布、ソースコードの同梱、利用分野による差別の禁止などの基準を挙げています。商用利用を制限するライセンスは、これに当てはまりません。一般的な情報であり、法的助言ではありません。',
+      '**オープンソースの定義を物差しにします。**[オープンソースの定義（Open Source Definition）](https://opensource.org/osd)は、自由な再配布、ソースコードの同梱、利用分野による差別の禁止などの基準を挙げています。商用利用を制限するライセンスは、これに当てはまりません。Windmillは一部しか当てはまりません。READMEはenterpriseフラグなしでビルドしたバイナリにAGPLv3を挙げる一方、Community Editionの販売、再販、マネージドサービスとしての提供には商用ライセンスが必要だとしています。一般的な情報であり、法的助言ではありません。',
       '**モデルがどこで動くかを決めます。**ライセンスはコードで何ができるかを定めるもので、データの行き先を定めるものではありません。「動作環境」の列にはローカルまたはハイブリッドが示され、オンラインサービスを呼び出すステップはそこへデータを送ります。',
       '**更新日と成熟度を見ます。**3か月以上更新のないアプリは、ディレクトリのタイルと、推奨ツールの場合はこのページに警告が付きます。Starter KitのREADMEは、このキットが本番環境向けには完全には最適化されていないと述べています。',
     ],
   },
   all: {
     title: 'ディレクトリにあるオープンソースのワークフロー作成アプリ全{N}本',
-    text: 'この表には、ワークフロー・ノードビルダーのカテゴリでPromptQuorumのレビューがあり、記録の価格が無料で、ライセンスが単純なオープンソースであるアプリを載せています。加えて、記録がフリーミアム価格またはエンタープライズ向けの追加部分を示す{app:sim}、{app:dagu}、{app:kestra}、{app:activepieces}、{app:windmill}も含みます。YAMLワークフローでコーディングエージェントを動かす{app:archon}も入っているため、プラットフォーム、動作環境、向いている用途の列で絞り込んでください。画像生成用のノードエディタである{app:comfyui}、n8nを起動する{app:lonelynathan}、記録が追加条件、フェアコード、ソース公開型を示す{app:n8n}、{app:dify}、{app:loors}などは含みません。プラットフォームとライセンスは、PromptQuorumのテストではなく記録によります。表はディレクトリから自動で作られるため、新しいアプリは手作業なしで加わります。',
+    text: 'この表には、ワークフロー・ノードビルダーのカテゴリでPromptQuorumのレビューがあり、記録の価格が無料で、ライセンスが単純なオープンソースであるアプリを載せています。加えて、記録がフリーミアム価格またはエンタープライズ向けの追加部分を示す{app:sim}、{app:dagu}、{app:kestra}、{app:activepieces}、{app:windmill}も含みます。YAMLワークフローでコーディングエージェントを動かす{app:archon}も入っているため、プラットフォーム、動作環境、向いている用途の列で絞り込んでください。画像生成用のノードエディタである{app:comfyui}、n8nを起動する{app:lonelynathan}、記録が追加条件、フェアコード、ソース公開型を示す{app:n8n}、{app:dify}、{app:loors}などは含みません。表には、記録が無料の価格と標準的なオープンソースのライセンス表記を示すアプリと、上で追加として挙げたアプリを載せています。プラットフォームとライセンスは、PromptQuorumのテストではなく記録によります。表はディレクトリから自動で作られるため、新しいアプリは手作業なしで加わります。',
   },
   method: {
     title: '選定方法',
@@ -132,7 +132,7 @@ export const copy: ListCopy = {
     title: 'よくある間違い',
     items: [
       '**「ソース公開型」をオープンソースと同じに扱うこと。**フェアコードやソース公開型のライセンスではコードを読めますが、使い方やホスティングが制限されることがあります。n8nの[README](https://github.com/n8n-io/n8n)は特徴に「Source Available」を挙げてライセンスをフェアコードとし、Loorsの[サイト](https://loors.dev)はライセンスをソース公開型としています。',
-      '**リポジトリ全体がオープンソースだと思い込むこと。**Kestraの[README](https://github.com/kestra-io/kestra)はEnterprise Editionを挙げ、Activepiecesの[README](https://github.com/activepieces/activepieces)はエンタープライズ機能を商用ライセンスの下に置き、Simの[README](https://github.com/simstudioai/sim)はエンタープライズ用フォルダを別のライセンスの下に置き、Windmillの[README](https://github.com/windmill-labs/windmill)はEnterprise Edition用のライセンスキーを挙げています。',
+      '**リポジトリ全体がオープンソースだと思い込むこと。**Kestraの[README](https://github.com/kestra-io/kestra)はEnterprise Editionを挙げ、Activepiecesの[README](https://github.com/activepieces/activepieces)はエンタープライズ機能を商用ライセンスの下に置き、Simの[README](https://github.com/simstudioai/sim)はエンタープライズ用フォルダを別のライセンスの下に置き、Daguの[README](https://github.com/dagucloud/dagu)はDagu ConsoleにSSO、RBAC、監査ログ、インシデント向けSaaS連携、モニタリングを加えるセルフホスト用ライセンスを説明し、Windmillの[README](https://github.com/windmill-labs/windmill)はEnterprise Edition用のライセンスキーを挙げています。',
       '**コピーレフトを見落とすこと。**NodeToolはAGPL-3.0、DaguはGPL-3.0以降、WindmillはAGPLv3で、WindmillのREADMEは、Community Editionを再販したりマネージドサービスとして提供したりするには商用ライセンスが必要だと述べています。改変版を他者に提供するつもりなら、先に条件を読んでください。',
       '**コンテナをlocalhostに向けること。**Dockerの中のlocalhostはコンテナ自身で、あなたのコンピューターではありません。Daguの[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)は、localhostがステップを実行するマシンまたはコンテナを指すと注意し、[Starter KitのREADME](https://github.com/n8n-io/self-hosted-ai-starter-kit)はMacの利用者にOLLAMA_HOSTをhost.docker.internalのポート11434に設定するよう案内しています。',
       '**「ローカル」がフロー全体に及ぶと思い込むこと。**ローカルで動くのはモデルのステップだけかもしれず、メールやチャットツールなどオンラインサービスを呼び出すステップはそこへデータを送ります。フローがマシンの中にとどまると頼る前に、各ステップを確認してください。',
@@ -156,7 +156,7 @@ export const copy: ListCopy = {
     title: '情報源',
     items: [
       '各アプリの公式サイト、README、ドキュメント。各推奨ツールとPromptQuorumのレビューからリンクしています。',
-      '推奨ツールと間違いの項で引用した一次ページ：[Langflowのリポジトリ](https://github.com/langflow-ai/langflow)、[インストールガイド](https://docs.langflow.org/get-started-installation)、[Ollamaのドキュメント](https://docs.langflow.org/bundles-ollama)、[KestraのREADME](https://github.com/kestra-io/kestra)、[Windows向けガイド](https://kestra.io/docs/installation/windows)、[ActivepiecesのREADME](https://github.com/activepieces/activepieces)、[Docker Composeガイド](https://www.activepieces.com/docs/install/options/docker-compose)、[AIプロバイダーのガイド](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)、[NodeToolのREADME](https://github.com/nodetool-ai/nodetool)、[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[SimのREADME](https://github.com/simstudioai/sim)、[セルフホストのガイド](https://docs.sim.ai/self-hosting)、[Dockerガイド](https://docs.sim.ai/self-hosting/docker)、[DaguのREADME](https://github.com/dagucloud/dagu)、[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)、[WindmillのREADME](https://github.com/windmill-labs/windmill)、[AIのドキュメント](https://www.windmill.dev/docs/core_concepts/ai_generation)、[Self-hosted AI Starter KitのREADME](https://github.com/n8n-io/self-hosted-ai-starter-kit)、[n8nのREADME](https://github.com/n8n-io/n8n)、[Loorsのサイト](https://loors.dev)。',
+      '推奨ツールと間違いの項で引用した一次ページ：[Langflowのリポジトリ](https://github.com/langflow-ai/langflow)、[インストールガイド](https://docs.langflow.org/get-started-installation)、[Ollamaのドキュメント](https://docs.langflow.org/bundles-ollama)、[KestraのREADME](https://github.com/kestra-io/kestra)、[Windows向けガイド](https://kestra.io/docs/installation/windows)、[ActivepiecesのREADME](https://github.com/activepieces/activepieces)、[Docker Composeガイド](https://www.activepieces.com/docs/install/options/docker-compose)、[AIプロバイダーのガイド](https://www.activepieces.com/docs/admin-guide/guides/setup-ai-providers)、[NodeToolのREADME](https://github.com/nodetool-ai/nodetool)、[インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/installation.md)、[詳細インストールガイド](https://github.com/nodetool-ai/nodetool/blob/main/docs/advanced-install.md)、[SimのREADME](https://github.com/simstudioai/sim)、[セルフホストのガイド](https://docs.sim.ai/self-hosting)、[Dockerガイド](https://docs.sim.ai/self-hosting/docker)、[DaguのREADME](https://github.com/dagucloud/dagu)、[Local Modelsのページ](https://docs.dagu.sh/step-types/llm/local-models)、[Web UIガイド](https://docs.dagu.sh/overview/web-ui)、[WindmillのREADME](https://github.com/windmill-labs/windmill)、[AIのドキュメント](https://www.windmill.dev/docs/core_concepts/ai_generation)、[Self-hosted AI Starter KitのREADME](https://github.com/n8n-io/self-hosted-ai-starter-kit)、[n8nのREADME](https://github.com/n8n-io/n8n)、[Loorsのサイト](https://loors.dev)。',
       'Open Source Initiativeの[オープンソースの定義](https://opensource.org/osd)。選定方法の項で物差しとして挙げました。',
       '[PromptQuorumのローカルAIアプリディレクトリ](/directory)：このページが読む記録です。',
     ],

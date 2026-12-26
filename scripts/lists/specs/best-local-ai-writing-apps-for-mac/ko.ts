@@ -59,7 +59,7 @@ export const copy: ListCopy = {
       role: '다른 Mac 앱에서도 동작하는 무료 자동완성',
       bestFor: 'macOS 14 이상의 무료 자동완성',
       why: '**Cotabby는 입력 중인 앱에서 다음 단어를 고스트 텍스트로 제안하는 무료 오픈소스 Mac 앱입니다.** [개발사 사이트](https://cotabby.app)에는 Apple silicon을 권장하는 macOS 14 이상, DMG 또는 Homebrew 설치, macOS 26의 Apple Intelligence 또는 내려받은 로컬 모델, AGPL-3.0 라이선스가 적혀 있습니다. [README](https://github.com/FuJacob/cotabby)에는 로컬 Ollama 같은 엔드포인트를 지정하는 선택적 OpenAI 호환 엔진도 나옵니다.',
-      skip: '이미 쓴 글을 교정하거나 다듬고 싶다면 건너뛰십시오. 입력 중인 문장을 이어 주는 앱이기 때문입니다. [개발사 사이트](https://cotabby.app)는 손쉬운 사용, 입력 모니터링, 화면 기록 권한을 열거하고, 화면 기록은 맥락을 위해 입력란 주변의 스크린샷을 읽는다고 밝힙니다. 또한 Cotabby는 비밀번호 입력란과 터미널에서는 동작하지 않는다고 밝힙니다.',
+      skip: '이미 쓴 글을 교정하거나 다듬고 싶다면 건너뛰십시오. 입력 중인 문장을 이어 주는 앱이기 때문입니다. [개발사 사이트](https://cotabby.app)는 손쉬운 사용, 입력 모니터링, 화면 기록 권한을 열거하고, 화면 기록은 맥락을 위해 입력란 주변의 스크린샷을 읽는다고 밝힙니다. 또한 Cotabby는 비밀번호 입력란과 터미널에서는 동작하지 않는다고 밝힙니다. 안정 버전을 원한다면 이것도 건너뛰십시오. [릴리스 페이지](https://github.com/FuJacob/cotabby/releases)의 모든 릴리스에 베타 표시가 있으며, 최신은 v0.7.0-beta입니다.',
     },
     {
       slug: 'pretype',
@@ -101,7 +101,7 @@ export const copy: ListCopy = {
       role: '두 종류 칩용 Mac 설치 파일이 있는 무료 소설 집필 앱',
       bestFor: '중국어 또는 영어 장편 소설',
       why: '**Pagekin은 원하는 모델로 장편 소설을 챕터별로 구상하고 초안을 쓰는 무료 데스크톱 앱입니다.** [개발사 사이트](https://www.orz.md/ai-novel-writer)에는 인물, 개요, 챕터 설계, 초안을 로컬 프로젝트 폴더에 보관한다고 나옵니다. [README](https://github.com/EthanYoQ/Pagekin)에는 Apple silicon용과 Intel용 Mac DMG가 따로 있고, Ollama와 클라우드 제공업체, GPL-3.0 라이선스가 적혀 있습니다.',
-      skip: '다른 언어로 쓰거나 짧은 글용 도구가 필요하다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Mac 빌드가 공증되지 않아 macOS Gatekeeper가 차단할 수 있다고도 밝힙니다.',
+      skip: '다른 언어로 쓴다면 건너뛰십시오. [데이터 FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md)는 책을 중국어 또는 영어로 쓸 수 있다고 밝힙니다. README는 Mac 빌드가 공증되지 않아 macOS Gatekeeper가 차단할 수 있다고도 밝힙니다.',
     },
   ],
   table: {

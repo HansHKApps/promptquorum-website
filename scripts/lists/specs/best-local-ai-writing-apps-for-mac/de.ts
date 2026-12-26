@@ -59,7 +59,7 @@ export const copy: ListCopy = {
       role: 'Kostenlose Autovervollständigung, die in anderen Mac-Apps funktioniert',
       bestFor: 'Kostenlose Autovervollständigung ab macOS 14',
       why: '**Cotabby ist eine kostenlose Open-Source-Mac-App, die die nächsten Wörter als Geistertext in der App vorschlägt, in der Sie gerade tippen.** Die [Website des Herstellers](https://cotabby.app) nennt macOS 14 oder neuer mit empfohlenem Apple Silicon, eine Installation per DMG oder Homebrew, Apple Intelligence unter macOS 26 oder ein heruntergeladenes lokales Modell sowie die Lizenz AGPL-3.0; die [README](https://github.com/FuJacob/cotabby) ergänzt eine optionale OpenAI-kompatible Engine, die Sie auf einen Endpunkt wie ein lokales Ollama richten.',
-      skip: 'Verzichten Sie darauf, wenn Sie fertigen Text korrigieren oder umformulieren möchten, denn die App vervollständigt, was Sie gerade tippen. Die [Website des Herstellers](https://cotabby.app) nennt Zugriff für Bedienungshilfen, Eingabeüberwachung und Bildschirmaufnahme und sagt, dass die Bildschirmaufnahme einen Screenshot rund um das Feld als Kontext liest. Sie sagt außerdem, dass Cotabby Passwortfelder und Terminals auslässt.',
+      skip: 'Verzichten Sie darauf, wenn Sie fertigen Text korrigieren oder umformulieren möchten, denn die App vervollständigt, was Sie gerade tippen. Die [Website des Herstellers](https://cotabby.app) nennt Zugriff für Bedienungshilfen, Eingabeüberwachung und Bildschirmaufnahme und sagt, dass die Bildschirmaufnahme einen Screenshot rund um das Feld als Kontext liest. Sie sagt außerdem, dass Cotabby Passwortfelder und Terminals auslässt. Verzichten Sie auch darauf, wenn Sie eine stabile Version möchten: Jede Version auf der [Releases-Seite](https://github.com/FuJacob/cotabby/releases) ist als Beta gekennzeichnet, die neueste ist v0.7.0-beta.',
     },
     {
       slug: 'pretype',
@@ -101,7 +101,7 @@ export const copy: ListCopy = {
       role: 'Kostenlose Roman-Schreib-App mit Mac-Installern für beide Chips',
       bestFor: 'Lange Romane auf Chinesisch oder Englisch',
       why: '**Pagekin ist eine kostenlose Desktop-App, mit der Sie lange Romane Kapitel für Kapitel mit einem Modell Ihrer Wahl planen und entwerfen.** Die [Website des Herstellers](https://www.orz.md/ai-novel-writer) beschreibt Figuren, Gliederungen, Kapitelplanungen und Entwürfe in einem lokalen Projektordner, und die [README](https://github.com/EthanYoQ/Pagekin) bietet getrennte Mac-DMGs für Apple Silicon und Intel, nennt Ollama und Cloud-Anbieter sowie die Lizenz GPL-3.0.',
-      skip: 'Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben oder ein Werkzeug für kurze Texte suchen: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist die Mac-Version außerdem nicht notarisiert, sodass der macOS-Gatekeeper sie blockieren kann.',
+      skip: 'Verzichten Sie darauf, wenn Sie in einer anderen Sprache schreiben: Die [Daten-FAQ](https://github.com/EthanYoQ/Pagekin/blob/master/docs/guide/faq.en.md) sagt, dass ein Buch auf Chinesisch oder Englisch geschrieben werden kann. Laut README ist die Mac-Version außerdem nicht notarisiert, sodass der macOS-Gatekeeper sie blockieren kann.',
     },
   ],
   table: {
