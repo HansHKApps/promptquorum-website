@@ -105,4 +105,5 @@ export const LIST_ROUNDUP: Record<string, ListRoundupFilter> = {
   'best-local-ai-search-apps-for-mac': { cats: ['local-search'], plat: 'mac', exclude: ['ai-file-sorter', 'backglance', 'dayflow', 'inboxly', 'hyperlink-nexa', 'excire-foto', 'facet', 'home-gallery', 'librephotos', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'tonfotos', 'trailsnap', 'orcah-studio'] },
   'best-local-ai-search-apps-for-windows': { cats: ['local-search'], plat: 'win', exclude: ['ai-file-sorter', 'backglance', 'excire-foto', 'facet', 'home-gallery', 'hyperlink-nexa', 'librephotos', 'mylio-photos', 'photoprism', 'pictopy', 'pixlstash', 'tonfotos', 'trailsnap'] },
   'best-local-ai-search-apps-open-source': { cats: ['local-search'], openSource: true, exclude: ['ai-file-sorter', 'backglance', 'facet', 'home-gallery', 'immich', 'librephotos', 'meme-search', 'photonix', 'photoview', 'pictopy', 'pixlstash', 'trailsnap'] },
+  'local-mcp-servers-compared': { cats: ['mcp-servers-skills'], columns: ['interfaces'] },
 }
