@@ -142204,5 +142204,110 @@
     "reason": "Audit fix F0405-F0417: discontinued tool removed from H1 and body, product status updated",
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "f08a0f32-9566-4d46-a656-5001ec84816b",
+    "slug": "/smart-home/local-ai-security-camera",
+    "date": "2026-12-26T12:55:26.607Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Frigate runs private AI camera detection locally with no cloud or subscription. Detector choices, Frigate+ cost ($50/yr), best cameras and Home Assistant setup.",
+        "new": "Frigate runs private AI camera detection locally with no cloud or subscription. Detector choices, Frigate+ cost ($50/yr), camera criteria and Home Assistant setup."
+      }
+    ],
+    "reason": "audit F0562: meta description promised best cameras the page does not name",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "270c2cf0-b598-47a5-bde7-82a555bfb770",
+    "slug": "/prompt-engineering/5-building-blocks-every-prompt-needs",
+    "date": "2026-12-26T13:02:39.679Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Role, Task, Input, Constraints, Output Format — the 5 prompt building blocks that work on every LLM. Miss one and quality drops. Template included.",
+        "new": "Role, Task, Input, Constraints, Output Format — the 5 building blocks of a complete prompt for any LLM. Simple tasks need fewer. Template included."
+      }
+    ],
+    "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "4fadc233-56ac-4aa1-82da-d851f2901ac8",
+    "slug": "/local-llms/local-llms-with-vscode-cursor",
+    "date": "2026-12-26T13:02:39.753Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local LLMs With VS Code and Cursor: Setup and Best Practices",
+        "new": "Local LLMs With VS Code and Cursor (Now Grok Build): Setup Guide"
+      }
+    ],
+    "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "c902adfa-b3c5-43ba-a089-45bbda9d9782",
+    "slug": "/local-llms/local-llms-with-vscode-cursor",
+    "date": "2026-12-26T13:02:39.809Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Use Ollama with VS Code via Continue.dev for local code completions -- no API key needed. Best models, VRAM requirements, and Cursor integration for 2026.",
+        "new": "Run a local LLM in VS Code with Cline and llama.vscode: setup, model sizes, hardware, and what Grok Build (formerly Cursor) can and cannot do locally."
+      }
+    ],
+    "reason": "audit fix 2026-12-26: wording corrected (packet 11)",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "aa80760f-c00c-4f51-866e-53e080470497",
+    "slug": "/power-local-llm/easiest-local-ai-app-windows-mac-linux",
+    "date": "2026-12-26T12:58:14.667Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "LM Studio on Apple Silicon: Easiest Local AI App 2026",
+        "new": "Easiest Local AI App: Windows, Mac, Linux (2026)"
+      }
+    ],
+    "reason": "audit F0567: seoTitle narrower than H1 and content (all 9 locales)",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "ea62ed9b-07f5-4472-83b6-4701c481dc0a",
+    "slug": "/prompt-bites/best-budget-ai-laptop-under-1000",
+    "date": "2026-12-26T12:58:14.798Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Best Budget AI Laptop Under $1,000 in 2026 (Local LLM & ML)?",
+        "new": "Best Budget AI Laptop Under $1,000 in 2026 (Local LLM & ML)"
+      }
+    ],
+    "reason": "audit F0589: stray question mark in title",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "0f372c9d-4016-4baa-958a-0ccaa094e455",
+    "slug": "/prompt-bites/best-gpu-local-llm-japan-price",
+    "date": "2026-12-26T13:15:19.362Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "RTX 3060 12 GB is the best-value GPU for local LLMs in Japan (~¥45,000). Used RTX 3090 ~¥130,000–180,000 may have a mining history; a new RTX 5060 Ti 16 GB carries less risk.",
+        "new": "RTX 3060 12GB is the best-value GPU for local LLMs in Japan: ~¥54,000 used, ¥69,800 new (26 December 2026). For 16 GB, see the RX 7800 XT and RTX 5060 Ti."
+      }
+    ],
+    "reason": "audit fix: prices re-read 26 Dec 2026 (all languages)",
+    "baseline": null,
+    "deployedAt": null
   }
 ]

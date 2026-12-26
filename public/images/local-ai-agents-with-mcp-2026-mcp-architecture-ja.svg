@@ -6,7 +6,7 @@
 <text x="143.0" y="123" font-family="system-ui, sans-serif" font-size="10.5" fill="#49454F" text-anchor="middle">127.0.0.1:11434 · OpenAI互換API</text>
 <rect x="285" y="65" width="230" height="95" rx="6" fill="#F7F2FA" stroke="#6750A4" stroke-width="2"/>
 <text x="400.0" y="100" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">MCPクライアント</text>
-<text x="400.0" y="123" font-family="system-ui, sans-serif" font-size="10.5" fill="#49454F" text-anchor="middle">Goose · Cline · Continue.dev · LM Studio</text>
+<text x="400.0" y="123" font-family="system-ui, sans-serif" font-size="10.5" fill="#49454F" text-anchor="middle">Goose · Cline · LM Studio</text>
 <rect x="542" y="65" width="230" height="95" rx="6" fill="#F7F2FA" stroke="#6750A4" stroke-width="2"/>
 <text x="657.0" y="100" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">MCPサーバー</text>
 <text x="657.0" y="123" font-family="system-ui, sans-serif" font-size="10.5" fill="#49454F" text-anchor="middle">stdio経由のJSON-RPC 2.0</text>

@@ -127,7 +127,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Which models work for offline or edge devices?',
-            a: 'Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 GB) and Llama 3.1 8B (4.9 GB, 128K) are the options for 8 GB-class machines (check ollama ps for a CPU/GPU split); Gemma 4 E2B (gemma4:e2b, 128K) is smaller still. Once a model is downloaded, summarization runs without an internet connection.',
+            a: 'For 8 GB-class machines, use Llama 3.1 8B (4.9 GB, 128K) or the 6.1 GB gemma4:e4b-it-qat tag, and check ollama ps for a CPU/GPU split. The default gemma4:e4b tag (6.6–9.5 GB) is better on 12 GB or more; Gemma 4 E2B (gemma4:e2b, 128K) is smaller still. Once a model is downloaded, summarization runs without an internet connection.',
           },
           {
             q: 'How do I stop a summary from oversimplifying?',
@@ -291,7 +291,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما النماذج المناسبة للأجهزة دون اتصال أو أجهزة الحافة؟',
-            a: 'خيارا أجهزة فئة 8 GB هما Gemma 4 E4B (gemma4:e4b، سياق 128K، حجم 6.6–9.5 GB) وLlama 3.1 8B (حجم 4.9 GB، سياق 128K)، مع التحقق بالأمر ollama ps من عدم انتقال جزء إلى CPU؛ أما Gemma 4 E2B (gemma4:e2b، سياق 128K) فهو أصغر. وبعد تنزيل النموذج يعمل التلخيص دون اتصال بالإنترنت.',
+            a: 'على أجهزة فئة 8 GB استخدم Llama 3.1 8B (حجم 4.9 GB، سياق 128K) أو وسم gemma4:e4b-it-qat بحجم 6.1 GB، وتحقق بالأمر ollama ps من عدم انتقال جزء إلى CPU. أما الوسم الافتراضي gemma4:e4b (حجم 6.6–9.5 GB) فيناسب 12 GB أو أكثر؛ وGemma 4 E2B (gemma4:e2b، سياق 128K) أصغر. وبعد تنزيل النموذج يعمل التلخيص دون اتصال بالإنترنت.',
           },
           {
             q: 'كيف أمنع الملخص من التبسيط المفرط؟',
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welche Modelle eignen sich für Offline- oder Edge-Geräte?',
-            a: 'Gemma 4 E4B (gemma4:e4b, 128K, 6,6–9,5 GB) und Llama 3.1 8B (4,9 GB, 128K) sind die Optionen für Rechner der 8-GB-Klasse (prüfen Sie mit ollama ps, ob auf die CPU ausgelagert wird); Gemma 4 E2B (gemma4:e2b, 128K) ist noch kleiner. Ist ein Modell heruntergeladen, läuft die Zusammenfassung ohne Internetverbindung.',
+            a: 'Für Rechner der 8-GB-Klasse eignen sich Llama 3.1 8B (4,9 GB, 128K) oder das 6,1 GB große Tag gemma4:e4b-it-qat; prüfen Sie mit ollama ps, ob ein Teil auf der CPU landet. Das Standard-Tag gemma4:e4b (6,6–9,5 GB) passt besser ab 12 GB; Gemma 4 E2B (gemma4:e2b, 128K) ist noch kleiner. Ist ein Modell heruntergeladen, läuft die Zusammenfassung ohne Internetverbindung.',
           },
           {
             q: 'Wie verhindere ich, dass eine Zusammenfassung zu stark vereinfacht?',
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué modelos sirven para dispositivos sin conexión o edge?',
-            a: 'Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 GB) y Llama 3.1 8B (4.9 GB, 128K) son las opciones para equipos de la clase de 8 GB (comprueba con ollama ps si parte pasa a la CPU); Gemma 4 E2B (gemma4:e2b, 128K) es aún más pequeño. Una vez descargado el modelo, el resumen funciona sin conexión a internet.',
+            a: 'En equipos de la clase de 8 GB, usa Llama 3.1 8B (4.9 GB, 128K) o la etiqueta gemma4:e4b-it-qat de 6.1 GB, y comprueba con ollama ps si parte pasa a la CPU. La etiqueta predeterminada gemma4:e4b (6.6–9.5 GB) va mejor con 12 GB o más; Gemma 4 E2B (gemma4:e2b, 128K) es aún más pequeño. Una vez descargado el modelo, el resumen funciona sin conexión a internet.',
           },
           {
             q: '¿Cómo evito que un resumen simplifique demasiado?',
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quels modèles conviennent aux appareils hors ligne ou edge ?',
-            a: 'Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 Go) et Llama 3.1 8B (4.9 Go, 128K) sont les options pour les machines de la classe 8 Go (vérifiez avec ollama ps un éventuel report sur le CPU) ; Gemma 4 E2B (gemma4:e2b, 128K) est encore plus petit. Une fois le modèle téléchargé, le résumé fonctionne sans connexion internet.',
+            a: 'Pour les machines de la classe 8 Go, utilisez Llama 3.1 8B (4.9 Go, 128K) ou le tag gemma4:e4b-it-qat de 6.1 Go, et vérifiez avec ollama ps un éventuel report sur le CPU. Le tag par défaut gemma4:e4b (6.6–9.5 Go) convient mieux à partir de 12 Go ; Gemma 4 E2B (gemma4:e2b, 128K) est encore plus petit. Une fois le modèle téléchargé, le résumé fonctionne sans connexion internet.',
           },
           {
             q: 'Comment éviter qu\'un résumé simplifie trop ?',
@@ -947,7 +947,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'オフラインやエッジデバイスに向くモデルは？',
-            a: '8 GBクラスのマシンには Gemma 4 E4B（gemma4:e4b、128K、6.6–9.5 GB）と Llama 3.1 8B（4.9 GB、128K）が候補で（ollama ps でCPUへの分散を確認してください）、Gemma 4 E2B（gemma4:e2b、128K）はさらに小型です。モデルをダウンロードすれば、要約はインターネット接続なしで動作します。',
+            a: '8 GBクラスのマシンには Llama 3.1 8B（4.9 GB、128K）か、6.1 GBの gemma4:e4b-it-qat タグを使い、ollama ps でCPUへの分散を確認してください。標準の gemma4:e4b タグ（6.6–9.5 GB）は12 GB以上向きで、Gemma 4 E2B（gemma4:e2b、128K）はさらに小型です。モデルをダウンロードすれば、要約はインターネット接続なしで動作します。',
           },
           {
             q: '要約が単純化しすぎないようにするには？',
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '오프라인이나 엣지 기기에는 어떤 모델이 맞습니까?',
-            a: '8 GB급 기기에는 Gemma 4 E4B(gemma4:e4b, 128K, 6.6–9.5 GB)와 Llama 3.1 8B(4.9 GB, 128K)가 선택지이며(ollama ps에서 CPU 분산 여부를 확인하십시오), Gemma 4 E2B(gemma4:e2b, 128K)는 더 작습니다. 모델을 내려받은 뒤에는 인터넷 연결 없이 요약이 실행됩니다.',
+            a: '8 GB급 기기에는 Llama 3.1 8B(4.9 GB, 128K) 또는 6.1 GB의 gemma4:e4b-it-qat 태그를 사용하고, ollama ps에서 CPU 분산 여부를 확인하십시오. 기본 gemma4:e4b 태그(6.6–9.5 GB)는 12 GB 이상에 적합하며, Gemma 4 E2B(gemma4:e2b, 128K)는 더 작습니다. 모델을 내려받은 뒤에는 인터넷 연결 없이 요약이 실행됩니다.',
           },
           {
             q: '요약이 지나치게 단순화되지 않게 하려면 어떻게 합니까?',
@@ -1275,7 +1275,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quais modelos servem para dispositivos offline ou de borda?',
-            a: 'Gemma 4 E4B (gemma4:e4b, 128K, 6.6–9.5 GB) e Llama 3.1 8B (4.9 GB, 128K) são as opções para máquinas da classe de 8 GB (confira com ollama ps se parte vai para a CPU); o Gemma 4 E2B (gemma4:e2b, 128K) é ainda menor. Depois de baixado o modelo, o resumo funciona sem conexão com a internet.',
+            a: 'Para máquinas da classe de 8 GB, use o Llama 3.1 8B (4.9 GB, 128K) ou a tag gemma4:e4b-it-qat de 6.1 GB, e confira com ollama ps se parte vai para a CPU. A tag padrão gemma4:e4b (6.6–9.5 GB) é melhor com 12 GB ou mais; o Gemma 4 E2B (gemma4:e2b, 128K) é ainda menor. Depois de baixado o modelo, o resumo funciona sem conexão com a internet.',
           },
           {
             q: 'Como evitar que um resumo simplifique demais?',
@@ -1439,7 +1439,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '哪些模型适合离线或边缘设备？',
-            a: '8 GB 级设备可选 Gemma 4 E4B（gemma4:e4b，128K，6.6–9.5 GB）和 Llama 3.1 8B（4.9 GB，128K）（请用 ollama ps 检查是否部分落到 CPU）；Gemma 4 E2B（gemma4:e2b，128K）更小。模型下载后，摘要无需联网即可运行。',
+            a: '8 GB 级设备请使用 Llama 3.1 8B（4.9 GB，128K）或 6.1 GB 的 gemma4:e4b-it-qat 标签，并用 ollama ps 检查是否部分落到 CPU。默认的 gemma4:e4b 标签（6.6–9.5 GB）更适合 12 GB 及以上；Gemma 4 E2B（gemma4:e2b，128K）更小。模型下载后，摘要无需联网即可运行。',
           },
           {
             q: '如何避免摘要过度简化？',
