@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Your level', 'Install or use', 'First model', 'Why this pick'],
         rows: [
-          { 'Your level': 'Beginner', 'Install or use': '[PocketPal AI](/power-local-llm/pocketpal-ai-review)', 'First model': '1 to 2B on 4 to 6 GB of RAM; 3 to 4B on 8 GB', 'Why this pick': `Free, MIT-licensed and no account needed. You choose the model, and an oversized model simply fails to load, so go one size down if it does.` },
+          { 'Your level': 'Beginner', 'Install or use': '[PocketPal AI](/power-local-llm/pocketpal-ai-review)', 'First model': '0.5 to 1B on 4 GB of RAM, 1 to 2B on 6 GB; 3 to 4B on 8 GB', 'Why this pick': `Free, MIT-licensed and no account needed. You choose the model, and an oversized model simply fails to load, so go one size down if it does.` },
           { 'Your level': 'Advanced', 'Install or use': '[Maid](/power-local-llm/maid-review)', 'First model': '4 to 8B on 12 GB; 7 to 8B on 16 GB, with a short context', 'Why this pick': `A GGUF runner for the largest model your phone can hold. Expect a slower, hotter phone and keep the context short.` },
           { 'Your level': 'Developer', 'Install or use': 'ML Kit Prompt API or LiteRT-LM', 'First model': 'Google system model, or your own model', 'Why this pick': `The Prompt API covers small text tasks on the system model; LiteRT-LM is for your own model. The Developer Paths chapter compares the other routes.` },
         ],
@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `RAM picks the model, storage holds it, and airplane mode proves it.` },
         ],
         items: [
-          `**Which model should I download?** Match your RAM: 1 to 2B on 4 to 6 GB, 3 to 4B on 8 GB and 4 to 8B on 12 to 16 GB, where 7 to 8B fits only with a short context. When in doubt, pick the smaller one. See RAM Tiers below.`,
+          `**Which model should I download?** Match your RAM: 0.5 to 1B on 4 GB, 1 to 2B on 6 GB, 3 to 4B on 8 GB and 4 to 8B on 12 to 16 GB, where 7 to 8B fits only with a short context. When in doubt, pick the smaller one. See RAM Tiers below.`,
           `**How much storage do I need?** Free 3 to 6 GB for a first model, because model files are measured in gigabytes. See First Run in 15 Minutes.`,
           `**How fast will it run?** PromptQuorum did not run new speed tests for this guide. Speed is limited by memory bandwidth, so a smaller model answers faster; note how quickly words appear on your first prompt and treat that as your baseline. See the Chips chapter.`,
           `**Which app is private?** None can be assumed private. On-device inference keeps your prompts off a vendor's inference servers, but an app can still send analytics. Check the Data safety card, the privacy policy and the permissions, and run the airplane-mode test; open-source apps such as PocketPal AI can be audited, while closed-source claims rest on trust. See Privacy and Telemetry Reality.`,
@@ -176,7 +176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**Practical model sizes:** 1 to 2 billion parameters on 4 to 6 GB RAM; 3 to 4 billion on 8 GB; 7 to 8 billion at low-bit quantization on 12 to 16 GB. These are rules of thumb from file-size arithmetic, not benchmark results.',
+          '**Practical model sizes:** 0.5 to 1 billion parameters on 4 GB RAM; 1 to 2 billion on 6 GB; 3 to 4 billion on 8 GB; 7 to 8 billion at low-bit quantization on 12 to 16 GB. These are rules of thumb from file-size arithmetic, not benchmark results.',
           '**Gemini Nano via ML Kit GenAI:** the Prompt API takes text and up to 10 images, with input under about 4,000 tokens, and works only while the calling app is in the foreground ([Google](https://developers.google.com/ml-kit/genai)).',
           '**Gemma 4 E2B and E4B:** Google calls them the foundation of Gemini Nano 4 and says E2B is up to 3 times faster than E4B; the AICore Developer Preview opened on 2 April 2026 ([Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)).',
           '**NPU paths:** LiteRT has Qualcomm and MediaTek NPU accelerators; Google reports Gemma 3n E2B at over 1,600 tokens/sec prefill and 28 tokens/sec decode on a Dimensity 9500 NPU (Vivo X300 Pro, Google figures, 4K context).',
@@ -251,7 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Phone RAM': '4 GB', 'Model size (4-bit)': '0.5 to 1B', 'Example models': 'Qwen3 0.6B, Gemma 3 1B', 'What to expect': 'Short answers, simple tasks' },
           { 'Phone RAM': '6 GB', 'Model size (4-bit)': '1 to 2B', 'Example models': 'Qwen3 1.7B, SmolLM2 1.7B', 'What to expect': 'Usable chat, basic summaries' },
           { 'Phone RAM': '8 GB', 'Model size (4-bit)': '3 to 4B', 'Example models': 'Phi-4 Mini, Qwen3 4B', 'What to expect': 'Best balance on most phones' },
-          { 'Phone RAM': '12 GB', 'Model size (4-bit)': '4 to 8B (tight)', 'Example models': 'Gemma 4 E4B, Llama 3.2 3B', 'What to expect': '7 to 8B only with small context' },
+          { 'Phone RAM': '12 GB', 'Model size (4-bit)': '4 to 8B (tight)', 'Example models': 'Gemma 4 E4B, Llama 3.1 8B', 'What to expect': '7 to 8B only with small context' },
           { 'Phone RAM': '16 GB and up', 'Model size (4-bit)': '7 to 8B', 'Example models': '7 to 8B instruct models', 'What to expect': 'Slower, hotter, longer waits' },
         ],
         callouts: [
@@ -791,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Small phone, small model; big job, big server.` },
         ],
         items: [
-          `**4 to 6 GB, want simple private chat:** [PocketPal AI](/power-local-llm/pocketpal-ai-review) with a model of 1 to 2 billion parameters, or [Ensu](/power-local-llm/ensu-review) if you have at least 4 GB.`,
+          `**4 to 6 GB, want simple private chat:** [PocketPal AI](/power-local-llm/pocketpal-ai-review) with a model of 0.5 to 1 billion parameters on 4 GB or 1 to 2 billion on 6 GB, or [Ensu](/power-local-llm/ensu-review) if you have at least 4 GB.`,
           `**8 GB, want the best everyday balance:** [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review) with a 3 to 4 billion parameter model.`,
           `**12 to 16 GB, want the biggest model that fits:** a 7 to 8 billion parameter model at low-bit quantization in a GGUF runner such as [Maid](/power-local-llm/maid-review), with a short context.`,
           `**Pixel 9 or Pixel 10:** try Google's system model through [PAIOS](/power-local-llm/paios-review), and use Google AI Edge Gallery for Gemma models.`,
@@ -819,7 +819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `Check storage and RAM (1 minute)`, whyItMatters: `Models are gigabytes; free storage of 3 to 6 GB covers a first model, and RAM decides the size. Look under Settings, About phone.` },
           { title: `Install one app (2 minutes)`, whyItMatters: `Use [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review) from Google Play. One app at a time keeps results comparable.` },
           { title: `Join Wi-Fi and plug in (1 minute)`, whyItMatters: `The download is large and heating while charging is acceptable; mobile data may be slow and costly.` },
-          { title: `Choose a model by RAM (1 minute)`, whyItMatters: `4 to 6 GB: 1 to 2B. 8 GB: 3 to 4B. 12 to 16 GB: 4 to 8B. When in doubt, pick the smaller one.` },
+          { title: `Choose a model by RAM (1 minute)`, whyItMatters: `4 GB: 0.5 to 1B. 6 GB: 1 to 2B. 8 GB: 3 to 4B. 12 to 16 GB: 4 to 8B. When in doubt, pick the smaller one.` },
           { title: `Download and load the model (5 to 7 minutes)`, whyItMatters: `The time depends on your connection and the file size; keep the screen on until it finishes.` },
           { title: `Send a first prompt (1 minute)`, whyItMatters: `Ask something simple. Note how fast the words appear; this is your baseline.` },
           { title: `Test in airplane mode (1 minute)`, whyItMatters: `Turn on airplane mode and ask again. If it answers, inference is local for this model and app.` },
@@ -837,12 +837,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**One table to screenshot.** These are starting points based on the RAM arithmetic above and on what each app documents, not benchmark results.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Use 1 to 2 billion parameter models on 4 to 6 GB phones, 3 to 4 billion on 8 GB phones, 7 to 8 billion on 12 to 16 GB phones, and a server for anything larger.` },
+          { type: 'one-sentence', text: `Use 0.5 to 1 billion parameter models on 4 GB phones, 1 to 2 billion on 6 GB phones, 3 to 4 billion on 8 GB phones, 7 to 8 billion on 12 to 16 GB phones, and a server for anything larger.` },
           { type: 'plain-terms', text: `Match the model to your RAM first, then choose the app for the job.` },
         ],
         columns: ['Phone tier', 'Good first app', 'Model size', 'Best for'],
         rows: [
-          { 'Phone tier': '4 to 6 GB, budget', 'Good first app': '[PocketPal AI](/power-local-llm/pocketpal-ai-review)', 'Model size': '1 to 2B', 'Best for': 'Short chat, simple rewriting' },
+          { 'Phone tier': '4 to 6 GB, budget', 'Good first app': '[PocketPal AI](/power-local-llm/pocketpal-ai-review)', 'Model size': '0.5 to 2B', 'Best for': 'Short chat, simple rewriting' },
           { 'Phone tier': '8 GB, mid-range', 'Good first app': '[Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review)', 'Model size': '3 to 4B', 'Best for': 'Everyday chat, camera questions' },
           { 'Phone tier': '12 GB, flagship', 'Good first app': '[Maid](/power-local-llm/maid-review)', 'Model size': '4 to 8B', 'Best for': 'Better answers, short context' },
           { 'Phone tier': '16 GB, gaming phone', 'Good first app': '[LM Playground](/power-local-llm/lm-playground-review)', 'Model size': '7 to 8B', 'Best for': 'Larger local models' },
@@ -898,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: `Can I run local AI on Android without internet?`, a: `Yes. Download an on-device app such as PocketPal AI or Google AI Edge Gallery and a 1 to 4 billion parameter model on Wi-Fi, then use it in airplane mode. The first download needs a connection; chat, dictation, translation and document questions can work offline afterwards, with quality below cloud AI.` },
-          { q: `How much RAM do I need to run an LLM on my Android phone?`, a: `As a rule of thumb, 4 to 6 GB fits 1 to 2 billion parameter models, 8 GB fits 3 to 4 billion, and 12 to 16 GB can hold 7 to 8 billion at low-bit quantization. Android and other apps use several gigabytes, so free RAM matters more than the number on the box. Apps may set their own floors.` },
+          { q: `How much RAM do I need to run an LLM on my Android phone?`, a: `As a rule of thumb, 4 GB fits 0.5 to 1 billion parameter models, 6 GB fits 1 to 2 billion, 8 GB fits 3 to 4 billion, and 12 to 16 GB can hold 7 to 8 billion at low-bit quantization. Android and other apps use several gigabytes, so free RAM matters more than the number on the box. Apps may set their own floors.` },
           { q: `Do Android apps use the NPU for local LLMs?`, a: `Usually not. Generic GGUF apps run on the CPU and sometimes the GPU. NPU paths exist through Google LiteRT, Qualcomm GenieX and MediaTek NeuroPilot, but they need models prepared for a specific chip. Google reports large speed-ups for its own examples, such as Gemma 3n E2B on a Dimensity 9500 NPU, but those are developer paths.` },
           { q: `What is Gemini Nano and can any app use it?`, a: `Gemini Nano is Google's on-device model, managed by Android's AICore service. Apps reach it through ML Kit GenAI on supported phones, such as Pixel 9 and 10 and recent Galaxy and Xiaomi models. Google says it runs only while the app is in the foreground, and the Prompt API is not supported with an unlocked bootloader.` },
           { q: `What is the best local AI app for Android?`, a: `There is no single best. PocketPal AI is a free, open-source GGUF runner with a wide model choice; Google AI Edge Gallery is Google's own app for Gemma-family models; AnythingLLM Mobile fits document questions; LocalMind fits a phone that talks to your own server. Our Android roundup compares the best-known options.` },
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Ihr Niveau', 'Installieren oder nutzen', 'Erstes Modell', 'Warum diese Wahl'],
         rows: [
-          { 'Ihr Niveau': 'Einsteiger', 'Installieren oder nutzen': '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)', 'Erstes Modell': '1 bis 2B bei 4 bis 6 GB RAM; 3 bis 4B bei 8 GB', 'Warum diese Wahl': `Kostenlos, MIT-lizenziert und ohne Konto. Sie wählen das Modell selbst, und ein zu großes Modell lässt sich schlicht nicht laden; gehen Sie dann eine Größe nach unten.` },
+          { 'Ihr Niveau': 'Einsteiger', 'Installieren oder nutzen': '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)', 'Erstes Modell': '0,5 bis 1B bei 4 GB RAM, 1 bis 2B bei 6 GB; 3 bis 4B bei 8 GB', 'Warum diese Wahl': `Kostenlos, MIT-lizenziert und ohne Konto. Sie wählen das Modell selbst, und ein zu großes Modell lässt sich schlicht nicht laden; gehen Sie dann eine Größe nach unten.` },
           { 'Ihr Niveau': 'Fortgeschrittene', 'Installieren oder nutzen': '[Maid](/de/power-local-llm/maid-review)', 'Erstes Modell': '4 bis 8B bei 12 GB; 7 bis 8B bei 16 GB, mit kurzem Kontext', 'Warum diese Wahl': `Ein GGUF-Runner für das größte Modell, das Ihr Telefon aufnehmen kann. Rechnen Sie mit einem langsameren, heißeren Telefon und halten Sie den Kontext kurz.` },
           { 'Ihr Niveau': 'Entwickler', 'Installieren oder nutzen': 'ML Kit Prompt API oder LiteRT-LM', 'Erstes Modell': 'Systemmodell von Google oder eigenes Modell', 'Warum diese Wahl': `Die Prompt API deckt kleine Textaufgaben mit dem Systemmodell ab; LiteRT-LM ist für Ihr eigenes Modell. Das Kapitel „Wege für Entwickler“ vergleicht die übrigen Routen.` },
         ],
@@ -1110,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `RAM wählt das Modell, Speicher fasst es, und der Flugmodus beweist es.` },
         ],
         items: [
-          `**Welches Modell soll ich herunterladen?** Richten Sie sich nach Ihrem RAM: 1 bis 2B bei 4 bis 6 GB, 3 bis 4B bei 8 GB und 4 bis 8B bei 12 bis 16 GB, wobei 7 bis 8B nur mit kurzem Kontext passt. Im Zweifel nehmen Sie das kleinere. Siehe unten „RAM-Stufen“.`,
+          `**Welches Modell soll ich herunterladen?** Richten Sie sich nach Ihrem RAM: 0,5 bis 1B bei 4 GB, 1 bis 2B bei 6 GB, 3 bis 4B bei 8 GB und 4 bis 8B bei 12 bis 16 GB, wobei 7 bis 8B nur mit kurzem Kontext passt. Im Zweifel nehmen Sie das kleinere. Siehe unten „RAM-Stufen“.`,
           `**Wie viel Speicherplatz brauche ich?** Halten Sie 3 bis 6 GB für ein erstes Modell frei, denn Modelldateien werden in Gigabyte gemessen. Siehe „Erster Start in 15 Minuten“.`,
           `**Wie schnell läuft es?** PromptQuorum hat für diesen Leitfaden keine neuen Geschwindigkeitstests durchgeführt. Die Geschwindigkeit wird durch die Speicherbandbreite begrenzt, deshalb antwortet ein kleineres Modell schneller; achten Sie darauf, wie schnell bei Ihrem ersten Prompt die Wörter erscheinen, und betrachten Sie das als Ihre Ausgangsbasis. Siehe das Kapitel „Chips“.`,
           `**Welche App ist privat?** Keine App darf als privat vorausgesetzt werden. Inferenz auf dem Gerät hält Ihre Prompts von den Inferenz-Servern eines Anbieters fern, aber eine App kann dennoch Analysen senden. Prüfen Sie die Datensicherheits-Angaben (Data safety), die Datenschutzerklärung und die Berechtigungen und führen Sie den Flugmodus-Test durch; Open-Source-Apps wie PocketPal AI lassen sich prüfen, während Aussagen von Closed-Source-Apps auf Vertrauen beruhen. Siehe „Datenschutz und Telemetrie in der Realität“.`,
@@ -1122,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Schnelle Fakten',
         items: [
-          '**Praktische Modellgrößen:** 1 bis 2 Milliarden Parameter bei 4 bis 6 GB RAM; 3 bis 4 Milliarden bei 8 GB; 7 bis 8 Milliarden bei niedriger Bit-Quantisierung auf 12 bis 16 GB. Das sind Faustregeln aus Rechnungen zur Dateigröße, keine Benchmark-Ergebnisse.',
+          '**Praktische Modellgrößen:** 0,5 bis 1 Milliarde Parameter bei 4 GB RAM; 1 bis 2 Milliarden bei 6 GB; 3 bis 4 Milliarden bei 8 GB; 7 bis 8 Milliarden bei niedriger Bit-Quantisierung auf 12 bis 16 GB. Das sind Faustregeln aus Rechnungen zur Dateigröße, keine Benchmark-Ergebnisse.',
           '**Gemini Nano über ML Kit GenAI:** Die Prompt API nimmt Text und bis zu 10 Bilder entgegen, mit einer Eingabe von unter etwa 4.000 Token, und funktioniert nur, solange die aufrufende App im Vordergrund ist ([Google](https://developers.google.com/ml-kit/genai)).',
           '**Gemma 4 E2B und E4B:** Google nennt sie die Grundlage von Gemini Nano 4 und sagt, E2B sei bis zu dreimal schneller als E4B; die AICore Developer Preview wurde am 2. April 2026 geöffnet ([Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)).',
           '**NPU-Wege:** LiteRT hat Beschleuniger für Qualcomm- und MediaTek-NPUs; Google berichtet für Gemma 3n E2B auf einer Dimensity-9500-NPU (Vivo X300 Pro, Google-Angaben, 4K-Kontext) über 1.600 Token/Sek. beim Prefill und 28 Token/Sek. beim Decode.',
@@ -1197,7 +1197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Telefon-RAM': '4 GB', 'Modellgröße (4-Bit)': '0,5 bis 1B', 'Beispielmodelle': 'Qwen3 0.6B, Gemma 3 1B', 'Was Sie erwarten können': 'Kurze Antworten, einfache Aufgaben' },
           { 'Telefon-RAM': '6 GB', 'Modellgröße (4-Bit)': '1 bis 2B', 'Beispielmodelle': 'Qwen3 1.7B, SmolLM2 1.7B', 'Was Sie erwarten können': 'Brauchbarer Chat, einfache Zusammenfassungen' },
           { 'Telefon-RAM': '8 GB', 'Modellgröße (4-Bit)': '3 bis 4B', 'Beispielmodelle': 'Phi-4 Mini, Qwen3 4B', 'Was Sie erwarten können': 'Beste Balance auf den meisten Telefonen' },
-          { 'Telefon-RAM': '12 GB', 'Modellgröße (4-Bit)': '4 bis 8B (knapp)', 'Beispielmodelle': 'Gemma 4 E4B, Llama 3.2 3B', 'Was Sie erwarten können': '7 bis 8B nur mit kleinem Kontext' },
+          { 'Telefon-RAM': '12 GB', 'Modellgröße (4-Bit)': '4 bis 8B (knapp)', 'Beispielmodelle': 'Gemma 4 E4B, Llama 3.1 8B', 'Was Sie erwarten können': '7 bis 8B nur mit kleinem Kontext' },
           { 'Telefon-RAM': '16 GB und mehr', 'Modellgröße (4-Bit)': '7 bis 8B', 'Beispielmodelle': '7- bis 8B-Instruct-Modelle', 'Was Sie erwarten können': 'Langsamer, heißer, längere Wartezeiten' },
         ],
         callouts: [
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Kleines Telefon, kleines Modell; große Aufgabe, großer Server.` },
         ],
         items: [
-          `**4 bis 6 GB, einfacher privater Chat gewünscht:** [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) mit einem Modell von 1 bis 2 Milliarden Parametern oder [Ensu](/de/power-local-llm/ensu-review), wenn Sie mindestens 4 GB haben.`,
+          `**4 bis 6 GB, einfacher privater Chat gewünscht:** [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) mit einem Modell von 0,5 bis 1 Milliarde Parametern bei 4 GB oder 1 bis 2 Milliarden bei 6 GB, oder [Ensu](/de/power-local-llm/ensu-review), wenn Sie mindestens 4 GB haben.`,
           `**8 GB, beste Alltagsbalance gewünscht:** [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) mit einem Modell von 3 bis 4 Milliarden Parametern.`,
           `**12 bis 16 GB, größtmögliches passendes Modell gewünscht:** ein Modell mit 7 bis 8 Milliarden Parametern bei niedriger Bit-Quantisierung in einem GGUF-Runner wie [Maid](/de/power-local-llm/maid-review), mit kurzem Kontext.`,
           `**Pixel 9 oder Pixel 10:** Probieren Sie Googles Systemmodell über [PAIOS](/de/power-local-llm/paios-review) aus und nutzen Sie Google AI Edge Gallery für Gemma-Modelle.`,
@@ -1765,7 +1765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `Speicher und RAM prüfen (1 Minute)`, whyItMatters: `Modelle sind Gigabyte groß; 3 bis 6 GB freier Speicher reichen für ein erstes Modell, und der RAM bestimmt die Größe. Sehen Sie unter Einstellungen, Über das Telefon nach.` },
           { title: `Eine App installieren (2 Minuten)`, whyItMatters: `Nutzen Sie [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) aus Google Play. Eine App nach der anderen hält die Ergebnisse vergleichbar.` },
           { title: `Mit dem WLAN verbinden und anstecken (1 Minute)`, whyItMatters: `Der Download ist groß, und Erwärmung beim Laden ist akzeptabel; mobile Daten können langsam und teuer sein.` },
-          { title: `Ein Modell nach RAM wählen (1 Minute)`, whyItMatters: `4 bis 6 GB: 1 bis 2B. 8 GB: 3 bis 4B. 12 bis 16 GB: 4 bis 8B. Im Zweifel das kleinere wählen.` },
+          { title: `Ein Modell nach RAM wählen (1 Minute)`, whyItMatters: `4 GB: 0,5 bis 1B. 6 GB: 1 bis 2B. 8 GB: 3 bis 4B. 12 bis 16 GB: 4 bis 8B. Im Zweifel das kleinere wählen.` },
           { title: `Das Modell herunterladen und laden (5 bis 7 Minuten)`, whyItMatters: `Die Zeit hängt von Ihrer Verbindung und der Dateigröße ab; lassen Sie den Bildschirm eingeschaltet, bis es fertig ist.` },
           { title: `Einen ersten Prompt senden (1 Minute)`, whyItMatters: `Fragen Sie etwas Einfaches. Achten Sie darauf, wie schnell die Wörter erscheinen; das ist Ihre Basislinie.` },
           { title: `Im Flugmodus testen (1 Minute)`, whyItMatters: `Schalten Sie den Flugmodus ein und fragen Sie erneut. Antwortet es, ist die Inferenz für dieses Modell und diese App lokal.` },
@@ -1783,12 +1783,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Eine Tabelle für den Screenshot.** Das sind Ausgangspunkte auf Grundlage der RAM-Rechnung oben und dessen, was jede App dokumentiert, keine Benchmark-Ergebnisse.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Nutzen Sie Modelle mit 1 bis 2 Milliarden Parametern auf Telefonen mit 4 bis 6 GB, 3 bis 4 Milliarden auf Telefonen mit 8 GB, 7 bis 8 Milliarden auf Telefonen mit 12 bis 16 GB und einen Server für alles Größere.` },
+          { type: 'one-sentence', text: `Nutzen Sie Modelle mit 0,5 bis 1 Milliarde Parametern auf Telefonen mit 4 GB, 1 bis 2 Milliarden auf Telefonen mit 6 GB, 3 bis 4 Milliarden auf Telefonen mit 8 GB, 7 bis 8 Milliarden auf Telefonen mit 12 bis 16 GB und einen Server für alles Größere.` },
           { type: 'plain-terms', text: `Passen Sie zuerst das Modell an Ihren RAM an, wählen Sie dann die App für die Aufgabe.` },
         ],
         columns: ['Telefonklasse', 'Gute erste App', 'Modellgröße', 'Am besten für'],
         rows: [
-          { 'Telefonklasse': '4 bis 6 GB, Einsteiger', 'Gute erste App': '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)', 'Modellgröße': '1 bis 2B', 'Am besten für': 'Kurzer Chat, einfaches Umformulieren' },
+          { 'Telefonklasse': '4 bis 6 GB, Einsteiger', 'Gute erste App': '[PocketPal AI](/de/power-local-llm/pocketpal-ai-review)', 'Modellgröße': '0,5 bis 2B', 'Am besten für': 'Kurzer Chat, einfaches Umformulieren' },
           { 'Telefonklasse': '8 GB, Mittelklasse', 'Gute erste App': '[Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review)', 'Modellgröße': '3 bis 4B', 'Am besten für': 'Alltags-Chat, Kamerafragen' },
           { 'Telefonklasse': '12 GB, Flaggschiff', 'Gute erste App': '[Maid](/de/power-local-llm/maid-review)', 'Modellgröße': '4 bis 8B', 'Am besten für': 'Bessere Antworten, kurzer Kontext' },
           { 'Telefonklasse': '16 GB, Gaming-Telefon', 'Gute erste App': '[LM Playground](/de/power-local-llm/lm-playground-review)', 'Modellgröße': '7 bis 8B', 'Am besten für': 'Größere lokale Modelle' },
@@ -1844,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: `Kann ich lokale KI auf Android ohne Internet ausführen?`, a: `Ja. Laden Sie eine On-Device-App wie PocketPal AI oder Google AI Edge Gallery und ein Modell mit 1 bis 4 Milliarden Parametern über WLAN herunter und nutzen Sie sie dann im Flugmodus. Der erste Download braucht eine Verbindung; Chat, Diktat, Übersetzung und Dokumentenfragen können danach offline funktionieren, mit einer Qualität unter der von Cloud-KI.` },
-          { q: `Wie viel RAM brauche ich, um ein LLM auf meinem Android-Telefon auszuführen?`, a: `Als Faustregel passen in 4 bis 6 GB Modelle mit 1 bis 2 Milliarden Parametern, in 8 GB 3 bis 4 Milliarden, und 12 bis 16 GB können 7 bis 8 Milliarden bei niedriger Bit-Quantisierung aufnehmen. Android und andere Apps belegen mehrere Gigabyte, der freie RAM zählt also mehr als die Zahl auf der Verpackung. Apps können eigene Untergrenzen setzen.` },
+          { q: `Wie viel RAM brauche ich, um ein LLM auf meinem Android-Telefon auszuführen?`, a: `Als Faustregel passen in 4 GB Modelle mit 0,5 bis 1 Milliarde Parametern, in 6 GB 1 bis 2 Milliarden, in 8 GB 3 bis 4 Milliarden, und 12 bis 16 GB können 7 bis 8 Milliarden bei niedriger Bit-Quantisierung aufnehmen. Android und andere Apps belegen mehrere Gigabyte, der freie RAM zählt also mehr als die Zahl auf der Verpackung. Apps können eigene Untergrenzen setzen.` },
           { q: `Nutzen Android-Apps die NPU für lokale LLMs?`, a: `Meist nicht. Generische GGUF-Apps laufen auf der CPU und manchmal auf der GPU. NPU-Wege gibt es über Google LiteRT, Qualcomm GenieX und MediaTek NeuroPilot, aber sie erfordern Modelle, die für einen bestimmten Chip vorbereitet wurden. Google berichtet für eigene Beispiele große Beschleunigungen, etwa Gemma 3n E2B auf einer Dimensity-9500-NPU, aber das sind Entwicklerwege.` },
           { q: `Was ist Gemini Nano, und kann jede App es nutzen?`, a: `Gemini Nano ist Googles Modell für das Gerät, verwaltet vom AICore-Dienst von Android. Apps erreichen es auf unterstützten Telefonen über ML Kit GenAI, etwa auf Pixel 9 und 10 sowie aktuellen Galaxy- und Xiaomi-Modellen. Google sagt, es laufe nur, solange die App im Vordergrund ist, und die Prompt API werde mit entsperrtem Bootloader nicht unterstützt.` },
           { q: `Was ist die beste lokale KI-App für Android?`, a: `Eine einzige beste gibt es nicht. PocketPal AI ist ein kostenloser Open-Source-GGUF-Runner mit breiter Modellauswahl; Google AI Edge Gallery ist Googles eigene App für Modelle der Gemma-Familie; AnythingLLM Mobile passt zu Dokumentenfragen; LocalMind passt zu einem Telefon, das mit Ihrem eigenen Server spricht. Unser Android-Überblick vergleicht die bekanntesten Optionen.` },
@@ -2040,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Votre niveau', 'À installer ou utiliser', 'Premier modèle', 'Pourquoi ce choix'],
         rows: [
-          { 'Votre niveau': 'Débutant', 'À installer ou utiliser': '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)', 'Premier modèle': '1 à 2B avec 4 à 6 GB de RAM ; 3 à 4B avec 8 GB', 'Pourquoi ce choix': `Gratuit, sous licence MIT et sans compte. Vous choisissez le modèle, et un modèle trop gros ne se charge tout simplement pas : prenez alors une taille en dessous.` },
+          { 'Votre niveau': 'Débutant', 'À installer ou utiliser': '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)', 'Premier modèle': '0,5 à 1B avec 4 GB de RAM, 1 à 2B avec 6 GB ; 3 à 4B avec 8 GB', 'Pourquoi ce choix': `Gratuit, sous licence MIT et sans compte. Vous choisissez le modèle, et un modèle trop gros ne se charge tout simplement pas : prenez alors une taille en dessous.` },
           { 'Votre niveau': 'Avancé', 'À installer ou utiliser': '[Maid](/fr/power-local-llm/maid-review)', 'Premier modèle': '4 à 8B avec 12 GB ; 7 à 8B avec 16 GB, avec un contexte court', 'Pourquoi ce choix': `Un lanceur de modèles GGUF pour le plus grand modèle que votre téléphone peut contenir. Attendez-vous à un téléphone plus lent et plus chaud, et gardez le contexte court.` },
           { 'Votre niveau': 'Développeur', 'À installer ou utiliser': 'ML Kit Prompt API ou LiteRT-LM', 'Premier modèle': 'Modèle système de Google, ou votre propre modèle', 'Pourquoi ce choix': `La Prompt API couvre les petites tâches de texte avec le modèle système ; LiteRT-LM sert pour votre propre modèle. Le chapitre « Voies pour les développeurs » compare les autres voies.` },
         ],
@@ -2056,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `La RAM choisit le modèle, le stockage le contient, et le mode avion le prouve.` },
         ],
         items: [
-          `**Quel modèle télécharger ?** Suivez votre RAM : 1 à 2B avec 4 à 6 GB, 3 à 4B avec 8 GB et 4 à 8B avec 12 à 16 GB, où 7 à 8B ne tient qu'avec un contexte court. En cas de doute, prenez le plus petit. Voir « Paliers de RAM » plus bas.`,
+          `**Quel modèle télécharger ?** Suivez votre RAM : 0,5 à 1B avec 4 GB, 1 à 2B avec 6 GB, 3 à 4B avec 8 GB et 4 à 8B avec 12 à 16 GB, où 7 à 8B ne tient qu'avec un contexte court. En cas de doute, prenez le plus petit. Voir « Paliers de RAM » plus bas.`,
           `**De quel espace de stockage ai-je besoin ?** Libérez 3 à 6 GB pour un premier modèle, car les fichiers de modèle se mesurent en gigaoctets. Voir « Premier essai en 15 minutes ».`,
           `**Quelle sera la vitesse ?** PromptQuorum n'a pas réalisé de nouveaux tests de vitesse pour ce guide. La vitesse est limitée par la bande passante mémoire, donc un modèle plus petit répond plus vite ; notez la rapidité d'apparition des mots lors de votre premier prompt et prenez-la comme référence. Voir le chapitre « Puces ».`,
           `**Quelle application est privée ?** Aucune ne peut être présumée privée. L'inférence sur l'appareil garde vos prompts hors des serveurs d'inférence d'un éditeur, mais une application peut quand même envoyer des données d'analyse. Vérifiez la fiche Sécurité des données (Data safety), la politique de confidentialité et les autorisations, et faites le test en mode avion ; les applications open source comme PocketPal AI peuvent être auditées, alors que les affirmations des applications closed source reposent sur la confiance. Voir « Confidentialité et télémétrie : la réalité ».`,
@@ -2068,7 +2068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          '**Tailles de modèle pratiques :** 1 à 2 milliards de paramètres avec 4 à 6 GB de RAM ; 3 à 4 milliards avec 8 GB ; 7 à 8 milliards en quantification à faible nombre de bits avec 12 à 16 GB. Ce sont des règles empiriques issues d\'un calcul sur la taille des fichiers, pas des résultats de benchmark.',
+          '**Tailles de modèle pratiques :** 0,5 à 1 milliard de paramètres avec 4 GB de RAM ; 1 à 2 milliards avec 6 GB ; 3 à 4 milliards avec 8 GB ; 7 à 8 milliards en quantification à faible nombre de bits avec 12 à 16 GB. Ce sont des règles empiriques issues d\'un calcul sur la taille des fichiers, pas des résultats de benchmark.',
           '**Gemini Nano via ML Kit GenAI :** la Prompt API accepte du texte et jusqu\'à 10 images, avec une entrée inférieure à environ 4 000 tokens, et ne fonctionne que lorsque l\'application appelante est au premier plan ([Google](https://developers.google.com/ml-kit/genai)).',
           '**Gemma 4 E2B et E4B :** Google les présente comme le socle de Gemini Nano 4 et indique que E2B est jusqu\'à 3 fois plus rapide que E4B ; l\'AICore Developer Preview a ouvert le 2 avril 2026 ([Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)).',
           '**Voies NPU :** LiteRT propose des accélérateurs NPU Qualcomm et MediaTek ; Google indique pour Gemma 3n E2B plus de 1 600 tokens/sec en prefill et 28 tokens/sec en décodage sur un NPU Dimensity 9500 (Vivo X300 Pro, chiffres Google, contexte de 4K).',
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'RAM du téléphone': '4 GB', 'Taille du modèle (4 bits)': '0.5 à 1B', 'Exemples de modèles': 'Qwen3 0.6B, Gemma 3 1B', 'À quoi s\'attendre': 'Réponses courtes, tâches simples' },
           { 'RAM du téléphone': '6 GB', 'Taille du modèle (4 bits)': '1 à 2B', 'Exemples de modèles': 'Qwen3 1.7B, SmolLM2 1.7B', 'À quoi s\'attendre': 'Chat utilisable, résumés de base' },
           { 'RAM du téléphone': '8 GB', 'Taille du modèle (4 bits)': '3 à 4B', 'Exemples de modèles': 'Phi-4 Mini, Qwen3 4B', 'À quoi s\'attendre': 'Meilleur équilibre sur la plupart des téléphones' },
-          { 'RAM du téléphone': '12 GB', 'Taille du modèle (4 bits)': '4 à 8B (juste)', 'Exemples de modèles': 'Gemma 4 E4B, Llama 3.2 3B', 'À quoi s\'attendre': '7 à 8B seulement avec un petit contexte' },
+          { 'RAM du téléphone': '12 GB', 'Taille du modèle (4 bits)': '4 à 8B (juste)', 'Exemples de modèles': 'Gemma 4 E4B, Llama 3.1 8B', 'À quoi s\'attendre': '7 à 8B seulement avec un petit contexte' },
           { 'RAM du téléphone': '16 GB et plus', 'Taille du modèle (4 bits)': '7 à 8B', 'Exemples de modèles': 'Modèles instruct de 7 à 8B', 'À quoi s\'attendre': 'Plus lent, plus chaud, attentes plus longues' },
         ],
         callouts: [
@@ -2683,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Petit téléphone, petit modèle ; gros travail, gros serveur.` },
         ],
         items: [
-          `**4 à 6 GB, je veux un chat privé simple :** [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) avec un modèle de 1 à 2 milliards de paramètres, ou [Ensu](/fr/power-local-llm/ensu-review) si vous avez au moins 4 GB.`,
+          `**4 à 6 GB, je veux un chat privé simple :** [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) avec un modèle de 0,5 à 1 milliard de paramètres sur 4 GB ou de 1 à 2 milliards sur 6 GB, ou [Ensu](/fr/power-local-llm/ensu-review) si vous avez au moins 4 GB.`,
           `**8 GB, je veux le meilleur équilibre au quotidien :** [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) avec un modèle de 3 à 4 milliards de paramètres.`,
           `**12 à 16 GB, je veux le plus gros modèle qui tienne :** un modèle de 7 à 8 milliards de paramètres en quantification à faible nombre de bits dans un lanceur GGUF comme [Maid](/fr/power-local-llm/maid-review), avec un contexte court.`,
           `**Pixel 9 ou Pixel 10 :** essayez le modèle système de Google via [PAIOS](/fr/power-local-llm/paios-review), et utilisez Google AI Edge Gallery pour les modèles Gemma.`,
@@ -2711,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `Vérifier le stockage et la RAM (1 minute)`, whyItMatters: `Les modèles pèsent des gigaoctets ; 3 à 6 GB de stockage libre couvrent un premier modèle, et la RAM décide de la taille. Regardez dans Paramètres, À propos du téléphone.` },
           { title: `Installer une application (2 minutes)`, whyItMatters: `Utilisez [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) depuis Google Play. Une application à la fois garde les résultats comparables.` },
           { title: `Se connecter au Wi-Fi et brancher le chargeur (1 minute)`, whyItMatters: `Le téléchargement est volumineux et un léger échauffement pendant la charge est acceptable ; les données mobiles peuvent être lentes et coûteuses.` },
-          { title: `Choisir un modèle selon la RAM (1 minute)`, whyItMatters: `4 à 6 GB : 1 à 2B. 8 GB : 3 à 4B. 12 à 16 GB : 4 à 8B. Dans le doute, prenez le plus petit.` },
+          { title: `Choisir un modèle selon la RAM (1 minute)`, whyItMatters: `4 GB : 0,5 à 1B. 6 GB : 1 à 2B. 8 GB : 3 à 4B. 12 à 16 GB : 4 à 8B. Dans le doute, prenez le plus petit.` },
           { title: `Télécharger et charger le modèle (5 à 7 minutes)`, whyItMatters: `La durée dépend de votre connexion et de la taille du fichier ; gardez l'écran allumé jusqu'à la fin.` },
           { title: `Envoyer un premier prompt (1 minute)`, whyItMatters: `Posez une question simple. Notez la vitesse à laquelle les mots apparaissent ; c'est votre référence.` },
           { title: `Tester en mode avion (1 minute)`, whyItMatters: `Activez le mode avion et posez à nouveau la question. S'il répond, l'inférence est locale pour ce modèle et cette application.` },
@@ -2729,12 +2729,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Un tableau à copier en capture d'écran.** Ce sont des points de départ fondés sur le calcul de RAM ci-dessus et sur ce que documente chaque application, pas des résultats de benchmark.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Utilisez des modèles de 1 à 2 milliards de paramètres sur les téléphones de 4 à 6 GB, de 3 à 4 milliards sur ceux de 8 GB, de 7 à 8 milliards sur ceux de 12 à 16 GB, et un serveur pour tout ce qui est plus gros.` },
+          { type: 'one-sentence', text: `Utilisez des modèles de 0,5 à 1 milliard de paramètres sur les téléphones de 4 GB, de 1 à 2 milliards sur ceux de 6 GB, de 3 à 4 milliards sur ceux de 8 GB, de 7 à 8 milliards sur ceux de 12 à 16 GB, et un serveur pour tout ce qui est plus gros.` },
           { type: 'plain-terms', text: `Adaptez d'abord le modèle à votre RAM, puis choisissez l'application selon la tâche.` },
         ],
         columns: ['Niveau de téléphone', 'Bonne première application', 'Taille de modèle', 'Idéal pour'],
         rows: [
-          { 'Niveau de téléphone': '4 à 6 GB, d\'entrée de gamme', 'Bonne première application': '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)', 'Taille de modèle': '1 à 2B', 'Idéal pour': 'Chat court, reformulation simple' },
+          { 'Niveau de téléphone': '4 à 6 GB, d\'entrée de gamme', 'Bonne première application': '[PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)', 'Taille de modèle': '0,5 à 2B', 'Idéal pour': 'Chat court, reformulation simple' },
           { 'Niveau de téléphone': '8 GB, milieu de gamme', 'Bonne première application': '[Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review)', 'Taille de modèle': '3 à 4B', 'Idéal pour': 'Chat au quotidien, questions sur la caméra' },
           { 'Niveau de téléphone': '12 GB, haut de gamme', 'Bonne première application': '[Maid](/fr/power-local-llm/maid-review)', 'Taille de modèle': '4 à 8B', 'Idéal pour': 'Meilleures réponses, contexte court' },
           { 'Niveau de téléphone': '16 GB, téléphone de jeu', 'Bonne première application': '[LM Playground](/fr/power-local-llm/lm-playground-review)', 'Taille de modèle': '7 à 8B', 'Idéal pour': 'Modèles locaux plus grands' },
@@ -2790,7 +2790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquemment posées',
         faqs: [
           { q: `Puis-je exécuter une IA locale sur Android sans Internet ?`, a: `Oui. Téléchargez en Wi-Fi une application embarquée comme PocketPal AI ou Google AI Edge Gallery et un modèle de 1 à 4 milliards de paramètres, puis utilisez-la en mode avion. Le premier téléchargement exige une connexion ; ensuite, le chat, la dictée, la traduction et les questions sur des documents peuvent fonctionner hors ligne, avec une qualité inférieure à celle de l'IA cloud.` },
-          { q: `De combien de RAM ai-je besoin pour exécuter un LLM sur mon téléphone Android ?`, a: `En règle empirique, 4 à 6 GB conviennent à des modèles de 1 à 2 milliards de paramètres, 8 GB à 3 à 4 milliards, et 12 à 16 GB peuvent en contenir 7 à 8 milliards en quantification à faible nombre de bits. Android et les autres applications en utilisent plusieurs gigaoctets ; la RAM libre compte donc plus que le chiffre sur la boîte. Les applications peuvent fixer leurs propres seuils.` },
+          { q: `De combien de RAM ai-je besoin pour exécuter un LLM sur mon téléphone Android ?`, a: `En règle empirique, 4 GB conviennent à des modèles de 0,5 à 1 milliard de paramètres, 6 GB de 1 à 2 milliards, 8 GB à 3 à 4 milliards, et 12 à 16 GB peuvent en contenir 7 à 8 milliards en quantification à faible nombre de bits. Android et les autres applications en utilisent plusieurs gigaoctets ; la RAM libre compte donc plus que le chiffre sur la boîte. Les applications peuvent fixer leurs propres seuils.` },
           { q: `Les applications Android utilisent-elles le NPU pour les LLM locaux ?`, a: `En général non. Les applications GGUF génériques tournent sur le CPU et parfois sur le GPU. Des voies NPU existent via Google LiteRT, Qualcomm GenieX et MediaTek NeuroPilot, mais elles exigent des modèles préparés pour une puce précise. Google indique de grands gains de vitesse pour ses propres exemples, comme Gemma 3n E2B sur un NPU Dimensity 9500, mais ce sont des voies pour développeurs.` },
           { q: `Qu'est-ce que Gemini Nano et n'importe quelle application peut-elle l'utiliser ?`, a: `Gemini Nano est le modèle embarqué de Google, géré par le service AICore d'Android. Les applications y accèdent via ML Kit GenAI sur les téléphones compatibles, comme les Pixel 9 et 10 et des modèles Galaxy et Xiaomi récents. Google indique qu'il ne fonctionne que lorsque l'application est au premier plan, et la Prompt API n'est pas prise en charge avec un bootloader déverrouillé.` },
           { q: `Quelle est la meilleure application d'IA locale pour Android ?`, a: `Il n'y a pas de meilleure unique. PocketPal AI est un lanceur GGUF gratuit et open source avec un large choix de modèles ; Google AI Edge Gallery est l'application de Google pour les modèles de la famille Gemma ; AnythingLLM Mobile convient aux questions sur documents ; LocalMind convient à un téléphone qui dialogue avec votre propre serveur. Notre comparatif Android compare les options les plus connues.` },
@@ -2986,7 +2986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['あなたのレベル', 'インストールするもの', '最初のモデル', 'この選択の理由'],
         rows: [
-          { 'あなたのレベル': '初心者', 'インストールするもの': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)', '最初のモデル': '4〜6 GBのRAMなら1〜2B、8 GBなら3〜4B', 'この選択の理由': `無料でMITライセンス、アカウント不要です。モデルは自分で選び、大きすぎるモデルは読み込めないだけなので、その場合は一段小さいものにしてください。` },
+          { 'あなたのレベル': '初心者', 'インストールするもの': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)', '最初のモデル': 'RAM 4 GBなら0.5〜1B、6 GBなら1〜2B、8 GBなら3〜4B', 'この選択の理由': `無料でMITライセンス、アカウント不要です。モデルは自分で選び、大きすぎるモデルは読み込めないだけなので、その場合は一段小さいものにしてください。` },
           { 'あなたのレベル': '上級者', 'インストールするもの': '[Maid](/ja/power-local-llm/maid-review)', '最初のモデル': '12 GBなら4〜8B、16 GBなら7〜8B（コンテキストは短め）', 'この選択の理由': `スマホが保持できる最大のモデルを動かすGGUFランナーです。スマホの動作が遅く熱くなることを見込み、コンテキストは短く保ってください。` },
           { 'あなたのレベル': '開発者', 'インストールするもの': 'ML Kit Prompt API または LiteRT-LM', '最初のモデル': 'Googleのシステムモデル、または自分のモデル', 'この選択の理由': `Prompt APIはシステムモデルによる小さなテキスト処理向け、LiteRT-LMは自分のモデル向けです。ほかの経路は「開発者向けの経路」の章で比較しています。` },
         ],
@@ -3002,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `RAMがモデルを決め、ストレージが保持し、機内モードが確かめます。` },
         ],
         items: [
-          `**どのモデルをダウンロードすればよいですか？** RAMに合わせます。4〜6 GBなら1〜2B、8 GBなら3〜4B、12〜16 GBなら4〜8Bで、7〜8Bは短いコンテキストでのみ収まります。迷ったら小さいほうを選んでください。下の「RAMの区分」を参照してください。`,
+          `**どのモデルをダウンロードすればよいですか？** RAMに合わせます。4 GBなら0.5〜1B、6 GBなら1〜2B、8 GBなら3〜4B、12〜16 GBなら4〜8Bで、7〜8Bは短いコンテキストでのみ収まります。迷ったら小さいほうを選んでください。下の「RAMの区分」を参照してください。`,
           `**ストレージはどれくらい必要ですか？** 最初のモデル用に3〜6 GBの空きを確保してください。モデルファイルはギガバイト単位だからです。「15分で最初の実行」を参照してください。`,
           `**どれくらいの速さで動きますか？** PromptQuorumは、このガイドのために新しい速度テストを実施していません。速度はメモリ帯域幅で制限されるため、小さいモデルほど速く応答します。最初のプロンプトで言葉が表示される速さを控えておき、それを基準にしてください。「チップ」の章を参照してください。`,
           `**プライベートなアプリはどれですか？** プライベートだと決めつけられるアプリはありません。オンデバイス推論はプロンプトをベンダーの推論サーバーに送りませんが、アプリが分析データを送信する可能性は残ります。Data safetyの表示、プライバシーポリシー、権限を確認し、機内モードのテストを行ってください。PocketPal AIのようなオープンソースのアプリは監査できますが、クローズドソースの主張は信頼に頼ることになります。「プライバシーとテレメトリーの実情」を参照してください。`,
@@ -3014,7 +3014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '重要な事実',
         items: [
-          '**現実的なモデルサイズ：** RAM 4〜6 GBで1〜2Bパラメータ、8 GBで3〜4B、12〜16 GBで低ビット量子化の7〜8B。これらはファイルサイズの計算から導いた目安であり、ベンチマークの結果ではありません。',
+          '**現実的なモデルサイズ：** RAM 4 GBで0.5〜1Bパラメータ、6 GBで1〜2B、8 GBで3〜4B、12〜16 GBで低ビット量子化の7〜8B。これらはファイルサイズの計算から導いた目安であり、ベンチマークの結果ではありません。',
           '**ML Kit GenAI経由のGemini Nano：** Prompt APIはテキストと最大10枚の画像を受け付け、入力は約4,000トークン未満で、呼び出し元のアプリがフォアグラウンドにある間だけ動作します（[Google](https://developers.google.com/ml-kit/genai)）。',
           '**Gemma 4 E2BとE4B：** GoogleはこれらをGemini Nano 4の基盤と位置づけ、E2BはE4Bの最大3倍高速としています。AICore Developer Previewは2026年4月2日に公開されました（[Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)）。',
           '**NPUの経路：** LiteRTにはQualcommとMediaTekのNPUアクセラレーターがあります。GoogleはDimensity 9500のNPU（Vivo X300 Pro、Googleの数値、4Kコンテキスト）で、Gemma 3n E2Bがプリフィル1,600トークン/秒超、デコード28トークン/秒と報告しています。',
@@ -3089,7 +3089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'スマホのRAM': '4 GB', 'モデルサイズ（4ビット）': '0.5〜1B', 'モデル例': 'Qwen3 0.6B、Gemma 3 1B', '期待できること': '短い回答、単純なタスク' },
           { 'スマホのRAM': '6 GB', 'モデルサイズ（4ビット）': '1〜2B', 'モデル例': 'Qwen3 1.7B、SmolLM2 1.7B', '期待できること': '使えるチャット、基本的な要約' },
           { 'スマホのRAM': '8 GB', 'モデルサイズ（4ビット）': '3〜4B', 'モデル例': 'Phi-4 Mini、Qwen3 4B', '期待できること': '多くのスマホで最もバランスが良い' },
-          { 'スマホのRAM': '12 GB', 'モデルサイズ（4ビット）': '4〜8B（ぎりぎり）', 'モデル例': 'Gemma 4 E4B、Llama 3.2 3B', '期待できること': '7〜8Bは小さなコンテキストでのみ' },
+          { 'スマホのRAM': '12 GB', 'モデルサイズ（4ビット）': '4〜8B（ぎりぎり）', 'モデル例': 'Gemma 4 E4B、Llama 3.1 8B', '期待できること': '7〜8Bは小さなコンテキストでのみ' },
           { 'スマホのRAM': '16 GB以上', 'モデルサイズ（4ビット）': '7〜8B', 'モデル例': '7〜8Bのinstructモデル', '期待できること': '遅く、熱く、待ち時間が長い' },
         ],
         callouts: [
@@ -3629,7 +3629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `小さなスマホには小さなモデル、大きな仕事には大きなサーバーを。` },
         ],
         items: [
-          `**RAM 4〜6 GBで、手軽なプライベートチャットがしたい：** 1〜2Bパラメータのモデルを使う[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、または4 GB以上あるなら[Ensu](/ja/power-local-llm/ensu-review)。`,
+          `**RAM 4〜6 GBで、手軽なプライベートチャットがしたい：** 4 GBなら0.5〜1B、6 GBなら1〜2Bパラメータのモデルを使う[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、または4 GB以上あるなら[Ensu](/ja/power-local-llm/ensu-review)。`,
           `**RAM 8 GBで、日常使いに最もバランスのよいものがしたい：** 3〜4Bパラメータのモデルを使う[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)または[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)。`,
           `**RAM 12〜16 GBで、収まる最大のモデルを使いたい：** [Maid](/ja/power-local-llm/maid-review)などのGGUFランナーで、短いコンテキストの低ビット量子化の7〜8Bパラメータのモデル。`,
           `**Pixel 9またはPixel 10：** [PAIOS](/ja/power-local-llm/paios-review)でGoogleのシステムモデルを試し、Gemmaモデルには Google AI Edge Galleryを使います。`,
@@ -3657,7 +3657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `ストレージとRAMを確認する（1分）`, whyItMatters: `モデルはギガバイト単位です。最初のモデルには3〜6 GBの空きストレージがあれば足り、サイズはRAMで決まります。設定の「デバイス情報」をご確認ください。` },
           { title: `アプリを1つインストールする（2分）`, whyItMatters: `Google Playから[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)または[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)を使います。アプリを1つずつにすると、結果を比較しやすくなります。` },
           { title: `Wi-Fiに接続し、充電器につなぐ（1分）`, whyItMatters: `ダウンロードは大きく、充電中の発熱は許容できます。モバイルデータは遅く、費用がかかる場合があります。` },
-          { title: `RAMでモデルを選ぶ（1分）`, whyItMatters: `4〜6 GB：1〜2B。8 GB：3〜4B。12〜16 GB：4〜8B。迷ったら、小さいほうを選びましょう。` },
+          { title: `RAMでモデルを選ぶ（1分）`, whyItMatters: `4 GB：0.5〜1B。6 GB：1〜2B。8 GB：3〜4B。12〜16 GB：4〜8B。迷ったら、小さいほうを選びましょう。` },
           { title: `モデルをダウンロードして読み込む（5〜7分）`, whyItMatters: `時間は回線とファイルサイズによります。終わるまで画面をつけたままにしてください。` },
           { title: `最初のプロンプトを送る（1分）`, whyItMatters: `簡単なことを尋ねます。言葉が表示される速さをメモしてください。これが基準になります。` },
           { title: `機内モードでテストする（1分）`, whyItMatters: `機内モードをオンにして、もう一度尋ねます。答えるなら、このモデルとこのアプリでは推論がローカルです。` },
@@ -3675,12 +3675,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**スクリーンショットに残したい表が1つあります。** これらは、上のRAMの計算と、各アプリが文書化している内容に基づく出発点であり、ベンチマークの結果ではありません。`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `RAM 4〜6 GBのスマホでは1〜2Bパラメータのモデル、8 GBでは3〜4B、12〜16 GBでは7〜8Bを使い、それより大きいものにはサーバーを使います。` },
+          { type: 'one-sentence', text: `RAM 4 GBのスマホでは0.5〜1B、6 GBでは1〜2Bパラメータのモデル、8 GBでは3〜4B、12〜16 GBでは7〜8Bを使い、それより大きいものにはサーバーを使います。` },
           { type: 'plain-terms', text: `まずモデルをRAMに合わせ、それから用途に合わせてアプリを選びます。` },
         ],
         columns: ['スマホの区分', '最初のアプリ', 'モデルサイズ', '向いている用途'],
         rows: [
-          { 'スマホの区分': 'RAM 4〜6 GB、エントリー', '最初のアプリ': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)', 'モデルサイズ': '1〜2B', '向いている用途': '短いチャット、簡単な書き換え' },
+          { 'スマホの区分': 'RAM 4〜6 GB、エントリー', '最初のアプリ': '[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)', 'モデルサイズ': '0.5〜2B', '向いている用途': '短いチャット、簡単な書き換え' },
           { 'スマホの区分': 'RAM 8 GB、ミドルレンジ', '最初のアプリ': '[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)', 'モデルサイズ': '3〜4B', '向いている用途': '日常のチャット、カメラへの質問' },
           { 'スマホの区分': 'RAM 12 GB、フラッグシップ', '最初のアプリ': '[Maid](/ja/power-local-llm/maid-review)', 'モデルサイズ': '4〜8B', '向いている用途': 'より良い回答、短いコンテキスト' },
           { 'スマホの区分': 'RAM 16 GB、ゲーミングスマホ', '最初のアプリ': '[LM Playground](/ja/power-local-llm/lm-playground-review)', 'モデルサイズ': '7〜8B', '向いている用途': 'より大きなローカルモデル' },
@@ -3736,7 +3736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: `インターネットなしでAndroidでローカルAIを動かせますか？`, a: `はい。PocketPal AIやGoogle AI Edge Galleryのようなオンデバイスアプリと、1〜4BパラメータのモデルをWi-Fiでダウンロードし、機内モードで使います。最初のダウンロードには接続が必要ですが、その後はチャット、音声入力、翻訳、文書への質問をオフラインで使える場合があり、品質はクラウドAIを下回ります。` },
-          { q: `AndroidスマホでLLMを動かすには、どれくらいのRAMが必要ですか？`, a: `目安として、4〜6 GBなら1〜2Bパラメータのモデル、8 GBなら3〜4B、12〜16 GBなら低ビット量子化の7〜8Bを保持できます。Androidと他のアプリが数GBを使うため、箱に書かれた数字よりも空きRAMのほうが重要です。アプリが独自の下限を設けている場合もあります。` },
+          { q: `AndroidスマホでLLMを動かすには、どれくらいのRAMが必要ですか？`, a: `目安として、4 GBなら0.5〜1B、6 GBなら1〜2Bパラメータのモデル、8 GBなら3〜4B、12〜16 GBなら低ビット量子化の7〜8Bを保持できます。Androidと他のアプリが数GBを使うため、箱に書かれた数字よりも空きRAMのほうが重要です。アプリが独自の下限を設けている場合もあります。` },
           { q: `AndroidアプリはローカルLLMにNPUを使いますか？`, a: `通常は使いません。汎用のGGUFアプリはCPUで、場合によってはGPUで動きます。NPUの経路はGoogle LiteRT、Qualcomm GenieX、MediaTek NeuroPilot経由で存在しますが、特定のチップ向けに準備したモデルが必要です。Googleは、Dimensity 9500のNPU上のGemma 3n E2Bなど、自社の例で大きな高速化を報告していますが、それらは開発者向けの経路です。` },
           { q: `Gemini Nanoとは何ですか。どのアプリでも使えますか？`, a: `Gemini NanoはGoogleのオンデバイスモデルで、AndroidのAICoreサービスが管理します。アプリは、Pixel 9と10、最近のGalaxyやXiaomiのモデルなどの対応スマホで、ML Kit GenAI経由で利用します。Googleは、アプリがフォアグラウンドにある間だけ動作し、Prompt APIはブートローダーのロック解除済みでは非対応だと述べています。` },
           { q: `Android向けの最良のローカルAIアプリは何ですか？`, a: `唯一の最良はありません。PocketPal AIはモデルの選択肢が広い無料のオープンソースのGGUFランナー、Google AI Edge GalleryはGemmaファミリーのモデル向けのGoogle自身のアプリ、AnythingLLM Mobileは文書への質問に向き、LocalMindは自分のサーバーと通信するスマホに向いています。当方のAndroidまとめ記事で、最も知られた選択肢を比較しています。` },
@@ -3932,7 +3932,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['您的水平', '安装或使用', '首个模型', '选择理由'],
         rows: [
-          { '您的水平': '新手', '安装或使用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '首个模型': '4 至 6 GB 内存选 1 至 2B；8 GB 选 3 至 4B', '选择理由': `免费，采用 MIT 许可，无需账号。模型由您自己选择，过大的模型只是无法加载；若出现这种情况，请换小一档。` },
+          { '您的水平': '新手', '安装或使用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '首个模型': '4 GB 内存选 0.5 至 1B；6 GB 选 1 至 2B；8 GB 选 3 至 4B', '选择理由': `免费，采用 MIT 许可，无需账号。模型由您自己选择，过大的模型只是无法加载；若出现这种情况，请换小一档。` },
           { '您的水平': '进阶', '安装或使用': '[Maid](/zh/power-local-llm/maid-review)', '首个模型': '12 GB 选 4 至 8B；16 GB 选 7 至 8B，上下文要短', '选择理由': `一款 GGUF 运行器，用于运行手机能容纳的最大模型。请预期手机会更慢、更热，并保持较短的上下文。` },
           { '您的水平': '开发者', '安装或使用': 'ML Kit Prompt API 或 LiteRT-LM', '首个模型': 'Google 系统模型，或您自己的模型', '选择理由': `Prompt API 用系统模型处理小型文本任务；LiteRT-LM 用于您自己的模型。其他路线在“开发者路径”一章中对比。` },
         ],
@@ -3948,7 +3948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `内存选模型，存储放模型，飞行模式来验证。` },
         ],
         items: [
-          `**该下载哪个模型？** 按内存选择：4 至 6 GB 选 1 至 2B，8 GB 选 3 至 4B，12 至 16 GB 选 4 至 8B，其中 7 至 8B 只有在上下文较短时才装得下。拿不准时，选小的那个。参见下文“内存档位”。`,
+          `**该下载哪个模型？** 按内存选择：4 GB 选 0.5 至 1B，6 GB 选 1 至 2B，8 GB 选 3 至 4B，12 至 16 GB 选 4 至 8B，其中 7 至 8B 只有在上下文较短时才装得下。拿不准时，选小的那个。参见下文“内存档位”。`,
           `**需要多少存储空间？** 为首个模型留出 3 至 6 GB 的可用空间，因为模型文件以 GB 计。参见“15分钟上手”。`,
           `**运行速度如何？** PromptQuorum 没有为本指南进行新的速度测试。速度受内存带宽限制，因此模型越小回答越快；请留意首次提问时文字出现的快慢，并以此作为您的基准。参见“芯片”一章。`,
           `**哪款应用是私密的？** 不能默认任何一款是私密的。设备端推理会让您的提示词不经过厂商的推理服务器，但应用仍可能发送分析数据。请查看 Data safety 卡片、隐私政策和权限，并做飞行模式测试；PocketPal AI 这类开源应用可以审计，而闭源应用的说法则依赖信任。参见“隐私与遥测的实际情况”。`,
@@ -3960,7 +3960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '快速事实',
         items: [
-          '**实用的模型大小：** 4至6 GB 内存对应10亿到20亿参数；8 GB 对应30亿到40亿；12至16 GB 在低比特量化下对应70亿到80亿。这些是根据文件大小推算的经验法则，不是基准测试结果。',
+          '**实用的模型大小：** 4 GB 内存对应5亿到10亿参数；6 GB 对应10亿到20亿；8 GB 对应30亿到40亿；12至16 GB 在低比特量化下对应70亿到80亿。这些是根据文件大小推算的经验法则，不是基准测试结果。',
           '**通过 ML Kit GenAI 使用 Gemini Nano：** Prompt API 接受文本和最多10张图片，输入约在4,000 token 以内，并且仅在调用它的应用处于前台时才能工作（[Google](https://developers.google.com/ml-kit/genai)）。',
           '**Gemma 4 E2B 和 E4B：** Google 称它们是 Gemini Nano 4 的基础，并称 E2B 的速度最高可达 E4B 的3倍；AICore 开发者预览版于2026年4月2日开放（[Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)）。',
           '**NPU 路径：** LiteRT 提供 Qualcomm 和 MediaTek 的 NPU 加速器；Google 报告称，在 Dimensity 9500 的 NPU 上（Vivo X300 Pro，Google 提供的数据，4K 上下文），Gemma 3n E2B 的预填充超过1,600 token/秒，解码为28 token/秒。',
@@ -4035,7 +4035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '手机内存': '4 GB', '模型大小（4-bit）': '0.5 至 1B', '示例模型': 'Qwen3 0.6B, Gemma 3 1B', '预期表现': '回答简短，适合简单任务' },
           { '手机内存': '6 GB', '模型大小（4-bit）': '1 至 2B', '示例模型': 'Qwen3 1.7B, SmolLM2 1.7B', '预期表现': '可用的聊天，基础摘要' },
           { '手机内存': '8 GB', '模型大小（4-bit）': '3 至 4B', '示例模型': 'Phi-4 Mini, Qwen3 4B', '预期表现': '多数手机上的最佳平衡' },
-          { '手机内存': '12 GB', '模型大小（4-bit）': '4 至 8B（吃紧）', '示例模型': 'Gemma 4 E4B, Llama 3.2 3B', '预期表现': '7 至 8B 只能配小上下文' },
+          { '手机内存': '12 GB', '模型大小（4-bit）': '4 至 8B（吃紧）', '示例模型': 'Gemma 4 E4B, Llama 3.1 8B', '预期表现': '7 至 8B 只能配小上下文' },
           { '手机内存': '16 GB 及以上', '模型大小（4-bit）': '7 至 8B', '示例模型': '7 至 8B 指令模型', '预期表现': '更慢、更烫、等待更久' },
         ],
         callouts: [
@@ -4575,7 +4575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `小手机配小模型；大任务配大服务器。` },
         ],
         items: [
-          `**4至6 GB，想要简单私密的聊天：** 用 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 搭配10亿到20亿参数的模型；如果内存至少有 4 GB，也可用 [Ensu](/zh/power-local-llm/ensu-review)。`,
+          `**4至6 GB，想要简单私密的聊天：** 用 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 搭配模型（4 GB 选5亿到10亿参数，6 GB 选10亿到20亿）；如果内存至少有 4 GB，也可用 [Ensu](/zh/power-local-llm/ensu-review)。`,
           `**8 GB，想要最佳的日常平衡：** 用 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review) 搭配30亿到40亿参数的模型。`,
           `**12至16 GB，想要装得下的最大模型：** 在 [Maid](/zh/power-local-llm/maid-review) 这类 GGUF 运行器中使用低比特量化的70亿到80亿参数模型，并配短上下文。`,
           `**Pixel 9 或 Pixel 10：** 通过 [PAIOS](/zh/power-local-llm/paios-review) 试用 Google 的系统模型，并用 Google AI Edge Gallery 运行 Gemma 模型。`,
@@ -4603,7 +4603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `检查存储和内存（1分钟）`, whyItMatters: `模型以 GB 计；3 至 6 GB 的可用存储足够放下第一个模型，而内存决定模型的大小。请查看“设置”中的“关于手机”。` },
           { title: `安装一款应用（2分钟）`, whyItMatters: `从 Google Play 使用 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)。一次一款应用，便于保持结果可比。` },
           { title: `连上 Wi-Fi 并插上电源（1分钟）`, whyItMatters: `下载量很大，边充电边发热是可以接受的；移动数据可能又慢又贵。` },
-          { title: `按内存选择模型（1分钟）`, whyItMatters: `4至6 GB：1至2B。8 GB：3至4B。12至16 GB：4至8B。拿不准时，选更小的那个。` },
+          { title: `按内存选择模型（1分钟）`, whyItMatters: `4 GB：0.5至1B。6 GB：1至2B。8 GB：3至4B。12至16 GB：4至8B。拿不准时，选更小的那个。` },
           { title: `下载并加载模型（5至7分钟）`, whyItMatters: `所需时间取决于您的网络和文件大小；在完成之前请保持屏幕常亮。` },
           { title: `发送第一条提示词（1分钟）`, whyItMatters: `问一个简单的问题。留意文字出现的速度；这是您的基准。` },
           { title: `在飞行模式下测试（1分钟）`, whyItMatters: `开启飞行模式再问一次。如果它能回答，说明对于这个模型和应用，推理是本地进行的。` },
@@ -4621,12 +4621,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**一张值得截图的表。** 这些是基于上面的内存推算以及各应用自身文档给出的起点，而不是基准测试结果。`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `4至6 GB 的手机使用10亿到20亿参数的模型，8 GB 的手机使用30亿到40亿，12至16 GB 的手机使用70亿到80亿，更大的则交给服务器。` },
+          { type: 'one-sentence', text: `4 GB 的手机使用5亿到10亿参数的模型，6 GB 的手机使用10亿到20亿，8 GB 的手机使用30亿到40亿，12至16 GB 的手机使用70亿到80亿，更大的则交给服务器。` },
           { type: 'plain-terms', text: `先让模型与内存匹配，再为任务选择应用。` },
         ],
         columns: ['手机档位', '推荐首选应用', '模型大小', '最适合'],
         rows: [
-          { '手机档位': '4 至 6 GB，入门级', '推荐首选应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '模型大小': '1 至 2B', '最适合': '简短聊天，简单改写' },
+          { '手机档位': '4 至 6 GB，入门级', '推荐首选应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '模型大小': '0.5 至 2B', '最适合': '简短聊天，简单改写' },
           { '手机档位': '8 GB，中端', '推荐首选应用': '[Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)', '模型大小': '3 至 4B', '最适合': '日常聊天，拍照提问' },
           { '手机档位': '12 GB，旗舰', '推荐首选应用': '[Maid](/zh/power-local-llm/maid-review)', '模型大小': '4 至 8B', '最适合': '更好的回答，短上下文' },
           { '手机档位': '16 GB，游戏手机', '推荐首选应用': '[LM Playground](/zh/power-local-llm/lm-playground-review)', '模型大小': '7 至 8B', '最适合': '更大的本地模型' },
@@ -4682,7 +4682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: `我可以在没有网络的情况下在安卓上运行本地AI吗？`, a: `可以。在 Wi-Fi 下下载 PocketPal AI 或 Google AI Edge Gallery 这类设备端应用以及一个10亿到40亿参数的模型，然后在飞行模式下使用。第一次下载需要联网；之后聊天、语音听写、翻译和文档提问都可以离线进行，只是质量低于云端AI。` },
-          { q: `在安卓手机上运行LLM需要多少内存？`, a: `按经验法则，4至6 GB 可容纳10亿到20亿参数的模型，8 GB 可容纳30亿到40亿，12至16 GB 在低比特量化下可容纳70亿到80亿。安卓和其他应用会占用好几个 GB，所以可用内存比包装盒上的数字更重要。应用可能设有各自的下限。` },
+          { q: `在安卓手机上运行LLM需要多少内存？`, a: `按经验法则，4 GB 可容纳5亿到10亿参数的模型，6 GB 可容纳10亿到20亿，8 GB 可容纳30亿到40亿，12至16 GB 在低比特量化下可容纳70亿到80亿。安卓和其他应用会占用好几个 GB，所以可用内存比包装盒上的数字更重要。应用可能设有各自的下限。` },
           { q: `安卓应用会用 NPU 运行本地LLM吗？`, a: `通常不会。通用的 GGUF 应用在 CPU 上运行，有时用 GPU。通过 Google LiteRT、Qualcomm GenieX 和 MediaTek NeuroPilot 确实存在 NPU 路径，但它们需要为特定芯片准备好的模型。Google 报告称其自家示例大幅提速，例如 Dimensity 9500 NPU 上的 Gemma 3n E2B，但这些都是开发者路径。` },
           { q: `Gemini Nano 是什么？任何应用都能使用它吗？`, a: `Gemini Nano 是 Google 的设备端模型，由安卓的 AICore 服务管理。应用在受支持的手机上通过 ML Kit GenAI 访问它，例如 Pixel 9 和 10 以及较新的 Galaxy 和 Xiaomi 机型。Google 表示它仅在应用处于前台时运行，并且 Bootloader 已解锁时不支持 Prompt API。` },
           { q: `安卓上最好的本地AI应用是什么？`, a: `没有唯一的最佳。PocketPal AI 是免费、开源的 GGUF 运行器，模型选择广泛；Google AI Edge Gallery 是 Google 自家面向 Gemma 系列模型的应用；AnythingLLM Mobile 适合文档提问；LocalMind 适合与您自己服务器通信的手机。我们的安卓综述对比了最知名的几个选项。` },
@@ -4878,7 +4878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Tu nivel', 'Instalar o usar', 'Primer modelo', 'Por qué esta opción'],
         rows: [
-          { 'Tu nivel': 'Principiante', 'Instalar o usar': '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)', 'Primer modelo': '1 a 2B con 4 a 6 GB de RAM; 3 a 4B con 8 GB', 'Por qué esta opción': `Gratuita, con licencia MIT y sin cuenta. Tú eliges el modelo, y un modelo demasiado grande simplemente no se carga; si pasa, baja un tamaño.` },
+          { 'Tu nivel': 'Principiante', 'Instalar o usar': '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)', 'Primer modelo': '0,5 a 1B con 4 GB de RAM, 1 a 2B con 6 GB; 3 a 4B con 8 GB', 'Por qué esta opción': `Gratuita, con licencia MIT y sin cuenta. Tú eliges el modelo, y un modelo demasiado grande simplemente no se carga; si pasa, baja un tamaño.` },
           { 'Tu nivel': 'Avanzado', 'Instalar o usar': '[Maid](/es/power-local-llm/maid-review)', 'Primer modelo': '4 a 8B con 12 GB; 7 a 8B con 16 GB, con un contexto corto', 'Por qué esta opción': `Un ejecutor de GGUF para el modelo más grande que tu teléfono pueda contener. Espera un teléfono más lento y caliente, y mantén el contexto corto.` },
           { 'Tu nivel': 'Desarrollador', 'Instalar o usar': 'ML Kit Prompt API o LiteRT-LM', 'Primer modelo': 'Modelo del sistema de Google, o tu propio modelo', 'Por qué esta opción': `La Prompt API cubre tareas de texto pequeñas con el modelo del sistema; LiteRT-LM es para tu propio modelo. El capítulo «Rutas para desarrolladores» compara las demás rutas.` },
         ],
@@ -4894,7 +4894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `La RAM elige el modelo, el almacenamiento lo guarda y el modo avión lo demuestra.` },
         ],
         items: [
-          `**¿Qué modelo debo descargar?** Ajústate a tu RAM: 1 a 2B con 4 a 6 GB, 3 a 4B con 8 GB y 4 a 8B con 12 a 16 GB, donde 7 a 8B solo cabe con un contexto corto. Ante la duda, elige el más pequeño. Consulta «Niveles de RAM» más abajo.`,
+          `**¿Qué modelo debo descargar?** Ajústate a tu RAM: 0,5 a 1B con 4 GB, 1 a 2B con 6 GB, 3 a 4B con 8 GB y 4 a 8B con 12 a 16 GB, donde 7 a 8B solo cabe con un contexto corto. Ante la duda, elige el más pequeño. Consulta «Niveles de RAM» más abajo.`,
           `**¿Cuánto almacenamiento necesito?** Deja libres de 3 a 6 GB para un primer modelo, porque los archivos de modelo se miden en gigabytes. Consulta «Primera ejecución en 15 minutos».`,
           `**¿Qué tan rápido va a funcionar?** PromptQuorum no hizo pruebas de velocidad nuevas para esta guía. La velocidad está limitada por el ancho de banda de memoria, así que un modelo más pequeño responde más rápido; fíjate en la rapidez con que aparecen las palabras en tu primer prompt y tómala como referencia. Consulta el capítulo «Chips».`,
           `**¿Qué app es privada?** No se puede dar por hecho que ninguna lo sea. La inferencia en el dispositivo mantiene tus prompts fuera de los servidores de inferencia de un proveedor, pero una app aún puede enviar analíticas. Revisa la tarjeta de seguridad de los datos (Data safety), la política de privacidad y los permisos, y haz la prueba en modo avión; las apps de código abierto como PocketPal AI se pueden auditar, mientras que las afirmaciones de las de código cerrado se basan en la confianza. Consulta «Privacidad y realidad de la telemetría».`,
@@ -4906,7 +4906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Tamaños de modelo prácticos:** de 1 a 2 mil millones de parámetros con 4 a 6 GB de RAM; de 3 a 4 mil millones con 8 GB; de 7 a 8 mil millones con cuantización de pocos bits en 12 a 16 GB. Son reglas generales basadas en aritmética del tamaño de archivo, no resultados de benchmarks.',
+          '**Tamaños de modelo prácticos:** de 500 a 1000 millones de parámetros con 4 GB de RAM; de 1 a 2 mil millones con 6 GB; de 3 a 4 mil millones con 8 GB; de 7 a 8 mil millones con cuantización de pocos bits en 12 a 16 GB. Son reglas generales basadas en aritmética del tamaño de archivo, no resultados de benchmarks.',
           '**Gemini Nano mediante ML Kit GenAI:** la Prompt API admite texto y hasta 10 imágenes, con una entrada de menos de unos 4000 tokens, y solo funciona mientras la app que la llama está en primer plano ([Google](https://developers.google.com/ml-kit/genai)).',
           '**Gemma 4 E2B y E4B:** Google los presenta como la base de Gemini Nano 4 y afirma que E2B es hasta 3 veces más rápido que E4B; la AICore Developer Preview se abrió el 2 de abril de 2026 ([Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)).',
           '**Rutas para la NPU:** LiteRT tiene aceleradores para NPU de Qualcomm y MediaTek; Google informa de Gemma 3n E2B con más de 1600 tokens/seg de prefill y 28 tokens/seg de decodificación en una NPU Dimensity 9500 (Vivo X300 Pro, cifras de Google, contexto de 4K).',
@@ -4981,7 +4981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'RAM del teléfono': '4 GB', 'Tamaño del modelo (4 bits)': '0.5 a 1B', 'Modelos de ejemplo': 'Qwen3 0.6B, Gemma 3 1B', 'Qué esperar': 'Respuestas cortas, tareas simples' },
           { 'RAM del teléfono': '6 GB', 'Tamaño del modelo (4 bits)': '1 a 2B', 'Modelos de ejemplo': 'Qwen3 1.7B, SmolLM2 1.7B', 'Qué esperar': 'Chat utilizable, resúmenes básicos' },
           { 'RAM del teléfono': '8 GB', 'Tamaño del modelo (4 bits)': '3 a 4B', 'Modelos de ejemplo': 'Phi-4 Mini, Qwen3 4B', 'Qué esperar': 'El mejor equilibrio en la mayoría de los teléfonos' },
-          { 'RAM del teléfono': '12 GB', 'Tamaño del modelo (4 bits)': '4 a 8B (justo)', 'Modelos de ejemplo': 'Gemma 4 E4B, Llama 3.2 3B', 'Qué esperar': '7 a 8B solo con contexto pequeño' },
+          { 'RAM del teléfono': '12 GB', 'Tamaño del modelo (4 bits)': '4 a 8B (justo)', 'Modelos de ejemplo': 'Gemma 4 E4B, Llama 3.1 8B', 'Qué esperar': '7 a 8B solo con contexto pequeño' },
           { 'RAM del teléfono': '16 GB o más', 'Tamaño del modelo (4 bits)': '7 a 8B', 'Modelos de ejemplo': 'Modelos instruct de 7 a 8B', 'Qué esperar': 'Más lento, más calor, esperas más largas' },
         ],
         callouts: [
@@ -5521,7 +5521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Teléfono pequeño, modelo pequeño; tarea grande, servidor grande.` },
         ],
         items: [
-          `**4 a 6 GB, quiero un chat privado sencillo:** [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) con un modelo de 1 a 2 mil millones de parámetros, o [Ensu](/es/power-local-llm/ensu-review) si tienes al menos 4 GB.`,
+          `**4 a 6 GB, quiero un chat privado sencillo:** [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) con un modelo de 500 a 1000 millones de parámetros con 4 GB o de 1 a 2 mil millones con 6 GB, o [Ensu](/es/power-local-llm/ensu-review) si tienes al menos 4 GB.`,
           `**8 GB, quiero el mejor equilibrio cotidiano:** [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review) con un modelo de 3 a 4 mil millones de parámetros.`,
           `**12 a 16 GB, quiero el modelo más grande que quepa:** un modelo de 7 a 8 mil millones de parámetros con cuantización de pocos bits en un ejecutor de GGUF como [Maid](/es/power-local-llm/maid-review), con un contexto corto.`,
           `**Pixel 9 o Pixel 10:** prueba el modelo del sistema de Google mediante [PAIOS](/es/power-local-llm/paios-review), y usa Google AI Edge Gallery para los modelos Gemma.`,
@@ -5549,7 +5549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `Comprueba el almacenamiento y la RAM (1 minuto)`, whyItMatters: `Los modelos ocupan gigabytes; de 3 a 6 GB de almacenamiento libre cubren un primer modelo, y la RAM decide el tamaño. Mira en Ajustes, Acerca del teléfono.` },
           { title: `Instala una app (2 minutos)`, whyItMatters: `Usa [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review) desde Google Play. Una app cada vez mantiene los resultados comparables.` },
           { title: `Conéctate al Wi-Fi y enchufa el teléfono (1 minuto)`, whyItMatters: `La descarga es grande y el calentamiento mientras se carga es aceptable; los datos móviles pueden ser lentos y costosos.` },
-          { title: `Elige un modelo según la RAM (1 minuto)`, whyItMatters: `4 a 6 GB: 1 a 2B. 8 GB: 3 a 4B. 12 a 16 GB: 4 a 8B. En caso de duda, elige el más pequeño.` },
+          { title: `Elige un modelo según la RAM (1 minuto)`, whyItMatters: `4 GB: 0,5 a 1B. 6 GB: 1 a 2B. 8 GB: 3 a 4B. 12 a 16 GB: 4 a 8B. En caso de duda, elige el más pequeño.` },
           { title: `Descarga y carga el modelo (5 a 7 minutos)`, whyItMatters: `El tiempo depende de tu conexión y del tamaño del archivo; mantén la pantalla encendida hasta que termine.` },
           { title: `Envía un primer prompt (1 minuto)`, whyItMatters: `Pregunta algo sencillo. Fíjate en lo rápido que aparecen las palabras; esa es tu referencia.` },
           { title: `Prueba en modo avión (1 minuto)`, whyItMatters: `Activa el modo avión y pregunta de nuevo. Si responde, la inferencia es local para este modelo y esta app.` },
@@ -5567,12 +5567,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Una tabla para hacer una captura.** Son puntos de partida basados en la aritmética de RAM anterior y en lo que documenta cada app, no resultados de benchmarks.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Usa modelos de 1 a 2 mil millones de parámetros en teléfonos de 4 a 6 GB, de 3 a 4 mil millones en teléfonos de 8 GB, de 7 a 8 mil millones en teléfonos de 12 a 16 GB, y un servidor para cualquier cosa mayor.` },
+          { type: 'one-sentence', text: `Usa modelos de 500 a 1000 millones de parámetros en teléfonos de 4 GB, de 1 a 2 mil millones en teléfonos de 6 GB, de 3 a 4 mil millones en teléfonos de 8 GB, de 7 a 8 mil millones en teléfonos de 12 a 16 GB, y un servidor para cualquier cosa mayor.` },
           { type: 'plain-terms', text: `Ajusta primero el modelo a tu RAM y luego elige la app según la tarea.` },
         ],
         columns: ['Nivel de teléfono', 'Buena primera app', 'Tamaño del modelo', 'Ideal para'],
         rows: [
-          { 'Nivel de teléfono': '4 a 6 GB, económico', 'Buena primera app': '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)', 'Tamaño del modelo': '1 a 2B', 'Ideal para': 'Chat corto, reescritura simple' },
+          { 'Nivel de teléfono': '4 a 6 GB, económico', 'Buena primera app': '[PocketPal AI](/es/power-local-llm/pocketpal-ai-review)', 'Tamaño del modelo': '0,5 a 2B', 'Ideal para': 'Chat corto, reescritura simple' },
           { 'Nivel de teléfono': '8 GB, gama media', 'Buena primera app': '[Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review)', 'Tamaño del modelo': '3 a 4B', 'Ideal para': 'Chat cotidiano, preguntas con la cámara' },
           { 'Nivel de teléfono': '12 GB, gama alta', 'Buena primera app': '[Maid](/es/power-local-llm/maid-review)', 'Tamaño del modelo': '4 a 8B', 'Ideal para': 'Mejores respuestas, contexto corto' },
           { 'Nivel de teléfono': '16 GB, teléfono para juegos', 'Buena primera app': '[LM Playground](/es/power-local-llm/lm-playground-review)', 'Tamaño del modelo': '7 a 8B', 'Ideal para': 'Modelos locales más grandes' },
@@ -5628,7 +5628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: `¿Puedo ejecutar IA local en Android sin internet?`, a: `Sí. Descarga por Wi-Fi una app que funcione en el dispositivo, como PocketPal AI o Google AI Edge Gallery, y un modelo de 1 a 4 mil millones de parámetros, y úsala después en modo avión. La primera descarga necesita conexión; el chat, el dictado, la traducción y las preguntas sobre documentos pueden funcionar sin conexión después, con una calidad inferior a la IA en la nube.` },
-          { q: `¿Cuánta RAM necesito para ejecutar un LLM en mi teléfono Android?`, a: `Como regla general, 4 a 6 GB admiten modelos de 1 a 2 mil millones de parámetros, 8 GB admiten de 3 a 4 mil millones, y 12 a 16 GB pueden alojar de 7 a 8 mil millones con cuantización de pocos bits. Android y otras apps usan varios gigabytes, así que importa más la RAM libre que la cifra de la caja. Las apps pueden fijar sus propios mínimos.` },
+          { q: `¿Cuánta RAM necesito para ejecutar un LLM en mi teléfono Android?`, a: `Como regla general, 4 GB admiten modelos de 500 a 1000 millones de parámetros, 6 GB de 1 a 2 mil millones, 8 GB admiten de 3 a 4 mil millones, y 12 a 16 GB pueden alojar de 7 a 8 mil millones con cuantización de pocos bits. Android y otras apps usan varios gigabytes, así que importa más la RAM libre que la cifra de la caja. Las apps pueden fijar sus propios mínimos.` },
           { q: `¿Usan las apps de Android la NPU para los LLM locales?`, a: `Normalmente no. Las apps genéricas de GGUF se ejecutan en la CPU y a veces en la GPU. Existen rutas para la NPU mediante Google LiteRT, Qualcomm GenieX y MediaTek NeuroPilot, pero necesitan modelos preparados para un chip concreto. Google informa de grandes mejoras de velocidad en sus propios ejemplos, como Gemma 3n E2B en una NPU Dimensity 9500, pero son rutas para desarrolladores.` },
           { q: `¿Qué es Gemini Nano y puede usarlo cualquier app?`, a: `Gemini Nano es el modelo de Google para el dispositivo, gestionado por el servicio AICore de Android. Las apps acceden a él mediante ML Kit GenAI en teléfonos compatibles, como los Pixel 9 y 10 y modelos recientes de Galaxy y Xiaomi. Google dice que solo se ejecuta mientras la app está en primer plano, y que la Prompt API no es compatible con un bootloader desbloqueado.` },
           { q: `¿Cuál es la mejor app de IA local para Android?`, a: `No hay una única mejor. PocketPal AI es un ejecutor de GGUF gratuito y de código abierto con gran variedad de modelos; Google AI Edge Gallery es la app propia de Google para modelos de la familia Gemma; AnythingLLM Mobile encaja con las preguntas sobre documentos; LocalMind encaja con un teléfono que habla con tu propio servidor. Nuestro resumen de Android compara las opciones más conocidas.` },
@@ -5824,7 +5824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['Seu nível', 'Instalar ou usar', 'Primeiro modelo', 'Por que esta escolha'],
         rows: [
-          { 'Seu nível': 'Iniciante', 'Instalar ou usar': '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)', 'Primeiro modelo': '1 a 2B com 4 a 6 GB de RAM; 3 a 4B com 8 GB', 'Por que esta escolha': `Gratuito, com licença MIT e sem conta. Você escolhe o modelo, e um modelo grande demais simplesmente não carrega; se isso acontecer, desça um tamanho.` },
+          { 'Seu nível': 'Iniciante', 'Instalar ou usar': '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)', 'Primeiro modelo': '0,5 a 1B com 4 GB de RAM, 1 a 2B com 6 GB; 3 a 4B com 8 GB', 'Por que esta escolha': `Gratuito, com licença MIT e sem conta. Você escolhe o modelo, e um modelo grande demais simplesmente não carrega; se isso acontecer, desça um tamanho.` },
           { 'Seu nível': 'Avançado', 'Instalar ou usar': '[Maid](/pt/power-local-llm/maid-review)', 'Primeiro modelo': '4 a 8B com 12 GB; 7 a 8B com 16 GB, com contexto curto', 'Por que esta escolha': `Um executor de GGUF para o maior modelo que o seu celular consegue comportar. Espere um celular mais lento e mais quente, e mantenha o contexto curto.` },
           { 'Seu nível': 'Desenvolvedor', 'Instalar ou usar': 'ML Kit Prompt API ou LiteRT-LM', 'Primeiro modelo': 'Modelo do sistema do Google, ou o seu próprio modelo', 'Por que esta escolha': `A Prompt API cobre tarefas pequenas de texto com o modelo do sistema; o LiteRT-LM é para o seu próprio modelo. O capítulo “Caminhos para desenvolvedores” compara as outras rotas.` },
         ],
@@ -5840,7 +5840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `A RAM escolhe o modelo, o armazenamento o guarda e o modo avião comprova.` },
         ],
         items: [
-          `**Qual modelo devo baixar?** Siga a sua RAM: 1 a 2B com 4 a 6 GB, 3 a 4B com 8 GB e 4 a 8B com 12 a 16 GB, em que 7 a 8B só cabe com contexto curto. Na dúvida, escolha o menor. Veja “Faixas de RAM” mais abaixo.`,
+          `**Qual modelo devo baixar?** Siga a sua RAM: 0,5 a 1B com 4 GB, 1 a 2B com 6 GB, 3 a 4B com 8 GB e 4 a 8B com 12 a 16 GB, em que 7 a 8B só cabe com contexto curto. Na dúvida, escolha o menor. Veja “Faixas de RAM” mais abaixo.`,
           `**Quanto armazenamento eu preciso?** Deixe livres de 3 a 6 GB para um primeiro modelo, porque os arquivos de modelo são medidos em gigabytes. Veja “Primeira execução em 15 minutos”.`,
           `**Qual será a velocidade?** A PromptQuorum não executou novos testes de velocidade para este guia. A velocidade é limitada pela largura de banda da memória, então um modelo menor responde mais rápido; observe a rapidez com que as palavras aparecem no seu primeiro prompt e use isso como referência. Veja o capítulo “Chips”.`,
           `**Qual app é privado?** Nenhum pode ser presumido como privado. A inferência no dispositivo mantém seus prompts fora dos servidores de inferência de um fornecedor, mas um app ainda pode enviar dados de análise. Confira o cartão de segurança dos dados (Data safety), a política de privacidade e as permissões, e faça o teste no modo avião; apps de código aberto como o PocketPal AI podem ser auditados, enquanto as afirmações dos de código fechado dependem de confiança. Veja “Privacidade e a realidade da telemetria”.`,
@@ -5852,7 +5852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Fatos rápidos',
         items: [
-          '**Tamanhos práticos de modelo:** 1 a 2 bilhões de parâmetros com 4 a 6 GB de RAM; 3 a 4 bilhões com 8 GB; 7 a 8 bilhões com quantização de poucos bits em 12 a 16 GB. São regras práticas derivadas de contas de tamanho de arquivo, não resultados de benchmark.',
+          '**Tamanhos práticos de modelo:** 0,5 a 1 bilhão de parâmetros com 4 GB de RAM; 1 a 2 bilhões com 6 GB; 3 a 4 bilhões com 8 GB; 7 a 8 bilhões com quantização de poucos bits em 12 a 16 GB. São regras práticas derivadas de contas de tamanho de arquivo, não resultados de benchmark.',
           '**Gemini Nano via ML Kit GenAI:** a Prompt API aceita texto e até 10 imagens, com entrada abaixo de cerca de 4.000 tokens, e só funciona enquanto o app que a chama está em primeiro plano ([Google](https://developers.google.com/ml-kit/genai)).',
           '**Gemma 4 E2B e E4B:** o Google os chama de base do Gemini Nano 4 e diz que o E2B é até 3 vezes mais rápido que o E4B; o AICore Developer Preview foi aberto em 2 de abril de 2026 ([Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)).',
           '**Caminhos de NPU:** o LiteRT tem aceleradores para as NPUs da Qualcomm e da MediaTek; o Google relata o Gemma 3n E2B com mais de 1.600 tokens/s de prefill e 28 tokens/s de decode em uma NPU Dimensity 9500 (Vivo X300 Pro, números do Google, contexto de 4K).',
@@ -5927,7 +5927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'RAM do celular': '4 GB', 'Tamanho do modelo (4 bits)': '0.5 a 1B', 'Modelos de exemplo': 'Qwen3 0.6B, Gemma 3 1B', 'O que esperar': 'Respostas curtas, tarefas simples' },
           { 'RAM do celular': '6 GB', 'Tamanho do modelo (4 bits)': '1 a 2B', 'Modelos de exemplo': 'Qwen3 1.7B, SmolLM2 1.7B', 'O que esperar': 'Chat utilizável, resumos básicos' },
           { 'RAM do celular': '8 GB', 'Tamanho do modelo (4 bits)': '3 a 4B', 'Modelos de exemplo': 'Phi-4 Mini, Qwen3 4B', 'O que esperar': 'Melhor equilíbrio na maioria dos celulares' },
-          { 'RAM do celular': '12 GB', 'Tamanho do modelo (4 bits)': '4 a 8B (apertado)', 'Modelos de exemplo': 'Gemma 4 E4B, Llama 3.2 3B', 'O que esperar': '7 a 8B só com contexto pequeno' },
+          { 'RAM do celular': '12 GB', 'Tamanho do modelo (4 bits)': '4 a 8B (apertado)', 'Modelos de exemplo': 'Gemma 4 E4B, Llama 3.1 8B', 'O que esperar': '7 a 8B só com contexto pequeno' },
           { 'RAM do celular': '16 GB ou mais', 'Tamanho do modelo (4 bits)': '7 a 8B', 'Modelos de exemplo': 'Modelos instruct de 7 a 8B', 'O que esperar': 'Mais lento, mais quente, esperas maiores' },
         ],
         callouts: [
@@ -6467,7 +6467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `Celular pequeno, modelo pequeno; tarefa grande, servidor grande.` },
         ],
         items: [
-          `**4 a 6 GB, quero um chat privado simples:** [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) com um modelo de 1 a 2 bilhões de parâmetros, ou [Ensu](/pt/power-local-llm/ensu-review) se você tiver pelo menos 4 GB.`,
+          `**4 a 6 GB, quero um chat privado simples:** [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) com um modelo de 0,5 a 1 bilhão de parâmetros com 4 GB ou de 1 a 2 bilhões com 6 GB, ou [Ensu](/pt/power-local-llm/ensu-review) se você tiver pelo menos 4 GB.`,
           `**8 GB, quero o melhor equilíbrio no dia a dia:** [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou [Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review) com um modelo de 3 a 4 bilhões de parâmetros.`,
           `**12 a 16 GB, quero o maior modelo que couber:** um modelo de 7 a 8 bilhões de parâmetros com quantização de poucos bits em um executor GGUF como o [Maid](/pt/power-local-llm/maid-review), com um contexto curto.`,
           `**Pixel 9 ou Pixel 10:** experimente o modelo do sistema do Google pelo [PAIOS](/pt/power-local-llm/paios-review) e use o Google AI Edge Gallery para modelos Gemma.`,
@@ -6495,7 +6495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `Confira o armazenamento e a RAM (1 minuto)`, whyItMatters: `Os modelos têm gigabytes; 3 a 6 GB de armazenamento livre cobrem um primeiro modelo, e a RAM decide o tamanho. Veja em Configurações, Sobre o telefone.` },
           { title: `Instale um app (2 minutos)`, whyItMatters: `Use o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review) pelo Google Play. Um app de cada vez mantém os resultados comparáveis.` },
           { title: `Conecte-se ao Wi-Fi e ligue o carregador (1 minuto)`, whyItMatters: `O download é grande e o aquecimento durante a carga é aceitável; os dados móveis podem ser lentos e caros.` },
-          { title: `Escolha um modelo pela RAM (1 minuto)`, whyItMatters: `4 a 6 GB: 1 a 2B. 8 GB: 3 a 4B. 12 a 16 GB: 4 a 8B. Na dúvida, escolha o menor.` },
+          { title: `Escolha um modelo pela RAM (1 minuto)`, whyItMatters: `4 GB: 0,5 a 1B. 6 GB: 1 a 2B. 8 GB: 3 a 4B. 12 a 16 GB: 4 a 8B. Na dúvida, escolha o menor.` },
           { title: `Baixe e carregue o modelo (5 a 7 minutos)`, whyItMatters: `O tempo depende da sua conexão e do tamanho do arquivo; mantenha a tela ligada até terminar.` },
           { title: `Envie um primeiro prompt (1 minuto)`, whyItMatters: `Pergunte algo simples. Observe a rapidez com que as palavras aparecem; essa é a sua linha de base.` },
           { title: `Teste no modo avião (1 minuto)`, whyItMatters: `Ative o modo avião e pergunte de novo. Se responder, a inferência é local para esse modelo e esse app.` },
@@ -6513,12 +6513,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Uma tabela para tirar print.** São pontos de partida baseados nas contas de RAM acima e no que cada app documenta, não resultados de benchmark.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Use modelos de 1 a 2 bilhões de parâmetros em celulares de 4 a 6 GB, de 3 a 4 bilhões em celulares de 8 GB, de 7 a 8 bilhões em celulares de 12 a 16 GB e um servidor para qualquer coisa maior.` },
+          { type: 'one-sentence', text: `Use modelos de 0,5 a 1 bilhão de parâmetros em celulares de 4 GB, de 1 a 2 bilhões em celulares de 6 GB, de 3 a 4 bilhões em celulares de 8 GB, de 7 a 8 bilhões em celulares de 12 a 16 GB e um servidor para qualquer coisa maior.` },
           { type: 'plain-terms', text: `Associe primeiro o modelo à sua RAM, depois escolha o app para a tarefa.` },
         ],
         columns: ['Faixa de celular', 'Bom primeiro app', 'Tamanho do modelo', 'Melhor para'],
         rows: [
-          { 'Faixa de celular': '4 a 6 GB, de entrada', 'Bom primeiro app': '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)', 'Tamanho do modelo': '1 a 2B', 'Melhor para': 'Chat curto, reescrita simples' },
+          { 'Faixa de celular': '4 a 6 GB, de entrada', 'Bom primeiro app': '[PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)', 'Tamanho do modelo': '0,5 a 2B', 'Melhor para': 'Chat curto, reescrita simples' },
           { 'Faixa de celular': '8 GB, intermediário', 'Bom primeiro app': '[Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review)', 'Tamanho do modelo': '3 a 4B', 'Melhor para': 'Chat do dia a dia, perguntas pela câmera' },
           { 'Faixa de celular': '12 GB, topo de linha', 'Bom primeiro app': '[Maid](/pt/power-local-llm/maid-review)', 'Tamanho do modelo': '4 a 8B', 'Melhor para': 'Respostas melhores, contexto curto' },
           { 'Faixa de celular': '16 GB, celular gamer', 'Bom primeiro app': '[LM Playground](/pt/power-local-llm/lm-playground-review)', 'Tamanho do modelo': '7 a 8B', 'Melhor para': 'Modelos locais maiores' },
@@ -6574,7 +6574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: `Posso executar IA local no Android sem internet?`, a: `Sim. Baixe um app no dispositivo, como o PocketPal AI ou o Google AI Edge Gallery, e um modelo de 1 a 4 bilhões de parâmetros no Wi-Fi, e depois use-o no modo avião. O primeiro download precisa de conexão; depois disso, chat, ditado, tradução e perguntas sobre documentos podem funcionar offline, com qualidade abaixo da IA na nuvem.` },
-          { q: `De quanta RAM preciso para executar um LLM no meu celular Android?`, a: `Como regra prática, 4 a 6 GB comportam modelos de 1 a 2 bilhões de parâmetros, 8 GB comportam de 3 a 4 bilhões, e 12 a 16 GB podem comportar de 7 a 8 bilhões com quantização de poucos bits. O Android e outros apps usam vários gigabytes, então a RAM livre importa mais do que o número na caixa. Os apps podem definir os seus próprios mínimos.` },
+          { q: `De quanta RAM preciso para executar um LLM no meu celular Android?`, a: `Como regra prática, 4 GB comportam modelos de 0,5 a 1 bilhão de parâmetros, 6 GB de 1 a 2 bilhões, 8 GB comportam de 3 a 4 bilhões, e 12 a 16 GB podem comportar de 7 a 8 bilhões com quantização de poucos bits. O Android e outros apps usam vários gigabytes, então a RAM livre importa mais do que o número na caixa. Os apps podem definir os seus próprios mínimos.` },
           { q: `Os apps Android usam a NPU para LLMs locais?`, a: `Normalmente não. Apps genéricos de GGUF rodam na CPU e, às vezes, na GPU. Existem caminhos de NPU pelo Google LiteRT, pelo Qualcomm GenieX e pelo MediaTek NeuroPilot, mas exigem modelos preparados para um chip específico. O Google relata grandes ganhos de velocidade nos próprios exemplos, como o Gemma 3n E2B em uma NPU Dimensity 9500, mas esses são caminhos para desenvolvedores.` },
           { q: `O que é o Gemini Nano e qualquer app pode usá-lo?`, a: `O Gemini Nano é o modelo no dispositivo do Google, gerenciado pelo serviço AICore do Android. Os apps o acessam pelo ML Kit GenAI em celulares compatíveis, como Pixel 9 e 10 e modelos recentes de Galaxy e Xiaomi. O Google diz que ele só roda enquanto o app está em primeiro plano, e a Prompt API não tem suporte com o bootloader desbloqueado.` },
           { q: `Qual é o melhor app de IA local para Android?`, a: `Não existe um único melhor. O PocketPal AI é um executor GGUF gratuito e de código aberto com ampla escolha de modelos; o Google AI Edge Gallery é o app do próprio Google para modelos da família Gemma; o AnythingLLM Mobile serve para perguntas sobre documentos; o LocalMind serve para um celular que fala com o seu próprio servidor. O nosso comparativo para Android compara as opções mais conhecidas.` },
@@ -6770,7 +6770,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['مستواك', 'للتثبيت أو الاستخدام', 'النموذج الأول', 'سبب هذا الاختيار'],
         rows: [
-          { 'مستواك': 'مبتدئ', 'للتثبيت أو الاستخدام': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)', 'النموذج الأول': '1 إلى 2B مع 4 إلى 6 GB من RAM؛ 3 إلى 4B مع 8 GB', 'سبب هذا الاختيار': `مجاني، ومرخّص بترخيص MIT، ولا يحتاج إلى حساب. أنت من يختار النموذج، والنموذج الأكبر من اللازم لا يُحمَّل ببساطة؛ فإن حدث ذلك فانتقل إلى حجم أصغر.` },
+          { 'مستواك': 'مبتدئ', 'للتثبيت أو الاستخدام': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)', 'النموذج الأول': '0.5 إلى 1B مع 4 GB من RAM، و1 إلى 2B مع 6 GB؛ 3 إلى 4B مع 8 GB', 'سبب هذا الاختيار': `مجاني، ومرخّص بترخيص MIT، ولا يحتاج إلى حساب. أنت من يختار النموذج، والنموذج الأكبر من اللازم لا يُحمَّل ببساطة؛ فإن حدث ذلك فانتقل إلى حجم أصغر.` },
           { 'مستواك': 'متقدم', 'للتثبيت أو الاستخدام': '[Maid](/ar/power-local-llm/maid-review)', 'النموذج الأول': '4 إلى 8B مع 12 GB؛ 7 إلى 8B مع 16 GB، مع سياق قصير', 'سبب هذا الاختيار': `مشغّل GGUF لأكبر نموذج يستطيع هاتفك استيعابه. توقّع هاتفاً أبطأ وأسخن، وأبقِ السياق قصيراً.` },
           { 'مستواك': 'مطوّر', 'للتثبيت أو الاستخدام': 'ML Kit Prompt API أو LiteRT-LM', 'النموذج الأول': 'نموذج النظام من Google، أو نموذجك الخاص', 'سبب هذا الاختيار': `تغطي Prompt API المهام النصية الصغيرة على نموذج النظام؛ أما LiteRT-LM فهو لنموذجك الخاص. ويقارن فصل «مسارات المطورين» بين المسارات الأخرى.` },
         ],
@@ -6786,7 +6786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `ذاكرة RAM تختار النموذج، والتخزين يحتويه، ووضع الطيران يثبت ذلك.` },
         ],
         items: [
-          `**أي نموذج أنزّل؟** اختر بحسب ذاكرة RAM: 1 إلى 2B مع 4 إلى 6 GB، و3 إلى 4B مع 8 GB، و4 إلى 8B مع 12 إلى 16 GB، حيث لا يتسع 7 إلى 8B إلا مع سياق قصير. وعند الشك اختر الأصغر. انظر «فئات الذاكرة» أدناه.`,
+          `**أي نموذج أنزّل؟** اختر بحسب ذاكرة RAM: 0.5 إلى 1B مع 4 GB، و1 إلى 2B مع 6 GB، و3 إلى 4B مع 8 GB، و4 إلى 8B مع 12 إلى 16 GB، حيث لا يتسع 7 إلى 8B إلا مع سياق قصير. وعند الشك اختر الأصغر. انظر «فئات الذاكرة» أدناه.`,
           `**كم أحتاج من مساحة التخزين؟** وفّر 3 إلى 6 GB من المساحة الحرة لنموذج أول، لأن ملفات النماذج تُقاس بالغيغابايت. انظر «أول تشغيل في 15 دقيقة».`,
           `**ما سرعة التشغيل؟** لم تُجرِ PromptQuorum اختبارات سرعة جديدة لهذا الدليل. تتحدد السرعة بعرض نطاق الذاكرة، لذا يجيب النموذج الأصغر أسرع؛ لاحظ سرعة ظهور الكلمات عند أول prompt لك واعتبرها مرجعك. انظر فصل «الشرائح».`,
           `**أي تطبيق خاص؟** لا يمكن افتراض الخصوصية في أي منها. يُبقي الاستدلال على الجهاز الـ prompts الخاصة بك بعيداً عن خوادم الاستدلال لدى المورّد، لكن التطبيق قد يظل يرسل بيانات تحليلية. راجع بطاقة أمان البيانات (Data safety) وسياسة الخصوصية والأذونات، وأجرِ اختبار وضع الطيران؛ والتطبيقات مفتوحة المصدر مثل PocketPal AI يمكن تدقيقها، بينما تقوم ادعاءات التطبيقات مغلقة المصدر على الثقة. انظر «واقع الخصوصية والقياس عن بُعد».`,
@@ -6798,7 +6798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**أحجام النماذج العملية:** من 1 إلى 2 مليار معامل على ذاكرة 4 إلى 6 غيغابايت؛ ومن 3 إلى 4 مليارات على 8 غيغابايت؛ ومن 7 إلى 8 مليارات بتكميم منخفض البتات على 12 إلى 16 غيغابايت. هذه قواعد تقريبية مبنية على حساب حجم الملفات، لا نتائج اختبارات أداء.',
+          '**أحجام النماذج العملية:** من 0.5 إلى 1 مليار معامل على ذاكرة 4 غيغابايت؛ ومن 1 إلى 2 مليار على 6 غيغابايت؛ ومن 3 إلى 4 مليارات على 8 غيغابايت؛ ومن 7 إلى 8 مليارات بتكميم منخفض البتات على 12 إلى 16 غيغابايت. هذه قواعد تقريبية مبنية على حساب حجم الملفات، لا نتائج اختبارات أداء.',
           '**Gemini Nano عبر ML Kit GenAI:** تقبل Prompt API نصاً وما يصل إلى 10 صور، بمدخلات أقل من نحو 4000 رمز، ولا تعمل إلا حين يكون التطبيق المستدعي في المقدمة ([Google](https://developers.google.com/ml-kit/genai)).',
           '**Gemma 4 E2B وE4B:** تصفهما Google بأنهما أساس Gemini Nano 4 وتقول إن E2B أسرع بما يصل إلى 3 أضعاف من E4B؛ وقد انطلقت معاينة المطورين لـ AICore في 2 أبريل 2026 ([Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)).',
           '**مسارات NPU:** يوفر LiteRT مسرّعات NPU لـ Qualcomm وMediaTek؛ وتذكر Google أن Gemma 3n E2B بلغ أكثر من 1600 رمز/ث في مرحلة المعالجة المسبقة و28 رمز/ث في فك الترميز على NPU في Dimensity 9500 (Vivo X300 Pro، أرقام Google، سياق 4K).',
@@ -6873,7 +6873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ذاكرة الهاتف': '4 غيغابايت', 'حجم النموذج (4 بتات)': '0.5 إلى 1B', 'نماذج مثال': 'Qwen3 0.6B وGemma 3 1B', 'ما يمكن توقعه': 'إجابات قصيرة ومهام بسيطة' },
           { 'ذاكرة الهاتف': '6 غيغابايت', 'حجم النموذج (4 بتات)': '1 إلى 2B', 'نماذج مثال': 'Qwen3 1.7B وSmolLM2 1.7B', 'ما يمكن توقعه': 'دردشة صالحة للاستخدام وملخصات أساسية' },
           { 'ذاكرة الهاتف': '8 غيغابايت', 'حجم النموذج (4 بتات)': '3 إلى 4B', 'نماذج مثال': 'Phi-4 Mini وQwen3 4B', 'ما يمكن توقعه': 'أفضل توازن على معظم الهواتف' },
-          { 'ذاكرة الهاتف': '12 غيغابايت', 'حجم النموذج (4 بتات)': '4 إلى 8B (ضيّق)', 'نماذج مثال': 'Gemma 4 E4B وLlama 3.2 3B', 'ما يمكن توقعه': '7 إلى 8B بسياق صغير فقط' },
+          { 'ذاكرة الهاتف': '12 غيغابايت', 'حجم النموذج (4 بتات)': '4 إلى 8B (ضيّق)', 'نماذج مثال': 'Gemma 4 E4B وLlama 3.1 8B', 'ما يمكن توقعه': '7 إلى 8B بسياق صغير فقط' },
           { 'ذاكرة الهاتف': '16 غيغابايت فأكثر', 'حجم النموذج (4 بتات)': '7 إلى 8B', 'نماذج مثال': 'نماذج instruct بحجم 7 إلى 8B', 'ما يمكن توقعه': 'أبطأ وأسخن وانتظار أطول' },
         ],
         callouts: [
@@ -7413,7 +7413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `هاتف صغير، نموذج صغير؛ مهمة كبيرة، خادم كبير.` },
         ],
         items: [
-          `**من 4 إلى 6 غيغابايت، وتريد دردشة خاصة بسيطة:** [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) بنموذج من 1 إلى 2 مليار معامل، أو [Ensu](/ar/power-local-llm/ensu-review) إن كانت لديك 4 غيغابايت على الأقل.`,
+          `**من 4 إلى 6 غيغابايت، وتريد دردشة خاصة بسيطة:** [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) بنموذج من 0.5 إلى 1 مليار معامل على 4 غيغابايت أو من 1 إلى 2 مليار على 6 غيغابايت، أو [Ensu](/ar/power-local-llm/ensu-review) إن كانت لديك 4 غيغابايت على الأقل.`,
           `**8 غيغابايت، وتريد أفضل توازن يومي:** [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review) بنموذج من 3 إلى 4 مليارات معامل.`,
           `**من 12 إلى 16 غيغابايت، وتريد أكبر نموذج يتسع:** نموذج من 7 إلى 8 مليارات معامل بتكميم منخفض البتات في مشغّل GGUF مثل [Maid](/ar/power-local-llm/maid-review)، بسياق قصير.`,
           `**Pixel 9 أو Pixel 10:** جرّب نموذج Google للنظام عبر [PAIOS](/ar/power-local-llm/paios-review)، واستخدم Google AI Edge Gallery لنماذج Gemma.`,
@@ -7441,7 +7441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `افحص التخزين والذاكرة (دقيقة واحدة)`, whyItMatters: `النماذج بالغيغابايت؛ وتكفي مساحة تخزين حرة من 3 إلى 6 غيغابايت لنموذج أول، والذاكرة تحدد الحجم. انظر في الإعدادات، حول الهاتف.` },
           { title: `ثبّت تطبيقاً واحداً (دقيقتان)`, whyItMatters: `استخدم [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review) من Google Play. تطبيق واحد في كل مرة يُبقي النتائج قابلة للمقارنة.` },
           { title: `اتصل بشبكة Wi-Fi وصِل الشاحن (دقيقة واحدة)`, whyItMatters: `التنزيل كبير والتسخين أثناء الشحن مقبول؛ وقد تكون بيانات الجوال بطيئة ومكلفة.` },
-          { title: `اختر نموذجاً حسب الذاكرة (دقيقة واحدة)`, whyItMatters: `من 4 إلى 6 غيغابايت: من 1 إلى 2B. و8 غيغابايت: من 3 إلى 4B. ومن 12 إلى 16 غيغابايت: من 4 إلى 8B. وعند الشك اختر الأصغر.` },
+          { title: `اختر نموذجاً حسب الذاكرة (دقيقة واحدة)`, whyItMatters: `4 غيغابايت: من 0.5 إلى 1B. و6 غيغابايت: من 1 إلى 2B. و8 غيغابايت: من 3 إلى 4B. ومن 12 إلى 16 غيغابايت: من 4 إلى 8B. وعند الشك اختر الأصغر.` },
           { title: `نزّل النموذج وحمّله (من 5 إلى 7 دقائق)`, whyItMatters: `يعتمد الوقت على اتصالك وحجم الملف؛ أبقِ الشاشة مضاءة حتى ينتهي.` },
           { title: `أرسل أول موجّه (دقيقة واحدة)`, whyItMatters: `اسأل شيئاً بسيطاً. لاحظ سرعة ظهور الكلمات؛ فهذا خط الأساس لديك.` },
           { title: `اختبر في وضع الطيران (دقيقة واحدة)`, whyItMatters: `فعّل وضع الطيران واسأل مجدداً. إن أجاب فالاستدلال محلي لهذا النموذج وهذا التطبيق.` },
@@ -7459,12 +7459,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**جدول واحد يستحق لقطة شاشة.** هذه نقاط بداية مبنية على حساب الذاكرة أعلاه وعلى ما يوثّقه كل تطبيق، لا نتائج اختبارات أداء.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `استخدم نماذج من 1 إلى 2 مليار معامل على هواتف 4 إلى 6 غيغابايت، ومن 3 إلى 4 مليارات على هواتف 8 غيغابايت، ومن 7 إلى 8 مليارات على هواتف 12 إلى 16 غيغابايت، وخادماً لأي شيء أكبر.` },
+          { type: 'one-sentence', text: `استخدم نماذج من 0.5 إلى 1 مليار معامل على هواتف 4 غيغابايت، ومن 1 إلى 2 مليار على هواتف 6 غيغابايت، ومن 3 إلى 4 مليارات على هواتف 8 غيغابايت، ومن 7 إلى 8 مليارات على هواتف 12 إلى 16 غيغابايت، وخادماً لأي شيء أكبر.` },
           { type: 'plain-terms', text: `طابق النموذج مع ذاكرتك أولاً، ثم اختر التطبيق للمهمة.` },
         ],
         columns: ['فئة الهاتف', 'تطبيق أول جيد', 'حجم النموذج', 'الأنسب لـ'],
         rows: [
-          { 'فئة الهاتف': '4 إلى 6 غيغابايت، اقتصادي', 'تطبيق أول جيد': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)', 'حجم النموذج': '1 إلى 2B', 'الأنسب لـ': 'دردشة قصيرة وإعادة صياغة بسيطة' },
+          { 'فئة الهاتف': '4 إلى 6 غيغابايت، اقتصادي', 'تطبيق أول جيد': '[PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)', 'حجم النموذج': '0.5 إلى 2B', 'الأنسب لـ': 'دردشة قصيرة وإعادة صياغة بسيطة' },
           { 'فئة الهاتف': '8 غيغابايت، متوسط الفئة', 'تطبيق أول جيد': '[Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review)', 'حجم النموذج': '3 إلى 4B', 'الأنسب لـ': 'دردشة يومية وأسئلة الكاميرا' },
           { 'فئة الهاتف': '12 غيغابايت، رائد', 'تطبيق أول جيد': '[Maid](/ar/power-local-llm/maid-review)', 'حجم النموذج': '4 إلى 8B', 'الأنسب لـ': 'إجابات أفضل وسياق قصير' },
           { 'فئة الهاتف': '16 غيغابايت، هاتف ألعاب', 'تطبيق أول جيد': '[LM Playground](/ar/power-local-llm/lm-playground-review)', 'حجم النموذج': '7 إلى 8B', 'الأنسب لـ': 'نماذج محلية أكبر' },
@@ -7520,7 +7520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: `هل أستطيع تشغيل الذكاء الاصطناعي المحلي على Android دون إنترنت؟`, a: `نعم. نزّل تطبيقاً يعمل على الجهاز مثل PocketPal AI أو Google AI Edge Gallery ونموذجاً من 1 إلى 4 مليارات معامل عبر Wi-Fi، ثم استخدمه في وضع الطيران. يحتاج التنزيل الأول إلى اتصال؛ ويمكن أن تعمل الدردشة والإملاء والترجمة وأسئلة المستندات دون اتصال بعد ذلك، بجودة أدنى من الذكاء الاصطناعي السحابي.` },
-          { q: `كم ذاكرة أحتاج لتشغيل LLM على هاتف Android؟`, a: `كقاعدة تقريبية، تتسع 4 إلى 6 غيغابايت لنماذج من 1 إلى 2 مليار معامل، و8 غيغابايت لنماذج من 3 إلى 4 مليارات، ويمكن لـ 12 إلى 16 غيغابايت حمل من 7 إلى 8 مليارات بتكميم منخفض البتات. يستهلك Android والتطبيقات الأخرى عدة غيغابايت، فالذاكرة الحرة أهم من الرقم المكتوب على العلبة. وقد تضع التطبيقات حدوداً دنيا خاصة بها.` },
+          { q: `كم ذاكرة أحتاج لتشغيل LLM على هاتف Android؟`, a: `كقاعدة تقريبية، تتسع 4 غيغابايت لنماذج من 0.5 إلى 1 مليار معامل، و6 غيغابايت لنماذج من 1 إلى 2 مليار، و8 غيغابايت لنماذج من 3 إلى 4 مليارات، ويمكن لـ 12 إلى 16 غيغابايت حمل من 7 إلى 8 مليارات بتكميم منخفض البتات. يستهلك Android والتطبيقات الأخرى عدة غيغابايت، فالذاكرة الحرة أهم من الرقم المكتوب على العلبة. وقد تضع التطبيقات حدوداً دنيا خاصة بها.` },
           { q: `هل تستخدم تطبيقات Android وحدة NPU لنماذج LLM المحلية؟`, a: `عادةً لا. تعمل تطبيقات GGUF العامة على المعالج وأحياناً وحدة الرسوميات. توجد مسارات NPU عبر Google LiteRT وQualcomm GenieX وMediaTek NeuroPilot، لكنها تحتاج نماذج مُعدّة لشريحة محددة. وتذكر Google تسريعات كبيرة لأمثلتها الخاصة، مثل Gemma 3n E2B على NPU في Dimensity 9500، لكنها مسارات للمطورين.` },
           { q: `ما هو Gemini Nano وهل يستطيع أي تطبيق استخدامه؟`, a: `Gemini Nano هو نموذج Google على الجهاز، تديره خدمة AICore في Android. تصل إليه التطبيقات عبر ML Kit GenAI على الهواتف المدعومة، مثل Pixel 9 وPixel 10 وطرازات حديثة من Galaxy وXiaomi. وتقول Google إنه يعمل فقط حين يكون التطبيق في المقدمة، وإن Prompt API غير مدعومة مع محمّل إقلاع مفتوح.` },
           { q: `ما أفضل تطبيق ذكاء اصطناعي محلي لنظام Android؟`, a: `لا يوجد تطبيق أفضل واحد. PocketPal AI مشغّل GGUF مجاني ومفتوح المصدر بخيارات نماذج واسعة؛ وGoogle AI Edge Gallery هو تطبيق Google لنماذج عائلة Gemma؛ وAnythingLLM Mobile يناسب أسئلة المستندات؛ وLocalMind يناسب هاتفاً يتحدث إلى خادمك الخاص. وتقارن جولتنا لتطبيقات Android أشهر الخيارات.` },
@@ -7716,7 +7716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         columns: ['사용자 수준', '설치 또는 사용', '첫 모델', '이 앱을 고른 이유'],
         rows: [
-          { '사용자 수준': '초보자', '설치 또는 사용': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)', '첫 모델': '4~6 GB RAM이면 1~2B, 8 GB이면 3~4B', '이 앱을 고른 이유': `무료이며 MIT 라이선스이고 계정이 필요 없습니다. 모델은 직접 선택하며, 너무 큰 모델은 단지 불러와지지 않을 뿐이므로 그럴 때는 한 단계 작은 모델로 내리십시오.` },
+          { '사용자 수준': '초보자', '설치 또는 사용': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)', '첫 모델': 'RAM 4 GB이면 0.5~1B, 6 GB이면 1~2B, 8 GB이면 3~4B', '이 앱을 고른 이유': `무료이며 MIT 라이선스이고 계정이 필요 없습니다. 모델은 직접 선택하며, 너무 큰 모델은 단지 불러와지지 않을 뿐이므로 그럴 때는 한 단계 작은 모델로 내리십시오.` },
           { '사용자 수준': '고급 사용자', '설치 또는 사용': '[Maid](/ko/power-local-llm/maid-review)', '첫 모델': '12 GB이면 4~8B, 16 GB이면 7~8B, 짧은 컨텍스트 사용', '이 앱을 고른 이유': `스마트폰이 담을 수 있는 가장 큰 모델을 위한 GGUF 실행기입니다. 스마트폰이 더 느려지고 더 뜨거워질 것으로 예상해야 하며, 컨텍스트는 짧게 유지하십시오.` },
           { '사용자 수준': '개발자', '설치 또는 사용': 'ML Kit Prompt API 또는 LiteRT-LM', '첫 모델': 'Google 시스템 모델 또는 직접 준비한 모델', '이 앱을 고른 이유': `Prompt API는 시스템 모델로 작은 텍스트 작업을 처리하고, LiteRT-LM은 직접 준비한 모델용입니다. 다른 경로는 '개발자 경로' 장에서 비교합니다.` },
         ],
@@ -7732,7 +7732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `RAM이 모델을 고르고, 저장 공간이 모델을 담고, 비행기 모드가 이를 확인해 줍니다.` },
         ],
         items: [
-          `**어떤 모델을 내려받아야 합니까?** RAM에 맞추십시오. 4~6 GB이면 1~2B, 8 GB이면 3~4B, 12~16 GB이면 4~8B이며, 7~8B는 짧은 컨텍스트에서만 들어갑니다. 확신이 없으면 더 작은 모델을 고르십시오. 아래의 'RAM 구간'을 참고하십시오.`,
+          `**어떤 모델을 내려받아야 합니까?** RAM에 맞추십시오. 4 GB이면 0.5~1B, 6 GB이면 1~2B, 8 GB이면 3~4B, 12~16 GB이면 4~8B이며, 7~8B는 짧은 컨텍스트에서만 들어갑니다. 확신이 없으면 더 작은 모델을 고르십시오. 아래의 'RAM 구간'을 참고하십시오.`,
           `**저장 공간은 얼마나 필요합니까?** 첫 모델을 위해 3~6 GB의 여유 공간을 확보하십시오. 모델 파일은 기가바이트 단위이기 때문입니다. '15분 만에 첫 실행'을 참고하십시오.`,
           `**얼마나 빠르게 실행됩니까?** PromptQuorum은 이 가이드를 위해 새로운 속도 테스트를 실행하지 않았습니다. 속도는 메모리 대역폭에 제한되므로 작은 모델일수록 더 빨리 답합니다. 첫 prompt에서 단어가 나타나는 속도를 기록해 두고 이를 기준으로 삼으십시오. '칩' 장을 참고하십시오.`,
           `**어떤 앱이 프라이빗합니까?** 프라이빗하다고 가정할 수 있는 앱은 없습니다. 온디바이스 추론은 prompt가 공급업체의 추론 서버로 가지 않게 하지만, 앱이 분석 데이터를 보낼 수는 있습니다. Data safety 카드, 개인정보 처리방침, 권한을 확인하고 비행기 모드 테스트를 하십시오. PocketPal AI 같은 오픈 소스 앱은 감사할 수 있지만, 클로즈드 소스의 주장은 신뢰에 의존합니다. '개인정보와 원격 측정의 현실'을 참고하십시오.`,
@@ -7744,7 +7744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: '빠른 사실',
         items: [
-          '**현실적인 모델 크기:** RAM 4~6 GB에서 10억~20억 개 파라미터, 8 GB에서 30억~40억 개, RAM 12~16 GB에서 저비트 양자화로 70억~80억 개. 이는 파일 크기 계산에서 나온 경험칙이며 벤치마크 결과가 아닙니다.',
+          '**현실적인 모델 크기:** RAM 4 GB에서 5억~10억 개 파라미터, 6 GB에서 10억~20억 개, 8 GB에서 30억~40억 개, RAM 12~16 GB에서 저비트 양자화로 70억~80억 개. 이는 파일 크기 계산에서 나온 경험칙이며 벤치마크 결과가 아닙니다.',
           '**ML Kit GenAI의 Gemini Nano:** Prompt API는 텍스트와 최대 10개의 이미지를 받고, 입력은 약 4,000 토큰 미만이며, 호출한 앱이 포그라운드에 있을 때만 동작합니다([Google](https://developers.google.com/ml-kit/genai)).',
           '**Gemma 4 E2B와 E4B:** Google은 이 모델을 Gemini Nano 4의 기반이라고 부르며 E2B가 E4B보다 최대 3배 빠르다고 밝힙니다. AICore Developer Preview는 2026년 4월 2일에 열렸습니다([Android Developers Blog](https://developer.android.com/blog/posts/announcing-gemma-4-in-the-ai-core-developer-preview)).',
           '**NPU 경로:** LiteRT에는 Qualcomm과 MediaTek NPU 가속기가 있습니다. Google은 Dimensity 9500 NPU(Vivo X300 Pro, Google 수치, 4K 컨텍스트)에서 Gemma 3n E2B가 프리필 초당 1,600 토큰 이상, 디코드 초당 28 토큰이라고 보고합니다.',
@@ -7819,7 +7819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '스마트폰 RAM': '4 GB', '모델 크기(4비트)': '0.5~1B', '예시 모델': 'Qwen3 0.6B, Gemma 3 1B', '기대할 수 있는 것': '짧은 답변, 간단한 작업' },
           { '스마트폰 RAM': '6 GB', '모델 크기(4비트)': '1~2B', '예시 모델': 'Qwen3 1.7B, SmolLM2 1.7B', '기대할 수 있는 것': '쓸 만한 채팅, 기본 요약' },
           { '스마트폰 RAM': '8 GB', '모델 크기(4비트)': '3~4B', '예시 모델': 'Phi-4 Mini, Qwen3 4B', '기대할 수 있는 것': '대부분의 스마트폰에서 최적의 균형' },
-          { '스마트폰 RAM': '12 GB', '모델 크기(4비트)': '4~8B(빠듯함)', '예시 모델': 'Gemma 4 E4B, Llama 3.2 3B', '기대할 수 있는 것': '7~8B는 작은 컨텍스트에서만' },
+          { '스마트폰 RAM': '12 GB', '모델 크기(4비트)': '4~8B(빠듯함)', '예시 모델': 'Gemma 4 E4B, Llama 3.1 8B', '기대할 수 있는 것': '7~8B는 작은 컨텍스트에서만' },
           { '스마트폰 RAM': '16 GB 이상', '모델 크기(4비트)': '7~8B', '예시 모델': '7~8B instruct 모델', '기대할 수 있는 것': '더 느리고, 더 뜨겁고, 대기 시간이 긺' },
         ],
         callouts: [
@@ -8359,7 +8359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `작은 스마트폰에는 작은 모델, 큰 작업에는 큰 서버.` },
         ],
         items: [
-          `**RAM 4~6 GB, 간단한 비공개 채팅을 원함:** 10억~20억 개 파라미터 모델의 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), 또는 RAM이 4 GB 이상이라면 [Ensu](/ko/power-local-llm/ensu-review).`,
+          `**RAM 4~6 GB, 간단한 비공개 채팅을 원함:** 4 GB이면 5억~10억 개, 6 GB이면 10억~20억 개 파라미터 모델의 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), 또는 RAM이 4 GB 이상이라면 [Ensu](/ko/power-local-llm/ensu-review).`,
           `**RAM 8 GB, 최고의 일상 균형을 원함:** 30억~40억 개 파라미터 모델의 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review) 또는 [Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review).`,
           `**RAM 12~16 GB, 들어가는 가장 큰 모델을 원함:** [Maid](/ko/power-local-llm/maid-review) 같은 GGUF 러너에서 짧은 컨텍스트로 저비트 양자화한 70억~80억 개 파라미터 모델.`,
           `**Pixel 9 또는 Pixel 10:** [PAIOS](/ko/power-local-llm/paios-review)로 Google의 시스템 모델을 시도하고, Gemma 모델에는 Google AI Edge Gallery를 사용하십시오.`,
@@ -8387,7 +8387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: `저장 공간과 RAM 확인(1분)`, whyItMatters: `모델은 수 GB입니다. 첫 모델에는 3~6 GB의 여유 저장 공간이면 충분하며, 크기는 RAM이 정합니다. 설정, 휴대전화 정보에서 확인하십시오.` },
           { title: `앱 하나 설치(2분)`, whyItMatters: `Google Play에서 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review) 또는 [Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review)를 사용하십시오. 한 번에 앱 하나만 쓰면 결과를 비교할 수 있습니다.` },
           { title: `Wi-Fi 연결과 충전(1분)`, whyItMatters: `다운로드가 크며 충전 중 발열은 괜찮습니다. 모바일 데이터는 느리고 비쌀 수 있습니다.` },
-          { title: `RAM에 맞춰 모델 선택(1분)`, whyItMatters: `4~6 GB: 1~2B. 8 GB: 3~4B. 12~16 GB: 4~8B. 망설여지면 더 작은 것을 고르십시오.` },
+          { title: `RAM에 맞춰 모델 선택(1분)`, whyItMatters: `4 GB: 0.5~1B. 6 GB: 1~2B. 8 GB: 3~4B. 12~16 GB: 4~8B. 망설여지면 더 작은 것을 고르십시오.` },
           { title: `모델 다운로드와 불러오기(5~7분)`, whyItMatters: `시간은 연결 상태와 파일 크기에 따라 다릅니다. 끝날 때까지 화면을 켜 두십시오.` },
           { title: `첫 프롬프트 보내기(1분)`, whyItMatters: `간단한 것을 물어보십시오. 단어가 나타나는 속도를 기록해 두십시오. 이것이 기준선입니다.` },
           { title: `비행기 모드에서 테스트(1분)`, whyItMatters: `비행기 모드를 켜고 다시 물어보십시오. 답하면 이 모델과 앱에서 추론이 로컬입니다.` },
@@ -8405,12 +8405,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**스크린샷으로 남길 표 하나.** 이는 위의 RAM 계산과 각 앱이 문서화한 내용에 따른 출발점이며 벤치마크 결과가 아닙니다.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `RAM 4~6 GB 스마트폰에는 10억~20억 개 파라미터 모델을, 8 GB에는 30억~40억 개를, RAM 12~16 GB에는 70억~80억 개를 쓰고, 그보다 큰 것은 서버를 쓰십시오.` },
+          { type: 'one-sentence', text: `RAM 4 GB 스마트폰에는 5억~10억 개, 6 GB에는 10억~20억 개 파라미터 모델을, 8 GB에는 30억~40억 개를, RAM 12~16 GB에는 70억~80억 개를 쓰고, 그보다 큰 것은 서버를 쓰십시오.` },
           { type: 'plain-terms', text: `먼저 모델을 RAM에 맞추고, 그다음 작업에 맞는 앱을 고르십시오.` },
         ],
         columns: ['스마트폰 등급', '첫 앱으로 좋은 것', '모델 크기', '적합한 용도'],
         rows: [
-          { '스마트폰 등급': 'RAM 4~6 GB, 보급형', '첫 앱으로 좋은 것': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)', '모델 크기': '1~2B', '적합한 용도': '짧은 채팅, 간단한 문장 다듬기' },
+          { '스마트폰 등급': 'RAM 4~6 GB, 보급형', '첫 앱으로 좋은 것': '[PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)', '모델 크기': '0.5~2B', '적합한 용도': '짧은 채팅, 간단한 문장 다듬기' },
           { '스마트폰 등급': 'RAM 8 GB, 중급', '첫 앱으로 좋은 것': '[Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review)', '모델 크기': '3~4B', '적합한 용도': '일상 채팅, 카메라 질문' },
           { '스마트폰 등급': 'RAM 12 GB, 플래그십', '첫 앱으로 좋은 것': '[Maid](/ko/power-local-llm/maid-review)', '모델 크기': '4~8B', '적합한 용도': '더 나은 답변, 짧은 컨텍스트' },
           { '스마트폰 등급': 'RAM 16 GB, 게이밍 스마트폰', '첫 앱으로 좋은 것': '[LM Playground](/ko/power-local-llm/lm-playground-review)', '모델 크기': '7~8B', '적합한 용도': '더 큰 로컬 모델' },
@@ -8466,7 +8466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: `인터넷 없이 Android에서 로컬 AI를 실행할 수 있습니까?`, a: `예. PocketPal AI나 Google AI Edge Gallery 같은 온디바이스 앱과 10억~40억 개 파라미터 모델을 Wi-Fi에서 내려받은 뒤 비행기 모드에서 사용하십시오. 처음 다운로드에는 연결이 필요하며, 이후 채팅, 받아쓰기, 번역, 문서 질문은 오프라인에서 동작할 수 있고 품질은 클라우드 AI보다 낮습니다.` },
-          { q: `Android 스마트폰에서 LLM을 실행하려면 RAM이 얼마나 필요합니까?`, a: `경험칙으로 4~6 GB는 10억~20억 개 파라미터 모델, 8 GB는 30억~40억 개, 12~16 GB는 저비트 양자화로 70억~80억 개를 담을 수 있습니다. Android와 다른 앱이 수 GB를 쓰므로 상자에 적힌 숫자보다 여유 RAM이 더 중요합니다. 앱이 자체 하한을 정할 수도 있습니다.` },
+          { q: `Android 스마트폰에서 LLM을 실행하려면 RAM이 얼마나 필요합니까?`, a: `경험칙으로 4 GB는 5억~10억 개, 6 GB는 10억~20억 개 파라미터 모델, 8 GB는 30억~40억 개, 12~16 GB는 저비트 양자화로 70억~80억 개를 담을 수 있습니다. Android와 다른 앱이 수 GB를 쓰므로 상자에 적힌 숫자보다 여유 RAM이 더 중요합니다. 앱이 자체 하한을 정할 수도 있습니다.` },
           { q: `Android 앱은 로컬 LLM에 NPU를 사용합니까?`, a: `대개 사용하지 않습니다. 범용 GGUF 앱은 CPU에서, 때로는 GPU에서 실행됩니다. Google LiteRT, Qualcomm GenieX, MediaTek NeuroPilot을 통한 NPU 경로가 있지만 특정 칩에 맞게 준비된 모델이 필요합니다. Google은 Dimensity 9500 NPU의 Gemma 3n E2B 같은 자체 예시에서 큰 속도 향상을 보고하지만, 이는 개발자용 경로입니다.` },
           { q: `Gemini Nano는 무엇이며 어떤 앱이든 사용할 수 있습니까?`, a: `Gemini Nano는 Android의 AICore 서비스가 관리하는 Google의 온디바이스 모델입니다. 앱은 Pixel 9과 10, 최신 Galaxy 및 Xiaomi 모델 같은 지원 스마트폰에서 ML Kit GenAI로 접근합니다. Google은 앱이 포그라운드에 있을 때만 실행되며 Prompt API는 부트로더가 잠금 해제된 상태에서 지원되지 않는다고 밝힙니다.` },
           { q: `Android용 최고의 로컬 AI 앱은 무엇입니까?`, a: `단 하나의 최고는 없습니다. PocketPal AI는 모델 선택 폭이 넓은 무료 오픈소스 GGUF 러너이고, Google AI Edge Gallery는 Gemma 계열 모델을 위한 Google 자체 앱이며, AnythingLLM Mobile은 문서 질문에, LocalMind는 자신의 서버와 통신하는 스마트폰에 맞습니다. 우리의 Android 종합 비교가 가장 잘 알려진 선택지를 비교합니다.` },
