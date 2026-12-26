@@ -21,13 +21,13 @@ export const en: ListCopy = {
   readTime: '8 min read',
   primaryTerm: 'local ai video editing apps for mac',
   targetKeywords: ['ai video editor mac offline', 'best video editor for mac with ai', 'free ai video editor mac', 'mac video editor auto subtitles', 'video upscaler mac', 'open source video editor mac', 'video editor apple silicon', 'local ai video editor macos'],
-  leadAnswerBlock: '**Start with Shotcut or Kdenlive: both are free, open-source editors with macOS builds and automatic subtitles from speech models. Pick DaVinci Resolve Studio for a paid suite optimized for Apple silicon, AutoClip for short clips and Topaz Video for upscaling.**',
+  leadAnswerBlock: '**Start with Shotcut or Kdenlive: both are free, open-source editors with macOS builds and automatic subtitles from speech models. Pick DaVinci Resolve Studio for a paid suite its maker describes as optimized for Apple silicon, AutoClip for short clips and Topaz Video for upscaling.**',
   quickAnswer: {
     question: 'Which video editing app should I pick on a Mac for local AI?',
     answer: 'It depends on your chip, your macOS version and the job. Shotcut and Kdenlive are the free editors with speech-to-text subtitles, DaVinci Resolve Studio is the paid suite the maker says is optimized for Apple silicon, AutoClip makes short clips, and Topaz Video and VideoProc Converter AI enhance footage.',
     bullets: [
       'Free editor with a universal macOS build: Shotcut. Free editor with separate Apple silicon and Intel installers: Kdenlive.',
-      'Paid suite with Neural Engine tools, optimized for Apple silicon: DaVinci Resolve Studio.',
+      'Paid suite with Neural Engine tools that its maker describes as optimized for Apple silicon: DaVinci Resolve Studio.',
       'Long video into captioned clips on an Apple silicon Mac: AutoClip. Screen recordings with local captions: OpenScreen.',
       'An editor that a coding agent operates, Apple silicon only: BaoCut.',
       'Upscaling and clean-up: Topaz Video or VideoProc Converter AI, both paid; for every operating system see the [parent list](/power-local-llm/best-local-ai-video-editing-apps).',
@@ -39,7 +39,7 @@ export const en: ListCopy = {
     plain: 'Video editing here means cutting footage, adding captions, making short clips and enhancing quality. “Local” means the app does that work on your own Mac instead of a web service. Some apps also offer cloud models or cloud rendering, so check the Runs column.',
     items: [
       'Free editors with speech-to-text subtitles: {app:shotcut} (universal macOS build) and {app:kdenlive} (Apple silicon and Intel installers).',
-      'Paid suite built for Apple silicon: {app:davinci-resolve-studio}. Paid enhancers: {app:topaz-video} and {app:videoproc-converter-ai}.',
+      'Paid suite its maker describes as optimized for Apple silicon: {app:davinci-resolve-studio}. Paid enhancers: {app:topaz-video} and {app:videoproc-converter-ai}.',
       'Long video into clips: {app:autoclip}. Screen recordings: {app:openscreen}. An agent-operated editor: {app:baocut}.',
       'Check your chip first: AutoClip’s desktop app and BaoCut’s packages target Apple silicon.',
       'Making a new video from a text prompt is a different job; see the generation list under Related Reading.',
@@ -50,7 +50,7 @@ export const en: ListCopy = {
     text: '**Choose the job first, then check that the app’s Mac build matches your chip and macOS version.** This page covers the Mac only; the [video editing list for all devices](/power-local-llm/best-local-ai-video-editing-apps) has the wider spread, and each line below names the app to try first.',
     items: [
       '**A free editor for everyday cutting with subtitles from speech:** {app:shotcut}, or {app:kdenlive} if you want separate Apple silicon and Intel installers. {app:concat} is a free editor whose README lists both Intel and Apple silicon builds.',
-      '**A paid suite for colour, audio and AI tools built for Apple silicon:** {app:davinci-resolve-studio}.',
+      '**A paid suite for colour, audio and AI tools, which its maker describes as optimized for Apple silicon:** {app:davinci-resolve-studio}.',
       '**Long recordings cut into captioned clips on an Apple silicon Mac:** {app:autoclip}.',
       '**Tutorials and product demos recorded on your Mac:** {app:openscreen}.',
       '**An editor that Claude Code or Codex CLI operates for you:** {app:baocut}.',
@@ -75,7 +75,7 @@ export const en: ListCopy = {
     },
     {
       slug: 'davinci-resolve-studio',
-      role: 'Paid Suite Optimized for Apple Silicon',
+      role: 'Paid Editing, Colour and Audio Suite',
       bestFor: 'Colour, audio and AI tools in one suite',
       why: '**DaVinci Resolve Studio is the paid edition of Blackmagic Design’s editing, colour and audio suite, and [the maker’s Studio page](https://www.blackmagicdesign.com/products/davinciresolve/studio) says it is fully optimized for Metal and Apple silicon unified memory GPUs on a Mac.** [The maker’s AI page](https://www.blackmagicdesign.com/products/davinciresolve/ai) lists Neural Engine tools such as smart reframing, Super Scale, magic mask and AI region tracking, plus voice isolation and tracking in the Fairlight audio tools.',
       skip: 'Skip it if you want a free app: Studio is paid, and the AI page puts several tools under Studio only. The Runs column shows Hybrid, so read the maker’s notes on where each tool runs before you process private footage.',
@@ -106,7 +106,7 @@ export const en: ListCopy = {
       role: 'Paid Upscaling and Clean-Up for Mac and Windows',
       bestFor: 'Upscaling, denoising, extra frames',
       why: '**Topaz Video is a paid enhancer for Mac and Windows.** [The maker’s page](https://www.topazlabs.com/topaz-video) lists upscaling, denoising, frame interpolation and stabilization, describes local rendering in which files stay on your computer and an optional cloud mode that uses credits, and shows plans billed monthly or annually.',
-      skip: 'Skip it if you want a free tool or do not want a subscription. The page does not name Apple silicon or a minimum macOS and links a separate requirements page, so check that page for your Mac before you buy.',
+      skip: 'Skip it if you want a free tool or do not want a subscription. The maker’s [system requirements page](https://docs.topazlabs.com/topaz-video/system-requirements) lists macOS 13, an M-series processor and 16 GB RAM as the Mac minimum and says Intel-based Macs are not currently supported.',
     },
     {
       slug: 'videoproc-converter-ai',

@@ -10,13 +10,13 @@ export const copy: ListCopy = {
   readTime: '8分で読める',
   primaryTerm: 'Mac向けローカルAI動画編集アプリ',
   targetKeywords: ['mac 動画編集 ai', 'mac 動画編集 無料', 'mac 動画編集 オフライン', 'mac 動画 自動字幕', 'mac 動画 アップスケール', 'mac オープンソース 動画編集', 'apple silicon 動画編集', 'mac 動画編集 ソフト おすすめ'],
-  leadAnswerBlock: '**まずShotcutかKdenliveです。どちらも無料のオープンソースで、macOS版があり、音声認識モデルによる自動字幕に対応しています。Apple silicon向けに最適化された有料スイートならDaVinci Resolve Studio、ショートクリップならAutoClip、アップスケールならTopaz Videoを選びます。**',
+  leadAnswerBlock: '**まずShotcutかKdenliveです。どちらも無料のオープンソースで、macOS版があり、音声認識モデルによる自動字幕に対応しています。メーカーがApple silicon向けに最適化していると説明する有料スイートならDaVinci Resolve Studio、ショートクリップならAutoClip、アップスケールならTopaz Videoを選びます。**',
   quickAnswer: {
     question: 'MacでローカルAIを使って動画を編集するなら、どのアプリを選ぶべきですか。',
     answer: 'チップ、macOSのバージョン、作業内容によって変わります。ShotcutとKdenliveは音声認識で字幕を作れる無料のエディターで、DaVinci Resolve StudioはメーカーがApple silicon向けに最適化していると説明する有料スイートです。AutoClipはショートクリップを作り、Topaz VideoとVideoProc Converter AIは映像を高画質化します。',
     bullets: [
       'macOS用ユニバーサルビルドのある無料エディター：Shotcut。Apple siliconとIntel別のインストーラーがある無料エディター：Kdenlive。',
-      'Neural Engineのツールを備え、Apple silicon向けに最適化された有料スイート：DaVinci Resolve Studio。',
+      'Neural Engineのツールを備え、メーカーがApple silicon向けに最適化していると説明する有料スイート：DaVinci Resolve Studio。',
       'Apple siliconのMacで長い動画を字幕付きクリップに：AutoClip。ローカルで字幕を作れる画面録画：OpenScreen。',
       'コーディングエージェントが操作するエディター（Apple siliconのみ）：BaoCut。',
       'アップスケールと映像の修復：Topaz VideoまたはVideoProc Converter AI（どちらも有料）。すべてのOSは[親リスト](/power-local-llm/best-local-ai-video-editing-apps)をご覧ください。',
@@ -28,7 +28,7 @@ export const copy: ListCopy = {
     plain: 'ここでの動画編集とは、映像のカット、字幕付け、ショートクリップの作成、画質の向上を指します。「ローカル」とは、Webサービスではなくお使いのMac上でその作業を行うという意味です。クラウドモデルやクラウドレンダリングを併用できるアプリもあるため、「動作環境」の列を確認してください。',
     items: [
       '音声認識で字幕を作れる無料エディター：{app:shotcut}（ユニバーサルビルド）と{app:kdenlive}（Apple siliconとIntelのインストーラー）。',
-      'Apple silicon向けの有料スイート：{app:davinci-resolve-studio}。有料の高画質化ツール：{app:topaz-video}と{app:videoproc-converter-ai}。',
+      'メーカーがApple silicon向けに最適化していると説明する有料スイート：{app:davinci-resolve-studio}。有料の高画質化ツール：{app:topaz-video}と{app:videoproc-converter-ai}。',
       '長い動画をクリップに：{app:autoclip}。画面録画：{app:openscreen}。エージェントが操作するエディター：{app:baocut}。',
       'まずチップを確認してください。AutoClipのデスクトップアプリとBaoCutのパッケージはApple silicon向けです。',
       'テキストの指示から新しい動画を作るのは別の作業です。「関連記事」の動画生成リストをご覧ください。',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**最初に作業内容を決め、そのアプリのMac版がお使いのチップとmacOSのバージョンに合うかを確認します。** このページはMac専用です。より広い選択肢は[全デバイス向けの動画編集リスト](/power-local-llm/best-local-ai-video-editing-apps)にあり、下の各行には最初に試すアプリを挙げています。',
     items: [
       '**音声認識の字幕が付いた、日常の編集向けの無料エディター：**{app:shotcut}。Apple siliconとIntel別のインストーラーが必要なら{app:kdenlive}。{app:concat}は、READMEがIntelとApple siliconの両方のビルドを挙げる無料エディターです。',
-      '**カラー、オーディオ、AIツールをまとめた、Apple silicon向けの有料スイート：**{app:davinci-resolve-studio}。',
+      '**カラー、オーディオ、AIツールをまとめた、メーカーがApple silicon向けに最適化していると説明する有料スイート：**{app:davinci-resolve-studio}。',
       '**Apple siliconのMacで、長い録画を字幕付きクリップにする：**{app:autoclip}。',
       '**Macで録画するチュートリアルや製品デモ：**{app:openscreen}。',
       '**Claude CodeやCodex CLIが操作してくれるエディター：**{app:baocut}。',
@@ -64,7 +64,7 @@ export const copy: ListCopy = {
     },
     {
       slug: 'davinci-resolve-studio',
-      role: 'Apple silicon向けに最適化された有料スイート',
+      role: '編集・カラー・オーディオの有料スイート',
       bestFor: 'カラー、オーディオ、AIツールを1つに',
       why: '**DaVinci Resolve StudioはBlackmagic Designの編集・カラー・オーディオスイートの有料版で、[メーカーのStudioページ](https://www.blackmagicdesign.com/products/davinciresolve/studio)は、MacではMetalとApple siliconのユニファイドメモリGPUに向けて十分に最適化されていると説明しています。**[メーカーのAIページ](https://www.blackmagicdesign.com/products/davinciresolve/ai)には、スマートリフレーム、Super Scale、マジックマスク、AI領域トラッキングなどのNeural Engineツールと、Fairlightのボイスアイソレーションやトラッキングが載っています。',
       skip: '無料のアプリが欲しい方には向きません。Studioは有料で、AIページは複数のツールをStudio限定としています。「動作環境」の列はハイブリッドなので、非公開の映像を処理する前に、各ツールがどこで動くかをメーカーの説明で確認してください。',
@@ -95,7 +95,7 @@ export const copy: ListCopy = {
       role: 'MacとWindows向けの有料アップスケール・クリーンアップ',
       bestFor: 'アップスケール、ノイズ除去、フレーム補間',
       why: '**Topaz VideoはMacとWindows向けの有料の映像補正アプリです。**[メーカーのページ](https://www.topazlabs.com/topaz-video)には、アップスケール、ノイズ除去、フレーム補間、手ぶれ補正が載っており、ファイルがパソコンに残るローカルレンダリングと、クレジットを使う任意のクラウドモードが説明され、月払いと年払いのプランが示されています。',
-      skip: '無料のツールが欲しい方やサブスクリプションを避けたい方には向きません。ページにはApple siliconも最低限のmacOSも書かれておらず、別のシステム要件ページへのリンクがあるため、購入前にお使いのMacで確認してください。',
+      skip: '無料のツールが欲しい方やサブスクリプションを避けたい方には向きません。[メーカーのシステム要件ページ](https://docs.topazlabs.com/topaz-video/system-requirements)には、Macの最小要件としてmacOS 13、Mシリーズのプロセッサ、16 GB RAMが挙げられており、IntelベースのMacは現在サポートされていないと記載されています。',
     },
     {
       slug: 'videoproc-converter-ai',

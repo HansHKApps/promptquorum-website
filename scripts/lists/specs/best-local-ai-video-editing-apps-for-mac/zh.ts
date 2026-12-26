@@ -10,13 +10,13 @@ export const copy: ListCopy = {
   readTime: '阅读约8分钟',
   primaryTerm: 'Mac 本地 AI 视频剪辑应用',
   targetKeywords: ['mac 视频剪辑软件 ai', 'mac 免费视频剪辑软件', 'mac 视频自动字幕', 'mac 视频画质放大', 'mac 开源视频剪辑', 'apple silicon 视频剪辑', 'mac 离线视频剪辑', 'mac 视频剪辑软件推荐'],
-  leadAnswerBlock: '**先从 Shotcut 或 Kdenlive 开始：两者都是免费开源编辑器，有 macOS 版本，并能用语音模型自动生成字幕。想要针对 Apple silicon 优化的付费套件选 DaVinci Resolve Studio，做短片选 AutoClip，放大画质选 Topaz Video。**',
+  leadAnswerBlock: '**先从 Shotcut 或 Kdenlive 开始：两者都是免费开源编辑器，有 macOS 版本，并能用语音模型自动生成字幕。想要厂商称针对 Apple silicon 优化的付费套件选 DaVinci Resolve Studio，做短片选 AutoClip，放大画质选 Topaz Video。**',
   quickAnswer: {
     question: '在 Mac 上用本地 AI 剪辑视频，应该选哪款应用？',
     answer: '取决于芯片、macOS 版本和任务。Shotcut 和 Kdenlive 是可用语音识别生成字幕的免费编辑器，DaVinci Resolve Studio 是厂商称针对 Apple silicon 优化的付费套件，AutoClip 用来做短片，Topaz Video 和 VideoProc Converter AI 用来提升画质。',
     bullets: [
       '带 macOS 通用版本的免费编辑器：Shotcut。为 Apple silicon 和 Intel 提供独立安装包的免费编辑器：Kdenlive。',
-      '带 Neural Engine 工具、针对 Apple silicon 优化的付费套件：DaVinci Resolve Studio。',
+      '带 Neural Engine 工具、厂商称针对 Apple silicon 优化的付费套件：DaVinci Resolve Studio。',
       '在 Apple silicon 的 Mac 上把长视频切成带字幕的短片：AutoClip。带本地字幕的录屏：OpenScreen。',
       '由编程智能体操作的编辑器，仅限 Apple silicon：BaoCut。',
       '放大与修复画质：Topaz Video 或 VideoProc Converter AI，均为付费；所有系统见[上级榜单](/power-local-llm/best-local-ai-video-editing-apps)。',
@@ -28,7 +28,7 @@ export const copy: ListCopy = {
     plain: '这里的视频剪辑指剪切素材、添加字幕、制作短片和提升画质。“本地”指应用在你自己的 Mac 上完成这些工作，而不是交给网络服务。部分应用还提供云端模型或云端渲染，请查看“运行方式”一列。',
     items: [
       '可用语音识别生成字幕的免费编辑器：{app:shotcut}（通用版本）和 {app:kdenlive}（Apple silicon 与 Intel 安装包）。',
-      '为 Apple silicon 打造的付费套件：{app:davinci-resolve-studio}。付费画质增强工具：{app:topaz-video} 和 {app:videoproc-converter-ai}。',
+      '厂商称针对 Apple silicon 优化的付费套件：{app:davinci-resolve-studio}。付费画质增强工具：{app:topaz-video} 和 {app:videoproc-converter-ai}。',
       '长视频切短片：{app:autoclip}。录屏：{app:openscreen}。由智能体操作的编辑器：{app:baocut}。',
       '先确认你的芯片：AutoClip 的桌面应用和 BaoCut 的安装包面向 Apple silicon。',
       '根据文字提示生成全新视频是另一项任务，见“相关阅读”中的视频生成榜单。',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**先确定任务，再确认应用的 Mac 版本与你的芯片和 macOS 版本相匹配。** 本页只针对 Mac；更广的选择见[全平台视频剪辑榜单](/power-local-llm/best-local-ai-video-editing-apps)，下面每一行都给出建议最先试用的应用。',
     items: [
       '**带语音识别字幕、适合日常剪辑的免费编辑器：**{app:shotcut}；如果想要为 Apple silicon 和 Intel 分别提供安装包，选 {app:kdenlive}。{app:concat} 是一款免费编辑器，其 README 同时列出了 Intel 和 Apple silicon 版本。',
-      '**集调色、音频和 AI 工具于一体、为 Apple silicon 打造的付费套件：**{app:davinci-resolve-studio}。',
+      '**集调色、音频和 AI 工具于一体、厂商称针对 Apple silicon 优化的付费套件：**{app:davinci-resolve-studio}。',
       '**在 Apple silicon 的 Mac 上把长录像切成带字幕的短片：**{app:autoclip}。',
       '**在 Mac 上录制教程和产品演示：**{app:openscreen}。',
       '**由 Claude Code 或 Codex CLI 替你操作的编辑器：**{app:baocut}。',
@@ -64,7 +64,7 @@ export const copy: ListCopy = {
     },
     {
       slug: 'davinci-resolve-studio',
-      role: '针对 Apple silicon 优化的付费套件',
+      role: '集剪辑、调色和音频于一体的付费套件',
       bestFor: '把调色、音频和 AI 工具放在一个套件里',
       why: '**DaVinci Resolve Studio 是 Blackmagic Design 剪辑、调色和音频套件的付费版本，[厂商的 Studio 页面](https://www.blackmagicdesign.com/products/davinciresolve/studio)称它在 Mac 上针对 Metal 和 Apple silicon 统一内存 GPU 做了充分优化。**[厂商的 AI 页面](https://www.blackmagicdesign.com/products/davinciresolve/ai)列出了 Neural Engine 工具，如智能重构、Super Scale、魔法蒙版和 AI 区域跟踪，以及 Fairlight 音频工具中的人声隔离和跟踪。',
       skip: '如果你想要免费应用就不适合：Studio 是付费的，AI 页面把多项工具归在 Studio 专属之下。“运行方式”一列显示为混合，处理私密素材前，请先阅读厂商说明，了解各工具在哪里运行。',
@@ -95,7 +95,7 @@ export const copy: ListCopy = {
       role: '适用于 Mac 和 Windows 的付费画质放大与修复工具',
       bestFor: '放大画质、降噪、补帧',
       why: '**Topaz Video 是适用于 Mac 和 Windows 的付费画质增强工具。**[厂商页面](https://www.topazlabs.com/topaz-video)列出了放大、降噪、帧插值和防抖，介绍了文件保留在你电脑上的本地渲染和使用积分的可选云端模式，并给出按月或按年计费的方案。',
-      skip: '如果你想要免费工具或不想订阅就不适合。页面没有提到 Apple silicon，也没有给出最低 macOS 版本，而是链接到单独的系统要求页面，购买前请先在那里核对你的 Mac。',
+      skip: '如果你想要免费工具或不想订阅就不适合。[厂商的系统要求页面](https://docs.topazlabs.com/topaz-video/system-requirements)列出 Mac 的最低配置为 macOS 13、M 系列处理器和 16 GB 内存，并称目前不支持基于 Intel 的 Mac。',
     },
     {
       slug: 'videoproc-converter-ai',

@@ -10,13 +10,13 @@ export const copy: ListCopy = {
   readTime: '8 دقائق للقراءة',
   primaryTerm: 'تطبيقات تحرير الفيديو بالذكاء الاصطناعي المحلي على Mac',
   targetKeywords: ['برنامج تحرير فيديو للماك', 'برنامج مونتاج فيديو ماك مجاني', 'ترجمة تلقائية للفيديو على ماك', 'رفع دقة الفيديو على ماك', 'محرر فيديو مفتوح المصدر ماك', 'محرر فيديو Apple silicon', 'تحرير فيديو ماك بدون إنترنت', 'أفضل محرر فيديو للماك'],
-  leadAnswerBlock: '**ابدأ بـ Shotcut أو Kdenlive: كلاهما محرر مجاني ومفتوح المصدر بإصدار لنظام macOS وترجمة مصاحبة تلقائية بنماذج صوتية. اختر DaVinci Resolve Studio لحزمة مدفوعة محسّنة لـ Apple silicon، وAutoClip للمقاطع القصيرة، وTopaz Video لرفع الدقة.**',
+  leadAnswerBlock: '**ابدأ بـ Shotcut أو Kdenlive: كلاهما محرر مجاني ومفتوح المصدر بإصدار لنظام macOS وترجمة مصاحبة تلقائية بنماذج صوتية. اختر DaVinci Resolve Studio لحزمة مدفوعة تقول الشركة إنها محسّنة لـ Apple silicon، وAutoClip للمقاطع القصيرة، وTopaz Video لرفع الدقة.**',
   quickAnswer: {
     question: 'أي تطبيق لتحرير الفيديو أختار على Mac للذكاء الاصطناعي المحلي؟',
     answer: 'يعتمد ذلك على المعالج وإصدار macOS والمهمة. Shotcut وKdenlive محرران مجانيان بترجمة مصاحبة عبر التعرف على الكلام، وDaVinci Resolve Studio حزمة مدفوعة تقول الشركة إنها محسّنة لـ Apple silicon، وAutoClip يصنع مقاطع قصيرة، وTopaz Video وVideoProc Converter AI يحسّنان الصورة.',
     bullets: [
       'محرر مجاني بإصدار macOS شامل: Shotcut. محرر مجاني بمثبّتين منفصلين لـ Apple silicon وIntel: Kdenlive.',
-      'حزمة مدفوعة بأدوات Neural Engine ومحسّنة لـ Apple silicon: DaVinci Resolve Studio.',
+      'حزمة مدفوعة بأدوات Neural Engine تقول الشركة إنها محسّنة لـ Apple silicon: DaVinci Resolve Studio.',
       'فيديو طويل إلى مقاطع مترجمة على Mac بمعالج Apple silicon: AutoClip. تسجيل الشاشة بترجمة محلية: OpenScreen.',
       'محرر يشغّله وكيل برمجي، لـ Apple silicon فقط: BaoCut.',
       'رفع الدقة والتنظيف: Topaz Video أو VideoProc Converter AI، وكلاهما مدفوع؛ ولكل أنظمة التشغيل راجع [القائمة الرئيسية](/power-local-llm/best-local-ai-video-editing-apps).',
@@ -28,7 +28,7 @@ export const copy: ListCopy = {
     plain: 'يعني تحرير الفيديو هنا قص اللقطات وإضافة الترجمة المصاحبة وصنع مقاطع قصيرة وتحسين الجودة. و«محلي» يعني أن التطبيق ينفذ ذلك على جهاز Mac الخاص بك بدل خدمة ويب. بعض التطبيقات تتيح أيضًا نماذج سحابية أو معالجة سحابية، لذا راجع عمود «التشغيل».',
     items: [
       'محرران مجانيان بترجمة مصاحبة عبر التعرف على الكلام: {app:shotcut} (إصدار macOS شامل) و{app:kdenlive} (مثبّتان لـ Apple silicon وIntel).',
-      'حزمة مدفوعة مبنية لـ Apple silicon: {app:davinci-resolve-studio}. أدوات تحسين مدفوعة: {app:topaz-video} و{app:videoproc-converter-ai}.',
+      'حزمة مدفوعة تقول الشركة إنها محسّنة لـ Apple silicon: {app:davinci-resolve-studio}. أدوات تحسين مدفوعة: {app:topaz-video} و{app:videoproc-converter-ai}.',
       'فيديو طويل إلى مقاطع: {app:autoclip}. تسجيل الشاشة: {app:openscreen}. محرر يشغّله وكيل: {app:baocut}.',
       'تحقق من معالجك أولًا: تطبيق سطح المكتب من AutoClip وحزم BaoCut موجهة إلى Apple silicon.',
       'إنشاء فيديو جديد من وصف نصي مهمة مختلفة؛ راجع قائمة توليد الفيديو ضمن «قراءات ذات صلة».',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**حدّد المهمة أولًا، ثم تأكد من أن إصدار Mac من التطبيق يطابق معالجك وإصدار macOS.** هذه الصفحة خاصة بـ Mac؛ و[قائمة تحرير الفيديو لكل الأجهزة](/power-local-llm/best-local-ai-video-editing-apps) تعرض نطاقًا أوسع، وكل سطر أدناه يسمّي التطبيق الذي تجربه أولًا.',
     items: [
       '**محرر مجاني للاستخدام اليومي بترجمة مصاحبة عبر التعرف على الكلام:** {app:shotcut}، أو {app:kdenlive} إذا أردت مثبّتين منفصلين لـ Apple silicon وIntel. و{app:concat} محرر مجاني يذكر ملف README الخاص به إصدارين لـ Intel وApple silicon.',
-      '**حزمة مدفوعة للألوان والصوت وأدوات الذكاء الاصطناعي مبنية لـ Apple silicon:** {app:davinci-resolve-studio}.',
+      '**حزمة مدفوعة للألوان والصوت وأدوات الذكاء الاصطناعي تقول الشركة إنها محسّنة لـ Apple silicon:** {app:davinci-resolve-studio}.',
       '**تسجيلات طويلة تتحول إلى مقاطع مترجمة على Mac بمعالج Apple silicon:** {app:autoclip}.',
       '**دروس وعروض منتجات تسجلها على جهاز Mac:** {app:openscreen}.',
       '**محرر يشغّله Claude Code أو Codex CLI نيابة عنك:** {app:baocut}.',
@@ -64,7 +64,7 @@ export const copy: ListCopy = {
     },
     {
       slug: 'davinci-resolve-studio',
-      role: 'حزمة مدفوعة محسّنة لـ Apple silicon',
+      role: 'حزمة مدفوعة للتحرير والألوان والصوت',
       bestFor: 'الألوان والصوت وأدوات الذكاء الاصطناعي في حزمة واحدة',
       why: '**DaVinci Resolve Studio هو الإصدار المدفوع من حزمة التحرير والألوان والصوت من Blackmagic Design، وتقول [صفحة Studio لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/studio) إنه محسّن بالكامل لـ Metal ولمعالجات GPU ذات الذاكرة الموحدة في Apple silicon على Mac.** تسرد [صفحة الذكاء الاصطناعي لدى الشركة](https://www.blackmagicdesign.com/products/davinciresolve/ai) أدوات Neural Engine مثل إعادة التأطير الذكية وSuper Scale والقناع السحري وتتبع المناطق بالذكاء الاصطناعي، إضافة إلى عزل الصوت والتتبع في أدوات Fairlight الصوتية.',
       skip: 'تجنبه إذا كنت تريد تطبيقًا مجانيًا: Studio مدفوع، وتضع صفحة الذكاء الاصطناعي عدة أدوات ضمن Studio فقط. يعرض عمود «التشغيل» القيمة «هجين»، لذا اقرأ ملاحظات الشركة عن مكان تشغيل كل أداة قبل معالجة لقطات خاصة.',
@@ -95,7 +95,7 @@ export const copy: ListCopy = {
       role: 'رفع دقة وتنظيف مدفوعان لنظامي Mac وWindows',
       bestFor: 'رفع الدقة وإزالة الضوضاء وإضافة إطارات',
       why: '**Topaz Video أداة تحسين مدفوعة لنظامي Mac وWindows.** تذكر [صفحة الشركة](https://www.topazlabs.com/topaz-video) رفع الدقة وإزالة الضوضاء وتوليد الإطارات الوسيطة والتثبيت، وتصف معالجة محلية تبقى فيها الملفات على حاسوبك ووضعًا سحابيًا اختياريًا يستهلك أرصدة، وتعرض خططًا بفوترة شهرية أو سنوية.',
-      skip: 'تجنبه إذا كنت تريد أداة مجانية أو لا تريد اشتراكًا. لا تذكر الصفحة Apple silicon ولا حدًّا أدنى لنظام macOS وتحيل إلى صفحة منفصلة للمتطلبات؛ راجعها لجهاز Mac الخاص بك قبل الشراء.',
+      skip: 'تجنبه إذا كنت تريد أداة مجانية أو لا تريد اشتراكًا. تذكر [صفحة متطلبات النظام لدى الشركة](https://docs.topazlabs.com/topaz-video/system-requirements) أن الحد الأدنى لجهاز Mac هو macOS 13 ومعالج من سلسلة M وذاكرة 16 GB RAM، وتقول إن أجهزة Mac المعتمدة على Intel غير مدعومة حاليًا.',
     },
     {
       slug: 'videoproc-converter-ai',

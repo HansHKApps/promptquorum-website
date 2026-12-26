@@ -10,13 +10,13 @@ export const copy: ListCopy = {
   readTime: '8 min de lecture',
   primaryTerm: 'applications de montage vidéo avec IA locale pour Mac',
   targetKeywords: ['logiciel montage vidéo mac ia', 'montage vidéo mac gratuit', 'montage vidéo mac hors ligne', 'sous-titres automatiques vidéo mac', 'agrandir une vidéo mac', 'montage vidéo open source mac', 'montage vidéo apple silicon', 'éditeur vidéo ia local mac'],
-  leadAnswerBlock: '**Commencez par Shotcut ou Kdenlive : ce sont deux éditeurs libres et gratuits avec une version macOS et des sous-titres automatiques par modèle vocal. Choisissez DaVinci Resolve Studio pour une suite payante optimisée pour Apple silicon, AutoClip pour les clips courts et Topaz Video pour l’agrandissement.**',
+  leadAnswerBlock: '**Commencez par Shotcut ou Kdenlive : deux éditeurs libres et gratuits avec une version macOS et des sous-titres automatiques par modèle vocal. Choisissez DaVinci Resolve Studio pour une suite payante que l’éditeur dit optimisée pour Apple silicon, AutoClip pour les clips courts et Topaz Video pour l’agrandissement.**',
   quickAnswer: {
     question: 'Quelle application de montage vidéo choisir sur Mac pour une IA locale ?',
     answer: 'Cela dépend de votre puce, de votre version de macOS et de la tâche. Shotcut et Kdenlive sont les éditeurs gratuits avec sous-titres par reconnaissance vocale, DaVinci Resolve Studio est la suite payante que l’éditeur dit optimisée pour Apple silicon, AutoClip crée des clips courts, et Topaz Video et VideoProc Converter AI améliorent les images.',
     bullets: [
       'Éditeur gratuit avec une version macOS universelle : Shotcut. Éditeur gratuit avec des installeurs distincts pour Apple silicon et Intel : Kdenlive.',
-      'Suite payante avec outils Neural Engine, optimisée pour Apple silicon : DaVinci Resolve Studio.',
+      'Suite payante avec outils Neural Engine, optimisée pour Apple silicon selon l’éditeur : DaVinci Resolve Studio.',
       'Longue vidéo en clips sous-titrés sur un Mac Apple silicon : AutoClip. Enregistrements d’écran avec sous-titres locaux : OpenScreen.',
       'Un éditeur piloté par un agent de code, réservé à Apple silicon : BaoCut.',
       'Agrandir et nettoyer : Topaz Video ou VideoProc Converter AI, tous deux payants ; pour tous les systèmes, voir la [liste principale](/power-local-llm/best-local-ai-video-editing-apps).',
@@ -28,7 +28,7 @@ export const copy: ListCopy = {
     plain: 'Le montage vidéo désigne ici le fait de couper des images, d’ajouter des sous-titres, de créer des clips courts et d’améliorer la qualité. « Local » signifie que l’application fait ce travail sur votre propre Mac au lieu de passer par un service web. Certaines applications proposent aussi des modèles cloud ou un rendu cloud ; vérifiez donc la colonne « Exécution ».',
     items: [
       'Éditeurs gratuits avec sous-titres par reconnaissance vocale : {app:shotcut} (version macOS universelle) et {app:kdenlive} (installeurs Apple silicon et Intel).',
-      'Suite payante conçue pour Apple silicon : {app:davinci-resolve-studio}. Outils d’amélioration payants : {app:topaz-video} et {app:videoproc-converter-ai}.',
+      'Suite payante optimisée pour Apple silicon selon l’éditeur : {app:davinci-resolve-studio}. Outils d’amélioration payants : {app:topaz-video} et {app:videoproc-converter-ai}.',
       'Longue vidéo en clips : {app:autoclip}. Enregistrements d’écran : {app:openscreen}. Éditeur piloté par un agent : {app:baocut}.',
       'Vérifiez d’abord votre puce : l’application de bureau d’AutoClip et les paquets de BaoCut visent Apple silicon.',
       'Créer une nouvelle vidéo à partir d’une consigne texte est une autre tâche ; voir la liste sur la génération de vidéo dans « À lire aussi ».',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**Choisissez d’abord la tâche, puis vérifiez que la version Mac de l’application correspond à votre puce et à votre version de macOS.** Cette page ne concerne que le Mac ; la [liste de montage vidéo tous appareils](/power-local-llm/best-local-ai-video-editing-apps) donne un panorama plus large, et chaque ligne ci-dessous nomme l’application à essayer en premier.',
     items: [
       '**Un éditeur gratuit pour le montage courant avec sous-titres par reconnaissance vocale :** {app:shotcut}, ou {app:kdenlive} si vous voulez des installeurs distincts pour Apple silicon et Intel. {app:concat} est un éditeur gratuit dont le README indique des versions Intel et Apple silicon.',
-      '**Une suite payante pour l’étalonnage, l’audio et des outils d’IA conçus pour Apple silicon :** {app:davinci-resolve-studio}.',
+      '**Une suite payante pour l’étalonnage, l’audio et des outils d’IA, optimisée pour Apple silicon selon l’éditeur :** {app:davinci-resolve-studio}.',
       '**De longs enregistrements découpés en clips sous-titrés sur un Mac Apple silicon :** {app:autoclip}.',
       '**Tutoriels et démonstrations de produit enregistrés sur votre Mac :** {app:openscreen}.',
       '**Un éditeur que Claude Code ou Codex CLI pilote pour vous :** {app:baocut}.',
@@ -64,7 +64,7 @@ export const copy: ListCopy = {
     },
     {
       slug: 'davinci-resolve-studio',
-      role: 'Suite payante optimisée pour Apple silicon',
+      role: 'Suite payante de montage, d’étalonnage et d’audio',
       bestFor: 'Étalonnage, audio et outils d’IA dans une suite',
       why: '**DaVinci Resolve Studio est l’édition payante de la suite de montage, d’étalonnage et d’audio de Blackmagic Design, et [la page Studio de l’éditeur](https://www.blackmagicdesign.com/products/davinciresolve/studio) la dit pleinement optimisée pour Metal et les GPU à mémoire unifiée d’Apple silicon sur un Mac.** [La page IA de l’éditeur](https://www.blackmagicdesign.com/products/davinciresolve/ai) énumère des outils Neural Engine comme le recadrage intelligent, Super Scale, le masque magique et le suivi de région par IA, ainsi que l’isolation vocale et le suivi dans les outils audio Fairlight.',
       skip: 'Passez votre chemin si vous voulez une application gratuite : Studio est payante, et la page IA classe plusieurs outils sous Studio uniquement. La colonne « Exécution » indique Hybride ; lisez donc les notes de l’éditeur sur l’endroit où chaque outil s’exécute avant de traiter des images privées.',
@@ -95,7 +95,7 @@ export const copy: ListCopy = {
       role: 'Agrandissement et nettoyage payants pour Mac et Windows',
       bestFor: 'Agrandissement, débruitage, images intermédiaires',
       why: '**Topaz Video est un outil d’amélioration payant pour Mac et Windows.** [La page de l’éditeur](https://www.topazlabs.com/topaz-video) cite l’agrandissement, le débruitage, l’interpolation d’images et la stabilisation, décrit un rendu local où les fichiers restent sur votre ordinateur et un mode cloud optionnel qui consomme des crédits, et présente des formules à facturation mensuelle ou annuelle.',
-      skip: 'Passez votre chemin si vous voulez un outil gratuit ou ne voulez pas d’abonnement. La page ne mentionne ni Apple silicon ni version minimale de macOS et renvoie vers une page distincte de configuration requise ; consultez-la pour votre Mac avant d’acheter.',
+      skip: 'Passez votre chemin si vous voulez un outil gratuit ou ne voulez pas d’abonnement. La [page de configuration requise de l’éditeur](https://docs.topazlabs.com/topaz-video/system-requirements) indique, comme minimum pour un Mac, macOS 13, un processeur de la série M et 16 GB de RAM, et précise que les Mac à processeur Intel ne sont pas pris en charge pour le moment.',
     },
     {
       slug: 'videoproc-converter-ai',

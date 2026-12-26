@@ -10,13 +10,13 @@ export const copy: ListCopy = {
   readTime: '8분 읽기',
   primaryTerm: 'Mac용 로컬 AI 동영상 편집 앱',
   targetKeywords: ['맥 동영상 편집 프로그램', '맥 무료 동영상 편집', '맥 영상 자동 자막', '맥 영상 업스케일', '맥 오픈소스 동영상 편집', '애플 실리콘 동영상 편집', '맥 오프라인 영상 편집', '맥 영상 편집 앱 추천'],
-  leadAnswerBlock: '**Shotcut 또는 Kdenlive로 시작하십시오. 둘 다 macOS 빌드가 있는 무료 오픈소스 편집기이며 음성 모델로 자막을 자동 생성합니다. Apple silicon에 최적화된 유료 스위트는 DaVinci Resolve Studio, 짧은 클립은 AutoClip, 업스케일은 Topaz Video를 고르십시오.**',
+  leadAnswerBlock: '**Shotcut 또는 Kdenlive로 시작하십시오. 둘 다 macOS 빌드가 있는 무료 오픈소스 편집기이며 음성 모델로 자막을 자동 생성합니다. 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트는 DaVinci Resolve Studio, 짧은 클립은 AutoClip, 업스케일은 Topaz Video를 고르십시오.**',
   quickAnswer: {
     question: 'Mac에서 로컬 AI로 동영상을 편집하려면 어떤 앱을 골라야 합니까?',
     answer: '칩, macOS 버전, 작업 내용에 따라 다릅니다. Shotcut과 Kdenlive는 음성 인식 자막을 지원하는 무료 편집기이고, DaVinci Resolve Studio는 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트입니다. AutoClip은 짧은 클립을 만들고, Topaz Video와 VideoProc Converter AI는 화질을 개선합니다.',
     bullets: [
       'macOS 유니버설 빌드가 있는 무료 편집기: Shotcut. Apple silicon용과 Intel용 설치 파일이 따로 있는 무료 편집기: Kdenlive.',
-      'Neural Engine 도구를 갖추고 Apple silicon에 최적화된 유료 스위트: DaVinci Resolve Studio.',
+      'Neural Engine 도구를 갖추고 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트: DaVinci Resolve Studio.',
       'Apple silicon Mac에서 긴 영상을 자막 클립으로: AutoClip. 로컬 자막이 있는 화면 녹화: OpenScreen.',
       '코딩 에이전트가 조작하는 편집기, Apple silicon 전용: BaoCut.',
       '업스케일과 화질 정리: Topaz Video 또는 VideoProc Converter AI, 둘 다 유료입니다. 모든 운영체제는 [상위 목록](/power-local-llm/best-local-ai-video-editing-apps)을 참고하십시오.',
@@ -28,7 +28,7 @@ export const copy: ListCopy = {
     plain: '여기서 동영상 편집은 영상을 자르고, 자막을 넣고, 짧은 클립을 만들고, 화질을 높이는 일을 뜻합니다. “로컬”은 웹 서비스가 아니라 사용자의 Mac에서 그 작업을 처리한다는 뜻입니다. 클라우드 모델이나 클라우드 렌더링을 함께 제공하는 앱도 있으므로 “실행 방식” 열을 확인하십시오.',
     items: [
       '음성 인식 자막을 지원하는 무료 편집기: {app:shotcut}(유니버설 빌드)와 {app:kdenlive}(Apple silicon·Intel 설치 파일).',
-      'Apple silicon용으로 만든 유료 스위트: {app:davinci-resolve-studio}. 유료 화질 개선 도구: {app:topaz-video}와 {app:videoproc-converter-ai}.',
+      '제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트: {app:davinci-resolve-studio}. 유료 화질 개선 도구: {app:topaz-video}와 {app:videoproc-converter-ai}.',
       '긴 영상을 클립으로: {app:autoclip}. 화면 녹화: {app:openscreen}. 에이전트가 조작하는 편집기: {app:baocut}.',
       '먼저 칩을 확인하십시오. AutoClip의 데스크톱 앱과 BaoCut의 패키지는 Apple silicon을 대상으로 합니다.',
       '텍스트 프롬프트로 새 영상을 만드는 일은 다른 작업입니다. “관련 글”의 영상 생성 목록을 참고하십시오.',
@@ -39,7 +39,7 @@ export const copy: ListCopy = {
     text: '**먼저 작업을 정한 뒤, 앱의 Mac 빌드가 사용 중인 칩과 macOS 버전에 맞는지 확인하십시오.** 이 페이지는 Mac 전용입니다. 더 넓은 선택지는 [전체 기기용 동영상 편집 목록](/power-local-llm/best-local-ai-video-editing-apps)에 있으며, 아래 각 줄에는 가장 먼저 써 볼 앱을 적었습니다.',
     items: [
       '**음성 인식 자막이 있는 일상용 무료 편집기:** {app:shotcut}. Apple silicon용과 Intel용 설치 파일이 따로 필요하면 {app:kdenlive}. {app:concat}은 README에 Intel과 Apple silicon 빌드가 모두 적혀 있는 무료 편집기입니다.',
-      '**색 보정, 오디오, AI 도구를 한곳에 모은 Apple silicon용 유료 스위트:** {app:davinci-resolve-studio}.',
+      '**색 보정, 오디오, AI 도구를 한곳에 모은, 제작사가 Apple silicon에 최적화되었다고 밝힌 유료 스위트:** {app:davinci-resolve-studio}.',
       '**Apple silicon Mac에서 긴 녹화를 자막 클립으로:** {app:autoclip}.',
       '**Mac에서 녹화하는 튜토리얼과 제품 데모:** {app:openscreen}.',
       '**Claude Code나 Codex CLI가 대신 조작하는 편집기:** {app:baocut}.',
@@ -64,7 +64,7 @@ export const copy: ListCopy = {
     },
     {
       slug: 'davinci-resolve-studio',
-      role: 'Apple silicon에 최적화된 유료 스위트',
+      role: '편집·색 보정·오디오 유료 스위트',
       bestFor: '색 보정, 오디오, AI 도구를 하나로',
       why: '**DaVinci Resolve Studio는 Blackmagic Design의 편집·색 보정·오디오 스위트의 유료 버전이며, [제작사의 Studio 페이지](https://www.blackmagicdesign.com/products/davinciresolve/studio)는 Mac에서 Metal과 Apple silicon 통합 메모리 GPU에 맞게 완전히 최적화되었다고 밝힙니다.** [제작사의 AI 페이지](https://www.blackmagicdesign.com/products/davinciresolve/ai)에는 스마트 리프레이밍, Super Scale, 매직 마스크, AI 영역 트래킹 같은 Neural Engine 도구와 Fairlight 오디오의 음성 분리, 트래킹이 나와 있습니다.',
       skip: '무료 앱을 원한다면 맞지 않습니다. Studio는 유료이며 AI 페이지는 여러 도구를 Studio 전용으로 분류합니다. “실행 방식” 열이 하이브리드이므로, 비공개 영상을 처리하기 전에 각 도구가 어디서 실행되는지 제작사 설명을 읽으십시오.',
@@ -95,7 +95,7 @@ export const copy: ListCopy = {
       role: 'Mac과 Windows용 유료 업스케일·화질 정리',
       bestFor: '업스케일, 노이즈 제거, 프레임 추가',
       why: '**Topaz Video는 Mac과 Windows용 유료 화질 개선 앱입니다.** [제작사 페이지](https://www.topazlabs.com/topaz-video)에는 업스케일, 노이즈 제거, 프레임 보간, 흔들림 보정이 나와 있고, 파일이 컴퓨터에 남는 로컬 렌더링과 크레딧을 쓰는 선택형 클라우드 모드가 설명되어 있으며 월간 또는 연간 결제 요금제가 표시됩니다.',
-      skip: '무료 도구를 원하거나 구독이 싫다면 맞지 않습니다. 페이지에는 Apple silicon도 최소 macOS 버전도 나와 있지 않고 별도의 시스템 요구 사항 페이지로 연결되므로, 구매 전에 사용 중인 Mac에서 확인하십시오.',
+      skip: '무료 도구를 원하거나 구독이 싫다면 맞지 않습니다. [제작사의 시스템 요구 사항 페이지](https://docs.topazlabs.com/topaz-video/system-requirements)는 Mac 최소 사양으로 macOS 13, M 시리즈 프로세서, 16 GB RAM을 제시하며 Intel 기반 Mac은 현재 지원되지 않는다고 밝힙니다.',
     },
     {
       slug: 'videoproc-converter-ai',
