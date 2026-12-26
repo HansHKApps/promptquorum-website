@@ -111,3 +111,140 @@ check:refresh-integrity not run.
 LL/local-llm-hardware-guide.ts does conflict with the tracker: "RTX 5070 Ti ~$979" (lines 244, 254, 323, 989 and locale twins) against $1,399 on 21 December 2026. The same lines give the RTX 5080 as ~$1,200-1,600 against $1,999.
 
 Not run: full tsc, build.
+
+
+## Round 2 (re-check of 7045b981f, 9c9aa0641, 0f37bd866)
+
+**RESULT: FAIL** - all round-1 CRITICAL/HIGH/MEDIUM items are fixed; one HIGH remains, in local-llm-hardware-guide.ts.
+
+### Round-1 items: fixed
+Read as changed text in en, de, fr, es, pt, ar, ja, zh, ko: C1-C3, H1-H6, M1-M4 and the "thousands of hours" LOW.
+The invented Tom's caveat and the "(October 2026)" label are gone; the Arabic buying guide body carries the new prices;
+new prices are attributed to Tom's and the BuySellRAM entry is narrowed to used and other new prices.
+Risk review of these changed sentences: no new CRITICAL or HIGH. RTX 5070 Ti $1,399 / 5080 $1,999 in the hardware guide match the tracker.
+The guide's tracker URL (/pc-components/gpus/lowest-gpu-prices-tracking) resolves and is the same page (dateModified 2026-12-21).
+best-qwen-model-for-coding.ts equals origin/main, no conflict markers. The changed source files parse;
+protected-pages check, month drift and test:article-skin pass; neither the hardware guide nor the qwen page is held or protected.
+
+### HIGH (section E, R6 + R20): hardware guide RTX 5070 and RX 9070 XT contradict the tracker
+Yes, both conflict. Tracker (21 Dec): RTX 5070 $919, RX 9070 XT $999. Guide: ~$880 and ~$820-930 (the whole range is below the
+lowest listing). best-gpus-for-local-llms in this same branch now says $919 for the 5070. The sentences saying the 9070 XT
+"dodged the shortage" / "largely avoided the price spike" are false: $999 is about 67% above its $599 MSRP, the same as the 5070
+($919 vs $549). This is unchanged text left in a changed page.
+
+Fix in src/lib/local-llms/articles/local-llm-hardware-guide.ts.
+
+1. Replace `880` with `919` on lines 243, 252, 322, 988, 1232, 1241, 1311, 1978, 2222, 2231, 2301, 2968, 3212, 3221, 3291, 3958, 4204, 4213, 4283, 4950, 5194, 5203, 5273, 5941, 6187, 6196, 6266, 6934, 7178, 7187, 7257, 7924, 8169, 8178, 8248, 8760.
+2. Apply the sentence edits below (they quote the text as it is now, before step 3).
+3. Then replace `820–930` with `999` on lines 124, 244, 253, 1113, 1233, 1242, 2103, 2223, 2233, 2242, 3093, 3213, 3222, 4085, 4205, 4214, 5075, 5195, 5204, 6068, 6188, 6197, 7059, 7179, 7188, 8050, 8170, 8179 (this keeps each locale's "~$" / "約$" / "美元" wrapper).
+
+en:
+- L124: `GDDR6 has dodged most of the shortage, making it noticeably cheaper than the RTX 5070 Ti at similar VRAM`
+  -> `it sits well above its $599 MSRP but below the RTX 5070 Ti at similar VRAM`
+- L244: `GDDR6 has largely dodged the shortage, so it is listed below the RTX 5070 Ti at similar VRAM`
+  -> `it is listed below the RTX 5070 Ti at similar VRAM, although also well above its $599 MSRP`
+- L263: `AMD\'s GDDR6-based RX 9070 XT is a notable exception: it has largely avoided the price spike.`
+  -> `AMD\'s GDDR6-based RX 9070 XT has not escaped the price rise either.`
+- L263: after `and of an RTX 5070 Ti at $1,399.` insert ` It lists an RTX 5070 at $919 (MSRP $549) and an RX 9070 XT at $999 (MSRP $599).`
+- L263: `Prices for the RTX 5070, RX 9070 XT, RTX 6000 Ada and A100`
+  -> `Prices for the RTX 6000 Ada and A100`
+
+es:
+- L1113: `la GDDR6 ha esquivado la mayor parte de la escasez, lo que la hace notablemente más barata que la RTX 5070 Ti con una VRAM similar`
+  -> `cuesta mucho más que su MSRP de $599, pero menos que la RTX 5070 Ti con una VRAM similar`
+- L1233: `la GDDR6 ha esquivado en gran medida la escasez, por lo que figura por debajo de la RTX 5070 Ti con una VRAM similar`
+  -> `figura por debajo de la RTX 5070 Ti con una VRAM similar, aunque también muy por encima de su MSRP de $599`
+- L1252: `La AMD RX 9070 XT, basada en GDDR6, es una excepción notable: ha evitado en gran medida el pico de precios.`
+  -> `La AMD RX 9070 XT, basada en GDDR6, tampoco se ha librado de la subida de precios.`
+- L1252: after `RTX 5070 Ti en $1.399.` insert ` El mismo rastreador sitúa la RTX 5070 en $919 (MSRP $549) y la RX 9070 XT en $999 (MSRP $599).`
+- L1252: `Los precios de la RTX 5070, la RX 9070 XT, la RTX 6000 Ada y la A100`
+  -> `Los precios de la RTX 6000 Ada y la A100`
+
+ar:
+- L2103: `بديل أرخص إلى حد كبير غير متأثر تقريبًا بالنقص`
+  -> `بديل أرخص، وإن كان أعلى بكثير من MSRP البالغ $599`
+- L2223: `تجنّبت GDDR6 معظم النقص، لذا تُدرج بسعر أقل من RTX 5070 Ti عند VRAM مماثلة`
+  -> `تُدرج بسعر أقل من RTX 5070 Ti عند VRAM مماثلة، لكنه أعلى بكثير من MSRP البالغ $599`
+- L2242: `غير متأثر تقريبًا بالنقص.`
+  -> `لم تسلم هي أيضًا من ارتفاع الأسعار.`
+- L2242: after `ولبطاقة RTX 5070 Ti $1,399.` insert ` كما يبلغ أدنى سعر لبطاقة RTX 5070 $919 (MSRP $549) ولبطاقة RX 9070 XT $999 (MSRP $599).`
+- L2242: `أسعار RTX 5070 وRX 9070 XT وRTX 6000 Ada وA100`
+  -> `أسعار RTX 6000 Ada وA100`
+
+pt:
+- L3093: `a GDDR6 escapou da maior parte da escassez, o que a deixa listada abaixo da RTX 5070 Ti com VRAM similar`
+  -> `ela custa bem acima do MSRP de $599, mas aparece abaixo da RTX 5070 Ti com VRAM similar`
+- L3213: `a GDDR6 escapou em grande parte da escassez, então ela aparece listada abaixo da RTX 5070 Ti com VRAM similar`
+  -> `ela aparece listada abaixo da RTX 5070 Ti com VRAM similar, embora também bem acima do MSRP de $599`
+- L3232: `é uma exceção notável: ela escapou em grande parte do salto de preços.`
+  -> `também não escapou da alta de preços.`
+- L3232: after `RTX 5070 Ti por $1.399.` insert ` O mesmo rastreador indica a RTX 5070 por $919 (MSRP $549) e a RX 9070 XT por $999 (MSRP $599).`
+- L3232: `Os preços da RTX 5070, RX 9070 XT, RTX 6000 Ada e A100`
+  -> `Os preços da RTX 6000 Ada e A100`
+
+de:
+- L4085: `GDDR6 ist der Knappheit weitgehend entgangen, wodurch sie bei ähnlichem VRAM deutlich günstiger ist als die RTX 5070 Ti`
+  -> `sie liegt deutlich über ihrer UVP von $599, ist bei ähnlichem VRAM aber günstiger als die RTX 5070 Ti`
+- L4205: `GDDR6 ist der Knappheit weitgehend entgangen, wodurch sie bei ähnlichem VRAM unter der RTX 5070 Ti gelistet ist`
+  -> `sie ist bei ähnlichem VRAM unter der RTX 5070 Ti gelistet, aber ebenfalls deutlich über ihrer UVP von $599`
+- L4224: `ist eine bemerkenswerte Ausnahme: Sie ist dem Preisanstieg weitgehend entgangen.`
+  -> `ist dem Preisanstieg ebenfalls nicht entgangen.`
+- L4224: after `RTX 5070 Ti ab $1.399.` insert ` Die RTX 5070 listet er ab $919 (UVP $549), die RX 9070 XT ab $999 (UVP $599).`
+- L4224: `Die Preise für RTX 5070, RX 9070 XT, RTX 6000 Ada und A100`
+  -> `Die Preise für RTX 6000 Ada und A100`
+
+fr:
+- L5075: `est une alternative moins chère largement épargnée par la pénurie de GDDR7`
+  -> `est une alternative moins chère que la RTX 5070 Ti, bien qu’elle aussi très au-dessus de son prix conseillé de $599`
+- L5195: `et reste largement épargnée par la pénurie de GDDR7`
+  -> `pour moins cher que la RTX 5070 Ti, même si elle aussi dépasse nettement son prix conseillé de $599`
+- L5214: `Exception notable : la AMD RX 9070 XT (GDDR6) a largement évité la flambée des prix.`
+  -> `La AMD RX 9070 XT (GDDR6) n’a pas non plus échappé à la hausse des prix.`
+- L5214: after `et la RTX 5070 Ti à $1,399.` insert ` Il place la RTX 5070 à $919 (prix conseillé $549) et la RX 9070 XT à $999 (prix conseillé $599).`
+- L5214: `Les prix des RTX 5070, RX 9070 XT, RTX 6000 Ada et A100`
+  -> `Les prix des RTX 6000 Ada et A100`
+
+ja:
+- L6068: `GDDR6は不足の影響をほとんど受けておらず、GDDR7不足の影響を大きく受けていない分、割安な代替になっています`
+  -> `MSRPの$599を大きく上回るものの、同程度のVRAMのRTX 5070 Tiより安価です`
+- L6188: `GDDR6はほぼ不足の影響を受けていないため、同程度のVRAMでRTX 5070 Tiより低い価格で掲載されています`
+  -> `同程度のVRAMでRTX 5070 Tiより低い価格で掲載されていますが、MSRPの$599は大きく上回っています`
+- L6207: `は注目すべき例外で、価格急騰をほぼ回避しています。`
+  -> `も値上がりを免れていません。`
+- L6207: after `RTX 5070 Tiが$1,399です。` insert `RTX 5070は$919（MSRP $549）、RX 9070 XTは$999（MSRP $599）です。`
+- L6207: `RTX 5070、RX 9070 XT、RTX 6000 Ada、A100の価格`
+  -> `RTX 6000 AdaとA100の価格`
+
+zh:
+- L7059: `GDDR6 基本躲过了此次短缺，价格明显低于同显存的 RTX 5070 Ti`
+  -> `价格远高于 $599 的 MSRP，但仍低于同显存的 RTX 5070 Ti`
+- L7179: `GDDR6 基本躲过了短缺，因此在相近显存下挂牌价低于 RTX 5070 Ti`
+  -> `在相近显存下挂牌价低于 RTX 5070 Ti，但同样远高于 $599 的 MSRP`
+- L7198: `是一个明显的例外：它基本未受此次涨价影响。`
+  -> `同样未能避开此轮涨价。`
+- L7198: after `RTX 5070 Ti 为 $1,399。` insert `RTX 5070 为 $919（MSRP $549），RX 9070 XT 为 $999（MSRP $599）。`
+- L7198: `RTX 5070、RX 9070 XT、RTX 6000 Ada 和 A100`
+  -> `RTX 6000 Ada 和 A100`
+
+ko:
+- L8050: `GDDR6는 공급 부족의 영향을 대체로 피해 비슷한 VRAM의 RTX 5070 Ti보다 눈에 띄게 저렴합니다`
+  -> `MSRP $599보다 훨씬 비싸지만 비슷한 VRAM의 RTX 5070 Ti보다는 저렴합니다`
+- L8170: `GDDR6는 공급 부족을 대체로 피해 비슷한 VRAM의 RTX 5070 Ti보다 낮은 가격으로 등록되어 있지만`
+  -> `비슷한 VRAM의 RTX 5070 Ti보다 낮은 가격으로 등록되어 있으나 MSRP $599보다는 훨씬 높고`
+- L8189: `가격 급등을 대체로 피한 주목할 만한 예외입니다.`
+  -> `역시 가격 상승을 피하지 못했습니다.`
+- L8189: after `RTX 5070 Ti가 $1,399입니다.` insert ` RTX 5070은 $919(MSRP $549), RX 9070 XT는 $999(MSRP $599)입니다.`
+- L8189: `RTX 5070, RX 9070 XT, RTX 6000 Ada, A100의`
+  -> `RTX 6000 Ada와 A100의`
+
+### MEDIUM: static deck build table (changed file)
+public/presentations/local-llm-hardware-guide-2026-static.html lines 510-511, 661-662, 812-813, 963-964, 1114-1115:
+"$1500 entry = RTX 4070 Ti" is impossible (the tracker's lowest 4070 Ti is $1,525 for the card alone), and the article's own build
+table uses other cards. Older than this branch. On the $1500 lines replace `'RTX 4070 Ti', 'VRAM': '12 GB'` with
+`'RTX 5060 Ti', 'VRAM': '16 GB'` (fr: `'12 Go'` -> `'16 Go'`); on the $2500 lines replace `'RTX 4080'` with `'RTX 5070 Ti'`.
+
+### LOW (not blocking)
+- Arabic buying guide L4676: add a comma and "ف": `المذكورة أدناه هي أسعار` -> `المذكورة أدناه، فهي أسعار`.
+- Deck "Tom’s 12/21" is a US date form in de/fr; use "21.12." / "21/12".
+- Older than this branch: hardware guide JSON-LD says the RTX 5070 runs at ~90 tok/s, the table says ~80.
+- The round-1 LOWs the worker lists as not done in status-se2.md remain open.
