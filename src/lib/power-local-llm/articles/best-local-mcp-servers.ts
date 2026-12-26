@@ -543,6 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Skills for a coding agent:** ${reviewLink('ecc', 'en')} to install a toolkit, ${reviewLink('skillspector', 'en')} to scan a skill first.`,
           `**Servers in separate containers:** ${reviewLink('toolhive', 'en')}. **Many servers behind one address:** ${reviewLink('mcphub', 'en')} or ${reviewLink('agentgateway', 'en')}.`,
           `**Web search for a local model:** see the [web-search-mcp review](/power-local-llm/web-search-mcp-review); its [GitHub repository](https://github.com/mrkrsl/web-search-mcp) shows the last commit in August 2025, so check the project before you rely on it.`,
+          `**A narrower list:** a separate list with its own picks exists for [Mac](/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/power-local-llm/best-local-mcp-servers-for-windows), [offline use](/power-local-llm/best-local-mcp-servers-offline) and [Linux](/power-local-llm/best-local-mcp-servers-for-linux).`,
         ],
       },
       pick_qmd: {
@@ -578,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna is a free, Apache-2.0 server that indexes your code on your own computer and answers a coding agent’s questions about it over MCP or the command line.** It searches by symbol or by meaning and shows what calls a function and what a change would touch. Its README names Claude Code, Cursor, Windsurf, Codex and Gemini as clients.`,
           `${factsLine('codanna', 'en', LABELS.en)}`,
-          `Skip it on an Intel Mac, or if Windows is your main system: macOS support is Apple silicon only from version 0.17.1, and the [README](https://github.com/bartolli/codanna#readme) calls Windows support experimental. In the version 0.18.0 source code, the [HTTP server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) accepts one fixed placeholder token and the [HTTPS server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) requires none, so keep both modes on your own machine.`,
+          `Skip it on an Intel Mac, or if Windows is your main system: macOS support is Apple silicon only from version 0.17.1, and the [README](https://github.com/bartolli/codanna#readme) calls Windows support experimental. The version 0.18.0 source code, which PromptQuorum read but did not run, shows that the [HTTP server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435) accepts one fixed token that the code itself calls a dummy token and that the [HTTPS server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285) requires none; check the current version, and keep both modes on your own machine.`,
         ],
       },
       pick_browser_mcp: {
@@ -658,7 +659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Giving a server more access than the job needs.** A file, mail or browser server holds that access for every request; start with one folder, one mailbox or one project, and keep approval prompts on for anything that changes data.`,
           `**Installing a server from an unknown source.** A local server runs commands with your account’s privileges; read the install command and the project page before you run it.`,
           `**Trusting what a tool returns.** Text from a web page, a mail or a file can contain instructions aimed at the model; the NVIDIA documentation for SkillSpector lists prompt injection and MCP tool poisoning among the risks it checks for.`,
-          `**Leaving a server open on your network.** The [QMD README](https://github.com/tobi/qmd#readme) says its HTTP endpoints are unauthenticated, the [SkillSpector README](https://github.com/NVIDIA/SkillSpector#readme) says its HTTP transport ships without authentication (though it restricts HTTP bindings to loopback addresses), and the Codanna version 0.18.0 source code accepts one fixed placeholder token in HTTP mode and none in HTTPS mode; keep such modes on localhost or put your own sign-in in front.`,
+          `**Leaving a server open on your network.** The [QMD README](https://github.com/tobi/qmd#readme) says its HTTP endpoints are unauthenticated, the [SkillSpector README](https://github.com/NVIDIA/SkillSpector#readme) says its HTTP transport ships without authentication (though it restricts HTTP bindings to loopback addresses), and, according to the Codanna version 0.18.0 source code, which PromptQuorum read but did not run, the HTTP mode accepts one fixed dummy token and the HTTPS mode requires none; check the current version, and keep such modes on localhost or put your own sign-in in front.`,
           `**Assuming “local” means no data goes online.** The server may run on your computer while the client you connect sends its results to a hosted model; check the Runs column and your client’s settings.`,
           `**Installing a skill without a look first.** A skill can ask for more than its description says, so scan it before you install it, and treat an app with no update for months as possibly unmaintained.`,
         ],
@@ -694,8 +695,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Local AI app directory](/directory): browse all local AI apps and filter by category.`,
           `[Local Coding Assistants, Agents & Workflow Tools Compared](/power-local-llm/local-llm-code-development-compared): the guide that compares coding assistants, agent frameworks and workflow tools, where MCP servers and skills plug in.`,
+          `[Local MCP Servers Compared: Kinds, Clients, Gateways and Licences](/power-local-llm/local-mcp-servers-compared): the guide that sorts MCP servers, clients, gateways and skill tools by kind and compares them side by side.`,
           `[Ollama MCP Setup: Connect Local Models to Files, Databases and APIs](/power-local-llm/local-ai-agents-with-mcp): a setup guide for connecting a local model to files, databases and APIs through MCP.`,
           `[MCP vs. API Explained](/local-llms/mcp-vs-api-explained): what the Model Context Protocol is and how it relates to a traditional API.`,
+          `[Best Local MCP Servers for Mac](/power-local-llm/best-local-mcp-servers-for-mac): a separate list for Mac with its own picks.`,
+          `[Best Local MCP Servers for Windows](/power-local-llm/best-local-mcp-servers-for-windows): a separate list for Windows with its own picks.`,
+          `[Best Offline MCP Servers](/power-local-llm/best-local-mcp-servers-offline): a separate list for offline use with its own picks.`,
+          `[Best MCP Servers for Linux](/power-local-llm/best-local-mcp-servers-for-linux): a separate list for Linux with its own picks.`,
         ],
       },
     },
@@ -816,6 +822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Skills für einen Coding-Agenten:** ${reviewLink('ecc', 'de')} installiert ein Toolkit, ${reviewLink('skillspector', 'de')} prüft einen Skill vorab.`,
           `**Server in getrennten Containern:** ${reviewLink('toolhive', 'de')}. **Viele Server hinter einer Adresse:** ${reviewLink('mcphub', 'de')} oder ${reviewLink('agentgateway', 'de')}.`,
           `**Websuche für ein lokales Modell:** siehe die [Rezension von web-search-mcp](/de/power-local-llm/web-search-mcp-review); das [GitHub-Repository](https://github.com/mrkrsl/web-search-mcp) zeigt den letzten Commit im August 2025, prüfen Sie das Projekt also, bevor Sie sich darauf verlassen.`,
+          `**Eine engere Liste:** Für den [Mac](/de/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/de/power-local-llm/best-local-mcp-servers-for-windows), den [Offline-Einsatz](/de/power-local-llm/best-local-mcp-servers-offline) und [Linux](/de/power-local-llm/best-local-mcp-servers-for-linux) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.`,
         ],
       },
       pick_qmd: {
@@ -851,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna ist ein kostenloser Server unter Apache-2.0, der Ihren Code auf Ihrem eigenen Computer indiziert und die Fragen eines Coding-Agenten dazu über MCP oder die Kommandozeile beantwortet.** Er sucht nach Symbolen oder nach Bedeutung und zeigt, was eine Funktion aufruft und was eine Änderung berühren würde. Das README nennt Claude Code, Cursor, Windsurf, Codex und Gemini als Clients.`,
           `${factsLine('codanna', 'de', LABELS.de)}`,
-          `Verzichten Sie darauf bei einem Intel-Mac oder wenn Windows Ihr Hauptsystem ist: macOS wird ab Version 0.17.1 nur noch mit Apple Silicon unterstützt, und das [README](https://github.com/bartolli/codanna#readme) nennt die Windows-Unterstützung experimentell. Im Quellcode von Version 0.18.0 akzeptiert der [HTTP-Server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) ein einziges festes Platzhalter-Token, und der [HTTPS-Server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) verlangt keines; betreiben Sie beide Modi nur auf Ihrem eigenen Rechner.`,
+          `Verzichten Sie darauf bei einem Intel-Mac oder wenn Windows Ihr Hauptsystem ist: macOS wird ab Version 0.17.1 nur noch mit Apple Silicon unterstützt, und das [README](https://github.com/bartolli/codanna#readme) nennt die Windows-Unterstützung experimentell. Der Quellcode von Version 0.18.0, den PromptQuorum gelesen, aber nicht ausgeführt hat, zeigt: Der [HTTP-Server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435) akzeptiert ein einziges festes Token, das der Code selbst als Dummy-Token bezeichnet, und der [HTTPS-Server](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285) verlangt keines; prüfen Sie die aktuelle Version und betreiben Sie beide Modi nur auf Ihrem eigenen Rechner.`,
         ],
       },
       pick_browser_mcp: {
@@ -931,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Einem Server mehr Zugriff geben, als die Aufgabe braucht.** Ein Datei-, Mail- oder Browser-Server hält diesen Zugriff bei jeder Anfrage; beginnen Sie mit einem Ordner, einem Postfach oder einem Projekt und lassen Sie Rückfragen aktiv, wenn etwas Daten ändert.`,
           `**Einen Server aus unbekannter Quelle installieren.** Ein lokaler Server führt Befehle mit den Rechten Ihres Kontos aus; lesen Sie den Installationsbefehl und die Projektseite, bevor Sie ihn starten.`,
           `**Dem vertrauen, was ein Werkzeug zurückgibt.** Text aus einer Webseite, einer Mail oder einer Datei kann Anweisungen an das Modell enthalten; die NVIDIA-Dokumentation zu SkillSpector nennt Prompt Injection und MCP Tool Poisoning unter den geprüften Risiken.`,
-          `**Einen Server im Netzwerk offen lassen.** Laut dem [README von QMD](https://github.com/tobi/qmd#readme) sind dessen HTTP-Endpunkte nicht authentifiziert, laut dem [README von SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) wird dessen HTTP-Transport ohne Authentifizierung ausgeliefert (er beschränkt HTTP-Bindungen allerdings auf Loopback-Adressen), und der Quellcode von Codanna 0.18.0 akzeptiert im HTTP-Modus ein festes Platzhalter-Token und im HTTPS-Modus keines; betreiben Sie solche Modi auf localhost oder setzen Sie eine eigene Anmeldung davor.`,
+          `**Einen Server im Netzwerk offen lassen.** Laut dem [README von QMD](https://github.com/tobi/qmd#readme) sind dessen HTTP-Endpunkte nicht authentifiziert, laut dem [README von SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) wird dessen HTTP-Transport ohne Authentifizierung ausgeliefert (er beschränkt HTTP-Bindungen allerdings auf Loopback-Adressen), und laut dem Quellcode von Codanna 0.18.0, den PromptQuorum gelesen, aber nicht ausgeführt hat, akzeptiert der HTTP-Modus ein festes Dummy-Token und der HTTPS-Modus keines; prüfen Sie die aktuelle Version und betreiben Sie solche Modi auf localhost oder setzen Sie eine eigene Anmeldung davor.`,
           `**Annehmen, „lokal“ heiße, dass keine Daten ins Netz gehen.** Der Server kann auf Ihrem Computer laufen, während der verbundene Client seine Ergebnisse an ein gehostetes Modell sendet; prüfen Sie die Spalte „Ausführung“ und die Einstellungen Ihres Clients.`,
           `**Einen Skill ungeprüft installieren.** Ein Skill kann mehr verlangen, als seine Beschreibung sagt; scannen Sie ihn vor der Installation und halten Sie eine App ohne Update seit Monaten für möglicherweise nicht mehr gepflegt.`,
         ],
@@ -967,8 +974,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Verzeichnis lokaler KI-Apps](/de/directory): alle lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           `[Lokale Coding-Assistenten, Agenten und Workflow-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-code-development-compared): der Leitfaden, der Coding-Assistenten, Agenten-Frameworks und Workflow-Werkzeuge vergleicht, an denen MCP-Server und Skills andocken.`,
+          `[Lokale MCP-Server im Vergleich: Arten, Clients, Gateways und Lizenzen](/de/power-local-llm/local-mcp-servers-compared): der Leitfaden, der MCP-Server, Clients, Gateways und Skill-Werkzeuge nach Art sortiert und nebeneinanderstellt.`,
           `[Ollama und MCP einrichten: lokale Modelle mit Dateien, Datenbanken und APIs verbinden](/de/power-local-llm/local-ai-agents-with-mcp): eine Anleitung, um ein lokales Modell über MCP mit Dateien, Datenbanken und APIs zu verbinden.`,
           `[MCP vs. API erklärt](/de/local-llms/mcp-vs-api-explained): was das Model Context Protocol ist und wie es sich zu einer klassischen API verhält.`,
+          `[Beste lokale MCP-Server für den Mac](/de/power-local-llm/best-local-mcp-servers-for-mac): eine eigene Liste für den Mac mit eigenen Empfehlungen.`,
+          `[Beste lokale MCP-Server für Windows](/de/power-local-llm/best-local-mcp-servers-for-windows): eine eigene Liste für Windows mit eigenen Empfehlungen.`,
+          `[Beste Offline-MCP-Server](/de/power-local-llm/best-local-mcp-servers-offline): eine eigene Liste für den Offline-Einsatz mit eigenen Empfehlungen.`,
+          `[Beste MCP-Server für Linux](/de/power-local-llm/best-local-mcp-servers-for-linux): eine eigene Liste für Linux mit eigenen Empfehlungen.`,
         ],
       },
     },
@@ -1089,6 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Des skills pour un agent de code :** ${reviewLink('ecc', 'fr')} pour installer une boîte à outils, ${reviewLink('skillspector', 'fr')} pour analyser un skill d’abord.`,
           `**Des serveurs dans des conteneurs séparés :** ${reviewLink('toolhive', 'fr')}. **Plusieurs serveurs derrière une seule adresse :** ${reviewLink('mcphub', 'fr')} ou ${reviewLink('agentgateway', 'fr')}.`,
           `**Une recherche web pour un modèle local :** voir l’[avis sur web-search-mcp](/fr/power-local-llm/web-search-mcp-review) ; son [dépôt GitHub](https://github.com/mrkrsl/web-search-mcp) montre le dernier commit en août 2025, vérifiez donc le projet avant de vous y fier.`,
+          `**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour [Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows), l’[usage hors ligne](/fr/power-local-llm/best-local-mcp-servers-offline) et [Linux](/fr/power-local-llm/best-local-mcp-servers-for-linux).`,
         ],
       },
       pick_qmd: {
@@ -1124,7 +1137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna est un serveur gratuit, sous licence Apache-2.0, qui indexe votre code sur votre propre ordinateur et répond aux questions d’un agent de code à ce sujet via MCP ou la ligne de commande.** Il cherche par symbole ou par sens et montre ce qui appelle une fonction et ce qu’une modification toucherait. Son README cite Claude Code, Cursor, Windsurf, Codex et Gemini comme clients.`,
           `${factsLine('codanna', 'fr', LABELS.fr)}`,
-          `Passez votre chemin sur un Mac Intel ou si Windows est votre système principal : sur macOS, seul Apple silicon est pris en charge à partir de la version 0.17.1, et le [README](https://github.com/bartolli/codanna#readme) juge la prise en charge de Windows expérimentale. Dans le code source de la version 0.18.0, le [serveur HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) accepte un seul jeton fixe factice et le [serveur HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) n’en exige aucun ; gardez les deux modes sur votre propre machine.`,
+          `Passez votre chemin sur un Mac Intel ou si Windows est votre système principal : sur macOS, seul Apple silicon est pris en charge à partir de la version 0.17.1, et le [README](https://github.com/bartolli/codanna#readme) juge la prise en charge de Windows expérimentale. Le code source de la version 0.18.0, que PromptQuorum a lu sans l’exécuter, montre que le [serveur HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435) accepte un seul jeton fixe que le code lui-même qualifie de jeton factice et que le [serveur HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285) n’en exige aucun ; vérifiez la version actuelle et gardez les deux modes sur votre propre machine.`,
         ],
       },
       pick_browser_mcp: {
@@ -1204,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Donner à un serveur plus d’accès que la tâche n’en demande.** Un serveur de fichiers, de courrier ou de navigateur garde cet accès à chaque requête ; commencez par un dossier, une boîte mail ou un projet, et gardez les confirmations actives pour tout ce qui modifie des données.`,
           `**Installer un serveur d’origine inconnue.** Un serveur local exécute des commandes avec les droits de votre compte ; lisez la commande d’installation et la page du projet avant de la lancer.`,
           `**Faire confiance à ce qu’un outil renvoie.** Le texte d’une page web, d’un e-mail ou d’un fichier peut contenir des instructions destinées au modèle ; la documentation NVIDIA de SkillSpector cite l’injection de prompt et l’empoisonnement d’outils MCP parmi les risques contrôlés.`,
-          `**Laisser un serveur ouvert sur votre réseau.** Le [README de QMD](https://github.com/tobi/qmd#readme) indique que ses points d’accès HTTP ne sont pas authentifiés, le [README de SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) indique que son transport HTTP est livré sans authentification (tout en limitant les liaisons HTTP aux adresses de bouclage), et le code source de Codanna 0.18.0 accepte un seul jeton fixe factice en mode HTTP et aucun en mode HTTPS ; gardez ces modes sur localhost ou placez votre propre connexion devant.`,
+          `**Laisser un serveur ouvert sur votre réseau.** Le [README de QMD](https://github.com/tobi/qmd#readme) indique que ses points d’accès HTTP ne sont pas authentifiés, le [README de SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) indique que son transport HTTP est livré sans authentification (tout en limitant les liaisons HTTP aux adresses de bouclage), et, d’après le code source de Codanna 0.18.0, que PromptQuorum a lu sans l’exécuter, le mode HTTP accepte un seul jeton fixe factice et le mode HTTPS n’en exige aucun ; vérifiez la version actuelle et gardez ces modes sur localhost ou placez votre propre connexion devant.`,
           `**Croire que « local » veut dire qu’aucune donnée ne sort.** Le serveur peut tourner sur votre ordinateur pendant que le client connecté envoie ses résultats à un modèle hébergé ; vérifiez la colonne « Exécution » et les réglages de votre client.`,
           `**Installer un skill sans l’avoir regardé.** Un skill peut demander plus que sa description ne l’annonce : analysez-le avant l’installation, et tenez une application sans mise à jour depuis des mois pour peut-être abandonnée.`,
         ],
@@ -1240,8 +1253,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Répertoire des applications d’IA locale](/fr/directory) : parcourez toutes les applications d’IA locale et filtrez par catégorie.`,
           `[Assistants de code, agents et outils de workflow locaux comparés](/fr/power-local-llm/local-llm-code-development-compared) : le guide qui compare assistants de code, frameworks d’agents et outils de workflow, là où se branchent serveurs MCP et skills.`,
+          `[Serveurs MCP locaux comparés : types, clients, passerelles et licences](/fr/power-local-llm/local-mcp-servers-compared) : le guide qui classe les serveurs MCP, les clients, les passerelles et les outils de skills par type et les compare côte à côte.`,
           `[Configurer Ollama avec MCP : relier des modèles locaux aux fichiers, bases de données et API](/fr/power-local-llm/local-ai-agents-with-mcp) : un guide pour relier un modèle local aux fichiers, bases de données et API via MCP.`,
           `[MCP ou API : la différence](/fr/local-llms/mcp-vs-api-explained) : ce qu’est le Model Context Protocol et son rapport avec une API classique.`,
+          `[Meilleurs serveurs MCP locaux pour Mac](/fr/power-local-llm/best-local-mcp-servers-for-mac) : une liste distincte pour Mac, avec ses propres choix.`,
+          `[Meilleurs serveurs MCP locaux pour Windows](/fr/power-local-llm/best-local-mcp-servers-for-windows) : une liste distincte pour Windows, avec ses propres choix.`,
+          `[Meilleurs serveurs MCP hors ligne](/fr/power-local-llm/best-local-mcp-servers-offline) : une liste distincte pour l’usage hors ligne, avec ses propres choix.`,
+          `[Meilleurs serveurs MCP pour Linux](/fr/power-local-llm/best-local-mcp-servers-for-linux) : une liste distincte pour Linux, avec ses propres choix.`,
         ],
       },
     },
@@ -1362,6 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**コーディングエージェント用スキル：**ツール一式の導入は${reviewLink('ecc', 'ja')}、スキルの事前検査は${reviewLink('skillspector', 'ja')}。`,
           `**サーバーを別々のコンテナで動かす：**${reviewLink('toolhive', 'ja')}。**多数のサーバーを1つの窓口にまとめる：**${reviewLink('mcphub', 'ja')}または${reviewLink('agentgateway', 'ja')}。`,
           `**ローカルモデルのWeb検索：**[web-search-mcpのレビュー](/ja/power-local-llm/web-search-mcp-review)を参照してください。[GitHubリポジトリ](https://github.com/mrkrsl/web-search-mcp)では最後のコミットが2025年8月のため、頼る前にプロジェクトの状況を確認してください。`,
+          `**さらに絞り込んだリスト：**[Mac](/ja/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/ja/power-local-llm/best-local-mcp-servers-for-windows)、[オフラインでの利用](/ja/power-local-llm/best-local-mcp-servers-offline)、[Linux](/ja/power-local-llm/best-local-mcp-servers-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。`,
         ],
       },
       pick_qmd: {
@@ -1397,7 +1416,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codannaは、コードを自分のパソコンでインデックスし、コーディングエージェントの質問にMCPまたはコマンドラインで答える、無料のApache-2.0ライセンスのサーバーです。** シンボルや意味でコードを検索でき、関数の呼び出し元や、変更の影響範囲も示します。READMEはクライアントとしてClaude Code、Cursor、Windsurf、Codex、Geminiを挙げています。`,
           `${factsLine('codanna', 'ja', LABELS.ja)}`,
-          `Intel MacやWindows中心の環境には向きません。macOSはバージョン0.17.1以降Apple siliconのみの対応で、Windowsについては[README](https://github.com/bartolli/codanna#readme)が実験的としています。バージョン0.18.0のソースコードでは、[HTTPサーバー](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs)が固定のダミートークン1つだけを受け付け、[HTTPSサーバー](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs)はトークンを求めないため、どちらのモードも自分のマシン内に限って使ってください。`,
+          `Intel MacやWindows中心の環境には向きません。macOSはバージョン0.17.1以降Apple siliconのみの対応で、Windowsについては[README](https://github.com/bartolli/codanna#readme)が実験的としています。PromptQuorumが実行はせず読んだバージョン0.18.0のソースコードによると、[HTTPサーバー](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435)はコード自身が「ダミートークン」と呼ぶ固定のトークン1つだけを受け付け、[HTTPSサーバー](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285)はトークンを求めません。最新バージョンを確認し、どちらのモードも自分のマシン内に限って使ってください。`,
         ],
       },
       pick_browser_mcp: {
@@ -1477,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**作業に必要な以上のアクセスをサーバーに与える。** ファイル、メール、ブラウザのサーバーは、リクエストのたびにそのアクセス権を持ちます。1つのフォルダ、1つのメールボックス、1つのプロジェクトから始め、データを変更する操作には確認を残してください。`,
           `**出所の分からないサーバーをインストールする。** ローカルサーバーはあなたのアカウントの権限でコマンドを実行します。実行する前に、インストールコマンドとプロジェクトのページを読んでください。`,
           `**ツールが返した内容をそのまま信じる。** Webページ、メール、ファイルのテキストには、モデルに向けた指示が含まれていることがあります。NVIDIAのSkillSpectorのドキュメントは、プロンプトインジェクションとMCPツールポイズニングを検査対象のリスクに挙げています。`,
-          `**ネットワーク上にサーバーを開けたままにする。** [QMDのREADME](https://github.com/tobi/qmd#readme)はHTTPエンドポイントが認証されていないと述べ、[SkillSpectorのREADME](https://github.com/NVIDIA/SkillSpector#readme)はHTTPトランスポートが認証なしで提供される（ただしHTTPのバインドはループバックアドレスに限られる）と述べ、Codanna 0.18.0のソースコードはHTTPモードで固定のダミートークンを、HTTPSモードではトークンなしを受け付けます。そうしたモードはlocalhostに限るか、手前に自分でログインを置いてください。`,
+          `**ネットワーク上にサーバーを開けたままにする。** [QMDのREADME](https://github.com/tobi/qmd#readme)はHTTPエンドポイントが認証されていないと述べ、[SkillSpectorのREADME](https://github.com/NVIDIA/SkillSpector#readme)はHTTPトランスポートが認証なしで提供される（ただしHTTPのバインドはループバックアドレスに限られる）と述べ、PromptQuorumが実行せずに読んだCodanna 0.18.0のソースコードによると、HTTPモードは固定のダミートークン1つだけを受け付け、HTTPSモードはトークンを求めません。最新バージョンを確認し、そうしたモードはlocalhostに限るか、手前に自分でログインを置いてください。`,
           `**「ローカル」ならデータが外に出ないと思い込む。** サーバーが自分のパソコンで動いていても、接続したクライアントが結果をホスト型モデルへ送ることがあります。「動作環境」列とクライアントの設定を確認してください。`,
           `**スキルを確認せずにインストールする。** スキルは説明より多くの権限を求めることがあります。インストール前に検査し、数か月更新がないアプリは保守されていない可能性があると考えてください。`,
         ],
@@ -1513,8 +1532,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[ローカルAIアプリディレクトリ](/ja/directory)：すべてのローカルAIアプリをカテゴリで絞り込んで探せます。`,
           `[ローカルのコーディングアシスタント・エージェント・ワークフローツール比較](/ja/power-local-llm/local-llm-code-development-compared)：コーディングアシスタント、エージェントフレームワーク、ワークフローツールを比べるガイドで、MCPサーバーとスキルをつなぐ先を扱います。`,
+          `[ローカルMCPサーバー比較：種類・クライアント・ゲートウェイ・ライセンスの違い](/ja/power-local-llm/local-mcp-servers-compared)：MCPサーバー、クライアント、ゲートウェイ、スキル関連ツールを種類ごとに整理して並べて比較するガイドです。`,
           `[OllamaとMCPのセットアップ：ローカルモデルをファイル・データベース・APIにつなぐ](/ja/power-local-llm/local-ai-agents-with-mcp)：MCPでローカルモデルをファイル、データベース、APIにつなぐセットアップガイド。`,
           `[MCPとAPIの違い](/ja/local-llms/mcp-vs-api-explained)：Model Context Protocolとは何か、従来のAPIとどう関係するか。`,
+          `[Mac向けローカルMCPサーバーおすすめ](/ja/power-local-llm/best-local-mcp-servers-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。`,
+          `[Windows向けローカルMCPサーバーおすすめ](/ja/power-local-llm/best-local-mcp-servers-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。`,
+          `[オフラインで使えるMCPサーバーおすすめ](/ja/power-local-llm/best-local-mcp-servers-offline)：オフラインでの利用向けの別リストで、独自のおすすめを掲載しています。`,
+          `[Linux向けMCPサーバーおすすめ](/ja/power-local-llm/best-local-mcp-servers-for-linux)：Linux向けの別リストで、独自のおすすめを掲載しています。`,
         ],
       },
     },
@@ -1635,6 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**编程智能体的技能：**安装工具集用 ${reviewLink('ecc', 'zh')}，先扫描技能用 ${reviewLink('skillspector', 'zh')}。`,
           `**服务器放进独立容器：**${reviewLink('toolhive', 'zh')}。**多个服务器共用一个入口：**${reviewLink('mcphub', 'zh')} 或 ${reviewLink('agentgateway', 'zh')}。`,
           `**给本地模型联网搜索：**见 [web-search-mcp 的评测](/zh/power-local-llm/web-search-mcp-review)；其 [GitHub 仓库](https://github.com/mrkrsl/web-search-mcp)显示最近一次提交在2025年8月，依赖前请先确认项目现状。`,
+          `**更细分的清单：**[Mac](/zh/power-local-llm/best-local-mcp-servers-for-mac)、[Windows](/zh/power-local-llm/best-local-mcp-servers-for-windows)、[离线使用](/zh/power-local-llm/best-local-mcp-servers-offline)和 [Linux](/zh/power-local-llm/best-local-mcp-servers-for-linux) 各有一份单独的清单，附有各自的推荐。`,
         ],
       },
       pick_qmd: {
@@ -1670,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna 是免费的 Apache-2.0 服务器，在你自己的电脑上为代码建立索引，并通过 MCP 或命令行回答编程智能体对代码的提问。** 它可按符号或按含义搜索，并显示谁调用了某个函数、一次改动会影响哪些部分。其 README 列出的客户端有 Claude Code、Cursor、Windsurf、Codex 和 Gemini。`,
           `${factsLine('codanna', 'zh', LABELS.zh)}`,
-          `使用 Intel Mac、或以 Windows 为主力系统的人不要选它：macOS 自 0.17.1 版起仅支持 Apple 芯片，[README](https://github.com/bartolli/codanna#readme) 称对 Windows 的支持尚属实验性质。在 0.18.0 版的源代码中，[HTTP 服务器](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs)只接受一个固定的占位令牌，[HTTPS 服务器](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs)则不要求令牌，请把这两种模式都只用在你自己的机器上。`,
+          `使用 Intel Mac、或以 Windows 为主力系统的人不要选它：macOS 自 0.17.1 版起仅支持 Apple 芯片，[README](https://github.com/bartolli/codanna#readme) 称对 Windows 的支持尚属实验性质。PromptQuorum 阅读（但未运行）了 0.18.0 版的源代码，其中显示：[HTTP 服务器](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435)只接受一个固定令牌，代码本身称其为 dummy（占位）令牌，[HTTPS 服务器](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285)则不要求令牌；请查看当前版本，并把这两种模式都只用在你自己的机器上。`,
         ],
       },
       pick_browser_mcp: {
@@ -1750,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**给服务器的权限超出任务所需。** 文件、邮件或浏览器服务器在每次请求中都持有该权限；先从一个文件夹、一个邮箱或一个项目开始，凡是会修改数据的操作都保留确认提示。`,
           `**安装来历不明的服务器。** 本地服务器以你账户的权限执行命令；运行之前请先读安装命令和项目页面。`,
           `**轻信工具返回的内容。** 网页、邮件或文件中的文字可能含有针对模型的指令；NVIDIA 的 SkillSpector 文档把提示注入和 MCP 工具投毒列为它检查的风险。`,
-          `**让服务器在网络上敞开。** [QMD 的 README](https://github.com/tobi/qmd#readme) 称其 HTTP 端点未经身份验证，[SkillSpector 的 README](https://github.com/NVIDIA/SkillSpector#readme) 称其 HTTP 传输不带身份验证（但把 HTTP 绑定限制在回环地址），Codanna 0.18.0 的源代码在 HTTP 模式下只接受一个固定的占位令牌，在 HTTPS 模式下则不要求令牌；请把这类模式限制在 localhost，或在前面加上你自己的登录。`,
+          `**让服务器在网络上敞开。** [QMD 的 README](https://github.com/tobi/qmd#readme) 称其 HTTP 端点未经身份验证，[SkillSpector 的 README](https://github.com/NVIDIA/SkillSpector#readme) 称其 HTTP 传输不带身份验证（但把 HTTP 绑定限制在回环地址），据 PromptQuorum 阅读（但未运行）的 Codanna 0.18.0 源代码，HTTP 模式只接受一个固定的 dummy（占位）令牌，HTTPS 模式则不要求令牌；请查看当前版本，并把这类模式限制在 localhost，或在前面加上你自己的登录。`,
           `**以为“本地”就意味着没有数据上网。** 服务器可能在你的电脑上运行，而你连接的客户端会把结果发送给托管模型；请查看“运行方式”一列和客户端的设置。`,
           `**不检查就安装技能。** 技能可能要求比描述更多的权限：安装前先扫描，对数月没有更新的应用要考虑它可能已无人维护。`,
         ],
@@ -1786,8 +1811,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[本地 AI 应用目录](/zh/directory)：浏览全部本地 AI 应用，并按类别筛选。`,
           `[本地编程助手、智能体与工作流工具对比](/zh/power-local-llm/local-llm-code-development-compared)：对比编程助手、智能体框架和工作流工具的指南，MCP 服务器与技能就接在这些工具上。`,
+          `[本地MCP服务器对比：类型、客户端、网关与许可证](/zh/power-local-llm/local-mcp-servers-compared)：按类型整理并并排对比 MCP 服务器、客户端、网关和技能工具的指南。`,
           `[Ollama 与 MCP 配置：把本地模型连接到文件、数据库和 API](/zh/power-local-llm/local-ai-agents-with-mcp)：通过 MCP 把本地模型连接到文件、数据库和 API 的配置指南。`,
           `[MCP 与 API 的区别](/zh/local-llms/mcp-vs-api-explained)：Model Context Protocol 是什么，以及它与传统 API 的关系。`,
+          `[Mac 本地 MCP 服务器推荐](/zh/power-local-llm/best-local-mcp-servers-for-mac)：面向 Mac 的单独清单，附有自己的推荐。`,
+          `[Windows 本地 MCP 服务器推荐](/zh/power-local-llm/best-local-mcp-servers-for-windows)：面向 Windows 的单独清单，附有自己的推荐。`,
+          `[离线 MCP 服务器推荐](/zh/power-local-llm/best-local-mcp-servers-offline)：面向离线使用的单独清单，附有自己的推荐。`,
+          `[Linux 适用的 MCP 服务器推荐](/zh/power-local-llm/best-local-mcp-servers-for-linux)：面向 Linux 的单独清单，附有自己的推荐。`,
         ],
       },
     },
@@ -1908,6 +1938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Skills para un agente de código:** ${reviewLink('ecc', 'es')} para instalar un conjunto de herramientas, ${reviewLink('skillspector', 'es')} para analizar antes un skill.`,
           `**Servidores en contenedores separados:** ${reviewLink('toolhive', 'es')}. **Muchos servidores tras una sola dirección:** ${reviewLink('mcphub', 'es')} o ${reviewLink('agentgateway', 'es')}.`,
           `**Búsqueda web para un modelo local:** consulta la [reseña de web-search-mcp](/es/power-local-llm/web-search-mcp-review); su [repositorio de GitHub](https://github.com/mrkrsl/web-search-mcp) muestra el último commit en agosto de 2025, así que revisa el proyecto antes de depender de él.`,
+          `**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para [Mac](/es/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/es/power-local-llm/best-local-mcp-servers-for-windows), el [uso sin conexión](/es/power-local-llm/best-local-mcp-servers-offline) y [Linux](/es/power-local-llm/best-local-mcp-servers-for-linux).`,
         ],
       },
       pick_qmd: {
@@ -1943,7 +1974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna es un servidor gratuito, con licencia Apache-2.0, que indexa tu código en tu propio ordenador y responde por MCP o por línea de comandos a las preguntas de un agente de código sobre él.** Busca por símbolo o por significado y muestra qué llama a una función y qué tocaría un cambio. Su README cita Claude Code, Cursor, Windsurf, Codex y Gemini como clientes.`,
           `${factsLine('codanna', 'es', LABELS.es)}`,
-          `Descártalo en un Mac Intel o si Windows es tu sistema principal: en macOS solo hay soporte para Apple silicon desde la versión 0.17.1, y el [README](https://github.com/bartolli/codanna#readme) califica de experimental el soporte para Windows. En el código fuente de la versión 0.18.0, el [servidor HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) acepta un único token fijo de relleno y el [servidor HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) no exige ninguno; mantén ambos modos en tu propio equipo.`,
+          `Descártalo en un Mac Intel o si Windows es tu sistema principal: en macOS solo hay soporte para Apple silicon desde la versión 0.17.1, y el [README](https://github.com/bartolli/codanna#readme) califica de experimental el soporte para Windows. El código fuente de la versión 0.18.0, que PromptQuorum leyó pero no ejecutó, muestra que el [servidor HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435) acepta un único token fijo que el propio código llama token ficticio (dummy) y que el [servidor HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285) no exige ninguno; comprueba la versión actual y mantén ambos modos en tu propio equipo.`,
         ],
       },
       pick_browser_mcp: {
@@ -2023,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dar a un servidor más acceso del que necesita la tarea.** Un servidor de archivos, correo o navegador mantiene ese acceso en cada petición; empieza por una carpeta, un buzón o un proyecto y deja activadas las confirmaciones para todo lo que modifique datos.`,
           `**Instalar un servidor de origen desconocido.** Un servidor local ejecuta comandos con los privilegios de tu cuenta; lee el comando de instalación y la página del proyecto antes de ejecutarlo.`,
           `**Fiarte de lo que devuelve una herramienta.** El texto de una página web, un correo o un archivo puede contener instrucciones dirigidas al modelo; la documentación de NVIDIA sobre SkillSpector cita la inyección de prompts y el envenenamiento de herramientas MCP entre los riesgos que analiza.`,
-          `**Dejar un servidor abierto en tu red.** El [README de QMD](https://github.com/tobi/qmd#readme) indica que sus endpoints HTTP no están autenticados, el [README de SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) indica que su transporte HTTP se entrega sin autenticación (aunque limita los enlaces HTTP a direcciones de bucle local), y el código fuente de Codanna 0.18.0 acepta un único token fijo de relleno en modo HTTP y ninguno en modo HTTPS; mantén esos modos en localhost o pon tu propia autenticación delante.`,
+          `**Dejar un servidor abierto en tu red.** El [README de QMD](https://github.com/tobi/qmd#readme) indica que sus endpoints HTTP no están autenticados, el [README de SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) indica que su transporte HTTP se entrega sin autenticación (aunque limita los enlaces HTTP a direcciones de bucle local), y, según el código fuente de Codanna 0.18.0, que PromptQuorum leyó pero no ejecutó, el modo HTTP acepta un único token fijo ficticio y el modo HTTPS no exige ninguno; comprueba la versión actual y mantén esos modos en localhost o pon tu propia autenticación delante.`,
           `**Suponer que «local» significa que ningún dato sale a internet.** El servidor puede ejecutarse en tu ordenador mientras el cliente conectado envía sus resultados a un modelo alojado; comprueba la columna «Ejecución» y los ajustes de tu cliente.`,
           `**Instalar un skill sin mirarlo antes.** Un skill puede pedir más de lo que dice su descripción: analízalo antes de instalarlo y considera que una app sin actualización desde hace meses puede estar abandonada.`,
         ],
@@ -2059,8 +2090,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Directorio de apps de IA local](/es/directory): explora todas las apps de IA local y filtra por categoría.`,
           `[Asistentes de código, agentes y herramientas de flujo de trabajo locales comparados](/es/power-local-llm/local-llm-code-development-compared): la guía que compara asistentes de código, frameworks de agentes y herramientas de flujo de trabajo, donde encajan los servidores MCP y los skills.`,
+          `[Servidores MCP locales comparados: tipos, clientes, pasarelas y licencias](/es/power-local-llm/local-mcp-servers-compared): la guía que clasifica por tipo los servidores MCP, los clientes, las pasarelas y las herramientas de skills y los compara.`,
           `[Configurar Ollama con MCP: conectar modelos locales con archivos, bases de datos y API](/es/power-local-llm/local-ai-agents-with-mcp): una guía para conectar un modelo local con archivos, bases de datos y API mediante MCP.`,
           `[MCP frente a API](/es/local-llms/mcp-vs-api-explained): qué es el Model Context Protocol y cómo se relaciona con una API tradicional.`,
+          `[Mejores servidores MCP locales para Mac](/es/power-local-llm/best-local-mcp-servers-for-mac): una lista aparte para Mac, con sus propias opciones.`,
+          `[Mejores servidores MCP locales para Windows](/es/power-local-llm/best-local-mcp-servers-for-windows): una lista aparte para Windows, con sus propias opciones.`,
+          `[Mejores servidores MCP sin conexión](/es/power-local-llm/best-local-mcp-servers-offline): una lista aparte para el uso sin conexión, con sus propias opciones.`,
+          `[Mejores servidores MCP para Linux](/es/power-local-llm/best-local-mcp-servers-for-linux): una lista aparte para Linux, con sus propias opciones.`,
         ],
       },
     },
@@ -2181,6 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Skills para um agente de código:** ${reviewLink('ecc', 'pt')} para instalar um kit de ferramentas, ${reviewLink('skillspector', 'pt')} para analisar um skill antes.`,
           `**Servidores em contêineres separados:** ${reviewLink('toolhive', 'pt')}. **Muitos servidores atrás de um único endereço:** ${reviewLink('mcphub', 'pt')} ou ${reviewLink('agentgateway', 'pt')}.`,
           `**Busca na web para um modelo local:** veja a [análise do web-search-mcp](/pt/power-local-llm/web-search-mcp-review); o [repositório no GitHub](https://github.com/mrkrsl/web-search-mcp) mostra o último commit em agosto de 2025, então confira o projeto antes de depender dele.`,
+          `**Uma lista mais específica:** existe uma lista separada, com opções próprias, para [Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows), o [uso offline](/pt/power-local-llm/best-local-mcp-servers-offline) e [Linux](/pt/power-local-llm/best-local-mcp-servers-for-linux).`,
         ],
       },
       pick_qmd: {
@@ -2216,7 +2253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**O Codanna é um servidor gratuito, com licença Apache-2.0, que indexa o seu código no seu próprio computador e responde por MCP ou pela linha de comando às perguntas de um agente de código sobre ele.** Ele busca por símbolo ou por significado e mostra o que chama uma função e o que uma mudança tocaria. O README cita Claude Code, Cursor, Windsurf, Codex e Gemini como clientes.`,
           `${factsLine('codanna', 'pt', LABELS.pt)}`,
-          `Dispense-o em um Mac Intel ou se o Windows é seu sistema principal: no macOS, só há suporte a Apple silicon a partir da versão 0.17.1, e o [README](https://github.com/bartolli/codanna#readme) chama de experimental o suporte ao Windows. No código-fonte da versão 0.18.0, o [servidor HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) aceita um único token fixo de exemplo e o [servidor HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) não exige nenhum; mantenha os dois modos na sua própria máquina.`,
+          `Dispense-o em um Mac Intel ou se o Windows é seu sistema principal: no macOS, só há suporte a Apple silicon a partir da versão 0.17.1, e o [README](https://github.com/bartolli/codanna#readme) chama de experimental o suporte ao Windows. O código-fonte da versão 0.18.0, que o PromptQuorum leu, mas não executou, mostra que o [servidor HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435) aceita um único token fixo que o próprio código chama de token fictício (dummy) e que o [servidor HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285) não exige nenhum; confira a versão atual e mantenha os dois modos na sua própria máquina.`,
         ],
       },
       pick_browser_mcp: {
@@ -2296,7 +2333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Dar a um servidor mais acesso do que a tarefa exige.** Um servidor de arquivos, e-mail ou navegador mantém esse acesso a cada solicitação; comece por uma pasta, uma caixa de e-mail ou um projeto e deixe as confirmações ligadas para tudo que altere dados.`,
           `**Instalar um servidor de origem desconhecida.** Um servidor local executa comandos com os privilégios da sua conta; leia o comando de instalação e a página do projeto antes de executá-lo.`,
           `**Confiar no que uma ferramenta devolve.** O texto de uma página web, de um e-mail ou de um arquivo pode conter instruções dirigidas ao modelo; a documentação da NVIDIA sobre o SkillSpector cita injeção de prompt e envenenamento de ferramentas MCP entre os riscos que ele verifica.`,
-          `**Deixar um servidor aberto na sua rede.** O [README do QMD](https://github.com/tobi/qmd#readme) diz que os endpoints HTTP dele não são autenticados, o [README do SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) diz que o transporte HTTP vem sem autenticação (embora restrinja as vinculações HTTP a endereços de loopback), e o código-fonte do Codanna 0.18.0 aceita um único token fixo de exemplo no modo HTTP e nenhum no modo HTTPS; mantenha esses modos em localhost ou coloque o seu próprio login na frente.`,
+          `**Deixar um servidor aberto na sua rede.** O [README do QMD](https://github.com/tobi/qmd#readme) diz que os endpoints HTTP dele não são autenticados, o [README do SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) diz que o transporte HTTP vem sem autenticação (embora restrinja as vinculações HTTP a endereços de loopback), e, segundo o código-fonte do Codanna 0.18.0, que o PromptQuorum leu, mas não executou, o modo HTTP aceita um único token fixo fictício e o modo HTTPS não exige nenhum; confira a versão atual e mantenha esses modos em localhost ou coloque o seu próprio login na frente.`,
           `**Supor que “local” significa que nenhum dado vai para a internet.** O servidor pode rodar no seu computador enquanto o cliente conectado envia os resultados a um modelo hospedado; confira a coluna “Execução” e as configurações do seu cliente.`,
           `**Instalar um skill sem olhar antes.** Um skill pode pedir mais do que a descrição diz: analise-o antes de instalar e trate um app sem atualização há meses como possivelmente abandonado.`,
         ],
@@ -2332,8 +2369,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[Diretório de apps de IA local](/pt/directory): veja todos os apps de IA local e filtre por categoria.`,
           `[Assistentes de código, agentes e ferramentas de fluxo de trabalho locais comparados](/pt/power-local-llm/local-llm-code-development-compared): o guia que compara assistentes de código, frameworks de agentes e ferramentas de fluxo de trabalho, onde servidores MCP e skills se encaixam.`,
+          `[Servidores MCP locais comparados: tipos, clientes, gateways e licenças](/pt/power-local-llm/local-mcp-servers-compared): o guia que classifica por tipo os servidores MCP, os clientes, os gateways e as ferramentas de skills e os compara lado a lado.`,
           `[Configurar o Ollama com MCP: conectar modelos locais a arquivos, bancos de dados e APIs](/pt/power-local-llm/local-ai-agents-with-mcp): um guia para conectar um modelo local a arquivos, bancos de dados e APIs por meio do MCP.`,
           `[MCP vs. API explicado](/pt/local-llms/mcp-vs-api-explained): o que é o Model Context Protocol e como ele se relaciona com uma API tradicional.`,
+          `[Melhores servidores MCP locais para Mac](/pt/power-local-llm/best-local-mcp-servers-for-mac): uma lista separada para Mac, com opções próprias.`,
+          `[Melhores servidores MCP locais para Windows](/pt/power-local-llm/best-local-mcp-servers-for-windows): uma lista separada para Windows, com opções próprias.`,
+          `[Melhores servidores MCP offline](/pt/power-local-llm/best-local-mcp-servers-offline): uma lista separada para uso offline, com opções próprias.`,
+          `[Melhores servidores MCP para Linux](/pt/power-local-llm/best-local-mcp-servers-for-linux): uma lista separada para Linux, com opções próprias.`,
         ],
       },
     },
@@ -2454,6 +2496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**مهارات لوكيل برمجة:** ${reviewLink('ecc', 'ar')} لتثبيت مجموعة أدوات، و${reviewLink('skillspector', 'ar')} لفحص المهارة أولًا.`,
           `**خوادم في حاويات منفصلة:** ${reviewLink('toolhive', 'ar')}. **خوادم كثيرة خلف عنوان واحد:** ${reviewLink('mcphub', 'ar')} أو ${reviewLink('agentgateway', 'ar')}.`,
           `**بحث على الويب لنموذج محلي:** راجع [مراجعة web-search-mcp](/ar/power-local-llm/web-search-mcp-review)؛ يُظهر [مستودعه على GitHub](https://github.com/mrkrsl/web-search-mcp) أن آخر إيداع كان في أغسطس 2025، فتحقق من المشروع قبل الاعتماد عليه.`,
+          `**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac) و[Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows) و[الاستخدام دون اتصال](/ar/power-local-llm/best-local-mcp-servers-offline) و[Linux](/ar/power-local-llm/best-local-mcp-servers-for-linux).`,
         ],
       },
       pick_qmd: {
@@ -2489,7 +2532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna خادم مجاني برخصة Apache-2.0 يفهرس شيفرتك على حاسوبك ويجيب عن أسئلة وكيل البرمجة عنها عبر MCP أو سطر الأوامر.** يبحث بالرمز أو بالمعنى ويبيّن ما يستدعي دالة وما قد يمسّه أي تغيير. يذكر README الخاص به Claude Code وCursor وWindsurf وCodex وGemini عملاء له.`,
           `${factsLine('codanna', 'ar', LABELS.ar)}`,
-          `تجنّبه على Mac بمعالج Intel أو إن كان Windows نظامك الرئيسي: فدعم macOS مقصور على شرائح Apple اعتبارًا من الإصدار 0.17.1، ويصف [README](https://github.com/bartolli/codanna#readme) دعم Windows بأنه تجريبي. في الشيفرة المصدرية للإصدار 0.18.0، يقبل [خادم HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs) رمزًا ثابتًا بديلًا واحدًا فقط، ولا يطلب [خادم HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs) أي رمز؛ فأبقِ الوضعين على جهازك.`,
+          `تجنّبه على Mac بمعالج Intel أو إن كان Windows نظامك الرئيسي: فدعم macOS مقصور على شرائح Apple اعتبارًا من الإصدار 0.17.1، ويصف [README](https://github.com/bartolli/codanna#readme) دعم Windows بأنه تجريبي. تُظهر الشيفرة المصدرية للإصدار 0.18.0، التي قرأتها PromptQuorum دون تشغيلها، أن [خادم HTTP](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435) يقبل رمزًا ثابتًا واحدًا تسمّيه الشيفرة نفسها رمزًا وهميًا (dummy)، وأن [خادم HTTPS](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285) لا يطلب أي رمز؛ فتحقّق من الإصدار الحالي وأبقِ الوضعين على جهازك.`,
         ],
       },
       pick_browser_mcp: {
@@ -2569,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**منح خادم وصولًا أكبر مما تحتاجه المهمة.** يحتفظ خادم الملفات أو البريد أو المتصفح بهذا الوصول مع كل طلب؛ فابدأ بمجلد واحد أو صندوق بريد واحد أو مشروع واحد، وأبقِ طلبات التأكيد مفعّلة لكل ما يغيّر البيانات.`,
           `**تثبيت خادم من مصدر مجهول.** ينفّذ الخادم المحلي أوامر بصلاحيات حسابك؛ فاقرأ أمر التثبيت وصفحة المشروع قبل تشغيله.`,
           `**الثقة بما تعيده الأداة.** قد يحتوي نص من صفحة ويب أو بريد أو ملف على تعليمات موجّهة إلى النموذج؛ وتدرج وثائق NVIDIA الخاصة بـ SkillSpector حقن التعليمات (prompt injection) وتسميم أدوات MCP ضمن المخاطر التي يفحصها.`,
-          `**ترك خادم مفتوحًا على شبكتك.** يذكر [README الخاص بـ QMD](https://github.com/tobi/qmd#readme) أن نقاط نهاية HTTP فيه غير موثّقة الهوية، ويذكر [README الخاص بـ SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) أن نقل HTTP فيه يأتي بلا مصادقة (مع حصر ارتباطات HTTP في عناوين الاسترجاع المحلي)، وتقبل الشيفرة المصدرية لـ Codanna 0.18.0 رمزًا ثابتًا بديلًا واحدًا في وضع HTTP ولا تطلب رمزًا في وضع HTTPS؛ فأبقِ هذه الأوضاع على localhost أو ضع تسجيل دخولك الخاص أمامها.`,
+          `**ترك خادم مفتوحًا على شبكتك.** يذكر [README الخاص بـ QMD](https://github.com/tobi/qmd#readme) أن نقاط نهاية HTTP فيه غير موثّقة الهوية، ويذكر [README الخاص بـ SkillSpector](https://github.com/NVIDIA/SkillSpector#readme) أن نقل HTTP فيه يأتي بلا مصادقة (مع حصر ارتباطات HTTP في عناوين الاسترجاع المحلي)، وبحسب الشيفرة المصدرية لـ Codanna 0.18.0 التي قرأتها PromptQuorum دون تشغيلها، يقبل وضع HTTP رمزًا ثابتًا وهميًا واحدًا ولا يطلب وضع HTTPS أي رمز؛ فتحقّق من الإصدار الحالي وأبقِ هذه الأوضاع على localhost أو ضع تسجيل دخولك الخاص أمامها.`,
           `**افتراض أن «محلي» يعني ألا بيانات تخرج إلى الإنترنت.** قد يعمل الخادم على حاسوبك بينما يرسل العميل الذي تربطه نتائجه إلى نموذج مستضاف؛ فتحقق من عمود «التشغيل» وإعدادات العميل.`,
           `**تثبيت مهارة دون نظرة أولى.** قد تطلب المهارة أكثر مما يقوله وصفها: افحصها قبل تثبيتها، وعامل أي تطبيق لم يُحدَّث منذ شهور على أنه ربما لم يعد مصانًا.`,
         ],
@@ -2605,8 +2648,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[دليل تطبيقات الذكاء الاصطناعي المحلي](/ar/directory): تصفّح كل تطبيقات الذكاء الاصطناعي المحلي وصنّفها حسب الفئة.`,
           `[مقارنة مساعدي البرمجة المحليين والوكلاء وأدوات سير العمل](/ar/power-local-llm/local-llm-code-development-compared): الدليل الذي يقارن مساعدي البرمجة وأطر الوكلاء وأدوات سير العمل، وهي ما تتصل به خوادم MCP والمهارات.`,
+          `[مقارنة خوادم MCP المحلية: الأنواع والعملاء والبوابات والتراخيص](/ar/power-local-llm/local-mcp-servers-compared): الدليل الذي يصنّف خوادم MCP والعملاء والبوابات وأدوات المهارات حسب النوع ويقارن بينها جنبًا إلى جنب.`,
           `[إعداد Ollama مع MCP: ربط النماذج المحلية بالملفات وقواعد البيانات وواجهات API](/ar/power-local-llm/local-ai-agents-with-mcp): دليل لربط نموذج محلي بالملفات وقواعد البيانات وواجهات API عبر MCP.`,
           `[MCP مقابل API](/ar/local-llms/mcp-vs-api-explained): ما هو Model Context Protocol وكيف يرتبط بواجهة API تقليدية.`,
+          `[أفضل خوادم MCP المحلية لنظام Mac](/ar/power-local-llm/best-local-mcp-servers-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.`,
+          `[أفضل خوادم MCP المحلية لنظام Windows](/ar/power-local-llm/best-local-mcp-servers-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.`,
+          `[أفضل خوادم MCP دون اتصال](/ar/power-local-llm/best-local-mcp-servers-offline): قائمة منفصلة للاستخدام دون اتصال بخياراتها الخاصة.`,
+          `[أفضل خوادم MCP لنظام Linux](/ar/power-local-llm/best-local-mcp-servers-for-linux): قائمة منفصلة لنظام Linux بخياراتها الخاصة.`,
         ],
       },
     },
@@ -2727,6 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**코딩 에이전트용 스킬:** 도구 모음 설치는 ${reviewLink('ecc', 'ko')}, 스킬 사전 점검은 ${reviewLink('skillspector', 'ko')}.`,
           `**서버를 별도 컨테이너로:** ${reviewLink('toolhive', 'ko')}. **여러 서버를 하나의 주소로:** ${reviewLink('mcphub', 'ko')} 또는 ${reviewLink('agentgateway', 'ko')}.`,
           `**로컬 모델의 웹 검색:** [web-search-mcp 리뷰](/ko/power-local-llm/web-search-mcp-review)를 참고하십시오. [GitHub 저장소](https://github.com/mrkrsl/web-search-mcp)에서 마지막 커밋이 2025년 8월이므로, 의존하기 전에 프로젝트 상태를 확인하십시오.`,
+          `**더 좁힌 목록:** [Mac](/ko/power-local-llm/best-local-mcp-servers-for-mac), [Windows](/ko/power-local-llm/best-local-mcp-servers-for-windows), [오프라인 사용](/ko/power-local-llm/best-local-mcp-servers-offline), [Linux](/ko/power-local-llm/best-local-mcp-servers-for-linux)에는 각각 자체 추천을 담은 별도 목록이 있습니다.`,
         ],
       },
       pick_qmd: {
@@ -2762,7 +2811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           `**Codanna는 코드를 사용자의 컴퓨터에서 색인하고, 코딩 에이전트의 질문에 MCP 또는 명령줄로 답하는 무료 Apache-2.0 라이선스 서버입니다.** 심볼이나 의미로 검색하고, 어떤 함수를 누가 호출하는지와 변경이 어디에 영향을 주는지 보여 줍니다. README는 클라이언트로 Claude Code, Cursor, Windsurf, Codex, Gemini를 꼽습니다.`,
           `${factsLine('codanna', 'ko', LABELS.ko)}`,
-          `Intel Mac을 쓰시거나 Windows가 주 환경이라면 맞지 않습니다. macOS는 버전 0.17.1부터 Apple silicon만 지원하며, [README](https://github.com/bartolli/codanna#readme)는 Windows 지원을 실험적이라고 밝힙니다. 버전 0.18.0 소스 코드에서 [HTTP 서버](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs)는 고정된 임시 토큰 하나만 받아들이고 [HTTPS 서버](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs)는 토큰을 요구하지 않으므로, 두 모드 모두 자신의 기기 안에서만 사용하십시오.`,
+          `Intel Mac을 쓰시거나 Windows가 주 환경이라면 맞지 않습니다. macOS는 버전 0.17.1부터 Apple silicon만 지원하며, [README](https://github.com/bartolli/codanna#readme)는 Windows 지원을 실험적이라고 밝힙니다. PromptQuorum이 실행하지 않고 읽기만 한 버전 0.18.0 소스 코드에 따르면 [HTTP 서버](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/http_server.rs#L413-L435)는 코드가 스스로 더미(dummy) 토큰이라고 부르는 고정 토큰 하나만 받아들이고 [HTTPS 서버](https://github.com/bartolli/codanna/blob/v0.18.0/src/mcp/https_server.rs#L284-L285)는 토큰을 요구하지 않습니다. 현재 버전을 확인하시고, 두 모드 모두 자신의 기기 안에서만 사용하십시오.`,
         ],
       },
       pick_browser_mcp: {
@@ -2842,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**작업에 필요한 것보다 넓은 권한을 서버에 주는 것.** 파일, 메일, 브라우저 서버는 모든 요청에서 그 권한을 가집니다. 폴더 하나, 메일함 하나, 프로젝트 하나부터 시작하고, 데이터를 바꾸는 작업에는 확인 단계를 유지하십시오.`,
           `**출처를 모르는 서버를 설치하는 것.** 로컬 서버는 사용자 계정의 권한으로 명령을 실행합니다. 실행하기 전에 설치 명령과 프로젝트 페이지를 읽으십시오.`,
           `**도구가 돌려준 내용을 그대로 믿는 것.** 웹페이지, 메일, 파일의 텍스트에는 모델을 겨냥한 지시가 들어 있을 수 있습니다. NVIDIA의 SkillSpector 문서는 프롬프트 인젝션과 MCP 도구 포이즈닝을 점검 대상 위험으로 꼽습니다.`,
-          `**서버를 네트워크에 열어 두는 것.** [QMD README](https://github.com/tobi/qmd#readme)는 HTTP 엔드포인트가 인증되지 않는다고 밝히고, [SkillSpector README](https://github.com/NVIDIA/SkillSpector#readme)는 HTTP 전송이 인증 없이 제공되지만 HTTP 바인딩은 루프백 주소로 제한된다고 밝히며, Codanna 0.18.0 소스 코드는 HTTP 모드에서 고정된 임시 토큰 하나만, HTTPS 모드에서는 토큰 없이 받아들입니다. 이런 모드는 localhost에 한정하거나 앞에 직접 로그인 단계를 두십시오.`,
+          `**서버를 네트워크에 열어 두는 것.** [QMD README](https://github.com/tobi/qmd#readme)는 HTTP 엔드포인트가 인증되지 않는다고 밝히고, [SkillSpector README](https://github.com/NVIDIA/SkillSpector#readme)는 HTTP 전송이 인증 없이 제공되지만 HTTP 바인딩은 루프백 주소로 제한된다고 밝히며, PromptQuorum이 실행하지 않고 읽기만 한 Codanna 0.18.0 소스 코드에 따르면 HTTP 모드는 고정된 더미 토큰 하나만, HTTPS 모드는 토큰 없이 받아들입니다. 현재 버전을 확인하시고, 이런 모드는 localhost에 한정하거나 앞에 직접 로그인 단계를 두십시오.`,
           `**“로컬”이면 데이터가 밖으로 나가지 않는다고 생각하는 것.** 서버가 자신의 컴퓨터에서 실행되어도 연결한 클라이언트가 결과를 호스팅 모델로 보낼 수 있습니다. “실행 방식” 열과 클라이언트 설정을 확인하십시오.`,
           `**스킬을 살펴보지 않고 설치하는 것.** 스킬은 설명보다 더 많은 권한을 요구할 수 있습니다. 설치 전에 점검하고, 몇 달째 업데이트가 없는 앱은 관리가 중단되었을 수 있다고 보십시오.`,
         ],
@@ -2878,8 +2927,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `[로컬 AI 앱 디렉터리](/ko/directory): 모든 로컬 AI 앱을 카테고리별로 걸러 볼 수 있습니다.`,
           `[로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교](/ko/power-local-llm/local-llm-code-development-compared): 코딩 어시스턴트, 에이전트 프레임워크, 워크플로 도구를 비교하는 가이드로, MCP 서버와 스킬이 연결되는 대상을 다룹니다.`,
+          `[로컬 MCP 서버 비교: 종류, 클라이언트, 게이트웨이, 라이선스](/ko/power-local-llm/local-mcp-servers-compared): MCP 서버, 클라이언트, 게이트웨이, 스킬 도구를 종류별로 나누어 나란히 비교하는 가이드입니다.`,
           `[Ollama와 MCP 설정: 로컬 모델을 파일·데이터베이스·API에 연결하기](/ko/power-local-llm/local-ai-agents-with-mcp): MCP로 로컬 모델을 파일, 데이터베이스, API에 연결하는 설정 가이드.`,
           `[MCP와 API의 차이](/ko/local-llms/mcp-vs-api-explained): Model Context Protocol이 무엇이며 기존 API와 어떤 관계인지.`,
+          `[맥용 로컬 MCP 서버 추천](/ko/power-local-llm/best-local-mcp-servers-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.`,
+          `[Windows용 로컬 MCP 서버 추천](/ko/power-local-llm/best-local-mcp-servers-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.`,
+          `[오프라인 MCP 서버 추천](/ko/power-local-llm/best-local-mcp-servers-offline): 오프라인 사용용 별도 목록으로, 자체 추천을 담고 있습니다.`,
+          `[Linux용 MCP 서버 추천](/ko/power-local-llm/best-local-mcp-servers-for-linux): Linux용 별도 목록으로, 자체 추천을 담고 있습니다.`,
         ],
       },
     },

@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**ページを読みながらブラウザでチャット：**{app:page-assist}。',
       '**自宅サーバーやチーム向けのWeb画面：**{app:open-webui}。MITライセンスがよければ{app:librechat}。',
       '**1つのデバイスだけ：**[Mac](/power-local-llm/best-local-llm-apps-mac)、[iPhone](/power-local-llm/best-local-llm-apps-iphone)、[Android](/power-local-llm/best-local-llm-apps-android)のリストをご覧ください。下の表には{app:private-mind}や{app:pocketpal-ai}などのスマホアプリも載っています。',
+      '**さらに絞り込んだリスト：**[オープンソースのアプリ](/power-local-llm/best-local-ai-chat-apps-open-source)、[オフラインで使えるアプリ](/power-local-llm/best-local-ai-chat-apps-offline)、[Linux](/power-local-llm/best-local-ai-chat-apps-for-linux)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[初心者向けのローカルAIアプリ](/power-local-llm/local-ai-app-non-technical-users)：ターミナルなしでインストールできるアプリの入門リストです。',
       '[ローカルLLMのおすすめフロントエンド](/local-llms/best-local-llm-frontends)：Ollama 向けのWeb画面とデスクトップ画面を詳しく紹介します。',
       '[Mac向け](/power-local-llm/best-local-llm-apps-mac)、[iPhone向け](/power-local-llm/best-local-llm-apps-iphone)、[Android向け](/power-local-llm/best-local-llm-apps-android)のローカルLLMアプリ：1つのデバイスに絞ったリストです。',
+      '[ローカルAI向けオープンソースのチャットアプリおすすめ](/power-local-llm/best-local-ai-chat-apps-open-source)：オープンソースのアプリ向けの別リストで、独自のおすすめを掲載しています。',
+      '[オフラインで使えるローカルAIチャットアプリおすすめ](/power-local-llm/best-local-ai-chat-apps-offline)：オフラインで使うアプリ向けの別リストで、独自のおすすめを掲載しています。',
+      '[Linux向けローカルAIチャットアプリおすすめ](/power-local-llm/best-local-ai-chat-apps-for-linux)：Linux向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

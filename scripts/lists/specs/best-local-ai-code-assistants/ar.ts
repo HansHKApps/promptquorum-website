@@ -10,7 +10,7 @@ export const copy: ListCopy = {
   readTime: '9 دقائق للقراءة',
   primaryTerm: 'أفضل مساعدات الشيفرة بالذكاء الاصطناعي المحلي',
   targetKeywords: ['مساعد برمجة بالذكاء الاصطناعي المحلي', 'مساعد شيفرة محلي', 'بديل copilot محلي', 'مساعد شيفرة jetbrains محلي', 'مساعد شيفرة ollama', 'إكمال الشيفرة دون اتصال', 'إضافة neovim لنموذج محلي', 'مساعد برمجة llm محلي'],
-  leadAnswerBlock: '**اختر بحسب محررك: Twinny للإكمال التلقائي والمحادثة في VS Code، وCline أو Kilo Code إن أردت وكيلًا يعدّل الملفات، وDevoxxGenie لـ IntelliJ IDEA، وInferpal لـ Visual Studio، وCodeCompanion.nvim لـ Neovim، وECA لـ Emacs أو عدة محررات. اختر Zed إن كنت تفضّل تغيير المحرر على إضافة إضافة جديدة.**',
+  leadAnswerBlock: '**اختر بحسب محررك: Twinny للإكمال التلقائي والمحادثة في VS Code، وCline أو Kilo Code إن أردت وكيلًا يعدّل الملفات، وDevoxxGenie لـ IntelliJ IDEA، وInferpal لـ Visual Studio، وCodeCompanion.nvim لـ Neovim، وECA لـ Emacs أو عدة محررات. اختر Zed إن كنت تفضّل تغيير المحرر على إضافة جديدة.**',
   quickAnswer: {
     question: 'أي مساعد شيفرة بالذكاء الاصطناعي المحلي أختار؟',
     answer: 'يتوقف الأمر على محررك، لأن كل إضافة مصممة لمحررات مختلفة. اختر الأداة المصممة لمحررك، وصلها بخادم نماذج مثل Ollama أو LM Studio، وأبقِ تأكيد الكتابة مفعّلًا. الوكلاء الذين يعدّلون الملفات وينفذون الأوامر يطلبون من النموذج أكثر مما يطلبه الإكمال التلقائي: تحذّر وثائق Twinny وKilo Code وCodeCompanion.nvim، كلٌّ على حدة، من أن النماذج المحلية الصغيرة قد تستدعي الأدوات بشكل سيئ أو تتوقف في منتصف المهمة.',
@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**محرر جديد بدل إضافة:** {app:zed}؛ أما {app:bodega-one-code} فبيئة تطوير مجانية يصفها [موقعها](https://www.bodegaone.ai) بأنها تعتمد المحلي أولًا، ومن المزودين المدعومين فيها Ollama وLM Studio.',
       '**وكيل آخر لـ VS Code وJetBrains:** {app:zoo-code}، ويصفه [موقعه](https://www.zoocode.dev) بأنه مبني على Roo Code ويصونه مجتمعه، مع إدراج JetBrains بوصفه إصدارًا تجريبيًا. **Continue.dev:** بحسب [موقعه](https://www.continue.dev) استحوذت Cursor على Continue، وبحسب [ملف README على GitHub](https://github.com/continuedev/continue) لم يعد المستودع يُصان بنشاط وصار للقراءة فقط؛ فاقرأ [المراجعة](/power-local-llm/continue-dev-review) قبل أن تبني إعدادًا جديدًا عليه.',
       '**وكلاء البرمجة في الطرفية** مثل {app:crush} موجودون في الجدول لكنهم ليسوا من الخيارات، لأن هذه القائمة عن المحرر الذي تستخدمه فعلًا؛ وللوكلاء الذين يعملون باستقلال انظر [أفضل وكلاء الذكاء الاصطناعي المحليين](/power-local-llm/best-local-ai-agents).',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [Mac](/power-local-llm/best-local-ai-code-assistants-for-mac) و[Windows](/power-local-llm/best-local-ai-code-assistants-for-windows) و[الأدوات مفتوحة المصدر](/power-local-llm/best-local-ai-code-assistants-open-source).',
     ],
   },
   picks: [
@@ -178,6 +179,9 @@ export const copy: ListCopy = {
       '[أفضل إضافات بيئات التطوير للنماذج المحلية](/power-local-llm/best-local-llm-ide-plugins-2026): دليل مرتب لإضافات بيئات التطوير في VS Code وJetBrains وLM Studio.',
       '[استبدال GitHub Copilot بنموذج لغوي محلي](/power-local-llm/replace-github-copilot-with-local-llm): خطوات الإعداد والمفاضلات لمساعد برمجة محلي.',
       '[أفضل وكلاء الذكاء الاصطناعي المحليين](/power-local-llm/best-local-ai-agents): وكلاء ينفذون مهامًا متعددة الخطوات باستقلال.',
+      '[أفضل مساعدات الشيفرة بالذكاء الاصطناعي المحلي لنظام Mac](/power-local-llm/best-local-ai-code-assistants-for-mac): قائمة منفصلة لجهاز Mac بخياراتها الخاصة.',
+      '[أفضل مساعدات الشيفرة بالذكاء الاصطناعي المحلي لنظام Windows](/power-local-llm/best-local-ai-code-assistants-for-windows): قائمة منفصلة لنظام Windows بخياراتها الخاصة.',
+      '[أفضل مساعدات الشيفرة المفتوحة المصدر بالذكاء الاصطناعي المحلي](/power-local-llm/best-local-ai-code-assistants-open-source): قائمة منفصلة للأدوات مفتوحة المصدر بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

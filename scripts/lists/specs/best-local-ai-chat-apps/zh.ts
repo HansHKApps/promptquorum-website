@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**边读网页边在浏览器里聊：**{app:page-assist}。',
       '**面向家用服务器或团队的网页界面：**{app:open-webui}，想要 MIT 许可证则选{app:librechat}。',
       '**只关心一种设备：**请看 [Mac](/power-local-llm/best-local-llm-apps-mac)、[iPhone](/power-local-llm/best-local-llm-apps-iphone) 和 [Android](/power-local-llm/best-local-llm-apps-android) 的清单。下方表格还列出了{app:private-mind}和{app:pocketpal-ai}等手机应用。',
+      '**更细分的清单：**[开源应用](/power-local-llm/best-local-ai-chat-apps-open-source)、[可离线使用的应用](/power-local-llm/best-local-ai-chat-apps-offline)和 [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux) 各有一份单独的清单，附有各自的推荐。',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[适合新手的本地 AI 应用](/power-local-llm/local-ai-app-non-technical-users)：面向新手、无需终端即可安装的应用清单。',
       '[最佳本地大模型前端与聊天界面](/local-llms/best-local-llm-frontends)：详细介绍适用于 Ollama 的网页和桌面界面。',
       '[Mac](/power-local-llm/best-local-llm-apps-mac)、[iPhone](/power-local-llm/best-local-llm-apps-iphone) 和 [Android](/power-local-llm/best-local-llm-apps-android) 的本地大模型应用：针对单一设备的清单。',
+      '[开源本地 AI 聊天应用推荐](/power-local-llm/best-local-ai-chat-apps-open-source)：面向开源应用的单独清单，附有自己的推荐。',
+      '[可离线使用的本地 AI 聊天应用推荐](/power-local-llm/best-local-ai-chat-apps-offline)：面向可离线使用的应用的单独清单，附有自己的推荐。',
+      '[Linux 本地 AI 聊天应用推荐](/power-local-llm/best-local-ai-chat-apps-for-linux)：面向 Linux 的单独清单，附有自己的推荐。',
     ],
   },
   breadcrumbHome: '首页',

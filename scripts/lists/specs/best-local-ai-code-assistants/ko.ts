@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**플러그인 대신 새 에디터:** {app:zed}. {app:bodega-one-code}는 [웹사이트](https://www.bodegaone.ai)가 로컬 우선이라고 설명하는 무료 IDE이며, 지원하는 제공업체에 Ollama와 LM Studio가 포함됩니다.',
       '**VS Code와 JetBrains용 또 다른 에이전트:** {app:zoo-code}, [웹사이트](https://www.zoocode.dev)에 따르면 Roo Code를 기반으로 커뮤니티가 관리하며 JetBrains는 베타로 표시되어 있습니다. **Continue.dev:** [웹사이트](https://www.continue.dev)에 따르면 Continue는 Cursor에 인수되었고, [GitHub README](https://github.com/continuedev/continue)에 따르면 저장소는 더 이상 적극적으로 관리되지 않으며 읽기 전용입니다. 새 설정을 만들기 전에 [리뷰](/power-local-llm/continue-dev-review)를 읽어 보십시오.',
       '{app:crush} 같은 **터미널 코딩 에이전트**는 표에는 있지만 추천 목록에는 넣지 않았습니다. 이 목록은 실제로 쓰는 에디터를 기준으로 하기 때문입니다. 자율적으로 일하는 에이전트는 [로컬 AI 에이전트 추천](/power-local-llm/best-local-ai-agents)을 보십시오.',
+      '**더 좁힌 목록:** [Mac](/power-local-llm/best-local-ai-code-assistants-for-mac), [Windows](/power-local-llm/best-local-ai-code-assistants-for-windows), [오픈소스 도구](/power-local-llm/best-local-ai-code-assistants-open-source)에는 각각 자체 추천을 담은 별도 목록이 있습니다.',
     ],
   },
   picks: [
@@ -178,6 +179,9 @@ export const copy: ListCopy = {
       '[로컬 모델용 최고의 IDE 플러그인](/power-local-llm/best-local-llm-ide-plugins-2026): VS Code, JetBrains, LM Studio용 IDE 플러그인 순위 가이드.',
       '[GitHub Copilot을 로컬 LLM으로 대체하기](/power-local-llm/replace-github-copilot-with-local-llm): 로컬 코딩 어시스턴트의 설정 단계와 장단점.',
       '[로컬 AI 에이전트 추천](/power-local-llm/best-local-ai-agents): 여러 단계의 작업을 자율적으로 수행하는 에이전트.',
+      '[Mac용 로컬 AI 코드 어시스턴트 추천](/power-local-llm/best-local-ai-code-assistants-for-mac): Mac용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[Windows용 로컬 AI 코드 어시스턴트 추천](/power-local-llm/best-local-ai-code-assistants-for-windows): Windows용 별도 목록으로, 자체 추천을 담고 있습니다.',
+      '[오픈소스 로컬 AI 코드 어시스턴트 추천](/power-local-llm/best-local-ai-code-assistants-open-source): 오픈소스 도구용 별도 목록으로, 자체 추천을 담고 있습니다.',
     ],
   },
   breadcrumbHome: '홈',

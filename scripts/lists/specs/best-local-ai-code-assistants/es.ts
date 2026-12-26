@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Un editor nuevo en vez de un plugin:** {app:zed}; {app:bodega-one-code} es un IDE de programación gratuito que su [web](https://www.bodegaone.ai) describe como local primero, con Ollama y LM Studio entre los proveedores compatibles.',
       '**Otro agente para VS Code y JetBrains:** {app:zoo-code}, que su [web](https://www.zoocode.dev) describe como basado en Roo Code y mantenido por su comunidad, con JetBrains indicado como beta. **Continue.dev:** según su [web](https://www.continue.dev), Cursor compró Continue, y según el [README de GitHub](https://github.com/continuedev/continue) el repositorio ya no se mantiene activamente y es de solo lectura; lee su [reseña](/power-local-llm/continue-dev-review) antes de montar una instalación nueva con él.',
       '**Los agentes de código para terminal** como {app:crush} están en la tabla, pero no son opciones, porque esta lista trata del editor que ya usas; para agentes que trabajan por su cuenta, mira [Mejores agentes de IA locales](/power-local-llm/best-local-ai-agents).',
+      '**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para [Mac](/power-local-llm/best-local-ai-code-assistants-for-mac), [Windows](/power-local-llm/best-local-ai-code-assistants-for-windows) y las [herramientas de código abierto](/power-local-llm/best-local-ai-code-assistants-open-source).',
     ],
   },
   picks: [
@@ -178,6 +179,9 @@ export const copy: ListCopy = {
       '[Mejores plugins de IDE para LLM locales](/power-local-llm/best-local-llm-ide-plugins-2026): una guía clasificada de plugins de IDE para VS Code, JetBrains y LM Studio.',
       '[Sustituir GitHub Copilot por un LLM local](/power-local-llm/replace-github-copilot-with-local-llm): pasos de configuración y contrapartidas de un asistente de código local.',
       '[Mejores agentes de IA locales](/power-local-llm/best-local-ai-agents): agentes que llevan a cabo tareas de varios pasos por su cuenta.',
+      '[Mejores asistentes de código con IA local para Mac](/power-local-llm/best-local-ai-code-assistants-for-mac): una lista aparte para Mac, con sus propias opciones.',
+      '[Mejores asistentes de código con IA local para Windows](/power-local-llm/best-local-ai-code-assistants-for-windows): una lista aparte para Windows, con sus propias opciones.',
+      '[Mejores asistentes de código con IA local de código abierto](/power-local-llm/best-local-ai-code-assistants-open-source): una lista aparte para herramientas de código abierto, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

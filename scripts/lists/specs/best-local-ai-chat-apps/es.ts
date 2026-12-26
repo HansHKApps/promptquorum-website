@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Chatear en el navegador mientras lees una página:** {app:page-assist}.',
       '**Una interfaz web para tu servidor doméstico o tu equipo:** {app:open-webui}, o {app:librechat} si quieres una licencia MIT.',
       '**Solo un dispositivo:** consulta las listas de [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) y [Android](/power-local-llm/best-local-llm-apps-android). La tabla de abajo también incluye apps para móvil como {app:private-mind} y {app:pocketpal-ai}.',
+      '**Una lista más acotada:** existe una lista aparte, con sus propias opciones, para las [apps de código abierto](/power-local-llm/best-local-ai-chat-apps-open-source), las [apps sin conexión](/power-local-llm/best-local-ai-chat-apps-offline) y [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[La mejor app de IA local para principiantes](/power-local-llm/local-ai-app-non-technical-users): una lista para empezar con apps que se instalan sin terminal.',
       '[Mejores interfaces para LLM locales](/local-llms/best-local-llm-frontends): interfaces web y de escritorio para Ollama, en detalle.',
       '[Mejores apps de LLM local para Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) y [Android](/power-local-llm/best-local-llm-apps-android): las listas para un solo dispositivo.',
+      '[Mejores apps de chat de IA local de código abierto](/power-local-llm/best-local-ai-chat-apps-open-source): una lista aparte para apps de código abierto, con sus propias opciones.',
+      '[Mejores apps de chat de IA local sin conexión](/power-local-llm/best-local-ai-chat-apps-offline): una lista aparte para el uso sin conexión, con sus propias opciones.',
+      '[Mejores apps de chat de IA local para Linux](/power-local-llm/best-local-ai-chat-apps-for-linux): una lista aparte para Linux, con sus propias opciones.',
     ],
   },
   breadcrumbHome: 'Inicio',

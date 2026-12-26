@@ -54,6 +54,7 @@ export const en: ListCopy = {
       '**Chatting in your browser while you read a page:** {app:page-assist}.',
       '**A web interface for your home server or your team:** {app:open-webui}, or {app:librechat} if you want an MIT licence.',
       '**Only one device:** see the lists for [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android). The table below also lists phone apps such as {app:private-mind} and {app:pocketpal-ai}.',
+      '**A narrower list:** a separate list with its own picks exists for [open-source apps](/power-local-llm/best-local-ai-chat-apps-open-source), [offline apps](/power-local-llm/best-local-ai-chat-apps-offline) and [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
   picks: [
@@ -179,6 +180,9 @@ export const en: ListCopy = {
       '[Best Local AI App for Non-Technical Users](/power-local-llm/local-ai-app-non-technical-users): a beginner-first list of apps that install without a terminal.',
       '[Best Local LLM Frontends & Chat UIs](/local-llms/best-local-llm-frontends): web and desktop interfaces for Ollama in depth.',
       '[Best Local LLM Apps for Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) and [Android](/power-local-llm/best-local-llm-apps-android): the lists for one device.',
+      '[Best Open-Source Local AI Chat Apps](/power-local-llm/best-local-ai-chat-apps-open-source): a separate list for open-source apps with its own picks.',
+      '[Best Offline Local AI Chat Apps](/power-local-llm/best-local-ai-chat-apps-offline): a separate list for offline use with its own picks.',
+      '[Best Local AI Chat Apps for Linux](/power-local-llm/best-local-ai-chat-apps-for-linux): a separate list for Linux with its own picks.',
     ],
   },
   breadcrumbHome: 'Home',

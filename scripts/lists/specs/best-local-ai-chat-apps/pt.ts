@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Conversar no navegador enquanto você lê uma página:** {app:page-assist}.',
       '**Uma interface web para o seu servidor doméstico ou a sua equipe:** {app:open-webui}, ou {app:librechat} se você quer licença MIT.',
       '**Só um dispositivo:** veja as listas de [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) e [Android](/power-local-llm/best-local-llm-apps-android). A tabela abaixo também lista apps de celular como {app:private-mind} e {app:pocketpal-ai}.',
+      '**Uma lista mais específica:** existe uma lista separada, com opções próprias, para os [apps de código aberto](/power-local-llm/best-local-ai-chat-apps-open-source), os [apps offline](/power-local-llm/best-local-ai-chat-apps-offline) e o [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[O melhor app de IA local para iniciantes](/power-local-llm/local-ai-app-non-technical-users): uma lista para começar, com apps que se instalam sem terminal.',
       '[Melhores interfaces para LLMs locais](/local-llms/best-local-llm-frontends): interfaces web e de desktop para o Ollama, em detalhe.',
       '[Melhores apps de LLM local para Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) e [Android](/power-local-llm/best-local-llm-apps-android): as listas para um único dispositivo.',
+      '[Melhores apps de chat com IA local de código aberto](/power-local-llm/best-local-ai-chat-apps-open-source): uma lista separada para apps de código aberto, com opções próprias.',
+      '[Melhores apps de chat de IA local offline](/power-local-llm/best-local-ai-chat-apps-offline): uma lista separada para uso offline, com opções próprias.',
+      '[Melhores apps de chat com IA local para Linux](/power-local-llm/best-local-ai-chat-apps-for-linux): uma lista separada para Linux, com opções próprias.',
     ],
   },
   breadcrumbHome: 'Início',

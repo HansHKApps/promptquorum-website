@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**换一个新编辑器而不是装插件：**{app:zed}；{app:bodega-one-code} 是免费的编码 IDE，其[官网](https://www.bodegaone.ai)称它以本地优先，支持的服务商包括 Ollama 和 LM Studio。',
       '**适用于 VS Code 和 JetBrains 的另一款智能体：**{app:zoo-code}，其[官网](https://www.zoocode.dev)称它基于 Roo Code 并由社区维护，JetBrains 版标注为测试版。**Continue.dev：**据其[官网](https://www.continue.dev)，Continue 已被 Cursor 收购；据其 [GitHub README](https://github.com/continuedev/continue)，该仓库不再积极维护且为只读。在以它搭建新环境之前，请先读它的[评测](/power-local-llm/continue-dev-review)。',
       '**终端编码智能体**（如 {app:crush}）在表格里，但不作推荐，因为本列表面向你已在用的编辑器；想了解能自主工作的智能体，请看[最佳本地 AI 智能体](/power-local-llm/best-local-ai-agents)。',
+      '**更细分的清单：**[Mac](/power-local-llm/best-local-ai-code-assistants-for-mac)、[Windows](/power-local-llm/best-local-ai-code-assistants-for-windows)和[开源工具](/power-local-llm/best-local-ai-code-assistants-open-source)各有一份单独的清单，附有各自的推荐。',
     ],
   },
   picks: [
@@ -178,6 +179,9 @@ export const copy: ListCopy = {
       '[适用于本地大模型的最佳 IDE 插件](/power-local-llm/best-local-llm-ide-plugins-2026)：面向 VS Code、JetBrains 和 LM Studio 的 IDE 插件排名指南。',
       '[用本地大模型替代 GitHub Copilot](/power-local-llm/replace-github-copilot-with-local-llm)：本地编程助手的设置步骤与取舍。',
       '[最佳本地 AI 智能体](/power-local-llm/best-local-ai-agents)：能自主完成多步骤任务的智能体。',
+      '[Mac 上最好的本地 AI 代码助手](/power-local-llm/best-local-ai-code-assistants-for-mac)：面向 Mac 的单独清单，附有自己的推荐。',
+      '[Windows 上最好的本地 AI 代码助手](/power-local-llm/best-local-ai-code-assistants-for-windows)：面向 Windows 的单独清单，附有自己的推荐。',
+      '[最好的开源本地 AI 代码助手](/power-local-llm/best-local-ai-code-assistants-open-source)：面向开源工具的单独清单，附有自己的推荐。',
     ],
   },
   breadcrumbHome: '首页',

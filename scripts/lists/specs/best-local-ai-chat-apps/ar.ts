@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**الدردشة في المتصفح أثناء قراءة صفحة:** {app:page-assist}.',
       '**واجهة ويب لخادمك المنزلي أو لفريقك:** {app:open-webui}، أو {app:librechat} إن أردت رخصة MIT.',
       '**جهاز واحد فقط:** راجع قوائم [Mac](/power-local-llm/best-local-llm-apps-mac) و[iPhone](/power-local-llm/best-local-llm-apps-iphone) و[Android](/power-local-llm/best-local-llm-apps-android). ويسرد الجدول أدناه أيضًا تطبيقات هاتف مثل {app:private-mind} و{app:pocketpal-ai}.',
+      '**قائمة أضيق نطاقًا:** توجد قائمة منفصلة بخياراتها الخاصة لكل من [التطبيقات مفتوحة المصدر](/power-local-llm/best-local-ai-chat-apps-open-source) و[التطبيقات التي تعمل دون اتصال](/power-local-llm/best-local-ai-chat-apps-offline) و[Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[أفضل تطبيق ذكاء اصطناعي محلي للمبتدئين](/power-local-llm/local-ai-app-non-technical-users): قائمة للبداية بتطبيقات تُثبَّت دون الطرفية.',
       '[أفضل واجهات النماذج المحلية](/local-llms/best-local-llm-frontends): واجهات ويب وسطح مكتب لـ Ollama بالتفصيل.',
       '[أفضل تطبيقات النماذج المحلية لـ Mac](/power-local-llm/best-local-llm-apps-mac) و[iPhone](/power-local-llm/best-local-llm-apps-iphone) و[Android](/power-local-llm/best-local-llm-apps-android): القوائم الخاصة بجهاز واحد.',
+      '[أفضل تطبيقات دردشة الذكاء الاصطناعي المحلي مفتوحة المصدر](/power-local-llm/best-local-ai-chat-apps-open-source): قائمة منفصلة للتطبيقات مفتوحة المصدر بخياراتها الخاصة.',
+      '[أفضل تطبيقات دردشة الذكاء الاصطناعي المحلي دون اتصال](/power-local-llm/best-local-ai-chat-apps-offline): قائمة منفصلة للاستخدام دون اتصال بخياراتها الخاصة.',
+      '[أفضل تطبيقات الدردشة بالذكاء الاصطناعي المحلي على Linux](/power-local-llm/best-local-ai-chat-apps-for-linux): قائمة منفصلة لنظام Linux بخياراتها الخاصة.',
     ],
   },
   breadcrumbHome: 'الرئيسية',

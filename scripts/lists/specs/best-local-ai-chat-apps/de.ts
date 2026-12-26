@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Im Browser chatten, während Sie eine Seite lesen:** {app:page-assist}.',
       '**Eine Weboberfläche für Ihren Heimserver oder Ihr Team:** {app:open-webui}, oder {app:librechat}, wenn Sie eine MIT-Lizenz wollen.',
       '**Nur ein einzelnes Gerät:** siehe die Listen für [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) und [Android](/power-local-llm/best-local-llm-apps-android). Die Tabelle unten führt außerdem Smartphone-Apps wie {app:private-mind} und {app:pocketpal-ai} auf.',
+      '**Eine engere Liste:** Für [Open-Source-Apps](/power-local-llm/best-local-ai-chat-apps-open-source), [Offline-Apps](/power-local-llm/best-local-ai-chat-apps-offline) und [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux) gibt es jeweils eine eigene Liste mit eigenen Empfehlungen.',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[Die beste lokale KI-App für Einsteiger](/power-local-llm/local-ai-app-non-technical-users): eine Liste für den Einstieg mit Apps, die ohne Terminal laufen.',
       '[Die besten Oberflächen für lokale LLMs](/local-llms/best-local-llm-frontends): Web- und Desktop-Oberflächen für Ollama im Detail.',
       '[Beste lokale LLM-Apps für den Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) und [Android](/power-local-llm/best-local-llm-apps-android): die Listen für ein einzelnes Gerät.',
+      '[Beste Open-Source-KI-Chat-Apps für lokale Modelle](/power-local-llm/best-local-ai-chat-apps-open-source): eine eigene Liste für Open-Source-Apps mit eigenen Empfehlungen.',
+      '[Beste Offline-KI-Chat-Apps für lokale Modelle](/power-local-llm/best-local-ai-chat-apps-offline): eine eigene Liste für den Offline-Einsatz mit eigenen Empfehlungen.',
+      '[Beste lokale KI-Chat-Apps für Linux](/power-local-llm/best-local-ai-chat-apps-for-linux): eine eigene Liste für Linux mit eigenen Empfehlungen.',
     ],
   },
   breadcrumbHome: 'Startseite',

@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**プラグインではなく新しいエディタ：**{app:zed}。{app:bodega-one-code}は無料のコーディングIDEで、[公式サイト](https://www.bodegaone.ai)ではローカル優先とされ、対応プロバイダーにOllamaとLM Studioが含まれます。',
       '**VS CodeとJetBrains向けのもう一つのエージェント：**{app:zoo-code}。[公式サイト](https://www.zoocode.dev)ではRoo Codeをベースにコミュニティが保守するとされ、JetBrains版はベータと記載されています。**Continue.dev：**[公式サイト](https://www.continue.dev)によるとContinueはCursorに買収され、[GitHubのREADME](https://github.com/continuedev/continue)によるとリポジトリはすでに積極的には保守されず読み取り専用です。新しい環境を組む前に[レビュー](/power-local-llm/continue-dev-review)を読んでください。',
       '**ターミナル向けのコーディングエージェント**（{app:crush}など）は表に載っていますが、このリストは普段使うエディタ向けのため、おすすめには含めません。自律的に動くエージェントは[ローカルAIエージェントおすすめ](/power-local-llm/best-local-ai-agents)を参照してください。',
+      '**さらに絞り込んだリスト：**[Mac](/power-local-llm/best-local-ai-code-assistants-for-mac)、[Windows](/power-local-llm/best-local-ai-code-assistants-for-windows)、[オープンソースのツール](/power-local-llm/best-local-ai-code-assistants-open-source)には、それぞれ独自のおすすめを載せた別リストがあります。',
     ],
   },
   picks: [
@@ -178,6 +179,9 @@ export const copy: ListCopy = {
       '[ローカルLLM向けIDEプラグインのおすすめ](/power-local-llm/best-local-llm-ide-plugins-2026)：VS Code、JetBrains、LM Studio向けIDEプラグインのランキングです。',
       '[GitHub Copilotをローカルのモデルに置き換える](/power-local-llm/replace-github-copilot-with-local-llm)：ローカルのコーディングアシスタントの設定と注意点です。',
       '[ローカルAIエージェントおすすめ](/power-local-llm/best-local-ai-agents)：複数手順のタスクを自律的にこなすエージェントです。',
+      '[Macで使えるローカルAIコードアシスタントおすすめ](/power-local-llm/best-local-ai-code-assistants-for-mac)：Mac向けの別リストで、独自のおすすめを掲載しています。',
+      '[Windowsで使えるローカルAIコードアシスタントおすすめ](/power-local-llm/best-local-ai-code-assistants-for-windows)：Windows向けの別リストで、独自のおすすめを掲載しています。',
+      '[オープンソースのローカルAIコードアシスタントおすすめ](/power-local-llm/best-local-ai-code-assistants-open-source)：オープンソースのツール向けの別リストで、独自のおすすめを掲載しています。',
     ],
   },
   breadcrumbHome: 'ホーム',

@@ -43,6 +43,7 @@ export const copy: ListCopy = {
       '**Discuter dans votre navigateur pendant que vous lisez une page :** {app:page-assist}.',
       '**Une interface web pour votre serveur personnel ou votre équipe :** {app:open-webui}, ou {app:librechat} si vous voulez une licence MIT.',
       '**Un seul appareil :** consultez les listes pour [Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) et [Android](/power-local-llm/best-local-llm-apps-android). Le tableau ci-dessous présente aussi des applis pour téléphone comme {app:private-mind} et {app:pocketpal-ai}.',
+      '**Une liste plus ciblée :** il existe une liste distincte, avec ses propres choix, pour les [applis open source](/power-local-llm/best-local-ai-chat-apps-open-source), les [applis hors ligne](/power-local-llm/best-local-ai-chat-apps-offline) et [Linux](/power-local-llm/best-local-ai-chat-apps-for-linux).',
     ],
   },
   picks: [
@@ -168,6 +169,9 @@ export const copy: ListCopy = {
       '[La meilleure appli d’IA locale pour les débutants](/power-local-llm/local-ai-app-non-technical-users) : une liste pour bien commencer, avec des applis qui s’installent sans terminal.',
       '[Les meilleures interfaces pour LLM locaux](/local-llms/best-local-llm-frontends) : interfaces web et de bureau pour Ollama en détail.',
       '[Meilleures applis de LLM local pour Mac](/power-local-llm/best-local-llm-apps-mac), [iPhone](/power-local-llm/best-local-llm-apps-iphone) et [Android](/power-local-llm/best-local-llm-apps-android) : les listes par appareil.',
+      '[Meilleures applications de chat IA locales open source](/power-local-llm/best-local-ai-chat-apps-open-source) : une liste distincte pour les applis open source, avec ses propres choix.',
+      '[Meilleures applications de chat IA locales hors ligne](/power-local-llm/best-local-ai-chat-apps-offline) : une liste distincte pour l’usage hors ligne, avec ses propres choix.',
+      '[Meilleures applications de chat IA locales pour Linux](/power-local-llm/best-local-ai-chat-apps-for-linux) : une liste distincte pour Linux, avec ses propres choix.',
     ],
   },
   breadcrumbHome: 'Accueil',
